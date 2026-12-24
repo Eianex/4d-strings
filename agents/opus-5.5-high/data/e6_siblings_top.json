@@ -1,0 +1,9571 @@
+{
+"(0, 0, 0)":{
+"monomials":{
+"tuned 2 one":36,
+"tuned 2 two":108
+},
+"D, H, d, L":[
+10,
+10,
+13,
+13
+],
+"Q, u, e":[
+4,
+4,
+4
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+62,
+{
+"all":512,
+"an extra pair is massless":90,
+"proton":169,
+"no down":228,
+"passes":24,
+"no up":1
+}
+],
+"Z2 with hidden charged vevs":[
+80,
+{
+"all":2048,
+"an extra pair is massless":360,
+"proton":676,
+"no down":912,
+"passes":60,
+"no up":4,
+"extra U(1) left":36
+}
+]
+},
+"(1, 0, 0)":{
+"monomials":{
+"fixed 2 one":3,
+"tuned 2 two":12
+},
+"D, H, d, L":[
+2,
+2,
+5,
+5
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+39,
+{
+"all":512,
+"an extra pair is massless":32,
+"proton":188,
+"no down":164,
+"no up":112,
+"extra U(1) left":8,
+"passes":8
+}
+],
+"Z2 with hidden charged vevs":[
+43,
+{
+"all":1024,
+"an extra pair is massless":64,
+"proton":376,
+"no up":224,
+"no down":328,
+"extra U(1) left":8,
+"passes":8,
+"not D-flat":16
+}
+],
+"Z2, all tori":{
+"tori":51,
+"first test passed":{
+"passes":51
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[
+[
+20,
+51,
+[
+1,
+1
+],
+{
+"(2, False)":18,
+"(2, True)":3
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+20,
+51,
+[
+1,
+1
+],
+{
+"(2, False)":18,
+"(2, True)":3
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+20,
+51,
+[
+1,
+1
+],
+{
+"(2, False)":18,
+"(2, True)":3
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+20,
+51,
+[
+1,
+1
+],
+{
+"(2, False)":18,
+"(2, True)":3
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+32,
+47,
+[
+1,
+1
+],
+{
+"(2, False)":24
+},
+null,
+0
+]
+]
+},
+"one-family top, exotics heavy":{
+"rows":4,
+"complete":true,
+"maximal sets":0,
+"good sets":0
+},
+"tuned light Higgs, any top":{
+"rows":190,
+"complete":true,
+"maximal sets":0
+},
+"step 1":[
+{
+"vevs":32,
+"tori":47,
+"top monomials":0,
+"top monomials with two families":12,
+"sets":[],
+"cuts":96,
+"light coloured pairs, sets":{}
+},
+{
+"vevs":20,
+"tori":51,
+"top monomials":3,
+"top monomials with two families":9,
+"sets":[
+[
+[
+0,
+1,
+2,
+5,
+6,
+7,
+14,
+16,
+17,
+18,
+21,
+25,
+26,
+27,
+31
+],
+{
+"rank":9,
+"top":2,
+"D d":[
+1,
+2
+]
+}
+]
+],
+"cuts":63,
+"light coloured pairs, sets":{
+"1":1
+}
+},
+{
+"vevs":20,
+"tori":51,
+"top monomials":3,
+"top monomials with two families":9,
+"sets":[
+[
+[
+0,
+1,
+2,
+5,
+8,
+9,
+14,
+15,
+17,
+18,
+22,
+25,
+26,
+28,
+31
+],
+{
+"rank":9,
+"top":2,
+"D d":[
+1,
+2
+]
+}
+]
+],
+"cuts":64,
+"light coloured pairs, sets":{
+"1":1
+}
+},
+{
+"vevs":20,
+"tori":51,
+"top monomials":3,
+"top monomials with two families":9,
+"sets":[
+[
+[
+0,
+1,
+2,
+5,
+10,
+11,
+14,
+15,
+16,
+18,
+23,
+25,
+26,
+29,
+31
+],
+{
+"rank":9,
+"top":2,
+"D d":[
+1,
+2
+]
+}
+]
+],
+"cuts":64,
+"light coloured pairs, sets":{
+"1":1
+}
+},
+{
+"vevs":20,
+"tori":51,
+"top monomials":3,
+"top monomials with two families":9,
+"sets":[
+[
+[
+0,
+1,
+2,
+5,
+12,
+13,
+14,
+15,
+16,
+17,
+24,
+25,
+26,
+30,
+31
+],
+{
+"rank":9,
+"top":2,
+"D d":[
+1,
+2
+]
+}
+]
+],
+"cuts":66,
+"light coloured pairs, sets":{
+"1":1
+}
+}
+]
+},
+"(1, 1, 0)":{
+"monomials":{
+"fixed 1 two":9,
+"fixed 2 two":9,
+"fixed 2 one":3
+},
+"D, H, d, L":[
+6,
+6,
+9,
+9
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+69,
+{
+"all":1024,
+"an extra pair is massless":176,
+"proton":385,
+"no down":386,
+"no up":32,
+"passes":30,
+"extra U(1) left":12,
+"not D-flat":3
+}
+],
+"Z2 with hidden charged vevs":[
+69,
+{
+"all":1024,
+"an extra pair is massless":176,
+"proton":385,
+"no down":386,
+"no up":32,
+"passes":30,
+"extra U(1) left":12,
+"not D-flat":3
+}
+]
+},
+"(1, 2, 0)":{
+"monomials":{},
+"D, H, d, L":[
+7,
+7,
+10,
+10
+],
+"Q, u, e":[
+4,
+4,
+4
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+61,
+{
+"all":512,
+"an extra pair is massless":116,
+"proton":178,
+"no down":184,
+"not D-flat":30,
+"no up":2,
+"passes":2
+}
+],
+"Z2 with hidden charged vevs":[
+69,
+{
+"all":1024,
+"an extra pair is massless":180,
+"proton":338,
+"no down":456,
+"no up":2,
+"not D-flat":46,
+"passes":2
+}
+]
+},
+"(1, 3, 0)":{
+"monomials":{
+"fixed 1 two":9,
+"fixed 2 two":9,
+"fixed 2 one":3,
+"tuned 2 two":6
+},
+"D, H, d, L":[
+8,
+8,
+11,
+11
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+67,
+{
+"all":1024,
+"an extra pair is massless":242,
+"proton":406,
+"passes":33,
+"no down":330,
+"no up":1,
+"extra U(1) left":12
+}
+],
+"Z2 with hidden charged vevs":[
+67,
+{
+"all":1024,
+"an extra pair is massless":242,
+"proton":406,
+"passes":33,
+"no down":330,
+"no up":1,
+"extra U(1) left":12
+}
+],
+"Z2, all tori":{
+"tori":55,
+"first test passed":{
+"passes":55
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[
+[
+36,
+55,
+[
+1,
+1
+],
+{
+"(1, False)":12,
+"(2, False)":6,
+"(2, True)":2
+},
+[
+2,
+0,
+0
+],
+4
+],
+[
+40,
+55,
+[
+1,
+1
+],
+{
+"(1, False)":12,
+"(2, False)":12,
+"(2, True)":2
+},
+[
+2,
+0,
+0
+],
+2
+],
+[
+36,
+55,
+[
+1,
+1
+],
+{
+"(1, False)":12,
+"(2, False)":6,
+"(2, True)":2
+},
+[
+2,
+0,
+0
+],
+4
+],
+[
+42,
+55,
+[
+1,
+1
+],
+{
+"(1, False)":12,
+"(2, True)":2
+},
+null,
+2
+],
+[
+40,
+55,
+[
+1,
+1
+],
+{
+"(1, False)":12,
+"(2, False)":12,
+"(2, True)":2
+},
+[
+2,
+0,
+0
+],
+2
+],
+[
+42,
+55,
+[
+1,
+1
+],
+{
+"(1, False)":12,
+"(2, True)":2
+},
+null,
+2
+],
+[
+30,
+55,
+[
+1,
+1
+],
+{
+"(1, False)":12,
+"(2, True)":2
+},
+null,
+4
+],
+[
+36,
+55,
+[
+1,
+1
+],
+{
+"(1, False)":12,
+"(2, False)":6,
+"(2, True)":2
+},
+[
+2,
+0,
+0
+],
+4
+],
+[
+40,
+55,
+[
+1,
+1
+],
+{
+"(1, False)":12,
+"(2, False)":12,
+"(2, True)":2
+},
+[
+2,
+0,
+0
+],
+2
+],
+[
+42,
+55,
+[
+1,
+1
+],
+{
+"(1, False)":12,
+"(2, True)":2
+},
+null,
+2
+],
+[
+30,
+55,
+[
+1,
+1
+],
+{
+"(1, False)":12,
+"(2, True)":2
+},
+null,
+4
+],
+[
+42,
+55,
+[
+1,
+1
+],
+{
+"(1, False)":12,
+"(2, True)":2
+},
+null,
+2
+],
+[
+30,
+55,
+[
+1,
+1
+],
+{
+"(1, False)":12,
+"(2, True)":2
+},
+null,
+4
+],
+[
+40,
+55,
+[
+1,
+1
+],
+{
+"(1, False)":12,
+"(2, False)":12,
+"(2, True)":2
+},
+[
+2,
+0,
+0
+],
+2
+],
+[
+40,
+55,
+[
+1,
+1
+],
+{
+"(1, False)":12,
+"(2, False)":12,
+"(2, True)":2
+},
+[
+2,
+0,
+0
+],
+2
+],
+[
+42,
+55,
+[
+1,
+1
+],
+{
+"(1, False)":12,
+"(2, True)":2
+},
+null,
+2
+],
+[
+30,
+55,
+[
+1,
+1
+],
+{
+"(1, False)":12,
+"(2, True)":2
+},
+null,
+4
+],
+[
+36,
+55,
+[
+1,
+1
+],
+{
+"(1, False)":12,
+"(2, False)":6,
+"(2, True)":2
+},
+[
+2,
+0,
+0
+],
+4
+],
+[
+40,
+55,
+[
+1,
+1
+],
+{
+"(1, False)":12,
+"(2, False)":12,
+"(2, True)":2
+},
+[
+2,
+0,
+0
+],
+2
+],
+[
+42,
+55,
+[
+1,
+1
+],
+{
+"(1, False)":12,
+"(2, True)":2
+},
+null,
+2
+],
+[
+36,
+55,
+[
+1,
+1
+],
+{
+"(1, False)":12,
+"(2, False)":6,
+"(2, True)":2
+},
+[
+2,
+0,
+0
+],
+4
+],
+[
+36,
+55,
+[
+1,
+1
+],
+{
+"(1, False)":12,
+"(2, False)":6,
+"(2, True)":2
+},
+[
+2,
+0,
+0
+],
+4
+],
+[
+42,
+55,
+[
+1,
+1
+],
+{
+"(1, False)":12,
+"(2, True)":2
+},
+null,
+2
+],
+[
+42,
+55,
+[
+1,
+1
+],
+{
+"(1, False)":12,
+"(2, True)":2
+},
+null,
+2
+],
+[
+36,
+55,
+[
+1,
+1
+],
+{
+"(1, False)":12,
+"(2, False)":6,
+"(2, True)":2
+},
+[
+2,
+0,
+0
+],
+4
+],
+[
+42,
+55,
+[
+1,
+1
+],
+{
+"(1, False)":12,
+"(2, True)":2
+},
+null,
+2
+],
+[
+42,
+55,
+[
+1,
+1
+],
+{
+"(1, False)":12,
+"(2, True)":2
+},
+null,
+2
+],
+[
+42,
+55,
+[
+1,
+1
+],
+{
+"(1, False)":12,
+"(2, True)":2
+},
+null,
+2
+],
+[
+36,
+55,
+[
+1,
+1
+],
+{
+"(1, False)":12,
+"(2, False)":6,
+"(2, True)":2
+},
+[
+2,
+0,
+0
+],
+4
+],
+[
+42,
+55,
+[
+1,
+1
+],
+{
+"(1, False)":12,
+"(2, True)":2
+},
+null,
+2
+],
+[
+28,
+55,
+[
+1,
+1
+],
+{
+"(1, False)":12,
+"(2, True)":2
+},
+null,
+4
+],
+[
+26,
+55,
+[
+1,
+1
+],
+{
+"(1, False)":12,
+"(2, False)":12,
+"(2, True)":2
+},
+[
+2,
+0,
+0
+],
+4
+],
+[
+28,
+55,
+[
+1,
+1
+],
+{
+"(1, False)":12,
+"(2, True)":2
+},
+null,
+4
+]
+]
+}
+},
+"(2, 0, 0)":{
+"monomials":{
+"fixed 1 two":5,
+"fixed 2 two":5,
+"tuned 2 two":7,
+"tuned 2 one":4
+},
+"D, H, d, L":[
+6,
+6,
+9,
+9
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+33,
+{
+"all":512,
+"an extra pair is massless":96,
+"proton":220,
+"no down":152,
+"passes":40,
+"no up":4
+}
+],
+"Z2 with hidden charged vevs":[
+57,
+{
+"all":1024,
+"an extra pair is massless":208,
+"proton":444,
+"no down":320,
+"extra U(1) left":8,
+"passes":40,
+"no up":4
+}
+],
+"Z2, all tori":{
+"tori":63,
+"first test passed":{
+"passes":63
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[
+[
+22,
+63,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":4
+},
+null,
+0
+],
+[
+22,
+63,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":4
+},
+null,
+0
+],
+[
+22,
+63,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":4
+},
+null,
+0
+],
+[
+22,
+63,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":4
+},
+null,
+0
+],
+[
+20,
+63,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":4,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+20,
+63,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":6,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+2
+],
+[
+20,
+63,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":4,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+20,
+63,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":4,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+20,
+63,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":6,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+2
+],
+[
+20,
+63,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":4,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+0
+]
+]
+},
+"one-family top, exotics heavy":{
+"rows":12,
+"complete":true,
+"maximal sets":0,
+"good sets":0
+},
+"tuned light Higgs with its own one-family top":{
+"rows":8,
+"complete":true,
+"maximal sets":0
+}
+},
+"(2, 1, 0)":{
+"monomials":{
+"fixed 1 two":4,
+"fixed 2 two":4,
+"fixed 2 one":3,
+"tuned 2 two":8
+},
+"D, H, d, L":[
+3,
+3,
+6,
+6
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+44,
+{
+"all":1024,
+"an extra pair is massless":176,
+"proton":380,
+"no down":332,
+"not D-flat":32,
+"no up":88,
+"extra U(1) left":8,
+"passes":8
+}
+],
+"Z2 with hidden charged vevs":[
+48,
+{
+"all":2048,
+"an extra pair is massless":352,
+"proton":734,
+"no down":696,
+"no up":176,
+"extra U(1) left":16,
+"not D-flat":66,
+"passes":8
+}
+],
+"Z2, all tori":{
+"tori":65,
+"first test passed":{
+"passes":65
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[
+[
+28,
+65,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+0
+],
+[
+28,
+65,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+0
+],
+[
+28,
+65,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+0
+],
+[
+28,
+65,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+0
+]
+]
+}
+},
+"(2, 2, 0)":{
+"monomials":{
+"fixed 1 two":5,
+"fixed 2 two":5,
+"tuned 2 two":4
+},
+"D, H, d, L":[
+4,
+4,
+7,
+7
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+59,
+{
+"all":1024,
+"an extra pair is massless":184,
+"proton":397,
+"no down":364,
+"extra U(1) left":8,
+"passes":16,
+"not D-flat":15,
+"no up":40
+}
+],
+"Z2 with hidden charged vevs":[
+59,
+{
+"all":1024,
+"an extra pair is massless":184,
+"proton":397,
+"no down":364,
+"extra U(1) left":8,
+"passes":16,
+"not D-flat":15,
+"no up":40
+}
+],
+"Z2, all tori":{
+"tori":65,
+"first test passed":{
+"passes":65
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[
+[
+32,
+65,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":8
+},
+null,
+0
+],
+[
+34,
+65,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":8
+},
+null,
+1
+],
+[
+34,
+65,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":8
+},
+null,
+1
+],
+[
+28,
+65,
+[
+1,
+1
+],
+{
+"(1, False)":2
+},
+null,
+1
+],
+[
+38,
+65,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+1
+],
+[
+38,
+65,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+1
+],
+[
+28,
+65,
+[
+1,
+1
+],
+{
+"(1, False)":2
+},
+null,
+1
+],
+[
+38,
+65,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+1
+],
+[
+38,
+65,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+1
+],
+[
+32,
+65,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":8
+},
+null,
+0
+],
+[
+34,
+65,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":8
+},
+null,
+1
+],
+[
+34,
+65,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":8
+},
+null,
+1
+],
+[
+38,
+65,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+1
+],
+[
+38,
+65,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+1
+],
+[
+38,
+65,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+1
+],
+[
+38,
+65,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+1
+]
+]
+}
+},
+"(2, 3, 0)":{
+"monomials":{
+"fixed 1 two":4,
+"fixed 2 two":4,
+"tuned 2 one":8,
+"tuned 2 two":12
+},
+"D, H, d, L":[
+4,
+4,
+7,
+7
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+51,
+{
+"all":512,
+"an extra pair is massless":32,
+"proton":216,
+"no down":202,
+"passes":8,
+"extra U(1) left":8,
+"no up":28,
+"not D-flat":18
+}
+],
+"Z2 with hidden charged vevs":[
+55,
+{
+"all":1024,
+"an extra pair is massless":64,
+"proton":394,
+"no down":452,
+"extra U(1) left":8,
+"no up":56,
+"not D-flat":42,
+"passes":8
+}
+],
+"Z2, all tori":{
+"tori":65,
+"first test passed":{
+"passes":65
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[
+[
+32,
+65,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":8,
+"(2, True)":4
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+32,
+65,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":8,
+"(2, True)":4
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+32,
+65,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":8,
+"(2, True)":4
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+32,
+65,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":8,
+"(2, True)":4
+},
+[
+2,
+2,
+2
+],
+1
+]
+]
+},
+"one-family top, exotics heavy":{
+"rows":4,
+"complete":false,
+"maximal sets":0,
+"good sets":0
+},
+"tuned light Higgs with its own one-family top":{
+"rows":4,
+"complete":false,
+"maximal sets":0
+}
+},
+"(2, 4, 0)":{
+"monomials":{
+"fixed 1 two":4,
+"fixed 2 two":4,
+"fixed 2 one":6,
+"tuned 2 two":12
+},
+"D, H, d, L":[
+5,
+5,
+8,
+8
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+26,
+{
+"all":256,
+"an extra pair is massless":56,
+"proton":114,
+"no down":68,
+"not D-flat":8,
+"no up":2,
+"passes":8
+}
+],
+"Z2 with hidden charged vevs":[
+48,
+{
+"all":2048,
+"an extra pair is massless":400,
+"proton":864,
+"no down":656,
+"extra U(1) left":62,
+"not D-flat":32,
+"passes":10,
+"no up":24
+}
+],
+"Z2, all tori":{
+"tori":67,
+"first test passed":{
+"passes":67
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[
+[
+17,
+67,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":4
+},
+null,
+0
+],
+[
+17,
+67,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":4
+},
+null,
+0
+],
+[
+17,
+67,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":4
+},
+null,
+0
+],
+[
+17,
+67,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":4
+},
+null,
+0
+]
+]
+}
+},
+"(2, 5, 0)":{
+"monomials":{
+"fixed 1 two":3,
+"fixed 2 two":3,
+"tuned 0 two":3,
+"tuned 1 two":3,
+"tuned 2 two":15,
+"tuned 2 one":3
+},
+"D, H, d, L":[
+3,
+3,
+6,
+6
+],
+"Q, u, e":[
+4,
+4,
+4
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+45,
+{
+"all":512,
+"an extra pair is massless":96,
+"proton":176,
+"no down":168,
+"no up":52,
+"passes":18,
+"not D-flat":2
+}
+],
+"Z2 with hidden charged vevs":[
+49,
+{
+"all":1024,
+"an extra pair is massless":184,
+"proton":362,
+"no down":360,
+"no up":84,
+"passes":18,
+"not D-flat":16
+}
+],
+"Z2, all tori":{
+"tori":68,
+"first test passed":{
+"passes":68
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[
+[
+30,
+68,
+[
+1,
+1
+],
+{
+"(0, False)":6,
+"(1, False)":4,
+"(2, False)":18,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+30,
+68,
+[
+1,
+1
+],
+{
+"(0, False)":6,
+"(1, False)":4,
+"(2, False)":18,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+26,
+68,
+[
+1,
+1
+],
+{
+"(1, False)":4
+},
+null,
+0
+],
+[
+26,
+68,
+[
+1,
+1
+],
+{
+"(1, False)":4
+},
+null,
+0
+],
+[
+26,
+68,
+[
+1,
+1
+],
+{
+"(1, False)":4
+},
+null,
+0
+],
+[
+26,
+68,
+[
+1,
+1
+],
+{
+"(1, False)":4
+},
+null,
+0
+],
+[
+26,
+68,
+[
+1,
+1
+],
+{
+"(1, False)":4
+},
+null,
+0
+],
+[
+26,
+68,
+[
+1,
+1
+],
+{
+"(1, False)":4
+},
+null,
+0
+],
+[
+30,
+68,
+[
+1,
+1
+],
+{
+"(0, False)":6,
+"(1, False)":4,
+"(2, False)":18,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+0
+]
+]
+},
+"one-family top, exotics heavy":{
+"rows":0,
+"complete":true,
+"maximal sets":0,
+"good sets":0
+}
+},
+"(2, 6, 0)":{
+"monomials":{
+"fixed 1 two":3,
+"fixed 2 two":3,
+"tuned 2 two":9,
+"tuned 2 one":6
+},
+"D, H, d, L":[
+4,
+4,
+7,
+7
+],
+"Q, u, e":[
+4,
+4,
+4
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+14,
+{
+"all":128,
+"an extra pair is massless":18,
+"proton":46,
+"no down":51,
+"not D-flat":6,
+"no up":7
+}
+],
+"Z2 with hidden charged vevs":[
+50,
+{
+"all":2048,
+"an extra pair is massless":288,
+"proton":736,
+"no down":816,
+"not D-flat":96,
+"no up":112
+}
+],
+"Z3, generic torus":{
+"all":59049,
+"an extra pair is massless":28674,
+"proton":3483,
+"no up":23652,
+"no down":2916,
+"extra U(1) left":324
+},
+"Z2, all tori":{
+"tori":63,
+"first test passed":{
+"not D-flat":63
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[]
+}
+},
+"(2, 7, 0)":{
+"monomials":{
+"fixed 1 one":18,
+"fixed 2 one":18,
+"tuned 2 one":54
+},
+"D, H, d, L":[
+3,
+4,
+6,
+7
+],
+"Q, u, e":[
+3,
+3,
+5
+],
+"D d = H L":false,
+"Q = u = e":false,
+"Z2, generic torus: neutral fields, outcomes":[
+48,
+{
+"all":2048,
+"an extra pair is massless":582,
+"proton":395,
+"no down":396,
+"no up":520,
+"more Higgs pairs":9,
+"extra U(1) left":16,
+"no lepton":130
+}
+],
+"Z2 with hidden charged vevs":[
+48,
+{
+"all":2048,
+"an extra pair is massless":582,
+"proton":395,
+"no down":396,
+"no up":520,
+"more Higgs pairs":9,
+"extra U(1) left":16,
+"no lepton":130
+}
+],
+"Z3, generic torus":{
+"all":59049,
+"an extra pair is massless":36018,
+"proton":1585,
+"more Higgs pairs":1934,
+"no up":16776,
+"extra U(1) left":20,
+"no lepton":1408,
+"no down":1308
+},
+"Z2, all tori":{
+"tori":71,
+"first test passed":{
+"extra U(1) left":71
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[]
+}
+},
+"(2, 8, 0)":{
+"monomials":{
+"fixed 1 one":6,
+"fixed 2 one":6,
+"tuned 0 one":6,
+"tuned 1 one":6,
+"tuned 2 one":63
+},
+"D, H, d, L":[
+3,
+3,
+6,
+6
+],
+"Q, u, e":[
+4,
+4,
+6
+],
+"D d = H L":false,
+"Q = u = e":false,
+"Z2, generic torus: neutral fields, outcomes":[
+39,
+{
+"all":1024,
+"an extra pair is massless":238,
+"proton":214,
+"no up":306,
+"no down":183,
+"no lepton":65,
+"more Higgs pairs":16,
+"extra U(1) left":2
+}
+],
+"Z2 with hidden charged vevs":[
+39,
+{
+"all":1024,
+"an extra pair is massless":238,
+"proton":214,
+"no up":306,
+"no down":183,
+"no lepton":65,
+"more Higgs pairs":16,
+"extra U(1) left":2
+}
+],
+"Z3, generic torus":{
+"all":59049,
+"an extra pair is massless":36036,
+"proton":595,
+"no down":3200,
+"more Higgs pairs":1742,
+"no up":16966,
+"no lepton":506,
+"extra U(1) left":4
+},
+"Z2, all tori":{
+"tori":71,
+"first test passed":{
+"extra U(1) left":71
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[]
+}
+},
+"(2, 8, 1)":{
+"monomials":{},
+"D, H, d, L":[
+4,
+3,
+7,
+6
+],
+"Q, u, e":[
+3,
+3,
+5
+],
+"D d = H L":false,
+"Q = u = e":false,
+"Z2, generic torus: neutral fields, outcomes":[
+41,
+{
+"all":1024,
+"an extra pair is massless":272,
+"proton":253,
+"no up":296,
+"no down":168,
+"more Higgs pairs":19,
+"extra U(1) left":16
+}
+],
+"Z2 with hidden charged vevs":[
+41,
+{
+"all":1024,
+"an extra pair is massless":272,
+"proton":253,
+"no up":296,
+"no down":168,
+"more Higgs pairs":19,
+"extra U(1) left":16
+}
+],
+"Z3, generic torus":{
+"all":59049,
+"an extra pair is massless":35508,
+"proton":757,
+"no down":3792,
+"more Higgs pairs":1916,
+"extra U(1) left":20,
+"no up":17056
+}
+},
+"(3, 0, 0)":{
+"monomials":{
+"fixed 1 two":4,
+"fixed 2 two":4,
+"fixed 2 one":3,
+"tuned 2 two":4
+},
+"D, H, d, L":[
+3,
+3,
+6,
+6
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+44,
+{
+"all":1024,
+"an extra pair is massless":176,
+"proton":380,
+"no down":332,
+"no up":88,
+"not D-flat":32,
+"extra U(1) left":8,
+"passes":8
+}
+],
+"Z2 with hidden charged vevs":[
+48,
+{
+"all":2048,
+"an extra pair is massless":352,
+"proton":734,
+"no down":696,
+"no up":176,
+"not D-flat":66,
+"extra U(1) left":16,
+"passes":8
+}
+],
+"Z2, all tori":{
+"tori":62,
+"first test passed":{
+"passes":62
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[
+[
+28,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+0
+],
+[
+28,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+0
+],
+[
+28,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+0
+],
+[
+28,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+0
+]
+]
+}
+},
+"(3, 1, 0)":{
+"monomials":{
+"fixed 1 two":4,
+"fixed 2 two":4,
+"tuned 2 two":8,
+"tuned 2 one":7
+},
+"D, H, d, L":[
+4,
+4,
+7,
+7
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+51,
+{
+"all":512,
+"an extra pair is massless":32,
+"proton":216,
+"no down":202,
+"passes":8,
+"not D-flat":18,
+"no up":28,
+"extra U(1) left":8
+}
+],
+"Z2 with hidden charged vevs":[
+55,
+{
+"all":1024,
+"an extra pair is massless":64,
+"proton":394,
+"no down":452,
+"not D-flat":42,
+"no up":56,
+"passes":8,
+"extra U(1) left":8
+}
+],
+"Z2, all tori":{
+"tori":62,
+"first test passed":{
+"passes":62
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[
+[
+32,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":8,
+"(2, True)":7
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+32,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":8,
+"(2, True)":3
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+32,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":8,
+"(2, True)":7
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+32,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":8,
+"(2, True)":3
+},
+[
+2,
+2,
+2
+],
+1
+]
+]
+},
+"tuned light Higgs with its own one-family top":{
+"rows":2,
+"complete":false,
+"maximal sets":0
+}
+},
+"(3, 2, 0)":{
+"monomials":{
+"fixed 1 two":5,
+"fixed 2 two":5,
+"tuned 2 two":4
+},
+"D, H, d, L":[
+4,
+4,
+7,
+7
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+59,
+{
+"all":1024,
+"an extra pair is massless":184,
+"proton":397,
+"extra U(1) left":8,
+"no down":364,
+"not D-flat":15,
+"no up":40,
+"passes":16
+}
+],
+"Z2 with hidden charged vevs":[
+59,
+{
+"all":1024,
+"an extra pair is massless":184,
+"proton":397,
+"extra U(1) left":8,
+"no down":364,
+"not D-flat":15,
+"no up":40,
+"passes":16
+}
+],
+"Z2, all tori":{
+"tori":62,
+"first test passed":{
+"passes":62
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[
+[
+34,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":8
+},
+null,
+1
+],
+[
+34,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":8
+},
+null,
+1
+],
+[
+38,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+0
+],
+[
+38,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+0
+],
+[
+32,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":8
+},
+null,
+0
+],
+[
+38,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+0
+],
+[
+38,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+0
+],
+[
+38,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+0
+],
+[
+38,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+0
+],
+[
+34,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":8
+},
+null,
+1
+],
+[
+34,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":8
+},
+null,
+1
+],
+[
+32,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":8
+},
+null,
+0
+],
+[
+38,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+0
+],
+[
+38,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+0
+],
+[
+28,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":2
+},
+null,
+0
+],
+[
+28,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":2
+},
+null,
+0
+]
+]
+}
+},
+"(3, 3, 0)":{
+"monomials":{
+"fixed 2 one":3
+},
+"D, H, d, L":[
+8,
+8,
+11,
+11
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+33,
+{
+"all":512,
+"an extra pair is massless":92,
+"proton":260,
+"no down":140,
+"not D-flat":18,
+"no up":2
+}
+],
+"Z2 with hidden charged vevs":[
+37,
+{
+"all":1024,
+"an extra pair is massless":228,
+"proton":408,
+"no up":2,
+"no down":340,
+"not D-flat":46
+}
+],
+"Z3, generic torus":{
+"all":59049,
+"an extra pair is massless":32646,
+"proton":2811,
+"no up":16638,
+"no down":6462,
+"no lepton":216,
+"not D-flat":276
+}
+},
+"(3, 4, 0)":{
+"monomials":{
+"fixed 1 two":5,
+"fixed 2 two":5
+},
+"D, H, d, L":[
+5,
+5,
+8,
+8
+],
+"Q, u, e":[
+4,
+4,
+4
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+31,
+{
+"all":512,
+"an extra pair is massless":80,
+"proton":212,
+"no down":184,
+"not D-flat":32,
+"no up":4
+}
+],
+"Z2 with hidden charged vevs":[
+59,
+{
+"all":1024,
+"an extra pair is massless":168,
+"proton":356,
+"no down":448,
+"not D-flat":48,
+"no up":4
+}
+],
+"Z3, generic torus":{
+"all":59049,
+"an extra pair is massless":33768,
+"proton":3465,
+"no down":2448,
+"no up":17928,
+"passes":160,
+"extra U(1) left":416,
+"not D-flat":864
+},
+"Z2, all tori":{
+"tori":66,
+"first test passed":{
+"not D-flat":66
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[]
+}
+},
+"(3, 5, 0)":{
+"monomials":{
+"fixed 2 one":3
+},
+"D, H, d, L":[
+8,
+8,
+11,
+11
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+33,
+{
+"all":512,
+"an extra pair is massless":92,
+"proton":260,
+"no down":140,
+"not D-flat":18,
+"no up":2
+}
+],
+"Z2 with hidden charged vevs":[
+37,
+{
+"all":1024,
+"an extra pair is massless":228,
+"proton":408,
+"no down":340,
+"not D-flat":46,
+"no up":2
+}
+],
+"Z3, generic torus":{
+"all":59049,
+"an extra pair is massless":32646,
+"proton":2811,
+"no up":16638,
+"no down":6462,
+"not D-flat":276,
+"no lepton":216
+}
+},
+"(3, 6, 0)":{
+"monomials":{
+"fixed 2 one":9,
+"fixed 2 two":10,
+"fixed 1 two":4,
+"tuned 2 two":7
+},
+"D, H, d, L":[
+6,
+6,
+9,
+9
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+53,
+{
+"all":512,
+"an extra pair is massless":104,
+"proton":230,
+"no down":144,
+"passes":20,
+"no up":2,
+"extra U(1) left":12
+}
+],
+"Z2 with hidden charged vevs":[
+57,
+{
+"all":1024,
+"an extra pair is massless":228,
+"proton":422,
+"no down":324,
+"extra U(1) left":23,
+"not D-flat":6,
+"passes":19,
+"no up":2
+}
+],
+"Z2, all tori":{
+"tori":64,
+"first test passed":{
+"passes":64
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[
+[
+30,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+3
+],
+[
+30,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+3
+],
+[
+30,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+3
+],
+[
+26,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":2
+},
+null,
+1
+],
+[
+34,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":14,
+"(2, True)":9
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+34,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":14,
+"(2, True)":9
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+36,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":24,
+"(2, True)":9
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+36,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":24,
+"(2, True)":9
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+34,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":14,
+"(2, True)":9
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+36,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":24,
+"(2, True)":9
+},
+[
+2,
+2,
+2
+],
+0
+]
+]
+},
+"one-family top, exotics heavy":{
+"rows":18,
+"complete":false,
+"maximal sets":82,
+"good sets":54
+}
+},
+"(3, 7, 0)":{
+"monomials":{
+"fixed 2 one":3,
+"tuned 2 two":12
+},
+"D, H, d, L":[
+2,
+2,
+5,
+5
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+39,
+{
+"all":512,
+"an extra pair is massless":32,
+"proton":188,
+"no down":164,
+"no up":112,
+"extra U(1) left":8,
+"passes":8
+}
+],
+"Z2 with hidden charged vevs":[
+43,
+{
+"all":1024,
+"an extra pair is massless":64,
+"proton":376,
+"no down":328,
+"no up":224,
+"passes":8,
+"not D-flat":16,
+"extra U(1) left":8
+}
+],
+"one-family top, exotics heavy":{
+"rows":4,
+"complete":true,
+"maximal sets":0,
+"good sets":0
+},
+"step 1":[
+{
+"vevs":32,
+"tori":50,
+"top monomials":0,
+"top monomials with two families":12,
+"sets":[],
+"cuts":96,
+"light coloured pairs, sets":{}
+},
+{
+"vevs":20,
+"tori":63,
+"top monomials":3,
+"top monomials with two families":9,
+"sets":[
+[
+[
+0,
+3,
+5,
+9,
+12,
+14,
+16,
+17,
+18,
+20,
+22,
+23,
+36,
+37,
+38
+],
+{
+"rank":9,
+"top":2,
+"D d":[
+1,
+2
+]
+}
+]
+],
+"cuts":64,
+"light coloured pairs, sets":{
+"1":1
+}
+},
+{
+"vevs":20,
+"tori":63,
+"top monomials":3,
+"top monomials with two families":9,
+"sets":[
+[
+[
+0,
+3,
+5,
+8,
+13,
+14,
+16,
+17,
+18,
+20,
+22,
+23,
+30,
+32,
+34
+],
+{
+"rank":9,
+"top":2,
+"D d":[
+1,
+2
+]
+}
+]
+],
+"cuts":64,
+"light coloured pairs, sets":{
+"1":1
+}
+},
+{
+"vevs":20,
+"tori":63,
+"top monomials":3,
+"top monomials with two families":9,
+"sets":[
+[
+[
+0,
+2,
+5,
+9,
+13,
+14,
+16,
+17,
+18,
+20,
+22,
+23,
+31,
+33,
+35
+],
+{
+"rank":9,
+"top":2,
+"D d":[
+1,
+2
+]
+}
+]
+],
+"cuts":65,
+"light coloured pairs, sets":{
+"1":1
+}
+},
+{
+"vevs":20,
+"tori":63,
+"top monomials":3,
+"top monomials with two families":9,
+"sets":[
+[
+[
+0,
+3,
+4,
+9,
+13,
+14,
+16,
+17,
+18,
+20,
+22,
+23,
+27,
+28,
+29
+],
+{
+"rank":9,
+"top":2,
+"D d":[
+1,
+2
+]
+}
+]
+],
+"cuts":65,
+"light coloured pairs, sets":{
+"1":1
+}
+}
+]
+},
+"(3, 8, 0)":{
+"monomials":{
+"fixed 2 one":3,
+"tuned 2 two":12
+},
+"D, H, d, L":[
+2,
+2,
+5,
+5
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+39,
+{
+"all":512,
+"an extra pair is massless":32,
+"proton":188,
+"no down":164,
+"no up":112,
+"extra U(1) left":8,
+"passes":8
+}
+],
+"Z2 with hidden charged vevs":[
+43,
+{
+"all":1024,
+"an extra pair is massless":64,
+"proton":376,
+"no up":224,
+"no down":328,
+"extra U(1) left":8,
+"passes":8,
+"not D-flat":16
+}
+],
+"one-family top, exotics heavy":{
+"rows":4,
+"complete":true,
+"maximal sets":0,
+"good sets":0
+},
+"step 1":[
+{
+"vevs":32,
+"tori":50,
+"top monomials":0,
+"top monomials with two families":12,
+"sets":[],
+"cuts":96,
+"light coloured pairs, sets":{}
+},
+{
+"vevs":20,
+"tori":63,
+"top monomials":3,
+"top monomials with two families":9,
+"sets":[
+[
+[
+1,
+2,
+3,
+14,
+20,
+21,
+24,
+29,
+31,
+32,
+33,
+34,
+35,
+36,
+38
+],
+{
+"rank":9,
+"top":2,
+"D d":[
+1,
+2
+]
+}
+]
+],
+"cuts":66,
+"light coloured pairs, sets":{
+"1":1
+}
+},
+{
+"vevs":20,
+"tori":63,
+"top monomials":3,
+"top monomials with two families":9,
+"sets":[
+[
+[
+4,
+5,
+6,
+15,
+20,
+21,
+24,
+29,
+31,
+32,
+33,
+34,
+36,
+37,
+38
+],
+{
+"rank":9,
+"top":2,
+"D d":[
+1,
+2
+]
+}
+]
+],
+"cuts":65,
+"light coloured pairs, sets":{
+"1":1
+}
+},
+{
+"vevs":20,
+"tori":63,
+"top monomials":3,
+"top monomials with two families":9,
+"sets":[
+[
+[
+7,
+8,
+9,
+18,
+20,
+21,
+24,
+29,
+31,
+32,
+33,
+34,
+35,
+37,
+38
+],
+{
+"rank":9,
+"top":2,
+"D d":[
+1,
+2
+]
+}
+]
+],
+"cuts":65,
+"light coloured pairs, sets":{
+"1":1
+}
+},
+{
+"vevs":20,
+"tori":63,
+"top monomials":3,
+"top monomials with two families":9,
+"sets":[
+[
+[
+10,
+11,
+12,
+20,
+21,
+24,
+27,
+29,
+31,
+32,
+33,
+34,
+35,
+36,
+37
+],
+{
+"rank":9,
+"top":2,
+"D d":[
+1,
+2
+]
+}
+]
+],
+"cuts":65,
+"light coloured pairs, sets":{
+"1":1
+}
+}
+]
+},
+"(3, 9, 0)":{
+"monomials":{
+"fixed 2 one":3,
+"fixed 1 two":9,
+"fixed 2 two":9
+},
+"D, H, d, L":[
+6,
+6,
+9,
+9
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+69,
+{
+"all":1024,
+"an extra pair is massless":176,
+"proton":385,
+"no down":386,
+"extra U(1) left":12,
+"no up":32,
+"passes":30,
+"not D-flat":3
+}
+],
+"Z2 with hidden charged vevs":[
+69,
+{
+"all":1024,
+"an extra pair is massless":176,
+"proton":385,
+"no down":386,
+"extra U(1) left":12,
+"no up":32,
+"passes":30,
+"not D-flat":3
+}
+]
+},
+"(3, 10, 0)":{
+"monomials":{
+"tuned 2 one":8,
+"tuned 2 two":17
+},
+"D, H, d, L":[
+8,
+8,
+11,
+11
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+55,
+{
+"all":512,
+"an extra pair is massless":148,
+"proton":182,
+"no down":156,
+"passes":18,
+"not D-flat":6,
+"no up":2
+}
+],
+"Z2 with hidden charged vevs":[
+67,
+{
+"all":1024,
+"an extra pair is massless":228,
+"proton":434,
+"extra U(1) left":12,
+"no down":324,
+"passes":21,
+"no up":2,
+"not D-flat":3
+}
+],
+"one-family top, exotics heavy":{
+"rows":12,
+"complete":false,
+"maximal sets":40,
+"good sets":0
+}
+},
+"(3, 11, 0)":{
+"monomials":{
+"fixed 1 one":8,
+"fixed 2 one":8,
+"tuned 2 one":8
+},
+"D, H, d, L":[
+3,
+4,
+6,
+7
+],
+"Q, u, e":[
+3,
+3,
+5
+],
+"D d = H L":false,
+"Q = u = e":false,
+"Z2, generic torus: neutral fields, outcomes":[
+48,
+{
+"all":2048,
+"an extra pair is massless":580,
+"proton":424,
+"no up":504,
+"extra U(1) left":16,
+"more Higgs pairs":40,
+"no down":344,
+"no lepton":140
+}
+],
+"Z2 with hidden charged vevs":[
+48,
+{
+"all":2048,
+"an extra pair is massless":580,
+"proton":424,
+"no up":504,
+"extra U(1) left":16,
+"more Higgs pairs":40,
+"no down":344,
+"no lepton":140
+}
+],
+"Z3, generic torus":{
+"all":59049,
+"an extra pair is massless":35954,
+"proton":693,
+"extra U(1) left":20,
+"no down":3818,
+"no up":16072,
+"more Higgs pairs":1848,
+"no lepton":644
+},
+"Z2, all tori":{
+"tori":64,
+"first test passed":{
+"extra U(1) left":64
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[]
+}
+},
+"(3, 12, 0)":{
+"monomials":{
+"fixed 1 one":8,
+"fixed 2 one":8,
+"tuned 2 one":16
+},
+"D, H, d, L":[
+4,
+4,
+7,
+7
+],
+"Q, u, e":[
+3,
+3,
+5
+],
+"D d = H L":false,
+"Q = u = e":false,
+"Z2, generic torus: neutral fields, outcomes":[
+49,
+{
+"all":1024,
+"an extra pair is massless":296,
+"proton":177,
+"no up":278,
+"no down":207,
+"no lepton":61,
+"more Higgs pairs":5
+}
+],
+"Z2 with hidden charged vevs":[
+49,
+{
+"all":1024,
+"an extra pair is massless":296,
+"proton":177,
+"no up":278,
+"no down":207,
+"no lepton":61,
+"more Higgs pairs":5
+}
+],
+"Z3, generic torus":{
+"all":59049,
+"an extra pair is massless":32284,
+"proton":497,
+"no up":20604,
+"more Higgs pairs":942,
+"no down":3912,
+"no lepton":810
+},
+"Z2, all tori":{
+"tori":60,
+"first test passed":{
+"proton":1,
+"not D-flat":59
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[]
+}
+},
+"(3, 12, 1)":{
+"monomials":{
+"fixed 1 one":12,
+"fixed 2 one":12,
+"tuned 2 one":18
+},
+"D, H, d, L":[
+2,
+6,
+5,
+9
+],
+"Q, u, e":[
+3,
+3,
+5
+],
+"D d = H L":false,
+"Q = u = e":false,
+"Z2, generic torus: neutral fields, outcomes":[
+53,
+{
+"all":1024,
+"an extra pair is massless":244,
+"proton":211,
+"no up":283,
+"no lepton":84,
+"no down":177,
+"more Higgs pairs":21,
+"extra U(1) left":4
+}
+],
+"Z2 with hidden charged vevs":[
+53,
+{
+"all":1024,
+"an extra pair is massless":244,
+"proton":211,
+"no up":283,
+"no lepton":84,
+"no down":177,
+"more Higgs pairs":21,
+"extra U(1) left":4
+}
+],
+"Z3, generic torus":{
+"all":59049,
+"an extra pair is massless":27134,
+"proton":757,
+"no up":23374,
+"no down":4428,
+"more Higgs pairs":2532,
+"no lepton":824
+},
+"Z2, all tori":{
+"tori":60,
+"first test passed":{
+"extra U(1) left":60
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[]
+}
+},
+"(3, 13, 0)":{
+"monomials":{
+"fixed 1 one":6,
+"fixed 2 one":6,
+"tuned 2 one":48
+},
+"D, H, d, L":[
+6,
+2,
+9,
+5
+],
+"Q, u, e":[
+3,
+3,
+5
+],
+"D d = H L":false,
+"Q = u = e":false,
+"Z2, generic torus: neutral fields, outcomes":[
+45,
+{
+"all":1024,
+"an extra pair is massless":346,
+"proton":142,
+"no up":304,
+"no down":152,
+"no lepton":80
+}
+],
+"Z2 with hidden charged vevs":[
+45,
+{
+"all":1024,
+"an extra pair is massless":346,
+"proton":142,
+"no up":304,
+"no down":152,
+"no lepton":80
+}
+],
+"Z3, generic torus":{
+"all":59049,
+"an extra pair is massless":35718,
+"proton":493,
+"no up":18508,
+"no down":3718,
+"no lepton":612
+},
+"Z2, all tori":{
+"tori":63,
+"first test passed":{
+"proton":1,
+"not D-flat":62
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[]
+}
+},
+"(3, 13, 1)":{
+"monomials":{
+"fixed 1 one":10,
+"fixed 2 one":10,
+"tuned 2 one":4
+},
+"D, H, d, L":[
+4,
+3,
+7,
+6
+],
+"Q, u, e":[
+3,
+3,
+5
+],
+"D d = H L":false,
+"Q = u = e":false,
+"Z2, generic torus: neutral fields, outcomes":[
+41,
+{
+"all":1024,
+"an extra pair is massless":290,
+"proton":272,
+"more Higgs pairs":12,
+"extra U(1) left":12,
+"no up":284,
+"no down":154
+}
+],
+"Z2 with hidden charged vevs":[
+41,
+{
+"all":1024,
+"an extra pair is massless":290,
+"proton":272,
+"more Higgs pairs":12,
+"extra U(1) left":12,
+"no up":284,
+"no down":154
+}
+],
+"Z3, generic torus":{
+"all":59049,
+"an extra pair is massless":35920,
+"proton":521,
+"extra U(1) left":20,
+"no up":17154,
+"no down":3370,
+"more Higgs pairs":1828,
+"no lepton":236
+},
+"Z2, all tori":{
+"tori":64,
+"first test passed":{
+"extra U(1) left":64
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[]
+}
+},
+"(3, 13, 2)":{
+"monomials":{
+"fixed 1 one":8,
+"fixed 2 one":8,
+"tuned 2 one":61,
+"tuned 0 one":4,
+"tuned 1 one":4
+},
+"D, H, d, L":[
+3,
+3,
+6,
+6
+],
+"Q, u, e":[
+4,
+4,
+6
+],
+"D d = H L":false,
+"Q = u = e":false,
+"Z2, generic torus: neutral fields, outcomes":[
+39,
+{
+"all":1024,
+"an extra pair is massless":236,
+"proton":217,
+"no down":189,
+"no up":293,
+"more Higgs pairs":13,
+"no lepton":70,
+"not D-flat":4,
+"extra U(1) left":2
+}
+],
+"Z2 with hidden charged vevs":[
+39,
+{
+"all":1024,
+"an extra pair is massless":236,
+"proton":217,
+"no down":189,
+"no up":293,
+"more Higgs pairs":13,
+"no lepton":70,
+"not D-flat":4,
+"extra U(1) left":2
+}
+],
+"Z3, generic torus":{
+"all":59049,
+"an extra pair is massless":36002,
+"proton":513,
+"more Higgs pairs":1780,
+"no up":17090,
+"no down":3240,
+"no lepton":420,
+"extra U(1) left":4
+},
+"Z2, all tori":{
+"tori":64,
+"first test passed":{
+"extra U(1) left":64
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[]
+}
+},
+"(3, 14, 0)":{
+"monomials":{
+"fixed 1 one":6,
+"fixed 2 one":6,
+"tuned 2 one":30
+},
+"D, H, d, L":[
+6,
+2,
+9,
+5
+],
+"Q, u, e":[
+3,
+3,
+5
+],
+"D d = H L":false,
+"Q = u = e":false,
+"Z2, generic torus: neutral fields, outcomes":[
+45,
+{
+"all":1024,
+"an extra pair is massless":346,
+"proton":142,
+"no up":304,
+"no down":152,
+"no lepton":80
+}
+],
+"Z2 with hidden charged vevs":[
+45,
+{
+"all":1024,
+"an extra pair is massless":346,
+"proton":142,
+"no up":304,
+"no down":152,
+"no lepton":80
+}
+],
+"Z3, generic torus":{
+"all":59049,
+"an extra pair is massless":35718,
+"proton":493,
+"no up":18508,
+"no down":3718,
+"no lepton":612
+},
+"Z2, all tori":{
+"tori":60,
+"first test passed":{
+"proton":1,
+"not D-flat":59
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[]
+}
+},
+"(3, 14, 1)":{
+"monomials":{
+"fixed 1 one":8,
+"fixed 2 one":8,
+"tuned 0 one":6,
+"tuned 1 one":6,
+"tuned 2 one":45
+},
+"D, H, d, L":[
+3,
+3,
+6,
+6
+],
+"Q, u, e":[
+4,
+4,
+6
+],
+"D d = H L":false,
+"Q = u = e":false,
+"Z2, generic torus: neutral fields, outcomes":[
+39,
+{
+"all":1024,
+"an extra pair is massless":236,
+"proton":217,
+"no up":293,
+"no down":189,
+"more Higgs pairs":13,
+"no lepton":70,
+"not D-flat":4,
+"extra U(1) left":2
+}
+],
+"Z2 with hidden charged vevs":[
+39,
+{
+"all":1024,
+"an extra pair is massless":236,
+"proton":217,
+"no up":293,
+"no down":189,
+"more Higgs pairs":13,
+"no lepton":70,
+"not D-flat":4,
+"extra U(1) left":2
+}
+],
+"Z3, generic torus":{
+"all":59049,
+"an extra pair is massless":36002,
+"proton":513,
+"no up":17090,
+"no down":3240,
+"more Higgs pairs":1780,
+"no lepton":420,
+"extra U(1) left":4
+},
+"Z2, all tori":{
+"tori":64,
+"first test passed":{
+"extra U(1) left":64
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[]
+}
+},
+"(3, 14, 2)":{
+"monomials":{
+"fixed 1 one":10,
+"fixed 2 one":10,
+"tuned 2 one":8
+},
+"D, H, d, L":[
+4,
+3,
+7,
+6
+],
+"Q, u, e":[
+3,
+3,
+5
+],
+"D d = H L":false,
+"Q = u = e":false,
+"Z2, generic torus: neutral fields, outcomes":[
+41,
+{
+"all":1024,
+"an extra pair is massless":290,
+"proton":272,
+"no up":284,
+"no down":154,
+"more Higgs pairs":12,
+"extra U(1) left":12
+}
+],
+"Z2 with hidden charged vevs":[
+41,
+{
+"all":1024,
+"an extra pair is massless":290,
+"proton":272,
+"no up":284,
+"no down":154,
+"more Higgs pairs":12,
+"extra U(1) left":12
+}
+],
+"Z3, generic torus":{
+"all":59049,
+"an extra pair is massless":35920,
+"proton":521,
+"no up":17154,
+"no down":3370,
+"more Higgs pairs":1828,
+"no lepton":236,
+"extra U(1) left":20
+},
+"Z2, all tori":{
+"tori":64,
+"first test passed":{
+"extra U(1) left":64
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[]
+}
+},
+"(3, 15, 0)":{
+"monomials":{
+"fixed 1 one":8,
+"fixed 2 one":8,
+"tuned 2 one":22
+},
+"D, H, d, L":[
+4,
+4,
+7,
+7
+],
+"Q, u, e":[
+3,
+3,
+5
+],
+"D d = H L":false,
+"Q = u = e":false,
+"Z2, generic torus: neutral fields, outcomes":[
+49,
+{
+"all":1024,
+"an extra pair is massless":296,
+"proton":177,
+"no up":278,
+"no down":207,
+"no lepton":61,
+"more Higgs pairs":5
+}
+],
+"Z2 with hidden charged vevs":[
+49,
+{
+"all":1024,
+"an extra pair is massless":296,
+"proton":177,
+"no up":278,
+"no down":207,
+"no lepton":61,
+"more Higgs pairs":5
+}
+],
+"Z3, generic torus":{
+"all":59049,
+"an extra pair is massless":32284,
+"proton":497,
+"no up":20604,
+"no down":3912,
+"more Higgs pairs":942,
+"no lepton":810
+},
+"Z2, all tori":{
+"tori":60,
+"first test passed":{
+"proton":1,
+"not D-flat":59
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[]
+}
+},
+"(3, 15, 1)":{
+"monomials":{
+"fixed 1 one":12,
+"fixed 2 one":12,
+"tuned 2 one":24
+},
+"D, H, d, L":[
+2,
+6,
+5,
+9
+],
+"Q, u, e":[
+3,
+3,
+5
+],
+"D d = H L":false,
+"Q = u = e":false,
+"Z2, generic torus: neutral fields, outcomes":[
+53,
+{
+"all":1024,
+"an extra pair is massless":244,
+"proton":211,
+"no up":283,
+"no down":177,
+"no lepton":84,
+"more Higgs pairs":21,
+"extra U(1) left":4
+}
+],
+"Z2 with hidden charged vevs":[
+53,
+{
+"all":1024,
+"an extra pair is massless":244,
+"proton":211,
+"no up":283,
+"no down":177,
+"no lepton":84,
+"more Higgs pairs":21,
+"extra U(1) left":4
+}
+],
+"Z3, generic torus":{
+"all":59049,
+"an extra pair is massless":27134,
+"proton":757,
+"no up":23374,
+"more Higgs pairs":2532,
+"no down":4428,
+"no lepton":824
+},
+"Z2, all tori":{
+"tori":63,
+"first test passed":{
+"extra U(1) left":63
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[]
+}
+},
+"(3, 16, 0)":{
+"monomials":{
+"fixed 1 two":4,
+"fixed 2 two":10,
+"fixed 2 one":3,
+"tuned 2 two":24,
+"tuned 0 two":1,
+"tuned 1 two":1,
+"tuned 2 one":1
+},
+"D, H, d, L":[
+3,
+3,
+6,
+6
+],
+"Q, u, e":[
+4,
+4,
+4
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+47,
+{
+"all":1024,
+"an extra pair is massless":176,
+"proton":367,
+"no down":348,
+"no up":88,
+"not D-flat":36,
+"passes":3,
+"extra U(1) left":6
+}
+],
+"Z2 with hidden charged vevs":[
+47,
+{
+"all":1024,
+"an extra pair is massless":176,
+"proton":367,
+"no down":348,
+"no up":88,
+"not D-flat":36,
+"passes":3,
+"extra U(1) left":6
+}
+],
+"Z2, all tori":{
+"tori":60,
+"first test passed":{
+"passes":60
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[
+[
+30,
+60,
+[
+1,
+1
+],
+{
+"(0, False)":2,
+"(1, False)":8,
+"(2, False)":20
+},
+null,
+2
+],
+[
+30,
+60,
+[
+1,
+1
+],
+{
+"(0, False)":2,
+"(1, False)":8,
+"(2, False)":20
+},
+null,
+2
+],
+[
+30,
+60,
+[
+1,
+1
+],
+{
+"(0, False)":2,
+"(1, False)":8,
+"(2, False)":20
+},
+null,
+2
+]
+]
+}
+},
+"(3, 17, 0)":{
+"monomials":{
+"fixed 1 two":4,
+"fixed 2 two":4,
+"tuned 2 one":8,
+"tuned 2 two":8
+},
+"D, H, d, L":[
+4,
+4,
+7,
+7
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+57,
+{
+"all":1024,
+"an extra pair is massless":128,
+"proton":437,
+"no down":366,
+"passes":12,
+"no up":52,
+"not D-flat":26,
+"extra U(1) left":3
+}
+],
+"Z2 with hidden charged vevs":[
+57,
+{
+"all":1024,
+"an extra pair is massless":128,
+"proton":437,
+"no down":366,
+"passes":12,
+"no up":52,
+"not D-flat":26,
+"extra U(1) left":3
+}
+],
+"Z2, all tori":{
+"tori":60,
+"first test passed":{
+"passes":60
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[
+[
+36,
+60,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":4,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+36,
+60,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":4,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+36,
+60,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":4,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+36,
+60,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":4,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+26,
+60,
+[
+1,
+1
+],
+{},
+null,
+4
+],
+[
+28,
+60,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":16,
+"(2, True)":8
+},
+[
+2,
+2,
+2
+],
+2
+],
+[
+30,
+60,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":8,
+"(2, True)":4
+},
+[
+2,
+2,
+2
+],
+4
+],
+[
+28,
+60,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":16,
+"(2, True)":8
+},
+[
+2,
+2,
+2
+],
+2
+],
+[
+36,
+60,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":4,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+36,
+60,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":4,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+30,
+60,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":8,
+"(2, True)":4
+},
+[
+2,
+2,
+2
+],
+4
+],
+[
+30,
+60,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":8,
+"(2, True)":4
+},
+[
+2,
+2,
+2
+],
+4
+]
+]
+}
+},
+"(3, 18, 0)":{
+"monomials":{
+"fixed 1 two":4,
+"fixed 2 two":4,
+"tuned 2 one":8,
+"tuned 2 two":11
+},
+"D, H, d, L":[
+4,
+4,
+7,
+7
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+57,
+{
+"all":1024,
+"an extra pair is massless":128,
+"proton":437,
+"no down":366,
+"passes":12,
+"extra U(1) left":3,
+"no up":52,
+"not D-flat":26
+}
+],
+"Z2 with hidden charged vevs":[
+57,
+{
+"all":1024,
+"an extra pair is massless":128,
+"proton":437,
+"no down":366,
+"passes":12,
+"extra U(1) left":3,
+"no up":52,
+"not D-flat":26
+}
+],
+"Z2, all tori":{
+"tori":60,
+"first test passed":{
+"passes":60
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[
+[
+36,
+60,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":14,
+"(2, True)":4
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+36,
+60,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":14,
+"(2, True)":4
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+30,
+60,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":18,
+"(2, True)":6
+},
+[
+2,
+2,
+2
+],
+4
+],
+[
+30,
+60,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":18,
+"(2, True)":6
+},
+[
+2,
+2,
+2
+],
+4
+],
+[
+36,
+60,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":14,
+"(2, True)":4
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+36,
+60,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":14,
+"(2, True)":4
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+36,
+60,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":14,
+"(2, True)":4
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+36,
+60,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":14,
+"(2, True)":4
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+30,
+60,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":18,
+"(2, True)":6
+},
+[
+2,
+2,
+2
+],
+4
+],
+[
+28,
+60,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":12,
+"(2, True)":6
+},
+[
+2,
+2,
+2
+],
+2
+],
+[
+26,
+60,
+[
+1,
+1
+],
+{
+"(2, False)":10,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+4
+],
+[
+28,
+60,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":12,
+"(2, True)":6
+},
+[
+2,
+2,
+2
+],
+2
+]
+]
+}
+},
+"(3, 19, 0)":{
+"monomials":{
+"fixed 2 one":3,
+"fixed 2 two":10,
+"fixed 1 two":4,
+"tuned 2 two":24,
+"tuned 0 two":3,
+"tuned 1 two":3,
+"tuned 2 one":1
+},
+"D, H, d, L":[
+3,
+3,
+6,
+6
+],
+"Q, u, e":[
+4,
+4,
+4
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+47,
+{
+"all":1024,
+"an extra pair is massless":176,
+"proton":367,
+"no down":348,
+"not D-flat":36,
+"extra U(1) left":6,
+"no up":88,
+"passes":3
+}
+],
+"Z2 with hidden charged vevs":[
+47,
+{
+"all":1024,
+"an extra pair is massless":176,
+"proton":367,
+"no down":348,
+"not D-flat":36,
+"extra U(1) left":6,
+"no up":88,
+"passes":3
+}
+],
+"Z2, all tori":{
+"tori":60,
+"first test passed":{
+"passes":60
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[
+[
+30,
+60,
+[
+1,
+1
+],
+{
+"(0, False)":6,
+"(1, False)":8,
+"(2, False)":20
+},
+null,
+2
+],
+[
+30,
+60,
+[
+1,
+1
+],
+{
+"(0, False)":6,
+"(1, False)":8,
+"(2, False)":20
+},
+null,
+2
+],
+[
+30,
+60,
+[
+1,
+1
+],
+{
+"(0, False)":6,
+"(1, False)":8,
+"(2, False)":20
+},
+null,
+2
+]
+]
+}
+},
+"(3, 20, 0)":{
+"monomials":{
+"fixed 1 two":4,
+"fixed 2 two":4,
+"tuned 2 one":4,
+"tuned 2 two":7
+},
+"D, H, d, L":[
+4,
+4,
+7,
+7
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+57,
+{
+"all":1024,
+"an extra pair is massless":128,
+"proton":437,
+"no down":366,
+"passes":12,
+"not D-flat":26,
+"no up":52,
+"extra U(1) left":3
+}
+],
+"Z2 with hidden charged vevs":[
+57,
+{
+"all":1024,
+"an extra pair is massless":128,
+"proton":437,
+"no down":366,
+"passes":12,
+"not D-flat":26,
+"no up":52,
+"extra U(1) left":3
+}
+],
+"Z2, all tori":{
+"tori":59,
+"first test passed":{
+"passes":59
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[
+[
+36,
+59,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":10,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+36,
+59,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":10,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+36,
+59,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":10,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+30,
+59,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":10,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+4
+],
+[
+30,
+59,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":10,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+4
+],
+[
+26,
+59,
+[
+1,
+1
+],
+{
+"(2, False)":10,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+4
+],
+[
+36,
+59,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":10,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+36,
+59,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":10,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+36,
+59,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":10,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+30,
+59,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":10,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+4
+],
+[
+28,
+59,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":4,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+2
+],
+[
+28,
+59,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":4,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+2
+]
+]
+}
+},
+"(3, 21, 0)":{
+"monomials":{
+"fixed 2 one":3,
+"fixed 2 two":10,
+"fixed 1 two":4,
+"tuned 0 two":3,
+"tuned 1 two":3,
+"tuned 2 two":20,
+"tuned 2 one":1
+},
+"D, H, d, L":[
+3,
+3,
+6,
+6
+],
+"Q, u, e":[
+4,
+4,
+4
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+47,
+{
+"all":1024,
+"an extra pair is massless":176,
+"proton":367,
+"not D-flat":36,
+"no up":88,
+"no down":348,
+"extra U(1) left":6,
+"passes":3
+}
+],
+"Z2 with hidden charged vevs":[
+47,
+{
+"all":1024,
+"an extra pair is massless":176,
+"proton":367,
+"not D-flat":36,
+"no up":88,
+"no down":348,
+"extra U(1) left":6,
+"passes":3
+}
+],
+"Z2, all tori":{
+"tori":59,
+"first test passed":{
+"passes":59
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[
+[
+30,
+59,
+[
+1,
+1
+],
+{
+"(0, False)":6,
+"(1, False)":8,
+"(2, False)":28
+},
+null,
+2
+],
+[
+30,
+59,
+[
+1,
+1
+],
+{
+"(0, False)":6,
+"(1, False)":8,
+"(2, False)":28
+},
+null,
+2
+],
+[
+30,
+59,
+[
+1,
+1
+],
+{
+"(0, False)":6,
+"(1, False)":8,
+"(2, False)":28
+},
+null,
+2
+]
+]
+}
+},
+"(3, 22, 0)":{
+"monomials":{
+"fixed 2 one":3,
+"fixed 1 two":9,
+"fixed 2 two":9,
+"tuned 2 two":10
+},
+"D, H, d, L":[
+8,
+8,
+11,
+11
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+67,
+{
+"all":1024,
+"an extra pair is massless":242,
+"proton":406,
+"no down":330,
+"passes":33,
+"no up":1,
+"extra U(1) left":12
+}
+],
+"Z2 with hidden charged vevs":[
+67,
+{
+"all":1024,
+"an extra pair is massless":242,
+"proton":406,
+"no down":330,
+"passes":33,
+"no up":1,
+"extra U(1) left":12
+}
+]
+},
+"(4, 0, 0)":{
+"monomials":{
+"tuned 2 one":4,
+"tuned 2 two":4
+},
+"D, H, d, L":[
+8,
+8,
+11,
+11
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+55,
+{
+"all":512,
+"an extra pair is massless":148,
+"proton":182,
+"no down":156,
+"passes":18,
+"not D-flat":6,
+"no up":2
+}
+],
+"Z2 with hidden charged vevs":[
+67,
+{
+"all":1024,
+"an extra pair is massless":228,
+"proton":434,
+"no down":324,
+"passes":21,
+"no up":2,
+"not D-flat":3,
+"extra U(1) left":12
+}
+],
+"one-family top, exotics heavy":{
+"rows":0,
+"complete":true,
+"maximal sets":0,
+"good sets":0
+}
+},
+"(4, 1, 0)":{
+"monomials":{
+"fixed 2 one":3
+},
+"D, H, d, L":[
+2,
+2,
+5,
+5
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+39,
+{
+"all":512,
+"an extra pair is massless":32,
+"proton":188,
+"no down":164,
+"no up":112,
+"extra U(1) left":8,
+"passes":8
+}
+],
+"Z2 with hidden charged vevs":[
+43,
+{
+"all":1024,
+"an extra pair is massless":64,
+"proton":376,
+"no down":328,
+"no up":224,
+"passes":8,
+"not D-flat":16,
+"extra U(1) left":8
+}
+],
+"one-family top, exotics heavy":{
+"rows":4,
+"complete":true,
+"maximal sets":0,
+"good sets":0
+},
+"step 1":[
+{
+"vevs":32,
+"tori":45,
+"top monomials":0,
+"sets":[],
+"cuts":96,
+"light coloured pairs, sets":{}
+},
+{
+"vevs":20,
+"tori":52,
+"top monomials":3,
+"sets":[
+[
+[
+0,
+2,
+6,
+15,
+16,
+21,
+23,
+26,
+29,
+30,
+31,
+32,
+33,
+34,
+38
+],
+{
+"rank":9,
+"top":2,
+"D d":[
+1,
+2
+]
+}
+]
+],
+"cuts":65,
+"light coloured pairs, sets":{
+"1":1
+}
+},
+{
+"vevs":20,
+"tori":52,
+"top monomials":3,
+"sets":[
+[
+[
+1,
+3,
+7,
+14,
+16,
+21,
+23,
+26,
+29,
+30,
+31,
+32,
+33,
+34,
+37
+],
+{
+"rank":9,
+"top":2,
+"D d":[
+1,
+2
+]
+}
+]
+],
+"cuts":65,
+"light coloured pairs, sets":{
+"1":1
+}
+},
+{
+"vevs":20,
+"tori":52,
+"top monomials":3,
+"sets":[
+[
+[
+4,
+5,
+8,
+14,
+15,
+21,
+23,
+26,
+29,
+30,
+31,
+32,
+33,
+34,
+36
+],
+{
+"rank":9,
+"top":2,
+"D d":[
+1,
+2
+]
+}
+]
+],
+"cuts":64,
+"light coloured pairs, sets":{
+"1":1
+}
+},
+{
+"vevs":20,
+"tori":52,
+"top monomials":3,
+"sets":[
+[
+[
+12,
+13,
+14,
+15,
+16,
+17,
+23,
+26,
+29,
+30,
+31,
+32,
+33,
+34,
+35
+],
+{
+"rank":9,
+"top":2,
+"D d":[
+1,
+2
+]
+}
+]
+],
+"cuts":64,
+"light coloured pairs, sets":{
+"1":1
+}
+}
+]
+},
+"(4, 2, 0)":{
+"monomials":{
+"fixed 1 two":9,
+"fixed 2 two":9,
+"fixed 2 one":3
+},
+"D, H, d, L":[
+6,
+6,
+9,
+9
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+69,
+{
+"all":1024,
+"an extra pair is massless":176,
+"proton":385,
+"no down":386,
+"extra U(1) left":12,
+"not D-flat":3,
+"passes":30,
+"no up":32
+}
+],
+"Z2 with hidden charged vevs":[
+69,
+{
+"all":1024,
+"an extra pair is massless":176,
+"proton":385,
+"no down":386,
+"extra U(1) left":12,
+"not D-flat":3,
+"passes":30,
+"no up":32
+}
+]
+},
+"(4, 3, 0)":{
+"monomials":{
+"fixed 1 two":9,
+"fixed 2 two":9,
+"fixed 2 one":3,
+"tuned 2 two":10
+},
+"D, H, d, L":[
+8,
+8,
+11,
+11
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+67,
+{
+"all":1024,
+"an extra pair is massless":242,
+"proton":406,
+"no down":330,
+"passes":33,
+"extra U(1) left":12,
+"no up":1
+}
+],
+"Z2 with hidden charged vevs":[
+67,
+{
+"all":1024,
+"an extra pair is massless":242,
+"proton":406,
+"no down":330,
+"passes":33,
+"extra U(1) left":12,
+"no up":1
+}
+]
+},
+"(4, 4, 0)":{
+"monomials":{},
+"D, H, d, L":[
+7,
+7,
+10,
+10
+],
+"Q, u, e":[
+4,
+4,
+4
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+61,
+{
+"all":512,
+"an extra pair is massless":116,
+"proton":178,
+"no down":184,
+"not D-flat":30,
+"passes":2,
+"no up":2
+}
+],
+"Z2 with hidden charged vevs":[
+69,
+{
+"all":1024,
+"an extra pair is massless":180,
+"proton":338,
+"no down":456,
+"not D-flat":46,
+"passes":2,
+"no up":2
+}
+]
+},
+"(4, 5, 0)":{
+"monomials":{
+"fixed 2 one":18,
+"fixed 2 two":12
+},
+"D, H, d, L":[
+7,
+7,
+10,
+10
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+52,
+{
+"all":512,
+"an extra pair is massless":114,
+"proton":217,
+"extra U(1) left":5,
+"no down":162,
+"not D-flat":7,
+"passes":6,
+"no up":1
+}
+],
+"Z2 with hidden charged vevs":[
+58,
+{
+"all":2048,
+"an extra pair is massless":456,
+"proton":868,
+"extra U(1) left":38,
+"no down":648,
+"not D-flat":28,
+"passes":6,
+"no up":4
+}
+],
+"one-family top, exotics heavy":{
+"rows":3,
+"complete":true,
+"maximal sets":0,
+"good sets":0
+}
+},
+"(4, 6, 0)":{
+"monomials":{
+"tuned 2 one":24,
+"tuned 2 two":72
+},
+"D, H, d, L":[
+10,
+10,
+13,
+13
+],
+"Q, u, e":[
+4,
+4,
+4
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+62,
+{
+"all":512,
+"an extra pair is massless":90,
+"proton":169,
+"no down":228,
+"passes":24,
+"no up":1
+}
+],
+"Z2 with hidden charged vevs":[
+80,
+{
+"all":2048,
+"an extra pair is massless":360,
+"proton":676,
+"no down":912,
+"extra U(1) left":36,
+"passes":60,
+"no up":4
+}
+]
+},
+"(5, 0, 0)":{
+"monomials":{
+"fixed 1 two":3,
+"fixed 2 two":3,
+"tuned 2 two":6,
+"tuned 2 one":4
+},
+"D, H, d, L":[
+4,
+4,
+7,
+7
+],
+"Q, u, e":[
+4,
+4,
+4
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+14,
+{
+"all":128,
+"an extra pair is massless":18,
+"proton":46,
+"not D-flat":6,
+"no down":51,
+"no up":7
+}
+],
+"Z2 with hidden charged vevs":[
+50,
+{
+"all":2048,
+"an extra pair is massless":288,
+"proton":736,
+"no down":816,
+"not D-flat":96,
+"no up":112
+}
+],
+"Z3, generic torus":{
+"all":59049,
+"an extra pair is massless":28674,
+"proton":3483,
+"no down":2916,
+"no up":23652,
+"extra U(1) left":324
+},
+"Z2, all tori":{
+"tori":60,
+"first test passed":{
+"not D-flat":60
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[]
+}
+},
+"(5, 1, 0)":{
+"monomials":{
+"fixed 2 one":6,
+"fixed 1 two":4,
+"fixed 2 two":4,
+"tuned 2 two":12
+},
+"D, H, d, L":[
+5,
+5,
+8,
+8
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+26,
+{
+"all":256,
+"an extra pair is massless":56,
+"proton":114,
+"no down":68,
+"not D-flat":8,
+"passes":8,
+"no up":2
+}
+],
+"Z2 with hidden charged vevs":[
+48,
+{
+"all":2048,
+"an extra pair is massless":400,
+"proton":864,
+"no down":656,
+"not D-flat":32,
+"extra U(1) left":62,
+"passes":10,
+"no up":24
+}
+],
+"Z2, all tori":{
+"tori":66,
+"first test passed":{
+"passes":66
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[
+[
+17,
+66,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":4
+},
+null,
+0
+],
+[
+17,
+66,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":4
+},
+null,
+0
+],
+[
+17,
+66,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":4
+},
+null,
+0
+],
+[
+17,
+66,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":4
+},
+null,
+0
+]
+]
+}
+},
+"(5, 2, 0)":{
+"monomials":{
+"fixed 1 two":5,
+"fixed 2 two":5
+},
+"D, H, d, L":[
+5,
+5,
+8,
+8
+],
+"Q, u, e":[
+4,
+4,
+4
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+31,
+{
+"all":512,
+"an extra pair is massless":80,
+"proton":212,
+"no down":184,
+"not D-flat":32,
+"no up":4
+}
+],
+"Z2 with hidden charged vevs":[
+59,
+{
+"all":1024,
+"an extra pair is massless":168,
+"proton":356,
+"no down":448,
+"not D-flat":48,
+"no up":4
+}
+],
+"Z3, generic torus":{
+"all":59049,
+"an extra pair is massless":33768,
+"proton":3465,
+"no up":17928,
+"no down":2448,
+"not D-flat":864,
+"extra U(1) left":416,
+"passes":160
+},
+"Z2, all tori":{
+"tori":65,
+"first test passed":{
+"not D-flat":65
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[]
+}
+},
+"(6, 0, 0)":{
+"monomials":{
+"fixed 2 one":18,
+"fixed 2 two":12,
+"tuned 2 two":9
+},
+"D, H, d, L":[
+7,
+7,
+10,
+10
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+52,
+{
+"all":512,
+"an extra pair is massless":114,
+"proton":217,
+"no down":162,
+"not D-flat":7,
+"extra U(1) left":5,
+"passes":6,
+"no up":1
+}
+],
+"Z2 with hidden charged vevs":[
+58,
+{
+"all":2048,
+"an extra pair is massless":456,
+"proton":868,
+"no down":648,
+"not D-flat":28,
+"extra U(1) left":38,
+"passes":6,
+"no up":4
+}
+],
+"one-family top, exotics heavy":{
+"rows":3,
+"complete":true,
+"maximal sets":0,
+"good sets":0
+}
+},
+"(6, 1, 0)":{
+"monomials":{
+"tuned 2 one":10,
+"tuned 2 two":19
+},
+"D, H, d, L":[
+8,
+8,
+11,
+11
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+55,
+{
+"all":512,
+"an extra pair is massless":148,
+"proton":182,
+"no down":156,
+"passes":18,
+"not D-flat":6,
+"no up":2
+}
+],
+"Z2 with hidden charged vevs":[
+67,
+{
+"all":1024,
+"an extra pair is massless":228,
+"proton":434,
+"no down":324,
+"no up":2,
+"extra U(1) left":12,
+"passes":21,
+"not D-flat":3
+}
+]
+},
+"(7, 0, 0)":{
+"monomials":{
+"fixed 2 one":6,
+"fixed 1 two":4,
+"fixed 2 two":4,
+"tuned 2 two":6
+},
+"D, H, d, L":[
+5,
+5,
+8,
+8
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+26,
+{
+"all":256,
+"an extra pair is massless":56,
+"proton":114,
+"no down":68,
+"not D-flat":8,
+"no up":2,
+"passes":8
+}
+],
+"Z2 with hidden charged vevs":[
+48,
+{
+"all":2048,
+"an extra pair is massless":400,
+"proton":864,
+"no down":656,
+"not D-flat":32,
+"extra U(1) left":62,
+"no up":24,
+"passes":10
+}
+],
+"Z2, all tori":{
+"tori":67,
+"first test passed":{
+"passes":67
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[
+[
+17,
+67,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":2
+},
+null,
+0
+],
+[
+17,
+67,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":2
+},
+null,
+0
+],
+[
+17,
+67,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":2
+},
+null,
+0
+],
+[
+17,
+67,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":2
+},
+null,
+0
+]
+]
+}
+},
+"(7, 1, 0)":{
+"monomials":{
+"fixed 1 two":5,
+"fixed 2 two":5
+},
+"D, H, d, L":[
+5,
+5,
+8,
+8
+],
+"Q, u, e":[
+4,
+4,
+4
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+31,
+{
+"all":512,
+"an extra pair is massless":80,
+"proton":212,
+"no down":184,
+"not D-flat":32,
+"no up":4
+}
+],
+"Z2 with hidden charged vevs":[
+59,
+{
+"all":1024,
+"an extra pair is massless":168,
+"proton":356,
+"no down":448,
+"no up":4,
+"not D-flat":48
+}
+],
+"Z3, generic torus":{
+"all":59049,
+"an extra pair is massless":33768,
+"proton":3465,
+"no up":17928,
+"no down":2448,
+"not D-flat":864,
+"passes":160,
+"extra U(1) left":416
+},
+"Z2, all tori":{
+"tori":66,
+"first test passed":{
+"not D-flat":66
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[]
+}
+},
+"(7, 2, 0)":{
+"monomials":{
+"fixed 1 two":5,
+"fixed 2 two":5,
+"tuned 2 two":4,
+"tuned 2 one":2
+},
+"D, H, d, L":[
+6,
+6,
+9,
+9
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+33,
+{
+"all":512,
+"an extra pair is massless":96,
+"proton":220,
+"no down":152,
+"passes":40,
+"no up":4
+}
+],
+"Z2 with hidden charged vevs":[
+57,
+{
+"all":1024,
+"an extra pair is massless":208,
+"proton":444,
+"no down":320,
+"passes":40,
+"no up":4,
+"extra U(1) left":8
+}
+],
+"Z2, all tori":{
+"tori":59,
+"first test passed":{
+"passes":59
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[
+[
+22,
+59,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":2
+},
+null,
+0
+],
+[
+22,
+59,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":2
+},
+null,
+0
+],
+[
+20,
+59,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":2
+},
+null,
+2
+],
+[
+22,
+59,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":2
+},
+null,
+0
+],
+[
+22,
+59,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":2
+},
+null,
+0
+],
+[
+20,
+59,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":6,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+2
+],
+[
+20,
+59,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":2,
+"(2, True)":1
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+20,
+59,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":2,
+"(2, True)":1
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+20,
+59,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":2,
+"(2, True)":1
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+20,
+59,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":2,
+"(2, True)":1
+},
+[
+2,
+2,
+2
+],
+0
+]
+]
+},
+"one-family top, exotics heavy":{
+"rows":6,
+"complete":true,
+"maximal sets":0,
+"good sets":0
+},
+"tuned light Higgs with its own one-family top":{
+"rows":4,
+"complete":true,
+"maximal sets":0
+}
+},
+"(7, 3, 0)":{
+"monomials":{
+"fixed 1 two":4,
+"fixed 2 two":10,
+"fixed 2 one":9,
+"tuned 2 two":9
+},
+"D, H, d, L":[
+6,
+6,
+9,
+9
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+53,
+{
+"all":512,
+"an extra pair is massless":104,
+"proton":230,
+"no down":144,
+"passes":20,
+"extra U(1) left":12,
+"no up":2
+}
+],
+"Z2 with hidden charged vevs":[
+57,
+{
+"all":1024,
+"an extra pair is massless":228,
+"proton":422,
+"no down":324,
+"no up":2,
+"passes":19,
+"extra U(1) left":23,
+"not D-flat":6
+}
+],
+"Z2, all tori":{
+"tori":61,
+"first test passed":{
+"passes":61
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[
+[
+30,
+61,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+3
+],
+[
+30,
+61,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+3
+],
+[
+36,
+61,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":24,
+"(2, True)":9
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+36,
+61,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":24,
+"(2, True)":9
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+30,
+61,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+3
+],
+[
+36,
+61,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":24,
+"(2, True)":9
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+26,
+61,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":2
+},
+null,
+1
+],
+[
+34,
+61,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":18,
+"(2, True)":9
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+34,
+61,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":18,
+"(2, True)":9
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+34,
+61,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":18,
+"(2, True)":9
+},
+[
+2,
+2,
+2
+],
+0
+]
+]
+},
+"one-family top, exotics heavy":{
+"rows":5,
+"complete":false,
+"maximal sets":5,
+"good sets":1
+}
+},
+"(7, 4, 0)":{
+"monomials":{
+"fixed 2 one":18,
+"fixed 2 two":12,
+"tuned 2 two":9
+},
+"D, H, d, L":[
+7,
+7,
+10,
+10
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+52,
+{
+"all":512,
+"an extra pair is massless":114,
+"proton":217,
+"no down":162,
+"extra U(1) left":5,
+"not D-flat":7,
+"passes":6,
+"no up":1
+}
+],
+"Z2 with hidden charged vevs":[
+58,
+{
+"all":2048,
+"an extra pair is massless":456,
+"proton":868,
+"no down":648,
+"extra U(1) left":38,
+"passes":6,
+"not D-flat":28,
+"no up":4
+}
+],
+"one-family top, exotics heavy":{
+"rows":3,
+"complete":true,
+"maximal sets":0,
+"good sets":0
+}
+},
+"(7, 5, 0)":{
+"monomials":{
+"fixed 2 one":9,
+"fixed 2 two":10,
+"fixed 1 two":4,
+"tuned 2 two":2
+},
+"D, H, d, L":[
+6,
+6,
+9,
+9
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+53,
+{
+"all":512,
+"an extra pair is massless":104,
+"proton":230,
+"passes":20,
+"no down":144,
+"extra U(1) left":12,
+"no up":2
+}
+],
+"Z2 with hidden charged vevs":[
+57,
+{
+"all":1024,
+"an extra pair is massless":228,
+"proton":422,
+"passes":19,
+"extra U(1) left":23,
+"no down":324,
+"not D-flat":6,
+"no up":2
+}
+],
+"Z2, all tori":{
+"tori":61,
+"first test passed":{
+"passes":61
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[
+[
+26,
+61,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+1
+],
+[
+36,
+61,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":12,
+"(2, True)":9
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+34,
+61,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":16,
+"(2, True)":9
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+36,
+61,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":12,
+"(2, True)":9
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+34,
+61,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":16,
+"(2, True)":9
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+36,
+61,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":12,
+"(2, True)":9
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+34,
+61,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":16,
+"(2, True)":9
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+30,
+61,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+3
+],
+[
+30,
+61,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+3
+],
+[
+30,
+61,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+3
+]
+]
+},
+"one-family top, exotics heavy":{
+"rows":10,
+"complete":false,
+"maximal sets":13,
+"good sets":4
+}
+},
+"(7, 6, 0)":{
+"monomials":{
+"fixed 2 one":3
+},
+"D, H, d, L":[
+8,
+8,
+11,
+11
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+33,
+{
+"all":512,
+"an extra pair is massless":92,
+"proton":260,
+"no down":140,
+"not D-flat":18,
+"no up":2
+}
+],
+"Z2 with hidden charged vevs":[
+37,
+{
+"all":1024,
+"an extra pair is massless":228,
+"proton":408,
+"no down":340,
+"not D-flat":46,
+"no up":2
+}
+],
+"Z3, generic torus":{
+"all":59049,
+"an extra pair is massless":32646,
+"proton":2811,
+"no down":6462,
+"no up":16638,
+"not D-flat":276,
+"no lepton":216
+}
+},
+"(7, 7, 0)":{
+"monomials":{},
+"D, H, d, L":[
+7,
+7,
+10,
+10
+],
+"Q, u, e":[
+4,
+4,
+4
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+61,
+{
+"all":512,
+"an extra pair is massless":116,
+"proton":178,
+"no down":184,
+"passes":2,
+"not D-flat":30,
+"no up":2
+}
+],
+"Z2 with hidden charged vevs":[
+69,
+{
+"all":1024,
+"an extra pair is massless":180,
+"proton":338,
+"no down":456,
+"passes":2,
+"not D-flat":46,
+"no up":2
+}
+]
+},
+"(10, 0, 0)":{
+"monomials":{
+"fixed 1 two":3,
+"fixed 2 two":3,
+"tuned 0 two":2,
+"tuned 1 two":2,
+"tuned 2 two":22,
+"tuned 2 one":2
+},
+"D, H, d, L":[
+3,
+3,
+6,
+6
+],
+"Q, u, e":[
+4,
+4,
+4
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+45,
+{
+"all":512,
+"an extra pair is massless":96,
+"proton":176,
+"no down":168,
+"passes":18,
+"no up":52,
+"not D-flat":2
+}
+],
+"Z2 with hidden charged vevs":[
+49,
+{
+"all":1024,
+"an extra pair is massless":184,
+"proton":362,
+"no down":360,
+"no up":84,
+"passes":18,
+"not D-flat":16
+}
+],
+"Z2, all tori":{
+"tori":67,
+"first test passed":{
+"passes":67
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[
+[
+30,
+67,
+[
+1,
+1
+],
+{
+"(0, False)":4,
+"(1, False)":4,
+"(2, False)":28,
+"(2, True)":1
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+26,
+67,
+[
+1,
+1
+],
+{
+"(1, False)":4
+},
+null,
+0
+],
+[
+26,
+67,
+[
+1,
+1
+],
+{
+"(1, False)":4
+},
+null,
+0
+],
+[
+26,
+67,
+[
+1,
+1
+],
+{
+"(1, False)":4
+},
+null,
+0
+],
+[
+26,
+67,
+[
+1,
+1
+],
+{
+"(1, False)":4
+},
+null,
+0
+],
+[
+30,
+67,
+[
+1,
+1
+],
+{
+"(0, False)":4,
+"(1, False)":4,
+"(2, False)":28,
+"(2, True)":1
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+26,
+67,
+[
+1,
+1
+],
+{
+"(1, False)":4
+},
+null,
+0
+],
+[
+26,
+67,
+[
+1,
+1
+],
+{
+"(1, False)":4
+},
+null,
+0
+],
+[
+30,
+67,
+[
+1,
+1
+],
+{
+"(0, False)":4,
+"(1, False)":4,
+"(2, False)":28,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+0
+]
+]
+},
+"one-family top, exotics heavy":{
+"rows":0,
+"complete":true,
+"maximal sets":0,
+"good sets":0
+}
+},
+"(10, 1, 0)":{
+"monomials":{
+"fixed 1 two":4,
+"fixed 2 two":4,
+"fixed 2 one":3,
+"tuned 2 two":8
+},
+"D, H, d, L":[
+3,
+3,
+6,
+6
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+44,
+{
+"all":1024,
+"an extra pair is massless":176,
+"proton":380,
+"no down":332,
+"not D-flat":32,
+"no up":88,
+"extra U(1) left":8,
+"passes":8
+}
+],
+"Z2 with hidden charged vevs":[
+48,
+{
+"all":2048,
+"an extra pair is massless":352,
+"proton":734,
+"no down":696,
+"not D-flat":66,
+"no up":176,
+"extra U(1) left":16,
+"passes":8
+}
+],
+"Z2, all tori":{
+"tori":64,
+"first test passed":{
+"passes":64
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[
+[
+28,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+0
+],
+[
+28,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+0
+],
+[
+28,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+0
+],
+[
+28,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+0
+]
+]
+}
+},
+"(10, 2, 0)":{
+"monomials":{
+"fixed 1 two":5,
+"fixed 2 two":5,
+"tuned 2 two":6
+},
+"D, H, d, L":[
+4,
+4,
+7,
+7
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+59,
+{
+"all":1024,
+"an extra pair is massless":184,
+"proton":397,
+"no down":364,
+"no up":40,
+"passes":16,
+"extra U(1) left":8,
+"not D-flat":15
+}
+],
+"Z2 with hidden charged vevs":[
+59,
+{
+"all":1024,
+"an extra pair is massless":184,
+"proton":397,
+"no down":364,
+"no up":40,
+"passes":16,
+"extra U(1) left":8,
+"not D-flat":15
+}
+],
+"Z2, all tori":{
+"tori":64,
+"first test passed":{
+"passes":64
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[
+[
+34,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":12
+},
+null,
+1
+],
+[
+38,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+0
+],
+[
+38,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+0
+],
+[
+34,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":12
+},
+null,
+1
+],
+[
+38,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+0
+],
+[
+38,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+0
+],
+[
+28,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":2
+},
+null,
+0
+],
+[
+28,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":2
+},
+null,
+0
+],
+[
+34,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":12
+},
+null,
+1
+],
+[
+32,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":12
+},
+null,
+0
+],
+[
+38,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+0
+],
+[
+38,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+0
+],
+[
+34,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":12
+},
+null,
+1
+],
+[
+32,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":12
+},
+null,
+0
+],
+[
+38,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+0
+],
+[
+38,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+0
+]
+]
+}
+},
+"(10, 3, 0)":{
+"monomials":{
+"fixed 1 two":4,
+"fixed 2 two":4,
+"tuned 2 two":14,
+"tuned 2 one":11
+},
+"D, H, d, L":[
+4,
+4,
+7,
+7
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+51,
+{
+"all":512,
+"an extra pair is massless":32,
+"proton":216,
+"no down":202,
+"passes":8,
+"not D-flat":18,
+"no up":28,
+"extra U(1) left":8
+}
+],
+"Z2 with hidden charged vevs":[
+55,
+{
+"all":1024,
+"an extra pair is massless":64,
+"proton":394,
+"no down":452,
+"no up":56,
+"not D-flat":42,
+"extra U(1) left":8,
+"passes":8
+}
+],
+"Z2, all tori":{
+"tori":64,
+"first test passed":{
+"passes":64
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[
+[
+32,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":12,
+"(2, True)":7
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+32,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":12,
+"(2, True)":7
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+32,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":12,
+"(2, True)":7
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+32,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":12,
+"(2, True)":7
+},
+[
+2,
+2,
+2
+],
+1
+]
+]
+}
+},
+"(10, 4, 0)":{
+"monomials":{
+"fixed 1 two":4,
+"fixed 2 two":10,
+"fixed 2 one":3,
+"tuned 0 two":2,
+"tuned 1 two":2,
+"tuned 2 two":28
+},
+"D, H, d, L":[
+3,
+3,
+6,
+6
+],
+"Q, u, e":[
+4,
+4,
+4
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+47,
+{
+"all":1024,
+"an extra pair is massless":176,
+"proton":367,
+"no down":348,
+"no up":88,
+"not D-flat":36,
+"extra U(1) left":6,
+"passes":3
+}
+],
+"Z2 with hidden charged vevs":[
+47,
+{
+"all":1024,
+"an extra pair is massless":176,
+"proton":367,
+"no down":348,
+"no up":88,
+"not D-flat":36,
+"extra U(1) left":6,
+"passes":3
+}
+],
+"Z2, all tori":{
+"tori":62,
+"first test passed":{
+"passes":62
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[
+[
+30,
+62,
+[
+1,
+1
+],
+{
+"(0, False)":4,
+"(1, False)":8,
+"(2, False)":24
+},
+null,
+2
+],
+[
+30,
+62,
+[
+1,
+1
+],
+{
+"(0, False)":4,
+"(1, False)":8,
+"(2, False)":24
+},
+null,
+2
+],
+[
+30,
+62,
+[
+1,
+1
+],
+{
+"(0, False)":4,
+"(1, False)":8,
+"(2, False)":24
+},
+null,
+2
+]
+]
+}
+},
+"(10, 5, 0)":{
+"monomials":{
+"fixed 1 two":4,
+"fixed 2 two":4,
+"tuned 2 one":10,
+"tuned 2 two":13
+},
+"D, H, d, L":[
+4,
+4,
+7,
+7
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+57,
+{
+"all":1024,
+"an extra pair is massless":128,
+"proton":437,
+"no up":52,
+"no down":366,
+"passes":12,
+"not D-flat":26,
+"extra U(1) left":3
+}
+],
+"Z2 with hidden charged vevs":[
+57,
+{
+"all":1024,
+"an extra pair is massless":128,
+"proton":437,
+"no up":52,
+"no down":366,
+"passes":12,
+"not D-flat":26,
+"extra U(1) left":3
+}
+],
+"Z2, all tori":{
+"tori":62,
+"first test passed":{
+"passes":62
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[
+[
+36,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":14,
+"(2, True)":4
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+36,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":14,
+"(2, True)":4
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+36,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":14,
+"(2, True)":4
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+36,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":14,
+"(2, True)":4
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+28,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":16,
+"(2, True)":8
+},
+[
+2,
+2,
+2
+],
+2
+],
+[
+26,
+62,
+[
+1,
+1
+],
+{
+"(2, False)":10,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+4
+],
+[
+28,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":16,
+"(2, True)":8
+},
+[
+2,
+2,
+2
+],
+2
+],
+[
+30,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":18,
+"(2, True)":6
+},
+[
+2,
+2,
+2
+],
+4
+],
+[
+36,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":14,
+"(2, True)":4
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+36,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":14,
+"(2, True)":4
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+30,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":18,
+"(2, True)":6
+},
+[
+2,
+2,
+2
+],
+4
+],
+[
+30,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":18,
+"(2, True)":6
+},
+[
+2,
+2,
+2
+],
+4
+]
+]
+}
+},
+"(10, 6, 0)":{
+"monomials":{
+"fixed 1 two":5,
+"fixed 2 two":5,
+"tuned 2 two":6,
+"tuned 2 one":4
+},
+"D, H, d, L":[
+6,
+6,
+9,
+9
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+33,
+{
+"all":512,
+"an extra pair is massless":96,
+"proton":220,
+"no down":152,
+"no up":4,
+"passes":40
+}
+],
+"Z2 with hidden charged vevs":[
+57,
+{
+"all":1024,
+"an extra pair is massless":208,
+"proton":444,
+"passes":40,
+"no down":320,
+"extra U(1) left":8,
+"no up":4
+}
+],
+"Z2, all tori":{
+"tori":62,
+"first test passed":{
+"passes":62
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[
+[
+22,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":4
+},
+null,
+1
+],
+[
+20,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":4,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+22,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":4
+},
+null,
+1
+],
+[
+20,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":4,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+20,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":4,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+2
+],
+[
+22,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":4
+},
+null,
+1
+],
+[
+20,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":4,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+22,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":4
+},
+null,
+1
+],
+[
+20,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":4,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+1
+],
+[
+20,
+62,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":4,
+"(2, True)":2
+},
+[
+2,
+2,
+2
+],
+2
+]
+]
+},
+"one-family top, exotics heavy":{
+"rows":12,
+"complete":true,
+"maximal sets":0,
+"good sets":0
+},
+"tuned light Higgs with its own one-family top":{
+"rows":8,
+"complete":true,
+"maximal sets":0
+}
+},
+"(10, 7, 0)":{
+"monomials":{
+"fixed 1 two":4,
+"fixed 2 two":10,
+"fixed 2 one":9,
+"tuned 2 two":9
+},
+"D, H, d, L":[
+6,
+6,
+9,
+9
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+53,
+{
+"all":512,
+"an extra pair is massless":104,
+"proton":230,
+"no down":144,
+"passes":20,
+"extra U(1) left":12,
+"no up":2
+}
+],
+"Z2 with hidden charged vevs":[
+57,
+{
+"all":1024,
+"an extra pair is massless":228,
+"proton":422,
+"no down":324,
+"passes":19,
+"extra U(1) left":23,
+"no up":2,
+"not D-flat":6
+}
+],
+"Z2, all tori":{
+"tori":64,
+"first test passed":{
+"passes":64
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[
+[
+30,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+3
+],
+[
+30,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+3
+],
+[
+34,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":18,
+"(2, True)":9
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+26,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":8,
+"(2, False)":2
+},
+null,
+1
+],
+[
+30,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":8
+},
+null,
+3
+],
+[
+34,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":18,
+"(2, True)":9
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+34,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":18,
+"(2, True)":9
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+36,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":24,
+"(2, True)":9
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+36,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":24,
+"(2, True)":9
+},
+[
+2,
+2,
+2
+],
+0
+],
+[
+36,
+64,
+[
+1,
+1
+],
+{
+"(1, False)":4,
+"(2, False)":24,
+"(2, True)":9
+},
+[
+2,
+2,
+2
+],
+0
+]
+]
+},
+"one-family top, exotics heavy":{
+"rows":10,
+"complete":false,
+"maximal sets":11,
+"good sets":4
+}
+},
+"(12, 0, 0)":{
+"monomials":{
+"fixed 1 one":18,
+"fixed 2 one":18,
+"tuned 2 one":36
+},
+"D, H, d, L":[
+3,
+4,
+6,
+7
+],
+"Q, u, e":[
+3,
+3,
+5
+],
+"D d = H L":false,
+"Q = u = e":false,
+"Z2, generic torus: neutral fields, outcomes":[
+48,
+{
+"all":2048,
+"an extra pair is massless":582,
+"proton":395,
+"no up":520,
+"no down":396,
+"more Higgs pairs":9,
+"extra U(1) left":16,
+"no lepton":130
+}
+],
+"Z2 with hidden charged vevs":[
+48,
+{
+"all":2048,
+"an extra pair is massless":582,
+"proton":395,
+"no up":520,
+"no down":396,
+"more Higgs pairs":9,
+"extra U(1) left":16,
+"no lepton":130
+}
+],
+"Z3, generic torus":{
+"all":59049,
+"an extra pair is massless":36018,
+"proton":1585,
+"more Higgs pairs":1934,
+"no up":16776,
+"no down":1308,
+"no lepton":1408,
+"extra U(1) left":20
+},
+"Z2, all tori":{
+"tori":68,
+"first test passed":{
+"extra U(1) left":68
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[]
+}
+},
+"(12, 1, 0)":{
+"monomials":{
+"fixed 1 one":6,
+"fixed 2 one":6,
+"tuned 0 one":4,
+"tuned 1 one":4,
+"tuned 2 one":42
+},
+"D, H, d, L":[
+3,
+3,
+6,
+6
+],
+"Q, u, e":[
+4,
+4,
+6
+],
+"D d = H L":false,
+"Q = u = e":false,
+"Z2, generic torus: neutral fields, outcomes":[
+39,
+{
+"all":1024,
+"an extra pair is massless":238,
+"proton":214,
+"no up":306,
+"no down":183,
+"extra U(1) left":2,
+"more Higgs pairs":16,
+"no lepton":65
+}
+],
+"Z2 with hidden charged vevs":[
+39,
+{
+"all":1024,
+"an extra pair is massless":238,
+"proton":214,
+"no up":306,
+"no down":183,
+"extra U(1) left":2,
+"more Higgs pairs":16,
+"no lepton":65
+}
+],
+"Z3, generic torus":{
+"all":59049,
+"an extra pair is massless":36036,
+"proton":595,
+"no up":16966,
+"more Higgs pairs":1742,
+"no lepton":506,
+"no down":3200,
+"extra U(1) left":4
+},
+"Z2, all tori":{
+"tori":68,
+"first test passed":{
+"extra U(1) left":68
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[]
+}
+},
+"(12, 1, 1)":{
+"monomials":{},
+"D, H, d, L":[
+4,
+3,
+7,
+6
+],
+"Q, u, e":[
+3,
+3,
+5
+],
+"D d = H L":false,
+"Q = u = e":false,
+"Z2, generic torus: neutral fields, outcomes":[
+41,
+{
+"all":1024,
+"an extra pair is massless":272,
+"proton":253,
+"no up":296,
+"more Higgs pairs":19,
+"no down":168,
+"extra U(1) left":16
+}
+],
+"Z2 with hidden charged vevs":[
+41,
+{
+"all":1024,
+"an extra pair is massless":272,
+"proton":253,
+"no up":296,
+"more Higgs pairs":19,
+"no down":168,
+"extra U(1) left":16
+}
+],
+"Z3, generic torus":{
+"all":59049,
+"an extra pair is massless":35508,
+"proton":757,
+"no up":17056,
+"more Higgs pairs":1916,
+"no down":3792,
+"extra U(1) left":20
+}
+},
+"(12, 2, 0)":{
+"monomials":{
+"fixed 1 one":8,
+"fixed 2 one":8,
+"tuned 2 one":8
+},
+"D, H, d, L":[
+3,
+4,
+6,
+7
+],
+"Q, u, e":[
+3,
+3,
+5
+],
+"D d = H L":false,
+"Q = u = e":false,
+"Z2, generic torus: neutral fields, outcomes":[
+48,
+{
+"all":2048,
+"an extra pair is massless":580,
+"proton":424,
+"no up":504,
+"no down":344,
+"no lepton":140,
+"extra U(1) left":16,
+"more Higgs pairs":40
+}
+],
+"Z2 with hidden charged vevs":[
+48,
+{
+"all":2048,
+"an extra pair is massless":580,
+"proton":424,
+"no up":504,
+"no down":344,
+"no lepton":140,
+"extra U(1) left":16,
+"more Higgs pairs":40
+}
+],
+"Z3, generic torus":{
+"all":59049,
+"an extra pair is massless":35954,
+"proton":693,
+"no up":16072,
+"no down":3818,
+"more Higgs pairs":1848,
+"extra U(1) left":20,
+"no lepton":644
+},
+"Z2, all tori":{
+"tori":63,
+"first test passed":{
+"extra U(1) left":63
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[]
+}
+},
+"(12, 3, 0)":{
+"monomials":{
+"fixed 1 one":6,
+"fixed 2 one":6,
+"tuned 2 one":36
+},
+"D, H, d, L":[
+6,
+2,
+9,
+5
+],
+"Q, u, e":[
+3,
+3,
+5
+],
+"D d = H L":false,
+"Q = u = e":false,
+"Z2, generic torus: neutral fields, outcomes":[
+45,
+{
+"all":1024,
+"an extra pair is massless":346,
+"proton":142,
+"no down":152,
+"no up":304,
+"no lepton":80
+}
+],
+"Z2 with hidden charged vevs":[
+45,
+{
+"all":1024,
+"an extra pair is massless":346,
+"proton":142,
+"no down":152,
+"no up":304,
+"no lepton":80
+}
+],
+"Z3, generic torus":{
+"all":59049,
+"an extra pair is massless":35718,
+"proton":493,
+"no up":18508,
+"no down":3718,
+"no lepton":612
+},
+"Z2, all tori":{
+"tori":58,
+"first test passed":{
+"proton":1,
+"not D-flat":57
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[]
+}
+},
+"(12, 3, 1)":{
+"monomials":{
+"fixed 1 one":8,
+"fixed 2 one":8,
+"tuned 0 one":4,
+"tuned 1 one":4,
+"tuned 2 one":48
+},
+"D, H, d, L":[
+3,
+3,
+6,
+6
+],
+"Q, u, e":[
+4,
+4,
+6
+],
+"D d = H L":false,
+"Q = u = e":false,
+"Z2, generic torus: neutral fields, outcomes":[
+39,
+{
+"all":1024,
+"an extra pair is massless":236,
+"proton":217,
+"no lepton":70,
+"no down":189,
+"no up":293,
+"more Higgs pairs":13,
+"not D-flat":4,
+"extra U(1) left":2
+}
+],
+"Z2 with hidden charged vevs":[
+39,
+{
+"all":1024,
+"an extra pair is massless":236,
+"proton":217,
+"no lepton":70,
+"no down":189,
+"no up":293,
+"more Higgs pairs":13,
+"not D-flat":4,
+"extra U(1) left":2
+}
+],
+"Z3, generic torus":{
+"all":59049,
+"an extra pair is massless":36002,
+"proton":513,
+"no up":17090,
+"no down":3240,
+"more Higgs pairs":1780,
+"no lepton":420,
+"extra U(1) left":4
+},
+"Z2, all tori":{
+"tori":63,
+"first test passed":{
+"extra U(1) left":63
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[]
+}
+},
+"(12, 3, 2)":{
+"monomials":{
+"fixed 1 one":10,
+"fixed 2 one":10,
+"tuned 2 one":4
+},
+"D, H, d, L":[
+4,
+3,
+7,
+6
+],
+"Q, u, e":[
+3,
+3,
+5
+],
+"D d = H L":false,
+"Q = u = e":false,
+"Z2, generic torus: neutral fields, outcomes":[
+41,
+{
+"all":1024,
+"an extra pair is massless":290,
+"proton":272,
+"more Higgs pairs":12,
+"no down":154,
+"no up":284,
+"extra U(1) left":12
+}
+],
+"Z2 with hidden charged vevs":[
+41,
+{
+"all":1024,
+"an extra pair is massless":290,
+"proton":272,
+"more Higgs pairs":12,
+"no down":154,
+"no up":284,
+"extra U(1) left":12
+}
+],
+"Z3, generic torus":{
+"all":59049,
+"an extra pair is massless":35920,
+"proton":521,
+"no down":3370,
+"no up":17154,
+"more Higgs pairs":1828,
+"extra U(1) left":20,
+"no lepton":236
+},
+"Z2, all tori":{
+"tori":63,
+"first test passed":{
+"extra U(1) left":63
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[]
+}
+},
+"(12, 4, 0)":{
+"monomials":{
+"fixed 1 one":12,
+"fixed 2 one":12,
+"tuned 2 one":12
+},
+"D, H, d, L":[
+2,
+6,
+5,
+9
+],
+"Q, u, e":[
+3,
+3,
+5
+],
+"D d = H L":false,
+"Q = u = e":false,
+"Z2, generic torus: neutral fields, outcomes":[
+53,
+{
+"all":1024,
+"an extra pair is massless":244,
+"proton":211,
+"no down":177,
+"no up":283,
+"more Higgs pairs":21,
+"no lepton":84,
+"extra U(1) left":4
+}
+],
+"Z2 with hidden charged vevs":[
+53,
+{
+"all":1024,
+"an extra pair is massless":244,
+"proton":211,
+"no down":177,
+"no up":283,
+"more Higgs pairs":21,
+"no lepton":84,
+"extra U(1) left":4
+}
+],
+"Z3, generic torus":{
+"all":59049,
+"an extra pair is massless":27134,
+"proton":757,
+"more Higgs pairs":2532,
+"no up":23374,
+"no lepton":824,
+"no down":4428
+},
+"Z2, all tori":{
+"tori":58,
+"first test passed":{
+"extra U(1) left":58
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[]
+}
+},
+"(12, 4, 1)":{
+"monomials":{
+"fixed 1 one":8,
+"fixed 2 one":8,
+"tuned 2 one":26
+},
+"D, H, d, L":[
+4,
+4,
+7,
+7
+],
+"Q, u, e":[
+3,
+3,
+5
+],
+"D d = H L":false,
+"Q = u = e":false,
+"Z2, generic torus: neutral fields, outcomes":[
+49,
+{
+"all":1024,
+"an extra pair is massless":296,
+"proton":177,
+"no down":207,
+"no up":278,
+"more Higgs pairs":5,
+"no lepton":61
+}
+],
+"Z2 with hidden charged vevs":[
+49,
+{
+"all":1024,
+"an extra pair is massless":296,
+"proton":177,
+"no down":207,
+"no up":278,
+"more Higgs pairs":5,
+"no lepton":61
+}
+],
+"Z3, generic torus":{
+"all":59049,
+"an extra pair is massless":32284,
+"proton":497,
+"no up":20604,
+"more Higgs pairs":942,
+"no down":3912,
+"no lepton":810
+},
+"Z2, all tori":{
+"tori":58,
+"first test passed":{
+"proton":1,
+"not D-flat":57
+},
+"sets [vevs, tori, H parities, up monomials, orders of top bottom tau, light D d to order 3]":[]
+}
+},
+"(13, 0, 0)":{
+"monomials":{
+"fixed 2 one":3
+},
+"D, H, d, L":[
+8,
+8,
+11,
+11
+],
+"Q, u, e":[
+3,
+3,
+3
+],
+"D d = H L":true,
+"Q = u = e":true,
+"Z2, generic torus: neutral fields, outcomes":[
+33,
+{
+"all":512,
+"an extra pair is massless":92,
+"proton":260,
+"no down":140,
+"not D-flat":18,
+"no up":2
+}
+],
+"Z2 with hidden charged vevs":[
+37,
+{
+"all":1024,
+"an extra pair is massless":228,
+"proton":408,
+"no down":340,
+"no up":2,
+"not D-flat":46
+}
+],
+"Z3, generic torus":{
+"all":59049,
+"an extra pair is massless":32646,
+"proton":2811,
+"no down":6462,
+"no up":16638,
+"no lepton":216,
+"not D-flat":276
+}
+}
+}

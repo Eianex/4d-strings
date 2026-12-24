@@ -223,7 +223,7 @@ def scan(types, log, step=1, offset=0):
                     if c != WANT:
                         continue
                     comp = sc.components(r)
-                    key = tuple(factor_of(comp, z) for z in (f[0], f[2])) if len(k) == 2 else ()
+                    key = tuple(factor_of(comp, z) for z in (f[0], f[2])) if len(k) == 2 else (stat[f"hit {k}"],)
                     stat[f"hit {k}"] += key not in seen
                     if key in seen:
                         continue

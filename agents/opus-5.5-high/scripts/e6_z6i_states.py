@@ -87,8 +87,8 @@ def glue(case):
 class Model:
     """`states`: dict with arrays a, k, q, P, r (all sectors, both CPT halves)."""
 
-    def __init__(self, row):
-        self.row = row
+    def __init__(self, row, susy=False):
+        self.row, self.susy = row, susy                       # susy: the parent without h
         h, d = (np.array(row[x]) / 216 for x in ("216 h", "216 delta"))
         self.h, self.delta = h, d
         self.even = np.array(row.get("216 even", [0] * 24)) / 216    # extra even shift, order m
@@ -100,7 +100,7 @@ class Model:
         self.hh, self.hd = h @ sc.G24 @ h, h @ sc.G24 @ d
         self.ff = d @ sc.G24 @ d
         self.g = glue(row["case"])
-        parts = [self.sector(a, k) for a in range(4) for k in (0, 1)]
+        parts = [self.sector(a, k) for a in range(4) for k in range(1 if susy else 2)]
         for t in [t for t in parts if len(t["a"]) and t["a"][0] in (1, 2)]:
             parts.append({"a": 6 - t["a"], "k": t["k"], "q": -t["q"], "P": -t["P"], "r": -t["r"]})
         self.s = {x: np.concatenate([t[x] for t in parts]) for x in ("a", "k", "q", "P", "r")}
@@ -128,7 +128,7 @@ class Model:
             if not len(i) or not len(j):
                 continue
             ph = xd[i][:, None] - (r[j] @ W)[None] - k * (self.ff - 1) / 2 + a * eps / 2
-            ok = near(ph)
+            ok = near(ph) | self.susy
             t = (hh[i] - k * self.hd)[:, None] - (r[j] @ V + P[j] @ R.v)[None] + k * eps / 2
             t = t - a * (self.hh - V @ V - R.v @ R.v) / 2
             if a in (0, 2):                                     # theta^2 h^k = 1 is automatic

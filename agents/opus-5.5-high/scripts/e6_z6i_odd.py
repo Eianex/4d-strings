@@ -7,7 +7,7 @@ torsion. For a fixed h the delta are taken modulo the reflections of I' that fix
 With I0 = {x in I' : x.delta integer}, the even lattices I' and I'' = I0 + (I0 + delta + x),
 x in I' - I0, give the same model with the two spinors of the right side exchanged (its mirror). So
 every model appears twice, and only the parent with fewer classes is kept (`partners`).
-`count`  number of classes per lattice.
+`count`  number of classes per lattice (with more than 1000 h, a random part of the h).
 `scan`   the filters of the task, in order; one JSON line per model with three net families.
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE count OUT.pkl
      ... python FILE scan OUT.pkl LOG [type ...] [/STEP] [sSECONDS]
@@ -93,9 +93,9 @@ def classes(lat, h, refl, g, inv, ok):
 def count(path, only=()):
     ts = types()
     names = {(t["det"], t["norm 4"], t["roots"]): t["type"] for t in ts}
-    out = {}
+    out = pickle.loads(Path(path).read_bytes()) if Path(path).exists() else {}
     for t in ts:
-        if t["det"] != 768 or only and t["type"] not in only:
+        if t["type"] in out or t["det"] != 768 or only and t["type"] not in only:
             continue
         t0 = time.time()
         sp, lat, x = lattice(t)
@@ -106,14 +106,17 @@ def count(path, only=()):
         ok, dual = odd(g)
         lab, par = partners(g, few, names)
         hs = zt.h_classes(sp, lat)
+        part = 1 + len(hs) // 1000                                # 1 of `part` classes of h
+        some = np.random.default_rng(t["type"]).permutation(len(hs))[::part]
+        hs = [hs[i] for i in sorted(some)]
         n, rows = Counter(), []
         for h, _ in hs:
             r, _ = classes(lat, h, refl, g, inv, ok)
             rows.append((h, r))
             for y in r:
                 n[par[int(lab[y])]] += 1
-        out[t["type"]] = {"case": x, "rows": rows, "partner": par, "lab": lab, "count": n}
-        print(t["type"], t["roots"], "h", len(hs), "odd delta", ok.sum(), "in I'*", dual.sum(),
+        out[t["type"]] = {"case": x, "rows": rows, "partner": par, "lab": lab, "count": n, "part": part}
+        print(t["type"], t["roots"], "h", len(hs), "times", part, "odd delta", ok.sum(), "in I'*", dual.sum(),
               "classes", sum(n.values()), "by partner", dict(sorted(n.items())),
               round(time.time() - t0), "s", flush=True)
         with open(path, "wb") as f:
@@ -193,7 +196,7 @@ class Frames:
 def scan(path, log, only=(), step=1, limit=1e9):
     """Filters in order: frame outside SU(5), Green-Schwarz, index 3 and nothing else, tachyons."""
     data, t0 = pickle.loads(Path(path).read_bytes()), time.time()
-    total = {t: sum(x["count"].values()) for t, x in data.items()}
+    total = {t: sum(x["count"].values()) * x.get("part", 1) for t, x in data.items()}
     for t in only or sorted(data):
         d = data[t]
         case, p, c = d["case"]
@@ -249,7 +252,7 @@ def scan(path, log, only=(), step=1, limit=1e9):
             if time.time() - t0 > limit:
                 stat["stopped"] = 1
                 break
-        print(t, "of", total[t], "step", step, dict(stat), "Q=u=d=L=e:", dict(sorted(fam.items())),
+        print(t, "of", total[t], "with 1 of", d.get("part", 1), "h,", "step", step, dict(stat), "Q=u=d=L=e:", dict(sorted(fam.items())),
               round(time.time() - t0), "s", flush=True)
         if time.time() - t0 > limit:
             break

@@ -277,3 +277,55 @@ def hierarchy(o, w, top=2):
         out.append({"hu": int(hu), "hd": hd, "sector": (int(o.s["a"][hu]), int(o.s["k"][hu])), **x,
                     "up by Q": ut, "down by Q": dt, "V_tb": vtb, "tables": y})
     return out, mass
+
+
+def supersymmetric_control(m):
+    """For the N = 1 parent (states.Model(row, susy=True)): cubic Yukawas f f s must be symmetric in
+    the three chiral multiplets, and three scalars must not couple at zero momentum. Returns (cubic
+    terms of the superpotential, asymmetric ones, scalar trilinears allowed by the rules)."""
+    s, R = m.s, st.right()
+    r0 = np.round(2 * s["r"][:, 0]).astype(int)
+
+    def lab(on, shift=0.):
+        x = np.hstack([1e3 * s["q"][on], 1e3 * s["P"][on] @ R.simple.T, 1e3 * (s["r"][on, 1:]
+                       + shift)])
+        return x, s["a"][on]
+
+    def key(x, a):
+        return (*np.round(x / 5).astype(int).tolist(), int(a) % 6)
+    fx, fa = lab(r0 == 1)
+    sx, sa = lab(r0 == 0)
+    scal = {key(x, a) for x, a in zip(sx, sa, strict=True)}
+    # the scalar partner of a left-handed fermion: r + (1/2, 1/2, 1/2) times a sign
+    best = None
+    for h in (.5, -.5):
+        t = np.hstack([np.zeros(24), np.full(3, 1e3 * h)])
+        on = [i for i in range(len(fx)) if key(fx[i] + t, fa[i]) in scal]
+        if best is None or len(on) > len(best[1]):
+            best = t, on
+    t, on = best
+    fx, fa = fx[on], fa[on]                                    # chiral multiplets, no gauginos
+    fer = {key(x, a) for x, a in zip(fx, fa, strict=True)}
+    terms, bad = set(), 0
+    for i in range(len(fx)):
+        for j in range(i, len(fx)):
+            z, a = -fx[i] - fx[j], -fa[i] - fa[j]
+            if key(z, a) in scal:                              # f f s with s the partner of z - t
+                k = key(z - t, a)
+                bad += k not in fer
+                terms.add(tuple(sorted((key(fx[i], fa[i]), key(fx[j], fa[j]), k))))
+    al, r = steps()
+    step = np.hstack([np.zeros((len(al), 18)), 1e3 * al @ R.simple.T, 1e3 * r])
+    met = np.zeros((9, 9))
+    met[:6, :6], met[6:, 6:] = np.linalg.inv(R.simple @ R.simple.T), np.eye(3)
+    pole = [set(np.flatnonzero(np.abs(x[18:] @ met @ step[:, 18:].T / 1e6 + 1) < 1e-3).tolist())
+            for x in sx]
+    where = {key(x, a): i for i, (x, a) in enumerate(zip(sx, sa, strict=True))}
+    tri = 0
+    for i in range(len(sx)):
+        for n in pole[i]:
+            for j in range(i, len(sx)):
+                if n in pole[j]:
+                    k = where.get(key(-sx[i] - sx[j] - step[n], -sa[i] - sa[j]))
+                    tri += k is not None and k >= j and n in pole[k]
+    return len(terms), bad, tri

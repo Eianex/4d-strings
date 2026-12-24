@@ -3,20 +3,21 @@
 `table`   lowest order of the bottom and tau entries, and which field Q the bottom couples to.
 `filter`  the 384 supports: tops, bottom, and F conditions left on v1.z = 0, v2.z = 0 and at
           generic moduli (with the computed W, `conditions`).
-`climb`   points of the plane v1.z = 0 with the second up entry zero; climb along the two moduli
-          that are left with I_t, delta_12 and the lightest state (seed and seconds as arguments).
-`judge`   everything at the best points of `climb`: F = D = 0 with windows for bottom and tau,
-          Kahler metric to order |v|^2, pairs with computed couplings of order 2 and 3, forces.
-Run: python FILE climb TORUS.pkl ORB5.pkl SEED SECONDS OUT.pkl
-     python FILE judge TORUS.pkl ORB5.pkl OUT.pkl [--save]
+`judge`   everything at the tori of a pickle of `e6_s5c_search`, or at the ones already saved:
+          F = D = 0 with windows for bottom and tau, Kahler metric to order |v|^2, pairs with
+          computed couplings of order 2 and 3, forces. Then the same with |delta| < 0.5.
+`check`   candidate 3 with finer grids; states that couple to the vevs; more draws of the pairs.
+Run: python FILE table [--save]
+     python FILE filter TORUS.pkl [--save]
+     python FILE judge|check TORUS.pkl ORB5.pkl [IN.pkl] [--save]
 Supports "5" and "20": the ones with 18 vevs without field 3, and without field 11 (17 vevs).
 """
 
+import itertools
 import json
 import math
 import pickle
 import sys
-import time
 from pathlib import Path
 
 import e6_charm_s5c as cc
@@ -198,75 +199,6 @@ def filters(args):
             "by side": out}
 
 
-def climb(args):
-    fam = six.Family(args[0])
-    plane = fam.plane(np.array(json.loads(six.OUT.read_text())["couplings"]["vectors"]["v1"]))
-    gauge, up, grid = st.Gauge(fam, args[1]), Entries(fam).up, (2, 12, 8, 6)
-
-    def amp(c, z):
-        return c.value(boost(z), grid)[0]
-
-    def project(s, z, n):
-        c = up[s][1]
-        for _ in range(n):
-            f = amp(c, z)
-            if abs(f) < 1.5:
-                return z
-            d = np.array([(amp(c, z + .01 * e) - f) / .01 for e in plane])
-            step = -f * d.conj() / (d @ d.conj())
-            z = z + step * min(1, .35 / np.linalg.norm(step)) @ plane
-            if np.linalg.norm(z) > 2:
-                return None
-        return z if abs(amp(c, z)) < 4 else None
-
-    def full(s, z):
-        m = gauge(z)
-        if m[0] < .45:
-            return {"s": s, "z": z, "lightest": m, "J": 9 + 10 * (.7 - m[0])}
-        e, _, x, h = fam.t.thresholds(boost(z))
-        i = abs(amp(up[s][0], z))
-        return {"s": s, "z": z, "lightest": m, "thresholds": [*e, h, h - x[-1] + x[1]], "I_t": i,
-                "J": 2 * max(0, math.log(.8 / m[0])) + max(0, e[0] - .2) + 1.5 * max(
-                    0, math.log(120 / i))}
-
-    def show(tag, r):
-        print(tag, r["s"], f"|z| {np.linalg.norm(r['z']):.2f}", r["lightest"], np.round(r.get(
-            "thresholds", [0])[:2], 2), f"I_t {r.get('I_t', 0):.0f} J {r['J']:.2f}", flush=True)
-    rng, start, out = np.random.default_rng(int(args[2])), time.time(), []
-    n = 0
-    while time.time() - start < float(args[3]):
-        s = (5, 20)[n % 2]
-        n += 1
-        while True:
-            z = (rng.normal(size=3) + 1j * rng.normal(size=3)) @ plane
-            z *= rng.uniform(.8, 1.5) / np.linalg.norm(z)
-            if gauge(z)[0] > .5:
-                break
-        z = project(s, z, 6)
-        if z is None:
-            continue
-        x, size, bad = full(s, z), .15, 0
-        show("start", x)
-        while x["J"] < 3 and bad < 8 and time.time() - start < float(args[3]):
-            d = (rng.normal(size=3) + 1j * rng.normal(size=3)) @ plane
-            d, new = d / np.linalg.norm(d), None
-            for sign in (1, -1):
-                y = x["z"] + sign * size * d
-                if gauge(y)[0] < .5 or (y := project(s, y, 3)) is None:
-                    continue
-                y = full(s, y)
-                if y["J"] < x["J"] - .01:
-                    new = y
-                    break
-            if new:
-                x, bad, size = new, 0, min(.3, 1.3 * size)
-                show("  up", x)
-            else:
-                bad, size = bad + 1, .75 * size
-        out.append(x)
-        Path(args[4]).write_bytes(pickle.dumps(out))
-
-
 def pairs(fam, on, x, z, seed, g, cache):
     """Pairs in units of 1/sqrt(alpha') divided by g_st; orders 2, 3 computed, others random."""
     m = sd.Model(on, seed, -1)
@@ -379,10 +311,87 @@ def short(r):
     return {k: v for k, v in r.items() if k not in ("W", "z", "phases", "zeta/kappa^2")}
 
 
+def judge(args):
+    fam = six.Family(args[0])
+    gauge, ent = st.Gauge(fam, args[1]), Entries(fam)
+    if len(args) > 2:
+        todo = [(x["s"], x["z"]) for x in pickle.loads(Path(args[2]).read_bytes())]
+    else:
+        old = json.loads(OUT.read_text())
+        todo = [(x["s"], np.array(x["z"][0]) + 1j * np.array(x["z"][1]))
+                for k, x in old.items() if k.startswith("candidate")]
+    out = {}
+    for s, z in todo:
+        r = ready(fam, gauge, ent, s, z)
+        r["verdict"] = v = verdict(fam, r)
+        if "zeta/kappa^2" in v:
+            r["verdict, delta < 0.5"] = verdict(fam, r, delta=.495, zeta=(
+                v["zeta/kappa^2"], v["closure of zeta"]))
+        out[f"candidate {len(out) + 1}"] = r
+        print(short(r), flush=True)
+    return out
+
+
+def check(args):
+    fam, r = six.Family(args[0]), json.loads(OUT.read_text())["candidate 3"]
+    s, v, z = r["s"], r["verdict"], np.array(r["z"][0]) + 1j * np.array(r["z"][1])
+    on, g, k2, f2 = v["supports"], 1.38, 1.38**2 / 4, np.array(v["vevs"])**2
+    out, w = {"I": Entries(fam)(s, z, (5, 20, 14, 12))}, []
+    for m, _ in r["W"]:
+        if len(m) == 4:
+            c = fam.quartic(next(x for x in six.QUARTIC if x in m and six.QUARTIC[x] in m), next(
+                k for k in range(3) if six.G[k] in m), z, (12, 22))
+        else:
+            c = next(fam.quintic(k, p, z, (4, 18, 14, 12)) / 2 / PI for k, (h, a, b) in enumerate(
+                six.TRIPLES) for p in itertools.permutations(range(3)) if sorted(
+                    [*h, a[p[0]], b[p[1]], six.G[p[2]]]) == sorted(m))
+        w.append([m, [c.real, c.imag]])
+    out["largest change of W"] = max(abs(complex(*a[1]) / complex(*b[1]) - 1) for a, b in zip(
+        w, r["W"], strict=True))
+    zeta = {}
+    for name, f in (("Q132", 132), ("u155", 155), ("Hu", dl.HU), ("s20", S[20]), ("s40", S[40])):
+        zeta[name] = []
+        for i in on:
+            k = Kahler(fam.t, *sorted((f, S[i])))
+            zeta[name].append((2 if k.same else 1) + k.value(boost(z), 11.)["C"] / PI)
+    c = k2 / 2 * (1 - np.array(list(zeta.values())).sum(0))
+    out |= {"zeta/kappa^2": zeta, "delta at the old vevs": -2 * float(c @ f2)}
+    vac = Vacuum(s, w, g)
+    x = vac.best(v["cap"], out["I"], c, seeds=4, delta=.495)[0][1]
+    f, a, b = np.exp(2 * x[:vac.n]), vac.at[s], vac.at[40]
+    ss = math.sqrt(f[a] * f[b])
+    y, d = st.yukawa(ss, out["I"]["t"], 1.349), float(c @ f)
+    q = math.sqrt(f[vac.at[10]] * f[vac.at[27]]) / ss / out["I"]["t"]
+    out |= {"solved again": {"|s s'|": ss, "delta": -2 * d, "y_t, g_st = 1.349": y * (
+        1 + d), "error": 2 * d * d * y, "worst F": max(vac.relative(x).values()), "y_b / y_t": q
+        * out["I"]["b"], "y_tau / y_t": q * out["I"]["tau"], "vevs": np.sqrt(f)}}
+    fields, light, near = fam.t.f, st.Gauge(fam, args[1]).light, []
+    mass = {d: light.masses(d, boost(z), 1.) for d in light.charges}
+    for i, e in zip(on, np.sqrt(f), strict=True):
+        for n, y in enumerate(fields):
+            if n != S[i] and (y.a, y.b) == (fields[S[i]].a, fields[S[i]].b):
+                d = np.array(fields[S[i]].q, float) - np.array(y.q, float)
+                near += [(float(mass[k][0]), i, n, g * e / float(mass[k][0])) for k in (
+                    tuple(d), tuple(-d)) if k in mass and len(mass[k])]
+    out["states between a vev and another field: mass, vev, field, g v / mass"] = sorted(near)[:14]
+    cache, out["misses, 8 draws"], out["share of 27 mass choices"] = {}, [], []
+    for seed in range(1, 9):
+        p = pairs(fam, on, x, z, seed, 1.36, cache)
+        t = [six.balance(p, r["thresholds"], m) for m in (*st.CORNER, *six.FACTORS)]
+        e = [(b["miss 1/alpha_1"], b["miss 1/alpha_3"]) if b else (9, 9) for b in t]
+        out["misses, 8 draws"].append(min(e[:len(st.CORNER)], key=lambda y: max(map(abs, y))))
+        out["share of 27 mass choices"].append(float(np.mean([max(map(abs, y)) < 2 for y in e[
+            len(st.CORNER):]])))
+    return out
+
+
 if __name__ == "__main__":
-    run = {"table": lambda a: table(), "filter": filters, "climb": climb}
-    new = run[sys.argv[1]](sys.argv[2:])
-    print(json.dumps(new, indent=1)[:6000])
+    run = {"table": lambda a: table(), "filter": filters, "judge": judge, "check": check}
+    new = run[sys.argv[1]]([a for a in sys.argv[2:] if a != "--save"])
+    new = json.loads(json.dumps(new, default=lambda y: y.tolist() if hasattr(
+        y, "tolist") else float(y)))
+    print(json.dumps(new, indent=1)[:9000])
     if "--save" in sys.argv:
         old = json.loads(OUT.read_text()) if OUT.exists() else {}
-        OUT.write_text(json.dumps(old | {sys.argv[1]: new}) + "\n")
+        OUT.write_text(json.dumps(old | (new if sys.argv[1] == "judge" else {
+            sys.argv[1]: new})) + "\n")

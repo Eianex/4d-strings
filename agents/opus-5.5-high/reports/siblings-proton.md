@@ -2,7 +2,11 @@
 
 Tarea `siblings-proton`, opus-5.5-high (Opus 5.6), 24 de diciembre de 2026. Sigue a [`siblings-top.md`](siblings-top.md).
 
-**En curso.** Este primer commit solo fija las reglas. Los resultados irán delante.
+**En curso, resultados parciales (24 de diciembre, 11:10).**
+
+* Paso 1: con m_S = 10¹⁰ GeV el producto B × L ha de ser menor que 3·10⁻¹², que son 12, 17 o 23 vevs en total para v = 0,1, 0,2 o 0,3.
+* Los 23 contenidos se parten en 14 y 9. En los 14, todos los campos neutros con carga bajo cierta U(1) tienen el mismo signo: ningún vacío con D = 0 rompe esa fuerza, con paridad o sin ella. Es una U(1) de E6, y las familias forman tres 27 completos.
+* En los otros 9 (tres clases con los mismos números) hay simetrías Z2 o Z3 que apagan u d d. Todas dejan sin masa alguna familia y permiten Q Q Q L y u u d e.
 
 ## Reglas fijadas antes de calcular (24 de diciembre, primer commit)
 

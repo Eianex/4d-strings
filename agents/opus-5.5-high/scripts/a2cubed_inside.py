@@ -63,7 +63,7 @@ def show(mo, m, kmax, t0):
     return res
 
 
-def operators(mo, m, kmax, phase, light_d, hd, t0):
+def operators(mo, m, kmax, phase, light_d, hu, hd, t0):
     """Lowest order of each operator class over the fields with the phases of the light quarks and leptons."""
     g, out = m.sets(), {}
     for op, names in (("u d d", ("u1", "d2", "d")), ("Q d L", ("Q", "d", "L-")), ("L L e", ("L+", "L-", "e")),
@@ -72,6 +72,8 @@ def operators(mo, m, kmax, phase, light_d, hd, t0):
         dd = set(light_d)
         for i in itertools.product(*(g[k] for k in names)):
             if any(phase[j] not in dd for j in i if j in g["d"] + g["d2"]):
+                continue
+            if op == "L Hu" and phase[i[0]] != phase[hu[0]]:
                 continue
             if op != "u d d" and any(phase[j] == phase[hd[0]] for j in i if j in g["L-"] + g["L+"]):
                 continue
@@ -138,7 +140,7 @@ def main(which, kmax=6):
                  for p in g[names[0]] if names[0] != "L+" or x[p] != h2]
             res[f"{op} {i}"] = a
             print(op, i, a, flush=True)
-    res["operators"] = operators(mo, m, min(kmax, 6), x, r["light d"], hd, t0) | dimension5(mo, m, min(kmax, 6), x, r, h2)
+    res["operators"] = operators(mo, m, min(kmax, 6), x, r["light d"], hu, hd, t0) | dimension5(mo, m, min(kmax, 6), x, r, h2)
     print(round(time.time() - t0), "s", Counter(x[m.s].tolist()))
     p = ru.DATA / "a2cubed_28_inside.json"
     old = json.loads(p.read_text()) if p.exists() else {}

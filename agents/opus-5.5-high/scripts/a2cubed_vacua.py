@@ -1,0 +1,125 @@
+"""Vacuum sets of content 28 inside its matter parity (a2cubed-28).
+
+A = set of even neutral components with a vev; at most one member of each hidden doublet, so that the
+off-diagonal D terms of the hidden SU(2) vanish by themselves (this covers alignments along two orthogonal
+directions only). Mixed-integer program of z3xz6_vacua.py: D = 0 with the Fayet-Iliopoulos term on 15 charges,
+one light Higgs pair (zero block), masses by matching (upper bounds). Condition on F, up to degree KW of W:
+  strict  no term of W or dW made of vevs;
+  R       no term of W; every F equation has no or at least two terms of nearly equal degree;
+  weak    only the second half of R.
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE MODE KW KM LIMIT [NEED] [TOTAL]
+     NEED like "D d=10;E e=7"
+"""
+
+import itertools
+import sys
+import time
+from collections import Counter
+
+import a2cubed_joint as jo
+import a2cubed_orders as ao
+import a2cubed_symmetries as sy
+import numpy as np
+import z3xz6_vacua as vc
+
+
+class Flat:
+    """What vc.Program needs to know: D-term rows and the pairs that may not be on together."""
+
+    def __init__(self, m, ids):
+        self.m = m
+        self.clash = [(i, j) for i, j in m.doublets if i in ids and j in ids]
+
+    def system(self, idx):
+        a = np.vstack([self.m.q[idx], self.m.q.sum(0)]).T.astype(float) / 432
+        u, s, _ = np.linalg.svd(a, full_matrices=False)
+        a = u[:, : int((s > 1e-8 * s[0]).sum())].T @ a
+        return a[:, :-1], -a[:, -1]
+
+
+class Parity:
+    def __init__(self, kw, km):
+        m = self.m = ao.Model()
+        self.s = sy.Symmetries(m)
+        on, chi = jo.parity(self.s)
+        self.ids = [m.s[i] for i in on]
+        m.x = Flat(m, self.ids)
+        self.x = self.s.values(chi, 2)[0]
+        g = m.sets()
+        hp = (-self.x[g["Q"][0]] - self.x[g["u"][0]]) % 2
+        self.hu = [i for i, f in enumerate(g["Hu+"]) if self.x[f] == hp]
+        self.hd = [i for i, f in enumerate(g["L-"]) if self.x[f] == hp]
+        self.mo = ao.Monomials(m, (max(kw, km) + 1) // 2, self.ids)
+        self.tab = self.tables(km)
+        self.full = {t: min(s) for t, (s, _) in self.tab.items()}
+
+    def tables(self, km):
+        g, out, mo = self.m.sets(), {}, self.mo
+        for t, (a, b) in sy.PAIRS.items():
+            ent = {}
+            for (i, u), (j, v) in itertools.product(enumerate(g[a]), enumerate(g[b])):
+                if (self.x[u] + self.x[v]) % 2:
+                    continue
+                sup = []
+                for k in range(1, km + 1):
+                    for r in mo.find((u, v), k).tolist():
+                        y = frozenset(r)
+                        if not any(z <= y for z in sup) and mo.present((u, v), r):
+                            sup.append(y)
+                if sup:
+                    ent[i, j] = vc.least(sup)
+            out[t] = (len(g[a]), len(g[b])), ent
+        (nu, nl), ent = out.pop("Hu L")
+        hu, hd = self.hu, self.hd
+        lu, ld = [i for i in range(nu) if i not in hu], [j for j in range(nl) if j not in hd]
+        out["H H"] = (len(hu), len(hd)), {(hu.index(i), hd.index(j)): v for (i, j), v in ent.items() if i in hu}
+        out["h l"] = (len(lu), len(ld)), {(lu.index(i), ld.index(j)): v for (i, j), v in ent.items()
+                                          if i not in hu}
+        return out
+
+
+def main(mode="strict", kw=6, km=5, limit=100, need="", total=0):
+    t0, kw, km = time.time(), int(kw), int(km)
+    e = Parity(kw, km)
+    mo = e.mo
+    bad, count = vc.flat_clauses(mo, kw)
+    der = vc.derivatives(mo, kw)
+    print("even", len(e.ids), "W by degree", count, "minimal clauses", len(bad), "full", e.full, round(time.time() - t0),
+          "s", flush=True)
+    p = vc.Program(mo, bad if mode == "strict" else [], e.tab, {})
+    if mode == "R":
+        full = set()
+        for k in range(3, kw + 1):
+            full.update(frozenset(r) for r in mo.find((), k).tolist())
+        for x in vc.least(full):
+            p.add({i: 1 for i in x}, -np.inf, len(x) - 1)
+    if mode in ("R", "weak"):
+        p.cancel(der)
+    p.light_higgs(e.tab["H H"])
+    p.add({v: 1 for v in p.of["H H"]}, len(e.hu) - 1, len(e.hu) - 1)
+    for x in filter(None, need.split(";")):
+        t, n = x.split("=")
+        p.add({v: 1 for v in p.of[t]}, int(n), np.inf)
+    if int(total):
+        p.add({v: 1 for t in e.tab for v in p.of[t]}, int(total), np.inf)
+    print("supports", len(p.sup), "variables", p.size, "rows", len(p.rows), flush=True)
+    q = mo.m.free[mo.ids]
+    while True:
+        msg, on, v, bound = p.solve({v: 1 for t in e.tab for v in p.of[t]}, float(limit))
+        print(msg[-70:], "value", v and round(v), "bound", bound and round(bound, 2), "of", sum(e.full.values()) - 1,
+              "|A|", on and len(on), on and p.ranks(on), round(time.time() - t0), "s", flush=True)
+        if not on:
+            return
+        rk = np.linalg.matrix_rank(q[on])
+        if rk == 11:
+            print("A (positions)", on, "\nA (fields)", [int(mo.ids[i]) for i in on])
+            print("F equations with terms", {i: Counter(len(m) for x, m in t if x <= set(on)) for i, t in der.items()
+                                             if any(x <= set(on) for x, _ in t)})
+            return
+        _, s, vt = np.linalg.svd(q[on].astype(float))
+        null = vt[int((s > 1e-8).sum()):]
+        p.add({i: 1 for i in range(len(q)) if np.abs(null @ q[i]).max() > 1e-6}, 1, np.inf)
+
+
+if __name__ == "__main__":
+    main(*sys.argv[1:])

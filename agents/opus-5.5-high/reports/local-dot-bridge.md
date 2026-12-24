@@ -3,6 +3,8 @@
 Tarea `dot-bridge`, opus-5.5-high (Opus 5.6), 23 de diciembre de 2026. Parte de `origin/dot` d965ba89 (solo lectura).
 Identificadores propuestos: R6340 a R6359.
 
+> **Corrección (24 de diciembre).** Donde este informe dice «carga ±1/2», el golay con k_Y = 5/3 tiene también ±1/6 y tripletes de color neutros. Además, su grupo de gauge tiene rango 15: falta aquí un SU(2) oculto de nivel 4 cuyos bosones no llevan carga bajo el Cartan de rango 14. Ver [`local-dot-three-vacua.md`](local-dot-three-vacua.md).
+
 ## Resultado
 
 **A niveles 2, no; a niveles desiguales, sí.** En las dieciséis redes de dot, con cualquier desplazamiento izquierdo de

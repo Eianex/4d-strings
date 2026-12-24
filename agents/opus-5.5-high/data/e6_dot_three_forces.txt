@@ -1,0 +1,96 @@
+== golay 13/3
+ A free susy  signed miss -2.592 at x = 17.28 (x >= 5: -2.592), normal ['-3/5', '2/5', '0']; within 0.5 for x in [14.14, 20.45] ; exact at [14.65, 20.20]
+    masses (LP vertex): {'gluino': '1.0e+12', 'wino': '1.0e+03', 'higgsino': '1.0e+12', 'H2': '3.7e+09', 'sQ': '1.0e+03', 'su': '1.0e+12', 'sd': '1.0e+12', 'sL': '1.0e+03', 'se': '1.0e+12', '8': '4.5e+17', 'u': '4.5e+17', 'd': '7.4e+16', 'L': '1.0e+03', 'e': '4.5e+17', 'W': '5.3e+08'}
+    random: best 5.15; largest fraction at one x 0.0e+00; all x 0.0e+00
+ A one M_susy signed miss +0.654 at x = 13.98 (x >= 5: +0.654), normal ['-25/49', '24/49', '0']; within 0.5 for x in none ; exact at none
+    random: best 5.72; largest fraction at one x 0.0e+00; all x 0.0e+00
+ B free susy  signed miss -2.494 at x = 17.40 (x >= 5: -2.494), normal ['-3/5', '2/5', '0']; within 0.5 for x in [14.36, 20.45] ; exact at [14.87, 20.20]
+    masses (LP vertex): {'gluino': '1.0e+12', 'wino': '1.0e+03', 'higgsino': '1.0e+12', 'H2': '8.5e+07', 'sQ': '2.5e+03', 'su': '1.0e+12', 'sd': '1.0e+12', 'sL': '1.0e+03', 'se': '1.0e+12', '8': '4.5e+17', 'u': '4.5e+17', 'd': '7.9e+16', 'L': '1.0e+03', 'e': '4.5e+17', 'W': '4.0e+08'}
+    random: best 4.88; largest fraction at one x 0.0e+00; all x 0.0e+00
+ B one M_susy signed miss +0.873 at x = 14.38 (x >= 5: +0.873), normal ['-25/49', '24/49', '0']; within 0.5 for x in none ; exact at none
+    random: best 4.20; largest fraction at one x 0.0e+00; all x 0.0e+00
+ C free susy  signed miss -2.494 at x = 17.40 (x >= 5: -2.494), normal ['-3/5', '2/5', '0']; within 0.5 for x in [14.36, 20.45] ; exact at [14.87, 20.20]
+    masses (LP vertex): {'gluino': '1.0e+12', 'wino': '1.0e+03', 'higgsino': '1.0e+12', 'H2': '8.5e+07', 'sQ': '2.5e+03', 'su': '1.0e+12', 'sd': '1.0e+12', 'sL': '1.0e+03', 'se': '1.0e+12', '8': '4.5e+17', 'u': '4.5e+17', 'd': '7.9e+16', 'L': '1.0e+03', 'e': '4.5e+17', 'W': '4.0e+08'}
+    random: best 2.71; largest fraction at one x 0.0e+00; all x 0.0e+00
+ C one M_susy signed miss +0.873 at x = 14.38 (x >= 5: +0.873), normal ['-25/49', '24/49', '0']; within 0.5 for x in none ; exact at none
+    random: best 3.14; largest fraction at one x 0.0e+00; all x 0.0e+00
+== golay 5/3
+ A free susy  signed miss -2.592 at x = 17.28 (x >= 5: -2.592), normal ['-3/5', '2/5', '0']; within 0.5 for x in [14.14, 20.45] ; exact at [14.65, 20.20]
+    masses (LP vertex): {'gluino': '1.0e+12', 'wino': '2.1e+08', 'higgsino': '1.0e+03', 'H2': '1.0e+03', 'sQ': '1.0e+03', 'su': '1.0e+03', 'sd': '1.0e+12', 'sL': '1.0e+03', 'se': '1.0e+12', '8': '4.5e+17', 'd': '4.5e+17', 'L': '1.0e+03', 'T0': '4.5e+17', 'T1/6': '2.4e+16', 'e1/6': '4.5e+17', 'e1/2': '1.7e+17'}
+    random: best 5.58; largest fraction at one x 0.0e+00; all x 0.0e+00
+ A one M_susy signed miss +0.654 at x = 13.98 (x >= 5: +0.654), normal ['-25/49', '24/49', '0']; within 0.5 for x in none ; exact at none
+    random: best 4.80; largest fraction at one x 0.0e+00; all x 0.0e+00
+ B free susy  signed miss -2.494 at x = 17.40 (x >= 5: -2.494), normal ['-3/5', '2/5', '0']; within 0.5 for x in [14.36, 20.45] ; exact at [14.87, 20.20]
+    masses (LP vertex): {'gluino': '1.0e+12', 'wino': '1.3e+08', 'higgsino': '1.0e+03', 'H2': '1.0e+03', 'sQ': '2.5e+03', 'su': '2.5e+03', 'sd': '1.0e+12', 'sL': '1.0e+03', 'se': '1.0e+12', '8': '4.5e+17', 'd': '4.5e+17', 'L': '1.0e+03', 'T0': '4.5e+17', 'T1/6': '2.5e+16', 'e1/6': '4.5e+17', 'e1/2': '1.7e+17'}
+    random: best 4.44; largest fraction at one x 0.0e+00; all x 0.0e+00
+ B one M_susy signed miss +0.873 at x = 14.38 (x >= 5: +0.873), normal ['-25/49', '24/49', '0']; within 0.5 for x in none ; exact at none
+    random: best 6.80; largest fraction at one x 0.0e+00; all x 0.0e+00
+ C free susy  signed miss -2.494 at x = 17.40 (x >= 5: -2.494), normal ['-3/5', '2/5', '0']; within 0.5 for x in [14.36, 20.45] ; exact at [14.87, 20.20]
+    masses (LP vertex): {'gluino': '1.0e+12', 'wino': '1.3e+08', 'higgsino': '1.0e+03', 'H2': '1.0e+03', 'sQ': '2.5e+03', 'su': '2.5e+03', 'sd': '1.0e+12', 'sL': '1.0e+03', 'se': '1.0e+12', '8': '4.5e+17', 'd': '4.5e+17', 'L': '1.0e+03', 'T0': '4.5e+17', 'T1/6': '2.5e+16', 'e1/6': '4.5e+17', 'e1/2': '1.7e+17'}
+    random: best 2.50; largest fraction at one x 0.0e+00; all x 0.0e+00
+ C one M_susy signed miss +0.873 at x = 14.38 (x >= 5: +0.873), normal ['-25/49', '24/49', '0']; within 0.5 for x in none ; exact at none
+    random: best 3.26; largest fraction at one x 0.0e+00; all x 0.0e+00
+== 1010 14/3
+ A free susy  signed miss -3.972 at x = 15.12 (x >= 5: -3.972), normal ['3/5', '-2/5', '0']; within 0.5 for x in [10.65, 19.83] ; exact at [11.15, 19.58]
+    masses (LP vertex): {'gluino': '2.7e+08', 'wino': '1.0e+12', 'higgsino': '1.0e+12', 'H2': '1.0e+12', 'sQ': '1.0e+03', 'su': '1.0e+03', 'sd': '1.0e+03', 'sL': '1.0e+12', 'se': '1.0e+12', 'w': '4.8e+17', 'd': '1.0e+03', 'L': '1.0e+17', 'e': '4.8e+17', 'W': '2.3e+08'}
+    random: best 3.14; largest fraction at one x 0.0e+00; all x 0.0e+00
+ A one M_susy signed miss -1.034 at x = 12.18 (x >= 5: -1.034), normal ['25/49', '-24/49', '0']; within 0.5 for x in [10.65, 15.46] ; exact at [11.15, 14.39]
+    random: best 3.34; largest fraction at one x 0.0e+00; all x 0.0e+00
+ B free susy  signed miss -3.366 at x = 15.53 (x >= 5: -3.366), normal ['3/5', '-2/5', '0']; within 0.5 for x in [11.67, 19.83] ; exact at [12.17, 19.58]
+    masses (LP vertex): {'gluino': '9.8e+07', 'wino': '1.0e+12', 'higgsino': '1.0e+12', 'H2': '1.0e+12', 'sQ': '2.5e+03', 'su': '2.5e+03', 'sd': '2.5e+03', 'sL': '1.0e+12', 'se': '1.0e+12', 'w': '4.7e+17', 'd': '2.5e+03', 'L': '1.3e+17', 'e': '4.7e+17', 'W': '1.5e+08'}
+    random: best 4.29; largest fraction at one x 0.0e+00; all x 0.0e+00
+ B one M_susy signed miss -0.557 at x = 12.72 (x >= 5: -0.557), normal ['1', '0', '0']; within 0.5 for x in [11.67, 14.99] ; exact at [12.17, 13.91]
+    random: best 1.78; largest fraction at one x 0.0e+00; all x 0.0e+00
+ C free susy  signed miss +5.865 at x = 20.16 (x >= 5: +5.865), normal ['3/5', '-2/5', '0']; within 0.5 for x in none ; exact at none
+    masses (LP vertex): {'gluino': '2.5e+03', 'wino': '1.0e+12', 'higgsino': '1.0e+12', 'H2': '1.0e+12', 'sQ': '2.6e+03', 'su': '2.5e+03', 'sd': '2.5e+03', 'sL': '1.0e+12', 'se': '1.0e+12', 'w': '4.2e+17', 'd': '1.0e+16', 'L': '4.2e+17', 'e': '4.2e+17', 'W': '6.4e+04'}
+    random: best 9.00; largest fraction at one x 0.0e+00; all x 0.0e+00
+ C one M_susy signed miss +8.670 at x = 17.35 (x >= 5: +8.670), normal ['25/49', '-24/49', '0']; within 0.5 for x in none ; exact at none
+    random: best 9.00; largest fraction at one x 0.0e+00; all x 0.0e+00
+== 1010 8/3
+ A free susy  signed miss -3.972 at x = 15.12 (x >= 5: -3.972), normal ['3/5', '-2/5', '0']; within 0.5 for x in [10.65, 19.83] ; exact at [11.15, 19.58]
+    masses (LP vertex): {'gluino': '2.7e+08', 'wino': '1.0e+12', 'higgsino': '1.0e+12', 'H2': '1.0e+12', 'sQ': '1.0e+03', 'su': '1.0e+03', 'sd': '1.0e+03', 'sL': '1.0e+12', 'se': '1.0e+12', 'w': '4.8e+17', 'd': '1.0e+03', 'L': '6.0e+16', 'e': '4.8e+17', 'L0': '4.8e+17', 'e1/2': '4.8e+17', 'W': '2.2e+10'}
+    random: best 4.06; largest fraction at one x 0.0e+00; all x 0.0e+00
+ A one M_susy signed miss -1.034 at x = 12.18 (x >= 5: -1.034), normal ['25/49', '-24/49', '0']; within 0.5 for x in [10.65, 15.46] ; exact at [11.15, 14.39]
+    random: best 4.53; largest fraction at one x 0.0e+00; all x 0.0e+00
+ B free susy  signed miss -3.366 at x = 15.53 (x >= 5: -3.366), normal ['3/5', '-2/5', '0']; within 0.5 for x in [11.67, 19.83] ; exact at [12.17, 19.58]
+    masses (LP vertex): {'gluino': '9.8e+07', 'wino': '1.0e+12', 'higgsino': '1.0e+12', 'H2': '1.0e+12', 'sQ': '2.5e+03', 'su': '2.5e+03', 'sd': '2.5e+03', 'sL': '1.0e+12', 'se': '1.0e+12', 'w': '4.7e+17', 'd': '2.5e+03', 'L': '8.1e+16', 'e': '4.7e+17', 'L0': '4.7e+17', 'e1/2': '4.7e+17', 'W': '2.5e+10'}
+    random: best 4.86; largest fraction at one x 0.0e+00; all x 0.0e+00
+ B one M_susy signed miss -0.557 at x = 12.72 (x >= 5: -0.557), normal ['1', '0', '0']; within 0.5 for x in [11.67, 14.99] ; exact at [12.17, 13.91]
+    random: best 4.43; largest fraction at one x 0.0e+00; all x 0.0e+00
+ C free susy  signed miss +5.865 at x = 20.16 (x >= 5: +5.865), normal ['3/5', '-2/5', '0']; within 0.5 for x in none ; exact at none
+    masses (LP vertex): {'gluino': '2.5e+03', 'wino': '1.0e+12', 'higgsino': '1.0e+12', 'H2': '1.0e+12', 'sQ': '2.6e+03', 'su': '2.5e+03', 'sd': '2.5e+03', 'sL': '1.0e+12', 'se': '1.0e+12', 'w': '4.2e+17', 'd': '1.0e+16', 'L': '4.2e+17', 'e': '4.2e+17', 'L0': '4.2e+17', 'e1/2': '4.2e+17', 'W': '4.9e+06'}
+    random: best 9.00; largest fraction at one x 0.0e+00; all x 0.0e+00
+ C one M_susy signed miss +8.670 at x = 17.35 (x >= 5: +8.670), normal ['25/49', '-24/49', '0']; within 0.5 for x in none ; exact at none
+    random: best 9.00; largest fraction at one x 0.0e+00; all x 0.0e+00
+== 0110 17/3
+ A free susy  signed miss +10.528 at x = 11.42 (x >= 5: +10.528), normal ['1', '0', '0']; within 0.5 for x in none ; exact at none
+    masses (LP vertex): {'gluino': '1.0e+03', 'wino': '1.0e+03', 'higgsino': '1.0e+12', 'H2': '1.0e+12', 'sQ': '1.0e+03', 'su': '1.0e+03', 'sd': '1.0e+03', 'sL': '1.0e+12', 'se': '1.0e+12', 'd': '1.0e+03', 'L': '1.5e+14', 'e': '5.5e+17', 'W': '1.0e+03'}
+    random: best 9.00; largest fraction at one x 0.0e+00; all x 0.0e+00
+ A one M_susy signed miss +11.034 at x = 10.93 (x >= 5: +11.034), normal ['1/4', '3/8', '-3/8']; within 0.5 for x in none ; exact at none
+    random: best 9.00; largest fraction at one x 0.0e+00; all x 0.0e+00
+ B free susy  signed miss +11.012 at x = 11.67 (x >= 5: +11.012), normal ['4/7', '3/14', '-3/14']; within 0.5 for x in none ; exact at none
+    masses (LP vertex): {'gluino': '2.5e+03', 'wino': '1.0e+03', 'higgsino': '1.0e+12', 'H2': '1.0e+12', 'sQ': '2.5e+03', 'su': '2.8e+03', 'sd': '2.5e+03', 'sL': '1.0e+12', 'se': '1.0e+12', 'd': '2.5e+03', 'L': '2.6e+14', 'e': '5.5e+17', 'W': '1.0e+03'}
+    random: best 9.00; largest fraction at one x 0.0e+00; all x 0.0e+00
+ B one M_susy signed miss +11.521 at x = 11.16 (x >= 5: +11.521), normal ['1', '0', '0']; within 0.5 for x in none ; exact at none
+    random: best 9.00; largest fraction at one x 0.0e+00; all x 0.0e+00
+ C free susy  signed miss +13.754 at x = 13.52 (x >= 5: +13.754), normal ['4/7', '3/14', '-3/14']; within 0.5 for x in none ; exact at none
+    masses (LP vertex): {'gluino': '2.5e+03', 'wino': '1.0e+03', 'higgsino': '1.0e+12', 'H2': '1.0e+12', 'sQ': '2.5e+03', 'su': '2.7e+03', 'sd': '2.5e+03', 'sL': '1.0e+12', 'se': '1.0e+12', 'd': '1.0e+16', 'L': '2.9e+16', 'e': '5.1e+17', 'W': '1.0e+03'}
+    random: best 9.00; largest fraction at one x 0.0e+00; all x 0.0e+00
+ C one M_susy signed miss +14.457 at x = 12.82 (x >= 5: +14.457), normal ['1', '0', '0']; within 0.5 for x in none ; exact at none
+    random: best 9.00; largest fraction at one x 0.0e+00; all x 0.0e+00
+== 0110 8/3
+ A free susy  signed miss +4.753 at x = 18.76 (x >= 5: +4.753), normal ['8/11', '0', '-3/11']; within 0.5 for x in none ; exact at none
+    masses (LP vertex): {'gluino': '1.0e+03', 'wino': '1.0e+12', 'higgsino': '1.0e+12', 'H2': '1.0e+12', 'sQ': '1.0e+03', 'su': '9.4e+11', 'sd': '1.0e+03', 'sL': '1.0e+12', 'se': '1.0e+12', 'd': '1.0e+03', 'L': '4.3e+17', 'e': '4.3e+17', 'L0': '7.9e+07', 'e1/2': '4.3e+17'}
+    random: best 9.00; largest fraction at one x 0.0e+00; all x 0.0e+00
+ A one M_susy signed miss +6.936 at x = 14.97 (x >= 5: +6.936), normal ['25/49', '0', '-24/49']; within 0.5 for x in none ; exact at none
+    random: best 9.00; largest fraction at one x 0.0e+00; all x 0.0e+00
+ B free susy  signed miss +5.180 at x = 18.99 (x >= 5: +5.180), normal ['8/11', '0', '-3/11']; within 0.5 for x in none ; exact at none
+    masses (LP vertex): {'gluino': '2.5e+03', 'wino': '1.0e+12', 'higgsino': '1.0e+12', 'H2': '1.0e+12', 'sQ': '2.5e+03', 'su': '9.7e+11', 'sd': '2.5e+03', 'sL': '1.0e+12', 'se': '1.0e+12', 'd': '2.5e+03', 'L': '4.3e+17', 'e': '4.3e+17', 'L0': '1.9e+08', 'e1/2': '4.3e+17'}
+    random: best 9.00; largest fraction at one x 0.0e+00; all x 0.0e+00
+ B one M_susy signed miss +7.267 at x = 15.37 (x >= 5: +7.267), normal ['25/49', '0', '-24/49']; within 0.5 for x in none ; exact at none
+    random: best 9.00; largest fraction at one x 0.0e+00; all x 0.0e+00
+ C free susy  signed miss +7.660 at x = 21.11 (x >= 5: +7.660), normal ['8/11', '0', '-3/11']; within 0.5 for x in none ; exact at none
+    masses (LP vertex): {'gluino': '2.5e+03', 'wino': '1.0e+12', 'higgsino': '1.0e+12', 'H2': '1.0e+12', 'sQ': '2.5e+03', 'su': '9.5e+11', 'sd': '2.5e+03', 'sL': '1.0e+12', 'se': '1.0e+12', 'd': '1.0e+16', 'L': '4.1e+17', 'e': '4.1e+17', 'L0': '2.8e+12', 'e1/2': '4.1e+17'}
+    random: best 9.00; largest fraction at one x 0.0e+00; all x 0.0e+00
+ C one M_susy signed miss +9.738 at x = 17.49 (x >= 5: +9.738), normal ['1', '0', '0']; within 0.5 for x in none ; exact at none
+    random: best 9.00; largest fraction at one x 0.0e+00; all x 0.0e+00

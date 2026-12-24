@@ -4,6 +4,64 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 24 de diciembre de 2026 (cuarta entrada) · Frente B: el top ya no es el problema de S5c, y la clase rígida da 45 modelos que pasan los filtros baratos
+
+**La idea.** Cuatro trabajos terminados. Uno pregunta si S5c puede dar un quark top tan pesado como el real. Otro busca más modelos en la clase rígida sin supersimetría. Los otros dos preguntan por qué casi siempre salen familias en número par y si se puede dividir entre tres.
+
+**Qué salió.**
+- **El top no cierra S5c (R6190 a R6192).** Se une al Higgs con una fuerza de 0,24 a 0,53 en las cinco formas internas que quedan, y hasta 0,68 en otras nuevas. Hacen falta entre 0,43 y 0,58. *Comprobado con código, con una aproximación que podría quitarle hasta un 45 %.*
+- **En este estudio ninguna forma lo pasa todo a la vez (R6193).** Con el top y el charm bien, la hipercarga falla por 2,1 o más y el límite es 2. Con el charm y las fuerzas bien, el top se queda en 0,29 y pedimos 0,3. *Comprobado con código en las formas miradas; el charm hay que ajustarlo a mano.*
+- **Sin supersimetría hay 45 modelos que pasan los filtros baratos (R6262).** Hemos mirado el 5,5 % de la clase rígida. *Comprobado con código, solo reglas de selección: dicen qué masas están permitidas, no cuánto valen.*
+
+| filtro en la clase rígida sin supersimetría | quedan |
+|---|---:|
+| desplazamientos mirados | 209 682 |
+| con tres familias y sin taquión de entrada | 317 |
+| modelos distintos entre ellos | 198 |
+| con un orden de masas razonable y todos los pares de más pesados | **45** |
+
+- **El mejor tiene solo 14 pares de partículas de más (R6263).** El candidato de SU(4) tenía 38. Aquí el color es SU(3) por separado, sin un grupo mayor alrededor. Su defecto es que up y charm salen parecidos. *Comprobado con código; no sabemos si es estable.*
+- **Las familias completas siguen saliendo en número par (R6440 a R6444).** En los modelos supersimétricos de esta clase no hay ninguna excepción, y no está demostrado. Sí es falso que el número de quarks Q sea siempre par: hay casos con 1, 3 y 5, todos con una hipercarga que no es consistente por sí sola. *Comprobado con código.*
+- **Dividir entre tres no basta (R6360 a R6366).** Hay un modelo supersimétrico con tres familias exactas, pero dentro de un SU(5) que nada rompe. En once formas internas nuevas, con 723 clases, tampoco sale fuera de SU(5). *Comprobado contando vectores en las 723 y con el motor exacto en 60. Cinco de las once no se repitieron con la versión final del programa.*
+
+**Correcciones nuestras.**
+- **R6170 y R6171.** Cuatro formas internas de S5c escondían un bosón W casi sin masa que no habíamos mirado (R6194). Tres estaban entre las ocho que dábamos por buenas, y una era la mejor para las fuerzas. Quedan cinco. El mejor fallo pasa de 1,3 a 1,6 y la parte que pasa, del 21 % al 5 % como mucho.
+- **R6172.** El top de 0,06 no era del modelo. El programa guardaba la solución de campos más pequeños.
+- **R6187.** Decía «familias» y vale para familias completas.
+
+**Qué significa.** S5c ya no tiene un fallo único que lo tumbe, pero acertar en todo pide ajustes. La clase rígida sin supersimetría gana interés: hay donde elegir. Pasar los filtros no quiere decir que un modelo aguante la primera corrección cuántica.
+
+**Qué viene.** Calcular qué masa da la primera corrección cuántica a los escalares del modelo de 14 pares, empezando por los que tienen color o carga eléctrica. En S5c hay en marcha una última búsqueda conjunta que añade el bottom y el tau.
+
+**Registro:** R6190 a R6196, R6260 a R6265, R6360 a R6366 y R6440 a R6444; cambiados R6166, R6170, R6171, R6172, R6187, R6250, R6252 y R6392. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 100 a 103.
+
+## 24 de diciembre de 2026 (tercera entrada) · Frente B: una clase de modelos cerrada con supersimetría y un candidato nuevo sin ella
+
+**La idea.** Cinco trabajos terminados. Dos buscan modelos en sitios nuevos, uno mira por qué fallan los de tres familias que ya había, uno pregunta qué puede fijar la intensidad de la cuerda y el último repasa una cuenta nuestra.
+
+**Qué salió.**
+- **La clase rígida no tiene un modelo supersimétrico útil (R6186 a R6189).** Es la clase en la que el espacio interno no se puede deformar. La hemos recorrido entera: 46 redes y 81 974 modelos. Fuera de grupos mayores, el número de familias completas sale siempre par. Hay 78 casos con tres familias, encerrados en un SU(5) o mayor que nada puede romper. *Comprobado con código; por qué es par no lo sabemos.*
+- **Sin supersimetría sí hay un candidato (R6250, R6251).** Tiene tres familias, ningún taquión y ningún módulo del espacio interno que ajustar. La fuerza de color va dentro de un SU(4). Por cargas puede romperse justo al Modelo Estándar. *Comprobado con código en el orden más bajo. No sabemos si es estable.*
+- **Los giros 6A que intercambian dos bloques no son una clase aparte (R6320 a R6329).** Son un trozo de la anterior escrito de otra forma. Dan un modelo con seis familias. El único con tres no tiene supersimetría y lleva 20 taquiones, así que se cae. *Comprobado con código; los casos de orden 3 llevan menos comprobaciones.*
+- **Los tres modelos de familias en las redes de dot tropiezan (R6430 a R6439).**
+
+| red | qué pasa |
+|---|---|
+| 0110 | las fuerzas no cuadran con ninguna masa de las partículas de más: fallo de al menos 4,8 |
+| 1010 | solo cuadran con tres parejas de tripletes de color ligeras, un peligro serio para el protón |
+| golay | cuadran en una esquina, pero una simetría oculta anula los acoplos que harían falta |
+
+  *Lo de las fuerzas, comprobado con código a un lazo. Lo de la simetría, deducido y comprobado con código.*
+- **Nada de lo que tenemos fija el dilatón, el campo que decide la intensidad de la cuerda (R6390 a R6397).** En S5c una regla de pesos impide la salida más prometedora. *La regla está demostrada en el modelo y la hemos comprobado otra vez con código aparte. Lo que se deduce de ella es un argumento físico, no una prueba.*
+
+**Una corrección nuestra.** Los umbrales de S5c (R6134) tenían un error de 0,0186 en los tres totales. Los buenos son −7,011, −6,413 y −7,312. Es el mismo error en las tres fuerzas, así que las diferencias no cambian, y son lo único que usamos después. *Comprobado con dos programas distintos, que ahora coinciden en 8 decimales en la parte corregida.*
+
+**Qué significa.** La vía supersimétrica se estrecha: esta clase está cerrada con los dos pesos dobles, y en golay los acoplos sencillos son cero. El candidato de SU(4) es nuevo y no tiene forma interna que ajustar. Puede caer en la próxima prueba, como cayeron otros sin supersimetría.
+
+**Qué viene.** Calcular la masa que la primera corrección cuántica da a cada escalar del modelo de SU(4). Si alguno con color o con carga eléctrica sale con masa al cuadrado negativa, queda descartado.
+
+**Registro:** R6186 a R6189, R6250 a R6252, R6320 a R6329, R6380, R6381, R6390 a R6397 y R6430 a R6439; cambiados R6134, R6342 y R6348. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 95 a 99.
+
 ## 24 de diciembre de 2026 (segunda entrada) · Frente B: el hermano (3, 0) de S5c pasa cinco pruebas y cae en la sexta, el bottom y el tau
 
 **La idea.** S5c tiene parientes: modelos hechos con la misma receta y otra forma interna. Los hemos contado todos y hemos sometido al más prometedor, llamado (3, 0), a seis pruebas. El orden y las condiciones de fallo se escribieron antes de calcular.
@@ -40,17 +98,17 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 
 **Qué salió.**
 - **Los números se pueden calcular, y una simetría fija sus signos (R6169).** Los 18 acoplos son en realidad tres funciones. *Comprobado con código, con dos métodos.*
-- **El vacío existe (R6170).** El espacio interno tiene que cumplir dos condiciones. Las hemos resuelto en ocho formas distintas, sin partículas peligrosamente ligeras. *Comprobado con código. No es exacto: vale hasta términos muy pequeños.*
-- **Las fuerzas pasan por poco (R6171).** Si las partículas sobrantes pesan todas lo mismo, el fallo es de 2,3 a 4,1. Si cada una puede pesar hasta tres veces más o menos, tres de las ocho formas bajan de 2. *Comprobado con código; la masa de esas partículas no está calculada.*
-- **El top sale mal (R6172).** Queda nueve veces débil, y el charm demasiado cerca de él. *Comprobado con código, al primer orden.*
+- **El vacío existe (R6170).** El espacio interno tiene que cumplir dos condiciones. Las hemos resuelto en cinco formas distintas, sin partículas peligrosamente ligeras. (*Corregido:* decíamos ocho, pero tres tienen un bosón casi sin masa que no habíamos mirado, R6194.) *Comprobado con código. No es exacto: vale hasta términos muy pequeños.*
+- **Las fuerzas pasan por poco (R6171).** Si las partículas sobrantes pesan todas lo mismo, el fallo es de 2,6 a 4,1. Si cada una puede pesar hasta tres veces más o menos, dos de las cinco formas bajan de 2. (*Corregido:* la mejor de las tres que dábamos ya no cuenta.) *Comprobado con código; la masa de esas partículas no está calculada.*
+- **El top salía mal (R6172).** *Corregido:* salía muy débil porque el programa se quedaba con la solución de campos más pequeños. Con campos mayores sale bien (cuarta entrada del 24, R6192). El charm sigue demasiado cerca de él. *Comprobado con código, al primer orden.*
 - **Otro programa independiente da los mismos recuentos (R6300 a R6305).** También aclara un punto: que no haya un vacío perfecto depende de 387 números muy pequeños que nadie ha calculado.
 
 | forma del espacio interno | fallo con masas iguales | mejor caso | parte de las combinaciones que pasa |
 |---|---:|---:|---:|
-| la mejor | 2,3–2,5 | 1,3 | 8–21 % |
+| ~~la mejor~~ (retirada) | ~~2,3–2,5~~ | ~~1,3~~ | ~~8–21 %~~ |
 | la segunda | 2,6–2,9 | 1,6 | hasta 5 % |
 | la tercera | 2,9–3,1 | 1,9 | casi nada |
-| las otras cinco | 3,1–4,1 | 2,04 | nada |
+| las otras tres | 3,1–4,1 | 2,04 | nada |
 
 **Dos resultados más.**
 - **Por qué nos sobran octetes (R6173).** Los obliga el giro de 180° que usamos. Hay otro giro de orden 6, llamado Z6-I, que no los obliga. *Deducido, para una parte del espectro.*

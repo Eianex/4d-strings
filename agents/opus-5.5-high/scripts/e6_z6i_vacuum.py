@@ -27,6 +27,8 @@ def load(row, frame):
     roots, frs = d["roots"], d["frames"]
     a, b, w, f = frs[frame]
     y = f - (4 * a + 2 * b) / 3 - w
+    span = np.linalg.pinv(roots) @ roots
+    rho = roots[roots @ np.random.default_rng(1).normal(size=18) > 0].sum(0) / 2
     out = []
     for m, o in enumerate(ms.report(row)):
         orb = [o["x"]]
@@ -35,10 +37,13 @@ def load(row, frame):
                 z = x - 2 * (x @ r) / (r @ r) * r
                 if not any(np.abs(z - u).max() < 1e-5 for u in orb):
                     orb.append(z)
+        top = max(orb, key=lambda x: x @ rho)                   # Casimir of the nonabelian group
+        cas = top @ span @ top + 2 * top @ rho
         for x in orb:
             la, lb, t = (round(2 * x @ v) for v in (a, b, w))
             y6 = round(6 * x @ y)
             out.append({"multiplet": m, "x": x, "mu": o["pole"] + o["smooth"], "n": o["n"],
+                        "C2": cas,
                         "sector": o["sector"], "r": o["r"], "sm": (la, lb, t, y6),
                         "pole": o["pole"], "smooth": o["smooth"], "error": o["error"],
                         "dim": len(orb), "singlet": not any((la, lb, t, y6)),
@@ -137,15 +142,17 @@ def table(fields):
     for g in seen.values():
         c = Counter(tuple(f["sm"]) for f in g if min(f["sm"][:3]) >= 0)
         f = g[0]
-        rows.append([f["sector"], f["dim"], f["n"], round(f["pole"], 2), round(f["smooth"], 2),
+        rows.append([f["sector"], f["dim"], f["n"], round(float(f["C2"]), 3),
+                     round(f["pole"], 2), round(f["smooth"], 2),
                      round(f["mu"], 2), round(f["error"], 2), {str(k): v for k, v in c.items()}])
-    return sorted(rows, key=lambda t: t[5])
+    return sorted(rows, key=lambda t: t[6])
 
 
 def main(row, frame):
     fields, roots, sm = load(row, frame)
     couplings(fields)
     rows = table(fields)
+    print("sector, dimension, copies, C2, pole, smooth, total, error, weights (SU(3), 2 T3, 6 Y)")
     for r in rows:
         print(*r)
     if len(sys.argv) > 3:

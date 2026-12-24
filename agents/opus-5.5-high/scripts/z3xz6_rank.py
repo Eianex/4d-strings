@@ -241,15 +241,21 @@ def flavour(m, mo, rec=None, kmax=4):
     return a, out
 
 
-def study(r, kmax=7):
-    t0, key = time.time(), register(r)
-    m = yk.Model(key)
+def load(r):
+    """Model with exact rules; the colour frame is turned (3 <-> 3bar) if Q is not a (0, 1)."""
+    m = yk.Model(register(r))
     if abs(len(m.t.get((0, 1, 1, 1), [])) - len(m.t.get((1, 0, 1, -1), []))) != 3:
-        r["co"] = [r["co"][1], r["co"][0], r["co"][2]]  # 3 <-> 3bar: the programs want Q = (0, 1)
+        r["co"] = [r["co"][1], r["co"][0], r["co"][2]]
         m = yk.Model(register(r))
     g = m.sets()
     net = [len(g[a]) - len(g[b]) for a, b in (("Q", "Qb"), ("u", "U"), ("d", "D"), ("e", "E"))]
     assert [*net, len(g["L-"]) - len(g["Hu+"])] == [3] * 5, net
+    return m
+
+
+def study(r, kmax=7):
+    t0, m = time.time(), load(r)
+    g = m.sets()
     out = {k: r[k] for k in r if k not in ("Y", "co", "216 h", "216 s")}
     pairs = {"D d": "D", "Hu L": "Hu+", "E e": "E"}
     n = {t: len(g[a]) for t, a in pairs.items()} | {

@@ -24,6 +24,7 @@ import z3xz6_index as zx
 import z3xz6_sib_hyper as hy
 
 hy.KMAX = 10 / 3 + 1e-5
+NODES = 12000  # searches cut here are listed in OUT.open
 
 
 class Spec(hy.Spec):
@@ -61,10 +62,19 @@ class Spec(hy.Spec):
         return out
 
 
+def clean(q, case):
+    """(charges without rounding noise, integers 72 q.b_i)."""
+    b = zx.basis(case)
+    z = np.round(72 * q @ b.T)
+    x = z @ np.linalg.pinv(72 * b.T)
+    assert np.abs(x - q).max(initial=0) < 1e-5
+    return x, z.astype(np.int64)
+
+
 def fields(m):
     """Left-handed charged fields of the index with equal charges added (entries can be 1/2)."""
     q, n = m.left_handed()
-    key = np.round(72 * q @ zx.basis(m.case).T).astype(np.int64)
+    q, key = clean(q, m.case)
     _, first, inv = np.unique(key @ zx.KEY, return_index=True, return_inverse=True)
     w = np.bincount(inv.ravel(), n)
     assert np.abs(w - np.round(w)).max() < 1e-6, "number of fields not integer"
@@ -120,7 +130,7 @@ def main(path, case, groups, out, lo=0, hi=10**9):
                     continue
                 stat["models, N = 1"] += 1
                 if v is None:
-                    v, _ = m.vectors()
+                    v = clean(m.vectors()[0], case)[0]
                     f = ct.factors(v)
                     dummy = Spec(v, np.ones(len(v)), v)
                     fr = [
@@ -130,6 +140,7 @@ def main(path, case, groups, out, lo=0, hi=10**9):
                     ]
                     assert f and fr
                 net = m.net()
+                net = clean(net[0], case)[0], net[1]
                 good = [x for x in fr if colour(net, x[1])]
                 if c % 100 == 0:
                     assert zx.gs(case, *net) < 1e-6
@@ -151,8 +162,12 @@ def main(path, case, groups, out, lo=0, hi=10**9):
                     if e is None:
                         continue
                     stat["frames searched"] += 1
-                    z = hy.Search(e, x.trace, 100000)
+                    z = hy.Search(e, x.trace, NODES)
                     stat["not complete"] += not z.full
+                    if not z.full:
+                        a = [case, i, lift, kappa, name, k, len(x.u), z.nodes, bool(z.found)]
+                        with open(out + ".open", "a", encoding="utf8") as g:
+                            g.write(json.dumps(a) + "\n")
                     if not z.found:
                         continue
                     ys = [

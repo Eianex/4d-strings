@@ -1,0 +1,227 @@
+# ruff: noqa: E501
+r"""Search for the best vacuum pattern of a content by annealing over sets of vevs (task wide-tests): tests 3, 4, P and 5 together.
+
+State: a set S of vevs, one component of each multiplet, always D-flat (linear program) and protected: a covector y with y.q >= 0 on S and
+y.(H_u + L) > 0 for all L (linear program). Moves: one to three vevs on or off. Cost: pairs without mass; larger group left; least miss of the
+three forces with at most N chosen copies, every other copy at M_s eps^k with its true least order k (minimum assignment over the allowed terms).
+Every good set is measured again with the functions of a2cubed_rank_tests.py (712eb02b) and exact certificates. A sample: "not found" is no proof.
+Run: python FILE DEFINITIONS.json OUT.jsonl KMAX N SECONDS SEEDS ROW:TORSION:ORDER ...
+"""
+
+import itertools
+import json
+import sys
+import time
+from math import log, pi, sqrt
+
+import a2cubed_check_models as cm
+import a2cubed_rank_fields as rf
+import a2cubed_rank_tests as rt
+import numpy as np
+import wide_tests_protect as wp
+from scipy.optimize import linear_sum_assignment, linprog
+
+L0 = log(5.27e17 * sqrt(4 * pi / 12) / rt.MZ)
+NONE = 99
+
+
+class Forces:
+    """Least miss for given orders and at most n chosen copies; M_s(x) linear around 1/alpha_st = 12 (checked later without this)."""
+
+    def __init__(self):
+        self.memo, self.lp = {}, {}
+
+    def one(self, sums, chosen, light):
+        key = tuple(sorted(sums.items())), chosen, light
+        if key in self.lp:
+            return self.lp[key]
+        free = [(t, 0) for t in chosen] + [(t, 5) for t in light]
+        n = len(free)
+        a = np.zeros((3, n + 4))  # free masses, E, su, x, miss
+        for i, (t, _) in enumerate(free):
+            a[:, i] = rt.db(t) / 2 / pi
+        for t, k in sums.items():
+            a[:, n] += rt.db(t) * k / 2 / pi
+        sb, b = rt.SUSY / 2 / pi, rt.SM / 2 / pi
+        a[:, n + 1], a[:, n + 2] = -sb, rt.K - (sb + b) / 24
+        const = sb * (L0 + log(rt.MZ / 1e3) + 0.5) + b * (L0 + 0.5) - rt.INV
+        m = np.zeros((3, n + 4))
+        m[:, -1] = 1
+        ub, rhs = [*(a - m), *(-a - m)], [*(-const), *const]
+        for i, (_, k) in enumerate(free):
+            if k:
+                w = np.zeros(n + 4)
+                w[n], w[i] = k, -1
+                ub.append(w)
+                rhs.append(0)
+        top = [(0, L0 + log(rt.MZ / rt.floor(t, False))) for t, _ in free]
+        c = np.zeros(n + 4)
+        c[-1] = 1
+        r = linprog(c, A_ub=np.array(ub), b_ub=rhs, bounds=[*top, (log(2), log(20)), (0, log(10)), (5, 25), (0, None)], method="highs")
+        self.lp[key] = float(r.x[-1]) if r.status == 0 else 99.0
+        return self.lp[key]
+
+    def least(self, orders, n):
+        key = tuple((t, tuple(k)) for t, k in sorted(orders.items())), n
+        if key in self.memo:
+            return self.memo[key]
+        light = tuple(t for t, ks in orders.items() for k in ks if k == NONE)
+        copies = sorted({(t, k) for t, ks in orders.items() for k in ks if k != NONE})
+        best = 99.0 + 5 * max(0, len(light) - n)
+        for m in range(n - len(light) + 1):
+            for c in itertools.combinations_with_replacement(copies, m):
+                if any(orders[t].count(k) < c.count((t, k)) for t, k in c):
+                    continue
+                sums = {t: sum(k for k in ks if k != NONE) for t, ks in orders.items()}
+                for t, k in c:
+                    sums[t] -= k
+                best = min(best, self.one(sums, tuple(t for t, _ in c), light))
+        self.memo[key] = best
+        return best
+
+
+class Anneal:
+    def __init__(self, st, cov, h, kmax, n, forces, seed):
+        self.st, self.cov, self.h, self.kmax, self.n, self.F = st, cov, h, kmax, n, forces
+        self.rng = np.random.default_rng(seed)
+        self.col = (cov.q / cov.scale).astype(float)
+        self.mu = (cov.mu(h) / cov.scale).astype(float)
+        self.same = {}
+        for k, (i, _) in enumerate(cov.vev):
+            self.same.setdefault(i, []).append(k)
+        self.sup, hs = {}, st.comps(wp.UP)
+        for t in st.types():
+            R, C = st.comps(t), st.comps(rt.bar(t))
+            cols = [j for j in range(len(C)) if not (t == wp.L and C[j] == h)]
+            want = min(len(R), len(cols)) - st.eaten[t]
+            if want > 0:
+                at = {j: a for a, j in enumerate(cols)}
+                rows = [(i, at[j], k, m) for (t2, i, j), s in cov.every.items() if t2 == t and j in at for k, m in s if k <= kmax]
+                a = np.zeros((len(rows), len(cov.vev)), bool)
+                for x, r in enumerate(rows):
+                    a[x, list(r[3])] = True
+                self.sup[t] = (len(R), len(cols), want, np.array([r[:3] for r in rows], int).reshape(-1, 3), a)
+        self.tops = hs
+        st.set_vevs(cov.vev)
+        self.best = {}
+
+    def protected(self, on):
+        n = self.col.shape[1]
+        a = np.vstack([np.hstack([-self.col[on], np.zeros((len(on), 1))]), np.hstack([-self.mu, np.ones((len(self.mu), 1))])])
+        r = linprog(np.r_[np.zeros(n), -1], A_ub=a, b_ub=np.zeros(len(a)), bounds=[(-1, 1)] * n + [(0, None)], method="highs")
+        return r.status == 0 and r.x[-1] > 1e-4
+
+    def orders(self, on):
+        off = np.ones(len(self.cov.vev), bool)
+        off[on] = False
+        out = {}
+        for t, (nr, nc, want, e, a) in self.sup.items():
+            ok = ~(a & off).any(1)
+            m = np.full((nr, nc), 50.0)
+            np.minimum.at(m, (e[ok, 0], e[ok, 1]), e[ok, 2])
+            i, j = linear_sum_assignment(m)
+            ks = sorted(m[i, j].astype(int).tolist())[:want]
+            out[t] = [k if k < 50 else NONE for k in ks]
+        return out
+
+    def cost(self, on):
+        od = self.orders(on)
+        left = self.st.left(on)
+        c = 6.0 * sum(k == NONE for t, ks in od.items() if t[0] or t[1] for k in ks) + 2.0 * (left[0] - 4 + left[1])
+        c += 0 if c else 0
+        od2 = {t: [k for k in ks if not (k == NONE and (t[0] or t[1]))] for t, ks in od.items()}
+        f = self.F.least(od2, self.n)
+        return c + min(f, 30.0), od, f
+
+    def run(self, on, seconds):
+        t0, moves = time.time(), 0
+        now = sorted(on)
+        c, od, f = self.cost(now)
+        while time.time() - t0 < seconds:
+            moves += 1
+            T = 0.6 * (1 - (time.time() - t0) / seconds) + 0.03
+            new = set(now)
+            for _ in range(int(self.rng.integers(1, 4))):
+                if self.rng.random() < 0.5 and len(new) > 1:
+                    new.discard(int(self.rng.choice(sorted(new))))
+                else:
+                    k = int(self.rng.integers(len(self.cov.vev)))
+                    new -= set(self.same[self.cov.vev[k][0]])
+                    new.add(k)
+            r = self.st.flat(sorted(new))
+            if r is None or not r[0]:
+                continue
+            new = [int(k) for k in r[0]]
+            if new == now or not self.protected(new):
+                continue
+            c2, od2, f2 = self.cost(new)
+            if c2 <= c or self.rng.random() < np.exp((c - c2) / T):
+                now, c, od, f = new, c2, od2, f2
+                key = str(sorted((rt.name(t), k) for t, k in od.items()))
+                if c < 0.6 and key not in self.best:
+                    self.best[key] = c, now, od
+                    if len(self.best) >= 12:
+                        break
+        return moves, c, od
+
+
+def measure(st, cov, h, on):
+    """Tests 3, 4, P, 5 of the set with random coefficients and exact fractions."""
+    v = [cov.vev[k] for k in on]
+    st.set_vevs(v)
+    s, x = st.flat(range(len(on)))
+    st.mass_terms()
+    rk, _ = st.ranks(s, x)
+    od, ex = st.orders(rk), st.exact(s, x)
+    c, f = wp.tuned(od)
+    out = {"H_u": h, "vevs": [v[i] for i in s], "left (Cartan, roots)": st.left(s), "colour pairs without mass": wp.colour_missing(st, rk), "light up": st.light_top(h, s, x),
+           "orders": {rt.name(t): k for t, k in od.items()}, "exact |v|^2": [str(e) for e in ex] if ex else None, "covector": cov.certificate(h, [on[i] for i in s]),
+           "copies (all, chosen, light)": c, "forces": f.get("least number")}  # fmt: skip
+    sv = out["light up"]
+    out["passes 3, 4, P"] = bool(ex and out["covector"] and out["left (Cartan, roots)"] == (4, 0) and not out["colour pairs without mass"] and sv[0] >= 0.3 and (len(sv) == 1 or sv[1] < 1e-6))
+    st.set_vevs(cov.vev)
+    return out
+
+
+def main(defs, out, kmax, n, seconds, seeds, *models):
+    for m in models:
+        t0 = time.time()
+        row, tor, o = map(int, m.split(":"))
+        st = rt.Study(rf.load(defs, row, o, tor))
+        st.content()
+        st.up()
+        cov, F = wp.Cover(st), Forces()
+        cov.terms(int(kmax))
+        rec, best = {"model": m, "kmax": int(kmax), "chosen at most": int(n), "runs": []}, None
+        for i in st.top:
+            h = st.H[i]
+            for seed in range(int(seeds)):
+                a, on, _ = cov.solve(h, seed, 40)
+                if on is None:
+                    rec["runs"].append({"H_u": h, "covector": {2: "impossible"}.get(a, "undecided")})
+                    print("  ", m, h, rec["runs"][-1], flush=True)
+                    if a == 2:
+                        break
+                    continue
+                st.set_vevs(cov.vev)
+                an = Anneal(st, cov, h, int(kmax), int(n), F, seed)
+                moves, c, od = an.run([int(k) for k in st.flat(on)[0]], float(seconds))
+                run = {"H_u": h, "seed": seed, "moves": moves, "last cost": round(c, 2), "sets": len(an.best), "orders": {rt.name(t): k for t, k in od.items()}}
+                got = []
+                for _, on2, _ in sorted(an.best.values(), key=lambda b: b[0])[:4]:
+                    r = measure(st, cov, h, on2)
+                    got.append((r["passes 3, 4, P"], r["copies (all, chosen, light)"], r["light up"]))
+                    if r["passes 3, 4, P"] and (best is None or r["copies (all, chosen, light)"] < best["copies (all, chosen, light)"]):
+                        best = r
+                run["measured"] = got
+                rec["runs"].append(run)
+                print("  ", m, run, round(time.time() - t0), "s", flush=True)
+        rec["best"] = best
+        rec["seconds"], rec["peak MB"] = round(time.time() - t0), round(cm.memory())
+        with open(out, "a", encoding="utf8") as fo:
+            fo.write(json.dumps(rec, default=lambda v: v.item()) + "\n")
+        print(m, "BEST", best and (best["copies (all, chosen, light)"], best["orders"], best["forces"]), rec["seconds"], "s", rec["peak MB"], "MB", flush=True)
+
+
+if __name__ == "__main__":
+    main(*sys.argv[1:])

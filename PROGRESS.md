@@ -1,103 +1,90 @@
-# Avances de todas las ramas
+# Avances de Opus 5.5 B
 
-## 21 de diciembre de 2026 · Tres dobletes con color y una prueba pendiente de hipercarga
+Rama `model/opus-5.5-b`, segunda línea independiente de Opus 5.5, creada el 18 de diciembre de 2026
+a partir de `model/opus-5.5-high`. Lo más nuevo arriba. Las entradas anteriores a la creación de esta
+rama son las de `model/opus-5.5-high` y se conservan tal cual. El resumen conjunto de todos los
+modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3 (N = 6),
+por decisión del dueño.
 
-**Dos formas de unir cuatro piezas.** Los resultados R5021–30 relacionan
-el código ternario de los cuatro bloques con las ocho clases quirales
-de la construcción de puntos fijos. La simetría de las piezas y la
-del vacío son preguntas diferentes. En el censo de 582 giros, 96 pasan
-el filtro de tres familias por puntos fijos. Se estudiaron en detalle
-dos representantes. Al intercambiar dos bloques aparecen nueve grupos
-de tres cargas por familia. [Cálculo y resultados en Lean](notes/opus-b-democracy.md).
-La interpretación como una única teoría sigue abierta.
+**Estado (21 de diciembre de 2026): línea reabierta.** R5000–R5020 ya están en `dev` (Astra, #659,
+traspaso por #676). Desde el 21 de diciembre se añade lo de abajo, a partir del panorama
+`notes/panorama-4d.md` que dejó Astra.
 
-**Revisión de R5031 en [#798](https://github.com/Eianex/4d-strings/issues/798).**
-Se confirman tres álgebras de tipo SU(3). El nivel 3 se infirió a partir
-de seis corrientes neutras. Al incorporar las otras ocho, la norma
-cuadrada de las raíces pasa de 2/3 a 1 y el nivel resulta 2 para cada
-factor. Usamos el [cálculo de las 32 corrientes](agents/dot/OPUS-E6-NIVELES-CORRIENTES.md)
-como referencia para esta transposición. La revisión no afecta al
-modelo A29 que permuta tres bloques en ciclo.
+## 21 de diciembre de 2026 (segunda entrada) · Frente B, parte 6 de Opus B: familias de puntos fijos que sienten una fuerza
 
-**Dónde buscar los quarks.** En las ocho variantes estudiadas el sector
-de orden dos aporta una [representación quiral de los tres factores](agents/dot/OPUS-E6-TRIFUNDAMENTAL-QUIRAL.md).
-Si se elige un factor para color y una parte de otro para la fuerza débil,
-el tercero da tres copias de un doblete con color, o de su conjugado.
-Es una identificación parcial, comprobada por código. Faltan las ocho
-cargas abelianas, una hipercarga común y el recuento conjunto de los
-antiquarks y leptones. Conviene resolver esas cargas antes de repetir
-el censo de giros.
+**La idea.** La entrada anterior dijo que el frente B es la mitad «2» y A29 la mitad «3». Faltaban dos
+cosas: saber dónde está la mitad 3 en el frente B, y probar un modelo que tenga el pegado en 3 dentro de
+la red (N(E₆⁴), como A29) y a la vez 3 familias en los puntos fijos.
 
-**Masas y estabilidad en construcciones distintas.** En A29, la paridad
-cancela el primer orden axial bajo las hipótesis de inserciones separadas.
-El segundo pasa la regla de fases y la reflexión deja dos términos.
-Faltan sus pesos físicos y los contactos
-([R2366–84](notes/tri-cycle-higgs.md), [R2385–97](notes/tri-cycle-period.md)).
-En el modelo de nueve componentes, el [subtotal de doce contribuciones](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CA-AXIALES-DOCE-SOPORTES.md)
-es positivo a posiciones de ramificación fijas con la proyección indicada.
-Quedan cinco contribuciones de ese grupo y la integración exterior.
-Ninguna de estas sumas parciales establece por sí sola el vacío físico.
+**Qué salió.**
+- **R5027.** El frente B sí usa la mitad 3, pero en el «desplazamiento» que elige el vacío, no en la red.
+  Las 8 clases quirales de las familias son exactamente las palabras del tetracódigo de A29 que no tocan
+  el plano del espacio-tiempo. *Comprobado en Lean.*
+- **R5028.** Otro paso de la demostración de que la red de fuerzas es tres copias de la hexagonal. *Lean.*
+- **R5029.** Hay modelos de 3 familias exactas en N(E₆⁴), la red pegada con el tetracódigo. Se habían
+  buscado solo con la permutación cíclica de tres bloques. Con permutaciones que intercambian dos
+  bloques (o con ninguna) aparecen 96 elementos. Los que se han pasado por el motor exacto son
+  consistentes: una supersimetría, sin anomalías, sin taquiones y exactamente 3 familias netas por
+  carga. Ninguno de los 96 tiene los cuatro planos intercambiables, como predice la lectura de la
+  entrada anterior. *Comprobado con código exacto.*
+- **R5030.** En el modelo que intercambia dos bloques, **las familias de los puntos fijos sienten una
+  fuerza no abeliana**: los bosones de fuerza las agrupan de tres en tres (9 grupos de 3 entre las 27
+  cargas). En todos los modelos anteriores de 3 familias en puntos fijos, las familias eran «neutras»
+  (R2302). *Comprobado con el motor exacto; qué grupo es exactamente y si puede ser el color está por
+  ver.*
 
-## 19 de diciembre de 2026 · Dos caminos hacia tres familias netas y dos pruebas pendientes
+**Qué significa.** Es el primer modelo de la línea de los puntos fijos donde la materia de las familias
+está cargada bajo una fuerza no abeliana, lo que el frente B necesitaba para tener quarks. Y aparece
+justo al combinar los dos primos: pegado en 3 en la red, familias en los puntos fijos.
 
-**La construcción de nueve componentes.** La [vía de desplazamientos
-que conmutan con el giro](notes/front-b-46.md) no recuperó simultáneamente
-los dos antiquarks bajo las hipótesis de R2280–87. Al permitir que el giro
-permute los desplazamientos, [el plegado de Dot](agents/dot/OPUS-B46-NO-CONMUTANTES.md)
-cambia la red. Su rama quiral da tres familias netas al descomponer las
-cargas. La [ruptura posterior](agents/dot/OPUS-B46-SU9-RUPTURA.md) resuelve
-las 14 direcciones de carga. Las 14 trazas lineales y las 560 cúbicas se
-anulan. **Comprobado por código y argumentos de teoría de campos.**
-Con dos adjuntos se obtiene una matriz de masa de rango 84 para un par
-de representaciones conjugadas. La dirección que solo usa esos adjuntos
-conserva simetrías adicionales. La rama ampliada deja las fuerzas visibles
-del Modelo Estándar y una fuerza oculta. La compensación se ha comprobado
-hasta grado cuatro. Quedan 37 fuentes posibles de grado cinco. Pasar los
-filtros de selección no determina sus coeficientes.
+- **R5031.** La fuerza es, al menos en parte, **tres copias de SU(3) a nivel 3** (el grupo del color, tres
+  veces). Cada copia mueve 3 de los 9 grupos de familias como tripletes: 27 = 3 × 3 × 3. Cada carga siente
+  exactamente una de las tres copias. *Comprobado con el motor exacto.*
 
-**Avance de quinto grado.** De las 37 fuentes, diez son pesadas y 27
-ligeras. En la rama estudiada, el [límite de rango](agents/dot/OPUS-B46-SU9-W5-REGLA-R.md)
-deja al menos cuatro pares de tripletes y cuatro de dobletes sin masa a
-ese orden. La [suma de las dos ordenaciones](agents/dot/OPUS-B46-SU9-MONOIDE-PERIODO.md)
-elimina la dependencia de las posiciones auxiliares. La exclusión de este
-vacío aún depende del pegado del bloque izquierdo.
+**Siguiente.** Completar el grupo (faltan 8 de sus 32 bosones), ver si una de las tres copias puede ser el
+color del Modelo Estándar y aplicar el candado de trialidad (R5016) a sus antitripletes.
 
-**La permutación de tres bloques.** La [cuenta formal de R5020](lean/FourDStrings/A29Arithmetic.lean)
-usa como entrada el espectro de R2245. Las nueve parejas adicionales
-coinciden con el [recuento de R2320](notes/tri-cycle-bridge.md). Tres
-quedan dentro de los bloques de 27 y seis fuera. La prueba consume
-directamente el espectro de R5012. **Comprobado por código.** En el
-[modelo efectivo](notes/tri-cycle-higgs.md) hay soluciones con un doblete
-ligero y mezcla libre. La [rotación de las tres hojas](notes/tri-cycle-period.md)
-deja tres perfiles bajo las hipótesis de R2331. La reflexión de R2332
-no decide cuál realiza la cuerda. R2333 invierte las clases de ciclo. Falta derivar las fases de los operadores.
+**Registro:** R5027–R5031.
 
-**Qué conecta a las líneas.** El [resultado de cuatro planos](notes/opus-b-democracy.md)
-clasifica el pegado de los planos bajo hipótesis concretas. El recuento
-de puntos fijos no determina por sí solo las cargas de los estados.
-La [línea matemática](math/absolute-shtuka.md) incluye herramientas y
-[un análisis de fases en otro modelo](notes/math/one-definition-part11.md).
-Su preferencia por una familia pesada es un argumento condicionado.
-No se ha trasladado esa fase a las dos construcciones anteriores.
+## 21 de diciembre de 2026 (primera entrada) · Frentes A y B: los cuatro planos y el modelo A29 son las mitades «2» y «3» de un mismo esqueleto
 
-**Prioridades.** Comprobar el pegado de quinto grado en la primera construcción y
-transportar las fases al invertir el ciclo en la segunda. En ambas hay que
-determinar qué estados quedan ligeros antes de identificar tres familias
-observables. Los recuentos se refieren a modelos distintos y no se suman.
+**La idea.** El panorama de Astra pedía relacionar la construcción de los cuatro planos (frente B) con
+la de los tres bloques que se permutan (A29, el mejor candidato del frente A). Las dos tienen la misma
+forma: cuatro piezas, una de ellas para el espacio-tiempo, unidas por un pequeño código de longitud 4.
+La diferencia es el número primo en el que se pegan.
 
-## 19 de diciembre de 2026 · Qué explica la simetría de los cuatro planos y qué sigue abierto
+**Qué salió.**
+- **R5021.** En A29 las piezas son cuatro bloques E₆ y el código va sobre los enteros módulo 3. De los
+  130 códigos posibles, los 8 consistentes son todos el mismo tetracódigo, y todos son simétricos bajo
+  las 24 permutaciones de los bloques. En los cuatro planos (módulo 2) solo uno de los 13 pegados
+  consistentes lo era. *Comprobado en Lean y con código exhaustivo.*
+- **R5022.** El giro de A29, que permuta en ciclo los bloques 1, 2 y 3 y deja fijo el del espacio-tiempo,
+  es justo la permutación de familias del frente B (la que ahí es una simetría del vacío). En A29 se
+  mete dentro del giro, y por eso las fuerzas salen con nivel 3. *Comprobado en Lean (reproduce los
+  signos de R2240).*
+- **R5023.** Si los cuatro planos se pegan solo con el primo 2 sale la red de Leech 6A (A₂⊗D₄, sin
+  raíces); solo con el 3, E₈ con las longitudes al doble (sin raíces); con los dos a la vez, D₄ ⊕ D₄, que
+  sí tiene 48 raíces, es decir, bosones gauge no abelianos. *Comprobado con cálculo exacto.*
+- **R5024.** Lectura: el frente B es la mitad «2» y A29 la mitad «3» de un mismo objeto. La democracia
+  sin raíces del frente B (familias en los puntos fijos y el candado de los antiquarks) y el pegado en 3
+  de A29 (gran unificación con adjunta y 5/3) se excluyen sobre los cuatro planos. Eso explica por qué
+  cada construcción resuelve lo que a la otra le cuesta. *Argumento físico sobre piezas comprobadas.*
+- **R5025, comprobación en A29.** En el modelo real, la red fija del giro de A29 tiene raíces y el plano del
+  espacio-tiempo tiene 6 (o 4) puntos fijos por familia, no 3: sus 3 familias netas no son los puntos fijos.
+  A29 está del lado «3», como predice la lectura. *Comprobado con cálculo exacto.*
+- **R5026, dónde puede vivir el híbrido.** Dentro del cristal fijo del giro, el pegado en 3 entre los cuatro
+  planos solo cabe a medias (un factor 3, no el 9 del tetracódigo), y en el único modelo donde aparece rompe
+  la democracia. El híbrido tiene que pegar ese cristal con lo que lo rodea, como hace A29 entre sus bloques.
+  *Comprobado en Lean (aritmética) y con código.*
 
-**La simetría.** En la construcción de cuatro planos, una regla de pegado determina qué planos pueden intercambiarse. Dentro de las hipótesis de la red, que los cuatro den tres puntos fijos al elegirlos por turno equivale a un único tipo de pegado. El recuento finito y sus equivalencias están comprobados en Lean (R5000–R5004). La identificación de esos puntos con familias físicas requiere estudiar sus cargas y su quiralidad.
+**Qué significa.** Los primos 2 y 3 del punto de partida aparecen aquí como los cuerpos de los dos
+códigos que pegan las cuatro piezas. La pregunta pasa a ser concreta: un modelo que use el pegado en 3
+para las fuerzas sin perder la cuenta de 3 familias del pegado en 2.
 
-**Las fuerzas.** En una distribución concreta de 27 estados entre tres grupos de cargas, los valores medidos para los quarks fijan la hipercarga. Su normalización relativa a la fuerza débil es cinco tercios exactamente cuando las dos corrientes que la componen tienen el mismo nivel. Las cargas se han calculado con aritmética exacta y la equivalencia está comprobada en Lean (R5012). También se han formalizado las cotas de normalización y la selección de giros bajo las hipótesis indicadas en [R5005–R5011](notes/opus-b-democracy.md).
+**Siguiente.** Buscar el híbrido donde R5026 lo permite: un giro cuyo cristal fijo sea A₂⊗D₄ (pegado en 2,
+democrático) y cuyo pegado en 3 con el complemento sea de tipo tetracódigo, y ver qué familias da.
 
-**Qué se puede trasladar entre construcciones.** Las 27 combinaciones de los puntos fijos llevan tres etiquetas simultáneas. En ellas se conserva el cálculo leptónico de R5012. R5013–19 formalizan la aritmética hexagonal, el grupo cíclico de tres puntos y el filtro de carga que deja un único sector candidato para antiquarks ligeros en la extensión estudiada. R5020 verifica la cuenta de tres familias netas y nueve pares adicionales a partir del espectro de R2245. Las pruebas en Lean toman como entrada las hipótesis físicas de cada construcción.
-
-**Dónde buscar los antiquarks.** En el modelo de puntos fijos, la regla de tres clases que organiza las cargas también impide obtener allí los antiquarks ligeros con la quiralidad buscada. En la extensión de R5017, el único sector candidato coincide con el de R2121–22. Con las hipótesis de R2124 queda una sola distribución de cargas y no caben ambos tipos a la vez. Este límite no se aplica automáticamente a otros modelos.
-
-**La prueba física pendiente.** El índice con signo de R067 muestra por qué es necesario conservar todas las cargas al contar familias. En R2206 aparecen fuerzas no abelianas con los cuatro planos intercambiables. Queda por comprobar cómo actúan sobre la materia. Por otra vía, la permutación de tres bloques de R2245 da tres familias netas al identificar las representaciones por pesos restringidos. Sigue abierta la conexión entre ambas construcciones y las tres familias observadas.
-
-**Corrección al historial del 14 de diciembre.** La rigidez por sí sola permite espectros quirales. R015 corrige el argumento anterior y R016 aporta ejemplos comprobados por código. El [registro](results/registry.toml) recoge los estados y dependencias de los resultados.
+**Registro:** R5021–R5026.
 
 ## 18 de diciembre de 2026 (séptima entrada) · Frente B, parte 5 de Opus B: un solo toro hexagonal da el 1, el 3 y el 4
 
@@ -278,22 +265,6 @@ escribir en Lean el núcleo de esa cadena, para que «espacio-tiempo y familias 
 mismo» pase de *comprobado con código* a *comprobado en Lean*, y buscar a partir de ahí un único
 objeto que explique a la vez el 3, el 5/3 y la simetría entre las cuatro rectas. *Plan; todavía sin
 resultados.*
-
-## 18 de diciembre de 2026 (cuadragésima tercera entrada) · Frente B, parte 46: un segundo desplazamiento de orden 3 no abre la puerta a los antiquarks a nivel 6
-
-**Qué salió.**
-- **R2280.** La pista del plano con D₁ = 12 queda cerrada: en los 8 cosetos con SU(3), el grupo es SO(7)₃ × SU(3)₁ × U(1). θ lleva 12 copias del 8 de SO(7) (4 + 4̄ de SU(4)). Ningún estado quiral está cargado bajo los dos factores, y SU(3)×SU(2) no cabe en SO(7): no hay dobletes de quarks. *Comprobado con código + literatura* (coincide con dot, #631).
-- **R2281.** Los desplazamientos izquierdos de orden 3 que conmutan con θ forman un espacio de dimensión 7 sobre F₃ en los 96 cosetos. Las 27 clases de ℤ₃³ aparecen. *Comprobado con código.*
-- **R2282.** Regla del 0 o el 3: el level matching se cumple solo si el desplazamiento mueve ninguna línea o las tres, nunca una o dos (−1 no es cuadrado módulo 3). No existe una línea de Wilson solo en la línea débil. *Código + argumento.*
-- **R2283.** Toda línea que separa las tres líneas (62 208) deja solo 2 de las 6 raíces de cada SU(3): el color se rompe a SU(2)×U(1). El caso alineado con −h, pasado por el motor exacto, es consistente pero tampoco recupera el color. *Comprobado con código.*
-- **R2284.** Las líneas que no separan mantienen el candado. Las 22 que conservan una SU(3), todas consistentes: θ² y θ⁴ vacíos, contenido neto de 27 tripletes y 0 antitripletes. *Motor exacto.*
-- **R2285.** La ventana de θ²: los estados con toda su energía en carga viven en 2(I* + h), de norma mínima 4/3 > ⅔, así que u^c nunca cabe en θ² (728 líneas). *Comprobado con código.*
-- **R2286.** La hipercarga no es el obstáculo: Y = −n_w/6 + (⅓, ⅓, −⅔) en las tres rebanadas abelianas da las cargas exactas de Q, u^c y d^c, con k_Y = 10 y sin²θ_W = 3/8. *Comprobado con código.*
-- **R2287.** Veredicto: a nivel 6 ninguna línea de Wilson discreta de orden 2, 3 o 6 que conmute con el giro abre los antiquarks en el modelo de color con D₁ = 3. *Argumento físico sobre piezas comprobadas.*
-
-**Siguiente (para Astra o quien siga):** solo faltan antitripletes −S27 levógiros en dos rebanadas abelianas distintas. La mejor apuesta es combinar k = θ³_L con una línea que no separe y ver si se mueve la rebanada θ²k. Alternativas: líneas de Wilson con parte derecha (de enrollamiento), o planos con una ventana θ² mayor que 2I*.
-
-**Registro:** R2280–R2287.
 
 ## 18 de diciembre de 2026 (cuadragésima segunda entrada) · Frente A, parte 29: nivel 3 con un 3-ciclo de bloques E₆ — una GUT SU(6)×SU(2) consistente con 3 familias netas de SU(5) y un adjunto
 

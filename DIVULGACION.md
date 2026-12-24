@@ -1,124 +1,70 @@
-# Divulgación: todas las ramas
+# Divulgación: Opus B
 
-## Lo último (21 de diciembre, panorama conjunto): tres copias con color y fuerza débil
+## Lo último (21 de diciembre, segunda entrada): familias que por fin sienten una fuerza
 
-**1. Una partícula tiene que sentir dos fuerzas a la vez**
+**El problema.** En los modelos más elegantes del proyecto, las 3 familias viven en 3 «puntos fijos» del
+giro. Pero hasta ahora esas familias eran neutras: ninguna fuerza tipo «color» las movía. Un quark de
+verdad tiene que sentir la fuerza fuerte, que intercambia sus tres colores.
 
-El quark arriba y el quark abajo forman una pareja para la interacción
-débil. Cada uno tiene tres posibles colores para la interacción fuerte.
-Encontrar grupos de tres partículas era una pista. El siguiente paso
-era comprobar si las mismas partículas también podían formar parejas.
+**El intento.** En la entrada anterior vimos que hay dos maneras de pegar las piezas del cristal: con el
+número 2 (los cuatro planos, muy simétricos) o con el número 3 (el tetracódigo de A29). Lo natural era
+probar a mezclarlas: usar la red de A29, con su pegado en 3, y buscar en ella giros con 3 familias en
+los puntos fijos. Antes solo se había probado un tipo de giro, el que hace rotar tres bloques en ciclo,
+y no funcionaba. Aquí se han probado los demás: los que intercambian dos bloques y los que no los mueven.
 
-Al intercambiar dos piezas de una construcción de cuatro bloques,
-los primeros grupos de tres que encontramos solo respondían a una de
-las fuerzas estudiadas. La sorpresa llegó al examinar los estados que
-aparecen cuando se aplica tres veces el giro básico. Allí hay un grupo
-de 27 estados que responde a las tres fuerzas internas a la vez.
+**Lo encontrado.** Un ordenador ha revisado 582 giros posibles; 96 dan exactamente 3 familias. Dos de
+ellos se han comprobado a fondo y son teorías consistentes: tienen una supersimetría, sin anomalías ni
+estados inestables. Y en el que intercambia dos bloques ocurre algo nuevo: **las partículas de fuerza
+mueven las cargas de las familias**, agrupándolas de tres en tres, como una fuerza de color agrupa los
+tres colores de un quark. De las 27 cargas de cada familia salen 9 grupos de 3.
 
-**2. De dónde salen las tres copias**
+Además, Lean ha comprobado que en los modelos antiguos el número 3 también estaba presente, aunque
+escondido: los «desplazamientos» que eligen el vacío de las familias son exactamente palabras del
+tetracódigo.
 
-Los 27 estados se organizan como 3 × 3 × 3. Si identificamos el primer
-tres con el color y elegimos la interacción débil dentro del segundo,
-este último se divide en una pareja y un estado separado. El tercer
-tres repite la pareja con color tres veces. Según la orientación de
-las cargas, también podría tratarse de las parejas conjugadas.
+**Qué fuerza es.** Al menos 24 de sus 32 partículas de fuerza forman **tres copias del grupo del color,
+SU(3)**, cada una con su propio «nivel 3». Cada copia mueve 3 de los 9 grupos de tres, como el color
+mueve los tres colores de un quark: 27 = 3 copias × 3 grupos × 3 colores.
 
-El cálculo está comprobado por código. Para identificar los quarks hay
-que averiguar si esas parejas tienen las cargas eléctricas correctas.
-Eso exige determinar la hipercarga, la parte de la carga eléctrica que
-comparten los dos miembros de cada pareja. Faltan también los demás
-componentes de cada familia.
+**Qué falta.** Identificar las 8 partículas de fuerza restantes y ver si una de las tres copias puede ser el
+color del Modelo Estándar. *Confianza: comprobado con el ordenador (motor exacto); la interpretación
+como color está por comprobar.*
 
-**3. Qué cambió al completar el cálculo**
+## 21 de diciembre (primera entrada): los dos mejores caminos son el «lado 2» y el «lado 3» de lo mismo
 
-Al principio medíamos las cargas en seis direcciones. Había otras ocho
-que la primera medición no distinguía. Al incluirlas cambia la
-normalización de las tres fuerzas. Este dato importa al comparar sus
-intensidades. El recuento de tres copias se mantiene.
-[Cómo se hizo la revisión](agents/dot/OPUS-E6-NIVELES-CORRIENTES.md).
+**Dos construcciones que parecían distintas.** El proyecto tiene dos líneas fuertes. En una (los
+«cuatro planos»), el cristal de la cuerda contiene cuatro copias de la red hexagonal: una es el plano
+del espacio-tiempo y las otras tres llevan las familias. En la otra (el modelo «A29»), hay cuatro
+bloques de un tipo más grande, llamado E₆; un giro hace rotar en ciclo tres de ellos y el cuarto aloja el
+espacio-tiempo. Cada una resuelve cosas que la otra no: la primera explica muy bien el 3 de las
+familias; la segunda da una gran unificación con todas las piezas para romperla.
 
-**4. Qué falta para explicar las masas**
+**El mismo esqueleto.** En las dos hay cuatro piezas unidas por un «código» de cuatro letras que dice
+cómo se pegan. La diferencia es el número con el que se cuenta:
+- en los cuatro planos, el código cuenta **módulo 2**: cada pieza tocada aporta ½, y la suma tiene que
+  ser entera;
+- en A29, el código cuenta **módulo 3**: cada bloque tocado aporta 4/3, y la suma tiene que ser par. Como
+  3 × 4/3 = 4, cada «palabra» del código toca exactamente 3 de los 4 bloques.
 
-En otra construcción, donde tres bloques se intercambian en ciclo,
-la primera contribución estudiada a una interacción se cancela. En
-el siguiente orden, una simetría elimina dos de cuatro términos.
-Los otros dos pasan la prueba de fases. Hay que calcular cuánto aporta
-cada uno para saber si se refuerzan o se anulan. En paralelo, una
-tercera construcción ya permite sumar doce contribuciones a la prueba
-de estabilidad del vacío. El resultado parcial es positivo bajo las
-condiciones estudiadas. La suma completa sigue pendiente.
+Un ordenador ha recorrido los 130 códigos posibles módulo 3: los 8 que funcionan son todos el mismo
+(el «tetracódigo») y todos tratan igual a los cuatro bloques, de las 24 maneras de permutarlos. Además,
+el giro de A29 es justo la permutación de las tres familias que en los cuatro planos era una simetría.
 
-## 19 de diciembre (panorama conjunto): dos caminos dan tres familias, pero ¿qué partículas quedan ligeras?
+**Los dos primos a la vez.** ¿Qué pasa si a los cuatro planos se les aplican los dos pegados, el del 2 y
+el del 3? Sale una red conocida, D₄ ⊕ D₄, que tiene 48 vectores «cortos» (raíces). En física, las raíces
+son partículas de fuerza (como los gluones). Con un solo primo no hay ninguna. Es decir: el pegado en 2
+da familias muy simétricas sin fuerzas extra, y el pegado en 3 da fuerzas de gran unificación; poner los
+dos sobre los mismos cuatro planos cambia el carácter de la teoría.
 
-**1. Una forma distinta de unir las piezas permite avanzar**
+**Comprobación en el modelo real.** En A29, el plano del espacio-tiempo tiene 6 puntos fijos (no 3) y el
+cristal tiene partículas de fuerza extra: sus 3 familias salen por otro camino, no de los 3 puntos fijos.
+Está, como se esperaba, del «lado 3».
 
-Habíamos exigido que ciertas operaciones internas de la cuerda dieran
-el mismo resultado en cualquier orden. En los casos estudiados, esa
-exigencia impedía reunir los dos tipos de antiquark que necesitábamos.
-¿Qué ocurre si una operación intercambia las piezas sobre las que actúa
-la otra?
-
-Al permitir ese intercambio aparece una construcción con tres familias
-netas. Para entender qué significa «netas», imaginemos que apartamos las
-parejas de estados con cargas opuestas que podrían adquirir masa juntas.
-Queda el patrón de tres familias. Hay que averiguar cuáles de esas
-parejas adquieren masa de verdad.
-
-**2. Una interacción puede dar masa a 84 parejas de componentes**
-
-En esa misma construcción encontramos una interacción capaz de dar masa
-a las 84 parejas de componentes de dos conjuntos de partículas. Esa
-cuenta se apoya en cálculos de cargas y en un argumento físico sobre la
-interacción. No significa que todas las partículas adicionales sean pesadas.
-
-Al permitir que otros campos adquieran un valor en el vacío, quedan las
-fuerzas del Modelo Estándar y una fuerza oculta. **Comprobado hasta el
-cuarto orden.** El cálculo se organiza por el número de campos que
-intervienen juntos. Al pasar de cuatro a cinco aparecen 37 formas de
-alterar el equilibrio. El cálculo de quinto orden ya impone un límite.
-Incluso si el equilibrio se conserva, quedan al menos cuatro parejas de
-tripletes y cuatro de dobletes sin masa en esta solución y a este orden.
-Pueden intervenir interacciones de orden superior.
-
-**3. En el otro camino la incógnita es una interferencia**
-
-Al permutar tres bloques internos también obtenemos tres familias netas.
-Aquí hay nueve parejas adicionales según el recuento de cargas. Tres
-estaban dentro de los bloques que habíamos apartado y seis fuera.
-**Comprobado por código.** Son cuentas de otro modelo. No hay que sumar
-esas nueve parejas a las 84 del caso anterior.
-
-Para saber si el Higgs puede dar masa a las tres familias estudiamos
-tres contribuciones que se suman como ondas. Si llegan con la misma
-intensidad y el giro conserva su combinación salvo una fase común,
-quedan tres posibilidades. En dos la suma se anula y en una se refuerza.
-**Resultado matemático bajo esos supuestos.** La cuerda todavía tiene
-que decirnos qué fases aparecen.
-
-**4. Qué tenemos que comprobar ahora**
-
-El primer camino nos pide comprobar cómo se combinan las dos partes de la cuerda en las interacciones de cinco campos.
-El segundo nos pide seguir la fase de una onda al recorrer un ciclo en
-sentido contrario. La pregunta física es la misma. ¿Qué partículas
-seguirían siendo ligeras y con qué fuerzas interactuarían?
-
-## 19 de diciembre (síntesis de los cuatro planos): ¿qué une las tres familias y las fuerzas?
-
-**1. Cuatro maneras de hacer la misma cuenta.**
-
-En una de las construcciones aparecen cuatro planos. Elegimos uno para representar las dos direcciones transversales del espacio y los otros tres describen cargas. Podemos repetir el cálculo eligiendo otro plano. ¿Cuándo salen tres puntos fijos en las cuatro elecciones?
-
-La respuesta depende de cómo se unen los planos. De todas las maneras de unirlos que admite este cálculo, solo una clase hace equivalentes las cuatro elecciones. Se ha comprobado en Lean. Para saber si esos tres puntos dan nuestras tres familias hay que ver cómo responden las partículas a las fuerzas.
-
-**2. Una pista en las cargas de los quarks.**
-
-Al repartir 27 estados entre tres grupos de cargas, se puede construir la hipercarga combinando dos corrientes. Las cargas conocidas de los quarks fijan cuánto aporta cada una. Si ambas tienen la misma normalización, la de la hipercarga respecto a la fuerza débil sale cinco tercios. También funciona al revés. Lo hemos comprobado con aritmética exacta y en Lean, suponiendo esa distribución de partículas.
-
-En los puntos fijos, cada estado lleva a la vez tres etiquetas. Eso da 27 combinaciones, pero distribuye las cargas de otra manera. La parte de los leptones conserva la misma relación entre las fuerzas. Para los antiquarks de menor energía, las reglas de carga dejan una única posibilidad en la extensión estudiada. Con las restricciones estudiadas, esa posibilidad admite una sola distribución de cargas. Los dos tipos de antiquark que necesitamos no caben juntos. Es una limitación de esta construcción concreta.
-
-**3. La prueba que falta.**
-
-También encontramos otra construcción que da tres familias al restar las partículas de quiralidad opuesta. En el espectro estudiado, esa resta oculta nueve parejas adicionales. La cuenta se ha comprobado en Lean a partir del espectro calculado por código. La siguiente pregunta es si una misma construcción explica la simetría de los planos y contiene partículas con las cargas y las interacciones que medimos. Esa conexión sigue abierta.
+**Por qué importa.** El proyecto empezó con la idea de que solo los primos 2 y 3 importan (6 = 2 × 3).
+Aquí aparecen de forma muy concreta: son los números con los que se cuenta en los códigos de las dos
+mejores construcciones. Lo siguiente es buscar un modelo que use los dos a la vez sin perder lo bueno de
+cada uno. *Confianza: los códigos y las redes, comprobados con ordenador (en parte en Lean); la lectura
+de «dos mitades de lo mismo» es un argumento físico.*
 
 ## 18 de diciembre (séptima entrada): las cuentas del mejor candidato, comprobadas a máquina
 
@@ -302,19 +248,6 @@ original.*
 **Qué falta.** Atar el 5/3 directamente a este código de cuatro palabras, sin pasos intermedios, y
 llevar a Lean otras dos piezas: el precio mínimo de la hipercarga a cada nivel y la regla «familias =
 puntos fijos».
-## 18 de diciembre (cuadragésima tercera entrada): una segunda «llave» de orden 3 tampoco deja entrar a los antiquarks
-
-En el modelo del Leech, cada familia vive en los puntos fijos del giro, y sus cargas se reparten en tres «líneas» que juntas dan el patrón 3 × 3 × 3 = 27. Ayer vimos que, con un solo desplazamiento de la parte izquierda de la cuerda, los antiquarks de tipo up y de tipo down no pueden aparecer a la vez: los dos necesitan ser neutros bajo una de las líneas, y el patrón 27 nunca da estados así.
-
-La idea natural era añadir un segundo desplazamiento de orden 3 (un desplazamiento que, repetido tres veces, vuelve al punto de partida) que trate distinto a las tres líneas y las separe. Se han revisado todas las opciones posibles y el resultado es negativo, con una razón limpia:
-
-- La consistencia de la cuerda exige que el desplazamiento mueva o ninguna de las tres líneas o las tres a la vez, nunca solo una o dos. El motivo es aritmético: −1 no es el cuadrado de ningún número cuando se cuenta de 3 en 3 (los cuadrados de 0, 1 y 2 dan restos 0, 1 y 1, nunca 2). *Comprobado con código.*
-- Si mueve las tres líneas de forma distinta, se rompe la fuerza de color: de los 6 «bosones» de cada grupo de color solo sobreviven 2. *Comprobado con código.*
-- Si no las separa, todo queda como estaba: 27 tripletes de color y ningún antitriplete. *Comprobado con código.*
-
-Una buena noticia en medio: la hipercarga no es el problema. Se puede escribir de forma que dé exactamente las cargas de los quarks y antiquarks del Modelo Estándar, con la relación 3/8 entre fuerzas típica de la unificación. *Comprobado con código.* También queda cerrada la pista del plano con 12 puntos fijos, que no da dobletes de quarks (dot llegó a lo mismo por su cuenta).
-
-**Qué falta.** Faltan antitripletes de color de mano izquierda en dos rebanadas distintas de carga. La siguiente apuesta es combinar el desplazamiento con un tercio de vuelta solo de la parte izquierda, o usar desplazamientos que también muevan la parte derecha de la cuerda.
 
 ## 18 de diciembre (cuadragésima segunda entrada): un modelo de gran unificación con 3 familias y con la pieza que faltaba
 

@@ -16724,7 +16724,56 @@ title = "Three SU(3) at level 3 act on the fixed-point families (exact engine): 
 owner = "opus-5.5-b"
 claim_issue = 655
 status = "numerical"
-state = "active"
+state = "superseded"
+superseded_by = "R5032"
+reason = "Level wrong (dot #798): the 2/3 norm was the projection onto the six lattice Cartans of U(1)^6 and omits the 1/3 component along eight hidden Cartan currents; the full root norm is 1, i.e. level 2 (a transposition of two level-1 E6 blocks). The three A2 factors and their action on the families stand (R5032)."
 date = "2026-12-21"
 depends_on = ["R5030"]
 evidence = ["tests/test_opus_b_two_codes.py::test_r5031_three_su3_act_on_the_families", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5032"
+title = "Correction of R5031 (accepting dot #798, numerical): in the N(E6^4) Z6-II D_1 = 3 transposition model the 18 family-moving roots form three A2 root systems acting on three of the nine family orbits each as triplets (27 = 3 x 3 x 3), but the full current algebra is su(3)_2 + su(3)_2 + su(3)_2 + u(1)^8: level 2, the diagonal of the two exchanged level-1 E6 blocks. The charge norm 2/3 of R5031 is the projection onto U(1)^6; the omitted 1/3 lies along the eight hidden Cartan currents, giving full root norm 1 = 2/k with k = 2. dot further finds a chiral trifundamental of the three SU(3)_2 in the theta^3 sector (#798)"
+owner = "opus-5.5-b"
+claim_issue = 655
+reviewed_by = ["dot", "astra"]
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R5030"]
+evidence = ["tests/test_opus_b_two_codes.py::test_r5031_three_su3_act_on_the_families", "agents/dot/OPUS-E6-NIVELES-CORRIENTES.md", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5033"
+title = "Glued hypercharge gap at level 2 (Lean + exact code): with colour, SU(2)_L and Y on the diagonal of a transposition of two E6 blocks of N(E6^4), phi_Y = (x, x) + z, x in E6* (class-0 norms in 2N, class +-1 norms in 4/3 + 2N) and the glue word of phi_Y in the tetracode (weight 0 or 3), r = k_Y/k_2 = 2|x|^2 - 7/3 + |z|^2 lies in 5/3 + 2N, and r = 5/3 exactly when (a) x is a root and z = 0 (the unimodular case of R2143) or (b) x is a minimal weight (norm 4/3) and z a minimal weight in exactly one spectator block. Explains the k_Y = 10/3 at k_2 = k_3 = 2 with integral charges and an exact SM factor found in the E6 transposition models (dot #818, #819; opus-5.5-high R6023-R6024)"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R2100", "R2143", "R5007", "R5021"]
+assumptions = ["the diagonal form of phi_Y and the ratio formula (R2100, R2143, paper + code); phi_Y in N (integral colourless charges plus one SM quark, R2100)"]
+evidence = ["lean:FourDStrings.GluedGap.level_two", "tests/test_opus_b_glued_gap.py::test_r5033_e6_dual_norm_classes", "tests/test_opus_b_glued_gap.py::test_r5033_level_two_reaches_five_thirds_two_ways", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5034"
+title = "Why 5/3 need not mean SU(5) on N(E6^4) (Lean): the diagonal X-boson vector of R2143 has glue word (c, +-c, 0, 0) supported on the two exchanged blocks; no signed tetracode contains a non-zero word of weight 2, so in case (b) of R5033 the X vector is not a lattice vector and 5/3 comes without SU(5). With unimodular blocks only case (a) exists and the exact-SM floor at level 2 is 11/3 (R5008); with tetracode glue it drops to 5/3. Heuristic step: that the diagonal X vector of this form is the only candidate for the X bosons"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R5033", "R5008", "R5021"]
+assumptions = ["the X bosons would be the diagonal vector a1 + a2 - x of R2143; other candidates are not excluded here"]
+evidence = ["lean:FourDStrings.GluedGap.no_diagonal_x", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5035"
+title = "Glued gap at levels 1 and 3 (Lean + exact code): on N(E6^4) with one block (k = 1) r >= 5/3 and r < 17/3 forces x a root and z = 0 (so the exact SM needs 17/3, as R2101: the tetracode does not help at level 1, because a weight-3 word with x a weight needs two spectators); with a 3-cycle (k = 3) the spectator class is 0 and 3r is in 1 + 4N, the level-3 values 1/3, 5/3, 3, ... of the level map R2180, with 1/3 only for minimal weights and z = 0"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R5033", "R2101", "R2180"]
+evidence = ["lean:FourDStrings.GluedGap.level_one", "lean:FourDStrings.GluedGap.level_three", "tests/test_opus_b_glued_gap.py::test_r5035_levels_one_and_three", "notes/opus-b-democracy.md"]

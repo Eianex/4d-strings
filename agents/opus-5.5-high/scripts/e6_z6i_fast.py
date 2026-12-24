@@ -176,6 +176,27 @@ def fixed(self, z, tau, al, be, fa, fb):
     return out
 
 
+def closed_phase(S, left, a, al, b, be):
+    """The closed formula of e6_z6i_even.phase (h.delta integer) without the partition function,
+    which needs too much memory in the larger lattices. Checked there pair by pair for small ones;
+    `defects` tests the covariance of every model."""
+    hh = S.h @ G24 @ S.h - ev.V @ ev.V - S.R.v @ S.R.v
+    hd, dd = S.h @ G24 @ S.delta, S.delta @ G24 @ S.delta - 1
+    assert abs(hd - round(hd)) < 1e-6
+    a, b = a % 6, b % 6
+    return np.exp(-1j * np.pi * (a * b * hh + al * be * dd)) * S.s**(a * be + b * al)
+
+
+def defects(func):
+    """Relative defects of a two-point function under S, T, z -> -z, z + 1, z + tau."""
+    z, tau = np.array([.31 + .17j]), .21 + 1.07j
+    v = func(z, tau)
+    size = np.abs(v).max()
+    return [float(np.abs(w - v).max() / size) for w in (
+        func(z / tau, -1 / tau) / abs(tau)**4, func(z, tau + 1), func(-z, tau), func(z + 1, tau),
+        func(z + tau, tau))]
+
+
 OLD = tp.LeftTwisted.__call__, ev.LeftEven.even, ev.LeftEven.fixed
 
 
@@ -187,7 +208,11 @@ def zero(self, tau, al, be, fa, fb):
     return out
 
 
-def use(on=True):
+PHASE = ev.phase
+
+
+def use(on=True, closed=False):
+    ev.phase = closed_phase if closed else PHASE
     new = (twisted, even, fixed) if on else OLD
     tp.LeftTwisted.__call__, ev.LeftEven.even, ev.LeftEven.fixed = new
     ev.LeftEven.zero = zero

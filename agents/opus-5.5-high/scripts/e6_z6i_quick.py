@@ -4,7 +4,7 @@ The 23 points of e6_z6i_masses are replaced by the four of NODES. The weights ar
 different scalars of row 3 (all sectors, 23 points): leaving one group of sectors out, the error
 is 0.20 (typical) and 0.56 (largest). The rule with three points gives a second value.
 Fast lattice sums of e6_z6i_fast. Values are kept in OUT/K{ROW}_{GROUP}.json after each point.
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE weights | ROW GROUP ... (ROW = Y169)
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE weights | ROW GROUP ... | poles ROW ... (ROW = Y169)
 """
 
 import json
@@ -67,7 +67,7 @@ def integral(row):
 def run(row, names):
     for m in (tp, ms, su):
         m.TMP = TMP
-    fa.use()
+    fa.use(closed=True)
     old = su.row_of
     new = integral(old(row))
     su.row_of = lambda i: new
@@ -97,6 +97,9 @@ def run(row, names):
         fields, func = ms.group(S, name)
         done["fields"] = [{"x": tp.sc.euclid(tp.sc.proj(f[0]))[0].tolist(), "r": f[1].tolist(),
                            "n": int(f[3])} for f in fields]
+        if "defects" not in done:
+            done["defects"] = fa.defects(func)
+            assert max(done["defects"]) < 1e-8, done["defects"]
         for i in NODES:
             if str(i) in done["values"]:
                 continue
@@ -106,12 +109,18 @@ def run(row, names):
                                       ).tolist()
             out.write_text(json.dumps(done))
         v = np.array([done["values"][str(i)] for i in NODES])
-        print(row, name, len(fields), "fields", (W4 @ v).round(1).tolist(), round(
+        print(row, name, len(fields), "fields, defect", f"{max(done.get('defects', [0])):.0e}",
+              (W4 @ v).round(1).tolist(), round(
             time.time() - t), "s", flush=True)
 
 
 if __name__ == "__main__":
     if sys.argv[1] == "weights":
         weights()
+    elif sys.argv[1] == "poles":
+        import e6_z6i_poles as po
+        po.TMP = TMP
+        for i in sys.argv[2:]:
+            po.main(i)
     else:
         run(sys.argv[1], sys.argv[2:])

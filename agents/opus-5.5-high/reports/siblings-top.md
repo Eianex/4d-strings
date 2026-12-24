@@ -32,3 +32,13 @@ Se descarta de entrada n_t ≥ 3. La criba no usa las etiquetas de los puntos fi
 **Paso 4.** Vectores sin masa = 14 de Cartan + los cargados. Si sobra alguno, el modelo queda en suspenso hasta rehacer las reglas.
 
 **Paso 5.** Un superviviente pasa si las tres fuerzas encajan a un lazo con el contenido ligero real y un m_S entre 10⁴ GeV y 10¹² GeV, con menos de 2 unidades de fallo en cada 1/α (umbrales de la cuerda sin calcular).
+
+**Criterio añadido el 24 de diciembre de 2026 a las 05:17 (hora de Madrid), antes de calcularlo.** Llega del resultado de [`model-3-0.md`](model-3-0.md): (3,0) falla porque el bottom y el tau entran a orden 1 y el doblete Q del top no tiene acoplo down antes de orden 6, así que V_tb = 0. Las reglas de arriba no cambian y la lista ordenada con ellas tampoco. En ese momento ya se conocían la lista de los 71 y el resultado de (1,0).
+
+Tabla nueva, doblete a doblete: orden mínimo de cada Q en Q uᶜ H_u y en Q dᶜ H_d, y de L eᶜ H_d con el mismo H_d. Un modelo **sigue vivo** si existe un H_u, un H_d y un monomio del top tales que:
+
+* A. el monomio del top tiene orden 1 o 2 y él solo da masa a una única familia up;
+* B. el mismo Q tiene acoplo down con H_d a orden mínimo 2 o 3;
+* C. el acoplo de leptones con ese H_d tiene orden mínimo 2 o 3.
+
+«Orden mínimo» es con todos los campos neutros encendidos. Si hay términos de orden 0 o 1 que un vacío puede apagar, y además términos de orden 2 o 3, el modelo se anota como «posible» y no como «vivo». Un vacío concreto se juzga con los campos que de verdad enciende. Los H pueden ser fijos o de un toro ajustado.

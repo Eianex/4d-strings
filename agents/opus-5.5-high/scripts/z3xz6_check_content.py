@@ -314,7 +314,8 @@ CHOICE = {"A6": (0, 0), "B10": (1, 0), "A35": (1, 0)}  # (torsion, lift) of the 
 
 
 def save():
-    """Massless left-handed matter and vectors: [n1, n2, copies, r (x6), charge in 18 integers]."""
+    """Massless left-handed matter and vectors: [n1, n2, copies, r (4 numbers) x 6,
+    charge in 18 integers]."""
     d = z.data()
     d["spectra"] = {
         "units": "charge P (nu-even part) on blocks 0 (= 1), 2, 3, root coordinates x 432; r x 6"

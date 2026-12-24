@@ -2,8 +2,9 @@
 
 Rule, fixed before counting: h uniform among the shift classes without extra shift of z6i-class (cases A and
 B); a colour x weak x F frame of h (levels 2, 2; F in I, F^2 = 4, F.h integer) uniform among those of its
-untwisted roots; s uniform among the order-3 shifts integral on the frame, 3 s^2 and 6 h.s integers, no
-combination of h, s trivial on the left (else gravitini could appear); torsion kappa uniform.
+untwisted roots; s uniform among the order-3 shifts integral on the frame, 3 s^2 and 6 h.s integers; torsion kappa
+uniform. If a combination of h, s is trivial on the left, a gravitino can appear: N > 1, model skipped.
+(The first runs, seeds 1 to 3, skipped every such model.)
 Then all the frames of the true gauge group (theta^3 vectors included) are read. Per model:
 complete families (Q = u = d = L = e and nothing else), inside or outside SU(5) (roots_in_span = 8).
 Run: PYTHONPATH=src;agents/opus-5.5-high/scripts python FILE CASE MODELS SEED LOG [delta]
@@ -103,9 +104,11 @@ def main(case, count, seed, log, *more):
         s = c @ b / 3
         kappa = int(rng.integers(3))
         m = zx.Model(case, h, s, kappa, delta)
-        if m.extra_susy():
-            stat["left-trivial element, skipped"] += 1
-            continue
+        if triv := m.extra_susy():
+            if m.gravitini(triv):
+                stat["N > 1, skipped"] += 1
+                continue
+            stat["left-trivial element, N = 1"] += 1
         stat["models"] += 1
         r, neutral, res = study(m, lat, fv)
         if neutral > 1e-6:

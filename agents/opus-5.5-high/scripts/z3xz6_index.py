@@ -157,6 +157,18 @@ class Model:
         n = np.concatenate([b * (.5 if i < 2 else 1) for i, (_, b) in enumerate(out)])  # U: p and -p
         return merge(q[n != 0], n[n != 0], self.case)
 
+    def left_handed(self):
+        """All charged left-handed fermions without gauginos (up to the total sign convention of `net`):
+        charges and numbers; an entry of the tables < 0 is a left-handed fermion of charge -p."""
+        out = []
+        for g in HALF:
+            for x in (0, 1):
+                q, n = self.sector(g, x)
+                w = np.abs(n) * (.5 if g == (0, 0) else 1)
+                out.append((sc.euclid(q) * np.sign(n)[:, None], w))
+        q, n = (np.concatenate(t) for t in zip(*out, strict=True))
+        return q[n > 0], n[n > 0]
+
     def vectors(self):
         """(charged, neutral beyond the 14 of the torus) gauge bosons; charges with multiplicity."""
         out, neutral = [], 0
@@ -192,6 +204,18 @@ class Model:
         return [g for g in HALF[1:] if any(len(zero_points(zi.Model(
             self.case, (g[0] * self.H + g[1] * self.S) / 2, self.d, self.m), k, 2))
             for k in range(self.m))]
+
+    def gravitini(self, sectors):
+        """Of those sectors, the ones whose state p = 0 survives: then dX x (right fermion) is one more
+        gravitino, N > 1, and currents x (right fermion) are chiral adjoints."""
+        out = []
+        for g in sectors:
+            a = g[0] * self.H + g[1] * self.S
+            u = [-3 * np.einsum("bi,ij,bj->", a, zi.C, b) for b in (self.r1, self.H, self.S)]
+            c, x, y = (round(t) % 3 for t in u)
+            if self.tab[g][c, x, y]:
+                out.append(g)
+        return out
 
 
 def zero_points(mod, k, a=3):

@@ -8,7 +8,7 @@ doublets whether they are parallel. Conditions, all necessary:
   equation of a doublet need parallel doublets; terms with four or more doublets count as possible
   partners only); mode R2: no term of W with <= KW fields made of vevs;
   one light Higgs pair by a zero block; masses with <= KM vevs, by matching (an upper bound).
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE KEY WHICH [KW KM MODE LIMIT NEED HIGGS]
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE KEY WHICH [KW KM MODE LIMIT NEED HIGGS TOP]
 """
 
 import itertools
@@ -244,6 +244,12 @@ class Units:
                     self.add([(a[i], 1), (b[j], 1), *((y, 1) for y in x)], -np.inf, len(x) + 1)
         self.add([(z, 1) for z in self.of["H H"]], n - 1, n - 1)
 
+    def top(self, h):
+        """The light H_u contains the copy h: h is in the zero block and the matching leaves it out."""
+        self.add([(self.var["u", h], 1)], 1, 1)
+        z = [(i, 1) for n, i in self.var.items() if n[:3] == ("z", "Hu L", h)]
+        self.add(z, 0, 0)
+
     def solve(self, need="", limit=300):
         rows = list(self.rows)
         for x in filter(None, need.split(";")):
@@ -283,11 +289,13 @@ class Units:
         return out
 
 
-def main(key, which, kw=8, km=8, mode="R2", limit=300, need="", higgs=1):
+def main(key, which, kw=8, km=8, mode="R2", limit=300, need="", higgs=1, top=""):
     t0, (c, par) = time.time(), vc.parities(key)
     e = vc.Even(c, par[int(which)], int(kw), 1)
     e.mo = vc.Monomials(e.m, (max(int(kw), int(km)) + 1) // 2, e.ids)
     p = Units(e, int(kw), int(km), mode, bool(int(higgs)))
+    if top:
+        p.top(int(top))
     print(key, which, mode, "units", len(p.names), "doublets", p.doub, "charge rank", p.rank,
           "variables", len(p.kind), "rows", len(p.rows), {t: len(z) for t, z in p.of.items()},
           round(time.time() - t0), "s", flush=True)

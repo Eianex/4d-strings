@@ -3,7 +3,7 @@
 The set comes from z3xz6_vacua.higgs. Every allowed term gets a coefficient of modulus 0.5 to 1.5 and
 random phase (one for each monomial); vevs in units of M_s = 1/sqrt(alpha'),
 sum |v|^2 q = - Tr q / (48 pi^2). Terms of W of degree <= KW, masses with <= KM vevs.
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE KEY WHICH "[positions]" [KW KM DRAWS]
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE KEY WHICH "[positions]" [KW KM DRAWS TRIES]
 """
 
 import itertools
@@ -74,8 +74,9 @@ class Vacuum:
             c = coefficient(rng, len(s)) @ s
             big = np.abs(s).max(0)
             out.append(c / np.where(big > 0, np.sqrt((s**2).sum(0)) + 1e-300, 1))
-        keep, x, c = [], np.vstack(self.mono), np.concatenate(out)
-        del keep
+        x, c = np.vstack(self.mono), np.concatenate(out)
+        three = (x.sum(1) == 3) & (np.abs(c) > 1e-12)       # z3xz6-couplings: size g_st / sqrt(2)
+        c[three] /= np.abs(c[three]) * np.sqrt(2)
         ok = (x[:, self.off].sum(1) <= 1) & (np.abs(c) > 1e-12)
         return x[ok], c[ok]
 
@@ -152,91 +153,59 @@ class Vacuum:
         return best
 
 
-def tensor(tab, v, rng):
-    shape, ent = tab
-    a = np.zeros(shape, complex)
-    for i, x in ent.items():
-        a[i] = coefficient(rng, len(x)) @ np.prod(v**x, axis=1)
+def matrix(e, rows, cols, v, rng, km, more=()):
+    """Mass matrix with <= km vevs; new random coefficients, sqrt(1/2) in modulus at cubic order."""
+    a = np.zeros((len(rows), len(cols)), complex)
+    for (i, r), (j, c) in itertools.product(enumerate(rows), enumerate(cols)):
+        for k in range(1 - len(more), km + 1):
+            for m in e.mo.find((r, c, *more), k).tolist():
+                if np.all(v[m] != 0) and vc.present(e.mo, (r, c, *more), m):
+                    x = coefficient(rng, 1)[0]
+                    a[i, j] += (x / abs(x) / np.sqrt(2) if k + len(more) == 1 else x) * np.prod(v[m])
     return a
 
 
-def lowest(tab):
-    shape, ent = tab
-    a = np.full(shape, -1)
-    for i, x in ent.items():
-        a[i] = int(x.sum(1).min())
-    return a
-
-
-def light(mat, n):
-    """(light rows, light columns) as the n and n + excess smallest singular directions."""
-    u, s, vh = np.linalg.svd(mat)
-    r = len(s) - n
-    return u[:, r:].conj().T, vh[r:].conj(), s
-
-
-def analyse(e, on, kw=9, km=8, draws=8, seed=1):
-    t0, m = time.time(), e.m
-    g, v0 = m.sets(), Vacuum(e, on, kw, km)
-    print("vevs", len(on), "terms of W, dW", len(v0.x), "F equations", v0.equations(), flush=True)
-    fr = vc.fractional(m)
-    tab = {"H L": v0.terms(g["Hu+"], g["L-"]), "D d": v0.terms(g["D"], g["d"]),
-           "E e": v0.terms(g["E"], g["e"]), "T3": v0.terms(*fr["T3"]), "D0": v0.terms(*fr["D0"]),
-           "S1": v0.terms(*fr["S1"]),
-           "W3": v0.terms(m.t[0, 0, 2, 0], m.t[0, 0, -2, 0])}
-    v0.km = min(km, 6)
-    yuk = {"up": v0.terms(g["Q"], g["u"], g["Hu-"]), "down": v0.terms(g["Q"], g["d"], g["L-"]),
-           "lep": v0.terms(g["L+"], g["L-"], g["e"])}
-    print("lowest orders H_u L\n", lowest(tab["H L"]), "\nD d\n", lowest(tab["D d"]), "\nup by H_u\n",
-          {i: lowest(yuk["up"])[:, :, i].tolist() for i in range(len(g["Hu-"]))},
-          round(time.time() - t0), "s", flush=True)
-    rng, recs = np.random.default_rng(seed), []
+def analyse(e, on, kw=8, km=8, draws=3, tries=8, seed=1):
+    """F = D = 0 for `on`; if it is solved, singular values of the masses and the light H_u."""
+    t0, vac, g = time.time(), Vacuum(e, on, kw), e.m.sets()
+    rng = np.random.default_rng(seed)
     for _ in range(draws):
-        got = v0.solve(rng)
-        if got is None:
-            print("no solution")
+        v, size, _, worst = vac.solve(rng, tries)
+        used = np.abs(v[on])
+        print("largest residual (F relative, D x 20)", f"{size:.1e}", "|v|", used.min().round(3),
+              used.max().round(3), {e_: w for e_, w in worst.items() if w > 1e-3},
+              round(time.time() - t0), "s", flush=True)
+        if size > 1e-6:
             continue
-        v, _, size = got
-        rec = {"residual": float(size), "smallest, largest |v|": [float(np.abs(v).min()),
-                                                                 float(np.abs(v).max())]}
-        mats = {t: tensor(x, v, rng) for t, x in tab.items()}
-        d0 = mats["D0"]
-        for t in ("E e", "T3", "S1", "W3"):
-            rec[t] = np.linalg.svd(mats[t], compute_uv=False)
-        rec["D0"] = np.linalg.svd(d0, compute_uv=False)
-        hu, ld, s = light(mats["H L"], 1)
-        rec["H L"] = s
-        hd_all = ld                                         # light L-type rows: 3 leptons + H_d
-        odd = [j for j in range(ld.shape[1]) if j not in e.hd]
-        # split by parity: H_d is the light direction inside e.hd
-        w = hd_all[:, odd]
-        uu, _, _ = np.linalg.svd(w)
-        rot = uu.conj().T @ hd_all
-        lep, hd = rot[:3], rot[3]
-        _, d, s = light(mats["D d"], 0)
-        rec["D d"] = s
-        _, el, _ = light(mats["E e"], 0)
-        rec["up"] = np.linalg.svd(np.einsum("ijk,k", tensor(yuk["up"], v, rng), hu[0]),
-                                  compute_uv=False)
-        yd = np.einsum("ijk,k,lj->il", tensor(yuk["down"], v, rng), hd, d)
-        rec["down"] = np.linalg.svd(yd, compute_uv=False)
-        yl = tensor(yuk["lep"], v, rng)
-        yl = np.einsum("ijk,ai,j,bk->ab", yl, lep, hd, el) - np.einsum(
-            "ijk,i,aj,bk->ab", yl, hd, lep, el)
-        rec["lepton"] = np.linalg.svd(yl, compute_uv=False)
-        rec["H_u in basis"] = np.abs(hu[0])
-        rec["H_d in basis"] = np.abs(hd)
-        rec["|v|"] = np.abs(v)
-        rec = {k: np.round(x, 8).tolist() if isinstance(x, np.ndarray) else x for k, x in rec.items()}
-        recs.append(rec)
-        print(json.dumps(rec), round(time.time() - t0), "s", flush=True)
-    return recs
+        hu, hd = [g["Hu+"][i] for i in e.hu], [g["L-"][j] for j in e.hd]
+        u, s, vh = np.linalg.svd(matrix(e, hu, hd, v, rng, km))
+        print("  H H", s, "light H_u", dict(zip(e.hu, np.abs(u[:, -1]).round(3).tolist(), strict=True)),
+              "light H_d", dict(zip(e.hd, np.abs(vh[-1]).round(3).tolist(), strict=True)))
+        odd = [x for i, x in enumerate(g["Hu+"]) if i not in e.hu], [
+            x for j, x in enumerate(g["L-"]) if j not in e.hd]
+        fr, low = vc.fractional(e.m), {}
+        for t, (a, b) in {"h l": odd, "D d": (g["D"], g["d"]), "E e": (g["E"], g["e"]), **fr}.items():
+            u1, x, w = np.linalg.svd(matrix(e, a, b, v, rng, km))
+            print("  ", t, x.round(9).tolist())
+            low[t] = w[int((x > 1e-9).sum()):].conj()        # light combinations of the columns
+        yuk = {}
+        for name, (a, b, c, h, x, y) in {
+            "up": (g["Q"], g["u"], [g["Hu-"][i] for i in e.hu], u[:, -1].conj(), None, None),
+            "down": (g["Q"], g["d"], hd, vh[-1].conj(), None, low["D d"]),
+            "lepton": ([g["L+"][j] for j in range(len(g["L-"])) if j not in e.hd], g["e"], hd,
+                       vh[-1].conj(), low["h l"], low["E e"])}.items():
+            m = sum(h[k] * matrix(e, a, b, v, rng, min(km, 6), (f,)) for k, f in enumerate(c)
+                    if abs(h[k]) > 1e-12)
+            m = m if x is None else x @ m
+            yuk[name] = np.linalg.svd(m if y is None else m @ y.T, compute_uv=False)
+        print("   Yukawas in units of g_st, <= 6 vevs", {k: x.round(8).tolist() for k, x in yuk.items()})
 
 
-def main(key, which, on, kw=9, km=8, draws=8):
+def main(key, which, on, kw=8, km=8, draws=3, tries=8):
     c, par = vc.parities(key)
     e = vc.Even(c, par[int(which)], int(kw), 1)
-    analyse(e, json.loads(on), int(kw), int(km), int(draws))
+    e.mo = vc.Monomials(e.m, (max(int(kw), int(km)) + 1) // 2, e.ids)
+    analyse(e, json.loads(on), int(kw), int(km), int(draws), int(tries))
 
 
 if __name__ == "__main__":

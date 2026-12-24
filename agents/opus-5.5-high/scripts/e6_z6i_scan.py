@@ -9,8 +9,9 @@ and the stabiliser of delta in it (random Schreier generators: at worst some orb
 For each class: roots, F with F^2 = 4 and F.h integer, readings (colour a, b; weak r; F), net index
 from e6_z6i_index and the Green-Schwarz identity
     sum n (q.v)^3 = v^2 sum n (q.v) / 4   for a random v.
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE CASE P LOG [index of delta class ...] [/STEP]
-(every STEP-th model)
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE CASE P LOG [delta class ...] [/STEP]
+(every STEP-th model); with P = 6 or -3 (order 3): LOG COUNT PER,
+a random sample of COUNT extra shifts with PER h each
 """
 
 import itertools
@@ -173,12 +174,13 @@ def delta_classes(sp, p=2):
     return out
 
 
-def three_parts(sp, gens, b=None, gram=None):
+def three_parts(sp, gens, b=None, gram=None, own=False):
     """Orbit representatives of h3 = c . b / 3 modulo I*, with 3 h3^2 integer: [(c, size)]. With
-    b, gram: the lattice I' of an order-3 delta, and gens its stabiliser (matrices on I)."""
+    b, gram: the lattice I' of an order-3 delta, and gens its stabiliser (matrices on I, or
+    on I' if own)."""
     if b is None:
         b, gram = sp.b, sp.g
-    else:                                                      # generators in the basis of I'
+    elif not own:                                              # generators in the basis of I'
         to, back = b @ sp.co, sp.b @ G24 @ b.T @ np.linalg.inv(gram)
         new = [to @ g @ back for g in gens]
         gens = [np.round(g).astype(int) for g in new]
@@ -215,14 +217,19 @@ class Lattice:
         self.m = p if c.any() else 1
         b = sp.b
         if c.any():
-            v = np.round(p * b @ G24 @ self.delta).astype(int) % p
-            if v.any():
-                k = int(np.flatnonzero(v)[0])
-                inv = pow(int(v[k]), -1, p)
-                b = np.array([x - b[k] * (o * inv % p) * (i != k) for i, (x, o) in
-                              enumerate(zip(b, v, strict=True))])
-                b[k] = p * sp.b[k]
+            for t in (2, 3) if p == 6 else (p,):               # {n in I: n.delta integer}
+                v = np.round(p * b @ G24 @ self.delta).astype(int)
+                assert not (v % (p // t)).any() or p == 6
+                v = v % t
+                if v.any():
+                    k = int(np.flatnonzero(v)[0])
+                    inv = pow(int(v[k]), -1, t)
+                    b = np.array([t * b[k] if i == k else x - b[k] * (o * inv % t) for i, (x, o) in
+                                  enumerate(zip(b, v, strict=True))])
             b = zi.hnf_basis(np.vstack([b, self.delta]), 18)
+            from strings4d.front_a3 import _lll
+
+            b = np.array(_lll(b @ G24 @ b.T).tolist(), float) @ b
         self.b = b
         self.g = b @ G24 @ b.T
         self.det = round(np.linalg.det(self.g))
@@ -475,15 +482,36 @@ def models(sp, p, only=None):
         yield head, lat, (x + y for y in h3 for x in h2)
 
 
+def models_random(sp, p, count, per, seed=1):
+    """The same for random extra shifts of order p = 3 or 6, with per random h each (not classes:
+    each orbit appears with a weight proportional to its size)."""
+    rng, g, i = np.random.default_rng(seed), np.round(sp.g).astype(int), 0
+    while i < count:
+        c = rng.integers(0, p, 14)
+        if (c @ g @ c) % (2 * p * p) or not (c % 3).any() or p == 6 and not (c % 2).any():
+            continue
+        lat = Lattice(sp, c, p)
+        h2, hs, gram = lat.two_parts(), [], np.round(lat.g).astype(int)
+        while len(hs) < per:
+            x = rng.integers(0, 3, 14)
+            if (x @ gram @ x) % 3 == 0:
+                hs.append(x @ lat.b / 3 + h2[rng.integers(len(h2))])
+        head = {"case": sp.case, "p": p, "delta class": i, "18 delta": np.round(18 * lat.delta
+                ).astype(int).tolist(), "det I": lat.det, "D1": lat.d1, "h2": len(h2)}
+        yield head, lat, hs
+        i += 1
+
+
 def is_exact(d):
     """(net numbers of Q, u, d, L, e; True if there is nothing else)."""
     sm = [d.get(k, 0) - bar(d).get(k, 0) for k in FAM]
     return sm, set(d) <= {*FAM, *bar(FAM)}
 
 
-def scan(case, p, log, only=None, step=1):
-    sp, t0 = space(case), time.time()
-    for head, lat, hs in models(sp, p, only):
+def scan(case, p, log, only=None, step=1, source=None):
+    sp, t0, rand, p = space(case), time.time(), p in (6, -3), abs(p)
+    for head, lat, hs in source or (models_random if rand else models)(
+            sp, p, *(only if rand else [only])):
         famb, feu = lat.f_vectors()
         print(json.dumps(head), len(famb), "F", round(time.time() - t0), "s", flush=True)
         stat, seen = Counter(), set()

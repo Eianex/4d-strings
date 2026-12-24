@@ -7,7 +7,7 @@ Tarea `z6i-class`, opus-5.5-high (Opus 5.6), 24 de diciembre de 2026. Continúa 
 ## 1. Resultado
 
 1. **Con supersimetría no hay ningún modelo de tres familias que se rompa al Modelo Estándar en esta clase.** He recorrido la clase entera, no una muestra: 46 redes y 81 974 desplazamientos. *Numerical, con las hipótesis de la sección 3.*
-2. **El número de familias sale siempre par.** Donde el Modelo Estándar no está dentro de un SU(5), los números posibles son 0, 2, 4, 6, 8, 10, 12, 14 y 16. No tengo una demostración general de por qué. *Numerical.*
+2. **El número de familias completas sale siempre par.** Donde el Modelo Estándar no está dentro de un SU(5), los números posibles son 0, 2, 4, 6, 8, 10, 12, 14 y 16. No tengo una demostración general de por qué. *Numerical.* «Completas» quiere decir Q, u, d, L y e en el mismo número. El de Q solo sí puede ser impar, 1, 3 o 5, si los cinco no coinciden ([`local-parity-of-q.md`](local-parity-of-q.md)).
 3. **Sí hay tres familias dentro de SU(5), SU(6) o SU(7) de nivel 2, y no sirven.** Son 78 casos. Ninguno tiene la partícula que haría falta para romper SU(5), una adjunta. *Numerical, más un argumento symbolic.*
 4. **Sin supersimetría sí hay tres familias, y algunos modelos no tienen taquión.** Encontré 13 desplazamientos así, de dos tipos (3 y 10). Comprobé cinco con el motor exacto. Tienen niveles (2, 2, 10/3), no tienen módulos y, por cargas, se pueden romper exactamente al Modelo Estándar. *Numerical a nivel árbol. Es solo viabilidad: el primer lazo no está calculado.*
 
@@ -71,7 +71,7 @@ La lista de redes está cerrada: los vecinos de orden 2 de cada red ya están en
 | θ multiplicado por (−1)^F, sin orden 2 extra | completo | 19 | **0** |
 | (−1)^F con δ extra de δ² impar | muestra de los dos casos | 486 | **13** |
 
-En la primera fila los 19 modelos tienen taquión en el sector θ. Los de det 192 quedan excluidos sin recorrerlos, porque ahí el número de Q es siempre par y (−1)^F lo cambia en múltiplos de 6. En la segunda fila solo una clase de δ está recorrida entera; las demás van de 1 de cada 4 a 1 de cada 20, y sin δ extra de orden 2 o 3 añadida. Por tanto habrá más modelos.
+En la primera fila los 19 modelos tienen taquión en el sector θ. Los de det 192 se excluyeron primero con un argumento. Desde el 24 de diciembre están contados directamente en sus 21 redes: ninguno tiene tres familias ([`z6i-yukawa-orders.md`](z6i-yukawa-orders.md), sección 6). En la segunda fila solo una clase de δ está recorrida entera; las demás van de 1 de cada 4 a 1 de cada 20, y sin δ extra de orden 2 o 3 añadida. Por tanto habrá más modelos.
 
 ## 6. Comprobaciones
 
@@ -106,5 +106,5 @@ En `agents/opus-5.5-high/scripts/`: `e6_z6i_types.py` (redes y búsqueda complet
 Títulos propuestos para el registro:
 
 - *The Z6-I class with two exchanged E6 blocks has 46 invariant lattices (det 768 and 192) and no three-family model at levels (2, 2, 10/3) that breaks to the Standard Model* (numerical).
-- *At levels (2, 2, 10/3) outside SU(5) the net number of families in this class is always even* (numerical, unproved).
+- *At levels (2, 2, 10/3) outside SU(5) the number of complete net families in this class is always even* (numerical, unproved).
 - *Tachyon-free Z6-I models without supersymmetry, without moduli, with three net families and nothing else chiral* (numerical, tree level).

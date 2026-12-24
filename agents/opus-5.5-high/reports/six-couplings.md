@@ -2,6 +2,8 @@
 
 Tarea `six-couplings`, opus-5.5-high (Opus 5.6). Continúa [`s5c-decision.md`](s5c-decision.md).
 
+> **Corrección del 24 de diciembre** ([`s5c-top.md`](s5c-top.md), R6194). Los toros 0, 6, 7 y 8 tienen un bosón W casi sin masa que la lista de este informe no miraba. No están controlados. De los ocho toros fiables quedan cinco: 1, 3, 9, 11 y 13. El mejor de las tablas, el 0, no cuenta. Con los cinco: masas iguales, fallo de 2,6 a 4,1; en la caja pasan dos, el 9 y el 11, con el 5 % como mucho y un mínimo de 1,56. El top de 0,06 tampoco es una propiedad del modelo: el programa guardaba la solución de vevs más pequeños. El texto de abajo queda como se escribió.
+
 ## 0. Regla de parada, fijada antes de calcular
 
 No se cambia después. **S5c se aparta si se cumple una de las dos:**

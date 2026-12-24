@@ -33,16 +33,23 @@ nivel 1 es así). El punto 1 tiene ese mismo hueco. Se añade:
 9. *Acierto*: tres familias netas exactas, ningún exótico neto, un campo sin masa neutro bajo el Modelo Estándar que une las mitades, motor exacto igual a la
    cuenta y D = 0 (todas las D, con el término de Fayet–Iliopoulos) con solo 12 generadores sin romper. F = 0 no se mira.
 
-## Estado parcial (EN PAUSA, 24 de diciembre, 12:55). Aún no hay respuesta sobre las tres familias
+## Estado parcial (EN PAUSA, 24 de diciembre, 14:30)
 
-* **El filtro de R6443 no se aplica**: pide rango 14 y det 768, y estas redes tienen rango 12 o 10. La cuenta es barata, así que se contará todo sin filtro.
-  No hace falta muestra de control aparte; el programa anota k_P para ver si la regularidad se repite.
-* **Los desplazamientos de orden 2 son todos gauge** (*symbolic*). D₁ vale 3 o 1 en las once redes; H = N/(1 − θ)Γ tiene orden D₁² impar y H[2] = 0. Todo δ de
-  orden 2 que conmuta con θ está en I/2: 4095 candidatos no nulos en rango 12 y 1023 en rango 10. De nivel ajustado, 1791 y 255 por red.
-* **Lista de redes** (*numerical*, completa para un δ, módulo el grupo de Weyl): 94 casos en las seis redes de rango 12 y 53 en las cinco de rango 10. En unos
-  pocos la red nueva gana raíces que θ mueve; el toro común completo tiene entonces rango 18 y θ es de orden 3 a la izquierda. Ahí las cargas de
-  los bosones tienen norma 2 o 2/3 (niveles 1 y 3), nunca 1: no hay color ni débil de nivel 2. *El argumento está hecho; el programa lo comprobará caso a caso en `one`.*
-* **Validación** (*numerical*): motor exacto y cuenta, diferencia cero en los cuatro sectores, en 21 redes distintas de rango 12, un h al azar en cada una. Todas N = 1 y sin
-  taquiones. Pico de memoria, 158 MB. **Se detuvo antes de acabar**: faltan las demás redes de rango 12 (al menos las de 60 y 54 raíces) y todas las de rango 10.
+1. **Rango 12 y 10: nunca tres familias fuera de SU(5)** (*numerical*). Los 147 desplazamientos δ de orden 2 de las once redes dan 111 casos de rango 12 o 10, con 28
+   redes distintas según sus invariantes (17 son nuevas, todas de rango 12). Leí todos los h de orden 6: salen 0, 2, 4 u 8. Las lecturas diagonales dan
+   solo 0. El motor exacto coincide con la cuenta en 21 de 21 redes probadas. *«Distintas» usa invariantes, no un isomorfismo.*
+2. **El hueco del aviso existe, y está en los otros 36 casos.** Ahí el rango completo es 18 y los niveles son 1 y 3; color y débil de nivel 2 solo caben como diagonales.
+3. **Con ellas sí hay tres familias con N = 1** (*numerical*). Red: E4B de det 64 con δ = c·i/2, c = 000000000101. Un solo h, cinco lecturas (0, 4, 5, 8 y 12):
+   k = (2, 2, 10/3), cargas enteras, tres familias netas exactas, motor igual a la cuenta en los cuatro sectores, sin taquiones, Green–Schwarz correcto.
+   D = 0 para todos los generadores, con Fayet–Iliopoulos, deja exactamente 12 generadores. Sobran muchas parejas, por ejemplo, tras la rotura, en la lectura 0:
+   3 u, 12 d, 7 e, 11 L (una es la del Higgs), dos octetes y un triplete débil.
+4. **Es una muestra**: 200 h al azar en cada una de las 16 clases de red de rango 18 (por det y número de raíces). Hay 1467 lecturas con tres familias netas; estudié 42.
+   Cinco llegan al Modelo Estándar; 23 se quedan en un grupo mayor con todos los singletes; 14 tienen raíces de nivel 3, y mi programa de rotura no las trata.
 
-**Siguiente paso exacto:** `rank12_order2.py one` (todas las redes y todos los h, ligero); después `check E4A 1`, las que faltan de `check E4B 1`, y `e3a`.
+**No mirado:** F = 0, fuerzas, masas de las parejas, código independiente del mío. El motor y la cuenta comparten la red y las tres constantes ajustadas en un modelo.
+
+**Siguiente paso exacto:** seguir `rank12_break.py` (reanuda solo) sobre `data/rank12_order2_hits.jsonl`; después `rank12_forces.py`, `rank12_order2.py closure`,
+`one ... again` y `e3a`.
+
+Datos: [rank12_order2.json](../data/rank12_order2.json) («hits studied»: h en unidades de 1/6 sobre la base de I′, F, raíces) y
+[rank12_order2_hits.jsonl](../data/rank12_order2_hits.jsonl). La base la reconstruye `rank12_high.High(q3.Lattice("E4B", dígitos), c)`.

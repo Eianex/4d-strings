@@ -475,9 +475,10 @@ def finite(path, kmax=6, parts="d,up", limit=300, margin=1e-3, first=0, last=99,
     return dict(out), sets
 
 
-def late(path, kmax=6, kmu=7, limit=500, parts=",".join(PARTS), goal=0, both=1, block=None):
+def late(path, kmax=6, kmu=7, limit=500, parts=",".join(PARTS), goal=0, both=1, block=None, kf=0):
     """No vector y: the products of the light H_u with <= kmu vevs are absent, one by one. All other
-    terms with <= kmax vevs. One component of each hidden doublet. block: `program`."""
+    terms with <= kmax vevs. One component of each hidden doublet. block: `program`. kf: in every F
+    equation a product of <= kf vevs needs another one of <= kf vevs to cancel it (necessary)."""
     c, t0 = content(path), time.time()
     h, ls, bad = c.top[0], c.even["L"], [frozenset(p) for p in c.clash]
     sup = supports(c, int(kmax))
@@ -495,10 +496,19 @@ def late(path, kmax=6, kmu=7, limit=500, parts=",".join(PARTS), goal=0, both=1, 
                     got.append(m)
                     p.add({p.on[a]: 1 for a in m}, -np.inf, len(m) - 1)
         n += len(got)
-    print("mu products", n, "variables", len(p.lb), "rows", len(p.rows), round(time.time() - t0), "s",
+    nf = 0
+    for x in c.s if int(kf) else ():
+        got = []
+        for k in range(2, int(kf) + 1):
+            got += [m for m in map(frozenset, s.mono.allowed((x,), k)) if not any(b <= m for b in bad)]
+        nf += len(got)
+        for a, m in enumerate(got):
+            others = Counter(p.support(v) for b, v in enumerate(got) if b != a)
+            p.add({p.on[i]: 1 for i in m} | {v: -1 for v in others}, -np.inf, len(m) - 1)
+    print("F products", nf, "mu products", n, "variables", len(p.lb), "rows", len(p.rows), round(time.time() - t0), "s",
           flush=True)  # fmt: skip
     on = p.solve(float(limit), 1.0, float(goal))
-    print("late: terms <=", kmax, "mu absent <=", kmu, parts, block, "| status", p.status, on and len(on),
+    print("late: terms <=", kmax, "mu absent <=", kmu, "F <=", kf, parts, block, "| status", p.status, on and len(on),
           on, round(time.time() - t0), "s", flush=True)  # fmt: skip
     return c, on
 
@@ -942,6 +952,27 @@ def always(path, parts="d,up", limit=600, first=0, last=99, margin=1e-3, seed=0,
               round(time.time() - t0), "s", flush=True)  # fmt: skip
     print("always", parts, "up", need_up, "|", dict(out), flush=True)
     return dict(out), sets, s, cuts
+
+
+def mixed(path, seconds=15, first=0, last=999, seeds=1):
+    """A light H_u that is a mixture, protected at all orders by a block of zeros: r H rows (the top's
+    among them) by 6 - r L columns of the 5 x 5 matrix. Annealing by charges for each block; S and T
+    not asked for. Prints the least number of missing masses and ranks."""
+    c, t0 = content(path), time.time()
+    s, h, ev = AnyOrder(c, seeds=3, clash=True), c.top[0], c.even
+    d = json.loads((DATA / "a2cubed_flat_sets.json").read_text(encoding="utf8"))["sets"]
+    start, out = d["parity_light_higgs_31"]["index"], []
+    rest = [i for i in ev["H"] if i != h]
+    blocks = [([h, *a], list(b)) for r in range(1, 6) for a in itertools.combinations(rest, r - 1)
+              for b in itertools.combinations(ev["L"], 6 - r)]  # fmt: skip
+    for n, b in list(enumerate(blocks))[int(first) : int(last)]:
+        s.block = b
+        best, a, _ = min((s.run(start, float(seconds), k) for k in range(int(seeds))), key=lambda r: r[0])
+        lack = {k: v for k, v in s.lack(np.isin(c.s, a)).items() if v}
+        out.append((best, n, b, a))
+        print("block", n, b, "| missing", best, lack, a, round(time.time() - t0), "s", flush=True)
+    print("mixed", sorted(Counter(r[0] for r in out).items()), flush=True)
+    return out
 
 
 class Clauses(Cone):
@@ -1520,6 +1551,7 @@ if __name__ == "__main__":
         "finite": finite,
         "always": always,
         "late": late,
+        "mixed": mixed,
         "anneal": anneal,
         "clauses": clauses,
         "halls": halls,

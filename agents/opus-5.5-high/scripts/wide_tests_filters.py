@@ -100,6 +100,13 @@ class Set:
         return y, low
 
 
+def odd(y, a):
+    """`value` does not see the order of the fields: colour (u d d) and weak (L L e) make the term odd under the exchange of the axes a and a + 1."""
+    n = y.shape[a]
+    x = np.sign(np.arange(n)[None] - np.arange(n)[:, None])
+    return y * x.reshape([n if k in (a, a + 1) else 1 for k in range(y.ndim)])
+
+
 def project(y, *mats):
     for n, m in enumerate(mats):
         if m is not None:
@@ -116,8 +123,7 @@ def study(st, r, kmax, seed=0):
     up = project(up, li[Q], li[U])[:, :, h[0]]
     qdl, k1 = s.tensor(Q, D, L)
     lle, k2 = s.tensor(L, L, E)
-    qdl, lle = project(qdl, li[Q], li[D], li[L]), project(lle, li[L], li[L], li[E])
-    lle = lle - lle.transpose(1, 0, 2)
+    qdl, lle = project(qdl, li[Q], li[D], li[L]), project(odd(lle, 0), li[L], li[L], li[E])
     n = li[L].shape[1]
     hd = rng.normal(size=n) + 1j * rng.normal(size=n)
     hd /= np.linalg.norm(hd)
@@ -127,8 +133,7 @@ def study(st, r, kmax, seed=0):
     out["largest down entry over all massless doublets / top"] = float(f"{np.abs(qdl).max() / max(np.abs(up).max(), 1e-99):.1e}")
     out["least number of vevs of Q d L, L L e"] = [k1, k2]
     udd, k3 = s.tensor(U, D, D)
-    udd = project(udd, li[U], li[D], li[D])
-    udd = udd - udd.transpose(0, 2, 1)
+    udd = project(odd(udd, 1), li[U], li[D], li[D])
     out["u d d, largest, least number of vevs"] = [float(f"{np.abs(udd).max():.1e}"), k3]
     # triplet exchange: T = (3, 1)_-1/3 rows, d columns
     m = s.mass(D)  # rows d, columns T
@@ -140,7 +145,7 @@ def study(st, r, kmax, seed=0):
     c = np.einsum("ijt,td,kld->ijkl", project(qqt, li[Q], li[Q], None), inv, project(qld, li[Q], li[L], None))
     uet, a2 = s.tensor(U, E, T)
     udd2, b2 = s.tensor(U, D, D)
-    c2 = np.einsum("iet,td,jkd->iejk", project(uet, li[U], li[E], None), inv, project(udd2, li[U], li[D], None))
+    c2 = np.einsum("iet,td,jkd->iejk", project(uet, li[U], li[E], None), inv, project(odd(udd2, 1), li[U], li[D], None))
     out["exchange Q Q Q L, u u d e: largest coefficient x M_s"] = [float(f"{np.abs(x).max():.1e}") for x in (c, c2)]
     out["exchange: least vevs of QQT, QLd, ueT, udd"] = [a1, b1, a2, b2]
     out["direct: least number of vevs of Q Q Q L, u u d e"] = [direct(s, (Q, Q, Q, L)), direct(s, (U, U, D, E))]

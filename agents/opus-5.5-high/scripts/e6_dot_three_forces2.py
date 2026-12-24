@@ -194,8 +194,8 @@ def two(name, v, top=True):
     miss, x, m, inv, big, d = best
     again, _ = run(name, list(m), list(m.values()), f1.ms(x) * (1 + 1e-12), top, fine=True)
     print(f"  {v} top={top}: miss {miss:.3f} (other integrator "
-          f"{np.abs(again - k * x).max():.3f}) at x = {x:.2f}; largest alpha {big:.3f}; two-loop shift "
-          f"{np.round(d, 2).tolist()}; miss <= 1 for x in "
+          f"{np.abs(again - k * x).max():.3f}) at x = {x:.2f}; largest alpha {big:.3f}; "
+          f"two-loop shift {np.round(d, 2).tolist()}; miss <= 1 for x in "
           + (f"[{min(good)}, {max(good)}]" if good else "none"))
     print("     ", {s: f"{u:.0e}" for s, u in m.items()}, flush=True)
 

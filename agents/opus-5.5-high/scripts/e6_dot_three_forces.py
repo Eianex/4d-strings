@@ -4,8 +4,8 @@ free mass for every real extra multiplet and every kind of superpartner.
 1/alpha_i(M_s) = 1/alpha_i(M_Z) - b_i(SM) ln(M_s/M_Z)/2pi - sum_j db_ij t_j,  t_j = ln(M_s/M_j)/2pi,
 to be compared with k_i x, x = 1/alpha_st, M_s = 5.27e17 GeV sqrt(4 pi/x).  Y(e^c) = 1.
 Method 1: linear programme for the least largest miss s.
-Method 2: the reachable set plus the cube of side 2s is a zonotope; its facets are normal to the cross
-products of pairs of generators, so s = max over those normals of an explicit expression (rationals).
+Method 2: the reachable set plus the cube of side 2s is a zonotope; its facets are normal to the
+cross products of pairs of generators, so s = max over those normals of an explicit expression.
 The signed value is the miss if positive, and minus the depth inside the reachable set if negative.
 Run: python FILE [samples]
 """
@@ -43,10 +43,11 @@ def vec(states, y6):
 
 
 # name: levels, {type: (number, db of one, class)}; one L pair (the Higgs pair) is in SPART.
-# class: o octet, c coloured with ordinary charge, n uncoloured ordinary, f fractional charge, v vector
+# class: o octet, c coloured, n uncoloured, both with ordinary charge, f fractional, v vector
 CASES = {
     "golay 13/3": ((2, 1, Fr(13, 3)), {"8": (3, OCT, "o"), "u": (5, U, "c"), "d": (9, D, "c"),
-                   "L": (2, L, "n"), "e": (3, E, "n"), "W": (1, vec(6, 6), "v")}, (20, 3, Fr(79, 3))),
+                   "L": (2, L, "n"), "e": (3, E, "n"), "W": (1, vec(6, 6), "v")},
+                   (20, 3, Fr(79, 3))),
     "golay 5/3": ((2, 1, Fr(5, 3)), {"8": (3, OCT, "o"), "d": (3, D, "c"), "L": (2, L, "n"),
                   "T0": (9, pair(3, 1, 0), "f"), "T1/6": (2, pair(3, 1, 1), "f"),
                   "e1/6": (6, pair(1, 1, 1), "f"), "e1/2": (18, HALF, "f")}, (20, 3, Fr(74, 3))),
@@ -62,7 +63,7 @@ CASES = {
 
 
 def check():
-    """The types add up to the coefficients that e6_dot_n1_spectrum.py gets from the full spectrum."""
+    """The types add up to the coefficients of the full spectrum (e6_dot_n1_spectrum.py)."""
     for name, (_, ex, full) in CASES.items():
         b = [sum(n * d[i] for n, d, _ in ex.values()) + (-3, 1, 11)[i] for i in range(3)]
         assert tuple(b) == full, (name, b, full)
@@ -160,8 +161,9 @@ def report(name, samples):
             assert abs(max(ex, 0) - s) < 1e-6, (ex, s)
             ok = xs[v <= .5]
             hard = min((u for q, u in zip(xs, v, strict=True) if q >= 5), default=9)
-            print(f" {level} {'one M_susy' if kw else 'free susy '} signed miss {ex:+.3f} at x = {x:.2f}"
-                  f" (x >= 5: {hard:+.3f}), normal {[str(u) for u in lam]}; within 0.5 for x in",
+            print(f" {level} {'one M_susy' if kw else 'free susy '} signed miss {ex:+.3f} at "
+                  f"x = {x:.2f} (x >= 5: {hard:+.3f}), normal {[str(u) for u in lam]}; "
+                  "within 0.5 for x in",
                   f"[{ok.min():.2f}, {ok.max():.2f}]" if len(ok) else "none",
                   "; exact at", f"[{xs[v <= 0].min():.2f}, {xs[v <= 0].max():.2f}]"
                   if (v <= 0).any() else "none")

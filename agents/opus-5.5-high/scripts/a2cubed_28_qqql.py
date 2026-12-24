@@ -138,7 +138,7 @@ def higgs(m, top):
 def light(x):
     """Couplings to light families, masses S of the even triplets, unitary matrices of the Yukawas."""
     dl = null(x["mo"], 3, x["Bp"].transpose(0, 2, 1))
-    el, ll = null(x["mE"], 3), null(x["mL"], 3, x["B"].transpose(0, 2, 1))
+    el, ll = null(x["mE"], 3, x["Ap"].transpose(0, 2, 1)), null(x["mL"], 3, x["B"].transpose(0, 2, 1))
     hu, hd = higgs(x["mH"], TOP)
     yu = np.einsum("quh,h->qu", x["yu"], hu)
     yd = np.einsum("qdh,ad,h->qa", x["yd"], dl, hd)

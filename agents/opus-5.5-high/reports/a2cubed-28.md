@@ -10,7 +10,9 @@ Tarea `a2cubed-28`, opus-5.5-high (Opus 5.6), 24 de diciembre de 2026. Sigue a [
 4. **No prohíbe QQQL ni uude**: los dos aparecen a orden 2 con los 67 campos encendidos. Basta con supercompañeras a 10¹⁰ GeV; con 2,5–5 TeV, no.
 5. Con esa paridad todos los pares pueden pesar: d a orden 4, L 4, e 3, sextete 3, **triplete débil 5**, el último en llegar.
 6. El SU(2) oculto tiene que romperse: un triplete de color, un L y dos eᶜ son dobletes suyos sin pareja. Confirmado; las 11 cargas rotas ya lo exigen.
-7. Hay conjuntos planos con F = W = 0 hasta grado 6 y un solo par de Higgs, con 23 de 27 pares pesados.
+7. **Vacíos, en curso.** Dentro de la paridad hay un conjunto de 29 campos, plano en D, con **los 27 pares pesados con 5 vevs o menos y un solo par de Higgs ligero, que contiene el H_u del top**. Ninguna de sus ecuaciones F tiene un solo término hasta grado 6. Todos los pares e y el sextete pesan. Es un conjunto admisible, **no un vacío**: tiene más ecuaciones F que incógnitas libres.
+   Si además se pide W = 0 y no solo ecuaciones con dos términos, no caben los 27 con 5 vevs (el programa entero termina, *imposible* dentro de alineamientos sencillos del SU(2) oculto); el mejor hasta ahora tiene 24.
+8. El conjunto `light_higgs_20` de `a2cubed-flat` **no sirve**: contiene un término cúbico de W, sus ecuaciones F tienen un solo término y no deja ninguna simetría que proteja al protón.
 
 ---
 

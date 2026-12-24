@@ -4,6 +4,48 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 24 de diciembre de 2026 (séptima entrada) · Frente B: el modelo 28 es el nuevo favorito, y el protón le pone una condición dura
+
+**La idea.** Diez trabajos terminados. La pregunta era una: de todos los modelos con tres familias que tenemos, ¿con cuál merece la pena buscar un vacío? Un vacío es un reparto de valores de los campos en el que la energía no empuja en ninguna dirección. La respuesta es el contenido 28, y ahora sabemos también dónde puede caerse.
+
+**Por qué el 28.**
+- **Un solo quark pesado, y con su valor fijado (R6740, R6741, R6822).** Las reglas de la cuerda permiten un único acoplo directo de un quark de tipo u con el Higgs. Dos programas llegan a lo mismo. Su valor es 2^(1/6) = 1,12 veces la fuerza del color y la débil en la escala de la cuerda. *Deducido a partir de la lista de partículas, que está calculada con código.* Si el Higgs ligero es una mezcla, baja.
+- **Una simetría exacta contra las desintegraciones rápidas del protón (R6742).** Da signo − a las tres familias y signo + al Higgs. Prohíbe de golpe los cuatro acoplos peligrosos de tres y dos campos. Es la única de orden 2 que además deja masa para las tres familias, y no queda ninguna fuerza nueva suelta. *Comprobado con código, dos programas.*
+- **Todo lo que sobra puede pesar (R6690 a R6693).** Hay un conjunto de 31 campos encendidos que respeta esa simetría, no gasta energía en las fuerzas, da masa permitida a los 27 pares sobrantes y deja ligero el Higgs del top a cualquier orden. *Fracciones exactas para los campos y para el Higgs; el rango de las masas, con coeficientes al azar.* «Permitida» no quiere decir grande: los más ligeros salen con una millonésima de la escala de la cuerda.
+
+**Sus dos problemas.**
+- **No tiene vacío todavía.** En ese conjunto de 31, doce ecuaciones de la energía (las F) no se pueden cumplir tal como está.
+- **El protón y las fuerzas tiran en direcciones opuestas (R6743 a R6745).** La simetría no prohíbe un acoplo de cuatro campos, QQQL. Siete de los nueve pares de tripletes de color sobrantes lo fabrican al intercambiarse, y sale sin apenas supresión. Para que el protón dure, las supercompañeras tendrían que pesar entre 2·10¹¹ y 2·10¹² GeV. *Argumento de tamaños, con coeficientes de orden uno.* Las tres fuerzas, con campos de tamaño 0,3, solo encajan hasta 3·10¹¹, y con dos partículas de color y de la fuerza débil a unos pocos TeV. *Comprobado con código, a un lazo.* Es un rincón muy estrecho.
+
+| | contenido 28 | A6 (1, 2) | 36:1527 | 28:684 |
+|---|---|---|---|---|
+| clase | dos giros, tres triángulos | dos giros, red E₆ | rígida | rígida |
+| top directo | uno, 1,12 g | dos, g | **ninguno** | hay que elegir el Higgs |
+| todos los sobrantes con masa permitida | sí | sí | sin mirar | sí, a orden 6 |
+| vacío con F = 0 | no encontrado | hasta grado 12, **sin top** | sin mirar | sin mirar |
+| carga eléctrica fraccionaria | ninguna | sí | ninguna | ninguna |
+
+**Por qué A6 se queda detrás (R6540 a R6545).** Hemos encontrado dos vacíos de A6 (1, 2) buenos hasta grado 12, con el Higgs ligero y todos los sobrantes con masa permitida. En los dos el top se une al Higgs con 0,002 a 0,012, y hace falta de 0,3 a 0,6. Cuando pedimos un top fuerte, el vacío no aparece. *Comprobado con código en búsquedas acotadas; queda un caso sin resolver.*
+
+**La clase rígida, contada entera (R6410 a R6416).** Es la que no tiene formas internas que ajustar. En 21 de sus 46 redes, con las 22 cargas, hay al menos **1567 clases** con tres familias y supersimetría. De ellas, 150 o más tienen los niveles que buscamos. *Comprobado con código; con un segundo programa, solo en cinco modelos.* En las otras 25 redes sigue sin haber ninguna. Después las hemos pasado por pruebas baratas de top, masas y fuerzas (R6700 a R6706): **ninguna de las 271 lecturas pasa todas**. La que menos sobrantes tiene, 36:1527, no tiene top directo (R6850 a R6853).
+
+**Otros resultados.**
+- **Los umbrales no deciden (R6670 a R6674).** La torre de estados pesados mueve la ventana de fuerzas del 28 de 9,42–9,92 a 10,02–10,45 en 1/α de la cuerda. Hay fórmula cerrada para la clase. *Comprobado con código.*
+- **Nada oculto fija la intensidad de la cuerda en los 78 modelos (R6710 a R6715).** En el 28, la fuerza oculta SU(2) tiene que romperse; si no, quedan quarks extra sin masa. *Deducido por tres caminos.*
+- **Ocho modelos más de la familia de A6 pasan el primer filtro (R6600 a R6605).** Ninguno la mejora con claridad.
+
+**Correcciones nuestras.**
+- **El encaje de las fuerzas del 28 (R6526).** Usaba masas elegidas a mano. Los conjuntos de campos que hemos encontrado no dan esas masas: fallan por 3,4 o más, y el límite es 0,5.
+- **«Basta con supercompañeras a 10¹⁰ GeV».** Lo decía un borrador del 28. No contaba el intercambio de tripletes.
+- **A6.** Un borrador daba un vacío con buen top hasta grado 12. Era falso: unos términos no respetaban la fuerza oculta. Solo llega a grado 8.
+- **La clase rígida.** Las frases viejas de «no hay tres familias» quedan limitadas en el registro a lo que miraban: 14 cargas, o las 25 redes en las que no hay más.
+
+**Qué significa.** El 28 no paga ninguno de los precios feos de los demás, y su top sale de la teoría, no de un ajuste. Pero no es un modelo del universo todavía: le falta el vacío, y ahora sabemos qué tiene que cumplir ese vacío.
+
+**Qué viene.** Buscar el vacío del 28 con tres condiciones a la vez: F = 0, Higgs del top ligero a cualquier orden, y los siete tripletes sin unir QQ con QL. Y rehacer las fuerzas a dos lazos en el rincón de 10¹¹ GeV.
+
+**Registro:** R6410 a R6416, R6540 a R6545, R6600 a R6605, R6670 a R6674, R6690 a R6695, R6700 a R6706, R6710 a R6715, R6740 a R6745, R6820 a R6825 y R6850 a R6853; cambiados R6187, R6188, R6189, R6252, R6452, R6454, R6525, R6526, R6572, R6574, R6582, R6611 y R6680. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 122 a 129.
+
 ## 24 de diciembre de 2026 (sexta entrada) · Frente B: 78 modelos supersimétricos con tres familias y cargas normales, y un top que se une al Higgs con la misma fuerza que el color
 
 **La idea.** Trece trabajos terminados. Los dos giros a la vez, uno de orden 6 y otro de orden 3, eran la pista buena. Los hemos probado en un espacio interno nuevo, hemos calculado la fuerza real del top en los modelos que ya teníamos y hemos corregido una frase nuestra que era falsa.
@@ -18,7 +60,7 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 | otros pares de más | 9 d, 8 L, 7 e, un sextete de color | 4 d, 7 L, 5 e |
 | tripletes débiles | 1 | 1 |
 | acoplos del top sin encender campos | uno solo | dos |
-| vacío que deje solo el Modelo Estándar | sin mostrar | sí en parte: falta F = 0 |
+| vacío que deje solo el Modelo Estándar | sin mostrar (*séptima entrada:* sí en parte; falta F = 0) | sí en parte: falta F = 0 |
 
   *En 44 de los 78 una parte del Modelo Estándar está todavía dentro de un grupo mayor. En el 28 no.*
 - **El top vale lo mismo que la fuerza fuerte (R6560 a R6563).** En A6 y sus vecinos, la fuerza con la que el top se une al Higgs sale exactamente igual a la del color en la escala de la cuerda. No hay ningún tamaño ni forma interna que ajustar. *Fórmula deducida; la lista de acoplos, comprobada con código, todo de un mismo autor.* Eso da un top de 188 a 214 GeV si todo el Higgs ligero fuera del tipo que le da masa. El medido es 172,6, así que basta con que sea solo una parte. *Un lazo.* Es la primera vez que no nos falta top: sobra un poco.

@@ -5,16 +5,19 @@ N = I^perp. An order-3 shift T_s, 3 s in Gamma, commutes with theta iff (1 - the
 
 `geometry`  H1 = N / (1 - theta) Gamma = torsion of Gamma / (theta - 1) Gamma, order D_1^2. Its
             3-torsion is the obstruction to moving s into I/3 (a pure gauge shift). Exact integers.
-`parents`   every shift class of cases A and B without extra shift: net numbers (Q, u, d, L, e) on all
-            readings; which ones have equal numbers and which are multiples of 3.
+`parents`   every shift class of cases A and B without extra shift: net numbers (Q, u, d, L, e) on
+            all readings; which ones have equal numbers and which are multiples of 3. Then 400 random
+            shifts, whose sets of net numbers must be in that list (check of the class list).
 `predict`   index of the quotient by s, by charge, from the parent:
                 index' = [index + 2 Re chi] / 3 + index_1 + index_2,
             chi = trace of T_s on the net chiral states, index_a = net states of the new sectors.
             Prints how often each family member is divided by exactly 3.
+`thirds`    sample: net number = 3 m + t (untwisted and theta^2 | theta and theta^3).
+`model`     a quotient with three net families, exact engine and content by sector.
 `engine`    selected quotients against the exact modular engine, charge by charge.
 Needs e6_next_class.py, e6_z6i_index.py, e6_z6i_scan.py, e6_z6i_models.py, verify_z6i_hamiltonian.py
 and e6_next_class.json of origin/opus-5.5-high/z6i-class (ec10fb81), in the directory EXTRA.
-Run: PYTHONPATH="EXTRA;src;agents/opus-5.5-high/scripts" python FILE MODE [EXTRA]
+Run: PYTHONPATH="EXTRA;src;agents/opus-5.5-high/scripts" python FILE MODE EXTRA [SECONDS per case]
 """
 
 import json
@@ -118,9 +121,6 @@ def rows():
     return [r for r in d["direct"] + d["order-2 quotients"] if r["twist"] == "Z6-I"]
 
 
-SM = ("Q", "u", "d", "L", "e")
-
-
 class Parent:
     def __init__(self, case, h, delta=None):
         import e6_z6i_index as zi
@@ -176,12 +176,17 @@ class Parent:
             c = rng.integers(0, 3, 14)
             if (c4 @ c % 3).any() or not (c @ g % 3).any() or (c @ g @ c) % 6:
                 continue
-            x = c + 3 * rng.integers(-1, 2, (500, 14))         # the shortest of 500 vectors of s + I
+            x = c + 3 * rng.integers(-1, 2, (500, 14))         # short vectors of s + I
             n2 = np.einsum("ni,ij,nj->n", x, g, x)
             y = x @ self.b @ self.lat.sp.co                    # 3 s in Gamma, not in Gamma + delta
             ok = np.flatnonzero((n2 % 18 == 0) & (np.abs(y - np.round(y)).max(1) < EPS))
-            if len(ok):                                        # s^2 even; s is short on purpose: the
-                yield x[ok[np.argmin(n2[ok])]] @ self.b / 3    # imported scan rounds at 1e-7
+            if len(ok):                                        # the shortest with s^2 even, because
+                yield x[ok[np.argmin(n2[ok])]] @ self.b / 3    # the imported scan rounds at 1e-7
+
+
+def stored(r):
+    d = np.array(r.get("18 delta", [0] * 24)) / 18
+    return Parent(r["case"], np.array(r["18 h"]) / 18, d)
 
 
 def tally(par, parts):
@@ -201,7 +206,7 @@ def split(par, s):
     se, he = par.e(s), par.e(par.h)
     m2 = 2 if par.d2.any() else 1
     base, chi = [], []
-    for a, k, q, n in par.pieces(par.d2, m2):
+    for a, _, q, n in par.pieces(par.d2, m2):
         ph = (q - a * he) @ se                                 # p.s, p in Gamma
         assert np.abs(3 * ph - np.round(3 * ph)).max() < 1e-4
         base.append((q, n))
@@ -249,7 +254,7 @@ def predict():
     rng, out = np.random.default_rng(3), []
     total = Counter()
     for i, r in enumerate(rows()):
-        par = Parent(r["case"], np.array(r["18 h"]) / 18, np.array(r.get("18 delta", [0] * 24)) / 18)
+        par = stored(r)
         if not par.frames:
             continue
         t0, stat = time.time(), Counter()
@@ -260,7 +265,7 @@ def predict():
             for k in {*p, *chi, *zero}:                        # projection = average of characters
                 assert abs(zero[k] - (p[k] + 2 * chi[k]) / 3) < 1e-4
             fp, fc, fn = (family(count(par, x, fr))[0] for x in (p, chi, new))
-            for name, a, b, c in zip(SM, fp, fc, fn, strict=True):
+            for a, b, c in zip(fp, fc, fn, strict=True):
                 if a:
                     kind = ("free: chi = 0 and no new" if not b and not c else
                             "third by cancellation" if abs(2 * b / 3 + c) < EPS else "not a third")
@@ -287,31 +292,45 @@ def parents():
         famb, feu = lat.f_vectors()
         h3 = [-2 * x @ sp.b / 3 for x, _ in sc.three_parts(sp, sp.gens)]
         stat, eq, three = Counter(), Counter(), Counter()
-        for x in h3:
-            for y in lat.two_parts():
-                h = x + y
-                stat["classes"] += 1
-                t = famb @ sc.G24 @ h
-                good = np.abs(t - np.round(t)) < EPS
-                fr = sc.frames(sc.unbroken(lat, h), feu[good]) if good.any() else []
-                if not fr:
-                    continue
-                stat["with a reading"] += 1
+        rng, known, extra = np.random.default_rng(4), set(), 400
+        g = np.round(sp.g).astype(int)
+        hs = [x + y for x in h3 for y in lat.two_parts()]
+        size = len(hs)
+        while len(hs) < size + extra:
+            y = rng.integers(0, 6, 14)
+            if (y @ g @ y) % 12 == 0:
+                hs.append(y @ sp.b / 6)
+        for i, h in enumerate(hs):
+            listed = i < size
+            stat["classes"] += listed
+            t = famb @ sc.G24 @ h
+            good = np.abs(t - np.round(t)) < EPS
+            roots = sc.unbroken(lat, h)
+            fr = sc.frames(roots, feu[good]) if good.any() else []
+            q, n = sc.net_index(zi.Model(case, h))
+            assert sc.gs_defect(q, n, sp.b) < 1e-6 * max(1, n.sum())
+            seen_e, seen_t, every = set(), set(), set()
+            for f in fr:
+                d = sc.reading(q, n, f)
+                every.add(sc.canon(d))
+                d.update({(k[1], k[0], k[2], -k[3] + 0): -v for k, v in d.items()})
+                v, ex = family(d)
+                v = tuple(int(z) for z in (np.array(v) * (1 if v[0] >= 0 else -1)))
+                if len(set(v)) == 1 and not ex:
+                    seen_e.add(v[0])
+                if any(v) and all(z % 3 == 0 for z in v):
+                    seen_t.add((v, tuple(sorted(ex.items()))))
+            mark = len(roots), int(n.sum()), frozenset(every)
+            if listed:
+                known.add(mark)
+                stat["with a reading"] += bool(fr)
                 stat["readings"] += len(fr)
-                q, n = sc.net_index(zi.Model(case, h))
-                assert sc.gs_defect(q, n, sp.b) < 1e-6 * max(1, n.sum())
-                seen_e, seen_t = set(), set()
-                for f in fr:
-                    d = sc.reading(q, n, f)
-                    d.update({(k[1], k[0], k[2], -k[3] + 0): -v for k, v in d.items()})
-                    v, ex = family(d)
-                    v = tuple(int(z) for z in (np.array(v) * (1 if v[0] >= 0 else -1)))
-                    if len(set(v)) == 1 and not ex:
-                        seen_e.add(v[0])
-                    if any(v) and all(z % 3 == 0 for z in v):
-                        seen_t.add((v, tuple(sorted(ex.items()))))
                 eq.update(seen_e)
                 three.update(seen_t)
+            else:
+                stat["random shifts"] += 1
+                stat["random shifts not in the list"] += mark not in known
+        stat["different (roots, net, readings) in the list"] = len(known)
         out[case] = {**stat, "classes with n exact families": {str(k): v for k, v in sorted(
             eq.items())}, "all five multiples of 3 (Q, u, d, L, e; other net content)":
             [[list(k[0]), dict(k[1]), v] for k, v in sorted(three.items(), key=str)]}
@@ -321,7 +340,8 @@ def parents():
 
 def thirds():
     """n = 3 m + t on a sample: 3 m = net number of the sectors 1 and theta^2, t = that of theta and
-    theta^3. Every class of `parents` divided by random order-3 shifts, SM readings outside SU(5)."""
+    theta^3. Classes of `parents` divided by random order-3 shifts; readings with only families."""
+    import e6_z6i_index as zi
     import e6_z6i_scan as sc
     rng, limit, out = np.random.default_rng(11), float(sys.argv[3]), {}
     for case in "AB":
@@ -348,9 +368,9 @@ def thirds():
             if not fr:
                 continue
             free = sc.roots_in_span(roots, fr) == 8
-            seen, back = set(), np.linalg.pinv(par.eb).T / 72
+            seen, adj, back = set(), set(), np.linalg.pinv(par.eb).T / 72
 
-            def weights(net):                                  # states with the highest weights
+            def weights(net, fr=fr, back=back):                # states with the highest weights
                 if not net:
                     return np.zeros((len(fr), 5), int)
                 q, n = np.array(list(net)), np.array(list(net.values()))
@@ -364,9 +384,16 @@ def thirds():
                 if not family(full)[1]:
                     g = 1 if n[0] >= 0 else -1
                     seen.add((bool(ok), int(g * n[0]), int(g * e[0]), int(g * o[0])))
+                    if abs(n[0]) == 3 and not adj:
+                        lh = zi.Model(case, par.h, s, 3).chiral().values()
+                        adj.add(any(k[np.abs((sc.euclid(q) - f[3] / 2) @ np.array(f).T).max(1)
+                                      < 1e-4].sum() > 0 for q, k in lh))
+            for z in adj:                                      # a 24 of SU(5) (charge F / 2)?
+                stat["three families, chiral adjoint" if z else "three families, no adjoint"] += 1
             for z in seen:
                 stat["outside SU(5)" if z[0] else "inside SU(5)", *z[1:]] += 1
-        out[case] = {"models": stat.pop("models"), "exact families: [n, 3 m, t, models]": {
+        plain = {k: stat.pop(k) for k in list(stat) if isinstance(k, str)}
+        out[case] = {**plain, "exact families: [n, 3 m, t, models]": {
             w: sorted([*k[1:], v] for k, v in stat.items() if k[0] == w)
             for w in ("outside SU(5)", "inside SU(5)")}}
         print(case, json.dumps(out[case]), flush=True)
@@ -375,11 +402,109 @@ def thirds():
 
 # ------------------------------------------------------------------ exact engine
 
-def engine():
+def exact(par, s):
+    """(net number by charge, orbifold, spectrum) of the quotient by s, from the exact engine."""
     import e6_next_class as nc
     import e6_z6i_models as zm
     import e6_z6i_scan as sc
 
+    from strings4d import front_a3 as fa
+    m = nc.model(par.case)
+    if par.d2.any():
+        m = zm.Quotient(m, np.round(216 * par.d2).astype(int).tolist(), 2)
+        m.action = m.m.action
+    m = zm.Quotient(m, np.round(216 * s).astype(int).tolist(), 3)
+    orb = nc.orbifold(m, [sy.Rational(round(18 * y), 18) for y in par.h])
+    spec = fa.spectrum(orb)
+    base = np.array(orb.base.tolist(), float)[:, :24]
+    gi, got = np.linalg.inv(np.array(orb.I.G.tolist(), float)), {}
+    for k, st in spec.items():
+        for (ch, h, _), n in st.items():
+            if abs(h[0]) == nc.HALF:
+                y = np.array([float(t) for t in ch]) @ gi @ base
+                y = 72 * par.eb @ sc.euclid(sc.proj(y))[0]
+                assert np.abs(y - np.round(y)).max() < 1e-3
+                key = tuple(np.round(y).astype(int).tolist())
+                # left-handed fermions of theta^k: helicity -1/2, or +1/2 with minus the charge
+                c = got.setdefault((min(k, 6 - k), h[0] < 0), Counter())
+                c[key] += n
+    return got, orb, spec
+
+
+def model():
+    """One quotient with three net families: search among random shifts, then the exact engine."""
+    import e6_next_class as nc
+    import e6_z6i_index as zi
+    import e6_z6i_scan as sc
+
+    from strings4d import front_a3 as fa
+    from strings4d.front_b25 import anomaly_free, green_schwarz
+    rng, best, t0 = np.random.default_rng(21), None, time.time()
+    sp = sc.space("A")
+    lat = sc.Lattice(sp, np.zeros(14, int), 2)
+    hs = [-2 * x @ sp.b / 3 + y for x, _ in sc.three_parts(sp, sp.gens) for y in lat.two_parts()]
+    while time.time() - t0 < float(sys.argv[3]):
+        par = Parent("A", hs[rng.integers(len(hs))])
+        s = par.frames and next(par.order3(rng, par.frames[rng.integers(len(par.frames))]), None)
+        if s is None or not len(s):
+            continue
+        net, se = tally(par, [(q, n) for _, _, q, n in par.pieces(s, 3)]), par.e(s)
+        fr = [f for f in par.frames if all(abs(x @ se - round(x @ se)) < 1e-5 for x in f)]
+        for f in fr[:40]:
+            v, ex = family(count(par, net, f))
+            if ex or {abs(x) for x in v} != {3} or len(set(v)) > 1:
+                continue
+            weyl = sum(n.sum() for _, n in zi.Model("A", par.h, s, 3).chiral().values())
+            if best is None or weyl < best[0] - EPS:
+                best = weyl, par, s, f
+            break
+    weyl, par, s, f = best
+    got, orb, spec = exact(par, s)
+    par.eb = np.array([par.e(x) for x in par.b])
+    back = np.linalg.pinv(par.eb).T / 72
+    table = {}
+    for sector in range(4):
+        w = Counter(got.get((sector, True), {}))
+        q = np.array(list(w)) @ back
+        n = np.array(list(w.values()))
+        if not len(w):
+            continue
+        a, b, r, ff = f
+        lab = np.round(np.stack([2 * q @ a, 2 * q @ b, 2 * q @ r], 1)).astype(int)
+        y = np.round(6 * q @ ff - 4 * lab[:, 0] - 2 * lab[:, 1] - 3 * lab[:, 2], 3)
+        table[f"theta^{sector}"] = {str(k): v for k, v in sorted(nc.multiplets(lab, y, n).items())}
+    cos = sc.Lattice(sp, np.round(3 * s @ sp.co).astype(int), 3)
+    roots = sc.unbroken(cos, par.h)
+    net = Counter()
+    for (_, left), c in got.items():
+        for k, n in c.items():
+            net[k] += n if left else -n
+    want = tally(par, [(q, n) for _, _, q, n in par.pieces(s, 3)])
+    zero = (0,) * 14
+    cls = {k: net[k] - round(want.get(k, 0)) for k in {*net, *want} if k != zero}
+    fams = sorted(((k, n) for k, n in net.items() if n > 0), key=str)
+    lab = [np.array(k) @ back for k, _ in fams]
+    a, b, r, _ = f
+    qs = [n for x, (_, n) in zip(lab, fams, strict=True)
+          if [round(2 * float(x @ z)) for z in (a, b, r)] == [0, 1, 1]]
+    row = {"case": "A", "216 h": np.round(216 * par.h).astype(int).tolist(),
+           "216 s": np.round(216 * s).astype(int).tolist(),
+           "group": " x ".join(f"{sc.label(*t[:2])}_{t[2]}" for t in sc.components(roots)),
+           "roots with only SM charges (8 = SM, 20 = SU(5))": int(sc.roots_in_span(roots, [f])[0]),
+           "Weyl fermions, helicity +": sum(fa.weyl_fermions(spec).values()),
+           "N": str(fa.supersymmetries(orb, spec)), "tachyons": fa.tachyons(orb),
+           "anomaly free without Green-Schwarz": bool(anomaly_free(spec)),
+           "Green-Schwarz": [str(z) for z in green_schwarz(orb, spec)],
+           "engine minus lattice index": sum(abs(x) for x in cls.values()),
+           "net": family(count(par, {k: v for k, v in net.items() if v and any(k)}, f)),
+           "net Q for each different charge": qs, "left-handed (l1, l2, 2T, 6Y) by sector": table,
+           "parent net": family(count(par, tally(par, [(q, n) for _, _, q, n in
+                                                       par.pieces(np.zeros(24), 1)]), f))}
+    print(json.dumps(row, indent=1))
+    save("model", row)
+
+
+def engine():
     from strings4d import front_a3 as fa
     from strings4d.front_b25 import green_schwarz
     todo, rs, out = json.loads((Path(sys.argv[2]) / "predict.json").read_text()), rows(), []
@@ -405,25 +530,15 @@ def engine():
     for x in chosen:
         t0, r = time.time(), rs[x["row"]]
         s = np.array(x["216 s"]) / 216
-        par = Parent(r["case"], np.array(r["18 h"]) / 18, np.array(r.get("18 delta", [0] * 24)) / 18)
+        par = stored(r)
         p, chi, new, _ = split(par, s)
         want = {k: p[k] / 3 + 2 * chi[k] / 3 + new[k] for k in {*p, *chi, *new}}
-        m = nc.model(r["case"])
-        if par.d2.any():
-            m = zm.Quotient(m, np.round(216 * par.d2).astype(int).tolist(), 2)
-            m.action = m.m.action
-        m = zm.Quotient(m, x["216 s"], 3)
-        orb = nc.orbifold(m, [sy.Rational(round(18 * y), 18) for y in par.h])
-        spec = fa.spectrum(orb)
-        base = np.array(orb.base.tolist(), float)[:, :24]
-        gi, got = np.linalg.inv(np.array(orb.I.G.tolist(), float)), Counter()
-        for st in spec.values():
-            for (ch, h, _), n in st.items():
-                if abs(h[0]) == nc.HALF and any(ch):
-                    y = np.array([float(t) for t in ch]) @ gi @ base
-                    y = 72 * par.eb @ sc.euclid(sc.proj(y))[0]
-                    assert np.abs(y - np.round(y)).max() < 1e-3
-                    got[tuple(np.round(y).astype(int).tolist())] += n if h[0] < 0 else -n
+        parts, orb, spec = exact(par, s)
+        got, zero = Counter(), (0,) * 14
+        for (_, lefth), c in parts.items():
+            for k, n in c.items():
+                if k != zero:
+                    got[k] += n if lefth else -n
         diff = {k: got[k] - want.get(k, 0) for k in {*got, *want}}
         diff = sum(abs(v) for v in diff.values() if abs(v) > 1e-4)
         fr = [np.array(z) for z in x["frame"]]
@@ -439,5 +554,5 @@ def engine():
 
 
 if __name__ == "__main__":
-    {"geometry": geometry, "parents": parents, "predict": predict, "thirds": thirds,
+    {"geometry": geometry, "parents": parents, "predict": predict, "thirds": thirds, "model": model,
      "engine": engine}[sys.argv[1]]()

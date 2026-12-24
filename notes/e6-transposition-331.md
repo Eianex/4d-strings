@@ -2861,7 +2861,7 @@ Informe: [`local-a2cubed-two-loops.md`](../agents/opus-5.5-high/reports/local-a2
 * **Precio:** L L H_u H_u suma 4/3 de vuelta y está prohibido. No hay masas de Majorana para los neutrinos ligeros. Los contenidos 16 y 18, con un Z₄, las permiten en dos familias (R6843).
 * **Abierto en el 51:** F = 0, las fuerzas y el término μ, permitido desde siete vevs (unos 10¹³ GeV). No es un vacío.
 
-Al integrar, el D = 0 y el Z₃ del 51 se han comprobado con un cálculo aparte sobre la lista de campos. El programa `a2cubed_proton_sym.py` no corría con la versión final de `a2cubed_rank_fields.py`; está arreglado (una línea). @@SCAN@@
+Al integrar, el D = 0 y el Z₃ del 51 se han comprobado con un cálculo aparte sobre la lista de campos. El programa `a2cubed_proton_sym.py` no corría con la versión final de `a2cubed_rank_fields.py`; está arreglado (una línea). Con el arreglo, los contenidos 1, 22, 40, 28 y 51 dan los mismos recuentos a orden 2 y 3 que los datos guardados.
 
 Informe: [`local-a2cubed-proton.md`](../agents/opus-5.5-high/reports/local-a2cubed-proton.md).
 

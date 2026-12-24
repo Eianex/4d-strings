@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Vacua of content 28 protected to all orders by one charge (a2cubed-28).
 
 If every field with a vev has positive charge under some combination f of the 11 broken charges, no product of

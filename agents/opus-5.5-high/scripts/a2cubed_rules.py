@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Chiral fields with all momenta and the selection rules of Z6-I x Z3 on right lattice A2^3 (a2cubed-28).
 
 Basis of a2cubed_check_engine.py: right rotations of order 3 are shifts, so the only twist left is the
@@ -241,8 +242,9 @@ if __name__ == "__main__":
     print("levels", Counter((f.n[0] % 2, f.lev) for f in fl.f), "copies", Counter(f.copy for f in fl.f))
     print("without any charge", sum(not any(f.charge) for f in fl.f))
     g = fl.lat.gram
-    norm = lambda f: (round(float(np.array(f.odd) @ g @ np.array(f.odd)) / 432**2, 6),
-                      round(float(f.ro @ m.gr @ f.ro) / 144, 6), f.n[0] % 2)
+    def norm(f):
+        return (round(float(np.array(f.odd) @ g @ np.array(f.odd)) / 432**2, 6),
+                          round(float(f.ro @ m.gr @ f.ro) / 144, 6), f.n[0] % 2)
     print("odd norms (left, right, N-odd sector)", Counter(norm(f) for f in fl.f))
     print("S", [(a.tolist(), b.tolist()) for a, b in fl.s])
     c = cubic(fl)

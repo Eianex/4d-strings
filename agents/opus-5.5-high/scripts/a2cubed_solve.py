@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """One vacuum set of content 28 in numbers: F = D = 0, light Higgs, masses, Yukawas, proton (a2cubed-28).
 
 A = positions (a2cubed_vacua.py). `deep`: terms of W and dW made of A by degree up to K, rank of every mass

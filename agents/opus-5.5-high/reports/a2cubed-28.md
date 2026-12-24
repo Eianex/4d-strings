@@ -1,19 +1,125 @@
-# Contenido 28 de la clase A₂³: acoplos, órdenes y protón
+# Contenido 28 de la clase A₂³: acoplos, órdenes, protón y vacío
 
-Tarea `a2cubed-28`, opus-5.5-high (Opus 5.6), 24 de diciembre de 2026. Sigue a [`local-a2cubed.md`](local-a2cubed.md) y [`local-a2cubed-check.md`](local-a2cubed-check.md).
+Tarea `a2cubed-28`, opus-5.5-high (Opus 5.6), 24 de diciembre de 2026. Sigue a [`local-a2cubed.md`](local-a2cubed.md) y [`local-a2cubed-check.md`](local-a2cubed-check.md). Revisión adversaria de los pasos 1 a 5: `a2cubed-28-challenge` @ a5ea5d0a.
 
-**En curso: resultados parciales.** Las reglas, escritas antes de calcular, van al final.
+## Resultado
 
-1. **Pasos 1 a 5: pasan.** *Numerical.* Queda el 6, los vacíos.
-2. **Un solo top cúbico, y_t = 2^(1/6) g = 1,12 g.** Todo cúbico permitido (217 términos, 89 entre multipletes) es distinto de cero. Ningún módulo de toro.
-3. **Hay una paridad de materia exacta**, la misma para las tres familias. Prohíbe udd, QLd, LLe y L H_u. Es la única de orden 2 con matrices de Yukawa de rango 3 que lo hace. Deja 67 de los 99 campos neutros, planos en D y sin otra fuerza que la hipercarga.
-4. **No prohíbe QQQL ni uude**: los dos aparecen a orden 2 con los 67 campos encendidos. Basta con supercompañeras a 10¹⁰ GeV; con 2,5–5 TeV, no.
-5. Con esa paridad todos los pares pueden pesar: d a orden 4, L 4, e 3, sextete 3, **triplete débil 5**, el último en llegar.
-6. El SU(2) oculto tiene que romperse: un triplete de color, un L y dos eᶜ son dobletes suyos sin pareja. Confirmado; las 11 cargas rotas ya lo exigen.
-7. **Vacíos, en curso.** Con la paridad y D = 0 hay un conjunto de 27 campos que da masa a **los 27 pares con 5 vevs o menos y deja ligero justo el H_u del top** (peso 1, sin término de masa hasta orden 5). Pero 15 de sus ecuaciones F tienen un solo término de orden 2: **no es un vacío**. Pidiendo que ninguna ecuación F tenga un solo término hasta grado 6 caben al menos 25 de 27;
-   si caben 27 está abierto. Los dos están en [`a2cubed_28_sets.json`](../data/a2cubed_28_sets.json).
-   **Corrección:** la versión anterior de este punto (conjunto de 29 campos) decía que el Higgs ligero contenía el H_u del top. Era falso: su peso es cero. La condición que puse era necesaria y no suficiente. También caen el conjunto «W = 0 con 24 pares» y el «imposible con 27», que usaban la misma condición.
-8. El conjunto `light_higgs_20` de `a2cubed-flat` **no sirve**: contiene un término cúbico de W, sus ecuaciones F tienen un solo término y no deja ninguna simetría que proteja al protón.
+**Los pasos 1 a 5 pasan. El 6 pasa hasta grado 6 de W, no más.** El modelo no está terminado: las masas de las familias salen mal y el protón pide supercompañeras cerca de 10¹² GeV.
+
+1. **Hay un vacío con F = D = 0 resuelto en números.** Son 29 campos con vev. Ningún término de W hecho solo de vevs hasta grado 7, y todas las ecuaciones F resueltas con los términos de W hasta grado 6 (hasta 5 vevs), con residuo 6·10⁻¹⁵. Sale en 40 de 40 sorteos de los coeficientes que no conocemos. *Numerical.*
+2. **El Higgs ligero es exactamente el del top cúbico** (peso 1,000 en los 40 sorteos), con y_t = 2^(1/6) g = 1,12 g. Su masa aparece a 7 vevs: unos 6·10⁹ GeV.
+3. **Solo queda la hipercarga y la paridad de materia.** Los 27 pares extra pesan: 24 con 6 vevs o menos; un d, el sextete y el triplete débil con 7.
+4. **A grado 7 ese vacío falla**: tres ecuaciones F tienen un solo término, de 6 vevs. Otro conjunto llega a grado 7, pero pierde dos tripletes de color y casi todas las masas de quarks down. A grado 8 lo mejor deja 10 pares ligeros.
+5. **Lo que sale mal:** bottom tan pesado como el top (1,0 g), tau 400 veces más ligero que el bottom, quark d casi sin masa, y QQQL de 2 a 18 en unidades de 1/M_s.
+
+## El vacío
+
+Conjunto `vacuum_degree6_24of25` de [`a2cubed_28_sets.json`](../data/a2cubed_28_sets.json); los sorteos, en [`a2cubed_28_statistics.json`](../data/a2cubed_28_statistics.json).
+
+**Cómo se encontró.** Los programas enteros de antes contaban ecuaciones y campos libres. No basta: un conjunto con 19 ecuaciones y 21 campos libres no tenía solución, porque sus ecuaciones solo fijan 10 combinaciones independientes.
+El criterio correcto es de rango: con coeficientes genéricos hay solución sin vevs nulos si y solo si cada grupo de k ecuaciones contiene al menos k cocientes independientes. Se comprueba en un milisegundo. Con ese test dentro de un recocido (subir y bajar vevs al azar) salió el conjunto.
+Si F = 0 tiene solución y D = 0 la tiene con los mismos campos encendidos, las dos se cumplen a la vez.
+
+**Criterios añadidos el 24 de diciembre**, después de las reglas y a petición de la coordinación: sextete y triplete débil ligeros hasta orden alto, rango de las matrices up y down, y tamaño de QQQL por intercambio de tripletes. Por eso se cuentan 25 pares y no 27. No cambian el pasa o falla del paso 6.
+
+| | grado de W con F = 0 | vevs | ecuaciones F / campos libres | pares pesados de 25 | rango up, down |
+|---|---:|---:|---:|---:|---|
+| **grado 6** | 6 | 29 | 6 / 18 | **24** | 3, 3 |
+| grado 7 | 7 | 29 | 6 / 18 | 22 | 3, 1 |
+| grado 8 | 8 | 23 | 4 / 12 | 15 | sin sentido: quedan tres Higgs ligeros |
+
+Los pares se cuentan con 6 vevs o menos (5 en la última fila). Son los mejores encontrados, **no máximos**: es una búsqueda al azar. Rangos de Yukawa, en los sorteos.
+
+**Masas**, en GeV con M_s = 5·10¹⁷. Mediana de 40 sorteos e intervalo del 68 %; mayor vev entre 0,26 y 0,63, y en 10 de los 40 todos cumplen la regla |v| ≤ 0,3.
+
+| estado | mediana | intervalo |
+|---|---:|---:|
+| sextete | 2·10¹¹ | 10¹⁰ – 10¹² |
+| triplete débil | 4·10¹² | 2·10¹¹ – 2·10¹³ |
+| d, los dos más ligeros | 10¹¹ y 8·10¹¹ | 10¹⁰ – 4·10¹² |
+| triplete de color par más ligero | 6·10¹⁰ | 5·10⁹ – 7·10¹¹ |
+| L más ligero | 4·10¹² | 9·10¹¹ – 9·10¹² |
+| e más ligero | 5·10¹¹ | 10¹¹ – 2·10¹² |
+| Higgs del top (μ) | 6·10⁹ | 10⁹ – 6·10¹⁰ |
+
+El sextete cae donde lo piden las fuerzas según la revisión (2 a 4·10¹¹ GeV). El triplete débil no: haría falta a 10³–10⁴ GeV. No he rehecho el ajuste de las fuerzas con esta tabla.
+
+**Familias**, en unidades de g; el charm queda bien separado del top.
+
+| | up | down | leptones |
+|---|---|---|---|
+| tercera | 1,12 | 1,0 | 0,003 |
+| segunda | 0,014 | 10⁻⁴ | 10⁻³ |
+| primera | 7·10⁻⁷ | 10⁻¹⁰ | 3·10⁻⁵ |
+
+## Protón
+
+* La paridad prohíbe udd, QLd, LLe y L H_u a todo orden. **No prohíbe QQQL ni uude.** Dentro del vacío salen a 3 y a 2 vevs.
+* **Domina el intercambio de siete tripletes de color pares**, el proceso que encontró la revisión. En este vacío el coeficiente es 7 (de 2 a 18) en unidades de 1/M_s. Pide supercompañeras a unos 10¹² GeV (de 3·10¹¹ a 3·10¹²). *Heuristic.* Es el máximo sobre familias, sin ángulos de mezcla; el intercambio que da uude no está calculado.
+* La afirmación anterior de este informe, «basta con 10¹⁰ GeV», era falsa: no contaba ese intercambio. Con 2,5–5 TeV el modelo queda excluido salvo que QQQL se anule por otra razón.
+* Ninguna simetría de orden 2, 3 o 4 junto a la paridad prohíbe QQQL con matrices de rango 3.
+
+## Pasos 1 a 5
+
+* **Reglas y controles.** 263 campos iguales a los exportados. Cruce de cuatro campos torcidos, nivel y Clebsch–Gordan: errores de 4·10⁻¹⁶, 0 y 3·10⁻¹⁵. El mismo programa da los 470 términos de A6 con sus valores. Ningún módulo de toro. *Numerical.*
+* **Cúbicos.** 217 términos, 89 entre multipletes, todos distintos de cero. Un solo top, con C = 2^(−1/3). El contenido 2, sin cambiar nada: 252 términos, un top, y_t = 0,89 g. *Symbolic dada la lista de momentos.*
+* **Órdenes** mínimos para dar masa a todos los pares de cada tipo:
+
+| campos encendidos | triplete débil | sextete | d | L | e |
+|---|---:|---:|---:|---:|---:|
+| los 99 neutros | 5 | 3 | 3 | 3 | 3 |
+| los 67 pares | 5 | 3 | 4 | 4 | 3 |
+| vacío de grado 6 | 7 | 7 | 7 | 6 | 6 |
+
+* **Paridad.** De 378 simetrías de orden 2 que se pueden conservar, solo una prohíbe todos los operadores de dimensión cuatro con matrices de rango 3. No hay ningún U(1) de sobra.
+* **El SU(2) oculto tiene que romperse**, y en el vacío se rompe.
+
+## Lo que queda retirado
+
+* El conjunto de 29 campos de la primera versión y el «imposible con 27 pares»: su Higgs ligero no contenía el del top.
+* `heavy27_dflat_F_not_zero`: da masa a los 27 pares, pero 15 ecuaciones F tienen un solo término. No es un vacío. `weak25` no se resolvió.
+* `light_higgs_20` y `small` de `a2cubed-flat`: ecuaciones F de un solo término y sin paridad. `parity_light_higgs_31` empieza con 8 condiciones F y 5 términos de W sin cumplir. Con μ prohibido a todo orden solo encontré vacíos de grado 6 con 15 pares pesados de 25 como mucho.
+
+## Límites
+
+* Coeficientes por encima del orden cúbico: al azar, de módulo 0,5 a 1,5. Si alguno es cero o están relacionados, el vacío puede cambiar.
+* F = 0 está comprobado hasta grado 6 de W, no a todo orden. Las ecuaciones que fallan después son de 6 vevs. *Conjecture:* con supersimetría rota cerca de 10¹² GeV un resto así podría ser tolerable; no lo he calculado.
+* Potencial de Kähler canónico, dilatón sin fijar y un solo lazo en el término de Fayet–Iliopoulos.
+* A lo sumo una componente de cada doblete oculto tiene vev.
+* Las simetrías de orden 8, 9 y 12 sin la paridad no se han mirado.
+
+## Registro propuesto
+
+* **R6720** (numerical): *Content 28 has 217 cubic superpotential terms, all non-zero, one of them Q u H_u.*
+* **R6721** (symbolic given the momenta): *Content 28 has y_t = 2^(1/6) g at the string scale; content 2 has y_t = 2^(-1/6) g.*
+* **R6722** (numerical): *With all 99 neutral fields on, every extra pair of content 28 can get a mass: colour triplets, doublets, charged singlets and the sextet at order 3, the weak triplet at order 5.*
+* **R6723** (numerical): *Content 28 has one order-2 matter parity with rank-3 Yukawa matrices that forbids u d d, Q L d, L L e and L H_u; it does not forbid Q Q Q L or u u d e.*
+* **R6724** (numerical): *Solvability test: F equations with generic coefficients have a solution with all vevs non-zero exactly when their ratios of terms have generic rank equal to the number of equations.* El criterio es matemática conocida (sistemas de Laurent genéricos); lo numérico es su uso.
+* **R6725** (numerical, random higher coefficients): *Content 28 has a vacuum with D = 0 and F = 0 to degree 6 of W, only hypercharge and matter parity unbroken, one light Higgs pair whose H_u is the one of the cubic top, and all extra pairs massive within seven vevs.*
+* **R6726** (heuristic): *In that vacuum, exchange of parity-even colour triplets gives Q Q Q L with coefficient 2 to 18 over M_s, which asks for superpartners near 1e12 GeV.*
+* **R6727** (numerical): *In that vacuum the bottom Yukawa is almost as large as the top one, and the tau and down masses are far too small.*
+
+R6728 a R6739 quedan sin usar.
+
+## Siguiente paso
+
+1. Partir de `vacuum_degree6_24of25` y quitar los tres términos sueltos de 6 vevs (posiciones 0, 23 y 56) añadiendo o cambiando campos, con el mismo recocido y grado 7. Si no cabe, probar con las simetrías R (`a2cubed-28-rsym`).
+2. Meter en la puntuación el tamaño de QQQL y el tau, que hoy se miran después.
+3. Rehacer las fuerzas con la tabla de masas de este vacío. El triplete débil pide un orden más alto que 7.
+
+## Comparación con A6
+
+| | A6 | contenido 28 |
+|---|---|---|
+| tops cúbicos | 2 | **1** |
+| y_t en M_s | g | 1,12 g |
+| pares de carga fraccionaria | sí | **no** |
+| paridad de materia | sí | sí |
+| vacío F = D = W = 0 | **hasta grado 12** | hasta grado 6 |
+| pares extra en ese vacío | quedan ligeros d, triplete débil y fraccionarios | **todos pesan con 7 vevs** |
+| orden del triplete débil | 7 o 4 | 5; 7 en el vacío |
+
+**A6 gana en solidez del vacío; el contenido 28 gana en espectro**: un solo top, nada fraccionario y todos los extras con masa. El protón de A6 con intercambio de tripletes no lo he calculado, así que ahí no comparo.
 
 ---
 

@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Exact cubic couplings of content 28 of the A2^3 class, with controls (task a2cubed-28).
 
 Fields and rules: a2cubed_rules.py. W = g_st C phi_1 phi_2 phi_3 with unit-norm fields, g_st^2 = k_a g_a^2:
@@ -53,7 +54,7 @@ def part(f):
 def vectors(fl):
     """{charge: (0, odd momentum)} of the charged gauge bosons."""
     out = {}
-    for g, pl, pr, r, lv, _ in ru.states(fl.m, 1.0):
+    for g, pl, pr, _r, lv, _ in ru.states(fl.m, 1.0):
         if lv == 0:
             assert g == (0, 0) and not pr.any()
             mir = pl @ fl.lat.nu

@@ -2,6 +2,18 @@
 
 `opus-5.5-high`, tarea a2cubed-51, 2026-12-24. En curso. IDs R6950 a R6959, solo propuestas.
 
+# Resultados parciales (sin comprobar por otro código)
+
+- **Espectro**: la fila 51 (orden 0, torsión 1) está en los datos de a2cubed-check y pasa. No hay raíces con carga de e, u ni (3, 2, 5/6): ningún vector ligero puede rescatar las fuerzas.
+- **Fuerzas** (*numerical*, un lazo): con todo el color extra ≥ 10¹⁶ GeV fallan por 2,3 aunque se elijan todas las masas. Encajan solo si los cinco pares d bajan a 10⁸–10¹² GeV, junto con los tripletes débiles.
+  Con las masas naturales del conjunto de 39 vevs el fallo es 5,2, y hacen falta al menos cinco masas elegidas.
+- **Protón, dimensión 6**: el conjunto de 39 vevs deja exacto el Z₃. Los pares d son de tres clases: unos solo tocan QQ y ud, otros solo QL y ue, otros nada. Ninguno toca los dos lados.
+- **μ** (*numerical*, programa entero sobre todos los conjuntos): sin μ a ningún orden y con masas de seis vevs como mucho, no se pueden dar masa a la vez a los L y a los e, sea cual sea el L que se deje como H_d. Con ocho vevs sí.
+
+**Cómo trata `a2cubed_51_cone.py` el H_d.** `zero_cols` son los L que no pueden acoplarse a H_u. `hd` es el L que queda sin pareja en la matriz H_u–L; los Yukawas down y leptón usan solo ese L. Es una elección de componente, no el vector nulo
+exacto, que puede ser mezcla: para un «imposible» hay que recorrer todos los `hd`. En `a2cubed_51_sets.py`, `mix=True` deja que los Yukawas usen cualquier L permitido por el grupo (condición necesaria, más débil).
+Las entradas de `cone` son «las cargas no lo prohíben», con cualquier número de vevs; las de `sets` son productos reales de vevs que pasan todas las reglas.
+
 # Criterio de aceptación, escrito antes de calcular
 
 **Entrada.** Contenido 51, orden 0, torsión 1. Campos con `a2cubed_rank_fields.py` @ 712eb02b; conjuntos de `a2cubed_proton_vacua.jsonl` @ 830d24ca (primera línea: 39 vevs). Palabras: «vev» es el valor de un campo

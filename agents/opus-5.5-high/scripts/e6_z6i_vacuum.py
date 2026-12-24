@@ -39,7 +39,7 @@ def load(row, frame):
             y6 = round(6 * x @ y)
             out.append({"multiplet": m, "x": x, "mu": o["pole"] + o["smooth"], "n": o["n"],
                         "sector": o["sector"], "r": o["r"], "sm": (la, lb, t, y6),
-                        "pole": o["pole"], "smooth": o["smooth"], "tail": o["tail"],
+                        "pole": o["pole"], "smooth": o["smooth"], "error": o["error"],
                         "dim": len(orb), "singlet": not any((la, lb, t, y6)),
                         "colour": bool(la or lb), "Q": round(t / 2 + y6 / 6, 4)})
     return out, roots, np.array([a, b, w, y])
@@ -48,18 +48,48 @@ def load(row, frame):
 def obstruction(fields):
     """(value, [(coefficient, field)]) of min sum c mu, c >= 0, sum c q = 0, sum c = 1."""
     q = np.array([f["x"] for f in fields])
-    r = linprog([f["mu"] for f in fields], A_eq=np.vstack([q.T, np.ones(len(q))]),
-                b_eq=np.r_[np.zeros(q.shape[1]), 1], bounds=(0, None), method="highs")
+    n, eps = q.shape[1], 1e-6                                 # the charges are good to 1e-7
+    r = linprog([f["mu"] for f in fields], A_ub=np.vstack([q.T, -q.T]), b_ub=np.full(2 * n, eps),
+                A_eq=np.ones((1, len(q))), b_eq=[1], bounds=(0, None), method="highs")
     if r.status:
         return None, []
     return r.fun, [(round(float(c), 4), f) for c, f in zip(r.x, fields, strict=True) if c > 1e-7]
+
+
+def couplings(fields):
+    """Marks "lift": a cubic term with one neutral scalar can give the field a mass.
+
+    Sectors with even k: charge, point group and H-momentum -1 in each plane. If two of the fields
+    have k = 1 only charge and point group are asked, so "lift" there means "not excluded".
+    """
+    both = []
+    for f in fields:
+        a, k = (int(t) for t in f["sector"].split("."))
+        f["lift"], r = [], -f["r"][1:]
+        both.append((a, k, f["x"], r, f))
+        if a in (0, 3):
+            both.append((a, k, -f["x"], -r, f))
+        else:
+            both.append((6 - a, k, -f["x"], -r, f))
+    a, k = np.array([t[0] for t in both]), np.array([t[1] for t in both])
+    x, r = np.array([t[2] for t in both]), np.array([t[3] for t in both])
+    for s in np.flatnonzero([t[4]["singlet"] for t in both]):
+        for i, t in enumerate(both):
+            ok = (np.abs(x + x[i] + x[s]).max(1) < 1e-5) & ((a + a[i] + a[s]) % 6 == 0) & (
+                (k + k[i] + k[s]) % 2 == 0)
+            even = (k + k[i] + k[s]) == 0
+            ok &= ~even | (np.abs(r + r[i] + r[s] + 1).max(1) < 1e-5) | (
+                np.abs(r + r[i] + r[s] - 1).max(1) < 1e-5)
+            for j in np.flatnonzero(ok):
+                t[4]["lift"].append((both[s][4], both[j][4], bool(even[j])))
 
 
 def show(name, fields):
     v, c = obstruction(fields)
     print(name, "none" if v is None else round(v, 3))
     for k, f in c:
-        print("   ", k, f["sector"], "SM", f["sm"], "Q", f["Q"], "mu", round(f["mu"], 2))
+        print("   ", k, f["sector"], "SM", f["sm"], "Q", f["Q"], "mu", round(f["mu"], 2),
+              "dim", f["dim"], "lift", len(f.get("lift", [])))
     return v
 
 
@@ -72,23 +102,26 @@ def table(fields):
         c = Counter(tuple(f["sm"]) for f in g if min(f["sm"][:3]) >= 0)
         f = g[0]
         rows.append([f["sector"], f["dim"], f["n"], round(f["pole"], 2), round(f["smooth"], 2),
-                     round(f["tail"], 2), round(f["mu"], 2), {str(k): v for k, v in c.items()}])
-    return sorted(rows, key=lambda t: t[6])
+                     round(f["mu"], 2), round(f["error"], 2), {str(k): v for k, v in c.items()}])
+    return sorted(rows, key=lambda t: t[5])
 
 
 def main(row, frame):
     fields, roots, _ = load(row, frame)
+    couplings(fields)
     rows = table(fields)
     for r in rows:
         print(*r)
     if len(sys.argv) > 3:
         Path(sys.argv[3]).write_text(json.dumps(rows))
+    charged = [f for f in fields if not f["singlet"]]
     show("all fields", fields)
     show("singlets", [f for f in fields if f["singlet"]])
-    show("without singlets", [f for f in fields if not f["singlet"]])
-    show("coloured", [f for f in fields if f["colour"]])
-    show("electrically charged", [f for f in fields if f["Q"]])
-    show("doublets", [f for f in fields if f["sm"][2] and not f["colour"]])
+    show("singlets, k even", [f for f in fields if f["singlet"] and f["sector"][2] == "0"])
+    show("charged", charged)
+    show("charged, colourless, no cubic term with a singlet",
+         [f for f in charged if not f["colour"] and not f["lift"]])
+    show("charged, no cubic term with a singlet", [f for f in charged if not f["lift"]])
 
 
 if __name__ == "__main__":

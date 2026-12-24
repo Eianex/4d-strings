@@ -95,6 +95,20 @@ def integrate(vals, where, top=2.6):
     return body + tail, tail, rows
 
 
+def spread(vals, where, top=2.6):
+    """Largest change of the integral under two-row fits of the tail and a fit of every row."""
+    tot, tail, rows = integrate(vals, where, top)
+    y, g, k = np.array(list(rows)), np.array(list(rows.values())), 2 * PI / 3
+    out = []
+    for m in (1, 2):
+        A = np.linalg.solve(np.exp(-np.outer(y[-2:], [0, m * k])), g[-2:])
+        out.append(sum(A[i] * expn(2, i * m * k * top) / top for i in range(2)) - tail)
+    A = np.linalg.solve(np.exp(-k * np.outer(y, np.arange(5))), g)
+    w = np.array([n[2] * (n[1] < 1) for n in where])
+    out.append((w[:, None] * vals.real).sum(0) + sum(A[i] * expn(2, k * i) for i in range(5)) - tot)
+    return np.abs(out).max(0)
+
+
 def group(S, name):
     """(fields of a sector: one weight per multiplet of the gauge group, function)."""
     import e6_z6i_even as ev
@@ -141,12 +155,13 @@ def report(row):
             continue
         done, fields = pickle.loads(f.read_bytes()), pickle.loads(f.with_suffix(".fields"
                                                                                 ).read_bytes())
-        tot, tail, _ = integrate(np.array([done[i] for i in range(len(nodes()))]), nodes())
-        for (q, r, _, n), t, u in zip(fields, tot, tail, strict=True):
+        v = np.array([done[i] for i in range(len(nodes()))])
+        tot, tail, _ = integrate(v, nodes())
+        for (q, r, _, n), t, u, e in zip(fields, tot, tail, spread(v, nodes()), strict=True):
             x = tp.sc.euclid(tp.sc.proj(q))[0]
             fac = -3 / (4 * PI**4)
             out.append({"sector": name, "x": x, "q": q, "r": r, "n": n, "pole": -r[1:] @ D @ x,
-                        "smooth": fac * t, "tail": fac * u})
+                        "smooth": fac * t, "tail": fac * u, "error": abs(fac) * e})
     return out
 
 

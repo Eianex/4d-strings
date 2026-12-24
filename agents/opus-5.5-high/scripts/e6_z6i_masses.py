@@ -113,7 +113,7 @@ def group(S, name):
     """(fields of a sector: one weight per multiplet of the gauge group, function)."""
     import e6_z6i_even as ev
     a, k = (int(x) for x in name.split("."))
-    roots = pickle.loads((TMP / f"q{S.row}.pkl").read_bytes())[1]
+    roots = pickle.loads((TMP / f"q{S.row}.pkl").read_bytes())["roots"]
     rng = np.random.default_rng(8).normal(size=18)
     pos = roots[roots @ rng > 0]
     fields = []
@@ -166,4 +166,4 @@ def report(row):
 
 
 if __name__ == "__main__":
-    main(int(sys.argv[1]), sys.argv[2])
+    main(sys.argv[1], sys.argv[2])

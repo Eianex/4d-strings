@@ -23,8 +23,10 @@ from pathlib import Path
 import e6_next_class as nc
 import e6_scalar_masses_theta as st
 import e6_vacuum_energy as ve
+import e6_z6i_models as mo
 import e6_z6i_right as rr
 import e6_z6i_scan as sc
+import e6_z6i_su4 as su
 import numpy as np
 import sympy as sp
 
@@ -97,10 +99,11 @@ class Setup:
         with open(TMP / f"spec{row}.pkl", "rb") as f:
             self.d = d = pickle.load(f)
         m = nc.model(d["row"]["case"])
+        even, k = su.even_shift(d["row"])
+        cf = mo.Quotient(m, even, k).coords if k > 1 else m.coords
         self.h, self.delta = (np.array(d["row"][k]) / 216 for k in ("216 h", "216 delta"))
         self.s = 1 - 2 * d["row"]["eps"]
         self.sigma = num(m.action(1))[:24, :24]
-        cf = m.coords
         x = num(cf)
         # class of the right part
         om = np.array([float(t) for t in ne.OMEGA1])
@@ -108,9 +111,9 @@ class Setup:
         def cls(p):
             return next(c for c in range(3) if np.abs((y := p - c * om) - np.round(y)).max() < 1e-6)
         c = np.array([cls(p) for p in x[:, 24:]])
-        assert (c > 0).sum() == 1
+        assert (c > 0).any()
         self.glue = x[np.flatnonzero(c)[0], :24] * 1.
-        self.first = int(c.max())                                 # class of `glue`
+        self.first = int(c[np.flatnonzero(c)[0]])                                 # class of `glue`
         right = sp.Matrix(cf[:, 24:])
         self.L = num(ve.kernel(right) * cf)[:, :24]
         s = sp.Matrix(cf[:, :24]) * (sp.Matrix(m.action(1))[:24, :24] + sp.eye(24))

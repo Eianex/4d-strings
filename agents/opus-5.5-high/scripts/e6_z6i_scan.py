@@ -361,16 +361,29 @@ def frames(r, f):
     return out
 
 
+DEN = 2592                                                     # 2^5 3^4: see `exact`
+
+
+def exact(q):
+    """Integer keys DEN q of charges in simple-root coordinates (shifts are in 1/216, the projection
+    on K^perp gives 1/3 and the one on the exchange 1/2). The points of block 3 are rounded to 1e-7
+    in the odd sectors, so floats are not good keys: until 24 December 2026 net_index rounded the
+    orthonormal charges to 1e-6 and could split one charge into two."""
+    k = np.round(q * DEN)
+    assert not len(q) or np.abs(q * DEN - k).max() < 2e-3, "charge not in 1/DEN"
+    return k.astype(np.int64)
+
+
 def net_index(m):
     """Unique charges (one of each pair +-q) and net left-handed number."""
     q, n = m.net()
-    q = np.round(euclid(q), 6) + 0.
+    q = exact(q)
     u, inv = np.unique(np.vstack([q, -q]), axis=0, return_inverse=True)
     w = np.zeros(len(u))
     np.add.at(w, inv.ravel(), np.concatenate([n, -n]))
     keep = w > 1e-6
     assert not len(w) or np.abs(w - np.round(w)).max() < 1e-6, "index not integer"
-    return u[keep], w[keep]
+    return euclid(u[keep] / DEN), w[keep]
 
 
 def gs_defect(q, n, basis):
@@ -410,7 +423,7 @@ def left_handed(m):
     out = {}
     for s, (q, n) in m.chiral().items():
         c = Counter()
-        for x, k in zip(np.round(euclid(q), 5) + 0., n, strict=True):
+        for x, k in zip(np.round(euclid(exact(q) / DEN), 5) + 0., n, strict=True):
             c[tuple(x)] += k
         assert all(abs(k - round(k)) < EPS for k in c.values())
         out[s] = Counter({x: round(k) for x, k in c.items() if round(k) and any(x)})

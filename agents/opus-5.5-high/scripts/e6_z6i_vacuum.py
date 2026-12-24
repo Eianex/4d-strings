@@ -16,14 +16,15 @@ from pathlib import Path
 
 import e6_z6i_masses as ms
 import numpy as np
-from scipy.optimize import linprog
+from scipy.optimize import Bounds, LinearConstraint, linprog, milp
 
 TMP = Path("/tmp/z6i-su4")
 
 
 def load(row, frame):
     """(weights: list of dicts with charge q, mu, sector, SM labels; roots; SM directions)."""
-    _, roots, frs, *_ = pickle.loads((TMP / f"q{row}.pkl").read_bytes())
+    d = pickle.loads((TMP / f"q{row}.pkl").read_bytes())
+    roots, frs = d["roots"], d["frames"]
     a, b, w, f = frs[frame]
     y = f - (4 * a + 2 * b) / 3 - w
     out = []
@@ -54,6 +55,41 @@ def obstruction(fields):
     if r.status:
         return None, []
     return r.fun, [(round(float(c), 4), f) for c, f in zip(r.x, fields, strict=True) if c > 1e-7]
+
+
+def flat(fields, key=lambda f: f["mu"]):
+    """The steepest direction with every D-term zero, off-diagonal ones included: at most one
+    weight of each multiplet, so no root connects two vevs of one field. (value, [(w, field)])."""
+    m, q = len(fields), np.array([f["x"] for f in fields])
+    ids = sorted({f["multiplet"] for f in fields})
+    one = np.array([[f["multiplet"] == i for f in fields] for i in ids], float)
+    zero = np.zeros((m, m))
+    r = milp(np.r_[[key(f) for f in fields], np.zeros(m)],
+             integrality=np.r_[np.zeros(m), np.ones(m)],
+             bounds=Bounds(0, 1), constraints=[
+                 LinearConstraint(np.hstack([q.T, 0 * q.T]), -1e-6, 1e-6),
+                 LinearConstraint(np.r_[np.ones(m), np.zeros(m)][None], 1, 1),
+                 LinearConstraint(np.hstack([np.eye(m), -np.eye(m)]), -np.inf, 0),
+                 LinearConstraint(np.hstack([zero[:len(ids)], one]), -np.inf, 1)])
+    if r.x is None:
+        return None, []
+    return r.fun, [(round(float(c), 4), f) for c, f in zip(r.x, fields, strict=False) if c > 1e-5]
+
+
+def neutral_runaway(fields, roots, sm):
+    """Slope along neutral flat directions, its value with every error against it, what is left."""
+    even = [f for f in fields if f["singlet"] and f["sector"][2] == "0"]
+    for name, sel in (("k even", even), ("all", [f for f in fields if f["singlet"]])):
+        v, c = flat(sel)
+        w, _ = flat(sel, lambda f: f["mu"] + f["error"])
+        print("strict neutral flat direction,", name, v, "errors against", w)
+        for k, f in c:
+            print("   ", k, f["sector"], "dim", f["dim"], "n", f["n"], "mu", round(f["mu"], 2))
+        if c:
+            x = np.array([f["x"] for _, f in c])
+            left = roots[np.abs(roots @ x.T).max(1) < 1e-4]
+            lab = Counter(tuple(int(round(t)) for t in 2 * sm[:3] @ r) for r in left)
+            print("   rank broken", np.linalg.matrix_rank(x, tol=1e-4), "roots left", dict(lab))
 
 
 def couplings(fields):
@@ -107,7 +143,7 @@ def table(fields):
 
 
 def main(row, frame):
-    fields, roots, _ = load(row, frame)
+    fields, roots, sm = load(row, frame)
     couplings(fields)
     rows = table(fields)
     for r in rows:
@@ -118,6 +154,7 @@ def main(row, frame):
     show("all fields", fields)
     show("singlets", [f for f in fields if f["singlet"]])
     show("singlets, k even", [f for f in fields if f["singlet"] and f["sector"][2] == "0"])
+    neutral_runaway(fields, roots, sm)
     show("charged", charged)
     show("charged, colourless, no cubic term with a singlet",
          [f for f in charged if not f["colour"] and not f["lift"]])
@@ -125,4 +162,4 @@ def main(row, frame):
 
 
 if __name__ == "__main__":
-    main(int(sys.argv[1]), int(sys.argv[2]))
+    main(sys.argv[1], int(sys.argv[2]))

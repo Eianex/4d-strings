@@ -98,7 +98,7 @@ Los D de raíces son cero porque cada multiplete oculto tiene encendida una sola
 | **65**, trialidad | **6** a seis vevs (Q, d, u, 2e, L), en los 12 caracteres | up 0,002 | imposible término a término con una componente por multiplete; andando, el top se pierde | **descartado** por el criterio |
 | **BA989B046878**, paridad | 1 (Q) en 11 caracteres; 4 en los otros 10 | **up nunca pasa de rango 2** y los leptones quedan por debajo de 10⁻⁶ donde el top es grande | sí, véase abajo | **apartado** |
 | **B565D9970A05**, paridad | **ninguno** | up, down y leptones hasta rango 3 en casi todos los caracteres | sí, con d sin masa | **abierto** |
-| **CAE4CEBD2AE1**, paridad | ninguno en 4 de 16 caracteres; 3 o 4 en los demás | up 0,9; 0,02; 0,001 y down de rango 1 en los cuatro buenos | con F = 0 término a término, de 8 a 10 pares sin masa. Andando cuatro caracteres, dos sin vacío encontrado y dos con 12 o más pares sin masa | **en reserva** |
+| **CAE4CEBD2AE1**, paridad | ninguno en 4 de 16 caracteres; 3 o 4 en los demás | up 0,9; 0,02; 0,001 y down de rango 1 en los cuatro buenos | con F = 0 término a término, de 8 a 10 pares sin masa. Andando cuatro caracteres, dos sin vacío encontrado y dos con 9 y 13 pares sin masa | **en reserva** |
 
 El 65 cae sin buscar vacíos: con todo encendido y seis vevs le quedan seis pares sin masa, y el límite fijado antes de calcular era cuatro.
 

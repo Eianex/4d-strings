@@ -106,9 +106,11 @@ class Screen:
         return SM.get(w, w), min(w[:3]) >= 0
 
     def fields(self):
-        """Hamiltonian count at a generic torus, r kept (e6_siblings.Only.left drops it)."""
+        """Hamiltonian count at a generic torus, r kept (e6_siblings.Only.left drops it).
+
+        `states`: the same in the format of e6_siblings_top.Light, gauginos included."""
         o, g, out = self.only, self.g, defaultdict(complex)
-        o.h = self.h
+        o.h, every = self.h, defaultdict(complex)
         k = {a: o.deg[1] * o._constant(a) for a in (2, 3)}
         for a in range(4):
             p = o.points(a)
@@ -118,17 +120,23 @@ class Screen:
             gauss = o.gauss(a, p - a * self.h) if a > 1 else None
             for r in o.massless[a]:
                 s = int(round(2 * r[0]))            # sector theta then has q in I* + h
-                if abs(s) != 1 or (a in (0, 3) and s < 0) or a == 0 and len({*(r[1:] > 0)}) == 1:
+                if abs(s) != 1 or (a in (0, 3) and s < 0):
                     continue
+                gaugino = a == 0 and len({*(r[1:] > 0)}) == 1
                 for i in range(len(p)):
                     for n, sg in o.left_osc(a, -l2[i] / 2 - o.el[a]):
                         th = vh.e(p[i] @ g @ self.h - r @ o.v) * sg
                         t = k[a] * gauss[i] * th if a > 1 else 0
                         tr = (sum(th**b for b in range(6)) / 6, o.deg[1],
                               (o.deg[2] + t) / 2, (o.deg[3] + 2 * np.real(t)) / 3)[a]
+                        full = tuple(int(round(6 * s * x)) for x in r[1:])
+                        every[a, tuple(int(s * x) for x in q[i]), full] += n * tr
+                        if gaugino:
+                            continue
                         rb = tuple(int(round(6 * (-x - .5))) for x in s * r[1:3]) if a == 0 else None
                         sec = 4 if a == 2 and s < 0 else a
                         out[sec, tuple(int(s * x) for x in q[i]), rb] += n * tr
+        self.states = {x: round(c.real) for x, c in every.items() if round(c.real)}
         res = []
         for (a, q, r), c in out.items():
             n = round(c.real)
@@ -137,11 +145,95 @@ class Screen:
                 res.append(Field(self, a, q, r, n))
         return res
 
+    def light(self, h=None):
+        """The torus as a point for the vacuum search: generic, or with the virtual doublet h
+        massless (`companions`); the zero mode part agrees with the explicit lattices."""
+        import e6_siblings_top as top
+        f, a, b, w = self.emb
+        base = SimpleNamespace(g=self.g, h=self.h, pair=self.pair, t=self.t, gi=self.gi, f=f, a=a,
+                               b=b, w=w, kind=lambda q: (None, None))
+        states = Counter(self.states)
+        states.update(self.companions(h))
+        return top.Light(base, states)
+
+    def companions(self, h):
+        """States {(a, q, r): n} that become massless when colour, weak and h are kept.
+
+        Colour and weak roots are (alpha, n) with alpha^2 = n^2 = 1, n in the 10 dimensions where
+        theta = -1. A doublet (q, m), m^2 = 2 - q^2, is a doublet only if m.n_w = +-1/2 and
+        m.n_c = 0. Every state with its plane-3 part in the span of m and the n is listed, integer
+        combinations only. Charged vectors of the sector a = 0 are included."""
+        f, a, b, w = self.emb
+        roots = [(self.g @ x / 2, i) for i, x in enumerate((a, b, w))]
+        n0 = np.array([[1, -.5, 0], [-.5, 1, 0], [0, 0, 1.]])      # Gram of the n: A2 + A1
+        out = Counter()
+        combos = [(k, sum((k[i] * r for r, i in roots), np.zeros(14)))
+                  for k in product(range(-2, 3), repeat=3)]
+
+        def add0(x, norm, kind):
+            """sector 0: charge x (pairings), norm of its plane-3 part."""
+            if abs(x @ self.gi @ x + norm - 2) > 1e-6 or norm < 1e-6:
+                return
+            z = 6 * (x @ self.h) % 3
+            assert abs(z - round(z)) < 1e-4
+            q = tuple(int(round(6 * t)) for t in x)
+            for r in {0: ((3, 3, 3), (-3, -3, 3)), 1: ((3, -3, -3),), 2: ((-3, 3, -3),)}[
+                    round(z) % 3]:
+                out[0, q, r] += kind
+        two = self.virtual_all
+        if h is None:
+            return self.adjoint(roots, n0)
+        q0 = np.array(h.q) / 6 * (1 if h.a == 2 else -1)            # charge in I* + 2h
+        up = 1 if round(q0 @ w) == 1 else -1                        # weight of the weak SU(2)
+        m2, mn = 2 - q0 @ self.gi @ q0, np.array([0, 0, up / 2])
+        # (q0, m) and the weak root (alpha, n_w): q0 - up alpha has m - up n_w, same length
+        for k, x in combos:
+            k = np.array(k)
+            n2 = m2 + 2 * k @ mn * -1 + k @ n0 @ k                  # (m - sum k n)^2
+            near = two[np.abs(self.virtual_norm + n2 - 2) < 1e-6]
+            d = 3 * (near - q0 + x) @ self.gi                       # modulo I and its 3-part
+            for v in near[np.abs(d - np.round(d)).max(1) < 1e-6] if len(near) else ():
+                q = tuple(int(round(6 * t)) for t in v)
+                out[2, q, (-1, 1, -3)] = 1
+                out[2, tuple(-t for t in q), (1, -1, -3)] = 1
+        out.update(self.adjoint(roots, n0))
+        for k, x in combos:                                         # (y, 2m - sum k n) in I2
+            k = np.array(k)
+            n2 = 4 * m2 - 4 * k @ mn + k @ n0 @ k
+            for y in self.near(-x, 2 - n2):
+                add0(y, n2, 1)
+                if np.abs(y).max() > 1e-6:
+                    add0(-y, n2, 1)
+        return out
+
+    def adjoint(self, roots, n0):
+        """Colour and weak roots (gauginos and the chiral adjoint of plane 3)."""
+        out = Counter()
+        a, b, w = (x for x, _ in roots)
+        for x in (a, b, a + b, w):
+            for s in (1, -1):
+                q = tuple(int(round(6 * s * t)) for t in x)
+                assert abs(2 * (x @ self.h) - round(2 * (x @ self.h))) < 1e-6
+                out[0, q, (3, 3, 3)] += 1
+                out[0, q, (-3, -3, 3)] += 1
+        return out
+
+    def near(self, x, norm):
+        """y in x + I (pairings) with y^2 = norm."""
+        if norm < -1e-6:
+            return []
+        c = x @ self.gi
+        u = np.array(pf.fa._lll(self.g.astype(float))).astype(float)
+        c = c @ np.linalg.inv(u)
+        p = vh.short(u @ self.g @ u.T, c - np.round(c), max(norm, 0)) @ u @ self.g
+        return [y for y in p if abs(y @ self.gi @ y - norm) < 1e-6]
+
     def hypers(self):
         u, out = np.array(pf.fa._lll(self.gi)).astype(float), []
         c = 2 * self.pair @ np.linalg.inv(u)
         p = vh.short(u @ self.gi @ u.T, c - np.round(c), 2.) @ u @ self.gi
         n2 = np.einsum("ni,ij,nj->n", p, self.g, p)
+        self.virtual_all, self.virtual_norm = p @ self.g, n2          # charges of I* + 2h
         for x, n in zip(p[n2 < 2 - 1e-6], n2[n2 < 2 - 1e-6], strict=True):
             q = np.round(6 * x @ self.g).astype(int)
             for f in (Field(self, 2, [int(t) for t in q]), Field(self, 4, [-int(t) for t in q])):

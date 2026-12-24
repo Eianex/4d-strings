@@ -1,0 +1,455 @@
+"""Exhaustive search of vacua with a heavy top in the supersymmetric siblings of S5c.
+
+`Light`   the fields of one point of the plane-3 moduli with the labels of e6_siblings_screen.Field,
+          in the format that e6_s5_vacua expects. No explicit labels of the fixed points are needed.
+`Exact`   for one point, one matter parity (vevs E) and one choice of the parities of the light Higgs
+          pair: every maximal subset A of E that is D-flat, has no monomial of W (at any order, or up
+          to `cap`) and contains a monomial of Q u H_u of order <= 2. Loop: integer program for the
+          largest A that is not inside a set already found and contains no known monomial; an integer
+          program over the exponents looks for a monomial of W in A; if there is one, its support is
+          a new cut. It ends when the first program is infeasible, so nothing is missed.
+          More vevs can only help D = 0, the breaking of U(1)s, the masses of the pairs and the top,
+          so if every maximal A fails one of these tests, every subset fails.
+`verdict` rank of the broken charges, heavy pairs at any order, orders of the Yukawas.
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts:agents/opus-5.5-high/exotics python FILE --help
+"""
+
+import itertools
+from collections import Counter, defaultdict
+from fractions import Fraction as Fr
+from types import SimpleNamespace
+
+import e6_model_s5 as s5
+import e6_s5_vacua as sv
+import e6_siblings_screen as scr
+import numpy as np
+from scipy.optimize import Bounds, LinearConstraint, milp
+from scipy.sparse import csr_matrix
+
+A2P = {0: ((0, 0),) * 3, 3: ((0, 0),) * 3, 1: ((1, -2), (1, 1), (-2, 1)),
+       4: ((1, -2), (1, 1), (-2, 1)), 2: ((-1, 2), (2, -1), (-1, -1))}     # 3 p of the right A2
+
+
+class LightField:
+    def __init__(self, s, a, q, r, n, kind):
+        """s: object with g, h (coordinates), pair, t; r = internal bosonic H-momentum."""
+        f = scr.Field(s, a, q, tuple(int(6 * x) for x in r[:2]) if a == 0 else None)
+        assert a == 0 or f.r == tuple(int(6 * x) for x in r[:2]), (a, r)
+        self.a, self.q, self.r, self.n, self.b = a, tuple(q), tuple(r), n, 0
+        self.d = (f.c, 0, 0, f.R3, f.R6)
+        # exact right momenta, enough for the cubic terms without a theta field
+        side = {0: 0, 1: 7, 2: 1, 4: -1, 3: 2 if f.R6 else -2}[a]
+        self.p = (*(Fr(x, 3) for x in A2P[a][f.c]), side)
+        self.colour, self.t3, self.y = kind(q)
+        self.key = a, self.q, self.r, self.d
+        self.zero = not any(q)
+
+    neutral = property(lambda self: self.colour == (0, 0) and not self.t3 and not self.y)
+
+
+class Light:
+    """Same interface as e6_model_s5.Point."""
+
+    def __init__(self, base, states):
+        """base: SimpleNamespace(g, h, pair, t, gi, a, b, w, f); states {(a, q, r6): n}, r6 = six
+        times the internal fermionic H-momentum of the left-handed fermion."""
+        self.base, gi = base, base.gi
+        g = base.g
+        rule = base.f, 0, 1, g @ base.w / 2
+        self.rule = rule
+        self.st = SimpleNamespace(gi=gi, g=g, roots=[self.roots(base), []],
+                                  simple=[[g @ base.a / 2, g @ base.b / 2]])
+        self.gauginos, self.trace, self.fields = Counter(), Counter(), []
+        got = Counter()
+        for (a, q, r), n in states.items():
+            self.trace[q] += n
+            if a == 0 and len({x > 0 for x in r}) == 1:
+                self.gauginos[q] += n
+                continue
+            r = tuple(-Fr(int(x), 6) - Fr(1, 2) for x in r)
+            got[(4 if a == 2 and r[0] == Fr(-2, 3) else a), q, r] += n
+        for (a, q, r), n in got.items():
+            self.fields.append(LightField(base, a, q, r, n, self.kind))
+        self.T = [sum(q[i] * n for q, n in self.trace.items()) for i in range(14)]
+
+    @staticmethod
+    def roots(b):
+        x, y = b.g @ b.a / 2, b.g @ b.b / 2
+        return [x, y, x + y, -x, -y, -x - y]
+
+    def kind(self, q):
+        b, q = self.base, np.array(q) / 6
+        w = [q @ b.a, q @ b.b, q @ b.w]
+        y = 6 * (q @ b.f) - 2 * w[0] - 4 * w[1] - 3 * w[2]
+        w = [int(round(x)) for x in (*w, y)]
+        return (w[0], w[1]), w[2], w[3]
+
+    def content(self):
+        c = Counter()
+        for x in self.fields:
+            c[x.q] += x.n
+        rho = scr.pf.ns.RHO
+        w = Counter()
+        for q, n in c.items():
+            k = self.kind(q)
+            w[(*k[0], k[1], k[2])] += n
+        out = {x: sum(s * (w[x[0] + i, x[1] + j, x[2], x[3]] - w[x[0] + i, x[1] + j, x[2] + 2,
+                                                                 x[3]]) for (i, j), s in rho)
+               for x in w if min(x[:3]) >= 0}
+        return {x: n for x, n in sorted(out.items()) if n}
+
+
+def base_of(s):
+    """From an explicit lattice (e6_siblings_model.Sibling)."""
+    m, st = s.w.m, s.st
+    g = np.round(st.g).astype(int)
+    pair = m.h @ m.g @ m.ib.T
+    f, c, _, root = st.rule
+    k = np.linalg.inv(g)
+    a, b = (np.round(2 * k @ np.array(x)).astype(int) for x in st.simple[c])
+    return SimpleNamespace(g=g, pair=pair, h=np.linalg.solve(g, pair), t=scr.kernel3(g),
+                           gi=st.gi, f=np.round(f).astype(int), a=a, b=b,
+                           w=np.round(2 * k @ root).astype(int), kind=lambda q: (None, None))
+
+
+def from_ham(s, ham):
+    """A point of the moduli space given by its Hamiltonian spectrum."""
+    out = Counter()
+    for (a, _, q, r), n in ham.items():
+        out[a, q, r] += n
+    return Light(base_of(s), out)
+
+
+# ------------------------------------------------------------------ exhaustive search
+
+class Exact:
+    def __init__(self, model, on, up_h, cap=None, known=6, top=2):
+        """on: the vevs allowed; up_h: indices of the H doublets of the parity of H_u."""
+        self.m, self.on, self.cap = model, sorted(on), cap
+        self.o = sv.Oracle(model)
+        self.x = {i: k for k, i in enumerate(self.on)}
+        m = model.m
+        w = sv.least(t for t in sv.monomials(model.n, self.on, (), known)
+                     if cap is None or len(t) <= cap)
+        self.cuts, self.found = [frozenset(t) for t in w], []
+        self.tops = sv.least({t for x in m["Q"] for y in m["u"] for h in up_h
+                              for t in sv.monomials(model.n, self.on, (x, y, model.lower[h]), top)})
+        self.programs = 0
+
+    def monomial(self, a):
+        """Support of a monomial of W inside a, or None (None: none at any order / up to cap)."""
+        a = sorted(a)
+        for i, j in itertools.combinations_with_replacement(a, 2):
+            for t in self.o.cubic([self.o.r.on[i], self.o.r.on[j]], a):
+                return frozenset({i, j, *t})
+        x = self.o.solve((), a, 3)
+        if x is None or self.cap is not None and x.sum() > self.cap:
+            return None
+        best = frozenset(np.flatnonzero(x > .5).tolist())
+        for i in sorted(best):                                 # shrink: a stronger cut
+            y = self.o.solve((), best - {i}, 3) if len(best) > 1 else None
+            if y is not None and (self.cap is None or y.sum() <= self.cap):
+                best = frozenset(np.flatnonzero(y > .5).tolist())
+                if i not in best and len(best) < 3:
+                    break
+        return best
+
+    def largest(self):
+        """Largest D-flat set without known cuts, with a top, not inside a found set."""
+        n, tops = len(self.on), self.tops
+        cols = 2 * n + 1 + len(tops)
+        rows, lo, hi = [], [], []
+
+        def add(terms, low, high):
+            rows.append(terms)
+            lo.append(low)
+            hi.append(high)
+        for i in range(n):
+            add({n + i: 1, i: -1000}, -np.inf, 0)
+            add({n + i: 1, i: -.01}, 0, np.inf)
+        q = self.m.q[self.on]
+        for k in range(14):
+            add({**{n + i: q[i, k] for i in range(n)}, 2 * n: self.m.p.T[k] / 6}, 0, 0)
+        for t in self.cuts:
+            add({self.x[i]: 1 for i in t}, -np.inf, len(t) - 1)
+        for f in self.found:
+            add({self.x[i]: 1 for i in self.on if i not in f}, 1, np.inf)
+        for j, t in enumerate(tops):
+            for i in t:
+                add({2 * n + 1 + j: 1, self.x[i]: -1}, -np.inf, 0)
+        add({2 * n + 1 + j: 1 for j in range(len(tops))}, 1, np.inf)
+        r = [i for i, t in enumerate(rows) for _ in t]
+        c = [j for t in rows for j in t]
+        v = [float(z) for t in rows for z in t.values()]
+        a = csr_matrix((v, (r, c)), (len(rows), cols))
+        kind = np.r_[np.ones(n), np.zeros(cols - n)]
+        z = milp(np.r_[-np.ones(n), np.zeros(cols - n)], integrality=kind,
+                 constraints=LinearConstraint(a, lo, hi), bounds=Bounds(
+                     np.r_[np.zeros(2 * n), 1, np.zeros(len(tops))],
+                     np.r_[np.ones(n), np.full(n + 1, 1000.), np.ones(len(tops))]))
+        self.programs += 1
+        assert z.status in (0, 2), z.message
+        return None if z.x is None else frozenset(i for i in self.on if z.x[self.x[i]] > .5)
+
+    def maximal(self):
+        """All the maximal sets, one by one."""
+        if not self.tops:
+            return
+        while (a := self.largest()) is not None:
+            t = self.monomial(a)
+            if t is None:
+                self.found.append(a)
+                yield a
+            else:
+                self.cuts.append(t)
+
+
+def generic_rank(z):
+    z = np.asarray(z)
+    if not z.size:
+        return 0
+    return int(np.linalg.matrix_rank(np.random.default_rng(3).normal(size=z.shape) * (z >= 0)))
+
+
+def verdict(model, o, a, hs, ls):
+    """Tests on a set a that can only fail more on its subsets. hs, ls: parity of H_u, H_d."""
+    a, m = frozenset(a), model.m
+    out = {"rank": int(np.linalg.matrix_rank(model.q[sorted(a)]))}
+    ok = out["rank"] == model.need
+    if ok:
+        for (s, t), ys in model.flip.items():
+            if s in "OT":
+                continue
+            z = o.matrix(m[s], ys, a)
+            if s == "H":
+                eh = [i for i in range(len(z)) if i not in hs]
+                el = [j for j in range(z.shape[1]) if j not in ls]
+                out["Higgs parity heavy"] = [generic_rank(z[np.ix_(hs, ls)]), min(len(hs), len(ls))]
+                out["H L heavy"] = [generic_rank(z[np.ix_(eh, el)]), len(eh)]
+            else:
+                out[f"{s} {t} heavy"] = [generic_rank(z), len(m[s])]
+    return out
+
+
+def light_pairs(v):
+    """(light pairs D d and other coloured, light H L without the Higgs) or None if rank fails."""
+    if "H L heavy" not in v:
+        return None
+    x, y = v["Higgs parity heavy"], v["H L heavy"]
+    return (sum(b[1] - b[0] for k, b in v.items() if k.endswith(" heavy") and " " in k[:-6]
+                and not k.startswith("H")), max(0, x[1] - 1 - x[0]) + y[1] - y[0])
+
+
+def parities(point, model):
+    """[(vevs, character, choice of H_u and H_d, indices of H and L of these parities)]."""
+    out = []
+    for on, (x, info) in model.characters(2)[1].items():
+        def odd(y, x=x):
+            return int(np.array(model.g.cls(sv.int_vec(y)), dtype=np.int64) @ np.array(x) % 2)
+        done = set()
+        for c in info:
+            pu, pd = c["H_u, H_d"]
+            if (pu, pd) in done:
+                continue
+            done.add((pu, pd))
+            hs = [i for i, y in enumerate(model.m["H"]) if odd(y) == pu]
+            ls = [j for j, y in enumerate(model.flip["H", "L"]) if odd(y) == pd]
+            out.append((on, x, (pu, pd), hs, ls))
+    return out
+
+
+def search(point, name, cap=None, log=print, top=2):
+    """[{parity, sets, verdicts}] of one point."""
+    model, out = sv.Model(point, name), []
+    model.n_index = defaultdict(int)
+    for on, x, c, hs, ls in parities(point, model):
+        e = Exact(model, on, hs, cap, top=top)
+        row = {"parity keeps": len(on), "parities of H_u, H_d": c, "top monomials": len(e.tops),
+               "sets": [], "on": list(on)}
+        for a in e.maximal():
+            v = verdict(model, e.o, a, hs, ls)
+            row["sets"].append([sorted(a), v, light_pairs(v)])
+        row["cuts"], row["programs"] = len(e.cuts), e.programs
+        row["summary"] = {str(k): n for k, n in Counter(
+            "rank" if z is None else z for _, _, z in row["sets"]).items()}
+        log(name, {k: v for k, v in row.items() if k not in ("sets", "on")}, flush=True)
+        out.append(row)
+    return out
+
+
+# ------------------------------------------------------------------ all the subsets of one set
+
+class Subsets:
+    """Every subset B of a set without W: F equations, D = 0, light fields, orders of the Yukawas.
+
+    Monomials up to `k` vevs. The order of an eigenvalue is its scaling with a common vev (two
+    values of the vev, random coefficients), so the mixing of the light Higgs is included."""
+
+    def __init__(self, point, model, on, hs, ls, k=7, seed=0, universe=None):
+        self.p, self.m, self.on = point, model, sorted(on)
+        self.hs, self.ls, f, m = hs, ls, model.n, model.m
+        self.bit = {i: 1 << a for a, i in enumerate(self.on)}
+        rng = np.random.default_rng(seed)
+
+        def poly(*off, k=k):
+            ts = sorted(sv.monomials(f, self.on, off, k))
+            return [(self.mask(t), len(t), rng.normal()) for t in ts]
+        self.f = {i: [(b, n) for b, n, _ in poly(f[i])] for i in range(len(f))}
+        self.f = {i: t for i, t in self.f.items() if t}
+        g, _ = s5.matter(point)
+        (q, d, y1), (lp, e, y2) = g["Q d L"], g["L e L"]
+        self.table = {"D d": [[poly(x, y) for y in d] for x in m.get("D", [])],
+                      "H L": [[poly(x, y) for y in model.flip["H", "L"]] for x in m["H"]]}
+        for (a, b), ys in model.flip.items():
+            if a not in ("D", "H", "O", "T"):
+                self.table[f"{a} {b}"] = [[poly(x, y) for y in ys] for x in m[a]]
+        self.up = [[[poly(x, y, model.lower[h], k=5) for y in m["u"]] for x in m["Q"]] for h in hs]
+        self.down = [[[poly(x, y, y1[j], k=5) for y in d] for x in q] for j in ls]
+        self.lepton = [[[poly(x, y, y2[j], k=5) for y in e] for x in lp] for j in ls]
+
+    def mask(self, t):
+        return sum({self.bit[i] for i in t})
+
+    @staticmethod
+    def value(m, b, s):
+        return np.array([[sum(c * s**n for t, n, c in e if t & ~b == 0) for e in r] for r in m])
+
+    def tops(self, order):
+        return {t for h in self.up for r in h for e in r for t, n, _ in e if n <= order}
+
+    def candidates(self, order=2):
+        """Subsets with a top monomial, hypercharge only, D = 0 and enough free fields."""
+        n, q = len(self.on), self.m.q[self.on]
+        tops, out = self.tops(order), []
+        for b in range(1, 1 << n):
+            if b.bit_count() < self.m.need or not any(t & ~b == 0 for t in tops):
+                continue
+            eq = [i for i, ts in self.f.items() if any(t & ~b == 0 for t, _ in ts)]
+            if len(eq) > b.bit_count() - self.m.need or any(
+                    len({t for t in ts if t[0] & ~b == 0}) == 1 for i in eq for ts in [self.f[i]]):
+                continue
+            at = [a for a in range(n) if b >> a & 1]
+            if np.linalg.matrix_rank(q[at]) < self.m.need:
+                continue
+            on = sv.d_flat(q[at], self.p.T)
+            if on is not None and len(on) == len(at):
+                out.append(b)
+        return out
+
+    def light(self, b, s):
+        """Numbers of light pairs and singular values at a common vev s."""
+        def split(z):
+            if not z.size:
+                return np.eye(z.shape[0]), np.eye(z.shape[1]), []
+            u, x, v = np.linalg.svd(z)
+            r = int((x > 1e-13).sum())
+            return u[:, r:].T, v[r:], x[:r]
+        hl = self.value(self.table["H L"], b, s)
+        eh = [i for i in range(len(hl)) if i not in self.hs]
+        el = [j for j in range(hl.shape[1]) if j not in self.ls]
+        h1, l1, _ = split(hl[np.ix_(self.hs, self.ls)])
+        h0, l0, _ = split(hl[np.ix_(eh, el)])
+        lost = {}
+        d = None
+        for k, m in self.table.items():
+            if k != "H L" and m:
+                x, y, _ = split(self.value(m, b, s))
+                lost[k] = len(x)
+                d = y if k == "D d" else d
+        out = {"light": lost | {"H L": len(h0), "Higgs": len(h1)}}
+        if len(h1):
+            up = np.tensordot(h1, [self.value(x, b, s) for x in self.up], 1)
+            dn = np.tensordot(l1, [self.value(x, b, s) for x in self.down], 1)
+            le = np.tensordot(l1, [self.value(x, b, s) for x in self.lepton], 1)[:, el]
+            dn = dn @ (d.T if d is not None else np.eye(dn.shape[2]))
+            le = np.einsum("ab,cbe->cae", l0, le)
+            for k, z in (("up", up), ("down", dn), ("lepton", le)):
+                out[k] = max((np.linalg.svd(x, compute_uv=False) for x in z), key=lambda t: t[0])
+        return out
+
+    def scaling(self, b):
+        """light pairs and the orders of the eigenvalues of the Yukawas (None: zero)."""
+        x, y = self.light(b, .02), self.light(b, .01)
+        out = {"light": x["light"]}
+        for k in ("up", "down", "lepton"):
+            if k in x:
+                out[k] = [round(float(np.log2(u / v)), 1) if v > 1e-14 else None
+                          for u, v in zip(x[k][:3], y[k][:3], strict=True)]
+        return out
+
+    def names(self, b):
+        return [i for i in self.on if self.bit[i] & b]
+
+    def run(self, order=2):
+        """[(fields, scaling)] of the candidates whose F equations have a generic solution."""
+        out = []
+        for b in self.candidates(order):
+            x = self.scaling(b)
+            if x["light"]["Higgs"]:
+                out.append((b, x))
+        return out
+
+
+# ------------------------------------------------------------------ all the tori of one sibling
+
+def field_key(x):
+    return x.a, x.q, x.r
+
+
+def loci(s):
+    """[(name, Light)]: the generic torus and one torus for each class of virtual doublets."""
+    out, seen = [("generic", s.light())], set()
+    for h in s.pick("H", s.virtual):
+        p = s.light(h)
+        k = frozenset(map(field_key, p.fields))
+        if k not in seen:
+            seen.add(k)
+            out.append((f"theta^{h.a} doublet, q^2 = {h.norm:.3f}, 6 q = {h.q}", p))
+    return out
+
+
+def every_torus(s, top=2, cap=None, log=print):
+    """Upper bound over all the tori with tuned doublets: for each set E of vevs allowed by a
+    matter parity on some torus, all the maximal D-flat sets without W inside E that contain a
+    monomial of Q u H of order <= top with ANY doublet H, fixed or tuned."""
+    ls, sets = loci(s), {}
+    neutral = {field_key(x) for x in sv.singlets(ls[0][1])}
+    extra = [n for n, p in ls if {field_key(x) for x in sv.singlets(p)} != neutral]
+    vec = [n for n, p in ls if p.gauginos != ls[0][1].gauginos]
+    model = sv.Model(ls[0][1], "generic")
+    at = {field_key(x): i for i, x in enumerate(model.n)}
+    hs = {field_key(h): h for h in model.lower}
+    for name, p in ls:
+        m = sv.Model(p, name)
+        hs |= {field_key(h): h for h in m.lower}
+        for on, _, c, _, _ in parities(p, m):
+            e = frozenset(at.get(field_key(m.n[i]), -1) for i in on)
+            if -1 not in e:
+                sets.setdefault(e, []).append(name)
+    model.lower, out = list(hs.values()), []
+    model.m = {**model.m, "H": list(range(len(hs)))}
+    for e, where in sorted(sets.items(), key=lambda t: (-len(t[0]), sorted(t[0]))):
+        x = Exact(model, e, range(len(hs)), cap, top=top)
+        row = {"vevs": len(e), "tori": len(where), "top monomials": len(x.tops), "E": sorted(e),
+               "sets": []}
+        tops, x.tops = x.tops, x.tops and [frozenset()]             # no top asked in the program
+        row["maximal sets"] = 0
+        for a in x.maximal():
+            row["maximal sets"] += 1
+            r = {"rank": int(np.linalg.matrix_rank(model.q[sorted(a)])),
+                 "top": min((len(t) for t in tops if t <= a), default=None)}
+            if r["top"] is None:
+                continue
+            for (u, v), ys in model.flip.items():
+                if u not in "OTH":
+                    r[f"{u} {v}"] = [generic_rank(x.o.matrix(model.m[u], ys, a)), len(model.m[u])]
+            row["sets"].append([sorted(a), r])
+        row["cuts"] = len(x.cuts)
+        good = [r for _, r in row["sets"] if r["rank"] == model.need]
+        row["light coloured pairs, sets"] = {str(k): n for k, n in sorted(Counter(sum(
+            v[1] - v[0] for k, v in r.items() if k not in ("rank", "top")) for r in good).items())}
+        log({k: v for k, v in row.items() if k not in ("sets", "E")}, "D-flat with Y only:",
+            len(good), "of", len(row["sets"]), flush=True)
+        out.append(row)
+    return {"tori": len(ls), "tori with more neutral fields": extra,
+            "tori with more vectors": vec, "doublets H": len(hs), "need": model.need, "E": out}

@@ -1,7 +1,8 @@
-"""Orbit 0 (model S content): the three couplings with superpartners at a stated scale (R6401-R6404).
+"""Orbit 0 (content of S): the three couplings with superpartners at a fixed scale (R6401-R6403).
 
-1/alpha_i(M_s) = 1/alpha_i(M_Z) - b_i(SM) ln(M_susy/M_Z)/2pi - b_i(MSSM + 3 (5+5bar)) ln(M_s/M_susy)/2pi
-                 - sum_j n_j db_ij ln(M_s/M_j)/2pi   against   k_i x,   k = (2, 2, 10/3),
+1/alpha_i(M_s) = 1/alpha_i(M_Z) - b_i(SM) ln(M_susy/M_Z)/2pi - b_i(MSSM + 3 (5+5bar))
+                 ln(M_s/M_susy)/2pi - sum_j n_j db_ij ln(M_s/M_j)/2pi   against   k_i x,
+k = (2, 2, 10/3),
 M_s = 5.27e17 GeV sqrt(4 pi / x); order (3, 2, Y) with Y(e^c) = 1. The miss is the largest of the
 three differences; at one loop it is the same at every scale.
 Method 1: linear programme in the logarithms at fixed x, x scanned and refined.
@@ -187,7 +188,8 @@ def main():
     for a, b in ((("octet",), ("triplet", "e pair")), (("triplet",), ("octet", "e pair")),
                  (("e pair",), ("octet", "triplet"))):
         m = best([sum(types[k] for k in a), sum(types[k] for k in b)])
-        print("two free masses", a, b, f"miss {m[0]:.4f}, x = {m[1]:.2f}", [f"{q:.1e}" for q in m[2]])
+        print("two free masses", a, b, f"miss {m[0]:.4f}, x = {m[1]:.2f}",
+              [f"{q:.1e}" for q in m[2]])
     m = best(list(types.values()))
     print(f"three free masses: miss {m[0]:.4f}", [f"{q:.1e}" for q in m[2]])
     hits, seen = [], 0

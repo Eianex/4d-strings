@@ -11,15 +11,17 @@ Method 2: `lattice`, exact Smith/Hermite membership in the integer lattice spann
 For a D-flat support both give the same yes or no, since the D relation makes any completion
 nonnegative.
 `search`: D-flat supports with one pair of vevs of the top where octets and triplets get a mass and
-no neutral field has an F source of the same or a lower order. Cuts remove the sources found.
-Run: PYTHONPATH="src;agents/opus-5.5-high/scripts" python FILE [labels.pkl]
+no neutral field has an F source of the same or a lower order (``replaceable`` first removes the
+fields for which this is impossible). Cuts remove the sources found.
+Run: PYTHONPATH="src;agents/opus-5.5-high/scripts" python FILE [labels.pkl] [--controls]
 """
 
 import json
 import pickle
 import sys
+import time
 from fractions import Fraction as Fr
-from itertools import product
+from itertools import combinations_with_replacement, product
 from pathlib import Path
 
 import e6_orbit5_labels as lab
@@ -27,6 +29,7 @@ import e6_orbit_embeddings as em
 import numpy as np
 import sympy as sp
 from scipy.optimize import Bounds, LinearConstraint, milp
+from scipy.sparse import csr_matrix
 
 Y = [Fr(x) for x in ("0 0 1/6 1/3 -2/3 2/3 -1 -1 1 -1 1").split()]
 OUT = Path(__file__).resolve().parents[1] / "data" / "e6_orbit0_extra_masses.json"
@@ -126,11 +129,9 @@ class Model:
 
         def get(colour, t3, y):
             return [(i, q) for (i, _, _), q in c.get((colour, t3, Fr(y)), {}).items()]
-        out = {"octets": (get((1, 1), 0, 0), get((-1, -1), 0, 0)),
+        return {"octets": (get((1, 1), 0, 0), get((-1, -1), 0, 0)),
                "triplets": (get((0, 0), 2, 0), get((0, 0), -2, 0)),
                "e pairs": (get((0, 0), 0, 1), get((0, 0), 0, -1))}
-        # drop the T3 = 0 members of weak triplets or doublets: none has |Y| = 1
-        return out
 
 
 def matching(grid):
@@ -158,66 +159,116 @@ def analyse(mo, on, point):
     return out
 
 
-def search(mo, top, point, rounds=400, ratio=20):
-    """Smallest n for which some support gives the octets a mass at order n without F source <= n."""
-    v, n = mo.vev, len(mo.vev)
-    mod = [6, 3, 6][:2 + point]
-    a = mo.matrix(v, point)
-    rows, m = a.shape[0], len(mod)
-    slack = np.zeros((rows, m))
-    slack[-m:] = np.diag(mod)
-    charge = a[:11].astype(float)
-    # variables: n_i (monomial), z_i (on), w_i (|vev|^2), slacks
-    octs = [x for x in product(*mo.pairs()["octets"])]
-    best, log = None, []
-    for off in octs:
-        cuts = []
-        r = np.array(mo.rhs(off, point), float)
-        for step in range(rounds):
-            size, i1, z0 = 3 * n + m, np.eye(n), np.zeros((n, n))
-            cons = [LinearConstraint(np.c_[a, np.zeros((rows, 2 * n)), slack], r, r),
-                    LinearConstraint(np.c_[np.zeros((11, 2 * n)), charge, np.zeros((11, m))], 0, 0),
-                    LinearConstraint(np.c_[i1, -CAP * i1, z0, np.zeros((n, m))], -np.inf, 0),
-                    LinearConstraint(np.c_[z0, i1, -i1, np.zeros((n, m))], -np.inf, 0),
-                    LinearConstraint(np.c_[z0, -ratio * i1, i1, np.zeros((n, m))], -np.inf, 0)]
-            for order, cut in cuts:
-                # cut: the source uses these fields; it is harmless if its order exceeds n
-                row = np.zeros(size)
-                row[[n + j for j in cut]] = CAP * 3
-                row[:n] = 1
-                cons.append(LinearConstraint(row[None], -np.inf,
-                                             CAP * 3 * len(cut) - .5 if order is None
-                                             else CAP * 3 * len(cut) + order - 1))
-                if order is not None:        # either one field is off, or n < order
-                    pass
-            lo, hi = np.zeros(size), np.r_[np.full(n, CAP), np.ones(n), np.full(n, ratio),
-                                           np.full(m, 200)]
-            lo[-m:] = -200
-            for x in top:
-                lo[n + v.index(x)] = 1
-            s = milp(np.r_[np.ones(n), 1e-3 * np.ones(n), np.zeros(n + m)], constraints=cons,
-                     integrality=np.r_[np.ones(2 * n), np.zeros(n), np.ones(m)],
-                     bounds=Bounds(lo, hi), options={"time_limit": 60})
-            if s.x is None:
-                log.append((off[0][0], off[1][0], step, int(s.status), None))
-                break
-            k = int(round(s.x[:n].sum()))
-            on = [v[j] for j in range(n) if s.x[n + j] > .5]
-            new = []
-            for x in v:
-                o, used = mo.order(on, ((x[0], mo.q[x]),), point)
-                if o is not None and o <= k:
-                    new.append((o, tuple(v.index(on[j]) for j in used)))
-            if not new:
-                log.append((off[0][0], off[1][0], step, 0, k))
-                if best is None or k < best[0]:
-                    best = (k, off[0][0], off[1][0], on)
-                break
-            cuts += list(dict.fromkeys(new))
-        else:
-            log.append((off[0][0], off[1][0], rounds, "rounds", None))
-        print("     ", log[-1], flush=True)
-    return best, log
+def replaceable(mo):
+    """Fields that no octet mass monomial may contain if there is to be no F source of lower order.
+
+    Rational point, mass 8_17 8_55 V^n: if x in V^n has a partner x' of equal charge, R3 and R6 with
+    the sector moved by 3, then (V^n / x) x' has the labels of W: x' has an F source of order n - 1.
+    The masses 17 17 and 55 55 have the labels of W themselves, so V^n / x is a source for x. On S
+    (no R6) V^n times the modulus 14 or the neutral 47 is a source of order n for that field.
+    """
+    def key(x, ds):
+        k, r3, r6 = mo.lab(x[0], True)
+        return mo.q[x], (k + ds) % 6, r3, r6
+    have = {key(x, 0) for x in mo.vev}
+    return [x for x in mo.vev if key(x, 3) in have]
+
+
+def small_sources(mo, top=4):
+    """Minimal supports of the F sources of order <= top (rational point), by plain enumeration."""
+    q = np.array([[int(6 * t) for t in mo.q[x]] + mo.lab(x[0], True) for x in mo.vev])
+    out, n = [], len(q)
+    bad = {(*(-q[i, :11]), -q[i, 11] % 6, (1 - q[i, 12]) % 3, (4 - q[i, 13]) % 6) for i in range(n)}
+    code = np.random.default_rng(1).integers(-2**40, 2**40, 11)
+    sig = np.array(sorted({int(np.dot(b[:11], code)) for b in bad}))
+    for k in range(1, top + 1):
+        c = np.array(list(combinations_with_replacement(range(n), k)), np.int8)
+        for part in np.array_split(c, len(c) // 50000 + 1):
+            tot = q[part].sum(1)
+            for j in np.flatnonzero(np.isin(tot[:, :11] @ code, sig)):
+                t = tot[j]
+                if (*t[:11], t[11] % 6, t[12] % 3, t[13] % 6) in bad:
+                    u = frozenset(part[j].tolist())
+                    if not any(o <= u for o in out):
+                        out.append(u)
+    return out
+
+
+def search(mo, top, seconds=2400, degree=12, ratio=20):
+    """Smallest n <= degree for which a D-flat support with ``top`` on allows 8_17 8_55 V^n and no
+    neutral component has an F source of order <= n. Returns (status, n, support, cuts)."""
+    v, n, start = mo.vev, len(mo.vev), time.time()
+    off = (mo.pairs()["octets"][0][0], mo.pairs()["octets"][1][1])
+    assert (off[0][0], off[1][0]) == (17, 55)
+    rest = [j for j, x in enumerate(v) if x not in set(replaceable(mo))]
+    k, a = len(rest), mo.matrix(v, True)
+    least = mo.order([v[j] for j in rest], off)[0]
+    fixed = small_sources(mo, min(4, least - 1))
+    print("   candidates", k, "least order", least, "small sources", len(fixed), flush=True)
+    r = np.array(mo.rhs(off, True), float)
+    slack = np.zeros((a.shape[0], 3))
+    slack[-3:] = np.diag([6, 3, 6])
+    size = k + 2 * n + 3                                    # n_i, z_j (on), |vev|^2, slacks
+    one, pick = np.eye(n), np.zeros((k, n))
+    pick[np.arange(k), rest] = 1
+    zero = np.zeros
+    base = [LinearConstraint(np.c_[a[:, rest], zero((len(a), 2 * n)), slack], r, r),
+            LinearConstraint(np.c_[zero((11, k + n)), a[:11], zero((11, 3))], 0, 0),
+            LinearConstraint(np.c_[np.eye(k), -degree * pick, zero((k, n + 3))], -np.inf, 0),
+            LinearConstraint(np.c_[zero((n, k)), one, -one, zero((n, 3))], -np.inf, 0),
+            LinearConstraint(np.c_[zero((n, k)), -ratio * one, one, zero((n, 3))], -np.inf, 0),
+            LinearConstraint(np.r_[np.ones(k), zero(size - k)][None], least, degree)]
+    rows, ups = [], []
+
+    def cut(used, order):
+        row = zero(size)
+        big = 1 if order is None else degree
+        row[[k + j for j in used]] = big
+        if order is not None:
+            row[:k] = 1
+        rows.append(row)
+        ups.append(len(used) - 1 if order is None else degree * len(used) + order - 1)
+    for u in fixed:
+        cut(u, None)
+    lo, hi = zero(size), np.r_[np.full(k, degree), np.ones(n), np.full(n, ratio), np.full(3, 99)]
+    lo[-3:] = -99
+    for x in top:
+        lo[k + v.index(x)] = 1
+    done = set()
+    while time.time() - start < seconds:
+        s = milp(np.r_[np.ones(k), 1e-3 * np.ones(n), zero(n + 3)], integrality=np.r_[
+            np.ones(k + n), zero(n), np.ones(3)], bounds=Bounds(lo, hi), constraints=[
+                *base, LinearConstraint(csr_matrix(np.array(rows)), -np.inf, np.array(ups, float))],
+            options={"time_limit": max(10, seconds - time.time() + start)})
+        if s.x is None:
+            return ("infeasible" if s.status == 2 else f"status {s.status}"), None, None, len(rows)
+        deg = int(round(s.x[:k].sum()))
+        on = [v[j] for j in range(n) if s.x[k + j] > .5]
+        new = set()
+        for x in v:
+            o, used = mo.order(on, ((x[0], mo.q[x]),))
+            if o is not None and o <= deg:
+                new.add((tuple(v.index(on[j]) for j in used), o))
+        print(f"   {time.time() - start:5.0f} s, cuts {len(rows)}, n {deg}, fields {len(on)}, "
+              f"sources {len(new)}", flush=True)
+        if not new:
+            return "found", deg, on, len(rows)
+        assert not new <= done
+        for used, o in new - done:
+            cut(used, None if o <= least else o)
+        done |= new
+    return "time", None, None, len(rows)
+
+
+def controls(path):
+    """After the fact: a larger degree with the top on, and no demand on the top at all."""
+    mo = Model(pickle.loads(Path(path).read_bytes())[2])
+    for t, top in TOP.items():
+        print("degree 20,", t, search(mo, top, 540, 20), flush=True)
+    best = search(mo, (), 540)
+    print("no top demanded:", best, flush=True)
+    if best[2]:
+        print(analyse(mo, best[2], True))
 
 
 def main(path=None):
@@ -234,17 +285,15 @@ def main(path=None):
         print("all neutral components on (no D or F condition):",
               {k: matching([[mo.order(on, (x, y), point)[0] for y in b] for x in a])
                for k, (a, b) in mo.pairs().items()}, "W:", mo.order(on, (), point)[0], flush=True)
-    for point in (True, False):
-        for t, top in TOP.items():
-            best, log = search(mo, top, point)
-            out[f"search {t} {point}"] = [best, log]
-            print("search", t, "rational" if point else "S", best, flush=True)
-            if best:
-                r = analyse(mo, best[3], point)
-                out[f"search {t} {point} orders"] = r
-                print("   ", r, flush=True)
+    for t, top in TOP.items():
+        best = search(mo, top)
+        out[f"search {t}"] = best
+        print("search", t, best, flush=True)
+        if best[2]:
+            out[f"search {t} orders"] = r = analyse(mo, best[2], True)
+            print("   ", r, flush=True)
     OUT.write_text(json.dumps(out, default=str) + "\n")
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:])
+    (controls if "--controls" in sys.argv else main)(*[x for x in sys.argv[1:] if x[0] != "-"])

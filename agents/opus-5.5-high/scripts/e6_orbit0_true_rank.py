@@ -45,7 +45,8 @@ def main():
     for _ in range(6):
         acc, w = acc + w, w @ rest
     assert (w == full).all()
-    print("method 2, roots:", len(v), "fixed by the twist:", int((full @ rest == full).all(1).sum()),
+    print("method 2, roots:", len(v), "fixed by the twist:",
+          int((full @ rest == full).all(1).sum()),
           "with zero projection on I:", int((~acc.any(1)).sum()))
 
 

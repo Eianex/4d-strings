@@ -8,7 +8,7 @@ together). Non-abelian hidden factors: only sets with no difference of two charg
 are used, so the off-diagonal D-terms vanish identically (sufficient, not necessary).
 Every answer is exact: a rational x >= 0 with sum x_i q_i = -t, or a rational y with y.q_i >= 0 for all i and
 y.t > 0 (Farkas). The floating LP only proposes the support.
-Run: PYTHONPATH=agents/opus-5.5-high/scripts python FILE DEFINITIONS.json a2cubed_check.jsonl ROWS OUT.jsonl
+Run: PYTHONPATH=agents/opus-5.5-high/scripts python FILE DEFINITIONS.json a2cubed_check.jsonl ROWS OUT.jsonl [SEEDS]
 """
 
 import json
@@ -174,7 +174,7 @@ def study(spec, fr, seeds=60):
     return out
 
 
-def main(path, table, rows, out):
+def main(path, table, rows, out, seeds=60):
     done = [json.loads(x) for x in open(table, encoding="utf8")]
     todo = range(len(done)) if rows == "all" else map(int, rows.split(","))
     open(out, "w").close()
@@ -186,7 +186,12 @@ def main(path, table, rows, out):
                 continue
             o, tor = r["order"], r["torsion"]
             for _, _, mod, fr in cm.models(path, row, (o,), (tor,), (0,)):
-                s = {"row": row, "order": o, "torsion": tor, **study(cm.Spectrum(mod), fr)}
+                s = {
+                    "row": row,
+                    "order": o,
+                    "torsion": tor,
+                    **study(cm.Spectrum(mod), fr, int(seeds)),
+                }
                 with open(out, "a", encoding="utf8") as fo:
                     fo.write(json.dumps(s) + "\n")
                 print(

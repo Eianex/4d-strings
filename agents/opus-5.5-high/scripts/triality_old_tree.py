@@ -8,11 +8,12 @@ Input: the masks of triality_old_terms.py. A set passes if at once
  4. `D`: some |v|^2 > 0 for exactly the fields that are on gives D = 0 in the Cartan part with the Fayet-Iliopoulos sign, every U(1) and every hidden root broken;
  3b. `W0`: stronger, for W = 0 as well: no term of W with all its fields on. For generic coefficients W = dW = 0 with nonzero vevs needs it (the zeros of a generic
     polynomial with given monomials are smooth where no variable vanishes), while the equations of the fields that are off may still cancel;
+ 3c. `small`: stronger, for small vevs: neither may all the terms that are on in an F equation be multiples of one of them, t (1 + c P + ..), P a product of vevs;
  5. `mu=M`: the on entries of order < M do not give all H_u a mass (light doublet whatever its mixture).
 `drop=x,y`: leaves out conditions (d e Q u W L up down lepton F) to see which one kills.
 A branch dies when a condition is lost for every completion. An open field is probed: if switching it off (on) kills, it is switched on (off).
 Without D the answer IMPOSSIBLE is exact for the stated orders; it assumes no cancellation and nonzero coefficients. Time out decides nothing.
-Run: python FILE TERMS.npz K DEG SECONDS [D] [W0] [mu=M] [drop=..] [K:d=8 ...] [save=FILE] [all=N]
+Run: python FILE TERMS.npz K DEG SECONDS [D] [W0] [small] [mu=M] [drop=..] [K:d=8 ...] [high=FILE of triality_old_high.py] [save=FILE] [all=N]
 """
 
 import json
@@ -97,6 +98,21 @@ def load(path):
     return m, {k: z[k] for k in z.files}
 
 
+def higher(m, z, path):
+    """Puts the entries of triality_old_high.py (more vevs) in the place of the stored ones."""
+    idx, at = {m.name(i): i for i in m.vev}, {i: k for k, i in enumerate(m.vev)}
+    name = [[m.name(x) for x in i if x >= 0] for i in z["ids"].tolist()]
+    d = json.load(open(path, encoding="utf8"))
+    assert d["class"] == int(z["cls"]) and str(d["row"]) == str(z["row"])
+    for e in d["entries"]:
+        n = name.index(e["entry"])
+        ok = z["at"] != n
+        mask = np.array([sum(1 << at[idx[f]] for f in t) for _, t in e["terms"]], np.uint64)
+        z["mask"] = np.r_[z["mask"][ok], mask]
+        z["order"] = np.r_[z["order"][ok], np.array([o for o, _ in e["terms"]], np.int8)]
+        z["at"] = np.r_[z["at"][ok], np.full(len(mask), n, np.int32)]
+
+
 def needs(m, z, kk, h, q, u, drop=()):
     """The list of conditions. kk(type) = K."""
     s = lambda t: co.sets(m, t)  # noqa: E731
@@ -104,7 +120,6 @@ def needs(m, z, kk, h, q, u, drop=()):
     for n, o, a in zip(z["at"], z["order"], z["mask"], strict=True):
         ent.setdefault(int(n), []).append((int(o), int(a)))
     mass, yuk = {}, {}
-    typ = m.g.type
     for n, i in enumerate(z["ids"].tolist()):
         (yuk if i[2] >= 0 else mass)[tuple(x for x in i if x >= 0)] = ent.get(n, [])
 
@@ -137,13 +152,16 @@ def needs(m, z, kk, h, q, u, drop=()):
             a = [i for i in a if i != h]
         elif name in "Qu" and q is not None:
             b = [i for i in b if i != {"Q": q, "u": u}[name]]
-        out.append(Need(name, table(a, b, lambda x, y, k=kk(name), t=t: pick((x, y) if t != W3 or x <= y else (y, x), k, mass)), len(a) if name != "d" and name != "e" else min(len(a), len(b))))
+        k0 = kk(name)
+        out.append(Need(name, table(a, b, lambda x, y, k=k0, t=t: pick((x, y) if t != W3 or x <= y else (y, x), k, mass)), len(a) if name != "d" and name != "e" else min(len(a), len(b))))
     for name, r1, bars, c1, c2, pool in (("up", s(Q), s(ps.bar(U)), s(U), s(ps.bar(Q)), s(HU)), ("down", s(Q), s(ps.bar(D)), s(D), s(ps.bar(Q)), s(L)), ("lepton", s(L), s(ps.bar(E)), s(E), s(HU), s(L))):
         if name in drop:
             continue
         third = {"up": U, "down": D, "lepton": E}[name]
 
-        def f(a, b, bars=set(bars), c2=set(c2), pool=pool, name=name, third=third):
+        sb, sc = frozenset(bars), frozenset(c2)
+
+        def f(a, b, bars=sb, c2=sc, pool=pool, name=name, third=third):
             if a in bars:
                 return [] if b in c2 else pick((a, b), kk({"up": "u", "down": "d", "lepton": "e"}[name]), mass)
             if b in c2:
@@ -158,22 +176,28 @@ def needs(m, z, kk, h, q, u, drop=()):
     return out, mass
 
 
-def equations(z, deg, n):
-    """[array of the masks that must be on] for each field; two terms with the same mask stay two."""
+def equations(z, deg, n, small=False):
+    """[(masks of what must be on, D)] for each field; D[a, b]: term a makes term b useless for a cancellation. Plain: only a = b, so an equation is broken by a term
+    that is alone. small: also when the monomial a divides b, because a (1 + c P + ..) = 0 needs products of vevs P of order one."""
     out = []
     ok = z["wd"] <= deg
     w, w2 = z["w"][ok], z["w2"][ok]
     for i in range(n):
         b = np.uint64(1 << i)
         has = (w & b) != 0
-        out.append((w[has] & ~b) | (w2[has] & b))
+        v = (w[has] & ~b) | (w2[has] & b)
+        d = np.eye(len(v), dtype=bool)
+        if small and len(v):
+            x = np.stack([(z["wm"][ok][has] == j).sum(1) for j in range(n)], 1)
+            d = (x[:, None] <= x[None]).all(2)
+        out.append((v, d))
     return out
 
 
 class Tree:
     def __init__(self, m, need, eq, dflat=True, mu=None, seconds=600, terms=()):
         self.terms = np.array(terms, np.uint64)
-        self.m, self.need, self.eq, self.n = m, need, [e for e in eq if len(e)], len(m.vev)
+        self.m, self.need, self.eq, self.n = m, need, [e for e in eq if len(e[0])], len(m.vev)
         self.full = (1 << self.n) - 1
         self.dflat, self.mu, self.end = dflat, mu, time.time() + seconds
         g = m.g
@@ -210,22 +234,25 @@ class Tree:
             before = on, off
             if on & off:
                 return None
-            for v in self.eq:
-                live = v[(v & np.uint64(off)) == 0]
-                if not len(live):
+            for v, d in self.eq:
+                k = np.flatnonzero((v & np.uint64(off)) == 0)
+                if not len(k):
                     continue
-                part = live & np.uint64(self.full & ~on)
-                full = int((part == 0).sum())
-                if len(live) == 1:
-                    p = int(part[0])
-                    if not p:
+                part = v[k] & np.uint64(self.full & ~on)
+                full = k[part == 0]
+                if len(full):
+                    top = next((t for t in full if d[t, full].all()), None)
+                    if top is None:
+                        continue
+                    rest = part[~d[top, k]]  # at least one of these must come on: what they share is on
+                    if not len(rest):
                         self.stat["F"] += 1
                         return None
-                    if p.bit_count() == 1:
-                        off |= p
-                elif full == 1:  # at least one of the others must come on: what they share is on
-                    rest = int(np.bitwise_and.reduce(part[part != 0]))
-                    on |= rest
+                    on |= int(np.bitwise_and.reduce(rest))
+                else:
+                    top = next((t for t in range(len(k)) if d[k[t], k].all()), None)  # it can never be on
+                    if top is not None and int(part[top]).bit_count() == 1:
+                        off |= int(part[top])
                 if on & off:
                     self.stat["F"] += 1
                     return None
@@ -261,13 +288,17 @@ class Tree:
             if (on, off) == before:
                 return on, off
 
+    def broken(self, v, d, s):
+        """Is this F equation spoiled with exactly the fields s on?"""
+        k = np.flatnonzero((v & np.uint64(self.full & ~s)) == 0)
+        return any(d[t, k].all() for t in k)
+
     def settled(self, s):
         """F and mu with exactly the fields s on."""
         if len(self.terms) and ((self.terms & np.uint64(self.full & ~s)) == 0).any():
             return False
-        for v in self.eq:
-            if int(((v & np.uint64(self.full & ~s)) == 0).sum()) == 1:
-                return False
+        if any(self.broken(v, d, s) for v, d in self.eq):
+            return False
         return self.mu is None or not matching(self.mu.adj(self.full & ~s)[1], self.mu.want)
 
     def go(self, on=0, off=0):
@@ -289,16 +320,17 @@ class Tree:
                     continue
             # branch: the F equation (or a mu entry) with the fewest open fields
             best = None
-            for v in self.eq:
-                live = v[(v & np.uint64(off)) == 0]
-                part = [int(p) for p in live & np.uint64(self.full & ~on)]
-                full = part.count(0)
-                if full >= 2 or not part:
+            for v, d in self.eq:
+                k = np.flatnonzero((v & np.uint64(off)) == 0)
+                part = v[k] & np.uint64(self.full & ~on)
+                full = k[part == 0]
+                top = next((t for t in full if d[t, full].all()), None)
+                if not len(k) or (len(full) and top is None):
                     continue
-                if full == 0 and int(((v & np.uint64(self.full & ~s)) == 0).sum()) != 1 and best is not None:
+                if not len(full) and best is not None and not self.broken(v, d, s):
                     continue
-                p = min((p for p in part if p), key=int.bit_count)
-                key = (full != 1, len(part), p.bit_count())
+                p = min((int(p) for p in (part[~d[top, k]] if len(full) else part) if p), key=int.bit_count)
+                key = (not len(full), len(part), p.bit_count())
                 if best is None or key < best[0]:
                     best = key, p
             if len(self.terms) and (best is None or best[0][0]):
@@ -311,7 +343,7 @@ class Tree:
                     continue
                 i = next(bits(rest))
             else:
-                i = max(bits(best[1]), key=lambda j: sum(int(((v >> np.uint64(j)) & np.uint64(1)).sum()) for v in self.eq))
+                i = max(bits(best[1]), key=lambda j: sum(int(((v >> np.uint64(j)) & np.uint64(1)).sum()) for v, _ in self.eq))
             todo += [(on, off | 1 << i), (on | 1 << i, off)]
 
 
@@ -323,6 +355,8 @@ def main(path, k, deg, seconds, *opt):
     o = dict((x.split("=", 1) if "=" in x and not x.startswith("K:") else (x, True)) for x in opt)
     more = {x[2:].split("=")[0]: int(x.split("=")[1]) for x in opt if x.startswith("K:")}
     drop = o.get("drop", "").split(",")
+    if "high" in o:
+        higher(m, z, o["high"])
     good = []
     if "control" not in o:
         light = next(r["cubic tops"] for r in json.load(open(DATA.format(str(z["row"])), encoding="utf8"))["characters"] if r["class"] == int(z["cls"]))
@@ -343,7 +377,7 @@ def main(path, k, deg, seconds, *opt):
                 if i[2] < 0 and m.g.type[i[0]] == HU and n in ent:
                     e[i[0], i[1]] = ent[n]
             mu = Need("mu", e, len(co.sets(m, HU)))
-        eq = [] if "F" in drop else equations(z, deg, len(m.vev))
+        eq = [] if "F" in drop else equations(z, deg, len(m.vev), "small" in o)
         t = Tree(m, need, eq, "D" in o, mu, float(seconds), z["w"][z["wd"] <= deg] if "W0" in o else ())
         tag = f"content {z['row']} class {int(z['cls'])} top {[i and m.name(i) for i in (q, u, h)]} K {k} {more or ''} W degree {deg} {' '.join(x for x in opt if x[:2] != 'K:' and x[:4] not in ('save', 'all='))}"
         found, best = [], None

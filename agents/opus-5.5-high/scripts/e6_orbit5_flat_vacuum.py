@@ -71,10 +71,20 @@ def states():
     return out
 
 
+@cache
 def neutral():
-    out = {tuple(s["v"]): s for s in states()
-           if s["colour"] == (0, 0) and s["t"] == 0 and s["y"] == 0}
-    return list(out.values())
+    """Standard Model singlets: one state per multiplet and label. The zero weights of the octet of
+    colour are not singlets; of the two of the octet of B, one is a weak triplet."""
+    every = states()
+    triplet = {(s["mi"], s["small"]) for s in every if s["t"] == 2 and s["colour"] == (0, 0)}
+    colour = {s["mi"] for s in every if s["colour"] != (0, 0)}
+    return [s for s in every if s["mi"] not in colour and s["t"] == 0 and s["y"] == 0
+            and s["n"] > ((s["mi"], s["small"]) in triplet)]
+
+
+def labels():
+    """The states of `neutral` with different labels: several octets and singlets share one."""
+    return list({tuple(s["v"]): s for s in neutral()}.values())
 
 
 @cache
@@ -148,7 +158,7 @@ class Products:
 def f_degrees(vac, top):
     """{lowest degree of an F-term monomial: number of SM-neutral fields}."""
     prod = Products(vac, top - 1)
-    return Counter(prod.degree(s["v"]) for s in neutral())
+    return Counter(prod.degree(s["v"]) for s in labels())
 
 
 def residue(vac):

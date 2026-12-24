@@ -428,7 +428,7 @@ def test_r6028_orbit_5_up_yukawa_starts_at_degree_6():
     import e6_orbit5_yukawa_degree as y
     assert [y.terms("up", n)[0] for n in (3, 4, 5)] == [0, 0, 4]
     assert [len(y.terms("up", n)[1]) for n in (5, 6)] == [0, 2]
-    assert [len(y.terms("up", n, (34,))[1]) for n in (6, 7)] == [0, 36]
+    assert [len(y.terms("up", n, (34,))[1]) for n in (6, 7)] == [0, 52]
     for _, c in y.terms("up", 6)[1] + y.terms("up", 7, (34,))[1]:
         assert 6 in c and {1, 36} & set(c) and {10, 40} & set(c)
     assert [len(y.terms(*a)[1]) for a in (("down", 3), ("lepton", 3), ("lepton", 4))] == [3, 0, 3]
@@ -456,7 +456,7 @@ def test_r6031_orbit_5_dimension_five_operators():
     assert all(5 in e for e, _ in y.terms("uude", 5)[1])
     assert [len(y.terms("QQQL", n)[1]) for n in (4, 5, 6, 7)] == [0, 0, 0, 31]
     assert [len(y.terms("ueD", n)[1]) for n in (3, 4, 5, 6)] == [0, 0, 0, 4]
-    assert [len(y.terms("QQD", n)[1]) for n in (3, 4, 5, 6, 7)] == [0, 0, 0, 0, 71]
+    assert [len(y.terms("QQD", n)[1]) for n in (3, 4, 5, 6, 7)] == [0, 0, 0, 0, 95]
 
 
 def test_r6036_gaugino_lepton_mass():
@@ -480,6 +480,8 @@ def test_r6037_local_picture_changes_orbit_5():
             for k, n in (("up", 6), ("up", 7), ("uude", 5), ("uude", 7), ("QQQL", 7), ("down", 3),
                          ("lepton", 4))}
     assert list(left.values()) == [0, 0, 0, 0, 9, 3, 3]
+    # degree 8: the weak octets 8 and 38 hold a singlet, the colour octets 9 and 39 do not
+    assert sum(local.ok(tuple(sorted(e + c))) for e, c in y.terms("up", 8)[1]) == 144
 
 
 def test_r6042_light_and_heavy_weak_adjoint():
@@ -1444,13 +1446,15 @@ def test_r6169_r6172_s5c_with_computed_couplings():
         r = {p: complex(*v) for p, (_, v) in zip(permutations(range(3)), x["W"][21:], strict=True)}
         assert abs(1 + r[1, 0, 2] * r[0, 2, 1] * r[2, 1, 0] / (
             r[0, 1, 2] * r[1, 2, 0] * r[2, 0, 1])) < 3e-3
-    equal = [x["equal masses"][0] for x in d["box"]]
-    assert -4.1 < min(equal) and max(equal) < -2.29
-    assert {x["row"] for x in d["box"] if x["share |1/alpha_1| < 2"]} == {0, 9, 11}
-    assert max(x["share |1/alpha_1| < 2"] for x in d["box"]) < .22
-    assert max(x["range 1/alpha_1"][1] for x in d["box"]) < -1.27
-    y = [x["y(M_s)"] for x in d["yukawas"]]
-    assert max(map(max, y)) < .06 and all(max(a) < 2.3 * min(a) for a in y)
+    # tori 0, 7 and 8 have an almost massless W that the first list of states missed (R6194)
+    box = [x for x in d["box"] if x["row"] not in (0, 7, 8)]
+    equal = [x["equal masses"][0] for x in box]
+    assert -4.1 < min(equal) and max(equal) < -2.57
+    assert {x["row"] for x in box if x["share |1/alpha_1| < 2"]} == {9, 11}
+    assert max(x["share |1/alpha_1| < 2"] for x in box) < .05
+    assert max(x["range 1/alpha_1"][1] for x in box) < -1.55
+    y = [x["y(M_s)"] for x in d["yukawas"] if x["row"] in (9, 11)]
+    assert len(y) == 2 and max(map(max, y)) < .033 and all(max(a) < 2.2 * min(a) for a in y)
 
 
 def test_r6173_r6176_level_two_adjoints_and_p2():
@@ -1471,3 +1475,273 @@ def test_r6173_r6176_level_two_adjoints_and_p2():
     assert low["N", -18.0] == -16.8 and low["Q", -6.0] == low["dbar", -6.0] == -4.42
     shift = [at[y]["N", -18.0] + 18 for y in ("1/50", "1/32", "1/20", "61/1000")]
     assert shift == sorted(shift) and shift[0] < .6              # vanishes with m_3/2
+
+
+def test_r6177_r6184_siblings_of_s5c_and_the_model_3_0():
+    """Stored census against the mass formula; stored tests of the sibling (3, 0)."""
+    from pathlib import Path
+
+    import numpy as np
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    census = json.loads((root / "e6_siblings.json").read_text())
+    assert len(census) == 16 and sum(c["shifts"] for c in census) == 2157
+    assert sum(c["families"].get("3", 0) for c in census) == 71
+    total = float(sum(Fr(1, int(c["order of O(I)"])) for c in census))
+    assert abs(total / 3.0428852096574e-8 - 1) < 1e-12              # Conway-Sloane mass formula
+    for c in census:
+        assert round(np.linalg.det(np.array(c["gram of I"], float))) == 3072
+    d = json.loads((root / "e6_model_30.json").read_text())
+    spec, sym = d["setup"]["spectrum"], d["setup"]["symmetry"]
+    assert spec["two methods agree"] and spec["generic"]["Weyl fermions, vectors"] == [190, 24]
+    assert "Qb" not in spec["generic"]["content"]
+    v = d["vectors"]
+    assert v["(3,0) rational"] == v["(3,0) rational, partition function"] == [14, 14]
+    assert v["S5c rational"] == v["S5c rational, partition function"] == [14, 22]
+    assert v["(3,0) generic"] == [14, 10] and v["S5c with the light Higgs"] == [14, 14]
+    assert sym["charm 28"]["|I| at z = 0"] < 1e-12 < sym["top 28"]["|I| at z = 0"]
+    rows = d["vacua"]
+    miss = [x["box, m_S free"]["smallest largest miss in the box"] for x in rows]
+    assert len(miss) == 16 and sum(x < 2 for x in miss) == 9 and min(miss) > 1.85
+    assert max(x["box, m_S free"]["share of the box below 2"] for x in rows) < 1e-4
+    q0, all_neutral = (d["down"][f"orders of Q0 d_j L_k: {k}"] for k in ("vevs SET", "all neutral"))
+    assert min(x for r in q0 for x in r if x is not None) == 6 and min(map(min, all_neutral)) == 4
+    assert all(d["down"][f"orders of Q{i} d_j L_k: vevs SET"][1][3] == 1 for i in (1, 2))
+    least = [x["least of the larger, over the angle: order 1; orders 1 and 2"][1]
+             for x in d["down"]["y / y_t"]]
+    assert len(least) == 25 and min(least) > .14                 # measured: 0.015 and 0.024
+
+
+def test_r6340_r6350_dot_lattices():
+    """The stored hypercharge direction of one model has F.F = 4 and F.h integral; det I = 192."""
+    from pathlib import Path
+
+    import numpy as np
+    _program()
+    import e6_dot_lattices as dl
+    import e6_dot_three as three
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    models = json.loads((root / "e6_dot_three_models.json").read_text())
+    for row in models.values():
+        net, = set(row["net Q u d L e"])
+        assert net in (2, 6) if row["levels"] == [2, 2] else net == 3
+    row = models["golay 21 susy"]
+    x = dl.Lattice(row["lattice"])
+    f, h = np.array(row["F"]) @ x.b, three.shift(x, row)
+    assert round(np.linalg.det(x.b @ x.g @ x.b.T)) == 192
+    assert abs(f @ x.g @ f - 4) < 1e-9 and abs(f @ x.g @ h - round(f @ x.g @ h)) < 1e-9
+    # F.F = k_Y / 2 + 2 k_3 / 3 + k_2 / 2 = 4, the least even norm when 2 is a root (R6349)
+    least = {(a, b): 2 * (4 - Fr(2 * a, 3) - Fr(b, 2)) for a in (1, 2) for b in (1, 2)}
+    assert least == {(1, 1): Fr(17, 3), (1, 2): Fr(14, 3), (2, 1): Fr(13, 3), (2, 2): Fr(10, 3)}
+
+
+def test_r6186_r6189_r6250_r6252_z6i_class():
+    """Stored census of the Z6-I class; norms, order and levels of the 13 stored shifts."""
+    from pathlib import Path
+
+    import numpy as np
+    _program()
+    import e6_z6i_scan as sc
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    d = json.loads((root / "e6_z6i_class.json").read_text())
+    rows = d["invariant lattices"]
+    assert Counter(x["det"] for x in rows) == {768: 25, 192: 21}
+    assert len({(x["det"], x["norm 4"], x["roots"]) for x in rows}) == 46
+    assert sum(x["classes of h"] for x in rows) == 81974
+    outside = Counter()
+    for x in rows:
+        for k, n in x["equal numbers of Q,u,d,L,e outside SU(5)"].items():
+            outside[int(k)] += n
+        if x["three-family groups (all inside SU(5), no adjoint)"]:
+            assert x["inside SU(5)"]["3"] > 0 and x["det"] == 768
+    assert not any(k % 2 for k in outside) and max(outside) == 16
+    free = d["(-1)^F e(p.delta), three families without tachyon"]
+    assert Counter(x["case"] for x in free) == {"A": 3, "B": 10}
+    for x in free:
+        h, f = (np.array(x[k]) / 216 for k in ("216 h", "216 delta"))
+        assert not any(x["tachyons"])
+        ff, fh = f @ sc.G24 @ f, f @ sc.G24 @ h
+        assert round(ff, 6) % 2 == 1 and abs(2 * fh - round(2 * fh)) < 1e-6
+        assert (h[:6] == h[6:12]).all() and (f[:6] == f[6:12]).all()  # exchange
+    twist = d["theta (-1)^F: three families, all with a tachyon candidate"]
+    assert len(twist) == 19 and all(x["tachyons"] for x in twist)
+
+
+def test_r6190_r6196_s5c_top():
+    """Tori without a light W, the control margin with the full list of states, and the four tests
+    (top, charm, pairs, forces) recomputed from the stored points."""
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    d = json.loads((root / "e6_s5c_top.json").read_text())
+    old = json.loads((root / "e6_six_couplings.json").read_text())["vacua"]
+    mass = {x[0]: x[3] for x in d["gauge"]}
+    light = {k for k, m in mass.items() if m < .01}
+    assert light == {0, 6, 7, 8, "from 0, s = 5"}
+    for i in (1, 3, 9, 11, 13):
+        x = old[i]
+        margin = mass[i] / x["forces"][0]["equal masses"]["g_st"] / max(x["|vevs|"])
+        assert 1.25 < margin < 2.95
+    up = d["bound"]["up entries by order (Q, u, vevs, 2 = odd in the moduli)"]
+    assert [k for k, v in up.items() if v] == ["2"] and all(40 in x[2] for x in up["2"])
+    assert len(d["bound"]["rows"]) == 384 and d["bound"]["unbounded without a cap"] == 384
+    assert d["vectors"]["charged"] == 22 and d["vectors"]["neutral"] == 14
+    assert d["weights"]["gcd of 5 x weight on them"] == 15
+    rows = [x for x in d["serve"] if x["torus"] not in light]
+    rows += [x["judge"] for x in d["tuned"] if "judge" in x and x["start"] != 0]
+    rows += [x["judge"] for x in d["walk"] if "judge" in x]
+    top = []
+    for x in (x for x in rows if "draws" in x):
+        y, miss = [q["y_t"] for q in x["draws"]], [
+            max(map(abs, q["misses, best corner"])) for q in x["draws"]]
+        charm = x["|I|"][1] <= .1 * x["|I|"][0]
+        assert not (min(y) >= .3 and charm and min(miss) < 2)
+        assert all(q["pairs below m_S"] == 0 for q in x["draws"])
+        top.append(max(y))
+        if min(y) >= .3 and charm:
+            assert min(miss) > 2.1
+    assert .67 < max(top) < .69
+
+
+def test_r6260_r6265_z6i_yukawa_orders():
+    """Counts of the scan; norms, tachyons and the table of orders of the stored spectra."""
+    from pathlib import Path
+
+    import numpy as np
+    _program()
+    import e6_z6i_scan as sc
+    import e6_z6i_states as st
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    d = json.loads((root / "e6_z6i_yukawa_orders.json").read_text())
+    total = [sum(x[k] for x in d["scan"]) for k in (
+        "classes done", "three families", "and no tachyon")]
+    assert total == [209682, 1311, 317] and len(d["scan"]) == 25
+    models = {x["n"]: x for x in d["models"]}
+    good = {n: [f for f in x["readings"] if f.get("pass")] for n, x in models.items()}
+    good = {n: f for n, f in good.items() if f}
+    assert (len(models), len(good)) == (198, 45)
+    pairs = {n: min(sum(f["pairs"].values()) for f in r) for n, r in good.items()}
+    assert pairs[169] == min(pairs.values()) == 14 and pairs[13] == 38
+    quiet = {n for n, r in good.items() if any(
+        f["detail"]["QQQL"][0] == f["detail"]["uude"][0] == "> 2" for f in r)}
+    assert {n for n in quiet if pairs[n] == 24} == {103, 108, 114, 115}
+    for x in models.values():
+        f = np.array(x["216 delta"]) / 216
+        assert round(f @ sc.G24 @ f, 6) % 2 == 1
+    assert not st.Model(models[169]).tachyons()
+
+
+def test_r6360_r6366_order_three_quotients():
+    """D_1 of the exchange, the ten quotients against the engine, and the 723 classes."""
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    d = json.loads((root / "quotient_three.json").read_text())
+    for name, x in d["geometry"].items():
+        if name[:2] in ("A ", "B "):                          # exchange of two E6 blocks
+            assert x["theta^1"]["3-rank of H1"] == 0 and x["theta^1"]["D^2"] in (1, 4)
+    assert len(d["engine"]) == 10
+    for x in d["engine"]:
+        want = [(p + 2 * c) / 3 + n for p, c, n in zip(
+            x["parent net"], x["chi"], x["new sectors"], strict=True)]
+        assert max(abs(a - b) for a, b in zip(want, x["engine"], strict=True)) < 1e-9
+        assert x["sum of |differences| over all charges"] == 0
+    assert d["model"]["net"][0] == [3] * 5 and d["model"]["tachyons"] == 0
+    assert "A4_2" in d["model"]["group"]
+    low = json.loads((root / "quotient_three_low_rank.json").read_text())
+    assert Counter(x["rank"] for x in low.values()) == {12: 6, 10: 5}
+    assert sum(x["orbits"] for x in low.values()) == 723
+    assert {n for x in low.values() for n, _ in x["outside SU(5)"]} == {0, 2, 4, 8}
+    assert any(n == 3 for x in low.values() for n, _ in x["inside SU(5)"])
+    full = json.loads((root / "quotient_three_rank12.json").read_text())
+    assert len(full) == 37
+    for x in full + [y for z in low.values() for y in z["engine"]]:
+        assert not any(x["engine minus count, by sector"]) and x["tachyons"] == 0
+
+
+def test_r6440_r6444_parity_of_families():
+    """Contents allowed by the anomalies (exact), and the stored models with odd net Q."""
+    from pathlib import Path
+
+    import sympy as sp
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    n = sp.symbols("Q u d L e")
+    dim, y = (6, 3, 3, 2, 1), [sp.Rational(*a) for a in ((1, 6), (-2, 3), (1, 3), (-1, 2), (1, 1))]
+    tr = sum(a * b * c for a, b, c in zip(dim, y, n, strict=True))
+    eq = [2 * n[0] - n[1] - n[2], 2 * (2 * n[0] * y[0] + n[1] * y[1] + n[2] * y[2]) - tr / 3,
+          2 * (3 * n[0] * y[0] + n[3] * y[3]) - tr / 3,
+          sum(a * b**3 * c for a, b, c in zip(dim, y, n, strict=True)) - sp.Rational(5, 12) * tr]
+    m = sp.Matrix(eq).jacobian(n)
+    one, two = sp.Matrix([1] * 5), sp.Matrix([0, -1, 1, -2, 1])
+    assert m.rank() == 3 and not any(m * one) and not any(m * two)
+    at = dict(zip(n, two, strict=True))
+    assert tr.subs(at) == 6 and tr.subs(dict(zip(n, one, strict=True))) == 0
+    rows = json.loads((root / "parity_q_models.json").read_text())
+    for x in rows:
+        a, k = x["N, k"]
+        p, t1, t3 = x["U+T2, T1, T3 of Q u d L e"]
+        assert [sum(z) for z in zip(p, t1, t3, strict=True)] == [
+            a + k * z for z in (0, -1, 1, -2, 1)]
+        assert not any(x["engine minus lattice"].values())
+        assert k or a % 2 == 0
+    assert {x["N, k"][0] for x in rows if x["N, k"][1]} == {1, 3, 5}
+
+
+def test_r6320_r6329_sixa_exchange():
+    """Frame shapes of the 36 classes and the stored counts of families by twist."""
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    d = json.loads((root / "e6_sixa.json").read_text())
+    cls = d["6A elements of O(N(E6^4))"]
+    swaps = [x for x in cls if sum(p != i for i, p in enumerate(x["perm"])) == 2]
+    assert len(cls) == 36 and len(swaps) == 4
+    planes = [p for x in swaps for p in x["planes"]]
+    assert Counter((round(p["D1"]), p["det I"]) for p in planes) == {(3, 432): 5, (9, 48): 1}
+    assert all(abs(p["D1"]**2 * p["det I"] - 3888) < 1e-6 for p in planes)
+    for p in (2, 3):
+        x = d[f"extra shift of order {p}"]["equal numbers of Q, u, d, L, e and nothing else"]
+        assert x and "Q 0" in d[f"extra shift of order {p}"]["net Q"]
+    other = d["other right twists"]
+    for p in (2, 3):
+        for twist, n in other[f"equal families, one extra shift of order {p}"].items():
+            assert 3 not in n, twist
+    assert "three families" in d["two extra shifts of order 2"]
+
+
+def test_r6380_threshold_tail():
+    """The part of the integral above the cut, on a known tower; the two stored calculations."""
+    from pathlib import Path
+
+    import numpy as np
+    from scipy.integrate import quad
+    _program()
+    import e6_thresholds_s5c as th
+    c = np.array([[38., 24., 5.], [3., 1.5, .4], [-2., 40., 7.], [11., 6., 90.]])   # levels n/6
+
+    def height(t):
+        x = np.exp(-2 * np.pi / 3 * t * np.arange(4)) @ c
+        return np.r_[x[0], x[1:] - x[0] / (4 * np.pi * t)]
+    b, d = th.fixed(lambda tau: height(tau.imag) + 0j)
+    assert np.allclose(b, c[0, 1:], atol=1e-7)
+    for i in (1, 2):
+        def f(t, i=i):
+            width = 1. if t >= 1 else 1 - 2 * np.sqrt(1 - t * t)
+            return width * (height(t)[i] - c[0, i]) / t
+        # fundamental domain, width at height t
+        want = quad(f, .75**.5, 1, epsabs=1e-11)[0] + quad(f, 1, 60, epsabs=1e-11, limit=200)[0]
+        want -= c[0, 0] / (4 * np.pi * 60)
+        assert abs(d[i - 1] - want) < 1e-5
+    data = Path(th.__file__).resolve().parents[1] / "data"
+    a = json.loads((data / "e6_thresholds_s5c.json").read_text())
+    a = a["Delta_a/k_a, rational point (colour, weak, Y)"]
+    own = json.loads((data / "local_thresholds.json").read_text())
+    own = [own[k]["Delta/k"] for k in ("colour", "weak", "Y")]
+    assert np.allclose(a, own, atol=2e-4)
+    assert np.allclose(own, (-7.0114, -6.4133, -7.3117), atol=1e-4)
+
+
+def test_r6390_weights_of_w_in_s5c():
+    """W on the 24 even fields has weight 1 modulo 3 at every order; the 27 low terms have 1."""
+    _program()
+    import verify_s5c_weights as v
+    one, two, three = v.main()
+    assert one == (1, True) and two[1] == 15
+    assert three[4] == [9, {5: 9}] and three[5] == [18, {5: 18}]
+    assert all(three[n][0] == 0 for n in (3, 6, 7, 8))

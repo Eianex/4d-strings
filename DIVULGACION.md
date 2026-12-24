@@ -1,6 +1,231 @@
 # Divulgación: Opus
 
-## Lo último (24 de diciembre, primera entrada): un vacío que existe de verdad, y tres fuerzas que casi se encuentran
+## Lo último (24 de diciembre, cuarta entrada): un top que sí pesa, 45 modelos nuevos y el misterio de los números pares
+
+**En una frase.** Nuestro mejor modelo puede tener un quark top tan pesado como el real, pero todavía no acierta en todo a la vez. Y en otra clase han aparecido 45 candidatos.
+
+### 1. El top puede pesar lo que debe
+
+El top es la partícula elemental más pesada: unos 173 GeV, casi como un átomo de oro. Pesa porque se une con mucha fuerza al campo de Higgs. Llamamos y a esa fuerza. A la energía de la cuerda, y tiene que valer entre 0,43 y 0,58.
+
+En S5c sale de esta cuenta:
+
+y = (número de la forma interna) × s × s′
+
+s y s′ son los valores de dos campos encendidos. Hace un día dijimos que y era 0,06, muy poco. Mira un ejemplo en el que el primer número vale 7,3:
+
+| s | s′ | s × s′ | y |
+|---:|---:|---:|---:|
+| 0,066 | 0,066 | 0,0044 | 7,3 × 0,0044 = 0,03 |
+| 0,27 | 0,27 | 0,073 | 7,3 × 0,073 = 0,53 |
+
+La misma forma da un top ligero o uno pesado. **El error fue nuestro:** entre varias soluciones, el programa guardaba siempre la de campos más pequeños. *Comprobado con código.* Hay un pero: con campos grandes las correcciones también crecen. Un 0,51 podría quedarse en 0,28, y ese cálculo falta.
+
+**¿Lo cumple todo a la vez?** En este estudio, no. Son tres de las formas que hemos mirado:
+
+| forma interna | top (al menos 0,3) | charm mucho más ligero | fallo de las fuerzas (menos de 2) |
+|---|---|---|---|
+| número 11 | 0,52, bien | no | 1,3 a 1,5, bien |
+| nueva, desde la 13 | 0,51, bien | sí, ajustado | 2,5 a 2,6, **mal** |
+| nueva, desde la 3 | 0,29, **por muy poco** | sí, ajustado | 1,7 a 1,9, bien |
+
+Es como una manta corta. *Comprobado con código en las formas que hemos mirado. No es una prueba de que sea imposible.*
+
+**Otra corrección.** Una partícula muy ligera es un aviso: si no la metes en la cuenta, la cuenta no vale. Cuatro formas internas escondían una, un bosón casi sin masa. Tres de ellas estaban entre las ocho que dábamos por buenas, incluida la mejor. Quedan cinco.
+
+### 2. Cuarenta y cinco candidatos sin supersimetría
+
+En la entrada anterior contamos que hay una clase en la que la forma interna es rígida, sin nada que ajustar. Allí teníamos 13 casos sin supersimetría que no se caían de entrada. Resulta que eran solo 2 modelos escritos de varias maneras. Ahora hemos mirado muchos más, un 5,5 % de la clase.
+
+**Cómo se filtra sin calcular casi nada.** Cada masa necesita cierto número de campos encendidos. Llamemos n a ese número. Si cada campo vale 0,2, la masa se multiplica por 0,2 n veces:
+
+- n = 0: factor 1
+- n = 1: 0,2
+- n = 2: 0,2 × 0,2 = 0,04
+- n = 3: 0,2 × 0,2 × 0,2 = 0,008
+
+El top debe tener el n más pequeño. El charm, el bottom y el tau, uno mayor. Contar n solo pide sumar cargas y ver si dan cero.
+
+| paso | quedan |
+|---|---:|
+| casos mirados | 209 682 |
+| tres familias y ninguna partícula que se caiga de entrada | 317 |
+| modelos distintos | 198 |
+| el top primero, y masa para todo lo que sobra | **45** |
+
+**El mejor tiene 14 pares de más.** Un par es una partícula y su contraria, como un quark extra con carga −1/3 y otro con +1/3. Juntos pueden recibir una masa enorme y desaparecer de la vista. El candidato anterior tenía 38. En este, n vale 1 para el top, 2 para el bottom y 2 para el tau. Además, el color es SU(3) sin nada más alrededor, como en el Modelo Estándar.
+
+Tiene un defecto: up y charm piden los dos n = 3 o más, y en la naturaleza el charm pesa unas 600 veces más que el up. *Comprobado con código. Las reglas dicen qué está permitido, no el valor exacto.* **Tampoco sabemos si alguno de los 45 es estable.** Pasar este filtro es como tener los papeles en regla: falta el examen.
+
+### 3. ¿Por qué salen las familias de dos en dos?
+
+En la naturaleza hay tres familias. En nuestros modelos supersimétricos de esta clase salen 0, 2, 4, 6… Nunca tres, salvo dentro de un grupo mayor que no se rompe.
+
+**Qué se puede demostrar.** Una familia tiene cinco clases de partículas: Q (la pareja de quarks izquierdos), u, d, L (la pareja de leptones) y e. Una teoría cuántica solo es consistente si ciertas sumas de cargas dan lo correcto. Eso deja solo dos ingredientes, N y k:
+
+| | Q | u | d | L | e |
+|---|---:|---:|---:|---:|---:|
+| N veces esto (una familia) | 1 | 1 | 1 | 1 | 1 |
+| k veces esto | 0 | −1 | 1 | −2 | 1 |
+
+Con N = 1 y k = 4 sale: Q = 1, u = 1 − 4 = −3, d = 1 + 4 = 5, L = 1 − 8 = −7 y e = 1 + 4 = 5. El signo menos quiere decir que sobran anticopias. Ese caso existe, y su Q es impar. Pero la suma de las hipercargas da 6 × k = 24, y para una hipercarga como la nuestra tiene que dar 0. Solo sirven los modelos con k = 0. *Demostrado con una cuenta exacta.*
+
+**Qué no se puede demostrar todavía.** Que con k = 0 el número N sea siempre par. Lo hemos visto en 33 484 lecturas, sin una sola excepción. Una regla más general se cumple en 40 794 de 40 794, pero deja un hueco: hay un tipo de modelo del que no dice nada. **Muchos casos no son una prueba.** Si hay un modelo supersimétrico con tres familias en esta clase, estará en ese hueco.
+
+**Por qué sin supersimetría sí sale tres.** Las familias llegan en dos paquetes. En un modelo que hemos estudiado, Q trae 6 en uno y 3 en el otro.
+
+- con supersimetría se suman: 6 + 3 = 9, y las demás partículas no cuadran;
+- sin ella se restan: 6 − 3 = 3, y las cinco clases dan 3.
+
+Quitar la supersimetría cambia un signo, y con él cambia la cuenta. *Comprobado con código en ese modelo.*
+
+### 4. ¿Y dividir entre tres?
+
+Si un modelo tiene 9 familias iguales y una simetría de tres pasos, se pueden identificar de tres en tres: 9 / 3 = 3. Hemos deducido cuándo funciona. En nuestros modelos esa simetría no mueve los puntos donde viven las partículas: solo las separa por cargas. Al buscar en otras once formas internas salen 0, 2, 4 u 8.
+
+Hay un modelo con tres familias exactas, pero sus fuerzas siguen unidas en un SU(5) que nada separa. **No es nuestro universo.** *Comprobado con dos métodos. En las once formas nuevas, el método más fiable solo se ha usado en 60 de 723 casos.*
+
+| | estado |
+|---|---|
+| top de S5c | puede pesar lo que debe |
+| S5c entero | nada pasa todas las pruebas en este estudio |
+| clase rígida sin supersimetría | 45 candidatos; estabilidad sin calcular |
+| familias en número par | sin excepciones con supersimetría, sin demostrar |
+
+**Qué viene.** El examen de estabilidad del modelo de 14 pares. Calcularemos la masa al cuadrado que la primera corrección cuántica da a sus partículas con color o con carga eléctrica. Si alguna sale negativa, ese modelo rueda hacia un mundo que no es el nuestro.
+
+## 24 de diciembre (tercera entrada): un candidato sin supersimetría, y por qué se paran los demás
+
+**En una frase.** Hemos recorrido entera una familia nueva de modelos. Los que tienen supersimetría no sirven, pero sin ella queda uno con tres familias que aún no sabemos si se sostiene.
+
+### 1. Una forma interna que no se puede deformar
+
+Las dimensiones escondidas se doblan con un giro. Con el giro que usábamos, la forma puede estirarse, como un rectángulo que cambia de lados. Cada forma da unas masas, y hay que elegirla. Con el giro nuevo la forma queda rígida: no hay nada que elegir.
+
+La supersimetría es una simetría que empareja cada partícula con otra. Nadie ha visto esas parejas, pero hace los modelos más estables. La hemos probado con ella y sin ella.
+
+| | modelos mirados | resultado con tres familias |
+|---|---:|---|
+| con supersimetría | 81 974, todos | 78, atrapados en un grupo mayor que no se rompe |
+| sin supersimetría | una muestra | 13 que no se caen de entrada |
+
+En los demás con supersimetría el número de familias completas siempre es par: 0, 2, 4, 6… *Comprobado con código. No sabemos por qué es par.*
+
+**Qué es «caerse de entrada».** Una partícula tiene masa m, y en las ecuaciones entra m × m = m². Para un campo, la energía cerca del cero es
+
+energía = ½ × m² × φ²
+
+donde φ es el valor del campo. Si m² = 4 y φ = 1, la energía es ½ × 4 × 1 = 2: subes, como en el fondo de un valle. Si m² = −4, sale −2: bajas, como en la cima de una colina. Una partícula con m² negativa se llama taquión, y dice que el modelo rueda hacia otro sitio.
+
+**El candidato.** De esos 13, diez son del tipo que más nos interesa. La fuerza de color, que es SU(3), va dentro de una mayor, SU(4). El número es la cantidad de colores: aquí habría cuatro. En teorías parecidas, el cuarto color hace de leptón. Tiene tres familias, ningún taquión y ninguna forma que ajustar. Según sus cargas puede romperse justo en SU(3) × SU(2) × U(1), el Modelo Estándar.
+
+*Comprobado con código en el orden más bajo.* Falta lo difícil. Las correcciones cuánticas dan un poco de masa a todo, y pueden hacer negativa una m² que era cero. Varios candidatos sin supersimetría han fallado ahí. **Todavía no sabemos si este es estable.**
+
+### 2. Tres modelos con tres familias, y qué los frena
+
+En las redes del modelo dot había tres con supersimetría. Les hemos hecho dos preguntas.
+
+**¿Cuadran las fuerzas?** La intensidad α de cada fuerza cambia con la energía E. Se usa su inverso:
+
+1/α(E) = 1/α(M_Z) − (b / 2π) × ln(E / M_Z)
+
+M_Z = 91 GeV es la energía donde se mide. b dice qué partículas sienten esa fuerza y ln es el logaritmo natural. Hasta la escala de la cuerda, unos 5·10¹⁷ GeV, el logaritmo vale 36.
+
+| fuerza | 1/α medido | b | 1/α en la cuerda |
+|---|---:|---:|---:|
+| color | 8,5 | −7 | 8,5 + (7 / 6,28) × 36 ≈ 49 |
+| débil | 29,6 | −3,2 | 29,6 + (3,2 / 6,28) × 36 ≈ 48 |
+
+Salen casi iguales. Pero el modelo llamado golay pide que el color tenga el doble: 1/α₃ = 2 × 1/α₂. Harían falta 96 y hay 49. La diferencia la tienen que poner las partículas de más, si pesan lo adecuado.
+
+- En 0110 no hay masas que lo arreglen. *Comprobado con código, a un lazo.*
+- En 1010 hacen falta partículas con color muy ligeras, de las que podrían desintegrar el protón.
+- En golay sale si unas partículas pesan millones de veces más que sus compañeras.
+
+**¿Puede golay darles pesos tan distintos?** No de la forma sencilla. Hay una simetría que no habíamos visto. Las tres copias de un campo son como las tres componentes de una flecha. Para que haya masa, tres flechas deben combinarse en un número, y la única manera es
+
+A · (B × C)
+
+donde × es el producto vectorial. Pero en la masa que buscamos B y C son la misma flecha, y una flecha por sí misma da cero. Por ejemplo, para B = (1, 2, 0) la tercera componente es 1 × 2 − 2 × 1 = 0, y las otras también. **Todos esos acoplos se anulan**, incluido el del quark top. *Deducido y comprobado con código por dos caminos.* Quedan términos más pequeños, sin calcular.
+
+### 3. Qué puede fijar la intensidad de la cuerda
+
+La intensidad de la cuerda no es un número fijo. Es el valor de un campo, el dilatón. Necesitamos un valle que lo sujete, y buscamos uno en nuestros modelos.
+
+En S5c la energía sale de una función W, que es una suma de productos de campos. Hemos encontrado una regla. Multiplica cada campo por x (tres de ellos, por x × x). Los trozos pequeños de W se multiplican todos por x⁵, y los siguientes por x²⁰. Contando x⁵ como peso 1, x²⁰ es peso 4, y los pesos solo pueden ser 1, 4, 7…
+
+¿Por qué importa? En un sitio quieto con supersimetría, W casi no cambia al mover x. Ese cambio es
+
+1 × (trozo de peso 1) + 4 × (trozo de peso 4)
+
+Cerca del vacío el primer trozo es casi cero. Entonces el segundo también tiene que serlo, y sin él no hay nada que sujete el dilatón. Haría falta un trozo de peso 0, un número suelto. No sabemos de dónde sacarlo.
+
+*La regla está deducida y comprobada con dos programas. La conclusión es un argumento físico con suposiciones, no una demostración.* También hemos probado a enfrentar dos fuerzas ocultas entre sí: en 300 sorteos por modelo no sale ningún valle en la zona buena.
+
+### 4. Un error nuestro que no cambia nada
+
+Hace un día calculamos cuánto corrige la torre de estados pesados cada fuerza. Lo hemos repetido con otro programa.
+
+| | antes | ahora |
+|---|---:|---:|
+| color | −7,030 | −7,011 |
+| débil | −6,432 | −6,413 |
+| color menos débil | −0,598 | −0,598 |
+
+Los totales estaban mal en 0,019, igual en todas. Habíamos aproximado la cola de una integral con una sola curva que baja, y hacían falta varias. Como el error es común, se va al restar, y solo usábamos la resta. *Comprobado con dos programas: ahora coinciden.*
+
+**Qué viene.** Calcular la m² que las correcciones cuánticas dan a cada escalar del modelo de SU(4). Si una partícula con color o con carga eléctrica sale negativa, lo descartamos.
+
+## 24 de diciembre (segunda entrada): un buen candidato que pesa mal sus quarks
+
+**En una frase.** Hemos hecho un examen de seis preguntas a un pariente de nuestro mejor modelo. Acierta cinco y falla la última: su quark bottom y su leptón tau pesan demasiado.
+
+**De dónde sale el pariente.** Nuestros modelos se construyen con una receta. Eliges una forma para las dimensiones escondidas y un desplazamiento, y salen unas partículas. Queríamos saber cuántos modelos da la receta. Para no dejarnos ninguna forma usamos una suma de control: cada forma aporta 1 dividido por su número de simetrías. Una forma con 4 simetrías aportaría 1/4, y otra con 2 aportaría 1/2; juntas, 3/4. Una fórmula exacta dice cuánto debe dar el total. Con 16 formas nos coincide en 12 cifras, así que están todas.
+
+| paso | modelos |
+|---|---:|
+| todos los de la receta | 2157 |
+| con tres familias y las cargas correctas | 71 |
+
+*Comprobado con código.* El elegido se llama (3, 0). El nombre es solo su posición en la lista.
+
+**El examen.** Escribimos las preguntas y qué era suspender antes de calcular.
+
+| pregunta | respuesta |
+|---|---|
+| ¿tiene las partículas correctas? | sí, contadas de dos maneras |
+| ¿esconde fuerzas de más? | no |
+| ¿hay un sitio donde quedarse quieto? | sí, en las 16 formas que probamos; parte de los números son sorteados |
+| ¿encajan las tres fuerzas? | por los pelos: fallo de 1,85 con un máximo de 2 |
+| ¿salen el top y el charm? | el top sí; el charm, solo ajustando la forma |
+| ¿salen el bottom y el tau? | **no** |
+
+**Cómo gana masa una partícula.** Se une al campo de Higgs. Cuanto más fuerte es la unión, que llamamos y, más pesa. En la cuerda esa unión pasa a menudo por otros campos ya encendidos, y cada uno multiplica por un número menor que 1:
+
+y ≈ número × φ₁ × φ₂ × …
+
+Si cada campo vale 0,2, con uno queda 0,2 y con dos, 0,2 × 0,2 = 0,04. Por eso el número de campos decide quién pesa más. El top debe necesitar pocos y el bottom, más.
+
+**Qué falla.** En (3, 0) el top y el bottom necesitan los dos un solo campo. Salen parecidos, y no lo son:
+
+| unión comparada con la del top | medida, llevada a la energía de la cuerda | mínimo en el modelo |
+|---|---:|---:|
+| bottom | 0,015 | el mayor de los dos, |
+| tau | 0,024 | al menos 0,14 |
+
+¿Se puede arreglar? El Higgs de estas partículas es una mezcla de dos campos, y podríamos elegir la mezcla para que sus efectos se resten. Lo hemos intentado con la mejor mezcla posible en 25 casos. Al restar uno aparece otro. Queda siempre unas 6 veces por encima, 0,14 / 0,024 ≈ 6. *Comprobado con código con los términos de uno y dos campos.*
+
+**Una segunda pista.** En la naturaleza, cuando un top se desintegra da casi siempre un bottom: son pareja. Aquí el bottom tiende a ser pareja del charm. Para que lo sea del top hacen falta seis campos encendidos, y 0,2 multiplicado seis veces por sí mismo es 0,00006. *Deducido de las reglas que dicen qué uniones están permitidas.*
+
+**También hemos mirado las formas de otro modelo, dot.** Usa redes distintas. Hay tres familias en ellas, pero no con el mismo peso para la fuerza de color y la débil que usamos nosotros: ahí el número de familias siempre sale par: 2, 4, 6… *Lo hemos contado en todo ese conjunto. No sabemos por qué.*
+
+**Y un error nuestro.** Un programa confundía partículas distintas con las mismas cargas y contaba 114 combinaciones donde hay 144. Lo encontramos al comparar con dot, que contaba 174. Ninguna conclusión cambia.
+
+**Qué aprendemos.** Antes mirábamos primero las partículas y las fuerzas, y las masas al final. Contar cuántos campos necesita cada masa cuesta un minuto. Ahora irá al principio.
+
+**Qué viene.** Hacer esa cuenta en otros dos parientes, (2, 1) y (10, 1). Buscamos uno donde el top necesite un campo, y el bottom y el tau, dos o tres.
+
+## 24 de diciembre (primera entrada): un vacío que existe de verdad, y tres fuerzas que casi se encuentran
 
 **En una frase.** Nuestro mejor modelo ya tiene sitios donde el universo puede quedarse quieto. Las tres fuerzas solo encajan ahí si unas partículas que aún no hemos pesado caen en el lado bueno.
 
@@ -12,7 +237,7 @@ Aquí φ₁, φ₂… son los valores de los campos, y a y b son números que de
 
 **Qué hemos hecho.** Hemos calculado esos números. Son 18, pero una simetría los reduce a tres funciones y fija los signos. Funciona como un producto que cambia de signo al permutar: si el orden 1-2-3 vale +5, el orden 2-1-3 vale −5. No hay nada que elegir. *Comprobado con código por dos caminos.*
 
-Los números dependen de la forma de las dimensiones escondidas. Al buscar formas en las que todas las pendientes se anulan, encontramos ocho. *Comprobado con código. Quedan términos diminutos que no se cancelan.*
+Los números dependen de la forma de las dimensiones escondidas. Al buscar formas en las que todas las pendientes se anulan, encontramos ocho. *Comprobado con código. Quedan términos diminutos que no se cancelan.* **Corrección posterior:** tres de las ocho esconden una partícula casi sin masa que no habíamos mirado. Quedan cinco.
 
 **¿Y las tres fuerzas?** Son la fuerte, la débil y la hipercarga, que es la pariente de la electricidad. En la escala de la cuerda sus intensidades tienen que estar relacionadas. Medimos el fallo con 1/α, el inverso de la intensidad. Allí 1/α vale unos 12, y antes de calcular fijamos un fallo máximo de 2.
 
@@ -24,14 +249,14 @@ donde b cuenta cuánto siente esa fuerza, 2π es 6,28 y ln 3 = 1,10. Es decir, 0
 
 | forma escondida | todas pesan igual | en el mejor caso | combinaciones que pasan |
 |---|---:|---:|---:|
-| la mejor | 2,3 a 2,5 | 1,3 | entre 8 y 21 de cada 100 |
+| la mejor (**retirada** en la cuarta entrada) | 2,3 a 2,5 | 1,3 | entre 8 y 21 de cada 100 |
 | la segunda | 2,6 a 2,9 | 1,6 | 5 de cada 100 como mucho |
 | la tercera | 2,9 a 3,1 | 1,9 | menos de 1 de cada 1000 |
-| las otras cinco | 3,1 a 4,1 | 2,04 | ninguna |
+| las otras (cinco entonces, ahora tres) | 3,1 a 4,1 | 2,04 | ninguna |
 
 El modelo pasa nuestra regla, pero por un rincón. **Acertar en un rincón no es predecir.** Es como un dardo que da en la diana si sopla el viento adecuado: primero hay que medir el viento. *Las cuentas están comprobadas con código; el peso de esas partículas no lo hemos calculado.*
 
-**Lo que sale mal.** El quark top es el más pesado porque se une al Higgs con mucha fuerza, alrededor de 0,5 a esa energía. Aquí sale 0,06. Y el charm, que debería unirse unas 300 veces menos que el top, sale solo unas 2 veces menos.
+**Lo que sale mal.** El quark top es el más pesado porque se une al Higgs con mucha fuerza, alrededor de 0,5 a esa energía. Aquí sale 0,06. *(Corregido en la cuarta entrada: ese 0,06 dependía de qué solución guardábamos; con otras sale bien.)* Y el charm, que debería unirse unas 300 veces menos que el top, sale solo unas 2 veces menos.
 
 **Una pista sobre la receta.** Llevamos tiempo preguntándonos por qué nos sobran octetes, partículas parecidas a los gluones pero con otra masa. Ya sabemos de dónde salen en nuestra receta. Construimos el modelo con dos bloques iguales que se intercambian. Cada partícula de fuerza sale dos veces, y se pueden formar dos mezclas:
 
@@ -46,7 +271,7 @@ Para que algo sobreviva, su signo total tiene que ser +1. La resta aporta −1. 
 |---|---|
 | sitios donde quedarse quieto en S5c | encontrados, no exactos |
 | las tres fuerzas | solo en un rincón |
-| top y charm | no salen |
+| top y charm | no salían en esas soluciones (el top sí en otras, cuarta entrada) |
 | octetes de más | explicados; hay un giro que los evita |
 
 **Qué viene.** Pesar las partículas que sobran. Si no caen en el rincón, dejamos S5c. Mientras tanto, buscamos tres familias con el otro giro.

@@ -11,7 +11,7 @@ Programa: [adjoint_theorem.py](../scripts/adjoint_theorem.py). Test: `tests/test
 
 El enunciado correcto, para un grupo de giros P:
 
-> Sea ε(g) = −1 si g intercambia las dos copias y +1 si no. El plano derecho i lleva una adjunta neutra sin masa en el sector sin torcer **si y solo si ese plano gira 180° con todos los g que intercambian y no gira con ninguno de los que no intercambian.**
+> Con la hipótesis 3 de abajo: sea ε(g) = −1 si g intercambia las dos copias y +1 si no. El plano derecho i lleva una adjunta neutra sin masa en el sector sin torcer **si y solo si ese plano gira 180° con todos los g que intercambian y no gira con ninguno de los que no intercambian.**
 
 * Con un generador θ que intercambia, eso es «θ gira el plano i en 180°», la frase original.
 * Con dos generadores, basta que un elemento que **no** intercambia mueva el plano para que la adjunta desaparezca.
@@ -96,6 +96,8 @@ Los programas que dieron los espectros publicados no comparten código con este;
 | Z2 × Z2 | no, con ningún signo |
 | Z2 × Z4 y Z2 × Z6 (1/6, −1/6, 0) | sí, en dos de las tres elecciones de signo |
 | Z2 × Z6 (1/6, 1/6, −1/3), **Z3 × Z6**, Z4 × Z4, Z6 × Z6 | sí, siempre |
+
+**Corregido al integrar, 24 de diciembre de 2026.** Las filas con dos generadores de orden par (Z2 × Z2, Z2 × Z4, Z2 × Z6, Z4 × Z4 y Z6 × Z6) piden además la hipótesis 3 de la sección 2: ninguna raíz de L es perpendicular a la parte fija. Sin ella el enunciado es falso: SU(4) con dos giros de orden 2 que conmutan salvo un signo deja SU(2) de nivel 2 con cuatro raíces por carga y tres adjuntas (hallado por `local-skeptic-2`, comprobado en `tests/test_adjoint_theorem.py`). A6, A8 y a2cubed la cumplen.
 
 Es una condición sobre fases (`symbolic`). No dice que cada fila tenga un modelo consistente en nuestras redes.
 

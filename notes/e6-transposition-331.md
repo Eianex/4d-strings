@@ -2600,11 +2600,12 @@ Informe: [`local-skeptic.md`](../agents/opus-5.5-high/reports/local-skeptic.md).
 
 Sea ε(g) = −1 si g intercambia las dos copias y +1 si no, y χ_i(g) la fase con la que gira el plano derecho i.
 
-> El plano i lleva una adjunta neutra sin masa en el sector sin torcer si y solo si χ_i(g) = ε(g) para todo g del grupo de giros.
+> Si ninguna raíz de la red izquierda es ortogonal a la subred que los giros dejan fija, el plano i lleva una adjunta neutra sin masa en el sector sin torcer si y solo si χ_i(g) = ε(g) para todo g del grupo de giros.
 
 * Con un generador es R6173: el plano gira 180°. Con dos puede fallar: basta un g que no intercambie y mueva el plano (R6421).
 * Desplazamientos, elevaciones y torsión discreta no la quitan (R6420). *symbolic; 119 casos contados, sin excepción.*
-* Z₂ × Z₂ siempre la obliga. Z₂ × Z₆, Z₃ × Z₆, Z₄ × Z₄ y Z₆ × Z₆, con los giros de R6423, nunca.
+* **La hipótesis hace falta.** SU(4) con dos giros de orden 2, un intercambio y un signo alterno, deja SU(2) de nivel 2: cada carga la llevan cuatro raíces, no dos, y hay tres adjuntas. Con un solo generador siempre se cumple; en A6, A8 y los 78 está comprobada.
+* Con esa hipótesis, Z₂ × Z₂ siempre la obliga. Z₂ × Z₆, Z₃ × Z₆, Z₄ × Z₄ y Z₆ × Z₆, con los giros de R6423, nunca.
 
 Los sectores torcidos quedan fuera, salvo el caso de R6422, que cubre A6 y A8. Informe: [`local-adjoint-theorem.md`](../agents/opus-5.5-high/reports/local-adjoint-theorem.md).
 

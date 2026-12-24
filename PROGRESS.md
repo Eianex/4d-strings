@@ -29,7 +29,7 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 
 **Correcciones nuestras.**
 - **La clase rígida sí tiene tres familias con supersimetría.** Dijimos que no. El recuento usaba 14 de las 22 cargas que hay en 21 de las 46 redes. Con las 22 aparecen al menos tres modelos correctos, y un segundo programa los confirma (R6680 a R6682). *Comprobado con código.* Los recuentos R6187 y R6452 valen con sus condiciones; lo falso era leerlos como un «no hay».
-- **Los octetes forzados (R6173).** La regla solo vale con un giro. Con dos puede fallar, y por eso los modelos nuevos no los llevan (R6420 a R6423). *Demostrado a mano y contado en 119 casos.*
+- **Los octetes forzados (R6173).** La regla solo vale con un giro. Con dos puede fallar, y por eso los modelos nuevos no los llevan (R6420 a R6423). La regla general pide una condición sobre la red, que estos modelos cumplen; sin ella es falsa. *Demostrado a mano y contado en 119 casos.*
 - **SU(4).** Repetidas las cuentas sin el factor de más: la energía baja con pendiente −2,3, no −5,35. Sigue sin vacío cerca. El veredicto que estaba en suspenso queda resuelto.
 - **Un recuento con repetidos (R6443).** Las «40 794 lecturas» incluían copias. En la clase entera hay 64 917 distintas y la regla se cumple en todas. Sigue sin demostración.
 

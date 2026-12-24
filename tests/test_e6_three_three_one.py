@@ -2402,6 +2402,8 @@ def test_r6760_r7035_content_28_proton():
 
 def test_r6930_r6935_odd_families():
     """Three families with and without the (3, 2, -5/6) pair, read from the stored spectra."""
+    import pathlib
+
     data = pathlib.Path(__file__).parents[1] / "agents/opus-5.5-high/data"
     pair = {"(1, 0, 1, 5)", "(0, 1, 1, -5)"}
     models = json.loads((data / "odd_families_z6i.json").read_text())["models"]

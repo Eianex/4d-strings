@@ -5,7 +5,7 @@ The tests are those of a2cubed_wide_filters.py (exact engine of a2cubed-check, D
 New here: m (wide2_force.py) on the exact content; in models where the Standard Model sits in a larger group the pairs eaten by the
 extra vectors are taken off first; the marks S (separate factor), G (larger group), V (a vector with the charges of e, u or (3, 2, 5/6)).
 The order of the hits is (P after breaking, m, key), both of the index; at most PER models are tested for one (content, gauge group, extra vectors).
-Run: python FILE CASE HITS.jsonl OUT.jsonl MEMO.json SECONDS PER [any]      any: also hits without an index content with m <= 1 (P <= 18 or V)
+Run: python FILE CASE HITS.jsonl OUT.jsonl MEMO.json SECONDS PER [any | G,S]      G,S: only P after breaking <= G (<= S if the Standard Model is a separate factor); any: also hits without an index content with m <= 1 (P <= 18 or V)
 """
 
 import json
@@ -83,7 +83,10 @@ def main(case, hits, out, memo, seconds, per, mode=""):
         m = 9 if cut is None else force.d.get(fo.text(cut), 9)
         m = 9 if m is None else m
         light = any(tuple(int(v) for v in k.split(":")[0].split(",")) in LIGHT for k in head["extra"].split())
-        if (m <= 1 and p <= 25) or (mode and (p <= 18 or (light and p <= 25))):
+        if mode[:1].isdigit():  # largest P left in a larger group, and as a separate factor
+            if m > 1 or p > int(mode.split(",")[bool(not head["extra"])]):
+                continue
+        if (m <= 1 and p <= 25) or (mode == "any" and (p <= 18 or (light and p <= 25))):
             rows.append((m, p, head["key"], at, f"{head['content']}|{head['group']}|{head['extra']}"))
     rows.sort(key=lambda r: (r[1], r[0], r[2]))
     print(case, "to test", len(rows), "labels", len({r[4] for r in rows}), f"{al.memory():.0f} MB", flush=True)
@@ -91,6 +94,7 @@ def main(case, hits, out, memo, seconds, per, mode=""):
     for r in rows:
         if r[2] not in done and used[r[4]] < int(per):
             used[r[4]] += 1
+            done.add(r[2])
             todo.append(r)
     where = {r[3]: i for i, r in enumerate(todo)}
     text_of = {}

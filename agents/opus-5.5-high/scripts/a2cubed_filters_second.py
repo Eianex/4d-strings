@@ -234,6 +234,10 @@ def dump(key, out):
     for i, h, g, c, r, pr in comps:
         x = pool[g, c, r, pr].pop(0)
         fields.append({"m": i, "h": h, "n": g, "charge": c, "odd": x.odd, "pr": x.pr.tolist(), "ro": x.ro.tolist(), "r": r})
+    for (g, c, r, pr), left in pool.items():                           # the second state of zero weight of an octet
+        for x in left:
+            i, h = next((i, h) for i, h, *z in comps if tuple(z) == (g, c, r, pr))
+            fields.append({"m": i, "h": h, "n": g, "charge": c, "odd": x.odd, "pr": x.pr.tolist(), "ro": x.ro.tolist(), "r": r})
     f = b.lat
     res = {"note": f"content {key} of a2cubed-wide: same format as a2cubed_51_check_fields.json", "gram": np.round(f.gram).astype(int).tolist(),
            "sm roots a, b, w": b.sm.tolist(), "roots": b.roots.tolist(), "6Y functional (6 q gram y / 432)": [round(float(v), 9) for v in b.y],

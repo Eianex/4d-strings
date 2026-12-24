@@ -1,3 +1,4 @@
+# ruff: noqa: B023, UP031
 """One-loop couplings of the four surviving Z3 x Z6 models, own code (task skeptic).
 
 Content: counted here from the stored fields (A6, A6 (1, 2), A8) or, for A6 (1, 1), the table.

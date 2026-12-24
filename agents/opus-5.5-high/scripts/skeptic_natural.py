@@ -1,3 +1,4 @@
+# ruff: noqa: B023, UP031
 """Can the masses that the forces of A6 and A6 (1, 2) ask for come from their own superpotential?
 (task skeptic; heuristic, one loop, no string thresholds)
 

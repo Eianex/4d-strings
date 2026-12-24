@@ -1,4 +1,4 @@
-# ruff: noqa: E501
+# ruff: noqa: E501, E741
 """Random dives for a set of step 1 where every extra pair has an allowed mass term (task light-vector).
 
 One pair after another gets a monomial of at most `kmax` vevs, chosen at random among those that keep three linear programs feasible:
@@ -46,6 +46,8 @@ class Dive:
     def triple(self, comps, kmax=None):
         """{set of vevs: k} of the terms (three charged components) v^k; the Standard Model indices are left to the reader."""
         f, O, sets = self.M.f, self.O, {}
+        if len(self.M.st.v) != len(self.V):  # a check of a set left other vevs in the shared tables
+            self.M.st.set_vevs(self.V)
         ids = [c[0] for c in comps]
         p = sum(f.mult[i]["perp"][c] for i, c in comps)
         if (p % 6).any():

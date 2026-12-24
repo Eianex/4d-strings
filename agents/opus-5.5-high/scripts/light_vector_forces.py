@@ -2,7 +2,7 @@
 """One-loop forces with an SU(2)_R x U(1)_X broken at v_R (task light-vector). Data and M_s of a2cubed_rank_tests.py.
 
 Below v_R: Standard Model + superpartners. Above: SU(3) x SU(2) x SU(2)_R x U(1)_X with full doublets, 1/alpha_Y = 1/alpha_R + 1/alpha_X, levels 2 and
-k_Y - 2 = 4/3. Only that sum enters, and the step at v_R is Delta b_Y = -6 (vectors) + 2 (the e pair inside chi, chi'). Copies weigh 1.4e18 GeV eps^k (one eps
+k_Y - 2 = 4/3. Only that sum enters, and the step at v_R is Delta b_Y = -6 (vectors) + 2 (the e pair inside chi, chi'). Copies weigh g_st 1.22e18 GeV eps^k (one eps
 for all, never more than M_s) or v_R eps^k. Linear program in the logarithms on a grid of 1/alpha_st and eps. Run: python FILE  (table of the report)
 """
 
@@ -20,8 +20,8 @@ VEC = {"e": -2 * rt.db(T["e"]), "u": -2 * rt.db(T["u"])}
 EPS = (0.05, 0.5)
 
 
-def fit(pairs, vector=None, low=(), tuned=(), susy=(1e3, 1e4), vr=None, floor=1e3, eps=EPS, xs=None, string=1.4e18):
-    """(least miss, x, eps, v_R, tuned masses, susy). pairs: [(type, k)] with mass min(M_s, 1.4e18 GeV eps^k): vevs are in units of 1/sqrt(alpha'),
+def fit(pairs, vector=None, low=(), tuned=(), susy=(1e3, 1e4), vr=None, floor=1e3, eps=EPS, xs=None, string=1.22e18):
+    """(least miss, x, eps, v_R, tuned masses, susy). pairs: [(type, k)] with mass min(M_s, g_st string eps^k): vevs are in units of 1/sqrt(alpha'),
     unification at M_s; low: [(type, k)] at v_R eps^k; tuned: indices of pairs with a free mass. eps on a grid of 12 values."""
     best = (99.0,)
     n = 3 + len(tuned)  # L_susy, L_vR, miss, tuned
@@ -39,7 +39,7 @@ def fit(pairs, vector=None, low=(), tuned=(), susy=(1e3, 1e4), vr=None, floor=1e
                 if j in tuned:
                     a[:, 3 + tuned.index(j)] = rt.db(T[t]) / 2 / pi
                 else:
-                    m = max(0.0, k * log(1 / e) - log(string / ms))
+                    m = max(0.0, k * log(1 / e) - log(string * sqrt(4 * pi / x) / ms))
                     ok &= m <= top
                     r = r - m * rt.db(T[t]) / 2 / pi
             if not ok:

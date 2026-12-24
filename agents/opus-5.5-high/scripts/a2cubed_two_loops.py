@@ -112,10 +112,11 @@ class Model:
         susy_hi=1e12,
         k=K,
         coloured=1e16,
+        floors=None,
         tie=None,
         fix=None,
     ):
-        """tie: {step: (variable, offset of ln M)}; fix: {variable: mass in GeV}; susy: True or 'nine'."""
+        """floors: {type: GeV}, over the variant; tie: {step: (variable, offset of ln M)}; fix: {variable: mass in GeV}; susy: True or 'nine'."""
         self.items = items_of(content, split, susy)
         tie = tie or {}
         var = [tie.get(i[0], (i[0], 0.0)) for i in self.items]
@@ -147,6 +148,7 @@ class Model:
                 hi.append(log(susy_hi))
             else:
                 f = {"A": 1e3, "B": 2.5e3, "C": coloured}[level] if t in COLOURED else 1e3
+                f = (floors or {}).get(t, f)
                 lo.append(log(f))
                 hi.append(np.inf)
         n = range(len(self.names))
@@ -241,8 +243,17 @@ class Model:
         f = self.miss(np.vstack([z, z + st]))
         return f[0], ((f[1:] - f[0]) / np.diag(st)[:, None]).T.reshape(3, n)
 
-    def solve(self, c=None, z=None, x_fixed=None, tol=1e-5, it=40):
+    def solve(self, c=None, z=None, x_fixed=None, **kw):
         """c None: least largest |F|; else least c.z on F = 0. Returns (value, z) or None if empty."""
+        best = self.solve1(c, z, x_fixed, **kw)
+        if c is None and z is None and best[0] > 1e-3:  # again from another point
+            for x, u in ((13.0, 0.3), (8.0, 0.7)):
+                top = np.minimum(self.hi, self.end(x))
+                s = self.solve1(c, [x_fixed or x, *(self.lo + u * (top - self.lo))], x_fixed, **kw)
+                best = min(best, s or best, key=lambda q: q[0])
+        return best
+
+    def solve1(self, c, z, x_fixed, tol=1e-5, it=40):
         n = len(self.names)
         if z is None:
             z = np.concatenate([[x_fixed or 10.0], self.start_masses()])
@@ -292,17 +303,17 @@ class Model:
         return np.clip(g, self.lo, self.hi)
 
     def window(self, masses=True):
-        """None if no exact fit; else {name: [low, high]} for x and log10 of the masses in GeV."""
+        """None if no exact fit; else {name: [low, high]}, x and log10 of the masses in GeV; masses: a list of positions."""
         best = self.solve()
         if best is None or best[0] > 1e-3:
             return None
         out, n = {}, len(self.names)
-        for i in range(n + 1 if masses else 1):
+        for i in masses if isinstance(masses, list) else range(n + 1 if masses else 1):
             c = np.eye(n + 1)[i]
             e = [self.solve(s * c, best[1]) for s in (1, -1)]
-            if None in e:
-                return {"failed": i}
-            out[(["x"] + self.names)[i]] = [float(u[1][i]) / (log(10) if i else 1) for u in e]
+            out[(["x"] + self.names)[i]] = [
+                float(u[1][i]) / (log(10) if i else 1) if u else None for u in e
+            ]  # None: the search ran into a pole
         return out
 
 

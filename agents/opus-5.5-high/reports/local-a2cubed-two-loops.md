@@ -53,3 +53,16 @@ color extra ≥ 10¹⁶ GeV, resto ≥ 1 TeV, supercompañeras entre 2,5 TeV y 1
   al hacerse pesados en M_s se comen una pareja L, así que uso 11 pares L y no 12, y digo qué cambia con 12.
 
 Nada de qué masas da un vacío (a2cubed-flat) ni de ordenar los demás modelos (a2cubed-rank).
+
+## Añadido antes de calcular: supercompañeras pesadas (pregunta del hilo principal, por los operadores del protón de `a2cubed-28`)
+
+**Pregunta.** ¿Hay ajuste a dos lazos con una escala de supercompañeras m_S ≥ 10⁹ GeV? Debajo de m_S, Modelo Estándar a dos lazos.
+
+* Curva: fallo mínimo con m_S fija en 10³, 10³·⁵, 10⁴, …, 10¹³ GeV; nueve supercompañeras y el segundo Higgs en m_S. Masas libres de los cinco tipos, entre su suelo y M_s.
+* Si un par pesa menos que m_S, su fermión entra en su masa M y sus escalares en m_S.
+* Suelos: (C) color ≥ 10¹⁶; (D) d ≥ 10¹⁶ y sextete ≥ 2,5 TeV; (E) d ≥ 10¹⁵ y sextete ≥ 2,5 TeV; (B) color ≥ 2,5 TeV. L, e y triplete ≥ 1 TeV. «Hay ventana» si el fallo es ≤ 10⁻³; se da también ≤ 0,5.
+* Una masa por copia y una por tipo: se mira si cambia la existencia, y el menor número de copias bajadas en m_S = 10⁹, 10¹⁰ y 10¹¹ GeV.
+* Órdenes de masa (parcial, de `a2cubed-28`): d 4, L 4, e 3, sextete 3, triplete 5. Masa = c M_s ε^k, un ε común entre 0,05 y 1: (i) c = 1; (ii) c por tipo entre 1/3 y 3. Mismos suelos.
+* y_t(M_s) = 1,12 g (parcial), con g = g₂(M_s) y también con g = g_st: tan β sale de ahí, entre 1 y 50. Se recalcula el fallo.
+* Higgs, aparte: λ(m_S) en el Modelo Estándar (V = λ|H|⁴), que debe estar entre 0 y (g₂² + g_Y²)/8, y se compara con ese valor por cos²2β con el tan β anterior.
+  Control: λ(1,22·10¹⁹) = −0,0143 ± 0,003 de la ec. 61 de 1307.3536. Se da el efecto de M_t ± 0,6 GeV.

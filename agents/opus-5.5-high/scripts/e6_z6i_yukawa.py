@@ -58,8 +58,7 @@ class Orders:
         y = 6 * q @ f - 4 * lab[:, 0] - 2 * lab[:, 1] - 3 * lab[:, 2]
         self.lab, self.y, self.s = lab, y, s
         r0 = np.round(2 * s["r"][:, 0]).astype(int)
-        self.kind = r0
-        basis = st.zi.dot  # noqa: F841
+        self.type = 2                                          # 1: contact terms count too
         from e6_z6i_scan import euclid, proj, space
         b14 = euclid(proj(space(m.row["case"]).b))
         qi = 216 * q @ b14.T
@@ -78,6 +77,7 @@ class Orders:
         rng = np.random.default_rng(1)
         self.w = rng.integers(1, 2**40, 14)
         self.w5 = rng.integers(1, 2**40, 9)
+        self.hd, self.walks = self.D @ self.w5, {}
         F, S = r0 == sign, r0 == 0
         self.f = {k: self.pick(F, *v) for k, v in FERMIONS.items()}
         self.b = {k: self.pick(S, *v) for k, v in SCALARS.items()}
@@ -135,6 +135,25 @@ class Orders:
                 out.append((t, v))
         return out
 
+    def lowest(self, fields, higgs, top=3, kind=2):
+        """The order of `order`, without the list of terms."""
+        g = self.key(-self.G[[*fields, *higgs]].sum(0))
+        d = int(self.D[[*fields, *higgs]].sum(0) @ self.w5)
+        for n in range(0 if higgs else 1, top + 1):
+            m = n + len(higgs) - 1
+            for v in self.table(n).get(g, ()):
+                h = -d - sum(int(self.hd[i]) for i in v)
+                if kind == 1 and m >= 2 and h in self.reach[m - 2]:
+                    return n
+                if h not in self.reach[m]:
+                    continue
+                key = h, *higgs, *v
+                if key not in self.walks:
+                    self.walks[key] = self.allowed(fields, [*higgs, *v]) == 2
+                if self.walks[key]:
+                    return n
+        return None
+
     def order(self, fields, higgs, top=3, kind=2):
         """(lowest order with a term of at least this type, its terms), or (None, [])."""
         for n in range(0 if higgs else 1, top + 1):
@@ -179,7 +198,7 @@ def cost(o, has, rows, cols, higgs, top):
     m = np.full((len(rows), len(cols)), NO)
     for i, x in enumerate(rows):
         for j, y in enumerate(cols):
-            n = o.order((x, y), higgs, top)[0]
+            n = o.lowest((x, y), higgs, top, o.type)
             m[i, j] = n if n is not None else top + 1 if has((x, y), higgs) else NO
     return m
 

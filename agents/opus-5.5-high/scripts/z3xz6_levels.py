@@ -108,6 +108,8 @@ def main(case, count, seed, log, *more):
             stat["N > 1"] += 1
             continue
         stat["models"] += 1
+        if stat["models"] % 100 == 0:
+            zx.free_memory()
         r, neutral = m.vectors()
         q, n = m.net()
         assert zx.gs(case, q, n) < 1e-6

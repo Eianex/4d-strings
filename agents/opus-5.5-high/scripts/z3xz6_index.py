@@ -218,6 +218,14 @@ class Model:
         return out
 
 
+def free_memory():
+    """Empty the point caches of e6_z6i_index (they grow with every new shift)."""
+    zi.EXCHANGE.clear()
+    for x in vars(zi).values():
+        if isinstance(x, zi.Coset):
+            x.cache.clear()
+
+
 def zero_points(mod, k, a=3):
     """Points of the coset of sector(a, k) with p = 0 (the scan code only lists norms 1 and 2)."""
     kind = {3: "3", 2: "2"}[a]

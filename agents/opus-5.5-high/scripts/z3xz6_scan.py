@@ -110,6 +110,8 @@ def main(case, count, seed, log, *more):
                 continue
             stat["left-trivial element, N = 1"] += 1
         stat["models"] += 1
+        if stat["models"] % 100 == 0:
+            zx.free_memory()
         r, neutral, res = study(m, lat, fv)
         if neutral > 1e-6:
             stat["with extra neutral vectors"] += 1

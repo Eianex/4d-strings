@@ -39,6 +39,10 @@ def study(key):
 
 
 def case(key):
+    if key.isdigit():                                                  # one of the 78 contents: order and torsion of a2cubed_check.jsonl
+        r = next(r for r in map(json.loads, open(DATA / "a2cubed_check.jsonl", encoding="utf8")) if r["row"] == int(key))
+        k = next(x for x in r["models"] if x["difference with the author's index, all charges"] == 0)
+        return sc.Case(int(key), k["order"], k["torsion"]), None
     _, s = study(key)
     old = cm.models
     cm.models = lambda *a: iter([(0, 0, s.mod, s.fr)])                # the scan builds its model through this one call

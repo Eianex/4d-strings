@@ -110,7 +110,7 @@ def main(key, out, draws, seconds=20, p=2, kf=0, only="", mu="protected"):
     good, rng, t0 = [], np.random.default_rng(1), time.time()
     for chi in c.characters(p):
         for x, h, el in c.light(chi, p):
-            if (h or el) and not (p == 3 and tuple(x) > tuple(-x % 3)) and (p == 2 or (h and el == h)):
+            if (h or el) and not (p == 3 and tuple(x) > tuple(-x % 3)) and (p == 2 or (h and el)):
                 good.append((x, h, el))
     rng.shuffle(good)
     print("symmetries", len(good), f"{time.time() - t0:.0f} s", flush=True)

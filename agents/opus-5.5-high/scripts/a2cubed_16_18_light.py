@@ -64,7 +64,7 @@ def null_and_sv(cl, size, extra=None):
     return vec, sv
 
 
-def run(c, x, w, n, comps, k, hu=None):
+def run(c, x, w, n, comps, k, hu=None, size=None):
     f = ru.Finder(c, comps, 3 if k <= 6 else 4)
     lg = {o: ru.legs(c, o) for o in OPS if all(c.by.get(r) for r, _ in ru.OPS[o])}
     tab = {o: collect(c, f, x, w, n, lg[o], k, (lambda t: t[0] >= t[1]) if o == "L L e" else (lambda t: t[0] > t[1]) if o == "W3 W3" else (lambda t: False)) for o in lg}
@@ -124,6 +124,12 @@ def run(c, x, w, n, comps, k, hu=None):
                 Y["lepton"][g, e] += y * lt["e"][e][q] * (lt["L"][g][i] * lt["Hd"][0][j] - lt["L"][g][j] * lt["Hd"][0][i])
         return lt, sv, {o: li.svals(m) for o, m in Y.items()}, Y
 
+    if size is not None:                                               # vevs of a vacuum, units 1/sqrt(alpha')
+        rows = [at({o: li.coefficients(t, np.random.default_rng(100 + s), size) for o, t in tab.items()}, mp.mpf(1)) for s in range(7)]
+        med = lambda f: [float(f"{z:.1e}") for z in np.median([[float(y) for y in f(r)] for r in rows], 0)]  # noqa: E731
+        res["masses, medians"] = {o: med(lambda r, o=o: r[1][o]) for o in rows[0][1]}
+        res["Yukawas, medians"] = {o: med(lambda r, o=o: r[2][o]) for o in rows[0][2]}
+        return res
     co = {o: li.coefficients(t, rng) for o, t in tab.items()}
     one, two = at(co, mp.mpf("1e-4")), at(co, mp.mpf("2e-4"))
     res["orders of the masses"] = {o: li.slope(one[1][o], two[1][o]) for o in one[1]}

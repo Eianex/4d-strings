@@ -155,10 +155,10 @@ def main(i):
         print("cut", cut, "levels below 0", abs(lev[:3]).max(), "\nD_i (orthonormal)\n",
               E.round(4), "\nmassless part\n", (lev[3] @ eu).round(3))
     deg = ve.degeneracies(vac.total, np.arange(1.5, 3.3, .2))
-    I = [ve.integral(vac.total, deg, *n) for n in ((6, 9, 2.), (8, 12, 2.5))]
-    print("N_b - N_f", deg[0], "I", I, "V/M_s^4", [-x / (2 * (2 * np.pi)**4) for x, _ in I])
+    vals = [ve.integral(vac.total, deg, *n) for n in ((6, 9, 2.), (8, 12, 2.5))]
+    print("N_b - N_f", deg[0], "I", vals, "V/M_s^4", [-x / (2 * (2 * np.pi)**4) for x, _ in vals])
     with open(TMP / f"pole{i}.pkl", "wb") as f:
-        pickle.dump({"D": E, "massless": lev[3] @ eu, "I": I, "deg": deg}, f)
+        pickle.dump({"D": E, "massless": lev[3] @ eu, "I": vals, "deg": deg}, f)
 
 
 if __name__ == "__main__":

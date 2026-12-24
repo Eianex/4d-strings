@@ -149,7 +149,7 @@ class Setup:
 # -------------------------------------------------------------------------------- right movers
 
 def right_terms(S, r, ps):
-    """[(matrix over the exponentials ps, r', w)] of the ghost-0 vertices of (H-momentum r = N + a v,
+    """[(matrix over the exponentials ps, r', w)] of the ghost-0 vertices of (H-momentum r = N + a v
     p' in ps, degenerate states of one coset); the sum of the matrices is the identity."""
     out, n = [], len(ps)
     for i in range(3):

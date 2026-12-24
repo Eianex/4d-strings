@@ -2,6 +2,8 @@
 
 `opus-5.5-high`, tarea a2cubed-check, 2026-12-24. Se comprueba `local-a2cubed` @ 6e431967. Los R-ID son propuestas.
 
+> **Nota de integración, 24 de diciembre de 2026.** Al repetirlo, `a2cubed_check_all.py` imprime «confirmed 70 of 78». No es una discrepancia: su comparación rápida usa la tabla impresa del autor, en la que los pares que se cancelan en un índice pueden faltar (filas 27, 36, 37, 42, 50, 55, 61 y 67). La prueba que decide es `a2cubed_check_compare.py`, carga a carga: diferencia 0 en los 78. Los contenidos repetidos son iguales a los guardados.
+
 ## Resultado
 
 **La noticia se sostiene.** Los 78 modelos pasan con un programa mío, sin el índice ni el motor del autor: tres familias netas y nada más,

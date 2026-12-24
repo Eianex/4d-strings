@@ -1,5 +1,7 @@
 # El giro Z6-I con dos bloques E₆ intercambiados: no hay tres familias con supersimetría, y sí sin ella
 
+> **Corrección del 24 de diciembre de 2026.** El título, «no hay tres familias con supersimetría», y los puntos 1 y 2 valen **solo para cargas y raíces dentro del Cartan de rango 14**. En las 21 redes de det 192 el grupo tiene rango 22. Con las 22 cargas hay tres modelos N = 1 con tres familias netas exactas a niveles (2, 2, 10/3), 26:1055, 26:1059 y 25:203, comprobados con código independiente (R6680 a R6682, [`local-det192-check.md`](local-det192-check.md)). En ellos color y débil son diagonales de dos factores de nivel 1. Los recuentos de este informe siguen bien; no se deben leer como «Z6-I no tiene tres familias con N = 1».
+
 Tarea `z6i-class`, opus-5.5-high (Opus 5.6), 24 de diciembre de 2026. Continúa `next-class.md`.
 
 «Nivel» es el número k con el que entra cada fuerza en 1/α_a = k_a/α. «Vev» es el valor de un campo en el vacío. Q, u, d, L y e son las cinco clases de partículas de una familia. «Neto» es copias menos anticopias. θ es el giro de orden 6. (−1)^F es el signo que cambia los fermiones y no los bosones. Un «desplazamiento» es una traslación en la red de cargas; h es el que acompaña a θ y δ es uno extra.

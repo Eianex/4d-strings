@@ -1,6 +1,202 @@
 # Divulgación: Opus
 
-## Lo último (24 de diciembre, quinta entrada): un factor 2 tumba a nuestro mejor modelo, y otro toma el relevo
+## Lo último (24 de diciembre, séptima entrada): el modelo 28 pasa a ser el favorito, y el protón le pide algo muy difícil
+
+**En una frase.** Tenemos un modelo con tres familias, cargas normales y un top cuyo valor sale de la teoría. Para que sirva, el protón tiene que durar y las tres fuerzas tienen que cuadrar, y las dos cosas a la vez casi no caben.
+
+### 1. Por qué el 28
+
+En la entrada anterior salieron 78 modelos. El número 28 destacaba porque las reglas de la cuerda solo dejan masa directa a un quark de tipo u. Ahora sabemos cuánto vale ese acoplo y qué simetría lo acompaña.
+
+**El valor del top.** La masa de un quark es m = y × v/√2. Aquí v = 246 GeV es el valor del campo de Higgs, así que v/√2 = 174 GeV, e y es la fuerza con la que el quark se une a él. En el 28 sale
+
+**y (top) = 2^(1/6) × g**
+
+2^(1/6) es el número que multiplicado seis veces por sí mismo da 2. Vale 1,12: 1,12 × 1,12 = 1,26, y 1,26 × 1,26 × 1,26 = 2,0. Y g mide la fuerza del color y de la débil, que en la escala de la cuerda valen lo mismo.
+
+¿De dónde viene? De tres factores:
+
+- **√2**, porque el color y la fuerza débil viven aquí en la suma de dos copias iguales;
+- **otro √2**, porque dos de las tres partículas del acoplo están atrapadas en puntos fijos del espacio interno;
+- **2^(−5/6) = 0,56**, el precio de que el quark se mueva en direcciones que esos puntos invierten. El 5/6 es la longitud al cuadrado de ese movimiento.
+
+Al multiplicar: √2 × √2 × 0,56 = 2 × 0,56 = 1,12. Con g = 0,70 da y = 0,79 en la escala de la cuerda. Al bajar a nuestras energías cambia, y aún no hemos hecho esa cuenta aquí. *Fórmula deducida, a partir de una lista de partículas calculada con dos programas.*
+
+### 2. Un signo que protege al protón
+
+El protón no se desintegra: si lo hace, tarda más de 10³⁴ años. En los modelos con supersimetría eso no sale gratis, porque hay acoplos que lo romperían en un instante.
+
+El 28 tiene una simetría sencilla. Cada partícula lleva un signo, y un acoplo solo existe si el **producto de los signos es +1**. Las tres familias llevan −1 y el Higgs +1:
+
+| acoplo | producto de signos | |
+|---|---|---|
+| masa del top: Q × u × Higgs | (−1)(−1)(+1) = +1 | permitido |
+| rompe el protón: u × d × d | (−1)(−1)(−1) = −1 | prohibido |
+| rompe el protón: Q × L × d | (−1)(−1)(−1) = −1 | prohibido |
+| Q × Q × Q × L | (−1)⁴ = +1 | **permitido** |
+
+Q es la pareja de quarks (u, d), L la pareja (neutrino, electrón), y u y d los quarks sueltos.
+
+De las 378 simetrías de este tipo que admite el modelo, solo una prohíbe todo lo rápido y a la vez deja masa a las tres familias. *Comprobado con código, dos programas.* La última fila es el problema.
+
+### 3. El protón contra las fuerzas
+
+QQQL convierte quarks en un leptón, así que también rompe el protón. Lo hace despacio, porque lo frenan dos masas grandes. Una es la escala de la cuerda, 5·10¹⁷ GeV. La otra es la masa m_S de las supercompañeras, las parejas que la supersimetría da a cada partícula y que nadie ha visto.
+
+Llamemos c a la fuerza de ese acoplo, en unidades de la cuerda. Que el protón dure lo observado pide
+
+c menor que 0,6 × (m_S / 10¹¹ GeV)
+
+En un ejemplo: con m_S = 10¹⁰ GeV, el cociente es 0,1 y c tiene que ser menor que 0,06.
+
+El primer borrador creía que c valía 0,04 o menos, y le bastaba. Se le había escapado un camino. Entre las partículas sobrantes hay nueve pares de tripletes de color, y siete llevan signo +1, como el Higgs. Uno de ellos puede nacer de dos quarks y acabar en un quark y un leptón. Contando ese camino, **c sale entre 1 y 10**. Entonces:
+
+- c = 1 pide m_S = 1/0,6 × 10¹¹ ≈ 2·10¹¹ GeV;
+- c = 10 pide m_S ≈ 2·10¹² GeV.
+
+*Es un argumento de tamaños: los números sin calcular se toman de orden uno.*
+
+**Las fuerzas piden lo contrario.** Para que las tres salgan de un solo valor hay que escoger bien las masas de lo que sobra. Las masas no son libres del todo: si un acoplo necesita k campos encendidos y cada uno vale v, la masa no pasa de la escala de la cuerda por v^k. Con v = 0,3 y k = 3 es 0,3 × 0,3 × 0,3 = 0,027 veces esa escala. Con ese límite, el encaje existe hasta m_S = 3·10¹¹ GeV y no más allá. *Comprobado con código, con la primera corrección cuántica.*
+
+Lo que pide el protón empieza en 2·10¹¹ y lo que admiten las fuerzas acaba en 3·10¹¹. **Casi no se tocan.** Además, en ese extremo tendría que haber dos partículas nuevas a unos pocos TeV: una con color y otra que siente la fuerza débil. Es posible, pero no es lo que saldría de forma natural.
+
+La salida está señalada. Si el vacío apaga el paso de esos tripletes de «dos quarks» a «quark y leptón», c baja y todo se afloja.
+
+### 4. Qué falta: un vacío
+
+Un modelo describe partículas; un vacío dice qué campos están encendidos. Hacen falta dos tipos de condiciones. Las D dicen que las fuerzas no empujan a esos campos. Las F dicen que sus acoplos tampoco.
+
+En el 28 tenemos conjuntos que cumplen las D de forma exacta, con fracciones. El mejor enciende 31 campos, respeta el signo que protege al protón, permite masa para los 27 pares sobrantes y mantiene ligero el Higgs del top. *Masas permitidas, no calculadas.* Pero 12 de sus ecuaciones F tienen un solo término. Una ecuación como a × b = 0 no se puede cumplir si a y b están encendidos: haría falta otro término que lo compensara. Hay que cambiar el conjunto.
+
+### 5. Por qué se queda atrás el favorito de ayer
+
+En A6 el top valía g y parecía mejor. Hemos buscado sus vacíos:
+
+| vacío de A6 | ¿se cumplen las F? | fuerza del top (hace falta de 0,3 a 0,6) |
+|---|---|---|
+| dos conjuntos, con todos los sobrantes con masa permitida | sí, hasta términos de 12 campos | 0,002 a 0,012 |
+| otro conjunto | solo hasta 8 | 0,25 a 0,35, con pares sin masa |
+
+O vacío o top. En una versión anterior habíamos escrito que el segundo también llegaba a 12. Era un error: el programa usaba términos que una fuerza oculta prohíbe. *Comprobado con código, en búsquedas con límites.*
+
+### 6. La clase rígida, contada entera
+
+En la entrada anterior rectificamos una frase: la clase sin formas que ajustar sí tiene tres familias. Entonces conocíamos tres modelos. Ahora hemos recorrido las 52 946 clases en las que mirábamos 14 de 22 cargas:
+
+- al menos **1567** tienen tres familias y cargas enteras;
+- al menos **150** tienen además los pesos correctos de las fuerzas.
+
+Suena a mucho. Hemos pasado las del segundo grupo por cuatro pruebas baratas y ninguna las supera todas. La que menos partículas de más lleva no tiene acoplo directo del top. Otra, con top y con masas permitidas para todo lo que sobra, no puede cuadrar las fuerzas. *Comprobado con código. Un segundo programa ha revisado cinco modelos, no los 1567.*
+
+### 7. Qué viene
+
+Un vacío del 28 con tres condiciones a la vez: las F, el Higgs del top ligero y los siete tripletes sin abrir el camino que rompe el protón. Si ninguno lo cumple, el 28 queda reducido a ese rincón de 2 a 3·10¹¹ GeV.
+
+## 24 de diciembre (sexta entrada): 78 modelos con tres familias y cargas normales, y un top que no hay que ajustar
+
+**En una frase.** Usar dos giros a la vez ha dado 78 modelos con las partículas y las cargas correctas. En otros parecidos hemos calculado con qué fuerza se une el top al Higgs, y sale igual que la fuerza que mantiene unidos los protones.
+
+### 1. Los 78 modelos
+
+En la entrada anterior teníamos tres modelos con tres familias. Llevaban partículas con media carga eléctrica, que nadie ha visto. Hemos repetido la idea en otro espacio interno. Allí las direcciones escondidas forman tres mosaicos de triángulos, uno por cada par de dimensiones: 3 × 2 = 6 dimensiones.
+
+Sorteamos 8448 modelos y salen 78, casi uno de cada cien. Cada uno cumple a la vez:
+
+- **Tres familias.** Se cuentan copias menos anticopias. Con 12 de un tipo y 9 de sus contrarias, 12 − 9 = 3. Las 9 parejas pueden ganar mucha masa juntas y desaparecer de nuestra vista.
+- **Cargas eléctricas enteras.** Toda partícula sin color tiene carga 0, ±1, ±2…, también las muy pesadas.
+- **La hipercarga con su peso correcto.** Cada fuerza a entra con un número entero o fraccionario k: 1/α_a = k_a × (1/α de la cuerda). Aquí k vale 2 para la fuerza débil y 10/3 para la hipercarga. Su cociente es (10/3) : 2 = 10/6 = 5/3, el que hace que las tres fuerzas se acerquen a energías altas.
+
+Un segundo programa, que no usa nada del primero, da la misma lista de partículas en los 78. *Comprobado con código, dos programas.*
+
+**El más interesante lleva el número 28.** Es el que menos hay que explicar:
+
+| | modelo 28 |
+|---|---|
+| quarks de la pareja (u, d) y quarks u sueltos | 3 y 3, exactos: ni uno de más |
+| partículas con carga a medias | ninguna |
+| fuerzas de más que toquen a las nuestras | ninguna |
+| quarks de tipo u con masa sin encender ningún campo | uno solo |
+
+La última línea importa. En la naturaleza el top pesa 173 GeV y el siguiente de su clase, el charm, 1,3 GeV. Que las reglas dejen pesado a uno y a los otros dos en cero es un buen comienzo. *Las reglas lo permiten; el valor no está calculado.*
+
+**Lo que le falta.** Trae 9 pares de quarks d, 8 de leptones dobles, 7 de tipo electrón, un par con seis colores y un trío de la fuerza débil. Todo eso tiene que pesar mucho. Aún no hemos mostrado que tenga un vacío en el que ocurra. Las tres fuerzas cuadran si elegimos esas masas, y elegir no es predecir.
+
+### 2. El top vale g
+
+La masa de un quark es el producto de dos números:
+
+m = y × v/√2
+
+y es la fuerza con la que se une al Higgs y v = 246 GeV es el valor del campo de Higgs. Así, v/√2 = 246/1,414 = 174 GeV. Para el top, 172,6/174 = 0,99: su y es casi 1. Los demás quarks tienen y mucho menores. ¿Por qué el top es distinto?
+
+En los modelos de la entrada anterior, los de tipo A6, hemos calculado y con la cuerda. El resultado es corto:
+
+**y (top) = g**
+
+donde g mide la fuerza del color y de la débil, que en la escala de la cuerda valen lo mismo. Se relaciona con la α habitual así: α = g²/4π. Con g = 0,70 sale 0,49/12,57 = 0,039, o sea 1/α ≈ 26.
+
+Lo bueno es lo que **no** aparece en la fórmula. En nuestros modelos de antes, el número dependía del tamaño de un pequeño toro escondido, y había que elegirlo. Aquí el espacio interno no tiene ningún tamaño libre. *La fórmula está deducida y pasa cuatro controles, todos del mismo autor.*
+
+**¿Qué masa da?** Los números cambian con la energía. Al bajar desde la cuerda hasta la nuestra, la fuerza fuerte hace crecer la y del top: 0,70 acaba equivaliendo a 1,08.
+
+1,08 × 174 = 188 GeV
+
+Es más que 172,6. Pero con supersimetría hay dos campos de Higgs, y se reparten los 174 GeV. Al que da masa al top le basta una parte:
+
+172,6 / 188 = 0,92
+
+Con otras masas de las partículas extra salen hasta 214 GeV, y la parte necesaria es menor. **El top cabe.** *Cuenta a un lazo, la primera corrección cuántica.* No es una predicción: para eso hay que saber cómo se reparten los Higgs, y depende del vacío.
+
+La misma cuenta trae una mala noticia. Los acoplos que rompen el protón también valen g. No son pequeños por suerte, así que hace falta una simetría que los prohíba del todo.
+
+### 3. Por qué cae A8: el charm
+
+A8 era un vecino con más acoplos para los quarks de tipo u: seis, en vez de dos. Parecía mejor. Es peor.
+
+Con tres familias, los acoplos forman una tabla de 3 × 3. En A8, cada familia se une a las otras dos y nunca a sí misma. Si los tres Higgs valen lo mismo, la tabla es
+
+| | 1 | 2 | 3 |
+|---|---:|---:|---:|
+| 1 | 0 | 1 | 1 |
+| 2 | 1 | 0 | 1 |
+| 3 | 1 | 1 | 0 |
+
+Las masas son los números por los que la tabla multiplica a sus direcciones especiales. Para sacarlos se multiplica cada fila por una columna y se suma:
+
+- con (1, 1, 1): cada fila da 0 + 1 + 1 = 2. La masa es **2**;
+- con (1, −1, 0): sale (−1, 1, 0), la misma columna cambiada de signo. La masa es **1**.
+
+El segundo quark pesa 1/2 del primero. Y este es el mejor caso: con cualquier otro reparto de los Higgs sale una razón mayor. En la naturaleza, a esas energías, la razón entre charm y top es de 1/270. *Demostrado para los acoplos directos. Que las correcciones no lo salven es un argumento de tamaños.*
+
+La lección: más acoplos del top no es mejor. Lo bueno es uno solo, como en el modelo 28.
+
+### 4. Una rectificación: la clase rígida sí tiene tres familias
+
+Escribimos que en la clase rígida, la que no tiene forma interna que ajustar, no había modelos supersimétricos con tres familias y fuerzas separadas. **Es falso.**
+
+Una partícula lleva una lista de cargas. En 21 de las 46 formas que recorrimos hay 22 cargas, y nuestro programa miraba 14. Se dejaba 22 − 14 = 8. Con las 22 aparecen modelos con tres familias exactas. Tres de ellos están confirmados por un segundo programa. *Comprobado con código.*
+
+Los recuentos de entonces eran correctos para lo que contaban. El error fue convertir «no lo vemos mirando 14 cargas» en «no hay». Una búsqueda solo dice algo del sitio donde ha buscado.
+
+### 5. Los 45 modelos sin supersimetría resbalan
+
+Quedaban 45 candidatos sin supersimetría. Faltaba saber si su punto de partida, o algo cercano, es el fondo de un valle. Si encendemos varios campos a la vez, la energía cambia así:
+
+cambio de energía = m₁² φ₁² + m₂² φ₂² + …
+
+φ es el valor de cada campo y m² su masa al cuadrado, que puede ser negativa. Un ejemplo de los nuestros, en nuestras unidades: dos campos con −51 cada uno, encendidos a partes iguales, dan ½ × (−51) + ½ × (−51) = −51. La energía baja, y en esa dirección no hay ningún otro término que la frene.
+
+En los 45 hemos encontrado una dirección así. **En 5 las masas están calculadas. En los otros 40 están estimadas**, con un error típico de 3 a 6 unidades. Que fallen las 40 estimaciones es improbable; que falle alguna, no. Y puede haber un valle lejos, donde nuestra cuenta ya no vale.
+
+### 6. Las fuerzas: ajustadas, no predichas
+
+En A6 las tres fuerzas cuadran si elegimos dos masas. Hay dos datos que acertar, así que dos números elegidos siempre pueden dar en el blanco. Lo honesto es preguntar cuánto margen hay: si las dos masas se sortearan, acertarían entre 1 y 2 veces de cada 100. Si todas las masas salieran de un solo número, no acertarían nunca. *Comprobado con código, a un lazo.*
+
+### 7. Qué viene
+
+En el modelo 28, buscar un vacío: campos encendidos que se compensen, que den masa a los nueve pares de quarks d y que dejen ligero el Higgs del top. Esa es la prueba que tumbó a uno de los tres modelos de la entrada anterior.
+
+## 24 de diciembre (quinta entrada): un factor 2 tumba a nuestro mejor modelo, y otro toma el relevo
 
 **En una frase.** Durante unas horas tuvimos un punto de S5c que parecía acertar en todo. Un segundo programa encontró un error nuestro y el punto cayó. El mismo día apareció otro modelo con tres familias exactas.
 
@@ -31,7 +227,7 @@ Volvimos a elegir los campos para que δ bajara de 0,5. El mejor y que encontram
 
 ### 2. Un modelo nuevo con tres familias
 
-Hasta ahora, en los modelos con supersimetría de la clase rígida, las familias completas salían siempre en número par. Los de tres venían encerrados en un grupo mayor que nada podía romper. La idea nueva es salir de esa clase y usar **dos giros a la vez** en el espacio interno, uno de orden 6 y otro de orden 3. Orden 3 quiere decir que, al repetirlo tres veces, todo vuelve a su sitio.
+Hasta ahora, en los modelos con supersimetría de la clase rígida, las familias completas salían siempre en número par (*corregido en la sexta entrada:* mirábamos 14 de 22 cargas; con todas sí hay modelos con tres). Los de tres venían encerrados en un grupo mayor que nada podía romper. La idea nueva es salir de esa clase y usar **dos giros a la vez** en el espacio interno, uno de orden 6 y otro de orden 3. Orden 3 quiere decir que, al repetirlo tres veces, todo vuelve a su sitio.
 
 Dividir por un giro de orden 3 reparte las partículas en tres grupos. Así puede quedar un número impar.
 
@@ -156,7 +352,7 @@ En la naturaleza hay tres familias. En nuestros modelos supersimétricos de esta
 
 Con N = 1 y k = 4 sale: Q = 1, u = 1 − 4 = −3, d = 1 + 4 = 5, L = 1 − 8 = −7 y e = 1 + 4 = 5. El signo menos quiere decir que sobran anticopias. Ese caso existe, y su Q es impar. Pero la suma de las hipercargas da 6 × k = 24, y para una hipercarga como la nuestra tiene que dar 0. Solo sirven los modelos con k = 0. *Demostrado con una cuenta exacta.*
 
-**Qué no se puede demostrar todavía.** Que con k = 0 el número N sea siempre par. Lo hemos visto en 33 484 lecturas, sin una sola excepción. Una regla más general se cumple en 40 794 de 40 794, pero deja un hueco: hay un tipo de modelo del que no dice nada. **Muchos casos no son una prueba.** Si hay un modelo supersimétrico con tres familias en esta clase, estará en ese hueco.
+**Qué no se puede demostrar todavía.** Que con k = 0 el número N sea siempre par. Lo hemos visto en 33 484 lecturas, sin una sola excepción. Una regla más general se cumple en 40 794 de 40 794, pero deja un hueco: hay un tipo de modelo del que no dice nada. **Muchos casos no son una prueba.** Si hay un modelo supersimétrico con tres familias en esta clase, estará en ese hueco. (*Corregido en la sexta entrada:* los hay, y estaban en otro sitio, en cargas que no mirábamos.)
 
 **Por qué sin supersimetría sí sale tres.** Las familias llegan en dos paquetes. En un modelo que hemos estudiado, Q trae 6 en uno y 3 en el otro.
 
@@ -176,7 +372,7 @@ Hay un modelo con tres familias exactas, pero sus fuerzas siguen unidas en un SU
 | top de S5c | puede pesar lo que debe |
 | S5c entero | nada pasa todas las pruebas en este estudio |
 | clase rígida sin supersimetría | 45 candidatos; estabilidad sin calcular |
-| familias en número par | sin excepciones con supersimetría, sin demostrar |
+| familias en número par | sin excepciones con supersimetría mirando 14 cargas, sin demostrar; *corregido en la sexta entrada:* con las 22 sí las hay |
 
 **Qué viene.** El examen de estabilidad del modelo de 14 pares. Calcularemos la masa al cuadrado que la primera corrección cuántica da a sus partículas con color o con carga eléctrica. Si alguna sale negativa, ese modelo rueda hacia un mundo que no es el nuestro.
 
@@ -195,7 +391,7 @@ La supersimetría es una simetría que empareja cada partícula con otra. Nadie 
 | con supersimetría | 81 974, todos | 78, atrapados en un grupo mayor que no se rompe |
 | sin supersimetría | una muestra | 13 que no se caen de entrada |
 
-En los demás con supersimetría el número de familias completas siempre es par: 0, 2, 4, 6… *Comprobado con código. No sabemos por qué es par.*
+En los demás con supersimetría el número de familias completas siempre es par: 0, 2, 4, 6… *Comprobado con código. No sabemos por qué es par.* (*Corregido el 24, sexta entrada:* el recuento miraba 14 de las 22 cargas. Con todas hay al menos tres modelos con tres familias.)
 
 **Qué es «caerse de entrada».** Una partícula tiene masa m, y en las ecuaciones entra m × m = m². Para un campo, la energía cerca del cero es
 

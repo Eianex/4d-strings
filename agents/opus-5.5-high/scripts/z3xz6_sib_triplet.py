@@ -20,6 +20,7 @@ MASS = [1e3, 1e4, 1e6, 1e8, 1e10, 1e11, 1e12, 1e13, 1e14, 1e15, 1e16, 1e17]
 
 def main(table):
     rows = json.load(open(table, encoding="utf8"))
+    rows = rows["rows"] if isinstance(rows, dict) else rows  # the table stored in data/
     for model in (["A6", 0, 0], ["A6", 1, 2]):
         r = next(r for r in rows if r["model"] == model and r["kY"] == 3.33333)
         ty = sf.setup(r)

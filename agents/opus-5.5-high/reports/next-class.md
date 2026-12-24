@@ -1,5 +1,7 @@
 # Qué clase viene después de S5c: el giro Z6-I con dos bloques E₆ intercambiados
 
+> **Corrección del 24 de diciembre de 2026.** La sección 4.1 y la condición 4 valen para un grupo de giros con **un solo generador**. Con dos, la adjunta puede desaparecer: hace falta que todos los elementos que intercambian giren ese plano 180° y que ninguno de los que no intercambian lo mueva (R6420 a R6423, [`local-adjoint-theorem.md`](local-adjoint-theorem.md)). Z6-II con un segundo generador no queda descartado.
+
 Tarea `next-class`, opus-5.5-high (Opus 5.6), 23 de diciembre de 2026. Es un balance de R6000 a R6163 para diseñar el siguiente modelo.
 
 «Vev» es el valor de un campo en el vacío. «Orden n» es un acoplo con n vevs. «Par» es una pareja de partículas de más que podría pesar sola. «Nivel» es el número k con el que entra cada fuerza en 1/α_a = k_a/α; el color y la débil de todos nuestros candidatos tienen nivel 2. m_S es la masa común de las superpartículas. θ es el giro de orden 6.

@@ -147,7 +147,7 @@ def present(mo, extra, r):
 class Program:
     """Mixed-integer program for A: no term of W or dW, D = 0, masses by matching."""
 
-    def __init__(self, mo, bad, tables, need, big=300.0, eps=0.02):
+    def __init__(self, mo, bad, tables, need, big=300.0, eps=0.02, clash=True):
         self.mo, self.n = mo, len(mo.ids)
         self.tables, self.need = tables, need
         self.sup = {}
@@ -164,7 +164,7 @@ class Program:
         for b in bad:
             self.add({i: 1 for i in b}, -np.inf, len(b) - 1)
         pos = {f: i for i, f in enumerate(mo.ids.tolist())}
-        for i, j in mo.m.x.clash:
+        for i, j in mo.m.x.clash if clash else ():
             if i in pos and j in pos:
                 self.add({pos[i]: 1, pos[j]: 1}, -np.inf, 1)
         q, t = mo.m.x.system(mo.ids.tolist())
@@ -242,9 +242,13 @@ class Program:
                         self.add({v: 1, a: -1}, -np.inf, 0)
                     self.add({v: 1} | {a: -1 for a in x}, 1 - len(x), np.inf)
                 w.append(self.sup_f[x])
-            for v in w:
-                if w.count(v) == 1:
-                    self.add({v: 1} | {k: -1 for k in w if k != v}, -np.inf, 0)
+            # the partner has at most one field more: a balance that small vevs can satisfy
+            deg = [len(m) for _, m in sup]
+            for a, (v, d) in enumerate(zip(w, deg, strict=True)):
+                near = {k for b, (k, g) in enumerate(zip(w, deg, strict=True))
+                        if b != a and g <= d + 1}
+                if v not in near:
+                    self.add({v: 1} | {k: -1 for k in near}, -np.inf, 0)
             if count:
                 y = self.size
                 self.size += 1
@@ -333,6 +337,31 @@ def derivatives(mo, kmax):
     return out
 
 
+def two_circuits(der, full, n):
+    """All pairs of F equations with two terms each that fix the same ratio of monomials, as
+    (supports on, other supports of the two equations)."""
+    def can(x, i):
+        return i not in x and not any(f <= x for f in full)
+
+    g, terms = defaultdict(list), {}
+    for i, t in der.items():
+        t = sorted({(tuple(sorted(x)), m) for x, m in t if can(x, i)})
+        terms[i] = {(frozenset(x), len(m)) for x, m in t}
+        for (x, m), (y, k) in itertools.combinations(t, 2):
+            u = frozenset(x) | frozenset(y)
+            if can(u, i) and abs(len(m) - len(k)) < 2:
+                d = np.bincount(m, minlength=n) - np.bincount(k, minlength=n)
+                d = tuple((d // max(np.gcd.reduce(d), 1)).tolist())
+                g[max(d, tuple(-a for a in d))].append((i, frozenset(x), frozenset(y), u,
+                                                              min(len(m), len(k)) + 1))
+    for v in g.values():
+        for a, b in itertools.combinations(v, 2):
+            u = a[3] | b[3]
+            if a[0] != b[0] and can(u, a[0]) and can(u, b[0]):
+                on = {a[1], a[2], b[1], b[2]}
+                yield on, {x for t in (a, b) for x, d in terms[t[0]] if d <= t[4]} - on
+
+
 def circuit(der, on):
     """(supports on, supports off) of a dependent set of F equations (outside A), or None. An equation with
     two terms fixes the ratio of two monomials: dependent ratios have no solution for generic
@@ -344,11 +373,13 @@ def circuit(der, on):
         rows = {(x, m) for x, m in sup if x <= s}
         if i in s or not rows:
             continue
+        low = min(len(m) for _, m in rows) + 1            # leading terms only
+        rows = {(x, m) for x, m in rows if len(m) <= low}
         v = np.zeros((len(rows), len(on)), int)
         for r, (_, m) in enumerate(sorted(rows, key=lambda y: y[1])):
             for a in m:
                 v[r, pos[a]] += 1
-        eq.append((v[1:] - v[0], [x for x, _ in rows], {x for x, _ in sup if not x <= s}))
+        eq.append((v[1:] - v[0], [x for x, _ in rows], {x for x, m in sup if not x <= s and len(m) <= low}))
     if not eq or _rank([t[0] for t in eq]) >= len(eq) and _greedy(eq) is None:
         return None
     bad = _greedy(eq) or list(range(len(eq)))
@@ -370,13 +401,18 @@ def _greedy(eq):
 
 def higgs(key, which=0, kw=9, km=8, mode="strict", limit=200, want="", total=0):
     """Largest number of massive pairs with one light Higgs pair, D = 0, only hypercharge left and
-    F = W = 0 (mode strict) or no F equation with one term (mode weak), W up to degree kw."""
+    one condition on F, W up to degree kw:
+    strict  no term of W or dW made of vevs;
+    R       no term of W made of vevs; the F equations of the other fields have two or more terms
+            of nearly equal degree, are independent and not more than the D-flat moduli;
+    weak    only: no F equation has a single leading term. Both members of a hidden doublet may be
+            on. This is necessary for F = 0 with small vevs, whatever the coefficients."""
     t0, (c, par) = time.time(), parities(key)
     e = Even(c, par[int(which)], int(kw), int(km))
     print(key, "even", len(e.ids), "clauses", len(e.bad), {t: len(v[1]) for t, v in e.tab.items()},
           e.full, round(time.time() - t0), "s", flush=True)
     strict = mode == "strict"
-    p = Program(e.mo, e.bad if strict else [], e.tab, {})
+    p = Program(e.mo, e.bad if strict else [], e.tab, {}, clash=mode != "weak")
     der = derivatives(e.mo, int(kw))
     if mode == "weak":
         p.cancel(der)
@@ -384,9 +420,12 @@ def higgs(key, which=0, kw=9, km=8, mode="strict", limit=200, want="", total=0):
         full = set()
         for k in range(3, int(kw) + 1):
             full.update(frozenset(r) for r in e.mo.find((), k).tolist())
-        for x in least(full):
+        full = least(full)
+        for x in full:
             p.add({i: 1 for i in x}, -np.inf, len(x) - 1)
         p.cancel(der, True)
+        for a, b in two_circuits(der, full, len(e.ids)):
+            p.add({p.sup_f[x]: 1 for x in a} | {p.sup_f[x]: -1 for x in b}, -np.inf, len(a) - 1)
     p.light_higgs(e.tab["H H"])
     p.add({v: 1 for v in p.of["H H"]}, 6, 6)
     for x in filter(None, want.split(";")):

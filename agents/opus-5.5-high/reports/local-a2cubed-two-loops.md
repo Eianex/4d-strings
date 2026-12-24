@@ -66,3 +66,7 @@ Nada de qué masas da un vacío (a2cubed-flat) ni de ordenar los demás modelos 
 * y_t(M_s) = 1,12 g (parcial), con g = g₂(M_s) y también con g = g_st: tan β sale de ahí, entre 1 y 50. Se recalcula el fallo.
 * Higgs, aparte: λ(m_S) en el Modelo Estándar (V = λ|H|⁴), que debe estar entre 0 y (g₂² + g_Y²)/8, y se compara con ese valor por cos²2β con el tan β anterior.
   Control: λ(1,22·10¹⁹) = −0,0143 ± 0,003 de la ec. 61 de 1307.3536. Se da el efecto de M_t ± 0,6 GeV.
+
+**Segundo añadido antes de calcular** (afirmaciones de `a2cubed-28-challenge` @ a5ea5d0a, un lazo). m_S de 10⁹ a 10¹³ GeV cada media década; g_st ≤ 1,5; d ≥ 10¹⁶ o ≥ 10¹⁵ GeV,
+sextete ≥ 2,5 TeV, triplete ≥ 1 TeV. (a) Solo dos copias ligeras, sextete y triplete, y lo demás en M_s. (b) Toda copia en M_s v^k o por debajo, con sus órdenes totales
+(d 22 para 9 copias, L 17 para 8, e 14 para 7, sextete 3, triplete 5): para cada m_S, el menor v con fallo ≤ 10⁻³; y para v = 0,2; 0,25; 0,3; 0,4, qué m_S encajan y con qué masas.

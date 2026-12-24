@@ -4,10 +4,12 @@ z3xz6-search).
 h = H + h2, H = c.b/3 (13 digits mod 3: I/3 modulo I*), h2 one of the order-2 parts; s = x.b/3 with
 3 s^2 and 6 h.s integers. Group: automorphisms of I that commute with the involution and act on the
 E6^4 lattice (e6_z6i_scan.generators, -1 included), and the two maps that only rename the second
-generator: s -> -s (right side: exchange of two planes) and s -> s + H (cyclic permutation of the three
+generator: s -> -s (right side: exchange of two planes) and s -> s + H (cyclic permutation of the
+three
 planes sends phi to phi theta^4). Glue parts of h and s are the `lift` of the nine variants.
 Orbits: exact labels under generators of the stabilisers: all the reflections that fix the point and
-random Schreier generators (at worst a class appears twice, none is lost; SEED tests it). `check`: sizes add up to the number of pairs, counted directly.
+random Schreier generators (at worst a class appears twice, none is lost; SEED tests it).
+`check`: sizes add up to the number of pairs, counted directly.
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE CASE OUT.npz [SEED]
 """
 
@@ -27,8 +29,11 @@ class Three:
     def __init__(self, sp):
         g = np.round(sp.g).astype(int)
         inv = np.linalg.inv(sp.g) * 256
-        rad = next(np.round(3 * x).astype(int) % 3 for x in inv
-                   if np.abs(3 * x - np.round(3 * x)).max() < 1e-4 and (np.round(3 * x) % 3).any())
+        rad = next(
+            np.round(3 * x).astype(int) % 3
+            for x in inv
+            if np.abs(3 * x - np.round(3 * x)).max() < 1e-4 and (np.round(3 * x) % 3).any()
+        )
         self.piv = int(np.flatnonzero(rad)[0])
         self.rad = (rad * rad[self.piv] % 3).astype(np.int32)
         keep = [i for i in range(14) if i != self.piv]
@@ -37,8 +42,9 @@ class Three:
         self.e = np.zeros((3**13, 14), np.int32)
         self.e[:, keep] = (np.arange(3**13)[:, None] // 3 ** np.arange(13)) % 3
         self.g = g
-        self.null = np.concatenate([np.einsum("ni,ij,nj->n", x, g, x) % 3 == 0
-                                    for x in np.array_split(self.e, 20)])
+        self.null = np.concatenate(
+            [np.einsum("ni,ij,nj->n", x, g, x) % 3 == 0 for x in np.array_split(self.e, 20)]
+        )
 
     def index(self, x):
         return ((x - x[..., self.piv, None] * self.rad) % 3) @ self.w
@@ -54,7 +60,8 @@ def components(n, maps):
 
 
 def schreier(gens, start, act, seed=5, words=300, keep=20):
-    """(orbit size, generators of the stabiliser of `start`); act(points, g) -> points, points = ints."""
+    """(orbit size, generators of the stabiliser of `start`); act(points, g) -> points, points =
+    ints."""
     rng = np.random.default_rng(seed)
     parent, front, order = {start: (None, None)}, np.array([start]), [start]
     while len(front):
@@ -74,7 +81,7 @@ def schreier(gens, start, act, seed=5, words=300, keep=20):
             j, i = parent[j]
             w.append(i)
         g = gi = np.eye(14, dtype=int)
-        for i in w:                                            # start . g_last ... order: first letter last
+        for i in w:  # start . g_last ... order: first letter last
             g, gi = gens[i] @ g, gi @ inv[i]
         return g, gi
 
@@ -87,7 +94,7 @@ def schreier(gens, start, act, seed=5, words=300, keep=20):
         out[m.tobytes()] = m
     out.pop(np.eye(14, dtype=int).tobytes(), None)
     out = list(out.values())
-    if len(out) > keep:                                       # random products: short generating set
+    if len(out) > keep:  # random products: short generating set
         pool = out
         out = []
         for _ in range(keep):
@@ -169,13 +176,25 @@ def classes(case, seed=5, log=print):
             num = np.bincount(lab[f])
             first = np.zeros(len(num), int)
             first[lab[f][::-1]] = pts[::-1]
-            rows += [(*c, *h2[i], *e[p], int(s) * m * size, m * size) for p, s in
-                     zip(first, num.tolist(), strict=True)]
+            rows += [
+                (*c, *h2[i], *e[p], int(s) * m * size, m * size)
+                for p, s in zip(first, num.tolist(), strict=True)
+            ]
             total += len(pts) * m * size
             del ch
             ch = None
-        log(case, "H orbit", size, "stabiliser generators", len(st), "classes so far", len(rows),
-            round(time.time() - t0), "s", flush=True)
+        log(
+            case,
+            "H orbit",
+            size,
+            "stabiliser generators",
+            len(st),
+            "classes so far",
+            len(rows),
+            round(time.time() - t0),
+            "s",
+            flush=True,
+        )
     a = np.array(rows, dtype=np.int64)
     assert a[:, 42].sum() == total
     return sp, a, total

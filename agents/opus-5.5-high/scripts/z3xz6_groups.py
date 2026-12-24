@@ -1,5 +1,7 @@
-"""Gauge groups of all the classes of z3xz6_classes.py (task z3xz6-search): the massless vectors do not
-depend on torsion and lift. Keeps the classes with a whole A2 factor of level 2, a whole A1 factor of
+"""Gauge groups of all the classes of z3xz6_classes.py (task z3xz6-search): the massless vectors
+do not
+depend on torsion and lift. Keeps the classes with a whole A2 factor of level 2, a whole A1
+factor of
 level 2 and no extra gravitino in some torsion.
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE CLASSES.npz CASE OUT.json
 """
@@ -36,8 +38,20 @@ def main(path, case, out):
             keep.append([i, name, float(neutral), len(m.extra_susy())])
         if i % 2000 == 0:
             print(i, len(keep), round(time.time() - t0), "s", flush=True)
-    print(case, "classes", len(rows), "groups", len(groups), dict(stat), "kept", len(keep),
-          "with a trivial left element", sum(k[3] > 0 for k in keep), round(time.time() - t0), "s")
+    print(
+        case,
+        "classes",
+        len(rows),
+        "groups",
+        len(groups),
+        dict(stat),
+        "kept",
+        len(keep),
+        "with a trivial left element",
+        sum(k[3] > 0 for k in keep),
+        round(time.time() - t0),
+        "s",
+    )
     print(Counter(k[1] for k in keep).most_common(40))
     with open(out, "w", encoding="utf8") as f:
         json.dump({"kept": keep, "groups": groups}, f)

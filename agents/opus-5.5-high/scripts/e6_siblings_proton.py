@@ -48,17 +48,22 @@ def coefficient(tau, mm, w0):
     return np.sqrt(width * 32 * np.pi / MP) / (1 - (mm / MP) ** 2) / w0
 
 
-def limits(running=2.5, alpha=1 / 30):
-    """[(m_S, bound on lambda' lambda'', orders at v = .1, .2, .3, bound on the coefficient of
-    Q Q Q L in units of 1 / M_string, its orders)]."""
+def bounds(m_s, running=2.5, alpha=1 / 30, m_string=M_STRING):
+    """(largest lambda' lambda'', largest coefficient of Q Q Q L in units of 1 / m_string) that the
+    proton lifetime allows for a superpartner mass m_s in GeV. Reusable for any model."""
     c = min(coefficient(*m[1:]) for m in MODES) / running
-    out = []
-    for e in range(3, 13):
-        m = 10.0**e
-        two, five = c * m**2, c * m * M_STRING * 4 * np.pi / alpha
-        out.append([m, *(y for b in (two, five) for y in (b, *(
-            max(0, int(np.ceil(np.log(b) / np.log(v)))) for v in (.1, .2, .3))))])
-    return out
+    return c * m_s**2, c * m_s * m_string * 4 * np.pi / alpha
+
+
+def orders(bound, v):
+    """Number of vevs of size v that a coefficient below ``bound`` needs."""
+    return max(0, int(np.ceil(np.log(bound) / np.log(v))))
+
+
+def limits(vevs=(.1, .2, .3)):
+    """[(m_S, bound on lambda' lambda'', its orders, bound on Q Q Q L, its orders)]."""
+    return [[10.0**k, *(y for b in bounds(10.0**k) for y in (b, *(orders(b, v) for v in vevs)))]
+            for k in range(3, 13)]
 
 
 # ------------------------------------------------------------------ step 2: D-flat kernels
@@ -187,10 +192,10 @@ class Characters:
                 for i in ok[self.flat(v[ok])] if len(ok) else ():
                     stage, rows = self.test(x[i], n)
                     exact = np.gcd.reduce([*x[i].tolist(), n]) % p != 0
-                    cnt[stage] += exact
+                    cnt[stage] += int(exact)
                     if stage == "ok":
                         new += [] if any(t) else [x[i]]
-                        got += [(x[i], np.flatnonzero(v[i]), int(self.w @ x[i]) % n, rows)] * exact
+                        got += [(x[i], np.flatnonzero(v[i]), int(self.w @ x[i]) % n, rows)] * int(exact)
             out[level], parents = (dict(cnt), got), new
             if not got:
                 break

@@ -16,9 +16,10 @@ import a2cubed_37_classes as cl
 import numpy as np
 from a2cubed_37_model import OPS, Model, Terms, memory
 
+PARITY = {"Q": 1, "u": 1, "d": 1, "L": 1, "e": 1}
 NET = {"B+L-2Y": {"Q": 0, "u": 1, "d": 2, "L": 2, "e": 0}, "baryon triality": {"Q": 0, "u": 2, "d": 1, "L": 2, "e": 2}}
 BAR = {"Q": "Qb", "u": "ub", "d": "db", "L": "H", "e": "eb"}
-HU = {"B+L-2Y": 2, "baryon triality": 1}
+HU = {"B+L-2Y": 2, "baryon triality": 1, "matter parity": 0}
 
 
 def scan(m, k=8):
@@ -50,10 +51,28 @@ def scan(m, k=8):
     return div, total, out
 
 
-def main(path, out, kmax=6):
+def parity(m):
+    """All order-2 characters with W neutral that are odd on exactly three net families."""
+    s = ck.Symmetry(m, [])
+    x = np.array(s.cls, np.int64)
+    gens = [j for j, d in enumerate(s.d) if d % 2 == 0]
+    col, w = x[:, gens].T % 2, np.array(s.w)[gens] % 2
+    out, total = [], 0
+    for g in np.ndindex(*[2] * len(gens)):
+        g = np.array(g)
+        if g @ w % 2:
+            continue
+        total += 1
+        v = g @ col % 2
+        if all((v[m.by[a]] == 1).sum() - (v[m.by.get(b, [])] == 1).sum() == 3 and (v[m.by[a]] == 0).sum() == (v[m.by.get(b, [])] == 0).sum() for a, b in BAR.items()):
+            out.append(("matter parity", v))
+    return s.d, total, out
+
+
+def main(path, out, kmax=6, which="3"):
     t0 = time.time()
     m = Model(path)
-    div, total, chis = scan(m)
+    div, total, chis = scan(m) if which == "3" else parity(m)
     print("==", path, "label lattice (0 = U(1)):", dict(Counter(div)), "characters with W neutral:", total, "| with a pattern:", dict(Counter(k for k, _ in chis)), f"[{memory()} MB, {time.time() - t0:.0f} s]", flush=True)
     seen, res = set(), []
     for kind, v in chis:
@@ -81,7 +100,7 @@ def main(path, out, kmax=6):
                 le = np.full([len(x) for x in rows], 99)
                 for t in np.ndindex(*le.shape):
                     ids = [rows[i][j] for i, j in enumerate(t)]
-                    if sum(int(v[k]) for k in ids) % 3 == 0:
+                    if sum(int(v[k]) for k in ids) % int(which) == 0:
                         le[t] = next((k for k in range(1, int(kmax) + 1) if f.find(ids, k, [w for _, w in OPS[o]], first=True)), 99)
                 rg = np.random.default_rng(3).normal(size=le.shape) * (le < 99)
                 rg = rg + rg.T if o == "W3 W3" else rg

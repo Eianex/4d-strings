@@ -29,11 +29,12 @@ class Class(td.Set):
         self.ops = [k[:-5] for k in z if k.endswith(" mask") and k != "F mask"]
         self.full = {o: (z[o + " t"].astype(int), z[o + " e"].astype(int), (z[o + " t"] < self.n).sum(1), tuple(z[o + " rows"]), z[o + " mask"]) for o in self.ops}
         c = lambda o, a: self.chi[z[f"{o} {a}"]]  # noqa: E731
-        self.hu, self.hd = np.flatnonzero(c("H L", 0) == 2), np.flatnonzero(c("H L", 1) == 1)
+        a, b, *_ = td.SECTOR[self.kind]
+        self.hu, self.hd = np.flatnonzero(c("H L", 0) == a), np.flatnonzero(c("H L", 1) == b)
         u, s, vt = np.linalg.svd(z["q"].T, full_matrices=False)
         self.r = int((s > 1e-9 * s[0]).sum())
         self.a, self.b = np.diag(s[: self.r]) @ vt[: self.r], -(u[:, : self.r].T @ z["tr"])
-        self.need = 18 - 4  # rank of the whole group minus the Standard Model
+        self.need = int(z.get("rank", 18)) - 4  # rank of the whole group minus the Standard Model
         self.eaten = int(z["eaten e pairs"])
 
     def vertex(self, rng, ban=()):
@@ -112,7 +113,6 @@ def cost(c, x, seed, limit=1e9):
         return sum(p.values()), p, r
     dec = lambda v: max(0.0, np.log10(max(v, 1e-30)))  # noqa: E731
     m = {t: np.array(v) / 1.22e18 / 1.12 for t, v in r["masses (GeV)"].items()}
-    m["e"] = np.sort(m["e"])[c.eaten :]  # eaten by the vectors of the broken hidden group
     p["without mass"] = 5.0 * sum(int((v < 1e-14).sum()) for v in m.values())
     up, dn, le = r["up"], r["down"], r["lepton"]
     p["top"] = 3 * dec(0.4 / max(up[0], 1e-30))
@@ -123,7 +123,7 @@ def cost(c, x, seed, limit=1e9):
     rt = le[0] / max(dn[0], 1e-30)
     p["tau"] = dec(rt / 10) + dec(0.1 / max(rt, 1e-30))
     p["rank 3"] = 3.0 * ((dn[2] < 1e-9) + (le[2] < 1e-9))
-    p["neutrino"] = 0.5 * dec(r.get("neutrino Yukawa", [1.0])[0] / 4e-12)
+    p["neutrino"] = 0.5 * (dec(r["seesaw (eV)"][0] / 0.5) + dec(0.03 / max(r["seesaw (eV)"][0], 1e-30))) if "seesaw (eV)" in r else 0.5 * dec(r.get("neutrino Yukawa", [1.0])[0] / 4e-12)
     p["forces"] = 4 * max(0.0, fast_forces({t: list(v) for t, v in m.items() if len(v)}) - 0.4)
     return sum(p.values()), p, r
 
@@ -147,9 +147,13 @@ def anneal(path, out, seconds, seed, name="", start=None):
     if start:  # FILE:NUMBER of a set of an earlier search (list of component numbers)
         f, i = start.rsplit(":", 1)
         on = np.isin(c.z["inv"], json.load(open(f, encoding="utf8"))[int(i)]["components"])
-        now = [v for v in (c.vertex(rng, np.flatnonzero(~on)) for _ in range(400)) if v is not None]
-        while len(now) > 8:
-            now = [v for i, v in enumerate(now) if i % 2 == 0 or (sum(w for j, w in enumerate(now) if j != i) > 0).sum() < on.sum()][: max(8, len(now) - 5)]
+        all_, now = [v for v in (c.vertex(rng, np.flatnonzero(~on)) for _ in range(300)) if v is not None], []
+        while all_:  # greedy cover of the support
+            got = sum(now) > 0 if now else np.zeros(c.n, bool)
+            v = max(all_, key=lambda v: ((v > 0) & ~got).sum())
+            if not ((v > 0) & ~got).any():
+                break
+            now.append(v)
         print("  start: vertices", len(now), "components on", int((sum(now) > 0).sum()), "of", int(on.sum()))
     while not start and not ok(sum(now)):
         now = [pool[i] for i in rng.integers(len(pool), size=2)]

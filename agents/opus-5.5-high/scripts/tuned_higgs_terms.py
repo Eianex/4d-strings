@@ -24,6 +24,8 @@ TRIALITY = {"Q": 0, "u": 2, "d": 1, "L": 2, "H": 1, "e": 2}  # baryon triality i
 
 def load(m, path, name):
     d = json.load(open(path, encoding="utf8"))
+    if name.isdigit():  # number of a set of tuned_higgs_search.py: component numbers of the same field file
+        return d[int(name)]["components"], d[int(name)]["48 pi^2 |v|^2"]
     if isinstance(d, dict):
         s = d["sets"][name]
     else:
@@ -108,6 +110,7 @@ def main(fields, sets, name, out, km, ky, kn):
     # hidden gauginos: their mass terms with the singlets, g v^* T phi (one row for each hidden root); entries (root, singlet, vev)
     ga = []
     sm = [m.a, m.b, m.a + m.b, m.w]
+    data["eaten"] = sum(int(m.ip(np.array(r), m.y3)) > 0 for r in m.d["roots"])
     hid = [np.array(r) for r in m.d["roots"] if not any((np.array(r) == s * x).all() for x in sm for s in (1, -1))]
     at = {(m.comp[k][0], tuple(m.q[k])): k for k in range(len(m.q))}
     for i, r in enumerate(hid):

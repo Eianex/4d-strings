@@ -10,6 +10,7 @@ import time
 import numpy as np
 from a2cubed_37_model import OPS, D, Model, Terms, memory
 
+SIX = {"sixb six": (("sixb", (2, 2, 0)), ("six", (0, 0, 0)))}
 EXTRA = {"N N": (("1", (0, 0, 0)), ("1", (0, 0, 0))), "L H N": (("L", (0, 0, 0)), ("H", (0, 0, 1)), ("1", (0, 0, 0)))}
 
 
@@ -17,13 +18,15 @@ def table(fields, classes, number, out, km, ky, kn, kw):
     t0, km, ky, kn, kw = time.time(), int(km), int(ky), int(kn), int(kw)
     m = Model(fields)
     c = json.load(open(classes, encoding="utf8"))["classes"][int(number)]
-    chi = c["chi"]
+    chi, parity = c["chi"], c["kind"] == "matter parity"
+    mod = 2 if parity else 3
+    hu, lep, n2 = (0, 1, 1) if parity else (2, 2, 2) if c["kind"] == "B+L-2Y" else (1, 2, 0)
     inv = [k for k in m.by["1"] if chi[k] == 0 and m.q[k].any()]
     assert len(inv) <= 63
     print("==", fields, c["kind"], "class", number, "net N", c["net N (charge 2 minus charge 1)"], len(inv), "invariant components")
     f = Terms(m, inv, (max(km, ky, kn, kw) + 1) // 2)
     pos = {k: n for n, k in enumerate(inv)}
-    data = {"inv": inv, "chi": chi, "kind": c["kind"], "q": m.q[inv].astype(float) / D, "tr": np.array(m.d["Tr q"], float) / D, "mult": [m.comp[k][0] for k in inv]}
+    data = {"inv": inv, "chi": chi, "kind": c["kind"], "q": m.q[inv].astype(float) / D, "tr": np.array(m.d["Tr q"], float) / D, "rank": m.d["rank"], "mult": [m.comp[k][0] for k in inv]}
     x, y = [], []
     for n in range(3, kw + 1):
         ts = f.find([], n)
@@ -36,7 +39,7 @@ def table(fields, classes, number, out, km, ky, kn, kw):
                 y.append(sum(1 << j for j in set(r)))
         print(f"  W degree {n}: {len(ts)} terms [{memory()} MB, {time.time() - t0:.0f} s]", flush=True)
     data["F x"], data["F mask"] = np.array(x, np.int8), np.array(y, np.int64)
-    for o, legs in {**OPS, **EXTRA}.items():
+    for o, legs in {**OPS, **SIX, **EXTRA}.items():
         if not all(m.by.get(n) for n, _ in legs):
             continue
         k1 = kn if "N" in o.split() else ky if len(legs) == 3 else km
@@ -44,9 +47,9 @@ def table(fields, classes, number, out, km, ky, kn, kw):
         t, e = [], []
         for z in np.ndindex(*[len(r) for r in rows]):
             ids = [rows[a][i] for a, i in enumerate(z)]
-            if sum(chi[k] for k in ids) % 3 or (o in ("L L e", "W3 W3", "N N") and z[0] >= z[1] + (o == "W3 W3")):
+            if sum(chi[k] for k in ids) % mod or (o in ("L L e", "W3 W3", "N N") and z[0] >= z[1] + (o == "W3 W3")):
                 continue
-            if o == "N N" and not chi[ids[0]] or o == "L H N" and not (chi[ids[2]] == 2 and chi[ids[0]] == 2 and chi[ids[1]] == 2):
+            if o == "N N" and not chi[ids[0]] or o == "L H N" and not (chi[ids[2]] == n2 and chi[ids[0]] == lep and chi[ids[1]] == hu):
                 continue
             for k in range(max(0, 3 - len(ids)), k1 + 1):
                 for s in f.find(ids, k, w):

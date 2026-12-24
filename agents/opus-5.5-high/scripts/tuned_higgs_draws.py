@@ -20,7 +20,9 @@ from scipy.optimize import linprog
 
 B8 = (-7.79885533, -7.59485167, -7.98616648)
 MS = [1e9, 10**9.75, 10**10.5]
-PAIRS = {"d": "db d", "Q": "Qb Q", "u": "ub u", "e": "eb e", "W": "W3 W3"}
+PAIRS = {"d": "db d", "Q": "Qb Q", "u": "ub u", "e": "eb e", "T": "W3 W3", "6": "sixb six"}
+# charge of H_u, H_d, the partners of leptons, leptons, N and its partner under the kept symmetry
+SECTOR = {"B+L-2Y": (2, 1, 1, 2, 2, 1), "baryon triality": (1, 2, 1, 2, 0, 0), "matter parity": (0, 0, 1, 1, 1, 1)}
 XS = np.linspace(XMIN, 16, 14)
 
 
@@ -36,9 +38,12 @@ def null(a, n):
 
 
 class Set:
+    eaten = 0
+
     def __init__(self, path, cut=99):
         z = self.z = np.load(path)
         self.chi, self.v2 = z["chi"], z["v2"]
+        self.eaten = int(z["eaten"]) if "eaten" in z.files else 0
         self.n = len(self.v2)
         self.ops = [k[:-2] for k in z.files if k.endswith(" t") and " " in k[:-2]]
         self.t = {}
@@ -48,8 +53,9 @@ class Set:
             ok = k <= cut
             self.t[o] = t[ok], z[o + " e"][ok].astype(int), k[ok], tuple(z[o + " rows"])
         c = lambda o, a: self.chi[z[f"{o} {a}"]]  # noqa: E731
-        self.hu, self.hd = np.flatnonzero(c("H L", 0) == 2), np.flatnonzero(c("H L", 1) == 1)
         self.kind = str(z["kind"])
+        a, b, *_ = SECTOR[self.kind]
+        self.hu, self.hd = np.flatnonzero(c("H L", 0) == a), np.flatnonzero(c("H L", 1) == b)
 
     def block(self):
         """Determinant of the H_u - H_d block: {order: number of different monomials in the vevs}, and orders of the entries."""
@@ -173,12 +179,12 @@ def draw(s, v2, rng, delta, with_forces=True):
     mass, light, gap = {}, {}, []
     for t, o in PAIRS.items():
         if o not in x:
-            if t != "W":
+            if t not in "T6":
                 light[t] = np.eye(3, dtype=complex)
             continue
         a = x[o]
-        if t == "W":
-            mass[t] = np.linalg.svd(a + a.T, compute_uv=False)
+        if t in "T6":
+            mass[t] = np.linalg.svd(a + a.T if t == "T" else a, compute_uv=False)
             continue
         mass[t] = np.linalg.svd(a, compute_uv=False)
         light[t], g = null(a, a.shape[1] - a.shape[0])
@@ -198,15 +204,17 @@ def draw(s, v2, rng, delta, with_forces=True):
     c1 = s.chi[s.z["H L 0"]]
     c2 = s.chi[s.z["H L 1"]]
     rest = [np.linalg.svd(h, compute_uv=False)[:-1]]
-    ll = np.flatnonzero(c2 == 2)
-    hbar = np.flatnonzero(c1 == 1)
+    _, _, cb, cl, cn, cm = SECTOR[s.kind]
+    ll, hbar = np.flatnonzero(c2 == cl), np.flatnonzero(c1 == cb)
     lep, _ = null(hl[np.ix_(hbar, ll)], 3)
     if len(hbar):
         rest.append(np.linalg.svd(hl[np.ix_(hbar, ll)], compute_uv=False))
     i0, j0 = np.flatnonzero(c1 == 0), np.flatnonzero(c2 == 0)
-    if len(i0):
+    if len(i0) and s.kind != "matter parity":
         rest.append(np.linalg.svd(hl[np.ix_(i0, j0)], compute_uv=False))
     mass["L"] = np.concatenate(rest)
+    if s.eaten:  # pairs eaten by the vectors of a broken hidden root with hypercharge: they weigh about M_s and are left out
+        mass["e"] = np.sort(mass["e"])[s.eaten :]
     r["masses (GeV)"] = {t: sorted(float(f"{m * 1.22e18 * 1.12:.3g}") for m in ms) for t, ms in mass.items()}
     r["all massive"] = bool(all(min(ms) * 1.22e18 * 1.12 > FLOOR.get(t, 1e3) for t, ms in mass.items() if len(ms)))
     # Yukawas (units of g_st = 1.12)
@@ -222,7 +230,7 @@ def draw(s, v2, rng, delta, with_forces=True):
     le = g * np.linalg.svd(lep.T @ np.einsum("ijk,j->ik", a[np.ix_(ll, s.hd)], hd) @ light["e"], compute_uv=False)
     r |= {"up": up.tolist(), "down": dn.tolist(), "lepton": le.tolist()}
     # Dirac neutrinos: singlets of charge 2 and 1 with the charged hidden gauginos
-    n1, n2 = np.flatnonzero(s.chi[s.z["N N 0"]] == 1), np.flatnonzero(s.chi[s.z["N N 0"]] == 2)
+    n1, n2 = np.flatnonzero(s.chi[s.z["N N 0"]] == cm), np.flatnonzero(s.chi[s.z["N N 0"]] == cn)
     nn = x["N N"] + x["N N"].T
     ga = s.z["gaugino"]
     big = np.zeros((ga[:, 0].max() + 1 if len(ga) else 0, len(nn)), complex)
@@ -232,7 +240,14 @@ def draw(s, v2, rng, delta, with_forces=True):
     top = nn[np.ix_(n1, n2)]
     m = np.vstack([top, big2[np.abs(big2).sum(1) > 0]])
     r["net N"] = len(n2) - len(n1)
-    if len(n2) - len(m) > 0 or r["net N"] > 0:
+    if s.kind == "matter parity":  # seesaw with every odd singlet; masses in eV with v_u = 123 GeV
+        c = g * np.einsum("ijk,ia,j->ak", x["L H N"][np.ix_(ll, s.hu)], lep, hu)[:, n2]
+        w, d, wt = np.linalg.svd(top)
+        ok = d > 1e-13
+        ce = c @ wt[ok].conj().T
+        r["singlets N without mass"] = int((~ok).sum())
+        r["seesaw (eV)"] = (np.linalg.svd(ce @ np.diag(1 / d[ok]) @ (w[:, ok].conj().T @ c.T), compute_uv=False) * 123**2 / 1.22e18 / 1.12 * 1e9).tolist()
+    elif len(n2) - len(m) > 0 or r["net N"] > 0:
         n, gp = null(m, max(3, len(n2) - np.linalg.matrix_rank(m, tol=1e-13)))
         r["light N"] = n.shape[1]
         c = np.einsum("ijk,ia,j->ak", x["L H N"][np.ix_(ll, s.hu)], lep, hu)
@@ -249,7 +264,7 @@ def judge(r):
     if "forces" in r:
         p["8 forces, 4 chosen"] = min(f[1] for f in r["forces"]) <= 0.5
     y = r.get("neutrino Yukawa", [0])
-    p["9 neutrinos"] = 0.03e-9 <= y[0] * 123 <= 0.5e-9
+    p["9 neutrinos"] = 0.03 <= r["seesaw (eV)"][0] <= 0.5 if "seesaw (eV)" in r else 0.03e-9 <= y[0] * 123 <= 0.5e-9
     return p
 
 
@@ -281,7 +296,7 @@ def main(path, draws, out, cut=99, delta=None):
         res["5 to 9 together"] = round(sum(all(j.values()) for j in js) / len(rs), 4)
         res["points passed (without 9), best"] = max(sum(v for k, v in j.items() if k[0] != "9") for j in js)
         q = {"eps": [r["eps"] for r in ok], "factor": [r["factor"] for r in ok], "acceptable entries": [r["entries"] for r in ok], "natural mu (GeV)": [r["natural mu (GeV)"] for r in ok], "weight of cubic H_u": [r["weight of cubic H_u"] for r in ok]}
-        for k in ("up", "down", "lepton", "neutrino Yukawa"):
+        for k in ("up", "down", "lepton", "neutrino Yukawa", "seesaw (eV)"):
             for i in range(3):
                 w = [r[k][i] for r in ok if len(r.get(k, [])) > i]
                 if w:

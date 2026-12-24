@@ -21,3 +21,17 @@ enteras. «Fuera de SU(5)» es que las raíces dentro del espacio de a, b, w, F 
 5. **Final negativo.** El conjunto exacto de 1, y qué números de familias salen.
 
 Memoria: un proceso, 200 MB como mucho.
+
+## Estado parcial (EN PAUSA, 24 de diciembre, 12:55). Aún no hay respuesta sobre las tres familias
+
+* **El filtro de R6443 no se aplica**: pide rango 14 y det 768, y estas redes tienen rango 12 o 10. La cuenta es barata, así que se contará todo sin filtro.
+  No hace falta muestra de control aparte; el programa anota k_P para ver si la regularidad se repite.
+* **Los desplazamientos de orden 2 son todos gauge** (*symbolic*). D₁ vale 3 o 1 en las once redes; H = N/(1 − θ)Γ tiene orden D₁² impar y H[2] = 0. Todo δ de
+  orden 2 que conmuta con θ está en I/2: 4095 candidatos no nulos en rango 12 y 1023 en rango 10. De nivel ajustado, 1791 y 255 por red.
+* **Lista de redes** (*numerical*, completa para un δ, módulo el grupo de Weyl): 94 casos en las seis redes de rango 12 y 53 en las cinco de rango 10. En unos
+  pocos la red nueva gana raíces que θ mueve; el toro común completo tiene entonces rango 18 y θ es de orden 3 a la izquierda. Ahí las cargas de
+  los bosones tienen norma 2 o 2/3 (niveles 1 y 3), nunca 1: no hay color ni débil de nivel 2. *El argumento está hecho; el programa lo comprobará caso a caso en `one`.*
+* **Validación** (*numerical*): motor exacto y cuenta, diferencia cero en los cuatro sectores, en 21 redes distintas de rango 12, un h al azar en cada una. Todas N = 1 y sin
+  taquiones. Pico de memoria, 158 MB. **Se detuvo antes de acabar**: faltan las demás redes de rango 12 (al menos las de 60 y 54 raíces) y todas las de rango 10.
+
+**Siguiente paso exacto:** `rank12_order2.py one` (todas las redes y todos los h, ligero); después `check E4A 1`, las que faltan de `check E4B 1`, y `e3a`.

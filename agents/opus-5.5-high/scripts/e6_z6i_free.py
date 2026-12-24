@@ -109,7 +109,7 @@ def ray(q, mult, cub, cost=None, least=False):
                                                           np.zeros(n)]
     r = milp(c, integrality=np.r_[np.zeros(n), np.ones(n)], bounds=Bounds(0, 1),
              constraints=[LinearConstraint(np.vstack(a), np.concatenate(lo), np.concatenate(hi))],
-             options={"time_limit": 60})
+             options={"time_limit": 20})
     if r.x is None:
         return None, r.status
     return np.where(r.x[:n] > 1e-6, r.x[:n], 0), r.status

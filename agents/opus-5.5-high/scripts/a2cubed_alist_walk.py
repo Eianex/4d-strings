@@ -29,6 +29,7 @@ import a2cubed_alist_flat as fl
 import a2cubed_b8_walk as bw
 import a2cubed_filters_all as al
 import a2cubed_solve as so
+import mpmath as mp
 import networkx as nx
 import numpy as np
 
@@ -68,7 +69,7 @@ def roots(c):
     return [(r, int(round(float(r @ y6))), op[tuple(r)]) for r in pos], keys
 
 
-def table(source, line, out, kw=8, km=8, kn=6):
+def table(source, line, out, kw=8, km=8, kn=8):
     t0, kw, km, kn = time.time(), int(kw), int(km), int(kn)
     with open(source, encoding="utf8") as h:
         r = json.loads(h.read().splitlines()[int(line)])
@@ -121,7 +122,7 @@ def table(source, line, out, kw=8, km=8, kn=6):
     fill("ye", ([z for z in l1 if x[z[0]] == ph["L"]], ee, [z for z in l2 if x[z[0]] == ph["Hd"]]), 0, km, (lambda z: z[0][0] >= z[2][0]) if trial else (lambda z: False))
     if not trial:
         nu, nb = ([(k, c.neutral[k]) for k in c.by["1"] if x[k] == s * ph_n % 3] for ph_n in [-(ph["L"] + ph["Hu"]) % 3] for s in (1, -1))
-        fill("MN", (nb, nu), 1, min(kn, 5))
+        fill("MN", (nb, nu), 1, kn)
         h, el = ru.legs(c, "H L")
         fill("yn", ([z for z in el if x[z[0]] == ph["L"]], [z for z in h if x[z[0]] == ph["Hu"]], nu), 0, kn)
     ops = []
@@ -239,9 +240,57 @@ class Pot(bw.Pot):
         return int(np.linalg.matrix_rank(t, 1e-7)), len(t)
 
 
+def basis(g):
+    """Orthonormal directions of a list of vectors."""
+    if not g:
+        return []
+    _, s, w = np.linalg.svd(np.array([a / np.linalg.norm(a) for a in g]), full_matrices=False)
+    return list(w[s > 1e-6])
+
+
 def perp(cols, n, r):
     """Orthonormal basis (columns) orthogonal to the r largest directions of the given vectors."""
     return np.linalg.svd(np.array(cols).T)[0][:, r:] if r else np.eye(n, dtype=complex)
+
+
+def null(a, low=1e-14):
+    """Null space (orthonormal columns) by elimination with complete pivoting, exact to rounding for matrices whose entries span many decades, where an SVD mixes
+    in 1e-17 / (least mass); pivots below LOW count as zero. Also the pivots."""
+    a = np.array(a)
+    m, n = a.shape
+    col, piv = np.arange(n), []
+    for r in range(min(m, n)):
+        i, j = np.unravel_index(np.abs(a[r:, r:]).astype(float).argmax(), (m - r, n - r))
+        a[[r, r + i]] = a[[r + i, r]]
+        a[:, [r, r + j]] = a[:, [r + j, r]]
+        col[[r, r + j]] = col[[r + j, r]]
+        if abs(a[r, r]) < low:
+            break
+        piv.append(float(abs(a[r, r])))
+        a[r] = a[r] / a[r, r]
+        k = [i for i in range(m) if i != r]
+        a[k, r + 1:] = a[k, r + 1:] - a[k, r][:, None] * a[r, r + 1:][None]
+        a[k, r] = a[k, r] * 0
+    r = len(piv)
+    z = np.zeros((n, n - r), a.dtype)
+    z[col[:r]] = -a[:r, r:]
+    z[col[r:], np.arange(n - r)] = 1
+    if a.dtype != object:
+        return np.linalg.qr(z)[0], piv
+    for k in range(n - r):                                               # Gram and Schmidt, twice, for numbers with more digits
+        for _ in range(2):
+            for i in range(k):
+                z[:, k] = z[:, k] - z[:, i] * (z[:, i].conj() @ z[:, k])
+        z[:, k] = z[:, k] / mp.sqrt((z[:, k].conj() @ z[:, k]).real)
+    return z, piv
+
+
+def light_n(m, g1, g2):
+    """N left by W and by the hidden vectors that carry Z3 charge (Goldstone N along g1, Nbar along g2)."""
+    a, b = (np.array(g).T if len(g) else np.zeros((k, 0), m.dtype) for g, k in ((g1, m.shape[1]), (g2, m.shape[0])))
+    z = np.vstack([np.hstack([m, b.conj()]), np.hstack([a.conj().T, np.zeros((a.shape[1], b.shape[1]), m.dtype)])])
+    z, piv = null(z)
+    return np.linalg.qr(z[: m.shape[1]])[0] if m.dtype != object else z[: m.shape[1]], piv, z.shape[1] - (m.shape[1] - m.shape[0])
 
 
 # products of couplings below the bound (m / 100 GeV)^2 of table II of hep-ph/9906209; a = lambda_ijk, b = lambda'_ijk, indices from 1
@@ -316,7 +365,9 @@ class Phys:
             ll = va[q:].conj().T
         else:
             ml = t["ML"][np.ix_(r == -ph["L"] % 3, c == ph["L"])]
-            ll = bw.null(ml, ml.shape[1] - ml.shape[0])
+            ll = null(ml)[0]
+            if ll.shape[1] != 3:
+                ll = bw.null(ml, ml.shape[1] - ml.shape[0])
         yu = np.einsum("abc,ai,bj,c->ij", t["yu"], light["Q"], light["u"], hu)
         td = np.einsum("abc,ai,bj->ijc", t["yd"], light["Q"], light["d"])
         te = t["ye"] - t["ye"].transpose(2, 1, 0) if d["trial"] else t["ye"]
@@ -354,12 +405,39 @@ class Phys:
             out["N pairs without mass"] = int((sn < 1e-13).sum())
             out["lightest N pair"] = float(sn[sn >= 1e-13].min(initial=1))
         else:
-            mn = np.linalg.svd(t["MN"], compute_uv=False)
-            bad = int((mn < 1e-13).sum())
-            ln = bw.null(t["MN"], t["MN"].shape[1] - t["MN"].shape[0] + bad)
+            g = [[y for a in z if np.linalg.norm(y := a @ v) > 1e-9] for z in d["vec N"]]
+            ln, mn, bad = light_n(t["MN"], *(basis(z) for z in g))
+            mn = np.array(mn)
+            out["N pairs eaten"] = len(basis(g[0]))
             yn = np.einsum("abc,ai,b,cj->ij", t["yn"], ll, hu, ln)
-            out |= {"N pairs without mass": bad, "lightest N pair": float(mn[mn >= 1e-13].min(initial=1)), "neutrinos, eV": (s(yn)[-3:] * VH * 1e9).tolist(), "L H_u N": s(yn)[-3:]}
+            out |= {"N pairs without mass": bad, "lightest N pair": float(mn.min(initial=1)), "neutrinos, eV": (s(yn)[-3:] * VH * 1e9).tolist(), "L H_u N": s(yn)[-3:]}
         return out
+
+
+def exact_neutrinos(p, v, digits=40):
+    """Neutrino masses in eV for net N = 3 with DIGITS digits: Gram matrices and eigenvectors of mpmath; the light H_u is the left singular vector of least mass."""
+    d, ph, mp.mp.dps = p.d, p.d["phase"], digits
+    big = lambda a: np.vectorize(lambda z: mp.mpc(complex(z)), otypes=[object])(a)  # noqa: E731
+    w = np.append(big(v), mp.mpc(1))
+    t = {}
+    for q in ("ML", "MN", "yn"):
+        k = np.flatnonzero(d["ten"] == d["names"].index(q))
+        x = big(p.c[k]) * np.multiply.reduce(w[d["pos"][k]], axis=1)
+        a = np.full(int(np.prod(d["shape"][q])), mp.mpc(0), object)
+        np.add.at(a, d["ent"][k], x)
+        t[q] = a.reshape(d["shape"][q])
+    r, c = np.array(d["rows"]["L"]), np.array(d["cols"]["L"])
+    a = t["ML"][np.ix_(np.flatnonzero(r == ph["Hu"]), np.flatnonzero(c == ph["Hd"]))]
+    u = mp.svd_c(mp.matrix(a.tolist()), full_matrices=True, compute_uv=True)
+    j = min(a.shape) - 1
+    hu = np.array([mp.conj(u[0][i, j]) for i in range(a.shape[0])], object)
+    ll = null(t["ML"][np.ix_(r == -ph["L"] % 3, c == ph["L"])])[0]
+    g = [[big(y) for y in basis([b for b in (a @ v for a in z) if np.linalg.norm(b) > 1e-9])] for z in d["vec N"]]
+    ln, piv, bad = light_n(t["MN"], *g)
+    y = np.einsum("abc,b->ac", t["yn"], hu, optimize=False)
+    y = ll.T @ y @ ln
+    s = mp.svd_c(mp.matrix(y.tolist()), compute_uv=False)
+    return sorted(float(z) * VH * 1e9 for z in s)[-3:], bad, min(piv)
 
 
 def points(r):
@@ -502,9 +580,29 @@ def one_top(d):
     return [i for i in range(m.shape[2]) if np.linalg.matrix_rank(m[:, :, i]) == 1]
 
 
+def eaten_n(d):
+    """Maps from the invariant fields to the N and to the Nbar, one per neutral hidden root that carries Z3 charge."""
+    v = ce.pr.Vac(d["key"])
+    val = al.even(v.c, np.array(d["chi"]), 3)[0]
+    c, ph = v.ru, d["phase"]
+    x, p = {k: int(val[i]) for k, i in v.c.top.items()}, -(ph["L"] + ph["Hu"]) % 3
+    rt, comps = roots(c)
+    at = {k: i for i, k in enumerate(comps)}
+    inv, out = [at[k] for k in d["keys"]], []
+    for s in (p, -p % 3):
+        to = [at[k] for k in c.by["1"] if x[k] == s]
+        z = [m[np.ix_(to, inv)] for _, y, r in rt if not y for m in (r, r.T)]
+        out.append([m for m in z if m.any()])
+    return out
+
+
 def setup(path, k=0):
     with open(path, "rb") as h:
         d = pickle.load(h)
+    if not d["trial"] and "vec N" not in d:
+        d["vec N"] = eaten_n(d)
+        with open(path, "wb") as h:
+            pickle.dump(d, h)
     d["cubic"] = one_top(d)
     m = Pot(d, int(k) or d["kw"])
     p = Phys(d, m)

@@ -35,8 +35,8 @@ WEIGHTS = {  # weights of the colour representations in Dynkin labels
 }
 
 
-def rebuild(row):
-    base = list(al.cases().values())[row["case"]]
+def rebuild(row, lats=None):
+    base = (lats or list(al.cases().values()))[row["case"]]
     if row["delta"] is None:
         lat = base
     else:
@@ -152,13 +152,13 @@ def orient(tab):
 
 
 def table(log, out):
-    seen, stat = {}, Counter()
+    seen, stat, lats = {}, Counter(), list(al.cases().values())
     for i, line in enumerate(open(log, encoding="utf8")):
         row = json.loads(line)
         if not (row["families"] == 3 and row["outside SU(5)"]):
             continue
         stat["rows"] += 1
-        lat, h, s, fr = rebuild(row)
+        lat, h, s, fr = rebuild(row, lats)
         m = ai.Index(lat, h, s, row["kappa"])
         q, n = left_handed(m)
         tab = pairs(orient(multiplets(lat, q, n, fr)))

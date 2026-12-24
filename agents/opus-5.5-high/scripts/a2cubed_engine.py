@@ -8,8 +8,9 @@ square of the lift of nu may be e(p.chi). Cyclic pairs come from front_a3.Orbifo
 pairs from
 seeds Z(phi, theta^j) times numbers lambda_j fixed by the operator algebra up to the discrete
 torsion.
-Only the lattice and the shifts are shared with a2cubed_index.py. n (reversed left signs) must be
-even.
+Only the lattice and the shifts are shared with a2cubed_index.py. For odd n (reversed left signs)
+the last reversed real boson is a factor of its own, sqrt(eta/theta_j) times sqrt(2) (class
+Cyclic, `half_*`).
 Run: PYTHONPATH=src;agents/opus-5.5-high/scripts python FILE CASE_NUMBER SEED
 """
 
@@ -39,6 +40,88 @@ def rational(x, den=432):
     return sp.Matrix(m.astype(int).tolist()) / den
 
 
+# One real reversed boson: sqrt(eta/theta[al, be]), stored as a boson factor with its
+# characteristics + MARK.
+# The square roots are the ones positive on the imaginary axis: S has no phase, T the phase of the
+# leading power of q.
+MARK = 10
+LONE = ("L", "B", 9, MARK + HALF, Fr(MARK))  # theta_2: the reflection inserted, no shift
+_inv, _ft, _fs = fa.inv_theta_series, fa._factor_T, fa._factor_S
+
+
+def half_inv(al, be, cut):
+    if al < MARK:
+        return _inv(al, be, cut)
+    al, be = al - MARK, be - MARK
+    lead = Fr(-1, 24) if al else Fr(1, 48)
+    out = {lead: 2**-0.5 if al else 1.0}
+    step, sign = Fr(1) if al else HALF, -1 if be else 1  # prod 1 / (1 + sign q^m)
+    while lead + step <= cut:
+        out = fa._mul(out, fa._geom(sign, step, cut, lead), cut)
+        step += 1
+    return out
+
+
+def half_T(f):
+    if f[3] < MARK:
+        return _ft(f)
+    al, be = f[3] - MARK, f[4] - MARK
+    new = f[:3] + ((f[3], f[4]) if al else (f[3], MARK + HALF - be))
+    return new, Fr(-1, 24) if al else Fr(1, 48)
+
+
+def half_S(f):
+    if f[3] < MARK:
+        return _fs(f)
+    return f[:3] + (f[4], f[3]), Fr(0)
+
+
+fa.inv_theta_series, fa._factor_T, fa._factor_S = half_inv, half_T, half_S
+
+
+def with_lone(z):
+    """Every term times (2 eta / theta_2)^(1/2)."""
+    out = {}
+    for (el, er, facs), lv in z.items():
+        bos = [x for x in facs if x[1] == "B"] + [LONE]
+        key = el, er, tuple(sorted(bos)) + tuple(x for x in facs if x[1] == "F")
+        out[key] = lv.scaled(2**0.5)
+    return out
+
+
+class Cyclic(fa.Orbifold):
+    """fa.Orbifold with an odd number of reversed left signs."""
+
+    def __init__(self, n, gram_l, gram_r, action, h, left, right, v, name=""):
+        self.N, self.name = n, name
+        self.gram_l, self.gram_r = sp.Matrix(gram_l), sp.Matrix(gram_r)
+        self.A, self.h, self.lift_z = sp.Matrix(action), [Fr(x) for x in h], {}
+        self.phiL, self.phiR, self.v = list(left), list(right), list(v)
+        one = sp.eye(self.A.rows)
+        gram = self.gram_l - self.gram_r
+        assert self.A * gram * self.A.T == gram and self.A**n == one
+        self.lats = {}
+        for d in sorted({math.gcd(k, n) for k in range(n)}):
+            basis = one
+            if d != n and self.A**d != one:
+                _, u, r = fa._int_row_reduce((self.A**d - one).tolist())
+                basis = sp.Matrix(u[r:])
+            lat = fa.Lat(basis, self.gram_l, self.gram_r)
+            nl = 22 - (2 * len(self.phiL) + 1 if d % 2 else 0)
+            nr = 6 - 2 * sum(1 for p in self.phiR if (d * p) % 1)
+            assert lat.signature == (nl, nr), (d, lat.signature, nl, nr)
+            self.lats[d] = lat
+        self.I = self.lats[1]
+        hv = sp.Matrix([self.h])
+        assert hv * self.A == hv and (hv * self.gram_r * hv.T)[0] == 0
+        self._z = {}
+        self._D = {d: 6 * n * lat.expo for d, lat in self.lats.items()}
+
+    def untwisted(self, b):
+        z = super().untwisted(b)
+        return with_lone(z) if b % 2 else z
+
+
 class Labelled(fa.Orbifold):
     """expand() of a given Z, with the charges of a common invariant lattice."""
 
@@ -52,7 +135,6 @@ class Labelled(fa.Orbifold):
 
 class Model:
     def __init__(self, lat, h, s, choice=0):
-        assert lat.n % 2 == 0, "n odd: no complex planes"
         self.lat, self.n = lat, lat.n
         c = sp.Matrix(al.A2.tolist())
         w = c.inv().row(0)
@@ -130,7 +212,7 @@ class Model:
         if u not in self.cyc:
             v = self.twist(u)
             left = [HALF] * (self.n // 2)
-            self.cyc[u] = fa.Orbifold(
+            self.cyc[u] = (Cyclic if self.n % 2 else fa.Orbifold)(
                 6,
                 self.gram_l,
                 self.gram_r,
@@ -167,7 +249,7 @@ class Model:
         _, u, r = fa._int_row_reduce(m.tolist())
         lat = fa.Lat(sp.Matrix(u[r:]), self.gram_l, self.gram_r)
         left = self.n // 2 if j % 2 else 0
-        assert lat.signature == (22 - 2 * left, 0), lat.signature
+        assert lat.signature == (22 - self.n * (j % 2), 0), lat.signature
         D = 36 * lat.expo
         y = lat.coords(self.h["b"])
         # (Gamma^phi)* + s fixed by theta^j: classes x of the dual of lat, integral on Gamma^phi
@@ -215,7 +297,7 @@ class Model:
             out[key] = fa._add(
                 out.get(key), fa.LatVec(lat, D, mus, nus, [c * t for t in char]).canon()
             )
-        return out
+        return with_lone(out) if j % 2 and self.n % 2 else out
 
     def word(self, g, k):
         """(j, word) with (phi, theta^j) word = (g, k)."""

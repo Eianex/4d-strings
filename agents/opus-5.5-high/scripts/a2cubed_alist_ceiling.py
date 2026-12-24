@@ -3,7 +3,7 @@
 
 An entry of a mass or Yukawa matrix can be filled if some term with at most K vevs passes every rule of a2cubed_51_check_rules.py. The filled entries are
 random numbers, so a rank is the largest one that any set of vevs inside the symmetry can have up to K vevs (hidden non-abelian relations can only lower it).
-`pairs`: pairs that no set gives a mass, one H L pair left out for the light Higgs. `top`: the same if the light H_u, Q and u have a component of one cubic
+`pairs`: pairs that no set gives a mass, one H L pair left out for the light Higgs. `top` (only H_u with cubic rank 1): the same if the light H_u, Q and u have a component of one cubic
 coupling Q u H_u (its row and columns are then combinations of the others and can be left out). Yukawas: rank of [[Y, M_Q^T], [M_u, 0]] minus the ranks of the
 masses, with a generic light Higgs of the right class and with the H_u of that cubic coupling. `massless H_u`: its weight in cubic H_u if mu is absent with everything on.
 Pairs with the charges of broken gauge bosons ("vectors" of a2cubed_filters_all.json) are eaten: they need no mass term and are not counted.
@@ -153,14 +153,16 @@ def fallen(r):
 def main(out, k, key, most=999):
     t0, v, k = time.time(), pr.Vac(key), int(k)
     c, seen, n = v.c, {}, 0
+    # an H_u with cubic rank 2 would make two up families heavy: not a top of the report
+    cubic = [t for t in v.cubic if all(q[2] != t[2] or q[0] == t[0] or q[1] == t[1] or q == t for q in v.cubic)]
     ch = [z for z in al.characters(c, 3) if al.TYPE.get((3, z[1], z[2]))]
     eaten = json.loads((ru.DATA / "a2cubed_filters_all.json").read_text())[key]["forces"]["vectors"]
-    print(key, "eaten", eaten, "characters", len(ch), "cubic", v.cubic, f"{time.time() - t0:.0f} s", flush=True)
+    print(key, "eaten", eaten, "characters", len(ch), "cubic with rank 1", cubic, "of", len(v.cubic), f"{time.time() - t0:.0f} s", flush=True)
     for chi, h, el in ch:
         val, even = al.even(c, chi, 3)
         ph = phases(c, val)
         x = {q: int(val[i]) for q, i in c.top.items()}
-        tops = [t for t in v.cubic if (x[t[0]], x[t[1]], x[t[2]]) == (ph["Q"], ph["u"], ph["Hu"])]
+        tops = [t for t in cubic if (x[t[0]], x[t[1]], x[t[2]]) == (ph["Q"], ph["u"], ph["Hu"])]
         if not tops:
             continue
         one = al.flat_one(c, even)

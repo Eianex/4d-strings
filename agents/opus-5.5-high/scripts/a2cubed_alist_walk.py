@@ -17,6 +17,7 @@ import json
 import pickle
 import sys
 import time
+from collections import Counter
 from math import pi
 from pathlib import Path
 
@@ -24,6 +25,7 @@ import a2cubed_28_joint as jt
 import a2cubed_28_joint_walk as wk
 import a2cubed_51_check_rules as ru
 import a2cubed_alist_ceiling as ce
+import a2cubed_alist_flat as fl
 import a2cubed_b8_walk as bw
 import a2cubed_filters_all as al
 import a2cubed_solve as so
@@ -31,6 +33,7 @@ import networkx as nx
 import numpy as np
 
 MS, VH, U = bw.MS, bw.VH, 432
+wk.GOOD = 1e-26                                                     # small vevs hide F terms of 1e-10: V < 1e-20 is not enough here
 TYPE = {"Q": "Q", "u": "u", "d": "d", "e": "e", "L": "L", "W3": "T", "octet": "8", "six": "6"}
 
 
@@ -141,12 +144,12 @@ def table(source, line, out, kw=8, km=8, kn=6):
     a = c.q / U @ chol
     b = np.linalg.svd(a[[c.neutral[k] for k in c.by["1"]]], full_matrices=False)
     w = b[2][: int((b[1] > 1e-8).sum())].T
-    first = [(e, t) for e, t, p in zip(ent, ten, row, strict=True) if names[t] == "yu" and p[0] == n]
     rows = {t: [x[k] for k in c.by[ce.PAIR[t][0]]] for t in kinds}
     cols = {t: [x[k] for k in c.by[ce.PAIR[t][1]]] for t in kinds}
     d = {"key": key, "line": int(line), "symmetry": r["symmetry"], "net N": r["net N"], "chi": r["chi"], "n": n, "keys": keys, "ids": ids, "names": names, "shape": shape, "ten": np.array(ten), "ent": np.array(ent), "pos": np.array(row),
          "size": np.array(mod), "phase": ph, "trial": trial, "rows": rows, "cols": cols, "Q": a[ids] @ w, "xi": -(a.sum(0) @ w) / 48 / pi**2, "ops": ops, "vec": vec, "kinds": kinds,
-         "cubic": sorted({int(e % shape["yu"][2]) for e, _ in first}), "kw": kw, "km": km, "kn": kn, "set": list(range(n))}
+         "kw": kw, "km": km, "kn": kn, "set": list(range(n))}
+    d["cubic"] = one_top(d)
     with open(out, "wb") as h:
         pickle.dump(d, h)
     print(key, r["symmetry"], "net", r["net N"], "invariant", n, "terms", len(ten), "phases", ph, "cubic H_u", d["cubic"], "hidden roots that act", len(ops), "for W", sum(o[1] for o in ops), "eaten pairs", len(vec), "rank", w.shape[1], round(time.time() - t0), "s", flush=True)
@@ -234,12 +237,9 @@ class Pot(bw.Pot):
         return int(np.linalg.matrix_rank(np.where(np.abs(t) > 1e-7, t, 0), 1e-7)), len(t)
 
 
-def perp(cols, n):
-    """Orthonormal basis (columns) orthogonal to the given vectors."""
-    if not len(cols):
-        return np.eye(n, dtype=complex)
-    a = np.array(cols).T
-    return np.linalg.svd(a)[0][:, np.linalg.matrix_rank(a, 1e-9 * max(1e-30, np.abs(a).max())):]
+def perp(cols, n, r):
+    """Orthonormal basis (columns) orthogonal to the r largest directions of the given vectors."""
+    return np.linalg.svd(np.array(cols).T)[0][:, r:] if r else np.eye(n, dtype=complex)
 
 
 # products of couplings below the bound (m / 100 GeV)^2 of table II of hep-ph/9906209; a = lambda_ijk, b = lambda'_ijk, indices from 1
@@ -294,7 +294,8 @@ class Phys:
             light["u"] = np.eye(d["shape"]["yu"][1])
         g1, g2 = [a @ v for a, _ in d["vec"]], [b @ v for _, b in d["vec"]]
         me = t["Me"]
-        p2, p1 = perp(g1, me.shape[1]), perp(g2, me.shape[0])
+        eaten = min((int((np.linalg.svd(np.array(g), compute_uv=False) > 1e-6).sum()) for g in (g1, g2)), default=0) if g1 else 0
+        p2, p1 = perp(g1, me.shape[1], eaten), perp(g2, me.shape[0], eaten)
         me = p1.T @ me @ p2
         out["e"] = np.sort(np.linalg.svd(me, compute_uv=False))
         light["e"] = p2 @ bw.null(me, me.shape[1] - me.shape[0])
@@ -377,7 +378,7 @@ def judge(r):
     lg = lambda x: float(np.log10(x + 1e-30))  # noqa: E731
     kinds = [k for k in TYPE if k in r]
     nu = lg(r["neutrinos, eV"][2])
-    c = {"massless": 0.6 * sum(min(max(0, -12 - lg(x)), 3) for k in kinds for x in r[k]), "forces": 0.5 * min(float(np.min(r["forces"])), 25), "mu": 0.6 * max(0, lg(r["mu"] * MS) - 10), "top": 7 * max(0, 0.9 - r["top weight"]),
+    c = {"massless": 0.25 * sum(min(max(0, -11 - lg(x)), 10) for k in kinds for x in r[k]), "forces": 0.5 * min(float(np.min(r["forces"])), 25), "mu": 0.6 * max(0, lg(r["mu"] * MS) - 10), "top": 7 * max(0, 0.9 - r["top weight"]),
          "margin": 0.3 * min(max(0, -4.5 - lg(r["L"].min())), 6), "neutrinos": 0.4 * max(0, nu + 0.3) + 0.2 * min(max(0, -1.5 - nu), 5)}
     top, fl = max(r["yu"][2], 1e-3), 0.0
     for t, s in jt.WANT.items():
@@ -387,13 +388,81 @@ def judge(r):
     return c
 
 
+def snap(m, v, k, steps=12, cut=wk.CUT, goal=wk.GOOD / 100, plain=wk.project):
+    """a2cubed_28_joint_walk.project; vevs below 1e-6 are noise of the solver if F = D = 0 holds without them, and are set to zero."""
+    v, V = plain(m, v, k, steps + 4, cut, 1e-29)
+    if V < wk.GOOD:
+        x = np.where(np.abs(v) > 1e-6, v, 0)
+        w = float((m.residual(wk.real(x), k)[0] ** 2).sum())
+        if w < wk.GOOD:
+            return x, w
+    return v, V
+
+
+def cost(p, v, seeds, plain=bw.cost):
+    """As in a2cubed_b8_walk.py, plus 4 for every direction of the neutral hidden group left unbroken."""
+    c, num = plain(p, v, seeds)
+    a, b = p.m.broken(np.where(np.abs(v) > 1e-6, v, 0))
+    return c + 4 * (b - a), num
+
+
+def scan(m, p, rng, seconds):
+    """Vacua from random D-flat points and from the supports of a2cubed_alist_flat.py; how many hidden generators each breaks. Sorted by cost."""
+    t0, out, n, tab, cuts = time.time(), [], 0, Counter(), []
+    while time.time() - t0 < seconds:
+        n += 1
+        if n % 3 == 0:                                                   # F = 0 term by term, every U(1) broken, off-diagonal D terms left to the solver
+            s, _, y, cuts = fl.whole(p.d, m.k, True, 15, cuts=cuts, rng=rng, big=0.12, low=1e-3, single=False)
+            if s == 2:
+                tab["no support with F = 0 term by term"] += 1
+            if y is None:
+                continue
+        elif n % 3 == 1:
+            y = bw.flat_point(m.Q, m.xi, 0.01 * np.exp(rng.choice([1, 2, 3]) * rng.normal(size=m.n)))
+            if y is None or y.max() > 0.25:
+                continue
+        else:
+            y = fl.solve(p.d, m.k, False, 10, rng, big=0.12, low=1e-3)[2]
+            if y is None:
+                continue
+        try:
+            v = m.solve(np.sqrt(y) * np.exp(2j * pi * rng.random(m.n)), m.k, None, 200)[0]
+            v, V = wk.project(m, v, m.k, 40, wk.CUT / 100, 1e-28)
+        except np.linalg.LinAlgError:
+            continue
+        if V > wk.GOOD or np.abs(v).max() > 0.6:
+            tab["F or D not zero"] += 1
+            continue
+        a, b = m.broken(np.where(np.abs(v) > 1e-6, v, 0))
+        rank = int(np.linalg.matrix_rank(m.Q[np.abs(v) > 1e-6], 1e-6))
+        tab[f"{a} of {b} generators, U(1) rank {rank}"] += 1
+        if rank == m.Q.shape[1]:
+            c, r = cost(p, v, (0,))
+            out.append((c, v, r[0]))
+    out.sort(key=lambda z: z[0])
+    count = lambda f: {str(k): z for k, z in Counter(f(r) for _, _, r in out).most_common(6)}  # noqa: E731
+    stat = {"starts": n, "outcomes": dict(tab.most_common()), "with every U(1) broken": len(out), "massless by type": count(lambda r: str({k: int((r[k] < 1e-12).sum()) for k in p.kinds if (r[k] < 1e-12).any()})),
+            "all pairs massive": sum(all((r[k] > 1e-12).all() for k in p.kinds) for _, _, r in out), "least miss of the forces": min((float(np.min(r["forces"])) for _, _, r in out), default=None)}
+    print("  scan", stat, flush=True)
+    return out, stat
+
+
+def one_top(d):
+    """The H_u whose cubic coupling Q u H_u has rank 1: with rank 2 as light Higgs two up families would be heavy (local-wide-check)."""
+    m = np.zeros(d["shape"]["yu"])
+    k = (d["ten"] == d["names"].index("yu")) & (d["pos"][:, 0] == d["n"])
+    m[np.unravel_index(d["ent"][k], m.shape)] = np.random.default_rng(0).normal(size=k.sum())
+    return [i for i in range(m.shape[2]) if np.linalg.matrix_rank(m[:, :, i]) == 1]
+
+
 def setup(path, k=0):
     with open(path, "rb") as h:
         d = pickle.load(h)
+    d["cubic"] = one_top(d)
     m = Pot(d, int(k) or d["kw"])
     p = Phys(d, m)
     bw.PAIRS = {q: None for q in d["kinds"]}
-    bw.points, bw.judge = points, judge
+    bw.points, bw.judge, bw.cost, wk.project = points, judge, cost, snap
     bw.brief = brief
     return d, m, p
 
@@ -406,7 +475,7 @@ def brief(r):
 
 def finish(d, m, p, c, v, out, name, more):
     x, V = wk.project(m, v, m.k, 60, wk.CUT / 100, 1e-28)
-    if np.abs(np.abs(x) - np.abs(v)).max() < 0.02 and V < (m.residual(wk.real(v), m.k)[0] ** 2).sum():
+    if np.abs(np.abs(x) - np.abs(v)).max() < 1e-3 and V < (m.residual(wk.real(v), m.k)[0] ** 2).sum():
         v = x
     a = np.abs(v)
     deg = m.x[(m.x @ (a <= 1e-9)) == 0].sum(1)
@@ -421,17 +490,17 @@ def finish(d, m, p, c, v, out, name, more):
     return v
 
 
-def run(path, seed, seconds, out, k=0, scan=0):
+def run(path, seed, seconds, out, k=0, starts=0):
     d, m, p = setup(path, k)
     rng = np.random.default_rng(int(seed))
     m.draw(rng)
     seconds = float(seconds)
-    vac, stat = bw.scan(m, p, d, rng, float(scan) or seconds / 4)
+    vac, stat = scan(m, p, rng, float(starts) or seconds / 4)
     name = f"{d['key']} {d['line']}, seed {seed}, degree {m.k}"
     print(name, "best starts", [round(z[0], 1) for z in vac[:5]], flush=True)
     if vac:
-        ends = [bw.walk(m, p, z[1], seconds / 4, rng) for z in vac[:3]]
-        c, v, _ = min(ends, key=lambda z: z[0])
+        ends = [bw.walk(m, p, z[1], seconds / 6, rng) for z in vac[:3]]
+        c, v, _ = bw.walk(m, p, min(ends, key=lambda z: z[0])[1], seconds / 2, rng)
         finish(d, m, p, c, v, out, name, {"seed": int(seed), "scan": stat})
 
 

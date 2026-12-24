@@ -15,6 +15,7 @@ import json
 import sys
 import time
 from collections import Counter
+from math import gcd
 from pathlib import Path
 
 import e6_next_class as nc
@@ -37,9 +38,13 @@ class Quotient:
         v = [int(p * x) % p for x in amb * m.form * m.coords.T]
         rows = [m.coords.row(i) for i in range(28)]
         if any(v):
+            while sum(x != 0 for x in v) > 1:                  # Euclid: any p, not only primes
+                k = min((i for i, x in enumerate(v) if x), key=lambda i: v[i])
+                for i, x in enumerate(v):
+                    if x and i != k:
+                        rows[i], v[i] = rows[i] - rows[k] * (x // v[k]), x % v[k]
             k = next(i for i, x in enumerate(v) if x)
-            inv = pow(v[k], -1, p)
-            rows = [r - rows[k] * (v[i] * inv % p) if i != k else p * r for i, r in enumerate(rows)]
+            rows[k] = rows[k] * (p // gcd(v[k], p))
         big = sp.Matrix.vstack(*rows, amb)
         den = int(sp.ilcm(*[x.q for x in big]))
         h, _, r = _int_row_reduce(np.array((big * den).tolist(), dtype=object))

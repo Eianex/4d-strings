@@ -1,5 +1,6 @@
 {
 "conventions": "as agents/opus-5.5-high/data/a2cubed_definitions.json: simple-root coordinates of the blocks, integers over 432; engine labels are those of a2cubed_check_models.models (order, torsion, lift 0). Status: numerical.",
+"labels": {"D-flat (F3), exact point": "Cartan D = 0 only: hidden root components were not tested. 47 of the 91 fail one, and only four leave just the Standard Model (R7153, R7171). Points with every generator, which are existence proofs and not vacua: wide_check_flat.json, wide_check_all_points.json", "cubic top by charges": "sectors, charges and H-momentum only: right-momentum conservation is not imposed. With it 11 of the 91 have no H_u of cubic rank 1 (R7173), corrected counts in wide_check_all.json"},
 "coverage": "models with lower bound of P <= 18 found by a2cubed_wide_index.cs in the cases listed; samples, except where the report says complete",
 "not reproduced by the second engine, left out": [],
 "cases": {
@@ -534,7 +535,7 @@ true
 "218": "4",
 "223": "10",
 "235": "4"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -821,7 +822,7 @@ true
 "211": "6",
 "214": "6",
 "221": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -1103,7 +1104,7 @@ true
 "87": "12",
 "88": "36",
 "190": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -1392,7 +1393,7 @@ true
 "133": "168/13",
 "135": "456/13",
 "162": "252/13"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -1756,7 +1757,7 @@ true
 "178": "30",
 "186": "24",
 "196": "6"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -2035,7 +2036,7 @@ true
 "241": "13",
 "242": "41",
 "243": "41"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -2351,7 +2352,7 @@ true
 "222": "156/5",
 "225": "48/5",
 "229": "6/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -2678,7 +2679,7 @@ true
 "236": "12",
 "270": "12",
 "271": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -3030,7 +3031,7 @@ true
 "114": "6",
 "192": "6",
 "226": "21"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -3304,7 +3305,7 @@ true
 "144": "6",
 "228": "6",
 "229": "6"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -3637,7 +3638,7 @@ true
 "178": "6",
 "179": "6",
 "192": "6"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -4014,7 +4015,7 @@ true
 "238": "24/7",
 "239": "72/7",
 "250": "48/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -4306,7 +4307,7 @@ true
 "210": "24",
 "229": "6",
 "233": "15"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -4604,7 +4605,7 @@ true
 "100": "66/5",
 "120": "24/5",
 "169": "78/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -4852,7 +4853,7 @@ true
 "197": "2",
 "198": "4/5",
 "199": "4/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -5095,7 +5096,7 @@ true
 "1": "6",
 "28": "12",
 "51": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -5340,7 +5341,7 @@ true
 "1": "6",
 "29": "12",
 "51": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -5587,7 +5588,7 @@ true
 "79": "48/5",
 "176": "24/5",
 "199": "12/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -5835,7 +5836,7 @@ true
 "164": "84/5",
 "167": "36/5",
 "178": "12/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -6078,7 +6079,7 @@ true
 "1": "6",
 "49": "12",
 "69": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -6326,7 +6327,7 @@ true
 "183": "36/11",
 "191": "108/11",
 "197": "84/11"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -6575,7 +6576,7 @@ true
 "64": "96/13",
 "72": "84/13",
 "137": "192/13"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -6821,7 +6822,7 @@ true
 "61": "12",
 "69": "3",
 "196": "3"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -7075,7 +7076,7 @@ true
 "147": "8",
 "150": "24",
 "167": "16"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -7335,7 +7336,7 @@ true
 "198": "10",
 "201": "12",
 "204": "4"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -7608,7 +7609,7 @@ true
 "161": "24",
 "214": "4",
 "224": "36"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -7891,7 +7892,7 @@ true
 "133": "16",
 "207": "48",
 "232": "4"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -8166,7 +8167,7 @@ true
 "223": "36/11",
 "245": "120/11",
 "246": "24"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -8444,7 +8445,7 @@ true
 "172": "168/5",
 "174": "8",
 "219": "124/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -8686,7 +8687,7 @@ true
 "88": "22",
 "116": "6",
 "194": "18"
-}
+}, "exact point satisfies": "every generator, only the Standard Model left (R7171)"
 },
 "hidden groups (F5)": [
 {
@@ -8933,7 +8934,7 @@ true
 "124": "8",
 "164": "10",
 "211": "24"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -9181,7 +9182,7 @@ true
 "76": "64/3",
 "98": "16/3",
 "131": "64/3"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -9428,7 +9429,7 @@ true
 "80": "6",
 "111": "24",
 "116": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -9677,7 +9678,7 @@ true
 "113": "156/7",
 "119": "204/7",
 "186": "12/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -9926,7 +9927,7 @@ true
 "121": "12",
 "124": "48/7",
 "228": "132/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -10200,7 +10201,7 @@ true
 "168": "2",
 "183": "28",
 "200": "28"
-}
+}, "exact point satisfies": "every generator, only the Standard Model left (R7171)"
 },
 "hidden groups (F5)": [
 {
@@ -10447,7 +10448,7 @@ true
 "113": "144/19",
 "172": "468/19",
 "199": "132/19"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -10692,7 +10693,7 @@ true
 "168": "12/5",
 "195": "12/5",
 "207": "48/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -10994,7 +10995,7 @@ true
 "234": "16/5",
 "267": "12",
 "281": "24/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -11327,7 +11328,7 @@ true
 "215": "12",
 "223": "48/7",
 "224": "192/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -11612,7 +11613,7 @@ true
 "256": "36",
 "257": "36",
 "260": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -11944,7 +11945,7 @@ true
 "186": "1",
 "201": "5",
 "208": "2"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -12220,7 +12221,7 @@ true
 "155": "8",
 "179": "16",
 "203": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -12504,7 +12505,7 @@ true
 "43": "54/5",
 "69": "24",
 "208": "36/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -12776,7 +12777,7 @@ true
 "152": "12",
 "177": "12",
 "204": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -13062,7 +13063,7 @@ true
 "226": "12/11",
 "230": "492/11",
 "233": "60"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -13384,7 +13385,7 @@ true
 "53": "16",
 "203": "16",
 "206": "6"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -13631,7 +13632,7 @@ true
 "59": "36/5",
 "111": "48/5",
 "181": "36/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -13907,7 +13908,7 @@ true
 "86": "4/3",
 "91": "32/3",
 "161": "8/3"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -14189,7 +14190,7 @@ true
 "249": "78/7",
 "251": "114/7",
 "259": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -14447,7 +14448,7 @@ true
 "92": "12",
 "123": "12",
 "180": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -14717,7 +14718,7 @@ true
 "218": "15/4",
 "219": "15/4",
 "221": "45/4"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -14986,7 +14987,7 @@ true
 "166": "6/7",
 "174": "102/7",
 "179": "66/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -15237,7 +15238,7 @@ true
 "209": "252/11",
 "220": "96/11",
 "246": "60/11"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -15544,7 +15545,7 @@ true
 "229": "2/5",
 "231": "22/5",
 "243": "4"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -15815,7 +15816,7 @@ true
 "189": "4",
 "190": "8",
 "220": "4"
-}
+}, "exact point satisfies": "every generator, only the Standard Model left (R7171)"
 },
 "hidden groups (F5)": [
 {
@@ -16058,7 +16059,7 @@ true
 "58": "12",
 "80": "12",
 "195": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -16322,7 +16323,7 @@ true
 "193": "9",
 "202": "63/5",
 "209": "72/5"
-}
+}, "exact point satisfies": "every generator, only the Standard Model left (R7171)"
 },
 "hidden groups (F5)": [
 {
@@ -16584,7 +16585,7 @@ true
 "229": "12",
 "230": "6",
 "239": "36/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -16889,7 +16890,7 @@ true
 "248": "12",
 "249": "16",
 "266": "20"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -17152,7 +17153,7 @@ true
 "50": "12",
 "61": "12",
 "139": "6"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -17432,7 +17433,7 @@ true
 "135": "3",
 "216": "12",
 "225": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -17698,7 +17699,7 @@ true
 "146": "24",
 "190": "12",
 "192": "48"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -18004,7 +18005,7 @@ true
 "212": "45/2",
 "216": "9",
 "220": "3"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -18271,7 +18272,7 @@ true
 "205": "432/19",
 "231": "360/19",
 "239": "222/19"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -18595,7 +18596,7 @@ true
 "227": "16/5",
 "228": "4/5",
 "229": "64/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -18890,7 +18891,7 @@ true
 "233": "324/17",
 "264": "72/17",
 "266": "72/17"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -19240,7 +19241,7 @@ true
 "176": "4",
 "183": "24",
 "203": "8"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -19508,7 +19509,7 @@ true
 "165": "9",
 "172": "15",
 "194": "6"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -19782,7 +19783,7 @@ true
 "108": "288/13",
 "131": "108/13",
 "132": "336/13"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -20037,7 +20038,7 @@ true
 "131": "2",
 "171": "4",
 "172": "4"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -20312,7 +20313,7 @@ true
 "156": "12",
 "160": "2",
 "163": "2"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -20580,7 +20581,7 @@ true
 "171": "24/7",
 "183": "48/7",
 "214": "60/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -20838,7 +20839,7 @@ true
 "49": "30/13",
 "60": "48/13",
 "90": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -21114,7 +21115,7 @@ true
 "131": "12",
 "173": "8",
 "174": "8"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -21380,7 +21381,7 @@ true
 "150": "31",
 "154": "22",
 "177": "5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -21660,7 +21661,7 @@ true
 "135": "90/7",
 "148": "24",
 "189": "24"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -21957,7 +21958,7 @@ true
 "183": "348/23",
 "192": "12/23",
 "193": "84/23"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -22206,7 +22207,7 @@ true
 "98": "72/7",
 "212": "12/7",
 "214": "144/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -22446,7 +22447,7 @@ true
 "115": "20/3",
 "162": "20/3",
 "216": "8/3"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -22683,7 +22684,7 @@ true
 "147": "12",
 "172": "6",
 "195": "6"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -22922,7 +22923,7 @@ true
 "171": "16",
 "195": "8/5",
 "219": "36/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -23160,7 +23161,7 @@ true
 "128": "12",
 "149": "12",
 "214": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -23407,7 +23408,7 @@ true
 "144": "36/5",
 "202": "84/5",
 "217": "36/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -23690,7 +23691,7 @@ true
 "133": "192/11",
 "180": "12/11",
 "196": "36/11"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -23966,7 +23967,7 @@ true
 "229": "408/23",
 "230": "12",
 "234": "540/23"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -24247,7 +24248,7 @@ true
 "82": "192/7",
 "165": "72/7",
 "186": "108/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -24509,7 +24510,7 @@ true
 "181": "8",
 "209": "16",
 "266": "16"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -24805,7 +24806,7 @@ true
 "139": "12",
 "226": "8/3",
 "227": "56/3"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -25171,7 +25172,7 @@ true
 "191": "12",
 "231": "8",
 "236": "8"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -25461,7 +25462,7 @@ true
 "213": "12",
 "226": "12",
 "227": "24"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -25700,7 +25701,7 @@ true
 "182": "6",
 "183": "171/2",
 "193": "54"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -26011,7 +26012,7 @@ true
 "173": "18",
 "222": "34",
 "234": "48"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -26326,7 +26327,7 @@ true
 "220": "14/3",
 "221": "14/3",
 "261": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -26680,7 +26681,7 @@ true
 "293": "40",
 "295": "8/3",
 "305": "16/3"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -27069,7 +27070,7 @@ true
 "200": "94/3",
 "207": "4",
 "242": "20"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -27330,7 +27331,7 @@ true
 "96": "36/5",
 "134": "48/5",
 "226": "108/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -27586,7 +27587,7 @@ true
 "203": "39",
 "213": "201/4",
 "228": "39"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -28258,7 +28259,7 @@ true
 "198": "12",
 "199": "12",
 "260": "24"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -28578,7 +28579,7 @@ true
 "248": "12",
 "250": "2/3",
 "273": "18"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -28955,7 +28956,7 @@ true
 "214": "128/9",
 "226": "260/9",
 "243": "44/3"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -29246,7 +29247,7 @@ true
 "232": "57/4",
 "236": "9/2",
 "271": "3/2"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -29576,7 +29577,7 @@ true
 "244": "171/13",
 "248": "9/13",
 "249": "9/13"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -29889,7 +29890,7 @@ true
 "166": "3",
 "173": "12",
 "197": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -30165,7 +30166,7 @@ true
 "219": "32/3",
 "247": "24",
 "248": "16/3"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -30500,7 +30501,7 @@ true
 "144": "116/3",
 "163": "28/3",
 "198": "8/3"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -30780,7 +30781,7 @@ true
 "163": "48/13",
 "164": "48/13",
 "231": "408/13"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -31098,7 +31099,7 @@ true
 "219": "324/17",
 "229": "348/17",
 "241": "384/17"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -31395,7 +31396,7 @@ true
 "196": "12",
 "222": "48/5",
 "225": "48/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -31666,7 +31667,7 @@ true
 "exact point": {
 "115": "12",
 "129": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -32006,7 +32007,7 @@ true
 "201": "36/5",
 "231": "48/5",
 "260": "96/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -32291,7 +32292,7 @@ true
 "190": "80/7",
 "195": "92/7",
 "200": "44/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -32955,7 +32956,7 @@ true
 "88": "12",
 "103": "12",
 "193": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -33223,7 +33224,7 @@ true
 "241": "12/11",
 "247": "138/11",
 "249": "138/11"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -33532,7 +33533,7 @@ true
 "242": "12",
 "251": "12",
 "252": "24"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -33824,7 +33825,7 @@ true
 "162": "96/13",
 "203": "108/13",
 "220": "24"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -34115,7 +34116,7 @@ true
 "232": "288/37",
 "235": "384/37",
 "236": "756/37"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -34396,7 +34397,7 @@ true
 "209": "210/11",
 "228": "42/11",
 "244": "48/11"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -34660,7 +34661,7 @@ true
 "184": "36",
 "219": "24",
 "252": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -34973,7 +34974,7 @@ true
 "269": "198/5",
 "277": "63/5",
 "312": "3"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -35344,7 +35345,7 @@ true
 "132": "216/7",
 "174": "144/7",
 "231": "30"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -35604,7 +35605,7 @@ true
 "220": "4",
 "233": "16",
 "234": "88/3"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -35870,7 +35871,7 @@ true
 "237": "2",
 "239": "2",
 "245": "8"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -36129,7 +36130,7 @@ true
 "174": "9/4",
 "175": "9/4",
 "219": "27/4"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -36483,7 +36484,7 @@ true
 "214": "144/7",
 "235": "60/7",
 "244": "12/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -36749,7 +36750,7 @@ true
 "127": "30",
 "163": "28",
 "164": "20"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -37035,7 +37036,7 @@ true
 "218": "96/5",
 "220": "96/5",
 "287": "42/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -37421,7 +37422,7 @@ true
 "77": "24",
 "191": "12",
 "202": "18"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -37654,7 +37655,7 @@ true
 "260": "15",
 "262": "15",
 "271": "15"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -37940,7 +37941,7 @@ true
 "267": "72/7",
 "271": "64/7",
 "272": "164/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -38213,7 +38214,7 @@ true
 "149": "204/5",
 "153": "108/25",
 "200": "24/25"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -38443,7 +38444,7 @@ true
 "148": "32",
 "164": "48",
 "194": "8"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -38676,7 +38677,7 @@ true
 "176": "24",
 "189": "12",
 "190": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -38936,7 +38937,7 @@ true
 "179": "12/7",
 "180": "48/7",
 "207": "24/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -39265,7 +39266,7 @@ true
 "60": "84/13",
 "69": "384/13",
 "172": "480/13"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -39502,7 +39503,7 @@ true
 "225": "18",
 "229": "18",
 "230": "18"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -39894,7 +39895,7 @@ true
 "50": "16/3",
 "148": "6",
 "149": "34/3"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -40159,7 +40160,7 @@ true
 "90": "57/4",
 "178": "9/2",
 "191": "33/4"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -40406,7 +40407,7 @@ true
 "61": "66/5",
 "98": "12/5",
 "195": "114/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -40645,7 +40646,7 @@ true
 "178": "12",
 "186": "36/5",
 "199": "24"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -40916,7 +40917,7 @@ true
 "155": "33",
 "174": "15",
 "192": "9"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -41187,7 +41188,7 @@ true
 "128": "24",
 "225": "12",
 "238": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -41427,7 +41428,7 @@ true
 "207": "132/25",
 "211": "204/25",
 "220": "372/25"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -41679,7 +41680,7 @@ true
 "223": "12",
 "232": "12",
 "237": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -41970,7 +41971,7 @@ true
 "219": "36/5",
 "220": "36/5",
 "224": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -42275,7 +42276,7 @@ true
 "229": "36/25",
 "230": "288/25",
 "233": "36/25"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -42587,7 +42588,7 @@ true
 "95": "12",
 "196": "12",
 "197": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -42846,7 +42847,7 @@ true
 "94": "108/7",
 "96": "60/7",
 "224": "48/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -43104,7 +43105,7 @@ true
 "88": "6",
 "94": "6",
 "223": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -43340,7 +43341,7 @@ true
 "261": "48/11",
 "270": "60/11",
 "271": "60/11"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -43630,7 +43631,7 @@ true
 "167": "27/2",
 "193": "15/2",
 "223": "15"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -43893,7 +43894,7 @@ true
 "184": "12",
 "186": "132/19",
 "188": "132/19"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -44213,7 +44214,7 @@ true
 "143": "36/13",
 "219": "12/13",
 "253": "480/13"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -44464,7 +44465,7 @@ true
 "202": "36",
 "203": "36",
 "219": "276/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -44734,7 +44735,7 @@ true
 "212": "15/2",
 "215": "15/2",
 "224": "15/2"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -45003,7 +45004,7 @@ true
 "202": "6",
 "210": "9",
 "216": "9"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -45295,7 +45296,7 @@ true
 "218": "12/5",
 "222": "12/5",
 "233": "12/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -45566,7 +45567,7 @@ true
 "117": "24/13",
 "175": "132/13",
 "178": "336/13"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -45809,7 +45810,7 @@ true
 "5": "12",
 "36": "12",
 "79": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -46041,7 +46042,7 @@ true
 "194": "45/2",
 "202": "69/2",
 "206": "111/4"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -46274,7 +46275,7 @@ true
 "220": "12/7",
 "241": "132/7",
 "242": "240/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -46510,7 +46511,7 @@ true
 "114": "12",
 "177": "36",
 "226": "16"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -46797,7 +46798,7 @@ true
 "233": "96/17",
 "253": "168/17",
 "267": "216/17"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -47095,7 +47096,7 @@ true
 "100": "12",
 "166": "6",
 "169": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -47330,7 +47331,7 @@ true
 "263": "120/7",
 "267": "48/7",
 "296": "12/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -47568,7 +47569,7 @@ true
 "220": "30",
 "249": "30",
 "250": "24"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -47823,7 +47824,7 @@ true
 "185": "32",
 "206": "20",
 "220": "20"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -48102,7 +48103,7 @@ true
 "213": "68/13",
 "230": "12/13",
 "240": "92/13"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -48397,7 +48398,7 @@ true
 "221": "30",
 "229": "36/7",
 "231": "510/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -48653,7 +48654,7 @@ true
 "197": "30",
 "203": "2",
 "219": "16"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -48916,7 +48917,7 @@ true
 "165": "12",
 "189": "12",
 "193": "24"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -49177,7 +49178,7 @@ true
 "220": "12",
 "233": "10",
 "235": "6"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -49437,7 +49438,7 @@ true
 "212": "76/17",
 "219": "20",
 "226": "320/17"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -49684,7 +49685,7 @@ true
 "105": "6",
 "138": "6",
 "172": "6"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -49942,7 +49943,7 @@ true
 "220": "108/5",
 "231": "84/5",
 "235": "12/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -50204,7 +50205,7 @@ true
 "220": "17",
 "248": "25",
 "263": "1"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -50522,7 +50523,7 @@ true
 "142": "24",
 "150": "12",
 "225": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -50797,7 +50798,7 @@ true
 "85": "48/11",
 "107": "72/11",
 "110": "72/11"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -51030,7 +51031,7 @@ true
 "158": "6/5",
 "199": "66/5",
 "204": "78/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -51260,7 +51261,7 @@ true
 "84": "4/3",
 "103": "8",
 "105": "16/3"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -51509,7 +51510,7 @@ true
 ],
 "exact point": {
 "73": "36"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -51746,7 +51747,7 @@ true
 "222": "2",
 "231": "6",
 "233": "6"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -52010,7 +52011,7 @@ true
 "201": "14",
 "207": "2",
 "218": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -52249,7 +52250,7 @@ true
 "161": "1",
 "251": "3",
 "274": "20"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -52491,7 +52492,7 @@ true
 "231": "16/5",
 "232": "16/5",
 "247": "112/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -52806,7 +52807,7 @@ true
 "190": "72/7",
 "199": "240/7",
 "223": "180/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -53050,7 +53051,7 @@ true
 "202": "20",
 "204": "12",
 "237": "24"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -53341,7 +53342,7 @@ true
 "216": "120/13",
 "231": "60/13",
 "238": "36/13"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -53619,7 +53620,7 @@ true
 "211": "16",
 "265": "42",
 "266": "4"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -53930,7 +53931,7 @@ true
 "217": "6",
 "220": "3",
 "221": "3"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -54218,7 +54219,7 @@ true
 "147": "132/7",
 "194": "54/7",
 "196": "54/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -54449,7 +54450,7 @@ true
 "124": "18",
 "157": "24",
 "212": "30"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -54691,7 +54692,7 @@ true
 "241": "270/13",
 "242": "126/13",
 "243": "126/13"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -55005,7 +55006,7 @@ true
 "159": "21",
 "164": "6",
 "229": "27"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -55327,7 +55328,7 @@ true
 "171": "12",
 "239": "48",
 "254": "72"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -55631,7 +55632,7 @@ true
 "211": "12",
 "267": "6",
 "282": "18"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -55920,7 +55921,7 @@ true
 "238": "24/5",
 "248": "54/5",
 "249": "84/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -56236,7 +56237,7 @@ true
 "174": "8",
 "182": "4",
 "204": "4"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -56470,7 +56471,7 @@ true
 "163": "12/7",
 "164": "66/7",
 "186": "132/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -56766,7 +56767,7 @@ true
 "232": "96/5",
 "233": "48",
 "243": "216/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -57081,7 +57082,7 @@ true
 "240": "108/7",
 "241": "24/7",
 "243": "72/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -57356,7 +57357,7 @@ true
 "205": "24",
 "250": "44",
 "263": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -57642,7 +57643,7 @@ true
 "77": "24",
 "102": "12",
 "117": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -57904,7 +57905,7 @@ true
 "192": "51/4",
 "211": "33/4",
 "217": "21/2"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -58142,7 +58143,7 @@ true
 "225": "48/7",
 "244": "180/7",
 "282": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -58376,7 +58377,7 @@ true
 "239": "12",
 "240": "12",
 "259": "204/13"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -58635,7 +58636,7 @@ true
 "166": "144/5",
 "216": "336/5",
 "219": "36"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -58898,7 +58899,7 @@ true
 "108": "36/7",
 "126": "108/7",
 "169": "36/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -59127,7 +59128,7 @@ true
 "134": "27/5",
 "139": "18/5",
 "185": "3"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -59366,7 +59367,7 @@ false
 "106": "9/4",
 "180": "39/4",
 "209": "39/4"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -59594,7 +59595,7 @@ false
 "88": "2",
 "185": "4",
 "214": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -59804,7 +59805,7 @@ true
 "141": "18",
 "162": "15",
 "186": "3"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -60049,7 +60050,7 @@ true
 "190": "84/19",
 "200": "132/19",
 "208": "156/19"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -60300,7 +60301,7 @@ true
 "230": "51/2",
 "236": "18",
 "237": "117/4"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -60602,7 +60603,7 @@ true
 "111": "6",
 "167": "6",
 "179": "6"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -60874,7 +60875,7 @@ true
 "197": "60/7",
 "206": "60/7",
 "224": "132/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -61196,7 +61197,7 @@ false
 "199": "36",
 "200": "24",
 "202": "36"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -61435,7 +61436,7 @@ false
 "48": "72/19",
 "80": "54/19",
 "115": "126/19"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -61889,7 +61890,7 @@ true
 "100": "36",
 "106": "24",
 "149": "24"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -62146,7 +62147,7 @@ true
 "184": "12",
 "199": "24",
 "203": "4"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -62387,7 +62388,7 @@ true
 "172": "8",
 "213": "16/3",
 "214": "44/3"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -62638,7 +62639,7 @@ false
 "140": "144/5",
 "166": "63/5",
 "188": "9"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -62856,7 +62857,7 @@ false
 "78": "6",
 "102": "6",
 "128": "6"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -63081,7 +63082,7 @@ false
 "126": "60",
 "162": "6",
 "185": "72"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -63312,7 +63313,7 @@ false
 "122": "52",
 "192": "12",
 "228": "16"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -63533,7 +63534,7 @@ false
 "140": "12/5",
 "200": "156/5",
 "231": "164/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -63749,7 +63750,7 @@ true
 "208": "6",
 "209": "18",
 "210": "36"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -63988,7 +63989,7 @@ true
 "192": "8",
 "193": "12",
 "196": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -64255,7 +64256,7 @@ false
 "154": "144/13",
 "164": "36/13",
 "217": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -64494,7 +64495,7 @@ true
 "96": "10",
 "98": "8",
 "155": "6"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -64739,7 +64740,7 @@ true
 "158": "24/5",
 "199": "12",
 "203": "48/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -64988,7 +64989,7 @@ true
 "170": "40/3",
 "199": "16",
 "200": "20/3"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -65223,7 +65224,7 @@ true
 "190": "52/7",
 "219": "116/7",
 "224": "132/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -65460,7 +65461,7 @@ true
 "235": "3",
 "246": "9",
 "248": "6"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -65751,7 +65752,7 @@ true
 "121": "6",
 "183": "6",
 "189": "6"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -66017,7 +66018,7 @@ false
 "64": "12",
 "187": "12",
 "202": "24"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -66237,7 +66238,7 @@ true
 "241": "504/29",
 "242": "600/29",
 "246": "444/29"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -66525,7 +66526,7 @@ true
 "203": "12",
 "223": "12",
 "230": "23/2"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -66783,7 +66784,7 @@ false
 "177": "9",
 "184": "9",
 "188": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -67024,7 +67025,7 @@ false
 "161": "6/5",
 "185": "12/5",
 "190": "42/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -67238,7 +67239,7 @@ true
 "147": "96/11",
 "255": "24/11",
 "256": "276/11"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -67504,7 +67505,7 @@ false
 "179": "27",
 "192": "9",
 "214": "30"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -67729,7 +67730,7 @@ false
 "171": "18",
 "178": "9",
 "191": "6"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -67953,7 +67954,7 @@ true
 "186": "12",
 "195": "12",
 "199": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -68187,7 +68188,7 @@ true
 "195": "12",
 "201": "24",
 "217": "30"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -68438,7 +68439,7 @@ true
 "145": "24",
 "146": "60",
 "172": "24"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -68712,7 +68713,7 @@ false
 "177": "108/13",
 "238": "48/13",
 "248": "36/13"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -68944,7 +68945,7 @@ true
 "206": "144/13",
 "207": "144/13",
 "210": "132/13"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -69179,7 +69180,7 @@ true
 "231": "28/3",
 "240": "28/3",
 "253": "4"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -69414,7 +69415,7 @@ true
 "196": "24",
 "217": "12",
 "237": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -69694,7 +69695,7 @@ true
 "3": "12",
 "155": "12",
 "175": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -70011,7 +70012,7 @@ true
 "178": "72/5",
 "215": "72",
 "218": "456/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -70277,7 +70278,7 @@ true
 "232": "78",
 "239": "3",
 "241": "21"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -70533,7 +70534,7 @@ false
 "123": "24",
 "182": "12",
 "192": "48"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -70770,7 +70771,7 @@ true
 "153": "16",
 "182": "12",
 "184": "20"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -71007,7 +71008,7 @@ true
 "216": "108/5",
 "222": "24",
 "231": "24/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -71322,7 +71323,7 @@ true
 "176": "19",
 "193": "3",
 "194": "3"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -71553,7 +71554,7 @@ false
 "159": "12",
 "187": "4",
 "202": "20"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -71772,7 +71773,7 @@ false
 "79": "15",
 "81": "12",
 "123": "9"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -72031,7 +72032,7 @@ false
 "3": "6",
 "4": "24",
 "184": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -72277,7 +72278,7 @@ false
 "170": "4",
 "190": "6",
 "192": "4"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -72518,7 +72519,7 @@ false
 "114": "36",
 "189": "12",
 "190": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -72765,7 +72766,7 @@ false
 "195": "84/13",
 "197": "48/13",
 "199": "240/13"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -72996,7 +72997,7 @@ false
 "173": "84/5",
 "214": "36/5",
 "216": "24"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -73248,7 +73249,7 @@ false
 "178": "6",
 "179": "16",
 "205": "6"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -73468,7 +73469,7 @@ false
 "20": "27",
 "26": "9",
 "40": "9"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -73697,7 +73698,7 @@ false
 "43": "12",
 "51": "8",
 "52": "4"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -73937,7 +73938,7 @@ false
 "20": "144/5",
 "111": "54/5",
 "200": "252/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -74168,7 +74169,7 @@ false
 "205": "4",
 "214": "30",
 "216": "24"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -74428,7 +74429,7 @@ false
 "207": "15/2",
 "208": "15/2",
 "209": "15/2"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -74677,7 +74678,7 @@ false
 "73": "42",
 "75": "21",
 "77": "42"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -74919,7 +74920,7 @@ false
 "136": "216/11",
 "142": "216/11",
 "219": "108/11"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -75148,7 +75149,7 @@ false
 "206": "45/4",
 "215": "3/2",
 "241": "21/2"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -75368,7 +75369,7 @@ false
 "3": "6",
 "4": "24",
 "184": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -75615,7 +75616,7 @@ false
 "157": "12",
 "177": "54/7",
 "193": "12/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -75826,7 +75827,7 @@ false
 "178": "216/5",
 "183": "36",
 "184": "36/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -76053,7 +76054,7 @@ false
 "183": "27/2",
 "191": "12",
 "210": "9/2"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -76281,7 +76282,7 @@ false
 "162": "36",
 "216": "12",
 "230": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -76539,7 +76540,7 @@ false
 "20": "27",
 "24": "9",
 "46": "9"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -76774,7 +76775,7 @@ false
 "214": "18",
 "222": "96/7",
 "223": "54/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -76986,7 +76987,7 @@ false
 "86": "27",
 "160": "3",
 "220": "18"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -77224,7 +77225,7 @@ false
 "59": "72/5",
 "60": "36",
 "181": "132/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -77513,7 +77514,7 @@ false
 "168": "192/7",
 "183": "108/7",
 "229": "108/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -77726,7 +77727,7 @@ false
 "124": "4",
 "185": "4",
 "216": "8"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -77965,7 +77966,7 @@ false
 "160": "108/13",
 "234": "84/13",
 "274": "168/13"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -78249,7 +78250,7 @@ false
 "61": "20",
 "115": "16",
 "117": "36"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -78496,7 +78497,7 @@ false
 "70": "24",
 "97": "8",
 "198": "14"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -78732,7 +78733,7 @@ false
 "127": "12",
 "165": "20",
 "173": "8"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -78968,7 +78969,7 @@ false
 "236": "168/53",
 "274": "240/53",
 "279": "1092/53"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -79222,7 +79223,7 @@ false
 "156": "12/7",
 "161": "144/7",
 "168": "12/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -79431,7 +79432,7 @@ false
 "174": "12",
 "181": "12",
 "201": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -79639,7 +79640,7 @@ false
 "105": "4",
 "146": "4",
 "211": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -79852,7 +79853,7 @@ false
 "133": "12",
 "168": "24",
 "178": "24"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -80070,7 +80071,7 @@ false
 "217": "62/3",
 "219": "110/3",
 "234": "4/3"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -80297,7 +80298,7 @@ false
 "179": "9/4",
 "183": "57/4",
 "213": "6"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -80513,7 +80514,7 @@ false
 "178": "3",
 "219": "27/2",
 "226": "87/4"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -80794,7 +80795,7 @@ false
 "92": "12",
 "110": "24",
 "236": "36"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -81043,7 +81044,7 @@ false
 "3": "18",
 "106": "60",
 "118": "60"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -81277,7 +81278,7 @@ false
 "201": "44",
 "236": "12",
 "242": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -81571,7 +81572,7 @@ false
 "85": "21",
 "132": "6",
 "133": "3"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -81828,7 +81829,7 @@ false
 "162": "16",
 "265": "4",
 "266": "8"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -82082,7 +82083,7 @@ false
 "143": "6",
 "240": "30",
 "243": "18"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -82369,7 +82370,7 @@ false
 "3": "18",
 "95": "60",
 "141": "60"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -82598,7 +82599,7 @@ false
 "100": "72",
 "103": "12",
 "104": "24"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -82831,7 +82832,7 @@ false
 "206": "114/11",
 "208": "336/11",
 "267": "336/11"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -83082,7 +83083,7 @@ false
 "128": "8/3",
 "129": "14",
 "130": "10/3"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -83353,7 +83354,7 @@ false
 "122": "24",
 "123": "12",
 "124": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -83638,7 +83639,7 @@ false
 "211": "9",
 "264": "30",
 "300": "6"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -83871,7 +83872,7 @@ false
 "232": "36",
 "235": "12",
 "253": "9"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -84103,7 +84104,7 @@ false
 "122": "24",
 "123": "24",
 "128": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -84389,7 +84390,7 @@ false
 "163": "108/17",
 "225": "12/17",
 "244": "54/17"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -84642,7 +84643,7 @@ false
 "214": "4",
 "249": "36",
 "258": "64/3"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -84866,7 +84867,7 @@ false
 "160": "36",
 "179": "36",
 "189": "36"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -85183,7 +85184,7 @@ false
 "297": "12/11",
 "300": "72/11",
 "301": "204/11"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -85510,7 +85511,7 @@ false
 "130": "2",
 "238": "4",
 "245": "4"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -85746,7 +85747,7 @@ false
 "209": "88",
 "219": "44",
 "240": "8"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -86019,7 +86020,7 @@ false
 "265": "132/5",
 "266": "72/5",
 "267": "108/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -86314,7 +86315,7 @@ true
 "175": "12",
 "229": "12",
 "243": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -86646,7 +86647,7 @@ true
 "211": "56/17",
 "230": "4",
 "233": "12/17"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -86952,7 +86953,7 @@ true
 "232": "3",
 "233": "3",
 "237": "6"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -87256,7 +87257,7 @@ true
 "253": "6",
 "259": "6",
 "260": "132/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -87560,7 +87561,7 @@ true
 "239": "70/3",
 "257": "12",
 "265": "18"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -87946,7 +87947,7 @@ true
 "224": "66/7",
 "240": "6/7",
 "251": "12/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -88236,7 +88237,7 @@ true
 "85": "12",
 "231": "24",
 "232": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -88618,7 +88619,7 @@ true
 "207": "11",
 "223": "8",
 "243": "41"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -88914,7 +88915,7 @@ true
 "220": "18",
 "221": "6",
 "222": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -89167,7 +89168,7 @@ true
 "27": "12",
 "96": "12",
 "97": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -89413,7 +89414,7 @@ true
 "253": "36/5",
 "272": "144/5",
 "273": "84/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -89681,7 +89682,7 @@ true
 "144": "12/7",
 "179": "36/7",
 "246": "12/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -89954,7 +89955,7 @@ true
 "225": "196/9",
 "252": "128/9",
 "272": "16"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -90198,7 +90199,7 @@ true
 "27": "12",
 "97": "12",
 "239": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -90451,7 +90452,7 @@ true
 "189": "24",
 "207": "12",
 "224": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -90700,7 +90701,7 @@ true
 "155": "6",
 "215": "12",
 "217": "6"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -90951,7 +90952,7 @@ true
 "248": "9",
 "260": "3",
 "261": "18"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -91205,7 +91206,7 @@ true
 "201": "12",
 "203": "12",
 "250": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -91488,7 +91489,7 @@ true
 "158": "6",
 "163": "12",
 "238": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -91790,7 +91791,7 @@ true
 "267": "9",
 "270": "3",
 "271": "3"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -92127,7 +92128,7 @@ true
 "237": "42",
 "263": "12",
 "264": "48"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -92397,7 +92398,7 @@ true
 "222": "74/5",
 "250": "18/5",
 "271": "4"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -92649,7 +92650,7 @@ true
 "189": "6",
 "198": "6",
 "223": "6"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -92896,7 +92897,7 @@ true
 "213": "92/7",
 "248": "104/7",
 "267": "68/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -93153,7 +93154,7 @@ true
 "189": "12",
 "227": "15/2",
 "238": "9/2"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -93503,7 +93504,7 @@ true
 "131": "16/5",
 "201": "56/5",
 "259": "16/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -93839,7 +93840,7 @@ true
 "154": "84/13",
 "198": "120/13",
 "210": "84/13"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -94122,7 +94123,7 @@ true
 "249": "684/59",
 "250": "216/59",
 "254": "228/59"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -94445,7 +94446,7 @@ true
 "179": "2",
 "183": "12",
 "235": "24"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -94759,7 +94760,7 @@ true
 "253": "4",
 "254": "8",
 "286": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -95051,7 +95052,7 @@ true
 "242": "24/11",
 "244": "48/11",
 "246": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -95375,7 +95376,7 @@ true
 "216": "6",
 "262": "12/5",
 "306": "6/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -95688,7 +95689,7 @@ true
 "310": "44",
 "311": "8",
 "324": "36"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -95943,7 +95944,7 @@ true
 "151": "8",
 "181": "4",
 "194": "2"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -96203,7 +96204,7 @@ true
 "232": "12",
 "235": "174/17",
 "247": "288/17"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -96462,7 +96463,7 @@ true
 "197": "12",
 "199": "6",
 "201": "10"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -96717,7 +96718,7 @@ true
 "100": "27",
 "133": "24",
 "227": "18"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -96976,7 +96977,7 @@ true
 "211": "9",
 "224": "39/4",
 "228": "9/2"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -97215,7 +97216,7 @@ true
 "205": "48/5",
 "231": "68/5",
 "259": "112/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -97456,7 +97457,7 @@ true
 "138": "8",
 "237": "4",
 "238": "4"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -97755,7 +97756,7 @@ true
 "224": "1",
 "241": "1",
 "243": "11"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -98026,7 +98027,7 @@ true
 "106": "78/11",
 "107": "78/11",
 "218": "48/11"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -98259,7 +98260,7 @@ true
 "262": "8",
 "265": "16",
 "282": "16"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -98546,7 +98547,7 @@ true
 "251": "18/5",
 "275": "12",
 "276": "6/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -98847,7 +98848,7 @@ true
 "262": "270/13",
 "265": "270/13",
 "267": "48/13"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -99138,7 +99139,7 @@ true
 "285": "57/2",
 "286": "69/2",
 "287": "6"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -99486,7 +99487,7 @@ true
 "165": "3",
 "166": "38",
 "249": "11"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -99728,7 +99729,7 @@ true
 "156": "12/5",
 "186": "54/5",
 "240": "6/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -100032,7 +100033,7 @@ true
 "293": "20/3",
 "312": "8",
 "317": "52"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -100340,7 +100341,7 @@ true
 "247": "136/5",
 "269": "76/5",
 "270": "28"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -100625,7 +100626,7 @@ true
 "203": "12",
 "258": "12",
 "271": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -100858,7 +100859,7 @@ true
 "221": "12",
 "278": "4",
 "279": "18"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -101147,7 +101148,7 @@ true
 "151": "6",
 "163": "18",
 "186": "15"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -101756,7 +101757,7 @@ true
 "249": "16/5",
 "262": "44/5",
 "294": "64/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -102019,7 +102020,7 @@ true
 "169": "24",
 "201": "6",
 "250": "24"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -102267,7 +102268,7 @@ true
 "179": "144/7",
 "182": "78/7",
 "200": "78/7"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -102514,7 +102515,7 @@ true
 "245": "84/5",
 "255": "84/5",
 "261": "108/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -102751,7 +102752,7 @@ true
 "147": "24/5",
 "191": "32/5",
 "233": "8"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -103012,7 +103013,7 @@ false
 "172": "144/11",
 "187": "24/11",
 "193": "72/11"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -103224,7 +103225,7 @@ true
 "148": "12",
 "151": "24",
 "172": "24"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -103463,7 +103464,7 @@ true
 "223": "8",
 "232": "120",
 "233": "64"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -103727,7 +103728,7 @@ false
 "216": "24/5",
 "224": "12",
 "230": "132/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -103956,7 +103957,7 @@ false
 "187": "126/5",
 "188": "42/5",
 "215": "132/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -104187,7 +104188,7 @@ false
 "207": "140/9",
 "213": "4/3",
 "229": "16/3"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -104404,7 +104405,7 @@ true
 "236": "24/5",
 "245": "36/5",
 "269": "156/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -104666,7 +104667,7 @@ true
 "195": "9/5",
 "239": "69/5",
 "241": "9/5"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -104936,7 +104937,7 @@ false
 "199": "21/2",
 "215": "33/2",
 "223": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -105155,7 +105156,7 @@ true
 "250": "16",
 "255": "20",
 "257": "36"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -105421,7 +105422,7 @@ true
 "98": "12",
 "113": "12",
 "197": "18"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -105661,7 +105662,7 @@ true
 "210": "144/11",
 "226": "12/11",
 "275": "156/11"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -105940,7 +105941,7 @@ true
 "218": "8",
 "262": "4",
 "275": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -106222,7 +106223,7 @@ true
 "174": "24",
 "183": "12",
 "265": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -106508,7 +106509,7 @@ true
 "251": "6",
 "254": "6",
 "338": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -107119,7 +107120,7 @@ false
 "177": "6",
 "203": "12",
 "211": "24"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -107353,7 +107354,7 @@ false
 "199": "12",
 "213": "6",
 "224": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -107580,7 +107581,7 @@ false
 "75": "12",
 "84": "36",
 "181": "24"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [],
 "two together": [],
@@ -107798,7 +107799,7 @@ false
 "138": "12",
 "155": "24",
 "213": "10"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {
@@ -108029,7 +108030,7 @@ false
 "266": "12",
 "294": "12",
 "295": "12"
-}
+}, "exact point satisfies": "Cartan D = 0 only"
 },
 "hidden groups (F5)": [
 {

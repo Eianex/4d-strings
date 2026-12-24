@@ -18,19 +18,19 @@ Se multiplica la intensidad inversa del color por 2, la de la débil por 3 y la 
 Ningún modelo fija por sí solo la intensidad de la cuerda.
 Hace falta que fuerzas ocultas se vuelvan intensas y creen una energía que frene ese campo. En el contenido 28 la única fuerza oculta tiene que romperse. En el 47 la carrera entre dos fuerzas pide coeficientes que las reglas no dan, y en el 56 las dos fuerzas acaban comportándose como una.
 
-@a2hex|a2c|condition|X|C|Hexalidad del protón en los 78 contenidos|78 contenidos; órdenes 2, 3 y sus productos: completo|24 dic|informe sin integrar: local-hexality.md; informe sin integrar: a2cubed-51-neutrinos.md; issue #857
-La única simetría sencilla que lo haría todo no aparece en ningún punto de equilibrio de los 78.
-La hexalidad combina la paridad de materia, de orden 2, con la trialidad bariónica, de orden 3. Prohíbe todas las vías de desintegración del protón y deja masas a los neutrinos. En los contenidos 7, 18, 27 y 32 las dos piezas existen por separado, pero juntas dejan pares extra sin masa. Descartado para la torsión usada y con todos los pares extra pesados.
-
-@a2sim|a2c|condition|S|D|Qué simetrías pueden proteger al protón|órdenes 2, 3, 6 y 9|24 dic|informe sin integrar: a2cubed-51-neutrinos.md; issue #857
+@a2sim|a2c|condition|S|D|Qué simetrías pueden proteger al protón|órdenes 2, 3, 6 y 9|24 dic|agents/opus-5.5-high/reports/a2cubed-51-neutrinos.md; R7078; issue #857
 Sin un factor 3 en la simetría no hay protección completa del protón. Demostrado para simetrías iguales en las tres familias.
 La paridad de materia (orden 2) prohíbe las vías rápidas y permite la lenta de dimensión 5. La trialidad bariónica (orden 3) prohíbe romper el número de quarks. La Z3 de B + L − 2Y prohíbe todo, pero obliga a tener neutrinos derechos sin masa propia. La hexalidad es la única sin inconvenientes. Coincide con una tabla ya publicada por otros autores.
 
-@a2cont|a2c|class|V|M|Los 78 contenidos de la primera muestra|78 modelos; 71 contenidos distintos; 75 de 77 con punto de equilibrio|24 dic|agents/opus-5.5-high/reports/local-a2cubed-rank.md; agents/opus-5.5-high/reports/local-a2cubed-proton.md; informe sin integrar: a2cubed-filters.md; R6522; R6800-R6805; R6840-R6845
+@a2cont|a2c|class|V|M|Los 78 contenidos de la primera muestra|78 modelos; 71 contenidos distintos; 7 pasan juntos los tres filtros|24 dic|agents/opus-5.5-high/reports/local-a2cubed-rank.md; agents/opus-5.5-high/reports/local-a2cubed-proton.md; agents/opus-5.5-high/reports/a2cubed-filters.md; R7098-R7102; R6522; R6800-R6805; R6840-R6845
 Contenido es la lista de partículas de un modelo. Cada uno pasa por tres filtros: fuerzas, top y protón.
-Los contenidos se numeran del 0 al 77. En 34 el Modelo Estándar es una fuerza aparte; en 44 está dentro de un grupo mayor que hay que romper. La tabla de filtros es de hoy, es parcial y se hizo a un lazo, con la torsión de referencia de cada uno.
+Los contenidos se numeran del 0 al 77. En 34 el Modelo Estándar es una fuerza aparte; en 44 está dentro de un grupo mayor que hay que romper. Las fuerzas pasan en 50, el top en 43 y la protección del protón en 18. Siete pasan los tres a la vez: 27, 37, 40, 47, 51, 55 y 65. Ninguna pareja de filtros excluye a la otra. Es una tabla a un lazo, con la torsión de referencia de cada uno, y pasarla no significa tener un vacío.
 
-@c28|a2cont|model|V|M|Contenido 28|26 pares extra; 99 campos neutros; 2 masas elegidas|24 dic|agents/opus-5.5-high/reports/a2cubed-28.md; agents/opus-5.5-high/reports/a2cubed-28-challenge.md; agents/opus-5.5-high/reports/a2cubed-28-qqql.md; R6523; R6720-R6727; R6740-R6745; R7030-R7035
+@c0|a2cont|model|V|C|Contenido 0 (modelo 0:2:1)|15 pares extra; 1 masa elegida|24 dic|agents/opus-5.5-high/reports/local-skeptic-3.md; agents/opus-5.5-high/reports/a2cubed-filters.md; R6858; R7100; informe sin integrar: local-light-vector.md
+Vivo, pero provisional: las fuerzas encajan si existe una fuerza débil derecha que se rompe cerca de 2·10¹⁰ GeV.
+Es el de menos pares de más de la muestra: 7 d, 5 L, 2 e y 1 u. Sin esa fuerza extra las tres intensidades fallan en 2,73. Son condiciones necesarias a un lazo. No se sabe todavía qué fija esa masa baja, ni si a la vez salen un Higgs ligero protegido, el top y un protón estable. Hay una revisión en curso y su veredicto puede cambiar.
+
+@c28|a2cont|model|V|M|Contenido 28|26 pares extra; 99 campos neutros; 2 masas elegidas|24 dic|agents/opus-5.5-high/reports/a2cubed-28.md; agents/opus-5.5-high/reports/a2cubed-28-challenge.md; agents/opus-5.5-high/reports/a2cubed-28-qqql.md; R6523; R6720-R6727; R6740-R6745; R7030-R7035; R7007
 EL FAVORITO. Top correcto, cargas enteras y un vacío hasta grado 7. Fallan las masas de las familias y el protón.
 Tiene exactamente un acoplo directo para el top, de valor 1,12 veces la intensidad de las fuerzas. Una paridad de materia evita que el protón se desintegre deprisa. Sobran 9 pares d, 8 L, 7 e, un sextete de color y un triplete débil. Las tres fuerzas encajan eligiendo dos masas, así que no es una predicción. Faltan también quién rompe la supersimetría y quién fija el dilatón.
 
@@ -38,7 +38,7 @@ Tiene exactamente un acoplo directo para el top, de valor 1,12 veces la intensid
 En equilibrio y con el Higgs del top ligero, pero el protón se desintegra demasiado rápido en el 98 % de los sorteos.
 Un par de tripletes de color de unos 10¹² GeV desintegra el protón por sí solo, y tendría que pesar unas 75 veces más. Además el quark bottom sale casi tan pesado como el top y el tau, 400 veces más ligero que el bottom. La primera estimación decía que las partículas supersimétricas debían pesar 10¹² GeV; la cuenta corregida baja a 2·10¹⁰.
 
-@c28v7|c28|vacuum|O|C|Vacío hasta grado 7 con los 27 pares pesados|12 sorteos|24 dic|informe sin integrar: a2cubed-28-susybreak.md; issue #857
+@c28v7|c28|vacuum|O|C|Vacío hasta grado 7 con los 27 pares pesados|9 de 12 sorteos|24 dic|agents/opus-5.5-high/reports/a2cubed-28-susybreak.md; R7007; issue #857
 El mejor equilibrio conseguido; el protón y las masas de las familias no se han mirado ahí.
 Apareció al buscar otra cosa. Al apagarse uno de los campos del vacío anterior, la energía llega a cero hasta términos de siete campos y todos los pares extra ganan masa. Es el siguiente punto que hay que examinar.
 
@@ -50,63 +50,63 @@ Rebaja mucho la vía lenta de desintegración. Sirve de prueba de que el protón
 Protege el Higgs del top a todos los órdenes, pero no se puede poner en equilibrio con casi todos los pares pesados.
 Todas las partículas extra tienen un término de masa permitido. Al exigir que las fuerzas sobre el vacío se anulen hasta grado 7, como mucho 14 de 24 pares ganan masa. Las dos exigencias tiran en direcciones contrarias.
 
-@c28w0|c28|vacuum|A|C|Vacíos exactos a todo orden||24 dic|agents/opus-5.5-high/reports/a2cubed-28-rsym.md; informe sin integrar: a2cubed-28-susybreak.md; R6763
-Existen y solo dejan el Modelo Estándar, pero varios pares extra se quedan sin masa.
+@c28w0|c28|vacuum|A|C|Vacíos exactos a todo orden||24 dic|agents/opus-5.5-high/reports/a2cubed-28-rsym.md; agents/opus-5.5-high/reports/a2cubed-28-susybreak.md; R7002; R6763
+Existen y solo dejan el Modelo Estándar, pero se quedan sin masa 9 de los 27 pares o más.
 El equilibrio lo garantizan las cargas, no una cancelación. No sirven como mundo: el sextete, el triplete débil y otros pares serían ligeros, y no se han visto.
 
 @c28joint|c28|vacuum|O|C|Búsqueda de un vacío que lo cumpla todo|12 puntos a la vez; conjunto de 25 campos con 11|24 dic|informe sin integrar: a2cubed-28-joint.md; issue #857
 Hay conjuntos que pasan o rozan once de doce puntos antes de resolver el vacío; al resolverlo se estropea el top.
-Las fuerzas son siempre el punto que falta. Un programa entero cerró una combinación concreta de exigencias: no tiene solución. Otras combinaciones siguen abiertas. Aun con cada masa en su mejor orden las fuerzas se quedan cerca del límite sin entrar. La búsqueda está en marcha.
+Las fuerzas son siempre el punto que falta. Un programa entero cerró una combinación concreta de exigencias: no tiene solución. Otras combinaciones siguen abiertas. Aun con cada masa en su mejor orden las fuerzas se quedan cerca del límite sin entrar. El informe de esta parte está aún sin integrar.
 
 @c28r|c28|condition|X|C|Una simetría R exacta para el contenido 28|354 294 simetrías|24 dic|agents/opus-5.5-high/reports/a2cubed-28-rsym.md; R6760-R6762
 Ninguna simetría R exacta es compatible con pares pesados y masas para las tres familias.
 Una simetría R trata distinto a cada partícula y a su compañera supersimétrica. Podría prohibir la desintegración lenta del protón. Se recorrieron todas las compatibles y ninguna deja lo demás en pie.
 
-@c28susy|c28|condition|A|C|Romper la supersimetría con términos de orden alto||24 dic|informe sin integrar: a2cubed-28-susybreak.md; issue #857
+@c28susy|c28|condition|A|C|Romper la supersimetría con términos de orden alto||24 dic|agents/opus-5.5-high/reports/a2cubed-28-susybreak.md; R7000-R7006; issue #857
 En el caso probado la energía baja hasta cero y la supersimetría vuelve: 12 de 12 sorteos.
-La idea era que un término muy pequeño, de muchos campos, dejara una energía residual. Si se prohíben ecuaciones hasta grado 6 y se piden masas a seis campos o menos, siempre aparece una inestabilidad con carga (programa terminado, para órdenes hasta 8). Para grados mayores está abierto.
+La idea era que un término muy pequeño, de muchos campos, dejara una energía residual. Si se prohíben ecuaciones hasta grado 6 y se piden masas a seis campos o menos, siempre aparece una inestabilidad con carga (programa terminado, para órdenes hasta 8). A partir de grado 9 está abierto.
 
 @c28oculto|c28|condition|X|D|Dejar intacta la fuerza oculta del contenido 28||24 dic|agents/opus-5.5-high/reports/local-a2cubed-dilaton.md; agents/opus-5.5-high/reports/local-skeptic-2.md; R6691; R6710; R6820
 Demostrado: siete de sus dobletes llevan carga del Modelo Estándar y no pueden ganar masa sin romperla.
 Por eso no queda ninguna fuerza oculta que fije el dilatón en este modelo, y hay que buscar otro mecanismo.
 
-@c28fuerzas|c28|condition|O|C|Unión de las tres fuerzas en el contenido 28|1000 contenidos inventados de control|24 dic|agents/opus-5.5-high/reports/local-a2cubed-two-loops.md; agents/opus-5.5-high/reports/local-a2cubed-flat.md; informe sin integrar: local-units-rerun.md; R6810-R6817; R6695
-Encajan a dos lazos eligiendo las masas del sextete y del triplete débil; con masas naturales fallan por 3,0 o más.
-El encaje no es especial: el 13 % de unos contenidos inventados con partículas parecidas también lo consigue. Las masas se habían pasado a GeV con una unidad 2,3 veces menor que la correcta; al repetir la cuenta siguen haciendo falta las mismas dos masas elegidas.
+@c28fuerzas|c28|condition|O|C|Unión de las tres fuerzas en el contenido 28|1000 contenidos inventados de control|24 dic|agents/opus-5.5-high/reports/local-a2cubed-two-loops.md; agents/opus-5.5-high/reports/local-a2cubed-flat.md; agents/opus-5.5-high/reports/local-units-rerun.md; R6961; R6963; R6810-R6817; R6695
+Encajan a dos lazos eligiendo las masas del sextete y del triplete débil; con masas naturales fallan por 2,99 o más.
+El encaje no es especial: el 13 % de unos contenidos inventados con partículas parecidas también lo consigue. Las masas se habían pasado a GeV con una unidad 2,3 veces menor que la correcta; al repetir la cuenta siguen haciendo falta dos masas elegidas. Con campos encendidos a 0,3 de la escala, el encaje es posible con supercompañeras de hasta 10¹¹ GeV.
 
-@c51|a2cont|model|K|M|Contenido 51|29 pares extra; conjunto de 39 campos; 5 masas elegidas|24 dic|agents/opus-5.5-high/reports/a2cubed-51-check.md; agents/opus-5.5-high/reports/local-a2cubed-proton.md; informe sin integrar: local-a2cubed-51.md; R6842; R7070-R7075
-EL RIVAL. Una simetría exacta protege al protón del todo; a cambio pide cinco masas elegidas y los neutrinos no salen.
-Su simetría de orden 3 (número bariónico más leptónico menos dos veces la hipercarga) prohíbe a todos los órdenes que el protón se desintegre en un leptón. El top tiene un único acoplo directo, 1,26 veces la intensidad de las fuerzas. Las fuerzas piden bajar los cinco pares d a 10⁸–10¹² GeV. Una primera versión decía que las masas de quarks down y leptones salían completas; se retiró.
+@c51|a2cont|model|K|M|Contenido 51|29 pares extra; conjunto de 39 campos; 5 masas elegidas|24 dic|agents/opus-5.5-high/reports/a2cubed-51-check.md; agents/opus-5.5-high/reports/local-a2cubed-proton.md; informe sin integrar: local-a2cubed-51.md; R6842; R7070-R7075; agents/opus-5.5-high/reports/a2cubed-filters.md; R7098
+EL RIVAL. Una simetría exacta protege al protón del todo; a cambio pide cinco masas elegidas y los neutrinos están sin decidir.
+Su simetría de orden 3 (número bariónico más leptónico menos dos veces la hipercarga) prohíbe a todos los órdenes que el protón se desintegre en un leptón. El top tiene un único acoplo directo, 1,26 veces la intensidad de las fuerzas. En el conjunto estudiado las fuerzas piden bajar los cinco pares d a 10⁸–10¹² GeV; con todas las masas libres y tripletes de color ligeros bastan tres. Una primera versión decía que las masas de quarks down y leptones salían completas; se retiró.
 
 @c51v|c51|vacuum|A|C|Conjunto de 39 campos del contenido 51|39 campos|24 dic|agents/opus-5.5-high/reports/a2cubed-51-check.md; R6842; R7073-R7075
 No es un vacío todavía: quarks down sin masa hasta seis campos y tres neutrinos derechos sin masa propia.
 El Higgs que da masa a los quarks down no se acopla hasta orden 8, así que bottom y tau salen demasiado ligeros. Los neutrinos solo podrían tener masa como las demás partículas, y sus acoplos salen demasiado grandes. Que falle este conjunto no cierra el modelo.
 
-@c51nu|c51|condition|S|M|Los tres neutrinos derechos obligados|3 más múltiplos de 9|24 dic|informe sin integrar: a2cubed-51-neutrinos.md; R7075; issue #857
+@c51nu|c51|condition|S|M|Los tres neutrinos derechos obligados|3 más múltiplos de 9|24 dic|agents/opus-5.5-high/reports/a2cubed-51-neutrinos.md; R7076; R7077; R7081; R7075; issue #857
 Una anomalía obliga a que sobren tres neutrinos derechos, módulo 9, siempre que se use esta simetría.
-Una anomalía es una inconsistencia cuántica que debe cancelarse. Con tres familias, la simetría de orden 3 solo es coherente si hay ese número de neutrinos. En algunos modelos salen seis del signo contrario, y entonces los neutrinos ligeros no tendrían masa, contra lo medido.
+Una anomalía es una inconsistencia cuántica que debe cancelarse. Con tres familias, la simetría de orden 3 solo es coherente si hay ese número de neutrinos. En algunos modelos salen seis del signo contrario, y entonces los neutrinos ligeros no tendrían masa, contra lo medido. En el contenido 51 son tres, y en siete vacíos en equilibrio su masa sale demasiado grande con las estimaciones hechas; no está decidido.
 
-@c5|a2cont|model|O|M|Contenido 5|18 pares extra; 142 conjuntos; 2 masas elegidas|24 dic|agents/opus-5.5-high/reports/local-a2cubed-rank.md; informe sin integrar: local-a2cubed-5.md; informe sin integrar: local-units-rerun.md; R6803
+@c5|a2cont|model|O|M|Contenido 5|18 pares extra; 142 conjuntos; 2 masas elegidas|24 dic|agents/opus-5.5-high/reports/local-a2cubed-rank.md; informe sin integrar: local-a2cubed-5.md; agents/opus-5.5-high/reports/local-units-rerun.md; R6962; R6803
 El más ligero de los 78 que encaja las fuerzas; se está mirando si su Higgs se puede proteger.
 Le sobran 9 pares d, 5 L, 3 Q y un e, sin sextete ni triplete. El color está dentro de un grupo mayor que se rompe en el vacío. El primer informe daba tres masas elegidas; al mirar todos sus conjuntos bastan dos, las mismas que el 28. Tiene acoplo directo para el top, pero también muchos para el bottom. No se conoce ninguna simetría exacta que proteja al protón.
 
-@c16|a2cont|model|X|C|Contenido 16|24 pares extra; fallo 2,7|24 dic|informe sin integrar: a2cubed-16-18.md; issue #857; R6843; R6801
+@c16|a2cont|model|X|C|Contenido 16|24 pares extra; fallo 2,7|24 dic|agents/opus-5.5-high/reports/a2cubed-16-18.md; R7090; R7093-R7095; R7097; issue #857; R6843; R6801
 Cae por las fuerzas: fallan al menos en 2,7 unidades con cualquier masa. Deducido a mano a un lazo.
 Solo tiene pares d, L y e, y la regla 2, 3, −3 prohíbe que encajen. Lo demás iba bien: top directo y órdenes razonables para las familias. Una simetría de orden 4 que protegía al protón también cayó, porque separa una familia de leptones de las otras dos.
 
-@c18|a2cont|model|X|C|Contenido 18|23 pares extra|24 dic|informe sin integrar: a2cubed-16-18.md; issue #857; R6843
+@c18|a2cont|model|X|C|Contenido 18|23 pares extra|24 dic|agents/opus-5.5-high/reports/a2cubed-16-18.md; R7091; R7092; R7096; issue #857; R6843
 Cae por el top: no hay acoplo por debajo de dos campos encendidos, mientras el bottom sí es directo.
 El top saldría más ligero que el bottom, al revés que en la naturaleza. Las reglas son exactas; el tamaño de lo que aparece a dos campos es una estimación. Sus fuerzas sí encajaban con tres masas elegidas.
 
-@c27|a2cont|model|O|C|Contenido 27|26 pares extra; conjunto de 30 campos|24 dic|agents/opus-5.5-high/reports/local-a2cubed-proton.md; informe sin integrar: a2cubed-filters.md; informe sin integrar: local-units-rerun.md; R6844; issue #857
+@c27|a2cont|model|O|C|Contenido 27|26 pares extra; conjunto de 30 campos|24 dic|agents/opus-5.5-high/reports/local-a2cubed-proton.md; agents/opus-5.5-high/reports/a2cubed-filters.md; R7098; agents/opus-5.5-high/reports/local-units-rerun.md; R6961; R6844; issue #857
 Pasa los tres filtros: fuerzas, top directo y una trialidad bariónica que impide que el protón se desintegre.
 Con la trialidad bariónica el número de quarks se conserva módulo 3 y el protón es estable. En el mismo conjunto todos los pares extra ganan masa y una sola familia recibe el acoplo directo. Con sus masas naturales las fuerzas piden siete masas elegidas; con todas libres bastan dos. Falta el resto.
 
-@c66|a2cont|model|O|C|Contenido 66|35 pares extra; 37 conjuntos; 1 masa elegida|24 dic|agents/opus-5.5-high/reports/local-a2cubed-rank.md; informe sin integrar: local-units-rerun.md; informe sin integrar: a2cubed-filters.md; R6804; R6815
+@c66|a2cont|model|O|C|Contenido 66|35 pares extra; 37 conjuntos; 1 masa elegida|24 dic|agents/opus-5.5-high/reports/local-a2cubed-rank.md; agents/opus-5.5-high/reports/local-units-rerun.md; R6962; agents/opus-5.5-high/reports/a2cubed-filters.md; R7101; R6804; R6815
 Es el que menos masas elegidas necesita, una, por delante del 28, pero trae nueve pares más y no conoce protector exacto del protón.
 Con la unidad correcta de masas basta elegir una para que las tres fuerzas se unan, con un margen corto. Su color o fuerza débil sale de un grupo mayor, y por eso suspende la primera prueba, la de contenido; ese criterio se considera discutible. Tiene acoplo directo para el top y ninguno para el bottom.
 
-@a2hexal|a2c|condition|X|C|Hexalidad: el protector ideal del protón|78 contenidos, ninguno|24 dic|informe sin integrar: local-hexality.md; informe sin integrar: a2cubed-51-neutrinos.md; issue #857
+@a2hexal|a2c|condition|X|C|Hexalidad: el protector ideal del protón|78 contenidos, ninguno|24 dic|informe sin integrar: local-hexality.md; agents/opus-5.5-high/reports/a2cubed-51-neutrinos.md; R7079; issue #857
 Ninguno de los 78 contenidos la tiene. En 76 lo impiden las cargas y en los otros dos el equilibrio.
 La hexalidad es una simetría de orden 6, producto de la paridad de materia y la trialidad bariónica. Es la única que prohíbe todas las vías de desintegración del protón y deja a los neutrinos tener masa propia. La respuesta es completa para orden 6 con todos los pares pesados. No se ha hecho aún con los 91 contenidos nuevos.
 

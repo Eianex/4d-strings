@@ -50,7 +50,8 @@ Con el SU(2) oculto intacto, un triplete de color y dos eᶜ son dobletes suyos 
 * El Higgs ligero es exactamente el H_u del acoplo cúbico (peso 1), y los otros ocho pares pesan. Quedan sin masa tres familias, un par de Higgs y nada más con carga del Modelo Estándar.
 * **Aviso sobre el conjunto de 27 campos de `a2cubed-28`.** Es plano en D, comprobado aquí con fracciones. Pero su H_u tiene término μ: la primera entrada permitida es de orden 6 y el par pesa a orden 7, entre 5·10⁻⁷ y 6·10⁻⁶ M_s,
   unos 10¹² GeV. Ellos miraron hasta 5. `parity_light_higgs_31` no tiene ese problema.
-* **Un rango completo no quiere decir pesado.** En `parity_light_higgs_31` el par d más ligero queda en 8·10⁻⁷ M_s, unos 5·10¹¹ GeV, y el triplete débil igual.
+* **Un rango completo no quiere decir pesado.** En `parity_light_higgs_31` el par d más ligero queda en 8·10⁻⁷/√α′, unos 10¹² GeV, y el triplete débil igual.
+  *Corregido el 24 de diciembre: antes decía 8·10⁻⁷ M_s, unos 5·10¹¹ GeV. Las masas que salen de vevs en este informe están en la unidad vieja; la cuenta repetida, en [local-units-rerun.md](local-units-rerun.md).*
 * **Qué reglas usé:** carga, sector, momento H, momento derecho y parte impar de P_L. Todas son necesarias, ninguna suficiente.
 
 **Negativo acotado.** No se puede tener a la vez los 9 d, 8 L y 7 e con masa a k ≤ 3 y ningún producto H_u L con 13 vevs o menos permitido por carga, sector y momento H. El programa entero termina en «imposible»; supone |v|² entre 0,05 y 40 y no es una prueba exacta.

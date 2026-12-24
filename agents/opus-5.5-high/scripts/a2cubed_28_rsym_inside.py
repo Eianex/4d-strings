@@ -5,7 +5,9 @@
 is left is a small integer program: D-flat, rank 11, one member of a hidden doublet, no F equation with exactly one term
 (degree of W <= KW), not more equations than moduli, independent equations (circuit cuts), pairs by matching with <= KM
 vevs. An "infeasible" or a proven optimum holds for that domain, degree and vevs^2 in [0.02, 300].
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE "[dom]" LIMIT   |   python FILE W|H|T|S SECONDS SEED "[start]"
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE "[dom]" LIMIT   |   python FILE joint W|T|S SECONDS ["[dom]"] [GAIN] [KMAX] [GAP] [NEED JSON] [NEAR "[A]"] [RADIUS]
+     python FILE lns W|T|S|H|- SECONDS SEED "[start]" [EXTRA] [GAIN] [KMAX]
+     python FILE W|H|T|S SECONDS SEED "[start]"
 """
 
 import json
@@ -14,9 +16,43 @@ import time
 
 import a2cubed_28_rsym_program as pr
 import a2cubed_orders as ao
-import a2cubed_vacua as av
 import numpy as np
 from scipy.optimize import linprog
+
+
+def circuits(der, on, draws=20, seed=1):
+    """Minimal dependent sets of F equations at leading order, as (supports on, supports off that could help).
+    Only terms with at most one vev more than the lowest term of the equation count: a term far above it cannot balance
+    vevs of one size. For generic coefficients k equations have a common solution without zeros only if the ratios of
+    their terms span k dimensions (the rank of one random combination of ratios for each equation)."""
+    s, pos, eq, rng = set(on), {i: k for k, i in enumerate(on)}, [], np.random.default_rng(seed)
+    for t in der.values():
+        rows = [(x, m) for x, m in t if x <= s]
+        if not rows:
+            continue
+        low = min(len(m) for _, m in rows)
+        rows = [(x, m) for x, m in rows if len(m) <= low + 1]
+        v = np.zeros((len(rows), len(on)))
+        for r, (_, m) in enumerate(rows):
+            for a in m:
+                v[r, pos[a]] += 1
+        have = {x for x, _ in rows}
+        eq.append((v[1:] - v[0], have, {x for x, m in t if len(m) <= low + 1} - have))
+    if not eq:
+        return set(), 0, 0
+    a, out = np.array([rng.normal(size=len(d)) @ d if len(d) else np.zeros(len(on)) for d, _, _ in eq]), set()
+    rank = int(np.linalg.matrix_rank(a, 1e-8))
+    for _ in range(draws if rank < len(a) else 0):
+        base = []
+        for k in rng.permutation(len(a)):
+            b = a[[*base, k]]
+            if np.linalg.matrix_rank(b, 1e-8) == len(b):
+                base.append(k)
+                continue
+            z = np.abs(np.linalg.svd(b.T)[2][-1]) > 1e-8
+            c = [x for x, t in zip([*base, k], z, strict=True) if t]
+            out.add((frozenset(x for j in c for x in eq[j][1]), frozenset(x for j in c for x in eq[j][2])))
+    return out, rank, len(a)
 
 
 class Inside(pr.Program):
@@ -46,6 +82,7 @@ class Inside(pr.Program):
             self.add({z: 1 for k, z in self.z.items() if k[:2] == ("up", i)}, -np.inf, 1)
             self.add({z: 1 for k, z in self.z.items() if k[0] == "up" and k[2] == i}, -np.inf, 1)
             self.add({z: 1 for k, z in self.z.items() if k[:2] == ("down", i)}, -np.inf, 1)
+        self.add({z: 1 for k, z in self.z.items() if k[0] == "lepton"}, -np.inf, 3)
         # light d and e: with H_d on, the matrices (D, Q) x d and (E, L) x (e, H_u-like) need full rank
         for j in range(13):
             self.add({z: 1 for k, z in self.z.items() if k[0] in ("D d", "down") and k[2] == j}, -np.inf, 1)
@@ -122,16 +159,20 @@ class Inside(pr.Program):
     def best(self, limit, show=False, kmax=9):
         end = time.time() + limit
         while True:
-            msg, on, v, bound, _ = self.solve(max(3, end - time.time()))
+            msg, on, v, bound, self.x = self.solve(max(3, end - time.time()))
             if not on:
                 return msg, None, None, None
-            cut, rank, neq = av.circuits(self.der, on)
-            if not cut and self.deeper(on, kmax):
+            cut, rank, neq = circuits(self.der, on)
+            more = 0 if cut else self.deeper(on, kmax)
+            if more:
+                if show:
+                    print("   deeper: equations", more, "value", v, on, "bound", bound, flush=True)
                 continue
             if not cut:
                 return msg, on, v, bound
             if show:
                 print("   cut", len(cut), "value", v, "equations", neq, "independent", rank, flush=True)
+                print("      ", on, pr.heavy(self.d, on), "bound", bound, flush=True)
             for a, b in cut:
                 self.add({self.exact(x): 1 for x in a} | {self.exact(x): -1 for x in b - a if x <= self.dom}, -np.inf, len(a) - 1)
             if time.time() > end:
@@ -200,6 +241,65 @@ def search(mode, seconds, seed, start, limit=40, kmax=9):
     print("domains", len(cache), "steps", n, "best", best)
 
 
+def higgs_zero(p, f, d):
+    """The one-sided charge with first variable f also forbids H_u(top) H_d for every copy."""
+    top = d.rows["H H"][d.top]
+    for b in d.cols["H H"]:
+        p.add({f + k: v for k, v in enumerate(d.k - d.u[top] - d.u[b]) if abs(v) > 1e-12}, pr.GAP, np.inf)
+
+
+def joint(mode, seconds, dom="", gain="", kmax=8, gap=0.0, need="{}", near="[]", radius=8):
+    """The charge is a variable too: the whole problem in one program (W, T, S as in `search`)."""
+    t0, d = time.time(), pr.Data()
+    p = Inside(d, json.loads(dom) if dom else range(d.n), GAIN | json.loads(gain or "{}"))
+    f = p.certificate()
+    if mode == "T":
+        f = p.certificate((d.rows["H H"][d.top], d.cols["H H"][0]))
+    if mode in "TS":
+        higgs_zero(p, f, d)
+    p.gap = float(gap)
+    for t, k in json.loads(need).items():
+        p.add({z: 1 for c, z in p.z.items() if c[0] == t}, k, np.inf)
+    near = set(json.loads(near))
+    if near:
+        p.add({p.xv + i: -1 if i in near else 1 for i in range(d.n)}, -np.inf, int(radius) - len(near))
+    print("mode", mode, "variables", p.size, "rows", len(p.rows), round(time.time() - t0), "s", flush=True)
+    msg, on, v, bound = p.best(float(seconds), True, int(kmax))
+    print(msg[-60:], "value", v, "bound", bound, "A", on, on and pr.heavy(d, on), on and pr.equations(d, on), round(time.time() - t0), "s", flush=True)
+    return d, p, on
+
+
+def lns(mode, seconds, seed, start, extra=20, gain="", kmax=9):
+    """Large neighbourhood search: the joint program with A plus `extra` random fields as domain, again and again."""
+    t0, d, rng = time.time(), pr.Data(), np.random.default_rng(int(seed))
+    on, best, v, seen, k = json.loads(start), -1, -1, set(), 0
+    print("mode", mode, gain, round(time.time() - t0), "s", flush=True)
+    t0 = time.time()
+    while time.time() - t0 < float(seconds):
+        rest = [i for i in range(d.n) if i not in on]
+        dom = sorted({*on, *rng.choice(rest, min(int(extra), len(rest)), replace=False).tolist()})
+        p = Inside(d, dom, GAIN | json.loads(gain or "{}"))
+        f = p.certificate() if mode in "WTS" else None
+        if mode in "TH":
+            f = p.certificate((d.rows["H H"][d.top], d.cols["H H"][0]))
+        if mode in "THS":
+            higgs_zero(p, f, d)
+        p.gap = 0.005
+        p.cut = max(best, 0.0) - 0.7                                # keep plateau moves, prune the rest
+        p.add(dict(p.goal), p.cut, np.inf)
+        k += 1
+        msg, a, x, bound = p.best(40, kmax=int(kmax))
+        if a and tuple(a) not in seen:
+            seen.add(tuple(a))
+            if x > v - 0.35 or rng.random() < 0.15:
+                on, v = a, x
+            if x > best + 1e-6:
+                best = x
+                print(round(x, 2), pr.heavy(d, a), {t: sum(1 for z in p.z if z[0] == t and p.x[p.z[z]] > 0.5) for t in ("up", "down", "lepton")},
+                      "A", a, "F equations", len(pr.equations(d, a)), "moduli", len(a) - 11, round(time.time() - t0), "s", k, flush=True)
+    print("rounds", k, "sets", len(seen), "best", best)
+
+
 def main(dom, limit=100):
     t0, d = time.time(), pr.Data()
     p = Inside(d, json.loads(dom), GAIN)
@@ -209,4 +309,4 @@ def main(dom, limit=100):
 
 
 if __name__ == "__main__":
-    (search if sys.argv[1] in "WHTS" else main)(*sys.argv[1:])
+    ({"joint": joint, "lns": lns}.get(sys.argv[1]) or (search if sys.argv[1] in "WHTS" else main))(*sys.argv[1 + (sys.argv[1] in ("joint", "lns")):])

@@ -166,7 +166,7 @@ class Program:
                 c[i] = -w
             r = milp(c, constraints=LinearConstraint(ss.csr_matrix((v, (ri, ci)), (len(lo), self.size)), lo, hi),
                      integrality=np.array(self.int), bounds=Bounds(self.low, self.up),
-                     options={"time_limit": max(5.0, end - time.time())})
+                     options={"time_limit": max(5.0, end - time.time()), "mip_rel_gap": getattr(self, "gap", 0.0)})
             if r.x is None:
                 return r.message, None, None, None, None
             on = np.flatnonzero(r.x[self.xv: self.xv + self.d.n] > 0.5).tolist()

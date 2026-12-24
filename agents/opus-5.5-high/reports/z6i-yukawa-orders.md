@@ -119,7 +119,7 @@ La columna n es el número de fila en [e6_z6i_yukawa_orders.json](../data/e6_z6i
 
 - **Ninguno de los siete nuevos tiene un escalar con color en el multiplete de ese Higgs.**
 - **Fila 169.** Color y fuerza débil son factores enteros: ningún bosón de fuerza mezcla quarks con leptones. Los pares d y L reciben masa con órdenes hasta 2, y los e hasta 3. Quedan 4 tripletes débiles, dos de los cuales la reciben a orden mayor que 3, y un octete de color con masa a orden 3. Con las reglas estrictas la tabla no cambia. El defecto: up y charm salen los dos a 3 o más, sin separar.
-- **Fila 114.** Es la que mejor separa los quarks up y protege el protón. Muon y tau salen al mismo orden. La 108 está en la misma red, con los mismos pares.
+- **Fila 114.** Es la que mejor separa los quarks up y protege el protón. Muon y tau salen al mismo orden. La 108 está en la misma red, con los mismos pares. *(Añadido al integrar: la 115 tiene los mismos recuentos y tablas que la 108, con el otro signo de la torsión, y la 146 tampoco permite uude ni QQQL hasta orden 2, con 30 pares.)*
 - **Fila 177.** La jerarquía de quarks up más limpia, pero uude ya a orden 1.
 - Un orden de protón bajo **no excluye** un modelo: los campos de esa cuenta pueden ser de los pares pesados. No he separado unos de otros. Los que tienen uude a orden 0 (SU(4)₂ × SU(3)₂ × SU(3)₁, entre otros) quedan al final de la lista.
 
@@ -171,7 +171,7 @@ Los estados sin carga no salen de mi enumeración: 14 bosones de Cartan y, en al
 - **R6261** *(numerical)* In type II the SU(4) at level 2 is not Pati-Salam: 4 = Q + (1,2)_{+1/2}, 4bar = d + singlet, 6 = u + anti-d. No bottom-tau relation, and no gauge boson exchange connects only light families
 - **R6262** *(numerical, sample of 5.5 per cent)* Z6-I class of det 768 divided by (-1)^F e(p.delta): 317 cases with three net families and no tree-level tachyon, 198 spectra, 45 of them pass the table of Yukawa orders
 - **R6263** *(numerical)* A model of R6262 with gauge group SU(3)_2 x SU(2)_2^3 x SU(2)_1 x U(1)^8 has 14 extra vectorlike pairs of Q, u, d, L, e, a Higgs doublet without coloured partner and top at order 1, bottom at 2, tau at 2
-- **R6264** *(numerical)* Three spectra of R6262 with 24 extra pairs pass the table and allow neither uude nor QQQL up to order 2
+- **R6264** *(numerical)* Four spectra of R6262 with 24 extra pairs (rows 103, 108, 114, 115; and row 146 with 30) pass the table and allow neither uude nor QQQL up to order 2
 - **R6265** *(numerical, ten models)* In the two spectra of R6250 and eight of R6262 the untwisted and theta^2 sectors have net content 3(1,1,1,1,1) or zero, so k_P = 0
 
 R6266 a R6279 quedan libres.

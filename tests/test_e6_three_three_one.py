@@ -1446,13 +1446,15 @@ def test_r6169_r6172_s5c_with_computed_couplings():
         r = {p: complex(*v) for p, (_, v) in zip(permutations(range(3)), x["W"][21:], strict=True)}
         assert abs(1 + r[1, 0, 2] * r[0, 2, 1] * r[2, 1, 0] / (
             r[0, 1, 2] * r[1, 2, 0] * r[2, 0, 1])) < 3e-3
-    equal = [x["equal masses"][0] for x in d["box"]]
-    assert -4.1 < min(equal) and max(equal) < -2.29
-    assert {x["row"] for x in d["box"] if x["share |1/alpha_1| < 2"]} == {0, 9, 11}
-    assert max(x["share |1/alpha_1| < 2"] for x in d["box"]) < .22
-    assert max(x["range 1/alpha_1"][1] for x in d["box"]) < -1.27
-    y = [x["y(M_s)"] for x in d["yukawas"]]
-    assert max(map(max, y)) < .06 and all(max(a) < 2.3 * min(a) for a in y)
+    # tori 0, 7 and 8 have an almost massless W that the first list of states missed (R6194)
+    box = [x for x in d["box"] if x["row"] not in (0, 7, 8)]
+    equal = [x["equal masses"][0] for x in box]
+    assert -4.1 < min(equal) and max(equal) < -2.57
+    assert {x["row"] for x in box if x["share |1/alpha_1| < 2"]} == {9, 11}
+    assert max(x["share |1/alpha_1| < 2"] for x in box) < .05
+    assert max(x["range 1/alpha_1"][1] for x in box) < -1.55
+    y = [x["y(M_s)"] for x in d["yukawas"] if x["row"] in (9, 11)]
+    assert len(y) == 2 and max(map(max, y)) < .033 and all(max(a) < 2.2 * min(a) for a in y)
 
 
 def test_r6173_r6176_level_two_adjoints_and_p2():
@@ -1562,6 +1564,124 @@ def test_r6186_r6189_r6250_r6252_z6i_class():
         assert (h[:6] == h[6:12]).all() and (f[:6] == f[6:12]).all()  # exchange
     twist = d["theta (-1)^F: three families, all with a tachyon candidate"]
     assert len(twist) == 19 and all(x["tachyons"] for x in twist)
+
+
+def test_r6190_r6196_s5c_top():
+    """Tori without a light W, the control margin with the full list of states, and the four tests
+    (top, charm, pairs, forces) recomputed from the stored points."""
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    d = json.loads((root / "e6_s5c_top.json").read_text())
+    old = json.loads((root / "e6_six_couplings.json").read_text())["vacua"]
+    mass = {x[0]: x[3] for x in d["gauge"]}
+    light = {k for k, m in mass.items() if m < .01}
+    assert light == {0, 6, 7, 8, "from 0, s = 5"}
+    for i in (1, 3, 9, 11, 13):
+        x = old[i]
+        margin = mass[i] / x["forces"][0]["equal masses"]["g_st"] / max(x["|vevs|"])
+        assert 1.25 < margin < 2.95
+    up = d["bound"]["up entries by order (Q, u, vevs, 2 = odd in the moduli)"]
+    assert [k for k, v in up.items() if v] == ["2"] and all(40 in x[2] for x in up["2"])
+    assert len(d["bound"]["rows"]) == 384 and d["bound"]["unbounded without a cap"] == 384
+    assert d["vectors"]["charged"] == 22 and d["vectors"]["neutral"] == 14
+    assert d["weights"]["gcd of 5 x weight on them"] == 15
+    rows = [x for x in d["serve"] if x["torus"] not in light]
+    rows += [x["judge"] for x in d["tuned"] if "judge" in x and x["start"] != 0]
+    rows += [x["judge"] for x in d["walk"] if "judge" in x]
+    top = []
+    for x in (x for x in rows if "draws" in x):
+        y, miss = [q["y_t"] for q in x["draws"]], [
+            max(map(abs, q["misses, best corner"])) for q in x["draws"]]
+        charm = x["|I|"][1] <= .1 * x["|I|"][0]
+        assert not (min(y) >= .3 and charm and min(miss) < 2)
+        assert all(q["pairs below m_S"] == 0 for q in x["draws"])
+        top.append(max(y))
+        if min(y) >= .3 and charm:
+            assert min(miss) > 2.1
+    assert .67 < max(top) < .69
+
+
+def test_r6260_r6265_z6i_yukawa_orders():
+    """Counts of the scan; norms, tachyons and the table of orders of the stored spectra."""
+    from pathlib import Path
+
+    import numpy as np
+    _program()
+    import e6_z6i_scan as sc
+    import e6_z6i_states as st
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    d = json.loads((root / "e6_z6i_yukawa_orders.json").read_text())
+    total = [sum(x[k] for x in d["scan"]) for k in (
+        "classes done", "three families", "and no tachyon")]
+    assert total == [209682, 1311, 317] and len(d["scan"]) == 25
+    models = {x["n"]: x for x in d["models"]}
+    good = {n: [f for f in x["readings"] if f.get("pass")] for n, x in models.items()}
+    good = {n: f for n, f in good.items() if f}
+    assert (len(models), len(good)) == (198, 45)
+    pairs = {n: min(sum(f["pairs"].values()) for f in r) for n, r in good.items()}
+    assert pairs[169] == min(pairs.values()) == 14 and pairs[13] == 38
+    quiet = {n for n, r in good.items() if any(
+        f["detail"]["QQQL"][0] == f["detail"]["uude"][0] == "> 2" for f in r)}
+    assert {n for n in quiet if pairs[n] == 24} == {103, 108, 114, 115}
+    for x in models.values():
+        f = np.array(x["216 delta"]) / 216
+        assert round(f @ sc.G24 @ f, 6) % 2 == 1
+    assert not st.Model(models[169]).tachyons()
+
+
+def test_r6360_r6366_order_three_quotients():
+    """D_1 of the exchange, the ten quotients against the engine, and the 723 classes."""
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    d = json.loads((root / "quotient_three.json").read_text())
+    for name, x in d["geometry"].items():
+        if name[:2] in ("A ", "B "):                          # exchange of two E6 blocks
+            assert x["theta^1"]["3-rank of H1"] == 0 and x["theta^1"]["D^2"] in (1, 4)
+    assert len(d["engine"]) == 10
+    for x in d["engine"]:
+        want = [(p + 2 * c) / 3 + n for p, c, n in zip(
+            x["parent net"], x["chi"], x["new sectors"], strict=True)]
+        assert max(abs(a - b) for a, b in zip(want, x["engine"], strict=True)) < 1e-9
+        assert x["sum of |differences| over all charges"] == 0
+    assert d["model"]["net"][0] == [3] * 5 and d["model"]["tachyons"] == 0
+    assert "A4_2" in d["model"]["group"]
+    low = json.loads((root / "quotient_three_low_rank.json").read_text())
+    assert Counter(x["rank"] for x in low.values()) == {12: 6, 10: 5}
+    assert sum(x["orbits"] for x in low.values()) == 723
+    assert {n for x in low.values() for n, _ in x["outside SU(5)"]} == {0, 2, 4, 8}
+    assert any(n == 3 for x in low.values() for n, _ in x["inside SU(5)"])
+    full = json.loads((root / "quotient_three_rank12.json").read_text())
+    assert len(full) == 37
+    for x in full + [y for z in low.values() for y in z["engine"]]:
+        assert not any(x["engine minus count, by sector"]) and x["tachyons"] == 0
+
+
+def test_r6440_r6444_parity_of_families():
+    """Contents allowed by the anomalies (exact), and the stored models with odd net Q."""
+    from pathlib import Path
+
+    import sympy as sp
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    n = sp.symbols("Q u d L e")
+    dim, y = (6, 3, 3, 2, 1), [sp.Rational(*a) for a in ((1, 6), (-2, 3), (1, 3), (-1, 2), (1, 1))]
+    tr = sum(a * b * c for a, b, c in zip(dim, y, n, strict=True))
+    eq = [2 * n[0] - n[1] - n[2], 2 * (2 * n[0] * y[0] + n[1] * y[1] + n[2] * y[2]) - tr / 3,
+          2 * (3 * n[0] * y[0] + n[3] * y[3]) - tr / 3,
+          sum(a * b**3 * c for a, b, c in zip(dim, y, n, strict=True)) - sp.Rational(5, 12) * tr]
+    m = sp.Matrix(eq).jacobian(n)
+    one, two = sp.Matrix([1] * 5), sp.Matrix([0, -1, 1, -2, 1])
+    assert m.rank() == 3 and not any(m * one) and not any(m * two)
+    at = dict(zip(n, two, strict=True))
+    assert tr.subs(at) == 6 and tr.subs(dict(zip(n, one, strict=True))) == 0
+    rows = json.loads((root / "parity_q_models.json").read_text())
+    for x in rows:
+        a, k = x["N, k"]
+        p, t1, t3 = x["U+T2, T1, T3 of Q u d L e"]
+        assert [sum(z) for z in zip(p, t1, t3, strict=True)] == [
+            a + k * z for z in (0, -1, 1, -2, 1)]
+        assert not any(x["engine minus lattice"].values())
+        assert k or a % 2 == 0
+    assert {x["N, k"][0] for x in rows if x["N, k"][1]} == {1, 3, 5}
 
 
 def test_r6320_r6329_sixa_exchange():

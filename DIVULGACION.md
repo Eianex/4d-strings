@@ -1,6 +1,100 @@
 # Divulgación: Opus
 
-## Lo último (24 de diciembre, tercera entrada): un candidato sin supersimetría, y por qué se paran los demás
+## Lo último (24 de diciembre, cuarta entrada): un top que sí pesa, 45 modelos nuevos y el misterio de los números pares
+
+**En una frase.** Nuestro mejor modelo puede tener un quark top tan pesado como el real, pero todavía no acierta en todo a la vez. Y en otra clase han aparecido 45 candidatos.
+
+### 1. El top puede pesar lo que debe
+
+El top es la partícula elemental más pesada: unos 173 GeV, casi como un átomo de oro. Pesa porque se une con mucha fuerza al campo de Higgs. Llamamos y a esa fuerza. A la energía de la cuerda, y tiene que valer entre 0,43 y 0,58.
+
+En S5c sale de esta cuenta:
+
+y = (número de la forma interna) × s × s′
+
+s y s′ son los valores de dos campos encendidos. Hace un día dijimos que y era 0,06, muy poco. Mira un ejemplo en el que el primer número vale 7,3:
+
+| s | s′ | s × s′ | y |
+|---:|---:|---:|---:|
+| 0,066 | 0,066 | 0,0044 | 7,3 × 0,0044 = 0,03 |
+| 0,27 | 0,27 | 0,073 | 7,3 × 0,073 = 0,53 |
+
+La misma forma da un top ligero o uno pesado. **El error fue nuestro:** entre varias soluciones, el programa guardaba siempre la de campos más pequeños. *Comprobado con código.* Hay un pero: con campos grandes las correcciones también crecen. Un 0,51 podría quedarse en 0,28, y ese cálculo falta.
+
+**¿Lo cumple todo a la vez?** En este estudio, no. Son tres de las formas que hemos mirado:
+
+| forma interna | top (al menos 0,3) | charm mucho más ligero | fallo de las fuerzas (menos de 2) |
+|---|---|---|---|
+| número 11 | 0,52, bien | no | 1,3 a 1,5, bien |
+| nueva, desde la 13 | 0,51, bien | sí, ajustado | 2,5 a 2,6, **mal** |
+| nueva, desde la 3 | 0,29, **por muy poco** | sí, ajustado | 1,7 a 1,9, bien |
+
+Es como una manta corta. *Comprobado con código en las formas que hemos mirado. No es una prueba de que sea imposible.*
+
+**Otra corrección.** Una partícula muy ligera es un aviso: si no la metes en la cuenta, la cuenta no vale. Cuatro formas internas escondían una, un bosón casi sin masa. Tres de ellas estaban entre las ocho que dábamos por buenas, incluida la mejor. Quedan cinco.
+
+### 2. Cuarenta y cinco candidatos sin supersimetría
+
+En la entrada anterior contamos que hay una clase en la que la forma interna es rígida, sin nada que ajustar. Allí teníamos 13 casos sin supersimetría que no se caían de entrada. Resulta que eran solo 2 modelos escritos de varias maneras. Ahora hemos mirado muchos más, un 5,5 % de la clase.
+
+**Cómo se filtra sin calcular casi nada.** Cada masa necesita cierto número de campos encendidos. Llamemos n a ese número. Si cada campo vale 0,2, la masa se multiplica por 0,2 n veces:
+
+- n = 0: factor 1
+- n = 1: 0,2
+- n = 2: 0,2 × 0,2 = 0,04
+- n = 3: 0,2 × 0,2 × 0,2 = 0,008
+
+El top debe tener el n más pequeño. El charm, el bottom y el tau, uno mayor. Contar n solo pide sumar cargas y ver si dan cero.
+
+| paso | quedan |
+|---|---:|
+| casos mirados | 209 682 |
+| tres familias y ninguna partícula que se caiga de entrada | 317 |
+| modelos distintos | 198 |
+| el top primero, y masa para todo lo que sobra | **45** |
+
+**El mejor tiene 14 pares de más.** Un par es una partícula y su contraria, como un quark extra con carga −1/3 y otro con +1/3. Juntos pueden recibir una masa enorme y desaparecer de la vista. El candidato anterior tenía 38. En este, n vale 1 para el top, 2 para el bottom y 2 para el tau. Además, el color es SU(3) sin nada más alrededor, como en el Modelo Estándar.
+
+Tiene un defecto: up y charm piden los dos n = 3 o más, y en la naturaleza el charm pesa unas 600 veces más que el up. *Comprobado con código. Las reglas dicen qué está permitido, no el valor exacto.* **Tampoco sabemos si alguno de los 45 es estable.** Pasar este filtro es como tener los papeles en regla: falta el examen.
+
+### 3. ¿Por qué salen las familias de dos en dos?
+
+En la naturaleza hay tres familias. En nuestros modelos supersimétricos de esta clase salen 0, 2, 4, 6… Nunca tres, salvo dentro de un grupo mayor que no se rompe.
+
+**Qué se puede demostrar.** Una familia tiene cinco clases de partículas: Q (la pareja de quarks izquierdos), u, d, L (la pareja de leptones) y e. Una teoría cuántica solo es consistente si ciertas sumas de cargas dan lo correcto. Eso deja solo dos ingredientes, N y k:
+
+| | Q | u | d | L | e |
+|---|---:|---:|---:|---:|---:|
+| N veces esto (una familia) | 1 | 1 | 1 | 1 | 1 |
+| k veces esto | 0 | −1 | 1 | −2 | 1 |
+
+Con N = 1 y k = 4 sale: Q = 1, u = 1 − 4 = −3, d = 1 + 4 = 5, L = 1 − 8 = −7 y e = 1 + 4 = 5. El signo menos quiere decir que sobran anticopias. Ese caso existe, y su Q es impar. Pero la suma de las hipercargas da 6 × k = 24, y para una hipercarga como la nuestra tiene que dar 0. Solo sirven los modelos con k = 0. *Demostrado con una cuenta exacta.*
+
+**Qué no se puede demostrar todavía.** Que con k = 0 el número N sea siempre par. Lo hemos visto en 33 484 lecturas, sin una sola excepción. Una regla más general se cumple en 40 794 de 40 794, pero deja un hueco: hay un tipo de modelo del que no dice nada. **Muchos casos no son una prueba.** Si hay un modelo supersimétrico con tres familias en esta clase, estará en ese hueco.
+
+**Por qué sin supersimetría sí sale tres.** Las familias llegan en dos paquetes. En un modelo que hemos estudiado, Q trae 6 en uno y 3 en el otro.
+
+- con supersimetría se suman: 6 + 3 = 9, y las demás partículas no cuadran;
+- sin ella se restan: 6 − 3 = 3, y las cinco clases dan 3.
+
+Quitar la supersimetría cambia un signo, y con él cambia la cuenta. *Comprobado con código en ese modelo.*
+
+### 4. ¿Y dividir entre tres?
+
+Si un modelo tiene 9 familias iguales y una simetría de tres pasos, se pueden identificar de tres en tres: 9 / 3 = 3. Hemos deducido cuándo funciona. En nuestros modelos esa simetría no mueve los puntos donde viven las partículas: solo las separa por cargas. Al buscar en otras once formas internas salen 0, 2, 4 u 8.
+
+Hay un modelo con tres familias exactas, pero sus fuerzas siguen unidas en un SU(5) que nada separa. **No es nuestro universo.** *Comprobado con dos métodos. En las once formas nuevas, el método más fiable solo se ha usado en 60 de 723 casos.*
+
+| | estado |
+|---|---|
+| top de S5c | puede pesar lo que debe |
+| S5c entero | nada pasa todas las pruebas en este estudio |
+| clase rígida sin supersimetría | 45 candidatos; estabilidad sin calcular |
+| familias en número par | sin excepciones con supersimetría, sin demostrar |
+
+**Qué viene.** El examen de estabilidad del modelo de 14 pares. Calcularemos la masa al cuadrado que la primera corrección cuántica da a sus partículas con color o con carga eléctrica. Si alguna sale negativa, ese modelo rueda hacia un mundo que no es el nuestro.
+
+## 24 de diciembre (tercera entrada): un candidato sin supersimetría, y por qué se paran los demás
 
 **En una frase.** Hemos recorrido entera una familia nueva de modelos. Los que tienen supersimetría no sirven, pero sin ella queda uno con tres familias que aún no sabemos si se sostiene.
 
@@ -15,7 +109,7 @@ La supersimetría es una simetría que empareja cada partícula con otra. Nadie 
 | con supersimetría | 81 974, todos | 78, atrapados en un grupo mayor que no se rompe |
 | sin supersimetría | una muestra | 13 que no se caen de entrada |
 
-En los demás con supersimetría el número de familias siempre es par: 0, 2, 4, 6… *Comprobado con código. No sabemos por qué es par.*
+En los demás con supersimetría el número de familias completas siempre es par: 0, 2, 4, 6… *Comprobado con código. No sabemos por qué es par.*
 
 **Qué es «caerse de entrada».** Una partícula tiene masa m, y en las ecuaciones entra m × m = m². Para un campo, la energía cerca del cero es
 
@@ -143,7 +237,7 @@ Aquí φ₁, φ₂… son los valores de los campos, y a y b son números que de
 
 **Qué hemos hecho.** Hemos calculado esos números. Son 18, pero una simetría los reduce a tres funciones y fija los signos. Funciona como un producto que cambia de signo al permutar: si el orden 1-2-3 vale +5, el orden 2-1-3 vale −5. No hay nada que elegir. *Comprobado con código por dos caminos.*
 
-Los números dependen de la forma de las dimensiones escondidas. Al buscar formas en las que todas las pendientes se anulan, encontramos ocho. *Comprobado con código. Quedan términos diminutos que no se cancelan.*
+Los números dependen de la forma de las dimensiones escondidas. Al buscar formas en las que todas las pendientes se anulan, encontramos ocho. *Comprobado con código. Quedan términos diminutos que no se cancelan.* **Corrección posterior:** tres de las ocho esconden una partícula casi sin masa que no habíamos mirado. Quedan cinco.
 
 **¿Y las tres fuerzas?** Son la fuerte, la débil y la hipercarga, que es la pariente de la electricidad. En la escala de la cuerda sus intensidades tienen que estar relacionadas. Medimos el fallo con 1/α, el inverso de la intensidad. Allí 1/α vale unos 12, y antes de calcular fijamos un fallo máximo de 2.
 
@@ -155,14 +249,14 @@ donde b cuenta cuánto siente esa fuerza, 2π es 6,28 y ln 3 = 1,10. Es decir, 0
 
 | forma escondida | todas pesan igual | en el mejor caso | combinaciones que pasan |
 |---|---:|---:|---:|
-| la mejor | 2,3 a 2,5 | 1,3 | entre 8 y 21 de cada 100 |
+| la mejor (**retirada** en la cuarta entrada) | 2,3 a 2,5 | 1,3 | entre 8 y 21 de cada 100 |
 | la segunda | 2,6 a 2,9 | 1,6 | 5 de cada 100 como mucho |
 | la tercera | 2,9 a 3,1 | 1,9 | menos de 1 de cada 1000 |
-| las otras cinco | 3,1 a 4,1 | 2,04 | ninguna |
+| las otras (cinco entonces, ahora tres) | 3,1 a 4,1 | 2,04 | ninguna |
 
 El modelo pasa nuestra regla, pero por un rincón. **Acertar en un rincón no es predecir.** Es como un dardo que da en la diana si sopla el viento adecuado: primero hay que medir el viento. *Las cuentas están comprobadas con código; el peso de esas partículas no lo hemos calculado.*
 
-**Lo que sale mal.** El quark top es el más pesado porque se une al Higgs con mucha fuerza, alrededor de 0,5 a esa energía. Aquí sale 0,06. Y el charm, que debería unirse unas 300 veces menos que el top, sale solo unas 2 veces menos.
+**Lo que sale mal.** El quark top es el más pesado porque se une al Higgs con mucha fuerza, alrededor de 0,5 a esa energía. Aquí sale 0,06. *(Corregido en la cuarta entrada: ese 0,06 dependía de qué solución guardábamos; con otras sale bien.)* Y el charm, que debería unirse unas 300 veces menos que el top, sale solo unas 2 veces menos.
 
 **Una pista sobre la receta.** Llevamos tiempo preguntándonos por qué nos sobran octetes, partículas parecidas a los gluones pero con otra masa. Ya sabemos de dónde salen en nuestra receta. Construimos el modelo con dos bloques iguales que se intercambian. Cada partícula de fuerza sale dos veces, y se pueden formar dos mezclas:
 
@@ -177,7 +271,7 @@ Para que algo sobreviva, su signo total tiene que ser +1. La resta aporta −1. 
 |---|---|
 | sitios donde quedarse quieto en S5c | encontrados, no exactos |
 | las tres fuerzas | solo en un rincón |
-| top y charm | no salen |
+| top y charm | no salían en esas soluciones (el top sí en otras, cuarta entrada) |
 | octetes de más | explicados; hay un giro que los evita |
 
 **Qué viene.** Pesar las partículas que sobran. Si no caen en el rincón, dejamos S5c. Mientras tanto, buscamos tres familias con el otro giro.

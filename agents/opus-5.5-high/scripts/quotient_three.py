@@ -16,8 +16,9 @@ N = I^perp. An order-3 shift T_s, 3 s in Gamma, commutes with theta iff (1 - the
 `model`     a quotient with three net families, exact engine and content by sector.
 `engine`    selected quotients against the exact modular engine, charge by charge.
 Needs e6_next_class.py, e6_z6i_index.py, e6_z6i_scan.py, e6_z6i_models.py, verify_z6i_hamiltonian.py
-and e6_next_class.json of origin/opus-5.5-high/z6i-class (ec10fb81), in the directory EXTRA.
-Run: PYTHONPATH="EXTRA;src;agents/opus-5.5-high/scripts" python FILE MODE EXTRA [N]
+and, in the directory EXTRA, e6_next_class.json (now EXTRA = agents/opus-5.5-high/data). `predict`
+writes predict.json in EXTRA and `engine` reads it.
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE MODE EXTRA [N]
 (N: quotients per case for `thirds`, seconds of search for `model`)
 """
 

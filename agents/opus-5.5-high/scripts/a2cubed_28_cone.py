@@ -166,9 +166,13 @@ class Cone:
 PARTS = ("d", "e", "up", "down", "lepton")
 
 
-def program(c, h, parts=PARTS, protect=True, block=None, extra=(), flat=True, sup=None, maker=None):
+def program(
+    c, h, parts=PARTS, protect=True, block=None, extra=(), flat=True, sup=None, maker=None, loose=False
+):
     """The conditions of the report. h: H_u of the cubic top. block = (H rows, L columns) of zeros."""
-    p = maker(c) if maker else Cone(c, flat, sup=sup)
+    p = maker(c) if maker else Cone(c, flat, 0 if loose else 0.02, sup=sup)
+    if loose:
+        p.rows = [r for r in p.rows if r[0] not in [{p.on[a]: 1, p.on[b]: 1} for a, b in c.clash]]
     ev, od = c.even, c.odds
     hs, ls = ev["H"], ev["L"]
     u, w = block or ([h], ls)
@@ -177,6 +181,7 @@ def program(c, h, parts=PARTS, protect=True, block=None, extra=(), flat=True, su
             p.forbid([i, j])
     # light H_d: L_j is part of it only if the other pairs are massive without it
     gate = dict(zip(ls, p.new(len(ls), 0, 1, 1), strict=True))
+    p.gates = gate
     p.add(dict.fromkeys(gate.values(), 1), 1, np.inf)
     lone = dict(zip(u, p.new(len(u), 0, 1, 1), strict=True))  # the same for H_u, h included
     p.add({lone[h]: 1}, 1, 1)
@@ -366,22 +371,106 @@ def stored(path, name="parity_light_higgs_31", kmax=6):
     print(round(time.time() - t0), "s")
 
 
-def explicit(path, kmax=6, limit=500, parts=",".join(PARTS), both="", block=None):
+def explicit(path, kmax=6, limit=500, parts=",".join(PARTS), both="", block=None, loose=0):
     """`program` with the terms of <= kmax vevs that pass all the selection rules. A set found here is
-    explicit. both: S and T as well."""
+    explicit. both: S and T as well. loose: a field may be on with vev 0, and both components of a
+    hidden doublet may be on, so that "impossible" (status 2) is as strong as it can be."""
     c, t0 = content(path), time.time()
     sup = supports(c, int(kmax))
-    if c.clash:  # one component of each hidden doublet
+    loose = bool(int(loose))
+    if c.clash and not loose:  # one component of each hidden doublet
         bad = [frozenset(p) for p in c.clash]
         sup = {x: [m for m in v if not any(b <= m for b in bad)] for x, v in sup.items()}
     extra = [tuple(c.of["S"] + c.of["Sc"]), tuple(c.of["T"] * 2)] if both else ()
-    p = program(c, c.top[0], parts.split(","), extra=extra, sup=sup, block=block)
+    p = program(c, c.top[0], parts.split(","), extra=extra, sup=sup, block=block, loose=loose)
     print("supports", sum(map(len, sup.values())), "variables", len(p.lb), "rows", len(p.rows),
           round(time.time() - t0), "s", flush=True)  # fmt: skip
     on = p.solve(float(limit), 0.5, 0)
     print("vevs <=", kmax, parts, both, block, "| status", p.status, on and len(on), on,
           round(time.time() - t0), "s", flush=True)  # fmt: skip
     return c, p, on
+
+
+def tighten(p, free, margin):
+    """Smallest big-M of every row `y . X against a binary`, over the y of |y| <= 1 with y . low >=
+    margin and y . v >= 0 for v in free. Terms that no such y allows are switched off."""
+    ys, r = list(p.y), len(p.y)
+    a = [[-row.get(k, 0) for k in ys] for row, lo, hi in p.rows
+         if lo == margin and hi == np.inf and set(row) <= set(ys)]  # fmt: skip
+    n = len(a)
+    a = np.array(a + [[-x for x in v] for v in free])
+    b = np.r_[-margin * np.ones(n), np.zeros(len(free))]
+    seen = {}
+
+    def lowest(v):
+        if v not in seen:
+            z = linprog(np.array(v), A_ub=a, b_ub=b, bounds=(-1, 1), method="highs")
+            seen[v] = z.fun if z.status == 0 else None
+        return seen[v]
+
+    off, out = 0, []
+    if lowest((0.0,) * r) is None:
+        return None
+    for row, lo, hi in p.rows:
+        k = [v for v in row if abs(row[v]) == p.big]
+        if len(k) != 1 or not any(v in p.y for v in row):
+            out.append((row, lo, hi))
+            continue
+        k = k[0]
+        sign = 1 if row[k] < 0 else -1  # sign * y . X >= -big (1 - k)
+        x = tuple(sign * float(row.get(v, 0)) for v in ys)
+        low = lowest(x)
+        if low >= -1e-9:  # always true
+            continue
+        if -lowest(tuple(-v for v in x)) < -1e-7:  # never
+            p.ub[k] = 0
+            off += 1
+            continue
+        m = -low * (1 + 1e-6) + 1e-6
+        out.append(({v: c for v, c in zip(ys, x, strict=True) if c} | {k: -m}, -m, np.inf))
+    p.rows = out
+    return off
+
+
+def finite(path, kmax=6, parts="d,up", limit=300, margin=1e-3, first=0, last=99, goal=0):
+    """`explicit` with loose=1 and rank-3 up, one program for each matching of the up matrix and each
+    L_j whose removal leaves the Higgs matrix regular. Terms of <= kmax vevs; mu of the H_u of the
+    top forbidden at all orders. All cases impossible: a proof, up to the tolerance of HiGHS."""
+    c, t0, margin = content(path), time.time(), float(margin)
+    h, ev, od, q = c.top[0], c.even, c.odds, c.q / UNIT
+    sup, parts = supports(c, int(kmax)), parts.split(",")
+    others = q[[i for i in ev["H"] if i != h]].sum(0)
+    out, sets = Counter(), []
+    free = [-6 * c.f.t / UNIT]
+    if "d" in parts:
+        free.append(-q[ev["d"] + ev["dc"]].sum(0))
+    if "e" in parts:
+        free.append(-q[od["H"] + od["L"]].sum(0)) if len(od["H"]) == len(od["L"]) else None
+    cases = [[(i, j, h) for i, j in zip(c.of["Q"], x, strict=True)]
+             for x in itertools.permutations(c.of["u"])]  # fmt: skip
+    cases = [(x, j) for x in cases for j in ev["L"] if all(sup[v] for v in x)]
+    print("supports", sum(map(len, sup.values())), "cases", len(cases), round(time.time() - t0), "s",
+          flush=True)  # fmt: skip
+    for n, (x, j) in list(enumerate(cases))[int(first) : int(last)]:
+        p = program(c, h, [k for k in parts if k != "up"], sup=sup, loose=True)
+        p.rows = [(r, margin if lo == 1e-2 else lo, hi) for r, lo, hi in p.rows]
+        for v in x:  # the three up entries
+            if frozenset() not in sup[v]:
+                p.add({p.support(m): 1 for m in sup[v]}, 1, np.inf)
+        p.lb[p.gates[j]] = 1
+        more = [-q[list(v)].sum(0) for v in x] + [-others - q[[k for k in ev["L"] if k != j]].sum(0)]
+        for v in free + more:
+            p.add({p.y[k]: a for k, a in enumerate(v) if a}, 0, np.inf)
+        off = tighten(p, free + more, margin)
+        on = None if off is None else p.solve(float(limit), 1.0, float(goal))
+        word = "impossible" if off is None or p.status == 2 else "open" if on is None else "possible"
+        out[word] += 1
+        print("case", n, x, "L", j, "| off", off, "|", word, on and len(on), on,
+              round(time.time() - t0), "s", flush=True)  # fmt: skip
+        if on:
+            sets.append(on)
+    print("finite", parts, "vevs <=", kmax, "|", dict(out), flush=True)
+    return dict(out), sets
 
 
 class Anneal:
@@ -1285,6 +1374,7 @@ if __name__ == "__main__":
         "one": one,
         "stored": stored,
         "explicit": explicit,
+        "finite": finite,
         "anneal": anneal,
         "clauses": clauses,
         "halls": halls,

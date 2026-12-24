@@ -44,8 +44,9 @@ def supertrace(c):
 
 
 def main(row, short=False):
-    """`short`: only the direction with fields of any r; returns [(slope, slope with every error
-    against it, [(weight, sector, total, smooth, error, charge)] of the latter)] per frame."""
+    """`short`: only fields of any r; returns for each frame [neutral charges, cubic terms, charges
+    in no cubic term, slope, slope with every error against it, the same two for the charges in no
+    cubic term, [[(weight, sector, total, smooth, error, charge, r)] of each]]."""
     res = []
     c = ml.Count(su.row_of(row))
     m, full = c.m, c.s
@@ -83,37 +84,41 @@ def main(row, short=False):
         lab = np.hstack([s["q"][sel], s["r"][sel], s["a"][sel, None]])
         _, u, inv = np.unique(np.round(lab, 3), axis=0, return_index=True, return_inverse=True)
         inv = inv.ravel()
-        cub = {tuple(sorted({int(inv[i]) for i in t})) for t in fr.cubics(s, sel)}
+        cub = {tuple(sorted(int(inv[i]) for i in t)) for t in fr.cubics(s, sel)}
         on = sel[u]
         v = np.array([mass(i) for i in on])
         rs = np.round(s["r"][on], 3)
-        got = []
-        for name, i in [("all", np.arange(len(on)))] + ([] if short else [
-                (str(r.tolist()), np.flatnonzero(np.abs(rs - r).max(1) < 2e-3))
-                for r in np.unique(rs, axis=0)]):
+        got, pick = [], []
+        out = np.flatnonzero(~np.isin(np.arange(len(on)), [x for t in cub for x in t]))
+        sets = [("all", np.arange(len(on))), ("in no cubic term", out)]
+        if not short:
+            sets += [(str(r.tolist()), np.flatnonzero(np.abs(rs - r).max(1) < 2e-3))
+                     for r in np.unique(rs, axis=0)]
+        for name, i in sets:
             back = {int(x): y for y, x in enumerate(i)}
             cb = {tuple(back[t] for t in e) for e in cub if all(t in back for t in e)}
             for up in (0, 1):
                 z = v[i, 0] + up * v[i, 2]
-                x, _ = fr.ray(s["q"][on[i]], mult[on[i]], cb, cost=z)
+                x = fr.ray(s["q"][on[i]], mult[on[i]], cb, cost=z)[0] if len(i) else None
                 if x is None:
-                    if not up:
+                    got.append(None)
+                    if not up and not short:
                         print(row, "frame", k, name, "none")
                     continue
                 j = np.flatnonzero(x)
                 got += [round(float(x @ z), 2)]
                 if short:
-                    pick = [(round(float(x[t]), 4), int(s["a"][on[t]]), *np.round(v[t], 2).tolist(),
-                             s["q"][on[t]].round(6).tolist(), rs[t].tolist()) for t in j]
+                    pick.append([(round(float(x[t]), 4), int(s["a"][on[i[t]]]),
+                                  *np.round(v[i[t]], 2).tolist(),
+                                  s["q"][on[i[t]]].round(6).tolist(), rs[i[t]].tolist())
+                                 for t in j])
                     continue
                 print(row, "frame", k, name, "neutral", len(i), "cubics", len(cb),
                       "errors against" if up else "", "slope", round(float(x @ z), 2),
-                      [(int(s["a"][on[i[t]]]), round(float(x[t]), 3), *np.round(v[i[t]], 1).tolist())
-                       for t in j], flush=True)
-
-
+                      [(int(s["a"][on[i[t]]]), round(float(x[t]), 3),
+                        *np.round(v[i[t]], 1).tolist()) for t in j], flush=True)
         if short:
-            res.append([len(on), len(cub), *got, pick] if got else [len(on), len(cub), None])
+            res.append([len(on), len(cub), len(out), *got, pick])
     return res
 
 
@@ -126,8 +131,8 @@ def scan(out):
     for i in good + [i for i in range(len(models)) if i not in good]:
         if str(i) not in res:
             res[str(i)] = main(f"Y{i}", True)
-            print(i, "PASS" if i in good else "", round(time.time() - t), "s", *[
-                x[:-1] if x[2] is not None else x for x in res[str(i)]], flush=True)
+            print(i, "PASS" if i in good else "", round(time.time() - t), "s",
+                  *[x[:-1] for x in res[str(i)]], flush=True)
             out.write_text(json.dumps(res))
 
 

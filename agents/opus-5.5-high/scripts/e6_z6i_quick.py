@@ -1,10 +1,11 @@
-"""Smooth one-loop masses of the scalars of Z6-I models with four points of tau (task z6i-stability).
+"""Smooth one-loop masses of the scalars of Z6-I models, four points of tau (task z6i-stability).
 
 The 23 points of e6_z6i_masses are replaced by the four of NODES. The weights are fitted to the 44
 different scalars of row 3 (all sectors, 23 points): leaving one group of sectors out, the error
 is 0.20 (typical) and 0.56 (largest). The rule with three points gives a second value.
 Fast lattice sums of e6_z6i_fast. Values are kept in OUT/K{ROW}_{GROUP}.json after each point.
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE weights | ROW GROUP ... | poles ROW ... (ROW = Y169)
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE weights | ROW GROUP ... |
+     poles ROW ...     (ROW = Y169)
 """
 
 import json
@@ -105,8 +106,8 @@ def run(row, names):
                 continue
             x, y, _ = ms.nodes()[i]
             tau = complex(x, y)
-            done["values"][str(i)] = (FAC * ms.zint(lambda z, tau=tau: func(z, tau), tau).real
-                                      ).tolist()
+            done["values"][str(i)] = (FAC * ms.zint(lambda z, tau=tau, func=func: func(z, tau),
+                                                  tau).real).tolist()
             out.write_text(json.dumps(done))
         v = np.array([done["values"][str(i)] for i in NODES])
         print(row, name, len(fields), "fields, defect", f"{max(done.get('defects', [0])):.0e}",

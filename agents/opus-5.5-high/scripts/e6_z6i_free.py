@@ -174,7 +174,7 @@ def study(row):
             x, status = triple(qs, same, used), 0
             if x is None:
                 x, status = ray(qs, mult[sel], cub, least=True)
-        c = Counter((int(s["a"][i]) for i in sel))
+        c = Counter(int(s["a"][i]) for i in sel)
         d = {"neutral": len(sel), "by sector": dict(sorted(c.items())), "cubics": len(cub),
              "in flat directions": int(flat.sum()), "status": status, "free": x is not None}
         if x is not None:
@@ -193,7 +193,8 @@ def main(out, rows):
     for i in rows or range(len(models)):
         good = any(x["pass"] for x in models[i]["readings"])
         res[i] = study({**models[i], "216 h": [round(x) for x in models[i]["216 h"]]})
-        print(i, "PASS" if good else "", models[i]["group"], round(time.time() - t), "s", flush=True)
+        print(i, "PASS" if good else "", models[i]["group"], round(time.time() - t), "s",
+              flush=True)
         for d in res[i]:
             print("    ", d, flush=True)
         Path(out).write_text(json.dumps(res))

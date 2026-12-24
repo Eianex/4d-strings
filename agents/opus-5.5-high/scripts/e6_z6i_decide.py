@@ -63,7 +63,7 @@ def main(row, out=None):
         assert all(len(x) for x in sel)
         flat = np.concatenate(sel)
         own = np.repeat(np.arange(len(sel)), [len(x) for x in sel])
-        cub = {tuple(sorted({int(own[i]) for i in t})) for t in fr.cubics(s, flat)}
+        cub = {tuple(sorted(int(own[i]) for i in t)) for t in fr.cubics(s, flat)}
         mult = np.array([f["multiplet"] for f in even])
         mu, sm_ = (np.array([f[c] for f in even]) for c in ("mu", "smooth"))
         for name, on in [("all r", np.ones(len(q), bool))] + [

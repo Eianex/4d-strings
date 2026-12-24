@@ -4,6 +4,59 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 24 de diciembre de 2026 (décima entrada) · Frente B: la cuenta completa de la clase, 157 modelos distintos, y ningún vacío bueno todavía
+
+**La idea.** Ya hemos pasado por el mismo filtro toda la clase A₂³ que tenemos escrita: los 78 modelos de siempre y los 91 de la búsqueda ancha. Después hemos ido a los mejores a buscarles un **vacío**, es decir, un punto de equilibrio de sus campos en el que todo siga bien a la vez. **Hoy no tenemos ninguno que lo cumpla todo.** Sí sabemos mucho mejor qué es lo que choca.
+
+**La cuenta (R7200 a R7208).** *Comprobado con código, a un lazo, con un solo programa.*
+
+| grupo | entradas | modelos distintos |
+|---|---:|---:|
+| todos | 169 | 157 |
+| **protección exacta del protón**, top directo, fuerzas y equilibrio de cargas | 17 | **17** |
+| lo mismo, con una protección **parcial** (paridad de materia); *cifra provisional* | 65 | **61** |
+
+**El 61 es provisional.** Hemos encontrado un error de orientación en dos modelos, el 5 y C1440B41A0A5: la tabla no veía sus paridades. Hay que rehacer esa columna. El 157 y el 17 no cambian.
+
+De los 17, siete son viejos conocidos y diez vienen de la búsqueda ancha, con solo 14 a 18 parejas sobrantes en vez de 26 a 36. Un segundo motor ha confirmado los 91 espectros, estado a estado (R7150, R7170).
+
+**El mejor vacío del 28, y por qué no basta (R7050 a R7056).** Está en equilibrio contando todos los términos de hasta ocho campos, da masa a las parejas d, e y L y deja ligero el Higgs que toca al top. De doce pruebas escritas de antemano pasa ocho, roza tres y falla una: las fuerzas, por 6,3 cuando el límite es 0,5. Al añadir los términos de nueve campos el punto se mueve, el protón vuelve a fallar y las fuerzas empeoran. Era un equilibrio del cálculo recortado. *El 28 sigue vivo, pero ya no es el favorito claro.*
+
+**Un método que sí funciona: andar.** Alrededor de un vacío quedan unas 40 direcciones sin cuesta. Moverse por ellas y volver a resolver el equilibrio en cada paso mejora mucho más que empezar de cero con otros campos.
+
+**Cómo quedan los modelos.**
+
+| modelo | cómo queda | por qué |
+|---|---|---|
+| contenido 37 | **vivo, el mejor situado** | todas las parejas con masa y tres familias completas sin retoques, con el protón protegido; faltan las fuerzas y el equilibrio completo (R6976) |
+| contenido 27 | vivo | 26 campos encendidos lo dan casi todo; las fuerzas y la masa del Higgs piden tamaños de campo distintos (R6953, R6955) |
+| contenido 51 | apartado | hay que elegir a mano cinco masas o más (R6951) |
+| contenido 5 | reserva | Higgs protegido y parejas con masa, pero solo un quark de tipo up pesa (R6870, R6875) |
+| contenido 65 | **descartado** | aun encendiendo todo le quedan seis parejas sin masa, hasta términos de seis campos (R7204) |
+| B8CDD4279DA2 | reserva | cabe todo salvo el equilibrio; además sus neutrinos salen demasiado pesados (R6994, R6998) |
+| 551D40AD725A | apartado | tiene un vacío real, pero el Higgs del top pesa y al subir un grado se pierde el top (R6896, R6897) |
+| BA989B046878 | apartado | vacío limpio, con down, up y charm sin masa (R7206, R7207) |
+| B565D9970A05 | abierto | sobre el papel todo puede pesar; andando siempre quedan tres quarks d ligeros (R7208) |
+| C14C91A0588D, 9096D4D703C8, C4FEBEC13A70 | candidatos | pasan los filtros con protección exacta; sin vacío mirado |
+
+**El choque que se repite.** Hay tres cosas que no se dejan juntar: un Higgs protegido, masa para las tres familias y masa alta para todo lo que sobra. Sale en el 28, el 27, el 37, el 51, B8CDD4279DA2 y 2AD64AE1B09D. En varios es imposible hasta un número dado de campos; *lo dice un programa de optimización, sin certificado exacto*, y no hay una demostración general. Vemos dos salidas, *ideas por comprobar*: que el Higgs ligero sea una **mezcla** de varios, o aceptar **un número ajustado**.
+
+**Más resultados.**
+- **La protección perfecta no está.** La hexalidad, que prohíbe todas las desintegraciones peligrosas y permite neutrinos normales, no aparece en ninguno de los 78 (R6981).
+- **Las fuerzas no distinguen a B8CDD4279DA2.** Con las masas libres encajan, y también encajan 880 de cada 1000 modelos inventados (R7138). No cuenta como señal.
+- **El 5 mejora al 28 en fuerzas**, pero ninguna simetría de las miradas cierra las vías lentas de desintegración del protón (R6873, R6874).
+
+**Correcciones nuestras.**
+- **47 de los 91 puntos publicados no eran equilibrios completos.** Cumplían solo la parte diagonal de la condición de cargas. Los hemos etiquetado, y hay puntos nuevos completos en 90 de los 91 (R7171, R7172). Prueban que existe solución; no son vacíos.
+- **Once modelos anchos pierden su top directo** al exigir una regla que faltaba (R7173). Ninguno estaba entre los 17 ni los 61.
+- **Las familias, recontadas (R6978).** Siete modelos (16, 18, 22, 27, 32, 37 y 51) dan masa a las tres familias y a todas las parejas; solo el 37 lo hace sin afinar el Higgs. Corrige los avisos de R6840 a R6844.
+
+**Un desacuerdo abierto.** Para 7F5B675CA9CA, 1D979620E344, EE9FA312E5A0 y FC476E787E1E un estudio dice que las fuerzas fallan y otro que encajan. Los dos programas dan el mismo número con las mismas hipótesis. Una diferencia es si se permiten partículas de color ligeras cuando una simetría ya protege al protón. Otra, que el primero solo mira supercompañeras de 1 a 10 TeV. **Queda abierto**: ni excluidos ni aprobados.
+
+**Qué viene.** Imponer el equilibrio completo en el conjunto del 37. Repetir B8CDD4279DA2 con el Higgs como mezcla. Seguir con los candidatos nuevos. En marcha y sin conclusiones aquí: el cono del 28, los paseos por B8CDD4279DA2 y por la lista de los 17, la lista `wide-2` y los modelos con una fuerza derecha ligera.
+
+**Registro:** nuevos R6870 a R6875, R6890 a R6898, R6950 a R6956, R6970 a R6985, R6990 a R6999, R7050 a R7056, R7130 a R7139, R7150 a R7154, R7170 a R7175 y R7200 a R7208; cambiados R6665, R6666, R6803, R6840 a R6844, R6858, R7007, R7079, R7098, R7101, R7106 y R7107. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 149 a 157. El mapa de todos los modelos: [progress/mapa-investigacion.html](progress/mapa-investigacion.html).
+
 ## 24 de diciembre de 2026 (novena entrada) · Frente B: los 78 modelos pasan por el mismo filtro y quedan siete; a ninguno le hemos encontrado todavía un vacío completo
 
 **La idea.** Hasta hoy mirábamos los modelos de uno en uno. Ahora los 78 de la clase A₂³ han pasado por la misma tabla, con tres preguntas: ¿pueden unirse las tres fuerzas?, ¿hay un único quark muy pesado?, ¿prohíbe una simetría exacta que el protón se desintegre? Son condiciones necesarias. Pasarlas no convierte a un modelo en nuestro mundo.

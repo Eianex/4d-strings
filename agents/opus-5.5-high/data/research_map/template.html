@@ -64,7 +64,7 @@ const top0=N.find(n=>n.p<0);
 (function f(n,d){n.d=d;n.leaves=0;n.size=1;n.live=n.s=="V"||n.s=="K";for(const c of n.ch){f(c,d+1);n.leaves+=c.leaves;n.size+=c.size;n.live=n.live||c.live}if(!n.ch.length)n.leaves=1})(top0,0);
 const norm=s=>s.normalize("NFKD").replace(/[̀-ͯ]/g,"").toLowerCase();
 for(const n of N){n.key=norm(n.name);n.all=norm(n.name+" "+n.why+" "+n.text)}
-const star=N.find(n=>n.name=="Contenido 28");
+const star=N.find(n=>n.name=="Contenido 37");
 
 /* theme */
 const PAL={light:{V:"#008a17",K:"#257de0",O:"#d28e05",R:"#6a4ce2",X:"#ec4647"},dark:{V:"#0aac23",K:"#338ced",O:"#d28e05",R:"#9887ef",X:"#eb6263"}};

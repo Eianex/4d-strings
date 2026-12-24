@@ -20,13 +20,14 @@ U, MZ = 1.4e18, 91.19
 INV = np.array([1 / 0.1180, 127.95 * 0.2312, 127.95 * 0.7688])
 SM, SPLIT, K = np.array([-7, -19 / 6, 41 / 6]), np.array([4, 25 / 6, 25 / 6]), np.array([2, 2, 10 / 3])
 TYPE = {"Qb Q": ("Q", 3, 2, 1 / 6, 0.5), "db d": ("d", 3, 1, 1 / 3, 0.5), "ub u": ("u", 3, 1, 2 / 3, 0.5), "eb e": ("e", 1, 1, 1, 0), "H L": ("L", 1, 2, 1 / 2, 0),
-        "W3 W3": ("W", 1, 3, 0, 0), "octet": ("8", 8, 1, 0, 3)}
+        "W3 W3": ("W", 1, 3, 0, 0), "octet": ("8", 8, 1, 0, 3), "octet octet": ("8", 8, 1, 0, 3),
+        "Xb X": ("X", 3, 2, 5 / 6, 0.5), "sixb six": ("6", 6, 1, 1 / 3, 2.5)}
 
 
 def step(op):
     """Shift of b_a from one pair (or one adjoint field)."""
     _, c, w, y, t = TYPE[op]
-    return np.array([(1 if op == "octet" else 2) * t * w, 2 if w == 3 else (0.5 * c * 2 if w == 2 else 0), 2 * c * w * y * y])
+    return np.array([(1 if op.startswith("octet") else 2) * t * w, 2 if w == 3 else (0.5 * c * 2 if w == 2 else 0), 2 * c * w * y * y])
 
 
 def miss(fixed, free, e, ms, floor):

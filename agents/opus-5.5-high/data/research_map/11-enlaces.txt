@@ -25,3 +25,36 @@
 ~z6insusy|nosusyT|misma inestabilidad sin supersimetría
 ~k3x|ciclo6a|el mismo giro visto en K3
 ~a2hexal|c18|la tiene en las cargas, pero no en equilibrio
+~c17|c27|es uno de los 17
+~c17|n37|es uno de los 17
+~c17|n40|es uno de los 17
+~c17|n47|es uno de los 17
+~c17|c51|es uno de los 17
+~c17|n55|es uno de los 17
+~c17|n65|es uno de los 17
+~c17|xC14C91|es uno de los 17
+~c17|xB8CDD4|es uno de los 17
+~c17|x36ABA3|es uno de los 17
+~c17|x9096D4|es uno de los 17
+~c17|xEE9FA3|es uno de los 17
+~c17|xC4FEBE|es uno de los 17
+~c17|x7F5B67|es uno de los 17
+~c17|xFC476E|es uno de los 17
+~c17|x1D9796|es uno de los 17
+~c17|x847A0A|es uno de los 17
+~c61|c28|uno de los ocho que piden solo dos masas
+~c61|c66|uno de los ocho que piden solo dos masas
+~c61|xB565D9|uno de los ocho que piden solo dos masas
+~c61|x0D0A9B|uno de los ocho que piden solo dos masas
+~c61|x1DA63C|uno de los ocho que piden solo dos masas
+~c61|xCAE4CE|uno de los ocho que piden solo dos masas
+~c61|xBA989B|uno de los ocho que piden solo dos masas
+~c61|x551D40|uno de los ocho que piden solo dos masas
+~choque|c28|aquí se ha visto
+~choque|c27|aquí se ha visto
+~choque|n37|aquí se ha visto
+~choque|c51|aquí se ha visto
+~choque|xB8CDD4|aquí se ha visto
+~choque|x2AD64A|aquí se ha visto
+~techo|n65|así se descartó
+~techo|xBA989B|muestra lo que le falta

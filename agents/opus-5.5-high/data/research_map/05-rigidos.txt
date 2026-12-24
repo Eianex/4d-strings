@@ -59,7 +59,7 @@ Aquí sí hay tres familias, y 15 lecturas llegan solo a color, fuerza débil y 
 Es una muestra. Esas 15 dejan entre 22 y 41 pares de partículas de más y no se ha mirado una de las dos condiciones de equilibrio. Cinco lecturas de un modelo están confirmadas por un segundo programa y dos de ellas tienen acoplo directo para el top, que solo se conserva si se apaga una dirección concreta. Las fuerzas necesitan elegir las masas de dos tipos de partículas.
 
 @z2z6ii|e64|class|A|C|Z2 × Z6-II con el intercambio en reposo|56 modelos; 18 contenidos|24 dic|agents/opus-5.5-high/reports/local-z6ii-rest.md; agents/opus-5.5-high/reports/local-z6ii-check.md; agents/opus-5.5-high/reports/local-z6ii-forces.md; R6920-R6927
-Tres familias con cargas enteras, pero siempre con un par de partículas raras; ninguno compite con el favorito.
+Tres familias con cargas enteras, pero siempre con un par de partículas raras; ninguno compite con el contenido 28.
 Los 18 contenidos llevan un par con color, fuerza débil e hipercarga −5/6, que no ayuda a las fuerzas. Un segundo programa confirma los 18 espectros. En 15 las fuerzas pueden encajar con masas libres. El más prometedor, el 16 de esta clase, no da un top único: al proteger su Higgs sobra siempre una fuerza, otro par ligero o un grupo oculto. Es una búsqueda, no una prueba.
 
 @z2c3|z2z6ii|model|A|C|Contenido 3 de Z2 × Z6-II|258 puntos con cargas equilibradas|24 dic|agents/opus-5.5-high/reports/local-z6ii-check.md; R6880-R6884

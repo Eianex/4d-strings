@@ -238,7 +238,8 @@ class Study:
             if r.status == 0 and r.x[j] > 1e-7:
                 on |= {k for k in range(len(idx)) if r.x[k] > 1e-7}
         sel = [idx[k] for k in sorted(on)]
-        return {"flat": True, "on": sel, "left": self.rank_left(sel), "exact point": {str(idx[j]): str(v) for j, v in x.items()}}
+        return {"flat": True, "on": sel, "left": self.rank_left(sel), "exact point": {str(idx[j]): str(v) for j, v in x.items()},
+                "exact point satisfies": "Cartan D = 0 only"}
 
     # ------------------------------------------------------------ F5
     def hidden_test(self, g):

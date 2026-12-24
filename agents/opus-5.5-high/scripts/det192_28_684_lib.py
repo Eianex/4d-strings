@@ -94,6 +94,19 @@ class Pieces:
             tuple(np.round(x - z, 4) + 0.) in at for z in up)], float)
         assert len(up) == 11 and len(self.simple) == 5
 
+    def eaten_rows(self):
+        """{neutral piece: rows of H_u type its vev gives to the eaten doublet}."""
+        f, out = self.f, {}
+        lab = self.vac.root_labels()
+        gen = [e for e, t in zip(f.e, lab.tolist(), strict=True) if t == [0, 0, 1, 3]]
+        assert len(gen) == 1
+        hs = self.of("Lc")
+        for i in self.of("1"):
+            z = np.abs(self.state[:, hs].conj().T @ (gen[0] @ self.state[:, i]))
+            if z.max() > 1e-6:
+                out[int(i)] = hs[z > 1e-6].tolist()
+        return out
+
     def of(self, kind):
         return np.flatnonzero(self.kind == kind)
 

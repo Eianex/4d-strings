@@ -2463,6 +2463,106 @@ Sin exóticos netos, a niveles (2, 2, 10/3), (Q, u, d, L, e) = N(1, 1, 1, 1, 1) 
 
 Informe: [`local-parity-of-q.md`](../agents/opus-5.5-high/reports/local-parity-of-q.md).
 
+## 104. R6197 a R6208: el punto 3 de S5c y por qué cae
+
+* **Bottom y tau (R6197, R6198).** Con el H_d ligero (campo 204) salen a orden 2, con s₂₇ por s₁₀, s₃ o s₁₁. En los conjuntos de 17 vevs el bottom solo se une al Q del top hasta orden 15. *symbolic.* La cota y_b/y_t ≳ 0,4 |I_b|/|I_t| es *numerical*, en los toros resueltos.
+* **Módulos (R6199).** 32 de los 384 conjuntos resuelven F = 0 hasta orden 5 con v₁·z = 0 y nada más; otros 32, con v₂·z = 0. *numerical.*
+* **El factor (R6202).** Con K = u + ζ_ss u²/4 + ζ_st u |t|², u = |s|² y x = s ∂K/∂s, sale ln|s| = ½ ln x − ¼ ζ_ss x − ½ ζ_st |t|². El término propio pesa la mitad. *symbolic.*
+
+| punto de `s5c-joint` | δ, g_st = 1,38: antes | después | δ, g_st = 1,35 | mejor y_t con abs(δ) < 0,5 |
+|---|---:|---:|---:|---:|
+| 1 | 0,99 | 1,12 | 1,07 | 0,12 |
+| 2 | 0,90 | 1,15 | 1,10 | 0,14 |
+| 3 | 0,50 | **0,85** | 0,81 | 0,17 |
+
+* La última columna es una optimización local (R6203). **R6201 queda `refuted`.** R6200, la métrica ζ, se mantiene con las δ nuevas. Un segundo método da las curvaturas propias con un acuerdo del 0,2 % (R6204).
+* **Higgs (R6205 a R6207).** Un par ligero sin triplete ligero, por rangos. Las mezclas de H_d a orden 1 dejan bottom y tau sin decidir, y los tripletes se unen a QL y uᶜdᶜ a orden 1. *Los dos últimos, heuristic.*
+* **Decisión:** S5c queda aparcado. Ningún punto vivo; imposible no está probado.
+
+Informes: [`s5c-joint.md`](../agents/opus-5.5-high/reports/s5c-joint.md), [`s5c-point3.md`](../agents/opus-5.5-high/reports/s5c-point3.md).
+
+## 105. R6210 a R6216: los hermanos de S5c y el top
+
+Los 71 modelos dan 82 contenidos. *symbolic, con coeficientes genéricos.*
+
+| | 59 con gemelos | 23 sin gemelos |
+|---|---|---|
+| etiquetas (R6210) | D ~ H_u, dᶜ ~ L, Q ~ uᶜ ~ eᶜ; la red tiene un A_n de nivel 2 con n ≥ 4 | sin emparejar |
+| top a orden 0 o 1 (R6212) | da masa a dos familias | a una |
+| Higgs ligero (R6211) | trae un D–dᶜ ligero en el toro genérico | |
+| paridad que deje solo Y (R6213) | en 50 | en ninguno |
+
+La búsqueda de vacíos con W = 0 término a término es completa y vacía en 13 contenidos (R6214, R6215). No cubre los vacíos con F = 0 por cancelación, como los de S5c. **Quedan 21 abiertos:** 5 cortados por tiempo, 4 que pasan sin Higgs, (3, 6), (7, 3), (7, 5) y (10, 7), y 12 sin mirar.
+
+Informe: [`siblings-top.md`](../agents/opus-5.5-high/reports/siblings-top.md).
+
+## 106. R6310 a R6319 y R6530 a R6532: de dónde saldría m₃/₂ en S5c
+
+* **Sobrantes.** Sin masa por W antes de orden 18 (R6310) y sin carga bajo el U(1) roto (R6311). El potencial de Kähler solo da masa sin vevs a los del sector sin torcer (R6312). **Se lee junto con R6317:** la masa del quark oculto permite a todos una masa del orden de m₃/₂.
+* **La cota (R6530).** Con W de orden 4 y 5 y w ∝ m_h^(1/3), Σ|F|² ≥ 4|W|² con **métrica 1**; energía cero pide 3|W|². *symbolic.* Con la métrica de orden |v|⁴ solo hay tres puntos: Σ|F|²/(3|W|²) ≥ 1,04, 1,34 y 1,70 (R6208).
+* **Números (R6319, R6531).** 294, 229 y 249 en los tres puntos. Lo menor con F = D = 0 y control es 3,9, 4,5 y 5,7. Los valores 16, 12 y 172 de la primera versión eran erróneos.
+* **Reserva.** R6312 contradice una fila de `vacuum-v18` §2.1. Hay dos argumentos analíticos, del mismo autor. Ese informe lleva un aviso y su cuenta no se ha rehecho.
+
+Informe: [`local-soft-masses.md`](../agents/opus-5.5-high/reports/local-soft-masses.md).
+
+## 107. R6230 a R6234: el modelo SU(4)₂ no es estable en el origen
+
+* El espectro sale igual por dos métodos, con un U(1) anómalo y sin taquión a nivel árbol (R6230).
+* A un lazo, en unidades de g_a² M_s²/(48π²): un singlete con la carga del electrón en θ³ con −73,4 ± 1,8, y multipletes 4 de SU(4) entre −8,4 y −2,8 en los sectores con θ (R6232). **El origen no es un vacío.** *numerical.*
+* Energía de vacío en el origen: +0,0180 M_s⁴ (R6234).
+
+**En suspenso.** f(z) = ϑ₁′ϑ₄(z)/[ϑ₁(z)ϑ₄] llevaba un factor i de más en `e6_z6i_even.py`. Lo correcto es z·f(z) → 1; daba −i. Eso borra la parte con giro θ impar de los escalares sin torcer y de θ² con p_⊥² = 1, y la covarianza modular no lo ve. El código está corregido y hay un test. No se registran R6233 (ningún vacío cercano) ni R6235 (la regla del Casimir) hasta que `z6i-stability` recalcule.
+
+Informe: [`z6i-su4.md`](../agents/opus-5.5-high/reports/z6i-su4.md).
+
+## 108. R6266 a R6271: las fuerzas en los 45 espectros rígidos
+
+| resultado con niveles (2, 2, 10/3) | filas |
+|---|---|
+| imposible con cualquier masa | 50, 164, 166 |
+| solo con escalares ligeros | 24, 119, 172 |
+| ajusta con al menos dos masas libres | las otras 39 |
+| predicho | ninguna |
+
+* Con M = εⁿ M_s y un solo ε, el fallo es de 11 a 13,4 en 1/α en los 45 (R6267). Los umbrales de 18 espectros mueven 0,4 como mucho (R6269). *numerical.*
+* A un lazo solo cuenta la media geométrica de las masas de los sobrantes con cargas iguales (R6268). *symbolic.*
+* En las filas 10, 25, 39, 41, 46, 47, 62, 65 y 75 un par contado como d es de sextetos de color (R6271).
+
+Orden para la estabilidad: 25, 41, 184, 161, 65, 103, 169. Informe: [`z6i-forces.md`](../agents/opus-5.5-high/reports/z6i-forces.md).
+
+## 109. R6450 a R6454: los niveles (2, 1) y (1, 2) con supersimetría
+
+* Ninguna de las 81 974 clases da 3(3,2) + 6(3̄,1) sin más color neto con raíces de esos niveles (R6451). Los 9 892 casos diagonales no tienen a la vez un escalar que los ate y una hipercarga de tres familias con k_Y ≤ 26/3 (R6452). *numerical.*
+* Con cargas enteras, k_Y/2 + 2k₃/3 + k₂/2 es par, así que k_Y ≥ 13/3 en (2, 1) y ≥ 14/3 en (1, 2) (R6453).
+* **Alcance.** En las 21 redes de det 192 el rango es 22, no 14 (R6454): quedan ocho direcciones sin recorrer. Eso debilita también R6186 a R6188 y R6252.
+
+`Quotient` ya trata p = 6 (el arreglo venía de `z6i-yukawa-orders`): en las redes 35, 41, 43 y 45 el motor arranca, coincide con el índice y da rango 22.
+
+Informe: [`local-z6i-levels.md`](../agents/opus-5.5-high/reports/local-z6i-levels.md).
+
+## 110. R6470 a R6475: Z₃ × Z₆ con una rotación derecha extra
+
+* Con el giro derecho Z6-I o Z6-II no hay elemento nuevo de orden 3 en W(E₆) que conserve N ≥ 1. Con parte derecha A₂³ sí (R6470, R6475). *symbolic.*
+* Con giros derechos Z₃ y (0, 1/3, −1/3) hay índice exacto (R6471) y tres modelos N = 1, sin taquión, con tres familias netas y sin exóticos netos (R6473). En la muestra con cargas netas enteras no sale ninguno fuera de SU(5) (R6472). *numerical.*
+* **Fuerzas (R6474).** Fallo de 3,6 sin nada extra y ajuste exacto con unas ocho masas libres. El número de B fila 10 **supone un vacío que no existe** (R6502).
+
+Informe: [`local-z3xz6.md`](../agents/opus-5.5-high/reports/local-z3xz6.md).
+
+## 111. R6500 a R6504: comprobación independiente, y por qué A fila 6
+
+| | A fila 6 | B fila 10 |
+|---|---|---|
+| campos, frente al primer programa (R6500) | iguales en las 14 cargas | iguales |
+| D = 0 con singletes y el término de Fayet–Iliopoulos | sí; quince vevs dejan solo SU(3) × SU(2) × U(1) (R6503) | **no**, con certificado exacto (R6502) |
+| pares fraccionarios (3; 3,2; 2; 1) | 7; 0; 7; 23 | 6; 2; 6; 28 |
+| masa permitida para ellos | 33 de 37 con ≤ 2 vevs, todos con ≤ 4 | – |
+| triplete débil | 7 vevs o más | no hay |
+| orden cúbico (R6504) | top, uᶜdᶜdᶜ, QLdᶜ, LLeᶜ | los mismos |
+
+Son reglas de selección: ningún coeficiente está calculado y F = 0 no está estudiado. R6502 usa un espectro numérico y el signo de R6125, por eso se registra como *numerical*. Cada modelo tiene ocho vecinos con el mismo grupo; junto a A fila 6 y A fila 35 hay otro más con tres familias (R6501).
+
+Informe: [`local-z3xz6-check.md`](../agents/opus-5.5-high/reports/local-z3xz6-check.md).
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -2475,4 +2575,4 @@ Informe: [`local-parity-of-q.md`](../agents/opus-5.5-high/reports/local-parity-o
 
 ## Siguiente paso
 
-(Z6-I sin supersimetría) Las masas a un lazo de los escalares con color o carga eléctrica de la fila 169 de la sección 101, SU(3)₂ × SU(2)₂³ × SU(2)₁ × U(1)⁸: ¿sale negativa alguna? Después, las filas 114, 103, 177, 172 y 166. El tipo SU(4)₂ lo lleva la rama `z6i-su4`. (Paridad) Buscar tres familias con N = 1 solo donde k_P es impar y k = 0 (sección 103). (Hermanos) ¿Qué modelos de los 71 tienen el top a orden 1 o 2 y el bottom y el tau a orden 2 o 3, en el mismo doblete Q? Es una tabla de reglas de selección, sin integrales: primero (2, 1) y (10, 1). (S5c) La corrección de Kähler de orden |v|² de Q, uᶜ y H_u, y un punto que pase además el bottom y el tau (rama `s5c-joint`). (S5c, fuerzas) ¿Cuánto pesan los octetes, los dos tripletes y el par (3,2) respecto a m₃/₂ en los vacíos de la sección 89? Si los tripletes no salen más ligeros que m_S y el (3,2) más pesado, S5c queda apartado por las fuerzas. (Z6-I con supersimetría) Los niveles (2, 1) y (1, 2) en las 46 redes de la sección 95. (2532) Repetir con puntos simétricos los nodos con τ₂ > 1,5 de R6124. (P2) El cuártico de cuerda entre un escalar neutro de θ² y uno de cada extremo, en P2: ¿sale +q·q con uno y −q·q con el otro (sección 85)? Si sale, buscar valles sin hipermultipletes ligeros. (000000) Las masas exactas de θ³ (sección 77) en P2 = (0,165; 4,6,0), en un punto racional cercano a su valle: ¿siguen positivos todos los escalares con carga? (0000) En V18 (sección 83): el condensado del SU(3) oculto con |z| = 0,35–0,60. ¿Caen m₃/₂ y la masa del tercer par D–dᶜ cerca de 10¹¹ GeV? Después, las tres fuerzas a dos lazos con esas masas. (000b) El contacto |χ|²|A|² del 2532 (sección 72), con dos campos de θ²h; después, la masa de los eᶜ con un A neutro y su par (227, 248) encendidos. (00) Vacío I de S con un N encendido (sección 68): qué campo fuera de las condiciones D abre L L_H eᶜ sin abrir uᶜdᶜdᶜ; después, el signo de la masa blanda de N. (1) Las masas a un lazo de los escalares de los extremos del 610 (sección 64): Higgs, squarks y tripletes (3,1), y las direcciones planas del punto fraccionario con n = 0. Después, el término cuártico que mezcla los dos lados del 610, para el conjunto de 3 vevs de la sección 61. (1b) El modelo 2532: la parte sin polo de la masa a un lazo de los tres escalares de θ³h con T = −24 y del que tiene W = 6 (sección 62), con la función a dos puntos de los campos de torsión Z₂ en el toro. Decide si W se rompe. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.
+(Z₃ × Z₆) En A fila 6 (sección 111): un conjunto de singletes con F = D = 0 que deje un par H_u–H_d y una paridad que prohíba uᶜdᶜdᶜ o los términos con L; después, los órdenes de top, charm, bottom y tau. Rama `z3xz6-yukawas`. Antes o a la vez, el término de Fayet–Iliopoulos y los sobrantes de su vecino (1, 2). (Z6-I sin supersimetría) Repetir con f(z) corregida las masas a un lazo de los escalares sin torcer y de θ² del SU(4)₂ (sección 107); después, las filas 25, 41, 184, 161, 65, 103 y 169 de la sección 108. Rama `z6i-stability`. (Paridad) Buscar tres familias con N = 1 solo donde k_P es impar y k = 0 (sección 103). (Hermanos) `tuned(s)` de `e6_siblings_top.py` sobre los 64 toros de (3, 6), con top de una familia y un Higgs ligero; si no sale en todos, se cierra. (S5c) Aparcado: solo se reabre con otro toro en el que δ, con el factor de R6202, baje de 0,5 con y_t ≥ 0,3. (2532) Repetir con puntos simétricos los nodos con τ₂ > 1,5 de R6124. (P2) El cuártico de cuerda entre un escalar neutro de θ² y uno de cada extremo, en P2: ¿sale +q·q con uno y −q·q con el otro (sección 85)? Si sale, buscar valles sin hipermultipletes ligeros. (000000) Las masas exactas de θ³ (sección 77) en P2 = (0,165; 4,6,0), en un punto racional cercano a su valle: ¿siguen positivos todos los escalares con carga? (0000) En V18 (sección 83): el condensado del SU(3) oculto con |z| = 0,35–0,60. ¿Caen m₃/₂ y la masa del tercer par D–dᶜ cerca de 10¹¹ GeV? Después, las tres fuerzas a dos lazos con esas masas. (000b) El contacto |χ|²|A|² del 2532 (sección 72), con dos campos de θ²h; después, la masa de los eᶜ con un A neutro y su par (227, 248) encendidos. (00) Vacío I de S con un N encendido (sección 68): qué campo fuera de las condiciones D abre L L_H eᶜ sin abrir uᶜdᶜdᶜ; después, el signo de la masa blanda de N. (1) Las masas a un lazo de los escalares de los extremos del 610 (sección 64): Higgs, squarks y tripletes (3,1), y las direcciones planas del punto fraccionario con n = 0. Después, el término cuártico que mezcla los dos lados del 610, para el conjunto de 3 vevs de la sección 61. (1b) El modelo 2532: la parte sin polo de la masa a un lazo de los tres escalares de θ³h con T = −24 y del que tiene W = 6 (sección 62), con la función a dos puntos de los campos de torsión Z₂ en el toro. Decide si W se rompe. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.

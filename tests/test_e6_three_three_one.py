@@ -1745,3 +1745,165 @@ def test_r6390_weights_of_w_in_s5c():
     assert one == (1, True) and two[1] == 15
     assert three[4] == [9, {5: 9}] and three[5] == [18, {5: 18}]
     assert all(three[n][0] == 0 for n in (3, 6, 7, 8))
+
+
+def _stored(name):
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    return json.loads((root / f"{name}.json").read_text())
+
+
+def test_r6197_r6208_s5c_point_three():
+    """The own Kahler term counts half: delta at point 3 of s5c-joint, before and after."""
+    import numpy as np
+    _program()
+    from e6_s5c_kahler import total
+    # K = u + z u^2/4, x = s dK/ds: ln|s| = ln(x)/2 - z x/4 + O(x^2)
+    z, u = -13.7, 1e-6
+    x = u + z * u * u / 2
+    assert abs((np.log(u) / 2 - np.log(x) / 2) / x + z / 4) < 1e-3
+    d = _stored("e6_s5c_joint")
+    assert d["filter"]["supports"] == 384
+    sides = d["filter"]["by side"]
+    assert [sum(n for k, n in sides[s].items() if k.endswith("left 0")) for s in ("v1", "v2")] \
+        == [32, 32]
+    table = d["table"]["largest support with field 5"]
+    assert table["bottom 132 171 204"] == [2, [[10, 27]]]
+    for k, before, after in ((1, .993, 1.120), (2, .897, 1.153), (3, .499, .846)):
+        v = d[f"candidate {k}"]["verdict"]
+        x = np.array(v["vevs"])**2
+        old = np.array(list(v["zeta/kappa^2"].values())).sum(0)
+        new = total(v["zeta/kappa^2"], v["supports"])
+        delta = [-1.38**2 / 4 * float((1 - s) @ x) for s in (old, new)]
+        assert np.allclose(delta, (before, after), atol=2e-3)
+    p = _stored("s5c_point3_vacuum")
+    assert [round(p[f"point {k}"]["vevs of s5c-joint"]["own"][2], 2) for k in (1, 2, 3)] \
+        == [1.07, 1.10, .81]
+
+
+def test_r6210_r6216_siblings_top():
+    """Two groups of contents: twins with a double top, or a single top without parity."""
+    s = _stored("e6_siblings_top")
+    twins = {k for k, v in s.items() if v["Q = u = e"]}
+    assert len(s) == 82 and len(twins) == 59
+    for k, v in s.items():
+        assert v["D d = H L"] == (k in twins)
+        d, h, dc, le = v["D, H, d, L"]
+        assert (d == h and dc == le) or k not in twins
+        for mono in v["monomials"]:
+            _, order, families = mono.split()
+            if k not in twins:
+                assert families == "one"
+            elif int(order) < 2:
+                assert families == "two"
+        if k not in twins:
+            assert "passes" not in v["Z2, generic torus: neutral fields, outcomes"][1]
+            assert "passes" not in v["Z3, generic torus"]
+    empty = "(1,0) (3,7) (3,8) (4,1) (2,0) (2,5) (4,0) (4,5) (6,0) (7,2) (7,4) (10,0) (10,6)"
+    for name in empty.split():
+        v = s[f"({name[1:-1].replace(',', ', ')}, 0)"]["one-family top, exotics heavy"]
+        assert v["complete"] and v["maximal sets"] == 0, name
+
+
+def test_r6230_r6234_z6i_su4():
+    """f(z) has unit residue; tachyons of the sectors that the old factor i did not touch."""
+    _program()
+    import e6_z6i_even as even
+    import numpy as np
+    for tau in (.137 + 1.21j, .31 + .93j):
+        z = np.array([1e-4 + 5e-5j])
+        assert np.allclose(z * even.flat(z, tau), 1, atol=1e-6)
+    d = _stored("e6_z6i_su4")
+    rows = {}
+    for sector, dim, _, _, _, _, total, error, _ in d["masses"]:
+        rows.setdefault((sector, dim), []).append((total, error))
+    assert min(rows["3.0", 1])[0] == -73.4
+    for sector in ("1.0", "1.1"):
+        assert max(t + 3 * e for t, e in rows[sector, 4]) < 0
+
+
+def test_r6266_r6271_z6i_forces():
+    """Which spectra can fit the forces, the one-number miss and the sextets."""
+    s = _stored("e6_z6i_forces")["spectra"]
+    assert len(s) == 45
+    never = {k for k, v in s.items() if v["missing (fermions only, with scalars)"][1] > 1e-6}
+    scalars = {k for k, v in s.items() if v["missing (fermions only, with scalars)"][0] > 1e-6}
+    assert never == {"50", "164", "166"} and scalars - never == {"24", "119", "172"}
+    assert all(10.95 < v["D"]["miss"] < 13.45 for v in s.values())
+    sextet = {k for k, v in s.items() if "(2, 0, 1, -2)" in v["fermion types (copies, b1, b2, b3)"]}
+    assert sextet == set("10 25 39 41 46 47 62 65 75".split())
+    more = [0, 0]
+    for v in s.values():
+        b = [sum(n * x[i] for n, *x in v["fermion types (copies, b1, b2, b3)"].values())
+             for i in range(3)]
+        more = [more[0] + (b[0] > b[2] + 1e-3), more[1] + (b[0] > b[1] + 1e-3)]
+    assert more == [44, 34]
+    delta = [v["delta(1/alpha_i)"] for v in s.values() if v.get("delta(1/alpha_i)")]
+    assert len(delta) == 18
+    assert all(-.125 < a - b < .265 and 0 < a - c < .405 for a, b, c in delta)
+
+
+def test_r6310_r6532_s5c_soft_masses():
+    """Orders of the leftover masses, the hidden quark mass and the energy bound."""
+    s = _stored("e6_s5c_soft_masses")
+    pairs = ("octet 1", "octet 2", "triplet 1", "triplet 2", "(3,2) pair")
+    assert all(s["orders"][p]["W"] == 18 for p in pairs)
+    assert max(s["orders"]["norm^2 of the charge under the broken U(1)"].values()) < 1e-20
+    h = _stored("e6_s5c_hidden_mass")
+    assert all(h["allowed"][p]["order"] == h["allowed"]["hidden mass"]["order"] == 3 for p in pairs)
+    mass = h["masses"]["hidden mass, c alone"]
+    assert all(abs(x - y) < 1e-6 for x, y in zip(mass["numerical"], mass["formula"], strict=True))
+    assert abs(h["masses"]["h alone, W constant"]["numerical"][0]) < 1e-8
+    c = _stored("e6_s5c_condensate_slope")
+    assert c["least largest weight on the supports of s5c-decision"] == {"1.0": 384}
+    for k, at, least in ((1, 294, 3.9), (2, 229, 4.5), (3, 249, 5.7)):
+        p = c[f"point {k}"]
+        assert round(p["at the point: R, bound, a"][0]) == at
+        assert round(min(x["R"] for x in p["F = D = 0, window"] if "R" in x), 1) == least
+        assert min(x["R"] for x in p["F = 0 alone"] if "R" in x) > 4 / 3
+
+
+def test_r6450_r6454_z6i_levels():
+    """Counts of the scan at levels (2,1) and (1,2), and the least k_Y."""
+    from fractions import Fraction as F
+    d = _stored("e6_z6i_levels")
+    a = d["algebras"]
+    assert d["classes scanned"] == {"768": 29028, "192": 52946}
+    assert [sum(bool(x[k]) for x in a) for k in ("21", "12")] == [43, 45]
+    assert [x["reversed roots"] for x in a if x["det"] == 192] == [16] * 21
+    roots = [v for k, v in d["scan"].items() if k.startswith(("(2, 1)", "(1, 2)"))]
+    assert len(roots) == 4 and all(v["hits"] == 0 for v in roots)
+    y = d["hypercharge search"]
+    assert y["hits"] == 9892 and y["with three net families"] == 0
+    # F^2 = k_Y/2 + 2 k3/3 + k2/2 even, with k_Y at least the 5/3 of the charges of a family
+    for k3, k2, least in ((2, 1, F(13, 3)), (1, 2, F(14, 3))):
+        f2 = 2 * k3 * F(1, 3) + F(k2, 2)
+        assert (f2 + least / 2) % 2 == 0 and f2 + least / 2 - 2 < f2 + F(5, 6)
+
+
+def test_r6470_r6504_z3xz6():
+    """Right rotations, the three models by two programs, and masses of the fractional pairs."""
+    d = _stored("z3xz6")
+    r = d["right"]
+    assert r["Z6-I"]["centraliser"] == 72 and r["Z6-I"]["new with N >= 1"] == 0
+    assert r["Z6-II"]["centraliser"] == 36
+    assert len(d["three families"]) == 3
+    c = _stored("z3xz6_check_fields")
+    a, b = c["A6"], c["B10"]
+    net = {"(0, 0, 0, 6)": 3, "(0, 0, 1, -3)": 3, "(0, 1, 1, 1)": 3, "(1, 0, 0, -4)": 3,
+           "(1, 0, 0, 2)": 3}
+    bar = {"(0, 0, 0, -6)": 3, "(0, 0, 1, 3)": 3, "(1, 0, 1, -1)": 3, "(0, 1, 0, 4)": 3,
+           "(0, 1, 0, -2)": 3}
+    for model, want in ((a, net), (b, bar)):
+        used = [x for x in model["nine models"] if x["used"]]
+        assert len(model["nine models"]) == 9 and used[0]["net (l1, l2, 2T, 6Y)"] == want
+
+    def by(model, name, k):
+        ranks = model["orders"][name]["rank of the allowed matrix by k"]
+        return max((n for j, n in ranks.items() if int(j) <= k), default=0)
+    fractional = ("(1, 0, 0, -1)", "(0, 0, 1, 0)", "(0, 0, 0, 3)")
+    # the doublets (0, 0, 1, 0) are their own conjugates: rank 14 is seven pairs
+    assert [by(a, n, 4) for n in fractional] == [7, 14, 23]
+    assert [by(a, n, 2) for n in fractional] == [5, 10, 23]
+    assert by(a, "(0, 0, 2, 0)", 6) == 0 and by(a, "(0, 0, 2, 0)", 7) == 1
+    assert "No D-flat direction" in c["B10 warning"]

@@ -28,6 +28,8 @@ Un par pesa por W si sus fases bajo σ suman 1/2. Si suman 0, W lo prohíbe, per
 | otros cuatro D–dᶜ y cuatro H_u–L | uno de cada a orden 12; el resto nunca | orden 2: ≈ 0,1–0,5 m₃/₂ |
 | par de Higgs | orden 12 | orden 7 |
 
+> **Reserva añadida el 24 de diciembre de 2026.** La primera fila puede ser falsa para el par (3,2) y para el octeto y el triplete de θ³: `local-soft-masses` §4 y §11 encuentran que sin vevs el potencial de Kähler no les da masa de fermión. Son dos argumentos analíticos, simetría y modos cero, del mismo autor; nadie más lo ha repetido. Si m₃/₂ viene del condensado oculto, la masa puede volver a ser del orden de m₃/₂ (R6317). La cuenta de abajo no se ha rehecho.
+
 Los pares son multipletes completos: a un lazo no cambian las diferencias entre fuerzas. Lo que hacen es **aumentar el acoplo** y obligar a subir m_S. Y al subir m_S, α₁ y α₂ dejan de encontrarse.
 
 ### 2.2. La cuenta

@@ -112,15 +112,15 @@ def main(defs, sym, out, kmax, *which):
         save = {}
         if cl["kind"] == "baryon triality":
             q, dd, le = co.sets(m, ps.Q), co.sets(m, ps.D), co.sets(m, ps.E)
-            qdl = {l: table(t, m, q, dd, kn, l) for l in ls}
-            lle = {l: table(t, m, ls, le, kn, l) for l in ls}
-            r["least order for each L of the light class"] = {m.name(l): {"Q d L": min(qdl[l].values(), default=None), "L L e": min(lle[l].values(), default=None)} for l in ls}
-            save["QdL"] = [[x, y, l, k] for l, v in qdl.items() for (x, y), k in v.items()]
-            save["LLe"] = [[x, y, l, k] for l, v in lle.items() for (x, y), k in v.items()]
+            qdl = {ell: table(t, m, q, dd, kn, ell) for ell in ls}
+            lle = {ell: table(t, m, ls, le, kn, ell) for ell in ls}
+            r["least order for each L of the light class"] = {m.name(ell): {"Q d L": min(qdl[ell].values(), default=None), "L L e": min(lle[ell].values(), default=None)} for ell in ls}
+            save["QdL"] = [[x, y, ell, k] for ell, v in qdl.items() for (x, y), k in v.items()]
+            save["LLe"] = [[x, y, ell, k] for ell, v in lle.items() for (x, y), k in v.items()]
         ns = [n for n in g.s if m.ph[n] == tuple(-(u + v) % 3 for u, v in zip(ph["L"], ph["Hu"], strict=True))]
         nu = {h: {n: table(t, m, ls, [h], 3, n) for n in ns} for h in sorted({x[2] for x in tops})}
         r["L H_u N: number of (L, N) entries by least order"] = {m.name(h): dict(sorted(Counter(k for z in v.values() for k in z.values()).items())) for h, v in nu.items()}
-        save["LHN"] = [[l, h, n, k] for h, v in nu.items() for n, z in v.items() for (l, _), k in z.items()]
+        save["LHN"] = [[ell, h, n, k] for h, v in nu.items() for n, z in v.items() for (ell, _), k in z.items()]
         nn = {}
         if ph["L"] == ph["Hd"]:
             for i, x in enumerate(ns):

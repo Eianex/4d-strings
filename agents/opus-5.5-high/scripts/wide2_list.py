@@ -12,6 +12,8 @@ DEF = {
     "pairs left": "Dynkin labels of SU(3), of SU(2), 6Y : number",
     "m": "least number of chosen masses (wide2_force.py): a lower bound, not a solution found",
     "kind": "S: the Standard Model is a separate factor; G: inside a larger group that a D-flat set of vevs breaks to it; V: G with a vector of the charges of e, u or (3, 2, 5/6)",
+    "H_u by rank": "cubic Q u H_u by state of H_u: sectors, charges, H-momentum and right momentum (the last one added after 875d2707)",
+    "exact flat set": "|v|^2 of the hidden singlets, D = 0 of the Cartan part only; for all hidden generators see wide_check_all_points.json (local-wide-check-all) or wide2-filters",
     "clean": "non-abelian hidden factors that the flat set leaves and that can condense, as F5 of a2cubed_wide_filters.py",
 }
 
@@ -28,7 +30,7 @@ def main(out, known, *files):
             d = r["definition"]
             rows.append({"key": r["key"], "case": r["case"], "kind": "S" if r["separate"] else "V" if r["V"] else "G", "P": r["P left"], "m": r["m"], "clean": r["clean hidden groups"], "pairs left": r["pairs left"],
                          "extra vectors": r["extra vectors"], "helpers": r["helper"], "H_u by rank": r["F4"]["H_u by rank"], "gauge group": d["group"], "432 h": d["h"], "432 s": d["s"], "432 frame a, b, w, F": d["frame"], "order": r["order"], "torsion": r["torsion"], "exact flat set": r["F3"].get("exact point")})  # fmt: skip
-    old = [(r["P left"], r["m"]) for r in json.load(open(known, encoding="utf8")) if r.get("m") is not None]
+    old = [(r["P left"], r["m"]) for r in json.load(open(known, encoding="utf8")) if r.get("m") is not None and r["cubic top with right momentum"]]
     for r in rows:
         r["better than the 91"] = not any(p <= r["P"] and m <= r["m"] for p, m in old)
     rows.sort(key=lambda r: (r["kind"] == "V", r["m"] if r["kind"] != "V" else 0, r["P"], r["kind"], -r["clean"], r["key"]))

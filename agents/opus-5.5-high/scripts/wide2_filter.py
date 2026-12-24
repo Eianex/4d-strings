@@ -16,6 +16,7 @@ from pathlib import Path
 
 import a2cubed_check_models as cm
 import a2cubed_lattices as al
+import a2cubed_rank_fields as rf
 import a2cubed_wide_filters as wf
 import numpy as np
 import wide2_engine as we
@@ -63,6 +64,38 @@ def vectors(st):
         c[own] -= 1
         assert c[own] >= 0
     return {k: n for k, n in c.items() if n}
+
+
+def top(st):
+    """Cubic Q u H_u by state of H_u, as Study.top, with right-momentum conservation: no picture change in a cubic term, so P_R adds up to
+    zero (rule used by wide_check.cubic; its nu-even part always; the nu-odd parts of (P_L; P_R), up to one sign per field, if no field is in an odd theta-sector)."""
+    a, b, w, _ = st.fr
+    sg = -1 if st.flip() else 1  # components whose weights cancel: Q (colour x, weak up), u (colour -x), H_u (weak down)
+    want = {(0, sg, sg, sg): "Q", (0, -sg, 0, -4 * sg): "u", (0, 0, -sg, 3 * sg): "H"}
+    got = {"Q": [], "u": [], "H": []}
+    for g, (some, _) in st.sp.spectrum.items():
+        if not some:
+            continue
+        for r, pr, q, odd, n in rf.states(st.sp.m, g):
+            v = np.array(q, float) / wf.ce.U
+            k = tuple(int(round(z)) for z in (*(2 * st.lat.ip(v, z) for z in (a, b, w)), 6 * st.lat.ip(v, st.y)))
+            if k in want:
+                got[want[k]] += [(g, np.array(r[1:]), np.array(q), np.array(pr), np.array(odd))] * n
+
+    def allowed(*f):
+        g, r, c, pr, odd = ([x[i] for x in f] for i in range(5))
+        if sum(x[0] for x in g) % 6 or sum(x[1] for x in g) % 3 or np.any(sum(r) != 3) or np.any(sum(c)) or np.any(sum(pr)):
+            return False
+        return any(x[0] % 2 for x in g) or any(not np.any(odd[0] + s * odd[1] + t * odd[2]) for s in (1, -1) for t in (1, -1))
+
+    res, heavy = Counter(), []
+    for h in got["H"]:
+        pat = np.array([[allowed(h, x, y) for y in got["u"]] for x in got["Q"]])
+        k = wf.matching(pat)
+        res[k] += 1
+        if k:
+            heavy.append([list(h[0]), k, int(pat.sum())])
+    return {"Q, u, H_u": [len(got[k]) for k in "QuH"], "H_u by rank": {str(k): v for k, v in sorted(res.items())}, "coupled H_u (sector, rank, entries)": heavy}
 
 
 def main(case, hits, out, memo, seconds, per, mode=""):
@@ -121,9 +154,12 @@ def main(case, hits, out, memo, seconds, per, mode=""):
             if ok[0]:
                 st.prepare()
                 rec["F4"] = st.top()
+                if rec["F4"]["coupled H_u (sector, rank, entries)"]:
+                    rec["F4 without right momentum"], rec["F4"] = rec["F4"], top(st)
+                    assert rec["F4"]["Q, u, H_u"] == rec["F4 without right momentum"]["Q, u, H_u"]
                 ok[2] = "1" in rec["F4"]["H_u by rank"]
                 if ok[2]:  # the dear tests only if the cubic top is there
-                    rec |= wf.test(st)
+                    rec |= {k: v for k, v in wf.test(st).items() if k[:2] != "F4"}
                     ok[1] = rec["F3 passes"]
             rec["passes"] = ok  # P, D-flat, top, force; null: not done
             stat["".join("-" if v is None else "01"[bool(v)] for v in ok)] += 1

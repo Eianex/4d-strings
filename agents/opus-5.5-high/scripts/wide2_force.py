@@ -6,6 +6,7 @@ Run: python FILE MEMO.json HITS.jsonl ...      prints the contents with m <= 1
 """
 
 import json
+import os
 import sys
 import time
 from pathlib import Path
@@ -95,11 +96,12 @@ class Memo:
 
 def main(memo, *files):
     f, t0, best = Memo(memo), time.time(), {}
+    big = [int(x) for x in os.environ.get("W2MAX", "25,25").split(",")]  # largest P left in a larger group, and as a separate factor
     for name in files:
         for x in open(name, encoding="utf8"):
             r = json.loads(x)
             left = after_breaking(parse(r["content"]), parse(r["extra"]))
-            if left is not None and sum(left.values()) <= 25 and helper(left):
+            if left is not None and sum(left.values()) <= big[not r["extra"]] and helper(left):
                 best.setdefault(text(left), [sum(left.values()), 0])[1] += 1
     print(len(best), "contents", flush=True)
     for i, (c, _) in enumerate(sorted(best.items(), key=lambda t: t[1][0])):

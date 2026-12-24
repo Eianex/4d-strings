@@ -9,16 +9,17 @@ r"""Sibling (3, 0) of S5c: the tests of reports/model-3-0.md, in the order fixed
 `thresholds`, `box`  test 4: miss of (1/alpha_1, 1/alpha_3); m_S free or equal to m_3/2; the six
            leftover masses within a factor 3 of m_S.
 `vacua`    solved points: thresholds, box, top, charm, bottom and tau of order 1.
-`charm`    test 5b: points on the zero of the charm entry of field 28, vev 27 small.
+`charm`    test 5b: points on the zero of the charm entry of field 28, vev 27 small. `swap`: the
+           same with Q0 as the charm.
 `down`     test 6: least number of vevs in Q d L for each doublet Q (integer program, no limit on
-           the order), and bottom and tau of order 1 at the solved points.
+           the order), and bottom and tau of orders 1 and 2 at the solved points.
 `vectors`  massless vectors with zero and with nonzero charge, from the Hamiltonian and from the
            partition function; the lightest neutral vector of norm 2 at the solved points.
 `Torus.light`  the lightest massive state; controlled = heavier than g_st x largest vev.
 Units 1/sqrt(alpha'); W of n fields = g (g / 2 pi)^(n - 3) I; g = g_st.
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts:agents/opus-5.5-high/exotics python FILE DIR MODE
-     DIR as in e6_siblings_model.py, with sibling_3_0.pkl; MODE setup (30 min), vacua, charm, down
-     or vectors DIR2 (DIR2: orb5.pkl, fields.pkl, locus.pkl of e6_model_s5.py, for S5c);
+     DIR as in e6_siblings_model.py, with sibling_3_0.pkl; MODE setup (30 min), vacua, charm, swap,
+     down or vectors DIR2 (DIR2: orb5.pkl, fields.pkl, locus.pkl of e6_model_s5.py, for S5c);
      each writes its part of data/e6_model_30.json.
 """
 
@@ -483,18 +484,24 @@ def vacua(t, n=16):
     return out
 
 
-def charm(t, n=8):
-    """Points where `charm 28` vanishes and every state weighs 0.31; vev 27 = 0.1 x vev 28."""
+def charm(t, n=8, zero="charm 28", seed=2):
+    """Points where the entry `zero` vanishes and every state weighs 0.31, if possible;
+    vev 27 = 0.1 x vev 28."""
     vac, out = Vacuum(t), []
     ups = {k: t.coupling(*x) for k, x in first_order(t).items()}
-    rng = np.random.default_rng(2)
+    rng = np.random.default_rng(seed)
     for i in range(n):
-        z, _ = t.climb(rng, (.6, .9, 1.2)[i % 3], .33, ups["charm 28"], 500)
+        z, _ = t.climb(rng, (.6, .9, 1.2)[i % 3], .33, ups[zero], 500)
         r = judge(t, vac, z, rng, ups, .1, 12)
-        out.append(rnd(r or {"no vacuum; lightest, |charm 28|": [
-            t.light(z), abs(value(ups["charm 28"], z))]}))
+        out.append(rnd(r or {f"no vacuum; lightest, |{zero}|": [
+            t.light(z), abs(value(ups[zero], z))]}))
         print(json.dumps(out[-1]), flush=True)
     return out
+
+
+def swap(t):
+    """The same with the names exchanged: Q0 u is the charm and the top comes from Q1 u0, Q2 u0."""
+    return charm(t, 10, "top 28", 4)
 
 
 def order(n, off, on):
@@ -516,8 +523,8 @@ def order(n, off, on):
 
 
 def down(t):
-    """y of order 1, H_d = cos L3 + sin L4; the relative phase is left free, so the minima are
-    lower bounds."""
+    """y of orders 1 and 2, H_d = cos L3 + sin L4. Every relative phase is left free and the largest
+    singular value is bounded by the norm of a row or column: the minima are lower bounds."""
     m, (g, _) = t.m, s5.matter(t.p)
     (q, d, h), (lep, e, h2) = g["Q d L"], g["L e L"]
     assert [t.at[id(x)] for x in h] == [t.at[id(x)] for x in h2]
@@ -528,12 +535,15 @@ def down(t):
         [[order(m.n, (a, b, m.lower[HU]), on) for b in m.m["u"]] for a in q] for on in (SET, every)]
     ent = {"d": {3: [(1, 1, 32), (2, 1, 31)], 4: [(1, 1, 14), (2, 1, 12)]},
            "e": {3: [(1, 1, 32), (1, 2, 31)], 4: [(1, 1, 14), (1, 2, 12)]}}
+    two = {"d": [(1, 5, 28), (2, 5, 27)], "e": [(5, 1, 28), (5, 2, 27)]}           # with vev 23, L4
     side = {"d": (q, d), "e": (lep, e)}
     eng = {(x, k): [(v, t.coupling((side[x][0][i], side[x][1][j], h[k]), (v,))) for i, j, v in w]
            for x, l_ in ent.items() for k, w in l_.items()}
+    eng2 = {x: [(v, t.coupling((side[x][0][i], side[x][1][j], h[4]), (23, v))) for i, j, v in w]
+            for x, w in two.items()}
     rows, ang = [], np.linspace(0, PI / 2, 2001)[:, None]
     old = json.loads(OUT.read_text())
-    for r in old["vacua"] + old["charm"]:
+    for r in old["vacua"] + old["charm"] + old["swap"]:
         if r is None or "z" not in r:
             continue
         z, v = np.array(r["z"]) @ [1, 1j], dict(zip(SET, r["|vevs|"], strict=True))
@@ -541,11 +551,17 @@ def down(t):
              for k, w in eng.items()}
         lo = {x: np.linalg.norm(np.cos(ang) * y[x, 3] - np.sin(ang) * y[x, 4], axis=1)
               for x in "de"}
-        both = np.maximum(lo["d"], lo["e"])
-        top = r["y_t, y_c at M_s"][0]
+        y2 = {x: np.linalg.norm([value(c, z) * v[i] for i, c in w]) * v[23] * r["g_st"]**3
+              / 4 / PI**2 for x, w in eng2.items()}
+        one = np.maximum(lo["d"], lo["e"])
+        both = np.max([lo[x] for x in "de"] + [np.sin(ang[:, 0]) * y2[x] for x in "de"], axis=0)
+        top = max(r["y_t, y_c at M_s"])
         rows.append({"H_d = L3: down, lepton": [np.linalg.norm(y[x, 3]) / top for x in "de"],
                      "H_d = L4: down, lepton": [np.linalg.norm(y[x, 4]) / top for x in "de"],
-                     "least of the larger, over the angle": both.min() / top})
+                     "order 2, H_d = L4: down, lepton": [y2[x] / top for x in "de"],
+                     "least of the larger, over the angle: order 1; orders 1 and 2": [
+                         one.min() / top, both.min() / top],
+                     "angle": float(ang[both.argmin(), 0])})
     return out | {"y / y_t": rows}
 
 
@@ -572,7 +588,7 @@ def vectors(t, folder):
                 ss.neighbour_model(start.orb, s5.CASES["S5c"][0])[1][0])}
     g, old, n = th.num(t.kernel.gram), json.loads(OUT.read_text()), []
     for z in [np.zeros(8)] + [np.array(r["z"]) @ [1, 1j] for r in old["vacua"] + old["charm"]
-                              if r and "z" in r]:
+                              + old["swap"] if r and "z" in r]:
         maj = g @ t.majorant(z) @ g
         u = np.array(fa._lll(maj).tolist(), float)
         x = np.round(th.short(u @ maj @ u.T, np.zeros(10), 8.) @ u)
@@ -583,7 +599,8 @@ def vectors(t, folder):
 
 def main(args):
     t, old = load(args[0]), json.loads(OUT.read_text()) if OUT.exists() else {}
-    old[args[1]] = rnd({"setup": setup, "vacua": vacua, "charm": charm, "down": down,
+    old[args[1]] = rnd({"setup": setup, "vacua": vacua, "charm": charm, "swap": swap,
+                         "down": down,
                          "vectors": vectors}[args[1]](t, *args[2:]))
     OUT.write_text(json.dumps(old, separators=(",", ":")) + "\n")
     print(json.dumps(old[args[1]])[:8000])

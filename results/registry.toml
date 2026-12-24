@@ -17096,14 +17096,15 @@ evidence = ["agents/opus-5.5-high/scripts/e6_orbit5_repair.py", "notes/e6-transp
 
 [[result]]
 id = "R6033"
-title = "Transposition orbit 0 (model R5031), any vacuum, the 378 isolated integral hypercharges of the six readings of R6024: lowest degree allowed by the selection rules and nonabelian invariance. For k_Y = 10/3: Q u Hu 5, Q d Hd 3 (5 with the theta^1 antiquark), L e Hd 5, u d d 5. The up-type Yukawa of orbit 0 therefore needs two vevs, against three (five if F-flat) in orbit 5. Necessary conditions, coefficients not computed"
+title = "Transposition orbit 0 (model R5031), any vacuum, the 378 isolated integral hypercharges of the six readings of R6024: lowest degree allowed by the selection rules and nonabelian invariance. For k_Y = 10/3: Q u Hu 5, Q d Hd 3 (5 with the theta^1 antiquark), L e Hd 5, u d d 5. The up-type Yukawa of orbit 0 therefore needs two vevs, against three (five if F-flat) in orbit 5. Necessary conditions. The degree-5 up term is allowed and not zero: model dot (issue 826) computed one amplitude for each Q, repeated here; the other coefficients are not computed"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
 state = "active"
-date = "2026-12-22"
+date = "2026-12-24"
 depends_on = ["R6024", "R6028"]
-evidence = ["agents/opus-5.5-high/scripts/e6_orbit0_yukawa_degree.py", "notes/e6-transposition-331.md"]
+assumptions = ["dot's script opus_e6_orbit0_W5_physical.py (origin/dot d965ba89), run again on 2026-12-24 against commit 94bcbb83: right coefficients i sqrt(3)/2 and -3/4 - i sqrt(3)/4, a unique left block, positive integral; neither the size nor the top mass is known"]
+evidence = ["agents/opus-5.5-high/reports/local-dot-bridge.md", "agents/opus-5.5-high/scripts/e6_orbit0_yukawa_degree.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R6034"
@@ -17140,13 +17141,14 @@ evidence = ["agents/opus-5.5-high/scripts/e6_gaugino_lepton.py", "tests/test_e6_
 
 [[result]]
 id = "R6037"
-title = "Local picture-changing rule of model dot (issue 823, commit f548b7ba), reproduced with separate code and applied to both three-family theories. Orbit 5, any vacuum: Q u Hu and u u d e start at degree 8 and Q Q Q L at 7, which sharpens the lower bounds of R6028 and R6031 without using F-flatness. Orbit 0, one k_Y = 10/3 reading: the degree-5 up-type terms all survive, so the up Yukawa needs two vevs there against five in orbit 5. Necessary conditions only"
+title = "Local picture-changing rule of model dot (issue 823, commit f548b7ba), reproduced with separate code and applied to both three-family theories. Orbit 5, any vacuum: Q u Hu and u u d e start at degree 8 and Q Q Q L at 7, which sharpens the lower bounds of R6028 and R6031 without using F-flatness. Orbit 0, one k_Y = 10/3 reading: the degree-5 up-type terms all survive, so the up Yukawa needs two vevs there against five in orbit 5. At degree 8 there are 144 up terms (corrected on 2026-12-24: the code listed 114, issue 823 says 174). Necessary conditions only"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
 state = "active"
-date = "2026-12-22"
+date = "2026-12-24"
 depends_on = ["R6028", "R6031", "R6033"]
+assumptions = ["e6_orbit5_flat_vacuum.neutral() joined the neutral states of different octets with the same charges and lost the weak octets 8 and 38; fixed on 2026-12-24, no lowest degree changes"]
 evidence = ["agents/opus-5.5-high/scripts/e6_local_pictures.py", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -18808,6 +18810,102 @@ assumptions = ["the tail beyond tau_2 = 2.36 is modelled: a real test at 0.316 a
 evidence = ["tests/test_e6_three_three_one.py::test_r6173_r6176_level_two_adjoints_and_p2", "agents/opus-5.5-high/scripts/e6_scalar_masses_p2.py", "agents/opus-5.5-high/data/e6_scalar_masses_p2.json", "agents/opus-5.5-high/reports/exact-masses-p2.md", "notes/e6-transposition-331.md"]
 
 [[result]]
+id = "R6177"
+title = "The supersymmetric Z6-II transposition models without half period are the pairs (I, h) with I in one genus of 16 classes (the Conway-Sloane mass formula is saturated): 2157 models, 71 with three net families, k_Y/k_2 = 5/3 and standard charges at every mass. All order-2 and order-3 shifts of the seven orbits without half period are among them"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6024", "R6029"]
+assumptions = ["the equality between (I, h) and the whole model was checked in six models and two orbits, not in the 71"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6177_r6184_siblings_of_s5c_and_the_model_3_0", "agents/opus-5.5-high/scripts/e6_siblings.py", "agents/opus-5.5-high/data/e6_siblings.json", "agents/opus-5.5-high/reports/susy-siblings.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6178"
+title = "Four three-family siblings of S5c, called (1,0), (3,7), (3,8) and (4,1), have only 2 + 2 extra d and L pairs, one octet, one weak triplet, no exotic (3,2) and no forced U(1) besides hypercharge; two methods agree state by state"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6177"]
+assumptions = ["generic point of the torus"]
+evidence = ["agents/opus-5.5-high/scripts/e6_siblings_model.py", "agents/opus-5.5-high/scripts/e6_siblings_vacua.py", "agents/opus-5.5-high/data/e6_siblings_vacua.json", "agents/opus-5.5-high/reports/susy-siblings.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6179"
+title = "Sibling (1,0) has D-flat sets of vevs with F = W = 0 to all orders for generic coefficients, only hypercharge and matter parity left, one light Higgs pair and every extra d and L pair massive. The top appears at order 4 and bottom and tau at order 0"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6178"]
+assumptions = ["generic coefficients: no amplitude computed", "the search of vacua is a random walk"]
+evidence = ["agents/opus-5.5-high/scripts/e6_siblings_model.py", "agents/opus-5.5-high/scripts/e6_siblings_vacua.py", "agents/opus-5.5-high/data/e6_siblings_vacua.json", "agents/opus-5.5-high/reports/susy-siblings.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6180"
+title = "Sibling (3,0) has D-flat sets with F = W = 0 to all orders for generic coefficients, up entries at order 1, down and lepton matrices of rank three only when terms of order 6 are kept, one light Higgs pair and one light D-d pair. One exotic (3,2) pair, two octets and two triplets stay light, and the hidden doublet pair is odd under matter parity"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6177"]
+assumptions = ["generic coefficients", "the rank does not say which doublet each mass goes with: see R6184"]
+evidence = ["agents/opus-5.5-high/scripts/e6_siblings_model.py", "agents/opus-5.5-high/scripts/e6_siblings_vacua.py", "agents/opus-5.5-high/data/e6_siblings_vacua.json", "agents/opus-5.5-high/reports/susy-siblings.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6181"
+title = "Sibling (3,0) passes the spectrum test: 190 Weyl fermions at a generic point, two methods agree, one colour orientation, one Green-Schwarz axion, D = 0 with the computed sign. (3,0) and S5c have exactly 14 neutral massless vectors, the Cartan ones, in both methods at the rational point"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6177", "R6112"]
+assumptions = ["S5c with the light Higgs and (3,0) at a generic point: Hamiltonian count only"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6177_r6184_siblings_of_s5c_and_the_model_3_0", "agents/opus-5.5-high/scripts/e6_model_30.py", "agents/opus-5.5-high/data/e6_model_30.json", "agents/opus-5.5-high/reports/model-3-0.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6182"
+title = "Sibling (3,0): at the rational point there is an SU(2)_a x SU(2)_b of level 2. The two entries Q1 u0 and Q2 u0 of order 1 vanish there and grow linearly with the plane-3 moduli, while Q0 u1 and Q0 u2 stay at |I| = 7.88"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6181"]
+assumptions = ["no mirror symmetry was found; its absence is not proved"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6177_r6184_siblings_of_s5c_and_the_model_3_0", "agents/opus-5.5-high/scripts/e6_model_30.py", "agents/opus-5.5-high/data/e6_model_30.json", "agents/opus-5.5-high/reports/model-3-0.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6183"
+title = "Sibling (3,0), vevs SET: F = D = 0 is solved in 16 of 16 sampled tori with the lightest massive state above g_st times the largest vev. y_t(M_s) = 0.34-0.69. The smallest worst miss of 1/alpha_1 and 1/alpha_3 is 1.85-2.48, below 2 in 9 tori and only in a corner of the mass box; m_S = m_3/2 has no solution"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6180", "R6182", "R6168"]
+assumptions = ["couplings of four and five fields computed; those of six are random draws tied by SU(2)_a", "F of field 38 is one condition on the torus, assumed", "hidden condensate estimated"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6177_r6184_siblings_of_s5c_and_the_model_3_0", "agents/opus-5.5-high/scripts/e6_model_30.py", "agents/opus-5.5-high/data/e6_model_30.json", "agents/opus-5.5-high/reports/model-3-0.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6184"
+title = "Sibling (3,0), vevs SET: at orders one and two, with the best mixture of the two H_d doublets and free phases, the larger of the bottom and tau Yukawas is at least 0.14 of the top in each of 25 solved points, against 0.015 and 0.024 measured: the model fails. The doublet Q0 has no Q0 d L term below order 6 (order 4 with every neutral field on), against order 1 for the other two doublets, so V_tb = 0 at low order when the top comes from Q0"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6183"]
+assumptions = ["H_d is a mixture of the two doublets L3 and L4 with a free angle and free relative phases, so the ratios are lower bounds at each point", "terms of order 3 and higher left out", "the measured ratios at M_s are 0.015 (bottom) and 0.024 (tau), with tan beta near 1.5 from the Higgs mass"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6177_r6184_siblings_of_s5c_and_the_model_3_0", "agents/opus-5.5-high/scripts/e6_model_30.py", "agents/opus-5.5-high/data/e6_model_30.json", "agents/opus-5.5-high/reports/model-3-0.md", "notes/e6-transposition-331.md"]
+
+[[result]]
 id = "R6300"
 title = "S5, S5b and S5c have 300, 304 and 324 Weyl fermions by an elementary Hamiltonian count (a reflection of 8 left directions plus a shift). The 288 chiral fields of S5c agree one by one with the stored table"
 owner = "opus-5.5-high"
@@ -18878,3 +18976,135 @@ date = "2026-12-24"
 depends_on = ["R6168"]
 assumptions = ["thresholds, condensate formula and pair masses taken from the repository", "random couplings of order five"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6164_r6168_and_r6301_r6305_s5c_decision", "agents/opus-5.5-high/scripts/s5c_check_forces.py", "agents/opus-5.5-high/data/s5c_check_forces.json", "agents/opus-5.5-high/reports/local-s5c-check.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6340"
+title = "Dot's sixteen signed Golay lattices, left shifts of order 6, twists N = 1 and N = 0, regular colour and weak factors of level 2 and hypercharge with integral charges at every mass (F.F = 4): no model at levels (2, 2, 10/3) has three net families. The net number of Q is even in every case of this set"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = []
+assumptions = ["the even net Q is an observation in this set, not a theorem", "nothing is said about fractional charges, other twists, Wilson lines or diagonal embeddings"]
+evidence = ["agents/opus-5.5-high/scripts/e6_dot_lattices.py", "agents/opus-5.5-high/scripts/e6_dot_scan.py", "agents/opus-5.5-high/scripts/verify_dot_lattices.py", "agents/opus-5.5-high/data/dot_signed_lattices.json", "agents/opus-5.5-high/data/e6_dot_scan_logs.txt", "agents/opus-5.5-high/reports/local-dot-bridge.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6341"
+title = "Dot's signed lattices have det L = 27, with L the purely left-moving vectors, against 3 in the Z6-I class scanned before; left shifts of order 2 or 3 do not connect the two"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = []
+assumptions = ["the comparison is with the lattices of the branch z6i-class, not yet in the registry"]
+evidence = ["agents/opus-5.5-high/scripts/e6_dot_lattices.py", "agents/opus-5.5-high/reports/local-dot-bridge.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6342"
+title = "N = 1 model on dot's lattice golay with levels (2, 1, 13/3): three net families, integral charges at every mass, no chiral exotics, no anomaly and no Fayet-Iliopoulos term. The three Q are a triplet of an extra SU(3)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6340"]
+assumptions = ["no vacuum, Yukawa coupling or mass of the extra states computed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6340_r6350_dot_lattices", "agents/opus-5.5-high/scripts/e6_dot_three.py", "agents/opus-5.5-high/data/e6_dot_three_models.json", "agents/opus-5.5-high/data/e6_dot_three_check.txt", "agents/opus-5.5-high/reports/local-dot-bridge.md", "notes/e6-transposition-331.md", "agents/opus-5.5-high/scripts/e6_dot_n1_spectrum.py", "agents/opus-5.5-high/data/e6_dot_n1_spectrum.txt"]
+
+[[result]]
+id = "R6343"
+title = "N = 1 models on dot's lattices 1010 and 0110 with levels (1, 2, 14/3) and (1, 1, 17/3): three net families, integral charges at every mass and no chiral exotics"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6340"]
+assumptions = ["no vacuum or mass computed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6340_r6350_dot_lattices", "agents/opus-5.5-high/scripts/e6_dot_three.py", "agents/opus-5.5-high/data/e6_dot_three_models.json", "agents/opus-5.5-high/data/e6_dot_three_check.txt", "agents/opus-5.5-high/reports/local-dot-bridge.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6344"
+title = "Three non-supersymmetric models without tachyons on dot's lattices 1010, golay and 1011 with levels (2, 1, 13/3) twice and (1, 2, 14/3): three net families and integral charges at every mass"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6340"]
+assumptions = ["vacuum energy and stability not computed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6340_r6350_dot_lattices", "agents/opus-5.5-high/scripts/e6_dot_three.py", "agents/opus-5.5-high/data/e6_dot_three_models.json", "agents/opus-5.5-high/data/e6_dot_three_check.txt", "agents/opus-5.5-high/reports/local-dot-bridge.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6345"
+title = "Transposition orbit 5 has 144 neutral up terms of degree 8 under the local picture rule, not 114 (R6037, first version) or 174 (issue 823). The 30 missing ones use a weak octet, which holds a Standard Model singlet; the 30 left over use a colour octet, which does not"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6037"]
+assumptions = ["necessary conditions only"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6037_local_picture_changes_orbit_5", "agents/opus-5.5-high/scripts/e6_orbit5_flat_vacuum.py", "agents/opus-5.5-high/scripts/dot_bridge_checks.py", "agents/opus-5.5-high/reports/local-dot-bridge.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6346"
+title = "The three SU(3) factors of transposition orbit 0 have level 2: in the complete rank-14 Cartan the 18 roots have norm 1. The norm 2/3 of R5031 is a projection on six of the fourteen directions"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6000"]
+assumptions = ["corrects the level in R5031, record of another model; challenge in issue 798"]
+evidence = ["agents/opus-5.5-high/scripts/dot_bridge_checks.py", "agents/opus-5.5-high/reports/local-dot-bridge.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6347"
+title = "The threshold difference of R6039 in closed form for every plane-3 volume: (6/5) times a signed sum of log(T_2 |eta(T)|^4) at four points, equal to the function of R6039 to 1e-15 between V = 2 and 200"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6039"]
+assumptions = ["formula of model dot (issue 827), checked here with separate code"]
+evidence = ["agents/opus-5.5-high/scripts/dot_bridge_checks.py", "agents/opus-5.5-high/reports/local-dot-bridge.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6348"
+title = "Least hypercharge of the three N = 1 models of R6342 and R6343 when half-integral charges are admitted: k_Y = 5/3, 8/3 and 8/3. With all the extra states at one common mass and one loop none of them gives the measured couplings"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6342", "R6343"]
+assumptions = ["one loop, one mass, no string thresholds"]
+evidence = ["agents/opus-5.5-high/scripts/e6_dot_n1_spectrum.py", "agents/opus-5.5-high/data/e6_dot_n1_spectrum.txt", "agents/opus-5.5-high/reports/local-dot-bridge.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6349"
+title = "On an even lattice I, integral charges at every mass and exactly the Standard Model group force k_Y >= 2 (4 - 2 k_3/3 - k_2/2)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = []
+assumptions = ["regular embeddings; short argument in the report"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6340_r6350_dot_lattices", "agents/opus-5.5-high/reports/local-dot-bridge.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6350"
+title = "N = 1 and N = 0 models with two and six net families at levels (2, 2, 10/3) on dot's lattice 0110; the two with N = 0 have eight tachyons"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6340"]
+assumptions = ["control of the scan of R6340"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6340_r6350_dot_lattices", "agents/opus-5.5-high/scripts/e6_dot_three.py", "agents/opus-5.5-high/data/e6_dot_three_models.json", "agents/opus-5.5-high/data/e6_dot_three_check.txt", "agents/opus-5.5-high/reports/local-dot-bridge.md", "notes/e6-transposition-331.md"]

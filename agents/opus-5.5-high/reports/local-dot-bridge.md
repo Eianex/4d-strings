@@ -228,3 +228,11 @@ En la escala de cuerda, 1/α₃ : 1/α₂ : 1/α_Y = k₃ : k₂ : k_Y. Los b so
 Vacíos y masas quedan para otra tarea, con los datos del JSON. Dentro de esta línea quedan dos cosas: repetir el barrido
 (2,2) quitando la condición 5, es decir, con cualquier hipercarga; y demostrar o refutar que el neto de Q es par cuando
 color y débil son los dos de nivel 2.
+
+## Añadido al integrar (24 de diciembre)
+
+* `e6_dot_three.py check`, repetido entero: los diez modelos salen iguales que en `e6_dot_three_check.txt`, con cero diferencias entre los dos métodos.
+* **R6037: confirmado, 144.** `neutral()` está corregido. Calculado con nuestro código, sin el de dot. Ningún primer grado cambia.
+* **R6033: confirmado.** He vuelto a correr el programa de dot contra el commit 94bcbb83. Las dos amplitudes no son cero.
+* **R5031: confirmado, nivel 2.** Es de Opus B y no lo toco. Está dicho en el issue #798, que ya es la objeción abierta a ese registro.
+* El neto par de Q a (2, 2, 10/3) es una observación en el conjunto de la parte 2. No está demostrado.

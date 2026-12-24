@@ -5,6 +5,7 @@
 Run: PYTHONPATH=.:../../../src python FILE proton NAME [K]      NAME = 2790 or A6-1-2
 """
 
+import functools
 import itertools
 import json
 import sys
@@ -12,12 +13,15 @@ import time
 from collections import Counter
 
 import numpy as np
+import scipy.sparse as ss
 import z3xz6_check_orders as zo
 import z3xz6_rank as rk
 import z3xz6_vacua as vc
 import z3xz6_yukawas as yk
+from scipy.optimize import Bounds, LinearConstraint, milp
 
 
+@functools.cache
 def load(name):
     if name != "2790":
         return yk.Model(name)
@@ -25,6 +29,7 @@ def load(name):
     return rk.load(next(r for r in rows if r["name"] == "Ac2790t2l0h2y1"))
 
 
+@functools.cache
 def parities(m):
     """[(even positions in m.s, phases of all fields / 2, record)] without u d d, Q L d, L L e;
     phases: 0 even, 1 odd, made real with the torus of the Standard Model."""
@@ -201,5 +206,180 @@ def hidden(name, k=8):
     return out
 
 
+def tables(p, h, km):
+    """Supports of the terms with <= km vevs: masses, up matrix with the H_u number h, and the down
+    and lepton matrices with any even H_d (necessary only)."""
+    g, mo = p.g, p.mo
+    tab = vc.doublet_table(mo, vc.mass_tables(mo, km))
+    lep = [g["L-"][a] for a in p.lep]
+    yuk = {
+        "up": (g["Q"], g["u"], [g["Hu-"][h]]),
+        "down": (g["Q"], [g["d"][a] for a in p.dodd], [g["L-"][a] for a in p.hd]),
+        "lepton": (lep, g["e"], [g["L+"][a] for a in p.hd]),
+    }
+    for t, (a, b, c) in yuk.items():
+        ent = {}
+        for (i, u), (j, v) in itertools.product(enumerate(a), enumerate(b)):
+            sup = []
+            for w, k in itertools.product(c, range(km + 1)):
+                for r in mo.find((u, v, w), k).tolist():
+                    x = frozenset(r)
+                    if not any(y <= x for y in sup) and vc.present(mo, (u, v, w), r):
+                        sup.append(x)
+            if sup:
+                ent[i, j] = vc.least(sup)
+        tab[t] = (len(a), len(b)), ent
+    return tab
+
+
+def higgs(name, which=0, h=0, km=3, limit=300, lack="", big=100.0):
+    """Integer program: A even, D = 0, y . q >= 0 on A and y . (H_u + L) >= 1 for every even L, so
+    that no power of A gives a mu term to the H_u number h; the matching of every mass matrix and
+    of the three Yukawa matrices complete, minus `lack` (type=n;...)."""
+    t0, m, h, km = time.time(), load(name), int(h), int(km)
+    p = Parity(m, *parities(m)[int(which)], half=(km + 1) // 2)
+    tab = tables(p, h, km)
+    need = {t: min(s) for t, (s, _) in tab.items()}
+    need["Hu L"] -= 1
+    for x in filter(None, lack.split(";")):
+        need[x.split("=")[0]] -= int(x.split("=")[1])
+    q = vc.Program(p.mo, [], tab, need)
+    lab = p.mo.lab.free.astype(float)
+    lab /= np.abs(lab).max(0)
+    v, w = q.size, q.size + 14  # y = v - w
+    q.size += 28
+    for i, f in enumerate(p.ids):
+        row = {v + k: a for k, a in enumerate(lab[f])} | {w + k: -a for k, a in enumerate(lab[f])}
+        q.add(row | {i: -float(big)}, -float(big), np.inf)
+    for j in p.hd:
+        c = lab[p.g["Hu+"][h]] + lab[p.g["L-"][j]]
+        row = {v + k: a for k, a in enumerate(c)} | {w + k: -a for k, a in enumerate(c)}
+        q.add(row, 0.01, np.inf)
+    print(name, "parity", which, "H_u", h, "vevs <=", km, "need", need, "supports", len(q.sup))
+    print("   variables", q.size, "rows", len(q.rows), round(time.time() - t0), "s", flush=True)
+    a = ss.lil_matrix((len(q.rows), q.size))
+    for r, (row, _, _) in enumerate(q.rows):
+        for k, x in row.items():
+            a[r, k] = x
+    ub, integ, c = np.ones(q.size), np.zeros(q.size), np.zeros(q.size)
+    ub[q.n : 2 * q.n], ub[v:] = np.inf, 10
+    integ[: q.n] = integ[q.oz : v] = 1
+    c[: q.n] = -1
+    lo, hi = (np.array([r[k] for r in q.rows], float) for k in (1, 2))
+    r = milp(
+        c,
+        constraints=LinearConstraint(a.tocsr(), lo, hi),
+        integrality=integ,
+        bounds=Bounds(np.zeros(q.size), ub),
+        options={"time_limit": float(limit), "mip_rel_gap": 0.3},
+    )
+    on = None if r.x is None else [i for i in range(q.n) if r.x[i] > 0.5]
+    return p, q, tab, (r.message, on, r.mip_dual_bound), t0
+
+
+def show_higgs(*a):
+    p, q, _, (msg, on, bound), t0 = higgs(*a)
+    print("  ", msg, "|A|", on and len(on), "bound", bound, round(time.time() - t0), "s")
+    if on:
+        ids = [p.ids[i] for i in on]
+        print("   A", ids, "rank", np.linalg.matrix_rank(p.mo.lab.free[ids]), q.ranks(on))
+
+
+def cone(name, which=0, h=0, want="D d", limit=200, eps=0.02, block=None, big=150.0, bound=10.0):
+    """As `higgs`, but at all orders: a mass term with any number of vevs of A needs
+    y . (D + d) <= 0, so a complete matching with that property is necessary. Infeasible: no such
+    A for any number of vevs. `want`: types with complete matching (Hu L: all but one).
+    `block` = (H_u numbers, H_d numbers): the light H_u is a mixture of those, kept light by a zero
+    block; default: h alone against every even L."""
+    t0, m, h = time.time(), load(name), int(h)
+    x, rec = parities(m)[int(which)]
+    p = Parity(m, x, rec, half=1)
+    g, n = p.g, len(p.ids)
+    lab = p.mo.lab.free.astype(float)
+    lab /= np.abs(lab).max(0)
+    kinds = {a: (g[c], g[d]) for a, (c, d) in vc.TYPES.items()} | rk.types(m)
+    w0 = int((x[g["Hu+"][p.hu[0]]] + x[g["L-"][p.hd[0]]]) % p.n)  # phase of W
+    q = vc.Program(p.mo, [], {}, {}, eps=float(eps))
+    v = q.size
+    q.size += 14
+
+    def dot(c, sign=1.0):
+        return {v + k: sign * a for k, a in enumerate(c) if a}
+
+    for i, f in enumerate(p.ids):
+        q.add(dot(lab[f]) | {i: -big}, -big, np.inf)
+    for i, j in itertools.product(*(block or ([h], p.hd))):
+        q.add(dot(lab[g["Hu+"][i]] + lab[g["L-"][j]]), 0.01, np.inf)
+    first = q.size
+    trip = {
+        "up": (g["Q"], g["u"], [g["Hu-"][a] for a in (block[0] if block else [h])]),
+        "down": (g["Q"], [g["d"][a] for a in p.dodd], [g["L-"][a] for a in p.hd]),
+        "lepton": ([g["L-"][a] for a in p.lep], g["e"], [g["L+"][a] for a in p.hd]),
+    }
+    for t in want.split(";"):
+        a, b, c = trip[t] if t in trip else (*kinds[t], [None])
+        same = {}
+        if t == "D0":  # both weight components of a doublet are one copy
+            for y in zo.lowering(m.f):
+                same |= {j: i for i, j in y.items() if i in a and j in b}
+                same |= {i: j for i, j in y.items() if j in a and i in b}
+        by = {}
+        for i, j, e in itertools.product(a, b, c):
+            f = [i, j] + ([] if e is None else [e])
+            if x[f].sum() % p.n != w0 or same.get(j) == i:
+                continue
+            z = q.size
+            q.size += 1
+            q.add(dot(lab[f].sum(0)) | {z: big}, -np.inf, big)
+            by.setdefault(("r", i), []).append(z)
+            by.setdefault(("r", same[j]) if t == "D0" else ("c", j), []).append(z)
+        for r in by.values():
+            q.add(dict.fromkeys(r, 1), -np.inf, 1)
+        k = len(a) // 2 if t == "D0" else min(len(a), len(b)) - (t == "Hu L")
+        z = {z for r in by.values() for z in r}
+        q.add(dict.fromkeys(z, 1), k, np.inf)
+    a = ss.lil_matrix((len(q.rows), q.size))
+    for r, (row, _, _) in enumerate(q.rows):
+        for k, y in row.items():
+            a[r, k] = y
+    lo, hi = (np.array([r[k] for r in q.rows], float) for k in (1, 2))
+    lb, ub, integ = np.zeros(q.size), np.ones(q.size), np.zeros(q.size)
+    ub[n : 2 * n], lb[v:first], ub[v:first] = np.inf, -bound, bound
+    integ[:n] = integ[first:] = 1
+    c = np.zeros(q.size)
+    c[:n] = -1
+    r = milp(
+        c,
+        constraints=LinearConstraint(a.tocsr(), lo, hi),
+        integrality=integ,
+        bounds=Bounds(lb, ub),
+        options={"time_limit": float(limit), "mip_rel_gap": 0.5},
+    )
+    on = None if r.x is None else [p.ids[i] for i in range(n) if r.x[i] > 0.5]
+    print(name, "parity", which, "H_u", block or h, want, "|", r.message[:60], "|", on and len(on),
+          on, round(time.time() - t0), "s", flush=True)  # fmt: skip
+    return r.status, on
+
+
+def blocks(name, which=0, want="D d", limit=60):
+    """`cone` for every zero block that leaves a light H_u with a part of the H_u of a cubic top."""
+    m = load(name)
+    p = Parity(m, *parities(m)[int(which)], half=1)
+    a = rk.tensor(m, ("Q", "u", "Hu-"))
+    top = [h for h in p.hu if a[:, :, h].any()]
+    n, out = len(p.hu), []
+    print("H_u with cubic top", top, "of", p.hu, "H_d", p.hd)
+    for k in range(1, n + 1):
+        for u in itertools.combinations(p.hu, k):
+            for v in itertools.combinations(p.hd, n + 1 - k):
+                for h in sorted(set(u) & set(top))[:1]:
+                    r = cone(name, which, h, want, limit, block=(u, v))
+                    out.append((u, v, h, *r))
+    print("status", Counter(r[3] for r in out), "0 = found, 1 = time, 2 = impossible")
+    return out
+
+
 if __name__ == "__main__":
-    {"proton": proton, "hidden": hidden}[sys.argv[1]](*sys.argv[2:])
+    {"proton": proton, "hidden": hidden, "higgs": show_higgs, "cone": cone, "blocks": blocks}[
+        sys.argv[1]
+    ](*sys.argv[2:])

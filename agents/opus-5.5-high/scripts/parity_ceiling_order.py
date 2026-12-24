@@ -47,7 +47,7 @@ def main(defs, wide, classes, what, *which):
         f = rf.load(defs, n, *x["engine (order of planes, torsion)"])
         g = ps.Group(f)
         m, p, t0 = st.model(f, g, key), rows[key]["points"][int(point)], time.time()
-        m.symmetry([(np.array(p["chi"]), 2)])
+        m.symmetry([(np.array(p["chi"]), p.get("n", 2))])
         for h in sorted({c[2] for c in m.cubic_up()}):
             for name, (r, k, terms, want) in pb.matrices(m, h, set(what.split(","))).items():
                 low, memo = {}, {}
@@ -59,7 +59,7 @@ def main(defs, wide, classes, what, *which):
                             if q not in memo:
                                 memo[q] = order(m, ids)
                         low[a, b] = min((memo[tuple(sorted(ids))] for ids in t), default=99)
-                miss = [max(0, want - ps.rank(r, k, lambda a, b, q=q: low[a, b] <= q)) for q in range(41)]
+                miss = [max(0, want - ps.rank(r, k, lambda a, b, q=q, low=low: low[a, b] <= q)) for q in range(41)]
                 print(key, "class", p["class"], "H_u", m.name(h), name, "wanted", want, "missing by labels with <= k vevs, k = 0..16", miss[:17], "rank possible from", next((q for q, z in enumerate(miss) if not z), None), f"{time.time() - t0:.0f} s {cm.memory():.0f} MB", flush=True)
                 q = next((q for q, z in enumerate(miss) if not z), 41)
                 _, cr, cc = pb.cover(r, k, {ab: v < q for ab, v in low.items()})

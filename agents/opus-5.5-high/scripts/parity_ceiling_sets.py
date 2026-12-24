@@ -8,7 +8,7 @@ master leaves a matrix without its wanted rank (largest matching), the set is en
 it holds for every admissible set. `impossible` = the master with these cuts is infeasible (HiGHS, floating point); it covers several components of one hidden multiplet.
 A support counts only if its hidden invariant and all rules hold. The matching is the generic rank. `one`: one component of each multiplet (then D = 0 holds for every generator).
 Run: python FILE DEFS.json a2cubed_wide.json CLASSES.jsonl OUT.jsonl K SECONDS MODE[/MODE...] MATRICES[+MATRICES...] KEY:POINT:H_u[:SEED] ...
-     MODE e.g. cov  cov,one  delay=8,F=6     MATRICES: comma list of d,e,Q,u,W,8,L,up,down,lepton or all, or -down for all but down
+     MODE e.g. cov  cov,one  delay=8,F=6     MATRICES (only those asked are built): comma list of d,e,Q,u,W,8,L,up,down,lepton or all, or -down for all but down
 """
 
 import json
@@ -211,11 +211,15 @@ def main(defs, wide, classes, out, kmax, seconds, modes, groups, *which):
             f = rf.load(defs, n, *x["engine (order of planes, torsion)"])
             g = ps.Group(f)
             m, q = st.model(f, g, key), rows[key]["points"][int(point)]
-            m.symmetry([(np.array(q["chi"]), 2)])
+            m.symmetry([(np.array(q["chi"]), q.get("n", 2))])
             rf.FULL, rf.EVEN, rf.ODD = rf.sums()
             h = {m.name(i): i for i in range(len(g.comp))}[hu]
             ent = Entries(m, int(kmax))
-            mats = [Matrix(m, k, d, ent) for k, d in pj.wanted(m, h).items()]
+            ask, mats = set(groups.replace("+", ",").split(",")), []
+            for k, d in pj.wanted(m, h).items():
+                if k in ask or "all" in ask or "-" in groups:
+                    mats.append(Matrix(m, k, d, ent))
+                    print("  ", k, "wanted", mats[-1].want, "with all on", mats[-1].orders((1 << len(m.vev)) - 1), f"{time.time() - t0:.0f} s {cm.memory():.0f} MB", flush=True)
             every = (1 << len(m.vev)) - 1
             print(key, "class", q["class"], "H_u", hu, "K", kmax, {x.name: (x.want, x.rank(every), sum(map(len, x.t.values()))) for x in mats}, "(wanted, rank with all on, supports)", f"{time.time() - t0:.0f} s {cm.memory():.0f} MB", flush=True)
             top = max([int(y[2:]) for mode in modes.split("/") for y in mode.split(",") if y[:2] in ("F=", "C=")], default=0)

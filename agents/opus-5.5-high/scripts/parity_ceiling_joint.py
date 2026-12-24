@@ -84,7 +84,7 @@ def main(defs, wide, classes, out, seconds, groups, *which):
         f = rf.load(defs, n, *x["engine (order of planes, torsion)"])
         g = ps.Group(f)
         m, q = st.model(f, g, key), rows[key]["points"][int(point)]
-        m.symmetry([(np.array(q["chi"]), 2)])
+        m.symmetry([(np.array(q["chi"]), q.get("n", 2))])
         rf.FULL, rf.EVEN, rf.ODD = rf.sums()
         for h in sorted({c[2] for c in m.cubic_up()}):
             if hu and m.name(h) not in hu:

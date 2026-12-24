@@ -183,7 +183,7 @@ def main(defs, wide, classes, out, kmax, what, *which):
         g = ps.Group(f)
         m = st.model(f, g, key)
         p = rows[key]["points"][int(point)]
-        m.symmetry([(np.array(p["chi"]), 2)])
+        m.symmetry([(np.array(p["chi"]), p.get("n", 2))])
         rf.FULL, rf.EVEN, rf.ODD = rf.sums()
         cub = m.cubic_up()
         real = None
@@ -223,7 +223,7 @@ def main(defs, wide, classes, out, kmax, what, *which):
                                         break
                                     if cm.memory() > 200:
                                         sys.exit("over 200 MB")
-                    z["missing with <= k vevs"] = [max(0, want - ps.rank(r, k, lambda a, b, q=q: low.get((a, b), 99) <= q)) for q in range(kmax + 1)]
+                    z["missing with <= k vevs"] = [max(0, want - ps.rank(r, k, lambda a, b, q=q, low=low: low.get((a, b), 99) <= q)) for q in range(kmax + 1)]
                 o[name] = z
                 print(key, "class", p["class"], "H_u", m.name(h), name, z, f"{time.time() - t0:.0f} s {cm.memory():.0f} MB", flush=True)
                 if cm.memory() > 200:

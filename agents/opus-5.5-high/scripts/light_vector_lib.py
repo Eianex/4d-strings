@@ -8,6 +8,9 @@ Needs a2cubed_rank_{fields,tests}.py (branch local-a2cubed-rank @ 712eb02b) and 
 """
 
 import json
+import os
+import threading
+import time
 from fractions import Fraction as Fr
 
 import a2cubed_check_models as cm
@@ -20,6 +23,19 @@ from scipy.sparse import csr_matrix
 DEF = "agents/opus-5.5-high/data/a2cubed_definitions.json"
 UB, DB, EB, HU = (0, 1, 0, 4), (0, 1, 0, -2), (0, 0, 0, -6), (0, 0, 1, 3)
 Q, U, D, L, E = (0, 1, 1, 1), (1, 0, 0, -4), (1, 0, 0, 2), (0, 0, 1, -3), (0, 0, 0, 6)
+
+
+def guard(limit=180):
+    """Stop this process if it holds more than `limit` MB."""
+
+    def watch():
+        while True:
+            if cm.memory() > limit:
+                print("stopped by the memory guard", round(cm.memory()), "MB", flush=True)
+                os._exit(3)
+            time.sleep(0.2)
+
+    threading.Thread(target=watch, daemon=True).start()
 
 
 def load(name, wide=None):

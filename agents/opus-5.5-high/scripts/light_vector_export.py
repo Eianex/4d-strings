@@ -85,4 +85,5 @@ def main(name, wide, out, keep, low, *files):
 
 
 if __name__ == "__main__":
+    lv.guard()
     main(*sys.argv[1:])

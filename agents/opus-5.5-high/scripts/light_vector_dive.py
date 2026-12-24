@@ -200,6 +200,18 @@ class Repair:
                     self.jobs.append(("Yq", q))
                     self.cands["Yq", q] = [(s, k, u, (("Yq", q), ("q^c" if M.r(u) else "u", u))) for u in M.of(lv.U) if u not in light_u for s, k in D.triple((q, u, h)).items()]
             lep = [(s, k, (x, e), (("L", x), ("l^c", e))) for x in M.of(lv.L, 0) for e in M.of(lv.E, 1) if hd and (not N or e[0] != N[0]) for s, k in D.triple((x, e, hd)).items()]
+            if yukawa.startswith("H_d="):  # H_d an SU(2)_R singlet: down and lepton matrices of rank 3 with it
+                hd = (int(yukawa[4:]), 0)
+                rows = {"Yd": [(s, k, (q, d), (("Q", q), ("d", d))) for q in M.of(lv.Q) for d in M.of(lv.D, 0) for s, k in D.triple((q, d, hd)).items()],
+                        "Ye": [(s, k, (x, e), (("L", x), ("l^c" if M.r(e) else "e", e))) for x in M.of(lv.L) if x != hd for e in M.of(lv.E) if not N or e[0] != N[0] for s, k in D.triple((x, e, hd)).items()]}
+                for nm, c in rows.items():
+                    for n in range(3):
+                        self.jobs.append((nm, n))
+                        self.cands[nm, n] = [(s, k, y, ((nm, n), ("L", hd, nm, n), *z)) for s, k, y, z in c]
+                for j, c in self.cands.items():  # hd itself gets no mass from the vevs
+                    if j[0] == "L":
+                        self.cands[j] = [z for z in c if z[2] != hd]
+                hd = None
             for n in range(0 if yukawa == "quarks" or not hd else 3):
                 self.jobs.append(("Yl", n))
                 self.cands["Yl", n] = [(s, k, y, (("Yl", n), *z)) for s, k, y, z in lep]
@@ -255,7 +267,7 @@ class Repair:
 
     def score(self, picks):
         n = sum(1 + (p[0] == "Phi" and p[1] != p[2]) for p in picks)
-        return len(self.jobs) - n + 0.02 * sum((p[3] - 1) * {"q^c": 2, "l^c": 2, "u": 2, "e": 2, "L": -0.5, "Phi": -0.5, "Yq": 0.2, "Yl": 0.2, **self.bias}.get(p[0], 1) for p in picks)
+        return len(self.jobs) - n + 0.02 * sum((p[3] - 1) * {"q^c": 2, "l^c": 2, "u": 2, "e": 2, "L": -0.5, "Phi": -0.5, "Yq": 0.2, "Yl": 0.2, "Yd": 0.2, "Ye": 0.2, **self.bias}.get(p[0], 1) for p in picks)
 
     def run(self, seconds, temp=0.25):
         t0, rng = time.time(), self.rng
@@ -306,9 +318,16 @@ class Repair:
         return None
 
 
-def main(name, wide, seconds, out, kmax="4", hid="", cid="", nid="", skip="0", mode="dive", each="60", yukawa="", bias=""):
+def main(name, wide, seconds, out, kmax="4", hid="", cid="", nid="", skip="0", mode="dive", each="60", yukawa="", bias="", only=""):
     Repair.bias = {k: float(v) for k, v in (z.split("=") for z in bias.split(",") if z)}
     M = lv.LR(lv.load(name, wide))
+    if only:  # FILE:n, the vevs neutral under character n of light_vector_parity.py
+        fn, n = only.rsplit(":", 1)
+        with open(fn, encoding="utf8") as fo:
+            row = json.load(fo)[int(n)]
+        keep = {tuple(c) for c in row["neutral"]}
+        M.vevs = lambda full=M.vevs: [c for c in full() if c in keep]
+        print("character", {k: v for k, v in row.items() if k not in ("neutral", "g")}, "vevs", len(keep), flush=True)
     D = Dive(M, int(kmax))
     D.skip, *D.only = map(int, skip.split(":"))
     st = M.st
@@ -361,4 +380,5 @@ def main(name, wide, seconds, out, kmax="4", hid="", cid="", nid="", skip="0", m
 
 
 if __name__ == "__main__":
+    lv.guard()
     main(*sys.argv[1:])

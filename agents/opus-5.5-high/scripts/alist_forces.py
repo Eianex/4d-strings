@@ -10,6 +10,7 @@ count     least miss against the number of chosen copies, eps free in [0.03, 0.6
 higher    orders of Q and d, above the lowest, that would fit without a mass by hand
 heavy     contrast: all allowed masses at M_s
 draws     random coefficients in the natural masses
+vacua     the points published by a2cubed-alist-walk
 free      one free mass for each type, two loops
 invent    1000 invented contents, seed 7160, one loop, at most one chosen copy (so at most three chosen quantities)
 Run: python FILE ORDERS_DIR OUT.json PART KEY [CLASS]
@@ -182,6 +183,28 @@ def higher(folder, key, cls, top="0", most=14):
         r = {k: score(g, o | {"Q": (q,), "d": (*d[:-1], k)}, VEC[key])[int(lack)] for k in range(d[-1], int(most) + 1)}
         out[f"Q {q}"] = {"least": round(min(r.values()), 3), "within 0.5, orders of d": [k for k, v in r.items() if v <= 0.5]}
     print(key, cls, json.dumps(out), flush=True)
+    return out
+
+
+def vacua(folder, path):
+    """Published points (data/a2cubed_alist_vacua.json of a2cubed-alist-walk): masses in units of U as given there, nothing by hand; least two-loop miss over x and m_S for each draw of W."""
+    out = {}
+    for name, v in json.loads(Path(path).read_text(encoding="utf8")).items():
+        key = v["key"]
+        if key not in DELTA:
+            continue
+        r = []
+        for z in v["draws of masses"]:
+            m = [(t, k) for t in ("d", "e", "Q", "u", "L") for k in z.get(t, [])] + [("V", k) for k in z.get("vector", [])]
+            t = bf.Tower([(t, 1) for t, _ in m], DELTA[key], 2)
+            x, ms = (q.ravel() for q in np.meshgrid(np.linspace(bf.XMIN, bf.XMAX, 60), np.log(bf.GRID), indexing="ij"))
+            end = t.end(x)[:, None]
+            lm = np.minimum(end, np.maximum(end + bf.LU + np.log([max(k, 1e-30) for _, k in m]), log(1e3)))
+            f = np.abs(t.at(x, ms, lm)).max(1)
+            i = int(np.nanargmin(f))
+            r.append((round(float(f[i]), 2), f"{np.exp(ms[i]):.0e}"))
+        out[name] = {"symmetry": v["symmetry"], "invariant": v["invariant"], "draws": len(r), "least miss, m_S": min(r), "median miss": float(np.median([q[0] for q in r]))}
+        print(name, out[name], flush=True)
     return out
 
 

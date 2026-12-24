@@ -33,6 +33,7 @@ Los espectros están bien: `wide-check` @ b8e38125 los confirmó con un segundo 
 - Grupos ocultos idénticos; órdenes d 2, 2, 2, 3, 7; L 1, 1, 2, 3, 3, 4; e 1, 1, 2; Q 1, 3; u 2.
 - Fallo a dos lazos con 0, 1, 2 copias a mano: 2,573, 1,617, 0,000 a 10³ GeV y 5,155, 2,254, 0,296 a 10¹⁰; con el segundo Q en orden 7, también.
 - Mis órdenes en los tres contenidos dan los mismos pares sin masa que el techo de `a2cubed-alist-walk` @ a62af656 en todas las clases con trialidad que tenemos en común.
+  Su techo hasta ocho vevs (3c8c104a), hecho a la vez y con otro programa, también coincide: falta un L en 36ABA3070535 y ninguno en 9096D4D703C8 con 36 campos.
 
 ## 1. Grupos ocultos (cargas exactas; `numerical`)
 
@@ -101,6 +102,9 @@ Subí el orden del par Q y de un par d por encima del mínimo, hasta 14, con el 
 
 Solo se movieron esos dos pares, en una rejilla de ε. Un vacío donde suban muchos órdenes a la vez no está excluido.
 
+**El único vacío publicado de estos tres** (`a2cubed-alist-walk` @ 3c8c104a, C14C91A0588D con B + L − 2Y, F = 0 hasta grado 8, 12 sorteos de W), con sus masas y nada a mano: fallo mínimo 16,8 en 1/α, con cualquier m_S de 10³ a 10¹² GeV.
+Tiene pares d y e casi sin masa, que aquí he puesto en 1 TeV. Es un solo punto; no lo presento como típico. Con trialidad no había ninguno publicado para estos contenidos.
+
 ## 5. m_S a partir de m_t y m_h (`numerical`)
 
 - Recalculado: y_t/g = 2^(1/6) en C14C91A0588D y 36ABA3070535, 2^(1/3) en 9096D4D703C8, igual que la tabla de `a2cubed-filters-91`.
@@ -125,7 +129,7 @@ Los nuestros ajustan peor que la mayoría de los inventados en dos casos: 710, 8
 
 - **Exacto dado el espectro:** cargas, grupos, niveles, anomalías, caracteres de las simetrías.
 - **Numérico:** umbrales, órdenes, dos lazos, m_S, inventados.
-- **Sin comprobar por otro agente:** todo. Los órdenes usan las mismas reglas de selección que `a2cubed-alist-walk`; coincidir no las prueba.
+- **Sin comprobar por otro agente:** todo lo de aquí, salvo los pares sin masa. Los órdenes usan las mismas reglas de selección que `a2cubed-alist-walk`; coincidir no las prueba.
 - **No se ha mostrado:** F = 0 en ningún punto; coeficientes de las masas; otras torsiones; órdenes por encima de ocho; que el Higgs ligero sea el del top.
 
 ## Qué se elige y qué se supone

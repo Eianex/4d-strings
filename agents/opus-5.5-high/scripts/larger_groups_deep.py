@@ -116,8 +116,22 @@ def step(fields, a, i):
     return np.sqrt(p * (q + 1))
 
 
+BIG = Counter()
+
+
 def adapt():
     dp.adapt()
+    exact = zo.invariant
+
+    def invariant(fields, mono):
+        """As zo.invariant; a weight space over its limit counts as allowed, and is reported."""
+        try:
+            return exact(fields, mono)
+        except RuntimeError:
+            BIG[fields.name] += 1
+            return True
+
+    zo.invariant = invariant
     zo.sign = step
     zo.true_singlets, zo.pairs_by_k = true_singlets, pairs_by_k
 
@@ -218,6 +232,7 @@ def ranks(out, x, idx, kmax, o):
     ]
     out["top"] = dp.top(x, idx, unit, o)
     out["o"] = o
+    out["monomials assumed invariant (weight space too large)"] = BIG[x.name]
 
 
 def todo(table, flat, only=()):

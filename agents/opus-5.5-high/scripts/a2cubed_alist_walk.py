@@ -494,7 +494,7 @@ def scan(m, p, rng, seconds, masses=6):
     while time.time() - t0 < seconds:
         n += 1
         if n % 5:
-            s, on, y, cuts = fl.whole(p.d, k, True, 60, cuts=cuts, rng=rng, big=0.12, low=1e-3, single=False, masses=masses)
+            s, on, y, cuts = fl.whole(p.d, k, True, 60, cuts=cuts, rng=rng, big=0.12, low=1e-3, single=False, masses=masses, late={"Q": int(rng.choice([1, 2, 3, 3]))}, nu=0 if p.d["trial"] else 3)
             if y is None:
                 tab[f"no support with F = 0 term by term to degree {k}" if s == 2 else "programme stopped by time"] += 1
                 if s == 2 and k > 4:

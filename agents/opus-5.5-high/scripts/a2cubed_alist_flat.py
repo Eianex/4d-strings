@@ -6,6 +6,7 @@ vanish, so every term that is on needs a second one in the same equation, among 
 if every off-diagonal hidden D term has no pair or at least two pairs on, so `infeasible` is a proof for W cut at any degree up to K ... with that cut; `feasible` is only a start.
 `strict`: no equation has any term on (F = 0 term by term) up to degree K, one component per multiplet.
 `masses`: the pairs left without a mass term of at most that many vevs are minimised, with the H_u of the top left out; the lower bound is a proof for these conditions.
+`late`: {pair: k}, no mass from terms with at most k vevs; `nu`: every N with a coupling L H_u N of at most nu vevs, H_u of the top, has a mass or the coupling is off.
 Supports with random weights serve as starts of the walk. Every U(1) must be broken. Table: a2cubed_alist_walk.py table. Run: python FILE TABLE.pkl [SECONDS]
 """
 
@@ -29,7 +30,7 @@ def equations(d, k):
     return out
 
 
-def solve(d, k, strict=False, seconds=60, rng=None, big=4.0, low=1e-4, terms=0.0, single=True, cuts=(), masses=0, weights=None):
+def solve(d, k, strict=False, seconds=60, rng=None, big=4.0, low=1e-4, terms=0.0, single=True, cuts=(), masses=0, weights=None, late=None, nu=0):
     """(status, fields on, |v|^2). big: largest |v|^2; status 2 = infeasible."""
     n, s = d["n"], np.abs(d["xi"]).max()
     r, c, v, lo, hi = [], [], [], [], []
@@ -72,6 +73,10 @@ def solve(d, k, strict=False, seconds=60, rng=None, big=4.0, low=1e-4, terms=0.0
             t = list(e.values())
             for b in t:
                 add([(z[b], 1)] + [(z[o], -1) for o in t if o is not b], -np.inf, sum(o == b for o in t) - 1.0)
+    dg = (d["pos"] < n).sum(1)
+    for t, o in (late or {}).items():                                    # this pair gets no mass from terms with at most o vevs
+        for q in {frozenset(a for a in b if a < n) for b in d["pos"][(d["ten"] == d["names"].index("M" + t)) & (dg <= o)].tolist()}:
+            add([(i, 1) for i in q], 0, len(q) - 1)
     for b in cuts:
         add([(i, 1) for i in b], 1, np.inf)
     if not single:                                                       # an off-diagonal hidden D term with one pair on cannot vanish either
@@ -87,12 +92,19 @@ def solve(d, k, strict=False, seconds=60, rng=None, big=4.0, low=1e-4, terms=0.0
                 add([(x, 1)] + [(q, -1) for q in y if q != x], -np.inf, 0)
     nw, slack = nv, {}
     if masses:                                                           # a matching of the pairs whose entries have a term on with at most `masses` vevs
-        zz, dg = {}, (d["pos"] < n).sum(1)
-        for t in d["kinds"]:
+        zz, want = {}, {}
+        if nu:                                                           # N with L H_u N at most nu vevs, for the H_u of the top
+            for q in np.flatnonzero((d["ten"] == d["names"].index("yn")) & (dg <= nu)):
+                _, h, j = np.unravel_index(int(d["ent"][q]), d["shape"]["yn"])
+                if h == d["cubic"][0]:
+                    want.setdefault(int(j), set()).add(frozenset(a for a in d["pos"][q].tolist() if a < n))
+        for t in [*d["kinds"], *(["N"] if want else [])]:
             nr, nc = d["shape"]["M" + t]
             sup = {}
             for q in np.flatnonzero((d["ten"] == d["names"].index("M" + t)) & (dg <= masses)):
                 e = divmod(int(d["ent"][q]), nc)
+                if t == "N" and e[1] not in want:
+                    continue
                 sup.setdefault(e, set()).add(frozenset(a for a in d["pos"][q].tolist() if a < n))
             if t == "L":                                                 # the H_u of the top stays light
                 rows = np.flatnonzero(np.array(d["rows"]["L"]) == d["phase"]["Hu"])
@@ -122,6 +134,11 @@ def solve(d, k, strict=False, seconds=60, rng=None, big=4.0, low=1e-4, terms=0.0
                 add([(x, 1) for x in q], 0, 1)
             slack[t] = nv
             nv += 1
+            if t == "N":                                                 # each of these N has a mass or its coupling is off
+                for j, z in want.items():
+                    for o in z:
+                        add([(i, 1) for i in o] + [(x, -1) for x in line.get(("c", j), [])] + [(slack[t], -1)], -np.inf, len(o) - 1)
+                continue
             add([(slack[t], 1)] + [(x, 1) for x in xs], need, np.inf)
     a = coo_matrix((v, (r, c)), shape=(len(lo), nv)).tocsr()
     w = np.zeros(nv)

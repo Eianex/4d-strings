@@ -8,8 +8,9 @@ two siblings that were built with an explicit lattice. The classes of D4 and of 
 homomorphisms of (q, a) there, so charge conservation implies them.
 
 `Screen.perm`     left-handed fields at a generic torus (Hamiltonian count of e6_siblings.Only).
-`Screen.virtual`  hypermultiplets of theta^2 + theta^4 that are massless on a sublocus of the plane-3
-                  moduli: q in I* + 2h with 0 < q^2 < 2; the rest 2 - q^2 is a momentum of plane 3.
+`Screen.virtual`  hypermultiplets of theta^2 + theta^4 that are massless on a sublocus of the
+                  plane-3 moduli: q in I* + 2h with 0 < q^2 < 2; the rest 2 - q^2 is a momentum of
+                  plane 3.
 `Screen.top`      lowest order (number of vevs) of Q u H_u and rank of the 3 x 3 matrix at that
                   order, for every doublet H, with the neutral fields of the generic torus on.
 Orders are lower bounds: necessary conditions, no coefficient, no D- or F-flatness.
@@ -92,7 +93,7 @@ class Screen:
         self.virtual = self.hypers()
         self.on = [f for f in self.perm if f.name == "N"]
         self.table = defaultdict(list)
-        for k in range(3):
+        for k in range(4):
             for t in combinations_with_replacement(range(len(self.on)), k):
                 v = sum((self.on[i].v for i in t), np.zeros(19, int))
                 self.table[tuple(v[:14])].append((k, t, v))
@@ -133,7 +134,8 @@ class Screen:
                         every[a, tuple(int(s * x) for x in q[i]), full] += n * tr
                         if gaugino:
                             continue
-                        rb = tuple(int(round(6 * (-x - .5))) for x in s * r[1:3]) if a == 0 else None
+                        rb = (tuple(int(round(6 * (-x - .5))) for x in s * r[1:3]) if a == 0
+                              else None)
                         sec = 4 if a == 2 and s < 0 else a
                         out[sec, tuple(int(s * x) for x in q[i]), rb] += n * tr
         self.states = {x: round(c.real) for x, c in every.items() if round(c.real)}
@@ -314,6 +316,46 @@ class Screen:
         return up, down
 
 
+def by_doublet(s):
+    """Added criterion (after model-3-0): lowest orders doublet by doublet.
+
+    {"up": [(H, Q, order)] for the monomials of order <= 2 that give mass to one family only,
+     "down": {H_d: ([lowest order with each Q, <= 3], lowest order of L e H_d)},
+     "alive", "possible"}.
+    A: such an up monomial; B: Q d H_d of order 2 or 3 with the same Q;
+    C: L e H_d of order 2 or 3."""
+    q, u, d = s.weights()
+    low = {}
+
+    def lower(h):
+        return low.setdefault(id(h), s.lower(h))
+    up, down = set(), {}
+    for h in s.pick("H") + s.pick("H", s.virtual):
+        at = defaultdict(set)
+        for (i, x), (j, y) in product(enumerate(q), enumerate(u)):
+            for k, ts in s.orders(x, y, lower(h)).items():
+                for t in ts:
+                    at[k, t].add((i, j))
+        for (k, _), ij in at.items():
+            if len({i for i, _ in ij}) == 1 or len({j for _, j in ij}) == 1:
+                up |= {((h.a, h.q), i, k) for i, _ in ij}
+    lep, e = s.pick("L"), s.pick("e")
+    for h in s.pick("L") + s.pick("L", s.virtual):
+        rows = [sorted({k for y in d for k in s.orders(x, y, lower(h), top=3)}) for x in q]
+        tau = sorted({k for x in lep for y in e for k in s.orders(x, y, lower(h), top=3)})
+        down[h.a, h.q] = rows, tau
+    alive, possible = [], []
+    for h, i, k in sorted(up):
+        if k == 0:
+            continue
+        for hd, (rows, tau) in down.items():
+            if rows[i] and tau and rows[i][0] >= 2 and tau[0] >= 2:
+                alive.append((k, rows[i][0], tau[0], h, hd, i))
+            elif {2, 3} & set(rows[i]) and {2, 3} & set(tau):
+                possible.append((k, rows[i], tau, h, hd, i))
+    return {"up": sorted(up), "down": down, "alive": sorted(alive), "possible": possible}
+
+
 def rank_key(row):
     """Ranking fixed in the report before the run."""
     n, m, e = row["top order"], row["up rank"], row["extra pairs"]
@@ -360,6 +402,21 @@ def main():
     folder = sys.argv[1]
     if "--control" in sys.argv:
         control(folder)
+        return
+    if "--doublets" in sys.argv:
+        out = []
+        keys = [tuple(map(int, x.split(","))) for x in sys.argv if "," in x]
+        for key, s, _ in load(folder, keys):
+            r = by_doublet(s)
+            best = Counter(x[:3] for x in r["alive"])
+            tops = Counter(k for _, _, k in r["up"])
+            row = {"model": key, "up monomials of one family, orders": dict(tops),
+                   "alive (top, bottom, tau orders)": {str(k): n for k, n in sorted(best.items())},
+                   "possible": len(r["possible"]), "best": r["alive"][:1]}
+            print(row, flush=True)
+            out.append(row)
+        if "--save" in sys.argv:
+            DATA.with_name("e6_siblings_doublets.json").write_text(json.dumps(out) + "\n")
         return
     rows = []
     for key, s, m in load(folder, [tuple(map(int, x.split(","))) for x in sys.argv if "," in x]):

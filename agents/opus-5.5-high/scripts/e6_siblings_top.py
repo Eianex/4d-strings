@@ -2,21 +2,29 @@
 
 `Light`   the fields of one point of the plane-3 moduli with the labels of e6_siblings_screen.Field,
           in the format that e6_s5_vacua expects. No explicit labels of the fixed points are needed.
-`Exact`   for one point, one matter parity (vevs E) and one choice of the parities of the light Higgs
-          pair: every maximal subset A of E that is D-flat, has no monomial of W (at any order, or up
-          to `cap`) and contains a monomial of Q u H_u of order <= 2. Loop: integer program for the
-          largest A that is not inside a set already found and contains no known monomial; an integer
-          program over the exponents looks for a monomial of W in A; if there is one, its support is
-          a new cut. It ends when the first program is infeasible, so nothing is missed.
-          More vevs can only help D = 0, the breaking of U(1)s, the masses of the pairs and the top,
-          so if every maximal A fails one of these tests, every subset fails.
+`Exact`   for one point, one matter parity (vevs E) and one choice of the parities of the light
+          Higgs pair: every maximal subset A of E that is D-flat, has no monomial of W (at any
+          order, or up to `cap`) and contains a monomial of Q u H_u of order <= 2. Loop: integer
+          program for the largest A that is not inside a set already found and contains no known
+          monomial; an integer program over the exponents looks for a monomial of W in A; if there
+          is one, its support is a new cut. It ends when the first program is infeasible, so
+          nothing is missed. More vevs can only help D = 0, the breaking of U(1)s, the masses of
+          the pairs and the top, so if every maximal A fails one of these tests, every subset
+          fails.
 `verdict` rank of the broken charges, heavy pairs at any order, orders of the Yukawas.
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts:agents/opus-5.5-high/exotics python FILE --help
+`by_parity` first test for any sibling: which two-valued matter parities leave only Y with D = 0 on
+          some torus, and the orders of top, bottom and tau with the vevs that they allow.
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts:agents/opus-5.5-high/exotics python FILE DIR
+[--every[=TOP]] [k,i ...]   (by_parity; with --every the maximal W-free sets; writes DIR/*.json)
 """
 
 import itertools
+import json
+import sys
+import time
 from collections import Counter, defaultdict
 from fractions import Fraction as Fr
+from pathlib import Path
 from types import SimpleNamespace
 
 import e6_model_s5 as s5
@@ -132,8 +140,19 @@ class Exact:
         w = sv.least(t for t in sv.monomials(model.n, self.on, (), known)
                      if cap is None or len(t) <= cap)
         self.cuts, self.found = [frozenset(t) for t in w], []
-        self.tops = sv.least({t for x in m["Q"] for y in m["u"] for h in up_h
-                              for t in sv.monomials(model.n, self.on, (x, y, model.lower[h]), top)})
+        # tops: monomials that alone give rank 1; heavy: those that give two equal families
+        self.tops, self.heavy = set(), set()
+        for h in up_h:
+            at = defaultdict(list)
+            for i, x in enumerate(m["Q"]):
+                for j, y in enumerate(m["u"]):
+                    for t in sv.monomials(model.n, self.on, (x, y, model.lower[h]), top):
+                        at[t].append((i, j))
+            for t, ij in at.items():
+                z = np.full((len(m["Q"]), len(m["u"])), -1)
+                z[tuple(np.array(ij).T)] = 0
+                (self.tops if generic_rank(z) == 1 else self.heavy).add(t)
+        self.tops, self.heavy = sv.least(self.tops), sv.least(self.heavy)
         self.programs = 0
 
     def monomial(self, a):
@@ -262,7 +281,7 @@ def search(point, name, cap=None, log=print, top=2):
     """[{parity, sets, verdicts}] of one point."""
     model, out = sv.Model(point, name), []
     model.n_index = defaultdict(int)
-    for on, x, c, hs, ls in parities(point, model):
+    for on, _, c, hs, ls in parities(point, model):
         e = Exact(model, on, hs, cap, top=top)
         row = {"parity keeps": len(on), "parities of H_u, H_d": c, "top monomials": len(e.tops),
                "sets": [], "on": list(on)}
@@ -317,10 +336,10 @@ class Subsets:
     def tops(self, order):
         return {t for h in self.up for r in h for e in r for t, n, _ in e if n <= order}
 
-    def candidates(self, order=2):
+    def candidates(self, order=2, tops=None):
         """Subsets with a top monomial, hypercharge only, D = 0 and enough free fields."""
         n, q = len(self.on), self.m.q[self.on]
-        tops, out = self.tops(order), []
+        tops, out = tops or self.tops(order), []
         for b in range(1, 1 << n):
             if b.bit_count() < self.m.need or not any(t & ~b == 0 for t in tops):
                 continue
@@ -422,7 +441,7 @@ def every_torus(s, top=2, cap=None, log=print):
     for name, p in ls:
         m = sv.Model(p, name)
         hs |= {field_key(h): h for h in m.lower}
-        for on, _, c, _, _ in parities(p, m):
+        for on, *_ in parities(p, m):
             e = frozenset(at.get(field_key(m.n[i]), -1) for i in on)
             if -1 not in e:
                 sets.setdefault(e, []).append(name)
@@ -430,20 +449,18 @@ def every_torus(s, top=2, cap=None, log=print):
     model.m = {**model.m, "H": list(range(len(hs)))}
     for e, where in sorted(sets.items(), key=lambda t: (-len(t[0]), sorted(t[0]))):
         x = Exact(model, e, range(len(hs)), cap, top=top)
-        row = {"vevs": len(e), "tori": len(where), "top monomials": len(x.tops), "E": sorted(e),
+        row = {"vevs": len(e), "tori": len(where), "top monomials": len(x.tops),
+               "top monomials with two families": len(x.heavy), "E": sorted(e),
                "sets": []}
-        tops, x.tops = x.tops, x.tops and [frozenset()]             # no top asked in the program
-        row["maximal sets"] = 0
         for a in x.maximal():
-            row["maximal sets"] += 1
             r = {"rank": int(np.linalg.matrix_rank(model.q[sorted(a)])),
-                 "top": min((len(t) for t in tops if t <= a), default=None)}
-            if r["top"] is None:
-                continue
+                 "top": min(len(t) for t in x.tops if t <= a)}
             for (u, v), ys in model.flip.items():
                 if u not in "OTH":
                     r[f"{u} {v}"] = [generic_rank(x.o.matrix(model.m[u], ys, a)), len(model.m[u])]
             row["sets"].append([sorted(a), r])
+            if len(row["sets"]) % 10 == 0:
+                log("  ", len(row["sets"]), "sets", len(x.cuts), "cuts", r, flush=True)
         row["cuts"] = len(x.cuts)
         good = [r for _, r in row["sets"] if r["rank"] == model.need]
         row["light coloured pairs, sets"] = {str(k): n for k, n in sorted(Counter(sum(
@@ -453,3 +470,75 @@ def every_torus(s, top=2, cap=None, log=print):
         out.append(row)
     return {"tori": len(ls), "tori with more neutral fields": extra,
             "tori with more vectors": vec, "doublets H": len(hs), "need": model.need, "E": out}
+
+
+def by_parity(s, seconds=300):
+    """For each set E of vevs allowed by a matter parity on some torus, with the doublets H_u, H_d
+    of its parities on all those tori: lowest orders inside E of the top (monomials of one family),
+    of the bottom with the same Q and of the tau; heavy D d pairs with all of E on, to order 6."""
+    ls, sets, first, t0 = loci(s), {}, Counter(), time.time()
+    for n, (name, p) in enumerate(ls):
+        m = sv.Model(p, name)
+        cnt = m.characters(2)[0]
+        first[next((k for k in ("passes", "extra U(1) left", "not D-flat", "proton", "no lepton",
+                                "no down", "no up", "more Higgs pairs") if cnt.get(k)),
+                   "pairs")] += 1
+        for on, _, c, hs, dn in parities(p, m):
+            e = frozenset(field_key(m.n[i]) for i in on)
+            z = sets.setdefault((e, c), {"tori": 0, "H": {}, "L": {}, "model": m, "on": on})
+            z["tori"] += 1
+            z["H"] |= {field_key(m.lower[i]): m.lower[i] for i in hs}
+            z["L"] |= {field_key(x): x for x in (m.flip["H", "L"][j] for j in dn)}
+        if time.time() - t0 > seconds:
+            first["stopped at torus"] = n + 1
+            break
+    out = []
+    for (e, c), z in sets.items():
+        m, on = z["model"], z["on"]
+        g, _ = s5.matter(m.p)
+        (q, d, _), (lp, el, _) = g["Q d L"], g["L e L"]
+        ups, downs = Counter(), []
+        for h in z["H"].values():
+            at = defaultdict(set)
+            for (i, x), (j, y) in itertools.product(enumerate(m.m["Q"]), enumerate(m.m["u"])):
+                for t in sv.monomials(m.n, on, (x, y, h), 2):
+                    at[t].add((i, j))
+            for t, ij in at.items():
+                one = len({i for i, _ in ij}) == 1 or len({j for _, j in ij}) == 1
+                for i in {i for i, _ in ij}:
+                    ups[i, len(t), one] += 1
+        for h in z["L"].values():
+            row = [sorted({len(t) for y in d for t in sv.monomials(m.n, on, (x, y, h), 3)})
+                   for x in q]
+            tau = sorted({len(t) for x in lp for y in el for t in sv.monomials(m.n, on, (x, y, h),
+                                                                              3)})
+            downs.append((row, tau))
+        names = [m.m["Q"].index(x) for x in q]
+        rank = generic_rank([[0 if sv.monomials(m.n, on, (x, y), 6) else -1
+                              for y in m.flip["D", "d"]] for x in m.m["D"]])
+        best = min(((k, r[names.index(i)][0], tau[0]) for (i, k, one), _ in ups.items() if one and k
+                    for r, tau in downs if i in names and r[names.index(i)] and tau), default=None,
+                   key=lambda t: (t[1] < 2 or t[2] < 2, t))
+        out.append({"vevs": len(e), "tori": z["tori"], "H_u, H_d": c, "up monomials (order, one "
+                    "family)": {str(k): n for k, n in sorted(Counter((k, one) for _, k, one in
+                                                                    ups.elements()).items())},
+                    "orders of top, bottom, tau": best, "D d light at least": len(m.m["D"]) - rank})
+    return {"tori": len(ls), "first test passed on each torus": dict(first), "sets": out}
+
+
+def main():
+    folder, words = Path(sys.argv[1]), [x for x in sys.argv[2:] if x.startswith("--every")]
+    top = int((words[0].split("=") + ["2"])[1]) if words else 2
+    keys = [tuple(map(int, x.split(","))) for x in sys.argv[2:] if "," in x]
+    f = folder / ("siblings_every.json" if words else "siblings_parity.json")
+    out = json.loads(f.read_text()) if f.exists() else {}
+    for key, s, _ in scr.load(folder, keys or None):
+        if str(key) not in out:
+            r = every_torus(s, top) if words else by_parity(s)
+            out[str(key)] = r
+            f.write_text(json.dumps(out))
+            print(key, r if not words else r["tori"], flush=True)
+
+
+if __name__ == "__main__":
+    main()

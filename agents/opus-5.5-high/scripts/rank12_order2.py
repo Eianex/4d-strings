@@ -1,7 +1,8 @@
 r"""Extra order-2 shifts on the rank 12 and 10 lattices of quotient-three (task rank12-order2).
 
 Run: python FILE check E4B|E4A N   exact engine against the count, N shifts per lattice
-     python FILE one OUT.jsonl     every order-2 shift of the eleven lattices, all h (resumable)
+     python FILE one OUT.jsonl [again]  every order-2 shift of the eleven lattices, all h
+     python FILE closure ONE.jsonl OUT.jsonl  neighbours of the new lattices, until none is new
      python FILE e3a OUT.jsonl A B blocks A..B of the order-3 shifts of the frame E3A
 """
 
@@ -389,10 +390,13 @@ def level_two(lat):
     return bool((np.abs(norm(pr, lat.gi) - 1) < 1e-4).any())
 
 
-def one_step(path):
-    """Every order-2 shift of the eleven lattices, one per orbit, no identification of lattices."""
+def one_step(path, again=False):
+    """Every order-2 shift of the eleven lattices, one per orbit. First pass: lattices with a
+    fingerprint seen before are only listed; `again` reads them too (no identification at all)."""
     path = Path(path)
     done = {json.dumps(r["id"]) for r in map(json.loads, path.read_text().splitlines())
+            if not (again and "repeated" in r)} if path.exists() else set()
+    seen = {r.get("fingerprint") for r in map(json.loads, path.read_text().splitlines())
             } if path.exists() else set()
     for kind, dig in q3.TYPES.items():
         par = q3.Lattice(kind[0], dig)
@@ -407,7 +411,12 @@ def one_step(path):
                 assert not level_two(lat)
                 row |= {"rank": len(lat.i), "det": lat.det, "level 2 possible": False}
             else:
-                row |= {"fingerprint": fingerprint(lat), **survey(lat)}
+                row["fingerprint"] = fp = fingerprint(lat)
+                if again or fp not in seen:
+                    row |= survey(lat)
+                else:
+                    row["repeated"] = True
+                seen.add(fp)
             row["seconds"] = round(time.time() - t0, 1)
             with path.open("a", encoding="utf8", newline="\n") as fh:
                 fh.write(json.dumps(row) + "\n")
@@ -416,7 +425,7 @@ def one_step(path):
 
 
 if __name__ == "__main__" and sys.argv[1] == "one":
-    one_step(sys.argv[2])
+    one_step(sys.argv[2], sys.argv[3:] == ["again"])
 
 
 def e3a(path, start, stop):
@@ -467,3 +476,41 @@ def e3a(path, start, stop):
 
 if __name__ == "__main__" and sys.argv[1] == "e3a":
     e3a(sys.argv[2], int(sys.argv[3]), int(sys.argv[4]))
+
+
+def closure(src, path):
+    """Order-2 neighbours of the neighbours, by fingerprint; new lattices are read and followed."""
+    path, seen, queue = Path(path), {}, []
+    for r in map(json.loads, Path(src).read_text().splitlines()):
+        if "fingerprint" in r and r["fingerprint"] not in seen:
+            seen[r["fingerprint"]] = 1
+            queue.append((tuple(r["id"][:4]), [r["c"]]))
+    while queue:
+        kind, chain = queue.pop(0)
+        lat = q3.Lattice(kind[0], q3.TYPES[kind])
+        for c in chain:
+            lat = Neighbour(lat, c)
+        new, high, reps = 0, 0, shifts2(lat)[0]
+        for c in reps:
+            nb = Neighbour(lat, c)
+            assert not nb.odd
+            if len(nb.i) > 12:
+                assert not level_two(nb)
+                high += 1
+                continue
+            if (fp := fingerprint(nb)) in seen:
+                continue
+            seen[fp] = 1
+            new += 1
+            queue.append((kind, [*chain, c]))
+            row = {"id": [*kind, "chain"], "chain": [*chain, c], "fingerprint": fp, **survey(nb)}
+            with path.open("a", encoding="utf8", newline="\n") as fh:
+                fh.write(json.dumps(row) + "\n")
+            print("new", nb.key(), row["outside"], "hits", row["hits"], flush=True)
+        print(kind, len(chain), "neighbours", len(reps), "rank 18:", high, "new", new, "queue",
+              len(queue), flush=True)
+    print("closed:", len(seen), "lattices")
+
+
+if __name__ == "__main__" and sys.argv[1] == "closure":
+    closure(sys.argv[2], sys.argv[3])

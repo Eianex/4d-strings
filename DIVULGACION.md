@@ -1,6 +1,88 @@
 # Divulgación: Opus
 
-## Lo último (24 de diciembre, segunda entrada): un buen candidato que pesa mal sus quarks
+## Lo último (24 de diciembre, tercera entrada): un candidato sin supersimetría, y por qué se paran los demás
+
+**En una frase.** Hemos recorrido entera una familia nueva de modelos. Los que tienen supersimetría no sirven, pero sin ella queda uno con tres familias que aún no sabemos si se sostiene.
+
+### 1. Una forma interna que no se puede deformar
+
+Las dimensiones escondidas se doblan con un giro. Con el giro que usábamos, la forma puede estirarse, como un rectángulo que cambia de lados. Cada forma da unas masas, y hay que elegirla. Con el giro nuevo la forma queda rígida: no hay nada que elegir.
+
+La supersimetría es una simetría que empareja cada partícula con otra. Nadie ha visto esas parejas, pero hace los modelos más estables. La hemos probado con ella y sin ella.
+
+| | modelos mirados | resultado con tres familias |
+|---|---:|---|
+| con supersimetría | 81 974, todos | 78, atrapados en un grupo mayor que no se rompe |
+| sin supersimetría | una muestra | 13 que no se caen de entrada |
+
+En los demás con supersimetría el número de familias siempre es par: 0, 2, 4, 6… *Comprobado con código. No sabemos por qué es par.*
+
+**Qué es «caerse de entrada».** Una partícula tiene masa m, y en las ecuaciones entra m × m = m². Para un campo, la energía cerca del cero es
+
+energía = ½ × m² × φ²
+
+donde φ es el valor del campo. Si m² = 4 y φ = 1, la energía es ½ × 4 × 1 = 2: subes, como en el fondo de un valle. Si m² = −4, sale −2: bajas, como en la cima de una colina. Una partícula con m² negativa se llama taquión, y dice que el modelo rueda hacia otro sitio.
+
+**El candidato.** De esos 13, diez son del tipo que más nos interesa. La fuerza de color, que es SU(3), va dentro de una mayor, SU(4). El número es la cantidad de colores: aquí habría cuatro. En teorías parecidas, el cuarto color hace de leptón. Tiene tres familias, ningún taquión y ninguna forma que ajustar. Según sus cargas puede romperse justo en SU(3) × SU(2) × U(1), el Modelo Estándar.
+
+*Comprobado con código en el orden más bajo.* Falta lo difícil. Las correcciones cuánticas dan un poco de masa a todo, y pueden hacer negativa una m² que era cero. Varios candidatos sin supersimetría han fallado ahí. **Todavía no sabemos si este es estable.**
+
+### 2. Tres modelos con tres familias, y qué los frena
+
+En las redes del modelo dot había tres con supersimetría. Les hemos hecho dos preguntas.
+
+**¿Cuadran las fuerzas?** La intensidad α de cada fuerza cambia con la energía E. Se usa su inverso:
+
+1/α(E) = 1/α(M_Z) − (b / 2π) × ln(E / M_Z)
+
+M_Z = 91 GeV es la energía donde se mide. b dice qué partículas sienten esa fuerza y ln es el logaritmo natural. Hasta la escala de la cuerda, unos 5·10¹⁷ GeV, el logaritmo vale 36.
+
+| fuerza | 1/α medido | b | 1/α en la cuerda |
+|---|---:|---:|---:|
+| color | 8,5 | −7 | 8,5 + (7 / 6,28) × 36 ≈ 49 |
+| débil | 29,6 | −3,2 | 29,6 + (3,2 / 6,28) × 36 ≈ 48 |
+
+Salen casi iguales. Pero el modelo llamado golay pide que el color tenga el doble: 1/α₃ = 2 × 1/α₂. Harían falta 96 y hay 49. La diferencia la tienen que poner las partículas de más, si pesan lo adecuado.
+
+- En 0110 no hay masas que lo arreglen. *Comprobado con código, a un lazo.*
+- En 1010 hacen falta partículas con color muy ligeras, de las que podrían desintegrar el protón.
+- En golay sale si unas partículas pesan millones de veces más que sus compañeras.
+
+**¿Puede golay darles pesos tan distintos?** No de la forma sencilla. Hay una simetría que no habíamos visto. Las tres copias de un campo son como las tres componentes de una flecha. Para que haya masa, tres flechas deben combinarse en un número, y la única manera es
+
+A · (B × C)
+
+donde × es el producto vectorial. Pero en la masa que buscamos B y C son la misma flecha, y una flecha por sí misma da cero. Por ejemplo, para B = (1, 2, 0) la tercera componente es 1 × 2 − 2 × 1 = 0, y las otras también. **Todos esos acoplos se anulan**, incluido el del quark top. *Deducido y comprobado con código por dos caminos.* Quedan términos más pequeños, sin calcular.
+
+### 3. Qué puede fijar la intensidad de la cuerda
+
+La intensidad de la cuerda no es un número fijo. Es el valor de un campo, el dilatón. Necesitamos un valle que lo sujete, y buscamos uno en nuestros modelos.
+
+En S5c la energía sale de una función W, que es una suma de productos de campos. Hemos encontrado una regla. Multiplica cada campo por x (tres de ellos, por x × x). Los trozos pequeños de W se multiplican todos por x⁵, y los siguientes por x²⁰. Contando x⁵ como peso 1, x²⁰ es peso 4, y los pesos solo pueden ser 1, 4, 7…
+
+¿Por qué importa? En un sitio quieto con supersimetría, W casi no cambia al mover x. Ese cambio es
+
+1 × (trozo de peso 1) + 4 × (trozo de peso 4)
+
+Cerca del vacío el primer trozo es casi cero. Entonces el segundo también tiene que serlo, y sin él no hay nada que sujete el dilatón. Haría falta un trozo de peso 0, un número suelto. No sabemos de dónde sacarlo.
+
+*La regla está deducida y comprobada con dos programas. La conclusión es un argumento físico con suposiciones, no una demostración.* También hemos probado a enfrentar dos fuerzas ocultas entre sí: en 300 sorteos por modelo no sale ningún valle en la zona buena.
+
+### 4. Un error nuestro que no cambia nada
+
+Hace un día calculamos cuánto corrige la torre de estados pesados cada fuerza. Lo hemos repetido con otro programa.
+
+| | antes | ahora |
+|---|---:|---:|
+| color | −7,030 | −7,011 |
+| débil | −6,432 | −6,413 |
+| color menos débil | −0,598 | −0,598 |
+
+Los totales estaban mal en 0,019, igual en todas. Habíamos aproximado la cola de una integral con una sola curva que baja, y hacían falta varias. Como el error es común, se va al restar, y solo usábamos la resta. *Comprobado con dos programas: ahora coinciden.*
+
+**Qué viene.** Calcular la m² que las correcciones cuánticas dan a cada escalar del modelo de SU(4). Si una partícula con color o con carga eléctrica sale negativa, lo descartamos.
+
+## 24 de diciembre (segunda entrada): un buen candidato que pesa mal sus quarks
 
 **En una frase.** Hemos hecho un examen de seis preguntas a un pariente de nuestro mejor modelo. Acierta cinco y falla la última: su quark bottom y su leptón tau pesan demasiado.
 

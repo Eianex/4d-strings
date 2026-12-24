@@ -4,6 +4,33 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 24 de diciembre de 2026 (tercera entrada) · Frente B: una clase de modelos cerrada con supersimetría y un candidato nuevo sin ella
+
+**La idea.** Cinco trabajos terminados. Dos buscan modelos en sitios nuevos, uno mira por qué fallan los de tres familias que ya había, uno pregunta qué puede fijar la intensidad de la cuerda y el último repasa una cuenta nuestra.
+
+**Qué salió.**
+- **La clase rígida no tiene un modelo supersimétrico útil (R6186 a R6189).** Es la clase en la que el espacio interno no se puede deformar. La hemos recorrido entera: 46 redes y 81 974 modelos. Fuera de grupos mayores, el número de familias sale siempre par. Hay 78 casos con tres familias, encerrados en un SU(5) o mayor que nada puede romper. *Comprobado con código; por qué es par no lo sabemos.*
+- **Sin supersimetría sí hay un candidato (R6250, R6251).** Tiene tres familias, ningún taquión y ningún módulo del espacio interno que ajustar. La fuerza de color va dentro de un SU(4). Por cargas puede romperse justo al Modelo Estándar. *Comprobado con código en el orden más bajo. No sabemos si es estable.*
+- **Los giros 6A que intercambian dos bloques no son una clase aparte (R6320 a R6329).** Son un trozo de la anterior escrito de otra forma. Dan un modelo con seis familias. El único con tres no tiene supersimetría y lleva 20 taquiones, así que se cae. *Comprobado con código; los casos de orden 3 llevan menos comprobaciones.*
+- **Los tres modelos de familias en las redes de dot tropiezan (R6430 a R6439).**
+
+| red | qué pasa |
+|---|---|
+| 0110 | las fuerzas no cuadran con ninguna masa de las partículas de más: fallo de al menos 4,8 |
+| 1010 | solo cuadran con tres parejas de tripletes de color ligeras, un peligro serio para el protón |
+| golay | cuadran en una esquina, pero una simetría oculta anula los acoplos que harían falta |
+
+  *Lo de las fuerzas, comprobado con código a un lazo. Lo de la simetría, deducido y comprobado con código.*
+- **Nada de lo que tenemos fija el dilatón, el campo que decide la intensidad de la cuerda (R6390 a R6397).** En S5c una regla de pesos impide la salida más prometedora. *La regla está demostrada en el modelo y la hemos comprobado otra vez con código aparte. Lo que se deduce de ella es un argumento físico, no una prueba.*
+
+**Una corrección nuestra.** Los umbrales de S5c (R6134) tenían un error de 0,0186 en los tres totales. Los buenos son −7,011, −6,413 y −7,312. Es el mismo error en las tres fuerzas, así que las diferencias no cambian, y son lo único que usamos después. *Comprobado con dos programas distintos, que ahora coinciden en 8 decimales en la parte corregida.*
+
+**Qué significa.** La vía supersimétrica se estrecha: esta clase está cerrada con los dos pesos dobles, y en golay los acoplos sencillos son cero. El candidato de SU(4) es nuevo y no tiene forma interna que ajustar. Puede caer en la próxima prueba, como cayeron otros sin supersimetría.
+
+**Qué viene.** Calcular la masa que la primera corrección cuántica da a cada escalar del modelo de SU(4). Si alguno con color o con carga eléctrica sale con masa al cuadrado negativa, queda descartado.
+
+**Registro:** R6186 a R6189, R6250 a R6252, R6320 a R6329, R6380, R6381, R6390 a R6397 y R6430 a R6439; cambiados R6134, R6342 y R6348. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 95 a 99.
+
 ## 24 de diciembre de 2026 (segunda entrada) · Frente B: el hermano (3, 0) de S5c pasa cinco pruebas y cae en la sexta, el bottom y el tau
 
 **La idea.** S5c tiene parientes: modelos hechos con la misma receta y otra forma interna. Los hemos contado todos y hemos sometido al más prometedor, llamado (3, 0), a seis pruebas. El orden y las condiciones de fallo se escribieron antes de calcular.

@@ -20822,14 +20822,14 @@ evidence = ["tests/test_adjoint_theorem.py::test_four_roots_when_a_root_is_ortho
 
 [[result]]
 id = "R6421"
-title = "The cyclic rule of R6173 (right eigenvalue -1) fails with two generators: the 78 stored three-family models of R6522 contain an exchanging element (1/2, -1/6, -1/3) and have no neutral untwisted adjoint; the same holds for Z2 x Z6-II with the exchange at rest on the right"
+title = "The cyclic rule of R6173 (right eigenvalue -1) fails with two generators: the 78 stored three-family models of R6522 contain an exchanging element (1/2, -1/6, -1/3) and have no neutral untwisted adjoint"
 owner = "opus-5.5-high"
 claim_issue = 605
 status = "symbolic"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6420"]
-assumptions = ["exact count of the untwisted sector of the stored definitions", "of the Z2 x Z6-II example only level matching and the untwisted sector are checked"]
+assumptions = ["exact count of the untwisted sector of the stored definitions", "2026-12-24: the Z2 x Z6-II example first given here used an exchange without its own shift, whose N = 4 quotient has rank 22; the good example is R6655"]
 evidence = ["tests/test_adjoint_theorem.py::test_prediction_equals_count", "agents/opus-5.5-high/scripts/adjoint_theorem.py", "agents/opus-5.5-high/reports/local-adjoint-theorem.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -20858,14 +20858,14 @@ evidence = ["tests/test_adjoint_theorem.py::test_prediction_equals_count", "agen
 
 [[result]]
 id = "R6520"
-title = "Even self-dual (22, 6) lattices with right part A2^3 and left roots of rank 22 made of A2, E6 and E8: 23 pairs (lattice, involution) for a Z6-I twist; 17 admit levels (2, 2, 10/3) outside SU(5), none on E6^2 A2 E8 with exchange of the E6"
+title = "Even self-dual (22, 6) lattices with right part A2^3 and left roots of rank 22 made of A2, E6 and E8: 23 pairs (lattice, involution) for a Z6-I twist; 15 admit levels (2, 2, 10/3) outside SU(5), none on E6^2 A2 E8 with exchange of the E6"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6475"]
-assumptions = ["other left lattices of the genus, permutations of three blocks and extra shifts of order 2 are left out"]
+assumptions = ["other left lattices of the genus, permutations of three blocks and extra shifts of order 2 are left out", "2026-12-24: the first count said 17; the stored table has 15 cases with frames (R6662)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6520_r6593_a2cubed", "agents/opus-5.5-high/scripts/a2cubed_lattices.py", "agents/opus-5.5-high/scripts/a2cubed_index.py", "agents/opus-5.5-high/scripts/a2cubed_engine.py", "agents/opus-5.5-high/scripts/a2cubed_scan.py", "agents/opus-5.5-high/scripts/a2cubed_hit.py", "agents/opus-5.5-high/scripts/a2cubed_top.py", "agents/opus-5.5-high/scripts/a2cubed_forces.py", "agents/opus-5.5-high/data/a2cubed.json", "agents/opus-5.5-high/data/a2cubed_definitions.json", "agents/opus-5.5-high/data/a2cubed_lattices.json", "agents/opus-5.5-high/reports/local-a2cubed.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -20937,7 +20937,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6523", "R6524"]
-assumptions = ["a fit, not a prediction: the masses are chosen and no vacuum gives them", "no string thresholds", "content 28 was chosen after seeing this test in the 71 contents", "2026-12-24: the masses of this fit are not those of the D-flat sets studied, which miss by 3.4 or more (R6695)", "with one mass per copy the fit lowers eight copies (R6705)", "with the string thresholds the window is 10.02 to 10.45 (R6674)"]
+assumptions = ["a fit, not a prediction: the masses are chosen and no vacuum gives them", "no string thresholds", "content 28 was chosen after seeing this test in the 71 contents", "2026-12-24: the masses of this fit are not those of the D-flat sets studied, which miss by 3.4 or more (R6695)", "with one mass per copy the fit lowers eight copies (R6705)", "with the string thresholds the window is 10.02 to 10.45 (R6674)", "2026-12-24: at two loops with thresholds the window is 9.57 to 10.35 (R6810), and 13 per cent of invented contents fit as well (R6812)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6520_r6593_a2cubed", "agents/opus-5.5-high/scripts/a2cubed_lattices.py", "agents/opus-5.5-high/scripts/a2cubed_index.py", "agents/opus-5.5-high/scripts/a2cubed_engine.py", "agents/opus-5.5-high/scripts/a2cubed_scan.py", "agents/opus-5.5-high/scripts/a2cubed_hit.py", "agents/opus-5.5-high/scripts/a2cubed_top.py", "agents/opus-5.5-high/scripts/a2cubed_forces.py", "agents/opus-5.5-high/data/a2cubed.json", "agents/opus-5.5-high/data/a2cubed_definitions.json", "agents/opus-5.5-high/data/a2cubed_lattices.json", "agents/opus-5.5-high/reports/local-a2cubed.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -21501,7 +21501,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6541", "R6542"]
-assumptions = ["generic random coefficients above cubic order; the last masses need 10 or 11 vevs and are tiny", "F = 0 is no longer solved at degree 13"]
+assumptions = ["generic random coefficients above cubic order; the last masses need 10 or 11 vevs and are tiny", "F = 0 is no longer solved at degree 13", "2026-12-24: in all three parities the H_u of the cubic top cannot be protected by charges with heavy pairs and rank-3 matrices (R6783)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6540_r6545_z3xz6_vacua", "agents/opus-5.5-high/scripts/z3xz6_yukawas.py", "agents/opus-5.5-high/data/z3xz6_yukawas.json", "agents/opus-5.5-high/reports/z3xz6-yukawas.md", "agents/opus-5.5-high/scripts/z3xz6_vacuum_sets.py", "agents/opus-5.5-high/scripts/z3xz6_solve.py", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -21657,7 +21657,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6526", "R6670"]
-assumptions = ["same free masses and floors as R6526; no vacuum gives those masses (R6695)", "two loops can move the differences by more than the thresholds and are not included"]
+assumptions = ["same free masses and floors as R6526; no vacuum gives those masses (R6695)", "two loops can move the differences by more than the thresholds and are not included", "2026-12-24: two loops move the window of content 28 to 9.57 to 10.35 (R6810)"]
 evidence = ["agents/opus-5.5-high/scripts/a2cubed_thr_forces.py", "agents/opus-5.5-high/data/a2cubed_thr_forces.json", "agents/opus-5.5-high/data/a2cubed_thresholds.json", "agents/opus-5.5-high/reports/local-a2cubed-thresholds.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -21705,7 +21705,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6690", "R6742"]
-assumptions = ["the absence of the mu term is an exact certificate given the field list; it covers neither non-perturbative effects nor a mu from supersymmetry breaking", "12 F equations of the set have a single term: it is not a vacuum", "the lightest d pair and the weak triplet weigh about 1e-6 M_s with random coefficients"]
+assumptions = ["the absence of the mu term is an exact certificate given the field list; it covers neither non-perturbative effects nor a mu from supersymmetry breaking", "12 F equations of the set have a single term: it is not a vacuum", "the lightest d pair and the weak triplet weigh about 1e-6 M_s with random coefficients", "2026-12-24: a separate exact code confirms the certificate (R6854); the set cannot be repaired to F = 0 inside its protection with more than 14 of 24 pairs massive (R6764)", "2026-12-24: masses are in units of M_s; vevs come in units of 1/sqrt(alpha'), so in GeV they are 2.4 to 2.7 times larger (R7035)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6690_r6695_content_28_flat", "agents/opus-5.5-high/scripts/a2cubed_flat_evaluate.py", "agents/opus-5.5-high/data/a2cubed_flat_sets.json", "agents/opus-5.5-high/data/a2cubed_flat.json", "agents/opus-5.5-high/reports/local-a2cubed-flat.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -21717,7 +21717,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6690"]
-assumptions = ["random coefficients", "the set comes from branch a2cubed-28, not integrated yet; its F equations are not solved"]
+assumptions = ["random coefficients", "the set comes from branch a2cubed-28, not integrated yet; its F equations are not solved", "2026-12-24: the same unit applies as in R6693", "2026-12-24: those F equations have single terms and it is not a vacuum"]
 evidence = ["agents/opus-5.5-high/scripts/a2cubed_flat_evaluate.py", "agents/opus-5.5-high/data/a2cubed_28_challenge_sizes.json", "agents/opus-5.5-high/data/a2cubed_flat.json", "agents/opus-5.5-high/reports/local-a2cubed-flat.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -21729,7 +21729,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6692"]
-assumptions = ["superpartners at 1 to 10 TeV, eps between 0.03 and 0.5, no thresholds", "valid for the three sets, which are samples"]
+assumptions = ["superpartners at 1 to 10 TeV, eps between 0.03 and 0.5, no thresholds", "valid for the three sets, which are samples", "2026-12-24: in this scan vevs were turned into GeV with M_s instead of 1/sqrt(alpha') (R7035); the miss of 3.4 or more awaits a rerun, the two fitted masses do not use that unit", "2026-12-24: two loops: R6810 to R6817"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6690_r6695_content_28_flat", "agents/opus-5.5-high/scripts/a2cubed_flat_natural.py", "agents/opus-5.5-high/scripts/a2cubed_flat_forces.py", "agents/opus-5.5-high/data/a2cubed_flat.json", "agents/opus-5.5-high/reports/local-a2cubed-flat.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -21897,7 +21897,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6590"]
-assumptions = ["orders are lower bounds: no coefficient above cubic order is computed", "own program; charges and right momenta are taken from the engine of R6590"]
+assumptions = ["orders are lower bounds: no coefficient above cubic order is computed", "own program; charges and right momenta are taken from the engine of R6590", "2026-12-24: a second program gives the same 217 terms and the same top (R6720)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6740_r6745_content_28_challenge", "agents/opus-5.5-high/scripts/a2cubed_28_challenge_rules.py", "agents/opus-5.5-high/data/a2cubed_28_momenta.json", "agents/opus-5.5-high/reports/a2cubed-28-challenge.md", "agents/opus-5.5-high/scripts/a2cubed_28_challenge_flavour.py", "agents/opus-5.5-high/data/a2cubed_28_challenge_orders.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -21921,7 +21921,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6740"]
-assumptions = ["rank 3 with all 67 fields on and up to five vevs; the two small sets of branch a2cubed-28 do not reach it", "F = 0 is not studied", "Q Q Q L and u u d e stay allowed"]
+assumptions = ["rank 3 with all 67 fields on and up to five vevs; the two small sets of branch a2cubed-28 do not reach it", "F = 0 is not studied", "Q Q Q L and u u d e stay allowed", "2026-12-24: a second program gives the same symmetry (R6723)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6740_r6745_content_28_challenge", "agents/opus-5.5-high/scripts/a2cubed_28_challenge_rules.py", "agents/opus-5.5-high/data/a2cubed_28_momenta.json", "agents/opus-5.5-high/reports/a2cubed-28-challenge.md", "agents/opus-5.5-high/scripts/a2cubed_28_challenge_symmetries.py", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -21938,26 +21938,26 @@ evidence = ["agents/opus-5.5-high/scripts/a2cubed_28_challenge_rules.py", "agent
 
 [[result]]
 id = "R6744"
-title = "Content 28: seven of the nine colour-triplet pairs are even under the parity and couple to Q Q and to Q L; their exchange gives Q Q Q L with a coefficient of order 1 to 10 over M_s, which asks for superpartners near 2e11 to 2e12 GeV"
+title = "Content 28: seven of the nine colour-triplet pairs are even under the parity and couple to Q Q and to Q L; their exchange gives Q Q Q L with a largest entry over families of order 1 to 10 over M_s"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6742", "R6217"]
-assumptions = ["coefficients of size one and a common size of the vevs; a zero coefficient or a cancellation would change it", "the bound has no mixing angles nor split superpartners"]
+assumptions = ["coefficients of size one and a common size of the vevs; a zero coefficient or a cancellation would change it", "the bound has no mixing angles nor split superpartners", "2026-12-24: the superpartner mass of 2e11 to 2e12 GeV first read from that entry is too high: in the vacuum of R6725 dimension 5 asks for 2e10 GeV (R7030), while exchange at dimension 6 is the stronger condition (R7031)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6740_r6745_content_28_challenge", "agents/opus-5.5-high/scripts/a2cubed_28_challenge_rules.py", "agents/opus-5.5-high/data/a2cubed_28_momenta.json", "agents/opus-5.5-high/reports/a2cubed-28-challenge.md", "agents/opus-5.5-high/scripts/a2cubed_28_challenge_sizes.py", "agents/opus-5.5-high/data/a2cubed_28_challenge_sizes.json", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R6745"
-title = "Content 28, one loop with thresholds: exact fits of the forces with superpartners above 1e9 GeV need a light colour sextet and a light weak triplet. With every mass at most M_s v^k, k from the table of orders, they end at 3e11 GeV for v = 0.3 and before 1e9 GeV for v = 0.2"
+title = "Content 28, one loop with thresholds: exact fits of the forces with superpartners above 1e9 GeV need a light colour sextet and a light weak triplet; with every mass at most M_s v^k, k from the table of orders, there is none for v = 0.2"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6670", "R6740"]
-assumptions = ["a fit with chosen masses, not a prediction; two loops are not included", "for v = 0.3 the sextet and the triplet end at a few TeV", "the sextet does not couple to leptons, so by itself it does not mediate proton decay (physical argument)"]
+assumptions = ["a fit with chosen masses, not a prediction; two loops are not included", "2026-12-24: the end at 3e11 GeV first quoted for v = 0.3 is wrong. The program puts the scalars of a pair lighter than m_S at the mass of the fermion; they weigh about m_S. With that there is no fit for v = 0.3 from 1e9 GeV on (R6814)", "the sextet does not couple to leptons, so by itself it does not mediate proton decay (physical argument)", "2026-12-24: the bound M_s v^k counts vevs in units of M_s and not of 1/sqrt(alpha') (R7035)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6740_r6745_content_28_challenge", "agents/opus-5.5-high/scripts/a2cubed_28_challenge_rules.py", "agents/opus-5.5-high/data/a2cubed_28_momenta.json", "agents/opus-5.5-high/reports/a2cubed-28-challenge.md", "agents/opus-5.5-high/scripts/a2cubed_28_challenge_forces.py", "agents/opus-5.5-high/data/a2cubed_28_challenge_forces.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -22079,3 +22079,1023 @@ date = "2026-12-24"
 depends_on = ["R6454"]
 assumptions = ["F = 0 is not studied", "lattice, shift and embedding are taken from R6412; the program is separate"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6700_r6853_det192_tests", "agents/opus-5.5-high/scripts/det192_36_1527_spectrum.py", "agents/opus-5.5-high/data/det192_36_1527_model.json", "agents/opus-5.5-high/reports/local-det192-36-1527.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6630"
+title = "The Z3 x Z6 class on N(E6^4) without extra shift has 10180 + 6524 classes of shifts (h, s), that is 150336 models; the orbit sizes add up to the analytic count 28 (3^23 + 2 3^11)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6470"]
+assumptions = ["the extra shift delta and the lattice A2^3 are left out"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6630_r6783_z3xz6_class", "agents/opus-5.5-high/scripts/z3xz6_classes.py", "agents/opus-5.5-high/scripts/z3xz6_groups.py", "agents/opus-5.5-high/scripts/z3xz6_search_y.py", "agents/opus-5.5-high/scripts/z3xz6_search_check.py", "agents/opus-5.5-high/scripts/z3xz6_search_fi.py", "agents/opus-5.5-high/scripts/z3xz6_rank.py", "agents/opus-5.5-high/scripts/z3xz6_search_flat.py", "agents/opus-5.5-high/scripts/z3xz6_search_best.py", "agents/opus-5.5-high/data/z3xz6_search.json", "agents/opus-5.5-high/data/z3xz6_search_rank.jsonl", "agents/opus-5.5-high/data/z3xz6_rank_known.jsonl", "agents/opus-5.5-high/reports/z3xz6-search.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6631"
+title = "In the class of R6630 exactly eight spectra have three families, levels (2, 2, 10/3) and a hypercharge orthogonal to all hidden roots: the four known ones (A6 (0, 0), A6 (1, 2), A8, B10) and four new ones, of classes 2769 and 2790"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6630"]
+assumptions = ["complete scan by the index; the hits are rebuilt with a second program", "models whose hypercharge acts on hidden roots are in R6600"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6630_r6783_z3xz6_class", "agents/opus-5.5-high/scripts/z3xz6_classes.py", "agents/opus-5.5-high/scripts/z3xz6_groups.py", "agents/opus-5.5-high/scripts/z3xz6_search_y.py", "agents/opus-5.5-high/scripts/z3xz6_search_check.py", "agents/opus-5.5-high/scripts/z3xz6_search_fi.py", "agents/opus-5.5-high/scripts/z3xz6_rank.py", "agents/opus-5.5-high/scripts/z3xz6_search_flat.py", "agents/opus-5.5-high/scripts/z3xz6_search_best.py", "agents/opus-5.5-high/data/z3xz6_search.json", "agents/opus-5.5-high/data/z3xz6_search_rank.jsonl", "agents/opus-5.5-high/data/z3xz6_rank_known.jsonl", "agents/opus-5.5-high/reports/z3xz6-search.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6632"
+title = "Model 2790 (2, 0) has a cubic top of rank one, no cubic u d d, and an order-2 matter parity in which selection rules allow a mass for every extra pair by order 6, on a D-flat direction that leaves only hypercharge"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6631"]
+assumptions = ["allowed terms, not computed masses", "2026-12-24: the light Higgs of that top cannot be kept at every order by charges with all colour triplets massive (R6781)"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6630_r6783_z3xz6_class", "agents/opus-5.5-high/scripts/z3xz6_classes.py", "agents/opus-5.5-high/scripts/z3xz6_groups.py", "agents/opus-5.5-high/scripts/z3xz6_search_y.py", "agents/opus-5.5-high/scripts/z3xz6_search_check.py", "agents/opus-5.5-high/scripts/z3xz6_search_fi.py", "agents/opus-5.5-high/scripts/z3xz6_rank.py", "agents/opus-5.5-high/scripts/z3xz6_search_flat.py", "agents/opus-5.5-high/scripts/z3xz6_search_best.py", "agents/opus-5.5-high/data/z3xz6_search.json", "agents/opus-5.5-high/data/z3xz6_search_rank.jsonl", "agents/opus-5.5-high/data/z3xz6_rank_known.jsonl", "agents/opus-5.5-high/reports/z3xz6-search.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6633"
+title = "By criteria fixed in advance and before any vacuum test, 2790 (2, 0) ranks before A6 (1, 2) and 2790 (1, 0); A6 (1, 2) has fewer extra pairs (53 against 60) and fewer tuned masses"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6632"]
+assumptions = ["a ranking by selection rules and one-loop forces", "2026-12-24: both fail the joint test of light Higgs, heavy pairs and rank-3 Yukawa matrices by charges (R6781, R6783)"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6630_r6783_z3xz6_class", "agents/opus-5.5-high/scripts/z3xz6_classes.py", "agents/opus-5.5-high/scripts/z3xz6_groups.py", "agents/opus-5.5-high/scripts/z3xz6_search_y.py", "agents/opus-5.5-high/scripts/z3xz6_search_check.py", "agents/opus-5.5-high/scripts/z3xz6_search_fi.py", "agents/opus-5.5-high/scripts/z3xz6_rank.py", "agents/opus-5.5-high/scripts/z3xz6_search_flat.py", "agents/opus-5.5-high/scripts/z3xz6_search_best.py", "agents/opus-5.5-high/data/z3xz6_search.json", "agents/opus-5.5-high/data/z3xz6_search_rank.jsonl", "agents/opus-5.5-high/data/z3xz6_rank_known.jsonl", "agents/opus-5.5-high/reports/z3xz6-search.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6780"
+title = "Model 2790 (2, 0): exchange of the five parity-even colour triplets gives Q Q Q L without the top with a largest coefficient of 3 to 10 over M_s for vevs of 0.1 to 0.3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6632", "R6217"]
+assumptions = ["random coefficients, all parity-even fields on", "the report turns this into superpartners at 5e11 to 2e12 GeV; in content 28 the same estimate by the largest entry was about 50 times too high (R7030), so that mass is not registered here", "dimension 6 is not computed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6630_r6783_z3xz6_class", "agents/opus-5.5-high/scripts/z3xz6_2790.py", "agents/opus-5.5-high/data/z3xz6_2790.json", "agents/opus-5.5-high/reports/z3xz6-2790.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6781"
+title = "Model 2790 (2, 0): in all seven matter parities, continuous charges cannot forbid at every order the mu term of an H_u with a cubic top coupling while all six colour-triplet pairs are massive; each of the 480 pairings has an exact identity between charges"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6632"]
+assumptions = ["the identities are checked in exact fractions; the list of charges they use is numerical", "a light H_u that is a mixture stays open, and so does a protection by a discrete symmetry"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6630_r6783_z3xz6_class", "agents/opus-5.5-high/scripts/z3xz6_2790.py", "agents/opus-5.5-high/data/z3xz6_2790.json", "agents/opus-5.5-high/reports/z3xz6-2790.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6782"
+title = "Model 2790 (2, 0): both hidden SU(2) of level 2 must break; the parities with 39 and 35 even fields leave two fractional doublets and the weak triplet massless up to eight vevs"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6632"]
+assumptions = ["selection rules, random coefficients"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6630_r6783_z3xz6_class", "agents/opus-5.5-high/scripts/z3xz6_2790.py", "agents/opus-5.5-high/data/z3xz6_2790.json", "agents/opus-5.5-high/reports/z3xz6-2790.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6783"
+title = "A6 (1, 2): in all three matter parities no D-flat set protects by charges, at every order, the H_u of the cubic top with the D d, H_u L and E e pairs massive and up and down matrices of rank 3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6541"]
+assumptions = ["integer program finished as infeasible; numerical tolerances, no exact identity", "a light H_u that is a mixture is not studied"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6630_r6783_z3xz6_class", "agents/opus-5.5-high/scripts/z3xz6_2790.py", "agents/opus-5.5-high/data/z3xz6_2790.json", "agents/opus-5.5-high/reports/z3xz6-2790.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6810"
+title = "Content 28 with two-loop running and the thresholds of R6670 keeps an exact fit of the forces with all extra colour above 1e16 GeV: 1/alpha_st in [9.57, 10.35]"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6670", "R6523"]
+assumptions = ["a fit with chosen masses, not a prediction: six free masses and 1/alpha_st against three data", "two codes agree; Yukawas of the extra fields, hidden forces and three loops are left out", "the floor of 1e16 GeV is an assumption"]
+evidence = ["tests/test_a2cubed_two_loops.py", "agents/opus-5.5-high/scripts/a2cubed_two_loops.py", "agents/opus-5.5-high/scripts/a2cubed_two_loops_check.py", "agents/opus-5.5-high/scripts/a2cubed_two_loops_run.py", "agents/opus-5.5-high/data/a2cubed_two_loops.json", "agents/opus-5.5-high/data/a2cubed_two_loops_check.json", "agents/opus-5.5-high/reports/local-a2cubed-two-loops.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6811"
+title = "The fit of R6810 needs superpartners at 2.5 to 21 TeV, a weak triplet at 3e8 to 6e9 GeV, and the sextet and the d pairs at 1e16 to 2.3e16 GeV; it closes when the floor for colour rises to 1.5e16 GeV"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6810"]
+assumptions = ["a fit with chosen masses, not a prediction: six free masses and 1/alpha_st against three data", "the ends of the ranges do not hold together"]
+evidence = ["tests/test_a2cubed_two_loops.py", "agents/opus-5.5-high/scripts/a2cubed_two_loops.py", "agents/opus-5.5-high/scripts/a2cubed_two_loops_check.py", "agents/opus-5.5-high/scripts/a2cubed_two_loops_run.py", "agents/opus-5.5-high/data/a2cubed_two_loops.json", "agents/opus-5.5-high/data/a2cubed_two_loops_check.json", "agents/opus-5.5-high/reports/local-a2cubed-two-loops.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6812"
+title = "Of 1000 invented contents with the field types of content 28, 13 per cent fit the forces as well: the fit of R6810 is not special"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6810"]
+assumptions = ["the invented contents use the thresholds of content 28"]
+evidence = ["tests/test_a2cubed_two_loops.py", "agents/opus-5.5-high/scripts/a2cubed_two_loops.py", "agents/opus-5.5-high/scripts/a2cubed_two_loops_check.py", "agents/opus-5.5-high/scripts/a2cubed_two_loops_run.py", "agents/opus-5.5-high/data/a2cubed_two_loops.json", "agents/opus-5.5-high/data/a2cubed_two_loops_check.json", "agents/opus-5.5-high/reports/local-a2cubed-two-loops.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6813"
+title = "Content 28 at two loops: with superpartners above 3e4 GeV and all extra colour above 1e16 GeV there is no fit; a light sextet restores it up to 1e13 GeV"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6810"]
+assumptions = ["a fit with chosen masses, not a prediction: six free masses and 1/alpha_st against three data"]
+evidence = ["tests/test_a2cubed_two_loops.py", "agents/opus-5.5-high/scripts/a2cubed_two_loops.py", "agents/opus-5.5-high/scripts/a2cubed_two_loops_heavy.py", "agents/opus-5.5-high/data/a2cubed_two_loops_heavy.json", "agents/opus-5.5-high/reports/local-a2cubed-two-loops.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6814"
+title = "Content 28: the scalars of a pair lighter than the superpartner scale m_S weigh about m_S; with that, the fit with only the sextet and the weak triplet light ends between 3e9 and 1e10 GeV at two loops, and masses of at most M_s v^k do not fit for v = 0.3 from m_S = 1e9 GeV on"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6810", "R6740"]
+assumptions = ["corrects the upper ends first quoted in R6745, whose program puts those scalars at the mass of their fermion; at integration a separate one-loop linear program gave the same effect", "the least v for each m_S counts masses in units of M_s, not of 1/sqrt(alpha') (R7035): that table awaits a rerun; the fitted masses do not use the unit"]
+evidence = ["tests/test_a2cubed_two_loops.py", "agents/opus-5.5-high/scripts/a2cubed_two_loops.py", "agents/opus-5.5-high/scripts/a2cubed_two_loops_heavy.py", "agents/opus-5.5-high/data/a2cubed_two_loops_heavy.json", "agents/opus-5.5-high/reports/local-a2cubed-two-loops.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6815"
+title = "Contents 26 and 66 of R6522 keep exact fits of the forces at two loops"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6810"]
+assumptions = ["a fit with chosen masses, not a prediction: six free masses and 1/alpha_st against three data"]
+evidence = ["tests/test_a2cubed_two_loops.py", "agents/opus-5.5-high/scripts/a2cubed_two_loops.py", "agents/opus-5.5-high/scripts/a2cubed_two_loops_check.py", "agents/opus-5.5-high/scripts/a2cubed_two_loops_run.py", "agents/opus-5.5-high/data/a2cubed_two_loops.json", "agents/opus-5.5-high/data/a2cubed_two_loops_check.json", "agents/opus-5.5-high/reports/local-a2cubed-two-loops.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6816"
+title = "With y_t(M_s) = 2^(1/6) g_2 the measured top and Higgs masses put the superpartner scale of content 28 between 3e8 and 4e10 GeV, and between 4e7 and 2e11 GeV with all errors"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6741", "R6813"]
+assumptions = ["one code only", "all superpartners at one mass; the light H_u is the one of the cubic top"]
+evidence = ["tests/test_a2cubed_two_loops.py", "agents/opus-5.5-high/scripts/a2cubed_two_loops_higgs.py", "agents/opus-5.5-high/scripts/a2cubed_two_loops_heavy.py", "agents/opus-5.5-high/data/a2cubed_two_loops_higgs.json", "agents/opus-5.5-high/reports/local-a2cubed-two-loops.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6817"
+title = "At two loops, with superpartners up to 10 TeV, content 28 needs 10 lowered copies for an exact fit with all extra colour above 1e16 GeV (8 for a miss of 0.5), and only 2 if the sextet may weigh about 1e14 GeV"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6810"]
+assumptions = ["a fit with chosen masses, not a prediction: six free masses and 1/alpha_st against three data"]
+evidence = ["tests/test_a2cubed_two_loops.py", "agents/opus-5.5-high/scripts/a2cubed_two_loops.py", "agents/opus-5.5-high/scripts/a2cubed_two_loops_check.py", "agents/opus-5.5-high/scripts/a2cubed_two_loops_run.py", "agents/opus-5.5-high/data/a2cubed_two_loops.json", "agents/opus-5.5-high/data/a2cubed_two_loops_check.json", "agents/opus-5.5-high/reports/local-a2cubed-two-loops.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6800"
+title = "None of the other 39 readings of R6522 with the Standard Model as a separate factor passes the five fixed tests that content 28 passes (33 models and 6 further torsions)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6590", "R6523"]
+assumptions = ["the tests are contents, cubic top, D = 0, masses up to four vevs and one-loop forces with at most four chosen masses", "sets of vevs are sampled; coefficients are generic", "vev sizes were turned into GeV with M_s = 5.27e17 g_st instead of 1/sqrt(alpha') = 1.22e18 g_st (R7035), so masses from vevs are 2.4 to 2.7 times too small; the numbers await a rerun"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6800_r6859_ranking_and_force_rule", "agents/opus-5.5-high/scripts/a2cubed_rank_fields.py", "agents/opus-5.5-high/scripts/a2cubed_rank_tests.py", "agents/opus-5.5-high/scripts/a2cubed_rank_sets.py", "agents/opus-5.5-high/scripts/a2cubed_rank_contents.py", "agents/opus-5.5-high/data/a2cubed_rank.json", "agents/opus-5.5-high/reports/local-a2cubed-rank.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6801"
+title = "One-loop rule for levels (2, 2, 10/3): with weights (2, 3, -3) for colour, weak and hypercharge, d and L pairs count 0, u and e pairs -6, a Q pair +12, and an octet, a sextet pair or a weak triplet +6. If the model has none of the last four and no vector with the charges of e, u or (3, 2, 5/6) weighs less than M_s, the forces miss by at least 2.7"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = []
+assumptions = ["the condition on the vectors was missing in the first version and comes from R6857", "one loop, no string thresholds; the number uses the measured couplings and superpartners at 1 TeV or more"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6800_r6859_ranking_and_force_rule", "agents/opus-5.5-high/scripts/a2cubed_rank_tests.py", "agents/opus-5.5-high/scripts/skeptic3_forces.py", "agents/opus-5.5-high/reports/local-a2cubed-rank.md", "agents/opus-5.5-high/reports/local-skeptic-3.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6802"
+title = "Content 2 of R6522 is D-flat with mass terms for all extra pairs, but no choice of masses fits the forces: it misses by 2.7 or more at one loop"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6593", "R6801"]
+assumptions = ["content 2 has no extra vector, so the condition of R6801 holds"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6800_r6859_ranking_and_force_rule", "agents/opus-5.5-high/scripts/a2cubed_rank_two.py", "agents/opus-5.5-high/scripts/a2cubed_rank_tests.py", "agents/opus-5.5-high/data/a2cubed_rank.json", "agents/opus-5.5-high/reports/local-a2cubed-rank.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6803"
+title = "Content 5 of R6522 breaks to the Standard Model with 18 extra pairs, no sextet and no weak triplet, and fits the forces at one loop with three chosen masses"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6590"]
+assumptions = ["generic coefficients; in the 276 sets seen the H_u of the top is protected only up to four vevs", "part of the hypercharge sits in a hidden SU(2)", "vev sizes were turned into GeV with M_s = 5.27e17 g_st instead of 1/sqrt(alpha') = 1.22e18 g_st (R7035), so masses from vevs are 2.4 to 2.7 times too small; the numbers await a rerun"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6800_r6859_ranking_and_force_rule", "agents/opus-5.5-high/scripts/a2cubed_rank_fields.py", "agents/opus-5.5-high/scripts/a2cubed_rank_tests.py", "agents/opus-5.5-high/scripts/a2cubed_rank_sets.py", "agents/opus-5.5-high/scripts/a2cubed_rank_contents.py", "agents/opus-5.5-high/data/a2cubed_rank.json", "agents/opus-5.5-high/reports/local-a2cubed-rank.md", "agents/opus-5.5-high/scripts/a2cubed_rank_export.py", "agents/opus-5.5-high/data/a2cubed_rank_5.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6804"
+title = "Content 66 of R6522 needs as many chosen masses as content 28, with nine more extra pairs"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6590"]
+assumptions = ["generic coefficients that do not respect the larger group: its ranks are upper bounds", "vev sizes were turned into GeV with M_s = 5.27e17 g_st instead of 1/sqrt(alpha') = 1.22e18 g_st (R7035), so masses from vevs are 2.4 to 2.7 times too small; the numbers await a rerun"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6800_r6859_ranking_and_force_rule", "agents/opus-5.5-high/scripts/a2cubed_rank_fields.py", "agents/opus-5.5-high/scripts/a2cubed_rank_tests.py", "agents/opus-5.5-high/scripts/a2cubed_rank_sets.py", "agents/opus-5.5-high/scripts/a2cubed_rank_contents.py", "agents/opus-5.5-high/data/a2cubed_rank.json", "agents/opus-5.5-high/reports/local-a2cubed-rank.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6805"
+title = "With every extra vector at M_s, no reading of R6522 that was tested needs fewer chosen masses than content 28 under the fixed criterion"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6800", "R6803", "R6804"]
+assumptions = ["this does not show that no model is better: with a right-handed SU(2) broken at low scale several models need a single chosen mass (R6858)", "19 of the 65 readings with a larger group went through the five tests; sets of vevs are sampled", "vev sizes were turned into GeV with M_s = 5.27e17 g_st instead of 1/sqrt(alpha') = 1.22e18 g_st (R7035), so masses from vevs are 2.4 to 2.7 times too small; the numbers await a rerun"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6800_r6859_ranking_and_force_rule", "agents/opus-5.5-high/scripts/a2cubed_rank_fields.py", "agents/opus-5.5-high/scripts/a2cubed_rank_tests.py", "agents/opus-5.5-high/scripts/a2cubed_rank_sets.py", "agents/opus-5.5-high/scripts/a2cubed_rank_contents.py", "agents/opus-5.5-high/data/a2cubed_rank.json", "agents/opus-5.5-high/reports/local-a2cubed-rank.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6854"
+title = "Content 28, own exact code: the 31-vev set of R6693 has D = 0, leaves the Standard Model times one Z2, the matter parity, and its massless H_u is exactly the one of the cubic top; none of the other eight H_u admits a covector"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6590"]
+assumptions = ["exact fractions and integers; the field list is numerical", "F = 0 does not hold in that set (R6764)"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6800_r6859_ranking_and_force_rule", "agents/opus-5.5-high/scripts/skeptic3_flat.py", "agents/opus-5.5-high/data/a2cubed_check_fields.json", "agents/opus-5.5-high/data/a2cubed_flat_sets.json", "agents/opus-5.5-high/reports/local-skeptic-3.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6855"
+title = "Content 28: only 6 of the other 36 parity-even singlets can be switched on, one at a time, keeping an all-order charge certificate for that H_u; mu terms of Kaehler type are allowed by charges with 2 to 4 vevs"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6854"]
+assumptions = ["the later branch a2cubed-28-rsym finds that the six can also be on together (R6764)"]
+evidence = ["agents/opus-5.5-high/scripts/skeptic3_mu.py", "agents/opus-5.5-high/data/a2cubed_check_fields.json", "agents/opus-5.5-high/data/a2cubed_flat_sets.json", "agents/opus-5.5-high/reports/local-skeptic-3.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6856"
+title = "Content 28, same set: masses are allowed at order 5 for the sextet and 8 for the weak triplet, with rank 9, 8 and 7 for d, L and e; coefficients tied by the hidden SU(2) do not lower any rank"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6854"]
+assumptions = ["exact ranks over a finite field; that the coefficients of orders 5 and 8 are not zero is not shown"]
+evidence = ["agents/opus-5.5-high/scripts/skeptic3_masses.py", "agents/opus-5.5-high/data/a2cubed_flat_sets.json", "agents/opus-5.5-high/reports/local-skeptic-3.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6857"
+title = "The force rule with weights (2, 3, -3) needs k_Y = (2 k_3 + 3 k_2)/3 and no vector with the charges of e, u or (3, 2, 5/6) below M_s, because a massive vector multiplet counts -2 times its pair; then the least miss is 2.7 with superpartners at 1 TeV and grows with their mass"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = []
+assumptions = ["one loop; the numbers use the measured couplings"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6800_r6859_ranking_and_force_rule", "agents/opus-5.5-high/scripts/skeptic3_forces.py", "agents/opus-5.5-high/reports/local-skeptic-3.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6858"
+title = "Several models of R6522 with a right-handed SU(2) keep it unbroken on a D-flat set with the Fayet-Iliopoulos term cancelled; with its breaking scale as the only chosen mass the forces fit at one loop (0:2:1, 15 extra pairs, vector near 2e10 GeV)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6857", "R6590"]
+assumptions = ["necessary conditions only: Cartan D-terms by linear program, no protected H_u, no top in those sets, no F = 0, no proton", "what fixes the small vev is not shown"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6800_r6859_ranking_and_force_rule", "agents/opus-5.5-high/scripts/skeptic3_forces.py", "agents/opus-5.5-high/scripts/skeptic3_right.py", "agents/opus-5.5-high/scripts/skeptic3_sample.py", "agents/opus-5.5-high/data/a2cubed_rank.json", "agents/opus-5.5-high/reports/local-skeptic-3.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6859"
+title = "Contents 847A0ABC2637, D6119D648693 and B5D572C08D8E of R6665 hold with a second engine: N = 1, three net families, integral charges, Green-Schwarz exact and the same extra pairs"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6665"]
+assumptions = ["tachyons are not looked at in this check"]
+evidence = ["agents/opus-5.5-high/scripts/skeptic3_wide.py", "agents/opus-5.5-high/data/a2cubed_wide.json", "agents/opus-5.5-high/reports/local-skeptic-3.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6660"
+title = "Class of R6521 on the lattices with right part A2^3: exact number of (h, s) classes with a level-2 colour and weak frame in cases 10, 14, 15, 16, 18, 21 and 22; about 3e9 classes in the 15 cases with frames"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6662"]
+assumptions = ["upper bound on different models: automorphisms that exchange blocks are not used", "case 6 was cut at 286589 classes and the other cases are samples"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6660_r6666_wide_search", "agents/opus-5.5-high/scripts/a2cubed_wide_blocks.py", "agents/opus-5.5-high/scripts/a2cubed_wide_filters.py", "agents/opus-5.5-high/scripts/a2cubed_wide_list.py", "agents/opus-5.5-high/scripts/verify_a2cubed_wide.py", "agents/opus-5.5-high/scripts/a2cubed_wide_index.cs", "agents/opus-5.5-high/data/a2cubed_wide.json", "agents/opus-5.5-high/reports/local-a2cubed-wide.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6661"
+title = "In the class of R6660, s -> -s changes the model unless the left lattice has an automorphism that exchanges the glue classes r1 and r2 (48 of 72 trials change); the other three symmetries used leave the spectra equal in 72 of 72"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6521"]
+assumptions = ["random trials"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6660_r6666_wide_search", "agents/opus-5.5-high/scripts/a2cubed_wide_blocks.py", "agents/opus-5.5-high/scripts/a2cubed_wide_filters.py", "agents/opus-5.5-high/scripts/a2cubed_wide_list.py", "agents/opus-5.5-high/scripts/verify_a2cubed_wide.py", "agents/opus-5.5-high/scripts/a2cubed_wide_index.cs", "agents/opus-5.5-high/data/a2cubed_wide.json", "agents/opus-5.5-high/reports/local-a2cubed-wide.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6662"
+title = "15 of the 23 (lattice, involution) cases of R6520 carry a (2, 2, 10/3) frame outside SU(5), not 17"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6520"]
+assumptions = ["the stored table of the first task, a2cubed_lattices.json, already gives 15"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6660_r6666_wide_search", "agents/opus-5.5-high/scripts/a2cubed_wide_blocks.py", "agents/opus-5.5-high/scripts/a2cubed_wide_filters.py", "agents/opus-5.5-high/scripts/a2cubed_wide_list.py", "agents/opus-5.5-high/scripts/verify_a2cubed_wide.py", "agents/opus-5.5-high/scripts/a2cubed_wide_index.cs", "agents/opus-5.5-high/data/a2cubed_wide.json", "agents/opus-5.5-high/reports/local-a2cubed-wide.md", "agents/opus-5.5-high/data/a2cubed_lattices.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6663"
+title = "Class of R6660: 39998 of the 762660 models seen have three families outside SU(5); the frequency falls with the number, and three is not preferred"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6660"]
+assumptions = ["mixes complete cases and samples: a shape, not a frequency of the class"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6660_r6666_wide_search", "agents/opus-5.5-high/scripts/a2cubed_wide_blocks.py", "agents/opus-5.5-high/scripts/a2cubed_wide_filters.py", "agents/opus-5.5-high/scripts/a2cubed_wide_list.py", "agents/opus-5.5-high/scripts/verify_a2cubed_wide.py", "agents/opus-5.5-high/scripts/a2cubed_wide_index.cs", "agents/opus-5.5-high/data/a2cubed_wide.json", "agents/opus-5.5-high/reports/local-a2cubed-wide.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6664"
+title = "Class of R6660, case 22: three-family models with 11 extra pairs (5 d, 5 L, 1 e) besides one Higgs pair; the 78 models of R6522 have 16 or more"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6660"]
+assumptions = ["by R6801 its forces need a light extra vector"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6660_r6666_wide_search", "agents/opus-5.5-high/scripts/a2cubed_wide_blocks.py", "agents/opus-5.5-high/scripts/a2cubed_wide_filters.py", "agents/opus-5.5-high/scripts/a2cubed_wide_list.py", "agents/opus-5.5-high/scripts/verify_a2cubed_wide.py", "agents/opus-5.5-high/scripts/a2cubed_wide_index.cs", "agents/opus-5.5-high/data/a2cubed_wide.json", "agents/opus-5.5-high/reports/local-a2cubed-wide.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6665"
+title = "Class of R6660: 91 contents with at most 18 extra pairs pass three filters: D = 0 possible, a cubic top of rank 1, and a hidden group that would confine if its paired matter gets a mass"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6660"]
+assumptions = ["filters, not vacua: allowed couplings are taken as non-zero, D = 0 only in the Cartan", "55 of the 91 stay open after the force rule of R6801; two more of the closed ones, 847A0ABC2637 and 116F192282FE, come back if their right-handed vector is light (R6858)"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6660_r6666_wide_search", "agents/opus-5.5-high/scripts/a2cubed_wide_blocks.py", "agents/opus-5.5-high/scripts/a2cubed_wide_filters.py", "agents/opus-5.5-high/scripts/a2cubed_wide_list.py", "agents/opus-5.5-high/scripts/verify_a2cubed_wide.py", "agents/opus-5.5-high/scripts/a2cubed_wide_index.cs", "agents/opus-5.5-high/data/a2cubed_wide.json", "agents/opus-5.5-high/reports/local-a2cubed-wide.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6666"
+title = "Models 07068F5DE5B3 and 847A0ABC2637 of R6665 agree charge by charge in three programs"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6665"]
+assumptions = ["same model ID, separate algebra"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6660_r6666_wide_search", "agents/opus-5.5-high/scripts/a2cubed_wide_blocks.py", "agents/opus-5.5-high/scripts/a2cubed_wide_filters.py", "agents/opus-5.5-high/scripts/a2cubed_wide_list.py", "agents/opus-5.5-high/scripts/verify_a2cubed_wide.py", "agents/opus-5.5-high/scripts/a2cubed_wide_index.cs", "agents/opus-5.5-high/data/a2cubed_wide.json", "agents/opus-5.5-high/reports/local-a2cubed-wide.md", "agents/opus-5.5-high/scripts/a2cubed_wide_confirm.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6650"
+title = "Z2 x Z6-II with the exchange at rest on the right: the twelve sectors are consistent if d^2, 3 h^2 and 6 d.h are integers, with two torsions; if the shift d of the exchange lies in the projection of the lattice, the N = 4 quotient has left rank 22 and its level 2 is not real"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = []
+assumptions = ["derived by hand; the engine sees the same"]
+evidence = ["tests/test_z6ii_rest.py", "agents/opus-5.5-high/scripts/z6ii_rest_shifts.py", "agents/opus-5.5-high/scripts/z6ii_rest_index.py", "agents/opus-5.5-high/reports/local-z6ii-rest.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6651"
+title = "The class of R6650 has N = 1 models without tachyons at levels (2, 2, 10/3), outside SU(5), with exactly three complete net families and integral charges: 18 contents in a seeded sample of 22000 models"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6650"]
+assumptions = ["a sample, not a complete list; index and engine share an author", "R6880 and R6881 check nine of the contents with separate code"]
+evidence = ["tests/test_z6ii_rest.py", "agents/opus-5.5-high/scripts/z6ii_rest_index.py", "agents/opus-5.5-high/scripts/z6ii_rest_engine.py", "agents/opus-5.5-high/scripts/z6ii_rest_scan.py", "agents/opus-5.5-high/scripts/z6ii_rest_hits.py", "agents/opus-5.5-high/scripts/z6ii_rest_define.py", "agents/opus-5.5-high/data/z6ii_rest_models.json", "agents/opus-5.5-high/data/z6ii_rest_definitions.json", "agents/opus-5.5-high/data/z6ii_rest_scan_log.txt", "agents/opus-5.5-high/reports/local-z6ii-rest.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6652"
+title = "Nine of the 18 contents of R6651 allow a cubic Q u^c H_u by all charges, sectors and H-momentum; in the other nine no triple is neutral"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6651"]
+assumptions = ["an allowed coupling is not a computed one"]
+evidence = ["agents/opus-5.5-high/scripts/z6ii_rest_top.py", "agents/opus-5.5-high/data/z6ii_rest_top.txt", "agents/opus-5.5-high/reports/local-z6ii-rest.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6653"
+title = "In the class of R6650, if half of the hypercharge vector F of the frame is a root of the N = 4 quotient by the exchange, every such model outside SU(5) has a vector-like pair (3, 2, -5/6) from the untwisted sector"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6650"]
+assumptions = ["derived by hand and seen in the 18 contents", "F/2 is a root in 277 of 1010 frames sampled, so this is not a property of the whole class"]
+evidence = ["tests/test_z6ii_rest.py", "agents/opus-5.5-high/scripts/z6ii_rest_pair.py", "agents/opus-5.5-high/reports/local-z6ii-rest.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6654"
+title = "In 10000 models of that class odd numbers of complete families outside SU(5) occur only when F/2 is a root (489 of 489); otherwise the number is even (753 of 753)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6653"]
+assumptions = ["the condition that carries over to other classes is the presence of the (3, 2, -5/6) pair, not that F/2 is a root (R6930, R6934)", "samples, no proof"]
+evidence = ["agents/opus-5.5-high/scripts/z6ii_rest_scan.py", "agents/opus-5.5-high/scripts/z6ii_rest_pair.py", "agents/opus-5.5-high/data/z6ii_rest_scan_log.txt", "agents/opus-5.5-high/reports/local-z6ii-rest.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6655"
+title = "The 18 contents of R6651 have level 2 with a 180-degree right twist and a proper order-2 shift of the exchange, and none has a massless colour octet: a second example, with two generators, that the cyclic rule of R6173 does not extend"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6651"]
+assumptions = ["replaces the Z2 x Z6-II example first given in R6421, whose exchange had no shift of its own"]
+evidence = ["tests/test_z6ii_rest.py", "agents/opus-5.5-high/data/z6ii_rest_models.json", "agents/opus-5.5-high/reports/local-z6ii-rest.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6880"
+title = "Independent check: content 3 of R6651 is modular invariant, N = 1, free of tachyons and anomalies, of true rank 14, with exactly three net families, levels (2, 2, 10/3), integral charges at every mass level and SU(3) x SU(2) as separate factors"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6650"]
+assumptions = ["lattice, twists and shifts are taken from R6651; the program is separate"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6880_r6884_z6ii_check", "agents/opus-5.5-high/scripts/z6ii_check_engine.py", "agents/opus-5.5-high/data/z6ii_check_definitions.json", "agents/opus-5.5-high/reports/local-z6ii-check.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6881"
+title = "The same checks hold for contents 5, 6, 7, 8, 9, 11, 12 and 16 of R6651; only in 16 is the Standard Model a separate factor"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6880"]
+assumptions = ["lattice, twists and shifts are taken from R6651"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6880_r6884_z6ii_check", "agents/opus-5.5-high/scripts/z6ii_check_engine.py", "agents/opus-5.5-high/data/z6ii_check_definitions.json", "agents/opus-5.5-high/reports/local-z6ii-check.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6882"
+title = "In those nine contents the cubic Q u^c H_u exists, and each H_u component gives two heavy up-type families before the extra pairs get their mass"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6880", "R6881"]
+assumptions = ["the size of the coupling is not computed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6880_r6884_z6ii_check", "agents/opus-5.5-high/scripts/z6ii_check_engine.py", "agents/opus-5.5-high/data/z6ii_check_definitions.json", "agents/opus-5.5-high/reports/local-z6ii-check.md", "agents/opus-5.5-high/scripts/z6ii_check_top.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6883"
+title = "Content 3 of R6651: vevs of massless fields cannot break its hidden SU(4) below SU(2); exact D-flat points leave the Standard Model times that pure SU(2). In 258 sets none keeps one light H_u with one heavy family and gives a mass to every extra pair"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6880"]
+assumptions = ["F = 0 is not studied; the 258 sets are a sample"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6880_r6884_z6ii_check", "agents/opus-5.5-high/scripts/z6ii_check_engine.py", "agents/opus-5.5-high/data/z6ii_check_definitions.json", "agents/opus-5.5-high/reports/local-z6ii-check.md", "agents/opus-5.5-high/scripts/z6ii_check_flat.py", "agents/opus-5.5-high/scripts/z6ii_check_higgs.py", "agents/opus-5.5-high/data/z6ii_check_flat.json", "agents/opus-5.5-high/data/z6ii_check_higgs.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6884"
+title = "One-loop forces of content 3 of R6651 can be fitted but not predicted: ten chosen copies with all colour above 1e16 GeV; pairs (3, 2, -5/6) always worsen the fit"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6880", "R6801"]
+assumptions = ["a fit with chosen masses, not a prediction", "masses c M_s v^k miss by 4.3 or more, in units of M_s (R7035)"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6880_r6884_z6ii_check", "agents/opus-5.5-high/scripts/z6ii_check_engine.py", "agents/opus-5.5-high/data/z6ii_check_definitions.json", "agents/opus-5.5-high/reports/local-z6ii-check.md", "agents/opus-5.5-high/scripts/z6ii_check_forces.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6840"
+title = "At least 25 of the 77 models of R6522 other than content 28 have an exact D-flat point whose discrete symmetry forbids u d d, Q Q Q L and u u d e at every order, exchange of heavy colour triplets included"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6590"]
+assumptions = ["the ranks of the Yukawa matrices are in doubt and are not part of this result: the program took any massless doublet as H_d and counted rounding noise (R7073); a recount is running", "the models were chosen because the phases of the symmetry leave room for Yukawa matrices of rank 3 and for masses of all extra pairs; that is a condition on charges, not a computed rank", "only content 51 has a second code (R7070, R7071)", "one author; exact integers and fractions on a numerical field list", "F = 0 is not studied: these are D-flat points, not vacua", "complete for orders 2 and 3; order 4 in 47 models"]
+evidence = ["tests/test_a2cubed_proton_sym.py", "agents/opus-5.5-high/scripts/a2cubed_proton_sym.py", "agents/opus-5.5-high/scripts/a2cubed_proton_vacuum.py", "agents/opus-5.5-high/scripts/a2cubed_proton_check.py", "agents/opus-5.5-high/data/a2cubed_proton_scan.jsonl", "agents/opus-5.5-high/data/a2cubed_proton_vacua.jsonl", "agents/opus-5.5-high/reports/local-a2cubed-proton.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6841"
+title = "In twelve of them the symmetry forbids all six operators of dimension 4 and 5; at order 3 it is exp[2 pi i (B + L - 2Y)/3], which also forbids L L H_u H_u, so light neutrinos would have Dirac masses only"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6840"]
+assumptions = ["the ranks of the Yukawa matrices are in doubt (R7073) and are not part of this result", "F = 0 is not studied: these are D-flat points, not vacua", "operators of higher dimension such as d d d L H_d stay allowed"]
+evidence = ["tests/test_a2cubed_proton_sym.py", "agents/opus-5.5-high/scripts/a2cubed_proton_sym.py", "agents/opus-5.5-high/scripts/a2cubed_proton_vacuum.py", "agents/opus-5.5-high/scripts/a2cubed_proton_check.py", "agents/opus-5.5-high/data/a2cubed_proton_scan.jsonl", "agents/opus-5.5-high/data/a2cubed_proton_vacua.jsonl", "agents/opus-5.5-high/reports/local-a2cubed-proton.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6842"
+title = "Content 51 of R6522 has a D-flat set of 39 vevs with that symmetry of order 3, only SU(3) x SU(2) x U(1)_Y besides it, all extra pairs massive with at most six vevs, and one heavy up-type family at cubic order"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6841"]
+assumptions = ["second code: the symmetry, D = 0, the group, the cubic coupling and the masses of the pairs hold (R7070, R7072); the ranks (2, 3, 3) of the report are wrong, they are (2, 0, 2) with six vevs (R7073)", "bottom and tau come out too light and the Dirac neutrinos too heavy in this set (R7073, R7075)", "F = 0 is not studied: these are D-flat points, not vacua", "generic coefficients; one author", "the charges allow the mu term from seven vevs on; its effective order in this set is 9 (R7074)", "forces not computed: it has no Q pair, octet or sextet, and two weak triplets"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6840_r6845_content_51", "tests/test_a2cubed_proton_sym.py", "agents/opus-5.5-high/scripts/a2cubed_proton_sym.py", "agents/opus-5.5-high/scripts/a2cubed_proton_vacuum.py", "agents/opus-5.5-high/scripts/a2cubed_proton_check.py", "agents/opus-5.5-high/data/a2cubed_proton_scan.jsonl", "agents/opus-5.5-high/data/a2cubed_proton_vacua.jsonl", "agents/opus-5.5-high/reports/local-a2cubed-proton.md", "agents/opus-5.5-high/scripts/a2cubed_proton_thin.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6843"
+title = "Contents 16 and 18 of R6522 have a D-flat Z4 that forbids the six operators and allows L L H_u H_u for two families"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6840"]
+assumptions = ["the ranks of the Yukawa matrices are in doubt and are not part of this result: the program took any massless doublet as H_d and counted rounding noise (R7073); a recount is running", "F = 0 is not studied: these are D-flat points, not vacua"]
+evidence = ["tests/test_a2cubed_proton_sym.py", "agents/opus-5.5-high/scripts/a2cubed_proton_sym.py", "agents/opus-5.5-high/scripts/a2cubed_proton_vacuum.py", "agents/opus-5.5-high/scripts/a2cubed_proton_check.py", "agents/opus-5.5-high/data/a2cubed_proton_scan.jsonl", "agents/opus-5.5-high/data/a2cubed_proton_vacua.jsonl", "agents/opus-5.5-high/reports/local-a2cubed-proton.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6844"
+title = "Content 27 of R6522 has a D-flat set of 30 vevs with baryon triality, all extra pairs massive and one heavy up-type family at cubic order"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6840"]
+assumptions = ["the ranks of the Yukawa matrices are in doubt and are not part of this result: the program took any massless doublet as H_d and counted rounding noise (R7073); a recount is running", "F = 0 is not studied: these are D-flat points, not vacua", "lepton number may be violated; generic coefficients"]
+evidence = ["tests/test_a2cubed_proton_sym.py", "agents/opus-5.5-high/scripts/a2cubed_proton_sym.py", "agents/opus-5.5-high/scripts/a2cubed_proton_vacuum.py", "agents/opus-5.5-high/scripts/a2cubed_proton_check.py", "agents/opus-5.5-high/data/a2cubed_proton_scan.jsonl", "agents/opus-5.5-high/data/a2cubed_proton_vacua.jsonl", "agents/opus-5.5-high/reports/local-a2cubed-proton.md", "agents/opus-5.5-high/scripts/a2cubed_proton_thin.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6845"
+title = "No symmetry of order 2 forbids u d d, Q Q Q L and u u d e together in any of the 77 models"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6840"]
+assumptions = ["complete at order 2, with D = 0 in the Cartan, rank-3 Yukawa matrices and masses for the extra pairs"]
+evidence = ["tests/test_a2cubed_proton_sym.py", "agents/opus-5.5-high/scripts/a2cubed_proton_sym.py", "agents/opus-5.5-high/scripts/a2cubed_proton_vacuum.py", "agents/opus-5.5-high/scripts/a2cubed_proton_check.py", "agents/opus-5.5-high/data/a2cubed_proton_scan.jsonl", "agents/opus-5.5-high/data/a2cubed_proton_vacua.jsonl", "agents/opus-5.5-high/reports/local-a2cubed-proton.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6720"
+title = "Content 28 has 217 cubic terms of the superpotential, 89 among multiplets, all non-zero, and exactly one of them is Q u^c H_u"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6590"]
+assumptions = ["the same program gives the 470 known terms of A6 with their values"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6720_r6727_content_28_vacuum", "agents/opus-5.5-high/scripts/a2cubed_rules.py", "agents/opus-5.5-high/scripts/a2cubed_couplings.py", "agents/opus-5.5-high/data/a2cubed_28_couplings.json", "agents/opus-5.5-high/reports/a2cubed-28.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6721"
+title = "At the string scale y_t = 2^(1/6) g in content 28, in agreement with R6741, and y_t = 2^(-1/6) g in content 2 of R6522"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6822"]
+assumptions = ["given the momenta of the fields, whose list is numerical", "tree level; the light H_u is the one of the coupling"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6720_r6727_content_28_vacuum", "agents/opus-5.5-high/scripts/a2cubed_rules.py", "agents/opus-5.5-high/scripts/a2cubed_couplings.py", "agents/opus-5.5-high/data/a2cubed_28_couplings.json", "agents/opus-5.5-high/reports/a2cubed-28.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6722"
+title = "Content 28 with all 99 neutral fields on: every extra pair can get a mass, at order 3 for colour triplets, doublets, charged singlets and the sextet and at order 5 for the weak triplet"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6720"]
+assumptions = ["orders are lower bounds; agrees with R6692"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6720_r6727_content_28_vacuum", "agents/opus-5.5-high/scripts/a2cubed_orders.py", "agents/opus-5.5-high/scripts/a2cubed_symmetries.py", "agents/opus-5.5-high/scripts/a2cubed_inside.py", "agents/opus-5.5-high/data/a2cubed_28_orders.json", "agents/opus-5.5-high/data/a2cubed_28_symmetries.json", "agents/opus-5.5-high/reports/a2cubed-28.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6723"
+title = "Of the 378 symmetries of order 2 that content 28 can keep, exactly one forbids u d d, Q L d, L L e and L H_u with Yukawa matrices of rank 3; it does not forbid Q Q Q L or u u d e"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6720"]
+assumptions = ["second program for R6742"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6720_r6727_content_28_vacuum", "agents/opus-5.5-high/scripts/a2cubed_orders.py", "agents/opus-5.5-high/scripts/a2cubed_symmetries.py", "agents/opus-5.5-high/scripts/a2cubed_inside.py", "agents/opus-5.5-high/data/a2cubed_28_orders.json", "agents/opus-5.5-high/data/a2cubed_28_symmetries.json", "agents/opus-5.5-high/reports/a2cubed-28.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6724"
+title = "Use of a known criterion in the search for vacua: F equations with generic coefficients have a solution with all vevs non-zero exactly when their ratios of terms have generic rank equal to the number of equations"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = []
+assumptions = ["the criterion is known mathematics of generic Laurent systems; counting equations against free vevs is not enough"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6720_r6727_content_28_vacuum", "agents/opus-5.5-high/scripts/a2cubed_anneal.py", "agents/opus-5.5-high/scripts/a2cubed_solve.py", "agents/opus-5.5-high/scripts/a2cubed_statistics.py", "agents/opus-5.5-high/scripts/a2cubed_export.py", "agents/opus-5.5-high/data/a2cubed_28_sets.json", "agents/opus-5.5-high/data/a2cubed_28_statistics.json", "agents/opus-5.5-high/data/a2cubed_28_vacuum.json", "agents/opus-5.5-high/reports/a2cubed-28.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6725"
+title = "Content 28 has an approximate vacuum of 29 vevs: D = 0 with the Fayet-Iliopoulos term and F = 0 for all terms of W up to degree 6, in 40 of 40 draws; only hypercharge and the matter parity survive, the light H_u is the one of the cubic top, and all extra pairs get a mass within seven vevs"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6720", "R6723"]
+assumptions = ["coefficients above cubic order are random, of modulus 0.5 to 1.5; a zero or a relation among them would change the numbers", "it fails at degree 7: three F equations have a single term of six vevs", "only 10 of the 40 draws have every vev below 0.3", "scalar exchange of one colour triplet rules it out for the proton (R7031)"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6720_r6727_content_28_vacuum", "agents/opus-5.5-high/scripts/a2cubed_anneal.py", "agents/opus-5.5-high/scripts/a2cubed_solve.py", "agents/opus-5.5-high/scripts/a2cubed_statistics.py", "agents/opus-5.5-high/scripts/a2cubed_export.py", "agents/opus-5.5-high/data/a2cubed_28_sets.json", "agents/opus-5.5-high/data/a2cubed_28_statistics.json", "agents/opus-5.5-high/data/a2cubed_28_vacuum.json", "agents/opus-5.5-high/reports/a2cubed-28.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6726"
+title = "In the vacuum of R6725 exchange of the parity-even colour triplets gives Q Q Q L with a largest entry over families of 2 to 18 over M_s"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6725"]
+assumptions = ["coefficients above cubic order are random, of modulus 0.5 to 1.5; a zero or a relation among them would change the numbers", "the superpartner mass near 1e12 GeV first read from it is wrong: with light mass eigenstates dimension 5 asks for 2e10 GeV (R7030)"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6720_r6727_content_28_vacuum", "agents/opus-5.5-high/scripts/a2cubed_anneal.py", "agents/opus-5.5-high/scripts/a2cubed_solve.py", "agents/opus-5.5-high/scripts/a2cubed_statistics.py", "agents/opus-5.5-high/scripts/a2cubed_export.py", "agents/opus-5.5-high/data/a2cubed_28_sets.json", "agents/opus-5.5-high/data/a2cubed_28_statistics.json", "agents/opus-5.5-high/data/a2cubed_28_vacuum.json", "agents/opus-5.5-high/reports/a2cubed-28.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6727"
+title = "In the vacuum of R6725 the family masses come out wrong: the bottom Yukawa is almost as large as that of the top, the tau one about 400 times smaller, and the down quark is nearly massless"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6725"]
+assumptions = ["coefficients above cubic order are random, of modulus 0.5 to 1.5; a zero or a relation among them would change the numbers"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6720_r6727_content_28_vacuum", "agents/opus-5.5-high/scripts/a2cubed_anneal.py", "agents/opus-5.5-high/scripts/a2cubed_solve.py", "agents/opus-5.5-high/scripts/a2cubed_statistics.py", "agents/opus-5.5-high/scripts/a2cubed_export.py", "agents/opus-5.5-high/data/a2cubed_28_sets.json", "agents/opus-5.5-high/data/a2cubed_28_statistics.json", "agents/opus-5.5-high/data/a2cubed_28_vacuum.json", "agents/opus-5.5-high/reports/a2cubed-28.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6760"
+title = "In content 28 no exact R symmetry of any order is compatible with the matter parity, heavy d, e and L pairs and Yukawa matrices of rank 3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6723"]
+assumptions = ["all 354294 R symmetries of order 3 scanned; higher orders follow from the structure of the group"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6760_r7035_content_28_proton", "agents/opus-5.5-high/scripts/a2cubed_28_rsym.py", "agents/opus-5.5-high/scripts/a2cubed_28_rsym_discrete.py", "agents/opus-5.5-high/data/a2cubed_28_rsym_discrete.json", "agents/opus-5.5-high/reports/a2cubed-28-rsym.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6761"
+title = "Content 28 without the matter parity: every exact R symmetry of order 3 with Yukawa matrices of rank 3, mu forbidden and a cubic top allows proton decay of dimension 4"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6720"]
+assumptions = ["order 3 only; higher orders do not follow here"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6760_r7035_content_28_proton", "agents/opus-5.5-high/scripts/a2cubed_28_rsym.py", "agents/opus-5.5-high/scripts/a2cubed_28_rsym_discrete.py", "agents/opus-5.5-high/data/a2cubed_28_rsym_discrete.json", "agents/opus-5.5-high/reports/a2cubed-28-rsym.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6762"
+title = "The numbers of oscillators in a term of the superpotential are never negative; so they give one-sided R charges that forbid terms at every order although the vevs break them"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = []
+assumptions = ["the rule of the odd momenta, which may forbid more terms, is not covered", "no contradiction in 200 random sets"]
+evidence = ["agents/opus-5.5-high/scripts/a2cubed_28_rsym.py", "agents/opus-5.5-high/reports/a2cubed-28-rsym.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6763"
+title = "Content 28 has D-flat sets with W = 0 at every order and the F equations that were found solved, with the cubic-top H_u light, but with several extra pairs massless"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6762", "R6720"]
+assumptions = ["coefficients above cubic order are random, of modulus 0.5 to 1.5; a zero or a relation among them would change the numbers", "further F equations may appear at higher order"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6760_r7035_content_28_proton", "agents/opus-5.5-high/scripts/a2cubed_28_rsym_inside.py", "agents/opus-5.5-high/scripts/a2cubed_28_rsym_vacuum.py", "agents/opus-5.5-high/scripts/a2cubed_28_rsym_inspect.py", "agents/opus-5.5-high/data/a2cubed_28_rsym_vacua.json", "agents/opus-5.5-high/reports/a2cubed-28-rsym.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6764"
+title = "The set of R6693 cannot be made F-flat to degree 7 inside its own protection with more than 14 of its 24 extra pairs massive"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6693"]
+assumptions = ["proven optimum over all subsets of its 31 vevs and the six that can be added; masses up to six vevs"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6760_r7035_content_28_proton", "agents/opus-5.5-high/scripts/a2cubed_28_rsym_repair.py", "agents/opus-5.5-high/data/a2cubed_28_rsym_repair.json", "agents/opus-5.5-high/reports/a2cubed-28-rsym.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6765"
+title = "Content 28 with no F term and no mass of the cubic-top H_u up to six vevs: at most 15 of the 17 rows of colour triplets and charged singlets get a mass, and at most 14 if a one-sided R charge also forbids W at every order"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6762", "R6720"]
+assumptions = ["finished integer programs; stronger than F = 0, which may also hold by cancellation"]
+evidence = ["agents/opus-5.5-high/scripts/a2cubed_28_rsym_inside.py", "agents/opus-5.5-high/reports/a2cubed-28-rsym.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6766"
+title = "S20, a D-flat set of 20 vevs of content 28, lowers Q Q Q L among light fields to 1e-3 over M_s or less, with 7 of 7 e pairs and 8 of 9 d pairs massive"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6720"]
+assumptions = ["coefficients above cubic order are random, of modulus 0.5 to 1.5; a zero or a relation among them would change the numbers", "not a vacuum: five F equations have a single term, of 7 to 9 vevs", "one d pair, five doublets and the up quark stay massless", "its report uses masses up to nine vevs and gives 3e-4 to 3e-3; up to eight vevs the same program gives 5e-6 to 6e-5, as R7033: the ninth order matters"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6760_r7035_content_28_proton", "agents/opus-5.5-high/scripts/a2cubed_28_rsym_proton.py", "agents/opus-5.5-high/data/a2cubed_28_rsym_vacua.json", "agents/opus-5.5-high/reports/a2cubed-28-rsym.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7030"
+title = "In the vacuum of R6725, dimension-5 proton decay computed with light mass eigenstates asks for superpartners above 2e10 GeV (median of 200 draws; 3e9 GeV in the best tenth), not 1e12 GeV"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6725", "R7035"]
+assumptions = ["coefficients above cubic order are random, of modulus 0.5 to 1.5; a zero or a relation among them would change the numbers", "superpartners at one mass and squarks degenerate; hadron elements and limits from the literature cited in the report", "the family masses of that vacuum are wrong, so measured masses and mixings are put in"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6760_r7035_content_28_proton", "agents/opus-5.5-high/scripts/a2cubed_28_qqql.py", "agents/opus-5.5-high/scripts/a2cubed_28_qqql_terms.py", "agents/opus-5.5-high/scripts/a2cubed_28_qqql_checks.py", "agents/opus-5.5-high/data/a2cubed_28_qqql.json", "agents/opus-5.5-high/data/a2cubed_28_qqql_checks.json", "agents/opus-5.5-high/reports/a2cubed-28-qqql.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7031"
+title = "In the vacuum of R6725, scalar exchange of one pair of parity-even colour triplets near 1e12 GeV breaks the proton limit in 98 per cent of the draws for every superpartner mass up to 2e11 GeV; the pair would have to be about 75 times heavier"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6725", "R7032"]
+assumptions = ["coefficients above cubic order are random, of modulus 0.5 to 1.5; a zero or a relation among them would change the numbers", "with the most favourable naming of the families 46 per cent of the draws pass", "rules out this vacuum, not content 28"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6760_r7035_content_28_proton", "agents/opus-5.5-high/scripts/a2cubed_28_qqql.py", "agents/opus-5.5-high/scripts/a2cubed_28_qqql_terms.py", "agents/opus-5.5-high/scripts/a2cubed_28_qqql_checks.py", "agents/opus-5.5-high/data/a2cubed_28_qqql.json", "agents/opus-5.5-high/data/a2cubed_28_qqql_checks.json", "agents/opus-5.5-high/reports/a2cubed-28-qqql.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7032"
+title = "A colour triplet whose scalar couples with y1 to Q Q and y2 to u e of the first family must weigh at least 7e15 GeV times sqrt(y1 y2)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = []
+assumptions = ["tree-level exchange of dimension 6; hadron elements and limits from the literature cited in the report"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6760_r7035_content_28_proton", "agents/opus-5.5-high/scripts/a2cubed_28_qqql.py", "agents/opus-5.5-high/scripts/a2cubed_28_qqql_terms.py", "agents/opus-5.5-high/scripts/a2cubed_28_qqql_checks.py", "agents/opus-5.5-high/data/a2cubed_28_qqql.json", "agents/opus-5.5-high/data/a2cubed_28_qqql_checks.json", "agents/opus-5.5-high/reports/a2cubed-28-qqql.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7033"
+title = "The set S20 of R6766, with triplet masses up to eight vevs, passes dimension 5 with superpartners above 3e6 GeV and dimension 6 with a margin of 200 in mass; with masses up to nine vevs it asks for 2e7 GeV and passes dimension 6 in only about 60 per cent of the draws"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6766", "R7032"]
+assumptions = ["the nine-vev figures were found at integration: the same programs with order 9 instead of 8, 60 draws, superpartners at 1e10 to 2e11 GeV; so the margin of the report depends on where the masses are cut", "coefficients above cubic order are random, of modulus 0.5 to 1.5; a zero or a relation among them would change the numbers", "superpartners at one mass and squarks degenerate; hadron elements and limits from the literature cited in the report", "S20 is not a finished vacuum; the scalar of its massless pair is taken at the superpartner mass"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6760_r7035_content_28_proton", "agents/opus-5.5-high/scripts/a2cubed_28_qqql.py", "agents/opus-5.5-high/scripts/a2cubed_28_qqql_terms.py", "agents/opus-5.5-high/scripts/a2cubed_28_qqql_checks.py", "agents/opus-5.5-high/data/a2cubed_28_qqql.json", "agents/opus-5.5-high/data/a2cubed_28_qqql_checks.json", "agents/opus-5.5-high/reports/a2cubed-28-qqql.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7034"
+title = "A fast proton score for a vacuum of content 28: log10 of the least superpartner mass from dimension 5, to be at most 10, and log10 of the missing factor in the triplet mass from dimension 6, to be at most 0"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R7030", "R7031"]
+assumptions = ["superpartners at one mass and squarks degenerate; hadron elements and limits from the literature cited in the report"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6760_r7035_content_28_proton", "agents/opus-5.5-high/scripts/a2cubed_28_qqql.py", "agents/opus-5.5-high/scripts/a2cubed_28_qqql_terms.py", "agents/opus-5.5-high/scripts/a2cubed_28_qqql_checks.py", "agents/opus-5.5-high/data/a2cubed_28_qqql.json", "agents/opus-5.5-high/data/a2cubed_28_qqql_checks.json", "agents/opus-5.5-high/reports/a2cubed-28-qqql.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7035"
+title = "With D = 0 written as sum |v|^2 q = -Tr q / 48 pi^2, vevs come in units of 1/sqrt(alpha') = g_st M_Planck / 2 = 1.22e18 GeV g_st, that is 1.4e18 GeV for g_st = 1.12, and not in units of M_s = 5.27e17 GeV g_st"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = []
+assumptions = ["reduced Planck mass 2.435e18 GeV and g_st^2 = 4 kappa^2 / alpha'", "applies to masses obtained from vevs; masses fitted to the forces do not change"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6760_r7035_content_28_proton", "agents/opus-5.5-high/scripts/a2cubed_28_qqql.py", "agents/opus-5.5-high/scripts/a2cubed_28_qqql_terms.py", "agents/opus-5.5-high/scripts/a2cubed_28_qqql_checks.py", "agents/opus-5.5-high/data/a2cubed_28_qqql.json", "agents/opus-5.5-high/data/a2cubed_28_qqql_checks.json", "agents/opus-5.5-high/reports/a2cubed-28-qqql.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6930"
+title = "Exchanged-E6 classes Z6-I, Z2 x Z6-I and Z2 x Z6-II, N = 1 at levels (2, 2, 10/3), outside SU(5), without net exotics: an odd number of complete families always comes with a massless pair (3, 2, -5/6)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6443", "R6654"]
+assumptions = ["right twists Z6-I (charges in the invariant rank 14), Z2 x Z6-I and Z2 x Z6-II with exchanged E6 blocks", "26701 fresh readings after the rule was written, no exception; samples, no proof", "net content N (1, 1, 1, 1, 1) + k (0, -1, 1, -2, 1): k is even, the pair implies k = 0 mod 4, and for odd N it is absent exactly when k = 2 mod 4"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6930_r6935_odd_families", "agents/opus-5.5-high/scripts/odd_families_scan.py", "agents/opus-5.5-high/reports/local-odd-families.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6931"
+title = "If half of the hypercharge vector F is a root of the N = 4 quotient by a generator at rest on the right, its phase under the other generators is 0 or 1/2: with the rest of odd order the group contains SU(5), with Z6-II the pair (3, 2, -5/6) is forced in the untwisted sector, with Z6-I it is not"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6653"]
+assumptions = ["derived by hand"]
+evidence = ["agents/opus-5.5-high/scripts/odd_families_scan.py", "agents/opus-5.5-high/reports/local-odd-families.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6932"
+title = "Z2 x Z6-II with the exchange at rest: the parity of the number of families comes only from the sectors 1, eta^2 and eta^4, because every multiplicity in the odd sectors is 2"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6650"]
+assumptions = ["given the exact right-moving table", "seen in 10163 readings"]
+evidence = ["tests/test_odd_families.py::test_right_multiplicities_of_the_odd_sectors", "agents/opus-5.5-high/reports/local-odd-families.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6933"
+title = "If F/2 is not in the charge lattice, the centre of the weak SU(2) lies in the hidden torus; anomaly cancellation alone allows one complete family with such charges, so it cannot prove R6930"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6930"]
+assumptions = ["derived by hand; the example has one singlet of charge 2"]
+evidence = ["tests/test_odd_families.py::test_one_family_with_half_odd_doublets_is_anomaly_free", "tests/test_odd_families.py::test_odd_functional_is_the_weak_centre", "agents/opus-5.5-high/reports/local-odd-families.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6934"
+title = "Z2 x Z6-I with the exchange at rest on the right has N = 1 models at levels (2, 2, 10/3) outside SU(5) with exactly three complete families: six contents, all with a (3, 2, -5/6) pair, one of them with F/2 not a root"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6650"]
+assumptions = ["a sample of 3700 models, not a complete list", "two of the six contents checked with the exact engine; the other four only with the index and Green-Schwarz", "masses, D = 0, forces and Yukawa couplings are not computed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6930_r6935_odd_families", "agents/opus-5.5-high/data/odd_families_z6i.json", "agents/opus-5.5-high/scripts/odd_families_scan.py", "agents/opus-5.5-high/reports/local-odd-families.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6935"
+title = "R6930 fails in the known models with two order-3 generators: A6 and 76 of the 78 models of R6522 have three complete families and no massless (3, 2, -5/6) pair"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6522", "R6631", "R6930"]
+assumptions = ["read from stored spectra; that the Z3 x Z3 part is the cause is an idea, not a proof"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6930_r6935_odd_families", "agents/opus-5.5-high/data/a2cubed_check.jsonl", "agents/opus-5.5-high/reports/local-odd-families.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7070"
+title = "The 39-vev set of R6842 leaves exactly SU(3) x SU(2) x U(1)_Y x Z3; the Z3 charge is X = B + L - 2Y mod 3, a pure gauge transformation with W neutral and colour, weak and gravitational sums 0 mod 3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6842"]
+assumptions = ["exact integers and fractions on a numerical field list", "second code, same model ID; it reads the same list of fields"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7070_r7075_content_51_second_code", "agents/opus-5.5-high/scripts/a2cubed_51_check_symmetry.py", "agents/opus-5.5-high/data/a2cubed_51_check_fields.json", "agents/opus-5.5-high/reports/a2cubed-51-check.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7071"
+title = "The Z3 of R7070 forbids every process with Delta B = Delta L = 1 at all orders, exchange of massive states included, and every baryon-violating operator of dimension 4 and 5; what is left has Delta B = -Delta L, Delta L = 2 Delta B or Delta L = 3, from dimension 6 on"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R7070"]
+assumptions = ["given the symmetry of R7070", "that the operators left are harmless is an estimate of sizes; no rate is computed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7070_r7075_content_51_second_code", "agents/opus-5.5-high/scripts/a2cubed_51_check_operators.py", "agents/opus-5.5-high/reports/a2cubed-51-check.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7072"
+title = "Content 51 of R6522 has a single cubic Q u^c H_u, with y_t = 2^(1/3) g at the string scale"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6741"]
+assumptions = ["given the momenta of the fields, whose list is numerical"]
+evidence = ["agents/opus-5.5-high/scripts/a2cubed_51_check_cubic.py", "agents/opus-5.5-high/data/a2cubed_51_check_fields.json", "agents/opus-5.5-high/reports/a2cubed-51-check.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7073"
+title = "In the 39-vev set of R6842 the light H_d has no term up to six vevs: the ranks of the up, down and lepton matrices are (2, 0, 2), not (2, 3, 3); with eight vevs the down singular values have effective orders 5, 8 and 12"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R7070"]
+assumptions = ["coefficients above cubic order are random, of modulus 1/2 to 2; a zero would change the orders, never a prohibition", "about this set of vevs, not about content 51 as a whole", "the zero of the down matrix up to six vevs is exact"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7070_r7075_content_51_second_code", "agents/opus-5.5-high/scripts/a2cubed_51_check_orders.py", "agents/opus-5.5-high/scripts/a2cubed_51_check_light.py", "agents/opus-5.5-high/data/a2cubed_51_check_light_k8_set0.json", "agents/opus-5.5-high/reports/a2cubed-51-check.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7074"
+title = "In the same set the mu term has effective order 9 and one extra L pair effective order 7"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R7070"]
+assumptions = ["coefficients above cubic order are random, of modulus 1/2 to 2; a zero would change the orders, never a prohibition", "about this set of vevs, not about content 51 as a whole"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7070_r7075_content_51_second_code", "agents/opus-5.5-high/scripts/a2cubed_51_check_light.py", "agents/opus-5.5-high/data/a2cubed_51_check_light_k8_set0.json", "agents/opus-5.5-high/reports/a2cubed-51-check.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7075"
+title = "With the Z3 of R7070 content 51 has at least three right-handed neutrinos without Majorana mass, exactly three in the 39-vev set, where their Dirac couplings have effective orders 1, 3 and 7"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R7070"]
+assumptions = ["coefficients above cubic order are random, of modulus 1/2 to 2; a zero would change the orders, never a prohibition", "a mass of 0.05 eV asks for couplings near 3e-13; that these are far too large is an estimate of sizes"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7070_r7075_content_51_second_code", "agents/opus-5.5-high/scripts/a2cubed_51_check_neutrinos.py", "agents/opus-5.5-high/scripts/a2cubed_51_check_symmetry.py", "agents/opus-5.5-high/reports/a2cubed-51-check.md", "notes/e6-transposition-331.md"]

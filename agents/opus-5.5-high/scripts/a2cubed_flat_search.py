@@ -85,7 +85,7 @@ class Program:
                 for m in {frozenset(m) for m in ms}:
                     if not all(z in self.on for z in m):
                         continue
-                    z = self.add(1, 0, 1, 1, weight * k)[0]
+                    z = self.add(1, 0, 1, 0, weight * k)[0]  # bipartite: integral vertices
                     cols.append(z)
                     left[i][z] = right[j][z] = 1
                     for s in m:
@@ -97,7 +97,7 @@ class Program:
         self.row(dict.fromkeys(cols, 1), need, np.inf)
         return cols
 
-    def solve(self, cost_on=None, limit=120, gap=0.05):
+    def solve(self, cost_on=None, limit=120, gap=0.05, nodes=10**6):
         c = np.array(self.cost)
         for i, w in (cost_on or {}).items():
             c[self.on[i]] += w
@@ -111,7 +111,7 @@ class Program:
             constraints=LinearConstraint(m, self.lo, self.hi),
             bounds=Bounds(self.lb, self.ub),
             integrality=self.int,
-            options={"time_limit": limit, "mip_rel_gap": gap},
+            options={"time_limit": limit, "mip_rel_gap": gap, "node_limit": nodes},
         )
         self.status, self.seconds, self.x = r.status, time.time() - t0, r.x
         if r.x is None:

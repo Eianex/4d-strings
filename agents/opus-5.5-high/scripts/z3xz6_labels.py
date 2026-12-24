@@ -26,15 +26,18 @@ class Labels:
 
     def __init__(self, fields):
         q = np.array([x.charge for x in fields.f], dtype=np.int64)
-        basis = z.row_basis(q)                              # lattice spanned by all the charges
+        basis = z.row_basis(q)  # lattice spanned by all the charges
         g = np.linalg.pinv(np.array(basis, float))
         c = q @ g
         self.free = np.round(c).astype(np.int64)
         assert np.abs(c - self.free).max() < 1e-6 and self.free.shape[1] == 14
         self.basis = basis
-        rp = np.array([[*x.r, *x.pr] for x in fields.f], dtype=np.int64)     # units 1/3
-        k = [[3 * (j == i) for j in range(3)] + (-a).tolist()
-             for i, s in enumerate(fields.s) for a in s]
+        rp = np.array([[*x.r, *x.pr] for x in fields.f], dtype=np.int64)  # units 1/3
+        k = [
+            [3 * (j == i) for j in range(3)] + (-a).tolist()
+            for i, s in enumerate(fields.s)
+            for a in s
+        ]
         d, v = smith(k)
         self.k_index = d
         w = np.array([3, 3, 3, 0, 0, 0, 0, 0, 0], dtype=object) @ v
@@ -54,8 +57,9 @@ class Labels:
     def total(self, idx):
         i = list(idx)
         t = self.tors[i].sum(0) - self.wt
-        return self.free[i].sum(0), np.array([a % m if m else a for a, m in
-                                              zip(t, self.mods, strict=True)])
+        return self.free[i].sum(0), np.array(
+            [a % m if m else a for a, m in zip(t, self.mods, strict=True)]
+        )
 
     def ok(self, idx):
         """Lattice-allowed, with R_i >= 1."""

@@ -1,6 +1,6 @@
 """Vacuum programme on gauge multiplets: hidden doublets with any alignment (task z3xz6-yukawas).
 
-z3xz6_vacua.higgs lets each component be on or off, which is exact only if every hidden doublet points
+z3xz6_vacua.higgs lets each component be on or off, which is exact only if all hidden doublets point
 along one of two orthogonal directions. Here the unknowns are the multiplets, and for each pair of
 doublets whether they are parallel. Conditions, all necessary:
   D = 0 of the U(1)s; of the hidden SU(2): no direction carries more than half of the doublet vevs;
@@ -8,7 +8,7 @@ doublets whether they are parallel. Conditions, all necessary:
   equation of a doublet need parallel doublets; terms with four or more doublets count as possible
   partners only); mode R2: no term of W with <= KW fields made of vevs;
   one light Higgs pair by a zero block; masses with <= KM vevs, by matching (an upper bound).
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE KEY WHICH [KW KM MODE LIMIT NEED HIGGS TOP]
+Run: PYTHONPATH=SCRIPTS python FILE KEY WHICH [KW KM MODE LIMIT NEED HIGGS TOP]
 """
 
 import itertools
@@ -22,9 +22,10 @@ import z3xz6_check_orders as zo
 import z3xz6_vacua as vc
 from scipy.optimize import Bounds, LinearConstraint, milp
 
+
 class Units:
     def __init__(self, e, kw, km, mode="weak", higgs=True, kh=99, clash_big=300.0, eps=0.02):
-        self.e, self.mode, self.kh = e, mode, kh        # H H masses: only terms with <= kh vevs count
+        self.e, self.mode, self.kh = e, mode, kh  # H H masses: only terms with <= kh vevs count
         n = len(e.ids)
         pos = {i: k for k, i in enumerate(e.ids)}
         self.unit, self.doub = {}, []
@@ -83,15 +84,25 @@ class Units:
             self.add([(i, 1), (v["d", m], -1)], -np.inf, 0)
         for k, m, p in itertools.permutations(d, 3):
             if k < p:
-                self.add([(self.np_(k, p), 1), (self.np_(k, m), -1), (self.np_(m, p), -1),
-                          (v["d", m], 1)], -np.inf, 1)
+                self.add(
+                    [
+                        (self.np_(k, p), 1),
+                        (self.np_(k, m), -1),
+                        (self.np_(m, p), -1),
+                        (v["d", m], 1),
+                    ],
+                    -np.inf,
+                    1,
+                )
         for k in d:
             row = [(v["x", ("d", k)], 1), (v["d", k], self.big)]
             for m in d:
                 row.append((v["x", ("d", m)], -0.5))
                 if m != k:
                     y = self.new(("y", k, m), 0)
-                    self.add([(y, 1), (v["x", ("d", m)], -1), (self.np_(k, m), self.big)], 0, np.inf)
+                    self.add(
+                        [(y, 1), (v["x", ("d", m)], -1), (self.np_(k, m), self.big)], 0, np.inf
+                    )
                     row.append((y, 1))
             self.add(row, -np.inf, self.big)
 
@@ -100,8 +111,12 @@ class Units:
         out = set()
         for r in rows:
             u = [self.unit[i] for i in r]
-            out.add((tuple(sorted(i for t, i in u if t == "s")),
-                     tuple(sorted(k for t, k in u if t == "d"))))
+            out.add(
+                (
+                    tuple(sorted(i for t, i in u if t == "s")),
+                    tuple(sorted(k for t, k in u if t == "d")),
+                )
+            )
         return out
 
     def product(self, lits):
@@ -138,7 +153,7 @@ class Units:
                     self.add([(a, 1) for a in lit], -np.inf, len(lit) - 1)
         self.terms, self.mark = terms, {}
         for u, ts in terms.items():
-            self.mark[u] = set()              # rows that state the condition on this equation
+            self.mark[u] = set()  # rows that state the condition on this equation
             lst = []
             for s, t, d in ts:
                 lit = {v["s", i] for i in s}
@@ -156,7 +171,7 @@ class Units:
                     sure = len(t) == 1
                 if lit:
                     lst.append((self.product(lit), d, sure, t))
-            for a, (w, d, sure, t) in enumerate(lst):
+            for a, (w, d, sure, _) in enumerate(lst):
                 if not sure:
                     continue
                 near = {x for b, (x, g, _, _) in enumerate(lst) if b != a and g <= d + 1}
@@ -168,15 +183,23 @@ class Units:
                     if s1 and s2 and t != r and abs(d - g) < 2:
                         rest = {y for y, h, _, _ in lst if h <= min(d, g) + 1} - {w, x}
                         self.mark[u].add(len(self.rows))
-                        self.add([(w, 1), (x, 1), (self.np_(t[0], r[0]), 1),
-                                  *((y, -1) for y in rest)], -np.inf, 2)
+                        self.add(
+                            [(w, 1), (x, 1), (self.np_(t[0], r[0]), 1), *((y, -1) for y in rest)],
+                            -np.inf,
+                            2,
+                        )
 
     def masses(self, km, higgs=True):
         e, v = self.e, self.var
         self.of, self.entry = {}, defaultdict(list)
         f = e.m.f
-        hidden = {i for t in zo.lowering(f) for p in t.items() for i in p
-                  if f.f[p[0]].lab == f.f[p[1]].lab}
+        hidden = {
+            i
+            for t in zo.lowering(f)
+            for p in t.items()
+            for i in p
+            if f.f[p[0]].lab == f.f[p[1]].lab
+        }
         g = e.m.sets()
         pairs = {n: (g[a], g[b]) for n, (a, b) in vc.TYPES.items()} | vc.fractional(e.m)
         by, lits = defaultdict(list), {}
@@ -197,7 +220,8 @@ class Units:
                             if d[0] == d[1]:
                                 continue
                             lit = {v[self.unit[p]] for p in r if self.unit[p][0] == "s"} | {
-                                self.np_(*d)}
+                                self.np_(*d)
+                            }
                         lit = frozenset(lit)
                         if any(x <= lit for x in sup) or not vc.present(e.mo, (a, b), r):
                             continue
@@ -249,7 +273,7 @@ class Units:
         self.add([(z, 1) for z in self.of["H H"]], n - 1, n - 1)
 
     def top(self, h):
-        """The light H_u contains the copy h: h is in the zero block and the matching leaves it out."""
+        """The light H_u contains the copy h: in the zero block and out of the matching."""
         self.add([(self.var["u", h], 1)], 1, 1)
         z = [(i, 1) for n, i in self.var.items() if n[:3] == ("z", "Hu L", h)]
         self.add(z, 0, 0)
@@ -267,10 +291,13 @@ class Units:
         c = np.zeros(len(self.kind))
         for z in self.of.values():
             c[z] = -1
-        r = milp(c, constraints=LinearConstraint(m, [x[1] for x in rows], [x[2] for x in rows]),
-                 integrality=[k for k, _ in self.kind],
-                 bounds=Bounds(np.zeros(len(self.kind)), [u for _, u in self.kind]),
-                 options={"time_limit": limit})
+        r = milp(
+            c,
+            constraints=LinearConstraint(m, [x[1] for x in rows], [x[2] for x in rows]),
+            integrality=[k for k, _ in self.kind],
+            bounds=Bounds(np.zeros(len(self.kind)), [u for _, u in self.kind]),
+            options={"time_limit": limit},
+        )
         if r.x is None:
             return r.message, None
         on = [u for u in self.names if r.x[self.var[u]] > 0.5]
@@ -286,8 +313,11 @@ class Units:
         s = set(on)
         out = {}
         for u, ts in self.terms.items():
-            r = [t for t in ts if all(("s", i) in s for i in t[0]) and all(("d", k) in s
-                                                                          for k in t[1])]
+            r = [
+                t
+                for t in ts
+                if all(("s", i) in s for i in t[0]) and all(("d", k) in s for k in t[1])
+            ]
             if r:
                 out[u] = sorted(r, key=lambda t: t[2])
         return out
@@ -300,12 +330,30 @@ def main(key, which, kw=8, km=8, mode="R2", limit=300, need="", higgs=1, top="")
     p = Units(e, int(kw), int(km), mode, bool(int(higgs)))
     if top:
         p.top(int(top))
-    print(key, which, mode, "units", len(p.names), "doublets", p.doub, "charge rank", p.rank,
-          "variables", len(p.kind), "rows", len(p.rows), {t: len(z) for t, z in p.of.items()},
-          round(time.time() - t0), "s", flush=True)
+    print(
+        key,
+        which,
+        mode,
+        "units",
+        len(p.names),
+        "doublets",
+        p.doub,
+        "charge rank",
+        p.rank,
+        "variables",
+        len(p.kind),
+        "rows",
+        len(p.rows),
+        {t: len(z) for t, z in p.of.items()},
+        round(time.time() - t0),
+        "s",
+        flush=True,
+    )
     while True:
         msg, r = p.solve(need, float(limit))
-        print(msg[-45:], r, "of", sum(e.full.values()) - 1, round(time.time() - t0), "s", flush=True)
+        print(
+            msg[-45:], r, "of", sum(e.full.values()) - 1, round(time.time() - t0), "s", flush=True
+        )
         if r is None:
             return
         for u, t in p.leading(r[0]).items():
@@ -316,7 +364,7 @@ def main(key, which, kw=8, km=8, mode="R2", limit=300, need="", higgs=1, top="")
             print("  positions", p.positions(r[0]), flush=True)
             return
         _, s, vh = np.linalg.svd(q[sel])
-        null = vh[int((s > 1e-8).sum()):]
+        null = vh[int((s > 1e-8).sum()) :]
         null = null[np.abs(q @ null.T).max(0) > 1e-8]
         off = [u for u, x in zip(p.names, q, strict=True) if np.abs(null @ x).max() > 1e-8]
         print("  a force is left; one of", len(off), "fields must be on")
@@ -340,15 +388,27 @@ def core(key, which, need, kw=8, km=8, higgs=0):
         return r is not None
 
     us = set(p.mark)
-    print(key, which, need, "no F equation: possible", possible(set()), "| all: possible",
-          possible(us), round(time.time() - t0), "s", flush=True)
+    print(
+        key,
+        which,
+        need,
+        "no F equation: possible",
+        possible(set()),
+        "| all: possible",
+        possible(us),
+        round(time.time() - t0),
+        "s",
+        flush=True,
+    )
     if possible(us):
         return
     for u in list(us):
         if not possible(us - {u}):
             us.discard(u)
     for u in sorted(us):
-        print("  F", u, sorted({(s, t, d) for s, t, d in p.terms[u]}, key=lambda x: x[2]), flush=True)
+        print(
+            "  F", u, sorted({(s, t, d) for s, t, d in p.terms[u]}, key=lambda x: x[2]), flush=True
+        )
     print(round(time.time() - t0), "s")
 
 

@@ -33,8 +33,14 @@ def stored(name):
     a = json.loads((HERE / "z3xz6_sib_fields.json").read_text(encoding="utf8"))
     r = json.loads((HERE / "z3xz6_siblings.json").read_text(encoding="utf8"))["rows"]
     r = next(x for x in r if x["model"] == ["A8", 2, 1])
-    return {"row": {**a["A8_t2_l1"]["definition"], "216 delta": None, "Y": r["Y"],
-                    "a, b, w": (np.array(r["co"]) / 2).tolist()}}
+    return {
+        "row": {
+            **a["A8_t2_l1"]["definition"],
+            "216 delta": None,
+            "Y": r["Y"],
+            "a, b, w": (np.array(r["co"]) / 2).tolist(),
+        }
+    }
 
 
 z.stored = stored
@@ -43,14 +49,19 @@ z.stored = stored
 def sharp(fields):
     """The current dbar X_i uses three roots, not the nine of S_i: the twist acts on E6 through its
     A2 x A2 x A2, one A2 for each plane, as the Coxeter element of that A2 = a shift; in that basis
-    dbar X_i = E_a + E_b + E_-a-b. S_i is replaced by three roots of S_i that add up to zero, those of
-    different planes orthogonal. The six choices are one orbit of the Weyl group kept by both twists,
-    so the choice only names degenerate fields; `frames` checks it and that no other lift exists."""
+    dbar X_i = E_a + E_b + E_-a-b. S_i is replaced by three roots of S_i that add up to zero, those
+    of different planes orthogonal. The six choices are one orbit of the Weyl group kept by both
+    twists, so the choice only names degenerate fields; `frames` checks it."""
     fields.s9 = fields.s
-    tri = [[s[list(t)] for t in itertools.combinations(range(9), 3) if not s[list(t)].sum(0).any()]
-           for s in fields.s]
-    good = [t for t in itertools.product(*tri)
-            if not any((a @ z.C @ b.T).any() for a, b in itertools.combinations(t, 2))]
+    tri = [
+        [s[list(t)] for t in itertools.combinations(range(9), 3) if not s[list(t)].sum(0).any()]
+        for s in fields.s
+    ]
+    good = [
+        t
+        for t in itertools.product(*tri)
+        if not any((a @ z.C @ b.T).any() for a, b in itertools.combinations(t, 2))
+    ]
     assert len(good) == 6
     fields.s = list(good[0])
     return good
@@ -73,7 +84,7 @@ def frames():
     rt, one = z.roots(), np.eye(6)
     phi = np.array(z.data()["phi for Z3"])
     th = np.linalg.matrix_power(np.array(ne.weyl_class("C3C6C6").tolist(), int), 2)
-    a = np.linalg.inv(one - th)                     # translations kept by theta, modulo E6
+    a = np.linalg.inv(one - th)  # translations kept by theta, modulo E6
     img = np.array(z.row_basis(np.round(np.vstack([a @ (one - phi), one]) * 3)), float) / 3
     cls = {}
     for c in itertools.product(range(3), repeat=6):
@@ -82,10 +93,18 @@ def frames():
         cls.setdefault(tuple(k), t)
     good = 0
     for t in cls.values():
-        good += all(np.abs((x := rt[(rt @ g == rt).all(1)] @ z.C @ t) - np.round(x)).max() < 1e-6
-                    for g in (phi, th @ phi, th @ th @ phi))
-    print("|translations kept by theta|", round(1 / abs(np.linalg.det(a))), "| classes of lifts",
-          len(cls), "| with no phase on kept momenta", good)
+        good += all(
+            np.abs((x := rt[(rt @ g == rt).all(1)] @ z.C @ t) - np.round(x)).max() < 1e-6
+            for g in (phi, th @ phi, th @ th @ phi)
+        )
+    print(
+        "|translations kept by theta|",
+        round(1 / abs(np.linalg.det(a))),
+        "| classes of lifts",
+        len(cls),
+        "| with no phase on kept momenta",
+        good,
+    )
     for lift in range(3):
         load(f"A6-0-{lift}", False)
         f = zf.Fields("A6")
@@ -98,8 +117,9 @@ def frames():
             while todo:
                 q = todo.pop()
                 for r in inv:
-                    w = frozenset(tuple((np.array(v) - (np.array(v) @ z.C @ r) * r).tolist())
-                                  for v in q)
+                    w = frozenset(
+                        tuple((np.array(v) - (np.array(v) @ z.C @ r) * r).tolist()) for v in q
+                    )
                     if w in left:
                         left.discard(w)
                         todo.append(w)
@@ -129,11 +149,24 @@ class Model:
     def sets(self):
         i = self.ids
         return {
-            "Q": i(0, 1, 1, 1), "Q-": i(0, 1, -1, 1), "u": i(0, -1, 0, -4), "d": i(0, -1, 0, 2),
-            "D": i(0, 1, 0, -2), "Hu-": i(0, 0, -1, 3), "Hu+": i(0, 0, 1, 3),
-            "L-": i(0, 0, -1, -3), "L+": i(0, 0, 1, -3), "e": i(0, 0, 0, 6), "E": i(0, 0, 0, -6),
-            "u1": i(1, 0, 0, -4), "d2": i(-1, 1, 0, 2), "d1": i(1, 0, 0, 2), "u2": i(-1, 1, 0, -4),
-            "U": i(0, 1, 0, 4), "Qb": i(0, -1, -1, -1), "Qb+": i(0, -1, 1, -1),
+            "Q": i(0, 1, 1, 1),
+            "Q-": i(0, 1, -1, 1),
+            "u": i(0, -1, 0, -4),
+            "d": i(0, -1, 0, 2),
+            "D": i(0, 1, 0, -2),
+            "Hu-": i(0, 0, -1, 3),
+            "Hu+": i(0, 0, 1, 3),
+            "L-": i(0, 0, -1, -3),
+            "L+": i(0, 0, 1, -3),
+            "e": i(0, 0, 0, 6),
+            "E": i(0, 0, 0, -6),
+            "u1": i(1, 0, 0, -4),
+            "d2": i(-1, 1, 0, 2),
+            "d1": i(1, 0, 0, 2),
+            "u2": i(-1, 1, 0, -4),
+            "U": i(0, 1, 0, 4),
+            "Qb": i(0, -1, -1, -1),
+            "Qb+": i(0, -1, 1, -1),
         }
 
 
@@ -155,9 +188,15 @@ def table(m, search, *names):
 
 
 OPS = {
-    "Q u Hu": ("Q", "u", "Hu-"), "Q d L": ("Q", "d", "L-"), "L L e": ("L+", "L-", "e"),
-    "u d d": ("u1", "d2", "d"), "D d": ("D", "d"), "Hu L": ("Hu+", "L-"), "E e": ("E", "e"),
-    "Q Q D": ("Q", "Q-", None), "D u e": ("D", "u", "e"),
+    "Q u Hu": ("Q", "u", "Hu-"),
+    "Q d L": ("Q", "d", "L-"),
+    "L L e": ("L+", "L-", "e"),
+    "u d d": ("u1", "d2", "d"),
+    "D d": ("D", "d"),
+    "Hu L": ("Hu+", "L-"),
+    "E e": ("E", "e"),
+    "Q Q D": ("Q", "Q-", None),
+    "D u e": ("D", "u", "e"),
 }
 
 
@@ -170,7 +209,9 @@ def tables(key, k=3, exact=1):
         if None in names:
             continue
         shape, t = table(m, s, *names)
-        print(op, shape, Counter(o for o, _ in t.values()), round(time.time() - t0), "s", flush=True)
+        print(
+            op, shape, Counter(o for o, _ in t.values()), round(time.time() - t0), "s", flush=True
+        )
         a = np.full(shape, -1)
         for i, (o, _) in t.items():
             a[i] = o

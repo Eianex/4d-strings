@@ -1,9 +1,9 @@
 """Vacuum programme of z3xz6_units.py for each choice of the light H_u that carries the top
 (task z3xz6-yukawas). Same necessary conditions; one line for each H_u copy.
-The other six H_u pairs get masses with <= KH vevs: without that, the lightest H_u is the copy with the
-smallest entries, not the one asked for.
+The other six H_u pairs get masses with <= KH vevs: without that, the lightest H_u is the copy with
+the smallest entries, not the one asked for.
 
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE KEY WHICH COPIES KW KM NEED LIMIT KH MODE
+Run: PYTHONPATH=SCRIPTS python FILE KEY WHICH COPIES KW KM NEED LIMIT KH MODE
 """
 
 import itertools
@@ -21,8 +21,11 @@ def dependent(p, on):
     names, eq = {u: i for i, u in enumerate(p.names)}, []
     s = set(on)
     for u, ts in p.leading(on).items():
-        ts = [t for t in ts if t[2] <= ts[0][2] + 1 and not (
-            u[0] == "s" and len(t[1]) == 2 and t[1][0] == t[1][1])]
+        ts = [
+            t
+            for t in ts
+            if t[2] <= ts[0][2] + 1 and not (u[0] == "s" and len(t[1]) == 2 and t[1][0] == t[1][1])
+        ]
         v = np.zeros((len(ts), len(names)), int)
         for i, (a, b, _) in enumerate(ts):
             for x in a:
@@ -40,7 +43,8 @@ def dependent(p, on):
 
 
 def cut(p, dep):
-    """At least one of the terms of the dependent equations is off, or another leading term is on."""
+    """At least one of the terms of the dependent equations is off, or one more is on."""
+
     def lits(t):
         return {p.var["s", i] for i in t[0]} | {p.var["d", k] for k in t[1]}
 
@@ -75,7 +79,7 @@ def main(key, which, copies, kw=10, km=10, need="D d=4;E e=6", limit=250, kh=5, 
                 print("  dependent F equations", [(u, ts) for u, ts, _ in dep], flush=True)
                 cut(p, dep)
                 continue
-            null = vh[int((s > 1e-8).sum()):]                # a force is left: break it
+            null = vh[int((s > 1e-8).sum()) :]  # a force is left: break it
             null = null[np.abs(q @ null.T).max(0) > 1e-8]
             off = [u for u, x in zip(p.names, q, strict=True) if np.abs(null @ x).max() > 1e-8]
             p.add([(p.var[u], 1) for u in off], 1, np.inf)

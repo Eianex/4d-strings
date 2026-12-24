@@ -35,7 +35,7 @@ class Orders:
         key = (tuple(np.round(b, 6)), tuple(c.n[ex].sum(0) % (6, 3)), tuple(c.r[ex].sum(0)), tuple(c.pr[ex].sum(0)), kahler)
         if key in self.memo:
             return self.memo[key]
-        a, n = self.q[on].T, len(on)
+        a = self.q[on].T
         if kahler:
             a = np.hstack([a, -a])
         k = a.shape[1]

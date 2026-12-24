@@ -124,6 +124,6 @@ if __name__ == "__main__":
     for r in table():
         f = lambda x: "yes" if x else "-"  # noqa: E731
         print(f"{r['N']:2d} {r['h']:2d} {r['l']:2d} | {f(r['udd']):4s} {f(r['LV4']):4s} {f(r['QQQL']):17s} {f(r['Maj']):6s} | {r['three N']!s:10s} | {r['least']!s:22s} | {NAME.get((r['N'], r['h'], r['l']), '')}")
-    print("R symmetries with mu allowed that forbid udd, LV4, QQQL, uude: N, w, h, l")
-    for x in r_symmetries():
+    print("R symmetries with mu allowed that forbid udd, LV4, QQQL, uude (N <= 8): N, w, h, l")
+    for x in [z for z in r_symmetries() if z[0] <= 8]:
         print("  ", x)

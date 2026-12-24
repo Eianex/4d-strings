@@ -97,6 +97,7 @@ def run(c, x, w, n, comps, k):
         hd = (w - h) % n
         vec, z = null_and_sv(cl, len(b), None)
         r, s, mm = cl[hd]
+        rot = mp.matrix(np.linalg.qr(np.random.default_rng(4).normal(size=(4, 4)))[0].tolist())
         u, sg, vt = mp.svd_r(mm if mm.rows >= mm.cols else mm.T)
         if mm.rows < mm.cols:
             u, vt = vt.T, u.T
@@ -104,6 +105,12 @@ def run(c, x, w, n, comps, k):
         lt["Hu"] = [li.embed(u[:, k0], r, len(a))]
         lt["Hd"] = [li.embed(vt[k0, :].T, s, len(b))]
         lt["L"] = [y for _, y in vec]
+        if sum(q == hd for q, _ in vec) == 3 and sg[k0] < mp.mpf(10) ** -100:
+            # no mu and four massless doublets of one phase: H_d is a fixed generic combination of them (soft terms choose it)
+            nul, _ = li.nulls(mm, 4)
+            nul = mp.matrix([[nul[i, j] for j in range(4)] for i in range(nul.rows)]) * rot
+            lt["Hd"], lt["L"] = [li.embed(nul[:, 0], s, len(b))], [li.embed(nul[:, j], s, len(b)) for j in (1, 2, 3)]
+            res["H_d"] = "generic combination of four massless doublets"
         sv["H L"], sv["mu"] = sorted((y for _, y in z), reverse=True), [abs(sg[k0])]
         res["phases"] = {"H_u": h, "H_d": hd, "light L": [q for q, _ in vec]}
         ten = {o: {i: sum(p * mp.mpf(v) ** q for q, p in y.items()) for i, y in co[o].items()} for o in ("Q u H", "Q d L", "L L e") if o in co}

@@ -11,7 +11,8 @@ each of the 384 supports has exactly one of the three. y = g_st^3 |I(z)| alpha' 
 `tuned`    the same at tori where the second up entry is tuned to zero (one more condition).
 `gauge`    lightest state that takes a vev to any other field.
 `walk`     along the last free modulus from two of the tuned tori.
-Run: python FILE bound|vectors [--save]; python FILE maxima|serve TORUS.pkl [--save]
+Run: python FILE bound|vectors|weights [--save]
+     python FILE maxima|serve|check TORUS.pkl [--save]
      python FILE tuned|gauge|walk TORUS.pkl ORB5.pkl [--save]
 """
 
@@ -398,9 +399,10 @@ def walk(args, starts=((13, 20), (3, 6)), steps=8, size=.12):
         field, h, step = 5 if side == "v1" else 6, .02, size
         plane = fam.plane(np.array(vec[side]))
         i = up(s, z)
+        norm = max(i)
         c, first = up.c[s][int(np.argmin(i))], up.c[s][int(np.argmax(i))]
 
-        def two(z, c=c, field=field, norm=max(i)):
+        def two(z, c=c, field=field, norm=norm):
             return np.array([six.second(fam, field, z) / (fam.n[2] @ z), c.value(lt.boost(
                 cc.boost(z)))[0] / norm])
 
@@ -446,6 +448,68 @@ def walk(args, starts=((13, 20), (3, 6)), steps=8, size=.12):
     return out
 
 
+def check(args):
+    """Largest y_t against the cap on the vevs at the valid tori; finer grids for |I|, the
+    conditions and the couplings; size of W of order 18."""
+    import e6_s5c_decision as sd
+    import e6_six_couplings as six
+    fam, old = six.Family(args[0]), json.loads(OUT.read_text())
+    up, high, out = Yukawa(fam), {}, []
+    rows = json.loads(six.OUT.read_text())["vacua"]
+    todo = [(f"torus {k}", s, rows[k], rows[k]["on"]) for k, s in ((3, 6), (3, 20), (13, 20), (
+        11, 20), (1, 20), (9, 5))]
+    todo += [(f"from {x['start']}", x["s"], x, x["judge"]["on"]) for x in old["tuned"]
+             if "judge" in x and x["start"] in (3, 13)]
+    for name, s, row, side in todo:
+        on, z = biggest()[s], np.array(row["z"][0]) + 1j * np.array(row["z"][1])
+        vac, field = Vacuum(s, on, row["W"], side), 5 if side == "v1" else 6
+        i, fine = up(s, z), up(s, z, (6, 16, 14, 12))
+        if s not in high:
+            v = sd.Vevs(sd.T, sd.S[on], 9)
+            high[s] = np.array([[m.count(int(sd.S[j])) for j in on] for m in v.terms((), 18)], int)
+        w = np.array([2 if j in (38, 39, 40) else 1 for j in on]) / 5
+        assert np.allclose(high[s] @ w, 4)
+        new = {"torus": name, "s": s, "|I|": i, "|I|, finer grid": fine, "second, finer grid": abs(
+            six.second(fam, field, z, (10, 16))), "gaps |1 + R|, finer grid": [abs(fam.gap(
+                k, z, (4, 18, 16, 12))) for k in (0 if side == "v1" else 1, 2)], "by cap": []}
+        for v in (.2, .22, .25, .3, .35):
+            if got := vac.maximum(v, 4, .01):
+                f = np.exp(got[0][1][:vac.n])
+                h = math.sqrt((f**(2 * high[s])).prod(1).sum())
+                new["by cap"].append({
+                    "cap": v, "|s s'|": got[0][0], "y_t, g_st = 1.38": yukawa(
+                        got[0][0], max(i), 1.38), "sum |vev|^2": (f**2).sum(),
+                    "W of order 18, unit coefficients": h, "least V / |W|^2": 16 / (
+                        w**2 * f**2).sum()})
+        out.append(new)
+        print(json.dumps(new, default=float), flush=True)
+    return out
+
+
+def weights():
+    """R weights 1/5 and 2/5 (fields 38, 39, 40) of the 24 even fields: W has weight 1 modulo 3
+    at every order; and their extension to the 52 neutral fields through order 5."""
+    import e6_s5c_decision as sd
+    from e6_v21 import relations, vector
+
+    from strings4d.front_a3 import _int_row_reduce
+    w = np.array([2 if i in (38, 39, 40) else 1 for i in sd.E24])
+    rel = [list(map(int, r)) for r in relations(sd.T)]
+    n = len(rel[0])
+    rows = [r + [0] * 24 for r in rel] + [
+        [int(x) for x in vector(sd.T, sd.S[i])] + [int(i == j) for j in sd.E24] for i in sd.E24]
+    ker = [r[n:] for r in _int_row_reduce(rows)[0] if not any(r[:n]) and any(r[n:])]
+    v, a = sd.Vevs(sd.T, sd.S, 3), []
+    for k in range(1, 6):
+        a += [np.bincount([sd.INV[i] for i in m], minlength=52) for m in v.terms((), k)]
+    a, odd = np.array(a, float), [i for i in range(52) if i not in sd.E24]
+    rhs = 1 - a[:, sd.E24] @ w / 5
+    x = np.linalg.lstsq(a[:, odd], rhs, rcond=None)[0]
+    return {"rank of the neutral products": len(ker), "gcd of 5 x weight on them": math.gcd(
+        *[abs(int(w @ r)) for r in ker]), "monomials of the 52 fields to order 5": len(a),
+            "error of the extension to the 28 odd fields": abs(a[:, odd] @ x - rhs).max()}
+
+
 def show(r):
     print({k: v for k, v in r.items() if k not in ("vevs", "phases", "draws")}, flush=True)
     for d in r.get("draws", ()):
@@ -455,7 +519,8 @@ def show(r):
 
 def main(args):
     old = json.loads(OUT.read_text()) if OUT.exists() else {}
-    run = {"bound": bound, "vectors": vectors, "maxima": lambda: maxima(args[1:]),
+    run = {"bound": bound, "vectors": vectors, "weights": weights,
+           "check": lambda: check(args[1:]), "maxima": lambda: maxima(args[1:]),
            "serve": lambda: serve(args[1:]), "tuned": lambda: tuned(args[1:]),
            "gauge": lambda: gauge(args[1:]), "walk": lambda: walk(args[1:])}
     new = {args[0]: run[args[0]]()}

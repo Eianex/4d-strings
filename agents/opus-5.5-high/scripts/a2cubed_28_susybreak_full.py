@@ -1,11 +1,11 @@
+# ruff: noqa: E501
 """Full tree-level potential of the 67 even neutral fields of content 28 (a2cubed-28-susybreak).
 
 V = sum |dW/dphi|^2 + (g^2/2) sum D^2, units 1/sqrt(alpha'), g = 1. W = every allowed monomial of degree <= K in
 the 67 fields, hidden SU(2) invariant, |cubic coefficients| exact, the others random of modulus about 1
 (a2cubed_solve.py). Least squares starts at a solution of F = D = 0 of degree K0 with the vevs of one set. It ends
-at V = 0 (supersymmetry comes back, possibly with small new vevs) or at a stationary point with F not zero, whose
-second variation is then computed: H = W^+ W + lam.Q (mixed) and sum conj(F) W''' (holomorphic).
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE SET K0 K DRAWS [SEED]
+at V = 0 (supersymmetry comes back, possibly with small new vevs) or at a stationary point with F not zero.
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE SET K0 K DRAWS [SEED] | random K DRAWS STARTS SEED STEPS
 """
 
 import json
@@ -58,10 +58,6 @@ class Full:
         ex2 = ex[r].copy()
         ex2[np.arange(len(r)), q] -= 1
         self.r, self.q, self.ex2, self.mult2 = r, q, self.pad(ex2), self.mult[r] * ex[r, q]
-        s, u = np.nonzero(ex2)
-        ex3 = ex2[s].copy()
-        ex3[np.arange(len(s)), u] -= 1
-        self.s, self.u, self.ex3, self.mult3 = s, u, self.pad(ex3), self.mult2[s] * ex2[s, u]
         return self.x, self.c
 
     @staticmethod
@@ -86,14 +82,6 @@ class Full:
         ok = ok[self.r]
         np.add.at(w, (self.p[self.r[ok]], self.q[ok]), self.mult2[ok] * self.mono(v, self.ex2[ok]))
         return out, w
-
-    def third(self, v, k, h):
-        """sum_a h_a W_abc."""
-        ok = (self.deg[self.r] <= k)[self.s]
-        s = self.s[ok]
-        w = np.zeros((self.n, self.n), complex)
-        np.add.at(w, (self.q[s], self.u[ok]), h[self.p[self.r[s]]] * self.mult3[ok] * self.mono(v, self.ex3[ok]))
-        return w
 
     def residual(self, z, k):
         n = self.n
@@ -126,23 +114,6 @@ class Full:
         z = put(r.x)
         return z[:n] + 1j * z[n:], 2 * r.cost, r.nfev, float(np.abs(r.grad).max())
 
-    def hessian(self, v, k):
-        """(eigenvalues of the 2n x 2n scalar mass matrix with D^2 included, lam, lam.Q, F)."""
-        f, w = self.f(v, k)
-        x = np.abs(v) ** 2
-        g = 2 * np.real(np.conj(f) @ w * v) / 2                              # x dV_F/dx for each field
-        on = x > 1e-4
-        lam, *_ = np.linalg.lstsq(self.Q[on] * x[on, None], -g[on], rcond=None)
-        miss = np.abs(self.Q[on] @ lam * x[on] + g[on]).max() / max(np.abs(g[on]).max(), 1e-300)
-        a = w.conj().T @ w + np.diag(self.Q @ lam)
-        dv = [self.Q * v[:, None]]                                          # delta D = 2 Re(conj(dv) phi)
-        a = a.conj()                                                        # phi^T A phi* convention below
-        b = self.third(v, k, np.conj(f))
-        m = np.block([[(a + a.conj()).real / 1 + 2 * b.real, 2 * (a.conj().imag * -1) - 2 * b.imag],
-                      [2 * a.conj().imag - 2 * b.imag, (a + a.conj()).real - 2 * b.real]]) / 2
-        j = np.vstack([np.c_[2 * dv[0].real, 2 * dv[0].imag].T.reshape(2 * self.n, -1).T])
-        return m, j, lam, miss, f
-
 
 def spectrum(m, v, rng, km=6):
     """Charged pairs with all the vevs v: singular values in units of the string scale (random coefficients), weight
@@ -159,11 +130,18 @@ def spectrum(m, v, rng, km=6):
     return out
 
 
-def light(m, j, cut):
-    """Second variation on the directions with delta D = 0, gauge directions included (they are zero modes)."""
-    s, vt = np.linalg.svd(j)[1:]
-    z = vt[int((s > 1e-9).sum()):]
-    return np.linalg.eigvalsh(z @ m @ z.T)
+def scatter(k=8, draws=2, starts=10, seed=5, steps=400):
+    """Starts at random vevs of the 67 fields: does V stop at a positive value?"""
+    m, rng, rows = Full(int(k)), np.random.default_rng(int(seed)), []
+    for a in range(int(draws)):
+        m.draw(rng)
+        for _ in range(int(starts)):
+            x = np.sqrt(rng.random(m.n) * 0.05) * (rng.random(m.n) < rng.uniform(0.2, 0.9)) + 1e-4
+            v, cost, nf, gr = m.solve(x * np.exp(2j * np.pi * rng.random(m.n)), int(k), None, int(steps))
+            rows.append({"draw": a, "V": cost, "evaluations": nf, "gradient": gr, "vevs above 1e-3": int((np.abs(v) > 1e-3).sum()),
+                         "rank": int(np.linalg.matrix_rank(m.Q[np.abs(v) > 1e-5], 1e-6))})
+            print(rows[-1], flush=True)
+    return rows
 
 
 def main(name, k0=6, k=7, draws=3, seed=1):
@@ -205,4 +183,4 @@ def main(name, k0=6, k=7, draws=3, seed=1):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:])
+    scatter(*sys.argv[2:]) if sys.argv[1] == "random" else main(*sys.argv[1:])

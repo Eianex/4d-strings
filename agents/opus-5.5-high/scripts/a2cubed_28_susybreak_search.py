@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Sets of vevs of content 28 whose lowest F equation can hold a local minimum (a2cubed-28-susybreak).
 
 Mixed-integer program of z3xz6_vacua.py inside the matter parity plus the auxiliary fields lam of the 11 broken
@@ -6,8 +7,8 @@ directions. Tree-level mass^2 of a scalar j at the minimum is lam.Q_j, so
   off  lam.Q_j >= 0, or (charged pairs) a mass term of at most KM vevs; with KM0 > 0 neutral fields paired
        by a mass term of at most KM0 vevs are also free;
   lam.Tr q > 0 (sum_i x_i lam.Q_i = - lam.Tr q / 48 pi^2 must be negative).
-No term of W or dW made of A of degree < N (clauses to KW, then cuts found by going deeper).
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE N KW KM LIMIT [PAIRS] [HIGGS 0/1/2] [KM0]
+No term of W or dW made of A of degree <= KW.
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE KW,KM,LIMIT,KM0 [KW,KM,LIMIT,KM0 ...]
 """
 
 import itertools
@@ -160,55 +161,26 @@ def neutral_table(e, fields, km):
     return out
 
 
-def main(n=7, kw=6, km=5, limit=100, total=0, higgs=1, km0=4):
-    t0, n, kw, km = time.time(), int(n), int(kw), int(km)
-    b = L.Base(half=1)
-    e = av.Parity(max(kw, 3), km)
-    assert e.ids == b.even
-    bad, count = vc.flat_clauses(e.mo, kw) if kw >= 3 else ([], {})
-    p = Program(e.mo, bad, e.tab, {})
-    km0 = int(km0)
-    p.lam(b, e, neutral=km0 == 0)
-    if km0:
-        p.neutral(neutral_table(e, b.odd, km0), b.odd)
-        p.neutral(neutral_table(e, e.ids, km0), e.ids, list(range(len(e.ids))))
-    p.pairs(e)
-    g = e.m.sets()
-    if int(higgs):
-        p.binary += range(p.size, p.size + 2 * len(e.hu))
-        p.light_higgs(e.tab["H H"])
-        k = [g["Hu-"][i] for i in e.hu].index(121)
-        p.add({p.need_h + k: 1}, 1, 1)
-        p.add({p.need_h + len(e.hu) + j: 1 for j in range(len(e.hd))}, len(e.hd), len(e.hd))
-        if int(higgs) == 2:
-            p.add({v: 1 for v in p.of["H H"]}, len(e.hu) - 1, len(e.hu) - 1)
-    allz = {v: 1 for t in e.tab for v in p.of[t]}
-    if int(total):
-        p.add(allz, int(total), np.inf)
-    print("even", len(e.ids), "terms of W", count, "clauses", len(bad), "variables", p.size, "rows", len(p.rows),
-          round(time.time() - t0), "s", flush=True)
-    q = e.m.free[e.ids]
-    for _ in itertools.count():
-        msg, on, v, bound = p.solve(allz, float(limit))
-        print(msg[-60:], "pairs", v and round(v), "bound", bound and round(bound, 1), "|A|", on and len(on),
-              on and p.ranks(on), round(time.time() - t0), "s", flush=True)
-        if not on:
-            return
-        null = np.linalg.svd(q[on].astype(float))
-        null = null[2][int((null[1] > 1e-8).sum()):]
-        if len(null):
-            p.add({i: 1 for i in range(len(q)) if np.abs(null @ q[i]).max() > 1e-6}, 1, np.inf)
-            continue
-        cut, terms = av.deeper(e, on, n - 1, kw)
-        if cut:
-            print("   deeper", terms, "cuts", len(cut), flush=True)
-            for x in cut:
-                p.add({i: 1 for i in x}, -np.inf, len(x) - 1)
-            continue
-        lam = p.x[p.f0: p.f0 + 11] - p.x[p.f0 + 11: p.f0 + 22]
-        print("A", on, "\nlam.Q on A", dict(zip(on, np.round(b.Q[[e.ids[i] for i in on]] @ lam, 3).tolist(), strict=True)))
-        return on, lam
+def feasible(b, kw, km, limit=300, odd=0, types=None):
+    """Is there a set with no F equation of degree <= kw and no tachyon, mass terms of at most km vevs (charged pairs)
+    and `odd` vevs (odd neutral fields; 0 = not looked at)?"""
+    t0, e = time.time(), av.Parity(max(kw, 3), km)
+    bad = vc.flat_clauses(e.mo, kw)[0] if kw > 2 else []
+    tab = {k: (sh, prune(x, bad) if bad else x) for k, (sh, x) in e.tab.items() if not types or k in types}
+    p = Program(e.mo, bad, tab, {})
+    p.lam(b, e, neutral=False)
+    if odd:
+        x = neutral_table(e, b.odd, odd)
+        p.neutral(prune(x, bad) if bad else x, b.odd)
+    p.pairs(e, types)
+    t1 = time.time()
+    msg, on, _, _ = p.solve({}, limit)
+    print("no F to degree", kw, "| masses to order", km, "| odd neutral", odd, "| variables", p.size, "|", msg[-60:], on,
+          round(t1 - t0), "+", round(time.time() - t1), "s", flush=True)
+    return msg, on
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:])
+    base = L.Base(half=1)
+    for a in sys.argv[1:]:
+        feasible(base, *map(int, a.split(",")))

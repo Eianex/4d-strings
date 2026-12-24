@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Common data for the F term of high order in content 28 (a2cubed-28-susybreak).
 
 Q = charges under the 11 broken directions, orthonormal in the metric of the gauge kinetic terms; the auxiliary

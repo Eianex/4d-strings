@@ -1,18 +1,156 @@
 # Contenido 28: ¿rompe la supersimetría una ecuación F de orden alto sostenida por el Fayet–Iliopoulos?
 
 Tarea `a2cubed-28-susybreak`, opus-5.5-high (Opus 5.6), 24 de diciembre de 2026. IDs propuestos R7000–R7019.
-Parte de `model/opus-5.5-high` @ e2ed46ac y de `a2cubed-28` @ 4ccab8b5 (solo lectura).
+Parte de `model/opus-5.5-high` @ e2ed46ac y de `a2cubed-28` @ 21927a2b (solo lectura). Los criterios, escritos antes de calcular, van al final.
 
-**En curso: resultados parciales** (los criterios van abajo y se escribieron antes de calcular).
+Palabras: «vev» es el valor de un campo en el vacío. «F de N − 1 vevs» viene de un término de W de grado N. «Taquión» es un escalar con masa al cuadrado negativa. v es el tamaño de un vev en unidades de la cuerda.
 
-1. *Heuristic (aritmética).* Con M_s = 5·10¹⁷ GeV y todos los vevs iguales, el canal dominante es el de los U(1) rotos, m ≈ F/v. Pide N = 7–9 con v = 0,1, 9–13 con 0,2 y 11–16 con 0,3. **Todo F de grado ≤ 6 es demasiado fuerte**: da m_S ≥ 5·10¹³ GeV.
-2. *Numerical, programa entero terminado.* **No hay ningún conjunto dentro de la paridad que cumpla a la vez** D = 0, ninguna ecuación F hasta grado 6 y ningún escalar con masa al cuadrado negativa, si las masas de W se cuentan hasta orden 5. Sigue siendo imposible si solo se prohíben las F de grado 3.
-   También es imposible con masas hasta orden 6, y solo con los campos cargados. Con orden 7 el programa no terminó en 500 s: abierto.
-   La razón es el signo de λ·q: el Fayet–Iliopoulos obliga a que algunos campos cargados tengan λ·q < 0, y esos no encuentran pareja. 
+## Resultado
 
-3. *Numerical.* **El conjunto `vacuum_degree6_24of25` no se sostiene.** Sus tres ecuaciones F de un solo término (6 vevs) dan F ≈ 10⁻⁷ a 10⁻⁴ M_s², pero V baja hasta cero en 8 de 8 sorteos con W completo hasta grado 7: un vev del conjunto se va a cero (el campo 17 en 7 de 8) y aparecen vevs pequeños (10⁻⁶ a 10⁻²) en campos que estaban apagados.
-   En el punto final F = D = 0, quedan solo el Modelo Estándar y la paridad, y el H_u ligero sigue siendo el del top. Es decir: la supersimetría vuelve.
-4. *Numerical.* Desde 20 puntos al azar con los 67 campos y W completo hasta grado 8, V baja siempre: 4 llegan a cero exacto y los demás siguen bajando despacio (V < 4·10⁻¹⁵, sin punto estacionario). No ha salido ningún mínimo con F ≠ 0.
+**La idea no funciona en lo que se ha podido mirar: V baja hasta F = 0 en vez de quedarse.** No es una prueba para todo el modelo.
+
+1. **El caso concreto falla.** El conjunto `vacuum_degree6_24of25` tiene tres ecuaciones F de un solo término con 6 vevs. No sostienen nada: con W completo hasta grado 7, V llega a cero en 8 de 8 sorteos. Un vev del propio conjunto se apaga y la supersimetría vuelve. *Numerical.*
+2. **Aunque se sostuviera, sería demasiado fuerte.** Con v = 0,15–0,3 daría m_S = 4·10¹³ a 10¹⁵ GeV. Hace falta que la primera F imborrable venga de grado 9 a 17, según v. *Heuristic.*
+3. **Un «no» con programa entero terminado:** si no se admite ninguna ecuación F hasta grado 6 y las masas de los pares extra llevan 6 vevs o menos, siempre queda algún taquión con color o carga. Cubre el caso N ≤ 8. *Numerical.* Para N ≥ 9 queda abierto.
+4. **Existen vacíos supersimétricos exactos a todo orden de W**, con solo SU(3) × SU(2) × U(1)_Y y la paridad. Lo prohíben las cargas y las reglas de selección, no una cancelación. *Symbolic, dadas las reglas.* Por eso cualquier mínimo con F ≠ 0 sería, como mucho, metaestable.
+   Estos vacíos no sirven como mundo: dejan sin masa el sextete, el triplete débil y varios pares.
+5. **Una regla sencilla para el top:** el acoplo cúbico Q u H_u obliga a m²(Q) + m²(u) + m²(H_u) = 0 en la parte que dan los U(1) rotos. O las tres son cero, o una es negativa. *Symbolic.*
+
+El problema de quién rompe la supersimetría en el contenido 28 sigue sin resolver.
+
+## 1. Qué orden haría falta
+
+*Heuristic: aritmética con un solo tamaño de vev, coeficiente 1 y M_s = 5·10¹⁷ GeV.* Con F = v^(N−1) M_s², la masa mayor viene de los U(1) rotos, entre ellos el anómalo:
+m² = −∂V/∂|v|², o sea m ≈ F/v = v^(N−2) M_s. La gravedad da menos: m₃/₂ = F/(√3 M_P).
+
+| m_S buscada | quién la pide | N con v = 0,15 | 0,2 | 0,25 | 0,3 |
+|---|---|---:|---:|---:|---:|
+| 3·10⁸ GeV | borde bajo de m_t con m_h | 13 | 15 | 17 | 20 |
+| 10¹⁰ | fuerzas con pocas masas ajustadas | 11 | 13 | 15 | 17 |
+| 4·10¹⁰ | borde alto de m_t con m_h | 11 | 12 | 14 | 16 |
+| 2·10¹¹ | borde bajo del protón | 10 | 11 | 13 | 14 |
+| 2·10¹² | borde alto del protón | 9 | 10 | 11 | 12 |
+
+Si solo contara la gravedad, N sería 2 o 3 menor. Con M_s = 1,7·10¹⁸ GeV (1/√α′ con g_st = 1), aproximadamente uno más.
+
+* **Todo término de grado ≤ 6 es demasiado fuerte**, también con v = 0,1: 5·10¹³ GeV o más.
+* Para el caso concreto, N = 7:
+
+| v | F / M_s² | √F en GeV | m_S por los U(1) | m₃/₂ | V / M_s⁴ |
+|---:|---:|---:|---:|---:|---:|
+| 0,15 | 1,1·10⁻⁵ | 1,7·10¹⁵ | 4·10¹³ | 7·10¹¹ | 1·10⁻¹⁰ |
+| 0,2 | 6·10⁻⁵ | 4·10¹⁵ | 2·10¹⁴ | 4·10¹² | 4·10⁻⁹ |
+| 0,3 | 7·10⁻⁴ | 1,3·10¹⁶ | 1,2·10¹⁵ | 4·10¹³ | 5·10⁻⁷ |
+
+  Los vevs reales no son iguales. En los sorteos la F mayor va de 2·10⁻⁶ a 10⁻⁴ y m₃/₂ de 10¹¹ a 6·10¹² GeV.
+
+## 2. El conjunto de `a2cubed-28`, probado
+
+*Numerical.* V = Σ|F|² + ½ΣD² en los 67 campos neutros pares, con todos los términos de W hasta grado 7 (847) u 8 (2125), también los del SU(2) oculto. Los coeficientes cúbicos llevan su módulo exacto; los demás son al azar, de tamaño 1.
+Se parte de la solución F = D = 0 de grado 6 y se minimiza.
+
+| | hasta grado 7 | hasta grado 8 |
+|---|---|---|
+| sorteos | 8 | 8 |
+| V final, en M_s⁴ | < 10⁻²⁵ en los 8: cero | de 10⁻²² a 7·10⁻¹⁶, y aún bajando |
+| vev del conjunto que se apaga | el campo 17 en 7 de 8; en el otro, el 13 y otros siete | sobre todo el 17 y el 18 |
+| campos nuevos que se encienden | con vevs de 10⁻⁶ a 10⁻² | hasta 0,08 |
+
+* **¿Se quedan los vevs cerca?** No. Con solo los 29 campos del conjunto, V también cae. No hace falta encender nada nuevo.
+* **Por qué.** Un término solo da V = |c|² ∏ x_i^n con x = |v|². Su logaritmo es cóncavo, y D = 0 es una condición lineal en x. Una función así no tiene mínimo dentro: baja hasta el borde, donde se apaga un vev. *Symbolic para un solo término.*
+  Solo se sostiene si D = 0 fija todos los vevs que entran en el término.
+* **Qué queda en el punto final** (7 de 8 sorteos, grado 7): el grupo del Modelo Estándar, la paridad y el H_u del top como Higgs ligero (peso > 0,9998). Pero el sextete, el triplete débil y un par d dependían del campo apagado:
+  sus masas bajan por debajo de 10⁹ GeV, y la del triplete débil a cero hasta orden 6.
+* **Desde 20 puntos al azar** (grado 8) V baja siempre. En 3 llega a cero. En el resto sigue bajando cada vez más despacio (entre 4·10⁻²² y 3·10⁻¹⁵ al parar), sin ningún punto estacionario. De otros 4 seguidos durante mucho más tiempo, uno llegó a 10⁻²³ y tres seguían bajando. No es una prueba de que no haya mínimos.
+
+## 3. La búsqueda general
+
+**Condición usada.** En un mínimo, los campos D toman valores λ que fijan las masas: m²_j = λ·q_j. La planitud con Fayet–Iliopoulos obliga a λ·Tr q > 0. Todo campo apagado necesita λ·q ≥ 0 o una masa de W.
+
+*Numerical, programa entero terminado en «imposible»*, dentro de la paridad de materia y con el top cúbico sin taquiones:
+
+| F prohibidas hasta grado | masas de los pares hasta orden | resultado |
+|---:|---:|---|
+| 3 | 5 | imposible, con o sin neutrinos derechos; también sin pedir nada al H_u |
+| 6 | 5 | imposible |
+| 6 | 6 | imposible |
+| 6 | 7 | sin decidir en 500 s |
+| 8 | 7 | en curso |
+| ninguna | 5 | sin decidir en 300 s |
+
+* Con N dado, una masa de más de N − 2 vevs ya es menor que m_S. Por eso orden 6 cierra N ≤ 8.
+* **Cuál es la obstrucción.** Hasta grado 3 basta con los pares d y los neutrinos derechos (órdenes 5 y 4). Sin neutrinos hacen falta varios tipos de par a la vez; quitar el sextete no cambia nada. Los 32 campos tipo neutrino derecho dan otra, independiente: al menos tres tienen λ·q < 0 siempre, porque ellos solos ya pueden anular D.
+* **Lo que no cubre:** conjuntos con ecuaciones F bajas resueltas entre dos o más términos. Ahí λ·q puede tener cualquier signo en los vevs. Solo se han probado con los sorteos de la sección 2.
+
+**Las esquinas, a todo orden.** Si un solo término manda, los mínimos están en esquinas: 11 vevs fijados del todo por D = 0. Allí cada masa y cada F tienen como mucho un producto de vevs, de cualquier grado, y se calculan todas. *Numerical, paseo al azar con coeficientes 1.*
+
+* 21 000 esquinas con F ≠ 0: la mejor tiene **18 taquiones**. La mayoría tiene F de 2 vevs.
+* En las esquinas hay vevs de hasta 0,8. Contar órdenes ahí vale poco; el número de taquiones depende sobre todo de los signos.
+
+## 4. Vacíos supersimétricos exactos
+
+*Symbolic, dadas las reglas de selección (cargas, sectores, momento H y momento derecho).* En el mismo paseo, buscándolas, salen 15 700 esquinas con F = D = 0 **a todo orden** de W. Ejemplo comprobado con fracciones exactas:
+
+* posiciones [0, 5, 8, 11, 17, 20, 27, 31, 34, 56, 57] de la lista de 67; |v|² = (12, 288, 24, 228, 168, 24, 24, 156, 72, 84, 252)/48π²;
+* 16 campos apagados tendrían un producto de vevs de la carga adecuada, uno solo cada uno (grados 7 a 60), y los 16 los prohíben las reglas de sector y de momento. Los otros 40 no lo tienen;
+* con el buscador de monomios de `a2cubed-28`, cero términos de W y de dW hasta grado 8;
+* en una muestra de 2 822, 210 no necesitan más que las cargas U(1).
+
+**Para qué sirve:** el contenido 28 sí tiene vacíos F = 0 a todo orden perturbativo, con el grupo exacto del Modelo Estándar. **Para qué no:** el mejor da masa como mucho a 18 de 27 pares contando productos de hasta 78 vevs, o sea, masas nulas en la práctica. Son un punto de partida para añadir vevs, no una solución.
+
+## 5. Masas blandas
+
+*Heuristic, salvo donde se dice.* Es lo que daría un mínimo con F de N − 1 vevs, si existiera.
+
+| magnitud | tamaño | comentario |
+|---|---|---|
+| escalares | m² = λ·q ≈ ±F²/v² | domina a la gravedad por (M_P/v M_s)² ≈ 10² a 10³ |
+| Q, u y H_u del top | 0 a este orden | por la regla de la suma, *symbolic*. Su masa vendría de términos de Kähler, unas v veces menor y de signo desconocido |
+| suma en cada término de W con vevs | ≥ 0 | *symbolic*: es Σ n_i F²/x_i. Los pares extra no pueden ser taquiones los dos a la vez |
+| suma sobre los tripletes de color, y sobre los dobletes débiles | > 0 | *symbolic*: anomalía universal y λ·Tr q > 0 |
+| gauginos | cero a nivel árbol | f depende de S, y F_S = 0 porque W no depende de S y vale 0. Con mensajeros, a un lazo, hasta ≈ 10⁻² m_S; no he comprobado que los haya |
+| μ | F v^k/M_s ≈ m_S v^(k+1), k = 2–4 | el término de Kähler lo da `local-skeptic-3`. Con v = 0,2 y m_S = 10¹⁰–10¹¹ GeV: 3·10⁶ a 8·10⁸ GeV |
+| gravitino | F/(√3 M_P) ≈ 0,02–0,04 m_S | más ligero que los escalares |
+| sextete, triplete débil | sus masas de W (2·10¹¹ y 4·10¹² GeV en el conjunto de 29) | cerca de m_S el desdoblamiento de sus escalares ya no es pequeño |
+
+**Comparación.** Fuerzas (≤ 10¹⁰ GeV) y protón (2·10¹¹–2·10¹²) no piden la misma m_S, así que ningún N contenta a los dos. Gauginos 100 veces más ligeros que los escalares relajarían el protón, que va con m_gaugino/m²_escalar; también cambian las fuerzas. No está calculado.
+
+## 6. Lo que queda sin resolver
+
+* **Constante cosmológica.** V = |F|² > 0, de 10⁻¹⁷ a 10⁻⁶ M_s⁴ según N y v. En estos vacíos W = 0, y sin W no se puede cancelar. Harían falta |W| = F M_P/√3, unas 2·10⁻⁷ a 5·10⁻⁷ M_s³ para m_S = 3·10¹¹ GeV. No hay fuente conocida.
+* **Dilatón: empeora.** Los vevs que fija el Fayet–Iliopoulos van con g, y sale V ∝ (Re S)^(−N). *Symbolic, a nivel árbol y con K = −ln(S + S̄).* Es una pendiente hacia acoplo cero, y más fuerte cuanto mayor es N.
+  Lo que fije el acoplo tendría que frenarla con una barrera mayor que F². En el contenido 28 no hay condensado que lo haga.
+* **¿Hace falta supergravedad?** No para ver si hay mínimo ni para los signos: sus correcciones son de 1 % o menos de los términos D. Sí para la constante cosmológica, el gravitino y el dilatón.
+
+## Límites
+
+* Coeficientes por encima del orden cúbico: genéricos. Una relación especial entre ellos podría cambiar el resultado en ambos sentidos.
+* W hasta grado 8 en las minimizaciones. En los puntos con V = 0 quedan unos 20 campos sin masa: a grado 9 o más puede volver a aparecer una F imborrable, y es justo el orden que interesa. **Eso no está excluido.**
+* Kähler canónico, D con g = 1. No se han mirado vevs fuera de la paridad de materia.
+* El programa entero supone |v|² entre 4·10⁻⁵ y 0,6, y que λ·Tr q no es casi cero frente a las demás componentes (cociente > 0,05).
+* Una sola vía para los «imposible». Los vacíos exactos, dos: fracciones y buscador de monomios.
+
+## Títulos propuestos
+
+* **R7000** (`numerical`) In content 28 the three single-term F equations of the 29-vev set do not hold a vacuum: with W complete to degree 7, V falls to zero in 8 of 8 draws, one vev of the set vanishing.
+* **R7001** (`numerical`) Content 28 inside its matter parity has no D-flat set free of F equations to degree 6 whose minimum has no tachyon with Standard Model charge, for mass terms of at most six vevs.
+* **R7002** (`symbolic` given the selection rules) Content 28 has D-flat points with F = 0 at every order of W that leave exactly SU(3) x SU(2) x U(1)_Y and the matter parity.
+* **R7003** (`symbolic`) At a tree-level minimum held by the Fayet-Iliopoulos term, scalar masses from the broken U(1)s add up to zero over the fields of a cubic coupling, so Q, u and H_u of the top are massless or one is tachyonic.
+* **R7004** (`symbolic`) A single unremovable monomial F term has no local minimum inside the D-flat polytope: V falls until a vev vanishes, unless D = 0 fixes every vev of the monomial.
+* **R7005** (`heuristic`) Superpartners at 1e10 to 2e12 GeV need the first unremovable F term at degree 9 to 17 of W for vevs of 0.15 to 0.3.
+* **R7006** (`symbolic`) With W independent of S and the vevs set by the Fayet-Iliopoulos term, V goes as (Re S)^(-N): the dilaton runs away faster for higher N.
+
+R7007–R7019 quedan libres.
+
+## Siguiente paso
+
+1. Para `a2cubed-28`: partir de los vacíos exactos de la sección 4 y añadir vevs mientras F siga siendo cero a todo orden, contando solo masas de 8 vevs o menos.
+2. Para romper la supersimetría: otro modelo con condensado oculto. En el 28, seguir por esta vía pide W completo a grado 9–12, y el resultado de grado 7 y 8 no da motivos para esperar que se sostenga.
+
+## Reproducir
+
+`PYTHONPATH=src:agents/opus-5.5-high/scripts`. `a2cubed_28_susybreak_scales.py`; `a2cubed_28_susybreak_full.py vacuum_degree6_24of25 6 7 8 1` (1,5 min), igual con `6 8 8 1` (4 min) y `random 8 2 10 5 400` (4 min);
+`a2cubed_28_susybreak_search.py 3,5,300,4 6,5,300,0 6,6,500,0` (2 min); `a2cubed_28_susybreak_vertices.py 240 2 0.25` y `240 3 0.25 2`. Menos de 1 GB. Datos: `a2cubed_28_susybreak{,_scales,_vertices}.json`. Ruff pasa; no se corrió pytest, Lean ni GitHub Actions. Sin referencias externas: las fórmulas son estándar, de memoria.
 
 ---
 

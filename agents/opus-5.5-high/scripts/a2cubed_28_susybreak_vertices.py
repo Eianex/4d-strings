@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Corners of the D-flat polytope of content 28 as minima of V = sum |F|^2 (a2cubed-28-susybreak).
 
 One unremovable term of W makes log V concave in the |v|^2, so V has its minima at corners: 11 even neutral
@@ -30,11 +31,9 @@ class Corners:
         self.masses = masses
         self.even, self.q = np.array(b.even), b.Q[b.even]
         self.tors, self.wt, self.mods, self.r = m.tors, m.wt, m.mods, m.r
-        x, hp = b.x, None
-        hp = (-x[g["Q"][0]] - x[g["u"][0]]) % 2
+        x = b.x
         blocks = {t: (g[a], g[c]) for t, (a, c) in L.sy.PAIRS.items()}
         self.kind = {**blocks, "NN": (b.odd, b.odd), "even": (b.even, b.even)}
-        assert hp in (0, 1)
         self.pairs = {t: [(i, j) for i in r for j in c if (x[i] + x[j]) % 2 == 0] for t, (r, c) in self.kind.items()}
         self.must = [*g["Q"], *g["u"]]
         self.clash = {(b.even.index(i), b.even.index(j)) for i, j in m.doublets if i in set(b.even) and j in set(b.even)}

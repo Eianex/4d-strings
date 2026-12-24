@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Which degree N of W gives superpartners at 1e10-1e13 GeV (a2cubed-28-susybreak, step 1).
 
 F = c v^(N-1) M^2 with c = 1 and vevs of one size v in units of M. Channels:

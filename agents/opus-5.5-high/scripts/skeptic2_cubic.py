@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """All cubic couplings of an a2cubed model with the full momentum of every field (task skeptic-2).
 
 Rules used. In the basis of a2cubed_check_engine.py every right rotation of order 3 is a shift, so a
@@ -38,15 +39,13 @@ def states(m, g):
     for t, pr, r in m.right_states(g, 0.0):
         if abs(r[0] + 0.5) > EPS:
             continue
-        allow = (
-            {(t[2],)} if odd else {k for k, c in m.right["glue"].items() if t in c}
-        )
+        allow = {(t[2],)} if odd else {k for k, c in m.right["glue"].items() if t in c}
         idx = [i for i, x in enumerate(lab) if x in allow]
         if not idx:
             continue
         p = np.hstack([pl[idx], np.tile(np.concatenate([pr, r]), (len(idx), 1))])
         lv = lev[idx]
-        fixed = (np.abs(p[:, :28] @ m.nn28 - p[:, :28]).max(1) < EPS) & True
+        fixed = np.abs(p[:, :28] @ m.nn28 - p[:, :28]).max(1) < EPS
         ph = np.zeros((len(idx), 2), complex)
         for h in G18:
             x = np.exp(2j * np.pi * (m.base(g, h, p, lv) + m.c[g, h])) / 9
@@ -112,8 +111,8 @@ def main(defs, table, row):
     allst = {g: physical(m, g) for g in G18}
     # control: the published field list, component by component
     mine = collections.Counter()
-    for g, l in allst.items():
-        for s in l:
+    for g, lst in allst.items():
+        for s in lst:
             q = tuple(ints(s["p"][:22] @ lat.proj * U, 1e-3).tolist())
             s["q"], s["rB"] = q, np.round(6 * s["p"][28:]).astype(int) + [3, -3, -3, -3]
             mine[g, q, tuple(s["rB"].tolist())] += s["num"]
@@ -122,24 +121,39 @@ def main(defs, table, row):
         for q in x["components"]:
             pub[tuple(x["sector"]), tuple(q), tuple(x["6 r_B"])] += 1
     d1, d2 = mine - pub, pub - mine
-    print("control: missing", sum(d2.values()), "extra (gauginos expected)", sum(d1.values()),
-          {k[0::2] for k in d1})
+    print(
+        "control: missing",
+        sum(d2.values()),
+        "extra (gauginos expected)",
+        sum(d1.values()),
+        {k[0::2] for k in d1},
+    )
     print("degeneracy d of the twisted ground states:", m.d, " reversed left, right:", lat.n, m.nr)
     fs = collections.defaultdict(list)
-    for g, l in allst.items():
-        for s in l:
+    for g, lst in allst.items():
+        for s in lst:
             v = np.array(s["q"]) / U
             lab = [round(2 * float(lat.ip(v, z))) for z in (a, b, w)]
             k = KIND.get((*lab, round(6 * float(lat.ip(v, y)))))
             if k:
                 fs[k].append(s)
                 pe = (s["p"][22:28] + s["p"][22:28] @ m.sig) / 2
-                print(k, len(fs[k]) - 1, "sector", g, "6rB", s["rB"][1:].tolist(), "copies", s["num"],
-                      "level", s["lev"], "images", len(s["img"]), "12 P_R", np.round(12 * pe, 2).tolist())
-    simple = [a, b, w]
-    ladder = {}
-    for k in "QuH":  # every component, as weights orthogonal to nothing: charges must add to a root sum
-        ladder[k] = fs[k]
+                print(
+                    k,
+                    len(fs[k]) - 1,
+                    "sector",
+                    g,
+                    "6rB",
+                    s["rB"][1:].tolist(),
+                    "copies",
+                    s["num"],
+                    "level",
+                    s["lev"],
+                    "images",
+                    len(s["img"]),
+                    "12 P_R",
+                    np.round(12 * pe, 2).tolist(),
+                )
     res = []
     for (i, q), (j, uu), (k, h) in itertools.product(*(list(enumerate(fs[x])) for x in "QuH")):
         t = [q, uu, h]
@@ -157,9 +171,19 @@ def main(defs, table, row):
         pr = np.sum([x["p"][22:28] for x in t], 0)
         ev = (pr + pr @ m.sig) / 2
         rules["R4"] = bool(np.abs(ev).max() < 1e-5)
-        print("Q", i, "u", j, "H", k, "sectors", [x["g"] for x in t], rules, "even P_R sum", ev.tolist())
-        # invariance needs other components of the multiplets when all three are even: use w-lowered states
-    print(simple[0].shape)
+        print(
+            "Q",
+            i,
+            "u",
+            j,
+            "H",
+            k,
+            "sectors",
+            [x["g"] for x in t],
+            rules,
+            "even P_R sum",
+            ev.tolist(),
+        )
     return m, allst, res
 
 

@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Hidden SU(2)_1 of content 28: which doublets can be massive while it is unbroken (task skeptic-2).
 
 1. Doublets under SU(3) x SU(2) x U(1)_Y x SU(2)_h; every invariant pair, a doublet with itself included.
@@ -11,6 +12,7 @@ Run: python FILE FIELDS.json [TRIALS]
 import json
 import sys
 from collections import Counter
+from fractions import Fraction as Fr
 
 import numpy as np
 from scipy.optimize import linprog
@@ -47,17 +49,25 @@ def main(path, trials="3000"):
     neutral = dbl[(0, 0, 0, 1), 0]
     num = {k: n * dim(*k[0][:2]) * (k[0][2] + 1) for k, n in dbl.items()}
     ch = sum(n for k, n in num.items() if k != ((0, 0, 0, 1), 0))
-    print("charged doublets", ch, "neutral", neutral, "sum of 6Y", sum(n * k[1] for k, n in num.items()),
-          "b with all matter", 6 - sum(num.values()) / 2, "least light doublets", ch + neutral % 2)
+    print(
+        "charged doublets",
+        ch,
+        "neutral",
+        neutral,
+        "sum of 6Y",
+        sum(n * k[1] for k, n in num.items()),
+        "b with all matter",
+        6 - sum(num.values()) / 2,
+        "least light doublets",
+        ch + neutral % 2,
+    )
     partial(c, gram, sr, int(trials))
-
-
 
 
 def partial(c, gram, sr, trials):
     rng = np.random.default_rng(3)
-    y = np.array([float(eval(v)) for v in c["Y (over 432)"]])  # noqa: S307  own data, fractions
-    t = np.array([float(eval(v)) for v in c["t, Tr q = q.t (over 432)"]])  # noqa: S307
+    y = np.array([float(Fr(v)) for v in c["Y (over 432)"]])
+    t = np.array([float(Fr(v)) for v in c["t, Tr q = q.t (over 432)"]])
     basis = np.array(c["432 basis of the charge lattice's dual I"], float)
     # coordinates of a charge: products with 11 directions orthogonal to the Standard Model
     sm = np.vstack([sr[:3], y])
@@ -73,12 +83,18 @@ def partial(c, gram, sr, trials):
         top = [q for q in f["components"]]
         # keep one SM component (highest weight) for each T3 value
         for q in top:
-            v = [round(float(2 * np.array(q) @ gram @ s[i] / (s[i] @ gram @ s[i]))) for i in range(3)]
+            v = [
+                round(float(2 * np.array(q) @ gram @ s[i] / (s[i] @ gram @ s[i]))) for i in range(3)
+            ]
             if v == [l1, l2, w]:
                 comp.setdefault(key, []).append(co(q))
     print("components orthogonal to colour, weak:", {k: len(v) for k, v in comp.items()})
     need = []
-    for less, more in (((0, 1, 0, -2), (1, 0, 0, 2)), ((0, 0, 1, 3), (0, 0, 1, -3)), ((0, 0, 0, -6), (0, 0, 0, 6))):
+    for less, more in (
+        ((0, 1, 0, -2), (1, 0, 0, 2)),
+        ((0, 0, 1, 3), (0, 0, 1, -3)),
+        ((0, 0, 0, -6), (0, 0, 0, 6)),
+    ):
         drop = 1 if less[2] else 0  # one Higgs pair may stay light
         need.append((np.array(comp[less]), np.array(comp[more]), drop))
     neu = np.unique(np.round(np.array(comp[0, 0, 0, 0]), 7), axis=0)
@@ -91,8 +107,11 @@ def partial(c, gram, sr, trials):
     for _ in range(trials):
         con = extra
         used = [set() for _ in need]
-        items = [(a, i) for a, (x, _, d) in enumerate(need)
-                 for i in rng.permutation(len(x))[: len(x) - d]]
+        items = [
+            (a, i)
+            for a, (x, _, d) in enumerate(need)
+            for i in rng.permutation(len(x))[: len(x) - d]
+        ]
         ok = True
         left = [items[i] for i in rng.permutation(len(items))]
         while left and ok:
@@ -113,7 +132,9 @@ def partial(c, gram, sr, trials):
                     n2 = np.vstack([con, need[a][1][z] + need[a][0][i]])
                     if np.linalg.matrix_rank(n2, 1e-7) > 10:
                         continue
-                    if np.linalg.matrix_rank(np.vstack([n2, th]), 1e-7) == np.linalg.matrix_rank(n2, 1e-7):
+                    if np.linalg.matrix_rank(np.vstack([n2, th]), 1e-7) == np.linalg.matrix_rank(
+                        n2, 1e-7
+                    ):
                         continue  # T3 itself would be broken with no U(1)' containing it
                     opt.append((z, n2))
                 if not opt:
@@ -130,8 +151,14 @@ def partial(c, gram, sr, trials):
         proj = np.eye(11) - np.linalg.pinv(con) @ con
         on = neu[np.abs(neu @ proj).max(1) < 1e-5]
         rk = np.linalg.matrix_rank(con, 1e-7)
-        found.append((int(rk), len(on), int(np.linalg.matrix_rank(on, 1e-4)) if len(on) else 0,
-                      len(on) > 0 and support(on, tt)))
+        found.append(
+            (
+                int(rk),
+                len(on),
+                int(np.linalg.matrix_rank(on, 1e-4)) if len(on) else 0,
+                len(on) > 0 and support(on, tt),
+            )
+        )
     print("left unpaired: trials", sorted(best.items()))
     print("(rank of the conditions, neutral components on, their rank, D-flat):", Counter(found))
 

@@ -14,6 +14,15 @@
 * **Tres familias netas completas fuera de SU(5): sí aparecen**, por ahora solo por el índice: 34 de 6000 modelos en el caso B, 0 de 6000 en el A, y algunos en redes vecinas de orden 2 (muestra cortada).
   También sale una familia: aquí no hay regla de paridad. Falta leer pares, octetes, bosones extra con carga del Modelo Estándar y el espectro completo por el motor. Candidatos: `data/z6ii_rest_hits.jsonl`.
 
+**Segunda parte (24 de diciembre, en pausa).** Todo *numerical*:
+
+* Los 38 candidatos se reducen a 14 contenidos distintos (`data/z6ii_rest_models.json`). Todos tienen tres familias exactas y cargas enteras.
+  Los 10 de la red base (caso B) tienen un grupo mayor: color o fuerza débil van dentro de SU(3)₂ o SU(4)₂. Los 4 de redes vecinas (caso A) tienen SU(3)₂ × SU(2)₂ como factores separados.
+* Motor completo en las entradas 3 y 0 (redes vecinas): diferencia 0 con el índice en todos los sectores, N = 1, 0 taquiones, cierre 3e-14 y 5e-14. La entrada 13 se cortó a medias.
+* Entrada 3: pares Q 2, u 3, d 11, L 10 (uno sería el de Higgs), e 7, un par (3,2,−5/6), dos tripletes débiles en θ⁵. Tiene acoplo cúbico Q u H_u permitido (`data/z6ii_rest_top.txt`; coeficiente sin calcular).
+* En los 14 hay exactamente un par (3,2,−5/6) sin torcer. Ningún octete ni sextete.
+* Falta: muestra de redes vecinas y redacción final.
+
 ---
 
 # Criterio de aceptación, escrito antes de calcular

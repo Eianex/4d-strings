@@ -137,6 +137,25 @@ class Model:
         mod = zi.Model(self.case, self.x / 3, self.d, self.m)
         return not any(zx.zero_points(mod, k) for k in range(self.m))
 
+    def neutral(self, a, b, spin):
+        """Massless states with no charge: p = 0 and one left oscillator (14 even under nu and 8
+        odd ones of weight 1; in the sectors of x the 8 of weight 1/2). Without spacetime ones."""
+        sh = self.shift(a, b)
+        kind, f = (("3", 3) if b == 0 else ("1", 1)) if a else (("U", 0) if b == 0 else ("2", 2))
+        if f:
+            mod = zi.Model(self.case, sh / f, self.d, self.m)
+            if not any(zero_points(mod, k, kind, 1.0 * f) for k in range(self.m)):
+                return 0
+        z = np.zeros((1, 18))
+        c = self.thirds(self.pair(z, self.r1) - dot(sh, self.r1))[0]
+        ph = -dot(sh, self.h) / 2 + a * self.t
+        n = 8
+        if not a:
+            px = -b * dot(self.x, self.h) / 2 - b * self.t
+            n = 14 * near(px) + 8 * near(px + 0.5)
+        return int(n * sum(k for cc, p, s, k in table(b)
+                           if s == spin and cc == c and near(ph + p)))
+
     def extra_gravitini(self):
         """Sectors eta^b with p = 0 in L* + b h (left spacetime modes): possible N > 1."""
         out = []
@@ -145,6 +164,16 @@ class Model:
             if any(zx.zero_points(mod, k, 2) for k in range(self.m)):
                 out.append(b)
         return out
+
+
+def zero_points(mod, k, kind, a):
+    """Is p = 0 in the coset of this kind (shift a mod.h + k mod.d)? As in z3xz6_index.py."""
+    s = a * mod.h + k * mod.d
+    b2, b3 = zi.BLOCKS[mod.case]
+    words = zi.WORDS if kind == "2" else [(c, 0, c, e) for c in range(3) for e in range(3)]
+    return any(
+        len(zi.exchange_pts(kind, w, s[0], 0.01)[0]) and len(b2.pts(kind, w[2], s[2], 0.01))
+        and len(b3.pts(kind, w[3], s[3], 0.01)) for w in words)
 
 
 if __name__ == "__main__":

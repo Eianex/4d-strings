@@ -1,4 +1,4 @@
-"""Three-family hits of z6ii_rest_scan.py: full charged content by sector, from the index program.
+"""Three-family hits of z6ii_rest_scan.py: full charged content by sector eta^b, from the index program.
 
 Per distinct model (gauge group, content): is every root with Standard Model charge inside
 SU(3) x SU(2) (`other roots`), chiral multiplets as {(l1, l2, 2T, 6Y): [number by sector]},
@@ -14,15 +14,17 @@ from collections import Counter, defaultdict
 import e6_next_class as nc
 import e6_z6i_scan as sc
 import numpy as np
+import z3xz6_index as zx
 import z6ii_rest_index as zr
 
 NAMES = {(0, 1, 1, 1): "Q", (1, 0, 0, -4): "u", (1, 0, 0, 2): "d", (0, 0, 1, -3): "L",
          (0, 0, 0, 6): "e"}
 
 
-def multiplets(q, n, fr):
-    """{(l1, l2, 2T, 6Y): number} of left-handed fields (not net)."""
+def multiplets(q, n, fr, zero):
+    """{(l1, l2, 2T, 6Y): number} of left-handed fields (not net); zero: neutral states."""
     a, b, r, f = fr
+    q, n = np.vstack([q, np.zeros((1, 18))]), np.append(n, zero)
     lab = np.round(np.stack([2 * q @ a, 2 * q @ b, 2 * q @ r], 1)).astype(int)
     y = 6 * q @ f - 4 * lab[:, 0] - 2 * lab[:, 1] - 3 * lab[:, 2]
     assert np.abs(y - np.round(y)).max(initial=0) < 1e-4
@@ -35,23 +37,34 @@ def model(row):
     return zr.Model(row["case"], d, h, row["k"], dl)
 
 
-def fields(m, r):
-    """{(a, b): (charges, numbers)} of the left-handed chiral fields, gauginos removed; r: roots."""
+def labels(m, q):
+    """Exact integer labels of charges: (unique rows, index of each charge)."""
+    y = 72 * q @ zx.basis(m.case).T
+    z = np.round(y).astype(np.int64)
+    assert np.abs(y - z).max() < 1e-3
+    u, inv = np.unique(z, axis=0, return_inverse=True)
+    return u, inv.ravel()
+
+
+def fields(m):
+    """{(a, b): (charges, numbers)} of the left-handed chiral fields, gauginos removed."""
     out = {}
     for a in (0, 1):
         for b in range(6):
             q, n = m.states(a, b, -0.5)
             q, n = sc.euclid(q[n > 0]), n[n > 0]
-            if b == 0 and len(q):
-                key, inv = np.unique(np.round(q, 5) + 0.0, axis=0, return_inverse=True)
-                w = np.bincount(inv.ravel(), n)
-                _, _, ph, x = m.left(a, 0)
-                p = sc.euclid(m.left(a, 0)[0][zr.near(ph) & (x > 0)])
-                for t in np.unique(np.round(p, 5) + 0.0, axis=0):
-                    i = np.abs(key - t).max(1).argmin()
-                    assert np.abs(key[i] - t).max() < 3e-5 and w[i] > 0.99
-                    w[i] -= 1
-                q, n = key[w > 0.5], w[w > 0.5]
+            if len(q):
+                key, inv = labels(m, q)
+                w = np.bincount(inv, n)
+                p, _, ph, x = m.left(a, 0)
+                p = sc.euclid(p[zr.near(ph) & (x > 0)]) if b == 0 else []
+                index = {tuple(t): i for i, t in enumerate(key.tolist())}
+                for t in {tuple(t) for t in labels(m, p)[0].tolist()} if len(p) else ():
+                    w[index[t]] -= 1
+                assert (np.abs(w - np.round(w)) < 1e-6).all() and w.min() > -1e-6
+                first = np.zeros(len(key), int)
+                first[inv[::-1]] = np.arange(len(q))[::-1]
+                q, n = q[first][w > 0.5], np.round(w[w > 0.5])
             out[a, b] = q, n
     return out
 
@@ -64,11 +77,13 @@ def analyse(row):
     y = f - (4 * a + 2 * b) / 3 - w
     sm = np.array([a, b, w, y])
     charged = int((np.abs(r @ sm.T).max(1) > 1e-4).sum())
-    by = fields(m, r)
+    by = fields(m)
     con = defaultdict(dict)
-    for s, (q, n) in by.items():
-        if len(q):
-            for k, v in multiplets(q, n, fr).items():
+    for s in range(6):  # roots of the sector x join (0, b) and (1, b): only b labels a multiplet
+        q, n = (np.concatenate([by[a_, s][i] for a_ in (0, 1)]) for i in (0, 1))
+        zero = sum(m.neutral(a_, s, -0.5) for a_ in (0, 1)) - 14 * (s == 0)  # Cartan gauginos
+        if len(q) or zero:
+            for k, v in multiplets(q, n, fr, zero).items():
                 con[k][str(s)] = v
     tot = {k: sum(v.values()) for k, v in con.items()}
     if sum(tot.get(k, 0) - tot.get(nc.bar(k), 0) for k in NAMES) < 0:
@@ -80,7 +95,7 @@ def analyse(row):
              if k != nc.bar(k) and (k in NAMES or (nc.bar(k) not in NAMES and k > nc.bar(k)))}
     lh = {"all": Counter({tuple(x): 1 for q, _ in by.values() for x in q})}
     left = sc.breaking(lh, r, fr)
-    return {"case": row["case"], "group": row["group"], "neutral vectors besides 14": neutral,
+    return {"case": row["case"], "neighbour": row["216 delta"] is not None, "group": row["group"], "neutral vectors besides 14": neutral,
             "three exact": exact, "other roots with SM charge": charged - 8,
             "pairs": {k: v for k, v in sorted(pairs.items()) if v},
             "octets by sector": con.get((1, 1, 0, 0), {}),

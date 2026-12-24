@@ -122,7 +122,9 @@ def main(src, path):
         t0, key = time.time(), tuple(row["id"][:4])
         if key not in pars:
             pars = {key: q3.Lattice(key[0], q3.TYPES[key])}
-        lat = r2.Neighbour(pars[key], row["c"])
+        lat = pars[key]
+        for c in row.get("chain") or [row["c"]]:
+            lat = r2.Neighbour(lat, c)
         # true rank: no root of Gamma' projects to zero, so no neutral current beyond I
         pr = lat.x @ lat.g @ lat.i.T
         assert np.abs(pr).max(1).min() > EPS
@@ -138,7 +140,8 @@ def main(src, path):
                 if not r[4] and set(r[3]) == {3}:
                     hits.append({"6 h": h6, "kind": r[0], "F": r[1],
                                  "roots": [int(i) for i in r[2]]})
-        out = {"fingerprint": fp, "id": row["id"], "c": row["c"], "classes": len(hs),
+        out = {"fingerprint": fp, "id": row["id"], "c": row.get("chain") or row["c"],
+               "classes": len(hs),
                "contents": dict(spread), "table": [[*k, v] for k, v in stat.items()], "hits": hits,
                "seconds": round(time.time() - t0, 1)}
         with path.open("a", encoding="utf8", newline="\n") as fh:

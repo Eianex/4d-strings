@@ -2,8 +2,9 @@ r"""Extra order-2 shifts on the rank 12 and 10 lattices of quotient-three (task 
 
 Run: python FILE check E4B|E4A N   exact engine against the count, N shifts per lattice
      python FILE one OUT.jsonl [again]  every order-2 shift of the eleven lattices, all h
+     python FILE e3a-compare OUT.jsonl    its lattices of rank 12 and 10 against the eleven
      python FILE closure ONE.jsonl OUT.jsonl  neighbours of the new lattices, until none is new
-     python FILE e3a OUT.jsonl A B blocks A..B of the order-3 shifts of the frame E3A
+     python FILE e3a OUT.jsonl A B [SIZE]  blocks A..B of the order-3 shifts of the frame E3A
 """
 
 import itertools
@@ -441,9 +442,9 @@ if __name__ == "__main__" and sys.argv[1] == "one":
     one_step(sys.argv[2], sys.argv[3:] == ["again"])
 
 
-def e3a(path, start, stop):
+def e3a(path, start, stop, size=729):
     """Order-3 shifts of the 6A frame E3A that move the fixed points of theta: types of lattices.
-    Block n = one class of H1[3] up to sign, all 3^6 gauge parts. One json line per block."""
+    Block n = one class of H1[3] up to sign, with all the 3^6 gauge parts or `size` random ones."""
     from quotient_three import rank3
     from quotient_three_flux import null3, quotient
     m = q3.vf.six_a_model("E3A")
@@ -461,8 +462,9 @@ def e3a(path, start, stop):
     for n in range(start, min(stop, len(cls))):
         t0, stat, ex = time.time(), Counter(), {}
         c0 = sum(x * b for x, b in zip(cls[n], extra, strict=True))
-        for y in itertools.product(range(3), repeat=len(fix)):
-            c = (c0 + np.array(y) @ free) % 3
+        ys = np.array(list(itertools.product(range(3), repeat=len(fix))))
+        for y in ys[np.random.default_rng(n).permutation(len(ys))[:size]]:
+            c = (c0 + y @ free) % 3
             if (c @ g @ c) % 3:
                 continue
             b = quotient(c, g)
@@ -474,7 +476,7 @@ def e3a(path, start, stop):
             ev = np.linalg.eigvals(th)
             pr = x @ g @ inv.T @ np.linalg.inv(inv @ g @ inv.T) @ inv
             nn = Counter(np.round(norm(pr, g), 3).tolist())
-            ang = Counter(np.round(np.angle(ev) * 6 / 2 / np.pi).astype(int).tolist())
+            ang = Counter(np.abs(np.round(np.angle(ev) * 6 / 2 / np.pi)).astype(int).tolist())
             key = repr((len(inv), round(np.linalg.det(inv @ g @ inv.T)),
                         round(np.prod([abs(1 - t) for t in ev if abs(1 - t) > EPS])),
                         [ang[k] for k in (0, 1, 2, 3)], len(x), sorted(nn.items())))
@@ -488,7 +490,7 @@ def e3a(path, start, stop):
 
 
 if __name__ == "__main__" and sys.argv[1] == "e3a":
-    e3a(sys.argv[2], int(sys.argv[3]), int(sys.argv[4]))
+    e3a(sys.argv[2], *map(int, sys.argv[3:]))
 
 
 def closure(src, path):
@@ -527,3 +529,20 @@ def closure(src, path):
 
 if __name__ == "__main__" and sys.argv[1] == "closure":
     closure(sys.argv[2], sys.argv[3])
+
+
+if __name__ == "__main__" and sys.argv[1] == "e3a-compare":
+    # the lattices of rank 12 and 10 of an e3a file against the eleven, by fingerprint
+    q3.FRAMES["E3A"] = q3.FRAMES["E4A"]                       # same left angles after `maximal`
+
+    def mark(frame, c):
+        lat = q3.Lattice(frame, c)
+        lat.odd, lat.fixed = [], int((lat.x @ lat.a == lat.x).all(1).sum())
+        lat.full = q3.FRAMES[frame][0]
+        lat.key = lambda: Neighbour.key(lat)
+        return fingerprint(lat)
+    old = {mark(k[0], c): k for k, c in q3.TYPES.items()}
+    todo = {(eval(k)[0], eval(k)[4], c) for r in map(json.loads, open(sys.argv[2]))
+            for k, _, c in r["types"] if eval(k)[0] in (10, 12)}
+    print(len(todo), Counter(str(old.get(mark("E3A", c)))
+                             for *_, c in sorted(todo)))

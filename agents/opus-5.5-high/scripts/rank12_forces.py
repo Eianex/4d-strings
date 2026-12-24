@@ -28,7 +28,7 @@ XS = np.arange(2, 40, .1)
 def extras(t):
     out = {}
     for s, d in PAIR.items():
-        a, b = t.get(s, (0, 0))
+        a, b = t.get(s, (0, 3))                                  # absent: three conjugates only
         assert abs(a - b) == 3
         n = min(a, b) - (s == "L")
         if n:

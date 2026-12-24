@@ -1281,6 +1281,32 @@ def test_r6140_r6147_s5c_mirror_symmetry_and_vacuum():
     assert len(four) == 18 and {round(x["size"]) for x in four} == {8, 34, 38}
 
 
+def test_r6154_r6159_s5c_light_content_and_v12():
+    """The stored forces with the content of V20, V18 and V12; V12 has no F term to order 5; the
+    hidden meson is odd; V18 has 22 massive neutral fields and QQQL starts at order 4."""
+    import numpy as np
+    _program()
+    import e6_v18_family as f
+    data = json.loads((f.ROOT / "e6_v18_forces.json").read_text())
+    for name, scale in (("V (0 pairs)", 1.3e8), ("V20 (4 pairs)", 4.1e10), ("V18 (5 pairs)",
+                        1.3e11), ("V12 (6 pairs)", 3.8e11)):
+        x = data[name]
+        assert abs(x["edge of weak coupling"]["m_S"] / scale - 1) < .06
+        fit = x["fit of R6137-R6139 (A, one mass / exotics equal at M_s)"]
+        assert all((y[1] is None) == (name[:3] != "V (") for y in fit)
+    v12, v18 = f.Model(f.units(f.V12), 0), f.Model(f.units(f.V18), 1)
+    assert len(v12.on) == 12 and not f.sources(v12) and f.sources(v18)
+    size, broken, _ = f.flat(f.units(f.V12))
+    assert size > 0 and broken == 8                            # D-flat, only hypercharge left
+    assert f.low(f.MESON, v18.on) is None and f.low(f.MESON * 2, v18.on) == 27
+    assert v18.solve() < 1e-20
+    even = [f.S[i] for i in f.EVEN]
+    assert int((np.linalg.svd(v18.matrix(even, even, top=4))[1] > 1e-8).sum()) == 22
+    qqql = json.loads((f.ROOT / "e6_v18_family.json").read_text())["meson, V18"][
+        "Q Q Q L: {L: {order: number of Q triples}}"]
+    assert min(int(k) for x in qqql.values() for k in x) == 4
+
+
 def test_r6148_r6153_p2_and_p3():
     """Selection rules from the stored labels, the vevs that could break the weak SU(3), the
     valley against g^2 and the Fayet-Iliopoulos masses of the 5D scalars."""
@@ -1317,3 +1343,131 @@ def test_r6148_r6153_p2_and_p3():
     assert {t: z[1][0] for t, z in low.items()} == {"P": "N", "P2": "Q", "P3": "Q"}
     assert low["P2"][1][3] < -8 and low["P3"][1][3] < -1
     assert all(z["both"] == 0 for z in data["weak_su3"]["P2"])
+
+
+def test_r6160_r6163_s5c_blind_test():
+    """The stored blind test: checks of the integrals, the four verdicts, the light coloured state
+    and the count of planes with its chance probability."""
+    import math
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    d = json.loads((root / "e6_down_leptons_s5c.json").read_text())
+    frozen = json.loads((root / "e6_down_frozen.json").read_text())["A = 25.0"]
+    error = d["largest error: phases of the four products, closure of the orderings"]
+    assert error["phases"] < 1e-9 and max(error.values()) < .01
+    assert d["V: lowest order of Q d H_d and L e H_d with the theta^4 Higgs"] == [4, 4]
+    five = d["|I|, five fields, A = 22.6, 25, 29.5"]
+    assert len(five) == 38 and five["195 53 204 28 178"][1] > .9 * five["195 159 107 35 137"][1]
+    for name, zero in (("V21, A = 25.0", False), ("V18, six stored solutions, A = 25.0", True)):
+        x = {k: d[name][k]["5, 50, 95 %"] for k in ("b/t", "tau/t", "s/b", "mu/tau")}
+        assert all(25 < x[k][1] / frozen[k] < 45 for k in ("b/t", "tau/t"))
+        assert (x["s/b"][2] < 1e-9 and x["mu/tau"][2] < 1e-9) == zero
+    top, charm = (v for k, v in d["lightest exchange: mass, share, side"].items()
+                  if k[:9] in ("(195, 159", "(124, 147"))
+    assert all(.14 < z["mass"] < .163 and z["share"] > 1 for z in top) and charm == [None] * 3
+    ratio = "|I| Q124 u147, Q195 u159, ratio"
+    kinds = [z[ratio][0][2] for c in d["chance: planes of the nine limits"]
+             if c["A"] and not c["massless extras"] for z in c["kinds"]]
+    low, high = frozen["c/t"] / 2.4, .0028 * 2.4                   # window of the frozen report
+    assert sum(low < z < high for z in kinds) == 1 and len(kinds) == 5
+    hit = math.log10(2.4 ** 2) / 4                                 # log-uniform between 1e-4 and 1
+    assert abs(1 - (1 - hit) ** (len(kinds) + 1) - .72) < .01      # the sixth is in R6138
+
+
+def test_r6164_r6168_and_r6301_r6305_s5c_decision():
+    """Stored censuses of S5c and their check with independent code."""
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    d, exact, pairs, census, forces = (json.loads((root / f"{n}.json").read_text()) for n in (
+        "e6_s5c_decision", "s5c_check_exact", "s5c_check_pairs", "s5c_check_census",
+        "s5c_check_forces"))
+    even = [set(on) for on, rank, meson in d["parities"] if rank == 8 and meson == "even"]
+    assert [len(x) for x in even] == [24, 24] and even[0] != even[1]
+    assert d["exact"]["minimal monomials of W, by order"] == {"4": 9, "5": 18, "18": 342, "20": 45}
+    # the maximal sets contain no term, and one more field always brings one
+    for x in exact.values():
+        terms = [frozenset(t) for t in x["terms"]]
+        assert len(terms) == 414 and len(x["maximal"]) == 364
+        field = sorted(set().union(*terms))
+        assert set(field) in even
+        for s in ({i for b, i in enumerate(field) if mask >> b & 1} for mask in x["maximal"]):
+            assert not any(t <= s for t in terms)
+            assert all(any(t <= s | {i} for t in terms) for i in set(field) - s)
+    count = pairs["strict, N=2 rule"]
+    assert count["no D-flat"] + count["extra U(1)"] + count["hypercharge only"] == 364
+    ranks = [json.loads(k.replace("(", "[").replace(")", "]")) for k in count if k[0] == "("]
+    assert max(sum(k[:2]) for k in ranks) == 6                     # seven D-d^c pairs are needed
+    supports = {tuple(sorted(s)) for s in d["census"]["supports"]}
+    assert len(supports) == 384
+    assert supports == {tuple(sorted(s)) for s in census["strict"]["supports"]}
+    assert not any(t <= set(s) for t in terms if len(t) < 6 for s in supports)
+    assert len(d["one pair, census"]["supports"]) == 96
+    miss = [x["A = 25, m_S = m_3/2"]["miss of 1/alpha_1, 1/alpha_3"][0] for x in d["forces"]]
+    assert -3 < min(miss) and max(miss) < -2.1
+    low, high = forces["A = 25"]["miss of 1/alpha_1"]
+    assert abs(low - min(miss)) < .3 and abs(high - max(miss)) < .3
+    assert -2.1 < forces["A = 25, both"][0] and forces["A = 25, both"][1] < -1.2
+
+
+def test_r6169_r6172_s5c_with_computed_couplings():
+    """F = 0 recomputed from the 27 stored couplings and vevs; signs; forces in the mass box."""
+    from itertools import permutations
+    from pathlib import Path
+
+    import numpy as np
+    d = json.loads((Path(__file__).resolve().parents[1] /
+                    "agents/opus-5.5-high/data/e6_six_couplings.json").read_text())
+    c = d["couplings"]
+    known = c["|I| of 5 7 23 29 33 at |z| = 0, 0.2, 0.5: D4 classes"]
+    assert np.allclose(known, c["closed formula, currents on fields (i, j): terms"]["(3, 4)"][0],
+                       rtol=1e-4)
+    assert max(max(x[2:4]) for x in c[
+        "largest |c / (sign F(moved z)) - constant| of the 18 couplings; closure"]) < 3e-3
+    on = (8, 10, 11, 20, 21, 22, 25, 26, 27, 29, 31, 33, 35, 38, 40)
+    good = {x["row"] for x in d["box"]}
+    assert good == {0, 1, 3, 7, 8, 9, 11, 13}
+    for i in good:
+        x = d["vacua"][i]
+        vev, force = dict(zip(on, (complex(*y) for y in zip(*x["vevs"], strict=True)),
+                              strict=True)), {}
+        assert len(x["W"]) == 27
+        for fields, value in x["W"]:
+            for k, f in enumerate(fields):
+                rest = [vev.get(j, 0) for m, j in enumerate(fields) if m != k]
+                term = complex(*value) * np.prod(rest) * (1.3 if len(fields) == 5 else 1)
+                if term:
+                    force.setdefault(f, []).append(term)
+        assert set(force) == {3, 5, 6, 23, 24, 28}
+        assert all(abs(sum(t)) < 3e-3 * max(map(abs, t)) for t in force.values())
+        assert x["lightest"][0] > 1.2 * x["forces"][0]["equal masses"]["g_st"] * max(x["|vevs|"])
+        # R = -1 for the third sextet
+        r = {p: complex(*v) for p, (_, v) in zip(permutations(range(3)), x["W"][21:], strict=True)}
+        assert abs(1 + r[1, 0, 2] * r[0, 2, 1] * r[2, 1, 0] / (
+            r[0, 1, 2] * r[1, 2, 0] * r[2, 0, 1])) < 3e-3
+    equal = [x["equal masses"][0] for x in d["box"]]
+    assert -4.1 < min(equal) and max(equal) < -2.29
+    assert {x["row"] for x in d["box"] if x["share |1/alpha_1| < 2"]} == {0, 9, 11}
+    assert max(x["share |1/alpha_1| < 2"] for x in d["box"]) < .22
+    assert max(x["range 1/alpha_1"][1] for x in d["box"]) < -1.27
+    y = [x["y(M_s)"] for x in d["yukawas"]]
+    assert max(map(max, y)) < .06 and all(max(a) < 2.3 * min(a) for a in y)
+
+
+def test_r6173_r6176_level_two_adjoints_and_p2():
+    """Untwisted adjoints of the level-2 factors by twist; stored string masses of P2."""
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    d = json.loads((root / "e6_next_class.json").read_text())
+    twists = Counter()
+    for x in d["direct"] + d["order-2 quotients"]:
+        twists[x["twist"]] += 1
+        for name, where in x["adjoints by sector"]:
+            if name.endswith("_2"):
+                assert where.get("0", 0) == (x["twist"] == "Z6-II")
+    assert twists == {"Z6-I": 31, "Z6-II": 1}
+    p = json.loads((root / "e6_scalar_masses_p2.json").read_text())
+    at = {y: {(x[0], x[1]): x[3] for x in z} for y, z in p["bulk"].items()}
+    low = at["1/20"]                                          # y^2 = m_3/2^2 / 2: 0.316 M_s
+    assert low["N", -18.0] == -16.8 and low["Q", -6.0] == low["dbar", -6.0] == -4.42
+    shift = [at[y]["N", -18.0] + 18 for y in ("1/50", "1/32", "1/20", "61/1000")]
+    assert shift == sorted(shift) and shift[0] < .6              # vanishes with m_3/2

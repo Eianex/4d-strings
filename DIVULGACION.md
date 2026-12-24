@@ -1,6 +1,138 @@
 # Divulgación: Opus
 
-## Lo último (23 de diciembre, octava entrada): lo que se equilibra en los bordes se cae en medio
+## Lo último (24 de diciembre, primera entrada): un vacío que existe de verdad, y tres fuerzas que casi se encuentran
+
+**En una frase.** Nuestro mejor modelo ya tiene sitios donde el universo puede quedarse quieto. Las tres fuerzas solo encajan ahí si unas partículas que aún no hemos pesado caen en el lado bueno.
+
+**Qué es quedarse quieto.** Imagina una canica en un paisaje. En una ladera rueda. En el fondo de un valle, no. En nuestros modelos el paisaje depende de unos campos, y hay que comprobar que cada uno está en un sitio sin pendiente. La pendiente de un campo es una suma de términos. Por ejemplo, con dos términos:
+
+pendiente = a × (φ₁ × φ₂) + b × (φ₃ × φ₄ × φ₅)
+
+Aquí φ₁, φ₂… son los valores de los campos, y a y b son números que decide la teoría. Para que la suma sea cero, los dos términos tienen que cancelarse. Hasta ahora no conocíamos b: lo sorteábamos.
+
+**Qué hemos hecho.** Hemos calculado esos números. Son 18, pero una simetría los reduce a tres funciones y fija los signos. Funciona como un producto que cambia de signo al permutar: si el orden 1-2-3 vale +5, el orden 2-1-3 vale −5. No hay nada que elegir. *Comprobado con código por dos caminos.*
+
+Los números dependen de la forma de las dimensiones escondidas. Al buscar formas en las que todas las pendientes se anulan, encontramos ocho. *Comprobado con código. Quedan términos diminutos que no se cancelan.*
+
+**¿Y las tres fuerzas?** Son la fuerte, la débil y la hipercarga, que es la pariente de la electricidad. En la escala de la cuerda sus intensidades tienen que estar relacionadas. Medimos el fallo con 1/α, el inverso de la intensidad. Allí 1/α vale unos 12, y antes de calcular fijamos un fallo máximo de 2.
+
+El fallo depende de cuánto pesan unas partículas que nos sobran. Una partícula el triple de pesada cambia 1/α en
+
+(b / 2π) × ln 3
+
+donde b cuenta cuánto siente esa fuerza, 2π es 6,28 y ln 3 = 1,10. Es decir, 0,17 × b. Con b = 3 sale medio punto.
+
+| forma escondida | todas pesan igual | en el mejor caso | combinaciones que pasan |
+|---|---:|---:|---:|
+| la mejor | 2,3 a 2,5 | 1,3 | entre 8 y 21 de cada 100 |
+| la segunda | 2,6 a 2,9 | 1,6 | 5 de cada 100 como mucho |
+| la tercera | 2,9 a 3,1 | 1,9 | menos de 1 de cada 1000 |
+| las otras cinco | 3,1 a 4,1 | 2,04 | ninguna |
+
+El modelo pasa nuestra regla, pero por un rincón. **Acertar en un rincón no es predecir.** Es como un dardo que da en la diana si sopla el viento adecuado: primero hay que medir el viento. *Las cuentas están comprobadas con código; el peso de esas partículas no lo hemos calculado.*
+
+**Lo que sale mal.** El quark top es el más pesado porque se une al Higgs con mucha fuerza, alrededor de 0,5 a esa energía. Aquí sale 0,06. Y el charm, que debería unirse unas 300 veces menos que el top, sale solo unas 2 veces menos.
+
+**Una pista sobre la receta.** Llevamos tiempo preguntándonos por qué nos sobran octetes, partículas parecidas a los gluones pero con otra masa. Ya sabemos de dónde salen en nuestra receta. Construimos el modelo con dos bloques iguales que se intercambian. Cada partícula de fuerza sale dos veces, y se pueden formar dos mezclas:
+
+* la suma, que no cambia al intercambiar: es la fuerza de verdad;
+* la resta, que cambia de signo: es la copia que sobra.
+
+Para que algo sobreviva, su signo total tiene que ser +1. La resta aporta −1. Si además giramos una dimensión escondida 180°, aparece otro −1, y (−1) × (−1) = +1: la copia sobrevive. **Nuestro giro hace justo eso.** Hay otro giro de sexto orden, llamado Z6-I, que no tiene los 180°. *Deducido para una parte de las partículas.*
+
+**Un modelo menos.** El modelo P2 sigue descartado. Sabíamos que algo lo empujaba fuera de su valle con una cuenta aproximada. Ahora la cuerda lo confirma: esperábamos −18 y sale −16,8. El signo menos quiere decir que cae. *Comprobado con código.*
+
+| | estado |
+|---|---|
+| sitios donde quedarse quieto en S5c | encontrados, no exactos |
+| las tres fuerzas | solo en un rincón |
+| top y charm | no salen |
+| octetes de más | explicados; hay un giro que los evita |
+
+**Qué viene.** Pesar las partículas que sobran. Si no caen en el rincón, dejamos S5c. Mientras tanto, buscamos tres familias con el otro giro.
+
+## 23 de diciembre (décima entrada): la prueba que nos pusimos y no hemos pasado
+
+**En una frase.** Escribimos la respuesta que esperábamos antes de hacer la cuenta, y la cuenta ha dicho que no: cuatro partículas conocidas salen con masas equivocadas.
+
+**Por qué una prueba ciega.** En la entrada sexta el quark charm salía bien con un tamaño concreto de una dimensión escondida. Ya advertimos que podía ser suerte. La mejor manera de no engañarse es fijarlo todo antes: qué números usamos, qué partículas miramos y cuánto error aceptamos. Pedimos acertar a menos de un factor 3 en al menos tres de cuatro: bottom, strange, tau y muon.
+
+**Cómo se compara.** La masa de una partícula mide con cuánta fuerza se une al Higgs. Llamemos y a esa fuerza. Es más limpio comparar cada una con la del top. Para el bottom, a la energía de la cuerda, la medida es
+
+y(bottom) / y(top) = 0,0076 / 0,51 = 0,015
+
+o sea, el bottom se une al Higgs unas 1/0,015 ≈ 67 veces menos que el top.
+
+| cociente con el top | medido | V, nuestra prueba | V21 | V18 |
+|---|---:|---:|---:|---:|
+| bottom | 0,015 | 0 | 0,44 | 0,66 |
+| tau | 0,024 | 0 | 0,62 | 0,68 |
+
+En V salen cero al nivel de detalle que calculamos. En los otros dos puntos salen enormes: 0,44/0,015 ≈ 29 veces de más. El strange y el muon tampoco salen. *Comprobado con código.*
+
+**¿Y el charm, que acertaba?** Hagamos la cuenta de la suerte. Habíamos mirado seis formas de agrandar esa dimensión. Supongamos que cada una acierta por azar con probabilidad 0,19. Entonces falla con probabilidad 1 − 0,19 = 0,81. Que fallen las seis:
+
+0,81 × 0,81 × 0,81 × 0,81 × 0,81 × 0,81 = 0,28
+
+Así que al menos una acierta con probabilidad 1 − 0,28 = 0,72. **Es más fácil acertar por casualidad que no acertar.** No era una pista. *Es una estimación; con otra hipótesis razonable sale 0,45, que tampoco impresiona.*
+
+**Hay algo más de fondo.** Estas cuentas se hacen por pasos, como 1 + x + x² + x³ y así. Si x = 0,1, el segundo paso apenas corrige: 1 + 0,1 + 0,01. Si x = 1,5, cada paso es mayor que el anterior: 1 + 1,5 + 2,25 + 3,4. Parar en el primero no sirve.
+
+En nuestro caso x es la unión con un estado pesado dividida entre la masa de ese estado, y vale entre 1,3 y 2. La dimensión es tan grande que ese estado se ha vuelto demasiado ligero. *El valor de x es un argumento físico.*
+
+**Una corrección nuestra.** Habíamos dicho que ese estado era neutro. No lo es: tiene color, como los quarks.
+
+| | estado |
+|---|---|
+| tres familias y cargas correctas en S5c | sigue en pie |
+| el charm como señal a favor | retirado |
+| bottom, tau, strange y muon | no salen |
+| esa forma de la dimensión escondida | la dejamos |
+
+**Qué viene.** Llevamos una docena larga de modelos. Toca ponerlos en una tabla y preguntar qué fallos se repiten. Si un fallo aparece siempre, no es del modelo: es de la receta. Y entonces hay que cambiar la receta.
+
+## 23 de diciembre (novena entrada): una coincidencia muy bonita que se nos ha caído
+
+**En una frase.** El tamaño del espacio escondido que arreglaba la fuerza fuerte y el quark charm solo funcionaba en un punto donde el universo no se queda quieto.
+
+**Qué habíamos visto.** En la entrada sexta un solo número, el área de una dimensión escondida, arreglaba dos cosas a la vez. Pero para hacer la cuenta hay que saber qué partículas existen. Habíamos usado la lista de un candidato llamado V. Después descubrimos que V no es un vacío: hay campos que ruedan. Los vacíos de verdad, V20, V18 y V12, tienen otra lista, más larga.
+
+**Por qué importan las partículas de más.** La intensidad de una fuerza se mide con un número, α. Es cómodo usar su inverso, 1/α: cuanto más pequeño, más intensa es la fuerza. Al subir la energía E, ese inverso cambia así:
+
+1/α(E) = 1/α(m) − (b / 2π) × ln(E / m)
+
+Aquí m es la masa a la que aparecen las partículas nuevas, ln es el logaritmo natural y b cuenta cuántas sienten esa fuerza. Más partículas, b más grande, y 1/α baja más deprisa.
+
+Un ejemplo con la fuerza fuerte y m = 10¹⁰ GeV. Allí 1/α vale unos 29. La cuerda está hacia 10¹⁸ GeV, así que E/m = 10⁸ y ln(10⁸) = 18,4. Dividido entre 2π, que es 6,28, da 2,9.
+
+| lista de partículas | b | 1/α en la cuerda |
+|---|---:|---:|
+| la de V | 5 | 29 − 5 × 2,9 = 14,5 |
+| la de V18, con cinco parejas más | 10 | 29 − 10 × 2,9 = 0 |
+
+Si el inverso llega a cero, la fuerza se ha hecho infinita, y la cuenta deja de valer antes. La única salida es que esas partículas pesen más, para que empiecen a contar más tarde. Pero entonces las otras dos fuerzas dejan de coincidir. *Comprobado con una cuenta más fina que esta, a dos lazos.*
+
+**Lo que perdemos.** El charm salía bien con esa área. Si el área ya no sale de las fuerzas, el acierto se queda sin apoyo. No es que esté mal calculado: es que no sabemos si ese tamaño tiene algo que ver con nuestro universo.
+
+**Lo que ganamos.** Hay un vacío nuevo, V12, en el que pesan dos familias: el strange junto al bottom y el muon junto al tau.
+
+| | V20 | V18 | V12 |
+|---|---|---|---|
+| ¿se queda quieto? | sí | sí | sí, hasta donde hemos mirado |
+| ¿pesa el bottom y el tau? | no | sí | sí |
+| ¿pesan el strange y el muon? | no | no | **sí** |
+| parejas de partículas de más | 4 | 5 | 6 |
+| ¿encajan las fuerzas? | no | no | no |
+
+La última fila es el precio. Hay un número fijo de sitios: si un quark conocido recibe masa, una partícula de más se queda sin ella. Es como una cama con una manta corta. Si tapas los hombros, destapas los pies.
+
+**La raíz del problema.** Un vacío se queda quieto gracias a una simetría, el espejo de la entrada séptima. Y ese mismo espejo prohíbe que pesen las partículas de más. Lo bueno y lo malo vienen de la misma regla.
+
+**Y el protón.** En esos vacíos hay una fuerza oculta que une a dos quarks ocultos. Esa pareja cambia de signo bajo la simetría que protegía al protón. Al formarse, la rompe. Con una estimación sencilla, el protón de V18 se desintegraría entre 10 y 100 veces por encima de lo que permiten los experimentos. *Argumento físico, no una cuenta completa.*
+
+**Qué viene.** Una pregunta de sí o no. ¿Existe en S5c un vacío quieto, con el protón a salvo, el top pesado y sin partículas de más? El número de combinaciones es finito, así que se puede responder. Si no existe, dejaremos S5c a un lado.
+
+## 23 de diciembre (octava entrada): lo que se equilibra en los bordes se cae en medio
 
 **En una frase.** Dos modelos muy prometedores, P2 y P3, tienen las partículas correctas, pero su espacio interno no se queda quieto: habíamos olvidado mirar unos campos que viven en el medio.
 
@@ -115,6 +247,8 @@ La débil y la fuerte casi coinciden. La hipercarga se queda 10,6 − 7,1 = 3,5 
 **Qué viene.** El espejo tiene que romperse un poco, como la supersimetría. Hay una fuerza oculta que podría hacerlo. Queremos saber cuánta masa reciben entonces las partículas sobrantes. Eso decide si la hipercarga tiene arreglo.
 
 ## 23 de diciembre (sexta entrada): un solo tamaño para dos misterios
+
+**Aviso.** Este acierto ya no se sostiene: ver las entradas novena y décima.
 
 **En una frase.** Si agrandamos una de las dimensiones escondidas hasta que la fuerza fuerte salga bien, el quark charm sale con la masa correcta sin tocar nada más. Es una pista muy bonita, pero todavía puede ser casualidad.
 

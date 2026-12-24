@@ -27,7 +27,7 @@ import networkx as nx
 import numpy as np
 from scipy.optimize import least_squares
 
-MS = 5e17
+MS = 1.12 * 1.217e18                                                # 1 / sqrt(alpha') in GeV: the unit of the vevs (a2cubed-28-qqql)
 TYPES = {"d": ("M", "mo", 9), "e": ("mE",), "L": ("mL", "mH")}
 # Yukawas relative to the top (down and lepton relative to the up-type top): target log10 and half width that costs nothing
 WANT = {"yu": ((-5.2, 1.3), (-2.5, 0.9), (0, 9)), "yd": ((-4.7, 1.2), (-3.4, 1.1), (-1.9, 0.9)), "ye": ((-5.0, 1.2), (-2.7, 1.1), (-1.7, 0.9))}

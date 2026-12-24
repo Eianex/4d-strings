@@ -2,6 +2,12 @@
 
 Tarea `a2cubed-28-joint`, opus-5.5-high (Opus 5.6), 24 de diciembre de 2026. Trabajo en curso.
 
+**Parcial (18:20).** Hay conjuntos mucho mejores que los dos de partida. Uno de 25 vevs pasa o casi pasa once de los doce puntos: F = 0 hasta términos de 7 vevs, μ a 7 vevs,
+los 24 pares d, e, L con masa, protón de dimensión 5 y 6, y las tres matrices de Yukawa con jerarquía razonable. F = D = 0 está resuelto en números (residuo 10⁻¹⁵) en 3 de 5 sorteos.
+**Lo único que falla son las fuerzas**: error de 3 a 5 en 1/α, porque varios pares d, L y e son demasiado ligeros. *Numerical, búsqueda en curso.*
+
+**Cambio de unidad.** Los criterios decían M_s = 5·10¹⁷ GeV. `a2cubed-28-qqql` ha mostrado que los vevs están en 1/√α′ = 1,4·10¹⁸ GeV. Uso esa unidad para todos los conjuntos, viejos y nuevos.
+
 ---
 
 # Criterios, escritos antes de buscar

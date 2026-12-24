@@ -1,5 +1,8 @@
 # ¿Tiene un vacío bueno el modelo Z6-I sin supersimetría con SU(4)₂?
 
+> **Aviso del 24 de diciembre de 2026. El veredicto de cierre está en suspenso.** La función `flat` de `e6_z6i_even.py` llevaba un factor i de más, que borraba la parte con un giro θ impar en los escalares sin torcer y de θ² con p_perp² = 1. Afecta a los dobletes (2,0) de −27 a −29, a los (6,2) y (2,0) con carga corta y a la dirección neutra de pendiente −5,35. El código está corregido (comprobado aparte: z·f(z) → 1); **los números de este informe y de `e6_z6i_su4.json` son los de antes**. Siguen en pie el espectro, el singlete cargado de −73,4 y los multipletes 4 de SU(4) taquiónicos en los sectores con θ impar, y la energía de vacío, que no usa esa función. Por tanto **el origen no es un vacío**, pero «no hay vacío cerca del origen» (punto 4) no está demostrado. Lo recalcula la rama `z6i-stability`.
+
+
 Tarea `z6i-su4`, opus-5.5-high (Opus 5.6), 24 de diciembre de 2026. Continúa `z6i-class.md`.
 
 ## Resultado

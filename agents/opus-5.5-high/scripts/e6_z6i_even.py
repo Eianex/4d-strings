@@ -153,9 +153,10 @@ def bose(z, tau):
 
 
 def flat(z, tau):
-    """f of the header, any z: theta functions centred."""
+    """f of the header, any z: theta functions centred, z f(z) -> 1 at z = 0 (until 24 Dec 2026
+    there was a factor of i too much here, which removed O for the fields with p_perp^2 = 1)."""
     t = 2 * tau
-    return sm.dth1(1, 0, t) / tp.th1d(.5, -1, z, t) * tp.th1d(0, -1, z, t) / sm.th(0, .5, 0, t)
+    return bose_any(z, t) * tp.th1d(0, -1, z, t) / sm.th(0, .5, 0, t)
 
 
 class Even:

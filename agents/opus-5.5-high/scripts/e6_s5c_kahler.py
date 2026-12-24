@@ -17,7 +17,12 @@ Checks: two untwisted fields of the same plane (C = 0, zeta = kappa^2) and of di
 a modulus (modular weight -1/2); the coefficient of |x|^-2 is -q.q';
 the three channels match where they meet; zeta is symmetric in f and s although f and s enter the
 integral in different ways; the pole at x -> 1 gives the known cubic couplings.
-A physical Yukawa coupling is y = y_0 [1 + kappa^2 sum |v|^2 / 2 - sum_(three fields) zeta |v|^2/2].
+A physical Yukawa coupling is y = y_0 [1 + kappa^2 sum |v|^2 / 2 - sum_(three fields) zeta |v|^2/2],
+and |v|^2 is the moment s dK/ds that D = 0 fixes. A vev s inside y_0 adds its own factor: with
+K = u + zeta_ss u^2 / 4 + zeta_st u |t|^2, u = |s|^2, it is
+1 - zeta_ss |s|^2 / 4 - zeta_st |t|^2 / 2:
+the own term counts half (`total`).
+[Corrected 2026-12-24, R6202: e6_s5c_joint had 1/2 twice.]
 """
 
 import itertools
@@ -257,6 +262,16 @@ class Kahler:
                 total += 2 * PI * (hi - lo) / 2 * (w * (mean(t) - pole)).sum()
             total += 2 * PI * (a[1:] * np.exp(-keep[1:] * top) / keep[1:]).sum()
         return {"C": float(total), "poles": poles}
+
+
+def total(zeta, on):
+    """Sum of zeta over the fields of the coupling, for each vev of `on`; zeta = {name: row}. A name
+    "s20" is the vev of field 20, whose own term counts half (R6202)."""
+    z = np.array(list(zeta.values()), float)
+    for row, name in zip(z, zeta, strict=True):
+        if name[0] == "s":
+            row[list(on).index(int(name[1:]))] /= 2
+    return z.sum(0)
 
 
 def closed(rr, odd=0):

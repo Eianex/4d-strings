@@ -1,5 +1,8 @@
 # ¿Hay un punto de S5c que lo pase todo a la vez?
 
+> **Corrección del 24 de diciembre de 2026. El punto 3 cae.** La revisión [`s5c-point3.md`](s5c-point3.md) encontró un factor 2 de más en el término propio de los dos vevs que hacen la masa del top (R6202). En el mismo vacío δ es 0,85 y no 0,50, y y_t es 0,30 y no 0,39. Al volver a elegir los vevs con δ < 0,5, y_t no pasa de 0,17. Los puntos 1 y 2 caen por lo mismo. Lo de abajo se deja como se escribió: los números de δ y de y_t corregido son los viejos. `e6_s5c_joint.py` y `e6_s5c_search.py` ya usan el factor bueno; los datos guardados no se han rehecho.
+
+
 Tarea `s5c-joint`, opus-5.5-high (Opus 5.6), 24 de diciembre de 2026. Continúa [`s5c-top.md`](s5c-top.md) y [`six-couplings.md`](six-couplings.md).
 
 «Vev» es el valor de un campo en el vacío. «Orden n» es un acoplo con n vevs. z son los cuatro módulos complejos del toro del plano 3. m_S es la masa común de las superpartículas y m₃/₂ la del gravitino. Masas y vevs, en unidades de 1/√α′.

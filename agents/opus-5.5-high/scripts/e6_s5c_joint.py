@@ -10,6 +10,8 @@
 Run: python FILE table [--save]
      python FILE filter TORUS.pkl [--save]
      python FILE judge|check TORUS.pkl ORB5.pkl [IN.pkl] [--save]
+The stored delta and y_t of data/e6_s5c_joint.json (`judge`, `check`) are from before the correction
+of R6202, with the own terms of s and s' at twice their weight: point 3 has delta 0.85, not 0.50.
 Supports "5" and "20": the ones with 18 vevs without field 3, and without field 11 (17 vevs).
 """
 
@@ -27,7 +29,7 @@ import e6_s5c_decision as sd
 import e6_s5c_top as st
 import e6_six_couplings as six
 import numpy as np
-from e6_s5c_kahler import Kahler
+from e6_s5c_kahler import Kahler, total
 from scipy.optimize import least_squares, linprog, minimize
 
 ROOT = Path(__file__).resolve().parents[1] / "data"
@@ -271,8 +273,8 @@ def verdict(fam, row, seeds=(1, 2, 3), full=True, window=True, delta=None, zeta=
     zeta, bad = zeta or metric(fam, s, on, z)
     k2 = g * g / 4
     # y / y0 = 1 - delta / 2 = 1 + kappa^2 / 2 sum x_a (1 - sum over Q, u, Hu, s, s' of zeta_a /
-    # kappa^2); the error of the rule is delta^2 / 2
-    c = k2 / 2 * (1 - np.array(list(zeta.values())).sum(0))
+    # kappa^2), with the own terms of s and s' halved (R6202); the error of the rule is delta^2 / 2
+    c = k2 / 2 * (1 - total(zeta, on))
     best = vac.best(v, i, c, seeds=8 if delta else 4, window=window, delta=delta)
     if not best:
         return out | {"zeta/kappa^2": zeta, "with the limit on delta": None}
@@ -354,7 +356,7 @@ def check(args):
         for i in on:
             k = Kahler(fam.t, *sorted((f, S[i])))
             zeta[name].append((2 if k.same else 1) + k.value(boost(z), 11.)["C"] / PI)
-    c = k2 / 2 * (1 - np.array(list(zeta.values())).sum(0))
+    c = k2 / 2 * (1 - total(zeta, on))
     out |= {"zeta/kappa^2": zeta, "delta at the old vevs": -2 * float(c @ f2)}
     vac = Vacuum(s, w, g)
     x = vac.best(v["cap"], out["I"], c, seeds=4, delta=.495)[0][1]

@@ -27,6 +27,7 @@ import e6_s5c_joint as jo
 import e6_s5c_top as st
 import e6_six_couplings as six
 import numpy as np
+from e6_s5c_kahler import total
 from scipy.optimize import linprog, minimize
 
 GRID, DIRS = (1, 12, 10, 7), [(k, w) for k in range(3) for w in (1, 1j)]
@@ -159,7 +160,7 @@ class Search:
         return best
 
     def climb(self, s, z, zeta, seed, seconds, delta=.5):
-        c = 1.35**2 / 8 * (1 - zeta.sum(0))
+        c = 1.35**2 / 8 * (1 - zeta)
 
         def look(z):
             m = self.gauge(z)
@@ -202,9 +203,9 @@ def main(mode, torus, orb, out, *args):
             found.append(a.descend(x["s"], x["z"], (float(args[1]), float(args[2])), (
                 .085, .195, .32), float(args[3]), 25, .15, False))
         else:
-            zeta = json.loads(jo.OUT.read_text())[args[1]]["verdict"]["zeta/kappa^2"]
-            found.append(a.climb(x["s"], x["z"], np.array(list(zeta.values())), int(args[2]),
-                                 float(args[3])))
+            old = json.loads(jo.OUT.read_text())[args[1]]["verdict"]
+            zeta = total(old["zeta/kappa^2"], old["supports"])
+            found.append(a.climb(x["s"], x["z"], zeta, int(args[2]), float(args[3])))
         Path(out).write_bytes(pickle.dumps(found))
 
 

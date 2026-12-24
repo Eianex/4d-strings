@@ -18,8 +18,10 @@ def operators(m):
     """{name: lists of copies, one weight for each field, that contain the invariant}."""
     g, i = m.sets(), m.ids
     return {
-        "up": (g["Q"], g["u"], g["Hu-"]), "down": (g["Q"], g["d"], g["L-"]),
-        "lepton": (g["L+"], g["L-"], g["e"]), "udd": (g["u1"], g["d2"], g["d"]),
+        "up": (g["Q"], g["u"], g["Hu-"]),
+        "down": (g["Q"], g["d"], g["L-"]),
+        "lepton": (g["L+"], g["L-"], g["e"]),
+        "udd": (g["u1"], g["d2"], g["d"]),
         "QQQL": (g["Q"], i(1, -1, 1, 1), i(-1, 0, -1, 1), g["L-"]),
         "uude": (g["u1"], g["u2"], g["d"], g["e"]),
     }
@@ -52,20 +54,26 @@ def summary(m, mo, kmax):
     out = {}
     for n, x in operators(m).items():
         a = orders(mo, x, kmax if n in ("up", "down", "lepton") else min(kmax, 6))
-        out[n] = {"min": int(a[a >= 0].min()) if (a >= 0).any() else -1,
-                  "entries by order": {int(k): int((a == k).sum()) for k in np.unique(a)}}
+        out[n] = {
+            "min": int(a[a >= 0].min()) if (a >= 0).any() else -1,
+            "entries by order": {int(k): int((a == k).sum()) for k in np.unique(a)},
+        }
         if n == "up":
             out[n]["rank by order, each H_u"] = {
-                h: growth(a[:, :, h], kmax) for h in range(a.shape[2]) if (a[:, :, h] >= 0).any()}
+                h: growth(a[:, :, h], kmax) for h in range(a.shape[2]) if (a[:, :, h] >= 0).any()
+            }
         if n == "down":
             out[n]["rank by order, each H_d"] = {
-                h: growth(a[:, :, h], kmax) for h in range(a.shape[2]) if (a[:, :, h] >= 0).any()}
+                h: growth(a[:, :, h], kmax) for h in range(a.shape[2]) if (a[:, :, h] >= 0).any()
+            }
         if n == "lepton":
             out[n]["rank by order, each H_d"] = {
-                h: growth(a[:, h], kmax) for h in range(a.shape[1]) if (a[:, h] >= 0).any()}
+                h: growth(a[:, h], kmax) for h in range(a.shape[1]) if (a[:, h] >= 0).any()
+            }
         if n in ("QQQL", "uude"):
             out[n]["min by copy of the last field"] = [
-                int(b[b >= 0].min()) if (b >= 0).any() else -1 for b in np.moveaxis(a, 3, 0)]
+                int(b[b >= 0].min()) if (b >= 0).any() else -1 for b in np.moveaxis(a, 3, 0)
+            ]
     return out
 
 

@@ -12,7 +12,6 @@ Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE TABLE.pkl anneal SE
      python FILE TABLE.pkl score "[A]" [DRAWS]
 """
 
-import itertools
 import json
 import pickle
 import sys

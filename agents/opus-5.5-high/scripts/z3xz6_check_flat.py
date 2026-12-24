@@ -10,12 +10,16 @@ because no two components with a vev in the same multiplet differ by a root. Mix
 `descend NAME`   independent of the program: least |D|^2 over complex vevs of all the singlets, with
                  every generator of the group, for both signs of the Fayet-Iliopoulos term.
 `certificate B10`   exact rational Farkas vector on the invariants of the hidden SU(4) x SU(2).
+`cubic NAME`     least k of the up Yukawa and of the dimension-4 operators u d d, Q L d, L L e, with
+                 all singlets and, for A6, with the D-flat sets.
+`triplet`        order of the weak-triplet mass of A6 with the largest D-flat set.
 Run: PYTHONPATH=src;agents/opus-5.5-high/scripts python FILE MODE NAME [KMAX]
 """
 
 import itertools
 import json
 import sys
+from collections import Counter
 from fractions import Fraction as Fr
 
 import numpy as np
@@ -81,7 +85,11 @@ class Flat:
         )
         return (r.x[-1], r.x[:-1]) if r.status == 0 else (None, None)
 
-    def largest(self):
+    def with_fields(self, must):
+        """The largest D-flat set that contains `must`, or None."""
+        return self.largest(must)[0]
+
+    def largest(self, must=()):
         a, b = self.system(self.s)
         n = len(self.s)
         big, eps = 1000.0, 1e-3
@@ -99,7 +107,10 @@ class Flat:
             np.r_[np.zeros(n), -np.ones(n)],
             constraints=rows,
             integrality=np.r_[np.zeros(n), np.ones(n)],
-            bounds=Bounds(np.zeros(2 * n), np.r_[np.full(n, big), np.ones(n)]),
+            bounds=Bounds(
+                np.r_[np.zeros(n), [float(i in must) for i in self.s]],
+                np.r_[np.full(n, big), np.ones(n)],
+            ),
             options={"time_limit": 60},
         )
         if r.x is None:
@@ -285,6 +296,76 @@ def descend(name, starts=12):
         )
 
 
+def cubic(name, kmax=4):
+    x, kmax = Flat(name), int(kmax)
+    ty = x.f.types()
+    c = 1 if (0, 1, 1, 1) in ct.net(ct.total(ct.table(name, x.f.ch, -0.5))) else -1
+
+    def w(*lab):  # labels written for Q = (3bar, 2)_{1/6}: conjugate them when Q is a 3
+        return ty.get(tuple(c * a for a in lab), [])
+
+    ops = {
+        "Q u H_u": (w(-1, 0, 1, 1), w(1, 0, 0, -4), w(0, 0, -1, 3)),
+        "u d d": (w(1, 0, 0, -4), w(-1, 1, 0, 2), w(0, -1, 0, 2)),
+        "Q L d": (w(-1, 0, 1, 1), w(0, 0, -1, -3), w(1, 0, 0, 2)),
+        "L L e": (w(0, 0, 1, -3), w(0, 0, -1, -3), w(0, 0, 0, 6)),
+    }
+    sets = {"all singlets": x.s}
+    if name == "A6":
+        sets["largest D-flat set"] = x.largest()[0]
+        d = ct.z.data()["flat"]["A6"]["fields"]
+        key = {
+            (*map(int, f.n), *f.r.tolist(), *f.charge[:6], *f.charge[12:]): i
+            for i, f in enumerate(x.f.f)
+        }
+        sets["small D-flat set"] = [key[tuple(r)] for r in d]
+    for nm, idx in sets.items():
+        se = zo.Search(x.f, idx, kmax)
+        for op, (a, b, h) in ops.items():
+            n, ex = Counter(), None
+            for tri in itertools.product(a, b, h):
+                r = se.lowest(tri)
+                if r:
+                    n[r[0]] += 1
+                    if ex is None or r[0] < ex[0]:
+                        ex = r
+            print(
+                name,
+                nm,
+                len(idx),
+                "|",
+                op,
+                "copies",
+                [len(a), len(b), len(h)],
+                "entries by k",
+                dict(sorted(n.items())),
+                "example",
+                ex,
+                flush=True,
+            )
+
+
+def triplet(kmax=8):
+    x = Flat("A6")
+    idx, _ = x.largest()
+    print("largest D-flat set", x.ranks(idx, int(kmax), ["(0, 0, 2, 0)"]))
+    se = zo.Search(x.f, x.s, int(kmax))
+    a, b = zo.pair_types(x.f)[0, 0, 2, 0]
+    rows = {
+        tuple(r)
+        for k in range(int(kmax))
+        for r in se.allowed((a[0], b[0]), se.matches((a[0], b[0]), k))
+    }
+    print("all monomials up to k =", int(kmax) - 1, len(rows))
+    n = 0
+    for r in sorted(rows):
+        s = sorted(set(map(int, r)))
+        clash = [p for p in x.clash if p[0] in s and p[1] in s]
+        t = x.with_fields(s) if not clash else None
+        n += t is not None
+    print("of them inside some D-flat set without root-related vevs:", n)
+
+
 def certificate(name="B10"):
     """y with y.Tr q > 0 and y.Q >= 0 for the charge Q of every generator of the ring of hidden
     invariants made of singlets: then sum |v|^2 q = - c Tr q has no solution with D = 0."""
@@ -335,6 +416,11 @@ def certificate(name="B10"):
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf8")
-    {"largest": largest, "small": small, "descend": descend, "certificate": certificate}[
-        sys.argv[1]
-    ](*sys.argv[2:])
+    {
+        "largest": largest,
+        "small": small,
+        "descend": descend,
+        "certificate": certificate,
+        "cubic": cubic,
+        "triplet": triplet,
+    }[sys.argv[1]](*sys.argv[2:])

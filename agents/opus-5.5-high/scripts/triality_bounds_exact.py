@@ -75,6 +75,9 @@ class Problem:
         lt = r["light"]
         self.tops = [c for c in r["cubic"] if all(r["phase"][x] == lt[t] for x, t in zip(c, ("Q", "u", "Hu"), strict=True))]
 
+    def light_q(self, q):
+        return not any(q in k and k[0] in self.type["Qb"] + self.type["Q"] and k[1] in self.type["Qb"] + self.type["Q"] for k in self.ent)
+
     def need(self, top, what, kmass, kyuk, more=None, hd=None):
         """[(name, rows, set of columns, {(row, column): [minimal masks]}, want)]."""
         t, r, more = self.type, self.r, more or {}
@@ -248,6 +251,7 @@ def search(n, needs, eq, forbid, cover, most, seconds=1e9, flat=None):
 
 
 def tree(path, top, kmass, kyuk, deg, mu, most, *groups):
+    mu, *lepton = mu.split(":")  # M:N:X also asks that no Q L d of the light Q with an L other than X has fewer than N vevs
     p, d = Problem(path), most.startswith("D")
     most, flat = most.lstrip("D"), Flat(json.load(open(path, encoding="utf8"))) if d else None
     r, most = p.r, float(most)
@@ -262,11 +266,13 @@ def tree(path, top, kmass, kyuk, deg, mu, most, *groups):
             what = ALL if g == "all" else ALL[:7] if g == "masses" else g.split(",")
             t0 = time.time()
             forbid = [m for b in r["types"]["L"] for o, m in p.ent.get((t[2], b), ()) if o < mu] if t else []
+            if lepton:
+                forbid += [m for (q, *y), v in p.ent.items() if len(y) == 2 and q in r["types"]["Q"] and p.light_q(q) and y[0] in r["types"]["d"] and y[1] in r["Hd"] and y[1] != lepton[1] for o, m in v if o < int(lepton[0])]
             cover = [sum(1 << i for i in c) for c in r["roots"]]
             needs = p.need(t, what, kmass, kyuk, more, hd or None)
             on, stat = search(p.n, needs, eq, least([[0, m] for m in forbid]), cover, most, flat=flat)
             say = "OPEN: nodes used up" if stat["cut"] else "IMPOSSIBLE" if on is None else f"possible with {on.bit_count()} fields, lone F equations {lone(eq, on)}"
-            print(r["key"], r["class"], "top", t, f"H_d {hd} alone" if hd else "", "K", kmass, more or "", kyuk, "W", deg, "D" if d else "no D", "mu >=", mu, g, "|", say, stat, f"{time.time() - t0:.1f} s", f"{memory():.0f} MB", [r["vevs"][i] for i in range(p.n) if on >> i & 1] if on is not None else "", flush=True)
+            print(r["key"], r["class"], "top", t, f"H_d {hd} alone" if hd else "", "K", kmass, more or "", kyuk, "W", deg, "D" if d else "no D", "mu >=", mu, *(("Q L d >=", lepton[0], "but with", lepton[1]) if lepton else ()), g, "|", say, stat, f"{time.time() - t0:.1f} s", f"{memory():.0f} MB", [r["vevs"][i] for i in range(p.n) if on >> i & 1] if on is not None else "", flush=True)
 
 
 if __name__ == "__main__":

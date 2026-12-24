@@ -16,3 +16,5 @@
 {"key":"9096D4D703C8","class":3,"entry":"75.0,43.0","searched":[9,9],"first order":9,"supports":[[9,["0.1","11.0","52.0","54.0","79.0","115.2","122.0"]],[9,["0.3","11.0","52.0","54.0","79.0","115.0","122.0"]]]}
 {"key":"C14C91A0588D","class":0,"entry":"73.2,67.0","searched":[7,10],"first order":null,"supports":[]}
 {"key":"C14C91A0588D","class":0,"entry":"73.2,100.0","searched":[7,10],"first order":null,"supports":[]}
+{"key":"9096D4D703C8","class":3,"entry":"95.0,43.0","searched":[7,10],"first order":null,"supports":[]}
+{"key":"9096D4D703C8","class":3,"entry":"95.0,99.0","searched":[7,10],"first order":null,"supports":[]}

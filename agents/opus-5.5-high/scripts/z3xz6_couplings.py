@@ -11,7 +11,8 @@ Unit-norm three-point coefficient C (y = g_st C, g_st^2 = k_a g_a^2):
   T T E   (images of the E field) x (its norm) x 2^(-o^2)
 The images enter with equal phases: theta acts on the correlator as a symmetry, leaves each field
 invariant and exchanges the terms. 2^(-o^2) = <sigma V_o(1) sigma>, see `factorisation`.
-Modes: `controls` (level, Clebsch-Gordan, factorisation, N = 4), `table T L`, `all` (nine variants).
+Modes: `controls` (level, Clebsch-Gordan, factorisation, N = 4), `table T L`, `vevs`,
+`all` (nine variants).
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE MODE ... [--save]
 """
 
@@ -25,6 +26,7 @@ import z3xz6_check_content as ct
 import z3xz6_check_fields as zf
 import z3xz6_check_orders as od
 import z3xz6_check_spectrum as z
+from scipy.optimize import linprog
 
 G24 = np.kron(np.eye(4), z.C)
 OUT = z.HERE / "data/z3xz6_couplings.json"
@@ -115,7 +117,7 @@ class Couplings:
     # ---------------------------------------------------------------- controls
 
     def level(self):
-        """a. vector x field x conjugate field: C sqrt(k) must be 0, 1 or sqrt(2) as in the group."""
+        """a. vector x field x conjugate field: C sqrt(k) = the matrix element of the group."""
         vec, det = [], []
         z.Model.spectrum(self.F.m, det)
         nu = z.lattice(self.F.m.case)[3]
@@ -207,8 +209,8 @@ class Couplings:
                 k *= have.max() / k.max()
                 worst = max(worst, np.abs(k - have).max())
             res[len(space), len(ker), tuple(sorted(Counter(np.round(have, 4)).items()))] += 1
-        return {"largest error": float(worst),
-                "(monomials, invariants, |C|): orbits": {str(k): v for k, v in res.items()}}  # fmt: skip
+        orbits = {str(k): v for k, v in res.items()}
+        return {"largest error": float(worst), "(monomials, invariants, |C|): orbits": orbits}
 
 
 def factorisation():
@@ -300,6 +302,29 @@ def controls(t=0, lift=0):
     return {"torsion, lift": [t, lift], "a. level": c.level(), "b. Clebsch-Gordan": c.clebsch()}
 
 
+def vevs(t, lift):
+    """Fayet-Iliopoulos scale: least sum of n = 48 pi^2 alpha' |phi|^2 over the Standard Model
+    singlets with sum n q = -Tr q on the 14 Cartan charges (linear program; the off-diagonal
+    D terms of the hidden SU(2) are not imposed, F terms neither); and the mass terms of cubic
+    order {pair: {|C|: number of (pair, singlet) couplings}}."""
+    c = Couplings(t, lift)
+    s = od.true_singlets(c.F)
+    q = np.array([x.q18 for x in c.f])
+    p = np.linalg.svd(q)[2][: np.linalg.matrix_rank(q, tol=1e-6)]
+    r = linprog(np.ones(len(s)), A_eq=p @ q[s].T, b_eq=-p @ q.sum(0), bounds=[(0, None)] * len(s))
+    rows, one = defaultdict(set), set(s)
+    for m, v in c.cubic.items():
+        o = [c.mult[i] for i in m if i not in one]
+        if len(o) == 2:
+            on = tuple(i for i in m if i in one)
+            rows[" ".join(sorted(c.type(i) for i in o))].add((*sorted(o), on, round(v, 6)))
+    return {
+        "torsion, lift": [t, lift], "singlets": len(s), "least sum n": r.fun,
+        "example {field: n}": {s[i]: round(x, 6) for i, x in enumerate(r.x) if x > 1e-9},
+        "cubic mass terms": {k: dict(Counter(str(x[-1]) for x in v)) for k, v in rows.items()},
+    }  # fmt: skip
+
+
 def main(mode, *arg):
     save = "--save" in arg
     arg = [int(a) for a in arg if a != "--save"]
@@ -316,6 +341,9 @@ def main(mode, *arg):
                 print(x)
         print(dump({k: v for k, v in r.items() if "couplings [" not in k}, indent=1))
         old["variant " + " ".join(map(str, arg))] = r
+    elif mode == "vevs":
+        old["vevs"] = [vevs(0, 0), vevs(1, 2)]
+        print(dump(old["vevs"], indent=1))
     elif mode == "all":
         old["nine variants"] = []
         for t, lift in itertools.product(range(3), repeat=2):

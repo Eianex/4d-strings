@@ -2,10 +2,10 @@
 r"""Search for the best vacuum pattern of a content by annealing over sets of vevs (task wide-tests): tests 3, 4, P and 5 together.
 
 State: a set S of vevs, one component of each multiplet, always D-flat (linear program) and protected: a covector y with y.q >= 0 on S and
-y.(H_u + L) > 0 for all L (linear program). Moves: one to three vevs on or off. Cost: pairs without mass; larger group left; least miss of the
+y.(H_u + L) > 0 for all L (linear program). Moves: one to three vevs on or off. Cost: pairs without mass; larger group left; the top lost from the massless Q and u; least miss of the
 three forces with at most N chosen copies, every other copy at 1.4e18 GeV x eps^k with its true least order k (minimum assignment over the allowed terms).
 Every good set is measured again with the functions of a2cubed_rank_tests.py (712eb02b) and exact certificates. A sample: "not found" is no proof.
-Run: python FILE DEFINITIONS.json OUT.jsonl KMAX N SECONDS SEEDS [only=LLQ ...] ROW:TORSION:ORDER ...
+Run: python FILE DEFINITIONS.json OUT.jsonl KMAX N SECONDS SEEDS [yukawa] [only=LLQ ...] ROW:TORSION:ORDER ...
 """
 
 import itertools
@@ -20,11 +20,13 @@ import a2cubed_rank_tests as rt
 import numpy as np
 import wide_tests_heavy as wh
 import wide_tests_protect as wp
+import wide_tests_yukawa as wy
 from scipy.optimize import linear_sum_assignment, linprog
 
 L0 = log(5.27e17 * sqrt(4 * pi / 12) / rt.MZ)
 DE = log(wh.UNIT / (5.27e17 * sqrt(4 * pi / 12)))  # vevs are in units of 1/sqrt(alpha') = 1.4e18 GeV
 NONE = 99
+QT, UT = (0, 1, 1, 1), (1, 0, 0, -4)
 TYPE = {v: k for k, v in rt.NAME.items()}
 
 
@@ -147,9 +149,51 @@ class Anneal:
                 for x, r in enumerate(rows):
                     a[x, list(r[3])] = True
                 self.sup[t] = (len(R), len(cols), want, np.array([r[:3] for r in rows], int).reshape(-1, 3), a)
-        self.tops = hs
+        y = st.Y[hs.index(h)]
+        self.Y = y / np.abs(y).max()
+        self.phase = {t: np.exp(2j * pi * self.rng.random(v[:2])) for t, v in self.sup.items()}
         st.set_vevs(cov.vev)
-        self.best = {}
+        self.best, self.yuk = {}, None
+
+    def yukawas(self, terms):
+        """Supports of the block matrices of wide_tests_yukawa.py; a complete matching is necessary for rank 3 on the massless families."""
+        st, hds, self.yuk = self.st, self.st.comps(wp.L), []
+        nv, B = len(self.cov.vev), wy.blocks(st, self.h)
+        for name, t in (("up", wy.U), ("down", wy.D), ("lepton", wy.E)):
+            rows, cols, _, f, na, nb = B[name]
+            ent, sup = [], []
+            for (i, x), (j, y) in itertools.product(enumerate(rows), enumerate(cols)):
+                a, b = i < na, j < nb
+                for n, l in enumerate(hds if a and b and name != "up" else [None]):
+                    g = f(x, y, a, b, l)
+                    if g is None:
+                        continue
+                    for _, m in terms(*g):
+                        z = np.zeros(nv, bool)
+                        z[list(m)] = True
+                        ent.append((i, j, n if l is not None else -1))
+                        sup.append(z)
+            size = len(cols) - st.eaten[t]
+            self.yuk.append((name, len(rows), len(cols), size, np.array(ent, int).reshape(-1, 3), np.array(sup, bool).reshape(-1, nv)))
+
+    def deficit(self, on):
+        """Missing entries of the matchings: up, and down plus lepton for the best H_d."""
+        off = np.ones(len(self.cov.vev), bool)
+        off[on] = False
+        n = len(self.st.comps(wp.L))
+        lack = np.zeros((3, n), int)
+        for a, (_, nr, nc, size, e, s) in enumerate(self.yuk):
+            ok = e[~(s & off).any(1)]
+            base = np.zeros((nr, nc))
+            k = ok[:, 2] < 0
+            base[ok[k, 0], ok[k, 1]] = 1
+            for hd in range(n if a else 1):
+                m = base.copy()
+                k = ok[:, 2] == hd
+                m[ok[k, 0], ok[k, 1]] = 1
+                i, j = linear_sum_assignment(-m)
+                lack[a, hd if a else slice(None)] = max(0, size - int(m[i, j].sum()))
+        return int(lack.sum(0).min())
 
     def protected(self, on):
         n = self.col.shape[1]
@@ -160,20 +204,31 @@ class Anneal:
     def orders(self, on):
         off = np.ones(len(self.cov.vev), bool)
         off[on] = False
-        out = {}
+        out, light = {}, {}
         for t, (nr, nc, want, e, a) in self.sup.items():
             ok = ~(a & off).any(1)
             m = np.full((nr, nc), 50.0)
             np.minimum.at(m, (e[ok, 0], e[ok, 1]), e[ok, 2])
+            if t in (QT, UT):
+                light[t] = rt.null(np.where(m < 50, self.phase[t] * 0.3 ** np.minimum(m, 9.0), 0))
             i, j = linear_sum_assignment(m)
             ks = sorted(m[i, j].astype(int).tolist())[:want]
             out[t] = [k if k < 50 else NONE for k in ks]
+        y = self.Y
+        if QT in light:
+            y = light[QT].T @ y
+        if UT in light:
+            y = y @ light[UT]
+        self.top = float(np.linalg.svd(y, compute_uv=False)[0]) if y.size else 0.0  # weight of the top on the massless Q and u
         return out
 
     def cost(self, on):
         od = self.orders(on)
         left = self.st.left(on)
         c = 6.0 * sum(k == NONE for t, ks in od.items() if t[0] or t[1] for k in ks) + 2.0 * (left[0] - 4 + left[1])
+        c += 6.0 * max(0.0, 0.4 - self.top)
+        if self.yuk:
+            c += 1.0 * self.deficit(on)
         od2 = {t: [k for k in ks if not (k == NONE and (t[0] or t[1]))] for t, ks in od.items()}
         f = self.F.least(od2, self.n)
         return c + min(f, 30.0), od, f
@@ -203,7 +258,7 @@ class Anneal:
             if c2 <= c or self.rng.random() < np.exp((c - c2) / T):
                 now, c, od, f = new, c2, od2, f2
                 key = str(sorted((rt.name(t), k) for t, k in od.items()))
-                if c < 0.6 and key not in self.best:
+                if c < 0.5 and key not in self.best:
                     self.best[key] = c, now, od
                     if len(self.best) >= 12:
                         break
@@ -246,6 +301,7 @@ def measure(st, cov, h, on, n=4):
 
 
 def main(defs, out, kmax, n, seconds, seeds, *models):
+    yuk = "yukawa" in models
     only = [m[5:] for m in models if m.startswith("only=")]
     for m in (m for m in models if ":" in m):
         t0 = time.time()
@@ -255,7 +311,8 @@ def main(defs, out, kmax, n, seconds, seeds, *models):
         st.up()
         cov, F = wp.Cover(st), Forces(only)
         cov.terms(int(kmax), 10**6)
-        rec, best = {"model": m, "kmax": int(kmax), "chosen at most": int(n), "runs": []}, None
+        terms = wy.Terms(st, cov, int(kmax)) if yuk else None
+        rec, best = {"yukawa": yuk, "model": m, "kmax": int(kmax), "chosen at most": int(n), "runs": []}, None
         for i in st.top:
             h = st.H[i]
             for seed in range(int(seeds)):
@@ -268,6 +325,8 @@ def main(defs, out, kmax, n, seconds, seeds, *models):
                     continue
                 st.set_vevs(cov.vev)
                 an = Anneal(st, cov, h, int(kmax), int(n), F, seed)
+                if yuk:
+                    an.yukawas(terms)
                 moves, c, od = an.run([int(k) for k in st.flat(on)[0]], float(seconds))
                 run = {"H_u": h, "seed": seed, "moves": moves, "last cost": round(c, 2), "sets": len(an.best), "orders": {rt.name(t): k for t, k in od.items()}}
                 got = []

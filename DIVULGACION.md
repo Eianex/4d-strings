@@ -81,8 +81,9 @@ De los otros 77 modelos de la clase, al menos **25** admiten una protección as�
 
 ### 5. Lo que cuesta
 
-- **Los neutrinos.** Una forma popular de darles masa usa L + L + Higgs + Higgs = 1 + 1 + 1 + 1 = 4. Prohibido. En el 51 tendrían que tener masa como el resto de partículas. No contradice ningún experimento: nadie sabe todavía de qué tipo es. Dos modelos hermanos, el 16 y el 18, sí dejan la forma popular.
+- **Los neutrinos.** Una forma popular de darles masa usa L + L + Higgs + Higgs = 1 + 1 + 1 + 1 = 4. Prohibido. En el 51 tendrían que tener masa como el resto de partículas. No contradice ningún experimento: nadie sabe todavía de qué tipo es. Pero entonces su unión con el Higgs tendría que ser de 0,000 000 000 001, y el modelo aún no explica un número tan pequeño. Dos modelos hermanos, el 16 y el 18, sí dejan la forma popular.
 - **El Higgs.** La simetría permite que el Higgs gane una masa enorme: los dos Higgs suman 1 + 2 = 3. Aparece con 7 campos encendidos y serían unos 10¹³ GeV. Hay que buscar otro reparto que lo evite.
+- **El bottom.** Una segunda cuenta, todavía en marcha, dice que en este reparto de campos sale demasiado ligero.
 - **Lo que no hemos mirado.** Si las tres fuerzas cuadran y si hay equilibrio completo. Cualquiera de las dos cosas puede tumbarlo.
 
 ### 6. Una búsqueda terminada y un favorito que cae

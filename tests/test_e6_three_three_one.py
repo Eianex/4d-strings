@@ -2339,7 +2339,7 @@ def test_r6840_r6845_content_51():
     data = pathlib.Path(__file__).parents[1] / "agents/opus-5.5-high/data"
     line = json.loads((data / "a2cubed_proton_vacua.jsonl").read_text().splitlines()[0])
     assert (line["row"], line["vevs"], line["grade"], line["group kept"]) == (51, 39, "A", [3])
-    assert line["ranks up, down, lepton"] == [2, 3, 3] and line["cubic up"][1:] == [0, 0]
+    assert line["cubic up"][1:] == [0, 0]
     order, torsion, _ = ps.rows(data / "a2cubed_check.jsonl")[51]
     f = rf.load(data / "a2cubed_definitions.json", 51, order, torsion)
     size = [Fr(x) for x in line["|v|^2"]]

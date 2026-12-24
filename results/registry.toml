@@ -22665,7 +22665,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6841"]
-assumptions = ["F = 0 is not studied: these are D-flat points, not vacua", "generic coefficients; one author", "the charges allow the mu term from seven vevs on, of order 1e13 GeV", "forces not computed: it has no Q pair, octet or sextet, and two weak triplets"]
+assumptions = ["the ranks (2, 3, 3) of up, down and lepton matrices in the report are wrong: a second code of the running branch a2cubed-51-check finds (2, 0, 2) with six vevs, because the first took a lepton doublet as H_d; not integrated yet", "the same check finds three massless right-handed neutrinos, whose Dirac couplings would have to be about 1e-12", "F = 0 is not studied: these are D-flat points, not vacua", "generic coefficients; one author", "the charges allow the mu term from seven vevs on, of order 1e13 GeV", "forces not computed: it has no Q pair, octet or sextet, and two weak triplets"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6840_r6845_content_51", "tests/test_a2cubed_proton_sym.py", "agents/opus-5.5-high/scripts/a2cubed_proton_sym.py", "agents/opus-5.5-high/scripts/a2cubed_proton_vacuum.py", "agents/opus-5.5-high/scripts/a2cubed_proton_check.py", "agents/opus-5.5-high/data/a2cubed_proton_scan.jsonl", "agents/opus-5.5-high/data/a2cubed_proton_vacua.jsonl", "agents/opus-5.5-high/reports/local-a2cubed-proton.md", "agents/opus-5.5-high/scripts/a2cubed_proton_thin.py", "notes/e6-transposition-331.md"]
 
 [[result]]

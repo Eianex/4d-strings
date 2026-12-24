@@ -26,7 +26,7 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 | los acoplos no empujan (F = 0) | hasta términos de 6 | sin mirar | sin mirar |
 | las tres fuerzas | encajan ajustando masas | **sin mirar; puede hundirlo** | encajan ajustando una |
 
-El precio del 51 es que los neutrinos no pueden tener masa del tipo de Majorana. Dos parientes, el 16 y el 18, sí la permiten en dos familias.
+El precio del 51 es que los neutrinos no pueden tener masa del tipo de Majorana. Dos parientes, el 16 y el 18, sí la permiten en dos familias. *Un segundo programa, aún en marcha, confirma la simetría y encuentra dos problemas nuevos en ese reparto de campos: el bottom sale demasiado ligero, y tres neutrinos necesitarían acoplos de una billonésima.*
 
 **La búsqueda Z₃ × Z₆, terminada (R6630 a R6633, R6780 a R6783).** Hemos recorrido la clase entera, 150 336 modelos, y solo ocho tienen lo que pedimos. Cuatro son nuevos. El 2790 era el primero por las pruebas baratas y cae en las serias: en él, el triplete de color y el doblete de Higgs llevan la misma carga, y lo que da masa a uno se la da al otro. *Identidad exacta en los 480 casos.* A A6 (1, 2) le pasa algo parecido. Queda una puerta: que el Higgs ligero sea una mezcla.
 

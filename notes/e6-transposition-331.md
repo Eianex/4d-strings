@@ -2859,6 +2859,7 @@ Informe: [`local-a2cubed-two-loops.md`](../agents/opus-5.5-high/reports/local-a2
 
   (en tercios de vuelta). Cada par extra (11 e, 10 L, 5 d, 1 u, 2 tripletes débiles) pesa con seis vevs o menos, y una sola familia up es pesada a orden cúbico.
 * **Precio:** L L H_u H_u suma 4/3 de vuelta y está prohibido. No hay masas de Majorana para los neutrinos ligeros. Los contenidos 16 y 18, con un Z₄, las permiten en dos familias (R6843).
+* **Aviso, de la rama en marcha `a2cubed-51-check`** (segundo programa, aún sin integrar). Confirma el Z₃, D = 0, el grupo que queda, el cúbico y las masas de los pares. Corrige los rangos del informe: con seis vevs son (2, 0, 2) para up, down y leptones, no (2, 3, 3), porque se tomó por H_d un doblete que era leptón. El bottom sale demasiado ligero. Además quedan tres neutrinos derechos sin masa, y sus acoplos con L y H_u tendrían que ser de 10⁻¹².
 * **Abierto en el 51:** F = 0, las fuerzas y el término μ, permitido desde siete vevs (unos 10¹³ GeV). No es un vacío.
 
 Al integrar, el D = 0 y el Z₃ del 51 se han comprobado con un cálculo aparte sobre la lista de campos. El programa `a2cubed_proton_sym.py` no corría con la versión final de `a2cubed_rank_fields.py`; está arreglado (una línea). Con el arreglo, los contenidos 1, 22, 40, 28 y 51 dan los mismos recuentos a orden 2 y 3 que los datos guardados.

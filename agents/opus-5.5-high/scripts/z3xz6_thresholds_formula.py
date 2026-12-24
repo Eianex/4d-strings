@@ -1,12 +1,18 @@
-"""Second method for z3xz6_thresholds.py: the thresholds from modular forms and the massless content alone.
+"""Second method for z3xz6_thresholds.py: the thresholds from modular forms and the massless
+content alone.
 
-1. `right`  Every right-moving function of the models (each pair of group elements, each class of E6) lies in
-   the span of a(q) = theta of A2 and c(q) = theta of a coset of A2 in A2*, the weight-1 forms of Gamma(3).
-2. Hence B = L_0(tau) conj a + 2 L_1(tau) conj c, where (L_0, L_1) transforms like (a, c). With one power of
+1. `right`  Every right-moving function of the models (each pair of group elements, each class of
+E6) lies in
+   the span of a(q) = theta of A2 and c(q) = theta of a coset of A2 in A2*, the weight-1 forms of
+   Gamma(3).
+2. Hence B = L_0(tau) conj a + 2 L_1(tau) conj c, where (L_0, L_1) transforms like (a, c). With
+one power of
    1/Delta these spaces are finite: weight -1 (no charge), 2 dimensions; weight 1, 3 dimensions.
-   E2hat = E2 - 3/(pi tau_2) carries the 1/tau_2 term. Data: N0 = -3 (left vacuum times the vector multiplet
+   E2hat = E2 - 3/(pi tau_2) carries the 1/tau_2 term. Data: N0 = -3 (left vacuum times the
+   vector multiplet
    of the right movers), no state of left norm 2/3, and b_a.
-3. Then Delta_a = c b_a - y k_a for all the models, c = -ln[8 pi e^(1-gamma)/(3 sqrt 3) (T_2 |eta(T)|^4)^2] at
+3. Then Delta_a = c b_a - y k_a for all the models, c = -ln[8 pi e^(1-gamma)/(3 sqrt 3) (T_2
+|eta(T)|^4)^2] at
    T = e^(2 pi i/3), and the massless content obeys (chiral) - 3 (vectors + 2) = 216.
 Run: python FILE
 """
@@ -43,10 +49,12 @@ def forms(tau):
 
 
 def left(tau, tau2, n0, b, k, extra=0.0):
-    """(L_n, L_a): neutral and charged left functions [2 classes, points]. `extra` would be the number of
+    """(L_n, L_a): neutral and charged left functions [2 classes, points]. `extra` would be the
+    number of
     states of left norm 2/3 per unit of 3 q^(-2/3)."""
     th, d, e2, e4, e6, dl = forms(tau)
-    # L_n = (al E4 E6 th + be E4^2 d)/Delta: th = (1 + 6q, 3 q^(1/3)), d = (-1/12 + 15/2 q, 3/4 q^(1/3))
+    # L_n = (al E4 E6 th + be E4^2 d)/Delta: th = (1 + 6q, 3 q^(1/3)), d = (-1/12 + 15/2 q, 3/4
+    # q^(1/3))
     al, be = np.linalg.solve([[1, -1 / 12], [3, 3 / 4]], [n0, 3 * extra])
     ln = (al * e4 * e6 * th + be * e4**2 * d) / dl
     neutral = al * (24 - 264 + 6) + be * (-(24 + 480) / 12 + 7.5)
@@ -59,7 +67,8 @@ def left(tau, tau2, n0, b, k, extra=0.0):
 
 
 def threshold(b, k, n=(16, 16, 14, 28), cut=40.0):
-    """int d^2 tau / tau_2 (L_0 conj a + 2 L_1 conj c - b), same integration rule as zt.integrate."""
+    """int d^2 tau / tau_2 (L_0 conj a + 2 L_1 conj c - b), same integration rule as
+    zt.integrate."""
     pts, w = zt.nodes(*n[:2])
     edges = [1, 1.5, 2.5, 4.5, 9, 18, cut]
     z, wz = np.polynomial.legendre.leggauss(n[2])
@@ -103,23 +112,48 @@ def right_span(row, torsion, lift):
 
 def main():
     c = -np.log(
-        8 * np.pi * np.exp(1 - np.euler_gamma) / (3 * np.sqrt(3))
+        8
+        * np.pi
+        * np.exp(1 - np.euler_gamma)
+        / (3 * np.sqrt(3))
         * (np.sqrt(3) / 2 * abs(eta(np.array([-0.5 + 1j * np.sqrt(3) / 2]))[0]) ** 4) ** 2
     )
     y, one = threshold(0.0, 1.0), threshold(1.0, 0.0)
-    print("Delta_a = c b_a + y k_a: c closed", c, "c integral", one, "y", y, threshold(0.0, 1.0, (12, 12, 10, 24), 60.0))
+    print(
+        "Delta_a = c b_a + y k_a: c closed",
+        c,
+        "c integral",
+        one,
+        "y",
+        y,
+        threshold(0.0, 1.0, (12, 12, 10, 24), 60.0),
+    )
     print("chiral - 3 (vectors + 2) =", left(np.array([1.1j]), 1.1, -3.0, 0.0, 1.0)[2])
     for name, chiral, vec in (("A6", 294, 24), ("B10", 330, 36), ("A35", 300, 26), ("A8", 300, 26)):
         print("  ", name, chiral - 3 * (vec + 2))
+    # gauge group SU(3) x E6 x E8 x SU(3)^3; untwisted 3 (3, 27) + 3 (3, 3, 3), twisted 27 (27 +
+    # 3 x 3)
+    print(
+        "   Z3 standard embedding at the E6 point", 243 + 81 + 27 * 36 - 3 * (8 + 78 + 248 + 24 + 2)
+    )
     d = json.loads((zt.HERE / "data/z3xz6_thresholds.json").read_text("utf8"))
     for name, r in d.items():
         if "Delta/k" in r:
             b, k = np.array(r["b"]), np.array(r["level"])
-            print(name, "largest |Delta/k - (c b/k + y)| over", len(k), "directions:",
-                  np.abs(np.array(r["Delta/k"]) - c * b / k - y).max(), "b", b[:4], "neutral",
-                  sum(r["neutral massless part by family"]))
+            print(
+                name,
+                "largest |Delta/k - (c b/k + y)| over",
+                len(k),
+                "directions:",
+                np.abs(np.array(r["Delta/k"]) - c * b / k - y).max(),
+                "b",
+                b[:4],
+                "neutral",
+                sum(r["neutral massless part by family"]),
+            )
     print("Z3 standard embedding:", 72 * c + y, -90 * c + y)
-    print("right functions outside span(a, c):", right_span("A6", 0, 0))
+    for x in (("A6", 0, 0), ("A6", 1, 2), ("A8", 2, 1)):
+        print(x, "right functions outside span(a, c): residual, size, number", right_span(*x))
 
 
 if __name__ == "__main__":

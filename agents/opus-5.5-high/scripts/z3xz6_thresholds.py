@@ -1,16 +1,21 @@
 """One-loop string thresholds of the Z3 x Z6 models A6 (torsion 0, lift 0) and A6 (1, 2).
 
-Delta_a = int_F d^2 tau / tau_2 (B_a - b_a), B_a = -2 str r0^2 (Q_a^2 - t_a^2 / (4 pi tau_2)), t_a^2 = k_a / 2
-(hep-th/9205070; N = 1). Definition of the models: class Model of z3xz6_check_spectrum.py (h, s, right
+Delta_a = int_F d^2 tau / tau_2 (B_a - b_a), B_a = -2 str r0^2 (Q_a^2 - t_a^2 / (4 pi tau_2)),
+t_a^2 = k_a / 2
+(hep-th/9205070; N = 1). Definition of the models: class Model of z3xz6_check_spectrum.py (h, s,
+right
 rotations written as shifts, torsion). For the pair of elements (n, m), W_n = n1 W_theta + n2 W_phi:
-  left   sum over P_L of q^(P^2/2) e(W_m.(P - W_n/2)) (1, Q^2), over eta^24 with 8 bosons reversed by nu:
+  left   sum over P_L of q^(P^2/2) e(W_m.(P - W_n/2)) (1, Q^2), over eta^24 with 8 bosons
+  reversed by nu:
          n1 even, m1 even  all P of Gamma + W_n
          n1 even, m1 odd   the P kept by nu, 8 bosons (eta(t) / eta(2 t))^8 / eta^8
          n1 odd,  m1 even  the projections, `copies` times, (eta(t) / eta(t / 2))^8 / eta^8
          n1 odd,  m1 odd   the previous case for (n, m - n) at tau + 1
   right  the same with E6 + V_n and the bosonised fermions V - S, over eta^12.
-Left and right are joined by the class j of the spacetime A2 = class of the right E6. Vectors are listed
-up to norm BOUND and grouped by norm; nothing is fitted. Families of sectors, each modular invariant:
+Left and right are joined by the class j of the spacetime A2 = class of the right E6. Vectors are
+listed
+up to norm BOUND and grouped by norm; nothing is fitted. Families of sectors, each modular
+invariant:
 0: N = 1; 1, 2, 3: both elements leave plane 1, 2 or 3 of the right movers fixed (N = 2).
 
 Run: python FILE control | python FILE model A6 0 0 | ... A6 1 2 | ... A8 2 1
@@ -243,8 +248,10 @@ class Partition:
         return None if len(fixed) == 3 else fixed[0] + 1 if fixed else 0
 
     def raw(self, tl, tr=None, only=None):
-        """[4 families, points, 1 + D] of -2 str r0^2 (1, Q^2). tl: moduli of the left movers; tr (default
-        the same): [len(tl), k] moduli of the right movers, and then the average over tl is taken."""
+        """[4 families, points, 1 + D] of -2 str r0^2 (1, Q^2). tl: moduli of the left movers; tr
+        (default
+        the same): [len(tl), k] moduli of the right movers, and then the average over tl is
+        taken."""
         avg = tr is not None
         rt = tl if not avg else tr.ravel()
         out = np.zeros((4, tr.shape[1] if avg else len(tl), 1 + self.d), complex)
@@ -281,14 +288,14 @@ def nodes(n1, n2):
     wu = np.concatenate([wx, wx]) / 4
     lo = np.sqrt(1 - u * u)
     t2 = lo[:, None] + (1 - lo)[:, None] * (y + 1) / 2
-    return (u[:, None] + 1j * t2).ravel(), (
-        wu[:, None] * wy * (1 - lo)[:, None] / 2
-    ).ravel()
+    return (u[:, None] + 1j * t2).ravel(), (wu[:, None] * wy * (1 - lo)[:, None] / 2).ravel()
 
 
 def integrate(p, n=(10, 10, 10, 20), cut=40.0):
-    """b, Delta, and the part of Delta from the -t^2 / (4 pi tau_2) term, for each family and direction.
-    Above tau_2 = 1 the average over tau_1 is taken with Im tau_L = 1 and Im tau_R = 2 tau_2 - 1, which keeps
+    """b, Delta, and the part of Delta from the -t^2 / (4 pi tau_2) term, for each family and
+    direction.
+    Above tau_2 = 1 the average over tau_1 is taken with Im tau_L = 1 and Im tau_R = 2 tau_2 - 1,
+    which keeps
     exactly the terms with equal left and right levels."""
     pts, w = nodes(*n[:2])
     edges = [1, 1.5, 2.5, 4.5, 9, 18, cut]
@@ -304,7 +311,9 @@ def integrate(p, n=(10, 10, 10, 20), cut=40.0):
     y2 = pts.imag
     d = np.einsum("fzk,z->fk", p.full(low, y2) - b[:, None], w / y2)
     d += np.einsum("fzk,z->fk", p.full(tail[:, :-1], t2) - b[:, None], wt / t2)
-    u = np.einsum("fz,z->f", low[..., 0], w / y2**2) + np.einsum("fz,z->f", tail[:, :-1, 0], wt / t2**2)
+    u = np.einsum("fz,z->f", low[..., 0], w / y2**2) + np.einsum(
+        "fz,z->f", tail[:, :-1, 0], wt / t2**2
+    )
     u = u + c[:, 0] / cut
     d -= c[:, :1] * p.t2 / (4 * np.pi * cut)
     assert max(np.abs(d.imag).max(), np.abs(u.imag).max()) < 1e-7, (d, u)
@@ -316,7 +325,9 @@ def modular_error(p, seed=1):
     tau = rng.uniform(-0.5, 0.5, 3) + 1j * rng.uniform(0.95, 1.15, 3)
     f = [p.full(p.raw(x), x.imag) * x.imag[None, :, None] for x in (tau, tau + 1, -1 / tau)]
     size = np.abs(f[0]).max(1) + 1e-30  # each family and each direction on its own
-    return [[float((np.abs(g - f[0]).max(1) / size)[i].max()) for i in range(4)] for g in f[1:]], size
+    return [
+        [float((np.abs(g - f[0]).max(1) / size)[i].max()) for i in range(4)] for g in f[1:]
+    ], size
 
 
 # -------------------------------------------------------------------- directions of the forces
@@ -352,7 +363,9 @@ def directions(rec):
 def record(row, torsion, lift):
     if (row, torsion, lift) == ("A6", 0, 0):
         return json.loads((HERE / "data/z3xz6_check_fields.json").read_text("utf8"))["A6"]
-    path = HERE.parents[1] / "local" / "sib_fields.json"  # from local-z3xz6-siblings @ 148ae138
+    path = HERE / "data/z3xz6_sib_fields.json"  # of branch local-z3xz6-siblings @ 148ae138
+    if not path.exists():
+        path = HERE.parents[1] / "local" / "sib_fields.json"  # a copy of it
     return json.loads(path.read_text("utf8"))[f"{row}_t{torsion}_l{lift}"]
 
 
@@ -388,7 +401,8 @@ def peak():
 
 
 class StandardZ3(Partition):
-    """Z3 orbifold with the standard embedding at the E6 point of the torus: left E8 x E8 x E6, right E6, both
+    """Z3 orbifold with the standard embedding at the E6 point of the torus: left E8 x E8 x E6,
+    right E6, both
     glued by classes; every rotation is a shift. Directions: vectors of E8 x E8 (16 coordinates)."""
 
     def __init__(self, dirs):
@@ -435,7 +449,14 @@ def control():
     b, d, _, _ = integrate(p)
     b2, d2, _, _ = integrate(p, (14, 14, 14, 28), 60.0)
     print("Z3 standard embedding: b", b.sum(0), "modular errors", err)
-    print("   Delta", d2.sum(0), "Delta3 - Delta8", d2.sum(0)[0] - d2.sum(0)[2], "mesh", abs(d2 - d).max())
+    print(
+        "   Delta",
+        d2.sum(0),
+        "Delta3 - Delta8",
+        d2.sum(0)[0] - d2.sum(0)[2],
+        "mesh",
+        abs(d2 - d).max(),
+    )
 
 
 def run(row, torsion, lift):
@@ -443,11 +464,17 @@ def run(row, torsion, lift):
     rec = record(row, torsion, lift)
     want = rec["definition"]
     m = cs.Model(want["case"], [(6, want["216 h"], 1), (3, want["216 s"], 0)], torsion, lift=lift)
-    assert str(m.t) == want["torsion t"] and [str(x) for x in m.vrf[0]] == want["right theta (V, r)"][0]
+    assert (
+        str(m.t) == want["torsion t"]
+        and [str(x) for x in m.vrf[0]] == want["right theta (V, r)"][0]
+    )
     names, dirs, lev, ng = directions(rec)
     p = Partition(m, dirs)
     err, size = modular_error(p)
-    print(f"{row} ({torsion}, {lift}): modular errors T {err[0]}\n  S {err[1]}\n  size {size}", flush=True)
+    print(
+        f"{row} ({torsion}, {lift}): modular errors T {err[0]}\n  S {err[1]}\n  size {size}",
+        flush=True,
+    )
     chir = spectrum_b(rec, dirs, ng)
     b, d, u, c0 = integrate(p)
     print("b of the spectrum - massless part of B:", np.abs(b.sum(0) - chir).max(), flush=True)
@@ -469,9 +496,21 @@ def run(row, torsion, lift):
     for i, nm in enumerate(names):
         print(
             f"{nm:14s} k {lev[i]:.5f} b {chir[i]:.4f} Delta/k {res['Delta/k'][i]:.7f} families",
-            np.round(d2[:, i] / lev[i], 6), "b/k", np.round(b2[:, i] / lev[i], 5),
+            np.round(d2[:, i] / lev[i], 6),
+            "b/k",
+            np.round(b2[:, i] / lev[i], 5),
         )
-    print("common", u2 / 2, "neutral", c0, "mesh", res["mesh change of Delta/k"], round(time.time() - t0), "s, peak MB", peak())
+    print(
+        "common",
+        u2 / 2,
+        "neutral",
+        c0,
+        "mesh",
+        res["mesh change of Delta/k"],
+        round(time.time() - t0),
+        "s, peak MB",
+        peak(),
+    )
     path = HERE / "data/z3xz6_thresholds.json"
     old = json.loads(path.read_text("utf8")) if path.exists() else {}
     old[f"{row} ({torsion}, {lift})"] = res

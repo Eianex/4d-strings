@@ -10,10 +10,15 @@ r"""Sibling (3, 0) of S5c: the tests of reports/model-3-0.md, in the order fixed
            leftover masses within a factor 3 of m_S.
 `vacua`    solved points: thresholds, box, top, charm, bottom and tau of order 1.
 `charm`    test 5b: points on the zero of the charm entry of field 28, vev 27 small.
-`light`    the lightest massive state; controlled = heavier than g_st x largest vev.
+`down`     test 6: least number of vevs in Q d L for each doublet Q (integer program, no limit on
+           the order), and bottom and tau of order 1 at the solved points.
+`vectors`  massless vectors with zero and with nonzero charge, from the Hamiltonian and from the
+           partition function; the lightest neutral vector of norm 2 at the solved points.
+`Torus.light`  the lightest massive state; controlled = heavier than g_st x largest vev.
 Units 1/sqrt(alpha'); W of n fields = g (g / 2 pi)^(n - 3) I; g = g_st.
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts:agents/opus-5.5-high/exotics python FILE DIR MODE
-     DIR as in e6_siblings_model.py, with sibling_3_0.pkl; MODE setup (30 min), vacua, charm, light;
+     DIR as in e6_siblings_model.py, with sibling_3_0.pkl; MODE setup (30 min), vacua, charm, down
+     or vectors DIR2 (DIR2: orb5.pkl, fields.pkl, locus.pkl of e6_model_s5.py, for S5c);
      each writes its part of data/e6_model_30.json.
 """
 
@@ -33,11 +38,12 @@ import e6_orbit_spectra as es
 import e6_orbit_toral as et
 import e6_s5_vacua as sv
 import e6_siblings_model as sm
+import e6_susy_shifts as ss
 import e6_thresholds_s5c as th
 import e6_top_s5c as t5
 import numpy as np
 import sympy as sp
-from scipy.optimize import least_squares, linprog
+from scipy.optimize import Bounds, LinearConstraint, least_squares, linprog, milp
 
 from strings4d import front_a3 as fa
 from strings4d import front_b25 as f25
@@ -491,9 +497,94 @@ def charm(t, n=8):
     return out
 
 
+def order(n, off, on):
+    """Least number of vevs among n[on] that completes the product `off` by the rules of
+    e6_s5_vacua.monomials; None if no number does; -1 if the solver does not decide."""
+    v = np.array([s5.Rules.vector(n[i]) for i in on], float)
+    b = np.sum([s5.Rules.vector(x) for x in off], 0) - np.r_[np.zeros(21), 1, 1]
+    k = len(on)
+    a = np.zeros((23, k + 9))
+    a[:, :k] = v.T
+    a[14, k] = a[15, k + 1] = 6
+    a[range(16, 23), range(k + 2, k + 9)] = -np.array(sv.R6MOD, float)
+    rhs = -b
+    rhs[14:16] -= 6
+    s = milp(np.r_[np.ones(k), np.zeros(9)], constraints=LinearConstraint(a, rhs, rhs),
+             integrality=np.ones(k + 9), options={"time_limit": 30}, bounds=Bounds(
+                 np.r_[np.zeros(k + 2), np.full(7, -1e4)], np.full(k + 9, 1e4)))
+    return round(s.fun) if s.success else None if s.status == 2 else -1
+
+
+def down(t):
+    """y of order 1, H_d = cos L3 + sin L4; the relative phase is left free, so the minima are
+    lower bounds."""
+    m, (g, _) = t.m, s5.matter(t.p)
+    (q, d, h), (lep, e, h2) = g["Q d L"], g["L e L"]
+    assert [t.at[id(x)] for x in h] == [t.at[id(x)] for x in h2]
+    every = range(len(m.n))
+    out = {f"orders of Q{i} d_j L_k: {name}": [[order(m.n, (a, b, c), on) for c in h] for b in d]
+           for i, a in enumerate(q) for name, on in (("vevs SET", SET), ("all neutral", every))}
+    out["orders of Q_i u_j H_u: vevs SET, all neutral"] = [
+        [[order(m.n, (a, b, m.lower[HU]), on) for b in m.m["u"]] for a in q] for on in (SET, every)]
+    ent = {"d": {3: [(1, 1, 32), (2, 1, 31)], 4: [(1, 1, 14), (2, 1, 12)]},
+           "e": {3: [(1, 1, 32), (1, 2, 31)], 4: [(1, 1, 14), (1, 2, 12)]}}
+    side = {"d": (q, d), "e": (lep, e)}
+    eng = {(x, k): [(v, t.coupling((side[x][0][i], side[x][1][j], h[k]), (v,))) for i, j, v in w]
+           for x, l_ in ent.items() for k, w in l_.items()}
+    rows, ang = [], np.linspace(0, PI / 2, 2001)[:, None]
+    old = json.loads(OUT.read_text())
+    for r in old["vacua"] + old["charm"]:
+        if r is None or "z" not in r:
+            continue
+        z, v = np.array(r["z"]) @ [1, 1j], dict(zip(SET, r["|vevs|"], strict=True))
+        y = {k: np.array([abs(value(c, z)) * v[i] for i, c in w]) * r["g_st"]**2 / 2 / PI
+             for k, w in eng.items()}
+        lo = {x: np.linalg.norm(np.cos(ang) * y[x, 3] - np.sin(ang) * y[x, 4], axis=1)
+              for x in "de"}
+        both = np.maximum(lo["d"], lo["e"])
+        top = r["y_t, y_c at M_s"][0]
+        rows.append({"H_d = L3: down, lepton": [np.linalg.norm(y[x, 3]) / top for x in "de"],
+                     "H_d = L4: down, lepton": [np.linalg.norm(y[x, 4]) / top for x in "de"],
+                     "least of the larger, over the angle": both.min() / top})
+    return out | {"y / y_t": rows}
+
+
+def vectors(t, folder):
+    def count(p):
+        g = p.gauginos
+        return [sum(k for r, k in g.items() if not any(r)), sum(k for r, k in g.items() if any(r))]
+
+    def engine(orb):
+        c = [0, 0]
+        for (r, w, _), k in orb.sector(0).items():
+            if w == (-lab.HALF,) * 4:
+                c[any(r)] += k
+        return c
+    folder = Path(folder)
+    start = ss.Start(folder / "orb5.pkl")
+    data = pickle.loads((folder / "fields.pkl").read_bytes())["S5c"]
+    out = {"(3,0) " + k: count(p) for k, p in t.points.items()}
+    out |= {"(3,0) rational, partition function": engine(t.s.orb),
+            "S5c rational": count(s5.Point(start, "S5c", data)),
+            "S5c with the light Higgs": count(sv.point(folder / "orb5.pkl", folder / "fields.pkl",
+                                                      folder / "locus.pkl", "S5c")),
+            "S5c rational, partition function": engine(
+                ss.neighbour_model(start.orb, s5.CASES["S5c"][0])[1][0])}
+    g, old, n = th.num(t.kernel.gram), json.loads(OUT.read_text()), []
+    for z in [np.zeros(8)] + [np.array(r["z"]) @ [1, 1j] for r in old["vacua"] + old["charm"]
+                              if r and "z" in r]:
+        maj = g @ t.majorant(z) @ g
+        u = np.array(fa._lll(maj).tolist(), float)
+        x = np.round(th.short(u @ maj @ u.T, np.zeros(10), 8.) @ u)
+        q, b = (np.einsum("ni,ij,nj->n", x, a, x) for a in (g, maj))
+        n.append(int(((abs(q - 2) < 1e-6) & (b < 7.9)).sum()))
+    return out | {"neutral vectors of norm 2 with mass^2 < 5.9, z = 0 and solved points": n}
+
+
 def main(args):
     t, old = load(args[0]), json.loads(OUT.read_text()) if OUT.exists() else {}
-    old[args[1]] = rnd({"setup": setup, "vacua": vacua, "charm": charm}[args[1]](t))
+    old[args[1]] = rnd({"setup": setup, "vacua": vacua, "charm": charm, "down": down,
+                         "vectors": vectors}[args[1]](t, *args[2:]))
     OUT.write_text(json.dumps(old, separators=(",", ":")) + "\n")
     print(json.dumps(old[args[1]])[:8000])
 

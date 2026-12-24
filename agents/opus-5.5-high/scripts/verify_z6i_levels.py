@@ -20,6 +20,7 @@ import numpy as np
 from verify_z6i_hamiltonian import check
 
 from strings4d import front_a3 as fa
+from strings4d.front_b25 import green_schwarz
 
 NAMES = (("U", (0,)), ("T1", (1, 5)), ("T2", (2, 4)), ("T3", (3,)))
 
@@ -44,13 +45,24 @@ def main(types, log, todo):
         row = by_class(types[int(t)], int(i)) if i else rows[int(t)]
         t0 = time.time()
         orb = mo.orbifold(row)
-        spec = check(orb, (row["type"], row["class"], row["group"]))
+        print(row["type"], row["class"], row["group"], flush=True)
+        if types[row["type"]]["det"] == 768:                # the Hamiltonian count needs det 768
+            spec = check(orb, "")
+        else:
+            spec = fa.spectrum(orb)
+            print("  N", fa.supersymmetries(orb, spec), "Green-Schwarz", green_schwarz(orb, spec))
         base = np.array(orb.base.tolist(), float)[:, :24]
         gi = np.linalg.inv(np.array(orb.I.G.tolist(), float))
 
+        bas = 36 * sc.euclid(sc.proj(lv.lattice(types[row["type"]])[1].b)).T
+
+        def whole(x, bas=bas):                              # exact key: 36 q.b is an integer
+            k = np.array(x) @ bas
+            assert np.abs(k - np.round(k)).max() < 2e-2
+            return tuple(np.round(k).astype(int).tolist())
+
         def key(ch, m=gi @ base):
-            return tuple(np.round(sc.euclid(sc.proj(np.array([float(t) for t in ch]) @ m))[0], 4)
-                         + 0.)
+            return whole(sc.euclid(sc.proj(np.array([float(t) for t in ch]) @ m))[0])
         ref = {}
         for name, ks in NAMES:
             ref[name] = c = Counter()
@@ -71,7 +83,7 @@ def main(types, log, todo):
         for s, c in sc.left_handed(mo.lattice_model(row)).items():
             mine[s] = Counter()
             for x, n in c.items():
-                mine[s][tuple(np.round(x, 4) + 0.)] += n
+                mine[s][whole(x)] += n
         print("  engine minus index by sector", {s: sum(abs(ref[s][k] - mine[s][k]) for k in {
             *ref[s], *mine[s]}) for s in ref}, "tachyons", fa.tachyons(orb), "vectors", vec,
             "charged roots of the index", len(sc.unbroken_all(row)), round(time.time() - t0), "s",

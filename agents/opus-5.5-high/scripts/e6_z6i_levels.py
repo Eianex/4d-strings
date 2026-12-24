@@ -7,6 +7,7 @@ Charges in orthonormal coordinates: gauge roots have norm 2 at level 1 and norm 
 algebras      for each lattice: does its root system (all h = 0 roots) hold an A2 of level k3
               orthogonal to an A1 of level k2, and in which simple factors. The unbroken roots of
               any h are a subset, so a lattice without such a pair is excluded for every h.
+reversed      roots turned into minus themselves: gauge bosons without charge, hidden rank
 scan LOG      [type ...] [sSTEP oOFFSET]: every class of h, every pair (colour, weak) up to the
               unbroken Weyl group, net content under SU(3) x SU(2) only (no hypercharge assumed).
               A hit has net 3 (3,2) + 6 (3bar,1) and nothing else coloured.
@@ -182,6 +183,40 @@ def algebras(types):
         print(json.dumps(row), flush=True)
 
 
+def reversed_roots(types):
+    """Roots of the left lattice N' that the twist sends to minus themselves. Each pair gives one
+    gauge boson E_a + E_-a without any charge under the Cartan of I: the rank can exceed 14.
+    They lie in the projection of N on the reversed plane; N' is unimodular, so a vector is in N'
+    if its products with generators of N' are integers."""
+    from strings4d import niemeier_e6 as ne
+    from strings4d.front_a3 import _lll
+
+    turn = np.zeros((24, 24))
+    turn[:6, 6:12] = turn[6:12, :6] = turn[12:18, 12:18] = np.eye(6)
+    turn[18:, 18:] = sc.zi.FLIP
+    n0 = np.array(ne.niemeier_e6_basis().tolist(), float)[:, :24]
+    half = sc.zi.hnf_basis(n0 @ (np.eye(24) - turn) / 2, 36)
+    g = half @ sc.G24 @ half.T
+    half = np.array(_lll(9 * g).tolist(), float) @ half
+    g = half @ sc.G24 @ half.T
+    x = sc.zi.short(g, np.zeros(len(g)), 2.) @ half
+    x = x[np.abs(np.einsum("ni,ij,nj->n", x, sc.G24, x) - 2) < 1e-6]
+    print("vectors of norm 2 in the projection", len(x), "rank", len(g))
+    for t in types:
+        _, lat, _ = lattice(t)
+        v = np.round(lat.m * n0 @ sc.G24 @ lat.delta).astype(int) % lat.m
+        c = int(np.gcd.reduce([*v, lat.m]))
+        v, m = v // c, lat.m // c
+        gen = np.vstack([m * n0, *[v[j] * n0[i] - v[i] * n0[j] for i in range(24)
+                                   for j in range(i)], lat.delta])
+        p = x @ sc.G24 @ gen.T
+        y = x[(np.abs(p - np.round(p)) < 1e-5).all(1)]
+        ip = np.abs(y @ sc.G24 @ y.T)
+        print(json.dumps({"type": t["type"], "det": t["det"], "reversed roots": len(y),
+                          "mutually orthogonal": bool(((ip < 1e-6) | (np.abs(ip - 2) < 1e-6)
+                                                       ).all())}), flush=True)
+
+
 def trim(limit=40e6):
     """Empty the point caches of e6_z6i_index when they are large (memory)."""
     zi = sc.zi
@@ -249,6 +284,8 @@ if __name__ == "__main__":
     T = json.load(open(sys.argv[1]))["invariant lattices"]
     if sys.argv[2] == "algebras":
         algebras(T)
+    elif sys.argv[2] == "reversed":
+        reversed_roots(T)
     else:
         arg = sys.argv[4:]
         st = [int(x[1:]) for x in arg if x[0] in "so"] or [1, 0]

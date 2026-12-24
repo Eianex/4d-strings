@@ -2,6 +2,19 @@
 
 `opus-5.5-high`, tarea skeptic-2, 2026-12-24. Partida: `model/opus-5.5-high` 3d21d9d5. IDs R6820 a R6829 (propuestas).
 
+# Resultados parciales (en pausa; falta 3 y 4)
+
+* **Punto 2, se sostiene.** Un solo Q uᶜ H_u cúbico: Q (2, 1) × uᶜ (1, 2) × H_u (3, 0), todos singletes ocultos. El momento derecho suma cero. Lo que invierte
+  la involución no lo anula: el estado torcido es único (d = 1) y sin osciladores impares. Las dos imágenes de Q suman igual, por invariancia bajo N. Control: 263 componentes iguales a la
+  lista publicada, faltan 0. *Symbolic, dado el espectro numérico.* Coincide con `a2cubed-28`, leída después; no comparo el tamaño.
+* **Punto 1, se sostiene para masas elementales** (*symbolic*, dada la lista de campos): los dobletes cargados son un triplete de color, un L y dos eᶜ; ninguno tiene compañero ni masa consigo mismo.
+  * Compuestos (*heurístico*): quedan al menos 8 dobletes ligeros, 7 cargados y 1 neutro. Con 8, SU(2) supersimétrico no confina en mesones con masa (haría falta 6),
+    y no hay mesón neutro que tome valor. No es una demostración de que no exista otra fase.
+  * Ruptura parcial (*numerical*, muestra al azar): romper SU(2)₁ del todo no es obligatorio por cargas. Hay U(1)′ que contienen T₃ y bajo los que los 9 d, 8 L, 7 e,
+    el sextete y el triplete débil siguen siendo emparejables, con D = 0 en el Cartan: 219 de los 221 casos hallados en 3000 intentos. Son condiciones necesarias: no se miró
+    si los acoplos existen ni los D fuera de la diagonal.
+* **Puntos 3 y 4: sin decidir.** Del 3 solo hay una lectura a mano de la demostración, sin fallo encontrado; falta la prueba con álgebras explícitas.
+
 # Criterio, escrito antes de calcular
 
 «Roto» quiere decir que la frase, tal como está escrita, es falsa para el conjunto que nombra. «Se sostiene» vale solo para ese conjunto.

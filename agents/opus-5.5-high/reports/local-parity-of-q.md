@@ -1,5 +1,7 @@
 # ¿Por qué salen pares las familias a niveles (2,2) fuera de SU(5)?
 
+> **Corrección del 24 de diciembre de 2026.** «Las familias completas son pares, sin excepción» vale para lecturas dentro del Cartan de rango 14. Con las 22 cargas de det 192 hay tres modelos N = 1 con tres familias netas exactas a niveles (2, 2, 10/3), 26:1055, 26:1059 y 25:203, comprobados con código independiente (R6680 a R6682, [`local-det192-check.md`](local-det192-check.md)). Las 40 794 lecturas de R6443 incluyen repetidas; en la clase entera de det 768 hay 64 917 distintas y ninguna excepción (R6306, [`local-skeptic.md`](local-skeptic.md)).
+
 Tarea `parity-of-q`, opus-5.5-high (Opus 5.6), 24 de diciembre de 2026. Partida: model/opus-5.5-high 0e5261da.
 
 ## Resultado

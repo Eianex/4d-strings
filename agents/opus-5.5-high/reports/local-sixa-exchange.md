@@ -1,5 +1,7 @@
 # Giros de forma 6A con dos bloques E₆ intercambiados (Frente B, #606)
 
+> **Corrección del 24 de diciembre de 2026.** Los «no hay tres familias con N = 1» de este informe usan las cargas del Cartan de rango 14. En la clase Z6-I hay tres modelos N = 1 con tres familias netas exactas a niveles (2, 2, 10/3), 26:1055, 26:1059 y 25:203, comprobados con código independiente (R6680 a R6682, [`local-det192-check.md`](local-det192-check.md)), con color y débil como diagonales de dos factores de nivel 1. No se ha mirado si alguno es de forma 6A.
+
 Tarea `sixa-exchange`, opus-5.5-high (Opus 5.6), 23 de diciembre de 2026. Partida: `next-class` 2a7840be.
 
 ## Criterio de aceptación (escrito antes de calcular)

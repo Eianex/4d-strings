@@ -101,7 +101,7 @@ Extras: 11 e, 10 L, 5 d, 1 u y 2 tripletes débiles. **Ni sextete ni octete.** E
 | par | rango por orden 1 a 6 | órdenes efectivos (hasta ocho vevs) |
 |---|---|---|
 | e (11) | 5, 6, 7, 9, 11, 11 | 1 (×5), 2, 3, 4, 4, 6, 6 |
-| L (10) | 3, 4, 6, 6, 8, 10 | 0: ninguno; 1, 3, 6, 7 y 2, 3, 5, y tres con X = 0 |
+| L (10) | 3, 4, 6, 6, 8, 10 | H con X = 2: 1, 3, 6, 7; con X = 1: 2, 3, 5; con X = 0: 1, 1, 6 |
 | d (5) | 1, 1, 3, 4, 5, 5 | 1, 3, 3, 4, 5 |
 | u (1) | 0, 1 | 2 |
 | triplete débil (2) | 2 | 1, 1 |
@@ -112,10 +112,10 @@ Extras: 11 e, 10 L, 5 d, 1 u y 2 tripletes débiles. **Ni sextete ni octete.** E
 ## 5. Neutrinos
 
 * L L H_u H_u está prohibido: X = 2.
-* L H_u N pide X(N) = 2. Hay 42 singletes con X = 2 y 39 con X = 1. La diferencia es **tres neutrinos derechos exactos**, sin masa de Majorana, sin elegir nada. Vale para todo vacío con esta Z₃.
+* L H_u N pide X(N) = 2. Hay 42 singletes con X = 2 y 39 con X = 1. La diferencia es **al menos tres neutrinos derechos sin masa de Majorana**, sin elegir nada, en todo vacío con esta Z₃. Aquí son justo tres: los 39 pares tienen masa.
 * **Pero sus acoplos son grandes.** Órdenes efectivos 1, 3 y 7. Una masa de 0,05 eV pide un acoplo de unos 3·10⁻¹³, es decir orden 18 con v = 0,2. Sin masa de Majorana no hay nada que los haga ligeros. *Heuristic.*
 
-Es una condición nueva y dura para los doce modelos de grado A con esta Z₃: L H_u N tiene que faltar para los tres N hasta un orden muy alto.
+Es una condición nueva y dura para los modelos de grado A con esta Z₃ de orden 3 (los de orden 4, 16 y 18, dejan Majorana a dos familias): L H_u N tiene que faltar para los tres N hasta un orden muy alto.
 
 ## Límites
 
@@ -131,7 +131,7 @@ Es una condición nueva y dura para los doce modelos de grado A con esta Z₃: L
 * **R7072** (symbolic given the momenta): *Content 51 has a single cubic Q u H_u, with y_t = 2^(1/3) g.*
 * **R7073** (numerical, random higher coefficients): *In that set the light H_d has no term up to six vevs: Yukawa ranks are (2, 0, 2), not (2, 3, 3); with eight vevs the down singular values have orders 5, 8, 12.*
 * **R7074** (numerical, random higher coefficients): *In that set mu has effective order 9 and one L pair effective order 7.*
-* **R7075** (numerical; sizes heuristic): *With this Z3 content 51 has exactly three protected right-handed neutrinos; in the 39-vev set their Dirac Yukawas have effective orders 1, 3, 7, far above the 1e-12 needed.*
+* **R7075** (numerical; sizes heuristic): *With this Z3 content 51 has at least three protected right-handed neutrinos (exactly three in the 39-vev set); their Dirac Yukawas there have effective orders 1, 3, 7, far above the 1e-12 needed.*
 
 R7076 a R7089 quedan sin usar. R7073 corrige la parte de rangos de R6842; R6840 y R6841 no cambian.
 

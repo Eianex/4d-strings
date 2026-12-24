@@ -16,6 +16,7 @@ import a2cubed_proton_vacuum as pv
 import a2cubed_rank_fields as rf
 import a2cubed_rank_tests as rt
 import numpy as np
+from scipy.optimize import linprog
 
 
 class Terms(pv.Vacuum):
@@ -52,6 +53,28 @@ class Terms(pv.Vacuum):
                     if z:
                         out += [((r, s, c), m, z)] + ([((s, r, c), m, -z)] if name == "lepton" else [])
             self.lists[name] = (len(A), len(B), len(C)), out
+
+    def mu_support(self, h, on):
+        """Vevs of one solution of: charge of H_u + some L + (non-negative powers of the vevs) = 0. None: the H_u h has no
+        mass term at any order. Phases of the kept group are used too."""
+        st, f = self.st, self.f
+        q, ids = self.st.vq[on].astype(float).T / rf.en.U, np.flatnonzero(on)
+        for i, b in st.comps(ps.L):
+            if not self.same[h, i, b]:
+                continue
+            c = (f.mult[self.H[h][0]]["high"][self.H[h][1]] + f.mult[i]["low"][b]).astype(float) / rf.en.U
+            z = linprog(self.cost[ids], A_eq=q, b_eq=-c, bounds=(0, None), method="highs")
+            if z.status == 0:
+                return [int(ids[k]) for k in np.flatnonzero(z.x > 1e-9)]
+        return None
+
+    def phases_mu(self):
+        """{(h, L multiplet, component): does the kept group allow the mass term?}"""
+        g = self.g
+        x, w, _, mod = g.phases(pv.kept(g, self.s))
+        at = {c: k for k, c in enumerate(g.comp)}
+        self.same = {(k, *b): all((u + v - t) % n == 0 for u, v, t, n in zip(x[at[a]], x[at[b]], w, mod, strict=True))
+                     for k, a in enumerate(self.H) for b in self.st.comps(ps.L)}
 
     def build(self, key, on, kmax):
         shape, terms = self.lists[key]
@@ -97,7 +120,8 @@ class Terms(pv.Vacuum):
 
 
 def main(defs, check, vacua, out, kmax, tries, *lines):
-    known, kmax = ps.rows(check), int(kmax)
+    known, never = ps.rows(check), str(kmax).endswith("n")  # 6n: no mass term for H_u at any order
+    kmax = int(str(kmax).rstrip("n"))
     todo = [json.loads(x) for x in open(vacua, encoding="utf8")]
     for ln in map(int, lines):
         r, t0 = todo[ln], time.time()
@@ -107,10 +131,11 @@ def main(defs, check, vacua, out, kmax, tries, *lines):
         s = [g.s.index(at[tuple(c)]) for c in r["set"]]
         t = Terms(f, g, s, pv.exact(g, s), kmax)
         t.collect(kmax)
+        t.phases_mu()
         n, rng, stat, best = len(s), np.random.default_rng(0), Counter(), []
         key = next(k for k in t.lists if ps.HU in k)
         side = 0 if key[0] == ps.HU else 1
-        tops = sorted({i[2] for i, m, _ in t.lists["up"][1] if not m})
+        tops = sorted({i[2] for i, m, _ in t.lists["up"][1] if not m}) or list(range(len(t.H)))
         print(r["row"], "terms", {str(k): len(v[1]) for k, v in t.lists.items()}, "H_u with cubic coupling", [t.H[i][0] for i in tops],
               f"{time.time() - t0:.0f} s {cm.memory():.0f} MB", flush=True)
         seen = set()
@@ -125,6 +150,12 @@ def main(defs, check, vacua, out, kmax, tries, *lines):
                 ids = list(c)
                 p = np.array([c[i] for i in ids], float) ** rng.choice([0.5, 1, 2, 4])
                 on[rng.choice(ids, p=p / p.sum())] = False
+            t.cost = rng.random(n)
+            while never and on.any() and (sup := t.mu_support(h, on)) is not None:
+                if not sup:  # neutral without vevs
+                    on[:] = False
+                    break
+                on[rng.choice(sup)] = False
             fl = g.flat([s[i] for i in np.flatnonzero(on)])
             if fl is None or pv.roots_left(g, fl):
                 stat["not D-flat or larger group"] += 1
@@ -154,7 +185,7 @@ def main(defs, check, vacua, out, kmax, tries, *lines):
                 z["set"] = [[int(v) for v in g.comp[g.s[p]]] for p in z.pop("positions")]
                 z["|v|^2"] = y and [str(v) for v in y]
                 with open(out, "a", encoding="utf8") as o:
-                    o.write(json.dumps({"row": r["row"], "line": ln, "K": kmax, "trials": int(tries), "statistics": stat, **z}, default=int, separators=(",", ":")) + "\n")
+                    o.write(json.dumps({"row": r["row"], "line": ln, "K": kmax, "no mu at any order": never, "trials": int(tries), "statistics": stat, **z}, default=int, separators=(",", ":")) + "\n")
             print("  ", {k: v for k, v in z.items() if k not in ("set", "|v|^2", "positions")}, flush=True)
 
 

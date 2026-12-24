@@ -15,6 +15,7 @@ import sys
 import time
 from collections import Counter
 from math import gcd
+from pathlib import Path
 
 import a2cubed_check_models as cm
 import a2cubed_rank_fields as rf
@@ -29,6 +30,36 @@ OPS = ("udd", "QLd", "LLe", "LHu", "QQQL", "uude")
 
 def bar(t):
     return (t[1], t[0], t[2], -t[3])
+
+
+# ------------------------------------------------------------------ hidden irreps that are not minuscule
+def irrep(self, lab, plain=rf.Factor.irrep):
+    """Same as Factor.irrep, but any highest weight whose fundamentals are minuscule: the part of the product of
+    fundamentals generated from the highest vector."""
+    if self.rank == 1 or sum(lab) <= 1:
+        return plain(self, lab)
+    if lab not in self.memo:
+        reps = [plain(self, tuple(int(i == j) for j in range(self.rank))) for i, m in enumerate(lab) for _ in range(m)]
+        e = [np.zeros((1, 1)) for _ in range(self.rank)]
+        for _, x in reps:
+            n = len(x[0])
+            e = [np.kron(a, np.eye(n)) + np.kron(np.eye(len(a)), b) for a, b in zip(e, x, strict=True)]
+        vec, wts = [np.eye(len(e[0]))[0]], [(lab, (0,) * self.rank)]
+        for v, (x, k) in zip(vec, wts, strict=False):  # both lists grow
+            for i in range(self.rank):
+                y = e[i].T @ v
+                for z in vec:
+                    y = y - z * (z @ y)
+                if np.linalg.norm(y) > 1e-9:
+                    vec.append(y / np.linalg.norm(y))
+                    wts.append((tuple(int(a - b) for a, b in zip(x, self.cart[i], strict=True)),
+                                tuple(a + (i == j) for j, a in enumerate(k))))
+        b = np.array(vec)
+        self.memo[lab] = wts, [b @ m @ b.T for m in e]
+    return self.memo[lab]
+
+
+rf.Factor.irrep = irrep
 
 
 # ------------------------------------------------------------------ integers
@@ -522,7 +553,8 @@ def parents(g, n, p):
 def main(defs, check, out, which, orders="2,3,4,9,8"):
     known = rows(check)
     if which in ("factor", "larger"):
-        ids = [r for r, v in known.items() if v[2] == (which == "factor") and r != 28]
+        done = {json.loads(x)["row"] for x in open(out, encoding="utf8")} if Path(out).exists() else set()
+        ids = [r for r, v in known.items() if v[2] == (which == "factor") and r != 28 and r not in done]
     else:
         ids = [int(x) for x in which.split(",")]
     for r in ids:

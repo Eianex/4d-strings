@@ -24,6 +24,12 @@ toca exactamente 3 de los 4 bloques. Las cuentas cambian así:
 - y como esa hipercarga toca 3 bloques (los dos intercambiados y uno más), el bosón X, que tocaría solo 2,
   no existe: el código no tiene palabras de 2.
 
+**Y encaja con algo anterior.** Hace unos días vimos que, en la «trinificación» (una recta para el color, otra
+para la izquierda y otra para la derecha), el 5/3 sale si las rectas izquierda y derecha tienen el mismo
+nivel. Aquí pasa exactamente eso: los dos bloques intercambiados hacen de recta izquierda (aportan 2/3) y el
+bloque espectador hace de recta derecha (aporta 8/3); 2/3 + 8/3 = 10/3, y 10/3 ÷ 2 = 5/3. Una consecuencia que se
+puede comprobar: los antiquarks reciben toda su hipercarga del bloque espectador.
+
 **Por qué importa.** El código que pega los bloques en «3» es exactamente lo que permite el número ideal
 5/3 sin la gran unificación SU(5). *Confianza: comprobado en Lean y con el ordenador; que no haya otro
 candidato a bosón X es un argumento físico.*

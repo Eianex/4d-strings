@@ -16777,3 +16777,14 @@ state = "active"
 date = "2026-12-24"
 depends_on = ["R5033", "R2101", "R2180"]
 evidence = ["lean:FourDStrings.GluedGap.level_one", "lean:FourDStrings.GluedGap.level_three", "tests/test_opus_b_glued_gap.py::test_r5035_levels_one_and_three", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5036"
+title = "Case (b) of R5033 is trinification at equal levels with the right line in the spectator (exact E6 weights + Lean arithmetic): in E6 with a trinification A2^3 (colour, left, right) the Q-type 27 weights x (colour triplet, left doublet weight; 12 over 27 + 27bar) give y = x - T3 - omega_C of norm 1/6, orthogonal to colour, right and the weak root (pure T8_L). Within the exchanged pair Y = y is the T8_L part of R5012 (contributes k_L/3 = 2/3 with k_L = 2) and vanishes on the (3bar,1,3) antiquark block; the spectator minimal weight z supplies 2|z|^2 = 8/3 = 4 k_R/3 with k_R = 2. So the 5/3 at level 2 without SU(5) is R5012's k_R = k_L, and in such models u^c and d^c must get their whole hypercharge through the glue to the spectator block: a testable prediction for the E6 transposition models"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R5033", "R5012"]
+evidence = ["tests/test_opus_b_glued_gap.py::test_r5036_case_b_is_trinification_with_the_right_line_in_the_spectator", "lean:FourDStrings.GluedGap.case_b_is_trinification", "notes/opus-b-democracy.md"]

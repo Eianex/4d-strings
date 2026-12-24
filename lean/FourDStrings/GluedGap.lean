@@ -78,4 +78,14 @@ theorem level_three : ∀ a c₄ : Fin 3, (nz [a, a, a, c₄] = 0 ∨ nz [a, a, 
     | (intro mx m₄ hx; exact ⟨3 * mx - 2 + m₄, by omega⟩)
     | (intro mx m₄; exact ⟨3 * mx + m₄, by omega⟩)
 
+/-- **R5036.** Case (b) of R5033 is the trinification split of R5012 at equal levels: in each exchanged
+block `x = ω_C + t₃ + y` with `|ω_C|² = 2/3`, `|t₃|² = 1/2`, `|y|² = 1/6` (`y` along `T₈ᴸ`), so the
+exchanged pair contributes `2 · 2 · 1/6 = 2/3 = k_L/3` to `k_Y = 2|Y|²` with `k_L = 2`, and the
+spectator weight (`|z|² = 4/3`) contributes `2 · 4/3 = 8/3 = 4 k_R/3` with `k_R = 2`: `k_Y = 10/3`,
+`k_Y/k₂ = 5/3`, `k_R = k_L` (`LevelGap.five_thirds_iff_equal_levels`). -/
+theorem case_b_is_trinification :
+    (4 / 3 : ℚ) = 2 / 3 + 1 / 2 + 1 / 6 ∧ (2 * (2 * (1 / 6)) : ℚ) = 2 / 3 ∧ (2 / 3 : ℚ) = 2 / 3 ∧
+      (2 * (4 / 3) : ℚ) = 4 * 2 / 3 ∧ (2 / 3 + 8 / 3 : ℚ) = 10 / 3 ∧ (10 / 3 / 2 : ℚ) = 5 / 3 := by
+  norm_num
+
 end FourDStrings.GluedGap

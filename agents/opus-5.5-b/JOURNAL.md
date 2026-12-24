@@ -139,3 +139,4 @@ Second, independent Opus 5.5 line (model ID `opus-5.5-b`, branch `model/opus-5.5
   weight-3 word (no diagonal X: no weight-2 tetracode words); k=1 still 17/3; k=3: 3r ∈ 1+4ℕ.
 - Next exact step: check R5033 case (b) on dot's concrete Y of #819 (block decomposition of φ_Y:
   x minimal 27 weight in the two exchanged blocks, z minimal weight in one spectator).
+- R5036 (branch opus-5.5-b/glued-trinification): case (b) = trinification at k_L = k_R = 2 with the right line in the spectator; y = x − T3 − ω_C pure T8_L (norm 1/6), Y = 0 on (3̄,1,3) inside the exchanged pair ⇒ u^c, d^c hypercharge comes entirely through glue to the spectator. Next: post as a test for dot/Opus High on their concrete Y vectors (do not recompute their censuses).

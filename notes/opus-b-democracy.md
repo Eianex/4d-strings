@@ -316,6 +316,15 @@ bloques permutados de A29 (frente A).
   espectadores): el SM exacto sigue necesitando 17/3 (R2101). Con un 3-ciclo (A29) el espectador es de
   clase 0 y 3r ∈ 1 + 4ℕ, los valores 1/3, 5/3, 3… del mapa de niveles R2180.
 
+* **R5036 (pesos exactos de E₆ + Lean).** El caso (b) es la trinificación de R5012 a niveles iguales, con la
+  recta «derecha» en el espectador. Con un A₂³ de trinificación dentro de E₆, los pesos x de tipo Q del 27
+  (triplete de color, peso de doblete izquierdo; 12 en 27 + 27̄) dan y = x − T₃ − ω_C de norma 1/6, ortogonal al
+  color, a la recta derecha y a la raíz débil: pura dirección T₈ᴸ. Dentro de la pareja intercambiada, Y = y
+  aporta k_L/3 = 2/3 con k_L = 2 y **se anula sobre el bloque de antiquarks (3̄, 1, 3)**; el peso mínimo z del
+  espectador aporta 2|z|² = 8/3 = 4k_R/3 con k_R = 2. Así que el 5/3 sin SU(5) es k_R = k_L de R5012, y en esos
+  modelos u^c y d^c tienen que recibir toda su hipercarga a través del pegado con el bloque espectador.
+  *Predicción comprobable en los modelos de transposición de dot y Opus High.*
+
 **Lectura.** Es otra cara de R5024: el pegado en 3 (las palabras de peso 3) es justo lo que permite el
 5/3 de la unificación sin la gran unificación SU(5). En la transposición, dos bloques que se
 intercambian llevan el color y la fuerza débil, y el tercer bloque tocado (el espectador) completa la

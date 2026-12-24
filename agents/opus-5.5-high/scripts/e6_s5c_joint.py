@@ -65,7 +65,8 @@ class Vacuum(st.Vacuum):
         super().__init__(s, support(s), w, "v1", g)
         self.used = [i for i in self.eqs if i not in SKIP[s]]
 
-    def best(self, cap, i, kahler=None, seeds=6, least=.01, window=True):
+    def best(self, cap, i, kahler=None, seeds=6, least=.01, window=True,
+             delta=None):
         """kahler: change of y_t / y_t per |v|^2. Returns [(logarithm of |s s'| x factor), x]."""
         n, at = self.n, self.at
         c = np.zeros(n) if kahler is None else np.asarray(kahler)
@@ -104,10 +105,14 @@ class Vacuum(st.Vacuum):
             if window:
                 con += [{"type": "ineq", "fun": lambda x: row @ x - low, "jac": lambda x: row},
                         {"type": "ineq", "fun": lambda x: high - row @ x, "jac": lambda x: -row}]
+            if delta:                                       # 1 - y / y0 below delta / 2
+                con += [{"type": "ineq", "fun": lambda x: delta / 2 + c @ np.exp(2 * x[:n]),
+                         "jac": lambda x: np.r_[2 * c * np.exp(2 * x[:n]), np.zeros(n)]}]
             m = minimize(cost, x, jac=grad, bounds=box, method="SLSQP", constraints=con,
                          options={"maxiter": 400, "ftol": 1e-10})
             if abs(self.equations(m.x)).max() < 1e-6 and (not window or low - 1e-6 < row @ m.x
-                                                          < high + 1e-6):
+                                                          < high + 1e-6) and (
+                    not delta or c @ np.exp(2 * m.x[:n]) > -delta / 2 - 1e-6):
                 out.append((-m.fun, m.x))
         return sorted(out, key=lambda y: -y[0])
 
@@ -318,7 +323,7 @@ def ready(fam, gauge, ent, s, z):
             "W": [[m, [v.real, v.imag]] for m, v in six.monomials(fam, z)]}
 
 
-def verdict(fam, row, seeds=(1, 2, 3), full=True, window=True):
+def verdict(fam, row, seeds=(1, 2, 3), full=True, window=True, delta=None, zeta=None):
     s, on, i = row["s"], support(row["s"]), row["I"]
     z, g, cache = np.array(row["z"][0]) + 1j * np.array(row["z"][1]), 1.38, {}
     vac = Vacuum(s, row["W"], g)
@@ -331,12 +336,15 @@ def verdict(fam, row, seeds=(1, 2, 3), full=True, window=True):
     out |= {"|s s'|": math.exp(got[0][0]), "y_t, metric 1": st.yukawa(math.exp(got[0][0]), i["t"])}
     if not full:
         return out
-    zeta, bad = metric(fam, s, on, z)
+    zeta, bad = zeta or metric(fam, s, on, z)
     k2 = g * g / 4
     # y / y0 = 1 - delta / 2 = 1 + kappa^2 / 2 sum x_a (1 - sum over Q, u, Hu, s, s' of zeta_a /
     # kappa^2); the error of the rule is delta^2 / 2
     c = k2 / 2 * (1 - np.array(list(zeta.values())).sum(0))
-    best = vac.best(v, i, c, seeds=4, window=window)[0][1]
+    best = vac.best(v, i, c, seeds=8 if delta else 4, window=window, delta=delta)
+    if not best:
+        return out | {"zeta/kappa^2": zeta, "with the limit on delta": None}
+    best = best[0][1]
     f2 = np.exp(2 * best[:vac.n])
     a, b = vac.at[s], vac.at[40]
     ss, one = math.sqrt(f2[a] * f2[b]), k2 * f2 * np.array(list(zeta.values()))

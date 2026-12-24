@@ -16,10 +16,10 @@ from collections import Counter
 
 import a2cubed_51_cone as co
 import a2cubed_check_models as cm
-import a2cubed_proton_sym as ps
 import a2cubed_proton_vacuum as pv
 import numpy as np
 import wide_proton_scan as ws
+import wide_proton_set as st
 
 
 def watch(limit=None):
@@ -34,6 +34,15 @@ def watch(limit=None):
             time.sleep(0.5)
 
     threading.Thread(target=run, daemon=True).start()
+
+
+def model(key, defs="local/t/wide_definitions.json"):
+    """Row of the 78, or key of a2cubed_wide.json (used for the control)."""
+    if str(key).isdigit():
+        return co.Model(int(key))
+    n, x = next((n, x) for n, x in enumerate(ws.definitions(co.DATA + "a2cubed_wide.json", defs)) if x["key"] == key)
+    f = st.rf.load(defs, n, *x["engine (order of planes, torsion)"])
+    return st.model(f, st.ps.Group(f), key)
 
 
 def reflections(g):
@@ -93,7 +102,7 @@ def classes(g, chars):
 def main(row, out):
     watch()
     t0 = time.time()
-    m = co.Model(int(row))
+    m = model(row)
     g = m.g
     cub = m.cubic_up()
     rows, chars, count = [], [], Counter()

@@ -4,9 +4,10 @@
 Entries: every mass H_u L, Qb Q, ub u, db d, eb e, W W and every Yukawa Q u H_u, Q d L, L L e that the symmetry allows, with at most K vevs. Kept: the minimal
 supports (a smaller support at the same or a lower order replaces the larger one). Several components of one multiplet may be on (protected_two_real.Terms drops them).
 W: every term with 3 to DEG neutral fields: mask of its fields and mask of those with a power above 1.
-Run: python FILE ROW CLASSES.json CLASS K DEG OUT.npz
+Run: python FILE ROW|KEY CLASSES.json|chi:c1,c2,... CLASS K DEG OUT.npz [Q: only the masses of the Q pairs]
 """
 
+import itertools
 import sys
 import time
 
@@ -29,7 +30,13 @@ class Terms:
         self.m, g = m, m.g
         rf.FULL, rf.EVEN, rf.ODD = rf.sums()
         self.v = pv.Vacuum(m.f, g, [g.s.index(i) for i in m.vev], np.ones(len(m.vev)), min(k, 4))
-        ao.deeper(self.v.st, k)
+        st, n = self.v.st, len(m.vev)
+        for r in range(len(st.S), (k + 1) // 2 + 1):  # the tables of ao.deeper without its long Python list
+            i = np.fromiter(itertools.chain.from_iterable(itertools.combinations_with_replacement(range(n), r)), np.int32).reshape(-1, r)
+            with np.errstate(over="ignore"):
+                st.S.append((sum(st.S[1][0][x] for x in i.T), i))
+            st.O.append(np.argsort(st.S[r][0], kind="stable").astype(np.int32))
+        ao.deeper(st, k)
         self.tried = 0
 
     def small(self, most=3000):
@@ -90,13 +97,15 @@ class Terms:
         return out
 
 
-def entries(m):
+def entries(m, only=None):
     s = lambda t: co.sets(m, t)  # noqa: E731
-    for t in (L, Q, U, D, E, W3):
+    for t in (only,) if only else (L, Q, U, D, E, W3):
         for i in s(ps.bar(t)):
             for j in s(t):
                 if m.ok(i, j) and (t != W3 or i <= j):
                     yield (i, j)
+    if only:
+        return
     for a, b, c in ((Q, U, HU), (Q, D, L)):
         for i in s(a):
             for j in s(b):
@@ -110,17 +119,17 @@ def entries(m):
                     yield (i, j, e)
 
 
-def main(row, path, c, k, deg, out):
+def main(row, path, c, k, deg, out, only=""):
     tc.watch()
     t0 = time.time()
-    m = co.Model(int(row))
-    m.symmetry([(np.array(tl.representatives(path)[int(c)][0], dtype=object), 3)])
+    m = tc.model(row)
+    m.symmetry([(np.array([int(v) for v in path[4:].split(",")] if path.startswith("chi:") else tl.representatives(path)[int(c)][0], dtype=object), 3)])
     assert len(m.vev) < 64
     k, deg = int(k), int(deg)
     t = Terms(m, max(k, (deg + 1) // 2))
     w = t.w(deg)
     at, ids, ks, ms = [], [], [], []
-    for n, e in enumerate(entries(m)):
+    for n, e in enumerate(entries(m, Q if only == "Q" else None)):
         x = t(e, k)
         ids.append([*e, -1][:3])
         at += [n] * len(x)
@@ -128,7 +137,7 @@ def main(row, path, c, k, deg, out):
         ms += [a for _, a in x]
         if n % 100 == 0:
             print("  entry", n, "supports", len(ms), round(time.time() - t0), "s", round(cm.memory()), "MB", flush=True)
-    np.savez_compressed(out, row=int(row), cls=int(c), k=k, deg=deg, vev=np.array(m.vev), ids=np.array(ids), at=np.array(at, np.int32), order=np.array(ks, np.int8), mask=np.array(ms, np.uint64),
+    np.savez_compressed(out, row=row, cls=int(c), k=k, deg=deg, vev=np.array(m.vev), ids=np.array(ids), at=np.array(at, np.int32), order=np.array(ks, np.int8), mask=np.array(ms, np.uint64),
                         wd=np.array([a for a, _, _ in w], np.int8), w=np.array([a for _, a, _ in w], np.uint64), w2=np.array([a for _, _, a in w], np.uint64))
     print("content", row, "class", c, "invariant", len(m.vev), "entries", len(ids), "supports", len(ms), "terms of W", len(w), "| checked", t.tried, round(time.time() - t0), "s", round(cm.memory()), "MB", flush=True)
 

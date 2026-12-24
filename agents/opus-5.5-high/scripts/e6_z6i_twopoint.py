@@ -238,6 +238,19 @@ class LeftTwisted:
 
     def __init__(self, S, qs):
         self.S, self.q, self.memo = S, qs, {}
+        self.kept, self.kept_z = {}, None
+
+    def matrices(self, key, z, per, shape, pos, pi):
+        """Reversed part summed for each point: it does not depend on the phases b, be."""
+        if self.kept_z is not z:
+            self.kept, self.kept_z = {}, z
+        if key not in self.kept:
+            per = per() if callable(per) else per
+            W = np.zeros((shape[0] * shape[1], len(z)), complex)
+            for k in range(pi.shape[1]):
+                W[pos] += per[pi[:, k]]
+            self.kept[key] = W.T.reshape(len(z), *shape)
+        return self.kept[key]
 
     def table(self, al, fa=0):
         if (al, fa) in self.memo:
@@ -268,21 +281,21 @@ class LeftTwisted:
         out = np.zeros((len(z), len(self.q), 3), complex)
         for c, (cl, ct, grp, (n1, n2), pos, pu, pi) in enumerate(self.table(al, fa)):
             val = S.lp.sums(cl, self.q, z, tau, nu if be or fb else None)
-            per = 1
-            for j, ((u, _), b) in enumerate(zip(ct, S.perp, strict=True)):
-                t = st.planar([y for y in u], b @ G24 @ b.T, Pi)[0]          # class, z
-                per = per * t[pu[:, j]]
+
+            def per(ct=ct, pu=pu):
+                out = 1
+                for j, ((u, _), b) in enumerate(zip(ct, S.perp, strict=True)):
+                    t = st.planar([y for y in u], b @ G24 @ b.T, Pi)[0]          # class, z
+                    out = out * t[pu[:, j]]
+                return out
+            W = self.matrices((al, fa, c), z, per, (n1, n2), pos, pi)
             part = []
             for g, ks in zip(grp, (range(3), range(3, 7)), strict=True):
                 t = 1
                 for j, k in enumerate(ks):
                     t = t * val[k][..., g[:, j]]
                 part.append(t)
-            for i in range(len(z)):
-                W = np.zeros(n1 * n2, complex)
-                W[pos] = per[:, i][pi].sum(1)
-                out[i, :, (c * S.first) % 3] = ((part[0][i] @ W.reshape(n1, n2)) * part[1][i]
-                                                ).sum(1)
+            out[:, :, (c * S.first) % 3] = ((part[0] @ W) * part[1]).sum(2)
         return out
 
 
@@ -304,7 +317,7 @@ def scalars(S, a, k):
         q = np.array([float(t) for t in c]) @ gi @ base
         y = (q - a * S.h - k * S.delta) @ G24 @ base.T @ gi
         t = tuple(np.round((y % 1) * 1296).astype(int) % 1296)
-        cl = (keys[t] * S.first) % 3 if keys else None
+        cl = (keys[t] * S.first) % 3 if a % 2 else None
         out.append((q, -np.array([float(x) for x in r]), cl, n))
     return out
 

@@ -150,8 +150,19 @@ def main(number, path, *more):
                 stat = Counter(r["stat"])
             elif "colour" in r:
                 seen.add(r["colour"]["fp"])
-    print(fr.name, fr.key, "outer", len(orb.outer), "h classes", len(hs), "done", len(done),
-          round(time.time() - t0), "s", flush=True)
+    print(
+        fr.name,
+        fr.key,
+        "outer",
+        len(orb.outer),
+        "h classes",
+        len(hs),
+        "done",
+        len(done),
+        round(time.time() - t0),
+        "s",
+        flush=True,
+    )
 
     def out(r):
         with open(path, "a", encoding="utf8") as f:

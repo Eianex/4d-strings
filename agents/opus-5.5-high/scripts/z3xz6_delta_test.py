@@ -49,7 +49,15 @@ def fast(number, count, *_):
                 err = np.abs(n @ e - got[i, k]).max()
                 worst = max(worst, err)
                 if "-v" in sys.argv:
-                    print(i, k, f.lifts[i][0] @ fr.g @ f.s * 6, err, (n @ e)[0], got[i, k][0], zx.gs(m.case, q, n))
+                    print(
+                        i,
+                        k,
+                        f.lifts[i][0] @ fr.g @ f.s * 6,
+                        err,
+                        (n @ e)[0],
+                        got[i, k][0],
+                        zx.gs(m.case, q, n),
+                    )
     print("fast minus direct", worst, "GS", gs, "ms per class", 1000 * t1 / int(count))
     assert worst < 1e-3 and gs < 1e-6
 

@@ -71,8 +71,10 @@ def automorphisms(fr):
             yield tuple(perm)
             return
         for j in range(len(r)):
-            if j not in perm and ip[i, i] == ip[j, j] and all(
-                ip[i, a] == ip[j, b] for a, b in enumerate(perm)
+            if (
+                j not in perm
+                and ip[i, i] == ip[j, j]
+                and all(ip[i, a] == ip[j, b] for a, b in enumerate(perm))
             ):
                 yield from extend([*perm, j])
 
@@ -355,7 +357,11 @@ def h_classes(orb, two):
                     gen[x.tobytes()] = x
             gen.pop(np.eye(14, dtype=int).tobytes(), None)
             gen = list(gen.values())
-            fix = [m for m in orb.fr.refl if any((m == x).all() for x in gen)] if len(gen) > 60 else []
+            fix = (
+                [m for m in orb.fr.refl if any((m == x).all() for x in gen)]
+                if len(gen) > 60
+                else []
+            )
             rng = np.random.default_rng(3)
             if len(gen) > 60:
                 gen = fix + [gen[j] for j in rng.choice(len(gen), 40, replace=False)]

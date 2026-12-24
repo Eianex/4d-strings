@@ -1,6 +1,88 @@
 # Z₃ × Z₆ con el desplazamiento extra δ
 
-Tarea `z3xz6-delta`, opus-5.5-high (Opus 5.6), 24 de diciembre de 2026. Identificadores propuestos: R6910 a R6919.
+Tarea `z3xz6-delta`, opus-5.5-high (Opus 5.6), 24 de diciembre de 2026. Datos: [z3xz6_delta.json](../data/z3xz6_delta.json). Todo `numerical` salvo que se diga otra cosa.
+
+## Respuesta
+
+**Parcial: la pregunta «¿hay algo mejor que 2790 (2, 0)?» queda sin decidir.** Está bien definida la clase, el programa está validado y seis de las 23 redes nuevas están recorridas enteras. Dan espectros nuevos de tres familias, pero no han pasado los filtros 4 a 7, así que no hay clasificación.
+
+* **En las seis redes completas no hay ninguna lectura con menos extras que A6 (1, 2)** (53). Lo mejor nuevo tiene 55.
+* **En la red 15, vista solo al 1 %, sale un espectro con 47 extras**: sin triplete débil, con tres pares (3, 2) fraccionarios. Es la mejor pista, no un resultado.
+* Todos los nuevos tienen cargas fraccionarias. Ninguno se acerca a los 27 pares del contenido 28, que además tiene cargas enteras.
+
+## La clase
+
+* δ de cualquier orden solo cambia la red invariante por otra de las 46 conocidas. Las 21 de det 192 caen en el filtro 2 sin calcular (nivel 1). Quedan 23 de det 768. El razonamiento está abajo.
+* Estimación por muestreo de h (12 por red), no recuento: más de dos millones de clases en total. Las redes 22, 16, 18, 17, 4 y 21 tienen casi todas.
+
+| red | orden de δ | clases | con A₂ y A₁ de nivel 2 | modelos que pasan color | espectros distintos | con k_Y = 10/3 |
+|---|---:|---:|---:|---:|---:|---:|
+| 10 | 3 | 225 | 8 | 0 | 0 | 0 |
+| 24 | 3 | 2 047 | 360 | 80 | 26 | 1 |
+| 1 | 2 | 3 637 | 586 | 193 | 44 | 1 |
+| 23 | 3 | 4 579 | 1 644 | 221 | 13 | 0 (uno con 7/3) |
+| 8 | 6 | 6 871 | 1 553 | 379 | 91 | 4 |
+| 11 | 3 | 7 456 | 1 339 | 691 | 95 | 5 |
+| **suma, completas** | | **24 815** | 5 490 | 1 564 | | |
+| 15, solo 3 de 411 h | 6 | 862 | 415 | 169 | 48 | ver abajo |
+
+Son 223 335 modelos (9 por clase). En las seis, las órbitas suman exactamente 28 · (3²³ + 2 · 3¹¹) parejas y todas las búsquedas de Y terminaron. Una clase puede salir repetida; ninguna falta.
+
+## Lecturas con k_Y = 10/3
+
+| huella | redes | grupo (nivel) | extras | triplete débil | ¿conocido? |
+|---|---|---|---:|---:|---|
+| 6428924127045425746 | 24, 11 | A1(1) A1(2)² A2(2) | 54 | 2 | sí, sale sin δ (A8 por extras y grupo) |
+| 2610068789610500047 | 1, 8, 11 | A1(2)² A2(2) A3(1) | 59 | 0 | sí, B10 |
+| **5351398937787707848** | 8, 11 | A1(2)² A2(1) A2(2) | 55 | 0 | nuevo |
+| **−3425333432619367819** | 8, 11 | A1(1) A1(2)² A2(2) | 64 | 1, con carga | nuevo; cargas en tercios |
+| **427870674584944362** | 8, 11 | A1(1) A1(2)³ A2(2) | 65 | 4 | nuevo |
+| **696892060293160553** | 15 (muestra) | A1(1) A1(2)² A2(1) A2(2) | **47** | 0 | nuevo |
+| 2365888498632904527 | 15 (muestra) | A1(1) A1(2) A2(2) | 54 | 2 | nuevo; búsqueda de Y cortada |
+| 5909443848641631930 | 15 (muestra) | A1(1) A1(2)² A2(2) | 58 | 2 | nuevo |
+
+* Misma huella es indicio fuerte de mismo espectro, no prueba. Que redes distintas den los mismos espectros dice que la clase con δ se solapa con la de sin δ.
+* La red 15 tiene además una búsqueda de Y cortada sin nada hallado, que queda sin decidir.
+* **Filtro 3, solo la parte necesaria:** en todas, las D de los U(1) se anulan con el término de Fayet–Iliopoulos y queda solo la hipercarga (programa lineal en coma flotante). No basta: B10 también lo pasa y cae por las D no abelianas (R6573).
+
+## Validación
+
+| prueba | resultado |
+|---|---|
+| red 0 escrita con δ de orden 3 (caso B) contra `z3xz6-search` sin δ | 3 112 clases con grupo y 1 052 modelos de color, iguales; los siete espectros con k_Y = 10/3 y el de 7/3; extras de las nueve lecturas iguales (A6, A6 (1, 2), 2790 (2, 0) entre ellas) |
+| red 7, sin δ y con δ de orden 3 (caso A) | 6 524, 1 622 y 972 las dos veces; solo B10 |
+| cálculo rápido contra el índice directo, redes 0, 7, 3 y 8 | iguales salvo redondeo (< 5 · 10⁻⁵); Green–Schwarz < 5 · 10⁻⁹ |
+| motor modular exacto en 5351398937787707848 (red 11, δ de orden 3) | diferencia 0 en las tres torsiones, N = 1, sin taquiones, 16 + 14 vectores, clausura 10⁻¹⁴ |
+
+En la red 0 salen 10 185 clases, cinco más que las 10 180 publicadas: son repeticiones, porque la suma de órbitas es la misma.
+
+## Qué no está hecho
+
+* **17 redes de det 768**: 2, 3, 4, 5, 6, 9, 12 a 22 (la 15, al 1 %). Son casi toda la clase.
+* **Filtros 4 a 7 en los espectros nuevos**: top cúbico, paridad, masas, fuerzas y masas ajustadas. Los programas de `z3xz6-search` no admiten δ. Por eso no hay clasificación (a)–(g) ni comparación con 2790 (2, 0).
+* **Criterio final incumplido en parte:** un modelo confirmado con el motor exacto, no dos o tres, y ninguno con un programa sin código común.
+* Lecturas diagonales en det 192, y lecturas con Y en raíces ocultas.
+* La lista de 46 redes se apoya en invariantes, no en isometrías explícitas.
+* **Memoria:** el proceso llegó a unos 160 a 217 MB de pico, por encima de los 120 MB pedidos con Unity abierto (y dos veces de los 200).
+
+Aviso sobre el fondo: `z3xz6-2790` ya ha descartado 2790 (2, 0) por el Higgs y el protón. Un modelo de esta clase que lo supere tendrá que pasar también esa prueba.
+
+## Títulos propuestos
+
+* **R6910** (`symbolic`, dada la lista cerrada de `z6i-class`): An extra left shift delta of any order in the Z3 x Z6 class only replaces the invariant lattice by one of the 46 known ones; the 21 of det 192 have level 1 and no whole level-2 factor.
+* **R6911** (`numerical`): Six det-768 lattices reached with delta (types 1, 8, 10, 11, 23, 24) have 24815 classes of (h, s), 223335 models; with three families, levels (2, 2, 10/3) and Y orthogonal to hidden roots they give five spectra, three of them absent without delta, none with fewer than 54 extra pairs.
+* **R6912** (`numerical`): The spectrum 5351398937787707848 (type 11, delta of order 3) agrees with the exact modular engine: N = 1, no tachyons, three net families, 55 extra pairs.
+
+R6913 a R6919 quedan sin usar.
+
+## Siguiente paso
+
+1. Llevar δ a `z3xz6_check_spectrum.py` y pasar los filtros 4 a 7, empezando por el espectro de 47 extras.
+2. Recorrer la red 15 entera y luego las 20, 5, 19, 14 y 9.
+
+**Programas:** `z3xz6_delta_model.py` (índice con δ), `z3xz6_delta_fast.py` (clases y vectores cortos), `z3xz6_delta_scan.py` (recorrido), `z3xz6_delta_read.py` (contenidos), `z3xz6_delta_engine.py` (motor exacto), `z3xz6_delta_test.py`. Necesitan `z3xz6_search_y.py` y `z3xz6_groups.py` de la rama `z3xz6-search` en el PYTHONPATH.
+
+---
 
 # Definición y reglas, escritas antes de calcular
 

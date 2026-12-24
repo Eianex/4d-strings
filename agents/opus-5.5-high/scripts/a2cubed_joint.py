@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Matter parity of content 28 together with a second symmetry of order 2, 3, 4 (a2cubed-28): does any pair
 keep D-flatness, all masses and rank-3 Yukawas and also forbid QQQL or u u d e?
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE [ORDERS]

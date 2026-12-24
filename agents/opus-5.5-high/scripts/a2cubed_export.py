@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Matter parity and vev sets of content 28 with the identifiers of a2cubed_check_fields.json (a2cubed-28).
 
 Identifier "id.component" as in a2cubed_flat_sets.json. Writes data/a2cubed_28_sets.json: parity of every field,

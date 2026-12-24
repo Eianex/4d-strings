@@ -180,7 +180,7 @@ def up_tensor(f):
 
 
 def forces(orders, ms_, most=6, colour=2.5e3, low=1e3, limit=.5, xs=None, eps=(.05, .5)):
-    """orders = {type: [k or None]}. ((fewest copies moved, miss, x, eps, masses) or None, (miss, x, eps) with none moved). m_S = ms_.
+    """orders = {type: [k or None]}. ((fewest copies moved, miss, x, eps, masses) or None, (miss, x, eps) with none moved). m_S = ms_. most = 0: only the second.
     A pair lighter than m_S counts 2/3 below it (its scalars stay at m_S)."""
     cp = [(t, k) for t, ks in orders.items() for k in ks]
     n, best, zero = len(cp), (99, 99.), (99.,)
@@ -210,7 +210,7 @@ def forces(orders, ms_, most=6, colour=2.5e3, low=1e3, limit=.5, xs=None, eps=(.
         cons = [LinearConstraint(o, -np.inf, r), LinearConstraint(o2, r, np.inf)]
         if rows:
             cons.append(LinearConstraint(np.array(rows), -np.inf, 0))
-        for mode in (0, 1):
+        for mode in (0, 1) if most else (0,):
             u, c = up.copy(), np.zeros(nv)
             c[-1] = 1e-3 if mode else 1
             if mode:

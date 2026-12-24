@@ -34,3 +34,32 @@ Se examinan los cuatro soportes publicados de Dot de rango 3 y 7.
 Si es grande, pasar A dice poco.
 
 **Rango.** Antes de nada, contar los bosones gauge neutros más allá del Cartan de rango 14 (aviso de las 03:50). Si hay alguno, se identifica primero.
+
+---
+
+## Resultado parcial (en pausa; el veredicto final no está escrito)
+
+**Rango (symbolic, dos métodos).** 32 bosones = 14 del Cartan + 18 con carga. Ninguna raíz izquierda tiene proyección cero sobre la red fija. El aviso de las 03:50 no afecta a la órbita 0 ni a S. Script `e6_orbit0_true_rank.py`.
+
+**Prueba A (numerical, un bucle): pasa la letra del criterio, pero solo con la cuerda fuertemente acoplada.** Script `e6_orbit0_forces.py`.
+
+| Caso | Masas libres | Fallo | Comentario |
+|---|---:|---:|---|
+| extras a 2 TeV | 0 | 22.2 | sin solución |
+| octetes, tripletes y pares eᶜ a M_s | 0 | 4.08 | no pasa |
+| una masa común (prueba A) | 1 | **1.62** | M_x = 1.9·10¹⁴ GeV, x = 0.79, g_s = 4.0, 1/α_Y = 1.0 en M_s: justo en el borde permitido |
+| lo mismo con g_s ≤ 3 / 2 / 1.5 / 1 | 1 | 1.85 / 3.32 / 9.2 / 31 | |
+| lo mismo, dos bucles sin Yukawas | 1 | 2.04 | mínimo local; el margen no aguanta |
+| M_susy = 1 / 10 TeV | 1 | 1.87 / 1.36 | |
+| pares eᶜ aparte de octetes y tripletes | 2 | 0 | 3 parámetros contra 3 datos: no predice nada; g_s = 2.35 |
+
+- No hay ajuste exacto de α₂ y α_Y con una masa común, así que no hay predicción de α₃.
+- Control: 139 de 624 contenidos inventados pasan la misma prueba (22 %). Pasarla dice poco.
+- El criterio no pedía g_s pequeño. Fue una omisión mía: no lo cambio, pero el «pasa» no es físico con g_s = 4.
+
+**Prueba B, primera mitad (symbolic para «nunca»: retícula entera exacta y programa entero coinciden).** En los cinco soportes derivados de Dot (rango 3 con 53 o 15, con y sin adjunto débil, y rango 7), octetes, tripletes débiles y pares eᶜ **no reciben masa a ningún orden**, ni en el punto racional ni en S. Script `e6_orbit0_extra_masses.py`.
+Quedarían entonces a la escala de las supercompañeras, el caso que falla por 22.
+
+**Sin hacer.** La búsqueda de otros soportes D-planos con un par de vevs del top, masa para los octetes y ninguna fuente F de orden menor o igual. Se cortó a los 10 minutos sin ningún resultado: no es un negativo.
+
+**Siguiente paso exacto.** Función `search` de `e6_orbit0_extra_masses.py`: ejecutarla en segundo plano con salida guardada por paso y revisar antes sus cortes; luego veredicto, IDs propuestos y límites.

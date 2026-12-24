@@ -76,7 +76,7 @@ def contents(q, a, b, fr, kinds):
 
 def study(sp, lat, h, famb, feu, kinds=SIX):
     r = s.unbroken(lat, h)
-    m = zi.Model(sp.case, h, lat.delta, lat.m)
+    m = lat.make(h) if hasattr(lat, "make") else zi.Model(sp.case, h, lat.delta, lat.m)
     m.dd = lat.d1
     if kinds == ("Z3",):
         r = np.unique(np.vstack([r, theta3_vectors(m)]), axis=0)
@@ -110,7 +110,8 @@ def both(*args):
     ok = {k: v for k, v in res.items() if not isinstance(v, str)}
     if not ok:
         return res["scan"]
-    return " | ".join(f"{k}: {v[0]}" for k, v in ok.items()), set().union(*(v[1] for v in ok.values()))
+    name = " | ".join(f"{k}: {v[0]}" for k, v in ok.items())
+    return name, set().union(*(v[1] for v in ok.values()))
 
 
 def encode(con):

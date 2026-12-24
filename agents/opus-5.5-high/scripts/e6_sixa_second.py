@@ -3,10 +3,11 @@
 Start: a row of the order-2 list of data/e6_sixa.json (default 193, the model with six families).
 All d2 in I/2 modulo I with d2^2 even and d1.d2 integer after a change of representative, and all
 discrete torsions (h + y, y in I*, y.d2 = 1/2; and d2 + v with v in I, v.d1 = 1/2), on the lattice
-{n : n.d1, n.d2 integer} + Z d1 + Z d2. Same filters and index as e6_sixa_delta.py; each model
-with a reading passes the Green-Schwarz relation. `engine`: exact engine on stored hits.
+{n : n.d1, n.d2 integer} + Z d1 + Z d2, for the four right twists of e6_sixa_twists.py. Same filters
+and index as there; each model with a reading passes the Green-Schwarz relation. `engine`: exact
+engine on stored hits, KIND as in verify_sixa_frames.py.
 Needs the files named in e6_sixa_shifts.py.
-Run: python FILE scan LOG [ROW]   |   python FILE engine LOG LINE [LINE ...]
+Run: python FILE scan LOG [ROW]   |   python FILE engine LOG KIND LINE [LINE ...]
 """
 
 import itertools
@@ -17,6 +18,7 @@ from collections import Counter
 from pathlib import Path
 
 import e6_sixa_delta as sd
+import e6_sixa_twists as tw
 import e6_z6i_index as zi
 import e6_z6i_scan as s
 import numpy as np
@@ -82,25 +84,8 @@ class Lattice2:
 
     f_vectors = s.Lattice.f_vectors
 
-
-def study(sp, lat, h, d1, d2):
-    famb, feu = lat.f_vectors()
-    r = s.unbroken(lat, h)
-    r = r[np.abs(r).max(1) > 1e-9]
-    t = famb @ G @ h
-    ok = np.abs(t - np.round(t)) < EPS
-    fr = s.frames(r, feu[ok]) if ok.any() else []
-    if not fr:
-        return "no colour x weak x F"
-    fr = [w for w, n in zip(fr, s.roots_in_span(r, fr), strict=True) if n == 8]
-    if not fr:
-        return "SU(5) forced"
-    m = Two(sp.case, h, d1, d2)
-    m.dd = lat.d1
-    q, n = s.net_index(m)
-    assert s.gs_defect(q, n, sp.b) < 1e-6 * max(1, n.sum()), "Green-Schwarz"
-    name = " x ".join(f"{s.label(*c[:2])}_{c[2]}" for c in s.components(r))
-    return name, {s.canon(s.reading(q, n, w)) for w in fr}
+    def make(self, h):
+        return Two(self.model.case, h, *self.model.ds)
 
 
 def start(row):
@@ -142,26 +127,31 @@ def scan(log, row=193):
                     stat["not consistent"] += 1
                     continue
                 stat["models"] += 1
-                res = study(sp, lat, hh, d1, d2)
+                res = tw.both(sp, lat, hh, *lat.f_vectors())
                 if isinstance(res, str):
                     stat[res] += 1
                     continue
                 stat["with net index"] += 1
                 for con in res[1]:
                     found[con] += 1
-                    if found[con] == 1:
+                    three = []
+                    for kind, x in zip(tw.SIX if len(con) == 3 else ("Z3",), con, strict=True):
+                        sm, only = s.is_exact(dict(x))
+                        if only and len(set(sm)) == 1:
+                            stat[f"{kind}: exactly {abs(sm[0]):g} families"] += 1
+                            three += [kind] * (abs(sm[0]) == 3)
+                    if found[con] == 1 or three:               # every model with three families
                         with open(log, "a") as f:
                             f.write(json.dumps({
+                                "start": int(row), "three families": three,
                                 "216 h": np.round(216 * hh).astype(int).tolist(),
                                 "216 d1": np.round(216 * d1).astype(int).tolist(),
                                 "216 d2": np.round(216 * d2).astype(int).tolist(),
                                 "group": res[0], "D1": lat.d1, "case": sp.case,
-                                "net": [[list(a), b] for a, b in con]}) + "\n")
-                    sm, only = s.is_exact(dict(con))
-                    if only and len(set(sm)) == 1:
-                        stat[f"exactly {abs(sm[0]):g} families"] += 1
+                                "net": tw.encode(con)}) + "\n")
         if i % 100 < 1:
             print(i, dict(stat), round(time.time() - t0), "s", flush=True)
+    print({k: dict(v) for k, v in tw.STAT.items()})
     print(dict(stat), "distinct contents", len(found), round(time.time() - t0), "s", flush=True)
 
 
@@ -174,29 +164,33 @@ def torsion(e1, e2, ginv):
     return out.values()
 
 
-def engine(log, *lines):
+def engine(log, kind, *lines):
     import e6_next_class as nc
     import sympy as sy
+    import verify_sixa_frames as vf
 
     from strings4d import front_a3 as fa
     from strings4d.front_b25 import green_schwarz
+    vf.register(kind)
     rows = [json.loads(x) for x in open(log)]
     for i in map(int, lines):
         x, t = rows[i], time.time()
-        m = nc.model(x["case"])
+        m = nc.model(x["case"], kind)
         one = nc.Quotient(m, np.array(x["216 d1"]) / 216)
         one.action = m.action
         q = nc.Quotient(one, np.array(x["216 d2"]) / 216)
-        o = nc.orbifold(q, [sy.Rational(y, 216) for y in x["216 h"]])
+        o = nc.orbifold(q, [sy.Rational(y, 216) for y in x["216 h"]], kind)
         spec = fa.spectrum(o)
         rd = nc.Reading(o, spec)
         lat = Lattice2(s.space(x["case"]), np.array(x["216 d1"]) / 216, np.array(x["216 d2"]) / 216)
         _, rs = nc.readings(rd, lat.f_vectors()[0], np.array(x["216 h"]) / 216, G)
-        want = tuple(sorted((tuple(k), float(v)) for k, v in x["net"]))
+        want = tuple(sorted((tuple(k), float(v)) for k, v in x["net"][kind]))
         got = {s.canon({a: float(b) for a, b in k[1]}): v[1] for k, v in rs.items()}
-        print(json.dumps({"line": i, "group": nc.summary(rd), "stored group": x["group"],
+        print(json.dumps({"line": i, "right": kind, "group": nc.summary(rd),
+                          "stored group": x["group"],
                           "stored content found": want in got, "pairs": got.get(want),
                           "N": str(fa.supersymmetries(o, spec)), "tachyons": fa.tachyons(o),
+                          "net": sum(rd.net.values()), "cubic anomaly": bool(nc.cubic(rd) > 1e-6),
                           "Weyl": sum(rd.all.values()), "adjoints": str(nc.adjoints(rd)),
                           "Green-Schwarz": [str(y) for y in green_schwarz(o, spec)]}),
               round(time.time() - t), "s", flush=True)

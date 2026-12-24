@@ -25,7 +25,6 @@ import math
 
 import e6_charm_s5c as cc
 import e6_down_leptons_s5c as dl
-import e6_top_s5c as t5
 import numpy as np
 
 PI = math.pi
@@ -174,8 +173,9 @@ class Kahler:
         r = self.rr
         c, d = {0: (-self.r2, r - 1), 1: (r - 1, -self.r2), 2: (-r, r - 1)}[ch]
         eq = self.eq[ch][0]
-        v = np.array([[(np.exp(-1j * PI * np.conj(tau)[..., None] * (p**2).sum(1) / 2) * chi).sum(-1)
-                       for p, chi in row[0]] for row in eq])                    # eq, beta, x
+        q = -1j * PI * np.conj(tau)[..., None] / 2
+        v = np.array([[(np.exp(q * (p**2).sum(1)) * chi).sum(-1) for p, chi in row[0]]
+                      for row in eq])                                           # eq, beta, x
         v = np.moveaxis(v, (0, 1), (-2, -1))
         e = np.stack([z * np.exp(np.conj(m * lx + n * ly)) for _, z, m, n in eq], -1)
         g = (np.linalg.pinv(v) @ e[..., None])[..., 0]                          # x, beta
@@ -207,7 +207,7 @@ class Kahler:
             e = 2 + 2 * a + spin + r2                               # left power, no oscillators
             return np.unique(np.round(e + 2 * np.maximum(0, np.ceil((r2 - e) / 2 - 1e-6)), 6))
         z = self.rr + self.pp
-        one = self.qq + z + 1 - (self.half / 2 if self.odd else 0)                      # x -> 1
+        one = self.qq + z + 1 - (self.half / 2 if self.odd else 0)      # x -> 1
         e = {0: 0., 1: one, 2: self.q2 + self.odd - 1 - self.qq - z}[ch]
         return np.array([0., *(e + k for k in ((0, 1) if e > 1e-9 else (1,)))])
 
@@ -226,7 +226,7 @@ class Kahler:
             def mean(t, ch=ch):
                 t = np.atleast_1d(t)
                 y = g(np.repeat(t, len(th)), np.tile(th, len(t))).reshape(len(t), -1)
-                if ch == 0 or ch == 2 and self.same:      # exact term x^-2 xbar^-1, zero over the angle
+                if ch == 0 or ch == 2 and self.same:    # x^-2 xbar^-1 averages to zero
                     y = y - np.exp(t)[:, None] * np.cos(th)
                 return y.mean(1)
             keep = [0.]
@@ -236,7 +236,9 @@ class Kahler:
             keep, ts = np.array(keep), np.linspace(5., top, 20)
             ys = mean(ts)
             a = np.linalg.lstsq(np.exp(-np.outer(ts, keep)), ys, rcond=1e-7)[0]
-            pole = a[0] = -self.qq if ch == 0 or ch == 2 and self.same else a[0] if abs(a[0]) > 1e-3 else 0.
+            if ch == 0 or ch == 2 and self.same:
+                a[0] = -self.qq
+            pole = a[0] = a[0] if abs(a[0]) > 1e-3 else 0.
             if len(keep) > 1:
                 y = np.exp(-np.outer(ts, keep[1:]))
                 a[1:] = np.linalg.lstsq(y, ys - pole, rcond=1e-7)[0]

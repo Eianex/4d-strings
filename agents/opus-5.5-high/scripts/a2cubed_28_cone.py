@@ -13,6 +13,8 @@ import itertools
 import json
 import sys
 import time
+from collections import Counter
+from fractions import Fraction
 from pathlib import Path
 
 import a2cubed_flat_lib as fl
@@ -428,9 +430,9 @@ class Anneal:
     def present(self, a):
         return np.append(np.logical_or.reduceat((self.m @ (~a)) < 0.5, self.start), False)
 
-    def lack(self, a):
+    def lack(self, a, got=None):
         """{name: missing rank}."""
-        got = self.present(a)
+        got = self.present(a) if got is None else got
         t = {k: got[v] for k, v in self.g.items()}
         c, ev, od = self.c, self.c.even, self.c.odds
         out = {k: min(t[k].shape) - rank(t[k]) for k in ("d even", "d odd", "L odd", "e", "S", "T")}
@@ -590,9 +592,11 @@ class AnyOrder(Jump):
             "eHH": grid(of["ec"], od["H"], ev["H"]),
         }
         self.weight, self.key, n = {"S": 0, "T": 0}, list(key), len(c.s)
+        self.flat_in, self.flat_out = [], []
         self.yes = [np.zeros((0, n), bool) for _ in self.key]
         self.no = [np.zeros((0, n), bool) for _ in self.key]
-        rng, full = np.random.default_rng(1), np.ones(n, bool)
+        self.rng = rng = np.random.default_rng(1)
+        full = np.ones(n, bool)
         for k in range(len(self.key)):
             for _ in range(seeds):
                 self.support_of(k, full, rng.random(n))
@@ -623,13 +627,44 @@ class AnyOrder(Jump):
         return False
 
     def reach(self, a):
-        """Can D = 0 hold inside a (any of its fields may stay off)?"""
+        """Can D = 0 hold inside a (any of its fields may stay off)? With the sets already seen."""
+        if any((z <= a).all() for z in self.flat_in):
+            return True
+        if any((a <= z).all() for z in self.flat_out):
+            return False
         x = self.x[a]
         r = linprog(np.zeros(len(x)), A_eq=x.T, b_eq=-self.t, method="highs")
+        if r.status == 0:
+            z = np.zeros(len(a), bool)
+            z[np.flatnonzero(a)[r.x > 1e-9]] = True
+            self.flat_in.append(z)
+        else:
+            self.flat_out.append(a.copy())
         return r.status == 0
 
+    def stack(self):
+        """yes and no as two float arrays with the number of the charge of each row."""
+        n = sum(map(len, self.yes)) + sum(map(len, self.no))
+        if getattr(self, "stacked", (-1,))[0] < n - 60:
+            ky = np.repeat(np.arange(len(self.key)), [len(v) for v in self.yes])
+            kn = np.repeat(np.arange(len(self.key)), [len(v) for v in self.no])
+            y = np.vstack(self.yes).astype(np.float32)
+            self.stacked = n, ky, kn, y, (~np.vstack(self.no)).astype(np.float32)
+        return self.stacked[1:]
+
+    def known(self, a):
+        """1 possible, 0 impossible, -1 not known yet, for every charge."""
+        ky, kn, y, no = self.stack()
+        out = np.full(len(self.key), -1)
+        out[kn[(no @ a.astype(np.float32)) < 0.5]] = 0
+        out[ky[(y @ (~a).astype(np.float32)) < 0.5]] = 1
+        return out
+
     def present(self, a):
-        return np.array([self.one(k, a) for k in range(len(self.key))])
+        out = self.known(a)
+        for k in np.flatnonzero(out < 0):
+            out[k] = self.one(k, a)
+        return out > 0
 
     def rows(self, a):
         """Supports of the charges that are missing in a."""
@@ -984,115 +1019,231 @@ def halls(path, parts="d even,up", seconds=500, single=0, need_up=3, big=300.0, 
 
 
 class Tree:
-    """Exact search over all sets A that protect. Node = (fields in, fields out). Every protecting A that
-    contains `in` lies inside U = {i : in + i protects}, and all conditions only get easier with more
-    fields: if U fails, nothing below can work. A field whose loss makes U fail has to be in."""
+    """Exact search over y. All conditions only get easier with more fields, so A = {i : y . q_i >= 0}
+    without loss. A term X is possible if -X is in cone(A), so y . X <= 0; if it is impossible, some y2
+    >= 0 on A has y2 . X > 0, and y + small y2 has the same A and y . X > 0 for all such X at once. So
+    fields q_i and terms -X are items with a sign: in (y . item >= 0) or out (< 0). Every y of a node
+    has its items inside U = {item : some y of the node has it in}; if the matrices are singular with
+    the terms of U that are in cone(fields of U), the node is empty. Items without which they are
+    singular are in. `free`: charges that must be in cone(A) (D = 0, determinants)."""
 
-    def __init__(self, s, fails):
-        self.s, self.fails, self.n = s, fails, len(s.c.s)
+    def __init__(self, s, names, need_up, free=(), extra=None):
+        self.s, self.names, self.need_up, self.n = s, names, need_up, len(s.c.s)
         q = s.c.q / UNIT
+        used = {int(k) for m in {"mu", *names, *(["eHH"] if "lepton" in names else [])}
+                for k in s.g[m].ravel() if any(s.key[k])}  # fmt: skip
+        self.keys = np.array(sorted(used))
+        self.item = np.vstack([s.q, -np.array([s.key[k] for k in self.keys]) / UNIT])
+        self.free = np.array(free, float).reshape(-1, s.q.shape[1])
         self.low = np.array([q[i] + q[j] for i in s.block[0] for j in s.block[1]])
-        self.good, self.bad = np.zeros((0, self.n), bool), np.zeros((0, self.n), bool)
+        self.m = m = len(self.item)
+        self.good, self.bad = np.zeros((0, m), bool), np.zeros((0, 2 * m), bool)
         self.nodes = self.lps = 0
+        self.extra = extra
 
-    def protects(self, a):
-        if (~(a & ~self.good).any(1)).any():
+    def some(self, a, out):
+        """Is there y >= 0 on a and free, > 0 on H_u + L_j, < 0 on out?"""
+        g = self.good.astype(np.float32)
+        if len(g) and (((1 - g) @ a.astype(np.float32) + g @ out.astype(np.float32)) < 0.5).any():
             return True
-        if (~(self.bad & ~a).any(1)).any():
+        if len(self.bad) and ((self.bad @ (~np.r_[a, out]).astype(np.float32)) < 0.5).any():
             return False
         self.lps += 1
-        q = self.s.q[a]
-        x = np.vstack([q, self.low]).T
-        k = len(q)
-        r = linprog(np.r_[np.ones(k), np.zeros(len(self.low))],
-                    A_eq=np.vstack([x, np.r_[np.zeros(k), np.ones(len(self.low))]]),
-                    b_eq=np.r_[np.zeros(len(x)), 1], method="highs")  # fmt: skip
-        if r.status == 0:
-            z = np.zeros(self.n, bool)
-            z[np.flatnonzero(a)[r.x[:k] > 1e-9]] = True
-            self.bad = np.vstack([self.bad, z])
-            return False
-        r = linprog(np.zeros(q.shape[1]), A_ub=-np.vstack([q, self.low]),
-                    b_ub=np.r_[np.zeros(k), -np.ones(len(self.low))], bounds=(None, None),
+        n, q = int(a.sum()), np.vstack([self.item[a], self.free])
+        low = np.vstack([self.low, -self.item[out]])
+        k, m = len(q), len(low)
+        r = linprog(np.zeros(q.shape[1]), A_ub=-np.vstack([q, low]),
+                    b_ub=np.r_[np.zeros(k), -np.ones(m)], bounds=(None, None),
                     method="highs")  # fmt: skip
+        if r.status == 0:
+            self.good = np.vstack([self.good, self.item @ r.x > -1e-7])
+            return True
+        r = linprog(np.r_[np.ones(k), np.zeros(m)],
+                    A_eq=np.vstack([np.vstack([q, low]).T, np.r_[np.zeros(k), np.ones(m)]]),
+                    b_eq=np.r_[np.zeros(q.shape[1]), 1], method="highs")  # fmt: skip
         assert r.status == 0, r.status
-        self.good = np.vstack([self.good, self.s.q @ r.x > -1e-7])
-        return True
+        z = np.zeros(2 * self.m, bool)
+        z[np.flatnonzero(a)[r.x[:n] > 1e-9]] = True
+        z[self.m + np.flatnonzero(out)[r.x[k + len(self.low) :] > 1e-9]] = True
+        self.bad = np.vstack([self.bad, z])
+        return False
 
-    def upper(self, inn, out, prev):
-        u = inn.copy()
-        for i in np.flatnonzero(prev & ~inn & ~out):
-            b = inn.copy()
-            b[i] = True
-            u[i] = self.protects(b)
-        return u
+    def plus(self, a, i):
+        b = a.copy()
+        b[i] = True
+        return b
 
-    def run(self, seconds, inn=None, every=200):
-        zero = np.zeros(self.n, bool)
-        todo, t0, last = [(zero if inn is None else inn, zero.copy(), ~zero)], time.time(), 0
+    def singular(self, got):
+        x = self.s.lack(None, got)
+        if x["Higgs pairs"] or any(x[k] for k in self.names if k != "up"):
+            return True
+        return "up" in self.names and x["up"] > 3 - self.need_up
+
+    def settle(self, inn, out):
+        """(in, out) with everything the node forces, or None if nothing below can work."""
+        n, s = self.n, self.s
+        if not self.some(inn, out):
+            return None
+        while True:
+            size = inn.sum(), out.sum()
+            for i in np.flatnonzero(~out & ~inn):
+                if not self.some(self.plus(inn, i), out):
+                    out = self.plus(out, i)
+                elif not self.some(inn, self.plus(out, i)):
+                    inn = self.plus(inn, i)
+            u = ~out
+            if not s.reach(u[:n]):
+                return None
+            know = s.known(u[:n])
+            for i in np.flatnonzero(u[n:]):  # terms that some y allows but that cone(U) does not
+                k = self.keys[i]
+                if know[k] == 0 or (know[k] < 0 and not s.one(k, u[:n])):
+                    out = self.plus(out, n + i)
+            if (inn & out).any():
+                return None
+            got = np.array([not any(k) for k in s.key])
+            got[self.keys] = ~out[n:]
+            if self.singular(got):
+                return None
+            for i in np.flatnonzero(~out[n:] & ~inn[n:]):
+                got[self.keys[i]] = False
+                if self.singular(got):
+                    inn = self.plus(inn, n + i)
+                got[self.keys[i]] = True
+            u = ~out
+            need = self.keys[inn[n:]]
+            for i in np.flatnonzero(u[:n] & ~inn[:n]):  # without this field a needed term is impossible
+                b = u[:n].copy()
+                b[i] = False
+                if not s.reach(b) or (s.known(b)[need] == 0).any():
+                    inn = self.plus(inn, i)
+            if size == (inn.sum(), out.sum()):
+                return inn, out
+            if not self.some(inn, out):
+                return None
+
+    def pick(self, inn, out):
+        """Branch on the item in most known conflicts that are nearly complete."""
+        b = self.bad & ~np.r_[inn, out]
+        w = 4.0 ** -b.sum(1) @ b if len(b) else np.zeros(2 * self.m)
+        a, b = w[: self.m], w[self.m :]
+        return int(np.argmax(np.where(~inn & ~out, 1e-12 + a * b + 1e-3 * (a + b), 0)))
+
+    def run(self, seconds, every=200):
+        zero = np.zeros(self.m, bool)
+        todo, t0, last, done = [(zero, zero, 1.0)], time.time(), time.time(), 0.0
         while todo:
             if time.time() - t0 > seconds:
-                return "open", len(todo)
-            inn, out, prev = todo.pop()
+                return "open", len(todo), round(done, 5)
+            inn, out, part = todo.pop()
             self.nodes += 1
-            if self.nodes // every > last:
-                last = self.nodes // every
-                print("   nodes", self.nodes, "waiting", len(todo), "in", int(inn.sum()), "out", int(out.sum()),
-                      "LPs", self.lps, round(time.time() - t0), "s", flush=True)  # fmt: skip
-            dead = False
-            while True:
-                u = self.upper(inn, out, prev)
-                if self.fails(u):
-                    dead = True
-                    break
-                more = [
-                    i for i in np.flatnonzero(u & ~inn) if self.fails(u & ~(np.arange(self.n) == i))
-                ]
-                prev = u
-                if not more:
-                    break
-                inn = inn.copy()
-                inn[more] = True
-                if not self.protects(inn):
-                    dead = True
-                    break
-            if dead:
+            if time.time() - last > 60:
+                last = time.time()
+                print("   nodes", self.nodes, "waiting", len(todo), "LPs", self.lps, "conflicts",
+                      len(self.bad), "done", round(done, 5), round(time.time() - t0), "s",
+                      flush=True)  # fmt: skip
+            r = self.settle(inn, out)
+            if r is None:
+                done += part
                 continue
-            if self.protects(u):
-                return "possible", [self.s.c.s[i] for i in np.flatnonzero(u)]
-            # branch on the field in most conflicts inside u
-            m = self.bad[~(self.bad & ~u).any(1)][:, :]
-            w = m.sum(0) * (u & ~inn) if len(m) else (u & ~inn).astype(int)
-            w = np.where(u & ~inn, w + 1, 0)
-            i = int(np.argmax(w))
-            a, b = inn.copy(), out.copy()
-            a[i] = b[i] = True
-            todo.append((inn, b, u))
-            todo.append((a, out, u))
+            inn, out = r
+            if (inn | out).all():
+                return "possible", [self.s.c.s[i] for i in np.flatnonzero(inn[: self.n])]
+            i = self.pick(inn, out)
+            todo.append((inn, self.plus(out, i), part / 2))
+            todo.append((self.plus(inn, i), out, part / 2))
         return "impossible", self.nodes
 
 
+def solve_exact(cols, rhs):
+    """Rational solution of sum v_k cols[k] = rhs for independent integer columns, or None."""
+    m = [[Fraction(int(v[r])) for v in cols] + [Fraction(int(rhs[r]))] for r in range(len(rhs))]
+    piv, r = [], 0
+    for k in range(len(cols)):
+        p = next((i for i in range(r, len(m)) if m[i][k]), None)
+        if p is None:
+            return None
+        m[r], m[p] = m[p], m[r]
+        m[r] = [v / m[r][k] for v in m[r]]
+        for i in range(len(m)):
+            if i != r and m[i][k]:
+                z = m[i][k]
+                m[i] = [u - z * v for u, v in zip(m[i], m[r], strict=True)]
+        piv.append(k)
+        r += 1
+    if any(row[-1] for row in m[r:]):
+        return None
+    return [m[i][-1] for i in range(len(cols))]
+
+
+def integer_vector(q, a, x, zero=()):
+    """Integers y with y . q >= 0 on the rows a of q, y . x > 0, from the tight rows of an LP vertex."""
+    f = q[a].astype(float)
+    r = linprog(-x.astype(float), A_ub=-f, b_ub=np.zeros(len(f)), bounds=(-1, 1), method="highs-ds")
+    for den in itertools.chain(range(1, 2000), (5040, 27720, 720720)):
+        y = np.round(r.x * den).astype(np.int64)
+        if (q[a] @ y >= 0).all() and x @ y > 0:
+            return y
+    for den in (60, 1000, 20000):
+        fr = [Fraction(float(v)).limit_denominator(den) for v in r.x]
+        n = np.lcm.reduce([v.denominator for v in fr]).item()
+        y = np.array([int(v * n) for v in fr], dtype=object)
+        if min(q[a].astype(object) @ y) >= 0 and x.astype(object) @ y > 0:
+            return y
+    return None
+
+
+def certify(t):
+    """Exact check of every fact the tree used: sets of signs that no y has, terms that are impossible
+    in a closed set, sets without D = 0. Returns the numbers of facts and of failures."""
+    s, c = t.s, t.s.c
+    q = c.q[c.s]
+    item = np.vstack([q, -np.array([s.key[k] for k in t.keys])])
+    low = np.array([c.q[i] + c.q[j] for i in s.block[0] for j in s.block[1]])
+    wrong = Counter()
+    for z in t.bad:
+        z, o = z[: t.m], z[t.m :]
+        up = np.vstack([low, -item[o]])
+        cols = np.vstack([item[z], np.rint(t.free * UNIT).astype(np.int64), up])
+        n = len(cols) - len(up)
+        r = linprog(np.r_[np.ones(n), np.zeros(len(up))],
+                    A_eq=np.vstack([cols.T / UNIT, np.r_[np.zeros(n), np.ones(len(up))]]),
+                    b_eq=np.r_[np.zeros(q.shape[1]), 1], method="highs-ds")  # fmt: skip
+        k = np.flatnonzero(r.x > 1e-9) if r.status == 0 else []
+        one = [[*cols[i].tolist(), int(i >= n)] for i in k]
+        v = solve_exact(one, [0] * q.shape[1] + [1]) if len(k) else None
+        wrong["signs"] += v is None or min(v) < 0
+    for k, m in enumerate(s.no):
+        x = np.array(s.key[k], dtype=np.int64)
+        for z in m:
+            wrong["terms"] += integer_vector(q, z, x) is None
+    for z in s.flat_out:
+        wrong["D-flat"] += integer_vector(q, z, 6 * c.f.t) is None
+    n = {"signs": len(t.bad), "terms": sum(map(len, s.no)), "D-flat": len(s.flat_out)}
+    print("exact check, facts", n, "failures", dict(wrong), flush=True)
+    return n, dict(wrong)
+
+
+NAMES = ("d even", "d odd", "L odd", "e", "down", "lepton", "up")
+
+
 def tree(path, want="all", seconds=500, need_up=3):
-    """`want`: names of the matrices that must be complete, or all; Higgs pairs always."""
+    """`want`: names of the matrices that must be complete, or all; the extra Higgs pairs always."""
     c, t0 = content(path), time.time()
     s = AnyOrder(c, seeds=2, clash=False)
-    names = ["d even", "d odd", "L odd", "e", "down", "lepton", "up"]
-    names = names if want == "all" else [x for x in want.split(",") if x]
-
-    def fails(a):
-        x = s.lack(a)
-        if x["Higgs pairs"] or any(x[k] for k in names if k != "up"):
-            return True
-        if "up" in names and x["up"] > 3 - int(need_up):
-            return True
-        return not s.reach(a)
-
-    t = Tree(s, fails)
-    print("start", round(time.time() - t0), "s", flush=True)
+    names = NAMES if want == "all" else [x for x in want.split(",") if x]
+    q, ev, od = c.q / UNIT, c.even, c.odds
+    free = [-6 * c.f.t / UNIT]
+    for k, x in (("d even", ev["d"] + ev["dc"]), ("L odd", od["H"] + od["L"])):
+        if k in names and q[x].sum(0).any() and s.g[k].shape[0] == s.g[k].shape[1]:
+            free.append(-q[x].sum(0))
+    t = Tree(s, names, int(need_up), free)
     r = t.run(float(seconds))
-    print("tree", names, "up", need_up, "|", *r, "| nodes", t.nodes, "LPs", t.lps, round(time.time() - t0),
-          "s", flush=True)  # fmt: skip
-    return r
+    print("tree", *names, "| up", need_up, "|", *r, "| nodes", t.nodes, "LPs", t.lps,
+          round(time.time() - t0), "s", flush=True)  # fmt: skip
+    if r[0] == "impossible":
+        certify(t)
+    return r, t
 
 
 def counts(path):

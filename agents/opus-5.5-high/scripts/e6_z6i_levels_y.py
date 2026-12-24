@@ -7,11 +7,11 @@ F.a = k3, F.b = 0, F.w = k2 and F^2 = k_Y / 2 + 2 k3 / 3 + k2 / 2, k_Y = 2 Y^2. 
 gives k_Y < 1, impossible for a massless e^c (Y^2 <= k_Y). So the least value is F^2 = 4.
 
 table LOG    distinct (lattice, group, levels, content) of the hits: every F with F^2 = 4, content
-search LOG   for the diagonal suppliers: is there a charged scalar that ties the two halves (needed for
-             the levels), and then every direction Y of the Cartan, fractional charges allowed,
+search LOG   for the diagonal suppliers: is there a charged scalar that ties the two halves (needed
+             for the levels), and then every direction Y of the Cartan, fractional charges allowed,
              with exactly three net families and k_Y <= 26/3. Complete search: the net charge of
              each entry is a family value or is cancelled by another entry, branch by branch.
-Run: PYTHONPATH=src;agents/opus-5.5-high/scripts;DIR_OF_Z6I_CLASS python FILE CLASS_JSON table LOG...
+Run: PYTHONPATH=src;agents/opus-5.5-high/scripts;DIR_OF_Z6I_CLASS python FILE CLASS_JSON MODE LOG..
 """
 
 import json
@@ -144,7 +144,7 @@ def ties(x):
     """Charges of the scalars, neutral under the diagonal group, that break the two halves to it."""
     i = 2 if x.k2 == 2 else 0
     c, rest = x.co[i], [x.co[j] for j in range(3) if j != i and not (i == 0 and j == 1)]
-    u = x.roots[(np.abs(x.roots @ x.roots.T).diagonal() > 2 - EPS) & (np.abs(x.roots @ c - 2) < EPS)]
+    u = x.roots[((x.roots**2).sum(1) > 2 - EPS) & (np.abs(x.roots @ c - 2) < EPS)]
     for r in rest:
         u = lv.orth(u, r)
     if i == 2:
@@ -340,8 +340,8 @@ def search(files, types):
             stat["with a Y"] += 1
             c = x.content(y)
             print(json.dumps({"type": row["type"], "class": row["class"], "levels": row["levels"],
-                "group": row["group"], "kY": round(2 * y @ y, 5), "nodes": nodes, "complete": full, "ties": len(half), "breaking":
-                x.broken(y), "content": {str(t): (k, c.get(bar(t), 0)) for t, k in sorted(
+                "group": row["group"], "kY": round(2 * y @ y, 5), "nodes": nodes, "complete": full, "ties": len(half),
+                "breaking": x.broken(y), "content": {str(t): (k, c.get(bar(t), 0)) for t, k in sorted(
                     c.items(), reverse=True) if t >= bar(t) and t != (0, 0, 0, 0)},
                 "three": families(net(c)), "216 h": row["216 h"], "216 delta": row["216 delta"],
                 "p": row["p"], "case": row["case"], "co": x.co.tolist(), "Y": y.tolist()}),

@@ -1,12 +1,12 @@
 """The Z6-I class with two exchanged E6 blocks at levels (k3, k2) = (2, 1) and (1, 2).
 
 Uses the 46 lattices, the classes of h and the net index of z6i-class (branch z6i-class 0f86e1c9:
-e6_z6i_types.py, e6_z6i_scan.py, e6_z6i_index.py, data e6_z6i_class.json); none of it is redone here.
+e6_z6i_types.py, e6_z6i_scan.py, e6_z6i_index.py, data e6_z6i_class.json); nothing of it is redone.
 Charges in orthonormal coordinates: gauge roots have norm 2 at level 1 and norm 1 at level 2.
 
 algebras      for each lattice: does its root system (all h = 0 roots) hold an A2 of level k3
-              orthogonal to an A1 of level k2, and in which simple factors. The unbroken roots of any
-              h are a subset, so a lattice without such a pair is excluded for every h.
+              orthogonal to an A1 of level k2, and in which simple factors. The unbroken roots of
+              any h are a subset, so a lattice without such a pair is excluded for every h.
 scan LOG      [type ...] [sSTEP oOFFSET]: every class of h, every pair (colour, weak) up to the
               unbroken Weyl group, net content under SU(3) x SU(2) only (no hypercharge assumed).
               A hit has net 3 (3,2) + 6 (3bar,1) and nothing else coloured.
@@ -125,7 +125,8 @@ def dynkin(q, fr, coroots=False):
     return np.round(lab).astype(int)
 
 
-LOW = {(0, 0): {}, (1, 1): {(0, 0): 2}, (2, 0): {(0, 1): 1}, (0, 2): {(1, 0): 1}, (1, 0): {}, (0, 1): {}}
+LOW = {(0, 0): {}, (1, 0): {}, (0, 1): {}, (1, 1): {(0, 0): 2}, (2, 0): {(0, 1): 1},
+       (0, 2): {(1, 0): 1}}
 
 
 def net_content(q, n, fr, coroots=False):
@@ -206,7 +207,7 @@ def scan(types, log, step=1, offset=0):
             if stat["done"] % 20 == 0:
                 trim()
             r = sc.unbroken(lat, h)
-            fr = {k: frames(r, *k[:2]) if len(k) == 2 else diagonal_frames(r, *k[:2]) for k in KINDS}
+            fr = {k: (frames if len(k) == 2 else diagonal_frames)(r, *k[:2]) for k in KINDS}
             if not any(fr.values()):
                 continue
             m = sc.zi.Model(case, h, lat.delta, lat.m)
@@ -223,7 +224,9 @@ def scan(types, log, step=1, offset=0):
                     if c != WANT:
                         continue
                     comp = sc.components(r)
-                    key = tuple(factor_of(comp, z) for z in (f[0], f[2])) if len(k) == 2 else (stat[f"hit {k}"],)
+                    key = (stat[f"hit {k}"],)
+                    if len(k) == 2:
+                        key = tuple(factor_of(comp, z) for z in (f[0], f[2]))
                     stat[f"hit {k}"] += key not in seen
                     if key in seen:
                         continue
@@ -238,8 +241,8 @@ def scan(types, log, step=1, offset=0):
                             "w": f[2].tolist()}) + "\n")
         print(json.dumps({"type": t["type"], "roots": t["roots"], **stat, "net Q by level": {
             str(k): dict(sorted(c.items())) for k, c in nq.items()}, "net coloured content": {
-            str(k): dict(c.most_common()) for k, c in kinds.items()}}), round(time.time() - t0), "s",
-            flush=True)
+            str(k): dict(c.most_common()) for k, c in kinds.items()}}), round(time.time() - t0),
+            "s", flush=True)
 
 
 if __name__ == "__main__":

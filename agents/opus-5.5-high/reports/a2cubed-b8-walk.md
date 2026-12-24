@@ -62,7 +62,7 @@ Orden efectivo: ln(tamaño) / ln(vev mediano). El vev mediano va de 0,09 a 0,17 
 
 En la última fila cuento los puntos 1 a 7 y 10 a 13. Con los criterios escritos («casi» si ninguno falla), los dos son «no». B8CD gana al 28 en el protón y en las fuerzas, y pierde en masas y Yukawas.
 
-**Cinco sorteos de W** en la familia A y cuatro en la B (no paseé el 4: su único punto de partida útil tiene cinco pares sin masa). **Ninguno sirve.** Uno de los paseos de B (sorteo 3) acabó en la familia A.
+**Cinco sorteos de W** en la familia A y cuatro en la B (no paseé el 4: su único punto de partida útil tiene seis pares sin masa). **Ninguno sirve.** Uno de los paseos de B (sorteo 3) acabó en la familia A.
 
 ## Por qué el paseo no arregla lo que falta
 

@@ -3,22 +3,23 @@ r"""Independent check of reading 0 of rank12-order2: definition, modular invaria
 Input (data/rank12_check_model.json): Gram matrices of the left and right parts of Gamma, theta, the
 shift h, the half roots and F. No index, engine or breaking script of that branch is used.
 
-Gamma = sum over c in Z3 of (L' + c g | E6 + c w), L' of rank 22 and det 3. theta = shift h in I (rank
-18, det 3), rotation of order 3 of the other four left directions, phi = (1/6, 1/6, -1/3) on the
-right. For gcd(k, n, 6) < 3 only I = L'^theta contributes, with classes I*/I = Z3:
+theta = shift h in I (rank 18, det 3, left), rotation of order 3 of the other four left directions,
+phi = (1/6, 1/6, -1/3) on the right. L' = vectors of Gamma without right part, rank 22. For
+gcd(k, n, 6) < 3 only I = L'^theta contributes, with classes I*/I = Z3:
     Z[k,n] = eta^-20 sum_c f_c[k,n] BL[k,n] conj(u_c[k,n] h[k,n] B[k,n]),
-    f_c[k,n] = sum_{p in I + c g + k h} q^(p^2/2) e(n p.h - n k h^2/2),  BL: two complex left bosons.
+    f_c[k,n] = sum_{p in I + c g + k h} q^(p^2/2) e(n p.h - n k h^2/2),  BL: 2 left bosons.
 u[0,n] = (1, 0, 0); the rest follows from S and T, all paths compared. The orbit (0,3), (3,0), (3,3)
-has no left rotation and lives on L': det192_check_spectrum.plane_orbit applies unchanged.
-From det192_check_spectrum.py (branch local-det192-check): short vectors, right movers, plane_orbit.
+has no left rotation; it lives on I_3 = Gamma^(theta^3), signature (22, 2): Z[3,0] is a sum over
+I_3* + 3 h with coefficient D_3 = 4 / sqrt(det I_3). (det 192 had the right lattice E6, here it has
+det 27, so plane_orbit of that check does not apply and is not used.)
+From det192_check_spectrum.py (branch local-det192-check): short vectors and right movers.
 Run: PYTHONPATH=src;agents/opus-5.5-high/scripts python FILE        (under 100 MB)
 """
 
 import json
-import sys
 from collections import Counter
 from fractions import Fraction as Fr
-from math import gcd, lcm
+from math import lcm
 from pathlib import Path
 
 import det192_check_spectrum as d1
@@ -117,7 +118,7 @@ class Model:
         fl, fr = gl.astype(float), gr.astype(float)
         assert abs(abs(np.linalg.det(g.astype(float))) - 1) < 1e-6
         ev = np.linalg.eigvalsh(fl), np.linalg.eigvalsh(fr)
-        assert [(int((x > 1e-9).sum()), bool(x.min() > -1e-9)) for x in ev] == [(22, True), (6, True)]
+        assert [int((x > 1e-9).sum()) for x in ev] == [22, 6] and min(x.min() for x in ev) > -1e-9
         assert (th @ gl @ th.T == gl).all() and (th @ gr @ th.T == gr).all()
         t = th.astype(int)
         pw = [np.linalg.matrix_power(t, i) for i in range(7)]
@@ -127,7 +128,8 @@ class Model:
         self.doubling = bool((np.diag(pw[3] @ g) % 2).any())
         # L' = left vectors, R' = right vectors, I = invariant vectors
         dr, dl = (lcm(*[x.denominator for x in m.ravel()]) for m in (gr, gl))
-        self.left = np.round(d1.lll_int(int_kernel((gr * dr).astype(int)), g)).astype(int)
+        ker = int_kernel((gr * dr).astype(int))
+        self.left = np.round(d1.lll(ker @ g @ ker.T)).astype(int) @ ker
         rgt = int_kernel((gl * dl).astype(int))
         self.gleft = self.left @ g @ self.left.T
         gright = -(rgt @ g @ rgt.T)
@@ -149,20 +151,30 @@ class Model:
             "rank I": self.rank, "det I": round(np.linalg.det(self.gi)),
             "order": self.order, "order doubling": self.doubling}
         f = self.frame
-        assert (f["det L'"], f["det right"], f["right roots"], f["det I"]) == (3, 3, 72, 3)
-        assert f["right angles / (1/6)"] == {1: 4, 2: 2} and f["left angles / (1/6)"] == {0: 18, 2: 4}
+        assert f["det I"] == 3 and f["det L'"] == f["det right"]
+        assert f["right angles / (1/6)"] == {1: 4, 2: 2}
+        assert f["left angles / (1/6)"] == {0: 18, 2: 4}
         assert self.order == 6 and not self.doubling
         self.h6 = np.array(r["6 h"])
         self.v2 = Fr(int(self.h6 @ self.gi @ self.h6), 36)
-        self.level = 3 * self.v2                                    # 6 (h^2 - ...) checked by T
-        self.halves = np.array(r["half roots a, b, a', b', w, w'"])  # in I, coordinates of Gamma
-        self.f = np.array(r["F"])                                   # coordinates of I
-        gin = np.linalg.inv(self.gi.astype(float))
-        self.halves = np.round(self.halves @ g @ inv.T @ gin).astype(int)
-        assert (self.halves @ inv == np.array(r["half roots a, b, a', b', w, w'"])).all()
+        gin, self.readings = np.linalg.inv(self.gi.astype(float)), {}
+        for name, x in next(v for k, v in r.items() if k.startswith("readings")).items():
+            c = np.array(x["halves"])
+            assert np.abs(c - np.round(c)).max() == 0
+            self.readings[int(name)] = np.array(x["F"]), c.astype(int)   # coordinates of I
         self.gin = gin
         self.gu, self.g2 = self.glue(self.gi)
-        self.glue_left = self.glue(self.gleft)
+        # M = vectors of I_3* without right part (rank 22), rows over den3 in coordinates of Gamma
+        f3 = int_kernel(pw[3] - one)
+        g3 = f3 @ g @ f3.T
+        self.det3 = abs(round(np.linalg.det(g3.astype(float))))
+        adj = np.round(self.det3 * np.linalg.inv(g3.astype(float))).astype(int)
+        assert (adj @ g3 == self.det3 * np.eye(len(f3), dtype=int)).all()
+        b3 = adj @ f3
+        z = int_kernel(b3.astype(object) @ (gr * dr))
+        m = z @ b3 / self.det3
+        self.m3 = np.round(d1.lll(m @ g @ m.T)) @ m
+        assert self.m3.shape == (22, 28)
 
     @staticmethod
     def norm2(b, form):
@@ -182,45 +194,51 @@ class Model:
         assert np.abs(q - np.round(q)).max(initial=0) < 1e-4
         return np.round(q).astype(int)
 
-    def points(self, k, top, whole=False):
-        """[(charge, p^2, class)] with p in I* + k h, or L'* + k h (projected on I) if whole."""
-        gram = self.gleft if whole else self.gi
-        gin = np.linalg.inv(gram.astype(float))
-        h = self.h6 / 6
-        if whole:                                                # h in coordinates of L'
-            h = h @ self.i @ self.g @ self.left.T @ gin
-        x = short(gin, gram.astype(float), k * h @ gram, top)    # coordinates in the lattice
-        n = np.einsum("ni,ij,nj->n", x, gram, x)
-        gu, g2 = self.glue_left if whole else (self.gu, self.g2)
-        z = (x - k * h) @ gram @ gu                              # c g^2 mod 1
-        c = np.round(3 * z).astype(int)
-        assert np.abs(3 * z - c).max(initial=0) < 1e-5
-        c = c * pow(int(3 * g2), -1, 3) % 3
-        if whole:
-            x = x @ self.left @ self.g @ self.i.T @ self.gin
-        return self.charge(x), n, c
+    def points(self, k, top):
+        """(charge, p^2, class) of the p in I* + k h with p^2 <= top."""
+        x = short(self.gin, self.gi.astype(float), k * self.h6 / 6 @ self.gi, top)
+        n = np.einsum("ni,ij,nj->n", x, self.gi, x)
+        z = 3 * (x - k * self.h6 / 6) @ self.gi @ self.gu        # 3 c g^2 mod 3
+        c = np.round(z).astype(int)
+        assert np.abs(z - c).max(initial=0) < 1e-5
+        return self.charge(x), n, c * pow(int(3 * self.g2), -1, 3) % 3
+
+    def whole(self, k):
+        """Charges of the p of norm 2 in L' (k = 0) or M + 3 h (k = 3), rank 22."""
+        b = (self.left if k == 0 else self.m3).astype(float)
+        form, h = b @ self.g @ b.T, k * self.h6 / 6 @ self.i
+        s = h @ self.g @ b.T @ np.linalg.inv(form)
+        x = short(np.eye(22), form, s, 2.)
+        x = x[np.abs(np.einsum("ni,ij,nj->n", x, form, x) - 2) < 1e-6]
+        return self.charge(x @ b @ self.g @ self.i.T @ self.gin)
+
+    def orbit3(self):
+        """(u[3,0], u[3,3], error of the closed path (3,0) -> (3,3) -> (3,6))."""
+        z = constant([bosons(0, 3, -1 / t) * (-1j * t)**4 for t in TT],
+                     [bosons(3, 0, t) for t in TT])
+        d0 = z / np.sqrt(self.det3)
+        z = constant([bosons(3, 0, t + 1) for t in TT], [bosons(3, 3, t) for t in TT])
+        y = constant([bosons(3, 3, t + 1) for t in TT], [bosons(3, 6, t) for t in TT])
+        again = d0 * z * y * back(3, 6, P2) * np.conj(back(3, 6, self.v2))
+        return d0, -d0 * z, abs(again - d0)
 
     def spectrum(self):
         u, self.worst, self.tests = coefficients(self.v2, self.g2)
-        u3, self.err3, self.again3, zero = d1.plane_orbit(self.v2)
-        assert zero == [1, 0, 0]
+        *u3, self.again3 = self.orbit3()
+        assert abs(u3[0] - round(u3[0].real)) < 1e-9
         self.u, self.d = u, {k: abs(u[k, 0]).round(9).tolist() for k in (1, 2)}
-        self.d3 = u3[0]
-        assert abs(complex(u3[0]).imag) < 1e-9
+        self.d3 = u3[0].real
         v = self.h6
         states, neutral = [], []
         for k in range(6):
             tr = {}                                              # (charge) -> traces n = 0..5
             hq = lambda q: (q @ v) / 36                          # noqa: E731   p.h
             if k in (0, 3):
-                q, n, c = self.points(k, 2., whole=True)
-                ok = np.abs(n - 2) < 1e-6
+                q = self.whole(k)
                 for m in (0, 3):
                     ph = e(m * hq(q) - m * k * float(self.v2) / 2)
-                    w = np.ones(3) if k == 0 else np.array([u3[m], 0, 0])
-                    if k == 0:                                   # p_R = 0 only in the class 0
-                        w = np.array([1, 0, 0])
-                    for a, z in zip(q[ok], (ph * np.conj(w[c]))[ok], strict=True):
+                    ph = ph * (np.conj(u3[m // 3]) if k else 1)
+                    for a, z in zip(q, ph, strict=True):
                         tr.setdefault(tuple(a.tolist()), np.zeros(6, complex))[m] += z
                 rest, tops = (1, 2, 4, 5), 2.
             else:
@@ -247,7 +265,7 @@ class Model:
                 assert (good >= 0).all()
                 states += [(keys[i], tuple(r), fermion, k, int(good[i]))
                            for i in np.flatnonzero(good) if any(keys[i])]
-                assert k == 0 or not any(good[i] and not any(keys[i]) for i in range(len(keys)))
+                assert not any(good[i] and not any(keys[i]) for i in range(len(keys)))
                 if k == 0:
                     for name, ev in (("Cartan", [0] * self.rank), ("spacetime", [0, 0]),
                                      ("rotated", [1, 1, -1, -1])):
@@ -256,7 +274,7 @@ class Model:
                         if round(cnt):
                             neutral.append((name, tuple(r), fermion, round(cnt)))
         # p = 0 in the sector 3 (rank 22) would be an extra gravitino or neutral vector
-        x = 3 * self.h6 / 6 @ self.i @ self.g @ self.left.T
+        x = 3 * self.h6 / 6 @ self.gi                            # 3 h not in I*
         assert np.abs(x - np.round(x)).max() > 1e-6
         self.states, self.neutral = states, neutral
         return states
@@ -330,8 +348,8 @@ def main():
     print("definition", m.frame, "| h^2", m.v2, "| glue norm of I*", m.g2)
     tot = m.summary()
     print(f"paths closed {m.tests}, worst {m.worst:.1e}; with h^2 + 1/9: "
-          f"{coefficients(m.v2 + Fr(1, 9), m.g2)[1]:.2f}; plane orbit D_3 = {m.d3.real:.6f}, errors "
-          f"{m.err3:.1e} {m.again3:.1e}; |u[1,0]|, |u[2,0]| {m.d}")
+          f"{coefficients(m.v2 + Fr(1, 9), m.g2)[1]:.2f}; plane orbit D_3 = {m.d3:.6f}, "
+          f"error {m.again3:.1e}; |u[1,0]|, |u[2,0]| {m.d}")
     print("gravitini per helicity", m.gravitini, "| fermions = bosons", m.susy)
     print("neutral states", [(a, "fermion" if f else "boson", tuple(map(str, r)), n)
                              for a, r, f, n in m.neutral])
@@ -347,5 +365,4 @@ def main():
 
 
 if __name__ == "__main__":
-    assert gcd(4, 6) == 2 and sys.version_info >= (3, 11)
     main()

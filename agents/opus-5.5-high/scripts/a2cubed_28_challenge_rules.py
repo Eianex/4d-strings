@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Own selection rules, characters and orders for content 28 of the A2^3 class (task a2cubed-28-challenge).
 
 Written without the code of a2cubed_orders.py or a2cubed_symmetries.py. Input: data/a2cubed_28_momenta.json, the 263
@@ -195,6 +196,7 @@ OPS = {  # components (a, b, t) of one monomial of the invariant; colour weights
     "W3": (("W3", (0, 0, 2)), ("W3", (0, 0, -2))),
     "u d d": (("u", (1, 0, 0)), ("d", (-1, 1, 0)), ("d", (0, -1, 0))),
     "Q Q Q L": (("Q", (0, 1, 1)), ("Q", (1, -1, 1)), ("Q", (-1, 0, -1)), ("L", (0, 0, -1))),
+    "Q Q D": (("Q", (0, 1, 1)), ("Q", (1, -1, -1)), ("D", (-1, 0, 0))),
     "u u d e": (("u", (1, 0, 0)), ("u", (-1, 1, 0)), ("d", (0, -1, 0)), ("e", (0, 0, 0))),
 }
 

@@ -1,5 +1,7 @@
+# ruff: noqa: E501
 """All discrete symmetries of content 28 that a flat vacuum can leave, and what they do to the proton.
 
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE [2,3,4 | N alone]
 Own code (task a2cubed-28-challenge). The rules G, S, H, P of a2cubed_28_challenge_rules.py are sums in one group:
 labels (charge, sector, R, right momentum) modulo the relations of a picture change. G0 = labels without Standard
 Model charge. A symmetry is a character of G0, W charged or not (then it is an R symmetry). Only values on gauge
@@ -421,9 +423,29 @@ def scan_list(ph, t, blocks, n, within):
                 yield chi[i] % n, on
 
 
+def alone(gr, ph, t, n):
+    """Order n without the parity: which rank-3 cases forbid Q Q Q L, and the near misses. 40 s for 3, 5 min for 4."""
+    c = {}
+    for chi, on in scan(ph, t, n):
+        if n == 4 and not (chi % 2).any():
+            continue
+        m = matter(ph, [chi], [n])
+        r = m and t.flat(on)
+        if not r or r[1] < 11:
+            continue
+        for o in m:
+            k = f"least rank {min(o['ranks'])}, QQQL {'no' if not o['QQQL'] else 'yes'}, udd {'yes' if o['udd'] else 'no'}"
+            c[k] = c.get(k, 0) + 1
+            if min(o["ranks"]) >= 2 and not o["QQQL"] and not o["udd"]:
+                print("near miss", chi.tolist(), show(o), "left", unbroken(gr, t, r[0]))
+    print("order", n, "alone:", dict(sorted(c.items())))
+
+
 if __name__ == "__main__":
     import sys
 
     a = main()
-    if len(sys.argv) > 1:
+    if len(sys.argv) > 2:
+        alone(a[1], a[2], a[3], int(sys.argv[1]))
+    elif len(sys.argv) > 1:
         joint(*a, [int(x) for x in sys.argv[1].split(",")])

@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 r"""Cubic couplings Q u^c H_u of a Z2 x Z6-II content (task z6ii-check), from z6ii_check_engine.py.
 
 A cubic term of the superpotential needs, for its three left-handed fermions: sum of the 14 charges = 0;
@@ -66,13 +67,11 @@ def allowed(m, fields):
 def couplings(m):
     """(list of (i, j, k), Q states, u states, H states) for one component of colour and isospin."""
     st = states(m)
-    s1 = {(0, 1, 1, 1): None}
     by = defaultdict(list)
     for x in st:
         by[x["w"]].append(x)
     # Q with colour weight (0, 1), T3 = +1/2, 6Y = 1; u^c with colour (0, -1), 6Y = -4; H_u with T3 = -1/2
     qs, us, hs = by[0, 1, 1, 1], by[0, -1, 0, -4], by[0, 0, -1, 3]
-    assert s1
     out = []
     neutral = 0
     hq = defaultdict(list)
@@ -102,8 +101,8 @@ def main(which):
         single = Counter()
         for k in {k for _, _, k in c}:
             x = np.zeros_like(mat)
-            for a, b, l in c:
-                if l == k:
+            for a, b, h in c:
+                if h == k:
                     x[a, b] = rng.normal()
             single[int(np.linalg.matrix_rank(x))] += 1
         print("  rank with every H_u on", np.linalg.matrix_rank(mat), "| H_u components by rank",

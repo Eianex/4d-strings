@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 r"""Independent spectrum of the Z2 x Z6-II contents of z6ii-rest (task z6ii-check). Own method.
 
 Input: data/z6ii_check_definitions.json, copied from branch local-z6ii-rest (definitions only: Gamma,
@@ -158,7 +159,7 @@ class Model:
         self.d, self.h, self.dh = d.astype(float), h.astype(float), float(dh)
         pinv = np.linalg.pinv(self.b)
         wr = (pinv @ w @ self.b)[24:, 24:]
-        assert is_int((wr - np.eye(6))).all()                    # trivial on E6*/E6: Weyl element
+        assert is_int(wr - np.eye(6)).all()                    # trivial on E6*/E6: Weyl element
         # Gamma = union over c of (L' + c g ; E6 + c omega)
         self.left = lattice_basis(kernel(ints(6 * self.b[:, 24:])) @ b[:, :24], 6)
         self.gleft = self.left @ self.fl @ self.left.T

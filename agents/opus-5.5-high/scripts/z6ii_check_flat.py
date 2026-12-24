@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 r"""D-flat points with the Fayet-Iliopoulos term, and masses of the extra pairs (task z6ii-check).
 
 Condition: sum |phi_i|^2 q_i = -c T, c > 0, T = trace of the charges of all left-handed fields

@@ -1,0 +1,176 @@
+== golay 21 susy levels 2 1 k_Y 4.333333
+factors: ['rank 2, 6 roots, level 2', 'rank 1, 2 roots, level 1', 'rank 1, 2 roots, level 1', 'rank 1, 2 roots, level 1', 'rank 1, 2 roots, level 1', 'rank 2, 6 roots, level 2', 'rank 2, 6 roots, level 2'] | abelian rank 4
+part of Y inside each factor (fraction of Y^2): [0.0, 0.0, 0.2308, 0.2308, 0.2308, 0.0, 0.0]
+   sector 1 charged states 18 sum of the dimensions 18 (the difference is neutral states)
+   sector 2 charged states 243 sum of the dimensions 243 (the difference is neutral states)
+   sector 3 charged states 42 sum of the dimensions 42 (the difference is neutral states)
+chiral multiplets by Dynkin labels of the factors {sector: number}, dim = dimension:
+   00 0 0 0 0 00 00 dim 1 {2: 6}
+   00 0 0 0 0 00 01 dim 3 {3: 2}
+   00 0 0 0 0 00 10 dim 3 {3: 2}
+   00 0 0 0 0 01 00 dim 3 {1: 4, 3: 2}
+   00 0 0 0 0 02 00 dim 6 {2: 3}
+   00 0 0 0 0 10 00 dim 3 {1: 2, 2: 5, 3: 4}
+   00 0 0 0 0 10 11 dim 24 {2: 1}
+   00 0 0 0 1 00 00 dim 2 {2: 3}
+   00 0 0 1 0 00 00 dim 2 {2: 3}
+   00 0 0 1 1 00 00 dim 4 {2: 3}
+   00 0 1 0 0 00 00 dim 2 {2: 3}
+   00 1 0 0 0 00 00 dim 2 {2: 3}
+   00 1 1 0 0 00 00 dim 4 {2: 3}
+   01 0 0 0 0 00 00 dim 3 {3: 2}
+   01 0 0 0 0 00 01 dim 9 {2: 1}
+   01 0 0 0 0 00 10 dim 9 {2: 1}
+   01 0 0 1 0 00 10 dim 18 {2: 1}
+   01 0 1 0 0 00 01 dim 18 {2: 1}
+   10 0 0 0 0 00 00 dim 3 {3: 2}
+   10 0 0 0 0 00 01 dim 9 {2: 1}
+   10 0 0 0 0 00 10 dim 9 {2: 1}
+   10 0 0 0 1 00 01 dim 18 {2: 1}
+   10 1 0 0 0 00 10 dim 18 {2: 1}
+   11 0 0 0 0 10 00 dim 24 {2: 1}
+Standard Model content (l1, l2, lw, 6Y): (number, conjugates, net, by sector)
+   (1, 1, 0, 0) 3 0 3 {2: (3, 3)}
+   (1, 0, 1, -1) 3 0 3 {2: (3, 0)}
+   (1, 0, 0, 2) 9 12 -3 {2: (9, 12)}
+   (1, 0, 0, -4) 5 8 -3 {2: (3, 6), 3: (2, 2)}
+   (0, 0, 1, 3) 6 3 3 {2: (6, 3)}
+   (0, 0, 0, -6) 9 6 3 {2: (9, 6)}
+anomalies (left-handed, trace over all multiplets):
+  sum Y 0.000000  sum Y^3 -0.000000
+  factor 0: G^2 Y 0.000000, G^3 -0.000000
+  factor 1: G^2 Y -0.000000, G^3 0.000000 doublets 18
+  factor 2: G^2 Y -0.000000, G^3 0.000000 doublets 18
+  factor 3: G^2 Y -0.000000, G^3 0.000000 doublets 18
+  factor 4: G^2 Y 0.000000, G^3 0.000000 doublets 18
+  factor 5: G^2 Y 0.000000, G^3 0.000000
+  factor 6: G^2 Y 0.000000, G^3 -0.000000
+  the 560 cubic anomalies against (t_i g_jk + ..)/12: largest difference 5.0e-15, largest component 0.0000, |Tr q| 0.0000, t.Y -0.000000
+  one loop, everything massless: b_3 20.000 b_2 3.000 b_Y 26.333
+== golay 21 susy {'Q': 3, 't': 20, 'T': 14, 'L': 9, 'e': 147} k_Y 4.33333
+  bound from the three Q alone: k_Y' >= 0.33333 | check: Y itself satisfies everything: True
+   found k_Y' = 1.66667 after 0 s
+   search complete nodes 54 0 s; least k_Y' 1.66667 new direction
+   net {('Q', 1.0): 3, ('t', -4.0): 3, ('t', 2.0): 3, ('t', 0.0): 0, ('t', 1.0): 0, ('L', 3.0): -3, ('e', 3.0): 0, ('e', 0.0): 96, ('e', 6.0): 3, ('e', 1.0): 0} | states with charge + triality/3 not an integer: 114 of 303 | t.Y' -0.0 | charged vectors 0
+   12 Y' on the basis of I (families or conjugates): [4, 4, 0, 0, 0, 0, 8, 0, 2, 0, 0, 0, 0, 0]
+   content (l1, l2, lw, 6Y'): (number, conjugates) {(1, 1, 0, 0): (3, 0), (1, 0, 0, 2): (6, 3), (1, 0, 0, -4): (3, 0), (0, 1, 1, 1): (3, 0), (0, 1, 0, 0): (9, 9), (0, 1, 0, -1): (2, 2), (0, 0, 1, -3): (6, 3), (0, 0, 0, 6): (3, 0), (0, 0, 0, 1): (6, 6), (0, 0, 0, -3): (18, 18)}
+   k_Y 1.66667: tree sin^2 0.3750, 1/alpha_3 : 1/alpha_2 : 1/alpha_Y = 2 : 1 : 1.6667; b (3, 2, Y) [20.0, 3.0, 24.667]
+      below M_x the SM: 1/alpha_s 68.32, ln(M/M_x) -19.99, ln(M_x/M_Z) 57.92 NO solution
+      below M_x the MSSM: 1/alpha_s 25.21, ln(M/M_x) -6.25, ln(M_x/M_Z) 46.20 NO solution
+   k_Y 4.33333: tree sin^2 0.1875, 1/alpha_3 : 1/alpha_2 : 1/alpha_Y = 2 : 1 : 4.3333; b (3, 2, Y) [20.0, 3.0, 26.333]
+      below M_x the SM: 1/alpha_s 43.08, ln(M/M_x) -22.49, ln(M_x/M_Z) 5.47 NO solution
+      below M_x the MSSM: 1/alpha_s 37.10, ln(M/M_x) -19.13, ln(M_x/M_Z) 10.15 NO solution
+== 0110 11 susy levels 1 1 k_Y 5.666667
+factors: ['rank 2, 6 roots, level 1', 'rank 1, 2 roots, level 1', 'rank 1, 2 roots, level 1', 'rank 1, 2 roots, level 1', 'rank 1, 2 roots, level 2'] | abelian rank 8
+part of Y inside each factor (fraction of Y^2): [0.0, 0.0, 0.0, 0.1765, 0.0]
+   sector 0 charged states 60 sum of the dimensions 61 (the difference is neutral states)
+   sector 1 charged states 40 sum of the dimensions 40 (the difference is neutral states)
+   sector 2 charged states 166 sum of the dimensions 166 (the difference is neutral states)
+   sector 3 charged states 40 sum of the dimensions 40 (the difference is neutral states)
+chiral multiplets by Dynkin labels of the factors {sector: number}, dim = dimension:
+   00 0 0 0 0 dim 1 {0: 16, 1: 16, 2: 46, 3: 40}
+   00 0 0 0 1 dim 2 {0: 6, 1: 8, 2: 10}
+   00 0 0 0 2 dim 3 {0: 1}
+   00 0 0 1 0 dim 2 {0: 3, 2: 7}
+   00 0 0 1 2 dim 6 {2: 1}
+   00 0 1 0 0 dim 2 {0: 1, 1: 4, 2: 7}
+   00 0 1 1 0 dim 4 {0: 2, 2: 1}
+   00 1 0 0 0 dim 2 {0: 1, 2: 6}
+   00 1 0 0 1 dim 4 {2: 2}
+   00 1 0 1 0 dim 4 {2: 2}
+   00 1 1 0 0 dim 4 {2: 1}
+   01 0 0 0 0 dim 3 {2: 5}
+   01 0 0 1 0 dim 6 {2: 1}
+   10 0 0 0 0 dim 3 {2: 1}
+   10 1 0 0 0 dim 6 {0: 2, 2: 1}
+Standard Model content (l1, l2, lw, 6Y): (number, conjugates, net, by sector)
+   (1, 0, 1, -1) 3 0 3 {0: (2, 0), 2: (1, 0)}
+   (0, 1, 0, 4) 3 0 3 {2: (3, 0)}
+   (0, 1, 0, -2) 4 1 3 {2: (4, 1)}
+   (0, 0, 1, 3) 10 7 3 {0: (1, 0), 2: (9, 7)}
+   (0, 0, 0, -6) 33 30 3 {0: (8, 9), 1: (8, 0), 2: (13, 17), 3: (4, 4)}
+anomalies (left-handed, trace over all multiplets):
+  sum Y -0.000000  sum Y^3 0.000000
+  factor 0: G^2 Y 0.000000, G^3 -0.000000
+  factor 1: G^2 Y 0.000000, G^3 0.000000 doublets 26
+  factor 2: G^2 Y -0.000000, G^3 0.000000 doublets 20
+  factor 3: G^2 Y 0.000000, G^3 0.000000 doublets 26
+  factor 4: G^2 Y -0.000000, G^3 0.000000 doublets 28
+  the 560 cubic anomalies against (t_i g_jk + ..)/12: largest difference 8.4e-15, largest component 8.0829, |Tr q| 61.9677, t.Y 0.000000
+  one loop, everything massless: b_3 -2.000 b_2 7.000 b_Y 71.667
+== 0110 11 susy {'Q': 3, 't': 7, 'T': 1, 'L': 17, 'e': 230} k_Y 5.66667
+  bound from the three Q alone: k_Y' >= 0.11111 | check: Y itself satisfies everything: True
+   found k_Y' = 4.66667 after 0 s
+   found k_Y' = 3.66667 after 0 s
+   found k_Y' = 2.66667 after 0 s
+   search complete nodes 8118 1 s; least k_Y' 2.66667 new direction
+   net {('Q', 1.0): 3, ('t', -4.0): 3, ('t', 2.0): 3, ('L', 3.0): -3, ('L', 0.0): 6, ('e', 0.0): 129, ('e', 6.0): 3, ('e', 3.0): 0} | states with charge + triality/3 not an integer: 96 of 306 | t.Y' -0.0 | charged vectors 0
+   12 Y' on the basis of I (families or conjugates): [-6, 0, -6, -6, 6, 4, 0, -8, 0, -4, -6, 6, 6, 0]
+   content (l1, l2, lw, 6Y'): (number, conjugates) {(1, 0, 0, 2): (4, 1), (1, 0, 0, -4): (3, 0), (0, 1, 1, 1): (3, 0), (0, 0, 1, 3): (4, 7), (0, 0, 1, 0): (6, 0), (0, 0, 0, 3): (42, 42), (0, 0, 0, -6): (7, 10)}
+   k_Y 2.66667: tree sin^2 0.2727, 1/alpha_3 : 1/alpha_2 : 1/alpha_Y = 1 : 1 : 2.6667; b (3, 2, Y) [-2.0, 7.0, 49.667]
+      below M_x the SM: 1/alpha_s -144.60, ln(M/M_x) 83.41, ln(M_x/M_Z) -161.23 NO solution
+      below M_x the MSSM: 1/alpha_s 33.80, ln(M/M_x) -12.56, ln(M_x/M_Z) 61.42 NO solution
+   k_Y 5.66667: tree sin^2 0.1500, 1/alpha_3 : 1/alpha_2 : 1/alpha_Y = 1 : 1 : 5.6667; b (3, 2, Y) [-2.0, 7.0, 71.667]
+      below M_x the SM: 1/alpha_s -66.42, ln(M/M_x) 49.38, ln(M_x/M_Z) -81.34 NO solution
+      below M_x the MSSM: 1/alpha_s 47.44, ln(M/M_x) -30.60, ln(M_x/M_Z) 102.01 NO solution
+== 1010 12 susy levels 1 2 k_Y 4.666667
+factors: ['rank 2, 6 roots, level 1', 'rank 1, 2 roots, level 2', 'rank 1, 2 roots, level 1', 'rank 3, 12 roots, level 2', 'rank 1, 2 roots, level 2'] | abelian rank 6
+part of Y inside each factor (fraction of Y^2): [0.0, 0.0, 0.0, 0.6429, 0.0]
+   sector 0 charged states 32 sum of the dimensions 32 (the difference is neutral states)
+   sector 1 charged states 32 sum of the dimensions 32 (the difference is neutral states)
+   sector 2 charged states 185 sum of the dimensions 185 (the difference is neutral states)
+   sector 3 charged states 64 sum of the dimensions 64 (the difference is neutral states)
+chiral multiplets by Dynkin labels of the factors {sector: number}, dim = dimension:
+   00 0 0 000 0 dim 1 {0: 4, 2: 17}
+   00 0 0 000 1 dim 2 {0: 3, 2: 4}
+   00 0 0 000 2 dim 3 {2: 1}
+   00 0 0 001 0 dim 4 {1: 2, 3: 2}
+   00 0 0 001 1 dim 8 {3: 4}
+   00 0 0 010 0 dim 4 {1: 2, 3: 2}
+   00 0 0 010 1 dim 8 {3: 2}
+   00 0 0 100 0 dim 6 {2: 2}
+   00 0 0 100 1 dim 12 {2: 1}
+   00 0 1 000 0 dim 2 {0: 2, 2: 10}
+   00 0 1 000 1 dim 4 {2: 1}
+   00 0 1 000 2 dim 6 {2: 1}
+   00 1 0 000 0 dim 2 {2: 11}
+   00 1 0 000 1 dim 4 {2: 5}
+   00 1 0 010 0 dim 8 {1: 2}
+   00 1 0 100 0 dim 12 {2: 1}
+   00 1 1 000 0 dim 4 {2: 1}
+   00 2 0 000 0 dim 3 {2: 1}
+   00 2 1 000 0 dim 6 {0: 1}
+   01 0 0 000 0 dim 3 {0: 3, 2: 4}
+   01 0 0 000 1 dim 6 {2: 1}
+   10 0 0 000 0 dim 3 {0: 1, 2: 2}
+   10 1 0 000 0 dim 6 {2: 1}
+   10 1 0 000 1 dim 12 {2: 1}
+Standard Model content (l1, l2, lw, 6Y): (number, conjugates, net, by sector)
+   (1, 0, 1, -1) 3 0 3 {2: (3, 0)}
+   (1, 0, 0, 2) 3 6 -3 {0: (1, 0), 2: (2, 6)}
+   (0, 1, 0, 4) 3 0 3 {0: (3, 0)}
+   (0, 0, 2, 0) 3 0 3 {0: (2, 2), 2: (1, 1)}
+   (0, 0, 1, -3) 17 20 -3 {1: (6, 2), 2: (11, 18)}
+   (0, 0, 0, -6) 20 17 3 {0: (3, 0), 1: (2, 2), 2: (5, 9), 3: (10, 6)}
+anomalies (left-handed, trace over all multiplets):
+  sum Y 0.000000  sum Y^3 0.000000
+  factor 0: G^2 Y 0.000000, G^3 -0.000000
+  factor 1: G^2 Y 0.000000, G^3 0.000000 doublets 46
+  factor 2: G^2 Y 0.000000, G^3 0.000000 doublets 22
+  factor 3: G^2 Y 0.000000, G^3 -0.000000
+  factor 4: G^2 Y 0.000000, G^3 0.000000 doublets 58
+  the 560 cubic anomalies against (t_i g_jk + ..)/12: largest difference 8.0e-15, largest component 4.1312, |Tr q| 30.9839, t.Y 0.000000
+  one loop, everything massless: b_3 -0.000 b_2 23.000 b_Y 45.000
+== 1010 12 susy {'Q': 3, 't': 9, 'T': 3, 'L': 37, 'e': 179} k_Y 4.66667
+  bound from the three Q alone: k_Y' >= 0.37037 | check: Y itself satisfies everything: True
+   found k_Y' = 2.66667 after 0 s
+   search complete nodes 1938 0 s; least k_Y' 2.66667 new direction
+   net {('Q', 1.0): 3, ('t', -4.0): 3, ('t', 2.0): 3, ('L', 3.0): -3, ('L', 0.0): 8, ('e', 0.0): 114, ('e', 6.0): 3, ('e', 3.0): 0} | states with charge + triality/3 not an integer: 72 of 313 | t.Y' -0.0 | charged vectors 8
+   12 Y' on the basis of I (families or conjugates): [0, -6, 6, 8, 0, -4, -8, 4, -6, 0, -6, 0, 0, 0]
+   content (l1, l2, lw, 6Y'): (number, conjugates) {(1, 0, 0, -4): (3, 0), (0, 1, 1, 1): (3, 0), (0, 1, 0, -2): (3, 6), (0, 0, 2, 0): (3, 0), (0, 0, 1, 3): (13, 16), (0, 0, 1, 0): (8, 0), (0, 0, 0, 6): (6, 3), (0, 0, 0, 3): (28, 28)}
+   k_Y 2.66667: tree sin^2 0.4286, 1/alpha_3 : 1/alpha_2 : 1/alpha_Y = 1 : 2 : 2.6667; b (3, 2, Y) [-0.0, 23.0, 39.0]
+      below M_x the SM: 1/alpha_s 61.83, ln(M/M_x) -19.11, ln(M_x/M_Z) 47.89 NO solution
+      below M_x the MSSM: 1/alpha_s 31.34, ln(M/M_x) -11.12, ln(M_x/M_Z) 47.89 NO solution
+   k_Y 4.66667: tree sin^2 0.3000, 1/alpha_3 : 1/alpha_2 : 1/alpha_Y = 1 : 2 : 4.6667; b (3, 2, Y) [-0.0, 23.0, 45.0]
+      below M_x the SM: 1/alpha_s 21.52, ln(M/M_x) -2.06, ln(M_x/M_Z) 11.71 NO solution
+      below M_x the MSSM: 1/alpha_s 17.53, ln(M/M_x) -2.32, ln(M_x/M_Z) 18.96 NO solution

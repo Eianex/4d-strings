@@ -1,7 +1,8 @@
 """Families of the Z2 x Z6-II orbifolds of z6ii_rest_index.py: a seeded random sample.
 
 Rule, fixed before counting. Lattice: case A or B, without or with a random order-2 neighbour
-delta that keeps det I = 768 (with 192 the exchange is inner and the rank 22). d: uniform in I/2 with d^2 integer and left rank 14 (`rank_kept`). A frame (colour roots
+delta that keeps det I = 768 (with 192 the exchange is inner and the rank 22).
+d: uniform in I/2 with d^2 integer and left rank 14 (`rank_kept`). A frame (colour roots
 a, b; weak root w; F in I with F^2 = 4 and F.d integer; levels 2, 2) uniform among those of the
 quotient by x at h = 0. h: uniform in I/6 modulo I among the vectors that keep the frame
 (h.a = 0 for roots of untwisted pairs, the phase of the sector x otherwise; h.F integer) and are

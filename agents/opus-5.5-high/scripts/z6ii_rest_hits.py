@@ -1,4 +1,4 @@
-"""Three-family hits of z6ii_rest_scan.py: full charged content by sector eta^b, from the index program.
+"""Three-family hits of z6ii_rest_scan.py: full charged content by sector eta^b (index program).
 
 Per distinct model (gauge group, content): is every root with Standard Model charge inside
 SU(3) x SU(2) (`other roots`), chiral multiplets as {(l1, l2, 2T, 6Y): [number by sector]},
@@ -95,7 +95,8 @@ def analyse(row):
              if k != nc.bar(k) and (k in NAMES or (nc.bar(k) not in NAMES and k > nc.bar(k)))}
     lh = {"all": Counter({tuple(x): 1 for q, _ in by.values() for x in q})}
     left = sc.breaking(lh, r, fr)
-    return {"case": row["case"], "neighbour": row["216 delta"] is not None, "group": row["group"], "neutral vectors besides 14": neutral,
+    return {"case": row["case"], "neighbour": row["216 delta"] is not None, "group": row["group"],
+            "neutral vectors besides 14": neutral,
             "three exact": exact, "other roots with SM charge": charged - 8,
             "pairs": {k: v for k, v in sorted(pairs.items()) if v},
             "octets by sector": con.get((1, 1, 0, 0), {}),

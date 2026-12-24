@@ -50,12 +50,12 @@ def light_s(self):
         out[0].append(y)
         out[1].append(np.repeat(nnu_c[js[0]][None], len(y), axis=0))
         out[2].append(np.concatenate([
-            np.exp(2j * np.pi * np.mod(y[a : a + 128] @ k, dd) / dd) @ w0[js]
-            for a in range(0, len(y), 128)]))
+            np.exp(2j * np.pi * np.mod(y[a : a + 64] @ k, dd) / dd) @ w0[js]
+            for a in range(0, len(y), 64)]))
     return fa.LatVec(lat, dd, np.vstack(out[0]), np.vstack(out[1]), np.concatenate(out[2])).canon()
 
 
-def fast_short(q, c, bound, most=20000):
+def fast_short(q, c, bound, most=3000):
     """front_a3._short_shifted with arrays: all integer n with (n + c) q (n + c)^T <= bound."""
     n, low = len(q), np.linalg.cholesky(q)
     out, stack = [], [(n - 1, np.zeros((1, n)), np.zeros(1))]

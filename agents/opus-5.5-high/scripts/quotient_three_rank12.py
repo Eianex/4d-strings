@@ -14,7 +14,12 @@ Each class: (i) the exact modular engine; (ii) a count of lattice vectors, by ch
     T3   fixed x in I_3* + 3h, x^2 = 1:            +1, -1 or 0; triples give 0
 The signs are fixed by the engine on the first classes; the others are predictions.
 Readings: colour A2 and weak A1 of level 2 (norm 1), F in I, F^2 = 4, F.(a, b, w) = (1, 0, 1).
-Needs the files named in quotient_three_flux.py and quotient_three.py. Run: python FILE [LOG]
+Needs the files named in quotient_three_flux.py and quotient_three.py.
+
+`types`: the quotients of E4B have five more lattices of rank 12, order-3 gauge quotients of this
+one, with det 576 and D_1, D_2 = 1, 3 (all numbers of T1 and T2 above divided by 3). For the six:
+every h in I / 6 modulo I* and the Weyl group at h = 0, with the count, and some with the engine.
+Run: python FILE [LOG], or python FILE types
 """
 
 import itertools
@@ -43,11 +48,13 @@ EPS = 1e-6
 
 
 class Lattice:
-    def __init__(self):
+    def __init__(self, shift=((18, 1), (20, 2), (24, 1))):
+        """Gamma' for the order-3 shift c.b/3 of the frame E4B, c given by its entries."""
         m = vf.six_a_model("E4B")
         act, g = np.array(m.action_in_basis(1).tolist(), int), np.array(m.gram.tolist(), int)
         c = np.zeros(28, int)
-        c[[18, 20, 24]] = 1, 2, 1
+        for i, v in shift:
+            c[i] = v
         b = quotient(c, g)
         right = np.round(18 * np.array(m.coords.tolist(), float)[:, 24:]).astype(int)
         left = reduce(kernel(b @ right) @ b, g)
@@ -69,9 +76,15 @@ class Lattice:
         self.i = reduce(kernel(self.a - ONE), self.g)
         self.gi = self.i @ self.g @ self.i.T
         self.gin = np.linalg.inv(self.gi.astype(float))
-        assert round(np.linalg.det(self.gi)) == 64 and len(self.x) == 216
+        self.det = round(np.linalg.det(self.gi))
+        f = np.round(short(self.gi.astype(float), np.zeros(12), 4.0)).astype(int)
+        self.f4 = f[norm(f, self.gi) == 4]
         self.cosets = {d: self.dual(d) for d in (1, 2, 3)}
-        self.weyl()
+        # fixed points D_1, D_2 and |trace of theta on those of theta^2| (Heisenberg group H_2)
+        self.d1 = round(np.sqrt(576 / self.det))
+        f2 = kernel(self.a @ self.a - ONE)
+        self.d2 = round(np.sqrt(243 / np.linalg.det((f2 @ self.g @ f2.T).astype(float))))
+        self.tr = self.d1                                      # H_2^theta = 3-part of H_1
 
     def dual(self, d):
         """LLL basis of the vectors of I_d* without right-moving part."""
@@ -88,13 +101,12 @@ class Lattice:
         return b, gg, np.linalg.inv(gg)
 
     def weyl(self):
-        w = np.round(short(self.gi.astype(float), np.zeros(12), 4.0)).astype(int)
-        n = norm(w, self.gi)
-        r1, f = w[n == 2], w[n == 4]
+        w, f = np.round(short(self.gi.astype(float), np.zeros(12), 2.0)).astype(int), self.f4
+        r1 = w[norm(w, self.gi) == 2]
         f2 = f[((f @ self.gi) % 2 == 0).all(1)]                 # F / 2 in I*: roots of level 2
         f2 = f2[(f2 @ self.gi @ r1.T == 0).all(1)]
         assert len(r1) == len(f2) == 72
-        self.f4, self.e6 = f, []
+        self.e6 = []
         for r in (r1, f2):
             v = np.random.default_rng(1).normal(size=12)
             p = r[r @ self.gi @ v > 0]
@@ -170,7 +182,7 @@ class Lattice:
         c = s @ self.g @ b.T @ gi
         assert np.abs(c @ b - s).max() < EPS
         x = short(gg, c - np.floor(c + 1e-7), bound) @ b
-        return x, norm(x, self.g), np.abs(x @ self.a - x).max(1) < EPS
+        return x, norm(x, self.g), norm(x @ self.a - x, self.g) < 1e-4
 
     def count(self, h6):
         """{sector: net left-handed number by charge}."""
@@ -185,15 +197,15 @@ class Lattice:
         ok = (x @ self.a @ self.a == x).all(1) & (np.abs((2 * hh) % 1 - 1 / 3) < 1e-5)
         put(0, x[ok], (1.5 + np.where(fx, np.where(np.abs(hh % 1 - 1 / 6) < 1e-5, .5, -.5), 0))[ok])
         x, n, _ = self.points(1, h, 8 / 9)
-        for v, k in ((8, 3), (5, 3), (2, 6)):
+        for v, k in ((8, 1), (5, 1), (2, 2)):
             s = np.abs(n - v / 9) < EPS
-            put(1, x[s], np.full(s.sum(), k))
+            put(1, x[s], np.full(s.sum(), k * self.d1))
         x, n, fx = self.points(2, 2 * h, 14 / 9)
         sg = np.round(np.sin(6 * np.pi * (x @ self.g @ h) - np.pi / 6), 6)  # 3 x.h = 1/3: +1
-        for v, k, t in ((14, 4.5, 1.5), (8, 9, 0), (2, 22.5, 1.5)):
+        for v, k, t in ((14, .5, .5), (8, 1, 0), (2, 2.5, .5)):
             s = np.abs(n - v / 9) < EPS
             assert np.isin(np.abs(sg[s & fx]), 1).all() or not t
-            put(2, x[s], (k - SIGN[v] * t * np.where(fx, sg, 0))[s])
+            put(2, x[s], (k * self.d2 - t * self.tr * np.where(fx, sg, 0))[s])
         x, n, fx = self.points(3, 3 * h, 1.)
         x = x[fx & (np.abs(n - 1) < EPS)]
         f = 1.5 * norm(x - 3 * h, self.g) + x @ self.g @ h - 1.5 * norm(h[None], self.g)[0]
@@ -201,9 +213,6 @@ class Lattice:
         put(3, x, np.where(f == 3, .5, np.where(f == 5, -.5, 0)))
         return out
 
-
-
-SIGN = {14: 1, 8: 0, 2: 1}
 
 
 def net(c):
@@ -214,24 +223,107 @@ def net(c):
     return out
 
 
-def readings(lat, h6, spec, left):
-    """{(net Q, u, d, L, e | other net multiplets | roots with SM charges only): frames}."""
-    gb, gi = fa.gauge_bosons(spec), lat.gi
-    twisted = sum(sum(v.values()) for k, v in gb.items() if k)
-    rt = np.array([[float(x) for x in c] for (c, _) in gb[0] if any(c)])
-    m = lat.back                                              # engine basis -> I
-    rt = rt @ m.T @ lat.gin
-    n = np.round(norm(rt, gi), 4)
+def echelon(g, p):
+    """(rows y, rows w = y g mod p in echelon form, pivots): the image of y -> y g mod p."""
+    w, y, piv = g % p, np.eye(len(g), dtype=int), []
+    for c in range(len(g)):
+        k = next((i for i in range(len(piv), len(g)) if w[i, c]), None)
+        if k is None:
+            continue
+        n = len(piv)
+        w[[n, k]], y[[n, k]] = w[[k, n]], y[[k, n]]
+        z = pow(int(w[n, c]), -1, p)
+        w[n], y[n] = w[n] * z % p, y[n] * z % p
+        for i in range(len(g)):
+            if i != n:
+                y[i] = (y[i] - w[i, c] * y[n]) % p
+                w[i] = (w[i] - w[i, c] * w[n]) % p
+        piv.append(c)
+    return y[:len(piv)], w[:len(piv)], piv
+
+
+def roots_at(lat, h6):
+    """Charges (coordinates of I) of the massless vectors for the shift h, and their norms."""
+    x, hh, out = lat.x, lat.x @ lat.g @ (np.array(h6) @ lat.i) / 6, []
+    y, left = x, np.ones(len(x), bool)
+    for d in (1, 2, 3, 6):
+        y = x @ np.linalg.matrix_power(lat.a, d)
+        s = left & (y == x).all(1)
+        left &= ~s
+        ok = s & (np.abs(d * hh - np.round(d * hh)) < 1e-5)
+        out.append(x[ok] @ lat.g @ lat.i.T @ lat.gin)
+    q = np.unique(np.round(np.vstack(out), 6), axis=0)
+    return q, np.round(norm(q, lat.gi), 4)
+
+
+def simple_roots(rt, n, gi):
+    v = np.random.default_rng(1).normal(size=12) @ gi
+    pos = rt[rt @ v > 0]
+    if not len(pos):
+        return pos
+    co = 2 * pos / norm(pos, gi)[:, None]
+    # a positive root is simple iff its reflection makes one positive root negative
+    ref = pos[None] - (pos @ gi @ co.T).T[:, :, None] * pos[:, None]
+    neg = (ref @ v < -EPS).sum(1)
+    return pos[neg == 1]
+
+
+def orbits(lat):
+    """One 6 h per orbit of the level-matched shifts modulo I*, the Weyl group at h = 0 and -1."""
+    g = lat.gi.astype(int)
+    parts = [(p, *echelon(g, p)) for p in (3, 2)]
+    codes = [np.array(list(itertools.product(range(p), repeat=len(y)))) for p, y, _, _ in parts]
+    size = [len(c) for c in codes]
+    # y = 4 y3 + 3 y2 mod 6 has the residues y3 mod 3 and y2 mod 2
+    y3, y2 = codes[0] @ parts[0][1], codes[1] @ parts[1][1]
+    n3 = norm(4 * y3, g)
+    n2 = norm(3 * y2, g)
+    cross = 24 * (y3 @ g @ y2.T)
+    good = ((n3[:, None] + n2[None] + cross) % 12 == 8).ravel()
+    rt, n = roots_at(lat, np.zeros(12, int))
+    gens = [np.eye(12) - 2 * np.outer(g @ a, a) / (a @ g @ a) for a in simple_roots(rt, n, g)]
+    gens.append(-np.eye(12))
+    lab = np.where(good, np.arange(size[0] * size[1]), -1).astype(np.int32)
+    perms = []
+    for m in gens:
+        assert np.abs(m - np.round(m)).max() < EPS
+        m, two = np.round(m).astype(int), []
+        for (p, _, _, piv), y in zip(parts, (y3, y2), strict=True):
+            w = (y @ m @ g % p)[:, piv]
+            two.append(w @ p**np.arange(len(piv))[::-1])
+        perms.append((two[0][:, None] * size[1] + two[1][None]).ravel().astype(np.int32))
+    while True:
+        old = lab.copy()
+        for q in perms:
+            assert (good[q] == good).all()
+            lab = np.minimum(lab, lab[q])
+        if (lab == old).all():
+            break
+    reps = np.flatnonzero(good & (lab == np.arange(len(lab))))
+    hs = [((4 * y3[r // size[1]] + 3 * y2[r % size[1]]) % 6).tolist() for r in reps]
+    return hs, int(good.sum()), len(gens) - 1
+
+
+def readings(lat, h6, left):
+    """{(net Q, u, d, L, e | other net multiplets | roots with SM charges only): frames}, frames
+    with F dominant for the unbroken group (every other one is a Weyl image)."""
+    gi = lat.gi
+    rt, n = roots_at(lat, h6)
     one = rt[n == 1]
     f = lat.f4[np.abs((y := lat.f4 @ gi @ np.array(h6) / 6) - np.round(y)) < EPS]
+    sim = simple_roots(rt, n, gi)
+    if len(sim):
+        f = f[(f @ gi @ sim.T > -EPS).all(1)]
+    out, cache = Counter(), {}
+    if not len(one) or not len(f):
+        return Counter(n.tolist()), out
     oo, ip = np.round(one @ gi @ one.T, 4), np.round(f @ gi @ one.T, 4)
     tot = Counter()
     for c in left.values():
         tot.update(c)
-    tot = {q: k for q, k in net(tot).items() if k}
+    tot = {q: k for q, k in net(tot).items() if abs(k) > EPS}
     q, k = np.array(list(tot)) / 72 @ lat.gin, np.array(list(tot.values())) / 2
     lab1, qf = np.round(2 * q @ gi @ one.T).astype(int), 6 * q @ gi @ f.T
-    out, cache = Counter(), {}
     for s in range(len(f)):
         for i in np.flatnonzero(ip[s] == 1):
             for j in np.flatnonzero((ip[s] == 0) & (oo[i] == -.5)):
@@ -251,32 +343,88 @@ def readings(lat, h6, spec, left):
                         cache[ck] = (*(int(round(sg * a)) for a in v), len(ex),
                                      int((np.abs(inside) < 1e-5).sum()))
                     out[cache[ck]] += 1
-    return Counter(n.tolist()), twisted, out
+    return Counter(n.tolist()), out
+
+
+def exact(lat, h6):
+    """(engine minus count by sector, row of properties) from the exact engine."""
+    orb = lat.orbifold(h6)
+    spec = fa.spectrum(orb)
+    left, cnt, diff = lat.engine(orb, spec), lat.count(h6), []
+    for k in range(4):
+        a, b = net(left[k]), net(cnt.get(k, {}))
+        diff.append(float(sum(abs(a[q] - b[q]) for q in {*a, *b} if any(q))))
+    gb = fa.gauge_bosons(spec)
+    rt, _ = roots_at(lat, h6)
+    assert sum(any(c) for c, _ in gb[0]) == len(rt)
+    return {"twisted vectors": sum(sum(v.values()) for k, v in gb.items() if k),
+            "N": str(fa.supersymmetries(orb, spec)),
+            "Weyl fermions": sum(fa.weyl_fermions(spec).values()), "tachyons": fa.tachyons(orb),
+            "Green-Schwarz": [str(x) for x in green_schwarz(orb, spec)],
+            "engine minus count, by sector": diff}
+
+
+TYPES = {                                                      # c of the shift c.b/3 of E4B
+    "64: 216 roots, 72 fixed": "0000000000000000002010101000",
+    "576: 216 roots, 72 fixed": "0000000000002010211020100000",
+    "576: 162 roots, 18 fixed": "0000000000001020001020001000",
+    "576: 108 roots, 72 fixed": "0000210000210000002010101000",
+    "576: 90 roots, 30 fixed": "0200210200210100211020001000",
+    "576: 54 roots, 18 fixed": "0000120000120000122010101000",
+}
+
+
+def types():
+    """All the shifts of the six lattices of rank 12 (count of vectors), three of each with the
+    engine. A class is (Q, u, d, L, e) complete if the five numbers agree, nothing else is net."""
+    out, t0 = {}, time.time()
+    for name, c in TYPES.items():
+        lat = Lattice([(i, int(v)) for i, v in enumerate(c)])
+        hs, total, gens = orbits(lat)
+        stat, best, spread = Counter(), {}, set()
+        print(name, "level-matched shifts", total, "orbits", len(hs), "simple roots", gens,
+              round(time.time() - t0), "s", flush=True)
+        for h6 in hs:
+            _, read = readings(lat, h6, lat.count(h6))
+            stat["with a reading"] += bool(read)
+            for free in (True, False):
+                full = {r[0] for r in read if (r[6] == 8) == free and not r[5]
+                        and len(set(r[:5])) == 1}
+                for n in full:
+                    stat["outside SU(5)" if free else "inside SU(5)", n] += 1
+                    best.setdefault((free, n), h6)
+            spread |= {r[0] for r in read if r[6] == 8}
+        rng = np.random.default_rng(6)
+        test = [hs[i] for i in rng.permutation(len(hs))[:3]]
+        test += [best[k] for k in ((True, 3), (False, 3)) if k in best]
+        rows = [{"6 h": h6, **exact(lat, h6)} for h6 in test]
+        out[name] = {"c": c, "det I": lat.det, "D_1, D_2": [lat.d1, lat.d2],
+                     "level-matched shifts": total, "orbits": len(hs),
+                     "with a reading": stat["with a reading"],
+                     **{w: sorted([k[1], v] for k, v in stat.items() if k[0] == w)
+                        for w in ("outside SU(5)", "inside SU(5)")},
+                     "net Q outside SU(5)": sorted(spread),
+                     "examples of 6 h [outside SU(5), families, 6 h]":
+                     [[*k, h] for k, h in sorted(best.items())], "engine": rows}
+        print(json.dumps(out[name])[:1500], round(time.time() - t0), "s", flush=True)
+        OUT.with_name("quotient_three_rank12_types.json").write_text(
+            "{\n" + ",\n".join(f"{json.dumps(k)}: {json.dumps(v)}" for k, v in out.items())
+            + "\n}\n", encoding="utf8", newline="\n")
 
 
 def main():
     lat = Lattice()
+    lat.weyl()
+    assert (lat.det, len(lat.x), lat.d1, lat.d2) == (64, 216, 3, 9)
     log = Path(sys.argv[1]) if len(sys.argv) > 1 else None
     done = [json.loads(x) for x in log.read_text().splitlines()] if log and log.exists() else []
     for key, h6 in lat.shifts().items():
         if any(r["Kac labels"] == [list(x) for x in key] for r in done):
             continue
         t0 = time.time()
-        orb = lat.orbifold(h6)
-        lat.back = np.round(lat.i @ np.linalg.pinv(np.array(orb.I.basis.tolist(), float)))
-        spec = fa.spectrum(orb)
-        left, cnt = lat.engine(orb, spec), lat.count(h6)
-        diff = {}
-        for k in range(4):
-            a, b = net(left[k]), net(cnt.get(k, {}))
-            diff[k] = float(sum(abs(a[q] - b[q]) for q in {*a, *b} if any(q)))
-        roots, twisted, read = readings(lat, h6, spec, left)
+        roots, read = readings(lat, h6, lat.count(h6))
         row = {"Kac labels": [list(x) for x in key], "6 h": h6,
-               "roots of level 1, 2": [roots.get(2, 0), roots.get(1, 0)],
-               "twisted vectors": twisted, "N": str(fa.supersymmetries(orb, spec)),
-               "Weyl fermions": sum(fa.weyl_fermions(spec).values()), "tachyons": fa.tachyons(orb),
-               "Green-Schwarz": [str(x) for x in green_schwarz(orb, spec)],
-               "engine minus count, by sector": list(diff.values()),
+               "roots of level 1, 2": [roots.get(2, 0), roots.get(1, 0)], **exact(lat, h6),
                "readings [Q, u, d, L, e, other, roots]": sorted([*k, n] for k, n in read.items())}
         done.append(row)
         if log:
@@ -288,4 +436,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    types() if sys.argv[1:] == ["types"] else main()

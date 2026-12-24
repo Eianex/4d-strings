@@ -1530,3 +1530,98 @@ def test_r6340_r6350_dot_lattices():
     # F.F = k_Y / 2 + 2 k_3 / 3 + k_2 / 2 = 4, the least even norm when 2 is a root (R6349)
     least = {(a, b): 2 * (4 - Fr(2 * a, 3) - Fr(b, 2)) for a in (1, 2) for b in (1, 2)}
     assert least == {(1, 1): Fr(17, 3), (1, 2): Fr(14, 3), (2, 1): Fr(13, 3), (2, 2): Fr(10, 3)}
+
+
+def test_r6186_r6189_r6250_r6252_z6i_class():
+    """Stored census of the Z6-I class; norms, order and levels of the 13 stored shifts."""
+    from pathlib import Path
+
+    import numpy as np
+    _program()
+    import e6_z6i_scan as sc
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    d = json.loads((root / "e6_z6i_class.json").read_text())
+    rows = d["invariant lattices"]
+    assert Counter(x["det"] for x in rows) == {768: 25, 192: 21}
+    assert len({(x["det"], x["norm 4"], x["roots"]) for x in rows}) == 46
+    assert sum(x["classes of h"] for x in rows) == 81974
+    outside = Counter()
+    for x in rows:
+        for k, n in x["equal numbers of Q,u,d,L,e outside SU(5)"].items():
+            outside[int(k)] += n
+        if x["three-family groups (all inside SU(5), no adjoint)"]:
+            assert x["inside SU(5)"]["3"] > 0 and x["det"] == 768
+    assert not any(k % 2 for k in outside) and max(outside) == 16
+    free = d["(-1)^F e(p.delta), three families without tachyon"]
+    assert Counter(x["case"] for x in free) == {"A": 3, "B": 10}
+    for x in free:
+        h, f = (np.array(x[k]) / 216 for k in ("216 h", "216 delta"))
+        assert not any(x["tachyons"])
+        ff, fh = f @ sc.G24 @ f, f @ sc.G24 @ h
+        assert round(ff, 6) % 2 == 1 and abs(2 * fh - round(2 * fh)) < 1e-6
+        assert (h[:6] == h[6:12]).all() and (f[:6] == f[6:12]).all()  # exchange
+    twist = d["theta (-1)^F: three families, all with a tachyon candidate"]
+    assert len(twist) == 19 and all(x["tachyons"] for x in twist)
+
+
+def test_r6320_r6329_sixa_exchange():
+    """Frame shapes of the 36 classes and the stored counts of families by twist."""
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    d = json.loads((root / "e6_sixa.json").read_text())
+    cls = d["6A elements of O(N(E6^4))"]
+    swaps = [x for x in cls if sum(p != i for i, p in enumerate(x["perm"])) == 2]
+    assert len(cls) == 36 and len(swaps) == 4
+    planes = [p for x in swaps for p in x["planes"]]
+    assert Counter((round(p["D1"]), p["det I"]) for p in planes) == {(3, 432): 5, (9, 48): 1}
+    assert all(abs(p["D1"]**2 * p["det I"] - 3888) < 1e-6 for p in planes)
+    for p in (2, 3):
+        x = d[f"extra shift of order {p}"]["equal numbers of Q, u, d, L, e and nothing else"]
+        assert x and "Q 0" in d[f"extra shift of order {p}"]["net Q"]
+    other = d["other right twists"]
+    for p in (2, 3):
+        for twist, n in other[f"equal families, one extra shift of order {p}"].items():
+            assert 3 not in n, twist
+    assert "three families" in d["two extra shifts of order 2"]
+
+
+def test_r6380_threshold_tail():
+    """The part of the integral above the cut, on a known tower; the two stored calculations."""
+    from pathlib import Path
+
+    import numpy as np
+    from scipy.integrate import quad
+    _program()
+    import e6_thresholds_s5c as th
+    c = np.array([[38., 24., 5.], [3., 1.5, .4], [-2., 40., 7.], [11., 6., 90.]])   # levels n/6
+
+    def height(t):
+        x = np.exp(-2 * np.pi / 3 * t * np.arange(4)) @ c
+        return np.r_[x[0], x[1:] - x[0] / (4 * np.pi * t)]
+    b, d = th.fixed(lambda tau: height(tau.imag) + 0j)
+    assert np.allclose(b, c[0, 1:], atol=1e-7)
+    for i in (1, 2):
+        def f(t, i=i):
+            width = 1. if t >= 1 else 1 - 2 * np.sqrt(1 - t * t)
+            return width * (height(t)[i] - c[0, i]) / t
+        # fundamental domain, width at height t
+        want = quad(f, .75**.5, 1, epsabs=1e-11)[0] + quad(f, 1, 60, epsabs=1e-11, limit=200)[0]
+        want -= c[0, 0] / (4 * np.pi * 60)
+        assert abs(d[i - 1] - want) < 1e-5
+    data = Path(th.__file__).resolve().parents[1] / "data"
+    a = json.loads((data / "e6_thresholds_s5c.json").read_text())
+    a = a["Delta_a/k_a, rational point (colour, weak, Y)"]
+    own = json.loads((data / "local_thresholds.json").read_text())
+    own = [own[k]["Delta/k"] for k in ("colour", "weak", "Y")]
+    assert np.allclose(a, own, atol=2e-4)
+    assert np.allclose(own, (-7.0114, -6.4133, -7.3117), atol=1e-4)
+
+
+def test_r6390_weights_of_w_in_s5c():
+    """W on the 24 even fields has weight 1 modulo 3 at every order; the 27 low terms have 1."""
+    _program()
+    import verify_s5c_weights as v
+    one, two, three = v.main()
+    assert one == (1, True) and two[1] == 15
+    assert three[4] == [9, {5: 9}] and three[5] == [18, {5: 18}]
+    assert all(three[n][0] == 0 for n in (3, 6, 7, 8))

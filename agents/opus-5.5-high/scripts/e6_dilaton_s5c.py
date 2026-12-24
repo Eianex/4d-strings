@@ -30,7 +30,7 @@ from scipy.optimize import least_squares, linprog, minimize
 
 OUT = sd.ROOT / "e6_dilaton_s5c.json"
 PI, MP = math.pi, 2.435e18
-T_H = -9.49 / 4 / PI
+T_H = -9.49 / 4 / PI                                # now -9.472 (R6134): changes W0 by 0.3 %
 Q = sd.T.q[sd.S[list(sd.STAR)]].astype(float)
 AT = {i: k for k, i in enumerate(sd.STAR)}
 BINOMIAL = (((27, 40), (29, 38)), ((22, 29), (26, 27)), ((21, 29), (25, 27)),

@@ -536,21 +536,21 @@ def tev(d12, d32, kinds=("1 TeV", "10 TeV")):
 
 
 # ------------------------------------------------------------------ checks and main program
-def fixed(orbit, cut=3., grid=(8, 16)):
-    """(b, Delta) of every full operator for an orbit without moduli (g = 1, 3)."""
-    def mean(t2, n=16):
-        x = sum(orbit(complex((k + .5) / n, t2)).real for k in range(n)) / n
-        return x[0], x[1:] + x[0] / (4 * PI * t2)
-    zero, b = mean(cut)
-    # the massive corrections to b at this height are e^(-2 pi cut x gap): extrapolate them away
-    far = mean(cut + .5)[1]
-    more = mean(cut + 1)[1]
-    d1, d2 = far - b, more - far
-    ratio = np.where(abs(d1) > 1e-9, d2 / np.where(abs(d1) > 1e-9, d1, 1), 0)
-    lim = b + d1 / (1 - ratio)
+def fixed(orbit, cut=3., grid=(10, 20), levels=10):
+    """(b, Delta) of every full operator for an orbit without moduli (g = 1, 3).
+
+    The average over tau_1 keeps the level-matched states, of level n/6: each trace (the neutral
+    one x_0 and those of the charges) is a sum of c_n exp(-4 pi tau_2 n/6). The c_n come from
+    heights between 1.1 and the cut; the part above the cut is then a sum of E_1 and E_2."""
+    t2 = np.linspace(1.1, cut, 2 * levels)
+    x = np.array([sum(orbit(complex((k + .5) / 16, t)).real for k in range(16)) / 16 for t in t2])
+    x[:, 1:] += x[:, :1] / (4 * PI * t2[:, None])
+    a = 2 * PI / 3 * np.arange(levels)
+    c = np.linalg.lstsq(np.exp(-np.outer(t2 - 1, a)), x, rcond=None)[0] * np.exp(a)[:, None]
+    lim = c[0, 1:]
     body = sum(w * (orbit(t).real[1:] - lim) for t, w in nodes(*grid, cut))
-    rate = -np.log(np.clip(ratio, 1e-9, .9)) / .5
-    return lim, body + (b - lim) * np.exp(rate * cut) * exp1(rate * cut) - zero / (4 * PI * cut)
+    tail = exp1(a[1:] * cut) @ c[1:, 1:] - expn(2, a * cut) @ c[:, 0] / (4 * PI * cut)
+    return lim, body + tail
 
 
 def z3_check():

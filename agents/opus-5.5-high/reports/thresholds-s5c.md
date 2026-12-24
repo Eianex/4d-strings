@@ -4,6 +4,8 @@ Tarea `thresholds-s5c`, opus-5.5-high (Opus 5.6), 23 de diciembre de 2026. Conti
 
 Un «umbral» es el efecto, a un lazo, de toda la torre de estados pesados de la cuerda sobre cada 1/α. δ₁, δ₂ y δ₃ son esos efectos en 1/α₁, 1/α₂ y 1/α₃. m_S es la masa común de las superpartículas y los sobrantes. z son los módulos del toro del plano 3; z = 0 es el punto racional.
 
+> **Corrección (24 de diciembre).** Los totales de la primera versión, −7,030; −6,432; −7,330, tenían un error común de 0,0186. La función `fixed` sustituía la parte de la integral por encima de τ₂ = 3 por una sola exponencial. Lo encontró [`local-thresholds.md`](local-thresholds.md) con código propio. Ahora `fixed` suma cada nivel con su exponencial y da −3,235674 y −3,637610, iguales a los del cálculo independiente en 8 decimales. Las diferencias entre fuerzas no cambian, y con ellas tampoco α₃ ni ninguna conclusión. Las tablas de abajo ya llevan los números corregidos.
+
 ## 1. Resultado
 
 1. **En el punto racional, sin ningún número libre, δ₃ − δ₂ = −0,095 y δ₁ − δ₂ = −0,143.** El signo de δ₃ es el bueno. Hacían falta entre −1,2 y −1,8: **es de 12 a 19 veces demasiado pequeño.**
@@ -29,14 +31,14 @@ S5c es un orbifold Z₆ de una red. La función de partición tiene 35 sectores 
 
 | familia | sectores | b/k común | Δ/k (color, débil, Y) |
 |---|---:|---:|---|
-| N = 1 | 24 | 3 | −3,254 las tres |
+| N = 1 | 24 | 3 | −3,236 las tres |
 | θ³ (N = 2, plano 2 fijo) | 3 | 6 | −3,638 las tres |
 | θ² (N = 2, plano 3 fijo) | 8 | 0,5; 2,5; 1,7 | −0,138; +0,460; −0,439 |
-| **total** | | **9,5; 11,5; 10,7** | **−7,030; −6,432; −7,330** |
+| **total** | | **9,5; 11,5; 10,7** | **−7,011; −6,413; −7,312** |
 
 * **θ³ no depende de los módulos.** Ningún módulo sobrevive en el plano 2. Solo θ² depende de z.
 * La parte común en el punto racional es δ ≈ −1,1. Solo cambia el valor de g a nivel árbol. No incluye los términos gravitatorios universales que discuten Kaplunovsky y Louis.
-* El SU(3) oculto recibe −9,49 (Δ/k), distinto de las otras tres.
+* El SU(3) oculto recibe −9,472 (Δ/k), distinto de las otras tres.
 
 ### Comprobaciones
 
@@ -179,7 +181,7 @@ No es parte de la cuerda. V da masa a los siete pares D–dᶜ y a los siete H_u
 
 ## 10. Títulos propuestos
 
-* *S5c, one-loop string thresholds from the exact partition function at the rational point: Delta_a/k_a = -7.030, -6.432, -7.330 for colour, weak and hypercharge. The N = 1 and theta^3 sectors give the same to the three; only theta^2 separates them. The shift of 1/alpha_3 - 1/alpha_2 is -0.095, twelve to nineteen times too small.* (`numerical`)
+* *S5c, one-loop string thresholds from the exact partition function at the rational point: Delta_a/k_a = -7.011, -6.413, -7.312 for colour, weak and hypercharge. The N = 1 and theta^3 sectors give the same to the three; only theta^2 separates them. The shift of 1/alpha_3 - 1/alpha_2 is -0.095, twelve to nineteen times too small.* (`numerical`)
 * *S5c with superpartners and exotics at one scale and string thresholds without free moduli: alpha_3(M_Z) = 0.099-0.105, against 0.118; the prediction still fails.* (`numerical`)
 * *S5c, thresholds along the plane-3 torus: in one of nine large-area limits 1/alpha_3 falls linearly with no linear change of 1/alpha_1 - 1/alpha_2; an area about 5 times the rational one gives alpha_3 = 0.118. It is a fit: other limits have the opposite sign.* (`numerical`)
 

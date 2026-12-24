@@ -113,10 +113,10 @@ class Wide:
                 q, u, dd, e, ll = (int(z[i].argmax()) for z in (nq, nu, nd, ne, nl))
                 hu = (w - q - u) % 3
                 hd = (w - q - dd) % 3
-                if not h[i][hu] or (hu + hd - w) % 3 or (ll + e + hd - w) % 3:
+                if not h[i][hu] or (ll + e + hd - w) % 3:
                     continue
                 f = lambda *z: (sum(z) - w) % 3 == 0  # noqa: E731
-                ops = {"udd": f(u, dd, dd), "QLd": f(q, ll, dd), "LLe": f(ll, ll, e), "LHu": f(ll, hu), "QQQL": f(q, q, q, ll), "uude": f(u, u, dd, e), "Majorana": f(ll, ll, hu, hu)}
+                ops = {"udd": f(u, dd, dd), "QLd": f(q, ll, dd), "LLe": f(ll, ll, e), "LHu": f(ll, hu), "QQQL": f(q, q, q, ll), "uude": f(u, u, dd, e), "Majorana": f(ll, ll, hu, hu), "mu": f(hu, hd)}
                 name = "forbids " + " ".join(o for o, y in ops.items() if not y)
                 even = [(a, j) for a, j in c.neutral if not x[i, j]]
                 cnt[name] += 1

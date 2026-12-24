@@ -5,7 +5,8 @@ Mixed-integer programme per symmetry and per H_u: |v|^2 >= 0 with D = 0 and the 
 a direction y with y.q >= 0 on every vev and y.(H_u + L) >= 0.02 for every L that the symmetry lets pair with H_u. Random weights
 of the vevs; kept if the group left is only the Standard Model. Then the rank of every pair matrix that charges and the symmetry
 allow at any order (cone test: a missing rank is a proof), and the same for the up, down and lepton matrices with that H_u.
-Run: python FILE KEY OUT.json DRAWS [SECONDS] [3 for the Z3 of W neutral instead of parity]
+With KF > 0 no term of W with up to KF + 1 invariant neutral fields may have all its legs but one on: then F = 0 term by term to that order.
+Run: python FILE KEY OUT.json DRAWS [SECONDS] [3 for the Z3 of W neutral instead of parity] [KF] [H_u multiplets, comma] [free: mu allowed]
 """
 
 import itertools
@@ -51,7 +52,21 @@ class Vac:
                 break
         return best
 
-    def program(self, even, need, rng, low=0.02, big=30.0, seconds=20):
+    def fterms(self, even, k):
+        """Sets of vevs that may not all be on: the other legs of a term of W with at most k + 1 invariant neutral fields."""
+        if not k:
+            return []
+        comps = [self.ru.neutral[a] for a, _ in even]
+        ix = {j: n for n, j in enumerate(comps)}
+        f = ru.Finder(self.ru, comps, (k + 2) // 2)
+        bad = set()
+        for n in range(3, k + 2):
+            for t in f.terms([], n):
+                t = [ix[j] for j in t]
+                bad |= {frozenset(t[:a] + t[a + 1:]) for a in range(n)}
+        return [b for b in bad if not any(o < b for o in bad if len(o) < len(b))]
+
+    def program(self, even, need, rng, low=0.02, big=30.0, seconds=20, bad=()):
         a = self.a[[i for _, i in even]].T
         r, n = a.shape
         q, m = a, np.array(need).reshape(-1, r)
@@ -60,11 +75,15 @@ class Vac:
         ids = sorted({k[0] for k, _ in even})
         same = np.array([[float(k[0] == j) for k, _ in even] for j in ids])
         t = self.t / np.abs(self.t).max()
+        off = np.zeros((len(bad), 2 * n + r))
+        for i, b in enumerate(bad):
+            off[i, [n + j for j in b]] = 1
         return milp(np.r_[z0(n), -(0.3 + rng.random(n)), z0(r)], integrality=np.r_[z0(n), np.ones(n), z0(r)],
                     bounds=Bounds(np.r_[z0(2 * n), -np.ones(r)], np.r_[np.full(n, big), np.ones(n + r)]), options={"time_limit": seconds, "mip_rel_gap": 0.05},
                     constraints=[LinearConstraint(np.c_[a, z0((r, n + r))], -t, -t), LinearConstraint(np.c_[eye, -big * eye, z0((n, r))], -np.inf, 0),
                                  LinearConstraint(np.c_[eye, -low * eye, z0((n, r))], 0, np.inf), LinearConstraint(np.c_[z0((len(ids), n)), same, z0((len(ids), r))], -np.inf, 1),
-                                 LinearConstraint(np.c_[z0((n, n)), -top * eye, q.T], -top, np.inf), *([LinearConstraint(np.c_[z0((len(m), 2 * n)), m], 0.02, np.inf)] if len(m) else [])])
+                                 LinearConstraint(np.c_[z0((n, n)), -top * eye, q.T], -top, np.inf), *([LinearConstraint(np.c_[z0((len(m), 2 * n)), m], 0.02, np.inf)] if len(m) else []),
+                                 *([LinearConstraint(off, -np.inf, off.sum(1) - 1)] if len(bad) else [])])
 
     def cone(self, on, v):
         return linprog(np.zeros(len(on)), A_eq=self.a[on].T, b_eq=-v, bounds=(0, None), method="highs").status == 0
@@ -82,8 +101,9 @@ class Vac:
         return out
 
 
-def main(key, out, draws, seconds=20, p=2):
-    draws, seconds, p = int(draws), float(seconds), int(p)
+def main(key, out, draws, seconds=20, p=2, kf=0, only="", mu="protected"):
+    draws, seconds, p, kf = int(draws), float(seconds), int(p), int(kf)
+    memo = {}
     v = Vac(key)
     c = v.c
     print(key, "cubic Q u H_u", v.cubic, flush=True)
@@ -99,7 +119,11 @@ def main(key, out, draws, seconds=20, p=2):
         x, h, el = good[n % len(good)]
         val = c.co @ x % p
         even = [(k, i) for k, i in c.neutral if not val[i]]
+        if tuple(x) not in memo:
+            memo[tuple(x)] = v.fterms(even, kf)
         for q, u, hu in v.cubic:
+            if only and str(hu[0]) not in only.split(","):
+                continue
             # the light Q, u have one phase each; the light H_u must be of the class that couples to them
             net = {r: Counter(int(val[c.top[k]]) for k in c.top if c.name[k] == r) for r in ("Q", "Qb", "u", "ub", "H", "L")}
             lq = max(range(p), key=lambda z: net["Q"][z] - net["Qb"][-z % p])
@@ -107,8 +131,8 @@ def main(key, out, draws, seconds=20, p=2):
             if int(val[c.top[q]]) != lq or int(val[c.top[u]]) != lu:
                 tab["top not of the light phases"] += 1
                 continue
-            need = [v.dot(hu, k) for k in c.top if c.name[k] == "L" and (val[c.top[k]] + val[c.top[hu]]) % p == 0]
-            s = v.program(even, need, rng, seconds=seconds)
+            need = [v.dot(hu, k) for k in c.top if c.name[k] == "L" and (val[c.top[k]] + val[c.top[hu]]) % p == 0 and mu == "protected"]
+            s = v.program(even, need, rng, seconds=seconds, bad=memo[tuple(x)])
             if s.x is None:
                 tab[f"H_u {hu}: status {s.status}"] += 1
                 continue

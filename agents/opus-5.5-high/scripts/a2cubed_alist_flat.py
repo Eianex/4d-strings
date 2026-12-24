@@ -1,0 +1,100 @@
+# ruff: noqa: E501
+"""Can F = 0 and D = 0 hold together inside a symmetry? Integer programme on the supports of the vevs (a2cubed-alist-walk).
+
+Unknown: which invariant fields are on and their |v|^2. D = 0 with the Fayet-Iliopoulos term for the Cartan charges. An F equation with exactly one term on cannot
+vanish, so every term that is on needs a second one in the same equation, among all terms of W up to degree K. Off-diagonal hidden D terms are ignored and several
+components of one multiplet may be on, so `infeasible` is a proof for W cut at any degree up to K ... with that cut; `feasible` is only a start.
+`strict`: no equation has any term on (F = 0 term by term) up to degree K, one component per multiplet.
+`starts`: supports with random weights, for the walk. Table: a2cubed_alist_walk.py table. Run: python FILE TABLE.pkl [SECONDS]
+"""
+
+import pickle
+import sys
+import time
+
+import numpy as np
+from scipy.optimize import Bounds, LinearConstraint, milp
+from scipy.sparse import coo_matrix
+
+
+def equations(d, k):
+    """{field: set of supports of the other legs} for W up to degree k."""
+    dg = (d["pos"] < d["n"]).sum(1)
+    out = {}
+    for r in d["pos"][(d["ten"] == d["names"].index("W")) & (dg <= k)].tolist():
+        r = [a for a in r if a < d["n"]]
+        for i in range(len(r)):
+            out.setdefault(r[i], {}).setdefault(tuple(sorted(r[:i] + r[i + 1:])), frozenset(r[:i] + r[i + 1:]))
+    return out
+
+
+def solve(d, k, strict=False, seconds=60, rng=None, big=4.0, low=1e-4, terms=0.0, single=False):
+    """(status, fields on, |v|^2). big: largest |v|^2; status 2 = infeasible."""
+    n, s = d["n"], np.abs(d["xi"]).max()
+    r, c, v, lo, hi = [], [], [], [], []
+
+    def add(t, a, b):
+        for j, x in t:
+            r.append(len(lo))
+            c.append(j)
+            v.append(x)
+        lo.append(a)
+        hi.append(b)
+    for q, x in zip(d["Q"].T, d["xi"], strict=True):
+        add([(n + i, float(z)) for i, z in enumerate(q) if abs(z) > 1e-12], x / s, x / s)
+    for i in range(n):
+        add([(n + i, 1), (i, -big / s)], -np.inf, 0)
+        add([(n + i, 1), (i, -low / s)], 0, np.inf)
+        add([(n + i, 1), (2 * n, -1)], -np.inf, 0)
+    m, nv = {}, 2 * n + 1
+    if strict or single:
+        for i, key in enumerate(d["keys"]):
+            m.setdefault(key[0], []).append(i)
+        for z in m.values():
+            if len(z) > 1:
+                add([(i, 1) for i in z], 0, 1)
+    eq = equations(d, k)
+    if strict:
+        for b in {b for e in eq.values() for b in e.values()}:
+            add([(i, 1) for i in b], 0, len(b) - 1)
+    else:
+        z = {}
+        for e in eq.values():
+            for b in e.values():
+                if b not in z:
+                    z[b] = nv
+                    nv += 1
+                    add([(i, 1) for i in b] + [(z[b], -1)], -np.inf, len(b) - 1)                     # all legs on: the term is on
+                    for i in b:
+                        add([(z[b], 1), (i, -1)], -np.inf, 0)
+        for e in eq.values():
+            t = list(e.values())
+            for b in t:
+                add([(z[b], 1)] + [(z[o], -1) for o in t if o is not b], -np.inf, sum(o == b for o in t) - 1.0)
+    a = coo_matrix((v, (r, c)), shape=(len(lo), nv)).tocsr()
+    w = np.zeros(nv)
+    w[2 * n] = 1 if rng is None else rng.choice([0.1, 0.3, 1])
+    if rng is not None:
+        w[:n] = (rng.random(n) - rng.random()) * rng.choice([0.1, 0.3, 1])
+        w[2 * n + 1:] = terms
+    up = np.r_[np.ones(n), np.full(n + 1, big / s), np.ones(nv - 2 * n - 1)]
+    o = milp(w, integrality=np.r_[np.ones(n), np.zeros(n + 1), np.zeros(nv - 2 * n - 1)], bounds=Bounds(np.zeros(nv), up), constraints=LinearConstraint(a, lo, hi), options={"time_limit": seconds, "mip_rel_gap": 0.02})
+    if o.x is None:
+        return o.status, None, None
+    return o.status, [i for i in range(n) if o.x[i] > 0.5], np.maximum(o.x[n: 2 * n], 0) * s
+
+
+def report(d, seconds=60, ks=(3, 4, 5, 6, 7, 8)):
+    out = {}
+    for strict in (True, False):
+        for k in ks:
+            t0 = time.time()
+            s, on, y = solve(d, k, strict, seconds)
+            out[f"{'term by term' if strict else 'two terms or none'}, degree {k}"] = {"status": s, "fields": on and len(on), "largest vev": None if y is None else round(float(np.sqrt(y.max())), 3), "rank": None if on is None else int(np.linalg.matrix_rank(d["Q"][on], 1e-7)), "s": round(time.time() - t0, 1)}
+    return out
+
+
+if __name__ == "__main__":
+    with open(sys.argv[1], "rb") as h:
+        for name, q in report(pickle.load(h), float(sys.argv[2]) if len(sys.argv) > 2 else 60).items():
+            print(name, q, flush=True)

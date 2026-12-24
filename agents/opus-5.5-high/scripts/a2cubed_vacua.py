@@ -7,6 +7,8 @@ one light Higgs pair (zero block), masses by matching (upper bounds). Condition 
   strict  no term of W or dW made of vevs;
   R       no term of W; every F equation has no or at least two terms of nearly equal degree;
   RC      R and not more F equations than D-flat moduli;
+  RK      RC and the F equations outside A have a common solution with every vev of A non-zero for generic
+          coefficients: one generic ratio of terms from each equation, all independent (cuts added until it holds);
   +f (for example weak+f, RC+f): every vev has positive charge under one combination f of the broken charges, and
           f(H_u(121) H_d) > 0 for all H_d: W = 0 on A and the Higgs mass vanish at every order;
   weak    only the second half of R;   none    no condition on F.
@@ -100,6 +102,38 @@ def deeper(e, on, kmax, done):
     return vc.least(out), dict(terms)
 
 
+def circuits(der, on, draws=20, seed=1):
+    """Minimal dependent sets of F equations, as (supports on, other supports). For generic coefficients the
+    equations have a common solution without zeros only if every k of them have terms whose ratios span at least
+    k dimensions; by Rado's theorem that is the rank of one random ratio combination for each equation."""
+    s, pos, eq, rng = set(on), {i: k for k, i in enumerate(on)}, [], np.random.default_rng(seed)
+    for i, sup in der.items():
+        rows = [(x, m) for x, m in sup if x <= s]
+        if i in s or not rows:
+            continue
+        v = np.zeros((len(rows), len(on)))
+        for r, (_, m) in enumerate(rows):
+            for a in m:
+                v[r, pos[a]] += 1
+        eq.append((v[1:] - v[0], {x for x, _ in rows}, {x for x, _ in sup} - {x for x, _ in rows}))
+    out = set()
+    if not eq:
+        return out, 0, 0
+    a = np.array([rng.normal(size=len(d)) @ d for d, _, _ in eq])
+    rank = np.linalg.matrix_rank(a)
+    for _ in range(draws if rank < len(a) else 0):
+        base = []
+        for k in rng.permutation(len(a)):
+            b = a[[*base, k]]
+            if np.linalg.matrix_rank(b) == len(b):
+                base.append(k)
+                continue
+            z = np.abs(np.linalg.svd(b.T)[2][-1]) > 1e-8
+            c = [x for x, t in zip([*base, k], z, strict=True) if t]
+            out.add((frozenset(x for j in c for x in eq[j][1]), frozenset(x for j in c for x in eq[j][2])))
+    return out, rank, len(a)
+
+
 def protect(p, e, d=0.02):
     """Rows for f in [-1, 1]^15 (two variables in [0, 1] each)."""
     f0, k = p.size, e.m.free.shape[1]
@@ -131,15 +165,18 @@ def main(mode="strict", kw=6, km=5, limit=100, need="", total=0, deep=0):
           "s", flush=True)
     mode, f = mode.replace("+f", ""), "+f" in mode
     p = vc.Program(mo, bad if mode == "strict" else [], e.tab, {})
-    if mode in ("R", "RC"):
+    if mode in ("R", "RC", "RK"):
         full = set()
         for k in range(3, kw + 1):
             full.update(frozenset(r) for r in mo.find((), k).tolist())
         for x in vc.least(full):
             p.add({i: 1 for i in x}, -np.inf, len(x) - 1)
-    if mode in ("R", "RC", "weak"):
-        p.cancel(der, mode == "RC")
-    if mode == "RC":                    # equations off the set <= D-flat moduli = |A| - 11
+    if mode in ("R", "RC", "RK", "weak"):
+        p.cancel(der, mode in ("RC", "RK"))
+    if mode == "RK":
+        for a, b in vc.two_circuits(der, vc.least(full), len(e.ids)):
+            p.add({p.sup_f[x]: 1 for x in a} | {p.sup_f[x]: -1 for x in b}, -np.inf, len(a) - 1)
+    if mode in ("RC", "RK"):                    # equations off the set <= D-flat moduli = |A| - 11
         p.add({y: 1 for y in p.eqs} | {i: -1 for i in range(p.n)}, -np.inf, -11)
     if f:
         protect(p, e)
@@ -167,6 +204,13 @@ def main(mode="strict", kw=6, km=5, limit=100, need="", total=0, deep=0):
         if not on:
             return
         rk = np.linalg.matrix_rank(q[on])
+        if mode == "RK":
+            cut, a, b = circuits(der, on)
+            print("   F equations", b, "independent", a, "cuts", len(cut), "A", on, flush=True)
+            for x, y in cut:
+                p.add({p.sup_f[z]: 1 for z in x} | {p.sup_f[z]: -1 for z in y - x}, -np.inf, len(x) - 1)
+            if cut:
+                continue
         if rk == 11 and int(deep):
             cut, terms = deeper(e, on, int(deep), kw)
             print("   deeper", terms, "cuts", len(cut), flush=True)

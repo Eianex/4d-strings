@@ -7,13 +7,13 @@ and F = 0 holds for the holomorphic s_i. The physical Yukawa coupling is
      y = g^3 |I s s'| / 4 pi^2 x exp(kappa^2 K / 2) / sqrt(K_Q K_u K_H).
 To first order the own term of s and s' is therefore zeta_ii x_i / 4 and not zeta_ii x_i / 2, as
 e6_s5c_joint has it. `scheme`: how x -> u is inverted and the factors are expanded; they differ at
-order |v|^4: "old" (s5c-joint, for comparison), "linear", "exp", "full".
+order |v|^4: "old" (s5c-joint, for comparison), "own" (the same with the own term corrected),
+"linear", "exp", "full".
 Data: data/s5c_point3_zeta.json (from s5c_point3_zeta.py) and the W, I of e6_s5c_joint.json.
 Charges are read from e6_v21_fields.json. No function of the e6 scripts is used.
 Run: python FILE [--save]
 """
 
-import itertools
 import json
 import math
 import sys
@@ -62,7 +62,7 @@ class Point:
     # -------------------------------------------------------- moments -> holomorphic fields
     def logs(self, x, scheme):
         """ln |s_i| from the moments x_i."""
-        if scheme == "old":                 # s5c-joint: F and D in the same fields, factors later
+        if scheme in ("old", "own"):        # s5c-joint: F and D in the same fields, factors later
             return np.log(x) / 2
         a = self.half @ x
         if scheme == "linear":
@@ -83,7 +83,7 @@ class Point:
         zm = sum(self.zm.values())
         own = self.zz if scheme == "old" else self.half
         first = (self.k2 * x.sum() - zm @ x - (own[a] + own[b]) @ x) / 2
-        if scheme in ("old", "linear"):
+        if scheme in ("old", "own", "linear"):
             return math.log(max(1 + first, 1e-3)), first
         if scheme == "exp":
             return first, first
@@ -118,8 +118,9 @@ class Point:
         r = math.exp(ls[at[10]] + ls[at[27]] - ls[at[20]] - ls[at[40]])
         return {k: r * self.i[k] / self.i["t"] for k in WIN}
 
-    def best(self, scheme, delta=None, seeds=8, start=(), cap=None, fmax=None):
-        """Largest corrected y_t with F = D = 0, vevs below the cap, windows, |delta| < limit."""
+    def best(self, scheme, delta=None, seeds=8, start=(), cap=None, fmax=None, least=False):
+        """Largest corrected y_t with F = D = 0, vevs below the cap, windows, |delta| < limit;
+        least: smallest |delta| instead."""
         n, cap = self.n, cap or self.cap
         rng, found = np.random.default_rng(8), []
         box = [(math.log(LOW), math.log(cap))] * n + [(None, None)] * n
@@ -136,10 +137,14 @@ class Point:
                                 2 * PI * rng.random(n)])
         for y in starts:
             y = np.clip(y, lo + 1e-9, hi - 1e-9)
-            y = least_squares(self.residual, y, args=(scheme,), bounds=(lo, hi), max_nfev=150).x
+            y = least_squares(self.residual, y, args=(scheme,), bounds=(lo, hi), max_nfev=60).x
+            nf, keep = len(self.c), [i for i, k in enumerate(self.eq) if k not in (5, 28)]
+            dq, sq, _ = np.linalg.svd(self.q.T, full_matrices=False)
+            u = np.zeros((2 * nf + len(self.xi), 2 * len(keep) + (r := int((sq > 1e-9).sum()))))
+            for a, i in enumerate(keep):                     # F of 5 and 28 follow from the others
+                u[i, 2 * a] = u[nf + i, 2 * a + 1] = 1
+            u[2 * nf:, 2 * len(keep):] = dq[:, :r]
             for _ in range(2):
-                u, sv, _ = np.linalg.svd(self.jac(y, scheme), full_matrices=False)
-                u = u[:, sv > .02 * sv[0] / 3]
                 con = [{"type": "eq", "fun": lambda z, u=u: u.T @ self.residual(z, scheme),
                         "jac": lambda z, u=u: u.T @ self.jac(z, scheme)}]
                 for k, (a, b) in WIN.items():
@@ -150,9 +155,10 @@ class Point:
                 if delta:
                     con.append({"type": "ineq", "fun": lambda z: delta - abs(
                         self.yukawa(z, scheme)[2])})
-                m = minimize(lambda z: -math.log(self.yukawa(z, scheme)[1]), y, bounds=box,
+                m = minimize((lambda z: self.yukawa(z, scheme)[2]**2) if least else (
+                    lambda z: -math.log(self.yukawa(z, scheme)[1])), y, bounds=box,
                              method="SLSQP", constraints=con,
-                             options={"maxiter": 300, "ftol": 1e-9})
+                             options={"maxiter": 200, "ftol": 1e-8})
                 y = m.x
             r = self.residual(y, scheme)
             nf = 2 * len(self.c)
@@ -161,6 +167,36 @@ class Point:
             t = self.ratios(y, scheme)
             if f.max() < (fmax or 5e-3) and d < 1e-6 and all(
                     a * .999 < t[k] < b * 1.001 for k, (a, b) in WIN.items()) and (
-                        not delta or abs(self.yukawa(y, scheme)[2]) < delta + 1e-6):
+                        not delta or abs(self.yukawa(y, scheme)[2]) < delta + 1e-3):
                 found.append((self.yukawa(y, scheme)[1], y, float(f.max()), float(d)))
-        return sorted(found, key=lambda z: -z[0])
+        return sorted(found, key=lambda z: abs(self.yukawa(z[1], scheme)[2]) if least else -z[0])
+
+
+def main(save):
+    """Points 3, 2, 1 of s5c-joint: largest y_t, and with |delta| < 0.5, in every scheme."""
+    zeta = json.loads((DATA / "s5c_point3_zeta.json").read_text())
+    out = {}
+    for k in (3, 2, 1):
+        row = JOINT[f"candidate {k}"]
+        p = Point(zeta[f"zeta / kappa^2 at point {k}"], row, 1.35)
+        old = row["verdict"]
+        y = np.r_[np.log(old["vevs"]), old["phases"]]
+        rows = {"vevs of s5c-joint": {s: p.yukawa(y, s) for s in ("old", "own")}}
+        for s in ("old", "own", "linear", "exp"):
+            free = p.best(s, None, seeds=5, start=(y,))
+            low = p.best(s, None, seeds=3, least=True)
+            held = p.best(s, .5, seeds=4, start=[low[0][1]]) if low else []
+            rows[s] = {n: b and {"y_t with metric 1, y_t, delta": p.yukawa(b[0][1], s), **p.ratios(
+                b[0][1], s), "worst F": b[0][2], "vevs": np.exp(b[0][1][:p.n]).round(4).tolist()}
+                       for n, b in (("largest y_t", free), ("least |delta|", low),
+                                    ("largest y_t, |delta| < 0.5", held))}
+            print(k, s, {n: b and np.round(b["y_t with metric 1, y_t, delta"], 3).tolist()
+                         for n, b in rows[s].items()}, flush=True)
+        out[f"point {k}"] = rows
+    if save:
+        text = json.dumps(out, default=float, indent=1)
+        (DATA / "s5c_point3_vacuum.json").write_text(text + "\n")
+
+
+if __name__ == "__main__":
+    main("--save" in sys.argv)

@@ -11,6 +11,9 @@ phases to fix. Planes 1 and 3 share the momenta of D4, and the torus modulus is 
 e6_s5c_kahler has fbar at 1 and f at infinity, x = y / (y - 1). The finite part changes by pi for
 each of the two poles (|x|^(2a) = |y|^(2a) |1 - y|^(-2a) meets y^-2 / ybar), so
      zeta_ss / kappa^2 = 2 + C_x / pi = C_y / pi,   C_y = 2 x (part Re y < 1/2), by y -> 1 - y.
+theta^3 (sector=3, the field 40): planes 1 and 3 turn by pi (k = 1/2) and plane 2 does not. The D4
+ground state is a doublet; a momentum of D4 has a diagonal element, 1, only in one of its three
+sublattices sqrt(2) Z^4 (at z = 0 their sum is F_(1/2)^2). w permutes the three, so any will do.
 Only raw data is taken from the caches: the lattice N, its frame, and the point z.
 Run: python FILE TORUS.pkl
 """
@@ -67,7 +70,8 @@ def planes():
 
 
 class Self:
-    def __init__(self, torus):
+    def __init__(self, torus, sector=1):
+        self.sector = sector
         self.left = np.array(torus.left)                    # basis of N, orthonormal frame
         l3 = np.array([[1, 0, 1, 0], [1, 0, 0, 1.]])        # ker(w + 1), as in the caches
         self.a3 = np.linalg.cholesky(l3 @ CARTAN @ l3.T)
@@ -84,7 +88,11 @@ class Self:
         g1 = self.p1 @ CARTAN @ self.p1.T
         full = g8 @ g8.T
         full[8:, 8:] += g1
-        n = short((full + full.T) / 2, bound)
+        up = np.eye(12)
+        if self.sector == 3:                                # four orthogonal roots of D4
+            up[8:, 8:] = [[1, 0, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1], [1, 2, 1, 1]]
+        full = up @ full @ up.T
+        n = short((full + full.T) / 2, bound) @ up
         y = n @ g8
         self.states = np.c_[(y[:, :8]**2).sum(1), (y[:, 8:]**2).sum(1),
                             np.einsum("ni,ij,nj->n", n[:, 8:], g1, n[:, 8:])]
@@ -95,10 +103,14 @@ class Self:
 
     def sums(self, y):
         (t2, f2), (t3, f3), (t6, f6) = (nome(k, y) for k in (1 / 2, 1 / 3, 1 / 6))
+        if self.sector == 3:
+            t6, f3, f6 = t2, f2, 1.
         s, out, q = self.states, np.zeros(y.shape, complex), 1j * PI / 2
         for i in np.ndindex(y.shape):
             out[i] = np.exp(q * t2[i] * s[:, 0] + (q * t2[i]).conjugate() * s[:, 1]
                             + (q * t6[i]).conjugate() * s[:, 2]).sum()
+            if self.sector == 3:
+                continue
             out[i] *= np.exp((q * t3[i]).conjugate() * self.a2[0]) @ self.a2[1]
         return out, f2, f3, f6
 
@@ -106,7 +118,8 @@ class Self:
         out, f2, f3, f6 = self.sums(np.asarray(y, complex))
         return -out / (y**2 * (1 - y)**2 * f2**4 * (y * (1 - y) * f2 * f3 * f6).conj())
 
-    def value(self, n=(14, 32), cuts=(-2.6, -1.7, -.9, 0., .69314718, 1.5, 4., 7.), fit=(4.5, 8., 16)):
+    def value(self, n=(14, 32), cuts=(-2.6, -1.7, -.9, 0., .69314718, 1.5, 4., 7.),
+              fit=(4.5, 8., 16)):
         """(C_y, misfit of the tail with the pole at -1, exponents). y = exp(-t + i phi)."""
         gx, gw = np.polynomial.legendre.leggauss(n[0])
         hx, hw = np.polynomial.legendre.leggauss(n[1])
@@ -140,20 +153,20 @@ class Self:
 
 def main(path):
     torus = pickle.loads(Path(path).read_bytes())
-    s = Self(torus)
     row = json.loads((DATA / "e6_s5c_joint.json").read_text())["candidate 3"]
     z = np.array(row["z"][0]) + 1j * np.array(row["z"][1])
-    s.at(0 * z, 12.)
-    y = np.array([.1 + .2j, -.4 + .3j, .5 + .5j, .3 - .7j])
-    out, f2, f3, f6 = s.sums(y)
-    n = short(s.left @ s.left.T, 16.)
-    left = [np.exp(1j * PI / 2 * t * ((n @ s.left)**2).sum(1)).sum() for t in nome(.5, y)[0]]
-    print("z = 0, sum over A2 + D4 against F F F: largest difference", abs(
-        out / left / (f2 * f3 * f6).conj() - 1).max())
-    for t in (.4, .8, 1.):
-        c, miss, e = s.at(t * z, 11.).value()
-        print(f"t = {t}: zeta_ss / kappa^2 = {c / PI:.4f}, tail misfit {miss:.1e}, exponents", e,
-              flush=True)
+    for sector in (1, 3):
+        s = Self(torus, sector).at(0 * z, 12.)
+        y = np.array([.1 + .2j, -.4 + .3j, .5 + .5j, .3 - .7j])
+        out, f2, f3, f6 = s.sums(y)
+        n = short(s.left @ s.left.T, 16.)
+        left = [np.exp(1j * PI / 2 * t * ((n @ s.left)**2).sum(1)).sum() for t in nome(.5, y)[0]]
+        print(f"theta^{sector}, z = 0, right-moving sum: largest difference", abs(
+            out / left / (f2 * f3 * f6).conj() - 1).max())
+        for t in (.4, .8, 1.):
+            c, miss, e = s.at(t * z, 11.).value()
+            print(f"t = {t}: zeta_ss / kappa^2 = {c / PI:.4f}, tail misfit {miss:.1e}, exponents",
+                  e, flush=True)
 
 
 if __name__ == "__main__":

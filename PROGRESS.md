@@ -4,6 +4,41 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 24 de diciembre de 2026 (sexta entrada) · Frente B: 78 modelos supersimétricos con tres familias y cargas normales, y un top que se une al Higgs con la misma fuerza que el color
+
+**La idea.** Trece trabajos terminados. Los dos giros a la vez, uno de orden 6 y otro de orden 3, eran la pista buena. Los hemos probado en un espacio interno nuevo, hemos calculado la fuerza real del top en los modelos que ya teníamos y hemos corregido una frase nuestra que era falsa.
+
+**Qué salió.**
+- **78 modelos con lo que pedíamos de entrada (R6520 a R6526, R6590 a R6593).** Tienen supersimetría, tres familias exactas, cargas eléctricas enteras a cualquier masa y la hipercarga con el peso correcto (5/3). Salen de una muestra de 8448. Un segundo programa, escrito aparte, da los mismos campos en los 78, sin una sola diferencia. *Comprobado con código, dos programas independientes.*
+
+| | contenido 28, el más interesante | A6, el favorito de ayer |
+|---|---|---|
+| partículas con carga eléctrica fraccionaria | **ninguna** | 37 pares |
+| quarks Q y u de más | **ninguno** | ninguno |
+| otros pares de más | 9 d, 8 L, 7 e, un sextete de color | 4 d, 7 L, 5 e |
+| tripletes débiles | 1 | 1 |
+| acoplos del top sin encender campos | uno solo | dos |
+| vacío que deje solo el Modelo Estándar | sin mostrar | sí en parte: falta F = 0 |
+
+  *En 44 de los 78 una parte del Modelo Estándar está todavía dentro de un grupo mayor. En el 28 no.*
+- **El top vale lo mismo que la fuerza fuerte (R6560 a R6563).** En A6 y sus vecinos, la fuerza con la que el top se une al Higgs sale exactamente igual a la del color en la escala de la cuerda. No hay ningún tamaño ni forma interna que ajustar. *Fórmula deducida; la lista de acoplos, comprobada con código, todo de un mismo autor.* Eso da un top de 188 a 214 GeV si todo el Higgs ligero fuera del tipo que le da masa. El medido es 172,6, así que basta con que sea solo una parte. *Un lazo.* Es la primera vez que no nos falta top: sobra un poco.
+- **A8 cae por el charm (R6620 a R6624).** Era uno de los cuatro supervivientes. Sus seis acoplos obligan a que el charm se una al Higgs al menos la mitad de fuerte que el top. En la naturaleza es unas 270 veces menos. *La cota es una demostración para los acoplos sin campos encendidos. Que los demás no lo arreglen es un argumento de tamaños.*
+- **Las fuerzas se ajustan, no se predicen (R6572, R6580 a R6585, R6309).** En A6 hay que elegir dos masas para acertar dos datos. La corrección de toda la torre de estados pesados cabe ahora en una fórmula cerrada y casi no mueve nada: 0,04 en 1/α. *La fórmula descansa en dos hechos comprobados solo con números.* Con masas dictadas por un solo número, falla por 3,5 o más.
+- **Los 45 modelos sin supersimetría no tienen vacío cerca de su punto de partida (R6280 a R6286).** En todos hay una dirección en la que la energía baja sin freno. *En 5 las masas están calculadas; en las otras 40, estimadas.* No excluye vacíos lejanos.
+- **Dos puertas que se cierran.** Ninguno de los 23 parientes de S5c que quedaban ha dado un candidato, ni pidiendo solo que el protón dure bastante (R6217 a R6221; seis siguen sin decidir). Y los pesos de las partículas sobrantes de la órbita 0 no salen con los campos examinados (R6400 a R6405).
+
+**Correcciones nuestras.**
+- **La clase rígida sí tiene tres familias con supersimetría.** Dijimos que no. El recuento usaba 14 de las 22 cargas que hay en 21 de las 46 redes. Con las 22 aparecen al menos tres modelos correctos, y un segundo programa los confirma (R6680 a R6682). *Comprobado con código.* Los recuentos R6187 y R6452 valen con sus condiciones; lo falso era leerlos como un «no hay».
+- **Los octetes forzados (R6173).** La regla solo vale con un giro. Con dos puede fallar, y por eso los modelos nuevos no los llevan (R6420 a R6423). *Demostrado a mano y contado en 119 casos.*
+- **SU(4).** Repetidas las cuentas sin el factor de más: la energía baja con pendiente −2,3, no −5,35. Sigue sin vacío cerca. El veredicto que estaba en suspenso queda resuelto.
+- **Un recuento con repetidos (R6443).** Las «40 794 lecturas» incluían copias. En la clase entera hay 64 917 distintas y la regla se cumple en todas. Sigue sin demostración.
+
+**Qué significa.** Teníamos modelos con tres familias y siempre un precio feo: una paridad rota, cargas a medias o quarks de más. El contenido 28 no paga ninguno de esos. Pero está en el punto en el que estaba A6 hace un día: el contenido es bueno y el vacío no está mostrado.
+
+**Qué viene.** En el 28, encender campos sin gastar energía, dar masa a los nueve pares de quarks d y dejar ligero el Higgs que se une al top. En A6, ver qué parte del Higgs ligero da masa al top. Dos condiciones nuevas para ese vacío: tiene que romper la fuerza oculta SU(2), porque si no rompe la carga eléctrica (R6611, *argumento de un solo autor, pendiente de revisar*), y dejar al menos tres tripletes fraccionarios sin masa directa.
+
+**Registro:** R6217 a R6221, R6280 a R6286, R6306 a R6309, R6400 a R6405, R6420 a R6423, R6520 a R6526, R6560 a R6564, R6570 a R6576, R6580 a R6585, R6590 a R6593, R6610 a R6615, R6620 a R6624 y R6680 a R6682; cambiados R6173, R6187, R6188, R6231, R6232, R6443, R6451, R6452, R6474, R6475 y R6502 a R6504. R6233 y R6235 no se usan: los sustituyen R6284 y R6281. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 112 a 121.
+
 ## 24 de diciembre de 2026 (quinta entrada) · Frente B: S5c cae por un factor 2 nuestro, y aparece un modelo con tres familias y supersimetría que toma el relevo
 
 **La idea.** Nueve trabajos terminados. Tres revisan S5c hasta el fondo, uno busca entre sus parientes, tres estudian la clase rígida (la que no tiene forma interna que ajustar) y dos prueban una idea nueva: dividir el modelo por un segundo giro de orden 3.
@@ -33,12 +68,12 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 - **El precio son pares con carga eléctrica fraccionaria.** A fila 6 tiene 37. Las reglas permiten que 33 pesen con dos campos encendidos y los 37 con cuatro. *Permitido, no calculado.*
 - **El modelo SU(4) no es estable en su punto de partida (R6230 a R6234).** La primera corrección cuántica da masa al cuadrado negativa a partículas con color y con carga eléctrica. *Comprobado con código.* Dijimos además que no hay vacío cerca, pero **eso está en suspenso** por un error del programa (abajo).
 - **Las fuerzas no salen predichas en ninguno de los 45 modelos rígidos (R6266 a R6271).** Tres son imposibles, tres piden escalares ligeros y 39 se pueden ajustar eligiendo al menos dos masas para acertar dos datos. Con un solo número libre fallan los 45, por 11 o más. *Comprobado con código.*
-- **Los otros niveles de la clase rígida también están vacíos con supersimetría (R6450 a R6454).** *Comprobado con código en las 81 974 clases, con la reserva de abajo.*
+- **Los otros niveles de la clase rígida también están vacíos con supersimetría (R6450 a R6454).** *Comprobado con código en las 81 974 clases, con la reserva de abajo.* (*Corregido el 24 de diciembre (sexta entrada):* el recuento usa 14 de las 22 cargas en 21 redes; ahí no es un «no hay».)
 
 **Correcciones nuestras.**
 - **S5c.** El factor 2 está corregido en los programas. Los datos guardados llevan un aviso.
 - **SU(4).** Una función llevaba un factor i de más y borraba parte de la masa de algunos escalares. Ni el singlete cargado de −73,4 ni los taquiones con color dependen de ella. Hasta que se recalcule, no registramos ni el cierre del modelo ni la regla que daba el signo de las masas.
-- **Clase rígida.** En 21 de las 46 redes hay ocho direcciones de carga que no recorrimos. Ahí el «no hay tres familias» es más débil de lo que decíamos.
+- **Clase rígida.** En 21 de las 46 redes hay ocho direcciones de carga que no recorrimos. Ahí el «no hay tres familias» es más débil de lo que decíamos. (*Corregido el 24 de diciembre (sexta entrada):* es falso; ahí hay al menos tres modelos.)
 - **Nueve de los 45 modelos** tienen un par de sextetos de color que contamos como pares de quarks d. El total no cambia.
 - **Masas de los sobrantes.** Los valores 16, 12 y 172 de un borrador estaban mal. Los buenos son 294, 229 y 249, y la conclusión es la misma.
 
@@ -65,7 +100,7 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 | con un orden de masas razonable y todos los pares de más pesados | **45** |
 
 - **El mejor tiene solo 14 pares de partículas de más (R6263).** El candidato de SU(4) tenía 38. Aquí el color es SU(3) por separado, sin un grupo mayor alrededor. Su defecto es que up y charm salen parecidos. *Comprobado con código; no sabemos si es estable.*
-- **Las familias completas siguen saliendo en número par (R6440 a R6444).** En los modelos supersimétricos de esta clase no hay ninguna excepción, y no está demostrado. Sí es falso que el número de quarks Q sea siempre par: hay casos con 1, 3 y 5, todos con una hipercarga que no es consistente por sí sola. *Comprobado con código.*
+- **Las familias completas siguen saliendo en número par (R6440 a R6444).** En los modelos supersimétricos de esta clase no hay ninguna excepción, y no está demostrado. (*Corregido el 24 de diciembre (sexta entrada):* vale contando solo 14 cargas; con las 22 hay modelos con tres.) Sí es falso que el número de quarks Q sea siempre par: hay casos con 1, 3 y 5, todos con una hipercarga que no es consistente por sí sola. *Comprobado con código.*
 - **Dividir entre tres no basta (R6360 a R6366).** Hay un modelo supersimétrico con tres familias exactas, pero dentro de un SU(5) que nada rompe. En once formas internas nuevas, con 723 clases, tampoco sale fuera de SU(5). *Comprobado contando vectores en las 723 y con el motor exacto en 60. Cinco de las once no se repitieron con la versión final del programa.*
 
 **Correcciones nuestras.**
@@ -84,7 +119,7 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 **La idea.** Cinco trabajos terminados. Dos buscan modelos en sitios nuevos, uno mira por qué fallan los de tres familias que ya había, uno pregunta qué puede fijar la intensidad de la cuerda y el último repasa una cuenta nuestra.
 
 **Qué salió.**
-- **La clase rígida no tiene un modelo supersimétrico útil (R6186 a R6189).** Es la clase en la que el espacio interno no se puede deformar. La hemos recorrido entera: 46 redes y 81 974 modelos. Fuera de grupos mayores, el número de familias completas sale siempre par. Hay 78 casos con tres familias, encerrados en un SU(5) o mayor que nada puede romper. *Comprobado con código; por qué es par no lo sabemos.*
+- **La clase rígida no tiene un modelo supersimétrico útil (R6186 a R6189).** (*Corregido el 24 de diciembre (sexta entrada):* esta frase es falsa. Faltaban ocho cargas en 21 redes, y ahí hay al menos tres modelos con tres familias, R6680.) Es la clase en la que el espacio interno no se puede deformar. La hemos recorrido entera: 46 redes y 81 974 modelos. Fuera de grupos mayores, el número de familias completas sale siempre par. Hay 78 casos con tres familias, encerrados en un SU(5) o mayor que nada puede romper. *Comprobado con código; por qué es par no lo sabemos.*
 - **Sin supersimetría sí hay un candidato (R6250, R6251).** Tiene tres familias, ningún taquión y ningún módulo del espacio interno que ajustar. La fuerza de color va dentro de un SU(4). Por cargas puede romperse justo al Modelo Estándar. *Comprobado con código en el orden más bajo. No sabemos si es estable.*
 - **Los giros 6A que intercambian dos bloques no son una clase aparte (R6320 a R6329).** Son un trozo de la anterior escrito de otra forma. Dan un modelo con seis familias. El único con tres no tiene supersimetría y lleva 20 taquiones, así que se cae. *Comprobado con código; los casos de orden 3 llevan menos comprobaciones.*
 - **Los tres modelos de familias en las redes de dot tropiezan (R6430 a R6439).**
@@ -155,7 +190,7 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 | las otras tres | 3,1–4,1 | 2,04 | nada |
 
 **Dos resultados más.**
-- **Por qué nos sobran octetes (R6173).** Los obliga el giro de 180° que usamos. Hay otro giro de orden 6, llamado Z6-I, que no los obliga. *Deducido, para una parte del espectro.*
+- **Por qué nos sobran octetes (R6173).** Los obliga el giro de 180° que usamos. (*Corregido el 24 de diciembre (sexta entrada):* solo si el modelo tiene un único giro.) Hay otro giro de orden 6, llamado Z6-I, que no los obliga. *Deducido, para una parte del espectro.*
 - **P2 sigue fuera (R6174).** El empujón que lo tira está ahora calculado con la cuerda, no solo con teoría de campos. *Comprobado con código.* De paso vimos que unas masas del 2532 (R6124) usaron puntos de cálculo mal elegidos: hay que repetirlas.
 
 **Qué significa.** S5c sigue vivo por la regla que pusimos, pero en un rincón. Un rincón que funciona no es una predicción.

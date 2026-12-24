@@ -159,8 +159,8 @@ def scan(name):
             full = np.prod([abs(1 - t) for t in full if abs(1 - t) > 1e-6])
             in_i = np.abs(x @ th - x).max(1) < 1e-6
             stat[f"rank {len(inv)}"] += 1
-            stat[f"type: rank {len(inv)}, det {round(det)}, D_1^2 = {round(full / det)}, roots {len(x)}, "
-                 f"{in_i.sum()} fixed, norm 1 charges {len(one)}"] += 1
+            stat[f"type: rank {len(inv)}, det {round(det)}, D_1^2 = {round(full / det)}, "
+                 f"roots {len(x)}, {in_i.sum()} fixed, norm 1 charges {len(one)}"] += 1
             ok = frame(one, f, g)
             stat[f"rank {len(inv)} with colour, weak and F"] += ok
             if ok and f"example, rank {len(inv)}" not in stat:

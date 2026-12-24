@@ -155,7 +155,7 @@ class Lattice:
                            [half] * 3 + [Fr(1, 3), Fr(1, 6)], ang, v)
 
     def engine(self, orb, spec):
-        """{sector: left-handed fermions by charge (72 x.b_i)}, sectors theta^k and theta^-k added."""
+        """{sector: left-handed fermions by charge 72 x.b_i}; theta^k and theta^-k added."""
         m = np.round(self.i @ np.linalg.pinv(np.array(orb.I.basis.tolist(), float))).astype(int)
         out = {k: Counter() for k in range(4)}
         for k, st in spec.items():

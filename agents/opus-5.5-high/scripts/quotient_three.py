@@ -17,7 +17,8 @@ N = I^perp. An order-3 shift T_s, 3 s in Gamma, commutes with theta iff (1 - the
 `engine`    selected quotients against the exact modular engine, charge by charge.
 Needs e6_next_class.py, e6_z6i_index.py, e6_z6i_scan.py, e6_z6i_models.py, verify_z6i_hamiltonian.py
 and e6_next_class.json of origin/opus-5.5-high/z6i-class (ec10fb81), in the directory EXTRA.
-Run: PYTHONPATH="EXTRA;src;agents/opus-5.5-high/scripts" python FILE MODE EXTRA [SECONDS per case]
+Run: PYTHONPATH="EXTRA;src;agents/opus-5.5-high/scripts" python FILE MODE EXTRA [N]
+(N: quotients per case for `thirds`, seconds of search for `model`)
 """
 
 import json
@@ -343,13 +344,13 @@ def thirds():
     theta^3. Classes of `parents` divided by random order-3 shifts; readings with only families."""
     import e6_z6i_index as zi
     import e6_z6i_scan as sc
-    rng, limit, out = np.random.default_rng(11), float(sys.argv[3]), {}
+    rng, limit, out = np.random.default_rng(11), int(sys.argv[3]), {}
     for case in "AB":
-        sp, t0, stat = sc.space(case), time.time(), Counter()
+        sp, stat = sc.space(case), Counter()
         lat = sc.Lattice(sp, np.zeros(14, int), 2)
         h3 = [-2 * x @ sp.b / 3 for x, _ in sc.three_parts(sp, sp.gens)]
         hs = [x + y for x in h3 for y in lat.two_parts()]
-        while time.time() - t0 < limit:
+        while stat["models"] < limit:
             par = Parent(case, hs[rng.integers(len(hs))])
             if not par.frames:
                 continue

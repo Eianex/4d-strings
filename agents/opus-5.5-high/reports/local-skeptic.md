@@ -38,7 +38,7 @@ Clasifica los desplazamientos h, calcula el índice de los cuatro sectores y lee
 * **Las dos hipótesis hacen falta.** Dentro de SU(5) la regla falla. Con exóticos netos y k_P par, Q + d no es múltiplo de 4 en 9 646 de 46 772 lecturas. El programa sabe ver fallos.
 * Con k = 0 y k_P impar solo salen N = 2 (72 lecturas) y N = 6 (38). Así que en esta clase el hueco que dejaba R6443 para tres familias está vacío, como ya decía `z6i-class`.
 * k es par en todas las lecturas sin exóticos.
-* **Las muestras no eran tan grandes como parecían.** `frames` repite lecturas: en las redes 0, 2 y 7 da 11 279 y solo 5 093 son distintas. No cambia ningún
+* **Las muestras no eran tan grandes como parecían.** `frames` repite lecturas: en las redes 0, 2 y 7 da 11 290 y solo 5 093 son distintas. No cambia ningún
   resultado, porque repetir no crea ni borra una excepción, pero «40 794 lecturas» cuenta duplicados.
 * **No tengo una prueba.** Una reformulación útil: la regla equivale a que Q + d sea múltiplo de 4 cuando la parte de Q + d que viene del sector sin torcer y θ² es par.
 

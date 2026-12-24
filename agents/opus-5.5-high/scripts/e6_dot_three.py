@@ -64,11 +64,12 @@ def frame(x, row):
     return e, roots, np.array(row["F"]) @ x.b @ x.ch
 
 
-def content(q, n, fr):
-    """Counter {(l1, l2, lw, 6 Y): number} of left-handed highest weights."""
+def content(q, n, fr, step=6):
+    """Counter {(l1, l2, lw, 6 Y): number} of left-handed highest weights. step = 6: F.q is an
+    integer; step = 1: 6 F.q is an integer."""
     a, b, w, f = fr
     lab = [np.round(q @ t).astype(int) for t in (a, b, w)]
-    y = 6 * np.round(q @ f).astype(int) - 4 * lab[0] - 2 * lab[1] - 3 * lab[2]
+    y = np.round(6 / step * (q @ f)).astype(int) * step - 4 * lab[0] - 2 * lab[1] - 3 * lab[2]
     wt = Counter()
     for t, m in zip(zip(*lab, y, strict=True), n, strict=True):
         wt[tuple(map(int, t))] += m

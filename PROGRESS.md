@@ -4,6 +4,81 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 24 de diciembre de 2026 (primera entrada) · Frente B: S5c tiene vacíos de verdad con los acoplos calculados, y las fuerzas pasan nuestro límite solo en un rincón
+
+**La idea.** S5c era el mejor candidato, pero su vacío dependía de seis números que sorteábamos. Esta vez los hemos calculado. Antes escribimos cuándo lo abandonaríamos: si no había un sitio donde quedarse quieto, o si a la hipercarga le faltaban más de 2 unidades.
+
+**Qué salió.**
+- **Los números se pueden calcular, y una simetría fija sus signos (R6169).** Los 18 acoplos son en realidad tres funciones. *Comprobado con código, con dos métodos.*
+- **El vacío existe (R6170).** El espacio interno tiene que cumplir dos condiciones. Las hemos resuelto en ocho formas distintas, sin partículas peligrosamente ligeras. *Comprobado con código. No es exacto: vale hasta términos muy pequeños.*
+- **Las fuerzas pasan por poco (R6171).** Si las partículas sobrantes pesan todas lo mismo, el fallo es de 2,3 a 4,1. Si cada una puede pesar hasta tres veces más o menos, tres de las ocho formas bajan de 2. *Comprobado con código; la masa de esas partículas no está calculada.*
+- **El top sale mal (R6172).** Queda nueve veces débil, y el charm demasiado cerca de él. *Comprobado con código, al primer orden.*
+- **Otro programa independiente da los mismos recuentos (R6300 a R6305).** También aclara un punto: que no haya un vacío perfecto depende de 387 números muy pequeños que nadie ha calculado.
+
+| forma del espacio interno | fallo con masas iguales | mejor caso | parte de las combinaciones que pasa |
+|---|---:|---:|---:|
+| la mejor | 2,3–2,5 | 1,3 | 8–21 % |
+| la segunda | 2,6–2,9 | 1,6 | hasta 5 % |
+| la tercera | 2,9–3,1 | 1,9 | casi nada |
+| las otras cinco | 3,1–4,1 | 2,04 | nada |
+
+**Dos resultados más.**
+- **Por qué nos sobran octetes (R6173).** Los obliga el giro de 180° que usamos. Hay otro giro de orden 6, llamado Z6-I, que no los obliga. *Deducido, para una parte del espectro.*
+- **P2 sigue fuera (R6174).** El empujón que lo tira está ahora calculado con la cuerda, no solo con teoría de campos. *Comprobado con código.* De paso vimos que unas masas del 2532 (R6124) usaron puntos de cálculo mal elegidos: hay que repetirlas.
+
+**Qué significa.** S5c sigue vivo por la regla que pusimos, pero en un rincón. Un rincón que funciona no es una predicción.
+
+**Qué viene.** Calcular cuánto pesan las partículas sobrantes de S5c. Si no caen en ese rincón, lo dejamos. En paralelo, buscar tres familias con el giro Z6-I.
+
+**Registro:** R6164 a R6176 y R6300 a R6305; cambiados R6151 y R6124. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 88 a 91. Informe: [los seis acoplos](agents/opus-5.5-high/reports/six-couplings.md).
+
+## 23 de diciembre de 2026 (décima entrada) · Frente B: la prueba ciega de S5c falla en las cuatro masas
+
+**La idea.** El tamaño del espacio interno que arreglaba la fuerza fuerte también daba bien el charm. Dijimos que faltaba una prueba de verdad: bottom, tau, strange y muon con ese mismo tamaño. Esta vez escribimos los números y el criterio de acierto antes de calcular.
+
+**Qué salió.**
+- **Fallan los cuatro (R6160).** En el candidato V, el bottom, el tau, el strange y el muon no reciben masa al orden calculado. *Deducido con reglas exactas.*
+- **En los otros dos puntos, V21 y V18, tampoco sale (R6161).** El bottom y el tau pesan entre 26 y 44 veces de más. *Comprobado con código. Son comparaciones: V21 no es un vacío y V18 se añadió después.*
+- **La aproximación tampoco vale ahí (R6162).** Hay un estado pesado, pero no lo bastante. Los términos que dejamos fuera cuentan tanto como los que sumamos. *La masa de ese estado está comprobada con código; el tamaño del efecto es un argumento físico.*
+- **Un error nuestro.** Dijimos que ese estado era neutro. Tiene color, como un quark.
+- **El charm no era una pista (R6163).** Habíamos mirado seis formas de agrandar el espacio. La probabilidad de que alguna acertara por azar es de alrededor de 0,7. *Estimación sencilla.*
+
+| | medido (sobre el top) | V | V21 | V18 |
+|---|---:|---:|---:|---:|
+| bottom | 0,015 | 0 | 0,44 | 0,66 |
+| tau | 0,024 | 0 | 0,62 | 0,68 |
+
+**Qué significa.** Retiramos el acierto del charm como señal a favor de S5c. El modelo sigue teniendo tres familias y las cargas correctas. Lo que se cae es esa forma de su espacio interno.
+
+**Qué viene.** Un balance de todos los candidatos: qué fallos son de cada modelo y cuáles vienen de la manera de construirlos. Con eso, elegir la siguiente clase.
+
+**Registro:** R6160 a R6163; corregido R6138. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), sección 87. Informe: [la prueba ciega](agents/opus-5.5-high/reports/down-leptons-s5c.md).
+
+## 23 de diciembre de 2026 (novena entrada) · Frente B: el ajuste de las fuerzas de S5c no sobrevive, y con él se queda en el aire el acierto del charm
+
+**La idea.** En la sexta entrada un solo tamaño del espacio interno arreglaba la fuerza fuerte y daba bien el quark charm. Aquella cuenta usaba las partículas ligeras de V, un punto de partida que no es un vacío. Ahora tenemos vacíos de verdad. Hemos repetido la cuenta con las partículas que dejan ellos.
+
+**Qué salió.**
+- **El ajuste desaparece (R6154).** Los vacíos dejan entre 4 y 6 parejas de partículas de más. Con ellas las fuerzas se hacen demasiado intensas antes de llegar a la escala de la cuerda. *Comprobado con código, a dos lazos.*
+- **El acierto del charm pierde su base.** No volverá a contar hasta que haya un vacío con pocas partículas de más.
+- **V18 queda descartado con ese tamaño (R6155).** La hipercarga falla por 3,1 unidades y habíamos puesto el límite en 2. *Argumento físico con números.*
+- **La segunda familia tiene un sitio, V12 (R6157).** Allí pesan el strange y el muon además del bottom y el tau. *Las reglas son exactas. Los tamaños salen de 5 a 13 veces grandes, con coeficientes al azar.*
+- **Tres familias completas no caben (R6158).** Hemos mirado los 268 millones de combinaciones que respetan el espejo. *Comprobado con código, hasta un orden fijado.*
+- **El protón vuelve a estar en peligro (R6159).** La fuerza oculta enciende una pareja de quarks ocultos que rompe la paridad de materia. *La regla es exacta; el tamaño es un argumento físico.*
+
+| | V | V20 | V18 | V12 |
+|---|---|---|---|---|
+| ¿es un vacío? | no | sí | sí | hasta orden 9 |
+| parejas de más | 0 | 4 | 5 | 6 |
+| ¿encajan las tres fuerzas? | sí | **no** | **no** | **no** |
+| familias de tipo down y leptones con masa | – | 0 | 1 | 2 |
+
+**Qué significa.** Es un paso atrás y conviene decirlo claro. La misma simetría que mantiene quieto el vacío impide que pesen las partículas de más. Cada familia que gana masa deja libre otra pareja.
+
+**Qué viene.** Decidir S5c: si alguna otra elección de campos encendidos da un vacío, deja pesar a las partículas de más y protege al protón. Si ninguna puede, se aparta.
+
+**Registro:** R6154 a R6159; corregido R6146; avisos en R6136 a R6139. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), sección 86. Informe: [V18 y V12](agents/opus-5.5-high/reports/vacuum-v18.md).
+
 ## 23 de diciembre de 2026 (octava entrada) · Frente B: el modelo P y sus dos parientes no se sostienen, y ya sabemos por qué
 
 **La idea.** El modelo P tenía un valle, pero quedaba por saber el signo de un empujón que reciben los campos con carga. Lo hemos fijado y hemos buscado parientes de P que lo aguanten. Dos parecían hacerlo, P2 y P3. Los hemos revisado con todos los campos y con la forma interna libre para moverse.
@@ -70,6 +145,8 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 |---|---:|---:|---:|
 | área que da α₃ = 0,118 | 4,6–5,5 | 22,6–29,5 | – |
 | charm / top a esa área | 0,43–0,29 | **0,005–0,0012** | **0,0028** |
+
+**Corrección (novena entrada).** El ajuste usa las partículas ligeras de V, que no es un vacío. Con las de los vacíos encontrados después no hay solución.
 
 **La cuenta.** Seis datos: tres fuerzas, el top, el Higgs y el charm. Cinco números ajustados. Queda una predicción, el charm, y acierta dentro de un factor 2,4.
 

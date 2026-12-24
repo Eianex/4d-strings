@@ -22557,7 +22557,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6653"]
-assumptions = ["samples, no proof"]
+assumptions = ["the condition that carries over to other classes is the presence of the (3, 2, -5/6) pair, not that F/2 is a root (R6930, R6934)", "samples, no proof"]
 evidence = ["agents/opus-5.5-high/scripts/z6ii_rest_scan.py", "agents/opus-5.5-high/scripts/z6ii_rest_pair.py", "agents/opus-5.5-high/data/z6ii_rest_scan_log.txt", "agents/opus-5.5-high/reports/local-z6ii-rest.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -22955,3 +22955,75 @@ date = "2026-12-24"
 depends_on = []
 assumptions = ["reduced Planck mass 2.435e18 GeV and g_st^2 = 4 kappa^2 / alpha'", "applies to masses obtained from vevs; masses fitted to the forces do not change"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6760_r7035_content_28_proton", "agents/opus-5.5-high/scripts/a2cubed_28_qqql.py", "agents/opus-5.5-high/scripts/a2cubed_28_qqql_terms.py", "agents/opus-5.5-high/scripts/a2cubed_28_qqql_checks.py", "agents/opus-5.5-high/data/a2cubed_28_qqql.json", "agents/opus-5.5-high/data/a2cubed_28_qqql_checks.json", "agents/opus-5.5-high/reports/a2cubed-28-qqql.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6930"
+title = "Exchanged-E6 classes Z6-I, Z2 x Z6-I and Z2 x Z6-II, N = 1 at levels (2, 2, 10/3), outside SU(5), without net exotics: an odd number of complete families always comes with a massless pair (3, 2, -5/6)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6443", "R6654"]
+assumptions = ["right twists Z6-I (charges in the invariant rank 14), Z2 x Z6-I and Z2 x Z6-II with exchanged E6 blocks", "26701 fresh readings after the rule was written, no exception; samples, no proof", "net content N (1, 1, 1, 1, 1) + k (0, -1, 1, -2, 1): k is even, the pair implies k = 0 mod 4, and for odd N it is absent exactly when k = 2 mod 4"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6930_r6935_odd_families", "agents/opus-5.5-high/scripts/odd_families_scan.py", "agents/opus-5.5-high/reports/local-odd-families.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6931"
+title = "If half of the hypercharge vector F is a root of the N = 4 quotient by a generator at rest on the right, its phase under the other generators is 0 or 1/2: with the rest of odd order the group contains SU(5), with Z6-II the pair (3, 2, -5/6) is forced in the untwisted sector, with Z6-I it is not"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6653"]
+assumptions = ["derived by hand"]
+evidence = ["agents/opus-5.5-high/scripts/odd_families_scan.py", "agents/opus-5.5-high/reports/local-odd-families.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6932"
+title = "Z2 x Z6-II with the exchange at rest: the parity of the number of families comes only from the sectors 1, eta^2 and eta^4, because every multiplicity in the odd sectors is 2"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6650"]
+assumptions = ["given the exact right-moving table", "seen in 10163 readings"]
+evidence = ["tests/test_odd_families.py::test_right_multiplicities_of_the_odd_sectors", "agents/opus-5.5-high/reports/local-odd-families.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6933"
+title = "If F/2 is not in the charge lattice, the centre of the weak SU(2) lies in the hidden torus; anomaly cancellation alone allows one complete family with such charges, so it cannot prove R6930"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6930"]
+assumptions = ["derived by hand; the example has one singlet of charge 2"]
+evidence = ["tests/test_odd_families.py::test_one_family_with_half_odd_doublets_is_anomaly_free", "tests/test_odd_families.py::test_odd_functional_is_the_weak_centre", "agents/opus-5.5-high/reports/local-odd-families.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6934"
+title = "Z2 x Z6-I with the exchange at rest on the right has N = 1 models at levels (2, 2, 10/3) outside SU(5) with exactly three complete families: six contents, all with a (3, 2, -5/6) pair, one of them with F/2 not a root"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6650"]
+assumptions = ["a sample of 3700 models, not a complete list", "two of the six contents checked with the exact engine; the other four only with the index and Green-Schwarz", "masses, D = 0, forces and Yukawa couplings are not computed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6930_r6935_odd_families", "agents/opus-5.5-high/data/odd_families_z6i.json", "agents/opus-5.5-high/scripts/odd_families_scan.py", "agents/opus-5.5-high/reports/local-odd-families.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6935"
+title = "R6930 fails in the known models with two order-3 generators: A6 and 76 of the 78 models of R6522 have three complete families and no massless (3, 2, -5/6) pair"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6522", "R6631", "R6930"]
+assumptions = ["read from stored spectra; that the Z3 x Z3 part is the cause is an idea, not a proof"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6930_r6935_odd_families", "agents/opus-5.5-high/data/a2cubed_check.jsonl", "agents/opus-5.5-high/reports/local-odd-families.md", "notes/e6-transposition-331.md"]

@@ -2902,14 +2902,18 @@ Informes: [`local-a2cubed-rank.md`](../agents/opus-5.5-high/reports/local-a2cube
 
 Informe: [`local-a2cubed-wide.md`](../agents/opus-5.5-high/reports/local-a2cubed-wide.md).
 
-## 138. R6650 a R6655 y R6880 a R6884: Z₂ × Z₆-II también da tres familias
+## 138. R6650 a R6655, R6880 a R6884 y R6930 a R6935: Z₂ × Z₆-II también da tres familias
 
 * La clase de R6423 con el intercambio en reposo tiene 18 contenidos de tres familias en una muestra de 22 000 modelos (R6651). En nueve hay Q uᶜ H_u cúbico (R6652).
 * Las familias impares solo aparecen cuando F/2 es raíz (489 de 489), y eso obliga a un par (3, 2, −5/6) (R6653, R6654).
 * Un programa aparte confirma nueve contenidos (R6880, R6881). El 3 conserva siempre un SU(2) oculto puro (R6883) y sus fuerzas se ajustan, no se predicen (R6884). El siguiente es el 16.
 * Son un buen ejemplo de que la regla cíclica de R6173 no se extiende: nivel 2, desplazamiento propio y ningún octete (R6655).
 
-Informes: [`local-z6ii-rest.md`](../agents/opus-5.5-high/reports/local-z6ii-rest.md) y [`local-z6ii-check.md`](../agents/opus-5.5-high/reports/local-z6ii-check.md).
+* **Regla más general (R6930, *numerical*, sin excepción en 26 701 lecturas nuevas).** Con N copias de una familia completa y k veces (0, −1, 1, −2, 1) en (Q, u, d, L, e), k es par y el par (3, 2, −5/6) obliga a k ≡ 0 mod 4. Con N impar, falta justo cuando k ≡ 2. Así que tres familias completas llevan siempre ese par en Z6-I, Z₂ × Z6-I y Z₂ × Z6-II. La condición buena es que el par exista, no que F/2 sea raíz.
+* **Falla con dos generadores de orden 3 (R6935):** A6 y 76 de los 78 modelos A₂³ tienen tres familias y no lo llevan. Si se quiere evitar ese par, ahí hay que buscar.
+* Z₂ × Z6-I con el intercambio en reposo da otros seis contenidos de tres familias, todos con el par (R6934). Las anomalías solas no pueden demostrar la regla (R6933).
+
+Informes: [`local-z6ii-rest.md`](../agents/opus-5.5-high/reports/local-z6ii-rest.md) y [`local-z6ii-check.md`](../agents/opus-5.5-high/reports/local-z6ii-check.md); la regla, en [`local-odd-families.md`](../agents/opus-5.5-high/reports/local-odd-families.md).
 
 ## 139. Correcciones de esta tanda
 

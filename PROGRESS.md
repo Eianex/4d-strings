@@ -6,7 +6,7 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 
 ## 24 de diciembre de 2026 (octava entrada) · Frente B: el 28 tiene un vacío aproximado que el protón descarta, y aparecen modelos donde el protón está protegido por una simetría exacta
 
-**La idea.** Doce trabajos terminados. La entrada anterior acababa con dos preguntas sobre el modelo favorito, el contenido 28: si tiene un vacío y si ese vacío deja vivir al protón. Hay respuesta a las dos, y la segunda nos ha llevado a otros modelos de la misma clase.
+**La idea.** Trece trabajos terminados. La entrada anterior acababa con dos preguntas sobre el modelo favorito, el contenido 28: si tiene un vacío y si ese vacío deja vivir al protón. Hay respuesta a las dos, y la segunda nos ha llevado a otros modelos de la misma clase.
 
 **El contenido 28.**
 - **Tiene un vacío aproximado (R6725).** Son 29 campos encendidos. Las fuerzas no los empujan y sus acoplos tampoco, contando todos los términos de hasta seis campos. Con los de siete, tres ecuaciones dejan de cumplirse. Solo sobreviven la hipercarga y el signo que protege al protón, y el Higgs ligero es justo el que se une al top. *Comprobado con código; los acoplos que no sabemos calcular se sortean, y sale en 40 de 40 sorteos.*
@@ -33,7 +33,7 @@ El precio del 51 es que los neutrinos no pueden tener masa del tipo de Majorana.
 **Otros resultados.**
 - **Una regla corta para las fuerzas (R6801, R6857).** Sin partículas extra de ciertos tipos, y sin fuerzas nuevas ligeras, fallan por 2,7 o más. *Deducida a un lazo.* Con una fuerza derecha ligera, varios modelos encajan con una sola masa elegida (R6858), así que no está probado que nada mejore al 28.
 - **La clase de los 78 es enorme (R6660 a R6666).** Unos 3·10⁹ modelos. En la parte vista, 91 contenidos con 18 pares de más o menos pasan los filtros; el que menos lleva tiene 11.
-- **Otra clase con tres familias, Z₂ × Z₆-II (R6650 a R6655, R6880 a R6884).** 18 contenidos en una muestra. *Nueve, confirmados con un segundo programa.*
+- **Otra clase con tres familias, Z₂ × Z₆-II (R6650 a R6655, R6880 a R6884).** 18 contenidos en una muestra. *Nueve, confirmados con un segundo programa.* Llevan siempre una pareja exótica, con color, fuerza débil y carga nueva a la vez. Parece obligado en tres clases (R6930, *sin excepción en 26 701 lecturas; no demostrado*) y no lo es donde hay dos giros de orden 3, como en el 28 y el 51 (R6935).
 
 **Correcciones nuestras.**
 - **La masa de las supercompañeras del 28.** Era unas 50 veces demasiado alta (R6744): contábamos la mayor de todas las combinaciones de familias, no la que afecta al protón.
@@ -45,7 +45,7 @@ El precio del 51 es que los neutrinos no pueden tener masa del tipo de Majorana.
 
 **Qué viene.** En el 51, primero las tres fuerzas, que son lo más barato y lo que puede hundirlo; después, que los acoplos no empujen. En el 28, buscar vacíos con una prueba rápida del protón dentro de la propia búsqueda.
 
-**Registro:** R6630 a R6633, R6650 a R6655, R6660 a R6666, R6720 a R6727, R6760 a R6766, R6780 a R6783, R6800 a R6805, R6810 a R6817, R6840 a R6845, R6854 a R6859, R6880 a R6884 y R7030 a R7035; cambiados R6421, R6520, R6526, R6543, R6674, R6693, R6694, R6695, R6740, R6742, R6744 y R6745. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 130 a 139.
+**Registro:** R6630 a R6633, R6650 a R6655, R6660 a R6666, R6720 a R6727, R6760 a R6766, R6780 a R6783, R6800 a R6805, R6810 a R6817, R6840 a R6845, R6854 a R6859, R6880 a R6884, R6930 a R6935 y R7030 a R7035; cambiados R6421, R6520, R6526, R6543, R6654, R6674, R6693, R6694, R6695, R6740, R6742, R6744 y R6745. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 130 a 139.
 
 ## 24 de diciembre de 2026 (séptima entrada) · Frente B: el modelo 28 es el nuevo favorito, y el protón le pone una condición dura
 

@@ -2398,3 +2398,21 @@ def test_r6760_r7035_content_28_proton():
     assert not any("D-flat | (3, 3, 3)" in k for k in count)
     s20 = _stored("a2cubed_28_rsym_vacua")["S20"]["draws"][0]
     assert s20["D relative"] < 1e-14 and max(s20["|v| min, max"]) < .3
+
+
+def test_r6930_r6935_odd_families():
+    """Three families with and without the (3, 2, -5/6) pair, read from the stored spectra."""
+    data = pathlib.Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+    pair = {"(1, 0, 1, 5)", "(0, 1, 1, -5)"}
+    models = json.loads((data / "odd_families_z6i.json").read_text())["models"]
+    assert [x["F/2 a root of the N = 4 quotient"] for x in models].count(False) == 1
+    for y in models:
+        n = {k: sum(v.values()) for k, v in y["by sector"].items()}
+        net = [n["Q"] - n.get("(1, 0, 1, -1)", 0), n["u"] - n.get("(0, 1, 0, 4)", 0)]
+        net += [n["d"] - n["(0, 1, 0, -2)"], n["L"] - n["(0, 0, 1, 3)"]]
+        net += [n["e"] - n.get("(0, 0, 0, -6)", 0)]
+        assert (len(models), net) == (6, [3] * 5)
+        assert all(n[x] == 1 for x in pair)
+    rows = [json.loads(x) for x in (data / "a2cubed_check.jsonl").read_text().splitlines()]
+    with_pair = {r["row"] for r in rows for y in r["models"] if pair & set(y["content"])}
+    assert (len(rows), with_pair) == (78, {57, 59})

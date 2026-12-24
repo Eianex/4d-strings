@@ -1,6 +1,6 @@
 # Contenido 28: ¿hay un conjunto de vevs bueno en todo?
 
-Tarea `a2cubed-28-joint`, opus-5.5-high (Opus 5.6), 24 de diciembre de 2026. IDs propuestos R7050–R7054. Los criterios se escribieron y subieron antes de buscar; están al final, sin cambios.
+Tarea `a2cubed-28-joint`, opus-5.5-high (Opus 5.6), 24 de diciembre de 2026. IDs propuestos R7050–R7056. Los criterios se escribieron y subieron antes de buscar; están al final, sin cambios.
 
 ## Resultado
 
@@ -20,6 +20,20 @@ Lo que queda claro:
    μ ausente hasta 7 vevs, ningún término de W hasta grado 7, D = 0 y F resoluble hasta 5 vevs. *Numerical: HiGHS termina con «Infeasible»; no es Lean.*
 3. **La búsqueda por conjuntos engaña.** Hay conjuntos que pasan o rozan once puntos con vevs que cumplen D = 0. Al resolver F = 0 en los 67 campos, el H_u ligero deja de ser el del top en los dos que probé.
 4. **Lo que funciona es andar por el espacio de vacíos.** A grado 8 quedan unas 40 direcciones reales planas. Moverse por ellas y resolver F = D = 0 en cada paso sube la nota mucho más que cambiar de conjunto.
+
+## Añadido: ¿qué simetría deja 23 campos a cero?
+
+**Ninguna. Y no hay protección a todo orden.** Los ceros son un efecto de cortar W en el grado 8. *Numerical: cuenta exacta con las etiquetas de todas las reglas de selección.*
+
+1. **La única simetría que queda es la paridad de materia.** El grupo de todas las etiquetas, dividido por las de los 44 campos encendidos, es Z₂. Los 23 campos a cero son pares, igual que W. No queda ninguna simetría R ni otra discreta que los distinga.
+2. **Los 23 admiten un término lineal con vevs de los 44.** Los órdenes van de 2 a 12 vevs. En 20 de ellos el término encontrado pasa también las reglas exactas; en los campos 20, 29 y 44 solo he comprobado etiquetas y momento.
+   Esos campos están a cero porque los 44 vevs cumplen sus ecuaciones F una a una, no porque algo lo prohíba.
+3. **Aquí está el motivo de la inestabilidad.** El primer término de W hecho solo con los 44 campos tiene grado 9, justo uno más que el corte. En el vacío resuelto a grado 7, el primero tiene grado 8.
+   El paseo elige campos cuya W es cero hasta donde miramos. Al subir un grado aparecen de golpe las ecuaciones de los campos encendidos. Eso también explica las 40 direcciones planas: buena parte son del corte.
+4. **¿Se puede resolver F = 0 a todo orden de todas formas? Abierto.** Sin simetría no está garantizado, pero hay tantas ecuaciones como incógnitas, y a grado 9 apareció otra solución cerca.
+   Una protección de verdad pide una R. `a2cubed-28-rsym` ya vio que ninguna R exacta con paridad deja masas y Yukawas de rango 3, y que las de un solo lado que probó dejan pares sin masa.
+
+**Consecuencia para el método:** antes de fiarse de un vacío hay que mirar el grado del primer término de W hecho con sus vevs. Si es K + 1, el vacío es un producto del corte. Programa: `a2cubed_28_joint_zeros.py`.
 
 ## Tabla
 
@@ -84,11 +98,12 @@ Son seis vacíos. `a2cubed-28-susybreak` halló μ de 10⁸ a 2·10¹⁰ con el 
 - **R7052** (numerical) *Lower bounds on total mass orders in content 28: e ≥ 14, d ≥ 24, e + d + L ≥ 59.*
 - **R7053** (heuristic) *Even with every pair at its lowest order and |v| = 0.3 the forces of content 28 miss by 0.55 at m_S = 1e9 GeV and 1.06 at 1e10 GeV.*
 - **R7054** (numerical) *The fine structure of content-28 vacua is not stable under the next degree of W: from degree 7 to 8 vevs move by 0.25, from 8 to 9 by 0.07.*
+- **R7055** (numerical) *No symmetry beyond matter parity keeps the 23 zero fields of the best content-28 vacuum at zero; each admits a linear term by labels, 20 of them by all exact rules.*
+- **R7056** (numerical) *The degree-7 and degree-8 vacua of content 28 are vacua of the truncation: the first superpotential term made of their vevs has degree 8 and 9.*
 
 ## Siguiente paso
 
-Buscar vacíos protegidos a todo orden, no a grado K: el mejor vacío de grado 8 tiene 44 campos encendidos y 23 a cero exacto. Hay que ver qué simetría deja esos 23 a cero, si prohíbe los términos F de grado 9 o más en las direcciones planas,
-y andar solo dentro de ese subespacio. Si ninguna simetría lo hace, las masas finas del 28 no se pueden predecir sin los coeficientes de verdad. Las fuerzas piden otra cosa: bajar a mano el sextete y el triplete débil, como en `local-units-rerun`.
+Pasear solo por conjuntos cuya W sea cero a todo orden (una R de un solo lado) o por vacíos que ya resuelvan un W no nulo, y mirar cuánto se mueven al subir el grado. Las fuerzas piden otra cosa: bajar a mano el sextete y el triplete débil, como en `local-units-rerun`.
 
 ## Cómo repetirlo
 

@@ -10,7 +10,6 @@ import sys
 import time
 from pathlib import Path
 
-import a2cubed_rank_tests as rt
 import numpy as np
 import wide_tests_bound as wb
 
@@ -24,6 +23,34 @@ def parse(c):
         k, n = x.split(":")
         out[tuple(int(v) for v in k.split(","))] = int(n)
     return out
+
+
+def text(kinds):
+    return " ".join(f"{','.join(map(str, k))}:{n}" for k, n in sorted(kinds.items()))
+
+
+def helper(kinds):
+    """Some type other than d, L, u, e: necessary for the forces when only the Standard Model vectors are light."""
+    return any(k not in {(0, 0, 1, -3), (1, 0, 0, 2), (1, 0, 0, -4), (0, 0, 0, 6)} for k in kinds)
+
+
+def bar(k):
+    return k[1], k[0], k[2], -k[3]
+
+
+def after_breaking(kinds, vec):
+    """Pairs left when every extra vector (types vec, both conjugates listed) eats a pair of its own type; None if one finds no pair.
+    The Higgs pair left out of the count can be the one that is eaten, but then a Higgs pair is missing: also None."""
+    out = dict(kinds)
+    for k, n in vec.items():
+        c = bar(k)
+        if c != k and c < k and c in vec:
+            continue
+        t = k if k in out else c
+        if out.get(t, 0) < n:
+            return None
+        out[t] -= n
+    return {k: n for k, n in out.items() if n}
 
 
 def reach(pairs, chosen):
@@ -71,8 +98,9 @@ def main(memo, *files):
     for name in files:
         for x in open(name, encoding="utf8"):
             r = json.loads(x)
-            if r["P"] <= 25 and any(not k.startswith(("0,0,1,-3", "1,0,0,2", "1,0,0,-4", "0,0,0,6")) for k in r["content"].split()):
-                best.setdefault(r["content"], [r["P"], 0])[1] += 1
+            left = after_breaking(parse(r["content"]), parse(r["extra"]))
+            if left is not None and sum(left.values()) <= 25 and helper(left):
+                best.setdefault(text(left), [sum(left.values()), 0])[1] += 1
     print(len(best), "contents", flush=True)
     for i, (c, _) in enumerate(sorted(best.items(), key=lambda t: t[1][0])):
         f(c)

@@ -34,10 +34,10 @@ def main(src, out, memo):
         p, kinds = wf.pairs(st.cont)
         assert p == e["P"]
         vec = fi.vectors(st)
-        left = fi.after_breaking(kinds, vec)
-        r = {"key": e["key"], "case": c, "P": p, "pairs": fi.text(kinds), "extra vectors": fi.text(vec), "separate": not vec, "clean": e["clean hidden groups"]}
+        left = fo.after_breaking(kinds, vec)
+        r = {"key": e["key"], "case": c, "P": p, "pairs": fo.text(kinds), "extra vectors": fo.text(vec), "separate": not vec, "clean": e["clean hidden groups"]}
         if left is not None:
-            r |= {"P left": sum(left.values()), "pairs left": fi.text(left), "helper": fi.helper(left), "m": force(fi.text(left))}
+            r |= {"P left": sum(left.values()), "pairs left": fo.text(left), "helper": fo.helper(left), "m": force(fo.text(left))}
         res.append(r)
         print(r["key"], c, p, r.get("P left"), r.get("m"), r["clean"], r["separate"], r["pairs"], "|", r["extra vectors"], flush=True)
     force.save()

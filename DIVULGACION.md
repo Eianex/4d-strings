@@ -1,6 +1,82 @@
 # Divulgación: Opus
 
-## Lo último (24 de diciembre, novena entrada): 78 modelos por el mismo filtro, y por qué sobran tres neutrinos
+## Lo último (24 de diciembre, décima entrada): 157 modelos contados, y qué tres cosas no quieren ir juntas
+
+**En una frase.** Hemos pasado por el mismo examen a todos los modelos de la clase; 17 protegen al protón del todo, pero en ninguno hemos encontrado todavía un equilibrio donde todo salga bien a la vez.
+
+### 1. La cuenta completa
+
+Teníamos 78 modelos y una búsqueda más ancha dio otros 91. Suman 78 + 91 = 169. Doce están repetidos con otro nombre: 169 − 12 = **157 modelos distintos**.
+
+A todos les hacemos las mismas preguntas: si las tres fuerzas pueden partir de un valor común, si hay un único quark muy pesado y si algo impide que el protón se desintegre. Lo último puede ocurrir de dos maneras:
+
+- **Protección exacta.** Cada partícula lleva una carga que es un número de tercios de vuelta. Un proceso solo ocurre si las cargas suman una vuelta entera. En la desintegración del protón no la suman, y queda prohibida.
+- **Protección parcial.** Solo hay un signo, + o −. Los productos tienen que dar +. Eso cierra la vía más rápida y deja abiertas dos más lentas.
+
+Con la primera pasan **17** modelos y con la segunda **61**. *Comprobado con código, en la primera aproximación.*
+
+### 2. El mejor equilibrio del modelo 28
+
+Un **vacío** es un punto donde ningún campo recibe empuje. Los empujes vienen de términos con tres campos, cuatro, cinco… No se pueden calcular infinitos, así que cortamos. Con campos de tamaño 0,3, un término de 8 campos vale 0,3 multiplicado por sí mismo 8 veces, unos 0,000 07. Uno de 9, unos 0,000 02.
+
+El nuevo punto del 28 está en equilibrio contando todos los términos de hasta 8 campos. Le pusimos doce pruebas, escritas antes de buscar. Pasa ocho y casi pasa tres. Falla las fuerzas: los tres valores que deberían coincidir se separan 6,3, y aceptamos 0,5.
+
+Después añadimos los términos de 9 campos y el punto se movió. Buscando el motivo apareció algo útil: el primer término hecho solo con los campos encendidos tenía **exactamente** 9. El programa había encontrado un sitio tranquilo justo detrás del corte. **El equilibrio dependía de dónde dejamos de mirar.** Ahora lo comprobamos siempre.
+
+### 3. Andar por el fondo del valle
+
+Hay una parte buena. Imagina un valle largo: a lo ancho hay cuesta, pero a lo largo del fondo se puede caminar sin subir. Alrededor del punto del 28 hay unas 40 direcciones así. Todas son equilibrios, y en cada uno las partículas pesan distinto.
+
+En vez de buscar puntos sueltos al azar, damos un paso por el fondo, volvemos a resolver el equilibrio y miramos si el mundo se parece más al nuestro. Mejora mucho más rápido.
+
+### 4. Encenderlo todo a la vez
+
+Para saber si vale la pena buscar en un modelo usamos una prueba barata. Una partícula sobrante recibe masa de los campos encendidos. Apagar un campo solo puede quitar masas, nunca añadirlas. Si con **todos** los campos permitidos encendidos aún queda algo sin masa, ningún equilibrio lo arreglará.
+
+En el modelo 65 quedan seis parejas sin masa, contando términos de hasta seis campos. **Lo descartamos sin buscarle un vacío.**
+
+### 5. Las tres cosas que no van juntas
+
+1. **Un Higgs ligero.** Nada debe darle una masa enorme.
+2. **Masa para las tres familias.**
+3. **Mucha masa para lo que sobra**, porque no lo vemos.
+
+¿Por qué chocan? El Higgs y las partículas sobrantes sacan la masa del mismo sitio: los campos encendidos. Cuantos más encendemos para que pese lo que sobra, más caminos hay para que pese también el Higgs. Y al apagar campos para salvarlo, alguna familia se queda sin masa.
+
+El modelo B8CDD4279DA2 lo enseña bien. Sin pedir equilibrio cabe todo. Al pedirlo, una pareja de quarks sobrante no consigue masa con menos de ocho campos, y las familias no se completan. *Lo dice un programa de optimización hasta un número dado de campos; no es una demostración general.*
+
+Vemos dos salidas, las dos por comprobar:
+
+- **Un Higgs mezcla.** Hasta ahora suponíamos que el Higgs ligero era uno de los dobletes de la lista. Podría ser una combinación de varios, y así esquivar las condiciones que afectan a cada uno.
+- **Un número ajustado.** Aceptar que dos aportaciones grandes casi se cancelan. No es elegante. Pero el Modelo Estándar ya parece hacer algo así con la masa del Higgs.
+
+### 6. Otra pista: los neutrinos
+
+En B8CDD4279DA2 los neutrinos solo pueden tener masa a través del Higgs, como el electrón. La cuenta es:
+
+masa = fuerza de la unión × 174 GeV
+
+Los 174 GeV son el valor del Higgs. Los neutrinos pesan unos 0,1 eV, que son 0,000 000 000 1 GeV, así que la fuerza debe ser menor que una billonésima. En este modelo la unión aparece con un solo campo encendido, de tamaño 0,13. Eso daría 0,13 × 174 ≈ 23 GeV, más que un quark bottom. Harían falta unos 14 campos en el mismo término. Es otra razón para dejarlo en la reserva.
+
+### 7. Quién va delante
+
+- **El 37.** Con 39 campos encendidos pesan todas las parejas y las tres familias completas, y el protón está protegido, sin afinar nada. Faltan el equilibrio completo y las fuerzas.
+- **El 27.** Lo da casi todo con 26 campos. Las fuerzas piden campos de tamaño 0,35 o más; el Higgs ligero los pide mucho más pequeños.
+- **Tres nuevos** de la búsqueda ancha (C14C91A0588D, 9096D4D703C8 y C4FEBEC13A70), con 16 a 18 parejas sobrantes, sin vacío mirado aún.
+- **El 28** sigue vivo, pero ya no va primero.
+
+### 8. Dos errores nuestros
+
+- En 47 de los 91 modelos nuevos, el punto que dábamos como equilibrado cumplía solo una parte de las condiciones. Hemos encontrado puntos que las cumplen en 90 de los 91. *Esos puntos prueban que las cargas se pueden equilibrar; no son vacíos completos.*
+- Nos faltaba una regla al contar los acoplos del top. Con ella, 11 modelos pierden su quark top directo. Ninguno estaba entre los buenos.
+
+A cambio, un segundo programa, que no comparte código con el primero, ha repetido la lista de partículas de los 91 y coincide en todas.
+
+### 9. Qué viene
+
+Pedir el equilibrio completo en el modelo 37, y repetir B8CDD4279DA2 dejando que el Higgs sea una mezcla. Si la mezcla funciona, puede desatascar varios modelos a la vez.
+
+## 24 de diciembre (novena entrada): 78 modelos por el mismo filtro, y por qué sobran tres neutrinos
 
 **En una frase.** Hemos hecho a 78 modelos las mismas tres preguntas y siete responden bien a todas; el problema que queda es encontrar en alguno de ellos un punto de equilibrio donde todo siga bien a la vez.
 

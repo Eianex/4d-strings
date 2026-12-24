@@ -10,6 +10,7 @@ Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE classes
      ... python FILE table DIR SOURCE INDEX [KW KM]     (SOURCE: B8CD, B8CD_F or chars)
      ... python FILE walk DIR SOURCE INDEX SEED SECONDS OUT.json [NAME of a stored vacuum to start from]
      ... python FILE bound DIR SOURCE INDEX
+     ... python FILE polish DIR OUT.json
      ... python FILE summary|loops OUT.json
 """
 
@@ -36,6 +37,7 @@ import numpy as np
 
 DELTA = (-7.79886, -7.59485, -7.98617)                                   # string thresholds Delta / k of this content (local-b8-hidden)
 NU = float(os.environ.get("B8_NU", 0.4))                                 # weight of the neutrinos for each decade above 0.5 eV
+GOOD = float(os.environ.get("B8_GOOD", 1e-26))                              # largest V of a vacuum; the runs of the report that kept all pairs massive had 1e-20
 KEY, U, MS, VH = "B8CDD4279DA2", 432, jt.MS, 174.0
 PAIRS = {"Q": ("Qb", "Q", "Qb Q"), "u": ("ub", "u", "ub u"), "d": ("db", "d", "db d"), "e": ("eb", "e", "eb e"), "L": ("H", "L", "H L")}
 KIND = {"Q": "Q", "u": "u", "d": "d", "e": "e", "L": "L"}
@@ -158,6 +160,11 @@ def table(out, name, index, kw=8, km=8, ky=8):
     print("invariant fields", n, "terms", len(ten), "net", net, "phases", ph, "cubic H_u", cubic[1], "SU(2) pairs", up, "rank", v.shape[1], "of the set", np.linalg.matrix_rank(d["Q"][d["set"]], 1e-7), flush=True)
 
 
+def load(path, name, index):
+    with open(f"{path}/{name}_{index}.pkl", "rb") as h:
+        return pickle.load(h) | {"x": source(name, index)[1]}
+
+
 class Pot(wk.Fast):
     """V of the invariant fields, from a table."""
 
@@ -215,6 +222,11 @@ class Phys:
     def __init__(self, d):
         self.d, self.f = d, Loops()
         self.on = d["ten"] != d["names"].index("W")
+        c, p = ru.Content(ru.DATA / f"a2cubed_{KEY}_fields.json"), d["phase"]["N"]
+        self.eaten = []                                                  # (hidden root, N or Nbar, invariant field): root vector times vevs
+        for side in (p, -p % 3):
+            f = [k for k in c.by["1"] if d["x"][k] == side]
+            self.eaten.append(np.array([[[a[0] == k[0] and (c.q[c.neutral[k]] - c.q[i] == r).all() for a, i in zip(d["keys"], d["ids"], strict=True)] for k in f] for h in c.hroots for r in (h, -h)], float))
 
     def draw(self, rng):
         z = self.d["size"]
@@ -250,9 +262,15 @@ class Phys:
         yd = np.einsum("abc,ai,bj,c->ij", t["yd"], li["Q"], li["d"], hd)
         ye = np.einsum("abc,ai,bj,c->ij", t["ye"], ll, li["e"], hd)
         if ph["N"]:
-            mn = np.linalg.svd(t["MN"], compute_uv=False)
-            bad = int((mn < 1e-13).sum())                                # N pairs without mass: more than three light N
-            ln = null(t["MN"], t["MN"].shape[1] - t["MN"].shape[0] + bad)
+            m, (y, x) = t["MN"], (np.einsum("rin,n->ir", z, v) for z in self.eaten)
+            x, y = (z @ np.linalg.svd(z, full_matrices=False)[2].conj().T for z in (x, y))     # orthogonal columns: Goldstone directions of the hidden vectors that carry Z3 charge
+            x, y = (z[:, np.linalg.norm(z, axis=0) > 1e-9] for z in (x, y))
+            x, y = (z / np.linalg.norm(z, axis=0) for z in (x, y))
+            m = m - x.conj() @ (x.T @ m)                                 # F = 0 and gauge invariance: no mass from W along them
+            m = np.vstack([m - (m @ y) @ y.conj().T, y.conj().T])        # the gauginos take the ones among the N
+            mn = np.linalg.svd(m, compute_uv=False)
+            bad = m.shape[1] - int((mn > 1e-13).sum()) - (t["MN"].shape[1] - t["MN"].shape[0])   # more than three light N
+            ln = null(m, m.shape[1] - int((mn > 1e-13).sum()))
         else:                                                            # the N are the invariant fields: only those that stay massless in W
             hs = self.pot.f(v, self.pot.k)[1]
             hs = np.r_[hs, np.sqrt(2) * (self.pot.Q * np.conj(v)[:, None]).T]   # and that no gaugino takes
@@ -325,7 +343,7 @@ def settle(m, v, nfev=300):
         v, V = wk.project(m, v, m.k, 40, wk.CUT / 100, 1e-28)
     except np.linalg.LinAlgError:
         return None
-    if V > wk.GOOD or np.abs(v).max() > 0.6 or np.linalg.matrix_rank(m.Q[np.abs(v) > 1e-6], 1e-6) < m.Q.shape[1]:
+    if V > GOOD or np.abs(v).max() > 0.6 or np.linalg.matrix_rank(m.Q[np.abs(v) > 1e-6], 1e-6) < m.Q.shape[1]:
         return None
     return v
 
@@ -388,10 +406,10 @@ def walk(m, ph, v, seconds, rng, seeds=(0, 1), show=True):
                 continue
         else:
             try:
-                x, V = wk.project(m, z[: m.n] + 1j * z[m.n:], k)
+                x, V = wk.project(m, z[: m.n] + 1j * z[m.n:], k, 12, wk.CUT, GOOD / 100)
             except np.linalg.LinAlgError:                                # LAPACK fails now and then on matrices with entries of 1e-50
                 continue
-            if V > wk.GOOD or np.linalg.matrix_rank(m.Q[np.abs(x) > 1e-6], 1e-6) < m.Q.shape[1]:
+            if V > GOOD or np.linalg.matrix_rank(m.Q[np.abs(x) > 1e-6], 1e-6) < m.Q.shape[1]:
                 step *= 0.9
                 continue
         cx, nx = cost(ph, x, seeds)
@@ -432,7 +450,7 @@ def two_loops(r, delta=(0, 0, 0)):
 def loops(out):
     """Two-loop check of the stored vacua, first six draws: miss at one loop with the average shift; two loops; two loops with thresholds."""
     for n, q in json.loads(Path(out).read_text()).items():
-        print(n, [(round(min(r["forces"]), 2), *(float(f"{y:.2g}") for y in (*two_loops(r), *two_loops(r, DELTA)))) for r in q["draws of masses"][:6]], flush=True)
+        print(n, [(round(min(r["forces"]), 2), *(float(f"{y:.2g}") for y in (*two_loops(r), *two_loops(r, DELTA)))) for r in q.get("solved", q)["draws of masses"][:6]], flush=True)
 
 
 def record(ph, v, seeds):
@@ -445,14 +463,13 @@ def record(ph, v, seeds):
 
 
 def run(path, name, index, seed, seconds, out, like="", k=0):
-    with open(f"{path}/{name}_{index}.pkl", "rb") as h:
-        d = pickle.load(h)
+    d = load(path, name, index)
     k, rng = int(k) or d["kw"], np.random.default_rng(int(seed))
     m, ph = Pot(d, k), Phys(d)
     m.draw(rng)
     ph.pot = m
     tag = ", like " + like if like else ""
-    like = np.array([complex(*z) for z in json.loads(Path(out).read_text())[like]["v"]]) if like else None
+    like = np.array([complex(*z) for z in json.loads(Path(out).read_text())[like]["solved"]["v"]]) if like else None
     out1, stat = scan(m, ph, d, rng, float(seconds) / (4 if like is None else 10), like)
     print(name, index, "seed", seed, "best starts", [round(z[0], 1) for z in out1[:5]], flush=True)
     ends = [walk(m, ph, z[1], float(seconds) * (0.25 if like is None else 0.3), rng) for z in out1[:3]]
@@ -490,8 +507,7 @@ def show(name, q):
 
 def bound(path, name, index):
     """Rank of every matrix with all invariant fields on at random sizes: no vacuum with this symmetry does better up to KM vevs."""
-    with open(f"{path}/{name}_{index}.pkl", "rb") as h:
-        d = pickle.load(h)
+    d = load(path, name, index)
     ph, rng = Phys(d), np.random.default_rng(0)
     ph.draw(rng)
     t = ph.tensors(rng.uniform(0.5, 1.5, d["n"]) * np.exp(2j * pi * rng.random(d["n"])))
@@ -500,10 +516,57 @@ def bound(path, name, index):
     print(name, index, "invariant", d["n"], "massless at every vacuum up to", d["km"], "vevs", {k: min(t[k].shape) - r - (k == "ML") for k, r in rank.items()}, "(ML: one Higgs pair left out) | lowest number of vevs", low, flush=True)
 
 
+def polish(path, out, most=4000):
+    """Damped least squares from every stored vacuum down to V < 1e-28: does the second Q pair keep its mass when F = 0 is really solved?"""
+    old = json.loads(Path(out).read_text())
+    for tag, q in old.items():
+        q.pop("solved", None)
+        d = load(path, q["source"], q["index"])
+        m, ph, k = Pot(d, q["degree of W"]), Phys(d), q["degree of W"]
+        m.draw(np.random.default_rng(q["seed"]))
+        ph.pot = m
+        ph.draw(np.random.default_rng(100))
+        z = z0 = wk.real(np.array([complex(*x) for x in q["v"]]))
+        r, jac = m.residual(z, k)
+        V, lam, rows, goal, steps = float((r**2).sum()), 1e-12, [], 1e-20, int(most)
+        print(tag, "| V of the file", f"{q['V']:.1e}", "computed", f"{V:.1e}", flush=True)
+        for n in range(steps + 1):
+            if V <= goal or n >= steps:
+                v = z[: m.n] + 1j * z[m.n:]
+                x = ph.numbers(v)
+                rows.append([n, V, float(np.abs(z - z0).max()), float(x["Q"][0]), float(x["d"][0]), float(x["yd"][2]), float(x["neutrinos, eV"][2]), int((np.abs(v) > 1e-9).sum())])
+                print("   step", n, dict(zip(("V", "moved", "second Q", "lightest d", "bottom", "nu3 eV", "fields above 1e-9"), (float(f"{a:.1e}") for a in rows[-1][1:]), strict=True)), flush=True)
+                goal = min(goal, V) / 100
+                if V < 1e-28 or n >= steps:
+                    break
+            u, s, vt = np.linalg.svd(jac, full_matrices=False)
+            for _ in range(30):
+                y = z - vt.T @ (s / (s**2 + lam) * (u.T @ r))
+                r1, j1 = m.residual(y, k)
+                if (r1**2).sum() < V:
+                    z, r, jac, V, lam = y, r1, j1, float((r1**2).sum()), max(lam / 5, 1e-26)
+                    break
+                lam *= 4
+            else:
+                steps = n + 1                                            # no step helps: stop at the next turn
+        q["polished"] = {"columns": "step, V, largest change of a vev, second Q pair, lightest d pair, bottom, heaviest neutrino in eV, fields above 1e-9", "rows": rows}
+        v = z[: m.n] + 1j * z[m.n:]
+        if V > 1e-24:                                                    # still not solved: the vevs below 1e-4 go to zero and Newton solves again
+            v, V = wk.project(m, np.where(np.abs(v) < 1e-4, 0, v), k, 60, 1e-10, 1e-29)
+        a = np.abs(v)
+        dead = (m.x @ (a <= 1e-9)) == 0
+        x = record(ph, v, range(100, 112))
+        q["solved"] = {**q, "V": V, "largest vev": float(a.max()), "median vev": float(np.median(a[a > 1e-3])), "fields on": np.flatnonzero(a > 1e-9).tolist(), "rank": int(np.linalg.matrix_rank(m.Q[a > 1e-6], 1e-6)),
+                       "terms of W made of the vevs": int(dead.sum()), "first degree": int(m.x[dead].sum(1).min()) if dead.any() else None, "v": [[float(y.real), float(y.imag)] for y in v], "draws of masses": x,
+                       "cost": sum(sum(judge({**y, "forces": np.array(y["forces"]), **{c: np.array(y[c]) for c in PAIRS}}).values()) for y in x) / len(x)}
+        show("   solved: " + tag, q["solved"])
+    Path(out).write_text(json.dumps(old, separators=(",", ":")) + "\n")
+
+
 def summary(out):
     for n, q in sorted(json.loads(Path(out).read_text()).items(), key=lambda z: z[1]["cost"]):
         show(n, q)
 
 
 if __name__ == "__main__":
-    {"classes": classes, "table": table, "walk": run, "summary": summary, "bound": bound, "loops": loops}[sys.argv[1]](*sys.argv[2:])
+    {"classes": classes, "table": table, "walk": run, "summary": summary, "bound": bound, "loops": loops, "polish": polish}[sys.argv[1]](*sys.argv[2:])

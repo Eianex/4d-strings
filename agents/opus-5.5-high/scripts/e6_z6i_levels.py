@@ -24,6 +24,7 @@ import numpy as np
 
 EPS = 1e-5
 LEVELS = ((2, 1), (1, 2))
+KINDS = (*LEVELS, (2, 1, "diagonal"), (1, 2, "diagonal"))
 WANT = {(0, 1, 1): 3, (1, 0, 0): 6}
 
 
@@ -87,21 +88,50 @@ def frames(r, k3, k2):
     return out
 
 
-def dynkin(q, fr):
+def orth(x, *z):
+    return x[np.all([np.abs(x @ y) < EPS for y in z], axis=0)]
+
+
+def diagonal_frames(r, k3, k2):
+    """The same for the diagonal subgroups, as coroots (a, b, w): (1, 2) with the weak force in two
+    orthogonal SU(2) of level 1, (2, 1) with colour in two orthogonal SU(3) of level 1."""
+    one = r[np.abs((r**2).sum(1) - 2) < EPS]
+    pos = r[r @ GEN > 0]
+    out = []
+    if len(one) < (14 if k3 == 2 else 10):
+        return out
+
+    def colours(x, p):
+        for a in lead(x, p):
+            p1 = orth(p, a)
+            for b in lead(x[np.abs(x @ a + 1) < EPS], p1):
+                yield a, b, orth(p1, b)
+    for a, b, p in colours(one, pos):
+        x = orth(one, a, b)
+        if k2 == 2:
+            for w in lead(x, p):
+                out += [(a, b, w + v) for v in lead(orth(x, w), orth(p, w))]
+        else:
+            for c, d, q in colours(x, p):
+                out += [(a + c, b + d, w) for w in lead(orth(x, c, d), q)]
+    return out
+
+
+def dynkin(q, fr, coroots=False):
     """Dynkin labels (l1, l2, lw) of the charges q."""
-    x = np.stack([2 * z / (z @ z) for z in fr], 1)
+    x = np.stack([z if coroots else 2 * z / (z @ z) for z in fr], 1)
     lab = q @ x
     assert not len(lab) or np.abs(lab - np.round(lab)).max() < 1e-4, "label not integer"
     return np.round(lab).astype(int)
 
 
-LOW = {(1, 1): {(0, 0): 2}, (2, 0): {(0, 1): 1}, (0, 2): {(1, 0): 1}, (1, 0): {}, (0, 1): {}}
+LOW = {(0, 0): {}, (1, 1): {(0, 0): 2}, (2, 0): {(0, 1): 1}, (0, 2): {(1, 0): 1}, (1, 0): {}, (0, 1): {}}
 
 
-def net_content(q, n, fr):
+def net_content(q, n, fr, coroots=False):
     """Net coloured content {(l1, l2, lw): number > 0}, highest weights, without hypercharge."""
     w = Counter()
-    for t, k in zip(map(tuple, dynkin(q, fr).tolist()), n.tolist(), strict=True):
+    for t, k in zip(map(tuple, dynkin(q, fr, coroots).tolist()), n.tolist(), strict=True):
         w[t] += k
         w[tuple(-x for x in t)] -= k
     out = {}
@@ -169,14 +199,14 @@ def scan(types, log, step=1, offset=0):
         sp, lat, case = lattice(t)
         hs = [h for h, _ in ty.h_classes(sp, lat)]
         stat = Counter({"classes": len(hs)})
-        nq, kinds = ({k: Counter() for k in LEVELS} for _ in range(2))
+        nq, kinds = ({k: Counter() for k in KINDS} for _ in range(2))
         for i in range(offset, len(hs), step):
             h = hs[i]
             stat["done"] += 1
             if stat["done"] % 20 == 0:
                 trim()
             r = sc.unbroken(lat, h)
-            fr = {k: frames(r, *k) for k in LEVELS}
+            fr = {k: frames(r, *k[:2]) if len(k) == 2 else diagonal_frames(r, *k[:2]) for k in KINDS}
             if not any(fr.values()):
                 continue
             m = sc.zi.Model(case, h, lat.delta, lat.m)
@@ -187,13 +217,13 @@ def scan(types, log, step=1, offset=0):
                 stat[f"with frame {k}"] += bool(fs)
                 seen = set()
                 for f in fs:
-                    c = oriented(net_content(q, n, f))
+                    c = oriented(net_content(q, n, f, len(k) == 3))
                     nq[k][c.get((0, 1, 1), 0) - c.get((1, 0, 1), 0)] += 1
                     kinds[k][str(sorted(c.items(), key=str))] += 1
                     if c != WANT:
                         continue
                     comp = sc.components(r)
-                    key = tuple(factor_of(comp, z) for z in (f[0], f[2]))
+                    key = tuple(factor_of(comp, z) for z in (f[0], f[2])) if len(k) == 2 else ()
                     stat[f"hit {k}"] += key not in seen
                     if key in seen:
                         continue

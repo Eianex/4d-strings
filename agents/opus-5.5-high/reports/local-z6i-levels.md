@@ -43,3 +43,10 @@ supersimétricas con una masa libre por tipo entre 1 TeV y 10¹² GeV, umbrales 
 
 **7. Resultado negativo.** Si ningún modelo pasa el filtro 2, se dice sobre qué conjunto y se contrasta el índice con el
 motor exacto en una muestra de modelos a estos niveles. La paridad de Q se da como observación sobre el conjunto.
+
+**Ampliación (24 de diciembre, escrita y subida antes de calcularla).** Tras ver la muestra de una clase de cada cuatro
+(ningún acierto), añado los otros proveedores de estos niveles que tiene la clase: la diagonal de dos factores de nivel 1.
+- (1,2)′: color SU(3)₁ y débil = diagonal de SU(2)₁ × SU(2)₁.
+- (2,1)′: color = diagonal de SU(3)₁ × SU(3)₁ y débil SU(2)₁.
+El filtro 2 es el mismo, sobre las cargas de la diagonal. Un acierto necesita además un escalar sin masa bifundamental,
+neutro bajo el Modelo Estándar, que rompa a la diagonal (punto 4). El resto del criterio no cambia.

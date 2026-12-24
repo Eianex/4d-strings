@@ -108,6 +108,9 @@ Tiene pares d y e casi sin masa, que aquí he puesto en 1 TeV. Es un solo punto;
 ## 5. m_S a partir de m_t y m_h (`numerical`)
 
 - Recalculado: y_t/g = 2^(1/6) en C14C91A0588D y 36ABA3070535, 2^(1/3) en 9096D4D703C8, igual que la tabla de `a2cubed-filters-91`.
+- **Qué H_u.** Esos valores son los del H_u de rango cúbico 1: sector (5, 0) en C14C91A0588D, (1, 1) en 36ABA3070535 y (4, 0) en 9096D4D703C8. En los dos primeros hay otro H_u, el del sector (4, 0), con rango cúbico 2 (`wide-check` @ b8e38125):
+  si fuera el ligero habría dos familias up pesadas. No calculo m_S para él. Tampoco arreglaría las masas: con él ligero también falta un par L hasta ocho vevs.
+- No uso los «puntos exactos» de `a2cubed_wide.json`, que solo cumplen D = 0 en la parte de Cartan.
 - m_S central en la tabla. Con todos los errores: 10^7,8 a 10^11,6 GeV en los dos primeros y 10^7,7 a 10^11,2 en el tercero.
 - **No coincide**, porque ningún m_S pasa el punto 4. Con Q y d a mano hay ajuste hasta unos 10⁸ a 10¹⁰ GeV, así que el choque no está en m_S sino en las masas.
 

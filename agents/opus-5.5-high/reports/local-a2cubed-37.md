@@ -10,7 +10,7 @@
 2. **Esa misma Z3 deja los tres neutrinos sin masa a todo orden.** Hay 39 singletes neutros de carga 1 y 33 de carga 2; harían falta tres más de carga 2 y hay seis menos. Contradice las oscilaciones de neutrinos.
 3. Se miraron todas las simetrías de orden 3 con W neutro. La única clase con la cuenta buena (+3) deja sin masa un par u, uno d y uno de dobletes hasta ocho vevs, en cualquier conjunto.
 4. **F = 0 hasta grado 6 y masa para todos los pares hasta seis vevs son incompatibles** en esta Z3, en cualquier conjunto de vevs. Lo dice un programa entero en coma flotante, sin certificado exacto.
-5. Se alcanzan vacíos numéricos F = D = 0 donde solo queda el Modelo Estándar, con el H_u del top ligero y μ pequeño. En los seis caminados queda sin masa al menos un par d y uno de dobletes. Con el grado siguiente de W los puntos se mueven un 22 % o más y empeoran. Las fuerzas no salen.
+5. Se alcanzan vacíos numéricos F = D = 0 donde solo queda el Modelo Estándar, con el H_u del top ligero y μ pequeño. En los seis caminados queda sin masa al menos un par d y uno de dobletes. Con el grado siguiente de W los puntos se mueven un 22 % o más y empeoran. Las fuerzas no salen. Otros cuatro caminos, desde el propio conjunto de 39 vevs, acaban peor.
 
 El fallo que se pedía buscar (H_u del top pesado y tripletes ligeros) aparece a medias: los tripletes ligeros sí; el H_u del top es el ligero con W cortado, y deja de serlo en nueve de diez sorteos al pasar de grado 7 a 8.
 
@@ -97,6 +97,17 @@ Coincide con la cuenta de a2cubed-filters.
 - En el primer punto los Yukawas son (0,4; 10⁻⁴; 2·10⁻⁶) en up, (0,3; 8·10⁻⁵; 4·10⁻⁵) en down y (0,07; 9·10⁻⁴; 7·10⁻⁵) en leptones: rango 3.
 - El par d sin masa sale en 10⁻¹⁶ a 10⁻²⁸ U: es un cero numérico. Varios vevs se van a cero para cumplir F, y sus masas con ellos.
 
+**Desde el propio conjunto de 39 vevs** (añadido después, a petición del coordinador). Los seis caminos de arriba salían de arranques al azar y de los conjuntos del programa entero, no de ese punto. Aquí se parte de sus |v|² exactos, con 13 sorteos de fases, y W a grado 6 y 7 con dos sorteos de coeficientes cada uno.
+
+- El punto de partida cumple D = 0 (10⁻¹⁶) pero no F (hasta 0,1).
+- Con solo esos campos: F = 0 apaga 13 o 14 de los 39 vevs. Quedan sin masa 2 pares d, 4 e y 3 de dobletes, y el H_u del top pesa. Igual en los 13 sorteos.
+- Con todos los campos libres: siguen encendidos 23 o 24 de los 39 y los módulos se mueven un 61 % o más. Quedan sin masa 1 par d, 1 o 2 de dobletes y hasta 4 e.
+- Cuatro caminos de unos 100 s desde ahí: en los cuatro quedan sin masa 1 par d, 2 e y 1 de dobletes; H_u del top ligero (peso 0,92 o más). Es peor que los seis de arriba.
+
+O sea, el conjunto de 39 vevs no tiene un vacío F = 0 cerca. Encaja con sus 22 ecuaciones F de un solo término.
+
+**Frente a a2cubed-filters** (R7098 a R7107). Allí se minimizó V hasta grado 6 en la clase de N neto +3: 16, 13 y 2 pares sin masa en tres sorteos, con el H_u del top pesado. Aquí la Z3 es otra (N neto −6), así que no es una repetición. El choque es el mismo: F = 0 contra masas de los pares extra. La diferencia es que en estos caminos el H_u del top sí queda ligero.
+
 **Grado siguiente de W.** El punto se vuelve a corregir, pero lejos de donde estaba:
 
 | De → a | Sorteo de W | Sorteos nuevos | Movimiento de los vevs | Qué pasa |
@@ -137,8 +148,8 @@ El 0,16 cumple el número del criterio con tres cantidades, pero no es una predi
 
 - **Coeficientes:** módulo 0,5 a 1,5 y fase libre, no calculados. Un cero especial cambiaría rangos y F.
 - **Reglas de selección:** las usuales (grupo puntual, espacio, momento H, cargas, oscilador). No se calcularon funciones de correlación.
-- **No cubierto:** simetrías R con W cargado, cargas distintas por familia, otros órdenes de la simetría, vacíos que rompan la Z3 (perderían la protección exacta del protón).
-- **Lo no hallado a grado 7 no es imposible:** son seis caminos y tres sorteos de W. El argumento de los neutrinos sí cierra la Z3 de los 39 vevs, haya o no vacío.
+- **No cubierto:** la trialidad bariónica (Z3 que a2cubed-filters también lista para el 37), simetrías R con W cargado, cargas distintas por familia, otros órdenes de la simetría, vacíos que rompan la Z3 (perderían la protección exacta del protón).
+- **Lo no hallado a grado 7 no es imposible:** son cinco caminos (diez con los de grado 6) y tres sorteos de W. El argumento de los neutrinos sí cierra la Z3 de los 39 vevs, haya o no vacío.
 - **Memoria:** el programa entero llegó a 145 MB en algún intento, por encima de 120. Se le puso después un corte en 120.
 
 ## IDs propuestos
@@ -161,7 +172,7 @@ No seguir con vacíos de la Z3 de los 39 vevs. En cualquier contenido con B + L 
 
 ## Cómo repetirlo
 
-Código: `scripts/a2cubed_37_model.py` (campos y reglas), `_check.py` (parte 1), `_classes.py`, `_neutral.py` y `_cone.py` (simetrías y neutrinos), `_terms.py`, `_program.py`, `_walk.py` y `_next.py` (parte 2). Cada uno dice arriba cómo se llama.
+Código: `scripts/a2cubed_37_model.py` (campos y reglas), `_check.py` (parte 1), `_classes.py`, `_neutral.py` y `_cone.py` (simetrías y neutrinos), `_terms.py`, `_program.py`, `_walk.py`, `_from39.py` y `_next.py` (parte 2). Cada uno dice arriba cómo se llama.
 Hacen falta `lr_check_engine.py` @ 546701dc y `b8_thresholds.py` de sus ramas en el PYTHONPATH.
 Datos: `data/a2cubed_37_sets.json`, `data/a2cubed_37_classes.json` y `data/a2cubed_37_vacua.json` (los seis puntos con todas sus cifras, los sorteos del grado siguiente, el programa entero y los umbrales).
 

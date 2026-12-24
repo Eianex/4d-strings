@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """All tables of local-a2cubed-two-loops.md. Definitions and criterion: that report; engine: a2cubed_two_loops.py.
 
 Run: PYTHONPATH=src;agents/opus-5.5-high/scripts python FILE SCAN.json OUT.json [part ...]

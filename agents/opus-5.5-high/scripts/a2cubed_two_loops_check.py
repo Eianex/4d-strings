@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Second, separate code for a2cubed_two_loops.py: nothing is imported from it except to compare.
 
 Coefficients: Standard Model matrix typed from the literature; above the superpartner scale the supersymmetric

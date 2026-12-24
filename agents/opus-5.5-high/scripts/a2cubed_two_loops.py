@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Two-loop running of the three couplings with every multiplet of an a2cubed content as a step at its mass.
 
 Unknowns z = (x, ln M_1, ..., ln M_n), x = 1/alpha_st. Condition, in the DR scheme:

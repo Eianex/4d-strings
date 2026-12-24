@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Content 28 with heavy superpartners: least two-loop miss against the superpartner scale m_S.
 
 A pair lighter than m_S enters as fermions at its mass and scalars at m_S. Ranges: section

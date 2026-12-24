@@ -2619,12 +2619,12 @@ Los sectores torcidos quedan fuera, salvo el caso de R6422, que cubre A6 y A8. I
 | Q, uᶜ | 3, 3 | 3, 3 | 3, 5 + 2 conjugados |
 | pares extra | 9 d, 8 L, 7 e, sextete, triplete débil | 8 d, 7 L, 3 e | 3 d, 2 u, 3 L, 11 e, triplete débil |
 | Q uᶜ H_u cúbicos | 1 | 1 | 0 |
-| D = 0 que deja solo SU(3) × SU(2) × U(1) | sin mostrar | sí, 8 vevs | sí, 14 vevs |
+| D = 0 que deja solo SU(3) × SU(2) × U(1) | sí, 11 vevs (sección 126) | sí, 8 vevs | sí, 14 vevs |
 | fuerzas, una masa por tipo, tripletes sobre 10¹⁶ GeV | encajan, 1/α_st = 9,45 a 9,9 | fallan por 2,9 | fallan por 2,9 |
 
 * **Comprobación independiente (R6590, R6592).** Otro programa, sin el índice ni el motor del autor, da diferencia 0 en todas las cargas de los 78. Las cargas son enteras a todo nivel de masa. *numerical y symbolic.*
 * En 34 de los 78 el Modelo Estándar es un factor del grupo; en 44 una parte está en un grupo mayor, nunca SU(5) (R6591). El 28 es de los 34.
-* Con el término de Fayet–Iliopoulos hay D = 0 en 75 de los 77 mirados; el 28 no se miró (R6593).
+* Con el término de Fayet–Iliopoulos hay D = 0 en 75 de los 77 mirados (R6593), y también en el 28 (R6690).
 * **Convenio.** Qué plano gira +1/3 con φ es parte de la definición del modelo. Con el otro orden, el contenido 28 da dos familias.
 * **Sin mostrar:** F = 0, las masas de los pares y un vacío del 28. Es una muestra, no la clase.
 
@@ -2668,7 +2668,7 @@ Informe: [`local-z3xz6-thresholds.md`](../agents/opus-5.5-high/reports/local-z3x
 
 ## 120. R6610 a R6615: las fuerzas ocultas no fijan el acoplo
 
-* En A6 (0, 0) y (1, 2) el SU(2)₁ oculto tiene cuatro dobletes que nunca pesan, tres con carga eléctrica. Si no se rompe antes, al hacerse fuerte rompe la hipercarga o no da superpotencial (R6611). **Todo vacío bueno de A6 tiene que romperlo.** *symbolic, un solo autor; pide una segunda revisión.*
+* En A6 (0, 0) y (1, 2) el SU(2)₁ oculto tiene cuatro dobletes que nunca pesan, tres con carga eléctrica. Si no se rompe antes, al hacerse fuerte rompe la hipercarga o no da superpotencial (R6611). **Todo vacío bueno de A6 tiene que romperlo.** *symbolic; repetido por un segundo agente (sección 129).*
 * A8 tiene un condensado posible y solo uno: el acoplo se escapa (R6612 a R6614). Con una constante W₀ de 10⁻¹⁵ a 10⁻¹¹ puesta a mano se fijaría, sin fuente conocida (R6615, *heuristic*).
 
 Informe: [`local-z3xz6-dilaton.md`](../agents/opus-5.5-high/reports/local-z3xz6-dilaton.md).
@@ -2678,11 +2678,125 @@ Informe: [`local-z3xz6-dilaton.md`](../agents/opus-5.5-high/reports/local-z3xz6-
 **Rectificación.** En 21 de las 46 redes de la sección 95 (det 192) el rango es 22 y el recuento usó 14 cargas. Con las 22 hay al menos tres modelos N = 1, sin taquión, con tres familias netas, niveles (2, 2, 10/3) y cargas enteras: 26:1055, 26:1059 y 25:203 (R6680). Tienen D = 0 hasta SU(3) × SU(2) × U(1)_Y (R6681).
 
 * **El precio.** Color y débil son diagonales de dos factores de nivel 1. Romper a la diagonal se come un octete y un triplete débil; quedan 1, 0 y 2 octetes, y 0, 1 y 0 tripletes (R6682).
-* El recuento completo de las 21 redes está en curso. **No se registra ninguna cifra total.**
+* El recuento completo de las 21 redes está en la sección 122: al menos 1567 clases.
 
 **Órbita 0.** No hay más bosones gauge que los conocidos (R6400). Con una sola masa para octetes, tripletes y pares cargados las fuerzas fallan por 1,62 o más (R6401); con dos encajan y no predicen nada (R6402). En los soportes publicados esos campos no tienen masa a ningún orden (R6403), y en los demás examinados toda masa trae una fuente F del mismo orden o menor (R6404, R6405).
 
 Informes: [`local-det192-check.md`](../agents/opus-5.5-high/reports/local-det192-check.md) y [`local-orbit0-forces.md`](../agents/opus-5.5-high/reports/local-orbit0-forces.md).
+
+## 122. R6410 a R6416: la clase rígida con las 22 cargas
+
+**Por qué el rango es 22 (R6410, *symbolic* dada la entrada de R6454).** En det 192 la red que θ invierte tiene 16 raíces ±α_i ortogonales. Invertir esas ocho direcciones es girar 180° en ocho SU(2), y eso equivale al desplazamiento Σα_i/4. A la izquierda θ es solo V = h + Σα_i/4: el grupo conserva las 22 corrientes de Cartan y todo es de nivel 1. Lo que la sección 95 llamaba «raíz de nivel 2» es la diagonal de dos factores.
+
+| niveles, k_Y | clases con tres familias y cargas enteras, como mínimo |
+|---|---:|
+| (2, 2), 10/3 | 150 |
+| (2, 1), 13/3 | 297 |
+| (1, 2), 14/3 | 1137 |
+| (1, 1), 17/3 | 1029 |
+| alguna de ellas | 1567 de 52 946 |
+
+* De los 284 espectros distintos a (2, 2, 10/3), 208 tienen D = 0 con el término de Fayet–Iliopoulos hasta SU(3) × SU(2) × U(1)_Y (R6414). F = 0 no está mirado.
+* **En las 25 redes de det 768 el negativo se mantiene**, también con color o débil diagonales (R6415). Las raíces de los sectores del desplazamiento extra no faltaban en ninguna búsqueda (R6416).
+* **Alcance.** Con código aparte solo están confirmados 26:1055, 26:1059, 25:203 (sección 121), 36:1527 y 28:684 (sección 123). El caso sin supersimetría R6252 no se ha repetido con las 22 cargas, y los desplazamientos V generales de orden 6 quedan fuera.
+
+Informe: [`local-index-audit.md`](../agents/opus-5.5-high/reports/local-index-audit.md).
+
+## 123. R6700 a R6706 y R6850 a R6853: pruebas baratas en det 192
+
+Cuatro pruebas: top cúbico, masas de los pares, fuerzas a un lazo y grupos ocultos. **Ninguna de las 271 lecturas a (2, 2, 10/3) las pasa todas.**
+
+| modelo | top cúbico | pares sin masa a orden 5 | fuerzas |
+|---|---|---|---|
+| 26:1055, 26:1059, 25:203 | no: ningún trío neutro (R6700) | uno o más | 3, 10 y 3 masas ajustadas |
+| 31:773 | sí | ninguno | imposibles, fallan 2,75 (R6702) |
+| 25:242 | sí | ninguno | imposibles, fallan 0,83 (R6702) |
+| 28:684 | sí, eligiendo entre cuatro H_u | un octete (R6703) | dos masas ajustadas |
+| 36:1527 | **no**; el primero, a orden 5 (R6852) | sin mirar | sin mirar |
+
+* 103 lecturas admiten un top cúbico y 87 tienen además una dirección con una sola familia pesada (R6701). En ninguna bastan menos de dos masas ajustadas para dos datos (R6704).
+* 36:1527 es el de menos extras: 5 d, 8 L con el par de Higgs, 2 e y dos octetes (R6850, R6851). 28:684 queda de reserva; tiene un punto D-plano con un SU(5) oculto y b = 11 (R6706, R6853).
+* Con una masa por copia y el sextete por encima de 10¹⁶ GeV, el encaje del contenido 28 mueve ocho copias, no tres tipos (R6705).
+
+Informes: [`local-det192-tests.md`](../agents/opus-5.5-high/reports/local-det192-tests.md) y [`local-det192-36-1527.md`](../agents/opus-5.5-high/reports/local-det192-36-1527.md).
+
+## 124. R6740 a R6742 y R6820 a R6825: top y paridad del contenido 28
+
+**El top.** El único cúbico Q uᶜ H_u es Q (2, 1) × uᶜ (1, 2) × H_u (3, 0), en sectores (θ, φ) (R6822). Su tamaño (R6741, *symbolic* dada la lista de campos):
+
+    y_t = g_st C,   C = √2 · 2^(−o²),   o² = 2/3 + 1/6 = 5/6,   g_st = √2 g   ⇒   y_t = 2^(1/6) g = 1,12 g
+
+o es la parte del momento de Q que la involución θ³ invierte. Es a nivel árbol y no depende de ningún módulo. Si el H_u ligero es una mezcla, baja.
+
+**La paridad (R6742).** De las 378 simetrías de orden 2 con D = 0, solo hipercarga y masas permitidas, tres dan matrices de Yukawa de rango 3 y prohíben uᶜdᶜdᶜ. Solo una prohíbe además QLdᶜ, LLeᶜ y LH_u. Sus 67 campos neutros pares pueden estar encendidos con D = 0 y dejan exactamente Z₂.
+
+**El SU(2) oculto.** Siete de sus 22 dobletes llevan carga del Modelo Estándar y no tienen pareja (R6820): un triplete, un L y dos eᶜ. Si no se rompe quedan sin masa dos pares d y uno e (R6691), y si se rompe no queda condensado (R6710). Que la dinámica fuerte no los quite es *heuristic* (R6825). Un U(1) que contenga T₃ puede sobrevivir (R6821, una muestra).
+
+R6823 es el contraejemplo SU(4) de la sección 115. R6824 dice que las funciones derechas de la clase son las mismas en todos los modelos y generan M₁(Γ(6)).
+
+Informes: [`a2cubed-28-challenge.md`](../agents/opus-5.5-high/reports/a2cubed-28-challenge.md) y [`local-skeptic-2.md`](../agents/opus-5.5-high/reports/local-skeptic-2.md).
+
+## 125. R6743 a R6745: el protón contra las fuerzas en el contenido 28
+
+**La paridad permite QQQL**, y ninguna simetría más de orden 2, 3, 4, 6, 8 o 9 junto a ella lo prohíbe con matrices de rango 3 (R6743).
+
+**El intercambio de tripletes (R6744, *heuristic*).** Siete de los nueve pares D–dᶜ son pares bajo la paridad. Con A = QQD̄, B = QLdᶜ y M su matriz de masas, al integrarlos queda QQQL con coeficiente A M⁻¹ B, entre 1 y 10 en unidades de 1/M_s. Los vevs se compensan entre numerador y denominador. El término directo es de 0,001 a 0,04.
+
+| m_S (GeV) | 10⁹ | 10¹⁰ | 10¹¹ | 10¹² |
+|---|---:|---:|---:|---:|
+| coeficiente máximo de QQQL (1/M_s) | 0,006 | 0,06 | 0,6 | 6 |
+
+Con 1 a 10 hace falta m_S de 2·10¹¹ a 2·10¹² GeV.
+
+**Las fuerzas (R6745, un lazo con umbrales).** Por encima de 10⁹ GeV hay encaje solo con el sextete y el triplete débil ligeros. Con cada masa por debajo de M_s v^k, k el orden de la tabla, llega a m_S = 3·10¹¹ GeV si v = 0,3 y se corta antes de 10⁹ si v = 0,2. En el extremo, el sextete y el triplete quedan a pocos TeV; su sitio natural es 2·10¹⁶ y 2·10¹⁵ GeV.
+
+El suelo de 10¹⁶ GeV para el sextete no hace falta: no se acopla a leptones (*argumento físico*).
+
+**Condición para el vacío:** A M⁻¹ B entre los Q y L ligeros por debajo de la tabla.
+
+## 126. R6690 a R6695: masas permitidas en el contenido 28, y el encaje que no dan
+
+* D = 0 exacto, con fracciones, en cinco conjuntos de 11 a 84 vevs (R6690). Los 27 pares pueden pesar con todos los singletes encendidos: a orden 3 los d, L, e y el sextete, a orden 5 el triplete débil (R6692).
+* **`parity_light_higgs_31`** (R6693): 31 vevs pares, masas para todo hasta orden 8, y ningún término μ del H_u del top a ningún orden. Lo certifica un vector entero y con y·q ≥ 0 en los vevs e y·(H_u + L) > 0. **No es un vacío:** 12 ecuaciones F tienen un solo término.
+* El conjunto de 27 campos de `a2cubed-28` tiene μ a orden 7, unas 10⁻⁶ M_s (R6694).
+* **Fuerzas (R6695).** Con masas M_s ε^k y un ε, el fallo es de 3,4 o más. Hay que ajustar al menos el sextete y el triplete débil. **Esto acota R6526:** su encaje usa masas que estos conjuntos no dan.
+
+Informe: [`local-a2cubed-flat.md`](../agents/opus-5.5-high/reports/local-a2cubed-flat.md).
+
+## 127. R6670 a R6674: umbrales de la clase A₂³
+
+    Δ_a = 0,0680012 b_a + (ln 2/3) β_a − 8,6144823 k_a − Σ_h c_h (P_h,a − h k_a n_h/2)
+
+con c_h = 2 ln 2, 2 ln 5, ln 3 y (2/3) ln 2 para h = 2/3, 5/6, 1/2 y 1/3. Coincide con la integral directa a 2·10⁻¹¹ en 42 direcciones de tres modelos (R6671, *numerical*: los logaritmos están reconocidos, no deducidos). β, P y n salen de la función de partición, no de contar campos sin masa. La regla «3 × vectores + 222» de la sección 119 no vale aquí (R6672).
+
+**Ventana del contenido 28** en 1/α_st: de 9,42–9,92 a 10,02–10,45 (R6674). Los contenidos 2 y 7 siguen fallando por 2,90 y 3,04. No hay módulo neutro sin torcer y los toros N = 2 están en T = U = e^(2πi/3) (R6673). Faltan los dos lazos.
+
+Informe: [`local-a2cubed-thresholds.md`](../agents/opus-5.5-high/reports/local-a2cubed-thresholds.md).
+
+## 128. R6710 a R6715: ninguno de los 78 fija el acoplo
+
+| modelos de los 78 | condensados posibles sin tocar el Modelo Estándar |
+|---:|---|
+| 24 | ninguno: sin grupo oculto no abeliano |
+| 32 | ninguno: su materia con carga no se va (entre ellos el 28) |
+| 19 | uno |
+| 2 (36 y 56) | dos, con el mismo exponente |
+| 1 (47) | tres, con dos exponentes distintos |
+
+Con un solo exponente el potencial cae para todo 2a Re S > √2 (R6712, *symbolic*). La carrera del 47 pide 1/α_st < 5,3 aun en el mejor caso (R6713), y las reglas de selección ordenan sus masas al revés (R6714). Todo con métrica de Kähler canónica.
+
+Informe: [`local-a2cubed-dilaton.md`](../agents/opus-5.5-high/reports/local-a2cubed-dilaton.md).
+
+## 129. R6540 a R6545 y R6600 a R6605: A6 y sus parientes con grupo mayor
+
+* **Regla más estricta (R6541, *symbolic*).** Los cambios de imagen usan tres raíces de E₆ por plano, no nueve. Los órdenes calculados sin ella son cotas inferiores.
+* **A6 (1, 2)** tiene dos conjuntos, de 20 y 21 vevs, con paridad exacta, F = D = W = 0 hasta grado 12 y masas de rango completo (R6543). Su H_u ligero toca a los quarks up desde orden 3: y_t entre 0,002 y 0,012 g_st, y hace falta de 0,3 a 0,6. Con el top a orden 0 o 1 no aparece vacío en la búsqueda acotada (R6544); el caso H₅ con W = 0 quedó cortado.
+* **A6 (0, 0)** da y_t = g, pero con paridad sus eᶜ extra no pesan todos hasta 9 vevs y F = 0 solo llega a grado 8 (R6545).
+* **Corrección.** Una versión anterior del informe daba grado 12 para un conjunto con buen top. Sus términos de grado 9 a 12 no respetaban el SU(2) oculto. Vale hasta 8.
+* **El SU(2) oculto de A6 tiene que romperse (R6611).** El argumento lo ha repetido un segundo agente, del mismo modelo de IA.
+* **Grupos mayores.** De 35 lecturas con la hipercarga sobre raíces ocultas, 25 se rompen al Modelo Estándar con D = 0 (R6600). Ocho pasan también masas, top y fuerzas (R6602, R6603). Ninguna mejora a A6 con claridad; la más curiosa es A24 (2, 0) (R6604).
+
+Informes: [`z3xz6-yukawas.md`](../agents/opus-5.5-high/reports/z3xz6-yukawas.md) y [`local-larger-groups.md`](../agents/opus-5.5-high/reports/local-larger-groups.md).
 
 ## Qué no dice esta nota
 
@@ -2696,4 +2810,4 @@ Informes: [`local-det192-check.md`](../agents/opus-5.5-high/reports/local-det192
 
 ## Siguiente paso
 
-(Contenido 28, sección 116) Un conjunto con D = 0 y el término de Fayet–Iliopoulos que deje ligero el H_u de θ³ que se acopla al top y dé masa a los nueve pares d; después, F = 0. Ramas `local-a2cubed-flat` y `a2cubed-28`. (A fila 6) Qué parte del H_u ligero cae en los dobletes 68 y 164, los del top (sección 117), con el SU(2) oculto roto (sección 120) y al menos tres tripletes fraccionarios sin masa cúbica (sección 114). Rama `z3xz6-yukawas`. (Det 192) El recuento completo con las 22 cargas (sección 121). (Paridad) Buscar tres familias con N = 1 solo donde k_P es impar y k = 0 (sección 103). (Hermanos) `tuned(s)` de `e6_siblings_top.py` sobre los 64 toros de (3, 6), con top de una familia y un Higgs ligero; si no sale en todos, se cierra. (S5c) Aparcado: solo se reabre con otro toro en el que δ, con el factor de R6202, baje de 0,5 con y_t ≥ 0,3. (2532) Repetir con puntos simétricos los nodos con τ₂ > 1,5 de R6124. (P2) El cuártico de cuerda entre un escalar neutro de θ² y uno de cada extremo, en P2: ¿sale +q·q con uno y −q·q con el otro (sección 85)? Si sale, buscar valles sin hipermultipletes ligeros. (000000) Las masas exactas de θ³ (sección 77) en P2 = (0,165; 4,6,0), en un punto racional cercano a su valle: ¿siguen positivos todos los escalares con carga? (0000) En V18 (sección 83): el condensado del SU(3) oculto con |z| = 0,35–0,60. ¿Caen m₃/₂ y la masa del tercer par D–dᶜ cerca de 10¹¹ GeV? Después, las tres fuerzas a dos lazos con esas masas. (000b) El contacto |χ|²|A|² del 2532 (sección 72), con dos campos de θ²h; después, la masa de los eᶜ con un A neutro y su par (227, 248) encendidos. (00) Vacío I de S con un N encendido (sección 68): qué campo fuera de las condiciones D abre L L_H eᶜ sin abrir uᶜdᶜdᶜ; después, el signo de la masa blanda de N. (1) Las masas a un lazo de los escalares de los extremos del 610 (sección 64): Higgs, squarks y tripletes (3,1), y las direcciones planas del punto fraccionario con n = 0. Después, el término cuártico que mezcla los dos lados del 610, para el conjunto de 3 vevs de la sección 61. (1b) El modelo 2532: la parte sin polo de la masa a un lazo de los tres escalares de θ³h con T = −24 y del que tiene W = 6 (sección 62), con la función a dos puntos de los campos de torsión Z₂ en el toro. Decide si W se rompe. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.
+(Contenido 28, secciones 124 a 126) Partir de `parity_light_higgs_31` y buscar F = 0 con dos condiciones más: el vector y que prohíbe el término μ a todo orden, y A M⁻¹ B entre los Q y L ligeros por debajo de la tabla de la sección 125. Ramas `a2cubed-28` y `a2cubed-28-rsym`. (Fuerzas del 28) Dos lazos con m_S de 10¹¹ a 10¹² GeV y el sextete y el triplete débil ligeros. Rama `local-a2cubed-two-loops`. (A6 (1, 2)) Terminar el caso H₅ con W = 0 (`z3xz6_tops.py`); si no sale, paridades de orden 4 y 6. (Det 192) En 28:684, masas y top en el punto que conserva el SU(5) oculto. (Paridad) Buscar tres familias con N = 1 solo donde k_P es impar y k = 0 (sección 103). (Hermanos) `tuned(s)` de `e6_siblings_top.py` sobre los 64 toros de (3, 6), con top de una familia y un Higgs ligero; si no sale en todos, se cierra. (S5c) Aparcado: solo se reabre con otro toro en el que δ, con el factor de R6202, baje de 0,5 con y_t ≥ 0,3. (2532) Repetir con puntos simétricos los nodos con τ₂ > 1,5 de R6124. (P2) El cuártico de cuerda entre un escalar neutro de θ² y uno de cada extremo, en P2: ¿sale +q·q con uno y −q·q con el otro (sección 85)? Si sale, buscar valles sin hipermultipletes ligeros. (000000) Las masas exactas de θ³ (sección 77) en P2 = (0,165; 4,6,0), en un punto racional cercano a su valle: ¿siguen positivos todos los escalares con carga? (0000) En V18 (sección 83): el condensado del SU(3) oculto con |z| = 0,35–0,60. ¿Caen m₃/₂ y la masa del tercer par D–dᶜ cerca de 10¹¹ GeV? Después, las tres fuerzas a dos lazos con esas masas. (000b) El contacto |χ|²|A|² del 2532 (sección 72), con dos campos de θ²h; después, la masa de los eᶜ con un A neutro y su par (227, 248) encendidos. (00) Vacío I de S con un N encendido (sección 68): qué campo fuera de las condiciones D abre L L_H eᶜ sin abrir uᶜdᶜdᶜ; después, el signo de la masa blanda de N. (1) Las masas a un lazo de los escalares de los extremos del 610 (sección 64): Higgs, squarks y tripletes (3,1), y las direcciones planas del punto fraccionario con n = 0. Después, el término cuártico que mezcla los dos lados del 610, para el conjunto de 3 vevs de la sección 61. (1b) El modelo 2532: la parte sin polo de la masa a un lazo de los tres escalares de θ³h con T = −24 y del que tiene W = 6 (sección 62), con la función a dos puntos de los campos de torsión Z₂ en el toro. Decide si W se rompe. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.

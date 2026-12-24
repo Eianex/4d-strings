@@ -106,7 +106,7 @@ class Fields:
         self.of["0"] = [i for i in sm if not self.x[i].any()]
 
     # ------------------------------------------------------------ rules
-    @lru_cache(None)
+    @lru_cache(None)  # noqa: B019 (one object for each run)
     def reach(self, m, proj):
         """Sums of m_i currents of each plane (times 2 and N-even part if proj)."""
         if not any(m):

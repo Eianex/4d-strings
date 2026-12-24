@@ -184,6 +184,7 @@ def test(defs, thr, specs, z, w):
     polar = []
     with open(thr, encoding="utf8") as fo:
         th = json.load(fo)
+    th = th.get("partition function", th)  # data/a2cubed_thresholds.json or a run of a2cubed_thresholds.py
     for spec in specs:
         t0 = time.time()
         m, mod, fr = at.load(defs, spec)

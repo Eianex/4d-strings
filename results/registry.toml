@@ -21536,7 +21536,7 @@ claim_issue = 606
 status = "numerical"
 state = "active"
 date = "2026-12-24"
-depends_on = ["R6474"]
+depends_on = ["R6471"]
 assumptions = ["spectra of five rows by two programs, the rest by one", "one reading (B18) is undecided", "F = 0 is not studied"]
 evidence = ["agents/opus-5.5-high/scripts/larger_groups_table.py", "agents/opus-5.5-high/data/larger_groups.json", "agents/opus-5.5-high/reports/local-larger-groups.md", "agents/opus-5.5-high/scripts/larger_groups_point.py", "notes/e6-transposition-331.md"]
 

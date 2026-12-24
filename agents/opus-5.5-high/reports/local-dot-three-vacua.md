@@ -168,3 +168,19 @@ Solo golay con k_Y = 13/3. Calcular los coeficientes cúbicos θ²θ²θ² de S_
 reglas de selección de puntos fijos. **Pregunta de sí o no:** ¿hay un vev S ≠ 0 que dé masa a D y deje la matriz
 Σ_A λ_ABC S_A nula? Si no, golay queda cerrado sin buscar vacíos (a orden cúbico). Si sí, comprobar los órdenes
 siguientes, que deben dejar los dobletes extra por debajo de 10⁹ GeV.
+
+## Segunda parte: ¿se pueden separar los dobletes de los tripletes? (golay, k_Y = 13/3)
+
+### Criterio (escrito y subido antes de calcular)
+
+Campos: S_A = singlete (0, 2, 0, 2), Φ_B = pares de Higgs, D y dᶜ. Acoplos: λ_ABC S_A Φ_B Φ_C y g_A S_A D dᶜ.
+
+1. **Sí** solo si hay un vev S ≠ 0 con g·S ≠ 0 y con la matriz Σ_A λ_ABC S_A nula. Un rango 1 se da aparte: deja dos
+   pares ligeros, y a un lazo eso falla por 1,1, así que no cumple el criterio de fuerzas. Rango 2 o 3 es **no**.
+2. Ese vev debe formar parte de un vev D-plano para todo el grupo, también fuera del Cartan, que conserve
+   SU(3) × SU(2) × Y. Se da un ejemplo explícito o se dice que falta.
+3. Los coeficientes se obtienen por dos vías independientes. Una es directa, con los vectores izquierdos de 22
+   dimensiones del sector θ² y sus signos de cociclo. La otra usa la simetría gauge mayor del subsector θ².
+4. Con el mismo vev: Yukawa del top, SU(3) de familia, Q Q D y uᶜ eᶜ D.
+5. Si es sí, los términos superiores más bajos que dan masa a los dobletes y su tamaño frente a 10⁹ GeV. Si es no,
+   golay queda cerrado a orden cúbico y se dice qué supuesto habría que quitar.

@@ -7,7 +7,8 @@
 **No. Ninguno de los 78 contenidos la tiene.** La respuesta es completa para simetrías de orden 6 en las que todos los pares extra puedan pesar.
 
 1. **En 76 contenidos el conflicto está en las cargas**, antes de mirar D = 0:
-   - en CHARGE_COUNTS
+   - en 59 no hay trialidad bariónica (8 de ellos tampoco tienen paridad de materia);
+   - en 17 hay paridad y hay trialidad, pero ningún producto de las dos deja tres familias iguales y masas para todos los pares extra.
 2. **En los otros dos, el 7 y el 18, las cargas existen y falla D = 0.** Siempre queda sin romper un U(1) que sienten las familias.
    - **Contenido 7:** el U(1) que queda es B − L (en la base módulo hipercarga: Q 0, u −1, d +1, L 0, e +1). Todos los campos neutros llevan carga 0 o ±1 bajo él, y los de ±1 son **exactamente** los impares bajo la paridad.
      Encender uno rompe B − L y también la paridad. Haría falta un neutro de carga 2, y no hay ninguno.
@@ -16,7 +17,7 @@
 4. Por eso no hay puntos 3 y 4: ningún superviviente que llevar a masas y fuerzas.
 
 **Qué queda útil.** La trialidad bariónica sola ya hace estable al protón a todo orden (B se conserva módulo 3) y admite neutrinos de Majorana. Su precio es que QLd, LLe y L H_u quedan permitidos.
-Con D = 0 y todos los U(1) extra rotos la tienen BT_FLAT.
+Con D = 0 y todos los U(1) extra rotos la tienen 13 contenidos: 7, 18, 21, 22, 27, 32, 37, 40, 47, 51, 55, 65, 68.
 
 *Confianza:* numérico con enteros exactos. Los D = 0 «posibles» son por programación lineal y solo con los generadores de Cartan; eso basta para un «no». Los dos «no» por D = 0 llevan prueba en enteros.
 
@@ -45,18 +46,24 @@ Se recorren todos los caracteres de orden 2 y 3 del grupo exacto de etiquetas (h
 
 | simetría igual para las tres familias, con todos los pares extra masivos | contenidos que la tienen en las cargas | con D = 0 y sin U(1) de más |
 |---|---|---|
-TABLE
+| paridad de materia, Z₂ | 70 | 69 (lista en el JSON) |
+| **trialidad bariónica, Z₃** | 19 | 13: 7, 18, 21, 22, 27, 32, 37, 40, 47, 51, 55, 65, 68 |
+| B + L − 2Y, Z₃ | 14 | 12: 7, 11, 16, 21, 22, 23, 26, 31, 32, 37, 40, 51 |
+| trialidad leptónica, Z₃ | 19 | 15: 7, 11, 15, 18, 20, 21, 22, 23, 29, 37, 42, 47, 51, 65, 69 |
+| isospín derecho, Z₃ (deja QQQL) | 58 | 31 (lista en el JSON) |
+| **hexalidad** | 2: 7, 18 | **ninguno** |
+| R-simetría de orden 6 | ninguno | ninguno |
 
-- El fallo típico de los que tienen paridad y trialidad por separado es que ningún producto deja tres familias iguales: al imponer las dos a la vez, d y L de familias distintas acaban con cargas distintas.
+- El fallo típico de los que tienen paridad y trialidad por separado es que ningún producto deja tres familias iguales: en el 18, por ejemplo, al imponer las dos a la vez los d y los L de familias distintas acaban con cargas distintas.
 - **Pruebas enteras** (*exact*), en los 14 productos con buenas cargas. En 8 del contenido 7 hay un vector entero y con y·q ≥ 0 en todos los campos invariantes y el signo contrario al término de Fayet–Iliopoulos: D = 0 es imposible.
-  En los otros 4 los 37 campos invariantes tienen rango 13 y hacen falta 14. En los 2 del contenido 18, D = 0 apaga un campo y los demás se quedan dos cortos de rango.
+  En los otros 4 los 37 campos invariantes tienen rango 13 y hacen falta 14. En los 2 del contenido 18 los 23 campos tienen rango 10 y hacen falta 11; además D = 0 apaga uno de ellos (*numerical*) y quedan dos U(1).
 - **Grupo oculto:** no hay ningún caso en que lo que queda sin romper sea solo oculto.
-LIFTS
+- Órdenes 4 y 9 que actúan sobre las familias como paridad y trialidad: en curso.
 
 ## Comprobaciones
 
 - **Controles:** el 28 y el 51 no la tienen; el 18 repite los números de a2cubed-16-18 (dos productos, 22 de 23 campos encendidos, dos U(1)).
-- **Segundo código:** el de a2cubed-51-neutrinos (otra lista de etiquetas, los 34 contenidos con el Modelo Estándar como factor). SECOND
+- **Segundo código:** el de a2cubed-51-neutrinos (otra lista de etiquetas, los 34 contenidos con el Modelo Estándar como factor). Los números de caracteres de las cinco clases coinciden en las 170 casillas, sin una sola diferencia, y ningún punto D = 0 suyo contradice los míos. Tampoco encuentra ninguna hexalidad con tres familias exactas y D = 0. Los 44 contenidos con grupo mayor los ha visto un solo código.
 - La tabla de simetrías reproduce Z₄ᴿ, que es conocida; un modelo inventado con hexalidad la encuentra y otro con un par mal cargado no. Son 4 pruebas en `tests/test_a2cubed_hexality.py`, pasadas. `ruff` limpio.
 
 ## Qué no está demostrado
@@ -74,7 +81,7 @@ LIFTS
 - **R6982** (numerical, exact integers): *Only contents 7 and 18 admit hexality in the charges; in the other 76 no product of a parity and a baryon triality leaves three equal families.*
 - **R6983** (numerical, exact integers): *In content 7 every D-flat set with hexality keeps gauged B - L, because the neutral fields carry charge 0 or +-1 under it and those with +-1 are exactly the parity-odd ones.*
 - **R6984** (symbolic given the labels): *W has order 3 in the label group of all 78 contents, so no Z4 R symmetry exists in them.*
-- **R6985** (numerical, Cartan D-terms only): *Table of the family-independent Z2 and Z3 symmetries of the 78 contents with their D-flatness; BT_COUNT contents have a D-flat baryon triality.*
+- **R6985** (numerical, Cartan D-terms only): *Table of the family-independent Z2 and Z3 symmetries of the 78 contents with their D-flatness; 13 contents have a D-flat baryon triality.*
 
 R6986 a R6989 quedan sin usar.
 

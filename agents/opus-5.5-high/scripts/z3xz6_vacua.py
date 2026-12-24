@@ -113,7 +113,8 @@ def fractional(m):
     t = m.t
     return {"T3": (t[1, 0, 0, -1], t[-1, 0, 0, 1]), "D0": (t[0, 0, 1, 0], t[0, 0, -1, 0]),
             "S1": (t[0, 0, 0, 3], t[0, 0, 0, -3]),
-            "W3": (t.get((0, 0, 2, 0), []), t.get((0, 0, -2, 0), []))}
+            "W3": (t.get((0, 0, 2, 0), []), t.get((0, 0, -2, 0), []))} | (
+        {"X": (t[1, 0, 1, 2], t[-1, 0, -1, -2])} if (1, 0, 1, 2) in t else {})
 
 
 def mass_tables(mo, kmax, rule=True):
@@ -626,7 +627,7 @@ class Characters:
         """None, or the numbers of a character that leaves a D-flat set and allows the masses."""
         light, x, w = self.light(chi, n)
         lack = {t: sum(a.values()) for t, (a, _) in light.items()}
-        if lack["Hu L"] > 1 or any(lack[t] for t in ("D d", "E e", "T3", "D0", "S1", "W3")):
+        if lack["Hu L"] > 1 or any(lack[t] for t in light if t != "Hu L"):
             return None
         on = self.even(chi, n)
         f = self.flat(on)

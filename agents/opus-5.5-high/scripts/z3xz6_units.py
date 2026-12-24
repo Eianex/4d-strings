@@ -136,8 +136,9 @@ class Units:
                 if self.mode == "R2" and len(t) < 4:
                     lit = {v["s", i] for i in s} | {v["d", k] for k in t}
                     self.add([(a, 1) for a in lit], -np.inf, len(lit) - 1)
-        self.terms = terms
+        self.terms, self.mark = terms, {}
         for u, ts in terms.items():
+            self.mark[u] = set()              # rows that state the condition on this equation
             lst = []
             for s, t, d in ts:
                 lit = {v["s", i] for i in s}
@@ -160,11 +161,13 @@ class Units:
                     continue
                 near = {x for b, (x, g, _, _) in enumerate(lst) if b != a and g <= d + 1}
                 if w not in near:
+                    self.mark[u].add(len(self.rows))
                     self.add([(w, 1), *((x, -1) for x in near)], -np.inf, 0)
             if u[0] == "d":
                 for (w, d, s1, t), (x, g, s2, r) in itertools.combinations(lst, 2):
                     if s1 and s2 and t != r and abs(d - g) < 2:
                         rest = {y for y, h, _, _ in lst if h <= min(d, g) + 1} - {w, x}
+                        self.mark[u].add(len(self.rows))
                         self.add([(w, 1), (x, 1), (self.np_(t[0], r[0]), 1),
                                   *((y, -1) for y in rest)], -np.inf, 2)
 
@@ -308,5 +311,37 @@ def main(key, which, kw=8, km=8, mode="R2", limit=300, need="", higgs=1):
         p.add([(p.var[u], 1) for u in off], 1, np.inf)
 
 
+def core(key, which, need, kw=8, km=8, higgs=0):
+    """A minimal set of F equations that already excludes `need`, with D = 0 (mode weak)."""
+    t0, (c, par) = time.time(), vc.parities(key)
+    e = vc.Even(c, par[int(which)], int(kw), 1)
+    e.mo = vc.Monomials(e.m, (max(int(kw), int(km)) + 1) // 2, e.ids)
+    p = Units(e, int(kw), int(km), "weak", bool(int(higgs)))
+    full = p.rows
+
+    def possible(us):
+        off = set().union(*(k for u, k in p.mark.items() if u not in us))
+        p.rows = [r for k, r in enumerate(full) if k not in off]
+        msg, r = p.solve(need, 60)
+        if r is None and "Infeasible" not in msg:
+            raise RuntimeError(msg)
+        return r is not None
+
+    us = set(p.mark)
+    print(key, which, need, "no F equation: possible", possible(set()), "| all: possible",
+          possible(us), round(time.time() - t0), "s", flush=True)
+    if possible(us):
+        return
+    for u in list(us):
+        if not possible(us - {u}):
+            us.discard(u)
+    for u in sorted(us):
+        print("  F", u, sorted({(s, t, d) for s, t, d in p.terms[u]}, key=lambda x: x[2]), flush=True)
+    print(round(time.time() - t0), "s")
+
+
 if __name__ == "__main__":
-    main(*sys.argv[1:])
+    if sys.argv[1] == "core":
+        core(*sys.argv[2:])
+    else:
+        main(*sys.argv[1:])

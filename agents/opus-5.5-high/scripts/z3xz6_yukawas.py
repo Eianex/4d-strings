@@ -21,8 +21,23 @@ import z3xz6_check_flat as fl
 import z3xz6_check_orders as zo
 import z3xz6_check_spectrum as z
 
-DATA = Path(__file__).resolve().parents[1] / "data" / "z3xz6_yukawas.json"
-MODELS = ("A6-0-0", "A6-1-2", "B10-1-0", "A35-1-0")
+HERE = Path(__file__).resolve().parents[1] / "data"
+MODELS = ("A6-0-0", "A6-1-2", "A8-2-1", "B10-1-0", "A35-1-0")
+_stored = z.stored
+
+
+def stored(name):
+    """z.stored, and A8 (case A) from the files of z3xz6-siblings."""
+    if name != "A8":
+        return _stored(name)
+    a = json.loads((HERE / "z3xz6_sib_fields.json").read_text(encoding="utf8"))
+    r = json.loads((HERE / "z3xz6_siblings.json").read_text(encoding="utf8"))["rows"]
+    r = next(x for x in r if x["model"] == ["A8", 2, 1])
+    return {"row": {**a["A8_t2_l1"]["definition"], "216 delta": None, "Y": r["Y"],
+                    "a, b, w": (np.array(r["co"]) / 2).tolist()}}
+
+
+z.stored = stored
 
 
 def sharp(fields):

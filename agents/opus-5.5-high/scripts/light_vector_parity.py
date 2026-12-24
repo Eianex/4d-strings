@@ -1,4 +1,4 @@
-# ruff: noqa: E501, E741
+# ruff: noqa: E501, E741, UP031
 """Discrete remnants (Z2, Z3 inside gauge charges, sectors, H-momentum and right momentum) of a model of the task light-vector.
 Run: python MODEL WIDE.json P [SETS.json]
 
@@ -6,7 +6,6 @@ A character g with values in Z_P leaves invariant every allowed term of W. Vevs:
 the surplus of each class is what no mass term can remove. Exhaustive over all P^m characters; exact integers. A character is kept when
 no exotic is forced to stay massless and the Fayet-Iliopoulos term can be cancelled by neutral vevs (linear program)."""
 
-import itertools
 import json
 import sys
 from collections import Counter

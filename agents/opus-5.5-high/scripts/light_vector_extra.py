@@ -1,4 +1,4 @@
-# ruff: noqa: E501, E741
+# ruff: noqa: E501, E741, UP031
 """Tests added after the start of the task light-vector: Yukawa ranks, proton terms, F = 0. Run: python SETS.json MODEL WIDE.json [KMAX] [vR]
 
 Superpotential terms (three charged fields) v^k, k <= KMAX, every selection rule, hidden invariants exact up to six fields, random coefficients of
@@ -148,7 +148,13 @@ def report(name, n, X):
     uel = np.einsum("tue,ux,ey->txy", ue, zu, ze)
     a = np.einsum("dt,tab->dab", pinv, qq)
     b = np.einsum("dt,txy->dxy", pinv, uel)
-    ql = np.einsum("qdl,lb->dqb", yd, zl)
+    zp = zl
+    if X.M.r(X.h):  # the partner of H_u is H_d, not a lepton
+        i = L.index(X.M.partner(X.h))
+        zp = zl[[j for j in range(len(L)) if j != i]]
+        zp = np.insert(zp, i, 0, 0)
+    ql = np.einsum("qdl,lb->dqb", yd, zp)
+    print("  dimension 4 without H_d: Q d L %.1e" % abs(np.einsum("qdl,da,lb->qab", yd, zd, zp)).max())
     udh = np.einsum("uab,ux,by->axy", ud, zu, zd)
     five, right = np.einsum("dab,dqc->abqc", a, ql), 2 * np.einsum("dxy,dzw->xyzw", b, udh)
     print("  dimension 5 in 1/M*: QQQL %.1e, u u d e %.1e" % (abs(five).max(), abs(right).max()), "= %.1e, %.1e per 2.4e18 GeV" % tuple(abs(t).max() * 2.4e18 / X.star for t in (five, right)))

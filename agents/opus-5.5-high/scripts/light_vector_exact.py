@@ -5,7 +5,7 @@ Run: python MODEL WIDE.json SECONDS KMAX CHI N|no DUMMY YUKAWA(q,l,ql,no) [OUT.j
 Terms of at most KMAX vevs. Light fields are null vectors of the mass matrices, so "all pairs massive and rank 3" is one statement on block matrices:
   quarks  rows q^c,          columns anti-q^c and Q                      must have full row rank;
   leptons rows L and anti-l^c, columns H_u-type and l^c                   must have full row rank;
-  d       rows anti-d,        columns d and DUMMY extra columns (pairs left to v_R).
+  d       rows anti-d,        columns d and DUMMY extra columns: pairs left to v_R, by a term anti-d q^c N v^k (N given) or by assumption (N = no).
 Generic rank = largest matching, an upper bound for any coefficients. If a matching is short, Hall's theorem gives rows W whose neighbours are too few:
 some term from W to a new column must be on. The tree branches over those terms; each branch forbids the terms of its elder sisters, so nothing is visited twice.
 A set of vevs is alive if both real covectors exist (H_u and chi' protected at every order; linear program) and it has one component of each multiplet.
@@ -19,7 +19,7 @@ from collections import Counter
 import a2cubed_check_models as cm
 import light_vector_lib as lv
 import numpy as np
-from light_vector_dive import Dive
+from light_vector_dive import Dive, Repair
 from scipy.sparse import csr_matrix
 from scipy.sparse.csgraph import maximum_bipartite_matching
 
@@ -58,7 +58,12 @@ class Tree:
                 self.put("P", j[0], i[0], sets)
         for x in self.rows["d"]:
             for n in range(dummy):
-                self.graph["d"][x, ("v_R", n)] = {frozenset()}
+                if N is None:  # assumed, not derived: only for a proof that nothing works
+                    self.graph["d"][x, ("v_R", n)] = {frozenset()}
+                    continue
+                for y in M.of(lv.D, 1):  # anti-d q^c N v^k or anti-d q^c N' v^k: a real mass term proportional to v_R
+                    for z in (N, M.partner(chi)):
+                        self.put("d", x, ("v_R", n), D.triple((x, y, z)))
         if ql[0]:
             for q in M.of(lv.Q):
                 for u in M.of(lv.U):
@@ -67,6 +72,7 @@ class Tree:
             for x in M.of(lv.L, 0):
                 for e in M.of(lv.E):
                     self.put("l", x, e, D.triple((x, e, hd)))
+        self.rng = None
         self.cert, self.stat = np.zeros((0, len(D.V)), bool), Counter()
         # terms dead on their own
         for g in self.graph.values():
@@ -149,7 +155,7 @@ class Tree:
                     self.stop = len(self.found) >= keep
                 return
             br = min(br, key=len)
-            kids = sorted(br, key=lambda s: (len(s - C), sorted(s)))
+            kids = sorted(br, key=lambda s: (len(s - C) + (self.rng.random() * 2 if self.rng else 0), sorted(s)))
             dead = list(dead)
             for s in kids:
                 if any(z <= C | s for z in dead):
@@ -163,7 +169,30 @@ class Tree:
         return not self.stop
 
 
-def main(name, wide, seconds, kmax, chi, N, dummy, yuk, out=""):
+def closer(T, rng, tries=6):
+    """leaf(C): fill the set until D = 0 has an exact point with SU(3) x SU(2) x SU(2)_R x U(1)_X left; N is any partner of an l^c the covector allows."""
+    M, D, memo = T.M, T.D, {}
+    st = M.st
+    lu = {st.u[b] for b in np.flatnonzero(abs(st.Y[st.H.index(T.h)]).max(0) > 0)}
+
+    def leaf(C):
+        T.stat["leaf"] += 1
+        for N in [T.N] if T.N else [M.partner(e) for e in M.of(lv.E, 1)]:
+            if D.cone(T.T1, set(C), [M.partner(T.chi), N]) is None:
+                continue
+            if N not in memo:
+                memo[N] = Repair(D, T.h, T.chi, N, rng, lu)
+                memo[N].no = []
+            S = memo[N].close([(0, 0, 0, 0, C)], tries)
+            st.set_vevs(D.V)
+            if S:
+                return {"H": T.h, "chi": T.chi, "N": N, "S": S}
+        return None
+
+    return leaf
+
+
+def main(name, wide, seconds, kmax, chi, N, dummy, yuk, out="", keep="1", seed="0"):
     M = lv.LR(lv.load(name, wide))
     eb, e = M.of(lv.EB, 1), M.of(lv.E, 1)
     chi = tuple(map(int, chi.split(".")))
@@ -172,15 +201,16 @@ def main(name, wide, seconds, kmax, chi, N, dummy, yuk, out=""):
     for n in Ns:
         T = Tree(M, int(kmax), chi, n, int(dummy), yuk)
         t0 = time.time()
-        done = T.run(float(seconds))
+        rng = np.random.default_rng(int(seed))
+        T.rng = rng if int(seed) else None
+        done = T.run(float(seconds), int(keep), closer(T, rng) if out else None)
         print(name, "chi'", chi, "N", n, "k <=", kmax, "d pairs left to v_R", dummy, "Yukawas", yuk, "| terms", sum(len(s) for g in T.graph.values() for s in g.values()),
               "| EXHAUSTED" if done else "| time over or found", dict(T.stat), "depth", max(T.deep), "found", len(T.found), round(time.time() - t0), "s", round(cm.memory()), "MB", flush=True)
         if T.found:
-            C = [T.D.V[i] for i in sorted(T.found[0][0])]
-            print("  vevs", C, flush=True)
+            print("  vevs", [T.D.V[i] for i in sorted(T.found[0][0])], flush=True)
             if out:
                 with open(out, "w", encoding="utf8") as fo:
-                    json.dump({"chi": chi, "N": n, "C": C}, fo)
+                    json.dump([x for _, x in T.found], fo)
 
 
 if __name__ == "__main__":

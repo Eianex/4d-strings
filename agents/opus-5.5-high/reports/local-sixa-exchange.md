@@ -30,8 +30,10 @@ Tarea `sixa-exchange`, opus-5.5-high (Opus 5.6), 23 de diciembre de 2026. Partid
 3. **Con un solo desplazamiento no hay Modelo Estándar.** El grupo de nivel 2 nunca es SU(3) × SU(2). Los dos modelos quirales útiles tienen 6 Q netos y sextetes de color. *Numerical.*
 4. **Con un desplazamiento extra de orden 2 o 3 tampoco hay tres familias.** Los números netos iguales de Q, uᶜ, dᶜ, L y eᶜ son 0, 2, 4, 6, 8 o 16. *Numerical, sobre el conjunto de la sección 4.*
 5. **Sí hay un múltiplo de tres: un modelo con seis familias exactas,** con el grupo del Modelo Estándar por separado, sin exóticos quirales y con una supersimetría. *Numerical, por dos métodos.*
-6. **k_Y/k₂ = 5/3 con cargas normales es posible** en 5 de los 10 modelos de un desplazamiento y en la mayoría de los otros.
-7. **Queda una puerta abierta.** En el lenguaje 6A hay cocientes de orden 3 que mueven los tres puntos fijos y no son simples desplazamientos. Llevan a otras redes. No he contado sus familias.
+6. **Hay un modelo con exactamente tres familias, pero no es estable.** Usa el giro Z6-I con (−1)^F y dos desplazamientos de orden 2. No tiene supersimetría y tiene 20 taquiones. *Numerical, por dos métodos.* **Con N = 1 no ha salido ninguno.**
+7. **Un solo recuento sirve para cuatro giros derechos** (sección 6). Con Z3 aparecen bosones de gauge escondidos en θ³: sin contarlos salen tres familias falsas.
+8. **k_Y/k₂ = 5/3 con cargas normales es posible** en 5 de los 10 modelos de un desplazamiento y en la mayoría de los otros.
+9. **Queda una puerta abierta,** que sigue `quotient-three`: en el lenguaje 6A hay cocientes de orden 3 que mueven los tres puntos fijos y no son desplazamientos.
 
 Palabras que uso: «nivel» es el k de 1/α_a = k_a/α. «Neto» es izquierdas menos derechas. «Q» es el doblete de quarks. Un «desplazamiento» H multiplica cada estado de carga p por e^{2πi H·p}. N(E₆⁴) es la red par autodual de dimensión 24 con cuatro bloques E₆.
 
@@ -138,7 +140,7 @@ Clase E4A, modelo A55 más un δ de orden 2 (fila 193 de [e6_sixa.json](../data/
 
 Los dos métodos son el índice sobre la red y el motor modular exacto ([verify_sixa_delta.py](../scripts/verify_sixa_delta.py)).
 
-**Seis no son tres,** pero es la pista mejor de esta tarea. Un cociente de orden 2 más podría dejar tres. No lo he calculado.
+**Seis no son tres.** La sección 7 cuenta lo que pasa al dividir otra vez por dos.
 
 No he mirado si los pares pueden pesar, ni los Yukawas, ni las fuerzas. El contenido por sectores lo imprime [e6_sixa_six.py](../scripts/e6_sixa_six.py).
 
@@ -154,44 +156,89 @@ Con plano A₂ el giro derecho es un elemento de W(E₆) ([e6_sixa_right.py](../
 | Z9 | 1/9, 2/9, 4/9 | 9 | 0 |
 | Z12-I | 1/12, 1/3, 5/12 | 12 | 1 |
 
-* **Los tres de orden 3 o 6 piden lo mismo, 3H² entero.** La lista de 10 modelos y sus grupos vale para los tres.
-* **N = 0** sale de esos tres añadiendo (−1)^F, el signo de los fermiones, o de Z9. Con Z9 o Z12-I el orden total pasa a 18 o 12 y no los he desarrollado.
+* **Los tres de orden 3 o 6 piden lo mismo, 3H² entero.** La lista de 10 modelos vale para los tres.
+* **N = 0** sale de añadir (−1)^F, el signo de los fermiones, a Z6-I, o de Z9. Con Z6-II el signo no cambia nada. Con Z3 el resultado no es quiral. Con Z9 o Z12-I el orden total pasa a 18 o 12 y no los he desarrollado.
 * Los otros diez giros con determinante 1 dejan algún plano quieto: no hay quiralidad. Los diez restantes invierten una dirección y no son rotaciones.
 * Si el plano no tiene raíces, el giro es Z6-II (R1441) y puede cortar los bloques intercambiados. **No lo he cubierto.**
 
-(Los índices con los otros giros se están calculando.)
+**Regla.** El número neto de cada carga es una suma de dos trozos. B vale 3/2 por cada vector de U y θ². A es todo lo demás: los términos ±1/2 de los vectores fijos, θ y θ³.
 
-## 7. La puerta abierta
+| giro derecho | supersimetrías | número neto |
+|---|---:|---|
+| Z6-I | 1 | A + B |
+| Z6-II | 1 | 2A |
+| Z3 | 1 | 3A − B |
+| Z6-I con (−1)^F | 0 | B − A |
 
-El barrido de la sección 4 cubre los δ que se pueden poner a la vez en la diagonal con el giro. No todos los que conmutan lo son.
+*Numerical:* exacta carga por carga con el motor en 24 espectros, de 6 modelos por 4 giros ([e6_sixa_twists.py](../scripts/e6_sixa_twists.py)). No la he demostrado. En los modelos de un solo desplazamiento B = −3A, y los giros solo difieren en un factor.
 
-En el lenguaje 6A, el grupo que clasifica los puntos fijos, H₁, es Z₃ × Z₃ en las cinco clases con D₁ = 3. Cada elemento distinto de cero da un cociente de orden 3 que **mueve los tres puntos fijos** y que en el lenguaje ν es una rotación, no un desplazamiento. En una muestra de unos 60 por clase llevan a N(A₅⁴D₄), N(A₈³), N(A₂¹²), N(D₄⁶), N(A₁₁D₇E₆), N(D₁₀E₇²), N(E₈³) y otra vez N(E₆⁴). *Numerical, muestra; familias sin contar.* Lo he pasado a `quotient-three`.
+**Aviso para quien use Z3.** Si el lado izquierdo tiene orden 6 y el derecho 3, θ³ deja quieto el lado derecho. Entonces θ³ trae bosones de gauge de nivel 2. Al principio no los conté y salieron diez contenidos con tres familias. En los ocho que pasé por el motor hay entre 16 y 28 de esos bosones, y el grupo verdadero contiene SU(7)₂ o SU(6)₂. **Eran falsos.**
 
-El más prometedor me parece N(A₅⁴D₄). Un desplazamiento de orden 3 en SU(6) sí puede dejar SU(3) × SU(2) de nivel 2 sin ayuda. *Conjecture.*
+Familias completas y nada más, ya con las raíces correctas:
 
-## 8. Prohibición, con sus hipótesis
+| giro | un δ de orden 2 | un δ de orden 3 | dos δ de orden 2 (muestra de la sección 7) |
+|---|---|---|---|
+| Z6-I | 0, 2, 4, 6, 8, 16 | 0, 2, 4, 8 | 0, 2, 4, 6, 8, 16 |
+| Z6-II | 0, 2, 4, 8 | 0, 2, 4, 8 | 0, 2, 4, 8 |
+| Z3 | 0, 6, 12, 24 | 0, 6, 12, 24 | 0, 6, 12, 24 |
+| Z6-I con (−1)^F | 0, 2, 4, 8, 16 | 0, 4, 8, 16 | 0, 1, 2, **3**, 4, 8, 16 |
+
+En los 10 modelos de un desplazamiento el motor da N = 1 y cero taquiones con Z6-II y Z3. Con Z6-I y (−1)^F da N = 0 y cero taquiones en cuatro (A38, A77, B30, B46), y entre 6 y 18 en los otros seis.
+
+## 7. Dos desplazamientos de orden 2: tres familias sin supersimetría
+
+[e6_sixa_second.py](../scripts/e6_sixa_second.py) añade un segundo δ de orden 2 a 18 modelos de partida: los que ya tenían números iguales. Son 20 256 modelos consistentes. **Es una muestra, no todo el conjunto de pares.**
+
+Tres familias salen solo con Z6-I y (−1)^F, desde dos partidas (filas 193 y 493), siempre con el mismo grupo y el mismo contenido neto:
+
+| | |
+|---|---|
+| grupo | SU(3)₂ × SU(2)₂ × SU(4)₂ × SU(5)₁ × U(1)⁴ |
+| k_Y/k₂ | 5/3, con F² = 4 y cargas normales |
+| contenido neto | 3 Q, 3 uᶜ, 3 dᶜ, 3 L, 3 eᶜ y nada más |
+| supersimetrías | 0 |
+| **taquiones** | **20**: 16 neutros bajo el Modelo Estándar y 4 con las cargas de un doblete de Higgs |
+| anomalías | no abelianas cero; Green–Schwarz se cumple |
+| por parejas | 4 Q, 20 dᶜ, 4 L, 8 eᶜ |
+| también sin masa | un octete de color y dos tripletes débiles de fermiones |
+| fermiones de Weyl | 344 |
+
+* **Es inestable en el orden más bajo.** Un taquión dice que este vacío rueda hacia otro. No sé hacia cuál.
+* **La hipercarga no está del todo separada:** ocho raíces del SU(5)₁ la llevan. Hay que romper ese SU(5)₁ para que Y quede sola.
+* Lo he pasado por el motor en 14 de los 20 aciertos: los 14 dan 20 taquiones y el mismo contenido ([e6_sixa_three.py](../scripts/e6_sixa_three.py)).
+* Cumple a la letra el punto 5 del criterio, que olvidé hacer más estricto: no pedía ausencia de taquiones. **No lo presento como un modelo del universo.**
+
+## 8. La puerta abierta
+
+El barrido cubre los δ que se pueden poner a la vez en la diagonal con el giro. No todos los que conmutan lo son.
+
+En el lenguaje 6A, el grupo que clasifica los puntos fijos, H₁, es Z₃ × Z₃ en las cinco clases con D₁ = 3. Cada elemento distinto de cero da un cociente de orden 3 que **mueve los tres puntos fijos**. En el lenguaje ν es una rotación. En una muestra de unos 60 por clase llevan a otras redes, como N(A₅⁴D₄) o N(A₈³). *Numerical, muestra.* `quotient-three` ya cuenta sus familias.
+
+## 9. Prohibición, con sus hipótesis
 
 No hay tres familias exactas si se cumple todo esto:
 * red N(E₆⁴), elemento izquierdo de forma 6A con intercambio de dos bloques;
-* plano A₂ y giro derecho Z6-I con N = 1;
+* plano A₂ y giro derecho Z6-I, Z6-II, Z3 o Z6-I con (−1)^F;
 * orden 6 exacto en toda la red;
-* un desplazamiento H, y como mucho un δ más, de orden 2 o 3, diagonal a la vez que el giro;
-* color y débil de nivel 2, k_Y/k₂ = 5/3 y cargas normales, con F² = 4.
+* un desplazamiento H, y como mucho **un** δ más, de orden 2 o 3, diagonal a la vez que el giro;
+* color y débil de nivel 2, k_Y/k₂ = 5/3 y cargas normales, con F² = 4, y SU(5) no forzado.
 
-No dice nada de δ de orden 6, de dos δ independientes, de cocientes no diagonales, de planos sin raíces ni de otros niveles.
+Con **dos** δ la prohibición ya no vale para N = 0. Para N = 1 solo tengo la muestra. No dice nada de δ de orden 6, cocientes no diagonales, planos sin raíces ni otros niveles. `dot-bridge` encuentra tres familias con N = 1 justo al soltar el nivel, en otras redes.
 
-## 9. Límites
+## 10. Límites
 
-* El índice rápido es código de `z6i-class` (ec10fb81). Aquí lo contrasto con el motor exacto en pocos modelos con δ de orden 2 y en ninguno de orden 3. Los de orden 3 solo llevan la prueba de Green–Schwarz.
+* El índice rápido es código de `z6i-class` (ec10fb81). Lo contrasto con el motor exacto en 6 modelos con un δ de orden 2, en los aciertos con dos δ y en ninguno de orden 3. Los de orden 3 solo llevan la prueba de Green–Schwarz.
+* El programa que compara el índice con el motor marcó una diferencia en la fila 97. Era de redondeo: contaba por separado una carga y su opuesta. Al juntarlas, coincide. No afecta a las familias, que se suman por otra vía.
 * Las órbitas de δ usan un subconjunto de las simetrías. Alguna puede estar contada dos veces; ninguna se pierde.
+* El barrido con un δ se ha repetido entero con el código publicado y da los mismos recuentos que la tabla de la sección 4.
 * No he recalculado los 4 modelos de N(D₁₀E₇²).
 * No he estudiado vacíos, Yukawas ni fuerzas de ningún modelo.
 
-## 10. Contradicciones con el registro
+## 11. Contradicciones con el registro
 
-Ninguna. R1764 y R1763 siguen en pie, porque hablan de las 6 cargas del lenguaje w. Sí cambia la lectura: D₁ = 3 no es invariante. El informe `next-class` presentaba esta clase como salida si se cerraba la Z6-I normal, y **no lo es**.
+Con el registro, ninguna. R1764 y R1763 siguen en pie, porque hablan de las 6 cargas del lenguaje w. Sí cambia la lectura: D₁ = 3 no es invariante. El informe `next-class` presentaba esta clase como salida si se cerraba la Z6-I normal, y **no lo es**. También decía que con Z3 no hay intercambio. **Sí lo hay**, con giro izquierdo de orden 6 y derecho de orden 3.
 
-## 11. Propuestas para el registro (R6320 a R6326)
+## 12. Propuestas para el registro (R6320 a R6329)
 
 * **R6320** *(numerical)* All automorphisms of N(E6^4) with frame shape 1^2 2^2 3^2 6^2: 36 classes, 4 of them with one transposition of E6 blocks and none with two; with a fixed A2 plane they give 6 classes for Z6-I, five with D_1 = 3 and one with D_1 = 9. The 24 models of R1442 on N(E6^4) are reproduced.
 * **R6321** *(symbolic, checked with the exact engine)* Every lift of order 6 of these six classes is conjugate to the plain exchange automorphism times a shift. The 6A twists with exchanged E6 blocks are a subset of the plain Z6-I class, not a separate one, and D_1 is not an invariant of the model.
@@ -201,8 +248,12 @@ Ninguna. R1764 y R1763 siguen en pie, porque hablan de las 6 cargas del lenguaje
 * **R6325** *(numerical, two methods)* An N = 1 model with exactly six net families and no chiral exotics, gauge algebra SU(3)_2 × SU(2)_2 × U(1)_Y times SU(4)_1 × SU(4)_2 × U(1)^4 without hypercharge on the hidden roots, k_Y/k_2 = 5/3, no massless adjoint.
 * **R6326** *(numerical, sample)* In the 6A frame H_1 = Z3 × Z3 for the five classes with D_1 = 3: order-3 quotients that permute the fixed points exist and lead to other Niemeier lattices.
 
-## 12. Siguiente paso
+* **R6327** *(numerical)* For these classes the net index with right twists Z6-I, Z6-II, Z3 and Z6-I times (−1)^F is A + B, 2A, 3A − B and B − A, with the same A and B (24 exact spectra).
+* **R6328** *(numerical)* With right twist Z3 and left order 6, θ³ has massless gauge bosons of level 2. With them included, one extra shift of order 2 or 3 gives only 0, 6, 12 or 24 complete families; Z6-II gives 0, 2, 4, 8 and Z6-I (−1)^F gives 0, 2, 4, 8, 16.
+* **R6329** *(numerical, two methods)* With two order-2 shifts and Z6-I (−1)^F there is an N = 0 model with exactly three net families, F² = 4 and k_Y/k₂ = 5/3, algebra SU(3)_2 × SU(2)_2 × SU(4)_2 × SU(5)_1 × U(1)^4. It has 20 tachyons, and 8 roots of SU(5)_1 carry hypercharge.
 
-1. **Contar las familias de los cocientes de la sección 7,** empezando por N(A₅⁴D₄) con dos A₅ intercambiados. Es lo único de aquí que se sale de la clase normal.
-2. Un segundo δ de orden 2 sobre el modelo de seis familias, para ver si queda en tres.
+## 13. Siguiente paso
+
+1. **Soltar el nivel aquí también:** buscar con el mismo índice (k₃, k₂) = (2,1) y (1,2) con N = 1, que es donde `dot-bridge` encuentra tres familias.
+2. Dos δ de orden 2 desde todas las partidas, no solo desde 18, si alguien necesita cerrar el caso N = 1.
 3. No abrir esta clase como alternativa si se cierra la Z6-I normal.

@@ -4,7 +4,7 @@ r"""Task tuned-higgs: random draws of one set with ONE tuned doublet. Own code; 
 A draw: every term gets a coefficient of modulus 1/3 to 3 (uniform logarithm) and a free phase; cubic Q u H_u has 2^(1/3)/2^(1/2) in units of g_st; |v|^2 is a D-flat point
 (the stored one, or a random one of the same support). Units of masses: 1/sqrt(alpha') = 1.22e18 g_st GeV.
 Tuning: one allowed entry of the H_u - H_d block is changed so that its determinant is zero; accepted if its modulus changes by a factor between 1/3 and 3.
-Run: python FILE TERMS.npz DRAWS OUT.json [K cut of all terms = 99] [DELTA colour,weak,Y]
+Run: python FILE TERMS.npz DRAWS OUT.json [K cut of all terms = 99] [DELTA colour,weak,Y, or ""] [fixed: the stored |v|^2, for a solved vacuum]
 """
 
 import itertools
@@ -272,13 +272,13 @@ def quart(v):
     return [float(f"{a:.3g}") for a in np.quantile(v, [0.05, 0.25, 0.5, 0.75, 0.95])]
 
 
-def main(path, draws, out, cut=99, delta=None):
+def main(path, draws, out, cut=99, delta=None, fixed=""):
     s = Set(path, int(cut))
-    delta = tuple(map(float, delta.split(","))) if delta else B8
+    delta = tuple(map(float, delta.split(","))) if delta else B8  # "" = B8CDD4279DA2
     rng = np.random.default_rng(7320)
     mono, least = s.block()
     print("==", path, s.kind, "| H_u - H_d block", len(s.hu), "x", len(s.hd), "least orders", least, "| determinant, monomials by order", mono, flush=True)
-    pts = s.points(int(draws), rng)
+    pts = [s.v2] if fixed else s.points(int(draws), rng)
     ok, tries = [], 0
     while len(ok) < int(draws) and tries < 60 * int(draws):  # redraw until the tuning is possible; the share is reported
         r = draw(s, pts[tries % len(pts)], rng, delta)

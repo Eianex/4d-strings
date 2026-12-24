@@ -58,13 +58,24 @@ def main(walks, name, draws, out, kw=6):
     y0 = np.array(r0["v"]).T.ravel()
     res, _ = m.eq(y0)
     print("stored point: |F|", f"{np.linalg.norm(res[: 2 * m.N]):.1e}", "|D|", f"{np.linalg.norm(res[2 * m.N :]):.1e}", "FI term", f"{np.linalg.norm(m.b) / 2**0.5:.1e}")
-    y, v = m.newton(y0, 200)
+    y, v = y0, np.inf
+    for i in range(400):  # Model.newton stops at 1e-22, which leaves false masses of size sqrt(V); here V < 1e-30 is asked for
+        r, j = m.eq(y)
+        v = float((r**2).sum())
+        if v < 1e-32:
+            break
+        d = np.linalg.pinv(j, rcond=1e-8 if i < 200 else 1e-6) @ r
+        y = y - d * min(1, 0.1 / np.abs(d).max())
     size = lambda y: np.hypot(y[: m.n], y[m.n :])  # noqa: E731
     z = size(y)
     info = {"stored: |F|, |D|, FI": [float(np.linalg.norm(res[: 2 * m.N])), float(np.linalg.norm(res[2 * m.N :])), float(np.linalg.norm(m.b) / 2**0.5)], "V after Newton": v, "degree of W": int(kw),
             "largest |v| before, after": [float(size(y0).max()), float(z.max())], "largest change of one vev": float(np.abs(y - y0).max()), "fields on (above 1e-4 of the largest)": int((z > 1e-4 * z.max()).sum()),
             "U(1) broken": int(np.linalg.matrix_rank(m.a[:, np.array(m.on)[z > 1e-4 * z.max()]], 1e-7)), "needed": m.v.c.rk - 4}
     print(info, flush=True)
+    if v > 1e-30:
+        print("V above 1e-30: the point is not used")
+        json.dump(info, open(out, "w", encoding="utf8", newline="\n"), indent=1, default=float)
+        return
     vc = np.r_[y[: m.n] + 1j * y[m.n :], 1]
     rng = np.random.default_rng(7328)
     s0, sh = m.slot["H L"], m.shape["H L"]

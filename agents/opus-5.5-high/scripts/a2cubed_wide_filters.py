@@ -442,7 +442,7 @@ def main(case, hits, out, limit=18):
                 stat["F2, " + " ".join(k for k in ("F3", "F4", "F5") if rec[k + " passes"])] += 1
         rec["definition"] = {k: row[k] for k in ("times", "kappa", "group", "h", "s", "frame")}
         with open(out, "a", encoding="utf8", newline="\n") as fo:
-            fo.write(json.dumps(rec) + "\n")
+            fo.write(json.dumps(rec, default=lambda v: v.item()) + "\n")
     print(case, dict(stat), f"{time.time() - t0:.0f} s {al.memory():.0f} MB", flush=True)
 
 

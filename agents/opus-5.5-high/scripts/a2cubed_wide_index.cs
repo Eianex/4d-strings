@@ -552,27 +552,26 @@ static class Program {
             if (end) { classes++; if (rng == null || rng.NextDouble() < frac) Visit(); } else { int[][] t = new int[n][]; Array.Copy(keep, t, n); Rec(i + 1, nx, f, t); }
         }
     }
-    // Uniform among tuples with a frame: dynamic programme over the orbits, from the last to the first
+    // Uniform among tuples with a frame, by rejection: random classes on all orbits but two, the matching pairs of those two from a table;
+    // a trial with w pairs is accepted with probability w / (largest w). The mean of w also estimates the number of tuples.
     static void Draw(long count) {
-        int no = order.Length; Dictionary<long, double>[] t = new Dictionary<long, double>[no + 1]; t[no] = new Dictionary<long, double> { { 0, 1 } };   // state * 12 + flag -> number
-        for (int i = no - 1; i > 0; i--) {
-            t[i] = new Dictionary<long, double>(); Dictionary<long, double> own = new Dictionary<long, double>(); double z;
-            foreach (Cls c in cls[order[i]]) { long k = c.state * 12 + c.flag; own.TryGetValue(k, out z); own[k] = z + 1; }
-            foreach (KeyValuePair<long, double> x in own) foreach (KeyValuePair<long, double> y in t[i + 1]) { long k = Add(x.Key / 12, y.Key / 12, 1) * 12 + Join((int)(x.Key % 12), (int)(y.Key % 12)); t[i].TryGetValue(k, out z); t[i][k] = z + x.Value * y.Value; }
+        int no = order.Length, u = 0, v = 1; long best = -1;
+        for (int i = 0; i < no; i++) for (int j = i + 1; j < no; j++) { long z = (long)cls[i].Length * cls[j].Length; if (z <= 1000000 && z > best) { best = z; u = i; v = j; } }
+        int nu = cls[u].Length, nv = cls[v].Length; long[] st = new long[nu * nv]; int[] id = new int[nu * nv];
+        for (int i = 0; i < nu; i++) for (int j = 0; j < nv; j++) { st[i * nv + j] = Add(cls[u][i].state, cls[v][j].state, 1); id[i * nv + j] = i * nv + j; }
+        Array.Sort(st, id); Dictionary<long, int> at = new Dictionary<long, int>(); int wmax = 0;
+        for (int i = 0, b = 0; i < st.Length; i++) { if (i == 0 || st[i] != st[i - 1]) { at[st[i]] = i; b = i; } wmax = Math.Max(wmax, i - b + 1); }
+        int[] rest2 = Enumerable.Range(0, no).Where(o => o != u && o != v).ToArray(); double pre = 1; foreach (int o in rest2) pre *= cls[o].Length;
+        double sum = 0, sq = 0; long trials = 0; List<int> ok = new List<int>();
+        while (classes < count) {
+            long need = goal; int fl = 0, k; trials++; ok.Clear();
+            foreach (int o in rest2) { k = pick[o] = rng.Next(cls[o].Length); need = Add(need, cls[o][k].state, -1); fl = Join(fl, cls[o][k].flag); }
+            if (!at.TryGetValue(need, out k)) continue;
+            for (; k < st.Length && st[k] == need; k++) if (Ok(Join(fl, Join(cls[u][id[k] / nv].flag, cls[v][id[k] % nv].flag)))) ok.Add(id[k]);
+            sum += ok.Count; sq += (double)ok.Count * ok.Count; if (rng.NextDouble() * wmax >= ok.Count) continue;
+            k = ok[rng.Next(ok.Count)]; pick[u] = k / nv; pick[v] = k % nv; classes++; Visit();
         }
-        Dictionary<long, KeyValuePair<int, double>[]>[] by = t.Select(x => x == null ? null : x.GroupBy(k => k.Key / 12).ToDictionary(g => g.Key, g => g.Select(k => new KeyValuePair<int, double>((int)(k.Key % 12), k.Value)).ToArray())).ToArray();
-        Func<int, long, int, double> weight = (i, need, fl) => { KeyValuePair<int, double>[] v; double w = 0; if (by[i].TryGetValue(need, out v)) foreach (KeyValuePair<int, double> k in v) if (Ok(Join(fl, k.Key))) w += k.Value; return w; };
-        for (long c = 0; c < count; c++) {
-            long need = goal; int fl = 0;
-            for (int i = 0; i < no; i++) {
-                Cls[] q = cls[order[i]]; double[] w = new double[q.Length]; double sum = 0;
-                for (int k = 0; k < q.Length; k++) sum += w[k] = weight(i + 1, Add(need, q[k].state, -1), Join(fl, q[k].flag));
-                if (c == 0 && i == 0) Console.WriteLine("tuples with a frame " + sum.ToString("r"));
-                double r = rng.NextDouble() * sum; int p = 0; while (p < q.Length - 1 && (r -= w[p]) >= 0) p++; while (w[p] == 0) p--;
-                pick[order[i]] = p; need = Add(need, q[p].state, -1); fl = Join(fl, q[p].flag);
-            }
-            classes++; Visit();
-        }
+        double mean = sum / trials; Console.WriteLine("trials " + trials + " tuples with a frame " + (pre * mean).ToString("e4") + " +- " + (pre * Math.Sqrt((sq / trials - mean * mean) / trials)).ToString("e1") + " residual group " + gkey.Length);
     }
     static string Digest(string s) { using (System.Security.Cryptography.MD5 m = System.Security.Cryptography.MD5.Create()) return BitConverter.ToString(m.ComputeHash(Encoding.ASCII.GetBytes(s))).Replace("-", ""); }
     static Part Get(int o) { Part p; if (parts[o].TryGetValue(pick[o], out p)) return p; if (parts[o].Count > 200) parts[o].Clear(); return parts[o][pick[o]] = M.MakePart(o, cls[o][pick[o]].h, cls[o][pick[o]].s); }

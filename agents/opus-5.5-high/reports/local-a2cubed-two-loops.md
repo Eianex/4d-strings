@@ -75,3 +75,17 @@ sextete ≥ 2,5 TeV, triplete ≥ 1 TeV. (a) Solo dos copias ligeras, sextete y 
 
 Los encajes con solo sextete y triplete ligeros acaban entre 3·10⁹ y 10¹⁰ GeV. Con masas ≤ M_s v^k el menor v es 0,45 (10¹¹), 0,53 (3·10¹¹) y 0,62 (10¹² GeV), con sextete y triplete en
 su suelo. La diferencia con `a2cubed-28-challenge` no es el segundo lazo: allí los escalares de un par más ligero que m_S van a la masa de su fermión. Aquí van a m_S. *Numerical.*
+
+## Tercer añadido, antes de calcular: ¿qué m_S sale de m_t y m_h?
+
+**Regla.** Dos incógnitas, m_S y tan β; dos datos, m_t y m_h.
+1. En M_s, y_t = 2^(1/6) g₂ cos θ, con θ = 0 si el H_u ligero es solo el del top. **Normalización comprobada en su informe:** es 2^(1/6) g con g = g_st/√2 la fuerza de nivel 2;
+   en función de g_st es 2^(−1/3) g_st = 0,79 g_st, no 1,12 g_st.
+2. Se baja a dos lazos en las fuerzas y uno en los Yukawas, con los pares extra en las masas de los encajes de esta tarea, hasta m_S. Allí y_t(ME) = y_t sen β. Debajo, dos lazos. Salida: tan β(m_S).
+3. λ(m_S) del Modelo Estándar (dos lazos, partida NNLO) = (g₂² + g_Y²)/8 · cos²2β + umbral a un lazo de supercompañeras iguales a m_S, ecs. 8–11 de arXiv:1407.4081 sin los términos
+   proporcionales a λ. La mezcla de stops entra por X̂ = X̃(1 − X̃/12), entre 0 y 3.
+
+**Entradas y errores.** α₃ ± 0,0009; M_t ± 0,6 GeV; M_h = 125,20 ± 0,11 GeV; X̂ entre 0 y 3; y_t en M_s ± 1 %. tan β entre 0,3 y 50. m_S entre 10⁷ y 10¹³ GeV.
+**Encajes usados.** (a) sextete y triplete ligeros y lo demás en M_s, en su punto de menor fallo; (b) todos los vértices de la ventana con d ≥ 10¹⁶, sextete libre y g_st ≤ 1,5.
+**Decisión.** «Compatible con el protón» si el intervalo de m_S, con todos los errores a la vez, toca 2·10¹¹–2·10¹² GeV. Si hay θ, solo cota.
+**Caso general** (tan β libre, sin usar y_t): qué m_S permite m_h para cada tan β.

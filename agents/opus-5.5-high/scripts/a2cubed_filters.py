@@ -210,16 +210,19 @@ def proton(f, rec):
         c = defaultdict(int)
         for n, chi, gr in rec["kept"]:
             if gr in "AB":
+                if ps.best(g.test([(np.array(chi, dtype=object), n)]) or []) != gr:
+                    raise ValueError(f"stored character {chi} of {n} is not of grade {gr}: another basis")
                 c[classify(g, n, chi) or "-"] += 1
         cl = dict(c)
     else:
         cl = {}
-    return {"classes": cl, "parity": sum(x[2] == "parity3" for x in rec["kept"]), "passes": any(k != "R" and "splits" not in k and k != "-" for k in cl)}
+    return {"classes": cl, "parity": rec.get("orders", {}).get("2", {}).get("grade parity3, D-flat", sum(x[2] == "parity3" for x in rec["kept"])), "passes": any(k != "R" and "splits" not in k and k != "-" for k in cl)}
 
 
 # ---------------------------------------------------------------- models
 def known(rows):
-    scan = {r["row"]: r for r in map(json.loads, open(DATA / "a2cubed_proton_scan.jsonl", encoding="utf8"))}
+    # the second file repeats order 3 for ten contents: their stored characters are written in another basis of the charge group
+    scan = {r["row"]: r for n in ("a2cubed_proton_scan.jsonl", "a2cubed_filters_rescan.jsonl") for r in map(json.loads, open(DATA / n, encoding="utf8"))}
     spec = ps.rows(DATA / "a2cubed_check.jsonl")
     for r in rows or sorted(spec):
         o, t, fac = spec[r]

@@ -341,3 +341,28 @@ python agents/opus-5.5-high/scripts/e6_s5c_hidden_mass.py JOINT.json     # 10 s
 
 **Siguiente paso exacto:** buscar vevs con F = D = 0 donde también se anule la pendiente del condensado en las cinco direcciones libres, y
 repetir allí top, pares y fuerzas. Si no existen, m₃/₂ no puede venir de este condensado en S5c con estos 17 vevs.
+
+## 12. Parte 3: argumento y regla, escritos y subidos antes de calcular
+
+**Pregunta.** Con los 17 vevs, ¿pueden cumplirse a la vez F = D = 0 (órdenes 4 y 5) y un condensado estacionario, con Σ|F|² ≤ 3 m₃/₂² M_P²?
+
+**Lo que ya sé al escribirla.** En papel me sale que no. W = Σφ_a P_a(s) + w, con φ_a los campos apagados y w ∝ m_h^{1/3} el condensado. Doy peso 1 a
+los vevs, salvo peso 0 al 31, y a cada φ_a el peso opuesto al de P_a. Los términos de W pesan 0 y los dos de m_h pesan 3. Sumando p_i s_i F_i:
+
+    Σ p_i s_i F_i = w + W Σ p_i |s_i|²,   y Cauchy da   Σ|F|² / |W|² ≥ (1 + a)²/a ≥ 4 > 3,   con a = κ² Σ|s_i|² sin el 31.
+
+Vale con W ≈ w, cualquier toro y cualquier coeficiente. No usa D = 0 ni la ecuación del dilatón: F_S², F_T² y D² solo suman.
+
+**Supuestos por comprobar:** esos pesos con los monomios exactos; ningún término de W o m_h de orden 6; métrica 1, con el tamaño de corrección que
+haría falta para romperlo; φ_a pequeños, con el valor que haría falta para romperlo.
+
+**También he visto un fallo mío en la parte 2:** olvidé el factor g_st de los acoplos de orden 5. Hay que rehacer las «mezclas mejores» 16, 12 y 172.
+
+**Regla.** R es Σ|F|²/(3|W|²) solo de los vevs, con φ_a en su mejor valor.
+
+* **Cerrado:** los pesos salen exactos, y ninguna minimización (al menos 10 por punto, F = D = 0 y límites de control de `s5c-joint`) baja de R = 1
+  ni de la cota. La corrección de métrica necesaria tiene que superar el límite δ < 0,5.
+* **Abierto:** cualquier minimización con R ≤ 1. Entonces busco vevs como pide el paso 3.
+* **Indeciso:** los pesos salen pero falla otro supuesto. Se dice cuál.
+
+Si una minimización baja de la cota, el argumento o el código está mal: paro y lo digo.

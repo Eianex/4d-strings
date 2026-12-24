@@ -9,8 +9,10 @@ each of the 384 supports has exactly one of the three. y = g_st^3 |I(z)| alpha' 
 `vectors`  massless vectors of S5c neutral under the 14 Cartan charges.
 `serve`    all the tests at those tori: top, charm, pairs, forces with m_S = m_3/2.
 `tuned`    the same at tori where the second up entry is tuned to zero (one more condition).
+`gauge`    lightest state that takes a vev to any other field.
+`walk`     along the last free modulus from two of the tuned tori.
 Run: python FILE bound|vectors [--save]; python FILE maxima|serve TORUS.pkl [--save]
-     python FILE tuned TORUS.pkl ORB5.pkl [--save]
+     python FILE tuned|gauge|walk TORUS.pkl ORB5.pkl [--save]
 """
 
 import json
@@ -290,6 +292,44 @@ def serve(args):
     return out
 
 
+class Gauge:
+    """Lightest state of the torus that takes a vev of the 24 even fields to any field of the table
+    (e6_six_couplings.Light only had the exchanges between two vevs of STAR)."""
+
+    def __init__(self, fam, orb):
+        import e6_s5c_decision as sd
+        import e6_six_couplings as six
+        self.light = g = six.Light(fam, orb)
+        f, seen = fam.t.f, {tuple(k) for k in g.charges}
+        for a in (six.SING[i] for i in sd.E24):
+            for b in range(len(f)):
+                d = np.array(f[a].q, float) - np.array(f[b].q, float)
+                if a != b and (f[a].a, f[a].b) == (f[b].a, f[b].b) and not {
+                        tuple(d), tuple(-d)} & seen:
+                    seen.add(tuple(d))
+                    g.add(d, " - ".join(str(six.SING.index(i)) if i in six.SING else f"f{i}"
+                                        for i in (a, b)))
+        g.add(np.zeros(14), "neutral")
+
+    def __call__(self, z):
+        import e6_charm_s5c as cc
+        import e6_large_torus_s5c as lt
+        return self.light.lightest(lt.boost(cc.boost(z)))
+
+
+def gauge(args):
+    """Lightest state coupled to the vevs at every torus used, old and tuned."""
+    import e6_six_couplings as six
+    g, out = Gauge(six.Family(args[0]), args[1]), []
+    rows = list(enumerate(json.loads(six.OUT.read_text())["vacua"]))
+    for name, row in rows + [(f"from {x['start']}, s = {x['s']}", x) for x in json.loads(
+            OUT.read_text()).get("tuned", []) if "z" in x]:
+        m, what = g(np.array(row["z"][0]) + 1j * np.array(row["z"][1]))
+        out.append([name, row["|z|"], row["lightest"], float(m), what])
+        print(out[-1], flush=True)
+    return out
+
+
 def tuned(args, starts=((7, 5), (7, 20), (0, 5), (0, 20), (13, 20), (3, 6), (3, 20), (13, 5))):
     """Tori where the second up entry vanishes too: a third condition on the plane-3 moduli."""
     import e6_charm_s5c as cc
@@ -341,6 +381,71 @@ def tuned(args, starts=((7, 5), (7, 20), (0, 5), (0, 20), (13, 20), (3, 6), (3, 
     return out
 
 
+def walk(args, starts=((13, 20), (3, 6)), steps=8, size=.12):
+    """From two tuned tori, along the last free complex modulus, down delta_12 - ln |I|."""
+    import e6_charm_s5c as cc
+    import e6_large_torus_s5c as lt
+    import e6_six_couplings as six
+    from scipy.optimize import root
+    fam = six.Family(args[0])
+    g, up, out = Gauge(fam, args[1]), Yukawa(fam), []
+    vec = json.loads(six.OUT.read_text())["couplings"]["vectors"]
+    old = {(x["start"], x["s"]): x for x in json.loads(OUT.read_text())["tuned"]}
+    for start in starts:
+        x0, s = old[start], start[1]
+        z = np.array(x0["z"][0]) + 1j * np.array(x0["z"][1])
+        side = x0["judge"]["on"]
+        field, h, step = 5 if side == "v1" else 6, .02, size
+        plane = fam.plane(np.array(vec[side]))
+        i = up(s, z)
+        c, first = up.c[s][int(np.argmin(i))], up.c[s][int(np.argmax(i))]
+
+        def two(z, c=c, field=field, norm=max(i)):
+            return np.array([six.second(fam, field, z) / (fam.n[2] @ z), c.value(lt.boost(
+                cc.boost(z)))[0] / norm])
+
+        def cost(z, first=first):
+            p = lt.boost(cc.boost(z))
+            t, _, x, w = fam.t.thresholds(p)
+            return t[0] - math.log(abs(first.value(p)[0])), [*t, w, w - x[-1] + x[1]]
+
+        def tangent(z, plane=plane, two=two):
+            f = two(z)
+            j = np.array([(two(z + 1e-3 * d) - f) / 1e-3 for d in plane]).T       # 2 x 3
+            u, _, v = np.linalg.svd(j)
+            return v[2].conj() @ plane, v[:2].conj() @ plane
+
+        def project(z, across, two=two):
+            def f(x):
+                y = two(z + (x[:2] + 1j * x[2:]) @ across)
+                return np.r_[y.real, y.imag]
+            r = root(f, np.zeros(4), options={"xtol": 1e-5, "maxfev": 30, "eps": 1e-6})
+            return z + (r.x[:2] + 1j * r.x[2:]) @ across, abs(r.fun).max()
+        now, th = cost(z)
+        for n in range(steps):
+            t, across = tangent(z)
+            d = complex(*(cost(z + h * w * t)[0] - cost(z - h * w * t)[0] for w in (1, 1j)))
+            y, bad = project(z - step * d / abs(d) * t, across)
+            m, what = g(y)
+            new, th = cost(y)
+            row = {"start": list(start), "step": n, "|z|": float(np.linalg.norm(y)), "z": [
+                y.real.tolist(), y.imag.tolist()], "residual": float(bad), "lightest": [
+                    float(m), what], "cost": float(new), "thresholds": th}
+            if bad < 3e-3 and m > .2:
+                a = row | {"on": side, "W": [[q, [v.real, v.imag]] for q, v in six.monomials(
+                    fam, y)]}
+                row["judge"] = judge(fam, up, a, s, k=f"{start[0]}, step {n}")
+            out.append(row)
+            print({a: b for a, b in row.items() if a not in ("judge", "z")}, flush=True)
+            if "judge" in row:
+                show(row["judge"])
+            if bad < 3e-3 and m > .2 and new < now and row["|z|"] < 2.2:
+                z, now, step = y, new, min(1.5 * step, .3)
+            else:
+                step /= 2.5
+    return out
+
+
 def show(r):
     print({k: v for k, v in r.items() if k not in ("vevs", "phases", "draws")}, flush=True)
     for d in r.get("draws", ()):
@@ -351,7 +456,8 @@ def show(r):
 def main(args):
     old = json.loads(OUT.read_text()) if OUT.exists() else {}
     run = {"bound": bound, "vectors": vectors, "maxima": lambda: maxima(args[1:]),
-           "serve": lambda: serve(args[1:]), "tuned": lambda: tuned(args[1:])}
+           "serve": lambda: serve(args[1:]), "tuned": lambda: tuned(args[1:]),
+           "gauge": lambda: gauge(args[1:]), "walk": lambda: walk(args[1:])}
     new = {args[0]: run[args[0]]()}
     new = json.loads(json.dumps(new, default=lambda y: y.tolist() if hasattr(
         y, "tolist") else float(y)).replace("Infinity", '"unbounded"'),

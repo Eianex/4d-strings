@@ -29,3 +29,8 @@ No se cambian después. y_t = g_st³ · |I(z)|/4π² · α′|s s′|, con I(0) 
 **Parada.** Si ningún conjunto llega a y_t = 0,3, se recomienda apartar S5c.
 
 **Añadido después del paso 3** (24 de diciembre, antes de calcularlo; las reglas de arriba no cambian). En los ocho toros la prueba del charm y la de las fuerzas no se cumplen nunca a la vez. Los toros válidos forman una familia de dos números complejos. La segunda entrada up es una función de esos dos números, así que anularla es una condición más y deja una familia de un número complejo. Paso 3b: buscar esos toros, como mucho en 8 intentos desde los toros 0, 7, 13 y 3, y aplicarles las mismas cuatro pruebas con los mismos límites.
+
+**Segundo añadido** (24 de diciembre, después del paso 3b y antes del 3c).
+
+* *Corrección.* La lista de estados de `six-couplings` solo miraba intercambios entre dos vevs de su conjunto. Con todos los campos que pueden recibir un vev aparece un bosón W casi sin masa (3–11 o 3–10) en los toros 0, 6, 7 y 8, y en el que sale del 0 en el paso 3b. No cumplen C1 y no cuentan.
+* *Paso 3c.* Quedan toros válidos con el charm anulado: uno pasa el top y falla las fuerzas, otro al revés por poco. La familia tiene aún un número complejo libre. La recorro desde esos dos puntos (13 con s = 20 y 3 con s = 6), con 8 pasos como mucho cada uno, bajando δ₁₂ − ln|I|. δ₁₂ es el umbral de la cuerda en 1/α₁ − 1/α₂. Las cuatro pruebas y los límites son los mismos, con C1 medido con la lista completa.

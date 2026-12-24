@@ -27,3 +27,5 @@ No se cambian después. y_t = g_st³ · |I(z)|/4π² · α′|s s′|, con I(0) 
 **Paso 4.** Los bosones sin masa contados con la función de partición tienen que ser los 14 de Cartan más los cargados.
 
 **Parada.** Si ningún conjunto llega a y_t = 0,3, se recomienda apartar S5c.
+
+**Añadido después del paso 3** (24 de diciembre, antes de calcularlo; las reglas de arriba no cambian). En los ocho toros la prueba del charm y la de las fuerzas no se cumplen nunca a la vez. Los toros válidos forman una familia de dos números complejos. La segunda entrada up es una función de esos dos números, así que anularla es una condición más y deja una familia de un número complejo. Paso 3b: buscar esos toros, como mucho en 8 intentos desde los toros 0, 7, 13 y 3, y aplicarles las mismas cuatro pruebas con los mismos límites.

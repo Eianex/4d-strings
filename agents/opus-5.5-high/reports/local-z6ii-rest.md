@@ -2,7 +2,15 @@
 
 `opus-5.5-high`, tarea z6ii-rest, 2026-12-24. Partida: `model/opus-5.5-high` 3d21d9d5; clase abierta por `local-adjoint-theorem` (91e2e78c).
 
-(En curso. Primero el criterio.)
+**En pausa, sin respuesta todavía.** Resultados parciales:
+
+* *Numerical, sin comprobar con el motor.* El intercambio x sin desplazamiento propio no sirve: su sector contiene p = 0 y devuelve ocho vectores neutros. El rango izquierdo es 22, no 14, y el nivel 2 no es real.
+  Es el caso del ejemplo de `adjoint_theorem.py`. x necesita un desplazamiento δ en I/2, con δ² entero y fuera de P_I(L). Sobre N(E₆⁴) hay dos clases de δ en el caso A y una en el B (`z6ii_rest_shifts.py`).
+* *Condiciones de los doce sectores* (deducción a mano): δ² entero, 3h² entero, 6 δ·h entero; dos torsiones.
+* *Numerical.* El índice (`z6ii_rest_index.py`) cumple Green–Schwarz en los 8 primeros modelos y en los 100 de la primera muestra.
+* *Muestra de prueba, 100 modelos, solo 2 cocientes por x del caso A, semilla 1.* Familias completas fuera de SU(5): 0 en 37 modelos, 2 en 7, 4 en 4. Dentro de SU(5) salen también impares (1 en 6 modelos).
+  Q neto fuera de SU(5) puede ser impar. Es demasiado pequeña para concluir nada.
+* **Falta el punto 2 del criterio:** el motor modular (`z6ii_rest_engine.py`) no ha terminado ningún modelo. Llegó a 394 MB, por encima del límite, y lo paré.
 
 ---
 

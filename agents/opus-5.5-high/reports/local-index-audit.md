@@ -30,3 +30,10 @@ raíces en ese sector. Si algún negativo usó una lista de raíces recortada, s
 
 **Resultado final**: una tabla con R6187, R6188, R6251 y R6450–R6454: se mantiene, sobre qué conjunto, o qué cambia.
 Lo que siga fuera (desplazamientos V generales de Λ, otras clases) se nombra como no cubierto.
+
+**Ampliación (24 de diciembre, escrita y subida antes de calcularla).** El primer trozo de det 192 ya da modelos (2,2) con tres familias, porque
+color y débil son diagonales que la búsqueda antigua no miraba. El mismo hueco puede existir en las 25 redes de det 768, donde los
+niveles (2,2) solo se buscaron sobre raíces de nivel 2. Ahí el rango es 14 de verdad, así que basta el índice antiguo. Se recorren
+las 29 028 clases con color y débil a nivel 2 cuando al menos uno de los dos es diagonal de dos factores de nivel 1, con el mismo
+filtro, los mismos escalares que unen las mitades y la misma hipercarga (F entero, F² = 4). Un acierto cuenta como modelo si, además, el
+motor exacto coincide y hay vevs con D = 0 (todas las D, con el término de Fayet–Iliopoulos) que dejan solo 12 generadores. F = 0 no se mira.

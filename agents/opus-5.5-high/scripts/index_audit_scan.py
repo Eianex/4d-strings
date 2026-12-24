@@ -140,15 +140,18 @@ def coroots(ro, col, w):
     return np.array([a, b, r[list(w)].sum(0)])
 
 
-def ties(allq, ro, col, w, co):
-    """(scalars that tie colour, scalars that tie the weak force); None for a level 1 factor."""
-    s = allq[np.abs(gram(allq, co)).max(1) < EPS]
-    c = v = None
+def ties(la, col, w):
+    """(scalars that tie colour, scalars that tie the weak force); None for a level 1 factor. la:
+    inner products of the charged massless scalars with the roots."""
+    x, y = la[:, col[0]], la[:, col[1]]
+    z = la[:, w[0]]
     if len(col) == 4:
-        c = s[np.abs(gram(s, ro.r[list(col[:2])])).max(1) > EPS] if len(s) else s
-    if len(w) == 2:
-        v = s[np.abs(gram(s, ro.r[w[0]][None]))[:, 0] > EPS] if len(s) else s
-    return c, v
+        s = (x + la[:, col[2]] == 0) & (y + la[:, col[3]] == 0)
+    else:
+        s = (x == 0) & (y == 0)
+    s &= z + la[:, w[1]] == 0 if len(w) == 2 else z == 0
+    return (int((s & ((x != 0) | (y != 0))).sum()) if len(col) == 4 else None,
+            int((s & (z != 0)).sum()) if len(w) == 2 else None)
 
 
 def names(roots):
@@ -183,14 +186,14 @@ def scan(d, log, which, step):
             if not len(q) or not len(roots):
                 continue
             ro = Roots(roots)
-            allq = np.vstack([a for a, _ in s.values()])
+            la = np.vstack([np.round(gram(a, roots)).astype(np.int8) for a, _ in s.values()])
             done = set()
             for lv, col, w in model(q, n, ro, stat):
                 stat[f"hit {lv}"] += 1
-                co = coroots(ro, col, w)
-                tie = ties(allq, ro, col, w, co)
-                if any(z is not None and not len(z) for z in tie):
+                tie = ties(la, col, w)
+                if 0 in tie:
                     continue
+                co = coroots(ro, col, w)
                 stat[f"tied {lv}"] += 1
                 g = np.abs(np.column_stack([gram(q, q) @ n, gram(q, co)]))
                 g = np.round(np.column_stack([n, g]), 2)
@@ -203,8 +206,7 @@ def scan(d, log, which, step):
                     fo.write(json.dumps({"type": t, "class": i * step, "levels": lv, "group":
                         names(roots), "216 h": np.round(216 * h).astype(int).tolist(),
                         "colour": [int(z) for z in col], "weak": [int(z) for z in w],
-                        "co": np.round(co, 7).tolist(), "ties": [
-                            None if z is None else len(z) for z in tie]}) + "\n")
+                        "co": np.round(co, 7).tolist(), "ties": tie}) + "\n")
         q = {str(k): v for k, v in sorted(stat.items(), key=str) if isinstance(k, tuple)}
         print(json.dumps({"type": t, **{k: v for k, v in stat.items() if isinstance(k, str)},
                           "net Q": q}), len(seen), round(time.time() - t0), "s", flush=True)

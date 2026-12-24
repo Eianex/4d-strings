@@ -1,0 +1,415 @@
+{
+ "golay 21 susy": {
+  "levels": "2,1,13/3",
+  "Weyl of the engine minus listed": 0,
+  "vectors": 43,
+  "extra U(1) from reversed A1": 0,
+  "|Tr q|": 8.683618381637839e-15,
+  "factors": [
+   {
+    "factor": "SU(2)",
+    "level": 1,
+    "sum T": "9",
+    "b all": "-3",
+    "b chiral": "-3",
+    "b pure": "6",
+    "role": "weak",
+    "matter": {
+     "1": 18
+    },
+    "chiral under SM (l1, l2, lw, 6Y) x factor": {
+     "((0, 0, 1, -3), '1')": 3,
+     "((1, 0, 1, -1), '1')": 3,
+     "((0, 0, 1, 3), '1')": 6
+    },
+    "part of Y^2": 0.0,
+    "anomaly sum T q - k Tr q/24": 1.106753577673203e-14
+   },
+   {
+    "factor": "SU(2)",
+    "level": 1,
+    "sum T": "9",
+    "b all": "-3",
+    "b chiral": "-3",
+    "b pure": "6",
+    "role": "contains part of Y",
+    "matter": {
+     "1": 18
+    },
+    "chiral under SM (l1, l2, lw, 6Y) x factor": {
+     "((0, 0, 0, -6), '1')": 3,
+     "((0, 0, 1, -3), '1')": 3,
+     "((0, 1, 0, -2), '1')": 3
+    },
+    "part of Y^2": 0.231,
+    "anomaly sum T q - k Tr q/24": 3.1561482326271977e-15
+   },
+   {
+    "factor": "SU(2)",
+    "level": 1,
+    "sum T": "9",
+    "b all": "-3",
+    "b chiral": "0",
+    "b pure": "6",
+    "role": "contains part of Y",
+    "matter": {
+     "1": 18
+    },
+    "chiral under SM (l1, l2, lw, 6Y) x factor": {
+     "((0, 0, 0, 6), '1')": 3,
+     "((0, 1, 0, 4), '1')": 3
+    },
+    "part of Y^2": 0.231,
+    "anomaly sum T q - k Tr q/24": 5.454685112521304e-15
+   },
+   {
+    "factor": "SU(2)",
+    "level": 1,
+    "sum T": "9",
+    "b all": "-3",
+    "b chiral": "-3/2",
+    "b pure": "6",
+    "role": "contains part of Y",
+    "matter": {
+     "1": 18
+    },
+    "chiral under SM (l1, l2, lw, 6Y) x factor": {
+     "((1, 0, 0, 2), '1')": 3,
+     "((0, 0, 0, 6), '1')": 6
+    },
+    "part of Y^2": 0.231,
+    "anomaly sum T q - k Tr q/24": 9.804165077192544e-15
+   },
+   {
+    "factor": "SU(3)",
+    "level": 2,
+    "sum T": "24",
+    "b all": "-15",
+    "b chiral": "-9",
+    "b pure": "9",
+    "role": "hidden",
+    "matter": {
+     "01": 6,
+     "10": 27,
+     "02": 3
+    },
+    "chiral under SM (l1, l2, lw, 6Y) x factor": {
+     "((0, 0, 0, 0), '02')": 3,
+     "((0, 0, 0, 0), '10')": 15,
+     "((1, 1, 0, 0), '10')": 1
+    },
+    "part of Y^2": 0.0,
+    "anomaly sum T q - k Tr q/24": 7.452372052796363e-15
+   },
+   {
+    "factor": "SU(3)",
+    "level": 2,
+    "sum T": "29",
+    "b all": "-20",
+    "b chiral": "3",
+    "b pure": "9",
+    "role": "hidden",
+    "matter": {
+     "01": 20,
+     "11": 3,
+     "10": 20
+    },
+    "chiral under SM (l1, l2, lw, 6Y) x factor": {
+     "((0, 1, 0, 4), '01')": 1,
+     "((1, 0, 1, -1), '10')": 1,
+     "((0, 1, 0, -2), '01')": 1
+    },
+    "part of Y^2": 0.0,
+    "anomaly sum T q - k Tr q/24": 1.0190922180205083e-14
+   },
+   {
+    "factor": "SU(2)",
+    "level": 4,
+    "sum T": "69",
+    "b all": "-63",
+    "b chiral": "0",
+    "b pure": "6",
+    "role": "hidden, neutral under the rank-14 Cartan",
+    "matter": {
+     "triplets theta^2": 27,
+     "doublets theta^1": 9,
+     "doublets theta^3": 21
+    },
+    "chiral under SM (l1, l2, lw, 6Y), 2j: sum T": {
+     "((0, 0, 0, -6), 2)": "2",
+     "((0, 0, 1, 3), 2)": "2"
+    },
+    "part of Y^2": 0.0,
+    "anomaly sum T q - k Tr q/24": 4.000000000055348e-05
+   }
+  ]
+ },
+ "1010 12 susy": {
+  "levels": "1,2,14/3",
+  "Weyl of the engine minus listed": 0,
+  "vectors": 41,
+  "extra U(1) from reversed A1": 0,
+  "|Tr q|": 30.98386676965934,
+  "factors": [
+   {
+    "factor": "SU(2)",
+    "level": 2,
+    "sum T": "29",
+    "b all": "-23",
+    "b chiral": "-23",
+    "b pure": "6",
+    "role": "weak",
+    "matter": {
+     "2": 3,
+     "1": 46
+    },
+    "chiral under SM (l1, l2, lw, 6Y) x factor": {
+     "((0, 0, 2, 0), '2')": 3,
+     "((0, 0, 1, -3), '1')": 17,
+     "((1, 0, 1, -1), '1')": 3,
+     "((0, 0, 1, 3), '1')": 20
+    },
+    "part of Y^2": 0.0,
+    "anomaly sum T q - k Tr q/24": 1.2101430968414206e-14
+   },
+   {
+    "factor": "SU(2)",
+    "level": 1,
+    "sum T": "11",
+    "b all": "-5",
+    "b chiral": "9/2",
+    "b pure": "6",
+    "role": "hidden",
+    "matter": {
+     "1": 22
+    },
+    "chiral under SM (l1, l2, lw, 6Y) x factor": {
+     "((0, 0, 0, -6), '1')": 1,
+     "((0, 0, 1, 3), '1')": 1
+    },
+    "part of Y^2": 0.0,
+    "anomaly sum T q - k Tr q/24": 9.070653613055934e-15
+   },
+   {
+    "factor": "SU(4)",
+    "level": 2,
+    "sum T": "18",
+    "b all": "-6",
+    "b chiral": "5",
+    "b pure": "12",
+    "role": "contains part of Y",
+    "matter": {
+     "010": 12,
+     "001": 12,
+     "100": 6
+    },
+    "chiral under SM (l1, l2, lw, 6Y) x factor": {
+     "((0, 0, 1, -3), '010')": 2,
+     "((0, 0, 0, 0), '001')": 4,
+     "((0, 0, 0, -6), '100')": 1,
+     "((0, 0, 1, -3), '100')": 1
+    },
+    "part of Y^2": 0.643,
+    "anomaly sum T q - k Tr q/24": 5.845925794799903e-15
+   },
+   {
+    "factor": "SU(2)",
+    "level": 2,
+    "sum T": "35",
+    "b all": "-29",
+    "b chiral": "0",
+    "b pure": "6",
+    "role": "hidden",
+    "matter": {
+     "1": 58,
+     "2": 3
+    },
+    "chiral under SM (l1, l2, lw, 6Y) x factor": {
+     "((1, 0, 1, -1), '1')": 1,
+     "((0, 0, 1, 3), '1')": 1,
+     "((0, 0, 0, 6), '1')": 1,
+     "((0, 1, 0, -2), '1')": 1
+    },
+    "part of Y^2": 0.0,
+    "anomaly sum T q - k Tr q/24": 5.255955792389819e-15
+   },
+   {
+    "factor": "SU(2)",
+    "level": 4,
+    "sum T": "54",
+    "b all": "-48",
+    "b chiral": "-11",
+    "b pure": "6",
+    "role": "hidden, neutral under the rank-14 Cartan",
+    "matter": {
+     "triplets theta^2": 15,
+     "doublets theta^1": 16,
+     "doublets theta^3": 32
+    },
+    "chiral under SM (l1, l2, lw, 6Y), 2j: sum T": {
+     "((0, 1, 0, -2), 2)": "2",
+     "((0, 0, 1, 3), 2)": "4",
+     "((0, 0, 1, -3), 1)": "1",
+     "((0, 0, 0, -6), 1)": "1"
+    },
+    "part of Y^2": 0.0,
+    "anomaly sum T q - k Tr q/24": 0.00010683814455059171
+   }
+  ]
+ },
+ "0110 11 susy": {
+  "levels": "1,1,17/3",
+  "Weyl of the engine minus listed": 0,
+  "vectors": 36,
+  "extra U(1) from reversed A1": 5,
+  "|Tr q|": 61.96773353931873,
+  "factors": [
+   {
+    "factor": "SU(2)",
+    "level": 1,
+    "sum T": "13",
+    "b all": "-7",
+    "b chiral": "-7",
+    "b pure": "6",
+    "role": "weak",
+    "matter": {
+     "1": 26
+    },
+    "chiral under SM (l1, l2, lw, 6Y) x factor": {
+     "((0, 0, 1, -3), '1')": 7,
+     "((1, 0, 1, -1), '1')": 3,
+     "((0, 0, 1, 3), '1')": 10
+    },
+    "part of Y^2": 0.0,
+    "anomaly sum T q - k Tr q/24": 8.992806499463768e-15
+   },
+   {
+    "factor": "SU(2)",
+    "level": 1,
+    "sum T": "10",
+    "b all": "-4",
+    "b chiral": "9/2",
+    "b pure": "6",
+    "role": "hidden",
+    "matter": {
+     "1": 20
+    },
+    "chiral under SM (l1, l2, lw, 6Y) x factor": {
+     "((0, 0, 1, -3), '1')": 1,
+     "((0, 0, 0, 6), '1')": 1
+    },
+    "part of Y^2": 0.0,
+    "anomaly sum T q - k Tr q/24": 5.738465258531281e-15
+   },
+   {
+    "factor": "SU(2)",
+    "level": 1,
+    "sum T": "13",
+    "b all": "-7",
+    "b chiral": "-5/2",
+    "b pure": "6",
+    "role": "contains part of Y",
+    "matter": {
+     "1": 26
+    },
+    "chiral under SM (l1, l2, lw, 6Y) x factor": {
+     "((0, 0, 0, -6), '1')": 10,
+     "((0, 0, 1, -3), '1')": 2,
+     "((0, 1, 0, -2), '1')": 1
+    },
+    "part of Y^2": 0.176,
+    "anomaly sum T q - k Tr q/24": 5.966073590943663e-15
+   },
+   {
+    "factor": "SU(2)",
+    "level": 2,
+    "sum T": "20",
+    "b all": "-14",
+    "b chiral": "-1",
+    "b pure": "6",
+    "role": "hidden",
+    "matter": {
+     "2": 3,
+     "1": 28
+    },
+    "chiral under SM (l1, l2, lw, 6Y) x factor": {
+     "((0, 0, 0, -6), '1')": 6,
+     "((0, 0, 1, 3), '1')": 2,
+     "((0, 0, 0, 6), '2')": 1
+    },
+    "part of Y^2": 0.0,
+    "anomaly sum T q - k Tr q/24": 5.773159728050814e-15
+   },
+   {
+    "factor": "SU(2)",
+    "level": 4,
+    "sum T": "38",
+    "b all": "-32",
+    "b chiral": "2",
+    "b pure": "6",
+    "role": "hidden, neutral under the rank-14 Cartan",
+    "matter": {
+     "triplets theta^2": 9,
+     "doublets theta^1": 20,
+     "doublets theta^3": 20
+    },
+    "chiral under SM (l1, l2, lw, 6Y), 2j: sum T": {
+     "((0, 0, 0, 6), 2)": "2",
+     "((0, 0, 0, -6), 1)": "2"
+    },
+    "part of Y^2": 0.0,
+    "anomaly sum T q - k Tr q/24": 6.000000000705441e-05
+   }
+  ]
+ },
+ "best case m_3/2 (GeV) at 4 pi Re S = 7, 10, 12.5, 14, 20, 25": {
+  "SU(3) level 1": [
+   210000000000.0,
+   330000000.0,
+   1600000.0,
+   64000.0,
+   0.19,
+   4.8e-06
+  ],
+  "SU(2) level 1": [
+   93000000.0,
+   6200.0,
+   2.2,
+   0.018,
+   1e-10,
+   1.4e-17
+  ],
+  "SU(4) level 2": [
+   190000000.0,
+   12000.0,
+   4.3,
+   0.037,
+   2e-10,
+   2.7e-17
+  ],
+  "SU(3) level 2": [
+   91000.0,
+   0.27,
+   6.7e-06,
+   1.2e-08,
+   1.2e-19,
+   8.7e-29
+  ],
+  "SU(2) level 2": [
+   0.026,
+   1.4e-10,
+   1.9e-17,
+   1.5e-21,
+   5.2e-38,
+   1.1e-51
+  ],
+  "SU(2) level 4": [
+   2.1e-21,
+   7.3e-38,
+   1.5e-51,
+   9.1e-60,
+   1.4e-92,
+   6.4e-120
+  ]
+ }
+}

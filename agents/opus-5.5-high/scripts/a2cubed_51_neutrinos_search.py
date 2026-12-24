@@ -200,16 +200,17 @@ def cost(t, s, target=13):
     return z, r, f
 
 
-def anneal(t, steps, seed):
+def anneal(t, steps, seed, start=None, hot=6):
     rng = np.random.default_rng(seed)
     s = t.start if seed % 2 == 0 else int(sum(1 << b for b in range(50)))
     for v in t.twin:
         if seed % 2:
             s &= ~(1 << int(rng.choice(v)))
+    s = start or s
     z, r, f = cost(t, s)
     s, best = f, (z, f, r)
     for n in range(steps):
-        temp = 6 * (1 - n / steps) + 0.3
+        temp = hot * (1 - n / steps) + 0.3
         q = s
         for _ in range(int(rng.integers(1, 4))):
             q ^= 1 << int(rng.integers(50))
@@ -224,14 +225,17 @@ def anneal(t, steps, seed):
     return best
 
 
-def main(k=6, steps=4000, seeds=4, out=None, first=0):
+def main(k=6, steps=4000, seeds=4, out=None, first=0, warm=None):
     t0 = time.time()
     t = Tables(k)
     print({o: len(v[1]) for o, v in t.t.items()}, f"{time.time() - t0:.0f} s", flush=True)
     print("39 vevs:", evaluate(t, t.start))
-    res = []
+    res, old = [], []
+    if warm:                                                          # start from stored sets, best first
+        old = sorted((json.loads(x) for x in Path(warm).read_text().splitlines()), key=lambda x: x["cost"])
+        old = [sum(1 << t.keys.index(tuple(q)) for q in x["set"]) for x in old]
     for seed in range(int(first), int(first) + seeds):
-        z, s, r = anneal(t, steps, seed)
+        z, s, r = anneal(t, steps, seed, old[seed % len(old)] if old else None, 2.5 if old else 6)
         res.append({"seed": seed, "cost": z, "set": [t.keys[b] for b in range(50) if s >> b & 1], **(r or {})})
         print(seed, round(z, 1), bin(s).count("1"), r, f"{time.time() - t0:.0f} s", flush=True)
     if out:

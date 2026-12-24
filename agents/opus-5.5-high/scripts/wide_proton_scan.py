@@ -137,12 +137,15 @@ def screen(g, chi, n=6):
 def exact_point(g, on):
     s = pv.point(g, on)
     if s is None:
-        z = pv.solve_d(g, on)
+        try:
+            z = pv.solve_d(g, on)
+        except KeyError:  # the solver needs all components of a hidden multiplet to be neutral; not so when a larger group is broken
+            return None, None, "solver not applicable"
         return None, None, z and {"residual": z[1], "generators left": z[2]}
     return s, pv.exact(g, s), None
 
 
-def model(name, f, orders, out, most=60):
+def model(name, f, orders, out, most=200):
     t0 = time.time()
     for m in f.mult:
         m.pop("odd", None)

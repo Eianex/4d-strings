@@ -19,7 +19,7 @@ Los rangos cuentan productos reales de vevs: cargas, torsión (sectores y moment
 
 - El primer conjunto cumple las hipótesis del teorema (down y leptones de rango 3, todos los pares pesados) y protege H_u: la puerta es real al nivel de estas reglas. Solo queda sin masa un quark up.
 - **Búsqueda, no prueba:** en 51, 39 conjuntos máximos y ninguno con todo; en 551D40AD725A, 56 y ninguno. En el 551D fallan siempre a la vez una up y una down. En el 51, o falla la up, o los dos tripletes débiles.
-- El programa entero con cortes exactos no terminó. La imposibilidad en estos dos contenidos queda **abierta**.
+- El programa entero con cortes exactos no terminó: todo junto en el 551D se corta a los 200 s en la tercera vuelta; con pares solos, igual; la pregunta pequeña del 51 (matriz up y tripletes débiles) lleva seis vueltas sin decidir. La imposibilidad en estos dos contenidos queda **abierta**.
 
 **Si se deja μ y se pide todo lo demás** (rangos 3, 3, 3, todos los pares pesados, D = 0 exacto), el μ más tardío que encontré tiene orden efectivo **11** en el 51 y **10** en el 551D40AD725A. Son mínimos garantizados por ejemplo, no el máximo posible.
 

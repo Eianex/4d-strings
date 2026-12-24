@@ -35,7 +35,7 @@ import numpy as np
 
 MS, VH, U = bw.MS, bw.VH, 432
 TINY = 1e-9                                                         # a U(1) broken by 1e-9 is broken at 1e9 GeV
-wk.GOOD = 1e-26                                                     # small vevs hide F terms of 1e-10: V < 1e-20 is not enough here
+wk.GOOD = 1e-29                                                     # a residual V gives false masses of size sqrt(V)
 TYPE = {"Q": "Q", "u": "u", "d": "d", "e": "e", "L": "L", "W3": "T", "octet": "8", "six": "6"}
 
 
@@ -468,9 +468,12 @@ def judge(r):
     return c
 
 
-def snap(m, v, k, steps=12, cut=wk.CUT, goal=wk.GOOD / 100, plain=wk.project):
+def snap(m, v, k, steps=12, cut=wk.CUT, goal=1e-31, plain=wk.project):
     """a2cubed_28_joint_walk.project; vevs below TINY are noise of the solver if F = D = 0 holds without them, and are set to zero."""
-    v, V = plain(m, v, k, steps + 4, cut, 1e-29)
+    try:
+        v, V = plain(m, v, k, steps + 4, cut, 1e-31)
+    except np.linalg.LinAlgError:
+        return v, 1.0
     if V < wk.GOOD:
         x = np.where(np.abs(v) > TINY, v, 0)
         w = float((m.residual(wk.real(x), k)[0] ** 2).sum())
@@ -507,8 +510,14 @@ def scan(m, p, rng, seconds, masses=6):
                 continue
         for only in ((on, None, on, None) if on else (None,)):
             try:
-                v = m.solve(np.sqrt(y) * np.exp(2j * pi * rng.random(m.n)), m.k, only, 200)[0]
-                v, V = wk.project(m, np.where(np.abs(v) > 1e-7, v, 0) if only else v, m.k, 40, wk.CUT / 100)
+                j = k if only else m.k                                   # first at the degree of the programme, then one degree more at a time
+                v = m.solve(np.sqrt(y) * np.exp(2j * pi * rng.random(m.n)), j, only, 200)[0]
+                v, V = wk.project(m, np.where(np.abs(v) > 1e-7, v, 0) if only else v, j, 60, wk.CUT / 100)
+                while V < wk.GOOD and j < m.k:
+                    j += 1
+                    v, V = wk.project(m, v, j, 80, wk.CUT / 100)
+                    if V > wk.GOOD:
+                        tab[f"lost at degree {j}"] += 1
             except np.linalg.LinAlgError:
                 continue
             if V > wk.GOOD or np.abs(v).max() > 0.6:
@@ -619,7 +628,7 @@ def brief(r):
 
 
 def finish(d, m, p, c, v, out, name, more):
-    x, V = wk.project(m, v, m.k, 60, wk.CUT / 100, 1e-28)
+    x, V = wk.project(m, v, m.k, 60, wk.CUT / 100, 1e-32)
     if np.abs(np.abs(x) - np.abs(v)).max() < 1e-3 and V < (m.residual(wk.real(v), m.k)[0] ** 2).sum():
         v = x
     a = np.abs(v)

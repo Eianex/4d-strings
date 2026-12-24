@@ -2552,3 +2552,188 @@ def test_r7090_r7107_filters_of_the_78_contents():
     majorana = {(i, j) for i in range(3) for j in range(3)
                 if (lepton[i] + lepton[j] + 2 * hu) % 4 == 0}
     assert not any((i == 0) != (j == 0) for i, j in charged | majorana)
+
+
+def test_r7200_r7208_the_169_entries():
+    """157 distinct contents, 17 with an exact Z3 and 61 with parity only; the disputed forces."""
+    t = _stored("a2cubed_filters_all")
+
+    def force(k, floor):
+        for tag in ("", ", light vector"):
+            z = t[k]["forces"].get(floor + tag, {})
+            if z.get("miss at 1 TeV", 9) <= 0.5:
+                return (z["chosen"][0] if z["chosen"] else 99), bool(tag)
+        return None
+
+    def flat(k, names):
+        return any(
+            s.startswith("D = 0")
+            and ", top" in s
+            and (n != "B+L-2Y" or int(s.split("net ")[1]) > 0)
+            for n in names
+            for s in t[k]["symmetries"].get(n, {})
+        )
+
+    kinds = {}
+    for k, r in t.items():
+        ch = sorted(
+            (n, z, x["characters"]) for n, s in r["symmetries"].items() for z, x in s.items()
+        )
+        y = r["yukawas"]
+        kinds.setdefault(
+            json.dumps([r["signature"]["fine"], y["Q, u, H_u"], y["couplings"], y["y_t / g"], ch]),
+            k,
+        )
+    strong = {k for k in t if force(k, "protected") and flat(k, ("baryon triality", "B+L-2Y"))}
+    weak = {k for k in t if k not in strong and force(k, "parity") and flat(k, ("matter parity",))}
+    first = set(kinds.values())
+    assert (len(t), len(first), len(strong), len(strong & first)) == (169, 157, 17, 17)
+    assert (len(weak), len(weak & first)) == (65, 61)
+    assert {k for k in strong if k.isdigit()} == {"27", "37", "40", "47", "51", "55", "65"}
+    few = {k for k in t if (z := force(k, "parity")) and z[0] <= 4 and not z[1]}
+    assert len(few) == 12 and all(
+        {"8", "(2, 0, 0, -2)"} & set(t[k]["forces"]["pairs"]) for k in few
+    )
+    # same misses as wide-proton once d and u weigh 1e16 GeV: the disagreement is the floor
+    other = _stored("wide_proton_table")["wide"]
+    for k in ("7F5B675CA9CA", "1D979620E344", "EE9FA312E5A0", "FC476E787E1E"):
+        hard, soft = (
+            other[k]["miss in 1/alpha at m_S = 1e3, 1e10, 1e12 GeV"][f"d, u >= {x}"][0]
+            for x in ("1e16", "1e4")
+        )
+        f = t[k]["forces"]
+        assert abs(f["parity"]["miss at 1 TeV"] - hard) < 0.02 and hard > 0.5
+        assert f["protected"]["miss at 1 TeV"] == soft == 0
+    reach = _stored("a2cubed_filters_reach")["65 Z3"]
+    assert len(reach) == 12
+    assert min(sum(x["without mass up to K vevs"]["6"].values()) for x in reach) >= 6
+
+
+def test_r7150_r7175_wide_check():
+    """Spectra of the wide contents in a second engine; what is wrong with the old lists."""
+    c = _stored("wide_check_all")["contents"]
+    old = [x for x in c if x["list"] == "a2cubed_wide.json"]
+    assert (len(c), len(old)) == (110, 85)
+    assert all(x["spectrum"] == "holds" and x["states that differ"] == 0 for x in c)
+    point = [x["published point"] for x in old]
+    assert all(p["Cartan D = 0"] for p in point)
+    assert sum(not p["hidden root D = 0"] for p in point) == 44
+    good = {x["key"] for x in old if x["published point"]["good: every D = 0 and only the SM left"]}
+    assert good == {"42CA9A871CA8", "5AFAC9B1DAB2", "06BE47E2E969", "666CD70FC01D"}
+    rule = "coupled H_u [sector, rank, entries], all rules"
+    lost = {x["key"] for x in old if not any(h[1] == 1 for h in x[rule])}
+    assert len(lost) == 11 and sum(not x[rule] for x in old) == 5
+    every = [m for m in _stored("a2cubed_wide")["models"] if "exact point" in m["D-flat (F3)"]]
+    assert {
+        m["key"] for m in every if m["D-flat (F3)"]["exact point satisfies"] != "Cartan D = 0 only"
+    } == good
+    six = _stored("wide_check_flat")
+    bad = {
+        k
+        for k, x in six.items()
+        if not x["a choice of fields with every root part of D zero exists"]
+    }
+    assert bad == {"C14C91A0588D", "551D40AD725A", "2AD64AE1B09D"}
+
+
+def test_r7050_r7056_content_28_vacua():
+    """Best vacuum of content 28: V = 0 at degree 8; it moves at degree 9."""
+    v = _stored("a2cubed_28_joint_vacua")
+    seven, best = v["V24, seed 1, degree 7"], v["V24, seed 1, degree 8 (best)"]
+    assert max(seven["V"], best["V"]) < 1e-30 and len(best["v"]) == 67
+    assert sum(abs(complex(*z)) > 1e-12 for z in best["v"]) == 44
+    draws = [d for d in best["draws of masses"] if not d["seen by the walk"]]
+    assert len(draws) == 12 and all(sum(d["light"].values()) == 0 for d in draws)
+    forces = sorted(d["forces"] for d in draws)
+    assert 0.5 < forces[0] and 5.5 < (forces[5] + forces[6]) / 2 < 7
+    moves = [next(h["largest shift"] for h in x["higher degree"]) for x in (seven, best)]
+    assert 0.2 < moves[0] < 0.26 and 0.06 < moves[1] < 0.08
+
+
+def test_r6890_r6979_wide_tests_and_proton():
+    """Force counts of the 91, the exact answers of the programmes, and the recount of the 25."""
+    t = _stored("wide_proton_table")
+    miss = [x["miss in 1/alpha at m_S = 1e3, 1e10, 1e12 GeV"] for x in t["wide"].values()]
+    fits = [
+        [
+            min(m.get(f, [9])) <= 0.5
+            for f in (
+                "d, u >= 1e16",
+                "d, u >= 1e4",
+                "light vector too, d, u >= 1e16",
+                "light vector too, d, u >= 1e4",
+            )
+        ]
+        for m in miss
+    ]
+    first = [next((i for i, b in enumerate([f[0], f[1], f[2] or f[3]]) if b), 3) for f in fits]
+    assert [first.count(i) for i in range(4)] == [37, 18, 21, 15]
+    answers = _stored("wide_proton_sets")["answers of the programme"]
+    for key in ("27", "37", "51", "7F5B675CA9CA"):
+        assert {a["answer"] for a in answers if a["key"] == key and a["massless"] == "every"} == {
+            "impossible"
+        }
+        assert any(
+            a["answer"] == "found" for a in answers if a["key"] == key and a["massless"] == "low"
+        )
+    full = {
+        r["content"]
+        for r in t["recount of R6840 sets"]
+        if not r["pairs without mass"] and r["ranks up, down, lepton"] == [3, 3, 3]
+    }
+    assert full | {37} == {16, 18, 22, 27, 32, 37, 51}  # the set of 37 is new, in wide_proton_sets
+    w = _stored("wide_tests")
+    assert len(w["test 0"]) == 55 and all(x["test 0"] for x in w["test 0"])
+    assert not any(x["passes to degree 5"] for x in w["F terms"])
+    assert (
+        w["check of the walked vacuum of a2cubed-filters-91 @ 38d23f96"]["C1 terms of W"]["mine"]
+        == 597
+    )
+
+
+def test_r6990_r7139_b8cdd4279da2():
+    """Four sets of B8CDD4279DA2: lone F terms, second Q pair, forces; thresholds of b8-hidden."""
+    s = {x["name"]: x for x in _stored("protected_two_sets")}
+    assert {k: x["orders"]["Q"] for k, x in s.items()} == {
+        "mu8": [1, 3],
+        "mu10": [1, 3],
+        "mu11": [1, 3],
+        "F_masses": [1, 8],
+    }
+    assert [
+        len(s[k]["of them with a single term"]) for k in ("mu8", "mu10", "mu11", "F_masses")
+    ] == [11, 11, 13, 0]
+    assert all(
+        x["D residual with all generators"] < 1e-12
+        and x["generators left"] == 0
+        and not x["extra pairs without mass"]
+        for x in s.values()
+    )
+    b = _stored("b8_thresholds")["formula b8 0:0:0:0"]
+    assert [round(x, 5) for x in b["Delta/k"][:3]] == [-7.79886, -7.59485, -7.98617]
+    free = _stored("b8_forces")["free"]
+    assert all(
+        free[f"colour >= 2.5 TeV, 2 loop, m_S 1e+{i:02d}"]["miss"] < 1e-3 for i in range(3, 13)
+    )
+
+
+def test_r6870_r6875_contents_5_27_and_51():
+    """Stored sets of contents 5, 27 and 51: vevs, order of mu, and what stays massless."""
+    five = _stored("a2cubed_5_forces")
+    assert abs(five["e4"]["1e3 to 1e4"]["0"]["miss"] - 0.484) < 1e-3
+    assert len(_stored("a2cubed_5_sets")["e4"]["vevs"]) == 15
+    a, b = _stored("a2cubed_51_sets")["content 51"]
+    assert (a["vevs"], b["vevs"], a["orders"]["mu"], b["orders"]["mu"]) == (
+        36,
+        32,
+        60,
+        60,
+    )  # 60: never
+    assert (
+        max(max(a["orders"][t]) for t in "dLeuW") < 60 == a["orders"]["up"][2]
+        and max(b["orders"]["e"]) == 60
+    )
+    late, _, never = _stored("a2cubed_27_sets")["sets"]
+    assert (late["vevs"], late["mu order"], never["mu order"]) == (26, 11, None)
+    assert max(never["orders"]["d"]) == max(never["orders"]["e"]) == 60
+    assert all(Fr(x) > 0 for x in a["|v|^2"])

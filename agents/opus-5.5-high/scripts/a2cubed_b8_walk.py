@@ -7,8 +7,9 @@ data/a2cubed_filters_B8CD.json and ..._F.json. All neutral components with phase
 `walk`: as a2cubed_28_joint_walk.py; one draw of W is fixed, the masses and Yukawas are averaged over two draws.
 Coefficients: random of modulus 0.5 to 1.5; cubic ones have the exact modulus of a2cubed_couplings.py. Units 1/sqrt(alpha').
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE classes
+     ... python FILE adopt protected_two_sets.json F_masses
      ... python FILE table DIR SOURCE INDEX [KW KM]     (SOURCE: B8CD, B8CD_F or chars)
-     ... python FILE walk DIR SOURCE INDEX SEED SECONDS OUT.json [NAME of a stored vacuum to start from]
+     ... python FILE walk DIR SOURCE INDEX SEED SECONDS OUT.json [NAME of a stored vacuum to start from, or: set]
      ... python FILE bound DIR SOURCE INDEX
      ... python FILE polish DIR OUT.json
      ... python FILE summary|loops OUT.json
@@ -82,6 +83,29 @@ def classes():
     (ru.DATA / "a2cubed_b8_walk_characters.json").write_text(json.dumps(out, separators=(",", ":")) + "\n")
     for i, z in enumerate(out):
         print(i, z["name"], z["characters"])
+
+
+def adopt(path, name):
+    """Add a set of data/protected_two_sets.json (local-protected-two) to the characters: the Z3 of B + L - 2Y that leaves all its fields invariant."""
+    import a2cubed_51_neutrinos_scan as sc
+    import a2cubed_filters_second as se
+
+    s = next(z for z in json.loads(Path(path).read_text()) if z["name"] == name)
+    con, on = ru.Content(ru.DATA / f"a2cubed_{KEY}_fields.json"), {}
+    for z in s["fields"]:                                                # the numbering differs there: the charges, P_R and r_B fix the field
+        k, = [k for k, i in con.neutral.items() if [con.q[i].tolist(), (6 * con.pr[i]).tolist(), (-con.r[i]).tolist()] == [z["charges"], z["P_R"], z["6r_B"]]]
+        on[k] = float(z["|v|^2"])
+    c, p = se.case(KEY)[0], ru.DATA / "a2cubed_b8_walk_characters.json"
+    old = [z for z in json.loads(p.read_text()) if z["name"] != name]
+    for chi in c.characters(3):
+        for x, h, el in c.light(chi, 3):
+            val = c.co @ x % 3
+            if sc.KNOWN.get((3, h, el)) == "B+L-2Y" and not any(val[c.top[k]] for k in on):
+                old.append({"name": name, "characters": 1, "chi": x.tolist(), "phases": {str(k): int(val[i]) for k, i in c.top.items()}, "set": [list(k) for k in on], "|v|^2": list(on.values()), "H_u": s["H_u"]})
+                p.write_text(json.dumps(old, separators=(",", ":")) + "\n")
+                print(name, "is source chars", len(old) - 1, "invariant fields", sum(not val[i] for _, i in c.neutral))
+                return
+    print("no character leaves these fields invariant")
 
 
 def table(out, name, index, kw=8, km=8, ky=8):
@@ -361,7 +385,7 @@ def scan(m, ph, d, rng, seconds, like=None):
         y = flat_point(d["Q"], d["xi"], y)
         if y is None or y.max() > 0.25:
             continue
-        turn = 2 * pi * rng.random(m.n) if like is None else np.angle(like) + 0.3 * rng.normal(size=m.n)
+        turn = 2 * pi * rng.random(m.n) if like is None else np.angle(like) + (0.3 if np.iscomplex(like).any() else 9) * rng.normal(size=m.n)
         v = settle(m, np.sqrt(y) * np.exp(1j * turn))
         if v is not None:
             c, r = cost(ph, v, (0,))
@@ -469,7 +493,15 @@ def run(path, name, index, seed, seconds, out, like="", k=0):
     m.draw(rng)
     ph.pot = m
     tag = ", like " + like if like else ""
-    like = np.array([complex(*z) for z in json.loads(Path(out).read_text())[like]["solved"]["v"]]) if like else None
+    like = np.array([complex(*z) for z in json.loads(Path(out).read_text())[like]["solved"]["v"]]) if like not in ("", "set") else None
+    if tag.endswith("like set"):                                         # the sizes that came with the starting set, scaled to cancel the D term
+        y = np.zeros(d["n"])
+        y[d["set"]] = d["|v|^2"]
+        a = y @ d["Q"]
+        y *= -(a @ d["xi"]) / (a @ a)
+        print("  scale of the set: misses D = 0 by", np.abs(y @ d["Q"] + d["xi"]).max(), "largest |v|", np.sqrt(y.max()))
+        y[d["set"]] = np.maximum(y[d["set"]], 1e-4)
+        like = np.sqrt(y) + 0j
     out1, stat = scan(m, ph, d, rng, float(seconds) / (4 if like is None else 10), like)
     print(name, index, "seed", seed, "best starts", [round(z[0], 1) for z in out1[:5]], flush=True)
     ends = [walk(m, ph, z[1], float(seconds) * (0.25 if like is None else 0.3), rng) for z in out1[:3]]
@@ -569,4 +601,4 @@ def summary(out):
 
 
 if __name__ == "__main__":
-    {"classes": classes, "table": table, "walk": run, "summary": summary, "bound": bound, "loops": loops, "polish": polish}[sys.argv[1]](*sys.argv[2:])
+    {"classes": classes, "adopt": adopt, "table": table, "walk": run, "summary": summary, "bound": bound, "loops": loops, "polish": polish}[sys.argv[1]](*sys.argv[2:])

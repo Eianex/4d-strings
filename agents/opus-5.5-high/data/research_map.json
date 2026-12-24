@@ -1,14 +1,14 @@
 {
  "date": "2026-12-24",
  "counts": {
-  "vivo": 8,
-  "en reserva": 26,
-  "resultado": 29,
-  "descartado": 153,
-  "apartado": 396,
-  "abierto": 123,
-  "candidato": 2,
-  "fuera de alcance": 19
+  "vivo": 12,
+  "en reserva": 38,
+  "resultado": 31,
+  "descartado": 154,
+  "apartado": 410,
+  "abierto": 100,
+  "fuera de alcance": 19,
+  "candidato": 3
  },
  "nodes": [
   {
@@ -2479,7 +2479,7 @@
     "agents/opus-5.5-high/reports/local-z6ii-forces.md",
     "R6920-R6927"
    ],
-   "reason": "Tres familias con cargas enteras, pero siempre con un par de partículas raras; ninguno compite con el favorito.",
+   "reason": "Tres familias con cargas enteras, pero siempre con un par de partículas raras; ninguno compite con el contenido 28.",
    "text": "Los 18 contenidos llevan un par con color, fuerza débil e hipercarga −5/6, que no ayuda a las fuerzas. Un segundo programa confirma los 18 espectros. En 15 las fuerzas pueden encajar con masas libres. El más prometedor, el 16 de esta clase, no da un top único: al proteger su Higgs sobra siempre una fuerza, otro par ligero o un grupo oculto. Es una búsqueda, no una prueba."
   },
   {
@@ -3176,6 +3176,99 @@
    "text": "La paridad de materia (orden 2) prohíbe las vías rápidas y permite la lenta de dimensión 5. La trialidad bariónica (orden 3) prohíbe romper el número de quarks. La Z3 de B + L − 2Y prohíbe todo, pero obliga a tener neutrinos derechos sin masa propia. La hexalidad es la única sin inconvenientes. Coincide con una tabla ya publicada por otros autores."
   },
   {
+   "id": "techo",
+   "parent": "a2c",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "demostrado",
+   "name": "La prueba del techo",
+   "cases": "",
+   "dates": "24 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7204",
+    "R7207",
+    "agents/opus-5.5-high/reports/local-wide-proton.md",
+    "R6973"
+   ],
+   "reason": "Si con todos los campos permitidos encendidos algo sigue sin masa, ningún vacío de esa simetría se la da a ese orden.",
+   "text": "Apagar un campo solo puede quitar masas. Por eso basta un cálculo barato para descartar sin buscar vacíos. Así ha caído el contenido 65. Pasar el techo no garantiza nada: al exigir el equilibrio se apagan campos."
+  },
+  {
+   "id": "choque",
+   "parent": "a2c",
+   "type": "condition",
+   "state": "abierto",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "El choque entre Higgs ligero, tres familias y pares pesados",
+   "cases": "visto en 28, 27, 37, 51, B8CDD4 y 2AD64A",
+   "dates": "24 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/local-wide-proton.md",
+    "R6975",
+    "agents/opus-5.5-high/reports/local-protected-two.md",
+    "R6994",
+    "R6995",
+    "agents/opus-5.5-high/reports/a2cubed-28-joint.md",
+    "R7051",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7107"
+   ],
+   "reason": "Un Higgs protegido, masa para las tres familias y masa alta para todo lo que sobra no se han visto nunca juntos en un equilibrio.",
+   "text": "En varios contenidos un programa de optimización lo declara imposible hasta un número dado de campos, sin certificado exacto. No hay demostración general. Se ven dos salidas por comprobar: que el Higgs ligero sea una mezcla de varios dobletes, que casi todos los programas dejan fuera, o aceptar un número ajustado."
+  },
+  {
+   "id": "c169",
+   "parent": "a2c",
+   "type": "class",
+   "state": "vivo",
+   "certainty": "calculado con código",
+   "name": "La cuenta completa de A₂³",
+   "cases": "169 entradas; 157 contenidos distintos",
+   "dates": "24 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200-R7203",
+    "agents/opus-5.5-high/reports/local-wide-check-all.md",
+    "R7170"
+   ],
+   "reason": "Los 78 contenidos y los 91 de la búsqueda ancha, por los mismos filtros: 17 protegen al protón del todo y 61 en parte.",
+   "text": "Doce parejas tienen la misma firma, así que quedan 157 distintos. Los filtros son un quark top con acoplo directo, las tres fuerzas a un lazo, equilibrio de cargas y una simetría que cuide del protón. Es una sola torsión por entrada y un solo programa. Pasar los filtros no es tener un vacío: hoy no se conoce ninguno bueno en ningún contenido."
+  },
+  {
+   "id": "c17",
+   "parent": "c169",
+   "type": "class",
+   "state": "vivo",
+   "certainty": "calculado con código",
+   "name": "17 con protección exacta del protón",
+   "cases": "17 distintos: 7 de los 78 y 10 de los 91",
+   "dates": "24 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
+   ],
+   "reason": "Una simetría de orden 3 prohíbe a todo orden que el protón se desintegre, y además pasan top, fuerzas y equilibrio de cargas.",
+   "text": "Once necesitan dos masas elegidas, cinco necesitan tres y uno, dos y además un bosón de fuerza ligero. Los diez de la búsqueda ancha traen de 14 a 18 pares extra; los siete antiguos, de 26 a 36. Son 27, 37, 40, 47, 51, 55, 65, C14C91, B8CDD4, 36ABA3, 9096D4, EE9FA3, C4FEBE, 7F5B67, FC476E, 1D9796 y 847A0A."
+  },
+  {
+   "id": "c61",
+   "parent": "c169",
+   "type": "class",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "61 con protección parcial del protón",
+   "cases": "65 entradas; 61 distintos",
+   "dates": "24 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7201",
+    "R7202"
+   ],
+   "reason": "Solo la paridad de materia cuida del protón: cierra las vías rápidas y deja abiertas dos lentas.",
+   "text": "En ocho bastan dos masas elegidas: 28, 66, B565D9, 0D0A9B, 1DA63C, CAE4CE, BA989B y 551D40. Otros 25 piden tres y un bosón de fuerza ligero, y 32 piden seis. Los que se conforman con dos tienen siempre un octete o un sextete de color de más."
+  },
+  {
    "id": "a2cont",
    "parent": "a2c",
    "type": "class",
@@ -3191,10 +3284,11 @@
     "R7098-R7102",
     "R6522",
     "R6800-R6805",
-    "R6840-R6845"
+    "agents/opus-5.5-high/reports/local-wide-proton.md",
+    "R6978"
    ],
    "reason": "Contenido es la lista de partículas de un modelo. Cada uno pasa por tres filtros: fuerzas, top y protón.",
-   "text": "Los contenidos se numeran del 0 al 77. En 34 el Modelo Estándar es una fuerza aparte; en 44 está dentro de un grupo mayor que hay que romper. Las fuerzas pasan en 50, el top en 43 y la protección del protón en 18. Siete pasan los tres a la vez: 27, 37, 40, 47, 51, 55 y 65. Ninguna pareja de filtros excluye a la otra. Es una tabla a un lazo, con la torsión de referencia de cada uno, y pasarla no significa tener un vacío."
+   "text": "Los contenidos se numeran del 0 al 77. En 34 el Modelo Estándar es una fuerza aparte; en 44 está dentro de un grupo mayor que hay que romper. Siete pasan los tres filtros a la vez: 27, 37, 40, 47, 51, 55 y 65. Después el 65 ha caído, el 40 y el 51 se han apartado y siguen vivos el 27 y el 37. Al recontar las masas de las familias, siete contenidos (16, 18, 22, 27, 32, 37 y 51) las dan completas junto con todos los pares extra pesados, y solo el 37 lo hace sin afinar el Higgs."
   },
   {
    "id": "c0",
@@ -3203,17 +3297,18 @@
    "state": "vivo",
    "certainty": "calculado con código",
    "name": "Contenido 0 (modelo 0:2:1)",
-   "cases": "15 pares extra; 1 masa elegida",
+   "cases": "15 pares extra; 1 masa elegida, en revisión",
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-skeptic-3.md",
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R6858",
     "R7100",
-    "informe sin integrar: local-light-vector.md"
+    "informe sin integrar: local-light-vector.md",
+    "informe sin integrar: local-lr-check.md"
    ],
-   "reason": "Vivo, pero provisional: las fuerzas encajan si existe una fuerza débil derecha que se rompe cerca de 2·10¹⁰ GeV.",
-   "text": "Es el de menos pares de más de la muestra: 7 d, 5 L, 2 e y 1 u. Sin esa fuerza extra las tres intensidades fallan en 2,73. Son condiciones necesarias a un lazo. No se sabe todavía qué fija esa masa baja, ni si a la vez salen un Higgs ligero protegido, el top y un protón estable. Hay una revisión en curso y su veredicto puede cambiar."
+   "reason": "Vivo, pero más débil: las fuerzas piden una fuerza débil derecha que se rompe cerca de 2·10¹⁰ GeV, y puede hacer falta más de una escala elegida.",
+   "text": "Es el de menos pares de más de la muestra: 7 d, 5 L, 2 e y 1 u. Sin esa fuerza extra las tres intensidades fallan en 2,73. Son condiciones necesarias a un lazo. No se sabe todavía qué fija esa masa baja, ni si a la vez salen un Higgs ligero protegido, el top y un protón estable. Hay una revisión sin integrar que cuenta dos escalas elegidas, no una."
   },
   {
    "id": "c28",
@@ -3228,14 +3323,15 @@
     "agents/opus-5.5-high/reports/a2cubed-28.md",
     "agents/opus-5.5-high/reports/a2cubed-28-challenge.md",
     "agents/opus-5.5-high/reports/a2cubed-28-qqql.md",
+    "agents/opus-5.5-high/reports/a2cubed-28-joint.md",
     "R6523",
     "R6720-R6727",
     "R6740-R6745",
     "R7030-R7035",
-    "R7007"
+    "R7050-R7054"
    ],
-   "reason": "EL FAVORITO. Top correcto, cargas enteras y un vacío hasta grado 7. Fallan las masas de las familias y el protón.",
-   "text": "Tiene exactamente un acoplo directo para el top, de valor 1,12 veces la intensidad de las fuerzas. Una paridad de materia evita que el protón se desintegre deprisa. Sobran 9 pares d, 8 L, 7 e, un sextete de color y un triplete débil. Las tres fuerzas encajan eligiendo dos masas, así que no es una predicción. Faltan también quién rompe la supersimetría y quién fija el dilatón."
+   "reason": "Vivo, pero ya no es el favorito claro: su mejor vacío pasa ocho de doce pruebas y falla las fuerzas.",
+   "text": "Tiene exactamente un acoplo directo para el top, de valor 1,12 veces la intensidad de las fuerzas. Solo una paridad de materia cuida del protón. Sobran 9 pares d, 8 L, 7 e, un sextete de color y un triplete débil. Las tres fuerzas encajan eligiendo dos masas, así que no es una predicción. Sus vacíos cambian al contar términos con un campo más. Faltan también quién rompe la supersimetría y quién fija el dilatón."
   },
   {
    "id": "c28v6",
@@ -3260,7 +3356,7 @@
    "id": "c28v7",
    "parent": "c28",
    "type": "vacuum",
-   "state": "abierto",
+   "state": "apartado",
    "certainty": "calculado con código",
    "name": "Vacío hasta grado 7 con los 27 pares pesados",
    "cases": "9 de 12 sorteos",
@@ -3268,10 +3364,28 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-28-susybreak.md",
     "R7007",
-    "issue #857"
+    "agents/opus-5.5-high/reports/a2cubed-28-joint.md",
+    "R7056"
    ],
-   "reason": "El mejor equilibrio conseguido; el protón y las masas de las familias no se han mirado ahí.",
-   "text": "Apareció al buscar otra cosa. Al apagarse uno de los campos del vacío anterior, la energía llega a cero hasta términos de siete campos y todos los pares extra ganan masa. Es el siguiente punto que hay que examinar."
+   "reason": "Superado: al contar un grado más los campos se mueven mucho, y la masa del Higgs sale de 2 a 4·10¹¹ GeV.",
+   "text": "Apareció al buscar otra cosa. Todos los pares extra ganan masa y la energía es cero hasta términos de siete campos. El primer término hecho solo con sus campos encendidos tiene grado 8, justo detrás del corte: era un equilibrio del cálculo recortado."
+  },
+  {
+   "id": "c28v8",
+   "parent": "c28",
+   "type": "vacuum",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "El mejor vacío del 28, hasta grado 8",
+   "cases": "67 campos; 8 de 12 pruebas, 3 rozadas",
+   "dates": "24 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/a2cubed-28-joint.md",
+    "R7050",
+    "R7054-R7056"
+   ],
+   "reason": "En equilibrio hasta términos de ocho campos y con el Higgs del top ligero, pero las fuerzas fallan por 6,3 y el límite es 0,5.",
+   "text": "Pasa ocho de doce pruebas fijadas de antemano. La masa del Higgs sale de unos 8·10¹¹ GeV, demasiado, y el quark up, muy ligero. Con términos de nueve campos se mueve, el protón vuelve a fallar y las fuerzas empeoran. Se llegó a él andando por unas 40 direcciones sin cuesta, un método que mejora mucho más que cambiar de campos."
   },
   {
    "id": "c28s20",
@@ -3331,18 +3445,18 @@
   {
    "id": "c28joint",
    "parent": "c28",
-   "type": "vacuum",
-   "state": "abierto",
+   "type": "condition",
+   "state": "resultado",
    "certainty": "calculado con código",
-   "name": "Búsqueda de un vacío que lo cumpla todo",
-   "cases": "12 puntos a la vez; conjunto de 25 campos con 11",
+   "name": "Una combinación imposible en el contenido 28",
+   "cases": "suma de órdenes: e ≥ 14, d ≥ 24",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-28-joint.md",
-    "issue #857"
+    "agents/opus-5.5-high/reports/a2cubed-28-joint.md",
+    "R7051-R7053"
    ],
-   "reason": "Hay conjuntos que pasan o rozan once de doce puntos antes de resolver el vacío; al resolverlo se estropea el top.",
-   "text": "Las fuerzas son siempre el punto que falta. Un programa entero cerró una combinación concreta de exigencias: no tiene solución. Otras combinaciones siguen abiertas. Aun con cada masa en su mejor orden las fuerzas se quedan cerca del límite sin entrar. El informe de esta parte está aún sin integrar."
+   "reason": "Pares extra pesados, tres familias, Higgs protegido y equilibrio no caben juntos si se piden a órdenes bajos.",
+   "text": "Lo cierra un programa entero, en coma flotante, para conjuntos con una componente por doblete oculto: masas con cinco campos o menos, familias con cuatro, término del Higgs ausente hasta siete. Con órdenes más altos sigue abierto. Aun con cada masa en su mejor orden, las fuerzas se quedan a 0,55, casi en el límite."
   },
   {
    "id": "c28r",
@@ -3421,22 +3535,23 @@
    "id": "c51",
    "parent": "a2cont",
    "type": "model",
-   "state": "candidato",
+   "state": "apartado",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "Contenido 51",
-   "cases": "29 pares extra; conjunto de 39 campos; 5 masas elegidas",
+   "cases": "29 pares extra; 5 masas elegidas o más",
    "dates": "24 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/local-a2cubed-51.md",
+    "R6950-R6952",
     "agents/opus-5.5-high/reports/a2cubed-51-check.md",
     "agents/opus-5.5-high/reports/local-a2cubed-proton.md",
-    "informe sin integrar: local-a2cubed-51.md",
     "R6842",
     "R7070-R7075",
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098"
    ],
-   "reason": "EL RIVAL. Una simetría exacta protege al protón del todo; a cambio pide cinco masas elegidas y los neutrinos están sin decidir.",
-   "text": "Su simetría de orden 3 (número bariónico más leptónico menos dos veces la hipercarga) prohíbe a todos los órdenes que el protón se desintegre en un leptón. El top tiene un único acoplo directo, 1,26 veces la intensidad de las fuerzas. En el conjunto estudiado las fuerzas piden bajar los cinco pares d a 10⁸–10¹² GeV; con todas las masas libres y tripletes de color ligeros bastan tres. Una primera versión decía que las masas de quarks down y leptones salían completas; se retiró."
+   "reason": "Apartado: protege al protón del todo, pero las fuerzas piden cinco masas elegidas o más y los neutrinos salen demasiado pesados.",
+   "text": "Su simetría de orden 3 (número bariónico más leptónico menos dos veces la hipercarga) prohíbe a todos los órdenes que el protón se desintegre en un leptón. El top tiene un único acoplo directo, 1,26 veces la intensidad de las fuerzas. Si todo el color extra pesa más de 10¹⁶ GeV, las fuerzas fallan por 2,3 o más se elija lo que se elija. No está descartado: el límite de masas elegidas es un criterio nuestro."
   },
   {
    "id": "c51v",
@@ -3454,6 +3569,22 @@
    ],
    "reason": "No es un vacío todavía: quarks down sin masa hasta seis campos y tres neutrinos derechos sin masa propia.",
    "text": "El Higgs que da masa a los quarks down no se acopla hasta orden 8, así que bottom y tau salen demasiado ligeros. Los neutrinos solo podrían tener masa como las demás partículas, y sus acoplos salen demasiado grandes. Que falle este conjunto no cierra el modelo."
+  },
+  {
+   "id": "c51v36",
+   "parent": "c51",
+   "type": "vacuum",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "Conjunto de 36 campos del contenido 51",
+   "cases": "36 campos",
+   "dates": "24 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/local-a2cubed-51.md",
+    "R6952"
+   ],
+   "reason": "Higgs protegido a todo orden y todos los pares extra con masa, pero falta la tercera masa de tipo up.",
+   "text": "Corrige una búsqueda anterior que dejaba siempre siete pares sin masa. No se han mirado todas las condiciones de equilibrio. Reunir la tercera familia y los once pares e queda abierto: el programa se cortó por tiempo."
   },
   {
    "id": "c51nu",
@@ -3479,20 +3610,21 @@
    "id": "c5",
    "parent": "a2cont",
    "type": "model",
-   "state": "abierto",
+   "state": "en reserva",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "Contenido 5",
-   "cases": "18 pares extra; 142 conjuntos; 2 masas elegidas",
+   "cases": "18 pares extra; 2 masas elegidas",
    "dates": "24 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/local-a2cubed-5.md",
+    "R6870-R6875",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
-    "informe sin integrar: local-a2cubed-5.md",
     "agents/opus-5.5-high/reports/local-units-rerun.md",
     "R6962",
     "R6803"
    ],
-   "reason": "El más ligero de los 78 que encaja las fuerzas; se está mirando si su Higgs se puede proteger.",
-   "text": "Le sobran 9 pares d, 5 L, 3 Q y un e, sin sextete ni triplete. El color está dentro de un grupo mayor que se rompe en el vacío. El primer informe daba tres masas elegidas; al mirar todos sus conjuntos bastan dos, las mismas que el 28. Tiene acoplo directo para el top, pero también muchos para el bottom. No se conoce ninguna simetría exacta que proteja al protón."
+   "reason": "En reserva: Higgs protegido a todo orden con todos los pares pesados, pero solo un quark de tipo up gana masa.",
+   "text": "Le sobran 9 pares d, 5 L, 3 Q y un e. Con 15 campos encendidos las fuerzas fallan solo por 0,48 si las supercompañeras son ligeras. No tiene paridad de materia, y el protón pediría supercompañeras de 3·10¹¹ GeV; a esa escala las fuerzas fallan más de 3. Ninguno de los conjuntos protegidos cumple todas las condiciones de equilibrio. Un cuarto Higgs posible permite las tres familias por cargas; sin decidir."
   },
   {
    "id": "c16",
@@ -3539,28 +3671,29 @@
    "id": "c27",
    "parent": "a2cont",
    "type": "model",
-   "state": "abierto",
+   "state": "vivo",
    "certainty": "calculado con código",
    "name": "Contenido 27",
-   "cases": "26 pares extra; conjunto de 30 campos",
+   "cases": "26 pares extra; conjunto de 26 campos",
    "dates": "24 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/local-a2cubed-51.md",
+    "R6953-R6956",
     "agents/opus-5.5-high/reports/local-a2cubed-proton.md",
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098",
     "agents/opus-5.5-high/reports/local-units-rerun.md",
     "R6961",
-    "R6844",
-    "issue #857"
+    "R6844"
    ],
-   "reason": "Pasa los tres filtros: fuerzas, top directo y una trialidad bariónica que impide que el protón se desintegre.",
-   "text": "Con la trialidad bariónica el número de quarks se conserva módulo 3 y el protón es estable. En el mismo conjunto todos los pares extra ganan masa y una sola familia recibe el acoplo directo. Con sus masas naturales las fuerzas piden siete masas elegidas; con todas libres bastan dos. Falta el resto."
+   "reason": "Vivo: 26 campos dan masa a los pares extra y a las tres familias, pero las fuerzas y el Higgs piden tamaños de campo distintos.",
+   "text": "Su trialidad bariónica conserva el número de quarks módulo 3 y el protón es estable. El término de masa del Higgs no aparece hasta once campos. Las fuerzas quieren campos de 0,35 a 0,5, y ahí el Higgs pesaría 10¹³ GeV o más. La misma simetría no distingue el Higgs de los leptones, y eso complica los neutrinos. El equilibrio completo no se ha mirado."
   },
   {
    "id": "c66",
    "parent": "a2cont",
    "type": "model",
-   "state": "abierto",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Contenido 66",
    "cases": "35 pares extra; 37 conjuntos; 1 masa elegida",
@@ -3569,13 +3702,13 @@
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "agents/opus-5.5-high/reports/local-units-rerun.md",
     "R6962",
-    "agents/opus-5.5-high/reports/a2cubed-filters.md",
-    "R7101",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7201",
     "R6804",
     "R6815"
    ],
-   "reason": "Es el que menos masas elegidas necesita, una, por delante del 28, pero trae nueve pares más y no conoce protector exacto del protón.",
-   "text": "Con la unidad correcta de masas basta elegir una para que las tres fuerzas se unan, con un margen corto. Su color o fuerza débil sale de un grupo mayor, y por eso suspende la primera prueba, la de contenido; ese criterio se considera discutible. Tiene acoplo directo para el top y ninguno para el bottom."
+   "reason": "En reserva: es el que menos masas elegidas necesita, pero trae 35 pares y solo la paridad de materia cuida del protón.",
+   "text": "Basta elegir una masa para que las tres fuerzas se unan, con un margen corto. Su color o su fuerza débil sale de un grupo mayor. Tiene acoplo directo para el top y ninguno para el bottom. Su vacío no se ha buscado."
   },
   {
    "id": "a2hexal",
@@ -3587,13 +3720,13 @@
    "cases": "78 contenidos, ninguno",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6980-R6984",
     "agents/opus-5.5-high/reports/a2cubed-51-neutrinos.md",
-    "R7079",
-    "issue #857"
+    "R7079"
    ],
    "reason": "Ninguno de los 78 contenidos la tiene. En 76 lo impiden las cargas y en los otros dos el equilibrio.",
-   "text": "La hexalidad es una simetría de orden 6, producto de la paridad de materia y la trialidad bariónica. Es la única que prohíbe todas las vías de desintegración del protón y deja a los neutrinos tener masa propia. La respuesta es completa para orden 6 con todos los pares pesados. No se ha hecho aún con los 91 contenidos nuevos."
+   "text": "La hexalidad es una simetría de orden 6, producto de la paridad de materia y la trialidad bariónica. Es la única que prohíbe todas las vías de desintegración del protón y deja a los neutrinos tener masa propia. La respuesta es completa para orden 6 con todos los pares pesados. En los 91 contenidos nuevos no se ha terminado de mirar."
   },
   {
    "id": "anchoa",
@@ -3606,10 +3739,17 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "R6660-R6666"
+    "R6660-R6666",
+    "agents/opus-5.5-high/reports/local-wide-check-all.md",
+    "R7170-R7173",
+    "agents/opus-5.5-high/reports/local-wide-check.md",
+    "R7150-R7154",
+    "agents/opus-5.5-high/reports/local-wide-proton.md",
+    "R6970",
+    "R6971"
    ],
-   "reason": "Hay modelos con menos pares extra, hasta 11. De los mejores, 91 contenidos pasan cinco filtros y están por estudiar.",
-   "text": "La familia tiene 23 combinaciones de red e intercambio; 15 pueden contener el Modelo Estándar. Siete están recorridas enteras y del resto solo hay muestras, la menor del 0,003 %. La lista de 91 es el almacén de candidatos más grande que hay."
+   "reason": "Hay modelos con menos pares extra, hasta 11. De 91 contenidos escogidos, un segundo programa confirma los 91 y 80 conservan un top directo.",
+   "text": "La familia tiene 23 combinaciones de red e intercambio; 15 pueden contener el Modelo Estándar. Siete están recorridas enteras y del resto solo hay muestras, la menor del 0,003 %. El punto de equilibrio publicado fallaba en 47 de los 91 al contar todas las fuerzas ocultas; ahora hay uno correcto en 90. Son pruebas de que las cargas se equilibran, no vacíos."
   },
   {
    "id": "w14",
@@ -3865,6 +4005,74 @@
    ],
    "reason": "Solo hay una muestra: 6763 modelos con tres familias.",
    "text": "Un caso es una red de cargas con una forma concreta de intercambiar sus bloques. Lo que no se ha visto puede contener modelos mejores. Se está recorriendo con más profundidad."
+  },
+  {
+   "id": "c37v",
+   "parent": "n37",
+   "type": "vacuum",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "Conjunto de 39 campos del contenido 37",
+   "cases": "39 campos",
+   "dates": "24 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/local-wide-proton.md",
+    "R6976",
+    "R6977"
+   ],
+   "reason": "Todos los pares extra y las tres familias con masa, protón protegido y Higgs ligero sin afinar. Falta el equilibrio completo.",
+   "text": "Las cargas están en equilibrio exacto y solo queda el Modelo Estándar. Los órdenes de las familias son razonables: up 0, 1 y 3 campos, down 0, 1 y 4, leptones 1, 4 y 4. Es el siguiente punto que hay que poner a prueba."
+  },
+  {
+   "id": "c27v",
+   "parent": "c27",
+   "type": "vacuum",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "Conjunto de 26 campos del contenido 27",
+   "cases": "26 campos",
+   "dates": "24 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/local-a2cubed-51.md",
+    "R6953",
+    "R6955"
+   ],
+   "reason": "Pares extra, tres familias y protón, bien; el término de masa del Higgs aparece con once campos. Falta el equilibrio completo.",
+   "text": "Con un tamaño común de los campos, las fuerzas y el Higgs ligero piden valores distintos, y harían falta cinco masas elegidas o más. Bottom y top salen los dos directos, así que el bottom pesaría demasiado salvo que los dos Higgs tengan valores muy distintos."
+  },
+  {
+   "id": "x551v",
+   "parent": "x551D40",
+   "type": "vacuum",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "Vacío de 551D40 hasta grado 6",
+   "cases": "dos programas de acuerdo",
+   "dates": "24 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/local-wide-tests.md",
+    "R6896",
+    "R6897",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md"
+   ],
+   "reason": "Es un equilibrio real con tres familias, pero el Higgs del top es pesado y con términos de siete campos el top desaparece.",
+   "text": "Dos programas coinciden en sus 597 términos de energía. El término de masa del Higgs vale 4·10¹³ GeV y el triplete de color más ligero 8·10¹³ GeV, demasiado poco para el protón. Hay un segundo punto mejor, sin rehacer con el octete bien contado."
+  },
+  {
+   "id": "xBA9v",
+   "parent": "xBA989B",
+   "type": "vacuum",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "Vacío limpio de BA989B",
+   "cases": "12 conjuntos",
+   "dates": "24 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7206"
+   ],
+   "reason": "Cumple todas las condiciones de equilibrio hasta grado 6 y deja solo el Modelo Estándar, pero sin masas para down, up y charm.",
+   "text": "Sus campos valen entre 0,12 y 0,31. Quedan cuatro pares extra ligeros, y las fuerzas encajan con ellos. Demuestra que un equilibrio limpio es posible en esta familia."
   },
   {
    "id": "geo",
@@ -5008,7 +5216,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5027,7 +5236,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5046,7 +5256,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5065,7 +5276,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5084,7 +5296,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5103,7 +5316,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5122,7 +5336,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5141,7 +5356,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5160,7 +5376,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5179,7 +5396,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5198,7 +5416,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5217,7 +5436,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5236,7 +5456,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5255,7 +5476,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5274,7 +5496,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5293,7 +5516,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5312,7 +5536,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5331,7 +5556,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5350,7 +5576,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5369,7 +5596,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5388,7 +5616,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5407,7 +5636,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5426,7 +5656,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522",
     "R7102"
@@ -5446,7 +5677,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5465,7 +5697,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5484,7 +5717,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5503,7 +5737,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5522,7 +5757,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5541,7 +5777,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5560,7 +5797,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5579,7 +5817,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5590,7 +5829,7 @@
    "id": "n37",
    "parent": "c3",
    "type": "model",
-   "state": "abierto",
+   "state": "vivo",
    "certainty": "calculado con código",
    "name": "Contenido 37",
    "cases": "26 pares extra; 123 campos neutros",
@@ -5598,12 +5837,16 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
-    "R6522"
+    "R6522",
+    "R6976",
+    "R6979",
+    "agents/opus-5.5-high/reports/local-wide-proton.md"
    ],
-   "reason": "Pasa los tres filtros a la vez, pero en los vacíos buscados sobran pares extra sin masa.",
-   "text": "Partículas de más: 1 Q, 2 u, 5 d, 6 L, 12 e. El Modelo Estándar está dentro de un grupo mayor. El acoplo directo del top vale 1,26 veces la intensidad de las fuerzas. El bottom también es directo. En equilibrio puede conservar la paridad de materia, B + L − 2Y, la trialidad bariónica y la trialidad leptónica. En tres búsquedas quedaron 16, 13 y 2 pares sin masa; en la última, además, el Higgs del top pesa. Su simetría obliga a tener tres neutrinos derechos."
+   "reason": "Vivo y el mejor situado: todos los pares extra con masa, tres familias completas sin afinar y el protón protegido. Faltan las fuerzas y el equilibrio completo.",
+   "text": "Partículas de más: 1 Q, 2 u, 5 d, 6 L, 12 e. El Modelo Estándar está dentro de un grupo mayor. El acoplo directo del top vale 1,26 veces la intensidad de las fuerzas. El bottom también es directo. En equilibrio puede conservar la paridad de materia, B + L − 2Y, la trialidad bariónica y la trialidad leptónica. Lo hace con 39 campos encendidos; el término de masa del Higgs no aparece hasta siete. En búsquedas anteriores que exigían el equilibrio completo quedaban de 2 a 16 pares sin masa. Las fuerzas piden más de cuatro masas elegidas y su simetría obliga a tener tres neutrinos derechos."
   },
   {
    "id": "n38",
@@ -5617,7 +5860,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5636,7 +5880,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5647,7 +5892,7 @@
    "id": "n40",
    "parent": "c3",
    "type": "model",
-   "state": "abierto",
+   "state": "apartado",
    "certainty": "calculado con código",
    "name": "Contenido 40",
    "cases": "26 pares extra; 148 campos neutros",
@@ -5655,12 +5900,15 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
-    "R6522"
+    "R6522",
+    "R7205",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md"
    ],
-   "reason": "Pasa los tres filtros a la vez con tres masas elegidas. Falta buscar su vacío.",
-   "text": "Partículas de más: 1 u, 6 d, 11 L, 7 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. El acoplo directo del top vale 1,12 veces la intensidad de las fuerzas. El bottom también es directo. En equilibrio puede conservar la paridad de materia, B + L − 2Y y la trialidad bariónica. Con la trialidad bariónica quedan nueve partículas neutras sin masa."
+   "reason": "Apartado: con la trialidad bariónica, el equilibrio más simple es imposible y en los vacíos hallados quedan ocho pares sin masa.",
+   "text": "Partículas de más: 1 u, 6 d, 11 L, 7 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. El acoplo directo del top vale 1,12 veces la intensidad de las fuerzas. El bottom también es directo. En equilibrio puede conservar la paridad de materia, B + L − 2Y y la trialidad bariónica. Se miró un solo tipo de simetría, así que no es una prueba. Al andar por los vacíos se pierde el top."
   },
   {
    "id": "n41",
@@ -5674,7 +5922,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5693,7 +5942,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5712,7 +5962,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5731,7 +5982,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5750,7 +6002,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5769,7 +6022,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5788,7 +6042,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522",
     "R7103",
@@ -5809,7 +6064,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5828,7 +6084,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5847,7 +6104,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5866,7 +6124,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5885,7 +6144,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5904,7 +6164,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5923,13 +6184,15 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522",
-    "R7102"
+    "R7102",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md"
    ],
-   "reason": "Pasa los tres filtros a la vez con dos masas elegidas. Falta buscar su vacío.",
-   "text": "Partículas de más: 2 Q, 1 u, 5 d, 11 L, 10 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. El acoplo directo del top vale 1,26 veces la intensidad de las fuerzas. El bottom también es directo. En equilibrio puede conservar la paridad de materia y la trialidad bariónica. Su punto de equilibrio con la trialidad bariónica existe, pero hay que encender dos componentes del mismo campo oculto. Quedan nueve partículas neutras sin masa."
+   "reason": "Pasa los tres filtros a la vez, pero aun con todos los campos encendidos le quedan cuatro pares sin masa. Sin decidir.",
+   "text": "Partículas de más: 2 Q, 1 u, 5 d, 11 L, 10 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. El acoplo directo del top vale 1,26 veces la intensidad de las fuerzas. El bottom también es directo. En equilibrio puede conservar la paridad de materia y la trialidad bariónica. Su punto de equilibrio con la trialidad bariónica existe, pero hay que encender dos componentes del mismo campo oculto. Al exigir las condiciones una a una quedan de 9 a 11 pares sin masa."
   },
   {
    "id": "n56",
@@ -5943,7 +6206,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5962,7 +6226,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -5981,7 +6246,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -6000,7 +6266,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -6019,7 +6286,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -6038,7 +6306,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -6057,7 +6326,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -6076,7 +6346,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -6095,7 +6366,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -6106,7 +6378,7 @@
    "id": "n65",
    "parent": "c3",
    "type": "model",
-   "state": "abierto",
+   "state": "descartado",
    "certainty": "calculado con código",
    "name": "Contenido 65",
    "cases": "36 pares extra; 145 campos neutros",
@@ -6114,12 +6386,15 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
-    "R6522"
+    "R6522",
+    "R7204",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md"
    ],
-   "reason": "Pasa los tres filtros a la vez con dos masas elegidas. Falta buscar su vacío.",
-   "text": "Partículas de más: 2 Q, 1 u, 6 d, 15 L, 12 e. El Modelo Estándar está dentro de un grupo mayor. El acoplo directo del top vale 1,12 veces la intensidad de las fuerzas. El bottom también es directo. En equilibrio puede conservar la paridad de materia, la trialidad bariónica y la trialidad leptónica. Es el que más pares de más tiene de los siete. Quedan nueve partículas neutras sin masa."
+   "reason": "Descartado por cálculo: aun con todos los campos encendidos deja seis pares sin masa, contando términos de hasta seis campos.",
+   "text": "Partículas de más: 2 Q, 1 u, 6 d, 15 L, 12 e. El Modelo Estándar está dentro de un grupo mayor. El acoplo directo del top vale 1,12 veces la intensidad de las fuerzas. El bottom también es directo. En equilibrio puede conservar la paridad de materia, la trialidad bariónica y la trialidad leptónica. Se comprobó en las doce variantes de su simetría. Términos con más campos no se han mirado."
   },
   {
    "id": "n67",
@@ -6133,7 +6408,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -6152,7 +6428,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -6171,7 +6448,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -6190,7 +6468,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -6209,7 +6488,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -6228,7 +6508,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -6247,7 +6528,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -6266,7 +6548,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -6285,7 +6568,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -6304,7 +6588,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -6323,7 +6608,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -6342,7 +6628,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -6361,7 +6648,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -6380,7 +6668,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -6399,7 +6688,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
@@ -6418,12 +6708,13 @@
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
-    "informe sin integrar: local-hexality.md",
+    "agents/opus-5.5-high/reports/local-hexality.md",
+    "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
-   "reason": "Fuerzas, top y protón pasan por separado. Cinco de estos siete también los pasan a la vez.",
-   "text": "Con los contenidos 27 y 51, que tienen ficha propia, son siete los que pasan todo junto. Los otros dos, 26 y 31, caen al pedir el top y la simetría del protón al mismo tiempo. Tensión abierta: un Higgs ligero protegido, masas para las tres familias y masa para todos los pares extra no se han visto nunca juntos. Son búsquedas, no una prueba de que sea imposible."
+   "reason": "Fuerzas, top y protón pasan por separado. Cinco de estos siete también los pasaban a la vez; el 37 es el que sigue mejor.",
+   "text": "Con los contenidos 27 y 51, que tienen ficha propia, son siete los que pasan todo junto. Los otros dos, 26 y 31, caen al pedir el top y la simetría del protón al mismo tiempo. El 65 ha caído después y el 40 está apartado."
   },
   {
    "id": "x07068F",
@@ -6436,12 +6727,14 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
     "R6665",
-    "R6666"
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200",
+    "agents/opus-5.5-high/reports/local-wide-check-all.md",
+    "R7173"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 1 u, 4 d, 3 L, 7 e. El Modelo Estándar es una fuerza aparte. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 1 de la lista. Su espectro coincide en dos programas."
+   "reason": "Apartado: al exigir una regla que faltaba, ningún acoplo directo da masa a una sola familia.",
+   "text": "Partículas de más: 1 u, 4 d, 3 L, 7 e. El Modelo Estándar es una fuerza aparte. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 1 de la lista. Un segundo programa confirma su espectro. No le queda ningún acoplo directo del top."
   },
   {
    "id": "x847A0A",
@@ -6454,13 +6747,15 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
     "R6665",
-    "R6859",
-    "informe sin integrar: local-light-vector.md"
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200",
+    "informe sin integrar: local-light-vector.md",
+    "informe sin integrar: local-lr-check.md",
+    "R6859"
    ],
-   "reason": "Vivo, pero provisional: las fuerzas solo encajan con un bosón de fuerza ligero, y ese mecanismo está en revisión.",
-   "text": "Partículas de más: 5 d, 3 L, 7 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 2 de la lista. Su espectro lo confirma un segundo programa."
+   "reason": "Vivo, pero más débil: las fuerzas solo encajan con un bosón de fuerza ligero, y ese mecanismo está en revisión.",
+   "text": "Partículas de más: 5 d, 3 L, 7 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 2 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Con 14 pares extra es el más ligero de los 17. Una revisión sin integrar excluye la versión con esa fuerza cerca de 10⁶ GeV."
   },
   {
    "id": "x51F24F",
@@ -6473,11 +6768,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 2 Q, 7 d, 4 L, 4 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 3 de la lista."
+   "reason": "La regla de las fuerzas no lo cierra. Por estudiar.",
+   "text": "Partículas de más: 2 Q, 7 d, 4 L, 4 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 3 de la lista. Un segundo programa confirma su espectro."
   },
   {
    "id": "xB5D572",
@@ -6490,13 +6786,13 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
     "R6665",
-    "R6859",
-    "informe sin integrar: local-wide-tests.md"
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200",
+    "agents/opus-5.5-high/reports/local-wide-tests.md"
    ],
    "reason": "Puede bastar con una masa elegida; un veredicto anterior en contra se retiró al corregir la unidad de masas.",
-   "text": "Partículas de más: 2 Q, 1 u, 5 d, 4 L, 5 e. El Modelo Estándar es una fuerza aparte. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 4 de la lista. Su espectro lo confirma un segundo programa."
+   "text": "Partículas de más: 2 Q, 1 u, 5 d, 4 L, 5 e. El Modelo Estándar es una fuerza aparte. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 4 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "xDEE022",
@@ -6509,12 +6805,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
     "R6665",
-    "informe sin integrar: local-wide-tests.md"
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
    "reason": "Necesita al menos cinco masas elegidas con cualquier vacío de hasta cuatro campos por masa.",
-   "text": "Partículas de más: 1 Q, 1 u, 4 d, 4 L, 6 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 5 de la lista."
+   "text": "Partículas de más: 1 Q, 1 u, 4 d, 4 L, 6 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 5 de la lista. Un segundo programa confirma su espectro."
   },
   {
    "id": "x06F99C",
@@ -6527,11 +6823,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 2 Q, 1 u, 7 d, 5 L, 3 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 6 de la lista."
+   "reason": "La regla de las fuerzas no lo cierra. Por estudiar.",
+   "text": "Partículas de más: 2 Q, 1 u, 7 d, 5 L, 3 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 6 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x116F19",
@@ -6544,12 +6841,13 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
     "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200",
     "informe sin integrar: local-light-vector.md"
    ],
    "reason": "Solo encaja las fuerzas con un bosón de fuerza ligero; está en estudio con ese mecanismo.",
-   "text": "Partículas de más: 7 d, 4 L, 7 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 7 de la lista."
+   "text": "Partículas de más: 7 d, 4 L, 7 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 7 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x36CA92",
@@ -6562,11 +6860,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 2 Q, 5 d, 5 L, 4 e, 2 tripletes débiles. El Modelo Estándar está dentro de un grupo mayor. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 8 de la lista."
+   "reason": "La regla de las fuerzas no lo cierra. Por estudiar.",
+   "text": "Partículas de más: 2 Q, 5 d, 5 L, 4 e, 2 tripletes débiles. El Modelo Estándar está dentro de un grupo mayor. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 8 de la lista. Un segundo programa confirma su espectro."
   },
   {
    "id": "x4A707E",
@@ -6579,28 +6878,32 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 1 Q, 1 u, 7 d, 6 L, 3 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 9 de la lista."
+   "reason": "La regla de las fuerzas no lo cierra. Por estudiar.",
+   "text": "Partículas de más: 1 Q, 1 u, 7 d, 6 L, 3 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 9 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x68A6F7",
    "parent": "w13",
    "type": "model",
-   "state": "abierto",
+   "state": "apartado",
    "certainty": "calculado con código",
    "name": "Modelo 68A6F7",
    "cases": "18 pares extra",
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200",
+    "agents/opus-5.5-high/reports/local-wide-proton.md",
+    "R6973"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 1 Q, 1 u, 5 d, 3 L, 8 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 10 de la lista."
+   "reason": "Apartado: si se conserva la simetría del protón, quedan pares extra sin masa hasta seis campos.",
+   "text": "Partículas de más: 1 Q, 1 u, 5 d, 3 L, 8 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 10 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "xBA2A62",
@@ -6613,28 +6916,32 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 2 Q, 4 d, 6 L, 4 e, 2 tripletes débiles. El Modelo Estándar es una fuerza aparte. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 11 de la lista."
+   "reason": "La regla de las fuerzas no lo cierra. Por estudiar.",
+   "text": "Partículas de más: 2 Q, 4 d, 6 L, 4 e, 2 tripletes débiles. El Modelo Estándar es una fuerza aparte. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 11 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "xBA989B",
    "parent": "w17",
    "type": "model",
-   "state": "abierto",
+   "state": "apartado",
    "certainty": "calculado con código",
    "name": "Modelo BA989B",
    "cases": "18 pares extra",
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200",
+    "R7206",
+    "R7207"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 3 Q, 2 d, 5 L, 2 e, 1 octete de color, 2 pareja rara (color, débil y carga −5/6), 3 tripletes débiles. El Modelo Estándar es una fuerza aparte. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 12 de la lista."
+   "reason": "Apartado: tiene un vacío limpio, pero los quarks down, up y charm se quedan sin masa hasta siete campos.",
+   "text": "Partículas de más: 3 Q, 2 d, 5 L, 2 e, 1 octete de color, 2 pareja rara (color, débil y carga −5/6), 3 tripletes débiles. El Modelo Estándar es una fuerza aparte. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 12 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Ese vacío cumple todas las condiciones de equilibrio hasta grado 6 y deja solo el Modelo Estándar y cuatro pares extra ligeros. Encender más campos no lo arregla."
   },
   {
    "id": "xE19F6D",
@@ -6647,11 +6954,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 6 d, 7 L, 5 e. El Modelo Estándar es una fuerza aparte. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 13 de la lista."
+   "reason": "La regla de las fuerzas lo cierra salvo que haya partículas de color o un bosón de fuerza ligeros.",
+   "text": "Partículas de más: 6 d, 7 L, 5 e. El Modelo Estándar es una fuerza aparte. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 13 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x055D28",
@@ -6664,11 +6972,14 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200",
+    "agents/opus-5.5-high/reports/local-wide-check-all.md",
+    "R7173"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 5 d, 5 L, 1 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 14 de la lista."
+   "reason": "Apartado: al exigir una regla que faltaba, ningún acoplo directo da masa a una sola familia.",
+   "text": "Partículas de más: 5 d, 5 L, 1 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 14 de la lista. Un segundo programa confirma su espectro. Le queda un acoplo que daría la misma masa a dos familias."
   },
   {
    "id": "x208B85",
@@ -6681,11 +6992,14 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200",
+    "agents/opus-5.5-high/reports/local-wide-check-all.md",
+    "R7173"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 5 d, 5 L, 1 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 15 de la lista."
+   "reason": "Apartado: al exigir una regla que faltaba, ningún acoplo directo da masa a una sola familia.",
+   "text": "Partículas de más: 5 d, 5 L, 1 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 15 de la lista. Un segundo programa confirma su espectro. Le queda un acoplo que daría la misma masa a dos familias."
   },
   {
    "id": "x083DA8",
@@ -6698,11 +7012,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 6 d, 6 L, 1 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 16 de la lista."
+   "reason": "La regla de las fuerzas lo cierra salvo que haya partículas de color o un bosón de fuerza ligeros.",
+   "text": "Partículas de más: 6 d, 6 L, 1 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 16 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x0DC1C6",
@@ -6715,11 +7030,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 1 Q, 5 d, 4 L, 3 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 17 de la lista."
+   "reason": "La regla de las fuerzas no lo cierra. Por estudiar.",
+   "text": "Partículas de más: 1 Q, 5 d, 4 L, 3 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 17 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x17AE5D",
@@ -6732,11 +7048,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 6 d, 3 L, 4 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 18 de la lista."
+   "reason": "La regla de las fuerzas lo cierra salvo que haya partículas de color o un bosón de fuerza ligeros.",
+   "text": "Partículas de más: 6 d, 3 L, 4 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 18 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x181AC3",
@@ -6749,11 +7066,14 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200",
+    "agents/opus-5.5-high/reports/local-wide-check-all.md",
+    "R7173"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 3 d, 9 L, 1 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 19 de la lista."
+   "reason": "Apartado: al exigir una regla que faltaba, ningún acoplo directo da masa a una sola familia.",
+   "text": "Partículas de más: 3 d, 9 L, 1 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 19 de la lista. Un segundo programa confirma su espectro. Le queda un acoplo que daría la misma masa a dos familias."
   },
   {
    "id": "x197476",
@@ -6766,11 +7086,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 6 d, 6 L, 1 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 20 de la lista."
+   "reason": "La regla de las fuerzas lo cierra salvo que haya partículas de color o un bosón de fuerza ligeros.",
+   "text": "Partículas de más: 6 d, 6 L, 1 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 20 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x20DCB8",
@@ -6783,11 +7104,14 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200",
+    "agents/opus-5.5-high/reports/local-wide-check-all.md",
+    "R7173"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 3 d, 9 L, 1 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 21 de la lista."
+   "reason": "Apartado: al exigir una regla que faltaba, ningún acoplo directo da masa a una sola familia.",
+   "text": "Partículas de más: 3 d, 9 L, 1 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 21 de la lista. Un segundo programa confirma su espectro. Le queda un acoplo que daría la misma masa a dos familias."
   },
   {
    "id": "x21B4E1",
@@ -6800,11 +7124,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 1 Q, 5 d, 4 L, 3 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 22 de la lista."
+   "reason": "La regla de las fuerzas no lo cierra. Por estudiar.",
+   "text": "Partículas de más: 1 Q, 5 d, 4 L, 3 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 22 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x3FDB77",
@@ -6817,11 +7142,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 6 d, 3 L, 4 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 23 de la lista."
+   "reason": "La regla de las fuerzas lo cierra salvo que haya partículas de color o un bosón de fuerza ligeros.",
+   "text": "Partículas de más: 6 d, 3 L, 4 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 23 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x81DCB6",
@@ -6834,11 +7160,14 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200",
+    "agents/opus-5.5-high/reports/local-wide-check-all.md",
+    "R7173"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 1 u, 3 d, 4 L, 6 e. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 24 de la lista."
+   "reason": "Apartado: al exigir una regla que faltaba, ningún acoplo directo da masa a una sola familia.",
+   "text": "Partículas de más: 1 u, 3 d, 4 L, 6 e. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 24 de la lista. Un segundo programa confirma su espectro. Le queda un acoplo que daría la misma masa a dos familias."
   },
   {
    "id": "x451E83",
@@ -6851,11 +7180,14 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200",
+    "agents/opus-5.5-high/reports/local-wide-check-all.md",
+    "R7173"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 6 d, 5 L, 4 e. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 25 de la lista."
+   "reason": "Apartado: al exigir una regla que faltaba, ningún acoplo directo da masa a una sola familia.",
+   "text": "Partículas de más: 6 d, 5 L, 4 e. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 25 de la lista. Un segundo programa confirma su espectro. No le queda ningún acoplo directo del top."
   },
   {
    "id": "xC1440B",
@@ -6868,29 +7200,33 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 4 Q, 3 d, 3 L, 2 e, 3 tripletes débiles. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 26 de la lista."
+   "reason": "La regla de las fuerzas no lo cierra. Por estudiar.",
+   "text": "Partículas de más: 4 Q, 3 d, 3 L, 2 e, 3 tripletes débiles. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 26 de la lista. Un segundo programa confirma su espectro."
   },
   {
    "id": "x2AD64A",
    "parent": "w13",
    "type": "model",
-   "state": "abierto",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelo 2AD64A",
    "cases": "16 pares extra",
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
     "R6665",
-    "agents/opus-5.5-high/reports/a2cubed-filters.md"
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200",
+    "agents/opus-5.5-high/reports/local-wide-proton.md",
+    "R6974",
+    "R6977"
    ],
-   "reason": "Tiene ocho simetrías posibles para el protón; al proteger su Higgs sobró siempre una fuerza eléctrica extra.",
-   "text": "Partículas de más: 1 Q, 7 d, 3 L, 5 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 27 de la lista. Son pocos sorteos, no una prueba."
+   "reason": "En reserva: un conjunto de 31 campos protege el Higgs y da masa a todos los pares, pero no admite equilibrio hasta seis campos.",
+   "text": "Partículas de más: 1 Q, 7 d, 3 L, 5 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 27 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. La simetría que cuida de su protón es de un tipo que se rompe al romperse la supersimetría."
   },
   {
    "id": "xB565D9",
@@ -6903,45 +7239,55 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200",
+    "R7208",
+    "agents/opus-5.5-high/reports/local-wide-tests.md",
+    "R6893"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 1 Q, 6 d, 4 L, 3 e, 1 octete de color, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 28 de la lista."
+   "reason": "Abierto: sobre el papel todo puede pesar, pero en los vacíos hallados quedan siempre tres o más quarks d ligeros.",
+   "text": "Partículas de más: 1 Q, 6 d, 4 L, 3 e, 1 octete de color, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 28 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Es la mejor pista entre los de protección parcial. Se anduvo por 7 de sus 139 variantes."
   },
   {
    "id": "x05F57C",
    "parent": "w22",
    "type": "model",
-   "state": "abierto",
+   "state": "apartado",
    "certainty": "calculado con código",
    "name": "Modelo 05F57C",
    "cases": "17 pares extra",
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200",
+    "agents/opus-5.5-high/reports/local-wide-check-all.md",
+    "R7173"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 5 d, 9 L, 2 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 29 de la lista."
+   "reason": "Apartado: al exigir una regla que faltaba, ningún acoplo directo da masa a una sola familia.",
+   "text": "Partículas de más: 5 d, 9 L, 2 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 29 de la lista. Un segundo programa confirma su espectro. No le queda ningún acoplo directo del top."
   },
   {
    "id": "x06BE47",
    "parent": "w22",
    "type": "model",
-   "state": "abierto",
+   "state": "apartado",
    "certainty": "calculado con código",
    "name": "Modelo 06BE47",
    "cases": "17 pares extra",
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200",
+    "agents/opus-5.5-high/reports/local-wide-check-all.md",
+    "R7173"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 5 d, 9 L, 2 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 30 de la lista."
+   "reason": "Apartado: al exigir una regla que faltaba, ningún acoplo directo da masa a una sola familia.",
+   "text": "Partículas de más: 5 d, 9 L, 2 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 30 de la lista. Un segundo programa confirma su espectro. No le queda ningún acoplo directo del top."
   },
   {
    "id": "x0BE68C",
@@ -6954,11 +7300,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 8 d, 8 L, 1 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 31 de la lista."
+   "reason": "La regla de las fuerzas lo cierra salvo que haya partículas de color o un bosón de fuerza ligeros.",
+   "text": "Partículas de más: 8 d, 8 L, 1 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 31 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x1C2AA0",
@@ -6971,11 +7318,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 8 d, 5 L, 4 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 32 de la lista."
+   "reason": "La regla de las fuerzas lo cierra salvo que haya partículas de color o un bosón de fuerza ligeros.",
+   "text": "Partículas de más: 8 d, 5 L, 4 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 32 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x25A5D8",
@@ -6988,11 +7336,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 8 d, 8 L, 1 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 33 de la lista."
+   "reason": "La regla de las fuerzas lo cierra salvo que haya partículas de color o un bosón de fuerza ligeros.",
+   "text": "Partículas de más: 8 d, 8 L, 1 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 33 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x3862AF",
@@ -7005,11 +7354,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 1 Q, 7 d, 6 L, 3 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 34 de la lista."
+   "reason": "La regla de las fuerzas no lo cierra. Por estudiar.",
+   "text": "Partículas de más: 1 Q, 7 d, 6 L, 3 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 34 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x3D9BBD",
@@ -7022,11 +7372,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 1 Q, 6 d, 4 L, 5 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 35 de la lista."
+   "reason": "La regla de las fuerzas no lo cierra. Por estudiar.",
+   "text": "Partículas de más: 1 Q, 6 d, 4 L, 5 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 35 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x42CA9A",
@@ -7039,11 +7390,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 1 Q, 7 d, 6 L, 3 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 36 de la lista."
+   "reason": "La regla de las fuerzas no lo cierra. Por estudiar.",
+   "text": "Partículas de más: 1 Q, 7 d, 6 L, 3 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 36 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x548CB8",
@@ -7056,28 +7408,34 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 8 d, 5 L, 4 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 37 de la lista."
+   "reason": "La regla de las fuerzas lo cierra salvo que haya partículas de color o un bosón de fuerza ligeros.",
+   "text": "Partículas de más: 8 d, 5 L, 4 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 37 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x7F5B67",
    "parent": "w13",
    "type": "model",
-   "state": "abierto",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelo 7F5B67",
    "cases": "17 pares extra",
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200",
+    "agents/opus-5.5-high/reports/local-wide-tests.md",
+    "R6891",
+    "agents/opus-5.5-high/reports/local-wide-proton.md",
+    "R6975"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 4 d, 4 L, 8 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 38 de la lista."
+   "reason": "En reserva, con las fuerzas en disputa. Proteger el Higgs y dar masa a todos los pares no cabe hasta seis campos.",
+   "text": "Partículas de más: 4 d, 4 L, 8 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 38 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. En disputa: las fuerzas encajan solo si se admiten partículas de color ligeras, que esa simetría hace inofensivas para el protón. Un estudio las exige por encima de 10¹⁶ GeV y entonces fallan por 2,52. Falta ver si algún vacío les da esas masas."
   },
   {
    "id": "x81E8F5",
@@ -7090,50 +7448,56 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 7 d, 6 L, 4 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 39 de la lista."
+   "reason": "La regla de las fuerzas lo cierra salvo que haya partículas de color o un bosón de fuerza ligeros.",
+   "text": "Partículas de más: 7 d, 6 L, 4 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 39 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "xADE85C",
    "parent": "w13",
    "type": "model",
-   "state": "abierto",
+   "state": "apartado",
    "certainty": "calculado con código",
    "name": "Modelo ADE85C",
    "cases": "17 pares extra",
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
     "R6665",
-    "agents/opus-5.5-high/reports/a2cubed-filters.md",
-    "R7106"
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200",
+    "agents/opus-5.5-high/reports/local-protected-two.md",
+    "R6991",
+    "agents/opus-5.5-high/reports/local-wide-proton.md",
+    "R6973"
    ],
-   "reason": "En duda: no se halló equilibrio que rompa todo lo que sobra y conserve una simetría que salve al protón.",
-   "text": "Partículas de más: 1 Q, 1 u, 6 d, 3 L, 5 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 40 de la lista. La búsqueda supone tres familias iguales y permite el término de masa del Higgs; otra clase de simetría no queda excluida."
+   "reason": "Apartado: las simetrías que conserva separan una familia de leptones, y siempre queda algún par sin masa.",
+   "text": "Partículas de más: 1 Q, 1 u, 6 d, 3 L, 5 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 40 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "xB8CDD4",
    "parent": "w13",
    "type": "model",
-   "state": "candidato",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelo B8CDD4",
    "cases": "17 pares extra",
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
     "R6665",
-    "agents/opus-5.5-high/reports/a2cubed-filters.md",
-    "R7105",
-    "R7107"
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200",
+    "agents/opus-5.5-high/reports/local-protected-two.md",
+    "R6990-R6999",
+    "agents/opus-5.5-high/reports/local-b8-hidden.md",
+    "R7130-R7139"
    ],
-   "reason": "El siguiente en examen: 32 simetrías posibles para el protón, top directo y dos masas elegidas. Sin vacío completo.",
-   "text": "Partículas de más: 2 Q, 1 u, 5 d, 6 L, 3 e. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 41 de la lista. Todas sus simetrías obligan a tener justo tres neutrinos derechos. No se halló un conjunto con Higgs ligero protegido, masa para las tres familias y masa para todos los pares a la vez."
+   "reason": "En reserva: cabe todo salvo el equilibrio completo, y sus neutrinos salen demasiado pesados.",
+   "text": "Partículas de más: 2 Q, 1 u, 5 d, 6 L, 3 e. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 41 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Sin exigir el equilibrio hay protón protegido, pares pesados, tres familias y un Higgs retrasado hasta once campos. Al exigirlo, el segundo par Q no gana masa con menos de ocho campos y las familias no se completan. Queda abierto un Higgs que sea mezcla. Que sus fuerzas encajen no es señal: lo hace el 88 % de unos contenidos inventados."
   },
   {
    "id": "xE16B8B",
@@ -7146,11 +7510,14 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200",
+    "agents/opus-5.5-high/reports/local-wide-check-all.md",
+    "R7173"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 6 d, 6 L, 5 e. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 42 de la lista."
+   "reason": "Apartado: al exigir una regla que faltaba, ningún acoplo directo da masa a una sola familia.",
+   "text": "Partículas de más: 6 d, 6 L, 5 e. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 42 de la lista. Un segundo programa confirma su espectro. Le queda un acoplo que daría la misma masa a dos familias."
   },
   {
    "id": "x062EDC",
@@ -7163,11 +7530,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 2 Q, 7 d, 4 L, 4 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 43 de la lista."
+   "reason": "La regla de las fuerzas no lo cierra. Por estudiar.",
+   "text": "Partículas de más: 2 Q, 7 d, 4 L, 4 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 43 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x070B08",
@@ -7180,45 +7548,54 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 2 u, 5 d, 4 L, 7 e. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 44 de la lista."
+   "reason": "La regla de las fuerzas lo cierra salvo que haya partículas de color o un bosón de fuerza ligeros.",
+   "text": "Partículas de más: 2 u, 5 d, 4 L, 7 e. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 44 de la lista. Un segundo programa confirma su espectro."
   },
   {
    "id": "x0D0A9B",
    "parent": "w13",
    "type": "model",
-   "state": "abierto",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelo 0D0A9B",
    "cases": "18 pares extra",
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200",
+    "agents/opus-5.5-high/reports/local-wide-tests.md",
+    "R6894"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 1 Q, 1 u, 4 d, 2 L, 8 e, 1 octete de color, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 45 de la lista."
+   "reason": "En reserva: sobre el papel todo puede pesar, pero proteger su Higgs deja sin masa el octete de color.",
+   "text": "Partículas de más: 1 Q, 1 u, 4 d, 2 L, 8 e, 1 octete de color, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 45 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x1D9796",
    "parent": "w13",
    "type": "model",
-   "state": "abierto",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelo 1D9796",
    "cases": "18 pares extra",
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200",
+    "agents/opus-5.5-high/reports/local-wide-tests.md",
+    "R6891",
+    "agents/opus-5.5-high/reports/local-wide-proton.md",
+    "R6973"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 6 d, 5 L, 6 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 46 de la lista."
+   "reason": "En reserva, con las fuerzas en disputa. Además siempre le queda algún par sin masa hasta seis campos.",
+   "text": "Partículas de más: 6 d, 5 L, 6 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 46 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. En disputa: las fuerzas encajan solo si se admiten partículas de color ligeras, que esa simetría hace inofensivas para el protón. Un estudio las exige por encima de 10¹⁶ GeV y entonces fallan por 2,06. Falta ver si algún vacío les da esas masas."
   },
   {
    "id": "x1FF319",
@@ -7231,11 +7608,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 8 d, 7 L, 3 e. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 47 de la lista."
+   "reason": "La regla de las fuerzas lo cierra salvo que haya partículas de color o un bosón de fuerza ligeros.",
+   "text": "Partículas de más: 8 d, 7 L, 3 e. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 47 de la lista. Un segundo programa confirma su espectro."
   },
   {
    "id": "x32635B",
@@ -7248,28 +7626,32 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 8 d, 8 L, 2 e. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 48 de la lista."
+   "reason": "La regla de las fuerzas lo cierra salvo que haya partículas de color o un bosón de fuerza ligeros.",
+   "text": "Partículas de más: 8 d, 8 L, 2 e. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 48 de la lista. Un segundo programa confirma su espectro."
   },
   {
    "id": "x36ABA3",
    "parent": "w13",
    "type": "model",
-   "state": "abierto",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelo 36ABA3",
    "cases": "18 pares extra",
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200",
+    "agents/opus-5.5-high/reports/local-wide-proton.md",
+    "R6973"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 1 Q, 5 d, 6 L, 6 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 49 de la lista."
+   "reason": "En reserva: con todos los pares pesados, el Higgs que queda ligero no da masa al top, hasta seis campos.",
+   "text": "Partículas de más: 1 Q, 5 d, 6 L, 6 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 49 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Las cargas sí lo permiten; es un resultado hasta ese orden."
   },
   {
    "id": "x39A924",
@@ -7282,11 +7664,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 1 Q, 4 d, 6 L, 6 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 50 de la lista."
+   "reason": "La regla de las fuerzas no lo cierra. Por estudiar.",
+   "text": "Partículas de más: 1 Q, 4 d, 6 L, 6 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 50 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x3B3145",
@@ -7299,11 +7682,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 8 d, 8 L, 2 e. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 51 de la lista."
+   "reason": "La regla de las fuerzas lo cierra salvo que haya partículas de color o un bosón de fuerza ligeros.",
+   "text": "Partículas de más: 8 d, 8 L, 2 e. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 51 de la lista. Un segundo programa confirma su espectro."
   },
   {
    "id": "x3C5A46",
@@ -7316,11 +7700,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 2 Q, 1 u, 6 d, 4 L, 5 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 52 de la lista."
+   "reason": "La regla de las fuerzas no lo cierra. Por estudiar.",
+   "text": "Partículas de más: 2 Q, 1 u, 6 d, 4 L, 5 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 52 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x4BD66A",
@@ -7333,47 +7718,53 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 1 u, 7 d, 4 L, 5 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 53 de la lista."
+   "reason": "La regla de las fuerzas no lo cierra. Por estudiar.",
+   "text": "Partículas de más: 1 u, 7 d, 4 L, 5 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 53 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x4EB7EC",
    "parent": "w13",
    "type": "model",
-   "state": "abierto",
+   "state": "apartado",
    "certainty": "calculado con código",
    "name": "Modelo 4EB7EC",
    "cases": "18 pares extra",
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200",
+    "agents/opus-5.5-high/reports/local-wide-proton.md",
+    "R6973"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 1 Q, 2 u, 5 d, 3 L, 6 e, 1 pareja rara (color, débil y carga −5/6). El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 54 de la lista."
+   "reason": "Apartado: si se conserva la simetría del protón, queda al menos un par d sin masa hasta seis campos.",
+   "text": "Partículas de más: 1 Q, 2 u, 5 d, 3 L, 6 e, 1 pareja rara (color, débil y carga −5/6). El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 54 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x551D40",
    "parent": "w17",
    "type": "model",
-   "state": "abierto",
+   "state": "apartado",
    "certainty": "calculado con código",
    "name": "Modelo 551D40",
    "cases": "18 pares extra",
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
     "R6665",
-    "agents/opus-5.5-high/reports/a2cubed-filters.md",
-    "R7107"
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200",
+    "agents/opus-5.5-high/reports/local-wide-tests.md",
+    "R6892",
+    "R6895-R6897"
    ],
-   "reason": "Conserva un Higgs ligero protegido con dos masas elegidas, pero al protón solo lo cuida la paridad de materia.",
-   "text": "Partículas de más: 1 Q, 8 d, 5 L, 2 e, 1 octete de color, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 55 de la lista. No se halló un conjunto con ese Higgs, masa para las tres familias y masa para todos los pares a la vez."
+   "reason": "Apartado: tiene un vacío real hasta grado 6, pero el Higgs del top pesa y al subir un grado se pierde el top.",
+   "text": "Partículas de más: 1 Q, 8 d, 5 L, 2 e, 1 octete de color, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 55 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. En sus conjuntos protegidos las fuerzas encajan con dos masas elegidas, pero no están en equilibrio."
   },
   {
    "id": "x5AFAC9",
@@ -7386,11 +7777,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 1 Q, 6 d, 5 L, 3 e, 3 tripletes débiles. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 56 de la lista."
+   "reason": "La regla de las fuerzas no lo cierra. Por estudiar.",
+   "text": "Partículas de más: 1 Q, 6 d, 5 L, 3 e, 3 tripletes débiles. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 56 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x614743",
@@ -7403,11 +7795,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 8 d, 8 L, 2 e. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 57 de la lista."
+   "reason": "La regla de las fuerzas lo cierra salvo que haya partículas de color o un bosón de fuerza ligeros.",
+   "text": "Partículas de más: 8 d, 8 L, 2 e. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 57 de la lista. Un segundo programa confirma su espectro."
   },
   {
    "id": "x666CD7",
@@ -7420,11 +7813,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 8 d, 7 L, 3 e. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 58 de la lista."
+   "reason": "La regla de las fuerzas lo cierra salvo que haya partículas de color o un bosón de fuerza ligeros.",
+   "text": "Partículas de más: 8 d, 7 L, 3 e. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 58 de la lista. Un segundo programa confirma su espectro."
   },
   {
    "id": "x6A8968",
@@ -7437,11 +7831,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 1 Q, 1 u, 2 d, 2 L, 10 e, 1 pareja rara (color, débil y carga −5/6), 1 triplete débil. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 59 de la lista."
+   "reason": "La regla de las fuerzas no lo cierra. Por estudiar.",
+   "text": "Partículas de más: 1 Q, 1 u, 2 d, 2 L, 10 e, 1 pareja rara (color, débil y carga −5/6), 1 triplete débil. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 59 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x6ABF5A",
@@ -7454,11 +7849,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 1 Q, 4 d, 5 L, 5 e, 3 tripletes débiles. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 60 de la lista."
+   "reason": "La regla de las fuerzas no lo cierra. Por estudiar.",
+   "text": "Partículas de más: 1 Q, 4 d, 5 L, 5 e, 3 tripletes débiles. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 60 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x6F079D",
@@ -7471,28 +7867,32 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 8 d, 8 L, 2 e. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 61 de la lista."
+   "reason": "La regla de las fuerzas lo cierra salvo que haya partículas de color o un bosón de fuerza ligeros.",
+   "text": "Partículas de más: 8 d, 8 L, 2 e. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 61 de la lista. Un segundo programa confirma su espectro."
   },
   {
    "id": "x9096D4",
    "parent": "w13",
    "type": "model",
-   "state": "abierto",
+   "state": "candidato",
    "certainty": "calculado con código",
    "name": "Modelo 9096D4",
    "cases": "18 pares extra",
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200",
+    "agents/opus-5.5-high/reports/local-wide-check.md",
+    "R7150-R7152"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 1 Q, 1 u, 6 d, 3 L, 7 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 62 de la lista."
+   "reason": "Candidato: 17 pares extra, trialidad bariónica y dos masas elegidas. Sin vacío mirado.",
+   "text": "Partículas de más: 1 Q, 1 u, 6 d, 3 L, 7 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 62 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "xB27938",
@@ -7505,45 +7905,50 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 4 d, 4 L, 9 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 63 de la lista."
+   "reason": "La regla de las fuerzas no lo cierra. Por estudiar.",
+   "text": "Partículas de más: 4 d, 4 L, 9 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 63 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "xC14C91",
    "parent": "w13",
    "type": "model",
-   "state": "abierto",
+   "state": "candidato",
    "certainty": "calculado con código",
    "name": "Modelo C14C91",
    "cases": "18 pares extra",
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200",
+    "agents/opus-5.5-high/reports/local-wide-check.md",
+    "R7152"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 1 Q, 5 d, 4 L, 8 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 64 de la lista."
+   "reason": "Candidato: 16 pares extra, simetría que protege al protón del todo y dos masas elegidas. Sin vacío mirado.",
+   "text": "Partículas de más: 1 Q, 5 d, 4 L, 8 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 64 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Es el primero de la lista de los 17. Uno de sus dos Higgs daría masa a dos familias a la vez y no sirve."
   },
   {
    "id": "xC4FEBE",
    "parent": "w13",
    "type": "model",
-   "state": "abierto",
+   "state": "candidato",
    "certainty": "calculado con código",
    "name": "Modelo C4FEBE",
    "cases": "18 pares extra",
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 2 Q, 6 d, 6 L, 4 e. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 65 de la lista."
+   "reason": "Candidato: 18 pares extra, protón protegido del todo y dos masas elegidas. Sin vacío mirado.",
+   "text": "Partículas de más: 2 Q, 6 d, 6 L, 4 e. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 65 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "xDA77FD",
@@ -7556,11 +7961,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 6 d, 3 L, 8 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 66 de la lista."
+   "reason": "La regla de las fuerzas no lo cierra. Por estudiar.",
+   "text": "Partículas de más: 6 d, 3 L, 8 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 66 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "xE0CCB5",
@@ -7573,28 +7979,32 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 1 Q, 5 d, 6 L, 6 e. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 67 de la lista."
+   "reason": "La regla de las fuerzas no lo cierra. Por estudiar.",
+   "text": "Partículas de más: 1 Q, 5 d, 6 L, 6 e. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 67 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "xEE9FA3",
    "parent": "w13",
    "type": "model",
-   "state": "abierto",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelo EE9FA3",
    "cases": "18 pares extra",
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200",
+    "agents/opus-5.5-high/reports/local-wide-tests.md",
+    "R6891"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 1 Q, 4 d, 4 L, 8 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 68 de la lista."
+   "reason": "En reserva, con las fuerzas en disputa: encajan o fallan por poco según qué masas se admitan.",
+   "text": "Partículas de más: 1 Q, 4 d, 4 L, 8 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 68 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. En disputa: las fuerzas encajan solo si se admiten partículas de color ligeras, que esa simetría hace inofensivas para el protón. Un estudio las exige por encima de 10¹⁶ GeV y entonces fallan por 0,58. Falta ver si algún vacío les da esas masas."
   },
   {
    "id": "xD6119D",
@@ -7607,13 +8017,13 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
     "R6665",
-    "R6859",
-    "informe sin integrar: local-wide-tests.md"
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200",
+    "agents/opus-5.5-high/reports/local-wide-tests.md"
    ],
    "reason": "Puede bastar con una masa elegida; un veredicto anterior en contra se retiró al corregir la unidad de masas.",
-   "text": "Partículas de más: 1 Q, 5 d, 4 L, 3 e. El Modelo Estándar es una fuerza aparte. Su grupo oculto deja materia sin pareja. Es el número 69 de la lista. Su espectro lo confirma un segundo programa."
+   "text": "Partículas de más: 1 Q, 5 d, 4 L, 3 e. El Modelo Estándar es una fuerza aparte. Su grupo oculto deja materia sin pareja. Es el número 69 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x01827C",
@@ -7626,11 +8036,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 1 Q, 6 d, 5 L, 3 e. El Modelo Estándar está dentro de un grupo mayor. Su grupo oculto deja materia sin pareja. Es el número 70 de la lista."
+   "reason": "La regla de las fuerzas no lo cierra. Por estudiar.",
+   "text": "Partículas de más: 1 Q, 6 d, 5 L, 3 e. El Modelo Estándar está dentro de un grupo mayor. Su grupo oculto deja materia sin pareja. Es el número 70 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x0240FF",
@@ -7643,11 +8054,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 5 d, 6 L, 4 e. El Modelo Estándar está dentro de un grupo mayor. Su grupo oculto deja materia sin pareja. Es el número 71 de la lista."
+   "reason": "La regla de las fuerzas lo cierra salvo que haya partículas de color o un bosón de fuerza ligeros.",
+   "text": "Partículas de más: 5 d, 6 L, 4 e. El Modelo Estándar está dentro de un grupo mayor. Su grupo oculto deja materia sin pareja. Es el número 71 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x03B29E",
@@ -7660,11 +8072,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 5 d, 6 L, 4 e. El Modelo Estándar está dentro de un grupo mayor. Su grupo oculto deja materia sin pareja. Es el número 72 de la lista."
+   "reason": "La regla de las fuerzas lo cierra salvo que haya partículas de color o un bosón de fuerza ligeros.",
+   "text": "Partículas de más: 5 d, 6 L, 4 e. El Modelo Estándar está dentro de un grupo mayor. Su grupo oculto deja materia sin pareja. Es el número 72 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x049DE7",
@@ -7677,11 +8090,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 1 Q, 6 d, 5 L, 3 e. El Modelo Estándar está dentro de un grupo mayor. Su grupo oculto deja materia sin pareja. Es el número 73 de la lista."
+   "reason": "La regla de las fuerzas no lo cierra. Por estudiar.",
+   "text": "Partículas de más: 1 Q, 6 d, 5 L, 3 e. El Modelo Estándar está dentro de un grupo mayor. Su grupo oculto deja materia sin pareja. Es el número 73 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x0880E7",
@@ -7694,11 +8108,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 5 d, 6 L, 2 e, 2 tripletes débiles. El Modelo Estándar está dentro de un grupo mayor. Su grupo oculto deja materia sin pareja. Es el número 74 de la lista."
+   "reason": "La regla de las fuerzas no lo cierra. Por estudiar.",
+   "text": "Partículas de más: 5 d, 6 L, 2 e, 2 tripletes débiles. El Modelo Estándar está dentro de un grupo mayor. Su grupo oculto deja materia sin pareja. Es el número 74 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x0FBF31",
@@ -7711,28 +8126,32 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 5 d, 6 L, 2 e, 2 tripletes débiles. El Modelo Estándar está dentro de un grupo mayor. Su grupo oculto deja materia sin pareja. Es el número 75 de la lista."
+   "reason": "La regla de las fuerzas no lo cierra. Por estudiar.",
+   "text": "Partículas de más: 5 d, 6 L, 2 e, 2 tripletes débiles. El Modelo Estándar está dentro de un grupo mayor. Su grupo oculto deja materia sin pareja. Es el número 75 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x1A39CD",
    "parent": "w20",
    "type": "model",
-   "state": "abierto",
+   "state": "apartado",
    "certainty": "calculado con código",
    "name": "Modelo 1A39CD",
    "cases": "15 pares extra",
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200",
+    "agents/opus-5.5-high/reports/local-wide-check-all.md",
+    "R7173"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 1 Q, 5 d, 4 L, 4 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Su grupo oculto deja materia sin pareja. Es el número 76 de la lista."
+   "reason": "Apartado: al exigir una regla que faltaba, ningún acoplo directo da masa a una sola familia.",
+   "text": "Partículas de más: 1 Q, 5 d, 4 L, 4 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Su grupo oculto deja materia sin pareja. Es el número 76 de la lista. Un segundo programa confirma su espectro. No le queda ningún acoplo directo del top."
   },
   {
    "id": "x045615",
@@ -7745,11 +8164,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 1 Q, 3 d, 2 L, 7 e, 3 tripletes débiles. El Modelo Estándar es una fuerza aparte. Su grupo oculto deja materia sin pareja. Es el número 77 de la lista."
+   "reason": "La regla de las fuerzas no lo cierra. Por estudiar.",
+   "text": "Partículas de más: 1 Q, 3 d, 2 L, 7 e, 3 tripletes débiles. El Modelo Estándar es una fuerza aparte. Su grupo oculto deja materia sin pareja. Es el número 77 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x07470A",
@@ -7762,11 +8182,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 1 u, 7 d, 5 L, 3 e. El Modelo Estándar está dentro de un grupo mayor. Su grupo oculto deja materia sin pareja. Es el número 78 de la lista."
+   "reason": "La regla de las fuerzas lo cierra salvo que haya partículas de color o un bosón de fuerza ligeros.",
+   "text": "Partículas de más: 1 u, 7 d, 5 L, 3 e. El Modelo Estándar está dentro de un grupo mayor. Su grupo oculto deja materia sin pareja. Es el número 78 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x07CD73",
@@ -7779,11 +8200,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 1 u, 7 d, 5 L, 3 e. El Modelo Estándar está dentro de un grupo mayor. Su grupo oculto deja materia sin pareja. Es el número 79 de la lista."
+   "reason": "La regla de las fuerzas lo cierra salvo que haya partículas de color o un bosón de fuerza ligeros.",
+   "text": "Partículas de más: 1 u, 7 d, 5 L, 3 e. El Modelo Estándar está dentro de un grupo mayor. Su grupo oculto deja materia sin pareja. Es el número 79 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x008F34",
@@ -7796,11 +8218,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 5 d, 8 L, 4 e. El Modelo Estándar está dentro de un grupo mayor. Su grupo oculto deja materia sin pareja. Es el número 80 de la lista."
+   "reason": "La regla de las fuerzas lo cierra salvo que haya partículas de color o un bosón de fuerza ligeros.",
+   "text": "Partículas de más: 5 d, 8 L, 4 e. El Modelo Estándar está dentro de un grupo mayor. Su grupo oculto deja materia sin pareja. Es el número 80 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x01C01F",
@@ -7813,11 +8236,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 5 d, 8 L, 4 e. El Modelo Estándar está dentro de un grupo mayor. Su grupo oculto deja materia sin pareja. Es el número 81 de la lista."
+   "reason": "La regla de las fuerzas lo cierra salvo que haya partículas de color o un bosón de fuerza ligeros.",
+   "text": "Partículas de más: 5 d, 8 L, 4 e. El Modelo Estándar está dentro de un grupo mayor. Su grupo oculto deja materia sin pareja. Es el número 81 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x022BEB",
@@ -7830,11 +8254,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 5 d, 8 L, 4 e. El Modelo Estándar está dentro de un grupo mayor. Su grupo oculto deja materia sin pareja. Es el número 82 de la lista."
+   "reason": "La regla de las fuerzas lo cierra salvo que haya partículas de color o un bosón de fuerza ligeros.",
+   "text": "Partículas de más: 5 d, 8 L, 4 e. El Modelo Estándar está dentro de un grupo mayor. Su grupo oculto deja materia sin pareja. Es el número 82 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x06BCCD",
@@ -7847,28 +8272,32 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 2 Q, 6 d, 4 L, 5 e. El Modelo Estándar está dentro de un grupo mayor. Su grupo oculto deja materia sin pareja. Es el número 83 de la lista."
+   "reason": "La regla de las fuerzas no lo cierra. Por estudiar.",
+   "text": "Partículas de más: 2 Q, 6 d, 4 L, 5 e. El Modelo Estándar está dentro de un grupo mayor. Su grupo oculto deja materia sin pareja. Es el número 83 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "xFC476E",
    "parent": "w13",
    "type": "model",
-   "state": "abierto",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelo FC476E",
    "cases": "17 pares extra",
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200",
+    "agents/opus-5.5-high/reports/local-wide-tests.md",
+    "R6891"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 1 u, 5 d, 4 L, 6 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Su grupo oculto deja materia sin pareja. Es el número 84 de la lista."
+   "reason": "En reserva, con las fuerzas en disputa.",
+   "text": "Partículas de más: 1 u, 5 d, 4 L, 6 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Su grupo oculto deja materia sin pareja. Es el número 84 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. En disputa: las fuerzas encajan solo si se admiten partículas de color ligeras, que esa simetría hace inofensivas para el protón. Un estudio las exige por encima de 10¹⁶ GeV y entonces fallan por 2,28. Falta ver si algún vacío les da esas masas."
   },
   {
    "id": "x08F085",
@@ -7881,28 +8310,32 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 6 d, 10 L, 2 e. El Modelo Estándar es una fuerza aparte. Su grupo oculto deja materia sin pareja. Es el número 85 de la lista."
+   "reason": "La regla de las fuerzas lo cierra salvo que haya partículas de color o un bosón de fuerza ligeros.",
+   "text": "Partículas de más: 6 d, 10 L, 2 e. El Modelo Estándar es una fuerza aparte. Su grupo oculto deja materia sin pareja. Es el número 85 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x1DA63C",
    "parent": "w13",
    "type": "model",
-   "state": "abierto",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelo 1DA63C",
    "cases": "18 pares extra",
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200",
+    "agents/opus-5.5-high/reports/local-wide-check-all.md",
+    "R7172"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 2 Q, 1 u, 3 d, 2 L, 8 e, 1 octete de color, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Su grupo oculto deja materia sin pareja. Es el número 86 de la lista."
+   "reason": "En reserva: su equilibrio de cargas existe, pero exige encender varias componentes del mismo campo oculto.",
+   "text": "Partículas de más: 2 Q, 1 u, 3 d, 2 L, 8 e, 1 octete de color, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Su grupo oculto deja materia sin pareja. Es el número 86 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x2F0483",
@@ -7915,11 +8348,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros, pero la regla de las fuerzas lo cierra salvo que haya un bosón de fuerza ligero.",
-   "text": "Partículas de más: 7 d, 6 L, 5 e. El Modelo Estándar es una fuerza aparte. Su grupo oculto deja materia sin pareja. Es el número 87 de la lista."
+   "reason": "La regla de las fuerzas lo cierra salvo que haya partículas de color o un bosón de fuerza ligeros.",
+   "text": "Partículas de más: 7 d, 6 L, 5 e. El Modelo Estándar es una fuerza aparte. Su grupo oculto deja materia sin pareja. Es el número 87 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x681DC3",
@@ -7932,11 +8366,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 1 Q, 4 d, 6 L, 6 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Su grupo oculto deja materia sin pareja. Es el número 88 de la lista."
+   "reason": "La regla de las fuerzas no lo cierra. Por estudiar.",
+   "text": "Partículas de más: 1 Q, 4 d, 6 L, 6 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Su grupo oculto deja materia sin pareja. Es el número 88 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "xB47E8F",
@@ -7949,28 +8384,32 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 1 Q, 5 d, 6 L, 6 e. El Modelo Estándar está dentro de un grupo mayor. Su grupo oculto deja materia sin pareja. Es el número 89 de la lista."
+   "reason": "La regla de las fuerzas no lo cierra. Por estudiar.",
+   "text": "Partículas de más: 1 Q, 5 d, 6 L, 6 e. El Modelo Estándar está dentro de un grupo mayor. Su grupo oculto deja materia sin pareja. Es el número 89 de la lista. Un segundo programa confirma su espectro."
   },
   {
    "id": "xCAE4CE",
    "parent": "w13",
    "type": "model",
-   "state": "abierto",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelo CAE4CE",
    "cases": "18 pares extra",
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200",
+    "agents/opus-5.5-high/reports/local-wide-tests.md",
+    "R6894"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 3 Q, 4 d, 2 L, 5 e, 1 octete de color, 3 tripletes débiles. El Modelo Estándar está dentro de un grupo mayor. Su grupo oculto deja materia sin pareja. Es el número 90 de la lista."
+   "reason": "En reserva: los vacíos hallados dejan de 8 a 13 pares sin masa.",
+   "text": "Partículas de más: 3 Q, 4 d, 2 L, 5 e, 1 octete de color, 3 tripletes débiles. El Modelo Estándar está dentro de un grupo mayor. Su grupo oculto deja materia sin pareja. Es el número 90 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Proteger su Higgs deja sin masa el octete de color."
   },
   {
    "id": "xFA098D",
@@ -7983,11 +8422,12 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
-    "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "R7200"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 1 Q, 6 d, 6 L, 4 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Su grupo oculto deja materia sin pareja. Es el número 91 de la lista."
+   "reason": "La regla de las fuerzas no lo cierra. Por estudiar.",
+   "text": "Partículas de más: 1 Q, 6 d, 6 L, 4 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Su grupo oculto deja materia sin pareja. Es el número 91 de la lista. Un segundo programa confirma su espectro."
   },
   {
    "id": "f10",
@@ -10236,7 +10676,7 @@
     "R6650",
     "R6920-R6927"
    ],
-   "reason": "Acoplo directo para el top, pero peor que el favorito en fuerzas y pares de más.",
+   "reason": "Acoplo directo para el top, pero peor que el contenido 28 en fuerzas y pares de más.",
    "text": "Fuerzas principales: SU(2)₂ × SU(3)₂ × SU(3)₂ × SU(5)₁. Partículas de más: 2 Q, 1 u, 18 d, 10 L, 1 e, 1 pareja rara (color, débil y carga −5/6). Admite supercompañeras a 10¹⁰ GeV, a cambio de elegir muchas masas."
   },
   {
@@ -10254,7 +10694,7 @@
     "R6650",
     "R6920-R6927"
    ],
-   "reason": "Acoplo directo para el top, pero peor que el favorito en fuerzas y pares de más.",
+   "reason": "Acoplo directo para el top, pero peor que el contenido 28 en fuerzas y pares de más.",
    "text": "Fuerzas principales: SU(3)₂ × SU(3)₂ × SU(3)₂ × SU(5)₁. Partículas de más: 3 u, 16 d, 12 L, 3 e, 1 pareja rara (color, débil y carga −5/6)."
   },
   {
@@ -10272,7 +10712,7 @@
     "R6650",
     "R6920-R6927"
    ],
-   "reason": "Acoplo directo para el top, pero peor que el favorito en fuerzas y pares de más.",
+   "reason": "Acoplo directo para el top, pero peor que el contenido 28 en fuerzas y pares de más.",
    "text": "Fuerzas principales: SU(3)₂ × SU(3)₂ × SU(3)₂ × SU(5)₁. Partículas de más: 3 u, 10 d, 18 L, 3 e, 1 pareja rara (color, débil y carga −5/6)."
   },
   {
@@ -10290,7 +10730,7 @@
     "R6650",
     "R6920-R6927"
    ],
-   "reason": "Acoplo directo para el top, pero peor que el favorito en fuerzas y pares de más.",
+   "reason": "Acoplo directo para el top, pero peor que el contenido 28 en fuerzas y pares de más.",
    "text": "Fuerzas principales: SU(2)₂ × SU(3)₂ × SU(4)₂ × SU(5)₁. Partículas de más: 3 Q, 6 d, 22 L, 1 pareja rara (color, débil y carga −5/6)."
   },
   {
@@ -10308,7 +10748,7 @@
     "R6650",
     "R6920-R6927"
    ],
-   "reason": "Acoplo directo para el top, pero peor que el favorito en fuerzas y pares de más.",
+   "reason": "Acoplo directo para el top, pero peor que el contenido 28 en fuerzas y pares de más.",
    "text": "Fuerzas principales: SU(2)₂ × SU(3)₂ × SU(4)₂ × SU(5)₁. Partículas de más: 3 Q, 12 d, 16 L, 1 pareja rara (color, débil y carga −5/6). Admite supercompañeras a 10¹⁰ GeV, a cambio de elegir muchas masas."
   },
   {
@@ -10344,7 +10784,7 @@
     "R6650",
     "R6920-R6927"
    ],
-   "reason": "Acoplo directo para el top, pero peor que el favorito en fuerzas y pares de más.",
+   "reason": "Acoplo directo para el top, pero peor que el contenido 28 en fuerzas y pares de más.",
    "text": "Fuerzas principales: SU(2)₂ × SU(2)₂ × SU(4)₂ × SU(5)₁. Partículas de más: 1 Q, 2 u, 12 d, 16 L, 2 e, 1 pareja rara (color, débil y carga −5/6)."
   },
   {
@@ -10362,7 +10802,7 @@
     "R6650",
     "R6920-R6927"
    ],
-   "reason": "Acoplo directo para el top, pero peor que el favorito en fuerzas y pares de más.",
+   "reason": "Acoplo directo para el top, pero peor que el contenido 28 en fuerzas y pares de más.",
    "text": "Fuerzas principales: SU(2)₂ × SU(2)₂ × SU(4)₂ × SU(5)₁. Partículas de más: 1 Q, 2 u, 14 d, 14 L, 2 e, 1 pareja rara (color, débil y carga −5/6)."
   },
   {
@@ -13370,6 +13810,171 @@
    "a": "a2hexal",
    "b": "c18",
    "label": "la tiene en las cargas, pero no en equilibrio"
+  },
+  {
+   "a": "c17",
+   "b": "c27",
+   "label": "es uno de los 17"
+  },
+  {
+   "a": "c17",
+   "b": "n37",
+   "label": "es uno de los 17"
+  },
+  {
+   "a": "c17",
+   "b": "n40",
+   "label": "es uno de los 17"
+  },
+  {
+   "a": "c17",
+   "b": "n47",
+   "label": "es uno de los 17"
+  },
+  {
+   "a": "c17",
+   "b": "c51",
+   "label": "es uno de los 17"
+  },
+  {
+   "a": "c17",
+   "b": "n55",
+   "label": "es uno de los 17"
+  },
+  {
+   "a": "c17",
+   "b": "n65",
+   "label": "es uno de los 17"
+  },
+  {
+   "a": "c17",
+   "b": "xC14C91",
+   "label": "es uno de los 17"
+  },
+  {
+   "a": "c17",
+   "b": "xB8CDD4",
+   "label": "es uno de los 17"
+  },
+  {
+   "a": "c17",
+   "b": "x36ABA3",
+   "label": "es uno de los 17"
+  },
+  {
+   "a": "c17",
+   "b": "x9096D4",
+   "label": "es uno de los 17"
+  },
+  {
+   "a": "c17",
+   "b": "xEE9FA3",
+   "label": "es uno de los 17"
+  },
+  {
+   "a": "c17",
+   "b": "xC4FEBE",
+   "label": "es uno de los 17"
+  },
+  {
+   "a": "c17",
+   "b": "x7F5B67",
+   "label": "es uno de los 17"
+  },
+  {
+   "a": "c17",
+   "b": "xFC476E",
+   "label": "es uno de los 17"
+  },
+  {
+   "a": "c17",
+   "b": "x1D9796",
+   "label": "es uno de los 17"
+  },
+  {
+   "a": "c17",
+   "b": "x847A0A",
+   "label": "es uno de los 17"
+  },
+  {
+   "a": "c61",
+   "b": "c28",
+   "label": "uno de los ocho que piden solo dos masas"
+  },
+  {
+   "a": "c61",
+   "b": "c66",
+   "label": "uno de los ocho que piden solo dos masas"
+  },
+  {
+   "a": "c61",
+   "b": "xB565D9",
+   "label": "uno de los ocho que piden solo dos masas"
+  },
+  {
+   "a": "c61",
+   "b": "x0D0A9B",
+   "label": "uno de los ocho que piden solo dos masas"
+  },
+  {
+   "a": "c61",
+   "b": "x1DA63C",
+   "label": "uno de los ocho que piden solo dos masas"
+  },
+  {
+   "a": "c61",
+   "b": "xCAE4CE",
+   "label": "uno de los ocho que piden solo dos masas"
+  },
+  {
+   "a": "c61",
+   "b": "xBA989B",
+   "label": "uno de los ocho que piden solo dos masas"
+  },
+  {
+   "a": "c61",
+   "b": "x551D40",
+   "label": "uno de los ocho que piden solo dos masas"
+  },
+  {
+   "a": "choque",
+   "b": "c28",
+   "label": "aquí se ha visto"
+  },
+  {
+   "a": "choque",
+   "b": "c27",
+   "label": "aquí se ha visto"
+  },
+  {
+   "a": "choque",
+   "b": "n37",
+   "label": "aquí se ha visto"
+  },
+  {
+   "a": "choque",
+   "b": "c51",
+   "label": "aquí se ha visto"
+  },
+  {
+   "a": "choque",
+   "b": "xB8CDD4",
+   "label": "aquí se ha visto"
+  },
+  {
+   "a": "choque",
+   "b": "x2AD64A",
+   "label": "aquí se ha visto"
+  },
+  {
+   "a": "techo",
+   "b": "n65",
+   "label": "así se descartó"
+  },
+  {
+   "a": "techo",
+   "b": "xBA989B",
+   "label": "muestra lo que le falta"
   }
  ]
 }

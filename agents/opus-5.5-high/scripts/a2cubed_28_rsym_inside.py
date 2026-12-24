@@ -6,10 +6,11 @@ is left is a small integer program: D-flat, rank 11, one member of a hidden doub
 (degree of W <= KW), not more equations than moduli, independent equations (circuit cuts), pairs by matching with <= KM
 vevs. An "infeasible" or a proven optimum holds for that domain, degree and vevs^2 in [0.02, 300].
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE "[dom]" LIMIT   |   python FILE joint W|T|S SECONDS ["[dom]"] [GAIN] [KMAX] [GAP] [NEED JSON] [NEAR "[A]"] [RADIUS]
-     python FILE lns W|T|S|H|- SECONDS SEED "[start]" [EXTRA] [GAIN] [KMAX]
+     python FILE lns W|T|S|H|P|Q|R|- SECONDS SEED "[start]" [EXTRA] [GAIN] [KMAX]
      python FILE W|H|T|S SECONDS SEED "[start]"
 """
 
+import itertools
 import json
 import sys
 import time
@@ -17,6 +18,7 @@ import time
 import a2cubed_28_rsym_program as pr
 import a2cubed_orders as ao
 import numpy as np
+import z3xz6_vacua as vc
 from scipy.optimize import linprog
 
 
@@ -62,16 +64,22 @@ class Inside(pr.Program):
         for i in range(d.n):
             if i not in dom:
                 self.up[self.xv + i] = 0
-        self.dom, self.sup = dom, {}
+        self.dom, self.sup, self.slope = dom, {}, gain.get("order", 0)
         self.z = {}
         for t, (_, ent) in d.e.tab.items():
             for (i, j), ss in ent.items():
-                if t == "H H" and i == d.top:
-                    continue
                 ss = [x for x in ss if x <= dom]
-                if ss:
-                    z = self.z[t, i, j] = self.new(1, 0, 1, 1)
-                    self.add({z: 1} | {self.on(x): -1 for x in ss}, -np.inf, 0)
+                if t == "H H" and i == d.top:
+                    for x in ss if gain.get("mu") else ():           # gain {"mu": 1}: no mass of H_u(top) with <= KM vevs
+                        self.add({self.xv + k: 1 for k in x}, -np.inf, len(x) - 1)
+                    continue
+                for n in {len(x) for x in ss} if self.slope else range(1 if ss else 0):
+                    z = self.z[t, i, j, n] = self.new(1, 0, 1, 1)
+                    self.add({z: 1} | {self.on(x): -1 for x in ss if len(x) == n or not self.slope}, -np.inf, 0)
+        for op in ("QQD", "QQQL"):                                   # gain {"QQD": 1}: no such term with few vevs
+            for x in d.zero[op] if gain.get(op) else ():
+                if x <= dom:
+                    self.add({self.xv + i: 1 for i in x}, -np.inf, len(x) - 1)
         for k, ss in d.yuk.items():
             ss = [x for x in ss if x <= dom]
             if ss:
@@ -95,10 +103,14 @@ class Inside(pr.Program):
                 self.add({z: 1 for k, z in self.z.items() if k[:2] == (t, i)}, -np.inf, 1)
             for j in range(len(d.cols[t])):
                 self.add({z: 1 for k, z in self.z.items() if k[0] == t and k[2] == j}, -np.inf, 1)
-        self.goal = {z: gain[k[0]] for k, z in self.z.items()}
+        # `order` in the gains: a pair with n vevs in its mass term is worth 1 - order x (n - 1)
+        self.goal = {z: gain[k[0]] * (1 - self.slope * (k[3] - 1) if len(k) > 3 and k[3] else 1) for k, z in self.z.items()}
         self.der = {i: [(x, r) for x, r in t if x <= dom] for i, t in d.der.items()}
         self.f, self.deep, self.mo = {}, set(), None
-        for i, t in self.der.items() if fterms else ():
+        self.strict = bool(gain.get("strict"))                       # gain {"strict": 1}: no term of dW made of A at all
+        for x in {x for x in vc.least([x for t in self.der.values() for x, _ in t])} if self.strict else ():
+            self.add({self.xv + i: 1 for i in x}, -np.inf, len(x) - 1)
+        for i, t in self.der.items() if fterms and not self.strict else ():
             self.equation(i, t)
         if self.eq:
             self.add({e: 1 for e in self.eq} | {self.xv + i: -1 for i in range(d.n)}, -np.inf, -11)
@@ -128,6 +140,12 @@ class Inside(pr.Program):
                 c += [k] * sum(mo.present(f, r) for r in mo.find(f, k).tolist())
                 if c and (len(c) > 1 or k > c[0]):
                     break
+            if self.strict and c:
+                bad = next(r for r in mo.find(f, c[0]).tolist() if mo.present(f, r))
+                bad = {on[a] for a in bad}
+                self.add({self.xv + j: 1 for j in bad}, -np.inf, len(bad) - 1)
+                new += 1
+                continue
             if len(c) != 1:
                 continue
             if self.mo is None:
@@ -248,15 +266,36 @@ def higgs_zero(p, f, d):
         p.add({f + k: v for k, v in enumerate(d.k - d.u[top] - d.u[b]) if abs(v) > 1e-12}, pr.GAP, np.inf)
 
 
+def protect(p, f, d, op="QQD"):
+    """The charge f also forbids Q Q Dbar (all copies): no exchange of a colour triplet can give Q Q Q L."""
+    m = d.e.m
+    legs = {"QQD": (m.t[1, -1, 1, 1], m.t[-1, 0, -1, 1], m.sets()["D"]),
+            "QQQL": (m.t[0, 1, 1, 1], m.t[1, -1, 1, 1], m.t[-1, 0, -1, 1], [x for j, x in enumerate(m.sets()["L-"]) if j not in d.e.hd])}[op]
+    for e in {tuple(np.round(d.k - d.u[list(x)].sum(0), 9)) for x in itertools.product(*legs)}:
+        p.add({f + k: v for k, v in enumerate(e) if abs(v) > 1e-8}, pr.GAP, np.inf)
+
+
+def charges(p, mode, d):
+    """One-sided charges of a mode. W: W = 0. S: the same charge also forbids mu. T: another one for mu. P: S and Q Q Dbar
+    with one charge. Q: S, and a second charge for Q Q Dbar. R: P and Q Q Q L, all with one charge."""
+    f = p.certificate() if mode in "WTSPQR" else None
+    if mode in "TH":
+        f = p.certificate((d.rows["H H"][d.top], d.cols["H H"][0]))
+    if mode in "THSPQR":
+        higgs_zero(p, f, d)
+    if mode == "Q":
+        f = p.certificate()
+    if mode in "PQR":
+        protect(p, f, d)
+    if mode == "R":
+        protect(p, f, d, "QQQL")
+
+
 def joint(mode, seconds, dom="", gain="", kmax=8, gap=0.0, need="{}", near="[]", radius=8):
-    """The charge is a variable too: the whole problem in one program (W, T, S as in `search`)."""
+    """The charge is a variable too: the whole problem in one program (modes: `charges`)."""
     t0, d = time.time(), pr.Data()
     p = Inside(d, json.loads(dom) if dom else range(d.n), GAIN | json.loads(gain or "{}"))
-    f = p.certificate()
-    if mode == "T":
-        f = p.certificate((d.rows["H H"][d.top], d.cols["H H"][0]))
-    if mode in "TS":
-        higgs_zero(p, f, d)
+    charges(p, mode, d)
     p.gap = float(gap)
     for t, k in json.loads(need).items():
         p.add({z: 1 for c, z in p.z.items() if c[0] == t}, k, np.inf)
@@ -279,11 +318,7 @@ def lns(mode, seconds, seed, start, extra=20, gain="", kmax=9):
         rest = [i for i in range(d.n) if i not in on]
         dom = sorted({*on, *rng.choice(rest, min(int(extra), len(rest)), replace=False).tolist()})
         p = Inside(d, dom, GAIN | json.loads(gain or "{}"))
-        f = p.certificate() if mode in "WTS" else None
-        if mode in "TH":
-            f = p.certificate((d.rows["H H"][d.top], d.cols["H H"][0]))
-        if mode in "THS":
-            higgs_zero(p, f, d)
+        charges(p, mode, d)
         p.gap = 0.005
         p.cut = max(best, 0.0) - 0.7                                # keep plateau moves, prune the rest
         p.add(dict(p.goal), p.cut, np.inf)

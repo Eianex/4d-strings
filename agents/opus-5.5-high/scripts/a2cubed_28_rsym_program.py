@@ -63,6 +63,12 @@ class Data:
                        if e.mo.present((x, y, h), m)}
                 if sup:
                     self.yuk[t, i, j] = vc.least(sup)
+        m, self.zero = e.m, {}                                       # supports that switch on Q Q Dbar, Q Q Q L (<= 5, 4 vevs)
+        legs = {"QQD": (m.t[1, -1, 1, 1], m.t[-1, 0, -1, 1], g["D"]),
+                "QQQL": (m.t[0, 1, 1, 1], m.t[1, -1, 1, 1], m.t[-1, 0, -1, 1], [x for j, x in enumerate(g["L-"]) if j not in e.hd])}
+        for op, (sets, top) in {"QQD": (legs["QQD"], 5), "QQQL": (legs["QQQL"], 4)}.items():
+            self.zero[op] = vc.least({frozenset(r) for x in itertools.product(*sets) for k in range(min(top, 2 * max(e.mo.lev)) + 1)
+                                      for r in e.mo.find(x, k).tolist() if k + len(x) > 2 and e.mo.present(x, r)})
         self.clash = [(e.ids.index(a), e.ids.index(b)) for a, b in m.x.clash]
 
 

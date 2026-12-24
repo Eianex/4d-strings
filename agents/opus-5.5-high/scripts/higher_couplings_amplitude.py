@@ -336,10 +336,11 @@ class FourTwist:
         lq = np.log(q)
         th = sum(f * np.exp(a * lq + b * np.conj(lq)) for (a, b), f in lev.items())
         y, z = np.log(x), np.log(1 - x)
-        a, ab, b, bb = cd - 7 / 8, cdb - 2 / 8, bc - 7 / 8, bcb - 2 / 8
+        nl, nr = self.al.nodd                                   # reversed directions, left and right
+        a, ab, b, bb = cd - nl / 8, cdb - nr / 8, bc - nl / 8, bcb - nr / 8
         if self.exc is not None:                                # d(exponent) / d sqrt(y - x) of the root at y -> x
             th = th * 2 / np.conj(t3**2 * np.exp((y + z) / 2))
-        return th * np.exp(a * y + ab * np.conj(y) + b * z + bb * np.conj(z)) / t3**7 / np.conj(t3)**2
+        return th * np.exp(a * y + ab * np.conj(y) + b * z + bb * np.conj(z)) / t3**nl / np.conj(t3)**nr
 
     def integral(self, nr=60, nt=96):
         """(int d^2x F, worst mismatch of the three channels on their borders)."""

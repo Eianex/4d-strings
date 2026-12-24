@@ -54,6 +54,8 @@ class Algebra:
         self.fshift = np.zeros(DIM)                            # picture -1 -> -1/2
         self.fshift[30:34] = S / 2
         self.lattice()
+        nr = int(round((28 - 22 - np.trace(self.N[22:28, 22:28])) / 2))
+        self.nodd = self.rank - self.ns - nr, nr
         self.involution()
 
     def e(self, p):

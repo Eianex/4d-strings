@@ -3,6 +3,8 @@ r"""All quartic coefficients of W in content 28 (or another a2cubed content with
 
 Run: PYTHONPATH=agents/opus-5.5-high/scripts python FILE fields ROW OUT.pkl     (needs PYTHONPATH=src too)
      PYTHONPATH=... python FILE quartic FIELDS.pkl OUT.json
+     PYTHONPATH=... python FILE quintic FIELDS.pkl OUT.json      (zero twist fields: closed form; two: Monte Carlo,
+                                                                  one monomial per multiplet class; four: not done)
 """
 
 import itertools
@@ -26,7 +28,7 @@ def export(row, out):
     m = fl.m
     rows = [(f.n, np.array(f.charge), np.array(f.odd), f.pr, f.ro, f.r, f.lab) for f in fl.f]
     vec = [(pl, pr) for g, pl, pr, r, lv, w in ru.states(m, 1.0) if lv == 0]
-    terms = {3: ru.cubic(fl), 4: allowed(fl, 4)}
+    terms = {3: ru.cubic(fl), 4: allowed(fl, 4), 5: allowed(fl, 5)}
     pickle.dump({"f": rows, "gram": fl.lat.gram, "nu": fl.lat.nu, "gr": m.gr, "sig": m.sig, "s": fl.s, "vec": vec,
                  "d": m.d, "terms": terms, "levels": sorted({f.lev for f in fl.f})}, open(out, "wb"))
     print("fields", len(rows), "d", m.d, {k: len(v) for k, v in terms.items()})
@@ -143,7 +145,7 @@ def quartics(path, out):
         ev = [i for i in q if not al.tw[i]]
         if len(tw) == 4:
             v = []
-            for c in q:
+            for c in q if sum(al.nodd) < 10 else q[:2]:           # which field is in picture 0
                 r = list(q)
                 r.remove(c)
                 f = h.FourTwist(amp, (r[0], r[1], c, r[2]), 14.0)
@@ -201,6 +203,53 @@ def quartics(path, out):
               open(out, "w"), separators=(",", ":"))
 
 
+def quintics(path, out, samples=1000000):
+    import higher_couplings_amplitude as h
+    import higher_couplings_five as five
+    import higher_couplings_mc as mc
+
+    mp.mp.dps = 30
+    d = pickle.load(open(path, "rb"))
+    amp = h.Amplitude(d)
+    al = amp.al
+    f = five.Five(amp)
+    group = multiplets(Ward(amp, d["vec"]), len(al.fields))
+    num = Counter(sum(al.tw[i] for i in t) for t in d["terms"][5])
+    exact, spread = [], 0.0
+    for q in d["terms"][5]:
+        if any(al.tw[i] for i in q):
+            continue
+        v = []
+        for o in (q, (q[2], q[4], q[1], q[0], q[3])):
+            z = (f.amplitude(o)[0] + f.amplitude(o, eps=-1e-6)[0]) / 2 / (2 * mp.pi) ** 2
+            v.append(complex(z).real)
+        spread = max(spread, abs(v[0] - v[1]))
+        exact.append([list(map(int, q)), round(v[0], 7) + 0.0])
+    size = np.abs([x for _, x in exact])
+    print("0 twist fields", len(exact), "zero", int((size < 1e-6).sum()), "spread", spread, "sizes",
+          np.round(np.percentile(size[size > 1e-6], [0, 25, 50, 75, 100]), 4).tolist(), flush=True)
+    seen, two = {}, []
+    for q in d["terms"][5]:
+        if sum(al.tw[i] for i in q) == 2:
+            seen.setdefault(tuple(sorted(group[i] for i in q)), q)
+    for q in seen.values():
+        o, m = mc.best(amp, q)
+        if m is None:
+            two.append([list(map(int, q)), 0.0, 0.0])                       # exact zero: no picture change is possible
+        elif m < 0.05:
+            two.append([list(map(int, q)), None, None])                     # no convergent picture assignment
+        else:
+            v, e, _, _ = mc.amplitude(amp, o, int(samples))
+            two.append([list(map(int, q)), round(float(v.real), 4), round(float(e), 4)])
+    v = np.array([abs(x) for _, x, e in two if e and abs(x) > 5 * e])
+    res = {"terms by number of twist fields": {str(k): n for k, n in num.items()}, "2 twist fields, classes": len(two),
+           "exact zeros": sum(e == 0 for *_, e in two), "compatible with zero": sum(bool(e) and abs(x) <= 5 * e for _, x, e in two),
+           "not convergent": sum(e is None for *_, e in two), "sizes": np.round(np.percentile(v, [0, 16, 25, 50, 75, 84, 100]), 3).tolist()}
+    print(json.dumps(res), flush=True)
+    json.dump({"note": "d^5 W / (g_st^3 alpha'), canonical fields. exact: [fields, value], 1e-7; two: one monomial per class [fields, value, one sigma], Monte Carlo.",
+               "summary": res, "exact, no twist fields": exact, "two twist fields": two}, open(out, "w"), separators=(",", ":"))
+
+
 def phase(z):
     assert abs(z.imag) < 1e-5, z
     return 1 if z.real > 0 else -1
@@ -220,4 +269,4 @@ def multiplets(w, n):
 
 
 if __name__ == "__main__":
-    {"fields": export, "quartic": quartics}[sys.argv[1]](*sys.argv[2:])
+    {"fields": export, "quartic": quartics, "quintic": quintics}[sys.argv[1]](*sys.argv[2:])

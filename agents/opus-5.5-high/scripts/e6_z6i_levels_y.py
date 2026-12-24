@@ -351,7 +351,10 @@ def moments(x, also, rng, starts=40):
     def f(y):
         return np.concatenate([[n @ (m @ y)**j - a for j, a in zip(ks, aim, strict=True)]
                                for n, m, ks, aim in todo])
-    best = min((least_squares(f, rng.normal(size=len(free)) * .4, max_nfev=300).cost
+
+    def jac(y):
+        return np.vstack([j * (n * (m @ y)**(j - 1)) @ m for n, m, ks, _ in todo for j in ks])
+    best = min((least_squares(f, rng.normal(size=len(free)) * .4, jac, max_nfev=300).cost
                 for _ in range(starts)), default=9.)
     return np.sqrt(2 * best)
 

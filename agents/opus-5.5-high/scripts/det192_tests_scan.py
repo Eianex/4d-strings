@@ -1,9 +1,11 @@
-"""All rows of the index-audit list at levels (2, 2, 10/3): cubic up matrix, cubic masses, hidden groups.
+"""All rows of the index-audit list at levels (2, 2, 10/3): cubic up matrix, cubic masses, hidden
+groups.
 
 One JSON line per row: contents before and after the breaking, charge-neutral and allowed Q u H_u
 monomials at order 3, up tensor, one D-flat point, rank of the cubic mass matrices, b of the hidden
 level-1 factors with all their matter and with the least their chirality allows.
-Run: PYTHONPATH=src;agents/opus-5.5-high/scripts;(index_audit_*.py) python FILE H_DIR LIST OUT [row ...]
+Run: PYTHONPATH=src;agents/opus-5.5-high/scripts;(index_audit_*.py) python FILE H_DIR LIST OUT [row
+...]
 """
 
 import json
@@ -23,8 +25,7 @@ def from_audit(right, d, row):
     lift = ib.iy.Hit.lift
     b = (lift.big @ lift.proj22) * ib.iy.FLAT
     dual = np.linalg.inv(b @ b.T) @ b
-    z = next(z for z in dual if abs(3 * (z @ z) % 6 - 4) < 1e-6 or abs(3 * (z @ z) % 3) > 1e-6)
-    assert abs((3 * z @ z) % 3 - 1) < 1e-6
+    z = next(z for z in dual if abs(3 * (z @ z) % 6 - 4) < 1e-5)
     n = np.round(x.n).astype(int)
     sec = np.repeat(x.sec, n)
     k = np.array([{"U": 0, "T1": 1, "T2": 2, "T3": 3}[s] for s in sec])

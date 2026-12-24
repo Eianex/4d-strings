@@ -1,13 +1,17 @@
-"""Mass matrices and up couplings with 4, 5, ... fields, random coefficients invariant under the group.
+"""Mass matrices and up couplings with 4, 5, ... fields, random coefficients invariant under the
+group.
 
-Rules of order n: sum p = 0, sum k = 0 mod 6, sum r = (1, 1, 1) + (n1, n2, n3) with n1 + n2 + n3 = n - 3,
+Rules of order n: sum p = 0, sum k = 0 mod 6, sum r = (1, 1, 1) + (n1, n2, n3) with n1 + n2 + n3 =
+n - 3,
 and sum P_R + (n_i roots of the support of the current dX_i) = 0. The three currents commute and
 have 6, 5 and 6 roots (det192_tests_pco.json: found numerically, sparsest basis).
-Each allowed monomial is completed to its weight space under the level-1 group; a random vector of the
+Each allowed monomial is completed to its weight space under the level-1 group; a random vector of
+the
 kernel of the raising operators, modulus at most 1, is its coupling. If the kernel does not contain
 the monomial it is forbidden by the group.
 
-Run: PYTHONPATH=src;agents/opus-5.5-high/scripts;(index_audit_*.py) python FILE H_DIR LIST ROW NMAX [SEEDS]
+Run: PYTHONPATH=src;agents/opus-5.5-high/scripts;(index_audit_*.py) python FILE H_DIR LIST ROW NMAX
+[SEEDS]
 """
 
 import itertools
@@ -42,7 +46,8 @@ class Orders:
         self.f, self.vac = f, vac
         self.h = f.p @ ru.HASH
         self.s = np.flatnonzero((vac.lab == 0).all(1) & (np.abs(vac.v) > 1e-9))
-        self.lev, self.pco = {}, [np.array(x, float) for x in json.loads(PCO.read_text())["support"]]
+        self.lev = {}
+        self.pco = [np.array(x, float) for x in json.loads(PCO.read_text())["support"]]
         self.sign, self.act2 = {}, None
         self.lower = [{} for _ in f.act]
         for lo, act in zip(self.lower, f.act, strict=True):
@@ -77,6 +82,8 @@ class Orders:
     def rules(self, head, rows):
         f = self.f
         m = np.column_stack([np.repeat([head], len(rows), 0), rows])
+        # the hash can coincide by chance
+        m = m[np.abs(f.p[m].sum(1)).max(1) < 1e-5]
         n = m.shape[1]
         r = f.r[m].sum(1) - 6
         ok = (f.k[m].sum(1) % 6 == 0) & (r % 6 == 0).all(1) & (r >= 0).all(1)
@@ -206,7 +213,8 @@ def run(f, nmax, seeds=1):
             w = va.second(f, o.known.items(), vac.v * va.UNIT)
             res = va.masses(vac, w)
             y = tensor(vac, o.known)
-            print(f.name, "seed", seed, "order <=", n, "vev fields", len(o.s), "terms", count, "signs",
+            print(f.name, "seed", seed, "order <=", n, "vev fields", len(o.s), "terms", count,
+                  "signs",
                   o.used, "too big", o.big, round(time.time() - t0), "s")
             for a, (sh, r, s, _) in res.items():
                 if min(sh):

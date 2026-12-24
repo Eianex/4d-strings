@@ -3,7 +3,8 @@
 Labels (l1, l2, 2T, 6Y) as in det192_check_breaking.py: Q = (1, 0, 1, 1), u = (0, 1, 0, -4), ...
 Second derivatives W_ij(v) are sparse n x n matrices. The mass matrix of a type t takes highest
 weight vectors of t and lowest weight vectors of its conjugate, both orthogonal to X v (eaten).
-Coefficients: order 3 of modulus 1 with random phases, order n random complex of size about 1, always
+Coefficients: order 3 of modulus 1 with random phases, order n random complex of size about 1,
+always
 invariant under the whole level-1 group. Vevs: kappa = 1 means alpha' |v|^2 = n / 48 pi^2.
 """
 
@@ -61,7 +62,7 @@ class Vacuum:
         n, t = b.shape[1], f.trace
         size = np.linalg.norm(t)
         up = [f.e[i] for i in f.pos]
-        eb = [np.asarray((e @ b)) for e in up]
+        eb = [np.asarray(e @ b) for e in up]
         rng = np.random.default_rng(seed)
         self.residue = 9.
         if not n:
@@ -118,7 +119,7 @@ class Vacuum:
             return
         self.x = np.column_stack([f.p * v[:, None], *[e @ v for e in f.e]])
         s = np.linalg.svd(self.x, compute_uv=False)
-        self.unbroken = self.x.shape[1] - int((s > 1e-7 * s[0]).sum())
+        self.unbroken = self.x.shape[1] - int((s > 1e-5 * s[0]).sum())
 
     def vectors(self):
         """{label: masses / g_st} (string units 1/sqrt alpha') of the massive vector multiplets."""
@@ -147,7 +148,7 @@ class Vacuum:
         if not b.shape[1]:
             return b, 0
         u, s, _ = np.linalg.svd(g)
-        k = int((s > 1e-7 * np.abs(self.v).max()).sum())
+        k = int((s > 1e-5 * np.abs(self.v).max()).sum())
         return b @ u[:, k:], k
 
 

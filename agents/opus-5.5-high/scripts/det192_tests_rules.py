@@ -1,11 +1,13 @@
 """Fields, selection rules and invariant couplings of the three-family models on det 192.
 
 Every left-handed massless field: 22 charges p, sector k, H-momentum r (sum 1), right momentum P_R.
-The right twist phi of Z6-I on E6 is rewritten as a shift d of E6 (inner automorphism): a twist field
+The right twist phi of Z6-I on E6 is rewritten as a shift d of E6 (inner automorphism): a twist
+field
 of theta^k is exp(i P_R X), P_R in E6* + k d with P_R^2 / 2 its weight. The theta phase
     p.V - P_R.d - r.phi - k (V^2 - d^2 - phi^2) / 2 = 0 mod 1
 selects the P_R of each field; the number of solutions has to be the multiplicity (`right`).
-Order n of the superpotential: sum p = 0, sum k = 0 mod 6, sum r = (1, 1, 1) + (n - 3 lowered planes),
+Order n of the superpotential: sum p = 0, sum k = 0 mod 6, sum r = (1, 1, 1) + (n - 3 lowered
+planes),
 sum P_R + (one root per lowered plane, from the support of dX_i) = 0. n = 3: sum P_R = 0.
 Coefficients: kernel of the raising operators of the whole level-1 group, multiplet by multiplet;
 order 3 has one invariant per set of multiplets, all components of modulus 1.
@@ -48,7 +50,7 @@ class Right:
 
     def __init__(self):
         self.ro = ro = e6_roots()
-        w = np.linalg.inv(C)                                            # rows: weights in simple roots
+        w = np.linalg.inv(C)  # rows: weights in simple roots
         want = {0: 6, 1: 14, 2: 13, 3: 12, 4: 13, 5: 14}
         self.found = []
         for s in itertools.product(range(7), repeat=6):

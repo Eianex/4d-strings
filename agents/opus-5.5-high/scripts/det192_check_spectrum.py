@@ -357,7 +357,7 @@ def anomalies(m, tot):
 
 
 def in_class(name):
-    """The Z6-I left twist (exchange of blocks 0, 1 and diagram flip of block 3) is on L' the product
+    """The Z6-I left twist (exchange of blocks 0, 1 and diagram flip of block 3) is on L' a product
     of the reflections in 8 orthogonal roots a_i of L', h is invariant, and V = h + sum a_i / 4."""
     r = next(x for x in json.loads(DATA.read_text())["models"] if x["model"] == name)
     a, b, v, h = (np.array([[float(Fr(t)) for t in x] for x in y]) for y in (
@@ -367,7 +367,8 @@ def in_class(name):
     th[18:, 18:] = np.eye(6)[[5, 1, 4, 3, 2, 0]]
     c = a @ FORM @ b.T @ np.linalg.inv(b @ FORM @ b.T)
     return all(np.abs(x).max() < 1e-9 for x in (
-        a @ FORM @ a.T - 2 * np.eye(8), c - np.round(c), b @ th - b @ (np.eye(24) - FORM @ a.T @ a),
+        a @ FORM @ a.T - 2 * np.eye(8), c - np.round(c),
+        b @ th - b @ (np.eye(24) - FORM @ a.T @ a),
         v - h - a.sum(0) / 4, h @ th - h))
 
 
@@ -393,7 +394,8 @@ if __name__ == "__main__":
         m = Model(name)
         tot = m.summary()
         bad, size, t, _, _ = anomalies(m, tot)
-        print(name, "| Z6-I class", in_class(name), "| V^2", m.v2, "| paths closed", m.tests, f"worst {m.worst:.1e}",
+        print(name, "| Z6-I class", in_class(name), end=" ")
+        print("| V^2", m.v2, "| paths closed", m.tests, f"worst {m.worst:.1e}",
               f"| plane orbit D = {m.u[3, 0][0].real:.6f}, errors {m.err3:.1e} {m.again3:.1e}")
         print("  gravitini per helicity", m.gravitini, "| fermions = bosons", m.susy, "| neutral",
               [(tuple(map(str, r)), n) for r, f, n in m.neutral if n and not f])

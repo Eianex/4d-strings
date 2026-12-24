@@ -5,6 +5,7 @@
             state by state: twisted sector, 14 charges, helicity.
 `quotient`  the two-generator model with 314 Weyl fermions of quotient-three (data/
             quotient_three.json of that branch): group, N, vectors and Weyl fermions by sector.
+`lift`      lifts 1, 2 of A6 are lift 0 with h shifted by the glue class of the spacetime A2.
 Run: PYTHONPATH=src;agents/opus-5.5-high/scripts python FILE MODE
 """
 
@@ -123,6 +124,29 @@ def quotient(path):
         print("  stored", k, sum(dim[eval(a)[:3]] * b for a, b in v.items()))
 
 
+def lift():
+    row = z.stored("A6")["row"]
+
+    def charges(m):
+        ch, _ = m.spectrum()
+        return Counter((q, k) for c in ch.values() for (q, r), k in c.items() if r[0] == -0.5)
+
+    nine = {(k, i): charges(z.build("A6", k, i)) for k in range(3) for i in range(3)}
+    p = z.Block(True, False, np.zeros(6)).p
+    for sign in (1, -1):
+        h = np.array(row["216 h"])
+        h[12:18] += np.round(sign * np.eye(6)[2] @ p * z.U).astype(int)
+        for k in range(3):
+            c = charges(z.Model("A", [(6, h.tolist(), 1), (3, row["216 s"], 0)], k))
+            print(
+                "h + w" if sign > 0 else "h - w",
+                "torsion",
+                k,
+                "= (torsion, lift)",
+                [x for x, y in nine.items() if y == c],
+            )
+
+
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf8")
-    {"engine": engine, "quotient": quotient}[sys.argv[1]](*sys.argv[2:])
+    {"engine": engine, "quotient": quotient, "lift": lift}[sys.argv[1]](*sys.argv[2:])

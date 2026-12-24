@@ -232,8 +232,9 @@ def main():
         "the part h.(P_L - (W_n)_L/2) mod 1, the right side (and nu) carry the opposite. Dynkin labels "  # noqa: E501
         "in the order of the simple roots of `group`. k = number of singlet vevs; the order of the "  # noqa: E501
         "term is k + 2. Allowed does not mean that the coefficient is not zero.",
-        "lift": "0: the lifts treated alike by P -> -P (as in z3xz6.json); 1, 2: h shifted by the "  # noqa: E501
-        "glue class of the spacetime A2 against it. Inequivalent models; h alone does not tell.",
+        "lift": "0: the lifts treated alike by P -> -P (as in z3xz6.json). 1 and 2 are the same as "
+        "lift 0 with h replaced by h + w and h - w, w the glue class of the spacetime A2 (checked "
+        "in A6: z3xz6_check_validate.py lift; the torsion index is relabelled).",
         "rules": [dict(zip(("name", "rule", "status"), r, strict=True)) for r in RULES],
         "B10 warning": "No D-flat direction made of Standard Model singlets exists in B10 "
         "(z3xz6_check_flat.py certificate, descend).",

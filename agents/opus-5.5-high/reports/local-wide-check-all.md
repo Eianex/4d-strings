@@ -56,7 +56,7 @@ En 07068F5DE5B3, por ejemplo, el único candidato deja una raíz sin cancelar. E
 
 * **Red.** Γ es par y autodual si L es par, tiene determinante 27 y sus clases las generan r₁, r₂, r₃ de norma 2/3 (mod 2), ortogonales mod 1: esa norma cancela la de los pesos de A₂. θ actúa en Γ si ν lleva r₁, r₂, r₃ a −r₁, −r₂, r₃, que es lo que hace la rotación derecha.
 * **Orden.** W³ = 1 pide 12h ∈ L; φ³ = 1, 3s ∈ L. T² multiplica el estado P por e(6h·p + P·TP/2): tiene que ser entero en toda Γ. Es lineal en P módulo 1, así que basta una base.
-* **Niveles.** El estado fundamental de Ramond tiene energía derecha cero, porque los ángulos suman cero. En el sector WⁱΦʲ queda L₀ = (q + 4ih + js)²/2 − 1, que ha de ser múltiplo de 1/3: 24h², 3s²/2 y 12 h·s enteros. En el sector T, L₀ = (q + 3h)²/2 + n/16 − 1, múltiplo de 1/2; con la condición de T² solo queda **9h² + n/8 entero**.
+* **Niveles.** El estado fundamental de Ramond tiene energía derecha cero, porque los ángulos suman cero. En el sector Wⁱφʲ queda L₀ = (q + 4ih + js)²/2 − 1, que ha de ser múltiplo de 1/3: 24h², 3s²/2 y 12 h·s enteros. En el sector T, L₀ = (q + 3h)²/2 + n/16 − 1, múltiplo de 1/2; con la condición de T² solo queda **9h² + n/8 entero**.
   Los elementos de orden 6 no añaden nada, porque el fallo posible se separa en su parte de orden 2 y su parte de orden 3 (argumento conocido, `heuristic` aquí; los motores además exigen la invariancia modular).
 * **Cargas y grupo.** F ∈ L, νF = F, F·h y F·s enteros dan carga eléctrica entera a todo nivel. Contando las raíces de L que θ y φ dejan salen el rango y el número de raíces publicados.
 

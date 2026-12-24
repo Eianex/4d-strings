@@ -1,10 +1,11 @@
 """One-loop couplings of the D-flat three-family models of rank12_break.py (task rank12-order2).
 
-Formulas and data of e6_dot_three_forces.py: 1/alpha_i(M_s) = k_i x, x = 1/alpha_st, k = (2, 2,
-10/3), M_s = 5.27e17 GeV sqrt(4 pi / x), one superpartner mass from 1 TeV to 1e12 GeV, no
-string thresholds. Light content: what rank12_break.py leaves after the breaking; three families and one
-Higgs pair (one L + Lbar) are not extra. The miss is the largest difference in 1/alpha.
-  a: extras at M_s;  b: all extras at one mass;  c: one free mass per type (possible, not predicted);
+Formulas and data of e6_dot_three_forces.py: 1/alpha_i(M_s) = k_i x, x = 1/alpha_st,
+k = (2, 2, 10/3), M_s = 5.27e17 GeV sqrt(4 pi / x), one superpartner mass, 1 TeV to 1e12 GeV,
+no string thresholds. Light content: what rank12_break.py leaves after the breaking; three
+families and one Higgs pair (one L + Lbar) are not extra. The miss: largest difference in
+1/alpha.
+  a: extras at M_s;  b: all extras at one mass;  c: one free mass per type (not predicted);
   d: least number of types that must be below M_s, the rest at M_s, for an exact fit.
 Every coloured extra stays above 2.5 TeV, the others above 1 TeV.
 Run: python FILE BREAK.jsonl OUT.json

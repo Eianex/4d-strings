@@ -37,7 +37,7 @@ nivel 1 es así). El punto 1 tiene ese mismo hueco. Se añade:
 cada uno. En las dos de det 3, los 12 primeros h. Prueba añadida a cada lectura: si las cargas y los sectores permiten un término cúbico Q uᶜ H_u (condición
 necesaria, no suficiente).
 
-## Estado parcial (EN PAUSA, 24 de diciembre, 14:30)
+## Estado parcial (EN PAUSA, 24 de diciembre)
 
 1. **Rango 12 y 10: nunca tres familias fuera de SU(5)** (*numerical*). Los 147 desplazamientos δ de orden 2 de las once redes dan 111 casos de rango 12 o 10, con 28
    redes distintas según sus invariantes (17 son nuevas, todas de rango 12). Leí todos los h de orden 6: salen 0, 2, 4 u 8. Las lecturas diagonales dan
@@ -49,6 +49,9 @@ necesaria, no suficiente).
    3 u, 12 d, 7 e, 11 L (una es la del Higgs), dos octetes y un triplete débil.
 4. **Es una muestra**: 200 h al azar en cada una de las 16 clases de red de rango 18 (por det y número de raíces). Hay 1467 lecturas con tres familias netas; estudié 42.
    Cinco llegan al Modelo Estándar; 23 se quedan en un grupo mayor con todos los singletes; 14 tienen raíces de nivel 3, y mi programa de rotura no las trata.
+
+5. **Término cúbico Q uᶜ H_u por cargas** (*numerical*, condición necesaria): en el modelo del punto 3 lo permite la lectura 12 (los tres campos en el sector sin
+   torcer) y no lo permiten las lecturas 0, 4 y 8. La repetición de la muestra con esta prueba va por 15 lecturas.
 
 **No mirado:** F = 0, fuerzas, masas de las parejas, código independiente del mío. El motor y la cuenta comparten la red y las tres constantes ajustadas en un modelo.
 

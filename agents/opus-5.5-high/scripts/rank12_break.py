@@ -120,8 +120,8 @@ class Model:
         for s, k in pick(0, 0, -1, 3):
             h.setdefault(k, set()).add(s)
         out = Counter()
-        for s1, a in pick(1, 0, 1, 1):
-            for s2, b in pick(-1, 0, 0, -4):
+        for s1, a in pick(-1, 0, 1, 1):
+            for s2, b in pick(1, 0, 0, -4):
                 for s3 in h.get(tuple(-i - j for i, j in zip(a, b, strict=True)), ()):
                     if (s1 + s2 + s3) % 6 == 0:
                         out[f"{s1}{s2}{s3}"] += 1

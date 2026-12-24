@@ -74,7 +74,7 @@ Son seis vacíos. `a2cubed-28-susybreak` halló μ de 10⁸ a 2·10¹⁰ con el 
 - **Calculado:** todos los términos permitidos con la tabla de reglas de selección (masas hasta 8 vevs, Yukawas y W hasta grado 10), D = 0 con Fayet–Iliopoulos, F = 0 en los 67 campos pares, valores singulares de las masas, tasas del protón con el programa de `a2cubed-28-qqql`,
   fuerzas a un lazo con el desplazamiento de dos lazos (coincide con el programa de dos lazos a 0,4).
 - **Supuesto:** coeficientes de orden 1 al azar, con los cúbicos exactos; W truncado; potencial de Kähler canónico; masas a la escala 1/√α′ = 1,36·10¹⁸ GeV (la unidad corregida, con g_st = 1,12); m_S libre y común.
-- **No hecho:** campos impares, ruptura de supersimetría en estos vacíos, comprobación a dos lazos del vacío final. El vacío se buscó con un sorteo de W por inicio, no con los cinco que pedían los criterios.
+- **No hecho:** el grado 10 (lo intenté y se acabó la memoria permitida, 6 GB), campos impares, ruptura de supersimetría en estos vacíos, comprobación a dos lazos del vacío final. El vacío se buscó con un sorteo de W por inicio, no con los cinco que pedían los criterios.
 - **Comprobaciones ejecutadas:** ruff; las nuevas F y sus derivadas contra `a2cubed_28_susybreak_full.py` (acuerdo 10⁻¹⁵); órdenes de un conjunto de 34 contra `a2cubed_solve.deep`. Ni pytest ni Lean.
 
 ## Registro propuesto (títulos en inglés)

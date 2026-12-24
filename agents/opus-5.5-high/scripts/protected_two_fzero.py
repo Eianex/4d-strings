@@ -6,6 +6,7 @@ On top of protected_two_real.py:
    Stricter than F = 0: cancellations between terms of one F equation are not used;
  - `cancel` replaces it by a NECESSARY condition for F = 0 with W cut at degree DEG: no F equation has exactly one term that is on;
  - mu: `cov` one covector forbids H_u L_j at every order; `free` no condition; `delay=M` no real H_u L_j term with fewer than M vevs for any L_j the symmetry allows;
+ - `save`: only write the set found (input of protected_two_export.py);
  - `two`: both components of a hidden doublet may be on. Then D = 0 needs all hidden generators: solved afterwards numerically (pv.solve_d) on the fields that are on.
 Conditions can be dropped one by one with WHAT to see which one makes the programme impossible (list as in protected_two_real.py).
 Run: python FILE DEFS.json a2cubed_wide.json SCAN.jsonl OUT.jsonl KMASS[,Q=8] KYUK DEG MU[,two] SECONDS WHAT KEY:POINT:H_u:H_d ...
@@ -190,6 +191,10 @@ def main(defs, wide, scan, out, kmass, kyuk, deg, mu, seconds, what, *which):
                 k = Counter() if on is None else Counter((a, o) for e, a, o, _ in p.every if p.sol[e] > 0.5)
                 orders = {a: sorted(o for (b, o), c in k.items() if b == a for _ in range(c)) for a in dict.fromkeys(a for a, _ in k)}
                 print(tag, "size", len(p.lo), len(p.l), z, None if on is None else (len(on), "vevs"), orders, round(time.time() - t0), "s", round(cm.memory()), "MB", flush=True)
+                if on is not None and "save" in mode:
+                    with open(out, "a", encoding="utf8", newline="\n") as fo:
+                        fo.write(json.dumps({"key": key, "point": int(point), "H_u": hu, "H_d": m.name(hd), "conditions": tag, "orders": orders, "components": sorted(on)}, default=int) + "\n")
+                    continue
                 if on is None or not {"all", "down", "down*"} & wh or len(wh) < 6:
                     continue
                 report(m, t, w, eqc, h, on, max(kmass, kyuk, *more.values()), mode, out, {"key": key, "point": int(point), "H_u": hu, "H_d asked": m.name(hd), "mode": mu, "F degree": deg, "orders in the programme": orders})

@@ -9,7 +9,8 @@ Coefficients: random of modulus 0.5 to 1.5; cubic ones have the exact modulus of
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE classes
      ... python FILE adopt protected_two_sets.json F_masses
      ... python FILE table DIR SOURCE INDEX [KW KM]     (SOURCE: B8CD, B8CD_F or chars)
-     ... python FILE walk DIR SOURCE INDEX SEED SECONDS OUT.json [NAME of a stored vacuum to start from, or: set]
+     ... python FILE walk DIR SOURCE INDEX SEED SECONDS OUT.json [NAME of a stored vacuum to start from, or the file of `fromset`]
+     ... python FILE fromset DIR chars 4 OUT.json
      ... python FILE bound DIR SOURCE INDEX
      ... python FILE polish DIR OUT.json
      ... python FILE summary|loops OUT.json
@@ -477,6 +478,49 @@ def loops(out):
         print(n, [(round(min(r["forces"]), 2), *(float(f"{y:.2g}") for y in (*two_loops(r), *two_loops(r, DELTA)))) for r in q.get("solved", q)["draws of masses"][:6]], flush=True)
 
 
+def scaled(d):
+    """|v|^2 of the starting set, scaled to cancel the D term."""
+    y = np.zeros(d["n"])
+    y[d["set"]] = d["|v|^2"]
+    a = y @ d["Q"]
+    y *= (a @ d["xi"]) / (a @ a)
+    print("  the scaled set misses D = 0 by", np.abs(y @ d["Q"] - d["xi"]).max(), "largest |v|", np.sqrt(y.max()))
+    y[d["set"]] = np.maximum(y[d["set"]], 1e-4)
+    return y
+
+
+def fromset(path, name, index, out, starts=25):
+    """F = D = 0 solved from the starting set (V < 1e-26), the other fields starting at a small size: what is left, whatever the rank of broken charges."""
+    d = load(path, name, index)
+    y0, rows = scaled(d), []
+    for s in (1, 2, 3, 4, 5):
+        m, ph, rng = Pot(d, d["kw"]), Phys(d), np.random.default_rng(s)
+        m.draw(rng)
+        ph.pot = m
+        ph.draw(np.random.default_rng(100))
+        for small in (1e-6, 1e-4, 1e-3):
+            for _ in range(int(starts)):
+                y = flat_point(d["Q"], d["xi"], y0 * np.exp(rng.choice([0.1, 0.5, 1]) * rng.normal(size=m.n)) + small * np.exp(rng.normal(size=m.n)))
+                if y is None:
+                    continue
+                try:
+                    v = m.solve(np.sqrt(y) * np.exp(2j * pi * rng.random(m.n)), m.k, None, 300)[0]
+                    v, V = wk.project(m, v, m.k, 40, wk.CUT / 100, GOOD / 100)
+                except np.linalg.LinAlgError:
+                    continue
+                a = np.abs(v)
+                if V > GOOD or a.max() > 0.4:
+                    continue
+                r, dead = ph.numbers(v), (m.x @ (a <= 1e-9)) == 0
+                rows.append({"draw of W": s, "small": small, "V": V, "largest vev": float(a.max()), "rank": int(np.linalg.matrix_rank(m.Q[a > 1e-6], 1e-6)), "fields on": int((a > 1e-9).sum()), "terms of W made of the vevs": int(dead.sum()),
+                             "massless Q u d e L": [int((r[k] < 1e-12).sum()) for k in PAIRS], "Q": r["Q"].tolist(), "ranks up down lepton": [int((r[k] > 1e-12).sum()) for k in ("yu", "yd", "ye")], "nu3 eV": r["neutrinos, eV"][2], "forces": float(r["forces"].min()), "points": points(r),
+                             "v": [[float(z.real), float(z.imag)] for z in v]})
+        print("draw", s, "vacua", len(rows), Counter((r["rank"], *r["massless Q u d e L"]) for r in rows).most_common(8), flush=True)
+    Path(out).write_text(json.dumps(rows) + "\n")
+    print("second Q pair massive", [(r["draw of W"], r["rank"], r["fields on"], r["terms of W made of the vevs"], r["massless Q u d e L"], r["ranks up down lepton"], f"Q {r['Q'][0]:.0e} V {r['V']:.0e} nu3 {r['nu3 eV']:.0e}") for r in rows if r["massless Q u d e L"][0] == 0][:40])
+    print("rank 14", sum(r["rank"] == 14 for r in rows), "fewest massless pairs with rank 14", min((sum(r["massless Q u d e L"]) for r in rows if r["rank"] == 14), default=None), "largest vev", max(r["largest vev"] for r in rows))
+
+
 def record(ph, v, seeds):
     out = []
     for s in seeds:
@@ -492,17 +536,15 @@ def run(path, name, index, seed, seconds, out, like="", k=0):
     m, ph = Pot(d, k), Phys(d)
     m.draw(rng)
     ph.pot = m
-    tag = ", like " + like if like else ""
-    like = np.array([complex(*z) for z in json.loads(Path(out).read_text())[like]["solved"]["v"]]) if like not in ("", "set") else None
-    if tag.endswith("like set"):                                         # the sizes that came with the starting set, scaled to cancel the D term
-        y = np.zeros(d["n"])
-        y[d["set"]] = d["|v|^2"]
-        a = y @ d["Q"]
-        y *= -(a @ d["xi"]) / (a @ a)
-        print("  scale of the set: misses D = 0 by", np.abs(y @ d["Q"] + d["xi"]).max(), "largest |v|", np.sqrt(y.max()))
-        y[d["set"]] = np.maximum(y[d["set"]], 1e-4)
-        like = np.sqrt(y) + 0j
-    out1, stat = scan(m, ph, d, rng, float(seconds) / (4 if like is None else 10), like)
+    tag = ", like " + Path(like).stem if like else ""
+    like = np.array([complex(*z) for z in json.loads(Path(out).read_text())[like]["solved"]["v"]]) if like and not like.endswith(".json") else like or None
+    if like is None:
+        out1, stat = scan(m, ph, d, rng, float(seconds) / (4 if like is None else 10), like)
+    elif isinstance(like, str):                                          # the vacua of `fromset` with every charge broken
+        out1 = [np.array([complex(*z) for z in r["v"]]) for r in json.loads(Path(like).read_text()) if r["draw of W"] == int(seed) and r["rank"] == m.Q.shape[1]]
+        out1, stat = sorted(((cost(ph, v, (0,))[0], v) for v in out1), key=lambda z: z[0]), {"starts": len(out1)}
+    else:
+        out1, stat = scan(m, ph, d, rng, float(seconds) / (4 if like is None else 10), like)
     print(name, index, "seed", seed, "best starts", [round(z[0], 1) for z in out1[:5]], flush=True)
     ends = [walk(m, ph, z[1], float(seconds) * (0.25 if like is None else 0.3), rng) for z in out1[:3]]
     c, v, _ = min(ends, key=lambda z: z[0])
@@ -601,4 +643,4 @@ def summary(out):
 
 
 if __name__ == "__main__":
-    {"classes": classes, "adopt": adopt, "table": table, "walk": run, "summary": summary, "bound": bound, "loops": loops, "polish": polish}[sys.argv[1]](*sys.argv[2:])
+    {"classes": classes, "adopt": adopt, "fromset": fromset, "table": table, "walk": run, "summary": summary, "bound": bound, "loops": loops, "polish": polish}[sys.argv[1]](*sys.argv[2:])

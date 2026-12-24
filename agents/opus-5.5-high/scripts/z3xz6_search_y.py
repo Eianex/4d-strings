@@ -2,13 +2,12 @@
 each, spectrum by the index of z3xz6_index.py.
 
 Colour test: some pair (whole A2 of level 2, whole A1 of level 2) with net 3 (3, 2) + 6 (3bar, 1)
-and no
-other net coloured multiplet. Then all hypercharges that vanish on every root and on Tr q with
+and no other net coloured multiplet. Then all hypercharges that vanish on every root and on
+Tr q with
 k_Y <= 10/3 (complete search of z3xz6_sib_hyper.py) and exact net content.
 lift l = 0, 1, 2: h, h + w, h - w; torsion: kappa of z3xz6_index.py (labels differ from those of
-z3xz6_check_spectrum.py). Control on every model: left-handed fields = 3 x
-(charged vectors + 14) + 222
-(relation of the sister thread), counted in `stat`.
+z3xz6_check_spectrum.py). Control on every model (relation of the sister thread), counted in `stat`:
+left-handed fields = 3 x (charged vectors + 14) + 222.
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE CLASSES.npz CASE GROUPS.json
   OUT.jsonl [FROM TO]
 """
@@ -73,10 +72,18 @@ def fields(m):
 
 
 def fingerprint(x):
-    t = x.n @ x.q
-    a = np.column_stack([np.einsum("ni,ni->n", x.q, x.q), x.q @ t / 10])
+    """Number of fields for each value of (q^2, q.Tr q, sums over the fields of (q.q')^2, ^3 and ^4,
+    sum over the roots of (q.r)^4): does not depend on the basis or on conjugation. Equal values are
+    strong evidence for the same spectrum, not a proof."""
+    t, g = x.n @ x.q, x.q @ x.q.T
+    a = [np.einsum("ni,ni->n", x.q, x.q), x.q @ t / 10]
+    a += [g**k @ x.n / 10 ** (k - 1) for k in (2, 3, 4)] + [((x.q @ x.root.T) ** 4).sum(1)]
     c = Counter()
-    for k, m in zip(map(tuple, np.round(a, 4) + 0.0), x.n.tolist(), strict=True):
+    for k, m in zip(
+        map(tuple, np.floor(np.column_stack(a) * 1e3 + 0.2718).astype(int).tolist()),
+        x.n.tolist(),
+        strict=True,
+    ):
         c[k] += m
     return hash(tuple(sorted(c.items())))
 

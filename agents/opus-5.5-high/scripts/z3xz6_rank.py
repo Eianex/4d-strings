@@ -50,7 +50,7 @@ def register(r):
 
 def is_fractional(w):
     """6Y label w = (l1, l2, 2T, 6Y), Q = (0, 1, 1, 1): colour singlets with fractional charge?"""
-    return (w[3] - 3 * w[2] + 2 * (w[0] - w[1])) % 6 != 0
+    return (w[3] - 3 * w[2] - 2 * (w[0] - w[1])) % 6 != 0
 
 
 def types(m):
@@ -244,9 +244,14 @@ def flavour(m, mo, rec=None, kmax=4):
 def study(r, kmax=7):
     t0, key = time.time(), register(r)
     m = yk.Model(key)
+    if abs(len(m.t.get((0, 1, 1, 1), [])) - len(m.t.get((1, 0, 1, -1), []))) != 3:
+        r["co"] = [r["co"][1], r["co"][0], r["co"][2]]  # 3 <-> 3bar: the programs want Q = (0, 1)
+        m = yk.Model(register(r))
+    g = m.sets()
+    net = [len(g[a]) - len(g[b]) for a, b in (("Q", "Qb"), ("u", "U"), ("d", "D"), ("e", "E"))]
+    assert [*net, len(g["L-"]) - len(g["Hu+"])] == [3] * 5, net
     out = {k: r[k] for k in r if k not in ("Y", "co", "216 h", "216 s")}
     pairs = {"D d": "D", "Hu L": "Hu+", "E e": "E"}
-    g = m.sets()
     n = {t: len(g[a]) for t, a in pairs.items()} | {
         t: len(a) // 2 if t == "D0" else len(a) for t, (a, _) in types(m).items()
     }

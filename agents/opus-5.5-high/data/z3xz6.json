@@ -132,5 +132,47 @@
     -1
    ]
   ]
+ },
+ "lattice with right A2^3": {
+  "theta": {
+   "rank fixed": 14,
+   "det fixed": 192,
+   "fixed points": 2.0
+  },
+  "theta^2": {
+   "rank fixed": 22,
+   "det fixed": 27,
+   "fixed points": 1.0
+  },
+  "theta^3": {
+   "rank fixed": 16,
+   "det fixed": 64,
+   "fixed points": 8.0
+  },
+  "phi": {
+   "rank fixed": 24,
+   "det fixed": 9,
+   "fixed points": 1.0
+  },
+  "theta phi": {
+   "rank fixed": 14,
+   "det fixed": 192,
+   "fixed points": 4.0
+  },
+  "theta phi^2": {
+   "rank fixed": 14,
+   "det fixed": 192,
+   "fixed points": 4.0
+  },
+  "theta^2 phi": {
+   "rank fixed": 24,
+   "det fixed": 9,
+   "fixed points": 1.0
+  },
+  "theta^3 phi": {
+   "rank fixed": 16,
+   "det fixed": 64,
+   "fixed points": 2.0
+  }
  }
 }

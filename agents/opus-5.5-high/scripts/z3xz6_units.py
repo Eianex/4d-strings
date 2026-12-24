@@ -8,7 +8,7 @@ doublets whether they are parallel. Conditions, all necessary:
   equation of a doublet need parallel doublets; terms with four or more doublets count as possible
   partners only); mode R2: no term of W with <= KW fields made of vevs;
   one light Higgs pair by a zero block; masses with <= KM vevs, by matching (an upper bound).
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE KEY WHICH [KW KM MODE LIMIT NEED]
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE KEY WHICH [KW KM MODE LIMIT NEED HIGGS]
 """
 
 import itertools
@@ -23,7 +23,7 @@ import z3xz6_vacua as vc
 from scipy.optimize import Bounds, LinearConstraint, milp
 
 class Units:
-    def __init__(self, e, kw, km, mode="weak", clash_big=300.0, eps=0.02):
+    def __init__(self, e, kw, km, mode="weak", higgs=True, clash_big=300.0, eps=0.02):
         self.e, self.mode = e, mode
         n = len(e.ids)
         pos = {i: k for k, i in enumerate(e.ids)}
@@ -45,7 +45,7 @@ class Units:
             self.new(("x", u), 0)
         self.flat()
         self.forces(kw)
-        self.masses(km)
+        self.masses(km, higgs)
 
     def new(self, name, integer, ub=None):
         self.var[name] = len(self.kind)
@@ -168,7 +168,7 @@ class Units:
                         self.add([(w, 1), (x, 1), (self.np_(t[0], r[0]), 1),
                                   *((y, -1) for y in rest)], -np.inf, 2)
 
-    def masses(self, km):
+    def masses(self, km, higgs=True):
         e, v = self.e, self.var
         self.of, self.entry = {}, defaultdict(list)
         f = e.m.f
@@ -228,6 +228,8 @@ class Units:
                 by[t, "r" if t == "D0" else "c", c].append(z)
         for z in by.values():
             self.add([(x, 1) for x in z], -np.inf, 1)
+        if not higgs:
+            return
         # one light Higgs pair: zero block with |u| + |v| = n + 1
         n = len(e.hu)
         a = {i: self.new(("u", i), 1) for i in e.hu}
@@ -278,11 +280,11 @@ class Units:
         return out
 
 
-def main(key, which, kw=8, km=8, mode="R2", limit=300, need=""):
+def main(key, which, kw=8, km=8, mode="R2", limit=300, need="", higgs=1):
     t0, (c, par) = time.time(), vc.parities(key)
     e = vc.Even(c, par[int(which)], int(kw), 1)
     e.mo = vc.Monomials(e.m, (max(int(kw), int(km)) + 1) // 2, e.ids)
-    p = Units(e, int(kw), int(km), mode)
+    p = Units(e, int(kw), int(km), mode, bool(int(higgs)))
     print(key, which, mode, "units", len(p.names), "doublets", p.doub, "charge rank", p.rank,
           "variables", len(p.kind), "rows", len(p.rows), {t: len(z) for t, z in p.of.items()},
           round(time.time() - t0), "s", flush=True)

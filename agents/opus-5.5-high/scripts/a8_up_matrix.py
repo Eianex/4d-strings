@@ -8,6 +8,7 @@
 `orders`  lowest order (number of vevs) of every entry Q_i u_j H_k with ALL neutral fields on, up to
           K, by the label group (lattice-allowed: safe side for "absent"), and the size a correction
           must have to reach y_c / y_t = 0.05 (Weyl inequality).
+`sizes`   how large those entries can be with unit coefficients.
 `twins`   differences of labels between D and H_u, d and L, Q, u and e.
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE [K]
 """
@@ -83,7 +84,8 @@ def bound():
         w = np.linalg.svd(np.einsum("nak,nk->na", t, v).reshape(-1, 3, 3), compute_uv=False)
         worst = min(worst, (w[:, 1] / w[:, 0]).min())
         lo, hi = min(lo, w[:, 0].min()), max(hi, w[:, 0].max())
-    print("random phases and directions, 200000: least y2/y1", worst, "y1/(g|c|) from", lo, "to", hi)
+    print("random phases and directions, 200000: least y2/y1", worst, "| y1/(g|c|) from", lo,
+          "to", hi)
     # Weyl: |s_i(M + X) - s_i(M)| <= ||X||; need s2 <= r s1 afterwards
     r = 0.05
     need = min((np.sqrt(b) - r * np.sqrt(a)) / (1 + r) for e in np.linspace(0, 4 / 27, 400)
@@ -108,6 +110,41 @@ def orders(m, on, kmax):
     return a
 
 
+def sizes(m, on, starts=6):
+    """Largest sum of the monomials of one entry, all coefficients 1, on the sphere sum |v|^2 = 1
+    (local maxima, best of `starts`); multiply by (alpha' sum |v|^2)^(order / 2)."""
+    from scipy.optimize import minimize
+
+    g, mo, rng = m.sets(), vc.Monomials(m, 3), np.random.default_rng(0)
+    n, best = len(mo.ids), {}
+    for k, o in itertools.product(range(len(g["Hu-"])), (3, 6)):
+        for q, u in itertools.product(g["Q"], g["u"]):
+            x = mo.find((q, u, g["Hu-"][k]), o)
+            if not len(x):
+                continue
+            e = np.array([np.bincount(y, minlength=n) for y in x.tolist()])
+
+            def f(z, e=e):
+                s = np.abs(z) + 1e-9
+                r = np.sqrt((s**2).sum())
+                t = np.exp(e @ np.log(s / r))
+                d = (t @ e) * r / s
+                return -t.sum(), -(d - (d @ s) * s / r**2) / r * np.sign(z)
+
+            top = max(-minimize(f, rng.random(n) + 0.1, jac=True, method="L-BFGS-B").fun
+                      for _ in range(starts))
+            key = "cubic H_u" if k in on else "other H_u", o
+            a, b = best.get(key, (0, 0.0))
+            best[key] = max(a, len(x)), max(b, top)
+    print("largest entry, unit coefficients")
+    print("   {(H_u, order): (monomials, sum at alpha' sum |v|^2 = 1)}", best)
+    for r in (84 / 48 / np.pi**2, 0.5, 1.0):
+        print("   alpha' sum |v|^2 =", round(r, 3), {k: round(b * r ** (k[1] / 2), 6)
+                                                       for k, (_, b) in best.items()})
+    print("   needed, same units (g_st): correction", 0.4949 / np.sqrt(2), "|c|; y_t >= 0.3 g =",
+          0.3 / np.sqrt(2))
+
+
 def twins(m):
     g, mo = m.sets(), vc.Monomials(m, 1)
 
@@ -129,7 +166,11 @@ def main(kmax=7):
     m, on = cubic()
     bound()
     twins(m)
-    orders(m, on, int(kmax))
+    a = orders(m, on, int(kmax))
+    p = z.HERE / "data/a8_up_matrix.json"
+    p.write_text(json.dumps({"entries": "Q, u, H_u; order, -1: none", "orders up to": int(kmax),
+                             "cubic H_u": on, "order": a.tolist()}) + "\n", encoding="utf8")
+    sizes(m, on)
 
 
 if __name__ == "__main__":

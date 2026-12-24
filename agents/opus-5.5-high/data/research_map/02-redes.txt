@@ -1,0 +1,203 @@
+@hetero|raiz|family|V|M|Cuerda heterótica con giros distintos a cada lado||7–24 dic|notes/heterotic-six-a.md; PROGRESS.md
+Aquí están los dos modelos que siguen vivos.
+En la cuerda heterótica las ondas que van hacia la izquierda y hacia la derecha son de tipos distintos. Se puede girar cada lado de forma distinta (orbifold asimétrico: un espacio plano dividido por un giro). Las cargas posibles forman una red de puntos de 24 direcciones a la izquierda. La elección de esa red, del giro y de un desplazamiento fija fuerzas y partículas. Es la rama más explorada del proyecto.
+
+@niemeier|hetero|family|R|M|Las 24 redes de Niemeier, a nivel 1|382 fondos, 4411 modelos|7–18 dic|notes/rigid-lattice-census.md; R073; R069
+Hay modelos con tres familias, pero ninguno llega entero al Modelo Estándar sin cargas o fuerzas equivocadas.
+Una red par y autodual de 24 direcciones es de uno de 24 tipos, clasificados por Niemeier. Veintitrés tienen raíces (vectores cortos que dan fuerzas como la del color) y una, la de Leech, no tiene. Aquí están las construcciones que usan una sola de esas redes sin permutar bloques o con permutaciones simples. Lo aprendido llevó a los modelos posteriores con bloques E6.
+
+@leech|niemeier|class|A|M|Red de Leech (sin raíces)|60 planos posibles: 12 quirales y 48 no|7–18 dic|notes/leech-6a-orbifold.md; notes/leech-spacetime-plane.md; notes/front-b-18.md; R1420; R1123; R1840
+Da un mundo de 4 dimensiones, con tres copias y sin contradicciones, pero sin color ni quarks.
+La red de Leech es la más simétrica en 24 direcciones y no tiene vectores cortos. Con la permutación 6A a la izquierda y el giro Z6-II a la derecha sale un modelo consistente, con las tres copias en tres puntos fijos. Su única fuerza es de tipo electromagnético, repetida (seis U(1)). Sin raíces no hay color. Queda como laboratorio de la idea «familias = puntos fijos».
+
+@leechplano0|leech|model|X|M|El espacio-tiempo en las dos hebras quietas||7 dic|notes/leech-spacetime-test.md; PROGRESS.md
+Descartado por demostración, con el núcleo en Lean: no cabe ningún giro quiral de orden 2, 3 o 6.
+Era la lectura más directa de la regla: las dos hebras que 6A deja quietas serían nuestras dos direcciones. Una huella aritmética de la red de Leech lo impide. Solo sobrevive un giro con un plano quieto, que da un mundo sin diferencia entre izquierda y derecha.
+
+@leechgiros|leech|class|X|M|Leech con los giros Z3, Z6-I y Z12||7 dic|notes/leech-spacetime-plane.md; PROGRESS.md
+Descartado para cualquier plano, con una parte en Lean y un recuento exacto: la red de Leech no tiene vectores cortos.
+Un giro quiral necesita que la red tenga ciertos vectores de norma 2. La de Leech no los tiene. Solo el giro Z6-II cabe, y con un plano de una forma concreta.
+
+@leechquiral|leech|model|R|C|Leech + 6A + Z6-II, plano inclinado|32 elecciones que son una sola teoría|7–18 dic|notes/z6ii-chirality.md; notes/front-b-18.md; R1123; R2203-R2205
+Consistente y quiral, con tres copias, pero su grupo de fuerzas es solo U(1)⁶.
+El sector de 1/6 da 27 partículas sin pareja, repetidas tres veces, una por punto fijo. Las anomalías (sumas de cargas que tienen que anularse) se cancelan. Las 32 formas de elegir plano y desplazamiento son la misma teoría. No tiene quarks: es un modelo de estructura, no un candidato.
+
+@leechsabor|leechquiral|condition|S|C|Masas de las tres familias en el punto de Leech||17–18 dic|notes/front-b-17.md; notes/front-b-21.md; R1350-R1365; R1373
+La simetría deja dos familias iguales y una casi sin masa; las masas reales piden mover el tamaño del toro y nada lo fija.
+Los tamaños de los acoplos se calcularon con funciones exactas. En el punto más simétrico salen en proporción (2, −1, −1). Para una jerarquía como la medida hay que alejarse a un toro grande, y los mecanismos simples empujan hacia otro sitio.
+
+@leechnosusy|leechquiral|class|A|C|Variante de Leech sin supersimetría|63 clases; 21 consistentes; 11 sin taquión|18 dic|PROGRESS.md; R1380-R1385
+Hay 11 sin taquiones, pero la energía empuja al toro a crecer y no lo fija.
+Un taquión es una partícula que señala que el punto no es estable. Se quitó la supersimetría (la simetría que da una compañera a cada partícula) con un segundo giro. Quedan más bosones que fermiones sin masa y no hay mínimo.
+
+@leechz6z2|leech|model|X|C|Leech dividida además por un Z2 a la izquierda||18 dic|notes/front-b-34.md; R1740-R1743
+Consistente y quiral, pero da 27 = 3 × 9 tripletes: demasiados y sin forma de familia. Descartado por cálculo.
+Fue el primer cociente por dos giros independientes en esta línea. Se quería que el sector de 1/3 diera los antiquarks. Lo da quiral, pero el recuento no encaja con familias del Modelo Estándar y la línea se cerró.
+
+@leechcolor|leech|condition|X|M|Los tres puntos fijos como los tres colores||18 dic|notes/front-b-32.md; R1700-R1727
+Descartado por una regla de los sectores, con una hipótesis comprobada por código: así no puede haber antiquarks de la quiralidad correcta en ningún punto.
+En lugar de familias, los tres puntos fijos podían ser los colores. Sale una fuerza SU(3) consistente, con 27 tripletes. Pero todos los estados que harían de antiquark salen por parejas o faltan. Es una regla de los sectores, no un fallo de un modelo concreto.
+
+@a124|niemeier|class|A|M|Red A₁²⁴||7–18 dic|notes/niemeier-a1-z6ii.md; notes/z6ii-flat-directions.md; notes/front-b-37.md; R1842; R2000
+Da leptones, no quarks: la red solo tiene fuerzas de tipo SU(2).
+Es la red cuyos bloques son 24 copias de SU(2). Tiene la misma simetría M24 que la de Leech, así que la permutación 6A actúa igual. Al tener solo SU(2) no puede dar el color.
+
+@a124lep|a124|vacuum|A|C|Vacío SU(2) × U(1) con 24 dobletes|39 de 40 direcciones planas|7–8 dic|notes/z6ii-flat-directions.md; PROGRESS.md
+Primer vacío quiral y supersimétrico del proyecto, pero sin color ni quarks.
+Es un sector parecido al de los leptones: 24 dobletes de hipercarga −1/2 y 21 singletes de carga +1, con todas las cargas enteras. Una simetría oculta protege 39 de las 40 direcciones. Los 16 modelos de esta clase son en realidad el mismo.
+
+@a124m24|a124|model|R|C|Modelo de M24 con SU(2) × SU(2)||18 dic|notes/front-b-37.md; notes/front-b-40.md; R1842-R1843; R2000-R2003
+Da la mitad leptónica de una familia de gran unificación, sin cargas raras y sin color.
+Las familias están en los tres puntos fijos y sienten una fuerza no abeliana. Sale sen²θ_W = 3/8 (la proporción entre fuerzas de la gran unificación) sin imponerla. Falta la mitad de los quarks, y se demostró que con este patrón caben como mucho dos fuerzas no abelianas a la vez.
+
+@a212|niemeier|class|A|C|Red A₂¹²||8 dic; 18 dic|notes/niemeier-a2-z6ii.md; R2225-R2226
+Tiene SU(3), pero los modelos calculados no dan quarks quirales con ese color.
+Son doce copias de la red de SU(3) pegadas con el código de Golay ternario (un código corrector de errores muy simétrico). Con la primera simetría sale SU(3)³ sin quiralidad. Con otra sale materia quiral que no siente el SU(3). Una versión con SU(3) de nivel 6 no tiene ninguna clase quiral. No todos los casos se miraron.
+
+@a83|niemeier|class|A|M|Red A₈³||13–15 dic|notes/niemeier-a8.md; PROGRESS.md; R002-R008; R016; R025-R055
+Su mejor modelo cae por cargas eléctricas fraccionarias; los modelos rígidos de la misma red dan dos familias o quedan sin hipercarga.
+Tres copias de la red de SU(9). Aquí se construyó el modelo de una familia y, después, los primeros modelos sin radios libres.
+
+@a83uno|a83|model|X|C|A₈³ con una familia (k_Y = 5/3)|238 pesos; 134 fraccionarios|13–14 dic|notes/a8-charge-quantisation.md; notes/a8-colour-dynamics.md; R002-R008
+Descartado por cálculo: tiene partículas ligeras de carga 1/6, 1/3 y 1/2 que ningún vacío puede quitar.
+Tenía una familia neta y un vacío que aguantaba la fuerza fuerte. Pero 134 de sus estados sin color llevan carga eléctrica fraccionaria, que nunca se ha visto. Incluso encendiendo los 75 campos neutros quedan 4 sin masa. Cargas enteras exigirían k_Y ≥ 17/3 (k_Y mide cuánto pesa la hipercarga frente a las otras fuerzas).
+
+@a83rig|a83|class|A|C|Modelos rígidos de A₈³ (sin radios libres)|403 desplazamientos; 144 quirales en 6 clases|14–15 dic|notes/d4-rigidity.md; R016; R025-R066
+Demostraron que se puede ser rígido y quiral; los que dan tres familias se quedan sin hipercarga.
+Un modelo rígido no tiene tamaños libres que ajustar. De seis clases quirales, la V da siempre dos familias y las VI y VII pueden dar tres. Ninguna de las tres familias llegó al Modelo Estándar.
+
+@a83v|a83rig|class|X|C|Clase V: dos familias|7 y 4 campos encendidos|14 dic|notes/class-v-bound.md; R025; R029; R036; R045
+Descartada por cálculo: el número de familias es siempre 2, y vemos 3.
+Tiene un vacío con SU(5) y otro con exactamente dos familias del Modelo Estándar. El número de familias es un índice, no cambia al mover el vacío, así que nunca serán tres.
+
+@a83vi|a83rig|class|X|C|Clase VI, con el color en SU(7)|48 maneras = 24 subgrupos|15 dic|notes/rigid-vi-three-families.md; R055; R066
+Tres familias, pero ninguna hipercarga posible. Descartada por cálculo.
+Hay 48 maneras de colocar tres familias, que se reducen a 24. Diez pueden dejar SU(3) × SU(2). En ninguna existe la carga que distingue quarks de leptones como en la naturaleza. Repartir el color entre varios bloques tampoco lo arregla.
+
+@a83vii|a83rig|class|A|C|Clase VII: primer vacío de tres familias||15 dic|PROGRESS.md; R048; R100
+Exactamente tres familias, pero no es el Modelo Estándar; 20 de los 24 casos posibles están cerrados.
+Existe un vacío con las cargas equilibradas y tres familias. Al buscar la hipercarga en toda la red original, 20 de 24 casos quedaron cerrados con aritmética exacta. Dos (A5 y A6) quedaron abiertos por tamaño.
+
+@census|niemeier|class|R|C|Censo de modelos rígidos con líneas de Wilson|4411 modelos; 4348 quirales; 1592 con tres familias|15–16 dic|notes/rigid-lattice-census.md; notes/rigid-wilson-lines.md; R069; R073
+Hay 1592 con tres familias, pero sus hipercargas no dan bien las fuerzas medidas.
+Una línea de Wilson es un giro extra al dar la vuelta por la parte interna; equivale a cambiar de red. El censo de fondos es completo: 382, de los que 381 están en redes con raíces y uno en Leech. De los 1592 con tres familias se estudiaron a fondo unos pocos, los de los nodos hijos.
+
+@wl12|census|model|A|C|Modelo 12 (red A8 A5 A3 A2 A1²)|18 campos encendidos|15 dic|notes/rigid-wl-sm-vacua.md; R071; R072
+Primer vacío rígido con exactamente el grupo del Modelo Estándar; quedan dos términos que lo empujan.
+Tiene tres familias, un SU(3) oculto y las cargas equilibradas. La lista de términos peligrosos es exacta a todos los órdenes y se redujo a dos. La proporción de fuerzas no encaja con la medida.
+
+@wl14|census|model|A|C|Modelo 14, con k_Y = 17/3|18 campos encendidos|15–16 dic|notes/rigid-wl-other-models.md; R160
+El más limpio de ese grupo: cargas enteras y sin sector oculto. Las fuerzas no encajan.
+Tres familias y exactamente el grupo del Modelo Estándar. Los primeros términos que lo empujan son de cinco campos. Pero en la escala de la cuerda da sen²θ_W = 3/20, muy lejos del valor que hace falta.
+
+@wl10|census|model|X|C|Modelo 10||16 dic|notes/rigid-wl-other-models.md; R161
+Descartado por cálculo, con un certificado exacto: se queda siempre en SU(5).
+SU(5) es una fuerza de gran unificación que reúne el color y la débil. Hay un certificado aritmético de que ningún equilibrio de cargas la rompe, para ninguna hipercarga.
+
+@a5d423|census|model|A|C|A₅⁴D₄ número 23|138 812 combinaciones; 68 sin términos peligrosos|15 dic|notes/rigid-a5d4-23.md; R074-R078
+Tres familias y ninguna carga fraccionaria, pero le sobra una fuerza SU(3) que no se rompe.
+Fue el favorito del 15 de diciembre. Hay 68 vacíos que ningún término empuja, a ningún orden, si la lista de reglas usada es completa. La proporción k_Y = 7/3 tampoco es la buena.
+
+@a54d4|niemeier|class|A|M|Red A₅⁴D₄ con 6A: los modelos A, B, C y D|3 modelos consistentes en el plano recto|17–18 dic|notes/front-a-4.md; notes/front-a-5.md; R1130-R1193
+Aquí salió el primer modelo con exactamente tres familias y sin exóticos quirales, y también su final.
+Es la red relacionada con el número 6 en una clasificación llamada «umbral». Con el plano recto aparece el grupo del Modelo Estándar pero sin quarks. Con el plano diagonal aparece el modelo B.
+
+@modelob|a54d4|model|A|C|Modelo B: 3 + 2 + 1 dentro de SU(6)|384 210 uniones; 6 planas a todo orden|17–18 dic|notes/front-a-5.md; notes/front-a-8.md; notes/front-a-13.md; R1140-R1193
+Se apartó al fallar la prueba decisiva: la misma simetría que sostiene el vacío deja partículas pesadas sin masa.
+Color, fuerza débil e hipercarga caben en un solo bloque. Tiene tres familias y un acoplo fuerte para el top. Con k_Y = 25/3 o 3 las fuerzas no encajan a ninguna escala. La búsqueda fue por muestreo, así que no es una imposibilidad demostrada.
+
+@modelob253|modelob|condition|X|C|Hipercarga con k_Y = 25/3||17 dic|notes/front-a-6.md; R1150-R1153
+Descartada por cálculo: las fuerzas no encajan. Otra lectura con k_Y = 3 mejora, pero tampoco basta.
+La hipercarga se puede leer de más de una manera. Si respeta una fuerza oculta, 25/3 es obligado. Rompiéndola se baja a 3. Más tarde se vio que contando todas las partículas extra, 3 no encaja entre 2 TeV y 10¹⁵ GeV.
+
+@d46|niemeier|class|A|M|Red D₄⁶, «Leech con raíces»|15 552 desplazamientos y 12 planos|17–18 dic|notes/front-a-7.md; notes/front-a-9.md; notes/front-b-39.md; R1501; R1511; R1980
+Conserva las tres copias, pero o no hay color o las familias salen incompletas.
+Se comporta como la de Leech y además tiene fuerzas. En el barrido completo con tres puntos fijos no hay color visible que las familias sientan. Con otra elección cada familia es un doblete de quarks más tripletes, sin los antiquarks.
+
+@e64|hetero|family|V|M|Red E₆⁴|27 combinaciones de giros|9–24 dic|notes/niemeier-e6-z6ii.md; notes/e6-transposition-331.md
+De ella salen, girando o intercambiando bloques, los modelos más avanzados del proyecto.
+Son cuatro copias de E6, un grupo que contiene tres SU(3), pegadas con el tetracódigo (un código de cuatro cifras). Aquí están los modelos de nivel 1; los que intercambian dos bloques tienen su propia rama.
+
+@e6trin|e64|model|X|C|SU(3)³ visible × SU(3)³ oculto|80 desplazamientos|9–10 dic|notes/niemeier-e6-z6ii.md; PROGRESS.md
+Al fundir las fuerzas visibles y ocultas todo se empareja y se pierde la quiralidad. Descartado por cálculo.
+Fue el primer modelo con materia quiral con color. El «9» de sus tripletes eran 3 colores ocultos por 3 fuerzas ocultas. Se probaron las 6 maneras de unir cada fuerza con una oculta: en todas cada partícula queda con su antipartícula.
+
+@e6lr|e64|model|A|C|Izquierda-derecha de orden 6: una familia|147 hipercargas; 2 buenas|10 dic|notes/niemeier-e6-z6ii.md; PROGRESS.md
+Una familia exacta del Modelo Estándar con k_Y = 5/3, pero el vacío rompe el color o la fuerza débil.
+Fue la primera familia completa del proyecto. Pasa el filtro de cargas. Falla porque una U(1) anómala obliga a encender campos que rompen el Modelo Estándar. Es propiedad del giro, no de una elección mala.
+
+@e6v|e64|model|X|C|Elemento V de E₆⁴||10 dic|notes/niemeier-e6-z6ii.md; PROGRESS.md
+Tiene una familia de quarks «en espejo» y ninguna hipercarga funciona. Descartado por cálculo.
+De las 27 formas de combinar giros solo dos, IV y V, dejan sitio al espacio-tiempo. En V no hay ninguna carga que dé los números de los quarks y leptones.
+
+@e6f4|e64|model|A|C|F₄ con dos bloques intercambiados (S1 y S2)||10 dic|notes/niemeier-e6-z6ii.md; PROGRESS.md
+Quiral y sin anomalías, pero sin familias del Modelo Estándar; fue la semilla de la rama de bloques intercambiados.
+Intercambiar dos copias de E6 y reflejar otra deja el grupo F4, que se rompe a dos SU(3), uno de nivel 2. El nivel mide cuántas copias de una fuerza se han fundido en una.
+
+@e6copias|e64|class|A|M|Línea de Astra: desplazamientos IV² e IV³|389 puntos; luego 16 172; 1098 pares de tres familias|14–17 dic|notes/hidden-neutral-scan.md; notes/astra-line13.md; notes/astra-line19.md; R080-R118; R225-R248; R530
+Muchos puntos con tres familias; ninguno da a la vez cargas físicas y las fuerzas medidas.
+Se siguió la línea de otro modelo del equipo: dejar una copia de E6 intacta y desplazar las otras. Aparecen 276 puntos con la hipercarga correcta. Los de k_Y = 5/3 resultan ser todos el mismo modelo, P2.
+
+@p2|e6copias|model|A|C|P2, con k_Y = 5/3|48 puntos que son uno; vacío estable hasta 8 campos|16 dic|notes/astra-line10.md; notes/astra-line11.md; notes/astra-line12.md; R118-R119; R200; R225-R241
+Tiene un vacío con el contenido buscado, pero las fuerzas no se unen y nada las corrige.
+Todas las partículas de carga fraccionaria pueden ganar masa. Con las partículas compañeras a 1 TeV sale α_s = 0,235 (se mide 0,118). Las correcciones de cuerda son iguales para color y débil, así que no lo arreglan.
+
+@r474|e6copias|model|X|M|R474, con k_Y = 2|1098 pares; 135 con k_Y = 2|16–17 dic|notes/astra-line20.md; notes/core-33.md; notes/core-34.md; R474; R570; R650-R663
+Descartado con condiciones: sus partículas de carga ±1/2 solo ganan masa con campos tan grandes que el cálculo deja de valer.
+Fue el mínimo de k_Y en esa clase; una cota anterior de 3 era un efecto de la búsqueda. Dar masa a las 41 parejas de carga fraccionaria cuesta 154 inserciones de campos. El descarte supone vacíos por debajo de la escala de la cuerda.
+
+@r374|e6copias|class|X|C|Suelo k_Y ≥ 2 de la clase de Astra|1098 pares, todos|16–17 dic|notes/astra-line19.md; R530-R532; R640
+En toda la clase k_Y nunca baja de 2, o de 37/15 con cargas físicas; hacen falta entre 1,26 y 1,7.
+Comprobado con aritmética exacta en los 1098 pares. Deja fuera la clase entera si las fuerzas tienen que encajar de forma sencilla.
+
+@bigE|niemeier|class|A|M|Redes con bloques E7, E8 y D|unos 13 modelos exactos|18 dic|notes/front-a-15.md; notes/front-a-20.md; notes/front-a-23.md; R1530-R1555; R1820-R1904; R2060
+Dan exactamente tres familias, pero la hipercarga sale demasiado cara o la gran unificación no se rompe.
+A nivel 1 hay un dilema demostrado: o k_Y = 5/3 y SU(5) queda sin romper, o cargas enteras y k_Y ≥ 17/3, que no da las fuerzas medidas.
+
+@e83a|bigE|model|X|M|E₈³(a), trinificación y lectura SU(6)|9 hipercargas: 11/3, 17/3 y 35/3|18 dic|notes/front-a-16.md; notes/front-a-18.md; R1550-R1555; R1820-R1825; R1860
+Exactamente tres familias, pero la SU(3) débil no se puede romper y k_Y ≥ 11/3. Descartado por cálculo y argumento.
+Las dos lecturas son el mismo modelo. En una, la fuerza débil vive en una SU(3) que nada rompe. En la otra, falta la partícula que rompería SU(5).
+
+@e83b|bigE|model|X|C|E₈³(b)||18 dic|notes/front-a-20.md; R1902-R1904
+Descartado por cálculo: muere en la ruptura de la gran unificación.
+El filtro comprueba cuatro condiciones a la vez y este modelo no pasa la de llegar al Modelo Estándar.
+
+@so10n|bigE|model|X|C|Modelos SO(10) y SU(9) de nivel 1||18 dic|notes/front-a-20.md; R1902-R1904
+Descartados por cálculo: tampoco se rompen al Modelo Estándar.
+SO(10) y SU(9) son grupos mayores que contienen el Modelo Estándar. A nivel 1 no traen la partícula (el adjunto) que hace falta para romperlos.
+
+@e627|bigE|model|X|C|E₆ con 3 × 27 exactos||18 dic|notes/front-a-17.md; notes/front-a-20.md; R1902-R1904
+Tres familias de gran unificación exactas, pero sin forma de romper E₆. Descartado por cálculo.
+El 27 es la familia completa de E₆. Que salgan exactamente tres es bonito; el filtro de ruptura muestra que se queda sin llegar a quarks y leptones separados.
+
+@d10e7|bigE|model|A|C|D₁₀E₇²(a), con k_Y = 17/3||18 dic|notes/front-a-20.md; notes/front-a-26.md; R1900; R2160-R2163
+El único del grupo que se rompe bien, pero sus fuerzas no encajan.
+Pasa las cuatro condiciones del filtro de ruptura. Con k_Y = 17/3 la proporción de fuerzas queda lejos. Con 14/3 aparecen cargas 1/2 ligadas a una fuerza oculta que no las encierra.
+
+@modelb2|bigE|model|X|C|MODEL_B exacto, con k_Y = 17/3||18 dic|notes/front-a-23.md; R2062-R2063
+Tres familias y cargas enteras, pero sen²θ_W saldría 0,114 y se mide 0,231. Descartado por cálculo.
+Tiene exactamente el Modelo Estándar, sin partículas quirales de más. Falla solo en la proporción entre fuerzas, que es justo lo que predice la regla de nivel 1.
+
+@d1212|bigE|model|X|C|Plano con D₁ = 12 y SO(7)||18 dic|notes/front-b-46.md; R2280-R2281
+No caben color y fuerza débil juntos en SO(7): no hay quarks. Descartado por cálculo.
+Era la última pista para tener antiquarks con una fuerza de nivel 6. Ningún estado siente a la vez los dos factores del grupo.
+
+@wlz3|bigE|class|A|C|SU(6) rota con una línea de Wilson de orden 3|54 clases|18 dic|notes/front-a-21.md; R1920-R1923
+Llega exactamente al Modelo Estándar con k_Y = 5/3, al precio de cargas fraccionarias.
+A nivel 1 las dos cosas van juntas: si k_Y = 5/3 y SU(5) está rota, hay partículas de carga fraccionaria. Es un caso particular de una regla demostrada.
+
+@reglaky1|bigE|condition|S|D|Regla de nivel 1: k_Y es 5/3 más un múltiplo de 4||17–18 dic|notes/core-37.md; notes/front-a-23.md; R720; R2060
+Demostrada: con cargas enteras, k_Y = 5/3 solo es posible dentro de un SU(5) sin romper.
+Vale si color y fuerza débil tienen nivel 1. Los valores permitidos son 5/3, 17/3, 29/3 y así. Las piezas aritméticas están en Lean. Es la razón de fondo para pasar a modelos de nivel 2.
+
+@niveles|bigE|condition|S|M|Mapa de niveles: qué k_Y cabe a cada nivel||18 dic|notes/front-a-27.md; notes/front-a-28.md; R2140-R2183; R2220
+A nivel 2 el valor bueno, k_Y = 10/3, ya no obliga a SU(5).
+Cuando dos o más copias de una fuerza se funden, el nivel sube y cambian las cuentas. A nivel 2 aparece además la partícula que rompe la gran unificación. Un matiz posterior: la cota que se escribió primero para bloques permutados no vale si están pegados por el código.
+
+@nivel3|niemeier|class|R|C|Tres bloques E₆ en ciclo, nivel 3||18 dic|notes/front-a-29.md; R2240-R2244
+Da una gran unificación SU(6) × SU(2) con tres familias y la partícula para romperla; no se siguió.
+Es el resultado más prometedor de esa línea y quedó sin continuar cuando el trabajo pasó a intercambiar dos bloques. La variante con F₄ es un callejón: color y débil no pueden tener el mismo nivel.
+
+@orden12|niemeier|class|X|C|Levantamientos de orden 12 en A₅⁴D₄||17 dic|PROGRESS.md; R1600-R1608
+Quitan el 1/6 que sobraba, pero dejan cero dobletes de quarks. Descartados por cálculo.
+Aquí 12 sigue siendo producto de 2 y 3. Todos los modelos consistentes que salen de este truco pierden los quarks izquierdos.

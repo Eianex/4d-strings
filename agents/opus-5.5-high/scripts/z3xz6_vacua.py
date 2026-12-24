@@ -112,7 +112,8 @@ def fractional(m):
     """{name: (rows, columns)} of the pairs with fractional charge, and the weak triplet."""
     t = m.t
     return {"T3": (t[1, 0, 0, -1], t[-1, 0, 0, 1]), "D0": (t[0, 0, 1, 0], t[0, 0, -1, 0]),
-            "S1": (t[0, 0, 0, 3], t[0, 0, 0, -3])}
+            "S1": (t[0, 0, 0, 3], t[0, 0, 0, -3]),
+            "W3": (t.get((0, 0, 2, 0), []), t.get((0, 0, -2, 0), []))}
 
 
 def mass_tables(mo, kmax, rule=True):
@@ -159,7 +160,7 @@ class Program:
         self.op = 2 * n
         self.oz = self.op + len(self.sup)
         self.size = self.oz + len(self.z)
-        self.rows, self.sup_f = [], {}
+        self.rows, self.sup_f, self.eqs = [], {}, []
         for b in bad:
             self.add({i: 1 for i in b}, -np.inf, len(b) - 1)
         pos = {f: i for i, f in enumerate(mo.ids.tolist())}
@@ -227,12 +228,12 @@ class Program:
                 self.add({a: 1 for a in x} | {u + i: 1, u + n + j: 1}, -np.inf, len(x) + 1)
         self.need_h = u
 
-    def cancel(self, terms):
+    def cancel(self, terms, count=False):
         """terms: {neutral field: [supports of the monomials of dW/dfield]}, W has no other terms.
         No F equation with exactly one term."""
         for sup in terms.values():
             w = []
-            for x in sup:
+            for x, _ in sup:
                 if x not in self.sup_f:
                     self.sup_f[x] = self.size
                     self.size += 1
@@ -242,7 +243,16 @@ class Program:
                     self.add({v: 1} | {a: -1 for a in x}, 1 - len(x), np.inf)
                 w.append(self.sup_f[x])
             for v in w:
-                self.add({v: 1} | {k: -1 for k in w if k != v}, -np.inf, 0)
+                if w.count(v) == 1:
+                    self.add({v: 1} | {k: -1 for k in w if k != v}, -np.inf, 0)
+            if count:
+                y = self.size
+                self.size += 1
+                self.eqs.append(y)
+                for v in w:
+                    self.add({v: 1, y: -1}, -np.inf, 0)
+        if count:                       # not more equations than free moduli of the D-flat set
+            self.add({y: 1 for y in self.eqs} | {i: -1 for i in range(self.n)}, -np.inf, -10)
 
     def ranks(self, on):
         import networkx as nx
@@ -311,8 +321,7 @@ class Even:
 
 
 def derivatives(mo, kmax):
-    """{position i: supports of the monomials of dW/dphi_i, degree of W <= kmax} (one entry for each
-    monomial; two monomials with the same support stay two)."""
+    """{position i: [(support, monomial)] of dW/dphi_i, degree of W <= kmax}."""
     out = defaultdict(list)
     for k in range(3, kmax + 1):
         for r in mo.find((), k).tolist():
@@ -320,11 +329,46 @@ def derivatives(mo, kmax):
             for i in c:
                 x = list(r)
                 x.remove(i)
-                out[i].append(frozenset(x))
+                out[i].append((frozenset(x), tuple(x)))
     return out
 
 
-def higgs(key, which=0, kw=9, km=8, mode="strict", limit=200, want=""):
+def circuit(der, on):
+    """(supports on, supports off) of a dependent set of F equations (outside A), or None. An equation with
+    two terms fixes the ratio of two monomials: dependent ratios have no solution for generic
+    coefficients. For equations with more terms: the terms of a set of k equations must span at
+    least k independent ratios."""
+    s, eq = set(on), []
+    pos = {i: k for k, i in enumerate(on)}
+    for i, sup in der.items():
+        rows = {(x, m) for x, m in sup if x <= s}
+        if i in s or not rows:
+            continue
+        v = np.zeros((len(rows), len(on)), int)
+        for r, (_, m) in enumerate(sorted(rows, key=lambda y: y[1])):
+            for a in m:
+                v[r, pos[a]] += 1
+        eq.append((v[1:] - v[0], [x for x, _ in rows], {x for x, _ in sup if not x <= s}))
+    if not eq or _rank([t[0] for t in eq]) >= len(eq) and _greedy(eq) is None:
+        return None
+    bad = _greedy(eq) or list(range(len(eq)))
+    return {x for k in bad for x in eq[k][1]}, {x for k in bad for x in eq[k][2]}
+
+
+def _rank(d):
+    return np.linalg.matrix_rank(np.vstack(d)) if d else 0
+
+
+def _greedy(eq):
+    """A minimal set of equations whose ratios have rank smaller than the number of equations."""
+    for size in range(1, min(len(eq), 5) + 1):
+        for t in itertools.combinations(range(len(eq)), size):
+            if _rank([eq[k][0] for k in t]) < size:
+                return list(t)
+    return None
+
+
+def higgs(key, which=0, kw=9, km=8, mode="strict", limit=200, want="", total=0):
     """Largest number of massive pairs with one light Higgs pair, D = 0, only hypercharge left and
     F = W = 0 (mode strict) or no F equation with one term (mode weak), W up to degree kw."""
     t0, (c, par) = time.time(), parities(key)
@@ -333,13 +377,23 @@ def higgs(key, which=0, kw=9, km=8, mode="strict", limit=200, want=""):
           e.full, round(time.time() - t0), "s", flush=True)
     strict = mode == "strict"
     p = Program(e.mo, e.bad if strict else [], e.tab, {})
-    if not strict:
-        p.cancel(derivatives(e.mo, int(kw)))
+    der = derivatives(e.mo, int(kw))
+    if mode == "weak":
+        p.cancel(der)
+    if mode == "R":                                       # W = 0 on A, F of the fields outside solvable
+        full = set()
+        for k in range(3, int(kw) + 1):
+            full.update(frozenset(r) for r in e.mo.find((), k).tolist())
+        for x in least(full):
+            p.add({i: 1 for i in x}, -np.inf, len(x) - 1)
+        p.cancel(der, True)
     p.light_higgs(e.tab["H H"])
     p.add({v: 1 for v in p.of["H H"]}, 6, 6)
     for x in filter(None, want.split(";")):
         t, n = x.split("=")
         p.add({v: 1 for v in p.of[t]}, int(n), np.inf)
+    if int(total):
+        p.add({v: 1 for t in e.tab for v in p.of[t]}, int(total), np.inf)
     print("  supports", len(p.sup), "variables", p.size, "rows", len(p.rows), flush=True)
     while True:
         msg, on, v, bound = p.solve({v: 1 for t in e.tab for v in p.of[t]}, float(limit))
@@ -348,6 +402,11 @@ def higgs(key, which=0, kw=9, km=8, mode="strict", limit=200, want=""):
               round(time.time() - t0), "s", flush=True)
         if not on:
             return e, p, None
+        if mode == "R" and (cut := circuit(der, on)):
+            print("   circuit", len(cut[0]), len(cut[1]), flush=True)
+            p.add({p.sup_f[x]: 1 for x in cut[0]} | {p.sup_f[x]: -1 for x in cut[1] - cut[0]},
+                  -np.inf, len(cut[0]) - 1)
+            continue
         q = e.mo.lab.free[e.mo.ids]
         if np.linalg.matrix_rank(q[on]) == 10:
             return e, p, on
@@ -527,7 +586,7 @@ class Characters:
         """None, or the numbers of a character that leaves a D-flat set and allows the masses."""
         light, x, w = self.light(chi, n)
         lack = {t: sum(a.values()) for t, (a, _) in light.items()}
-        if lack["Hu L"] > 1 or any(lack[t] for t in ("D d", "E e", "T3", "D0", "S1")):
+        if lack["Hu L"] > 1 or any(lack[t] for t in ("D d", "E e", "T3", "D0", "S1", "W3")):
             return None
         on = self.even(chi, n)
         f = self.flat(on)

@@ -3,7 +3,7 @@
 For each stored lattice I' (rank 14): LLL-reduced Gram matrix G and, as integers over 6 in that
 basis, reduced bases of I' itself, I'*, its 2-part D2 = {v in I'*: 2 v in I'} and its 3-part
 D3 = {v in I'*: 3 v in I'}. Only the lattice comes from the older code.
-Run: python FILE OUT.txt
+Run: python FILE OUT.txt [B]   (B: the realisation of each type from case B, where there is one)
 """
 import json
 import sys
@@ -29,6 +29,8 @@ def reduced(rows, g):
 
 with open(sys.argv[1], "w") as f:
     types = [t for t in json.loads(DATA.read_text())["invariant lattices"] if t["det"] == 768]
+    if "B" in sys.argv[2:]:
+        types = [{**t, "case A": None} for t in types if t["case B"]]
     print(len(types), file=f)
     for t in types:
         case, p, c = t["case A"] or t["case B"]

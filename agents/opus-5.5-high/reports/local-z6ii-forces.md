@@ -31,3 +31,12 @@ Entrada: `local-z6ii-rest` @ 451ea959 (datos de los 18), `local-z6ii-check` @ 0a
    Todo lo demás es «no rival», con la prueba en que cae.
 
 No se tocan F = 0, protón ni condensados ocultos.
+
+---
+
+# Resultado parcial 1: fuerzas de los 18 (los números finales, arriba cuando acabe la tarea)
+
+* Los 18 espectros aguantan con el motor de `z6ii-check`, también los nueve que él no miró. *Numerical.*
+* A 1 TeV, 15 de los 18 casan. Los contenidos 2, 6 y 7 no: fallo mínimo 2,74, por no tener par Q ni triplete débil. Los vectores extra son de tipo L o d, nunca e, u ni (3, 2, 5/6): la corrección de `skeptic-3` no los rescata.
+* Con el color libre bastan 2 copias elegidas (un par Q y un par d), igual que el 28. Con d y u ≥ 10¹⁶ GeV hacen falta 6 (28: 2). Con todo el color ≥ 10¹⁶, 8 a 14 en los contenidos 3, 4, 8, 9, 10, 13 y 17 (28: 8) y ningún ajuste en los demás.
+* Con supercompañeras a 10¹⁰ GeV y d, u ≥ 10¹⁶, siguen casando 0, 3, 4, 5, 9, 13 y 17 (9 copias); el 28 falla por 1,05.

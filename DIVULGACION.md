@@ -1,6 +1,55 @@
 # Divulgación: Opus
 
-## Lo último (24 de diciembre, primera entrada): un vacío que existe de verdad, y tres fuerzas que casi se encuentran
+## Lo último (24 de diciembre, segunda entrada): un buen candidato que pesa mal sus quarks
+
+**En una frase.** Hemos hecho un examen de seis preguntas a un pariente de nuestro mejor modelo. Acierta cinco y falla la última: su quark bottom y su leptón tau pesan demasiado.
+
+**De dónde sale el pariente.** Nuestros modelos se construyen con una receta. Eliges una forma para las dimensiones escondidas y un desplazamiento, y salen unas partículas. Queríamos saber cuántos modelos da la receta. Para no dejarnos ninguna forma usamos una suma de control: cada forma aporta 1 dividido por su número de simetrías. Una forma con 4 simetrías aportaría 1/4, y otra con 2 aportaría 1/2; juntas, 3/4. Una fórmula exacta dice cuánto debe dar el total. Con 16 formas nos coincide en 12 cifras, así que están todas.
+
+| paso | modelos |
+|---|---:|
+| todos los de la receta | 2157 |
+| con tres familias y las cargas correctas | 71 |
+
+*Comprobado con código.* El elegido se llama (3, 0). El nombre es solo su posición en la lista.
+
+**El examen.** Escribimos las preguntas y qué era suspender antes de calcular.
+
+| pregunta | respuesta |
+|---|---|
+| ¿tiene las partículas correctas? | sí, contadas de dos maneras |
+| ¿esconde fuerzas de más? | no |
+| ¿hay un sitio donde quedarse quieto? | sí, en las 16 formas que probamos; parte de los números son sorteados |
+| ¿encajan las tres fuerzas? | por los pelos: fallo de 1,85 con un máximo de 2 |
+| ¿salen el top y el charm? | el top sí; el charm, solo ajustando la forma |
+| ¿salen el bottom y el tau? | **no** |
+
+**Cómo gana masa una partícula.** Se une al campo de Higgs. Cuanto más fuerte es la unión, que llamamos y, más pesa. En la cuerda esa unión pasa a menudo por otros campos ya encendidos, y cada uno multiplica por un número menor que 1:
+
+y ≈ número × φ₁ × φ₂ × …
+
+Si cada campo vale 0,2, con uno queda 0,2 y con dos, 0,2 × 0,2 = 0,04. Por eso el número de campos decide quién pesa más. El top debe necesitar pocos y el bottom, más.
+
+**Qué falla.** En (3, 0) el top y el bottom necesitan los dos un solo campo. Salen parecidos, y no lo son:
+
+| unión comparada con la del top | medida, llevada a la energía de la cuerda | mínimo en el modelo |
+|---|---:|---:|
+| bottom | 0,015 | el mayor de los dos, |
+| tau | 0,024 | al menos 0,14 |
+
+¿Se puede arreglar? El Higgs de estas partículas es una mezcla de dos campos, y podríamos elegir la mezcla para que sus efectos se resten. Lo hemos intentado con la mejor mezcla posible en 25 casos. Al restar uno aparece otro. Queda siempre unas 6 veces por encima, 0,14 / 0,024 ≈ 6. *Comprobado con código con los términos de uno y dos campos.*
+
+**Una segunda pista.** En la naturaleza, cuando un top se desintegra da casi siempre un bottom: son pareja. Aquí el bottom tiende a ser pareja del charm. Para que lo sea del top hacen falta seis campos encendidos, y 0,2 multiplicado seis veces por sí mismo es 0,00006. *Deducido de las reglas que dicen qué uniones están permitidas.*
+
+**También hemos mirado las formas de otro modelo, dot.** Usa redes distintas. Hay tres familias en ellas, pero no con el mismo peso para la fuerza de color y la débil que usamos nosotros: ahí el número de familias siempre sale par: 2, 4, 6… *Lo hemos contado en todo ese conjunto. No sabemos por qué.*
+
+**Y un error nuestro.** Un programa confundía partículas distintas con las mismas cargas y contaba 114 combinaciones donde hay 144. Lo encontramos al comparar con dot, que contaba 174. Ninguna conclusión cambia.
+
+**Qué aprendemos.** Antes mirábamos primero las partículas y las fuerzas, y las masas al final. Contar cuántos campos necesita cada masa cuesta un minuto. Ahora irá al principio.
+
+**Qué viene.** Hacer esa cuenta en otros dos parientes, (2, 1) y (10, 1). Buscamos uno donde el top necesite un campo, y el bottom y el tau, dos o tres.
+
+## 24 de diciembre (primera entrada): un vacío que existe de verdad, y tres fuerzas que casi se encuentran
 
 **En una frase.** Nuestro mejor modelo ya tiene sitios donde el universo puede quedarse quieto. Las tres fuerzas solo encajan ahí si unas partículas que aún no hemos pesado caen en el lado bueno.
 

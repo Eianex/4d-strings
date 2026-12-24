@@ -1,5 +1,7 @@
 # Los hermanos Z₃ × Z₆ de A fila 6: ¿hay un modelo mejor?
 
+> **Nota de integración, 24 de diciembre de 2026.** (1) La prueba 5 da **una masa libre a todas las copias de un tipo** a la vez. En A6 (0, 0) eso no es compatible con el conjunto de 55 vevs: cinco de los siete tripletes de color fraccionarios tienen ahí masa cúbica, y con los otros dos solos el fallo es 1,14 (R6309). (2) Los órdenes usan nueve raíces por plano; la regla exacta tiene tres. Con ella los pares eᶜ de A8 tienen rango 4 de 6 hasta orden 6 (R6623). A6 (1, 2) no se ha repetido con la regla exacta. (3) A8 cae por el charm (R6621, R6624).
+
 `opus-5.5-high`, tarea z3xz6-siblings, 2026-12-24. Partida: `local-z3xz6` @ fb2721fb y `local-z3xz6-check` @ 082affab.
 Datos: [z3xz6_siblings.json](../data/z3xz6_siblings.json) (tabla) y [z3xz6_sib_fields.json](../data/z3xz6_sib_fields.json) (campos).
 Todo `numerical` salvo que se diga otra cosa.

@@ -1907,3 +1907,168 @@ def test_r6470_r6504_z3xz6():
     assert [by(a, n, 2) for n in fractional] == [5, 10, 23]
     assert by(a, "(0, 0, 2, 0)", 6) == 0 and by(a, "(0, 0, 2, 0)", 7) == 1
     assert "No D-flat direction" in c["B10 warning"]
+
+
+def _lines(name):
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    return [json.loads(x) for x in (root / name).read_text().splitlines() if x.strip()]
+
+
+def test_r6280_r6286_z6i_stability():
+    """The 45 spectra fall along a neutral free direction: five computed, forty estimated."""
+    free = _stored("e6_z6i_free")
+    assert len(free) == 198 and all(r["free"] for v in free.values() for r in v)
+    s = _stored("e6_z6i_stability")
+    computed = {k.split()[0] for k in s["masses"]}
+    assert {"3", "Y103", "Y169", "Y172", "Y177"} <= computed  # 3 is the SU(4)_2 model, row 13
+    past = {k: v["readings"] for k, v in s["slopes"].items() if v["pass"]}
+    assert len(past) == 45 and all(r[0]["slope"] < 0 for r in past.values())
+    assert [k for k, r in past.items() if r[0]["slope, errors against"] > 0] == ["13"]
+    for row, slope in (("169", -51.0), ("172", -9.2), ("103", -7.6)):
+        r = past[row][0]
+        assert abs(r["slope"] - slope) < .05 and {x[-1] for x in r["direction"]} == {.6}
+
+
+def test_r6217_r6221_siblings_proton():
+    """Proton bound, the number of vevs it asks for, and the counts of the 23 contents."""
+    _program()
+    import e6_siblings_proton as sp
+    d = _stored("e6_siblings_proton")
+    assert '"infeasible"' in json.dumps(d)
+    forced = d["forced U(1) (e6_siblings_proton.py forced)"]
+    assert len(forced) == 14 and all(abs(v["trace of the U(1)"]) < 1e-9 for v in forced.values())
+    other = d["D-flat symmetries, first test failed (prototype run)"]
+    stable = {k: sum(o.get("stable proton", 0) for o in v.values()) for k, v in other.items()}
+    assert sorted(stable.values()) == [0, 0, 0, 6, 6, 6, 80, 80, 80]
+    product = sp.bounds(1e10)[0]
+    assert 2.5e-12 < product < 3.5e-12 and sp.orders(product, .2) == 17
+
+
+def test_r6306_r6309_skeptic():
+    """The k_P rule on the whole class of det 768: no exception outside SU(5)."""
+    d = _stored("skeptic_kp")
+    assert len(d["lattices"]) == 25 and sum(x["classes"] for x in d["lattices"]) == 29028
+    good = bad = 0
+    for x in d["lattices"]:
+        for key, readings, *_ in x["rows"]:
+            outside, clean, n, k, kp = key.split(",")
+            if outside == "1" and clean == "1" and int(kp) % 2 == 0:
+                assert int(k) % 2 == 0
+                ok = (int(n) - int(k) // 2) % 2 == 0
+                good, bad = good + ok * readings, bad + (not ok) * readings
+    assert (good, bad) == (64917, 0)
+
+
+def test_r6400_r6405_orbit0_forces():
+    """One common mass misses the couplings of orbit 0, and its supports give octets no mass."""
+    f = _stored("e6_orbit0_forces")
+    miss, x, _ = f["one mass, M_susy 2e+03"]
+    assert abs(miss - 1.62) < .01 and abs((4 * 3.14159265 / x)**.5 - 4.0) < .01
+    assert f["g_s <= 2"][0] > 3.3 and f["control"] == [139, 624]
+    e = _stored("e6_orbit0_extra_masses")
+    supports = [v for k, v in e.items() if k.startswith("rank")]
+    assert len(supports) == 10
+    for v in supports:
+        assert all(v[k][0] == {} for k in ("octets", "triplets", "e pairs"))
+    assert e["search I"][0] == e["search II"][0] == "infeasible"
+
+
+def test_r6520_r6593_a2cubed():
+    """The 78 models by the independent program; contents 28 and 2; D-flat points."""
+    c = _lines("a2cubed_check.jsonl")
+    assert len(c) == 78 and all(x["confirmed"] for x in c)
+    same = "difference with the author's index, all charges"
+    factor = 0
+    for x in c:
+        m = [y for y in x["models"] if y["passes"] and y.get(same) == 0]
+        assert m, x["row"]
+        y = m[0]
+        # the overall sign of the chirality is a convention
+        assert set(y["net"].values()) in ({3}, {-3}) and y["tachyons"] == 0 and y["N"] == "1"
+        assert y["electric charges integral"] and y["massive states integral"]
+        assert y["anomalies"]["Green-Schwarz"] and abs(y["levels"][2] - 10 / 3) < 1e-5
+        factor += y["Standard Model a factor of the group"]
+    assert factor == 34
+    n = _stored("a2cubed_check_fields")["content 28"]["count (l1, l2, 2T, 6Y)"]
+    assert (n["(0, 1, 1, 1)"], n["(1, 0, 0, -4)"], n.get("(1, 0, 1, -1)"), n.get("(0, 1, 0, 4)")) \
+        == (3, 3, None, None)
+    assert (n["(0, 0, 1, -3)"], n["(0, 0, 1, 3)"], n["(0, 0, 0, 6)"], n["(0, 0, 0, -6)"]) \
+        == (12, 9, 10, 7)
+    flat = _lines("a2cubed_check_flat.jsonl")
+    exact = {x["row"] for x in flat if x["D-flat"] and x["unbroken (rank, roots)"] == [4, 8]}
+    assert len({x["row"] for x in flat}) == 77 and len(exact) == 75
+    assert min(x["vevs"] for x in flat if x["row"] == 2) == 8
+    top = _stored("a2cubed")["cubic top and forces, all contents"]
+    assert len(top) == 71 and sum(x["one heavy"] for x in top) == 41
+    by = {x["content row"]: x for x in top}
+    assert by[28]["miss C"] < .1 and by[2]["miss C"] > 2.8 and by[7]["allowed couplings"] == 0
+
+
+def test_r6560_r6564_cubic_couplings():
+    """No allowed cubic coupling of A row 6 vanishes, and those of the top equal g_st/sqrt(2)."""
+    d = _stored("z3xz6_couplings")
+    assert len(d["nine variants"]) == 9
+    for v in d["nine variants"]:
+        assert v["zero coefficients"] == v["neutral chiral fields"] == 0
+        assert set(v["|C| of monomials"]) <= {"0.707107", "1.0"}
+    assert [d[k]["monomials"] for k in ("variant 0 0", "variant 1 2")] == [470, 464]
+    top = [r for r in d["variant 0 0"]["couplings [role, multiplets, sectors, |C|]"]
+           if r[0].startswith("top")]
+    assert len(top) == 2 and all(r[3] == [.707107] for r in top)
+    t = _stored("z3xz6_top_mass")["minimal"]
+    tan = [x["tan beta with r = 1"] for x in t]
+    assert 1.5 < min(tan) and max(tan) < 2.25
+    assert all(x["r = needed / g"][b] < 1 for x in t for b in ("3", "10", "50"))
+
+
+def test_r6570_r6576_z3xz6_siblings():
+    """The four survivors, their extra pairs and what a light weak triplet costs."""
+    d = _stored("z3xz6_siblings")
+    alive = {tuple(r["model"]): r for r in d["rows"] if r["fails"] is None}
+    assert {k[0] for k in alive} == {"A6", "A8", "A29", "A45"}  # A29 and A45 look like A8
+    assert {k: alive[k]["extras"] for k in (("A6", 0, 0), ("A6", 1, 2), ("A8", 2, 1),
+                                          ("A6", 1, 1))} == {
+        ("A6", 0, 0): 54, ("A6", 1, 2): 53, ("A8", 2, 1): 54, ("A6", 1, 1): 63}
+    for k in (("A6", 0, 0), ("A6", 1, 2), ("A8", 2, 1)):
+        assert abs(alive[k]["forces"]["tuned"]["0"]["miss"] - 3.48) < .01
+
+
+def test_r6610_r6615_z3xz6_dilaton():
+    """The four hidden doublets of A6 that cannot pair up make no neutral meson."""
+    from itertools import combinations
+    h = _stored("z3xz6_dilaton_hidden")
+    assert [[int(f["level"]) for f in h[k]["factors"]] for k in h] == [[1], [1], [1, 2]]
+    s = _stored("z3xz6_dilaton_scale")
+    for k in ("A6", "A6_t1_l2"):
+        y = [Fr(x) for x in s["mesons"][k]["doublets Y"]]
+        assert len(y) == 4 and all(a + b != 0 for a, b in combinations(y, 2))
+    points = s["potential"]["stationary points of V, one condensate, 1/alpha 0.6 to 30"]
+    assert set(points.values()) == {0}
+
+
+def test_r6620_r6624_a8_up_matrix():
+    """Cubic up matrix of A8: |M_ij| = |eps_ijk c_k| gives y_c >= y_t / 2 for any phases."""
+    import numpy as np
+    t = _stored("a8_couplings")["table"]
+    assert t["monomials"] == 522 and t["zero coefficients"] == t["neutral chiral fields"] == 0
+    order = np.array(_stored("a8_up_matrix")["order"])
+    cubic = [set(zip(*np.where(order[:, :, k] == 0), strict=True)) for k in (0, 1, 6)]
+    assert [len(c) for c in cubic] == [2, 2, 2] and len(set().union(*cubic)) == 6
+    rng = np.random.default_rng(1)
+    up = np.zeros((20000, 3, 3), complex)
+    for c in cubic:
+        w = rng.random(20000)
+        for i, j in c:
+            up[:, i, j] = w * np.exp(2j * np.pi * rng.random(20000))
+    y = np.linalg.svd(up, compute_uv=False)
+    assert (y[:, 1] / y[:, 0]).min() > .5
+    rank = _stored("a8_masses")["all neutral fields"]["E e"]["rank by order"]
+    assert rank["4"] == rank["6"] == 4
+
+
+def test_r6680_r6682_det192():
+    """Three N = 1 three-family models on det 192: own spectrum, then the breaking."""
+    d = _stored("det192_check_vevs")
+    assert [x["model"] for x in d] == ["26:1055", "26:1059", "25:203"]
+    assert all(x["unbroken"] == 12 and x["worst D"] < 1e-13 for x in d)

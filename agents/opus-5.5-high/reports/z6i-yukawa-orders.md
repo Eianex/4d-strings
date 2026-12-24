@@ -1,5 +1,7 @@
 # Órdenes de los Yukawas en los modelos Z6-I sin supersimetría
 
+> **Corrección del 24 de diciembre de 2026.** En la sección 6, «det 192 está contado directamente, con cero modelos de tres familias» vale para el Cartan de rango 14. Con las 22 cargas hay tres modelos N = 1 con tres familias netas exactas a niveles (2, 2, 10/3), 26:1055, 26:1059 y 25:203, comprobados con código independiente (R6680 a R6682, [`local-det192-check.md`](local-det192-check.md)). Aparte, los 45 espectros de este informe se han mirado a un lazo: el potencial baja por una dirección neutra en los 45, con masas calculadas en 5 y estimadas en 40 ([`z6i-stability.md`](z6i-stability.md)).
+
 > **Corrección del 24 de diciembre de 2026.** En las filas 10, 25, 39, 41, 46, 47, 62, 65 y 75 uno de los pares contados como d es un par de sextetos de color. El total de pares no cambia, ni qué filas pasan. Para la estabilidad, el orden nuevo está en [`z6i-forces.md`](z6i-forces.md), sección 6.
 
 

@@ -8,7 +8,8 @@ Entrada: `local-z6ii-rest` @ 451ea959 (datos de los 18), `local-z6ii-check` @ 0a
 
 **No hay ningún rival serio.** El contenido 16, el mejor candidato, no pasa el punto 3 del criterio.
 
-* Cae en el top y en el grupo oculto. Con todos los pares extra pesados y un H_u protegido siempre queda un SU(2) oculto. La segunda familia up no sale en cero (hasta 0,05 veces la primera en el mejor conjunto).
+* Cae en el top y en las fuerzas. Con todos los pares extra pesados y un H_u protegido, la segunda familia up no sale en cero (hasta 0,05 veces la primera en el mejor conjunto).
+* En esos conjuntos queda además un SU(2) oculto puro. No lo cuento como fallo, porque podría condensar. Aceptarlo no cambia el veredicto.
 * Si se pide que quede solo el Modelo Estándar, en todas las simetrías exactas miradas sobra al menos un par ligero más.
 * En fuerzas pierde: con masas naturales falla por 4,7 o más (el 28, por 3,4) y necesita 3 o 4 masas elegidas (el 28, 2).
 * El par (3, 2, −5/6) no molesta: coge masa a orden 3 y las fuerzas lo quieren pesado, en M_s.
@@ -94,6 +95,7 @@ La alternativa que deja solo el Modelo Estándar y un d ligero tiene 22 conjunto
 
 ## Desviaciones y correcciones
 
+* El SU(2) oculto que queda se informa y no se usa para rechazar, por indicación del coordinador al acabar la tarea. El criterio solo pedía decir qué queda. El 16 sigue sin pasar por b) y por las fuerzas.
 * En b) añadí los 12 sorteos, porque un solo sorteo daba 4 conjuntos buenos donde solo 2 lo son de forma estable. El umbral del criterio no se ha movido.
 * En los vectores de tipo L añadí tres pares d a su escala: el SU(3) débil sin romper los obliga a existir. La primera cuenta era demasiado optimista. Estas filas siguen siendo algo optimistas.
 * **Aviso sobre `z6ii_check_flat.py`:** su etiqueta parte en dos un multipleto oculto cuando la raíz está en el sector de x. En el contenido 3, dos conjuntos máximos de 35 vevs tienen 2 y 1 posibles términos D fuera de la diagonal. Los conjuntos pequeños no tienen ninguno, así que su conclusión no cambia.

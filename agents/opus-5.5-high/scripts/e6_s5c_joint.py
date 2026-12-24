@@ -66,7 +66,7 @@ class Vacuum(st.Vacuum):
         self.used = [i for i in self.eqs if i not in SKIP[s]]
 
     def best(self, cap, i, kahler=None, seeds=6, least=.01, window=True):
-        """kahler: coefficient of each |v|^2 in ln y_t. Returns [(ln y_t shift included), x]."""
+        """kahler: change of y_t / y_t per |v|^2. Returns [(logarithm of |s s'| x factor), x]."""
         n, at = self.n, self.at
         c = np.zeros(n) if kahler is None else np.asarray(kahler)
         a, b, d, e = at[self.s], at[40], at[10], at[27]
@@ -81,11 +81,12 @@ class Vacuum(st.Vacuum):
             return []
 
         def cost(x):
-            return -x[a] - x[b] - c @ np.exp(2 * x[:n])
+            return -x[a] - x[b] - math.log(max(1 + c @ np.exp(2 * x[:n]), .1))
 
         def grad(x):
-            return -np.eye(2 * n)[a] - np.eye(2 * n)[b] - np.r_[2 * c * np.exp(2 * x[:n]),
-                                                                np.zeros(n)]
+            f = np.exp(2 * x[:n])
+            return -np.eye(2 * n)[a] - np.eye(2 * n)[b] - np.r_[2 * c * f / max(
+                1 + c @ f, .1), np.zeros(n)]
         out = []
         for k in range(seeds):
             rng = np.random.default_rng([3, k])
@@ -332,14 +333,15 @@ def verdict(fam, row, seeds=(1, 2, 3), full=True, window=True):
         return out
     zeta, bad = metric(fam, s, on, z)
     k2 = g * g / 4
-    # ln y = ln y0 + kappa^2/2 sum x_a (1 - sum over Q, u, Hu, s, s' of zeta_a / kappa^2)
+    # y / y0 = 1 - delta / 2 = 1 + kappa^2 / 2 sum x_a (1 - sum over Q, u, Hu, s, s' of zeta_a /
+    # kappa^2); the error of the rule is delta^2 / 2
     c = k2 / 2 * (1 - np.array(list(zeta.values())).sum(0))
     best = vac.best(v, i, c, seeds=4, window=window)[0][1]
     f2 = np.exp(2 * best[:vac.n])
     a, b = vac.at[s], vac.at[40]
     ss, one = math.sqrt(f2[a] * f2[b]), k2 * f2 * np.array(list(zeta.values()))
     ps = [pairs(fam, on, best, z, q, g, cache) for q in seeds]
-    draws = []
+    draws, d = [], float(c @ f2)
     for q in ps:
         eq = six.balance(q, row["thresholds"])
         box = [y for x in st.CORNER if (y := six.balance(q, row["thresholds"], x))]
@@ -352,14 +354,14 @@ def verdict(fam, row, seeds=(1, 2, 3), full=True, window=True):
         draws.append({"m_S": both["m_S"], "g_st": both["g_st"], "misses, equal masses": [
             eq["miss 1/alpha_1"], eq["miss 1/alpha_3"]], "misses, best corner": [
                 both["miss 1/alpha_1"], both["miss 1/alpha_3"]], "lightest pairs (GeV)": sorted(
-                    y * u for y in m)[:3], "y_t, metric 1": y0, "y_t": y0 * math.exp(c @ f2)})
-    d = float(c @ f2)
+                    y * u for y in m)[:3], "y_t, metric 1": y0, "y_t": y0 * (1 + d),
+                      "error": 2 * d * d * y0})
     ratio = math.sqrt(f2[vac.at[10]] * f2[vac.at[27]]) / ss / i["t"]
     return out | {"|s s'| with the metric": ss, "supports": on, "vevs": np.sqrt(f2).tolist(),
                   "phases": best[vac.n:].tolist(), "sum |v|^2": f2.sum(), "zeta/kappa^2": zeta,
                   "closure of zeta": bad, "sum zeta |v|^2": dict(
                       zip(zeta, one.sum(1), strict=True)),
-                  "ln y_t shift": d, "worst F": max(vac.relative(best).values()),
+                  "delta": -2 * d, "worst F": max(vac.relative(best).values()),
                   "D": abs(vac.q.T @ f2 + vac.xi).max(), "epsilon": 1.41 * g * math.sqrt(f2.max()),
                   "y_b / y_t": i["b"] * ratio, "y_tau / y_t": i["tau"] * ratio,
                   "y_c / y_t": i["c"] / i["t"], "draws": draws}

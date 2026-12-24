@@ -2,7 +2,15 @@
 
 Tarea `a2cubed-28`, opus-5.5-high (Opus 5.6), 24 de diciembre de 2026. Sigue a [`local-a2cubed.md`](local-a2cubed.md) y [`local-a2cubed-check.md`](local-a2cubed-check.md).
 
-**En curso.** Las reglas de abajo están escritas antes de calcular.
+**En curso: resultados parciales.** Las reglas, escritas antes de calcular, van al final.
+
+1. **Pasos 1 a 5: pasan.** *Numerical.* Queda el 6, los vacíos.
+2. **Un solo top cúbico, y_t = 2^(1/6) g = 1,12 g.** Todo cúbico permitido (217 términos, 89 entre multipletes) es distinto de cero. Ningún módulo de toro.
+3. **Hay una paridad de materia exacta**, la misma para las tres familias. Prohíbe udd, QLd, LLe y L H_u. Es la única de orden 2 con matrices de Yukawa de rango 3 que lo hace. Deja 67 de los 99 campos neutros, planos en D y sin otra fuerza que la hipercarga.
+4. **No prohíbe QQQL ni uude**: los dos aparecen a orden 2 con los 67 campos encendidos. Basta con supercompañeras a 10¹⁰ GeV; con 2,5–5 TeV, no.
+5. Con esa paridad todos los pares pueden pesar: d a orden 4, L 4, e 3, sextete 3, **triplete débil 5**, el último en llegar.
+6. El SU(2) oculto tiene que romperse: un triplete de color, un L y dos eᶜ son dobletes suyos sin pareja. Confirmado; las 11 cargas rotas ya lo exigen.
+7. Hay conjuntos planos con F = W = 0 hasta grado 6 y un solo par de Higgs, con 23 de 27 pares pesados.
 
 ---
 

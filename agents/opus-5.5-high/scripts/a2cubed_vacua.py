@@ -78,7 +78,26 @@ class Parity:
         return out
 
 
-def main(mode="strict", kw=6, km=5, limit=100, need="", total=0):
+def deeper(e, on, kmax, done):
+    """Clauses broken by the set `on` in degrees done+1 .. kmax of W: supports of W or dW made of `on`."""
+    m, a = e.m, [e.ids[i] for i in on]
+    mo, out, terms = ao.Monomials(m, (kmax + 1) // 2, a), set(), Counter()
+    for d in range(done + 1, kmax + 1):
+        rows = [((), r) for r in mo.find((), d).tolist()]
+        rows += [((i,), r) for i, f in enumerate(e.ids) if i not in on for r in mo.find((f,), d - 1).tolist()]
+        for x, r in rows:
+            terms[d, "dW" if x else "W"] += 1
+            c = Counter(r)
+            one = [i for i, n in c.items() if n == 1]
+            # W with a linear factor: the derivative needs one field less
+            out |= {frozenset(on[k] for k in c if k != i) for i in one} if one and not x else {
+                frozenset(on[k] for k in c)}
+        if out:
+            break
+    return vc.least(out), dict(terms)
+
+
+def main(mode="strict", kw=6, km=5, limit=100, need="", total=0, deep=0):
     t0, kw, km = time.time(), int(kw), int(km)
     e = Parity(kw, km)
     mo = e.mo
@@ -97,6 +116,9 @@ def main(mode="strict", kw=6, km=5, limit=100, need="", total=0):
         p.cancel(der)
     p.light_higgs(e.tab["H H"])
     p.add({v: 1 for v in p.of["H H"]}, len(e.hu) - 1, len(e.hu) - 1)
+    if 121 in [e.m.sets()["Hu-"][i] for i in e.hu]:                    # the cubic H_u is part of the light one
+        k = [e.m.sets()["Hu-"][i] for i in e.hu].index(121)
+        p.add({p.need_h + k: 1}, 1, 1)
     for x in filter(None, need.split(";")):
         t, n = x.split("=")
         p.add({v: 1 for v in p.of[t]}, int(n), np.inf)
@@ -111,6 +133,13 @@ def main(mode="strict", kw=6, km=5, limit=100, need="", total=0):
         if not on:
             return
         rk = np.linalg.matrix_rank(q[on])
+        if rk == 11 and int(deep):
+            cut, terms = deeper(e, on, int(deep), kw)
+            print("   deeper", terms, "cuts", len(cut), flush=True)
+            for x in cut:
+                p.add({i: 1 for i in x}, -np.inf, len(x) - 1)
+            if cut:
+                continue
         if rk == 11:
             print("A (positions)", on, "\nA (fields)", [int(mo.ids[i]) for i in on])
             print("F equations with terms", {i: Counter(len(m) for x, m in t if x <= set(on)) for i, t in der.items()

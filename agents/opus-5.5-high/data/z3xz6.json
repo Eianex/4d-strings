@@ -1,0 +1,136 @@
+{
+ "right": {
+  "Z6-I": {
+   "lattice det": 3,
+   "centraliser": 72,
+   "order 3": 26,
+   "types": {
+    "3 x angles [0, 0, 1], polynomial 1^4 3^1, breaks the supercharge, new": 4,
+    "3 x angles [0, 0, 2], polynomial 1^4 3^1, breaks the supercharge, new": 4,
+    "3 x angles [0, 1, 1], polynomial 1^2 3^2, breaks the supercharge, new": 4,
+    "3 x angles [0, 2, 2], polynomial 1^2 3^2, breaks the supercharge, new": 4,
+    "3 x angles [1, 1, 1], polynomial 3^3, keeps the supercharge, power of theta": 1,
+    "3 x angles [1, 1, 2], polynomial 3^3, breaks the supercharge, new": 4,
+    "3 x angles [1, 2, 2], polynomial 3^3, breaks the supercharge, new": 4,
+    "3 x angles [2, 2, 2], polynomial 3^3, keeps the supercharge, power of theta": 1
+   },
+   "new with N >= 1": 0
+  },
+  "Z6-II": {
+   "centraliser": 36,
+   "order 3": 8,
+   "types": {
+    "polynomial 1^2 3^2, times theta^2: 1^2 3^2, times theta^-2: 1^6": 1,
+    "polynomial 1^2 3^2, times theta^2: 1^6, times theta^-2: 1^2 3^2": 1,
+    "polynomial 1^4 3^1, times theta^2: 3^3, times theta^-2: 3^3": 2,
+    "polynomial 3^3, times theta^2: 3^3, times theta^-2: 1^4 3^1": 2,
+    "polynomial 3^3, times theta^2: 1^4 3^1, times theta^-2: 3^3": 2
+   },
+   "with a fixed-point-free multiple": 6
+  },
+  "Z3": {
+   "lattice det": 3,
+   "centraliser": 648,
+   "order 3": 98,
+   "types": {
+    "3 x angles [0, 0, 1], polynomial 1^4 3^1, breaks the supercharge, new": 12,
+    "3 x angles [0, 0, 2], polynomial 1^4 3^1, breaks the supercharge, new": 12,
+    "3 x angles [0, 1, 1], polynomial 1^2 3^2, breaks the supercharge, new": 12,
+    "3 x angles [0, 1, 2], polynomial 1^2 3^2, keeps the supercharge, new": 24,
+    "3 x angles [0, 2, 2], polynomial 1^2 3^2, breaks the supercharge, new": 12,
+    "3 x angles [1, 1, 1], polynomial 3^3, keeps the supercharge, power of theta": 1,
+    "3 x angles [1, 1, 2], polynomial 3^3, breaks the supercharge, new": 12,
+    "3 x angles [1, 2, 2], polynomial 3^3, breaks the supercharge, new": 12,
+    "3 x angles [2, 2, 2], polynomial 3^3, keeps the supercharge, power of theta": 1
+   },
+   "new with N >= 1": 24
+  },
+  "planes": {
+   "theta^3 turns (rank, det)": [
+    4,
+    4
+   ],
+   "phi = (1/3, -1/3, 0) turns (rank, det)": [
+    4,
+    9
+   ]
+  },
+  "control A2^3": {
+   "lattice det": 27,
+   "centraliser": 432,
+   "order 3": 26,
+   "types": {
+    "3 x angles [0, 0, 1], polynomial 1^4 3^1, breaks the supercharge, new": 3,
+    "3 x angles [0, 0, 2], polynomial 1^4 3^1, breaks the supercharge, new": 3,
+    "3 x angles [0, 1, 1], polynomial 1^2 3^2, breaks the supercharge, new": 3,
+    "3 x angles [0, 1, 2], polynomial 1^2 3^2, keeps the supercharge, new": 6,
+    "3 x angles [0, 2, 2], polynomial 1^2 3^2, breaks the supercharge, new": 3,
+    "3 x angles [1, 1, 1], polynomial 3^3, keeps the supercharge, power of theta": 1,
+    "3 x angles [1, 1, 2], polynomial 3^3, breaks the supercharge, new": 3,
+    "3 x angles [1, 2, 2], polynomial 3^3, breaks the supercharge, new": 3,
+    "3 x angles [2, 2, 2], polynomial 3^3, keeps the supercharge, power of theta": 1
+   },
+   "new with N >= 1": 6
+  },
+  "control planes": {
+   "theta^3": [
+    4,
+    9
+   ],
+   "phi": [
+    4,
+    9
+   ]
+  },
+  "phi for Z3": [
+   [
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0
+   ],
+   [
+    1,
+    1,
+    1,
+    2,
+    1,
+    0
+   ],
+   [
+    0,
+    0,
+    -1,
+    -1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   [
+    -1,
+    0,
+    -1,
+    -1,
+    -1,
+    -1
+   ]
+  ]
+ }
+}

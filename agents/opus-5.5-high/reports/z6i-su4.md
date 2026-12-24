@@ -13,3 +13,10 @@ Modelo: fila 3 de `e6_z6i_class.json` (tipo II). «Neutro» es sin carga bajo SU
 - **Errores:** cada masa lleva el intervalo de dos cortes de integración distintos. Un signo dentro del intervalo se llama «no decidido».
 - **Paso 3** es información, no criterio. **Paso 4** solo si pasa el 2.
 - Si el tipo II falla, los pasos 0 a 2 en la fila 0 (tipo I).
+
+## Resultados parciales (se reescribirán al cerrar)
+
+- **Paso 0 pasa** (numérico): 672 estados fermiónicos, 440 escalares reales, 34 vectores (14 neutros + 20 raíces, ninguno en sectores torcidos), 0 taquiones en 12 sectores, un solo U(1) anómalo, tres familias netas. Un segundo método (`verify_z6i_su4.py`) da 0 diferencias en los 8 sectores que cubre.
+- **Paso 1 pasa** (numérico): 53 de 54 pesos neutros entran en direcciones con todos los D nulos; dejan el Modelo Estándar y un U(1) de más, que se solapa con el anómalo.
+- **Paso 2, tres grupos de ocho calculados:** hay taquiones con color, con carga eléctrica y dobletes a un lazo en el origen.
+- **Paso 3** (numérico): energía de vacío +0,01801 M_s⁴; sin mínimo del dilatón a este orden.

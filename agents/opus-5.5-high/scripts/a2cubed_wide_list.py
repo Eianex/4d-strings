@@ -40,6 +40,7 @@ def main(out, *files):
     rows = [json.loads(x) for f in files for x in open(f, encoding="utf8")]
     lost = [r["key"] for r in rows if not r["reproduced"]]
     rows = [r for r in rows if r["reproduced"]]
+    lost = sorted(set(lost) - {r["key"] for r in rows})
     for r in rows:
         f = [r["P"] <= 18, *(bool(r[k + " passes"]) for k in ("F3", "F4", "F5"))]
         r["f"] = f

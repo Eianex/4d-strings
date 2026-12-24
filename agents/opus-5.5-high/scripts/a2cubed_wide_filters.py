@@ -365,7 +365,13 @@ def index_like(sp):
 
 
 def find(lat, row, R):
-    """The engine's (order of the planes, torsion) whose net content by sector equals that of the index."""
+    """The engine's (order of the planes, torsion) whose net content by sector equals that of the index.
+
+    In the sectors without nu the index keeps the whole momentum p, not its projection on I: two momenta with one charge and
+    opposite net numbers are kept apart there and cancel in index_like. Such a surplus is accepted (after the exact matches
+    fail) only if it is one of conjugate pairs made of charges that the engine has with both chiralities in one sector, and the
+    engine's content contains the content of the index."""
+    loose = None
     want = Counter()
     for x in row["left"].split(";"):
         k, n = x.split(":")
@@ -387,7 +393,25 @@ def find(lat, row, R):
                     c[tuple(k)] += n
             if c in (want, conj):
                 return st, order, tor
-    return None, None, None
+            if loose is None and any(surplus(st, c, w) for w in (want, conj)):
+                loose = st, order, tor
+    return loose or (None, None, None)
+
+
+def surplus(st, c, want):
+    d = want - c
+    if c - want or any(d[k] != d[tuple(-x for x in k)] for k in d):
+        return False
+    both, full = Counter(), Counter()
+    for g, t in st.sp.sector_of.items():
+        inv = st.sp.sector_of.get((-g[0] % 6, -g[1] % 3), {})
+        for q, n in t.items():
+            v = np.array(q, float) / ce.U
+            k = [2 * st.lat.ip(v, x) for x in st.fr[:3]]
+            k = tuple(int(round(x)) for x in (*k, 6 * st.lat.ip(v, st.fr[3]) - 4 * k[0] - 2 * k[1] - 3 * k[2]))
+            full[k] += n
+            both[k] += min(n, inv.get(tuple(-x for x in q), 0))
+    return all(n <= both[k] for k, n in d.items()) and all(full[k] >= n for k, n in want.items())
 
 
 def test(st):
@@ -425,7 +449,8 @@ def main(case, hits, out, limit=18):
         if row["P low"] <= int(limit):
             todo.append(row)
     print(case, "contents", len(rows), "lower bound of P:", dict(sorted(dist.items())), "to test", len(todo), flush=True)
-    seen = {json.loads(x)["key"] for x in open(out, encoding="utf8")} if Path(out).exists() else set()
+    old = [json.loads(x) for x in open(out, encoding="utf8")] if Path(out).exists() else []
+    seen = {r["key"] for r in old if r["reproduced"]}
     stat, t0 = Counter(), time.time()
     for row in sorted(todo, key=lambda r: (r["P low"], r["key"])):
         if row["key"] in seen:

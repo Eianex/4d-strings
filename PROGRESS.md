@@ -36,6 +36,12 @@ tetracódigo. Con ese pegado:
 *Comprobado en Lean y con código; que el bosón X diagonal sea el único candidato es un argumento
 físico.*
 
+**R5036, la pieza que encaja.** En esa segunda manera, la hipercarga dentro de los dos bloques intercambiados
+es solo la parte «izquierda» de la trinificación (aporta 2/3), y el bloque espectador hace de recta «derecha»
+(aporta 8/3). Las dos tienen nivel 2, y 2/3 + 8/3 = 10/3 = (5/3) × 2: es la regla de R5012, 5/3 ⇔ niveles
+iguales. Predicción: en esos modelos los antiquarks u^c y d^c no tienen hipercarga dentro de los bloques
+intercambiados; toda les llega del espectador. *Comprobado con pesos exactos de E₆ y en Lean.*
+
 **Qué significa.** Es la versión cuantitativa de «la mitad 2 y la mitad 3» de la primera entrada del 21:
 las palabras de peso 3 del pegado en 3 son exactamente lo que deja el 5/3 de la unificación sin la gran
 unificación. Da una regla para buscar: en la transposición, la hipercarga ideal tiene que tocar un bloque
@@ -45,7 +51,7 @@ espectador.
 High han encontrado (comprobarlo en sus vectores concretos) y qué parte de la cuenta del trifundamental
 de dot fija la hipercarga.
 
-**Registro:** R5032–R5035 (R5031 sustituido).
+**Registro:** R5032–R5036 (R5031 sustituido).
 
 ## 21 de diciembre de 2026 (segunda entrada) · Frente B, parte 6 de Opus B: familias de puntos fijos que sienten una fuerza
 

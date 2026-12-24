@@ -197,6 +197,8 @@ def verify(row):
             for y, k in zip(np.round(x, 5) + 0., m, strict=True):
                 c[tuple(y)] += k
             print("  ", name, "(l1, l2, 2T, 6Y):", dict(sorted(mo.table({"all": c}, w)[0].items())))
+        print("   vevs of all singlet scalars: (charges, roots left with Standard Model "
+              "charge, rank left)", sc.breaking({"all": c}, r, w))
 
 
 def main(case, log, step, only=()):

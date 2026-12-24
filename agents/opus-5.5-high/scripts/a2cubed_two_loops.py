@@ -117,7 +117,7 @@ class Model:
         fix=None,
     ):
         """floors: {type: GeV}, over the variant; tie: {step: (variable, offset of ln M)}; fix: {variable: mass in GeV}; susy: True or 'nine'."""
-        self.items = items_of(content, split, susy)
+        self.items, self.xmin = items_of(content, split, susy), 1.0
         tie = tie or {}
         var = [tie.get(i[0], (i[0], 0.0)) for i in self.items]
         self.names = list(dict.fromkeys(v for v, _ in var))
@@ -135,7 +135,9 @@ class Model:
             )
             for _, sp, t, n in self.items
         ]
-        self.b, self.bb, self.gy = (np.array([e[i] for e in ev]) for i in range(3))
+        n = len(ev)
+        self.b = np.array([e[0] for e in ev]).reshape(n, 3)
+        self.bb, self.gy = (np.array([e[i] for e in ev]).reshape(n, 3, 3) for i in (1, 2))
         self.has = {
             s: np.array([s in i[1] for i in self.items])
             for s in ("gluino", "wino", "higgsino", "H2", "sQ", "su")
@@ -267,7 +269,7 @@ class Model:
             up[:, 0] = -de
             up[:, 1 : n + 1] = np.eye(n)
             ub = np.full(n, e0) - z[1:]
-            bnd = [(max(1 - z[0], -r[0]), min(40 - z[0], r[0]))]
+            bnd = [(max(self.xmin - z[0], -r[0]), min(40 - z[0], r[0]))]
             if x_fixed:
                 bnd = [(x_fixed - z[0],) * 2]
             bnd += [

@@ -9,7 +9,7 @@ import sys
 
 import numpy as np
 from a2cubed_37_model import OPS, Model
-from scipy.optimize import linprog, linear_sum_assignment
+from scipy.optimize import linear_sum_assignment, linprog
 
 
 def certificate(rows, t):

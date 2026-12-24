@@ -11,7 +11,7 @@ from collections import Counter
 from fractions import Fraction as Fr
 
 import numpy as np
-from a2cubed_37_model import D, DATA, OPS, Model, Terms, memory
+from a2cubed_37_model import DATA, OPS, D, Model, Terms, memory
 
 X = {"Q": 0, "Qb": 0, "u": 1, "ub": 2, "d": 2, "db": 1, "L": 2, "H": 2, "e": 0, "eb": 0}  # B + L - 2Y mod 3 of the light fields; H = H_u
 
@@ -271,7 +271,7 @@ def main(path, name, kmax=6, kmu=8, seed=1):
     for k in range(kmax + 1, kmu + 1):
         hit = {}
         for i in h0:
-            for j, b in enumerate(lrows):
+            for b in lrows:
                 if (chi[hrows[i]] + chi[b]) % 3 == 0:
                     z = big.find([hrows[i], b], k, [w for _, w in OPS["H L"]])
                     if z:

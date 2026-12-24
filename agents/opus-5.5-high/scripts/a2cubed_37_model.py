@@ -31,8 +31,8 @@ NAMES = {(0, 1, 1, 1): "Q", (1, 0, 1, -1): "Qb", (1, 0, 0, -4): "u", (0, 1, 0, 4
          (0, 0, 0, 6): "e", (0, 0, 0, -6): "eb", (0, 0, 2, 0): "W3", (0, 0, 0, 0): "1", (1, 1, 0, 0): "octet", (2, 0, 0, -2): "six", (0, 2, 0, 2): "sixb"}
 
 
-def memory():
-    """Peak working set in MB; stops the program above CAP."""
+def memory(cap=CAP):
+    """Peak working set in MB; stops the program above `cap`."""
     class C(ctypes.Structure):
         _fields_ = [("cb", wintypes.DWORD), ("f", wintypes.DWORD)] + [(x, ctypes.c_size_t) for x in "abcdefgh"]
     c = C()
@@ -40,7 +40,7 @@ def memory():
     k = ctypes.windll.kernel32
     k.GetCurrentProcess.restype = wintypes.HANDLE
     k.K32GetProcessMemoryInfo(wintypes.HANDLE(k.GetCurrentProcess()), ctypes.byref(c), c.cb)
-    if c.a / 2**20 > CAP:
+    if c.a / 2**20 > cap:
         sys.exit(f"stopped: {c.a / 2**20:.0f} MB")
     return round(c.a / 2**20)
 

@@ -1,7 +1,9 @@
 """Can the SU(5) of the odd-family rows of z3xz6_scan.py be broken? (task z3xz6)
 
-For each row: number of left-handed fermions with the Standard Model charges of the X boson, (3, 2) with
-charge F / 2 and its conjugate (an adjoint 24 or a larger real representation), and with the charges of the
+For each row: number of left-handed fermions with the Standard Model charges of the X boson, (3, 2)
+with
+charge F / 2 and its conjugate (an adjoint 24 or a larger real representation), and with the charges
+of the
 other states of the 24: without them no field of the model breaks SU(5) to the Standard Model.
 Run: PYTHONPATH=src;agents/opus-5.5-high/scripts python FILE LOG [families]
 """
@@ -16,7 +18,9 @@ import z3xz6_index as zx
 
 def model(r):
     d = None if not r["216 delta"] else np.array(r["216 delta"]) / 216
-    return zx.Model(r["case"], np.array(r["216 h"]) / 216, np.array(r["216 s"]) / 216, r["kappa"], d)
+    return zx.Model(
+        r["case"], np.array(r["216 h"]) / 216, np.array(r["216 s"]) / 216, r["kappa"], d
+    )
 
 
 def x_charged(m, frame):

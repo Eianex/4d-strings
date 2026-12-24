@@ -1,9 +1,13 @@
 """Families of the Z3 x Z6 orbifolds of z3xz6_index.py (task z3xz6): a seeded random sample.
 
-Rule, fixed before counting: h uniform among the shift classes without extra shift of z6i-class (cases A and
-B); a colour x weak x F frame of h (levels 2, 2; F in I, F^2 = 4, F.h integer) uniform among those of its
-untwisted roots; s uniform among the order-3 shifts integral on the frame, 3 s^2 and 6 h.s integers; torsion kappa
-uniform. If a combination of h, s is trivial on the left, a gravitino can appear: N > 1, model skipped.
+Rule, fixed before counting: h uniform among the shift classes without extra shift of z6i-class
+(cases A and
+B); a colour x weak x F frame of h (levels 2, 2; F in I, F^2 = 4, F.h integer) uniform among those
+of its
+untwisted roots; s uniform among the order-3 shifts integral on the frame, 3 s^2 and 6 h.s integers;
+torsion kappa
+uniform. If a combination of h, s is trivial on the left, a gravitino can appear: N > 1, model
+skipped.
 (The first runs, seeds 1 to 3, skipped every such model.)
 Then all the frames of the true gauge group (theta^3 vectors included) are read. Per model:
 complete families (Q = u = d = L = e and nothing else), inside or outside SU(5) (roots_in_span = 8).
@@ -30,7 +34,7 @@ def pick_s(rng, g, conds):
         ok = ~((c @ conds.T) % 3).any(1)
         c = c[ok]
         c = c[np.einsum("ni,ij,nj->n", c, g, c) % 3 == 0]
-        c = c[((c @ g) % 3).any(1)]                          # s not in I*
+        c = c[((c @ g) % 3).any(1)]  # s not in I*
         if len(c):
             return c[0]
 
@@ -54,7 +58,11 @@ def study(m, lat, fvec):
         return r, neutral, []
     free = sc.roots_in_span(r, fr) == 8
     wc = sc.weight_counts(q, n, fr)
-    return r, neutral, [(bool(f), w.tolist(), x) for f, w, x in zip(free, wc, fr, strict=True)] + [(q, n)]
+    return (
+        r,
+        neutral,
+        [(bool(f), w.tolist(), x) for f, w, x in zip(free, wc, fr, strict=True)] + [(q, n)],
+    )
 
 
 def shifts(sp, rng, delta):
@@ -133,12 +141,20 @@ def main(case, count, seed, log, *more):
             got.add(key)
             if abs(w[0]) == 3 or w[0] % 2:
                 comp = sc.components(r)
-                row = {"case": case, "216 h": np.round(216 * h).astype(int).tolist(),
-                       "216 s": np.round(216 * s).astype(int).tolist(), "kappa": kappa,
-                       "216 delta": None if delta is None else np.round(216 * delta).astype(int).tolist(),
-                       "families": abs(w[0]), "outside SU(5)": free, "neutral vectors": float(neutral),
-                       "group": " x ".join(f"{sc.label(*t[:2])}_{t[2]}" for t in comp),
-                       "frame": [np.round(y, 7).tolist() for y in f]}
+                row = {
+                    "case": case,
+                    "216 h": np.round(216 * h).astype(int).tolist(),
+                    "216 s": np.round(216 * s).astype(int).tolist(),
+                    "kappa": kappa,
+                    "216 delta": None
+                    if delta is None
+                    else np.round(216 * delta).astype(int).tolist(),
+                    "families": abs(w[0]),
+                    "outside SU(5)": free,
+                    "neutral vectors": float(neutral),
+                    "group": " x ".join(f"{sc.label(*t[:2])}_{t[2]}" for t in comp),
+                    "frame": [np.round(y, 7).tolist() for y in f],
+                }
                 with open(log, "a", encoding="utf8") as fo:
                     fo.write(json.dumps(row) + "\n")
                 if free:
@@ -151,9 +167,18 @@ def main(case, count, seed, log, *more):
 
 
 def show(stat, fam, qnet, t0):
-    print(dict(stat), "| outside SU(5):", dict(sorted(fam[True].items())), "| inside:",
-          dict(sorted(fam[False].items())), "| net Q outside, readings:",
-          dict(sorted((k[1], v) for k, v in qnet.items() if k[0])), round(time.time() - t0), "s", flush=True)
+    print(
+        dict(stat),
+        "| outside SU(5):",
+        dict(sorted(fam[True].items())),
+        "| inside:",
+        dict(sorted(fam[False].items())),
+        "| net Q outside, readings:",
+        dict(sorted((k[1], v) for k, v in qnet.items() if k[0])),
+        round(time.time() - t0),
+        "s",
+        flush=True,
+    )
 
 
 if __name__ == "__main__":

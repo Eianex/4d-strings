@@ -1,8 +1,9 @@
 """Gauge roots of the Z6-I class, also those that live in the sector of the extra shift delta.
 
-For the 46 lattices, h = 0 and COUNT random classes of h: the roots of e6_z6i_scan.unbroken (built sector
-by sector of delta) against all vectors of norm 2 of L' = N' without the plane K, taken from the
-lattice at once. E_x goes to e(x.h) E_theta(x): fixed x survive if x.h is integer, a pair if 2 x.h is.
+For the 46 lattices, h = 0 and COUNT random h: the roots of e6_z6i_scan.unbroken (built sector by
+sector of delta) against all vectors of norm 2 of L' = N' without the plane K, taken from the
+lattice at once. E_x goes to e(x.h) E_theta(x): a fixed x survives if x.h is integer, a pair if
+2 x.h is.
 Prints how many roots exist only in the sectors delta^k, k > 0.
 Run: PYTHONPATH=src;agents/opus-5.5-high/scripts python FILE COUNT [type ...]
 """
@@ -53,8 +54,9 @@ def main(count, which):
             first = np.unique(np.round(lat.x[:n0][ok[:n0]], 6) + 0., axis=0)
             extra += len(first) < len(y)
         total += bad
-        print(t, "det", lat.det, "order of delta", lat.m, "roots h = 0:", len(a[0]), "| models", len(hs),
-              "with roots only in the delta sectors", extra, "| mismatches", bad, flush=True)
+        print(t, "det", lat.det, "order of delta", lat.m, "roots h = 0:", len(a[0]),
+              "| models", len(hs), "with roots only in the delta sectors", extra,
+              "| mismatches", bad, flush=True)
     print("mismatches in all", total)
 
 

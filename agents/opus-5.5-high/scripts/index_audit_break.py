@@ -128,6 +128,23 @@ class Fields:
         return best
 
 
+def after(x, y):
+    """Net content and pairs once the broken generators have eaten their chiral multiplets:
+    massless content - adjoint of the group + adjoint of the Standard Model."""
+    a, b, w = x.co
+    sm = np.linalg.inv(x.co @ x.co.T) @ x.co                      # dual basis: Dynkin labels
+    c = np.array([[2, -1, 0], [-1, 2, 0], [1, 1, 0], [0, 0, 2]]) @ sm
+    q = np.vstack([x.q, x.roots, c, -c])
+    n = np.concatenate([x.n, -np.ones(len(x.roots)), np.ones(8)])
+    c = x.content(y, q, n)
+    bar = iy.ly.bar
+    pairs = {}
+    for t in c:
+        if t >= bar(t) and t[:3] != (0, 0, 0) or t[:3] == (0, 0, 0) and t[3] > 0:
+            pairs[str(t)] = int(c[t] if t == bar(t) else min(c[t], c.get(bar(t), 0)))
+    return iy.ly.families(iy.ly.net(c)), {k: v for k, v in sorted(pairs.items()) if v}
+
+
 def main(d, path, todo):
     rows = [json.loads(z) for z in open(path) if z.startswith('{"type')]
     for i in todo or range(len(rows)):
@@ -141,6 +158,7 @@ def main(d, path, todo):
                 f.algebra_defect()), 9), "zero weights": zero, "singlets": b.shape[1],
             "unbroken, all singlets": f.unbroken(v), "least sum D^2": float(val),
             "unbroken at D = 0": f.unbroken(w) if val < 1e-12 else None,
+            "three families, pairs after breaking": after(f.x, f.y),
             "anomalous U(1)": round(float(np.linalg.norm(f.trace)), 3)}),
             round(time.time() - t0, 1), "s", flush=True)
 

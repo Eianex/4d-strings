@@ -1,8 +1,9 @@
 """Z6-I models on the invariant lattices of det 192: spectrum with all 22 left charges.
 
-There the twist sends eight mutually orthogonal roots +-a_i of the left lattice L' to minus themselves
-and nothing else is reversed: on the left it is the pure shift V = h + sum a_i / 4. So the gauge group
-has rank 22 and level 1, and the rank-14 index of e6_z6i_index.py sees only part of the Cartan.
+There the twist sends eight mutually orthogonal roots +-a_i of the left lattice L' to minus
+themselves and nothing else is reversed: on the left it is the pure shift V = h + sum a_i / 4.
+So the gauge group has rank 22 and level 1, and the rank-14 index of e6_z6i_index.py sees only part
+of the Cartan.
 L' = N' without the plane K, L'* its projection. A charge is p = (p_I, y) with p_I in orthonormal
 coordinates of the invariant space (14) and y_i = p.a_i, p^2 = p_I^2 + y^2 / 2. All in p^2 = 2:
 
@@ -37,7 +38,7 @@ from strings4d.leech import _int_row_reduce
 
 EPS = 1e-5
 G24 = sc.G24
-M3 = {0: 1, 1: 1, 2: 0}               # left-handed in T3 by 3 phi: the only table that passes `check`
+M3 = {0: 1, 1: 1, 2: 0}  # left-handed in T3 by 3 phi: the only table that passes `check`
 TYPES = json.loads((Path(__file__).resolve().parents[1] / "data/e6_z6i_class.json").read_text())[
     "invariant lattices"]
 
@@ -152,8 +153,8 @@ class Lift:
         self.d, self.y = w @ d, whole(w @ lift[:, 14:])
         self.gd = self.d @ self.d.T
         self.di = np.linalg.pinv(self.d)
-        zz = next(x for x in low if np.abs(low @ (metric(x)) - np.round(low @ metric(x))).max() > .1)
-        self.z = zz                                                  # generator of L'* / L'
+        ip = low @ metric(low).T
+        self.z = low[np.abs(ip - np.round(ip)).max(1).argmax()]      # generator of L'* / L'
         self.cache = {}
         e = [(y,) for y in [np.zeros(8, int)]]
         ys = [y for (y,) in e]
@@ -363,7 +364,7 @@ def near(a, b):
         else:
             a["missing"] = a.get("missing", 0) + (n if max(map(abs, k)) > 1e-3 else 0)
     for k in keys:
-        if max(map(abs, k)) < 1e-3:                            # neutral in rank 14: not in the old one
+        if max(map(abs, k)) < 1e-3:                                # neutral in rank 14
             a[k] = 0
 
 

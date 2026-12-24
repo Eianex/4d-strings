@@ -46,7 +46,7 @@ class Model:
         self.rt, n = q3.roots_at(lat, h6)
         self.level1 = bool((n == 2).all())
         gb = q3.fa.gauge_bosons(spec)
-        self.info = {"engine minus count, by sector": diff, "roots": len(self.rt),
+        self.info = {"engine minus count, by sector": diff, "gauge roots": len(self.rt),
                      "level 1 only": self.level1, "N": str(q3.fa.supersymmetries(orb, spec)),
                      "tachyons": q3.fa.tachyons(orb), "neutral vectors": sum(
                          m for (c, _), m in gb[0].items() if not any(c)),
@@ -109,13 +109,19 @@ class Model:
         return out, len(z)
 
     def top(self):
-        """Weights with p_Q + p_u + p_H = 0 (every Cartan charge) by sectors: Q, u^c, H_u with
-        sectors adding up to 0 mod 6 (left-handed fields in U, T1, T2, T3). Necessary only."""
+        """Weights with p_Q + p_u + p_H = 0 (every Cartan charge) and the H-momentum rule for Q,
+        u^c, H_u. Bosons have r = (1,1,4)/6 in T1, (1,1,1)/3 in T2, (1,1,0)/2 in T3 and one unit
+        in one plane in U: planes 1, 2 if 3 p.h = 1/2, plane 3 if 3 p.h = 0. The sum has to be
+        (1,1,1): T1 T2 T3, T2 T2 T2, U3 T3 T3, or U U U with one field in each plane."""
         x = self.p @ self.sm.T
-        sec, key = np.array(self.sec), np.array(self.keys)
+        ph = np.round(6 * (self.c @ self.lat.gi @ np.array(self.h6) / 6)).astype(int) % 2
+        plane = np.where(ph == 1, 1, 3)
+        name = [f"U{plane[i]}" if s == 0 else f"T{s}" for i, s in enumerate(self.sec)]
+        good = {("T1", "T2", "T3"), ("T2",) * 3, ("T3", "T3", "U3"), ("U1", "U1", "U3")}
+
         def pick(a, b, w, y):
             i = np.flatnonzero((np.abs(x - [a, b, w, y]) < 1e-2).all(1))
-            return {(int(sec[j]), tuple(key[j].tolist())) for j in i}
+            return {(name[j], self.keys[j]) for j in i}
         h = {}
         for s, k in pick(0, 0, -1, 3):
             h.setdefault(k, set()).add(s)
@@ -123,8 +129,8 @@ class Model:
         for s1, a in pick(-1, 0, 1, 1):
             for s2, b in pick(1, 0, 0, -4):
                 for s3 in h.get(tuple(-i - j for i, j in zip(a, b, strict=True)), ()):
-                    if (s1 + s2 + s3) % 6 == 0:
-                        out[f"{s1}{s2}{s3}"] += 1
+                    if tuple(sorted((s1, s2, s3))) in good:
+                        out[" ".join((s1, s2, s3))] += 1
         return dict(out)
 
     def unbroken(self, v):
@@ -213,7 +219,7 @@ def study(m, hit):
     # orientation of the reading: three net Q or three net conjugates
     if before.get((0, 1, 1, 1.), 0) < before.get((1, 0, 1, -1.), 0):
         m.sm = -m.sm
-    out["cubic Q u H by charges and sectors"] = m.top()
+    out["cubic Q u H by charges and H-momentum"] = m.top()
     if not b.shape[1]:
         return out
     rng = np.random.default_rng(5)
@@ -257,7 +263,7 @@ def main(src, path, shifts, frames):
                        "seconds": round(time.time() - t0)}
                 with Path(path).open("a", encoding="utf8", newline="\n") as fh:
                     fh.write(json.dumps(out) + "\n")
-                print(row["id"], j, out["engine minus count, by sector"], out["roots"],
+                print(row["id"], j, out["engine minus count, by sector"], out["gauge roots"],
                       out.get("unbroken at D = 0"), out.get("least sum D^2"),
                       out.get("after the breaking"), flush=True)
 

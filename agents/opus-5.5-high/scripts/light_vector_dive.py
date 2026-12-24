@@ -4,7 +4,7 @@
 One pair after another gets a monomial of at most `kmax` vevs, chosen at random among those that keep three linear programs feasible:
 a covector y1 (H_u of the top, all L, both small vevs), a covector y2 (chi' with all l^c), and D = 0 with the Fayet-Iliopoulos term.
 Then the set is filled with the singlets that both covectors allow. A failure means "not found". Peak about 130 MB.
-Run: python FILE MODEL WIDE.json SECONDS OUT.json [kmax] [H id] [chi id] [N id] [number of d pairs that may miss:ids of their anti-d] [repair SECONDS_EACH]
+Run: python FILE MODEL WIDE.json SECONDS OUT.json [kmax] [H id] [chi id] [N id] [number of d pairs that may miss:ids of their anti-d] [repair SECONDS_EACH [yukawa | quarks]]
 """
 
 import json
@@ -25,7 +25,8 @@ class Dive:
         self.a = np.array([self.q[v] for v in self.V])
         self.mult = np.array([v[0] for v in self.V])
         self.t = M.t / M.sc
-        O = Orders(M, self.V, kmax)
+        O = self.O = Orders(M, self.V, kmax)
+        self.kmax = kmax
         self.fail, self.skip, self.only = {}, 0, ()  # skip: d pairs that may stay without a term of at most kmax vevs
         self.mons = {}
         for nm, (a, b) in M.blocks().items():
@@ -41,6 +42,27 @@ class Dive:
                                 sets[s] = k
                     if sets:
                         self.mons[nm, i, j] = sets
+
+    def triple(self, comps, kmax=None):
+        """{set of vevs: k} of the terms (three charged components) v^k; the Standard Model indices are left to the reader."""
+        f, O, sets = self.M.f, self.O, {}
+        ids = [c[0] for c in comps]
+        p = sum(f.mult[i]["perp"][c] for i, c in comps)
+        if (p % 6).any():
+            return sets
+        for k in range((self.kmax if kmax is None else kmax) + 1):
+            for m in O.monomials(ids, -(p // 6), k):
+                s = frozenset(int(n) for n in m)
+                if len({self.V[n][0] for n in s}) < len(s) or any(u <= s for u in sets):
+                    continue
+                if k <= 3:
+                    full = (*ids, *(self.V[n][0] for n in m))
+                    cc = (*(c for _, c in comps), *(self.V[n][1] for n in m))
+                    o = sorted(range(len(full)), key=lambda j: full[j])
+                    if not self.M.st.ten(tuple(full[j] for j in o), tuple(cc[j] for j in o)):
+                        continue
+                sets[s] = k
+        return sets
 
     def cone(self, targets, hard, extra, soft=None):
         """y with y.v >= 0 on hard and extra, y.t >= 0.01 on targets, y.(-Tr q) >= 0; with `soft` the hinge loss on the rest is least."""
@@ -150,7 +172,7 @@ class Dive:
 class Repair:
     """Local search: take a few picks out, put the missing pairs back with other monomials, keep the result if no worse."""
 
-    def __init__(self, D, h, chi, N, rng, light_u, late=()):
+    def __init__(self, D, h, chi, N, rng, light_u, late=(), yukawa=False):
         M = D.M
         self.D, self.M, self.h, self.chi, self.N, self.rng, self.lu = D, M, h, chi, N, rng, light_u
         self.T1 = [D.q[h] + D.q[x] for x in M.of(lv.L)]
@@ -164,7 +186,21 @@ class Repair:
             else:
                 self.jobs += [(nm, x) for x in (b if len(b) <= len(a) else a) if x != chi and x not in late]
         self.mem = {}
-        self.cands = {j: self.candidates(*j) for j in self.jobs}
+        # terms that would mix the top u^c or N with heavy fields: not allowed inside the set
+        self.no = [m for (nm, i, j), sets in D.mons.items() for m, k in sets.items()
+                   if (i in light_u and k <= 3) or (N and nm == "l^c" and i[0] == N[0] and k <= 3)]
+        self.cands = {j: [(s, k, y, ((j[0], j[1]), (j[0], y))) for s, k, y in self.candidates(*j)] for j in self.jobs}
+        if yukawa:  # rank 3 with the light bidoublet: Q x light q^c, L x light l^c, all rows and columns different
+            hd = M.partner(h)
+            tops = {st_q for st_q in M.of(lv.Q) for u in light_u if frozenset() in D.triple((st_q, u, h), 0)}
+            for q in M.of(lv.Q):
+                if q not in tops:
+                    self.jobs.append(("Yq", q))
+                    self.cands["Yq", q] = [(s, k, u, (("Yq", q), ("q^c", u))) for u in M.of(lv.U, 1) if u not in light_u for s, k in D.triple((q, u, h)).items()]
+            lep = [(s, k, (x, e), (("L", x), ("l^c", e))) for x in M.of(lv.L, 0) for e in M.of(lv.E, 1) if not N or e[0] != N[0] for s, k in D.triple((x, e, hd)).items()]
+            for n in range(0 if yukawa == "quarks" else 3):
+                self.jobs.append(("Yl", n))
+                self.cands["Yl", n] = [(s, k, y, (("Yl", n), *z)) for s, k, y, z in lep]
 
     def candidates(self, nm, x):
         out = []
@@ -187,35 +223,35 @@ class Repair:
         C = frozenset(C)
         if C not in self.mem:
             D = self.D
-            self.mem[C] = len({D.V[i][0] for i in C}) == len(C) and D.cone(self.T1, C, self.ex) is not None and D.cone(self.T2, C, []) is not None
-            if len(self.mem) > 200000:
+            self.mem[C] = len({D.V[i][0] for i in C}) == len(C) and not any(m <= C for m in self.no) and D.cone(self.T1, C, self.ex) is not None and D.cone(self.T2, C, []) is not None
+            if len(self.mem) > 30000:
                 self.mem.clear()
                 return self.ok(C)
         return self.mem[C]
 
     def fill(self, picks, tries=25):
         C = set().union(*(p[4] for p in picks))
-        used = {(p[0], p[1]) for p in picks} | {(p[0], p[2]) for p in picks}
+        used = {z for p in picks for z in p[5]}
         miss = [j for j in self.jobs if j not in used]
         for nm, x in [miss[i] for i in self.rng.permutation(len(miss))]:
             if (nm, x) in used:
                 continue
-            c = [z for z in self.cands[nm, x] if (nm, z[2]) not in used]
+            c = [z for z in self.cands[nm, x] if not used.intersection(z[3])]
             if not c:
                 continue
-            sc = np.array([len(s - C) + 0.7 * k for s, k, _ in c]) + self.rng.gumbel(size=len(c)) * self.rng.choice([0.3, 1.0, 2.0])
+            sc = np.array([len(z[0] - C) + 0.7 * z[1] for z in c]) + self.rng.gumbel(size=len(c)) * self.rng.choice([0.3, 1.0, 2.0])
             for n in np.argsort(sc)[:tries]:
-                s, k, y = c[n]
+                s, k, y, keys = c[n]
                 if s <= C or self.ok(C | s):
                     C |= s
-                    used |= {(nm, x), (nm, y)}
-                    picks.append((nm, x, y, k, s))
+                    used |= set(keys)
+                    picks.append((nm, x, y, k, s, keys))
                     break
         return picks
 
     def score(self, picks):
-        n = sum(2 if p[0] == "Phi" else 1 for p in picks)
-        return len(self.jobs) - n + 0.02 * sum(max(0, p[3] - 1) * {"q^c": 2, "l^c": 2, "u": 2, "e": 2}.get(p[0], 1) for p in picks)
+        n = sum(1 + (p[0] == "Phi" and p[1] != p[2]) for p in picks)
+        return len(self.jobs) - n + 0.02 * sum((p[3] - 1) * {"q^c": 2, "l^c": 2, "u": 2, "e": 2, "L": -0.5, "Phi": -0.5, "Yq": 0.2, "Yl": 0.2}.get(p[0], 1) for p in picks)
 
     def run(self, seconds, temp=0.25):
         t0, rng = time.time(), self.rng
@@ -251,11 +287,9 @@ class Repair:
                 if D.a[i] @ y2 > -1e-9 and D.mult[i] not in seen:
                     S.add(int(i))
                     seen.add(D.mult[i])
-            for (nm, i, _), sets in D.mons.items():
-                if i in self.lu or (self.N and nm == "l^c" and i[0] == self.N[0]):
-                    for s in sets:
-                        if s <= S and s - C and sets[s] <= 3:
-                            S.discard(sorted(s - C)[0])
+            for m in self.no:
+                if m <= S:
+                    S.discard(sorted(m - C)[0])
             x = D.fi(S, C)
             if x is None:
                 continue
@@ -266,7 +300,7 @@ class Repair:
         return None
 
 
-def main(name, wide, seconds, out, kmax="4", hid="", cid="", nid="", skip="0", mode="dive", each="60"):
+def main(name, wide, seconds, out, kmax="4", hid="", cid="", nid="", skip="0", mode="dive", each="60", yukawa=""):
     M = lv.LR(lv.load(name, wide))
     D = Dive(M, int(kmax))
     D.skip, *D.only = map(int, skip.split(":"))
@@ -294,7 +328,7 @@ def main(name, wide, seconds, out, kmax="4", hid="", cid="", nid="", skip="0", m
             h, c, N = combos[n % len(combos)]
             us = {st.u[b] for b in np.flatnonzero(abs(st.Y[st.H.index(h)]).max(0) > 0)}
             late = [x for x in M.of(lv.DB, 0) if x[0] in D.only]
-            for sc, picks, S in Repair(D, h, c, N, rng, us, late).run(float(each)):
+            for sc, picks, S in Repair(D, h, c, N, rng, us, late, yukawa).run(float(each)):
                 print(n, h, c, N, "score", round(sc, 2), [(p[0], p[3]) for p in picks], "set" if S else "", S and len(S), round(time.time() - t0), "s", round(cm.memory()), "MB", flush=True)
                 if S:
                     res.append({"H": h, "chi": c, "N'": M.partner(c), "N": N, "S": S, "k": sc, "skipped": late})

@@ -2,8 +2,8 @@
 """One-loop forces with an SU(2)_R x U(1)_X broken at v_R (task light-vector). Data and M_s of a2cubed_rank_tests.py.
 
 Below v_R: Standard Model + superpartners. Above: SU(3) x SU(2) x SU(2)_R x U(1)_X with full doublets, 1/alpha_Y = 1/alpha_R + 1/alpha_X, levels 2 and
-k_Y - 2 = 4/3. Only that sum enters, and the step at v_R is Delta b_Y = -6 (vectors) + 2 (the e pair inside chi, chi'). Copies weigh M_s eps^k (one eps for all) or
-v_R eps^k. Linear program in the logarithms on a grid of 1/alpha_st. Run: python FILE  (table of the report)
+k_Y - 2 = 4/3. Only that sum enters, and the step at v_R is Delta b_Y = -6 (vectors) + 2 (the e pair inside chi, chi'). Copies weigh 1.4e18 GeV eps^k (one eps
+for all, never more than M_s) or v_R eps^k. Linear program in the logarithms on a grid of 1/alpha_st and eps. Run: python FILE  (table of the report)
 """
 
 import itertools
@@ -20,54 +20,52 @@ VEC = {"e": -2 * rt.db(T["e"]), "u": -2 * rt.db(T["u"])}
 EPS = (0.05, 0.5)
 
 
-def fit(pairs, vector=None, low=(), tuned=(), susy=(1e3, 1e4), vr=None, floor=1e3, eps=EPS, xs=None):
-    """(least miss, x, eps, v_R, tuned masses, susy). pairs: [(type, k)]; low: [(type, k)] at v_R eps^k; tuned: indices of pairs with a free mass."""
+def fit(pairs, vector=None, low=(), tuned=(), susy=(1e3, 1e4), vr=None, floor=1e3, eps=EPS, xs=None, string=1.4e18):
+    """(least miss, x, eps, v_R, tuned masses, susy). pairs: [(type, k)] with mass min(M_s, 1.4e18 GeV eps^k): vevs are in units of 1/sqrt(alpha'),
+    unification at M_s; low: [(type, k)] at v_R eps^k; tuned: indices of pairs with a free mass. eps on a grid of 12 values."""
     best = (99.0,)
-    n = 4 + len(tuned)  # L_susy, log 1/eps, L_vR, miss, tuned
-    for x in np.arange(5.5, 25, 0.25) if xs is None else xs:
+    n = 3 + len(tuned)  # L_susy, L_vR, miss, tuned
+    for x in np.arange(6, 25, 0.5) if xs is None else xs:
         ms = 5.27e17 * sqrt(4 * pi / x)
-        r = rt.INV - rt.K * x - rt.SM * log(ms / rt.MZ) / 2 / pi
-        a = np.zeros((3, n))
-        a[:, 0] = rt.SUSY / 2 / pi
-        for j, (t, k) in enumerate(pairs):
-            if j in tuned:
-                a[:, 4 + tuned.index(j)] = rt.db(T[t]) / 2 / pi
-            else:
-                a[:, 1] += k * rt.db(T[t]) / 2 / pi
-        if vector:
-            a[:, 2] += VEC[vector] / 2 / pi
-        for t, k in low:
-            a[:, 2] += rt.db(T[t]) / 2 / pi
-            a[:, 1] += k * rt.db(T[t]) / 2 / pi
-        up, dn = a.copy(), -a
-        up[:, 3] = dn[:, 3] = -1
-        A, b = [*up, *dn], [*r, *(-r)]
         top = log(ms / max(floor, susy[0]))
-        rows = [(1, k) for j, (_, k) in enumerate(pairs) if j not in tuned]
-        for _, k in rows:  # a heavy copy stays above the superpartners
-            v = np.zeros(n)
-            v[1] = k
-            A.append(v)
-            b.append(top)
-        for _, k in low:
-            v = np.zeros(n)
-            v[1], v[2] = k, 1
-            A.append(v)
-            b.append(top)
-        bd = [(log(ms / susy[1]), log(ms / susy[0])), (log(1 / eps[1]), log(1 / eps[0])),
-              ((0, top) if vr is None else (log(ms / vr),) * 2) if vector else (0, 0), (0, None)] + [(0, top)] * len(tuned)
-        if vector and vr is not None and vr > ms:
+        if vector and vr is not None and not susy[0] <= vr <= ms:
             continue
-        s = linprog([0, 0, 0, 1] + [0] * len(tuned), A_ub=np.array(A), b_ub=b, bounds=bd, method="highs")
-        if s.status == 0 and s.fun < best[0]:
-            m = [float(f"{ms * np.exp(-v):.2e}") for v in s.x]
-            best = float(round(s.fun, 3)), float(x), round(float(np.exp(-s.x[1])), 3), m[2] if vector else None, dict(zip([f"{pairs[j][0]}{pairs[j][1]}" for j in tuned], m[4:], strict=True)), m[0]
+        for e in np.geomspace(*eps, 12):
+            r = rt.INV - rt.K * x - rt.SM * log(ms / rt.MZ) / 2 / pi
+            a = np.zeros((3, n))
+            a[:, 0] = rt.SUSY / 2 / pi
+            ok = True
+            for j, (t, k) in enumerate(pairs):
+                if j in tuned:
+                    a[:, 3 + tuned.index(j)] = rt.db(T[t]) / 2 / pi
+                else:
+                    m = max(0.0, k * log(1 / e) - log(string / ms))
+                    ok &= m <= top
+                    r = r - m * rt.db(T[t]) / 2 / pi
+            if not ok:
+                continue
+            if vector:
+                a[:, 1] += VEC[vector] / 2 / pi
+            deep = 0.0
+            for t, k in low:
+                a[:, 1] += rt.db(T[t]) / 2 / pi
+                r = r - k * log(1 / e) * rt.db(T[t]) / 2 / pi
+                deep = max(deep, k * log(1 / e))
+            up, dn = a.copy(), -a
+            up[:, 2] = dn[:, 2] = -1
+            bd = [(log(ms / susy[1]), log(ms / susy[0])), ((0, top - deep) if vr is None else (log(ms / vr),) * 2) if vector else (0, 0), (0, None)] + [(0, top)] * len(tuned)
+            if vector and (bd[1][1] < bd[1][0] or bd[1][0] > top - deep):
+                continue
+            s = linprog([0, 0, 1] + [0] * len(tuned), A_ub=np.vstack([up, dn]), b_ub=[*r, *(-r)], bounds=bd, method="highs")
+            if s.status == 0 and s.fun < best[0]:
+                m = [float(f"{ms * np.exp(-v):.2e}") for v in s.x]
+                best = float(round(s.fun, 3)), float(x), round(float(e), 3), m[1] if vector else None, dict(zip([f"{pairs[j][0]}{pairs[j][1]}" for j in tuned], m[3:], strict=True)), m[0]
     return best
 
 
 def window(goal=0.5, **kw):
-    """Range of v_R with a miss below the goal, on a grid of a quarter of a decade."""
-    ok = [v for v in 10 ** np.arange(3, 18, 0.25) if fit(vr=v, **kw)[0] <= goal]
+    """Range of v_R with a miss below the goal, on a grid of half a decade."""
+    ok = [v for v in 10 ** np.arange(8, 15, 0.5) if fit(vr=v, xs=np.arange(8, 18, 1.0), **kw)[0] <= goal]
     return (float(f"{min(ok):.1e}"), float(f"{max(ok):.1e}")) if ok else None
 
 
@@ -81,7 +79,7 @@ def least_tuned(pairs, most=2, goal=0.5, **kw):
             if key in seen:
                 continue
             seen.add(key)
-            f = fit(pairs, tuned=c, xs=np.arange(6, 20, 1.0), **kw)
+            f = fit(pairs, tuned=c, xs=np.arange(6, 20, 2.0), **kw)
             best = min(best, f, key=lambda z: z[0])
         out[n] = best
         if best[0] <= goal:

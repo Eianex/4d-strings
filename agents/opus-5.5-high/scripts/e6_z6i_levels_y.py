@@ -11,6 +11,7 @@ search LOG   for the diagonal suppliers: is there a charged scalar that ties the
              for the levels), and then every direction Y of the Cartan, fractional charges allowed,
              with exactly three net families and k_Y <= 26/3. Complete search: the net charge of
              each entry is a family value or is cancelled by another entry, branch by branch.
+moments LOG  the same question by another method: least squares on power sums of the net charges
 Run: PYTHONPATH=src;agents/opus-5.5-high/scripts;DIR_OF_Z6I_CLASS python FILE CLASS_JSON MODE LOG..
 """
 
@@ -28,9 +29,13 @@ FAM = {(0, 1, 1, 1): 3, (1, 0, 0, -4): 3, (1, 0, 0, 2): 3, (0, 0, 1, -3): 3, (0,
 
 
 class Hit:
+    last = {}
+
     def __init__(self, row, types):
         self.row, self.t = row, types[row["type"]]
-        sp, self.lat, case = lv.lattice(self.t)
+        if row["type"] not in Hit.last:
+            Hit.last = {row["type"]: lv.lattice(self.t)}
+        sp, self.lat, case = Hit.last[row["type"]]
         self.h = np.array(row["216 h"]) / 216
         k = row["levels"]
         self.k3, self.k2 = k[:2]
@@ -299,53 +304,98 @@ class Search:
         self.found.append(s)
 
 
+def spectra(files, types):
+    """(row, Hit, tying charges modulo sign) of the different spectra with a tying scalar."""
+    rows = [json.loads(z) for f in files for z in open(f)]
+    rows = sorted((r for r in rows if len(r["levels"]) > 2), key=lambda r: r["type"])
+    stat, done = Counter(hits=len(rows)), set()
+    for row in rows:
+        x = Hit(row, types)
+        tie = ties(x)
+        if not len(tie):
+            stat["no scalar that ties the halves"] += 1
+            continue
+        g = np.vstack([x.co, x.n @ x.q])
+        sig = np.column_stack([x.n, np.round(np.abs(x.q @ x.q.T @ x.n), 1), np.round(
+            np.abs(x.q @ g.T), 2)])
+        sig = hash((row["type"], row["group"], np.array(sorted(sig.tolist())).tobytes()))
+        if sig in done:
+            stat["repeated spectrum"] += 1
+            continue
+        done.add(sig)
+        stat["different spectra"] += 1
+        yield row, x, sorted({min(tuple(z), tuple(-z + 0.)) for z in tie})
+    print(dict(stat), flush=True)
+
+
+def moments(x, also, rng, starts=40):
+    """Second method: least squares on the power sums of the net charges, that three families fix.
+    Smallest residual over random starts (0 is necessary, not sufficient)."""
+    from scipy.optimize import least_squares
+
+    e, _ = entries(x)
+    a = np.vstack([x.co, x.n @ x.q / 60, *also])
+    span = np.linalg.svd(sc.euclid(sc.proj(x.lat.b)))[2][:14]
+    _, w, v = np.linalg.svd(span - span @ np.linalg.pinv(a, rcond=1e-4) @ a, full_matrices=False)
+    free = v[w > 1e-3]
+    todo = []
+    for k, z in e.items():
+        real = KIND[k][0] == KIND[k][1]
+        if not z:
+            continue
+        n = np.array([m for _, m in z], float)
+        m = np.array([a for a, _ in z]) @ free.T
+        ks = (1, 3, 5) if real else (1, 2, 3, 4, 5)
+        todo.append((n, m, ks, [sum(c * t**j for t, c in AIM[k].items()) for j in ks]))
+
+    def f(y):
+        return np.concatenate([[n @ (m @ y)**j - a for j, a in zip(ks, aim, strict=True)]
+                               for n, m, ks, aim in todo])
+    best = min((least_squares(f, rng.normal(size=len(free)) * .4, max_nfev=300).cost
+                for _ in range(starts)), default=9.)
+    return np.sqrt(2 * best)
+
+
+def second(files, types):
+    rng, out = np.random.default_rng(6450), []
+    for row, x, half in spectra(files, types):
+        r = min(moments(x, (np.array(z),), rng) for z in half)
+        out.append(r)
+        print(json.dumps({"type": row["type"], "class": row["class"], "group": row["group"],
+                          "levels": row["levels"][:2], "tying charges": len(half),
+                          "least residual": round(float(r), 5)}), flush=True)
+    print("spectra", len(out), "smallest residual", min(out))
+
+
 def search(files, types):
-    stat, done, t0 = Counter(), {}, time.time()
-    for f in files:
-        for line in open(f):
-            row = json.loads(line)
-            if len(row["levels"]) < 3:
-                continue
-            x = Hit(row, types)
-            stat["hits"] += 1
-            tie = ties(x)
-            if not len(tie):
-                stat["no scalar that ties the halves"] += 1
-                continue
-            g = np.vstack([x.co, x.n @ x.q])
-            sig = np.column_stack([x.n, np.round(np.abs(x.q @ x.q.T @ x.n), 1), np.round(
-                np.abs(x.q @ g.T), 2)])
-            sig = hash((row["type"], row["group"], np.array(sorted(sig.tolist())).tobytes()))
-            if sig in done:
-                stat["repeated spectrum"] += 1
-                continue
-            done[sig] = 1
-            stat["spectra searched"] += 1
-            best, full, nodes = None, True, 0
-            half = {min(tuple(z), tuple(-z + 0.)) for z in tie}     # Y neutral on a tying scalar
-            for z in sorted(half):
-                r = Search(x, also=(np.array(z),))
-                full, nodes = full and r.full, nodes + r.nodes
-                for new in sorted(r.found, key=lambda t: t[1] @ t[1]):
-                    if best is not None and new[1] @ new[1] > best[1] @ best[1] - 1e-4:
-                        break
-                    if families(net(x.content(new[1] @ new[0]))):
-                        best = new
-                        break
-            stat["search not complete"] += not full
-            stat["not complete and nothing found"] += not full and best is None
-            if best is None:
-                continue
-            y = best[1] @ best[0]
-            stat["with a Y"] += 1
-            c = x.content(y)
-            print(json.dumps({"type": row["type"], "class": row["class"], "levels": row["levels"],
-                "group": row["group"], "kY": round(2 * y @ y, 5), "nodes": nodes, "complete": full, "ties": len(half),
-                "breaking": x.broken(y), "content": {str(t): (k, c.get(bar(t), 0)) for t, k in sorted(
-                    c.items(), reverse=True) if t >= bar(t) and t != (0, 0, 0, 0)},
-                "three": families(net(c)), "216 h": row["216 h"], "216 delta": row["216 delta"],
-                "p": row["p"], "case": row["case"], "co": x.co.tolist(), "Y": y.tolist()}),
-                flush=True)
+    stat, t0 = Counter(), time.time()
+    for row, x, half in spectra(files, types):
+        stat["spectra searched"] += 1
+        best, full, nodes = None, True, 0
+        for z in half:                                     # Y neutral on a tying scalar
+            r = Search(x, also=(np.array(z),))
+            full, nodes = full and r.full, nodes + r.nodes
+            for new in sorted(r.found, key=lambda t: t[1] @ t[1]):
+                if best is not None and new[1] @ new[1] > best[1] @ best[1] - 1e-4:
+                    break
+                if families(net(x.content(new[1] @ new[0]))):
+                    best = new
+                    break
+        stat["search not complete"] += not full
+        stat["not complete and nothing found"] += not full and best is None
+        if best is None:
+            continue
+        y = best[1] @ best[0]
+        stat["with a Y"] += 1
+        c = x.content(y)
+        print(json.dumps({"type": row["type"], "class": row["class"], "levels": row["levels"],
+            "group": row["group"], "kY": round(2 * y @ y, 5), "nodes": nodes, "complete": full,
+            "ties": len(half),
+            "breaking": x.broken(y), "content": {str(t): (k, c.get(bar(t), 0)) for t, k in sorted(
+                c.items(), reverse=True) if t >= bar(t) and t != (0, 0, 0, 0)},
+            "three": families(net(c)), "216 h": row["216 h"], "216 delta": row["216 delta"],
+            "p": row["p"], "case": row["case"], "co": x.co.tolist(), "Y": y.tolist()}),
+            flush=True)
     print(dict(stat), round(time.time() - t0), "s")
 
 
@@ -353,5 +403,7 @@ if __name__ == "__main__":
     T = json.load(open(sys.argv[1]))["invariant lattices"]
     if sys.argv[2] == "table":
         table(sys.argv[3:], T)
+    elif sys.argv[2] == "moments":
+        second(sys.argv[3:], T)
     else:
         search(sys.argv[3:], T)

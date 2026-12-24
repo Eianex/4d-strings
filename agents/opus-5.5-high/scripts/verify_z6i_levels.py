@@ -4,7 +4,7 @@ For the first hit of each listed lattice in the logs of e6_z6i_levels.py, or cla
 (T:I): charges that differ by sector, N, tachyons, Green-Schwarz (printed by
 verify_z6i_hamiltonian.check), and all massless vectors by sector: charged, neutral, and how many
 charges have more than one vector.
-Run: PYTHONPATH=src;agents/opus-5.5-high/scripts;DIR_OF_Z6I_CLASS python FILE CLASS_JSON LOG T|T:I ...
+Run: PYTHONPATH=src;agents/opus-5.5-high/scripts;DIR_OF_Z6I_CLASS python FILE CLASS_JSON LOG T..
 """
 
 import json

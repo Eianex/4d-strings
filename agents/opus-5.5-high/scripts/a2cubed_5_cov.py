@@ -4,7 +4,7 @@ s_v = 1 needs y.q_v >= 0 and 1 <= |v|^2 <= BIG (before scaling); sum |v|^2 q = -
 component of each multiplet unless all=1;
 each mass matrix of `need` has a complete matching of entries with y.(q_i + q_j) <= 0 (necessary). With momenta=1 the
 covector may also use the H-momentum and the right momentum. "No" depends on DELTA and BIG.
-Run: python FILE FIELDS H=id.comp need=d,L,Q,e [delta=] [big=] [seconds=] [momenta=1]
+Run: python FILE FIELDS H=id.comp need=d,L,Q,e[,U] [delta=] [big=] [seconds=] [momenta=1]
 """
 
 import json
@@ -26,7 +26,15 @@ def solve(d, h, need, delta=0.01, big=300.0, seconds=100, momenta=False, seed=0,
     n0 = ny + 2 * nv + 1  # y, s, x, z
     n = n0
     for name in need:
-        a = [i for i in d.of[BAR[name]] if not (name == "L" and i == h)]
+        if name == "Q" and "U" in need:  # det (M_Q | Y_u) of the 6 Q against 3 Qbar and 3 u: up matrix of rank 3
+            name = "U"
+        if name in pairs or name == "U" and "Q" not in need:
+            continue
+        a = [i for i in d.of[BAR[name]] if not (name == "L" and i == h)] if name != "U" else d.of["Qb"] + d.of["u"]
+        if name == "U":
+            pairs[name] = [(i, j, n + k) for k, (i, j) in enumerate((i, j) for i in a for j in d.of["Q"])]
+            n += len(pairs[name])
+            continue
         pairs[name] = [(i, j, n + k) for k, (i, j) in enumerate((i, j) for i in a for j in d.of[name])]
         n += len(pairs[name])
 
@@ -64,7 +72,7 @@ def solve(d, h, need, delta=0.01, big=300.0, seconds=100, momenta=False, seed=0,
         add([ny + d.vev.index(v) for v in c], [1] * len(c), 1, np.inf)
     for name, p in pairs.items():
         for i, j, k in p:
-            w = col[i] + col[j] - off
+            w = col[i] + col[j] - off + (col[h] if d.type[i] == "u" else 0)
             m = np.abs(w).sum()
             add([*Y, k], [*w, m], -np.inf, m)
         a, b = {i for i, _, _ in p}, {j for _, j, _ in p}

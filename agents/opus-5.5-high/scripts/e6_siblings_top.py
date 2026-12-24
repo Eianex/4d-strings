@@ -153,7 +153,7 @@ class Exact:
                 z[tuple(np.array(ij).T)] = 0
                 (self.tops if generic_rank(z) == 1 else self.heavy).add(t)
         self.tops, self.heavy = sv.least(self.tops), sv.least(self.heavy)
-        self.programs, self.cover, self.zero = 0, [], {}
+        self.programs, self.cover, self.zero, self.gap = 0, [], {}, 0.
 
     def restrict(self, h, pairs, order=5):
         """Only sets with a one-family top of the doublet h, without the two-family monomials of h
@@ -257,6 +257,7 @@ class Exact:
         a = csr_matrix((v, (r, c)), (len(rows), cols))
         kind = np.r_[np.ones(n), np.zeros(base - n), np.ones(cols - base)]
         z = milp(np.r_[-np.ones(n), np.zeros(cols - n)], integrality=kind,
+                 options={"mip_rel_gap": self.gap},
                  constraints=LinearConstraint(a, lo, hi), bounds=Bounds(
                      np.r_[np.zeros(2 * n), 1, np.zeros(cols - 2 * n - 1)],
                      np.r_[np.ones(n), np.full(n + 1, 1000.), np.ones(cols - 2 * n - 1)]))
@@ -618,7 +619,7 @@ def twins(s):
             "Q = u = e": all(x is not None for x in c)}
 
 
-def tuned(s, seconds=60, one=False, log=print):
+def tuned(s, seconds=60, one=False, gap=0., log=print):
     """Vacua with one light Higgs pair and every exotic heavy in a sibling with twins. The light
     pair must contain the tuned doublets, so only the tori with tuned doublets count. All the
     maximal D-flat sets without W, with a top of order <= 2 for some H of the light block (one
@@ -651,11 +652,12 @@ def tuned(s, seconds=60, one=False, log=print):
             if not x.tops or not all(x.cover):
                 continue
             x.light_higgs(hs, dn, a, b)
+            x.gap = gap
             t0 = time.time()
             for z in x.maximal(t0 + seconds):
                 v = verdict(m, x.o, z, hs, dn)
                 row["sets"].append([sorted(z), v, light_pairs(v)])
-            row["complete"], row["on"] = x.complete, list(on)
+            row["complete"], row["on"], row["programs"] = x.complete, list(on), x.programs
             row["Higgs parity"] = [list(hs), list(dn)]
             if row["sets"] or not x.complete:
                 log({k: v for k, v in row.items() if k not in ("sets", "on", "Higgs parity")},

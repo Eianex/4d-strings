@@ -618,12 +618,13 @@ def twins(s):
             "Q = u = e": all(x is not None for x in c)}
 
 
-def tuned(s, seconds=60, log=print):
+def tuned(s, seconds=60, one=False, log=print):
     """Vacua with one light Higgs pair and every exotic heavy in a sibling with twins. The light
     pair must contain the tuned doublets, so only the tori with tuned doublets count. All the
     maximal D-flat sets without W, with a top of order <= 2 for some H of the light block (one
     or two families), each exotic field with a mass term of order <= 5 and a light Higgs to all
-    orders."""
+    orders. With one = True the top is a one-family monomial of the tuned doublet itself, and
+    its two-family monomials of order <= 2 are off."""
     ls, out = loci(s), []
     old = {field_key(x) for x in ls[0][1].fields}
     for name, p in ls[1:]:
@@ -635,10 +636,15 @@ def tuned(s, seconds=60, log=print):
             a, b = [i for i in new_h if i in hs], [j for j in new_l if j in dn]
             if not a or not b:
                 continue
-            x = Exact(m, on, hs)
-            x.tops = sv.least([*x.tops, *x.heavy])
-            x.cover = [sv.least(t for y in m.flip[q] for t in sv.monomials(m.n, x.on, (z, y), 5))
-                       for q in pairs for z in m.m[q[0]]]
+            x = Exact(m, on, [] if one else hs)
+            if one:
+                if not x.restrict(m.lower[a[0]], pairs):
+                    continue
+                a = a[:1]
+            else:
+                x.tops = sv.least([*x.tops, *x.heavy])
+                x.cover = [sv.least(t for y in m.flip[q] for t in sv.monomials(
+                    m.n, x.on, (z, y), 5)) for q in pairs for z in m.m[q[0]]]
             row = {"torus": name, "vevs": len(on), "H_u, H_d": c, "sets": [], "complete": True,
                    "tops": len(x.tops), "every exotic can be heavy": all(x.cover)}
             out.append(row)

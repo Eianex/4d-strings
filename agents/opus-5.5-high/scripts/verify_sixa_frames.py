@@ -112,8 +112,8 @@ def frames(names):
                   fa.tachyons(one), fa.tachyons(two), round(time.time() - t), "s", flush=True)
 
 
-def twisted(case, h, kind):
-    """Exact-engine orbifold of the plain class with another right twist."""
+def register(kind):
+    """Make a right twist of KINDS known to the engine wrappers."""
     cls, ang, v = KINDS[kind]
     nc.RIGHT[kind] = cls
     if isinstance(ang, str):
@@ -123,6 +123,11 @@ def twisted(case, h, kind):
         else:
             v = v0
     f25.TWISTS[kind] = nc.TWISTS[kind] = (ang, v)
+
+
+def twisted(case, h, kind):
+    """Exact-engine orbifold of the plain class with another right twist."""
+    register(kind)
     return nc.orbifold(nc.model(case, kind), h, kind)
 
 

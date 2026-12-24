@@ -110,7 +110,11 @@ def study(sp, lat, h, famb, feu):
     return name, {s.canon(s.reading(q, n, w)) for w in fr}
 
 
-def main(path, p, log, cases="AB"):
+def plain(con):
+    return [[list(a), b] for a, b in con]
+
+
+def main(path, p, log, cases="AB", study=study, encode=plain):
     data, p, t0 = json.load(open(path)), int(p), time.time()
     for case in cases:
         sp = s.space(case)
@@ -153,7 +157,7 @@ def main(path, p, log, cases="AB"):
                                 "216 h": np.round(216 * h).astype(int).tolist(),
                                 "216 delta": np.round(216 * lat.delta).astype(int).tolist(),
                                 "group": res[0], "D1": lat.d1,
-                                "net": [[list(a), b] for a, b in con]}) + "\n")
+                                "net": encode(con)}) + "\n")
             print(case, key, used[key], "p", p, dict(stat), "distinct contents", len(found),
                   round(time.time() - t0), "s", flush=True)
 

@@ -154,6 +154,7 @@ class Model:
                 lo.append(log(f))
                 hi.append(np.inf)
         n = range(len(self.names))
+        self.gap = np.zeros(len(n))  # each mass stays below M_s exp(-gap)
         self.lo = np.array([(np.array(lo) - self.off)[self.of == i].max() for i in n])
         self.hi = np.array([np.array(hi)[self.of == i].min() for i in n])
         for v, m in (fix or {}).items():
@@ -250,7 +251,7 @@ class Model:
         best = self.solve1(c, z, x_fixed, **kw)
         if c is None and z is None and best[0] > 1e-3:  # again from another point
             for x, u in ((13.0, 0.3), (8.0, 0.7)):
-                top = np.minimum(self.hi, self.end(x))
+                top = np.minimum(self.hi, self.end(x) - self.gap)
                 s = self.solve1(c, [x_fixed or x, *(self.lo + u * (top - self.lo))], x_fixed, **kw)
                 best = min(best, s or best, key=lambda q: q[0])
         return best
@@ -268,7 +269,7 @@ class Model:
             up = np.zeros((n, n + 2))
             up[:, 0] = -de
             up[:, 1 : n + 1] = np.eye(n)
-            ub = np.full(n, e0) - z[1:]
+            ub = e0 - self.gap - z[1:]
             bnd = [(max(self.xmin - z[0], -r[0]), min(40 - z[0], r[0]))]
             if x_fixed:
                 bnd = [(x_fixed - z[0],) * 2]
@@ -287,7 +288,7 @@ class Model:
                 return None
             d = s.x[: n + 1]
             z = z + d
-            z[1:] = np.minimum(z[1:], self.end(z[0]))
+            z[1:] = np.minimum(z[1:], self.end(z[0]) - self.gap)
             val = float(np.abs(self.miss(z)).max()) if c is None else float(np.dot(c, z))
             if last is not None and abs(val - last) < tol and (np.abs(self.miss(z)).max() < 1e-4 or c is None):  # fmt: skip
                 return val, z

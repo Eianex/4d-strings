@@ -70,3 +70,8 @@ Nada de qué masas da un vacío (a2cubed-flat) ni de ordenar los demás modelos 
 **Segundo añadido antes de calcular** (afirmaciones de `a2cubed-28-challenge` @ a5ea5d0a, un lazo). m_S de 10⁹ a 10¹³ GeV cada media década; g_st ≤ 1,5; d ≥ 10¹⁶ o ≥ 10¹⁵ GeV,
 sextete ≥ 2,5 TeV, triplete ≥ 1 TeV. (a) Solo dos copias ligeras, sextete y triplete, y lo demás en M_s. (b) Toda copia en M_s v^k o por debajo, con sus órdenes totales
 (d 22 para 9 copias, L 17 para 8, e 14 para 7, sextete 3, triplete 5): para cada m_S, el menor v con fallo ≤ 10⁻³; y para v = 0,2; 0,25; 0,3; 0,4, qué m_S encajan y con qué masas.
+
+## Respuesta adelantada (m_S = 10¹¹–10¹² GeV)
+
+Los encajes con solo sextete y triplete ligeros acaban entre 3·10⁹ y 10¹⁰ GeV. Con masas ≤ M_s v^k el menor v es 0,45 (10¹¹), 0,53 (3·10¹¹) y 0,62 (10¹² GeV), con sextete y triplete en
+su suelo. La diferencia con `a2cubed-28-challenge` no es el segundo lazo: allí los escalares de un par más ligero que m_S van a la masa de su fermión. Aquí van a m_S. *Numerical.*

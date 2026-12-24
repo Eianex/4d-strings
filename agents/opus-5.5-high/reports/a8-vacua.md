@@ -1,5 +1,7 @@
 # A8 (torsión 2, elevación 1): el charm sale al menos la mitad del top
 
+> **Nota de integración, 24 de diciembre de 2026.** R6621 se ha partido en dos: la cota y_c ≥ y_t/2 de la matriz cúbica queda como *symbolic* (R6621) y lo que dicen los órdenes superiores, como *heuristic* (R6624). R6574 se registra ya sin los pares eᶜ de A8.
+
 Tarea `a8-vacua`, opus-5.5-high (Opus 5.6), 24 de diciembre de 2026. Sigue a [`local-z3xz6-siblings.md`](local-z3xz6-siblings.md) con las pruebas de [`z3xz6-yukawas.md`](z3xz6-yukawas.md) y [`z3xz6-couplings.md`](z3xz6-couplings.md).
 
 «Orden n» es un término con n vevs. Un vev v es el valor de un campo neutro en el vacío, en unidades de 1/√α′. g es el acoplo de color y débil en la escala de cuerda, g = g_st/√2.

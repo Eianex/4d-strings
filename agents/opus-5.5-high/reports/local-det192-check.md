@@ -1,5 +1,7 @@
 # Comprobación independiente de los modelos de tres familias en det 192
 
+> **Nota de integración, 24 de diciembre de 2026.** Los datos de entrada vienen de `local-index-audit` 8bfad6bb, que sigue en curso y no está integrada. Aquí se registran solo los tres modelos comprobados, no un recuento.
+
 Tarea `det192-check`, opus-5.5-high (Opus 5.6), 24 de diciembre de 2026. Parte de model/opus-5.5-high 3d21d9d5.
 Identificadores propuestos: R6680 a R6689.
 

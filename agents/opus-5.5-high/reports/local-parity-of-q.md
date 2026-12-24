@@ -18,7 +18,7 @@ Uso N y k así: sin exóticos netos, el contenido es siempre (Q, u, d, L, e) = N
 
 | conjunto (fuera de SU(5), niveles (2,2)) | Q neto par | N par si k = 0 y sin exóticos |
 |---|---|---|
-| Z6-I, N = 1, det 768 | **no**: 15 439 de 84 426 lecturas impares | sí en las 33 087 con k = 0 |
+| Z6-I, N = 1, det 768 | **no**: 15 439 de 84 426 lecturas impares | sí en las 33 484 con k = 0 |
 | Z6-I, N = 1, det 192 (8 redes de 21) | sí, 9 053 de 9 053 | sí |
 | Z6-I, N = 1, rango 12 (`quotient-three`) | no: (3, 1, 5, −1, 5) y (3, −1, 7, −5, 7), es decir k = 2 y 4 | sí (dato suyo) |
 | redes de dot (`dot-bridge`) | sí (dato suyo) | sí |
@@ -48,7 +48,7 @@ Regla (det 768, N = 1, sin exóticos netos, fuera de SU(5)): **k_P par ⇒ N ≡
 | k_P par | 30 900 | 813 | 1 456 | 0 | 246 | 8 |
 | k_P impar | 0 | 42 | 0 | 19 | 0 | 0 |
 
-Si la regla es cierta, un modelo de tres familias con N = 1 tiene que cumplir a la vez: det 768, k_P impar y k_A = −3 k_P, con k_A la parte de θ y θ³. Es decir, la hipercarga es anómala en cada mitad de los sectores y se cancela entre las dos. En las muestras son 61 lecturas de 33 087.
+Si la regla es cierta, un modelo de tres familias con N = 1 tiene que cumplir a la vez: det 768, k_P impar y k_A = −3 k_P, con k_A la parte de θ y θ³. Es decir, la hipercarga es anómala en cada mitad de los sectores y se cancela entre las dos. En las muestras son 61 lecturas de 33 484, todas en las redes 4, 9, 12, 13 y 18 (54 de ellas en la 9 y la 13).
 
 ## 4. Dónde falla en el modelo sin supersimetría
 

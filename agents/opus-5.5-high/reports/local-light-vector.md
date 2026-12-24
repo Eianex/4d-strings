@@ -103,11 +103,15 @@ puede anular con los vevs encendidos. Ninguno es un vacío supersimétrico gené
 - **No examinados:** 116F192282FE solo tuvo una búsqueda corta sin conjunto completo; 0:2:0, 9:1 y 71:1, solo sus contenidos; 53:2:1 y 56:2, nada. Se paró por instrucción del agente principal.
 - Dentro de 0:2:1: H_u mezclado, más de cuatro vevs en el árbol, dos componentes del mismo multiplete, y si algún otro conjunto con N = (67) evita uᶜdᶜdᶜ. Solo se generó uno.
 - Umbrales de cuerda, términos de Kähler, coeficientes reales, vida media del protón. Las reglas invariantes ocultas son exactas hasta seis campos; más allá solo cuentan las cargas.
-- El Z3 (trialidad bariónica) de 847A0ABC2637 no se terminó. En 0:2:1 los 96 casos Z3 que pasan las demás condiciones permiten QQQL y uᶜuᶜdᶜeᶜ.
+- El Z3 de 847A0ABC2637 no lo terminé yo. El barrido completo de orden 3 de wide-proton (`wide_proton_table.json` @ c8b07746, no recomprobado aquí) da 24 caracteres con punto D plano: las cuatro clases de trialidad bariónica
+  (9 caracteres) dejan al menos un par d sin masa. Las seis clases R (15 caracteres) les dan masa a todos: en cuatro (9 caracteres) las matrices de arriba y abajo tienen rango 0; en **dos (6 caracteres) los rangos arriba, abajo y leptones
+  son 3, 3 y 2**. Esas dos permiten QLdᶜ y LLeᶜ pero prohíben uᶜdᶜdᶜ, QQQL y uᶜuᶜdᶜeᶜ (grado B de su tabla). Es la mejor pista que queda en este modelo; falta un tercer leptón cargado, la protección de H_u, las fuerzas con SU(2)_R perturbativo y F = 0. En 0:2:1 los 96 casos Z3 que pasan las demás condiciones permiten QQQL y uᶜuᶜdᶜeᶜ.
 
 ## Desviaciones
 
-- **Memoria:** el tope era 200 MB. Pasé a 756 MB unos nueve minutos, a 264 MB cinco, y a **7,9 GB** en la enumeración de caracteres Z3, que el agente principal tuvo que parar. Ahora cada programa se cierra solo por encima de 180 MB.
+- **Memoria:** el tope era 200 MB. Pasé a 756 MB unos nueve minutos, a 264 MB cinco, y a **7,9 GB** en la enumeración de caracteres Z3, que dejó la máquina con 0,4 GB libres y que el agente principal tuvo que parar.
+  Según su cuenta son cuatro excesos. La causa del último: todos los caracteres de orden 3 a la vez en memoria; ahora van en bloques de 20 000 y no se ha relanzado entera. Cada programa ejecutable tiene un vigilante que mira su memoria
+  cinco veces por segundo y lo cierra por encima de 180 MB. Mira cada 0,2 s: una sola reserva grande puede pasar del tope un instante (en la prueba, 371 MB antes de cerrarse).
 - El criterio contaba las masas elegidas pero no ε. Con su letra 0:2:1 ganaría por una masa; doy el recuento más estricto de lr-check y por eso el veredicto es negativo.
 - Rango 3, protón, tan β y F = 0 se añadieron después de empezar, a petición del agente principal.
 

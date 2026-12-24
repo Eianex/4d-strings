@@ -12,6 +12,7 @@ import sys
 from math import log, pi, sqrt
 
 import a2cubed_rank_tests as rt
+import light_vector_lib as lv
 import numpy as np
 from scipy.optimize import linprog
 
@@ -105,4 +106,5 @@ def main(path):
 
 
 if __name__ == "__main__":
+    lv.guard()
     main(*sys.argv[1:])

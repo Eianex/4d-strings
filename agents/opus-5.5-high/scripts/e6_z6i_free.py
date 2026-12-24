@@ -118,9 +118,10 @@ def ray(q, mult, cub, cost=None, least=False):
 def triple(q, same, used):
     """Three fields with the same r, opposite total charge and no cubic term between them."""
     n = len(q)
-    for i, j in itertools.combinations(range(n), 2):
+    ok = np.array([(i, i) not in used for i in range(n)])        # phi_i^2 chi gives F = phi_i^2
+    for i, j in itertools.combinations(np.flatnonzero(ok).tolist(), 2):
         if same[i, j] and (i, j) not in used:
-            on = np.flatnonzero((np.abs(q[i] + q[j] + q).max(1) < 1e-4) & same[i])
+            on = np.flatnonzero((np.abs(q[i] + q[j] + q).max(1) < 1e-4) & same[i] & ok)
             for k in on[on > j]:
                 if (i, k) not in used and (j, k) not in used:
                     x = np.zeros(n)
@@ -165,7 +166,7 @@ def study(row):
         used = {t for e in cub for t in itertools.combinations(e, 2)}
         same = np.abs(s["r"][sel][:, None] - s["r"][sel][None]).max(2) < 1e-6
         opp = [(i, j) for i, j in np.argwhere(np.triu(np.abs(qs[:, None] + qs[None]).max(2) < 1e-4))
-               if (i, j) not in used]
+               if not {(i, j), (i, i), (j, j)} & used]
         if opp:
             i, j = min(opp, key=lambda t: not same[t])
             x, status = np.zeros(len(sel)), 0

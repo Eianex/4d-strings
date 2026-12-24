@@ -405,6 +405,7 @@ def higgs(key, which=0, kw=9, km=8, mode="strict", limit=200, want="", total=0):
     strict  no term of W or dW made of vevs;
     R       no term of W made of vevs; the F equations of the other fields have two or more terms
             of nearly equal degree, are independent and not more than the D-flat moduli;
+    R2      as R, without the last two conditions, and both members of a hidden doublet may be on;
     weak    only: no F equation has a single leading term. Both members of a hidden doublet may be
             on. This is necessary for F = 0 with small vevs, whatever the coefficients."""
     t0, (c, par) = time.time(), parities(key)
@@ -412,19 +413,19 @@ def higgs(key, which=0, kw=9, km=8, mode="strict", limit=200, want="", total=0):
     print(key, "even", len(e.ids), "clauses", len(e.bad), {t: len(v[1]) for t, v in e.tab.items()},
           e.full, round(time.time() - t0), "s", flush=True)
     strict = mode == "strict"
-    p = Program(e.mo, e.bad if strict else [], e.tab, {}, clash=mode != "weak")
+    p = Program(e.mo, e.bad if strict else [], e.tab, {}, clash=mode not in ("weak", "R2"))
     der = derivatives(e.mo, int(kw))
     if mode == "weak":
         p.cancel(der)
-    if mode == "R":                                       # W = 0 on A, F of the fields outside solvable
+    if mode in ("R", "R2"):                                       # W = 0 on A, F of the fields outside solvable
         full = set()
         for k in range(3, int(kw) + 1):
             full.update(frozenset(r) for r in e.mo.find((), k).tolist())
         full = least(full)
         for x in full:
             p.add({i: 1 for i in x}, -np.inf, len(x) - 1)
-        p.cancel(der, True)
-        for a, b in two_circuits(der, full, len(e.ids)):
+        p.cancel(der, mode == "R")
+        for a, b in two_circuits(der, full, len(e.ids)) if mode == "R" else ():
             p.add({p.sup_f[x]: 1 for x in a} | {p.sup_f[x]: -1 for x in b}, -np.inf, len(a) - 1)
     p.light_higgs(e.tab["H H"])
     p.add({v: 1 for v in p.of["H H"]}, 6, 6)

@@ -10,7 +10,7 @@ Run: python FILE TERMS.npz DRAWS OUT.json [MOST = 3] [DELTA]
 import itertools
 import json
 import sys
-from math import log, pi
+from math import pi
 
 import numpy as np
 import tuned_higgs_draws as td

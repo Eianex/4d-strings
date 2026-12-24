@@ -19,7 +19,6 @@ from b8_forces import FLOOR, LU, XMIN, Tower
 from scipy.optimize import linprog
 
 
-
 class Class(td.Set):
     """The table restricted to a set, in the form of tuned_higgs_draws.Set."""
 

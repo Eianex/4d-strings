@@ -153,7 +153,27 @@ class Exact:
                 z[tuple(np.array(ij).T)] = 0
                 (self.tops if generic_rank(z) == 1 else self.heavy).add(t)
         self.tops, self.heavy = sv.least(self.tops), sv.least(self.heavy)
-        self.programs = 0
+        self.programs, self.cover = 0, []
+
+    def restrict(self, h, pairs, order=5):
+        """Only sets with a one-family top of the doublet h, without the two-family monomials of h
+        of order <= 2, and where each field of the given pairs has a mass term of order <= order.
+        False if that is impossible with all of E on. Necessary for the rules 4 and 7."""
+        m, at = self.m.m, defaultdict(set)
+        if not hasattr(self, "short"):
+            self.short = Short(self.m.n, self.on)
+            self.cover = [sv.least(t for y in self.m.flip[p] for t in sv.monomials(
+                self.m.n, self.on, (x, y), order)) for p in pairs for x in m[p[0]]]
+        for (i, x), (j, y) in itertools.product(enumerate(m["Q"]), enumerate(m["u"])):
+            for t in self.short((x, y, h), 2):
+                at[t].add((i, j))
+        one = {t: len({i for i, _ in ij}) == 1 or len({j for _, j in ij}) == 1
+               for t, ij in at.items()}
+        two = sv.least(t for t, z in one.items() if not z)
+        self.tops = [t for t in sv.least(t for t, z in one.items() if z)
+                     if not any(z <= t for z in two)]
+        self.cuts += two
+        return bool(self.tops) and all(self.cover)
 
     def monomial(self, a):
         """Support of a monomial of W inside a, or None (None: none at any order / up to cap)."""
@@ -175,8 +195,8 @@ class Exact:
 
     def largest(self):
         """Largest D-flat set without known cuts, with a top, not inside a found set."""
-        n, tops = len(self.on), self.tops
-        cols = 2 * n + 1 + len(tops)
+        n, tops = len(self.on), [t for z in (self.tops, *self.cover) for t in z]
+        cols, some = 2 * n + 1 + len(tops), 2 * n + 1
         rows, lo, hi = [], [], []
 
         def add(terms, low, high):
@@ -196,7 +216,9 @@ class Exact:
         for j, t in enumerate(tops):
             for i in t:
                 add({2 * n + 1 + j: 1, self.x[i]: -1}, -np.inf, 0)
-        add({2 * n + 1 + j: 1 for j in range(len(tops))}, 1, np.inf)
+        for z in (self.tops, *self.cover):
+            add({some + j: 1 for j in range(len(z))}, 1, np.inf)
+            some += len(z)
         r = [i for i, t in enumerate(rows) for _ in t]
         c = [j for t in rows for j in t]
         v = [float(z) for t in rows for z in t.values()]
@@ -210,11 +232,15 @@ class Exact:
         assert z.status in (0, 2), z.message
         return None if z.x is None else frozenset(i for i in self.on if z.x[self.x[i]] > .5)
 
-    def maximal(self):
-        """All the maximal sets, one by one."""
+    def maximal(self, until=np.inf):
+        """All the maximal sets, one by one. Stops at the time ``until`` with complete = False."""
+        self.complete = True
         if not self.tops:
             return
         while (a := self.largest()) is not None:
+            if time.time() > until:
+                self.complete = False
+                return
             t = self.monomial(a)
             if t is None:
                 self.found.append(a)
@@ -470,6 +496,62 @@ def every_torus(s, top=2, cap=None, log=print):
         out.append(row)
     return {"tori": len(ls), "tori with more neutral fields": extra,
             "tori with more vectors": vec, "doublets H": len(hs), "need": model.need, "E": out}
+
+
+def light_charm(s, weak=False, seconds=900, log=print):
+    """For each set E of vevs allowed by a matter parity on some torus and each doublet H (fixed
+    or tuned) with a one-family top of order <= 2: all the maximal D-flat sets without W where
+    that top is on, the two-family monomials of H of order <= 2 are off, and each exotic field
+    has a mass term of order <= 5 (weak: the D are exempt). Every vacuum with the rules 1, 2, 4,
+    5 and 7 is a subset of one of them."""
+    ls, sets, doublets = loci(s), {}, {}
+    model = sv.Model(ls[0][1], "generic")
+    at = {field_key(x): i for i, x in enumerate(model.n)}
+    for name, p in ls:
+        m = sv.Model(p, name)
+        for on, _, c, hs, _ in parities(p, m):
+            e = frozenset(at[field_key(m.n[i])] for i in on)
+            for i in hs:
+                h = m.lower[i]
+                doublets[field_key(h)] = h
+                sets.setdefault((e, c), {}).setdefault(field_key(h), []).append(name)
+    pairs = [p for p in model.flip if p[0] not in ("O", "T", "H") and not (weak and p[0] == "D")]
+    out = []
+    for (e, c), hs in sorted(sets.items(), key=lambda t: (-len(t[0][0]), sorted(t[0][0]))):
+        x, done = Exact(model, e, []), {}
+        cuts = list(x.cuts)
+        for k in hs:
+            x.cuts, x.found = list(cuts), []
+            ok = x.restrict(doublets[k], pairs)
+            if not x.tops:
+                continue
+            sign = frozenset(x.tops), frozenset(x.cuts)
+            if sign in done:
+                done[sign]["doublets"].append(k)
+                continue
+            row = done[sign] = {"vevs": len(e), "H_u, H_d": c, "doublets": [k], "where": hs,
+                                "E": sorted(e),
+                                "tops": [sorted(t) for t in x.tops],
+                                "every exotic can be heavy": ok,
+                                "sets": [], "complete": True}
+            out.append(row)
+            t0 = time.time()
+            for a in x.maximal(t0 + seconds) if ok else ():
+                v = {"rank": int(np.linalg.matrix_rank(model.q[sorted(a)]))}
+                for p in model.flip:
+                    if p[0] not in "OTH":
+                        v[" ".join(p)] = [generic_rank(x.o.matrix(
+                            model.m[p[0]], model.flip[p], a)), len(model.m[p[0]])]
+                v["good"] = v["rank"] == model.need and all(
+                    z[0] == z[1] for y, z in v.items()
+                    if y != "rank" and not (weak and y == "D d"))
+                row["sets"].append([sorted(a), v])
+            row["complete"], row["cuts"] = x.complete if ok else True, len(x.cuts)
+            log({y: z if y != "sets" else [len(z), sum(v["good"] for _, v in z)]
+                 for y, z in row.items()
+                 if y not in ("E", "doublets", "tops", "where")}, len(row["tops"]),
+                f"tops, {time.time() - t0:.0f} s", flush=True)
+    return {"tori": len(ls), "rows": out}
 
 
 class Short:

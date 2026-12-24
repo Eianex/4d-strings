@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Z3 x Z6 models of z3xz6_index.py with an extra shift delta of any order (task z3xz6-delta).
 
 The quotient by delta comes first: L -> L' = {x in L: x.delta integer} + Z delta, I -> I'. Then h and

@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Contents and first tests of the hits of z3xz6_delta_scan.py (task z3xz6-delta).
 
 For each hit with an isolated Y of k_Y = 10/3: extra vector-like pairs, fractional charges, and the U(1)

@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Tests of z3xz6_delta_fast.py and z3xz6_delta_model.py (task z3xz6-delta).
 
 `fast TYPE N`     N random classes: Family.counts against zx.Model.net for the nine variants, with the

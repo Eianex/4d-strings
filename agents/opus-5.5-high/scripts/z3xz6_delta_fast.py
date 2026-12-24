@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Classes (h, s) of one invariant lattice I' and a fast colour test (task z3xz6-delta).
 
 Vectors are rows of integers in the basis b of I' (Frame.b). h = c.b/3 + d.b/2, s = x.b/3.

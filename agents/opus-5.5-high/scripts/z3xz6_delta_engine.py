@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Exact modular engine (z3xz6_engine.py) on a hit of z3xz6_delta_scan.py whose delta has order 2, 3 or 6,
 against the index with delta (task z3xz6-delta): net charges of the three torsions, N, tachyons, vectors.
 Run: PYTHONPATH=src;agents/opus-5.5-high/scripts python FILE z3xz6_delta.json FINGERPRINT TYPE

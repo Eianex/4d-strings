@@ -32,12 +32,69 @@ def definitions(wide, out):
     return ok
 
 
+def scan(g, n, block=1 << 14):
+    """Characters of prime order n that ps.Group.scan(n, five=True) keeps: the same tests, but the phases of a type are computed only for the characters
+    still alive. Yields rows; g.tried and g.massive are set as there."""
+    size = [n if d == 0 or d % n == 0 else 1 for d in g.div]
+    co = np.array([[int(v) % n for v in r] for r in g.co], np.float32)
+    eat = np.array([[int(v) % n for v in r] for r in g.eat], np.float32).reshape(-1, len(g.div))
+    wv = np.array([int(v) % n for v in g.w], np.int64)
+    pairs = sorted(g.pairs(), key=lambda p: (len(g.set.get(p[0], [])) + len(g.set.get(p[1], [])), p))
+    total = int(np.prod(size))
+    g.tried = g.massive = 0
+
+    def count(x, t):
+        c = np.zeros((len(x), n), np.int16)
+        ids = g.set.get(t, [])
+        if ids:
+            p = np.rint(x @ co[ids].T).astype(np.int16) % n
+            for q in range(n):
+                c[:, q] = (p == q).sum(1)
+        e = [k for k, s in enumerate(g.eat_type) if s == t]
+        if e:
+            p = np.rint(x @ eat[e].T).astype(np.int16) % n
+            for q in range(n):
+                c[:, q] -= (p == q).sum(1).astype(np.int16)
+        return c
+
+    for lo in range(0, total, block):
+        chi = np.array(np.unravel_index(np.arange(lo, min(total, lo + block)), size)).T
+        for k, d in enumerate(g.div):
+            if d:
+                chi = chi[chi[:, k] * d % n == 0]
+        g.tried += len(chi)
+        w, keep = chi @ wv % n, {}
+        for ta, tb in pairs:
+            if not len(chi):
+                break
+            x = chi.astype(np.float32)
+            ca, cb = count(x, ta), count(x, tb)
+            j = (w[:, None] - np.arange(n)) % n
+            if ta == tb:
+                ok = ~(ca - np.take_along_axis(ca, j, 1)).any(1)
+            else:
+                m = np.minimum(ca, np.take_along_axis(cb, j, 1)).sum(1)
+                ok = (np.minimum(ca.sum(1), cb.sum(1)) - m <= (ps.HU in (ta, tb))) & (ca.min(1) >= 0) & (cb.min(1) >= 0)
+            chi, w, ca, cb, j = chi[ok], w[ok], ca[ok], cb[ok], j[ok]
+            keep = {t: c[ok] for t, c in keep.items()}
+            if ta != tb and tb in ps.FAM:
+                keep[tb] = cb - np.minimum(cb, np.take_along_axis(ca, j, 1))
+                if tb == ps.L:
+                    keep["Hu"], keep["Hu all"], keep["L all"] = ca - np.minimum(ca, np.take_along_axis(cb, j, 1)), ca, cb
+        if len(chi):
+            ok = (np.rint(chi.astype(np.float32) @ co[g.s].T).astype(np.int16) % n == 0).sum(1) >= g.r
+            chi, w, keep = chi[ok], w[ok], {t: c[ok] for t, c in keep.items()}
+        g.massive += len(chi)
+        if len(chi):
+            yield from chi[ps.five_filter(w, n, *(keep[t].astype(np.int64) for t in (ps.Q, ps.U, ps.D, ps.E, "Hu", ps.L, "Hu all", "L all")))]
+
+
 def six(g, two):
     """Order 6: scan with the order-2 characters `two` as parents."""
     size = [1 if d and d % 3 else 3 for d in g.div]
     out, tried, massive = [], 0, 0
     for a in two:
-        keep, w = g.div, [3 * int(x) for x in a]
+        w = [3 * int(x) for x in a]
         # Group.scan lifts mod 2 characters by the p = 2 part; here the lift is the order-3 part, so the blocks are built by hand
         total = int(np.prod(size))
         for lo in range(0, total, 1 << 14):
@@ -49,7 +106,6 @@ def six(g, two):
                 gr = ps.best(opts)
                 if ps.ORDER.index(gr) < 2 and g.flat(g.even([(chi, 6)])):
                     out.append((chi, gr))
-        del keep
     return out, tried, massive
 
 
@@ -90,15 +146,23 @@ def model(name, f, orders, out, most=60):
     t0 = time.time()
     for m in f.mult:
         m.pop("odd", None)
-        assert "type" in m, "a2cubed_rank_fields.py of 1d46caf0 is needed"
     g = ps.Group(f)
     print(name, "G0", g.div, "W", [int(x) for x in g.w], "neutral", len(g.s), "eaten", len(g.eaten), "flat", bool(g.flat(range(len(g.s)))), f"{time.time() - t0:.0f} s {cm.memory():.0f} MB", flush=True)
-    res, surv = ps.study(g, tuple(o for o in orders if o != 6))
-    good = [(n, c, ps.best(g.test([(c, n)]))) for n in surv for c, _ in surv[n]]
+    res, good = {}, []
+    for n in (o for o in orders if o in (2, 3)):
+        got = Counter()
+        for chi in (c for c in scan(g, n) if ps.canonical(c, n)):  # five_filter: nothing of grade A or B is lost
+            gr = ps.best(g.test([(chi, n)]))
+            fl = bool(g.flat(g.even([(chi, n)])))
+            got[f"{gr}, {'D-flat' if fl else 'not D-flat'}"] += 1
+            if fl and gr in "AB":
+                good.append((n, chi, gr))
+        res[n] = {"characters": g.tried, "masses allowed": g.massive, **got}
+        print("  order", n, res[n], f"{time.time() - t0:.0f} s", flush=True)
     if 6 in orders:
-        two = [c for n, c, _ in good if n == 2 and max(min(o["ranks"]) for o in g.test([(c, 2)])) == 3]
+        two = [c for blk in g.scan(2) for c in blk if any(c) and max((min(o["ranks"]) for o in g.test([(c, 2)])), default=0) == 3 and g.flat(g.even([(c, 2)]))]
         size = len(two) * 3.0 ** sum(d == 0 or d % 3 == 0 for d in g.div)
-        if size > 3e7:
+        if size > 1.2e7:
             res[6] = {"skipped": size}
         else:
             got, tried, massive = six(g, two)

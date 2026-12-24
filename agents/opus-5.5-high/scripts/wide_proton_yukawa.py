@@ -25,7 +25,6 @@ import a2cubed_proton_vacuum as pv
 import a2cubed_rank_fields as rf
 import a2cubed_rank_tests as rt
 import numpy as np
-from scipy.optimize import linprog
 
 TOL = 1e-9
 
@@ -84,7 +83,7 @@ class Light(pv.Vacuum):
             self.lt[a] = np.array(la, complex).reshape(len(la), len(A)).T, qa
             self.lt[b] = np.array(lb, complex).reshape(len(lb), len(B)).T, qb
             self.orders[rt.name(b)] = [self.total_rank(ms[: k + 1], pa, pb, size) for k in range(self.k + 1)]
-            eat = sum(t in (a, b) for t in self.g.eat_type) if a != b else 0
+            eat = self.g.eat_type.count(a) if a != b else 0  # the root and its negative are both listed: one pair
             want = min(len(A), len(B)) - (ps.HU in (a, b)) - eat
             if rk < want:
                 self.missing[rt.name(b)] = want - rk

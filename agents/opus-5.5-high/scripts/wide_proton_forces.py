@@ -27,10 +27,10 @@ def reach(t, ms, m_s, floor):
     return log(ms / low) if low >= m_s else a + 2 / 3 * log(m_s / low)
 
 
-def miss(pairs, m_s, floor, vectors=None, cells=np.arange(5.25, 25, 0.5)):
+def miss(pairs, m_s, floor, vectors=None):
     best = (99.0, None)
     ts, vs = list(pairs), list(vectors or {})
-    for x0 in cells:
+    for x0 in np.arange(5.25, 25, 0.5):
         ms = 5.27e17 * sqrt(4 * pi / x0)
         r = rt.INV - rt.SM * log(ms / rt.MZ) / 2 / pi - rt.SUSY * log(ms / m_s) / 2 / pi
         n = len(ts) + len(vs)

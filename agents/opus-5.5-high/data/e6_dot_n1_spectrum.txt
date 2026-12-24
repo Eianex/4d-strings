@@ -38,13 +38,13 @@ Standard Model content (l1, l2, lw, 6Y): (number, conjugates, net, by sector)
    (0, 0, 0, -6) 9 6 3 {2: (9, 6)}
 anomalies (left-handed, trace over all multiplets):
   sum Y 0.000000  sum Y^3 -0.000000
-  factor 0: G^2 Y 0.000000, G^3 -0.000000 
+  factor 0: G^2 Y 0.000000, G^3 -0.000000
   factor 1: G^2 Y -0.000000, G^3 0.000000 doublets 18
   factor 2: G^2 Y -0.000000, G^3 0.000000 doublets 18
   factor 3: G^2 Y -0.000000, G^3 0.000000 doublets 18
   factor 4: G^2 Y 0.000000, G^3 0.000000 doublets 18
-  factor 5: G^2 Y 0.000000, G^3 0.000000 
-  factor 6: G^2 Y 0.000000, G^3 -0.000000 
+  factor 5: G^2 Y 0.000000, G^3 0.000000
+  factor 6: G^2 Y 0.000000, G^3 -0.000000
   the 560 cubic anomalies against (t_i g_jk + ..)/12: largest difference 5.0e-15, largest component 0.0000, |Tr q| 0.0000, t.Y -0.000000
   one loop, everything massless: b_3 20.000 b_2 3.000 b_Y 26.333
 == golay 21 susy {'Q': 3, 't': 20, 'T': 14, 'L': 9, 'e': 147} k_Y 4.33333
@@ -91,7 +91,7 @@ Standard Model content (l1, l2, lw, 6Y): (number, conjugates, net, by sector)
    (0, 0, 0, -6) 33 30 3 {0: (8, 9), 1: (8, 0), 2: (13, 17), 3: (4, 4)}
 anomalies (left-handed, trace over all multiplets):
   sum Y -0.000000  sum Y^3 0.000000
-  factor 0: G^2 Y 0.000000, G^3 -0.000000 
+  factor 0: G^2 Y 0.000000, G^3 -0.000000
   factor 1: G^2 Y 0.000000, G^3 0.000000 doublets 26
   factor 2: G^2 Y -0.000000, G^3 0.000000 doublets 20
   factor 3: G^2 Y 0.000000, G^3 0.000000 doublets 26
@@ -154,10 +154,10 @@ Standard Model content (l1, l2, lw, 6Y): (number, conjugates, net, by sector)
    (0, 0, 0, -6) 20 17 3 {0: (3, 0), 1: (2, 2), 2: (5, 9), 3: (10, 6)}
 anomalies (left-handed, trace over all multiplets):
   sum Y 0.000000  sum Y^3 0.000000
-  factor 0: G^2 Y 0.000000, G^3 -0.000000 
+  factor 0: G^2 Y 0.000000, G^3 -0.000000
   factor 1: G^2 Y 0.000000, G^3 0.000000 doublets 46
   factor 2: G^2 Y 0.000000, G^3 0.000000 doublets 22
-  factor 3: G^2 Y 0.000000, G^3 -0.000000 
+  factor 3: G^2 Y 0.000000, G^3 -0.000000
   factor 4: G^2 Y 0.000000, G^3 0.000000 doublets 58
   the 560 cubic anomalies against (t_i g_jk + ..)/12: largest difference 8.0e-15, largest component 4.1312, |Tr q| 30.9839, t.Y 0.000000
   one loop, everything massless: b_3 -0.000 b_2 23.000 b_Y 45.000

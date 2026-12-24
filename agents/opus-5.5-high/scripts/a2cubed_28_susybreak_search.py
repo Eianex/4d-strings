@@ -48,7 +48,7 @@ class Program(vc.Program):
         x = -b.xi / np.linalg.norm(b.xi)
         self.add({self.f0 + a: v for a, v in enumerate(x)} | {self.f0 + 11 + a: -v for a, v in enumerate(x)}, d, np.inf)
 
-    def pairs(self, e):
+    def pairs(self, e, types=None):
         """A charged field with lam.Q < 0 must be matched to a partner."""
         import a2cubed_28_susybreak_lib as lib
 
@@ -62,8 +62,16 @@ class Program(vc.Program):
             by.setdefault((t, 0, i), []).append(self.oz + c)
             by.setdefault((t, 1, j), []).append(self.oz + c)
         for t, both in name.items():
+            if types and t not in types:
+                continue
             for s, fs in enumerate(both):
                 for i, f in enumerate(fs):
+                    for (t1, i1, j1), c in zip(self.z, itertools.count(self.oz)) if s == 0 else ():
+                        if (t1, i1) == (t, i):               # W neutral: lam.Q of the pair = - sum over vevs >= 0
+                            h = both[1][j1]
+                            r = {k: self.row(f).get(k, 0) + self.row(h).get(k, 0) for k in {*self.row(f), *self.row(h)}}
+                            m = self.down[f] + self.down[h]
+                            self.add(r | {c: -m}, -m, np.inf)
                     self.add(self.row(f) | {v: self.down[f] for v in by.get((t, s, i), ())}, 0, np.inf)
         self.name = name
 
@@ -116,6 +124,21 @@ class Program(vc.Program):
         if r.x is None:
             return r.message, None, None, None
         return r.message, [i for i in range(self.n) if r.x[i] > 0.5], -r.fun, -(r.mip_dual_bound or 0)
+
+
+def prune(tab, bad):
+    """Mass terms whose vevs already switch on W or dW can never be used."""
+    size = max((max(x) for x in bad), default=0) + 200
+    b = np.zeros((len(bad), size), bool)
+    for k, x in enumerate(bad):
+        b[k, list(x)] = True
+
+    def ok(x):
+        a = np.ones(size, bool)
+        a[list(x)] = False
+        return not (~(b & a).any(1)).any()
+
+    return {k: y for k, z in tab.items() if (y := [x for x in z if ok(x)])}
 
 
 def neutral_table(e, fields, km):

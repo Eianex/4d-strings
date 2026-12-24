@@ -7,7 +7,12 @@ Parte de `model/opus-5.5-high` @ e2ed46ac y de `a2cubed-28` @ 4ccab8b5 (solo lec
 
 1. *Heuristic (aritmética).* Con M_s = 5·10¹⁷ GeV y todos los vevs iguales, el canal dominante es el de los U(1) rotos, m ≈ F/v. Pide N = 7–9 con v = 0,1, 9–13 con 0,2 y 11–16 con 0,3. **Todo F de grado ≤ 6 es demasiado fuerte**: da m_S ≥ 5·10¹³ GeV.
 2. *Numerical, programa entero terminado.* **No hay ningún conjunto dentro de la paridad que cumpla a la vez** D = 0, ninguna ecuación F hasta grado 6 y ningún escalar con masa al cuadrado negativa, si las masas de W se cuentan hasta orden 5. Sigue siendo imposible si solo se prohíben las F de grado 3.
-   La razón es el signo de λ·q: el Fayet–Iliopoulos obliga a que algunos campos cargados tengan λ·q < 0, y esos no encuentran pareja. En curso: órdenes 6 y 7.
+   También es imposible con masas hasta orden 6, y solo con los campos cargados. Con orden 7 el programa no terminó en 500 s: abierto.
+   La razón es el signo de λ·q: el Fayet–Iliopoulos obliga a que algunos campos cargados tengan λ·q < 0, y esos no encuentran pareja. 
+
+3. *Numerical.* **El conjunto `vacuum_degree6_24of25` no se sostiene.** Sus tres ecuaciones F de un solo término (6 vevs) dan F ≈ 10⁻⁷ a 10⁻⁴ M_s², pero V baja hasta cero en 8 de 8 sorteos con W completo hasta grado 7: un vev del conjunto se va a cero (el campo 17 en 7 de 8) y aparecen vevs pequeños (10⁻⁶ a 10⁻²) en campos que estaban apagados.
+   En el punto final F = D = 0, quedan solo el Modelo Estándar y la paridad, y el H_u ligero sigue siendo el del top. Es decir: la supersimetría vuelve.
+4. *Numerical.* Desde 20 puntos al azar con los 67 campos y W completo hasta grado 8, V baja siempre: 4 llegan a cero exacto y los demás siguen bajando despacio (V < 4·10⁻¹⁵, sin punto estacionario). No ha salido ningún mínimo con F ≠ 0.
 
 ---
 

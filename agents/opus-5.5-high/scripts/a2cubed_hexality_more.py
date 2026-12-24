@@ -213,16 +213,19 @@ def study(row, known, defs, steps):
         fa = [(c, n) for c, _, n in A if fl.look(g.even([(c, n)]))[0]["D"] == "possible"]
         fb = [(c, n) for c, _, n in B if fl.look(g.even([(c, n)]))[0]["D"] == "possible"]
         res["products of lifts"] = {"order 4 side": len(fa), "order 9 side": len(fb)}
-        for (a, _), (b, _) in itertools.product(fa, fb):
-            chi = (9 * a + 4 * b) % 36
-            y = net.nets(chi[None], 36)
-            if not y or not hs.good(y[0][1], 36):
-                continue
-            r, p = fl.look(g.even([(a, 4), (b, 9)]))
-            old = not (a % 2).any() and not (b % 3).any()
-            tab[("order 6, " if old else "new, ") + ("D = 0 impossible" if p is None else f"U(1) left {r['U1 left']}")] += 1
-            if not old and p is not None:
-                found.append({"chi36": [int(v) for v in chi], "charges / 36": y[0][1], "left": r["U1 left"], "on": len(p)})
+        for b, _ in fb:
+            for lo in range(0, len(fa), 256):
+                part = [a for a, _ in fa[lo:lo + 256]]
+                chis = np.array([(9 * a + 4 * b) % 36 for a in part], np.int64)
+                for i, c in net.nets(chis, 36):
+                    if not hs.good(c, 36):
+                        continue
+                    a = part[i]
+                    r, p = fl.look(g.even([(a, 4), (b, 9)]))
+                    old = not (a % 2).any() and not (b % 3).any()
+                    tab[("order 6, " if old else "new, ") + ("D = 0 impossible" if p is None else f"U(1) left {r['U1 left']}")] += 1
+                    if not old and p is not None:
+                        found.append({"chi36": [int(v) for v in chis[i]], "charges / 36": c, "left": r["U1 left"], "on": len(p)})
         found.sort(key=lambda v: v["left"])
         res["products of lifts"] |= {"good charges": dict(tab), "best": found[:4]}
     res["seconds"], res["MB"] = round(time.time() - t0), round(cm.memory())

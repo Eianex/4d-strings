@@ -221,8 +221,8 @@ def content(row, known, defs):
     par = [(c, q) for c, q in two if (q["m"], q["x"]) == (0, 1)]
     cls = {"hexality": [(c, q) for c, q in three if q["w"] == 0 and q["m"] == 0 and q["x"] == 0 and q["t"]],
            "R": [(c, q) for c, q in three if q["w"] and q["t"] == 0 and (q["m"] + q["w"]) % 3 == 0 and (q["x"] - 2 * q["w"]) % 3 == 0]}
-    res["characters"] = {"order 2": n2, "order 3": n3, "family-independent, masses, order 2": len(two), "order 3": len(three), "matter parity": len(par),
-                         "baryon triality": len(cls["hexality"]) // 2, "R order 3": len(cls["R"]) // 2, "tried order 3": n3}
+    res["characters"] = {"tried order 2": n2, "tried order 3": n3, "family-independent, masses, order 2": len(two), "family-independent, masses, order 3": len(three), "matter parity": len(par),
+                         "baryon triality": len(cls["hexality"]) // 2, "R order 3": len(cls["R"]) // 2}
 
     def flats(gens):
         return fl.look(g.even(gens))

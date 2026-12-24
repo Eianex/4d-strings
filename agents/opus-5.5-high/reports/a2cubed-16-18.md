@@ -2,6 +2,12 @@
 
 `opus-5.5-high` (Opus 5.6), tarea a2cubed-16-18, 24 de diciembre de 2026. En curso. IDs R7090 a R7109, solo propuestas.
 
+## Resultados parciales
+
+* **El 16 cae por las fuerzas:** fallo mínimo 2,7 en 1/α con todas las masas libres. *Symbolic a un lazo.*
+* **El 18 cae por el top:** ningún Q u H_u hasta un vev, con los 103 campos neutros encendidos; hay a dos. El bottom sí es cúbico. *Numerical, exacto en las reglas.* Las fuerzas casarían con 3 masas elegidas.
+* En el 18, trialidad bariónica plana con neutrinos de Majorana para las tres familias; hexalidad, no: D = 0 deja dos U(1) de más. *Numerical.*
+
 ---
 
 # Criterios, escritos antes de calcular

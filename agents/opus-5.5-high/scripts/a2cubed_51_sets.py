@@ -20,7 +20,7 @@ import a2cubed_proton_sym as ps
 import a2cubed_proton_thin as thin
 import a2cubed_proton_vacuum as pv
 import numpy as np
-from a2cubed_51_cone import D, E, HU, L, Q, U, W3
+from a2cubed_51_cone import HU, W3, D, E, L, Q, U
 from scipy.optimize import linprog
 
 NAMES = {Q: "Q", U: "u", D: "d", L: "L", E: "e", W3: "W"}
@@ -270,7 +270,7 @@ def main(path, line, k, late, seconds, *hds):
             print("H_u", m.name(h), "H_d", m.name(hd), s, f"{time.time() - t0:.0f} s {cm.memory():.0f} MB", flush=True)
             if on:
                 used = defaultdict(list)
-                for e, (n, kk, ids) in p.kind.items():
+                for e, (n, kk, _ids) in p.kind.items():
                     if p.sol[e] > 0.5:
                         used[n].append(kk)
                 print("  entries", {a: sorted(b) for a, b in used.items()})

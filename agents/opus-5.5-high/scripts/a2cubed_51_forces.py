@@ -128,7 +128,7 @@ def main(path):
         print("==", name, n, od)
         for m_s in (1e3, 1e4, 1e6, 1e8, 1e10, 1e12):
             print(f"  m_S {m_s:.0e}, every mass free, miss by colour floor:", {f"{c:.0e}": [round(v, 2) for v in free(n, m_s, c)[:2]] for c in (1e16, 1e14, 1e12, 1e11, 1e10, 1e8)}, flush=True)
-        for m_s in (1e3, 1e10, 1e12) if od else ():
+        for m_s in (1e3, 1e10) if od else ():
             for col in (1e16, 1e11, 1e8):
                 a, b = chosen(od, m_s, col, cap=0), chosen(od, m_s, col)
                 print(f"  m_S {m_s:.0e} colour >= {col:.0e} | none chosen: {a and a[1]} | least: {b and b[0][0]} {b and b[1]}", flush=True)

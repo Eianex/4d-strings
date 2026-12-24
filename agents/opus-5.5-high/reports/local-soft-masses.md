@@ -3,7 +3,15 @@
 Tarea `soft-masses`, opus-5.5-high (Opus 5.6), 24 de diciembre de 2026. Continúa `s5c-joint` (3c518d02), que no está integrado.
 Identificadores propuestos: R6310 a R6319.
 
-## 0. Resultado de la parte 2 (detalle en §11)
+## 0. Resultado de la parte 3 (detalle en §13)
+
+**Cerrado: con los 17 vevs, F = D = 0 a órdenes 4 y 5 y el condensado oculto no caben juntos.** Σ|F|² es siempre al menos 4 m₃/₂² M_P², y hace
+falta 3 o menos. Vale para cualquier toro, cualquier coeficiente y también para los otros 383 conjuntos de vevs de `s5c-decision`. *Symbolic, con métrica 1.*
+
+* Con los límites de control, el mínimo que encuentro es 12, 14 y 17 m₃/₂² M_P² en los toros 1, 2 y 3. *Numerical.*
+* **m₃/₂ no puede venir solo de ese condensado.** El punto 3 se queda sin origen conocido para su m_S.
+
+## 0b. Resultado de la parte 2 (detalle en §11)
 
 **Veredicto por la regla de §10: indeciso. No he calculado las masas que se pedían, y el punto 3 tiene un problema anterior.**
 
@@ -283,7 +291,7 @@ esos mismos términos, sin vevs de más. El recuento de modos cero del plano 1 t
 
 **Los campos apagados** 3, 5, 6 y 28, por unidad de k y sumando los términos en valor absoluto, o sea como cota:
 
-* Con dilatón, sin la masa oculta: entre 0,02 y 0,2. Es un rango porque el punto guardado no cumple F = 0 exactamente.
+* Con dilatón, sin la masa oculta: unos 0,09. *(Corregido en la parte 3: antes ponía de 0,02 a 0,2, porque faltaba g_st en los acoplos de orden 5.)*
 * Con el empuje de la masa oculta: unos 3. Tampoco lleva supresión, y puede pasarse del rango central.
 
 **Prueba de fuerzas.** Porcentaje de sorteos que pasa. El intervalo recorre los tres sorteos de los pares y dos semillas:
@@ -306,9 +314,10 @@ s₂₂, s₂₅ y s₂₆. Los campos apagados y los U(1) absorben parte. Queda
 | | punto 1 | punto 2 | punto 3 |
 |---|---:|---:|---:|
 | un solo término en m_h | 281 | 220 | 232 |
-| la mezcla de los dos términos que más lo reduce | 16 | 12 | 172 |
 
-* Esa mezcla mejor exige que los dos términos casi se cancelen.
+*Corregido en la parte 3.* Aquí había una segunda fila, «la mezcla que más lo reduce: 16, 12 y 172». **Era falsa.** Con F = 0 exacto los dos términos de m_h
+son proporcionales, y ninguna mezcla cambia el resultado. Salía del pequeño error de F en los puntos guardados. Quitando ese error quedan 294, 229 y 249.
+
 * Con F tan grande, la energía no es cero y m_S = m₃/₂ deja de valer. También dejan de valer las fórmulas de masas que uso en la tabla.
 * El número es grande sobre todo porque varios de esos vevs están en 0,01–0,07. Otros vevs lo bajarían; no lo he buscado, porque moverlos queda
   fuera del encargo.
@@ -331,7 +340,7 @@ amplitud que la necesitaba no da la masa.
 * **R6316** *S5c: a Kahler term X Xbar s sbar alone gives no fermion mass; a factor 1 + c X Xbar in the hidden quark mass gives c m_3/2 / 3* (numerical)
 * **R6317** *S5c, 17-vev support: the selection rules allow every leftover pair in the hidden quark mass at the same order 3 as the mass itself; corrects the "order v^2" of R6312* (symbolic)
 * **R6318** *S5c point 3: with that coefficient between 0.1 and 10 the force test stays undecided; dilaton breaking passes in 0.4 to 11 per cent of the draws* (heuristic)
-* **R6319** *S5c points 1-3: with the hidden condensate as the origin of m_3/2, F along the free directions exceeds the zero-energy bound by at least 12 in |F|^2, so they are not stationary* (numerical, unit metric)
+* **R6319** *S5c points 1-3: with the hidden condensate as the origin of m_3/2, sum |F|^2 along the free directions is about 230 to 290 times the zero-energy value, so they are not stationary* (numerical, unit metric; corregido en la parte 3)
 
 ```
 python agents/opus-5.5-high/scripts/e6_s5c_hidden_mass.py JOINT.json     # 10 s
@@ -366,3 +375,84 @@ haría falta para romperlo; φ_a pequeños, con el valor que haría falta para r
 * **Indeciso:** los pesos salen pero falla otro supuesto. Se dice cuál.
 
 Si una minimización baja de la cota, el argumento o el código está mal: paro y lo digo.
+
+## 13. Parte 3: resultado
+
+**Veredicto por la regla de §12: cerrado.** No he buscado otros vevs ni otros toros (paso 3 del encargo), porque la cota vale para todos.
+
+**La demostración.** Notación de §12: κ² = g_st²α′/4 y a = κ² Σ|s_i|², sin contar el vev 31.
+
+1. Con peso 1 para cada vev y 0 para el 31, los dos o cuatro términos de cada P_a pesan lo mismo (3 o 4). Los dos de m_h pesan 3.
+2. Por eso, donde P_a = 0, los campos apagados desaparecen de la suma: Σ p_i s_i F_i = W(1 + a). Los dos sumandos son positivos, así que nada los cancela.
+3. Por Cauchy, Σ|F|²/|W|² ≥ (1 + a)²/a. Esa función nunca baja de 4.
+
+*Symbolic.* Un programa lineal encuentra pesos entre 0 y 1 en los 384 conjuntos de vevs, así que la cota vale en todos.
+
+**Comprobación.** R es Σ|F|²/(3|W|²) solo de los vevs; hace falta R ≤ 1. Doce minimizaciones por toro con F = D = 0 y vevs entre 0,01 y el límite
+de control, y seis sin D ni límite:
+
+| | toro 1 | toro 2 | toro 3 |
+|---|---:|---:|---:|
+| R en el punto guardado | 294 | 229 | 249 |
+| cota de R con D = 0 y control, para cualquier W | 1,84 | 2,17 | 2,66 |
+| **mínimo de R con F = D = 0 y control** | **3,9** | **4,5** | **5,7** |
+| mínimo de R con F = 0 solo (vevs hasta 5) | 1,3335 | 1,3335 | 1,3335 |
+
+* La última fila es el control: la cota absoluta es 4/3, se alcanza y no se cruza.
+* El mínimo solo mira R. En él no he comprobado top, pares ni fuerzas.
+* Para llegar ahí basta mover los vevs, pero no se baja de 3,9.
+
+**Supuestos, uno a uno**
+
+| supuesto | estado |
+|---|---|
+| W y m_h no tienen términos de órdenes 6 a 8 y 4 a 7, respectivamente | symbolic |
+| w ∝ m_h^{1/3}: SU(3) con un solo par 3 + 3̄ | literature, sin referencia abierta aquí |
+| dilatón, módulos del toro, U(1) anómalo | no hacen falta: sus F² y D² solo suman |
+| métrica 1 para los vevs | para llegar a R = 1, un término cuártico tendría que cambiarla entre 2,2 y 3,1 veces su valor; el límite de control es δ < 0,5 |
+| campos apagados pequeños | harían falta de unos 0,18/√α′, como los vevs grandes; con masas ≥ 4·10⁻⁴/√α′ se quedan por debajo de 0,01 M_P. Heuristic |
+| P_a exactamente cero | los puntos lo cumplen al 0,4 %; lo he impuesto retocando los coeficientes en esa medida |
+
+**El orden 18.** La pregunta es sobre los órdenes 4 y 5, pero ese es el siguiente término de W. Mi argumento solo no lo descarta. Junto con el peso R de
+`local-dilaton` y la F del dilatón, sí:
+
+* Σ|F|² ≤ 3 pide |w| ≤ 0,11 |W|, porque la F del dilatón es unas 26 veces w. Entonces casi todo W sería de orden 18.
+* La simetría R da a ese W peso 4 y pide |w/5 + 4W₁₈ + pequeño| ≤ 0,4 |W|. Pero vale al menos 3,5 |W|. *Heuristic: usa la fórmula del dilatón a nivel árbol.*
+* Por tamaño no basta para descartarlo: con coeficientes en el límite de control podría llegar a m_S si los vevs suben al tope.
+
+**Qué queda como origen de m₃/₂**
+
+| origen | en S5c |
+|---|---|
+| condensado de SU(3) solo | cerrado aquí |
+| condensado y orden 18 | cerrado con la F del dilatón (arriba y `local-dilaton`) |
+| segundo condensado | no hay: en el toro genérico, SU(3) es el único grupo oculto; en el racional los otros no se hacen fuertes con su materia (`local-dilaton`) |
+| un W₀ constante, de peso cero | no contradice la cota. El condensado sería entonces una parte pequeña. No se conoce ninguna fuente en el modelo |
+| vacíos con campos impares | sin mirar; quedan fuera de los pesos |
+
+`local-dilaton` propone como fuente de W₀ las líneas de Wilson con invariante de Chern–Simons fraccionario. Sigue siendo *conjecture*: no sé si las de S5c lo tienen.
+
+**Consecuencias**
+
+* m_S = m₃/₂ con la escala del condensado, que usa `s5c-joint`, no sale de un vacío. En esos puntos m_S es un dato puesto a mano.
+* Top, charm, bottom, tau y masas de pares no usan el condensado. La prueba de fuerzas sí, a través de m_S.
+* La masa c·m₃/₂/3 de la parte 2 era para m₃/₂ solo del condensado. Con un W₀ aparte baja en proporción a w/W. No la he rehecho.
+
+**Errores míos corregidos.** Faltaba g_st en los acoplos de orden 5 de `e6_s5c_hidden_mass.py`, y las mezclas 16, 12 y 172 eran falsas (§11). Al rehacerlo, la
+tabla de fuerzas de la parte 2 sale idéntica. Mi primera versión de este cálculo daba mínimos sin sentido por una proyección mal condicionada; la corregí antes de
+usar ningún número.
+
+**Títulos propuestos**
+
+* **R6530** *S5c, all 384 supports: with W of order 4-5 and one hidden SU(3) condensate w ~ m_h^(1/3), sum |F|^2 >= 4 |W|^2 for any torus and any coefficients, so V > 0 and m_3/2 cannot come from that condensate alone* (symbolic, unit metric)
+* **R6531** *S5c points 1-3: least sum |F|^2 / (3 |W|^2) with F = D = 0 inside the control window is 3.9, 4.5 and 5.7; without D and window it saturates 4/3* (numerical)
+* **R6532** *S5c: adding W of order 18 does not help once the dilaton F-term and the R weight of R6390 are used* (heuristic)
+
+```
+python agents/opus-5.5-high/scripts/e6_s5c_condensate_slope.py JOINT.json     # unos 2 min
+```
+
+`PYTHONPATH` como en §11, más la carpeta de `e6_s5c_top.py`. `ruff check` pasa. Sin pytest, Lean ni GitHub Actions. Memoria no medida.
+
+**Siguiente paso exacto:** mirar si las líneas de Wilson de S5c tienen invariante de Chern–Simons fraccionario, y qué W₀ darían. Es la única fuente nombrada que
+la cota no cierra. Si es cero, S5c se queda sin origen de m₃/₂ con campos pares.

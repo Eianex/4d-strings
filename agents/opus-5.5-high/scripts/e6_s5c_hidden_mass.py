@@ -26,6 +26,7 @@ PAIRS = {"octet 1": (1, 9), "octet 2": (183, 185), "triplet 1": (0, 7), "triplet
 HIDDEN = (4, 138)
 LAMBDA = {"0.3 to 3": (.3, 3.), "0.1 to 3": (.1, 3.), "0.3 to 10": (.3, 10.)}
 OFF = (3, 5, 6, 28)
+G_ST = .7 / 1.41 / .34961542303466187                 # as in s5c-joint; order-5 couplings carry it
 
 
 def zero_modes(fractions):
@@ -114,7 +115,7 @@ def off_fields(c3):
         a = [i for i in f if i in OFF]
         rest = [i for i in f if i not in OFF]
         if len(a) == 1 and all(i in z for i in rest):
-            val = (re + 1j * im) * np.prod([z[i] for i in rest])
+            val = (re + 1j * im) * np.prod([z[i] for i in rest]) * (G_ST if len(f) == 5 else 1)
             pieces[a[0]].append((len(f), val))
             for i in rest:
                 jac[OFF.index(a[0]), on.index(i)] += val / z[i]
@@ -152,7 +153,8 @@ def runaway(c3):
         a, rest = [i for i in f if i in OFF], [i for i in f if i not in OFF]
         if len(a) == 1 and all(i in on for i in rest):
             j = [on.index(i) for i in rest]
-            jac[OFF.index(a[0]), j] += (re + 1j * im) * np.prod(z[j]) / z[j]
+            jac[OFF.index(a[0]), j] += (re + 1j * im) * np.prod(z[j]) / z[j] * (
+                G_ST if len(f) == 5 else 1)
     gauge = (T.q[[S[i] for i in on]] * z[:, None]).T.astype(complex)
     # free directions: jac . dz = 0 and orthogonal to the gauge orbits
     u, s, vh = np.linalg.svd(np.r_[jac / np.linalg.norm(jac, axis=1)[:, None],

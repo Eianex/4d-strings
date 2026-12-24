@@ -33,34 +33,36 @@ TYPES = {"d": ("M", "mo", 9), "e": ("mE",), "L": ("mL", "mH")}
 WANT = {"yu": ((-5.2, 1.3), (-2.5, 0.9), (0, 9)), "yd": ((-4.7, 1.2), (-3.4, 1.1), (-1.9, 0.9)), "ye": ((-5.0, 1.2), (-2.7, 1.1), (-1.7, 0.9))}
 
 
+FMS = 10 ** np.arange(3.4, 12.01, 0.4)
+
+
 class Forces:
-    """min over (x, m_S) of max |F_a|; pairs as lists of masses in GeV."""
+    """min over x of max |F_a|, by m_S (FMS); pairs = {type: masses in GeV}. Largest error against the two-loop code 0.4."""
 
     def __init__(self):
-        self.ms = 10 ** np.arange(3.4, 12.01, 0.2)
-        self.x = np.arange(5.6, 14.01, 0.1)
+        self.x = np.arange(5.6, 14.01, 0.2)
         m = tl.Model(content={})
-        z = np.array([[x, log(s)] for x in self.x for s in self.ms])
-        self.f0 = m.miss(z).reshape(len(self.x), len(self.ms), 3)
+        z = np.array([[x, log(s)] for x in self.x for s in FMS])
+        self.f0 = m.miss(z).reshape(len(self.x), len(FMS), 3)
         self.end = m.end(self.x)
-        self.b = {t: tuple(tl.piece(*tl.EXTRA[t], k)[0] for k in "fs") for t in tl.EXTRA}
+        self.b = {t: tuple(tl.piece(*tl.EXTRA[t], k)[0] / 2 / pi for k in "fs") for t in tl.EXTRA}
+        self.free = np.log(10 ** np.arange(3, 11.1, 1.0))
+        self.one = {t: self.shift(t, self.free[:, None]) for t in "6T"}
 
-    def grid(self, pairs):
-        f = self.f0.copy()
-        lm = np.log(self.ms)
-        for t, m in pairs.items():
-            m = np.log(np.maximum(m, 1.0))
-            s = np.maximum(self.end[:, None] - m, 0).sum(1)              # fermions, sum over copies
-            r = np.maximum(self.end[:, None, None] - np.maximum(m[None, None], lm[None, :, None]), 0).sum(2)
-            f -= (self.b[t][0][None, None] * s[:, None, None] + self.b[t][1][None, None] * r[:, :, None]) / 2 / pi
-        return np.abs(f).max(2).min(0)                                   # by m_S
+    def shift(self, t, m):
+        """Effect of copies of type t with ln masses m (..., copies): (..., x, m_S, 3)."""
+        s = np.maximum(self.end[:, None] - m[..., None, :], 0).sum(-1)
+        r = np.maximum(self.end[:, None, None] - np.maximum(m[..., None, None, :], np.log(FMS)[:, None]), 0).sum(-1)
+        return s[..., None, None] * self.b[t][0] + r[..., None] * self.b[t][1]
 
-    def free(self, pairs):
-        """The same if the sextet or the weak triplet has no mass term in the table: its mass is then free from 1 TeV to 1e11 GeV."""
+    def __call__(self, pairs):
+        """A sextet or weak triplet without a mass term in the table (0) has a free mass from 1 TeV to 1e11 GeV."""
         lack = [t for t in "6T" if pairs[t][0] < 1e3]
-        g = np.array([self.grid(pairs | {t: np.array([m]) for t, m in zip(lack, x, strict=True)})
-                      for x in itertools.product(10 ** np.arange(3, 11.1, 1.0 if len(lack) < 2 else 2.0), repeat=len(lack))])
-        return g.min(0)
+        f = self.f0 - sum(self.shift(t, np.log(np.maximum(m, 1.0))) for t, m in pairs.items() if t not in lack)
+        f = f[None]
+        for t in lack:
+            f = (f[:, None] - self.one[t][None]).reshape(-1, *self.f0.shape)
+        return np.abs(f).max(3).min((0, 1))
 
 
 class Joint:
@@ -93,7 +95,8 @@ class Joint:
         self.murow = (d["ten"] == self.names.index("mH")) & (d["ent"] // nd == d["top"])
         z = np.random.default_rng(6).normal(size=d["shape"]["mH"])       # picks H_u(top) if several pairs are massless
         z[d["top"]] = 0
-        self.tiny = 1e-15 * z
+        self.tiny = 1e-14 * z
+        self.tinye = 1e-14 * np.random.default_rng(7).normal(size=d["shape"]["mE"])   # and any three massless e
 
     def draw(self, rng):
         n, s = len(self.pos), self.d["size"]
@@ -209,10 +212,11 @@ class Joint:
     def physics(self, x):
         """Masses, Yukawas over g, proton, forces."""
         r, sv = {}, lambda m: np.linalg.svd(m, compute_uv=False)
-        mass = {k: sv(x[k]) for k in ("M", "mo", "mE", "mL")}
+        mass = {k: sv(x[k]) for k in ("M", "mE", "mL")}
+        mass["mo"] = sv(x["mo"][1:])                                     # row 0 only meets column 4: both belong to the sextet
         mh = sv(x["mH"])
-        x = x | {"mH": x["mH"] + self.tiny}
-        r["d"] = np.r_[mass["M"], mass["mo"]]                            # 10: nine pairs and one part of the sextet
+        x = x | {"mH": x["mH"] + self.tiny, "mE": x["mE"] + self.tinye}
+        r["d"] = np.r_[mass["M"], mass["mo"]]                            # nine pairs
         r["e"], r["L"], r["mu"] = mass["mE"], np.r_[mass["mL"], mh[:-1]], float(mh[-1])
         r["six"], r["W3"], r["even d"] = abs(x["six"][0, 0]), abs(x["W3"][0, 0]), mass["M"]
         u = np.linalg.svd(x["mH"])[0]
@@ -221,11 +225,8 @@ class Joint:
         r["z"] = z
         for k, n in (("yu", "u"), ("yd", "d"), ("ye", "e")):
             r[k] = z["y"][n]                                             # light to heavy
-        d = np.sort(r["d"])
-        near = int(np.argmin(np.abs(np.log(np.maximum(d, 1e-30)) - log(max(r["six"], 1e-30)))))
-        d = np.delete(d, near)                                           # the entry that belongs to the sextet
-        r["pairs"] = {"6": MS * np.array([r["six"]]), "T": MS * np.array([r["W3"]]), "d": MS * d, "L": MS * r["L"], "e": MS * r["e"]}
-        r["forces"] = self.forces.free(r["pairs"])
+        r["pairs"] = {"6": MS * np.array([r["six"]]), "T": MS * np.array([r["W3"]]), "d": MS * r["d"], "L": MS * r["L"], "e": MS * r["e"]}
+        r["forces"] = self.forces(r["pairs"])
         return r
 
 
@@ -305,13 +306,12 @@ def judge(r):
     """Penalties and numbers of one point in field space."""
     w, c = WEIGHT, {}
     light = {k: int((np.array(r[k]) < 1e-12).sum()) for k in ("d", "e", "L")}
-    light["d"] = max(0, light["d"] - (r["six"] < 1e-12))
     c["massless"] = w["massless"] * sum(light.values())
     p5, p6 = proton(r["z"])
     need = 10 + p5 / 2
     f = r["forces"]
     lm = np.log10(FMS)
-    tot = w["forces"] * np.minimum(f, 12) + w["dim5"] * np.maximum(0, need - lm)
+    tot = w["forces"] * np.minimum(f, 25) + w["dim5"] * np.maximum(0, need - lm)
     k = int(tot.argmin())
     c["forces and dim5"] = float(tot[k]) + w["dim5"] * min(max(0, need - 10.3), 4)
     c["dim6"] = w["dim6"] * min(max(0, p6 / 2), 6)
@@ -321,11 +321,8 @@ def judge(r):
             fl += min(max(0, abs(np.log10(max(x, 1e-30) / top) - g) - h), 7)
     c["flavour"] = w["flavour"] * fl + 3 * max(0, 0.9 - r["top weight"])
     return c, {"light": light, "p5, p6": (p5, p6), "need": need, "forces": float(f.min()), "forces at": float(FMS[f.argmin()]),
-               "forces above need": float(f[lm >= min(need, 12) - 0.11].min()), **{t: [float(f"{x:.2g}") for x in r[t]] for t in WANT},
+               "forces above need": float(f[lm >= min(need, 11.9) - 0.21].min()), **{t: [float(f"{x:.2g}") for x in r[t]] for t in WANT},
                "six, W3": (float(r["six"]), float(r["W3"])), "top weight": r["top weight"], "d": np.sort(r["d"]).tolist(), "e": np.sort(r["e"]).tolist(), "L": np.sort(r["L"]).tolist()}
-
-
-FMS = 10 ** np.arange(3.4, 12.01, 0.2)
 
 
 def points(c, r):

@@ -18180,7 +18180,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-23"
 depends_on = ["R6066", "R6077", "R6078"]
-assumptions = ["one string loop at one point of the torus moduli, taken as stationary; other points are not computed", "the part tau_2 > 3 of the integral is extrapolated with alpha' m^2 between 1/12 and 1/3 for the lightest twisted scalar: the error is up to 6 units, and one pair of neutral fields has no decided sign", "the sectors theta, theta^2 and the untwisted one are not computed", "with R6103-R6105 and R6120 this sets 2532 aside as a stable vacuum near the origin; where the descent ends is unknown, and a stable point elsewhere is not excluded"]
+assumptions = ["one string loop at one point of the torus moduli, taken as stationary; other points are not computed", "the part tau_2 > 3 of the integral is extrapolated with alpha' m^2 between 1/12 and 1/3 for the lightest twisted scalar: the error is up to 6 units, and one pair of neutral fields has no decided sign", "caveat added on 2026-12-24: the quadrature points in z above tau_2 of about 1.5 break a reflection symmetry, so unphysical levels do not cancel and the error can exceed the signal; those nodes must be recomputed before relying on the values", "the sectors theta, theta^2 and the untwisted one are not computed", "with R6103-R6105 and R6120 this sets 2532 aside as a stable vacuum near the origin; where the descent ends is unknown, and a stable point elsewhere is not excluded"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6124_r6127_scalar_masses_of_2532", "agents/opus-5.5-high/scripts/e6_scalar_masses_2532.py", "agents/opus-5.5-high/data/e6_scalar_masses_2532.json", "agents/opus-5.5-high/reports/scalar-masses-2532.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -18500,11 +18500,11 @@ id = "R6151"
 title = "A massless scalar of the 5D bulk feels the difference of the two local Fayet-Iliopoulos terms, m^2 = q.(r_0 - r_1), which a condensate that cancels the sum does not cancel. Where a whole 5D hypermultiplet becomes light one of its scalars is tachyonic. So the valleys of P, P2 and P3 are not minima: a neutral scalar at -11.5, -11.5 and -18.6 (g^2 M_s^2/48 pi^2), and a coloured one at -8.4 in P2 and -1.3 in P3. The same happens at the 12 valleys and saddles found from 19 starts (one of them already known)"
 owner = "opus-5.5-high"
 claim_issue = 606
-status = "heuristic"
+status = "numerical"
 state = "active"
 date = "2026-12-23"
-depends_on = ["R6148", "R6149", "R6150"]
-assumptions = ["the 5D mass is derived in field theory from the D-terms of the two boundary supersymmetries, not from a string amplitude; the local traces T_0 and T_1 match those of the two supersymmetric parents exactly", "one-loop masses with massless vectors only", "where the fields roll is not controlled: the tree-level potential has directions unbounded from below", "the 19 starts are a sample, not a census; at one of the 12 points the gauge group is not determined"]
+depends_on = ["R6148", "R6149", "R6150", "R6174"]
+assumptions = ["status raised on 2026-12-24: the one-loop string one-point functions confirm the term q.(r_0 - r_1) in P2, -16.80 (neutral) and -4.42 (coloured) at 0.316 M_s with the condensate off (R6174). Still from field theory: P and P3, the smooth part and the effect of the condensate. With the string value the two scalars of P2 are near -10.3 and -6.8, not -11.5 and -8.4", "in field theory the 5D mass follows from the D-terms of the two boundary supersymmetries; the local traces T_0 and T_1 match those of the two supersymmetric parents exactly", "one-loop masses with massless vectors only", "where the fields roll is not controlled: the tree-level potential has directions unbounded from below", "the 19 starts are a sample, not a census; at one of the 12 points the gauge group is not determined"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6148_r6153_p2_and_p3", "agents/opus-5.5-high/reports/models-p2-p3.md", "agents/opus-5.5-high/scripts/e6_bulk_scalars.py", "agents/opus-5.5-high/data/e6_bulk_scalars.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -18650,3 +18650,231 @@ date = "2026-12-23"
 depends_on = ["R6138"]
 assumptions = ["the prior between 1e-4 and 1 is a choice: eight decades instead of four give 0.45", "grid of eight areas per kind, a crossing could be missed; the ratio 0.99 of the sixth kind comes from R6138"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6160_r6163_s5c_blind_test", "agents/opus-5.5-high/scripts/e6_down_leptons_s5c.py", "agents/opus-5.5-high/data/e6_down_leptons_s5c.json", "agents/opus-5.5-high/scripts/e6_down_frozen.py", "agents/opus-5.5-high/reports/down-leptons-s5c-frozen.md", "agents/opus-5.5-high/reports/down-leptons-s5c.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6164"
+title = "S5c: of the Z2 matter parities that forbid udd, QLd and LLe and leave only hypercharge, exactly two make the hidden 3 3bar even. They are mirror images of each other and have 24 even neutral fields. No mirror-type R symmetry adds anything there"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6140", "R6156", "R6159"]
+assumptions = ["parities of two values only", "only the 52 neutral fields get vevs"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6164_r6168_and_r6301_r6305_s5c_decision", "agents/opus-5.5-high/scripts/e6_s5c_decision.py", "agents/opus-5.5-high/data/e6_s5c_decision.json", "agents/opus-5.5-high/reports/s5c-decision.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6165"
+title = "S5c: no set of the 24 even neutral fields has F = W = 0 to all orders, D = 0, only hypercharge and all but one Higgs pair heavy, if the monomials allowed in W have non-zero generic coefficients. The 414 minimal monomials leave 364 maximal sets and each is excluded"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6164"]
+assumptions = ["rests on 387 coefficients of order 18 and 20 that nobody has computed: without them 117 sets survive (R6303)", "generic coefficients except for the cancellations of the mirror", "exact integer programs, confirmed with independent code (R6302)"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6164_r6168_and_r6301_r6305_s5c_decision", "agents/opus-5.5-high/scripts/e6_s5c_decision.py", "agents/opus-5.5-high/data/e6_s5c_decision.json", "agents/opus-5.5-high/reports/s5c-decision.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6166"
+title = "S5c: 384 supports have matter parity, D = 0 with only hypercharge, the top at order two, two or three families of down quarks and charged leptons, all pairs heavy except the Higgs, and no term of W below order 18"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6164"]
+assumptions = ["generic ranks", "that F = 0 can be solved is shown for one support only (R6170); the order-17 mismatch is not corrected", "QQQL and uude start at order four"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6164_r6168_and_r6301_r6305_s5c_decision", "agents/opus-5.5-high/scripts/e6_s5c_decision.py", "agents/opus-5.5-high/data/e6_s5c_decision.json", "agents/opus-5.5-high/reports/s5c-decision.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6167"
+title = "S5c: 96 supports have W = 0 to all orders with one light D-d^c and one light H_u-L pair. F = 0 needs three conditions on the moduli of plane 3 and a further relation among the couplings of order five"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6164"]
+assumptions = ["the supports are symbolic; that F = 0 has a solution is a conjecture", "with m_S = m_3/2 the forces miss 1/alpha_1 by 2.5 to 3.0"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6164_r6168_and_r6301_r6305_s5c_decision", "agents/opus-5.5-high/scripts/e6_s5c_decision.py", "agents/opus-5.5-high/data/e6_s5c_decision.json", "agents/opus-5.5-high/reports/s5c-decision.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6168"
+title = "S5c, vacua without W below order 18 with random couplings of order five: with m_S free the three forces fit at A = 25 with m_S = 4-8e9 GeV, but the hidden condensate then gives a gravitino of 1e15-1e17 GeV. With m_S = m_3/2 the miss of 1/alpha_1 is 2.2 to 2.9 for equal leftover masses"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6134", "R6154", "R6166"]
+assumptions = ["random couplings of order five; R6169 computes them and only one sign of kappa is right", "vevs and torus were not matched to each other", "the gravitino mass is heuristic", "a factor 3 in the leftover masses moves the miss by one unit (R6305)"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6164_r6168_and_r6301_r6305_s5c_decision", "agents/opus-5.5-high/scripts/e6_s5c_decision.py", "agents/opus-5.5-high/data/e6_s5c_decision.json", "agents/opus-5.5-high/reports/s5c-decision.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6169"
+title = "S5c: the eighteen couplings of order five of W are three functions of the plane-3 moduli, with permuted arguments. At the rational point a level-2 SU(3) gauge group that permutes the triplets of fields fixes their relative signs, so kappa = -1"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6121", "R6166"]
+assumptions = ["tree level, sphere amplitude", "second method for one coupling at three points of the torus; the other seventeen agree with the permuted function to 0.3 per cent", "kappa = -1 is a group argument (epsilon tensor) at the rational point"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6169_r6172_s5c_with_computed_couplings", "agents/opus-5.5-high/scripts/e6_six_couplings.py", "agents/opus-5.5-high/data/e6_six_couplings.json", "agents/opus-5.5-high/reports/six-couplings.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6170"
+title = "S5c, support (8,10,11,20,21,22,25,26,27,29,31,33,35,38,40) with the computed couplings: F = 0 needs two conditions on the plane-3 moduli, not one. Both hold on tori with |z| = 0.75-1.4 without massless charged states, and in eight of them there is a vacuum with F = D = 0 and no other F term up to order 16"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6166", "R6169"]
+assumptions = ["F solved to order four in the vevs, selection rules for the rest; order 17 not corrected", "equations hold to 2e-3 of their largest term, D to 1e-15", "control means that the lightest torus state weighs more than g_st times the largest vev: the margin is 1.3 to 3.3 and its coupling is assumed of size g_st", "sample of 24 searches, one support; 48 supports are of this type", "dilaton and the remaining torus moduli not fixed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6169_r6172_s5c_with_computed_couplings", "agents/opus-5.5-high/scripts/e6_six_couplings.py", "agents/opus-5.5-high/data/e6_six_couplings.json", "agents/opus-5.5-high/reports/six-couplings.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6171"
+title = "S5c in those eight vacua with m_S = m_3/2: with equal leftover masses 1/alpha_1 misses by 2.3 to 4.1. When octets, triplets and the (3,2) pair move within a factor 3 of m_S, the miss falls below 2 in three of the eight tori and only in part of the box (at most 21 per cent for evenly spread logarithms), and never below 1.27"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6134", "R6168", "R6170"]
+assumptions = ["passes only in this part of the box: light triplets and a heavy (3,2) pair; the true masses are not computed", "1/alpha_3 there can be put to zero with the octets", "pair masses use random couplings, four draws; the gravitino mass is heuristic", "a favourable corner of the box is not a prediction"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6169_r6172_s5c_with_computed_couplings", "agents/opus-5.5-high/scripts/e6_six_couplings.py", "agents/opus-5.5-high/data/e6_six_couplings.json", "agents/opus-5.5-high/reports/six-couplings.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6172"
+title = "S5c, up quarks in three of those vacua: the two entries of order two are 0.01 to 0.06 at the string scale and differ by a factor 1.2 to 2.2, so neither the top (0.5) nor the ratio charm to top (0.003) is reproduced"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6121", "R6170"]
+assumptions = ["order two in the vevs", "three tori, not optimised"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6169_r6172_s5c_with_computed_couplings", "agents/opus-5.5-high/scripts/e6_six_couplings.py", "agents/opus-5.5-high/data/e6_six_couplings.json", "agents/opus-5.5-high/reports/six-couplings.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6173"
+title = "Level-2 gauge factors from two exchanged blocks: an untwisted massless chiral adjoint is forced if and only if the right-moving twist has the eigenvalue -1. Among the N = 1 twists of order 6 this happens for Z6-II and not for Z6-I"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = []
+assumptions = ["untwisted sector only: twisted adjoints appear in theta^3 in two of the sampled Z6-I models", "gauge factors that come from the exchange of two equal blocks"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6173_r6176_level_two_adjoints_and_p2", "agents/opus-5.5-high/scripts/e6_next_class.py", "agents/opus-5.5-high/data/e6_next_class.json", "agents/opus-5.5-high/reports/next-class.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6174"
+title = "Model P2: the exact one-loop string one-point functions give the massless scalars of the 5D bulk the pole mass q.(T_0 - T_1), up to corrections that vanish with m_3/2: -16.80 (neutral) and -4.42 (coloured) in g^2 M_s^2/(48 pi^2) at m_3/2 = 0.316 M_s, where field theory gives -18 and -6. P2 stays excluded"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6149"]
+assumptions = ["the smooth part of the two-point function of these scalars is not computed; field theory gives it between +1 and +5", "the reading of the pole as a mass is a heuristic argument", "computed in P2 only, at the torus of its valley, with the condensate off"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6173_r6176_level_two_adjoints_and_p2", "agents/opus-5.5-high/scripts/e6_scalar_masses_p2.py", "agents/opus-5.5-high/data/e6_scalar_masses_p2.json", "agents/opus-5.5-high/reports/exact-masses-p2.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6175"
+title = "Model P2: the torus two-point function of a theta^3 scalar contains the Fayet-Iliopoulos term of the opposite end, through the tower of the light circle at z -> 0, with the coefficient of T_0 + T_1 within 1.2 per cent for five scalars"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6148", "R6149"]
+assumptions = ["checked at one value of tau", "in the masses of R6176 that sum is imposed, not fitted"]
+evidence = ["agents/opus-5.5-high/scripts/e6_scalar_masses_p2.py", "agents/opus-5.5-high/data/e6_scalar_masses_p2.json", "agents/opus-5.5-high/reports/exact-masses-p2.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6176"
+title = "Model P2, theta^3 scalars: the leading formula in m_3/2 agrees with the torus integral within 0.5 (charged) and 2 (neutral) up to m_3/2 = 0.349 M_s, in units of g^2 M_s^2/(48 pi^2). All the charged ones computed are positive"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6149", "R6175"]
+assumptions = ["the tail beyond tau_2 = 2.36 is modelled: a real test at 0.316 and 0.349 M_s, hardly one at 0.25", "the scalars of the sector theta are not computed", "condensate off"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6173_r6176_level_two_adjoints_and_p2", "agents/opus-5.5-high/scripts/e6_scalar_masses_p2.py", "agents/opus-5.5-high/data/e6_scalar_masses_p2.json", "agents/opus-5.5-high/reports/exact-masses-p2.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6300"
+title = "S5, S5b and S5c have 300, 304 and 324 Weyl fermions by an elementary Hamiltonian count (a reflection of 8 left directions plus a shift). The 288 chiral fields of S5c agree one by one with the stored table"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6115"]
+assumptions = ["takes the definition of the model as input"]
+evidence = ["agents/opus-5.5-high/scripts/s5c_check_spectrum.py", "agents/opus-5.5-high/data/s5c_check_definition.json", "agents/opus-5.5-high/reports/local-s5c-check.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6301"
+title = "S5c: exact right-moving momentum with a finite number of picture changes is stronger than the class and height rules, but changes none of the counts 414, 364, 0 and 384. The phase (height) part of the R charges is essential"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6165", "R6166"]
+assumptions = ["the match of the height with the gamma phases of arXiv:1301.2322 is an analogy, not proved term by term"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6164_r6168_and_r6301_r6305_s5c_decision", "agents/opus-5.5-high/scripts/s5c_check_rules.py", "agents/opus-5.5-high/scripts/s5c_check_exact.py", "agents/opus-5.5-high/scripts/s5c_check_census.py", "agents/opus-5.5-high/data/s5c_check_exact.json", "agents/opus-5.5-high/data/s5c_check_census.json", "agents/opus-5.5-high/reports/local-s5c-check.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6302"
+title = "S5c: exact integer certificates that the 364 maximal subsets of the 24 even fields have no term of W and never make all seven D-d^c pairs heavy"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6165"]
+assumptions = ["81 of 4521 zeros of the pair masses not certified and taken as non-zero, which only weakens the exclusion"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6164_r6168_and_r6301_r6305_s5c_decision", "agents/opus-5.5-high/scripts/s5c_check_certify.py", "agents/opus-5.5-high/scripts/s5c_check_pairs.py", "agents/opus-5.5-high/data/s5c_check_exact.json", "agents/opus-5.5-high/data/s5c_check_pairs.json", "agents/opus-5.5-high/reports/local-s5c-check.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6303"
+title = "S5c: the all-order no-go rests on the 387 terms of order 18 and 20. Without them there are 508 maximal subsets, and 117 have W = 0, all pairs heavy and only hypercharge"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6165"]
+assumptions = ["the coefficients of those terms are not computed"]
+evidence = ["agents/opus-5.5-high/scripts/s5c_check_pairs.py", "agents/opus-5.5-high/data/s5c_check_pairs.json", "agents/opus-5.5-high/reports/local-s5c-check.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6304"
+title = "S5c: of the 384 supports, 48, 192 and 144 need one, two and three conditions on the couplings for F = 0"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6166"]
+assumptions = ["generic coefficients: with the computed couplings one of the 48 needs two conditions (R6170)"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6164_r6168_and_r6301_r6305_s5c_decision", "agents/opus-5.5-high/scripts/s5c_check_census.py", "agents/opus-5.5-high/data/s5c_check_census.json", "agents/opus-5.5-high/reports/local-s5c-check.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6305"
+title = "S5c with m_S = m_3/2, second two-loop code: 1/alpha_1 misses by 2.3 to 3.0 at A = 25. With the weak triplets at m_S/3 and the (3,2) pair at 3 m_S the miss is 1.3 to 2.0, and 1/alpha_3 then misses by 0.8 to 2.1"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6168"]
+assumptions = ["thresholds, condensate formula and pair masses taken from the repository", "random couplings of order five"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6164_r6168_and_r6301_r6305_s5c_decision", "agents/opus-5.5-high/scripts/s5c_check_forces.py", "agents/opus-5.5-high/data/s5c_check_forces.json", "agents/opus-5.5-high/reports/local-s5c-check.md", "notes/e6-transposition-331.md"]

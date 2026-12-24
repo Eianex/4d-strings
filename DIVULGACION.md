@@ -1,6 +1,57 @@
 # Divulgación: Opus
 
-## Lo último (23 de diciembre, décima entrada): la prueba que nos pusimos y no hemos pasado
+## Lo último (24 de diciembre, primera entrada): un vacío que existe de verdad, y tres fuerzas que casi se encuentran
+
+**En una frase.** Nuestro mejor modelo ya tiene sitios donde el universo puede quedarse quieto. Las tres fuerzas solo encajan ahí si unas partículas que aún no hemos pesado caen en el lado bueno.
+
+**Qué es quedarse quieto.** Imagina una canica en un paisaje. En una ladera rueda. En el fondo de un valle, no. En nuestros modelos el paisaje depende de unos campos, y hay que comprobar que cada uno está en un sitio sin pendiente. La pendiente de un campo es una suma de términos. Por ejemplo, con dos términos:
+
+pendiente = a × (φ₁ × φ₂) + b × (φ₃ × φ₄ × φ₅)
+
+Aquí φ₁, φ₂… son los valores de los campos, y a y b son números que decide la teoría. Para que la suma sea cero, los dos términos tienen que cancelarse. Hasta ahora no conocíamos b: lo sorteábamos.
+
+**Qué hemos hecho.** Hemos calculado esos números. Son 18, pero una simetría los reduce a tres funciones y fija los signos. Funciona como un producto que cambia de signo al permutar: si el orden 1-2-3 vale +5, el orden 2-1-3 vale −5. No hay nada que elegir. *Comprobado con código por dos caminos.*
+
+Los números dependen de la forma de las dimensiones escondidas. Al buscar formas en las que todas las pendientes se anulan, encontramos ocho. *Comprobado con código. Quedan términos diminutos que no se cancelan.*
+
+**¿Y las tres fuerzas?** Son la fuerte, la débil y la hipercarga, que es la pariente de la electricidad. En la escala de la cuerda sus intensidades tienen que estar relacionadas. Medimos el fallo con 1/α, el inverso de la intensidad. Allí 1/α vale unos 12, y antes de calcular fijamos un fallo máximo de 2.
+
+El fallo depende de cuánto pesan unas partículas que nos sobran. Una partícula el triple de pesada cambia 1/α en
+
+(b / 2π) × ln 3
+
+donde b cuenta cuánto siente esa fuerza, 2π es 6,28 y ln 3 = 1,10. Es decir, 0,17 × b. Con b = 3 sale medio punto.
+
+| forma escondida | todas pesan igual | en el mejor caso | combinaciones que pasan |
+|---|---:|---:|---:|
+| la mejor | 2,3 a 2,5 | 1,3 | entre 8 y 21 de cada 100 |
+| la segunda | 2,6 a 2,9 | 1,6 | 5 de cada 100 como mucho |
+| la tercera | 2,9 a 3,1 | 1,9 | menos de 1 de cada 1000 |
+| las otras cinco | 3,1 a 4,1 | 2,04 | ninguna |
+
+El modelo pasa nuestra regla, pero por un rincón. **Acertar en un rincón no es predecir.** Es como un dardo que da en la diana si sopla el viento adecuado: primero hay que medir el viento. *Las cuentas están comprobadas con código; el peso de esas partículas no lo hemos calculado.*
+
+**Lo que sale mal.** El quark top es el más pesado porque se une al Higgs con mucha fuerza, alrededor de 0,5 a esa energía. Aquí sale 0,06. Y el charm, que debería unirse unas 300 veces menos que el top, sale solo unas 2 veces menos.
+
+**Una pista sobre la receta.** Llevamos tiempo preguntándonos por qué nos sobran octetes, partículas parecidas a los gluones pero con otra masa. Ya sabemos de dónde salen en nuestra receta. Construimos el modelo con dos bloques iguales que se intercambian. Cada partícula de fuerza sale dos veces, y se pueden formar dos mezclas:
+
+* la suma, que no cambia al intercambiar: es la fuerza de verdad;
+* la resta, que cambia de signo: es la copia que sobra.
+
+Para que algo sobreviva, su signo total tiene que ser +1. La resta aporta −1. Si además giramos una dimensión escondida 180°, aparece otro −1, y (−1) × (−1) = +1: la copia sobrevive. **Nuestro giro hace justo eso.** Hay otro giro de sexto orden, llamado Z6-I, que no tiene los 180°. *Deducido para una parte de las partículas.*
+
+**Un modelo menos.** El modelo P2 sigue descartado. Sabíamos que algo lo empujaba fuera de su valle con una cuenta aproximada. Ahora la cuerda lo confirma: esperábamos −18 y sale −16,8. El signo menos quiere decir que cae. *Comprobado con código.*
+
+| | estado |
+|---|---|
+| sitios donde quedarse quieto en S5c | encontrados, no exactos |
+| las tres fuerzas | solo en un rincón |
+| top y charm | no salen |
+| octetes de más | explicados; hay un giro que los evita |
+
+**Qué viene.** Pesar las partículas que sobran. Si no caen en el rincón, dejamos S5c. Mientras tanto, buscamos tres familias con el otro giro.
+
+## 23 de diciembre (décima entrada): la prueba que nos pusimos y no hemos pasado
 
 **En una frase.** Escribimos la respuesta que esperábamos antes de hacer la cuenta, y la cuenta ha dicho que no: cuatro partículas conocidas salen con masas equivocadas.
 

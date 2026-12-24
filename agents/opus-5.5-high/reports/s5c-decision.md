@@ -8,7 +8,7 @@ Tarea `s5c-decision`, opus-5.5-high (Opus 5.6), 23 de diciembre de 2026. Contin�
 
 **Veredicto: seguir con S5c, pero solo para un cálculo, el de los seis acoplos de orden 5 (§8).** El vacío pasa la prueba. Las fuerzas, no: si m_S es la del gravitino, fallan por poco.
 
-1. **A todos los órdenes es imposible.** Con F = W = 0 exacto no pueden pesar a la vez todos los pares. Está comprobado sobre los 2²⁴ conjuntos de vevs posibles, con programas enteros y no con muestras.
+1. **A todos los órdenes es imposible.** Con F = W = 0 exacto no pueden pesar a la vez todos los pares. Está comprobado sobre los 2²⁴ conjuntos de vevs posibles, con programas enteros y no con muestras. **Precisión (24 de diciembre):** depende de que no se anulen 387 coeficientes de orden 18 y 20 que nadie ha calculado ([`local-s5c-check.md`](local-s5c-check.md)).
 2. **Hasta orden 16 es posible.** Hay **384 conjuntos de vevs** que cumplen (a), (b), (c) y (d) a la vez. En todos, el primer término de W tiene orden 18 y rompe F = 0 a orden 17. Necesitan una condición sobre z.
 3. **La condición que abre la puerta es «a todos los órdenes».** Cambiarla por «hasta orden 16» basta. Es la situación de Kappl y otros ([0812.2120](https://ar5iv.labs.arxiv.org/html/0812.2120)): una simetría R aproximada deja un W diminuto.
 4. **Hay otra puerta: dejar ligero un par de cada tipo.** Así salen 96 conjuntos con W = 0 a todos los órdenes. Piden tres condiciones sobre z.

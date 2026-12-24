@@ -87,7 +87,7 @@ El conjunto es {8, 10, 11, 20, 21, 22, 25, 26, 27, 29, 31, 33, 35, 38, 40}. De l
 
 En los ocho, todas las ecuaciones F de orden 3 y 4 se cumplen a 2·10⁻³ de su término mayor, y D a 10⁻¹⁵. No hay más términos hasta orden 17. En el mejor toro he repetido con mallas más finas: las condiciones se mantienen (1·10⁻³ y 2·10⁻⁶) y los acoplos cambian un 0,3 %.
 
-* Los vevs van de 0,02 a 0,22.
+* Los vevs van de 0,01 a 0,20.
 * El par D–dᶜ y el par H_u–L más ligeros quedan entre 10⁻⁷ y 5·10⁻⁵. Esas masas siguen usando acoplos al azar.
 
 ## 5. Las fuerzas, con m_S = m₃/₂

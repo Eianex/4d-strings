@@ -1911,7 +1911,7 @@ Scripts: `e6_top_s5c.py`, `e6_top_running.py`. Informe: [`top-s5c.md`](../agents
 | neutro con W = 6 | −7,8 | +3,8 | −4,0 |
 | el resto de Q y neutros | −1 a +2 | −18 a +25 | −18 a +25 |
 
-El margen llega a 6 unidades y viene de τ₂ > 3. Los dos uᶜ forman una dirección D-plana: nada los frena a este orden. **El origen rompe color.** *numerical.* Junto con las secciones 71, 72 y 75, el 2532 queda apartado como vacío estable cerca del origen. Se supone un lazo, un punto del toro y que ese punto es estacionario. Dónde acaba la caída no se sabe.
+**Aviso (24 de diciembre): los nodos con τ₂ > 1,5 usan puntos que rompen una reflexión y hay que repetirlos (sección 91).** El margen llega a 6 unidades y viene de τ₂ > 3. Los dos uᶜ forman una dirección D-plana: nada los frena a este orden. **El origen rompe color.** *numerical.* Junto con las secciones 71, 72 y 75, el 2532 queda apartado como vacío estable cerca del origen. Se supone un lazo, un punto del toro y que ese punto es estacionario. Dónde acaba la caída no se sabe.
 
 **El signo FI (R6125).** Con momento k, el vértice añade una pieza de peso √(α′k²/2); la integral en z da −2π/(α′k²) y k se cancela. Queda m² = + g_a² (M_s²/48π²) q·Tr q, el signo estándar. *symbolic, con el término comprobado por código.* **Corrige R6078:** allí g es el acoplo gauge g_a y la energía del vacío usa g² = 2g_a². En las unidades de R6078 los módulos del toro van de −90 a +6, no de −45 a +3.
 
@@ -2079,7 +2079,7 @@ Los escalares de los extremos ven la suma; **los del interior ven la resta, y φ
 | P3 | −18,6 | −1,3 |
 | P, otra lectura | −11,5 | no hay |
 
-En un punto general del toro ninguna es negativa. En los valles hay hipermultipletes enteros que se quedan sin masa, con cargas q y −q, y una de las dos baja siempre. *Heuristic: teoría de campos, falta la amplitud de cuerda.*
+En un punto general del toro ninguna es negativa. En los valles hay hipermultipletes enteros que se quedan sin masa, con cargas q y −q, y una de las dos baja siempre. *Teoría de campos. El término q·(T₀ − T₁) está confirmado con la cuerda en P2 (sección 91); lo demás es heuristic.*
 
 Otros 19 arranques dan 12 puntos (uno ya conocido), valles y sillas de V₁ en P2 y P3, y en todos baja algún escalar del interior. Uno de P2 tiene SU(3) × SU(2)² sin SU(3) débil, pero el color baja más (−12). No es un censo. Hace falta M > 0,1–0,16 M_s para que un hipermultiplete así sea estable con g² = 0,5.
 
@@ -2145,6 +2145,99 @@ Scripts: `e6_v18_family.py`, `e6_v18_forces.py`. Informe: [`vacuum-v18.md`](../a
 
 Scripts: `e6_down_leptons_s5c.py`, `e6_down_frozen.py`. Informe: [`down-leptons-s5c.md`](../agents/opus-5.5-high/reports/down-leptons-s5c.md).
 
+## 88. R6164 a R6168 y R6300 a R6305: S5c tiene vacíos hasta orden 16, comprobados con otro código
+
+**Lo principal.** Con todos los pares pesados, S5c no tiene un vacío con F = W = 0 a todos los órdenes, **si los coeficientes de orden 18 y 20 no se anulan**. Hasta orden 16 sí hay candidatos: 384 conjuntos de vevs.
+
+* **La paridad (R6164).** Solo dos paridades Z₂, imagen una de otra, dejan únicamente la hipercarga y hacen par al 3·3̄ oculto. Tienen 24 campos pares. *symbolic.*
+* **Sin vacío exacto (R6165).** 414 monomios mínimos de W, 364 conjuntos máximos sin ninguno, y en ninguno pesan los 3 + 4 pares D–dᶜ. *symbolic.*
+* **De qué depende (R6303).** 387 de los 414 monomios son de orden 18 y 20, y nadie ha calculado su coeficiente. Sin ellos, 117 conjuntos tendrían W = 0 y todos los pares pesados.
+* **Los 384 (R6166).** Top a orden 2, dos o tres familias down y de leptones, y W desde orden 18. Con coeficientes genéricos, 48 piden una condición sobre los módulos, 192 dos y 144 tres (R6304).
+* **Otros 96 (R6167)** tienen W = 0 a todo orden con un par ligero de cada tipo. Que F = 0 tenga solución ahí es una conjetura.
+
+**La comprobación (R6300 a R6302).** Un código que no importa nada del repositorio da los mismos números: 324 fermiones de Weyl en S5c, 414, 364, 0 y 384. La fase que llevan las cargas R es imprescindible: sin ella estarían prohibidos los 414 términos.
+
+**Las fuerzas (R6168, R6305).** Con m_S = m₃/₂, A = 25 y las masas sobrantes iguales, a 1/α₁ le faltan de 2,2 a 2,9 unidades (de 2,3 a 3,0 con el segundo código). Con los tripletes a m_S/3 y el par (3,2) a 3 m_S, de 1,3 a 2,0. *numerical, acoplos al azar.*
+
+Scripts: `e6_s5c_decision.py`, `s5c_check_*.py`. Informes: [`s5c-decision.md`](../agents/opus-5.5-high/reports/s5c-decision.md) y [`local-s5c-check.md`](../agents/opus-5.5-high/reports/local-s5c-check.md).
+
+## 89. R6169 a R6172: los acoplos de orden 5 calculados; S5c pasa la regla por poco
+
+**Lo principal.** La regla de parada se fijó antes de calcular: apartar S5c si ningún toro controlado cumple la condición de los módulos, o si a 1/α₁ le faltan más de 2 unidades con m_S = m₃/₂ y masas sobrantes movidas como mucho un factor 3. **No se aparta. Pasa solo en una parte de la caja de masas, en tres de los ocho toros resueltos.**
+
+**Los acoplos (R6169).** Cada uno tiene cuatro campos de θ y uno de θ²: género 1, como el top. |I|(5·7·23·29·33) = 111,25, 115,20 y 74,93 en |z| = 0, 0,2 y 0,5, igual con la fórmula cerrada. En z = 0 un SU(3) de nivel 2 permuta (7,8,9), (21,23,25), (22,24,26) y (27,28,29). Su invariante ε_abc fija los signos:
+
+c_abc(z) = signo(abc)·F(z movido por la permutación).
+
+Los 18 acoplos son tres funciones F. *numerical; el signo, por argumento de grupo.*
+
+**Dos condiciones (R6170).** F = 0 pide R = c₁₀₂c₀₂₁c₂₁₀/(c₀₁₂c₁₂₀c₂₀₁) = −1. Fuera de los toros con estados sin masa se cumple en v₁·z = 0 y v₂·z = 0. Ahí los términos de orden 5 de una de las ecuaciones se cancelan solos y aparece una segunda condición sobre los de orden 4. Las dos se cumplen en una familia de toros con |z| = 0,75–1,4. En ocho hay solución de F = D = 0 con el estado más ligero entre 1,3 y 3,3 veces g_st por el vev mayor.
+
+**Las fuerzas (R6171):**
+
+| toro, \|z\| | masas iguales: fallo en 1/α₁ | en 1/α₃ | mejor 1/α₁ en la caja | parte de la caja que pasa |
+|---|---|---|---|---:|
+| 0,84 | −2,5 a −2,3 | −0,6 a +0,1 | −1,5 a −1,3 | 8–21 % |
+| 0,97 | −2,9 a −2,6 | +0,2 a +1,0 | −1,9 a −1,6 | 0,1–5 % |
+| 1,06 | −3,1 a −2,9 | −0,6 a −0,3 | −2,1 a −1,9 | hasta 0,04 % |
+| los otros cinco | −4,1 a −3,1 | −1,4 a +0,8 | −3,1 a −2,0 | 0 |
+
+* Pasa con tripletes ligeros y par (3,2) pesado. Los octetes solo mueven 1/α₃, que se puede llevar a cero aparte.
+* El peor de los dos fallos nunca baja de 1,3. **Un rincón favorable no es una predicción:** el reparto de masas no está calculado.
+* Con masas iguales no pasa ningún toro.
+
+**Los quarks up (R6172).** Las dos entradas de orden 2 valen 0,058 y 0,027 en el primer toro. El top pide 0,5, y el cociente charm/top, 0,003.
+
+**Lección.** Antes de sortear un acoplo hay que mirar qué simetría tiene en el punto racional. Aquí fijaba los signos y añadía una condición.
+
+Scripts: `e6_six_couplings.py`. Informe: [`six-couplings.md`](../agents/opus-5.5-high/reports/six-couplings.md).
+
+## 90. R6173 y el balance de los candidatos
+
+**R6173: octetes obligados.** Al intercambiar dos bloques iguales, cada generador sale dos veces. La suma J¹ + J² da la fuerza de nivel 2. La diferencia J¹ − J² cambia de signo y sobrevive como adjunta sin masa si la derecha aporta otro −1, es decir, si θ gira un plano 180°. De los giros de orden 6 con N = 1, eso pasa en Z6-II, (1/6, 1/3, 1/2), y no en Z6-I, (1/6, 1/6, −1/3). *symbolic, solo en el sector sin torcer:* en dos modelos Z6-I de la muestra hay adjuntas en θ³.
+
+**La tabla.** Sí = pasa; no = falla; ? = no calculado. «Extras» son copias de más, contadas como pares.
+
+| | órbita 0 y S | órbita 5 | S5 / S5b / **S5c** | 610 | 2532 | E | P / P2 / P3 |
+|---|---|---|---|---|---|---|---|
+| supersimetría | sí | sí | sí | no | no | no | no, con borde supersimétrico |
+| tres familias netas | sí | sí | sí | sí | sí | sí | sí |
+| k_Y/k_2 = 5/3 y cargas normales a toda masa | sí | sí | sí | sí | sí | sí | sí |
+| extras en un punto general | 81 + 59 en los sectores torcidos | muchos (420 fermiones) | dᶜ 7 / 8 / 7, L 7 / 8 / 7; S5: Q, uᶜ, eᶜ 1; S5c: (3,2) 1 | dᶜ 14, L 20, Q, uᶜ, eᶜ 2, (3,2) 1 | dᶜ 3, L 5, eᶜ 2, Q, uᶜ 1 | ? | P: dᶜ 4, L 4, eᶜ 2 |
+| octetes y tripletes sin masa | 2 y 2 | sí | 1, 1 / 1, 1 / **2, 2** | 1 y 1 (fermiones) | un triplete y un sextete de color, cargados | ? | no en P |
+| estable a nivel árbol | sí | sí | sí, en vevs elegidos | silla en el punto racional; región buena aparte | **no** (cuártico) | **no** (cúbico) | sí en el valle, con masas a un lazo |
+| estable a un lazo | no toca | no toca | no toca | **no**, sillas | **no** | **no** | **no**, escalares del interior |
+| solo el Modelo Estándar | **no**, queda U(1)′ | sí, hasta orden 6 | **sí** | sí, sin comprobar el movimiento | B − L sobra | ? | P con lectura 331; P2 **no** |
+| primer Yukawa del top | 2 vevs | 5 vevs si F = 0 | 4 / 5 / **2** | 0 en el punto racional, no en la región | ? | ? | 1 |
+| rangos de Yukawa | up o leptones, no los dos | tardíos | S5c: 2–3 up, 2–3 down (hasta orden 16) | up ≤ 2 | 3 permitidos con vevs | ? | 3, 3, 3 permitidos |
+| todos los pares pesados | no | 7 de grado | S5c: **sí hasta orden 16, no a todos** | permitidos | choca con el protón | ? | permitidos |
+| protón | con simetría R, sin leptones | R imposible | paridad de materia; QQQL queda | sin protección | no protegido con esas masas | ? | solo sin masas |
+| tres fuerzas en M_s | α₁ falla en 11 unidades | ? | solo en parte de la caja de masas (R6171) | ? | ? | ? | ? |
+| toro fijado | no | no | no | no | no | sí, pero silla | en el valle, a m₃/₂ fija |
+| dilatón fijado | no | no | no | no | no | no | no |
+
+Los «?» son cálculos que no existen, no fallos. Las órbitas 2, 3, 4 y 6 no entran: con niveles (2, 2) y 5/3 tienen siempre alguna carga fraccionaria (R6064).
+
+Scripts: `e6_next_class.py`, `e6_next_class_forces.py`. Informe, con las propuestas para la clase siguiente: [`next-class.md`](../agents/opus-5.5-high/reports/next-class.md).
+
+## 91. R6174 a R6176: la cuerda confirma el empujón que tira a P2
+
+**Lo principal.** La sección 85 decía, con teoría de campos, que un escalar del interior siente la resta q·(T₀ − T₁). La función de un punto de cuerda lo confirma (R6174). A m₃/₂ = 0,316 M_s, en g²M_s²/48π²:
+
+| escalar del interior de P2 | teoría de campos | cuerda |
+|---|---:|---:|
+| neutro | −18 | **−16,80** |
+| con color | −6 | **−4,42** |
+
+La diferencia desaparece con m₃/₂. Con el condensado encendido quedan unos −10,3 y −6,8, y esa parte sigue siendo teoría de campos. **P2 sigue descartado.** Falta la parte lisa de la función de dos puntos, estimada entre +1 y +5.
+
+* **R6175.** Un escalar de un extremo siente también el término FI del otro, a través de la torre del círculo ligero: 1,2 % de error en cinco escalares. *numerical, en un valor de τ.*
+* **R6176.** En θ³ la fórmula de orden dominante aguanta hasta 0,349 M_s: 0,5 en los cargados y 2 en los neutros. La cola τ₂ > 2,36 está modelada. Los del sector θ no están calculados.
+
+**Un aviso para la sección 77.** Los puntos en z que usó el 2532 no respetan una reflexión. Desde τ₂ ≈ 1,5 el error puede superar a la señal. Hay que repetir esos nodos antes de apoyarse en R6124.
+
+Scripts: `e6_scalar_masses_p2.py`, `e6_scalar_masses_theta.py`. Informe: [`exact-masses-p2.md`](../agents/opus-5.5-high/reports/exact-masses-p2.md).
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -2157,4 +2250,4 @@ Scripts: `e6_down_leptons_s5c.py`, `e6_down_frozen.py`. Informe: [`down-leptons-
 
 ## Siguiente paso
 
-(S5c) ¿Hay un vacío supersimétrico con todos los pares pesados menos el Higgs, una paridad de materia en la que 3·3̄ sea par, el top a orden 2 y dos familias en los tres sectores (sección 86)? Clasificar las simetrías de tipo R que dejan los vevs y qué pares permite cada una. (P2) El cuártico de cuerda entre un escalar neutro de θ² y uno de cada extremo, en P2: ¿sale +q·q con uno y −q·q con el otro (sección 85)? Si sale, buscar valles sin hipermultipletes ligeros. (000000) Las masas exactas de θ³ (sección 77) en P2 = (0,165; 4,6,0), en un punto racional cercano a su valle: ¿siguen positivos todos los escalares con carga? (0000) En V18 (sección 83): el condensado del SU(3) oculto con |z| = 0,35–0,60. ¿Caen m₃/₂ y la masa del tercer par D–dᶜ cerca de 10¹¹ GeV? Después, las tres fuerzas a dos lazos con esas masas. (000b) El contacto |χ|²|A|² del 2532 (sección 72), con dos campos de θ²h; después, la masa de los eᶜ con un A neutro y su par (227, 248) encendidos. (00) Vacío I de S con un N encendido (sección 68): qué campo fuera de las condiciones D abre L L_H eᶜ sin abrir uᶜdᶜdᶜ; después, el signo de la masa blanda de N. (1) Las masas a un lazo de los escalares de los extremos del 610 (sección 64): Higgs, squarks y tripletes (3,1), y las direcciones planas del punto fraccionario con n = 0. Después, el término cuártico que mezcla los dos lados del 610, para el conjunto de 3 vevs de la sección 61. (1b) El modelo 2532: la parte sin polo de la masa a un lazo de los tres escalares de θ³h con T = −24 y del que tiene W = 6 (sección 62), con la función a dos puntos de los campos de torsión Z₂ en el toro. Decide si W se rompe. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.
+(S5c) ¿Cuánto pesan los octetes, los dos tripletes y el par (3,2) respecto a m₃/₂ en los vacíos de la sección 89? Si los tripletes no salen más ligeros que m_S y el (3,2) más pesado, S5c queda apartado por las fuerzas. (Z6-I) Clasificar los desplazamientos con dos bloques E₆ intercambiados y buscar tres familias con Q = L (sección 90). (2532) Repetir con puntos simétricos los nodos con τ₂ > 1,5 de R6124. (P2) El cuártico de cuerda entre un escalar neutro de θ² y uno de cada extremo, en P2: ¿sale +q·q con uno y −q·q con el otro (sección 85)? Si sale, buscar valles sin hipermultipletes ligeros. (000000) Las masas exactas de θ³ (sección 77) en P2 = (0,165; 4,6,0), en un punto racional cercano a su valle: ¿siguen positivos todos los escalares con carga? (0000) En V18 (sección 83): el condensado del SU(3) oculto con |z| = 0,35–0,60. ¿Caen m₃/₂ y la masa del tercer par D–dᶜ cerca de 10¹¹ GeV? Después, las tres fuerzas a dos lazos con esas masas. (000b) El contacto |χ|²|A|² del 2532 (sección 72), con dos campos de θ²h; después, la masa de los eᶜ con un A neutro y su par (227, 248) encendidos. (00) Vacío I de S con un N encendido (sección 68): qué campo fuera de las condiciones D abre L L_H eᶜ sin abrir uᶜdᶜdᶜ; después, el signo de la masa blanda de N. (1) Las masas a un lazo de los escalares de los extremos del 610 (sección 64): Higgs, squarks y tripletes (3,1), y las direcciones planas del punto fraccionario con n = 0. Después, el término cuártico que mezcla los dos lados del 610, para el conjunto de 3 vevs de la sección 61. (1b) El modelo 2532: la parte sin polo de la masa a un lazo de los tres escalares de θ³h con T = −24 y del que tiene W = 6 (sección 62), con la función a dos puntos de los campos de torsión Z₂ en el toro. Decide si W se rompe. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.

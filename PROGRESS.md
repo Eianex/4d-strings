@@ -4,6 +4,61 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 24 de diciembre de 2026 (novena entrada) · Frente B: los 78 modelos pasan por el mismo filtro y quedan siete; a ninguno le hemos encontrado todavía un vacío completo
+
+**La idea.** Hasta hoy mirábamos los modelos de uno en uno. Ahora los 78 de la clase A₂³ han pasado por la misma tabla, con tres preguntas: ¿pueden unirse las tres fuerzas?, ¿hay un único quark muy pesado?, ¿prohíbe una simetría exacta que el protón se desintegre? Son condiciones necesarias. Pasarlas no convierte a un modelo en nuestro mundo.
+
+**Siete pasan las tres (R7098).** Son los contenidos 27, 37, 40, 47, 51, 55 y 65. *Comprobado con código, con las fuerzas a un lazo.*
+
+| condición | cuántos de los 78 la pasan |
+|---|---:|
+| fuerzas | 50 |
+| un top con acoplo directo | 43 |
+| simetría exacta que salva al protón | 18 |
+| las tres por separado | 9 |
+| **las tres a la vez, conservando la simetría** | **7** |
+
+- **Ninguna pareja de condiciones se excluye (R7099).** Coinciden más o menos lo que daría el azar. No hay un motivo de fondo que impida tenerlo todo.
+- **El 28 se queda fuera por el protón.** Solo tiene la paridad de materia, un signo que deja abiertas dos reacciones. Sus fuerzas y su top siguen bien.
+- **Por qué ayuda la simetría (R7100, R7101).** Si solo hay paridad, las partículas de color sobrantes tienen que pesar 10¹⁶ GeV o más y las fuerzas piden un octete o un sextete. Si la simetría prohíbe la reacción misma, esas partículas pueden ser ligeras y basta una pareja más corriente.
+
+**Dónde se atascan (R7103, R7104).** Hemos probado a fondo dos de los siete, el 47 y el 37. El 47 tiene un reparto con las tres familias en buen orden, pero al buscar el equilibrio de verdad se apagan campos y de 15 a 22 parejas sobrantes se quedan sin masa. En el 37 quedan dos, y entonces el Higgs que toca al top se hace pesado. *Es una búsqueda con números al azar: no encontrarlo no es que sea imposible.*
+
+**La tensión de fondo.** En ningún reparto de los que hemos mirado aparecen juntas estas tres cosas: un Higgs ligero, masa para las tres familias y masa para todas las parejas sobrantes. Salen de dos en dos. En B8CDD4279DA2 y 551D40AD725A, dos modelos de la búsqueda ancha, pasa lo mismo (R7107). *Es lo que se ha visto, no una demostración.* Romperla es el objetivo.
+
+**Los modelos que se mueven.**
+
+| modelo | cómo queda | por qué |
+|---|---|---|
+| contenido 16 | **cae** | las fuerzas fallan por 2,7 con cualquier masa; el límite es 0,5 (R7090, *cuenta a mano a un lazo*) |
+| contenido 18 | **cae** | el top necesita dos campos encendidos y el bottom ninguno: saldría más ligero (R7091, *reglas exactas; el tamaño es una estimación*) |
+| contenido 26 | pierde su simetría | no hay equilibrio que la conserve cuando se cuentan todas las fuerzas ocultas (R7102) |
+| contenido 66 | sube | pide una sola masa elegida; trae 35 parejas sobrantes y solo paridad (R6804) |
+| contenido 5 | sube | pide dos masas, no tres, con 18 parejas (R6803) |
+| B8CDD4279DA2 | candidato | 17 parejas, simetría exacta, top directo; un segundo programa lo confirma (R7105) |
+| ADE85C047396 | en duda | no hallamos equilibrio que conserve una simetría así con las tres familias iguales y el término de masa del Higgs permitido (R7106) |
+
+**El 28: la supersimetría no se rompe sola (R7000 a R7007).** Tres empujes sin compensar parecían capaces de romperla. No lo hacen: un campo se apaga y la energía baja a cero en los 12 sorteos. En cambio aparece un vacío mejor que el anterior: equilibrio hasta términos de siete campos y **las 27 parejas con masa**, en 9 de los 12 sorteos. El término de masa del Higgs queda entre 10⁸ y 2·10¹⁰ GeV, demasiado, y el protón y las familias no se han mirado ahí. Para términos de nueve campos o más, la idea sigue abierta.
+
+**Por qué sobran tres neutrinos (R7076 a R7082).** La simetría del 51 trata igual a las tres familias. Una condición cuántica exige entonces que sobren 3 neutrinos derechos sin masa propia, o 12, o que falten 6. *Deducido, y se cumple en los 34 modelos comprobados.* Con 3, los neutrinos necesitan un acoplo de una billonésima o menos. En los siete equilibrios de cargas calculados salen muchísimo mayores. **El 51 sigue sin decidir**: ni hemos encontrado uno bueno ni hemos probado que no exista. Hay otra simetría, la trialidad bariónica, que salva al protón y no obliga a eso. La tienen el 27 y el 47.
+
+**Tres búsquedas de al lado.**
+- **28:684 (R6860 a R6864):** no se puede tener a la vez su top, un Higgs protegido y todas las parejas con masa, si el Higgs es uno de los cuatro que tocan el top. *Un programa de optimización dice «imposible», sin certificado exacto.* Queda abierto un Higgs que sea mezcla. Pasa a la reserva.
+- **Rango 12 (R6490 a R6496, R6830 a R6832):** en las redes de rango 12 y 10 no hay tres familias. En sus vecinas de rango 18 sí: 15 modelos llegan justo al Modelo Estándar, con 22 a 41 parejas de más. Un segundo programa confirma cinco. Su vacío no se ha mirado.
+- **Z₂ × Z₆-II (R6920 a R6927)** no da rival para el 28. **Z₃ × Z₆ con un desplazamiento extra (R6910 a R6912)** va por seis redes de 23.
+
+**Correcciones nuestras.**
+- **La unidad de los campos (R6960 a R6963).** Usábamos una escala 2,31 veces menor. Con la buena, el 28 sigue fallando por 3,0 si no se ajusta nada, y sigue pidiendo dos masas elegidas. Lo que cambia es que ahora admite supercompañeras de hasta 10¹¹ GeV con campos de tamaño 0,3; antes decíamos que no había encaje. Eso **afloja el choque con el protón** que contamos en la entrada anterior. *Permitido, no predicho.*
+- **«Nadie pide menos masas que el 28»** era falso con la unidad buena: el 66 pide menos (R6805).
+- **La simetría de orden 4 de los contenidos 16 y 18** no vale: aísla una familia de leptones, y las oscilaciones de neutrinos mezclan las tres (R7094).
+- **Datos.** Tres ficheros de vevs de la clase de determinante 192 tienen claves repetidas y no se pueden releer. Los resultados no cambian.
+
+**Qué significa.** Ya no falta un modelo que cumpla los requisitos sobre el papel: hay siete, y otros en la lista ancha. Falta un equilibrio que los conserve todos.
+
+**Qué viene.** B8CDD4279DA2, con un solo programa que exija a la vez equilibrio, simetría y masa para las parejas; antes imponíamos el equilibrio y mirábamos las masas después. En el 47 y el 27, medir los términos que la trialidad bariónica deja pasar. En marcha y sin conclusiones: los filtros sobre los 91 contenidos nuevos y el estudio de los modelos con una fuerza derecha ligera (847A0ABC2637 y 0:2:1).
+
+**Registro:** R6490 a R6496, R6830 a R6832, R6860 a R6864, R6910 a R6912, R6920 a R6927, R6960 a R6963, R7000 a R7007, R7076 a R7082 y R7090 a R7107; cambiados R6526, R6651, R6665, R6682, R6693, R6694, R6695, R6725, R6745, R6800, R6803, R6804, R6805, R6814, R6840 a R6843, R6851 y R6853. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 140 a 148. El mapa de todos los modelos: [progress/mapa-investigacion.html](progress/mapa-investigacion.html).
+
 ## 24 de diciembre de 2026 (octava entrada) · Frente B: el 28 tiene un vacío aproximado que el protón descarta, y aparece un modelo donde el protón está protegido por una simetría exacta
 
 **La idea.** Trece trabajos terminados. La entrada anterior acababa con dos preguntas sobre el modelo favorito, el contenido 28: si tiene un vacío y si ese vacío deja vivir al protón. Hay respuesta a las dos, y la segunda nos ha llevado a otros modelos de la misma clase.

@@ -97,7 +97,7 @@ Un lazo, contenido real, rangos del criterio. Fallo = mayor diferencia en 1/α d
 | dos | – | **0**: Y = 1/6 con D₀, con L, o con el triplete débil |
 
 D₀ es el doblete débil con Y = 0. En A6 (0, 0) el triplete débil es ligero a la fuerza (≤ 1,2·10¹⁴ GeV), pero su valor también hay que acertarlo. **La cuenta honesta es dos en los
-dos modelos.** En los dos, los tripletes de color de Y = 1/6 son imprescindibles para llegar por debajo de 2.
+dos modelos.** Sin mover los tripletes de color de Y = 1/6, ninguna elección de hasta dos masas baja de 2,5 en ninguno de los dos.
 
 ### Valores y ventanas, con umbrales
 

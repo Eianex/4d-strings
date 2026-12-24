@@ -1,0 +1,1347 @@
+{
+ "meaning": "exists: number of characters (up to conjugation) with three equal families and every extra mass allowed; flat: those with D = 0 and all other U(1) broken (Cartan only; roots and one component per hidden multiplet not checked)",
+ "reasons": {
+  "charges: no baryon triality": 51,
+  "D = 0: a U(1) felt by the families stays unbroken": 2,
+  "charges: neither matter parity nor baryon triality": 8,
+  "charges: both exist, no product leaves three equal families and every extra mass": 17
+ },
+ "rows": {
+  "0": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 3,
+     "flat": 1
+    },
+    "Z3 R3": {
+     "exists": 5,
+     "flat": 0
+    }
+   }
+  },
+  "1": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 76,
+     "flat": 46
+    },
+    "Z3 R3": {
+     "exists": 51,
+     "flat": 10
+    }
+   }
+  },
+  "2": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 2,
+     "flat": 2
+    },
+    "Z3 R3": {
+     "exists": 1,
+     "flat": 0
+    }
+   }
+  },
+  "3": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 22,
+     "flat": 9
+    },
+    "Z3 R3": {
+     "exists": 12,
+     "flat": 2
+    }
+   }
+  },
+  "4": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 77,
+     "flat": 53
+    },
+    "Z3 R3": {
+     "exists": 85,
+     "flat": 15
+    }
+   }
+  },
+  "5": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 2,
+     "flat": 0
+    },
+    "Z3 R3": {
+     "exists": 5,
+     "flat": 0
+    }
+   }
+  },
+  "6": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 8,
+     "flat": 8
+    },
+    "Z3 R3": {
+     "exists": 18,
+     "flat": 4
+    }
+   }
+  },
+  "7": {
+   "hexality": false,
+   "reason": "D = 0: a U(1) felt by the families stays unbroken",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 52,
+     "flat": 43
+    },
+    "Z3 baryon triality": {
+     "exists": 6,
+     "flat": 4
+    },
+    "Z3 B + L - 2Y": {
+     "exists": 18,
+     "flat": 12
+    },
+    "Z3 lepton triality": {
+     "exists": 6,
+     "flat": 4
+    },
+    "Z3 R3": {
+     "exists": 9,
+     "flat": 4
+    }
+   }
+  },
+  "8": {
+   "hexality": false,
+   "reason": "charges: neither matter parity nor baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {}
+  },
+  "9": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 4,
+     "flat": 2
+    },
+    "Z3 R3": {
+     "exists": 5,
+     "flat": 0
+    }
+   }
+  },
+  "10": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 13,
+     "flat": 7
+    },
+    "Z3 R3": {
+     "exists": 2,
+     "flat": 1
+    }
+   }
+  },
+  "11": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 13,
+     "flat": 13
+    },
+    "Z3 B + L - 2Y": {
+     "exists": 1,
+     "flat": 1
+    },
+    "Z3 lepton triality": {
+     "exists": 1,
+     "flat": 1
+    },
+    "Z3 R3": {
+     "exists": 1,
+     "flat": 0
+    }
+   }
+  },
+  "12": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 3,
+     "flat": 1
+    },
+    "Z3 R3": {
+     "exists": 2,
+     "flat": 0
+    }
+   }
+  },
+  "13": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 57,
+     "flat": 43
+    },
+    "Z3 R3": {
+     "exists": 91,
+     "flat": 3
+    }
+   }
+  },
+  "14": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 18,
+     "flat": 16
+    },
+    "Z3 R3": {
+     "exists": 42,
+     "flat": 12
+    }
+   }
+  },
+  "15": {
+   "hexality": false,
+   "reason": "charges: both exist, no product leaves three equal families and every extra mass",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 30,
+     "flat": 25
+    },
+    "Z3 baryon triality": {
+     "exists": 1,
+     "flat": 0
+    },
+    "Z3 lepton triality": {
+     "exists": 4,
+     "flat": 4
+    },
+    "Z3 R3": {
+     "exists": 5,
+     "flat": 0
+    }
+   }
+  },
+  "16": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 6,
+     "flat": 6
+    },
+    "Z3 B + L - 2Y": {
+     "exists": 2,
+     "flat": 2
+    },
+    "Z3 R3": {
+     "exists": 2,
+     "flat": 1
+    }
+   }
+  },
+  "17": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 4,
+     "flat": 3
+    },
+    "Z3 R3": {
+     "exists": 3,
+     "flat": 0
+    }
+   }
+  },
+  "18": {
+   "hexality": false,
+   "reason": "D = 0: a U(1) felt by the families stays unbroken",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 19,
+     "flat": 14
+    },
+    "Z3 baryon triality": {
+     "exists": 2,
+     "flat": 2
+    },
+    "Z3 lepton triality": {
+     "exists": 3,
+     "flat": 1
+    },
+    "Z3 R3": {
+     "exists": 8,
+     "flat": 1
+    }
+   }
+  },
+  "19": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 13,
+     "flat": 7
+    },
+    "Z3 R3": {
+     "exists": 12,
+     "flat": 0
+    }
+   }
+  },
+  "20": {
+   "hexality": false,
+   "reason": "charges: both exist, no product leaves three equal families and every extra mass",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 30,
+     "flat": 29
+    },
+    "Z3 baryon triality": {
+     "exists": 4,
+     "flat": 0
+    },
+    "Z3 lepton triality": {
+     "exists": 3,
+     "flat": 3
+    },
+    "Z3 R3": {
+     "exists": 7,
+     "flat": 3
+    }
+   }
+  },
+  "21": {
+   "hexality": false,
+   "reason": "charges: both exist, no product leaves three equal families and every extra mass",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 16,
+     "flat": 14
+    },
+    "Z3 baryon triality": {
+     "exists": 5,
+     "flat": 2
+    },
+    "Z3 B + L - 2Y": {
+     "exists": 8,
+     "flat": 6
+    },
+    "Z3 lepton triality": {
+     "exists": 8,
+     "flat": 3
+    },
+    "Z3 R3": {
+     "exists": 10,
+     "flat": 1
+    }
+   }
+  },
+  "22": {
+   "hexality": false,
+   "reason": "charges: both exist, no product leaves three equal families and every extra mass",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 33,
+     "flat": 17
+    },
+    "Z3 baryon triality": {
+     "exists": 6,
+     "flat": 5
+    },
+    "Z3 B + L - 2Y": {
+     "exists": 5,
+     "flat": 3
+    },
+    "Z3 lepton triality": {
+     "exists": 3,
+     "flat": 3
+    },
+    "Z3 R3": {
+     "exists": 55,
+     "flat": 25
+    }
+   }
+  },
+  "23": {
+   "hexality": false,
+   "reason": "charges: both exist, no product leaves three equal families and every extra mass",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 26,
+     "flat": 23
+    },
+    "Z3 baryon triality": {
+     "exists": 3,
+     "flat": 0
+    },
+    "Z3 B + L - 2Y": {
+     "exists": 6,
+     "flat": 4
+    },
+    "Z3 lepton triality": {
+     "exists": 2,
+     "flat": 1
+    },
+    "Z3 R3": {
+     "exists": 12,
+     "flat": 6
+    }
+   }
+  },
+  "24": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 31,
+     "flat": 29
+    },
+    "Z3 R3": {
+     "exists": 9,
+     "flat": 0
+    }
+   }
+  },
+  "25": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 8,
+     "flat": 7
+    },
+    "Z3 R3": {
+     "exists": 5,
+     "flat": 4
+    }
+   }
+  },
+  "26": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 39,
+     "flat": 38
+    },
+    "Z3 B + L - 2Y": {
+     "exists": 2,
+     "flat": 2
+    }
+   }
+  },
+  "27": {
+   "hexality": false,
+   "reason": "charges: both exist, no product leaves three equal families and every extra mass",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 96,
+     "flat": 41
+    },
+    "Z3 baryon triality": {
+     "exists": 12,
+     "flat": 6
+    },
+    "Z3 B + L - 2Y": {
+     "exists": 3,
+     "flat": 0
+    },
+    "Z3 lepton triality": {
+     "exists": 7,
+     "flat": 0
+    },
+    "Z3 R3": {
+     "exists": 13,
+     "flat": 1
+    }
+   }
+  },
+  "28": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 1,
+     "flat": 1
+    }
+   }
+  },
+  "29": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 7,
+     "flat": 5
+    },
+    "Z3 lepton triality": {
+     "exists": 1,
+     "flat": 1
+    },
+    "Z3 R3": {
+     "exists": 2,
+     "flat": 0
+    }
+   }
+  },
+  "30": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 2,
+     "flat": 2
+    }
+   }
+  },
+  "31": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 6,
+     "flat": 4
+    },
+    "Z3 B + L - 2Y": {
+     "exists": 4,
+     "flat": 4
+    }
+   }
+  },
+  "32": {
+   "hexality": false,
+   "reason": "charges: both exist, no product leaves three equal families and every extra mass",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 78,
+     "flat": 78
+    },
+    "Z3 baryon triality": {
+     "exists": 12,
+     "flat": 12
+    },
+    "Z3 B + L - 2Y": {
+     "exists": 9,
+     "flat": 8
+    },
+    "Z3 R3": {
+     "exists": 72,
+     "flat": 14
+    }
+   }
+  },
+  "33": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 4,
+     "flat": 2
+    },
+    "Z3 R3": {
+     "exists": 2,
+     "flat": 0
+    }
+   }
+  },
+  "34": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 50,
+     "flat": 50
+    },
+    "Z3 lepton triality": {
+     "exists": 12,
+     "flat": 0
+    },
+    "Z3 R3": {
+     "exists": 48,
+     "flat": 48
+    }
+   }
+  },
+  "35": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 2,
+     "flat": 2
+    }
+   }
+  },
+  "36": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 44,
+     "flat": 39
+    },
+    "Z3 R3": {
+     "exists": 18,
+     "flat": 0
+    }
+   }
+  },
+  "37": {
+   "hexality": false,
+   "reason": "charges: both exist, no product leaves three equal families and every extra mass",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 70,
+     "flat": 50
+    },
+    "Z3 baryon triality": {
+     "exists": 3,
+     "flat": 2
+    },
+    "Z3 B + L - 2Y": {
+     "exists": 15,
+     "flat": 5
+    },
+    "Z3 lepton triality": {
+     "exists": 12,
+     "flat": 8
+    },
+    "Z3 R3": {
+     "exists": 54,
+     "flat": 30
+    }
+   }
+  },
+  "38": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 5,
+     "flat": 5
+    }
+   }
+  },
+  "39": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 62,
+     "flat": 55
+    },
+    "Z3 lepton triality": {
+     "exists": 6,
+     "flat": 0
+    },
+    "Z3 R3": {
+     "exists": 9,
+     "flat": 5
+    }
+   }
+  },
+  "40": {
+   "hexality": false,
+   "reason": "charges: both exist, no product leaves three equal families and every extra mass",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 57,
+     "flat": 46
+    },
+    "Z3 baryon triality": {
+     "exists": 6,
+     "flat": 6
+    },
+    "Z3 B + L - 2Y": {
+     "exists": 6,
+     "flat": 6
+    },
+    "Z3 R3": {
+     "exists": 21,
+     "flat": 0
+    }
+   }
+  },
+  "41": {
+   "hexality": false,
+   "reason": "charges: neither matter parity nor baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {}
+  },
+  "42": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 11,
+     "flat": 11
+    },
+    "Z3 lepton triality": {
+     "exists": 6,
+     "flat": 6
+    },
+    "Z3 R3": {
+     "exists": 2,
+     "flat": 0
+    }
+   }
+  },
+  "43": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 5,
+     "flat": 5
+    },
+    "Z3 R3": {
+     "exists": 1,
+     "flat": 0
+    }
+   }
+  },
+  "44": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 12,
+     "flat": 4
+    },
+    "Z3 R3": {
+     "exists": 20,
+     "flat": 0
+    }
+   }
+  },
+  "45": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 11,
+     "flat": 7
+    },
+    "Z3 R3": {
+     "exists": 6,
+     "flat": 4
+    }
+   }
+  },
+  "46": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 42,
+     "flat": 25
+    },
+    "Z3 R3": {
+     "exists": 12,
+     "flat": 0
+    }
+   }
+  },
+  "47": {
+   "hexality": false,
+   "reason": "charges: both exist, no product leaves three equal families and every extra mass",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 70,
+     "flat": 70
+    },
+    "Z3 baryon triality": {
+     "exists": 24,
+     "flat": 24
+    },
+    "Z3 lepton triality": {
+     "exists": 12,
+     "flat": 8
+    },
+    "Z3 R3": {
+     "exists": 12,
+     "flat": 0
+    }
+   }
+  },
+  "48": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 45,
+     "flat": 43
+    },
+    "Z3 R3": {
+     "exists": 26,
+     "flat": 4
+    }
+   }
+  },
+  "49": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 33,
+     "flat": 19
+    },
+    "Z3 R3": {
+     "exists": 26,
+     "flat": 4
+    }
+   }
+  },
+  "50": {
+   "hexality": false,
+   "reason": "charges: both exist, no product leaves three equal families and every extra mass",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 51,
+     "flat": 51
+    },
+    "Z3 baryon triality": {
+     "exists": 3,
+     "flat": 0
+    },
+    "Z3 R3": {
+     "exists": 9,
+     "flat": 3
+    }
+   }
+  },
+  "51": {
+   "hexality": false,
+   "reason": "charges: both exist, no product leaves three equal families and every extra mass",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 33,
+     "flat": 31
+    },
+    "Z3 baryon triality": {
+     "exists": 1,
+     "flat": 1
+    },
+    "Z3 B + L - 2Y": {
+     "exists": 4,
+     "flat": 2
+    },
+    "Z3 lepton triality": {
+     "exists": 2,
+     "flat": 2
+    },
+    "Z3 R3": {
+     "exists": 2,
+     "flat": 0
+    }
+   }
+  },
+  "52": {
+   "hexality": false,
+   "reason": "charges: neither matter parity nor baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {}
+  },
+  "53": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 11,
+     "flat": 11
+    },
+    "Z3 R3": {
+     "exists": 7,
+     "flat": 3
+    }
+   }
+  },
+  "54": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 9,
+     "flat": 5
+    },
+    "Z3 R3": {
+     "exists": 2,
+     "flat": 0
+    }
+   }
+  },
+  "55": {
+   "hexality": false,
+   "reason": "charges: both exist, no product leaves three equal families and every extra mass",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 66,
+     "flat": 49
+    },
+    "Z3 baryon triality": {
+     "exists": 15,
+     "flat": 3
+    },
+    "Z3 R3": {
+     "exists": 2,
+     "flat": 0
+    }
+   }
+  },
+  "56": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 208,
+     "flat": 174
+    },
+    "Z3 R3": {
+     "exists": 567,
+     "flat": 145
+    }
+   }
+  },
+  "57": {
+   "hexality": false,
+   "reason": "charges: both exist, no product leaves three equal families and every extra mass",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 108,
+     "flat": 88
+    },
+    "Z3 baryon triality": {
+     "exists": 26,
+     "flat": 0
+    },
+    "Z3 R3": {
+     "exists": 109,
+     "flat": 56
+    }
+   }
+  },
+  "58": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 3,
+     "flat": 3
+    }
+   }
+  },
+  "59": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 37,
+     "flat": 25
+    },
+    "Z3 lepton triality": {
+     "exists": 8,
+     "flat": 0
+    }
+   }
+  },
+  "60": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 156,
+     "flat": 135
+    },
+    "Z3 R3": {
+     "exists": 63,
+     "flat": 26
+    }
+   }
+  },
+  "61": {
+   "hexality": false,
+   "reason": "charges: neither matter parity nor baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {}
+  },
+  "62": {
+   "hexality": false,
+   "reason": "charges: both exist, no product leaves three equal families and every extra mass",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 114,
+     "flat": 98
+    },
+    "Z3 baryon triality": {
+     "exists": 6,
+     "flat": 0
+    },
+    "Z3 R3": {
+     "exists": 52,
+     "flat": 14
+    }
+   }
+  },
+  "63": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 12,
+     "flat": 9
+    },
+    "Z3 R3": {
+     "exists": 4,
+     "flat": 2
+    }
+   }
+  },
+  "64": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 8,
+     "flat": 8
+    }
+   }
+  },
+  "65": {
+   "hexality": false,
+   "reason": "charges: both exist, no product leaves three equal families and every extra mass",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 20,
+     "flat": 8
+    },
+    "Z3 baryon triality": {
+     "exists": 12,
+     "flat": 12
+    },
+    "Z3 lepton triality": {
+     "exists": 12,
+     "flat": 12
+    },
+    "Z3 R3": {
+     "exists": 42,
+     "flat": 24
+    }
+   }
+  },
+  "66": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 2,
+     "flat": 2
+    }
+   }
+  },
+  "67": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 6,
+     "flat": 4
+    },
+    "Z3 R3": {
+     "exists": 2,
+     "flat": 0
+    }
+   }
+  },
+  "68": {
+   "hexality": false,
+   "reason": "charges: both exist, no product leaves three equal families and every extra mass",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 33,
+     "flat": 16
+    },
+    "Z3 baryon triality": {
+     "exists": 1,
+     "flat": 1
+    },
+    "Z3 B + L - 2Y": {
+     "exists": 16,
+     "flat": 0
+    },
+    "Z3 R3": {
+     "exists": 39,
+     "flat": 0
+    }
+   }
+  },
+  "69": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 4,
+     "flat": 4
+    },
+    "Z3 lepton triality": {
+     "exists": 1,
+     "flat": 1
+    }
+   }
+  },
+  "70": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 2,
+     "flat": 2
+    },
+    "Z3 R3": {
+     "exists": 3,
+     "flat": 0
+    }
+   }
+  },
+  "71": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 4,
+     "flat": 2
+    },
+    "Z3 R3": {
+     "exists": 5,
+     "flat": 0
+    }
+   }
+  },
+  "72": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 2,
+     "flat": 2
+    },
+    "Z3 R3": {
+     "exists": 1,
+     "flat": 0
+    }
+   }
+  },
+  "73": {
+   "hexality": false,
+   "reason": "charges: no baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": true,
+   "symmetries": {
+    "Z2 matter parity": {
+     "exists": 2,
+     "flat": 2
+    }
+   }
+  },
+  "74": {
+   "hexality": false,
+   "reason": "charges: neither matter parity nor baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {}
+  },
+  "75": {
+   "hexality": false,
+   "reason": "charges: neither matter parity nor baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {}
+  },
+  "76": {
+   "hexality": false,
+   "reason": "charges: neither matter parity nor baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {}
+  },
+  "77": {
+   "hexality": false,
+   "reason": "charges: neither matter parity nor baryon triality",
+   "order-6 R symmetry": false,
+   "Standard Model a factor": false,
+   "symmetries": {}
+  }
+ }
+}

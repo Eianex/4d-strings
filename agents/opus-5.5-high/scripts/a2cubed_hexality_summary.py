@@ -2,7 +2,7 @@
 """One line per content from the files of a2cubed_hexality_scan.py, _more.py (steps 124) and (step 3) (task hexality).
 
 "flat" = D = 0 with the Fayet-Iliopoulos term and every U(1) but hypercharge broken: Cartan generators only, so "flat" is necessary and
-"not flat" is a proof. Run: python FILE SCAN.jsonl CLASSES.jsonl LIFTS.jsonl OUT.json
+"not flat" is a proof. Run: python FILE SCAN.jsonl CLASSES.jsonl LIFTS.jsonl|- OUT.json
 """
 
 import json
@@ -19,14 +19,14 @@ def read(path):
 
 
 def main(scan, classes, lifts, out):
-    a, b, c = read(scan), read(classes), read(lifts)
+    a, b, c = read(scan), read(classes), {} if lifts == "-" else read(lifts)
     rows, why = {}, Counter()
     for r in sorted(a):
         cl = b[r]["family-independent symmetries that allow every extra mass"]
         z = {v: {"exists": cl[k]["characters"], "flat": cl[k][FLAT]} for k, v in SHORT.items() if k in cl}
         h = a[r]["hexality"]
         assert not any(f["D"] == "possible" and f["U1 left"] == 0 for k in ("hexality", "R") for f in a[r][k]["found"])
-        assert b[r]["without proof"] == 0 and not c[r]["products of lifts"]["best"]
+        assert b[r]["without proof"] == 0 and not (r in c and c[r]["products of lifts"]["best"])
         par, bt = z.get("Z2 matter parity"), z.get("Z3 baryon triality")
         reason = ("charges: neither matter parity nor baryon triality" if not par and not bt else "charges: no baryon triality" if not bt else "charges: no matter parity" if not par else
                   "charges: both exist, no product leaves three equal families and every extra mass" if not h["good charges"] else "D = 0: a U(1) felt by the families stays unbroken")

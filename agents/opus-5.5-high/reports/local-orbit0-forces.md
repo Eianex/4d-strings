@@ -63,3 +63,10 @@ Quedarían entonces a la escala de las supercompañeras, el caso que falla por 2
 **Sin hacer.** La búsqueda de otros soportes D-planos con un par de vevs del top, masa para los octetes y ninguna fuente F de orden menor o igual. Se cortó a los 10 minutos sin ningún resultado: no es un negativo.
 
 **Siguiente paso exacto.** Función `search` de `e6_orbit0_extra_masses.py`: ejecutarla en segundo plano con salida guardada por paso y revisar antes sus cortes; luego veredicto, IDs propuestos y límites.
+
+## Cota de la búsqueda, fijada antes de lanzarla (reanudación)
+
+Conjunto: soportes hechos con las 65 componentes neutras, con (30, 53) o (30, 15) encendidos, D-planos con cociente de |vev|² ≤ 20.
+Monomio de masa de los octetes de orden n ≤ 12, cada exponente ≤ 12. Etiquetas del punto racional (gauge, sector, R3, R6).
+Se rechaza todo soporte con una fuente F de orden ≤ n para alguna componente neutra. Presupuesto: 40 minutos por cada par de vevs del top.
+Primero se quitan a mano los casos en que la fuente F sale por sustitución de un campo. Si el presupuesto se acaba, el resultado es «sin decidir».

@@ -1,5 +1,5 @@
 # ruff: noqa: E501
-"""Contents 16 and 18 inside one kept symmetry: orders of pair masses, mu and the three Yukawa matrices.
+"""Contents 16 and 18 (or any other with a field list) inside one kept symmetry: orders of pair masses, mu and the three Yukawa matrices.
 
 Second code of a2cubed-51-check (rules, finder, 120 digits), for any phase x in Z_n and W phase w. The massless doublets are
 separated by their phase: H_u is the class with the odd one out, H_d the class with phase w - x(H_u); if leptons share the phase
@@ -21,7 +21,7 @@ import a2cubed_rank_fields as rf
 import mpmath as mp
 import numpy as np
 
-OPS = ("db d", "ub u", "eb e", "W3 W3", "H L", "Q u H", "Q d L", "L L e")
+OPS = ("Qb Q", "db d", "ub u", "eb e", "W3 W3", "H L", "Q u H", "Q d L", "L L e")
 
 
 def collect(c, f, x, w, n, lg, k, skip):
@@ -64,7 +64,7 @@ def null_and_sv(cl, size, extra=None):
     return vec, sv
 
 
-def run(c, x, w, n, comps, k):
+def run(c, x, w, n, comps, k, hu=None):
     f = ru.Finder(c, comps, 3 if k <= 6 else 4)
     lg = {o: ru.legs(c, o) for o in OPS if all(c.by.get(r) for r, _ in ru.OPS[o])}
     tab = {o: collect(c, f, x, w, n, lg[o], k, (lambda t: t[0] >= t[1]) if o == "L L e" else (lambda t: t[0] > t[1]) if o == "W3 W3" else (lambda t: False)) for o in lg}
@@ -75,12 +75,12 @@ def run(c, x, w, n, comps, k):
     over = {q: hc[q] - lc[(w - q) % n] for q in hc if hc[q] > lc[(w - q) % n]}
     ups = {x[z[0]] for z in lg["Q u H"][2]} & {(w - x[a[0]] - x[b[0]]) % n for a in lg["Q u H"][0] for b in lg["Q u H"][1]}
     res["H_u, L by phase"], res["phases of H_u with an up Yukawa"] = [dict(hc), dict(lc)], sorted(ups)
-    hq = next(iter(over)) if over else None
+    hq = next(iter(over)) if over else hu
     rng = np.random.default_rng(0)
 
     def at(co, v):
         lt, sv = {}, {}
-        for o, t in (("db d", "d"), ("ub u", "u"), ("eb e", "e")):
+        for o, t in (("Qb Q", "Q"), ("db d", "d"), ("ub u", "u"), ("eb e", "e")):
             if o not in lg:
                 lt[t] = [li.embed(mp.matrix([[1]]), [j], len(c.by[t])) for j in range(len(c.by[t]))]
                 continue
@@ -115,12 +115,10 @@ def run(c, x, w, n, comps, k):
         res["phases"] = {"H_u": h, "H_d": hd, "light L": [q for q, _ in vec]}
         ten = {o: {i: sum(p * mp.mpf(v) ** q for q, p in y.items()) for i, y in co[o].items()} for o in ("Q u H", "Q d L", "L L e") if o in co}
         Y = {o: mp.zeros(3, 3) for o in ("up", "down", "lepton")}
-        for (i, j, q), y in ten.get("Q u H", {}).items():
-            for g in range(3):
-                Y["up"][i, g] += y * lt["u"][g][j] * lt["Hu"][0][q]
-        for (i, j, q), y in ten.get("Q d L", {}).items():
-            for g in range(3):
-                Y["down"][i, g] += y * lt["d"][g][j] * lt["Hd"][0][q]
+        for op, name, r, h in (("Q u H", "up", "u", "Hu"), ("Q d L", "down", "d", "Hd")):
+            for (i, j, q), y in ten.get(op, {}).items():
+                for e, g in itertools.product(range(3), repeat=2):
+                    Y[name][e, g] += y * lt["Q"][e][i] * lt[r][g][j] * lt[h][0][q]
         for (i, j, q), y in ten.get("L L e", {}).items():
             for g, e in itertools.product(range(3), repeat=2):
                 Y["lepton"][g, e] += y * lt["e"][e][q] * (lt["L"][g][i] * lt["Hd"][0][j] - lt["L"][g][j] * lt["Hd"][0][i])
@@ -130,7 +128,7 @@ def run(c, x, w, n, comps, k):
     one, two = at(co, mp.mpf("1e-4")), at(co, mp.mpf("2e-4"))
     res["orders of the masses"] = {o: li.slope(one[1][o], two[1][o]) for o in one[1]}
     res["orders of the Yukawas"] = {o: li.slope(one[2][o], two[2][o]) for o in one[2]}
-    for t, o, j in (("Hu", "H L", 0), ("Hd", "H L", 1), ("L", "H L", 1)):
+    for t, o, j in (("Hu", "H L", 0), ("Hd", "H L", 1), ("L", "H L", 1), ("Q", "Q u H", 0), ("u", "Q u H", 1)):
         res["light " + t] = [[(list(lg[o][j][i][0]), float(mp.nstr(y[i], 2))) for i in range(y.rows) if abs(y[i]) > 0.05] for y in one[0][t]]
     del names
     for v in (0.1, 0.2, 0.3):
@@ -164,13 +162,14 @@ def main(defs, check, row, which, k):
     x, n = {z: v[0] for z, v in zip(g.comp, val, strict=True)}, mod[0]
     comps = [c.neutral[tuple(z)] for z in s["set"]]
     assert all(x[tuple(z)] == 0 for z in s["set"])
-    res = {"row": row, "set": which, "name": s["name"], "n": n, "W": w[0], "vevs": len(comps), "K": k} | run(c, x, w[0], n, comps, k)
+    hu = next((z["phases"]["Hu"][0] for z in g.test(gens) if z["grade"] in ("A", "B")), None)
+    res = {"row": row, "set": which, "name": s["name"], "n": n, "W": w[0], "vevs": len(comps), "K": k} | run(c, x, w[0], n, comps, k, hu)
     for a, b in res.items():
         print(a, ":", b, flush=True)
-    p = ru.DATA / "a2cubed_16_18_light.json"
+    p = ru.DATA / ("a2cubed_16_18_light.json" if row in (16, 18) else "a2cubed_filters_light.json")
     old = json.loads(p.read_text()) if p.exists() else {}
     old[f"{row}, set {which}, K = {k}"] = res
-    p.write_text(json.dumps(old, default=str, separators=(",", ":")).replace('"16,', '\n"16,').replace('"18,', '\n"18,') + "\n")
+    p.write_text(json.dumps(old, default=str, separators=(",", ":")).replace(f'"{row},', f'\n"{row},') + "\n")
 
 
 if __name__ == "__main__":

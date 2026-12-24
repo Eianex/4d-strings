@@ -91,10 +91,7 @@ def row_basis(rows):
             if len(nz) < 2:
                 break
             p = nz[0]
-            m = [
-                r if r is p or not r[col] else minus(r, r[col] // p[col], p)
-                for r in m
-            ]
+            m = [r if r is p or not r[col] else minus(r, r[col] // p[col], p) for r in m]
         if nz:
             out.append(nz[0])
             m = [r for r in m if r is not nz[0]]
@@ -556,7 +553,7 @@ class Model:
                 return False
         return True
 
-    def spectrum(self):
+    def spectrum(self, detail=None):
         """{sector: Counter{(charge (14 dims, 24 coordinates x 2U), r): copies}} and the neutral
         ones, {sector: Counter{(kind, r): copies}}: kind "spacetime" or "Cartan"/"twisted"."""
         nu = lattice(self.case)[3]
@@ -604,6 +601,10 @@ class Model:
                         for i, x in zip(idx, num, strict=False):
                             if abs(x) > 1e-7:
                                 ch[tuple(avg[i]), tuple(np.round(r, 6))] += x
+                                if detail is not None:  # (sector, P_L x U, P_R, r, 1 or 1/2)
+                                    detail.append(
+                                        (n, pl[i].copy(), pr.copy(), r.copy(), round(x, 6))
+                                    )
                     elif odd:  # eight oscillators of weight 1/2; nu = -1 is inside L0
                         x = (tot["even"] + tot["odd"])[0] * self.copies * 8
                         ne["twisted", tuple(np.round(r, 6))] += x.real

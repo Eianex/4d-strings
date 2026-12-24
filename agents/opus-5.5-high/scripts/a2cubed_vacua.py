@@ -121,7 +121,12 @@ def main(mode="strict", kw=6, km=5, limit=100, need="", total=0, deep=0):
     p.add({v: 1 for v in p.of["H H"]}, len(e.hu) - 1, len(e.hu) - 1)
     if 121 in [e.m.sets()["Hu-"][i] for i in e.hu]:                    # the cubic H_u is part of the light one
         k = [e.m.sets()["Hu-"][i] for i in e.hu].index(121)
+        # row without any mass term up to KM: light H_u = H_u(121). A row that is only left unpaired is not
+        # enough: with an entry of lower order than the rest it has weight ~ 1e-6 in the light state
         p.add({p.need_h + k: 1}, 1, 1)
+        p.add({p.need_h + len(e.hu) + j: 1 for j in range(len(e.hd))}, len(e.hd), len(e.hd))
+        # its weight is not zero only if n - 1 pairs can be matched without that row
+        p.add({p.oz + c: 1 for c, (t, i, _) in enumerate(p.z) if t == "H H" and i == k}, 0, 0)
     for x in filter(None, need.split(";")):
         t, n = x.split("=")
         p.add({v: 1 for v in p.of[t]}, int(n), np.inf)

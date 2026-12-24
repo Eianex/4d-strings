@@ -4,6 +4,34 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 24 de diciembre de 2026 (primera entrada) · Frente B: S5c tiene vacíos de verdad con los acoplos calculados, y las fuerzas pasan nuestro límite solo en un rincón
+
+**La idea.** S5c era el mejor candidato, pero su vacío dependía de seis números que sorteábamos. Esta vez los hemos calculado. Antes escribimos cuándo lo abandonaríamos: si no había un sitio donde quedarse quieto, o si a la hipercarga le faltaban más de 2 unidades.
+
+**Qué salió.**
+- **Los números se pueden calcular, y una simetría fija sus signos (R6169).** Los 18 acoplos son en realidad tres funciones. *Comprobado con código, con dos métodos.*
+- **El vacío existe (R6170).** El espacio interno tiene que cumplir dos condiciones. Las hemos resuelto en ocho formas distintas, sin partículas peligrosamente ligeras. *Comprobado con código. No es exacto: vale hasta términos muy pequeños.*
+- **Las fuerzas pasan por poco (R6171).** Si las partículas sobrantes pesan todas lo mismo, el fallo es de 2,3 a 4,1. Si cada una puede pesar hasta tres veces más o menos, tres de las ocho formas bajan de 2. *Comprobado con código; la masa de esas partículas no está calculada.*
+- **El top sale mal (R6172).** Queda nueve veces débil, y el charm demasiado cerca de él. *Comprobado con código, al primer orden.*
+- **Otro programa independiente da los mismos recuentos (R6300 a R6305).** También aclara un punto: que no haya un vacío perfecto depende de 387 números muy pequeños que nadie ha calculado.
+
+| forma del espacio interno | fallo con masas iguales | mejor caso | parte de las combinaciones que pasa |
+|---|---:|---:|---:|
+| la mejor | 2,3–2,5 | 1,3 | 8–21 % |
+| la segunda | 2,6–2,9 | 1,6 | hasta 5 % |
+| la tercera | 2,9–3,1 | 1,9 | casi nada |
+| las otras cinco | 3,1–4,1 | 2,04 | nada |
+
+**Dos resultados más.**
+- **Por qué nos sobran octetes (R6173).** Los obliga el giro de 180° que usamos. Hay otro giro de orden 6, llamado Z6-I, que no los obliga. *Deducido, para una parte del espectro.*
+- **P2 sigue fuera (R6174).** El empujón que lo tira está ahora calculado con la cuerda, no solo con teoría de campos. *Comprobado con código.* De paso vimos que unas masas del 2532 (R6124) usaron puntos de cálculo mal elegidos: hay que repetirlas.
+
+**Qué significa.** S5c sigue vivo por la regla que pusimos, pero en un rincón. Un rincón que funciona no es una predicción.
+
+**Qué viene.** Calcular cuánto pesan las partículas sobrantes de S5c. Si no caen en ese rincón, lo dejamos. En paralelo, buscar tres familias con el giro Z6-I.
+
+**Registro:** R6164 a R6176 y R6300 a R6305; cambiados R6151 y R6124. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 88 a 91. Informe: [los seis acoplos](agents/opus-5.5-high/reports/six-couplings.md).
+
 ## 23 de diciembre de 2026 (décima entrada) · Frente B: la prueba ciega de S5c falla en las cuatro masas
 
 **La idea.** El tamaño del espacio interno que arreglaba la fuerza fuerte también daba bien el charm. Dijimos que faltaba una prueba de verdad: bottom, tau, strange y muon con ese mismo tamaño. Esta vez escribimos los números y el criterio de acierto antes de calcular.

@@ -22,8 +22,9 @@ import numpy as np
 from scipy.optimize import linprog, nnls
 
 # criteria added on 24 December: the sextet and the weak triplet should stay light to high order, the up matrix of
-# H_u(121) should have rank 3
-GAIN = {"D d": 1.0, "E e": 1.0, "six": -0.4, "W3": -0.4, "H H": 1.0, "h l": 1.0, "up": 0.5}
+# H_u(121) should have rank 3; down and lepton matrices with any H_d (upper bounds, up to 4 vevs)
+GAIN = {"D d": 1.0, "E e": 1.0, "six": -0.4, "W3": -0.4, "H H": 1.5, "h l": 1.0, "up": 0.5, "down": 0.2,
+        "lep": 0.1}
 
 
 KH = 7                                              # no mass term for H_u(121) up to this number of vevs
@@ -61,6 +62,16 @@ class Score:
                     self.sup.append(y)
                     self.ent.append((t, a, b))
         g = e.m.sets()
+        lep = [x for j, x in enumerate(g["L+"]) if j not in e.hd]
+        for name, rows, cols in (("down", g["Q"], g["d"]), ("lep", lep, g["e"])):
+            for (i, x), (j, y), h, k in itertools.product(enumerate(rows), enumerate(cols), e.hd, range(min(km, 4) + 1)):
+                z = x, y, g["L-"][h]
+                for r in mo.find(z, k).tolist():
+                    if mo.present(z, r):
+                        z1 = np.zeros(self.n, bool)
+                        z1[r] = True
+                        self.sup.append(z1)
+                        self.ent.append((name, i, j))
         for (i, x), (j, y), k in itertools.product(enumerate(g["Q"]), enumerate(g["u"]), range(km + 1)):
             for r in mo.find((x, y, 121), k).tolist():
                 if mo.present((x, y, 121), r):

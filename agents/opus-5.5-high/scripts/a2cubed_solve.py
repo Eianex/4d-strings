@@ -149,6 +149,33 @@ def matrix(e, mo, rows, cols, v, rng, km, more=()):
     return a
 
 
+def exchange(e, mo, v, rng, km, light_l):
+    """Largest |A M^-1 B| of Q Q Q L from the parity-even colour triplets, units 1/M_s: over all families, and without
+    the top's doublet. A = Q Q D, B = Q L d, M = D d. Also the number of massless even triplet pairs."""
+    m, g, t = e.m, e.m.sets(), e.m.t
+    qa, qb, q = t[1, -1, 1, 1], t[-1, 0, -1, 1], g["Q"]
+    order = []                                                   # same multiplet order in the three lists
+    for k in (qa, qb):
+        d = np.round(m.q[k][:, None] - m.q[q][None], 6)
+        root = Counter(tuple(x) for x in d.reshape(-1, d.shape[-1]).tolist()).most_common(1)[0]
+        assert root[1] == 3
+        order.append([k[int(np.nonzero((d[:, j] == np.array(root[0])).all(1))[0][0])] for j in range(3)])
+    qa, qb = order
+    # the parity e.x is defined up to hypercharge, so an even triplet is one with an allowed Q Q D or Q L d
+    big = [i for i in g["D"] if (e.x[i] + e.x[qa[0]] + e.x[qb[0]]) % 2 == 0]
+    small = [j for j in g["d"] if (e.x[j] + e.x[big[0]]) % 2 == 0]
+    lp = [i for j, i in enumerate(g["L-"]) if j not in e.hd]
+    mass = matrix(e, mo, big, small, v, rng, km)
+    a = np.array([matrix(e, mo, qa, qb, v, rng, km, (i,)) for i in big])
+    a = (a + a.transpose(0, 2, 1)) / 2
+    b = np.array([matrix(e, mo, q, lp, v, rng, km, (j,)) for j in small]) @ light_l.T
+    s = np.linalg.svd(mass, compute_uv=False)
+    c = np.abs(np.einsum("iab,ij,jcl->abcl", a, np.linalg.pinv(mass, rcond=1e-14).T, b))
+    k = [i for i, f in enumerate(q) if f != 96]
+    return {"even triplets": [len(big), len(small)], "their masses": [float(f"{x:.3g}") for x in s], "massless": int((s < 1e-12).sum()),
+            "QQQL all": float(c.max()), "QQQL without the top doublet": float(c[np.ix_(k, k, k)].max())}
+
+
 def solve(on, kw=8, km=8, draws=3, tries=10, seed=1):
     t0, kw, km = time.time(), int(kw), int(km)
     e = av.Parity(kw, 1)
@@ -181,6 +208,7 @@ def solve(on, kw=8, km=8, draws=3, tries=10, seed=1):
             _, s, w = np.linalg.svd(matrix(e, mo, *b[t], val, rng, km))
             rec[t] = s
             low[t] = w[min(len(b[t][0]), len(b[t][1])):].conj()
+        rec["exchange"] = exchange(e, mo, val, rng, min(km, 6), low["h l"])
         lp = [i for j, i in enumerate(g["L+"]) if j not in e.hd]
         up = sum(h * matrix(e, mo, g["Q"], g["u"], val, rng, min(km, 6), (g["Hu-"][i],))
                  for h, i in zip(hu, e.hu, strict=True))

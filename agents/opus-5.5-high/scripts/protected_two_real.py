@@ -6,7 +6,7 @@
 numerical limits of the programme: |v|^2 within a factor BIG, y.(H_u + L) >= DELTA in the scaled units of a2cubed_51_cone.Programme. The matching of the enlarged matrices is
 the generic rank; exact cancellations of the determinant (equal products) are not seen, so a `found` is evaluated again (protected_two_sets.py: st.evaluate).
 Run: python FILE DEFS.json a2cubed_wide.json SCAN.jsonl OUT.jsonl KMASS KYUK SECONDS WHAT KEY:POINT:H_u:H_d[:SEED] ...
-     WHAT: comma list of L,d,e,Q,u,W (masses), up, down, lepton; `all`; each `+`-separated group is one programme. nomu = without the covector.
+     WHAT: comma list of L,d,e,Q,u,W (masses), up, down, lepton (up*, down*, lepton* : the light Higgs is any mixture, a weaker condition); `all`; each `+`-separated group is one programme. nomu = without the covector.
 """
 
 import itertools
@@ -76,11 +76,23 @@ class Real(p2.Programme):
     def matching(self, name, rows, cols, terms, want, kmax):
         """`want` disjoint entries with real terms; cost = order. Returns False if there are not enough entries whatever the vevs."""
         rr, cc, every = {}, {}, []
+        top = kmax if callable(kmax) else lambda ids: kmax
         for a, b in itertools.product(rows, cols):
             ids = terms(a, b)
-            if ids is None or not self.m.ok(*ids):
+            if ids is None:
                 continue
-            t = [x for x in self.t(ids, kmax) if x[0] <= kmax]
+            kk = top(ids)
+            if isinstance(ids, list):  # alternatives: any mixture of light Higgses
+                t = sorted({x for i in ids if self.m.ok(*i) for x in self.t(i, kk) if x[0] <= kk}, key=lambda x: (x[0], len(x[1]), sorted(x[1])))
+                keep = []
+                for k, r in t:
+                    if not any(o <= k and q <= r for o, q in keep):
+                        keep.append((k, r))
+                t, ids = keep, (a, b, -1)
+            elif self.m.ok(*ids):
+                t = [x for x in self.t(ids, kk) if x[0] <= kk]
+            else:
+                continue
             for k in sorted({k for k, _ in t}):
                 e = self.var(1, 0, 1, 1, float(k) if len(ids) == 2 else 0.01 * k)[0]
                 w = self.var(sum(j == k for j, _ in t), 0, 1)
@@ -101,7 +113,9 @@ class Real(p2.Programme):
         return True
 
 
-def build(m, t, h, hd, what, kmass, kyuk, big=300.0, delta=0.01):
+def build(m, t, h, hd, what, kmass, kyuk, big=300.0, delta=0.01, more=None):
+    """more: {type: larger K for the mass terms of that type}."""
+    more = more or {}
     p = Real(m, big=big, delta=delta)
     p.t, p.every = t, []
     ls, hus = co.sets(m, L), co.sets(m, HU)
@@ -110,24 +124,42 @@ def build(m, t, h, hd, what, kmass, kyuk, big=300.0, delta=0.01):
     if "nomu" not in what:
         p.covector([(h, b) for b in ls if m.ok(h, b)])
     every = "all" in what
+    byt = {v: k for k, v in {**MASS, "L": L}.items()}
+
+    def top(ids):
+        """K of an entry: kyuk for Yukawas, the K of its type for masses."""
+        if isinstance(ids, list) or len(ids) == 3:
+            return kyuk
+        ty = m.g.type[ids[0]]
+        return more.get(byt.get(ty, byt.get(ps.bar(ty))), kmass)
+
     for name, ty in MASS.items():
         a, b = co.sets(m, ps.bar(ty)), co.sets(m, ty)
         if not (every or name in what) or not a or not b:
             continue
         if ty == ps.bar(ty):
-            if not p.matching(name, a, b, lambda x, y: (x, y), len(a), kmass):
+            if not p.matching(name, a, b, lambda x, y: (x, y), len(a), more.get(name, kmass)):
                 return name
-        elif not p.matching(name, a, b, lambda x, y: (x, y), min(len(a), len(b)), kmass):
+        elif not p.matching(name, a, b, lambda x, y: (x, y), min(len(a), len(b)), more.get(name, kmass)):
             return name
-    if (every or "L" in what) and not p.matching("L", [x for x in hus if x != h], [x for x in ls if x != hd], lambda x, y: (x, y), len(hus) - 1, kmass):
+    if (every or "L" in what) and not p.matching("L", [x for x in hus if x != h], [x for x in ls if x != hd], lambda x, y: (x, y), len(hus) - 1, more.get("L", kmass)):
+        return "L"
+    if "L*" in what and not p.matching("L", hus, ls, lambda x, y: (x, y), len(hus) - 1, more.get("L", kmass)):
         return "L"
     qb = co.sets(m, ps.bar(Q))
     for name, r1, bars, c1, c2, fam in (("up", co.sets(m, Q), co.sets(m, ps.bar(U)), co.sets(m, U), qb, h), ("down", co.sets(m, Q), co.sets(m, ps.bar(D)), co.sets(m, D), qb, hd),
                                         ("lepton", [x for x in ls if x != hd], co.sets(m, ps.bar(E)), co.sets(m, E), [x for x in hus if x != h], hd)):  # fmt: skip
+        if name + "*" in what:  # H_u or H_d any mixture; for leptons all L are rows, one of them may stay out
+            pool = hus if name == "up" else ls
+            rows, cols = (ls, [*c1, *hus]) if name == "lepton" else (r1, [*c1, *c2])
+            bs, cs = set(bars), set(hus if name == "lepton" else c2)
+            z = lambda a, b, bs=bs, cs=cs, pool=pool: (None if b in cs else (a, b)) if a in bs else ((a, b) if b in cs else [(a, b, c) for c in pool if c not in (a, b)])  # noqa: E731
+            if not p.matching(name, [*rows, *bars], cols, z, len(rows) + len(bars) - (name == "lepton"), top):
+                return name
         if every or name in what:
             bs, cs = set(bars), set(c2)
             z = lambda a, b, bs=bs, cs=cs, fam=fam: (None if b in cs else (a, b)) if a in bs else ((a, b) if b in cs else (a, b, fam))  # noqa: E731
-            if not p.matching(name, [*r1, *bars], [*c1, *c2], z, len(r1) + len(bars), max(kmass, kyuk)):
+            if not p.matching(name, [*r1, *bars], [*c1, *c2], z, len(r1) + len(bars), top):
                 return name
     return p
 

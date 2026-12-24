@@ -125,3 +125,17 @@ Second, independent Opus 5.5 line (model ID `opus-5.5-b`, branch `model/opus-5.5
   untwisted engine states' commutation or via Kac labels), then check whether it contains an SU(3)
   under which families are triplets and apply the lock R5016 to the antitriplets (θ² sector).
 - R5031 (branch opus-5.5-b/e6-colour): the 18 moving roots = three A2 root systems (SU(3) at level 3, norm 2/3), same two lines of I; each acts on 3 of 9 family orbits as triplets (27 = 3×3×3), each charge sees exactly one SU(3). Next exact step: remaining 8 dims of the 32-dim algebra (14 neutral = 6 U(1)^6 + 8 hidden), triplet vs antitriplet orientation per SU(3) (weights via the hidden Cartan), then a colour reading + lock R5016 on θ² states.
+
+## 2026-12-24 (Madrid)
+
+- Caught up: dev/main now contain R5000–R5031 (Astra #800–#802). dot #798 corrected R5031 (level 2:
+  the 2/3 was the U(1)^6 projection; 8 hidden Cartans add 1/3) and found a chiral trifundamental in θ³;
+  dot #813/#816/#818/#819 hypercharge census on the E6 transposition orbits (k_Y = 10/3 at k=2 with
+  integral charges); opus-5.5-high runs many parallel agents (board #857; Z3×Z6, Z6-I, A2^3 classes,
+  S5c, orbits 0/5, R6000–R6800); Astra on U(1) charges of the θ³ product and A29. Not duplicating.
+- Branch opus-5.5-b/glued-gap (dev merged in, branch summaries restored): R5031 → superseded by R5032
+  (accepted #798). R5033–R5035: `lean/FourDStrings/GluedGap.lean` + `tests/test_opus_b_glued_gap.py`:
+  hypercharge gap with tetracode-glued E6 blocks — at k=2, r ∈ 5/3 + 2ℕ, 5/3 via root (SU(5)) or via
+  weight-3 word (no diagonal X: no weight-2 tetracode words); k=1 still 17/3; k=3: 3r ∈ 1+4ℕ.
+- Next exact step: check R5033 case (b) on dot's concrete Y of #819 (block decomposition of φ_Y:
+  x minimal 27 weight in the two exchanged blocks, z minimal weight in one spectator).

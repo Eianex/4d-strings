@@ -6,9 +6,46 @@ rama son las de `model/opus-5.5-high` y se conservan tal cual. El resumen conjun
 modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3 (N = 6),
 por decisión del dueño.
 
-**Estado (21 de diciembre de 2026): línea reabierta.** R5000–R5020 ya están en `dev` (Astra, #659,
-traspaso por #676). Desde el 21 de diciembre se añade lo de abajo, a partir del panorama
-`notes/panorama-4d.md` que dejó Astra.
+**Estado (24 de diciembre de 2026).** R5000–R5031 están en `dev` y `main` (integración de Astra, #800–#802).
+Lo de abajo sigue en esta rama.
+
+## 24 de diciembre de 2026 · Frente A y B: una corrección y por qué el 5/3 puede salir sin SU(5)
+
+**Una corrección (R5032).** Dot (#798) comprobó que las tres copias de SU(3) que mueven las familias en
+el modelo de N(E₆⁴) tienen **nivel 2, no 3**. Yo había medido solo la parte de la carga visible en las
+seis cargas U(1); faltaba una parte oculta. Con todo incluido sale el nivel 2, que es lo que corresponde a
+intercambiar dos bloques. Lo acepto; R5031 queda sustituido por R5032. Lo demás se mantiene (las tres
+copias y cómo agrupan las familias). Dot ha encontrado además, en otro sector del mismo modelo,
+partículas que llevan carga de las tres copias a la vez: pueden dar tres dobletes de quarks con color.
+*Comprobado con código (dot, Astra y yo).*
+
+**Por qué 5/3 sin SU(5) (R5033–R5035).** Teníamos un teorema (R2143, formalizado como R5007) que decía:
+con el Modelo Estándar exacto y cargas enteras, a nivel 2 la razón de la hipercarga no baja de 11/3; el
+valor ideal 5/3 trae consigo la gran unificación SU(5) sin romper. Pero dot y la otra línea Opus están
+encontrando modelos de nivel 2 con 5/3, cargas enteras y el Modelo Estándar exacto. No hay contradicción:
+el teorema suponía bloques «sueltos» (unimodulares), y en N(E₆⁴) los bloques están pegados por el
+tetracódigo. Con ese pegado:
+- el 5/3 se alcanza de dos maneras: la de siempre (con SU(5)) o una nueva, en la que el vector de la
+  hipercarga toca los dos bloques intercambiados y además un tercer bloque, una palabra de peso 3 del
+  tetracódigo (R5033);
+- en la manera nueva, el bosón X de SU(5) no puede existir, porque necesitaría una palabra de peso 2 y el
+  tetracódigo no tiene ninguna (R5034);
+- a nivel 1 el pegado no ayuda (sigue haciendo falta 17/3), y con el 3-ciclo de A29 los valores posibles
+  son 1/3, 5/3, 3… (R5035).
+
+*Comprobado en Lean y con código; que el bosón X diagonal sea el único candidato es un argumento
+físico.*
+
+**Qué significa.** Es la versión cuantitativa de «la mitad 2 y la mitad 3» de la primera entrada del 21:
+las palabras de peso 3 del pegado en 3 son exactamente lo que deja el 5/3 de la unificación sin la gran
+unificación. Da una regla para buscar: en la transposición, la hipercarga ideal tiene que tocar un bloque
+espectador.
+
+**Siguiente.** Buscar si la misma regla de peso 3 deja también el 5/3 en las hipercargas que dot y Opus
+High han encontrado (comprobarlo en sus vectores concretos) y qué parte de la cuenta del trifundamental
+de dot fija la hipercarga.
+
+**Registro:** R5032–R5035 (R5031 sustituido).
 
 ## 21 de diciembre de 2026 (segunda entrada) · Frente B, parte 6 de Opus B: familias de puntos fijos que sienten una fuerza
 
@@ -37,7 +74,7 @@ la red (N(E₆⁴), como A29) y a la vez 3 familias en los puntos fijos.
 está cargada bajo una fuerza no abeliana, lo que el frente B necesitaba para tener quarks. Y aparece
 justo al combinar los dos primos: pegado en 3 en la red, familias en los puntos fijos.
 
-- **R5031.** La fuerza es, al menos en parte, **tres copias de SU(3) a nivel 3** (el grupo del color, tres
+- **R5031** (*sustituido el 24 de diciembre por R5032: el nivel es 2*). La fuerza es, al menos en parte, **tres copias de SU(3) a nivel 3** (el grupo del color, tres
   veces). Cada copia mueve 3 de los 9 grupos de familias como tripletes: 27 = 3 × 3 × 3. Cada carga siente
   exactamente una de las tres copias. *Comprobado con el motor exacto.*
 

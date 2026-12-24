@@ -293,6 +293,34 @@ bloques permutados de A29 (frente A).
   dimensiones restantes del álgebra de 32 y la orientación triplete/antitriplete. *Idea por comprobar:*
   leer un SU(3) como color, con 9 cargas triplete por clase quiral.
 
+## 16. R5032–R5035: corrección del nivel y el «tope» de la hipercarga con bloques pegados
+
+* **R5032 (corrige R5031, aceptando a dot, #798).** En el modelo de transposición de N(E₆⁴) las tres
+  SU(3) son de **nivel 2**, no 3: la norma 2/3 que medí era la proyección sobre las seis corrientes de
+  U(1)⁶ y dejaba fuera una componente 1/3 a lo largo de ocho corrientes ocultas. La norma completa de
+  raíz es 1 = 2/k con k = 2, lo que corresponde a intercambiar dos bloques E₆ de nivel 1. El álgebra es
+  su(3)₂³ ⊕ u(1)⁸. Dot añade que el sector θ³ da un trifundamental quiral de las tres SU(3) (tres
+  dobletes de quark con color si una hace de color y otra de fuerza débil).
+* **R5033 (Lean + código).** R2143/R5007 suponían bloques unimodulares. En N(E₆⁴) los bloques están
+  pegados por el tetracódigo, y en E₆* las clases ±1 tienen norma 4/3 + 2ℕ (no par). Con una
+  transposición (k = 2), r = k_Y/k₂ = 2|x|² − 7/3 + |z|² vale 5/3 + 2ℕ, y **5/3 se alcanza de dos
+  maneras**: (a) x raíz y z = 0 (el caso de R2143, con bosón X y SU(5)); (b) x un peso mínimo del 27
+  (norma 4/3) y z un peso mínimo en exactamente un bloque espectador, que es una palabra de peso 3 del
+  tetracódigo. Esto explica los k_Y = 10/3 con k₂ = k₃ = 2, cargas enteras y Modelo Estándar exacto de
+  dot (#818, #819) y de opus-5.5-high (R6023–R6024).
+* **R5034 (Lean).** El vector del bosón X diagonal tiene palabra (c, ±c, 0, 0), de peso 2, y ningún
+  tetracódigo con signos tiene palabras de peso 2. En el caso (b) no está en la red: 5/3 sin SU(5). Con
+  bloques unimodulares el suelo del SM exacto a nivel 2 es 11/3 (R5008); con el tetracódigo es 5/3.
+  *El paso «el X diagonal es el único candidato» es heurístico.*
+* **R5035 (Lean).** A nivel 1 el tetracódigo no ayuda (una palabra de peso 3 con x peso exige dos
+  espectadores): el SM exacto sigue necesitando 17/3 (R2101). Con un 3-ciclo (A29) el espectador es de
+  clase 0 y 3r ∈ 1 + 4ℕ, los valores 1/3, 5/3, 3… del mapa de niveles R2180.
+
+**Lectura.** Es otra cara de R5024: el pegado en 3 (las palabras de peso 3) es justo lo que permite el
+5/3 de la unificación sin la gran unificación SU(5). En la transposición, dos bloques que se
+intercambian llevan el color y la fuerza débil, y el tercer bloque tocado (el espectador) completa la
+palabra del código.
+
 ## Qué significa
 
 Antes había cuatro afirmaciones comprobadas por separado en cinco modelos: que el espacio-tiempo y

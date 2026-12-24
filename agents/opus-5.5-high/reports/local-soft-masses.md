@@ -222,3 +222,30 @@ fijado (`local-dilaton`): m₃/₂ entra como dato.
 
 **Dos métodos** para lo que decide: las masas blandas por fórmula y derivando el potencial de supergravedad con números; el fallo de las
 fuerzas con mi función frente a los números guardados de `s5c-joint`.
+
+## 10. Parte 2: regla, escrita y subida antes de calcular
+
+**Lo que ya sé al escribirla.** Lo que piden las fuerzas (§2), y que con un techo de 3 para |μ|/m pasa del 4 al 10 % con dilatón o mezcla.
+
+**Un error de planteamiento mío, visto sobre el papel antes de calcular.** El encargo pide la amplitud (3,2)·(3,2)‾·s·s̄. Esa amplitud no
+da la masa. Un término h·(3,2)·(3,2)‾·s·s̄ del potencial de Kähler se quita con el cambio s → s(1 − h·(3,2)·(3,2)‾). Por eso no tiene parte
+de contacto en el laboratorio, y solo importa junto con la dependencia de W. Además, m₃/₂ viene del condensado, W ∝ (Λ⁸ m_h)^{1/3}, y la masa oculta m_h
+también puede llevar el factor 1 + c′·(3,2)·(3,2)‾. Eso da |μ|/m = |c′|/3 **sin** supresión por vevs. La parte 1 no lo contó.
+
+**Qué se calcula**
+
+1. Segunda derivación del cero sin vevs.
+2. Con el potencial de supergravedad en números: el término h solo da masa cero; con m_h da c′/3. Si no sale, paro y lo digo.
+3. Si las reglas permiten (3,2)·(3,2)‾ y sus análogos en la masa oculta, y a qué orden.
+4. Los campos apagados: su desplazamiento en el punto 3 con los coeficientes de W guardados, para el dilatón.
+
+**Prueba de fuerzas.** A, B, mecanismos, términos B y umbrales de 5 % y 0,1 %, como en §9. Cambia solo esto: cada sobrante recibe un número complejo
+λ = c′/3, independiente, con fase uniforme. En los U se suma a la fórmula de §4; en los X es la masa entera. |λ| es log-uniforme en tres
+rangos: 0,3 a 3 (central), 0,1 a 3 y 0,3 a 10. El central sale de dos campos más en un acoplo: (1,3 a 1,95)² en unidades de la cuerda,
+entre 3κ² = 1,4, con un margen de 3 a 4 hacia abajo por cancelaciones.
+
+* **Cae:** todos los mecanismos dan menos del 0,1 % en A y en B en los tres rangos.
+* **Sobrevive:** un mismo mecanismo da 5 % o más en A y en B en los tres rangos.
+* **Indeciso:** lo demás.
+
+Si en el paso 3 el factor resulta prohibido, λ es cero y se usa solo lo calculado de orden |v|².

@@ -87,8 +87,9 @@ def judge(x):
     return bool(all(t)), [bool(y) for y in t]
 
 
-def study(row, top=2, kind=1, limit=1):
-    """Dictionary with every filter of one model."""
+def study(row, top=2, kind=1):
+    """Dictionary with every filter of one model; frames with the same content are taken once."""
+    known = set()
     m = st.Model(row)
     roots = roots_of(m)
     fr = frames(m, roots)
@@ -102,7 +103,7 @@ def study(row, top=2, kind=1, limit=1):
     trace = left.sum(0)                                        # the anomalous U(1): the axion
     scal = {"all": Counter({tuple(x): 1 for x in s["q"][r0 == 0]})}
     axion = {"all": scal["all"] + Counter({tuple(trace): 1})}
-    for w, sign in fr[:limit]:
+    for w, sign in fr:
         o = yk.Orders(m, w, sign)
         if len(o.f["Q"]) - len(o.f["Qb"]) != 3:
             o = yk.Orders(m, w, -sign)
@@ -112,6 +113,11 @@ def study(row, top=2, kind=1, limit=1):
              hidden_y(roots, w), "other": {k: len(o.f[k]) for k in ("T", "O", "X")},
              "higgs": len(o.b["Hu"]), "breaking": sc.breaking(scal, roots, w),
              "with the axion": sc.breaking(axion, roots, w)}
+        x["Q sectors"] = sorted((min(int(s["a"][i]), 6 - int(s["a"][i])), int(s["k"][i]))
+                                for i in o.f["Q"])
+        if str(x) in known:
+            continue
+        known.add(str(x))
         x["breaks"] = x["with the axion"][1:] == (8, 4)
         if x["breaks"] and x["Y in hidden, own factors"][0] == 0:
             res, mass = yk.hierarchy(o, w[2], top)
@@ -156,13 +162,16 @@ def main(log, out, top=2, kind=1):
             seen[sig]["rows"].append(i)
             continue
         x = seen[sig] = {"rows": [i], **study(r, top, kind), "row": r}
-        f = x["frames"][0] if x["frames"] else {}
-        print(i, x["group"], "tachyons", x["tachyons"], "pairs", f.get("pairs"), f.get("other"),
-              "Y", f.get("Y in hidden, own factors"), "breaks", f.get("breaks"), f.get("breaking"), f.get("with the axion"), "PASS" if
-              f.get("pass") else "", round(time.time() - t0), "s", flush=True)
-        for d in f.get("doublets", []):
-            if d["passes"]:
-                print("     ", {k: v for k, v in d.items() if k not in ("tests", "passes")})
+        assert x["frames"] and x["tachyons"] == 0
+        for f in x["frames"]:
+            print(i, x["group"], "pairs", f["pairs"], f["other"], "Y", f["Y in hidden, own factors"],
+                  "breaks", f["breaks"], f["breaking"], f["with the axion"],
+                  "PASS" if f.get("pass") else "", round(time.time() - t0), "s", flush=True)
+            for d in f.get("doublets", []):
+                if d["passes"]:
+                    print("     ", *(f"{k} {[float(z) for z in v] if k in ('up', 'down', 'lepton')
+                                             else v}" for k, v in d.items()
+                                     if k not in ("tests", "passes", "V_tb", "t, b by Q")))
         with open(out, "w") as fo:
             json.dump(list(seen.values()), fo, default=float)
     print(len(rows), "rows,", len(seen), "signatures")

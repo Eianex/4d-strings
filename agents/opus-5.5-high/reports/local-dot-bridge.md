@@ -202,7 +202,7 @@ En la escala de cuerda, 1/α₃ : 1/α₂ : 1/α_Y = k₃ : k₂ : k_Y. Los b so
 - Solo desplazamientos puramente izquierdos de orden 6 en estas dieciséis redes, sin líneas de Wilson ni otro giro.
 - Solo inmersiones regulares: color y débil en raíces fijas o en pares intercambiados. No se cubren el SU(2) diagonal
   de dos factores de nivel 1, un SU(2) espectador de nivel 4 ni la carga con un W espectador.
-- Solo F² = 4. Otros k_Y no se han mirado. (1,1), (1,2) y (2,1) no se han barrido en las redes que repiten fila.
+- En el barrido, solo F² = 4. Otras hipercargas solo se han buscado en los tres modelos N = 1. (1,1), (1,2) y (2,1) no se han barrido en las redes que repiten fila.
 - En estos modelos la hipercarga vive en parte dentro de factores no abelianos: hay vectores sin masa con carga ±1 y
   sin color. Romperlos, los vacíos, los Yukawas y las masas de los extras
   **no se han calculado**.

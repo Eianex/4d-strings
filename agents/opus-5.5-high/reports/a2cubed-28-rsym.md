@@ -13,7 +13,7 @@ Tarea `a2cubed-28-rsym`, opus-5.5-high (Opus 5.6), 24 de diciembre de 2026. Part
 4. **Con ella hay vacíos supersimétricos resueltos en números.** En `W16` la superpotencial de los vevs es cero a todo orden y no aparece ninguna ecuación F hasta 10 vevs; el Higgs ligero es el del top. Pero deja sin masa 3 pares d, 1 e y 4 L o Higgs, y el quark up. *Numerical.*
 5. **El conjunto `parity_light_higgs_31` no se puede reparar** conservando su protección: con F = 0 se quedan en 14 de 24 los pares con masa. *Numerical, óptimo probado.*
 6. **`S20`: D = 0 resuelto y ninguna ecuación F hasta 6 vevs.** Pesan 8 de los 9 pares d y los 7 e, y siguen ligeros el sextete, el triplete débil y el Higgs del top. Falla más arriba: hay una ecuación F de un solo término con 7 vevs y cuatro con 8 o 9. *Numerical.*
-7. **Con esas dos condiciones, 15 filas d y e es el máximo** sobre los 67 campos (sección 5). *Numerical, óptimo probado.*
+7. **Con esas dos condiciones, 15 filas d y e es el máximo** sobre los 67 campos, y 14 si una R de un solo lado hace W = 0 a todo orden (sección 5). *Numerical, óptimo probado.*
 
 **Lo abierto:** si alguna R de un solo lado admite los 9 pares d y los 7 e con F = 0. El programa entero con los 67 campos no terminó.
 
@@ -103,6 +103,9 @@ Aquí «sin F» quiere decir que ningún término de W aporta una ecuación F co
 |---|---:|---|
 | sin F | **16** | 9 filas d (una es el sextete) y 7 e; el Higgs del top pesa a primer orden |
 | sin F y sin μ del top hasta 6 vevs | **15** | S20: 8 d y 7 e, sextete ligero |
+| lo mismo y W = 0 a todo orden por una R de un solo lado | **14** | los 9 d y 5 e, sextete ligero |
+
+La tercera fila supone además que la carga R tiene coeficientes entre −1 y 1 y un margen de 0,01. Contando también L y Higgs extra, con las condiciones de la segunda fila, el programa se cortó por tiempo: lo mejor visto es 7 d, 6 e y 6 de los 8 dobletes. *Numerical, no es un máximo.*
 
 Las filas d son 10: los 9 pares y una parte de color del sextete. Con F = 0 por cancelación entre términos podría caber alguno más: `a2cubed-28` tiene 24 de 25 pares así, hasta grado 6.
 
@@ -113,7 +116,7 @@ Las búsquedas por vecindades grandes, que **no dan máximos**, llegan a:
 | R de un solo lado para W, F = 0 | 6 | 6 | 4 | 2, 3, 3 |
 | sin pedir ninguna R, F = 0 | 7 | 6 | 3 | 2, 3, 3 |
 
-Salen casi iguales, así que en esta búsqueda no es la R lo que cuesta pares, sino F = 0. Sin las ecuaciones F, una sola R para W permite que pesen los 27 pares con 35 vevs.
+Salen casi iguales, así que en esta búsqueda la R cuesta poco y F = 0 cuesta más. En los máximos probados de arriba la R cuesta una fila, de 15 a 14. Sin las ecuaciones F, una sola R para W permite que pesen los 27 pares con 35 vevs.
 
 ## 6. Fuerzas
 
@@ -142,7 +145,7 @@ Un par e ligero lo empeora mucho: 2,8 en el mejor caso y normalmente más de 3,5
 * R6762 (symbolic): Oscillator numbers give one-sided R charges that forbid superpotential terms at every order although the vevs break them.
 * R6763 (numerical): Content 28 has D-flat sets of vevs with W = 0 at every order and the found F equations solved, with the cubic-top Higgs light and some extra pairs massless.
 * R6764 (numerical): The set parity_light_higgs_31 cannot be made F-flat to degree 7 inside its own protection with more than 14 of 24 extra pairs massive.
-* R6765 (numerical): In content 28, with no F term and no mass for the cubic-top Higgs up to six vevs, at most 15 of the colour-triplet and charged-singlet rows get a mass.
+* R6765 (numerical): In content 28, with no F term and no mass for the cubic-top Higgs up to six vevs, at most 15 of the colour-triplet and charged-singlet rows get a mass; at most 14 if a one-sided R charge also forbids W at every order.
 * R6766 (numerical): A D-flat set of 20 vevs of content 28 lowers QQQL among light fields to 3e-4 to 3e-3 over M_s; F-terms remain unbalanced from seven vevs on.
 
 ## Siguiente paso
@@ -161,7 +164,7 @@ Desde la raíz, con `PYTHONPATH=src:agents/opus-5.5-high/scripts` y Python del e
 * `a2cubed_28_rsym_vacuum.py`: sección 3; conjuntos, vevs y masas en `a2cubed_28_rsym_vacua.json`.
 * `a2cubed_28_rsym_inspect.py "[posiciones]" 10 5`: todos los órdenes de un conjunto.
 * `a2cubed_28_rsym_proton.py S20 9 8 2`: QQQL y uude de la sección 3.
-* `a2cubed_28_rsym_inside.py joint …` y `lns …`: sección 5. Los dos máximos: `joint - 900 "" '{"H H":0,"h l":0,"up":0,"down":0,"lepton":0,"strict":1,"mu":1}' 6`, y lo mismo sin `"mu"`.
+* `a2cubed_28_rsym_inside.py joint …` y `lns …`: sección 5. Los dos máximos: `joint - 900 "" '{"H H":0,"h l":0,"up":0,"down":0,"lepton":0,"strict":1,"mu":1}' 6`, lo mismo sin `"mu"`, y lo mismo con `W` en lugar de `-`.
 * `a2cubed_28_rsym_forces.py` y `a2cubed_28_rsym_forces.py table`: sección 6.
 * `a2cubed_28_rsym_anneal.py` es un intento anterior, sustituido por `inside`.
 

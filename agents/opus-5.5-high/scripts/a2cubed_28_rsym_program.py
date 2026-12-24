@@ -13,6 +13,7 @@ A = set of neutral components with a vev. Conditions:
 Completeness: g in [-1, 1]^11, c in [0, 1]^7, gap d = 0.01, vevs^2 between 0.02 and 300 (sum |v|^2 q = -Tr q).
 """
 
+import itertools
 import sys
 import time
 from collections import Counter
@@ -26,6 +27,7 @@ import z3xz6_vacua as vc
 from scipy.optimize import Bounds, LinearConstraint, milp
 
 GAP = 0.01
+KY = 4
 
 
 class Data:
@@ -52,6 +54,15 @@ class Data:
         self.der = vc.derivatives(e.mo, kw)
         self.der = {i: [(x, r) for x, r in t if e.mo.present((e.ids[i],), list(r))] for i, t in self.der.items()}
         self.q, self.t = m.x.system(e.ids)
+        hd = [g["L-"][j] for j in e.hd]
+        lep = [x for j, x in enumerate(g["L+"]) if j not in e.hd]
+        self.yuk = {}                                                # (type, row, column): supports of <= KY vevs, any H_d copy
+        for t, r, c, hs in (("up", g["Q"], g["u"], [121]), ("down", g["Q"], g["d"], hd), ("lepton", lep, g["e"], hd)):
+            for (i, x), (j, y) in itertools.product(enumerate(r), enumerate(c)):
+                sup = {frozenset(m) for h in hs for k in range(KY + 1) for m in e.mo.find((x, y, h), k).tolist()
+                       if e.mo.present((x, y, h), m)}
+                if sup:
+                    self.yuk[t, i, j] = vc.least(sup)
         self.clash = [(e.ids.index(a), e.ids.index(b)) for a, b in m.x.clash]
 
 

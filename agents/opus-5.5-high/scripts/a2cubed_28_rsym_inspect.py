@@ -65,13 +65,13 @@ def assign(a):
     return sorted(a[i, j].tolist())
 
 
-def main(on, kmax=8, yuk=5):
+def main(on, kmax=8, yuk=5, full=""):
     t0, d, kmax = time.time(), pr.Data(4, 1), int(kmax)
     on = sorted(json.loads(on)) if isinstance(on, str) else sorted(on)
-    return inspect(d, on, kmax, int(yuk), t0)
+    return inspect(d, on, kmax, int(yuk), t0, bool(full))
 
 
-def inspect(d, on, kmax=8, yuk=5, t0=None):
+def inspect(d, on, kmax=8, yuk=5, t0=None, full=False):
     t0 = t0 or time.time()
     ids = [d.ids[i] for i in on]
     a = d.rows["H H"][d.top]
@@ -86,6 +86,8 @@ def inspect(d, on, kmax=8, yuk=5, t0=None):
     g = d.e.m.sets()
     up = [[(r[0] if (r := mo.lowest((q, u, g["Hu-"][d.e.hu[d.top]]), yuk)) else 99) for u in g["u"]] for q in g["Q"]]
     print("   up", up, round(time.time() - t0), "s", flush=True)
+    if not full:
+        return m
     for j in range(len(d.cols["H H"])):
         h = d.cols["H H"][j]
         dn = [[(r[0] if (r := mo.lowest((q, x, h), yuk)) else 99) for x in g["d"]] for q in g["Q"]]

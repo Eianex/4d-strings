@@ -56,7 +56,7 @@ def main():
         u = np.array(JOINT[f"candidate {k}"]["verdict"]["vevs"])**2
         for one in (True, False):
             print(f"point {k}", "metric 1" if one else "K4", "published",
-                  np.round(slope(p, u, one)[:3], 3), "least R", np.round(least(p, one) or np.nan, 3),
+                  np.round(slope(p, u, one)[:3], 3), "least", np.round(least(p, one) or np.nan, 3),
                   flush=True)
 
 

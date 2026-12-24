@@ -226,6 +226,7 @@ class Joint:
         x = x | {"mH": x["mH"] + self.tiny, "mE": x["mE"] + self.tinye}
         r["d"] = np.r_[mass["M"], mass["mo"]]                            # nine pairs
         r["e"], r["L"], r["mu"] = mass["mE"], np.r_[mass["mL"], mh[:-1]], float(mh[-1])
+        r["next H"] = float(mh[-2])                                      # lightest Higgs pair besides the one of the top
         r["six"], r["W3"], r["even d"] = abs(x["six"][0, 0]), abs(x["W3"][0, 0]), mass["M"]
         u = np.linalg.svd(x["mH"])[0]
         r["top weight"] = float(abs(u[self.d["top"], -1]) ** 2)
@@ -263,7 +264,7 @@ def proton(z, ms=1e10):
     return out
 
 
-WEIGHT = {"clash": 3.0, "W": 2.0, "F short": 2.0, "n_F": 1.0, "mu": 1.0, "massless": 1.5, "forces": 0.5, "dim5": 0.7, "dim6": 0.5, "flavour": 0.4, "size": 15.0, "balance": 0.4, "F left": 0.6}
+WEIGHT = {"clash": 3.0, "W": 2.0, "F short": 2.0, "n_F": 1.0, "mu": 1.0, "massless": 1.5, "forces": 0.5, "dim5": 0.7, "dim6": 0.5, "flavour": 0.4, "size": 15.0, "balance": 0.4, "F left": 0.6, "margin": 0.6}
 
 
 GATES = ("clash", "W", "mu", "F short", "n_F", "flat")
@@ -324,6 +325,7 @@ def judge(r):
     k = int(tot.argmin())
     c["forces and dim5"] = float(tot[k]) + w["dim5"] * min(max(0, need - 10.3), 4)
     c["dim6"] = w["dim6"] * min(max(0, p6 / 2), 6)
+    c["margin"] = w["margin"] * min(max(0, -4.5 - np.log10(r["next H"] + 1e-30)), 6)
     fl, top = 0.0, max(r["yu"][2], 1e-3)
     for t, s in WANT.items():
         for x, (g, h) in zip(r[t], s, strict=True):
@@ -331,7 +333,7 @@ def judge(r):
     c["flavour"] = w["flavour"] * fl + 3 * max(0, 0.9 - r["top weight"])
     return c, {"light": light, "p5, p6": (p5, p6), "need": need, "forces": float(f.min()), "forces at": float(FMS[f.argmin()]),
                "forces above need": float(f[lm >= min(need, 11.9) - 0.21].min()), **{t: [float(f"{x:.2g}") for x in r[t]] for t in WANT},
-               "six, W3": (float(r["six"]), float(r["W3"])), "mu": r["mu"], "top weight": r["top weight"], "d": np.sort(r["d"]).tolist(), "e": np.sort(r["e"]).tolist(), "L": np.sort(r["L"]).tolist()}
+               "six, W3": (float(r["six"]), float(r["W3"])), "mu": r["mu"], "next H": r["next H"], "top weight": r["top weight"], "d": np.sort(r["d"]).tolist(), "e": np.sort(r["e"]).tolist(), "L": np.sort(r["L"]).tolist()}
 
 
 def points(c, r):
@@ -481,7 +483,7 @@ class Vacuum(so.Vacuum):
         return [i for i, d in zip(names, low, strict=True) if d < self.top], new[num[k]], co[k], ex[k]
 
 
-    def near(self, rng, v0, drawn, tries=6, pull=0.03, tol=1e-9):
+    def near(self, rng, v0, drawn, tries=6, pull=0.5, tol=1e-9):
         """Solution of F = D = 0 close to the moduli v0. Each F equation is divided by the root of the sum of |term|^2, so that small
         vevs do not count as a solution; `pull` holds log |v| near log |v0| in a first pass."""
         n, q = len(self.on), self.q[self.on]
@@ -510,7 +512,7 @@ class Vacuum(so.Vacuum):
 
         for k in range(tries):
             z = np.r_[l0 + 0.1 * (k > 0) * rng.normal(size=n), 2 * pi * rng.random(n)]
-            for hold in (pull, pull / 10, 0.0):
+            for hold in (pull, pull / 10, pull / 100, 0.0):
                 r = least_squares(lambda z, h=hold: fun(z, h)[0], z, jac=lambda z, h=hold: fun(z, h)[1], method="trf", xtol=1e-15, ftol=1e-15, gtol=1e-15,
                                   max_nfev=300, bounds=(np.r_[np.full(n, -11.0), np.full(n, -np.inf)], np.r_[np.zeros(n), np.full(n, np.inf)]))
                 z = r.x

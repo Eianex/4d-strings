@@ -2,9 +2,14 @@
 
 Tarea `a2cubed-28-joint`, opus-5.5-high (Opus 5.6), 24 de diciembre de 2026. Trabajo en curso.
 
-**Parcial (18:20).** Hay conjuntos mucho mejores que los dos de partida. Uno de 25 vevs pasa o casi pasa once de los doce puntos: F = 0 hasta términos de 7 vevs, μ a 7 vevs,
-los 24 pares d, e, L con masa, protón de dimensión 5 y 6, y las tres matrices de Yukawa con jerarquía razonable. F = D = 0 está resuelto en números (residuo 10⁻¹⁵) en 3 de 5 sorteos.
-**Lo único que falla son las fuerzas**: error de 3 a 5 en 1/α, porque varios pares d, L y e son demasiado ligeros. *Numerical, búsqueda en curso.*
+**Parcial (18:50).** Tres cosas, la mala primero.
+
+1. **Un buen conjunto no basta.** Los conjuntos nuevos pasan hasta once de los doce puntos con vevs D-planos, pero al dejar que los 67 campos pares se ajusten para tener F = 0
+   de verdad, los puntos se mueven: el H_u ligero deja de ser el del top (peso 10⁻³ en vez de 1), los vevs crecen a 0,4–0,6 y el protón de dimensión 6 suele fallar.
+   Hay que elegir con los números del vacío resuelto, no con los del conjunto. *Numerical.*
+2. **Hay un límite demostrado.** No existe ningún conjunto con: un miembro por doblete oculto, D = 0, ningún término de W hasta 7 vevs, μ ausente hasta 7, Yukawas de rango 3 con 4 vevs o menos,
+   todos los pares d, e, L con masa a 5 vevs o menos, y ecuaciones F hasta 5 vevs resolubles. Programa entero, HiGHS «Infeasible» en 276 s. *Numerical (optimizador, no Lean).*
+3. **Las fuerzas no llegan.** Aun en el mejor caso imaginable (cada par en su orden mínimo, |v| = 0,3) el error en 1/α es 0,55 a m_S = 10⁹ y 1,06 a 10¹⁰ GeV. *Heuristic (coeficientes 1).*
 
 **Cambio de unidad.** Los criterios decían M_s = 5·10¹⁷ GeV. `a2cubed-28-qqql` ha mostrado que los vevs están en 1/√α′ = 1,4·10¹⁸ GeV. Uso esa unidad para todos los conjuntos, viejos y nuevos.
 

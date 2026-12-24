@@ -2,7 +2,8 @@
 """Lower bounds, by integer programming, on the orders of the masses that one set of vevs can have (a2cubed-28-joint).
 
 Variables: which of the 67 even fields have a vev; one matching for each type of pair, where a mass with n vevs needs a term with at most
-n vevs of the set and costs n. A mass with more than FREE vevs costs FREE + 1 and needs nothing (so the program is a relaxation).
+n vevs of the set and costs n. A mass with more than FREE vevs costs FREE + 1 and needs nothing (so the program is a relaxation);
+with closed = 1 every pair needs a term of at most FREE vevs.
 Conditions: at most one member of a hidden doublet; D = 0 with every vev on (|v|^2 between 0.02 and 300 in units 1 / 48 pi^2); no term of W up to
 degree 7; no mass of H_u(top) up to MU vevs; with `F`: no F equation with exactly one term up to KF vevs (terms of up to KF + 1 vevs may help).
 The minimum of  sum over types weight x (sum of orders)  is a proven bound if the program ends ("Optimal"); otherwise the dual bound is.
@@ -31,7 +32,7 @@ def least(sup):
 
 
 class Program:
-    def __init__(self, table):
+    def __init__(self, table, closed=False):
         with open(table, "rb") as fh:
             self.d = d = pickle.load(fh)
         self.n = d["n"]
@@ -39,7 +40,7 @@ class Program:
         self.lo, self.up, self.int, self.c, self.r = [], [], [], [], []
         self.x = self.new(self.n)
         self.y = self.new(self.n, 300, 0)
-        self.sup, self.used = {}, {}
+        self.sup, self.used, self.closed = {}, {}, closed
         for q, t in zip(d["q"], d["t"], strict=True):
             self.add({self.y + i: a for i, a in enumerate(q) if abs(a) > 1e-12}, t, t)
         for i in range(self.n):
@@ -111,9 +112,10 @@ class Program:
         self.used[name] = cols
         for i in range(shape[0]):
             if i != skip:
-                z = self.new(1, 1, 0)                                    # any higher order
-                self.c[z] = weight * (free + 1)
-                self.add({t: 1 for t in [z, *rows.get(i, [])]}, 1, 1)
+                z = [] if self.closed else [self.new(1, 1, 0)]           # any higher order
+                for t in z:
+                    self.c[t] = weight * (free + 1)
+                self.add({t: 1 for t in [*z, *rows.get(i, [])]}, 1, 1)
         for v in cols.values():
             self.add({t: 1 for t in v}, -np.inf, 1)
 
@@ -207,9 +209,9 @@ class Program:
                 self.add({self.x + i: 1 for i in range(self.n) if np.abs(null @ self.d["q"][:, i]).max() > 1e-6}, 1, np.inf)
             c = self.circuits(on, kf, rng)
             if show:
-                print(round(r.fun, 2), "bound", round(r.mip_dual_bound, 2), "size", len(on), "rank", 11 - len(null), "dependent groups", len(c), sorted(len(x) for x in c), round(time.time() - t0), "s", flush=True)
+                print(round(r.fun, 2), "bound", round(r.mip_dual_bound, 2), "size", len(on), "rank", 11 - len(null), "dependent groups", len(c), sorted([[(f, len(t)) for f, _, t, _ in x] for x in c if len(x) < 4], key=len), on, round(time.time() - t0), "s", flush=True)
+            yield r, on, not c and not len(null)
             if not c and not len(null):
-                yield r, on
                 self.add({self.x + i: -1 if i in on else 1 for i in range(self.n)}, 3 - len(on), np.inf)      # another set, three changes away
                 continue
             for g in c:
@@ -235,9 +237,9 @@ class Program:
                     bounds=Bounds(self.lo, self.up), options={"time_limit": float(seconds), "mip_rel_gap": gap})
 
 
-def main(table, seconds=600, free=4, mu=7, kf=0, weight='{"e": 1}', yukawa=0, out="", lazy=0, each=60, gap=0.02):
+def main(table, seconds=600, free=4, mu=7, kf=0, weight='{"e": 1}', yukawa=0, out="", lazy=0, each=60, gap=0.02, closed=0):
     """kf > 0 and lazy = 0: only the rule for single terms, all at once (proofs). lazy = 1: full solvability by cuts, sets go to `out`."""
-    t0, p, free, mu, kf = time.time(), Program(table), int(free), int(mu), int(kf)
+    t0, p, free, mu, kf = time.time(), Program(table, bool(int(closed))), int(free), int(mu), int(kf)
     p.forbid([x for t in p.rows("W", 7).values() for x, _ in t])
     nd = p.d["shape"]["mH"][1]
     p.forbid([x for e, t in p.rows("mH", mu).items() if e // nd == p.d["top"] for x, _ in t])
@@ -250,7 +252,7 @@ def main(table, seconds=600, free=4, mu=7, kf=0, weight='{"e": 1}', yukawa=0, ou
         p.yukawa(int(yukawa))
     print("variables", len(p.c), "rows", len(p.r), flush=True)
 
-    def keep(r, on):
+    def keep(r, on, out=out):
         print(weight, "free", free, "mu", mu, "F", kf, "|", r.message[:80], "| value", r.fun, "bound", r.mip_dual_bound, "| set", on, round(time.time() - t0), "s", flush=True)
         if out and on:
             q = Path(out)
@@ -258,8 +260,8 @@ def main(table, seconds=600, free=4, mu=7, kf=0, weight='{"e": 1}', yukawa=0, ou
             q.write_text(json.dumps([*old, [r.fun, on, [], [0.03] * len(on)]]) + "\n")
 
     if int(lazy):
-        for r, on in p.lazy(float(seconds), kf, float(each), float(gap)):
-            keep(r, on)
+        for r, on, ok in p.lazy(float(seconds), kf, float(each), float(gap)):
+            keep(r, on, out if ok else out and out + ".raw")
     else:
         r = p.solve(seconds)
         keep(r, None if r.x is None else np.flatnonzero(r.x[: p.n] > 0.5).tolist())

@@ -1,0 +1,160 @@
+{
+ "strict, superpartners below 1e+04 GeV": [
+  {
+   "tuned copies": 0,
+   "least miss": 3.62,
+   "which": {},
+   "1/alpha_st": 12.25,
+   "superpartners GeV": "3.4e+03",
+   "geometric mean mass GeV": {},
+   "choices with miss < 0.01": 0,
+   "choices with miss < 0.5": 0,
+   "choices": 1
+  },
+  {
+   "tuned copies": 1,
+   "least miss": 1.787,
+   "which": {
+    "Q": 1
+   },
+   "1/alpha_st": 11.5,
+   "superpartners GeV": "3.1e+03",
+   "geometric mean mass GeV": {
+    "Q": "1.8e+13"
+   },
+   "choices with miss < 0.01": 0,
+   "choices with miss < 0.5": 0,
+   "choices": 7
+  },
+  {
+   "tuned copies": 2,
+   "least miss": 0.0,
+   "which": {
+    "octet": 1,
+    "triplet": 1
+   },
+   "1/alpha_st": 11.25,
+   "superpartners GeV": "5.9e+03",
+   "geometric mean mass GeV": {
+    "octet": "2.0e+12",
+    "triplet": "1.6e+12"
+   },
+   "choices with miss < 0.01": 3,
+   "choices with miss < 0.5": 3,
+   "choices": 25
+  }
+ ],
+ "strict, superpartners below 1e+12 GeV": [
+  {
+   "tuned copies": 0,
+   "least miss": 3.62,
+   "which": {},
+   "1/alpha_st": 12.25,
+   "superpartners GeV": "3.4e+03",
+   "geometric mean mass GeV": {},
+   "choices with miss < 0.01": 0,
+   "choices with miss < 0.5": 0,
+   "choices": 1
+  },
+  {
+   "tuned copies": 1,
+   "least miss": 1.787,
+   "which": {
+    "Q": 1
+   },
+   "1/alpha_st": 11.5,
+   "superpartners GeV": "3.1e+03",
+   "geometric mean mass GeV": {
+    "Q": "1.8e+13"
+   },
+   "choices with miss < 0.01": 0,
+   "choices with miss < 0.5": 0,
+   "choices": 7
+  },
+  {
+   "tuned copies": 2,
+   "least miss": 0.0,
+   "which": {
+    "octet": 1,
+    "triplet": 1
+   },
+   "1/alpha_st": 11.25,
+   "superpartners GeV": "5.9e+03",
+   "geometric mean mass GeV": {
+    "octet": "2.0e+12",
+    "triplet": "1.6e+12"
+   },
+   "choices with miss < 0.01": 3,
+   "choices with miss < 0.5": 3,
+   "choices": 25
+  }
+ ],
+ "loose, superpartners below 1e+04 GeV": [
+  {
+   "tuned copies": 0,
+   "least miss": 0.265,
+   "which": {},
+   "1/alpha_st": 10.25,
+   "superpartners GeV": "2.5e+03",
+   "geometric mean mass GeV": {},
+   "choices with miss < 0.01": 0,
+   "choices with miss < 0.5": 1,
+   "choices": 1
+  },
+  {
+   "tuned copies": 1,
+   "least miss": 0.0,
+   "which": {
+    "octet": 1
+   },
+   "1/alpha_st": 6.25,
+   "superpartners GeV": "2.5e+03",
+   "geometric mean mass GeV": {
+    "octet": "7.9e+08"
+   },
+   "choices with miss < 0.01": 2,
+   "choices with miss < 0.5": 6,
+   "choices": 7
+  }
+ ],
+ "loose, superpartners below 1e+12 GeV": [
+  {
+   "tuned copies": 0,
+   "least miss": 0.265,
+   "which": {},
+   "1/alpha_st": 10.25,
+   "superpartners GeV": "2.5e+03",
+   "geometric mean mass GeV": {},
+   "choices with miss < 0.01": 0,
+   "choices with miss < 0.5": 1,
+   "choices": 1
+  },
+  {
+   "tuned copies": 1,
+   "least miss": 0.0,
+   "which": {
+    "octet": 1
+   },
+   "1/alpha_st": 6.25,
+   "superpartners GeV": "2.5e+03",
+   "geometric mean mass GeV": {
+    "octet": "7.9e+08"
+   },
+   "choices with miss < 0.01": 2,
+   "choices with miss < 0.5": 6,
+   "choices": 7
+  }
+ ],
+ "20000 random draws, all copies in [M_s / 30, M_s], superpartners 2.5-10 TeV": {
+  "miss, percentiles 1, 10, 50, 90": [
+   3.46,
+   3.97,
+   4.64,
+   5.31
+  ],
+  "share with miss < 0.5 and < 1": [
+   0.0,
+   0.0
+  ]
+ }
+}

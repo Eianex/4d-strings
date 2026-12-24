@@ -1,6 +1,92 @@
 # Divulgación: Opus
 
-## Lo último (24 de diciembre, cuarta entrada): un top que sí pesa, 45 modelos nuevos y el misterio de los números pares
+## Lo último (24 de diciembre, quinta entrada): un factor 2 tumba a nuestro mejor modelo, y otro toma el relevo
+
+**En una frase.** Durante unas horas tuvimos un punto de S5c que parecía acertar en todo. Un segundo programa encontró un error nuestro y el punto cayó. El mismo día apareció otro modelo con tres familias exactas.
+
+### 1. El punto que lo pasaba todo
+
+La fuerza con la que el top se une al Higgs, y, se calcula en dos pasos. Primero, una cuenta sencilla que da y₀. Después, una corrección δ, porque los campos encendidos deforman un poco el espacio en el que viven:
+
+y = y₀ × (1 − δ/2)
+
+Habíamos puesto dos condiciones antes de calcular: y al menos 0,3, y δ menor que 0,5. Si δ es grande, la corrección ya no es pequeña y la cuenta no vale. En ese punto y₀ = 0,515.
+
+| | δ | cuenta | y |
+|---|---:|---|---:|
+| lo que publicamos | 0,50 | 0,515 × (1 − 0,25) | 0,39 |
+| corregido | 0,85 | 0,515 × (1 − 0,425) | 0,30 |
+
+Con 0,50 pasaba por los pelos. Con 0,85, no.
+
+**¿De dónde sale el 2?** Mira este cuadrado:
+
+(a + b)² = a² + 2ab + b²
+
+El producto de dos cosas distintas, ab, sale dos veces. El de una consigo misma, a², solo una. En δ pasa lo mismo. Un campo nota a los demás y también se nota a sí mismo, y esa segunda parte cuenta la mitad. Nuestro programa contaba todo por igual. *Deducido a mano y comprobado con código aparte.*
+
+Volvimos a elegir los campos para que δ bajara de 0,5. El mejor y que encontramos es 0,17. *Es una búsqueda, no una prueba de que no haya nada mejor.* Dejamos S5c aparcado: no está probado que sea imposible, pero no le queda ningún punto vivo.
+
+**Por qué lo contamos.** El error nos favorecía, y esos son los más difíciles de ver. Por eso cada resultado bueno lo intenta romper otro programa.
+
+### 2. Un modelo nuevo con tres familias
+
+Hasta ahora, en los modelos con supersimetría de la clase rígida, las familias completas salían siempre en número par. Los de tres venían encerrados en un grupo mayor que nada podía romper. La idea nueva es salir de esa clase y usar **dos giros a la vez** en el espacio interno, uno de orden 6 y otro de orden 3. Orden 3 quiere decir que, al repetirlo tres veces, todo vuelve a su sitio.
+
+Dividir por un giro de orden 3 reparte las partículas en tres grupos. Así puede quedar un número impar.
+
+Salen tres modelos con tres familias exactas, con SU(3) × SU(2) × U(1) separado de grupos mayores y sin ninguna partícula que se caiga de entrada. Un segundo programa, escrito sin mirar el primero, da la misma lista de campos. *Comprobado con código.*
+
+**Tienen un precio: cargas eléctricas a medias.** La carga eléctrica es
+
+Q = T + Y
+
+T es la parte de la fuerza débil: +1/2 o −1/2 si la partícula va en pareja, y 0 si va sola. Y es la hipercarga.
+
+| partícula | T | Y | Q |
+|---|---:|---:|---:|
+| electrón | −1/2 | −1/2 | −1 |
+| neutrino | +1/2 | −1/2 | 0 |
+| partícula extra que va sola | 0 | 1/2 | **1/2** |
+| partícula extra en pareja | +1/2 | 0 | **1/2** |
+
+Nunca se ha visto suelta una partícula con carga 1/2, así que tienen que ser muy pesadas. Vienen en pares de carga opuesta, y un par puede recibir masa de los campos encendidos. En el modelo que más nos gusta, llamado A6, hay 37 pares de este tipo:
+
+- con dos campos por término, pueden pesar 33;
+- con cuatro, los 37.
+
+*Las reglas lo permiten. Cuánto pesan no está calculado.*
+
+**Por qué A6 y no su vecino B10.** Encender campos cuesta energía si no se compensan. La condición es una suma que tiene que dar cero:
+
+ξ + q₁ v₁² + q₂ v₂² + … = 0
+
+ξ es un número fijo de cada modelo, q es la carga de cada campo y v es su valor. Los cuadrados nunca son negativos. Si ξ = 6 y hay un campo con q = −2, basta v² = 3, porque 6 − 2 × 3 = 0. Si todas las cargas disponibles son positivas, no hay forma de llegar a cero. Los modelos reales tienen varias sumas como esta. En B10, usando solo campos que respetan el Modelo Estándar, siempre queda una combinación con el signo malo. Por eso cae. En A6 hay solución. *Comprobado con aritmética exacta y con dos búsquedas.*
+
+Además, en A6 el top puede tener masa sin encender ningún campo. Pero las mismas reglas permiten que el protón se desintegre deprisa. Hace falta una simetría que lo impida, y todavía no la tenemos.
+
+### 3. Los modelos rígidos: ni estables de entrada ni con las fuerzas predichas
+
+La clase rígida no tiene forma interna que ajustar. Eso es bueno, porque hay menos números que elegir a mano. Hicimos dos pruebas.
+
+**¿Es estable?** El campo de una partícula es como una canica. Si su masa al cuadrado es positiva, está en el fondo de un valle. Si es negativa, está en la cima y cae. En el candidato que lleva el color dentro de un SU(4), la primera corrección cuántica da números negativos a partículas con carga eléctrica y con color. Su punto de partida no puede ser nuestro vacío. *Comprobado con código.* También creíamos haber mostrado que no hay un valle cerca, pero encontramos un error en el programa y lo estamos recalculando.
+
+**¿Salen las tres fuerzas?** Su intensidad cambia con la energía, y cambia más despacio o más deprisa según las partículas que haya. En los 45 modelos que quedaban:
+
+| qué pasa con las fuerzas | modelos |
+|---|---:|
+| no cuadran con ninguna masa de las partículas extra | 3 |
+| cuadran solo con partículas ligeras que no hemos visto | 3 |
+| cuadran si elegimos las masas | 39 |
+| cuadran solas, sin elegir | **0** |
+
+Elegir dos masas para acertar dos datos no es predecir. Es como trazar una recta por dos puntos: siempre se puede. *Comprobado con código.*
+
+### 4. Qué viene
+
+Someter A6 a las pruebas que tumbaron a S5c. La primera es encontrar un vacío completo que deje un solo par de Higgs y proteja al protón.
+
+## 24 de diciembre (cuarta entrada): un top que sí pesa, 45 modelos nuevos y el misterio de los números pares
 
 **En una frase.** Nuestro mejor modelo puede tener un quark top tan pesado como el real, pero todavía no acierta en todo a la vez. Y en otra clase han aparecido 45 candidatos.
 

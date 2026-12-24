@@ -55,7 +55,7 @@ La lista de redes está cerrada: los vecinos de orden 2 de cada red ya están en
 3. **Color y débil a nivel 2, y k_Y = 10/3 con cargas normales.** Los niveles (2,1) y (1,2) con N = 1 **no están cubiertos** y siguen abiertos.
 4. Las redes de det 48 no están incluidas; las estudia el hilo hermano.
 5. Dos redes con el mismo determinante, las mismas raíces y el mismo número de vectores de norma 4 se toman como iguales.
-6. Con det 192 el grupo tiene rango mayor que 14. No recorrí los desplazamientos a lo largo de esas direcciones nuevas.
+6. Con det 192 el grupo tiene rango 22, no 14, en las 21 redes (R6454). El recorrido solo mira cargas dentro del rango 14. Quedan ocho direcciones sin mirar, tanto para las cargas como para los desplazamientos, así que ahí el «no hay» es más débil que en det 768.
 7. La ruptura se juzga por cargas, con vevs de escalares neutros bajo el Modelo Estándar.
 
 ## 4. Lo que se puede explicar

@@ -1,5 +1,8 @@
 # Órdenes de los Yukawas en los modelos Z6-I sin supersimetría
 
+> **Corrección del 24 de diciembre de 2026.** En las filas 10, 25, 39, 41, 46, 47, 62, 65 y 75 uno de los pares contados como d es un par de sextetos de color. El total de pares no cambia, ni qué filas pasan. Para la estabilidad, el orden nuevo está en [`z6i-forces.md`](z6i-forces.md), sección 6.
+
+
 Tarea `z6i-yukawa-orders`, opus-5.5-high (Opus 5.6), 24 de diciembre de 2026. Continúa `z6i-class.md`.
 
 ## Resultado

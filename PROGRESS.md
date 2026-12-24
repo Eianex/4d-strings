@@ -4,6 +4,50 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 24 de diciembre de 2026 (quinta entrada) · Frente B: S5c cae por un factor 2 nuestro, y aparece un modelo con tres familias y supersimetría que toma el relevo
+
+**La idea.** Nueve trabajos terminados. Tres revisan S5c hasta el fondo, uno busca entre sus parientes, tres estudian la clase rígida (la que no tiene forma interna que ajustar) y dos prueban una idea nueva: dividir el modelo por un segundo giro de orden 3.
+
+**Qué salió.**
+- **S5c queda aparcado (R6201 a R6203).** Habíamos encontrado una forma interna que lo pasaba todo a la vez: top, charm, bottom, tau, pares y fuerzas. Otro programa, escrito aparte, encontró un factor 2 de más en nuestra corrección. *Deducido a mano y comprobado con código.*
+
+| en ese mismo punto | publicado | corregido | límite |
+|---|---:|---:|---:|
+| tamaño de la corrección | 0,50 | **0,85** | menos de 0,5 |
+| fuerza con la que el top se une al Higgs | 0,39 | **0,30** | al menos 0,3 |
+| lo mismo, tras volver a elegir los campos con la corrección bajo control | | **0,17 como mucho** | al menos 0,3 |
+
+  *El 0,17 es el mejor valor que encontramos, no un máximo demostrado. Son tres formas internas, no todas. S5c no está probado como imposible, pero no le queda ningún punto vivo.*
+- **Tampoco tiene de dónde sacar la masa de las superpartículas (R6530, R6208).** La fuerza oculta que debía darla deja siempre energía de más. *Demostrado con una aproximación; con la corrección siguiente solo está mirado en tres puntos, y uno la cumple por un 4 %.*
+- **Los parientes de S5c no lo arreglan (R6210 a R6216).** Hay 82 contenidos. En 59, o el charm sale tan pesado como el top o el top queda más débil. En los otros 23 el top sale bien, pero ninguna simetría de las que probamos protege al protón. *Reglas de selección exactas con coeficientes genéricos. Quedan 21 contenidos sin cerrar.*
+- **Tres familias con supersimetría y fuera de un grupo mayor (R6470 a R6475, R6500 a R6504).** Fuera de la familia de S5c no teníamos ninguno así con los niveles que piden las fuerzas. Ahora hay tres, con tres familias exactas y sin sobrantes netos. Un segundo programa, sin código del primero, da los mismos campos uno a uno. *Comprobado con código, tres métodos.*
+
+| | A fila 6 | B fila 10 | A fila 35 |
+|---|---|---|---|
+| tres familias netas y sin taquión | sí | sí | sí |
+| peso de la hipercarga (el usual es 10/3) | 10/3 | 10/3 | 16/3 |
+| ¿se pueden anular sus fuerzas internas sin romper el Modelo Estándar? | **sí** | **no** | sin mirar |
+| fallo de las fuerzas sin nada extra | 3,6 | 3,6 | 10,4 |
+| veredicto | **favorito** | cae | peor |
+
+- **El precio son pares con carga eléctrica fraccionaria.** A fila 6 tiene 37. Las reglas permiten que 33 pesen con dos campos encendidos y los 37 con cuatro. *Permitido, no calculado.*
+- **El modelo SU(4) no es estable en su punto de partida (R6230 a R6234).** La primera corrección cuántica da masa al cuadrado negativa a partículas con color y con carga eléctrica. *Comprobado con código.* Dijimos además que no hay vacío cerca, pero **eso está en suspenso** por un error del programa (abajo).
+- **Las fuerzas no salen predichas en ninguno de los 45 modelos rígidos (R6266 a R6271).** Tres son imposibles, tres piden escalares ligeros y 39 se pueden ajustar eligiendo al menos dos masas para acertar dos datos. Con un solo número libre fallan los 45, por 11 o más. *Comprobado con código.*
+- **Los otros niveles de la clase rígida también están vacíos con supersimetría (R6450 a R6454).** *Comprobado con código en las 81 974 clases, con la reserva de abajo.*
+
+**Correcciones nuestras.**
+- **S5c.** El factor 2 está corregido en los programas. Los datos guardados llevan un aviso.
+- **SU(4).** Una función llevaba un factor i de más y borraba parte de la masa de algunos escalares. Ni el singlete cargado de −73,4 ni los taquiones con color dependen de ella. Hasta que se recalcule, no registramos ni el cierre del modelo ni la regla que daba el signo de las masas.
+- **Clase rígida.** En 21 de las 46 redes hay ocho direcciones de carga que no recorrimos. Ahí el «no hay tres familias» es más débil de lo que decíamos.
+- **Nueve de los 45 modelos** tienen un par de sextetos de color que contamos como pares de quarks d. El total no cambia.
+- **Masas de los sobrantes.** Los valores 16, 12 y 172 de un borrador estaban mal. Los buenos son 294, 229 y 249, y la conclusión es la misma.
+
+**Qué significa.** S5c nos ha enseñado qué pedir, y ahora pasamos esas pruebas a un modelo mejor de salida. En A fila 6 el top puede tener masa sin encender ningún campo, algo que S5c no tenía. Le falta casi todo lo demás: un vacío completo, un solo par de Higgs y una regla que proteja al protón.
+
+**Qué viene.** En A fila 6, buscar campos que anulen todas las fuerzas internas, dejen un par de Higgs y prohíban la desintegración rápida del protón. En la clase rígida, la estabilidad de las filas 25 y 41, con el programa corregido.
+
+**Registro:** R6197 a R6208, R6210 a R6216, R6230 a R6232, R6234, R6266 a R6271, R6310 a R6319, R6450 a R6454, R6470 a R6475, R6500 a R6504 y R6530 a R6532; R6201 entra como falso; cambiados R6128, R6154, R6186, R6187, R6188, R6192, R6193, R6251, R6252 y R6262. R6233 y R6235 quedan reservados. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 104 a 111.
+
 ## 24 de diciembre de 2026 (cuarta entrada) · Frente B: el top ya no es el problema de S5c, y la clase rígida da 45 modelos que pasan los filtros baratos
 
 **La idea.** Cuatro trabajos terminados. Uno pregunta si S5c puede dar un quark top tan pesado como el real. Otro busca más modelos en la clase rígida sin supersimetría. Los otros dos preguntan por qué casi siempre salen familias en número par y si se puede dividir entre tres.

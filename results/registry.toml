@@ -18230,7 +18230,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-23"
 depends_on = ["R6116"]
-assumptions = ["V is not shown to exist", "an anomaly of the discrete R symmetry is not studied", "the size for the theta^3 fields and the identification with the gravitino mass are heuristic"]
+assumptions = ["V is not shown to exist", "an anomaly of the discrete R symmetry is not studied", "the size for the theta^3 fields and the identification with the gravitino mass are heuristic", "the masses of order m_3/2 of the theta^3 octet and triplet and of the (3,2) pair need more than the plane-3 Kahler potential: R6312 and R6317"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6128_r6133_s5c_at_a_high_scale", "agents/opus-5.5-high/scripts/e6_charm_running.py", "agents/opus-5.5-high/data/e6_charm_running.json", "agents/opus-5.5-high/reports/charm-s5c.md", "agents/opus-5.5-high/scripts/e6_charm_s5c.py", "agents/opus-5.5-high/data/e6_charm_s5c.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -18542,7 +18542,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-23"
 depends_on = ["R6136", "R6138", "R6144", "R6146"]
-assumptions = ["two loops, Standard Model below m_S, strong means 1/alpha < 1.5 below the string scale", "60 draws of the exotic masses within a factor 3 do not save any case at A = 25", "four of the nine torus classes only computed to A = 16; another direction, (-1.2x, 0) with A > 50, can fit with m_S > 1e14 GeV"]
+assumptions = ["two loops, Standard Model below m_S, strong means 1/alpha < 1.5 below the string scale", "60 draws of the exotic masses within a factor 3 do not save any case at A = 25", "four of the nine torus classes only computed to A = 16; another direction, (-1.2x, 0) with A > 50, can fit with m_S > 1e14 GeV", "the content of the table assumes that the (3,2) pair and the theta^3 adjoints weigh about m_3/2 without vevs, which R6312 questions; not redone"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6154_r6159_s5c_light_content_and_v12", "agents/opus-5.5-high/scripts/e6_v18_forces.py", "agents/opus-5.5-high/data/e6_v18_forces.json", "agents/opus-5.5-high/reports/vacuum-v18.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -19202,7 +19202,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = []
-assumptions = ["left rotation: exchange of two E6 blocks and a reflection in a third, invariant lattice of rank 14; right twist (1/6, 1/6, -1/3)", "lattices with equal determinant, roots and number of vectors of norm 4 are taken as equal", "det 48 and shifts along the extra directions of det 192 are not covered"]
+assumptions = ["left rotation: exchange of two E6 blocks and a reflection in a third, invariant lattice of rank 14; right twist (1/6, 1/6, -1/3)", "lattices with equal determinant, roots and number of vectors of norm 4 are taken as equal", "det 48 is not covered. In det 192 the gauge rank is 22 (R6454), and shifts along the 8 extra directions are not covered"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6186_r6189_r6250_r6252_z6i_class", "agents/opus-5.5-high/scripts/e6_z6i_types.py", "agents/opus-5.5-high/scripts/e6_z6i_scan.py", "agents/opus-5.5-high/scripts/e6_z6i_index.py", "agents/opus-5.5-high/data/e6_z6i_class.json", "agents/opus-5.5-high/reports/z6i-class.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -19214,7 +19214,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6186"]
-assumptions = ["left rotation: exchange of two E6 blocks and a reflection in a third, invariant lattice of rank 14; right twist (1/6, 1/6, -1/3)", "levels (2, 1) and (1, 2) are not covered", "complete families only: the net number of Q alone can be 1, 3 or 5 when the five numbers differ (R6441)", "second count without net_index in all 46 lattices: the same (reports/z6i-yukawa-orders.md)"]
+assumptions = ["left rotation: exchange of two E6 blocks and a reflection in a third, invariant lattice of rank 14; right twist (1/6, 1/6, -1/3)", "levels (2, 1) and (1, 2) are treated apart: none found either (R6450 to R6452)", "complete families only: the net number of Q alone can be 1, 3 or 5 when the five numbers differ (R6441)", "second count without net_index in all 46 lattices: the same (reports/z6i-yukawa-orders.md)", "in the 21 lattices of det 192 the gauge rank is 22 (R6454) and only charges and shifts inside the rank-14 part are covered, so there the absence is weaker than in det 768"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6186_r6189_r6250_r6252_z6i_class", "agents/opus-5.5-high/scripts/e6_z6i_types.py", "agents/opus-5.5-high/scripts/e6_z6i_scan.py", "agents/opus-5.5-high/scripts/e6_z6i_index.py", "agents/opus-5.5-high/data/e6_z6i_class.json", "agents/opus-5.5-high/reports/z6i-class.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -19226,7 +19226,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6186"]
-assumptions = ["left rotation: exchange of two E6 blocks and a reflection in a third, invariant lattice of rank 14; right twist (1/6, 1/6, -1/3)", "breaking judged by charges only"]
+assumptions = ["left rotation: exchange of two E6 blocks and a reflection in a third, invariant lattice of rank 14; right twist (1/6, 1/6, -1/3)", "breaking judged by charges only", "in the 21 lattices of det 192 the gauge rank is 22 (R6454) and only charges and shifts inside the rank-14 part are covered, so there the absence is weaker than in det 768"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6186_r6189_r6250_r6252_z6i_class", "agents/opus-5.5-high/scripts/e6_z6i_types.py", "agents/opus-5.5-high/scripts/e6_z6i_scan.py", "agents/opus-5.5-high/scripts/e6_z6i_index.py", "agents/opus-5.5-high/data/e6_z6i_class.json", "agents/opus-5.5-high/reports/z6i-class.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -19274,7 +19274,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6169", "R6170", "R6190", "R6194"]
-assumptions = ["Kaehler metric 1: the correction at these vevs is not computed and could be 45 per cent", "the maxima sit at the control limit by construction; the expansion parameter is an estimate", "not vacua of the full W (R6195)"]
+assumptions = ["Kaehler metric 1: the correction at these vevs is not computed and could be 45 per cent", "the maxima sit at the control limit by construction; the expansion parameter is an estimate", "not vacua of the full W (R6195)", "own Kahler terms at half weight (R6202): at the three later points of s5c-joint the correction is 40 to 55 per cent with delta 0.8 to 1.1"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6190_r6196_s5c_top", "agents/opus-5.5-high/scripts/e6_s5c_top.py", "agents/opus-5.5-high/data/e6_s5c_top.json", "agents/opus-5.5-high/reports/s5c-top.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -19286,7 +19286,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6134", "R6192", "R6194"]
-assumptions = ["only the tori examined: five of R6170, three tuned and two walks of eight steps", "best corner of the mass box; pair masses use random couplings; m_3/2 is heuristic", "the small charm is a tuning, not a prediction", "bottom and tau are not tested here"]
+assumptions = ["only the tori examined: five of R6170, three tuned and two walks of eight steps", "best corner of the mass box; pair masses use random couplings; m_3/2 is heuristic", "the small charm is a tuning, not a prediction", "bottom and tau are not tested here", "the later joint search s5c-joint has no surviving point either (R6201, R6203): S5c is set aside, not proven impossible"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6190_r6196_s5c_top", "agents/opus-5.5-high/scripts/e6_s5c_top.py", "agents/opus-5.5-high/data/e6_s5c_top.json", "agents/opus-5.5-high/reports/s5c-top.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -19346,7 +19346,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6250"]
-assumptions = ["group theory only: the potential is not computed", "the dilaton is not fixed"]
+assumptions = ["group theory only: the potential is not computed", "the dilaton is not fixed", "not a vacuum at the origin: coloured and charged tachyons at one loop (R6232); whether there is a vacuum near it is not decided"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6186_r6189_r6250_r6252_z6i_class", "agents/opus-5.5-high/scripts/e6_z6i_nosusy.py", "agents/opus-5.5-high/data/e6_z6i_class.json", "agents/opus-5.5-high/reports/z6i-class.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -19358,7 +19358,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6186"]
-assumptions = ["left rotation: exchange of two E6 blocks and a reflection in a third, invariant lattice of rank 14; right twist (1/6, 1/6, -1/3)", "det 192 was first excluded by an argument on net Q; since 2026-12-24 it is counted directly in its 21 lattices, with no model of three families"]
+assumptions = ["left rotation: exchange of two E6 blocks and a reflection in a third, invariant lattice of rank 14; right twist (1/6, 1/6, -1/3)", "det 192 was first excluded by an argument on net Q; since 2026-12-24 it is counted directly in its 21 lattices, with no model of three families", "in the 21 lattices of det 192 the gauge rank is 22 (R6454) and only charges and shifts inside the rank-14 part are covered, so there the absence is weaker than in det 768"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6186_r6189_r6250_r6252_z6i_class", "agents/opus-5.5-high/scripts/e6_z6i_fermion_sign.py", "agents/opus-5.5-high/data/e6_z6i_class.json", "agents/opus-5.5-high/reports/z6i-class.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -19394,7 +19394,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6186", "R6250"]
-assumptions = ["every order is a lower bound: no coefficient is computed and an allowed term can vanish", "209682 of about 3.8 million classes; that number is partly an estimate", "ten lattices complete, fifteen sampled; det 192 not included", "breaking to the Standard Model judged by charges, one U(1) may be broken by the axion of the anomalous U(1); D and F terms not solved", "one loop is not computed: stability is not known"]
+assumptions = ["every order is a lower bound: no coefficient is computed and an allowed term can vanish", "209682 of about 3.8 million classes; that number is partly an estimate", "ten lattices complete, fifteen sampled; det 192 not included", "breaking to the Standard Model judged by charges, one U(1) may be broken by the axion of the anomalous U(1); D and F terms not solved", "one loop is not computed: stability is not known", "rows 10, 25, 39, 41, 46, 47, 62, 65 and 75 of the 45 have a pair of colour sextets counted as a d pair (R6271)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6260_r6265_z6i_yukawa_orders", "agents/opus-5.5-high/scripts/e6_z6i_odd.py", "agents/opus-5.5-high/scripts/e6_z6i_states.py", "agents/opus-5.5-high/scripts/e6_z6i_yukawa.py", "agents/opus-5.5-high/scripts/e6_z6i_rank.py", "agents/opus-5.5-high/scripts/e6_z6i_detail.py", "agents/opus-5.5-high/scripts/verify_z6i_states.py", "agents/opus-5.5-high/data/e6_z6i_yukawa_orders.json", "agents/opus-5.5-high/reports/z6i-yukawa-orders.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -19846,3 +19846,700 @@ date = "2026-12-24"
 depends_on = ["R6329", "R6443"]
 assumptions = ["one model; with (-1)^F joined to a shift k_P = 0 instead (R6265)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6440_r6444_parity_of_families", "agents/opus-5.5-high/scripts/parity_q_nosusy.py", "agents/opus-5.5-high/reports/local-parity-of-q.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6197"
+title = "S5c: with the light H_d (field 204) the bottom and tau entries appear at order 2, the same order as the top, through s27 times field 10, 3 or 11; in the 17-vev supports the bottom couples only to the Q of the top through order 15"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6190"]
+assumptions = ["selection rules, coefficients not included", "R6206: admixtures of other H_d fields couple at order 1 and are not in this statement"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6197_r6208_s5c_point_three", "agents/opus-5.5-high/scripts/e6_s5c_joint.py", "agents/opus-5.5-high/scripts/e6_s5c_kahler.py", "agents/opus-5.5-high/data/e6_s5c_joint.json", "agents/opus-5.5-high/reports/s5c-joint.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6198"
+title = "S5c: D = 0 and the two-term F equations with vevs below 0.35/sqrt(alpha') bound y_b/y_t from below by about 0.4 |I_b|/|I_t| at the tori solved"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6169", "R6197"]
+assumptions = ["only the tori solved", "leading entries of field 204 only (R6206)"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6197_r6208_s5c_point_three", "agents/opus-5.5-high/scripts/e6_s5c_joint.py", "agents/opus-5.5-high/scripts/e6_s5c_kahler.py", "agents/opus-5.5-high/data/e6_s5c_joint.json", "agents/opus-5.5-high/reports/s5c-joint.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6199"
+title = "S5c: 32 of the 384 supports solve F = 0 through order 5 on v1.z = 0 with no second condition on the plane-3 moduli, and 32 mirror ones on v2.z = 0. The other supports need more conditions"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6166", "R6169"]
+assumptions = ["tree level; corrects reports/six-couplings.md, which said that every support needs two conditions"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6197_r6208_s5c_point_three", "agents/opus-5.5-high/scripts/e6_s5c_joint.py", "agents/opus-5.5-high/scripts/e6_s5c_kahler.py", "agents/opus-5.5-high/data/e6_s5c_joint.json", "agents/opus-5.5-high/reports/s5c-joint.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6200"
+title = "S5c: Kahler metric at order |v|^2 from sphere four-point amplitudes at any plane-3 modulus. At the three points of s5c-joint the correction is delta = 1.07, 1.10 and 0.81 with g_st = 1.35, so it is not small and lowers the top Yukawa by about 40 to 55 per cent"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6169"]
+assumptions = ["tree level, order |v|^2 only: with delta above 0.5 the expansion is not controlled", "the drop first given, 25 to 50 per cent, used the wrong weight of the own terms (R6202)", "delta at point 3 is 0.85 with the normalisation of s5c-joint, g_st = 1.38"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6197_r6208_s5c_point_three", "agents/opus-5.5-high/scripts/e6_s5c_joint.py", "agents/opus-5.5-high/scripts/e6_s5c_kahler.py", "agents/opus-5.5-high/data/e6_s5c_joint.json", "agents/opus-5.5-high/reports/s5c-joint.md", "agents/opus-5.5-high/reports/s5c-point3.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6201"
+title = "S5c: a torus with F = D = 0 through order 16 passes top, charm, bottom, tau, pair masses and forces at once, with the order |v|^2 Kahler correction below its control limit 0.5"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "refuted"
+reason = "A factor 2 in the own Kahler term of the two vevs of the top mass (R6202): at that point delta is 0.85, above the limit of 0.5, and y_t is 0.30. With the vevs chosen again at the same torus and delta below 0.5, y_t is at most 0.17 (R6203)"
+date = "2026-12-24"
+depends_on = ["R6200"]
+assumptions = ["as first written in reports/s5c-joint.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6197_r6208_s5c_point_three", "agents/opus-5.5-high/scripts/e6_s5c_joint.py", "agents/opus-5.5-high/scripts/e6_s5c_kahler.py", "agents/opus-5.5-high/data/e6_s5c_joint.json", "agents/opus-5.5-high/reports/s5c-joint.md", "agents/opus-5.5-high/reports/s5c-point3.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6202"
+title = "S5c: the own quartic term of a vev enters its D-term normalisation with zeta/4, not zeta/2: ln|s| = ln(x)/2 - zeta x/4 for K = u + zeta u^2/4 and x = s dK/ds. At point 3 of s5c-joint delta rises from 0.50 to 0.85"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6200"]
+assumptions = ["order |v|^2", "the number at point 3 is numerical"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6197_r6208_s5c_point_three", "agents/opus-5.5-high/scripts/s5c_point3_zeta.py", "agents/opus-5.5-high/scripts/s5c_point3_self.py", "agents/opus-5.5-high/scripts/s5c_point3_vacuum.py", "agents/opus-5.5-high/data/s5c_point3_vacuum.json", "agents/opus-5.5-high/reports/s5c-point3.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6203"
+title = "S5c: at the three tori of s5c-joint no vevs found with F = D = 0 and |delta| < 0.5 give a top Yukawa above 0.17"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6169", "R6200", "R6202"]
+assumptions = ["local optimisation, not a proof that 0.17 is the maximum", "three tori; says nothing about other moduli"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6197_r6208_s5c_point_three", "agents/opus-5.5-high/scripts/s5c_point3_zeta.py", "agents/opus-5.5-high/scripts/s5c_point3_self.py", "agents/opus-5.5-high/scripts/s5c_point3_vacuum.py", "agents/opus-5.5-high/data/s5c_point3_vacuum.json", "agents/opus-5.5-high/reports/s5c-point3.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6204"
+title = "S5c: a second method for the own Kahler curvatures of theta and theta^3 fields agrees with s5c-joint to 0.2 per cent"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6200"]
+assumptions = ["same definition of the model"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6197_r6208_s5c_point_three", "agents/opus-5.5-high/scripts/s5c_point3_zeta.py", "agents/opus-5.5-high/scripts/s5c_point3_self.py", "agents/opus-5.5-high/scripts/s5c_point3_vacuum.py", "agents/opus-5.5-high/data/s5c_point3_vacuum.json", "agents/opus-5.5-high/reports/s5c-point3.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6205"
+title = "S5c, point 3: one Higgs pair stays light with no light D-d^c pair; mu first appears at orders 11 and 14"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6166"]
+assumptions = ["selection rules and ranks with random coefficients; no coefficient is computed"]
+evidence = ["agents/opus-5.5-high/scripts/s5c_point3_families.py", "agents/opus-5.5-high/data/s5c_point3_families.json", "agents/opus-5.5-high/reports/s5c-point3.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6206"
+title = "S5c: admixtures of other H_d fields couple to bottom and tau at order 1, so the bottom and tau windows are undecided until the entries of orders 5 and 6 are computed"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6197"]
+assumptions = ["size of the admixture not computed"]
+evidence = ["agents/opus-5.5-high/scripts/s5c_point3_families.py", "agents/opus-5.5-high/reports/s5c-point3.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6207"
+title = "S5c: colour triplets couple to Q L and u^c d^c at order 1, so proton decay through them is suppressed only by flavour mixing"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6166"]
+assumptions = ["cheap bound, no amplitude computed"]
+evidence = ["agents/opus-5.5-high/scripts/s5c_point3_families.py", "agents/opus-5.5-high/reports/s5c-point3.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6208"
+title = "S5c: with a general vev metric the condensate bound of R6530 becomes sum |F|^2/(3 |W|^2) >= (1 + M)^2/(3 N); with the metric of order |v|^4 it stays above 1 at the three tori of s5c-joint: 1.04, 1.34 and 1.70"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6200", "R6530"]
+assumptions = ["the bound is symbolic, the three values are numerical", "three tori only; the first one is above 1 by 4 per cent, less than the possible size of the next order"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6197_r6208_s5c_point_three", "agents/opus-5.5-high/scripts/s5c_point3_slope.py", "agents/opus-5.5-high/reports/s5c-point3.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6210"
+title = "In 59 of the 82 contents of the 71 three-family siblings of S5c the D and H_u, the d^c and L, and the Q, u^c and e^c have pairwise equal labels up to one charge shift of norm 1. These are exactly the ones whose lattice has a level-2 root system A_n with n >= 4. At the generic torus the D-d^c and H-L mass matrices then have the same zeros to all orders"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6177"]
+assumptions = ["generic torus", "that the A_n is the cause of the pairing is a heuristic reading; the coincidence is checked in the 82"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6210_r6216_siblings_top", "agents/opus-5.5-high/scripts/e6_siblings_top.py", "agents/opus-5.5-high/scripts/e6_siblings_screen.py", "agents/opus-5.5-high/data/e6_siblings_top.json", "agents/opus-5.5-high/data/e6_siblings_screen.json", "agents/opus-5.5-high/reports/siblings-top.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6211"
+title = "In the 59 contents of R6210 every vacuum at the generic torus has as many light D-d^c pairs as light H-L pairs; a light Higgs pair without a light triplet needs a tuned doublet of theta^2 + theta^4"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6210"]
+assumptions = ["generic coefficients: selection rules and maximal ranks; a zero of an integral or a tuned torus can change them"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6210_r6216_siblings_top", "agents/opus-5.5-high/scripts/e6_siblings_top.py", "agents/opus-5.5-high/scripts/e6_siblings_screen.py", "agents/opus-5.5-high/data/e6_siblings_top.json", "agents/opus-5.5-high/data/e6_siblings_screen.json", "agents/opus-5.5-high/reports/siblings-top.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6212"
+title = "In the 59 contents of R6210 every monomial of Q u H_u of order 0 or 1 gives mass to two families, so the charm weighs like the top; in the other 23 every monomial of order at most 2 gives mass to one family"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6210"]
+assumptions = ["generic coefficients: selection rules and maximal ranks; a zero of an integral or a tuned torus can change them"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6210_r6216_siblings_top", "agents/opus-5.5-high/scripts/e6_siblings_top.py", "agents/opus-5.5-high/scripts/e6_siblings_screen.py", "agents/opus-5.5-high/data/e6_siblings_top.json", "agents/opus-5.5-high/data/e6_siblings_screen.json", "agents/opus-5.5-high/reports/siblings-top.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6213"
+title = "None of the 23 contents without twins has a two-valued matter parity, or a Z3 with the same tests, that leaves only hypercharge with D = 0 at the generic torus. For the two-valued parities the same holds on every torus with one tuned doublet in the 21 with a top of order at most 2"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6210"]
+assumptions = ["parities of two values and Z3 only; one tuned doublet at a time"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6210_r6216_siblings_top", "agents/opus-5.5-high/scripts/e6_siblings_top.py", "agents/opus-5.5-high/scripts/e6_siblings_screen.py", "agents/opus-5.5-high/data/e6_siblings_top.json", "agents/opus-5.5-high/data/e6_siblings_screen.json", "agents/opus-5.5-high/reports/siblings-top.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6214"
+title = "The siblings (1,0), (3,7), (3,8) and (4,1) have no vacuum with W = 0 to all orders, D = 0, only hypercharge, every exotic massive at order at most 5 and a one-family top of order at most 2, at any torus with at most one tuned doublet"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6211", "R6212"]
+assumptions = ["generic coefficients: selection rules and maximal ranks; a zero of an integral or a tuned torus can change them", "W = 0 is asked term by term; vacua where F = 0 comes from a cancellation are not covered"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6210_r6216_siblings_top", "agents/opus-5.5-high/scripts/e6_siblings_top.py", "agents/opus-5.5-high/scripts/e6_siblings_screen.py", "agents/opus-5.5-high/data/e6_siblings_top.json", "agents/opus-5.5-high/data/e6_siblings_screen.json", "agents/opus-5.5-high/reports/siblings-top.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6215"
+title = "The search of R6214 at the generic torus is also empty for (2,0), (2,5), (4,0), (4,5), (6,0) (the class of S5c), (7,2), (7,4), (10,0) and (10,6)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6211", "R6212"]
+assumptions = ["generic coefficients: selection rules and maximal ranks; a zero of an integral or a tuned torus can change them", "W = 0 is asked term by term: the points of S5c with F = 0 by cancellation (R6192) are not covered", "21 contents of the group of R6210 remain open: 5 cut by time, 4 that pass but have no Higgs doublet, 12 not searched"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6210_r6216_siblings_top", "agents/opus-5.5-high/scripts/e6_siblings_top.py", "agents/opus-5.5-high/scripts/e6_siblings_screen.py", "agents/opus-5.5-high/data/e6_siblings_top.json", "agents/opus-5.5-high/data/e6_siblings_screen.json", "agents/opus-5.5-high/reports/siblings-top.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6216"
+title = "In (2,1), (3,0) and (10,1), inside every matter parity and at every torus with at most one tuned doublet, each up monomial of order at most 2 gives mass to two families"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6212"]
+assumptions = ["generic coefficients: selection rules and maximal ranks; a zero of an integral or a tuned torus can change them"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6210_r6216_siblings_top", "agents/opus-5.5-high/scripts/e6_siblings_top.py", "agents/opus-5.5-high/scripts/e6_siblings_screen.py", "agents/opus-5.5-high/data/e6_siblings_top.json", "agents/opus-5.5-high/data/e6_siblings_screen.json", "agents/opus-5.5-high/reports/siblings-top.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6230"
+title = "Z6-I model SU(4)_2 x SU(2)_2 x SU(3)_1 x U(1)^8 without supersymmetry (R6251): the massless spectrum agrees by two methods, there is one anomalous U(1) and no tree-level tachyon in the twelve sectors"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6251"]
+assumptions = ["tree level"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6230_r6234_z6i_su4", "agents/opus-5.5-high/scripts/e6_z6i_su4.py", "agents/opus-5.5-high/scripts/verify_z6i_su4.py", "agents/opus-5.5-high/data/e6_z6i_su4.json", "agents/opus-5.5-high/reports/z6i-su4.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6231"
+title = "Two-point functions of the massless scalars of a Z6-I model in the sectors theta, theta^3 and those with one power of the extra element, from free fields with shifts: they are modular covariant"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6230"]
+assumptions = ["normalisations derived by hand; no second calculation of the masses", "the function f(z) of e6_z6i_even.py had a factor i too much: untwisted and theta^2 scalars with p_perp^2 = 1 are wrong in the stored table and are not used here; corrected in the code, being recomputed in branch z6i-stability", "modular covariance does not detect an error of that kind"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6230_r6234_z6i_su4", "agents/opus-5.5-high/scripts/e6_z6i_su4.py", "agents/opus-5.5-high/scripts/verify_z6i_su4.py", "agents/opus-5.5-high/data/e6_z6i_su4.json", "agents/opus-5.5-high/reports/z6i-su4.md", "agents/opus-5.5-high/scripts/e6_z6i_even.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6232"
+title = "The origin of the SU(4)_2 model is not a vacuum: at one loop a scalar SU(4) x SU(2) x SU(3) singlet with the charge of an electron in theta^3 has -73.4 +- 1.8 and several quadruplets of SU(4) in the theta sectors have -8.4 to -2.8, in units of g_a^2 M_s^2/(48 pi^2)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6124", "R6125", "R6231"]
+assumptions = ["one string loop at the origin; the errors are those of the integral", "the function f(z) of e6_z6i_even.py had a factor i too much: untwisted and theta^2 scalars with p_perp^2 = 1 are wrong in the stored table and are not used here; corrected in the code, being recomputed in branch z6i-stability"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6230_r6234_z6i_su4", "agents/opus-5.5-high/scripts/e6_z6i_su4.py", "agents/opus-5.5-high/scripts/verify_z6i_su4.py", "agents/opus-5.5-high/data/e6_z6i_su4.json", "agents/opus-5.5-high/reports/z6i-su4.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6234"
+title = "One-loop vacuum energy of the SU(4)_2 model at the origin: +0.0180 M_s^4"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6230"]
+assumptions = ["from the partition function, without the two-point functions; the origin is not a vacuum (R6232)", "that it pushes the dilaton to weak coupling is a heuristic reading"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6230_r6234_z6i_su4", "agents/opus-5.5-high/scripts/e6_z6i_su4.py", "agents/opus-5.5-high/scripts/verify_z6i_su4.py", "agents/opus-5.5-high/data/e6_z6i_su4.json", "agents/opus-5.5-high/reports/z6i-su4.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6266"
+title = "The 45 Z6-I spectra of R6262 that pass the Yukawa table: with levels (2, 2, 10/3) at M_s = 5.27e17 g_st GeV and no superpartners, three (rows 50, 164, 166) cannot reproduce alpha_3 and sin^2 theta_W for any masses of the leftovers above 1 TeV, three more (24, 119, 172) need light scalars, and 39 allow a fit with at least two free masses for two data. None predicts the forces"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6262"]
+assumptions = ["two loops in the fits", "masses are free: that a fit exists does not say that the model has those masses"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6266_r6271_z6i_forces", "agents/opus-5.5-high/scripts/e6_z6i_forces.py", "agents/opus-5.5-high/data/e6_z6i_forces.json", "agents/opus-5.5-high/reports/z6i-forces.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6267"
+title = "In 44 of the 45 spectra of R6266 the extra fermions add more to b_1 than to b_3, and in 34 more to b_1 than to b_2. With masses eps^order M_s and one eps the mismatch in 1/alpha is 11 to 13.4 in all 45"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6262", "R6266"]
+assumptions = ["orders are lower bounds (R6262)"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6266_r6271_z6i_forces", "agents/opus-5.5-high/scripts/e6_z6i_forces.py", "agents/opus-5.5-high/data/e6_z6i_forces.json", "agents/opus-5.5-high/reports/z6i-forces.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6268"
+title = "At one loop only the geometric mean of the masses of leftovers with equal charges enters the three couplings, so splitting them never helps"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = []
+assumptions = ["one loop, no thresholds at each mass"]
+evidence = ["agents/opus-5.5-high/scripts/e6_z6i_forces.py", "agents/opus-5.5-high/data/e6_z6i_forces.json", "agents/opus-5.5-high/reports/z6i-forces.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6269"
+title = "One-loop string thresholds of 18 of the spectra of R6266 from a modular invariant partition function: Delta = (-9.019, -12.229, -14.043) for SU(4)_2; delta(1/alpha_1 - 1/alpha_2) between -0.12 and +0.26 and delta(1/alpha_1 - 1/alpha_3) between 0.01 and 0.40, against the 12 to 13 needed. No torus moduli can change them"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6262"]
+assumptions = ["one loop; 18 of the 45 spectra"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6266_r6271_z6i_forces", "agents/opus-5.5-high/scripts/e6_z6i_thresholds.py", "agents/opus-5.5-high/data/e6_z6i_forces.json", "agents/opus-5.5-high/reports/z6i-forces.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6270"
+title = "With all vectorlike pairs at 1 TeV a Standard Model force becomes strong below M_s in the 45 spectra of R6266"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6262"]
+assumptions = ["perturbative running"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6266_r6271_z6i_forces", "agents/opus-5.5-high/scripts/e6_z6i_forces.py", "agents/opus-5.5-high/data/e6_z6i_forces.json", "agents/opus-5.5-high/reports/z6i-forces.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6271"
+title = "Nine of the 45 spectra of R6266 (rows 10, 25, 39, 41, 46, 47, 62, 65, 75) contain a vectorlike pair of colour sextets at level 2, counted before as a d pair; the number of pairs does not change"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6262"]
+assumptions = []
+evidence = ["tests/test_e6_three_three_one.py::test_r6266_r6271_z6i_forces", "agents/opus-5.5-high/scripts/e6_z6i_forces.py", "agents/opus-5.5-high/data/e6_z6i_forces.json", "agents/opus-5.5-high/reports/z6i-forces.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6310"
+title = "S5c, 17-vev supports: the octets, triplets and the (3,2) pair have no superpotential mass below order 18, and the untwisted and theta^3 copies do not mix at any order"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6128", "R6166"]
+assumptions = ["selection rules"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6310_r6532_s5c_soft_masses", "agents/opus-5.5-high/scripts/e6_s5c_soft_masses.py", "agents/opus-5.5-high/data/e6_s5c_soft_masses.json", "agents/opus-5.5-high/reports/local-soft-masses.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6311"
+title = "S5c: the leftover octets, triplets and (3,2) pair carry no charge under the broken U(1), so no D-term splits them"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6128"]
+assumptions = []
+evidence = ["tests/test_e6_three_three_one.py::test_r6310_r6532_s5c_soft_masses", "agents/opus-5.5-high/scripts/e6_s5c_soft_masses.py", "agents/opus-5.5-high/data/e6_s5c_soft_masses.json", "agents/opus-5.5-high/reports/local-soft-masses.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6312"
+title = "S5c: the untwisted octet and triplet get a fermion mass of order m_3/2 from the plane-3 Kahler potential; the theta^3 octet, triplet and (3,2) pair get none from the Kahler potential without vevs"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6128"]
+assumptions = ["to be read with R6317: if m_3/2 comes from the hidden condensate, the hidden quark mass allows a mass of order m_3/2 for all of them", "two analytic arguments by the same author, symmetry and zero modes of plane 1; the table of reports/vacuum-v18.md has a caveat and is not redone"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6310_r6532_s5c_soft_masses", "agents/opus-5.5-high/scripts/e6_s5c_soft_masses.py", "agents/opus-5.5-high/data/e6_s5c_soft_masses.json", "agents/opus-5.5-high/reports/local-soft-masses.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6313"
+title = "S5c, point 3 of s5c-joint: with P the (3,2) mass and T1, T2 the triplet masses in units of m_S, the forces need 0.43 ln P - 0.25 ln(T1 T2) >= 0.65 to 0.71; 3 of 27 mass patterns pass"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6380"]
+assumptions = ["evaluated at the vevs of s5c-joint, whose delta is above its limit (R6201, R6202)", "the condition does not use delta"]
+evidence = ["agents/opus-5.5-high/scripts/e6_s5c_soft_masses.py", "agents/opus-5.5-high/data/e6_s5c_soft_masses.json", "agents/opus-5.5-high/reports/local-soft-masses.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6314"
+title = "S5c, point 3 of s5c-joint: no mechanism of supersymmetry breaking examined gives the mass pattern without tuning; breaking by the plane-3 moduli alone is tachyonic and the rest pass in at most 2 per cent of the range"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6312", "R6313"]
+assumptions = ["evaluated at the vevs of s5c-joint, whose delta is above its limit (R6201, R6202)", "ranges of the unknown coefficients are a choice; see R6318"]
+evidence = ["agents/opus-5.5-high/scripts/e6_s5c_soft_masses.py", "agents/opus-5.5-high/data/e6_s5c_soft_masses.json", "agents/opus-5.5-high/reports/local-soft-masses.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6315"
+title = "S5c, point 3 of s5c-joint: the vacuum energy left by the terms of order 18 is between 2e-9 and 0.8 of m_3/2^2 M_P^2 for coefficients between 1 and the control limit"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6166"]
+assumptions = ["evaluated at the vevs of s5c-joint, whose delta is above its limit (R6201, R6202)"]
+evidence = ["agents/opus-5.5-high/scripts/e6_s5c_soft_masses.py", "agents/opus-5.5-high/data/e6_s5c_soft_masses.json", "agents/opus-5.5-high/reports/local-soft-masses.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6316"
+title = "S5c, supergravity: a Kahler term X Xbar s sbar alone gives no fermion mass to X; a factor 1 + c X Xbar in the hidden quark mass gives c m_3/2/3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = []
+assumptions = ["one hidden SU(3) condensate with W proportional to m_h^(1/3)", "derivative checked by finite differences to 1e-6"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6310_r6532_s5c_soft_masses", "agents/opus-5.5-high/scripts/e6_s5c_hidden_mass.py", "agents/opus-5.5-high/data/e6_s5c_hidden_mass.json", "agents/opus-5.5-high/reports/local-soft-masses.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6317"
+title = "S5c, 17-vev supports: the selection rules allow every leftover pair in the hidden quark mass at order 3, the same order as the mass itself, so their fermion masses can be of order m_3/2 with no suppression by vevs"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6312", "R6316"]
+assumptions = ["allowed, not computed", "needs m_3/2 from that condensate, which R6530 forbids with the unit metric as the only source"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6310_r6532_s5c_soft_masses", "agents/opus-5.5-high/scripts/e6_s5c_hidden_mass.py", "agents/opus-5.5-high/data/e6_s5c_hidden_mass.json", "agents/opus-5.5-high/reports/local-soft-masses.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6318"
+title = "S5c, point 3 of s5c-joint: with the coefficient of R6317 between 0.1 and 10 the force test stays undecided; dilaton breaking passes in 0.4 to 11 per cent of the draws"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6313", "R6317"]
+assumptions = ["evaluated at the vevs of s5c-joint, whose delta is above its limit (R6201, R6202)", "prior on the coefficients is a choice"]
+evidence = ["agents/opus-5.5-high/scripts/e6_s5c_hidden_mass.py", "agents/opus-5.5-high/data/e6_s5c_hidden_mass.json", "agents/opus-5.5-high/reports/local-soft-masses.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6319"
+title = "S5c, points 1 to 3 of s5c-joint: with the hidden condensate as the origin of m_3/2, sum |F|^2/(3 |W|^2) is 294, 229 and 249 at those vevs, so they are not stationary"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6169", "R6316"]
+assumptions = ["unit metric", "first reported as 16, 12 and 172: g_st was missing in the couplings of order 5; corrected in part 3 of the report"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6310_r6532_s5c_soft_masses", "agents/opus-5.5-high/scripts/e6_s5c_condensate_slope.py", "agents/opus-5.5-high/data/e6_s5c_condensate_slope.json", "agents/opus-5.5-high/reports/local-soft-masses.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6530"
+title = "S5c, the 384 supports of R6166: with W of orders 4 and 5 and one hidden SU(3) condensate w ~ m_h^(1/3), sum |F|^2 >= 4 |W|^2 with the unit metric for any torus and any coefficients, against the 3 |W|^2 needed for zero energy. So V > 0 and m_3/2 cannot come from that condensate alone"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6166", "R6390"]
+assumptions = ["UNIT METRIC ONLY; with the metric of order |v|^4 it is checked at three tori (R6208), not in general", "the weights of the 384 supports are checked by a linear program of the author; a second program checked three points", "no other source of energy or of supersymmetry breaking"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6310_r6532_s5c_soft_masses", "agents/opus-5.5-high/scripts/e6_s5c_condensate_slope.py", "agents/opus-5.5-high/data/e6_s5c_condensate_slope.json", "agents/opus-5.5-high/reports/local-soft-masses.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6531"
+title = "S5c, tori 1 to 3 of s5c-joint: the least sum |F|^2/(3 |W|^2) found with F = D = 0 inside the control window is 3.9, 4.5 and 5.7; without D and the window it saturates the 4/3 of R6530"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6530"]
+assumptions = ["unit metric, local search"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6310_r6532_s5c_soft_masses", "agents/opus-5.5-high/scripts/e6_s5c_condensate_slope.py", "agents/opus-5.5-high/data/e6_s5c_condensate_slope.json", "agents/opus-5.5-high/reports/local-soft-masses.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6532"
+title = "S5c: adding W of order 18 does not lower the bound of R6530 below 1 once the dilaton F-term and the R weight of R6390 are used"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6390", "R6530"]
+assumptions = ["unit metric", "coefficients of order 18 not computed"]
+evidence = ["agents/opus-5.5-high/scripts/e6_s5c_condensate_slope.py", "agents/opus-5.5-high/data/e6_s5c_condensate_slope.json", "agents/opus-5.5-high/reports/local-soft-masses.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6450"
+title = "Z6-I class with exchanged E6 blocks (46 lattices): colour and weak roots of levels (2, 1) occur in 43 root systems and of levels (1, 2) in 45"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6186"]
+assumptions = ["in the 21 lattices of det 192 only charges in the Cartan of rank 14 are used, while the gauge rank is 22 (R6454)"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6450_r6454_z6i_levels", "agents/opus-5.5-high/scripts/e6_z6i_levels.py", "agents/opus-5.5-high/data/e6_z6i_levels.json", "agents/opus-5.5-high/reports/local-z6i-levels.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6451"
+title = "No class of h among the 81974 of R6186 gives net 3(3,2) + 6(3bar,1) without other net colour on roots of levels (2, 1) or (1, 2). Every nonzero net coloured content has sextets or octets, respectively colour triplets that are weak triplets"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6186", "R6450"]
+assumptions = ["N = 1", "in the 21 lattices of det 192 only charges in the Cartan of rank 14 are used, while the gauge rank is 22 (R6454)"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6450_r6454_z6i_levels", "agents/opus-5.5-high/scripts/e6_z6i_levels.py", "agents/opus-5.5-high/data/e6_z6i_levels.json", "agents/opus-5.5-high/reports/local-z6i-levels.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6452"
+title = "Diagonal suppliers of levels (2, 1) and (1, 2) give 9892 such pairs in the class of R6186; none has both a massless bifundamental scalar and a hypercharge with three net families and k_Y <= 26/3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6186", "R6453"]
+assumptions = ["integral charges", "exact engine in six models, not in all", "in the 21 lattices of det 192 only charges in the Cartan of rank 14 are used, while the gauge rank is 22 (R6454)"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6450_r6454_z6i_levels", "agents/opus-5.5-high/scripts/e6_z6i_levels.py", "agents/opus-5.5-high/data/e6_z6i_levels.json", "agents/opus-5.5-high/reports/local-z6i-levels.md", "agents/opus-5.5-high/scripts/e6_z6i_levels_y.py", "agents/opus-5.5-high/scripts/verify_z6i_levels.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6453"
+title = "Integral charges at levels (k3, k2) require F^2 = k_Y/2 + 2 k3/3 + k2/2 even; the least k_Y is 13/3 at (2, 1) and 14/3 at (1, 2)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = []
+assumptions = ["derived by hand and evaluated by the script; no symbolic script"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6450_r6454_z6i_levels", "agents/opus-5.5-high/scripts/e6_z6i_levels.py", "agents/opus-5.5-high/data/e6_z6i_levels.json", "agents/opus-5.5-high/reports/local-z6i-levels.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6454"
+title = "The 21 lattices of determinant 192 of R6186 have gauge rank 22, not 14, in the models with invariant shift"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6186"]
+assumptions = ["16 roots reversed by the twist counted in the 21; exact engine in seven of them (35, 41, 43 and 45 run at the integration)"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6450_r6454_z6i_levels", "agents/opus-5.5-high/scripts/e6_z6i_levels.py", "agents/opus-5.5-high/data/e6_z6i_levels.json", "agents/opus-5.5-high/reports/local-z6i-levels.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6470"
+title = "No element of order 3 of W(E6) outside the powers of the twist commutes with the right twist Z6-I or Z6-II and keeps N >= 1; with right lattice A2^3 it exists"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = []
+assumptions = ["right lattice E6 for the first part; complete enumeration of W(E6)"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6470_r6504_z3xz6", "agents/opus-5.5-high/scripts/z3xz6_right.py", "agents/opus-5.5-high/scripts/z3xz6_index.py", "agents/opus-5.5-high/scripts/z3xz6_engine.py", "agents/opus-5.5-high/scripts/z3xz6_levels.py", "agents/opus-5.5-high/data/z3xz6.json", "agents/opus-5.5-high/reports/local-z3xz6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6471"
+title = "Index of the Z3 x Z6 quotient with right twists Z3 and (0, 1/3, -1/3), equal to an exact two-rotation engine in four models, with the Green-Schwarz relation exact"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6328", "R6470"]
+assumptions = ["four models with the engine; an independent program agrees in three (R6500)"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6470_r6504_z3xz6", "agents/opus-5.5-high/scripts/z3xz6_right.py", "agents/opus-5.5-high/scripts/z3xz6_index.py", "agents/opus-5.5-high/scripts/z3xz6_engine.py", "agents/opus-5.5-high/scripts/z3xz6_levels.py", "agents/opus-5.5-high/data/z3xz6.json", "agents/opus-5.5-high/reports/local-z3xz6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6472"
+title = "Sample of 36000 models of R6471 at levels (2, 2, 10/3) with integral net charges: outside SU(5) the complete families are 0, 2, 4, 6, 8 and 12, never three"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6471"]
+assumptions = ["a sample; the three-family models of R6473 come from another sample"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6470_r6504_z3xz6", "agents/opus-5.5-high/scripts/z3xz6_right.py", "agents/opus-5.5-high/scripts/z3xz6_index.py", "agents/opus-5.5-high/scripts/z3xz6_engine.py", "agents/opus-5.5-high/scripts/z3xz6_levels.py", "agents/opus-5.5-high/data/z3xz6.json", "agents/opus-5.5-high/reports/local-z3xz6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6473"
+title = "Three N = 1 tachyon-free Z3 x Z6 models with exactly three net families, no net exotics and no massless vector that enlarges the Standard Model group: A row 6 and B row 10 with levels (2, 2, 10/3), A row 35 with k_Y = 16/3. All have vectorlike pairs, some with fractional electric charge"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6471"]
+assumptions = ["spectrum confirmed by independent code (R6500)", "no vacuum is computed; B row 10 has none that is supersymmetric and keeps the Standard Model (R6502)"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6470_r6504_z3xz6", "agents/opus-5.5-high/scripts/z3xz6_right.py", "agents/opus-5.5-high/scripts/z3xz6_index.py", "agents/opus-5.5-high/scripts/z3xz6_engine.py", "agents/opus-5.5-high/scripts/z3xz6_levels.py", "agents/opus-5.5-high/data/z3xz6.json", "agents/opus-5.5-high/reports/local-z3xz6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6474"
+title = "One-loop couplings of the models of R6473: with k_Y = 10/3 and nothing extra 1/alpha misses by 3.6; with one free mass per type of extra pair the fit is exact, about eight masses for three numbers. For B row 10 this assumes a supersymmetric vacuum that keeps the Standard Model, and that vacuum does not exist (R6502), so only the number for A row 6 is of use"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6473"]
+assumptions = ["one loop, no string thresholds, superpartners at 2 TeV", "B row 10: its Fayet-Iliopoulos term cannot be cancelled by Standard Model singlets", "not a prediction: no mass is computed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6470_r6504_z3xz6", "agents/opus-5.5-high/scripts/z3xz6_forces.py", "agents/opus-5.5-high/scripts/z3xz6_engine.py", "agents/opus-5.5-high/scripts/z3xz6_levels.py", "agents/opus-5.5-high/data/z3xz6.json", "agents/opus-5.5-high/reports/local-z3xz6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6475"
+title = "There is an even self-dual lattice (22, 6) with right part A2^3 where Z6-I and the rotation (1/3, -1/3, 0) commute"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6470"]
+assumptions = ["no model built on it"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6470_r6504_z3xz6", "agents/opus-5.5-high/scripts/z3xz6_new_lattice.py", "agents/opus-5.5-high/scripts/z3xz6_engine.py", "agents/opus-5.5-high/scripts/z3xz6_levels.py", "agents/opus-5.5-high/data/z3xz6.json", "agents/opus-5.5-high/reports/local-z3xz6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6500"
+title = "Independent massless spectra of the three Z3 x Z6 models of R6473, with the right rotations written as shifts: equal on every charge; N = 1, no tachyons, no vector that enlarges the Standard Model group, Green-Schwarz exact"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6471", "R6473"]
+assumptions = ["the definition of each model is taken from the author of R6473"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6470_r6504_z3xz6", "agents/opus-5.5-high/scripts/z3xz6_check_spectrum.py", "agents/opus-5.5-high/scripts/z3xz6_check_content.py", "agents/opus-5.5-high/data/z3xz6_check.json", "agents/opus-5.5-high/data/z3xz6_check_fields.json", "agents/opus-5.5-high/reports/local-z3xz6-check.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6501"
+title = "With right twists Z3 and (0, 1/3, -1/3), shifting h by the glue class of the spacetime A2 keeps the group and gives inequivalent models; with the three discrete torsions there are nine per orbit. Next to A rows 6 and 35 one further model each has exactly three net families"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6500"]
+assumptions = ["the orbits of the three models only"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6470_r6504_z3xz6", "agents/opus-5.5-high/scripts/z3xz6_check_spectrum.py", "agents/opus-5.5-high/scripts/z3xz6_check_content.py", "agents/opus-5.5-high/data/z3xz6_check.json", "agents/opus-5.5-high/data/z3xz6_check_fields.json", "agents/opus-5.5-high/reports/local-z3xz6-check.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6502"
+title = "B row 10 of R6473 has no D-flat direction made of Standard Model singlets with the one-loop Fayet-Iliopoulos term"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6125", "R6500"]
+assumptions = ["exact certificate from the massless spectrum, which is numerical; two numerical searches agree", "the sign of the Fayet-Iliopoulos term is that of the usual formula"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6470_r6504_z3xz6", "agents/opus-5.5-high/scripts/z3xz6_check_flat.py", "agents/opus-5.5-high/data/z3xz6_check.json", "agents/opus-5.5-high/data/z3xz6_check_fields.json", "agents/opus-5.5-high/reports/local-z3xz6-check.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6503"
+title = "A row 6 of R6473 has D-flat singlet directions that leave exactly SU(3) x SU(2) x U(1). With them 33 of the 37 fractional pairs can get mass with two vevs and all with four; the weak triplet needs seven"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6125", "R6500"]
+assumptions = ["allowed by selection rules: no coefficient is computed", "F = 0 is not studied"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6470_r6504_z3xz6", "agents/opus-5.5-high/scripts/z3xz6_check_orders.py", "agents/opus-5.5-high/scripts/z3xz6_check_flat.py", "agents/opus-5.5-high/data/z3xz6_check.json", "agents/opus-5.5-high/data/z3xz6_check_fields.json", "agents/opus-5.5-high/reports/local-z3xz6-check.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6504"
+title = "In A row 6 and B row 10 of R6473 an up Yukawa and the operators udd, QLd and LLe are allowed at cubic order, so a parity is needed against proton decay"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6500"]
+assumptions = ["selection rules; no coefficient is computed"]
+evidence = ["agents/opus-5.5-high/scripts/z3xz6_check_orders.py", "agents/opus-5.5-high/data/z3xz6_check.json", "agents/opus-5.5-high/data/z3xz6_check_fields.json", "agents/opus-5.5-high/reports/local-z3xz6-check.md", "notes/e6-transposition-331.md"]

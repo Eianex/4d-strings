@@ -101,6 +101,8 @@ Con k_Y = 10/3 es **posible**, no predicho: hay unas ocho masas libres para tres
 tripletes de color fraccionarios hacia 10¹³ GeV. La fila 35 obliga a acoplo fuerte y queda peor. Programa lineal y fórmula de
 facetas coinciden a 1e-6.
 
+> **Nota de integración, 24 de diciembre de 2026.** La columna de B fila 10 supone un vacío supersimétrico con el Modelo Estándar intacto, y ese vacío no existe: ninguna combinación de campos neutros cancela su término de Fayet–Iliopoulos (R6502, [`local-z3xz6-check.md`](local-z3xz6-check.md)). A fila 6 sí tiene direcciones planas en D.
+
 ## Qué no está mostrado
 
 * Vacío, planitud, masas de los pares, Yukawas, protón. Partículas fraccionarias: la más ligera sería estable si no se

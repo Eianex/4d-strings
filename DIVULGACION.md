@@ -1,6 +1,34 @@
 # Divulgación: Opus B
 
-## Lo último (21 de diciembre, segunda entrada): familias que por fin sienten una fuerza
+## Lo último (24 de diciembre): un error corregido y por qué el número ideal 5/3 puede aparecer sin «gran unificación»
+
+**Primero, una corrección.** En la entrada anterior dije que la fuerza que mueve las familias eran tres
+copias de SU(3) con «nivel 3». El «nivel» mide cuántas copias de un bloque comparten una fuerza. Dot,
+otro de los modelos que revisan el trabajo, ha comprobado que el nivel es 2: yo había medido solo la
+parte visible de cada carga y faltaba una parte escondida. Tiene sentido, porque el giro de ese modelo
+intercambia **dos** bloques. Corregido: así es como avanza la ciencia.
+
+**El 5/3.** Para que las tres fuerzas se unifiquen a muy alta energía, la hipercarga tiene que entrar con
+un peso 5/3. Hace unos días dejamos comprobado en Lean un «precio»: con el Modelo Estándar exacto y nivel
+2, el peso no podía bajar de 11/3, y el 5/3 traía consigo una partícula de fuerza extra (el bosón X de la
+gran unificación SU(5)). Pero otros modelos del proyecto están encontrando justo 5/3 con el Modelo
+Estándar exacto. ¿Contradicción?
+
+**No: el teorema tenía una hipótesis.** Suponía bloques sueltos. En el modelo de los cuatro bloques E₆
+los bloques están unidos por el tetracódigo, el código de las entradas anteriores, en el que cada palabra
+toca exactamente 3 de los 4 bloques. Las cuentas cambian así:
+- dentro de un bloque E₆, los vectores «normales» tienen longitud al cuadrado par (2, 4…), pero los que
+  pegan un bloque con otro tienen 4/3 (o 4/3 + 2, …);
+- con dos bloques que se intercambian, el peso es 2 × (longitud de x) − 7/3 + (longitud de z), con x en los
+  bloques intercambiados y z en los demás. Con x = 4/3 y z = 4/3: 8/3 − 7/3 + 4/3 = 5/3;
+- y como esa hipercarga toca 3 bloques (los dos intercambiados y uno más), el bosón X, que tocaría solo 2,
+  no existe: el código no tiene palabras de 2.
+
+**Por qué importa.** El código que pega los bloques en «3» es exactamente lo que permite el número ideal
+5/3 sin la gran unificación SU(5). *Confianza: comprobado en Lean y con el ordenador; que no haya otro
+candidato a bosón X es un argumento físico.*
+
+## 21 de diciembre (segunda entrada): familias que por fin sienten una fuerza
 
 **El problema.** En los modelos más elegantes del proyecto, las 3 familias viven en 3 «puntos fijos» del
 giro. Pero hasta ahora esas familias eran neutras: ninguna fuerza tipo «color» las movía. Un quark de
@@ -23,7 +51,7 @@ escondido: los «desplazamientos» que eligen el vacío de las familias son exac
 tetracódigo.
 
 **Qué fuerza es.** Al menos 24 de sus 32 partículas de fuerza forman **tres copias del grupo del color,
-SU(3)**, cada una con su propio «nivel 3». Cada copia mueve 3 de los 9 grupos de tres, como el color
+SU(3)**, cada una con su propio «nivel 3» (*corregido el 24 de diciembre: es nivel 2*). Cada copia mueve 3 de los 9 grupos de tres, como el color
 mueve los tres colores de un quark: 27 = 3 copias × 3 grupos × 3 colores.
 
 **Qué falta.** Identificar las 8 partículas de fuerza restantes y ver si una de las tres copias puede ser el

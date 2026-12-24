@@ -97,7 +97,7 @@ No se hizo. No hay superviviente.
 * W = 0 está comprobado hasta orden 12, no a todo orden.
 * «Ecuaciones F con solución» es la condición de Bernstein para coeficientes genéricos, con términos hasta orden 6.
 * Durante el trabajo corregí un error: una cláusula de las ecuaciones F podía dar «imposible» en falso. Los «imposible» de arriba se rehicieron o no la usan.
-* Las cuentas de simetrías salen del prototipo. El modo `symmetries` del guion final es una versión limpia del mismo cálculo; su repetición completa no terminó a tiempo con la máquina cargada. `limits`, `forced`, (3,13)#0 y (3,6) sí están repetidos con los guiones finales.
+* Las cuentas de simetrías salen del prototipo. El modo `symmetries` del guion final es una versión limpia del mismo cálculo; en (3,12)#0 da exactamente las mismas cuentas, y en los otros 8 no se repitió por falta de tiempo. `limits`, `forced`, (3,13)#0 y (3,6) sí están repetidos con los guiones finales.
 * Las mezclas de orden 6 y 12 de los 9 contenidos se hicieron solo con los caracteres que ya permitían las masas.
 
 ## Recomendación

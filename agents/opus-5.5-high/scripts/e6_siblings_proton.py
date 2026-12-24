@@ -195,7 +195,8 @@ class Characters:
                     cnt[stage] += int(exact)
                     if stage == "ok":
                         new += [] if any(t) else [x[i]]
-                        got += [(x[i], np.flatnonzero(v[i]), int(self.w @ x[i]) % n, rows)] * int(exact)
+                        if exact:
+                            got.append((x[i], np.flatnonzero(v[i]), int(self.w @ x[i]) % n, rows))
             out[level], parents = (dict(cnt), got), new
             if not got:
                 break

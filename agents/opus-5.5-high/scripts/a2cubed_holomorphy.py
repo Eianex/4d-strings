@@ -28,7 +28,7 @@ class Program:
         on, chi = jo.parity(self.s)
         self.ids = [m.s[i] for i in on]
         self.x = self.s.values(chi, 2)[0]
-        self.big, self.d = big, d
+        self.big, self.d, self.weight = big, d, 5.0
         self.kind, self.lo, self.hi, self.rows = [], [], [], []
         self.f = [self.new(0, -big, big) for _ in range(15)]
         self.c = m.free.astype(float)
@@ -125,7 +125,7 @@ class Program:
         i, c, v = zip(*r, strict=True)
         a = ss.csr_matrix((v, (i, c)), (len(self.rows), len(self.kind)))
         goal = np.zeros(len(self.kind))
-        goal[self.b] = -1
+        goal[self.b] = -self.weight
         goal[list(self.z.values())] = -1
         return milp(goal, constraints=LinearConstraint(a, [r[1] for r in self.rows], [r[2] for r in self.rows]),
                     integrality=self.kind, bounds=Bounds(self.lo, self.hi), options={"time_limit": limit})

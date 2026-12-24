@@ -7,6 +7,8 @@ one light Higgs pair (zero block), masses by matching (upper bounds). Condition 
   strict  no term of W or dW made of vevs;
   R       no term of W; every F equation has no or at least two terms of nearly equal degree;
   RC      R and not more F equations than D-flat moduli;
+  +f (for example weak+f, RC+f): every vev has positive charge under one combination f of the broken charges, and
+          f(H_u(121) H_d) > 0 for all H_d: W = 0 on A and the Higgs mass vanish at every order;
   weak    only the second half of R;   none    no condition on F.
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE MODE KW KM LIMIT [NEED] [TOTAL]
      NEED like "D d=10;E e=7"
@@ -98,6 +100,27 @@ def deeper(e, on, kmax, done):
     return vc.least(out), dict(terms)
 
 
+def protect(p, e, d=0.02):
+    """Rows for f in [-1, 1]^15 (two variables in [0, 1] each)."""
+    f0, k = p.size, e.m.free.shape[1]
+    p.size += 2 * k
+    q = e.m.free.astype(float)
+
+    def row(i):
+        return {f0 + a: x for a, x in enumerate(q[i]) if x} | {f0 + k + a: -x for a, x in enumerate(q[i]) if x}
+
+    for n, i in enumerate(e.ids):
+        big = np.abs(q[i]).sum() + d
+        p.add(row(i) | {n: -big}, d - big, np.inf)
+    g = e.m.sets()
+    top = g["Hu+"][g["Hu-"].index(121)]
+    for j in e.hd:
+        z = Counter(row(top))
+        for a, x in row(g["L-"][j]).items():
+            z[a] += x
+        p.add(dict(z), d, np.inf)
+
+
 def main(mode="strict", kw=6, km=5, limit=100, need="", total=0, deep=0):
     t0, kw, km = time.time(), int(kw), int(km)
     e = Parity(kw, km)
@@ -106,6 +129,7 @@ def main(mode="strict", kw=6, km=5, limit=100, need="", total=0, deep=0):
     der = vc.derivatives(mo, kw)
     print("even", len(e.ids), "W by degree", count, "minimal clauses", len(bad), "full", e.full, round(time.time() - t0),
           "s", flush=True)
+    mode, f = mode.replace("+f", ""), "+f" in mode
     p = vc.Program(mo, bad if mode == "strict" else [], e.tab, {})
     if mode in ("R", "RC"):
         full = set()
@@ -117,6 +141,8 @@ def main(mode="strict", kw=6, km=5, limit=100, need="", total=0, deep=0):
         p.cancel(der, mode == "RC")
     if mode == "RC":                    # equations off the set <= D-flat moduli = |A| - 11
         p.add({y: 1 for y in p.eqs} | {i: -1 for i in range(p.n)}, -np.inf, -11)
+    if f:
+        protect(p, e)
     p.light_higgs(e.tab["H H"])
     p.add({v: 1 for v in p.of["H H"]}, len(e.hu) - 1, len(e.hu) - 1)
     if 121 in [e.m.sets()["Hu-"][i] for i in e.hu]:                    # the cubic H_u is part of the light one

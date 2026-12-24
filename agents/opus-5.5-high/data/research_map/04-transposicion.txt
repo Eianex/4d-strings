@@ -1,0 +1,115 @@
+@trans|e64|family|R|M|Dos bloques E₆ intercambiados, giro Z6-II, nivel 2|7 planos (órbitas 0 a 6)|21–24 dic|notes/e6-transposition-331.md; R5029-R5031; R6000; R6023-R6024
+Primera clase con tres familias, cargas enteras y k_Y/k₂ = 5/3; sus modelos con nombre están todos apartados o caídos.
+Al intercambiar dos copias de E6 las fuerzas se funden a nivel 2, y así se esquiva la regla que obligaba a SU(5). La red es N(E₆⁴) y el giro mezcla ese intercambio con el giro Z6-II del lado derecho. Hay siete formas de colocar el espacio-tiempo, llamadas órbitas 0 a 6. Color y fuerza débil tienen nivel 2 y la hipercarga pesa 10/3, la proporción 5/3 de la gran unificación.
+
+@orb0|trans|model|A|M|Órbita 0 (y modelo S)|32 vectores; vacíos hasta 6, 7 y 10 campos|21–24 dic|agents/opus-5.5-high/reports/model-s.md; agents/opus-5.5-high/reports/local-orbit0-forces.md; R6000-R6022; R6090-R6096; R6400-R6409
+Tres familias supersimétricas, pero le sobra una fuerza y las tres fuerzas medidas no coinciden.
+Fue el primer modelo de esta clase con espectro completo. Una fuerza extra, U(1)′, no se rompe mientras haya supersimetría y deja partículas sobrantes sin masa. Leptones y antiquarks son gemelos: dar masa a los leptones permite términos que rompen el protón. El modelo S resultó ser este mismo, con el espacio interno movido. El «no» de las fuerzas vale dentro de los casos examinados.
+
+@orb1|trans|model|X|C|Órbita 1||22 dic|notes/e6-transposition-331.md; R6024; R6034
+Es la órbita 0 escrita de otra manera: no es un modelo nuevo.
+Tiene la misma tabla de cargas. Dos caminos independientes, uno de ellos del modelo Dot, muestran que son iguales. Se cuenta como duplicado, no como fallo.
+
+@orb234|trans|class|X|C|Órbitas 2, 3, 4 y 6 con supersimetría|4 planos|22 dic|notes/e6-transposition-331.md; R6023-R6024
+Ninguna hipercarga encaja con tres familias. Descartado por cálculo exacto, en la variante estudiada.
+Los cuatro son consistentes: 81 estados en tres copias, sin taquiones y sin anomalías. Al ver sus 14 cargas y no solo seis, ninguna combinación da los números del Modelo Estándar.
+
+@orb5|trans|model|A|M|Órbita 5 supersimétrica||22 dic|notes/e6-transposition-331.md; R6025-R6032
+Tres familias exactas y protón protegido, pero el quark top sale demasiado débil.
+Quedan tres copias limpias del paquete de 27 partículas de E₆. Dos cargas nuevas prohíben los términos que rompen el protón. La masa del top necesita cinco campos encendidos, demasiado pequeña, y los dos vacíos encontrados caen al séptimo orden.
+
+@nosusyT|trans|class|A|M|La misma clase sin supersimetría|10 239 desplazamientos en la órbita 0; 765 sin el taquión obligado|22–23 dic|notes/e6-transposition-331.md; R6048-R6050; R6060-R6073
+Primeros modelos con tres familias, sin supersimetría y sin taquiones en un punto; ninguno se queda quieto.
+Se añade una operación que cambia el signo de los fermiones según su carga. En el punto más simétrico hay una razón exacta por la que toda deformación crea un taquión. En otras zonas no los hay, pero la energía empuja hacia el borde. Los modelos con nombre están debajo. El censo completo de las órbitas 0, 2, 3, 4 y 6 no se terminó.
+
+@m610|nosusyT|model|A|C|Modelo 610|352 bosones más que fermiones; 408 en otro punto|22 dic|agents/opus-5.5-high/reports/verify-610.md; agents/opus-5.5-high/reports/region-610.md; agents/opus-5.5-high/reports/no-scale-points.md; R6050-R6056; R6080-R6085
+Tres familias completas sin supersimetría, revisado por dos caminos; no tiene un punto estable.
+Sus cargas son normales a cualquier masa. En el punto donde se halló, moverse crea un taquión. Tiene otra zona sin taquiones, junto a un borde supersimétrico, y un punto con energía del vacío casi nula (−1,5·10⁻⁸), que es un paso de montaña y no un valle. Trae además un quark raro de carga −4/3. Es el modelo que refutó una regla nuestra anterior (R6045).
+
+@m629|nosusyT|model|A|C|Modelo 629||22 dic|agents/opus-5.5-high/reports/no-susy-sweep.md; R6050
+Tres familias y buenas cargas, pero la fuerza débil está dentro de una SU(3) sin romper.
+De los 9 espectros distintos sin taquiones de la órbita 5, solo este y el 610 pasan los tres filtros. No es una copia del 610. Comparte con él la inestabilidad del punto de partida.
+
+@m607|nosusyT|class|A|C|Modelos 607, 42 y 3099|40 representantes; 9 espectros|22 dic|agents/opus-5.5-high/reports/no-susy-sweep.md; agents/opus-5.5-high/reports/yukawa-610.md; R6061
+Vecinos del 610 sin taquiones en el punto de partida; todos caen al deformar el espacio.
+El 607 y el 42 están en el borde de una zona con taquiones en todas las direcciones. No pasan a la vez las pruebas de familias, proporción de fuerzas y cargas.
+
+@m2532|nosusyT|model|A|C|Modelo 2532|28 tipos de escalar calculados; 226 y 202 fermiones|22–23 dic|agents/opus-5.5-high/reports/model-2532.md; agents/opus-5.5-high/reports/cubics-2532.md; agents/opus-5.5-high/reports/scalar-masses-2532.md; R6063-R6067; R6103-R6107; R6124
+Apartado: en su zona tranquila un campo con color quiere encenderse, y eso rompería la fuerza fuerte.
+Se encontró al revés, eligiendo primero cargas eléctricas normales. Tiene tres familias, proporción 5/3 y ninguna partícula rara. Cae a cuarto orden. Un primer valor (−10,9) estaba mal y es −19,5. Las masas exactas confirman que los escalares más inestables llevan color.
+
+@m945|nosusyT|model|A|C|Modelo 945 (también llamado B)||22 dic|agents/opus-5.5-high/reports/frozen-model-a.md; R6064; R6069
+Se anunció como modelo sin deformaciones; era el 945 en otra descripción y sí las tiene.
+Los dos dan el mismo espectro y la misma función de partición con 12 cifras. Es un paso de montaña: 60 términos cúbicos lo hacen caer. Sirvió para comprobar el método de cálculo.
+
+@mA|nosusyT|model|A|C|Modelo A (espacio interno congelado)|12 términos cúbicos|22 dic|agents/opus-5.5-high/reports/frozen-moduli.md; agents/opus-5.5-high/reports/frozen-model-a.md; R6068-R6069
+Quita las 16 deformaciones, pero partículas ocultas lo hacen caer y la hipercarga pesa 11/3.
+Fue el primer modelo en el que la forma del espacio interno no se puede mover. Tiene tres familias. La caída no toca el Modelo Estándar, pero indica que no es un valle.
+
+@mD|nosusyT|model|X|C|Modelo D||22 dic|notes/e6-transposition-331.md; R6070-R6073
+Parecía perfecto sin supersimetría y era supersimétrico: falsa alarma. Descartado por cálculo.
+La revisión encontró la supersimetría escondida. Con esta operación la familia donde está el 610 quedó explorada entera.
+
+@mE|nosusyT|model|A|C|Modelo E|156 términos cúbicos, todos distintos de cero|22 dic|agents/opus-5.5-high/reports/model-e.md; R6086
+Es un paso de montaña, no un valle.
+Era el mejor candidato sin deformaciones. Las 156 combinaciones de tres campos que faltaban por decidir cuentan todas, con valor exacto. La caída es neutra para el Modelo Estándar. No se sabe dónde termina.
+
+@mP|nosusyT|model|A|M|Modelo P|23 tipos por este camino|22–23 dic|agents/opus-5.5-high/reports/model-p.md; agents/opus-5.5-high/reports/valley-p.md; agents/opus-5.5-high/reports/fi-sign-p.md; R6097-R6100; R6148
+Tiene un valle parcial, pero un campo con carga eléctrica se enciende y el fotón ganaría masa.
+Se partió de un modelo supersimétrico y se rompió con el tamaño de una dirección interna. Es el más limpio de ese grupo. El signo de un empujón (el término de Fayet-Iliopoulos) decide el resultado y es el malo. Ese signo se apoya en la bibliografía.
+
+@mP2|nosusyT|model|A|M|Modelos P2 y P3 (parientes de P)|2 modelos|23 dic|agents/opus-5.5-high/reports/models-p2-p3.md; agents/opus-5.5-high/reports/exact-masses-p2.md; R6149
+Son cuerdas correctas de tres familias, sin mínimo con el grupo del Modelo Estándar en los valles conocidos.
+Les queda una SU(3) débil que nada rompe. Además, el valle no aguanta con la forma interna libre. No hay que confundir este P2 con el P2 de k_Y = 5/3 del 16 de diciembre.
+
+@reglaroja|nosusyT|condition|X|C|«Romper la supersimetría con un toro grande borra las familias»||22 dic|agents/opus-5.5-high/reports/r6045-audit.md; R6045-R6046; R6085
+Regla nuestra que era falsa: el modelo 610 es un contraejemplo.
+El argumento suponía que ese medio paso intercambia los puntos especiales del espacio interno, y no lo hace. Ningún otro resultado dependía de ella. Al retirarla se reabrieron los modelos supersimétricos S y S5.
+
+@hermanos|trans|class|A|C|Familia de S5c: modelos supersimétricos con desplazamientos|16 redes; 2157 modelos; 71 con tres familias (82 contenidos)|23–24 dic|agents/opus-5.5-high/reports/susy-siblings.md; agents/opus-5.5-high/reports/siblings-top.md; agents/opus-5.5-high/reports/siblings-proton.md; R6177-R6179; R6210-R6216
+Censo completo; ninguno junta un top pesado, un charm ligero, pocos sobrantes y el protón a salvo.
+Los 82 contenidos se parten en dos grupos. En 59 los quarks y leptones van en gemelos y el charm pesaría como el top. En 23 el top está bien, pero no hay paridad que proteja al protón. De esos 23, 17 quedan cerrados y 6 abiertos sin simetría. No es una imposibilidad total: 21 contenidos no tuvieron búsqueda completa.
+
+@s5|hermanos|model|R|C|Modelo S5|300 fermiones|22–23 dic|agents/opus-5.5-high/reports/model-s5.md; agents/opus-5.5-high/reports/s5-vacua.md; R6112-R6113; R6140
+No le sobra ninguna fuerza por obligación; se estudió menos que S5c.
+Tiene tres familias, supersimetría y un U(1) cuyas cargas no suman cero, lo que permite romper todo menos la hipercarga. Admite la paridad que protege al protón. No tiene un vacío completo conocido.
+
+@s5b|hermanos|model|R|C|Modelo S5b|304 fermiones|22–23 dic|agents/opus-5.5-high/reports/model-s5.md; agents/opus-5.5-high/reports/s5-vacua.md; R6112-R6113; R6140
+Igual que S5 en lo principal; quedó detrás de S5c.
+Es otro espectro de la misma órbita. Sus reglas permiten masa para todos los pares sobrantes. No se calculó un vacío.
+
+@s5c|hermanos|model|A|M|Modelo S5c|324 fermiones; 384 conjuntos de campos; 5 formas internas válidas|23–24 dic|agents/opus-5.5-high/reports/s5c-point3.md; agents/opus-5.5-high/reports/s5c-top.md; agents/opus-5.5-high/reports/s5c-joint.md; agents/opus-5.5-high/reports/s5c-decision.md; R6169-R6172; R6190-R6208
+Apartado el 24 de diciembre: el punto que lo pasaba todo cayó por un factor 2 mal puesto en nuestra cuenta.
+Fue el favorito durante dos días. Tiene 384 conjuntos de campos que pueden estar en equilibrio hasta orden 16. Un punto parecía cumplir a la vez top, charm, bottom, tau y fuerzas; corregido el factor, el acoplo del top no pasa de 0,17 y hace falta 0,3. Sus fuerzas ocultas tampoco explican la masa de las superpartículas. No está demostrado que sea imposible con otra forma interna.
+
+@s5cV|s5c|vacuum|X|C|Vacío V de S5c|21 campos en V21|23 dic|agents/opus-5.5-high/reports/down-leptons-s5c.md; agents/opus-5.5-high/reports/vacuum-v21.md; R6121-R6136; R6143; R6160
+Candidato con el que se ajustaron fuerzas y charm; la prueba ciega falló en cuatro masas y no era un vacío.
+Un mismo tamaño interno daba bien la fuerza fuerte y el charm. Se escribieron antes las predicciones para bottom, tau, extraño y muon, y fallaron las cuatro. Además una simetría espejo impide que V21 sea un vacío.
+
+@s5cV18|s5c|vacuum|A|C|Vacíos V18, V20 y V12 de S5c|de 4 a 6 pares sobrantes|23 dic|agents/opus-5.5-high/reports/vacuum-v18.md; agents/opus-5.5-high/reports/vacuum-v21.md; R6144-R6146; R6154-R6161
+Vacíos de verdad con masa para top, bottom y tau, pero les sobran partículas y las fuerzas se disparan.
+V20 sale de V21 al apagarse un campo. V18 da masa al bottom y al tau, entre 26 y 44 veces de más. V12 tiene sitio para la segunda familia. Los pares que quedan ligeros hacen crecer las fuerzas demasiado pronto.
+
+@s30|hermanos|model|X|C|Hermano (3, 0)|16 vacíos en 16 formas internas|24 dic|agents/opus-5.5-high/reports/model-3-0.md; R6180-R6184
+Pasa cinco pruebas y cae en la sexta: bottom y tau pesan al menos 6 veces de más. Descartado por cálculo.
+Las seis pruebas y sus límites se fijaron antes de calcular. Pasa el espectro, el vacío, las fuerzas por muy poco, el top y el charm. Con la mejor mezcla posible del Higgs sigue sobrando el factor 6.
+
+@s10|hermanos|model|X|C|Hermano (1, 0)||24 dic|agents/opus-5.5-high/reports/susy-siblings.md; agents/opus-5.5-high/reports/siblings-top.md; R6178-R6179; R6210-R6216
+Es el que tiene menos partículas sobrantes, pero cada término que da masa al top da la misma al charm. Descartado por cálculo.
+Pertenece al grupo de los gemelos. Es una consecuencia de las reglas de selección, con coeficientes genéricos.
+
+@s21|hermanos|model|X|C|Hermanos (2, 1) y (10, 1)|2 modelos|24 dic|agents/opus-5.5-high/reports/siblings-top.md; R6210-R6216
+Mismo defecto que (1, 0): top y charm con la misma masa. Descartados por cálculo.
+Son también del grupo de gemelos, el de los 59 contenidos con familias completas de SU(5). Se miraron por sus reglas de selección, sin buscar vacío.
+
+@s36|hermanos|class|O|C|Hermanos (3, 6), (7, 3), (7, 5) y (10, 7)|4 modelos|24 dic|agents/opus-5.5-high/reports/siblings-top.md; agents/opus-5.5-high/reports/siblings-proton.md
+Tienen vacíos en los que pesa todo lo que sobra, pero también el Higgs; la búsqueda no se terminó.
+Eran los más prometedores del grupo sin gemelos. Se dejaron por cambio de prioridad. Sin una simetría, el protón depende de la masa de las superpartículas.
+
+@protonregla|trans|condition|S|M|Cuánto se permite de los términos que rompen el protón||24 dic|agents/opus-5.5-high/reports/siblings-proton.md
+Con superpartículas a 10¹⁰ GeV, el producto de los dos acoplos peligrosos debe ser menor que 3·10⁻¹².
+Equivale a unos 17 campos encendidos de tamaño 0,2 en total. La tabla sirve para cualquier modelo. Es la razón por la que se busca una simetría exacta y no solo términos pequeños.
+
+@dilaton|trans|condition|O|M|¿Qué fija la intensidad de la cuerda (el dilatón)?|78 + 3 + 6 modelos mirados|24 dic|agents/opus-5.5-high/reports/local-dilaton.md; agents/opus-5.5-high/reports/local-a2cubed-dilaton.md; agents/opus-5.5-high/reports/local-z3xz6-dilaton.md; R6390-R6397; R6610-R6615; R6710-R6715
+Ninguno de los modelos mirados la fija con sus fuerzas ocultas; es un problema común a todas las ramas.
+El dilatón es el campo cuyo valor decide lo fuerte que es la cuerda. Una fuerza oculta que se hace intensa podría sujetarlo. En S5c, en los modelos sobre las redes de Dot, en los Z3 × Z6 y en los 78 de A₂³ no hay ninguna adecuada. Sin este paso ningún candidato está terminado.

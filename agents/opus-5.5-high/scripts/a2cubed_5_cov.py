@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """One covector y for all L (the certificate of a2cubed-flat), as a single mixed integer program over all sets.
 
 s_v = 1 needs y.q_v >= 0 and 1 <= |v|^2 <= BIG (before scaling); sum |v|^2 q = -z Tr q; y.(h + l) >= DELTA for all L; one

@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """All sets of vevs of content 5 with the top's H_u protected: implicit hitting set with exact cuts (a2cubed-5).
 
 A set S of neutral components is wanted with

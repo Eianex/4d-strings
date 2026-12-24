@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Best protected set of content 5 inside a discrete symmetry: one mixed integer program (a2cubed-5).
 
 On top of a2cubed_5_cov.py (D = 0, one component per multiplet, covector y that forbids mu at every order):

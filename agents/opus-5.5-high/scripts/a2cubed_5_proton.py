@@ -1,8 +1,11 @@
+# ruff: noqa: E501, E741, UP031
 """Baryon and lepton number violation of the light fields in given sets of content 5 (a2cubed-5).
 
 Random coefficients (modulus 1/3 to 3) for every real term up to KMAX vevs; vevs at a random D = 0 point, either of the
-size the Fayet-Iliopoulos term fixes, |v|^2 = x M_s^2 / (48 pi^2) with sum x q = -Tr q, or with the largest set to eps.
-Light fields = null spaces of the mass matrices. Operators in units of 1/M_s; triplet exchange -B (M^T)^+ A.
+size the Fayet-Iliopoulos term fixes, |v|^2 = x / (48 pi^2 alpha') with sum x q = -Tr q, or with the largest set to eps.
+Light fields = null spaces of the mass matrices. Operators in units of sqrt(alpha'), 1/sqrt(alpha') = 1.4e18 GeV;
+triplet exchange -B (M^T)^+ A. Dimension 6: sum over pairs of (QQ)(ue)* and (QL)(ud)* couplings over mass^2, given as
+a scale in GeV (masses below the superpartners not corrected), and the pairs with both kinds of couplings.
 Run: python FILE FIELDS SET.json [KMAX] [DRAWS]
 """
 
@@ -14,6 +17,12 @@ from math import comb, pi, sqrt
 import a2cubed_5_evaluate as ev
 import a2cubed_5_lib as lib
 import numpy as np
+
+GEV = 1.4e18
+# Largest four-fermion coefficient in GeV^-2, copied from bounds() of e6_siblings_proton.py (limits 2.4e34 and 5.9e33 years,
+# form factors 0.131 and 0.139 GeV^2, running 2.5); a loop alpha / 4 pi with alpha = 1/30 for dimension 5.
+LIMIT = min(sqrt(6.582119569e-25 / (t * 3.15576e7) * 32 * pi / 0.938272) / (1 - (m / 0.938272) ** 2) / w / 2.5
+            for t, m, w in ((2.4e34, 0.134977, 0.131), (5.9e33, 0.493677, 0.139)))
 
 
 class Couple:
@@ -102,6 +111,12 @@ class Couple:
         ex2 = np.einsum("uxc,rc,wrp->uxwp", eu, inv, c)
         for i in range(3):
             ex2[i, :, i] = 0  # colour: two different u
+        w0, s0, x0 = np.linalg.svd(m["d"], full_matrices=False)  # d = conj(w0) d', db = x0^+ db'
+        qq, ue = np.einsum("pqc,kc->pqk", a, x0.conj()), np.einsum("uxc,kc->uxk", eu, x0.conj())
+        ql, ud = np.einsum("pxr,rk->pxk", b, w0.conj()), np.einsum("urp,rk->upk", c, w0.conj())
+        six = max(np.abs(np.einsum("pqk,uxk,k->pqux", qq, ue.conj(), s0**-2.0)).max(),
+                  np.abs(np.einsum("pxk,uyk,k->pxuy", ql, ud.conj(), s0**-2.0)).max())
+        self.pairs = [(GEV * s0[k], *(float(np.abs(t[..., k]).max()) for t in (qq, ue, ql, ud))) for k in range(9)]
         up = full("Qu", (6, 3), lambda b: [(at["Q"][b[0]], at["u"][b[1]])])
         out = {
             "udd": np.abs(np.einsum("urp,rq->uqp", c, nd)).max(),
@@ -110,6 +125,7 @@ class Couple:
             "QQQL direct": np.abs(np.einsum("ijkl,ip,jq,kr,lx->pqrx", D3, nq, nq, nq, nl)).max(),
             "QQQL triplets": np.abs(ex).max(),
             "uude triplets": np.abs(ex2).max(),
+            "dim 6 scale, GeV": GEV / sqrt(max(six, 1e-40)),
             "lightest d pair": m["d masses"][-1],
             "largest vev": size.max(),
             "smallest vev": size.min(),
@@ -127,7 +143,10 @@ def main(fields, path, kmax=6, draws=100):
     print("lowest orders over all fields, {order: number}:", c.low())
     for eps in (None, 0.1, 0.2):
         rng = np.random.default_rng(0)
-        r = [c.draw(rng, eps)[0] for _ in range(int(draws))]
+        r, pairs = [], []
+        for _ in range(int(draws)):
+            r.append(c.draw(rng, eps)[0])
+            pairs.append(c.pairs)
         print("size", "FI" if eps is None else eps)
         for k in r[0]:
             if k == "up":
@@ -135,7 +154,13 @@ def main(fields, path, kmax=6, draws=100):
             else:
                 q = np.quantile([x[k] for x in r], (0.16, 0.5, 0.84))
                 print("  ", k, " ".join("%.1e" % v for v in q))
-    assert sqrt(4) == 2
+        five = np.median([max(x["QQQL direct"], x["QQQL triplets"], x["uude triplets"]) for x in r])
+        four = np.median([x["udd"] * max(x["QLd"], x["LLe"]) for x in r])
+        print("   superpartners needed, GeV: dimension 5 %.1e, dimension 4 %.1e; dimension 6 scale needed %.1e"
+              % (five / GEV / LIMIT / (120 * pi), sqrt(four / LIMIT), LIMIT**-0.5))
+        print("  pairs: mass in GeV, largest couplings to QQ, ue, QL, ud (medians)")
+        for row in np.median(np.array(pairs), 0):
+            print("   ", " ".join("%.0e" % v for v in row))
 
 
 if __name__ == "__main__":

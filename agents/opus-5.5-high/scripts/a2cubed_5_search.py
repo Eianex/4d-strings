@@ -1,3 +1,4 @@
+# ruff: noqa: E501, E741, UP031
 """Local search among the sets of content 5 that one covector protects (a2cubed-5).
 
 Input: a set with its covector y (a2cubed_5_cov.py, _best.py, _cone.py). Every subset of {v : y.q_v >= 0} keeps the top's H_u
@@ -24,7 +25,7 @@ class Table:
     """Terms of a list of fields products, with random coefficients and the set of vevs each needs (bit masks)."""
 
     def __init__(self, d, pool, bases, k, pos, rng):
-        at, co, od, m1, m2 = [], [], [], [], []
+        at, od, m1, m2 = [], [], [], []
         for b in bases:
             for j, t in enumerate(pool.terms(b, k)):
                 for m in t.tolist():

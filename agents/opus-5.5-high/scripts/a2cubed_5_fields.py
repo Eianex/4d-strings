@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Fields of content 5 (row 5, torsion 0) as exact integers: input of the other a2cubed_5_* scripts.
 
 One entry for each hidden component of each multiplet, with the charge orthogonal to colour and weak isospin.

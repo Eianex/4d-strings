@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Does any set of vevs of content 5 have a protected top H_u and given fermion masses? Exact cuts (a2cubed-5).
 
 Variables: covectors y (one, or one for each L with multi=1), a 0-1 variable s_v for each neutral component (s_v = 1
@@ -141,7 +142,7 @@ def main(fields, *args):
                 t = g.grow(on, lambda x: (lambda u: u is None or d.rank(u) < 8)(d.usable(x)))
                 p.add([s[v] for v in t], [1] * len(t), 1, np.inf)
         elif bad := {k: x for k in det.tab if (x := det.block(k, good))}:
-            for k, z in bad.items():
+            for z in bad.values():
                 t = g.grow(good, lambda x, z=z: not any(det.can(i, x) for i in z))
                 p.add([s[v] for v in t], [1] * len(t), 1, np.inf)
             print("  round", n, round(time.time() - t0), "s, vanish at every order:", list(bad), flush=True)

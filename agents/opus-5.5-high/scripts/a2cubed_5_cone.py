@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Covectors y alone (no variables for the vevs): fast necessary conditions over all sets of content 5 (a2cubed-5).
 
 For a set S protected by y (y.q >= 0 on S, y.(h + l) >= DELTA for all L; |y_i| <= 1): y.(-Tr q) > 0, and every entry used in a

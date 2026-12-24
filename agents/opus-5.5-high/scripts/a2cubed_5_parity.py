@@ -1,3 +1,4 @@
+# ruff: noqa: E501, E741, UP031
 """Discrete symmetries of order n of content 5: every character of the charge lattice (a2cubed-5).
 
 For each character: neutral fields left invariant (usable at D = 0, rank 8), light classes after all allowed masses

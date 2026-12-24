@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """One-loop forces of content 5, copy by copy, with superpartners at a given scale (a2cubed-5).
 
 Data as in a2cubed_rank_tests.py. A pair of mass m counts its fermions (2/3) from m and its scalars (1/3) from

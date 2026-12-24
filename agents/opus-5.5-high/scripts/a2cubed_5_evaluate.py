@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Exact checks and mass orders of given sets of vevs of content 5 (a2cubed-5).
 
 For each set: rational |v|^2 with D = 0 (Fayet-Iliopoulos included); rank 8; one component per multiplet; integer

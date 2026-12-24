@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Rules of content 5 as linear systems over the non-negative integers (a2cubed-5).
 
 A term base * v_1 ... v_k obeys the necessary rules iff there are integers n_v >= 0 (vevs) and c >= 0 (nine right

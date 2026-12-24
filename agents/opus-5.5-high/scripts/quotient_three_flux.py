@@ -54,8 +54,10 @@ def null3(m):
 
 
 def kernel(m):
-    """Primitive basis of the integer c with c m = 0 (m rational with denominator 6)."""
-    m = np.round(6 * np.array(m, float)).astype(np.int64)
+    """Primitive basis of the integer c with c m = 0 (m rational, denominator a divisor of 18)."""
+    r = np.round(18 * np.array(m, float))
+    assert np.abs(r - 18 * np.array(m, float)).max() < 1e-5
+    m = r.astype(np.int64)
     _, u, r = _int_row_reduce(np.array(m).astype(object).tolist())
     return np.array([[int(x) for x in y] for y in u[r:]], dtype=np.int64)
 
@@ -98,7 +100,7 @@ def maximal(act, roots, g):
     out = act @ m
     # theta' maps Gamma' to itself, not Gamma: rational entries
     assert np.abs(out @ g @ out.T - g).max() < 1e-6
-    return np.round(6 * out) / 6
+    return out
 
 
 def inv_projector(inv, g):
@@ -153,7 +155,12 @@ def scan(name):
             old = kernel(b @ (act - ONE)) @ b
             stat["level matched"] += 1
             stat[f"det I' = {round(np.linalg.det((old @ g @ old.T) / 9.))}"] += 1
+            det, full = np.linalg.det(gi), np.linalg.eigvals(th)
+            full = np.prod([abs(1 - t) for t in full if abs(1 - t) > 1e-6])
+            in_i = np.abs(x @ th - x).max(1) < 1e-6
             stat[f"rank {len(inv)}"] += 1
+            stat[f"type: rank {len(inv)}, det {round(det)}, D_1^2 = {round(full / det)}, roots {len(x)}, "
+                 f"{in_i.sum()} fixed, norm 1 charges {len(one)}"] += 1
             ok = frame(one, f, g)
             stat[f"rank {len(inv)} with colour, weak and F"] += ok
             if ok and f"example, rank {len(inv)}" not in stat:

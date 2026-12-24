@@ -6,8 +6,8 @@ N = I^perp. An order-3 shift T_s, 3 s in Gamma, commutes with theta iff (1 - the
 `geometry`  H1 = N / (1 - theta) Gamma = torsion of Gamma / (theta - 1) Gamma, order D_1^2. Its
             3-torsion is the obstruction to moving s into I/3 (a pure gauge shift). Exact integers.
 `parents`   every shift class of cases A and B without extra shift: net numbers (Q, u, d, L, e) on
-            all readings; which ones have equal numbers and which are multiples of 3. Then 400 random
-            shifts, whose sets of net numbers must be in that list (check of the class list).
+            all readings; which ones have equal numbers and which are multiples of 3. Then 400
+            random shifts, whose sets of net numbers must be in that list (check of the class list).
 `predict`   index of the quotient by s, by charge, from the parent:
                 index' = [index + 2 Re chi] / 3 + index_1 + index_2,
             chi = trace of T_s on the net chiral states, index_a = net states of the new sectors.

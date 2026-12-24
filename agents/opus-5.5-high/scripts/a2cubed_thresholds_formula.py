@@ -11,7 +11,7 @@
 3. Delta_a is linear in these numbers. The constants are the integrals of a basis of forms (`constants`).
 
 Run: python FILE constants OUT.json | python FILE test DEFINITIONS.json CONSTANTS.json THRESHOLDS.json OUT.json SPEC ...
-     python FILE scan DEFINITIONS.json CONSTANTS.json OUT.json FIRST-LAST
+     python FILE scan DEFINITIONS.json CONSTANTS.json OUT.json ROW,ROW,...
 """
 
 import json
@@ -315,4 +315,4 @@ if __name__ == "__main__":
                 json.dump(res, fo, indent=1)
                 fo.write("\n")
         else:
-            scan(sys.argv[2], z, w, range(*map(int, sys.argv[5].split("-"))), sys.argv[4])
+            scan(sys.argv[2], z, w, [int(x) for x in sys.argv[5].split(",")], sys.argv[4])

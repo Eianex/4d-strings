@@ -1,7 +1,8 @@
-"""Extension of local-larger-groups: from all the hypercharges of larger_groups_hyper.py to a table in
-the format of larger_groups_table.py.
+"""Extension of local-larger-groups: from all the hypercharges of larger_groups_hyper.py to a
+table in the format of larger_groups_table.py.
 
-A family of Y counts only at its points fixed by singlets (elsewhere a U(1) stays unbroken).
+A family of Y counts only at its points fixed by singlets or by roots that are neutral under colour
+and weak (Y orthogonal to a hidden group that may survive); elsewhere a U(1) stays unbroken.
 Then, cheap tests first: three net families, exact D = 0 necessary condition (`test` of
 larger_groups_flat.py), and one-loop forces with a free mass for EVERY type of pair at once: a
 reading that misses by more than 0.5 even so fails test 5 whatever its masses are.
@@ -12,6 +13,7 @@ import json
 import sys
 from collections import Counter, defaultdict
 from fractions import Fraction as Fr
+from types import SimpleNamespace
 
 import larger_groups_flat as lf
 import larger_groups_hyper as lh
@@ -69,7 +71,8 @@ def main(spectra, hyper, table, out, outflat):
             x.use(fr)
             x.x = x.q @ x.u.T
             co = np.array([2 * a / (a @ a) for a in fr])
-            neutral = np.abs(x.q @ co.T).max(1) < 1e-5
+            fix = SimpleNamespace(u=x.u, x=np.vstack([x.x, x.root @ x.u.T]))
+            neutral = np.abs(np.vstack([x.q, x.root]) @ co.T).max(1) < 1e-5
             pts = []
             for g in h["readings"]:
                 y, di = np.array(g["Y"]), np.array(g["dirs"]).reshape(-1, 18)
@@ -78,7 +81,7 @@ def main(spectra, hyper, table, out, outflat):
                     pts.append(y)
                     continue
                 stat["families"] += 1
-                pts += sf.vertices(x, y, di, neutral)
+                pts += sf.vertices(fix, y, di, neutral)
             for y in sorted(pts, key=lambda y: y @ y):
                 fp = fingerprint(x, fr, y)
                 if fp in seen:

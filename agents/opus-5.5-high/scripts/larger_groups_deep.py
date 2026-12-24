@@ -20,6 +20,8 @@ import z3xz6_check_content as ct
 import z3xz6_check_flat as fl
 import z3xz6_check_orders as zo
 import z3xz6_sib_deep as dp
+from scipy.sparse import csr_matrix
+from scipy.sparse.linalg import lsqr
 
 
 def sm_mask(charges, fr):
@@ -92,9 +94,7 @@ def pairs_by_k(order, n, fields, a, b, kmax):
     col = [a.index(up[j]) for j in b]
     out, last = {}, 0
     for k in range(kmax + 1):
-        e = {
-            tuple(sorted((i, col[j]))) for (i, j), o in order.items() if o <= k and i != col[j]
-        }
+        e = {tuple(sorted((i, col[j]))) for (i, j), o in order.items() if o <= k and i != col[j]}
         m = disjoint(e, n)
         if m > last:
             out[k], last = m, m
@@ -119,18 +119,56 @@ def step(fields, a, i):
 BIG = Counter()
 
 
-def adapt():
-    dp.adapt()
-    exact = zo.invariant
+def invariant(fields, mono, limit=20000):
+    """zo.invariant with sparse matrices: the monomial appears in a singlet if and only if it is
+    not a combination of the conditions "raising operators = 0" (least squares residual). A weight
+    space over the limit counts as allowed, and is reported."""
+    up = zo.lowering(fields)
+    down = [{j: i for i, j in t.items()} for t in up]
+    if not any(i in t or i in d for i in mono for t, d in zip(up, down, strict=True)):
+        return True
+    first = tuple(sorted(mono))
+    space, todo = {first: 0}, [first]
 
-    def invariant(fields, mono):
-        """As zo.invariant; a weight space over its limit counts as allowed, and is reported."""
-        try:
-            return exact(fields, mono)
-        except RuntimeError:
+    def swap(x, i, j):
+        y = list(x)
+        y.remove(i)
+        y.append(j)
+        return tuple(sorted(y))
+
+    while todo:
+        x = todo.pop()
+        for t, d in zip(up, down, strict=True):
+            for i in set(x):
+                if i in t:
+                    y = swap(x, i, t[i])
+                    for j in set(y):
+                        if j in d:
+                            w = swap(y, j, d[j])
+                            if w not in space:
+                                space[w] = len(space)
+                                todo.append(w)
+        if len(space) > limit:
             BIG[fields.name] += 1
             return True
+    image, r, c, v = {}, [], [], []
+    for x, k in space.items():
+        for a, t in enumerate(up):
+            for i, m in Counter(x).items():
+                if i in t:
+                    r.append(image.setdefault((a, swap(x, i, t[i])), len(image)))
+                    c.append(k)
+                    v.append(m * step(fields, a, i))
+    if not r:
+        return True
+    m = csr_matrix((v, (c, r)), shape=(len(space), len(image)))
+    e = np.zeros(len(space))
+    e[0] = 1
+    return bool(lsqr(m, e, atol=1e-13, btol=1e-13, iter_lim=20 * len(space))[3] > 1e-5)
 
+
+def adapt():
+    dp.adapt()
     zo.invariant = invariant
     zo.sign = step
     zo.true_singlets, zo.pairs_by_k = true_singlets, pairs_by_k
@@ -192,7 +230,11 @@ def study(r, kmax):
             pairs[w] = p
     out["pairs before breaking"] = {str(w): p for w, p in sorted(pairs.items(), reverse=True)}
     out["eaten"] = {str(w): k for w, k in eat.items()}
-    assert all(pairs.get(w, 0) >= k for w, k in eat.items()), (pairs, eat)
+    if any(pairs.get(w, 0) < k for w, k in eat.items()):
+        # fewer chiral pairs than broken bosons: some combination of the roots stays unbroken
+        out["D-flat"] = "a larger group stays (too few Goldstone pairs)"
+        out["ranks"], out["fractional without full rank"], out["extras"] = {}, [], None
+        return out, x, None
     pairs = {w: p - eat.get(w, 0) for w, p in pairs.items() if p - eat.get(w, 0)}
     out["pairs"] = {str(w): p for w, p in sorted(pairs.items(), reverse=True)}
     out["fractional"] = [str(w) for w in pairs if dp.is_fractional(w, unit, o)]
@@ -263,7 +305,8 @@ def main(table, flat, out, kmax=4, *only):
         with open(out, "a", encoding="utf8") as f:
             f.write(json.dumps(res) + "\n")
         hide = ("group", "Y", "a, b, w", "set", "|v|^2", "pairs before breaking", "levels", "o")
-        print(json.dumps({k: v for k, v in res.items() if k not in hide}), round(time.time() - t0), "s",
+        show = {k: v for k, v in res.items() if k not in hide}
+        print(json.dumps(show), round(time.time() - t0), "s",
               flush=True)  # fmt: skip
 
 

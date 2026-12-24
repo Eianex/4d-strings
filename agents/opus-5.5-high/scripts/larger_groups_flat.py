@@ -52,7 +52,9 @@ class Model:
         span = np.vstack([self.qi, self.ri])
         _, piv = sf.rref([[Fr(int(t)) for t in c] for c in span.T])
         self.rank, ba = len(piv), span[piv]
-        ker = sf.nullspace((self.ri[self.hid] @ sf.G18 @ ba.T).tolist() or [[0] * len(piv)], len(piv))
+        ker = sf.nullspace(
+            (self.ri[self.hid] @ sf.G18 @ ba.T).tolist() or [[0] * len(piv)], len(piv)
+        )
         t = np.array(ker, dtype=object) @ ba.astype(object)
         ui = self.qi.astype(object) @ sf.G18.astype(object) @ t.T
         g = [gcd(*map(int, c)) or 1 for c in ui.T]
@@ -113,7 +115,14 @@ def main(spectra, table, out):
             x = test(Model(d, r))
             stat[x["result"]] += 1
             res.append({**{k: r[k] for k in ("row", "model", "kY")}, **x})
-            print(r["row"], r["model"], round(r["kY"], 2), r["group"], {**x, "farkas": None}, flush=True)
+            print(
+                r["row"],
+                r["model"],
+                round(r["kY"], 2),
+                r["group"],
+                {**x, "farkas": None},
+                flush=True,
+            )
     print(dict(stat))
     with open(out, "w", encoding="utf8", newline="\n") as f:
         for r in res:

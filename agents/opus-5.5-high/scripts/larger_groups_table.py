@@ -7,6 +7,7 @@ Kept when the net content is three families. Fingerprints join equal spectra.
 Run: PYTHONPATH=CHECK_SCRIPTS python FILE SPECTRA LEVELS_A LEVELS_B OUT
 """
 
+import hashlib
 import json
 import sys
 from collections import Counter, defaultdict
@@ -52,17 +53,19 @@ def describe(spec, frame, y):
 
 
 def fingerprint(spec, frame, y):
+    """Same in every run; the shift before rounding keeps halves away from the edge."""
     f = np.column_stack(
         [
             spec.n,
-            np.round((spec.q**2).sum(1), 3),
-            np.round(np.abs(spec.q @ (spec.n @ spec.q)), 1),
-            np.round(np.abs(spec.q @ y), 3),
-            np.round(np.abs(spec.q @ spec.root.T).sum(1), 2),
-            np.round((spec.q @ frame.T) ** 2 @ np.ones(3), 3),
+            (spec.q**2).sum(1),
+            np.abs(spec.q @ (spec.n @ spec.q)),
+            np.abs(spec.q @ y),
+            np.abs(spec.q @ spec.root.T).sum(1),
+            (spec.q @ frame.T) ** 2 @ np.ones(3),
         ]
     )
-    return hash(np.array(sorted((f + 0.0).tolist())).tobytes())
+    f = np.floor(f * 200 + 0.31).astype(np.int64)
+    return hashlib.sha1(np.array(sorted(f.tolist())).tobytes()).hexdigest()[:16]
 
 
 def families(net, u):
@@ -134,10 +137,23 @@ def main(spectra, pa, pb, out):
             got.append((d["torsion"], d["lift"], *same))
             res.append(row)
             if sum(isinstance(g, tuple) for g in got) == 1:
-                print(name, src, d["neutral vectors"], row["group"], "kY", r["kY"], u, "| Y roots",
-                      dict(Counter(str(abs(Fr(int(t[3]), u))) for t in rl if t[3])), "| weak or"
-                      " coloured, Y = 0:", int(gl.sum()), "| hidden", row["hidden"], "| singlets",
-                      row["singlets"])
+                print(
+                    name,
+                    src,
+                    d["neutral vectors"],
+                    row["group"],
+                    "kY",
+                    r["kY"],
+                    u,
+                    "| Y roots",
+                    dict(Counter(str(abs(Fr(int(t[3]), u))) for t in rl if t[3])),
+                    "| weak or coloured, Y = 0:",
+                    int(gl.sum()),
+                    "| hidden",
+                    row["hidden"],
+                    "| singlets",
+                    row["singlets"],
+                )
         print("    three families at (t, l), first equal:", got, flush=True)
     print("models", len(res), "distinct", len(prints))
     with open(out, "w", encoding="utf8", newline="\n") as f:

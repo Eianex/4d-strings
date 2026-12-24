@@ -28,7 +28,10 @@ def main(deep, point, out):
             r["kY"] = float(Fr(r["kY"]).limit_denominator(36))
             if r["D-flat"] == "yes":
                 r["vacuum"] = "root-free set"
-            if g.get("general point") and g["at the least"]["of it with SM charge (8 = gluons and W)"] == 8:
+            if (
+                g.get("general point")
+                and g["at the least"]["of it with SM charge (8 = gluons and W)"] == 8
+            ):
                 c = g["general point"]
                 if r["D-flat"] != "yes" or len(c["fractional without full rank"]) < len(
                     r["fractional without full rank"]
@@ -36,7 +39,9 @@ def main(deep, point, out):
                     r |= {k: c[k] for k in ("ranks", "top", "fractional without full rank")}
                     r["vacuum"] = "general point"
             if "vacuum" not in r:
-                why = "2: " + ("|D|^2 > 0" if g.get("least |D|^2/2", [0])[0] > 1e-9 else "undecided")
+                why = "2: " + (
+                    "|D|^2 > 0" if g.get("least |D|^2/2", [0])[0] > 1e-9 else "undecided"
+                )
             if g.get("at the least") and r.get("vacuum") == "general point":
                 r["stabiliser"] = g["at the least"]
             if why is None and r["fractional without full rank"]:
@@ -55,7 +60,8 @@ def main(deep, point, out):
             print(r["row"], r["model"], round(r["kY"], 3), r.get("vacuum"), "extras", r["extras"],
                   "| fails", why, "| light", f.get("light"), "| tuned", f.get("least tuned"),
                   "| top", r.get("top", {}).get("entries by k"),
-                  [(n, v["miss"], v["1/alpha_st"], v["masses GeV"], v["subsets within 0.5"], v["of"])
+                  [(n, v["miss"], v["1/alpha_st"], v["masses GeV"],
+                    v["subsets within 0.5"], v["of"])
                    for n, v in f.get("tuned", {}).items()][-1:], flush=True)  # fmt: skip
     with open(out, "w", encoding="utf8", newline="\n") as h:
         for r in rows:

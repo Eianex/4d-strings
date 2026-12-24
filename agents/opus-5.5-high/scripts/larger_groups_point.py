@@ -1,8 +1,8 @@
-"""D = 0 with every generator, and what is left unbroken (local-larger-groups, test 2, numerical).
+"""D = 0 with every generator, and what is left unbroken (local-larger-groups, test 2).
 
-`Algebra`: matrices of the whole gauge group on all the matter fields: E_a of the simple roots (string
-coefficients), the other roots by commutators, H = charges. Checked: [E_r, E_-r] = coroot.q for
-every root r, on every field.
+`Algebra`: matrices of the whole gauge group on all the matter fields: E_a of the simple roots
+(string coefficients), the other roots by commutators, H = charges. Checked: [E_r, E_-r] = coroot.q
+for every root r, on every field.
 For each model: either the exact root-free set of larger_groups_deep.py, or the least |D|^2 over
 complex vevs of all the singlets (D of the Cartan with the Fayet-Iliopoulos term, and of all the
 roots neutral under the Standard Model). At that point: |D|^2 of ALL the roots, dimension of the
@@ -95,8 +95,9 @@ def minimum(x, al, idx, starts=6, sgn=1, seed=6600):
 
     rng, out = np.random.default_rng(seed), []
     for _ in range(starts):
-        m = minimize(cost, 2 * rng.normal(size=2 * n), jac=True, method="L-BFGS-B",
-                     options={"maxiter": 30000, "maxfun": 60000, "ftol": 1e-20, "gtol": 1e-12})  # fmt: skip
+        opt = {"maxiter": 30000, "maxfun": 60000, "ftol": 1e-20, "gtol": 1e-12}
+        z0 = 2 * rng.normal(size=2 * n)
+        m = minimize(cost, z0, jac=True, method="L-BFGS-B", options=opt)
         out.append((float(m.fun), m.x[:n] + 1j * m.x[n:]))
     return sorted(out, key=lambda t: t[0])
 

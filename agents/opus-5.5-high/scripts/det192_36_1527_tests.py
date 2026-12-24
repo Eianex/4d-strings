@@ -96,7 +96,8 @@ def first(name, top=6):
             if len(r):
                 pairs.add(h)
         print(name, "order", k + 3, "neutral", n, "allowed by all rules", ok,
-              "| (Q, u, H_u) weight states that couple", len(pairs), "of", len(heads), "| Q", len({h[0] for h in pairs}),
+              "| (Q, u, H_u) weight states that couple", len(pairs), "of", len(heads),
+              "| Q", len({h[0] for h in pairs}),
               "u", len({h[1] for h in pairs}), "H_u", len({h[2] for h in pairs}), flush=True)
 
 

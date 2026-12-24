@@ -2319,7 +2319,7 @@ Informe: [`z6i-class.md`](../agents/opus-5.5-high/reports/z6i-class.md).
 
 * **La lista (R6320).** 36 clases de forma 6A en N(E₆⁴), cuatro con un intercambio. Se reproducen los 24 modelos de R1442 en esa red. Los 4 de N(D₁₀E₇²) no se han recalculado.
 * **La reducción (R6321).** Un elemento de Coxeter de un A₂ equivale a un desplazamiento ρ/3. Cada giro es el intercambio puro por un desplazamiento. D₁ = 3 o 9 en un lenguaje es 1 en el otro. *symbolic, y el motor coincide en 15 de 15 modelos.*
-* **Con un δ extra de orden 2 o 3 (R6324)** no hay tres familias con N = 1. *numerical.* **Los de orden 3 solo tienen el índice y Green–Schwarz: ninguno ha pasado por el motor exacto.** Lo mismo vale para la parte de orden 3 de R6328.
+* **Con un δ extra de orden 2 o 3 (R6324)** no hay tres familias con N = 1. *numerical.* Los de orden 3 llegaron con el índice y Green–Schwarz, sin motor exacto. Al integrar han pasado por él tres de los 27 507, con cero diferencias (`verify_sixa_order3.py`). **Los demás, y toda la parte de orden 3 de R6328, siguen sin esa comprobación.**
 * **Seis familias (R6325).** Un modelo N = 1 con SU(3)₂ × SU(2)₂ × U(1)_Y por separado.
 * **Tres familias, inestable (R6329).** N = 0, dos δ de orden 2, 20 taquiones.
 * **Otros giros derechos (R6327).** Los índices son A + B, 2A, 3A − B y B − A. *numerical en 24 espectros; no está demostrado.*

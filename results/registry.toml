@@ -19249,8 +19249,8 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6322"]
-assumptions = ["order 3: only the lattice index and the Green-Schwarz relation; no model checked with the exact engine"]
-evidence = ["tests/test_e6_three_three_one.py::test_r6320_r6329_sixa_exchange", "agents/opus-5.5-high/scripts/e6_sixa_delta.py", "agents/opus-5.5-high/data/e6_sixa.json", "agents/opus-5.5-high/reports/local-sixa-exchange.md", "notes/e6-transposition-331.md"]
+assumptions = ["order 3: three of the 27507 models checked with the exact engine at the integration; the rest have only the lattice index and the Green-Schwarz relation"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6320_r6329_sixa_exchange", "agents/opus-5.5-high/scripts/e6_sixa_delta.py", "agents/opus-5.5-high/scripts/verify_sixa_order3.py", "agents/opus-5.5-high/data/e6_sixa.json", "agents/opus-5.5-high/reports/local-sixa-exchange.md", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R6325"

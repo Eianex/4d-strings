@@ -86,8 +86,11 @@ def engine(row):
                     c[tuple(np.round(sc.euclid(sc.proj(x))[0], 5) + 0.)] += n
         ref[name] = c
     mine = sc.left_handed(lattice_model(row))
-    for x in sc.unbroken_all(row):                             # gauginos
-        ref["U"][tuple(np.round(x, 5) + 0.)] -= 1
+    keys = list(ref["U"])
+    for x in sc.unbroken_all(row):                             # gauginos: nearest charge, because
+        d = np.abs(np.array(keys) - x).max(1)                  # rounding to 5 digits can split one
+        assert d.min() < 2e-5
+        ref["U"][keys[d.argmin()]] -= 1
     ref["U"] = +ref["U"]
     return {s: sum(abs(ref[s][k] - mine[s][k]) for k in {*ref[s], *mine[s]}) for s in ref}
 

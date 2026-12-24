@@ -34,9 +34,9 @@ Fue el mejor de la búsqueda completa. Para que el protón dure bastante, las pa
 Espectros nuevos de la búsqueda completa, por detrás de 2790 (2, 0) en la clasificación.
 Tienen tres familias y partículas fraccionarias. No se estudiaron sus vacíos porque la clase se dejó al aparecer los modelos con cargas enteras.
 
-@z3delta|z3z6|class|O|C|La misma clase con un desplazamiento extra|6 de 23 redes recorridas; una muestra al 1 %|24 dic|informe sin integrar: local-z3xz6-delta.md; issue #857
-A medias: en una red apareció un espectro con 47 pares extra, menos que ninguno anterior.
-Seis redes están completas. La red 15 se miró al 1 % y ahí salió el de 47. Las redes más grandes, 21 y 17, no se han empezado. Otras 21 redes quedan excluidas sin cálculo porque no contienen fuerzas del nivel necesario.
+@z3delta|z3z6|class|O|C|La misma clase con un desplazamiento extra|6 de 23 redes recorridas; una muestra al 1 %|24 dic|agents/opus-5.5-high/reports/local-z3xz6-delta.md; R6910-R6912
+A medias: en las seis redes completas nada baja de 54 pares extra.
+El desplazamiento extra solo cambia una red por otra de una lista conocida de 46. Seis redes están completas y dan cinco espectros de tres familias, tres de ellos nuevos. En la red 15, mirada al 1 %, asomó uno con 47 pares: es una pista sin comprobar. Las redes más grandes, 21 y 17, no se han empezado.
 
 @z3umbral|z3z6|condition|S|C|Correcciones de la cuerda a las fuerzas en esta clase|0,0680012 · b − 9,8875106 · k|24 dic|agents/opus-5.5-high/reports/local-z3xz6-thresholds.md; R6580-R6585
 Son conocidas y pequeñas: no salvan ningún modelo que no cuadre por sí mismo.

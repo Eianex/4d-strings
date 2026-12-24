@@ -1,13 +1,13 @@
 {
  "date": "2026-12-24",
  "counts": {
-  "vivo": 6,
-  "en reserva": 25,
+  "vivo": 8,
+  "en reserva": 26,
   "resultado": 29,
-  "descartado": 154,
-  "apartado": 394,
-  "abierto": 129,
-  "candidato": 1,
+  "descartado": 153,
+  "apartado": 396,
+  "abierto": 123,
+  "candidato": 2,
   "fuera de alcance": 19
  },
  "nodes": [
@@ -2298,7 +2298,7 @@
    "id": "d28684",
    "parent": "z6i192",
    "type": "model",
-   "state": "abierto",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelo 28:684 (reserva)",
    "cases": "",
@@ -2306,10 +2306,12 @@
    "sources": [
     "agents/opus-5.5-high/reports/local-det192-36-1527.md",
     "agents/opus-5.5-high/reports/local-det192-tests.md",
-    "R6852"
+    "R6852",
+    "agents/opus-5.5-high/reports/local-det192-28-684.md",
+    "R6860-R6864"
    ],
-   "reason": "Tiene top directo y puede ajustar las fuerzas; se está mirando en un punto que conserva SU(5).",
-   "text": "Su espectro está comprobado con dos programas. Tiene más sobrantes que el 36:1527. Falta ver si hay un reparto de campos que lo pase todo; el trabajo no ha terminado."
+   "reason": "En reserva: no se halló un vacío con todos los pares pesados, top directo y Higgs protegido a la vez.",
+   "text": "Su espectro está comprobado con dos programas. Las cargas dejan siempre un término que da masa al Higgs del top, si ese Higgs es uno de los cuatro con acoplo directo. La respuesta es de un programa entero en coma flotante, sin certificado exacto. Queda abierto que el Higgs ligero sea una mezcla de varios. La fuerza SU(5) que conserva es oculta: no toca nuestras partículas."
   },
   {
    "id": "d31773",
@@ -2434,14 +2436,15 @@
    "state": "descartado",
    "certainty": "calculado con código",
    "name": "Redes de rango 12 y 10 con un desplazamiento de orden 2",
-   "cases": "once redes, un desplazamiento cada una",
+   "cases": "once redes; al menos 38 clases vecinas",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: local-rank12-order2.md",
-    "issue #857"
+    "agents/opus-5.5-high/reports/local-rank12-order2.md",
+    "R6490",
+    "R6491"
    ],
-   "reason": "Nunca tres familias: salen 0, 2, 4 u 8. Cálculo completo para un desplazamiento en once redes.",
-   "text": "El rango es el número de fuerzas eléctricas independientes que quedan. Una lectura anterior atribuía a esta clase un modelo de tres familias; ese modelo está en una red vecina de rango 18, no aquí."
+   "reason": "Sin tres familias completas fuera de SU(5) en ninguna de las 38 clases halladas.",
+   "text": "Un desplazamiento de orden 2 aquí no añade nada nuevo: equivale a otro ya contado (demostrado). El rango es el número de fuerzas eléctricas independientes que quedan. Una lectura anterior atribuía a esta clase un modelo de tres familias; ese modelo está en una red vecina de rango 18, no aquí."
   },
   {
    "id": "rango18",
@@ -2453,11 +2456,13 @@
    "cases": "224 lecturas; 15 con solo el Modelo Estándar",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: local-rank12-order2.md",
-    "issue #857"
+    "agents/opus-5.5-high/reports/local-rank12-order2.md",
+    "agents/opus-5.5-high/reports/local-rank12-check.md",
+    "R6492-R6495",
+    "R6830-R6832"
    ],
    "reason": "Aquí sí hay tres familias, y 15 lecturas llegan solo a color, fuerza débil y electromagnetismo.",
-   "text": "Es una muestra. Esas 15 dejan entre 22 y 41 pares de partículas de más y no se ha mirado una de las dos condiciones de equilibrio. Cinco lecturas de un modelo están confirmadas por un segundo programa y dos de ellas tienen acoplo directo para el top. Las fuerzas necesitan elegir las masas de dos tipos de partículas."
+   "text": "Es una muestra. Esas 15 dejan entre 22 y 41 pares de partículas de más y no se ha mirado una de las dos condiciones de equilibrio. Cinco lecturas de un modelo están confirmadas por un segundo programa y dos de ellas tienen acoplo directo para el top, que solo se conserva si se apaga una dirección concreta. Las fuerzas necesitan elegir las masas de dos tipos de partículas."
   },
   {
    "id": "z2z6ii",
@@ -2471,10 +2476,11 @@
    "sources": [
     "agents/opus-5.5-high/reports/local-z6ii-rest.md",
     "agents/opus-5.5-high/reports/local-z6ii-check.md",
-    "issue #857"
+    "agents/opus-5.5-high/reports/local-z6ii-forces.md",
+    "R6920-R6927"
    ],
    "reason": "Tres familias con cargas enteras, pero siempre con un par de partículas raras; ninguno compite con el favorito.",
-   "text": "Los 18 contenidos llevan un par con color, fuerza débil e hipercarga −5/6. Nueve tienen acoplo directo para el top. Se compararon fuerzas y masas y ninguno mejora al contenido 28 de otra rama."
+   "text": "Los 18 contenidos llevan un par con color, fuerza débil e hipercarga −5/6, que no ayuda a las fuerzas. Un segundo programa confirma los 18 espectros. En 15 las fuerzas pueden encajar con masas libres. El más prometedor, el 16 de esta clase, no da un top único: al proteger su Higgs sobra siempre una fuerza, otro par ligero o un grupo oculto. Es una búsqueda, no una prueba."
   },
   {
    "id": "z2c3",
@@ -2694,11 +2700,11 @@
    "cases": "6 de 23 redes recorridas; una muestra al 1 %",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: local-z3xz6-delta.md",
-    "issue #857"
+    "agents/opus-5.5-high/reports/local-z3xz6-delta.md",
+    "R6910-R6912"
    ],
-   "reason": "A medias: en una red apareció un espectro con 47 pares extra, menos que ninguno anterior.",
-   "text": "Seis redes están completas. La red 15 se miró al 1 % y ahí salió el de 47. Las redes más grandes, 21 y 17, no se han empezado. Otras 21 redes quedan excluidas sin cálculo porque no contienen fuerzas del nivel necesario."
+   "reason": "A medias: en las seis redes completas nada baja de 54 pares extra.",
+   "text": "El desplazamiento extra solo cambia una red por otra de una lista conocida de 46. Seis redes están completas y dan cinco espectros de tres familias, tres de ellos nuevos. En la red 15, mirada al 1 %, asomó uno con 47 pares: es una pista sin comprobar. Las redes más grandes, 21 y 17, no se han empezado."
   },
   {
    "id": "z3umbral",
@@ -3153,23 +3159,6 @@
    "text": "Hace falta que fuerzas ocultas se vuelvan intensas y creen una energía que frene ese campo. En el contenido 28 la única fuerza oculta tiene que romperse. En el 47 la carrera entre dos fuerzas pide coeficientes que las reglas no dan, y en el 56 las dos fuerzas acaban comportándose como una."
   },
   {
-   "id": "a2hex",
-   "parent": "a2c",
-   "type": "condition",
-   "state": "descartado",
-   "certainty": "calculado con código",
-   "name": "Hexalidad del protón en los 78 contenidos",
-   "cases": "78 contenidos; órdenes 2, 3 y sus productos: completo",
-   "dates": "24 dic",
-   "sources": [
-    "informe sin integrar: local-hexality.md",
-    "informe sin integrar: a2cubed-51-neutrinos.md",
-    "issue #857"
-   ],
-   "reason": "La única simetría sencilla que lo haría todo no aparece en ningún punto de equilibrio de los 78.",
-   "text": "La hexalidad combina la paridad de materia, de orden 2, con la trialidad bariónica, de orden 3. Prohíbe todas las vías de desintegración del protón y deja masas a los neutrinos. En los contenidos 7, 18, 27 y 32 las dos piezas existen por separado, pero juntas dejan pares extra sin masa. Descartado para la torsión usada y con todos los pares extra pesados."
-  },
-  {
    "id": "a2sim",
    "parent": "a2c",
    "type": "condition",
@@ -3179,7 +3168,8 @@
    "cases": "órdenes 2, 3, 6 y 9",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-51-neutrinos.md",
+    "agents/opus-5.5-high/reports/a2cubed-51-neutrinos.md",
+    "R7078",
     "issue #857"
    ],
    "reason": "Sin un factor 3 en la simetría no hay protección completa del protón. Demostrado para simetrías iguales en las tres familias.",
@@ -3192,18 +3182,38 @@
    "state": "vivo",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "Los 78 contenidos de la primera muestra",
-   "cases": "78 modelos; 71 contenidos distintos; 75 de 77 con punto de equilibrio",
+   "cases": "78 modelos; 71 contenidos distintos; 7 pasan juntos los tres filtros",
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "agents/opus-5.5-high/reports/local-a2cubed-proton.md",
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7102",
     "R6522",
     "R6800-R6805",
     "R6840-R6845"
    ],
    "reason": "Contenido es la lista de partículas de un modelo. Cada uno pasa por tres filtros: fuerzas, top y protón.",
-   "text": "Los contenidos se numeran del 0 al 77. En 34 el Modelo Estándar es una fuerza aparte; en 44 está dentro de un grupo mayor que hay que romper. La tabla de filtros es de hoy, es parcial y se hizo a un lazo, con la torsión de referencia de cada uno."
+   "text": "Los contenidos se numeran del 0 al 77. En 34 el Modelo Estándar es una fuerza aparte; en 44 está dentro de un grupo mayor que hay que romper. Las fuerzas pasan en 50, el top en 43 y la protección del protón en 18. Siete pasan los tres a la vez: 27, 37, 40, 47, 51, 55 y 65. Ninguna pareja de filtros excluye a la otra. Es una tabla a un lazo, con la torsión de referencia de cada uno, y pasarla no significa tener un vacío."
+  },
+  {
+   "id": "c0",
+   "parent": "a2cont",
+   "type": "model",
+   "state": "vivo",
+   "certainty": "calculado con código",
+   "name": "Contenido 0 (modelo 0:2:1)",
+   "cases": "15 pares extra; 1 masa elegida",
+   "dates": "24 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/local-skeptic-3.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R6858",
+    "R7100",
+    "informe sin integrar: local-light-vector.md"
+   ],
+   "reason": "Vivo, pero provisional: las fuerzas encajan si existe una fuerza débil derecha que se rompe cerca de 2·10¹⁰ GeV.",
+   "text": "Es el de menos pares de más de la muestra: 7 d, 5 L, 2 e y 1 u. Sin esa fuerza extra las tres intensidades fallan en 2,73. Son condiciones necesarias a un lazo. No se sabe todavía qué fija esa masa baja, ni si a la vez salen un Higgs ligero protegido, el top y un protón estable. Hay una revisión en curso y su veredicto puede cambiar."
   },
   {
    "id": "c28",
@@ -3221,7 +3231,8 @@
     "R6523",
     "R6720-R6727",
     "R6740-R6745",
-    "R7030-R7035"
+    "R7030-R7035",
+    "R7007"
    ],
    "reason": "EL FAVORITO. Top correcto, cargas enteras y un vacío hasta grado 7. Fallan las masas de las familias y el protón.",
    "text": "Tiene exactamente un acoplo directo para el top, de valor 1,12 veces la intensidad de las fuerzas. Una paridad de materia evita que el protón se desintegre deprisa. Sobran 9 pares d, 8 L, 7 e, un sextete de color y un triplete débil. Las tres fuerzas encajan eligiendo dos masas, así que no es una predicción. Faltan también quién rompe la supersimetría y quién fija el dilatón."
@@ -3252,10 +3263,11 @@
    "state": "abierto",
    "certainty": "calculado con código",
    "name": "Vacío hasta grado 7 con los 27 pares pesados",
-   "cases": "12 sorteos",
+   "cases": "9 de 12 sorteos",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-28-susybreak.md",
+    "agents/opus-5.5-high/reports/a2cubed-28-susybreak.md",
+    "R7007",
     "issue #857"
    ],
    "reason": "El mejor equilibrio conseguido; el protón y las masas de las familias no se han mirado ahí.",
@@ -3309,10 +3321,11 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-28-rsym.md",
-    "informe sin integrar: a2cubed-28-susybreak.md",
+    "agents/opus-5.5-high/reports/a2cubed-28-susybreak.md",
+    "R7002",
     "R6763"
    ],
-   "reason": "Existen y solo dejan el Modelo Estándar, pero varios pares extra se quedan sin masa.",
+   "reason": "Existen y solo dejan el Modelo Estándar, pero se quedan sin masa 9 de los 27 pares o más.",
    "text": "El equilibrio lo garantizan las cargas, no una cancelación. No sirven como mundo: el sextete, el triplete débil y otros pares serían ligeros, y no se han visto."
   },
   {
@@ -3329,7 +3342,7 @@
     "issue #857"
    ],
    "reason": "Hay conjuntos que pasan o rozan once de doce puntos antes de resolver el vacío; al resolverlo se estropea el top.",
-   "text": "Las fuerzas son siempre el punto que falta. Un programa entero cerró una combinación concreta de exigencias: no tiene solución. Otras combinaciones siguen abiertas. Aun con cada masa en su mejor orden las fuerzas se quedan cerca del límite sin entrar. La búsqueda está en marcha."
+   "text": "Las fuerzas son siempre el punto que falta. Un programa entero cerró una combinación concreta de exigencias: no tiene solución. Otras combinaciones siguen abiertas. Aun con cada masa en su mejor orden las fuerzas se quedan cerca del límite sin entrar. El informe de esta parte está aún sin integrar."
   },
   {
    "id": "c28r",
@@ -3357,11 +3370,12 @@
    "cases": "",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-28-susybreak.md",
+    "agents/opus-5.5-high/reports/a2cubed-28-susybreak.md",
+    "R7000-R7006",
     "issue #857"
    ],
    "reason": "En el caso probado la energía baja hasta cero y la supersimetría vuelve: 12 de 12 sorteos.",
-   "text": "La idea era que un término muy pequeño, de muchos campos, dejara una energía residual. Si se prohíben ecuaciones hasta grado 6 y se piden masas a seis campos o menos, siempre aparece una inestabilidad con carga (programa terminado, para órdenes hasta 8). Para grados mayores está abierto."
+   "text": "La idea era que un término muy pequeño, de muchos campos, dejara una energía residual. Si se prohíben ecuaciones hasta grado 6 y se piden masas a seis campos o menos, siempre aparece una inestabilidad con carga (programa terminado, para órdenes hasta 8). A partir de grado 9 está abierto."
   },
   {
    "id": "c28oculto",
@@ -3394,12 +3408,14 @@
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-two-loops.md",
     "agents/opus-5.5-high/reports/local-a2cubed-flat.md",
-    "informe sin integrar: local-units-rerun.md",
+    "agents/opus-5.5-high/reports/local-units-rerun.md",
+    "R6961",
+    "R6963",
     "R6810-R6817",
     "R6695"
    ],
-   "reason": "Encajan a dos lazos eligiendo las masas del sextete y del triplete débil; con masas naturales fallan por 3,0 o más.",
-   "text": "El encaje no es especial: el 13 % de unos contenidos inventados con partículas parecidas también lo consigue. Las masas se habían pasado a GeV con una unidad 2,3 veces menor que la correcta; al repetir la cuenta siguen haciendo falta las mismas dos masas elegidas."
+   "reason": "Encajan a dos lazos eligiendo las masas del sextete y del triplete débil; con masas naturales fallan por 2,99 o más.",
+   "text": "El encaje no es especial: el 13 % de unos contenidos inventados con partículas parecidas también lo consigue. Las masas se habían pasado a GeV con una unidad 2,3 veces menor que la correcta; al repetir la cuenta siguen haciendo falta dos masas elegidas. Con campos encendidos a 0,3 de la escala, el encaje es posible con supercompañeras de hasta 10¹¹ GeV."
   },
   {
    "id": "c51",
@@ -3415,10 +3431,12 @@
     "agents/opus-5.5-high/reports/local-a2cubed-proton.md",
     "informe sin integrar: local-a2cubed-51.md",
     "R6842",
-    "R7070-R7075"
+    "R7070-R7075",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098"
    ],
-   "reason": "EL RIVAL. Una simetría exacta protege al protón del todo; a cambio pide cinco masas elegidas y los neutrinos no salen.",
-   "text": "Su simetría de orden 3 (número bariónico más leptónico menos dos veces la hipercarga) prohíbe a todos los órdenes que el protón se desintegre en un leptón. El top tiene un único acoplo directo, 1,26 veces la intensidad de las fuerzas. Las fuerzas piden bajar los cinco pares d a 10⁸–10¹² GeV. Una primera versión decía que las masas de quarks down y leptones salían completas; se retiró."
+   "reason": "EL RIVAL. Una simetría exacta protege al protón del todo; a cambio pide cinco masas elegidas y los neutrinos están sin decidir.",
+   "text": "Su simetría de orden 3 (número bariónico más leptónico menos dos veces la hipercarga) prohíbe a todos los órdenes que el protón se desintegre en un leptón. El top tiene un único acoplo directo, 1,26 veces la intensidad de las fuerzas. En el conjunto estudiado las fuerzas piden bajar los cinco pares d a 10⁸–10¹² GeV; con todas las masas libres y tripletes de color ligeros bastan tres. Una primera versión decía que las masas de quarks down y leptones salían completas; se retiró."
   },
   {
    "id": "c51v",
@@ -3447,12 +3465,15 @@
    "cases": "3 más múltiplos de 9",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-51-neutrinos.md",
+    "agents/opus-5.5-high/reports/a2cubed-51-neutrinos.md",
+    "R7076",
+    "R7077",
+    "R7081",
     "R7075",
     "issue #857"
    ],
    "reason": "Una anomalía obliga a que sobren tres neutrinos derechos, módulo 9, siempre que se use esta simetría.",
-   "text": "Una anomalía es una inconsistencia cuántica que debe cancelarse. Con tres familias, la simetría de orden 3 solo es coherente si hay ese número de neutrinos. En algunos modelos salen seis del signo contrario, y entonces los neutrinos ligeros no tendrían masa, contra lo medido."
+   "text": "Una anomalía es una inconsistencia cuántica que debe cancelarse. Con tres familias, la simetría de orden 3 solo es coherente si hay ese número de neutrinos. En algunos modelos salen seis del signo contrario, y entonces los neutrinos ligeros no tendrían masa, contra lo medido. En el contenido 51 son tres, y en siete vacíos en equilibrio su masa sale demasiado grande con las estimaciones hechas; no está decidido."
   },
   {
    "id": "c5",
@@ -3466,7 +3487,8 @@
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "informe sin integrar: local-a2cubed-5.md",
-    "informe sin integrar: local-units-rerun.md",
+    "agents/opus-5.5-high/reports/local-units-rerun.md",
+    "R6962",
     "R6803"
    ],
    "reason": "El más ligero de los 78 que encaja las fuerzas; se está mirando si su Higgs se puede proteger.",
@@ -3482,7 +3504,10 @@
    "cases": "24 pares extra; fallo 2,7",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-16-18.md",
+    "agents/opus-5.5-high/reports/a2cubed-16-18.md",
+    "R7090",
+    "R7093-R7095",
+    "R7097",
     "issue #857",
     "R6843",
     "R6801"
@@ -3500,7 +3525,10 @@
    "cases": "23 pares extra",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-16-18.md",
+    "agents/opus-5.5-high/reports/a2cubed-16-18.md",
+    "R7091",
+    "R7092",
+    "R7096",
     "issue #857",
     "R6843"
    ],
@@ -3518,8 +3546,10 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-proton.md",
-    "informe sin integrar: a2cubed-filters.md",
-    "informe sin integrar: local-units-rerun.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098",
+    "agents/opus-5.5-high/reports/local-units-rerun.md",
+    "R6961",
     "R6844",
     "issue #857"
    ],
@@ -3537,8 +3567,10 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
-    "informe sin integrar: local-units-rerun.md",
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/local-units-rerun.md",
+    "R6962",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7101",
     "R6804",
     "R6815"
    ],
@@ -3556,7 +3588,8 @@
    "dates": "24 dic",
    "sources": [
     "informe sin integrar: local-hexality.md",
-    "informe sin integrar: a2cubed-51-neutrinos.md",
+    "agents/opus-5.5-high/reports/a2cubed-51-neutrinos.md",
+    "R7079",
     "issue #857"
    ],
    "reason": "Ninguno de los 78 contenidos la tiene. En 76 lo impiden las cargas y en los otros dos el equilibrio.",
@@ -4964,24 +4997,6 @@
    "text": "Para hacerlo hace falta antes un vacío estable con la energía correcta, que no tenemos."
   },
   {
-   "id": "n0",
-   "parent": "cv",
-   "type": "model",
-   "state": "abierto",
-   "certainty": "calculado con código",
-   "name": "Contenido 0",
-   "cases": "15 pares extra; 93 campos neutros",
-   "dates": "24 dic",
-   "sources": [
-    "informe sin integrar: a2cubed-filters.md",
-    "informe sin integrar: local-hexality.md",
-    "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
-    "R6522"
-   ],
-   "reason": "Las fuerzas solo encajan con un bosón de fuerza extra ligero.",
-   "text": "Partículas de más: 1 u, 7 d, 5 L, 2 e. El Modelo Estándar está dentro de un grupo mayor. El acoplo directo del top vale 0,89 veces la intensidad de las fuerzas. El bottom también es directo. En equilibrio puede conservar la paridad de materia."
-  },
-  {
    "id": "n1",
    "parent": "ct",
    "type": "model",
@@ -4991,7 +5006,8 @@
    "cases": "19 pares extra; 153 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5009,7 +5025,8 @@
    "cases": "18 pares extra; 87 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5027,7 +5044,8 @@
    "cases": "17 pares extra; 114 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5045,7 +5063,8 @@
    "cases": "16 pares extra; 141 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5063,7 +5082,8 @@
    "cases": "18 pares extra; 113 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5081,7 +5101,8 @@
    "cases": "20 pares extra; 128 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5099,7 +5120,8 @@
    "cases": "19 pares extra; 88 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5117,7 +5139,8 @@
    "cases": "21 pares extra; 79 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5135,7 +5158,8 @@
    "cases": "23 pares extra; 116 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5153,7 +5177,8 @@
    "cases": "24 pares extra; 109 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5171,7 +5196,8 @@
    "cases": "22 pares extra; 99 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5189,7 +5215,8 @@
    "cases": "22 pares extra; 171 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5207,7 +5234,8 @@
    "cases": "22 pares extra; 126 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5225,7 +5253,8 @@
    "cases": "23 pares extra; 123 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5243,7 +5272,8 @@
    "cases": "25 pares extra; 109 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5261,7 +5291,8 @@
    "cases": "22 pares extra; 121 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5279,7 +5310,8 @@
    "cases": "24 pares extra; 117 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5297,7 +5329,8 @@
    "cases": "24 pares extra; 122 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5315,7 +5348,8 @@
    "cases": "24 pares extra; 143 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5333,7 +5367,8 @@
    "cases": "24 pares extra; 128 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5351,7 +5386,8 @@
    "cases": "24 pares extra; 110 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5369,7 +5405,8 @@
    "cases": "24 pares extra; 93 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5381,19 +5418,21 @@
    "id": "n26",
    "parent": "c3",
    "type": "model",
-   "state": "abierto",
+   "state": "apartado",
    "certainty": "calculado con código",
    "name": "Contenido 26",
    "cases": "27 pares extra; 110 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
-    "R6522"
+    "R6522",
+    "R7102"
    ],
-   "reason": "Pasa los tres filtros por separado. Pide al menos 2 masas elegidas.",
-   "text": "Partículas de más: 3 Q, 2 u, 7 d, 5 L, 9 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. El acoplo directo del top vale 1,12 veces la intensidad de las fuerzas. El bottom también es directo. En equilibrio puede conservar la paridad de materia y B + L − 2Y. El top y la simetría caben a la vez en las cargas, pero no se halló un equilibrio razonable con las dos."
+   "reason": "Pierde su protector del protón: con todas las fuerzas ocultas en cuenta no se halló equilibrio con la simetría.",
+   "text": "Partículas de más: 3 Q, 2 u, 7 d, 5 L, 9 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. El acoplo directo del top vale 1,12 veces la intensidad de las fuerzas. El bottom también es directo. En equilibrio puede conservar la paridad de materia y B + L − 2Y. Esto último venía de una primera cuenta que miraba solo una parte de las condiciones de equilibrio."
   },
   {
    "id": "n29",
@@ -5405,7 +5444,8 @@
    "cases": "25 pares extra; 109 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5423,7 +5463,8 @@
    "cases": "25 pares extra; 79 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5435,19 +5476,20 @@
    "id": "n31",
    "parent": "c3",
    "type": "model",
-   "state": "abierto",
+   "state": "apartado",
    "certainty": "calculado con código",
    "name": "Contenido 31",
    "cases": "26 pares extra; 142 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
-   "reason": "Pasa los tres filtros por separado. Pide al menos 3 masas elegidas.",
-   "text": "Partículas de más: 1 u, 2 d, 8 L, 14 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. El acoplo directo del top vale 1,12 veces la intensidad de las fuerzas. El bottom también es directo. En equilibrio puede conservar la paridad de materia y B + L − 2Y. Si se conserva la simetría que protege al protón, el top directo desaparece."
+   "reason": "El top directo y la simetría que protege al protón no caben juntos.",
+   "text": "Partículas de más: 1 u, 2 d, 8 L, 14 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. El acoplo directo del top vale 1,12 veces la intensidad de las fuerzas. El bottom también es directo. En equilibrio puede conservar la paridad de materia y B + L − 2Y. El acoplo directo usa partículas que esa simetría deja pesadas."
   },
   {
    "id": "n32",
@@ -5459,7 +5501,8 @@
    "cases": "27 pares extra; 115 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5477,7 +5520,8 @@
    "cases": "26 pares extra; 79 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5495,7 +5539,8 @@
    "cases": "27 pares extra; 130 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5513,7 +5558,8 @@
    "cases": "26 pares extra; 95 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5531,7 +5577,8 @@
    "cases": "26 pares extra; 139 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5549,13 +5596,14 @@
    "cases": "26 pares extra; 123 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
-   "reason": "Pasa los tres filtros por separado. Pide al menos 2 masas elegidas.",
-   "text": "Partículas de más: 1 Q, 2 u, 5 d, 6 L, 12 e. El Modelo Estándar está dentro de un grupo mayor. El acoplo directo del top vale 1,26 veces la intensidad de las fuerzas. El bottom también es directo. En equilibrio puede conservar la paridad de materia, B + L − 2Y, la trialidad bariónica y la trialidad leptónica. El top directo cabe junto con la simetría B + L − 2Y."
+   "reason": "Pasa los tres filtros a la vez, pero en los vacíos buscados sobran pares extra sin masa.",
+   "text": "Partículas de más: 1 Q, 2 u, 5 d, 6 L, 12 e. El Modelo Estándar está dentro de un grupo mayor. El acoplo directo del top vale 1,26 veces la intensidad de las fuerzas. El bottom también es directo. En equilibrio puede conservar la paridad de materia, B + L − 2Y, la trialidad bariónica y la trialidad leptónica. En tres búsquedas quedaron 16, 13 y 2 pares sin masa; en la última, además, el Higgs del top pesa. Su simetría obliga a tener tres neutrinos derechos."
   },
   {
    "id": "n38",
@@ -5567,7 +5615,8 @@
    "cases": "27 pares extra; 89 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5585,7 +5634,8 @@
    "cases": "26 pares extra; 122 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5603,13 +5653,14 @@
    "cases": "26 pares extra; 148 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
-   "reason": "Pasa los tres filtros por separado. Pide al menos 3 masas elegidas.",
-   "text": "Partículas de más: 1 u, 6 d, 11 L, 7 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. El acoplo directo del top vale 1,12 veces la intensidad de las fuerzas. El bottom también es directo. En equilibrio puede conservar la paridad de materia, B + L − 2Y y la trialidad bariónica. El top directo cabe junto con la simetría B + L − 2Y y la trialidad bariónica."
+   "reason": "Pasa los tres filtros a la vez con tres masas elegidas. Falta buscar su vacío.",
+   "text": "Partículas de más: 1 u, 6 d, 11 L, 7 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. El acoplo directo del top vale 1,12 veces la intensidad de las fuerzas. El bottom también es directo. En equilibrio puede conservar la paridad de materia, B + L − 2Y y la trialidad bariónica. Con la trialidad bariónica quedan nueve partículas neutras sin masa."
   },
   {
    "id": "n41",
@@ -5621,7 +5672,8 @@
    "cases": "26 pares extra; 102 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5639,7 +5691,8 @@
    "cases": "27 pares extra; 136 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5657,7 +5710,8 @@
    "cases": "28 pares extra; 106 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5675,7 +5729,8 @@
    "cases": "27 pares extra; 108 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5693,7 +5748,8 @@
    "cases": "25 pares extra; 120 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5711,7 +5767,8 @@
    "cases": "26 pares extra; 137 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5729,13 +5786,16 @@
    "cases": "29 pares extra; 117 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
-    "R6522"
+    "R6522",
+    "R7103",
+    "R7104"
    ],
-   "reason": "Pasa los tres filtros por separado. Pide al menos 2 masas elegidas.",
-   "text": "Partículas de más: 2 Q, 2 u, 5 d, 10 L, 10 e. El Modelo Estándar es una fuerza aparte. El acoplo directo del top vale 1,26 veces la intensidad de las fuerzas. El bottom también es directo. En equilibrio puede conservar la paridad de materia, la trialidad bariónica y la trialidad leptónica. El top directo cabe junto con la trialidad bariónica."
+   "reason": "Pasa los tres filtros a la vez y da masa a las tres familias, pero su equilibrio deja de 15 a 22 pares sin masa.",
+   "text": "Partículas de más: 2 Q, 2 u, 5 d, 10 L, 10 e. El Modelo Estándar es una fuerza aparte. El acoplo directo del top vale 1,26 veces la intensidad de las fuerzas. El bottom también es directo. En equilibrio puede conservar la paridad de materia, la trialidad bariónica y la trialidad leptónica. Sin exigir el equilibrio completo, los quarks y los leptones de las tres familias reciben masa. Al buscar el mínimo de la energía, 10 de 10 sorteos acaban con muchos pares extra ligeros, que no se han visto."
   },
   {
    "id": "n48",
@@ -5747,7 +5807,8 @@
    "cases": "28 pares extra; 120 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5765,7 +5826,8 @@
    "cases": "26 pares extra; 120 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5783,7 +5845,8 @@
    "cases": "28 pares extra; 113 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5801,7 +5864,8 @@
    "cases": "28 pares extra; 98 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5819,7 +5883,8 @@
    "cases": "27 pares extra; 128 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5837,7 +5902,8 @@
    "cases": "27 pares extra; 130 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5855,13 +5921,15 @@
    "cases": "30 pares extra; 118 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
-    "R6522"
+    "R6522",
+    "R7102"
    ],
-   "reason": "Pasa los tres filtros por separado. Pide al menos 2 masas elegidas.",
-   "text": "Partículas de más: 2 Q, 1 u, 5 d, 11 L, 10 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. El acoplo directo del top vale 1,26 veces la intensidad de las fuerzas. El bottom también es directo. En equilibrio puede conservar la paridad de materia y la trialidad bariónica. El top y la simetría caben a la vez en las cargas, pero no se halló un equilibrio razonable con las dos."
+   "reason": "Pasa los tres filtros a la vez con dos masas elegidas. Falta buscar su vacío.",
+   "text": "Partículas de más: 2 Q, 1 u, 5 d, 11 L, 10 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. El acoplo directo del top vale 1,26 veces la intensidad de las fuerzas. El bottom también es directo. En equilibrio puede conservar la paridad de materia y la trialidad bariónica. Su punto de equilibrio con la trialidad bariónica existe, pero hay que encender dos componentes del mismo campo oculto. Quedan nueve partículas neutras sin masa."
   },
   {
    "id": "n56",
@@ -5873,7 +5941,8 @@
    "cases": "28 pares extra; 125 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5891,7 +5960,8 @@
    "cases": "30 pares extra; 114 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5909,7 +5979,8 @@
    "cases": "32 pares extra; 96 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5927,7 +5998,8 @@
    "cases": "35 pares extra; 149 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5945,7 +6017,8 @@
    "cases": "31 pares extra; 146 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5963,7 +6036,8 @@
    "cases": "32 pares extra; 101 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5981,7 +6055,8 @@
    "cases": "31 pares extra; 134 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -5999,7 +6074,8 @@
    "cases": "30 pares extra; 120 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -6017,7 +6093,8 @@
    "cases": "30 pares extra; 143 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -6035,13 +6112,14 @@
    "cases": "36 pares extra; 145 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
-   "reason": "Pasa los tres filtros por separado. Pide al menos 2 masas elegidas.",
-   "text": "Partículas de más: 2 Q, 1 u, 6 d, 15 L, 12 e. El Modelo Estándar está dentro de un grupo mayor. El acoplo directo del top vale 1,12 veces la intensidad de las fuerzas. El bottom también es directo. En equilibrio puede conservar la paridad de materia, la trialidad bariónica y la trialidad leptónica. El top directo cabe junto con la trialidad bariónica."
+   "reason": "Pasa los tres filtros a la vez con dos masas elegidas. Falta buscar su vacío.",
+   "text": "Partículas de más: 2 Q, 1 u, 6 d, 15 L, 12 e. El Modelo Estándar está dentro de un grupo mayor. El acoplo directo del top vale 1,12 veces la intensidad de las fuerzas. El bottom también es directo. En equilibrio puede conservar la paridad de materia, la trialidad bariónica y la trialidad leptónica. Es el que más pares de más tiene de los siete. Quedan nueve partículas neutras sin masa."
   },
   {
    "id": "n67",
@@ -6053,7 +6131,8 @@
    "cases": "32 pares extra; 102 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -6071,7 +6150,8 @@
    "cases": "33 pares extra; 140 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -6089,7 +6169,8 @@
    "cases": "37 pares extra; 122 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -6107,7 +6188,8 @@
    "cases": "41 pares extra; 133 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -6125,7 +6207,8 @@
    "cases": "21 pares extra; 79 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -6143,7 +6226,8 @@
    "cases": "18 pares extra; 87 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -6161,7 +6245,8 @@
    "cases": "27 pares extra; 89 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -6179,7 +6264,8 @@
    "cases": "26 pares extra; 102 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -6197,7 +6283,8 @@
    "cases": "28 pares extra; 98 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -6215,7 +6302,8 @@
    "cases": "26 pares extra; 112 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -6233,7 +6321,8 @@
    "cases": "28 pares extra; 98 campos neutros",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -6251,7 +6340,8 @@
    "cases": "17 contenidos",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -6266,10 +6356,11 @@
    "state": "abierto",
    "certainty": "calculado con código",
    "name": "Solo encajan con un bosón de fuerza ligero",
-   "cases": "4 contenidos",
+   "cases": "3 contenidos",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -6287,7 +6378,8 @@
    "cases": "24 contenidos",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -6305,7 +6397,8 @@
    "cases": "19 contenidos",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
@@ -6323,13 +6416,14 @@
    "cases": "7 contenidos",
    "dates": "24 dic",
    "sources": [
-    "informe sin integrar: a2cubed-filters.md",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7098-R7101",
     "informe sin integrar: local-hexality.md",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
-   "reason": "Fuerzas, top y protón pasan por separado. Falta ver si pueden pasar a la vez.",
-   "text": "Son los mejores después de los que tienen nombre propio. Se ha mirado si el top puede existir conservando la simetría que protege al protón. No tienen vacío calculado."
+   "reason": "Fuerzas, top y protón pasan por separado. Cinco de estos siete también los pasan a la vez.",
+   "text": "Con los contenidos 27 y 51, que tienen ficha propia, son siete los que pasan todo junto. Los otros dos, 26 y 31, caen al pedir el top y la simetría del protón al mismo tiempo. Tensión abierta: un Higgs ligero protegido, masas para las tres familias y masa para todos los pares extra no se han visto nunca juntos. Son búsquedas, no una prueba de que sea imposible."
   },
   {
    "id": "x07068F",
@@ -6353,7 +6447,7 @@
    "id": "x847A0A",
    "parent": "w13",
    "type": "model",
-   "state": "abierto",
+   "state": "vivo",
    "certainty": "calculado con código",
    "name": "Modelo 847A0A",
    "cases": "15 pares extra",
@@ -6365,7 +6459,7 @@
     "R6859",
     "informe sin integrar: local-light-vector.md"
    ],
-   "reason": "Solo encaja las fuerzas con un bosón de fuerza ligero; está en estudio con ese mecanismo.",
+   "reason": "Vivo, pero provisional: las fuerzas solo encajan con un bosón de fuerza ligero, y ese mecanismo está en revisión.",
    "text": "Partículas de más: 5 d, 3 L, 7 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 2 de la lista. Su espectro lo confirma un segundo programa."
   },
   {
@@ -6792,10 +6886,11 @@
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
     "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 1 Q, 7 d, 3 L, 5 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 27 de la lista."
+   "reason": "Tiene ocho simetrías posibles para el protón; al proteger su Higgs sobró siempre una fuerza eléctrica extra.",
+   "text": "Partículas de más: 1 Q, 7 d, 3 L, 5 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 27 de la lista. Son pocos sorteos, no una prueba."
   },
   {
    "id": "xB565D9",
@@ -7014,16 +7109,17 @@
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
     "agents/opus-5.5-high/data/a2cubed_wide.json",
     "R6665",
-    "informe sin integrar: local-protected-two.md"
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7106"
    ],
-   "reason": "Elegido para un examen completo: tiene una simetría que protege al protón y fuerzas posibles. Sin terminar.",
-   "text": "Partículas de más: 1 Q, 1 u, 6 d, 3 L, 5 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 40 de la lista."
+   "reason": "En duda: no se halló equilibrio que rompa todo lo que sobra y conserve una simetría que salve al protón.",
+   "text": "Partículas de más: 1 Q, 1 u, 6 d, 3 L, 5 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 40 de la lista. La búsqueda supone tres familias iguales y permite el término de masa del Higgs; otra clase de simetría no queda excluida."
   },
   {
    "id": "xB8CDD4",
    "parent": "w13",
    "type": "model",
-   "state": "abierto",
+   "state": "candidato",
    "certainty": "calculado con código",
    "name": "Modelo B8CDD4",
    "cases": "17 pares extra",
@@ -7032,10 +7128,12 @@
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
     "agents/opus-5.5-high/data/a2cubed_wide.json",
     "R6665",
-    "informe sin integrar: local-protected-two.md"
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7105",
+    "R7107"
    ],
-   "reason": "Elegido para un examen completo: tiene una simetría que protege al protón y fuerzas posibles. Sin terminar.",
-   "text": "Partículas de más: 2 Q, 1 u, 5 d, 6 L, 3 e. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 41 de la lista."
+   "reason": "El siguiente en examen: 32 simetrías posibles para el protón, top directo y dos masas elegidas. Sin vacío completo.",
+   "text": "Partículas de más: 2 Q, 1 u, 5 d, 6 L, 3 e. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 41 de la lista. Todas sus simetrías obligan a tener justo tres neutrinos derechos. No se halló un conjunto con Higgs ligero protegido, masa para las tres familias y masa para todos los pares a la vez."
   },
   {
    "id": "xE16B8B",
@@ -7270,10 +7368,12 @@
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
     "agents/opus-5.5-high/data/a2cubed_wide.json",
-    "R6665"
+    "R6665",
+    "agents/opus-5.5-high/reports/a2cubed-filters.md",
+    "R7107"
    ],
-   "reason": "Pasa los cinco filtros y la regla de las fuerzas no lo cierra. Por estudiar.",
-   "text": "Partículas de más: 1 Q, 8 d, 5 L, 2 e, 1 octete de color, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 55 de la lista."
+   "reason": "Conserva un Higgs ligero protegido con dos masas elegidas, pero al protón solo lo cuida la paridad de materia.",
+   "text": "Partículas de más: 1 Q, 8 d, 5 L, 2 e, 1 octete de color, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 55 de la lista. No se halló un conjunto con ese Higgs, masa para las tres familias y masa para todos los pares a la vez."
   },
   {
    "id": "x5AFAC9",
@@ -10060,8 +10160,9 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-z6ii-rest.md",
-    "informe sin integrar: local-z6ii-forces.md",
-    "R6650"
+    "agents/opus-5.5-high/reports/local-z6ii-forces.md",
+    "R6650",
+    "R6920-R6927"
    ],
    "reason": "No tiene acoplo directo para el top.",
    "text": "Fuerzas principales: SU(2)₂ × SU(3)₁ × SU(3)₂ × SU(3)₂. Partículas de más: 2 Q, 1 u, 7 d, 8 L, 3 e, 1 pareja rara (color, débil y carga −5/6). Admite supercompañeras a 10¹⁰ GeV, a cambio de elegir muchas masas."
@@ -10077,8 +10178,9 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-z6ii-rest.md",
-    "informe sin integrar: local-z6ii-forces.md",
-    "R6650"
+    "agents/opus-5.5-high/reports/local-z6ii-forces.md",
+    "R6650",
+    "R6920-R6927"
    ],
    "reason": "No tiene acoplo directo para el top.",
    "text": "Fuerzas principales: SU(2)₂ × SU(2)₂ × SU(2)₂ × SU(3)₁ × SU(3)₂. Partículas de más: 1 Q, 2 u, 6 d, 9 L, 6 e, 1 pareja rara (color, débil y carga −5/6)."
@@ -10094,8 +10196,9 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-z6ii-rest.md",
-    "informe sin integrar: local-z6ii-forces.md",
-    "R6650"
+    "agents/opus-5.5-high/reports/local-z6ii-forces.md",
+    "R6650",
+    "R6920-R6927"
    ],
    "reason": "No tiene acoplo directo para el top.",
    "text": "Fuerzas principales: SU(2)₂ × SU(3)₂ × SU(3)₂ × SU(4)₁. Partículas de más: 3 u, 9 d, 10 L, 3 e, 1 pareja rara (color, débil y carga −5/6)."
@@ -10111,8 +10214,9 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-z6ii-rest.md",
-    "informe sin integrar: local-z6ii-forces.md",
-    "R6650"
+    "agents/opus-5.5-high/reports/local-z6ii-forces.md",
+    "R6650",
+    "R6920-R6927"
    ],
    "reason": "No tiene acoplo directo para el top.",
    "text": "Fuerzas principales: SU(3)₂ × SU(3)₂ × SU(3)₂ × SU(4)₁. Partículas de más: 3 Q, 2 u, 11 d, 11 L, 4 e, 1 pareja rara (color, débil y carga −5/6). Admite supercompañeras a 10¹⁰ GeV, a cambio de elegir muchas masas."
@@ -10128,8 +10232,9 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-z6ii-rest.md",
-    "informe sin integrar: local-z6ii-forces.md",
-    "R6650"
+    "agents/opus-5.5-high/reports/local-z6ii-forces.md",
+    "R6650",
+    "R6920-R6927"
    ],
    "reason": "Acoplo directo para el top, pero peor que el favorito en fuerzas y pares de más.",
    "text": "Fuerzas principales: SU(2)₂ × SU(3)₂ × SU(3)₂ × SU(5)₁. Partículas de más: 2 Q, 1 u, 18 d, 10 L, 1 e, 1 pareja rara (color, débil y carga −5/6). Admite supercompañeras a 10¹⁰ GeV, a cambio de elegir muchas masas."
@@ -10145,8 +10250,9 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-z6ii-rest.md",
-    "informe sin integrar: local-z6ii-forces.md",
-    "R6650"
+    "agents/opus-5.5-high/reports/local-z6ii-forces.md",
+    "R6650",
+    "R6920-R6927"
    ],
    "reason": "Acoplo directo para el top, pero peor que el favorito en fuerzas y pares de más.",
    "text": "Fuerzas principales: SU(3)₂ × SU(3)₂ × SU(3)₂ × SU(5)₁. Partículas de más: 3 u, 16 d, 12 L, 3 e, 1 pareja rara (color, débil y carga −5/6)."
@@ -10162,8 +10268,9 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-z6ii-rest.md",
-    "informe sin integrar: local-z6ii-forces.md",
-    "R6650"
+    "agents/opus-5.5-high/reports/local-z6ii-forces.md",
+    "R6650",
+    "R6920-R6927"
    ],
    "reason": "Acoplo directo para el top, pero peor que el favorito en fuerzas y pares de más.",
    "text": "Fuerzas principales: SU(3)₂ × SU(3)₂ × SU(3)₂ × SU(5)₁. Partículas de más: 3 u, 10 d, 18 L, 3 e, 1 pareja rara (color, débil y carga −5/6)."
@@ -10179,8 +10286,9 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-z6ii-rest.md",
-    "informe sin integrar: local-z6ii-forces.md",
-    "R6650"
+    "agents/opus-5.5-high/reports/local-z6ii-forces.md",
+    "R6650",
+    "R6920-R6927"
    ],
    "reason": "Acoplo directo para el top, pero peor que el favorito en fuerzas y pares de más.",
    "text": "Fuerzas principales: SU(2)₂ × SU(3)₂ × SU(4)₂ × SU(5)₁. Partículas de más: 3 Q, 6 d, 22 L, 1 pareja rara (color, débil y carga −5/6)."
@@ -10196,8 +10304,9 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-z6ii-rest.md",
-    "informe sin integrar: local-z6ii-forces.md",
-    "R6650"
+    "agents/opus-5.5-high/reports/local-z6ii-forces.md",
+    "R6650",
+    "R6920-R6927"
    ],
    "reason": "Acoplo directo para el top, pero peor que el favorito en fuerzas y pares de más.",
    "text": "Fuerzas principales: SU(2)₂ × SU(3)₂ × SU(4)₂ × SU(5)₁. Partículas de más: 3 Q, 12 d, 16 L, 1 pareja rara (color, débil y carga −5/6). Admite supercompañeras a 10¹⁰ GeV, a cambio de elegir muchas masas."
@@ -10213,8 +10322,9 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-z6ii-rest.md",
-    "informe sin integrar: local-z6ii-forces.md",
-    "R6650"
+    "agents/opus-5.5-high/reports/local-z6ii-forces.md",
+    "R6650",
+    "R6920-R6927"
    ],
    "reason": "No tiene acoplo directo para el top.",
    "text": "Fuerzas principales: SU(2)₂ × SU(3)₂ × SU(4)₁ × SU(4)₂. Partículas de más: 5 u, 15 d, 7 L, 5 e, 1 pareja rara (color, débil y carga −5/6)."
@@ -10230,8 +10340,9 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-z6ii-rest.md",
-    "informe sin integrar: local-z6ii-forces.md",
-    "R6650"
+    "agents/opus-5.5-high/reports/local-z6ii-forces.md",
+    "R6650",
+    "R6920-R6927"
    ],
    "reason": "Acoplo directo para el top, pero peor que el favorito en fuerzas y pares de más.",
    "text": "Fuerzas principales: SU(2)₂ × SU(2)₂ × SU(4)₂ × SU(5)₁. Partículas de más: 1 Q, 2 u, 12 d, 16 L, 2 e, 1 pareja rara (color, débil y carga −5/6)."
@@ -10247,8 +10358,9 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-z6ii-rest.md",
-    "informe sin integrar: local-z6ii-forces.md",
-    "R6650"
+    "agents/opus-5.5-high/reports/local-z6ii-forces.md",
+    "R6650",
+    "R6920-R6927"
    ],
    "reason": "Acoplo directo para el top, pero peor que el favorito en fuerzas y pares de más.",
    "text": "Fuerzas principales: SU(2)₂ × SU(2)₂ × SU(4)₂ × SU(5)₁. Partículas de más: 1 Q, 2 u, 14 d, 14 L, 2 e, 1 pareja rara (color, débil y carga −5/6)."
@@ -10264,8 +10376,9 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-z6ii-rest.md",
-    "informe sin integrar: local-z6ii-forces.md",
-    "R6650"
+    "agents/opus-5.5-high/reports/local-z6ii-forces.md",
+    "R6650",
+    "R6920-R6927"
    ],
    "reason": "No tiene acoplo directo para el top.",
    "text": "Fuerzas principales: SU(2)₂ × SU(2)₂ × SU(4)₁ × SU(4)₂. Partículas de más: 2 Q, 3 u, 9 d, 13 L, 7 e, 1 pareja rara (color, débil y carga −5/6). Admite supercompañeras a 10¹⁰ GeV, a cambio de elegir muchas masas."
@@ -10281,8 +10394,9 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-z6ii-rest.md",
-    "informe sin integrar: local-z6ii-forces.md",
-    "R6650"
+    "agents/opus-5.5-high/reports/local-z6ii-forces.md",
+    "R6650",
+    "R6920-R6927"
    ],
    "reason": "No tiene acoplo directo para el top.",
    "text": "Fuerzas principales: SU(2)₂ × SU(2)₂ × SU(2)₂ × SU(3)₁ × SU(3)₂. Partículas de más: 1 Q, 2 u, 6 d, 9 L, 6 e, 1 pareja rara (color, débil y carga −5/6). Tiene las mismas fuerzas que el contenido 1, con otra colocación en los sectores."
@@ -10298,8 +10412,9 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-z6ii-rest.md",
-    "informe sin integrar: local-z6ii-forces.md",
-    "R6650"
+    "agents/opus-5.5-high/reports/local-z6ii-forces.md",
+    "R6650",
+    "R6920-R6927"
    ],
    "reason": "No tiene acoplo directo para el top.",
    "text": "Fuerzas principales: SU(2)₂ × SU(3)₁ × SU(3)₂ × SU(3)₂. Partículas de más: 1 Q, 2 u, 8 d, 7 L, 10 e, 1 pareja rara (color, débil y carga −5/6)."
@@ -10315,8 +10430,9 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-z6ii-rest.md",
-    "informe sin integrar: local-z6ii-forces.md",
-    "R6650"
+    "agents/opus-5.5-high/reports/local-z6ii-forces.md",
+    "R6650",
+    "R6920-R6927"
    ],
    "reason": "El mejor de los 18, y cae: la segunda familia pesa demasiado y sus fuerzas piden tres o cuatro masas elegidas.",
    "text": "Fuerzas principales: SU(2)₂ × SU(3)₂ × SU(3)₂ × SU(4)₁. Partículas de más: 1 Q, 4 u, 6 d, 15 L, 10 e, 1 pareja rara (color, débil y carga −5/6). Solo en 1 de 66 conjuntos la segunda familia queda por debajo del 5 % de la primera."
@@ -10332,8 +10448,9 @@
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-z6ii-rest.md",
-    "informe sin integrar: local-z6ii-forces.md",
-    "R6650"
+    "agents/opus-5.5-high/reports/local-z6ii-forces.md",
+    "R6650",
+    "R6920-R6927"
    ],
    "reason": "No tiene acoplo directo para el top.",
    "text": "Fuerzas principales: SU(3)₂ × SU(3)₂ × SU(3)₂ × SU(4)₁. Partículas de más: 3 Q, 2 u, 11 d, 11 L, 4 e, 1 pareja rara (color, débil y carga −5/6). Admite supercompañeras a 10¹⁰ GeV, a cambio de elegir muchas masas. Tiene las mismas fuerzas que el contenido 4, con otra colocación en los sectores."

@@ -132,11 +132,33 @@ def join(words):
     return words[0] if len(words) == 1 else ", ".join(words[:-1]) + " y " + words[-1]
 
 
+VERDICT = {
+    "26": ("A", "Pierde su protector del protón: con todas las fuerzas ocultas en cuenta no se halló equilibrio con la simetría.",
+           "Esto último venía de una primera cuenta que miraba solo una parte de las condiciones de equilibrio. ", "R7102"),
+    "31": ("A", "El top directo y la simetría que protege al protón no caben juntos.",
+           "El acoplo directo usa partículas que esa simetría deja pesadas. ", "R7098"),
+    "37": ("O", "Pasa los tres filtros a la vez, pero en los vacíos buscados sobran pares extra sin masa.",
+           "En tres búsquedas quedaron 16, 13 y 2 pares sin masa; en la última, además, el Higgs del top pesa. "
+           "Su simetría obliga a tener tres neutrinos derechos. ", "R7098"),
+    "40": ("O", "Pasa los tres filtros a la vez con tres masas elegidas. Falta buscar su vacío.",
+           "Con la trialidad bariónica quedan nueve partículas neutras sin masa. ", "R7098"),
+    "47": ("O", "Pasa los tres filtros a la vez y da masa a las tres familias, pero su equilibrio deja de 15 a 22 pares sin masa.",
+           "Sin exigir el equilibrio completo, los quarks y los leptones de las tres familias reciben masa. Al buscar el mínimo de la "
+           "energía, 10 de 10 sorteos acaban con muchos pares extra ligeros, que no se han visto. ", "R7103; R7104"),
+    "55": ("O", "Pasa los tres filtros a la vez con dos masas elegidas. Falta buscar su vacío.",
+           "Su punto de equilibrio con la trialidad bariónica existe, pero hay que encender dos componentes del mismo campo oculto. "
+           "Quedan nueve partículas neutras sin masa. ", "R7098; R7102"),
+    "65": ("O", "Pasa los tres filtros a la vez con dos masas elegidas. Falta buscar su vacío.",
+           "Es el que más pares de más tiene de los siete. Quedan nueve partículas neutras sin masa. ", "R7098"),
+}  # fmt: skip
+
+
 def contents():
     rows = json.loads((SRC / "inputs/a2cubed_contents.json").read_text())
-    own = {"5", "16", "18", "27", "28", "51", "66"}
+    own = {"0", "5", "16", "18", "27", "28", "51", "66"}
     src = [
-        "informe sin integrar: a2cubed-filters.md",
+        REP + "a2cubed-filters.md",
+        "R7098-R7101",
         "informe sin integrar: local-hexality.md",
         REP + "local-a2cubed-rank.md",
         "R6522",
@@ -153,9 +175,10 @@ def contents():
                "Aquí no existe a ese orden. Podría venir de un término mayor, y por eso se apartan sin descartarlos."),
         "cp": ("O", "Fuerzas y top, sin protector del protón", "Pasan las fuerzas y el top; no se conoce una simetría exacta que salve al protón.",
                "Es la misma situación que el contenido 28. El protón dependería de que ciertos términos sean pequeños. Nadie ha buscado su vacío."),
-        "c3": ("O", "Pasan los tres filtros", "Fuerzas, top y protón pasan por separado. Falta ver si pueden pasar a la vez.",
-               "Son los mejores después de los que tienen nombre propio. Se ha mirado si el top puede existir conservando la simetría "
-               "que protege al protón. No tienen vacío calculado."),
+        "c3": ("O", "Pasan los tres filtros", "Fuerzas, top y protón pasan por separado. Cinco de estos siete también los pasan a la vez.",
+               "Con los contenidos 27 y 51, que tienen ficha propia, son siete los que pasan todo junto. Los otros dos, 26 y 31, caen "
+               "al pedir el top y la simetría del protón al mismo tiempo. Tensión abierta: un Higgs ligero protegido, masas para las tres "
+               "familias y masa para todos los pares extra no se han visto nunca juntos. Son búsquedas, no una prueba de que sea imposible."),
     }  # fmt: skip
     out, count = [], Counter()
     for key, c in rows.items():
@@ -216,7 +239,12 @@ def contents():
             text += f"En equilibrio puede conservar {join(flat)}. "
         else:
             text += "No se halló ninguna simetría protectora de orden 2 o 3 que se conserve en equilibrio. "
-        if c["joint"]:
+        refs = src
+        if key in VERDICT:
+            state, reason, extra, ids = VERDICT[key]
+            text += extra
+            refs = [*src, *(i for i in ids.split("; ") if i != "R7098")]
+        elif c["joint"]:
             good = sorted({SYMJ[j[0]] for j in c["joint"] if j[1] and j[2] == "yes"})
             blocked = [j for j in c["joint"] if j[1] and j[2] != "yes"]
             if good:
@@ -236,7 +264,7 @@ def contents():
                 "C",
                 f"Contenido {key}",
                 f"{c['P']} pares extra; {c['singlets']} campos neutros",
-                src,
+                refs,
                 reason,
                 text.strip(),
             )
@@ -250,16 +278,26 @@ def contents():
     return out
 
 
+FILTERED = {
+    "ADE85C047396": ("R7106", "La búsqueda supone tres familias iguales y permite el término de masa del Higgs; otra clase de simetría no queda excluida. "),
+    "B8CDD4279DA2": ("R7105; R7107", "Todas sus simetrías obligan a tener justo tres neutrinos derechos. No se halló un conjunto con Higgs ligero protegido, masa para las tres familias y masa para todos los pares a la vez. "),
+    "2AD64AE1B09D": ("", "Son pocos sorteos, no una prueba. "),
+    "551D40AD725A": ("R7107", "No se halló un conjunto con ese Higgs, masa para las tres familias y masa para todos los pares a la vez. "),
+}  # fmt: skip
+
+
 # ---- the 91 contents of the wide search ------------------------------------------------------------------------------
 
 WIDE = {
     "B5D572C08D8E": ("O", "Puede bastar con una masa elegida; un veredicto anterior en contra se retiró al corregir la unidad de masas.", "R6859"),
     "D6119D648693": ("O", "Puede bastar con una masa elegida; un veredicto anterior en contra se retiró al corregir la unidad de masas.", "R6859"),
     "DEE022226ED3": ("A", "Necesita al menos cinco masas elegidas con cualquier vacío de hasta cuatro campos por masa.", ""),
-    "847A0ABC2637": ("O", "Solo encaja las fuerzas con un bosón de fuerza ligero; está en estudio con ese mecanismo.", "R6859"),
+    "847A0ABC2637": ("V", "Vivo, pero provisional: las fuerzas solo encajan con un bosón de fuerza ligero, y ese mecanismo está en revisión.", "R6859"),
     "116F192282FE": ("O", "Solo encaja las fuerzas con un bosón de fuerza ligero; está en estudio con ese mecanismo.", ""),
-    "ADE85C047396": ("O", "Elegido para un examen completo: tiene una simetría que protege al protón y fuerzas posibles. Sin terminar.", ""),
-    "B8CDD4279DA2": ("O", "Elegido para un examen completo: tiene una simetría que protege al protón y fuerzas posibles. Sin terminar.", ""),
+    "ADE85C047396": ("O", "En duda: no se halló equilibrio que rompa todo lo que sobra y conserve una simetría que salve al protón.", ""),
+    "B8CDD4279DA2": ("K", "El siguiente en examen: 32 simetrías posibles para el protón, top directo y dos masas elegidas. Sin vacío completo.", ""),
+    "2AD64AE1B09D": ("O", "Tiene ocho simetrías posibles para el protón; al proteger su Higgs sobró siempre una fuerza eléctrica extra.", ""),
+    "551D40AD725A": ("O", "Conserva un Higgs ligero protegido con dos masas elegidas, pero al protón solo lo cuida la paridad de materia.", ""),
 }  # fmt: skip
 
 
@@ -296,8 +334,10 @@ def wide():
             state, reason, extra = WIDE[key]
             text += "Su espectro lo confirma un segundo programa. " if extra else ""
             src = [*src, *([extra] if extra else [])]
-            if key in ("ADE85C047396", "B8CDD4279DA2"):
-                src.append("informe sin integrar: local-protected-two.md")
+            if key in FILTERED:
+                ids, more = FILTERED[key]
+                text += more
+                src += [REP + "a2cubed-filters.md", *(i for i in ids.split("; ") if i)]
             elif key in ("847A0ABC2637", "116F192282FE"):
                 src.append("informe sin integrar: local-light-vector.md")
             else:
@@ -460,7 +500,7 @@ def z2z6():
     top = {3, 5, 6, 7, 8, 9, 11, 12, 16}
     high = {0, 3, 4, 5, 9, 13, 17}
     twin = {14: 1, 17: 4}
-    src = [REP + "local-z6ii-rest.md", "informe sin integrar: local-z6ii-forces.md", "R6650"]
+    src = [REP + "local-z6ii-rest.md", REP + "local-z6ii-forces.md", "R6650", "R6920-R6927"]
     for i, m in enumerate(load("z6ii_rest_models.json")):
         if i == 3:
             continue

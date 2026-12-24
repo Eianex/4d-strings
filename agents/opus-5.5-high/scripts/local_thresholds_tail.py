@@ -1,7 +1,7 @@
 """Why the N = 1 family gives Delta/k = -3.254 in R6134 and -3.236 here: the piece above tau_2 = 3.
 
-`fixed` of e6_thresholds_s5c.py replaces it by one exponential fitted at tau_2 = 3, 3.5, 4 and takes the
-neutral trace at tau_2 = 3 for the massless one. Here its recipe is applied to my averages and
+`fixed` of e6_thresholds_s5c.py replaces it by one exponential fitted at tau_2 = 3, 3.5, 4 and takes
+the neutral trace at tau_2 = 3 for the massless one. Here its recipe is applied to my averages and
 compared with their exact integral.
 """
 

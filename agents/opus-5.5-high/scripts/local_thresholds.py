@@ -1,4 +1,5 @@
-"""One-loop gauge thresholds of S5c, own code (check of R6134). Conventions of hep-th/9205070, 9205068:
+"""One-loop gauge thresholds of S5c, own code (check of R6134).
+Conventions of hep-th/9205070 and its errata 9205068:
 
   Delta_a = int_F d^2tau/tau_2 (B_a - b_a),   B_a = 2 str Q_a^2 (1/12 - chi^2) over the whole tower,
   Q_a^2 -> (P.t)^2 - t^2/(4 pi tau_2), t^2 = k_a/2.  With N = 1 only -2 str r0^2 Q_a^2 survives.
@@ -149,8 +150,8 @@ class Frame:
         g, u, hh, hs = eu(np.eye(28)), eu(ib), eu(h)[0], eu(np.array(DELTA) @ ib / 2)[0]
         sign = np.r_[np.ones(24), -np.ones(6)]
         gg = (g * sign) @ g.T
-        assert np.allclose(gg, np.round(gg)) and np.allclose(np.round(np.diag(gg)) % 2, 0) and np.isclose(
-            abs(np.linalg.det(gg)), 1)
+        assert np.allclose(gg, np.round(gg)) and np.allclose(
+            np.round(np.diag(gg)) % 2, 0) and np.isclose(abs(np.linalg.det(gg)), 1)
         assert np.allclose(sig @ sig, np.eye(28)) and np.allclose(sig @ gg @ sig.T, gg)
         assert np.allclose(ib @ sig, ib) and np.allclose(h @ sig, h)
         assert np.allclose(u[:, 24:], 0)
@@ -205,7 +206,8 @@ class Frame:
         self.h, self.d, self.sign = hh, hs, sign
         self.hd, self.h2, self.d2 = (hh * sign) @ hs, (hh * sign) @ hh, hs @ hs
         pi = np.linalg.qr(self.u.T)[0]
-        assert np.allclose(hh[:24] @ pi @ pi.T, hh[:24]) and np.allclose(hs[:24] @ pi @ pi.T, hs[:24])
+        for x in (hh[:24], hs[:24]):
+            assert np.allclose(x @ pi @ pi.T, x)
 
     def x8(self, p):
         """x such that the E8(2) part of a left vector p is (x, x) with x in the standard E8."""
@@ -340,7 +342,8 @@ def forces(fr):
     gi = np.linalg.inv(fr.u @ fr.u.T)
     assert np.allclose(gi, d["gi"], atol=1e-6)
     vec = {}
-    for name, key in (("colour", "colour roots"), ("weak", "weak root"), ("hidden", "hidden roots")):
+    for name, key in (("colour", "colour roots"), ("weak", "weak root"),
+                      ("hidden", "hidden roots")):
         r = np.array(d[key]).reshape(-1, 14)[0] / 6 @ gi @ fr.u
         vec[name] = r / (r @ r)                                        # t = alpha/alpha^2
     q = np.array([x[3] for x in d["fields"]])
@@ -361,7 +364,7 @@ def forces(fr):
 
 
 def spectrum_b(fr, d, t):
-    """2/3 F - 11/3 V + 1/3 S from the stored massless table, all fields (one method apart)."""
+    """b_a + 3 C_2 = sum of Q_a^2 over the stored massless chiral fields (C_2 = 3, 2, 0, 3)."""
     gi = np.linalg.inv(fr.u @ fr.u.T)
     b = sum(x[2] * (np.array(x[3]) / 6 @ gi @ fr.u @ t) ** 2 for x in d["fields, rational point"])
     return b
@@ -384,7 +387,7 @@ def main():
         b2, dl2, _ = integrate(bl, (18, 14, 14, 32), 80.)
         chir = spectrum_b(fr, d, t)
         print(f"{name}: modular error N=1, theta^2, theta^3 {np.array(err)}")
-        print("   b/k", b / k, b.sum() / k, " chiral fields give b + 3 C2 =", chir / k)
+        print("   b/k", b / k, b.sum() / k, " sum of Q^2 / k over the chiral fields =", chir / k)
         print("   Delta/k", dl2 / k, dl2.sum() / k, " mesh change", abs(dl2 - dl).max(),
               " neutral str", grav, flush=True)
         save[name] = {"level": k, "b/k by family": list(b / k), "Delta/k by family": list(dl2 / k),

@@ -2228,3 +2228,173 @@ def test_r6740_r6745_content_28_challenge():
     f = _stored("a2cubed_28_challenge_forces")
     assert abs(f["orders, v = 0.3, no floor"][1] - 11.43) < .01
     assert f["masses with orders"]["v 0.2, m_S 1e9"] is None
+
+
+def test_r6630_r6783_z3xz6_class():
+    """Orbit sizes of the complete scan, and the obstruction in 2790 and in A6 (1, 2)."""
+    d = _stored("z3xz6_search")
+    c = d["classes"]
+    assert c["pairs (h, s) in all orbits"] == 28 * (3**23 + 2 * 3**11)
+    assert (c["A"]["classes"], c["B"]["classes"]) == (10180, 6524)
+    assert c["models"] == 9 * (10180 + 6524) == 150336
+    assert all(" difference 0.0 " in x for x in d["second program"])
+    names = {x["name"] for x in d["models"]}
+    assert "Ac2790t2l0h2y1" in names
+    r = _stored("z3xz6_2790")
+    assert [r["certificate"][k]["with certificate"] for k in "0123"] == [480, 480, 432, 432]
+    for x in r["proton"]:  # largest entry of Q Q Q L by exchange, without the top
+        for k, y in x.items():
+            if k.startswith("H_u"):
+                assert 2 < y["exchange no top"] < 13
+    cone = r["A6-1-2, cone"]
+    assert len({(x["parity"], x["H_u"]) for x in cone}) == 6
+    for x in cone:
+        assert x["impossible"] == (x["want"].startswith("D d;Hu L;E e;up")), x
+
+
+def _force_rows():
+    """Per pair: change of (b_3, b_2, b_Y); data at M_Z as in e6_dot_three_forces.py."""
+    return dict(d=(1, 0, 2 / 3), L=(0, 1, 1), e=(0, 0, 2), u=(1, 0, 8 / 3), Q=(2, 3, 1 / 3),
+                X=(2, 3, 25 / 3), octet=(3, 0, 0), sextet=(5, 0, 4 / 3), triplet=(0, 2, 0))
+
+
+def test_r6800_r6859_ranking_and_force_rule():
+    """The rule (2, 3, -3) from the b coefficients, its least miss, and what a light vector does."""
+    _program()
+    import e6_dot_three_forces as f
+    import numpy as np
+    w, k = np.array([2, 3, -3]), np.array([2, 2, 10 / 3])
+    assert abs(w @ k) < 1e-12
+    score = {n: round(float(w @ np.array(b)), 9) for n, b in _force_rows().items()}
+    assert score == dict(d=0, L=0, e=-6, u=-6, Q=12, X=-12, octet=6, sextet=6, triplet=6)
+    vector = {n: -2 * s for n, s in score.items()}  # a massive vector counts -3 + 1 times its pair
+    assert vector["e"] == vector["u"] == 12 and vector["X"] == 24 and vector["L"] == 0
+    spart = np.array([sum(x[i] for x in f.SPART.values()) for i in range(3)], float)
+    miss = []
+    for scale in (1e3, 1e6, 1e10):  # superpartner scale; everything else at M_s
+        best = np.inf
+        for x in np.arange(4, 25, .05):
+            m = f.ms(x)
+            r = np.array(f.INV) - np.array(f.SM) * np.log(m / f.MZ) / 2 / np.pi \
+                - spart * np.log(m / scale) / 2 / np.pi
+            r = r - k * x  # what the pairs must give; each pair adds a positive amount
+            best = min(best, max(abs(w @ r) / np.abs(w).sum(), *-r))
+        miss.append(best)
+    assert abs(miss[0] - 2.74) < .03 and miss[0] < miss[1] < miss[2] and abs(miss[2] - 5.2) < .05
+    r = _stored("a2cubed_rank")
+    assert [x["model"] for x in r["tests"] if all(x["pass 1-5"])] == ["28:0:0"]
+    assert len(r["tests"]) == 59
+    larger = {x["model"]: x for x in r["larger groups, contents after breaking"]}
+    assert larger["0:2:1"]["P"] == 15 and larger["0:2:1"]["eaten"] == {"e": 1}
+    c, charge = _fields28()  # y.q >= 0 on the 31 vevs forbids mu of the cubic-top H_u for ever
+    v = [tuple(map(int, i.split("."))) for i in
+         _stored("a2cubed_flat_sets")["sets"]["parity_light_higgs_31"]["|v|^2"]]
+    trace = [sum(q[n] for q in charge.values()) for n in range(22)]
+    y = [498, -500, 1, 0, 0, -1, -4, -498, -495, -499, -498, -500, -500, 500, -500, -500, 500, 1,
+         500, 500, -500, -500]
+    low = [sum(a * b for a, b in zip(y, charge[i], strict=True)) for i in v]
+    assert len(low) == 31 and min(low) >= 0
+    assert sum(a * b for a, b in zip(y, trace, strict=True)) == -44064
+
+
+def test_r6660_r6666_wide_search():
+    """Contents of the wide search that pass the filters, and the cases that carry a frame."""
+    from collections import Counter
+    models = _stored("a2cubed_wide")["models"]
+    assert len(models) == 400
+    small = [m for m in models if m["P"] <= 18]
+    good = [m for m in small if all(m["passes [P<=18, F3, F4, F5]"])]
+    assert len(small) == 320 and len(good) == 91 and min(m["P"] for m in good) == 11
+    assert Counter(m["P"] for m in small) == {11: 2, 12: 3, 13: 15, 14: 14, 15: 32, 16: 36, 17: 97,
+                                              18: 121}
+    assert sum(m["force rule leaves it open"] for m in good) == 55
+    six_y = {str(k): s for k, s in {(0, 0, 0, 6): -6, (0, 0, 1, -3): 0, (1, 0, 0, 2): 0,
+                                    (1, 0, 0, -4): -6}.items()}
+    for x in good:  # the stored sums of the force rule
+        for rep, s in six_y.items():
+            assert Fr(x["force sum"].get(rep, s)) == s
+    cases = _stored("a2cubed_lattices")
+    assert len(cases) == 23 and sum(x["frames outside SU(5)"] > 0 for x in cases) == 15
+
+
+def test_r6880_r6884_z6ii_check():
+    """Contents of Z2 x Z6-II agree in the two programs, none has an octet, the SU(2) survives."""
+    rows = _stored("z6ii_rest_models")
+    assert len(rows) == 18 and not any(x["octets by sector"] for x in rows)
+    assert all(x["pairs"]["(1, 0, 1, 5)"] == 1 for x in rows)
+    assert rows[3]["pairs"] == {"(1, 0, 1, 5)": 1, "L": 10, "Q": 2, "d": 11, "e": 7, "u": 3}
+    flat = _stored("z6ii_check_flat")
+    assert flat["content"] == 3 and all(x["flat"] for x in flat["sets"])
+    for x in flat["sets"]:  # 8 roots of the Standard Model and more: never the Standard Model alone
+        assert x.get("hidden roots left", x.get("left", [0, 0])[1] - 8) >= 2
+
+
+def test_r6840_r6845_content_51():
+    """Content 51: exact D = 0, the Z3 that its 39 vevs keep, and the six forbidden operators."""
+    import pathlib
+    _program()
+    import a2cubed_proton_sym as ps
+    import a2cubed_rank_fields as rf
+    import numpy as np
+    data = pathlib.Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+    line = json.loads((data / "a2cubed_proton_vacua.jsonl").read_text().splitlines()[0])
+    assert (line["row"], line["vevs"], line["grade"], line["group kept"]) == (51, 39, "A", [3])
+    assert line["ranks up, down, lepton"] == [2, 3, 3] and line["cubic up"][1:] == [0, 0]
+    order, torsion, _ = ps.rows(data / "a2cubed_check.jsonl")[51]
+    f = rf.load(data / "a2cubed_definitions.json", 51, order, torsion)
+    size = [Fr(x) for x in line["|v|^2"]]
+    charges = [f.mult[i]["high"][h] for i, h in line["set"]]
+    total = [sum(v * int(q[n]) for v, q in zip(size, charges, strict=True)) for n in range(22)]
+    assert min(size) > 0 and total == [-int(x) for x in f.t]  # Fayet-Iliopoulos term included
+    g = ps.Group(f)
+    on = [g.comp.index(tuple(x)) for x in line["set"]]
+    scan = [json.loads(x) for x in (data / "a2cubed_proton_scan.jsonl").read_text().splitlines()]
+    row, = (x for x in scan if x["row"] == 51)
+    kept = [np.array(chi, object) for n, chi, grade in row["kept"] if (n, grade) == (3, "A")]
+    kept = [chi for chi in kept if not (g.co[on] @ chi % 3).any()]
+    assert kept and all(ps.best(g.test([(chi, 3)])) == "A" for chi in kept)
+
+
+def test_r6720_r6727_content_28_vacuum():
+    """Approximate vacuum of 29 vevs: D-flat, solved in 40 draws; its light Higgs and top."""
+    c, charge = _fields28()
+    s = _stored("a2cubed_28_sets")["sets"]["vacuum_degree6_24of25"]
+    ids = [tuple(map(int, i.split("."))) for i in s["vevs"]]
+    v = s["|v|^2 (sum |v|^2 q = -Tr q, one D-flat point)"]
+    assert len(ids) == len(v) == 29 and min(v) > 0
+    for n in range(22):
+        total = sum(q[n] for q in charge.values())
+        assert abs(sum(a * charge[i][n] for a, i in zip(v, ids, strict=True)) + total) < 1e-2
+    stat, = _stored("a2cubed_28_statistics").values()
+    assert stat["draws"] == stat["solved"] == 40 and stat["largest residual"] < 1e-13
+    assert stat["least weight of H_u(121)"] > .999 and stat["with all |v| <= 0.3"] == 10
+    assert abs(stat["up"][0][1] * 2**.5 - 2**(1 / 6)) < .01  # y_t / g
+    assert stat["down"][0][1] / stat["up"][0][1] > .85 and stat["lepton"][0][1] < .005
+    assert stat["QQQL exchange"][0] == [1.8, 6.8, 18.0]
+
+
+def test_r6760_r7035_content_28_proton():
+    """Unit of the vevs, the two proton conditions, and the proven maxima with R symmetries."""
+    import math
+    g_st = 1.12
+    unit = g_st * 2.435e18 / 2  # 1 / sqrt(alpha') from g_st^2 = 4 kappa^2 / alpha'
+    assert 2.6 < unit / 5e17 < 2.8 and 2.2 < unit / (5.27e17 * g_st) < 2.4
+    q = _stored("a2cubed_28_qqql")
+    mass, share = "log10 least m_S: 10, 16, 50, 84, 90 %", "share <= 1e10, 4e10, 2e11"
+    five = {k: x["dimension 5, measured flavour"][mass] for k, x in q.items()}
+    six = {k: x["dimension 6 scalars, measured"][share][2] for k, x in q.items()}
+    assert abs(five["vacuum_degree6_24of25"][2] - 10.33) < .01 and five["S20"][2] < 7
+    assert six["vacuum_degree6_24of25"] < .02 and six["S20"] == 1
+    checks = _stored("a2cubed_28_qqql_checks")["vacuum_degree6_24of25"]
+    assert 70 < 10**checks["mass factor at m_S = 1e+08"][1] < 80
+    # R7032 by hand: Gamma = A^2 W^2 m_p (y1 y2)^2 / (32 pi M^4), lifetime above 2.4e34 years
+    year, m_p, w, run = 3.156e7 / 6.582e-25, .938, .13, 3.2
+    m = (run**2 * w**2 * m_p / 32 / math.pi * 2.4e34 * year)**.25
+    assert 3e15 < m < 1.5e16
+    r = _stored("a2cubed_28_rsym_repair")
+    for k, best in (("d, e, L pairs, F = 0 to degree 7", 14), ("d, e, L pairs, F = 0 ignored", 24)):
+        assert r[k]["best"] == r[k]["bound"] == best
+    count = _stored("a2cubed_28_rsym_discrete")["67 even"]["counts"]
+    assert not any("D-flat | (3, 3, 3)" in k for k in count)
+    s20 = _stored("a2cubed_28_rsym_vacua")["S20"]["draws"][0]
+    assert s20["D relative"] < 1e-14 and max(s20["|v| min, max"]) < .3

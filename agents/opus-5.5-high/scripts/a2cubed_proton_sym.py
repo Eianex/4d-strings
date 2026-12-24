@@ -173,7 +173,7 @@ class Group:
     def __init__(self, f):
         self.f = f
         self.comp = [(m["id"], h) for m in f.mult for h in range(m["hdim"])]
-        self.type = [f.mult[i]["type"] for i, _ in self.comp]
+        self.type = [f.mult[i]["types"][h] for i, h in self.comp]
         lab = [self.vector(f.mult[i]["perp"][h], f.mult[i]) for i, h in self.comp]
         y = [t[3] for t in self.type]
         q0 = lab[next(i for i, t in enumerate(self.type) if t[3] == 1)]

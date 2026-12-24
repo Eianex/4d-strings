@@ -58,7 +58,8 @@ Se recorren todos los caracteres de orden 2 y 3 del grupo exacto de etiquetas (h
 - **Pruebas enteras** (*exact*), en los 14 productos con buenas cargas. En 8 del contenido 7 hay un vector entero y con y·q ≥ 0 en todos los campos invariantes y el signo contrario al término de Fayet–Iliopoulos: D = 0 es imposible.
   En los otros 4 los 37 campos invariantes tienen rango 13 y hacen falta 14. En los 2 del contenido 18 los 23 campos tienen rango 10 y hacen falta 11; además D = 0 apaga uno de ellos (*numerical*) y quedan dos U(1).
 - **Grupo oculto:** no hay ningún caso en que lo que queda sin romper sea solo oculto.
-- Órdenes 4 y 9 que actúan sobre las familias como paridad y trialidad: en curso.
+- **Más allá del orden 6** (*numerical*, los 78). También se recorrieron los caracteres de orden 4 y 9 que actúan sobre las familias como la paridad y la trialidad, pero de otra forma sobre los campos pesados: 5200 millones de orden 9.
+  Se dejaron fuera solo los que ya no admiten D = 0 por sí mismos. Aparecen productos nuevos con buenas cargas solo en el contenido 7: son 8, y en todos D = 0 es imposible (programación lineal, sin prueba entera).
 
 ## Comprobaciones
 
@@ -70,7 +71,7 @@ Se recorren todos los caracteres de orden 2 y 3 del grupo exacto de etiquetas (h
 
 - Vale para la torsión de cada contenido usada en a2cubed-proton, y solo si **todos** los pares extra pueden pesar. Con pares extra sin masa podría haber hexalidad, pero dejaría quarks o leptones extra sin masa.
 - Los órdenes 8, 16, 27… que actúen como orden 6 sobre las familias y de otra forma sobre los campos pesados no se miraron.
-- La tabla de trialidad y demás clases con D = 0 usa solo Cartan: es condición necesaria. No se comprobó aquí que se rompan todas las raíces ocultas.
+- La tabla de trialidad y demás clases con D = 0 usa solo Cartan: es condición necesaria. No se comprobó aquí que se rompan todas las raíces ocultas. a2cubed-filters sí lo hizo después: con todos los generadores ocultos, el 26 pierde B + L − 2Y y en el 55 aguanta una de sus tres trialidades.
 - F = 0 no se ha mirado en ningún caso.
 - Los 91 contenidos de a2cubed-wide no están incluidos. El mismo programa sirve: unos 5 a 25 segundos por contenido.
 

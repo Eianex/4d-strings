@@ -4,7 +4,8 @@
 One draw of the coefficients of W (all terms of 3 to K fields that the rules allow, modulus 0.5 to 1.5, random phases) is fixed. One hidden component per
 multiplet can be on, so the D terms of the hidden roots vanish; F = 0 is asked for ALL invariant components. Start: a D-flat point, relaxed to V = 0.
 Step: along the null directions of the Jacobian, then Newton back to V < 1e-20. Accepted by a cost: triplets below 1e16 GeV, open pairs, one-loop
-forces with the octet (or sextet) and one weak triplet free, top 0.5 or more, the other Yukawas within about half a decade of their values at the string
+forces with the octet (or sextet) and one weak triplet free, top 0.5 or more, every
+extra U(1) broken (gauge boson masses squared within 1e-5 of the largest), the other Yukawas within about half a decade of their values at the string
 scale up to one common factor for down and lepton (tan beta), mu below 1e10 GeV, |v| below 0.3. Masses and Yukawas: all terms with up to KM vevs, another
 draw of coefficients. The last lines use draws that the walk never saw.
 Run: python FILE KEY P NAME K KM SECONDS SEED OUT.json [index among the D-flat characters with top] [Z3 floor for d, u in GeV]
@@ -202,7 +203,10 @@ class Model:
             part["forces"] = min(8, max(0, self.force(m)[0] - 0.3))
             part = {a: min(b, 12) for a, b in part.items()}
             tot += sum(part.values()) / len(cos)
-        return tot + 15 * max(0, np.abs(y[:self.n] + 1j * y[self.n:]).max() - 0.3), part, m, yk
+        size = np.hypot(y[:self.n], y[self.n:])
+        g = np.linalg.eigvalsh((self.a[:, self.on] * size**2) @ self.a[:, self.on].T)
+        part["U(1) left"] = sum(min(3, max(0, -log10(max(z, 1e-99) / g[-1]) - 5)) for z in g)
+        return tot + part["U(1) left"] + 15 * max(0, size.max() - 0.3), part, m, yk
 
 
 def main(key, p, name, k, km, seconds, seed, out, which=0, floor=None):
@@ -221,8 +225,11 @@ def main(key, p, name, k, km, seconds, seed, out, which=0, floor=None):
         tries += 1
         v0 = np.sqrt(m.start) * np.exp(rng.normal(size=m.n) * rng.choice([0, 0.5, 1, 1.5])) * np.exp(2j * np.pi * rng.random(m.n))
         v0 = v0 * (rng.random(m.n) > rng.choice([0, 0.2, 0.4])) + 1e-4 * rng.normal(size=m.n)
-        s = least_squares(lambda z: m.eq(z)[0] * 1e3, np.r_[v0.real, v0.imag], jac=lambda z: m.eq(z)[1] * 1e3, max_nfev=150, xtol=1e-15, ftol=1e-15, gtol=1e-15).x
-        s, V = m.newton(s, 20)
+        try:
+            s = least_squares(lambda z: m.eq(z)[0] * 1e3, np.r_[v0.real, v0.imag], jac=lambda z: m.eq(z)[1] * 1e3, max_nfev=150, xtol=1e-15, ftol=1e-15, gtol=1e-15).x
+            s, V = m.newton(s, 20)
+        except np.linalg.LinAlgError:
+            continue
         size = np.hypot(s[:m.n], s[m.n:])
         if V > 1e-20 or size.max() > 0.7:
             seen["V > 1e-20 or |v| > 0.7"] += 1
@@ -243,8 +250,12 @@ def main(key, p, name, k, km, seconds, seed, out, which=0, floor=None):
     while (t := time.time() - t0) < seconds:
         temp = 0.7 * (1 - t / seconds) ** 2 + 0.02
         size = np.tile(np.hypot(y[:m.n], y[m.n:]) + 1e-3, 2)
-        x, V = m.newton(y + step * (base.T @ (base @ (size * rng.normal(size=2 * m.n)))))
         tried += 1
+        try:
+            x, V = m.newton(y + step * (base.T @ (base @ (size * rng.normal(size=2 * m.n)))))
+        except np.linalg.LinAlgError:
+            step = max(step * 0.9, 1e-3)
+            continue
         if c0 > best[0] + 4:
             y, c0, step = best[1], best[0], 0.05
             base = m.flat(y)

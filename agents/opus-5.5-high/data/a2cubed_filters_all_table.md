@@ -167,5 +167,5 @@
 | 2F04836EE859 | 7d 6L 5e | 96 | miss 2.7 | miss 2.7 | 1.122 | cubic, same Q | - | top |  |
 | 681DC3917E31 (G) | 5e 6L 4d 1Q 1W | 144 | 2; 1e+14 | 3 with light vector; 1e+14 | 1.0 | cubic, other Q | - | top | b |
 | B47E8F2CB63C (G) | 4e 6L 5d 1Q | 101 | 2; 1e+12 | 6; 1e+05 | 1.26 | order 1 | - | - |  |
-| CAE4CEBD2AE1 (G) | 4e 4d 3Q 3W 2L 18 | 98 | 2; 1e+14 | 2; 1e+14 | 1.0 | cubic, other Q | 3 B+L-2Y(12), 1 B+L-2Y(3) | top | b |
+| CAE4CEBD2AE1 (G) | 4e 4d 3Q 3W 2L 18 | 98 | 2; 1e+14 | 2; 1e+14 | 1.0 | cubic, other Q | 4 B+L-2Y(12), 1 B+L-2Y(3) | top | b |
 | FA098D81CCAD | 4e 6d 6L 1Q 1W | 117 | 2; 1e+14 | 6; 1e+08 | 0.891 | order 1 | - | yes |  |

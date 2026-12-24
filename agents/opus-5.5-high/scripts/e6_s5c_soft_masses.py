@@ -107,8 +107,9 @@ def effective(run, k, mu, m2, bterm, gaugino):
         return 2 / 3 * np.log(f) + (np.log(lo) + np.log(s + b)) / 12
 
 
-def mechanism(name, rng, run, big, n=N, top=RANGE[1]):
-    """ln(mass / m) of the leftovers and of the rest."""
+def mechanism(name, rng, run, big, n=N, top=RANGE[1], lam=None):
+    """ln(mass / m) of the leftovers and of the rest. lam: {leftover: complex mass / m} of part 2,
+    added to mu for the untwisted ones and in place of mu for the theta^3 ones."""
     c2 = {"dilaton": np.zeros(n), "moduli": np.ones(n)}.get(name, rng.random(n))
     c, s = np.sqrt(c2), np.sqrt(1 - c2)
     ang, ph = rng.random(n) * math.pi / 2, np.exp(2j * math.pi * rng.random((2, n)))
@@ -120,13 +121,16 @@ def mechanism(name, rng, run, big, n=N, top=RANGE[1]):
     both = 1 - 3 * c2 + abs(mu)**2 + v0
     tree = {"U scalar": both, "theta^3 scalar": 1 - 1.5 * c2 + v0, "U fermion": abs(mu)}
     for k in ("octet 1", "triplet 1"):
-        out[k] = effective(run, k, mu, 1 - 3 * c2 + v0, both / abs(mu), gaugino)
+        m1 = mu + lam[k] if lam else mu
+        two = both - abs(mu)**2 + abs(m1)**2
+        out[k] = effective(run, k, m1, 1 - 3 * c2 + v0, two / abs(m1), gaugino)
 
     def unknown():
         size = np.exp(rng.uniform(math.log(RANGE[0]), math.log(top), n))
         return size, rng.random(n) * BMAX * np.exp(2j * math.pi * rng.random(n))
     for k in ("octet 2", "triplet 2", "(3,2) pair"):
         mu2, b = unknown()
+        mu2 = abs(lam[k]) if lam else mu2
         out[k] = effective(run, k, mu2, 1 - 1.5 * c2 + v0, b, gaugino)
         out["mu " + k] = np.log(mu2)
     rest = {}
@@ -158,11 +162,11 @@ def judge(forces, c):
     return ok, r
 
 
-def draws(forces, run, big, seed=5, names=NAMES, top=RANGE[1]):
+def draws(forces, run, big, seed=5, names=NAMES, top=RANGE[1], lam=None):
     out = {}
     for name in names:
         rng = np.random.default_rng(seed)
-        left, rest, tree = mechanism(name, rng, run, big, top=top)
+        left, rest, tree = mechanism(name, rng, run, big, top=top, lam=lam)
         lv = {k: left[k] for k in EX}
         bad = np.isnan(np.array(list(lv.values()))).any(0)
         badb = bad | np.isnan(np.array(list(rest.values()))).any(0)

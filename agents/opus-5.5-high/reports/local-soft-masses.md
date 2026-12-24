@@ -3,7 +3,18 @@
 Tarea `soft-masses`, opus-5.5-high (Opus 5.6), 24 de diciembre de 2026. Continúa `s5c-joint` (3c518d02), que no está integrado.
 Identificadores propuestos: R6310 a R6319.
 
-## 1. Resultado
+## 0. Resultado de la parte 2 (detalle en §11)
+
+**Veredicto por la regla de §10: indeciso. No he calculado las masas que se pedían, y el punto 3 tiene un problema anterior.**
+
+1. **La amplitud pedida no da la masa.** El término (3,2)·(3,2)‾·s·s̄ solo da masa cero. *Numerical.*
+2. **Corrige la parte 1:** si m₃/₂ viene del condensado oculto, las reglas permiten que los fermiones X reciban masa del orden de m₃/₂, sin
+   supresión por vevs. *Symbolic que está permitido; heuristic el tamaño.* El coeficiente no lo ha calculado nadie.
+3. **Con ese coeficiente en un rango,** el mejor mecanismo (dilatón) pasa del 0,4 al 2 % en el rango central y del 6 al 11 % en el más ancho.
+4. **Con ese condensado, los puntos 1, 2 y 3 no son vacíos.** La masa oculta depende de los vevs y empuja por direcciones que F = D = 0
+   deja libres. *Numerical, con métrica 1 y añadido después de la regla.* Hay que resolver esto antes que las masas.
+
+## 1. Resultado de la parte 1
 
 **Veredicto por la regla escrita antes: indeciso. Mi lectura: el punto 3 cae salvo una casualidad.** Ningún mecanismo da por sí solo
 los tripletes ligeros y el par (3,2) pesado. *Numerical con entradas heuristic.*
@@ -12,7 +23,7 @@ los tripletes ligeros y el par (3,2) pesado. *Numerical con entradas heuristic.*
    octete, otro triplete y el par (3,2), los tres del sector θ³ (los llamo X). *Symbolic.*
 2. **W no les da masa hasta orden 18.** Todo lo demás viene de romper la supersimetría.
 3. **El triplete U sale pesado, no ligero:** de 1,7 a 4,3 veces m₃/₂ en la mediana, según el mecanismo. Es la dirección mala.
-4. **Los fermiones X no reciben masa del potencial de Kähler sin vevs.** Empiezan a orden 2 en los vevs. Lo natural es que el (3,2)
+4. *(Incompleto: ver §0, punto 2.)* **Los fermiones X no reciben masa del potencial de Kähler sin vevs.** Empiezan a orden 2 en los vevs. Lo natural es que el (3,2)
    sea más ligero que m₃/₂, que también es la dirección mala.
 5. **Para pasar hace falta que el fermión (3,2) pese casi m₃/₂ y el del triplete X, muchísimo menos.** En los sorteos que pasan, el
    cociente entre los dos va de 10 a 96 (del 5 al 95 %). Los dos salen del mismo sector y al mismo orden.
@@ -170,7 +181,7 @@ python agents/opus-5.5-high/scripts/e6_s5c_soft_masses.py JOINT.json     # 1 min
 
 `JOINT.json` es `data/e6_s5c_joint.json` de `s5c-joint` (3c518d02). `PYTHONPATH=src:agents/opus-5.5-high/scripts`. Menos de 200 MB previstos; no medido.
 
-**Siguiente paso exacto:** calcular en el punto 3 la amplitud de cuatro puntos del término holomorfo de Kähler (3,2)·(3,2)‾·s·s̄, y la misma del
+**Siguiente paso exacto** *(sustituido por el de §11: esta amplitud no da la masa)***:** calcular en el punto 3 la amplitud de cuatro puntos del término holomorfo de Kähler (3,2)·(3,2)‾·s·s̄, y la misma del
 triplete X, sumadas sobre los 17 vevs. Es la clase de amplitud de `e6_s5c_kahler.py`, con los cambios de imagen en los planos 1 y 3. Hace falta
 también la contribución de los campos 3, 5, 6 y 28. **Con esos números se repite la prueba y deja de haber un rango.** El 95 % de los sorteos
 que pasan tiene el fermión (3,2) por encima de unos 0,3 m₃/₂ y un cociente con el triplete X mayor que 10. Si no se llega ahí, el punto 3 cae casi con seguridad.
@@ -249,3 +260,84 @@ entre 3κ² = 1,4, con un margen de 3 a 4 hacia abajo por cancelaciones.
 * **Indeciso:** lo demás.
 
 Si en el paso 3 el factor resulta prohibido, λ es cero y se usa solo lo calculado de orden |v|².
+
+## 11. Parte 2: resultado
+
+**Notación.** X·X̄ es un par de sobrantes. h es el coeficiente de X·X̄·|s|² en el potencial de Kähler. c es el de 1 + c·X·X̄ en la masa oculta
+m_h, y k el mismo factor en los demás términos de W. λ es la masa del fermión dividida entre m₃/₂.
+
+**El cero sin vevs, por segunda vía.** Conté los modos cero de ∂X en el plano 1. Con solo los dos campos de giro del par hay 0 y 0, así que la
+amplitud es nula. Al añadir s y s̄ hay 1 y 1, y deja de serlo por esta razón. Coincide con el argumento de simetría de la parte 1. *Symbolic.*
+
+**Qué da masa.** Derivé con números la masa del fermión en supergravedad. Coincide con las fórmulas con un error menor que 10⁻⁶:
+
+| caso | λ |
+|---|---|
+| solo h, W constante | 0 |
+| masa oculta con c | c/3 |
+| masa oculta con c y h | (c − h)/3 |
+| lo mismo, con s fijado por un campo apagado | c/3 + h·s² − k·(1/3 + s²) |
+
+**Qué permiten las reglas.** La masa oculta aparece a orden 3 en los vevs, en dos términos: s₈s₂₁s₂₆ y s₈s₂₂s₂₅. Los cinco pares de sobrantes caben en
+esos mismos términos, sin vevs de más. El recuento de modos cero del plano 1 tampoco los prohíbe. *Symbolic: permitido, no calculado.*
+
+**Los campos apagados** 3, 5, 6 y 28, por unidad de k y sumando los términos en valor absoluto, o sea como cota:
+
+* Con dilatón, sin la masa oculta: entre 0,02 y 0,2. Es un rango porque el punto guardado no cumple F = 0 exactamente.
+* Con el empuje de la masa oculta: unos 3. Tampoco lleva supresión, y puede pasarse del rango central.
+
+**Prueba de fuerzas.** Porcentaje de sorteos que pasa. El intervalo recorre los tres sorteos de los pares y dos semillas:
+
+| mecanismo | λ de 0,3 a 3: A / B | λ de 0,1 a 3: A / B | λ de 0,3 a 10: A / B |
+|---|---|---|---|
+| dilatón | 0,4–0,9 / 1,1–2,0 | 1,4–2,7 / 3,0–4,8 | 6,3–8,5 / 8,5–11 |
+| módulos, puro | 0 / 0 | 0 / 0 | 0,5–0,9 / 0 |
+| mezcla | 0,2–0,4 / 0,5–1,0 | 0,9–1,7 / 1,8–2,8 | 3,5–4,6 / 4,6–5,8 |
+| condensado | 0,05–0,14 / 0–0,01 | 0,3–0,6 / 0,02–0,04 | 1,0–2,0 / 0,03–0,14 |
+| U(1) anómalo | como la mezcla / 0,3–0,5 | como la mezcla / 0,6–0,8 | como la mezcla / 1,2–1,5 |
+
+* No cae: dilatón y mezcla superan el 0,1 %. No sobrevive: ninguno llega al 5 % en los tres rangos. Por eso, **indeciso**.
+* En el rango central, los sorteos que pasan con dilatón tienen el (3,2) entre 1,6 y 3 m₃/₂ y el triplete X cerca de 0,3–1,2 m₃/₂.
+* El rango decide la fracción. No son probabilidades.
+
+**El problema del vacío.** *Añadido después de la regla; no cambia el veredicto.* Como m_h depende de los vevs, W del condensado tiene pendiente en s₈, s₂₁,
+s₂₂, s₂₅ y s₂₆. Los campos apagados y los U(1) absorben parte. Quedan cinco direcciones libres. En ellas, Σ|F|² dividido entre 3 m₃/₂² M_P², que debería ser 1 o menos:
+
+| | punto 1 | punto 2 | punto 3 |
+|---|---:|---:|---:|
+| un solo término en m_h | 281 | 220 | 232 |
+| la mezcla de los dos términos que más lo reduce | 16 | 12 | 172 |
+
+* Esa mezcla mejor exige que los dos términos casi se cancelen.
+* Con F tan grande, la energía no es cero y m_S = m₃/₂ deja de valer. También dejan de valer las fórmulas de masas que uso en la tabla.
+* El número es grande sobre todo porque varios de esos vevs están en 0,01–0,07. Otros vevs lo bajarían; no lo he buscado, porque moverlos queda
+  fuera del encargo.
+* Si m₃/₂ tuviera otro origen, este problema no estaría, y tampoco la masa c/3.
+
+**Puntos 1 y 2.** Tienen los mismos 17 vevs encendidos, así que las reglas y el problema del vacío valen igual. No he repetido en ellos la prueba de fuerzas.
+
+**`s5c-point3`.** Sigue parcial (b75c4597), sin veredicto. Avisa de un posible fallo que subiría δ de 0,50 a 0,85. No he usado su métrica porque la
+amplitud que la necesitaba no da la masa.
+
+**Límites**
+
+* El coeficiente c no está calculado: sería una amplitud de siete puntos. Tampoco si el umbral del grupo oculto depende de X·X̄.
+* La masa escalar B de los U con λ sigue la fórmula de §4 con la nueva μ. Es una hipótesis.
+* Métrica 1 para los vevs en el cálculo del vacío. Los coeficientes de W son los de `s5c-joint`.
+* Comprobado: con el código ampliado, la prueba A del dilatón de la parte 1 sale igual. `ruff check` pasa. Sin pytest, Lean ni GitHub Actions. Memoria no medida.
+
+**Títulos propuestos**
+
+* **R6316** *S5c: a Kahler term X Xbar s sbar alone gives no fermion mass; a factor 1 + c X Xbar in the hidden quark mass gives c m_3/2 / 3* (numerical)
+* **R6317** *S5c, 17-vev support: the selection rules allow every leftover pair in the hidden quark mass at the same order 3 as the mass itself; corrects the "order v^2" of R6312* (symbolic)
+* **R6318** *S5c point 3: with that coefficient between 0.1 and 10 the force test stays undecided; dilaton breaking passes in 0.4 to 11 per cent of the draws* (heuristic)
+* **R6319** *S5c points 1-3: with the hidden condensate as the origin of m_3/2, F along the free directions exceeds the zero-energy bound by at least 12 in |F|^2, so they are not stationary* (numerical, unit metric)
+
+```
+python agents/opus-5.5-high/scripts/e6_s5c_hidden_mass.py JOINT.json     # 10 s
+```
+
+`PYTHONPATH=src:agents/opus-5.5-high/scripts:agents/opus-5.5-high/exotics`.
+
+**Siguiente paso exacto:** buscar vevs con F = D = 0 donde también se anule la pendiente del condensado en las cinco direcciones libres, y
+repetir allí top, pares y fuerzas. Si no existen, m₃/₂ no puede venir de este condensado en S5c con estos 17 vevs.

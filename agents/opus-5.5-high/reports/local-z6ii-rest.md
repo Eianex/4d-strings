@@ -23,6 +23,14 @@
 * En los 14 hay exactamente un par (3,2,−5/6) sin torcer. Ningún octete ni sextete.
 * Falta: muestra de redes vecinas y redacción final.
 
+**Tercera parte (24 de diciembre, en pausa).** Todo *numerical*:
+
+* Motor modular en las 14 entradas: diferencia 0 con el índice en todos los sectores mirados (b = 0..3; los demás son sus imágenes CPT), N = 1, 0 taquiones, 14 vectores neutros, cierre por debajo de 1e-13. Con la torsión equivocada la diferencia va de 246 a 458.
+* Acoplo cúbico Q u H_u: permitido por todas las reglas en 8 entradas (3, 5, 6, 7, 8, 9, 11, 12). En las otras seis (0, 1, 2, 4, 10, 13) ninguna terna es neutra bajo las 14 cargas. Coeficientes sin calcular.
+* Par (3,2,−5/6): en las 14 su carga es F/2, una raíz del cociente N = 4 por x con fase 1/2 bajo η. Si F/2 es raíz, el par es forzoso fuera de SU(5) (argumento a mano: fase 0 da un bosón, fase 1/2 da el par).
+  Pero F/2 **no** es raíz en 733 de 1010 direcciones F probadas (`z6ii_rest_pair.py`). Así que el par no está forzado en toda la clase; falta ver si esos marcos dan familias completas (`z6ii_rest_scan.py` ya lo cuenta).
+* Falta: muestra de redes vecinas con ese recuento, y redacción final.
+
 ---
 
 # Criterio de aceptación, escrito antes de calcular

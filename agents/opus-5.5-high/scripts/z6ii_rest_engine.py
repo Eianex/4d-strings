@@ -40,25 +40,27 @@ def light_s(self):
     w0 = self.C * ph0 / np.sqrt(lat.det)
     nnu = -(self.MU @ lat.G)
     nnu_c = np.mod(nnu, dd)
-    kfl, groups, out = (nnu - nnu_c) // dd, {}, ([], [], [])
+    kfl, groups = (nnu - nnu_c) // dd, {}
     for j in range(len(self.C)):
         groups.setdefault((self.NU[j].tobytes(), nnu_c[j].tobytes()), []).append(j)
-    for js in groups.values():
+    n = len(lat.reps)  # one array per part, filled in place
+    mu, nu = (np.empty((n * len(groups), lat.r), np.int64) for _ in range(2))
+    c = np.empty(n * len(groups), complex)
+    for i, js in enumerate(groups.values()):
         num = (self.NU[js[0]][None] + dd * lat.reps) @ lat.adj
         assert not np.mod(num, lat.det).any()
         y, k = num // lat.det, kfl[js].T
-        out[0].append(y)
-        out[1].append(np.repeat(nnu_c[js[0]][None], len(y), axis=0))
-        out[2].append(np.concatenate([
-            np.exp(2j * np.pi * np.mod(y[a : a + 64] @ k, dd) / dd) @ w0[js]
-            for a in range(0, len(y), 64)]))
-    return fa.LatVec(lat, dd, np.vstack(out[0]), np.vstack(out[1]), np.concatenate(out[2])).canon()
+        mu[i * n : (i + 1) * n], nu[i * n : (i + 1) * n] = y, nnu_c[js[0]]
+        for a in range(0, n, 64):
+            c[i * n + a : i * n + a + 64] = np.exp(
+                2j * np.pi * np.mod(y[a : a + 64] @ k, dd) / dd) @ w0[js]
+    return fa.LatVec(lat, dd, mu, nu, c).canon()
 
 
-def fast_short(q, c, bound, most=3000):
-    """front_a3._short_shifted with arrays: all integer n with (n + c) q (n + c)^T <= bound."""
+def fast_short(q, c, bound, most=1500):
+    """front_a3._short_shifted in blocks of arrays: integer n, (n + c) q (n + c)^T <= bound."""
     n, low = len(q), np.linalg.cholesky(q)
-    out, stack = [], [(n - 1, np.zeros((1, n)), np.zeros(1))]
+    stack = [(n - 1, np.zeros((1, n), np.int8), np.zeros(1))]
     while stack:
         j, x, used = stack.pop()
         rest = (x[:, j + 1 :] + c[j + 1 :]) @ low[j + 1 :, j]
@@ -67,20 +69,43 @@ def fast_short(q, c, bound, most=3000):
         lo = np.ceil(mid - rad).astype(int)
         m = np.maximum(np.floor(mid + rad).astype(int) - lo + 1, 0)
         k = np.repeat(np.arange(len(x)), m)
-        step = np.arange(len(k)) - np.repeat(np.cumsum(m) - m, m)
-        x = x[k]
-        x[:, j] = lo[k] + step
-        used = used[k] + ((x[:, j] + c[j]) * low[j, j] + rest[k]) ** 2
+        new = lo[k] + np.arange(len(k)) - np.repeat(np.cumsum(m) - m, m)
+        assert np.abs(new).max(initial=0) < 127
+        used = used[k] + ((new + c[j]) * low[j, j] + rest[k]) ** 2
         ok = used <= bound + 1e-9
-        x, used = x[ok], used[ok]
+        x, used = x[k[ok]], used[ok]
+        x[:, j] = new[ok]
         if j == 0:
-            out += [tuple(t) for t in x.astype(int).tolist()]
+            yield x.astype(np.int64)
             continue
-        stack += [(j - 1, x[i : i + most], used[i : i + most]) for i in range(0, len(x), most)]
-    return out
+        stack += [(j - 1, x[i : i + most].copy(), used[i : i + most].copy())
+                  for i in range(0, len(x), most)]
 
 
-fa.LatVec.S, fa._short_shifted = light_s, fast_short
+def coset_vectors(self, lat, D, dz, m0, cutL, cutR):
+    """front_a3.Orbifold._coset_vectors with arrays and no cache; vectors without a key (never
+    used by the caller) are left out. Exact: int64, the final numerators are far below 2^63."""
+    det = lat.det
+    Q = D * det
+    bound = float(2 * (cutL + cutR)) + 1e-9
+    ldl = int(sp.ilcm(*[sp.Rational(x).q for x in lat.GL]))
+    gl, gr = (np.array((g * ldl).tolist(), dtype=np.int64) for g in (lat.GL, lat.GR))
+    mch = np.array((lat.basis * (self.gram_l - self.gram_r) * self.I.basis.T).tolist(), np.int64)
+    cpd = (np.asarray(m0) @ lat.G) @ lat.dual_u_inv
+    den = 2 * ldl * Q * Q
+    assert 64 * den * (cutL + cutR + 1) < 2**63
+    top = [math.floor(cut * den) for cut in (cutL, cutR)]
+    for n in fast_short(lat.dual_maj, cpd / D, bound):
+        y = (n * D + cpd) @ lat.dual_u @ lat.adj
+        pl, pr = (((y @ g) * y).sum(1) for g in (gl, gr))
+        ok = (pl <= top[0]) & (pr <= top[1]) & (y % det == 0).all(1)
+        y, pl, pr = y[ok], pl[ok], pr[ok]
+        for key, yy, a, b, ch in zip((y // det % D).tolist(), y.tolist(), pl.tolist(), pr.tolist(),
+                                     (y @ mch).tolist(), strict=True):
+            yield tuple(key), yy, Fr(a, den), Fr(b, den), tuple(Fr(t, Q) for t in ch)
+
+
+fa.LatVec.S, fa.Orbifold._coset_vectors = light_s, coset_vectors
 
 
 class Model:

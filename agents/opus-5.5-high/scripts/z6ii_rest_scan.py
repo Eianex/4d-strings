@@ -166,6 +166,7 @@ def study(m, fv):
 def main(case, count, seed, log, *more):
     sp, rng, t0 = sc.space(case), np.random.default_rng(int(seed)), time.time()
     stat, fam, qnet = Counter(), {True: Counter(), False: Counter()}, Counter()
+    pair, last = Counter(), None  # models outside SU(5) by (F/2 is a root of the quotient by x, n)
     for lat, delta, d, h, k, fv in models(sp, rng, "delta" in more, stat):
         if stat["models"] >= int(count):
             break
@@ -181,11 +182,19 @@ def main(case, count, seed, log, *more):
         if not res:
             stat["no frame left"] += 1
             continue
-        got = set()
+        got, seen = set(), set()
+        if last is not d:
+            last, roots = d, twisted_roots(zr.Model(case, d, np.zeros(24), 0, delta))[0]
         for free, w, f in res:
             qnet[free, abs(w[0])] += 1
             key = free, abs(w[0])
-            if len(set(w)) > 1 or key in got:
+            if len(set(w)) > 1:
+                continue
+            tag = bool((np.abs(roots - f[3] / 2).max(1) < 1e-5).any()), int(abs(w[0]))
+            if free and tag not in seen and sc.is_exact(sc.reading(q, n, f))[1]:
+                seen.add(tag)
+                pair[tag] += 1
+            if key in got:
                 continue
             if not sc.is_exact(sc.reading(q, n, f))[1]:
                 continue
@@ -209,6 +218,7 @@ def main(case, count, seed, log, *more):
         if stat["models"] % 2000 == 0:
             show(stat, fam, qnet, t0)
     show(stat, fam, qnet, t0)
+    print("outside SU(5), (F/2 root, complete families):", dict(sorted(pair.items())))
 
 
 def show(stat, fam, qnet, t0):

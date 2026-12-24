@@ -35,3 +35,11 @@ Los pares que se comen los vectores rotos con carga del Modelo Estándar se desc
 **Predicciones a ciegas.** (1) T1 excluye menos del 10 %. (2) La matriz up es lo que falta con más frecuencia. (3) Al menos un contenido llega a M = 0.
 
 **Depende de** `mu-nogo` @ 3b198d24, que `mu-nogo-check` está probando. T1 y T2 no usan su teorema, solo la definición de X; el teorema solo entra al decir que una simetría exacta no basta.
+
+## Enmienda, también antes de calcular (2026-12-25, tras `mu-nogo-check` @ 79ed2d55)
+
+`mu-nogo-check` confirma el teorema y encuentra una segunda puerta: un **hueco**. Los productos de vevs no llegan a la carga de μ aunque ninguna simetría ni ningún vector lo prohíba (ejemplo: vevs de carga 10 y 15, μ pide 5). Cambia tres cosas:
+
+- **«Imposible» se dice solo si fallan las dos puertas.** T0 vale para las dos. Si T1 se cierra, el veredicto es «sin vector; hueco abierto», no «imposible».
+- **T2 busca las dos por separado.** *Vector*: como arriba. *Hueco*: conjuntos con M = 0 (o el menor M) donde ningún producto con cargas, torsión y mᵢ ≥ 0 da H_u L para ningún L, aunque −carga(μ) esté en el cono de los vevs. En la tabla van en columnas distintas.
+- **La regla de profundidades lleva tres correcciones** (par (3,2,5/6) con +3; pares comidos con el signo contrario; H_d mezclado con profundidad efectiva). Mis pruebas no la usan: trabajan con las matrices. La compruebo aparte, primero en un conjunto publicado del 51 y luego en uno con pares comidos.

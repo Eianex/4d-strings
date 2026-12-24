@@ -283,9 +283,11 @@ class Lattice:
 
 
 def unbroken(lat, h):
-    """Charges (orthonormal) of the massless gauge bosons."""
+    """Charges (orthonormal, not 0) of the massless gauge bosons. With det I' = 192 there are also
+    neutral ones outside the Cartan part of I: the rank of the group is larger than 14."""
     ph = phase(lat.qx, h)
     ok = np.where(lat.fixed, np.abs(ph - np.round(ph)), np.abs(2 * ph - np.round(2 * ph)) / 2) < EPS
+    ok &= np.abs(lat.x).max(1) > EPS
     return np.unique(np.round(lat.x[ok], 7), axis=0)
 
 

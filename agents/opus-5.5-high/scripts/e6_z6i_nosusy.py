@@ -244,8 +244,8 @@ def main(case, log, step, only=()):
                     fam[int(k)] += 1
                 for w, x in zip(fr, wc, strict=True):
                     if len(set(x)) == 1 and abs(x[0]) == 3:
-                        _, only = sc.is_exact(sc.reading(q, n, w))
-                        if only:
+                        _, exact = sc.is_exact(sc.reading(q, n, w))
+                        if exact:
                             t = m.tachyons()
                             stat["exact 3"] += 1
                             stat["exact 3, no tachyon"] += not any(t)

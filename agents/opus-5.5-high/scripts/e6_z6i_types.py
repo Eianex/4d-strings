@@ -1,7 +1,8 @@
 """All the invariant lattices of the Z6-I class with two exchanged E6 blocks (task z6i-class).
 
 An extra shift delta (any order) replaces the invariant lattice I by another even lattice I' of
-rank 14 and det 768 (or 192: larger rank of the gauge group, and at h = 0 no reading outside SU(5)).
+rank 14 and det 768, or 192 if delta is in I* (then the rank of the gauge group is larger than 14).
+A second step of that kind gives det 48, not studied here.
 So the whole class is (I', h), and the lattices I' are finitely many.
 
 `closure`   isometry types of the 2-neighbours, and of the neighbours of these, until no new type
@@ -67,15 +68,33 @@ def neighbour(g, c):
     return reduced(b @ g @ b.T)
 
 
-def closure():
-    g = reduced(np.round(sc.space("A").g))
-    key, refl = invariants(g)
-    found, todo = {key: 0}, [(key, g, refl)]
+def overlattices(g):
+    """Gram matrices of I' + Z delta, delta = c / 2 in I'* with delta^2 even (det / 4)."""
+    e = (np.arange(2**14)[:, None] >> np.arange(14)) & 1
+    e = e[1:][~((e[1:] @ g.astype(int)) % 2).any(1)]
+    for c in e:
+        if (c @ g @ c) % 8 == 0:
+            h, _, r = _int_row_reduce(np.vstack([2 * np.eye(14, dtype=int), c]).astype(
+                object).tolist())
+            b = np.array([[int(x) for x in y] for y in h[:r]], float) / 2
+            yield reduced(b @ g @ b.T)
+
+
+def closure(start=None):
+    """({invariants: number}, 2-neighbours, Gram matrices)."""
+    found, todo, grams = {}, [], []
+    for g in start or [reduced(np.round(sc.space("A").g))]:
+        key, refl = invariants(g)
+        if key not in found:
+            found[key] = len(found)
+            todo.append((key, g, refl))
+    print(len(found), "types to start", flush=True)
     e = (np.arange(2**14)[:, None] >> np.arange(14)) & 1
     w = 1 << np.arange(14)
     edges = {}
     while todo:
         key, g, refl = todo.pop(0)
+        grams.append((found[key], g))
         gi = g.astype(int)
         lab = sc.orbits(e.astype(np.int32), lambda x: x @ w, refl, 2)
         cnt = Counter()
@@ -95,7 +114,7 @@ def closure():
                 todo.append((k, new, f))
                 print("new type", found[k], k, flush=True)
         edges[found[key]] = {found[k]: v for k, v in cnt.items()}
-    return found, edges
+    return found, edges, [g for _, g in sorted(grams, key=lambda t: t[0])]
 
 
 def lattice_type(lat):
@@ -115,7 +134,7 @@ def realise(found, tries=20000):
                 todo.append((6, c))
         for p, c in todo:
             lat = sc.Lattice(sp, c, p)
-            if round(lat.det) != 768:
+            if round(lat.det) not in (768, 192):
                 continue
             k = lattice_type(lat)[0]
             assert k in found, ("type outside the closure", k)
@@ -167,7 +186,11 @@ def source(which, types, names):
 def main():
     mode, path = sys.argv[1:3]
     if mode == "closure":
-        found, edges = closure()
+        found, edges, grams = closure()
+        second, more, _ = closure([x for g in grams for x in overlattices(g)])
+        n = len(found)
+        found.update({k: i + n for k, i in second.items()})
+        edges.update({i + n: {j + n: v for j, v in x.items()} for i, x in more.items()})
         real = realise(found)
         with open(path, "w") as f:
             json.dump({"types": [{"type": i, "det": k[0], "norm 4": k[1], "roots": k[2],

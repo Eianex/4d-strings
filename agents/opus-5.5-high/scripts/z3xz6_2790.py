@@ -1,8 +1,14 @@
 """Vacuum tests of model 2790 (2, 0) of z3xz6-search (task z3xz6-2790); also A6-1-2.
 
-`proton`  inside each matter parity: orders of Q Q D, Q L d, D u e, u d d, D d, and the size of
-          Q Q Q L and u u d e from the direct term and from the exchange of colour triplets.
-Run: PYTHONPATH=.:../../../src python FILE proton NAME [K]      NAME = 2790 or A6-1-2
+`proton`       in each matter parity: orders and size of Q Q Q L and u u d e, direct and through
+               the exchange of colour triplets.
+`hidden`       which hidden SU(2) must break; rank of every mass matrix by order.
+`higgs`        integer program with explicit terms: vevs with a light H_u at all orders.
+`cone`         the same at all orders, from the continuous charges only (necessary conditions).
+`blocks`       `cone` for a light H_u that is a mixture.
+`certificate`  exact identity between charges that forbids the light H_u with heavy triplets.
+`data`         writes data/z3xz6_2790.json.
+Run: PYTHONPATH=.:../../../src python FILE MODE NAME ...      NAME = 2790 or A6-1-2
 """
 
 import functools
@@ -11,6 +17,7 @@ import json
 import sys
 import time
 from collections import Counter
+from fractions import Fraction
 
 import numpy as np
 import scipy.sparse as ss
@@ -18,7 +25,7 @@ import z3xz6_check_orders as zo
 import z3xz6_rank as rk
 import z3xz6_vacua as vc
 import z3xz6_yukawas as yk
-from scipy.optimize import Bounds, LinearConstraint, milp
+from scipy.optimize import Bounds, LinearConstraint, linprog, milp
 
 
 @functools.cache
@@ -207,13 +214,13 @@ def hidden(name, k=8):
 
 
 def tables(p, h, km):
-    """Supports of the terms with <= km vevs: masses, up matrix with the H_u number h, and the down
+    """Supports of the terms with <= km vevs: masses, up matrix with the H_u numbers h, and the down
     and lepton matrices with any even H_d (necessary only)."""
     g, mo = p.g, p.mo
     tab = vc.doublet_table(mo, vc.mass_tables(mo, km))
     lep = [g["L-"][a] for a in p.lep]
     yuk = {
-        "up": (g["Q"], g["u"], [g["Hu-"][h]]),
+        "up": (g["Q"], g["u"], [g["Hu-"][a] for a in h]),
         "down": (g["Q"], [g["d"][a] for a in p.dodd], [g["L-"][a] for a in p.hd]),
         "lepton": (lep, g["e"], [g["L+"][a] for a in p.hd]),
     }
@@ -232,15 +239,17 @@ def tables(p, h, km):
     return tab
 
 
-def higgs(name, which=0, h=0, km=3, limit=300, lack="", big=100.0):
+def higgs(name, which=0, h=0, km=3, limit=300, lack="", block=None, big=150.0):
     """Integer program: A even, D = 0, y . q >= 0 on A and y . (H_u + L) >= 1 for every even L, so
     that no power of A gives a mu term to the H_u number h; the matching of every mass matrix and
     of the three Yukawa matrices complete, minus `lack` (type=n;...)."""
     t0, m, h, km = time.time(), load(name), int(h), int(km)
     p = Parity(m, *parities(m)[int(which)], half=(km + 1) // 2)
-    tab = tables(p, h, km)
+    block = block or ([h], p.hd)
+    tab = tables(p, block[0], km)
     need = {t: min(s) for t, (s, _) in tab.items()}
     need["Hu L"] -= 1
+    need["lepton"] = 3
     for x in filter(None, lack.split(";")):
         need[x.split("=")[0]] -= int(x.split("=")[1])
     q = vc.Program(p.mo, [], tab, need)
@@ -251,11 +260,11 @@ def higgs(name, which=0, h=0, km=3, limit=300, lack="", big=100.0):
     for i, f in enumerate(p.ids):
         row = {v + k: a for k, a in enumerate(lab[f])} | {w + k: -a for k, a in enumerate(lab[f])}
         q.add(row | {i: -float(big)}, -float(big), np.inf)
-    for j in p.hd:
-        c = lab[p.g["Hu+"][h]] + lab[p.g["L-"][j]]
+    for i, j in itertools.product(*block):
+        c = lab[p.g["Hu+"][i]] + lab[p.g["L-"][j]]
         row = {v + k: a for k, a in enumerate(c)} | {w + k: -a for k, a in enumerate(c)}
         q.add(row, 0.01, np.inf)
-    print(name, "parity", which, "H_u", h, "vevs <=", km, "need", need, "supports", len(q.sup))
+    print(name, "parity", which, "H_u", block, "vevs <=", km, "need", need, "supports", len(q.sup))
     print("   variables", q.size, "rows", len(q.rows), round(time.time() - t0), "s", flush=True)
     a = ss.lil_matrix((len(q.rows), q.size))
     for r, (row, _, _) in enumerate(q.rows):
@@ -336,6 +345,7 @@ def cone(name, which=0, h=0, want="D d", limit=200, eps=0.02, block=None, big=15
         for r in by.values():
             q.add(dict.fromkeys(r, 1), -np.inf, 1)
         k = len(a) // 2 if t == "D0" else min(len(a), len(b)) - (t == "Hu L")
+        k = min(k, 3) if t in trip else k  # three families
         z = {z for r in by.values() for z in r}
         q.add(dict.fromkeys(z, 1), k, np.inf)
     a = ss.lil_matrix((len(q.rows), q.size))
@@ -379,7 +389,93 @@ def blocks(name, which=0, want="D d", limit=60):
     return out
 
 
+def evaluate(name, which, ids, k=8, v=0.2, draws=200):
+    """A set of neutral fields: order of every mass matrix (<= k vevs) and, with random
+    coefficients and one size v of vev, the light Higgs pair, the Yukawa matrices and Q Q Q L."""
+    m, k = load(name), int(k)
+    x, rec = parities(m)[int(which)]
+    p = Parity(m, x, rec, half=1)
+    p.mo = vc.Monomials(m, (k + 1) // 2, ids)
+    g, mass = p.g, rk.masses(m, ids, k)
+    hu, hd = p.hu, p.hd
+    de, d = [g["D"][a] for a in p.Deven], [g["d"][a] for a in p.deven]
+    odd, lep = [g["d"][a] for a in p.dodd], [g["L-"][a] for a in p.lep]
+    o = {
+        "mu": p.orders(([g["Hu+"][a] for a in hu], [g["L-"][a] for a in hd]), k),
+        "up": p.orders((g["Q"], g["u"], [g["Hu-"][a] for a in hu]), min(k, 5)),
+        "down": p.orders((g["Q"], odd, [g["L-"][a] for a in hd]), min(k, 5)),
+        "QQD": p.orders((g["Q2"], g["Q3-"], de), 5),
+        "QLd": p.orders((g["Q"], lep, d), 5),
+        "Dd": p.orders((de, d), k),
+    }
+    rng, val = np.random.default_rng(5), {}
+    for _ in range(draws):
+        z = {a: sample(rng, b, v) for a, b in o.items()}
+        a, s, b = np.linalg.svd(z["mu"])
+        y = np.tensordot(z["up"], a[:, -1].conj(), 1)
+        u, sv, _ = np.linalg.svd(y)
+        val.setdefault("mu masses", []).append(s)
+        val.setdefault("up", []).append(sv)
+        w = np.linalg.svd(np.tensordot(z["down"], b[-1].conj(), 1))[1]
+        val.setdefault("down", []).append(w)
+        if np.linalg.matrix_rank(z["Dd"], tol=1e-14) == len(de):
+            e = np.einsum("ija,da,kld->kijl", z["QQD"], np.linalg.inv(z["Dd"]), z["QLd"])
+            u = u[:, ::-1].conj()
+            e = np.abs(np.einsum("kijl,ka,ib,jc->abcl", e, u, u, u))[:2, :2, :2]
+            val.setdefault("QQQL no top", []).append(e.max())
+    return {
+        "A": list(ids),
+        "mass orders": {t: r["order"] or f"rank {r['rank by order'][k]}" for t, r in mass.items()},
+        "needed": {t: r["needed"] for t, r in mass.items()},
+        "mu orders": o["mu"].tolist(),
+        "v": v,
+    } | {a: np.round(np.median(b, 0), 7).tolist() for a, b in val.items()}
+
+
+def certificate(name="2790", which=0):
+    """For each H_u and each complete matching of the triplets allowed by the parity: exact
+    a_i, c_j >= 0 with sum a_i (D_i + d_i) = sum c_j (H_u + L_j), sum c = 1, in all the continuous
+    charges. It proves that y . (D + d) <= 0 on the matching contradicts y . (H_u + L_j) > 0."""
+    m = load(name)
+    p = Parity(m, *parities(m)[int(which)], half=1)
+    g, q, out = p.g, p.mo.lab.free, {}
+    al = [p.deven if i in p.Deven else p.dodd for i in range(len(g["D"]))]
+    match = [s for s in itertools.product(*al) if len(set(s)) == len(s)]
+    n, k = len(g["D"]), len(p.hd)
+    for h in p.hu:
+        good, ex = 0, None
+        for s in match:
+            a = [q[g["D"][i]] + q[g["d"][j]] for i, j in enumerate(s)]
+            a = np.array(a + [-(q[g["Hu+"][h]] + q[g["L-"][j]]) for j in p.hd]).T
+            one = np.r_[np.zeros(n), np.ones(k)]
+            r = linprog(np.ones(n + k), A_eq=np.r_[a, [one]], b_eq=np.r_[np.zeros(14), 1])
+            if r.status:
+                continue
+            f = [Fraction(float(v)).limit_denominator(60) for v in r.x]
+            assert min(f) >= 0 and sum(f[n:]) == 1
+            assert not any(sum(int(u) * v for u, v in zip(t, f, strict=True)) for t in a)
+            good += 1
+            ex = ex or {"d of each D": s, "a": list(map(str, f[:n])), "c": list(map(str, f[n:]))}
+        out[h] = {"matchings": len(match), "with certificate": good, "example": ex}
+        print(name, "H_u", h, out[h], flush=True)
+    return out
+
+
+def data():
+    """All the numbers of the report except the integer programs and the sets."""
+    r = {"proton": proton("2790", 4), "hidden": hidden("2790", 8), "certificate": certificate()}
+    r["blocks, D d heavy"] = blocks("2790", 0, "D d")
+    text = json.dumps(r, default=int, separators=(",", ":"))
+    (yk.HERE.parent / "data" / "z3xz6_2790.json").write_text(text + "\n", encoding="utf8")
+
+
 if __name__ == "__main__":
-    {"proton": proton, "hidden": hidden, "higgs": show_higgs, "cone": cone, "blocks": blocks}[
-        sys.argv[1]
-    ](*sys.argv[2:])
+    {
+        "proton": proton,
+        "hidden": hidden,
+        "higgs": show_higgs,
+        "cone": cone,
+        "blocks": blocks,
+        "certificate": certificate,
+        "data": data,
+    }[sys.argv[1]](*sys.argv[2:])

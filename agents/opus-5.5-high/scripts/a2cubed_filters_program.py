@@ -181,8 +181,9 @@ def main(key, out, p, seconds, kf=5, km=4, names="", most=99, loose="", ky=2):
         kq = next(q for q in range(p) if sum(val[c.top[k]] == q for k in c.top if c.name[k] == "Q") - sum(val[c.top[k]] == -q % p for k in c.top if c.name[k] == "Qb") == 3)
         tops = [t for t in v.cubic if (val[c.top[t[0]]], val[c.top[t[1]]], val[c.top[t[2]]]) == (kq, (-h - 4 * kq) % p, (h + 3 * kq) % p)]
         head = [al.TYPE[p, h, el], "net", z, "invariant", len(even)]
-        if (not loose and al.flat_one(c, even) is False) or not tops:
-            print(n, *head, "not flat with one component per multiplet" if tops else "no top", flush=True)
+        one = al.flat_one(c, even)
+        if one is None or (not loose and not one) or not tops:
+            print(n, *head, "no top" if not tops else "a U(1) never breaks" if one is None else "not flat with one component per multiplet", flush=True)
             continue
         bad, sup = v.fterms(even, kf), supports(v, val, p, even, km)
         print(n, *head, "sets forbidden by F = 0", len(bad), "| entries", {o: len(x["sets"]) for o, x in sup.items()}, flush=True)

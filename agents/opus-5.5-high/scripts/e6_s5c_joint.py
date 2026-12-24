@@ -111,6 +111,87 @@ class Vacuum(st.Vacuum):
         return sorted(out, key=lambda y: -y[0])
 
 
+def table():
+    """Orders of Q dbar H_d and L ebar H_d with the light H_d (204) and with the heavy ones."""
+    from e6_v18_family import low
+    out = {}
+    for s, on in st.biggest().items():
+        v, rows = sd.Vevs(sd.T, sd.S[on], 5), {}
+        for name, a, b in (("bottom", sd.ROLE["Q"], 171), ("tau", sd.ROLE["e"], 119)):
+            for x in a:
+                rows[f"{name} {x} {b} 204"] = [low((x, b, 204), on), [
+                    sorted(sd.INV[k] for k in m) for m in v.terms((x, b, 204), 2)
+                    if not sd.vanishes((x, b, 204, *m))]]
+        rows["H_u with 204"] = low((104, 204), on)
+        rows["204 with 47, 83, 85"] = [low((x, 204), on) for x in (47, 83, 85)]
+        rows["up"] = {f"{a} {b}": [[sd.INV[k] for k in m] for m in v.terms((
+            a, b, sd.HU_BAR), 2)] for a in sd.ROLE["Q"] for b in sd.ROLE["u"]}
+        out[f"largest support with field {s}"] = {"vevs": on} | rows
+    return out
+
+
+def conditions(on, w, tol=.02):
+    """F conditions on the moduli that the vevs cannot solve, with the numbers of W. Equations of
+    two terms fix monomial ratios; the others are reduced with them."""
+    import sympy as sp
+    at, eq = {i: k for k, i in enumerate(on)}, {}
+    for mon, c in w:
+        c = complex(*c) * (1.4 if len(mon) == 5 else 1)
+        off = [i for i in mon if i not in at]
+        if len(off) == 1:
+            eq.setdefault(off[0], []).append((c, np.bincount([at[i] for i in mon if i != off[
+                0]], minlength=len(on))))
+    rows = [(t[0][1] - t[1][1], -t[1][0] / t[0][0]) for t in eq.values() if len(t) == 2]
+
+    def broken():
+        n = 0
+        for v in sp.Matrix([list(map(int, r[0])) for r in rows]).T.nullspace():
+            v = v * sp.ilcm(*[x.q for x in v])
+            v = [int(x / sp.igcd(*v)) for x in v]
+            n += abs(np.prod([r[1]**a for r, a in zip(rows, v, strict=True)]) - 1) > tol
+        return n
+    bad = broken()
+    for t in (t for t in eq.values() if len(t) > 2):
+        m, groups = np.array([r[0] for r in rows], float), []
+        for c, e in t:
+            for g in groups:
+                x = np.linalg.lstsq(m.T, d := (e - g[1]).astype(float), rcond=None)[0]
+                if abs(m.T @ x - d).max() < 1e-9:
+                    g[0] += c * np.prod([r[1]**complex(round(2 * y) / 2) for r, y in zip(
+                        rows, x, strict=True)])
+                    g[2] = max(g[2], abs(c))
+                    break
+            else:
+                groups.append([c, e, abs(c)])
+        val = [g for g in groups if abs(g[0]) > tol * g[2]]
+        if len(val) == 1:
+            bad += 1
+        elif len(val) == 2:
+            rows.append((val[0][1] - val[1][1], -val[1][0] / val[0][0]))
+            bad += broken()
+    return int(bad)
+
+
+def filters(args):
+    """All 384 supports: top entries, field Q of the bottom at order 2, conditions left."""
+    from collections import Counter
+    fam, rng = six.Family(args[0]), np.random.default_rng(11)
+    vec = json.loads(six.OUT.read_text())["couplings"]["vectors"]
+    sup, out = json.loads(sd.OUT.read_text())["census"]["supports"], {}
+    for side in ("v1", "v2", "generic"):
+        base = fam.t.free if side == "generic" else fam.plane(np.array(vec[side]))
+        z = (rng.normal(size=len(base)) + 1j * rng.normal(size=len(base))) @ base
+        w = [[m, [v.real, v.imag]] for m, v in six.monomials(fam, .8 * z / np.linalg.norm(z))]
+        n = Counter()
+        for on in sup:
+            s = next(i for i in st.TOPS if i in on)
+            q = [x for i, x in ((10, 132), (3, 198), (11, 128)) if i in on]
+            n[f"s = {s}, bottom with Q {q}, conditions left {conditions(on, w)}"] += 1
+        out[side] = dict(sorted(n.items()))
+    return {"supports": len(sup), "with fields 27 and 40": sum({27, 40} <= set(x) for x in sup),
+            "by side": out}
+
+
 def climb(args):
     fam = six.Family(args[0])
     plane = fam.plane(np.array(json.loads(six.OUT.read_text())["couplings"]["vectors"]["v1"]))
@@ -191,7 +272,7 @@ def pairs(fam, on, x, z, seed, g, cache):
         if len(set(key) - on_x) != 2 or len(key) > 5 or all(i in S for i in key):
             return old(full, kind)
         if key not in cache:
-            o = sorted(key, key=lambda i: f[i].a % 2 == 0)
+            o = sorted(full, key=lambda i: f[i].a % 2 == 0)
             try:
                 if len(key) == 4:
                     v = abs(lt.Four(fam.t, list(key)).value(p)) / 2 / PI
@@ -236,12 +317,13 @@ def ready(fam, gauge, ent, s, z):
             "W": [[m, [v.real, v.imag]] for m, v in six.monomials(fam, z)]}
 
 
-def verdict(fam, row, seeds=(1, 2, 3), full=True):
+def verdict(fam, row, seeds=(1, 2, 3), full=True, window=True):
     s, on, i = row["s"], support(row["s"]), row["I"]
     z, g, cache = np.array(row["z"][0]) + 1j * np.array(row["z"][1]), 1.38, {}
     vac = Vacuum(s, row["W"], g)
     v = st.cap(row["lightest"][0], st.G_ST)
-    free, got = vac.best(v, i, window=False, seeds=4), vac.best(v, i, seeds=4)
+    free = vac.best(v, i, window=False, seeds=4)
+    got = vac.best(v, i, seeds=4) if window else free
     out = {"cap": v, "|s s'| without windows": math.exp(free[0][0]) if free else None}
     if not got:
         return out | {"vacuum": None}
@@ -252,7 +334,7 @@ def verdict(fam, row, seeds=(1, 2, 3), full=True):
     k2 = g * g / 4
     # ln y = ln y0 + kappa^2/2 sum x_a (1 - sum over Q, u, Hu, s, s' of zeta_a / kappa^2)
     c = k2 / 2 * (1 - np.array(list(zeta.values())).sum(0))
-    best = vac.best(v, i, c, seeds=4)[0][1]
+    best = vac.best(v, i, c, seeds=4, window=window)[0][1]
     f2 = np.exp(2 * best[:vac.n])
     a, b = vac.at[s], vac.at[40]
     ss, one = math.sqrt(f2[a] * f2[b]), k2 * f2 * np.array(list(zeta.values()))
@@ -288,4 +370,9 @@ def short(r):
 
 
 if __name__ == "__main__":
-    {"climb": climb}[sys.argv[1]](sys.argv[2:])
+    run = {"table": lambda a: table(), "filter": filters, "climb": climb}
+    new = run[sys.argv[1]](sys.argv[2:])
+    print(json.dumps(new, indent=1)[:6000])
+    if "--save" in sys.argv:
+        old = json.loads(OUT.read_text()) if OUT.exists() else {}
+        OUT.write_text(json.dumps(old | {sys.argv[1]: new}) + "\n")

@@ -69,38 +69,25 @@ class Planes:
         z = np.asarray(z)
         a, out = z.imag / tau.imag, []
         for (u, _), b, g, co in zip(cl, self.b, self.g, self.co, strict=True):
-            s = src @ co                                            # projection, block coordinates
-            low = np.linalg.eigvalsh(g)[0]
-            m = int(math.sqrt(34 / (PI * tau.imag * low)) + 1.7)
-            n = np.arange(-m, m + 1)
-            n = np.stack(np.meshgrid(n, n, indexing="ij"), -1).reshape(-1, 2)
-            keep = np.einsum("ni,ij,nj->n", n, g, n) < (math.sqrt(34 / (PI * tau.imag))
-                                                         + 1.2 * math.sqrt(np.trace(g)))**2
-            n = n[keep]
+            s = src @ co
+            _, on, back = np.unique(np.round(s, 7), axis=0, return_index=True, return_inverse=True)
+            s = s[on]
+            # |x_i - centre| up to the ellipse of weight exp(-34)
+            m = np.ceil(np.sqrt(34 / (PI * tau.imag) * np.diag(np.linalg.inv(g))) + .5).astype(int)
+            n1, n2 = (np.arange(-k, k + 1) for k in m)
             cen = -a[:, None, None, None] * s[None, :, None] - u[None, None]       # z, src, class
-            x = (np.round(cen) + u)[..., None, :] + n                       # z, src, class, n, 2
-            gx = x @ g
-            q = (gx * x).sum(-1)
-            qs = np.einsum("zsknj,sj->zskn", gx, s)
-            w = 1j * PI * tau * q + 2j * PI * qs * z[:, None, None, None]
+            c = np.round(cen) + u
+            lin = 2j * PI * z[:, None, None, None] * (s @ g)[None, :, None]
             if nu is not None:
-                w = w + 2j * PI * (x @ (b @ self.metric @ nu))
-            out.append(np.exp(w).sum(-1))
+                lin = lin + 2j * PI * (b @ self.metric @ nu)
+            t = 1j * PI * tau
+            c1, c2, l1, l2 = c[..., :1], c[..., 1:], lin[..., :1], lin[..., 1:]
+            x1, x2 = c1 + n1, c2 + n2
+            e1 = np.exp(t * g[0, 0] * x1 * x1 + l1 * x1 + 2 * t * g[0, 1] * c2 * x1)
+            e2 = np.exp(t * g[1, 1] * x2 * x2 + l2 * x2 + 2 * t * g[0, 1] * c1 * n2)
+            cross = np.exp(2 * t * g[0, 1] * np.outer(n1, n2))
+            out.append(((e1 @ cross) * e2).sum(-1)[:, back.ravel()])
         return out
-
-
-def gather(vals, cl):
-    """Product over planes for each rep: (z, src, reps); planes in two groups to save time."""
-    out = None
-    half = len(vals) // 2
-    for part in (range(half), range(half, len(vals))):
-        key = np.stack([cl[k][1] for k in part], 1)
-        u, i = np.unique(key, axis=0, return_inverse=True)
-        t = 1
-        for j, k in enumerate(part):
-            t = t * vals[k][..., u[:, j]]
-        out = (t, i.ravel()) if out is None else out[0][..., out[1]] * t[..., i.ravel()]
-    return out
 
 
 class Setup:
@@ -161,22 +148,25 @@ class Setup:
 
 # -------------------------------------------------------------------------------- right movers
 
-def right_terms(S, r, pr, a):
-    """[(weight, r', w)] of the ghost-0 vertex of (H-momentum r = N + a v, p' = pr); weights sum
-    to 1. Terms e_i with J of phase opposite to the one of psi."""
-    R, out = S.R, []
+def right_terms(S, r, ps):
+    """[(matrix over the exponentials ps, r', w)] of the ghost-0 vertices of (H-momentum r = N + a v,
+    p' in ps, degenerate states of one coset); the sum of the matrices is the identity."""
+    out, n = [], len(ps)
     for i in range(3):
         for sg in (1, -1):
             r2 = r + sg * np.eye(4)[i + 1]
             # psi^(sg e_i) has theta-phase -sg v_i, so J^i needs P.v' = -sg v_i mod 1; the planes
             # have v = (1/6, 1/6, -1/3) and c^i of P.v' = 1/6, 1/6, 1/3
             sj = -sg * (1 if i < 2 else -1)
-            for k in np.flatnonzero(R.weight[i] > 1e-12):
-                w = pr + sj * R.roots[k]
-                if abs(r2 @ r2 + w @ w - 2) < 1e-6:
-                    out.append((R.weight[i][k], r2, w))
-    t = sum(x for x, _, _ in out)
-    return [(x / t, r2, w) for x, r2, w in out], t
+            for w, t in rr.matrix_terms(S.R, i, sj, ps):
+                n2 = r2 @ r2 + np.dot(w, w)
+                assert n2 > 2 - 1e-4, "singular term"
+                if n2 < 2 + 1e-4:
+                    x = np.array([t.get(k, 0) for k in range(n)])
+                    out.append((np.outer(x, np.conj(x)), r2, w))
+    total = sum(x for x, _, _ in out)
+    assert np.abs(total - np.eye(n)).max() < 1e-5
+    return out
 
 
 def th1d(half, sign, u, tau):
@@ -219,7 +209,7 @@ def th1x(half, sign, u, tau, sh, ph):
 
 
 def right_theta(S, terms, z, tau, al, be, fa=0, fb=0):
-    """(z, 3 classes): Theta_R,c; theta-shifts fa v' and phases fb."""
+    """(z, 3 classes): Theta_R,c; theta-shifts fa v' and phases fb. Weights = numbers."""
     v = np.array([0, 1 / 6, 1 / 6, -1 / 3])
     ws = np.array([w for _, _, w in terms])
     out = np.zeros((len(z), 3), complex)
@@ -243,40 +233,56 @@ def right_theta(S, terms, z, tau, al, be, fa=0, fb=0):
 
 class LeftTwisted:
     """Theta_L,c for fields of the sectors with odd theta: source q in I, Pi for the reversed
-    directions; sector shift al delta + fa h."""
+    directions; sector shift al delta + fa h.  The planes of I are put in two groups; each point
+    gives a matrix (classes of group 1) x (classes of group 2) with the reversed part summed."""
 
     def __init__(self, S, qs):
         self.S, self.q, self.memo = S, qs, {}
 
     def table(self, al, fa=0):
-        if (al, fa) not in self.memo:
-            S, out = self.S, []
-            for c in range(3):
-                x = S.reps + c * S.glue + al * S.delta + fa * S.h
-                p = np.concatenate([(x @ co) % 1 for co in S.tp.co], 1)
-                x1 = np.concatenate([(x @ co) % 1 for co in S.lp.co], 1)
-                x = np.round(np.hstack([x1, p]) * 20736) / 20736 % 1
-                cl = S.lp.classes(x[:, :14] @ np.vstack(S.par))
-                ct = S.tp.classes(x[:, 14:] @ np.vstack(S.perp))
-                out.append((cl, ct))
-            self.memo[al, fa] = out
-        return self.memo[al, fa]
+        if (al, fa) in self.memo:
+            return self.memo[al, fa]
+        S, out = self.S, []
+        for c in range(3):
+            x = S.reps + c * S.glue + al * S.delta + fa * S.h
+            cl, ct = S.lp.classes(x), S.tp.classes(x)
+            grp = [np.unique(np.stack([cl[k][1] for k in p], 1), axis=0, return_inverse=True)
+                   for p in (range(3), range(3, 7))]
+            n1, n2 = (len(u) for u, _ in grp)
+            pos = grp[0][1].ravel() * n2 + grp[1][1].ravel()
+            u, first, inv = np.unique(pos, return_index=True, return_inverse=True)
+            perp = np.unique(np.stack([i for _, i in ct], 1), axis=0, return_inverse=True)
+            # reversed classes of each entry of the matrix
+            order = np.argsort(inv.ravel(), kind="stable")
+            k = len(pos) // len(u)
+            assert k * len(u) == len(pos)
+            out.append((cl, ct, [g[0] for g in grp], (n1, n2), u, perp[0],
+                        perp[1].ravel()[order].reshape(len(u), k)))
+        self.memo[al, fa] = out
+        return out
 
     def __call__(self, z, Pi, tau, al, be, fa=0, fb=0):
         """(z, q, 3): sum with weight exp(i pi Pi p_perp^2), phase e(be p.delta + fb p.h)."""
         S = self.S
         nu = be * S.delta + fb * S.h
         out = np.zeros((len(z), len(self.q), 3), complex)
-        for c, (cl, ct) in enumerate(self.table(al, fa)):
-            c = (c * S.first) % 3
+        for c, (cl, ct, grp, (n1, n2), pos, pu, pi) in enumerate(self.table(al, fa)):
             val = S.lp.sums(cl, self.q, z, tau, nu if be or fb else None)
             per = 1
-            for (u, i), b in zip(ct, S.perp, strict=True):
-                per = per * st.planar([y for y in u], b @ G24 @ b.T, Pi)[0][i]
-            # reps are ordered: sum in blocks
-            for k in range(0, len(cl[0][1]), 8192):
-                sel = [(u, i[k:k + 8192]) for u, i in cl]
-                out[:, :, c] += np.einsum("zqr,rz->zq", gather(val, sel), per[k:k + 8192])
+            for j, ((u, _), b) in enumerate(zip(ct, S.perp, strict=True)):
+                t = st.planar([y for y in u], b @ G24 @ b.T, Pi)[0]          # class, z
+                per = per * t[pu[:, j]]
+            part = []
+            for g, ks in zip(grp, (range(3), range(3, 7)), strict=True):
+                t = 1
+                for j, k in enumerate(ks):
+                    t = t * val[k][..., g[:, j]]
+                part.append(t)
+            for i in range(len(z)):
+                W = np.zeros(n1 * n2, complex)
+                W[pos] = per[:, i][pi].sum(1)
+                out[i, :, (c * S.first) % 3] = ((part[0][i] @ W.reshape(n1, n2)) * part[1][i]
+                                                ).sum(1)
         return out
 
 
@@ -306,7 +312,7 @@ def scalars(S, a, k):
 class Odd:
     """Two-point functions of scalars of the sector theta h^k: pairs from translations of z."""
 
-    def __init__(self, S, k, qs, r, cls, flip=1):
+    def __init__(self, S, k, qs, r, cls, flip=1, matrix=None):
         """qs: charges with the same r; cls: class of each."""
         self.S, self.k, self.r = S, k, r
         self.q, self.cls = np.array(qs), np.array(cls)
@@ -314,9 +320,10 @@ class Odd:
         self.terms = {}
         for c in set(cls):
             pr = rr.shortest(S.R, 1, 1 - r @ r)[(flip * c) % 3]
-            assert len(pr) == 1
-            self.terms[c], norm = right_terms(S, r, pr[0], 1)
-            assert abs(norm - 1) < 1e-6
+            self.dim = len(pr)
+            # the mean over the degenerate states
+            self.terms[c] = [(np.trace(x).real / len(pr), r2, w) for x, r2, w in
+                             (matrix or right_terms)(S, r, pr)]
 
     def block(self, Z, tau, pairs=((0, 0), (0, 1), (1, 0), (1, 1)), fr=None):
         """{(al, be): (z, q)} at points of the cover."""

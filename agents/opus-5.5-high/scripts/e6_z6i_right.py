@@ -72,6 +72,41 @@ def lift(w, ad, idx, low):
 
 
 class Right:
+    def chevalley(self, vec, ad, herm):
+        """Phases of the root vectors such that [E_a, E_b] = (-1)^(a low b) E_(a+b)."""
+        idx = {tuple(np.round(r, 5) + 0.): i for i, r in enumerate(self.roots)}
+
+        def find(r):
+            return idx.get(tuple(np.round(r, 5) + 0.))
+
+        def br(i, j):
+            return np.einsum("i,j,ijk->k", vec[i], vec[j], ad)
+        vec = vec.copy()
+        sim = [find(r) for r in self.simple]
+        done, todo = set(sim), list(sim)
+        for i in todo:
+            for j in sim:
+                k = find(self.roots[i] + self.roots[j])
+                if k is not None and k not in done:
+                    vec[k] = br(i, j) * cocycle(self, self.roots[i], self.roots[j])
+                    done.add(k)
+                    todo.append(k)
+        for i in list(done):                                    # [E_a, E_-a] = eps(a, -a) a.H
+            k = find(-self.roots[i])
+            x = br(i, k)
+            y = np.einsum("a,ak->k", self.roots[i], self.cartan)
+            z = (x @ herm @ np.conj(y)) / (y @ herm @ np.conj(y))
+            vec[k] = vec[k] / z * cocycle(self, self.roots[i], -self.roots[i])
+        worst = 0
+        for i in range(0, 72, 5):
+            for j in range(72):
+                k = find(self.roots[i] + self.roots[j])
+                if k is not None:
+                    worst = max(worst, np.abs(br(i, j) - cocycle(self, self.roots[i], self.roots[j])
+                                              * vec[k]).max())
+        assert worst < 1e-7, worst
+        return vec
+
     def __init__(self, w, angles):
         """w: 6 x 6 matrix, rows = images of the simple roots; angles of the three planes."""
         ad, idx, low = algebra()
@@ -109,6 +144,7 @@ class Right:
         assert big.sum() == 6
         t = (u[:, big] / np.sqrt(ev[big])).T @ real
         assert np.abs(t @ k @ t.T - np.eye(6)).max() < 1e-8
+        self.cartan = t
         # roots of t' and root vectors
         gen = rng.normal(size=6)
         big = np.einsum("a,ai,ijk->jk", gen, t, ad)
@@ -130,9 +166,9 @@ class Right:
             np.abs(self.roots[i] - a - b).max() < 1e-6 for a in p for b in p)]
         assert len(simple) == 6
         self.simple = self.roots[simple]
-        self.dual = np.linalg.inv(self.simple.T).copy()      # rows: fundamental weights
         self.dual = np.linalg.inv(self.simple).T
         self.v = self.angle[simple] @ self.dual
+        vec = self.chevalley(vec, ad, herm)
         t = self.roots @ self.v - self.angle
         assert np.abs(t - np.round(t)).max() < 1e-7
         # old Cartan eigenvectors: x in span H with x m = e(angle) x
@@ -149,6 +185,29 @@ class Right:
             self.c.append(np.einsum("i,ij,nj->n", x, herm, np.conj(vec)))
         self.c = np.array(self.c)                            # rows: planes, columns: roots
         self.weight = np.abs(self.c)**2
+
+
+def cocycle(R, x, y):
+    """(-1)^(x low y) in simple root coordinates of t'; x, y in the root lattice."""
+    low = np.tril(R.simple @ R.simple.T, -1) + np.eye(6)
+    inv = np.linalg.inv(R.simple)
+    x, y = np.round(x @ inv), np.round(y @ inv)
+    return (-1.)**np.round(np.einsum("...i,ij,...j->...", x, np.round(low), y))
+
+
+def matrix_terms(R, i, sj, ps):
+    """J^i (sj = 1) or its conjugate (-1) on the exponentials ps of one coset:
+    [(w, {index of p': amplitude})], with one convention of phases for all p'."""
+    out = {}
+    c = R.c[i] if sj > 0 else np.conj(R.c[i])
+    for k in np.flatnonzero(np.abs(R.c[i]) > 1e-9):
+        al = sj * R.roots[k]
+        for n, p in enumerate(ps):
+            # conj(E_al) = E_-al eps(al, -al); a common sign for all roots of norm 2
+            a = c[k] * cocycle(R, al, p - ps[0]) * cocycle(R, al, al if sj < 0 else 0 * al)
+            w = tuple(np.round(p + al, 6) + 0.)
+            out.setdefault(w, (p + al, {}))[1][n] = a
+    return list(out.values())
 
 
 def shortest(R, a, target):

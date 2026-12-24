@@ -2,7 +2,14 @@
 
 Tarea `a2cubed-28-rsym`, opus-5.5-high (Opus 5.6), 24 de diciembre de 2026. Parte de `a2cubed-28` @ 0de24d98, `a2cubed-28-challenge` @ a5ea5d0a y `z3xz6-yukawas` @ f427b939.
 
-**En curso.** Los criterios van primero, escritos antes de calcular.
+**En curso: resultados parciales.** Los criterios, escritos antes de calcular, van al final.
+
+1. **Hay una sola clase de simetría R exacta: Z₃.** El grupo de simetrías de los operadores es U(1)¹¹ × Z₃ y W solo lleva carga bajo el Z₃. *Symbolic dado el grupo.*
+2. **Con la paridad de materia, ninguna R exacta sirve:** las 354 294 de orden 3 se han recorrido y ninguna deja a la vez masas para los pares d, e y L y las tres matrices de Yukawa de rango 3. *Numerical, búsqueda completa.* Vale para toda R exacta, porque
+   una de orden mayor contiene otro carácter de orden 3 y tampoco esos pasan.
+3. **Hay doce casi:** D = 0, W = 0 y μ = 0 a todo orden, top cúbico, y una sola masa de familia prohibida (un leptón en ocho, un down en cuatro). En los ocho, la misma simetría deja ligeros el sextete y el triplete débil, que es lo que piden las fuerzas. Todos permiten QQQL.
+4. **Además hay reglas de un solo lado.** Los siete números de osciladores h_a son ≥ 0 en todos los campos y cada término necesita Σ h_a ≥ 1/3 o 2/3. Por eso una carga R = g·q + c·h, c ≥ 0, protege W y μ a todo orden aunque los vevs no la conserven.
+   W = 0 sobre un conjunto A a todo orden si y solo si hay R exacta o una de estas. *Symbolic (Farkas), salvo la parte impar de los momentos; comprobado en 200 conjuntos al azar.*
 
 ---
 

@@ -16,7 +16,11 @@ RK = {"8": 8, "6": 6, "2": 2}
 
 
 def memory():
-    """Peak working set in MB (Windows)."""
+    """Peak working set in MB."""
+    if not hasattr(ctypes, "windll"):
+        import resource
+
+        return resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024
 
     class Info(ctypes.Structure):
         _fields_ = [("cb", ctypes.c_uint32), ("f", ctypes.c_uint32)] + [

@@ -1,5 +1,7 @@
 # Giro Z6-I con dos bloques E₆ intercambiados, a niveles (2,1) y (1,2): ¿tres familias con N = 1, y dan las fuerzas?
 
+> **Corrección del 24 de diciembre de 2026.** El «No» de este informe vale para lecturas dentro del Cartan de rango 14. En det 192 el rango es 22 y ahí hay tres modelos N = 1 con tres familias netas exactas a niveles (2, 2, 10/3), 26:1055, 26:1059 y 25:203, comprobados con código independiente (R6680 a R6682, [`local-det192-check.md`](local-det192-check.md)). La rama `local-index-audit` anuncia además casos en (2, 1) y (1, 2) con las 22 cargas; está en curso y sin integrar.
+
 > **Nota de integración, 24 de diciembre de 2026.** El fallo de `Quotient` con p = 6 en las redes 35, 41, 43 y 45 ya está arreglado. `verify_z6i_levels.py` arranca en las cuatro (clase 1): diferencia cero entre motor e índice, sin taquiones y rango 22.
 
 Tarea `z6i-levels`, opus-5.5-high (Opus 5.6), 24 de diciembre de 2026. Parte de `z6i-class` 0f86e1c9 (redes y clases de h)

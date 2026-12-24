@@ -27,6 +27,11 @@ HOOKS = [
     ("weightF = half * (w == 2 ? 1 : n); if (least[0][0] <= target) Dfs(0, 0, 0, 0, 0, 0, 0); }", "weightF = half * (w == 2 ? 1 : n); if (least[0][0] <= target) Start(); }"),
     # memory
     ("if (tabs.Count > 300) tabs.Clear();", "if (tabs.Count > 120) tabs.Clear();"),
+    ("int m; if (!rest[i].TryGetValue(need, out m)) return false;", "if (rest[i] == null) return ReachFlags(i, fl); int m; if (!rest[i].TryGetValue(need, out m)) return false;"),
+    ("class Cls { public double[] h, s; public long state; public int flag; }",
+     "class Cls { public short[] raw; public double[] h { get { return Open(0); } set { Shut(0, value); } } public double[] s { get { return Open(22); } set { Shut(22, value); } } public long state; public int flag;\n"
+     "        double[] Open(int a) { double[] x = new double[22]; for (int i = 0; i < 22; i++) x[i] = raw[a + i] / 432.0; return x; }\n"
+     "        void Shut(int a, double[] x) { if (raw == null) raw = new short[44]; for (int i = 0; i < 22; i++) raw[a + i] = checked((short)Math.Round(432 * x[i])); } }"),
     # new modes
     ("if (draw) Draw(long.Parse(a[4])); else { Prepare(); Rec(0, goal, 0, gkey); }\n        Report(\"END\");",
      "if (wide2) { Setup(); Wide2(a); return; }\n        if (draw) Draw(long.Parse(a[4])); else { Prepare(); Rec(0, goal, 0, gkey); }\n        Report(\"END\");"),

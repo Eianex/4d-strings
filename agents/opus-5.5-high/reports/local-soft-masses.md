@@ -3,6 +3,178 @@
 Tarea `soft-masses`, opus-5.5-high (Opus 5.6), 24 de diciembre de 2026. Continúa `s5c-joint` (3c518d02), que no está integrado.
 Identificadores propuestos: R6310 a R6319.
 
+## 1. Resultado
+
+**Veredicto por la regla escrita antes: indeciso. Mi lectura: el punto 3 cae salvo una casualidad.** Ningún mecanismo da por sí solo
+los tripletes ligeros y el par (3,2) pesado. *Numerical con entradas heuristic.*
+
+1. **Los sobrantes son de dos clases, y no se mezclan a ningún orden.** Un octete y un triplete sin torcer (los llamo U), y otro
+   octete, otro triplete y el par (3,2), los tres del sector θ³ (los llamo X). *Symbolic.*
+2. **W no les da masa hasta orden 18.** Todo lo demás viene de romper la supersimetría.
+3. **El triplete U sale pesado, no ligero:** de 1,7 a 4,3 veces m₃/₂ en la mediana, según el mecanismo. Es la dirección mala.
+4. **Los fermiones X no reciben masa del potencial de Kähler sin vevs.** Empiezan a orden 2 en los vevs. Lo natural es que el (3,2)
+   sea más ligero que m₃/₂, que también es la dirección mala.
+5. **Para pasar hace falta que el fermión (3,2) pese casi m₃/₂ y el del triplete X, muchísimo menos.** En los sorteos que pasan, el
+   cociente entre los dos va de 10 a 96 (del 5 al 95 %). Los dos salen del mismo sector y al mismo orden.
+
+| mecanismo | pasan, prueba A | pasan, prueba B | veredicto |
+|---|---:|---:|---|
+| dilatón | 0,3–0,8 % | 1,1–2,0 % | solo con ajuste |
+| módulos del plano 3, puro | 0 | 0 | no: escalares con masa² negativa |
+| mezcla | 0,4–0,6 % | 0,7–1,2 % | solo con ajuste |
+| condensado oculto, F del dilatón sin rebajar | 0,3–0,7 % | 0,005–0,03 % | A con ajuste; B no |
+| término D del U(1) anómalo (sobre la mezcla) | igual que la mezcla | 0,3–0,4 % | no toca los sobrantes |
+
+El intervalo recorre los tres sorteos de masas de los pares de `s5c-joint`. En A solo los sobrantes llevan la masa del mecanismo; en B,
+todas las superpartículas.
+
+**Qué número lo decide:** el coeficiente de Kähler de orden |v|² que da masa al (3,2) y al triplete X. Con la regla llegaba hasta 1. Si se
+queda en 0,34, que es la mayor corrección |v|² medida en ese punto, pasa como mucho el 0,015 % en A y el 0,085 % en B: **el punto cae
+con todos los mecanismos.** Si llegara a 3, pasaría del 4 al 10 % con dilatón o mezcla. *Esta comparación la añadí después de la regla
+y no cambia su veredicto.*
+
+**Hipótesis que hay que leer con esto.** Ningún mecanismo está derivado en S5c. El dilatón no está fijado (`local-dilaton`), así que m₃/₂
+es un dato. Todo depende de que el punto 3 sea correcto, que comprueba `s5c-point3`.
+
+## 2. La tabla de los 27 repartos
+
+`s5c-joint` no guardó las masas de los pares. Entran solo por tres números: dos sumas de logaritmos y la masa oculta. Los he ajustado a
+los seis números que sí guardó por sorteo; el error máximo es 10⁻⁸. Con ellos y las funciones del repositorio (`balance`):
+
+* **Pasan los mismos 3 de 27 en los tres sorteos:** tripletes a m_S/3 y (3,2) a 3 m_S, con los octetes en cualquier valor. Reproducido.
+* Los umbrales corregidos de `local-thresholds` cambian solo la parte común. Las diferencias, que son lo que entra aquí, no cambian.
+
+Efecto de multiplicar una masa por e (2,72):
+
+| | 1/α₁ | 1/α₃ |
+|---|---:|---:|
+| cada octete | +0,004 | +0,50 |
+| cada triplete | −0,249 | −0,359 |
+| par (3,2) | +0,429 | −0,203 |
+
+**La región que pasa, como desigualdades.** T₁ y T₂ son los tripletes, O₁ y O₂ los octetes y P el par, todos divididos por m_S:
+
+* 0,429 ln P − 0,249 ln(T₁T₂) ≥ 0,65 a 0,71
+* |0,50 ln(O₁O₂) − 0,36 ln(T₁T₂) − 0,20 ln P − (0,07 a 0,44)| < 2
+
+La segunda se arregla con los octetes. La primera manda:
+
+| los dos tripletes | (3,2) mínimo |
+|---|---|
+| m_S/3 | 1,3 a 1,5 m_S |
+| m_S | 4,6 a 5,3 m_S |
+| 2 m_S | 10 a 12 m_S |
+
+## 3. Qué son los sobrantes
+
+| campo | sector | momento H | peso en el plano 3 | carga bajo los U(1) rotos | masa en W |
+|---|---|---|---|---|---|
+| octete U, triplete U | sin torcer | (0, 0, −1) | −1, y término holomorfo | 0 | orden 18 |
+| octete X, triplete X, (3,2) | θ³ | (−½, 0, −½) | −½ en T y en U | 0 | orden 18 |
+
+* **Mezcla U–X:** prohibida en W y en Kähler a todos los órdenes. *Symbolic.*
+* **Por qué orden 18.** La masa pide las mismas cargas que un término de W. Con estos 17 vevs, cada término de orden 4 o 5 de W lleva un
+  campo apagado (3, 5, 6 o 28). *Symbolic, programa entero.*
+* **Tamaño de esa masa:** de 5·10⁴ a 10⁹ GeV según el coeficiente. Es como mucho un 1–2 % de m_S = 7–8·10¹⁰ GeV.
+* **El (3,2) solo lleva hipercarga** fuera de color y débil. Por eso ningún término D lo toca.
+
+## 4. Quién da masa a cada cosa
+
+**Los escalares** reciben masa blanda directamente. **Los fermiones no.** Necesitan un término tipo μ:
+
+* **Fermiones U: a orden cero.** El potencial de Kähler exacto del plano 3 contiene (C + C̄)², como en hep-ph/9508258, ec. (55). Da
+  μ = m₃/₂ [1 + √3 cos θ (e^{iγ_T}Θ_T + e^{iγ_U}Θ_U)]. Con dilatón, μ = m₃/₂ justo.
+* **Fermiones X: a orden 2 en los vevs.** Las reglas de carga permiten el término sin vevs, pero la amplitud es cero. Solo hay dos campos de
+  giro Z₂ en el plano 1, sin zonas de momento, y el giro continuo de ese plano se conserva. *Symbolic, argumento propio.* **Corrige a
+  `vacuum-v18` §2.1**, que ponía al (3,2) en «orden 0, ≈ m₃/₂».
+* **Los campos apagados** (3, 5, 6 y 28) se mueven un poco al romper la supersimetría y dan otra masa a los X, también de orden |v|² m₃/₂.
+* **Un lazo** con gauginos da del orden del 1 % de m₃/₂, y solo si hay un término B.
+
+**Escalares U.** Sus dos mitades salen con masa² 0 y 2(m² + |μ|²), sea cual sea el mecanismo. La mitad ligera sube al bajar de M_s a
+m_S por los gauginos. **Escalares X:** m₃/₂²(1 − ³⁄₂ cos²θ), más μ y B.
+
+He comprobado estas fórmulas derivando con números el potencial de supergravedad completo en tres direcciones al azar: coinciden al 0,1 %.
+
+## 5. Por mecanismo
+
+Masa eficaz mediana en m_S, en unidades de m₃/₂, bajando a un lazo desde M_s:
+
+| | octete U | octete X | triplete U | triplete X | (3,2) |
+|---|---:|---:|---:|---:|---:|
+| dilatón | 2,4 | 0,44 | 1,7 | 0,32 | 0,38 |
+| mezcla | 3,2 | 0,35 | 2,3 | 0,25 | 0,30 |
+| condensado | 6,0 | 1,1 | 4,3 | 0,74 | 0,89 |
+
+Las columnas X dependen del rango elegido para el número sin calcular.
+
+* **Dilatón.** Sin parámetros para los U. Quedan tres masas de fermiones X y tres términos B. El mejor caso llega a −1,84 en 1/α₁ (prueba A).
+* **Módulos puros.** Los escalares de θ³ tienen masa² = −½ m₃/₂². Ahí están también los Q, uᶜ y eᶜ. Hace falta cos²θ < ⅔.
+* **Mezcla.** Cuatro parámetros más: θ, el reparto T–U y dos fases. El 42 % de los sorteos tiene un escalar inestable.
+* **Condensado.** Su fórmula da un F del dilatón 26 veces m₃/₂, incompatible con energía cero sin una fuente ajena. Con esa fuente, los
+  gauginos pesan unas 10–14 veces m₃/₂ y arrastran a los escalares, no a los fermiones. Sin ella, la energía positiva vuelve
+  inestables los octetes o tripletes U.
+* **Término D.** Efecto exactamente cero en los sobrantes. Cambia los escalares de quarks y leptones y, con |D| de hasta 3 m₃/₂², vuelve inestable
+  el 89 % de los sorteos.
+
+**Si el triplete U estuviera en m_S/3 por otra causa,** pasaría del 6 al 13 % con dilatón o mezcla y del 19 al 23 % con el condensado (prueba A).
+Una causa posible es que el umbral del grupo oculto dependa de ese campo. No está calculada. *Añadido después de la regla.*
+
+## 6. La energía que sobra, aparte
+
+F = D = 0 llega solo hasta orden 16. El término mayor de W que cabe en los 17 vevs es de orden 18, y sus vevs multiplican 3·10⁻¹⁴.
+
+| coeficiente supuesto | √F (GeV) | V / (m₃/₂² M_P²) | W/M_P² (GeV) |
+|---|---:|---:|---:|
+| 1 | 3·10¹² | 2·10⁻⁹ | 2·10⁴ |
+| 1,3¹⁵ = 51 (regla del repositorio) | 2·10¹³ | 4·10⁻⁶ | 10⁶ |
+| 1,95¹⁵ = 2·10⁴ (límite de control) | 4·10¹⁴ | 0,8 | 5·10⁸ |
+
+* **No es el origen de m_S.** m₃/₂ viene aquí del condensado oculto, puesto a mano como dato. El W de orden 18 da menos del 1 % de esa masa.
+* **En el caso extremo V sí sería comparable** a m₃/₂²M_P², y entonces habría que añadirla a las masas blandas. No lo he hecho.
+* Los coeficientes de orden 18 no están calculados. *Heuristic.*
+
+## 7. Estado y límites
+
+| afirmación | estado |
+|---|---|
+| sectores, cargas, órdenes en W, sin mezcla U–X, término D nulo | symbolic |
+| 3 de 27 y desigualdades | numerical, dadas las hipótesis de `s5c-joint` |
+| fórmulas de masas blandas | literature (hep-ph/9508258, hep-th/9303040) y numerical |
+| fermiones X sin masa de Kähler a orden cero | symbolic, un solo argumento |
+| fracciones que pasan | numerical, con rangos elegidos; no son probabilidades |
+| masa de los fermiones X | conjecture: solo un rango |
+| energía residual | heuristic |
+
+* La fracción que pasa depende del reparto elegido. Por eso doy también las desigualdades.
+* Un lazo entre M_s y m_S para las masas, sin Yukawas ni vevs, y logaritmos a un lazo en m_S. Un 35 % de los casos B del condensado queda fuera de
+  la tabla de fuerzas y está extrapolado.
+* Supongo que W no depende de los octetes y tripletes U. No he movido el toro ni los vevs.
+* Las masas de los pares vienen de sorteos de `s5c-joint`, no las he recalculado.
+* No he ejecutado pytest, Lean ni GitHub Actions. `ruff check` pasa.
+
+**Referencias abiertas:** hep-ph/9508258 y hep-th/9303040 (fórmulas).
+
+## 8. Títulos propuestos, reproducir y siguiente paso
+
+* **R6310** *S5c, 17-vev support: octets, triplets and the (3,2) pair have no superpotential mass below order 18, and the untwisted and theta^3 copies do not mix at any order* (symbolic)
+* **R6311** *S5c: the leftovers carry no charge under the broken U(1), so no D-term splits them* (symbolic)
+* **R6312** *S5c: untwisted octet and triplet get a fermion mass m_3/2 [1 + sqrt3 cos(theta)(...)] from the plane-3 Kahler potential; the theta^3 octet, triplet and (3,2) get none without vevs* (symbolic; corrects vacuum-v18)
+* **R6313** *S5c point 3: the forces need 0.43 ln P - 0.25 ln(T1 T2) >= 0.65-0.71 in units of m_S; 3 of 27 patterns pass, reproduced* (numerical)
+* **R6314** *S5c point 3: no mechanism of supersymmetry breaking gives the pattern without tuning; pure plane-3 moduli breaking is tachyonic; the rest pass in at most 2 per cent of the range, with the (3,2) fermion 10 to 100 times heavier than the theta^3 triplet* (heuristic)
+* **R6315** *S5c point 3: residual V from order 18 between 2e-9 and 0.8 of m_3/2^2 M_P^2, for coefficients between 1 and the control limit* (heuristic)
+
+```
+python agents/opus-5.5-high/scripts/e6_s5c_soft_forces.py JOINT.json     # 10 min
+python agents/opus-5.5-high/scripts/e6_s5c_soft_masses.py JOINT.json     # 1 min
+```
+
+`JOINT.json` es `data/e6_s5c_joint.json` de `s5c-joint` (3c518d02). `PYTHONPATH=src:agents/opus-5.5-high/scripts`. Menos de 200 MB previstos; no medido.
+
+**Siguiente paso exacto:** calcular en el punto 3 la amplitud de cuatro puntos del término holomorfo de Kähler (3,2)·(3,2)‾·s·s̄, y la misma del
+triplete X, sumadas sobre los 17 vevs. Es la clase de amplitud de `e6_s5c_kahler.py`, con los cambios de imagen en los planos 1 y 3. Hace falta
+también la contribución de los campos 3, 5, 6 y 28. **Con esos números se repite la prueba y deja de haber un rango.** El 95 % de los sorteos
+que pasan tiene el fermión (3,2) por encima de unos 0,3 m₃/₂ y un cociente con el triplete X mayor que 10. Si no se llega ahí, el punto 3 cae casi con seguridad.
+
 ## 9. Regla, escrita y subida antes de calcular
 
 **Qué se sabía ya al escribirla.** Los informes; las cargas, sectores y momentos de los sobrantes, leídos de

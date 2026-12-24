@@ -11,9 +11,14 @@ is a gauge group, with the simple roots N1, N2 in N. Its Weyl group fixes the re
      c_abc(z) = sign(abc) x F(z moved by the permutation),    one function F for each sextet.
 The sextet k has the third pair of fields 5 33, 6 31 or 20 35. `gap` is 1 + R, with
      R = c_102 c_021 c_210 / (c_012 c_120 c_201);   F = 0 at order 4 asks for R = -1.
-`masses`   light untwisted states of a charge at a point (exact lattice list).
-Run: python FILE TORUS.pkl couplings|region|vacua|yukawas [--save]
-     TORUS.pkl as in e6_v18_forces.py; with e6_model_s5 caches ORB5 for the masses.
+With the support STAR that happens on v1.z = 0 or v2.z = 0, and there F of the field 5 or 6 asks for
+`second` = 0 too.
+`region`   points of the plane-3 torus with both conditions: thresholds and lightest state.
+`vacua`    F = D = 0 at those points and the three forces with m_S = m_3/2.
+`box`      the misses when each leftover mass moves within a factor 3 of m_S.
+`yukawas`  the up entries of order 2 there.
+Run: python FILE TORUS.pkl couplings|region|vacua|box|yukawas [ORB5.pkl] [--save]
+     TORUS.pkl as in e6_v18_forces.py; `region` needs the cache ORB5 of e6_charm_s5c.py.
 """
 
 import itertools
@@ -279,9 +284,11 @@ class Light:
 
 
 # ------------------------------------------------------------------ vacua on z.v = 0
-def solve(fam, z, g_st=1.3, seeds=12):
+def solve(fam, z, skip, g_st=1.3, seeds=12):
     """F = 0 to order 4 and D = 0 for STAR at fixed moduli; the solution with the smallest largest
-    vev. Coefficients in units g_st^2 sqrt(alpha') / 2 pi."""
+    vev, its cost and the size of the equations left out over their largest term (they follow from
+    the rest: 28 from 23 and 24; `skip` = 5 on v1 and 6 on v2). Coefficients in units g_st^2
+    sqrt(alpha') / 2 pi."""
     import e6_s5c_decision as sd
     from scipy.optimize import least_squares, linprog
     x, at = g_st / 2 / PI, {i: k for k, i in enumerate(STAR)}
@@ -289,24 +296,28 @@ def solve(fam, z, g_st=1.3, seeds=12):
     five = {(k, p): x * fam.quintic(k, p, z) for k, ps in (
         (0, ((1, 0, 2), (1, 2, 0))), (1, ((1, 0, 2), (1, 2, 0))),
         (2, ((1, 0, 2), (1, 2, 0), (0, 1, 2), (2, 1, 0), (0, 2, 1), (2, 0, 1)))) for p in ps}
-    eqs = []
+    eqs, left = [], []
     for i, c in four.items():
         e = [([QUARTIC[i], G[j], GBAR[j]], v) for j, v in zip((0, 2), c, strict=True)]
         if i != 3:
             k = i - 5
             e += [([TRIPLES[k][0][1], 8, TRIPLES[k][2][p[1]], G[p[2]]], five[k, p])
                   for p in ((1, 0, 2), (1, 2, 0))]
-        eqs.append(e)
+        (left if i == skip else eqs).append(e)
     a, b = TRIPLES[2][1:]
     for slot, ps in ((0, ((1, 0, 2), (1, 2, 0))), (1, ((0, 1, 2), (2, 1, 0))),
                      (2, ((0, 2, 1), (2, 0, 1)))):
-        eqs.append([([20, 35, *(y[p[j]] for j, y in enumerate((a, b, G)) if j != slot)],
-                     five[2, p]) for p in ps])
+        (left if slot == 2 else eqs).append(
+            [([20, 35, *(y[p[j]] for j, y in enumerate((a, b, G)) if j != slot)], five[2, p])
+             for p in ps])
     q, n = sd.T.q[sd.S[list(STAR)]].astype(float), len(STAR)
+
+    def terms(e, f):
+        return [c * np.prod(f[[at[i] for i in mon]]) for mon, c in e]
 
     def res(y):
         f = y[:n] + 1j * y[n:]
-        r = np.array([sum(c * np.prod(f[[at[i] for i in mon]]) for mon, c in e) for e in eqs])
+        r = np.array([sum(terms(e, f)) for e in eqs])
         return np.r_[30 * r.real, 30 * r.imag, (q.T @ abs(f)**2 + sd.XI) / 6]
     best = None
     for s in range(seeds):
@@ -319,7 +330,8 @@ def solve(fam, z, g_st=1.3, seeds=12):
         f = got.x[:n] + 1j * got.x[n:]
         if got.cost < 1e-16 and abs(f).min() > .01 and (
                 best is None or abs(f).max() < abs(best[0]).max()):
-            best = f, got.cost
+            best = f, got.cost, [abs(sum(y)) / max(map(abs, y)) for y in (
+                terms(e, f) for e in left)]
     return best, {"four": four, "five": five}
 
 
@@ -364,10 +376,21 @@ def balance(s, d, factors=None):
 
 
 FACTORS = [dict(zip(("octet 1", "octet 2", "triplet 1", "triplet 2", "(3,2) pair"), (
-    a, a, b, b, c), strict=True)) for a, b, c in itertools.product((1 / 3, 3), repeat=3)]
+    a, a, b, b, c), strict=True)) for a, b, c in itertools.product((1 / 3, 1, 3), repeat=3)]
 
 
-def vacua(fam, rows, seeds=(1, 2, 3), least=.2):
+def monomials(fam, z):
+    """W to order five: its 27 monomials of neutral fields with their coefficients in the units of
+    `solve`; those of order five still have to be multiplied by g_st."""
+    out = [([i, j, G[k], GBAR[k]], fam.quartic(i, k, z)) for i, j in QUARTIC.items()
+           for k in range(3)]
+    for k, (h, a, b) in enumerate(TRIPLES):
+        out += [([*h, a[p[0]], b[p[1]], G[p[2]]], fam.quintic(k, p, z) / 2 / PI)
+                for p in itertools.permutations(range(3))]
+    return out
+
+
+def vacua(fam, rows, seeds=(1, 2), least=.2):
     """Vacuum STAR and forces at the points of `region`. Controlled: lightest state of the torus
     heavier than g_st times the largest vev."""
     out = []
@@ -375,7 +398,7 @@ def vacua(fam, rows, seeds=(1, 2, 3), least=.2):
         if row["lightest"][0] < least:
             continue
         z = np.array(row["z"][0]) + 1j * np.array(row["z"][1])
-        best, c = solve(fam, z)
+        best, _ = solve(fam, z, 5 if row["on"] == "v1" else 6)
         new = {k: row[k] for k in ("on", "|z|", "z", "lightest", "thresholds")}
         out.append(new)
         if best is None:
@@ -383,24 +406,84 @@ def vacua(fam, rows, seeds=(1, 2, 3), least=.2):
             print(new, flush=True)
             continue
         f, vev = best[0], float(abs(best[0]).max())
-        new |= {"|vevs|": abs(f), "cost": best[1], "quartics": {
-            k: abs(np.array(v)) for k, v in c["four"].items()}, "forces": []}
+        new |= {"|vevs|": abs(f), "vevs": f, "W": monomials(fam, z),
+                "cost": best[1], "equations left out": best[2], "forces": []}
         for seed in seeds:
             s = pairs(fam, z, f, seed)
             r = balance(s, row["thresholds"])
             if r is None:
                 continue
             t = [balance(s, row["thresholds"], x) for x in FACTORS]
-            k = max((i for i in range(len(t)) if t[i]), key=lambda i: t[i]["miss 1/alpha_1"])
-            new["forces"].append({"seed": seed, "pairs": s["masses"], "3 3bar": s["hidden 3 3bar"],
-                                  "equal masses": r, "best within a factor 3": t[k], "factors":
-                                  list(FACTORS[k].values())[::2], "controlled": bool(
-                                      row["lightest"][0] > r["g_st"] * vev),
-                                  "lightest / (g_st vev)": row["lightest"][0] / r["g_st"] / vev})
+            on = [i for i in range(len(t)) if t[i]]
+            k = max(on, key=lambda i: t[i]["miss 1/alpha_1"])
+            j = min(on, key=lambda i: max(abs(t[i]["miss 1/alpha_1"]),
+                                          abs(t[i]["miss 1/alpha_3"])))
+            ratio = row["lightest"][0] / r["g_st"] / vev
+            new["forces"].append({
+                "seed": seed, "pairs": s["masses"], "3 3bar": s["hidden 3 3bar"],
+                "equal masses": r, "best within a factor 3": t[k],
+                "factors": list(FACTORS[k].values())[::2], "both misses smallest": t[j],
+                "factors for both": list(FACTORS[j].values())[::2], "controlled": bool(ratio > 1),
+                "lightest / (g_st vev)": ratio})
         print(new["on"], new["|z|"], row["lightest"][0], "vev", vev, [
             (x["equal masses"], x["best within a factor 3"]["miss 1/alpha_1"], x["controlled"])
             for x in new["forces"]], flush=True)
     return out
+
+
+def solved(fam, rows, worst=5e-3):
+    """Rows of `vacua` with a vacuum, controlled, where the equations left out hold to `worst`."""
+    for i, x in enumerate(rows):
+        if x.get("forces") and x["forces"][0]["controlled"] and max(
+                x["equations left out"]) < worst:
+            yield i, x, *(np.array(y[0]) + 1j * np.array(y[1]) for y in (x["z"], x["vevs"]))
+
+
+def box(fam, rows, seeds=(1, 2, 3, 4), n=200000):
+    """Misses (1/alpha_1, 1/alpha_3) over the whole box where each of the five leftovers moves
+    within a factor 3 of m_S = m_3/2: only ln(octets), ln(triplets), ln(pair) matter. Quadratic
+    fit of the 27 nodes; shares of the box with the five logarithms spread evenly."""
+    t = np.array(list(itertools.product((-1, 0, 1), repeat=3)), float)
+    s = np.random.default_rng(1).uniform(-1, 1, (n, 5)) @ np.array(
+        [[.5, 0, 0], [.5, 0, 0], [0, .5, 0], [0, .5, 0], [0, 0, 1]])
+
+    def basis(y):
+        return np.column_stack([np.ones(len(y)), y, y**2, y[:, 0] * y[:, 1], y[:, 0] * y[:, 2],
+                                y[:, 1] * y[:, 2]])
+    out = []
+    for i, x, z, f in solved(fam, rows):
+        for seed in seeds:
+            p = pairs(fam, z, f, seed)
+            b = [balance(p, x["thresholds"], y) for y in FACTORS]
+            if None in b:
+                out.append({"row": i, "seed": seed, "strong": sum(y is None for y in b)})
+                continue
+            v = np.array([[y["miss 1/alpha_1"], y["miss 1/alpha_3"]] for y in b])
+            c = np.linalg.lstsq(basis(t), v, rcond=None)[0]
+            a = abs(basis(s) @ c)
+            k = a.max(1).argmin()
+            out.append({
+                "row": i, "seed": seed, "m_S": b[13]["m_S"], "g_st": b[13]["g_st"],
+                "equal masses": v[13], "slopes in log_3(octets, triplets, pair)": c[1:4].T,
+                "fit": abs(basis(t) @ c - v).max(), "range 1/alpha_1": [v[:, 0].min(),
+                                                                        v[:, 0].max()],
+                "share |1/alpha_1| < 2": (a[:, 0] < 2).mean(),
+                "share |1/alpha_1| < 2, |1/alpha_3| < 1": (
+                    (a[:, 0] < 2) & (a[:, 1] < 1)).mean(),
+                "smallest largest miss": a[k].max(), "both there": (basis(s[k:k + 1]) @ c)[0],
+                "factors there (octets, triplets, pair)": 3**s[k]})
+            print(json.dumps(rnd(out[-1])), flush=True)
+    return out
+
+
+def finer(fam, rows, grid=(4, 18, 16, 12)):
+    """Both conditions and the largest change of the couplings with finer grids, first row."""
+    i, x, z, _ = next(solved(fam, rows))
+    k, field = (0, 5) if x["on"] == "v1" else (1, 6)
+    change = max(abs(fam.quintic(j, p, z, grid) / fam.quintic(j, p, z) - 1)
+                 for j in range(3) for p in fam.weyl)
+    return {"row": i, "|1 + R|": [abs(fam.gap(j, z, grid)) for j in (k, 2)],
+            "second": abs(second(fam, field, z, (12, 18))), "largest change": change}
 
 
 def yukawas(fam, rows, tops=3):
@@ -408,12 +491,10 @@ def yukawas(fam, rows, tops=3):
     the smallest miss that are controlled: |I|, the two Yukawas at M_s, the lightest exchange."""
     s, s2 = SING[20], SING[40]
     up = [dl.Coupling(fam.t, (a, b, dl.HU, s, s2)) for a, b in ((122, 159), (124, 158))]
-    good = [(max(r["best within a factor 3"]["miss 1/alpha_1"] for r in x["forces"]), i)
-            for i, x in enumerate(rows) if x.get("forces") and x["forces"][0]["controlled"]]
+    good = [(max(r["best within a factor 3"]["miss 1/alpha_1"] for r in y[1]["forces"]), y)
+            for y in solved(fam, rows)]
     out = []
-    for _, i in sorted(good, reverse=True)[:tops]:
-        x = rows[i]
-        z = np.array(x["z"][0]) + 1j * np.array(x["z"][1])
+    for _, (i, x, z, _) in sorted(good, key=lambda y: -y[0])[:tops]:
         v = [abs(u.value(lt.boost(cc.boost(z)))[0]) for u in up]
         g = x["forces"][0]["equal masses"]["g_st"]
         a = x["|vevs|"][STAR.index(20)] * x["|vevs|"][STAR.index(40)]
@@ -468,20 +549,47 @@ def couplings(fam):
     return out
 
 
-def region(fam, light, old, draws=60):
-    """Points with v.z = 0: lightest state and thresholds (delta_12, delta_32, Delta_h, Delta_w)."""
-    rng, rows = np.random.default_rng(3), []
+def second(fam, i, z, n=(6, 10)):
+    """1 - c(i)_0 c(3)_2 / (c(i)_2 c(3)_0) of the quartics, i = 5 or 6. On v.z = 0 the terms of
+    order 4 in F of field i cancel together with those of 23 and 24, and this must vanish too."""
+    a, b, c, d = (fam.quartic(j, k, z, n) for j in (3, i) for k in (0, 2))
+    return 1 - c * b / (d * a)
+
+
+def region(fam, light, old, draws=24):
+    """Points with v.z = 0 and `second` = 0, the W boson n3 massive: residual, lightest state,
+    thresholds (delta_12, delta_32, Delta_h, Delta_w)."""
+    from scipy.optimize import root
+    rng, rows, vec = np.random.default_rng(3), [], old["couplings"]["vectors"]
     for i in range(draws):
-        name, size = ("v1", "v2")[i % 2], (.5, .6, .7, .8, 1., 1.3)[(i // 2) % 6]
-        basis = fam.plane(np.array(old["couplings"]["vectors"][name]))
-        zs = [size * y / np.linalg.norm(y) @ basis for y in (
-            rng.normal(size=(60 if i % 3 else 400, 3, 2)) @ [1, 1j])]
-        z = max(zs, key=lambda y: light.linear(lt.boost(cc.boost(y))))
+        name, field = (("v1", 5), ("v2", 6))[i % 2]
+        basis = fam.plane(np.array(vec[name]))
+        size = (.5, .7, .9, 1.1)[(i // 2) % 4]
+        zs = [size * y / np.linalg.norm(y) @ basis for y in rng.normal(size=(60, 3, 2)) @ [1, 1j]]
+        z0 = max(zs, key=lambda y: light.linear(lt.boost(cc.boost(y))))
+        d = rng.normal(size=(3, 2)) @ [1, 1j] @ basis
+        d /= np.linalg.norm(d)
+
+        def f(x, z0=z0, d=d, field=field):
+            z = z0 + (x[0] + 1j * x[1]) * d
+            if np.linalg.norm(z) > 2:
+                return [9., 9.]
+            h = second(fam, field, z) / (fam.n[2] @ z)
+            return [h.real, h.imag]
+        s = root(f, [0., 0.], options={"xtol": 1e-4, "maxfev": 24, "eps": 1e-4})
+        z = z0 + (s.x[0] + 1j * s.x[1]) * d
+        miss = float(np.hypot(*s.fun))
+        if miss > 3e-3 or np.linalg.norm(z) > 2:
+            print("no", name, size, miss, flush=True)
+            continue
         p = lt.boost(cc.boost(z))
-        d, b, x, h = fam.t.thresholds(p)
-        rows.append({"on": name, "|z|": size, "z": z, "lightest": light.lightest(p),
-                     "thresholds": [*d, h, h - x[-1] + x[1]], "b": b})
-        print(rows[-1]["|z|"], rows[-1]["lightest"], rows[-1]["thresholds"], flush=True)
+        row = {"on": name, "|z|": np.linalg.norm(z), "z": z, "residual": miss,
+               "lightest": light.lightest(p)}
+        if row["lightest"][0] > .1:
+            d, b, x, h = fam.t.thresholds(p)
+            row |= {"thresholds": [*d, h, h - x[-1] + x[1]], "b": b}
+        rows.append(row)
+        print(json.dumps(rnd(row)), flush=True)
     return rows
 
 
@@ -494,8 +602,10 @@ def main(args):
         new = {"region": region(fam, Light(fam, args[2]), old)}
     elif args[1] == "vacua":
         new = {"vacua": vacua(fam, old["region"])}
+    elif args[1] == "box":
+        new = {"box": box(fam, old["vacua"])}
     elif args[1] == "yukawas":
-        new = {"yukawas": yukawas(fam, old["vacua"])}
+        new = {"yukawas": yukawas(fam, old["vacua"]), "finer grids": finer(fam, old["vacua"])}
     print(json.dumps(rnd(new))[:6000])
     if save:
         OUT.write_text(json.dumps(old | rnd(new), indent=1) + "\n")

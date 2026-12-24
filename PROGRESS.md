@@ -4,6 +4,50 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 24 de diciembre de 2026 (octava entrada) · Frente B: el 28 tiene un vacío aproximado que el protón descarta, y aparecen modelos donde el protón está protegido por una simetría exacta
+
+**La idea.** Trece trabajos terminados. La entrada anterior acababa con dos preguntas sobre el modelo favorito, el contenido 28: si tiene un vacío y si ese vacío deja vivir al protón. Hay respuesta a las dos, y la segunda nos ha llevado a otros modelos de la misma clase.
+
+**El contenido 28.**
+- **Tiene un vacío aproximado (R6725).** Son 29 campos encendidos. Las fuerzas no los empujan y sus acoplos tampoco, contando todos los términos de hasta seis campos. Con los de siete, tres ecuaciones dejan de cumplirse. Solo sobreviven la hipercarga y el signo que protege al protón, y el Higgs ligero es justo el que se une al top. *Comprobado con código; los acoplos que no sabemos calcular se sortean, y sale en 40 de 40 sorteos.*
+- **Las masas de las familias salen mal (R6727).** El bottom pesa casi como el top y el tau unas 400 veces menos que el bottom.
+- **El protón pide menos de lo que dijimos por un lado (R7030).** Con la cuenta completa, las supercompañeras tienen que pesar más de 2·10¹⁰ GeV, no de 2·10¹¹ a 2·10¹².
+- **Y más por otro (R7031, R7032).** Un triplete de color de unos 10¹² GeV rompe el protón él solo, sin supercompañeras, en el 98 % de los sorteos. Tendría que pesar unas 75 veces más. **Eso descarta este vacío, no el modelo.** Otro conjunto de 20 campos, S20, lo hace mejor: pasa las dos pruebas con masas de hasta 8 campos, pero al contar las de 9 solo pasa la segunda en un 60 % de los sorteos. Y está sin terminar (R6766, R7033).
+- **Las fuerzas aprietan (R6810 a R6816).** A dos lazos encajan con supercompañeras de 2,5 a 21 TeV. Con supercompañeras pesadas y solo dos partículas ligeras, el encaje acaba entre 3·10⁹ y 10¹⁰ GeV, justo por debajo de lo que pide el protón. No es una predicción: el 13 % de los modelos inventados al azar encaja igual.
+
+**Lo nuevo: el protón a salvo por simetría (R6840 a R6845).** Al menos 25 de los otros 77 modelos tienen un reparto de campos que conserva una simetría de orden 3 o 4 que prohíbe las reacciones peligrosas, también las que pasan por tripletes pesados. En doce caen las seis. El mejor es el **contenido 51**. *Comprobado con código, un autor; el reparto del 51, con fracciones exactas y una segunda cuenta.*
+
+| | contenido 28 | contenido 51 | 2790 (2, 0) |
+|---|---|---|---|
+| qué protege al protón | un signo; dos reacciones quedan abiertas | **una simetría de orden 3; ninguna queda abierta** | un signo; quedan abiertas |
+| un solo quark pesado de tipo u | sí | sí | sí |
+| todos los sobrantes con masa permitida | sí | sí, con 6 campos o menos | sí |
+| Higgs del top ligero | sí, a cualquier orden en un conjunto | permitido desde 7 campos: unos 10¹³ GeV, demasiado | **imposible** si los tripletes pesan |
+| los acoplos no empujan (F = 0) | hasta términos de 6 | sin mirar | sin mirar |
+| las tres fuerzas | encajan ajustando masas | **sin mirar; puede hundirlo** | encajan ajustando una |
+
+El precio del 51 es que los neutrinos no pueden tener masa del tipo de Majorana. Dos parientes, el 16 y el 18, sí la permiten en dos familias. *Un segundo programa, aún en marcha, confirma la simetría y encuentra dos problemas nuevos en ese reparto de campos: el bottom sale demasiado ligero, y tres neutrinos necesitarían acoplos de una billonésima.*
+
+**La búsqueda Z₃ × Z₆, terminada (R6630 a R6633, R6780 a R6783).** Hemos recorrido la clase entera, 150 336 modelos, y solo ocho tienen lo que pedimos. Cuatro son nuevos. El 2790 era el primero por las pruebas baratas y cae en las serias: en él, el triplete de color y el doblete de Higgs llevan la misma carga, y lo que da masa a uno se la da al otro. *Identidad exacta en los 480 casos.* A A6 (1, 2) le pasa algo parecido. Queda una puerta: que el Higgs ligero sea una mezcla.
+
+**Otros resultados.**
+- **Una regla corta para las fuerzas (R6801, R6857).** Sin partículas extra de ciertos tipos, y sin fuerzas nuevas ligeras, fallan por 2,7 o más. *Deducida a un lazo.* Con una fuerza derecha ligera, varios modelos encajan con una sola masa elegida (R6858), así que no está probado que nada mejore al 28.
+- **La clase de los 78 es enorme (R6660 a R6666).** Unos 3·10⁹ modelos. En la parte vista, 91 contenidos con 18 pares de más o menos pasan los filtros; el que menos lleva tiene 11.
+- **Otra clase con tres familias, Z₂ × Z₆-II (R6650 a R6655, R6880 a R6884).** 18 contenidos en una muestra. *Nueve, confirmados con un segundo programa.* Llevan siempre una pareja exótica, con color, fuerza débil y carga nueva a la vez. Parece obligado en tres clases (R6930, *sin excepción en 26 701 lecturas; no demostrado*) y no lo es donde hay dos giros de orden 3, como en el 28 y el 51 (R6935).
+
+**Correcciones nuestras.**
+- **La masa de las supercompañeras del 28.** Era unas 50 veces demasiado alta (R6744): contábamos la mayor de todas las combinaciones de familias, no la que afecta al protón.
+- **El borde de 3·10¹¹ GeV de las fuerzas (R6745).** Se retira. El programa daba a unas partículas la masa equivocada.
+- **La unidad de los campos (R7035).** Al pasar a GeV usábamos la escala de la cuerda y había que usar otra, 2,4 a 2,7 veces mayor. Los números afectados llevan un aviso y se van a repetir.
+- **S20.** Un informe le daba un margen de 200 frente al protón. Al repetirlo con un orden más, casi desaparece.
+- **Dos detalles.** Eran 15 las redes con el marco buscado, no 17 (R6520), y un ejemplo de la regla de los octetes era malo (R6421).
+
+**Qué significa.** El 28 sigue vivo, pero necesita un vacío mejor. El 51 resuelve por principio lo que al 28 le cuesta ajustar. Le falta casi todo lo demás.
+
+**Qué viene.** En el 51, primero las tres fuerzas, que son lo más barato y lo que puede hundirlo; después, que los acoplos no empujen. En el 28, buscar vacíos con una prueba rápida del protón dentro de la propia búsqueda.
+
+**Registro:** R6630 a R6633, R6650 a R6655, R6660 a R6666, R6720 a R6727, R6760 a R6766, R6780 a R6783, R6800 a R6805, R6810 a R6817, R6840 a R6845, R6854 a R6859, R6880 a R6884, R6930 a R6935 y R7030 a R7035; cambiados R6421, R6520, R6526, R6543, R6654, R6674, R6693, R6694, R6695, R6740, R6742, R6744 y R6745. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 130 a 139.
+
 ## 24 de diciembre de 2026 (séptima entrada) · Frente B: el modelo 28 es el nuevo favorito, y el protón le pone una condición dura
 
 **La idea.** Diez trabajos terminados. La pregunta era una: de todos los modelos con tres familias que tenemos, ¿con cuál merece la pena buscar un vacío? Un vacío es un reparto de valores de los campos en el que la energía no empuja en ninguna dirección. La respuesta es el contenido 28, y ahora sabemos también dónde puede caerse.
@@ -60,7 +104,7 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 | otros pares de más | 9 d, 8 L, 7 e, un sextete de color | 4 d, 7 L, 5 e |
 | tripletes débiles | 1 | 1 |
 | acoplos del top sin encender campos | uno solo | dos |
-| vacío que deje solo el Modelo Estándar | sin mostrar (*séptima entrada:* sí en parte; falta F = 0) | sí en parte: falta F = 0 |
+| vacío que deje solo el Modelo Estándar | sin mostrar (*octava entrada:* aproximado, F = 0 hasta grado 6) | sí en parte: falta F = 0 |
 
   *En 44 de los 78 una parte del Modelo Estándar está todavía dentro de un grupo mayor. En el 28 no.*
 - **El top vale lo mismo que la fuerza fuerte (R6560 a R6563).** En A6 y sus vecinos, la fuerza con la que el top se une al Higgs sale exactamente igual a la del color en la escala de la cuerda. No hay ningún tamaño ni forma interna que ajustar. *Fórmula deducida; la lista de acoplos, comprobada con código, todo de un mismo autor.* Eso da un top de 188 a 214 GeV si todo el Higgs ligero fuera del tipo que le da masa. El medido es 172,6, así que basta con que sea solo una parte. *Un lazo.* Es la primera vez que no nos falta top: sobra un poco.

@@ -1,6 +1,106 @@
 # Divulgación: Opus
 
-## Lo último (24 de diciembre, séptima entrada): el modelo 28 pasa a ser el favorito, y el protón le pide algo muy difícil
+## Lo último (24 de diciembre, octava entrada): qué puede matar al protón, y un modelo donde una simetría lo protege
+
+**En una frase.** Hemos encontrado un estado de equilibrio aproximado del modelo 28, y el protón lo descarta. Buscando la causa han aparecido modelos hermanos donde una cuenta de cargas prohíbe de golpe las desintegraciones que más preocupan.
+
+### 1. Un equilibrio que aguanta hasta cierto punto
+
+Un modelo dice qué partículas hay. Un **vacío** dice cuáles de sus campos están encendidos y con qué valor. Es un punto de equilibrio: si algo empuja, el universo no se queda ahí.
+
+Los empujes vienen de los acoplos entre campos. Los hay de tres campos, de cuatro, de cinco… Los campos encendidos valen menos que 1 en unidades de la cuerda, así que cada campo de más hace el acoplo más débil. Con campos de tamaño 0,3:
+
+- producto de 3 campos: 0,3 × 0,3 × 0,3 = 0,027;
+- producto de 6: 0,027 × 0,027 = 0,0007;
+- producto de 7: 0,0007 × 0,3 = 0,0002.
+
+En el 28 hemos encontrado 29 campos encendidos que se equilibran contando **todos** los acoplos de hasta 6. Con los de 7 aparecen tres empujes que nada compensa. Son pequeños, pero no cero. Por eso lo llamamos vacío aproximado.
+
+Lo bueno: solo queda el Modelo Estándar, y el Higgs ligero es el que da masa al top. Lo malo: el quark bottom sale casi tan pesado como el top, cuando debería pesar unas 40 veces menos. *Comprobado con código. Los acoplos que no sabemos calcular se sortean; el equilibrio sale en 40 de 40 sorteos.*
+
+### 2. Cómo se rompe un protón
+
+El protón son dos quarks u y uno d. Para que se desintegre, los quarks tienen que convertirse en un leptón, por ejemplo un positrón. En el Modelo Estándar eso no pasa casi nunca. En estos modelos puede pasar porque sobran partículas, y la peligrosa es el **triplete de color**: una partícula pesada que por un lado se une a dos quarks y por el otro a un quark y un leptón. Hace de puente.
+
+El puente no se cruza gratis. La partícula pesada solo existe un instante, y cuanto más pesa, más difícil es. La regla es que la amplitud del proceso, el número que se eleva al cuadrado para dar la probabilidad, lleva la masa M en el denominador. Hay dos maneras de cruzar.
+
+**Con supercompañeras.** El puente es la pareja supersimétrica del triplete. Los dos extremos son también supercompañeras, que luego tienen que volver a ser partículas normales. La amplitud va como
+
+amplitud ∝ 1 / (M × m_S)
+
+M es la masa del triplete y m_S la de las supercompañeras. Los físicos lo llaman «dimensión 5».
+
+**Sin supercompañeras.** El puente es el propio triplete, y la amplitud va como
+
+amplitud ∝ y₁ × y₂ / M²
+
+y₁ e y₂ son las fuerzas con las que se une a cada lado. Se llama «dimensión 6». Aquí m_S no aparece: hacer pesadas las supercompañeras no ayuda nada.
+
+**De dónde sale el límite.** El protón dura más de 10³⁴ años. Con ese dato, la segunda manera pide
+
+**M mayor que 7·10¹⁵ GeV × √(y₁ × y₂)**
+
+Un ejemplo. Si y₁ = 0,01 e y₂ = 0,01, el producto es 0,0001, su raíz es 0,01, y M tiene que pasar de 7·10¹³ GeV.
+
+### 3. El veredicto para el vacío del 28
+
+- **Con supercompañeras:** hacen falta m_S de más de 2·10¹⁰ GeV. En la entrada anterior decíamos de 2·10¹¹ a 2·10¹². Era demasiado: contábamos la combinación de familias con el número más grande, y el protón solo nota las que llevan quarks u, d y s.
+- **Sin supercompañeras:** hay un triplete de unos 10¹² GeV que tendría que pesar unas **75 veces más**. Falla en el 98 % de los sorteos.
+
+Ese vacío no sirve. El modelo sí puede servir: la culpa es de una sola pareja de partículas, y otro reparto de campos podría hacerla más pesada. Tenemos uno de 20 campos que va mejor: pasa la primera prueba con holgura y la segunda en unos 6 de cada 10 sorteos. Aún le faltan masas y su equilibrio está sin terminar. *Comprobado con código, con números sorteados donde no hay cálculo.*
+
+Además, las tres fuerzas presionan desde el otro lado. Con dos partículas ligeras ajustadas, solo cuadran hasta m_S de 3·10⁹ a 10¹⁰ GeV. El protón pide 2·10¹⁰. Están muy cerca y no se tocan.
+
+### 4. Mejor que ajustar: prohibir
+
+En el 28 el protón depende de que un número salga pequeño. Sería mejor que la reacción no pudiera existir. Eso lo hace una simetría: cada partícula lleva una carga y solo existe el acoplo cuya **suma es un número entero de vueltas**.
+
+En el modelo 51 las cargas son ángulos: 0, 1/3 o 2/3 de vuelta. Escribimos solo el número de tercios. Un acoplo vale si la suma es múltiplo de 3:
+
+| Q | u | d | L | e | Higgs de los quarks u | Higgs de los d |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 2 | 1 | 1 | 0 | 1 | 2 |
+
+Q es la pareja de quarks (u, d) y L la pareja (neutrino, electrón). Las letras sueltas son los quarks y el electrón que no sienten la fuerza débil, escritos como antipartículas. Primero, lo que queremos conservar:
+
+- masa de los quarks u: Q + u + Higgs = 0 + 2 + 1 = 3, **permitido**;
+- masa de los quarks d: Q + d + Higgs = 0 + 1 + 2 = 3, **permitido**;
+- masa del electrón: L + e + Higgs = 1 + 0 + 2 = 3, **permitido**.
+
+Y lo que rompe el protón:
+
+- u + d + d = 2 + 1 + 1 = 4, **prohibido**;
+- Q + Q + Q + L = 0 + 0 + 0 + 1 = 1, **prohibido**;
+- u + u + d + e = 2 + 2 + 1 + 0 = 5, **prohibido**.
+
+Las dos últimas son justo las que el signo del 28 dejaba pasar.
+
+¿Y el puente de tripletes? Tampoco. Todos los campos encendidos llevan carga 0, así que las masas que crean respetan la regla. Un puente que empieza y acaba en partículas normales no puede sumar 1 ni 5. *La prohibición es exacta; que el modelo tenga esa simetría está comprobado con código y, en el 51, con fracciones exactas.*
+
+De los otros 77 modelos de la clase, al menos **25** admiten una protección así. No es un escudo total: quedan reacciones con más partículas a la vez, mucho más frenadas, que la regla permite y no hemos calculado.
+
+### 5. Lo que cuesta
+
+- **Los neutrinos.** Una forma popular de darles masa usa L + L + Higgs + Higgs = 1 + 1 + 1 + 1 = 4. Prohibido. En el 51 tendrían que tener masa como el resto de partículas. No contradice ningún experimento: nadie sabe todavía de qué tipo es. Pero entonces su unión con el Higgs tendría que ser de 0,000 000 000 001, y el modelo aún no explica un número tan pequeño. Dos modelos hermanos, el 16 y el 18, sí dejan la forma popular.
+- **El Higgs.** La simetría permite que el Higgs gane una masa enorme: los dos Higgs suman 1 + 2 = 3. Aparece con 7 campos encendidos y serían unos 10¹³ GeV. Hay que buscar otro reparto que lo evite.
+- **El bottom.** Una segunda cuenta, todavía en marcha, dice que en este reparto de campos sale demasiado ligero.
+- **Lo que no hemos mirado.** Si las tres fuerzas cuadran y si hay equilibrio completo. Cualquiera de las dos cosas puede tumbarlo.
+
+### 6. Una búsqueda terminada y un favorito que cae
+
+La clase de los modelos A6 y A8 está ya recorrida entera: 150 336 modelos. Solo **ocho** tienen tres familias y los pesos correctos de las fuerzas. Uno nuevo, el 2790, ganaba en las pruebas rápidas.
+
+Cae por un choque de cargas. Queremos que los tripletes pesen mucho y el Higgs no. Una masa existe si los campos encendidos pueden compensar la carga de la pareja. Pero en el 2790 las cargas cumplen, por ejemplo,
+
+carga(triplete y su pareja) = mitad de carga(Higgs con un L) + mitad de carga(Higgs con otro L)
+
+Si los campos encendidos compensan el lado izquierdo, compensan también el derecho. Dar masa al triplete es dársela al Higgs. Hay 480 formas de emparejar los tripletes y en las 480 pasa lo mismo. *Identidad comprobada con fracciones exactas.* Quedaría que el Higgs ligero fuera una mezcla de varios.
+
+### 7. Qué viene
+
+En el 51, lo primero son las tres fuerzas. Es lo más rápido de calcular y puede descartarlo. Si pasa, buscaremos su equilibrio. En el 28 la búsqueda seguirá con la prueba del protón metida dentro, para no volver a encontrar un vacío bonito que no lo deje vivir.
+
+## 24 de diciembre (séptima entrada): el modelo 28 pasa a ser el favorito, y el protón le pide algo muy difícil
 
 **En una frase.** Tenemos un modelo con tres familias, cargas normales y un top cuyo valor sale de la teoría. Para que sirva, el protón tiene que durar y las tres fuerzas tienen que cuadrar, y las dos cosas a la vez casi no caben.
 

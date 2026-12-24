@@ -1,0 +1,90 @@
+# A 6000 1 local/s_A.jsonl
+{'quotients by x': 21, 'frame with half-integral products': 50, 'models': 2000, 'with extra neutral vectors': 0, 'eta^b trivial on the left, skipped': 9} | outside SU(5): {0: 760, 1: 55, 2: 184, 4: 62, 6: 4, 8: 5} | inside: {0: 432, 1: 64, 2: 238, 3: 30, 4: 113, 5: 8, 6: 24, 7: 6, 8: 6, 12: 1} | net Q outside, readings: {0: 7632, 1: 1453, 2: 3510, 3: 683, 4: 1702, 5: 179, 6: 941, 7: 103, 8: 314, 10: 3, 12: 58} 172 s
+{'quotients by x': 41, 'frame with half-integral products': 102, 'models': 4000, 'with extra neutral vectors': 0, 'eta^b trivial on the left, skipped': 24} | outside SU(5): {0: 1548, 1: 112, 2: 373, 4: 149, 6: 11, 8: 13} | inside: {0: 871, 1: 139, 2: 449, 3: 61, 4: 227, 5: 14, 6: 47, 7: 10, 8: 18, 10: 1, 12: 1, 16: 1} | net Q outside, readings: {0: 15827, 1: 3229, 2: 7210, 3: 1457, 4: 3589, 5: 344, 6: 1636, 7: 167, 8: 618, 10: 12, 12: 83, 14: 4, 16: 10} 336 s
+{'quotients by x': 61, 'frame with half-integral products': 158, 'models': 6000, 'with extra neutral vectors': 0, 'eta^b trivial on the left, skipped': 30} | outside SU(5): {0: 2332, 1: 175, 2: 563, 4: 248, 6: 15, 8: 25} | inside: {0: 1254, 1: 206, 2: 685, 3: 78, 4: 363, 5: 20, 6: 66, 7: 15, 8: 32, 10: 1, 12: 1, 16: 1} | net Q outside, readings: {0: 24382, 1: 5035, 2: 11638, 3: 2099, 4: 5822, 5: 501, 6: 2383, 7: 309, 8: 1221, 10: 18, 12: 123, 14: 4, 16: 10} 494 s
+{'quotients by x': 61, 'frame with half-integral products': 158, 'models': 6000, 'with extra neutral vectors': 0, 'eta^b trivial on the left, skipped': 30} | outside SU(5): {0: 2332, 1: 175, 2: 563, 4: 248, 6: 15, 8: 25} | inside: {0: 1254, 1: 206, 2: 685, 3: 78, 4: 363, 5: 20, 6: 66, 7: 15, 8: 32, 10: 1, 12: 1, 16: 1} | net Q outside, readings: {0: 24382, 1: 5035, 2: 11638, 3: 2099, 4: 5822, 5: 501, 6: 2383, 7: 309, 8: 1221, 10: 18, 12: 123, 14: 4, 16: 10} 494 s
+peak MB [99, 104] 502 s
+# B 6000 2 local/s_B.jsonl
+HIT 3 A1_2 x A2_2 x A3_2 x A4_1 0
+HIT 3 A1_2 x A1_2 x A3_1 x A3_2 0
+HIT 3 A1_2 x A1_2 x A3_1 x A3_2 0
+HIT 3 A1_2 x A1_2 x A3_1 x A3_2 0
+HIT 3 A1_2 x A1_2 x A3_2 x A4_1 0
+HIT 3 A2_2 x A2_2 x A2_2 x A4_1 0
+HIT 3 A1_2 x A2_2 x A3_2 x A4_1 0
+HIT 3 A1_2 x A2_2 x A3_2 x A4_1 0
+{'quotients by x': 21, 'frame with half-integral products': 93, 'models': 2000, 'with extra neutral vectors': 0, 'eta^b trivial on the left, skipped': 6} | outside SU(5): {0: 816, 1: 97, 2: 248, 3: 8, 4: 147, 6: 6, 8: 10} | inside: {0: 431, 1: 80, 2: 241, 3: 58, 4: 165, 5: 23, 6: 31, 7: 3, 8: 19, 9: 1, 10: 1, 12: 4} | net Q outside, readings: {0: 13215, 1: 2048, 2: 6054, 3: 1086, 4: 3883, 5: 525, 6: 1098, 7: 159, 8: 779, 9: 32, 10: 32, 11: 28, 12: 127, 13: 4, 14: 16, 16: 26} 169 s
+HIT 3 A1_2 x A1_2 x A3_2 x A4_1 0
+HIT 3 A2_2 x A2_2 x A2_2 x A3_1 0
+HIT 3 A2_2 x A2_2 x A2_2 x A3_1 0
+HIT 3 A1_2 x A1_2 x A3_2 x A4_1 0
+HIT 3 A1_2 x A2_2 x A2_2 x A4_1 0
+HIT 3 A1_2 x A1_2 x A3_2 x A4_1 0
+HIT 3 A1_2 x A2_2 x A3_2 x A4_1 0
+HIT 3 A1_2 x A2_2 x A3_1 x A3_2 0
+HIT 3 A2_2 x A2_2 x A2_2 x A3_1 0
+HIT 3 A1_2 x A1_2 x A3_2 x A4_1 0
+HIT 3 A1_2 x A2_2 x A3_2 x A4_1 0
+HIT 3 A2_2 x A2_2 x A2_2 x A4_1 0
+HIT 3 A1_2 x A2_2 x A3_2 x A4_1 0
+{'quotients by x': 41, 'frame with half-integral products': 182, 'models': 4000, 'with extra neutral vectors': 0, 'eta^b trivial on the left, skipped': 15} | outside SU(5): {0: 1629, 1: 180, 2: 485, 3: 21, 4: 282, 6: 10, 8: 26} | inside: {0: 855, 1: 180, 2: 470, 3: 112, 4: 315, 5: 53, 6: 61, 7: 10, 8: 44, 9: 3, 10: 4, 12: 6, 14: 1} | net Q outside, readings: {0: 26610, 1: 4153, 2: 12251, 3: 2206, 4: 7927, 5: 1017, 6: 2355, 7: 323, 8: 1757, 9: 70, 10: 166, 11: 33, 12: 177, 13: 17, 14: 27, 16: 44} 352 s
+HIT 3 A1_2 x A1_2 x A3_2 x A4_1 0
+HIT 3 A1_2 x A2_2 x A3_1 x A3_2 0
+HIT 3 A2_2 x A2_2 x A2_2 x A3_1 0
+HIT 3 A2_2 x A2_2 x A2_2 x A4_1 0
+HIT 3 A2_2 x A2_2 x A2_2 x A3_1 0
+HIT 3 A1_2 x A1_2 x A3_1 x A3_2 0
+HIT 3 A2_2 x A2_2 x A2_2 x A4_1 0
+HIT 3 A2_2 x A2_2 x A2_2 x A3_1 0
+HIT 3 A1_2 x A2_2 x A3_2 x A4_1 0
+HIT 3 A1_2 x A1_2 x A3_1 x A3_2 0
+HIT 3 A1_2 x A2_2 x A3_2 x A4_1 0
+HIT 3 A1_2 x A1_2 x A3_1 x A3_2 0
+HIT 3 A2_2 x A2_2 x A2_2 x A3_1 0
+{'quotients by x': 61, 'frame with half-integral products': 264, 'models': 6000, 'with extra neutral vectors': 0, 'eta^b trivial on the left, skipped': 26} | outside SU(5): {0: 2412, 1: 259, 2: 765, 3: 34, 4: 438, 6: 19, 8: 34} | inside: {0: 1262, 1: 288, 2: 691, 3: 173, 4: 486, 5: 77, 6: 90, 7: 17, 8: 63, 9: 3, 10: 6, 12: 9, 14: 1} | net Q outside, readings: {0: 40276, 1: 6054, 2: 19056, 3: 3422, 4: 12035, 5: 1496, 6: 3822, 7: 441, 8: 2546, 9: 93, 10: 213, 11: 36, 12: 288, 13: 20, 14: 27, 16: 54} 507 s
+{'quotients by x': 61, 'frame with half-integral products': 264, 'models': 6000, 'with extra neutral vectors': 0, 'eta^b trivial on the left, skipped': 26} | outside SU(5): {0: 2412, 1: 259, 2: 765, 3: 34, 4: 438, 6: 19, 8: 34} | inside: {0: 1262, 1: 288, 2: 691, 3: 173, 4: 486, 5: 77, 6: 90, 7: 17, 8: 63, 9: 3, 10: 6, 12: 9, 14: 1} | net Q outside, readings: {0: 40276, 1: 6054, 2: 19056, 3: 3422, 4: 12035, 5: 1496, 6: 3822, 7: 441, 8: 2546, 9: 93, 10: 213, 11: 36, 12: 288, 13: 20, 14: 27, 16: 54} 507 s
+peak MB [99, 105] 513 s
+# A 3000 3 local/s_Ad.jsonl delta
+HIT 3 A1_2 x A1_2 x A1_2 x A2_1 x A2_2 0
+HIT 3 A1_2 x A2_1 x A2_2 x A2_2 0
+HIT 3 A1_2 x A2_2 x A2_2 x A3_1 0
+HIT 3 A1_2 x A1_2 x A1_2 x A2_2 x A3_1 0
+{'quotients by x': 21, 'frame with half-integral products': 64, 'models': 2000, 'with extra neutral vectors': 0, 'eta^b trivial on the left, skipped': 6, 'neighbours with det 192, not used': 2} | outside SU(5): {0: 761, 1: 101, 2: 134, 3: 4, 4: 55, 6: 2, 8: 9} | inside: {0: 279, 1: 120, 2: 103, 3: 55, 4: 38, 5: 9, 6: 8, 8: 9} | net Q outside, readings: {0: 9768, 1: 3124, 2: 3385, 3: 1379, 4: 1459, 5: 176, 6: 519, 7: 63, 8: 352, 9: 21, 12: 9} 328 s
+HIT 3 A1_2 x A1_2 x A1_2 x A2_1 x A2_2 0
+HIT 3 A1_2 x A2_1 x A2_2 x A2_2 0
+HIT 3 A1_2 x A2_2 x A2_2 x A3_1 0
+HIT 3 A1_2 x A1_2 x A1_2 x A2_2 x A3_1 0
+{'quotients by x': 21, 'frame with half-integral products': 64, 'models': 2000, 'with extra neutral vectors': 0, 'eta^b trivial on the left, skipped': 6, 'neighbours with det 192, not used': 2} | outside SU(5): {0: 761, 1: 101, 2: 134, 3: 4, 4: 55, 6: 2, 8: 9} | inside: {0: 279, 1: 120, 2: 103, 3: 55, 4: 38, 5: 9, 6: 8, 8: 9} | net Q outside, readings: {0: 9768, 1: 3124, 2: 3385, 3: 1379, 4: 1459, 5: 176, 6: 519, 7: 63, 8: 352, 9: 21, 12: 9} 359 s
+HIT 3 A1_2 x A1_2 x A1_2 x A2_1 x A2_2 0
+HIT 3 A1_2 x A1_2 x A1_2 x A2_1 x A2_2 0
+{'quotients by x': 31, 'frame with half-integral products': 100, 'models': 3000, 'with extra neutral vectors': 0, 'eta^b trivial on the left, skipped': 8, 'neighbours with det 192, not used': 2} | outside SU(5): {0: 1095, 1: 157, 2: 210, 3: 6, 4: 83, 6: 2, 8: 11} | inside: {0: 438, 1: 189, 2: 175, 3: 81, 4: 72, 5: 23, 6: 17, 8: 12, 9: 1} | net Q outside, readings: {0: 13053, 1: 4539, 2: 4651, 3: 1936, 4: 2148, 5: 297, 6: 645, 7: 88, 8: 441, 9: 21, 10: 8, 12: 9} 522 s
+outside SU(5), (F/2 root, complete families): {(False, 0): 979, (False, 2): 118, (False, 4): 77, (False, 6): 2, (False, 8): 11, (True, 0): 512, (True, 1): 157, (True, 2): 92, (True, 3): 6, (True, 4): 6}
+peak MB [108, 115] 531 s
+HIT 3 A1_2 x A2_2 x A2_2 x A3_1 0
+HIT 3 A1_2 x A1_2 x A3_2 x A4_1 0
+HIT 3 A1_2 x A2_2 x A3_2 x A4_1 0
+HIT 3 A2_2 x A2_2 x A2_2 x A3_1 0
+HIT 3 A1_2 x A2_1 x A2_2 x A2_2 0
+{'quotients by x': 21, 'frame with half-integral products': 81, 'models': 2000, 'with extra neutral vectors': 0, 'eta^b trivial on the left, skipped': 6} | outside SU(5): {0: 675, 1: 110, 2: 199, 3: 5, 4: 85, 6: 5, 8: 2} | inside: {0: 336, 1: 163, 2: 194, 3: 69, 4: 95, 5: 12, 6: 18, 8: 3, 10: 1} | net Q outside, readings: {0: 11081, 1: 3892, 2: 5070, 3: 1459, 4: 2595, 5: 291, 6: 780, 7: 111, 8: 333, 9: 4, 10: 40, 11: 6, 12: 21} 407 s
+{'quotients by x': 31, 'frame with half-integral products': 115, 'models': 3000, 'with extra neutral vectors': 0, 'eta^b trivial on the left, skipped': 11, 'neighbours with det 192, not used': 2} | outside SU(5): {0: 1055, 1: 172, 2: 316, 3: 5, 4: 142, 6: 5, 8: 11} | inside: {0: 526, 1: 242, 2: 308, 3: 105, 4: 162, 5: 19, 6: 31, 7: 5, 8: 13, 10: 1} | net Q outside, readings: {0: 17355, 1: 5466, 2: 7990, 3: 2035, 4: 4051, 5: 441, 6: 1170, 7: 170, 8: 670, 9: 10, 10: 59, 11: 9, 12: 62} 572 s
+outside SU(5), (F/2 root, complete families): {(False, 0): 977, (False, 2): 134, (False, 4): 114, (False, 6): 5, (False, 8): 8, (True, 0): 529, (True, 1): 172, (True, 2): 185, (True, 3): 5, (True, 4): 28, (True, 8): 3}
+peak MB [108, 115] 581 s
+{'quotients by x': 21, 'frame with half-integral products': 47, 'models': 2000, 'with extra neutral vectors': 0, 'eta^b trivial on the left, skipped': 10} | outside SU(5): {0: 745, 1: 59, 2: 188, 4: 59, 6: 4, 8: 4} | inside: {0: 426, 1: 80, 2: 237, 3: 24, 4: 98, 5: 4, 6: 34, 7: 5, 8: 5, 12: 1} | net Q outside, readings: {0: 6999, 1: 1709, 2: 3339, 3: 783, 4: 1420, 5: 224, 6: 600, 7: 81, 8: 299, 10: 4, 12: 4, 14: 9} 149 s
+{'quotients by x': 21, 'frame with half-integral products': 47, 'models': 2000, 'with extra neutral vectors': 0, 'eta^b trivial on the left, skipped': 10} | outside SU(5): {0: 745, 1: 59, 2: 188, 4: 59, 6: 4, 8: 4} | inside: {0: 426, 1: 80, 2: 237, 3: 24, 4: 98, 5: 4, 6: 34, 7: 5, 8: 5, 12: 1} | net Q outside, readings: {0: 6999, 1: 1709, 2: 3339, 3: 783, 4: 1420, 5: 224, 6: 600, 7: 81, 8: 299, 10: 4, 12: 4, 14: 9} 149 s
+outside SU(5), (F/2 root, complete families): {(False, 0): 599, (False, 2): 33, (False, 4): 47, (False, 6): 4, (False, 8): 4, (True, 0): 475, (True, 1): 59, (True, 2): 155, (True, 4): 12}
+peak MB [103, 103] 156 s
+HIT 3 A1_2 x A1_2 x A3_1 x A3_2 0
+HIT 3 A1_2 x A2_2 x A3_1 x A3_2 0
+HIT 3 A1_2 x A1_2 x A3_2 x A4_1 0
+HIT 3 A1_2 x A2_2 x A2_2 x A4_1 0
+HIT 3 A1_2 x A2_2 x A3_2 x A4_1 0
+HIT 3 A1_2 x A2_2 x A3_2 x A4_1 0
+HIT 3 A1_2 x A2_2 x A3_2 x A4_1 0
+HIT 3 A2_2 x A2_2 x A2_2 x A4_1 0
+HIT 3 A1_2 x A2_2 x A3_2 x A4_1 0
+HIT 3 A1_2 x A1_2 x A3_2 x A4_1 0
+HIT 3 A1_2 x A2_2 x A3_2 x A4_1 0
+{'quotients by x': 21, 'frame with half-integral products': 85, 'models': 2000, 'with extra neutral vectors': 0, 'eta^b trivial on the left, skipped': 6} | outside SU(5): {0: 814, 1: 79, 2: 272, 3: 11, 4: 137, 6: 7, 8: 17} | inside: {0: 438, 1: 123, 2: 239, 3: 47, 4: 139, 5: 22, 6: 30, 7: 8, 8: 22, 9: 4, 10: 6, 12: 3, 16: 2, 24: 1} | net Q outside, readings: {0: 13777, 1: 2133, 2: 6486, 3: 1062, 4: 3911, 5: 314, 6: 1471, 7: 178, 8: 965, 9: 15, 10: 73, 11: 24, 12: 85, 16: 17} 168 s
+{'quotients by x': 21, 'frame with half-integral products': 85, 'models': 2000, 'with extra neutral vectors': 0, 'eta^b trivial on the left, skipped': 6} | outside SU(5): {0: 814, 1: 79, 2: 272, 3: 11, 4: 137, 6: 7, 8: 17} | inside: {0: 438, 1: 123, 2: 239, 3: 47, 4: 139, 5: 22, 6: 30, 7: 8, 8: 22, 9: 4, 10: 6, 12: 3, 16: 2, 24: 1} | net Q outside, readings: {0: 13777, 1: 2133, 2: 6486, 3: 1062, 4: 3911, 5: 314, 6: 1471, 7: 178, 8: 965, 9: 15, 10: 73, 11: 24, 12: 85, 16: 17} 168 s
+outside SU(5), (F/2 root, complete families): {(False, 0): 796, (False, 2): 84, (False, 4): 92, (False, 6): 7, (False, 8): 13, (True, 0): 449, (True, 1): 79, (True, 2): 188, (True, 3): 11, (True, 4): 45, (True, 8): 4}
+peak MB [100, 103] 174 s

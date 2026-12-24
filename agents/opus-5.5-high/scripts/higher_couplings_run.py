@@ -173,7 +173,7 @@ def quartics(path, out):
     print("control, one sign changed:", w.violation(bad))
     group = multiplets(w, len(al.fields))
     cls = defaultdict(list)
-    for t, z in lam.items():
+    for t in lam:
         cls[tuple(sorted(group[i] for i in t))].append(t)
     level = lambda z: None if abs(z) < 1e-5 else 6 * np.log2(abs(z) / LAM)  # noqa: E731
     lv = {t: level(z) for t, z in lam.items()}

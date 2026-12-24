@@ -153,7 +153,7 @@ class Exact:
                 z[tuple(np.array(ij).T)] = 0
                 (self.tops if generic_rank(z) == 1 else self.heavy).add(t)
         self.tops, self.heavy = sv.least(self.tops), sv.least(self.heavy)
-        self.programs, self.cover = 0, []
+        self.programs, self.cover, self.zero = 0, [], {}
 
     def restrict(self, h, pairs, order=5):
         """Only sets with a one-family top of the doublet h, without the two-family monomials of h
@@ -174,6 +174,27 @@ class Exact:
                      if not any(z <= t for z in two)]
         self.cuts += two
         return bool(self.tops) and all(self.cover)
+
+    def light_higgs(self, hs, ls, some_h, some_l=(), order=5):
+        """Only sets where the matrix H L of the parity of the Higgs has a block of zeros R x C with
+        R + C = its size + 1, with one of ``some_h`` in R (and of ``some_l`` in C): a light pair to
+        all orders."""
+        g, self.lines = self.m.flip["H", "L"], (list(hs), list(ls), some_h, some_l)
+        self.zero = {(i, j): sv.least(sv.monomials(self.m.n, self.on, (self.m.m["H"][i], g[j]),
+                                                   order)) for i in hs for j in ls}
+
+    def mass(self, a, rows, cols):
+        """New monomial of the block of zeros inside a, or None."""
+        g = self.m.flip["H", "L"]
+        for i, j in itertools.product(rows, cols):
+            off = self.m.m["H"][i], g[j]
+            x = self.o.solve(off, a, 3)
+            t = (frozenset(np.flatnonzero(x > .5).tolist()) if x is not None else
+                 next(iter(self.o.cubic(list(off), a)), None))
+            if t is not None:
+                self.zero[i, j] = [*self.zero[i, j], frozenset(t)]
+                return True
+        return False
 
     def monomial(self, a):
         """Support of a monomial of W inside a, or None (None: none at any order / up to cap)."""
@@ -196,7 +217,9 @@ class Exact:
     def largest(self):
         """Largest D-flat set without known cuts, with a top, not inside a found set."""
         n, tops = len(self.on), [t for z in (self.tops, *self.cover) for t in z]
-        cols, some = 2 * n + 1 + len(tops), 2 * n + 1
+        base, some = 2 * n + 1 + len(tops), 2 * n + 1
+        hs, ls, *some_hl = self.lines if self.zero else ([], [])
+        cols = base + len(hs) + len(ls)
         rows, lo, hi = [], [], []
 
         def add(terms, low, high):
@@ -219,18 +242,31 @@ class Exact:
         for z in (self.tops, *self.cover):
             add({some + j: 1 for j in range(len(z))}, 1, np.inf)
             some += len(z)
+        for (i, j), ts in self.zero.items():
+            for t in ts:
+                add({**{self.x[i]: 1 for i in t}, base + hs.index(i): 1,
+                     base + len(hs) + ls.index(j): 1}, -np.inf, len(t) + 1)
+        if self.zero:
+            add({k: 1 for k in range(base, cols)}, max(len(hs), len(ls)) + 1, np.inf)
+            for z, at, off in ((some_hl[0], hs, base), (some_hl[1], ls, base + len(hs))):
+                if z:
+                    add({off + at.index(i): 1 for i in z}, 1, np.inf)
         r = [i for i, t in enumerate(rows) for _ in t]
         c = [j for t in rows for j in t]
         v = [float(z) for t in rows for z in t.values()]
         a = csr_matrix((v, (r, c)), (len(rows), cols))
-        kind = np.r_[np.ones(n), np.zeros(cols - n)]
+        kind = np.r_[np.ones(n), np.zeros(base - n), np.ones(cols - base)]
         z = milp(np.r_[-np.ones(n), np.zeros(cols - n)], integrality=kind,
                  constraints=LinearConstraint(a, lo, hi), bounds=Bounds(
-                     np.r_[np.zeros(2 * n), 1, np.zeros(len(tops))],
-                     np.r_[np.ones(n), np.full(n + 1, 1000.), np.ones(len(tops))]))
+                     np.r_[np.zeros(2 * n), 1, np.zeros(cols - 2 * n - 1)],
+                     np.r_[np.ones(n), np.full(n + 1, 1000.), np.ones(cols - 2 * n - 1)]))
         self.programs += 1
         assert z.status in (0, 2), z.message
-        return None if z.x is None else frozenset(i for i in self.on if z.x[self.x[i]] > .5)
+        if z.x is None:
+            return None
+        self.block = ([i for k, i in enumerate(hs) if z.x[base + k] > .5],
+                      [j for k, j in enumerate(ls) if z.x[base + len(hs) + k] > .5])
+        return frozenset(i for i in self.on if z.x[self.x[i]] > .5)
 
     def maximal(self, until=np.inf):
         """All the maximal sets, one by one. Stops at the time ``until`` with complete = False."""
@@ -242,6 +278,8 @@ class Exact:
                 self.complete = False
                 return
             t = self.monomial(a)
+            if t is None and self.mass(a, *self.block):
+                continue
             if t is None:
                 self.found.append(a)
                 yield a
@@ -498,7 +536,7 @@ def every_torus(s, top=2, cap=None, log=print):
             "tori with more vectors": vec, "doublets H": len(hs), "need": model.need, "E": out}
 
 
-def light_charm(s, weak=False, seconds=900, log=print):
+def light_charm(s, weak=False, seconds=900, first=False, log=print):
     """For each set E of vevs allowed by a matter parity on some torus and each doublet H (fixed
     or tuned) with a one-family top of order <= 2: all the maximal D-flat sets without W where
     that top is on, the two-family monomials of H of order <= 2 are off, and each exotic field
@@ -551,6 +589,72 @@ def light_charm(s, weak=False, seconds=900, log=print):
                  for y, z in row.items()
                  if y not in ("E", "doublets", "tops", "where")}, len(row["tops"]),
                 f"tops, {time.time() - t0:.0f} s", flush=True)
+            if first and any(v["good"] for _, v in row["sets"]):
+                return {"tori": len(ls), "rows": out, "stopped": True}
+    return {"tori": len(ls), "rows": out}
+
+
+def shift(a, b):
+    """Constant shift of 6 q that maps the fields a on b with the same sector, r and labels."""
+    def key(x, s=0):
+        return x.a, tuple(x.r), tuple(x.d), tuple(np.array(x.q) + s)
+    want = Counter(map(key, b))
+    for y in b if len(a) == len(b) else ():
+        s = np.array(y.q) - np.array(a[0].q)
+        if Counter(key(x, s) for x in a) == want:
+            return s
+    return None
+
+
+def twins(s):
+    """Are D, H and d^c, L twins at the generic torus (equal selection rules, opposite shifts)?
+    If they are, each product D_i d_j has the monomials of H_i L_j, so at every vacuum the generic
+    ranks agree: as many light D-d^c pairs as light H-L pairs."""
+    m = sv.Model(s.light(), "generic", False)
+    a, b = shift(m.m["D"], m.m["H"]), shift(m.flip["D", "d"], m.flip["H", "L"])
+    c = [shift(m.m["Q"], m.m[x]) for x in "ue"]
+    return {"D, H, d, L": [len(m.m[x]) for x in "DHdL"], "Q, u, e": [len(m.m[x]) for x in "Que"],
+            "D d = H L": a is not None and b is not None and bool((a == -b).all()),
+            "Q = u = e": all(x is not None for x in c)}
+
+
+def tuned(s, seconds=60, log=print):
+    """Vacua with one light Higgs pair and every exotic heavy in a sibling with twins. The light
+    pair must contain the tuned doublets, so only the tori with tuned doublets count. All the
+    maximal D-flat sets without W, with a top of order <= 2 for some H of the light block (one
+    or two families), each exotic field with a mass term of order <= 5 and a light Higgs to all
+    orders."""
+    ls, out = loci(s), []
+    old = {field_key(x) for x in ls[0][1].fields}
+    for name, p in ls[1:]:
+        m = sv.Model(p, name)
+        new_h = [i for i, x in enumerate(m.m["H"]) if field_key(x) not in old]
+        new_l = [i for i, x in enumerate(m.flip["H", "L"]) if field_key(x) not in old]
+        pairs = [q for q in m.flip if q[0] not in ("O", "T", "H")]
+        for on, _, c, hs, dn in parities(p, m):
+            a, b = [i for i in new_h if i in hs], [j for j in new_l if j in dn]
+            if not a or not b:
+                continue
+            x = Exact(m, on, hs)
+            x.tops = sv.least([*x.tops, *x.heavy])
+            x.cover = [sv.least(t for y in m.flip[q] for t in sv.monomials(m.n, x.on, (z, y), 5))
+                       for q in pairs for z in m.m[q[0]]]
+            row = {"torus": name, "vevs": len(on), "H_u, H_d": c, "sets": [], "complete": True,
+                   "tops": len(x.tops), "every exotic can be heavy": all(x.cover)}
+            out.append(row)
+            if not x.tops or not all(x.cover):
+                continue
+            x.light_higgs(hs, dn, a, b)
+            t0 = time.time()
+            for z in x.maximal(t0 + seconds):
+                v = verdict(m, x.o, z, hs, dn)
+                row["sets"].append([sorted(z), v, light_pairs(v)])
+            row["complete"], row["on"] = x.complete, list(on)
+            row["Higgs parity"] = [list(hs), list(dn)]
+            if row["sets"] or not x.complete:
+                log({k: v for k, v in row.items() if k not in ("sets", "on", "Higgs parity")},
+                    dict(Counter(str(z[2]) for z in row["sets"])), f"{time.time() - t0:.0f} s",
+                    flush=True)
     return {"tori": len(ls), "rows": out}
 
 

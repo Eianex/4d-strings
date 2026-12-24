@@ -9,6 +9,7 @@ For `any`, a deficit is certified: the largest matching equals a cover by rows a
 Run: python FILE DEFS.json a2cubed_wide.json CLASSES.jsonl OUT.jsonl K WHAT KEY:POINT ...     WHAT: comma list of up,down,lepton,mass or all
 """
 
+import itertools
 import json
 import sys
 import time
@@ -48,7 +49,38 @@ def monomials(self, base, goal, kmax=4, kmin=0, block=1 << 15):
     return out
 
 
-rt.Study.monomials = monomials
+def longer(self, base, goal, k, plain=monomials):
+    """Same with more than eight vevs: k - 8 of them are fixed in turn, the rest joined as before."""
+    if k <= 8:
+        return plain(self, base, goal, k, k)
+    got, n = [], len(self.v)
+    o = self.O[4]
+    so, io = self.S[4][0][o], self.S[4][1][o]
+    for x in itertools.combinations_with_replacement(range(n), k - 8):
+        with np.errstate(over="ignore"):
+            t = int((np.asarray(goal, np.int64) - sum(self.vq[i] for i in x)) @ self.h)
+            want = (t - so)[::-1]
+        lo = np.minimum(np.searchsorted(so, want), len(so) - 1)
+        hit = np.flatnonzero(so[lo] == want)
+        if len(hit):
+            num = np.searchsorted(so, want[hit], "right") - lo[hit]
+            a = np.repeat(len(so) - 1 - hit, num)
+            c = np.repeat(lo[hit], num) + np.arange(num.sum()) - np.repeat(np.cumsum(num) - num, num)
+            for z in range(0, len(a), 1 << 16):
+                y = np.hstack([io[a[z : z + (1 << 16)]], io[c[z : z + (1 << 16)]]])
+                y = np.hstack([y, np.repeat(np.array(x, y.dtype)[None], len(y), 0)])
+                y = y[y.reshape(len(y), -1)[:, 8:].max(1) <= y[:, :8].min(1)]  # the fixed vevs are the first ones
+                y = np.unique(np.sort(y, 1), axis=0)
+                got += [tuple(v) for v in y[self.srp(base, y)].tolist()]
+    got = set(got)
+    return sorted(got)
+
+
+def step(self, base, goal, kmax=4, kmin=0):
+    return [t for k in range(kmin, kmax + 1) for t in longer(self, base, goal, k)]
+
+
+rt.Study.monomials = step
 
 
 def cone(m, ids):
@@ -123,6 +155,22 @@ def matrices(m, h, what):
     return out
 
 
+def parity_term(real, m, ids, k):
+    """Is there a term with exactly k vevs for the entry?"""
+    v, f = real.v, m.f
+    c = [m.g.comp[i] for i in ids]
+    base, hs, q = tuple(a for a, _ in c), tuple(h for _, h in c), None
+    if len(ids) == 2:
+        q = [f.mult[c[0][0]]["high"][c[0][1]], f.mult[c[1][0]]["low"][c[1][1]]]
+        goal = -(q[0] + q[1])
+    else:
+        p = sum(f.mult[a]["perp"][h] for a, h in c)
+        if (p % 6).any():
+            return False
+        goal = -(p // 6)
+    return any(v.term(base, hs, t, q) for t in longer(v.st, base, goal, k))
+
+
 def main(defs, wide, classes, out, kmax, what, *which):
     kmax, what = int(kmax), {"up", "down", "lepton", "mass"} if what == "all" else set(what.split(","))
     known = {x["key"]: (n, x) for n, x in enumerate(ws.definitions(wide, defs))}
@@ -141,7 +189,7 @@ def main(defs, wide, classes, out, kmax, what, *which):
         real = None
         if kmax:
             real = ao.First(m, min(kmax, 4))
-            ao.deeper(real.v.st, kmax)
+            ao.deeper(real.v.st, min(kmax, 8))
         rec = {"key": key, "class": p["class"], "parity": p["chi"], "invariant": len(m.vev), "K": kmax, "H_u of a cubic top": {}}
         for h in sorted({c[2] for c in cub}):
             c = next(c for c in cub if c[2] == h)
@@ -161,7 +209,20 @@ def main(defs, wide, classes, out, kmax, what, *which):
                     low = {}
                     for ab, t in ent.items():
                         if ok[ab]:
-                            low[ab] = min((v[0][0] for ids in t if (v := real(ids, kmax))), default=99)
+                            low[ab] = min((v[0][0] for ids in t if (v := real(ids, min(kmax, 8)))), default=99)
+                    for q in range(9, kmax + 1):  # only the entries that can still raise the rank: outside a cover of the matching found so far
+                        got, cr, cc = cover(r, k, {ab: low.get(ab, 99) < q for ab in ent})
+                        if got >= want:
+                            break
+                        for (a, b), t in ent.items():
+                            if a not in cr and b not in cc and ok[a, b]:
+                                for ids in t:
+                                    real.memo.pop(tuple(ids), None)
+                                    if parity_term(real, m, ids, q):
+                                        low[a, b] = q
+                                        break
+                                    if cm.memory() > 200:
+                                        sys.exit("over 200 MB")
                     z["missing with <= k vevs"] = [max(0, want - ps.rank(r, k, lambda a, b, q=q: low.get((a, b), 99) <= q)) for q in range(kmax + 1)]
                 o[name] = z
                 print(key, "class", p["class"], "H_u", m.name(h), name, z, f"{time.time() - t0:.0f} s {cm.memory():.0f} MB", flush=True)

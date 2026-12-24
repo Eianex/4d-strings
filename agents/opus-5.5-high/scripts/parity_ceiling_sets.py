@@ -105,6 +105,18 @@ class Entries:
         return self.memo[key]
 
 
+    def mu(self, h, b, top):
+        """Supports of H_u L up to `top` vevs, more than eight included."""
+        got = list(self((h, b)))
+        for k in range(self.k + 1, top + 1):
+            if (h, b, k) not in self.memo:
+                f, (i, c), (j, d) = self.m.f, self.m.g.comp[h], self.m.g.comp[b]
+                q = [f.mult[i]["high"][c], f.mult[j]["low"][d]]
+                self.memo[h, b, k] = [(k, s) for s in {sum(1 << n for n in set(t)) for t in pb.longer(self.first.v.st, (i, j), -(q[0] + q[1]), k) if self.first.v.term((i, j), (c, d), t, q)}]
+            got += [x for x in self.memo[h, b, k] if not any(r & ~x[1] == 0 for _, r in got)]
+        return got
+
+
 class Matrix:
     def __init__(self, m, name, data, ent):
         self.name, (self.r, self.c, terms, self.want) = name, data
@@ -151,7 +163,7 @@ def search(m, mats, ent, h, mode, seconds, seed, w=None):
     for z in mode:
         if z.startswith("delay="):
             for b in ls:
-                for k, s in ent((h, b)):
+                for k, s in ent.mu(h, b, int(z[6:]) - 1):
                     if k < int(z[6:]):
                         i = [j for j in range(len(m.vev)) if s >> j & 1]
                         p.add([p.s[j] for j in i], 1, -np.inf, len(i) - 1)
@@ -207,6 +219,7 @@ def main(defs, wide, classes, out, kmax, seconds, modes, groups, *which):
             every = (1 << len(m.vev)) - 1
             print(key, "class", q["class"], "H_u", hu, "K", kmax, {x.name: (x.want, x.rank(every), sum(map(len, x.t.values()))) for x in mats}, "(wanted, rank with all on, supports)", f"{time.time() - t0:.0f} s {cm.memory():.0f} MB", flush=True)
             top = max([int(y[2:]) for mode in modes.split("/") for y in mode.split(",") if y[:2] in ("F=", "C=")], default=0)
+            far = max([int(kmax), *(int(y[6:]) - 1 for mode in modes.split("/") for y in mode.split(",") if y[:6] == "delay=")])
             w = fz.superpotential(ent.first, top) if top else None
             if w:
                 print("terms of W up to degree", top, len(w), f"{time.time() - t0:.0f} s {cm.memory():.0f} MB", flush=True)
@@ -220,7 +233,7 @@ def main(defs, wide, classes, out, kmax, seconds, modes, groups, *which):
                     mask = sum(1 << m.vev.index(i) for i in on)
                     r["orders"] = {x.name: x.orders(mask) for x in mats}
                     r["missing"] = {x.name: x.want - x.rank(mask) for x in mats if x.rank(mask) < x.want}
-                    r["mu, first order"] = {m.name(b): min((k for k, s in ent((h, b)) if s & ~mask == 0), default=None) for b in co.sets(m, ps.L) if m.ok(h, b)}
+                    r["mu, first order"] = {m.name(b): min((k for k, s in ent.mu(h, b, far) if s & ~mask == 0), default=None) for b in co.sets(m, ps.L) if m.ok(h, b)}
                     if w:
                         r["F terms violated"] = fz.f_left(w, {m.vev.index(i) for i in on})
                     r["set"] = [m.name(i) for i in on]

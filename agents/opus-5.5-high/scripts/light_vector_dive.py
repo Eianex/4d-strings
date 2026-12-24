@@ -4,7 +4,7 @@
 One pair after another gets a monomial of at most `kmax` vevs, chosen at random among those that keep three linear programs feasible:
 a covector y1 (H_u of the top, all L, both small vevs), a covector y2 (chi' with all l^c), and D = 0 with the Fayet-Iliopoulos term.
 Then the set is filled with the singlets that both covectors allow. A failure means "not found". Peak about 130 MB.
-Run: python FILE MODEL WIDE.json SECONDS OUT.json [kmax] [H id] [chi id] [N id] [number of d pairs that may miss:ids of their anti-d] [repair SECONDS_EACH [yukawa | quarks]]
+Run: python FILE MODEL WIDE.json SECONDS OUT.json [kmax] [H id] [chi id] [N id] [number of d pairs that may miss:ids of their anti-d] [repair SECONDS_EACH [yukawa | quarks | no [bias as d=-0.5,L=1]]]
 """
 
 import json
@@ -172,35 +172,37 @@ class Dive:
 class Repair:
     """Local search: take a few picks out, put the missing pairs back with other monomials, keep the result if no worse."""
 
-    def __init__(self, D, h, chi, N, rng, light_u, late=(), yukawa=False):
+    def __init__(self, D, h, chi, N, rng, light_u, late=(), yukawa=False, short=0):
         M = D.M
         self.D, self.M, self.h, self.chi, self.N, self.rng, self.lu = D, M, h, chi, N, rng, light_u
         self.T1 = [D.q[h] + D.q[x] for x in M.of(lv.L)]
         self.T2 = [D.q[chi] + D.q[x] for x in M.of(lv.E, M.r(chi))]
         self.ex = [M.partner(chi)] + ([N] if N else [])
         D.w = np.ones(len(D.V))
-        self.jobs = []
+        self.jobs, self.short = [], short  # short: d pairs that may stay without a mass
         for nm, (a, b) in M.blocks().items():
             if nm == "Phi":
-                self.jobs += [(nm, x[0]) for x in b if x[0] != h[0]][: (len(b) - 1) // 2 * 2]
+                self.jobs += [(nm, i) for i in dict.fromkeys(x[0] for x in b) if i != h[0]]
             else:
-                self.jobs += [(nm, x) for x in (b if len(b) <= len(a) else a) if x != chi and x not in late]
+                self.jobs += [(nm, x) for x in (b if len(b) <= len(a) else a) if x not in (chi, h) and x not in late]
         self.mem = {}
         # terms that would mix the top u^c or N with heavy fields: not allowed inside the set
         self.no = [m for (nm, i, j), sets in D.mons.items() for m, k in sets.items()
                    if (i in light_u and k <= 3) or (N and nm == "l^c" and i[0] == N[0] and k <= 3)]
         self.cands = {j: [(s, k, y, ((j[0], j[1]), (j[0], y))) for s, k, y in self.candidates(*j)] for j in self.jobs}
         if yukawa:  # rank 3 with the light bidoublet: Q x light q^c, L x light l^c, all rows and columns different
-            hd = M.partner(h)
+            hd = M.partner(h) if M.r(h) else None  # without it only the up matrix is asked for
             tops = {st_q for st_q in M.of(lv.Q) for u in light_u if frozenset() in D.triple((st_q, u, h), 0)}
             for q in M.of(lv.Q):
                 if q not in tops:
                     self.jobs.append(("Yq", q))
-                    self.cands["Yq", q] = [(s, k, u, (("Yq", q), ("q^c", u))) for u in M.of(lv.U, 1) if u not in light_u for s, k in D.triple((q, u, h)).items()]
-            lep = [(s, k, (x, e), (("L", x), ("l^c", e))) for x in M.of(lv.L, 0) for e in M.of(lv.E, 1) if not N or e[0] != N[0] for s, k in D.triple((x, e, hd)).items()]
-            for n in range(0 if yukawa == "quarks" else 3):
+                    self.cands["Yq", q] = [(s, k, u, (("Yq", q), ("q^c" if M.r(u) else "u", u))) for u in M.of(lv.U) if u not in light_u for s, k in D.triple((q, u, h)).items()]
+            lep = [(s, k, (x, e), (("L", x), ("l^c", e))) for x in M.of(lv.L, 0) for e in M.of(lv.E, 1) if hd and (not N or e[0] != N[0]) for s, k in D.triple((x, e, hd)).items()]
+            for n in range(0 if yukawa == "quarks" or not hd else 3):
                 self.jobs.append(("Yl", n))
                 self.cands["Yl", n] = [(s, k, y, (("Yl", n), *z)) for s, k, y, z in lep]
+
+    bias = {}  # weight of the order of each kind of pair in the score
 
     def candidates(self, nm, x):
         out = []
@@ -212,7 +214,7 @@ class Repair:
                     continue
                 y = j[0] if x == i[0] else i[0]
             else:
-                if x not in (i, j) or i in self.lu or (self.N and nm == "l^c" and i[0] == self.N[0]):
+                if x not in (i, j) or self.h in (i, j) or i in self.lu or (self.N and nm == "l^c" and i[0] == self.N[0]):
                     continue
                 y = j if x == i else i
             out += [(s, k, y) for s, k in sets.items()]
@@ -251,7 +253,7 @@ class Repair:
 
     def score(self, picks):
         n = sum(1 + (p[0] == "Phi" and p[1] != p[2]) for p in picks)
-        return len(self.jobs) - n + 0.02 * sum((p[3] - 1) * {"q^c": 2, "l^c": 2, "u": 2, "e": 2, "L": -0.5, "Phi": -0.5, "Yq": 0.2, "Yl": 0.2}.get(p[0], 1) for p in picks)
+        return len(self.jobs) - n + 0.02 * sum((p[3] - 1) * {"q^c": 2, "l^c": 2, "u": 2, "e": 2, "L": -0.5, "Phi": -0.5, "Yq": 0.2, "Yl": 0.2, **self.bias}.get(p[0], 1) for p in picks)
 
     def run(self, seconds, temp=0.25):
         t0, rng = time.time(), self.rng
@@ -265,7 +267,9 @@ class Repair:
                 cur = new
             if self.score(cur) < self.score(best):
                 best = cur
-                if self.score(best) < 1:
+                got = {(p[0], p[1]) for p in best} | {(p[0], p[2]) for p in best if p[0] == "Phi"}
+                miss = [j for j in self.jobs if j not in got]
+                if len(miss) <= self.short and all(j[0] == "d" for j in miss):
                     S = self.close(best)
                     if S:
                         yield self.score(best), best, S
@@ -300,7 +304,8 @@ class Repair:
         return None
 
 
-def main(name, wide, seconds, out, kmax="4", hid="", cid="", nid="", skip="0", mode="dive", each="60", yukawa=""):
+def main(name, wide, seconds, out, kmax="4", hid="", cid="", nid="", skip="0", mode="dive", each="60", yukawa="", bias=""):
+    Repair.bias = {k: float(v) for k, v in (z.split("=") for z in bias.split(",") if z)}
     M = lv.LR(lv.load(name, wide))
     D = Dive(M, int(kmax))
     D.skip, *D.only = map(int, skip.split(":"))
@@ -328,7 +333,7 @@ def main(name, wide, seconds, out, kmax="4", hid="", cid="", nid="", skip="0", m
             h, c, N = combos[n % len(combos)]
             us = {st.u[b] for b in np.flatnonzero(abs(st.Y[st.H.index(h)]).max(0) > 0)}
             late = [x for x in M.of(lv.DB, 0) if x[0] in D.only]
-            for sc, picks, S in Repair(D, h, c, N, rng, us, late, yukawa).run(float(each)):
+            for sc, picks, S in Repair(D, h, c, N, rng, us, late, "" if yukawa == "no" else yukawa, 0 if D.only else D.skip).run(float(each)):
                 print(n, h, c, N, "score", round(sc, 2), [(p[0], p[3]) for p in picks], "set" if S else "", S and len(S), round(time.time() - t0), "s", round(cm.memory()), "MB", flush=True)
                 if S:
                     res.append({"H": h, "chi": c, "N'": M.partner(c), "N": N, "S": S, "k": sc, "skipped": late})

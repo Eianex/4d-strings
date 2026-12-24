@@ -76,12 +76,12 @@ class Cover:
                     self.tm[t, *e] = keep
         st.terms = {}
 
-    def solve(self, h, seed=0, seconds=60, delta=0.01, big=300.0, separate=False, light=True, masses=False, shy=(), need=None, first=False, weak=False):
+    def solve(self, h, seed=0, seconds=60, delta=0.01, big=300.0, separate=False, light=True, masses=False, shy=(), need=None, first=False, weak=False, force=()):
         """(status, vevs, y). light=False: only D = 0 (one component of each multiplet), no covector.
         separate=True: a different covector for every L. masses=True: also a complete matching of the coloured pairs by terms with
         <= 3 vevs that are on (`terms`), as many colourless pairs as possible, low orders preferred; shy: types that prefer high orders.
         need: instead, complete matchings of these types only; first=True: any solution (no objective).
-        weak=True: instead of an allowed term, only y.(q_i + q_j) <= 0, which a term with any number of vevs needs."""
+        weak=True: instead of an allowed term, only y.(q_i + q_j) <= 0, which a term with any number of vevs needs. force: vevs that must be on."""
         st, nv, r = self.st, len(self.vev), self.q.shape[1]
         col = (self.q / self.scale).astype(float)
         mu = (self.mu(h) / self.scale).astype(float) if light else np.zeros((0, r))
@@ -174,6 +174,8 @@ class Cover:
                         return 2, None, None
                     if t != rt.bar(t) and want > 0:
                         add(every, 1, want, np.inf)
+        for k in force:
+            low[s[k]] = 1
         a = milp(np.array(cost) * (not first), constraints=LinearConstraint(coo_matrix((va, (ri, ci)), shape=(len(lo), len(low))).tocsr(), lo, hi),
                  integrality=np.array(integ), bounds=Bounds(low, up), options={"time_limit": seconds, "mip_rel_gap": 0.1 if masses else 0.3})  # fmt: skip
         if a.x is None:

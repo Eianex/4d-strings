@@ -3,6 +3,19 @@
 `opus-5.5-high`, tarea wide-tests, 2026-12-24. En curso. Entrada: `local-a2cubed-wide` @ 34a293e3 (37 contenidos con todos los filtros), `local-a2cubed-rank` @ 712eb02b (pruebas),
 `local-a2cubed-flat` @ 36ff1d13 y `local-a2cubed-check` @ 7ac47218 (ya en la rama modelo). IDs R6890 a R6899, propuestos.
 
+## Veredicto parcial de los tres primeros (24 de diciembre)
+
+**Ninguno de los tres es mejor que el 28.** Los tres espectros son los de la lista. Los tres pasan las pruebas 1 a 4. Caen en las fuerzas, a un lazo y sin umbrales de cuerda:
+
+| contenido | pares | copias que hay que elegir, cota inferior sobre cualquier vacío con masas de 1 a 4 vevs | lo mejor visto |
+|---|---:|---:|---:|
+| B5D572C08D8E | 17 | 3 | 9 |
+| DEE022226ED3 | 17 | 5 o más | no casa con el primer conjunto |
+| D6119D648693 | 13 | 4 | 7 |
+| 28 (referencia) | 26 | 1 | 2 |
+
+La cota no mira el vacío: deja que cada copia tenga cualquier orden entre 1 y 4 y ε entre 0,05 y 0,5. Con órdenes hasta 8 baja a 1, 5 o más, y 3.
+
 # Criterio de aceptación, escrito antes de calcular
 
 Palabras: «vev» es el valor de un campo en el vacío; «conjunto» S es la lista de campos neutros encendidos; «a k vevs» quiere decir que el término lleva k vevs.
@@ -28,3 +41,8 @@ P. **Prueba nueva, entre la 4 y la 5: el H_u del top no tiene término μ a ning
 Con tres o cuatro copias: «alternativa», no mejor. Los que sobrevivan se comparan con el 28 en una sola tabla, con supercompañeras a 10³, 10¹⁰ y 10¹² GeV; los escalares de un par no pesan menos que las supercompañeras.
 
 **Fuera:** los contenidos 28 y 5, F = 0 y protón. **Siempre se dirá** qué es exacto, qué es numérico y qué depende de coeficientes genéricos.
+
+**Añadido después de empezar, por encargo, a la vista de los resultados del contenido 28 (`a2cubed-28` @ 21927a2b).** Son filtros para los modelos que pasen la cota de fuerzas, en este orden:
+(a) QQQL y uude también por intercambio de tripletes, A M⁻¹ B, no solo como término directo; (b) H_u protegido a todo orden junto con matrices up, down y de leptones de rango 3 en el mismo conjunto;
+(c) el bottom por debajo del top por orden de las reglas; (d) solo para supervivientes, F = 0 con la prueba de independencia de `a2cubed_anneal.py`.
+También se añaden los 18 contenidos nuevos de la lista final de a2cubed-wide (294ba129), detrás de los 37, primero los de menos pares. Las cinco pruebas y la P no cambian.

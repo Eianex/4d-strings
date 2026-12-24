@@ -5,7 +5,7 @@ State: a set S of vevs, one component of each multiplet, always D-flat (linear p
 y.(H_u + L) > 0 for all L (linear program). Moves: one to three vevs on or off. Cost: pairs without mass; larger group left; least miss of the
 three forces with at most N chosen copies, every other copy at M_s eps^k with its true least order k (minimum assignment over the allowed terms).
 Every good set is measured again with the functions of a2cubed_rank_tests.py (712eb02b) and exact certificates. A sample: "not found" is no proof.
-Run: python FILE DEFINITIONS.json OUT.jsonl KMAX N SECONDS SEEDS ROW:TORSION:ORDER ...
+Run: python FILE DEFINITIONS.json OUT.jsonl KMAX N SECONDS SEEDS [only=LLQ ...] ROW:TORSION:ORDER ...
 """
 
 import itertools
@@ -23,16 +23,18 @@ from scipy.optimize import linear_sum_assignment, linprog
 
 L0 = log(5.27e17 * sqrt(4 * pi / 12) / rt.MZ)
 NONE = 99
+TYPE = {v: k for k, v in rt.NAME.items()}
 
 
 class Forces:
     """Least miss for given orders and at most n chosen copies; M_s(x) linear around 1/alpha_st = 12 (checked later without this)."""
 
-    def __init__(self):
+    def __init__(self, only=()):
         self.memo, self.lp = {}, {}
+        self.only = [tuple(sorted(TYPE[x] for x in o)) for o in only]  # the types of the chosen copies, e.g. LLQ; empty: every choice
 
-    def one(self, sums, chosen, light):
-        key = tuple(sorted(sums.items())), chosen, light
+    def one(self, sums, chosen, light, tops):
+        key = tuple(sorted(sums.items())), chosen, light, tops
         if key in self.lp:
             return self.lp[key]
         free = [(t, 0) for t in chosen] + [(t, 5) for t in light]
@@ -54,12 +56,29 @@ class Forces:
                 w[n], w[i] = k, -1
                 ub.append(w)
                 rhs.append(0)
+        cap = min((L0 + log(rt.MZ / rt.floor(t, False)) - 0.05) / k for t, k in tops)  # no natural copy below its floor
         top = [(0, L0 + log(rt.MZ / rt.floor(t, False))) for t, _ in free]
         c = np.zeros(n + 4)
         c[-1] = 1
-        r = linprog(c, A_ub=np.array(ub), b_ub=rhs, bounds=[*top, (log(2), log(20)), (0, log(10)), (5, 25), (0, None)], method="highs")
+        r = linprog(c, A_ub=np.array(ub), b_ub=rhs, bounds=[*top, (log(2), max(log(2), min(cap, log(20)))), (0, log(10)), (5, 25), (0, None)], method="highs")
         self.lp[key] = float(r.x[-1]) if r.status == 0 else 99.0
         return self.lp[key]
+
+    def choices(self, orders, light, m):
+        """The copies of the given types with the highest or the lowest orders."""
+        for o in self.only:
+            if len(o) - len(light) != m or any(o.count(t) < light.count(t) for t in light):
+                continue
+            num = {t: o.count(t) - light.count(t) for t in set(o)}
+            per = []
+            for t, k in num.items():
+                ks = sorted(x for x in orders.get(t, ()) if x != NONE)
+                if len(ks) < k:
+                    break
+                per.append({tuple((t, x) for x in ks[:k]), tuple((t, x) for x in ks[len(ks) - k :])} if k else {()})
+            else:
+                for c in itertools.product(*per):
+                    yield tuple(sorted(x for g in c for x in g))
 
     def least(self, orders, n):
         key = tuple((t, tuple(k)) for t, k in sorted(orders.items())), n
@@ -69,13 +88,21 @@ class Forces:
         copies = sorted({(t, k) for t, ks in orders.items() for k in ks if k != NONE})
         best = 99.0 + 5 * max(0, len(light) - n)
         for m in range(n - len(light) + 1):
-            for c in itertools.combinations_with_replacement(copies, m):
+            for c in self.choices(orders, light, m) if self.only else itertools.combinations_with_replacement(copies, m):
                 if any(orders[t].count(k) < c.count((t, k)) for t, k in c):
                     continue
                 sums = {t: sum(k for k in ks if k != NONE) for t, ks in orders.items()}
                 for t, k in c:
                     sums[t] -= k
-                best = min(best, self.one(sums, tuple(t for t, _ in c), light))
+                tops = []
+                for t, ks in sorted(orders.items()):
+                    rest = [k for k in ks if k != NONE]
+                    for u, k in c:
+                        if u == t:
+                            rest.remove(k)
+                    if rest and t in ((1, 0, 0, 2), (1, 0, 0, -4)):
+                        tops.append((t, max(rest)))
+                best = min(best, self.one(sums, tuple(t for t, _ in c), light, tuple(tops or [((0, 0, 0, 6), 1)])))
         self.memo[key] = best
         return best
 
@@ -128,7 +155,6 @@ class Anneal:
         od = self.orders(on)
         left = self.st.left(on)
         c = 6.0 * sum(k == NONE for t, ks in od.items() if t[0] or t[1] for k in ks) + 2.0 * (left[0] - 4 + left[1])
-        c += 0 if c else 0
         od2 = {t: [k for k in ks if not (k == NONE and (t[0] or t[1]))] for t, ks in od.items()}
         f = self.F.least(od2, self.n)
         return c + min(f, 30.0), od, f
@@ -165,6 +191,20 @@ class Anneal:
         return moves, c, od
 
 
+def start(st, cov, h, seed):
+    """A protected flat set with a mass for all pairs, or for the coloured ones, or for none; seeds > 0 force a random vev on."""
+    ts = [t for t in st.types() if min(len(st.comps(t)), len(st.comps(rt.bar(t))) - (t == wp.L)) > st.eaten[t]]
+    rng = np.random.default_rng(seed)
+    a = None
+    for need in (tuple(ts), tuple(t for t in ts if t[0] or t[1]), ()):
+        for _ in range(3 if seed else 1):
+            f = (int(rng.integers(len(cov.vev))),) if seed else ()
+            a, on, y = cov.solve(h, 0, 60, first=True, masses=bool(need), need=need, force=f)
+            if on:
+                return a, on, y
+    return (a if not seed else 1), None, None
+
+
 def measure(st, cov, h, on):
     """Tests 3, 4, P, 5 of the set with random coefficients and exact fractions."""
     v = [cov.vev[k] for k in on]
@@ -184,19 +224,20 @@ def measure(st, cov, h, on):
 
 
 def main(defs, out, kmax, n, seconds, seeds, *models):
-    for m in models:
+    only = [m[5:] for m in models if m.startswith("only=")]
+    for m in (m for m in models if ":" in m):
         t0 = time.time()
         row, tor, o = map(int, m.split(":"))
         st = rt.Study(rf.load(defs, row, o, tor))
         st.content()
         st.up()
-        cov, F = wp.Cover(st), Forces()
-        cov.terms(int(kmax))
+        cov, F = wp.Cover(st), Forces(only)
+        cov.terms(int(kmax), 10**6)
         rec, best = {"model": m, "kmax": int(kmax), "chosen at most": int(n), "runs": []}, None
         for i in st.top:
             h = st.H[i]
             for seed in range(int(seeds)):
-                a, on, _ = cov.solve(h, seed, 40)
+                a, on, _ = start(st, cov, h, seed)
                 if on is None:
                     rec["runs"].append({"H_u": h, "covector": {2: "impossible"}.get(a, "undecided")})
                     print("  ", m, h, rec["runs"][-1], flush=True)

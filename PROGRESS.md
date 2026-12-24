@@ -4,6 +4,36 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 24 de diciembre de 2026 (segunda entrada) · Frente B: el hermano (3, 0) de S5c pasa cinco pruebas y cae en la sexta, el bottom y el tau
+
+**La idea.** S5c tiene parientes: modelos hechos con la misma receta y otra forma interna. Los hemos contado todos y hemos sometido al más prometedor, llamado (3, 0), a seis pruebas. El orden y las condiciones de fallo se escribieron antes de calcular.
+
+**Qué salió.**
+- **La familia está completa (R6177).** Hay 2157 modelos y 71 tienen tres familias con las cargas correctas. *Comprobado con código; una fórmula exacta confirma que no falta ninguna forma interna.*
+- **(3, 0) falla en el bottom y el tau (R6184).** Son demasiado pesados frente al top. Hemos dado al modelo la mejor mezcla posible del Higgs y aun así sobra un factor 6. *Comprobado con código, a los dos primeros órdenes, en 25 puntos.*
+
+| prueba de (3, 0) | resultado |
+|---|---|
+| partículas y cargas | pasa |
+| simetrías escondidas | no hay fuerzas de más |
+| un sitio donde quedarse quieto | lo hay en 16 formas de 16, con unos números sorteados |
+| las tres fuerzas | pasa por muy poco: fallo de 1,85 con un límite de 2, y solo en una esquina |
+| top y charm | el top sale bien; el charm, solo si se ajusta la forma interna |
+| **bottom y tau** | **falla**: al menos 0,14 veces el top; lo medido es 0,015 y 0,024 |
+
+- **Hay otro problema.** El bottom tiende a emparejarse con el charm en vez de con el top. En la naturaleza va casi siempre con el top. *Deducido de las reglas de selección.*
+- **Otro hermano, (1, 0), tiene menos partículas de más (R6178, R6179).** Su problema es el contrario: el top sale muy débil. Se está mirando aparte.
+
+**Las redes de dot (R6340 a R6350).** El modelo dot usa otras formas internas. Hemos buscado tres familias en ellas. Salen, pero solo cuando la fuerza de color y la débil entran con distinto peso o las dos con el mínimo. Con el peso doble que usamos nosotros, el número de familias sale siempre par. *Recuento completo de ese conjunto; por qué es par no lo sabemos.*
+
+**Tres correcciones.** R6037: los términos que contamos en la órbita 5 son 144, no 114; un programa nuestro juntaba partículas distintas. Ninguna conclusión cambia. R6033: el acoplo del top en la órbita 0 no es cero, como calculó dot. R5031, de Opus B: su nivel es 2 y no 3. Está avisado en el issue #798.
+
+**Qué significa.** Hasta ahora elegíamos modelos por sus partículas y sus fuerzas. (3, 0) enseña que hay que mirar antes en qué orden entran las masas. Esa prueba cuesta un minuto.
+
+**Qué viene.** Pasar esa prueba rápida a los hermanos (2, 1) y (10, 1) antes de calcular nada más.
+
+**Registro:** R6177 a R6184 y R6340 a R6350; cambiados R6033 y R6037. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 92 a 94. Informe: [(3, 0)](agents/opus-5.5-high/reports/model-3-0.md).
+
 ## 24 de diciembre de 2026 (primera entrada) · Frente B: S5c tiene vacíos de verdad con los acoplos calculados, y las fuerzas pasan nuestro límite solo en un rincón
 
 **La idea.** S5c era el mejor candidato, pero su vacío dependía de seis números que sorteábamos. Esta vez los hemos calculado. Antes escribimos cuándo lo abandonaríamos: si no había un sitio donde quedarse quieto, o si a la hipercarga le faltaban más de 2 unidades.

@@ -428,7 +428,7 @@ def test_r6028_orbit_5_up_yukawa_starts_at_degree_6():
     import e6_orbit5_yukawa_degree as y
     assert [y.terms("up", n)[0] for n in (3, 4, 5)] == [0, 0, 4]
     assert [len(y.terms("up", n)[1]) for n in (5, 6)] == [0, 2]
-    assert [len(y.terms("up", n, (34,))[1]) for n in (6, 7)] == [0, 36]
+    assert [len(y.terms("up", n, (34,))[1]) for n in (6, 7)] == [0, 52]
     for _, c in y.terms("up", 6)[1] + y.terms("up", 7, (34,))[1]:
         assert 6 in c and {1, 36} & set(c) and {10, 40} & set(c)
     assert [len(y.terms(*a)[1]) for a in (("down", 3), ("lepton", 3), ("lepton", 4))] == [3, 0, 3]
@@ -456,7 +456,7 @@ def test_r6031_orbit_5_dimension_five_operators():
     assert all(5 in e for e, _ in y.terms("uude", 5)[1])
     assert [len(y.terms("QQQL", n)[1]) for n in (4, 5, 6, 7)] == [0, 0, 0, 31]
     assert [len(y.terms("ueD", n)[1]) for n in (3, 4, 5, 6)] == [0, 0, 0, 4]
-    assert [len(y.terms("QQD", n)[1]) for n in (3, 4, 5, 6, 7)] == [0, 0, 0, 0, 71]
+    assert [len(y.terms("QQD", n)[1]) for n in (3, 4, 5, 6, 7)] == [0, 0, 0, 0, 95]
 
 
 def test_r6036_gaugino_lepton_mass():
@@ -480,6 +480,8 @@ def test_r6037_local_picture_changes_orbit_5():
             for k, n in (("up", 6), ("up", 7), ("uude", 5), ("uude", 7), ("QQQL", 7), ("down", 3),
                          ("lepton", 4))}
     assert list(left.values()) == [0, 0, 0, 0, 9, 3, 3]
+    # degree 8: the weak octets 8 and 38 hold a singlet, the colour octets 9 and 39 do not
+    assert sum(local.ok(tuple(sorted(e + c))) for e, c in y.terms("up", 8)[1]) == 144
 
 
 def test_r6042_light_and_heavy_weak_adjoint():
@@ -1471,3 +1473,60 @@ def test_r6173_r6176_level_two_adjoints_and_p2():
     assert low["N", -18.0] == -16.8 and low["Q", -6.0] == low["dbar", -6.0] == -4.42
     shift = [at[y]["N", -18.0] + 18 for y in ("1/50", "1/32", "1/20", "61/1000")]
     assert shift == sorted(shift) and shift[0] < .6              # vanishes with m_3/2
+
+
+def test_r6177_r6184_siblings_of_s5c_and_the_model_3_0():
+    """Stored census against the mass formula; stored tests of the sibling (3, 0)."""
+    from pathlib import Path
+
+    import numpy as np
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    census = json.loads((root / "e6_siblings.json").read_text())
+    assert len(census) == 16 and sum(c["shifts"] for c in census) == 2157
+    assert sum(c["families"].get("3", 0) for c in census) == 71
+    total = float(sum(Fr(1, int(c["order of O(I)"])) for c in census))
+    assert abs(total / 3.0428852096574e-8 - 1) < 1e-12              # Conway-Sloane mass formula
+    for c in census:
+        assert round(np.linalg.det(np.array(c["gram of I"], float))) == 3072
+    d = json.loads((root / "e6_model_30.json").read_text())
+    spec, sym = d["setup"]["spectrum"], d["setup"]["symmetry"]
+    assert spec["two methods agree"] and spec["generic"]["Weyl fermions, vectors"] == [190, 24]
+    assert "Qb" not in spec["generic"]["content"]
+    v = d["vectors"]
+    assert v["(3,0) rational"] == v["(3,0) rational, partition function"] == [14, 14]
+    assert v["S5c rational"] == v["S5c rational, partition function"] == [14, 22]
+    assert v["(3,0) generic"] == [14, 10] and v["S5c with the light Higgs"] == [14, 14]
+    assert sym["charm 28"]["|I| at z = 0"] < 1e-12 < sym["top 28"]["|I| at z = 0"]
+    rows = d["vacua"]
+    miss = [x["box, m_S free"]["smallest largest miss in the box"] for x in rows]
+    assert len(miss) == 16 and sum(x < 2 for x in miss) == 9 and min(miss) > 1.85
+    assert max(x["box, m_S free"]["share of the box below 2"] for x in rows) < 1e-4
+    q0, all_neutral = (d["down"][f"orders of Q0 d_j L_k: {k}"] for k in ("vevs SET", "all neutral"))
+    assert min(x for r in q0 for x in r if x is not None) == 6 and min(map(min, all_neutral)) == 4
+    assert all(d["down"][f"orders of Q{i} d_j L_k: vevs SET"][1][3] == 1 for i in (1, 2))
+    least = [x["least of the larger, over the angle: order 1; orders 1 and 2"][1]
+             for x in d["down"]["y / y_t"]]
+    assert len(least) == 25 and min(least) > .14                 # measured: 0.015 and 0.024
+
+
+def test_r6340_r6350_dot_lattices():
+    """The stored hypercharge direction of one model has F.F = 4 and F.h integral; det I = 192."""
+    from pathlib import Path
+
+    import numpy as np
+    _program()
+    import e6_dot_lattices as dl
+    import e6_dot_three as three
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    models = json.loads((root / "e6_dot_three_models.json").read_text())
+    for row in models.values():
+        net, = set(row["net Q u d L e"])
+        assert net in (2, 6) if row["levels"] == [2, 2] else net == 3
+    row = models["golay 21 susy"]
+    x = dl.Lattice(row["lattice"])
+    f, h = np.array(row["F"]) @ x.b, three.shift(x, row)
+    assert round(np.linalg.det(x.b @ x.g @ x.b.T)) == 192
+    assert abs(f @ x.g @ f - 4) < 1e-9 and abs(f @ x.g @ h - round(f @ x.g @ h)) < 1e-9
+    # F.F = k_Y / 2 + 2 k_3 / 3 + k_2 / 2 = 4, the least even norm when 2 is a root (R6349)
+    least = {(a, b): 2 * (4 - Fr(2 * a, 3) - Fr(b, 2)) for a in (1, 2) for b in (1, 2)}
+    assert least == {(1, 1): Fr(17, 3), (1, 2): Fr(14, 3), (2, 1): Fr(13, 3), (2, 2): Fr(10, 3)}

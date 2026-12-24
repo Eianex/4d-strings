@@ -85,12 +85,12 @@ CHANNEL = {57: (T1, "0 1 1 0 -1 1 0 1 1 1 -2 0 1 -1"), 74: (T1, "0 -2 1 0 2 1 3 
 
 
 def translate(field):
-    """State of `fl.neutral` with the charges, sector and H of a field (label, 3 q) of dot."""
+    """State of `fl.labels` with the charges, sector and H of a field (label, 3 q) of dot."""
     (sector, h), text = field
     c = [Fr(int(t), 18) for t in MAP @ np.array(list(map(int, text.split())))]
     assert c[2] == 0 and not any(c[4:6]) and all(t.denominator == 1 for t in c[:10])
     small = (c[0], c[1], c[2] + 2 * c[3], *c[6:])
-    hit = [s for s in fl.neutral() if s["sector"] == sector and s["small"] == small
+    hit = [s for s in fl.labels() if s["sector"] == sector and s["small"] == small
            and (h is None or list(s["v"][17:20]) == [fl.DEN * x for x in h])]
     assert len(hit) == 1
     return hit[0]

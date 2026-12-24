@@ -16,3 +16,21 @@ Tarea `skeptic`, opus-5.5-high (Opus 5.6), 24 de diciembre de 2026. Partida: mod
 5. Primero, dónde eran finas las dos muestras (uno de cada ocho, inicios 0 y 3): por red y por parte de orden 2 del desplazamiento.
 
 Los criterios de B (R6503) y C (fuerzas de los cuatro supervivientes) se escriben abajo antes de calcular cada uno.
+
+**B. R6503** («A fila 6 tiene direcciones planas en D que dejan exactamente SU(3) × SU(2) × U(1); con ellas cada tipo de par fraccionario
+tiene matriz de masas permitida de rango completo con k ≤ 4; el triplete débil necesita siete»).
+
+1. Entrada: la definición (h, s) y la lista de campos guardada, que ya confirman dos programas (R6500). Las raíces del grupo las rehago desde N(E₆⁴).
+   Nada de `z3xz6_check_flat`, `_orders`, `_fields` ni `z3xz6_sib_*`.
+2. **Planitud:** solución racional exacta de Σ|v|²q = −c Tr q, c > 0, con mi propio símplex o verificada en fracciones; ningún término D fuera de la
+   diagonal; signo del término FI deducido aquí. Rota si no hay solución o si el vacío deja un generador de más, contado con el álgebra entera.
+3. **Masas:** búsqueda propia de monomios con las reglas de carga, sector, momento H, momento derecho y parte impar. No basta el emparejamiento de
+   entradas permitidas: pongo coeficientes al azar que respetan el SU(2) oculto y mido el rango numérico en el punto plano. Rota si ese rango no es completo.
+4. **Triplete:** ningún término permitido con k ≤ 6 usando los 64 singletes. Digo además qué regla lo prohíbe: si solo es la de carga, es firme.
+
+**C. Fuerzas de los cuatro supervivientes** (`z3xz6-siblings`: ninguno cuadra sin masas ajustadas; con masas libres para uno o dos tipos, fallo ≤ 0,5).
+
+1. Contenido contado por mí desde los campos (A6, A6 (1, 2), A8) y, para A6 (1, 1), desde la tabla guardada, con control de anomalías.
+2. Código propio de un lazo con mis datos en M_Z. Se rehacen los números 0, 1, 2 masas ajustadas y las filas del triplete débil (3,5 → 6,4).
+3. **Rota** si cambia un veredicto (número mínimo de masas ajustadas, o pasa/falla). Diferencias de hasta 0,3 en el fallo no cuentan.
+4. Aparte, y dicho como prueba añadida: si el veredicto aguanta a dos lazos y si un cambio de ±0,5 en los umbrales lo cambia.

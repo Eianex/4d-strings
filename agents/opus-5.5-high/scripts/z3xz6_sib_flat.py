@@ -10,7 +10,6 @@ Survivors go to the non-abelian test of z3xz6_sib_deep.py.
 Run: PYTHONPATH=CHECK_SCRIPTS python FILE SPECTRA HYPER OUT
 """
 
-import itertools
 import json
 import sys
 import time
@@ -19,7 +18,6 @@ from fractions import Fraction as Fr
 from math import gcd
 
 import numpy as np
-import z3xz6_check_content as ct
 import z3xz6_check_spectrum as z
 import z3xz6_sib_hyper as hy
 
@@ -79,8 +77,12 @@ def simplex(cols, b):
     j and f.b < 0. Integers in, fractions out."""
     m, n = len(b), len(cols)
     sg = [1 if v >= 0 else -1 for v in b]
-    t = [[Fr(sg[i] * cols[j][i]) for j in range(n)] + [Fr(int(i == k)) for k in range(m)]
-         + [Fr(sg[i] * b[i])] for i in range(m)]
+    t = [
+        [Fr(sg[i] * cols[j][i]) for j in range(n)]
+        + [Fr(int(i == k)) for k in range(m)]
+        + [Fr(sg[i] * b[i])]
+        for i in range(m)
+    ]
     base = [n + i for i in range(m)]
     cost = [-sum(t[i][j] for i in range(m)) for j in range(n)] + [Fr(0)] * m
     cost.append(-sum(t[i][-1] for i in range(m)))
@@ -127,14 +129,17 @@ class Exact(hy.Spec):
         _, piv = rref([[Fr(int(a)) for a in r] for r in span.T])
         b = span[piv]
         ker = nullspace((ro @ G18 @ b.T).tolist(), len(b))
-        self.t = np.array([[int(sum(k * int(a) for k, a in zip(x, c, strict=True))) for c in b.T]
-                           for x in ker], dtype=object)
+        self.t = np.array(
+            [[int(sum(k * int(a) for k, a in zip(x, c, strict=True))) for c in b.T] for x in ker],
+            dtype=object,
+        )
         self.t = np.array([integer([Fr(a) for a in x]) for x in self.t], dtype=object)
         assert len(self.t) == len(self.u), (len(self.t), len(self.u))
         self.ui = self.qi.astype(object) @ G18.astype(object) @ self.t.T
         g = np.array([gcd(*map(int, c)) for c in self.ui.T], dtype=object)
-        self.ui = np.array([[int(a) // int(k) for a, k in zip(r, g, strict=True)] for r in self.ui],
-                           dtype=object)
+        self.ui = np.array(
+            [[int(a) // int(k) for a, k in zip(r, g, strict=True)] for r in self.ui], dtype=object
+        )
         self.gen = self.t, g
         self.tr = [int(a) for a in (self.n.astype(object) @ self.ui)]
         self.x = self.q @ self.u.T  # float U(1) coordinates, same rows
@@ -150,15 +155,18 @@ def rational(spec, y, co):
     # exactly on pivots and check every field exactly
     _, piv = rref([[Fr(int(a)) for a in r] for r in spec.ui.T])
     for den, tol in [(d, 1e-6 * d) for d in range(6, 6 * 721, 6)] + [
-            (d, 3e-4 * d) for d in (6, 12, 24, 30, 36)]:
+        (d, 3e-4 * d) for d in (6, 12, 24, 30, 36)
+    ]:
         if np.abs(v * den - np.round(v * den)).max() > tol:
             continue
         val = [Fr(int(round(t * den)), den) for t in v]
         s, p = rref([[Fr(int(a)) for a in spec.ui[i]] + [val[i]] for i in piv])
         assert p == list(range(len(piv)))
         c = [r[-1] for r in s]
-        if all(sum(a * int(b) for a, b in zip(c, r, strict=True)) == w
-               for r, w in zip(spec.ui, val, strict=True)):
+        if all(
+            sum(a * int(b) for a, b in zip(c, r, strict=True)) == w
+            for r, w in zip(spec.ui, val, strict=True)
+        ):
             return c, val, den
     return None
 
@@ -177,7 +185,9 @@ def vertices(spec, y, dirs, neutral):
     cand = np.unique(np.round(spec.x[neutral], 6), axis=0)
     while todo:
         s = todo.pop()
-        key = np.round(np.r_[s[0], (s[1].T @ s[1]).ravel()] * 1e4 + 0.137).astype(np.int64).tobytes()
+        key = (
+            np.round(np.r_[s[0], (s[1].T @ s[1]).ravel()] * 1e4 + 0.137).astype(np.int64).tobytes()
+        )
         if key in seen:
             continue
         seen.add(key)
@@ -208,8 +218,11 @@ def largest(cols, b):
             s = w.pop(len(cols), Fr(0))
             w[j] = w.get(j, Fr(0)) + 1
             # if s = 0, w is a flat direction of the homogeneous system: add it to x
-            sol = {k: v / s for k, v in w.items()} if s else {
-                k: w.get(k, 0) + x.get(k, 0) for k in {*w, *x}}
+            sol = (
+                {k: v / s for k, v in w.items()}
+                if s
+                else {k: w.get(k, 0) + x.get(k, 0) for k in {*w, *x}}
+            )
             sols.append(sol)
             have |= {k for k, v in sol.items() if v}
     tot = defaultdict(Fr)
@@ -240,7 +253,12 @@ def test(spec, y, co):
     by = multiplets(spec, None, ok)
     us = [u for u in by if any(u)]
     fl = np.linalg.lstsq(spec.x, np.array([float(t) for t in val]), rcond=None)[0] @ spec.u
-    out = {"Y": fl.tolist(), "singlets": int(spec.n[ok].sum()), "charge unit": den, "U(1) charges": len(us)}
+    out = {
+        "Y": fl.tolist(),
+        "singlets": int(spec.n[ok].sum()),
+        "charge unit": den,
+        "U(1) charges": len(us),
+    }
     d = len(spec.tr)
     if not any(spec.tr):
         ans, x = "yes", {j: Fr(1) for j in range(len(us))}
@@ -251,8 +269,12 @@ def test(spec, y, co):
     else:
         ans, x = largest([list(u) for u in us], [-t for t in spec.tr])
     if ans == "no":
-        return {**out, "result": "no", "farkas": [str(a) for a in x], "opposite sign":
-                simplex([list(u) for u in us], list(spec.tr))[0]}
+        return {
+            **out,
+            "result": "no",
+            "farkas": [str(a) for a in x],
+            "opposite sign": simplex([list(u) for u in us], list(spec.tr))[0],
+        }
     rk = rank([us[j] for j in x])
     out["U(1)s left"] = d - rk
     out["support"] = len(x)
@@ -267,7 +289,7 @@ def sign_check(spec, co):
     t = t @ spec.u.T
     out = []
     for c in (co[0], co[2]):
-        lev = 4 / (c @ c) if False else c @ c / 2  # coroot norm 2 k
+        lev = c @ c / 2  # coroot norm 2 k
         v = spec.n * (spec.q @ c) ** 2 @ spec.x
         out.append(float(v @ t / (t @ t) / lev) if t @ t > 1e-9 else 0.0)
     return out
@@ -306,14 +328,28 @@ def main(spectra, hyper, out):
                 seen.add(k)
                 res = test(spec, y, co)
                 stat[res["result"]] += 1
-                row = {"model": name, "group": r["group"], "frame": r["frame"],
-                       "levels": r["levels"], "co": r["co"], "Y": y.tolist(),
-                       "kY": round(2 * float(y @ y), 5), "complete": r["full"], **res}
+                row = {
+                    "model": name,
+                    "group": r["group"],
+                    "frame": r["frame"],
+                    "levels": r["levels"],
+                    "co": r["co"],
+                    "Y": y.tolist(),
+                    "kY": round(2 * float(y @ y), 5),
+                    "complete": r["full"],
+                    **res,
+                }
                 row["kY"] = round(2 * float(np.dot(row["Y"], row["Y"])), 5)
                 with open(out, "a", encoding="utf8") as f:
                     f.write(json.dumps(row) + "\n")
-                print(name, r["group"], "kY", row["kY"], {k: v for k, v in res.items()
-                      if k not in ("farkas", "Y")}, flush=True)
+                print(
+                    name,
+                    r["group"],
+                    "kY",
+                    row["kY"],
+                    {k: v for k, v in res.items() if k not in ("farkas", "Y")},
+                    flush=True,
+                )
     print(dict(stat), round(time.time() - t0), "s")
     ratio = np.array(ratio)
     print("mixed anomaly / (level x Tr q): min, max", ratio.min(), ratio.max())
@@ -321,4 +357,3 @@ def main(spectra, hyper, out):
 
 if __name__ == "__main__":
     main(*sys.argv[1:])
-    del itertools, ct

@@ -17,7 +17,6 @@ from collections import Counter
 
 import numpy as np
 import z3xz6_check_content as ct
-import z3xz6_check_fields as zf
 import z3xz6_check_flat as fl
 import z3xz6_check_orders as zo
 import z3xz6_check_spectrum as z
@@ -72,7 +71,8 @@ def hidden_ok(x):
 
 
 def exact(x, idx):
-    """The components of idx that can really be nonzero, and rational |v|^2 > 0 with sum |v|^2 q = - Tr q, checked exactly."""
+    """The components of idx that can really be nonzero, and rational |v|^2 > 0
+    with sum |v|^2 q = - Tr q, checked exactly."""
     q = [[int(a) for a in x.q[i]] for i in idx]
     t = [int(a) for a in x.t]
     _, piv = sf.rref([[sf.Fr(a) for a in r] for r in [*q, t]])
@@ -113,8 +113,9 @@ def study(r, kmax):
     o = -1 if c.get((1, 0, 1, s), 0) - c.get((0, 1, 1, -s), 0) == 3 else 1
     net = ct.net(c)
     q = (1, 0, 1, s) if o == -1 else (0, 1, 1, s)
-    u, d = ((0, 1, 0, -4 * s), (0, 1, 0, 2 * s)) if o == -1 else (
-        (1, 0, 0, -4 * s), (1, 0, 0, 2 * s))
+    u, d = (
+        ((0, 1, 0, -4 * s), (0, 1, 0, 2 * s)) if o == -1 else ((1, 0, 0, -4 * s), (1, 0, 0, 2 * s))
+    )
     want = {q: 3, u: 3, d: 3, (0, 0, 1, -3 * s): 3, (0, 0, 0, 6 * s): 3}
     assert net == want, net
     out = {k: r[k] for k in ("model", "group", "levels", "kY", "charge unit", "frame", "Y", "co")}
@@ -165,9 +166,21 @@ def main(flat, out, kmax=4):
         res["index"] = r["index"]
         with open(out, "a", encoding="utf8") as f:
             f.write(json.dumps(res) + "\n")
-        print(r["model"], r["group"], r["kY"], json.dumps({a: b for a, b in res.items() if a not in (
-            "model", "group", "levels", "kY", "Y", "co", "frame")}), round(time.time() - t0), "s",
-            flush=True)
+        print(
+            r["model"],
+            r["group"],
+            r["kY"],
+            json.dumps(
+                {
+                    a: b
+                    for a, b in res.items()
+                    if a not in ("model", "group", "levels", "kY", "Y", "co", "frame")
+                }
+            ),
+            round(time.time() - t0),
+            "s",
+            flush=True,
+        )
 
 
 if __name__ == "__main__":

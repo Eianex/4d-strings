@@ -63,15 +63,20 @@ def point(x, starts=4, sgn=1):
 
     rng, out = np.random.default_rng(6570), []
     for _ in range(starts):
-        m = minimize(cost, 2 * rng.normal(size=2 * n), jac=True, method="L-BFGS-B",
-                     options={"maxiter": 20000, "maxfun": 40000, "ftol": 1e-18, "gtol": 1e-12})
+        m = minimize(
+            cost,
+            2 * rng.normal(size=2 * n),
+            jac=True,
+            method="L-BFGS-B",
+            options={"maxiter": 20000, "maxfun": 40000, "ftol": 1e-18, "gtol": 1e-12},
+        )
         v = m.x[:n] + 1j * m.x[n:]
         # adjoint action: represent the algebra on the singlets plus nothing else is not faithful
         # for generators that do not act; those are the Standard Model and Y
         mats = [*(np.diag(c) for c in car.T), *ge, *(a.T for a in ge)]
         t = np.array([a @ v for a in mats]).T
         _, s, vh = np.linalg.svd(t)
-        keep = vh[int((s > 1e-4 * s[0]).sum()):].conj()
+        keep = vh[int((s > 1e-4 * s[0]).sum()) :].conj()
         sub = [sum(c * a for c, a in zip(k, mats, strict=True)) for k in keep]
         flat = np.array([a.ravel() for a in sub])
         u, s, _ = np.linalg.svd(flat, full_matrices=False)  # drop what acts as zero
@@ -80,8 +85,12 @@ def point(x, starts=4, sgn=1):
         kill = 0
         if r:
             b = np.array([a.ravel() for a in alg])
-            ad = np.array([[np.linalg.lstsq(b.T, (p @ q - q @ p).ravel(), rcond=None)[0]
-                            for q in alg] for p in alg])
+            ad = np.array(
+                [
+                    [np.linalg.lstsq(b.T, (p @ q - q @ p).ravel(), rcond=None)[0] for q in alg]
+                    for p in alg
+                ]
+            )
             kill = int(np.linalg.matrix_rank(np.einsum("aij,bji->ab", ad, ad), tol=1e-6))
         out.append([float(f"{m.fun:.2g}"), int((np.abs(v) < 1e-3).sum()), r, kill])
     return out
@@ -98,9 +107,14 @@ def main(flat, deep, out):
         k = (*r["model"], r["kY"], *r["frame"])
         r["index"] = seen.get(k, 0)
         seen[k] = r["index"] + 1
-        d = next(d for d in done if (*d["model"], d["kY"], *d["frame"], d["index"]) == (
-            *k, r["index"]))
-        if d["D-flat"] == "yes" and d["left (U(1)s, hidden roots, SM roots)"][0] == 1:
+        d = next(
+            d for d in done if (*d["model"], d["kY"], *d["frame"], d["index"]) == (*k, r["index"])
+        )
+        if (
+            d["D-flat"] == "yes"
+            and d["left (U(1)s, hidden roots, SM roots)"][0] == 1
+            and not d["fractional without full rank"]
+        ):
             continue
         x = fl.Flat(dp.register(r))
         res = {k: d[k] for k in ("model", "frame", "kY", "index")}
@@ -109,7 +123,8 @@ def main(flat, deep, out):
             rk = x.ranks(x.s, 4)
             res["ranks, all singlets"] = {w: {"needed": a, "by k": b} for w, (a, b) in rk.items()}
             res["fractional without full rank"] = [
-                w for w in d["fractional"] if max(rk[w][1].values(), default=0) < rk[w][0]]
+                w for w in d["fractional"] if max(rk[w][1].values(), default=0) < rk[w][0]
+            ]
         if r["model"][0] == "B10":
             res["opposite sign"] = point(x, 2, -1)
             fl.certificate(x.name)

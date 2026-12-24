@@ -58,13 +58,28 @@ def main(spectra, *names):
             for kappa in range(3):
                 c = lattice_count(r, s * w, kappa)
                 flip = Counter({tuple(-a + 0.0 for a in k): v for k, v in c.items()})
-                res = {k[1:]: min(distance(c, v), distance(flip, v))
-                       for k, v in have.items() if k[0] == name}
+                res = {
+                    k[1:]: min(distance(c, v), distance(flip, v))
+                    for k, v in have.items()
+                    if k[0] == name
+                }
                 best = min(res, key=res.get)
-                print(name, "h", {0: "", 1: "+ w", -1: "- w"}[s], "torsion", kappa,
-                      "left-handed", sum(c.values()), "-> (torsion, lift)", best, "difference",
-                      res[best], "| others at least", min(v for k, v in res.items() if k != best),
-                      flush=True)
+                print(
+                    name,
+                    "h",
+                    {0: "", 1: "+ w", -1: "- w"}[s],
+                    "torsion",
+                    kappa,
+                    "left-handed",
+                    sum(c.values()),
+                    "-> (torsion, lift)",
+                    best,
+                    "difference",
+                    res[best],
+                    "| others at least",
+                    min(v for k, v in res.items() if k != best),
+                    flush=True,
+                )
                 zx.free_memory()
 
 

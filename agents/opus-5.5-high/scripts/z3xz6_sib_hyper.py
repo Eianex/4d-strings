@@ -108,7 +108,6 @@ def orient(ent):
     out = {}
     for t, e in net.items():
         kind = {(1, 0, 1): "Q", (1, 0, 0): "T", (0, 0, 1): "L", (0, 0, 0): "e"}.get(t, str(t))
-        s = o if t[0] == t[1] or kind != "T" else -o
         if not e:
             continue
         real = t[0] == t[1]
@@ -117,7 +116,6 @@ def orient(ent):
         k = np.array([k for _, k in e]) * (o if not real else 1)
         if kind == "T":
             v, k = -v, -k
-        del s
         out[kind] = (v, k, real)
     return out
 
@@ -213,9 +211,12 @@ class Search:
                     return []
                 continue
             # a missing number at a value must be supplied by free entries of that sign
-            for q, k in left.items():
-                sup = sum(abs(m) for _, m in free) if real else sum(
-                    abs(m) for _, m in free if m * k < 0)
+            for k in left.values():
+                sup = (
+                    sum(abs(m) for _, m in free)
+                    if real
+                    else sum(abs(m) for _, m in free if m * k < 0)
+                )
                 if sup < abs(k):
                     return []
             for v, k in free:
@@ -287,16 +288,31 @@ def main(spectra, out, limit=20000):
                 "nodes": z.nodes,
                 "U(1)s": len(x.u),
                 "Y": [
-                    {"kY": round(2 * y @ y, 5), "free": len(f), "y": (y @ x.u).tolist(),
-                     "dirs": (f @ x.u).tolist()}
+                    {
+                        "kY": round(2 * y @ y, 5),
+                        "free": len(f),
+                        "y": (y @ x.u).tolist(),
+                        "dirs": (f @ x.u).tolist(),
+                    }
                     for y, f in sorted(z.found, key=lambda t: t[0] @ t[0])
                 ],
             }
             with open(out, "a", encoding="utf8") as g:
                 g.write(json.dumps(row) + "\n")
-            print(name, row["group"], fr, row["levels"], "U1", len(x.u), "nodes", z.nodes, z.full,
-                  Counter((q["kY"], q["free"]) for q in row["Y"]).most_common(6),
-                  round(time.time() - t1, 1), flush=True)
+            print(
+                name,
+                row["group"],
+                fr,
+                row["levels"],
+                "U1",
+                len(x.u),
+                "nodes",
+                z.nodes,
+                z.full,
+                Counter((q["kY"], q["free"]) for q in row["Y"]).most_common(6),
+                round(time.time() - t1, 1),
+                flush=True,
+            )
         stat["net colour content"] += any_net
     print(dict(stat), round(time.time() - t0), "s")
 

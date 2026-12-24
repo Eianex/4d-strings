@@ -1,12 +1,15 @@
-"""Test 1 of z3xz6-siblings, first half: massless spectra of the 33 three-family rows of z3xz6.json and
-of all their (torsion, lift) neighbours, with the code of z3xz6_check_spectrum.py (branch
+"""Test 1 of z3xz6-siblings, first half: massless spectra of the 33 three-family rows of z3xz6.json
+and of all their (torsion, lift) neighbours, with the code of z3xz6_check_spectrum.py (branch
 local-z3xz6-check), unchanged. One line for each model in OUT:
 N, tachyons (asserted absent by the code), charged and neutral vectors, left-handed matter fermions.
-Run: PYTHONPATH=CHECK_SCRIPTS python FILE OUT     (Z3XZ6_JSON: z3xz6.json next to CHECK_SCRIPTS/../data)
+Z3XZ6_SAMPLE=LOG;LOG adds the candidates of that sample that are not in the 33 rows.
+Run: PYTHONPATH=CHECK_SCRIPTS python FILE OUT
+(z3xz6.json is read from CHECK_SCRIPTS/../data)
 """
 
 import functools
 import json
+import os
 import sys
 import time
 
@@ -22,7 +25,15 @@ CUT = [*range(6), *range(12, 24)]
 def rows():
     """[(name, row)] of the author's table; names A6, B10... = case and row."""
     d = json.loads((z.HERE / "data/z3xz6.json").read_text(encoding="utf8"))["levels sample"]
-    return [(f"{r['case']}{r['row']}", r) for r in d["rows"]]
+    out = [(f"{r['case']}{r['row']}", r) for r in d["rows"]]
+    # the other candidates of the author's sample, regenerated with z3xz6_levels.py CASE 1000 1
+    for p in filter(None, os.environ.get("Z3XZ6_SAMPLE", "").split(";")):
+        have = {n for n, _ in out}
+        for i, line in enumerate(open(p, encoding="utf8")):
+            r = json.loads(line)
+            if f"{r['case']}{i}" not in have:
+                out.append((f"{r['case']}{i}", r))
+    return out
 
 
 def model(r, t, lift):
@@ -75,8 +86,16 @@ def main(out):
                     x = {"error": str(e.args)}
                 with open(out, "a", encoding="utf8") as f:
                     f.write(json.dumps({"name": name, "torsion": t, "lift": lift, **x}) + "\n")
-                print(name, t, lift, x.get("error", x.get("N")), len(x.get("vectors", [])),
-                      len(x.get("fermions", [])), round(time.time() - t0, 1), flush=True)
+                print(
+                    name,
+                    t,
+                    lift,
+                    x.get("error", x.get("N")),
+                    len(x.get("vectors", [])),
+                    len(x.get("fermions", [])),
+                    round(time.time() - t0, 1),
+                    flush=True,
+                )
 
 
 if __name__ == "__main__":

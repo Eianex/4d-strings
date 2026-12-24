@@ -2437,3 +2437,118 @@ def test_r7070_r7075_content_51_second_code():
     light = json.loads((data / "a2cubed_51_check_light_k8_set0.json").read_text())
     assert (light["up"], light["down"], light["lepton"]) == ([0, 4, 11], [5, 8, 12], [6, 7, 12])
     assert light["Hd"][-1] == 9
+
+
+def test_r6490_r6496_r6830_r6832_rank_18():
+    """The fifteen rank-18 readings that reach the Standard Model, read from the stored files."""
+    forces = _stored("rank12_order2_forces")
+    hits = [h for r in forces for h in r["models"]]
+    assert (len(forces), len(hits)) == (8, 14)  # reading 5 has the content of 12 and is left out
+    studied = _stored("rank12_order2")["hits studied"]
+    reach = [x["hit"] for x in studied if (x.get("unbroken at D = 0") or [0])[0] == 12]
+    assert (len(studied), len(reach)) == (224, 15) and set(reach) == {h[1] for h in hits} | {5}
+    assert (min(r["number"] for r in forces), max(r["number"] for r in forces)) == (22, 41)
+    assert all(abs(r["a miss"] - 3.591) < .002 and r["b miss, x"][0] > 3.5 for r in forces)
+    assert all(r["d"][0] == 2 for r in forces)  # two light types of pair for an exact fit
+    # the independent count after the breaking agrees (the check includes the Higgs pair in L)
+    extras = {h[1]: r["extras"] for r in forces for h in r["models"] if h[0][1] == 64}
+    assert extras[12] == {"Q": 2, "u": 1, "d": 6, "L": 21, "e": 1, "octet": 1, "triplet": 2}
+
+
+def test_r6910_r6912_z3xz6_delta():
+    """Six complete lattices: the orbit sizes add up to the analytic number of pairs."""
+    done = _stored("z3xz6_delta")["complete"]
+    assert sorted(map(int, done)) == [1, 8, 10, 11, 23, 24]
+    assert all(x["pairs"] == 28 * (3**23 + 2 * 3**11) for x in done.values())
+    classes = sum(x["classes"] for x in done.values())
+    assert (classes, 9 * classes) == (24815, 223335)
+
+
+def test_r6960_r6963_vev_units():
+    """1/sqrt(alpha') = g M_P / 2 against the unification scale, and what the unit changes."""
+    from math import e, pi, sqrt
+    planck = 2.435e18
+    scale = 2 * e**((1 - .5772156649) / 2) * 3**-.75 / sqrt(2 * pi)  # of 1/sqrt(alpha')
+    assert abs(planck / 2 / 1.2175e18 - 1) < 1e-3
+    assert abs(planck / 2 * scale / 5.27e17 - 1) < 3e-3 and abs(1 / scale - 2.31) < .01
+    r = _stored("a2cubed_units")
+    flat = r["a2cubed-flat"]
+    assert min(x["new"]["miss, eps, 1/alpha_st, susy for one eps"][0] for x in flat.values()) > 2.98
+    assert all(x["new"]["tuned copies"][0] == 2 for x in flat.values())
+    sets = {k: x["new"]["chosen + light: number of sets"]
+            for k, x in r["a2cubed-rank, every set"].items()}
+    assert sets["66:2"]["1 + 0"] == 1 and sum(sets["66:2"].values()) == 37
+    assert min(sets["28:0"]) == "1 + 1" and sum(sets["28:0"].values()) == 89
+    loops = r["a2cubed-two-loops"]
+    least = [loops[m]["d >= 1e+16: least v, new unit"][0]
+             for m in ("1.0e+09", "1.0e+10", "1.0e+11", "1.0e+12")]
+    assert [round(v, 2) for v in least] == [.21, .24, .29, .41]
+
+
+def test_r7000_r7007_content_28_supersymmetry_returns():
+    """With W complete to degree 7 the potential ends at zero in the twelve draws."""
+    r = _stored("a2cubed_28_susybreak")
+    runs = r["vacuum_degree6_24of25, F = 0 to degree 6, V to degree 7, seed 3"]
+    assert len(runs) == 12 and max(x["V, all fields"] for x in runs) < 1e-26
+    assert sum(17 in x["vevs of the set below 1e-5"] for x in runs) == 9
+
+
+def test_r7076_r7082_neutrinos_of_the_z3():
+    """Cubic anomaly mod 9 of B + L - 2Y and the net singlets of the 34 contents."""
+    import pathlib
+
+    n = {"Q": 6, "u": 3, "d": 3, "L": 2, "e": 1}
+    x = {"Q": 0, "u": 1, "d": -1, "L": -1, "e": 0}
+    seen = 3 * sum(n[f] * x[f]**3 for f in n) + 2 * (-1 + 1)  # three families, H_u and H_d
+    # N carries the charge of L: allowed net numbers of N
+    assert [k for k in range(-9, 13) if (seen - k) % 9 == 0] == [-6, 3, 12]
+    data = pathlib.Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+
+    def lines(name):
+        return [json.loads(y) for y in (data / name).read_text().splitlines()]
+
+    rows = lines("a2cubed_51_neutrinos_scan.jsonl")
+    assert len(rows) == 34
+    net = {"B+L-2Y": 3, "baryon triality": 0}
+    free = set()
+    for r in rows:
+        for name, rest in net.items():
+            for key in r["Z3"].get(name, {}):
+                if key.startswith("flat, net"):
+                    k = int(key.split()[-1])
+                    assert (k - rest) % 9 == 0
+                    free |= {r["row"]} if name == "baryon triality" and not k else set()
+    assert free == {7, 18, 21, 27, 32, 47}
+    orders = [r["neutrino, W"][0][0] for r in lines("a2cubed_51_neutrinos_allorders.jsonl")]
+    assert (len(orders), min(orders), max(orders)) == (7, 3, 6)
+
+
+def test_r7090_r7107_filters_of_the_78_contents():
+    """The table of the 78 contents, filter by filter, and the seven that pass together."""
+    t, joint = _stored("a2cubed_filters"), _stored("a2cubed_filters_joint")
+
+    def miss(k, floor):
+        f = t[k]["forces"]
+        other = f.get(floor + ", light vector", {"miss at 1 TeV": 99})
+        return min(f[floor]["miss at 1 TeV"], other["miss at 1 TeV"])
+
+    proton = {k for k in t if t[k]["proton"]["passes"]}
+    top = {k for k in t if t[k]["yukawas"]["one heavy family"]}
+    forces = {k for k in t if miss(k, "protected" if k in proton else "parity") <= .5}
+    assert (len(t), len(forces), len(top), len(proton)) == (78, 50, 43, 18)
+    assert (len(forces & top), len(forces & proton), len(top & proton)) == (27, 16, 10)
+    # content 26 has no D = 0 with all generators; in content 55 it holds (R7102)
+    both = {k for k in forces & top & proton if any(
+        c["top"] and (c["flat"] == "yes" or k == "55")
+        and c["net N (phase that L H_u N needs)"] >= 0 for c in joint[k]["characters"])}
+    assert both == {"27", "37", "40", "47", "51", "55", "65"}
+    # weights (2, 3, -3): content 16 has nothing positive; Z4 charges of L in 16 and 18
+    assert max(t["16"]["forces"]["weights"].values()) == 0 and miss("16", "protected") > 2.7
+    few = {k for k in t if (t[k]["forces"]["parity"].get("chosen") or [99])[0] <= 4}
+    assert few == {"28", "46", "57", "60", "62", "66"}
+    lepton, hu, hd = (2, 3, 3), 3, 1
+    charged = {(i, j) for i in range(3) for j in range(3) for e in range(4)
+               if (lepton[i] + e + hd) % 4 == 0 == (lepton[j] + e + hd) % 4}
+    majorana = {(i, j) for i in range(3) for j in range(3)
+                if (lepton[i] + lepton[j] + 2 * hu) % 4 == 0}
+    assert not any((i == 0) != (j == 0) for i, j in charged | majorana)

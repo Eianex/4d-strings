@@ -2,6 +2,9 @@
 
 Tarea `a2cubed-28-qqql`, opus-5.5-high (Opus 5.6), 24 de diciembre de 2026. Trabajo en curso.
 
+**Parcial (40 a 200 sorteos).** Dimensión 5: la mediana de m_S baja a unos 2·10¹⁰ GeV en `vacuum_degree6_24of25`. Pero un par de tripletes par de unos 10¹² GeV
+desintegra el protón por dimensión 6 (intercambio de su escalar) en casi todos los sorteos, sea cual sea m_S por debajo de 10¹³ GeV.
+
 ---
 
 # Criterios, escritos antes de calcular

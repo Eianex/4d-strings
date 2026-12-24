@@ -261,6 +261,209 @@ def first(key, kw=7, km=3, limit=100):
               round(time.time() - t0), "s", flush=True)
 
 
+class Characters:
+    """Discrete symmetries of the rules: homomorphisms of the label group to Z_n (W may be charged).
+
+    A character is kept while the neutral fields it leaves even are D-flat and break all forces but
+    hypercharge, and it allows masses for every pair with at most one light H_u L pair."""
+
+    def __init__(self, mo):
+        import sympy as sp
+        import z3xz6_check_spectrum as z
+
+        self.mo, m, lab = mo, mo.m, mo.lab
+        nt = len(lab.mods)
+        w = [0] * 14 + lab.wt.tolist()
+        rows = [[*a, *b] for a, b in zip(lab.free.tolist(), lab.tors.tolist(), strict=True)]
+        rel = [[0] * (14 + i) + [k] + [0] * (nt - 1 - i) for i, k in enumerate(lab.mods)]
+        base = sp.Matrix(z.row_basis([*rows, w, *rel]).tolist())
+        inv = base.inv()
+        d, v = lb.smith((sp.Matrix(rel) * inv).tolist())
+        co = np.array((sp.Matrix([*rows, w]) * inv).tolist(), dtype=object) @ v
+        keep = [i for i, x in enumerate(d) if x != 1]
+        self.div = [int(d[i]) for i in keep]               # 0: free direction
+        co = co[:, keep]
+        self.co = np.array([[int(x) % k if k else int(x) for x, k in zip(r, self.div, strict=True)]
+                            for r in co])
+        self.w, self.co = self.co[-1], self.co[:-1]
+        rows = []                                          # labels of the colour and weak roots
+        for t in zo.lowering(m.f):
+            i, j = next(iter(t.items()))
+            if any(a != b for a, b in zip(m.f.f[i].lab, m.f.f[j].lab, strict=True)):
+                rows.append(self.co[j] - self.co[i])
+        self.roots = np.array(rows)
+        assert len(rows) == 3
+        g = m.sets()
+        self.g = g
+        fr = fractional(m)
+        self.pairs = {n: (g[a], g[b]) for n, (a, b) in TYPES.items()} | fr
+        self.cache = {}
+
+    def generators(self, n):
+        """Multipliers so that chi = c . co mod n runs over all characters with values in Z_n."""
+        return [1 if not k else n // np.gcd(n, k) for k in self.div]
+
+    def values(self, chi, n):
+        """(phases of all fields, phase of W) in Z_n."""
+        return self.co @ chi % n, int(self.w @ chi % n)
+
+    def even(self, chi, n):
+        x, _ = self.values(chi, n)
+        return frozenset(np.flatnonzero(x[self.mo.ids] == 0).tolist())
+
+    def flat(self, on):
+        """Largest D-flat part of `on` (positions) and the rank of its charges."""
+        if on in self.cache:
+            return self.cache[on]
+        from scipy.optimize import linprog
+
+        idx, got = [int(self.mo.ids[i]) for i in sorted(on)], None
+        if len(idx) >= 10:
+            a, b = self.mo.m.x.system(idx)
+            n = len(idx)
+            # x = y + s, 0 <= y <= 1 maximal: support of a maximal solution
+            r = linprog(np.r_[-np.ones(n), np.zeros(n + 1)],
+                        A_eq=np.c_[a, a, -b], b_eq=np.zeros(len(a)),
+                        bounds=[(0, 1)] * n + [(0, None)] * n + [(1, None)], method="highs")
+            if r.status == 0:
+                part = frozenset(i for i, y in zip(sorted(on), r.x[:n], strict=True) if y > 1e-6)
+                rk = np.linalg.matrix_rank(self.mo.lab.free[self.mo.ids[sorted(part)]])
+                got = part, int(rk)
+        self.cache[on] = got
+        return got
+
+    def light(self, chi, n, w0=None):
+        """{type: (light rows by phase, light columns by phase)} with generic allowed masses."""
+        x, w = self.values(chi, n)
+        w = w if w0 is None else w0
+        out = {}
+        for t, (a, b) in self.pairs.items():
+            ca, cb = Counter(x[a].tolist()), Counter(x[b].tolist())
+            left, right = Counter(), Counter()
+            for p in range(n):
+                k = min(ca[p], cb[(w - p) % n])
+                if t == "D0" and p == (w - p) % n:         # antisymmetric block
+                    k = min(k, ca[p] // 2 * 2)
+                left[p] = ca[p] - k
+                right[(w - p) % n] = cb[(w - p) % n] - k
+            out[t] = +left, +right
+        return out, x, w
+
+    def test(self, chi, n):
+        """None, or the numbers of a character that leaves a D-flat set and allows the masses."""
+        on = self.even(chi, n)
+        f = self.flat(on)
+        if f is None or f[1] < 10:
+            return None
+        light, x, w = self.light(chi, n)
+        lack = {t: sum(a.values()) for t, (a, _) in light.items()}
+        if lack["Hu L"] > 1 or any(lack[t] for t in ("D d", "E e", "T3", "D0", "S1")):
+            return None
+        g = self.g
+        d, le, e = (list(light[t][1]) for t in ("D d", "Hu L", "E e"))
+        q, u = set(x[g["Q"]].tolist()), set(x[g["u"]].tolist())
+        # u d d needs two different d: a single class with one field gives none
+        nd = light["D d"][1]
+        udd = any((a + b + c - w) % n == 0 and (b != c or nd[b] > 1)
+                  for a in u for b in d for c in d)
+        lv = {"Q L d": any((a + b + c - w) % n == 0 for a in q for b in le for c in d),
+              "L L e": any((a + b + c - w) % n == 0 and (a != b or light["Hu L"][1][a] > 1)
+                           for a in le for b in le for c in e)}
+        return {"n": n, "even": sorted(on), "flat": sorted(f[0]), "w": w, "light Hu": dict(
+            light["Hu L"][0]), "light L": dict(light["Hu L"][1]), "light d": dict(nd),
+            "light e": dict(light["E e"][1]), "Q": x[g["Q"]].tolist(), "u": x[g["u"]].tolist(),
+            "udd": udd, **lv}
+
+
+def sm_torus(c):
+    """Integer characters trivial on all neutral fields: the torus of the Standard Model."""
+    import sympy as sp
+
+    free = [k for k, d in enumerate(c.div) if d == 0]
+    m = sp.Matrix(c.co[c.mo.ids][:, free].tolist())
+    b = np.array([[int(x) for x in v * sp.ilcm(*[y.q for y in v])] for v in m.nullspace()])
+    _, v = lb.smith(b.tolist())                            # saturated lattice
+    b = np.rint(np.linalg.inv(v.astype(float))[: len(b)]).astype(int)
+    out = np.zeros((len(b), len(c.div)), int)
+    out[:, free] = b
+    assert not (c.co[c.mo.ids] @ out.T).any()
+    return out
+
+
+def even_sets(c, p, least_=10):
+    """{even set: character} for every character with values in Z_p, W included."""
+    ids, g = c.mo.ids, [k for k, d in enumerate(c.div) if d % p == 0]
+    dim, step = len(g), min(12 if p == 2 else 10, len(g))
+    head = np.array(list(itertools.product(range(p), repeat=dim - step)))
+    tail = np.array(list(itertools.product(range(p), repeat=step)), dtype=np.float32)
+    # characters that differ by the Standard Model torus have the same even set: fix that freedom
+    t0 = sm_torus(c)[:, g] % p
+    piv, m = [], t0.copy()
+    for r in range(len(m)):
+        k = next(k for k in range(dim) if m[r, k] % p)
+        piv.append(k)
+        m[r] = m[r] * pow(int(m[r, k]), -1, p) % p
+        for q in range(len(m)):
+            if q != r:
+                m[q] = (m[q] - m[q, k] * m[r]) % p
+    ht = head[(head[:, [k for k in piv if k < dim - step]] == 0).all(1)]
+    tail = tail[(tail[:, [k - dim + step for k in piv if k >= dim - step]] == 0).all(1)]
+    co = (np.c_[c.co[ids]][:, g] % p).astype(np.float32)
+    t = np.rint(tail @ co[:, dim - step:].T).astype(np.int8) % p
+    seen = {}
+    for h in ht:
+        v = (t + (co[:, : dim - step] @ h % p).astype(np.int8)) % p == 0
+        for i in np.flatnonzero(v.sum(1) >= least_):
+            on = frozenset(np.flatnonzero(v[i]).tolist())
+            chi = np.zeros(len(c.div), int)
+            chi[g] = np.r_[h, tail[i].astype(int)]
+            seen.setdefault((on, int(c.w @ chi % p)), []).append(chi)
+    return seen
+
+
+def straighten(c, chi, p, torus):
+    """The same character times an element of the Standard Model torus, trivial on the gluons and W:
+    values in Z_(p p). None if there is none."""
+    n = p * p
+    x = p * chi
+    want = -(c.roots @ x) % n
+    for t in itertools.product(range(n), repeat=len(torus)):
+        y = np.array(t) @ torus
+        if ((c.roots @ y - want) % n == 0).all():
+            return (x + y) % np.array([n if d == 0 else 10**9 for d in c.div]), n
+    return None
+
+
+def characters(key, primes="2,3"):
+    """All characters of order 2 and 3 (W charged or not) and what they allow."""
+    t0, m = time.time(), yk.Model(key)
+    c = Characters(Monomials(m, 1))
+    print(key, "label group: divisors", c.div, "w", c.w, flush=True)
+    torus, res = sm_torus(c), {}
+    for p in map(int, primes.split(",")):
+        seen = even_sets(c, p)
+        ok = [s for s in seen if (f := c.flat(s[0])) and f[1] == 10]
+        print("order", p, "even sets with >= 10 fields, (set, phase of W)", len(seen),
+              "| D-flat with only hypercharge left", len(ok), Counter(s[1] for s in ok),
+              round(time.time() - t0), "s", flush=True)
+        good = []
+        for s in ok:
+            for chi in seen[s]:
+                y, n = straighten(c, chi, p, torus)
+                r = c.test(y, n)
+                if r:
+                    good.append(r | {"chi": y.tolist()})
+        print("  masses allowed for all pairs but at most one H L", len(good), "| no udd", sum(
+            not r["udd"] for r in good), "| no QLd, LLe", sum(
+            not (r["Q L d"] or r["L L e"]) for r in good), round(time.time() - t0), "s")
+        for r in good:
+            if not r["udd"] or not (r["Q L d"] or r["L L e"]):
+                print("   ", {k: v for k, v in r.items() if k not in ("even", "flat")},
+                      len(r["even"]), len(r["flat"]), flush=True)
+        res[p] = good
+    return c, res
+
+
 def count(key, kmax=7):
     t0, kmax = time.time(), int(kmax)
     m = yk.Model(key)
@@ -273,4 +476,4 @@ def count(key, kmax=7):
 
 
 if __name__ == "__main__":
-    {"count": count, "first": first}[sys.argv[1]](*sys.argv[2:])
+    {"count": count, "first": first, "characters": characters}[sys.argv[1]](*sys.argv[2:])

@@ -143,3 +143,22 @@ El encargo cuenta tres hechos de esa rama: en B8CDD4279DA2 y 551D40AD725A un H_u
 - **Lo que sí añado:** «no prohibido por un vector» es más débil que «hay un producto». En esos conjuntos los productos reales, con la regla del momento H (mᵢ ≥ 0), dan menos rango. La causa que propongo es esa regla, no las cargas.
   Prueba: programa con cortes exactos (cada entrada sin producto trae un vector que la prohíbe, y ese corte vale para todos los conjuntos). Si termina en «imposible» con los nᵢ y es posible sin ellos, la propuesta se confirma. Si hay conjunto completo, las búsquedas se quedaron cortas.
 - **2AD64AE1B09D:** si el U(1) que queda es X y X(H_u) + X(H_d) ≠ 0, el teorema A obliga a que falle al menos un determinante: un par sin masa, o rango < 3 en down o leptones. Uno como mínimo; no predice más.
+# Segunda parte: corrección y criterio, escritos antes de calcular (2026-12-25)
+
+**Corrección de R7115.** El orden 10 del 551D40AD725A está mal. Los dobletes ligeros de ese conjunto son sobre todo H_u 125.0; el H_u del top (51.0), dejado solo como ligero, da orden **7**. Las matrices up se contaron con 51.0, así que ese conjunto no vale como ejemplo de orden 10.
+El 11 del contenido 51 sí es del H_u del top (172.0): dejar ligero cualquier otro cuesta 4 o menos.
+
+**Pregunta 1: orden máximo de μ, con H_u mezcla.** La matriz de masas M (H_u × L) tiene entradas v^k, k = menor número de vevs permitido. Sea F el coste del mejor emparejamiento completo y c(h) el del mejor que deja solo a h.
+- El H_u ligero contiene a h con tamaño v^a(h), a(h) = c(h) − min c, y el orden efectivo de μ es F − min c.
+- Se exige a(h) = 0 para un H_u con top cúbico. *Puro*: la matriz up usa solo ese h. *Mezcla*: usa todos los h, cada uno con coste añadido a(h).
+- H_d es la columna que completa el emparejamiento de menor coste; con las demás L ligeras solo se añaden términos, que no bajan el rango genérico.
+- Se piden rangos 3, 3, 3, todos los pares, D = 0 de Cartan con |v|² > 0. Es una búsqueda: da **mínimos garantizados por ejemplo**. No daré un máximo salvo que un programa lo demuestre.
+- *Predicción:* la mezcla no sube el orden en más de 2, porque los H_u con a(h) grande apenas ayudan a la matriz up.
+
+**Pregunta 2: ¿vale la identidad del 2790 para todo emparejamiento?** Por el lema de Farkas, la identidad vale para un emparejamiento σ de los d si y solo si no hay y con y·(d̄ᵢ + d_σ(i)) ≤ 0 para todo i e y·(H_u + Lⱼ) > 0 para todo j.
+Un programa entero pequeño busca a la vez y y σ. «Imposible» = vale para todos (coma flotante, |y| ≤ 1, margen 0,01). Se hace para los H_u del top en los 169, el 2790 y A6.
+Variante *signo*: además y·Tr q < 0, necesario para D = 0. Variante *todos los pares*: emparejamiento de todas las clases, no solo d.
+- *Predicción:* no es el mecanismo general. Falla en 51 y 551D (ya visto) y espero que falle en la mayoría. Si falla en menos de la mitad, me equivoco.
+- Donde valga, H_u protegido y d pesados son incompatibles a todo orden: ese contenido queda cerrado para la puerta holomorfa.
+
+**Pregunta 3:** Φ = 0 en 2790 y A6. Si falla, el teorema no se aplica allí.

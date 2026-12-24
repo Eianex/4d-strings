@@ -1,0 +1,55 @@
+# Contenido 28 de a2cubed: las tres fuerzas a dos lazos
+
+`opus-5.5-high`, tarea a2cubed-two-loops, 2026-12-24. Los R-ID son propuestas.
+
+# Criterio de aceptación, escrito antes de calcular
+
+Partida: 3d21d9d5, `local-a2cubed-thresholds` @ c855de88, `local-a2cubed` @ 6e431967, `local-a2cubed-check` @ 7ac47218.
+Palabras: x es 1/α de la cuerda; «fallo» es la mayor diferencia de 1/α entre lo que sube desde los datos y lo que pide la cuerda; «lazo» es el orden de la
+aproximación cuántica. «Pareja» es un campo y su conjugado, que juntos admiten masa.
+
+**Entradas** (abiertas hoy).
+
+| dato | valor | fuente |
+|---|---|---|
+| α₃(M_Z) | 0,1180 ± 0,0009 | PDG 2026, tabla de constantes |
+| sin²θ_W(M_Z), MS | 0,23122 ± 0,00006 | PDG 2026, ídem |
+| M_t (polo) | 172,60 ± 0,27 GeV, más ± 0,5 por su definición | PDG 2026, revisión electrodébil, ec. 10.37 |
+| M_W, M_Z | 80,3625(77), 91,1879(20) GeV | PDG 2026 |
+| g₂, g_Y, g₃, y_t en μ = M_t | ecs. 57–60 de arXiv:1307.3536 con los valores de arriba | Buttazzo y otros |
+| M_s = 5,27·10¹⁷ GeV · g_st, esquema DR | hep-th/9205070 | Kaplunovsky |
+
+**Ecuación.** 1/α_a(M_s) en DR = k_a x + Δ_a/4π, con k = (2, 2, 10/3) y Δ_a de `a2cubed_thresholds.json`. Se sube con dos lazos desde M_t. Cada campo entra como escalón
+en su masa. En la escala de supercompañeras: MS → DR, 1/α_a baja C_a/12π, y_t se divide por sen β y se corrige con 1 − α₃/3π. Yukawas del top, del bottom y del tau; tan β = 10.
+Fuera: Yukawas de los campos extra, fuerzas ocultas y tres lazos; se estima su tamaño.
+
+**Masas y límites**, los mismos de la prueba a un lazo. Seis masas libres: supercompañeras (una), sextete, pares d, triplete débil, pares L, pares e; más x. Variante C, la que decide:
+color extra ≥ 10¹⁶ GeV, resto ≥ 1 TeV, supercompañeras entre 2,5 TeV y 10¹² GeV, ninguna masa por encima de M_s. Se dan también A (todo ≥ 1 TeV) y B (color ≥ 2,5 TeV).
+
+## Controles. Si falla uno, no hay veredicto
+
+1. Coeficientes de dos lazos del MSSM iguales a la ec. 4.5 de hep-ph/9311340, y los del Modelo Estándar a los conocidos. Los del contenido 28, por dos fórmulas
+   (campo a campo sin supersimetría; fórmula supersimétrica sobre la lista exacta de campos): iguales a 10⁻⁹.
+2. Caso publicado del Modelo Estándar: g₂, g₃, g₁ e y_t en 1,22·10¹⁹ GeV de la ec. 61 de 1307.3536 (tres lazos allí): diferencia ≤ 1 % en los g y ≤ 2 % en y_t.
+3. Caso publicado con materia extra: escala donde α₁ = α₂ en arXiv:0910.2732 (tres lazos): 2,4·10¹⁶ (MSSM), 2,65·10¹⁶ (con 5 + 5̄) y 8,3·10¹⁶ GeV (con 10 + 10̄). Tolerancia 10 %, 10 % y 25 %.
+4. Dos integraciones independientes (código, coeficientes e integrador distintos): ≤ 10⁻³ en 1/α en todo vértice publicado.
+5. A un lazo y con las entradas viejas se recupera la ventana 10,02–10,45 (± 0,01).
+6. Los extremos de la ventana, por programas lineales sucesivos y por otro optimizador no lineal con salidas al azar: ≤ 0,02 en x y ≤ 0,05 en log₁₀ M.
+
+## Preguntas y decisiones
+
+* **Sobrevive** si hay un punto con fallo ≤ 10⁻³ en la variante C con las entradas centrales. Si no, se da el fallo mínimo y qué límite habría que relajar, y cuánto.
+* **Anchura**: extremos de x y de cada masa sobre todo el conjunto exacto, y fracción de la caja de logaritmos con fallo ≤ 0,5.
+* **Sobrevive con holgura** si la ventana sigue abierta en cada una de estas variaciones, una a una: α₃ ± 2σ; M_t ± 0,6 GeV; tan β = 2 y 50; sin Yukawas; espectro de supercompañeras.
+* **Supercompañeras**: (i) nueve masas distintas, con cocientes al azar uniformes en logaritmo entre 1/3 y 3 (300 sorteos, semilla 6810), coloreadas ≥ 2,5 TeV y las demás ≥ 1 TeV;
+  (ii) nueve masas libres entre 1 y 10 TeV.
+* **Copias**: masas propias para los 9 d, 8 L y 7 e. Qué masa puede tener una sola copia, y cuánto mueve el reparto a media geométrica fija.
+* **Recuento honesto**: masas libres frente a los tres datos. Contenidos inventados, 1000 por lista, semilla 6810, umbrales del 28, misma prueba C a dos lazos:
+  lista I, los cinco tipos del 28 con d, L, e entre 0 y 12, sextetes 0 o 1, tripletes débiles 0 a 2; lista II, además Q y u entre 0 y 3 y octetes 0 a 2.
+  Se da la fracción que encaja exacta y con fallo ≤ 0,5. Aparte, la prueba de `orbit0-forces` (una sola masa común, supercompañeras a 2 TeV, fallo ≤ 2) para el 28 y para las dos listas.
+  «Especial» si encaja menos del 10 % de la lista I.
+* **Acoplo seguro**: g_st ≤ 1,5 en la ventana, |Δ/4π| ≤ 10 % del nivel árbol y ninguna α mayor de 0,3 por debajo de M_s.
+* **Contenidos 26 y 66**: lo mismo, más corto. Contenido exacto y umbrales de `a2cubed_thresholds_scan.json`. El 66 tiene cuatro vectores extra con carga (un doblete L y su conjugado):
+  al hacerse pesados en M_s se comen una pareja L, así que uso 11 pares L y no 12, y digo qué cambia con 12.
+
+Nada de qué masas da un vacío (a2cubed-flat) ni de ordenar los demás modelos (a2cubed-rank).

@@ -1,5 +1,7 @@
 # Giro Z6-I con dos bloques E₆ intercambiados, a niveles (2,1) y (1,2): ¿tres familias con N = 1, y dan las fuerzas?
 
+> **Nota de integración, 24 de diciembre de 2026.** El fallo de `Quotient` con p = 6 en las redes 35, 41, 43 y 45 ya está arreglado. `verify_z6i_levels.py` arranca en las cuatro (clase 1): diferencia cero entre motor e índice, sin taquiones y rango 22.
+
 Tarea `z6i-levels`, opus-5.5-high (Opus 5.6), 24 de diciembre de 2026. Parte de `z6i-class` 0f86e1c9 (redes y clases de h)
 y de `local-sixa-exchange` 20389f5b (regla del índice). Identificadores propuestos: R6450 a R6469.
 

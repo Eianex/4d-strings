@@ -20409,7 +20409,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6186"]
-assumptions = ["16 roots reversed by the twist counted in the 21; exact engine in three of them"]
+assumptions = ["16 roots reversed by the twist counted in the 21; exact engine in seven of them (35, 41, 43 and 45 run at the integration)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6450_r6454_z6i_levels", "agents/opus-5.5-high/scripts/e6_z6i_levels.py", "agents/opus-5.5-high/data/e6_z6i_levels.json", "agents/opus-5.5-high/reports/local-z6i-levels.md", "notes/e6-transposition-331.md"]
 
 [[result]]

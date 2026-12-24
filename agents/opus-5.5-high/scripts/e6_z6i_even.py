@@ -337,8 +337,23 @@ def content(S, a, k, fields):
     return out
 
 
+def distinct(S, a, fields):
+    """(fields, states) with one state for each value of the phase of theta: states of one charge
+    with the same phase are degenerate, and the terms between different p' vanish (checked)."""
+    new, states = [], []
+    todo = {}
+    for i, m in content(S, a, 0, fields):
+        todo.setdefault((i, round(12 * theta_phase(S, a, *m)) % 12), []).append(m)
+    for (i, t), m in todo.items():
+        q, r, _, _ = fields[i]
+        new.append((q, r, t, len(m)))                          # the class entry becomes the phase
+        states.append(m[0])
+    return new, states
+
+
 def function(S, a, k, fields):
-    """func(z, tau) -> (points, fields): (1/12) sum over the pairs, mean over degenerate states."""
+    """func(z, tau) -> (points, fields): (1/12) sum over the pairs. For a = 0, 2 the list `fields`
+    is replaced in place by the one of `distinct`."""
     if a == 1:
         r = fields[0][1]
         assert all(np.abs(f[1] - r).max() < 1e-9 for f in fields)
@@ -346,11 +361,8 @@ def function(S, a, k, fields):
         # theta alone is supersymmetric: the pairs without h vanish for k = 0
         pairs = ((0, 1), (1, 0), (1, 1)) if k == 0 else ((0, 0), (0, 1), (1, 0), (1, 1))
         return lambda z, tau: odd.full(z, tau, pairs)
-    who, states = zip(*content(S, a, k, fields), strict=True)
-    x = Two(S, k, states) if a == 3 else Even(S, a, states)
-    M = np.zeros((len(fields), len(states)))
-    M[who, range(len(who))] = 1
-    M = M / M.sum(1, keepdims=True)
-    f = lambda z, tau: x.full(z, tau) @ M.T                             # noqa: E731
-    f.states, f.raw, f.who = states, x, who
-    return f
+    if a == 3:
+        return Two(S, k, [m for _, m in content(S, a, k, fields)]).full
+    new, states = distinct(S, a, fields)
+    fields[:] = new
+    return Even(S, a, states).full

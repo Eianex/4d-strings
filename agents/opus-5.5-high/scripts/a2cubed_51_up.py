@@ -36,10 +36,13 @@ def flow(p, m, ids, top, integer=False):
 
 
 def up(p, m, h, top, integer):
-    rows, cols, bars = cone.sets(m, Q), cone.sets(m, U), cone.sets(m, ps.bar(U))
+    rows, us, bars, qb = cone.sets(m, Q), cone.sets(m, U), cone.sets(m, ps.bar(U)), cone.sets(m, ps.bar(Q))
+    cols = [*us, *qb]  # with extra Q pairs the Qbar are columns too (needed from content 27 on)
     rr, cc, out = {}, {}, {}
     for a, b in itertools.product([*rows, *bars], cols):
-        ids = (a, b) if a in bars else (a, b, h)
+        if a in bars and b in qb:
+            continue
+        ids = (a, b) if a in bars or b in qb else (a, b, h)
         if m.ok(*ids):
             e, v = flow(p, m, ids, top, integer)
             rr.setdefault(a, []).append(e)

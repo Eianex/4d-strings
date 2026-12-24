@@ -47,15 +47,16 @@ def free(content, m_s, colour=1e16, other=1e3, grid=None):
     return best
 
 
-def chosen(orders, m_s, colour=1e16, other=1e3, goal=0.5, eps=(0.05, 0.5), grid=None, cap=None):
-    """Least number of copies with a mass put by hand; the rest eps^k / sqrt(alpha') (k = None: light, anywhere below eps^7)."""
+def chosen(orders, m_s, colour=1e16, other=1e3, goal=0.5, eps=(0.05, 0.5), grid=None, cap=None, exact=False):
+    """Least number of copies with a mass put by hand; the rest eps^k / sqrt(alpha') (k = None: light, anywhere below eps^7).
+    exact: S = min(F, log(ms / m_s)) with one more binary each; without it S is only bounded above (optimistic if "scalar slack" > 0)."""
     cp = [(t, k) for t, ks in orders.items() for k in ks]
     n, best = len(cp), None
     for x in np.arange(5.5, 25, 0.5) if grid is None else grid:
         ms = string_scale(x)
         r = INV - SM * log(ms / MZ) / 2 / pi - SUSY * log(ms / m_s) / 2 / pi
         # x, eps, miss, F_j, S_j, b_j ; contribution of a copy 2/3 F + 1/3 S, S = min(F, log(ms / m_s))
-        nv = 3 + 3 * n
+        nv = 3 + 3 * n + (n if exact else 0)
         a = np.zeros((3, nv))
         a[:, 0] = K
         cap_s = log(ms / m_s)
@@ -99,18 +100,23 @@ def chosen(orders, m_s, colour=1e16, other=1e3, goal=0.5, eps=(0.05, 0.5), grid=
                 v = np.zeros(nv)
                 v[3 + n + j], v[3 + j] = 1, -1
                 cons.append(LinearConstraint(v[None], 0, 0))
+            elif exact:
+                for v0, hi0 in (({3 + j: 1, 3 + n + j: -1, 3 + 3 * n + j: -60}, 0), ({3 + n + j: -1, 3 + 3 * n + j: 60}, 60 - cap_s)):
+                    v = np.zeros(nv)
+                    v[list(v0)] = list(v0.values())
+                    cons.append(LinearConstraint(v[None], -np.inf, hi0))
         c = np.zeros(nv)
         if cap is None:
-            c[3 + 2 * n:], c[2] = 1, 1e-3
+            c[3 + 2 * n:3 + 3 * n], c[2] = 1, 1e-3
         else:
             c[2] = 1
             v = np.zeros(nv)
-            v[3 + 2 * n:] = 1
+            v[3 + 2 * n:3 + 3 * n] = 1
             cons.append(LinearConstraint(v[None], 0, cap))
-        z = milp(c, constraints=cons, integrality=np.r_[np.zeros(3 + 2 * n), np.ones(n)], bounds=Bounds(lo, top), options={"time_limit": 20})
+        z = milp(c, constraints=cons, integrality=np.r_[np.zeros(3 + 2 * n), np.ones(nv - 3 - 2 * n)], bounds=Bounds(lo, top), options={"time_limit": 20})
         if z.x is None:
             continue
-        b = np.round(z.x[3 + 2 * n:])
+        b = np.round(z.x[3 + 2 * n:3 + 3 * n])
         key = (int(b.sum()), float(z.x[2])) if cap is None else (float(z.x[2]), int(b.sum()))
         if best is None or key < best[0]:
             m = ms * np.exp(-z.x[3: 3 + n])

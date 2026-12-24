@@ -2,7 +2,7 @@
 """Final check of a protected set (a2cubed-51): exact D = 0, integer covector, and the order of EVERY mass and Yukawa entry at any number of
 vevs (up to 40), by one small integer programme for each entry: charges, sectors (6, 3), H-momentum r_B, kept group. The rules on P_R and on
 the reversed momentum are checked on the terms found (P_R) or not at all beyond seven vevs, so orders above 7 are lower bounds.
-Run: python FILE VACUA.jsonl LINE TABLE.npz SETS.jsonl OUT.json NUMBER
+Run: python FILE VACUA.jsonl LINE TABLE.npz SETS.jsonl OUT.json NUMBER [H_u index, -1 = first] [N:c1,c2,... character]
 """
 
 import json
@@ -82,10 +82,11 @@ def full(m, d, s, on, mask):
     return out, extra, round(time.time() - t0)
 
 
-def main(path, line, table, sets, out, number):
+def main(path, line, table, sets, out, number, hu=-1, *chi):
+    """hu: index of the light H_u in the list H of the table (-1: the first with a cubic top). chi: "N:c1,c2,..." a character of the label group in place of the group kept by the vacuum of that line."""
     r = cone.vacua(path)[int(line)]
     m = cone.Model(r["row"])
-    m.symmetry(pv.kept(m.g, cone.positions(m, r)))
+    m.symmetry([(np.array([int(v) for v in c.split(":")[1].split(",")], dtype=object), int(c.split(":")[0])) for c in chi] or pv.kept(m.g, cone.positions(m, r)))
     at = {tuple(map(int, c)): i for i, c in enumerate(m.g.comp)}
     res, seen = [], set()
     for z in sorted((json.loads(x) for x in open(sets, encoding="utf8")), key=lambda z: z["value"]):
@@ -93,7 +94,7 @@ def main(path, line, table, sets, out, number):
             continue
         seen.add(str(z["set"]))
         d = an.Data(table)
-        s = an.Score(d)
+        s = an.Score(d, None if int(hu) < 0 else int(hu))
         on = [at[tuple(c)] for c in z["set"]]
         p = [m.neutral.index(i) for i in on]
         h = d.pos["H"][s.h]

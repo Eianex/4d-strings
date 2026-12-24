@@ -8,7 +8,8 @@ least cost of the complete matching without L_j. Light and heavy fields mix: the
 Protection: a covector (one linear programme) forbids h L v_1 ... v_k for every k. D = 0: all |v|^2 > 0, every charge but Y broken.
 A set found is a statement of existence for generic coefficients; the best value of a search is not a bound.
 Run: python FILE export VACUA.jsonl LINE K OUT.npz [group of that line] | python FILE run IN.npz OUT.jsonl SECONDS SEED MODE [key=value ...]
-MODE: protected, or an integer N: no mu term with fewer than N vevs (all rules, N <= K + 1).
+Options: pair, easy, yuk, force, miss (price of a mass without any term), temp, keep, h (index of H_u), start=FILE.
+MODE: protected, delay:FILE (terms of a2cubed_27_mu.py that must be absent), or an integer N: no mu term with fewer than N vevs (all rules, N <= K + 1).
 """
 
 import json
@@ -248,11 +249,11 @@ def value(s, o, w):
     p = 0.0
     for t in ("d", "u", "e", "L", "Q", "W"):
         p += w["pair"] * sum(max(0.0, k - w["easy"]) for k in o.get(t, []))
-        p += 3 * sum(k >= BIG for k in o.get(t, []))
+        p += w.get("miss", 3) * sum(k >= BIG for k in o.get(t, []))
     for t, goal in (("up", (0, 3, 7)), ("down", (3, 5, 7)), ("lepton", (3, 5, 7))):
         x = sorted(o[t])
         p += w["yuk"] * sum(max(0.0, a - b) for a, b in zip(x, goal, strict=True))
-        p += 3 * sum(k >= BIG for k in x)
+        p += w.get("miss", 3) * sum(k >= BIG for k in x)
     p += 2 * max(0.0, o["up"][0] if o["up"] else 9)
     return p + w["force"] * natural(o)[0]
 
@@ -263,9 +264,16 @@ def run(path, out, seconds, seed, mode, *opts):
     s = Score(d, None if w["h"] < 0 else int(w["h"]), mode)
     n, t0, end = d.n, time.time(), time.time() + float(seconds)
 
+    late = np.load(mode[6:])["x"] if mode.startswith("delay") else None
+
     def legal(a):
         if any(a[g].sum() > 1 for g in groups):
             return False
+        if mode.startswith("delay"):
+            if ((late & ~s.mask(a)) == 0).any():
+                return False
+            miss, bad = s.flat(a)
+            return not miss and not bad
         if mode == "protected":
             if not s.protected(a):
                 return False

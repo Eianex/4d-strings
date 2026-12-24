@@ -26,7 +26,7 @@ WORK = Path("local/h")
 def fields(name):
     """ru.Fields of the model from the independent spectrum, with its stored D-flat point."""
     d = WORK / "check"
-    d.mkdir(exist_ok=True)
+    d.mkdir(parents=True, exist_ok=True)
     (d / "det192_check_models.json").write_text((DATA / "det192_36_1527_model.json").read_text())
     r = json.loads((DATA / f"det192_36_1527_vev_{name.replace(':', '_')}.json").read_text())
     (d / "det192_check_vevs.json").write_text(json.dumps([r]))

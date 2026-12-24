@@ -475,6 +475,34 @@ def finite(path, kmax=6, parts="d,up", limit=300, margin=1e-3, first=0, last=99,
     return dict(out), sets
 
 
+def late(path, kmax=6, kmu=7, limit=500, parts=",".join(PARTS), goal=0, both=1, block=None):
+    """No vector y: the products of the light H_u with <= kmu vevs are absent, one by one. All other
+    terms with <= kmax vevs. One component of each hidden doublet. block: `program`."""
+    c, t0 = content(path), time.time()
+    h, ls, bad = c.top[0], c.even["L"], [frozenset(p) for p in c.clash]
+    sup = supports(c, int(kmax))
+    sup = {x: [m for m in v if not any(b <= m for b in bad)] for x, v in sup.items()}
+    extra = [tuple(c.of["S"] + c.of["Sc"]), tuple(c.of["T"] * 2)] if int(both) else ()
+    u, w = block or ([h], ls)
+    p = program(c, h, parts.split(","), protect=False, extra=extra, sup=sup, block=block)
+    p.rows = [r for r in p.rows if not any(k in p.y for k in r[0])]
+    s, n = Inside(c, c.s, int(kmu)), 0
+    for i, j in itertools.product(u, w):
+        idx, got = [s.by[a, b] for a, b in zip((i, j), s.WEIGHT["HL"], strict=True)], []
+        for k in range(1, int(kmu) + 1):
+            for m in map(frozenset, s.mono.allowed(idx, k)):
+                if not any(a <= m for a in got + bad):
+                    got.append(m)
+                    p.add({p.on[a]: 1 for a in m}, -np.inf, len(m) - 1)
+        n += len(got)
+    print("mu products", n, "variables", len(p.lb), "rows", len(p.rows), round(time.time() - t0), "s",
+          flush=True)  # fmt: skip
+    on = p.solve(float(limit), 1.0, float(goal))
+    print("late: terms <=", kmax, "mu absent <=", kmu, parts, block, "| status", p.status, on and len(on),
+          on, round(time.time() - t0), "s", flush=True)  # fmt: skip
+    return c, on
+
+
 class Anneal:
     """Search over sets A that are always D-flat (every vev >= 0.02 on) and always protect the H_u of
     the top by one vector y. Cost: missing ranks, with the terms of <= kmax vevs."""
@@ -1491,6 +1519,7 @@ if __name__ == "__main__":
         "explicit": explicit,
         "finite": finite,
         "always": always,
+        "late": late,
         "anneal": anneal,
         "clauses": clauses,
         "halls": halls,

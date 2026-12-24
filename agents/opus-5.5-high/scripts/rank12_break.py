@@ -52,6 +52,8 @@ class Model:
                          m for (c, _), m in gb[0].items() if not any(c)),
                      "twisted vectors": sum(sum(v.values()) for k, v in gb.items() if k),
                      "Green-Schwarz": [str(x) for x in green_schwarz(orb, spec)]}
+        self.info["sectors with left-handed fermions"] = [k for k, st in spec.items() if any(
+            r[0] == -q3.nc.HALF for (_, r, _) in st)]
         rows = np.round(72 * self.rt @ lat.gi).astype(int)
         eng[0].subtract(Counter(tuple(r) for r in rows.tolist()))
         eng[0].subtract({(0,) * len(lat.gi): len(lat.gi)})
@@ -105,6 +107,25 @@ class Model:
         out = np.zeros((len(self.p), int((s < 1e-9).sum())), complex)
         out[z] = v[:, s < 1e-9]
         return out, len(z)
+
+    def top(self):
+        """Weights with p_Q + p_u + p_H = 0 (every Cartan charge) by sectors: Q, u^c, H_u with
+        sectors adding up to 0 mod 6 (left-handed fields in U, T1, T2, T3). Necessary only."""
+        x = self.p @ self.sm.T
+        sec, key = np.array(self.sec), np.array(self.keys)
+        def pick(a, b, w, y):
+            i = np.flatnonzero((np.abs(x - [a, b, w, y]) < 1e-2).all(1))
+            return {(int(sec[j]), tuple(key[j].tolist())) for j in i}
+        h = {}
+        for s, k in pick(0, 0, -1, 3):
+            h.setdefault(k, set()).add(s)
+        out = Counter()
+        for s1, a in pick(1, 0, 1, 1):
+            for s2, b in pick(-1, 0, 0, -4):
+                for s3 in h.get(tuple(-i - j for i, j in zip(a, b, strict=True)), ()):
+                    if (s1 + s2 + s3) % 6 == 0:
+                        out[f"{s1}{s2}{s3}"] += 1
+        return dict(out)
 
     def unbroken(self, v):
         m = [self.p[:, i] * v for i in range(self.p.shape[1])] + [e @ v for e in self.e]
@@ -189,6 +210,10 @@ def study(m, hit):
     before = m.content(m.p)
     out |= {"algebra defect": round(m.defect(), 9), "zero weights": zero, "singlets": b.shape[1],
             "anomalous U(1)": round(float(np.linalg.norm(m.trace)), 4), "content": table(before)}
+    # orientation of the reading: three net Q or three net conjugates
+    if before.get((0, 1, 1, 1.), 0) < before.get((1, 0, 1, -1.), 0):
+        m.sm = -m.sm
+    out["cubic Q u H by charges and sectors"] = m.top()
     if not b.shape[1]:
         return out
     rng = np.random.default_rng(5)

@@ -33,6 +33,10 @@ nivel 1 es así). El punto 1 tiene ese mismo hueco. Se añade:
 9. *Acierto*: tres familias netas exactas, ningún exótico neto, un campo sin masa neutro bajo el Modelo Estándar que une las mitades, motor exacto igual a la
    cuenta y D = 0 (todas las D, con el término de Fayet–Iliopoulos) con solo 12 generadores sin romper. F = 0 no se mira.
 
+**Tamaño de la muestra de roturas (fijado antes de seguir).** En cada clase de red de rango 18, los 4 primeros h de la muestra de 200 que tengan un acierto, y hasta 4 lecturas de
+cada uno. En las dos de det 3, los 12 primeros h. Prueba añadida a cada lectura: si las cargas y los sectores permiten un término cúbico Q uᶜ H_u (condición
+necesaria, no suficiente).
+
 ## Estado parcial (EN PAUSA, 24 de diciembre, 14:30)
 
 1. **Rango 12 y 10: nunca tres familias fuera de SU(5)** (*numerical*). Los 147 desplazamientos δ de orden 2 de las once redes dan 111 casos de rango 12 o 10, con 28

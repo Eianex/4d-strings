@@ -7,7 +7,6 @@ Cubic moduli exact, the rest random (new draws on the saved vevs). Coefficients 
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE NAME [KM] [KQ] [DRAWS]
 """
 
-import itertools
 import json
 import sys
 

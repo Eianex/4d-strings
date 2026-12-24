@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 r"""Classes of the shifts (h, s) of the A2^3 class, block by block (task a2cubed-wide).
 
 A model of a2cubed_lattices.py is (lattice, nu, h, s, torsion), with x = 6 h + chi and y = 3 s in I = {nu-fixed vectors of L}.
@@ -14,7 +15,6 @@ Run: PYTHONPATH=src;agents/opus-5.5-high/scripts python FILE [DIRECTORY to write
 
 import sys
 from fractions import Fraction as Fr
-from itertools import product
 from pathlib import Path
 
 import a2cubed_lattices as al
@@ -332,13 +332,22 @@ class Case:
         return (0,) * c + (t, 0, 0)
 
     def product(self, a, b):
-        """Sums of the states of two tables (state, flag, number)."""
+        """Sums of the states of two tables (state, flag, number), in slices to keep the memory low."""
         (qa, fa, na), (qb, fb, nb) = a, b
         da, la = self.decode(qa)
         db, lb = self.decode(qb)
-        i, j = (t.ravel() for t in np.indices((len(qa), len(qb))))
-        q = self.encode((da[i] + db[j]) % 3, la[i] + lb[j])
-        return merge(q, JOIN[fa[i], fb[j]], na[i] * nb[j])
+        out, size = [], 0
+        step = max(1, 1_000_000 // len(qb))
+        for k in range(0, len(qa), step):
+            i, j = (t.ravel() for t in np.indices((len(qa[k : k + step]), len(qb))))
+            i += k
+            q = self.encode((da[i] + db[j]) % 3, la[i] + lb[j])
+            out.append(merge(q, JOIN[fa[i], fb[j]], na[i] * nb[j]))
+            size += len(out[-1][0])
+            if size > 1_500_000:
+                out = [merge(*(np.concatenate(t) for t in zip(*out, strict=True)))]
+                size = len(out[0][0])
+        return merge(*(np.concatenate(t) for t in zip(*out, strict=True)))
 
     def count(self, keep=None, weight=False):
         """(all, with colour and weak) level-matched tuples; keep: boolean arrays per orbit."""

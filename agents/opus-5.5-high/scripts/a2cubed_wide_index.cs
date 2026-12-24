@@ -435,6 +435,11 @@ class Model {
         }
         return lab;
     }
+    public string Norms(Frame f, int q) {           // finer label of a model: norms of the net charges by Standard Model weight, and of the trace
+        SortedDictionary<string, double> d = new SortedDictionary<string, double>(StringComparer.Ordinal); double z, m = 0; double[] tr = Trace()[q], g = Low(tr); m = Dot(tr, g);
+        for (int i = 0; i < Q.Count; i++) { if (Math.Abs(QN[i][q]) < 1e-6) continue; int[] l = f.lab[i]; string k = Math.Abs(l[0]) + "," + Math.Abs(l[1]) + "," + Math.Abs(l[2]) + "," + Math.Abs(l[3]) + "," + Math.Round(1296 * Dot(Q[i], Low(Q[i]))) + "," + Math.Round(Math.Abs(Dot(Q[i], g)) * 36); d.TryGetValue(k, out z); d[k] = z + Math.Abs(QN[i][q]); }
+        return Math.Round(m * 36) + "|" + string.Join(";", d.Select(x => x.Key + ":" + Math.Round(x.Value)).ToArray());
+    }
     public int Families(Frame f, int q) {           // number of complete net families, or -1 if anything else is net
         Dictionary<int, double> d = new Dictionary<int, double>();
         for (int i = 0; i < Q.Count; i++) {
@@ -569,6 +574,7 @@ static class Program {
             classes++; Visit();
         }
     }
+    static string Digest(string s) { using (System.Security.Cryptography.MD5 m = System.Security.Cryptography.MD5.Create()) return BitConverter.ToString(m.ComputeHash(Encoding.ASCII.GetBytes(s))).Replace("-", ""); }
     static Part Get(int o) { Part p; if (parts[o].TryGetValue(pick[o], out p)) return p; if (parts[o].Count > 200) parts[o].Clear(); return parts[o][pick[o]] = M.MakePart(o, cls[o][pick[o]].h, cls[o][pick[o]].s); }
     static void Visit() {
         int no = order.Length; double[] h = new double[22], s = new double[22]; for (int o = 0; o < no; o++) for (int j = 0; j < 22; j++) { h[j] += cls[o][pick[o]].h[j]; s[j] += cls[o][pick[o]].s[j]; }
@@ -581,8 +587,8 @@ static class Program {
             foreach (Model.Frame f in fr) {
                 if (Math.Abs(Model.Dot(tr[q], M.FG[f.f])) > 1e-4) continue;     // complete families have Tr Y = 0
                 if (f.lab == null) f.lab = M.Labels(f, M.Q); int nf = M.Families(f, q); if (nf < 0) continue; got.Add(nf); if (nf != 3) continue;
-                string tb = M.Table(f, q), key = (grp = grp ?? M.Group()) + "|" + tb; if (!own.Add(key)) continue; object[] r; if (hits.TryGetValue(key, out r)) { r[0] = (int)r[0] + 1; continue; }
-                hits[key] = new object[] { 1, "\"kappa\": " + q + ", \"group\": \"" + grp + "\", \"h\": " + Str(h) + ", \"s\": " + Str(s) + ", \"frame\": [" + Str(f.a) + ", " + Str(f.b) + ", " + Str(f.w) + ", " + Str(M.F[f.f]) + "], \"class\": [" + string.Join(",", pick.Select(x => x.ToString()).ToArray()) + "], \"left\": \"" + tb + "\"" };
+                string tb = M.Table(f, q); grp = grp ?? M.Group(); string key = Digest(grp + "|" + tb + "|" + M.Norms(f, q)); if (!own.Add(key)) continue; object[] r; if (hits.TryGetValue(key, out r)) { r[0] = (int)r[0] + 1; continue; }
+                hits[key] = new object[] { 1, "\"key\": \"" + key.Substring(0, 12) + "\", \"kappa\": " + q + ", \"group\": \"" + grp + "\", \"h\": " + Str(h) + ", \"s\": " + Str(s) + ", \"frame\": [" + Str(f.a) + ", " + Str(f.b) + ", " + Str(f.w) + ", " + Str(M.F[f.f]) + "], \"class\": [" + string.Join(",", pick.Select(x => x.ToString()).ToArray()) + "], \"left\": \"" + tb + "\"" };
             }
             foreach (int nf in got) { long z; fam.TryGetValue(nf, out z); fam[nf] = z + 1; }
         }

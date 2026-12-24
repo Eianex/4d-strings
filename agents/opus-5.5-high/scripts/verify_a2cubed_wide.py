@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Checks of the compiled index of a2cubed_wide_index.cs (task a2cubed-wide).
 
 Per case with input: `count` random level-matched (h, s) and their images under the four symmetries used to identify models.

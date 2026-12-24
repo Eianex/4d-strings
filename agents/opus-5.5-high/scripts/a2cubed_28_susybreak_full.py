@@ -115,10 +115,11 @@ class Full:
         return z[:n] + 1j * z[n:], 2 * r.cost, r.nfev, float(np.abs(r.grad).max())
 
 
-def spectrum(m, v, rng, km=6):
+def spectrum(m, v, km=7):
     """Charged pairs with all the vevs v: singular values in units of the string scale (random coefficients), weight
     of H_u(121) in the light H_u, rank of the broken charges."""
-    g, mo, out = m.e.m.sets(), m.e.mo, {}
+    g, mo, out = m.e.m.sets(), L.ao.Monomials(m.e.m, 4, m.e.ids), {}
+    rng = np.random.default_rng(0)
     on = np.abs(v) > 1e-9
     out["rank of broken charges"] = int(np.linalg.matrix_rank(m.Q[on], 1e-6))
     for t, (r, c) in so.blocks(m.e).items():
@@ -167,14 +168,14 @@ def main(name, k0=6, k=7, draws=3, seed=1):
         print("  vevs of A only: V", f"{cost:.2e}", nf, f"grad {gr:.0e}", "least |v|", np.sort(a)[:5].round(4).tolist(),
               round(time.time() - t0), "s", flush=True)
         r = rng.normal(size=m.n) + 1j * rng.normal(size=m.n)
-        v2, cost, nf, gr = m.solve(v0 + 1e-6 * r, k)
+        v2, cost, nf, gr = m.solve(v0 + 1e-6 * r, k, None, 3000)
         a = np.abs(v2)
         print("  all fields: V", f"{cost:.2e}", nf, f"grad {gr:.0e}", "least |v| of A", {on[i]: float(f"{a[on][i]:.0e}") for i in np.argsort(a[on])[:4]},
               "others", {i: float(f"{a[i]:.0e}") for i in small.off if a[i] > 1e-6}, round(time.time() - t0), "s", flush=True)
         rec |= {"V, all fields": cost, "gradient": gr, "vevs of the set below 1e-5": [on[i] for i in np.flatnonzero(a[on] < 1e-5)],
                 "largest new vev": float(a[small.off].max())}
         if cost < 1e-24:
-            rec["spectrum"] = spectrum(m, v2, rng)
+            rec["spectrum"] = spectrum(m, v2)
             print("  ", rec["spectrum"], round(time.time() - t0), "s", flush=True)
     p = L.DATA / "a2cubed_28_susybreak.json"
     old = json.loads(p.read_text()) if p.exists() else {}

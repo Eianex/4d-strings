@@ -7,7 +7,8 @@ weigh if some term with at most KM vevs has all its vevs on; a matching covers e
 The H_u of the top is left out of the matching; with 'mu' its own mass terms with up to KM vevs are counted as one more miss.
 Sets that leave a U(1) are cut and the programme runs again. Term by term: cancellations between terms are not used, and determinants are generic.
 Run: python FILE KEY OUT.json P SECONDS [KF = 5] [KM = 4] [names of symmetries, comma] [most characters] [loose: several components of one
-hidden multiplet allowed, D terms of the hidden roots ignored: only a 'no' means something]
+hidden multiplet allowed, D terms of the hidden roots ignored: only a 'no' means something] [KY = 2]
+With KY the H_d left light must have Q_top d H_d and some L L e with at most KY vevs (each missing one counts 6, a pair 1 to 2).
 """
 
 import json
@@ -22,7 +23,7 @@ import numpy as np
 from scipy.optimize import Bounds, LinearConstraint, milp
 from scipy.sparse import coo_matrix
 
-PAIRS = {"Qb Q": 1.0, "db d": 1.0, "ub u": 1.5, "eb e": 1.5, "H L": 1.5, "W3 W3": 1.0}
+PAIRS = {"Qb Q": 1.0, "db d": 1.0, "ub u": 1.5, "eb e": 1.5, "H L": 1.5, "W3 W3": 1.0, "octet octet": 1.0, "Xb X": 2.0, "sixb six": 1.0}
 
 
 class Rows:
@@ -44,6 +45,25 @@ def minimal(sets):
     for s in sorted(set(sets), key=len):
         if not any(o <= s for o in out):
             out.append(s)
+    return out
+
+
+def yukawas(v, val, p, even, top, ky):
+    """For every H_d that may stay light with this H_u: supports of Q_top d H_d and of some L L e with it, at most ky vevs."""
+    comps = [v.ru.neutral[a] for a, _ in even]
+    ix = {j: n for n, j in enumerate(comps)}
+    f = ru.Finder(v.ru, comps, (ky + 1) // 2)
+    lq, lt, out = ru.legs(v.ru, "Q d L"), ru.legs(v.ru, "L L e"), {}
+
+    def find(ids):
+        return [frozenset(ix[q] for q in t) for m in range(ky + 1) for t in f.terms(ids, m)]
+    for h, i in lq[2]:
+        if (val[v.c.top[h]] + val[v.c.top[top[2]]]) % p:
+            continue
+        b = [s for d, j in lq[1] for q, k in lq[0] if q == top[0] and (val[v.c.top[d]] + val[v.c.top[q]] + val[v.c.top[h]]) % p == 0 for s in find([k, j, i])]
+        j = next(j for g, j in lt[1] if g == h)
+        t = [s for g, k in lt[0] if g != h for e, n in lt[2] if (val[v.c.top[g]] + val[v.c.top[e]] + val[v.c.top[h]]) % p == 0 for s in find([k, j, n])]
+        out[h] = minimal(b)[:200], minimal(t)[:200]
     return out
 
 
@@ -69,7 +89,7 @@ def supports(v, val, p, even, km):
     return out
 
 
-def solve(v, even, bad, sup, top, hq, seconds, rng, mu, cuts, loose=False, low=0.02, big=30.0):
+def solve(v, even, bad, sup, top, yuk, seconds, rng, mu, cuts, loose=False, low=0.02, big=30.0):
     n = len(even)
     a = v.a[[i for _, i in even]].T
     s0 = np.abs(v.t).max()
@@ -119,8 +139,20 @@ def solve(v, even, bad, sup, top, hq, seconds, rng, mu, cuts, loose=False, low=0
                 r.add([(x, -1)] + [(zvar(s), 1) for s in sets], 0, np.inf)
         need = min(len(z["rows"]) - (o == "H L"), len(z["columns"]))
         slack[o] = var(PAIRS[o], need)
-        for e in (*ri.values(), *cj.values()):
+        light = {}
+        if o == "H L" and yuk:
+            light = {z["columns"].index(h): var(0.0, 1.0, 1) for h in yuk}
+            r.add([(x, 1) for x in light.values()], 1, 1)
+            for b, name in enumerate(("bottom", "tau")):
+                slack[name] = var(6.0)
+                for h, y in yuk.items():
+                    w = light[z["columns"].index(h)]
+                    if frozenset() not in y[b]:
+                        r.add([(w, -1), (slack[name], 1)] + [(zvar(t), 1) for t in y[b]], 0, np.inf)
+        for e in ri.values():
             r.add([(x, 1) for x in e], 0, 1)
+        for j, e in cj.items():
+            r.add([(x, 1) for x in e] + ([(light[j], 1)] if j in light else []), 0, 1)
         r.add([(slack[o], 1)] + [(x, 1) for e in ri.values() for x in e], need, np.inf)
     if mu:
         g = var(0.7)
@@ -136,7 +168,7 @@ def solve(v, even, bad, sup, top, hq, seconds, rng, mu, cuts, loose=False, low=0
             "mu below order": bool(mu and s.x[g] > 0.5), "|v|^2": [float(s.x[n + i]) for i in on]}
 
 
-def main(key, out, p, seconds, kf=5, km=4, names="", most=99, loose=""):
+def main(key, out, p, seconds, kf=5, km=4, names="", most=99, loose="", ky=2):
     p, seconds, kf, km = int(p), float(seconds), int(kf), int(km)
     v = pr.Vac(key)
     c = v.c
@@ -155,15 +187,15 @@ def main(key, out, p, seconds, kf=5, km=4, names="", most=99, loose=""):
         bad, sup = v.fterms(even, kf), supports(v, val, p, even, km)
         print(n, *head, "sets forbidden by F = 0", len(bad), "| entries", {o: len(x["sets"]) for o, x in sup.items()}, flush=True)
         for top in tops:
-            t0, cuts = time.time(), []
-            for _ in range(6):
-                s = solve(v, even, bad, sup, top, None, seconds, rng, True, cuts, bool(loose))
+            t0, cuts, yuk = time.time(), [], yukawas(v, val, p, even, top, int(ky)) if int(ky) else None
+            for _ in range(40):
+                s = solve(v, even, bad, sup, top, yuk, seconds, rng, True, cuts, bool(loose))
                 if "on" not in s:
                     break
                 on = [even[i][1] for i in s["on"]]
                 w, sg, _ = np.linalg.svd(v.a[on].T)
                 left = c.rk - 4 - int((sg > 1e-7).sum())
-                s["U(1) left"] = left
+                s["U(1) left"], s["cuts"] = left, len(cuts)
                 if not left:
                     break
                 d = w[:, -left:]
@@ -172,9 +204,12 @@ def main(key, out, p, seconds, kf=5, km=4, names="", most=99, loose=""):
                     break
             print("  ", top, {k: x for k, x in s.items() if k not in ("on", "|v|^2")}, "vevs", len(s.get("on", [])), f"{time.time() - t0:.0f} s", flush=True)
             if "on" in s and not s["U(1) left"]:
+                rk = v.ranks(on, val, p, top[2])
+                never = {k: z[1] - z[0] - (k == "L") for k, z in rk.items() if isinstance(z, list) and z[1] - z[0] - (k == "L") > 0}
+                print("      massless at every order", never, {k: z for k, z in rk.items() if not isinstance(z, list)}, flush=True)
                 keep.append({"symmetry": al.TYPE[p, h, el], "net": z, "H_u": top[2], "top": top[:2], "chi": chi.tolist(), "p": p, "miss": s["miss"], "mu below order": s["mu below order"], "bound": s["bound"],
-                             "lack": s["miss"], "vevs": len(on), "set": [even[i][0] for i in s["on"]], "phases": {str(k): int(val[i]) for k, i in c.top.items()}, "|v|^2": s["|v|^2"]})
-                keep.sort(key=lambda t: sum(t["miss"].values()) + t["mu below order"])
+                             "lack": never, "up rank": rk["up with this H_u"], "vevs": len(on), "set": [even[i][0] for i in s["on"]], "phases": {str(k): int(val[i]) for k, i in c.top.items()}, "|v|^2": s["|v|^2"]})
+                keep.sort(key=lambda t: (sum(t["miss"].values()) + t["mu below order"] + (3 - min(3, t["up rank"])) + sum(t["lack"].values())))
                 with open(out, "w", encoding="utf8") as f:
                     json.dump({"key": key, "KF": kf, "KM": km, "sets": keep[:12]}, f, default=int)
 

@@ -244,8 +244,9 @@ def count(res):
     V = {k: verdict(r) for k, r in res.items()}
     groups = {}
     for k, r in res.items():
-        groups.setdefault(r["signature"]["fine"], []).append(k)
-    print("entries", len(res), "distinct by the fine signature", len(groups), "repeated:", [g for g in groups.values() if len(g) > 1])
+        ch = sorted((n, z, x["characters"]) for n, s in r["symmetries"].items() for z, x in s.items())
+        groups.setdefault(json.dumps([r["signature"]["fine"], r["yukawas"]["Q, u, H_u"], r["yukawas"]["couplings"], r["yukawas"]["y_t / g"], ch]), []).append(k)
+    print("entries", len(res), "distinct", len(groups), "repeated:", [g for g in groups.values() if len(g) > 1])
     sets = {"all": list(res), "78": [k for k in res if k.isdigit()], "91": [k for k in res if not k.isdigit()], "distinct": [g[0] for g in groups.values()]}
     tests = {"forces, light triplets": lambda v: v["forces a"], "  without light vector": lambda v: v["forces a"] and not v["forces a"][1],
              "forces, d and u above 1e16": lambda v: v["forces b"], "  without light vector, d and u above 1e16": lambda v: v["forces b"] and not v["forces b"][1],

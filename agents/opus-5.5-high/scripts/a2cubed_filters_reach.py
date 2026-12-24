@@ -21,7 +21,7 @@ def reach(v, val, p, even, k, tops):
     comps = [v.ru.neutral[a] for a, _ in even]
     f = ru.Finder(v.ru, comps, (k + 1) // 2)
     out = {}
-    for o in ("Qb Q", "db d", "ub u", "eb e", "H L", "W3 W3"):
+    for o in ("Qb Q", "db d", "ub u", "eb e", "H L", "W3 W3", "octet octet", "Xb X", "sixb six"):
         a, b = (r for r, _ in ru.OPS[o])
         if not v.ru.by.get(a) or not v.ru.by.get(b):
             continue

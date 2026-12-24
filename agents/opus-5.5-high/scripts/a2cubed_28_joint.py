@@ -144,6 +144,7 @@ class Joint:
         k = act[self.d["ten"][act] == self.iF]
         k = k[~a[self.d["ent"][k]]]
         if not len(k):
+            self.left = np.zeros(0, int), np.zeros(0, int)
             return 99, 0, 0, {}, None
         eq, num = np.unique(self.d["ent"][k], return_inverse=True)
         deg = self.deg[k]
@@ -168,8 +169,9 @@ class Joint:
                 short = miss
             if miss:
                 fail = min(fail, n)
-        many = np.bincount(num) > 1
-        z = many[num]
+        many = (np.bincount(num) > 1) & (low < fail)
+        z, bad = many[num], (low >= fail)[num]
+        self.left = k[bad], np.unique(num[bad], return_inverse=True)[1]   # equations that the set does not solve
         return fail, short, len(eq), info, (k[z], np.unique(num[z], return_inverse=True)[1], int(many.sum()), low[many])
 
     def balance(self, eqs, v):
@@ -181,6 +183,12 @@ class Joint:
         o = np.lexsort((-t, num))
         i = np.searchsorted(num[o], np.arange(n))
         return np.maximum(0, t[o][i] - t[o][i + 1] - 0.5)
+
+    def rest(self, left, v):
+        """Largest F term, units M_s^2, of the equations that the set leaves unsolved."""
+        k, num = left
+        t = np.bincount(num, (self.c[k] * v[self.pos[k]].prod(1)).real) + 1j * np.bincount(num, (self.c[k] * v[self.pos[k]].prod(1)).imag) if len(k) else np.zeros(1)
+        return float(np.abs(t).max())
 
     def tensors(self, act, v):
         """All tensors at the vevs v (n + 1 entries, the last one 1)."""
@@ -255,7 +263,7 @@ def proton(z, ms=1e10):
     return out
 
 
-WEIGHT = {"clash": 3.0, "W": 2.0, "F short": 2.0, "n_F": 1.0, "mu": 1.0, "massless": 1.5, "forces": 0.5, "dim5": 0.7, "dim6": 0.5, "flavour": 0.4, "size": 8.0, "balance": 0.4}
+WEIGHT = {"clash": 3.0, "W": 2.0, "F short": 2.0, "n_F": 1.0, "mu": 1.0, "massless": 1.5, "forces": 0.5, "dim5": 0.7, "dim6": 0.5, "flavour": 0.4, "size": 15.0, "balance": 0.4, "F left": 0.6}
 
 
 GATES = ("clash", "W", "mu", "F short", "n_F", "flat")
@@ -272,7 +280,7 @@ def gates(J, a):
     c["mu"] = w["mu"] * max(0, 8 - mu)
     fail, short, neq, info, eqs = J.fterms(a, act)
     c["F short"], c["n_F"] = w["F short"] * short, w["n_F"] * max(0, 8 - max(fail, 6))
-    return c, {"n_F": fail, "mu order": mu, "equations": neq, "F": info}, act, eqs
+    return c, {"n_F": fail, "mu order": mu, "equations": neq, "F": info}, act, (eqs, J.left)
 
 
 def cost(J, a, y0=None, limit=np.inf, least=0.0, gate=None):
@@ -281,7 +289,7 @@ def cost(J, a, y0=None, limit=np.inf, least=0.0, gate=None):
     on = np.flatnonzero(a).tolist()
     if len(on) < 12:
         return np.inf, {}, None
-    c, rec, act, eqs = gate or gates(J, a)
+    c, rec, act, (eqs, left) = gate or gates(J, a)
     c = dict(c)
     if sum(c.values()) + least > limit:
         return np.inf, c, None
@@ -295,6 +303,7 @@ def cost(J, a, y0=None, limit=np.inf, least=0.0, gate=None):
     v = np.ones(J.n + 1, complex)
     v[on] = np.sqrt(y)
     c["balance"] = WEIGHT["balance"] * float(np.minimum(J.balance(eqs, v), 4).sum())
+    c["F left"] = WEIGHT["F left"] * max(0, np.log10(J.rest(left, v) + 1e-30) + 7.5)
     if sum(c.values()) + least > limit:
         return np.inf, c, None
     more, num = judge(J.physics(J.tensors(act, v)))
@@ -322,7 +331,7 @@ def judge(r):
     c["flavour"] = w["flavour"] * fl + 3 * max(0, 0.9 - r["top weight"])
     return c, {"light": light, "p5, p6": (p5, p6), "need": need, "forces": float(f.min()), "forces at": float(FMS[f.argmin()]),
                "forces above need": float(f[lm >= min(need, 11.9) - 0.21].min()), **{t: [float(f"{x:.2g}") for x in r[t]] for t in WANT},
-               "six, W3": (float(r["six"]), float(r["W3"])), "top weight": r["top weight"], "d": np.sort(r["d"]).tolist(), "e": np.sort(r["e"]).tolist(), "L": np.sort(r["L"]).tolist()}
+               "six, W3": (float(r["six"]), float(r["W3"])), "mu": r["mu"], "top weight": r["top weight"], "d": np.sort(r["d"]).tolist(), "e": np.sort(r["e"]).tolist(), "L": np.sort(r["L"]).tolist()}
 
 
 def points(c, r):

@@ -23,7 +23,8 @@ NEVER = 26.0  # an up entry forbidden at every order by the charges
 NO = 60.0  # forbidden by the kept group
 
 
-def export(path, line, k, out):
+def export(path, line, k, out, *chi):
+    """chi: "N:c1,c2,..." a character of the label group in place of the group kept by the set of that line."""
     import gc
 
     import a2cubed_51_cone as cone
@@ -33,7 +34,7 @@ def export(path, line, k, out):
 
     r = cone.vacua(path)[int(line)]
     m = cone.Model(r["row"])
-    m.symmetry(pv.kept(m.g, cone.positions(m, r)))
+    m.symmetry([(np.array([int(v) for v in c.split(":")[1].split(",")], dtype=object), int(c.split(":")[0])) for c in chi] or pv.kept(m.g, cone.positions(m, r)))
     t0 = time.time()
     sup, k = {}, int(k)
     t = cs.Terms(m, k, k)

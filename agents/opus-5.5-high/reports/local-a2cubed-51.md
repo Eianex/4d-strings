@@ -59,3 +59,16 @@ en el vacío; «conjunto» es la lista de componentes neutras encendidas; Z₃ e
 3. **Bottom, tau, neutrinos** (solo si 1 y 2 pasan): orden mínimo de cada Yukawa de la tercera familia. Pasa si bottom y tau salen con al menos un vev y el top con ninguno. Neutrinos: menor orden de L H_u N y masa de N.
 4. **F = 0** (solo si 1 y 2 pasan): con la prueba de independencia de `a2cubed_anneal.py`, grado más alto alcanzado.
 5. Si 51 cae en 1 o 2: puntos 1 y 2 para 27, 16 y 18, en ese orden, cada uno con su simetría de a2cubed-proton.
+
+# Contenido 27: criterio de aceptación
+
+Escrito antes de la búsqueda principal, pero **después** de una primera ojeada a dos conjuntos ya conocidos (30 y 39 vevs) y a unos pocos puntos de partida protegidos. No es un criterio ciego.
+
+Contexto (de otras sesiones): ningún contenido de los 78 tiene hexalidad con D = 0; 27 tiene la trialidad bariónica Z₃ con D = 0. Prohíbe udd, así que el protón no decae por dimensión 4. Bajo ella L y H_d tienen la misma carga: QLd, LLe y L H_u están permitidos por el grupo.
+
+1. **Violación de número leptónico.** Para los seis caracteres de trialidad: orden mínimo en vevs de cada entrada de QLd (λ′) y LLe (λ) por familia, con lo pesado integrado, y de L H_u. H_d = el doblete ligero con mejor bottom y tau.
+   - Pasa si L H_u está prohibido a todo orden y, con ε entre 0,05 y 0,5, los tamaños ε^k caben en las cotas para m_S = 1 TeV. Pasa «solo con m_S alta» si caben a partir de un m_S mayor, que se da.
+2. **μ, masas y Yukawas a la vez**, en un mismo conjunto con D = 0 y solo el Modelo Estándar × Z₃: μ prohibido a todo orden, todos los pares extra con masa y rango 3 en up, down y leptones. Los mismos grados de prueba que en 51.
+3. **Fuerzas**: masas elegidas para fallo ≤ 0,5, contando ε como una elegida. Pasa con 4 o menos.
+
+F = 0 solo si pasan 1–3. Una búsqueda sin éxito no es un «imposible».

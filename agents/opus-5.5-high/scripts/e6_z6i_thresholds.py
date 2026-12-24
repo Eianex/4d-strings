@@ -18,6 +18,7 @@ Above tau_2 = 1 the integral over tau_1 keeps equal left and right levels: the a
 at Im tau = 1 on the left and 2 tau_2 - 1 on the right, level by level, and the integral over tau_2
 is an exponential integral. Levels below zero must cancel (no tachyon): `below`.
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE CONTENT.json OUT.json ROW ...
+     ... python FILE controls ROW ...
 """
 
 import itertools
@@ -371,15 +372,9 @@ class Threshold:
         U = -(b[1] / cut + e2 @ x[pos][:, 1]) / (4 * np.pi)
         zz = b[0] / (2 * cut**2) + expn(3, 4 * np.pi * lev[pos] * cut) / cut**2 @ x[pos][:, 0]
         # below the cut, |tau_1| < 1/2
-        g, w = np.polynomial.legendre.leggauss(n1)
-        p, v = np.polynomial.legendre.leggauss(n2)
-        t1 = g / 2                                              # -1/2 .. 1/2
-        lo = np.sqrt(1 - t1**2)
-        t2 = lo[:, None] + (cut - lo)[:, None] * (p + 1) / 2
-        ww = (w / 2)[:, None] * (cut - lo)[:, None] * v / 2
-        tau = (t1[:, None] + 1j * t2).ravel()
+        tau, ww = nodes(n1, n2, cut)
+        t2 = tau.imag
         f = self.pairs(tau) / self.order()
-        ww, t2 = ww.ravel(), t2.ravel()
         V_ = V_ + (ww / t2) @ (f[:, 2:].real - b[2:])
         U = U - (ww / t2**2) @ f[:, 1].real / (4 * np.pi)
         zz = zz + (ww / t2**3) @ f[:, 0].real
@@ -388,6 +383,44 @@ class Threshold:
                 "below": float(np.abs(x[neg]).max()) if neg.any() else 0.,
                 "lightest": [[float(q), *map(float, y)] for q, y in zip(
                     lev[pos], x[pos], strict=True) if np.abs(y).max() > 1e-6][:4]}
+
+
+def nodes(n1, n2, cut):
+    """Points and weights (d^2 tau) of the fundamental domain below tau_2 = cut."""
+    g, w = np.polynomial.legendre.leggauss(n1)
+    p, v = np.polynomial.legendre.leggauss(n2)
+    t1 = g / 2                                                  # -1/2 .. 1/2
+    lo = np.sqrt(1 - t1**2)
+    t2 = lo[:, None] + (cut - lo)[:, None] * (p + 1) / 2
+    ww = (w / 2)[:, None] * (cut - lo)[:, None] * v / 2
+    return (t1[:, None] + 1j * t2).ravel(), ww.ravel()
+
+
+def controls(rows):
+    """Integrator on 1 and J = j - 744 (pi / 3 and -8 pi), and supersymmetric parents."""
+    for n1, n2, cut in ((14, 14, 1.), (10, 12, 1.25)):
+        tau, w = nodes(n1, n2, cut)
+        q = ph(tau)
+        e4 = 1 + 240 * sum(sum(d**3 for d in range(1, k + 1) if k % d == 0) * q**k
+                           for k in range(1, 40))
+        j = e4**3 / eta(tau)**24 - 744
+        print("control 1:", (w / tau.imag**2).sum() + 1 / cut - np.pi / 3, " J:",
+              ((w / tau.imag**2) @ j).real + 8 * np.pi)
+    models = {r["n"]: r for r in json.loads(ORDERS.read_text())["models"]}
+    for n in rows:
+        t = Threshold(models[int(n)], unit(), susy=True)
+        z = np.array([.13 + 1.1j, -.31 + .97j])
+        x, y = t.pairs(z) / t.order(), t.pairs(-1 / z) / t.order()
+        print("supersymmetric parent of", n, "Z", np.abs(x[:, 0]).max(), "S on tau_2 B",
+              np.abs(z.imag * (x[:, 2] - x[:, 1] / (4 * np.pi * z.imag)) / ((-1 / z).imag * (
+                  y[:, 2] - y[:, 1] / (4 * np.pi * (-1 / z).imag))) - 1).max(), flush=True)
+
+
+def unit():
+    """A charge direction of norm 1 inside block 2."""
+    w = np.zeros((1, 18))
+    w[0, 6:12] = np.eye(6)[0] @ zi.PK @ sc.CH
+    return w / np.sqrt((w**2).sum())
 
 
 def snap(w):
@@ -436,4 +469,7 @@ def main(content, out, rows):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2], sys.argv[3:])
+    if sys.argv[1] == "controls":
+        controls(sys.argv[2:])
+    else:
+        main(sys.argv[1], sys.argv[2], sys.argv[3:])

@@ -9,7 +9,8 @@
            only the sum of the logs of equal charges matters, so splitting them never helps.
 `twoloop`  the same with two-loop gauge terms (no Yukawas except a fixed top term).
 Rules in reports/z6i-forces.md. Convention: b = -11/3 V + 2/3 F + 1/3 S, alpha_1 with k = 5/3.
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE content OUT.json | tables OUT.json
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE content C.json
+     ... tables C.json | more C.json MORE.json | final C.json MORE.json THRESHOLDS.json OUT.json
 """
 
 import json
@@ -363,8 +364,8 @@ def coefficients(d, order, shift=TWO):
     names, best = list(d), None
     n = np.array([d[t][0] for t in names], float)
     b = np.array([d[t][1] for t in names]).T
-    for le in np.arange(.1, 12., .1):
-        for inv in np.arange(6., 46., .5):
+    for le in np.arange(.25, 12., .25):
+        for inv in np.arange(16., 37., 1.):
             ms, x, z = above(inv)
             x0 = np.array([sum(min(x, k * le / 2 / np.pi) for k in order[t]) for t in names])
             # x_t = x0_t + n_t s_t, |s_t| <= c, 0 <= x_t <= n_t x
@@ -375,8 +376,39 @@ def coefficients(d, order, shift=TWO):
                         bounds=[*zip(-x0 / n, x - x0 / n, strict=True), (0, None)])
             if r.x is not None and (best is None or r.fun < best[0]):
                 best = r.fun, np.exp(-le), {t: float(np.exp(-2 * np.pi * y)) for t, y in
-                                            zip(names, r.x, strict=True)}
+                                            zip(names, r.x[:-1], strict=True)}
     return best and (float(np.exp(2 * np.pi * best[0])), float(best[1]), best[2])
+
+
+def one_sided(d, order, eps, shift=TWO):
+    """Smallest c such that masses M_t <= c eps^order M_s (geometric mean of each type, any lower
+    value allowed because the orders are lower bounds) fit the three forces; scalars at M_s."""
+    n = np.array([y[0] for y in d.values()], float)
+    b = np.array([y[1] for y in d.values()]).T
+    best = None
+    for inv in np.arange(4., 46., .25):
+        _, x, z = above(inv)
+        x0 = np.array([sum(min(x, -k * np.log(eps) / 2 / np.pi) for k in order[t]) for t in d])
+        a = np.hstack([-np.eye(len(n)), -n[:, None]])            # x_t >= x0_t - n_t s
+        r = linprog(np.r_[np.zeros(len(n)), 1.], a, -x0, np.hstack([b, np.zeros((3, 1))]),
+                    z + shift - inv, bounds=[*[(0, y * x) for y in n], (0, None)])
+        if r.x is not None and (best is None or r.fun < best):
+            best = r.fun
+    return None if best is None else float(np.exp(2 * np.pi * best))
+
+
+def missing(d, shift=TWO):
+    """Smallest t such that |1/alpha_i - inv| <= t for the three forces at M_s, any masses."""
+    n = np.array([y[0] for y in d.values()], float)
+    b = np.array([y[1] for y in d.values()]).T
+    best, one = np.inf, np.ones((3, 1))
+    for inv in np.arange(4., 46., .25):
+        _, x, z = above(inv)
+        r = linprog(np.r_[np.zeros(len(n)), 1.], np.vstack([np.hstack([b, -one]),
+                    np.hstack([-b, -one])]), np.r_[z + shift - inv, inv - z - shift],
+                    bounds=[*[(0, y * x) for y in n], (0, None)])
+        best = min(best, r.fun)
+    return float(best)
 
 
 def ratio(d, up, down, shift=TWO):
@@ -457,6 +489,41 @@ def main_more(path, out):
         Path(out).write_text(json.dumps(res))
 
 
+def final(content, more, thr, out):
+    """Two-loop fits without and with the exact thresholds, checked by running up again."""
+    data, res = json.loads(Path(content).read_text()), {}
+    old, th = (json.loads(Path(x).read_text()) for x in (more, thr))
+    for n, t in th.items():
+        f = {k: y for k, y in types(data[n]["readings"][0])[0].items() if y[0]}
+        delta = np.array(t["Delta"]) / 4 / np.pi
+        r = {"delta(1/alpha)": delta.tolist(), "D2, D3 of the thresholds": [
+            float(delta[0] - delta[1]), float(delta[0] - delta[2])]}
+        # the common part of delta only redefines g: keep the differences to the weak force
+        dd = delta - delta[1]
+        r["D"] = [one_number(f, old[n]["orders"], x) for x in (TWO, TWO - dd)]
+        r["missing"] = [missing(f, x) for x in (TWO, TWO - dd)]
+        for name_, e in (("no thresholds", np.zeros(3)), ("thresholds", -dd)):
+            for goal in ("spread", "low"):
+                y, shift, resid = twoloop(f, goal, 8, e)
+                if y is None:
+                    r[name_, goal] = None
+                    continue
+                z, low = run_up(steps_of(f, y["masses"]), y["M_s"])
+                r[name_, goal] = {**y, "g_st": y["M_s"] / 5.27e17, "check 1/alpha - inv": (
+                    z + e - y["inv"]).tolist(), "smallest 1/alpha": low.tolist()}
+        res[n] = {k if isinstance(k, str) else ", ".join(k): v for k, v in r.items()}
+        print(n, data[n]["group"], "delta", delta.round(3), "D2, D3", np.round(
+            r["D2, D3 of the thresholds"], 3), "D", [round(x["miss"], 1) for x in r["D"]],
+            "missing", np.round(r["missing"], 2), flush=True)
+        for k, v in r.items():
+            if not isinstance(k, str):
+                print("    ", *k, v and (
+                      f"{np.exp(2 * np.pi * v['goal']):.1e}", f"g {v['g_st']:.2f}",
+                      " ".join(f"{a} {m:.1e}" for a, m in v["masses"].items()),
+                      np.round(v["check 1/alpha - inv"], 3), np.round(v["smallest 1/alpha"], 1)))
+        Path(out).write_text(json.dumps(res))
+
+
 def main_tables(path):
     rows = {r["n"]: r for r in json.loads(ORDERS.read_text())["models"]}
     data = json.loads(Path(path).read_text())
@@ -492,3 +559,5 @@ if __name__ == "__main__":
         main_tables(sys.argv[2])
     elif sys.argv[1] == "more":
         main_more(*sys.argv[2:])
+    elif sys.argv[1] == "final":
+        final(*sys.argv[2:])

@@ -74,46 +74,80 @@ class Symmetries:
         y = co[:, free] @ np.array(sp.Matrix(vv.tolist()).inv().T.tolist(), dtype=object)
         # y = V^-1 x: the first four rows of V^-1 span the torus characters
         assert not y[m.s][:, :4].any()
+        # choose the complement of G0 so that colour and weak roots have label 0: then all the members of
+        # a Standard Model multiplet have the same phase
+        both, step = np.column_stack([y, co[:, tors]]), []
+        for t in m.fl.up:
+            i, j = next(iter(t.items()))
+            if m.f[i].lab != m.f[j].lab:
+                step.append(both[j] - both[i])
+        step = np.array(step, dtype=object)
+        assert step.shape[0] == 3
+        v3 = self.section(step)
+        both[:, 4:] = both[:, 4:] - both[:, :4] @ v3
         self.div = [0] * 11 + [int(d[i]) for i in tors]
-        self.co = np.column_stack([y[:, 4:], co[:, tors]]).astype(object)
+        self.co = both[:, 4:]
         self.co = np.array([[int(x) % k if k else int(x) for x, k in zip(r, self.div, strict=True)]
                             for r in self.co])
         self.w, self.co = self.co[-1], self.co[:-1]
-        g = m.sets()
-        self.g = g
+        for t in m.fl.up:
+            for i, j in t.items():
+                assert m.f[i].lab == m.f[j].lab or (self.co[i] == self.co[j]).all()
+        self.g = m.sets()
+
+    @staticmethod
+    def section(step):
+        """Integer M with step[:, :4] M = step[:, 4:] (the roots span a primitive sublattice)."""
+        a = sp.Matrix(step[:, :4].tolist())
+        d, v = smith(a.tolist())
+        assert sorted(d) == [0, 1, 1, 1], "roots not primitive"
+        av = np.array(a.tolist(), dtype=object) @ v
+        k = [i for i, x in enumerate(d) if x == 1]
+        z = np.zeros((4, step.shape[1] - 4), dtype=object)
+        z[k] = np.array((sp.Matrix(av[:, k].tolist()).inv() * sp.Matrix(step[:, 4:].tolist())).tolist())
+        z = v @ z
+        assert all(sp.Integer(x) == x for x in z.ravel())
+        z = np.array([[int(x) for x in r] for r in z], dtype=object)
+        assert not (step[:, :4] @ z - step[:, 4:]).any()
+        return z
 
     def values(self, chi, n):
         return self.co @ chi % n, int(self.w @ chi % n)
 
-    def scan(self, p, least=12, base=None, n=None):
-        """Characters chi with values in Z_n, n = p, or the lifts chi = base / p-th root (n = p n0), whose
-        even neutral set has >= least fields and charge rank 11. [(even set, chi)]."""
-        n = n or p
-        step = [n // int(np.gcd(n, k)) if k else 1 for k in self.div]
-        # chi = particular + (n / p) t, t in Z_p^dim
-        g = [k for k, d in enumerate(self.div) if d % p == 0]
-        part = np.zeros(len(self.div), int) if base is None else base
-        c = self.co[self.m.s]
-        dim = len(g)
-        tail = min(dim, 11 if p == 2 else 9)
-        t = np.array(list(itertools.product(range(p), repeat=tail)), dtype=np.float32)
-        unit = [n // p * (1 if not self.div[k] else 1) for k in g]
-        for u, k in zip(unit, g, strict=True):
-            assert self.div[k] == 0 or u % step[k] == 0
-        cg = (c[:, g] % p).astype(np.float32)
-        at = np.rint(t @ cg[:, dim - tail:].T).astype(np.int16) % p
-        off = (c @ part) % n
-        out = []
-        for h in itertools.product(range(p), repeat=dim - tail):
-            v = (at + (cg[:, : dim - tail] @ np.array(h, np.float32)).astype(np.int16)) % p
-            e = (v * (n // p) + off) % n == 0
-            for i in np.flatnonzero(e.sum(1) >= least):
-                on = np.flatnonzero(e[i])
-                if np.linalg.matrix_rank(self.flat.free[on]) < 11:
-                    continue
-                chi = part.copy()
-                chi[g] += n // p * np.r_[np.array(h, int), t[i].astype(int)]
-                out.append((tuple(on.tolist()), chi % n))
+    def scan(self, n, parents=None, least=12, block=1 << 15):
+        """[(even neutral positions, chi)] of all characters with values in Z_n (parents None), or of the
+        p-th roots (n = p n0) of the given characters mod n0: masses allowed (count of phases), then even
+        set of charge rank 11 and D-flat. A root of chi allows a mass only if chi does, and its even set is
+        smaller, so nothing is lost by lifting only the survivors."""
+        p = 2 if n % 2 == 0 else 3
+        size = [n if k == 0 else int(np.gcd(n, k)) for k in self.div]          # values of chi_k
+        unit = [n // z for z in size]
+        if parents is not None:
+            size = [z if z == 1 else p for z in size]
+            unit = [n // p] * len(size)
+        total = int(np.prod(size))
+        co = np.vstack([self.co, self.w]).astype(np.int64)
+        co = np.where(np.array(self.div) > 0, co, co % n)
+        out, self.flat_count = [], 0
+        for base in [np.zeros(len(size), int)] if parents is None else parents:
+            for lo in range(0, total, block):
+                chi = np.array(np.unravel_index(np.arange(lo, min(total, lo + block)), size)).T * unit + base
+                x = chi @ co.T % n
+                w = x[:, -1]
+                ok = (x[:, self.m.s] == 0).sum(1) >= least
+                for t, (a, b) in PAIRS.items():
+                    ca = np.stack([(x[:, self.g[a]] == q).sum(1) for q in range(n)], 1)
+                    cb = np.stack([(x[:, self.g[b]] == q).sum(1) for q in range(n)], 1)
+                    other = np.take_along_axis(cb, (w[:, None] - np.arange(n)) % n, 1)
+                    lack = min(len(self.g[a]), len(self.g[b])) - np.minimum(ca, other).sum(1)
+                    ok &= lack <= (t == "Hu L")
+                for i in np.flatnonzero(ok):
+                    on = tuple(np.flatnonzero(x[i, self.m.s] == 0).tolist())
+                    if np.linalg.matrix_rank(self.flat.free[list(on)]) < 11:
+                        continue
+                    f = self.flat.largest(on)
+                    if f is not None and f[1] == 11:
+                        out.append((on, chi[i] % n))
         return out
 
     def light(self, chi, n):
@@ -188,7 +222,22 @@ def forced(sy):
     return {"neutral fields": len(sy.m.s), "can be on": len(f[0]), "charge rank (11 = only hypercharge left)": f[1]}
 
 
-def main(orders="2,3"):
+def show(sy, n, good, t0, few=8):
+    v = Counter(verdict(r) for r in good)
+    q3 = [r for r in good if verdict(r) == 2 and any(not o["QQQL"] and not o["udd"] and min(
+        o["ranks up, down, lepton"]) == 3 for o in r["options"])]
+    print("order", n, "| D-flat, only hypercharge, masses allowed, up to units:", len(good),
+          "| proton: none, top-bottom-tau, rank 3:", v[0], v[1], v[2], "| rank 3, no udd and no QQQL:", len(q3),
+          round(time.time() - t0), "s", flush=True)
+    for r in (q3 + sorted((r for r in good if r not in q3), key=verdict, reverse=True))[:few]:
+        print("  ", verdict(r), "even", len(r["even"]), "flat", len(r["flat"]), "w", r["w"], "Q", r["Q"], "u",
+              r["u"], "d", r["light d"], "e", r["light e"], "L", r["leftover L"])
+        for o in r["options"]:
+            print("       ", o)
+    return {"D-flat with masses": len(good), "verdicts": dict(v), "rank 3, no udd, no QQQL": len(q3)}
+
+
+def main(orders="2,3,4"):
     t0, m = time.time(), ao.Model()
     sy = Symmetries(m)
     res = {"divisors of G0": sy.div, "w": sy.w.tolist(), "forced": forced(sy)}
@@ -196,43 +245,21 @@ def main(orders="2,3"):
     kept = {}
     for n in map(int, orders.split(",")):
         p = 2 if n % 2 == 0 else 3
-        if n == p:
-            cand = sy.scan(p)
-        else:
-            cand = []
-            for r in kept[n // p]:
-                if r["n"] == n // p:
-                    cand += sy.scan(p, base=np.array(r["chi"]), n=n)
-        seen, good, flat = {}, [], 0
+        parents = None if n in (2, 3, 4) else [c for _, c in kept[n // p]]
+        cand = kept[n] = sy.scan(n, parents)
+        seen, good = set(), []
         for on, chi in cand:
-            f = sy.flat.largest(on)
-            if f is None or f[1] < 11:
-                continue
-            flat += 1
             x, w = sy.values(chi, n)
-            units = [k for k in range(1, n) if np.gcd(k, n) == 1]
-            key = min((*(x * k % n).tolist(), w * k % n) for k in units)
-            if key in seen:
-                continue
-            seen[key] = 1
-            r = sy.test(on, chi, n)
-            seen[key] = r
-            if r:
+            if np.gcd.reduce([n, w, *x.tolist()]) > 1:
+                continue                                          # of smaller order
+            key = min((*(x * k % n).tolist(), w * k % n) for k in range(1, n) if np.gcd(k, n) == 1)
+            if key not in seen:
+                seen.add(key)
+                r = sy.test(on, chi, n)
+                assert r
                 good.append(r)
-        # lifts need all D-flat characters, with or without masses
-        kept[n] = [{"n": n, "chi": chi, "on": on} for on, chi in cand
-                   if (f := sy.flat.largest(on)) is not None and f[1] == 11]
-        v = Counter(verdict(r) for r in good)
-        print("order", n, "| even set of rank 11:", len(cand), "| D-flat:", flat, "| up to units:", len(seen),
-              "| masses allowed:", len(good), "| proton: none, top-bottom-tau, rank 3:", v[0], v[1], v[2],
-              round(time.time() - t0), "s", flush=True)
-        for r in sorted(good, key=verdict, reverse=True)[:12]:
-            print("  ", verdict(r), "even", len(r["even"]), "flat", len(r["flat"]), "w", r["w"], "Q", r["Q"], "u", r["u"],
-                  "d", r["light d"], "e", r["light e"], "L", r["leftover L"])
-            for o in r["options"]:
-                print("       ", o)
-        res[str(n)] = {"even set of rank 11": len(cand), "D-flat": flat, "up to units": len(seen),
-                       "kept": good, "verdicts": dict(v)}
+        res[str(n)] = show(sy, n, good, t0) | {
+            "kept": [r for r in good if verdict(r) == 2 or (n < 4 and verdict(r))]}
     p = ru.DATA / "a2cubed_28_symmetries.json"
     p.write_text(json.dumps(res, separators=(",", ":"), default=int) + "\n")
 

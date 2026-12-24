@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Left-handed chiral components of an a2cubed model with P_R and the odd part of P_L (a2cubed-flat).
 
 Uses the engine of a2cubed-check (a2cubed_check_engine.py, _models.py, _left.py, _export.py of branch
@@ -42,9 +43,7 @@ class Detailed(eng.Model):
         acc = defaultdict(complex)
         for t, pr, r in rs:
             fr = np.abs(pr @ self.sig - pr).max() < 1e-6
-            labels = [(t[2],)] if keep else [
-                lb for lb, cs in self.right["glue"].items() if t in cs
-            ]
+            labels = [(t[2],)] if keep else [lb for lb, cs in self.right["glue"].items() if t in cs]
             for idx in (groups[lb] for lb in labels if lb in groups):
                 p = np.hstack([pl[idx], np.tile(np.concatenate([pr, r]), (len(idx), 1))])
                 lv = lev[idx]
@@ -148,7 +147,12 @@ def main(path, export, row, out):
         for x in old["fields"]
         for c in x["components"]
     )
-    print("components", len(rows), "difference with the export", sum(((mine - his) + (his - mine)).values()))
+    print(
+        "components",
+        len(rows),
+        "difference with the export",
+        sum(((mine - his) + (his - mine)).values()),
+    )
     assert mine == his
     rt = [list(map(int, q)) for q in gauge(mod) if any(q)]
     res = {

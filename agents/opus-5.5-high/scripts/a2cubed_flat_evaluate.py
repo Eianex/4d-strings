@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Everything about one set of vevs: exact D-flatness, orders, ranks, mu term, forces (a2cubed-flat).
 
 Orders up to KMAX use all rules (a2cubed_flat_lib.py); for the mu term, the sextet and the triplet the search goes on
@@ -35,8 +36,12 @@ def evaluate(path, h, name, kmax, far, seeds=20):
     for n, (p, q) in fm.PAIRS.items():
         a, b = f.of[p], f.of[q]
         o = [
-            [next((k for k in range(1, kmax + 1) if m.terms[n, i, j].get(k)), 0) if (n, i, j) in m.terms else 0
-             for j in b]
+            [
+                next((k for k in range(1, kmax + 1) if m.terms[n, i, j].get(k)), 0)
+                if (n, i, j) in m.terms
+                else 0
+                for j in b
+            ]
             for i in a
         ]
         ks[n] = ff.exponents(o)
@@ -57,7 +62,9 @@ def evaluate(path, h, name, kmax, far, seeds=20):
             ks[n] = [len(t) if t and t != "time" else None]
     c = [z for z in ks["L"] if z is not None]
     pairs = dict(ks, L=c + [None] * (8 - len(c)))  # the ninth pair is the Higgs pair
-    res["forces, orders"] = dict(zip(("miss", "eps", "1/alpha_st", "susy GeV"), ff.miss(pairs), strict=True))
+    res["forces, orders"] = dict(
+        zip(("miss", "eps", "1/alpha_st", "susy GeV"), ff.miss(pairs), strict=True)
+    )
     sizes, draws = [], []
     for s in range(seeds):
         rng = np.random.default_rng(s)
@@ -82,7 +89,9 @@ def evaluate(path, h, name, kmax, far, seeds=20):
     res["numerical rank, k <= kmax"] = draws[0][1]
     assert all(d[1] == draws[0][1] for d in draws)
     z = np.array(sizes)
-    res["vevs in M_s, least median largest"] = [float(f"{q:.3g}") for q in (z.min(), np.median(z), z.max())]
+    res["vevs in M_s, least median largest"] = [
+        float(f"{q:.3g}") for q in (z.min(), np.median(z), z.max())
+    ]
     res["median singular values, M_s"] = {
         n: [float(f"{q:.1e}") for q in np.median([d[0][n] for d in draws], 0)] for n in fm.PAIRS
     }

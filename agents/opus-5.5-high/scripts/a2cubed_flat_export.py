@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Write exact D-flat sets with the ids of the exported field list (a2cubed-flat).
 
 Every set: exact |v|^2 (units |v|^2 q summed = -Tr q), rechecked here from the exported list alone with the
@@ -11,7 +12,10 @@ from fractions import Fraction as Fr
 from pathlib import Path
 
 import a2cubed_flat_lib as fl
+import a2cubed_flat_masses as fm
 import a2cubed_flat_search as fs
+
+TOP = 120  # index of the H_u of the cubic top coupling (id 73) in content 28
 
 
 def main(fields, export, out, *sets):
@@ -35,6 +39,7 @@ def main(fields, export, out, *sets):
         "sum |v|^2 charge = - sum of all charges, exact, in all 22 coordinates. Physical size: multiply by "
         "M_s^2/(48 pi^2). index = position in the list of a2cubed_flat_fields.py."
     )
+    low = fm.Masses(f, f.of["1"], 0, ()).low
     for s in sets:
         name, path = s.split("=")
         on = sorted(json.load(open(path)))
@@ -48,6 +53,9 @@ def main(fields, export, out, *sets):
             "number of vevs": len(on),
             "unbroken (rank, roots)": [rank, roots],
             "index": on,
+            "covector y: y.x >= 0 on the vevs, y.(x_H + x_L) > 0 for all L": fs.covector(
+                f, on, TOP, [low[j] for j in f.of["L"]]
+            ),
             "|v|^2": {f"{mine[i][0]}.{mine[i][1]}": str(Fr(pt[i])) for i in on},
         }
         print(name, len(on), rank, roots)

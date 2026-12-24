@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Fields, exact D-flatness and selection rules for the lists of a2cubed_flat_fields.py (a2cubed-flat).
 
 Rules on a term of the superpotential with fields f_1 ... f_n (all necessary conditions, none sufficient):
@@ -18,7 +19,13 @@ from functools import lru_cache
 import numpy as np
 from scipy.optimize import linprog
 
-KIND = {"Q": (0, 1, 1, 1), "u": (1, 0, 0, -4), "d": (1, 0, 0, 2), "L": (0, 0, 1, -3), "e": (0, 0, 0, 6)}
+KIND = {
+    "Q": (0, 1, 1, 1),
+    "u": (1, 0, 0, -4),
+    "d": (1, 0, 0, 2),
+    "L": (0, 0, 1, -3),
+    "e": (0, 0, 0, 6),
+}
 KIND |= {"dc": (0, 1, 0, -2), "H": (0, 0, 1, 3), "ec": (0, 0, 0, -6)}
 KIND |= {"S": (0, 2, 0, 2), "Sc": (2, 0, 0, -2), "T": (0, 0, 2, 0)}
 MASK = np.random.default_rng(11).integers(-(2**61), 2**61, 15)
@@ -274,7 +281,10 @@ def unbroken(f, idx):
 def summary(f):
     print("components", f.n, {k: len(v) for k, v in f.of.items()})
     c = Counter((tuple(f.g[i]), bool(f.lab[i, 3:].any())) for i in f.of["1"])
-    print("singlets by (sector, hidden doublet)", sorted((tuple(map(int, a[0])), a[1], b) for a, b in c.items()))
+    print(
+        "singlets by (sector, hidden doublet)",
+        sorted((tuple(map(int, a[0])), a[1], b) for a, b in c.items()),
+    )
 
 
 def top(f):

@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """One-loop couplings with masses M_s eps^k, one order k per copy (a2cubed-flat).
 
 Data and formulas of e6_dot_three_forces.py: 1/alpha_i(M_s) = k_i / alpha_st, k = (2, 2, 10/3),
@@ -19,7 +20,6 @@ DB = {"d": (1, 0, 2 / 3), "L": (0, 1, 1), "e": (0, 0, 2), "S": (5, 0, 8 / 3), "T
 SUSY = np.array([float(sum(d[i] for d in f3.SPART.values())) for i in range(3)])
 XS = np.arange(1, 18, 0.1)
 TEV = np.array([1e3, 2e3, 3e3, 5e3, 1e4])
-
 
 
 def exponents(order):

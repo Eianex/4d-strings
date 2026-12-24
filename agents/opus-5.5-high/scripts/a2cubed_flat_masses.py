@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Mass matrices of an a2cubed model at vacua of Standard Model singlets (a2cubed-flat).
 
 Terms: every hidden-SU(2) multiplet monomial with at most kmax vevs that passes the rules of
@@ -102,9 +103,7 @@ class Masses:
         assert len(dou) % 2 == 0
         if key not in shared:
             n = max(1, len(list(pairings(len(dou)))))
-            shared[key] = np.exp(
-                rng.uniform(-np.log(3), np.log(3), n) + 2j * np.pi * rng.random(n)
-            )
+            shared[key] = np.exp(rng.uniform(-np.log(3), np.log(3), n) + 2j * np.pi * rng.random(n))
         val = 0
         for c, p in zip(shared[key], pairings(len(dou)), strict=True):
             for s, t in p:
@@ -135,7 +134,13 @@ def flat_point(f, v, c=1.0):
         gz = 2 * (np.conj(a) * par * e).sum() if non else 0
         return val, np.concatenate([(np.abs(a) ** 2 * e) @ q + t, [np.real(gz), -np.imag(gz)]])
 
-    r = minimize(fun, np.zeros(q.shape[1] + 2), jac=True, method="BFGS", options={"gtol": 1e-10, "maxiter": 5000})
+    r = minimize(
+        fun,
+        np.zeros(q.shape[1] + 2),
+        jac=True,
+        method="BFGS",
+        options={"gtol": 1e-10, "maxiter": 5000},
+    )
     z = r.x[-2] + 1j * r.x[-1]
     new = (low + z * par) * np.exp(q @ r.x[:-2] / 2)
     return dict(zip(idx, new, strict=True)), float(np.abs(r.jac).max())

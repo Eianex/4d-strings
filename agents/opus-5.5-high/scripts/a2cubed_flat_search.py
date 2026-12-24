@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Search for D-flat sets of vevs that keep one H_u light and give mass to the other pairs (a2cubed-flat).
 
 Mixed-integer program (HiGHS in scipy). Unknowns: s_i in {0, 1} (component i has a vev), |v_i|^2 >= LOW s_i with
@@ -55,7 +56,7 @@ class Program:
 
     def protect(self, h, ls, size=6.0):
         """No mass term of h with any of ls at any order, by one covector."""
-        f, x = self.f, self.f.x / 2592
+        x = self.f.x / 2592
         r = x.shape[1]
         y = self.add(r, -size, size, 0)
         big = size * np.abs(x).sum(1).max()

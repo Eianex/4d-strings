@@ -1,10 +1,11 @@
+# ruff: noqa: E501
 """Randomised descent: largest sets of vevs with one H_u light up to a given order (a2cubed-flat).
 
 Start from all singlets (one component per hidden doublet). While a neutral product H_u L v_1 ... v_k with k <= ORDER
 passes the sector and H-momentum rules (integer program, exact for these rules), switch off one of its vevs:
 the one that costs least in the ranks of the mass matrices at k <= KMAX and keeps D = 0 solvable. A sample, not a
 proof: other sets may do better. Every accepted set is rechecked by the callers with a2cubed_flat_masses.py.
-Run: PYTHONPATH=agents/opus-5.5-high/scripts python FILE FIELDS H ORDER KMAX SECONDS SEED OUT [WEIGHTS d,L,e,S,T [BEGIN [LIGHT]]]
+Run: PYTHONPATH=agents/opus-5.5-high/scripts python FILE FIELDS H ORDER KMAX SECONDS SEED OUT [WEIGHTS d,L,e,S,T [BEGIN [LIGHT [ONLY.json]]]]; '' skips one
 """
 
 import json
@@ -176,8 +177,12 @@ class Search:
         return self.repair(s)
 
 
-def main(fields, h, top, kmax, seconds, seed, out, weights="1,1,1,1,0", begin=None, light=""):
+def main(
+    fields, h, top, kmax, seconds, seed, out, weights="1,1,1,1,0", begin=None, light="", only=None
+):
     f, h, top, kmax = fl.Fields(fields), int(h), int(top), int(kmax)
+    if only:  # restrict the vevs to a list, e.g. the fields even under a matter parity
+        f.of["1"] = sorted(json.load(open(only)))
     rng = np.random.default_rng(int(seed))
     w = dict(zip("dLeST", map(float, weights.split(",")), strict=True))
     low = fm.Masses(f, f.of["1"], 0, ()).low
@@ -207,7 +212,15 @@ def main(fields, h, top, kmax, seconds, seed, out, weights="1,1,1,1,0", begin=No
             now, val = s, v
         if v > best:
             best = v
-            print(tries, round(time.time() - t0), "s: vevs", len(s), fl.unbroken(f, s), q.ranks(s), flush=True)
+            print(
+                tries,
+                round(time.time() - t0),
+                "s: vevs",
+                len(s),
+                fl.unbroken(f, s),
+                q.ranks(s),
+                flush=True,
+            )
             json.dump([int(i) for i in s], open(out, "w"))
     print("tries", tries, "forbidden products met", len(x.known))
 

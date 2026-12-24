@@ -96,7 +96,7 @@ def crossing(xs, c, table):
 
 def lam(alpha2, ms, dh, dw, b=8):
     """Scale of the hidden SU(3); dh, dw: Delta/k of the theta^2 sector (hidden, weak)."""
-    inv = alpha2 / 2 + ((-4.2734 - 4.1819 + dh) - (-3.2538 - 3.6378 + dw)) / 4 / math.pi
+    inv = alpha2 / 2 + ((-4.2553 - 4.1816 + dh) - (-3.2357 - 3.6376 + dw)) / 4 / math.pi
     return ms * math.exp(-2 * math.pi * inv / b), inv
 
 

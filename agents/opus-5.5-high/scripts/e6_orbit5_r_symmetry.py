@@ -72,8 +72,8 @@ def fields(kind):
 @cache
 def neutral():
     """(classes, 11 gauge numbers) of the SM-neutral weights."""
-    return (np.array([cls(s["v"]) for s in fl.neutral()]),
-            np.array([[float(x) for x in s["small"]] for s in fl.neutral()]))
+    return (np.array([cls(s["v"]) for s in fl.labels()]),
+            np.array([[float(x) for x in s["small"]] for s in fl.labels()]))
 
 
 class Mod:
@@ -174,7 +174,7 @@ def weyl_permutations():
     def act(x):
         a, b = x
         return [(a, b), (-a, a + b), (a + b, -b), (b, -a - b), (-a - b, a), (-b, -a)]
-    vs = [tuple(map(int, s["v"])) for s in fl.neutral()]
+    vs = [tuple(map(int, s["v"])) for s in fl.labels()]
     at = {v: i for i, v in enumerate(vs)}
     return [[at[(*act(v[0:2])[i], v[2], *act(v[3:5])[j], *act(v[5:7])[k], *v[7:])] for v in vs]
             for i, j, k in itertools.product(range(6), repeat=3)]

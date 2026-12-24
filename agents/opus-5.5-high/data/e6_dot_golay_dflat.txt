@@ -1,0 +1,21 @@
+== Y, k_Y = 13/3 neutral weights 52 (states without charge under the Cartan not listed)
+  U(1)s (-1, -1, -1, -1) u2 + u4 = -2 sector [3] largest share in a D-flat vev 0.5
+  U(1)s (-1, 0, -1, 0) u2 + u4 = 0 sector [2] largest share in a D-flat vev 0.6667
+  U(1)s (-1, 0, 2, 0) u2 + u4 = 0 sector [2] largest share in a D-flat vev 0.3333
+  U(1)s (-1, 1, -1, 1) u2 + u4 = 2 sector [1] largest share in a D-flat vev 0.5
+  U(1)s (-1, 1, 1, -1) u2 + u4 = 0 sector [3] largest share in a D-flat vev 0.5
+  U(1)s (0, 0, 0, 0) u2 + u4 = 0 sector [2] largest share in a D-flat vev 1.0
+  U(1)s (0, 2, 0, -1) u2 + u4 = 1 sector [2] largest share in a D-flat vev -0.0
+  U(1)s (0, 2, 0, 2) u2 + u4 = 4 sector [2] largest share in a D-flat vev 0.3333
+  U(1)s (1, -1, -1, 1) u2 + u4 = 0 sector [3] largest share in a D-flat vev 0.5
+  U(1)s (1, -1, 1, -1) u2 + u4 = -2 sector [1] largest share in a D-flat vev 0.5
+  U(1)s (1, 1, 1, 1) u2 + u4 = 2 sector [1, 3] largest share in a D-flat vev 0.5
+  U(1)s (2, 0, -1, 0) u2 + u4 = 0 sector [2] largest share in a D-flat vev 0.3333
+  U(1)s (2, 0, 2, 0) u2 + u4 = 0 sector [2] largest share in a D-flat vev 0.3333
+== Y', k_Y = 5/3 neutral weights 35 (states without charge under the Cartan not listed)
+  U(1)s (-1, 0, -1, 0) u2 + u4 = 0 sector [2] largest share in a D-flat vev 0.6667
+  U(1)s (-1, 0, 2, 0) u2 + u4 = 0 sector [2] largest share in a D-flat vev 0.3333
+  U(1)s (0, 0, 0, 0) u2 + u4 = 0 sector [2] largest share in a D-flat vev 1.0
+  U(1)s (0, 2, 0, -1) u2 + u4 = 1 sector [2] largest share in a D-flat vev -0.0
+  U(1)s (2, 0, -1, 0) u2 + u4 = 0 sector [2] largest share in a D-flat vev 0.3333
+  U(1)s (2, 0, 2, 0) u2 + u4 = 0 sector [2] largest share in a D-flat vev 0.3333

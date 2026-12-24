@@ -30,6 +30,7 @@ CKM[0, 2] *= np.exp(-1.2j)
 CKM[2, 0] *= np.exp(-0.4j)
 # running Yukawas of the Standard Model near 1e10 GeV, order of magnitude
 SEEN = {"yu": (3.5e-6, 1.7e-3, 0.5), "yd": (7e-6, 1.4e-4, 7e-3), "ye": (2.9e-6, 6e-4, 1.0e-2)}
+TOP = 1  # position of the H_u of the cubic top among the five of its class (checked: up Yukawa 2^(-1/3) in every draw)
 EPS = np.array([[0, 1], [-1, 0]])
 TT = np.einsum("aij,akl->ijkl", *2 * [np.array([[[0, .5], [.5, 0]], [[0, -.5j], [.5j, 0]], [[.5, 0], [0, -.5]]])])
 SM_INV, SM_B = np.array([59.0, 29.6, 8.45]), np.array([41 / 10, -19 / 6, -7])
@@ -118,15 +119,27 @@ def draw(rng, ten, v):
     return out
 
 
-def null(m, n):
-    return np.linalg.svd(m)[2][-n:].conj()
+def null(m, n, c=None):
+    """n light combinations of the columns of m. If more than n are massless: the n that couple most in c (last axis)."""
+    _, s, w = np.linalg.svd(m)
+    z = w[int((s > 1e-15).sum()):].conj()
+    if len(z) <= n:
+        return w[-n:].conj()
+    return np.linalg.svd(c.reshape(-1, c.shape[-1]) @ z.T)[2][:n].conj() @ z
+
+
+def higgs(m, top):
+    """Light H_u and H_d. If several H_u are massless the one of the cubic top is taken, by hand."""
+    u, s, w = np.linalg.svd(m)
+    one = (s > 1e-15).sum() >= len(s) - 1
+    return u[:, -1].conj() if one else np.eye(len(s), dtype=complex)[top], w[-1].conj()
 
 
 def light(x):
     """Couplings to light families, masses S of the even triplets, unitary matrices of the Yukawas."""
-    dl, el, ll = null(x["mo"], 3), null(x["mE"], 3), null(x["mL"], 3)
-    u, _, w = np.linalg.svd(x["mH"])
-    hu, hd = u[:, -1].conj(), w[-1].conj()
+    dl = null(x["mo"], 3, x["Bp"].transpose(0, 2, 1))
+    el, ll = null(x["mE"], 3), null(x["mL"], 3, x["B"].transpose(0, 2, 1))
+    hu, hd = higgs(x["mH"], TOP)
     yu = np.einsum("quh,h->qu", x["yu"], hu)
     yd = np.einsum("qdh,ad,h->qa", x["yd"], dl, hd)
     ye = np.einsum("leh,al,be,h->ab", x["ye"], ll, el, hd)
@@ -307,6 +320,7 @@ def main(*paths):
         r["Hyper-K, dimension 5, measured"] = summary([least(z, CASES["dimension 5, measured flavour"], True)[0] for z in zs])
         print("   Hyper-K", r["Hyper-K, dimension 5, measured"])
     p = Path(__file__).resolve().parents[1] / "data" / "a2cubed_28_qqql.json"
+    out = (json.loads(p.read_text()) if p.exists() else {}) | out
     p.write_text(json.dumps(out, separators=(",", ":")) + "\n")
 
 

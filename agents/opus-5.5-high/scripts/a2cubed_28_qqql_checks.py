@@ -83,11 +83,16 @@ def main(*paths):
         r["share that passes dimension 6 at m_S = 1e10, 2e11"] = [float(np.mean([ratio(z, m, SIX) <= 1 for z in zs])) for m in (1e10, 2e11)]
         r["largest uude and QQQL coefficient of one light-family entry, units 1/M"] = quant([[
             abs(np.einsum("ias,jbs,s->iajb", z["Ap"], z["Bp"], 1 / z["S"])).max(), abs(np.einsum("ijs,kls,s->ijkl", z["A"], z["B"], 1 / z["S"])).max()] for z in zs])
+        for k, x in (("wino, QQQL", ("wino",)), ("higgsino, QQQL and uude", ("higgsino",))):
+            r["log10 m_S from dimension 5, " + k] = quant([10 + np.log10(max(ratio(z, 1e10, replace(FIVE, parts=x)), 1e-99)) / 2 for z in zs])
+        for k, x in (("QQQL", ("A", "F")), ("uude", ("Ap", "R"))):
+            r["log10 m_S from dimension 5 without " + k] = quant([10 + np.log10(max(ratio(z | {a: 0 * z[a] for a in x}, 1e10, FIVE), 1e-99)) / 2 for z in zs])
         for k, f in (("no direct terms", replace(FIVE, direct=False)), ("direct terms alone", None)):
             r["log10 m_S from dimension 5, " + k] = quant([10 + np.log10(ratio(z if f else cut(z, 7), 1e10, f or FIVE)) / 2 for z in zs])
         print(d["name"])
         for k, x in r.items():
             print("  ", k, x, flush=True)
+    out = (json.loads(p.read_text()) if p.exists() else {}) | out
     p.write_text(json.dumps(out, separators=(",", ":")) + "\n")
 
 

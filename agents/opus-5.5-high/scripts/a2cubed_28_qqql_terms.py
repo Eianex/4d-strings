@@ -7,7 +7,9 @@ antitriplet, small letters without mark = parity-odd matter):
   mE E e | mL L+ L- (odd) | mH H_u H_d | yu Q u H_u | yd Q d' H_d | ye L e H_d | mo D' d' (odd pairs)
 and `solutions`: vevs with F = D = 0 (vacuum_degree6_24of25) or random phases on
 the D-flat point (parity_light_higgs_31) or on random D-flat points with all even fields on (even).
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE VACUUM OUT.pkl DRAWS [KM]
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE VACUUM OUT.pkl DRAWS [KM] [KC] [RSYM.json]
+KM: vevs in masses, KC: in couplings. S20, S19, W16: sets of a2cubed-28-rsym @ cc0ebfb7, moduli of the saved D-flat points
+(RSYM.json = its data/a2cubed_28_rsym_vacua.json) with random phases.
 """
 
 import json
@@ -81,14 +83,19 @@ def terms(e, mo, legs, km, sym=None):
     return {"shape": tuple(len(x) for x in legs), "terms": out}
 
 
-def main(name, path, draws=200, km=7):
-    t0, km = time.time(), int(km)
+def main(name, path, draws=200, km=7, kc=6, rsym=None):
+    t0, km, kc = time.time(), int(km), int(kc)
     e = av.Parity(6, 1)
     m, g, t = e.m, e.m.sets(), e.m.t
     if name.startswith("vacuum"):
         z = json.loads((ru.DATA / "a2cubed_28_sets.json").read_text())["sets"][name]["vevs"]
         on = [1, 4, 6, 8, 10, 12, 13, 15, 16, 17, 18, 24, 27, 28, 29, 31, 32, 33, 35, 44, 45, 52, 55, 57, 59, 60, 62, 63, 65]
         assert len(z) == len(on)
+    elif rsym:
+        with open(rsym) as fh:
+            z = json.load(fh)[name]
+        on = z["A"]
+        points = [48 * np.pi**2 * (np.array(y["v"]) ** 2).sum(1) for y in z["draws"]]
     elif name == "even":                          # all even neutral fields, one member of each hidden doublet; F is not zero
         a, b = m.x.system(e.ids)
         off = {e.ids.index(j) for _, j in m.x.clash}
@@ -118,7 +125,7 @@ def main(name, path, draws=200, km=7):
     assert len(hp) == len(hd)
     print("vevs", len(on), "even triplets", len(big), len(small), "d'", len(dl), "D'", len(dh), "L", len(lm), "H", len(hu), len(hd))
     s2 = lambda i: i[0] <= i[1]  # noqa: E731
-    k3 = min(km, 6)
+    k3 = min(km, kc)
     legs = {"M": ([big, small], km), "A": ([qa, qb, big], k3, s2), "Ap": ([g["u"], g["e"], big], k3),
             "B": ([g["Q"], lm, small], k3), "Bp": ([u1, d2, small], k3), "F": ([qa, qb, g["Q"], lm], 4, s2),
             "R": ([u1, u2, dl, g["e"]], 4), "mE": ([g["E"], g["e"]], km), "mL": ([lu, lm], km), "mH": ([hu, hd], km),
@@ -139,7 +146,8 @@ def main(name, path, draws=200, km=7):
             if size < 1e-6:
                 sol.append(v[on])
         print("solved", len(sol), round(time.time() - t0), "s")
-    elif name == "even":
+    elif rsym or name == "even":
+        points = points if name == "even" else [points[k % len(points)] for k in range(int(draws))]
         sol = [np.sqrt(p / 48) / np.pi * np.exp(2j * np.pi * rng.random(len(on))) for p in points]
     else:
         for _ in range(int(draws)):

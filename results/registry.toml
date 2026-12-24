@@ -22881,7 +22881,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6720"]
-assumptions = ["coefficients above cubic order are random, of modulus 0.5 to 1.5; a zero or a relation among them would change the numbers", "not a vacuum: five F equations have a single term, of 7 to 9 vevs", "one d pair, five doublets and the up quark stay massless", "its report gives 3e-4 to 3e-3 and R7033 1e-5 to 6e-5; the difference is not explained"]
+assumptions = ["coefficients above cubic order are random, of modulus 0.5 to 1.5; a zero or a relation among them would change the numbers", "not a vacuum: five F equations have a single term, of 7 to 9 vevs", "one d pair, five doublets and the up quark stay massless", "its report uses masses up to nine vevs and gives 3e-4 to 3e-3; up to eight vevs the same program gives 5e-6 to 6e-5, as R7033: the ninth order matters"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6760_r7035_content_28_proton", "agents/opus-5.5-high/scripts/a2cubed_28_rsym_proton.py", "agents/opus-5.5-high/data/a2cubed_28_rsym_vacua.json", "agents/opus-5.5-high/reports/a2cubed-28-rsym.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -22922,14 +22922,14 @@ evidence = ["tests/test_e6_three_three_one.py::test_r6760_r7035_content_28_proto
 
 [[result]]
 id = "R7033"
-title = "The set S20 of R6766 passes dimension 5 with superpartners above 3e6 GeV (median) and dimension 6 with a margin of 200 in mass; its u u d e of 5 to 20 only asks for 2e6 GeV"
+title = "The set S20 of R6766, with triplet masses up to eight vevs, passes dimension 5 with superpartners above 3e6 GeV and dimension 6 with a margin of 200 in mass; with masses up to nine vevs it asks for 2e7 GeV and passes dimension 6 in only about 60 per cent of the draws"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6766", "R7032"]
-assumptions = ["coefficients above cubic order are random, of modulus 0.5 to 1.5; a zero or a relation among them would change the numbers", "superpartners at one mass and squarks degenerate; hadron elements and limits from the literature cited in the report", "S20 is not a finished vacuum; the scalar of its massless pair is taken at the superpartner mass"]
+assumptions = ["the nine-vev figures were found at integration: the same programs with order 9 instead of 8, 60 draws, superpartners at 1e10 to 2e11 GeV; so the margin of the report depends on where the masses are cut", "coefficients above cubic order are random, of modulus 0.5 to 1.5; a zero or a relation among them would change the numbers", "superpartners at one mass and squarks degenerate; hadron elements and limits from the literature cited in the report", "S20 is not a finished vacuum; the scalar of its massless pair is taken at the superpartner mass"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6760_r7035_content_28_proton", "agents/opus-5.5-high/scripts/a2cubed_28_qqql.py", "agents/opus-5.5-high/scripts/a2cubed_28_qqql_terms.py", "agents/opus-5.5-high/scripts/a2cubed_28_qqql_checks.py", "agents/opus-5.5-high/data/a2cubed_28_qqql.json", "agents/opus-5.5-high/data/a2cubed_28_qqql_checks.json", "agents/opus-5.5-high/reports/a2cubed-28-qqql.md", "notes/e6-transposition-331.md"]
 
 [[result]]

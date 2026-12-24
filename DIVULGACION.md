@@ -47,7 +47,7 @@ Un ejemplo. Si y₁ = 0,01 e y₂ = 0,01, el producto es 0,0001, su raíz es 0,0
 - **Con supercompañeras:** hacen falta m_S de más de 2·10¹⁰ GeV. En la entrada anterior decíamos de 2·10¹¹ a 2·10¹². Era demasiado: contábamos la combinación de familias con el número más grande, y el protón solo nota las que llevan quarks u, d y s.
 - **Sin supercompañeras:** hay un triplete de unos 10¹² GeV que tendría que pesar unas **75 veces más**. Falla en el 98 % de los sorteos.
 
-Ese vacío no sirve. El modelo sí puede servir: la culpa es de una sola pareja de partículas, y otro reparto de campos podría hacerla más pesada. Tenemos uno de 20 campos que pasa las dos pruebas, pero le faltan masas y su equilibrio está sin terminar. *Comprobado con código, con números sorteados donde no hay cálculo.*
+Ese vacío no sirve. El modelo sí puede servir: la culpa es de una sola pareja de partículas, y otro reparto de campos podría hacerla más pesada. Tenemos uno de 20 campos que va mejor: pasa la primera prueba con holgura y la segunda en unos 6 de cada 10 sorteos. Aún le faltan masas y su equilibrio está sin terminar. *Comprobado con código, con números sorteados donde no hay cálculo.*
 
 Además, las tres fuerzas presionan desde el otro lado. Con dos partículas ligeras ajustadas, solo cuadran hasta m_S de 3·10⁹ a 10¹⁰ GeV. El protón pide 2·10¹⁰. Están muy cerca y no se tocan.
 

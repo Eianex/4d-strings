@@ -2821,7 +2821,7 @@ Informe: [`a2cubed-28.md`](../agents/opus-5.5-high/reports/a2cubed-28.md).
 
 En este vacío un solo par, el antitriplete 202 con los gemelos 11 y 15, queda cerca de 10¹² GeV y rompe el límite en el 98 % de los sorteos, para toda m_S hasta 2·10¹¹ GeV. Tendría que pesar unas 75 veces más. **Cae este vacío, no el contenido 28.** `parity_light_higgs_31` falla igual.
 
-**Una prueba rápida (R7034).** `score(d)` de `a2cubed_28_qqql.py` da dos números para un vacío: log₁₀ de la m_S que pide la dimensión 5, que debe ser ≤ 10, y log₁₀ del factor de masa que falta en la 6, que debe ser ≤ 0. En la repetición: 10,2 y 1,8 aquí; @@S20SCORE@@
+**Una prueba rápida (R7034).** `score(d)` de `a2cubed_28_qqql.py` da dos números para un vacío: log₁₀ de la m_S que pide la dimensión 5, que debe ser ≤ 10, y log₁₀ del factor de masa que falta en la 6, que debe ser ≤ 0. En la repetición: 10,2 y 1,8 aquí; 6,5 y −2,3 en S20 con masas hasta 8 vevs.
 
 Informe: [`a2cubed-28-qqql.md`](../agents/opus-5.5-high/reports/a2cubed-28-qqql.md).
 
@@ -2830,8 +2830,8 @@ Informe: [`a2cubed-28-qqql.md`](../agents/opus-5.5-high/reports/a2cubed-28-qqql.
 * Ninguna simetría R exacta es compatible con la paridad, pares pesados y Yukawas de rango 3 (R6760). Sin la paridad, las de orden 3 dejan pasar la desintegración de dimensión 4 (R6761).
 * El número de osciladores de un término de W nunca es negativo. Eso da cargas R de un solo signo, que prohíben términos a todo orden aunque los vevs las rompan (R6762, *symbolic*).
 * `parity_light_higgs_31` no tiene arreglo dentro de su protección: como mucho 14 de sus 24 pares quedan con masa y F = 0 hasta grado 7 (R6764).
-* **S20 (R6766, R7033):** 20 vevs, D = 0, sin ecuación F hasta 6 vevs. Pasa las dos pruebas del protón. No está terminado: cinco F de un término, de 7 a 9 vevs, y siguen sin masa un par d, cinco dobletes y el quark up.
-@@S20NOTE@@
+* **S20 (R6766, R7033):** 20 vevs, D = 0, sin ecuación F hasta 6 vevs. Con masas de tripletes hasta 8 vevs pasa las dos pruebas del protón, con un margen de 200 en la dimensión 6. No está terminado: cinco F de un término, de 7 a 9 vevs, y siguen sin masa un par d, cinco dobletes y el quark up.
+* **Ese margen no es firme.** Al integrar hemos repetido la cuenta con masas hasta 9 vevs, 60 sorteos: QQQL sube unas 50 veces, la dimensión 5 pide 2·10⁷ GeV y solo pasa la dimensión 6 alrededor del 60 % de los sorteos. Eso explica también por qué los dos informes daban números distintos. S20 es un punto de partida, no una solución.
 
 Informe: [`a2cubed-28-rsym.md`](../agents/opus-5.5-high/reports/a2cubed-28-rsym.md).
 

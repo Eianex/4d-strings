@@ -12,7 +12,7 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 - **Tiene un vacío aproximado (R6725).** Son 29 campos encendidos. Las fuerzas no los empujan y sus acoplos tampoco, contando todos los términos de hasta seis campos. Con los de siete, tres ecuaciones dejan de cumplirse. Solo sobreviven la hipercarga y el signo que protege al protón, y el Higgs ligero es justo el que se une al top. *Comprobado con código; los acoplos que no sabemos calcular se sortean, y sale en 40 de 40 sorteos.*
 - **Las masas de las familias salen mal (R6727).** El bottom pesa casi como el top y el tau unas 400 veces menos que el bottom.
 - **El protón pide menos de lo que dijimos por un lado (R7030).** Con la cuenta completa, las supercompañeras tienen que pesar más de 2·10¹⁰ GeV, no de 2·10¹¹ a 2·10¹².
-- **Y más por otro (R7031, R7032).** Un triplete de color de unos 10¹² GeV rompe el protón él solo, sin supercompañeras, en el 98 % de los sorteos. Tendría que pesar unas 75 veces más. **Eso descarta este vacío, no el modelo.** Otro conjunto de 20 campos, S20, pasa las dos pruebas, pero está sin terminar (R6766, R7033).
+- **Y más por otro (R7031, R7032).** Un triplete de color de unos 10¹² GeV rompe el protón él solo, sin supercompañeras, en el 98 % de los sorteos. Tendría que pesar unas 75 veces más. **Eso descarta este vacío, no el modelo.** Otro conjunto de 20 campos, S20, lo hace mejor: pasa las dos pruebas con masas de hasta 8 campos, pero al contar las de 9 solo pasa la segunda en un 60 % de los sorteos. Y está sin terminar (R6766, R7033).
 - **Las fuerzas aprietan (R6810 a R6816).** A dos lazos encajan con supercompañeras de 2,5 a 21 TeV. Con supercompañeras pesadas y solo dos partículas ligeras, el encaje acaba entre 3·10⁹ y 10¹⁰ GeV, justo por debajo de lo que pide el protón. No es una predicción: el 13 % de los modelos inventados al azar encaja igual.
 
 **Lo nuevo: el protón a salvo por simetría (R6840 a R6845).** Al menos 25 de los otros 77 modelos tienen un reparto de campos que conserva una simetría de orden 3 o 4 que prohíbe las reacciones peligrosas, también las que pasan por tripletes pesados. En doce caen las seis. El mejor es el **contenido 51**. *Comprobado con código, un autor; el reparto del 51, con fracciones exactas y una segunda cuenta.*
@@ -39,6 +39,7 @@ El precio del 51 es que los neutrinos no pueden tener masa del tipo de Majorana.
 - **La masa de las supercompañeras del 28.** Era unas 50 veces demasiado alta (R6744): contábamos la mayor de todas las combinaciones de familias, no la que afecta al protón.
 - **El borde de 3·10¹¹ GeV de las fuerzas (R6745).** Se retira. El programa daba a unas partículas la masa equivocada.
 - **La unidad de los campos (R7035).** Al pasar a GeV usábamos la escala de la cuerda y había que usar otra, 2,4 a 2,7 veces mayor. Los números afectados llevan un aviso y se van a repetir.
+- **S20.** Un informe le daba un margen de 200 frente al protón. Al repetirlo con un orden más, casi desaparece.
 - **Dos detalles.** Eran 15 las redes con el marco buscado, no 17 (R6520), y un ejemplo de la regla de los octetes era malo (R6421).
 
 **Qué significa.** El 28 sigue vivo, pero necesita un vacío mejor. El 51 resuelve por principio lo que al 28 le cuesta ajustar. Le falta casi todo lo demás.

@@ -167,11 +167,12 @@ def tuned():
     out = {}
     for tag, fl in FLOORS.items():
         for loop, kw in (("one loop", {"loops": 1, "start": OLD, "yukawa": False}), ("two loops", {})):
-            for hi in (1e4, 1e12):
+            for hi in (1e4,):
                 opt = {"floors": fl, "susy_hi": hi, **kw}
                 least = {"copies": {}, "types": {}}
-                for what, top in (("copies", 10), ("types", 5)):
-                    for n in range(top + 1):
+                for what, top in (("types", 5), ("copies", 13)):
+                    # fits with n copies contain those with fewer, so in variant C the search starts at 7
+                    for n in range(7 if what == "copies" and not fl else 0, top + 1):
                         if what == "copies":
                             sets = [c for c in product(range(2), range(10), range(2), range(9), range(8)) if sum(c) == n]
                         else:
@@ -182,6 +183,7 @@ def tuned():
                             v, z = m.solve()
                             res.append((v, {t: k for t, k in zip(M28, c, strict=True) if k}, gev(m.names, z)))
                         res.sort(key=lambda q: q[0])
+                        least[what].setdefault("least miss by number", {})[n] = round(res[0][0], 3)
                         for tol in (0.5, 1e-3):
                             ok = [q for q in res if q[0] <= tol]
                             if ok and tol not in least[what]:

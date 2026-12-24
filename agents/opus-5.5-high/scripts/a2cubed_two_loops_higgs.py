@@ -10,9 +10,10 @@ Run: PYTHONPATH=src;agents/opus-5.5-high/scripts python FILE OUT.json
 import json
 import sys
 from math import log, pi
+from pathlib import Path
 
 import numpy as np
-from a2cubed_two_loops import inputs
+from a2cubed_two_loops import Model, inputs
 from a2cubed_two_loops_heavy import FLOORS, Heavy, quartic
 from scipy.optimize import brentq
 
@@ -78,9 +79,8 @@ def tan_beta(m, z, start, want):
 def standard(a3, mt, mh):
     ts = np.log(GRID)
     lam, g = quartic(ts, mt, mh, a3)
-    m = Heavy(1e9, content={"6": 1}, start=inputs(a3, mt))
-    n = len(ts)
-    y = m.run(ts, np.full((n, 3), 60.0))  # everything above: plain Standard Model
+    m = Model(content={}, susy=False, start=inputs(a3, mt))
+    y = m.run(ts, np.zeros((len(ts), 0)))  # plain Standard Model, MS scheme
     g2, gy = 4 * pi / y[:, 1], 4 * pi / y[:, 2]
     assert np.allclose(g2 + gy, g, rtol=1e-4)
     return lam, g2, gy, y[:, 3]
@@ -95,7 +95,10 @@ def cross(diff):
 
 def main(path):
     fits = [points(ms) for ms in GRID]
+    file = Path(path)
     out = {"tan beta from y_t": {}, "m_S": {}, "tan beta free": {}}
+    if file.exists():
+        out = json.loads(file.read_text(encoding="utf8"))
     base = (0.118, 172.6, 125.2)
     cases = {"central": (*base, 0.0, 1.0), "stop mixing 1.5": (*base, 1.5, 1.0), "stop mixing 3": (*base, 3.0, 1.0)}
     cases |= {f"alpha_3 {s:+.4f}": (0.118 + s, *base[1:], 0.0, 1.0) for s in (-0.0009, 0.0009)}
@@ -106,6 +109,8 @@ def main(path):
     cases["all errors towards low m_S"] = (0.1171, 173.2, 125.09, 3.0, None)
     cases |= {f"cos theta {c}": (*base, 0.0, c) for c in (0.95, 0.9, 0.8, 0.7, 0.6)}
     for name, (a3, mt, mh, mix, f) in cases.items():
+        if name in out["m_S"]:
+            continue
         lam, g2, gy, yt = standard(a3, mt, mh)
         start = inputs(a3, mt)
         res = {}
@@ -133,11 +138,9 @@ def main(path):
                 str(tb): cross(np.array([lam[i] - matched(tb, g2[i], gy[i], yt[i], mix) for i in range(len(GRID))]))
                 for tb in (1.0001, 1.1, 1.2, 1.5, 2, 3, 10, 50)}  # fmt: skip
             print(" free", out["tan beta free"][name])
+        file.write_text(json.dumps(out, indent=1) + "\n", encoding="utf8", newline="\n")
     for k, v in out["tan beta from y_t"].items():
         print(k, v)
-    with open(path, "w", encoding="utf8", newline="\n") as fo:
-        json.dump(out, fo, indent=1)
-        fo.write("\n")
 
 
 if __name__ == "__main__":

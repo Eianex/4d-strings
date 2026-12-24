@@ -1,4 +1,4 @@
-"""Two-loop running of a2cubed content 28 (agents/opus-5.5-high/reports/local-a2cubed-two-loops.md)."""
+"""Two-loop running of a2cubed content 28 (report local-a2cubed-two-loops.md)."""
 
 import sys
 from pathlib import Path

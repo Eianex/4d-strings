@@ -48,7 +48,7 @@ Los espectros están bien: `wide-check` @ b8e38125 los confirmó con un segundo 
 
 - Δ/k de los grupos ocultos: C14C91A0588D −5,21675 (SU(3)), −5,44780 (SU(3) con Y), −6,09999 (SU(2)); 36ABA3070535 −6,56209, −4,84970, −4,91770 (con Y); 9096D4D703C8 −5,50189 (con Y), −6,76609, −6,22208.
 - Los b del espectro y los de la función de partición coinciden a 6·10⁻¹³, y se cumple la regla quirales menos tres vectores.
-- La integral directa, segundo método, no está hecha para estos tres; en B8CDD4279DA2 coincidía con la fórmula (b8-hidden).
+- La integral directa, segundo método, da lo mismo para color, débil e Y a 5·10⁻⁹ en los tres (errores modulares por debajo de 10⁻⁹).
 - Las diferencias entre los tres umbrales del Modelo Estándar valen como mucho 0,2 en 1/α. No arreglan un fallo de 2.
 
 ## 3. Masas de los pares extra (órdenes menores; `numerical`)
@@ -141,7 +141,7 @@ Criterio 4: tal como está escrito, 9096D4D703C8 podría pasar con «ε fijo en 
 ## Registro propuesto (en inglés, para `results/registry.toml`)
 
 - R7160 (numerical): With baryon triality, no regular hidden SU(2) or SU(3) of C14C91A0588D, 36ABA3070535 or 9096D4D703C8 can be kept as a condensing group.
-- R7161 (numerical): One-loop string thresholds of the three contents, closed formula.
+- R7161 (numerical): One-loop string thresholds of the three contents, closed formula and direct integral.
 - R7162 (numerical): With triality and the cubic-top H_u light, one L pair has no mass up to eight vevs in C14C91A0588D and 36ABA3070535; in 9096D4D703C8 its lowest order is eight.
 - R7163 (numerical): At two loops with lowest-order masses and at most three chosen quantities the three contents miss gauge unification by at least 2.0 in 1/alpha when the cubic-top H_u is light.
 - R7164 (numerical): Raising only the orders of the Q pair and of one d pair, up to 14, repairs C14C91A0588D alone (Q 8 to 10, d 12 to 14; one loop).

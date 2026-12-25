@@ -7,8 +7,22 @@ On/off for every invariant singlet of SU(2)_R x U(1)_X; D = 0 (Cartan) with Faye
  Yukawas  rank 3 of the light up, down, lepton matrices: full matching of [[M_Q, 0], [Y_u, M_u]] and the same for down and leptons; entries with at most KY vevs;
  mu       no term H_u L_j with fewer than MU vevs, for any L_j;
  F        necessary condition: no F equation of W up to degree DEG has exactly one term that is on (also for the fields that are off).
+ torus    (word "torus" in WHAT) stronger, for generic coefficients: with x_a = c_a v^{m_a} the equations of the fields that are on read sum_a m_a x_a = 0, so the exponents of the
+          terms that are on need a linear relation with every x_a different from 0; and solutions in the torus have dimension n - rank(m) - (equations of fields that are off
+          with terms on), which must be at least the rank of the charges (the orbits). In the programme rank(m) >= 1 if any term is on; the true rank is checked afterwards and
+          the set is cut if the count fails. Coefficients tied by a hidden non-Abelian group are not generic: a caveat.
+ blocks   (with torus) a direct summand (block of the matroid of the exponents) of the terms that are on whose W is quasi-homogeneous (weights q with q . m_a = 1 for all its
+          terms) has no solution with all its fields different from 0: the linear space and the torus share the scaling, so the count is one short. Imposed by cuts.
+ free     (word "free" in WHAT, instead of torus) if every term of W up to degree DEG has weight 1 for one choice of weights of the fields (checked first), no term with all its fields
+          on can stay: none is allowed. The equation of a field that is off has no term on or at least two, and these equations have a common solution with every field of the set
+          different from 0 for generic coefficients only if any k of them span at least k directions of exponent differences (Bernstein); imposed by cuts.
+ base     (word "base") the safe part of the same: W of weight 1 and F = 0 give W = 0 (Euler), and by Bertini's theorem a generic member of a linear system is smooth outside its
+          base locus, so every invariant of W is 0 by itself at the vacuum. Monomials of the same hidden multiplets may cancel inside one invariant: each needs a partner that is on.
+          Hidden SU(2) (checked: only doublets, each root its own): by a rotation of SL(2, C) the doublets that are on have one direction (upper), or two (upper, lower), or more, and then
+          some are only upper, some only lower and the others may have both. The rotated point has D = 0 for the Cartan part for some sizes, perhaps with fewer fields and larger sizes.
+          No condition on the fields that are off, so what is impossible stays impossible for W up to every degree for which the weight exists.
 The set is checked afterwards for the unbroken group; if a U(1) is left the programme asks for a field that breaks it.
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE WIDE2.json CEILING.json LINE OUT.json KM KY MU DEG LOW SECONDS [WHAT = Q,u,d,e,L,up,down,lepton,mu,F] [h hd]
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE WIDE2.json CEILING.json LINE OUT.json KM KY MU DEG LOW SECONDS [WHAT = Q,u,d,e,L,up,down,lepton,mu,F,torus,free] [h hd]
 """
 
 import itertools
@@ -90,11 +104,25 @@ class Task:
         return {s: k for s, k in out.items() if not any(t < s for t in out)}
 
 
+    def doublets(self):
+        """For each neutral hidden root that acts on the invariant fields: its doublets (upper, lower)."""
+        q, out, seen = self.con.q[self.ids], [], []
+        for r in self.con.hroots:
+            a = [(i, j) for i, x in enumerate(self.keys) for j, z in enumerate(self.keys) if x[0] == z[0] and (q[i] - q[j] == r).all()]
+            if a:
+                f = [i for x in a for i in x]
+                assert len(set(f)) == len(f), "not only doublets"
+                assert not set(f) & set(seen), "a field with two hidden roots"
+                seen += f
+                out.append(a)
+        return out
+
+
 class Build:
     def __init__(self, t, h, hd, km, ky, mu, deg, low, what):
         self.t, self.what = t, what
         p = self.p = Prog()
-        n = len(t.keys)
+        n, big = len(t.keys), 3.0 if "base" in what else VMAX
         self.s = p.var(n)
         y = p.var(n, 1.0, 0)
         a = t.c.a[[t.c.top[z] for z in t.keys]]
@@ -104,12 +132,13 @@ class Build:
         a, fi = a @ u, u.T @ fi
         sc = np.abs(fi).max()
         for j in range(a.shape[1]):
-            r = np.r_[a[:, j]] * VMAX**2 / sc
+            r = np.r_[a[:, j]] * big**2 / sc
             k = np.abs(r) > 1e-10
             p.add([y[i] for i in np.flatnonzero(k)], r[k], fi[j] / sc, fi[j] / sc)
         for i in range(n):
             p.add([y[i], self.s[i]], [1, -1], -np.inf, 0)
-            p.add([y[i], self.s[i]], [1, -1e-3], 0, np.inf)
+            if "base" not in what:
+                p.add([y[i], self.s[i]], [1, -1e-3], 0, np.inf)
         self.y, self.on, self.entry = y, {}, {}
         con, x, q = t.con, t.x, t.p
         self.low = []
@@ -162,9 +191,10 @@ class Build:
                     for s in t.terms((con.comp(h, 0, 0, 1), con.comp(b, 0, 0, -1)), 1, mu - 1):
                         p.add([self.s[i] for i in s], 1, -np.inf, len(s) - 1)
         self.wt = []
-        if "F" in what:
+        if {"F", "base"} & set(what):
             for d in range(3, deg + 1):
                 self.wt += [Counter(t.pos[i] for i in r) for r in t.f1.terms([], d)]
+        if "F" in what:
             eq = defaultdict(list)
             for c in self.wt:
                 for i, k in c.items():
@@ -173,6 +203,36 @@ class Build:
                 v = [self.term(s) for s in ts]
                 for j in range(len(v)):
                     p.add([v[j], *(v[m] for m in range(len(v)) if m != j)], [-1, *[1] * (len(v) - 1)], 0, np.inf)
+        if "torus" in what:
+            self.torus(eq)
+        if "base" in what:
+            m = np.array([[c.get(i, 0) for i in range(n)] for c in self.wt], float)
+            assert np.linalg.matrix_rank(m) == np.linalg.matrix_rank(np.c_[m, np.ones(len(m))]), "W is not quasi-homogeneous"
+            group = defaultdict(list)
+            for c in self.wt:
+                group[tuple(sorted(t.keys[i][0] for i, k in c.items() for _ in range(k)))].append(self.term(frozenset(c)))
+            for a in t.doublets():
+                up, lo = p.var(len(a)), p.var(len(a))
+                for (i, j), u, d in zip(a, up, lo, strict=True):
+                    p.add([u, self.s[i]], [1, -1], -np.inf, 0)
+                    p.add([u, self.s[j]], 1, -np.inf, 1)
+                    p.add([d, self.s[j]], [1, -1], -np.inf, 0)
+                    p.add([d, self.s[i]], 1, -np.inf, 1)
+                    p.add([self.s[i], self.s[j], *up], [1, 1, *[-1] * len(up)], -np.inf, 1)
+                    p.add([self.s[i], self.s[j], *lo], [1, 1, *[-1] * len(lo)], -np.inf, 1)
+            for g in group.values():
+                for v in g:
+                    p.add([v, *(u for u in g if u != v)], [1, *[-1] * sum(u != v for u in g)], -np.inf, 0)
+        if "free" in what:
+            m = np.array([[c.get(i, 0) for i in range(n)] for c in self.wt], float)
+            assert np.linalg.matrix_rank(m) == np.linalg.matrix_rank(np.c_[m, np.ones(len(m))]), "W is not quasi-homogeneous"
+            for c in self.wt:
+                p.add([self.s[i] for i in c], 1, 0, len(c) - 1)
+            self.off = defaultdict(list)
+            for c in self.wt:
+                for i, k in c.items():
+                    if k == 1:
+                        self.off[i].append(Counter({j: a for j, a in c.items() if j != i}))
         if self.low:
             p.add(self.low, 1, 0, low)
 
@@ -186,6 +246,80 @@ class Build:
             self.p.add([v, *(self.s[i] for i in s)], [1, *[-1] * len(s)], 1 - len(s), np.inf)
             self.on[s] = v
         return self.on[s]
+
+    def torus(self, eq):
+        p, n = self.p, len(self.s)
+        rel, on = defaultdict(list), []
+        for c in self.wt:
+            o = self.term(frozenset(c))
+            on.append(o)
+            up, a, b = *p.var(1), *p.var(2, 1.0, 0)
+            p.add([a, up], [1, -1], -np.inf, 0)
+            p.add([b, up, o], [1, 1, -1], -np.inf, 0)
+            p.add([a, b, o], [1, 1, -1e-2], 0, np.inf)
+            for i, k in c.items():
+                rel[i] += [(a, k), (b, -k)]
+        for z in rel.values():
+            p.add([i for i, _ in z], [k for _, k in z], 0, 0)
+        off, any_on = p.var(n), p.var(1)[0]
+        for i, ts in eq.items():
+            for t in {t for t in ts if i not in t}:
+                p.add([self.term(t), self.s[i], off[i]], [1, -1, -1], -np.inf, 0)
+        for o in on:
+            p.add([o, any_on], [1, -1], -np.inf, 0)
+        st = self.t
+        self.rank = int(np.linalg.matrix_rank(st.c.a[[st.c.top[z] for z in st.keys]], 1e-8))
+        p.add([*self.s, *off, any_on], [*[1] * n, *[-1] * (n + 1)], self.rank, np.inf)
+        self.eq = eq
+
+    def dimension(self, on):
+        """(n, rank of the exponents, equations of fields that are off, rank of the charges)."""
+        x = set(on)
+        m = np.array([[c.get(i, 0) for i in on] for c in self.wt if set(c) <= x])
+        off = sum(any(t <= x for t in ts) for i, ts in self.eq.items() if i not in x)
+        return len(on), int(np.linalg.matrix_rank(m)) if len(m) else 0, off, self.rank
+
+    def clash(self, on):
+        """Fields that are off whose equations have no common solution in the torus for generic coefficients (a smallest set found), or none; and the number of equations."""
+        x, rng = set(on), np.random.default_rng(0)
+        eqs = {i: t for i, ts in self.off.items() if i not in x and (t := [c for c in ts if set(c) <= x])}
+        names, rows = list(eqs), []
+        for i in names:
+            m = np.array([[c.get(j, 0) for j in on] for c in eqs[i]], float)
+            rows.append(rng.normal(size=len(m) - 1) @ (m[1:] - m[0]) if len(m) > 1 else np.zeros(len(on)))
+        got = []
+        for a, r in enumerate(rows):
+            if got:
+                y, *_ = np.linalg.lstsq(np.array([rows[b] for b in got]).T, r, rcond=None)
+                if np.abs(np.array([rows[b] for b in got]).T @ y - r).max() < 1e-8:
+                    return [names[a], *(names[b] for b, z in zip(got, y, strict=True) if abs(z) > 1e-8)], len(names)
+            elif np.abs(r).max() < 1e-9:
+                return [names[a]], len(names)
+            got.append(a)
+        return [], len(names)
+
+    def blocks(self, on):
+        """Quasi-homogeneous blocks of the terms that are on: lists of indices of self.wt."""
+        x = set(on)
+        t = [a for a, c in enumerate(self.wt) if set(c) <= x]
+        if not t:
+            return []
+        m = np.array([[self.wt[a].get(i, 0) for i in on] for a in t], float)
+        u, s, _ = np.linalg.svd(m.T)[2], np.linalg.svd(m.T, compute_uv=False), 0
+        r = int((s > 1e-9).sum())
+        q = u[r:].T @ u[r:]                                              # projector on the relations: its blocks are those of the matroid
+        g = np.abs(q) > 1e-9
+        out, left = [], set(range(len(t)))
+        while left:
+            b, new = set(), {left.pop()}
+            while new:
+                b |= new
+                new = {int(j) for i in new for j in np.flatnonzero(g[i])} - b
+            left -= b
+            b = sorted(b)
+            if np.abs(q[np.ix_(b, b)].sum(1)).max() < 1e-9:              # every relation has sum 0: all ones in the row space
+                out.append([t[i] for i in b])
+        return out
 
     def use(self, options, tag):
         """Entry variable of a matching: at most one of the options that are on."""
@@ -239,7 +373,7 @@ class Build:
             self.p.add(every, 1, n, np.inf)
 
 
-def solve(b, seconds, rounds=12):
+def solve(b, seconds, rounds=2000):
     """(status, on, |v|^2) with the unbroken group = Standard Model x SU(2)_R x U(1)_X, or the reason."""
     if hasattr(b, "bad"):
         return f"impossible: no entries for {b.bad}", None, None
@@ -252,6 +386,41 @@ def solve(b, seconds, rounds=12):
         a = t.c.a[[t.c.top[t.keys[i]] for i in on]]
         left = t.c.rk - 5 - np.linalg.matrix_rank(a, 1e-8)
         roots = [x for x in np.flatnonzero(np.abs(t.c.rootsf @ a.T).max(1) < 1e-6)] if len(on) else []
+        if hasattr(b, "off"):
+            bad, count = b.clash(on)
+            b.count = len(on), count
+            if bad:
+                x, plus, minus = set(on), set(), set()
+                for i in bad:
+                    plus.add(b.s[i])
+                    for c in b.off[i]:
+                        (minus if set(c) <= x else plus).add(b.term(frozenset(c)))
+                b.p.add([*minus, *plus], [*[-1] * len(minus), *[1] * len(plus)], 1 - len(minus), np.inf)
+                b.cuts = getattr(b, "cuts", 0) + 1
+                if b.cuts % 10 == 1:
+                    print("   clash", bad, "on", len(on), "equations of fields that are off", count, round(time.time() - t0), "s", flush=True)
+                if time.time() - t0 > seconds:
+                    return "time", None, None
+                continue
+        if hasattr(b, "eq"):
+            n, m, off, g = b.dimension(on)
+            bad = b.blocks(on)
+            if bad:
+                x = set(on)
+                new = [b.on[frozenset(c)] for c in b.wt if not set(c) <= x]
+                for q in bad:
+                    b.p.add([*{b.on[frozenset(b.wt[a])] for a in q}, *new], [*[-1] * len({b.on[frozenset(b.wt[a])] for a in q}), *[1] * len(new)], 1 - len({b.on[frozenset(b.wt[a])] for a in q}), np.inf)
+                b.cuts = getattr(b, "cuts", 0) + 1
+                if b.cuts % 10 == 1:
+                    print("   blocks", [len(q) for q in bad], "on", n, "terms on", sum(set(c) <= x for c in b.wt), "count", n - m - off - g, round(time.time() - t0), "s", flush=True)
+                if time.time() - t0 > seconds:
+                    return "time", None, None
+                continue
+            if n - m - off < g:                                          # another set: at least one field changes
+                print("   cut", n, m, off, g, round(time.time() - t0), "s", flush=True)
+                x = set(on)
+                b.p.add(b.s, [-1 if i in x else 1 for i in range(len(b.s))], 1 - n, np.inf)
+                continue
         if not left and len(roots) == st.keep:
             return "found", on, [float(r.x[b.y[i]]) * VMAX**2 for i in on]
         if left:                                                         # one more field outside the span
@@ -301,6 +470,10 @@ def main(wide2, ceiling, line, out, km, ky, mu, deg, low, seconds, what="Q,u,d,e
             p = Build(t, a, b, km, ky, mu, deg, low, set(what.split(",")))
             s, on, v2 = solve(p, float(seconds))
             r = {"name": y["name"], "rho": y["rho"], "line": int(line), "symmetry": y["symmetry"], "net N": y["net N"], "H_u": a, "H_d": b, "KM KY MU DEG LOW": [km, ky, mu, deg, low], "what": what, "result": s, "seconds": round(time.time() - t0), "size": len(p.p.lo), "terms of W": len(p.wt)}
+            if on and hasattr(p, "off"):
+                r["fields on, equations of fields that are off"] = p.count
+            if on and hasattr(p, "eq"):
+                r["n, rank of W, off, rank of charges"] = p.dimension(on)
             if on:
                 r |= {"set": [t.keys[i] for i in on], "|v|^2": v2, "orders": report(p, on), "chi": y["chi"], "phases": {str(k): v for k, v in t.x.items()}}
             print({k: v for k, v in r.items() if k not in ("set", "|v|^2", "chi", "phases", "what", "name", "symmetry")}, len(on or []), "vevs", flush=True)

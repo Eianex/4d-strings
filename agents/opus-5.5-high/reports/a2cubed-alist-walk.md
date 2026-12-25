@@ -100,8 +100,9 @@ C14C91A0588D: mediana de cinco sorteos de W (semillas 11 a 15, clases de 46 camp
 
 ## Siguiente paso exacto
 
-Uno solo, y barato: en C14C91A0588D con B + L − 2Y y 46 campos, pedir al programa entero F = 0 término a término hasta grado 8 **y** todas las masas, subiendo el orden permitido de las masas de 6 a 8 (`a2cubed_alist_flat.py`, `solve(d, 8, True, masses=8)`, unos 10 minutos y menos de 1 GB).
-Si sigue dejando pares sin masa, el contenido se aparta: no hay vacío estable con todo pesado. Si los da todos, resolver desde esos soportes a grado 8 y repetir el paso a grado 9 del contenido 28. Las fuerzas seguirán fallando salvo que el par Q baje a ~10¹¹ GeV, que es lo que ya dice `local-alist-hidden`.
+En C14C91A0588D con B + L − 2Y y 46 campos, cerrar el programa entero con F = 0 término a término hasta grado 8 **y** masas de hasta 8 vevs (`a2cubed_alist_flat.py`, `solve(d, 8, True, masses=8)`).
+Lo empecé: en 170 s por clase queda sin cerrar. El mejor conjunto hallado deja dos e y un L sin masa (línea 177) o dos L (línea 154), sin exigir todavía todos los U(1) rotos, y la cota inferior no prueba nada (0,4 de 20 a 32). Hace falta una hora y menos de 1 GB.
+Si al cerrar siguen quedando pares sin masa, el contenido se aparta: no hay vacío estable con todo pesado. Si los da todos, resolver desde esos soportes a grado 8 y repetir el paso a grado 9 del contenido 28. Las fuerzas seguirán fallando salvo que el par Q baje a ~10¹¹ GeV, que es lo que ya dice `local-alist-hidden`.
 
 ---
 

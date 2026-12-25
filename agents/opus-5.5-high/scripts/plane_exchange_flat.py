@@ -14,12 +14,13 @@ import itertools
 import json
 import sys
 from collections import Counter
+from fractions import Fraction as Fr
 
 import a2cubed_check_models as cm
 import a2cubed_lattices as al
 import a2cubed_rules as ru
 import numpy as np
-from a2cubed_wide_filters import sum_zero
+from a2cubed_wide_filters import solve, sum_zero
 from plane_exchange_action import Action
 from plane_exchange_vacuum import DC, HU, ONE, UC, E, L, Labels, Q, bar, light
 from scipy.optimize import linprog
@@ -113,6 +114,9 @@ class Study:
         self.q = np.array([f.charge for f in fl.f], dtype=object) @ np.round(self.lat.gram).astype(int).astype(object) @ basis.T
         self.trace = [int(v) for v in self.q.sum(0)]
         self.neg = [2, 1, 0, 3]
+        import a2cubed_couplings as co
+
+        self.roots = [r for r in co.vectors(fl) if not any(np.array(r) @ np.round(self.lat.gram).astype(int) @ np.round(np.array(v) * 432).astype(int) for v in fl.fr[:3])]
 
     def phases(self, y):
         """Phases of the light fields and the operators they allow."""
@@ -142,16 +146,55 @@ class Study:
         return [i for i in self.lb.at[ONE] if y[i] == 0]
 
     def flat(self, y):
+        """Exact D = 0 (Cartan, Fayet-Iliopoulos term included) with the largest support among the neutral singlets of phase 0; then the root generators."""
         s = self.singlets(y)
-        r0 = int(np.linalg.matrix_rank(np.array(self.q[s], float), tol=1e-6)) if s else 0
-        ans, x = sum_zero([[int(v) for v in self.q[i]] for i in s], self.trace) if s else ("no", {})
         n2 = int(sum(y[i] == 2 for i in self.lb.at[ONE]))
-        return {"Cartan D = 0": ans == "yes", "all broken but Y": r0 == self.lat.r - 4, "neutral singlets of phase 0, 2": [len(s), n2],
-                "|v|^2": {str(i): str(v) for i, v in x.items()} if ans == "yes" else None}  # fmt: skip
+        out = {"Cartan D = 0": False, "all broken but Y": False, "neutral singlets of phase 0, 2": [len(s), n2], "|v|^2": None}
+        if not s:
+            return out
+        cols = [[int(v) for v in self.q[i]] for i in s]
+        ans, x = sum_zero(cols, self.trace)
+        if ans != "yes":
+            return out
+        m = np.array(cols, float).T
+        scale = np.abs(m).max()
+        tot = {j: Fr(v) for j, v in x.items()}
+        parts = 1
+        for j in range(len(s)):  # one more solution for every singlet that can be on
+            if j in tot:
+                continue
+            c = np.zeros(len(s))
+            c[j] = -1
+            r = linprog(c, A_eq=m / scale, b_eq=-np.array(self.trace, float) / scale, bounds=(0, 1e4), method="highs-ds")
+            if r.status != 0 or r.x[j] < 1e-7:
+                continue
+            sup = [k for k, v in enumerate(r.x) if v > 1e-9]
+            z = solve([cols[k] for k in sup], [-v for v in self.trace])
+            if z is None or min(z) < 0:
+                continue
+            parts += 1
+            for k, v in zip(sup, z, strict=True):
+                tot[k] = tot.get(k, 0) + v
+        tot = {s[k]: v / parts for k, v in tot.items() if v}
+        assert all(sum(v * self.q[i][k] for i, v in tot.items()) == -self.trace[k] for k in range(len(self.trace)))
+        on = sorted(tot)
+        out["Cartan D = 0"] = True
+        out["all broken but Y"] = int(np.linalg.matrix_rank(np.array(self.q[on], float), tol=1e-6)) == self.lat.r - 4
+        out["|v|^2"] = {str(i): str(v) for i, v in tot.items()}
+        ch = {self.fl.f[i].charge: i for i in on}
+        bad = 0
+        for r in self.roots:  # a root generator has D != 0 only if two fields with vevs differ by the root and share the other labels
+            for c, i in ch.items():
+                j = ch.get(tuple(a + b for a, b in zip(c, r, strict=True)))
+                if j is not None and all(np.array_equal(getattr(self.fl.f[i], k), getattr(self.fl.f[j], k)) for k in ("n", "r", "pr")):
+                    bad += 1
+        out["pairs of vevs joined by a hidden root"] = bad
+        return out
 
-    def masses(self, y):
-        """Ranks with the exact labels: every field of phase 0 is on."""
-        fl, at, full, s = self.fl, self.lb.at, self.full, self.singlets(y)
+    def masses(self, y, on=None):
+        """Ranks with the exact labels and the vevs `on` (default: every neutral singlet of phase 0)."""
+        fl, at, full = self.fl, self.lb.at, self.full
+        s = self.singlets(y) if on is None else on
         g, cone, memo, w = full.group(s), full.cone(s), {}, np.array(W)
 
         def ok(*idx):
@@ -167,18 +210,27 @@ class Study:
                 continue
             conj = [i for i, f in enumerate(fl.f) if f.lab == tuple(-v for v in k)]
             m = [[ok(i, j) for j in conj] for i in at[k]]
-            if bar(k) == k:
-                want = len(at[k])
-            else:
-                want = min(len(at[k]), len(conj)) - (k == L)
+            want = len(at[k]) if bar(k) == k else min(len(at[k]), len(conj)) - (k == L)
             left += [f"{want - rank(m)} x {k}"] if rank(m) != want else []
-        hu = self.phases(y)["phases Q, u, d, L, e, H_u, H_d"][5]
-        um = [i for i, f in enumerate(fl.f) if f.lab == (0, -1, 0, -4)]  # colour weight opposite to (0, 1) of Q
-        up = []
+        ph = self.phases(y)["phases Q, u, d, L, e, H_u, H_d"]
+        hu, hd = ph[5], ph[6]
+        cq = [i for i, f in enumerate(fl.f) if f.lab == (0, -1, 1, 1)]  # another colour and weak component of Q, for d and e couplings
+        um = [i for i, f in enumerate(fl.f) if f.lab == (0, -1, 0, -4)]
+        dm = [i for i, f in enumerate(fl.f) if f.lab == (0, 1, 0, 2) or f.lab == (0, 1, 0, 2)]
+        dm = [i for i, f in enumerate(fl.f) if f.lab == (-1, 1, 0, 2)] if not dm else dm
+        up, down, lep = [], [], []
         for h, f in enumerate(fl.f):
             if f.lab == (0, 0, -1, 3) and y[h] == hu:
                 up.append(rank([[ok(i, j, h) for j in um] for i in at[Q]]))
-        return {"massless pairs": left, "up rank": max(up, default=0)}
+            if f.lab == (0, 0, -1, -3) and y[h] == hd:
+                down.append(rank([[ok(i, j, h) for j in self.dweight(i)] for i in at[Q]]))
+                lep.append(rank([[ok(i, j, h) for j in at[E]] for i in at[L]]))
+        return {"massless pairs": left, "up rank": max(up, default=0), "down rank (one H_d component)": max(down, default=0), "lepton rank over all L": max(lep, default=0), "vevs used": len(s)}
+
+    def dweight(self, i):
+        """d^c components whose colour weight cancels that of the Q component i."""
+        q = self.fl.f[i].lab
+        return [j for j, f in enumerate(self.fl.f) if f.lab[3] == 2 and f.lab[2] == 0 and f.lab[0] == -q[0] and f.lab[1] == -q[1]]
 
 
 def main(which, kept, out, top="9999", path="data/a2cubed_definitions.json"):
@@ -190,7 +242,7 @@ def main(which, kept, out, top="9999", path="data/a2cubed_definitions.json"):
         y = np.array(y)
         res.append(st.phases(y) | st.flat(y))
         if res[-1]["Cartan D = 0"]:
-            res[-1] |= st.masses(y)
+            res[-1] |= st.masses(y, [int(i) for i in res[-1]["|v|^2"]])
         json.dump(res, open(out, "w", encoding="utf8"), default=int)
         if al.memory() > 190:
             raise MemoryError

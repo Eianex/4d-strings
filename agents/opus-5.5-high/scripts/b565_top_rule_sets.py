@@ -11,7 +11,7 @@ S (start points and order of the classes, never used to drop one): D, no term of
       excess = (equations with some term on) - (fields on - rank): F = 0 on the set is generically possible to degree DEG if it is <= 0.
 Nothing is asked about several components of one hidden multiplet in the first try of a proof: `one` = 1 allows at most one per multiplet (then all D vanish), tried first.
 A class falls only on status 2 (infeasible, floating-point HiGHS) without `one`. Every set found is checked again with generic ranks.
-Run: python FILE tables CLASSES.json CEILING.json DIR | python FILE run DIR OUT.jsonl SECONDS [CLASSES] | python FILE count DIR OUT.jsonl SECONDS CLASSES [DEG] [DRAWS]
+Run: python FILE tables CLASSES.json CEILING.json DIR | python FILE run DIR OUT.jsonl SECONDS [CLASSES] | python FILE count DIR OUT.jsonl SECONDS CLASSES [DEG] [DRAWS] | python FILE pool DIR OUT.jsonl SECONDS CLASSES DRAWS
 """
 
 import glob
@@ -226,6 +226,19 @@ def run(folder, out, seconds, only=""):
             h.write(json.dumps(r, separators=(",", ":"), default=lambda z: z.item() if hasattr(z, "item") else list(z)) + "\n")
 
 
+def pool(folder, out, seconds, classes, draws):
+    """More sets of stage F with random preferences: starts of the walk."""
+    for c in classes.split(","):
+        t, cuts, k = Top(f"{folder}/s{c}.pkl"), [], 0
+        for s in range(1, int(draws) + 1):
+            st, on, y = t.whole("F", 6, float(seconds), True, np.random.default_rng(s), cuts)
+            if on is not None:
+                k += 1
+                with open(out, "a", encoding="utf8") as h:
+                    h.write(json.dumps({"class": int(c), "draw": s, "on": on, "|v|^2": [float(f"{x:.6g}") for x in y[on]], "check": t.ranks(on), "W": t.strong(on, 6), "singles": t.singles(on, 6)}, default=lambda z: z.item() if hasattr(z, "item") else list(z)) + "\n")
+        print(c, "sets", k, "of", draws, flush=True)
+
+
 def count(folder, out, seconds, classes, deg=6, draws=1):
     for c in classes.split(","):
         t, cuts = Top(f"{folder}/s{c}.pkl"), []
@@ -244,4 +257,4 @@ def count(folder, out, seconds, classes, deg=6, draws=1):
 
 
 if __name__ == "__main__":
-    {"tables": tables, "run": run, "count": count}[sys.argv[1]](*sys.argv[2:])
+    {"tables": tables, "run": run, "pool": pool, "count": count}[sys.argv[1]](*sys.argv[2:])

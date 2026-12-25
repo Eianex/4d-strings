@@ -8,7 +8,8 @@ Two laws for everything that is drawn (W and the mass tensors), same seeds: U mo
 `ref`      the degree-10 vacuum B (a zero of the incomplete W, data/b565_descent_points.jsonl) followed to the W of each draw and law, certified in 113-bit numbers, six draws of the masses.
 `jac`, `seek`, `hop`, `cross`, `table`   those of b565_descent.py on the complete table with the law given; the mu term of the cost is the window 1e2 to 1e4 GeV.
 Every forces number carries the string thresholds of the content at the orbifold point (DELTA); certified points also give the number without them.
-`store`    certificate with field names (b565_degree9_check.py check reads it with mpmath alone); `summary` the thirteen checks of every certified point of a file.
+`nu`       neutrinos and pair masses with spectra in 50-digit numbers, no double-precision massless threshold.
+`store`    certificate with field names, every coefficient of W and every point written with 51 digits (b565_degree9_check.py check reads it with mpmath alone); `summary` the thirteen checks of every certified point of a file.
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE counts T.pkl AUDIT.json RAW.pkl OUT.json | python FILE zeros X.pkl data/b565_descent_zeros.json Z.pkl
      ... python FILE ref NEW.pkl OLD.pkl POINTS.jsonl OUT.jsonl HIGH [HIGH ...]
      ... python FILE jac|seek|hop|cross|table LAW ARGUMENTS OF b565_descent.py
@@ -141,8 +142,8 @@ def ref(path, old, points, out, *highs):
     with open(out, "a", encoding="utf8") as h:
         for high in map(int, highs):
             law("U")
-            r, v = bd.load(points, f"draw {high} | B, degree-10 vacuum")
-            assert r["tag"] == f"draw {high} | B, degree-10 vacuum", r["tag"]
+            r = [z for z in map(json.loads, open(points, encoding="utf8")) if z.get("solved") and z["tag"] == f"draw {high} | B, degree-10 vacuum"][-1]
+            v = np.array([complex(*z) for z in r["v"]])
             d0, m0, _ = OLD_SETUP(old, high)
             was = {tuple(x): c for x, c in zip(np.asarray(m0.x).tolist(), m0.c, strict=True)}
             done = {}
@@ -237,7 +238,7 @@ def store(name, path, points, high, out, tag=""):
     d, m, _ = setup(path, high)
     coef = tz.sharp(m)
     x = np.asarray(m.x)
-    text = lambda z: np.format_float_scientific(z, unique=True)  # noqa: E731
+    text = lambda z: np.format_float_scientific(z, precision=50, unique=False)  # noqa: E731  (51 significant digits: the 113-bit number itself, written out; not 51 digits of accuracy of the solution)
     num = lambda z: float(z) if isinstance(z, (float, np.float64)) else text(z)  # noqa: E731  (a double goes as a JSON number, which is read back exactly; its shortest decimal text is NOT the same number in 40 digits)
     cert = {"model": d["key"], "class": d["line"], "chi": d["chi"],
             "table": {"commit": subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True, text=True, check=False).stdout.strip(), "command": "RULE_I=exact b565_walk.py table ... 18 T.pkl 10 8 7 6 6; b565_top_rule_walk.py exact; b565_redo.py zeros; exact_higher_apply.py table; b565_redo.setup",
@@ -297,6 +298,74 @@ def jacsum(file, out):
     print(json.dumps(res, indent=1, default=float), flush=True)
 
 
+def nu(name, path, points, high, out, tag=""):
+    """Neutrinos and the pair masses once more WITHOUT a double-precision threshold: the tensors are summed and their spectra taken in 50-digit numbers (mpmath) at the certified point
+    (113-bit vevs), consistent order, six draws of the masses. Neutrinos: singular values of Y N^-1 Y^T with the whole N (no state is called massless); the light L and H_u come from the
+    double-precision masses (they are well separated). Returned next to the double-precision answer of b565_walk.Phys.numbers (threshold 1e-13 on N)."""
+    import a2cubed_alist_walk as aw
+    import mpmath as mp
+
+    mp.mp.dps = 50
+    law(name)
+    d, m, p = setup(path, high)
+    coef, n, ph = tz.sharp(m), d["n"], d["phase"]
+    big = lambda z: mp.mpf(np.format_float_scientific(z, precision=45, unique=False))  # noqa: E731
+    res = []
+    for r in map(json.loads, open(points, encoding="utf8")):
+        if not (r.get("solved") and r["draw"] == int(high) and r.get("law") == name and tag in r["tag"]):
+            continue
+        y = tz.fine(m, np.array([complex(*z) for z in r["v"]]), bd.K, 30, 1e-15, coef)[0]
+        x = y.astype(complex)
+        vm = [mp.mpc(big(z.real), big(z.imag)) for z in y]
+        rows = []
+        for s in range(100, 106):
+            q, rr = bd.measure(d, p, x, bd.K, s)                          # leaves in p.c the coefficients of this draw cut at consistent order
+            t = p.tensors(x)
+
+            def tensor(nm, p=p, vm=vm):
+                i = d["names"].index(nm)
+                o = [mp.mpc(0)] * int(np.prod(d["shape"][nm]))
+                for k in np.flatnonzero((d["ten"] == i) & (p.c != 0)):
+                    z = mp.mpc(float(p.c[k].real), float(p.c[k].imag))
+                    for a in d["pos"][k]:
+                        if a < n:
+                            z *= vm[a]
+                    o[int(d["ent"][k])] += z
+                return np.array(o, object).reshape(d["shape"][nm])
+
+            sv = lambda a: sorted(float(mp.log10(z)) if z > 0 else -999.0 for z in mp.svd_c(mp.matrix(a.tolist()), compute_uv=False))  # noqa: E731
+            mn = tensor("MN")
+            big_n = mp.matrix((mn + mn.T).tolist())
+            sn = sorted(mp.svd_c(big_n, compute_uv=False))
+            ml = t["ML"]
+            hu = p.higgs(ml[np.ix_(p.oh, p.ol)])[0]
+            la, lb = p.r["L"] != ph["Hu"], p.co["L"] == ph["L"]
+            ll = bw.null(ml[np.ix_(la, lb)], 3)
+            yn = tensor("yn")
+            yy = mp.matrix(3, yn.shape[2])
+            for i in range(3):
+                for c in range(yn.shape[2]):
+                    yy[i, c] = sum(yn[a, b, c] * mp.mpc(complex(ll[a, i])) * mp.mpc(complex(hu[b])) for a in range(yn.shape[0]) for b in range(yn.shape[1]))
+            see = yy * mp.lu_solve(big_n, yy.T)
+            mnu = sorted(float(z * aw.VH**2 / aw.MS * 1e9) for z in mp.svd_c(see, compute_uv=False))
+            md, mlm = tensor("Md"), tensor("ML")
+            od, ev, ob, eb = p.co["d"] == ph["d"], p.co["d"] != ph["d"], p.r["d"] == ph["d"], p.r["d"] != ph["d"]
+            pairs = {"Q": sv(tensor("MQ")), "d, odd block": sv(md[np.ix_(ob, od)]), "d, even block": sv(md[np.ix_(eb, ev)]), "Higgs block of L": sv(mlm[np.ix_(p.oh, p.ol)]), "L block": sv(mlm[np.ix_(la, lb)]),
+                     "W3": [float(mp.log10(abs(2 * z))) for z in tensor("MW3").ravel()], "octet": [float(mp.log10(abs(2 * z))) for z in tensor("Moctet").ravel()]}
+            rows.append({"mass draw": s, "N: number of states": len(sn), "N: log10 of the three smallest masses (string units), 50 digits": [float(mp.log10(z)) for z in sn[:3]], "N: smallest mass GeV": float(sn[0] * aw.MS),
+                         "N below 1e-13 (called massless in double precision)": int(sum(z < mp.mpf("1e-13") for z in sn)), "neutrinos eV, 50 digits, whole N (Majorana)": mnu,
+                         "double precision: N without mass, Dirac eV, seesaw eV": [int(rr["N without mass"]), float(rr["Dirac, eV"]), [float(z) for z in rr["neutrinos, eV"]]],
+                         "check 13 passes, 50 digits": bool(0.03 <= mnu[-1] <= 0.5), "check 13 passes, double precision": bool(q["points"][11] == 2),
+                         "log10 singular values of the pair mass blocks, 50 digits (string units; the L block has 3 fewer rows than columns? see shapes)": pairs,
+                         "double precision, sorted masses by kind": {k: np.sort(np.asarray(rr[k]).ravel()).tolist() for k in p.kinds}})
+            print(r["tag"], "mass draw", s, "| N smallest log10", rows[-1]["N: log10 of the three smallest masses (string units), 50 digits"], "| nu eV (50 digits)", [f"{z:.3g}" for z in mnu], "| double:", rows[-1]["double precision: N without mass, Dirac eV, seesaw eV"][:2], flush=True)
+        res.append({"tag": r["tag"], "law": name, "draw": int(high), "digits": 50, "six draws of the masses": rows, "check 13 (neutrino between 0.03 and 0.5 eV): share of the six, 50 digits": float(np.mean([z["check 13 passes, 50 digits"] for z in rows])),
+                    "heaviest neutrino eV, min median max over the six": np.percentile([z["neutrinos eV, 50 digits, whole N (Majorana)"][-1] for z in rows], [0, 50, 100]).tolist()})
+    with open(out, "a", encoding="utf8") as h:
+        for z in res:
+            h.write(json.dumps(z, default=float) + "\n")
+
+
 def with_law(f):
     def run(name, *a):
         law(name)
@@ -308,5 +377,5 @@ if __name__ == "__main__":
     import b565_degree9_classes as cl
     import b565_top_rule_walk as tw
 
-    f = {"counts": counts, "zeros": zeros, "jacsum": jacsum, "ref": ref, "store": store, "summary": summary, **{k: with_law(getattr(bd, k)) for k in ("jac", "seek", "hop", "cross", "table")}, "walk": with_law(tw.walk), "classcert": with_law(cl.certify)}
+    f = {"counts": counts, "zeros": zeros, "jacsum": jacsum, "nu": nu, "ref": ref, "store": store, "summary": summary, **{k: with_law(getattr(bd, k)) for k in ("jac", "seek", "hop", "cross", "table")}, "walk": with_law(tw.walk), "classcert": with_law(cl.certify)}
     f[sys.argv[1]](*sys.argv[2:])

@@ -82,74 +82,62 @@ def ops(cert_path, out):
     print(json.dumps(res, indent=1))
 
 
-def rules(cert_path, out, zeros_path):
-    c, cert, f74, x, _ = bt.setup(cert_path)
-    f = np.array(f74)
-    z = np.load(Path(out) / "w_terms.npz")
-    full = s.Full(c, range(len(c.q)))
-    lab, ops74 = be.blocks_of(cert), be.ops_of(cert)
-    res = {"W": {}}
-    mine = {}
-    for d in range(3, 11):
-        monos = [tuple(int(a) for a in r) for r in z[f"p{d}"]]
-        dim, sup, _, _ = be.invariants(set(monos), ops74, lab)
-        ins = {m: full.inside(f[list(m)].tolist()) for m in monos}
-        mine[d] = ins
-        res["W"][d] = {"pass G S H P N": len(monos), "inside an invariant, whole group on full multiplets": int(sum(ins.values())), "inside an invariant, operators of the certificate on the 74": len(sup),
-                       "the two agree on every monomial": all(ins[m] == (m in sup) for m in monos), "dimension of the invariants": int(dim)}
-        say("W", d, json.dumps(res["W"][d]))
-    c2, cert2, f74b, legs, rows, shape, par, st_of, keep, flagged, deg, exact = s.load_tensors(cert_path, out)
-    hidden_leg = np.array([bool(np.abs(c.hw[st]).any()) for st in st_of])
-    res["nine tensors"] = {"terms": len(rows), "flagged by the shortcut": int(flagged.sum()), "inside an invariant of the whole group": int(keep.sum()),
-                           "flagged, inside, legs hidden singlets": int((flagged & keep & ~hidden_leg).sum()), "flagged, inside, a leg with hidden charge": int((flagged & keep & hidden_leg).sum()),
-                           "not flagged, outside": int((~flagged & ~keep).sum()), "terms with a leg with hidden charge": int(hidden_leg.sum()),
-                           "theirs (rule_i_audit_b565_nine_tensors.json)": json.loads((bt.DATA / "rule_i_audit_b565_nine_tensors.json").read_text())["totals"]}
-    say(json.dumps(res["nine tensors"]))
-    with gzip.open(Path(out) / "check_terms.json.gz", "rt", encoding="utf8") as h:
-        tt = json.load(h)
-    l2, r2 = tt["legs"], tt["rows"]
-    sh2 = {t: tuple(len(a) for a in l2[t]) for t in l2}
-    st2 = [[l2[n][a][i][1] for a, i in enumerate(np.unravel_index(e, sh2[n]))] for n, e, _k, _fl, _kp, _row in r2]
-    keep2, flag2 = np.array([r[4] for r in r2]), np.array([r[3] for r in r2])
-    res["eight more tensors"] = {"terms": len(r2), "flagged": int(flag2.sum()), "inside": int(keep2.sum()), "flagged, inside": int((flag2 & keep2).sum()), "not flagged, outside": int((~flag2 & ~keep2).sum()),
-                                 "by tensor: terms, inside": {t: [int(sum(1 for r in r2 if r[0] == t)), int(sum(1 for r in r2 if r[0] == t and r[4]))] for t in sh2}}
-    say(json.dumps(res["eight more tensors"]))
-    (Path(out) / "r2_rules_mine.json").write_text(json.dumps(res, indent=1))
-    # ---- afterwards: the first code as an oracle
-    import a2cubed_51_check_rules as ru
+class Full2(s.Full):
+    """Invariance under the stored generators on full multiplets (connected components of their links). whole = False: without the root that carries hypercharge."""
 
-    assert ru.RULE_I == "exact"
-    r = ru.Content(ru.DATA / bt.FIELDS)
-    diff = {"W": [], "nine": [], "eight": []}
-    cnt = Counter()
-    for d in range(3, 11):
-        for m, ins in mine[d].items():
-            th = bool(r.allowed(f[list(m)].tolist()))
-            cnt[f"W {d} theirs allowed"] += th
-            if th != ins:
-                diff["W"].append([d, list(m), ins, th])
-        bt.guard()
-    say("W compared", dict(cnt), "differences", len(diff["W"]))
-    for a, st in enumerate(st_of):
-        th = bool(r.allowed([*st, *f[rows[a][4]].tolist()]))
-        cnt["nine theirs allowed"] += th
-        if th != bool(keep[a]):
-            diff["nine"].append([rows[a][0], int(deg[a]), [*st, *f[rows[a][4]].tolist()], bool(keep[a]), th])
-        if a % 20000 == 0:
+    def __init__(self, c, allowed, whole=True):
+        self.c, self.allowed = c, set(allowed)
+        gens, _ = s.hidden_ops(c)
+        self.used = [ci for ci in gens if whole or int(c.hroots[ci] @ c.g @ c.y36) == 0]
+        self.ops = []
+        lab = list(range(len(c.q)))
+
+        def find(a):
+            while lab[a] != a:
+                lab[a] = lab[lab[a]]
+                a = lab[a]
+            return a
+
+        for ci in self.used:
+            for lk in gens[ci].values():
+                d = defaultdict(list)
+                for a, b, zz in lk:
+                    d[a].append((b, zz))
+                    lab[find(a)] = find(b)
+                self.ops.append(d)
+        comp = defaultdict(list)
+        for i in range(len(c.q)):
+            comp[find(i)].append(i)
+        self.grp = {i: tuple(v) for v in comp.values() for i in v}
+        self.charged = {i for i in range(len(c.q)) if len(self.grp[i]) > 1}
+        self.cache, self.big, self.bytes, self.blocks = {}, 0, 0, 0
+
+    def block(self, ch):
+        import itertools
+
+        key = tuple(sorted(self.grp[t] for t in ch))
+        if key not in self.cache:
+            if self.bytes > 25e6:
+                self.cache, self.bytes = {}, 0
+            hw = self.c.hw[:, self.used]
+            parts = [list(itertools.combinations_with_replacement(g, e)) for g, e in Counter(key).items()]
+            monos = []
+            for comb in itertools.product(*parts):
+                m = tuple(sorted(itertools.chain(*comb)))
+                if not hw[list(m)].sum(0).any():
+                    monos.append(m)
+            nb = s.null(monos, self.ops)
+            cols = [a for a, m in enumerate(monos) if all(t in self.allowed for t in m)]
+            self.big, self.blocks = max(self.big, len(monos)), self.blocks + 1
+            sub = (nb[:, cols] ** 2).sum(0) > 1e-12
+            self.cache[key] = ({monos[a]: bool(sub[k]) for k, a in enumerate(cols)}, None, len(monos), len(nb))
+            self.bytes += 200 * len(cols) + 500
             bt.guard()
-    say("nine tensors compared", cnt["nine theirs allowed"], "differences", len(diff["nine"]))
-    for a, st in enumerate(st2):
-        th = bool(r.allowed([*st, *f[r2[a][5]].tolist()]))
-        cnt["eight theirs allowed"] += th
-        if th != bool(keep2[a]):
-            diff["eight"].append([r2[a][0], len(st) + r2[a][2], [*st, *f[r2[a][5]].tolist()], bool(keep2[a]), th])
-        if a % 20000 == 0:
-            bt.guard()
-    say("eight tensors compared", cnt["eight theirs allowed"], "differences", len(diff["eight"]))
-    res["oracle"] = {"counts": dict(cnt), "differences": {k: len(v) for k, v in diff.items()}, "smallest examples (tensor, degree, states, mine, theirs)": {k: sorted(v, key=lambda t: t[1] if k != "W" else t[0])[:3] for k, v in diff.items()},
-                     "differences by tensor": dict(Counter(t[0] for k in ("nine", "eight") for t in diff[k])), "their audit totals (all their tensors)": json.loads((bt.DATA / "rule_i_audit_b565_class18.json").read_text())["totals"]}
-    (Path(out) / "r2_rules.json").write_text(json.dumps(res, indent=1))
-    say(json.dumps(res["oracle"]))
+        return self.cache[key]
+
+    def inside(self, states):
+        ch, _ = self.split(states)
+        return self.block(ch)[0].get(ch, False)
 
 
 def legs_of(c, x):
@@ -162,11 +150,166 @@ def legs_of(c, x):
             "MN": (n_odd, n_odd), "yn": (g("L", (0, 0, -1), 0), g("H", (0, 0, 1), 1), n_odd)}
 
 
-ck.legs_of = legs_of
-
-
 def terms(cert_path, out):
-    ck.terms(cert_path, out)
+    """The eight further tensors to total degree 10: every term that passes G, S, H, P, N (flag of the old shortcut kept); dimension-4 entries."""
+    import itertools
+
+    c, cert, f74, x, _ = bt.setup(cert_path)
+    j, f = bt.Join(c, f74), np.array(f74)
+    say("levels ready")
+    lg = legs_of(c, x)
+    res, rows = {}, []
+    for name, legs in lg.items():
+        cnt = Counter()
+        for e, zz in enumerate(itertools.product(*legs)):
+            if ck.SYM.get(name) and zz[0][0] > zz[1][0]:
+                continue
+            assert sum(x[k] for k, _ in zz) % 2 == 0
+            st = [i for _, i in zz]
+            extra = int(sum(int(c.hq[i]) for i in st)) & bt.MASK
+            for k in range(0 if len(zz) >= 3 else 1, 10 - len(zz) + 1):
+                p = j.solve(extra, k)
+                if not len(p):
+                    continue
+                ok, flag, _ = c.rules(np.c_[np.tile(st, (len(p), 1)), f[p]])
+                for row, fl in zip(np.sort(p[ok], axis=1).tolist(), flag[ok].tolist(), strict=True):
+                    rows.append((name, e, k, bool(fl), row))
+                cnt[len(zz) + k] += int(ok.sum())
+            bt.guard()
+        res[name] = {"shape": [len(a) for a in legs], "terms by total degree": {str(k): v for k, v in sorted(cnt.items())}}
+        say(name, json.dumps(res[name]))
+    d4 = {}
+    for name, op in ck.DIM4.items():
+        ll = [[(k, c.comp(k, *w)) for k in c.by[r]] for r, w in op]
+        hits = odd = 0
+        for zz in itertools.product(*ll):
+            if sum(x[k] for k, _ in zz) % 2 == 0:
+                continue
+            odd += 1
+            extra = int(sum(int(c.hq[i]) for _, i in zz)) & bt.MASK
+            hits += sum(len(j.solve(extra, k)) for k in range(0, 5))
+        d4[name] = {"entries of odd parity": odd, "terms with 0 to 4 even vevs allowed by charge conservation": hits}
+    res["dimension 4"] = d4
+    say(json.dumps(d4))
+    with gzip.open(Path(out) / "check_terms.json.gz", "wt", encoding="utf8") as h:
+        json.dump({"legs": {n: [[[list(k), int(i), int(x[k])] for k, i in a] for a in legs] for n, legs in lg.items()}, "rows": rows}, h, separators=(",", ":"))
+    (Path(out) / "r2_term_counts.json").write_text(json.dumps(res, indent=1))
+
+
+class Rows:
+    """All tensor terms of both files, compact: name, entry, states of the legs, positions of the vevs, shortcut flag, total degree."""
+
+    def __init__(self, out, f74):
+        self.f = np.array(f74)
+        name, ent, st, pos, flag, deg, self.legs = [], [], [], [], [], [], {}
+        for file in ("tensor_terms.json.gz", "check_terms.json.gz"):
+            with gzip.open(Path(out) / file, "rt", encoding="utf8") as h:
+                tt = json.load(h)
+            self.legs |= tt["legs"]
+            sh = {t: tuple(len(a) for a in tt["legs"][t]) for t in tt["legs"]}
+            for nm, e, k, fl, row in tt["rows"]:
+                en = tuple(int(t) for t in np.unravel_index(e, sh[nm]))
+                name.append(nm)
+                ent.append(en)
+                st.append([*(tt["legs"][nm][a][i][1] for a, i in enumerate(en)), *[-1] * (4 - len(en))])
+                pos.append([*row, *[-1] * (8 - len(row))])
+                flag.append(bool(fl))
+                deg.append(len(en) + k)
+            del tt
+            bt.guard()
+        self.name, self.ent, self.st, self.pos = np.array(name), ent, np.array(st, np.int16), np.array(pos, np.int8)
+        self.flag, self.deg = np.array(flag), np.array(deg)
+
+    def __len__(self):
+        return len(self.ent)
+
+    def leg(self, a):
+        return [int(t) for t in self.st[a] if t >= 0]
+
+    def vev(self, a):
+        return [int(t) for t in self.pos[a] if t >= 0]
+
+    def states(self, a):
+        return [*self.leg(a), *self.f[self.vev(a)].tolist()]
+
+
+def rules(cert_path, out):
+    """My verdicts: inside an invariant of the hidden group on full multiplets, with and without the root that carries hypercharge."""
+    c, cert, f74, x, _ = bt.setup(cert_path)
+    f = np.array(f74)
+    z = np.load(Path(out) / "w_terms.npz")
+    rows = Rows(out, f74)
+    legs = rows.legs
+    lab, ops74 = be.blocks_of(cert), be.ops_of(cert)
+    res, store = {"W": {}}, {}
+    fulls = {"whole": Full2(c, range(len(c.q)), True), "neutral": Full2(c, range(len(c.q)), False)}
+    res["hidden multiplets (size: number), whole group; without the hypercharged root"] = [dict(Counter(len(set(g)) for g in set(fu.grp.values()))) for fu in fulls.values()]
+    for d in range(3, 11):
+        monos = [tuple(int(a) for a in r) for r in z[f"p{d}"]]
+        dim, sup, _, _ = be.invariants(set(monos), ops74, lab)
+        v74 = np.array([m in sup for m in monos])
+        vv = {k: np.array([fu.inside(f[list(m)].tolist()) for m in monos]) for k, fu in fulls.items()}
+        store[f"W{d}_whole"], store[f"W{d}_neutral"], store[f"W{d}_cert"] = vv["whole"], vv["neutral"], v74
+        res["W"][d] = {"pass G S H P N": len(monos), "inside, whole group": int(vv["whole"].sum()), "inside, without the hypercharged root": int(vv["neutral"].sum()), "inside, operators of the certificate on the 74": int(v74.sum()),
+                       "whole differs from certificate operators on": int((vv["whole"] != v74).sum()), "neutral differs from certificate operators on": int((vv["neutral"] != v74).sum()), "dimension of the invariants (certificate operators)": int(dim)}
+        say("W", d, json.dumps(res["W"][d]))
+    names, flag, deg = rows.name, rows.flag, rows.deg
+    vv = {k: np.array([fu.inside(rows.states(a)) for a in range(len(rows))]) for k, fu in fulls.items()}
+    store["T_whole"], store["T_neutral"] = vv["whole"], vv["neutral"]
+    hidden_leg = np.array([bool(np.abs(c.hw[rows.leg(a)][:, :5]).any()) for a in range(len(rows))])
+    nine = np.isin(names, ["MQ", "Md", "Me", "ML", "MW3", "Moctet", "yu", "yd", "ye"])
+    res["tensors"] = {"terms": len(rows), "nine first tensors": int(nine.sum()), "whole and neutral differ on": int((vv["whole"] != vv["neutral"]).sum()), "of them by tensor": dict(Counter(names[vv["whole"] != vv["neutral"]].tolist())),
+                      "nine: flagged": int((flag & nine).sum()), "nine: inside (whole)": int((vv["whole"] & nine).sum()), "nine: flagged, inside, legs hidden singlets": int((flag & vv["whole"] & nine & ~hidden_leg).sum()),
+                      "nine: flagged, inside, a leg with hidden charge": int((flag & vv["whole"] & nine & hidden_leg).sum()), "nine: not flagged, outside": int((~flag & ~vv["whole"] & nine).sum()), "nine: terms with a leg with hidden charge": int((hidden_leg & nine).sum()),
+                      "by tensor: terms, flagged, inside (whole), flagged and inside, unflagged and outside": {t: [int((names == t).sum()), int((flag & (names == t)).sum()), int((vv["whole"] & (names == t)).sum()), int((flag & vv["whole"] & (names == t)).sum()), int((~flag & ~vv["whole"] & (names == t)).sum())] for t in legs},
+                      "by tensor and total degree: inside (whole)": {t: {str(k): int((vv["whole"] & (names == t) & (deg == k)).sum()) for k in sorted(set(deg[names == t].tolist()))} for t in legs},
+                      "largest block, blocks (whole)": [fulls["whole"].big, fulls["whole"].blocks],
+                      "theirs, nine tensors (rule_i_audit_b565_nine_tensors.json)": json.loads((bt.DATA / "rule_i_audit_b565_nine_tensors.json").read_text())["totals"]}
+    say(json.dumps(res["tensors"]))
+    np.savez_compressed(Path(out) / "r2_verdicts.npz", **store)
+    (Path(out) / "r2_rules_mine.json").write_text(json.dumps(res, indent=1))
+
+
+def oracle(cert_path, out):
+    """Afterwards: the first code (RULE_I = exact) on every one of my terms."""
+    import a2cubed_51_check_rules as ru
+
+    assert ru.RULE_I == "exact"
+    c, cert, f74, x, _ = bt.setup(cert_path)
+    f = np.array(f74)
+    r = ru.Content(ru.DATA / bt.FIELDS)
+    z, ver = np.load(Path(out) / "w_terms.npz"), np.load(Path(out) / "r2_verdicts.npz")
+    rows = Rows(out, f74)
+    legs = rows.legs
+    res = {"W": {}}
+    ex = {"whole": [], "neutral": []}
+    for d in range(3, 11):
+        monos = [tuple(int(a) for a in t) for t in z[f"p{d}"]]
+        th = np.array([bool(r.allowed(f[list(m)].tolist())) for m in monos])
+        res["W"][d] = {"theirs allowed": int(th.sum()), "differs from mine (whole group)": int((th != ver[f"W{d}_whole"]).sum()), "differs from mine (without the hypercharged root)": int((th != ver[f"W{d}_neutral"]).sum()),
+                       "differs from the certificate operators": int((th != ver[f"W{d}_cert"]).sum())}
+        for k in ex:
+            ex[k] += [["W", d, f[list(monos[a])].tolist(), bool(ver[f"W{d}_{k}"][a]), bool(th[a])] for a in np.flatnonzero(th != ver[f"W{d}_{k}"])[:2]]
+        say("W", d, json.dumps(res["W"][d]))
+        bt.guard()
+    th = np.zeros(len(rows), bool)
+    for a in range(len(rows)):
+        th[a] = bool(r.allowed(rows.states(a)))
+        if a % 20000 == 0:
+            bt.guard()
+    names = rows.name
+    res["tensors"] = {"terms": len(rows), "theirs allowed": int(th.sum())}
+    for k in ex:
+        dif = th != ver[f"T_{k}"]
+        res["tensors"][f"differs from mine ({k})"] = int(dif.sum())
+        res["tensors"][f"differences by tensor ({k}): mine inside and theirs not; theirs allowed and mine not"] = {t: [int((dif & (names == t) & ver[f"T_{k}"]).sum()), int((dif & (names == t) & th).sum())] for t in legs if (dif & (names == t)).any()}
+        ex[k] += [[str(rows.name[a]), int(rows.deg[a]), rows.states(a), bool(ver[f"T_{k}"][a]), bool(th[a])] for a in sorted(np.flatnonzero(dif), key=lambda a: rows.deg[a])[:4]]
+    res["tensors"]["theirs allowed by tensor"] = {t: int((th & (names == t)).sum()) for t in legs}
+    res["smallest examples (tensor, total degree, states, mine, theirs)"] = ex
+    res["their audit totals (all their tensors)"] = json.loads((bt.DATA / "rule_i_audit_b565_class18.json").read_text())["totals"]
+    np.savez_compressed(Path(out) / "r2_oracle.npz", T=th)
+    (Path(out) / "r2_oracle.json").write_text(json.dumps(res, indent=1))
+    say(json.dumps(res["tensors"]))
 
 
 # ---------------------------------------------------------------- complete W and the carried vacuum
@@ -436,5 +579,175 @@ def solve(cert_path, out, zeros_path, carried):
     (Path(out) / "r2_solve.json").write_text(json.dumps(res, indent=1))
 
 
+# ---------------------------------------------------------------- the checks at my zeros
+def count(out, draws=12):
+    draws = int(draws)
+    mp.mp.dps = 40
+    cert_path = Path(out) / "r2_cert_X.json.gz"
+    c, cert0, f74, x, _ = bt.setup(cert_path)
+    f = np.array(f74)
+    rows = Rows(out, f74)
+    legs = rows.legs
+    keep = np.load(Path(out) / "r2_verdicts.npz")["T_whole"]
+    shape = {t: tuple(len(a) for a in legs[t]) for t in legs}
+    par = {t: [np.array([p for _, _, p in lg]) for lg in legs[t]] for t in legs}
+    names, deg = rows.name, rows.deg
+    tab = s.exact_table()
+    exact = np.array([tab.get(tuple(sorted(rows.states(a))), np.nan) if deg[a] <= 4 else np.nan for a in range(len(rows))])
+    has = np.abs(np.nan_to_num(exact)) > 1e-9
+    use = keep & ((deg >= 5) | has)
+    nine = ["MQ", "Md", "Me", "ML", "MW3", "Moctet", "yu", "yd", "ye"]
+    eight = ["A", "Ap", "B", "Bp", "F", "R", "MN", "yn"]
+    info = {"terms": len(rows), "inside an invariant (whole group)": int(keep.sum()), "terms of total degree 3 and 4 inside an invariant": int((keep & (deg <= 4)).sum()), "of them with a stored non-zero exact number": int((keep & has).sum()),
+            "used, by tensor": {t: int((use & (names == t)).sum()) for t in legs}, "dimension 4": json.loads((Path(out) / "r2_term_counts.json").read_text())["dimension 4"]}
+    cub = defaultdict(list)
+    for a in np.flatnonzero((names == "yu") & (deg == 3) & has):
+        cub[rows.ent[a][2]].append([rows.ent[a][0], rows.ent[a][1], float(exact[a])])
+    info["cubic Q u H with a stored number, by H index: [Q, u, value]"] = {str(k): v for k, v in cub.items()}
+    info["keys of H, Q, u"] = [[k for k, _, _ in legs["yu"][a]] for a in (2, 0, 1)]
+    say(json.dumps(info))
+    top_h = next(iter(cub))
+    gens, _ = s.hidden_ops(c)
+    pos = {t: k for k, t in enumerate(f74)}
+    e_at = {i: k for k, (_, i, _) in enumerate(legs["Me"][1])}
+    eb_at = {i: k for k, (_, i, _) in enumerate(legs["Me"][0])}
+    n_at = {i: k for k, (_, i, _) in enumerate(legs["MN"][0])}
+    links = {"e": [], "eb": [], "N": []}
+    for pair in gens.values():
+        for lk in pair.values():
+            for a, b, zz in lk:
+                if b in pos:
+                    for key, at in (("e", e_at), ("eb", eb_at), ("N", n_at)):
+                        if a in at:
+                            links[key].append((at[a], pos[b], zz))
+    info["generator links from the 74 to e, to the conjugates, to the odd neutral fields"] = [len(links[k]) for k in ("e", "eb", "N")]
+    f0 = ck.base_grid(2)
+    sh = np.array([DELTA_K[2] * 10 / 3, DELTA_K[1] * 2, DELTA_K[0] * 2]) / 4 / pi
+    idx9 = [a for a in np.flatnonzero(use) if names[a] in nine]
+    idx8 = np.array([a for a in np.flatnonzero(use) if names[a] in eight])
+    res = {"info": info, "zeros": {}}
+    for zname in ("X", "Y", "Z"):
+        cert = bt.load_cert(Path(out) / f"r2_cert_{zname}.json.gz")
+        pname = next(iter(cert["points"]))
+        v = be.load_points(cert)[pname]
+        vd = np.array([complex(t) for t in v])
+        least = max(1e-12, 10 * float(cert["points"][pname]["V at storing"]) ** 0.5)
+        vals = {}
+        for a in idx9:
+            t = mp.mpc(1)
+            for i in rows.vev(a):
+                t *= v[i]
+            vals[a] = t
+        val8 = np.r_[vd, 1.0][rows.pos[idx8].astype(int)].prod(1)
+        g1, g2 = np.zeros(len(e_at), complex), np.zeros(len(eb_at), complex)
+        for a, b, zz in links["e"]:
+            g1[a] += zz * vd[b]
+        for a, b, zz in links["eb"]:
+            g2[a] += zz * vd[b]
+        vec_mass = float(np.sqrt((np.linalg.norm(g1) ** 2 + np.linalg.norm(g2) ** 2) / 2))
+        per = []
+        for law in ("A", "B"):
+            for dr in range(draws):
+                rng = np.random.default_rng(7760 + dr)
+                u1, phase = rng.uniform(0, 1, len(rows)), rng.uniform(0, 2 * np.pi, len(rows))
+                co = (0.5 + u1 if law == "A" else 3.0 ** (2 * u1 - 1)) * np.exp(1j * phase)
+                co = np.where(deg <= 4, np.nan_to_num(exact), co)
+                ten = {t: np.full(shape[t], mp.mpc(0), dtype=object) for t in nine}
+                for a in idx9:
+                    ten[names[a]][rows.ent[a]] += mp.mpc(co[a].real, co[a].imag) * vals[a]
+                o = s.numbers(ten, par, top_h, least)
+                vec = o.pop("_vec")
+                o.pop("Higgs block moduli", None)
+                o.pop("checks", None)
+                # e pairs: the pair eaten by the vector with the charges of e is taken out
+                r0, c0 = s.blocks(par, "Me")[0]
+                me = np.array([[complex(ten["Me"][i, j]) for j in c0] for i in r0])
+                eaten = int(np.linalg.norm(g1[c0]) > 1e-9 and np.linalg.norm(g2[r0]) > 1e-9)
+                if eaten:
+                    p2 = np.linalg.svd(g1[c0][:, None])[0][:, 1:]
+                    p1 = np.linalg.svd(g2[r0][:, None])[0][:, 1:]
+                    me = p1.T @ me @ p2
+                o["e"] = sorted(np.linalg.svd(me, compute_uv=False).tolist())
+                o["eaten e pairs"], o["vector GeV"] = eaten, vec_mass * MS
+                up, dn, lep = o["yu"], o["yd"], o["ye"]
+                low = lambda *t, o=o, least=least: int(sum(zz < least for k in t for zz in o[k]))  # noqa: E731
+                o["massless"] = {k: low(k) for k in ("Q", "d", "e", "L", "W3", "octet")}
+                pairs = {t: np.array(o[t]) * MS for t in ("Q", "d", "e", "L", "W3", "octet")}
+                fv = f0 - 2 * ck.shift("e", [log(max(vec_mass * MS, 1.0))]) if eaten else f0
+                fr = {"no string thresholds": ck.best(ck.miss_grid(fv, pairs)), "with the thresholds of the content": ck.best(ck.miss_grid(fv - sh, pairs))}
+                if dr < 4:
+                    fr["no string thresholds, octet and W3 free"] = ck.chosen_two(fv, pairs)
+                    fr["with the thresholds, octet and W3 free"] = ck.chosen_two(fv - sh, pairs)
+                o["forces"] = fr
+                # proton and neutrinos
+                t2 = {t: np.zeros(shape[t], complex) for t in eight}
+                for a, w8 in zip(idx8, co[idx8] * val8, strict=True):
+                    t2[names[a]][rows.ent[a]] += w8
+                ld, le_, ll = ck.mpm(vec["d"][1]), ck.mpm(vec["e"][1]), ck.mpm(vec["L"][1])
+                hu = np.array([complex(t) for t in vec["hu"][1]])
+                rr, cc = vec["even d"]
+                ua, st, vbh = ck.svd_mp(ten["Md"][np.ix_(rr, cc)])
+                order = np.argsort(st)
+                ua, st, vbh = ua[:, order], st[order], vbh[order]
+                rot = {}
+                for nm in ("yu", "yd", "ye"):
+                    a_, sv_, b_ = ck.svd_mp(vec[nm])
+                    od = np.argsort(sv_)
+                    rot[nm] = (a_[:, od].conj(), b_[od].conj().T)
+                a_t = t2["A"] + t2["A"].transpose(1, 0, 2) * (1 - np.eye(3))[:, :, None]
+                f_t = t2["F"] + t2["F"].transpose(1, 0, 2, 3) * (1 - np.eye(3))[:, :, None, None]
+                zz = {"A": np.einsum("abd,ds->abs", a_t, ua.conj()), "Ap": np.einsum("ued,eb,ds->ubs", t2["Ap"], le_, ua.conj()), "B": np.einsum("qld,la,sd->qas", t2["B"], ll, vbh.conj()),
+                      "Bp": np.einsum("ucd,ca,sd->uas", t2["Bp"], ld, vbh.conj()), "F": np.einsum("abcl,lm->abcm", f_t, ll), "R": np.einsum("uvde,da,eb->uvab", t2["R"], ld, le_), "S": np.maximum(st, 1e-15),
+                      "qu": rot["yu"][0], "ur": rot["yu"][1], "dr": rot["yd"][1], "le": rot["ye"][0], "er": rot["ye"][1]}
+                with np.errstate(all="ignore"):
+                    p5, p6, each = ck.proton(zz)
+                mn = t2["MN"] + t2["MN"].T
+                yn = np.einsum("abc,ai,b->ic", t2["yn"], ll, hu)
+                qn, sn, bnh = ck.svd_mp(mn) if dr == 0 else np.linalg.svd(mn)
+                zero = sn < (1e-25 if dr == 0 else 1e-13)
+                kn = yn @ bnh.conj().T
+                ksv = np.linalg.svd(kn[:, zero], compute_uv=False) if zero.any() else np.zeros(1)
+                see = kn[:, ~zero] @ np.diag(1 / sn[~zero]) @ (yn @ qn.conj())[:, ~zero].T
+                nu = sorted((np.linalg.svd(see, compute_uv=False) * VH**2 / MS * 1e9).tolist())[-3:] if (~zero).any() else [0.0]
+                o["proton"] = {"p5": p5, "p6": p6, "by triplet": each, "even triplets GeV": (st * MS).tolist(), "QQQL direct": float(np.abs(zz["F"]).max()), "uude direct": float(np.abs(zz["R"]).max())}
+                o["neutrinos"] = {"N": int(len(sn)), "N without mass": int(zero.sum()), "lightest massive N GeV": float(sn[~zero].min(initial=1) * MS), "heaviest N GeV": float(sn.max() * MS), "Dirac eV": float(ksv[0] * VH * 1e9),
+                                  "seesaw eV": nu, "largest |L H_u N| entry": float(np.abs(t2["yn"]).max()), "exact svd": dr == 0}
+                need, nuv = 10 + p5 / 2, max(nu[-1], float(ksv[0] * VH * 1e9))
+                rk = lambda y: y[0] > 1e-12  # noqa: E731
+                o["need"] = need
+                o["checks"] = {"2": o["mu GeV"] <= 1e10, "3": o["top weight"] >= 0.9, "4": low("Q", "d", "octet") == 0, "5": low("e") == 0, "6": low("L", "W3") == 0, "7": fr["no string thresholds"][0] <= 0.5,
+                               "7 with thresholds": fr["with the thresholds of the content"][0] <= 0.5, "8": need <= 10, "9": p6 <= 0, "10": bool(rk(up) and up[1] <= 0.03 * up[2] and up[0] <= 1e-3 * up[2]),
+                               "11": bool(rk(dn) and 1e-3 <= dn[2] / up[2] <= 0.1), "12": bool(rk(lep) and 0.1 <= lep[2] / max(dn[2], 1e-30) <= 10), "13": bool(0.03 <= nuv <= 0.5)}
+                o["nu eV"], o["law"], o["draw"] = nuv, law, dr
+                per.append(o)
+                bt.guard()
+            say(zname, "law", law, "done")
+        res["zeros"][zname] = {"point": pname, "least mass counted": least, "summary": {law: summarise([p for p in per if p["law"] == law]) for law in ("A", "B")}, "draws": per}
+        say(zname, json.dumps(res["zeros"][zname]["summary"]))
+        (Path(out) / "r2_count.json").write_text(json.dumps(res, default=float))
+
+
+def summarise(per):
+    q3 = lambda zz: [float(f"{t:.3g}") for t in (np.nanmin(zz), np.nanmedian(zz), np.nanmax(zz))]  # noqa: E731
+    lg = lambda zz: np.log10(np.maximum(np.array(zz, float), 1e-300))  # noqa: E731
+    out = {"draws": len(per), "pass (of the draws)": {k: int(sum(p["checks"][k] for p in per)) for k in per[0]["checks"]}, "massless (max over the draws)": {k: max(p["massless"][k] for p in per) for k in per[0]["massless"]},
+           "ranks (min)": {k: min(p["ranks (singular values above 1e-12 of the largest)"][k] for p in per) for k in ("yu", "yd", "ye")}, "eaten e pairs": per[0]["eaten e pairs"], "vector GeV": per[0]["vector GeV"],
+           "min, median, max": {k: q3([p["ratios"][k] for p in per]) for k in per[0]["ratios"]} | {"mu GeV": q3([p["mu GeV"] for p in per]), "top weight": q3([p["top weight"] for p in per])}}
+    for k in ("Q", "d", "e", "L", "W3", "octet"):
+        out["min, median, max"][f"lightest {k} pair GeV"] = q3([min(p[k]) * MS for p in per])
+        out["min, median, max"][f"heaviest {k} pair GeV"] = q3([max(p[k]) * MS for p in per])
+    out["min, median, max"] |= {"forces, no string thresholds": q3([p["forces"]["no string thresholds"][0] for p in per]), "forces, with the thresholds": q3([p["forces"]["with the thresholds of the content"][0] for p in per]),
+                                "forces: x and log10 m_S of the best fit with thresholds (median)": [float(np.median([p["forces"]["with the thresholds of the content"][1] for p in per])), float(np.median(lg([p["forces"]["with the thresholds of the content"][2] for p in per])))],
+                                "forces, octet and W3 free, no thresholds (first draws)": q3([p["forces"]["no string thresholds, octet and W3 free"][0] for p in per if "no string thresholds, octet and W3 free" in p["forces"]]),
+                                "forces, octet and W3 free, with thresholds (first draws)": q3([p["forces"]["with the thresholds, octet and W3 free"][0] for p in per if "with the thresholds, octet and W3 free" in p["forces"]]),
+                                "log10 octet, W3 chosen with thresholds (first draw)": list(per[0]["forces"]["with the thresholds, octet and W3 free"][1:3]),
+                                "dimension 5: log10 m_S needed": q3([p["need"] for p in per]), "dimension 6: log10 rate over limit": q3([p["proton"]["p6"] for p in per]), "lightest even triplet GeV": q3([min(p["proton"]["even triplets GeV"]) for p in per]),
+                                "QQQL direct": q3([p["proton"]["QQQL direct"] for p in per]), "uude direct": q3([p["proton"]["uude direct"] for p in per]),
+                                "neutrino eV (larger of seesaw and Dirac)": q3([p["nu eV"] for p in per]), "Dirac eV": q3([p["neutrinos"]["Dirac eV"] for p in per]), "seesaw eV": q3([p["neutrinos"]["seesaw eV"][-1] for p in per]),
+                                "N without mass": q3([p["neutrinos"]["N without mass"] for p in per]), "lightest massive N GeV": q3([p["neutrinos"]["lightest massive N GeV"] for p in per]), "heaviest N GeV": q3([p["neutrinos"]["heaviest N GeV"] for p in per])}
+    out["N without mass, exact draw"] = [p["neutrinos"]["N without mass"] for p in per if p["neutrinos"]["exact svd"]]
+    return out
+
+
 if __name__ == "__main__":
-    {"ops": ops, "rules": rules, "terms": terms, "solve": solve}[sys.argv[1]](*sys.argv[2:])
+    {"ops": ops, "rules": rules, "oracle": oracle, "terms": terms, "solve": solve, "count": count}[sys.argv[1]](*sys.argv[2:])

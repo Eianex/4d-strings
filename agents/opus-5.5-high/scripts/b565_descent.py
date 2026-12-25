@@ -66,6 +66,7 @@ def measure(d, p, v, k=K, seed=100):
     return q, r
 
 
+FOCUS = None                                                             # first stage of a descent from a far point: only these terms (the old route went through the up mass first)
 CHOSEN = False                                                           # second column (owner, 25 December): the masses of the octet and the weak triplet are chosen by hand
 
 
@@ -73,8 +74,9 @@ def parts(q):
     """The terms of the joint cost of the criteria (section 4), each zero inside its window. With CHOSEN the miss of the forces is the one with the octet and W3 masses chosen."""
     lg = lambda x: float(np.log10(max(x, 1e-300)))  # noqa: E731
     up, ch, bt, tb, nu = lg(q["up/top"]), lg(q["charm/top"] / 0.03), lg(q["bottom/top"]), lg(q["tau/bottom"]), q["nu eV"]
-    return {"forces": 2 * max(0, q["forces, octet and W3 chosen" if CHOSEN else "forces"] - 0.5), "dim 5": 0.7 * max(0, q["dim 5"] - 10), "dim 6": 0.5 * max(0, q["dim 6"]), "up": max(0, -6 - up) + max(0, up + 3), "charm": 2 * max(0, ch),
+    out = {"forces": 2 * max(0, q["forces, octet and W3 chosen" if CHOSEN else "forces"] - 0.5), "dim 5": 0.7 * max(0, q["dim 5"] - 10), "dim 6": 0.5 * max(0, q["dim 6"]), "up": max(0, -6 - up) + max(0, up + 3), "charm": 2 * max(0, ch),
             "bottom": max(0, -3 - bt) + 2 * max(0, bt + 1), "tau": max(0, abs(tb) - 1), "nu": 0.5 * (max(0, lg(0.03 / max(nu, 1e-300))) + max(0, lg(nu / 0.5))), "mu": 0.6 * max(0, lg(q["mu GeV"]) - 10), "vev": 10 * max(0, q["vev"] - 0.5)}
+    return out if FOCUS is None else {a: out[a] for a in FOCUS}
 
 
 def cost(q):
@@ -152,6 +154,30 @@ def carry(path, cert, three, out, *highs):
                 else:
                     h.write(json.dumps({"tag": tag, "solved": False, "misfit": e, "draw": high, "start": name, "largest vev": float(np.abs(y).max())}) + "\n")
                     h.flush()
+
+
+def cross(path, points, tag, out, *highs):
+    """A certified point of one draw followed to other draws of the coefficients that are still random (same monomials), and certified there."""
+    r, v = load(points, tag)
+    d, m, p = setup(path, r["draw"])
+    c0, x0 = m.c.copy(), np.asarray(m.x).copy()
+    log = lambda s: print(s, flush=True)  # noqa: E731
+    with open(out, "a", encoding="utf8") as h:
+        for high in map(int, highs):
+            d, m, p = setup(path, high)
+            assert (np.asarray(m.x) == x0).all()
+            c1 = m.c.copy()
+            th.STORE.clear()
+            name = r["tag"].split(" | ")
+            tag2 = f"draw {high} | {name[1]} | carried from draw {r['draw']}: {name[-1]}"
+            print("  ", tag2, flush=True)
+            y, e, off = follow(m, v, c0, c1, log)
+            put(m, c1)
+            if e < 1e-8 and np.abs(y).max() < 0.7:
+                certify(d, m, p, y, tag2, h, {"draw": high, "start": r["start"], "from": r["tag"], "switched off": [str(d["keys"][i]) for i in off]})
+            else:
+                h.write(json.dumps({"tag": tag2, "solved": False, "misfit": e, "draw": high, "start": r["start"], "largest vev": float(np.abs(y).max())}) + "\n")
+                h.flush()
 
 
 def load(points, tag):
@@ -280,19 +306,14 @@ def descend(path, points, tag, seconds, out, chosen=""):
                                                               "cost by part": f[1], "history (seconds, cost)": hist[:: max(1, len(hist) // 60)], "one draw of the masses": {a: b for a, b in c.items() if a != "scores"}})
 
 
-def seek(path, points, tag, seconds, out, chosen=""):
-    """Gauss-Newton with damping on the sum of the squares of the same terms (a smooth merit: the plain sum has kinks where the gradient descent stops); a step is accepted if the
-    merit goes down under the same hard conditions. The cost reported and every pass or fail are those of the criteria."""
-    global CHOSEN
-    CHOSEN = bool(chosen)
-    r, v = load(points, tag)
-    d, m, p = setup(path, r["draw"])
-    rng, t1 = np.random.default_rng(41), time.time()
+def gauss_newton(d, m, p, v, seconds, rng, show=True, first=None):
+    """Gauss-Newton with damping on the sum of the squares of the terms of the cost (a smooth merit: the plain sum has kinks where the gradient descent stops); a step is accepted
+    if the merit goes down under the hard conditions: (point, numbers, terms, steps, accepted, why it stopped, history)."""
+    t1 = time.time()
     vec = lambda q: np.array(list(parts(q).values()))  # noqa: E731
     x, c = v, measure(d, p, v)[0]
-    pr, first = vec(c), c["massless"]
+    pr, first = vec(c), c["massless"] if first is None else first
     ok = lambda q: q["y_t"] >= 0.4 and q["top weight"] >= 0.9 and q["massless"] <= first and q["vev"] <= 0.6  # noqa: E731
-    print(r["tag"], "seek, octet and W3 chosen" if CHOSEN else "seek", "start: cost", round(cost(c)[0], 3), cost(c)[1], c["points"], flush=True)
     n = acc = fail = 0
     hist = [[0.0, cost(c)[0]]]
 
@@ -342,15 +363,73 @@ def seek(path, points, tag, seconds, out, chosen=""):
         fail = 0 if got else fail + 1
         f = cost(c)
         hist.append([round(time.time() - t1), f[0]])
-        print("   ", n, acc, f"{time.time() - t1:.0f} s cost {f[0]:.3f} merit {pr @ pr:.3f} step {how}", f[1], c["points"], {t: float(f"{c[t]:.3g}") for t in ("forces", "forces, octet and W3 chosen", "dim 5", "dim 6", "up/top", "charm/top", "bottom/top", "tau/bottom", "nu eV", "mu GeV", "vev")}, flush=True)
-        np.save(out + ".last.npy", x)
+        if show:
+            print("   ", n, acc, f"{time.time() - t1:.0f} s cost {f[0]:.3f} merit {pr @ pr:.3f} step {how}", f[1], c["points"], {t: float(f"{c[t]:.3g}") for t in ("forces", "forces, octet and W3 chosen", "dim 5", "dim 6", "up/top", "charm/top", "bottom/top", "tau/bottom", "nu eV", "mu GeV", "vev")}, flush=True)
     why = "every term zero" if pr @ pr == 0 else "four tries in a row without an accepted step" if fail >= 4 else "time"
+    return x, c, pr, n, acc, why, hist
+
+
+def seek(path, points, tag, seconds, out, chosen="", pre=0):
+    """One Gauss-Newton descent from a stored point, then its certificate. The cost reported and every pass or fail are those of the criteria.
+    PRE seconds first on the up and vev terms alone (from the far starts B and C the joint merit stalls at once; the old descent reached the region of A through the up mass)."""
+    global CHOSEN, FOCUS
+    CHOSEN = bool(chosen) and chosen != "-"
+    r, v = load(points, tag)
+    d, m, p = setup(path, r["draw"])
+    c = measure(d, p, v)[0]
+    print(r["tag"], "seek, octet and W3 chosen" if CHOSEN else "seek", "start: cost", round(cost(c)[0], 3), cost(c)[1], c["points"], flush=True)
+    if float(pre) > 0:
+        FOCUS = ("up", "vev")
+        v, cc, _, n0, a0, w0, _ = gauss_newton(d, m, p, v, float(pre), np.random.default_rng(40), True, c["massless"])
+        FOCUS = None
+        print("   first stage on the up mass alone: stopped by", w0, "| steps", n0, "accepted", a0, "| joint cost now", round(cost(cc)[0], 3), flush=True)
+    x, c, pr, n, acc, why, hist = gauss_newton(d, m, p, v, float(seconds) - float(pre), np.random.default_rng(41), True, c["massless"])
     print("   stopped by:", why, "| steps", n, "accepted", acc, flush=True)
     f = cost(c)
     with open(out, "a", encoding="utf8") as h:
         certify(d, m, p, x, r["tag"].split(" | ")[0] + " | " + r["tag"].split(" | ")[1] + (" | Gauss-Newton, octet and W3 chosen" if CHOSEN else " | Gauss-Newton"), h,
-                {"draw": r["draw"], "start": r["start"], "from": r["tag"], "steps": n, "accepted": acc, "stopped by": why, "octet and W3 masses chosen in the cost": CHOSEN, "seconds": round(time.time() - t1), "cost at the start": hist[0][1],
+                {"draw": r["draw"], "start": r["start"], "from": r["tag"], "steps": n, "accepted": acc, "stopped by": why, "octet and W3 masses chosen in the cost": CHOSEN, "seconds": hist[-1][0], "first stage on the up mass, seconds": float(pre), "cost at the start": hist[0][1],
                  "cost at the end, first draw of masses": f[0], "cost by part": f[1], "history (seconds, cost)": hist[:: max(1, len(hist) // 60)], "one draw of the masses": {a: b for a, b in c.items() if a != "scores"}})
+
+
+def hop(path, points, tag, seconds, out, chosen=""):
+    """Kicks along the flat set from the best point so far, each followed by a short Gauss-Newton descent; a kick is kept if the merit ends lower. Then the certificate."""
+    global CHOSEN
+    CHOSEN = bool(chosen)
+    r, v = load(points, tag)
+    d, m, p = setup(path, r["draw"])
+    rng, t1 = np.random.default_rng(51), time.time()
+    best, c = v, measure(d, p, v)[0]
+    pr, first = np.array(list(parts(c).values())), c["massless"]
+    print(r["tag"], "hop, octet and W3 chosen" if CHOSEN else "hop", "start: cost", round(cost(c)[0], 3), cost(c)[1], c["points"], flush=True)
+    tried = kept = 0
+    while time.time() - t1 < float(seconds) and pr @ pr > 0:
+        tried += 1
+        base, on = moduli(m, best)
+        k, e = len(on), base.T @ rng.normal(size=len(base))
+        size = 10 ** rng.uniform(-1.3, -0.4)
+        e = size * e / np.abs(e).max()
+        y = best.copy()
+        y[on] = y[on] * np.exp(e[:k] + 1j * e[k:])
+        y, mis, _, _ = so.solve(m, y, K, 15)
+        if mis > 1e-9 or (y != 0).sum() != (best != 0).sum() or np.abs(y).max() > 0.6:
+            print("    kick", tried, f"size {size:.2f}: no zero there", flush=True)
+            continue
+        q = measure(d, p, y)[0]
+        if q["y_t"] < 0.4 or q["top weight"] < 0.9 or q["massless"] > first:
+            print("    kick", tried, f"size {size:.2f}: top or a pair mass lost", flush=True)
+            continue
+        x, cx, px, n, acc, why, _ = gauss_newton(d, m, p, y, min(150, float(seconds) - (time.time() - t1)), rng, False, first)
+        good = px @ px < pr @ pr
+        if good:
+            best, c, pr, kept = x, cx, px, kept + 1
+        print("    kick", tried, f"size {size:.2f}: {time.time() - t1:.0f} s, after {n} steps cost {cost(cx)[0]:.3f} merit {px @ px:.3f}", "KEPT" if good else "not kept", cost(cx)[1], cx["points"],
+              {t: float(f"{cx[t]:.3g}") for t in ("forces", "forces, octet and W3 chosen", "dim 6", "up/top", "charm/top", "bottom/top", "mu GeV", "vev")}, flush=True)
+    f = cost(c)
+    with open(out, "a", encoding="utf8") as h:
+        certify(d, m, p, best, r["tag"].split(" | ")[0] + " | " + r["tag"].split(" | ")[1] + (" | kicks and Gauss-Newton, octet and W3 chosen" if CHOSEN else " | kicks and Gauss-Newton"), h,
+                {"draw": r["draw"], "start": r["start"], "from": r["tag"], "kicks": tried, "kept": kept, "octet and W3 masses chosen in the cost": CHOSEN, "seconds": round(time.time() - t1), "cost at the end, first draw of masses": f[0], "cost by part": f[1],
+                 "one draw of the masses": {a: b for a, b in c.items() if a != "scores"}})
 
 
 def store(path, points, high, out, tag=""):
@@ -402,4 +481,4 @@ def table(path, points, tag, out):
 
 
 if __name__ == "__main__":
-    {"carry": carry, "jac": jac, "descend": descend, "seek": seek, "store": store, "table": table}[sys.argv[1]](*sys.argv[2:])
+    {"carry": carry, "jac": jac, "descend": descend, "seek": seek, "hop": hop, "cross": cross, "store": store, "table": table}[sys.argv[1]](*sys.argv[2:])

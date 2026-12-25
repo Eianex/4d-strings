@@ -461,6 +461,7 @@ def numbers(ten, par, top_h, least):
                      "9 top": bool(up[2] * out["top weight"] ** 0.5 >= 0.4 and up[2] >= 0.4), "10 up": bool(up[2] > 0 and up[1] <= 0.03 * up[2] and 1e-7 * up[2] <= up[0] <= 1e-3 * up[2]),
                      "11 bottom/top": bool(1e-3 <= bt_ <= 0.96), "12 tau/bottom": bool(dn[2] > 0 and 0.1 <= lep[2] / dn[2] <= 10)}
     z = lambda a, b: a / b if b > 0 else float("nan")  # noqa: E731
+    out["_vec"] = {"Q": (qc, lq), "d": (dc, ld), "e": (ec, le), "L": (lc, ll), "u": ucol, "hu": hu, "hd": hd, "even d": blocks(par, "Md")[1 - fam["d"]], "yu": yu, "yd": yd, "ye": ye}
     out["ratios"] = {"y_t": up[2], "charm/top": z(up[1], up[2]), "up/top": z(up[0], up[2]), "bottom/top": z(dn[2], up[2]), "strange/bottom": z(dn[1], dn[2]), "down/bottom": z(dn[0], dn[2]), "tau/bottom": z(lep[2], dn[2]),
                      "mu/tau": z(lep[1], lep[2]), "e/tau": z(lep[0], lep[2])}
     return out
@@ -540,6 +541,7 @@ def masses(cert_path, out, draws=200, total=7, tag="masses"):
                         o = numbers(ten, par, h, least)
                         if best is None or o["top weight"] > best["top weight"]:
                             best = o
+                    best.pop("_vec", None)
                     per.append({"variant": variant, "law": law, "draw": dr, **best})
                 bt.guard()
                 say(name, variant, law, "done")

@@ -1,6 +1,7 @@
 # 551D40AD725A, character 39: a second, independent code for the point of 551d-chosen
 
-Task `551d-second`, `opus-5.5-high`, 25 December 2026. Proposed IDs R7710 to R7718 (proposals only; R7719 unused).
+Task `551d-second`, `opus-5.5-high`, 25 December 2026. Proposed IDs R7710 to R7718 (proposals only); the second part,
+forces, proton and neutrinos (R7719, R7740 to R7745), is the addendum further down and replaces every "not computed" of this first part.
 The criteria at the end were pushed before any computation (346619bc) and are unchanged.
 Code: `scripts/s551d_second.py` on top of my `scripts/b565_second_terms.py` and `b565_second_eval.py` (nothing of the
 first code is imported). Results: `data/s551d_second_*.json`. Peak memory 92 MB of private bytes; one process at a time.
@@ -317,6 +318,213 @@ coefficients of degree 5 or more are random in both codes; 200 MB of private byt
 
 Proposed IDs R7719 and R7740 to R7745. First code: `origin/opus-5.5-high/551d-chosen` @ 4dedf6a1 (fetched again, no newer
 head). Same point, same rules: a check, no search. This section holds the criteria; they are pushed before computing.
+
+## Result of the addendum in plain words
+
+**All five checks now have a second code, and each comes out on the same side as in the first code: forces pass
+with chosen masses, proton dimension 5 passes, dimension 6 passes in about half of the draws, neutrinos fail. The
+count for the whole list is 11 of 13 in 34 % of my draws with their law (theirs 39.5 %), and 20 % with the wider
+law, with 5 chosen numbers.** Three things are new:
+
+1. **The neutrino numbers of the first code change with the complete rules.** 60 N N terms and 44 L H_u N terms that
+   rule I drops are on at the point. Their "three N without mass" are two exactly massless N and one light N that
+   their double-precision threshold (1.4e5 GeV) cannot tell from zero: 1 MeV with their rules, 23 GeV with the
+   complete ones. The failure itself stands in both: one Dirac neutrino of about 280 eV in every draw.
+2. **Two chosen masses are enough for the forces, also at the m_S that the proton asks for** (theirs: three, with
+   the Q pair lowered by five decades). The price is a weak triplet at 2 to 10 TeV, twelve decades below its
+   computed mass. The windows are about one decade wide in each chosen mass: no fine tuning.
+3. **Their forces use no string thresholds at all**, so "thresholds of the content" does not apply yet. Putting in
+   the thresholds of the two other contents moves the miss by 0.1 at most.
+
+Nothing here sets the point aside beyond what was known: the neutrino failure is of the point at this order (the
+two massless N get masses from terms with six vevs), not of the content. *Numerical; rates from the formulas stated
+by the first code, separately coded; one author.*
+
+## Their number, my number (addendum)
+
+Best point, W cut at degree 7, complete rules, 200 draws per law (A: moduli 0.5 to 1.5; B: 1/3 to 3), seeds 7740
+onward. Quantiles are 5 %, median, 95 %. Their numbers: `chosen_551d_count_best.json` (200 draws, law A).
+
+### A1. Forces (checks 4 and 5)
+
+| quantity | theirs | mine, law A | mine, law B | agree? |
+|---|---|---|---|---|
+| their first draw, masses as computed: least miss in 1/alpha | 1.54 | 1.46 (x = 7.9, m_S = 2.5e3 GeV) | | yes (0.08) |
+| their first draw, their three chosen masses, at their x = 11.2 and m_S = 2.5e11 GeV | 0.444 | 0.348 (Y, weak, colour: +0.35, -0.07, -0.04); 0.19 with x free | | yes (0.10) |
+| the same with my running at one loop only | - | 0.52 | | two loops matter by 0.3 |
+| masses as computed, over the draws | 1.43 - 1.56 - 1.71 | 1.34 - 1.46 - 1.57 | 1.26 - 1.53 - 1.78 | yes |
+| octet and W3 chosen, over the draws | 0.11 - 0.196 - 0.29 (decade grid) | 0.02 - 0.04 - 0.06 (quarter-decade grid) | 0.01 - 0.04 - 0.06 | yes, same side; passes in 200 of 200 |
+| the chosen masses, log10 GeV | - | octet 8.5 - 10.2 - 11.0; W3 3.25 - 5.5 - 8.5; m_S 8.6 - 10.2 - 11.4 | similar | - |
+| two chosen masses with m_S at least what dimension 5 asks | "three masses in 7 of 8 draws" | two are enough in 7 of 7 tried (miss 0.03 to 0.13): octet 2e8 to 3e9 GeV, W3 1 to 10 TeV, m_S 1e11 to 6e11 | | **differs** (finer grid; W3 at the 1 TeV edge) |
+| with the string thresholds of content 28 / of B8CDD4279DA2 put in | none used | as computed 1.50 / 1.36; three chosen 0.15 / 0.26; two chosen 0.05 / 0.12 | | no change of side |
+
+**Their three chosen masses**, found in `chosen masses, first draws` of the stored count: Q pair 10^11.4 GeV
+(computed 10^16.76), W3 10^13.14 (computed 10^15.88), octet 10^12.65 (computed 10^15.62), with x = 11.2 and
+m_S = 2.5e11 GeV. **Width of the window** (miss below 0.5, the other chosen numbers fixed; in brackets with x free):
+
+| chosen number | window, log10 GeV | width |
+|---|---|---|
+| Q pair | 10.96 to 12.00 (10.70 to 12.44) | 1.0 decade (1.7) |
+| W3 | 12.70 to 14.04 (12.56 to 14.44) | 1.3 decades (1.9) |
+| octet | 12.34 to 13.22 (12.24 to 13.48) | 0.9 decade (1.2) |
+| m_S, x free | 11.0 to 11.8 | 0.8 decade |
+| x = 1/alpha_st | 11.2 to 11.4 | 0.2 of 11 |
+| two-number reading: octet | 8.10 to 9.44 (7.82 to 9.84) | 1.3 decades (2.0) |
+| two-number reading: W3 | 3.00 to 4.28 (3.00 to 4.88), lower end is the 1 TeV floor | 1.3 decades (1.9) |
+
+So the experimental values of the three couplings come out inside their window of 0.5 in 1/alpha, and no chosen
+mass has to be set finer than a factor 8. What ranks the result lower is the distance of the chosen masses from the
+computed ones: 3 to 5 decades (their three) or 6 and 12 decades (the two), which no coefficient of size one gives.
+Status: **reproduced**.
+
+### A2. Proton (checks 6 and 7)
+
+| operator | first order (vevs) | terms to total degree 7 | at the point, light states | rule-I terms missing (to degree 7; 8) |
+|---|---|---|---|---|
+| dimension 4: u d d, Q d L, L L e, L H_u | none | 0 of 613 odd-parity entries have a term with 0 to 4 vevs | exactly zero | - |
+| Q Q Q L direct | 4 vevs (total degree 8) | 0; 33 at degree 8 | 0 at consistent order; 7e-4 with degree 8 | none |
+| u u d e direct | 0 vevs: 2 exact quartic terms, u (36,0) u (98,0) d (55,0) e (8,0) | 2 + 4 | 0 at consistent order (no overlap with the light d, e); 3e-3 with degree 8 | none; 12 at degrees 9, 10 |
+| Q Q D (A) | 0 vevs (1 cubic, exact) | 21 | on | none |
+| u e D (A') | 0 vevs (4 cubic) | 75 | on | 2; 16, all zero at the point |
+| Q L d' (B) | 0 vevs (2 cubic) | 61 | on | 4; 12, all zero at the point |
+| u d d' (B') | 0 vevs (3 cubic) | 99 | on | 0; 6, all zero at the point |
+
+The six even triplets (first draw, GeV): 1.6e11, 6.2e13, 1.1e14, 1.7e15, 2.4e16, 2.7e17. Largest coupling of each to
+the light states (median; A, A', B, B'): lightest (4e-4, 0.89, 4e-3, 1e-4); second (0.06, 0.06, 0.18, 0.18); third
+(0.79, 0.79, 0.03, 0.03); fourth (0.16, 1e-3, 0.77, 0.77); fifth (3e-3, 3e-4, 2e-3, 0.03); heaviest (0.40, 6e-4,
+4e-3, 4e-3). Dimension 6, log10 of rate over limit by triplet (median): -2.6, -0.1, -4.5, -4.9, -19, -22: the second
+triplet, at 6e13 GeV, decides.
+
+| quantity | theirs | mine, law A | mine, law B | agree? |
+|---|---|---|---|---|
+| log10 m_S needed by dimension 5 | 10.5 - 10.9 - 11.1 | 11.0 - 11.2 - 11.5 (wino dressing and direct only) | 10.9 - 11.4 - 11.8 | yes (0.3) |
+| check 6 passes (needed m_S at most 1e12) | 1.00 | 1.00 | 0.99 | yes |
+| dimension 6, log10 rate over limit | -2.2 - -0.39 - +1.4 | -1.9 - -0.06 - +1.7 | -2.8 - +0.38 - +4.0 | yes (0.3) |
+| check 7 passes | 0.635 | 0.51 | 0.46 | yes (0.125, inside 0.15) |
+| Q Q Q L and u u d e direct at the point | 0, 0 | 0, 0 | 0, 0 | yes |
+
+**No missing rule-I term feeds the proton operators at this point**: the 6 (34 with degree 8) dropped triplet
+couplings all need a field that is off. Trend only, at the same point with the terms of total degree 8: the direct
+operators switch on and check 7 falls to 0.41 (law A). Status: **check 6 reproduced with the wino part only; check 7
+reproduced**. Check 7 is not stable: the rate spreads over 3.6 decades with law A and 6.8 with law B.
+
+### A3. Neutrinos (check 13)
+
+N = 66 odd neutral states; the six odd hidden root vectors eat six (rank 6), 60 remain. Exact singular values (40
+digits) in 20 draws per law; the other draws use their double-precision threshold.
+
+| quantity | theirs | mine, their selection (rule I) | mine, complete rules | agree? |
+|---|---|---|---|---|
+| N without mass, masses to 5 vevs | 3 | 3 by their threshold; exactly: **2**, and a third at 4e-5 to 0.02 GeV (median 1.4 MeV) | exactly 2, and a third at 2 to 900 GeV (median 23 GeV) | yes by their threshold; **the third is not massless** |
+| lightest of the other N, GeV | 3.6e9 - 2.2e10 - 6.0e10 | 1.3e9 - 1.1e10 - 3.0e10 | the same | yes |
+| Dirac mass, eV | 165 - 310 - 466 | 160 - 307 - 433 | exactly massless N only: 159 - 279 - 431 (law B: 107 - 265 - 816); second one below 1e-11 | yes |
+| the same with their threshold | - | - | 13 000 - 45 000 - 98 000 (the 23 GeV N counted as massless) | their number would change by a factor 150 |
+| seesaw nu_3, eV | 2.7e-4 - 1.4e-3 - 7e-3 | 3.6e-4 - 1.4e-3 - 4.4e-3 | exact: 1.8e-3 - 0.043 - 1.6 (law B: 5e-3 - 0.33 - 42) | yes with their rules; **no with the complete ones** |
+| check 13 passes | 0.00 | 0.00 | 0.00 | yes: fails |
+
+- **Which kind.** At consistent order the spectrum is: one Dirac neutrino at 100 to 900 eV (the light L that couples
+  to an exactly massless N with a Yukawa of 2e-9), and Majorana masses for the rest from the seesaw. The 280 eV state
+  is above the measured bound in all 40 exact draws.
+- **Can the unknown coefficients repair it?** Not at this order. The two massless N are exact (no N N term gives them
+  a mass to 5 vevs, in either selection), and the Dirac mass moves by a factor 3 (law A) to 8 (law B) over the draws,
+  against the factor 600 needed. It would take a cancellation chosen by hand, or another point.
+- **Next order, as a trend** (terms with 6 vevs at the same point, which is not a zero at degree 8): both massless N
+  get a Majorana mass, 0.1 to 60 TeV and 6e5 to 8e6 GeV; there is no Dirac neutrino left; three light Majorana
+  neutrinos with the heaviest at 3e-4 - 1.3e-3 - 6e-3 eV (largest of 40 draws 9e-3 eV). That is 3 to 100 times below
+  the 0.03 eV of the window, and the second is 3e-5 eV, so the measured ratio of the splittings (0.17) does not
+  come out either. Closer than at order 7, still a failure.
+- With the complete rules the seesaw part alone would fall into 0.03 to 0.5 eV in 25 % (law A) to 35 % (law B) of the
+  draws; the Dirac state spoils it.
+
+Status: **reproduced as a failure; their mechanism ("three massless N") is corrected to two**.
+
+### A4. The 13 checks with two codes
+
+| no. | check | theirs | mine, law A | mine, law B | status | codes |
+|---|---|---|---|---|---|---|
+| 1 | group, three net families | structural | yes | | reproduced | two |
+| 2 | integer charges | structural | yes | | reproduced | two |
+| 3 | mu at most m_S (m_S per draw from dimension 5) | 0.935 | 1.00 | 0.97 | reproduced | two |
+| 4, 5 | forces within 0.5, octet and W3 chosen | 1.00 | 1.00 | 1.00 | reproduced | two |
+| 6 | proton, dimension 5 | 1.00 | 1.00 | 0.99 | reproduced | two (second: wino and direct only) |
+| 7 | proton, dimension 6 | 0.635 | 0.51 | 0.46 | reproduced | two |
+| 8 | extra pairs massive | 1.00 | 1.00 | 1.00 | reproduced | two |
+| 9 | top | 1.00 | 1.00 | 1.00 | reproduced | two |
+| 10 | up hierarchy | 0.915 | 0.915 | 0.73 | reproduced with law A | two |
+| 11 | bottom/top | 1.00 | 1.00 | 1.00 | reproduced | two |
+| 12 | tau/bottom | 0.685 | 0.69 | 0.60 | reproduced | two |
+| 13 | neutrinos | 0.00 | 0.00 | 0.00 | reproduced as a failure | two |
+
+**N chosen against M reproduced: 5 chosen against 11 of the 13, in 34 % of the draws with law A (67 of 200; theirs
+39.5 %, 79 of 200) and in 20 % with law B (39 of 200).** Twelve of 13 never. In the median draw 10 of 13 (theirs 10).
+The five chosen numbers: string coupling (x = 11.3 to 11.75), m_S (1e11 to 6e11 GeV), the electroweak adjustment, the
+octet mass (2e8 to 3e9 GeV) and the W3 mass (1 to 10 TeV). Their stricter reading has 6 (Q pair, W3, octet at
+1e11 to 1e13 GeV); with the 22 flat directions of their descent it is 27 or 28 (not recounted by me). Every line now
+has two codes; the limits of the second one are the wino-only dressing in check 6 and the formulas and hadronic
+numbers taken from the first.
+
+**Thresholds that fail, in both codes:** neutrinos, always. Dimension 6 in half of the draws. Outside the 13: muon,
+electron and down masses (rank of the Yukawas at this order).
+
+### A5. The law of the draws
+
+The header of the first code states it: moduli 0.5 to 1.5 (law A), not the 1/3 to 3 (law B) written in the criteria
+of their report. With every one of the ten non-structural items computed by my code, the share of draws with nine
+of them passing is **0.335 with law A and 0.195 with law B** (200 draws each; standard error 0.03). Theirs is 0.395
+with law A; the difference to mine, 0.06, is inside the 0.10 fixed beforehand and comes from check 7 (0.51 against
+0.635). Law B lowers checks 10 (0.92 to 0.73), 12 (0.69 to 0.60), 7 (0.51 to 0.46) and 3 (1.00 to 0.97): the three
+ratios that sit on the edge of their windows, and the proton rate, whose spread doubles. The estimate of the first
+part for law B ("about 24 %") is replaced by the computed 20 %. Which law is right is not a matter of taste alone:
+coefficients of degree 5 and more are unknown, and their sizes could be computed (as was done for degrees 3 and 4).
+
+## Status of each statement (addendum)
+
+| ID (proposal) | statement | status |
+|---|---|---|
+| R7719 | The forces of the best point with chosen masses are reproduced by an own two-loop running (0.35 against 0.44 for their three masses; pass in 200 of 200 draws with octet and W3 chosen); windows about one decade wide per chosen mass; no string thresholds are used by either code | numerical, second code |
+| R7740 | Two chosen masses (octet 2e8 to 3e9 GeV, W3 1 to 10 TeV) suffice for the forces also with m_S at the value that dimension 5 asks (7 of 7 draws tried) | numerical |
+| R7741 | Proton operators at the best point with the complete rules: no dimension 4 (exact by parity, checked to 4 vevs); QQQL from 4 vevs, uude quartic present with zero overlap on the light states; no rule-I term feeds them at the point | numerical |
+| R7742 | Proton rates reproduced: m_S needed by dimension 5 1e11.2 GeV (wino and direct; theirs 1e10.9), dimension 6 passes in 0.51 of the draws (theirs 0.635), decided by the triplet at 6e13 GeV | numerical, statistical; formulas of the first code |
+| R7743 | Neutrinos at consistent order: two N exactly massless and a third at MeV (rule I) or 23 GeV (complete rules), not three massless; one Dirac neutrino of 160 to 430 eV in every draw; rule I drops 60 N N and 44 L H_u N terms that are on at the point | numerical, 40 digits in 40 draws |
+| R7744 | With terms of 6 vevs at the same point every N is massive and the heaviest light neutrino is 3e-4 to 9e-3 eV: no draw reaches 0.03 eV | numerical, trend only (not a zero at degree 8) |
+| R7745 | Whole list with two codes: 5 chosen against 11 of 13 in 34 % of draws (moduli 0.5 to 1.5) and 20 % (1/3 to 3); the first code's 39.5 % is reproduced within 0.06 | numerical, 200 draws per law |
+
+## What is not shown (addendum)
+
+- String thresholds of 551D40AD725A: not computed by anyone. The sensitivity test uses those of two other contents.
+- The higgsino dressing of dimension 5 (it enters check 6 in the first code): not rewritten. My m_S needed is 0.3
+  above theirs without it, so it is not the larger part, but that is not a proof.
+- Anomalous dimensions, hadronic matrix elements, limits and the CKM numbers are those in the header of the first
+  code; the electron and muon directions are arbitrary where their masses vanish, so the split between the e and mu
+  channels is not meaningful (the worst channel is used).
+- Coefficients are random per monomial; relations between entries of one hidden invariant are not imposed. The exact
+  zero of the two N masses was found numerically at 40 digits, not proved from the selection rules.
+- The complement of the eaten N is the hermitian one; theirs is the bilinear one. Ranks are equal, masses differ a little.
+- Everything "with degree 8" is evaluated at a point that is not a zero at degree 8.
+- Kinetic terms canonical; the light weak triplet at 1 to 10 TeV was not tested against collider bounds beyond the
+  1 TeV floor of the criteria.
+
+## How to check the addendum from outside
+
+```
+export OPENBLAS_NUM_THREADS=1; cd agents/opus-5.5-high/scripts; B=../data/chosen_551d_cert_degree7_best.json.gz
+# after the commands of the first part (out/ must hold w_terms.npz and tensor_terms.json.gz):
+python s551d_checks.py forces out            # 1 min: the running, their chosen masses, the windows
+python s551d_checks.py terms $B out          # 30 s: proton and neutrino terms, dimension 4
+python s551d_checks.py count $B out 200      # 25 min: every item per draw, both laws
+python s551d_checks.py count $B out 20 1     # 40 min: the N sector in 40 digits, both laws
+```
+
+Results: `data/s551d_second_check_*.json`. Checks run: these commands and `ruff check` on the two scripts
+(passes). No pytest, no Lean. Peak memory 107 MB.
+
+## Exact next step (addendum)
+
+1. First code: with the projection on the whole hidden group, redo the N N and L H_u N tables and take the zero
+   threshold of the N masses relative, in extended precision; the neutrino numbers of 551d-chosen change.
+2. Compute the string thresholds of 551D40AD725A and the Majorana masses of the two massless N at 6 and 7 vevs at
+   a point that is a zero at that degree.
+3. In the descent, add the Dirac neutrino mass to the cost with the corrected N count: the failure is one state.
 
 ## Criteria of the addendum, fixed before computing
 

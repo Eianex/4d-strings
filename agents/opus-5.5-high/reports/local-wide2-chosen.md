@@ -1,8 +1,172 @@
 # Los contenidos locales con la regla del propietario: ceros de verdad primero, números elegidos después
 
-`opus-5.5-high`, tarea wide2-chosen, 2026-12-25. IDs R7726 a R7739, solo propuestas. Un solo código. Base: `local-allorders-scan` @ 100701df.
+`opus-5.5-high`, tarea wide2-chosen, 2026-12-25. IDs R7726 a R7733 usados, solo propuestas (R7734 a R7739 libres). Un solo código; nadie más lo ha comprobado. Base: `local-allorders-scan` @ 100701df. El criterio, subido antes de calcular (7e3c4e9e), está al final sin cambios.
 
-**Estado de este archivo: solo el criterio. Está escrito y subido antes de calcular. Los resultados irán encima de él y el criterio no se moverá.**
+# Resultado
+
+**Los cinco contenidos calculados tienen ceros de F = D = 0 con W a grado 8, sin pedir a W las masas de los pares. Ninguno reproduce todo lo medido: el mejor punto llega a 9 de 13, con 9 masas de pares elegidas. Cuatro contenidos no se calcularon.**
+
+Lo que salió distinto de lo esperado, primero:
+
+1. **La mayoría de los ceros no tiene el grupo del Modelo Estándar.** Dejan sin romper vectores con hipercarga (un grupo gauge mayor) o un U(1) que actúa sobre los quarks y leptones. Eso es experimento (E), no gusto. Con exactamente el grupo del Modelo Estándar quedan 5 de 15 ceros guardados en E62FC0CF2572, 7 de 51 en F73D172E8E3C y 2 de 64 en 0EF54B38C4FD. El punto con mejor materia de toda la búsqueda (0EF54B38C4FD, carácter 36: rangos 3, 3, 3, μ = 0, solo dos pares sin masa) es uno de los que fallan aquí.
+2. **0D0A9B9832EE no tiene ningún cero certificado con el grupo correcto.** 36 de sus 41 candidatos tienen el grupo del Modelo Estándar, pero el refinado a 90 cifras converge despacio: llegan a V entre 1e-51 y 1e-53 con cada ecuación en 1e-25 de sus términos, no en 1e-30. Por el criterio no son ceros certificados. Su tabla va marcada así.
+3. **Los tres ceros certificados probados no siguen iguales a grado 9.** Hay un cero de grado 9 en el mismo soporte, pero a distancia 0,24 (E62FC0CF2572), 0,50 (F73D172E8E3C) y 1,1 (0EF54B38C4FD), con menos vevs y otra materia. Las cifras de abajo son de W cortado a grado 8.
+4. **34D17760649D da 8 de 13 sin ninguna Yukawa.** Sus ceros existen en los 4 sorteos, pero hasta 5 vevs no hay ninguna entrada de Yukawa encendida y quedan 14 pares sin masa. Pasa el protón y las fuerzas porque casi nada se acopla.
+5. **Cuatro contenidos sin calcular:** E7640B694C90, FB6C0481D80E, E16B8B00F3E2 y el contenido 10. Quedan abiertos; no hay ningún dato suyo aquí.
+
+## Tabla de clasificación
+
+Mejor cero con el grupo del Modelo Estándar de cada contenido. M = cosas reproducidas de 13 en 4 sorteos de los coeficientes de materia (los neutrinos no se calcularon, así que el máximo es 12). N = masas de pares elegidas + μ ajustado + 3 comunes (acoplo de la cuerda, m_S, ajuste electrodébil). Las direcciones planas van aparte.
+
+| Puesto | Contenido, carácter | Cero | Vevs, mayor | M de 13 | N | Direcciones planas | Fallan |
+|---|---|---|---|---|---|---|---|
+| 1 | 0EF54B38C4FD, 16 | certificado, V 8e-125 | 47; 0,71 | 9, 9, 9, 8 | 9 + 0 + 3 = 12 | 42 | protón por tripletes, rango up, bottom/top; tau/bottom en 2 de 4 |
+| 2 | 34D17760649D, 43 | certificado, V 1e-124 | 52; 0,29 | 8, 8, 8, 8 | 14 + 0 + 3 = 17 | 52 | top, rango up, bottom/top, tau/bottom (ninguna Yukawa) |
+| 3 | 0D0A9B9832EE, 41 | **no certificado**, V 1e-51 | 32; 0,29 | 8, 7, 8, 7 | 3 + 1 + 3 = 7 | 20 | fuerzas (error 6), rango up, bottom/top; tau/bottom en 2 de 4 |
+| 4 | E62FC0CF2572, 24 (clase de 50) | certificado, V 4e-139 | 35; 0,79 | 7, 8, 6, 6 | 5 + 1 + 3 = 9 | 16 | fuerzas (error 9), protón por tripletes, tau/bottom; top en 3 de 4 |
+| 5 | F73D172E8E3C, 76 | certificado, V 4e-128 | 37; 0,63 | 7, 6, 7, 7 | 5 + 0 + 3 = 8 | 18 | fuerzas (error 3), protón por tripletes, rango up, bottom/top |
+| sin puesto | E7640B694C90, FB6C0481D80E, E16B8B00F3E2, 10 | no calculado | | | | | |
+
+Para comparar, de `chosen-review` y `551d-chosen` (no recalculado aquí): 551D40AD725A 11 de 13 con 6 elegidos en el 40 % de los sorteos, a grado 7; B565D9970A05 5 de 12 con 40 módulos elegidos en el segundo código. Mis puntos quedan por debajo del primero y cerca del segundo. Las cuentas no son idénticas: aquí el protón es una cota superior y los neutrinos no se calculan.
+
+**Nada se aparta.** Cada fallo de la tabla es (E) en ese punto, no en el contenido: otro cero del mismo contenido puede no tenerlo. El único (M) abierto es el de 0D0A9B9832EE.
+
+## Qué contenido merece la semana siguiente
+
+**0EF54B38C4FD.** Tiene el punto con más cosas reproducidas, es el único donde las fuerzas cuadran, y tiene además el punto de mejor materia (carácter 36). Lo que falta es un cero que junte las dos cosas: la materia del carácter 36 con los vectores con hipercarga rotos. Es una búsqueda concreta y barata (minutos por carácter), no un problema nuevo.
+
+Segundo, 0D0A9B9832EE: casi todos sus candidatos tienen el grupo correcto, piden solo 3 masas elegidas y no tienen ningún acoplo de tripletes que rompa el protón. Pero antes hay que decidir si son ceros de verdad.
+
+# 1. Ceros (M)
+
+W a grado 8, coeficientes sorteados de orden uno en unidades de la cuerda, término de Fayet-Iliopoulos Tr q / (48 π²). **Ningún coeficiente exacto usado.** Todo *numerical*.
+
+| Contenido | Caracteres con cero / calculados | Sorteos de W con cero en el carácter de la tabla | Ceros guardados | Con el grupo del Modelo Estándar |
+|---|---|---|---|---|
+| E62FC0CF2572 | 2 de 3 (clase de 58: 1 de 4 sorteos; clase de 54: 0 de 4; clase de 50: 3 de 4) | 3 de 4 | 15 | 5 |
+| F73D172E8E3C | 11 de 19 (cinco caracteres perdidos, ver límites) | 2 de 2 | 51 | 7 |
+| 0EF54B38C4FD | 12 de 18 | 2 de 2 (grupo correcto en 1 de 2) | 64 | 2 |
+| 0D0A9B9832EE | 1 de 2 (carácter 16: ninguno en 4 sorteos) | 4 de 4, sin certificar | 41 | 36 |
+| 34D17760649D | 2 de 2 (68 campos cada uno; otros 130 caracteres sin mirar) | 2 de 2 | 48 | la mayoría |
+
+- **Certificado:** V entre 1e-121 y 1e-146 con 90 cifras, cada ecuación F y D por debajo de 1e-60 de la suma de los módulos de sus términos. El refinado es cuadrático en 5 a 8 pasos.
+- **Tamaño de los vevs:** el mayor |x| está entre 0,29 y 0,79 en los puntos de la tabla. Hay ceros con vevs de 1 a 3; no se usaron.
+- **Serie por grados** (suma de módulos de los términos de F, grados 3 a 8):
+
+| Punto | 3 | 4 | 5 | 6 | 7 | 8 | Juicio |
+|---|---|---|---|---|---|---|---|
+| 0EF54B38C4FD, 16 | 0,009 | 1,0 | 3e-4 | 0,006 | 3e-4 | 0,034 | bajo control (grado 8 en 0,03 del dominante) |
+| 34D17760649D, 43 | 0,008 | 5e-9 | 7e-4 | 2e-11 | 5e-6 | 4e-9 | bajo control |
+| 0D0A9B9832EE, 41 | 0,014 | 2e-4 | 0 | 3e-4 | 3e-6 | 0 | bajo control |
+| E62FC0CF2572, 24 | 0,086 | 0,094 | 0,035 | 0,007 | 3e-5 | 0,033 | **dudosa** (grado 8 en 0,35 del dominante) |
+| F73D172E8E3C, 76 | 0,13 | 0,003 | 0,027 | 0,13 | 6e-4 | 0,013 | en el límite (0,10) |
+
+  La normalización de los coeficientes es un supuesto.
+- **El flujo de D = 0 hasta su límite.** En F73D172E8E3C, y en los demás, el flujo apaga vevs y el punto límite es un cero con menos campos. El conjunto de 30 vevs de la adenda de `allorders-scan` no se usó como punto de partida: aquí no se fija ningún soporte.
+- **Continuación a grado 9** (términos del soporte y lineales en un campo de fuera):
+
+| Punto | V del cero viejo con W de grado 9 | Cero nuevo | Distancia | Vevs | Qué cambia |
+|---|---|---|---|---|---|
+| E62FC0CF2572, 24 | 3e-4 | sí, V 2e-131 | 0,24 | 35 → 28 | un par d más sin masa; rangos 3, 3, 3 |
+| F73D172E8E3C, 76 | 1e-3 | sí, V 5e-129 | 0,50 | 37 → 19 | más pares sin masa; rangos 1, 1, 1 |
+| 0EF54B38C4FD, 16 | 7e-4 | sí, V 2e-127 | 1,1 | 47 → 20 | pierde el Higgs ligero y todas las Yukawas |
+
+  «Sigue habiendo un cero» es cierto en los tres; «el mismo punto sigue» no lo es en ninguno. A grado 10 no se probó.
+
+# 2. Materia y las 13 comprobaciones
+
+Orden coherente: masas con hasta 6 vevs, Yukawas con hasta 5. Números: mínimo a máximo de 4 sorteos de los coeficientes de materia, con W fijo.
+
+| n.º | Cosa medida | 0EF5, 16 | 34D1, 43 | 0D0A, 41 (sin certificar) | E62F, 24 | F73D, 76 |
+|---|---|---|---|---|---|---|
+| 1 | grupo y tres familias | sí | sí | sí | sí | sí |
+| 2 | cargas enteras | sí | sí | sí | sí | sí |
+| 3 | un par de Higgs ligero | sí, μ ≤ 2e-3 GeV | sí, μ = 0 | con μ ajustado (2e11 a 6e11 GeV) | con μ ajustado (3e13 a 1e14 GeV) | sí, μ = 0 |
+| 4, 5 | fuerzas | sí, error 0,0 con 9 masas libres | sí, con 14 libres | no, 6,3 a 6,6 | no, 9,3 | no, 2,6 a 3,9 |
+| 6 | protón, dimensión 5 | no: tripletes a 2e14 a 1e15 GeV, producto de acoplos 0,2 a 1,2, piden m_S de 7e12 a 2e13 | sí: ningún acoplo | sí: QQQL cúbico (0,1 a 0,6), pide m_S de 2e9 a 1e10; ningún acoplo de tripletes | no: un par d a 2e8 a 4e9 GeV con acoplos 0,06 a 1,6 | no: tripletes a 2e15 a 6e15 GeV, piden m_S de 4e12 a 5e13 |
+| 7 | protón, dimensión 6 | sí: ningún vector roto con color | sí | sí | sí | sí |
+| 8 | extras fuera de alcance | con 9 masas elegidas | con 14 | con 3 | con 5 | con 5 |
+| 9 | top de orden 1 | sí, 0,92 a 1,04 del cúbico | no, 0 | sí, 0,97 a 1,00 | 1 de 4 (0,03 a 0,70) | sí, 0,76 a 2,1 |
+| 10 | tres up con masa | no, rango 1 | no, rango 0 | no, rango 2 (charm/top 0,005 a 0,07) | sí (charm/top 4e-4 a 3e-3, up/top 6e-6 a 5e-5) | no, rango 2 |
+| 11 | bottom/top entre 1e-3 y 0,1 | no, 0,13 a 1,0 | no | no, 8e-5 a 6e-4 | 2 de 4 (0,004 a 0,49) | no, 1,0 a 2,3 |
+| 12 | tau/bottom entre 0,1 y 10 | 2 de 4 | no | 2 de 4 | no, 0,005 a 0,08 | 3 de 4 |
+| 13 | neutrinos | no calculado | no calculado | no calculado | no calculado | no calculado |
+
+**Números elegidos, con la lista** (además de los 3 comunes):
+- 0EF54B38C4FD, 16: un par Q, dos pares d (uno de cada paridad), tres pares e, dos tripletes débiles, el octete de color. 9.
+- 34D17760649D, 43: cinco pares de dobletes, un par Q, un par u, cuatro pares d, tres pares e. 14.
+- 0D0A9B9832EE, 41: un par u, un par d, un par e, y μ. 4.
+- E62FC0CF2572, 24: un par de dobletes, dos pares d, dos pares e, y μ. 6.
+- F73D172E8E3C, 76: un par Q, dos pares d, un par e, un triplete débil. 5.
+
+Ninguna de esas masas está prohibida por una simetría exacta que se haya comprobado: son ceros «al orden calculado». En 34D17760649D las masas de Q, u y dos d aparecen con 7 u 8 vevs según los ceros de los soportes.
+
+**Protón, qué tendría que ser pequeño.** Dimensión 4 (udd, QLd, LLe, L H_u): prohibida a todo orden en los cinco puntos, porque el carácter es una simetría exacta que el punto no rompe. Dimensión 5 directa (QQQL, uude): aparece con 0 a 4 vevs y pide m_S por encima de 1e8 a 1e10 GeV; pasa. El problema es el intercambio de tripletes: los acoplos Q Q D y Q L D̄ son cúbicos (0,2 a 0,9) y los pares de tripletes que el punto da pesan 1e14 a 1e15 GeV. Para pasar harían falta tripletes cerca de 1e17 GeV, o que los acoplos a las tres familias ligeras fueran cien veces menores que la cota. **La cifra es una cota superior:** usa todos los campos de las fases ligeras, no las tres combinaciones ligeras, y el producto de los máximos.
+
+**Fuerzas.** Con 9 o 14 masas libres el ajuste es casi automático; solo dice que hay sitio. Con 3 a 5 no cuadra.
+
+# 3. Estado de cada afirmación
+
+- Existencia de los ceros certificados y sus certificados: *numerical*, 90 cifras, un código.
+- Que casi todos los ceros dejan vectores con hipercarga sin romper: *numerical* (cuenta de cargas).
+- Recuento de materia, rangos y cocientes: *numerical*, con coeficientes sorteados; los cocientes se mueven hasta un factor 100 entre sorteos.
+- Fuerzas: *heuristic* (un lazo más la rejilla de `a2cubed_28_joint.Forces`, sin umbrales de cuerda, Kähler canónico).
+- Protón: *heuristic*, cota superior.
+- 0D0A9B9832EE como cero: **no comprobado**.
+- Continuación a grado 9: *numerical*, un sorteo, 8 arranques.
+- Reglas de selección por encima del orden cúbico: no comprobadas contra coeficientes exactos.
+
+# 4. Desviaciones del criterio
+
+- **M_s.** El criterio decía 5e17 GeV. Usé 1,36e18 GeV, la unidad de los vevs de los demás programas de la línea, para poder usar su rejilla de fuerzas. Cambia los logaritmos de las masas en 0,4.
+- **Sorteos.** El criterio pedía al menos 4 sorteos de W por carácter. Fueron 4 en E62FC0CF2572 y 0D0A9B9832EE y 2 en los demás.
+- **Búsqueda.** El descenso directo sobre F y D juntos no encontraba nada. Lo que funciona: primero F = 0, luego D = 0 a lo largo de la órbita gauge complejificada (que conserva F = 0), luego los dos juntos en el soporte que queda.
+- **Normalización.** Las reglas heredadas daban a cada término con un multiplete oculto un factor 12 por factor del grupo oculto. Lo dividí, de forma exacta en la evaluación a 90 cifras.
+- **D exacto.** Los segundos miembros de D venían de un ajuste por mínimos cuadrados y eran inconsistentes a 1e-17 cuando queda un U(1) sin romper. Ahora son exactos.
+- **Grupo sin romper.** No estaba en el orden de búsqueda; lo añadí al ver el primer punto puntuado, y por eso los «mejores» de los avisos intermedios cambiaron.
+- **Semivuelta W → −W** en las entradas de materia: aplicada solo en E62FC0CF2572, que es donde existe.
+- **Límite de 62 campos:** levantado para los programas nuevos (no usan máscaras de bits), para poder mirar 34D17760649D. Los programas viejos siguen sin valer por encima de 62.
+- **Cima cúbica:** ya no es filtro en la construcción de las listas (variable `ALLORDERS_NOTOP`); es la comprobación 9.
+
+# 5. Lo que no está mostrado
+
+- Nada de E7640B694C90, FB6C0481D80E, E16B8B00F3E2 ni el contenido 10.
+- Que no haya puntos mejores: la búsqueda es de 50 a 360 arranques por sorteo y carácter, y solo se puntuó un punto por contenido.
+- Los caracteres 26, 46, 49, 58 y 65 de F73D172E8E3C, y un sorteo de 31, 33 y 57: el programa cayó al refinar y sus resultados se perdieron. El fallo está corregido; no se repitieron.
+- Los caracteres con más de 62 campos de los cuatro primeros contenidos, y 130 de los 132 de 34D17760649D.
+- Que 0D0A9B9832EE tenga un cero de verdad.
+- Los neutrinos, en ningún punto.
+- El protón entre las tres familias ligeras de verdad.
+- Los coeficientes exactos: ninguno entra. Con los cúbicos exactos los ceros se moverán.
+- Grado 10.
+- El número de direcciones planas es el del jacobiano en el punto, no un recuento de módulos.
+
+# 6. Cómo comprobar esto desde fuera
+
+1. Las etiquetas y las listas de términos se hacen con `scripts/allorders_labels.py CLAVE X.pkl` y `scripts/e62f_set_rules.py X.pkl CARÁCTER X.tC.pkl 8 7 8`.
+2. Cada cero está en `data/wide2_chosen_CLAVE.jsonl` con sus vevs a 45 cifras y la semilla de los coeficientes. `scripts/wide2_chosen.py zeros` con la misma semilla reconstruye W; basta evaluar F y D en el punto guardado.
+3. Las comprobaciones: `scripts/wide2_chosen_checks.py ETIQUETAS TÉRMINOS CARÁCTER data/wide2_chosen_CLAVE.jsonl LÍNEA,ÍNDICE 4 SALIDA`. Puntos de la tabla: 0EF54B38C4FD 3,0; 34D17760649D 0,0; E62FC0CF2572 8,0; F73D172E8E3C 28,0; 0D0A9B9832EE línea 0 de `data/wide2_chosen_0D0A9B9832EE_points.jsonl`.
+4. La prueba más útil para un segundo código: en 0EF54B38C4FD, carácter 16, contar los vectores con hipercarga rotos y los valores singulares del bloque de Higgs en el punto 3,0.
+5. Un control que tiene que fallar: cambiar la semilla de W debe dejar el punto guardado con V de orden 1e-6, no 1e-120.
+
+# 7. Títulos propuestos para el registro
+
+- R7726 (numerical): *With W cut at degree 8, generic coefficients of order one and the Fayet-Iliopoulos term in string units, E62FC0CF2572, F73D172E8E3C, 0EF54B38C4FD and 34D17760649D have zeros of F = D = 0 certified to V below 1e-120 with largest vev below 0.8, found without fixing a support.*
+- R7727 (numerical): *Most of those zeros leave vectors with hypercharge or a U(1) acting on quarks and leptons unbroken; exactly the Standard Model group in 5 of 15, 7 of 51 and 2 of 64 stored zeros of E62FC0CF2572, F73D172E8E3C and 0EF54B38C4FD.*
+- R7728 (numerical, heuristic for forces and proton): *Best point of 0EF54B38C4FD (character 16): 8 to 9 of the 13 checks with 9 chosen pair masses; fails triplet exchange, up rank and bottom/top.*
+- R7729 (numerical): *Best points of E62FC0CF2572 (6 to 8 of 13, 5 chosen masses and a tuned mu) and F73D172E8E3C (6 to 7 of 13, 5 chosen masses).*
+- R7730 (numerical): *34D17760649D, characters 43 and 44: certified zeros in every draw, no Yukawa entry on to 5 vevs, 14 pairs without mass; 8 of 13.*
+- R7731 (numerical): *The 36 Standard-Model-group candidates of 0D0A9B9832EE (character 41) reach V of 1e-51 to 1e-53 but not the per-equation test; not certified.*
+- R7732 (numerical): *The three certified points continue to degree 9 only as different zeros (distance 0.24, 0.50, 1.1, fewer vevs).*
+- R7733 (numerical): *The inherited rules weight a term with a hidden multiplet by 12 to the number of hidden factors; and the right-hand sides of D taken from a fit are inconsistent at 1e-17 when a U(1) stays unbroken.*
+
+# 8. Siguiente paso exacto
+
+En 0EF54B38C4FD, carácter 36, repetir la búsqueda pidiendo que estén encendidos los campos compañeros de los dos vectores de tipo e que el punto 16,0 deja sin romper, y puntuar los ceros que salgan. Después, lo mismo con los cúbicos exactos del motor en lugar de sorteados.
+
+# Archivos
+
+`scripts/wide2_chosen.py` (búsqueda, certificado, continuación, clasificación), `wide2_chosen_checks.py` (las 13 comprobaciones), `wide2_chosen_new.py` y `wide2_chosen_run.sh` (colas). `data/wide2_chosen_CLAVE.jsonl` (ceros), `wide2_chosen_checks.jsonl` (puntuación), `wide2_chosen_cont.jsonl` (grado 9), `wide2_chosen_0D0A9B9832EE_points.jsonl`.
 
 # Criterio, escrito y subido antes de calcular
 

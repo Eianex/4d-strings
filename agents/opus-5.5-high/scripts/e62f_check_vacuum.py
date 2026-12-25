@@ -303,14 +303,16 @@ class Potential:
                 break
         return y, c
 
-    def shrink(self, on, y, steps=300, p=12.0, tol=1e-20):
-        """Walk along the solutions (null space of the Jacobian) to lower the largest |v|; every step is corrected back to F = D = 0."""
+    def shrink(self, on, y, steps=300, p=12.0, tol=1e-20, linear=None):
+        """Walk along the solutions (null space of the Jacobian) to lower the largest |v|; every step is corrected back to F = D = 0.
+        `linear`: a combination of the log|v| added to the function that is lowered."""
         k = int(on.sum())
         h = 0.2
+        lin = np.zeros(k) if linear is None else linear
 
         def size(y):
             t = y[:k]
-            return np.log(np.exp(p * (t - t.max())).sum()) / p + t.max()
+            return np.log(np.exp(p * (t - t.max())).sum()) / p + t.max() + lin @ t
 
         f = size(y)
         for _ in range(steps):
@@ -319,7 +321,7 @@ class Potential:
             r = int((s > 1e-7 * s[0]).sum())
             n = vt[r:]
             w = np.exp(p * (y[:k] - y[:k].max()))
-            g = np.concatenate([w / w.sum(), np.zeros(k)])
+            g = np.concatenate([w / w.sum() + lin, np.zeros(k)])
             d = n.T @ (n @ g)
             if np.abs(d).max() < 1e-6:
                 break

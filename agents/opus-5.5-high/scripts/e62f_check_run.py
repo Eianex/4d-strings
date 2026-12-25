@@ -2,9 +2,11 @@
 """The runs of task e62f-check, in order (own code). Scratch in /tmp/e62f-check, results in data/e62f_check.json.
 
   class            characters left by the 37 vevs, the 58 invariant neutral fields, terms of W with none or one of the others
-  terms            neutral terms of the class to degree 9 (w3..w9.npy)
+  terms            neutral terms of the class to degree 10 (w3..w10.npy)
   eight SEED SEC   F = 0 from random points, rescaling to D = 0, both together; walk to small |v|; multiple precision
   nine SEED SEC    the term of degree 9 switched on slowly from the points of degree 8, on the 46 fields of ON9
+  ten SEED SEC [1] the same for degree 10, on the 46 fields or on all 58
+  top SEED [WEIGHT] walk that enlarges the part of the cubic top field in the light H_u
   physics SEED N K [KN]  masses, light states, Yukawa matrices with up to K vevs, forces; neutrinos with up to KN vevs
 """
 
@@ -65,9 +67,9 @@ def snf(a):
     return diag, v
 
 
-def classes():
+def classes(names=SET, short=False):
     m = Model()
-    on = [m.at[x] for x in SET]
+    on = [m.at[x] for x in names]
     print("rank of the vev charges", np.linalg.matrix_rank(m.q[on].astype(float)), "largest |Y|", np.abs(m.q[on] @ m.gl @ m.y).max())
     print("roots orthogonal to all vevs", sum(all(int(x @ m.gl @ m.q[i]) == 0 for i in on) for x in m.roots))
     lab = np.hstack([m.q, m.g]).astype(object)
@@ -96,6 +98,8 @@ def classes():
     ph = np.array([int(z[f][tors[0]]) % diag[tors[0]] for f in range(m.n)])
     cl = [i for i in m.neutral if ph[i] == 0]
     print("invariant neutral fields", len(cl), "of", len(m.neutral), "phases", Counter(ph[m.neutral].tolist()))
+    if short:
+        return
     np.save(T + "class58.npy", np.array(cl))
     # one representative, constant on colour and weak multiplets
     f = np.array([[int(z[i][j]) % 3 for j in [tors[0], *free]] for i in range(m.n)])
@@ -121,7 +125,7 @@ def classes():
 def terms():
     m = Model()
     cl = np.load(T + "class58.npy")
-    for n in range(3, 10):
+    for n in range(3, 11):
         t = m.terms(cl, n).get((), np.zeros((0, n), int))
         np.save(T + f"w{n}.npy", t)
         print(n, len(t), flush=True)
@@ -238,12 +242,99 @@ def nine(seed, sec, cap=1.0):
     keep(p, al, out[0][1], n, seed, 9)
 
 
-def physics(seed, top, yk, nk=None):
+def ten(seed, sec, every=0, cap=1.5):
+    """The terms of degree 10 switched on slowly from the point of degree 9: on its 46 fields, or on all 58 (every = 1)."""
+    p, _, on, n = setup(seed, 10)
+    p9, *_ = setup(seed, 9)
+    al = np.ones(len(p.cl), bool) if every else on
+    c0, d10, k = p.c.copy(), p.deg == 10, int(on.sum())
+    assert np.abs(p9.c - p.c[~d10]).max() == 0
+    d = json.loads(DATA.read_text())[f"point seed {seed} degree 9"]["v"]
+    w = np.array([complex(*d[x]) for x, q in zip(n, on, strict=True) if q])
+    base = np.concatenate([np.log(np.abs(w)), np.angle(w)])
+    rng, t0, tries, best = np.random.default_rng(77 + seed), time.time(), 0, []
+    fa = (~on)[al]
+    na = int(al.sum())
+    far, costs = Counter(), []
+    while time.time() - t0 < sec and len(best) < 2:
+        y0 = base.copy()
+        tries += 1
+        if tries > 1:
+            _, j = p9.eqs(y0, on)
+            _, s, vt = np.linalg.svd(j)
+            x = vt[int((s > 1e-7 * s[0]).sum()) :]
+            y0, c = p9.solve(on, y0 + rng.normal(size=len(x)) @ x * rng.uniform(0.3, 3), steps=200)
+            if c > 1e-18:
+                far["family"] += 1
+                continue
+        t = 1e-5
+        u = np.full(len(p.cl), 1e-6 * t, complex) * np.exp(2j * np.pi * rng.random(len(p.cl)))
+        u[on] = np.exp(y0[:k] + 1j * y0[k:])
+        y = np.concatenate([np.log(np.abs(u[al])), np.angle(u[al])])
+        p.c = np.where(d10, t, 1) * c0
+        y, c = p.solve(al, y, steps=250, cap=cap, soft=0.1)
+        costs.append(c)
+        if c > 1e-18:
+            far["start"] += 1
+            continue
+        h = 3.0
+        while t < 1 and h > 1.01:
+            t2 = min(1, t * h)
+            p.c = np.where(d10, t2, 1) * c0
+            z = y.copy()
+            z[:na][fa] += np.log(t2 / t)
+            z, c = p.solve(al, z, steps=60)
+            if c < 1e-18:
+                t, y, h = t2, z, min(h * 1.5, 10)
+            else:
+                h = h**0.5
+        a = np.exp(y[:na])
+        print("try", tries, "followed to weight", t, "largest", a.max(), "smallest", np.sort(a)[:14], f"{time.time() - t0:.0f}s", flush=True)
+        if t == 1:
+            best.append(y)
+    p.c = c0
+    print("seed", seed, "fields", na, "tries", tries, dict(far), "solutions at full weight", len(best), "lowest costs at small weight", np.sort(costs)[:4], flush=True)
+    with open(T + f"ten{seed}_{na}.pkl", "wb") as f:
+        pickle.dump(best, f)
+    if best:
+        y = min(best, key=lambda z: z[:na].max())
+        small = np.zeros(len(p.cl), bool)
+        small[al] = np.exp(y[:na]) < 1e-9
+        print("fields that go to zero", [x for x, q in zip(n, small, strict=True) if q])
+        y = np.concatenate([y[:na][~small[al]], y[na:][~small[al]]])
+        al = al & ~small
+        na = int(al.sum())
+        y, c = p.solve(al, y, steps=200)
+        assert c < 1e-18, c
+        y = p.shrink(al, y, steps=100)
+        s = p.rank_info(al, y)
+        r = int((s > 1e-9 * s[0]).sum())
+        print("rank", r, "gap", s[r - 1] / s[0], "free real directions beyond gauge", 2 * na - p.rank - r)
+        keep(p, al, y, n, seed, 10 if not every else 1058)
+
+
+def top(seed, weight=30):
+    """From the point of degree 10 with 69.0 on: raise 4.0 31.0 69.0 / 41.0, which decides how much of field 21 (cubic top) is in the light H_u."""
+    p, _, _, n = setup(seed, 10)
+    d = json.loads(DATA.read_text())[f"point seed {seed} degree 1058"]["v"]
+    on = np.array([x in d for x in n])
+    names = [x for x in n if x in d]
+    w = np.array([complex(*d[x]) for x in names])
+    lin = np.zeros(len(w))
+    for x, c in (("4.0", -1), ("31.0", -1), ("69.0", -1), ("41.0", 1)):
+        lin[names.index(x)] = c * weight / 100
+    y = p.shrink(on, np.concatenate([np.log(np.abs(w)), np.angle(w)]), steps=300, linear=lin)
+    a = dict(zip(names, np.exp(y[: len(w)]), strict=True))
+    print("largest", max(a.values()), {x: round(float(a[x]), 4) for x in ("4.0", "31.0", "69.0", "41.0")}, "ratio", a["4.0"] * a["31.0"] * a["69.0"] / a["41.0"])
+    keep(p, on, y, n, seed, 1000 + weight)
+
+
+def physics(seed, deg, yk, nk=None):  # deg 1058: the point of degree 10 started from all 58 fields; 1000 + weight: walked by top()
     import e62f_check_physics as ph
 
     np.set_printoptions(precision=3, linewidth=170)
-    p, _, _, n = setup(seed, top)
-    d = json.loads(DATA.read_text())[f"point seed {seed} degree {top}"]["v"]
+    p, _, _, n = setup(seed, min(deg, 10))
+    d = json.loads(DATA.read_text())[f"point seed {seed} degree {deg}"]["v"]
     v = np.array([complex(*d[x]) if x in d else 0 for x in n])
     r = ph.physics(p, v, yk, neutrinos=nk)
     for a, b in r.items():
@@ -261,12 +352,14 @@ def physics(seed, top, yk, nk=None):
     for l, b in ph.forces(pr).items():
         out[f"miss {l} loop"] = None if b is None else [round(b[0], 2), float(f"{b[1]:.2g}")]
         print("loops", l, "no perturbative solution" if b is None else (round(b[0], 3), f"m_susy {b[1]:.1e}", b[2].round(2), round(b[3], 2)))
-    store(f"physics seed {seed} degree {top} vevs {yk}", out)
+    store(f"physics seed {seed} degree {deg} vevs {yk}", out)
 
 
 if __name__ == "__main__":
     a = sys.argv[2:]
     if sys.argv[1] in ("class", "terms"):
         {"class": classes, "terms": terms}[sys.argv[1]]()
+    elif sys.argv[1] == "left":  # characters left at a stored point
+        classes(list(json.loads(DATA.read_text())[f"point seed {a[0]} degree {a[1]}"]["v"]), True)
     else:
-        {"eight": eight, "nine": nine, "physics": physics}[sys.argv[1]](*[int(x) for x in a])
+        {"eight": eight, "nine": nine, "ten": ten, "top": top, "physics": physics}[sys.argv[1]](*[int(x) for x in a])

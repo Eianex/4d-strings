@@ -43,6 +43,7 @@ class Tree:
             self.mur = np.random.default_rng(5).normal(size=len(self.mu))
         self.full = Full(p, 1.0) if "C" in what else None
         self.nodes, self.sets, self.why = 0, [], {}
+        self.rooms = {}
         self.tried, self.stack, self.part, self.deep, self.before = {}, None, 0.0, 0, 0
         self.bias = np.ones(p.n)  # order of the branches only
         self.seen, self.odd, self.programme, self.orders, self.unknown = {}, 0, 0, {}, []
@@ -146,20 +147,25 @@ class Tree:
         if "O" in self.what:
             sure = ((p.bm & ~on) == 0) & ((off >> p.bz.astype(np.uint64)) & ONE).astype(bool)
             zs = set(p.bz[sure].tolist())
+            k = np.flatnonzero((p.bm & off) == 0)
+            cnt = np.bincount(p.bz[k], minlength=p.n)
+            for i in np.flatnonzero(sure):
+                if cnt[p.bz[i]] == 1 and not self.room(u, p.ex[p.bt[i]], p.bz[i]).any():
+                    return self.close("lone F at every order")
             if len(zs) > int(np.bitwise_count(u)) - p.full and len(zs) - p.ties(p.bits(u), zs) > int(np.bitwise_count(u)) - p.full:
                 return self.close("too many F at every order")
         if "Z" in self.what and on and self.ever(on):
             return self.close("W at some order")
         return on, off
 
-    def ever(self, on):
+    def ever(self, on, hard=False):
         """True: an explicit term of W, of any order, is made only of the fields `on`. False: proof that there is none. None: neither."""
         p, c = self.p, self.p.c
         if ((self.long & ~on) == 0).any():
             return True
         if ((on & ~self.safe) == 0).any():
             return False
-        if int(on) in self.seen:
+        if int(on) in self.seen and not hard:
             return None
         b = p.bits(on)
         q = p.a[:, b].T
@@ -173,7 +179,7 @@ class Tree:
             self.programme += 1
             return False
         lost = [f for f, z in self.tried.items() if not isinstance(z, tuple) and all(b[c.of[j]] for j in f)]
-        if lost and self.rng.random() > 0.15:  # known open set without an explicit product: most times nothing more is tried
+        if lost and not hard and self.rng.random() > 0.15:  # known open set without an explicit product: most times nothing more is tried
             self.odd += 1
             return None
         for i in self.rng.permutation(np.flatnonzero(b)):  # a smallest set that is still open: its products are few
@@ -199,12 +205,53 @@ class Tree:
         r, low = p.flat(b)
         if r > 1e-7 or low or len(p.support(b)) < b.sum():
             return "leaf D"
-        if self.ever(on) is not False:
-            return "leaf W undecided"
+        for _ in range(8):
+            if (w := self.ever(on, True)) is not None:
+                break
+        if w is not False:
+            return "leaf W on" if w else "leaf W undecided"
         zs = set(self.equations(on))
+        k = np.flatnonzero(((p.bm & ~on) == 0) & ~b[p.bz])
+        v = []
+        for z in np.unique(p.bz[k]):  # directions that the terms of this equation, of any order, can span
+            t = self.room(on, p.ex[p.bt[k[p.bz[k] == z][0]]], z)
+            if not t.any():
+                return "leaf lone F at every order"
+            q = p.a[:, t]
+            _, s, vh = np.linalg.svd(q)
+            null = vh[int((s > 1e-8 * s[0]).sum()) :]
+            y = np.zeros(p.n)
+            y[t] = self.rng.normal(size=len(null)) @ null
+            v.append(y)
+        if v and np.linalg.matrix_rank(np.array(v), tol=1e-8) < len(v) - p.ties(b, set(p.bz[k].tolist())):
+            return "leaf dependent F at every order"
         if len(zs) - p.ties(b, zs) > b.sum() - p.full:
             return "leaf too many F at every order"
         return None
+
+    def room(self, u, e, z):
+        """Fields of u that occur in a real x >= 0 with the charges of the term e of the equation of z and x != e: none if that term is alone at every order."""
+        p, key = self.p, (int(u), int(z), e.tobytes())
+        if key not in self.rooms:
+            b = np.flatnonzero(p.bits(u))
+            e = e.copy()
+            e[z] -= 1
+            n, q = len(b), p.a[:, b]
+            # x = e + d, q d = 0, d >= -e: the largest support of d
+            r = linprog(np.r_[np.zeros(n), -np.ones(n)], A_ub=np.hstack([-np.eye(n), np.eye(n)]), b_ub=e[b], A_eq=np.hstack([q, np.zeros_like(q)]), b_eq=np.zeros(len(q)),
+                        bounds=[(-w, None) for w in e[b]] + [(0, 0 if w else 1) for w in e[b]])  # fmt: skip
+            t = np.zeros(p.n, bool)
+            if r.status == 0:
+                new = (e[b] == 0) & (r.x[n:] > 1e-7)
+                old = e[b] > 0
+                if new.any() or np.linalg.matrix_rank(q[:, old], tol=1e-8) < old.sum():
+                    t[b] = new | old
+            else:
+                t[b] = True
+            if len(self.rooms) > 20000:
+                self.rooms.clear()
+            self.rooms[key] = t
+        return self.rooms[key]
 
     def equations(self, on):
         """Off fields whose F has a term at some order."""

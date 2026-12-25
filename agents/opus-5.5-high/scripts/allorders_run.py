@@ -21,7 +21,7 @@ from pathlib import Path
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-WHAT, DEG, KM, KY = "MYmDZO", 8, 8, 7
+WHAT, DEG, KM, KY, SEARCH = "MYmDZO", 8, 8, 7, 240
 
 
 def call(log, *args, limit=None):
@@ -68,6 +68,27 @@ def top(labels, char):
     return len(f), len({x[2] for x in f})
 
 
+def acting(labels, char):
+    """(pairs of hidden roots that act inside the invariant fields, size of the largest multiplet they make). Sizes 1 and 2 only: a torus times SU(2) factors with singlets and
+    doublets of one factor, the case in which a tree of sets with every monomial off contains every vacuum (theorem C of the report rotation-conjecture)."""
+    from e62f_set_rules import Content
+
+    c = Content(labels, char)
+    d = c.d
+    sm, g = np.array(d["sm"]), np.rint(d["gram"]).astype(np.int64)
+    at = {(c.comp[j][0], tuple(c.q[j].tolist())): k for k, j in enumerate(c.v)}
+    lab, n = list(range(len(c.v))), 0
+    for r in np.array(d["roots"]):
+        if (r @ g @ sm.T).any():
+            continue
+        z = [(k, at[key]) for k, j in enumerate(c.v) if (key := (c.comp[j][0], tuple((c.q[j] + r).tolist()))) in at]
+        n += bool(z)
+        for a, b in z:
+            la, lb = lab[a], lab[b]
+            lab = [la if x == lb else x for x in lab]
+    return n // 2, max(Counter(lab).values(), default=0)
+
+
 def main(key, folder, seconds, out):
     t0, d, seconds = time.time(), Path(folder), float(seconds)
     lab, log, half, amp, rule = d / f"{key}.pkl", d / f"{key}.log", d / f"{key}.halfturn.pkl", d / f"{key}.amp.pkl", d / f"{key}.rule.json"
@@ -90,8 +111,10 @@ def main(key, folder, seconds, out):
     groups = {}
     for i, c in enumerate(data["chars"]):
         tops = top(str(lab), i) if data["classes"][c["class"]]["flat"] and c["invariant"] <= 62 else None
-        sig = c["symmetry"], c["invariant"], json.dumps(c["phases"]), tuple(sorted(Counter((t, p) for t, p in zip(ty, c["field"], strict=True) if any(t)).items())), tops
-        g = groups.setdefault(sig, {"symmetry": c["symmetry"], "order": c["order"], "invariant": c["invariant"], "phases": c["phases"], "first": i, "characters": 0, "flat": 0, "cubic tops, their H_u": tops})
+        act = acting(str(lab), i)
+        sig = c["symmetry"], c["invariant"], json.dumps(c["phases"]), tuple(sorted(Counter((t, p) for t, p in zip(ty, c["field"], strict=True) if any(t)).items())), tops, act
+        g = groups.setdefault(sig, {"symmetry": c["symmetry"], "order": c["order"], "invariant": c["invariant"], "phases": c["phases"], "first": i, "characters": 0, "flat": 0, "cubic tops, their H_u": tops,
+                                    "hidden SU(2) pairs acting, largest multiplet": act, "supported (theorem C)": act[1] <= 2})  # fmt: skip
         g["characters"] += 1
         g["flat"] += data["classes"][c["class"]]["flat"]
         if data["classes"][c["class"]]["flat"] and not data["classes"][data["chars"][g["first"]]["class"]]["flat"]:
@@ -149,6 +172,14 @@ def main(key, folder, seconds, out):
         z["tree"] = {k: last[k] for k in ("result", "nodes", "deepest", "part of the tree closed (weight 2^-depth)", "seconds with earlier runs", "closed by", "undecided leaves", "set") if k in last}
         und = len(last.get("undecided leaves") or [])
         z["result"] = {"impossible": "closed" if not und else "undecided: leaves without answer", "found": "SURVIVOR of the tree", "time": "undecided: time"}[last["result"]]
+        # ranking: the set with the fewest matter conditions missing (pair masses or mu to be chosen by hand) among those with D = 0 and the F conditions to degree 8; a search
+        best = d / f"{key}.best.jsonl"
+        call(log, HERE / "e62f_set_search.py", lab, terms, ch, DEG, SEARCH, 1, best)
+        if best.exists():
+            x = [json.loads(line) for line in open(best, encoding="utf8")]
+            x = [y for y in x if y["char"] == ch]
+            if x:
+                z["ranking"] = {"wanted": x[-1]["total wanted"], "best": x[-1]["fewest missing with F and D in order"]}
         write()
     rs = [z["result"] for z in res["classes"]]
     res["verdict"] = "SURVIVOR" if any("SURVIVOR" in r for r in rs) else "undecided" if any(r.startswith("undecided") or r == "not run: time" or "62" in r for r in rs) else "closed"

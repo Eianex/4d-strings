@@ -99,7 +99,7 @@ class Content:
         self.key = np.random.default_rng(11).integers(-(2**62), 2**62, 22, dtype=np.int64)
         with np.errstate(over="ignore"):
             self.h = self.p @ self.key
-        self.skip, self.no, self.slot, self.large = 0, 0, {}, {}
+        self.skip, self.no, self.slot, self.large, self.group, self.rows = 0, 0, {}, {}, {}, {}
         self.tab, self.rise, self.inv, self.yes = {}, {}, {}, {}
         s = np.concatenate([f["simple"] for f in d["factors"]]).astype(np.int64)
         self.hidden = np.rint(2 * (q @ g @ s.T) / np.einsum("ni,ij,nj->n", s, g, s)).astype(np.int64)  # Dynkin labels        # D = 0: sum |v|^2 q = -trace (12 q would be needed for whole numbers; done in the certificate)
@@ -303,6 +303,39 @@ class Content:
             self.slot[key] = mono, exact(v[:, s < 1e-9], a)
         return self.slot[key]
 
+    def row(self, k, labs, m):
+        """Coefficients of the component monomial m (one component per leg) in a fixed list of invariants of factor k in the ordered product LABS; None if it has none.
+
+        With doublets of SU(2), or triplets and antitriplets of SU(3), only: the classical spanning set, products of the elementary invariants (two doublets; a triplet with an
+        antitriplet; three triplets; three antitriplets) over every way of grouping the legs. Each elementary one comes from `slots`, so the conventions are those of the
+        irreps. Nothing is stored that grows with the number of legs squared (the kernel of `slots` did not fit in memory for ten legs). Other irreps: `slots`."""
+        rank = len(self.d["factors"][k]["simple"])
+        legs = [i for i, x in enumerate(labs) if any(x)]
+        if rank > 2 or any(sorted(labs[i]) != [0] * (rank - 1) + [1] for i in legs) or len(legs) < 4:
+            mono, b = self.slots(k, labs)
+            return b[mono[m]] if m in mono else None
+        key = k, tuple(labs[i] for i in legs)
+        if key not in self.group:
+            self.group[key] = list(groupings([labs[i] for i in legs], rank))
+        st = self.group[key]
+        if not st:
+            return None
+        memo = k, key[1], tuple(m[i] for i in legs)
+        if memo not in self.rows:
+            if len(self.rows) > 200000:
+                self.rows.clear()
+            out = np.ones(len(st))
+            for n, groups in enumerate(st):
+                for g in groups:
+                    mono, b = self.slots(k, tuple(labs[legs[i]] for i in g))
+                    x = mono.get(tuple(m[legs[i]] for i in g))
+                    if x is None:
+                        out[n] = 0
+                        break
+                    out[n] *= b[x, 0]
+            self.rows[memo] = out
+        return self.rows[memo]
+
     def product(self, f):
         """exists() for large products."""
         t = self.vector(f)
@@ -322,11 +355,10 @@ class Content:
         for perm in itertools.product(*(arrange([ind[j] for j in r]) for r in runs)):
             o, t = [j for r in perm for j in r], np.ones(1)
             for k in range(len(fac)):
-                mono, b = self.slots(k, tuple(z[k] for z in lab))
-                m = tuple(int(j[k]) for j in o)
-                if m not in mono:
+                r = self.row(k, tuple(z[k] for z in lab), tuple(int(j[k]) for j in o))
+                if r is None:
                     return None
-                t = np.outer(t, b[mono[m]]).ravel()
+                t = np.outer(t, r).ravel()
             tot = tot + t
         return (tot, 1) if whole else tot
 
@@ -336,7 +368,7 @@ class Content:
         if not big:
             return True
         ids = tuple(sorted(i for i, _ in big))
-        if np.prod([float(len(self.d["mult"][i]["high"])) for i in ids]) > 3000:
+        if np.prod([float(len(self.d["mult"][i]["high"])) for i in ids]) > int(os.environ.get("ALLORDERS_DENSE", "3000")):
             self.skip += 1
             if big not in self.large:
                 self.large[big] = self.product(f)
@@ -355,6 +387,25 @@ class Content:
         for c in range(rows.shape[1]):
             out |= np.uint64(1) << rows[:, c].astype(np.uint64)
         return out
+
+
+def groupings(labs, rank):
+    """Every way of splitting the legs in elementary invariants: pairs of doublets (rank 1); triplet with antitriplet, three triplets, three antitriplets (rank 2)."""
+    if not labs:
+        yield ()
+        return
+    rest = range(1, len(labs))
+    for j in rest:
+        if rank == 1 or labs[j] != labs[0]:
+            left = [i for i in rest if i != j]
+            for g in groupings([labs[i] for i in left], rank):
+                yield ((0, j), *(tuple(left[i] for i in x) for x in g))
+    if rank == 2:
+        same = [i for i in rest if labs[i] == labs[0]]
+        for a, b in itertools.combinations(same, 2):
+            left = [i for i in rest if i not in (a, b)]
+            for g in groupings([labs[i] for i in left], rank):
+                yield ((0, a, b), *(tuple(left[i] for i in x) for x in g))
 
 
 def arrange(z):

@@ -141,6 +141,10 @@ class Problem:
             x = np.vstack([x, np.hstack([low, np.zeros((len(low), x.shape[1] - low.shape[1]))])])
         return x
 
+    def total(self):
+        """Number of matter conditions asked: a mass for every extra pair, the ranks of the three stacks, the light Higgs pair (mu absent), its cubic top, the broken vectors."""
+        return sum(self.want.values()) + self.hwant + sum(z["want"] for z in self.stk.values()) + 2 + len(self.eatk) // 2
+
     def fields(self, cl):
         return [j for j in self.t["st"].get(cl[0], []) if self.c.phase[j] == cl[1]]
 
@@ -288,9 +292,14 @@ class Problem:
         return c, m, f, round(float(r), 3), u
 
 
+def clean_of(c):
+    return None if c[1] is None else {"missing": c[0], "what": c[1], "set": c[2]}
+
+
 def search(p, seconds, seed, log=print):
     rng, t0 = np.random.default_rng(seed), time.time()
     best, found, tried, hist = (99,), [], 0, {}
+    clean = [99, None, None]  # fewest missing matter conditions among the sets with the F conditions (W to the degree of the lists) and D = 0 in order
     memo = {}
 
     def value(s):
@@ -326,6 +335,8 @@ def search(p, seconds, seed, log=print):
             if w[0] <= v[0] or rng.random() < np.exp((v[0] - w[0]) / t):
                 s, v = z, w
                 low = min(low, v[0])
+                if not any(v[2][:3]) and v[3] <= 1e-7 and not v[4] and sum(v[1].values()) < clean[0] and len(p.support(p.bits(s))) == int(p.bits(s).sum()):
+                    clean[:] = sum(v[1].values()), dict(v[1]), [p.c.name[p.c.v[i]] for i in np.flatnonzero(p.bits(s))]
                 if v[0] < best[0]:
                     best = (*v, [p.c.name[p.c.v[i]] for i in np.flatnonzero(p.bits(s))])
                     log(round(time.time() - t0), "s", best[:5], "vevs", len(best[5]), flush=True)
@@ -337,6 +348,7 @@ def search(p, seconds, seed, log=print):
             if time.time() - t0 > seconds:
                 break
         hist[round(low, 2)] = hist.get(round(low, 2), 0) + 1
+    search.clean = clean
     return best, found, tried, dict(sorted(hist.items())[:8])
 
 
@@ -346,6 +358,7 @@ def main(labels, terms, char, deg, seconds, seed, out):
     print("char", char, "fields", p.n, "charges", p.full, "cubic", [p.c.name[p.h1[i]] for i in p.cubic], "| all on:", p.cost(np.uint64((1 << p.n) - 1)), flush=True)
     best, found, tried, hist = search(p, float(seconds), int(seed))
     r = {"char": int(char), "deg": int(deg), "seconds": float(seconds), "seed": int(seed), "sets tried": tried, "lowest costs of the runs": hist, "best": [best[0], best[1], [int(x) for x in best[2]], best[3], best[4]], "names": best[5],
+         "total wanted": p.total(), "fewest missing with F and D in order": clean_of(search.clean),
          "found": [[p.c.name[p.c.v[i]] for i in np.flatnonzero(p.bits(s))] for s, ok in found if ok][:20], "found but D = 0 switches some off": sum(not ok for _, ok in found)}  # fmt: skip
     with open(out, "a", encoding="utf8", newline="\n") as h:
         h.write(json.dumps(r) + "\n")

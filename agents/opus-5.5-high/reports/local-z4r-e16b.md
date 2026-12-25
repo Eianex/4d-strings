@@ -56,6 +56,7 @@ Las masas se admiten **a cualquier orden**, que es lo más favorable al «sí».
 * **La última fila no es una salida.** En los tres conjuntos de γ2, a 10 vevs quedan sin masa entre 6 y 11 pares extra, y hay ecuaciones con un solo término. El de γ0 no lo he evaluado.
 * **Comprobación:** otro programa rehace el paso final con un método distinto y da +1 exacto en los dos casos. También revisa los 3 627 monomios añadidos, uno a uno, sin fallos. No repite la
   deducción de los cortes ni la tabla de términos hasta 10 vevs.
+* Repetí las dos búsquedas con otro orden aleatorio de cortes: mismo resultado.
 * En un subconjunto de γ2 el número de ecuaciones cuadraba, pero seis de ellas abarcaban menos de seis dimensiones. Lo descartó la condición fuerte.
 
 **¿Atan los SU(2) ocultos las ecuaciones entre sí?** Era la duda más seria, porque el margen es de una sola ecuación. La he mirado campo a campo (`z4r_e16b_hidden.py`):
@@ -106,7 +107,7 @@ No he comprobado D = 0 de las raíces ocultas conjunto a conjunto: no hizo falta
 1. **Contenido 10:** acabar la búsqueda con masas a 7 y 8 vevs. El árbol visita ya 5·10⁸ nodos por ronda; hace falta una poda mejor, por ejemplo ramificar primero por las listas de vevs necesarios.
 2. **E16B8B00F3E2:** solo merece volver si `higher-couplings` puede dar coeficientes exactos de este contenido. Tiene un solo estado de torsión (d = 1), así que su método se aplica. La pregunta concreta es si
    alguno de los términos cúbicos o cuárticos de W que entran en F es cero.
-3. El recuento sirve para otros modelos de los casos 5, 6, 12, 20 y 21. Tarda entre 2 y 7 minutos con unos 30 vevs.
+3. El recuento sirve para otros modelos de los casos 5, 6, 12, 20 y 21. Tarda entre 2 y 10 minutos con unos 30 vevs.
 
 ## Cómo repetirlo
 

@@ -1,4 +1,4 @@
-# ruff: noqa: E501
+# ruff: noqa: E501, E741
 """Exact replacement of rule I of a2cubed_51_check_rules.py (the hidden-spin shortcut): projection on the invariants of the whole
 hidden group, computed on full multiplets (task rule-i-audit).
 
@@ -15,13 +15,14 @@ Group(c, "all")     every non-abelian root, colour and weak isospin included (co
 """
 
 import itertools
+import os
 from collections import defaultdict
 from fractions import Fraction
 
 import numpy as np
 
 TOL = 1e-9
-BIG = 6000                                                              # largest connected block of weight-zero monomials solved (dense, 0.3 GB)
+BIG = int(os.environ.get("HIDDEN_BIG", 6000))                         # largest connected block of weight-zero monomials solved (dense: 6000 -> 0.3 GB)
 
 
 class Group:
@@ -179,7 +180,7 @@ class Group:
         for k in range(len(mons)):
             blocks[find(k)].append(k)
         rows_of = defaultdict(list)
-        for r, lst in by_row.items():
+        for lst in by_row.values():
             rows_of[find(lst[0][0])].append(lst)
         out, inside = [], np.zeros(len(mons), bool)
         for root, cols in blocks.items():

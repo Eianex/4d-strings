@@ -148,8 +148,11 @@ def quartics(path, out):
             for c in q if sum(al.nodd) < 10 else q[:2]:           # which field is in picture 0
                 r = list(q)
                 r.remove(c)
-                f = h.FourTwist(amp, (r[0], r[1], c, r[2]), 14.0)
-                z, err = f.integral()
+                for cut in (14.0, 18.0):                          # truncation of the lattice sum; error measured by crossing
+                    f = h.FourTwist(amp, (r[0], r[1], c, r[2]), cut)
+                    z, err = f.integral()
+                    if err < 1e-5:
+                        break
                 assert err < 1e-5
                 v.append(z * f.weight)
             k = -1

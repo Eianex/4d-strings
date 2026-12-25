@@ -12,6 +12,9 @@ import itertools
 import numpy as np
 
 
+np.seterr(all="ignore")                                        # points on top of a centre are dropped below
+
+
 def power(z, a, b):
     """z^a conj(z)^b for a - b integer."""
     n = round(a - b)

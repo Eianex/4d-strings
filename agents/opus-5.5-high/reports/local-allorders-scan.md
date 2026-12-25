@@ -4,6 +4,8 @@
 
 # Resultado
 
+**Corrección tras la adenda (al final): el conjunto de 30 vevs de F73D172E8E3C no es un vacío a ningún grado.** Donde la tabla dice «0 contra 33, solo hasta grado 9» léase: pasa la cuenta combinatoria a grado 8, pero no se encontró ningún cero de F = D = 0 en él, y a grado 9 la cuenta lo excluye por una ecuación. El «siguiente paso 1» queda hecho, con resultado negativo.
+
 **Ningún otro contenido tiene un conjunto de vevs que sobreviva a la prueba a todo orden. Uno queda cerrado (0D0A9B9832EE), dos sin decidir (0EF54B38C4FD, F73D172E8E3C) y a dos la prueba no se les puede aplicar (E7640B694C90, FB6C0481D80E).** Por el camino apareció un defecto en las reglas heredadas; corregido, E62FC0CF2572 sigue sin conjunto en sus tres clases.
 
 «Elegidos contra reproducidos»: de las condiciones de materia que se piden (una masa por par extra, los rangos de las tres matrices, un par de Higgs ligero sin μ, su top cúbico, los vectores extra rotos), cuántas habría que poner a mano en el mejor conjunto encontrado con D = 0 y las condiciones F en orden. Ese conjunto sale de una búsqueda con W cortado a grado 8 y masas hasta 8 vevs: es una cota superior, mezcla órdenes y no es un vacío.
@@ -181,3 +183,49 @@ IDs R7489 y R7720 a R7725, solo propuestas.
 **Antes de las tablas.**
 - *Atajo del espín oculto* (`local-b565-second` @ a23ffadd): mis reglas calculan los invariantes ocultos de verdad. Prueba: para cada multiplete neutro con carga oculta de los cuatro contenidos, los productos de componentes del mismo multiplete de peso cero y grado 2 a 4; si mis reglas dan invariante donde lo hay (determinante de un bidoblete), la respuesta es «no lo tienen».
 - *Choque con `parity-ceiling`* en 0D0A9B9832EE: sus conjuntos, si están subidos, se pasan por mis condiciones y se dice cuál falla y a qué grado.
+
+# Adenda: resultado
+
+**El conjunto de 30 vevs de F73D172E8E3C no da un vacío. No hay «mejor punto», así que la lista de `chosen-review` no se puede evaluar en un punto.** Todo *numerical*, coeficientes al azar por invariante (ningún coeficiente exacto usado), un solo código.
+
+| Grado de W | Qué pasa en el conjunto de 30 vevs |
+|---|---|
+| 8 | F = 0 tiene soluciones en el toro del conjunto (12 arranques de 12). Al imponer D = 0 a lo largo de ellas, los vevs de 7.0 y 23.1 se van a cero en los 6 arranques mirados, y en 4 de ellos otros tres a cinco más. Queda V entre 5·10⁻¹⁷ y 2·10⁻¹⁵, no un cero. |
+| 8, sin 7.0 ni 23.1 (28 vevs) | La cuenta pasa y solo falta la masa del octete de color. D = 0 vuelve a empujar vevs hacia cero (el menor queda entre 10⁻⁶ y 10⁻³): V entre 10⁻¹⁸ y 3·10⁻¹⁶. Tampoco es un cero. |
+| 9 | Ningún término de W enteramente encendido, pero 55 términos lineales en un campo de fuera dan 15 ecuaciones independientes y los campos solo resuelven 14. **Excluido por una ecuación** (cuenta genérica, 12 arranques iguales). |
+| 10 | 13 términos de W enteramente encendidos, con peso común, y 7 ecuaciones de más. Excluido. |
+| 10, con un campo de fuera añadido | Probados los 28. Ninguno pasa la cuenta; el mejor (31.1) deja 6 ecuaciones de más y 19 términos encendidos. Dos o más campos añadidos: no probado. |
+
+- **Mi error:** dije que este conjunto «aguanta un grado más» porque su primer término de W encendido tiene 10 vevs. A grado 9 lo que falla no es un término encendido, sino las ecuaciones F de los campos apagados.
+- **(M), aparte.** No hay cero que refinar, así que no hay V < 1e-50 ni recuento de masas a orden coherente. En las soluciones de F = 0 el mayor |x| es 6, en las unidades del programa (término de Fayet-Iliopoulos con coeficiente 1); no lo he pasado a unidades de la cuerda. La serie por grados no se da: sin cero no tiene sentido, y la normalización de los invariantes es arbitraria.
+- **Lista de `chosen-review` (13 cosas medidas), a nivel de conjunto y no de punto:**
+
+| n.º | Cosa medida | Estado |
+|---|---|---|
+| 1 | grupo y tres familias netas | reproducida por la cuenta de campos de cada tipo y fase del carácter 58 |
+| 2 | cargas enteras sin color | no calculada aquí |
+| 3 | un par de Higgs ligero | solo por ceros de la matriz en el conjunto, con W a grado 8; sin punto |
+| 4, 5 | las dos relaciones entre las fuerzas | no calculadas |
+| 6 | protón, dimensión 5 | no calculada. La paridad de materia permite QQQL y uude; no miré a qué orden aparecen |
+| 7 | protón, dimensión 6 | no calculada |
+| 8 | pares extra fuera de alcance | sin punto. En el conjunto de 28 vevs faltaría elegir la masa del octete |
+| 9 | top de orden 1 en el Higgs ligero | hay top cúbico con las fases ligeras; tamaño no calculado |
+| 10 | tres quarks up con masa | solo por ceros, en el conjunto de 30; sin punto |
+| 11, 12 | bottom/top, tau/bottom | no calculadas |
+| 13 | tres neutrinos ligeros | no calculada |
+
+  **Elegidos contra reproducidos: sin cifra.** Ningún punto reproduce nada; a nivel de punto solo consta la número 1, que es del espectro. Dimensión 4 del protón: prohibida por la paridad exacta del carácter (udd, QLd, LLe, L H_u).
+- **Atajo del espín oculto: no lo tienen mis reglas.** Calculan los invariantes ocultos de verdad. Encuentran el determinante de cada bidoblete neutro (grado 2 y 4) en 0EF54B38C4FD (4 bidobletes) y en F73D172E8E3C (2). E62FC0CF2572 y 0D0A9B9832EE no tienen ningún multiplete neutro que forme un invariante solo a grado 2, 3 o 4; los (3, 2) de E62FC0CF2572 podrían formarlo a grado 6, que no probé. Ningún veredicto de hoy cambia y no repetí nada.
+- **Choque con `parity-ceiling` en 0D0A9B9832EE: no lo hay.** Sus conjuntos «con todo» cumplen solo la condición F necesaria (ninguna ecuación de un solo término, W a grado 6). Su propio archivo de estado dice que F = 0 término a término es imposible, que es lo que da mi árbol. Sus conjuntos no están subidos (la rama solo tiene el criterio), así que no pude pasarlos por mis condiciones.
+- **Dos cambios de programa:** los invariantes elementales se dividen por 12 para que los coeficientes no crezcan con el número de factores (no cambia qué términos existen: 400 de 400 productos al azar iguales), y una comprobación interna del resolvedor pasa a ser relativa.
+
+**No mostrado.** Que el conjunto no tenga cero a grado 8: es una búsqueda de 12 arranques, y el punto con D = 0 puede estar en un conjunto menor que no localicé. Nada con coeficientes exactos.
+
+**Títulos propuestos.**
+- R7489 (numerical): *The own selection rules of allorders-scan keep the invariants that one hidden multiplet forms alone: the bidoublet determinants of 0EF54B38C4FD and F73D172E8E3C are found at degree 2 and 4.*
+- R7720 (numerical): *On the 30-vev set of F73D172E8E3C (character 58) F = 0 has solutions with W cut at degree 8, but D = 0 along them sends at least two vevs to zero; no zero of F = D = 0 found in 12 starts.*
+- R7721 (numerical): *At degree 9 that set has 15 independent F equations for 14 solvable directions, with no W term fully on: excluded for generic coefficients by one equation.*
+- R7722 (numerical): *At degree 10 the set has 13 W terms fully on and 7 equations too many; adding any one of the 28 outside fields does not pass the count.*
+- R7723 a R7725: sin usar.
+
+**Siguiente paso exacto.** Seguir el flujo de D = 0 hasta su límite en el conjunto de 28 vevs (qué campos se apagan del todo) y repetir la cuenta en ese soporte; si pasa, resolver ahí. Es barato: medio minuto por arranque.

@@ -332,7 +332,7 @@ class Content:
                     if x is None:
                         out[n] = 0
                         break
-                    out[n] *= b[x, 0]
+                    out[n] *= b[x, 0] / 12  # `exact` gives twelve times the reduced invariant
             self.rows[memo] = out
         return self.rows[memo]
 

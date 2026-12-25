@@ -58,7 +58,7 @@ def run(args, log, seconds):
             peak = max(peak, mb)
             if time.time() - seen[0] > 10:                    # the cap is 120 MB while the Unity editor runs
                 seen[:] = time.time(), any(q.info["name"] == "Unity.exe" for q in psutil.process_iter(["name"]))
-            cap = min(CAP, 120) if seen[1] else CAP
+            cap = min(CAP, float(os.environ.get("Z4R_UNITY_CAP", "120"))) if seen[1] else CAP
             if mb > cap or time.time() - t0 > seconds:
                 for c in ps.children(recursive=True):
                     c.kill()

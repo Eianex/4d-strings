@@ -19,16 +19,15 @@ import time
 
 import a2cubed_lattices as al
 import numpy as np
+import plane_exchange_flat as pf
+import plane_exchange_vacuum as pv
 import psutil
 import z4r_e16b_count as zc
 import z4r_e16b_sets as zs
-import plane_exchange_flat as pf
-import plane_exchange_vacuum as pv
 from z4r_e16b_all import Hull, flat_cut, strong_all
 from z4r_e16b_count import RNG, Mass, Terms, extend, minimal, reduced
 from z4r_e16b_gamma import load
 from z4r_e16b_sets import AllOrders, Orders, strong
-
 
 CAP = float(os.environ.get("Z4R_CAP", "190"))
 ME = psutil.Process()

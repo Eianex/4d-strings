@@ -99,11 +99,13 @@ def least(j, r, tol):
 class Zero:
     """The equations of one draw. x: exponents, c: coefficients of W, q, xi: Cartan D terms, ops: hidden root generators, all asked for as D terms; act: those that W respects (all)."""
 
-    def __init__(self, x, c, q, xi, ops, act=None):
+    def __init__(self, x, c, q, xi, ops, act=None, twin=None):
         self.x, self.n = np.asarray(x).astype(int), np.asarray(x).shape[1]
         ops = [np.asarray(o) for o in ops]
         up = [o for o in ops if np.abs(o).max() > 0]
         self.c, self.left = sharp(self.x, c, up if act is None else act)
+        if twin is not None:                                             # c(m) = e c(image of m), exact: equations tied by this symmetry stay dependent in quadruple precision
+            self.c = (self.c + twin[1] * self.c[twin[0]]) / 2
         self.q, self.xi, self.ops, self.deg = np.asarray(q).astype(LD), np.asarray(xi).astype(LD), up, self.x.sum(1)
         k = int(self.deg.max())
         self.pos = np.array([np.r_[np.repeat(np.arange(self.n), r), np.full(k - r.sum(), self.n)] for r in self.x], dtype=np.int32)
@@ -163,7 +165,9 @@ class Zero:
                 jac.append(np.array([np.r_[da.real, db.real], np.r_[da.imag, db.imag]]))
         return np.concatenate(res), np.vstack(jac), lab, on
 
-    def newton(self, v, k, steps=80, cut=1e-10, stay=0.05):
+    stay = 0.05
+
+    def newton(self, v, k, steps=80, cut=1e-10):
         """(v, largest relative residual); stops when a vev has moved by more than STAY. Near a zero the linear algebra is done in quadruple precision too."""
         v0, v, hist = np.abs(v), v.astype(CL), []
         best, quad, fine = (v, 9.0), False, 0
@@ -192,7 +196,7 @@ class Zero:
             m, n = float(np.abs(d).max()), len(on)
             d, v = d * min(1.0, 0.5 / max(m, 1e-300)), v.copy()
             v[on] = v[on] * np.exp(d[:n] + CL(1j) * d[n:])
-            if not np.isfinite(np.abs(v).astype(float)).all() or np.abs(np.abs(v).astype(float) - v0).max() > stay:
+            if not np.isfinite(np.abs(v).astype(float)).all() or np.abs(np.abs(v).astype(float) - v0).max() > self.stay:
                 break
         return best
 

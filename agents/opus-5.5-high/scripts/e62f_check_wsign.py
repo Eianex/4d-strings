@@ -6,7 +6,6 @@ that S maps to themselves: with one twist state per sector every allowed cubic c
 zero. What the cubic terms leave free is tested against the charges: only gauge and sector phases are harmless.
 """
 
-import itertools
 from collections import defaultdict
 from fractions import Fraction as Fr
 

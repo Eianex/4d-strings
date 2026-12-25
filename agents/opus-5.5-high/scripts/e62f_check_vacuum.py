@@ -1,4 +1,4 @@
-# ruff: noqa: E501
+# ruff: noqa: E501, E741, B007
 r"""F = D = 0 with W in hidden-invariant combinations (task e62f-check). Own code.
 
 Variables v_i = exp(a_i + i b_i) for the fields that are on. Equations: dW/dv_i for every field of the class (also the ones that are off), each
@@ -336,7 +336,7 @@ class Potential:
         return y
 
     # ---------------------------------------------------------------- multiple precision
-    def fine(self, on, y, digits=90, steps=60):
+    def fine(self, on, y, digits=90, steps=60, rcond=1e-11):
         """Newton with the double pseudo-inverse and residuals in multiple precision. Returns v (mp), V, relative residuals."""
         mp.dps = digits
         k = int(on.sum())
@@ -347,17 +347,28 @@ class Potential:
         q = [[int(x) for x in self.m.q[self.cl[i]]] for i in idx]
         tr = [int(x) for x in self.m.q.sum(0)]
         ev = self.E[:, ~on].sum(1)
+        cl = np.array(self.cl)
+
+        def coef(t):
+            if not hasattr(self, "cx"):
+                self.cx = {}
+            if t not in self.cx:
+                z = self.m.exact([tuple(np.repeat(cl, self.E[t]).tolist())], self.cache[int(self.deg[t])])[0]
+                assert abs(complex(z) - self.c[t]) < 1e-12 * max(1, abs(self.c[t])), (complex(z), self.c[t])
+                self.cx[t] = z
+            return self.cx[t]
+
         terms = []  # (derivative index, coefficient, exponents over on)
         for t in np.flatnonzero(ev <= 1):
             e = self.E[t]
             if ev[t] == 1:
                 i = int(np.flatnonzero(~on & (e > 0))[0])
-                terms.append((i, mpc(complex(self.c[t])), [(int(j), int(e[idx[j]])) for j in range(k) if e[idx[j]]]))
+                terms.append((i, coef(t), [(int(j), int(e[idx[j]])) for j in range(k) if e[idx[j]]]))
             else:
                 for i in idx[e[idx] > 0]:
                     d = e.copy()
                     d[i] -= 1
-                    terms.append((int(i), mpc(complex(self.c[t])) * int(e[i]), [(int(j), int(d[idx[j]])) for j in range(k) if d[idx[j]]]))
+                    terms.append((int(i), coef(t) * int(e[i]), [(int(j), int(d[idx[j]])) for j in range(k) if d[idx[j]]]))
         best = None
         for it in range(steps):
             v = [mp.exp(mpc(x, z)) for x, z in zip(a, b, strict=True)]
@@ -395,7 +406,7 @@ class Potential:
             sc = max(abs(x) for x in rhs)
             if sc < mpf(10) ** (-digits + 12):
                 break
-            st = -np.linalg.lstsq(J, np.array([float(x / sc) for x in rhs]), rcond=1e-11)[0]
+            st = -np.linalg.lstsq(J, np.array([float(x / sc) for x in rhs]), rcond=rcond)[0]
             for j in range(k):
                 a[j] += sc * mpf(float(st[j]))
                 b[j] += sc * mpf(float(st[k + j]))

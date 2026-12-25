@@ -1,4 +1,4 @@
-# ruff: noqa: E501
+# ruff: noqa: E501, E741, B007
 r"""Fields, selection rules and group invariants of W for one a2cubed model (task e62f-check). Own code.
 
 A chiral field is a state of e62f_check_spectrum.py: P = (P_L; P_R, R), R = -r (sum R = 1). A term of W with n fields needs
@@ -354,6 +354,31 @@ class Model:
         c = self.coefficients([x for y in zip(mono, im, strict=True) for x in y], rng, cache)
         ph = np.array([np.exp(-2j * np.pi * float(sum(self.sp[self.mult[i]] for i in t))) for t in mono])
         return (c[::2] - ph * c[1::2]) / 2
+
+    def exact(self, mono, cache):
+        """`symmetric` in multiple precision for monomials already drawn: the stored free numbers are taken as exact."""
+        from mpmath import mp, mpc, mpf
+
+        def one(t):
+            t = sorted(t, key=lambda i: self.mult[i])
+            ms = tuple(int(self.mult[i]) for i in t)
+            pats, r = cache[ms]
+            groups = [[t[i] for i in g] for _, g in itertools.groupby(range(len(t)), key=lambda i: ms[i])]
+            tot = np.zeros(r.shape, dtype=np.int64)
+            for c in itertools.product(*[set(itertools.permutations(g)) for g in groups]):
+                s = [x for y in c for x in y]
+                w = np.ones((), dtype=np.int64)
+                for f, p in zip(("c3", "w3", "h3", "s2"), pats, strict=True):
+                    ix = [int(self.idx[f][i][1]) for i in s]
+                    w = np.multiply.outer(w, np.array([int(np.prod([self.symbol(b, ix, f == "s2") for b in q])) if q else 1 for q in p], dtype=np.int64))
+                tot += w
+            return sum((int(a) * mpc(complex(b)) for a, b in zip(tot.ravel(), r.ravel(), strict=True) if a), mpc(0))
+
+        out = []
+        for t in mono:
+            x = sum(self.sp[self.mult[i]] for i in t)
+            out.append((one(t) - mp.expjpi(-2 * mpf(x.numerator) / x.denominator) * one([int(self.im[i]) for i in t])) / 2)
+        return out
 
     def load_sign(self, path="/tmp/e62f-check/phases.npz"):
         from fractions import Fraction as Fr

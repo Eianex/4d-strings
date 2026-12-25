@@ -1,4 +1,4 @@
-# ruff: noqa: E501
+# ruff: noqa: E501, E741, B007
 """What a point of E62FC0CF2572 gives: masses, light states, Yukawa matrices, neutrinos, one- and two-loop forces (task e62f-check). Own code.
 
 Vevs in units of 1/sqrt(alpha'); generic coefficients of order one, so sizes are examples and ranks and zeros are the content. The cubic top

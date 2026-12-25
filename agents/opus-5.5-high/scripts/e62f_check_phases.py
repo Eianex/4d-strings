@@ -1,4 +1,4 @@
-# ruff: noqa: E501
+# ruff: noqa: E501, E741, B007
 r"""Phases of the half turn S (W -> -W) on every chiral field, from the vertex algebra (task e62f-check). Own code.
 
 Bosonic lattice: P = (P_L; P_R, r) with integral r. Cocycle eps(P, Q) = (-1)^(sum_{i>j} p_i q_j (b_i.b_j + b_i^2 b_j^2)). A lift of an automorphism
@@ -8,7 +8,6 @@ E field: V_P + eta_N(P) V_{NP}. T field: |Q> = U_{P(Q)} |Q0>, U_P U_Q = eps U_{P
 All phases are fractions mod 1. The one free sign and square root (S on |Q0>) is fixed by the cubic terms, which are many more than unknowns.
 """
 
-import itertools
 from collections import defaultdict
 from fractions import Fraction as Fr
 

@@ -1,0 +1,290 @@
+{
+ "draw 2000 | A, end of the old joint descent | kicks and Gauss-Newton": {
+  "fields on": 66,
+  "largest |x|": 0.5298409144573258,
+  "number of |x| > 0.3": 10,
+  "ten largest |x|": [
+   0.53,
+   0.488,
+   0.374,
+   0.335,
+   0.332,
+   0.32,
+   0.317,
+   0.312,
+   0.312,
+   0.308
+  ],
+  "V with W cut at degree": {
+   "3": 0.00012228181058380675,
+   "4": 6.156003871468812e-06,
+   "5": 6.15600441621879e-06,
+   "6": 2.3567356268376023e-08,
+   "7": 2.3768171764958664e-08,
+   "8": 2.3754355741428446e-08,
+   "9": 4.9602200552075705e-12,
+   "10": 1.435894446038052e-63
+  },
+  "V stored by them": 1.435894239676426e-63,
+  "largest relative F at degree 10": 1.4505889121395442e-29,
+  "largest relative D": 1.5529112430817388e-34,
+  "D and root part of V": 1.224522097998025e-68,
+  "a zero at degree 10 (V < 1e-50, relative F and D < 1e-9)": true,
+  "monomials on": 5576,
+  "largest |monomial|": 0.0004281543595940752,
+  "|W| at degree 10": 1.2323335269220375e-40,
+  "fields on whose degree-10 moduli exceed the degree-9 ones": 43,
+  "same, degree 9 over degree 8": 15,
+  "largest ratio of moduli degree 10 / degree 9 over the fields on": 91343042856206.5,
+  "by order": {
+   "3": {
+    "|F part| (norm over the fields)": 0.01105811062450574,
+    "norm of the sums of moduli": 0.1988018353707152,
+    "|F part| over the norm of the moduli of all lower parts": null,
+    "largest over the fields that are on, |F_i part| / moduli of lower parts": 0.0,
+    "|W part|": 3.012305045472841e-38
+   },
+   "4": {
+    "|F part| (norm over the fields)": 0.010521267140770537,
+    "norm of the sums of moduli": 0.08407479455789718,
+    "|F part| over the norm of the moduli of all lower parts": 0.052923390375903885,
+    "largest over the fields that are on, |F_i part| / moduli of lower parts": 3.7424278656096854,
+    "|W part|": 2.9346669097785844e-38
+   },
+   "5": {
+    "|F part| (norm over the fields)": 2.266184281885765e-08,
+    "norm of the sums of moduli": 0.0018146653892860097,
+    "|F part| over the norm of the moduli of all lower parts": 1.0470496802172003e-07,
+    "largest over the fields that are on, |F_i part| / moduli of lower parts": 1.6149468985057766e-06,
+    "|W part|": 1.5166444354844583e-43
+   },
+   "6": {
+    "|F part| (norm over the fields)": 0.002459581719352024,
+    "norm of the sums of moduli": 0.0032414589063417226,
+    "|F part| over the norm of the moduli of all lower parts": 0.011363512679471532,
+    "largest over the fields that are on, |F_i part| / moduli of lower parts": 0.031155956414288574,
+    "|W part|": 7.405546778324036e-40
+   },
+   "7": {
+    "|F part| (norm over the fields)": 6.707198669209234e-06,
+    "norm of the sums of moduli": 0.00023006050069099648,
+    "|F part| over the norm of the moduli of all lower parts": 3.092215735827541e-05,
+    "largest over the fields that are on, |F_i part| / moduli of lower parts": 6.5510350066083465,
+    "|W part|": 1.7703471068780555e-41
+   },
+   "8": {
+    "|F part| (norm over the fields)": 3.624700399221168e-06,
+    "norm of the sums of moduli": 0.00029557414099047076,
+    "|F part| over the norm of the moduli of all lower parts": 1.6710482555215853e-05,
+    "largest over the fields that are on, |F_i part| / moduli of lower parts": 0.4685835175942553,
+    "|W part|": 1.583899110948373e-41
+   },
+   "9": {
+    "|F part| (norm over the fields)": 0.00015460640822215804,
+    "norm of the sums of moduli": 0.0001960445955518441,
+    "|F part| over the norm of the moduli of all lower parts": 0.0007127509908428098,
+    "largest over the fields that are on, |F_i part| / moduli of lower parts": 0.0011995407526551784,
+    "|W part|": 4.901981640723609e-41
+   },
+   "10": {
+    "|F part| (norm over the fields)": 2.2271551484365815e-06,
+    "norm of the sums of moduli": 2.1438819593526666e-05,
+    "|F part| over the norm of the moduli of all lower parts": 1.025930002630224e-05,
+    "largest over the fields that are on, |F_i part| / moduli of lower parts": 0.015001298514656746,
+    "|W part|": 1.268253374792495e-41
+   }
+  }
+ },
+ "draw 2000 | A, end of the old joint descent | kicks and Gauss-Newton, octet and W3 chosen": {
+  "fields on": 66,
+  "largest |x|": 0.5107906034740372,
+  "number of |x| > 0.3": 5,
+  "ten largest |x|": [
+   0.511,
+   0.467,
+   0.371,
+   0.34,
+   0.311,
+   0.295,
+   0.288,
+   0.287,
+   0.287,
+   0.286
+  ],
+  "V with W cut at degree": {
+   "3": 0.00010357596757324608,
+   "4": 8.506791864275114e-06,
+   "5": 8.506792143256219e-06,
+   "6": 4.116253502140734e-09,
+   "7": 4.134024044709173e-09,
+   "8": 3.959112544254657e-09,
+   "9": 1.3904212854870472e-11,
+   "10": 1.59768184917265e-64
+  },
+  "V stored by them": 1.5977748858541464e-64,
+  "largest relative F at degree 10": 1.3872363243411304e-28,
+  "largest relative D": 1.0965103152874785e-34,
+  "D and root part of V": 5.293889100431634e-69,
+  "a zero at degree 10 (V < 1e-50, relative F and D < 1e-9)": true,
+  "monomials on": 5576,
+  "largest |monomial|": 0.0005652739444171715,
+  "|W| at degree 10": 1.4849402095127718e-40,
+  "fields on whose degree-10 moduli exceed the degree-9 ones": 43,
+  "same, degree 9 over degree 8": 15,
+  "largest ratio of moduli degree 10 / degree 9 over the fields on": 2277392998243078.0,
+  "by order": {
+   "3": {
+    "|F part| (norm over the fields)": 0.010177227892370598,
+    "norm of the sums of moduli": 0.17330282275590383,
+    "|F part| over the norm of the moduli of all lower parts": null,
+    "largest over the fields that are on, |F_i part| / moduli of lower parts": 0.0,
+    "|W part|": 5.70100963170036e-38
+   },
+   "4": {
+    "|F part| (norm over the fields)": 0.009577671882494117,
+    "norm of the sums of moduli": 0.0822312779362233,
+    "|F part| over the norm of the moduli of all lower parts": 0.05526552730179254,
+    "largest over the fields that are on, |F_i part| / moduli of lower parts": 10.64024287768004,
+    "|W part|": 5.593891376688829e-38
+   },
+   "5": {
+    "|F part| (norm over the fields)": 1.2261769040696588e-08,
+    "norm of the sums of moduli": 0.0010837553606693297,
+    "|F part| over the norm of the moduli of all lower parts": 6.371546340108002e-08,
+    "largest over the fields that are on, |F_i part| / moduli of lower parts": 5.955263399802073e-07,
+    "|W part|": 4.933066056684676e-44
+   },
+   "6": {
+    "|F part| (norm over the fields)": 0.0029099396721314753,
+    "norm of the sums of moduli": 0.0036115880311241347,
+    "|F part| over the norm of the moduli of all lower parts": 0.015120554151099388,
+    "largest over the fields that are on, |F_i part| / moduli of lower parts": 0.042257237222822444,
+    "|W part|": 1.044242843067988e-39
+   },
+   "7": {
+    "|F part| (norm over the fields)": 2.373760460309981e-06,
+    "norm of the sums of moduli": 0.00015163650417393342,
+    "|F part| over the norm of the moduli of all lower parts": 1.2294617858514644e-05,
+    "largest over the fields that are on, |F_i part| / moduli of lower parts": 59.13124933541801,
+    "|W part|": 6.197740250835642e-42
+   },
+   "8": {
+    "|F part| (norm over the fields)": 1.2852780979305094e-05,
+    "norm of the sums of moduli": 0.0001711264941724967,
+    "|F part| over the norm of the moduli of all lower parts": 6.656865129907144e-05,
+    "largest over the fields that are on, |F_i part| / moduli of lower parts": 0.8781964527318532,
+    "|W part|": 3.7834554735993705e-41
+   },
+   "9": {
+    "|F part| (norm over the fields)": 6.500595867647237e-05,
+    "norm of the sums of moduli": 0.00010255019125475255,
+    "|F part| over the norm of the moduli of all lower parts": 0.0003366817703459736,
+    "largest over the fields that are on, |F_i part| / moduli of lower parts": 0.001125171967079412,
+    "|W part|": 4.659059754861528e-41
+   },
+   "10": {
+    "|F part| (norm over the fields)": 3.7288353215005985e-06,
+    "norm of the sums of moduli": 1.2067577113558322e-05,
+    "|F part| over the norm of the moduli of all lower parts": 1.9304955334293173e-05,
+    "largest over the fields that are on, |F_i part| / moduli of lower parts": 0.008495531224211797,
+    "|W part|": 1.1399095565001274e-41
+   }
+  }
+ },
+ "draw 2000 | B, degree-10 vacuum": {
+  "fields on": 66,
+  "largest |x|": 0.22670479112499062,
+  "number of |x| > 0.3": 0,
+  "ten largest |x|": [
+   0.227,
+   0.182,
+   0.179,
+   0.156,
+   0.142,
+   0.126,
+   0.126,
+   0.115,
+   0.106,
+   0.106
+  ],
+  "V with W cut at degree": {
+   "3": 1.0710936724040021e-07,
+   "4": 1.4621201629374347e-12,
+   "5": 1.4621201429890937e-12,
+   "6": 3.0720582577081575e-18,
+   "7": 4.189149258429536e-19,
+   "8": 3.793324898125602e-19,
+   "9": 4.042447941470264e-21,
+   "10": 5.331633564922666e-60
+  },
+  "V stored by them": 5.331633604568798e-60,
+  "largest relative F at degree 10": 1.6373921886378136e-22,
+  "largest relative D": 2.612882286840201e-34,
+  "D and root part of V": 1.1691999083539932e-69,
+  "a zero at degree 10 (V < 1e-50, relative F and D < 1e-9)": true,
+  "monomials on": 5576,
+  "largest |monomial|": 2.298744724737142e-07,
+  "|W| at degree 10": 1.1224720318860443e-46,
+  "fields on whose degree-10 moduli exceed the degree-9 ones": 37,
+  "same, degree 9 over degree 8": 14,
+  "largest ratio of moduli degree 10 / degree 9 over the fields on": 1243360.8038788533,
+  "by order": {
+   "3": {
+    "|F part| (norm over the fields)": 0.000327275674684814,
+    "norm of the sums of moduli": 0.03238388318283834,
+    "|F part| over the norm of the moduli of all lower parts": null,
+    "largest over the fields that are on, |F_i part| / moduli of lower parts": 0.0,
+    "|W part|": 9.696382963788546e-39
+   },
+   "4": {
+    "|F part| (norm over the fields)": 0.0003273140445838969,
+    "norm of the sums of moduli": 0.0017976299819925097,
+    "|F part| over the norm of the moduli of all lower parts": 0.010107313033952493,
+    "largest over the fields that are on, |F_i part| / moduli of lower parts": 1.0001327278080658,
+    "|W part|": 9.786172507564515e-39
+   },
+   "5": {
+    "|F part| (norm over the fields)": 3.418926667280744e-11,
+    "norm of the sums of moduli": 5.707378910659264e-08,
+    "|F part| over the norm of the moduli of all lower parts": 1.0539270690582018e-09,
+    "largest over the fields that are on, |F_i part| / moduli of lower parts": 1.9992875670090778e-08,
+    "|W part|": 7.254250830687395e-45
+   },
+   "6": {
+    "|F part| (norm over the fields)": 1.2090313333679276e-06,
+    "norm of the sums of moduli": 1.8315338389357737e-06,
+    "|F part| over the norm of the moduli of all lower parts": 3.726990875988435e-05,
+    "largest over the fields that are on, |F_i part| / moduli of lower parts": 0.00025471146523667874,
+    "|W part|": 9.029659490008118e-41
+   },
+   "7": {
+    "|F part| (norm over the fields)": 1.614555008461044e-09,
+    "norm of the sums of moduli": 2.2098655638808634e-09,
+    "|F part| over the norm of the moduli of all lower parts": 4.977018095442702e-08,
+    "largest over the fields that are on, |F_i part| / moduli of lower parts": 0.09003213919519222,
+    "|W part|": 7.199942813773465e-44
+   },
+   "8": {
+    "|F part| (norm over the fields)": 1.9893250217608048e-10,
+    "norm of the sums of moduli": 5.609609530364309e-09,
+    "|F part| over the norm of the moduli of all lower parts": 6.1322819998247854e-09,
+    "largest over the fields that are on, |F_i part| / moduli of lower parts": 0.2564637012741452,
+    "|W part|": 3.6708357906983044e-43
+   },
+   "9": {
+    "|F part| (norm over the fields)": 5.588149600459973e-10,
+    "norm of the sums of moduli": 6.983471943540728e-10,
+    "|F part| over the norm of the moduli of all lower parts": 1.7225998140524693e-08,
+    "largest over the fields that are on, |F_i part| / moduli of lower parts": 9.03962089830561e-06,
+    "|W part|": 1.6285988101534612e-44
+   },
+   "10": {
+    "|F part| (norm over the fields)": 6.358024804505141e-11,
+    "norm of the sums of moduli": 3.9710910946398045e-10,
+    "|F part| over the norm of the moduli of all lower parts": 1.959921067455537e-09,
+    "largest over the fields that are on, |F_i part| / moduli of lower parts": 3.5712677210105836e-05,
+    "|W part|": 1.0095002539499546e-46
+   }
+  }
+ }
+}

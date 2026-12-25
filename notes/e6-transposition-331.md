@@ -3273,7 +3273,13 @@ Fuera de esa lista, el 28 y 0:2:1 siguen abiertos y debilitados.
 * **R6976 y sección 154:** el 37 ya no es candidato. **R6858:** título corregido. **R6953 y R6844:** fallan la condición de F.
 * `lr_check_engine.py` ya está integrado; `wide2.json` no. `local-wide-2` ha dado 39 modelos más del caso 13, sin segundo motor ni filtros: aquí no se usan.
 
-**En marcha, sin conclusiones aquí:** `local-zero-scan`, `local-plane-exchange`, `local-tuned-higgs`, `a2cubed-28-tuned`, `lr-protected`, `higher-couplings`, `local-other-torsions`, `local-parity-ceiling`, `local-wide2-filters`, `local-light-pairs`, `local-lean-fine`, `local-det192-filters`, `local-scoreboard`, `local-wide-20` y `local-wide2b`.
+**R7430 y R7431: marcador común.** Una tabla de 37 filas junta lo publicado de 32 contenidos; es una auditoría y no repite cálculos. Ninguno pasa las nueve pruebas del núcleo.
+* **Cuánto vale cada prueba (R7430).** De mil contenidos inventados, encajan las fuerzas el 68 % con masas libres, el 32 % si d y u pesan más de 10¹⁶ GeV y el 1,5 % con masas naturales y dos cantidades elegidas. Con todos los tipos de par igual de probables: 98, 96 y 3,8 %. Que un contenido encaje con masas libres no dice casi nada de él.
+* **En los 74 distintos de la primera muestra (R7431):** 40 tienen top cúbico, 14 una Z₃ exacta con N neto bueno, 67 paridad con D = 0. Solo «Modelo Estándar separado» y «fuerzas con color pesado» se estorban de forma clara (9 frente a 18,3 esperados).
+* **Dos dudas que deja abiertas.** (a) Las cotas de F de 9096D4D703C8 usan la condición débil; lo que lo aparta es la cota de rangos y pares hasta orden 8. (b) «D = 0 con todos los generadores» no miraba los vectores con hipercarga: la Z₃ de EE9FA312E5A0 queda en duda en esa prueba; lo que lo aparta es un par L sin masa.
+* El orden de los contenidos mide también cuánto se ha trabajado cada uno. No es un resultado. Informe: [`local-scoreboard.md`](../agents/opus-5.5-high/reports/local-scoreboard.md).
+
+**En marcha, sin conclusiones aquí:** `local-zero-scan`, `local-plane-exchange`, `local-tuned-higgs`, `a2cubed-28-tuned`, `lr-protected`, `higher-couplings`, `local-other-torsions`, `local-parity-ceiling`, `local-wide2-filters`, `local-light-pairs`, `local-lean-fine`, `local-det192-filters`, `local-wide-20` y `local-wide2b`.
 
 ## Qué no dice esta nota
 

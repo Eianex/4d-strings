@@ -43,6 +43,7 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 **Más resultados.**
 - **Tampoco hay hexalidad en la lista ancha.** Ninguno de los 91 modelos tiene la protección perfecta del protón (R7140).
 - **En los modelos con trialidad ninguna fuerza oculta puede ayudar** a romper la supersimetría (R7160).
+- **Encajar las fuerzas con masas libres no es señal de nada.** Lo consigue el 68 % de mil modelos inventados. Con masas naturales y solo dos cantidades elegidas baja al 1,5 % (R7430). Una tabla común de 32 modelos confirma que ninguno pasa todas las pruebas.
 - **Una prueba rápida nueva.** Con la simetría B + L − 2Y hay que contar primero los neutrinos derechos: si el saldo no es +3, no vale la pena buscar vacío.
 
 **Correcciones nuestras.**
@@ -55,12 +56,13 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 **Lo que no está cerrado.**
 - Casi todo lo de hoy sale de un solo programa. El teorema sí tiene dos deducciones.
 - Dos estudios discrepan sobre C14C91A0588D: en una clase de 48 campos y en si dos clases menores equilibran sus cargas. No cambia que esté apartado.
+- La prueba de equilibrio de cargas no miraba unas fuerzas pesadas que llevan hipercarga. Deja en duda la simetría de EE9FA312E5A0, que ya estaba apartado por otra razón.
 - En el 27, la condición que lo tumba la añadimos **después** de ver el conjunto. Es correcta, pero no estaba en el criterio escrito.
 - El 61 de la tabla de ayer sigue siendo provisional.
 
 **Qué viene.** En el contenido 27, pedir el equilibrio en su forma fuerte desde el principio. Y probar las otras dos salidas. En marcha y sin conclusiones aquí: el Higgs con un número ajustado, el intercambio de planos, las parejas ligeras, la simetría izquierda-derecha y las listas anchas nuevas.
 
-**Registro:** nuevos R6900 a R6909, R7020 a R7025, R7110 a R7115, R7120 a R7125, R7140 a R7144, R7160 a R7166, R7190 a R7196, R7210 a R7216, R7220 a R7228, R7300 a R7308, R7340 a R7344 y R7360 a R7367; cambiado R6858, y notas en R6781, R6783, R6843, R6844, R6891, R6896, R6952, R6953, R6972, R6974 a R6978, R6981, R6994, R6995, R7056, R7098, R7107 y R7200. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 158 a 167. El mapa de todos los modelos: [progress/mapa-investigacion.html](progress/mapa-investigacion.html).
+**Registro:** nuevos R6900 a R6909, R7020 a R7025, R7110 a R7115, R7120 a R7125, R7140 a R7144, R7160 a R7166, R7190 a R7196, R7210 a R7216, R7220 a R7228, R7300 a R7308, R7340 a R7344, R7360 a R7367, R7430 y R7431; cambiado R6858, y notas en R6781, R6783, R6843, R6844, R6891, R6896, R6952, R6953, R6972, R6974 a R6978, R6981, R6994, R6995, R7056, R7098, R7107 y R7200. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 158 a 167. El mapa de todos los modelos: [progress/mapa-investigacion.html](progress/mapa-investigacion.html).
 
 ## 24 de diciembre de 2026 (décima entrada) · Frente B: la cuenta completa de la clase, 157 modelos distintos, y ningún vacío bueno todavía
 

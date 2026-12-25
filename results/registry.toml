@@ -25892,3 +25892,27 @@ date = "2026-12-25"
 depends_on = ["R7215"]
 assumptions = ["second case of R7215, in C14C91A0588D", "one code, one author"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7220_r7228_walks_in_the_short_list", "agents/opus-5.5-high/scripts/a2cubed_alist_ceiling.py", "agents/opus-5.5-high/scripts/a2cubed_alist_flat.py", "agents/opus-5.5-high/scripts/a2cubed_alist_flatcheck.py", "agents/opus-5.5-high/scripts/a2cubed_alist_walk.py", "agents/opus-5.5-high/data/a2cubed_alist_ceiling_6.jsonl", "agents/opus-5.5-high/data/a2cubed_alist_ceiling_8.jsonl", "agents/opus-5.5-high/data/a2cubed_alist_flatcheck.json", "agents/opus-5.5-high/data/a2cubed_alist_vacua.json", "agents/opus-5.5-high/data/a2cubed_alist_vacua_degree8.json", "agents/opus-5.5-high/reports/a2cubed-alist-walk.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7430"
+title = "Of 1000 invented contents drawn with the pair frequencies of the wide list, 68 per cent fit the forces with free masses and colour above 2.5 TeV, 32 per cent with d and u above 1e16 GeV and 1.5 per cent with natural masses and only eps and m_S chosen"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R6665"]
+assumptions = ["one loop, no thresholds, seed 7430, 11 to 18 pairs", "with all pair types equally likely the shares are 98, 96 and 3.8 per cent: they depend on the pair types", "mass orders drawn from the published list of B8CDD4279DA2 only, a deviation from the written criterion", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7430_r7431_power_of_the_tests", "agents/opus-5.5-high/scripts/scoreboard_build.py", "agents/opus-5.5-high/scripts/scoreboard_invent.py", "agents/opus-5.5-high/scripts/scoreboard_power.py", "agents/opus-5.5-high/data/scoreboard.json", "agents/opus-5.5-high/data/scoreboard_power.json", "agents/opus-5.5-high/reports/local-scoreboard.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7431"
+title = "Among the 74 distinct contents of the first A2^3 sample, 40 have a cubic top, 14 an exact Z3 with D = 0 and good net N, 67 matter parity with D = 0 and 33 the Standard Model as a factor; only the last one and the forces with heavy colour clearly hinder each other"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R6522", "R7098"]
+assumptions = ["9 contents pass both where 18.3 are expected, p about 2e-5; 15 pairs of tests were looked at", "levels copied from pushed reports, not recomputed", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7430_r7431_power_of_the_tests", "agents/opus-5.5-high/scripts/scoreboard_build.py", "agents/opus-5.5-high/scripts/scoreboard_invent.py", "agents/opus-5.5-high/scripts/scoreboard_power.py", "agents/opus-5.5-high/data/scoreboard.json", "agents/opus-5.5-high/data/scoreboard_power.json", "agents/opus-5.5-high/reports/local-scoreboard.md", "notes/e6-transposition-331.md"]

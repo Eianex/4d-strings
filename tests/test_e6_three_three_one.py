@@ -2888,3 +2888,13 @@ def test_r7220_r7228_walks_in_the_short_list():
         if not r["fallen"]
     }
     assert alive == {"7F5B675CA9CA", "FC476E787E1E"}
+
+
+def test_r7430_r7431_power_of_the_tests():
+    """Shares stored by the scoreboard: which force tests an invented content passes by chance."""
+    d = _stored("scoreboard_power")
+    wide = {k: v["pass"] for k, v in d["invented, wide"]["shares"].items()}
+    assert wide["free, colour floor 2.5 TeV"] == 684 and wide["free, d and u >= 1e16 GeV"] == 321
+    assert wide["natural orders, eps and m_S only"] == 15
+    real = {k: (v["pass"], v["of"]) for k, v in d["a2cubed"]["shares"].items()}
+    assert real["cubic top"] == (40, 74) and real["Z3 with D = 0 and good net N"] == (14, 74)

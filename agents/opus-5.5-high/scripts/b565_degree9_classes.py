@@ -3,9 +3,9 @@
 
 `ceiling`: for every class with an exact table, the count on all its fields and on the stored D-flat set with F to degree 6 (stage F of b565_top_rule_sets.py):
            equations with one term (sure obstruction on that support), common weight, accidental rescalings, conditions minus directions, degree by degree.
-`certify`: the vacuum that b565_top_rule_walk.py walk left in WALK.json, solved again equation by equation and in 113-bit numbers, written in the format of data/b565_top_rule_vacua.json.
+`certify`: the vacuum that b565_top_rule_walk.py walk left in WALK.json, solved again equation by equation and in 113-bit numbers, written in the format of data/b565_top_rule_vacua.json, with its twelve points at consistent order in ZEROS.jsonl.
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE ceiling OUT.json TABLE_PATTERN(with {}) CLASS [CLASS ...]
-     ... python FILE certify TABLE.pkl WALK.json OUT.json
+     ... python FILE certify TABLE.pkl WALK.json OUT.json ZEROS.jsonl
 """
 
 import ast
@@ -14,7 +14,6 @@ import sys
 
 import b565_degree9_count as cn
 import b565_degree9_solve as so
-import b565_top_rule_true as tz
 import numpy as np
 
 SETS = cn.tw.ru.DATA / "b565_top_rule_sets.jsonl"
@@ -46,17 +45,18 @@ def ceiling(out, pattern, *classes):
             h.write(json.dumps(res, indent=1) + "\n")
 
 
-def certify(path, walk, out):
+def certify(path, walk, out, zeros):
     q, res = json.loads(open(walk, encoding="utf8").read()), {}
-    for name, r in q.items():
-        k = r["degree of W"]
-        d, m, p = cn.setup(path, k, r["seed"])
-        v = np.array([complex(*z) for z in r["v"]])
-        x, e, left, _ = so.solve(m, np.where(np.abs(v) > 1e-9, v, 0), k)
-        y, V, e2 = tz.certify(m, x, k)
-        print(name, f"misfit {e:.1e} left {left[:5]} V {V:.0e} relative {e2:.0e} on {(y != 0).sum()} generators {m.broken(y)}", flush=True)
-        if V < 1e-50 and e2 < 1e-9:
-            res[name] = {"seed": r["seed"], "degree of W": k, "certified": {"v": [[z.real, z.imag] for z in y.tolist()], "V": V, "relative residual": e2}}
+    with open(zeros, "a", encoding="utf8") as h:
+        for name, r in q.items():
+            k = r["degree of W"]
+            d, m, p = cn.setup(path, k, r["seed"])
+            v = np.array([complex(*z) for z in r["v"]])
+            x, e, left, _ = so.solve(m, np.where(np.abs(v) > 1e-9, v, 0), k)
+            print(name, f"misfit {e:.1e} left {left[:5]} on {(x != 0).sum()}", flush=True)
+            rec = so.finish(d, m, p, x, k, name + " | walk", h, {"vacuum": name, "draw": -1, "start": 0, "kind": "walk", "route": f"walk at {k}", "class": d["line"]})
+            if rec["solved"]:
+                res[name] = {"seed": r["seed"], "degree of W": k, "certified": {"v": rec["v"], "V": rec["V"], "relative residual": rec["relative residual"]}}
     with open(out, "w", encoding="utf8") as h:
         h.write(json.dumps(res) + "\n")
 

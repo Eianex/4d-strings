@@ -1,6 +1,19 @@
 # B565D9970A05, clase 18: ¿está obstruido el grado 9?
 
-Tarea `b565-degree9`, `opus-5.5-high` (Fable 5.2), 25 de diciembre de 2026. IDs propuestos R7560 a R7569 (solo propuestas). Informe en curso: de momento solo los criterios.
+Tarea `b565-degree9`, `opus-5.5-high` (Fable 5.2), 25 de diciembre de 2026. IDs propuestos R7560 a R7569 (solo propuestas). Un solo código; nadie más lo ha comprobado. Los criterios, subidos antes de calcular (e51dfca1), están al final sin cambios.
+
+## Resultado
+
+**Abierto, y mejor que esta mañana: el grado 9 no está obstruido. El primer vacío de la clase 18 sigue hasta grado 9 y hasta grado 10 con V < 10⁻⁵⁶ en precisión cuádruple, con el quark top, su H_u ligero y todos los pares extra con masa, en tres sorteos de los términos nuevos. El segundo vacío no sigue. Las tres faltas (fuerzas, protón de dimensión 6, masa del up) no son estructurales: las tres se mueven mucho a lo largo de las direcciones planas, aunque ningún punto encontrado las pasa todavía.** *Numerical, búsqueda; «no encontrado» no es «imposible».*
+
+1. **Control pedido por el coordinador: los dos puntos guardados sí se reproducen.** Con la tabla regenerada desde una copia limpia, V = 6·10⁻⁷⁰ y 7·10⁻⁷⁰, y cada ecuación F y D por separado por debajo de 10⁻³³ de la suma de sus términos (aritmética de 40 cifras, `mpmath`). Ahora están guardados con nombres de campo, cargas y todos los coeficientes, y hay un programa `check` que no necesita la tabla. R7510-R7516 se mantienen.
+2. **Qué pasa en grado 9.** No hay ninguna ecuación de un solo término hasta grado 10 (eso sería obstrucción segura). Lo que hay es una ecuación nueva que es un producto: la del campo (12, 0) vale (0,0)·(10,1)·(51,0)·(57,0) × [(11,0)(43,1) − (11,1)(43,0)] × [a·(0,0)(84,1) + b·(1,0)(85,0)]. Cerca del vacío de grado 8 ninguno de los tres factores es cero. La salida más barata es apagar el campo (10, 1), cuyo vev era 1,6·10⁻⁴: con eso el vacío sigue.
+3. **Continuación.** De 18 arranques por ruta en el primer vacío: 9 ceros a grado 9 (7 con top y todos los pares con masa), 8 de 9 siguen de 9 a 10 (5 con todo) y 7 ceros directos de 8 a 10 (los 7 con todo). y_t = 0,79 y peso del H_u del top 1,00 en todos. Las masas contadas al mismo orden que F = 0 y con todos los términos de la tabla dan la misma cuenta en los 34 ceros.
+4. **El segundo vacío (semilla 2) no aguanta:** a grado 9 se mueven 38 de sus ecuaciones, muchas del todo; solo aparecen ceros con 45 a 48 campos y cinco o más pares d sin masa.
+5. **Las tres faltas dependen del punto.** El up no es cero por regla de selección: la matriz up tiene rango 3 a partir de 6 vevs. Las fuerzas se unirían (fallo 0,02) si las masas de los pares fueran libres. Los tripletes que median el protón reciben masa a partir de 6 vevs. Un descenso de dos minutos sobre el up llevó up/top de 2·10⁻¹⁴ a 3·10⁻⁵ y, de paso, el protón de dimensión 6 de 10¹⁸·⁵ a 10⁷·² veces el límite y las fuerzas de 3,0 a 1,95. Aún no pasan.
+6. **En el punto 1 de dos una sola rotación del grupo oculto apaga todos los monomios de W** (los 1524 del primer vacío); en el segundo la búsqueda corta no llegó.
+
+PENDIENTE_RESTO
 
 ---
 

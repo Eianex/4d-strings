@@ -8,6 +8,7 @@
 `move`    points of the set of zeros of degree k around the vacuum (steps along the flat directions, solved again each time), the spread of the three numbers there, and a
           greedy descent for each of them that keeps y_t >= 0.4, top weight >= 0.9 and every pair massive.
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE all TABLE.pkl ZEROS.jsonl OUT.json SECONDS [TAG] [VACUA.json] [LIMIT] [only: skip `up` and `ideal`]
+     ... python FILE push TABLE.pkl THREE.json ZEROS.jsonl OUT.jsonl SECONDS [WHICH DESCENT]
 """
 
 import json
@@ -185,39 +186,70 @@ def move(d, m, p, v, k, seconds):
     ok = lambda q: q["y_t"] >= 0.4 and q["top weight"] >= 0.9 and q["massless"] <= here["massless"]  # noqa: E731
     goals = {"forces": lambda q: q["forces"], "dim 6": lambda q: q["dim 6"], "up/top": lambda q: -np.log10(max(q["up/top"], 1e-300))}
     for name, f in goals.items():
-        x, c, t1, n, acc, fail = v, here, time.time(), 0, 0, 0
-        while time.time() - t1 < seconds / 4 and fail < 4:
-            n += 1
-            base, on = flat(m, x, k)
-            g = np.zeros(2 * len(on))
-            for a, i in enumerate(on):                                   # slope of the goal with the modulus of each vev, by finite differences
-                y = x.copy()
-                y[i] *= np.exp(0.05)
-                g[a] = (f(measure(d, p, y, k)[0]) - f(c)) / 0.05
-            dlt = -(base.T @ (base @ g))
-            done = False
-            if np.abs(dlt).max() > 1e-12:
-                for size in (0.5, 0.2, 0.07, 0.02):
-                    y = x.copy()
-                    e = size * dlt / np.abs(dlt).max()
-                    y[on] = y[on] * np.exp(e[: len(on)] + 1j * e[len(on):])
-                    y, e, _, _ = so.solve(m, y, k, 15)
-                    if e > 1e-9 or np.abs(y).max() > 0.6 or (y != 0).sum() != (x != 0).sum():
-                        continue
-                    q = measure(d, p, y, k)[0]
-                    if ok(q) and f(q) < f(c) - 1e-6:
-                        x, c, acc, done = y, q, acc + 1, True
-                        break
-            fail = 0 if done else fail + 1
-            if not done:                                                 # a random step, to leave a point where the slope along the flat set is zero
-                y = step(m, x, k, rng, 10 ** rng.uniform(-1.5, -0.5))
-                if y is not None and ok(q := measure(d, p, y, k)[0]) and f(q) < f(c):
-                    x, c, acc = y, q, acc + 1
+        x, c, n, acc = descend(d, m, p, v, k, f, ok, seconds / 4, rng, here)
         V = float((m.residual(np.r_[x.real, x.imag], k)[0] ** 2).sum())
         out["descent on " + name] = {"steps": n, "accepted": acc, "start": {t: here[t] for t in ("forces", "dim 6", "up/top")}, "end": c, "largest vev": float(np.abs(x).max()), "least vev": float(np.abs(x[x != 0]).min()), "V in double precision": V,
                                      "v": [[z.real, z.imag] for z in x.tolist()]}
         print("    descent on", name, {t: z for t, z in out["descent on " + name].items() if t != "v"}, flush=True)
     return out
+
+
+def descend(d, m, p, v, k, f, ok, seconds, rng, here=None, show=False):
+    """Projected-gradient descent of the goal f along the set of zeros of degree k: (point, its numbers, steps, accepted)."""
+    x, c, t1, n, acc, fail = v, here or measure(d, p, v, k)[0], time.time(), 0, 0, 0
+    while time.time() - t1 < seconds and fail < 4:
+        n += 1
+        base, on = flat(m, x, k)
+        g = np.zeros(2 * len(on))
+        for a, i in enumerate(on):                                       # slope of the goal with the modulus of each vev, by finite differences
+            y = x.copy()
+            y[i] *= np.exp(0.05)
+            g[a] = (f(measure(d, p, y, k)[0]) - f(c)) / 0.05
+        dlt = -(base.T @ (base @ g))
+        done = False
+        if np.abs(dlt).max() > 1e-12:
+            for size in (0.5, 0.2, 0.07, 0.02):
+                y = x.copy()
+                e = size * dlt / np.abs(dlt).max()
+                y[on] = y[on] * np.exp(e[: len(on)] + 1j * e[len(on):])
+                y, e, _, _ = so.solve(m, y, k, 15)
+                if e > 1e-9 or np.abs(y).max() > 0.6 or (y != 0).sum() != (x != 0).sum():
+                    continue
+                q = measure(d, p, y, k)[0]
+                if ok(q) and f(q) < f(c) - 1e-6:
+                    x, c, acc, done = y, q, acc + 1, True
+                    break
+        fail = 0 if done else fail + 1
+        if not done:                                                     # a random step, to leave a point where the slope along the flat set is zero
+            y = step(m, x, k, rng, 10 ** rng.uniform(-1.5, -0.5))
+            if y is not None and ok(q := measure(d, p, y, k)[0]) and f(q) < f(c):
+                x, c, acc = y, q, acc + 1
+        if show:
+            print("     ", n, acc, round(f(c), 3), {t: float(f"{c[t]:.3g}") for t in ("forces", "forces, octet and W3 chosen", "dim 5", "dim 6", "up/top", "charm/top", "mu GeV")}, c["points"], round(float(np.abs(x).max()), 3), flush=True)
+    return x, c, n, acc
+
+
+def joint(q):
+    """One number for the failures together: forces above 0.5, the proton above its limits (dimension 5 at m_S = 1e10 GeV and dimension 6), up below 1e-6 of the top, charm above 0.03, mu above 1e10 GeV."""
+    return (2 * max(0, q["forces"] - 0.5) + 0.5 * max(0, q["dim 6"]) + 0.7 * max(0, q["dim 5"] - 10) + max(0, -6 - np.log10(max(q["up/top"], 1e-300))) + 2 * max(0, np.log10(q["charm/top"] / 0.03))
+            + 0.6 * max(0, np.log10(max(q["mu GeV"], 1e-300)) - 10))
+
+
+def push(path, three, zeros, out, seconds=600, which="descent on up/top", vacua=None):
+    """From the end of a descent stored by `all`: a longer descent on the failures together, then the certificate in 113-bit numbers and the twelve points (b565_degree9_solve.finish)."""
+    q = json.loads(open(vacua or cn.tw.ru.DATA / "b565_top_rule_vacua.json", encoding="utf8").read())
+    rows = {r["tag"]: r for r in map(json.loads, open(zeros, encoding="utf8")) if r.get("solved")}
+    with open(out, "a", encoding="utf8") as h:
+        for tag, one in json.loads(open(three, encoding="utf8").read()).items():
+            r, k = rows[tag], rows[tag]["degree"]
+            d, m, p = cn.setup(path, k, q[r["vacuum"]]["seed"], 1000 + r["draw"])
+            v = np.array([complex(*z) for z in one["move"][which]["v"]])
+            here = measure(d, p, v, k)[0]
+            ok = lambda z, here=here: z["y_t"] >= 0.4 and z["top weight"] >= 0.9 and z["massless"] <= here["massless"]  # noqa: E731
+            print(tag, "from the end of the", which, "joint cost", round(joint(here), 3), flush=True)
+            x, c, n, acc = descend(d, m, p, v, k, joint, ok, float(seconds), np.random.default_rng(21), here, True)
+            print("   steps", n, "accepted", acc, "joint cost", round(joint(c), 3), c, flush=True)
+            so.finish(d, m, p, x, k, tag + " | after the descents", h, {"vacuum": r["vacuum"], "draw": r["draw"], "start": r["start"], "kind": r["kind"], "route": "descent", "switched off": r.get("switched off"), "one draw of the masses": c})
 
 
 def main(path, zeros, out, seconds=600, tag="", vacua=None, limit=9, only=""):
@@ -247,4 +279,4 @@ def main(path, zeros, out, seconds=600, tag="", vacua=None, limit=9, only=""):
 
 
 if __name__ == "__main__":
-    {"all": main}[sys.argv[1]](*sys.argv[2:])
+    {"all": main, "push": push}[sys.argv[1]](*sys.argv[2:])

@@ -4,6 +4,84 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 25 de diciembre de 2026 (cuarta entrada) · Frente B: cambia la regla para apartar modelos, y el mejor vacío llega a grado 10
+
+**La idea.** Hoy cambia el criterio con el que juzgamos los modelos, por orden del dueño del proyecto: **solo un hecho experimental o una inconsistencia matemática pueden apartar un modelo. Cuántos números hay que elegir a mano, o lo natural que parezca, solo sirve para ordenarlos.** Aplicada la regla, vuelven a estar abiertos unos 18 modelos que habíamos apartado por gusto. Además, el mejor vacío que tenemos aguanta dos pasos más del cálculo, y se arregla casi del todo un problema de signos. **Sigue sin haber ningún punto que lo pase todo.**
+
+**1. La regla nueva y la revisión de 41 filtros (R7600, R7601, R7605 a R7608).** *Juicio razonado sobre los informes, más dos cálculos con código; un programa.* Repasamos todas las pruebas que hemos usado desde el 21 de diciembre para decir «este modelo no vale»:
+
+| tipo de prueba | cuántas | puede apartar |
+|---|---:|---|
+| hecho experimental (tres familias, cargas medidas, vida del protón, masa del top…) | 12 | sí |
+| consistencia matemática (anomalías, que el equilibrio sea de verdad, sin taquiones…) | 10 | sí |
+| suposición nuestra, o con una parte supuesta | 19 | no: solo ordena |
+
+Las suposiciones que más habían apartado:
+
+- **un tope al número de masas elegidas a mano.** Pedíamos que las tres fuerzas se unieran eligiendo como mucho una, dos o tres masas. Lo que se puede exigir es que exista *algún* reparto de masas que las una;
+- **una simetría exacta que proteja al protón.** Lo medido es que el protón dura mucho; basta con que el modelo lo cumpla;
+- **un acoplo directo para el top,** cuando lo medido es solo que el top pesa mucho;
+- **un Higgs protegido por una simetría,** cuando basta con que su masa pueda ajustarse;
+- **que una fuerza oculta explique sola la rotura de la supersimetría:** ningún modelo lo hace.
+
+Vuelven a «abierto»: 551D40AD725A, los contenidos 51, 26 y 30, DEE022226ED3, nueve modelos de la segunda búsqueda ancha, 0D0A9B9832EE, 1DA63C5D8ADB, la fila A0 de Z3 × Z6 y la red 1010 de Golay. Otra veintena pasa de «apartado» a «en reserva» (falla solo una suposición y nadie ha hecho el cálculo que decidiría). Dos pasan de «descartado» a «apartado». **Reabrir no es aprobar: ninguno ha pasado una prueba nueva.**
+
+Siguen apartados, con motivo medido: el contenido 28 (en 67 de 67 equilibrios verdaderos queda sin masa una partícula con color que no existe), B8CDD4279DA2 (siempre una pareja sin masa) y S5c (su top no pasa de 0,17).
+
+Un detalle de honradez: el autor de la revisión propuso al principio reabrir 22 filas de Z3 × Z6. Repitió las fuerzas con todas las masas libres y 31 de 32 siguen fallando: solo se reabre una.
+
+**2. Elegidos contra reproducidos (R7602 a R7604, R7609).** *Calculado con código para B565D9970A05; el resto, de tablas ya publicadas.* Para cada equilibrio comprobado damos dos números: cuántas cantidades se ponen a mano y cuántas de 13 cosas medidas salen bien (grupo y familias, cargas, Higgs ligero, dos relaciones entre las fuerzas, dos vías de desintegración del protón, pares sobrantes pesados, top, tres quarks de tipo up con masa, dos cocientes de masas y neutrinos).
+
+| equilibrio | elegidos | reproducidas de 13 | qué falla siempre |
+|---|---:|---:|---|
+| B565D9970A05, clase 18, si cualquier masa puede elegirse | 8 | 11 | la masa del quark up; un neutrino 60 veces demasiado ligero |
+| el mismo, con las masas a menos de 10 veces de las calculadas | 7 u 8 | 10 | además el protón, por una vía lenta |
+| 551D40AD725A | 5 | 10 (en el 17 % de los sorteos) | protón al borde; faltan cálculos |
+| C14C91A0588D | 3 o más | 8 | neutrinos |
+| E62FC0CF2572 | 5 o más | 5 | dos parejas sin masa, quark up, neutrinos, fuerzas |
+
+En la clase 18, **las tres fuerzas se unen eligiendo dos masas**, y el protón dura bastante si tres partículas con color pesan 2·10¹⁶ GeV en vez de 10⁷ a 3·10⁸. Aviso importante: en un equilibrio ya resuelto las masas están calculadas. «Elegir» una 10⁸ veces mayor es en realidad pedir *otro* equilibrio de la misma familia, que nadie ha buscado. Hasta que exista, vale la fila de 10 de 13.
+
+**3. B565D9970A05: el primer vacío sigue hasta grado 10 (R7560 a R7569).** *Calculado con código; un programa; los números de los términos largos siguen siendo sorteos.* En la entrada anterior no habíamos conseguido conservar ninguno de sus dos equilibrios al añadir términos de nueve campos. Mirado con cuidado, **no había obstrucción**: fallaba una sola condición, y se arregla apagando un campo que valía 0,00016. Con eso el primer equilibrio aguanta a grado 9 y a grado 10 (energía por debajo de 10⁻⁵⁶ con 34 cifras, en tres sorteos), con el top acoplado con 0,79, su Higgs ligero y todas las partículas sobrantes pesadas. El segundo equilibrio no pasa de grado 8.
+
+Sus tres fallos (fuerzas, protón por la vía lenta, masa del quark up) **no son estructurales**: cambian mucho al moverse por las direcciones libres del equilibrio. En un descenso, el cociente entre las masas del up y del top pasó de 10⁻¹⁴ a 2·10⁻⁵, y el protón de 10¹⁸ a 10⁶ veces el límite. Pero ningún punto pasa los tres, y lo ganado se paga en otras pruebas. Fueron pocos arranques y paseos cortos.
+
+De paso se aclaró un susto: otra máquina no había podido reproducir los dos equilibrios guardados. Rehechos desde cero aquí salen con 40 cifras; ahora están guardados con los nombres de los campos y un comprobador pequeño. Falta que la otra máquina lo repita.
+
+**4. El signo de los términos con cuatro campos de giro, casi fijado (R7570 a R7577).** *Deducción a mano más controles con código.* Los «campos de giro» viven en los puntos fijos del espacio interno. Al calcular los números reales de la energía, los términos con cuatro de ellos salían con el tamaño correcto y el signo dudoso. Faltaba una fase en la cuenta: la del campo que se coloca en el infinito. Con ella, el control de simetría pasa sin retocar nada en tres modelos (de 1,77 a 2·10⁻¹⁶ en E16B8B00F3E2; de 0,89 a 10⁻¹⁶ en el contenido 2). **No está cerrado:** la comprobación independiente que se había previsto no se hizo, y en el contenido 2 hay cinco signos que el control no ve. Sale además la **primera fórmula para un término de cinco campos** (cuatro de giro y uno normal): de los cuatro que hay en E16B8B00F3E2, uno vale cero, otro −1,417 y dos no se pudieron determinar.
+
+**5. La «regla del giro» era falsa como estaba escrita (R7460, R7580 a R7587).** *Dos contraejemplos exactos; tres casos demostrados en papel, sin formalizar ni revisar.* En la entrada anterior vimos equilibrios donde miles de términos se cancelan por grupos. Se propuso una regla para domarlos: girando las fuerzas ocultas, todo equilibrio así se convertiría en uno con todos los términos apagados, y bastaría buscar esos. Dos ejemplos exactos la desmienten. Sí es cierta en tres casos concretos; uno de ellos parece ser el de E62FC0CF2572. Consecuencia práctica: **los veredictos «no hay vacío» obtenidos buscando solo términos apagados pesan menos en modelos con campos cargados bajo dos fuerzas ocultas a la vez**, como B565D9970A05. Nueve registros llevan ya el aviso.
+
+**6. E16B8B00F3E2 sigue a una condición (R7550 a R7556, R7470 a R7475).** *Calculado con código.* Tenía una condición de más para estar en equilibrio, con margen de exactamente una, y dijimos que los números reales podían cambiarlo. Calculados los 206 términos de tres campos, los 523 de cuatro y parte de los de cinco, **el margen no cae**. Solo podría caer por términos más largos que aún no sabemos calcular. De 26 modelos con la misma simetría de cuatro pasos, solo este y el contenido 10 la tienen limpia; el contenido 10 sigue sin decidir.
+
+**7. E62FC0CF2572: el desacuerdo se resuelve (R7450, R7451, R7542, R7461 a R7466).** Los dos programas discrepaban en si todas las partículas sobrantes pesan. La autora del primero revisó su cuenta y **da la razón al segundo**: quedan sin masa dos parejas de quarks de tipo d. Un cálculo nuevo dice que ningún conjunto de campos lo arregla a todo orden, pero depende de la regla del punto 5 (con sus hipótesis) y su autora lo está repitiendo tras encontrar un defecto en una de sus reglas: **sin confirmar.**
+
+**Cómo quedan los modelos.**
+
+| modelo | cómo queda | cambio |
+|---|---|---|
+| B565D9970A05 | **abierto**, equilibrio hasta grado 10 | antes hasta grado 8; 10 de 13 con 5 elegidos |
+| 551D40AD725A | **abierto** | estaba apartado por una suposición |
+| E62FC0CF2572 | abierto | dos parejas d sin masa, ya sin desacuerdo |
+| E16B8B00F3E2 | abierto, a una condición | también con los números exactos |
+| C14C91A0588D, contenido 10, contenido 27 | sin cambios | el 27 sigue vivo, debilitado |
+| 51, 26, 30, DEE022226ED3 y otros doce | **abiertos otra vez** | nadie ha buscado aún sus vacíos |
+| contenido 28, B8CDD4279DA2, S5c | apartados | con motivo medido |
+
+En el [mapa](progress/mapa-investigacion.html): 8 vivos, 1 candidato (el arreglo de signos), 128 abiertos, 92 en reserva, 365 apartados, 150 descartados.
+
+**Correcciones nuestras.** La regla del giro (R7460) queda refutada como estaba escrita. El registro que decía que dos equilibrios no se reproducían (R7467) queda superado. Títulos de R7450 y R7451 corregidos. Avisos en unos 50 registros que usaban topes de masas elegidas o simetrías exactas. No sube el estado de ninguno.
+
+**Lo que no está cerrado.**
+- Casi todo sale de un solo programa y nadie más lo ha revisado.
+- Las pruebas del punto 5 se apoyan en teoremas clásicos que su autor nombra pero no abrió.
+- La revisión de filtros cubre desde el 21 de diciembre; lo anterior conserva su estado.
+- Todas las búsquedas exigían supersimetría exacta en el equilibrio. Una primera prueba sin exigirla (8 arranques) no encontró nada y no es concluyente.
+
+**Qué sigue.** Buscar en la familia del primer equilibrio de B565D9970A05 un punto donde las tres partículas con color pesen lo que pide el protón. Subir 551D40AD725A a grado 7 y calcularle protón y neutrinos. Hacer la comprobación independiente de los signos. En marcha, sin conclusiones: `b565-descent`, `local-allorders-scan` y `local-z4r-rest`.
+
+**Registro:** nuevos R7460 a R7467, R7470 a R7475, R7550 a R7556, R7560 a R7569, R7570 a R7577, R7580 a R7587 y R7600 a R7609. Detalle en las secciones 185 a 191 de [la nota](notes/e6-transposition-331.md).
+
 ## 25 de diciembre de 2026 (tercera entrada) · Frente B: un aviso de precisión que cambia lo publicado, y los dos primeros modelos con equilibrio resuelto
 
 **La idea.** Hoy hay una corrección de método y dos avances. La corrección: nuestra forma de comprobar que un punto es un equilibrio no era bastante fina, y varios resultados publicados cambian. Los avances: por primera vez un modelo tiene, en un mismo equilibrio, el quark top y masa para todas las partículas que sobran (B565D9970A05), y otro tiene equilibrio hasta más lejos, con el protón protegido de forma exacta y comprobado por dos programas (E62FC0CF2572). A los dos les falla algo. **Sigue sin haber ningún vacío bueno.**

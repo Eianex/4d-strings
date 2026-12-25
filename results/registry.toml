@@ -21057,7 +21057,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6471", "R6501"]
-assumptions = ["a sample and its neighbours, not a list of all Z3 x Z6 models", "a second method checks 18 spectra; the other 819 have one", "models whose hypercharge acts on hidden roots are left out by the rule"]
+assumptions = ["a sample and its neighbours, not a list of all Z3 x Z6 models", "a second method checks 18 spectra; the other 819 have one", "models whose hypercharge acts on hidden roots are left out by the rule", "owner rule of 2026-12-25 (R7600): forces with at most three chosen masses and m_S between 1 and 10 TeV are criteria of ours; with every mass free see R7605"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6570_r6576_z3xz6_siblings", "agents/opus-5.5-high/scripts/z3xz6_sib_spectra.py", "agents/opus-5.5-high/scripts/z3xz6_sib_hyper.py", "agents/opus-5.5-high/scripts/z3xz6_sib_flat.py", "agents/opus-5.5-high/scripts/z3xz6_sib_deep.py", "agents/opus-5.5-high/scripts/z3xz6_sib_general.py", "agents/opus-5.5-high/scripts/z3xz6_sib_forces.py", "agents/opus-5.5-high/scripts/z3xz6_sib_triplet.py", "agents/opus-5.5-high/scripts/z3xz6_sib_index.py", "agents/opus-5.5-high/data/z3xz6_siblings.json", "agents/opus-5.5-high/data/z3xz6_sib_fields.json", "agents/opus-5.5-high/reports/local-z3xz6-siblings.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -21069,7 +21069,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6125"]
-assumptions = ["the ratio of anomalies A/k = Tr q/12 is checked numerically in the models of R6570"]
+assumptions = ["the ratio of anomalies A/k = Tr q/12 is checked numerically in the models of R6570", "owner rule of 2026-12-25 (R7600): forces with at most three chosen masses and m_S between 1 and 10 TeV are criteria of ours; with every mass free see R7605"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6570_r6576_z3xz6_siblings", "agents/opus-5.5-high/scripts/z3xz6_sib_spectra.py", "agents/opus-5.5-high/scripts/z3xz6_sib_hyper.py", "agents/opus-5.5-high/scripts/z3xz6_sib_flat.py", "agents/opus-5.5-high/scripts/z3xz6_sib_deep.py", "agents/opus-5.5-high/scripts/z3xz6_sib_general.py", "agents/opus-5.5-high/scripts/z3xz6_sib_forces.py", "agents/opus-5.5-high/scripts/z3xz6_sib_triplet.py", "agents/opus-5.5-high/scripts/z3xz6_sib_index.py", "agents/opus-5.5-high/data/z3xz6_siblings.json", "agents/opus-5.5-high/data/z3xz6_sib_fields.json", "agents/opus-5.5-high/reports/local-z3xz6-siblings.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -21081,7 +21081,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6570", "R6571"]
-assumptions = ["one free mass moves all the copies of a type together; in A6 (0, 0) that is not compatible with the set of 55 vevs, where five of the seven fractional colour triplets have a cubic mass (R6309)", "allowed by selection rules, no coefficient; F = 0 is not studied", "in A8 two pairs of type e are lighter than assumed here (R6623), and its up matrix excludes it (R6624)", "the first test left out readings with hypercharge on hidden roots; eight of those pass the rest (R6602, R6603)"]
+assumptions = ["one free mass moves all the copies of a type together; in A6 (0, 0) that is not compatible with the set of 55 vevs, where five of the seven fractional colour triplets have a cubic mass (R6309)", "allowed by selection rules, no coefficient; F = 0 is not studied", "in A8 two pairs of type e are lighter than assumed here (R6623), and its up matrix excludes it (R6624)", "the first test left out readings with hypercharge on hidden roots; eight of those pass the rest (R6602, R6603)", "owner rule of 2026-12-25 (R7600): forces with at most three chosen masses and m_S between 1 and 10 TeV are criteria of ours; with every mass free see R7605"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6570_r6576_z3xz6_siblings", "agents/opus-5.5-high/scripts/z3xz6_sib_spectra.py", "agents/opus-5.5-high/scripts/z3xz6_sib_hyper.py", "agents/opus-5.5-high/scripts/z3xz6_sib_flat.py", "agents/opus-5.5-high/scripts/z3xz6_sib_deep.py", "agents/opus-5.5-high/scripts/z3xz6_sib_general.py", "agents/opus-5.5-high/scripts/z3xz6_sib_forces.py", "agents/opus-5.5-high/scripts/z3xz6_sib_triplet.py", "agents/opus-5.5-high/scripts/z3xz6_sib_index.py", "agents/opus-5.5-high/data/z3xz6_siblings.json", "agents/opus-5.5-high/data/z3xz6_sib_fields.json", "agents/opus-5.5-high/reports/local-z3xz6-siblings.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -21093,7 +21093,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6502", "R6571"]
-assumptions = ["exact certificate on a numerical spectrum"]
+assumptions = ["exact certificate on a numerical spectrum", "owner rule of 2026-12-25 (R7600): forces with at most three chosen masses and m_S between 1 and 10 TeV are criteria of ours; with every mass free see R7605"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6570_r6576_z3xz6_siblings", "agents/opus-5.5-high/scripts/z3xz6_sib_spectra.py", "agents/opus-5.5-high/scripts/z3xz6_sib_hyper.py", "agents/opus-5.5-high/scripts/z3xz6_sib_flat.py", "agents/opus-5.5-high/scripts/z3xz6_sib_deep.py", "agents/opus-5.5-high/scripts/z3xz6_sib_general.py", "agents/opus-5.5-high/scripts/z3xz6_sib_forces.py", "agents/opus-5.5-high/scripts/z3xz6_sib_triplet.py", "agents/opus-5.5-high/scripts/z3xz6_sib_index.py", "agents/opus-5.5-high/data/z3xz6_siblings.json", "agents/opus-5.5-high/data/z3xz6_sib_fields.json", "agents/opus-5.5-high/reports/local-z3xz6-siblings.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -21105,7 +21105,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6572"]
-assumptions = ["the picture-changing rule used has nine roots per plane; the exact one has three. With it the e pairs of A8 have rank 4 of 6 up to order 6 (R6623); A6 (1, 2) has not been repeated with the exact rule", "allowed does not mean heavy", "with the stricter rule of R6541 and all neutral fields on, the d, e and weak-triplet orders of A6 (1, 2) stay at four vevs or fewer; with a matter parity they rise (R6543)"]
+assumptions = ["the picture-changing rule used has nine roots per plane; the exact one has three. With it the e pairs of A8 have rank 4 of 6 up to order 6 (R6623); A6 (1, 2) has not been repeated with the exact rule", "allowed does not mean heavy", "with the stricter rule of R6541 and all neutral fields on, the d, e and weak-triplet orders of A6 (1, 2) stay at four vevs or fewer; with a matter parity they rise (R6543)", "owner rule of 2026-12-25 (R7600): forces with at most three chosen masses and m_S between 1 and 10 TeV are criteria of ours; with every mass free see R7605"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6570_r6576_z3xz6_siblings", "agents/opus-5.5-high/scripts/z3xz6_sib_spectra.py", "agents/opus-5.5-high/scripts/z3xz6_sib_hyper.py", "agents/opus-5.5-high/scripts/z3xz6_sib_flat.py", "agents/opus-5.5-high/scripts/z3xz6_sib_deep.py", "agents/opus-5.5-high/scripts/z3xz6_sib_general.py", "agents/opus-5.5-high/scripts/z3xz6_sib_forces.py", "agents/opus-5.5-high/scripts/z3xz6_sib_triplet.py", "agents/opus-5.5-high/scripts/z3xz6_sib_index.py", "agents/opus-5.5-high/data/z3xz6_siblings.json", "agents/opus-5.5-high/data/z3xz6_sib_fields.json", "agents/opus-5.5-high/reports/local-z3xz6-siblings.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -21117,7 +21117,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6570"]
-assumptions = ["one loop, no string thresholds; those of R6581 move the miss by 0.04 at most"]
+assumptions = ["one loop, no string thresholds; those of R6581 move the miss by 0.04 at most", "owner rule of 2026-12-25 (R7600): forces with at most three chosen masses and m_S between 1 and 10 TeV are criteria of ours; with every mass free see R7605"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6570_r6576_z3xz6_siblings", "agents/opus-5.5-high/scripts/z3xz6_sib_spectra.py", "agents/opus-5.5-high/scripts/z3xz6_sib_hyper.py", "agents/opus-5.5-high/scripts/z3xz6_sib_flat.py", "agents/opus-5.5-high/scripts/z3xz6_sib_deep.py", "agents/opus-5.5-high/scripts/z3xz6_sib_general.py", "agents/opus-5.5-high/scripts/z3xz6_sib_forces.py", "agents/opus-5.5-high/scripts/z3xz6_sib_triplet.py", "agents/opus-5.5-high/scripts/z3xz6_sib_index.py", "agents/opus-5.5-high/data/z3xz6_siblings.json", "agents/opus-5.5-high/data/z3xz6_sib_fields.json", "agents/opus-5.5-high/reports/local-z3xz6-siblings.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -21129,7 +21129,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6572"]
-assumptions = ["contents of A6 (0, 0) and (1, 2)", "superpartners between 1 and 10 TeV"]
+assumptions = ["contents of A6 (0, 0) and (1, 2)", "superpartners between 1 and 10 TeV", "owner rule of 2026-12-25 (R7600): forces with at most three chosen masses and m_S between 1 and 10 TeV are criteria of ours; with every mass free see R7605"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6570_r6576_z3xz6_siblings", "agents/opus-5.5-high/scripts/z3xz6_sib_spectra.py", "agents/opus-5.5-high/scripts/z3xz6_sib_hyper.py", "agents/opus-5.5-high/scripts/z3xz6_sib_flat.py", "agents/opus-5.5-high/scripts/z3xz6_sib_deep.py", "agents/opus-5.5-high/scripts/z3xz6_sib_general.py", "agents/opus-5.5-high/scripts/z3xz6_sib_forces.py", "agents/opus-5.5-high/scripts/z3xz6_sib_triplet.py", "agents/opus-5.5-high/scripts/z3xz6_sib_index.py", "agents/opus-5.5-high/data/z3xz6_siblings.json", "agents/opus-5.5-high/data/z3xz6_sib_fields.json", "agents/opus-5.5-high/reports/local-z3xz6-siblings.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -21537,7 +21537,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6471"]
-assumptions = ["spectra of five rows by two programs, the rest by one", "one reading (B18) is undecided", "F = 0 is not studied"]
+assumptions = ["spectra of five rows by two programs, the rest by one", "one reading (B18) is undecided", "F = 0 is not studied", "owner rule of 2026-12-25 (R7600): forces with at most three chosen masses and m_S between 1 and 10 TeV are criteria of ours; with every mass free see R7605"]
 evidence = ["agents/opus-5.5-high/scripts/larger_groups_table.py", "agents/opus-5.5-high/data/larger_groups.json", "agents/opus-5.5-high/reports/local-larger-groups.md", "agents/opus-5.5-high/scripts/larger_groups_point.py", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -21549,7 +21549,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6600"]
-assumptions = ["exact certificates on a numerical spectrum"]
+assumptions = ["exact certificates on a numerical spectrum", "owner rule of 2026-12-25 (R7600): forces with at most three chosen masses and m_S between 1 and 10 TeV are criteria of ours; with every mass free see R7605"]
 evidence = ["agents/opus-5.5-high/scripts/larger_groups_table.py", "agents/opus-5.5-high/data/larger_groups.json", "agents/opus-5.5-high/reports/local-larger-groups.md", "agents/opus-5.5-high/scripts/larger_groups_cert.py", "agents/opus-5.5-high/scripts/larger_groups_flat.py", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -21561,7 +21561,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6600", "R6572"]
-assumptions = ["orders from charges, sectors and H-momentum; the right-momentum rule of R6541 is not used, so they are lower bounds", "A1 and B31 (0, 0) need three free masses, against two in A6", "F = 0, a light Higgs, the proton and thresholds are not studied"]
+assumptions = ["orders from charges, sectors and H-momentum; the right-momentum rule of R6541 is not used, so they are lower bounds", "A1 and B31 (0, 0) need three free masses, against two in A6", "F = 0, a light Higgs, the proton and thresholds are not studied", "owner rule of 2026-12-25 (R7600): forces with at most three chosen masses and m_S between 1 and 10 TeV are criteria of ours; with every mass free see R7605"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6600_r6605_larger_groups", "agents/opus-5.5-high/scripts/larger_groups_table.py", "agents/opus-5.5-high/data/larger_groups.json", "agents/opus-5.5-high/reports/local-larger-groups.md", "agents/opus-5.5-high/scripts/larger_groups_deep.py", "agents/opus-5.5-high/scripts/larger_groups_forces.py", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -21573,7 +21573,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6602"]
-assumptions = ["orders from charges, sectors and H-momentum; the right-momentum rule of R6541 is not used, so they are lower bounds", "8 of the 71 searches stopped at the node limit"]
+assumptions = ["orders from charges, sectors and H-momentum; the right-momentum rule of R6541 is not used, so they are lower bounds", "8 of the 71 searches stopped at the node limit", "owner rule of 2026-12-25 (R7600): forces with at most three chosen masses and m_S between 1 and 10 TeV are criteria of ours; with every mass free see R7605"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6600_r6605_larger_groups", "agents/opus-5.5-high/scripts/larger_groups_table.py", "agents/opus-5.5-high/data/larger_groups.json", "agents/opus-5.5-high/reports/local-larger-groups.md", "agents/opus-5.5-high/scripts/larger_groups_hyper.py", "agents/opus-5.5-high/scripts/larger_groups_more.py", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -21585,7 +21585,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6603"]
-assumptions = ["orders from charges, sectors and H-momentum; the right-momentum rule of R6541 is not used, so they are lower bounds", "the measure of 23 was added after seeing the results"]
+assumptions = ["orders from charges, sectors and H-momentum; the right-momentum rule of R6541 is not used, so they are lower bounds", "the measure of 23 was added after seeing the results", "owner rule of 2026-12-25 (R7600): forces with at most three chosen masses and m_S between 1 and 10 TeV are criteria of ours; with every mass free see R7605"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6600_r6605_larger_groups", "agents/opus-5.5-high/scripts/larger_groups_table.py", "agents/opus-5.5-high/data/larger_groups.json", "agents/opus-5.5-high/reports/local-larger-groups.md", "agents/opus-5.5-high/scripts/larger_groups_mild.py", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -21597,7 +21597,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6603"]
-assumptions = ["no thresholds"]
+assumptions = ["no thresholds", "owner rule of 2026-12-25 (R7600): forces with at most three chosen masses and m_S between 1 and 10 TeV are criteria of ours; with every mass free see R7605"]
 evidence = ["agents/opus-5.5-high/scripts/larger_groups_table.py", "agents/opus-5.5-high/data/larger_groups.json", "agents/opus-5.5-high/reports/local-larger-groups.md", "agents/opus-5.5-high/scripts/larger_groups_more.py", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -23790,7 +23790,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6590"]
-assumptions = ["a search: not found is not impossible: the absence in 26 is a least-squares minimum from many starts, no exact certificate", "a test of D = 0 on the Cartan part, or with one component per multiplet, can fail in both directions"]
+assumptions = ["a search: not found is not impossible: the absence in 26 is a least-squares minimum from many starts, no exact certificate", "a test of D = 0 on the Cartan part, or with one component per multiplet, can fail in both directions", "owner rule of 2026-12-25 (R7600): for content 26 the exact Z3 and the bound of 50 on ratios of |v|^2 are choices of ours; with matter parity only it is open (R7601)"]
 evidence = ["agents/opus-5.5-high/scripts/a2cubed_filters_dflat.py", "agents/opus-5.5-high/scripts/a2cubed_filters_protect.py", "agents/opus-5.5-high/data/a2cubed_filters_second.jsonl", "agents/opus-5.5-high/reports/a2cubed-filters.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -25483,7 +25483,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7162"]
-assumptions = ["exact integers; any mixture of light Higgs", "only one of the four classes has net 0 charged singlets", "one code, one author", "2026-12-25 (b): an argument that takes every term of W as independent (generic coefficients, hence every term of W off) is not a bound where a non-abelian hidden symmetry relates the coefficients: in B565D9970A05 up to 1524 terms that are on cancel in groups (R7516). Whatever here rests on that argument is to be revisited with W written in hidden invariants"]
+assumptions = ["exact integers; any mixture of light Higgs", "only one of the four classes has net 0 charged singlets", "one code, one author", "2026-12-25 (b): an argument that takes every term of W as independent (generic coefficients, hence every term of W off) is not a bound where a non-abelian hidden symmetry relates the coefficients: in B565D9970A05 up to 1524 terms that are on cancel in groups (R7516). Whatever here rests on that argument is to be revisited with W written in hidden invariants", "2026-12-25: where this result relies on every term of W being off, such a count reaches vacua whose terms cancel only through the rotation rule R7460, which is refuted as written; it holds under the hypotheses of R7582 to R7584 (torus times SU(2) with singlets and doublets, or no Fayet-Iliopoulos term), which were not checked for this content"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7160_r7166_and_r7300_r7308_baryon_triality", "agents/opus-5.5-high/scripts/triality_bounds_classes.py", "agents/opus-5.5-high/scripts/triality_bounds_terms.py", "agents/opus-5.5-high/scripts/triality_bounds_exact.py", "agents/opus-5.5-high/scripts/triality_bounds_first.py", "agents/opus-5.5-high/scripts/triality_bounds_anyorder.py", "agents/opus-5.5-high/scripts/triality_bounds_check.py", "agents/opus-5.5-high/data/triality_bounds_classes.json", "agents/opus-5.5-high/data/triality_bounds_first.jsonl", "agents/opus-5.5-high/data/triality_bounds_set_9096.json", "agents/opus-5.5-high/data/triality_bounds_set_9096_b.json", "agents/opus-5.5-high/reports/local-triality-bounds.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -25495,7 +25495,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7301"]
-assumptions = ["a candidate, not a vacuum: F = 0 is not solved", "mu first at eight vevs, about 2e12 GeV g_st: a light Higgs would need a cancellation", "one code, one author", "2026-12-25 (b): an argument that takes every term of W as independent (generic coefficients, hence every term of W off) is not a bound where a non-abelian hidden symmetry relates the coefficients: in B565D9970A05 up to 1524 terms that are on cancel in groups (R7516). Whatever here rests on that argument is to be revisited with W written in hidden invariants"]
+assumptions = ["a candidate, not a vacuum: F = 0 is not solved", "mu first at eight vevs, about 2e12 GeV g_st: a light Higgs would need a cancellation", "one code, one author", "2026-12-25 (b): an argument that takes every term of W as independent (generic coefficients, hence every term of W off) is not a bound where a non-abelian hidden symmetry relates the coefficients: in B565D9970A05 up to 1524 terms that are on cancel in groups (R7516). Whatever here rests on that argument is to be revisited with W written in hidden invariants", "2026-12-25: where this result relies on every term of W being off, such a count reaches vacua whose terms cancel only through the rotation rule R7460, which is refuted as written; it holds under the hypotheses of R7582 to R7584 (torus times SU(2) with singlets and doublets, or no Fayet-Iliopoulos term), which were not checked for this content"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7160_r7166_and_r7300_r7308_baryon_triality", "agents/opus-5.5-high/scripts/triality_bounds_classes.py", "agents/opus-5.5-high/scripts/triality_bounds_terms.py", "agents/opus-5.5-high/scripts/triality_bounds_exact.py", "agents/opus-5.5-high/scripts/triality_bounds_first.py", "agents/opus-5.5-high/scripts/triality_bounds_anyorder.py", "agents/opus-5.5-high/scripts/triality_bounds_check.py", "agents/opus-5.5-high/data/triality_bounds_classes.json", "agents/opus-5.5-high/data/triality_bounds_first.jsonl", "agents/opus-5.5-high/data/triality_bounds_set_9096.json", "agents/opus-5.5-high/data/triality_bounds_set_9096_b.json", "agents/opus-5.5-high/reports/local-triality-bounds.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -25591,7 +25591,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7340"]
-assumptions = ["exact integers; higher orders of the other masses are open", "one code, one author", "2026-12-25 (b): an argument that takes every term of W as independent (generic coefficients, hence every term of W off) is not a bound where a non-abelian hidden symmetry relates the coefficients: in B565D9970A05 up to 1524 terms that are on cancel in groups (R7516). Whatever here rests on that argument is to be revisited with W written in hidden invariants"]
+assumptions = ["exact integers; higher orders of the other masses are open", "one code, one author", "2026-12-25 (b): an argument that takes every term of W as independent (generic coefficients, hence every term of W off) is not a bound where a non-abelian hidden symmetry relates the coefficients: in B565D9970A05 up to 1524 terms that are on cancel in groups (R7516). Whatever here rests on that argument is to be revisited with W written in hidden invariants", "2026-12-25: where this result relies on every term of W being off, such a count reaches vacua whose terms cancel only through the rotation rule R7460, which is refuted as written; it holds under the hypotheses of R7582 to R7584 (torus times SU(2) with singlets and doublets, or no Fayet-Iliopoulos term), which were not checked for this content"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7340_r7344_contents_27_and_47", "agents/opus-5.5-high/scripts/triality_old_classes.py", "agents/opus-5.5-high/scripts/triality_old_ceiling.py", "agents/opus-5.5-high/scripts/triality_old_high.py", "agents/opus-5.5-high/scripts/triality_old_tree.py", "agents/opus-5.5-high/scripts/triality_old_fcheck.py", "agents/opus-5.5-high/scripts/triality_old_evaluate.py", "agents/opus-5.5-high/scripts/triality_old_lepton.py", "agents/opus-5.5-high/scripts/triality_old_weights.py", "agents/opus-5.5-high/data/triality_old_classes_27.json", "agents/opus-5.5-high/data/triality_old_classes_47.json", "agents/opus-5.5-high/data/triality_old_sets.json", "agents/opus-5.5-high/reports/local-triality-old.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -25603,7 +25603,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R6953", "R6844"]
-assumptions = ["6 to 17 equations with a single term, for W to degree 3 to 8", "one code, one author", "2026-12-25 (b): an argument that takes every term of W as independent (generic coefficients, hence every term of W off) is not a bound where a non-abelian hidden symmetry relates the coefficients: in B565D9970A05 up to 1524 terms that are on cancel in groups (R7516). Whatever here rests on that argument is to be revisited with W written in hidden invariants"]
+assumptions = ["6 to 17 equations with a single term, for W to degree 3 to 8", "one code, one author", "2026-12-25 (b): an argument that takes every term of W as independent (generic coefficients, hence every term of W off) is not a bound where a non-abelian hidden symmetry relates the coefficients: in B565D9970A05 up to 1524 terms that are on cancel in groups (R7516). Whatever here rests on that argument is to be revisited with W written in hidden invariants", "2026-12-25: where this result relies on every term of W being off, such a count reaches vacua whose terms cancel only through the rotation rule R7460, which is refuted as written; it holds under the hypotheses of R7582 to R7584 (torus times SU(2) with singlets and doublets, or no Fayet-Iliopoulos term), which were not checked for this content"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7340_r7344_contents_27_and_47", "agents/opus-5.5-high/scripts/triality_old_classes.py", "agents/opus-5.5-high/scripts/triality_old_ceiling.py", "agents/opus-5.5-high/scripts/triality_old_high.py", "agents/opus-5.5-high/scripts/triality_old_tree.py", "agents/opus-5.5-high/scripts/triality_old_fcheck.py", "agents/opus-5.5-high/scripts/triality_old_evaluate.py", "agents/opus-5.5-high/scripts/triality_old_lepton.py", "agents/opus-5.5-high/scripts/triality_old_weights.py", "agents/opus-5.5-high/data/triality_old_classes_27.json", "agents/opus-5.5-high/data/triality_old_classes_47.json", "agents/opus-5.5-high/data/triality_old_sets.json", "agents/opus-5.5-high/reports/local-triality-old.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -25615,7 +25615,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7342"]
-assumptions = ["that condition, no equation with a single term, turned out too weak: R7344 shows that this set cannot give F = 0", "one-loop forces need two chosen masses besides eps = 0.5, where the size of mu asks for 0.02 (heuristic)", "2026-12-25: in the published 30-vev set a light Higgs needs three tuned entries, not one (R7324)", "one code, one author", "2026-12-25 (b): an argument that takes every term of W as independent (generic coefficients, hence every term of W off) is not a bound where a non-abelian hidden symmetry relates the coefficients: in B565D9970A05 up to 1524 terms that are on cancel in groups (R7516). Whatever here rests on that argument is to be revisited with W written in hidden invariants"]
+assumptions = ["that condition, no equation with a single term, turned out too weak: R7344 shows that this set cannot give F = 0", "one-loop forces need two chosen masses besides eps = 0.5, where the size of mu asks for 0.02 (heuristic)", "2026-12-25: in the published 30-vev set a light Higgs needs three tuned entries, not one (R7324)", "one code, one author", "2026-12-25 (b): an argument that takes every term of W as independent (generic coefficients, hence every term of W off) is not a bound where a non-abelian hidden symmetry relates the coefficients: in B565D9970A05 up to 1524 terms that are on cancel in groups (R7516). Whatever here rests on that argument is to be revisited with W written in hidden invariants", "2026-12-25: where this result relies on every term of W being off, such a count reaches vacua whose terms cancel only through the rotation rule R7460, which is refuted as written; it holds under the hypotheses of R7582 to R7584 (torus times SU(2) with singlets and doublets, or no Fayet-Iliopoulos term), which were not checked for this content"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7340_r7344_contents_27_and_47", "agents/opus-5.5-high/scripts/triality_old_classes.py", "agents/opus-5.5-high/scripts/triality_old_ceiling.py", "agents/opus-5.5-high/scripts/triality_old_high.py", "agents/opus-5.5-high/scripts/triality_old_tree.py", "agents/opus-5.5-high/scripts/triality_old_fcheck.py", "agents/opus-5.5-high/scripts/triality_old_evaluate.py", "agents/opus-5.5-high/scripts/triality_old_lepton.py", "agents/opus-5.5-high/scripts/triality_old_weights.py", "agents/opus-5.5-high/data/triality_old_classes_27.json", "agents/opus-5.5-high/data/triality_old_classes_47.json", "agents/opus-5.5-high/data/triality_old_sets.json", "agents/opus-5.5-high/reports/local-triality-old.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -25627,7 +25627,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7343"]
-assumptions = ["the stronger condition was added after the criterion was written, once the set was found", "exact in the exponents of W; generic coefficients are a hypothesis: those of the string are not free", "F = 0 with W different from zero stays open for other sets; terms of degree 9 or more not included", "2026-12-25: the strong F condition used here is necessary, not sufficient: see R7254", "one code, one author", "2026-12-25 (b): an argument that takes every term of W as independent (generic coefficients, hence every term of W off) is not a bound where a non-abelian hidden symmetry relates the coefficients: in B565D9970A05 up to 1524 terms that are on cancel in groups (R7516). Whatever here rests on that argument is to be revisited with W written in hidden invariants"]
+assumptions = ["the stronger condition was added after the criterion was written, once the set was found", "exact in the exponents of W; generic coefficients are a hypothesis: those of the string are not free", "F = 0 with W different from zero stays open for other sets; terms of degree 9 or more not included", "2026-12-25: the strong F condition used here is necessary, not sufficient: see R7254", "one code, one author", "2026-12-25 (b): an argument that takes every term of W as independent (generic coefficients, hence every term of W off) is not a bound where a non-abelian hidden symmetry relates the coefficients: in B565D9970A05 up to 1524 terms that are on cancel in groups (R7516). Whatever here rests on that argument is to be revisited with W written in hidden invariants", "2026-12-25: where this result relies on every term of W being off, such a count reaches vacua whose terms cancel only through the rotation rule R7460, which is refuted as written; it holds under the hypotheses of R7582 to R7584 (torus times SU(2) with singlets and doublets, or no Fayet-Iliopoulos term), which were not checked for this content"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7340_r7344_contents_27_and_47", "agents/opus-5.5-high/scripts/triality_old_classes.py", "agents/opus-5.5-high/scripts/triality_old_ceiling.py", "agents/opus-5.5-high/scripts/triality_old_high.py", "agents/opus-5.5-high/scripts/triality_old_tree.py", "agents/opus-5.5-high/scripts/triality_old_fcheck.py", "agents/opus-5.5-high/scripts/triality_old_evaluate.py", "agents/opus-5.5-high/scripts/triality_old_lepton.py", "agents/opus-5.5-high/scripts/triality_old_weights.py", "agents/opus-5.5-high/data/triality_old_classes_27.json", "agents/opus-5.5-high/data/triality_old_classes_47.json", "agents/opus-5.5-high/data/triality_old_sets.json", "agents/opus-5.5-high/reports/local-triality-old.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -26143,7 +26143,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7505"]
-assumptions = ["a generic count: special coefficients could give solutions", "one code, one author", "2026-12-25 (b): an argument that takes every term of W as independent (generic coefficients, hence every term of W off) is not a bound where a non-abelian hidden symmetry relates the coefficients: in B565D9970A05 up to 1524 terms that are on cancel in groups (R7516). Whatever here rests on that argument is to be revisited with W written in hidden invariants"]
+assumptions = ["a generic count: special coefficients could give solutions", "one code, one author", "2026-12-25 (b): an argument that takes every term of W as independent (generic coefficients, hence every term of W off) is not a bound where a non-abelian hidden symmetry relates the coefficients: in B565D9970A05 up to 1524 terms that are on cancel in groups (R7516). Whatever here rests on that argument is to be revisited with W written in hidden invariants", "2026-12-25: where this result relies on every term of W being off, such a count reaches vacua whose terms cancel only through the rotation rule R7460, which is refuted as written; it holds under the hypotheses of R7582 to R7584 (torus times SU(2) with singlets and doublets, or no Fayet-Iliopoulos term), which were not checked for this content"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7500_r7507_half_turn_of_content_28", "agents/opus-5.5-high/scripts/a2cubed_28_z4r_allorders.py", "agents/opus-5.5-high/scripts/a2cubed_28_z4r_anomaly.py", "agents/opus-5.5-high/scripts/a2cubed_28_z4r_anyorder.py", "agents/opus-5.5-high/scripts/a2cubed_28_z4r_closest.py", "agents/opus-5.5-high/scripts/a2cubed_28_z4r_follow.py", "agents/opus-5.5-high/scripts/a2cubed_28_z4r_gamma.py", "agents/opus-5.5-high/scripts/a2cubed_28_z4r_labels.py", "agents/opus-5.5-high/scripts/a2cubed_28_z4r_masses.py", "agents/opus-5.5-high/scripts/a2cubed_28_z4r_near.py", "agents/opus-5.5-high/scripts/a2cubed_28_z4r_orders.py", "agents/opus-5.5-high/scripts/a2cubed_28_z4r_physics.py", "agents/opus-5.5-high/scripts/a2cubed_28_z4r_sets.py", "agents/opus-5.5-high/scripts/a2cubed_28_z4r_symmetry.py", "agents/opus-5.5-high/scripts/a2cubed_28_z4r_terms.py", "agents/opus-5.5-high/scripts/a2cubed_28_z4r_vacuum.py", "agents/opus-5.5-high/scripts/a2cubed_28_z4r_walk.py", "agents/opus-5.5-high/data/a2cubed_28_z4r.json", "agents/opus-5.5-high/reports/a2cubed-28-z4r.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -26455,7 +26455,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7250"]
-assumptions = ["so that condition (R7344) is not sufficient", "one code, one author", "2026-12-25 (b): an argument that takes every term of W as independent (generic coefficients, hence every term of W off) is not a bound where a non-abelian hidden symmetry relates the coefficients: in B565D9970A05 up to 1524 terms that are on cancel in groups (R7516). Whatever here rests on that argument is to be revisited with W written in hidden invariants"]
+assumptions = ["so that condition (R7344) is not sufficient", "one code, one author", "2026-12-25 (b): an argument that takes every term of W as independent (generic coefficients, hence every term of W off) is not a bound where a non-abelian hidden symmetry relates the coefficients: in B565D9970A05 up to 1524 terms that are on cancel in groups (R7516). Whatever here rests on that argument is to be revisited with W written in hidden invariants", "2026-12-25: where this result relies on every term of W being off, such a count reaches vacua whose terms cancel only through the rotation rule R7460, which is refuted as written; it holds under the hypotheses of R7582 to R7584 (torus times SU(2) with singlets and doublets, or no Fayet-Iliopoulos term), which were not checked for this content"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7250_r7255_walks_in_b565d9970a05", "agents/opus-5.5-high/scripts/b565_anneal.py", "agents/opus-5.5-high/scripts/b565_ceiling.py", "agents/opus-5.5-high/scripts/b565_classes.py", "agents/opus-5.5-high/scripts/b565_sets.py", "agents/opus-5.5-high/scripts/b565_walk.py", "agents/opus-5.5-high/scripts/b565_weights.py", "agents/opus-5.5-high/data/b565_ceiling.json", "agents/opus-5.5-high/data/b565_classes.json", "agents/opus-5.5-high/data/b565_sets_class23.jsonl", "agents/opus-5.5-high/data/b565_vacua.json", "agents/opus-5.5-high/reports/b565-walk.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -26479,7 +26479,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7078"]
-assumptions = ["(m - r + 1)(n - r + 1) conditions, standard algebra", "the colour triplets stay heavy and leptons do not mix with H_d under B + L - 2Y", "one code, one author"]
+assumptions = ["(m - r + 1)(n - r + 1) conditions, standard algebra", "the colour triplets stay heavy and leptons do not mix with H_d under B + L - 2Y", "one code, one author", "owner rule of 2026-12-25 (R7600): \"no content passes\" holds with the limit of one chosen mass, which is a criterion of ours; with two, 551D40AD725A passes the points examined"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7320_r7328_one_tuned_doublet", "agents/opus-5.5-high/scripts/tuned_higgs_27.py", "agents/opus-5.5-high/scripts/tuned_higgs_551d.py", "agents/opus-5.5-high/scripts/tuned_higgs_classes.py", "agents/opus-5.5-high/scripts/tuned_higgs_count.py", "agents/opus-5.5-high/scripts/tuned_higgs_cut.py", "agents/opus-5.5-high/scripts/tuned_higgs_draws.py", "agents/opus-5.5-high/scripts/tuned_higgs_invent.py", "agents/opus-5.5-high/scripts/tuned_higgs_search.py", "agents/opus-5.5-high/scripts/tuned_higgs_table.py", "agents/opus-5.5-high/scripts/tuned_higgs_terms.py", "agents/opus-5.5-high/scripts/tuned_higgs_vacua.py", "agents/opus-5.5-high/data/tuned_higgs_27.json", "agents/opus-5.5-high/data/tuned_higgs_551d.json", "agents/opus-5.5-high/data/tuned_higgs_b8_vacua.json", "agents/opus-5.5-high/data/tuned_higgs_classes.json", "agents/opus-5.5-high/data/tuned_higgs_count.json", "agents/opus-5.5-high/data/tuned_higgs_draws.json", "agents/opus-5.5-high/data/tuned_higgs_invent.json", "agents/opus-5.5-high/data/tuned_higgs_sets.json", "agents/opus-5.5-high/reports/local-tuned-higgs.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -26491,7 +26491,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7192"]
-assumptions = ["agrees with the ten classes of content 37 and the five of B8CDD4279DA2", "one code, one author"]
+assumptions = ["agrees with the ten classes of content 37 and the five of B8CDD4279DA2", "one code, one author", "owner rule of 2026-12-25 (R7600): \"no content passes\" holds with the limit of one chosen mass, which is a criterion of ours; with two, 551D40AD725A passes the points examined"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7320_r7328_one_tuned_doublet", "agents/opus-5.5-high/scripts/tuned_higgs_27.py", "agents/opus-5.5-high/scripts/tuned_higgs_551d.py", "agents/opus-5.5-high/scripts/tuned_higgs_classes.py", "agents/opus-5.5-high/scripts/tuned_higgs_count.py", "agents/opus-5.5-high/scripts/tuned_higgs_cut.py", "agents/opus-5.5-high/scripts/tuned_higgs_draws.py", "agents/opus-5.5-high/scripts/tuned_higgs_invent.py", "agents/opus-5.5-high/scripts/tuned_higgs_search.py", "agents/opus-5.5-high/scripts/tuned_higgs_table.py", "agents/opus-5.5-high/scripts/tuned_higgs_terms.py", "agents/opus-5.5-high/scripts/tuned_higgs_vacua.py", "agents/opus-5.5-high/data/tuned_higgs_27.json", "agents/opus-5.5-high/data/tuned_higgs_551d.json", "agents/opus-5.5-high/data/tuned_higgs_b8_vacua.json", "agents/opus-5.5-high/data/tuned_higgs_classes.json", "agents/opus-5.5-high/data/tuned_higgs_count.json", "agents/opus-5.5-high/data/tuned_higgs_draws.json", "agents/opus-5.5-high/data/tuned_higgs_invent.json", "agents/opus-5.5-high/data/tuned_higgs_sets.json", "agents/opus-5.5-high/reports/local-tuned-higgs.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -26503,7 +26503,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7210"]
-assumptions = ["100 draws in each of the 11 tunable ones; the twelfth has nothing to tune", "one code, one author"]
+assumptions = ["100 draws in each of the 11 tunable ones; the twelfth has nothing to tune", "one code, one author", "owner rule of 2026-12-25 (R7600): \"no content passes\" holds with the limit of one chosen mass, which is a criterion of ours; with two, 551D40AD725A passes the points examined"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7320_r7328_one_tuned_doublet", "agents/opus-5.5-high/scripts/tuned_higgs_27.py", "agents/opus-5.5-high/scripts/tuned_higgs_551d.py", "agents/opus-5.5-high/scripts/tuned_higgs_classes.py", "agents/opus-5.5-high/scripts/tuned_higgs_count.py", "agents/opus-5.5-high/scripts/tuned_higgs_cut.py", "agents/opus-5.5-high/scripts/tuned_higgs_draws.py", "agents/opus-5.5-high/scripts/tuned_higgs_invent.py", "agents/opus-5.5-high/scripts/tuned_higgs_search.py", "agents/opus-5.5-high/scripts/tuned_higgs_table.py", "agents/opus-5.5-high/scripts/tuned_higgs_terms.py", "agents/opus-5.5-high/scripts/tuned_higgs_vacua.py", "agents/opus-5.5-high/data/tuned_higgs_27.json", "agents/opus-5.5-high/data/tuned_higgs_551d.json", "agents/opus-5.5-high/data/tuned_higgs_b8_vacua.json", "agents/opus-5.5-high/data/tuned_higgs_classes.json", "agents/opus-5.5-high/data/tuned_higgs_count.json", "agents/opus-5.5-high/data/tuned_higgs_draws.json", "agents/opus-5.5-high/data/tuned_higgs_invent.json", "agents/opus-5.5-high/data/tuned_higgs_sets.json", "agents/opus-5.5-high/reports/local-tuned-higgs.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -26515,7 +26515,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7322"]
-assumptions = ["4e-13 is needed; the sets do not solve F = 0", "one code, one author"]
+assumptions = ["4e-13 is needed; the sets do not solve F = 0", "one code, one author", "owner rule of 2026-12-25 (R7600): \"no content passes\" holds with the limit of one chosen mass, which is a criterion of ours; with two, 551D40AD725A passes the points examined"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7320_r7328_one_tuned_doublet", "agents/opus-5.5-high/scripts/tuned_higgs_27.py", "agents/opus-5.5-high/scripts/tuned_higgs_551d.py", "agents/opus-5.5-high/scripts/tuned_higgs_classes.py", "agents/opus-5.5-high/scripts/tuned_higgs_count.py", "agents/opus-5.5-high/scripts/tuned_higgs_cut.py", "agents/opus-5.5-high/scripts/tuned_higgs_draws.py", "agents/opus-5.5-high/scripts/tuned_higgs_invent.py", "agents/opus-5.5-high/scripts/tuned_higgs_search.py", "agents/opus-5.5-high/scripts/tuned_higgs_table.py", "agents/opus-5.5-high/scripts/tuned_higgs_terms.py", "agents/opus-5.5-high/scripts/tuned_higgs_vacua.py", "agents/opus-5.5-high/data/tuned_higgs_27.json", "agents/opus-5.5-high/data/tuned_higgs_551d.json", "agents/opus-5.5-high/data/tuned_higgs_b8_vacua.json", "agents/opus-5.5-high/data/tuned_higgs_classes.json", "agents/opus-5.5-high/data/tuned_higgs_count.json", "agents/opus-5.5-high/data/tuned_higgs_draws.json", "agents/opus-5.5-high/data/tuned_higgs_invent.json", "agents/opus-5.5-high/data/tuned_higgs_sets.json", "agents/opus-5.5-high/reports/local-tuned-higgs.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -26527,7 +26527,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7320", "R6953"]
-assumptions = ["200 draws, terms to nine vevs", "one code, one author"]
+assumptions = ["200 draws, terms to nine vevs", "one code, one author", "owner rule of 2026-12-25 (R7600): \"no content passes\" holds with the limit of one chosen mass, which is a criterion of ours; with two, 551D40AD725A passes the points examined"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7320_r7328_one_tuned_doublet", "agents/opus-5.5-high/scripts/tuned_higgs_27.py", "agents/opus-5.5-high/scripts/tuned_higgs_551d.py", "agents/opus-5.5-high/scripts/tuned_higgs_classes.py", "agents/opus-5.5-high/scripts/tuned_higgs_count.py", "agents/opus-5.5-high/scripts/tuned_higgs_cut.py", "agents/opus-5.5-high/scripts/tuned_higgs_draws.py", "agents/opus-5.5-high/scripts/tuned_higgs_invent.py", "agents/opus-5.5-high/scripts/tuned_higgs_search.py", "agents/opus-5.5-high/scripts/tuned_higgs_table.py", "agents/opus-5.5-high/scripts/tuned_higgs_terms.py", "agents/opus-5.5-high/scripts/tuned_higgs_vacua.py", "agents/opus-5.5-high/data/tuned_higgs_27.json", "agents/opus-5.5-high/data/tuned_higgs_551d.json", "agents/opus-5.5-high/data/tuned_higgs_b8_vacua.json", "agents/opus-5.5-high/data/tuned_higgs_classes.json", "agents/opus-5.5-high/data/tuned_higgs_count.json", "agents/opus-5.5-high/data/tuned_higgs_draws.json", "agents/opus-5.5-high/data/tuned_higgs_invent.json", "agents/opus-5.5-high/data/tuned_higgs_sets.json", "agents/opus-5.5-high/reports/local-tuned-higgs.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -26539,7 +26539,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7321"]
-assumptions = ["three short searches each, F = 0 not solved: not a bound", "string thresholds taken from B8CDD4279DA2", "one code, one author"]
+assumptions = ["three short searches each, F = 0 not solved: not a bound", "string thresholds taken from B8CDD4279DA2", "one code, one author", "owner rule of 2026-12-25 (R7600): \"no content passes\" holds with the limit of one chosen mass, which is a criterion of ours; with two, 551D40AD725A passes the points examined"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7320_r7328_one_tuned_doublet", "agents/opus-5.5-high/scripts/tuned_higgs_27.py", "agents/opus-5.5-high/scripts/tuned_higgs_551d.py", "agents/opus-5.5-high/scripts/tuned_higgs_classes.py", "agents/opus-5.5-high/scripts/tuned_higgs_count.py", "agents/opus-5.5-high/scripts/tuned_higgs_cut.py", "agents/opus-5.5-high/scripts/tuned_higgs_draws.py", "agents/opus-5.5-high/scripts/tuned_higgs_invent.py", "agents/opus-5.5-high/scripts/tuned_higgs_search.py", "agents/opus-5.5-high/scripts/tuned_higgs_table.py", "agents/opus-5.5-high/scripts/tuned_higgs_terms.py", "agents/opus-5.5-high/scripts/tuned_higgs_vacua.py", "agents/opus-5.5-high/data/tuned_higgs_27.json", "agents/opus-5.5-high/data/tuned_higgs_551d.json", "agents/opus-5.5-high/data/tuned_higgs_b8_vacua.json", "agents/opus-5.5-high/data/tuned_higgs_classes.json", "agents/opus-5.5-high/data/tuned_higgs_count.json", "agents/opus-5.5-high/data/tuned_higgs_draws.json", "agents/opus-5.5-high/data/tuned_higgs_invent.json", "agents/opus-5.5-high/data/tuned_higgs_sets.json", "agents/opus-5.5-high/reports/local-tuned-higgs.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -26551,7 +26551,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7201"]
-assumptions = ["degree 6 only: the first point lost the top at degree 7 (R6897)", "matter parity does not forbid QQQL: largest coefficient by triplet exchange about 14 in string units; direct QQQL, neutrinos and own thresholds not done", "one code, one author", "2026-12-25 (b): unchanged after refinement: V = 1e-68 (vacua-recheck). With the hidden SU(3) kept the content is set aside: R7523"]
+assumptions = ["degree 6 only: the first point lost the top at degree 7 (R6897)", "matter parity does not forbid QQQL: largest coefficient by triplet exchange about 14 in string units; direct QQQL, neutrinos and own thresholds not done", "one code, one author", "2026-12-25 (b): unchanged after refinement: V = 1e-68 (vacua-recheck). With the hidden SU(3) kept the content is set aside: R7523", "owner rule of 2026-12-25 (R7600): \"no content passes\" holds with the limit of one chosen mass, which is a criterion of ours; with two, 551D40AD725A passes the points examined"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7320_r7328_one_tuned_doublet", "agents/opus-5.5-high/scripts/tuned_higgs_27.py", "agents/opus-5.5-high/scripts/tuned_higgs_551d.py", "agents/opus-5.5-high/scripts/tuned_higgs_classes.py", "agents/opus-5.5-high/scripts/tuned_higgs_count.py", "agents/opus-5.5-high/scripts/tuned_higgs_cut.py", "agents/opus-5.5-high/scripts/tuned_higgs_draws.py", "agents/opus-5.5-high/scripts/tuned_higgs_invent.py", "agents/opus-5.5-high/scripts/tuned_higgs_search.py", "agents/opus-5.5-high/scripts/tuned_higgs_table.py", "agents/opus-5.5-high/scripts/tuned_higgs_terms.py", "agents/opus-5.5-high/scripts/tuned_higgs_vacua.py", "agents/opus-5.5-high/data/tuned_higgs_27.json", "agents/opus-5.5-high/data/tuned_higgs_551d.json", "agents/opus-5.5-high/data/tuned_higgs_b8_vacua.json", "agents/opus-5.5-high/data/tuned_higgs_classes.json", "agents/opus-5.5-high/data/tuned_higgs_count.json", "agents/opus-5.5-high/data/tuned_higgs_draws.json", "agents/opus-5.5-high/data/tuned_higgs_invent.json", "agents/opus-5.5-high/data/tuned_higgs_sets.json", "agents/opus-5.5-high/reports/local-tuned-higgs.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -26563,7 +26563,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R6976"]
-assumptions = ["comparison: that content already falls by its neutrinos (R7192)", "one code, one author"]
+assumptions = ["comparison: that content already falls by its neutrinos (R7192)", "one code, one author", "owner rule of 2026-12-25 (R7600): \"no content passes\" holds with the limit of one chosen mass, which is a criterion of ours; with two, 551D40AD725A passes the points examined"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7320_r7328_one_tuned_doublet", "agents/opus-5.5-high/scripts/tuned_higgs_27.py", "agents/opus-5.5-high/scripts/tuned_higgs_551d.py", "agents/opus-5.5-high/scripts/tuned_higgs_classes.py", "agents/opus-5.5-high/scripts/tuned_higgs_count.py", "agents/opus-5.5-high/scripts/tuned_higgs_cut.py", "agents/opus-5.5-high/scripts/tuned_higgs_draws.py", "agents/opus-5.5-high/scripts/tuned_higgs_invent.py", "agents/opus-5.5-high/scripts/tuned_higgs_search.py", "agents/opus-5.5-high/scripts/tuned_higgs_table.py", "agents/opus-5.5-high/scripts/tuned_higgs_terms.py", "agents/opus-5.5-high/scripts/tuned_higgs_vacua.py", "agents/opus-5.5-high/data/tuned_higgs_27.json", "agents/opus-5.5-high/data/tuned_higgs_551d.json", "agents/opus-5.5-high/data/tuned_higgs_b8_vacua.json", "agents/opus-5.5-high/data/tuned_higgs_classes.json", "agents/opus-5.5-high/data/tuned_higgs_count.json", "agents/opus-5.5-high/data/tuned_higgs_draws.json", "agents/opus-5.5-high/data/tuned_higgs_invent.json", "agents/opus-5.5-high/data/tuned_higgs_sets.json", "agents/opus-5.5-high/reports/local-tuned-higgs.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -26575,7 +26575,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = []
-assumptions = ["the forces point rejects everything, real or invented, so failing it says little", "the control on content 28 uses one D-flat set, not its best vacuum", "one code, one author"]
+assumptions = ["the forces point rejects everything, real or invented, so failing it says little", "the control on content 28 uses one D-flat set, not its best vacuum", "one code, one author", "owner rule of 2026-12-25 (R7600): \"no content passes\" holds with the limit of one chosen mass, which is a criterion of ours; with two, 551D40AD725A passes the points examined"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7320_r7328_one_tuned_doublet", "agents/opus-5.5-high/scripts/tuned_higgs_27.py", "agents/opus-5.5-high/scripts/tuned_higgs_551d.py", "agents/opus-5.5-high/scripts/tuned_higgs_classes.py", "agents/opus-5.5-high/scripts/tuned_higgs_count.py", "agents/opus-5.5-high/scripts/tuned_higgs_cut.py", "agents/opus-5.5-high/scripts/tuned_higgs_draws.py", "agents/opus-5.5-high/scripts/tuned_higgs_invent.py", "agents/opus-5.5-high/scripts/tuned_higgs_search.py", "agents/opus-5.5-high/scripts/tuned_higgs_table.py", "agents/opus-5.5-high/scripts/tuned_higgs_terms.py", "agents/opus-5.5-high/scripts/tuned_higgs_vacua.py", "agents/opus-5.5-high/data/tuned_higgs_27.json", "agents/opus-5.5-high/data/tuned_higgs_551d.json", "agents/opus-5.5-high/data/tuned_higgs_b8_vacua.json", "agents/opus-5.5-high/data/tuned_higgs_classes.json", "agents/opus-5.5-high/data/tuned_higgs_count.json", "agents/opus-5.5-high/data/tuned_higgs_draws.json", "agents/opus-5.5-high/data/tuned_higgs_invent.json", "agents/opus-5.5-high/data/tuned_higgs_sets.json", "agents/opus-5.5-high/reports/local-tuned-higgs.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -26611,7 +26611,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7370"]
-assumptions = ["udd, QLd or LLe at zero or one vev in 69; the search asked for neither condition", "one code, one author", "2026-12-25 (b): an argument that takes every term of W as independent (generic coefficients, hence every term of W off) is not a bound where a non-abelian hidden symmetry relates the coefficients: in B565D9970A05 up to 1524 terms that are on cancel in groups (R7516). Whatever here rests on that argument is to be revisited with W written in hidden invariants"]
+assumptions = ["udd, QLd or LLe at zero or one vev in 69; the search asked for neither condition", "one code, one author", "2026-12-25 (b): an argument that takes every term of W as independent (generic coefficients, hence every term of W off) is not a bound where a non-abelian hidden symmetry relates the coefficients: in B565D9970A05 up to 1524 terms that are on cancel in groups (R7516). Whatever here rests on that argument is to be revisited with W written in hidden invariants", "2026-12-25: where this result relies on every term of W being off, such a count reaches vacua whose terms cancel only through the rotation rule R7460, which is refuted as written; it holds under the hypotheses of R7582 to R7584 (torus times SU(2) with singlets and doublets, or no Fayet-Iliopoulos term), which were not checked for this content"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7370_r7374_protected_top_higgs_with_everything_massive", "agents/opus-5.5-high/scripts/zero_scan.py", "agents/opus-5.5-high/scripts/zero_scan_cache.py", "agents/opus-5.5-high/scripts/zero_scan_exact.py", "agents/opus-5.5-high/scripts/zero_scan_rules.py", "agents/opus-5.5-high/scripts/zero_scan_vacuum.py", "agents/opus-5.5-high/data/zero_scan.jsonl", "agents/opus-5.5-high/data/zero_scan_rules.jsonl", "agents/opus-5.5-high/data/zero_scan_sets.jsonl", "agents/opus-5.5-high/data/zero_scan_table.md", "agents/opus-5.5-high/data/zero_scan_vacuum.jsonl", "agents/opus-5.5-high/reports/local-zero-scan.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -26647,7 +26647,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7175", "R7200"]
-assumptions = ["one line of the filters was replaced by the corrected orientation of Q, from an unfinished branch (local-other-torsions at cb8b516c); it matters in four models", "D = 0 in the Cartan", "one code, one author"]
+assumptions = ["one line of the filters was replaced by the corrected orientation of Q, from an unfinished branch (local-other-torsions at cb8b516c); it matters in four models", "D = 0 in the Cartan", "one code, one author", "owner rule of 2026-12-25 (R7600): an exact symmetry for the proton and the limit on chosen masses rank the contents, they do not set them aside"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7310_r7316_filters_of_wide_2", "agents/opus-5.5-high/scripts/wide2_filters_ceiling.py", "agents/opus-5.5-high/scripts/wide2_filters_floor.py", "agents/opus-5.5-high/scripts/wide2_filters_hidden.py", "agents/opus-5.5-high/scripts/wide2_filters_joint.py", "agents/opus-5.5-high/scripts/wide2_filters_race.py", "agents/opus-5.5-high/scripts/wide2_filters_run.py", "agents/opus-5.5-high/scripts/wide2_filters_sweep.py", "agents/opus-5.5-high/scripts/wide2_filters_triplets.py", "agents/opus-5.5-high/data/wide2_filters.json", "agents/opus-5.5-high/data/wide2_filters_ceiling.jsonl", "agents/opus-5.5-high/data/wide2_filters_ceiling8.jsonl", "agents/opus-5.5-high/data/wide2_filters_floor.json", "agents/opus-5.5-high/data/wide2_filters_hidden.jsonl", "agents/opus-5.5-high/data/wide2_filters_joint.jsonl", "agents/opus-5.5-high/data/wide2_filters_race.jsonl", "agents/opus-5.5-high/data/wide2_filters_race_numbers.json", "agents/opus-5.5-high/data/wide2_filters_ranked.txt", "agents/opus-5.5-high/data/wide2_filters_sweep.txt", "agents/opus-5.5-high/data/wide2_filters_table.md", "agents/opus-5.5-high/reports/local-wide2-filters.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -26683,7 +26683,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7310"]
-assumptions = ["floating-point solver without certificate; possible only means that nothing forbids it to those orders", "at most 40 characters per symmetry; some at reduced orders", "5FFD60EB0115 passes here; a paused, unchecked study says it falls: DISPUTED", "one code, one author", "2026-12-25 (b): E62FC0CF2572 now has solved points: R7450 to R7458 and, with a second code, R7540 to R7547"]
+assumptions = ["floating-point solver without certificate; possible only means that nothing forbids it to those orders", "at most 40 characters per symmetry; some at reduced orders", "5FFD60EB0115 passes here; a paused, unchecked study says it falls: DISPUTED", "one code, one author", "2026-12-25 (b): E62FC0CF2572 now has solved points: R7450 to R7458 and, with a second code, R7540 to R7547", "owner rule of 2026-12-25 (R7600): an exact symmetry for the proton and the limit on chosen masses rank the contents, they do not set them aside"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7310_r7316_filters_of_wide_2", "agents/opus-5.5-high/scripts/wide2_filters_ceiling.py", "agents/opus-5.5-high/scripts/wide2_filters_floor.py", "agents/opus-5.5-high/scripts/wide2_filters_hidden.py", "agents/opus-5.5-high/scripts/wide2_filters_joint.py", "agents/opus-5.5-high/scripts/wide2_filters_race.py", "agents/opus-5.5-high/scripts/wide2_filters_run.py", "agents/opus-5.5-high/scripts/wide2_filters_sweep.py", "agents/opus-5.5-high/scripts/wide2_filters_triplets.py", "agents/opus-5.5-high/data/wide2_filters.json", "agents/opus-5.5-high/data/wide2_filters_ceiling.jsonl", "agents/opus-5.5-high/data/wide2_filters_ceiling8.jsonl", "agents/opus-5.5-high/data/wide2_filters_floor.json", "agents/opus-5.5-high/data/wide2_filters_hidden.jsonl", "agents/opus-5.5-high/data/wide2_filters_joint.jsonl", "agents/opus-5.5-high/data/wide2_filters_race.jsonl", "agents/opus-5.5-high/data/wide2_filters_race_numbers.json", "agents/opus-5.5-high/data/wide2_filters_ranked.txt", "agents/opus-5.5-high/data/wide2_filters_sweep.txt", "agents/opus-5.5-high/data/wide2_filters_table.md", "agents/opus-5.5-high/reports/local-wide2-filters.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -26863,7 +26863,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7420"]
-assumptions = ["one loop, no string thresholds, everything else at the string scale", "one code, one author"]
+assumptions = ["one loop, no string thresholds, everything else at the string scale", "one code, one author", "owner rule of 2026-12-25 (R7600): the limit of three chosen quantities is a criterion of ours; without it 41 further pairs fit the forces with two chosen masses (R7606)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7420_r7427_light_pairs_with_an_exact_symmetry", "agents/opus-5.5-high/scripts/light_pairs_forces.py", "agents/opus-5.5-high/scripts/light_pairs_hand.py", "agents/opus-5.5-high/scripts/light_pairs_scan.py", "agents/opus-5.5-high/data/light_pairs_forces.json", "agents/opus-5.5-high/data/light_pairs_scan.jsonl", "agents/opus-5.5-high/reports/local-light-pairs.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -26875,7 +26875,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7420"]
-assumptions = ["F = 0 is not looked at: none is a vacuum", "one torsion per model; 232 of the 278 have a cubic top and only those are scanned", "ranks and masses by phases only: upper bounds", "first scan removed eaten pairs twice in models with extra vectors; fixed before these numbers", "one code, one author"]
+assumptions = ["F = 0 is not looked at: none is a vacuum", "one torsion per model; 232 of the 278 have a cubic top and only those are scanned", "ranks and masses by phases only: upper bounds", "first scan removed eaten pairs twice in models with extra vectors; fixed before these numbers", "one code, one author", "owner rule of 2026-12-25 (R7600): the limit of three chosen quantities is a criterion of ours; without it 41 further pairs fit the forces with two chosen masses (R7606)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7420_r7427_light_pairs_with_an_exact_symmetry", "agents/opus-5.5-high/scripts/light_pairs_forces.py", "agents/opus-5.5-high/scripts/light_pairs_hand.py", "agents/opus-5.5-high/scripts/light_pairs_scan.py", "agents/opus-5.5-high/data/light_pairs_forces.json", "agents/opus-5.5-high/data/light_pairs_scan.jsonl", "agents/opus-5.5-high/reports/local-light-pairs.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -26887,7 +26887,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7423"]
-assumptions = ["exact in the phases; sizes not computed", "one code, one author"]
+assumptions = ["exact in the phases; sizes not computed", "one code, one author", "owner rule of 2026-12-25 (R7600): the limit of three chosen quantities is a criterion of ours; without it 41 further pairs fit the forces with two chosen masses (R7606)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7420_r7427_light_pairs_with_an_exact_symmetry", "agents/opus-5.5-high/scripts/light_pairs_forces.py", "agents/opus-5.5-high/scripts/light_pairs_hand.py", "agents/opus-5.5-high/scripts/light_pairs_scan.py", "agents/opus-5.5-high/data/light_pairs_forces.json", "agents/opus-5.5-high/data/light_pairs_scan.jsonl", "agents/opus-5.5-high/reports/local-light-pairs.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -26899,7 +26899,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7423"]
-assumptions = ["none is a vacuum: F = 0 not solved", "every other pair is put at the string scale: at how many vevs they really weigh is not computed and can sink all three", "one loop, no thresholds; misses of 0.15 and 0.20 against a limit of 0.5", "25B5D2621F18: weaker D = 0 test and one engine only", "2026-12-25: in 551D40AD725A the same phase forces W_0 = 0 at every order and leaves one or two hidden SU(3) pairs massless (R7522)", "one code, one author"]
+assumptions = ["none is a vacuum: F = 0 not solved", "every other pair is put at the string scale: at how many vevs they really weigh is not computed and can sink all three", "one loop, no thresholds; misses of 0.15 and 0.20 against a limit of 0.5", "25B5D2621F18: weaker D = 0 test and one engine only", "2026-12-25: in 551D40AD725A the same phase forces W_0 = 0 at every order and leaves one or two hidden SU(3) pairs massless (R7522)", "one code, one author", "owner rule of 2026-12-25 (R7600): the limit of three chosen quantities is a criterion of ours; without it 41 further pairs fit the forces with two chosen masses (R7606)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7420_r7427_light_pairs_with_an_exact_symmetry", "agents/opus-5.5-high/scripts/light_pairs_forces.py", "agents/opus-5.5-high/scripts/light_pairs_hand.py", "agents/opus-5.5-high/scripts/light_pairs_scan.py", "agents/opus-5.5-high/data/light_pairs_forces.json", "agents/opus-5.5-high/data/light_pairs_scan.jsonl", "agents/opus-5.5-high/reports/local-light-pairs.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -26959,7 +26959,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7441"]
-assumptions = ["generic coefficients are a hypothesis: those of the string are not free, and with a margin of exactly one a single accidental zero or relation could change the answer", "exact in the exponents (terms of up to 99 vevs); cuts by floating-point linear programmes", "a second program redoes the last step by another method and gives +1 in both cases; the cuts it starts from come from one code", "vacua with one more unbroken U(1) are not counted", "2026-12-25: the exact cubic and quartic coefficients of this content are being computed (e16b-couplings), and the count is being redone with hidden invariants (local-hidden-invariants): no conclusion yet", "one code, one author"]
+assumptions = ["generic coefficients are a hypothesis: those of the string are not free, and with a margin of exactly one a single accidental zero or relation could change the answer", "exact in the exponents (terms of up to 99 vevs); cuts by floating-point linear programmes", "a second program redoes the last step by another method and gives +1 in both cases; the cuts it starts from come from one code", "vacua with one more unbroken U(1) are not counted", "one code, one author", "2026-12-25: with the exact cubic and quartic coefficients the count is unchanged (R7553, R7555), and with the degree-5 terms that could be computed too (R7577); it can still fall through terms with four or more twist fields of higher degree (R7556)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7440_r7446_z4r_in_e16b8b00f3e2", "agents/opus-5.5-high/scripts/z4r_e16b_all.py", "agents/opus-5.5-high/scripts/z4r_e16b_certificate.py", "agents/opus-5.5-high/scripts/z4r_e16b_count.py", "agents/opus-5.5-high/scripts/z4r_e16b_enum.cs", "agents/opus-5.5-high/scripts/z4r_e16b_eval.py", "agents/opus-5.5-high/scripts/z4r_e16b_gamma.py", "agents/opus-5.5-high/scripts/z4r_e16b_hidden.py", "agents/opus-5.5-high/scripts/z4r_e16b_phases.py", "agents/opus-5.5-high/scripts/z4r_e16b_sets.py", "agents/opus-5.5-high/data/z4r_e16b.json", "agents/opus-5.5-high/reports/local-z4r-e16b.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -26983,7 +26983,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7441"]
-assumptions = ["with F to 20 vevs and masses at any order some set passes the count, but at ten vevs it leaves 6 to 11 pairs massless and has single-term equations", "one code, one author"]
+assumptions = ["with F to 20 vevs and masses at any order some set passes the count, but at ten vevs it leaves 6 to 11 pairs massless and has single-term equations", "one code, one author", "2026-12-25: recount with exact coefficients to degree 4, picture-rule zeros and the computable degree-5 terms: still no subset (R7555, R7577)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7440_r7446_z4r_in_e16b8b00f3e2", "agents/opus-5.5-high/scripts/z4r_e16b_all.py", "agents/opus-5.5-high/scripts/z4r_e16b_certificate.py", "agents/opus-5.5-high/scripts/z4r_e16b_count.py", "agents/opus-5.5-high/scripts/z4r_e16b_enum.cs", "agents/opus-5.5-high/scripts/z4r_e16b_eval.py", "agents/opus-5.5-high/scripts/z4r_e16b_gamma.py", "agents/opus-5.5-high/scripts/z4r_e16b_hidden.py", "agents/opus-5.5-high/scripts/z4r_e16b_phases.py", "agents/opus-5.5-high/scripts/z4r_e16b_sets.py", "agents/opus-5.5-high/data/z4r_e16b.json", "agents/opus-5.5-high/reports/local-z4r-e16b.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -27007,31 +27007,31 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7445"]
-assumptions = ["with the real terms the 14 equations span only 8 dimensions", "the search for sets with masses at 7 or 8 vevs did not finish", "one code, one author"]
+assumptions = ["with the real terms the 14 equations span only 8 dimensions", "the search for sets with masses at 7 or 8 vevs did not finish", "one code, one author", "2026-12-25: the scan over the six clean sets of content 10 leaves it undecided (R7473, R7474)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7440_r7446_z4r_in_e16b8b00f3e2", "agents/opus-5.5-high/scripts/z4r_e16b_all.py", "agents/opus-5.5-high/scripts/z4r_e16b_certificate.py", "agents/opus-5.5-high/scripts/z4r_e16b_count.py", "agents/opus-5.5-high/scripts/z4r_e16b_enum.cs", "agents/opus-5.5-high/scripts/z4r_e16b_eval.py", "agents/opus-5.5-high/scripts/z4r_e16b_gamma.py", "agents/opus-5.5-high/scripts/z4r_e16b_hidden.py", "agents/opus-5.5-high/scripts/z4r_e16b_phases.py", "agents/opus-5.5-high/scripts/z4r_e16b_sets.py", "agents/opus-5.5-high/data/z4r_e16b.json", "agents/opus-5.5-high/reports/local-z4r-e16b.md", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R7450"
-title = "E62FC0CF2572 has a set of 37 Z3-invariant vevs that passes exact D = 0, a mass term for every extra pair and rank-3 Yukawas counted up to 8 vevs, no mu up to 8 vevs and the strong F condition with W cut at degree 8"
+title = "E62FC0CF2572 has a set of 37 Z3-invariant vevs that passes exact D = 0, no mu up to 8 vevs and the strong F condition with W cut at degree 8; the mass terms and rank-3 Yukawas it counts up to 8 vevs lie beyond the order at which F = 0 is solved (corrected, see R7542)"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7311", "R7313"]
-assumptions = ["DISAGREEMENT with the second code (R7542): the mass terms of 7 and 8 vevs are terms of W of degree 9 and 10, where this point no longer solves F = 0; counted to 6 vevs, two d pairs and one e pair are massless and the up matrix has rank 2. Both counts are kept", "the light H_u is a mixture of field 21, which has the cubic top, and field 83, which has not", "several components of the same hidden multiplet are on", "generic coefficients; one representative character per class", "one code, one author"]
+assumptions = ["the light H_u is a mixture of field 21, which has the cubic top, and field 83, which has not", "several components of the same hidden multiplet are on", "generic coefficients; one representative character per class", "one code, one author", "RESOLVED 2026-12-25: the author confirmed the second code (R7542) and corrected this record. A mass term with k vevs is a term of W of degree k + 2, so the terms of 7 and 8 vevs are of degree 9 and 10, where this point does not solve F = 0. At total degree 8 her own points leave two d pairs and one e pair massless and the up matrix has rank 1"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7450_r7458_set_of_e62fc0cf2572", "agents/opus-5.5-high/scripts/e62f_set_certificate.py", "agents/opus-5.5-high/scripts/e62f_set_deep.py", "agents/opus-5.5-high/scripts/e62f_set_full.py", "agents/opus-5.5-high/scripts/e62f_set_halfphase.py", "agents/opus-5.5-high/scripts/e62f_set_halfturn.py", "agents/opus-5.5-high/scripts/e62f_set_labels.py", "agents/opus-5.5-high/scripts/e62f_set_point.py", "agents/opus-5.5-high/scripts/e62f_set_rules.py", "agents/opus-5.5-high/scripts/e62f_set_search.py", "agents/opus-5.5-high/scripts/e62f_set_tree.py", "agents/opus-5.5-high/data/e62f_set_certificate.json", "agents/opus-5.5-high/data/e62f_set_orders.jsonl", "agents/opus-5.5-high/data/e62f_set_points.jsonl", "agents/opus-5.5-high/data/e62f_set_trees.jsonl", "agents/opus-5.5-high/reports/local-e62f-set.md", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R7451"
-title = "F = D = 0 is solved on that set for two sets of generic coefficients with V < 1e-130; counting masses up to 8 vevs there is one light Higgs pair and no other massless pair"
+title = "F = D = 0 is solved on that set for two sets of generic coefficients with V < 1e-130 and there is one light Higgs pair; at the consistent order two d pairs and one e pair are massless (corrected, see R7542)"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7450"]
-assumptions = ["DISAGREEMENT with the second code (R7542): the mass terms of 7 and 8 vevs are terms of W of degree 9 and 10, where this point no longer solves F = 0; counted to 6 vevs, two d pairs and one e pair are massless and the up matrix has rank 2. Both counts are kept", "largest vev 0.75 and 0.92 in string units: the expansion in vevs is not under control; with W cut at degree 6 no set exists", "one d pair at 3e-11 and 8e-9", "the coefficients are not stored: they come from the seed and the author's basis of invariants", "one code, one author"]
+assumptions = ["largest vev 0.75 and 0.92 in string units: the expansion in vevs is not under control; with W cut at degree 6 no set exists", "one d pair at 3e-11 and 8e-9", "the coefficients are not stored: they come from the seed and the author's basis of invariants", "one code, one author", "RESOLVED 2026-12-25: the author confirmed the second code (R7542) and corrected this record. A mass term with k vevs is a term of W of degree k + 2, so the terms of 7 and 8 vevs are of degree 9 and 10, where this point does not solve F = 0. At total degree 8 her own points leave two d pairs and one e pair massless and the up matrix has rank 1"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7450_r7458_set_of_e62fc0cf2572", "agents/opus-5.5-high/scripts/e62f_set_certificate.py", "agents/opus-5.5-high/scripts/e62f_set_deep.py", "agents/opus-5.5-high/scripts/e62f_set_full.py", "agents/opus-5.5-high/scripts/e62f_set_halfphase.py", "agents/opus-5.5-high/scripts/e62f_set_halfturn.py", "agents/opus-5.5-high/scripts/e62f_set_labels.py", "agents/opus-5.5-high/scripts/e62f_set_point.py", "agents/opus-5.5-high/scripts/e62f_set_rules.py", "agents/opus-5.5-high/scripts/e62f_set_search.py", "agents/opus-5.5-high/scripts/e62f_set_tree.py", "agents/opus-5.5-high/data/e62f_set_certificate.json", "agents/opus-5.5-high/data/e62f_set_orders.jsonl", "agents/opus-5.5-high/data/e62f_set_points.jsonl", "agents/opus-5.5-high/data/e62f_set_trees.jsonl", "agents/opus-5.5-high/reports/local-e62f-set.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -27127,7 +27127,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7380"]
-assumptions = ["exact comparison of the lattice, both classes of determinant; with determinant +1 only the identity and the twist itself", "one code, one author"]
+assumptions = ["exact comparison of the lattice, both classes of determinant; with determinant +1 only the identity and the twist itself", "one code, one author", "2026-12-25: a second party on another machine did not reproduce the two stored points (R7467, superseded); they reproduce from a clean checkout to 40 digits and are now stored with field names (R7560). The other machine has not yet rerun the check"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7510_r7516_top_and_massive_pairs_in_b565d9970a05", "agents/opus-5.5-high/scripts/b565_top_rule_couplings.py", "agents/opus-5.5-high/scripts/b565_top_rule_hinge.py", "agents/opus-5.5-high/scripts/b565_top_rule_sets.py", "agents/opus-5.5-high/scripts/b565_top_rule_symmetry.py", "agents/opus-5.5-high/scripts/b565_top_rule_true.py", "agents/opus-5.5-high/scripts/b565_top_rule_walk.py", "agents/opus-5.5-high/data/b565_top_rule_exact.jsonl", "agents/opus-5.5-high/data/b565_top_rule_quartic.json", "agents/opus-5.5-high/data/b565_top_rule_sets.jsonl", "agents/opus-5.5-high/data/b565_top_rule_vacua.json", "agents/opus-5.5-high/reports/b565-top-rule.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -27139,7 +27139,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7250"]
-assumptions = ["this is why the top failed in the two classes walked before (23 and 24)", "one code, one author"]
+assumptions = ["this is why the top failed in the two classes walked before (23 and 24)", "one code, one author", "2026-12-25: a second party on another machine did not reproduce the two stored points (R7467, superseded); they reproduce from a clean checkout to 40 digits and are now stored with field names (R7560). The other machine has not yet rerun the check"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7510_r7516_top_and_massive_pairs_in_b565d9970a05", "agents/opus-5.5-high/scripts/b565_top_rule_couplings.py", "agents/opus-5.5-high/scripts/b565_top_rule_hinge.py", "agents/opus-5.5-high/scripts/b565_top_rule_sets.py", "agents/opus-5.5-high/scripts/b565_top_rule_symmetry.py", "agents/opus-5.5-high/scripts/b565_top_rule_true.py", "agents/opus-5.5-high/scripts/b565_top_rule_walk.py", "agents/opus-5.5-high/data/b565_top_rule_exact.jsonl", "agents/opus-5.5-high/data/b565_top_rule_quartic.json", "agents/opus-5.5-high/data/b565_top_rule_sets.jsonl", "agents/opus-5.5-high/data/b565_top_rule_vacua.json", "agents/opus-5.5-high/reports/b565-top-rule.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -27151,7 +27151,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7250"]
-assumptions = ["integer programme in floating point (HiGHS), up to six vevs", "the harder test added later (a common weight forces W = 0, hence every term of W off) is heuristic and not a bound: see R7516", "one code, one author"]
+assumptions = ["integer programme in floating point (HiGHS), up to six vevs", "the harder test added later (a common weight forces W = 0, hence every term of W off) is heuristic and not a bound: see R7516", "one code, one author", "2026-12-25: a second party on another machine did not reproduce the two stored points (R7467, superseded); they reproduce from a clean checkout to 40 digits and are now stored with field names (R7560). The other machine has not yet rerun the check"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7510_r7516_top_and_massive_pairs_in_b565d9970a05", "agents/opus-5.5-high/scripts/b565_top_rule_couplings.py", "agents/opus-5.5-high/scripts/b565_top_rule_hinge.py", "agents/opus-5.5-high/scripts/b565_top_rule_sets.py", "agents/opus-5.5-high/scripts/b565_top_rule_symmetry.py", "agents/opus-5.5-high/scripts/b565_top_rule_true.py", "agents/opus-5.5-high/scripts/b565_top_rule_walk.py", "agents/opus-5.5-high/data/b565_top_rule_exact.jsonl", "agents/opus-5.5-high/data/b565_top_rule_quartic.json", "agents/opus-5.5-high/data/b565_top_rule_sets.jsonl", "agents/opus-5.5-high/data/b565_top_rule_vacua.json", "agents/opus-5.5-high/reports/b565-top-rule.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -27163,7 +27163,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7232"]
-assumptions = ["gauge control 4e-16 in 1796 equations; sizes 0.37 to 2.51", "the other 36 quartics have oscillator states and stay random, like everything from degree 5 on", "relative sign between the two weak components of H not fixed", "one code, one author"]
+assumptions = ["gauge control 4e-16 in 1796 equations; sizes 0.37 to 2.51", "the other 36 quartics have oscillator states and stay random, like everything from degree 5 on", "relative sign between the two weak components of H not fixed", "one code, one author", "2026-12-25: a second party on another machine did not reproduce the two stored points (R7467, superseded); they reproduce from a clean checkout to 40 digits and are now stored with field names (R7560). The other machine has not yet rerun the check"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7510_r7516_top_and_massive_pairs_in_b565d9970a05", "agents/opus-5.5-high/scripts/b565_top_rule_couplings.py", "agents/opus-5.5-high/scripts/b565_top_rule_hinge.py", "agents/opus-5.5-high/scripts/b565_top_rule_sets.py", "agents/opus-5.5-high/scripts/b565_top_rule_symmetry.py", "agents/opus-5.5-high/scripts/b565_top_rule_true.py", "agents/opus-5.5-high/scripts/b565_top_rule_walk.py", "agents/opus-5.5-high/data/b565_top_rule_exact.jsonl", "agents/opus-5.5-high/data/b565_top_rule_quartic.json", "agents/opus-5.5-high/data/b565_top_rule_sets.jsonl", "agents/opus-5.5-high/data/b565_top_rule_vacua.json", "agents/opus-5.5-high/reports/b565-top-rule.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -27175,7 +27175,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7512", "R7513"]
-assumptions = ["a search: one start in 55 and one in 34", "to degree 8 only: see R7515", "forces miss by 3.0 and 3.3 in 1/alpha (limit 0.5); up/top 5e-14 and 0", "all 14 U(1) and 24 hidden generators broken; equation by equation, relative residual 1e-9", "coefficients of degree 5 and above are random; lightest masses near 1e7 GeV come from terms of many vevs", "18 of 24 classes not walked", "one code, one author"]
+assumptions = ["a search: one start in 55 and one in 34", "to degree 8 only: see R7515", "forces miss by 3.0 and 3.3 in 1/alpha (limit 0.5); up/top 5e-14 and 0", "all 14 U(1) and 24 hidden generators broken; equation by equation, relative residual 1e-9", "coefficients of degree 5 and above are random; lightest masses near 1e7 GeV come from terms of many vevs", "18 of 24 classes not walked", "one code, one author", "2026-12-25: a second party on another machine did not reproduce the two stored points (R7467, superseded); they reproduce from a clean checkout to 40 digits and are now stored with field names (R7560). The other machine has not yet rerun the check", "2026-12-25: the three failures depend on the point (R7567); with chosen pair masses the forces meet and the proton passes (R7602, R7603, R7609)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7510_r7516_top_and_massive_pairs_in_b565d9970a05", "agents/opus-5.5-high/scripts/b565_top_rule_couplings.py", "agents/opus-5.5-high/scripts/b565_top_rule_hinge.py", "agents/opus-5.5-high/scripts/b565_top_rule_sets.py", "agents/opus-5.5-high/scripts/b565_top_rule_symmetry.py", "agents/opus-5.5-high/scripts/b565_top_rule_true.py", "agents/opus-5.5-high/scripts/b565_top_rule_walk.py", "agents/opus-5.5-high/data/b565_top_rule_exact.jsonl", "agents/opus-5.5-high/data/b565_top_rule_quartic.json", "agents/opus-5.5-high/data/b565_top_rule_sets.jsonl", "agents/opus-5.5-high/data/b565_top_rule_vacua.json", "agents/opus-5.5-high/reports/b565-top-rule.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -27187,7 +27187,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7514"]
-assumptions = ["a search with two to four draws per vacuum and one walk: not found is not impossible", "that degree 9 always removes some mass is a conjecture", "with the exact degree-9 coefficients the answer may differ", "one code, one author"]
+assumptions = ["a search with two to four draws per vacuum and one walk: not found is not impossible", "that degree 9 always removes some mass is a conjecture", "with the exact degree-9 coefficients the answer may differ", "one code, one author", "2026-12-25: a second party on another machine did not reproduce the two stored points (R7467, superseded); they reproduce from a clean checkout to 40 digits and are now stored with field names (R7560). The other machine has not yet rerun the check", "2026-12-25: degree 9 is not obstructed. The failure is one product equation, removed by switching off a field of vev 1.6e-4; the first vacuum then continues to degrees 9 and 10 with every pair massive (R7562, R7563)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7510_r7516_top_and_massive_pairs_in_b565d9970a05", "agents/opus-5.5-high/scripts/b565_top_rule_couplings.py", "agents/opus-5.5-high/scripts/b565_top_rule_hinge.py", "agents/opus-5.5-high/scripts/b565_top_rule_sets.py", "agents/opus-5.5-high/scripts/b565_top_rule_symmetry.py", "agents/opus-5.5-high/scripts/b565_top_rule_true.py", "agents/opus-5.5-high/scripts/b565_top_rule_walk.py", "agents/opus-5.5-high/data/b565_top_rule_exact.jsonl", "agents/opus-5.5-high/data/b565_top_rule_quartic.json", "agents/opus-5.5-high/data/b565_top_rule_sets.jsonl", "agents/opus-5.5-high/data/b565_top_rule_vacua.json", "agents/opus-5.5-high/reports/b565-top-rule.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -27199,7 +27199,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7514"]
-assumptions = ["each group cancels to 1e-15 relative", "consequence for older records: conditions that treat every monomial of W as independent are not bounds where a non-abelian hidden symmetry relates the coefficients", "one code, one author"]
+assumptions = ["each group cancels to 1e-15 relative", "consequence for older records: conditions that treat every monomial of W as independent are not bounds where a non-abelian hidden symmetry relates the coefficients", "one code, one author", "2026-12-25: a second party on another machine did not reproduce the two stored points (R7467, superseded); they reproduce from a clean checkout to 40 digits and are now stored with field names (R7560). The other machine has not yet rerun the check", "2026-12-25: both points have a unitary hidden frame with no monomial of W on (R7586), so at these two points the cancelling groups are a matter of frame; no theorem covers the class (bidoublet and (3,2) fields)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7510_r7516_top_and_massive_pairs_in_b565d9970a05", "agents/opus-5.5-high/scripts/b565_top_rule_couplings.py", "agents/opus-5.5-high/scripts/b565_top_rule_hinge.py", "agents/opus-5.5-high/scripts/b565_top_rule_sets.py", "agents/opus-5.5-high/scripts/b565_top_rule_symmetry.py", "agents/opus-5.5-high/scripts/b565_top_rule_true.py", "agents/opus-5.5-high/scripts/b565_top_rule_walk.py", "agents/opus-5.5-high/data/b565_top_rule_exact.jsonl", "agents/opus-5.5-high/data/b565_top_rule_quartic.json", "agents/opus-5.5-high/data/b565_top_rule_sets.jsonl", "agents/opus-5.5-high/data/b565_top_rule_vacua.json", "agents/opus-5.5-high/reports/b565-top-rule.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -27211,7 +27211,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7380"]
-assumptions = ["exact arithmetic, both determinants: 64 automorphisms, none works", "agrees with data/plane_exchange.json", "one code, one author"]
+assumptions = ["exact arithmetic, both determinants: 64 automorphisms, none works", "agrees with data/plane_exchange.json", "one code, one author", "owner rule of 2026-12-25 (R7600): setting the content aside does not follow from the failure of this mechanism; 551D40AD725A is open again (R7601)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7520_r7527_hidden_su3_of_551d40ad725a", "agents/opus-5.5-high/scripts/su3_551d_classes.py", "agents/opus-5.5-high/scripts/su3_551d_sets.py", "agents/opus-5.5-high/scripts/su3_551d_strength.py", "agents/opus-5.5-high/scripts/su3_551d_symmetry.py", "agents/opus-5.5-high/scripts/su3_551d_walk.py", "agents/opus-5.5-high/scripts/su3_551d_z3.py", "agents/opus-5.5-high/data/su3_551d_classes.json", "agents/opus-5.5-high/data/su3_551d_sets.jsonl", "agents/opus-5.5-high/data/su3_551d_symmetry.json", "agents/opus-5.5-high/data/su3_551d_vacua.json", "agents/opus-5.5-high/reports/551d-su3.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -27223,7 +27223,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7263"]
-assumptions = ["classes 1, 5, 10, 16, 17 and 23; in class 23 the integer programme ends as infeasible for masses and ranks, with shorter order bounds", "one code, one author"]
+assumptions = ["classes 1, 5, 10, 16, 17 and 23; in class 23 the integer programme ends as infeasible for masses and ranks, with shorter order bounds", "one code, one author", "owner rule of 2026-12-25 (R7600): setting the content aside does not follow from the failure of this mechanism; 551D40AD725A is open again (R7601)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7520_r7527_hidden_su3_of_551d40ad725a", "agents/opus-5.5-high/scripts/su3_551d_classes.py", "agents/opus-5.5-high/scripts/su3_551d_sets.py", "agents/opus-5.5-high/scripts/su3_551d_strength.py", "agents/opus-5.5-high/scripts/su3_551d_symmetry.py", "agents/opus-5.5-high/scripts/su3_551d_walk.py", "agents/opus-5.5-high/scripts/su3_551d_z3.py", "agents/opus-5.5-high/data/su3_551d_classes.json", "agents/opus-5.5-high/data/su3_551d_sets.jsonl", "agents/opus-5.5-high/data/su3_551d_symmetry.json", "agents/opus-5.5-high/data/su3_551d_vacua.json", "agents/opus-5.5-high/reports/551d-su3.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -27235,7 +27235,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7425", "R7521"]
-assumptions = ["W_0 = 0 is symbolic: W has phase 1/3 and every vev phase 0; the rest is numerical", "the report cites the character as R7424; the records are R7425 and R7426", "36 of 63 characters have D = 0 with invariant singlets only, counted without removing equivalent characters", "one code, one author"]
+assumptions = ["W_0 = 0 is symbolic: W has phase 1/3 and every vev phase 0; the rest is numerical", "the report cites the character as R7424; the records are R7425 and R7426", "36 of 63 characters have D = 0 with invariant singlets only, counted without removing equivalent characters", "one code, one author", "owner rule of 2026-12-25 (R7600): setting the content aside does not follow from the failure of this mechanism; 551D40AD725A is open again (R7601)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7520_r7527_hidden_su3_of_551d40ad725a", "agents/opus-5.5-high/scripts/su3_551d_classes.py", "agents/opus-5.5-high/scripts/su3_551d_sets.py", "agents/opus-5.5-high/scripts/su3_551d_strength.py", "agents/opus-5.5-high/scripts/su3_551d_symmetry.py", "agents/opus-5.5-high/scripts/su3_551d_walk.py", "agents/opus-5.5-high/scripts/su3_551d_z3.py", "agents/opus-5.5-high/data/su3_551d_classes.json", "agents/opus-5.5-high/data/su3_551d_sets.jsonl", "agents/opus-5.5-high/data/su3_551d_symmetry.json", "agents/opus-5.5-high/data/su3_551d_vacua.json", "agents/opus-5.5-high/reports/551d-su3.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -27247,7 +27247,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7521"]
-assumptions = ["vevs of 0.13 to 0.3; W to degree 9 to 11, random coefficients of order one, masses to six vevs", "four classes walked (10, 16, 17, 23); classes 1 and 5 not walked", "8 of 36 walked vacua do not converge: nothing is claimed about them", "W_0 could be born at a higher degree: not computed", "not found is not impossible: set aside, not discarded", "one code, one author"]
+assumptions = ["vevs of 0.13 to 0.3; W to degree 9 to 11, random coefficients of order one, masses to six vevs", "four classes walked (10, 16, 17, 23); classes 1 and 5 not walked", "8 of 36 walked vacua do not converge: nothing is claimed about them", "W_0 could be born at a higher degree: not computed", "not found is not impossible: set aside, not discarded", "one code, one author", "owner rule of 2026-12-25 (R7600): setting the content aside does not follow from the failure of this mechanism; 551D40AD725A is open again (R7601)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7520_r7527_hidden_su3_of_551d40ad725a", "agents/opus-5.5-high/scripts/su3_551d_classes.py", "agents/opus-5.5-high/scripts/su3_551d_sets.py", "agents/opus-5.5-high/scripts/su3_551d_strength.py", "agents/opus-5.5-high/scripts/su3_551d_symmetry.py", "agents/opus-5.5-high/scripts/su3_551d_walk.py", "agents/opus-5.5-high/scripts/su3_551d_z3.py", "agents/opus-5.5-high/data/su3_551d_classes.json", "agents/opus-5.5-high/data/su3_551d_sets.jsonl", "agents/opus-5.5-high/data/su3_551d_symmetry.json", "agents/opus-5.5-high/data/su3_551d_vacua.json", "agents/opus-5.5-high/reports/551d-su3.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -27259,7 +27259,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7523"]
-assumptions = ["three vacua of class 17 that looked fully massive and stable from degree 8 to 11 lose the weak triplet, the octet and an SU(3) pair", "the refinement reaches one nearby exact solution; another one that keeps the small vevs may exist", "np.longdouble has 113 bits only on aarch64", "confirmed on other stored vacua by R7530 to R7534, same author group, separate code", "one code, one author"]
+assumptions = ["three vacua of class 17 that looked fully massive and stable from degree 8 to 11 lose the weak triplet, the octet and an SU(3) pair", "the refinement reaches one nearby exact solution; another one that keeps the small vevs may exist", "np.longdouble has 113 bits only on aarch64", "confirmed on other stored vacua by R7530 to R7534, same author group, separate code", "one code, one author", "owner rule of 2026-12-25 (R7600): setting the content aside does not follow from the failure of this mechanism; 551D40AD725A is open again (R7601)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7520_r7527_hidden_su3_of_551d40ad725a", "agents/opus-5.5-high/scripts/su3_551d_classes.py", "agents/opus-5.5-high/scripts/su3_551d_sets.py", "agents/opus-5.5-high/scripts/su3_551d_strength.py", "agents/opus-5.5-high/scripts/su3_551d_symmetry.py", "agents/opus-5.5-high/scripts/su3_551d_walk.py", "agents/opus-5.5-high/scripts/su3_551d_z3.py", "agents/opus-5.5-high/data/su3_551d_classes.json", "agents/opus-5.5-high/data/su3_551d_sets.jsonl", "agents/opus-5.5-high/data/su3_551d_symmetry.json", "agents/opus-5.5-high/data/su3_551d_vacua.json", "agents/opus-5.5-high/reports/551d-su3.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -27271,7 +27271,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7521"]
-assumptions = ["outside the range where the expansion means anything; mu of 4e15 to 2e18 GeV", "in classes 10, 16, 17 and 23 none in 120 to 330 starts each, which says little", "one code, one author"]
+assumptions = ["outside the range where the expansion means anything; mu of 4e15 to 2e18 GeV", "in classes 10, 16, 17 and 23 none in 120 to 330 starts each, which says little", "one code, one author", "owner rule of 2026-12-25 (R7600): setting the content aside does not follow from the failure of this mechanism; 551D40AD725A is open again (R7601)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7520_r7527_hidden_su3_of_551d40ad725a", "agents/opus-5.5-high/scripts/su3_551d_classes.py", "agents/opus-5.5-high/scripts/su3_551d_sets.py", "agents/opus-5.5-high/scripts/su3_551d_strength.py", "agents/opus-5.5-high/scripts/su3_551d_symmetry.py", "agents/opus-5.5-high/scripts/su3_551d_walk.py", "agents/opus-5.5-high/scripts/su3_551d_z3.py", "agents/opus-5.5-high/data/su3_551d_classes.json", "agents/opus-5.5-high/data/su3_551d_sets.jsonl", "agents/opus-5.5-high/data/su3_551d_symmetry.json", "agents/opus-5.5-high/data/su3_551d_vacua.json", "agents/opus-5.5-high/reports/551d-su3.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -27283,7 +27283,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7525"]
-assumptions = ["four solutions followed", "one code, one author"]
+assumptions = ["four solutions followed", "one code, one author", "owner rule of 2026-12-25 (R7600): setting the content aside does not follow from the failure of this mechanism; 551D40AD725A is open again (R7601)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7520_r7527_hidden_su3_of_551d40ad725a", "agents/opus-5.5-high/scripts/su3_551d_classes.py", "agents/opus-5.5-high/scripts/su3_551d_sets.py", "agents/opus-5.5-high/scripts/su3_551d_strength.py", "agents/opus-5.5-high/scripts/su3_551d_symmetry.py", "agents/opus-5.5-high/scripts/su3_551d_walk.py", "agents/opus-5.5-high/scripts/su3_551d_z3.py", "agents/opus-5.5-high/data/su3_551d_classes.json", "agents/opus-5.5-high/data/su3_551d_sets.jsonl", "agents/opus-5.5-high/data/su3_551d_symmetry.json", "agents/opus-5.5-high/data/su3_551d_vacua.json", "agents/opus-5.5-high/reports/551d-su3.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -27295,7 +27295,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7523", "R7525"]
-assumptions = ["a physical argument backed by the two kinds of vacua found; no proof", "one code, one author"]
+assumptions = ["a physical argument backed by the two kinds of vacua found; no proof", "one code, one author", "owner rule of 2026-12-25 (R7600): setting the content aside does not follow from the failure of this mechanism; 551D40AD725A is open again (R7601)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7520_r7527_hidden_su3_of_551d40ad725a", "agents/opus-5.5-high/scripts/su3_551d_classes.py", "agents/opus-5.5-high/scripts/su3_551d_sets.py", "agents/opus-5.5-high/scripts/su3_551d_strength.py", "agents/opus-5.5-high/scripts/su3_551d_symmetry.py", "agents/opus-5.5-high/scripts/su3_551d_walk.py", "agents/opus-5.5-high/scripts/su3_551d_z3.py", "agents/opus-5.5-high/data/su3_551d_classes.json", "agents/opus-5.5-high/data/su3_551d_sets.jsonl", "agents/opus-5.5-high/data/su3_551d_symmetry.json", "agents/opus-5.5-high/data/su3_551d_vacua.json", "agents/opus-5.5-high/reports/551d-su3.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -27427,7 +27427,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7541", "R7544"]
-assumptions = ["independent code: own spectrum and selection rules; the other program was not read until the degree-8 result existed", "DISAGREEMENT with R7450 and R7451, which count masses up to 8 vevs at a point solved to degree 8 and find every pair massive. The counts agree; the conclusions differ. Both are kept", "the eaten doublet pair is exactly massless at 6 vevs and gets a false mass at 8: the test behind the consistent count", "that the small masses of R7451 measure the failure of F = 0 is heuristic", "at the consistent order one e pair is also massless at degrees 8 and 10 and the up matrix has rank 2 at degrees 8 and 9"]
+assumptions = ["independent code: own spectrum and selection rules; the other program was not read until the degree-8 result existed", "the eaten doublet pair is exactly massless at 6 vevs and gets a false mass at 8: the test behind the consistent count", "that the small masses of R7451 measure the failure of F = 0 is heuristic", "at the consistent order one e pair is also massless at degrees 8 and 10 and the up matrix has rank 2 at degrees 8 and 9", "RESOLVED 2026-12-25: the author of R7450 and R7451 confirmed this count and corrected those records; the two massless d pairs are exact zeros up to 8 vevs in the frame of R7463"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7540_r7547_second_code_for_e62fc0cf2572", "agents/opus-5.5-high/scripts/e62f_check_halfturn.py", "agents/opus-5.5-high/scripts/e62f_check_invariants.py", "agents/opus-5.5-high/scripts/e62f_check_matter.py", "agents/opus-5.5-high/scripts/e62f_check_names.py", "agents/opus-5.5-high/scripts/e62f_check_phases.py", "agents/opus-5.5-high/scripts/e62f_check_physics.py", "agents/opus-5.5-high/scripts/e62f_check_rules.py", "agents/opus-5.5-high/scripts/e62f_check_run.py", "agents/opus-5.5-high/scripts/e62f_check_spectrum.py", "agents/opus-5.5-high/scripts/e62f_check_vacuum.py", "agents/opus-5.5-high/scripts/e62f_check_wsign.py", "agents/opus-5.5-high/data/e62f_check.json", "agents/opus-5.5-high/reports/e62f-check.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -27489,3 +27489,690 @@ date = "2026-12-25"
 depends_on = ["R7544"]
 assumptions = ["independent code: own spectrum and selection rules; the other program was not read until the degree-8 result existed", "one draw; in a second the same walk could not be refined", "45 fields, largest vev 0.89; the up quark is massless and the forces miss by 16"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7540_r7547_second_code_for_e62fc0cf2572", "agents/opus-5.5-high/scripts/e62f_check_halfturn.py", "agents/opus-5.5-high/scripts/e62f_check_invariants.py", "agents/opus-5.5-high/scripts/e62f_check_matter.py", "agents/opus-5.5-high/scripts/e62f_check_names.py", "agents/opus-5.5-high/scripts/e62f_check_phases.py", "agents/opus-5.5-high/scripts/e62f_check_physics.py", "agents/opus-5.5-high/scripts/e62f_check_rules.py", "agents/opus-5.5-high/scripts/e62f_check_run.py", "agents/opus-5.5-high/scripts/e62f_check_spectrum.py", "agents/opus-5.5-high/scripts/e62f_check_vacuum.py", "agents/opus-5.5-high/scripts/e62f_check_wsign.py", "agents/opus-5.5-high/data/e62f_check.json", "agents/opus-5.5-high/reports/e62f-check.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7460"
+title = "For generic coefficients, a point with D = 0 and W = dW = 0 at all orders has a hidden gauge frame in which every monomial of W is off (rotation rule, stated with two open gaps)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "conjecture"
+state = "refuted"
+date = "2026-12-25"
+depends_on = []
+reason = "As written it is false (R7580: unitary rotations with a Fayet-Iliopoulos term, exact example; R7581: complex rotations at a fixed cut-off degree with two non-abelian factors and bidoublets). It holds under the hypotheses of R7582, R7583 and R7584."
+assumptions = ["two stated gaps: a leftover discrete hidden symmetry that does not commute with the Z3, and a limit case of the Fayet-Iliopoulos term", "says nothing about dW = 0 with W not zero"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7460_r7467_hidden_invariants_of_e62fc0cf2572", "agents/opus-5.5-high/scripts/hidden_invariants_b565.py", "agents/opus-5.5-high/scripts/hidden_invariants_check.py", "agents/opus-5.5-high/scripts/e62f_set_tree.py", "agents/opus-5.5-high/data/hidden_invariants_frame.txt", "agents/opus-5.5-high/data/hidden_invariants_trees.jsonl", "agents/opus-5.5-high/reports/local-hidden-invariants.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7461"
+title = "In the class of 58 invariant fields of E62FC0CF2572 no set with every monomial of W off passes D = 0, the count of F equations at every order, all masses, rank-3 Yukawas and no mu to 8 vevs"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7450"]
+assumptions = ["UNCONFIRMED (2026-12-25): the author found a defect in the involution rule of e62f_set_rules.py (highest weights used where the components whose charges add to zero are needed); she reports the trees rerun with the same verdict on local-allorders-scan, which is not finished and not integrated", "a count over monomials-off sets: it does not use the rotation rule", "complete tree, one character of the class; 3330 branches closed by the D test", "generic coefficients", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7460_r7467_hidden_invariants_of_e62fc0cf2572", "agents/opus-5.5-high/scripts/hidden_invariants_b565.py", "agents/opus-5.5-high/scripts/hidden_invariants_check.py", "agents/opus-5.5-high/scripts/e62f_set_tree.py", "agents/opus-5.5-high/data/hidden_invariants_frame.txt", "agents/opus-5.5-high/data/hidden_invariants_trees.jsonl", "agents/opus-5.5-high/reports/local-hidden-invariants.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7462"
+title = "At 15 independent points of degree 9 and 10 of E62FC0CF2572 with 136 to 290 monomials of W on, one hidden SU(2) rotation switches all of them off up to degree 8"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7544"]
+assumptions = ["a measurement at points of the second code; not repeated by anyone else (the stored file keeps masses and ranks, not the vevs)", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7460_r7467_hidden_invariants_of_e62fc0cf2572", "agents/opus-5.5-high/scripts/hidden_invariants_b565.py", "agents/opus-5.5-high/scripts/hidden_invariants_check.py", "agents/opus-5.5-high/scripts/e62f_set_tree.py", "agents/opus-5.5-high/data/hidden_invariants_frame.txt", "agents/opus-5.5-high/data/hidden_invariants_trees.jsonl", "agents/opus-5.5-high/reports/local-hidden-invariants.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7463"
+title = "In that frame two d pairs of E62FC0CF2572 have no mass term up to 8 vevs, whatever the coefficients"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7462"]
+assumptions = ["explains the two massless d pairs of R7542 at those points", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7460_r7467_hidden_invariants_of_e62fc0cf2572", "agents/opus-5.5-high/scripts/hidden_invariants_b565.py", "agents/opus-5.5-high/scripts/hidden_invariants_check.py", "agents/opus-5.5-high/scripts/e62f_set_tree.py", "agents/opus-5.5-high/data/hidden_invariants_frame.txt", "agents/opus-5.5-high/data/hidden_invariants_trees.jsonl", "agents/opus-5.5-high/reports/local-hidden-invariants.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7464"
+title = "The verdict that F = 0 is impossible to degree 8 on the 33-vev set of content 27 also holds with hidden invariants, since the set has one component of each multiplet"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-25"
+depends_on = []
+assumptions = ["holds for that set; for the whole classes of content 27 only if its hidden group falls under R7584, which nobody has checked", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7460_r7467_hidden_invariants_of_e62fc0cf2572", "agents/opus-5.5-high/scripts/hidden_invariants_b565.py", "agents/opus-5.5-high/scripts/hidden_invariants_check.py", "agents/opus-5.5-high/scripts/e62f_set_tree.py", "agents/opus-5.5-high/data/hidden_invariants_frame.txt", "agents/opus-5.5-high/data/hidden_invariants_trees.jsonl", "agents/opus-5.5-high/reports/local-hidden-invariants.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7465"
+title = "In the class of 50 invariant fields of E62FC0CF2572 no set keeps every monomial of W off at all orders and passes D = 0, the F count at every order, all masses and no mu to 8 vevs and rank-3 Yukawas to 7 vevs"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7450"]
+assumptions = ["UNCONFIRMED (2026-12-25): the author found a defect in the involution rule of e62f_set_rules.py (highest weights used where the components whose charges add to zero are needed); she reports the trees rerun with the same verdict on local-allorders-scan, which is not finished and not integrated", "a count over monomials-off sets: it does not use the rotation rule", "complete tree of 481307 nodes, no undecided leaf; 54 branches closed by the D test", "generic coefficients; one character of the class", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7460_r7467_hidden_invariants_of_e62fc0cf2572", "agents/opus-5.5-high/scripts/hidden_invariants_b565.py", "agents/opus-5.5-high/scripts/hidden_invariants_check.py", "agents/opus-5.5-high/scripts/e62f_set_tree.py", "agents/opus-5.5-high/data/hidden_invariants_frame.txt", "agents/opus-5.5-high/data/hidden_invariants_trees.jsonl", "agents/opus-5.5-high/reports/local-hidden-invariants.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7466"
+title = "E62FC0CF2572 has no vacuum with W = dW = 0 at every cut-off at once, D = 0 and complete masses and Yukawas up to total degree 10, for generic coefficients, in one character of each of its three classes, under the hypotheses of R7584"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7461", "R7465", "R7584"]
+assumptions = ["UNCONFIRMED (2026-12-25): the author found a defect in the involution rule of e62f_set_rules.py (highest weights used where the components whose charges add to zero are needed); she reports the trees rerun with the same verdict on local-allorders-scan, which is not finished and not integrated", "CONDITIONAL: it was stated on the rotation rule R7460, which is refuted as written; it now rests on R7584 (written proof, not formalised), whose hypotheses must hold: the hidden group acting in each class is a torus times SU(2) with singlets and doublets (taken from the report, not rechecked), selection rules diagonal and commuting with the group, coefficients generic per invariant", "the D pruning in the leaves was not audited for a complex frame; the node pruning is the cone test, which is valid there (R7585)", "does not cover: vacua cut at a finite degree (those of R7544 exist and lack d pairs), masses born at total degree 11 or more, dW = 0 with W not zero, non-generic coefficients, the other five characters of each class", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7460_r7467_hidden_invariants_of_e62fc0cf2572", "agents/opus-5.5-high/scripts/hidden_invariants_b565.py", "agents/opus-5.5-high/scripts/hidden_invariants_check.py", "agents/opus-5.5-high/scripts/e62f_set_tree.py", "agents/opus-5.5-high/data/hidden_invariants_frame.txt", "agents/opus-5.5-high/data/hidden_invariants_trees.jsonl", "agents/opus-5.5-high/reports/local-hidden-invariants.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7467"
+title = "The two stored class-18 vacua of B565D9970A05 could not be reproduced on a second machine from the stored data: they fail F = 0 and D = 0 in the regenerated table"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "superseded"
+date = "2026-12-25"
+depends_on = ["R7514"]
+reason = "The points reproduce from a clean checkout (R7560: V < 1e-69, 40 digits) and are now stored with field names, charges and all coefficients, with a checker that needs mpmath only."
+superseded_by = "R7560"
+assumptions = ["the stored file had no field names; a different field or monomial order on the other machine is the likely cause and is not verified"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7460_r7467_hidden_invariants_of_e62fc0cf2572", "agents/opus-5.5-high/scripts/hidden_invariants_b565.py", "agents/opus-5.5-high/scripts/hidden_invariants_check.py", "agents/opus-5.5-high/scripts/e62f_set_tree.py", "agents/opus-5.5-high/data/hidden_invariants_frame.txt", "agents/opus-5.5-high/data/hidden_invariants_trees.jsonl", "agents/opus-5.5-high/reports/local-hidden-invariants.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7470"
+title = "Half turn with W -> -W: its phases on the fields agree with plane_exchange_action.py in 26 contents of cases 5, 6, 12, 20, 21 (two derivations, 0 violated relations)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7441"]
+assumptions = ["contents with the half turn by construction only (26 of cases 5, 6, 12, 20, 21); models with the symmetry not by construction and order-8 gammas are not covered", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7470_r7475_clean_z4r_scan", "agents/opus-5.5-high/scripts/z4r_scan.py", "agents/opus-5.5-high/scripts/z4r_scan_gamma.py", "agents/opus-5.5-high/scripts/z4r_scan_phases.py", "agents/opus-5.5-high/scripts/z4r_scan_tree.py", "agents/opus-5.5-high/data/z4r_scan.jsonl", "agents/opus-5.5-high/reports/local-z4r-scan.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7471"
+title = "Of those 26 contents only E16B8B00F3E2 and content 10 have an order-4 gamma that forbids mu, dimension 4, QQQL and uude with up rank 3; the other 24 have none"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7470"]
+assumptions = ["contents with the half turn by construction only (26 of cases 5, 6, 12, 20, 21); models with the symmetry not by construction and order-8 gammas are not covered", "one code, one author", "an exact symmetry for the proton is an assumption of ours (owner rule of 2026-12-25): this ranks the 24, it does not set them aside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7470_r7475_clean_z4r_scan", "agents/opus-5.5-high/scripts/z4r_scan.py", "agents/opus-5.5-high/scripts/z4r_scan_gamma.py", "agents/opus-5.5-high/scripts/z4r_scan_phases.py", "agents/opus-5.5-high/scripts/z4r_scan_tree.py", "agents/opus-5.5-high/data/z4r_scan.jsonl", "agents/opus-5.5-high/reports/local-z4r-scan.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7472"
+title = "Best order-4 symmetry of each of the 24: uude only (78:44, 78:54), QQQL and uude (12 contents), dimension 4 or up rank below 3 (10 contents)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7471"]
+assumptions = ["contents with the half turn by construction only (26 of cases 5, 6, 12, 20, 21); models with the symmetry not by construction and order-8 gammas are not covered", "one code, one author", "a ranking, not an exclusion"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7470_r7475_clean_z4r_scan", "agents/opus-5.5-high/scripts/z4r_scan.py", "agents/opus-5.5-high/scripts/z4r_scan_gamma.py", "agents/opus-5.5-high/scripts/z4r_scan_phases.py", "agents/opus-5.5-high/scripts/z4r_scan_tree.py", "agents/opus-5.5-high/data/z4r_scan.jsonl", "agents/opus-5.5-high/reports/local-z4r-scan.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7473"
+title = "Content 10: five of the six clean sets cannot give down rank 3 at any order; the sixth (42 vevs, 37 F equations) has subsets with equations <= directions when masses are allowed at any order"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7471", "R7445"]
+assumptions = ["contents with the half turn by construction only (26 of cases 5, 6, 12, 20, 21); models with the symmetry not by construction and order-8 gammas are not covered", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7470_r7475_clean_z4r_scan", "agents/opus-5.5-high/scripts/z4r_scan.py", "agents/opus-5.5-high/scripts/z4r_scan_gamma.py", "agents/opus-5.5-high/scripts/z4r_scan_phases.py", "agents/opus-5.5-high/scripts/z4r_scan_tree.py", "agents/opus-5.5-high/data/z4r_scan.jsonl", "agents/opus-5.5-high/reports/local-z4r-scan.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7474"
+title = "Content 10, sixth set, masses and real F terms up to 8 vevs: no subset found in 202 rounds (7237 s); not finished"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7473"]
+assumptions = ["incomplete search: content 10 stays undecided", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7470_r7475_clean_z4r_scan", "agents/opus-5.5-high/scripts/z4r_scan.py", "agents/opus-5.5-high/scripts/z4r_scan_gamma.py", "agents/opus-5.5-high/scripts/z4r_scan_phases.py", "agents/opus-5.5-high/scripts/z4r_scan_tree.py", "agents/opus-5.5-high/data/z4r_scan.jsonl", "agents/opus-5.5-high/reports/local-z4r-scan.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7475"
+title = "E16B8B00F3E2 as control: the scan reproduces \"no subset\" in four of the eight clean sets within 300 s each"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7442", "R7470"]
+assumptions = ["same logic as R7442, not an independent derivation", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7470_r7475_clean_z4r_scan", "agents/opus-5.5-high/scripts/z4r_scan.py", "agents/opus-5.5-high/scripts/z4r_scan_gamma.py", "agents/opus-5.5-high/scripts/z4r_scan_phases.py", "agents/opus-5.5-high/scripts/z4r_scan_tree.py", "agents/opus-5.5-high/data/z4r_scan.jsonl", "agents/opus-5.5-high/reports/local-z4r-scan.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7550"
+title = "E16B8B00F3E2: all 206 cubic and 523 quartic superpotential coefficients at the rational point; non-zero quartics are +-Lambda 2^(n/6), sizes 0.56 to 2.82; 156 vanish"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7230"]
+assumptions = ["tree level, rational point, method of higher-couplings", "signs of the 8 non-zero quartics with four twist fields are not reliable here (R7551); corrected in R7572", "the modulus control against a2cubed_couplings.py was not done", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7550_r7556_exact_couplings_of_e16b8b00f3e2", "agents/opus-5.5-high/scripts/e16b_couplings.py", "agents/opus-5.5-high/scripts/e16b_couplings_count.py", "agents/opus-5.5-high/scripts/e16b_couplings_enum.c", "agents/opus-5.5-high/scripts/e16b_couplings_zeros.py", "agents/opus-5.5-high/data/e16b_couplings.json", "agents/opus-5.5-high/data/e16b_couplings_hypothesis.json", "agents/opus-5.5-high/data/e16b_couplings_zeros.json", "agents/opus-5.5-high/reports/e16b-couplings.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7551"
+title = "E16B8B00F3E2: the gauge identity holds to 5e-16 for quartics with zero and two twist fields and fails (1.77) for the 8 non-zero ones with four; their signs are fixed only up to one sign per gauge class"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7550"]
+assumptions = ["moduli and zeros are right", "2026-12-25: with the out-state phase of R7570 the identity passes (2e-16), R7572", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7550_r7556_exact_couplings_of_e16b8b00f3e2", "agents/opus-5.5-high/scripts/e16b_couplings.py", "agents/opus-5.5-high/scripts/e16b_couplings_count.py", "agents/opus-5.5-high/scripts/e16b_couplings_enum.c", "agents/opus-5.5-high/scripts/e16b_couplings_zeros.py", "agents/opus-5.5-high/data/e16b_couplings.json", "agents/opus-5.5-high/data/e16b_couplings_hypothesis.json", "agents/opus-5.5-high/data/e16b_couplings_zeros.json", "agents/opus-5.5-high/reports/e16b-couplings.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7552"
+title = "E16B8B00F3E2, clean Z4 R: the 20 terms of the F equations with two and three vevs are all non-zero, each monomial in one equation only; none has four twist fields"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7550", "R7442"]
+assumptions = ["precision 1e-7", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7550_r7556_exact_couplings_of_e16b8b00f3e2", "agents/opus-5.5-high/scripts/e16b_couplings.py", "agents/opus-5.5-high/scripts/e16b_couplings_count.py", "agents/opus-5.5-high/scripts/e16b_couplings_enum.c", "agents/opus-5.5-high/scripts/e16b_couplings_zeros.py", "agents/opus-5.5-high/data/e16b_couplings.json", "agents/opus-5.5-high/data/e16b_couplings_hypothesis.json", "agents/opus-5.5-high/data/e16b_couplings_zeros.json", "agents/opus-5.5-high/reports/e16b-couplings.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7553"
+title = "E16B8B00F3E2: with the exact cubic and quartic coefficients the count of R7442 is unchanged: no subset, least excess +1, in both cases"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7552", "R7442"]
+assumptions = ["generic coefficients above degree 4", "the count is rerun with the programme of R7442: same logic, not an independent check", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7550_r7556_exact_couplings_of_e16b8b00f3e2", "agents/opus-5.5-high/scripts/e16b_couplings.py", "agents/opus-5.5-high/scripts/e16b_couplings_count.py", "agents/opus-5.5-high/scripts/e16b_couplings_enum.c", "agents/opus-5.5-high/scripts/e16b_couplings_zeros.py", "agents/opus-5.5-high/data/e16b_couplings.json", "agents/opus-5.5-high/data/e16b_couplings_hypothesis.json", "agents/opus-5.5-high/data/e16b_couplings_zeros.json", "agents/opus-5.5-high/reports/e16b-couplings.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7554"
+title = "A picture rule gives exact zeros without integration for terms with zero or two twist fields; on the quartics it finds 54 zeros and no false one"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7550"]
+assumptions = ["a lower bound on the zeros; tested on the quartics of one content", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7550_r7556_exact_couplings_of_e16b8b00f3e2", "agents/opus-5.5-high/scripts/e16b_couplings.py", "agents/opus-5.5-high/scripts/e16b_couplings_count.py", "agents/opus-5.5-high/scripts/e16b_couplings_enum.c", "agents/opus-5.5-high/scripts/e16b_couplings_zeros.py", "agents/opus-5.5-high/data/e16b_couplings.json", "agents/opus-5.5-high/data/e16b_couplings_hypothesis.json", "agents/opus-5.5-high/data/e16b_couplings_zeros.json", "agents/opus-5.5-high/reports/e16b-couplings.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7555"
+title = "E16B8B00F3E2: removing the 16 and 23 picture-rule zeros up to ten vevs leaves the count at +1"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7553", "R7554"]
+assumptions = ["generic coefficients for the terms that are not zeros of the rule", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7550_r7556_exact_couplings_of_e16b8b00f3e2", "agents/opus-5.5-high/scripts/e16b_couplings.py", "agents/opus-5.5-high/scripts/e16b_couplings_count.py", "agents/opus-5.5-high/scripts/e16b_couplings_enum.c", "agents/opus-5.5-high/scripts/e16b_couplings_zeros.py", "agents/opus-5.5-high/data/e16b_couplings.json", "agents/opus-5.5-high/data/e16b_couplings_hypothesis.json", "agents/opus-5.5-high/data/e16b_couplings_zeros.json", "agents/opus-5.5-high/reports/e16b-couplings.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7556"
+title = "The one-equation margin of E16B8B00F3E2 can only fall through terms with four or more twist fields (79 to 86 % of the table); if all of them vanished, 12 subsets of the second case would pass the count"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "conjecture"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7555"]
+assumptions = ["the second half is a hypothesis test, not a result: at degree 4, 38 of 46 such terms vanish, not all", "those terms are not computed above degree 5", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7550_r7556_exact_couplings_of_e16b8b00f3e2", "agents/opus-5.5-high/scripts/e16b_couplings.py", "agents/opus-5.5-high/scripts/e16b_couplings_count.py", "agents/opus-5.5-high/scripts/e16b_couplings_enum.c", "agents/opus-5.5-high/scripts/e16b_couplings_zeros.py", "agents/opus-5.5-high/data/e16b_couplings.json", "agents/opus-5.5-high/data/e16b_couplings_hypothesis.json", "agents/opus-5.5-high/data/e16b_couplings_zeros.json", "agents/opus-5.5-high/reports/e16b-couplings.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7560"
+title = "B565D9970A05 class 18: both stored degree-8 vacua reproduce from a regenerated table (V < 1e-69, each F and D below 1e-33 relative, 40 digits)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7514"]
+assumptions = ["clean checkout of the model branch at 0e2972ce, same machine; the points are now stored with field names, integer charges and every coefficient, and b565_degree9_check.py checks them with mpmath only", "as stored in double precision V is 1e-24: the exact quartics are kept to 9 digits, and the zero is exact only after the coefficients are made hidden-invariant", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7560_r7569_class_18_of_b565d9970a05_to_degree_10", "agents/opus-5.5-high/scripts/b565_degree9_check.py", "agents/opus-5.5-high/scripts/b565_degree9_classes.py", "agents/opus-5.5-high/scripts/b565_degree9_count.py", "agents/opus-5.5-high/scripts/b565_degree9_solve.py", "agents/opus-5.5-high/scripts/b565_degree9_table.py", "agents/opus-5.5-high/scripts/b565_degree9_three.py", "agents/opus-5.5-high/data/b565_degree9_ceiling.json", "agents/opus-5.5-high/data/b565_degree9_cert_seed1_degree10.json.gz", "agents/opus-5.5-high/data/b565_degree9_cert_seed1_degree8.json.gz", "agents/opus-5.5-high/data/b565_degree9_cert_seed2_degree8.json.gz", "agents/opus-5.5-high/data/b565_degree9_check_seed1.txt", "agents/opus-5.5-high/data/b565_degree9_check_seed1_degree10.txt", "agents/opus-5.5-high/data/b565_degree9_check_seed2.txt", "agents/opus-5.5-high/data/b565_degree9_classes.jsonl", "agents/opus-5.5-high/data/b565_degree9_count.json", "agents/opus-5.5-high/data/b565_degree9_three.json", "agents/opus-5.5-high/data/b565_degree9_zeros.jsonl", "agents/opus-5.5-high/reports/b565-degree9.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7561"
+title = "B565D9970A05 class 18: no single-term F equation through degree 10 on either vacuum support or on all 74 fields; W homogeneous on the first support through degree 9"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7514"]
+assumptions = ["exact integer ranks, given which coefficients are drawn non-zero", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7560_r7569_class_18_of_b565d9970a05_to_degree_10", "agents/opus-5.5-high/scripts/b565_degree9_check.py", "agents/opus-5.5-high/scripts/b565_degree9_classes.py", "agents/opus-5.5-high/scripts/b565_degree9_count.py", "agents/opus-5.5-high/scripts/b565_degree9_solve.py", "agents/opus-5.5-high/scripts/b565_degree9_table.py", "agents/opus-5.5-high/scripts/b565_degree9_three.py", "agents/opus-5.5-high/data/b565_degree9_ceiling.json", "agents/opus-5.5-high/data/b565_degree9_cert_seed1_degree10.json.gz", "agents/opus-5.5-high/data/b565_degree9_cert_seed1_degree8.json.gz", "agents/opus-5.5-high/data/b565_degree9_cert_seed2_degree8.json.gz", "agents/opus-5.5-high/data/b565_degree9_check_seed1.txt", "agents/opus-5.5-high/data/b565_degree9_check_seed1_degree10.txt", "agents/opus-5.5-high/data/b565_degree9_check_seed2.txt", "agents/opus-5.5-high/data/b565_degree9_classes.jsonl", "agents/opus-5.5-high/data/b565_degree9_count.json", "agents/opus-5.5-high/data/b565_degree9_three.json", "agents/opus-5.5-high/data/b565_degree9_zeros.jsonl", "agents/opus-5.5-high/reports/b565-degree9.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7562"
+title = "B565D9970A05 class 18: the degree-9 failure of the first vacuum is one product equation, removed by switching off one field of vev 1.6e-4"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7561", "R7515"]
+assumptions = ["coefficients of degree 5 or more are random draws between 0.5 and 1.5; cubic and quartic ones exact", "one code, one author; not checked by anyone else", "with the true degree-9 coefficients the equation could vanish by itself: not computable today"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7560_r7569_class_18_of_b565d9970a05_to_degree_10", "agents/opus-5.5-high/scripts/b565_degree9_check.py", "agents/opus-5.5-high/scripts/b565_degree9_classes.py", "agents/opus-5.5-high/scripts/b565_degree9_count.py", "agents/opus-5.5-high/scripts/b565_degree9_solve.py", "agents/opus-5.5-high/scripts/b565_degree9_table.py", "agents/opus-5.5-high/scripts/b565_degree9_three.py", "agents/opus-5.5-high/data/b565_degree9_ceiling.json", "agents/opus-5.5-high/data/b565_degree9_cert_seed1_degree10.json.gz", "agents/opus-5.5-high/data/b565_degree9_cert_seed1_degree8.json.gz", "agents/opus-5.5-high/data/b565_degree9_cert_seed2_degree8.json.gz", "agents/opus-5.5-high/data/b565_degree9_check_seed1.txt", "agents/opus-5.5-high/data/b565_degree9_check_seed1_degree10.txt", "agents/opus-5.5-high/data/b565_degree9_check_seed2.txt", "agents/opus-5.5-high/data/b565_degree9_classes.jsonl", "agents/opus-5.5-high/data/b565_degree9_count.json", "agents/opus-5.5-high/data/b565_degree9_three.json", "agents/opus-5.5-high/data/b565_degree9_zeros.jsonl", "agents/opus-5.5-high/reports/b565-degree9.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7563"
+title = "B565D9970A05 class 18: the first vacuum continues to degrees 9 and 10 (V < 1e-56, quadruple precision, three draws) with top, light H_u of the top and all extra pairs massive"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7562", "R7560"]
+assumptions = ["coefficients of degree 5 or more are random draws between 0.5 and 1.5; cubic and quartic ones exact", "one code, one author; not checked by anyone else", "18 starts per route: 9 zeros at degree 9 (7 with everything), 8 of 9 go on to 10 (5 with everything), 7 direct zeros from 8 to 10 (all 7); y_t = 0.79, weight of the top H_u 1.00", "corrects the reading of R7515: degree 9 is not obstructed", "forces, dimension-6 proton decay and the up mass still fail at these points (R7567)"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7560_r7569_class_18_of_b565d9970a05_to_degree_10", "agents/opus-5.5-high/scripts/b565_degree9_check.py", "agents/opus-5.5-high/scripts/b565_degree9_classes.py", "agents/opus-5.5-high/scripts/b565_degree9_count.py", "agents/opus-5.5-high/scripts/b565_degree9_solve.py", "agents/opus-5.5-high/scripts/b565_degree9_table.py", "agents/opus-5.5-high/scripts/b565_degree9_three.py", "agents/opus-5.5-high/data/b565_degree9_ceiling.json", "agents/opus-5.5-high/data/b565_degree9_cert_seed1_degree10.json.gz", "agents/opus-5.5-high/data/b565_degree9_cert_seed1_degree8.json.gz", "agents/opus-5.5-high/data/b565_degree9_cert_seed2_degree8.json.gz", "agents/opus-5.5-high/data/b565_degree9_check_seed1.txt", "agents/opus-5.5-high/data/b565_degree9_check_seed1_degree10.txt", "agents/opus-5.5-high/data/b565_degree9_check_seed2.txt", "agents/opus-5.5-high/data/b565_degree9_classes.jsonl", "agents/opus-5.5-high/data/b565_degree9_count.json", "agents/opus-5.5-high/data/b565_degree9_three.json", "agents/opus-5.5-high/data/b565_degree9_zeros.jsonl", "agents/opus-5.5-high/reports/b565-degree9.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7564"
+title = "B565D9970A05 class 18: the second vacuum is not found beyond degree 8 without massless pairs (search)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7560"]
+assumptions = ["coefficients of degree 5 or more are random draws between 0.5 and 1.5; cubic and quartic ones exact", "one code, one author; not checked by anyone else", "a search without success, not an impossibility: zeros appear only with 45 to 48 fields and five or more d pairs massless"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7560_r7569_class_18_of_b565d9970a05_to_degree_10", "agents/opus-5.5-high/scripts/b565_degree9_check.py", "agents/opus-5.5-high/scripts/b565_degree9_classes.py", "agents/opus-5.5-high/scripts/b565_degree9_count.py", "agents/opus-5.5-high/scripts/b565_degree9_solve.py", "agents/opus-5.5-high/scripts/b565_degree9_table.py", "agents/opus-5.5-high/scripts/b565_degree9_three.py", "agents/opus-5.5-high/data/b565_degree9_ceiling.json", "agents/opus-5.5-high/data/b565_degree9_cert_seed1_degree10.json.gz", "agents/opus-5.5-high/data/b565_degree9_cert_seed1_degree8.json.gz", "agents/opus-5.5-high/data/b565_degree9_cert_seed2_degree8.json.gz", "agents/opus-5.5-high/data/b565_degree9_check_seed1.txt", "agents/opus-5.5-high/data/b565_degree9_check_seed1_degree10.txt", "agents/opus-5.5-high/data/b565_degree9_check_seed2.txt", "agents/opus-5.5-high/data/b565_degree9_classes.jsonl", "agents/opus-5.5-high/data/b565_degree9_count.json", "agents/opus-5.5-high/data/b565_degree9_three.json", "agents/opus-5.5-high/data/b565_degree9_zeros.jsonl", "agents/opus-5.5-high/reports/b565-degree9.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7565"
+title = "B565D9970A05 class 18: masses at consistent order equal masses with all table terms in 34 zeros of degrees 9 and 10"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7563"]
+assumptions = ["coefficients of degree 5 or more are random draws between 0.5 and 1.5; cubic and quartic ones exact", "one code, one author; not checked by anyone else"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7560_r7569_class_18_of_b565d9970a05_to_degree_10", "agents/opus-5.5-high/scripts/b565_degree9_check.py", "agents/opus-5.5-high/scripts/b565_degree9_classes.py", "agents/opus-5.5-high/scripts/b565_degree9_count.py", "agents/opus-5.5-high/scripts/b565_degree9_solve.py", "agents/opus-5.5-high/scripts/b565_degree9_table.py", "agents/opus-5.5-high/scripts/b565_degree9_three.py", "agents/opus-5.5-high/data/b565_degree9_ceiling.json", "agents/opus-5.5-high/data/b565_degree9_cert_seed1_degree10.json.gz", "agents/opus-5.5-high/data/b565_degree9_cert_seed1_degree8.json.gz", "agents/opus-5.5-high/data/b565_degree9_cert_seed2_degree8.json.gz", "agents/opus-5.5-high/data/b565_degree9_check_seed1.txt", "agents/opus-5.5-high/data/b565_degree9_check_seed1_degree10.txt", "agents/opus-5.5-high/data/b565_degree9_check_seed2.txt", "agents/opus-5.5-high/data/b565_degree9_classes.jsonl", "agents/opus-5.5-high/data/b565_degree9_count.json", "agents/opus-5.5-high/data/b565_degree9_three.json", "agents/opus-5.5-high/data/b565_degree9_zeros.jsonl", "agents/opus-5.5-high/reports/b565-degree9.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7566"
+title = "B565D9970A05 class 18: up-type matrix has generic rank 3 from six vevs; the up mass is suppressed, not forbidden"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7514"]
+assumptions = ["coefficients of degree 5 or more are random draws between 0.5 and 1.5; cubic and quartic ones exact", "one code, one author; not checked by anyone else"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7560_r7569_class_18_of_b565d9970a05_to_degree_10", "agents/opus-5.5-high/scripts/b565_degree9_check.py", "agents/opus-5.5-high/scripts/b565_degree9_classes.py", "agents/opus-5.5-high/scripts/b565_degree9_count.py", "agents/opus-5.5-high/scripts/b565_degree9_solve.py", "agents/opus-5.5-high/scripts/b565_degree9_table.py", "agents/opus-5.5-high/scripts/b565_degree9_three.py", "agents/opus-5.5-high/data/b565_degree9_ceiling.json", "agents/opus-5.5-high/data/b565_degree9_cert_seed1_degree10.json.gz", "agents/opus-5.5-high/data/b565_degree9_cert_seed1_degree8.json.gz", "agents/opus-5.5-high/data/b565_degree9_cert_seed2_degree8.json.gz", "agents/opus-5.5-high/data/b565_degree9_check_seed1.txt", "agents/opus-5.5-high/data/b565_degree9_check_seed1_degree10.txt", "agents/opus-5.5-high/data/b565_degree9_check_seed2.txt", "agents/opus-5.5-high/data/b565_degree9_classes.jsonl", "agents/opus-5.5-high/data/b565_degree9_count.json", "agents/opus-5.5-high/data/b565_degree9_three.json", "agents/opus-5.5-high/data/b565_degree9_zeros.jsonl", "agents/opus-5.5-high/reports/b565-degree9.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7567"
+title = "B565D9970A05 class 18: unification failure, dimension-6 proton decay and up mass all move along the flat set (up/top 2e-14 to 2e-5, dimension-6 log rate 18 to 6, unification miss 3.0 to 2.0, at a certified zero with V 2e-66); no point passes all three"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7563"]
+assumptions = ["coefficients of degree 5 or more are random draws between 0.5 and 1.5; cubic and quartic ones exact", "one code, one author; not checked by anyone else", "one descent, few starts and short walks: below the criteria the task set for itself", "the descent worsens dimension-5 proton decay and charm/top; largest vev 0.59", "with every pair mass free the forces would meet (miss 0.02)"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7560_r7569_class_18_of_b565d9970a05_to_degree_10", "agents/opus-5.5-high/scripts/b565_degree9_check.py", "agents/opus-5.5-high/scripts/b565_degree9_classes.py", "agents/opus-5.5-high/scripts/b565_degree9_count.py", "agents/opus-5.5-high/scripts/b565_degree9_solve.py", "agents/opus-5.5-high/scripts/b565_degree9_table.py", "agents/opus-5.5-high/scripts/b565_degree9_three.py", "agents/opus-5.5-high/data/b565_degree9_ceiling.json", "agents/opus-5.5-high/data/b565_degree9_cert_seed1_degree10.json.gz", "agents/opus-5.5-high/data/b565_degree9_cert_seed1_degree8.json.gz", "agents/opus-5.5-high/data/b565_degree9_cert_seed2_degree8.json.gz", "agents/opus-5.5-high/data/b565_degree9_check_seed1.txt", "agents/opus-5.5-high/data/b565_degree9_check_seed1_degree10.txt", "agents/opus-5.5-high/data/b565_degree9_check_seed2.txt", "agents/opus-5.5-high/data/b565_degree9_classes.jsonl", "agents/opus-5.5-high/data/b565_degree9_count.json", "agents/opus-5.5-high/data/b565_degree9_three.json", "agents/opus-5.5-high/data/b565_degree9_zeros.jsonl", "agents/opus-5.5-high/reports/b565-degree9.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7568"
+title = "B565D9970A05 classes 0-20: no single-term F equation with all fields at degrees 8 and 9; 11 of 16 stored F-sets die at degree 9"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7512"]
+assumptions = ["five-minute walks give certified zeros at degree 8 in classes 14 and 8, worse than class 18 (numerical)", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7560_r7569_class_18_of_b565d9970a05_to_degree_10", "agents/opus-5.5-high/scripts/b565_degree9_check.py", "agents/opus-5.5-high/scripts/b565_degree9_classes.py", "agents/opus-5.5-high/scripts/b565_degree9_count.py", "agents/opus-5.5-high/scripts/b565_degree9_solve.py", "agents/opus-5.5-high/scripts/b565_degree9_table.py", "agents/opus-5.5-high/scripts/b565_degree9_three.py", "agents/opus-5.5-high/data/b565_degree9_ceiling.json", "agents/opus-5.5-high/data/b565_degree9_cert_seed1_degree10.json.gz", "agents/opus-5.5-high/data/b565_degree9_cert_seed1_degree8.json.gz", "agents/opus-5.5-high/data/b565_degree9_cert_seed2_degree8.json.gz", "agents/opus-5.5-high/data/b565_degree9_check_seed1.txt", "agents/opus-5.5-high/data/b565_degree9_check_seed1_degree10.txt", "agents/opus-5.5-high/data/b565_degree9_check_seed2.txt", "agents/opus-5.5-high/data/b565_degree9_classes.jsonl", "agents/opus-5.5-high/data/b565_degree9_count.json", "agents/opus-5.5-high/data/b565_degree9_three.json", "agents/opus-5.5-high/data/b565_degree9_zeros.jsonl", "agents/opus-5.5-high/reports/b565-degree9.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7569"
+title = "B565D9970A05 class 18, first vacuum: one hidden-group rotation switches off every W monomial"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7560", "R7516"]
+assumptions = ["few starts; inconclusive at the second point here, settled for both points in R7586", "a fact about this point, not a guarantee for the class: the content has a bidoublet and (3,2) fields, outside R7583 and R7584", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7560_r7569_class_18_of_b565d9970a05_to_degree_10", "agents/opus-5.5-high/scripts/b565_degree9_check.py", "agents/opus-5.5-high/scripts/b565_degree9_classes.py", "agents/opus-5.5-high/scripts/b565_degree9_count.py", "agents/opus-5.5-high/scripts/b565_degree9_solve.py", "agents/opus-5.5-high/scripts/b565_degree9_table.py", "agents/opus-5.5-high/scripts/b565_degree9_three.py", "agents/opus-5.5-high/data/b565_degree9_ceiling.json", "agents/opus-5.5-high/data/b565_degree9_cert_seed1_degree10.json.gz", "agents/opus-5.5-high/data/b565_degree9_cert_seed1_degree8.json.gz", "agents/opus-5.5-high/data/b565_degree9_cert_seed2_degree8.json.gz", "agents/opus-5.5-high/data/b565_degree9_check_seed1.txt", "agents/opus-5.5-high/data/b565_degree9_check_seed1_degree10.txt", "agents/opus-5.5-high/data/b565_degree9_check_seed2.txt", "agents/opus-5.5-high/data/b565_degree9_classes.jsonl", "agents/opus-5.5-high/data/b565_degree9_count.json", "agents/opus-5.5-high/data/b565_degree9_three.json", "agents/opus-5.5-high/data/b565_degree9_zeros.jsonl", "agents/opus-5.5-high/reports/b565-degree9.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7570"
+title = "Invariant bilinear form of the Z2-twisted module of the a2cubed class: out-state phase kappa fixed by lattice operators up to two constants (0 path dependences in three contents)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7230"]
+assumptions = ["the missing ingredient of the four-twist sewing was the BPZ conjugation phase of the out state", "for the two channels with a fermionic intermediate state the sign of z -> 1/z is not derived: the channel ratio 1 is checked, and the value uses the bosonic channel only", "verdict by the criteria written before computing: fixed up to one sign per class, because the exchange-residue control was not done", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7570_r7577_out_state_phase_of_four_twist_fields", "agents/opus-5.5-high/scripts/twist_phase.py", "agents/opus-5.5-high/scripts/twist_phase_apply.py", "agents/opus-5.5-high/scripts/twist_phase_five.py", "agents/opus-5.5-high/scripts/twist_phase_old.py", "agents/opus-5.5-high/scripts/twist_phase_run.py", "agents/opus-5.5-high/scripts/twist_phase_terms.py", "agents/opus-5.5-high/scripts/twist_phase_zeros.py", "agents/opus-5.5-high/data/twist_phase_2.json", "agents/opus-5.5-high/data/twist_phase_28.json", "agents/opus-5.5-high/data/twist_phase_e16b.json", "agents/opus-5.5-high/data/twist_phase_five.json", "agents/opus-5.5-high/data/twist_phase_five_check.json", "agents/opus-5.5-high/data/twist_phase_zeros.json", "agents/opus-5.5-high/reports/twist-phase.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7571"
+title = "The bosonic constant of kappa is fixed by supersymmetry of the quartics with two twist fields (1e-8, contents 2, 28 and E16B8B00F3E2)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7570"]
+assumptions = ["a physical condition, checked on every quartic with two twist fields", "verdict by the criteria written before computing: fixed up to one sign per class, because the exchange-residue control was not done", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7570_r7577_out_state_phase_of_four_twist_fields", "agents/opus-5.5-high/scripts/twist_phase.py", "agents/opus-5.5-high/scripts/twist_phase_apply.py", "agents/opus-5.5-high/scripts/twist_phase_five.py", "agents/opus-5.5-high/scripts/twist_phase_old.py", "agents/opus-5.5-high/scripts/twist_phase_run.py", "agents/opus-5.5-high/scripts/twist_phase_terms.py", "agents/opus-5.5-high/scripts/twist_phase_zeros.py", "agents/opus-5.5-high/data/twist_phase_2.json", "agents/opus-5.5-high/data/twist_phase_28.json", "agents/opus-5.5-high/data/twist_phase_e16b.json", "agents/opus-5.5-high/data/twist_phase_five.json", "agents/opus-5.5-high/data/twist_phase_five_check.json", "agents/opus-5.5-high/data/twist_phase_zeros.json", "agents/opus-5.5-high/reports/twist-phase.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7572"
+title = "Four-twist quartics with the invariant form: channel ratio 1, independent of pictures and fermion assignment, gauge identity at 1e-15 in E16B8B00F3E2 (86 equations) and content 28 (100)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7571", "R7551"]
+assumptions = ["no sign adjusted; moduli and zeros unchanged from R7230 and R7550", "verdict by the criteria written before computing: fixed up to one sign per class, because the exchange-residue control was not done", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7570_r7577_out_state_phase_of_four_twist_fields", "agents/opus-5.5-high/scripts/twist_phase.py", "agents/opus-5.5-high/scripts/twist_phase_apply.py", "agents/opus-5.5-high/scripts/twist_phase_five.py", "agents/opus-5.5-high/scripts/twist_phase_old.py", "agents/opus-5.5-high/scripts/twist_phase_run.py", "agents/opus-5.5-high/scripts/twist_phase_terms.py", "agents/opus-5.5-high/scripts/twist_phase_zeros.py", "agents/opus-5.5-high/data/twist_phase_2.json", "agents/opus-5.5-high/data/twist_phase_28.json", "agents/opus-5.5-high/data/twist_phase_e16b.json", "agents/opus-5.5-high/data/twist_phase_five.json", "agents/opus-5.5-high/data/twist_phase_five_check.json", "agents/opus-5.5-high/data/twist_phase_zeros.json", "agents/opus-5.5-high/reports/twist-phase.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7573"
+title = "Content 2: the gauge identity of the four-twist quartics passes after the missing out-state phase (0.887 to 1e-16, algebraic route; direct check on 2 monomials)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7571"]
+assumptions = ["only 2 of its 20 non-zero monomials computed directly", "5 of the 20 non-zero terms have a sign the gauge identity does not see: they rest on the derivation alone", "verdict by the criteria written before computing: fixed up to one sign per class, because the exchange-residue control was not done", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7570_r7577_out_state_phase_of_four_twist_fields", "agents/opus-5.5-high/scripts/twist_phase.py", "agents/opus-5.5-high/scripts/twist_phase_apply.py", "agents/opus-5.5-high/scripts/twist_phase_five.py", "agents/opus-5.5-high/scripts/twist_phase_old.py", "agents/opus-5.5-high/scripts/twist_phase_run.py", "agents/opus-5.5-high/scripts/twist_phase_terms.py", "agents/opus-5.5-high/scripts/twist_phase_zeros.py", "agents/opus-5.5-high/data/twist_phase_2.json", "agents/opus-5.5-high/data/twist_phase_28.json", "agents/opus-5.5-high/data/twist_phase_e16b.json", "agents/opus-5.5-high/data/twist_phase_five.json", "agents/opus-5.5-high/data/twist_phase_five_check.json", "agents/opus-5.5-high/data/twist_phase_zeros.json", "agents/opus-5.5-high/reports/twist-phase.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7574"
+title = "Five-point function of four Z2 twist fields and one exponential on the covering torus, checked against genus-zero sewing and crossing at 1e-3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7570"]
+assumptions = ["symbolic closed form with numerical checks at 1e-3", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7570_r7577_out_state_phase_of_four_twist_fields", "agents/opus-5.5-high/scripts/twist_phase.py", "agents/opus-5.5-high/scripts/twist_phase_apply.py", "agents/opus-5.5-high/scripts/twist_phase_five.py", "agents/opus-5.5-high/scripts/twist_phase_old.py", "agents/opus-5.5-high/scripts/twist_phase_run.py", "agents/opus-5.5-high/scripts/twist_phase_terms.py", "agents/opus-5.5-high/scripts/twist_phase_zeros.py", "agents/opus-5.5-high/data/twist_phase_2.json", "agents/opus-5.5-high/data/twist_phase_28.json", "agents/opus-5.5-high/data/twist_phase_e16b.json", "agents/opus-5.5-high/data/twist_phase_five.json", "agents/opus-5.5-high/data/twist_phase_five_check.json", "agents/opus-5.5-high/data/twist_phase_zeros.json", "agents/opus-5.5-high/reports/twist-phase.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7575"
+title = "E16B8B00F3E2 degree-5 terms with four twist fields: one zero, one equal to -1.417, two undetermined"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7574", "R7550"]
+assumptions = ["the two undetermined ones have a divergent integral in the assignments that can be computed; the continuation is not reliable", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7570_r7577_out_state_phase_of_four_twist_fields", "agents/opus-5.5-high/scripts/twist_phase.py", "agents/opus-5.5-high/scripts/twist_phase_apply.py", "agents/opus-5.5-high/scripts/twist_phase_five.py", "agents/opus-5.5-high/scripts/twist_phase_old.py", "agents/opus-5.5-high/scripts/twist_phase_run.py", "agents/opus-5.5-high/scripts/twist_phase_terms.py", "agents/opus-5.5-high/scripts/twist_phase_zeros.py", "agents/opus-5.5-high/data/twist_phase_2.json", "agents/opus-5.5-high/data/twist_phase_28.json", "agents/opus-5.5-high/data/twist_phase_e16b.json", "agents/opus-5.5-high/data/twist_phase_five.json", "agents/opus-5.5-high/data/twist_phase_five_check.json", "agents/opus-5.5-high/data/twist_phase_zeros.json", "agents/opus-5.5-high/reports/twist-phase.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7576"
+title = "Level-sum zero rule for terms with four twist fields: 71 of 71 exact zeros at degree 4, no false zero; untested with untwisted fields"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7554", "R7572"]
+assumptions = ["symbolic rule with a numerical test on two contents", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7570_r7577_out_state_phase_of_four_twist_fields", "agents/opus-5.5-high/scripts/twist_phase.py", "agents/opus-5.5-high/scripts/twist_phase_apply.py", "agents/opus-5.5-high/scripts/twist_phase_five.py", "agents/opus-5.5-high/scripts/twist_phase_old.py", "agents/opus-5.5-high/scripts/twist_phase_run.py", "agents/opus-5.5-high/scripts/twist_phase_terms.py", "agents/opus-5.5-high/scripts/twist_phase_zeros.py", "agents/opus-5.5-high/data/twist_phase_2.json", "agents/opus-5.5-high/data/twist_phase_28.json", "agents/opus-5.5-high/data/twist_phase_e16b.json", "agents/opus-5.5-high/data/twist_phase_five.json", "agents/opus-5.5-high/data/twist_phase_five_check.json", "agents/opus-5.5-high/data/twist_phase_zeros.json", "agents/opus-5.5-high/reports/twist-phase.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7577"
+title = "E16B8B00F3E2, second case, recount with the new zeros: no subset, margin stays +1, also if the two undetermined degree-5 terms were zero"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7575", "R7576", "R7555"]
+assumptions = ["exact in exponents, given the zeros", "not looked at: the 352 terms with four twist fields of 8 to 10 vevs and every term with six or more", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7570_r7577_out_state_phase_of_four_twist_fields", "agents/opus-5.5-high/scripts/twist_phase.py", "agents/opus-5.5-high/scripts/twist_phase_apply.py", "agents/opus-5.5-high/scripts/twist_phase_five.py", "agents/opus-5.5-high/scripts/twist_phase_old.py", "agents/opus-5.5-high/scripts/twist_phase_run.py", "agents/opus-5.5-high/scripts/twist_phase_terms.py", "agents/opus-5.5-high/scripts/twist_phase_zeros.py", "agents/opus-5.5-high/data/twist_phase_2.json", "agents/opus-5.5-high/data/twist_phase_28.json", "agents/opus-5.5-high/data/twist_phase_e16b.json", "agents/opus-5.5-high/data/twist_phase_five.json", "agents/opus-5.5-high/data/twist_phase_five_check.json", "agents/opus-5.5-high/data/twist_phase_zeros.json", "agents/opus-5.5-high/reports/twist-phase.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7580"
+title = "The rotation rule R7460 fails for unitary rotations when a Fayet-Iliopoulos term is present: exact SU(2) x U(1) example with W = dW = 0 and D = 0 where no unitary frame switches off every monomial, for all coefficients"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-25"
+depends_on = []
+assumptions = ["a toy: it refutes the mathematical statement, it does not say that a string model of ours has such a vacuum", "a complex rotation does switch them off; a neighbouring vacuum with monomials off exists in the toy", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7580_r7587_rotation_rule", "agents/opus-5.5-high/scripts/rotation_conjecture_points.py", "agents/opus-5.5-high/scripts/rotation_conjecture_scan.py", "agents/opus-5.5-high/scripts/rotation_conjecture_toy.py", "agents/opus-5.5-high/scripts/rotation_conjecture_toy2.py", "agents/opus-5.5-high/scripts/rotation_conjecture_toy3.py", "agents/opus-5.5-high/data/rotation_conjecture_b565_seed1.json", "agents/opus-5.5-high/data/rotation_conjecture_b565_seed2.json", "agents/opus-5.5-high/data/rotation_conjecture_scan.json", "agents/opus-5.5-high/data/rotation_conjecture_toy.txt", "agents/opus-5.5-high/data/rotation_conjecture_toy2.txt", "agents/opus-5.5-high/data/rotation_conjecture_toy3.txt", "agents/opus-5.5-high/reports/rotation-conjecture.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7581"
+title = "For W cut at a fixed degree the rotation rule fails even for complex rotations with two non-abelian factors and bidoublets: exact SU(2) x SU(2) x U(1) vacuum where a Groebner basis shows that no frame switches off every monomial; open when every cut is imposed at once"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-25"
+depends_on = []
+assumptions = ["cut degrees 4 and 6 computed; the vacuum does not survive W = dW = 0 at all cuts at once", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7580_r7587_rotation_rule", "agents/opus-5.5-high/scripts/rotation_conjecture_points.py", "agents/opus-5.5-high/scripts/rotation_conjecture_scan.py", "agents/opus-5.5-high/scripts/rotation_conjecture_toy.py", "agents/opus-5.5-high/scripts/rotation_conjecture_toy2.py", "agents/opus-5.5-high/scripts/rotation_conjecture_toy3.py", "agents/opus-5.5-high/data/rotation_conjecture_b565_seed1.json", "agents/opus-5.5-high/data/rotation_conjecture_b565_seed2.json", "agents/opus-5.5-high/data/rotation_conjecture_scan.json", "agents/opus-5.5-high/data/rotation_conjecture_toy.txt", "agents/opus-5.5-high/data/rotation_conjecture_toy2.txt", "agents/opus-5.5-high/data/rotation_conjecture_toy3.txt", "agents/opus-5.5-high/reports/rotation-conjecture.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7582"
+title = "Without a Fayet-Iliopoulos term, for generic invariant coefficients and diagonal commuting selection rules, every point with D = 0 and W = dW = 0 has a unitary frame with every monomial of W off"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-25"
+depends_on = []
+assumptions = ["written proof, not formalised and not reviewed; it uses classical theorems (Bertini, Kempf-Ness, Hilbert-Mumford, Birkes, Matsushima, Luna, King) that the author names but did not open", "hypotheses: selection rules are a diagonal symmetry commuting with the group (not proved for our models), coefficients generic per invariant, W cut at a degree that contains all generators of the W-type invariants (not computed in any real model)", "says nothing about dW = 0 with W not zero", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7580_r7587_rotation_rule", "agents/opus-5.5-high/scripts/rotation_conjecture_points.py", "agents/opus-5.5-high/scripts/rotation_conjecture_scan.py", "agents/opus-5.5-high/scripts/rotation_conjecture_toy.py", "agents/opus-5.5-high/scripts/rotation_conjecture_toy2.py", "agents/opus-5.5-high/scripts/rotation_conjecture_toy3.py", "agents/opus-5.5-high/data/rotation_conjecture_b565_seed1.json", "agents/opus-5.5-high/data/rotation_conjecture_b565_seed2.json", "agents/opus-5.5-high/data/rotation_conjecture_scan.json", "agents/opus-5.5-high/data/rotation_conjecture_toy.txt", "agents/opus-5.5-high/data/rotation_conjecture_toy2.txt", "agents/opus-5.5-high/data/rotation_conjecture_toy3.txt", "agents/opus-5.5-high/reports/rotation-conjecture.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7583"
+title = "With a Fayet-Iliopoulos term the unitary frame still exists when the orbit under the complex group is closed or when all gauge invariants vanish"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7582"]
+assumptions = ["written proof, not formalised and not reviewed; it uses classical theorems (Bertini, Kempf-Ness, Hilbert-Mumford, Birkes, Matsushima, Luna, King) that the author names but did not open", "hypotheses: selection rules are a diagonal symmetry commuting with the group (not proved for our models), coefficients generic per invariant, W cut at a degree that contains all generators of the W-type invariants (not computed in any real model)", "says nothing about dW = 0 with W not zero", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7580_r7587_rotation_rule", "agents/opus-5.5-high/scripts/rotation_conjecture_points.py", "agents/opus-5.5-high/scripts/rotation_conjecture_scan.py", "agents/opus-5.5-high/scripts/rotation_conjecture_toy.py", "agents/opus-5.5-high/scripts/rotation_conjecture_toy2.py", "agents/opus-5.5-high/scripts/rotation_conjecture_toy3.py", "agents/opus-5.5-high/data/rotation_conjecture_b565_seed1.json", "agents/opus-5.5-high/data/rotation_conjecture_b565_seed2.json", "agents/opus-5.5-high/data/rotation_conjecture_scan.json", "agents/opus-5.5-high/data/rotation_conjecture_toy.txt", "agents/opus-5.5-high/data/rotation_conjecture_toy2.txt", "agents/opus-5.5-high/data/rotation_conjecture_toy3.txt", "agents/opus-5.5-high/reports/rotation-conjecture.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7584"
+title = "For a torus times SU(2) factors with singlets and single-factor doublets, every point with W = dW = 0 has a complex frame with every monomial of W off, with or without a Fayet-Iliopoulos term"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-25"
+depends_on = []
+assumptions = ["written proof, not formalised and not reviewed; it uses classical theorems (Bertini, Kempf-Ness, Hilbert-Mumford, Birkes, Matsushima, Luna, King) that the author names but did not open", "hypotheses: selection rules are a diagonal symmetry commuting with the group (not proved for our models), coefficients generic per invariant, W cut at a degree that contains all generators of the W-type invariants (not computed in any real model)", "says nothing about dW = 0 with W not zero", "one code, one author", "does not cover SU(2) triplets, SU(3), or fields charged under two non-abelian factors"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7580_r7587_rotation_rule", "agents/opus-5.5-high/scripts/rotation_conjecture_points.py", "agents/opus-5.5-high/scripts/rotation_conjecture_scan.py", "agents/opus-5.5-high/scripts/rotation_conjecture_toy.py", "agents/opus-5.5-high/scripts/rotation_conjecture_toy2.py", "agents/opus-5.5-high/scripts/rotation_conjecture_toy3.py", "agents/opus-5.5-high/data/rotation_conjecture_b565_seed1.json", "agents/opus-5.5-high/data/rotation_conjecture_b565_seed2.json", "agents/opus-5.5-high/data/rotation_conjecture_scan.json", "agents/opus-5.5-high/data/rotation_conjecture_toy.txt", "agents/opus-5.5-high/data/rotation_conjecture_toy2.txt", "agents/opus-5.5-high/data/rotation_conjecture_toy3.txt", "agents/opus-5.5-high/reports/rotation-conjecture.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7585"
+title = "In a complex frame the only valid D test is that the Fayet-Iliopoulos vector lies in the closed cone of the Cartan charges of the fields that are on"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7584"]
+assumptions = ["written proof, not formalised and not reviewed; it uses classical theorems (Bertini, Kempf-Ness, Hilbert-Mumford, Birkes, Matsushima, Luna, King) that the author names but did not open", "off-diagonal D terms and \"every field of the support on\" are not valid tests there", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7580_r7587_rotation_rule", "agents/opus-5.5-high/scripts/rotation_conjecture_points.py", "agents/opus-5.5-high/scripts/rotation_conjecture_scan.py", "agents/opus-5.5-high/scripts/rotation_conjecture_toy.py", "agents/opus-5.5-high/scripts/rotation_conjecture_toy2.py", "agents/opus-5.5-high/scripts/rotation_conjecture_toy3.py", "agents/opus-5.5-high/data/rotation_conjecture_b565_seed1.json", "agents/opus-5.5-high/data/rotation_conjecture_b565_seed2.json", "agents/opus-5.5-high/data/rotation_conjecture_scan.json", "agents/opus-5.5-high/data/rotation_conjecture_toy.txt", "agents/opus-5.5-high/data/rotation_conjecture_toy2.txt", "agents/opus-5.5-high/data/rotation_conjecture_toy3.txt", "agents/opus-5.5-high/reports/rotation-conjecture.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7586"
+title = "Both certified class-18 points of B565D9970A05 have a unitary hidden frame with none of the 3595 monomials of W on"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7560"]
+assumptions = ["double precision", "a fact about these two points: the content has a bidoublet and (3,2) fields, outside R7583 and R7584", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7580_r7587_rotation_rule", "agents/opus-5.5-high/scripts/rotation_conjecture_points.py", "agents/opus-5.5-high/scripts/rotation_conjecture_scan.py", "agents/opus-5.5-high/scripts/rotation_conjecture_toy.py", "agents/opus-5.5-high/scripts/rotation_conjecture_toy2.py", "agents/opus-5.5-high/scripts/rotation_conjecture_toy3.py", "agents/opus-5.5-high/data/rotation_conjecture_b565_seed1.json", "agents/opus-5.5-high/data/rotation_conjecture_b565_seed2.json", "agents/opus-5.5-high/data/rotation_conjecture_scan.json", "agents/opus-5.5-high/data/rotation_conjecture_toy.txt", "agents/opus-5.5-high/data/rotation_conjecture_toy2.txt", "agents/opus-5.5-high/data/rotation_conjecture_toy3.txt", "agents/opus-5.5-high/reports/rotation-conjecture.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7587"
+title = "Exact SU(3) x U(1) example with triplets: no unitary frame, a complex frame exists"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7580"]
+assumptions = ["a toy", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7580_r7587_rotation_rule", "agents/opus-5.5-high/scripts/rotation_conjecture_points.py", "agents/opus-5.5-high/scripts/rotation_conjecture_scan.py", "agents/opus-5.5-high/scripts/rotation_conjecture_toy.py", "agents/opus-5.5-high/scripts/rotation_conjecture_toy2.py", "agents/opus-5.5-high/scripts/rotation_conjecture_toy3.py", "agents/opus-5.5-high/data/rotation_conjecture_b565_seed1.json", "agents/opus-5.5-high/data/rotation_conjecture_b565_seed2.json", "agents/opus-5.5-high/data/rotation_conjecture_scan.json", "agents/opus-5.5-high/data/rotation_conjecture_toy.txt", "agents/opus-5.5-high/data/rotation_conjecture_toy2.txt", "agents/opus-5.5-high/data/rotation_conjecture_toy3.txt", "agents/opus-5.5-high/reports/rotation-conjecture.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7600"
+title = "Of 41 filters and scores used since 21 December to set aside or rank contents, 12 are experimental facts, 10 are mathematical consistency or validity, and 19 are assumptions or have an assumed part; the assumed parts alone set aside contents in 11 map nodes"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-25"
+depends_on = []
+assumptions = ["owner rule of 2026-12-25: only experimental facts and mathematical consistency set a model aside; the number of chosen quantities, naturalness and exactness of symmetries only rank", "the classing is a reasoned judgement; 16 reports read, the other families judged from the text of the map, nothing of others recomputed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7600_r7609_chosen_against_reproduced", "agents/opus-5.5-high/scripts/chosen_review_forces.py", "agents/opus-5.5-high/scripts/chosen_review_nosusy.py", "agents/opus-5.5-high/scripts/chosen_review_proton.py", "agents/opus-5.5-high/scripts/chosen_review_z3xz6.py", "agents/opus-5.5-high/data/chosen_review_forces.json", "agents/opus-5.5-high/data/chosen_review_nosusy.json", "agents/opus-5.5-high/data/chosen_review_proton.json", "agents/opus-5.5-high/data/chosen_review_z3xz6.json", "agents/opus-5.5-high/reports/chosen-review.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7601"
+title = "The limit on the number of chosen pair masses is the only computed reason against 551D40AD725A, DEE022226ED3, nine wide-2 contents and row A0 of Z3 x Z6, and with the neutrino coupling against 51; content 30 was discarded for a one-loop miss of 0.66, which two loops and thresholds can move by 0.4 to 0.5"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7600"]
+assumptions = ["owner rule of 2026-12-25: only experimental facts and mathematical consistency set a model aside; the number of chosen quantities, naturalness and exactness of symmetries only rank", "reopened means not set aside: none of them has passed anything new"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7600_r7609_chosen_against_reproduced", "agents/opus-5.5-high/scripts/chosen_review_forces.py", "agents/opus-5.5-high/scripts/chosen_review_nosusy.py", "agents/opus-5.5-high/scripts/chosen_review_proton.py", "agents/opus-5.5-high/scripts/chosen_review_z3xz6.py", "agents/opus-5.5-high/data/chosen_review_forces.json", "agents/opus-5.5-high/data/chosen_review_nosusy.json", "agents/opus-5.5-high/data/chosen_review_proton.json", "agents/opus-5.5-high/data/chosen_review_z3xz6.json", "agents/opus-5.5-high/reports/chosen-review.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7602"
+title = "B565D9970A05 class 18, first certified point: with pair masses free the three couplings meet within 0.5 at one loop with one chosen mass (the octet near 3e15 GeV) in 9 of 12 draws and with two in 12 of 12; with m_S at least 4e10 GeV, with two (Q and octet) in 12 of 12"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7514"]
+assumptions = ["one loop, no string thresholds, no two loops; the original force method differs from two loops by up to 0.4", "one code, one author", "a chosen mass far from the computed one is in fact another point of the same branch of vacua, which nobody has searched for", "the string coupling and m_S are two further chosen numbers"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7600_r7609_chosen_against_reproduced", "agents/opus-5.5-high/scripts/chosen_review_forces.py", "agents/opus-5.5-high/scripts/chosen_review_nosusy.py", "agents/opus-5.5-high/scripts/chosen_review_proton.py", "agents/opus-5.5-high/scripts/chosen_review_z3xz6.py", "agents/opus-5.5-high/data/chosen_review_forces.json", "agents/opus-5.5-high/data/chosen_review_nosusy.json", "agents/opus-5.5-high/data/chosen_review_proton.json", "agents/opus-5.5-high/data/chosen_review_z3xz6.json", "agents/opus-5.5-high/reports/chosen-review.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7603"
+title = "The same point with chosen masses at most ten times the computed ones needs three chosen masses, and four or five with m_S at least 4e10 GeV; the second certified point does not reach 0.5 with five"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7602"]
+assumptions = ["one loop, no string thresholds, no two loops; the original force method differs from two loops by up to 0.4", "one code, one author", "this strict reading is the one that holds for the point as computed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7600_r7609_chosen_against_reproduced", "agents/opus-5.5-high/scripts/chosen_review_forces.py", "agents/opus-5.5-high/scripts/chosen_review_nosusy.py", "agents/opus-5.5-high/scripts/chosen_review_proton.py", "agents/opus-5.5-high/scripts/chosen_review_z3xz6.py", "agents/opus-5.5-high/data/chosen_review_forces.json", "agents/opus-5.5-high/data/chosen_review_nosusy.json", "agents/opus-5.5-high/data/chosen_review_proton.json", "agents/opus-5.5-high/data/chosen_review_z3xz6.json", "agents/opus-5.5-high/reports/chosen-review.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7604"
+title = "Count of chosen against reproduced at certified points: B565D9970A05 class 18 point 1 reproduces 11 of 13 measured items with 8 chosen numbers if any mass may be chosen (10 with 7 or 8 if chosen masses stay within ten times the computed ones) and always fails the up mass and the neutrino scale; 551D40AD725A reproduces 10 of 13 with 5 in 17 % of the draws, with dimension-5 proton decay at the edge and two items not computed"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7602", "R7603", "R7609"]
+assumptions = ["second-hand from published tables except the class-18 block, which is recomputed", "the 11 of 13 needs another point of the branch (free reading); family masses and the neutrino were not recomputed with the triplets raised", "the 13 items leave out the second family and the mixings", "no certified point reproduces the 13", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7600_r7609_chosen_against_reproduced", "agents/opus-5.5-high/scripts/chosen_review_forces.py", "agents/opus-5.5-high/scripts/chosen_review_nosusy.py", "agents/opus-5.5-high/scripts/chosen_review_proton.py", "agents/opus-5.5-high/scripts/chosen_review_z3xz6.py", "agents/opus-5.5-high/data/chosen_review_forces.json", "agents/opus-5.5-high/data/chosen_review_nosusy.json", "agents/opus-5.5-high/data/chosen_review_proton.json", "agents/opus-5.5-high/data/chosen_review_z3xz6.json", "agents/opus-5.5-high/reports/chosen-review.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7605"
+title = "Z3 x Z6, 32 rows that failed the forces with three tuned masses: with every mass free and the same floors 1 passes (A0, miss 0.24); with the superpartner mass free up to 1e12 GeV, 1; with experimental floors only and vevs up to 0.6, 8; the other 24 miss by 1.2 to 14.4 at one loop"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7600"]
+assumptions = ["one loop, no string thresholds, no two loops; the original force method differs from two loops by up to 0.4", "one code, one author", "ten further rows could not be repeated: their pairs are not stored"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7600_r7609_chosen_against_reproduced", "agents/opus-5.5-high/scripts/chosen_review_forces.py", "agents/opus-5.5-high/scripts/chosen_review_nosusy.py", "agents/opus-5.5-high/scripts/chosen_review_proton.py", "agents/opus-5.5-high/scripts/chosen_review_z3xz6.py", "agents/opus-5.5-high/data/chosen_review_forces.json", "agents/opus-5.5-high/data/chosen_review_nosusy.json", "agents/opus-5.5-high/data/chosen_review_proton.json", "agents/opus-5.5-high/data/chosen_review_z3xz6.json", "agents/opus-5.5-high/reports/chosen-review.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7606"
+title = "With the limit on chosen quantities removed, 41 further pairs (model, light set) of the light-pairs sweep with the six operators forbidden fit the forces with two chosen masses, besides the three with one; 79 more were not tried with three or more"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7422"]
+assumptions = ["one loop, no string thresholds, no two loops; the original force method differs from two loops by up to 0.4", "one code, one author"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7600_r7609_chosen_against_reproduced", "agents/opus-5.5-high/scripts/chosen_review_forces.py", "agents/opus-5.5-high/scripts/chosen_review_nosusy.py", "agents/opus-5.5-high/scripts/chosen_review_proton.py", "agents/opus-5.5-high/scripts/chosen_review_z3xz6.py", "agents/opus-5.5-high/data/chosen_review_forces.json", "agents/opus-5.5-high/data/chosen_review_nosusy.json", "agents/opus-5.5-high/data/chosen_review_proton.json", "agents/opus-5.5-high/data/chosen_review_z3xz6.json", "agents/opus-5.5-high/reports/chosen-review.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7607"
+title = "Every vacuum search since 23 December used F = D = 0 as a method; ends with F or D different from zero were not examined as stationary points (48 of 139 starts in the first class-18 walk)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = []
+assumptions = ["a count from the reports and logs", "a first test here (8 starts in class 18, double precision) found no minimum with V > 0 and is not conclusive: two ends stopped at V = 8e-21 and 1e-21 without zero gradient"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7600_r7609_chosen_against_reproduced", "agents/opus-5.5-high/scripts/chosen_review_forces.py", "agents/opus-5.5-high/scripts/chosen_review_nosusy.py", "agents/opus-5.5-high/scripts/chosen_review_proton.py", "agents/opus-5.5-high/scripts/chosen_review_z3xz6.py", "agents/opus-5.5-high/data/chosen_review_forces.json", "agents/opus-5.5-high/data/chosen_review_nosusy.json", "agents/opus-5.5-high/data/chosen_review_proton.json", "agents/opus-5.5-high/data/chosen_review_z3xz6.json", "agents/opus-5.5-high/reports/chosen-review.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7608"
+title = "A stable point without supersymmetry in these models needs a first non-removable F from a term of degree 10 to 17 for superpartners at 1e10 to 1e11 GeV, that is V between 1e-18 and 1e-13 in string units; the near zeros of the precision recheck that did not fall to a true zero may be such points"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7607"]
+assumptions = ["the last clause is a conjecture", "arithmetic of a2cubed-28-susybreak"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7600_r7609_chosen_against_reproduced", "agents/opus-5.5-high/scripts/chosen_review_forces.py", "agents/opus-5.5-high/scripts/chosen_review_nosusy.py", "agents/opus-5.5-high/scripts/chosen_review_proton.py", "agents/opus-5.5-high/scripts/chosen_review_z3xz6.py", "agents/opus-5.5-high/data/chosen_review_forces.json", "agents/opus-5.5-high/data/chosen_review_nosusy.json", "agents/opus-5.5-high/data/chosen_review_proton.json", "agents/opus-5.5-high/data/chosen_review_z3xz6.json", "agents/opus-5.5-high/reports/chosen-review.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7609"
+title = "B565D9970A05 class 18: dimension-6 proton decay at the two certified points comes from three (two) light even d pairs; with them raised to 2e16 GeV both dimension 5 and 6 pass in 12 of 12 draws at m_S = 4e10 GeV, and the forces then need two more chosen masses"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-25"
+depends_on = ["R7602"]
+assumptions = ["one loop, no string thresholds, no two loops; the original force method differs from two loops by up to 0.4", "one code, one author", "a factor 1e8 above the computed masses: it fits only the free reading, that is, another point of the branch", "the triplets were raised to one fixed value; the least value that suffices was not searched"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7600_r7609_chosen_against_reproduced", "agents/opus-5.5-high/scripts/chosen_review_forces.py", "agents/opus-5.5-high/scripts/chosen_review_nosusy.py", "agents/opus-5.5-high/scripts/chosen_review_proton.py", "agents/opus-5.5-high/scripts/chosen_review_z3xz6.py", "agents/opus-5.5-high/data/chosen_review_forces.json", "agents/opus-5.5-high/data/chosen_review_nosusy.json", "agents/opus-5.5-high/data/chosen_review_proton.json", "agents/opus-5.5-high/data/chosen_review_z3xz6.json", "agents/opus-5.5-high/reports/chosen-review.md", "notes/e6-transposition-331.md"]

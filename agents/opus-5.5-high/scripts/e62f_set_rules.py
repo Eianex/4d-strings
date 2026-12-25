@@ -24,7 +24,7 @@ NAME = {(0, 1, 1, 1): "Q", (1, 0, 1, -1): "Qb", (1, 0, 0, -4): "u", (0, 1, 0, 4)
 
 
 def memory():
-    """Working set of this process in MB."""
+    """Private bytes of this process in MB."""
     if not hasattr(ctypes, "windll"):
         import resource
         return resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024
@@ -36,10 +36,11 @@ def memory():
     k = ctypes.WinDLL("kernel32")
     k.GetCurrentProcess.restype = ctypes.c_void_p
     ctypes.WinDLL("psapi").GetProcessMemoryInfo(ctypes.c_void_p(k.GetCurrentProcess()), ctypes.byref(c), c.cb)
-    return c.b / 2**20
+    return c.g / 2**20  # private bytes (PagefileUsage)
 
 
-def guard(top=195):
+def guard(top=None):
+    top = top or int(os.environ.get("E62F_MB", "195"))
     def look():
         while True:
             if memory() > top:

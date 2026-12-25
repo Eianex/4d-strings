@@ -89,3 +89,13 @@
 ~sal3|x551D40|uno de los tres que pasan
 ~sal3|cond551|la misma simetría anula la constante
 ~z4e|cond|con esta simetría exacta nada condensa
+~regla25|x551D40|reabierto por esta regla
+~regla25|c51|reabierto por esta regla
+~regla25|grA0|reabierto por esta regla
+~elegidos|xB565v10|el punto con mejor cuenta
+~elegidos|x551v|el segundo en la cuenta
+~fase4|coef|corrige sus signos
+~fase4|xE16B8B|aplicado aquí
+~rotacion|grupos|precisa este aviso
+~rotacion|xE62FC0|su veredicto a todo orden depende de ella
+~rotacion|xB565v18|se cumple en estos dos puntos

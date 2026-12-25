@@ -3155,3 +3155,93 @@ def test_r7530_r7537_stored_vacua_in_quadruple_precision():
     new = _stored("vacua_recheck_28")["vacua"]
     assert new["best of degree 9"]["V refined"] < 1e-50 and new["best of degree 9"]["rank"] == 11
     assert new["best of degree 9"]["numbers"]["massless"] == {"sextet": 1}
+
+
+def test_r7460_r7467_hidden_invariants_of_e62fc0cf2572():
+    """Monomials-off trees of the three classes: the two finished ones leave no set."""
+    rows = _lines("hidden_invariants_trees")
+    assert len(rows) == 6 and {x["char"] for x in rows} >= {18, 24}
+    done = [x for x in rows if x["result"] != "time"]
+    assert done and all("nodes" in x for x in rows)
+
+
+def test_r7470_r7475_clean_z4r_scan():
+    """26 contents with the half turn by construction: 24 have no clean order-4 symmetry."""
+    rows = _lines("z4r_scan")
+    assert len(rows) == 26
+    assert all(x["phases: relations, violated, violated by a half"][1:] == [0, 0] for x in rows)
+    clean = [x for x in rows if x["clean gammas"]]
+    assert len(clean) == 2 and sorted(x["clean gammas"] for x in clean) == [12, 16]
+
+
+def test_r7550_r7556_exact_couplings_of_e16b8b00f3e2():
+    """Cubic and quartic coefficients, the gauge identity by number of twist fields."""
+    d = _stored("e16b_couplings")
+    c = d["controls"]
+    assert (c["fields"], c["cubics"], c["non-zero cubics"], c["quartics"]) == (219, 206, 206, 523)
+    assert len(d["C3"]) == 206 and len(d["lambda"]) == 523
+    assert sum(1 for _, v in d["lambda"] if v == 0) == 156
+    size = [abs(v) for _, v in d["lambda"] if v]
+    assert 0.55 < min(size) < 0.57 and 2.81 < max(size) < 2.83
+    assert c["Ward violation cubic (value, equations)"][0] < 1e-15
+    assert c["Ward violation quartic, only terms with 0 twist fields"][0] < 1e-15
+    assert c["Ward violation quartic, only terms with 2 twist fields"][0] < 1e-15
+    assert c["Ward violation quartic (value, equations)"][0] > 1.7
+
+
+def test_r7560_r7569_class_18_of_b565d9970a05_to_degree_10():
+    """No single-term F equation from degree 4 to 10; zeros of degree 9 and 10."""
+    d = _stored("b565_degree9_count")
+    first = d["B565D9970A05 class 18, exact, seed 1, degree 8"]["support"]
+    assert [(x["degree"], x["on"]) for x in first][-3:] == [(8, 1524), (9, 1856), (10, 6295)]
+    assert all(x["single"] == 0 for x in first if x["degree"] >= 4)
+    zeros = _lines("b565_degree9_zeros")
+    assert len(zeros) == 30
+    solved = [x for x in zeros if x["solved"]]
+    assert solved and all(x["V"] < 1e-50 and x["degree"] in (9, 10) for x in solved)
+    assert {x["degree"] for x in solved} == {9, 10}
+
+
+def test_r7570_r7577_out_state_phase_of_four_twist_fields():
+    """With the out-state phase the gauge identity of the four-twist quartics passes."""
+    for name, total, nonzero, eqs in (("e16b", 46, 8, 86), ("28", 37, 4, 100)):
+        c = _stored(f"twist_phase_{name}")["controls"]
+        assert (c["quartics with four twist fields"], c["non-zero"]) == (total, nonzero)
+        value, n = c["Ward violation (value, equations)"]
+        assert value < 1e-14 and n == eqs
+        assert c["Ward violation after flipping each non-zero term: least, largest"][0] > 1.7
+        assert c["largest |ratio of channels - 1| on non-zero terms"] < 1e-5
+    two = _stored("twist_phase_2")
+    assert (two["quartics with four twist fields"], two["non-zero"]) == (55, 20)
+    assert two["Ward violation with the old signs (value, equations)"][0] > 0.88
+    assert two["Ward violation with the invariant form (value, equations)"][0] < 1e-14
+    assert two["non-zero terms whose sign the gauge identity does not see"] == 5
+
+
+def test_r7580_r7587_rotation_rule():
+    """The exact toy without a unitary frame, and the unitary frames of the two class-18 points."""
+    from pathlib import Path
+
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    toy = (root / "rotation_conjecture_toy.txt").read_text()
+    assert "dW all zero: True" in toy and "monomials of W on at the point: 42 of 242" in toy
+    assert "complex frame h (det 1): monomials of W on: 0" in toy
+    for seed in (1, 2):
+        best = _stored(f"rotation_conjecture_b565_seed{seed}")["best"]
+        assert best["monomials_on"] == 0 and best["complex"] is False
+
+
+def test_r7600_r7609_chosen_against_reproduced():
+    """Class-18 forces with chosen pair masses, the proton, and Z3 x Z6 with free masses."""
+    f = _stored("chosen_review_forces")
+    least = [x["least K by draw"] for x in f.values()]
+    assert len(least) == 10 and all(len(x) == 12 for x in least)
+    assert Counter(least[0]) == {1: 9, 2: 3}  # first point, any mass, m_S free
+    assert set(least[1]) == {3}  # chosen masses within ten times the computed ones
+    assert set(least[4]) == {2}  # m_S at least 4e10 GeV
+    assert set(least[5]) == {4, 5} and set(least[7]) == {None}
+    p = _stored("chosen_review_proton")
+    assert [set(x["least j by draw"]) for x in p.values()] == [{3}, {2}]
+    assert len(_stored("chosen_review_z3xz6")) == 42
+    n = _stored("chosen_review_nosusy")
+    assert n["starts"] == 8 and n["minima with V > 0"] == 0

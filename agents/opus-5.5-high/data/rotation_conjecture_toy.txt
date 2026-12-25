@@ -1,0 +1,58 @@
+== max degree and seed: 8 1
+invariants of W type up to degree 8: 30
+  per degree: {4: 2, 6: 8, 8: 20}
+  any invariant containing c: False
+  W: 242 monomials, random rational coefficients, seed 1
+  every invariant in the ideal (A,B)^2: True
+point:
+  a1 = (1, 0)
+  a2 = (1/2 + I, 0)
+  b1 = (1/2, 2/3)
+  b2 = (3/4 - 3*I/8, 1 - I/2)
+  c = (sqrt(-869/1152 + sqrt(2898457)/1152), -61*sqrt(2)/(2*sqrt(-869 + sqrt(2898457))))
+  SU(2) D term, M - (tr M / 2) 1 = [[0, 0], [0, 0]]
+  U(1)_A D term |c|^2 + xi = 0 with xi = -sqrt(2898457)/576 = -2.9557040554080958593
+  W = 0
+  dW all zero: True
+  every invariant zero at the point: True
+  every invariant has zero gradient at the point: True
+  monomials of W on at the point: 42 of 242
+unitary frames:
+  coefficient of (a1_1 a2_2)^2: -33/16   of (b1_1 b2_2)^2: 18/73
+  (a1_1 a2_2)^2 is off in frame k only if (k u)_1 (k u)_2 = 0; same for d.
+  Both hold for a unitary k only if u is orthogonal or parallel to d.
+  u^dagger d = 3/4   [u d] = 1
+  (k u)_1 (k u)_2 = -exp(-I*phi)*sin(2*theta)/2
+    at theta = 0: (k d)_1 (k d)_2 = 3/4 (never zero)
+    at theta = pi/2: (k d)_1 (k d)_2 = -3/4 (never zero)
+complex frame h (det 1): monomials of W on: 0
+  support: ['a1_1', 'a2_1', 'b1_2', 'b2_2', 'c_1', 'c_2']
+== max degree and seed: 6 2
+invariants of W type up to degree 6: 10
+  per degree: {4: 2, 6: 8}
+  any invariant containing c: False
+  W: 54 monomials, random rational coefficients, seed 2
+  every invariant in the ideal (A,B)^2: True
+point:
+  a1 = (1, 0)
+  a2 = (1/2 + I, 0)
+  b1 = (1/2, 2/3)
+  b2 = (3/4 - 3*I/8, 1 - I/2)
+  c = (sqrt(-869/1152 + sqrt(2898457)/1152), -61*sqrt(2)/(2*sqrt(-869 + sqrt(2898457))))
+  SU(2) D term, M - (tr M / 2) 1 = [[0, 0], [0, 0]]
+  U(1)_A D term |c|^2 + xi = 0 with xi = -sqrt(2898457)/576 = -2.9557040554080958593
+  W = 0
+  dW all zero: True
+  every invariant zero at the point: True
+  every invariant has zero gradient at the point: True
+  monomials of W on at the point: 15 of 54
+unitary frames:
+  coefficient of (a1_1 a2_2)^2: -47/22   of (b1_1 b2_2)^2: 2/3
+  (a1_1 a2_2)^2 is off in frame k only if (k u)_1 (k u)_2 = 0; same for d.
+  Both hold for a unitary k only if u is orthogonal or parallel to d.
+  u^dagger d = 3/4   [u d] = 1
+  (k u)_1 (k u)_2 = -exp(-I*phi)*sin(2*theta)/2
+    at theta = 0: (k d)_1 (k d)_2 = 3/4 (never zero)
+    at theta = pi/2: (k d)_1 (k d)_2 = -3/4 (never zero)
+complex frame h (det 1): monomials of W on: 0
+  support: ['a1_1', 'a2_1', 'b1_2', 'b2_2', 'c_1', 'c_2']

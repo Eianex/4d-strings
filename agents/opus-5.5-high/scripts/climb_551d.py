@@ -33,6 +33,7 @@ DATA = cs.ru.DATA
 BEST = DATA / "chosen_551d_cert_degree7_best.json.gz"
 SEED, HIGH = 1, 1002
 LAW_A = bw.Phys.draw
+FIXED = bool(__import__("os").environ.get("FIXED"))                      # hunt: solve with exactly the fields of the support on
 
 
 def law_b(self, rng):
@@ -414,6 +415,43 @@ def clean(xs, v, rng, bare=True):
     return None
 
 
+def fixed(m, w, k, rng, tries=8):
+    """A zero of degree k with EXACTLY the fields of w on: least squares on (F, D) in those fields from w and from jittered copies, Newton on the relative equations;
+    refused if a field falls below 1e-7. (v, misfit, least |v| reached by the best refused attempt)."""
+    from scipy.optimize import least_squares
+
+    ids = np.flatnonzero(w)
+    cols, least = np.r_[ids, ids + m.n], 0.0
+
+    def emb(z):
+        full = np.zeros(2 * m.n)
+        full[cols] = z
+        return full
+
+    for t in range(int(tries)):
+        v = w.copy()
+        if t:
+            v[ids] = v[ids] * np.exp(0.15 * t * rng.normal(size=len(ids)) + 2j * np.pi * rng.random(len(ids)))
+            y = aw.bw.flat_point(m.Q[ids], m.xi, np.maximum(np.abs(v[ids]) ** 2, 1e-5))
+            if y is None or y.max() > 0.3:
+                continue
+            v[ids] = np.sqrt(y) * np.exp(1j * np.angle(v[ids]))
+        z = least_squares(lambda z: m.residual(emb(z), k)[0] * 1e3, cd.wk.real(v)[cols], jac=lambda z: m.residual(emb(z), k)[1][:, cols] * 1e3, max_nfev=400, xtol=1e-15, ftol=1e-15, gtol=1e-15).x
+        V = float((m.residual(emb(z), k)[0] ** 2).sum())
+        z = emb(z)
+        y = z[: m.n] + 1j * z[m.n:]
+        least = max(least, float(np.abs(y[ids]).min())) if V < 1e-16 else least
+        if V > 1e-16 or np.abs(y).max() > 0.6 or np.abs(y[ids]).min() < 1e-7:
+            continue
+        try:
+            x, e = cd.tz.newton(m, y, k)
+        except (np.linalg.LinAlgError, ValueError):
+            continue
+        if e < 1e-9 and np.abs(x).max() < 0.6 and (x[ids] != 0).all():
+            return x, e, least
+    return w, 9.0, least
+
+
 def hunt(path, out, k, tries=1500, top=30, high2=None, extra=""):
     """Supports clean at every degree from 8 to K, around the degree-7 point and the stored zeros of degree 8, 9 and 10 (fields put on at random, then pruned), ranked by the
     pair masses at consistent order at a D-flat point (three fixed draws, law A) BEFORE F is solved; the best TOP are solved at degree 8, ..., K in turn and certified."""
@@ -467,11 +505,11 @@ def hunt(path, out, k, tries=1500, top=30, high2=None, extra=""):
             for j in range(8, k + 1):
                 cd.K = j
                 try:
-                    z, e, _ = cd.settle(m, z, j)
+                    z, e, least = fixed(m, z, j, rng) if FIXED else cd.settle(m, z, j)
                 except (np.linalg.LinAlgError, ValueError, FloatingPointError):
-                    e = 9.0
+                    e, least = 9.0, 0.0
                 if not (e < 1e-9 and np.abs(z).max() < 0.6):
-                    print(f"    degree {j}: no zero (misfit {e:.1e})", flush=True)
+                    print(f"    degree {j}: no zero (misfit {e:.1e}; fixed support: least field reached {least:.1e})", flush=True)
                     break
                 rec = so.finish_quad(d, m, p, z, j, f"hunt degree {j} of {k} high {high2} | rank {n} | from {name}", h, {"seed": SEED, "high": HIGH, "high above 7": high2, "moved from the degree-7 point": float(np.abs(np.abs(z) - np.abs(v7)).max()),
                                      "fields changed from the degree-7 point": int(((z != 0) != (v7 != 0)).sum()), "fields on (names)": [keys[i] for i in np.flatnonzero(z)]})
@@ -486,6 +524,63 @@ def hunt(path, out, k, tries=1500, top=30, high2=None, extra=""):
     print(json.dumps(done, default=int), round(time.time() - t0), "s", flush=True)
 
 
+THR = (-6.65713273, -6.27655853, -6.82010302)                            # Delta_a / k_a of 551D40AD725A at the orbifold point: colour, weak, hypercharge (R7746-R7753, local-551d-thresholds @ 74d77e6b)
+
+
+def thresholds(on):
+    """The running of every Phys built afterwards with the string thresholds of the content (on) or without any (off: a2cubed_b8_walk.Loops as it is)."""
+    import a2cubed_two_loops as tl
+
+    if not hasattr(thresholds, "old"):
+        thresholds.old = bw.Loops.__init__
+    if not on:
+        bw.Loops.__init__ = thresholds.old
+        return
+
+    def init(self):
+        old = tl.Model.__init__
+        tl.Model.__init__ = lambda s, *a, **k: old(s, *a, **{**k, "delta": THR})
+        try:
+            cd.jt.Forces.__init__(self)
+        finally:
+            tl.Model.__init__ = old
+
+    bw.Loops.__init__ = init
+
+
+def checks(path, source, tag, out, k, draws=200, high2=None):
+    """Items 3 to 13 of the criteria at one certified zero: laws A and B of the mass coefficients, forces without and with the string thresholds (octet and W3 chosen)."""
+    k = int(k)
+    cd.K = k
+    high2 = None if high2 in (None, "-") else int(high2)
+    res = {"degree": k, "draws": int(draws), "seeds": "100 onward", "thresholds Delta/k (colour, weak, hypercharge)": THR}
+    for thr in (False, True):
+        thresholds(thr)
+        d, m, p = setup(path, k, high2)
+        pts = points(d, source)
+        name = next(t for t in pts if tag in t)
+        v = pts[name]
+        y, V, _, _ = cd.tz.fine(m, v, k, 30, 1e-15, cd.tz.sharp(m))
+        rf, rd = cd.relative(m, y, k, cd.tz.sharp(m))
+        a, b = m.broken(v)
+        res |= {"tag": name, "V in 113 bits": V, "relative residual F, D": [rf, rd], "fields on": int((v != 0).sum()), "generators broken, of": [a, b], "largest vev": float(np.abs(v).max()), "least vev": float(np.abs(v[v != 0]).min())}
+        for nm in "AB":
+            law(nm)
+            rows = [cd.measure(d, p, v, k, s)[0] for s in range(100, 100 + int(draws))]
+            it = np.array([cd.items(q) for q in rows])
+            tot = it.sum(1) + 2
+            qs = lambda key, rows=rows: [float(f"{x:.3g}") for x in np.percentile([q[key] for q in rows], [5, 50, 95])]  # noqa: E731
+            res[f"law {nm}, {'with' if thr else 'without'} string thresholds"] = {
+                "pass by item": dict(zip(cd.ITEMS, it.mean(0).round(3).tolist(), strict=True)), "histogram of the number passed of 13": np.bincount(tot, minlength=14).tolist(),
+                "fraction with at least 11, 12, 13": [float((tot >= n).mean()) for n in (11, 12, 13)], "M in at least 5 % and in at least 50 % of the draws": [int(np.sort(tot)[::-1][max(0, int(np.ceil(0.05 * len(tot))) - 1)]), int(np.median(tot))],
+                "massless pairs (median, fraction of draws with none)": [float(np.median([q["massless"] for q in rows])), float(np.mean([q["massless"] == 0 for q in rows]))],
+                "quantiles 5, 50, 95 %": {key: qs(key) for key in ("mu GeV", "forces", "forces, octet and W3 chosen", "dim 5", "dim 6", "y_t", "top weight", "charm/top", "up/top", "bottom/top", "strange/bottom", "down/bottom", "tau/bottom", "mu/tau", "e/tau", "least coloured GeV", "least colourless GeV", "Dirac eV", "N without mass")}}
+            print(name, "law", nm, "thresholds", thr, json.dumps({a: b for a, b in res[f"law {nm}, {'with' if thr else 'without'} string thresholds"].items() if a != "quantiles 5, 50, 95 %"}), flush=True)
+            json.dump(res, open(out, "w"), indent=1)
+    thresholds(False)
+    law("A")
+
+
 if __name__ == "__main__":
     _ = itertools
-    {"exact": exact, "obstruct": obstruct, "stored": stored, "climb": climb, "joint": joint, "on_sets": on_sets, "hunt": hunt}[sys.argv[1]](*sys.argv[2:])
+    {"exact": exact, "obstruct": obstruct, "stored": stored, "climb": climb, "joint": joint, "on_sets": on_sets, "hunt": hunt, "checks": checks}[sys.argv[1]](*sys.argv[2:])

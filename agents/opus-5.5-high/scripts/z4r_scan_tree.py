@@ -11,6 +11,7 @@ Run: python FILE PHASES.pkl GAMMAS.pkl INDEX K KM TOP ENUM.exe OUT SECONDS LIMIT
 """
 
 import json
+import os
 import pickle
 import subprocess
 import sys
@@ -18,29 +19,33 @@ import time
 
 import a2cubed_lattices as al
 import numpy as np
+import psutil
+import z4r_e16b_count as zc
+import z4r_e16b_sets as zs
 import plane_exchange_flat as pf
 import plane_exchange_vacuum as pv
 from z4r_e16b_all import Hull, flat_cut, strong_all
-from z4r_e16b_count import RNG, Mass, Terms, extend, guard, minimal, reduced
+from z4r_e16b_count import RNG, Mass, Terms, extend, minimal, reduced
 from z4r_e16b_gamma import load
 from z4r_e16b_sets import AllOrders, Orders, strong
 
 
+CAP = float(os.environ.get("Z4R_CAP", "190"))
+ME = psutil.Process()
+
+
 def peak():
-    """Peak working set of this process in MB."""
-    import ctypes
-    from ctypes import wintypes as wt
+    """Peak private bytes of this process in MB (committed memory, what the shared limit counts)."""
+    return ME.memory_info().peak_pagefile / 2**20
 
-    class Info(ctypes.Structure):
-        _fields_ = [("cb", wt.DWORD), ("faults", wt.DWORD)] + [(x, ctypes.c_size_t) for x in ("peak", "now", "a", "b", "c", "d", "e", "f")]
 
-    i = Info()
-    i.cb = ctypes.sizeof(i)
-    k, ps = ctypes.windll.kernel32, ctypes.windll.psapi
-    k.GetCurrentProcess.restype = wt.HANDLE
-    ps.GetProcessMemoryInfo.argtypes = [wt.HANDLE, ctypes.POINTER(Info), wt.DWORD]
-    ps.GetProcessMemoryInfo(k.GetCurrentProcess(), ctypes.byref(i), i.cb)
-    return i.peak / 2**20
+def guard():
+    m = ME.memory_info().private / 2**20
+    if m > CAP:
+        raise MemoryError(f"{m:.0f} MB private")
+
+
+zc.guard = zs.guard = guard
 
 
 class Small(Terms):
@@ -64,11 +69,11 @@ class Small(Terms):
         for k in range(0, K + 1):
             a, b = k // 2, k - k // 2
             (ca, la), (cb, lb) = half[a], half[b]
-            hb = self.hash(lb.astype(np.int64))
+            hb = np.concatenate([self.hash(lb[i: i + 20000].astype(np.int64)) for i in range(0, len(lb), 20000)])
             o = np.argsort(hb, kind="stable")
             hb = hb[o]
             for t, v in targets.items():
-                ha = self.hash(v[None] - la.astype(np.int64))
+                ha = np.concatenate([self.hash(v[None] - la[i: i + 20000].astype(np.int64)) for i in range(0, len(la), 20000)])
                 lo, hi = np.searchsorted(hb, ha), np.searchsorted(hb, ha, "right")
                 m = hi - lo
                 if not m.any():
@@ -196,7 +201,7 @@ def main(phases, gam, index, K, KM, top, exe, out, seconds, limit, real):
     print("gamma", index, rec, flush=True)
 
     def done(res, **kw):
-        rec.update(result=res, seconds=round(time.time() - t0), MB=round(al.memory()), peak_MB=round(peak()), **kw)
+        rec.update(result=res, seconds=round(time.time() - t0), MB=round(al.memory()), peak_private_MB=round(peak()), **kw)
         json.dump(rec, open(out + ".json", "w"), default=int)
         print("  RESULT", res, {k: v for k, v in kw.items() if k != "survivors"}, flush=True)
 

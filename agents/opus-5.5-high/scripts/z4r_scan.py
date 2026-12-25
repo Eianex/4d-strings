@@ -5,12 +5,14 @@ For each content, one child process at a time (this driver only waits and watche
   z4r_e16b_phases.py   half turn on the covariant lattice, compared with plane_exchange_action.py
   z4r_e16b_gamma.py    every gamma of order 4; the clean ones grouped by (vevs, equations)
   z4r_scan_tree.py     per distinct clean set: optimistic level; if a subset survives, the finite level (masses and real F terms up to 8 vevs)
-Budget: BUDGET seconds of tree per content, shared between its sets (at least 300 s each, fewest equations - vevs first). A child above 195 MB is stopped.
+Budget: BUDGET seconds of tree per content, shared between its sets (at least 300 s each, fewest equations - vevs first). A child above Z4R_CAP + 5 MB of private
+bytes is stopped (default 190; the children check themselves against Z4R_CAP). OPENBLAS_NUM_THREADS=1 is needed: each BLAS thread commits about 30 MB.
 Results: one JSON line per content in OUT.jsonl; done contents are skipped, so the scan can be restarted.
 Run: python FILE WORKDIR OUT.jsonl ENUM.exe BUDGET KEY[=BUDGET] ...
 """
 
 import json
+import os
 import pickle
 import re
 import subprocess
@@ -21,7 +23,7 @@ from pathlib import Path
 import psutil
 
 HERE = Path(__file__).parent
-CAP = 195
+CAP = float(os.environ.get("Z4R_CAP", "190")) + 5
 
 
 def models():
@@ -43,22 +45,25 @@ def models():
 
 def run(args, log, seconds):
     """Runs a child with its output in `log`; returns (code or reason, peak MB)."""
-    peak, t0 = 0, time.time()
+    peak, t0, seen = 0, time.time(), [0, False]
     with open(log, "w", encoding="utf8") as fo:
         p = subprocess.Popen([sys.executable, *map(str, args)], stdout=fo, stderr=subprocess.STDOUT)
         ps = psutil.Process(p.pid)
         while p.poll() is None:
             time.sleep(0.3)
             try:
-                mb = (ps.memory_info().rss + sum(c.memory_info().rss for c in ps.children(recursive=True))) / 2**20
+                mb = max(c.memory_info().private for c in [ps, *ps.children(recursive=True)]) / 2**20
             except psutil.Error:
                 break
             peak = max(peak, mb)
-            if mb > CAP or time.time() - t0 > seconds:
+            if time.time() - seen[0] > 10:                    # the cap is 120 MB while the Unity editor runs
+                seen[:] = time.time(), any(q.info["name"] == "Unity.exe" for q in psutil.process_iter(["name"]))
+            cap = min(CAP, 120) if seen[1] else CAP
+            if mb > cap or time.time() - t0 > seconds:
                 for c in ps.children(recursive=True):
                     c.kill()
                 p.kill()
-                return ("memory" if mb > CAP else "time"), round(peak)
+                return ("memory" if mb > cap else "time"), round(peak)
     return p.wait(), round(peak)
 
 
@@ -128,7 +133,7 @@ def content(key, arg, work, exe, budget):
             return "candidate"
         if r["result"] == "found" and f in ("complete", "no masses up to KM"):
             return "undecided: only at high order"
-        return "undecided: not finished"
+        return "undecided: not finished, memory" if "memory" in (str(r["result"]) + str(f)) else "undecided: not finished"
 
     ks = [kind(r) for r in sets]
     rec["verdict"] = "candidate" if "candidate" in ks else "excluded" if set(ks) == {"excluded"} else sorted(k for k in ks if k != "excluded")[0] if any(k != "excluded" for k in ks) else "excluded"

@@ -1,0 +1,167 @@
+{
+ "smallest dropped mass or Yukawa terms (tensor, total degree, legs (multiplet, hidden component), vevs)": [
+  [
+   "Md",
+   6,
+   [
+    [
+     77,
+     0
+    ],
+    [
+     30,
+     1
+    ]
+   ],
+   [
+    "(0, 0)",
+    "(0, 5)",
+    "(101, 1)",
+    "(123, 0)"
+   ]
+  ],
+  [
+   "Md",
+   6,
+   [
+    [
+     77,
+     0
+    ],
+    [
+     30,
+     1
+    ]
+   ],
+   [
+    "(0, 2)",
+    "(0, 5)",
+    "(101, 0)",
+    "(123, 0)"
+   ]
+  ],
+  [
+   "yd",
+   6,
+   [
+    [
+     34,
+     0
+    ],
+    [
+     102,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   [
+    "(23, 1)",
+    "(23, 2)",
+    "(31, 2)"
+   ]
+  ]
+ ],
+ "terms of degree 3 or 4 allowed by my rules and stored as exact zero": [
+  [
+   "yd",
+   4,
+   [
+    [
+     117,
+     0
+    ],
+    [
+     55,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   [
+    "(56, 0)"
+   ]
+  ]
+ ],
+ "dropped terms at each stored point: [number at the degree of the point, largest product of vevs, largest product of vevs of a kept term of degree 5 or more]": {
+  "chosen_551d_cert_degree7_best | seed 1 start 1 | joint descent": [
+   28,
+   0.0,
+   0.04949621843481345
+  ],
+  "chosen_551d_cert_degree7_starts | seed 1 start 1 | high 2 start 0 zero of degree 6, same support | degree 7": [
+   28,
+   0.0,
+   0.02554710747661611
+  ],
+  "chosen_551d_cert_degree7_starts | seed 1 start 1 | high 2 start 2 moved 1, same support | degree 7": [
+   28,
+   0.0,
+   0.024971408368384358
+  ],
+  "chosen_551d_cert_degree7_high1001 | seed 1 start 1 | high 1 start 0 zero of degree 6, same support | degree 7": [
+   28,
+   0.0,
+   0.02385474039445065
+  ],
+  "chosen_551d_cert_degree7_high1001 | seed 1 start 1 | high 1 start 2 moved 1, same support | degree 7": [
+   28,
+   0.0,
+   0.02662169650733332
+  ],
+  "chosen_551d_cert_degree7_high1001 | seed 1 start 2 | high 1 start 4 moved 2, same support | degree 7": [
+   28,
+   0.0,
+   0.02040116116417447
+  ],
+  "chosen_551d_cert_degree6 | seed 1 start 0": [
+   8,
+   0.0,
+   0.03689700239612788
+  ],
+  "chosen_551d_cert_degree6 | seed 1 start 1": [
+   8,
+   0.0,
+   0.02797867381955432
+  ],
+  "chosen_551d_cert_degree6 | seed 1 start 2": [
+   8,
+   0.0,
+   0.03905270132741324
+  ],
+  "chosen_551d_cert_degree6 | seed 1 start 3": [
+   8,
+   0.0,
+   0.021451745436282373
+  ],
+  "chosen_551d_cert_degree6 | seed 1 start 4": [
+   8,
+   0.0,
+   0.02550202712171671
+  ],
+  "chosen_551d_cert_degree6 | seed 1 start 5": [
+   8,
+   0.0,
+   0.03020827162067416
+  ],
+  "chosen_551d_cert_degree10 | greedy seed 1 degree 10 try 22 from seed 1 start 0": [
+   1034,
+   0.0,
+   0.029344122293071113
+  ],
+  "chosen_551d_cert_degree10 | greedy seed 1 degree 10 try 63 from stored point": [
+   1034,
+   0.0,
+   0.06453329471610646
+  ],
+  "chosen_551d_cert_degree10 | greedy seed 1 degree 10 try 116 from seed 1 start 3": [
+   1034,
+   2.2542990107274524e-06,
+   0.010501224461194085
+  ]
+ }
+}

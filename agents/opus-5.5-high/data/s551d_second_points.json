@@ -1,0 +1,716 @@
+{
+ "chosen_551d_cert_degree7_best.json.gz | seed 1 start 1 | joint descent": {
+  "degree": 7,
+  "fields on": 38,
+  "largest |x|": 0.31686262629610035,
+  "least |x| on": 1.3965231342818298e-06,
+  "number of |x| > 0.3": 2,
+  "V stored by them": 1.5817734079551947e-63,
+  "V, mine": 1.5817570199356986e-63,
+  "V with W cut at degree": {
+   "3": 0.0013951243531941226,
+   "4": 4.80578860206869e-09,
+   "5": 2.783027827421287e-08,
+   "6": 1.3534804496314835e-11,
+   "7": 1.5817570199356986e-63
+  },
+  "largest relative F": 4.4981128577108057e-26,
+  "largest relative D": 4.436763846419786e-32,
+  "D and root part of V": 2.6731862464274805e-64,
+  "monomials on": 0,
+  "a zero (V < 1e-50, relative F and D < 1e-9, V within a factor 10 of theirs)": true,
+  "by degree: |F part|, norm of the sums of moduli of dW": {
+   "3": [
+    0.03735136347168765,
+    0.14041979945086705
+   ],
+   "4": [
+    0.03735129682943891,
+    0.03735129682943891
+   ],
+   "5": [
+    0.000180062439590146,
+    0.00018513838353316833
+   ],
+   "6": [
+    0.00016665287793727026,
+    0.00017221691241673363
+   ],
+   "7": [
+    3.678967857472369e-06,
+    0.00030784729975161294
+   ]
+  },
+  "fields on whose moduli of the top degree exceed those two degrees lower": 0
+ },
+ "chosen_551d_cert_degree7_starts.json.gz | seed 1 start 1 | high 2 start 0 zero of degree 6, same support | degree 7": {
+  "degree": 7,
+  "fields on": 38,
+  "largest |x|": 0.21665083208554511,
+  "least |x| on": 1.2394427299396501e-06,
+  "number of |x| > 0.3": 0,
+  "V stored by them": 1.336467742576389e-64,
+  "V, mine": 1.3365296590748627e-64,
+  "V with W cut at degree": {
+   "3": 2.787216324543789e-05,
+   "4": 7.456154757410711e-11,
+   "5": 2.1453055604862023e-09,
+   "6": 5.813238503841659e-12,
+   "7": 1.3365296590748627e-64
+  },
+  "largest relative F": 5.318579048532412e-27,
+  "largest relative D": 5.653315422794815e-32,
+  "D and root part of V": 1.1519477373055543e-64,
+  "monomials on": 0,
+  "a zero (V < 1e-50, relative F and D < 1e-9, V within a factor 10 of theirs)": true,
+  "by degree: |F part|, norm of the sums of moduli of dW": {
+   "3": [
+    0.005279409365207237,
+    0.045294921869597986
+   ],
+   "4": [
+    0.00527940769744458,
+    0.00527940769744458
+   ],
+   "5": [
+    4.704854043286141e-05,
+    4.854597862925956e-05
+   ],
+   "6": [
+    4.6284056913713454e-05,
+    4.649965420759582e-05
+   ],
+   "7": [
+    2.4110658439457144e-06,
+    1.3086916592948702e-05
+   ]
+  },
+  "fields on whose moduli of the top degree exceed those two degrees lower": 0
+ },
+ "chosen_551d_cert_degree7_starts.json.gz | seed 1 start 1 | high 2 start 2 moved 1, same support | degree 7": {
+  "degree": 7,
+  "fields on": 37,
+  "largest |x|": 0.22010366272751455,
+  "least |x| on": 1.604208971311566e-05,
+  "number of |x| > 0.3": 0,
+  "V stored by them": 2.9750109915073944e-64,
+  "V, mine": 2.9744982303093168e-64,
+  "V with W cut at degree": {
+   "3": 1.496367526706699e-05,
+   "4": 6.201963107748049e-11,
+   "5": 2.00125335880505e-09,
+   "6": 4.0624723864937925e-12,
+   "7": 2.9744982303093168e-64
+  },
+  "largest relative F": 3.9333093599841773e-26,
+  "largest relative D": 7.467410598716253e-32,
+  "D and root part of V": 2.3258655221878424e-64,
+  "monomials on": 0,
+  "a zero (V < 1e-50, relative F and D < 1e-9, V within a factor 10 of theirs)": true,
+  "by degree: |F part|, norm of the sums of moduli of dW": {
+   "3": [
+    0.0038682910008254277,
+    0.042279662558803416
+   ],
+   "4": [
+    0.0038682876480546614,
+    0.0038682876480546614
+   ],
+   "5": [
+    4.536648644386753e-05,
+    4.681552666501308e-05
+   ],
+   "6": [
+    4.470788420046974e-05,
+    4.483129339451259e-05
+   ],
+   "7": [
+    2.01555758699517e-06,
+    7.2236588757039115e-06
+   ]
+  },
+  "fields on whose moduli of the top degree exceed those two degrees lower": 0
+ },
+ "chosen_551d_cert_degree7_high1001.json.gz | seed 1 start 1 | high 1 start 0 zero of degree 6, same support | degree 7": {
+  "degree": 7,
+  "fields on": 37,
+  "largest |x|": 0.19091973624996966,
+  "least |x| on": 8.020713049647125e-06,
+  "number of |x| > 0.3": 0,
+  "V stored by them": 1.864755964405818e-64,
+  "V, mine": 1.865192497949147e-64,
+  "V with W cut at degree": {
+   "3": 8.665619301993824e-07,
+   "4": 8.088243108871121e-12,
+   "5": 1.1822084720709749e-11,
+   "6": 7.580463380716374e-15,
+   "7": 1.865192497949147e-64
+  },
+  "largest relative F": 9.807444099983218e-25,
+  "largest relative D": 1.9158324795110225e-31,
+  "D and root part of V": 1.7000070173972397e-64,
+  "monomials on": 0,
+  "a zero (V < 1e-50, relative F and D < 1e-9, V within a factor 10 of theirs)": true,
+  "by degree: |F part|, norm of the sums of moduli of dW": {
+   "3": [
+    0.000930893082045077,
+    0.009671314845897288
+   ],
+   "4": [
+    0.0009308973184400685,
+    0.0009308973184400685
+   ],
+   "5": [
+    4.4595845380284155e-06,
+    4.5472399933053266e-06
+   ],
+   "6": [
+    3.437282021778577e-06,
+    6.360370272973708e-06
+   ],
+   "7": [
+    8.7065856572576e-08,
+    8.043268068957258e-07
+   ]
+  },
+  "fields on whose moduli of the top degree exceed those two degrees lower": 0
+ },
+ "chosen_551d_cert_degree7_high1001.json.gz | seed 1 start 1 | high 1 start 2 moved 1, same support | degree 7": {
+  "degree": 7,
+  "fields on": 37,
+  "largest |x|": 0.22069002788490122,
+  "least |x| on": 4.412057171035325e-05,
+  "number of |x| > 0.3": 0,
+  "V stored by them": 4.879938547503242e-64,
+  "V, mine": 4.881144382670698e-64,
+  "V with W cut at degree": {
+   "3": 8.244823368554405e-06,
+   "4": 1.5803543878812194e-10,
+   "5": 2.2387961163931975e-09,
+   "6": 5.500694430019559e-13,
+   "7": 4.881144382670698e-64
+  },
+  "largest relative F": 2.1495839198741114e-26,
+  "largest relative D": 1.2437737545905027e-31,
+  "D and root part of V": 1.7283288613302194e-64,
+  "monomials on": 0,
+  "a zero (V < 1e-50, relative F and D < 1e-9, V within a factor 10 of theirs)": true,
+  "by degree: |F part|, norm of the sums of moduli of dW": {
+   "3": [
+    0.0028713800459978134,
+    0.030695147210218116
+   ],
+   "4": [
+    0.0028713858475600228,
+    0.0028713858475600228
+   ],
+   "5": [
+    4.894587568434753e-05,
+    5.045124196659951e-05
+   ],
+   "6": [
+    4.7312106582607916e-05,
+    5.3684817020397595e-05
+   ],
+   "7": [
+    7.416666656942025e-07,
+    1.7005955663503708e-06
+   ]
+  },
+  "fields on whose moduli of the top degree exceed those two degrees lower": 0
+ },
+ "chosen_551d_cert_degree7_high1001.json.gz | seed 1 start 2 | high 1 start 4 moved 2, same support | degree 7": {
+  "degree": 7,
+  "fields on": 37,
+  "largest |x|": 0.20288585370868487,
+  "least |x| on": 1.0413473947244291e-05,
+  "number of |x| > 0.3": 0,
+  "V stored by them": 3.9760274238265975e-65,
+  "V, mine": 3.980372928067342e-65,
+  "V with W cut at degree": {
+   "3": 1.940613073315797e-06,
+   "4": 4.608179353650297e-11,
+   "5": 5.19988811186045e-11,
+   "6": 2.5181555555505093e-14,
+   "7": 3.980372928067342e-65
+  },
+  "largest relative F": 3.567356109501302e-26,
+  "largest relative D": 6.59069455281067e-32,
+  "D and root part of V": 3.348568124895222e-65,
+  "monomials on": 0,
+  "a zero (V < 1e-50, relative F and D < 1e-9, V within a factor 10 of theirs)": true,
+  "by degree: |F part|, norm of the sums of moduli of dW": {
+   "3": [
+    0.0013930588908283084,
+    0.01570496808004628
+   ],
+   "4": [
+    0.0013930706219748203,
+    0.0013930706219748203
+   ],
+   "5": [
+    9.887052250993595e-06,
+    1.0060200140539833e-05
+   ],
+   "6": [
+    7.205335917933398e-06,
+    8.809640906157936e-06
+   ],
+   "7": [
+    1.5868697349028083e-07,
+    5.1101550422851155e-06
+   ]
+  },
+  "fields on whose moduli of the top degree exceed those two degrees lower": 0
+ },
+ "chosen_551d_cert_degree6.json.gz | seed 1 start 0": {
+  "degree": 6,
+  "fields on": 49,
+  "largest |x|": 0.2687207932647584,
+  "least |x| on": 6.684469752541612e-06,
+  "number of |x| > 0.3": 0,
+  "V stored by them": 6.420659298180186e-64,
+  "V, mine": 6.424252841141397e-64,
+  "V with W cut at degree": {
+   "3": 1.375111586813306e-05,
+   "4": 1.104067216016321e-06,
+   "5": 4.5626942511944854e-11,
+   "6": 6.424252841141397e-64
+  },
+  "largest relative F": 1.233014641601737e-26,
+  "largest relative D": 1.1521291839218695e-31,
+  "D and root part of V": 5.927542680462379e-64,
+  "monomials on": 0,
+  "a zero (V < 1e-50, relative F and D < 1e-9, V within a factor 10 of theirs)": true,
+  "by degree: |F part|, norm of the sums of moduli of dW": {
+   "3": [
+    0.0037082497041236394,
+    0.017720470303154986
+   ],
+   "4": [
+    0.0035588756476580075,
+    0.0035588756654083603
+   ],
+   "5": [
+    0.001050773398080711,
+    0.0010507765669539823
+   ],
+   "6": [
+    6.75477183270796e-06,
+    6.789564615140299e-06
+   ]
+  },
+  "fields on whose moduli of the top degree exceed those two degrees lower": 0
+ },
+ "chosen_551d_cert_degree6.json.gz | seed 1 start 1": {
+  "degree": 6,
+  "fields on": 42,
+  "largest |x|": 0.3135740339681953,
+  "least |x| on": 4.1704579432173756e-08,
+  "number of |x| > 0.3": 2,
+  "V stored by them": 1.4735430570956227e-63,
+  "V, mine": 1.4735969337000555e-63,
+  "V with W cut at degree": {
+   "3": 0.001611425181109083,
+   "4": 2.536536976407689e-08,
+   "5": 2.1837205620550211e-07,
+   "6": 1.4735969337000555e-63
+  },
+  "largest relative F": 1.7839544862378487e-28,
+  "largest relative D": 9.920712627807088e-32,
+  "D and root part of V": 1.3396114022836346e-63,
+  "monomials on": 0,
+  "a zero (V < 1e-50, relative F and D < 1e-9, V within a factor 10 of theirs)": true,
+  "by degree: |F part|, norm of the sums of moduli of dW": {
+   "3": [
+    0.04014256071937966,
+    0.13710892279130604
+   ],
+   "4": [
+    0.040142303218466846,
+    0.040142303218466846
+   ],
+   "5": [
+    0.00049372578589306,
+    0.0005102630219186344
+   ],
+   "6": [
+    0.000467302959765399,
+    0.0004687100294099476
+   ]
+  },
+  "fields on whose moduli of the top degree exceed those two degrees lower": 0
+ },
+ "chosen_551d_cert_degree6.json.gz | seed 1 start 2": {
+  "degree": 6,
+  "fields on": 42,
+  "largest |x|": 0.35046769614751055,
+  "least |x| on": 3.717471090292791e-07,
+  "number of |x| > 0.3": 4,
+  "V stored by them": 1.022537751602465e-63,
+  "V, mine": 1.0219174754533674e-63,
+  "V with W cut at degree": {
+   "3": 0.0011906351425102818,
+   "4": 2.05369234190198e-06,
+   "5": 4.2725199490048385e-07,
+   "6": 1.0219174754533674e-63
+  },
+  "largest relative F": 4.812708785415766e-29,
+  "largest relative D": 1.3335624041337158e-31,
+  "D and root part of V": 8.233668830487689e-64,
+  "monomials on": 0,
+  "a zero (V < 1e-50, relative F and D < 1e-9, V within a factor 10 of theirs)": true,
+  "by degree: |F part|, norm of the sums of moduli of dW": {
+   "3": [
+    0.034505581324044986,
+    0.1353622705508781
+   ],
+   "4": [
+    0.03447634870860508,
+    0.03447634870860508
+   ],
+   "5": [
+    0.0015723899664210068,
+    0.0015991658623676858
+   ],
+   "6": [
+    0.0006536451597774467,
+    0.0006621129027300911
+   ]
+  },
+  "fields on whose moduli of the top degree exceed those two degrees lower": 0
+ },
+ "chosen_551d_cert_degree6.json.gz | seed 1 start 3": {
+  "degree": 6,
+  "fields on": 49,
+  "largest |x|": 0.227566147523526,
+  "least |x| on": 5.288592501946531e-05,
+  "number of |x| > 0.3": 0,
+  "V stored by them": 1.2962846122477593e-64,
+  "V, mine": 1.2963633305437807e-64,
+  "V with W cut at degree": {
+   "3": 4.864749154334671e-09,
+   "4": 2.9493213722854033e-09,
+   "5": 1.1645890985577303e-12,
+   "6": 1.2963633305437807e-64
+  },
+  "largest relative F": 1.1265299966051015e-27,
+  "largest relative D": 1.1227561831896394e-31,
+  "D and root part of V": 1.2368439809070308e-64,
+  "monomials on": 0,
+  "a zero (V < 1e-50, relative F and D < 1e-9, V within a factor 10 of theirs)": true,
+  "by degree: |F part|, norm of the sums of moduli of dW": {
+   "3": [
+    6.974775375834458e-05,
+    0.008682112066844862
+   ],
+   "4": [
+    5.634757897734696e-05,
+    5.63655633408922e-05
+   ],
+   "5": [
+    5.4313321223105955e-05,
+    5.43142130009124e-05
+   ],
+   "6": [
+    1.0791612940416878e-06,
+    1.1100354317849044e-06
+   ]
+  },
+  "fields on whose moduli of the top degree exceed those two degrees lower": 0
+ },
+ "chosen_551d_cert_degree6.json.gz | seed 1 start 4": {
+  "degree": 6,
+  "fields on": 49,
+  "largest |x|": 0.3740867943053147,
+  "least |x| on": 5.99515703198357e-05,
+  "number of |x| > 0.3": 3,
+  "V stored by them": 5.855034132938437e-63,
+  "V, mine": 5.855436056148737e-63,
+  "V with W cut at degree": {
+   "3": 0.0005686050040271739,
+   "4": 1.4722241958251062e-07,
+   "5": 4.984760080071896e-09,
+   "6": 5.855436056148737e-63
+  },
+  "largest relative F": 7.122211277768718e-28,
+  "largest relative D": 6.359483471283404e-32,
+  "D and root part of V": 5.857936696945087e-64,
+  "monomials on": 0,
+  "a zero (V < 1e-50, relative F and D < 1e-9, V within a factor 10 of theirs)": true,
+  "by degree: |F part|, norm of the sums of moduli of dW": {
+   "3": [
+    0.023845439900055814,
+    0.05035497726331332
+   ],
+   "4": [
+    0.02384355694929552,
+    0.02384432319049256
+   ],
+   "5": [
+    0.0003901478356605865,
+    0.00039135250022758996
+   ],
+   "6": [
+    7.060283337141574e-05,
+    7.066737563949278e-05
+   ]
+  },
+  "fields on whose moduli of the top degree exceed those two degrees lower": 0
+ },
+ "chosen_551d_cert_degree6.json.gz | seed 1 start 5": {
+  "degree": 6,
+  "fields on": 49,
+  "largest |x|": 0.4120389811176479,
+  "least |x| on": 0.00014392319160561151,
+  "number of |x| > 0.3": 4,
+  "V stored by them": 1.3498745342350472e-62,
+  "V, mine": 1.3499825625965926e-62,
+  "V with W cut at degree": {
+   "3": 0.00068172244761149,
+   "4": 2.6884763513873357e-05,
+   "5": 7.217095623332409e-09,
+   "6": 1.3499825625965926e-62
+  },
+  "largest relative F": 4.025663640225914e-27,
+  "largest relative D": 5.384129029265075e-32,
+  "D and root part of V": 9.92924685563113e-64,
+  "monomials on": 0,
+  "a zero (V < 1e-50, relative F and D < 1e-9, V within a factor 10 of theirs)": true,
+  "by degree: |F part|, norm of the sums of moduli of dW": {
+   "3": [
+    0.026109815158508687,
+    0.0696922669125851
+   ],
+   "4": [
+    0.025590890185233032,
+    0.02602668867377583
+   ],
+   "5": [
+    0.005185672900071431,
+    0.00518584938276522
+   ],
+   "6": [
+    8.495349094258816e-05,
+    8.610117455627214e-05
+   ]
+  },
+  "fields on whose moduli of the top degree exceed those two degrees lower": 0
+ },
+ "chosen_551d_cert_degree10.json.gz | greedy seed 1 degree 10 try 22 from seed 1 start 0": {
+  "degree": 10,
+  "fields on": 27,
+  "largest |x|": 0.27467706038391004,
+  "least |x| on": 0.00016804660154964566,
+  "number of |x| > 0.3": 0,
+  "V stored by them": 2.3302327455817746e-64,
+  "V, mine": 2.3289959489167846e-64,
+  "V with W cut at degree": {
+   "3": 3.3728671833075355e-09,
+   "4": 5.577148819110851e-10,
+   "5": 6.761119690775419e-11,
+   "6": 6.761119690775419e-11,
+   "7": 8.433923812189544e-14,
+   "8": 2.3289959489167846e-64,
+   "9": 2.3289959489167846e-64,
+   "10": 2.3289959489167846e-64
+  },
+  "largest relative F": 2.798056978963972e-28,
+  "largest relative D": 5.676971752621694e-32,
+  "D and root part of V": 2.2406232207898513e-64,
+  "monomials on": 0,
+  "a zero (V < 1e-50, relative F and D < 1e-9, V within a factor 10 of theirs)": true,
+  "by degree: |F part|, norm of the sums of moduli of dW": {
+   "3": [
+    5.807639092873743e-05,
+    0.013893751270163202
+   ],
+   "4": [
+    6.1030874019716577e-05,
+    6.1030874019716577e-05
+   ],
+   "5": [
+    2.2138285502796528e-05,
+    2.2138285502796528e-05
+   ],
+   "6": [
+    0.0,
+    0.0
+   ],
+   "7": [
+    8.227729707876656e-06,
+    8.620047109428297e-06
+   ],
+   "8": [
+    2.9041218659328925e-07,
+    2.9041218659328925e-07
+   ],
+   "9": [
+    0.0,
+    0.0
+   ],
+   "10": [
+    0.0,
+    0.0
+   ]
+  },
+  "fields on whose moduli of the top degree exceed those two degrees lower": 0
+ },
+ "chosen_551d_cert_degree10.json.gz | greedy seed 1 degree 10 try 63 from stored point": {
+  "degree": 10,
+  "fields on": 30,
+  "largest |x|": 0.27808848546667336,
+  "least |x| on": 1.5869177096586906e-07,
+  "number of |x| > 0.3": 0,
+  "V stored by them": 2.6817993091710504e-64,
+  "V, mine": 2.678382805954209e-64,
+  "V with W cut at degree": {
+   "3": 6.249876724980333e-09,
+   "4": 3.6509506195986486e-09,
+   "5": 1.3945690239558408e-09,
+   "6": 1.3945690239558408e-09,
+   "7": 3.2835240734590526e-12,
+   "8": 6.018449401906192e-15,
+   "9": 2.678382805954209e-64,
+   "10": 2.678382805954209e-64
+  },
+  "largest relative F": 1.2951733456065764e-25,
+  "largest relative D": 1.034692525574224e-31,
+  "D and root part of V": 2.5357017106727015e-64,
+  "monomials on": 0,
+  "a zero (V < 1e-50, relative F and D < 1e-9, V within a factor 10 of theirs)": true,
+  "by degree: |F part|, norm of the sums of moduli of dW": {
+   "3": [
+    7.905616184068344e-05,
+    0.027174593586534145
+   ],
+   "4": [
+    8.429095110093384e-05,
+    8.429095110093384e-05
+   ],
+   "5": [
+    4.7501385197095125e-05,
+    4.7501385197095125e-05
+   ],
+   "6": [
+    0.0,
+    0.0
+   ],
+   "7": [
+    3.738770481154935e-05,
+    4.067797947753016e-05
+   ],
+   "8": [
+    1.8103882522975966e-06,
+    1.8103882522975966e-06
+   ],
+   "9": [
+    7.757866589408581e-08,
+    7.757866589408581e-08
+   ],
+   "10": [
+    0.0,
+    0.0
+   ]
+  },
+  "fields on whose moduli of the top degree exceed those two degrees lower": 0
+ },
+ "chosen_551d_cert_degree10.json.gz | greedy seed 1 degree 10 try 116 from seed 1 start 3": {
+  "degree": 10,
+  "fields on": 26,
+  "largest |x|": 0.2172323772758536,
+  "least |x| on": 4.772679059310787e-07,
+  "number of |x| > 0.3": 0,
+  "V stored by them": 1.932796561365029e-65,
+  "V, mine": 1.9376721845900493e-65,
+  "V with W cut at degree": {
+   "3": 1.4708340896929978e-16,
+   "4": 1.4708340896929978e-16,
+   "5": 1.4708340896929978e-16,
+   "6": 6.932445562055367e-24,
+   "7": 6.932445562055367e-24,
+   "8": 6.1190071814319065e-24,
+   "9": 1.9376721845900493e-65,
+   "10": 1.9376721845900493e-65
+  },
+  "largest relative F": 2.073906005815116e-29,
+  "largest relative D": 5.881943161927329e-32,
+  "D and root part of V": 1.8884227585699178e-65,
+  "monomials on": 0,
+  "a zero (V < 1e-50, relative F and D < 1e-9, V within a factor 10 of theirs)": true,
+  "by degree: |F part|, norm of the sums of moduli of dW": {
+   "3": [
+    1.2127794893108137e-08,
+    3.289259991714022e-05
+   ],
+   "4": [
+    0.0,
+    0.0
+   ],
+   "5": [
+    0.0,
+    0.0
+   ],
+   "6": [
+    1.2130402264401683e-08,
+    1.2130402264401683e-08
+   ],
+   "7": [
+    1.6372671561976256e-34,
+    1.0440989798292112e-05
+   ],
+   "8": [
+    2.4272389069417957e-13,
+    2.4272389069417957e-13
+   ],
+   "9": [
+    2.4736627056718762e-12,
+    2.4736627056718762e-12
+   ],
+   "10": [
+    0.0,
+    0.0
+   ]
+  },
+  "fields on whose moduli of the top degree exceed those two degrees lower": 0
+ },
+ "chosen_551d_cert_r7326_degree6.json.gz | R7326, 551D40AD725A matter parity 39 K6 s1": {
+  "degree": 6,
+  "fields on": 42,
+  "largest |x|": 0.36057665752616286,
+  "least |x| on": 0.0001905249940402571,
+  "number of |x| > 0.3": 6,
+  "V stored by them": 1.5103231991458255e-62,
+  "V, mine": 1.5106587635897946e-62,
+  "V with W cut at degree": {
+   "3": 0.0005783467392784059,
+   "4": 1.1668905454647479e-05,
+   "5": 9.988910183249317e-07,
+   "6": 1.5106587635897946e-62
+  },
+  "largest relative F": 1.179462795145959e-28,
+  "largest relative D": 1.8295548771757045e-31,
+  "D and root part of V": 8.426252013305841e-63,
+  "monomials on": 0,
+  "a zero (V < 1e-50, relative F and D < 1e-9, V within a factor 10 of theirs)": true,
+  "by degree: |F part|, norm of the sums of moduli of dW": {
+   "3": [
+    0.02404884070549776,
+    0.17793838218059657
+   ],
+   "4": [
+    0.023807058714448822,
+    0.023807058714448822
+   ],
+   "5": [
+    0.003553874381451408,
+    0.003829404118364151
+   ],
+   "6": [
+    0.0009994453553471203,
+    0.0010033044581866189
+   ]
+  },
+  "fields on whose moduli of the top degree exceed those two degrees lower": 0
+ }
+}

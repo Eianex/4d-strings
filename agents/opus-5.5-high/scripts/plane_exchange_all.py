@@ -92,6 +92,7 @@ def study(fl, top=40):
     good = Counter((str((bool(set(f["allowed by phase"]) & {"udd", "QLd", "LLe", "L H_u", "mu"}), f["up rank by phase"])), tuple(f["massless pairs"]), f["up rank"], f["down rank (one H_d component)"], f["lepton rank over all L"], f["pairs of vevs joined by a hidden root"] == 0) for f in flat)
     rec["flat ones: (dimension 4, up rank by phase), massless pairs, up, down, lepton rank with the vevs, no root D-term"] = {str(k): v for k, v in sorted(good.items(), key=str)}
     flat.sort(key=lambda f: (bool(set(f["allowed by phase"]) & {"udd", "QLd", "LLe", "L H_u", "mu"}), len(f["massless pairs"]), -f["up rank"] - f["down rank (one H_d component)"], f["pairs of vevs joined by a hidden root"]))
+    rec["singlets left out by rounding"] = ev.dropped
     rec["best"] = flat[:4]
     return rec
 

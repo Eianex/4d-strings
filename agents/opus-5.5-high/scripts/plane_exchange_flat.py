@@ -114,6 +114,7 @@ class Study:
         self.q = np.array([f.charge for f in fl.f], dtype=object) @ np.round(self.lat.gram).astype(int).astype(object) @ basis.T
         self.trace = [int(v) for v in self.q.sum(0)]
         self.neg = [2, 1, 0, 3]
+        self.dropped = 0
         import a2cubed_couplings as co
 
         self.roots = [r for r in co.vectors(fl) if not any(np.array(r) @ np.round(self.lat.gram).astype(int) @ np.round(np.array(v) * 432).astype(int) for v in fl.fr[:3])]
@@ -163,15 +164,17 @@ class Study:
         for j in range(len(s)):  # one more solution for every singlet that can be on
             if j in tot:
                 continue
-            c = np.zeros(len(s))
-            c[j] = -1
-            r = linprog(c, A_eq=m / scale, b_eq=-np.array(self.trace, float) / scale, bounds=(0, 1e4), method="highs-ds")
-            if r.status != 0 or r.x[j] < 1e-7:
+            t = [10 * v + w for v, w in zip(self.trace, cols[j], strict=True)]  # x_j = 1/10
+            r = linprog(np.zeros(len(s)), A_eq=m / scale, b_eq=-np.array(t, float) / scale, bounds=(0, None), method="highs-ds")
+            if r.status != 0:
                 continue
             sup = [k for k, v in enumerate(r.x) if v > 1e-9]
-            z = solve([cols[k] for k in sup], [-v for v in self.trace])
+            z = solve([cols[k] for k in sup], [-v for v in t])
             if z is None or min(z) < 0:
+                self.dropped += 1
                 continue
+            z = [v / 10 for v in z] + [Fr(1, 10)]
+            sup = [*sup, j]
             parts += 1
             for k, v in zip(sup, z, strict=True):
                 tot[k] = tot.get(k, 0) + v

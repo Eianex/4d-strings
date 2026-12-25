@@ -130,9 +130,9 @@ def strong(eq, on, deg=99):
         ms = [m for k, z in v.items() if k <= deg for m in z if set(m) <= son]
         if not ms:
             continue
-        e = np.array([np.bincount(m, minlength=30) for m in ms], float)
+        e = np.array([np.bincount(m, minlength=64) for m in ms], float)
         d = e[1:] - e[0]
-        vec.append(RNG.standard_normal(len(d)) @ d if len(d) else np.zeros(30))
+        vec.append(RNG.standard_normal(len(d)) @ d if len(d) else np.zeros(64))
     return len(vec), int(np.linalg.matrix_rank(np.array(vec), 1e-7)) if vec else 0
 
 

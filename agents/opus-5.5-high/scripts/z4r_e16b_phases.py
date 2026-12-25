@@ -69,6 +69,29 @@ def compare(mine, theirs, lab, mod, pairs):
     return len(rel), odd, int(m[r:, -1].sum()), r
 
 
+def aligned(eta, fl, rows, swapped):
+    """The lift may contain a rotation in the Cartan of SU(3) x SU(2): undone here, so that all components of a multiplet share one phase."""
+    at = {}
+    for i, (n, q, _, pr, _, r, lab) in enumerate(rows):
+        if i not in swapped:
+            at.setdefault((n, tuple(q.tolist()), tuple(map(int, pr)), tuple(r.tolist())), []).append(i)
+    step = []
+    for v in fl.fr[:3]:
+        v = np.round(np.array(v, float) * 432).astype(int)
+        got = {(tuple(b - a for a, b in zip(fl.f[i].lab, fl.f[j].lab, strict=True)), (eta[j] - eta[i]) % 1)
+               for (n, q, *k), z in at.items() for i in z for j in at.get((n, tuple((np.array(q) + v).tolist()), *k), []) if not any(fl.f[i].r - fl.f[j].r)}
+        assert len(got) == 1, got
+        step.append(got.pop())
+    m = np.array([s[0][:3] for s in step])
+    for c in itertools.product(range(3), repeat=3):            # whole turns that make the solution a multiple of 1/8
+        x = np.linalg.solve(m, [float(s[1]) + a for s, a in zip(step, c, strict=True)])
+        if np.abs(8 * x - np.round(8 * x)).max() < 1e-6:
+            x = [Fr(int(round(8 * t)), 8) for t in x]
+            print("phases of the Standard Model roots", [str(s[1]) for s in step], "| Cartan rotation removed", [str(t) for t in x])
+            return [(e - sum((t * k for t, k in zip(x, f.lab, strict=False)), Fr(0))) % 1 for e, f in zip(eta, fl.f, strict=True)]
+    raise AssertionError("no rotation")
+
+
 def main(key, out):
     which, row, order, tor = key.split(":")
     fl = pa.build(PATH[which], int(row), int(order), int(tor))
@@ -109,6 +132,7 @@ def main(key, out):
         else:
             assert img[j] == i and (lab[i] == lab[j]).all()
             eta.append((((ph[i] + ph[j]) % 1) / 2 + (Fr(1, 2) if i > j else 0)) % 1)
+    eta = aligned(eta, fl, d["f"], {i for p in pairs for i in p})
     theirs = [Fr(e, N48) for e in act.eta]
     print("my exchanged pairs", pairs, "| theirs", sorted((i, j) for i, j in act.pair.items() if i < j))
     n, odd, bad, rk = compare([*eta, w], [*theirs, Fr(1, 2)], lab, mod, pairs)

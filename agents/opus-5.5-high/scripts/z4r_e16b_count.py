@@ -23,7 +23,7 @@ from scipy.optimize import Bounds, LinearConstraint, linprog, milp
 from scipy.sparse import csr_matrix, lil_matrix
 from z4r_e16b_gamma import load
 
-CAP = 118
+CAP = 190
 RNG = np.random.default_rng(11)
 
 

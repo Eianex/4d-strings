@@ -8,7 +8,7 @@ as an exact cut, so no floating-point integer program and no lower or upper boun
   F         table up to K vevs, then real terms with at most TOP vevs found by an integer program.
 KM = 0: masses at any order by charges (optimistic); KM > 0: masses with at most KM vevs and every rule.
   strong  F conditions (Bernstein, Rado): a group J of active equations whose exponent differences span fewer than |J| dimensions has no common zero with every vev on for
-          generic coefficients. The spans are those of the rational polytopes of all terms with at most TOP vevs (larger than the true ones). The cut removes the
+          generic coefficients. The spans are those of the rational polytopes of all terms with at most TOP vevs (larger than the true ones), or of the real terms if TOP <= K. The cut removes the
           whole interval from the vevs that switch J on to the largest set where J still spans too little.
 The first round with a set that survives everything ends the search.
 Run: python FILE PHASES.pkl GAMMAS.pkl CLASS INDEX K KM TOP ENUM.exe OUT.pkl [SECONDS] [EXCESS]
@@ -97,6 +97,23 @@ class Hull:
         return int(np.linalg.matrix_rank(np.vstack([self.span(x, on) for x in J]), 1e-7))
 
 
+class Table(Hull):
+    """The same span from the real terms of the table: exact when TOP <= K."""
+
+    def __init__(self, eq, S, top):
+        self.eq, self.S, self.top = eq, S, top
+
+    def span(self, x, on):
+        son = set(on)
+        ms = [m for k, z in self.eq[x].items() if k <= self.top for m in z if set(m) <= son]
+        e = np.array([np.bincount(m, minlength=len(self.S)) for m in ms], float)
+        e = e[1:] - e[0]
+        if not len(e):
+            return e
+        u, s, vh = np.linalg.svd(e, full_matrices=False)
+        return vh[s > 1e-8]
+
+
 def strong_all(H, active, on):
     """A group of equations whose spans together have fewer dimensions than equations, or None."""
     sp = {x: H.span(x, on) for x in active}
@@ -137,7 +154,7 @@ def main(phases, gam, cls, index, K, KM, top, exe, out, seconds="3000", limit="0
         return
     p = subprocess.Popen([exe], stdin=subprocess.PIPE, stdout=subprocess.PIPE, text=True, bufsize=1)
     hits, imp, good, rounds, stat = set(), set(), [], 0, {"flat": 0, "rank": 0, "mass": 0, "term": 0, "strong": 0}
-    res, kinds, H = "time", {}, Hull(st, S, float(top))
+    res, kinds, H = "time", {}, Hull(st, S, float(top)) if float(top) > K else Table(eq, S, float(top))
     # order of the vevs in the tree: those in most supports first
     w = np.zeros(n)
     for v in sup.values():
@@ -162,7 +179,7 @@ def main(phases, gam, cls, index, K, KM, top, exe, out, seconds="3000", limit="0
         if not sols:
             res = "complete"
             break
-        for j in RNG.permutation(len(sols))[:12]:
+        for j in RNG.permutation(len(sols)):
             on = sols[j]
             son = set(on)
             if any(not set(h) & son for h in hits) or any(set(i) <= son and not set(h) & son for i, h in imp):
@@ -183,7 +200,7 @@ def main(phases, gam, cls, index, K, KM, top, exe, out, seconds="3000", limit="0
                 continue
             if fail(on):
                 stat["mass"] += 1
-                for _ in range(4):
+                for _ in range(6):
                     m = extend(fail, on, RNG.permutation(n).tolist())
                     hits.add(tuple(i for i in range(n) if i not in m))
                 continue

@@ -1,0 +1,445 @@
+# ruff: noqa: E501
+"""Own selection rules and term lists for one content (task e62f-set). Input: e62f_set_labels.py. No other program of the repository is imported.
+
+A term is allowed if   S  sectors add up to (0 mod 6, 0 mod 3);   G  charges orthogonal to colour and weak add up to zero;
+R  sum r_B = -(6, 6, 6) - 6 m, m_i >= 0;   P  the invariant right momenta are cancelled by m_i roots (n1, n2, n3 copies of a1, a2, -a1-a2, n1 + n2 + n3 = m_i):
+plane 3 fixes n1, n2, n3, planes 1 and 2 only x1 + x2;   N  no field in an odd theta sector: the parts reversed by the involution cancel up to one sign per field.
+T  (with AMP.pkl RULE.json of e62f_set_halfphase.py) matrix entries only: no term that the half turn W -> -W maps to itself with the wrong phase.
+Supports are bit masks over the list `v` of neutral fields that the Z3 leaves invariant.
+"""
+
+import ctypes
+import itertools
+import json
+import os
+import pickle
+import sys
+import threading
+import time
+from fractions import Fraction
+
+import numpy as np
+
+NAME = {(0, 1, 1, 1): "Q", (1, 0, 1, -1): "Qb", (1, 0, 0, -4): "u", (0, 1, 0, 4): "ub", (1, 0, 0, 2): "d", (0, 1, 0, -2): "db", (0, 0, 1, -3): "L", (0, 0, 1, 3): "H", (0, 0, 0, 6): "e", (0, 0, 0, -6): "eb", (0, 0, 0, 0): "1"}
+
+
+def memory():
+    """Working set of this process in MB."""
+    if not hasattr(ctypes, "windll"):
+        import resource
+        return resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024
+
+    class C(ctypes.Structure):
+        _fields_ = [("cb", ctypes.c_ulong), ("pf", ctypes.c_ulong), *((x, ctypes.c_size_t) for x in "abcdefgh")]
+    c = C()
+    c.cb = ctypes.sizeof(c)
+    k = ctypes.WinDLL("kernel32")
+    k.GetCurrentProcess.restype = ctypes.c_void_p
+    ctypes.WinDLL("psapi").GetProcessMemoryInfo(ctypes.c_void_p(k.GetCurrentProcess()), ctypes.byref(c), c.cb)
+    return c.b / 2**20
+
+
+def guard(top=195):
+    def look():
+        while True:
+            if memory() > top:
+                print("STOP: memory above", top, "MB", flush=True)
+                os._exit(3)
+            time.sleep(0.2)
+    threading.Thread(target=look, daemon=True).start()
+
+
+class Content:
+    def __init__(self, path, char):
+        with open(path, "rb") as h:
+            d = pickle.load(h)
+        self.d, self.char = d, d["chars"][char]
+        self.comp = [(i, h) for i, m in enumerate(d["mult"]) for h in range(len(m["high"]))]
+        self.at = {c: j for j, c in enumerate(self.comp)}
+        self.name = [f"{i}.{h}" for i, h in self.comp]
+        self.type = [NAME[t] for m in d["mult"] for t in m["types"]]
+        self.phase = self.char["field"]
+        g, sm = np.rint(d["gram"]).astype(np.int64), np.array(d["sm"], dtype=np.int64)
+        q = self.q = np.array([m["high"][h] for m in d["mult"] for h in range(len(m["high"]))], dtype=np.int64)
+        # part orthogonal to colour and weak isospin, times 6: subtract the projection with the inverse Cartan matrix
+        l1, l2, l3 = (2 * (q @ g @ s) // int(s @ g @ s) for s in sm)
+        self.p = 6 * q - 2 * np.outer(2 * l1 + l2, sm[0]) - 2 * np.outer(l1 + 2 * l2, sm[1]) - 3 * np.outer(l3, sm[2])
+        assert not (self.p @ g @ sm.T).any()
+        lab = lambda k: np.array([d["mult"][i][k] for i, _ in self.comp], dtype=np.int64)  # noqa: E731
+        self.g, self.r, self.pr = lab("g"), lab("rB"), lab("PR")
+        self.odd = [d["mult"][i]["odd"][h] for i, h in self.comp]
+        self.v = [j for j in range(len(self.comp)) if self.type[j] == "1" and self.phase[j] == 0]
+        self.of = {c: k for k, c in enumerate(self.v)}
+        self.mult = np.array([self.comp[j][0] for j in self.v])
+        self.key = np.random.default_rng(11).integers(-(2**62), 2**62, 22, dtype=np.int64)
+        with np.errstate(over="ignore"):
+            self.h = self.p @ self.key
+        self.skip, self.no, self.slot, self.large = 0, 0, {}, {}
+        self.tab, self.rise, self.inv, self.yes = {}, {}, {}, {}
+        s = np.concatenate([f["simple"] for f in d["factors"]]).astype(np.int64)
+        self.hidden = np.rint(2 * (q @ g @ s.T) / np.einsum("ni,ij,nj->n", s, g, s)).astype(np.int64)  # Dynkin labels        # D = 0: sum |v|^2 q = -trace (12 q would be needed for whole numbers; done in the certificate)
+        self.dq, self.dt = self.q[self.v].astype(float) / d["U"], -np.array(d["trace"], float) / d["U"]
+
+    # ------------------------------------------------------------ rules of one term
+    def allowed(self, f):
+        """f: positions of the fields, with repetitions."""
+        f = list(f)
+        if self.g[f, 0].sum() % 6 or self.g[f, 1].sum() % 3 or self.p[f].sum(0).any():
+            return False
+        m = -self.r[f].sum(0) - 6
+        if (m < 0).any() or (m % 6).any():
+            return False
+        return self.right(m // 6, self.pr[f].sum(0)) and self.sign(f, m // 6)
+
+    def right(self, m, x):
+        ur = self.d["UR"]
+        if (x[4:] % ur).any():
+            return False
+        a, b = -int(x[4]) // ur, -int(x[5]) // ur  # (n1 - n3, n2 - n3)
+        n3 = int(m[2]) - a - b
+        if n3 % 3 or n3 < 0 or a + n3 // 3 < 0 or b + n3 // 3 < 0:
+            return False
+        for i in (0, 1):
+            s = int(x[2 * i] + x[2 * i + 1])  # n1 + n2 - 2 n3 = m - 3 n3
+            if s % ur or (int(m[i]) - s // ur) % 3 or not 0 <= (int(m[i]) - s // ur) // 3 <= m[i]:
+                return False
+        return True
+
+    def sign(self, f, m):
+        if any(self.g[i, 0] % 2 for i in f):
+            return True
+        # (x1 - x2) / 2 of m roots: with n1 - n2 = t, t runs over -m..m; n1, n2 >= 0, n1 + n2 <= m
+        half = self.d["UR"] // 2
+        pos = {(0,) * 28}
+        for i in f:
+            new = set()
+            for o in self.odd[i]:
+                for p in pos:
+                    new.add(tuple(a + b for a, b in zip(p, o, strict=True)))
+                    new.add(tuple(a - b for a, b in zip(p, o, strict=True)))
+            pos = new
+        for p in pos:
+            if any(p[:22]) or any(p[26:]):
+                continue
+            if all(p[22 + 2 * k] == -p[23 + 2 * k] and p[22 + 2 * k] % half == 0 and abs(p[22 + 2 * k] // half) <= m[k] for k in (0, 1)):
+                return True
+        return False
+
+    # ------------------------------------------------------------ all terms fields x vevs
+    def table(self, k):
+        """(sorted hash, rows of k vevs in increasing order, all label sums) for k <= 4."""
+        if k not in self.tab:
+            n = len(self.v)
+            t = np.fromiter(itertools.chain.from_iterable(itertools.combinations_with_replacement(range(n), k)), np.int8).reshape(-1, k) if k else np.zeros((1, 0), np.int8)
+            h = np.zeros(len(t), np.int64)
+            with np.errstate(over="ignore"):
+                for c in range(k):
+                    h += self.h[self.v][t[:, c]]
+            o = np.argsort(h, kind="stable")
+            self.tab[k] = h[o], t[o]
+        return self.tab[k]
+
+    def terms(self, f, k):
+        """All products of k vevs that go with the fields f (positions): rows of indices into v."""
+        f = list(f)
+        with np.errstate(over="ignore"):
+            goal = -self.h[f].sum() if f else np.int64(0)
+        a = min(4, k)
+        h, t = self.table(a)
+        found = []
+        if k <= 4:
+            lo, hi = np.searchsorted(h, goal), np.searchsorted(h, goal, "right")
+            found = [t[lo:hi]]
+        else:
+            hb, tb = self.table(k - 4)
+            for s in range(0, len(hb), 1 << 17):
+                with np.errstate(over="ignore"):
+                    z = goal - hb[s : s + (1 << 17)]
+                lo, hi = np.searchsorted(h, z), np.searchsorted(h, z, "right")
+                n = hi - lo
+                i = np.repeat(np.arange(len(z)), n)
+                if not len(i):
+                    continue
+                j = np.arange(len(i)) - np.repeat(np.cumsum(n) - n, n) + np.repeat(lo, n)
+                x, y = tb[s + i], t[j]
+                ok = x[:, -1] <= y[:, 0]
+                found.append(np.c_[x[ok], y[ok]])
+        rows = np.concatenate(found) if found else np.zeros((0, k), np.int8)
+        if not len(rows):
+            return rows
+        v = np.array(self.v)
+        s = lambda a: a[f].sum(0) + a[v][rows].sum(1) if k else a[f].sum(0)[None]  # noqa: E731
+        g, r = s(self.g), s(self.r)
+        m = -r - 6
+        ok = (g[:, 0] % 6 == 0) & (g[:, 1] % 3 == 0) & (m >= 0).all(1) & (m % 6 == 0).all(1)
+        out = [row for row in rows[ok] if self.allowed([*f, *v[row]]) and self.exists([*f, *v[row]])]
+        return np.array(out, np.int8).reshape(len(out), k)
+
+    # ------------------------------------------------------------ hidden invariant tensors
+    def raising(self, i):
+        """Raising matrices of all simple hidden roots on multiplet i: x_a -> sum_b E[a, b] x_b."""
+        if i not in self.rise:
+            fac, lab = self.d["factors"], self.d["mult"][i]["hid"]
+            e = [f["irreps"][x][1] for f, x in zip(fac, lab, strict=True)]
+            dims, out = [len(f["irreps"][x][0]) for f, x in zip(fac, lab, strict=True)], []
+            for k, ms in enumerate(e):
+                for m in ms:
+                    z = np.eye(1)
+                    for j, n in enumerate(dims):
+                        z = np.kron(z, m if j == k else np.eye(n))
+                    out.append(z)
+            self.rise[i] = out
+        return self.rise[i]
+
+    def tensor(self, f):
+        """Hidden invariants of the multiplets of the term f: (component monomials, basis of invariant coefficient vectors)."""
+        ids = tuple(sorted(self.comp[j][0] for j in f))
+        if ids in self.inv:
+            return self.inv[ids]
+        big = [i for i in ids if len(self.d["mult"][i]["high"]) > 1]
+        one = [(i, 0) for i in ids if len(self.d["mult"][i]["high"]) == 1]
+        base = sum((self.hidden[self.at[c]] for c in one), np.zeros(self.hidden.shape[1], np.int64))
+        part = {(): base}
+        for i in big:  # component monomials as sorted tuples, with their weight
+            part = {tuple(sorted((*m, (i, h)))): w + self.hidden[self.at[i, h]] for m, w in part.items() for h in range(len(self.d["mult"][i]["high"]))}
+        mono = sorted(m for m, w in part.items() if not w.any())
+        if not big:
+            out = ([()], np.ones((1, 1)))
+        elif not mono:
+            out = ([], np.zeros((0, 0)))
+        else:
+            n = len(self.raising(big[0]))
+            rows = {}
+            for c, m in enumerate(mono):
+                for a in set(m):
+                    k, rest = m.count(a), list(m)
+                    rest.remove(a)
+                    for r in range(n):
+                        for b, z in enumerate(self.raising(a[0])[r][a[1]]):
+                            if z:
+                                key = r, tuple(sorted((*rest, (a[0], b))))
+                                rows.setdefault(key, {})
+                                rows[key][c] = rows[key].get(c, 0) + k * z
+            a = np.zeros((len(mono), len(mono)))  # (matrix)^T (matrix)
+            for z in rows.values():
+                c, y = np.array(list(z)), np.array(list(z.values()))
+                a[np.ix_(c, c)] += np.outer(y, y)
+            s, vec = np.linalg.eigh(a)
+            assert not ((s > 1e-9) & (s < 1e-5)).any()
+            out = mono, vec[:, s < 1e-9].T
+        if len(self.inv) > 3000:
+            self.inv.clear()
+        self.inv[ids] = out
+        return out
+
+    def slots(self, k, labs):
+        """Invariants of factor k in the ordered product of irreps LABS: {component tuple: row}, basis (columns)."""
+        key = k, labs
+        if key not in self.slot:
+            irr = [self.d["factors"][k]["irreps"][x] for x in labs]
+            part = {(): 0 * np.array(irr[0][0][0][0])}
+            for w, _ in irr:
+                part = {(*m, a): v + np.array(w[a][0]) for m, v in part.items() for a in range(len(w))}
+            mono = {m: i for i, m in enumerate(m for m, v in part.items() if not np.any(np.abs(v) > 1e-9))}
+            del part
+            a = np.zeros((len(mono), len(mono)))
+            for r in range(len(irr[0][1])):
+                rows = {}
+                for m, c in mono.items():
+                    for j, (_, e) in enumerate(irr):
+                        for b in np.flatnonzero(e[r][m[j]]):
+                            rows.setdefault((*m[:j], int(b), *m[j + 1 :]), []).append((c, e[r][m[j], b]))
+                for z in rows.values():
+                    c = np.array([x[0] for x in z])
+                    np.add.at(a, np.ix_(c, c), np.outer(y := np.array([x[1] for x in z]), y))
+            s, v = np.linalg.eigh(a) if len(a) else (np.zeros(0), a)
+            assert not ((s > 1e-9) & (s < 1e-5)).any()
+            if sum(len(z[0]) for z in self.slot.values()) > 15000:
+                self.slot.clear()
+            self.slot[key] = mono, exact(v[:, s < 1e-9], a)
+        return self.slot[key]
+
+    def product(self, f):
+        """exists() for large products."""
+        t = self.vector(f)
+        return t is not None and bool(np.abs(t).max(initial=0) > 1e-9)
+
+    def vector(self, f, whole=False):
+        """Coefficient of the component monomial f in a fixed (perhaps redundant) list of hidden invariants of its multiplets: invariants factor by factor, summed over exchanges of
+        equal multiplets. None if it vanishes by weight."""
+        big = sorted(self.comp[j] for j in f if len(self.d["mult"][self.comp[j][0]]["high"]) > 1)
+        if not big:
+            return (np.ones(1), 1) if whole else np.ones(1)
+        fac = self.d["factors"]
+        lab = [self.d["mult"][i]["hid"] for i, _ in big]
+        ind = [tuple(int(y) for y in np.unravel_index(h, [len(fac[k]["irreps"][x][0]) for k, x in enumerate(z)])) for (_, h), z in zip(big, lab, strict=True)]
+        runs = [list(g) for _, g in itertools.groupby(range(len(big)), key=lambda j: big[j][0])]
+        tot = 0
+        for perm in itertools.product(*(arrange([ind[j] for j in r]) for r in runs)):
+            o, t = [j for r in perm for j in r], np.ones(1)
+            for k in range(len(fac)):
+                mono, b = self.slots(k, tuple(z[k] for z in lab))
+                m = tuple(int(j[k]) for j in o)
+                if m not in mono:
+                    return None
+                t = np.outer(t, b[mono[m]]).ravel()
+            tot = tot + t
+        return (tot, 1) if whole else tot
+
+    def exists(self, f):
+        """Does some hidden invariant contain this component monomial?"""
+        big = tuple(sorted(self.comp[j] for j in f if len(self.d["mult"][self.comp[j][0]]["high"]) > 1))
+        if not big:
+            return True
+        ids = tuple(sorted(i for i, _ in big))
+        if np.prod([float(len(self.d["mult"][i]["high"])) for i in ids]) > 3000:
+            self.skip += 1
+            if big not in self.large:
+                self.large[big] = self.product(f)
+                self.no += not self.large[big]
+            return self.large[big]
+        if ids not in self.yes:
+            mono, b = self.tensor([self.at[c] for c in big])
+            self.inv.clear()
+            self.yes[ids] = {m for m, x in zip(mono, np.abs(b).max(0, initial=0), strict=True) if x > 1e-9}
+            if sum(map(len, self.yes.values())) > 100000:
+                self.yes = {ids: self.yes[ids]}
+        return big in self.yes[ids]
+
+    def masks(self, rows):
+        out = np.zeros(len(rows), np.uint64)
+        for c in range(rows.shape[1]):
+            out |= np.uint64(1) << rows[:, c].astype(np.uint64)
+        return out
+
+
+def arrange(z):
+    """The distinct orders of a list with repetitions."""
+    if len(z) < 2:
+        yield tuple(z)
+        return
+    for i, x in enumerate(z):
+        if x not in z[:i]:
+            for r in arrange(z[:i] + z[i + 1 :]):
+                yield (x, *r)
+
+
+def exact(v, a):
+    """The same space of invariants with whole numbers: reduced echelon form, rounded and checked in A v = 0."""
+    v, row = v.T.copy(), 0
+    for c in range(v.shape[1]):
+        if row == len(v):
+            break
+        k = row + int(np.abs(v[row:, c]).argmax())
+        if abs(v[k, c]) < 1e-7:
+            continue
+        v[[row, k]] = v[[k, row]]
+        v[row] /= v[row, c]
+        o = np.arange(len(v)) != row
+        v[o] -= np.outer(v[o, c], v[row])
+        row += 1
+    w = np.rint(12 * v)
+    assert row == len(v) and np.abs(12 * v - w).max(initial=0) < 1e-6 and not (np.rint(a) @ w.T).any()
+    return w.T
+
+
+def minimal(m):
+    """Distinct masks that contain no other one."""
+    m = np.unique(m)
+    m = m[np.argsort(np.bitwise_count(m), kind="stable")]
+    keep = []
+    while len(m):
+        keep.append(m[0])
+        m = m[(m & m[0]) != m[0]]
+    return np.array(keep, np.uint64)
+
+
+class Half:
+    """The half turn W -> -W: it forbids a term that it maps to itself with a phase other than that of W."""
+
+    def __init__(self, c, amp, rule):
+        with open(amp, "rb") as h:
+            d = pickle.load(h)
+        with open(rule, encoding="utf8") as h:
+            r = json.load(h)
+        self.q = np.array([f[1] for f in d["f"]], dtype=np.int64)
+        lab = lambda i: (d["f"][i][0], tuple(int(x) for x in d["f"][i][5]))  # noqa: E731
+        at = {(*lab(i), tuple(self.q[i].tolist())): i for i in range(len(self.q))}
+        self.st = [r["states"][n][0] for n in c.name]
+        sm = np.array(c.d["sm"], dtype=np.int64)
+        steps = [i * sm[0] + j * sm[1] + k * sm[2] for i in range(3) for j in range(3) for k in range(2)]
+        self.legs = [[i for z in steps if (i := at.get((*lab(s), tuple((self.q[s] - z).tolist())))) is not None] for s in self.st]
+        vs = [self.st[j] for j in c.v]
+        back = {x: i for i, x in enumerate(vs)}
+        self.v, self.acts = vs, []
+        for a in {(tuple(a["image"]), tuple(a["phase"]), a["W"]) for a in r["actions"]}:
+            ph = [Fraction(x) for x in a[1]]
+            den = np.lcm.reduce([x.denominator for x in ph] + [Fraction(a[2]).denominator])
+            self.acts.append((a[0], [int(x * den) for x in ph], int(Fraction(a[2]) * den), int(den), np.array([back.get(a[0][x], -1) for x in vs]), np.array([int(ph[x] * den) for x in vs])))
+
+    def sign(self, f, row):
+        """For each action: phase of the fields f if they are mapped to themselves, else None. ROW: the vevs of one term."""
+        goal = -self.q[[self.v[i] for i in row]].sum(0) if len(row) else 0 * self.q[0]
+        s = next(s for s in itertools.product(*(self.legs[j] for j in f)) if (self.q[list(s)].sum(0) == goal).all())
+        return tuple(sum(a[1][x] for x in s) % a[3] if sorted(a[0][x] for x in s) == sorted(s) else None for a in self.acts)
+
+    def keep(self, sig, rows):
+        ok = np.ones(len(rows), bool)
+        for x, (_, _, w, den, img, ph) in zip(sig, self.acts, strict=True):
+            if x is not None:
+                same = (np.sort(img[rows], 1) == np.sort(rows, 1)).all(1)
+                ok &= ~(same & ((x + ph[rows].sum(1) - w) % den != 0))
+        return rows[ok]
+
+
+def build(path, char, out, kmass=8, kyuk=8, deg=8, amp=None, rule=None):
+    """Terms of W (rows) and minimal supports of every entry of the mass and Yukawa matrices."""
+    guard()
+    c = Content(path, char)
+    half = Half(c, amp, rule) if amp else None
+    t0 = time.time()
+    st = {}
+    for j, t in enumerate(c.type):
+        if t != "1":
+            st.setdefault(t, []).append(j)
+    data = {"orders": [kmass, kyuk, deg], "char": char, "v": np.array(c.v), "st": st}
+    w = [c.terms((), k) for k in range(2, deg + 1)]
+    data["W"] = w
+    print("char", char, "fields", len(c.v), "W terms by degree", [len(x) for x in w], f"{time.time() - t0:.0f} s {memory():.0f} MB", flush=True)
+    todo = {}
+    for a, b in (("H", "L"), ("Qb", "Q"), ("db", "d"), ("eb", "e")):
+        for x, y in itertools.product(st[a], st[b]):
+            todo[x, y] = kmass
+    for a, b, h in (("Q", "u", "H"), ("Q", "d", "L"), ("L", "e", "L")):
+        for x, y, z in itertools.product(st[a], st[b], st[h]):
+            if h == "H" and c.phase[z] != 1 or h == "L" and c.phase[z] != 2 or (a, h) == ("L", "L") and c.phase[x] == 2:
+                continue
+            todo[x, y, z] = kyuk
+    ent, bylab, first, done, cut = {}, {}, {}, {}, 0
+    for f, top in todo.items():
+        if sum(c.phase[i] for i in f) % 3:
+            continue
+        lab = (*c.p[list(f)].sum(0), *(c.g[list(f)].sum(0) % (6, 3)), *c.r[list(f)].sum(0), *c.pr[list(f)].sum(0), all(c.g[i, 0] % 2 == 0 for i in f), top, tuple(sorted(c.d["mult"][c.comp[i][0]]["hid"] for i in f if any(map(any, c.d["mult"][c.comp[i][0]]["hid"])))), () if any(c.g[i, 0] % 2 for i in f) else f)
+        if lab not in bylab:
+            bylab[lab] = [c.terms(f, k) for k in range(top + 1)]
+        rows = bylab[lab]
+        sig = half.sign(f, next(r for r in rows if len(r))[0]) if half and any(map(len, rows)) else ()
+        if any(x is not None for x in sig):
+            n = sum(map(len, rows))
+            rows = [half.keep(sig, r) if len(r) else r for r in rows]
+            cut += n - sum(map(len, rows))
+        else:
+            sig = ()
+        if (lab, sig) not in done:
+            ms = [c.masks(r) for r in rows if len(r)]
+            done[lab, sig] = (minimal(np.concatenate(ms)) if ms else np.zeros(0, np.uint64)), next((k for k, r in enumerate(rows) if len(r)), None)
+        ent[f], first[f] = done[lab, sig]
+    data["entries"], data["first"] = ent, first
+    data["half turn"], data["phase"], data["name"] = cut if half else None, c.phase, c.name
+    print("  terms forbidden by the half turn", cut if half else None, "| large products", c.skip, "without invariant", c.no, "entries", len(ent), "not empty", sum(len(x) > 0 for x in ent.values()), "supports", sum(map(len, ent.values())), f"{time.time() - t0:.0f} s {memory():.0f} MB", flush=True)
+    with open(out, "wb") as h:
+        pickle.dump(data, h)
+
+
+if __name__ == "__main__":
+    build(sys.argv[1], int(sys.argv[2]), sys.argv[3], *map(int, sys.argv[4:7]), *sys.argv[7:])

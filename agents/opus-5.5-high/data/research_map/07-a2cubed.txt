@@ -42,9 +42,9 @@ Con la simetría B + L − 2Y o con la paridad basta un número. Con la trialida
 La simetría existe: dos programas la ven en el contenido 28. Puede prohibir la masa del Higgs, pero falta un modelo en equilibrio.
 Es media vuelta de uno de los tres planos internos, acompañada de un cambio en el lado izquierdo. No toca ninguna carga eléctrica y por eso había pasado inadvertida. En cinco casos de la familia la tienen todos los modelos. Corrige un resultado nuestro que decía que no aparecía en ninguno: aquella prueba estaba mal planteada.
 
-@z4e|sal2|class|O|C|Los dos modelos donde la media vuelta protege al Higgs|E16B8B y contenido 10|25 dic|agents/opus-5.5-high/reports/local-plane-exchange.md; R7384; R7385
-En los dos queda prohibida la masa del Higgs y la desintegración del protón, y todo lo demás puede pesar. Sin equilibrio resuelto.
-Es la simetría que se suele añadir a mano al Modelo Estándar supersimétrico, y aquí sale del espacio interno. El recuento va en contra: 22 condiciones para 18 direcciones libres, y 37 para 31. Además ninguno de los dos tiene un acoplo directo que dé masa a un solo quark, así que el top tendría que venir de términos mayores.
+@z4e|sal2|class|O|C|Los dos modelos donde la media vuelta protege al Higgs|E16B8B y contenido 10|25 dic|agents/opus-5.5-high/reports/local-plane-exchange.md; R7384; R7385; agents/opus-5.5-high/reports/local-z4r-e16b.md; R7440-R7446
+En los dos queda prohibida la masa del Higgs y la desintegración del protón. En E16B8B al equilibrio le sobra una condición; el contenido 10 está sin decidir.
+Es la simetría que se suele añadir a mano al Modelo Estándar supersimétrico, y aquí sale del espacio interno. En E16B8B se han recorrido todas las elecciones de campos: sobra siempre al menos una condición, con coeficientes cualesquiera. El margen es de una sola, así que un coeficiente real nulo lo cambiaría; se están calculando. Ninguno de los dos tiene un acoplo directo que dé masa a un solo quark. Con esta simetría exacta, además, no hay forma conocida de romper la supersimetría con una fuerza oculta.
 
 @regla2|a2c|condition|S|M|Una regla que faltaba en todas las listas de términos|casos 5, 6, 12, 20 y 21; el contenido 28 entre ellos|25 dic|agents/opus-5.5-high/reports/local-plane-exchange.md; R7381; R7382; agents/opus-5.5-high/reports/a2cubed-28-z4r.md; R7500-R7503
 La media vuelta prohíbe términos que dábamos por buenos, en cualquier vacío. Los vacíos anteriores del 28 hay que rehacerlos.
@@ -74,9 +74,9 @@ Los contenidos se numeran del 0 al 77. En 34 el Modelo Estándar es una fuerza a
 Abierto, más débil: junta Higgs protegido, tres familias y pares pesados, pero así el protón se desintegra por la vía rápida.
 Es el de menos pares de más de la muestra: 7 d, 5 L, 2 e y 1 u. Lo consigue con una fuerza débil derecha que se rompe cerca de 3·10¹² GeV. En ese conjunto las fuerzas fallan por 0,6 y el equilibrio completo no se cumple. Hay que elegir dos cantidades, no una como se dijo. Que las fuerzas encajen no es señal: lo logran entre el 27 % y el 39 % de mil contenidos inventados. Sin la ayuda de esa fuerza es imposible con tres campos por término; con cuatro está abierto.
 
-@c28|a2cont|model|O|M|Contenido 28|26 pares extra; 99 campos neutros; 2 masas elegidas|24–25 dic|agents/opus-5.5-high/reports/higher-couplings.md; R7230-R7234; agents/opus-5.5-high/reports/a2cubed-28-z4r.md; R7500-R7507; agents/opus-5.5-high/reports/a2cubed-28-tuned.md; R7026-R7029; agents/opus-5.5-high/reports/a2cubed-28-cone.md; R7020-R7025; agents/opus-5.5-high/reports/a2cubed-28.md; agents/opus-5.5-high/reports/a2cubed-28-challenge.md; agents/opus-5.5-high/reports/a2cubed-28-qqql.md; agents/opus-5.5-high/reports/a2cubed-28-joint.md; R6523; R6720-R6727; R6740-R6745; R7030-R7035; R7050-R7054
-Abierto, más débil: las fuerzas fallan en todos sus vacíos. Hay que rehacerlos con los coeficientes reales y con una regla que faltaba.
-Tiene exactamente un acoplo directo para el top, de valor 1,12 veces la intensidad de las fuerzas. Solo una paridad de materia cuida del protón. Sobran 9 pares d, 8 L, 7 e, un sextete de color y un triplete débil. Las tres fuerzas encajan eligiendo dos masas, así que no es una predicción. Ni las cargas ni la media vuelta del espacio interno protegen al Higgs si todo lo demás pesa, en lo buscado. Con el Higgs ajustado a mano hay vacíos estables, pero las fuerzas fallan por 13 o más. Faltan también quién rompe la supersimetría y quién fija el dilatón.
+@c28|a2cont|model|A|M|Contenido 28|26 pares extra; 99 campos neutros; 2 masas elegidas|24–25 dic|agents/opus-5.5-high/reports/vacua-recheck.md; R7530; R7531; R7535-R7537; agents/opus-5.5-high/reports/higher-couplings.md; R7230-R7234; agents/opus-5.5-high/reports/a2cubed-28-z4r.md; R7500-R7507; agents/opus-5.5-high/reports/a2cubed-28-tuned.md; R7026-R7029; agents/opus-5.5-high/reports/a2cubed-28-cone.md; R7020-R7025; agents/opus-5.5-high/reports/a2cubed-28.md; agents/opus-5.5-high/reports/a2cubed-28-challenge.md; agents/opus-5.5-high/reports/a2cubed-28-qqql.md; agents/opus-5.5-high/reports/a2cubed-28-joint.md; R6523; R6720-R6727; R6740-R6745; R7030-R7035; R7050-R7054
+Apartado: con los coeficientes reales y la regla de la media vuelta hay equilibrios hasta grado 9, pero ninguno de los hallados sirve.
+Tiene exactamente un acoplo directo para el top, de valor 1,12 veces la intensidad de las fuerzas. Solo una paridad de materia cuida del protón. Sobran 9 pares d, 8 L, 7 e, un sextete de color y un triplete débil. Rehecho con los números calculados de verdad, el sextete queda sin masa en 67 de 67 equilibrios de grado 8 y 9, y ninguno tiene a la vez todos los pares pesados, las tres familias y el Higgs del top. Los vacíos anteriores eran de una energía con números sorteados. No es una imposibilidad: la búsqueda fue corta y los términos de seis campos o más siguen sorteados. Tampoco tiene fuerza oculta que rompa la supersimetría.
 
 @c28v6|c28|vacuum|A|C|Vacío de 29 campos, hasta grado 6|29 campos; 40 de 40 sorteos|24 dic|agents/opus-5.5-high/reports/a2cubed-28.md; agents/opus-5.5-high/reports/a2cubed-28-qqql.md; R6725-R6727; R7030; R7031
 En equilibrio y con el Higgs del top ligero, pero el protón se desintegra demasiado rápido en el 98 % de los sorteos.
@@ -86,13 +86,13 @@ Un par de tripletes de color de unos 10¹² GeV desintegra el protón por sí so
 Superado: al contar un grado más los campos se mueven mucho, y la masa del Higgs sale de 2 a 4·10¹¹ GeV.
 Apareció al buscar otra cosa. Todos los pares extra ganan masa y la energía es cero hasta términos de siete campos. El primer término hecho solo con sus campos encendidos tiene grado 8, justo detrás del corte: era un equilibrio del cálculo recortado.
 
-@c28v8|c28|vacuum|O|C|El mejor vacío del 28, hasta grado 8|67 campos; 8 de 12 pruebas, 3 rozadas|24 dic|agents/opus-5.5-high/reports/a2cubed-28-joint.md; R7050; R7054-R7056
-En equilibrio hasta términos de ocho campos y con el Higgs del top ligero, pero las fuerzas fallan por 6,3 y el límite es 0,5.
-Pasa ocho de doce pruebas fijadas de antemano. La masa del Higgs sale de unos 8·10¹¹ GeV, demasiado, y el quark up, muy ligero. Con términos de nueve campos se mueve, el protón vuelve a fallar y las fuerzas empeoran. Se calculó con coeficientes sorteados y sin la regla de la media vuelta: hay que rehacerlo. Se llegó a él andando por unas 40 direcciones sin cuesta, un método que mejora mucho más que cambiar de campos.
+@c28v8|c28|vacuum|A|C|El mejor vacío del 28, hasta grado 8|67 campos; 8 de 12 pruebas, 3 rozadas|24 dic|agents/opus-5.5-high/reports/a2cubed-28-joint.md; R7050; R7054-R7056; agents/opus-5.5-high/reports/vacua-recheck.md; R7531; R7535
+Apartado: es un equilibrio verdadero de una energía con números sorteados; con los números reales deja de serlo.
+Revisado con 34 cifras aguanta: energía 3·10⁻⁶⁹ y las mismas masas. Pasaba ocho de doce pruebas, con las fuerzas fuera por 6,3. Pero al poner los coeficientes calculados y la regla de la media vuelta, la energía en ese mismo punto vale 0,01. Queda como referencia, no como candidato. Se llegó a él andando por unas 40 direcciones sin cuesta.
 
-@c28s20|c28|vacuum|O|C|Conjunto S20|20 campos|24 dic|agents/opus-5.5-high/reports/a2cubed-28-rsym.md; agents/opus-5.5-high/reports/a2cubed-28-qqql.md; R6766; R7033
-Pasa las dos pruebas del protón, pero es un vacío incompleto: queda un par d sin masa.
-Rebaja mucho la vía lenta de desintegración. Sirve de prueba de que el protón se puede arreglar en este modelo, no de que el modelo esté resuelto. Faltan sus fuerzas, sus masas de familias y completar las masas.
+@c28s20|c28|vacuum|A|C|Conjunto S20|20 campos|24 dic|agents/opus-5.5-high/reports/a2cubed-28-rsym.md; agents/opus-5.5-high/reports/a2cubed-28-qqql.md; R6766; R7033; agents/opus-5.5-high/reports/vacua-recheck.md; R7530
+Apartado con su modelo: pasaba las dos pruebas del protón, pero revisado con 34 cifras pierde cuatro pares d, cinco L y el sextete.
+Rebaja mucho la vía lenta de desintegración. Sirve de prueba de que el protón se puede arreglar en este modelo, no de que el modelo esté resuelto. Faltan sus fuerzas, sus masas de familias y completar las masas. El punto guardado de grado 9 era un casi equilibrio: al llegar al equilibrio verdadero se apagan 35 de sus 55 campos.
 
 @c28w16|c28|vacuum|A|C|Conjunto protegido de 31 campos|31 campos|24 dic|agents/opus-5.5-high/reports/local-a2cubed-flat.md; agents/opus-5.5-high/reports/local-skeptic-3.md; R6693; R6764; R6854-R6856
 Protege el Higgs del top a todos los órdenes, pero no se puede poner en equilibrio con casi todos los pares pesados.
@@ -114,9 +114,9 @@ Una simetría R trata distinto a cada partícula y a su compañera supersimétri
 Apartado: si todos los pares extra pesan, la masa del Higgs vuelve a estar permitida.
 La combinación más cercana prohíbe la masa del Higgs, pero deja también ligero un quark de más que desintegra el protón. Tiene vacíos hasta grado 10, con más partículas sin masa. Se buscó con las mismas cargas para las tres familias de Q y de u, y con volteos de un solo bloque y un solo plano.
 
-@c28t|c28|vacuum|A|C|Vacíos con un solo número elegido, hasta grado 9|32 sorteos; 3 ramas buenas|25 dic|agents/opus-5.5-high/reports/a2cubed-28-tuned.md; R7026-R7029
-Apartado: hay vacíos que ya no se mueven al subir el grado y conservan el Higgs del top, pero las fuerzas fallan por 13 a 17.
-El límite es 0,5. Ni eligiendo cuatro masas a mano baja de 2,6. La masa del Higgs sale sola en unos 10⁷ GeV. No se anduvo por sus direcciones sin cuesta, así que no es una prueba de imposibilidad. Usa coeficientes sorteados y le falta la regla de la media vuelta.
+@c28t|c28|vacuum|A|C|Vacíos con un solo número elegido, hasta grado 9|32 sorteos; 3 ramas buenas|25 dic|agents/opus-5.5-high/reports/a2cubed-28-tuned.md; R7026-R7029; agents/opus-5.5-high/reports/vacua-recheck.md; R7530
+Apartado: las fuerzas fallan por 13 a 17, y revisadas con 34 cifras solo una de las tres ramas buenas conserva el Higgs del top a grado 9.
+El límite es 0,5. Ni eligiendo cuatro masas a mano baja de 2,6. Los 20 vacíos de grado 7 aguantan la revisión; los de grado 8 y 9, en su mayoría no: eran casi equilibrios, y el movimiento de 0,0007 entre grados era la distancia entre dos de ellos. La rama que queda tiene menos familias con masa. Usa coeficientes sorteados y le falta la regla de la media vuelta.
 
 @c28susy|c28|condition|A|C|Romper la supersimetría con términos de orden alto||24 dic|agents/opus-5.5-high/reports/a2cubed-28-susybreak.md; R7000-R7006; issue #857
 En el caso probado la energía baja hasta cero y la supersimetría vuelve: 12 de 12 sorteos.
@@ -242,9 +242,9 @@ Las cargas están en equilibrio exacto y solo queda el Modelo Estándar. Los ór
 Pares extra, tres familias y protón, bien; el término de masa del Higgs aparece con once campos. Pero no puede estar en equilibrio.
 Alguna de las condiciones de equilibrio tiene un solo término y no se puede anular. Además, con un tamaño común de los campos, las fuerzas y el Higgs ligero piden valores distintos, y harían falta cinco masas elegidas o más. Bottom y top salen los dos directos, así que el bottom pesaría demasiado salvo que los dos Higgs tengan valores muy distintos.
 
-@x551v|x551D40|vacuum|A|C|Vacío de 551D40 hasta grado 6|dos programas de acuerdo|24–25 dic|agents/opus-5.5-high/reports/local-tuned-higgs.md; R7326; agents/opus-5.5-high/reports/local-wide-tests.md; R6896; R6897; agents/opus-5.5-high/reports/a2cubed-filters-91.md
+@x551v|x551D40|vacuum|A|C|Vacío de 551D40 hasta grado 6|dos programas de acuerdo|24–25 dic|agents/opus-5.5-high/reports/local-tuned-higgs.md; R7326; agents/opus-5.5-high/reports/vacua-recheck.md; agents/opus-5.5-high/reports/local-wide-tests.md; R6896; R6897; agents/opus-5.5-high/reports/a2cubed-filters-91.md
 Es un equilibrio real con tres familias, pero el Higgs del top es pesado y con términos de siete campos el top desaparece.
-Dos programas coinciden en sus 597 términos de energía. El término de masa del Higgs vale 4·10¹³ GeV y el triplete de color más ligero 8·10¹³ GeV, demasiado poco para el protón. Su energía, 3·10⁻²², queda por encima de la norma nueva. Hay un segundo punto mejor, ya rehecho con energía 10⁻³²: el Higgs pesa 10¹¹ GeV sin ajustar nada, y masas y familias salen bien en el 17 % de los sorteos. Falta subirlo a grado 7, donde el primero perdió el top.
+Dos programas coinciden en sus 597 términos de energía. El término de masa del Higgs vale 4·10¹³ GeV y el triplete de color más ligero 8·10¹³ GeV, demasiado poco para el protón. Su energía, 3·10⁻²², queda por encima de la norma nueva. Hay un segundo punto mejor, ya rehecho con energía 10⁻³²: el Higgs pesa 10¹¹ GeV sin ajustar nada, y masas y familias salen bien en el 17 % de los sorteos. Revisado con 34 cifras aguanta (energía 10⁻⁶⁸). Falta subirlo a grado 7, donde el primero perdió el top.
 
 @xBA9v|xBA989B|vacuum|A|C|Vacío limpio de BA989B|12 conjuntos|24 dic|agents/opus-5.5-high/reports/a2cubed-filters-91.md; R7206
 Cumple todas las condiciones de equilibrio hasta grado 6 y deja solo el Modelo Estándar, pero sin masas para down, up y charm.
@@ -254,17 +254,17 @@ Sus campos valen entre 0,12 y 0,31. Quedan cuatro pares extra ligeros, y las fue
 En el contenido 37 los tres neutrinos quedan sin masa para siempre mientras se conserve la simetría que protege al protón.
 Una partícula neutra gana masa al unirse con otra de carga opuesta. Con los tres neutrinos hay 42 de un lado y 33 del otro, así que sobran nueve sin masa. Es contar cargas y no depende de ningún cálculo fino. Sirve de prueba rápida para cualquier modelo con la simetría B + L − 2Y.
 
-@vnorma|a2c|condition|S|C|Cuánto de exacto tiene que ser un equilibrio||25 dic|agents/opus-5.5-high/reports/a2cubed-b8-walk.md; R7215; agents/opus-5.5-high/reports/a2cubed-alist-walk.md; R7228
-La energía de un vacío debe bajar de 10⁻³⁰. Con el límite anterior, 10⁻²⁰, el error fingía masas pequeñas.
-Las masas van con la raíz cuadrada de la energía: 10⁻²⁰ deja un error de 10⁻¹⁰, del tamaño de algunas masas buscadas. Tres vacíos de B8CDD4 y el primero de 551D40 están por encima del límite nuevo. El segundo de 551D40 ya se ha rehecho por debajo de él.
+@vnorma|a2c|condition|S|C|Cuánto de exacto tiene que ser un equilibrio||25 dic|agents/opus-5.5-high/reports/a2cubed-b8-walk.md; R7215; agents/opus-5.5-high/reports/551d-su3.md; R7524; agents/opus-5.5-high/reports/vacua-recheck.md; R7530-R7534; agents/opus-5.5-high/reports/a2cubed-alist-walk.md; R7228
+La energía de un vacío debe bajar de 10⁻⁵⁰ calculada con 34 cifras, y cada condición se mira por separado. El límite anterior, 10⁻³⁰ con 16 cifras, dejaba pasar casi equilibrios.
+Una condición hecha de términos de tamaño 10⁻¹⁶ no se nota en la suma, tenga o no solución. Al resolver con más cifras se apagan campos pequeños y aparecen partículas sin masa: pasó en 14 de 28 vacíos de 551D40. Revisados los guardados, cambian varios enunciados: en el contenido 28 aguantan 37 de 95 puntos (todos los de grado 7), en B565D9 uno de cinco, en C14C91 queda una fuerza oculta sin romper y de 20 puntos de B8CDD4 no aguanta ninguno. Antes ya se había pasado de 10⁻²⁰ a 10⁻³⁰ porque el error fingía masas pequeñas.
 
 @w290|w13|class|O|C|Los modelos nuevos de la segunda búsqueda|290 modelos: 109 del caso 13 y 181 del 17; 25 con todos los filtros|25 dic|agents/opus-5.5-high/reports/local-wide-2.md; R6942-R6945; agents/opus-5.5-high/reports/local-wide2-filters.md; R7310-R7316
 De los 25 pasados por todos los filtros, 3 protegen al protón del todo y 19 en parte. Uno es el mejor situado que tenemos sobre el papel.
 Son puntos de partida, no vacíos. El equilibrio de cargas se ha mirado solo en parte, y la mayoría no tiene un segundo programa que los confirme. Se cuelgan aquí también los del caso 17.
 
-@xE62FC0|w290|model|K|C|Modelo E62FC0|12 pares extra; 2 masas elegidas|25 dic|agents/opus-5.5-high/reports/local-wide2-filters.md; R7311; R7313; R7314
-Candidato: protege al protón, tiene los tres neutrinos justos y solo 12 pares de más, menos que los otros con esa protección. Falta buscarle un equilibrio.
-Partículas de más: 6 d, 3 L, 2 e y 1 Q. En 18 de sus 36 variantes nada impide que todo encaje hasta seis campos por término. Eso solo quiere decir que no está prohibido. Lo dice un único programa. El Modelo Estándar sale de un grupo mayor, y ninguna pareja de fuerzas ocultas puede fijar el dilatón.
+@xE62FC0|w290|model|O|C|Modelo E62FC0|12 pares extra; 2 masas elegidas|25 dic|agents/opus-5.5-high/reports/local-wide2-filters.md; R7311; R7313; R7314; agents/opus-5.5-high/reports/local-e62f-set.md; R7450-R7458; agents/opus-5.5-high/reports/e62f-check.md; R7540-R7547
+Abierto: dos programas hallan equilibrio, uno hasta grado 10, y el protón está prohibido de forma exacta; quedan dos pares d sin masa y fallan fuerzas y neutrinos.
+Partículas de más: 6 d, 3 L, 2 e y 1 Q. Su simetría es B + L contado de tres en tres: prohíbe la desintegración del protón hacia partículas conocidas por las tres vías. Los dos programas coinciden en el espectro y en el equilibrio de grado 8, y discrepan en una cosa, que queda escrita: el primero cuenta todas las partículas de más como pesadas; el segundo, contando solo hasta donde el equilibrio está resuelto, deja dos pares d sin masa. Las fuerzas fallan por 5 o más y los neutrinos salen demasiado pesados. Sus campos valen 1,2 a 1,4 en unidades de la cuerda, donde los términos desconocidos pesan tanto como los conocidos.
 
 @x5FFD60|w290|model|O|C|Modelo 5FFD60|20 pares extra|25 dic|agents/opus-5.5-high/reports/local-wide2-filters.md; R7310; R7313
 En disputa: pasa todas las cotas de un estudio, y otro sin terminar dice que cae.
@@ -282,13 +282,13 @@ Partículas de más: 2 e, 2 L, 3 d, 2 Q, tres tripletes débiles y un sextete de
 Pasan las cotas con la paridad de materia sola, que deja abiertas las vías lentas de desintegración del protón.
 Nada impide que todo encaje en las 18 variantes miradas del primero y en 18 de las 27 del segundo. Sin vacío buscado.
 
-@xF49693|w290|model|O|C|Modelo F49693|17 pares extra; 6 de 40 variantes|25 dic|agents/opus-5.5-high/reports/local-wide2-filters.md; R7313-R7315
-Es el único de su grupo donde dos fuerzas ocultas podrían fijar la intensidad de la cuerda con números razonables.
-Una es de tipo SU(2) y la otra SU(3). La carrera entre ambas respeta la paridad que cuida del protón en 4 de 12 variantes. Los números son una estimación, y no se ha comprobado que sea un mínimo ni que la materia oculta pueda pesar.
+@xF49693|w290|model|O|C|Modelo F49693|17 pares extra; 6 de 40 variantes|25 dic|agents/opus-5.5-high/reports/local-wide2-filters.md; R7313-R7315; agents/opus-5.5-high/reports/hidden-condense.md; R7260; R7263
+Es el único donde quedan dos fuerzas ocultas distintas, pero con las masas más bajas de su materia la carrera entre ellas falla por un factor 50 000.
+Una es de tipo SU(2) y la otra SU(3). La carrera entre ambas respeta la paridad que cuida del protón en 4 de 12 variantes. No está excluido que se equilibren en un vacío concreto con masas de orden más alto; nadie lo ha buscado. Su SU(3) sola daría supercompañeras de unos 10⁶ GeV si existiera una constante pequeña que no está calculada.
 
-@w2pasan|w290|class|O|C|Otros tres que pasan las cotas en parte|2F95BE, 42B8DF y 409327|25 dic|agents/opus-5.5-high/reports/local-wide2-filters.md; R7313
+@w2pasan|w290|class|O|C|Otros tres que pasan las cotas en parte|2F95BE, 42B8DF y 409327|25 dic|agents/opus-5.5-high/reports/local-wide2-filters.md; R7313; agents/opus-5.5-high/reports/local-light-pairs.md; R7425
 Pasan en 4 de 29, 8 de 19 y 16 de 40 variantes. Sin vacío buscado.
-Tienen de 15 a 20 pares extra y solo la paridad de materia. En las demás variantes falta una familia o una masa.
+Tienen de 15 a 20 pares extra y solo la paridad de materia. En las demás variantes falta una familia o una masa. En 2F95BE una simetría exacta con una pareja de quarks ligera prohíbe la masa del Higgs y encaja las fuerzas con una masa elegida; no es un vacío.
 
 @xF7127F|w290|model|A|C|Modelo F7127F|14 pares extra; 0 de 12 variantes|25 dic|agents/opus-5.5-high/reports/local-wide2-filters.md; R7313
 Apartado: protege al protón, pero en todas sus variantes algún par queda sin masa.
@@ -305,3 +305,31 @@ Con tantas masas elegidas el encaje no dice nada. No se les han pasado las cotas
 @w2fuera|w290|class|A|C|Tres que caen en los filtros|77AC66, 34D177 y B3D039|25 dic|agents/opus-5.5-high/reports/local-wide2-filters.md; R7310; R7175
 A dos les falta un acoplo directo para el top. Del tercero no se halló un equilibrio de cargas que lo conserve.
 Lo del tercero es una búsqueda sin éxito, no una prueba.
+
+@c28x|c28|vacuum|A|C|Vacíos del 28 con los coeficientes reales, hasta grado 9|148 equilibrios verdaderos en cinco sorteos; ninguno completo|25 dic|agents/opus-5.5-high/reports/vacua-recheck.md; R7535-R7537
+Apartado: equilibrios verdaderos los hay, pero el sextete de color queda sin masa en los 67 de grado 8 y 9.
+Se usaron los acoplos exactos de tres y cuatro campos, casi todos los de cinco y la regla de la media vuelta, que prohíbe 1570 de 8260 términos. Hay dos choques: el Higgs del top recibe masa de un término exacto con un solo campo, y los campos que la media vuelta intercambia salen iguales, con lo que los términos del sextete se cancelan de dos en dos. Esto último se observa; no está demostrado. El más cercano, de grado 7, falla por un par d y por las fuerzas (19,6). Búsqueda corta, un programa.
+
+@grupos|a2c|condition|S|C|Los términos de la energía pueden cancelarse por grupos|1524 términos en 29 grupos, en un vacío de B565D9|25 dic|agents/opus-5.5-high/reports/b565-top-rule.md; R7516; agents/opus-5.5-high/reports/e62f-check.md; R7542; agents/opus-5.5-high/reports/local-e62f-set.md; R7456
+«Coeficientes cualesquiera, luego todo término apagado» no es una cota cuando una simetría oculta ata unos coeficientes con otros.
+En el vacío de B565D9 con top hay 1524 términos encendidos, y cada grupo de campos ocultos suma cero por separado. En E62FC0 pasa lo mismo con cinco combinaciones. Varios veredictos se apoyaban en aquel razonamiento y llevan aviso: el del contenido 27, el de 9096D4 y el de los 72 conjuntos con Higgs protegido. Hay que rehacerlos escribiendo la energía en las combinaciones que la simetría deja invariantes.
+
+@xB565v18|xB565D9|vacuum|O|C|Dos vacíos de B565D9 con top y todo lo demás pesado, hasta grado 8|clase 18; 2 sorteos; 8 y 6 de 12 pruebas|25 dic|agents/opus-5.5-high/reports/b565-top-rule.md; R7514-R7516
+Equilibrio comprobado condición por condición (energía 10⁻⁶⁰), top de 0,79 y todos los pares pesados; fallan las fuerzas por 3,0, el protón y el quark up.
+Son los primeros de la familia con el top y todas las partículas de más pesadas a la vez. Están rotas todas las fuerzas ocultas. La masa del Higgs sale de 4000 GeV en uno. Al añadir términos de nueve campos sorteados no se ha encontrado un equilibrio cercano, y un paseo directo a grado 9 conserva el top pero deja un par d sin masa. Los términos de cinco campos o más son sorteados. Un programa.
+
+@xE62v|xE62FC0|vacuum|O|C|Equilibrios de E62FC0 hasta grado 8, 9 y 10|37, 46 y 45 campos; 5, 5 y 4 de 5 sorteos|25 dic|agents/opus-5.5-high/reports/e62f-check.md; R7541-R7547; agents/opus-5.5-high/reports/local-e62f-set.md; R7450-R7452; R7457
+Resueltos con energía por debajo de 10⁻¹³⁰ por dos programas (el de grado 8); en todos quedan dos pares d sin masa si se cuenta hasta donde el equilibrio vale.
+Con 37 campos el equilibrio no pasa de grado 8, por un término de nueve campos que no puede cancelarse. Encendiendo nueve campos más llega a grado 9 y 10. En un caso de grado 10 el Higgs ligero es el del top, con acoplo 1,26, pero faltan dos pares d, un e y la masa del quark up. Las fuerzas fallan por 5 a 16. Los coeficientes de cuatro campos o más son sorteados y los campos valen más que la unidad de la cuerda: nada aquí es una predicción de masas.
+
+@cond|a2c|condition|O|C|Quién puede romper la supersimetría: 104 contenidos|0 con dos condensados que se equilibran; 30 con uno útil; 12 con uno que no sirve; 62 con ninguno|25 dic|agents/opus-5.5-high/reports/hidden-condense.md; R7260-R7268
+Ningún contenido tiene dos fuerzas ocultas que se equilibren; 30 tienen una útil, que sola se escapa y pide una constante pequeña que nadie ha calculado.
+Una fuerza oculta que se hace fuerte deja una energía de fondo que puede romper la supersimetría. De los 30 con una útil, 10 la tienen de tipo SU(3) o Sp(4) y 20 de tipo SU(2), que pide fuerzas algo más intensas de lo supuesto. La simetría exacta que mejor protege al protón estorba: 17 de 20 no conservan ninguna fuerza oculta. Los 62 sin ninguna, el 28 entre ellos, necesitan otro origen: abiertos, no muertos. Faltan unos 45 contenidos nuevos y la regla de la media vuelta en las tablas. Un programa.
+
+@cond551|cond|condition|A|C|El mejor caso, probado: la fuerza oculta de 551D40|28 vacíos con campos pequeños; 15 con campos grandes|25 dic|agents/opus-5.5-high/reports/551d-su3.md; R7520-R7527; agents/opus-5.5-high/reports/hidden-condense.md; R7266
+Apartado: con campos pequeños la constante que hace falta es exactamente cero; cuando no lo es, los campos valen más que la escala de la cuerda.
+Puesta a mano, esa constante daría un mínimo con supercompañeras de unos 6·10⁵ GeV y energía negativa. En el modelo no sale. No es una imposibilidad: quedan dos clases sin andar, y los modelos F49693 y 1AC4FB, con una fuerza parecida, están sin tocar. De paso se vio que el límite de 10⁻³⁰ no bastaba para dar por bueno un equilibrio.
+
+@sal3|choque|condition|O|M|Salida 4: dejar ligeras unas pocas parejas de más|153 de 232 modelos admiten una simetría así; 3 pasan con una masa elegida|25 dic|agents/opus-5.5-high/reports/local-light-pairs.md; R7420-R7427
+Una simetría exacta de orden 3 sí puede prohibir la masa del Higgs si quedan ligeras ciertas parejas; ninguno de los casos tiene el equilibrio resuelto.
+La regla está demostrada a mano y comprobada en 783 conjuntos: uno más las parejas ligeras de leptones menos las de quarks tiene que ser múltiplo de tres. El conjunto más pequeño es una pareja de quarks. Pasan las pruebas con una masa elegida 551D40 y 2F95BE, con todo lo nuevo cerca de 10¹⁰ GeV, y 25B5D2, con quarks y leptones nuevos entre 2,4 y 10 TeV. La prueba de las fuerzas no distingue: la pasa el 18 % de unos contenidos inventados. En 551D40 esa misma simetría anula la constante que haría falta para romper la supersimetría.

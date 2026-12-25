@@ -43,7 +43,7 @@ class Tree:
             self.mur = np.random.default_rng(5).normal(size=len(self.mu))
         self.full = Full(p, 1.0) if "C" in what else None
         self.nodes, self.sets, self.why = 0, [], {}
-        self.rooms = {}
+        self.rooms, self.checkpoint, self.next = {}, None, time.time() + 600
         self.tried, self.stack, self.part, self.deep, self.before = {}, None, 0.0, 0, 0
         self.bias = np.ones(p.n)  # order of the branches only
         self.seen, self.odd, self.programme, self.orders, self.unknown = {}, 0, 0, {}, []
@@ -138,6 +138,8 @@ class Tree:
             m = (self.mur * [((z & ~s) == 0).any() for z in self.mu]).reshape(len(p.h1), len(p.l2))
             if m.any() and np.linalg.matrix_rank(m, tol=1e-9) == 3:
                 return self.close("mu")
+            if "Y" in self.what and not self.pair(m != 0, u):
+                return self.close("light Higgs pair")
         if "G" in self.what and (n := self.many(on, off, u)):
             return self.close(n)
         if "D" in self.what:
@@ -197,6 +199,25 @@ class Tree:
         self.odd += 1
         self.seen[int(on)] = z
         return None
+    def pair(self, sure, u):
+        """Can some light Higgs pair still give the top and three Yukawa matrices of rank 3 with the fields u?
+
+        The 3 x 3 block H L has rank 2 by zeros only with a block of zeros of r rows and c columns, r + c = 4 (Koenig): a row, a column or 2 x 2. The light H_u then lies in the rows
+        of the block and the light H_d in its columns. SURE: entries that are on for certain. Generic vectors on those rows and columns bound the ranks from above."""
+        p = self.p
+        m = p.entries(u)
+        rk = lambda a: int(np.linalg.matrix_rank(a, tol=1e-9)) if a.any() else 0  # noqa: E731
+        all3 = (0, 1, 2)
+        blocks = [((i,), all3) for i in all3] + [(all3, (j,)) for j in all3] + [(r, c) for r in itertools.combinations(all3, 2) for c in itertools.combinations(all3, 2)]
+        for r, c in blocks:
+            if sure[np.ix_(r, c)].any() or not set(r) & set(p.cubic):
+                continue
+            vh, vl = np.zeros(3), np.zeros(3)
+            vh[list(r)], vl[list(c)] = self.vh[list(r)], self.vl[list(c)]
+            if rk(m["up"] @ vh) == 3 and rk(m["down"] @ vl) == 3 and rk(np.vstack([m["lep"] @ vl, m["e0"]])) >= 4:
+                return True
+        return False
+
     def lasts(self, on):
         """Reason why the set ON does not survive at every order, or None."""
         p, b = self.p, self.p.bits(on)
@@ -293,6 +314,11 @@ class Tree:
         while stack:
             if time.time() > self.end:
                 return None
+            if self.checkpoint and time.time() > self.next:
+                self.checkpoint()
+                self.next = time.time() + 600
+                if len(self.seen) > 60000:
+                    self.seen.clear()
             self.nodes += 1
             *z, deep = stack.pop()
             self.deep = max(self.deep, deep)
@@ -359,10 +385,18 @@ def main(labels, terms, char, deg, what, seconds, out, *extra):
     keys = ("stack", "part", "deep", "nodes", "why", "long", "safe", "seen", "tried", "orders", "odd", "programme", "unknown", "before")
     if state.exists():  # go on with a tree that ran out of time
         t.__dict__.update(pickle.loads(state.read_bytes()))
+
+    def save():
+        tmp = state.with_suffix(".tmp")
+        tmp.write_bytes(pickle.dumps({k: getattr(t, k) for k in keys} | {"before": t.before + round(time.time() - t0)}))
+        tmp.replace(state)
+        print("saved: nodes", t.nodes, "part closed", t.part, "deepest", t.deep, f"{memory():.0f} MB", flush=True)
+
+    t.checkpoint = save
     res = {True: "impossible", False: "found", None: "time"}[t.run()]
-    t.before += round(time.time() - t0)
     if res == "time":
-        state.write_bytes(pickle.dumps({k: getattr(t, k) for k in keys}))
+        save()
+    t.before += round(time.time() - t0)
     r = {"char": int(char), "deg": int(deg), "what": what, "result": res, "nodes": t.nodes, "deepest": t.deep, "part of the tree closed (weight 2^-depth)": t.part, "seconds with earlier runs": t.before, "terms of any order used": len(t.long), "their orders": dict(sorted(t.orders.items())), "covector or programme proofs": len(t.safe), "of them by congruences": t.programme, "without answer": t.odd, "smallest open sets without a product": [[p.c.name[j] for j in f] for f, z in t.tried.items() if not isinstance(z, tuple)][:30], "undecided leaves": [[p.c.name[p.c.v[i]] for i in np.flatnonzero(p.bits(x))] for x in t.unknown[:20]], "seconds": round(time.time() - t0), "closed by": t.why, "orders": p.t.get("orders"),
          "set": [p.c.name[p.c.v[i]] for i in np.flatnonzero(p.bits(t.sets[0]))] if t.sets else None}  # fmt: skip
     if t.sets:

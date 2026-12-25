@@ -113,3 +113,13 @@ Terminar el árbol del carácter 24: `e62f_set_tree.py` con `MYmDZO` guarda su e
 
 **Protón** solo con un conjunto que sobreviva: dimensión 4, QQQL, uude e intercambio de cada triplete de color, por fases.
 **Contenido 27** solo si no sobrevive ninguno y es rápido: decir si «F = 0 imposible» del mejor conjunto (`local-triality-old` @ 90aef9d3) se mantiene con invariantes.
+
+# Adenda (última parte), escrita y subida antes de reanudar el árbol
+
+**Órdenes, contados igual en todo.** Un término de masa con k vevs es de grado k + 2 en W; uno de Yukawa, de grado k + 3. Corte común: **grado total 10**. Masas y μ hasta 8 vevs, Yukawas hasta 7 vevs. F y «ningún monomio de W» se piden a todo orden, que incluye el grado 10.
+Las ramas ya cerradas con Yukawas hasta 8 vevs siguen cerradas: con menos términos solo hay menos opciones. Lo mismo vale para los árboles de las clases de 58 y 54.
+
+**Poda por el par de Higgs ligero.** El bloque H × L de 3 × 3 tiene rango 2 por ceros solo si hay un bloque nulo de r filas y c columnas con r + c = 4 (König). El H_u ligero vive en esas filas y el H_d en esas columnas. Una rama se cierra si ninguno de los 15 bloques posibles puede dar a la vez top cúbico y rango 3 en up, down y leptones. Es una condición necesaria. Control: el conjunto de 37 vevs del carácter 18 la pasa.
+
+**Veredicto para la clase de 50:** «cerrada» si el árbol termina sin conjunto y sin hojas sin decidir; «superviviente» solo con F = D = 0 a V < 1e-50 y pares sin masa recontados a grado 10; si no, «sin decidir» con la parte cerrada.
+**Memoria:** bytes privados, corte a 195 MB (el editor de Unity no está en marcha). Estado guardado cada 10 minutos.

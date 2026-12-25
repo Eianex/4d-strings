@@ -81,7 +81,7 @@ class Orders:
 
 
 class AllOrders:
-    """Term of lowest degree in the F equation of X with the vevs `on`: an actual monomial (integer program with charges, sectors, H-momentum,
+    """Term with fewest distinct vevs in the F equation of X with the vevs `on`: an actual monomial (integer program with charges, sectors, H-momentum,
     right momentum and half turn), so an equation counted as active has a real term. None if there is none with at most `top` vevs."""
 
     def __init__(self, st, S, tensor, top):
@@ -106,12 +106,15 @@ class AllOrders:
                 rows.append(np.array([[float(k < n and idx[k] in self.tensor[x]) for k in range(nc)]]))
                 lo, hi = [*lo, 2], [*hi, np.inf]
             free = len(full.rel)
-            r = milp(np.array([1.0] * n + [0.0] * (nc - n)), constraints=LinearConstraint(np.vstack(rows), lo, hi), integrality=np.ones(nc),
-                     bounds=Bounds(np.array([0.0] * (nc - free) + [-200.0] * free), np.full(nc, 200.0)), options={"time_limit": 60})
+            # fewest distinct vevs (binary b_i, k_i <= 60 b_i): the strongest cut of the main program; ties by degree
+            m0 = np.vstack(rows)
+            big = np.vstack([np.hstack([m0, np.zeros((len(m0), n))]), np.hstack([np.eye(n), np.zeros((n, nc - n)), -60 * np.eye(n)])])
+            r = milp(np.array([0.002] * n + [0.0] * (nc - n) + [1.0] * n), constraints=LinearConstraint(big, [*lo, *[-np.inf] * n], [*hi, *[0] * n]), integrality=np.ones(nc + n),
+                     bounds=Bounds(np.array([0.0] * (nc - free) + [-200.0] * free + [0.0] * n), np.array([60.0] * n + [200.0] * (nc - n) + [1.0] * n)), options={"time_limit": 60, "mip_rel_gap": 0.05})
             if r.status not in (0, 2):
                 print("   undecided term", x, r.message, flush=True)
             if r.x is not None:
-                k = np.round(r.x).astype(int)
+                k = np.round(r.x[:nc]).astype(int)
                 assert np.array_equal((c.astype(int) @ k), t), "not a solution"
                 m = [i for i in range(n) if k[i]]
                 self.log[x, tuple(on[i] for i in m)] = int(k[:n].sum()), {idx[i]: int(k[i]) for i in m}
@@ -150,14 +153,18 @@ def main(phases, gam, cls, index, K, KM, out, nsets="6", top="99", anyorder=""):
     if O.fail(range(n)):
         print("  not all masses up to this order")
         return
-    cuts, rc, forbid, good, steps = [], [], [], [], 0
-    while len(good) < int(nsets) and time.time() - t0 < 1500:
+    cuts, rc, forbid, good, steps, clock = [], [], [], [], 0, [0, 0, 0]
+    while len(good) < int(nsets) and time.time() - t0 < 5000:
         steps += 1
+        if steps % 10 == 0 and steps > 10:
+            print(f"   step {steps} lower bound of the excess {ex} cuts {len(cuts)} terms added {len(A.log)} seconds: program {clock[0]:.0f} masses {clock[1]:.0f} terms {clock[2]:.0f}", flush=True)
+        t1 = time.time()
         r = solve(q, tr, sup, 0, cuts, rc, forbid=forbid, limit=200, dflat=anyorder != "nod")
         if r is None or r[0] == "time":
             print("  integer program:", "no further set" if r is None else r, flush=True)
             break
         ex, on, ac, status, bound = r
+        clock[0] += time.time() - t1
         if ex > 0:
             print("  least excess is positive:", ex, "bound", bound, "vevs", len(on), [S[i] for i in on], "| terms found beyond the table (X, degree, vevs):", sorted(((x, *v) for (x, _), v in A.log.items()), key=lambda v: v[:2]), flush=True)
             break
@@ -166,6 +173,7 @@ def main(phases, gam, cls, index, K, KM, out, nsets="6", top="99", anyorder=""):
             m = extend(rk, on, range(n))
             rc.append([i for i in range(n) if i not in m])
             continue
+        t1 = time.time()
         why = O.fail(on)
         if why:
             for _ in range(3):
@@ -173,11 +181,15 @@ def main(phases, gam, cls, index, K, KM, out, nsets="6", top="99", anyorder=""):
                 c = [i for i in range(n) if i not in m]
                 if c not in cuts:
                     cuts.append(c)
+            clock[1] += time.time() - t1
             continue
+        clock[1] += time.time() - t1
+        t1 = time.time()
         new = [(x, s) for x in X if x not in ac and (s := A.support(x, on))]
+        clock[2] += time.time() - t1
         if new:
             for x, s in new:
-                sup[x].append(tuple(s))
+                sup[x] = [z for z in sup[x] if not set(s) <= set(z)] + [tuple(s)]
             continue
         forbid.append(on)
         na, rank = strong(eq, on)

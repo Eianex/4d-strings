@@ -11,7 +11,6 @@ import itertools
 
 import numpy as np
 
-
 np.seterr(all="ignore")                                        # points on top of a centre are dropped below
 
 

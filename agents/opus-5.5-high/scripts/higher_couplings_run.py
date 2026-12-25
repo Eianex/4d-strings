@@ -199,7 +199,7 @@ def quartics(path, out):
     print(json.dumps(res, indent=1))
     names = ["".join(map(str, f[4])) for f in al.fields]
     del names
-    json.dump({"note": __doc__.split("\n")[0] + " W = g_st sum C3 phi^3/sym + g_st^2 sqrt(alpha') sum lambda phi^4/sym, lambda = sign Lambda 2^(n/6); field numbers as in a2cubed_28_momenta.json; [fields, sign, n], n null for zero. C3: [fields, value].",
+    json.dump({"note": __doc__.split("\n")[0] + " W = g_st sum C3 phi^3/sym + g_st^2 sqrt(alpha') sum lambda phi^4/sym, lambda = sign Lambda 2^(n/6); field numbers in the order of a2cubed_rules.Fields(row) (for row 28, that of a2cubed_28_momenta.json); [fields, sign, n], n null for zero. C3: [fields, value].",
                "summary": res,
                "lambda": [[list(map(int, t)), 0 if lv[t] is None else phase(lam[t]), None if lv[t] is None else round(lv[t])] for t in sorted(lam)],
                "C3": [[list(map(int, t)), round(phase(z) * abs(z), 8)] for t, z in sorted(c3.items())]},

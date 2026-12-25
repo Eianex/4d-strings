@@ -4,19 +4,30 @@
 
 # Resultado
 
-**No he encontrado ningún conjunto que sobreviva a todo orden, y el contenido no queda cerrado del todo.** Con masas y Yukawas hasta 8 vevs:
+**Las tres clases quedan cerradas: E62FC0CF2572 no tiene ningún conjunto de vevs que sobreviva a todo orden**, con coeficientes genéricos, masas y Yukawas contadas hasta grado total 10 y un carácter calculado por clase. *Numerical*; depende además de la conjetura de abajo para los vacíos donde los monomios de W se compensan.
 
 | Clase | Resultado | Nudos | Tiempo |
 |---|---|---|---|
-| 58 campos (carácter 18) | **no hay**, árbol completo, ninguna hoja sin decidir | 601 883 | 4421 s |
-| 54 campos (carácter 22) | **no hay**: el par eb18 × e17 no tiene masa con 8 vevs o menos | 1 | 0 s |
-| 50 campos (carácter 24) | **sin decidir**: 12,2 % del árbol cerrado (peso 2^−profundidad), profundidad 39, ningún superviviente | 402 854 | 6800 s |
+| 58 campos (carácter 18) | no hay; árbol completo, ninguna hoja sin decidir | 601 883 | 4421 s |
+| 54 campos (carácter 22) | no hay: el par eb18 × e17 no tiene masa con 8 vevs o menos | 1 | 0 s |
+| 50 campos (carácter 24) | **no hay; árbol completo, ninguna hoja sin decidir** | 481 307 | 7355 s |
 
-*Numerical.* F se cuenta a todo orden, no hasta grado 8. Los vacíos donde los monomios de W se compensan están incluidos, por el argumento de abajo y con sus huecos.
+**Qué se pide en los árboles:** ningún monomio de W encendido a ningún orden; ecuaciones F contadas a todo orden; D = 0; masas y μ hasta 8 vevs; rango 3 en up, down y leptones con el top cúbico. Varias componentes por multiplete permitidas.
+**Órdenes.** El corte coherente es grado total 10: masas hasta 8 vevs, Yukawas hasta 7. La clase de 50 terminó con Yukawas hasta 7 vevs. Las de 58 y 54 se calcularon con Yukawas hasta 8, que es una condición más débil, así que su «no hay» vale también con 7.
+**Clase de 50.** Con la poda por el par de Higgs ligero, el 88 % que faltaba se cerró en 555 s (8333 ramas por esa poda). Una pasada anterior dio un conjunto de 30 vevs que no vale: las ecuaciones F de 71.0 y 9.1 tienen un solo término hasta grado 11.
 
-En la clase de 50 una primera pasada dio un conjunto de 30 vevs sin ningún término de W a ningún orden. No vale: las ecuaciones F de 71.0 y 9.1 tienen un solo término hasta grado 11. Añadí la prueba «término solo a todo orden» y repetí el árbol desde cero.
+**Lo que este «cerrado» no cubre:**
+- masas o Yukawas que nacen a grado total 11 o más;
+- vacíos cortados a un grado finito, como los de grado 9 y 10 de `e62f-check`, que existen y a los que les faltan pares d;
+- dW = 0 con W ≠ 0;
+- coeficientes no genéricos y puntos especiales dentro del toro de un conjunto;
+- los otros cinco caracteres de cada clase, que no he comprobado;
+- los dos huecos de la conjetura. El segundo puede tocar a las ramas cerradas por D = 0: 3330 en la clase de 58 y 54 en la de 50.
 
-# El argumento
+No hay superviviente, así que no hay vacío nuevo ni cuenta del protón a todo orden.
+# La regla de invariantes ocultos: CONJETURA
+
+**No está demostrada.** La uso para pasar de «monomios apagados» a «todos los vacíos», y el veredicto depende de ella.
 
 **Enunciado.** Con coeficientes genéricos, un punto con D = 0, W = 0 y dW = 0 a todo orden se puede girar con el grupo oculto hasta un marco donde **todos los monomios de W están apagados, a todo orden**. Así que basta buscar conjuntos con los monomios apagados, dejando varias componentes por multiplete.
 
@@ -24,9 +35,10 @@ En la clase de 50 una primera pasada dio un conjunto de 30 vevs sin ningún tér
 2. *Órbitas:* si todos se anulan, hay una simetría discreta r que cambia W y que lleva el punto a otro equivalente por el grupo oculto. Corregida con esa rotación, r deja el punto fijo.
 3. *Marco:* con D = 0 esa r se puede tomar unitaria y diagonalizar. En su marco, cada campo encendido es invariante bajo r y W no lo es. Ningún monomio de W puede estar encendido.
 
-**Estado: *heuristic*.** Es un argumento, no una demostración escrita. Huecos conocidos:
-- Vale si r conmuta con la Z₃. Eso falla solo si queda una simetría oculta discreta que no conmuta con ella.
-- El término de Fayet–Iliopoulos obliga a pasar por un punto límite. El caso en que ese límite conserva un U(1) mezclado con el SU(2) oculto no está cerrado. Puede tocar a 3330 ramas del carácter 18 cerradas por D = 0.
+**Estado: *conjecture*, con apoyo numérico en 15 puntos.** Los dos huecos:
+- **Hueco 1.** Vale si r conmuta con la Z₃. Eso falla solo si queda una simetría oculta discreta que no conmuta con ella.
+- **Hueco 2.** El término de Fayet–Iliopoulos obliga a pasar por un punto límite. El caso en que ese límite conserva un U(1) mezclado con el SU(2) oculto no está cerrado. Puede tocar a 3330 ramas del carácter 18 cerradas por D = 0.
+Fuera de su alcance:
 - No dice nada de dW = 0 con W ≠ 0.
 - La cuenta de ecuaciones F trata los coeficientes como independientes, salvo los lazos del SU(2) oculto.
 
@@ -46,7 +58,7 @@ En la clase de 50 una primera pasada dio un conjunto de 30 vevs sin ningún tér
 - Ninguno de esos conjuntos pasa mi prueba de «ningún término de W a ningún orden»: las reglas permiten términos a algún orden más alto.
 - Los puntos de grado 8 tienen cinco direcciones distintas y ningún monomio encendido, como debe ser.
 
-**B565D9970A05: control no reproducido.** Regeneré su tabla de la clase 18 con su propio código. Los dos puntos guardados no cumplen en ella ni F = 0 (residuo relativo 1,3 y 1,4) ni D = 0 (0,07 a 0,11, cuando el término constante es 0,04). Cuento 1245 y 493 monomios, no 1524 y 22, pero esa cuenta no significa nada si los puntos no encajan. Los conjuntos guardados de las clases 12 y 18 tampoco cumplen D = 0; los de otras diez clases que miré, sí. Los archivos no llevan nombres de campo. Sospecho un orden de campos distinto entre máquinas, sin comprobar. **No refuta sus vacíos**; sí impide verificarlos desde fuera.
+**B565D9970A05: control ABIERTO, no reproducido.** Regeneré su tabla de la clase 18 con su propio código. Los dos puntos guardados no cumplen en ella ni F = 0 (residuo relativo 1,3 y 1,4) ni D = 0 (0,07 a 0,11, cuando el término constante es 0,04). Cuento 1245 y 493 monomios, no 1524 y 22, pero esa cuenta no significa nada si los puntos no encajan. Los conjuntos guardados de las clases 12 y 18 tampoco cumplen D = 0; los de otras diez clases que miré, sí. Los archivos no llevan nombres de campo. Sospecho un orden de campos distinto entre máquinas, sin comprobar. **No refuta sus vacíos**; sí impide verificarlos desde fuera.
 
 # Contenido 27
 
@@ -61,24 +73,28 @@ En los árboles a todo orden de este informe no hay esa mezcla: F se cuenta a to
 
 # Qué queda cerrado y qué no
 
-**Cerrado:** en las clases de 58 y 54, conjuntos con W = 0 y dW = 0 a todo orden, D = 0, masas, tres Yukawas de rango 3 y μ ausente, todo hasta 8 vevs, con coeficientes genéricos y los huecos dichos.
-**No cerrado:** el 88 % del árbol de la clase de 50; masas que nacen con 9 vevs o más; W ≠ 0; los otros cinco caracteres de cada clase; puntos no genéricos.
+**Cerrado:** en las tres clases, conjuntos con W = 0 y dW = 0 a todo orden, D = 0, masas, tres Yukawas de rango 3 y μ ausente, todo hasta 8 vevs, con coeficientes genéricos y los huecos dichos.
+**No cerrado:** masas que nacen a grado total 11 o más; W ≠ 0; los otros cinco caracteres de cada clase; puntos no genéricos.
 **No contradice los vacíos de grado 9 y 10 de `e62f-check`:** están cortados a un grado finito y les faltan pares d.
 **No hecho:** vacío nuevo y protón a todo orden, porque no hay superviviente.
 
 # Títulos propuestos para el registro
 
-- R7460 (heuristic): *For generic coefficients, a point with D = 0 and W = dW = 0 at all orders has a hidden gauge frame in which every monomial of W is off; stated with two open gaps.*
+- R7460 (conjecture): *For generic coefficients, a point with D = 0 and W = dW = 0 at all orders has a hidden gauge frame in which every monomial of W is off; stated with two open gaps.*
 - R7461 (numerical): *In the class of 58 invariant fields of E62FC0CF2572 no such set passes D = 0, the count of F equations at every order, all masses, rank-3 Yukawas and no mu to 8 vevs.*
 - R7462 (numerical): *At 15 independent points of degree 9 and 10 with 136 to 290 monomials of W on, one hidden SU(2) rotation switches all of them off up to degree 8.*
 - R7463 (numerical): *In that frame two d pairs have no mass term up to 8 vevs, whatever the coefficients.*
 - R7464 (symbolic): *The verdict that F = 0 is impossible to degree 8 on the 33-vev set of content 27 also holds with hidden invariants, since it has one component of each multiplet.*
-- R7465 a R7469: sin usar.
+- R7465 (numerical): *In the class of 50 invariant fields of E62FC0CF2572 no set keeps every monomial of W off at all orders and passes D = 0, the F count at every order, all masses and no mu to 8 vevs and rank-3 Yukawas to 7 vevs.*
+- R7466 (numerical, depends on R7460): *E62FC0CF2572 has no vacuum with W = dW = 0 at all orders, D = 0 and complete masses and Yukawas up to total degree 10, for generic coefficients, in one character of each of its three classes.*
+- R7467 (open): *The two stored vacua of B565D9970A05 could not be reproduced from the stored data; they fail F = 0 and D = 0 in the regenerated table, possibly by field order.*
+- R7468 y R7469: sin usar.
 
 # Siguiente paso exacto
 
-Terminar el árbol del carácter 24: `e62f_set_tree.py` con `MYmDZO` guarda su estado y sigue donde paró. Al ritmo medido faltan unas 14 horas, con mucha incertidumbre. Antes conviene probar una poda por el par de Higgs ligero, que es donde más tiempo se va (μ, down y leptones). Aparte, `b565-top-rule` debería guardar los nombres de campo de sus puntos.
-
+1. Que otro código repita el árbol de la clase de 50 (el estado inicial y las letras `MYmDZO` bastan; tarda unas dos horas) y compruebe los otros cinco caracteres de cada clase.
+2. Cerrar o refutar los dos huecos de la conjetura. El más barato de probar es el segundo: resolver D = 0 con el SU(2) oculto en las 54 hojas de la clase de 50 cerradas por D.
+3. `b565-top-rule`: guardar los nombres de campo de sus puntos para poder repetir el control.
 # Archivos
 
 `scripts/e62f_set_{tree,deep}.py` (letras `O` y `Z`), `hidden_invariants_check.py` (órdenes y marco), `hidden_invariants_b565.py` (control que no encaja); `data/hidden_invariants_trees.jsonl`, `hidden_invariants_frame.txt`.

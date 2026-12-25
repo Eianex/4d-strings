@@ -2,7 +2,8 @@
 """Exact Cartan D = 0 for the characters of a ceiling table (the difference with local-alist-hidden: classes with 38, 40 and 48 invariant fields of C14C91A0588D).
 
 For each character: integers q (charge vectors of the invariant neutral components, dual basis) and the trace vector; a rational y >= 0 with sum y q = -(sum of all charges)
-whose fields break every U(1) (rank over the rationals), checked with fractions. Off-diagonal hidden D terms are not part of this check.
+whose fields break every U(1) (rank over the rationals), checked with fractions; the stored point is the sum of one solution
+and of solutions of the homogeneous problem, so anyone can check it by substitution. Off-diagonal hidden D terms are not part of this check.
 Run: python FILE CEILING.jsonl KEY OUT.json
 """
 
@@ -56,8 +57,8 @@ def main(source, key, out):
         rank = DomainMatrix.from_Matrix(Matrix(q[ids][sorted(on)].tolist())).convert_to(QQ).rank() if on else 0
         y = {i: sum((s.get(i, Fraction(0)) * (1 if ray else Fraction(1, max(len(sols) - rays, 1))) for ray, s in sols), Fraction(0)) for i in on}
         ok = bool(sols) and all(sum(y[i] * int(q[ids[i]][k]) for i in y) == int(goal[k]) for k in range(len(goal)))
-        res.append({"chi": r["chi"], "symmetry": r["symmetry"], "invariant": n, "exact Cartan D = 0": ok, "fields on": len(on), "rank": int(rank), "of": int(full), "y (one of the basis solutions)": {str(list(c.neutral)[list(c.neutral.values()).index(ids[i])]): str(x) for i, x in (sols[0][1].items() if sols else ())}})
-        print({k: v for k, v in res[-1].items() if k[0] != "y"}, flush=True)
+        res.append({"chi": r["chi"], "symmetry": r["symmetry"], "invariant": n, "exact Cartan D = 0": ok, "fields on": len(on), "rank": int(rank), "of": int(full), "|v|^2 by component (state, component)": {str(list(c.neutral)[list(c.neutral.values()).index(ids[i])]): str(x) for i, x in sorted(y.items())}})
+        print({k: v for k, v in res[-1].items() if k[0] != "|"}, flush=True)
     with open(out, "w", encoding="utf8") as fo:
         json.dump(res, fo, separators=(",", ":"))
         fo.write("\n")

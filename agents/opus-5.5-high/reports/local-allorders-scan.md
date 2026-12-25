@@ -159,3 +159,25 @@ El grupo de 4 no está en el caso C, pero se cierra por una condición de rango 
 - *No aplicable*: sin simetría exacta, vedado o fuera del alcance del programa.
 
 **De qué depende todo «cerrado».** De la conjetura R7460 (un vacío con monomios de W que se compensan se puede girar a uno con todos apagados; dos huecos abiertos) y de coeficientes genéricos. Vale para masas y μ hasta 8 vevs y Yukawas hasta 7. No cubre masas que nazcan a grado total 11 o más, vacíos cortados a grado finito, dW = 0 con W ≠ 0, ni los caracteres de la clase que no se calculan.
+
+# Adenda: el conjunto de 30 vevs de F73D172E8E3C. Criterio, escrito y subido antes de calcular
+
+IDs R7489 y R7720 a R7725, solo propuestas.
+
+**Punto.** F73D172E8E3C, carácter 58, el conjunto de 30 vevs de `data/allorders_scan_best.jsonl`.
+
+**Coeficientes.** Un número al azar por invariante oculto de cada producto de multipletes, semilla fija. Los cúbicos exactos publicados están guardados solo en módulo, así que no se usan; se dice.
+
+**Qué W se usa.** Todos los términos hasta grado 8 entre los campos invariantes. A grado 9 y 10, los términos hechos de campos del conjunto y los lineales en un campo de fuera: son los únicos que entran en F = 0 en un punto con solo el conjunto encendido.
+
+**Pasos y veredictos.**
+1. *Grado 9.* F = D = 0 con término de Fayet-Iliopoulos y todos los generadores ocultos, refinado en multiprecisión. «Cero» si V < 1e-50 y cada ecuación está por debajo de 1e-30 de la suma de los módulos de sus términos. Si la homotopía no llega en 12 arranques: «no encontrado», que no es «no existe».
+2. *Recuento al mismo grado total 9:* masas y μ con hasta 7 vevs, Yukawas con hasta 6. Se dan los valores singulares; cuenta como cero uno por debajo de 1e-10 del mayor de su matriz. También el recuento con 8 y 7 vevs, aparte, para ver qué nace después.
+3. *Grado 10.* Primero la cuenta exacta: si el término de W enteramente encendido es el único de su ecuación, el conjunto no tiene cero a grado 10. Después, para cada campo de fuera añadido de uno en uno, la cuenta de ecuaciones F contra direcciones a grado 10; se resuelve el mejor si alguno pasa. «Sobrevive con el campo X» solo con cero refinado. Si ninguno pasa: «no sobrevive añadiendo un campo»; dos o más campos no se prueban.
+4. *(M) aparte:* mayor |x|, y el tamaño de los términos de cada ecuación F grado a grado.
+5. *Lista de `chosen-review` @ 9b070fe6* (13 cosas medidas): cada una «reproducida», «no reproducida» o «no calculada», con su número. N = números elegidos, con la lista: las masas de pares que el punto no da y un μ ajustado cuentan como elegidos, no como fallos. Fuerzas, tamaños de masas y neutrinos no se calculan aquí salvo que salgan del recuento; se dirá «no calculado».
+6. *Protón:* por fases de la paridad, qué operadores de dimensión 4 y 5 están permitidos; tamaño contra la cota solo si sale del recuento.
+
+**Antes de las tablas.**
+- *Atajo del espín oculto* (`local-b565-second` @ a23ffadd): mis reglas calculan los invariantes ocultos de verdad. Prueba: para cada multiplete neutro con carga oculta de los cuatro contenidos, los productos de componentes del mismo multiplete de peso cero y grado 2 a 4; si mis reglas dan invariante donde lo hay (determinante de un bidoblete), la respuesta es «no lo tienen».
+- *Choque con `parity-ceiling`* en 0D0A9B9832EE: sus conjuntos, si están subidos, se pasan por mis condiciones y se dice cuál falla y a qué grado.

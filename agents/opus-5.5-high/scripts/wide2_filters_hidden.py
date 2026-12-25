@@ -8,14 +8,31 @@ Run: python wide2_filters_run.py run TREE wide2_filters_hidden OUT.jsonl DEFINIT
 """
 
 import json
+from collections import Counter
 from fractions import Fraction as Fr
 from pathlib import Path
 
 import a2cubed_check_models as cm
 import a2cubed_dilaton_hidden as hd
 import a2cubed_filters_all as al
+import numpy as np
 
 C = {"A1": 2, "A2": 3, "A3": 4, "C2": 3}
+
+
+def pairs(sp, fr):
+    """Every product H with at least two factors, two of them with different exponents, that can keep only massive matter; same tables as in analyse()."""
+    lat, (a, b, w, f) = sp.lat, fr
+    y = f - (4 * a + 2 * b) / 3 - w
+    roots = np.array([q for q in sp.gauge if any(q)])
+    dot = np.abs(np.stack([lat.ip(roots / cm.U, v) for v in (a, b, w, y)])).max(0)
+    comp = hd.simple_system(lat, roots[dot < 1e-6])
+    q, num = np.array(list(sp.chiral), float), list(sp.chiral.values())
+    sm = np.hstack([hd.labels(lat, q, np.array([np.round(v * cm.U).astype(int) for v in (a, b, w)])), np.round(6 * lat.ip(q, y) / cm.U).astype(int)[:, None]])
+    hid = [hd.labels(lat, q, s) for _, s in comp]
+    level = [round(2 * cm.U**2 / float(lat.ip(s[0].astype(float), s[0].astype(float)))) for _, s in comp]
+    return [[[k, lv, [[i, m.tolist()] for i, m in e]] for k, lv, e in h] for h in hd.subgroups([k for k, _ in comp], level)
+            if len(h) > 1 and len({Fr(lv, C[k]) for k, lv, _ in h}) > 1 and hd.gappable(h, sm, hid, num)]
 
 
 def main(out, old, keys):
@@ -30,12 +47,14 @@ def main(out, old, keys):
         _, _, mod, fr = next(iter(cm.models(str(tmp), 0, (o,), (t,), (0,))))
         sp = cm.Spectrum(mod)
         x = hd.analyse(sp, fr)
+        races = pairs(sp, fr)
         ex = [[Fr(lv, C[k]) for k, lv, _ in h] for h in x["examples"]]
         x = {"key": key, "rank": sp.gauge[(0,) * 22], "anomaly controls": all(g["Green-Schwarz exact"] and g["even number of doublets"] for g in x["factors"]),
-             "products with the most condensates and different exponents": sum(len(set(e)) > 1 for e in ex), "number of products with the most condensates": len(ex), **x}
+             "products with the most condensates and different exponents": sum(len(set(e)) > 1 for e in ex), "number of products with the most condensates": len(ex),
+             "every product of two factors or more with different exponents": races, **x}
         x["examples"] = [h for h, e in zip(x["examples"], ex, strict=True) if len(set(e)) > 1][:40] or x["examples"][:4]
         print(key, " + ".join(x["hidden"]), "| b", [f"{g['b all']} -> {g['b best']}{' ok' if g['gappable alone'] else ''}" for g in x["factors"]], "| controls", x["anomaly controls"], "| condensates", x["most condensates"],
-              "products", len(ex), "with different exponents", x["products with the most condensates and different exponents"], "tried", x["subgroups tried"], f"{cm.memory():.0f} MB", flush=True)
+              "products", len(ex), "with different exponents", x["products with the most condensates and different exponents"], "tried", x["subgroups tried"], "| all races", dict(Counter(" + ".join(f"{k}_{lv}" for k, lv, _ in h) for h in races)), f"{cm.memory():.0f} MB", flush=True)
         with open(out, "a", encoding="utf8", newline="\n") as fo:
             fo.write(json.dumps(x, separators=(",", ":"), default=str) + "\n")
     tmp.unlink()

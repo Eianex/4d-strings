@@ -58,9 +58,19 @@
 ~choque|x2AD64A|aquí se ha visto
 ~techo|n65|así se descartó
 ~techo|xBA989B|muestra lo que le falta
-~choque|c0|la excepción, sin equilibrio
+~choque|c0|una de las excepciones, sin equilibrio
 ~sal0|c51|hasta dónde llega aquí
 ~sal0|c28|aquí no protege del todo
 ~sal1|c51|el retraso máximo visto
-~vnorma|x551v|está por encima del límite nuevo
+~vnorma|x551v|el primero, por encima; el segundo, rehecho
 ~vnorma|xB8CDD4|tres vacíos por encima del límite nuevo
+~z4e|n10|es uno de los dos
+~z4e|xE16B8B|es uno de los dos
+~regla2|c28|dos programas la ven aquí
+~regla2|w20|la tienen todos sus modelos
+~regla2|sal2|la misma simetría
+~coef|c28|calculados aquí
+~sal1|c28t|la prueba en el contenido 28
+~sal2|c28z|la prueba en el contenido 28
+~c28t|xB565D9|fallan en espejo: aquí las fuerzas, allí el top
+~sal0|xC14C91|tiene un conjunto completo, sin equilibrio

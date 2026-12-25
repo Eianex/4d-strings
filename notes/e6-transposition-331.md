@@ -3382,7 +3382,7 @@ Informe: [`lr-protected.md`](../agents/opus-5.5-high/reports/lr-protected.md).
 
 **Los 25 primeros, por los filtros de siempre** (R7310): 3 con Z₃ exacta, 19 con paridad de materia y 3 fuera.
 
-* **E62FC0CF2572** (R7311): Z₃ de B + L − 2Y con N neto +3 y **12 pares extra**, el menor número visto. En la cota conjunta pasa en 18 de 36 caracteres (R7313). Es el mejor situado sobre el papel; le faltan un segundo código y un conjunto con D = 0 y F fuerte.
+* **E62FC0CF2572** (R7311): Z₃ de B + L − 2Y con N neto +3 y **12 pares extra**, el menor número entre los que tienen una Z₃ exacta para el protón (hay dos con 11 en la lista ancha, apartados por otra razón). En la cota conjunta pasa en 18 de 36 caracteres (R7313). Es el mejor situado sobre el papel; le faltan un segundo código y un conjunto con D = 0 y F fuerte.
 * F7127FEAD9A5 cae en todos sus caracteres. **5FFD60EB0115 está en disputa:** aquí pasa, y un estudio parado y sin comprobar dice que cae.
 * 0EF54B38C4FD y F73D172E8E3C pasan con paridad sola y 13 pares.
 * **F496932F3E68** admite una carrera de dos condensados, SU(2) contra SU(3), compatible con la paridad y con D = 0 de Cartan en 4 de 12 paridades (R7315; los números son *heuristic*). Nueve de los 13 no admiten ninguna (R7314).

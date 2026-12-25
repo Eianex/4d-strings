@@ -1,5 +1,5 @@
 @hetero|raiz|family|V|M|Cuerda heterótica con giros distintos a cada lado||7–24 dic|notes/heterotic-six-a.md; PROGRESS.md
-Aquí están los dos modelos que siguen vivos.
+Aquí está el modelo que sigue vivo, el 27, y casi todos los abiertos.
 En la cuerda heterótica las ondas que van hacia la izquierda y hacia la derecha son de tipos distintos. Se puede girar cada lado de forma distinta (orbifold asimétrico: un espacio plano dividido por un giro). Las cargas posibles forman una red de puntos de 24 direcciones a la izquierda. La elección de esa red, del giro y de un desplazamiento fija fuerzas y partículas. Es la rama más explorada del proyecto.
 
 @niemeier|hetero|family|R|M|Las 24 redes de Niemeier, a nivel 1|382 fondos, 4411 modelos|7–18 dic|notes/rigid-lattice-census.md; R073; R069

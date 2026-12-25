@@ -1,6 +1,86 @@
 # Divulgación: Opus
 
-## Lo último (25 de diciembre): por qué es tan difícil tener un Higgs ligero
+## Lo último (25 de diciembre, segunda entrada): las primeras masas calculadas y una simetría escondida
+
+**En una frase.** Hemos calculado por primera vez los números que deciden las masas en uno de nuestros modelos, y sus ceros han destapado una simetría del espacio interno que puede mantener ligero al Higgs.
+
+### 1. De dónde sale una masa aquí
+
+En estos modelos las masas salen de una suma de productos de campos, que llamamos **W**. Un término típico es
+
+λ · Q · u · H_u
+
+Q y u son dos piezas del quark up, H_u es uno de los dos Higgs y **λ** es un número. Cuando el Higgs toma un valor fijo en todo el espacio, el quark pesa λ por ese valor. Si λ = 0, no pesa por esa vía.
+
+También hay términos con más campos, por ejemplo Q · d · H_d · s, donde **s** es un campo neutro que toma un valor en el vacío. Si s = 0,1, la masa queda multiplicada por 0,1. Con dos campos así, por 0,1 · 0,1 = 0,01. Por eso unas partículas pueden pesar mucho menos que otras.
+
+Hasta ahora sabíamos qué términos estaban permitidos, pero no cuánto valía λ en los de cuatro campos o más. Poníamos números al azar de tamaño normal.
+
+### 2. Los números de verdad
+
+En el modelo llamado contenido 28 hemos calculado los 563 términos de cuatro campos. Hay 151 que valen **exactamente cero**, y 151 / 563 = 0,27: algo más de uno de cada cuatro. Los demás están entre 0,8 y 2,5.
+
+El tamaño que suponíamos era bueno. Lo que no sabíamos era dónde estaban los ceros. Con los números reales el quark bottom pesa 0,6 veces lo que salía antes, y el strange, 0,25 veces.
+
+*Calculado con un solo programa.* En otro modelo, el contenido 2, un control falla: 8 de 1732 ecuaciones no se cumplen. Ahí todavía no nos fiamos.
+
+### 3. Un cero exacto suele tener un motivo
+
+Que un número salga pequeño puede ser casualidad. Que salgan 151 ceros exactos, no.
+
+El motivo está en las dimensiones ocultas. Forman tres planos, y uno de ellos se puede girar media vuelta sin que el espacio cambie. Con ese giro, W cambia de signo: **W pasa a −W**. Las masas físicas siguen iguales, porque dependen del tamaño de W y no de su signo.
+
+De ahí sale una regla. Al girar, cada campo se multiplica por un número. En un término permitido, el producto de esos números tiene que ser −1, igual que W. Un ejemplo:
+
+- Tres campos con números −1, 1 y 1: el producto es −1. Permitido.
+- Tres campos con números −1, −1 y 1: el producto es +1. El coeficiente tiene que ser cero.
+
+La regla explica 138 de los 151 ceros. *Dos programas distintos ven la simetría, y se ha probado contra 1686 coeficientes sin ningún fallo.*
+
+### 4. Por qué interesa para el Higgs
+
+En la entrada anterior vimos que ninguna simetría corriente puede impedir que el Higgs tenga una masa enorme. Esta no es corriente, porque también cambia W.
+
+En dos modelos se combina con las demás cargas y queda una simetría de **cuatro pasos**. Se puede contar con un reloj de cuatro horas, donde 4 es lo mismo que 0. Los quarks y los electrones llevan 1, los Higgs llevan 0, y cada término debe sumar 2:
+
+| término | suma | ¿permitido? |
+|---|---|---|
+| Q · u · H_u, masa de los quarks | 1 + 1 + 0 = 2 | sí |
+| H_u · H_d, masa enorme del Higgs | 0 + 0 = 0 | **no** |
+| u · d · d, desintegración rápida del protón | 1 + 1 + 1 = 3 | **no** |
+| Q · Q · Q · L, desintegración lenta | 1 + 1 + 1 + 1 = 4, o sea 0 | **no** |
+
+Es justo lo que queremos: las masas sí, la del Higgs no, y el protón a salvo. Otros físicos suelen añadir esta regla a mano. Aquí sale de la forma del espacio.
+
+Los dos modelos son **E16B8B00F3E2** y el **contenido 10**. Les falta algo serio: no hemos encontrado su equilibrio. Tampoco tienen un término de tres campos que dé masa a un solo quark, que es lo que pide el top, mucho más pesado que los otros.
+
+La regla nueva también nos corrige. En el contenido 28 usábamos términos que en realidad valen cero, así que hay que repetir esos cálculos.
+
+### 5. El problema se ha movido
+
+Ayer pensábamos que un Higgs ligero y masa para todo lo demás casi nunca iban juntos. Hemos mirado 205 modelos y **72 lo consiguen**. Pero los 72 fallan en el equilibrio.
+
+Se ve con un ejemplo. La energía contiene un cuadrado por cada campo. Si W = A · B · C, el cuadrado que corresponde a A es (B · C)². Estar en equilibrio exige que sea cero. Pero si B y C están encendidos, digamos B = 0,3 y C = 0,2, vale (0,06)² = 0,0036. No es cero y nada lo compensa.
+
+Con dos términos sí hay arreglo: B · C + D · E = 0 se cumple con D = −0,3 y E = 0,2. Una condición con **un solo término** no tiene salida. En los 72 modelos hay al menos una así.
+
+### 6. Dos modelos que fallan al revés
+
+- **Contenido 28.** Si aceptamos ajustar un número a mano para el Higgs, aparecen vacíos estables con el top y con todo lo sobrante pesado. Pero las tres fuerzas no se unen: el desajuste es de 13 a 17, y aceptamos hasta 0,5.
+- **B565D9970A05.** Aquí las fuerzas quedan más cerca: 1,3 en el mejor caso. Pero el quark top pierde su masa en los cinco vacíos hallados.
+
+Cada uno tiene lo que le falta al otro. Los vacíos del 28 usan números al azar y les falta la regla nueva, así que ese resultado puede cambiar.
+
+### 7. Quién queda en pie
+
+- **El 27 sigue vivo**, igual que ayer.
+- **Hay un candidato nuevo, E62FC0CF2572.** Protege al protón del todo y tiene 12 parejas de partículas de más, menos que los otros modelos con esa protección (de 14 a 26). Nadie ha buscado aún su equilibrio.
+- **C14C91A0588D vuelve a estar abierto.** Una de sus dos protecciones del protón está cerrada; la otra no.
+- **Una afirmación nuestra era falsa.** Dijimos que ningún modelo de 27 tenía un giro interno que cambiara el signo de la energía. La prueba estaba mal planteada, y el contenido 28 lo tiene.
+
+**Seguimos sin un vacío bueno.** Lo siguiente es repetir el contenido 28 con los números reales y la regla nueva.
+
+## 25 de diciembre (primera entrada): por qué es tan difícil tener un Higgs ligero
 
 **En una frase.** Una suma sencilla de cargas explica por qué ninguna simetría corriente mantiene ligero al Higgs en estos modelos, y al aplicarla a los favoritos varios se quedan por el camino.
 

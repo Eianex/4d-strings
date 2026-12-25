@@ -1,0 +1,5162 @@
+{
+ "tests": [
+  "spectrum",
+  "sm_factor",
+  "pairs",
+  "top",
+  "proton",
+  "net_N",
+  "D_flat",
+  "masses",
+  "yukawa",
+  "higgs",
+  "joint",
+  "F_zero",
+  "forces",
+  "forces_free",
+  "neutrinos",
+  "triplet_exchange",
+  "condensate"
+ ],
+ "core": [
+  "top",
+  "proton",
+  "D_flat",
+  "masses",
+  "yukawa",
+  "higgs",
+  "joint",
+  "F_zero",
+  "forces"
+ ],
+ "references": {
+  "check": {
+   "branch": "opus-5.5-high/local-a2cubed-check",
+   "sha": "7ac47218",
+   "file": "agents/opus-5.5-high/reports/local-a2cubed-check.md"
+  },
+  "wcheck": {
+   "branch": "opus-5.5-high/local-wide-check",
+   "sha": "b8e38125",
+   "file": "agents/opus-5.5-high/reports/local-wide-check.md"
+  },
+  "wall": {
+   "branch": "opus-5.5-high/local-wide-check-all",
+   "sha": "c2567065",
+   "file": "agents/opus-5.5-high/reports/local-wide-check-all.md"
+  },
+  "f78": {
+   "branch": "opus-5.5-high/a2cubed-filters",
+   "sha": "e195485e",
+   "file": "agents/opus-5.5-high/reports/a2cubed-filters.md"
+  },
+  "f91": {
+   "branch": "opus-5.5-high/a2cubed-filters-91",
+   "sha": "ee601730",
+   "file": "agents/opus-5.5-high/reports/a2cubed-filters-91.md"
+  },
+  "w2f": {
+   "branch": "opus-5.5-high/local-wide2-filters",
+   "sha": "a0490204",
+   "file": "agents/opus-5.5-high/data/wide2_filters_table.md"
+  },
+  "w2j": {
+   "branch": "opus-5.5-high/local-wide2-filters",
+   "sha": "a0490204",
+   "file": "agents/opus-5.5-high/data/wide2_filters_joint.jsonl"
+  },
+  "w2s": {
+   "branch": "opus-5.5-high/local-wide2-filters",
+   "sha": "a0490204",
+   "file": "agents/opus-5.5-high/data/wide2_filters_sweep.txt"
+  },
+  "w2c": {
+   "branch": "opus-5.5-high/local-wide2-filters",
+   "sha": "a0490204",
+   "file": "agents/opus-5.5-high/data/wide2_filters_ceiling.jsonl"
+  },
+  "wide2": {
+   "branch": "opus-5.5-high/local-wide-2",
+   "sha": "a37630a9",
+   "file": "agents/opus-5.5-high/reports/local-wide-2.md"
+  },
+  "lean": {
+   "branch": "opus-5.5-high/local-lean-fine",
+   "sha": "ceeabef9",
+   "file": "agents/opus-5.5-high/reports/local-lean-fine.md"
+  },
+  "chal": {
+   "branch": "opus-5.5-high/a2cubed-28-challenge",
+   "sha": "a5ea5d0a",
+   "file": "agents/opus-5.5-high/reports/a2cubed-28-challenge.md"
+  },
+  "a28": {
+   "branch": "opus-5.5-high/a2cubed-28",
+   "sha": "21927a2b",
+   "file": "agents/opus-5.5-high/reports/a2cubed-28.md"
+  },
+  "joint": {
+   "branch": "opus-5.5-high/a2cubed-28-joint",
+   "sha": "fabeb502",
+   "file": "agents/opus-5.5-high/reports/a2cubed-28-joint.md"
+  },
+  "cone": {
+   "branch": "opus-5.5-high/a2cubed-28-cone",
+   "sha": "542479c0",
+   "file": "agents/opus-5.5-high/reports/a2cubed-28-cone.md"
+  },
+  "units": {
+   "branch": "opus-5.5-high/local-units-rerun",
+   "sha": "89faf624",
+   "file": "agents/opus-5.5-high/reports/local-units-rerun.md"
+  },
+  "dil": {
+   "branch": "opus-5.5-high/local-a2cubed-dilaton",
+   "sha": "5e7f3c94",
+   "file": "agents/opus-5.5-high/reports/local-a2cubed-dilaton.md"
+  },
+  "c5": {
+   "branch": "opus-5.5-high/local-a2cubed-5",
+   "sha": "ea62fd7a",
+   "file": "agents/opus-5.5-high/reports/local-a2cubed-5.md"
+  },
+  "c51": {
+   "branch": "opus-5.5-high/local-a2cubed-51",
+   "sha": "aea2cead",
+   "file": "agents/opus-5.5-high/reports/local-a2cubed-51.md"
+  },
+  "nu": {
+   "branch": "opus-5.5-high/a2cubed-51-neutrinos",
+   "sha": "b4505444",
+   "file": "agents/opus-5.5-high/reports/a2cubed-51-neutrinos.md"
+  },
+  "told": {
+   "branch": "opus-5.5-high/local-triality-old",
+   "sha": "90aef9d3",
+   "file": "agents/opus-5.5-high/reports/local-triality-old.md"
+  },
+  "c37": {
+   "branch": "opus-5.5-high/local-a2cubed-37",
+   "sha": "8aa09910",
+   "file": "agents/opus-5.5-high/reports/local-a2cubed-37.md"
+  },
+  "wp": {
+   "branch": "opus-5.5-high/local-wide-proton",
+   "sha": "c8b07746",
+   "file": "agents/opus-5.5-high/reports/local-wide-proton.md"
+  },
+  "pt": {
+   "branch": "opus-5.5-high/local-protected-two",
+   "sha": "f50c1ed9",
+   "file": "agents/opus-5.5-high/reports/local-protected-two.md"
+  },
+  "b8h": {
+   "branch": "opus-5.5-high/local-b8-hidden",
+   "sha": "e6925535",
+   "file": "agents/opus-5.5-high/reports/local-b8-hidden.md"
+  },
+  "b8w": {
+   "branch": "opus-5.5-high/a2cubed-b8-walk",
+   "sha": "a21b0c50",
+   "file": "agents/opus-5.5-high/reports/a2cubed-b8-walk.md"
+  },
+  "zero": {
+   "branch": "opus-5.5-high/local-zero-scan",
+   "sha": "6f20c92c",
+   "file": "agents/opus-5.5-high/reports/local-zero-scan.md"
+  },
+  "tb": {
+   "branch": "opus-5.5-high/local-triality-bounds",
+   "sha": "3d4218c6",
+   "file": "agents/opus-5.5-high/reports/local-triality-bounds.md"
+  },
+  "ah": {
+   "branch": "opus-5.5-high/local-alist-hidden",
+   "sha": "c27e1a94",
+   "file": "agents/opus-5.5-high/reports/local-alist-hidden.md"
+  },
+  "aw": {
+   "branch": "opus-5.5-high/a2cubed-alist-walk",
+   "sha": "abf3daaa",
+   "file": "agents/opus-5.5-high/reports/a2cubed-alist-walk.md"
+  },
+  "wt": {
+   "branch": "opus-5.5-high/local-wide-tests",
+   "sha": "c47517cf",
+   "file": "agents/opus-5.5-high/reports/local-wide-tests.md"
+  },
+  "mu": {
+   "branch": "opus-5.5-high/local-mu-nogo",
+   "sha": "5aec7aec",
+   "file": "agents/opus-5.5-high/reports/local-mu-nogo.md"
+  },
+  "lv": {
+   "branch": "opus-5.5-high/local-light-vector",
+   "sha": "c1a7bbf7",
+   "file": "agents/opus-5.5-high/reports/local-light-vector.md"
+  },
+  "lr": {
+   "branch": "opus-5.5-high/local-lr-check",
+   "sha": "546701dc",
+   "file": "agents/opus-5.5-high/reports/local-lr-check.md"
+  },
+  "pc": {
+   "branch": "opus-5.5-high/local-parity-ceiling",
+   "sha": "74b9ba56",
+   "file": "agents/opus-5.5-high/reports/local-parity-ceiling.md"
+  },
+  "z6f": {
+   "branch": "opus-5.5-high/local-z6ii-forces",
+   "sha": "8268b66b",
+   "file": "agents/opus-5.5-high/reports/local-z6ii-forces.md"
+  },
+  "z6c": {
+   "branch": "opus-5.5-high/local-z6ii-check",
+   "sha": "0adcd77f",
+   "file": "agents/opus-5.5-high/reports/local-z6ii-check.md"
+  },
+  "zy": {
+   "branch": "opus-5.5-high/z3xz6-yukawas",
+   "sha": "f427b939",
+   "file": "agents/opus-5.5-high/reports/z3xz6-yukawas.md"
+  },
+  "zt": {
+   "branch": "opus-5.5-high/local-z3xz6-thresholds",
+   "sha": "d96c6145",
+   "file": "agents/opus-5.5-high/reports/local-z3xz6-thresholds.md"
+  },
+  "zd": {
+   "branch": "opus-5.5-high/local-z3xz6-dilaton",
+   "sha": "579e4c3d",
+   "file": "agents/opus-5.5-high/reports/local-z3xz6-dilaton.md"
+  },
+  "zs": {
+   "branch": "opus-5.5-high/local-z3xz6-siblings",
+   "sha": "148ae138",
+   "file": "agents/opus-5.5-high/reports/local-z3xz6-siblings.md"
+  },
+  "d28": {
+   "branch": "opus-5.5-high/local-det192-28-684",
+   "sha": "6dbd7fa4",
+   "file": "agents/opus-5.5-high/reports/local-det192-28-684.md"
+  }
+ },
+ "cell": [
+  "level",
+  "evidence",
+  "reference",
+  "note"
+ ],
+ "rows": [
+  {
+   "content": "28",
+   "scenario": "matter parity",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "check",
+     ""
+    ],
+    "sm_factor": [
+     true,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "pairs": [
+     26,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "f91",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "impossible",
+     "one_code",
+     "f91",
+     "only matter parity: QQQL and uude stay allowed (family-independent W-neutral symmetries of order 2 and 3 scanned)"
+    ],
+    "net_N": [
+     "pass",
+     "one_code",
+     "nu",
+     "0"
+    ],
+    "D_flat": [
+     "pass",
+     "two_codes",
+     "a28",
+     ""
+    ],
+    "masses": [
+     "pass",
+     "one_code",
+     "a28",
+     "all pairs by 7 vevs, set vacuum_degree6_24of25"
+    ],
+    "yukawa": [
+     "pass",
+     "two_codes",
+     "cone",
+     "rank 3 with 6, 7, 6 vevs; bottom as heavy as the top"
+    ],
+    "higgs": [
+     "pass",
+     "two_codes",
+     "cone",
+     "delayed: mu at 7 vevs; at every order impossible with rank 3 and the d pairs"
+    ],
+    "joint": [
+     "pass",
+     "one_code",
+     "a28",
+     "same set"
+    ],
+    "F_zero": [
+     "pass",
+     "one_code",
+     "joint",
+     "solved, V = 9e-33 to degree 8; not stable at degree 9"
+    ],
+    "forces": [
+     "not_found",
+     "one_code",
+     "units",
+     "four chosen (eps, m_S, sextet, weak triplet); walked vacua miss by 4.9 or more"
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "f91",
+     "d, u >= 1e16 GeV, one loop"
+    ],
+    "neutrinos": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "triplet_exchange": [
+     "not_found",
+     "one_code",
+     "joint",
+     "dimension 6 passes in 33 % of draws, 0 % at degree 9"
+    ],
+    "condensate": [
+     "impossible",
+     "two_codes",
+     "dil",
+     "the hidden SU(2) must break"
+    ]
+   },
+   "strict": {
+    "class": "C",
+    "pass": 7,
+    "bounds": 0,
+    "not_tested": [],
+    "lacks": [
+     "proton",
+     "forces"
+    ]
+   },
+   "proton_by_size": {
+    "class": "A",
+    "pass": 7,
+    "bounds": 0,
+    "not_tested": [],
+    "lacks": [
+     "forces"
+    ]
+   }
+  },
+  {
+   "content": "5",
+   "scenario": "no symmetry against QQQL",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "check",
+     ""
+    ],
+    "sm_factor": [
+     false,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "pairs": [
+     18,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "f91",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "impossible",
+     "one_code",
+     "c5",
+     "no order-2 or order-3 symmetry against QQQL and uude"
+    ],
+    "net_N": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "D_flat": [
+     "pass",
+     "one_code",
+     "c5",
+     ""
+    ],
+    "masses": [
+     "pass",
+     "one_code",
+     "c5",
+     "set e4"
+    ],
+    "yukawa": [
+     "not_found",
+     "one_code",
+     "c5",
+     "up rank 3 impossible with three of the four H_u (floating point); 59.1 open"
+    ],
+    "higgs": [
+     "pass",
+     "exact",
+     "c5",
+     "protected at every order"
+    ],
+    "joint": [
+     "not_found",
+     "one_code",
+     "c5",
+     "H_u 59.1 undecided"
+    ],
+    "F_zero": [
+     "not_found",
+     "one_code",
+     "c5",
+     "single-term F equations to degree 6 in every set found"
+    ],
+    "forces": [
+     "pass",
+     "one_code",
+     "c5",
+     "miss 0.48 with eps and m_S only; 1.8 or more at the m_S the proton wants"
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "f91",
+     "d, u >= 1e16 GeV, one loop"
+    ],
+    "neutrinos": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "triplet_exchange": [
+     "not_found",
+     "one_code",
+     "c5",
+     "asks m_S about 3e11 GeV"
+    ],
+    "condensate": [
+     "impossible",
+     "one_code",
+     "dil",
+     "nothing in the 78 fixes the coupling"
+    ]
+   },
+   "strict": {
+    "class": "C",
+    "pass": 5,
+    "bounds": 0,
+    "not_tested": [],
+    "lacks": [
+     "proton",
+     "yukawa",
+     "joint",
+     "F_zero"
+    ]
+   },
+   "proton_by_size": {
+    "class": "A",
+    "pass": 5,
+    "bounds": 0,
+    "not_tested": [],
+    "lacks": [
+     "yukawa",
+     "joint",
+     "F_zero"
+    ]
+   }
+  },
+  {
+   "content": "27",
+   "scenario": "triality, published 26-vev set (net 9)",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "check",
+     ""
+    ],
+    "sm_factor": [
+     true,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "pairs": [
+     26,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "f91",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "pass",
+     "one_code",
+     "f91",
+     "exact Z3, D = 0 with hidden generators"
+    ],
+    "net_N": [
+     "impossible",
+     "exact",
+     "told",
+     "9: nine neutral fermions stay massless"
+    ],
+    "D_flat": [
+     "pass",
+     "exact",
+     "c51",
+     ""
+    ],
+    "masses": [
+     "pass",
+     "one_code",
+     "c51",
+     ""
+    ],
+    "yukawa": [
+     "pass",
+     "one_code",
+     "c51",
+     ""
+    ],
+    "higgs": [
+     "pass",
+     "one_code",
+     "c51",
+     "delayed: mu at order 11"
+    ],
+    "joint": [
+     "pass",
+     "one_code",
+     "c51",
+     "26 vevs"
+    ],
+    "F_zero": [
+     "not_found",
+     "one_code",
+     "told",
+     "this set breaks the necessary condition at degrees 3 to 8"
+    ],
+    "forces": [
+     "not_found",
+     "one_code",
+     "c51",
+     "five or more chosen masses when mu is small"
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "f91",
+     "colour floor 2.5 TeV, one loop"
+    ],
+    "neutrinos": [
+     "not_found",
+     "heuristic",
+     "c51",
+     ""
+    ],
+    "triplet_exchange": [
+     "pass",
+     "one_code",
+     "nu",
+     "forbidden by the Z3"
+    ],
+    "condensate": [
+     "impossible",
+     "one_code",
+     "dil",
+     "nothing in the 78 fixes the coupling"
+    ]
+   },
+   "strict": {
+    "class": "A",
+    "pass": 7,
+    "bounds": 0,
+    "not_tested": [],
+    "lacks": [
+     "F_zero",
+     "forces"
+    ]
+   },
+   "proton_by_size": {
+    "class": "A",
+    "pass": 6,
+    "bounds": 0,
+    "not_tested": [],
+    "lacks": [
+     "F_zero",
+     "forces"
+    ]
+   }
+  },
+  {
+   "content": "27",
+   "scenario": "triality, net 0",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "check",
+     ""
+    ],
+    "sm_factor": [
+     true,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "pairs": [
+     26,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "f91",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "pass",
+     "one_code",
+     "f91",
+     "exact Z3, D = 0 with hidden generators"
+    ],
+    "net_N": [
+     "pass",
+     "one_code",
+     "told",
+     "0"
+    ],
+    "D_flat": [
+     "pass",
+     "one_code",
+     "f91",
+     ""
+    ],
+    "masses": [
+     "pass",
+     "one_code",
+     "told",
+     "33 vevs, all pairs by order 8"
+    ],
+    "yukawa": [
+     "pass",
+     "one_code",
+     "told",
+     "rank 3 at orders 5, 5, 7"
+    ],
+    "higgs": [
+     "pass",
+     "one_code",
+     "told",
+     "delayed: mu absent to 8 vevs; H_d mixes with L"
+    ],
+    "joint": [
+     "pass",
+     "one_code",
+     "told",
+     "33 vevs"
+    ],
+    "F_zero": [
+     "not_found",
+     "one_code",
+     "told",
+     "that set cannot give F = 0 with W to degree 8 and generic coefficients; other sets of the class open"
+    ],
+    "forces": [
+     "not_found",
+     "one_code",
+     "told",
+     "eps, m_S, d and Q chosen; misses by 2.2 with one mass"
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "f91",
+     "colour floor 2.5 TeV, one loop"
+    ],
+    "neutrinos": [
+     "not_found",
+     "one_code",
+     "told",
+     "L H_u N at order 2 with no mass for that N to 6 vevs"
+    ],
+    "triplet_exchange": [
+     "pass",
+     "one_code",
+     "nu",
+     "forbidden by the Z3"
+    ],
+    "condensate": [
+     "impossible",
+     "one_code",
+     "dil",
+     "nothing in the 78 fixes the coupling"
+    ]
+   },
+   "strict": {
+    "class": "A",
+    "pass": 7,
+    "bounds": 0,
+    "not_tested": [],
+    "lacks": [
+     "F_zero",
+     "forces"
+    ]
+   },
+   "proton_by_size": {
+    "class": "A",
+    "pass": 6,
+    "bounds": 0,
+    "not_tested": [],
+    "lacks": [
+     "F_zero",
+     "forces"
+    ]
+   }
+  },
+  {
+   "content": "37",
+   "scenario": "B + L - 2Y, 39 vevs (net -6)",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "check",
+     ""
+    ],
+    "sm_factor": [
+     false,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "pairs": [
+     26,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "f91",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "pass",
+     "two_codes",
+     "c37",
+     ""
+    ],
+    "net_N": [
+     "impossible",
+     "exact",
+     "c37",
+     "-6"
+    ],
+    "D_flat": [
+     "pass",
+     "two_codes",
+     "c37",
+     ""
+    ],
+    "masses": [
+     "pass",
+     "two_codes",
+     "c37",
+     "six vevs"
+    ],
+    "yukawa": [
+     "pass",
+     "two_codes",
+     "c37",
+     "(3, 3, 3)"
+    ],
+    "higgs": [
+     "pass",
+     "two_codes",
+     "c37",
+     "delayed: mu at 7 vevs"
+    ],
+    "joint": [
+     "pass",
+     "two_codes",
+     "c37",
+     "39 vevs"
+    ],
+    "F_zero": [
+     "impossible_to_n",
+     "one_code",
+     "c37",
+     "n = 6: no set has F = 0 and all masses within 6 vevs"
+    ],
+    "forces": [
+     "not_found",
+     "one_code",
+     "c37",
+     "more than four chosen masses"
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "f91",
+     "colour floor 2.5 TeV, one loop"
+    ],
+    "neutrinos": [
+     "impossible",
+     "exact",
+     "c37",
+     "massless at every order"
+    ],
+    "triplet_exchange": [
+     "pass",
+     "two_codes",
+     "c37",
+     ""
+    ],
+    "condensate": [
+     "impossible",
+     "one_code",
+     "dil",
+     "nothing in the 78 fixes the coupling"
+    ]
+   },
+   "strict": {
+    "class": "B",
+    "pass": 7,
+    "bounds": 0,
+    "not_tested": [],
+    "lacks": [
+     "F_zero",
+     "forces"
+    ]
+   },
+   "proton_by_size": {
+    "class": "B",
+    "pass": 6,
+    "bounds": 0,
+    "not_tested": [],
+    "lacks": [
+     "F_zero",
+     "forces"
+    ]
+   }
+  },
+  {
+   "content": "37",
+   "scenario": "B + L - 2Y, net +3",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "check",
+     ""
+    ],
+    "sm_factor": [
+     false,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "pairs": [
+     26,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "f91",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "pass",
+     "one_code",
+     "f91",
+     "exact Z3, D = 0 with hidden generators"
+    ],
+    "net_N": [
+     "pass",
+     "one_code",
+     "c37",
+     "+3"
+    ],
+    "D_flat": [
+     "pass",
+     "one_code",
+     "f91",
+     ""
+    ],
+    "masses": [
+     "impossible_to_n",
+     "one_code",
+     "c37",
+     "n = 8: a u, a d and a doublet pair"
+    ],
+    "yukawa": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "higgs": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "joint": [
+     "impossible_to_n",
+     "one_code",
+     "c37",
+     "n = 8"
+    ],
+    "F_zero": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "forces": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "f91",
+     "colour floor 2.5 TeV, one loop"
+    ],
+    "neutrinos": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "triplet_exchange": [
+     "pass",
+     "one_code",
+     "nu",
+     ""
+    ],
+    "condensate": [
+     "impossible",
+     "one_code",
+     "dil",
+     "nothing in the 78 fixes the coupling"
+    ]
+   },
+   "strict": {
+    "class": "B",
+    "pass": 3,
+    "bounds": 0,
+    "not_tested": [
+     "yukawa",
+     "higgs",
+     "F_zero",
+     "forces"
+    ],
+    "lacks": [
+     "masses",
+     "joint"
+    ]
+   },
+   "proton_by_size": {
+    "class": "B",
+    "pass": 2,
+    "bounds": 0,
+    "not_tested": [
+     "yukawa",
+     "higgs",
+     "F_zero",
+     "forces"
+    ],
+    "lacks": [
+     "masses",
+     "joint"
+    ]
+   }
+  },
+  {
+   "content": "47",
+   "scenario": "triality, net 0",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "check",
+     ""
+    ],
+    "sm_factor": [
+     true,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "pairs": [
+     29,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "f91",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "pass",
+     "one_code",
+     "f91",
+     "exact Z3, D = 0 with hidden generators (24 characters)"
+    ],
+    "net_N": [
+     "pass",
+     "one_code",
+     "f91",
+     "0"
+    ],
+    "D_flat": [
+     "pass",
+     "exact",
+     "f78",
+     ""
+    ],
+    "masses": [
+     "impossible_to_n",
+     "exact",
+     "told",
+     "n = 8: one Q pair"
+    ],
+    "yukawa": [
+     "pass",
+     "one_code",
+     "f78",
+     ""
+    ],
+    "higgs": [
+     "not_found",
+     "one_code",
+     "f78",
+     "mu at 4 vevs: 1e16 GeV"
+    ],
+    "joint": [
+     "impossible_to_n",
+     "exact",
+     "told",
+     "n = 8, both classes"
+    ],
+    "F_zero": [
+     "not_found",
+     "one_code",
+     "f78",
+     "V = 0 leaves 15 to 22 pairs massless (10 draws)"
+    ],
+    "forces": [
+     "not_found",
+     "one_code",
+     "f78",
+     "four chosen copies plus eps"
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "f91",
+     "colour floor 2.5 TeV, one loop"
+    ],
+    "neutrinos": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "triplet_exchange": [
+     "pass",
+     "one_code",
+     "nu",
+     ""
+    ],
+    "condensate": [
+     "impossible",
+     "one_code",
+     "dil",
+     "nothing in the 78 fixes the coupling"
+    ]
+   },
+   "strict": {
+    "class": "B",
+    "pass": 4,
+    "bounds": 0,
+    "not_tested": [],
+    "lacks": [
+     "masses",
+     "higgs",
+     "joint",
+     "F_zero",
+     "forces"
+    ]
+   },
+   "proton_by_size": {
+    "class": "B",
+    "pass": 3,
+    "bounds": 0,
+    "not_tested": [],
+    "lacks": [
+     "masses",
+     "higgs",
+     "joint",
+     "F_zero",
+     "forces"
+    ]
+   }
+  },
+  {
+   "content": "51",
+   "scenario": "B + L - 2Y",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "check",
+     ""
+    ],
+    "sm_factor": [
+     true,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "pairs": [
+     29,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "f91",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "pass",
+     "two_codes",
+     "c51",
+     ""
+    ],
+    "net_N": [
+     "pass",
+     "two_codes",
+     "c51",
+     "+3"
+    ],
+    "D_flat": [
+     "pass",
+     "two_codes",
+     "c51",
+     ""
+    ],
+    "masses": [
+     "pass",
+     "two_codes",
+     "c51",
+     ""
+    ],
+    "yukawa": [
+     "not_found",
+     "two_codes",
+     "c51",
+     "(2, 0, 2) to 6 vevs; the 36-vev set lacks one up quark"
+    ],
+    "higgs": [
+     "pass",
+     "exact",
+     "c51",
+     "protected at every order (36 vevs)"
+    ],
+    "joint": [
+     "not_found",
+     "one_code",
+     "c51",
+     "one up quark or one e pair missing"
+    ],
+    "F_zero": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "forces": [
+     "not_found",
+     "one_code",
+     "c51",
+     "five or six chosen masses"
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "f91",
+     "colour floor 2.5 TeV, one loop"
+    ],
+    "neutrinos": [
+     "not_found",
+     "one_code",
+     "nu",
+     "too heavy"
+    ],
+    "triplet_exchange": [
+     "pass",
+     "two_codes",
+     "c51",
+     ""
+    ],
+    "condensate": [
+     "impossible",
+     "one_code",
+     "dil",
+     "nothing in the 78 fixes the coupling"
+    ]
+   },
+   "strict": {
+    "class": "A",
+    "pass": 5,
+    "bounds": 0,
+    "not_tested": [
+     "F_zero"
+    ],
+    "lacks": [
+     "yukawa",
+     "joint",
+     "forces"
+    ]
+   },
+   "proton_by_size": {
+    "class": "A",
+    "pass": 4,
+    "bounds": 0,
+    "not_tested": [
+     "F_zero"
+    ],
+    "lacks": [
+     "yukawa",
+     "joint",
+     "forces"
+    ]
+   }
+  },
+  {
+   "content": "55",
+   "scenario": "triality, net -9",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "check",
+     ""
+    ],
+    "sm_factor": [
+     true,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "pairs": [
+     30,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "f91",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "pass",
+     "one_code",
+     "f91",
+     "exact Z3, D = 0 with hidden generators (one character)"
+    ],
+    "net_N": [
+     "impossible",
+     "one_code",
+     "f91",
+     "-9"
+    ],
+    "D_flat": [
+     "pass",
+     "one_code",
+     "f91",
+     ""
+    ],
+    "masses": [
+     "impossible_to_n",
+     "one_code",
+     "f91",
+     "n = 6: Q, two e, W"
+    ],
+    "yukawa": [
+     "bounds",
+     "one_code",
+     "f91",
+     ""
+    ],
+    "higgs": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "joint": [
+     "impossible_to_n",
+     "one_code",
+     "f91",
+     "n = 6"
+    ],
+    "F_zero": [
+     "not_found",
+     "one_code",
+     "f91",
+     "9 to 11 pairs massless"
+    ],
+    "forces": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "f91",
+     "colour floor 2.5 TeV, one loop"
+    ],
+    "neutrinos": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "triplet_exchange": [
+     "pass",
+     "one_code",
+     "nu",
+     ""
+    ],
+    "condensate": [
+     "impossible",
+     "one_code",
+     "dil",
+     "nothing in the 78 fixes the coupling"
+    ]
+   },
+   "strict": {
+    "class": "B",
+    "pass": 3,
+    "bounds": 1,
+    "not_tested": [
+     "higgs",
+     "forces"
+    ],
+    "lacks": [
+     "masses",
+     "joint",
+     "F_zero"
+    ]
+   },
+   "proton_by_size": {
+    "class": "B",
+    "pass": 2,
+    "bounds": 1,
+    "not_tested": [
+     "higgs",
+     "forces"
+    ],
+    "lacks": [
+     "masses",
+     "joint",
+     "F_zero"
+    ]
+   }
+  },
+  {
+   "content": "65",
+   "scenario": "triality, net 9",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "check",
+     ""
+    ],
+    "sm_factor": [
+     false,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "pairs": [
+     36,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "f91",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "pass",
+     "one_code",
+     "f91",
+     "exact Z3, D = 0 with hidden generators"
+    ],
+    "net_N": [
+     "impossible",
+     "one_code",
+     "f91",
+     "9"
+    ],
+    "D_flat": [
+     "pass",
+     "one_code",
+     "f91",
+     ""
+    ],
+    "masses": [
+     "impossible_to_n",
+     "one_code",
+     "f91",
+     "n = 6: six pairs in all 12 characters"
+    ],
+    "yukawa": [
+     "not_found",
+     "one_code",
+     "f91",
+     "up 0.002"
+    ],
+    "higgs": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "joint": [
+     "impossible_to_n",
+     "one_code",
+     "f91",
+     "n = 6"
+    ],
+    "F_zero": [
+     "not_found",
+     "one_code",
+     "f91",
+     ""
+    ],
+    "forces": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "f91",
+     "colour floor 2.5 TeV, one loop"
+    ],
+    "neutrinos": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "triplet_exchange": [
+     "pass",
+     "one_code",
+     "nu",
+     ""
+    ],
+    "condensate": [
+     "impossible",
+     "one_code",
+     "dil",
+     "nothing in the 78 fixes the coupling"
+    ]
+   },
+   "strict": {
+    "class": "B",
+    "pass": 3,
+    "bounds": 0,
+    "not_tested": [
+     "higgs",
+     "forces"
+    ],
+    "lacks": [
+     "masses",
+     "yukawa",
+     "joint",
+     "F_zero"
+    ]
+   },
+   "proton_by_size": {
+    "class": "B",
+    "pass": 2,
+    "bounds": 0,
+    "not_tested": [
+     "higgs",
+     "forces"
+    ],
+    "lacks": [
+     "masses",
+     "yukawa",
+     "joint",
+     "F_zero"
+    ]
+   }
+  },
+  {
+   "content": "B8CDD4279DA2",
+   "scenario": "B + L - 2Y",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "wcheck",
+     ""
+    ],
+    "sm_factor": [
+     true,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "pairs": [
+     17,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "f91",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "pass",
+     "two_codes",
+     "f78",
+     "32 characters"
+    ],
+    "net_N": [
+     "pass",
+     "two_codes",
+     "f78",
+     "+3"
+    ],
+    "D_flat": [
+     "pass",
+     "two_codes",
+     "wcheck",
+     ""
+    ],
+    "masses": [
+     "pass",
+     "one_code",
+     "pt",
+     ""
+    ],
+    "yukawa": [
+     "pass",
+     "one_code",
+     "pt",
+     "in sets that violate F"
+    ],
+    "higgs": [
+     "pass",
+     "one_code",
+     "pt",
+     "delayed: mu at 11 or later"
+    ],
+    "joint": [
+     "pass",
+     "one_code",
+     "pt",
+     "without F"
+    ],
+    "F_zero": [
+     "impossible_to_n",
+     "exact",
+     "tb",
+     "n = 7, single-component Higgs pairs; 316 solved vacua always leave a massless pair (b8w)"
+    ],
+    "forces": [
+     "pass",
+     "one_code",
+     "pt",
+     "one loop, set F_masses: eps, m_S and one d; that set lacks Yukawas. Walked vacua miss by 0.9 to 3.1 (b8w)"
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "f91",
+     "colour floor 2.5 TeV, one loop"
+    ],
+    "neutrinos": [
+     "not_found",
+     "one_code",
+     "b8w",
+     "170 eV to 49 GeV"
+    ],
+    "triplet_exchange": [
+     "pass",
+     "one_code",
+     "pt",
+     ""
+    ],
+    "condensate": [
+     "impossible",
+     "one_code",
+     "b8h",
+     "none with the Z3"
+    ]
+   },
+   "strict": {
+    "class": "B",
+    "pass": 8,
+    "bounds": 0,
+    "not_tested": [],
+    "lacks": [
+     "F_zero"
+    ]
+   },
+   "proton_by_size": {
+    "class": "B",
+    "pass": 7,
+    "bounds": 0,
+    "not_tested": [],
+    "lacks": [
+     "F_zero"
+    ]
+   }
+  },
+  {
+   "content": "B8CDD4279DA2",
+   "scenario": "no symmetry, protected H_u",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "wcheck",
+     ""
+    ],
+    "sm_factor": [
+     true,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "pairs": [
+     17,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "f91",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "not_found",
+     "one_code",
+     "zero",
+     "udd and QLd at 0 or 1 vevs in the set found"
+    ],
+    "net_N": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "D_flat": [
+     "pass",
+     "one_code",
+     "zero",
+     "all hidden generators"
+    ],
+    "masses": [
+     "pass",
+     "one_code",
+     "zero",
+     "by selection rules"
+    ],
+    "yukawa": [
+     "pass",
+     "one_code",
+     "zero",
+     ""
+    ],
+    "higgs": [
+     "pass",
+     "one_code",
+     "zero",
+     "protected at every order"
+    ],
+    "joint": [
+     "pass",
+     "one_code",
+     "zero",
+     "32 vevs"
+    ],
+    "F_zero": [
+     "not_found",
+     "one_code",
+     "zero",
+     "6 to 29 F equations with one term, W to degree 6"
+    ],
+    "forces": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "f91",
+     "d, u >= 1e16 GeV, one loop"
+    ],
+    "neutrinos": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "triplet_exchange": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "condensate": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ]
+   },
+   "strict": {
+    "class": "A",
+    "pass": 6,
+    "bounds": 0,
+    "not_tested": [
+     "forces"
+    ],
+    "lacks": [
+     "proton",
+     "F_zero"
+    ]
+   },
+   "proton_by_size": {
+    "class": "A",
+    "pass": 6,
+    "bounds": 0,
+    "not_tested": [
+     "forces"
+    ],
+    "lacks": [
+     "F_zero"
+    ]
+   }
+  },
+  {
+   "content": "9096D4D703C8",
+   "scenario": "triality, net 0",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "wcheck",
+     ""
+    ],
+    "sm_factor": [
+     false,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "pairs": [
+     17,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "f91",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "pass",
+     "one_code",
+     "f91",
+     "exact Z3, D = 0 with hidden generators"
+    ],
+    "net_N": [
+     "pass",
+     "exact",
+     "tb",
+     "0"
+    ],
+    "D_flat": [
+     "pass",
+     "one_code",
+     "tb",
+     "all generators"
+    ],
+    "masses": [
+     "pass",
+     "one_code",
+     "tb",
+     "order 10; impossible to 9"
+    ],
+    "yukawa": [
+     "pass",
+     "one_code",
+     "tb",
+     "tau 5e-7"
+    ],
+    "higgs": [
+     "pass",
+     "one_code",
+     "tb",
+     "delayed: mu at 8 vevs"
+    ],
+    "joint": [
+     "pass",
+     "one_code",
+     "tb",
+     "sets A and B, 33 fields"
+    ],
+    "F_zero": [
+     "bounds",
+     "one_code",
+     "tb",
+     "necessary condition holds for W cut at 8, 9, 10; not solved"
+    ],
+    "forces": [
+     "not_found",
+     "one_code",
+     "ah",
+     "four chosen; set A misses by 3.4"
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "f91",
+     "colour floor 2.5 TeV, one loop"
+    ],
+    "neutrinos": [
+     "not_found",
+     "heuristic",
+     "ah",
+     ""
+    ],
+    "triplet_exchange": [
+     "pass",
+     "one_code",
+     "nu",
+     ""
+    ],
+    "condensate": [
+     "impossible",
+     "one_code",
+     "ah",
+     "none with triality"
+    ]
+   },
+   "strict": {
+    "class": "A",
+    "pass": 7,
+    "bounds": 1,
+    "not_tested": [],
+    "lacks": [
+     "forces"
+    ]
+   },
+   "proton_by_size": {
+    "class": "A",
+    "pass": 6,
+    "bounds": 1,
+    "not_tested": [],
+    "lacks": [
+     "forces"
+    ]
+   }
+  },
+  {
+   "content": "C14C91A0588D",
+   "scenario": "triality",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "wcheck",
+     ""
+    ],
+    "sm_factor": [
+     false,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "pairs": [
+     16,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "f91",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "pass",
+     "one_code",
+     "f91",
+     "exact Z3, D = 0 with hidden generators"
+    ],
+    "net_N": [
+     "pass",
+     "one_code",
+     "f91",
+     "0"
+    ],
+    "D_flat": [
+     "pass",
+     "one_code",
+     "f91",
+     ""
+    ],
+    "masses": [
+     "impossible_to_n",
+     "exact",
+     "tb",
+     "n = 10: H_u 73.2"
+    ],
+    "yukawa": [
+     "bounds",
+     "one_code",
+     "aw",
+     ""
+    ],
+    "higgs": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "joint": [
+     "impossible_to_n",
+     "exact",
+     "tb",
+     "n = 10"
+    ],
+    "F_zero": [
+     "impossible_to_n",
+     "exact",
+     "tb",
+     "n = 10"
+    ],
+    "forces": [
+     "not_found",
+     "one_code",
+     "ah",
+     "five chosen"
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "f91",
+     "colour floor 2.5 TeV, one loop"
+    ],
+    "neutrinos": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "triplet_exchange": [
+     "pass",
+     "one_code",
+     "nu",
+     ""
+    ],
+    "condensate": [
+     "impossible",
+     "one_code",
+     "ah",
+     ""
+    ]
+   },
+   "strict": {
+    "class": "B",
+    "pass": 3,
+    "bounds": 1,
+    "not_tested": [
+     "higgs"
+    ],
+    "lacks": [
+     "masses",
+     "joint",
+     "F_zero",
+     "forces"
+    ]
+   },
+   "proton_by_size": {
+    "class": "B",
+    "pass": 2,
+    "bounds": 1,
+    "not_tested": [
+     "higgs"
+    ],
+    "lacks": [
+     "masses",
+     "joint",
+     "F_zero",
+     "forces"
+    ]
+   }
+  },
+  {
+   "content": "C14C91A0588D",
+   "scenario": "B + L - 2Y",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "wcheck",
+     ""
+    ],
+    "sm_factor": [
+     false,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "pairs": [
+     16,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "f91",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "pass",
+     "one_code",
+     "f91",
+     "exact Z3, D = 0 with hidden generators (29 characters)"
+    ],
+    "net_N": [
+     "pass",
+     "one_code",
+     "f91",
+     "+3"
+    ],
+    "D_flat": [
+     "pass",
+     "one_code",
+     "aw",
+     ""
+    ],
+    "masses": [
+     "bounds",
+     "one_code",
+     "ah",
+     "all pairs by 4 vevs"
+    ],
+    "yukawa": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "higgs": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "joint": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "F_zero": [
+     "not_found",
+     "one_code",
+     "aw",
+     "one vacuum to degree 8 with d and e pairs almost massless"
+    ],
+    "forces": [
+     "not_found",
+     "one_code",
+     "ah",
+     "miss 2.2 with three chosen"
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "f91",
+     "colour floor 2.5 TeV, one loop"
+    ],
+    "neutrinos": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "triplet_exchange": [
+     "pass",
+     "one_code",
+     "nu",
+     ""
+    ],
+    "condensate": [
+     "impossible",
+     "one_code",
+     "ah",
+     ""
+    ]
+   },
+   "strict": {
+    "class": "A",
+    "pass": 3,
+    "bounds": 1,
+    "not_tested": [
+     "yukawa",
+     "higgs",
+     "joint"
+    ],
+    "lacks": [
+     "F_zero",
+     "forces"
+    ]
+   },
+   "proton_by_size": {
+    "class": "A",
+    "pass": 2,
+    "bounds": 1,
+    "not_tested": [
+     "yukawa",
+     "higgs",
+     "joint"
+    ],
+    "lacks": [
+     "F_zero",
+     "forces"
+    ]
+   }
+  },
+  {
+   "content": "C14C91A0588D",
+   "scenario": "no symmetry, protected H_u",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "wcheck",
+     ""
+    ],
+    "sm_factor": [
+     false,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "pairs": [
+     16,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "f91",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "not_found",
+     "one_code",
+     "zero",
+     "udd and QLd at 0 or 1 vevs in the set found"
+    ],
+    "net_N": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "D_flat": [
+     "pass",
+     "one_code",
+     "zero",
+     "all hidden generators"
+    ],
+    "masses": [
+     "pass",
+     "one_code",
+     "zero",
+     "by selection rules"
+    ],
+    "yukawa": [
+     "pass",
+     "one_code",
+     "zero",
+     ""
+    ],
+    "higgs": [
+     "pass",
+     "exact",
+     "zero",
+     "protected at every order"
+    ],
+    "joint": [
+     "pass",
+     "one_code",
+     "zero",
+     "55 vevs"
+    ],
+    "F_zero": [
+     "not_found",
+     "one_code",
+     "zero",
+     "6 to 29 F equations with one term, W to degree 6"
+    ],
+    "forces": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "f91",
+     "d, u >= 1e16 GeV, one loop"
+    ],
+    "neutrinos": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "triplet_exchange": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "condensate": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ]
+   },
+   "strict": {
+    "class": "A",
+    "pass": 6,
+    "bounds": 0,
+    "not_tested": [
+     "forces"
+    ],
+    "lacks": [
+     "proton",
+     "F_zero"
+    ]
+   },
+   "proton_by_size": {
+    "class": "A",
+    "pass": 6,
+    "bounds": 0,
+    "not_tested": [
+     "forces"
+    ],
+    "lacks": [
+     "F_zero"
+    ]
+   }
+  },
+  {
+   "content": "36ABA3070535",
+   "scenario": "triality",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "wcheck",
+     ""
+    ],
+    "sm_factor": [
+     false,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "pairs": [
+     17,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "f91",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "pass",
+     "one_code",
+     "f91",
+     "exact Z3, D = 0 with hidden generators"
+    ],
+    "net_N": [
+     "pass",
+     "one_code",
+     "f91",
+     "0"
+    ],
+    "D_flat": [
+     "pass",
+     "one_code",
+     "f91",
+     ""
+    ],
+    "masses": [
+     "impossible_to_n",
+     "two_codes",
+     "ah",
+     "n = 8: one L with the H_u of the top"
+    ],
+    "yukawa": [
+     "bounds",
+     "one_code",
+     "aw",
+     ""
+    ],
+    "higgs": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "joint": [
+     "impossible_to_n",
+     "two_codes",
+     "ah",
+     "n = 8"
+    ],
+    "F_zero": [
+     "not_found",
+     "one_code",
+     "f91",
+     ""
+    ],
+    "forces": [
+     "not_found",
+     "one_code",
+     "ah",
+     "five chosen"
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "f91",
+     "colour floor 2.5 TeV, one loop"
+    ],
+    "neutrinos": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "triplet_exchange": [
+     "pass",
+     "one_code",
+     "nu",
+     ""
+    ],
+    "condensate": [
+     "impossible",
+     "one_code",
+     "ah",
+     ""
+    ]
+   },
+   "strict": {
+    "class": "B",
+    "pass": 3,
+    "bounds": 1,
+    "not_tested": [
+     "higgs"
+    ],
+    "lacks": [
+     "masses",
+     "joint",
+     "F_zero",
+     "forces"
+    ]
+   },
+   "proton_by_size": {
+    "class": "B",
+    "pass": 2,
+    "bounds": 1,
+    "not_tested": [
+     "higgs"
+    ],
+    "lacks": [
+     "masses",
+     "joint",
+     "F_zero",
+     "forces"
+    ]
+   }
+  },
+  {
+   "content": "551D40AD725A",
+   "scenario": "matter parity",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "wcheck",
+     ""
+    ],
+    "sm_factor": [
+     true,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "pairs": [
+     18,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "f91",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "impossible",
+     "one_code",
+     "f91",
+     "only matter parity: QQQL and uude stay allowed (family-independent W-neutral symmetries of order 2 and 3 scanned)"
+    ],
+    "net_N": [
+     "pass",
+     "one_code",
+     "f91",
+     "0"
+    ],
+    "D_flat": [
+     "pass",
+     "two_codes",
+     "wt",
+     ""
+    ],
+    "masses": [
+     "pass",
+     "one_code",
+     "wt",
+     ""
+    ],
+    "yukawa": [
+     "pass",
+     "two_codes",
+     "wt",
+     "walked point, rank 3"
+    ],
+    "higgs": [
+     "pass",
+     "exact",
+     "wt",
+     "protected at every order (another set)"
+    ],
+    "joint": [
+     "not_found",
+     "one_code",
+     "mu",
+     "protected sets miss up quarks; delayed: mu at 7 at the latest"
+    ],
+    "F_zero": [
+     "not_found",
+     "two_codes",
+     "wt",
+     "solved only to degree 6; top lost at degree 7"
+    ],
+    "forces": [
+     "not_found",
+     "two_codes",
+     "wt",
+     "four chosen (eps, m_S, octet, weak triplet)"
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "f91",
+     "d, u >= 1e16 GeV, one loop"
+    ],
+    "neutrinos": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "triplet_exchange": [
+     "not_found",
+     "one_code",
+     "wt",
+     "about 20/M_s"
+    ],
+    "condensate": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ]
+   },
+   "strict": {
+    "class": "C",
+    "pass": 5,
+    "bounds": 0,
+    "not_tested": [],
+    "lacks": [
+     "proton",
+     "joint",
+     "F_zero",
+     "forces"
+    ]
+   },
+   "proton_by_size": {
+    "class": "A",
+    "pass": 5,
+    "bounds": 0,
+    "not_tested": [],
+    "lacks": [
+     "joint",
+     "F_zero",
+     "forces"
+    ]
+   }
+  },
+  {
+   "content": "B565D9970A05",
+   "scenario": "matter parity",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "wall",
+     ""
+    ],
+    "sm_factor": [
+     false,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "pairs": [
+     15,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "f91",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "impossible",
+     "one_code",
+     "f91",
+     "only matter parity: QQQL and uude stay allowed (family-independent W-neutral symmetries of order 2 and 3 scanned)"
+    ],
+    "net_N": [
+     "pass",
+     "one_code",
+     "f91",
+     "0"
+    ],
+    "D_flat": [
+     "pass",
+     "one_code",
+     "f91",
+     ""
+    ],
+    "masses": [
+     "pass",
+     "one_code",
+     "wt",
+     ""
+    ],
+    "yukawa": [
+     "bounds",
+     "one_code",
+     "f91",
+     "ceiling rank 3"
+    ],
+    "higgs": [
+     "pass",
+     "exact",
+     "wt",
+     "protected at every order"
+    ],
+    "joint": [
+     "not_found",
+     "one_code",
+     "wt",
+     "rank missing"
+    ],
+    "F_zero": [
+     "not_found",
+     "one_code",
+     "f91",
+     "solved to degree 6 with three or more light d"
+    ],
+    "forces": [
+     "not_found",
+     "one_code",
+     "wt",
+     "four chosen"
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "f91",
+     "d, u >= 1e16 GeV, one loop"
+    ],
+    "neutrinos": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "triplet_exchange": [
+     "pass",
+     "one_code",
+     "wt",
+     "absent to 4 vevs in 4 of 5 sets"
+    ],
+    "condensate": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ]
+   },
+   "strict": {
+    "class": "C",
+    "pass": 4,
+    "bounds": 1,
+    "not_tested": [],
+    "lacks": [
+     "proton",
+     "joint",
+     "F_zero",
+     "forces"
+    ]
+   },
+   "proton_by_size": {
+    "class": "A",
+    "pass": 4,
+    "bounds": 1,
+    "not_tested": [],
+    "lacks": [
+     "joint",
+     "F_zero",
+     "forces"
+    ]
+   }
+  },
+  {
+   "content": "BA989B046878",
+   "scenario": "matter parity",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "wall",
+     ""
+    ],
+    "sm_factor": [
+     true,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "pairs": [
+     18,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "f91",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "impossible",
+     "one_code",
+     "f91",
+     "only matter parity: QQQL and uude stay allowed (family-independent W-neutral symmetries of order 2 and 3 scanned)"
+    ],
+    "net_N": [
+     "pass",
+     "one_code",
+     "f91",
+     "0"
+    ],
+    "D_flat": [
+     "pass",
+     "one_code",
+     "f91",
+     ""
+    ],
+    "masses": [
+     "not_found",
+     "one_code",
+     "f91",
+     "Q and (3,2,5/6) pairs massless"
+    ],
+    "yukawa": [
+     "impossible_to_n",
+     "one_code",
+     "f91",
+     "n = 6: up rank 2 at most"
+    ],
+    "higgs": [
+     "pass",
+     "one_code",
+     "f91",
+     "mu absent to 7 vevs"
+    ],
+    "joint": [
+     "impossible_to_n",
+     "one_code",
+     "f91",
+     "n = 6"
+    ],
+    "F_zero": [
+     "bounds",
+     "one_code",
+     "f91",
+     "term by term to degree 6"
+    ],
+    "forces": [
+     "not_found",
+     "one_code",
+     "f91",
+     ""
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "f91",
+     "d, u >= 1e16 GeV, one loop"
+    ],
+    "neutrinos": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "triplet_exchange": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "condensate": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ]
+   },
+   "strict": {
+    "class": "C",
+    "pass": 3,
+    "bounds": 1,
+    "not_tested": [],
+    "lacks": [
+     "proton",
+     "masses",
+     "yukawa",
+     "joint",
+     "forces"
+    ]
+   },
+   "proton_by_size": {
+    "class": "B",
+    "pass": 3,
+    "bounds": 1,
+    "not_tested": [],
+    "lacks": [
+     "masses",
+     "yukawa",
+     "joint",
+     "forces"
+    ]
+   }
+  },
+  {
+   "content": "2AD64AE1B09D",
+   "scenario": "order-3 R symmetry",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "wcheck",
+     ""
+    ],
+    "sm_factor": [
+     false,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "pairs": [
+     14,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "f91",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "bounds",
+     "one_code",
+     "wp",
+     "exact only while the gravitino is massless"
+    ],
+    "net_N": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "D_flat": [
+     "pass",
+     "exact",
+     "wp",
+     "31 vevs"
+    ],
+    "masses": [
+     "pass",
+     "one_code",
+     "wp",
+     "six vevs"
+    ],
+    "yukawa": [
+     "not_found",
+     "one_code",
+     "wp",
+     "(1, 2, 2) protected, (2, 3, 2) delayed"
+    ],
+    "higgs": [
+     "pass",
+     "exact",
+     "wp",
+     "protected at every order"
+    ],
+    "joint": [
+     "not_found",
+     "one_code",
+     "wp",
+     ""
+    ],
+    "F_zero": [
+     "impossible_to_n",
+     "one_code",
+     "wp",
+     "n = 6 together with the protected H_u"
+    ],
+    "forces": [
+     "not_found",
+     "one_code",
+     "wp",
+     "more than four chosen"
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "f91",
+     "d, u >= 1e16 GeV, one loop"
+    ],
+    "neutrinos": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "triplet_exchange": [
+     "pass",
+     "one_code",
+     "wp",
+     ""
+    ],
+    "condensate": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ]
+   },
+   "strict": {
+    "class": "B",
+    "pass": 4,
+    "bounds": 1,
+    "not_tested": [],
+    "lacks": [
+     "yukawa",
+     "joint",
+     "F_zero",
+     "forces"
+    ]
+   },
+   "proton_by_size": {
+    "class": "B",
+    "pass": 4,
+    "bounds": 0,
+    "not_tested": [],
+    "lacks": [
+     "yukawa",
+     "joint",
+     "F_zero",
+     "forces"
+    ]
+   }
+  },
+  {
+   "content": "847A0ABC2637",
+   "scenario": "triality",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "wall",
+     ""
+    ],
+    "sm_factor": [
+     false,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "pairs": [
+     14,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "f91",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "pass",
+     "one_code",
+     "f91",
+     "exact Z3, D = 0 with hidden generators"
+    ],
+    "net_N": [
+     "pass",
+     "one_code",
+     "f91",
+     "0 in some characters"
+    ],
+    "D_flat": [
+     "pass",
+     "two_codes",
+     "lr",
+     "published sets, without triality"
+    ],
+    "masses": [
+     "impossible_to_n",
+     "one_code",
+     "wp",
+     "n = 6: one d with triality"
+    ],
+    "yukawa": [
+     "not_found",
+     "one_code",
+     "lv",
+     "charged leptons massless"
+    ],
+    "higgs": [
+     "pass",
+     "two_codes",
+     "lr",
+     "protected at every order, without triality"
+    ],
+    "joint": [
+     "impossible_to_n",
+     "one_code",
+     "wp",
+     "n = 6"
+    ],
+    "F_zero": [
+     "not_found",
+     "one_code",
+     "lv",
+     ""
+    ],
+    "forces": [
+     "not_found",
+     "two_codes",
+     "lr",
+     "0.5 one loop, 0.9 two loops"
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "f91",
+     "only with a light e-type vector"
+    ],
+    "neutrinos": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "triplet_exchange": [
+     "not_found",
+     "one_code",
+     "lv",
+     "dimension 4 in the published sets"
+    ],
+    "condensate": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ]
+   },
+   "strict": {
+    "class": "B",
+    "pass": 4,
+    "bounds": 0,
+    "not_tested": [],
+    "lacks": [
+     "masses",
+     "yukawa",
+     "joint",
+     "F_zero",
+     "forces"
+    ]
+   },
+   "proton_by_size": {
+    "class": "B",
+    "pass": 3,
+    "bounds": 0,
+    "not_tested": [],
+    "lacks": [
+     "masses",
+     "yukawa",
+     "joint",
+     "F_zero",
+     "forces"
+    ]
+   }
+  },
+  {
+   "content": "0:2:1",
+   "scenario": "late SU(2)_R",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "lr",
+     ""
+    ],
+    "sm_factor": [
+     false,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "pairs": [
+     15,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "f91",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "impossible",
+     "one_code",
+     "f91",
+     "no protective Z3; dimension 4 in the published set"
+    ],
+    "net_N": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "D_flat": [
+     "pass",
+     "two_codes",
+     "lr",
+     ""
+    ],
+    "masses": [
+     "pass",
+     "one_code",
+     "lv",
+     "one d only through v_R"
+    ],
+    "yukawa": [
+     "pass",
+     "one_code",
+     "lv",
+     "(3, 3, 3)"
+    ],
+    "higgs": [
+     "pass",
+     "two_codes",
+     "lr",
+     "protected at every order"
+    ],
+    "joint": [
+     "pass",
+     "one_code",
+     "lv",
+     "with that d at v_R"
+    ],
+    "F_zero": [
+     "not_found",
+     "one_code",
+     "lv",
+     "generic test to degree 7"
+    ],
+    "forces": [
+     "not_found",
+     "two_codes",
+     "lr",
+     "fits only with eps >= 0.3; D = 0 allows 0.09 and then misses by 1.2"
+    ],
+    "forces_free": [
+     "pass",
+     "two_codes",
+     "lr",
+     "with the vector"
+    ],
+    "neutrinos": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "triplet_exchange": [
+     "not_found",
+     "one_code",
+     "lv",
+     ""
+    ],
+    "condensate": [
+     "impossible",
+     "one_code",
+     "dil",
+     "nothing in the 78 fixes the coupling"
+    ]
+   },
+   "strict": {
+    "class": "C",
+    "pass": 6,
+    "bounds": 0,
+    "not_tested": [],
+    "lacks": [
+     "proton",
+     "F_zero",
+     "forces"
+    ]
+   },
+   "proton_by_size": {
+    "class": "A",
+    "pass": 6,
+    "bounds": 0,
+    "not_tested": [],
+    "lacks": [
+     "F_zero",
+     "forces"
+    ]
+   }
+  },
+  {
+   "content": "E62FC0CF2572",
+   "scenario": "B + L - 2Y, net +3",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "wall",
+     ""
+    ],
+    "sm_factor": [
+     false,
+     "one_code",
+     "w2f",
+     ""
+    ],
+    "pairs": [
+     12,
+     "one_code",
+     "w2f",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "w2f",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "pass",
+     "one_code",
+     "w2f",
+     "exact Z3, D = 0 with hidden generators (36 characters)"
+    ],
+    "net_N": [
+     "pass",
+     "one_code",
+     "w2f",
+     "+3"
+    ],
+    "D_flat": [
+     "pass",
+     "two_codes",
+     "lean",
+     "the Z3 survives the breaking of the weak SU(3)"
+    ],
+    "masses": [
+     "pass",
+     "one_code",
+     "w2j",
+     "with the necessary F condition"
+    ],
+    "yukawa": [
+     "bounds",
+     "one_code",
+     "w2c",
+     "rank 3 by 8 vevs"
+    ],
+    "higgs": [
+     "pass",
+     "one_code",
+     "w2j",
+     "delayed: mu absent to 6 vevs"
+    ],
+    "joint": [
+     "impossible_to_n",
+     "one_code",
+     "w2j",
+     "n = 6: up rank 3 needs 7. Orders 7 and 8 not run"
+    ],
+    "F_zero": [
+     "bounds",
+     "one_code",
+     "w2j",
+     "necessary condition, W to degree 6"
+    ],
+    "forces": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "w2f",
+     "colour floor 2.5 TeV, one loop"
+    ],
+    "neutrinos": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "triplet_exchange": [
+     "pass",
+     "one_code",
+     "w2f",
+     "forbidden by the Z3"
+    ],
+    "condensate": [
+     "bounds",
+     "one_code",
+     "lean",
+     "one SU(2), no race"
+    ]
+   },
+   "strict": {
+    "class": "B",
+    "pass": 5,
+    "bounds": 2,
+    "not_tested": [
+     "forces"
+    ],
+    "lacks": [
+     "joint"
+    ]
+   },
+   "proton_by_size": {
+    "class": "B",
+    "pass": 4,
+    "bounds": 2,
+    "not_tested": [
+     "forces"
+    ],
+    "lacks": [
+     "joint"
+    ]
+   }
+  },
+  {
+   "content": "F7127FEAD9A5",
+   "scenario": "B + L - 2Y, net +3",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "wall",
+     ""
+    ],
+    "sm_factor": [
+     false,
+     "one_code",
+     "w2f",
+     ""
+    ],
+    "pairs": [
+     14,
+     "one_code",
+     "w2f",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "w2f",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "pass",
+     "one_code",
+     "w2f",
+     "exact Z3, D = 0 with hidden generators"
+    ],
+    "net_N": [
+     "pass",
+     "one_code",
+     "w2f",
+     "+3 or 21"
+    ],
+    "D_flat": [
+     "pass",
+     "two_codes",
+     "lean",
+     ""
+    ],
+    "masses": [
+     "impossible_to_n",
+     "one_code",
+     "w2c",
+     "n = 8: one e pair"
+    ],
+    "yukawa": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "higgs": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "joint": [
+     "impossible_to_n",
+     "one_code",
+     "w2c",
+     "n = 8"
+    ],
+    "F_zero": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "forces": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "w2f",
+     "colour floor 2.5 TeV, one loop"
+    ],
+    "neutrinos": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "triplet_exchange": [
+     "pass",
+     "one_code",
+     "w2f",
+     ""
+    ],
+    "condensate": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ]
+   },
+   "strict": {
+    "class": "B",
+    "pass": 3,
+    "bounds": 0,
+    "not_tested": [
+     "yukawa",
+     "higgs",
+     "F_zero",
+     "forces"
+    ],
+    "lacks": [
+     "masses",
+     "joint"
+    ]
+   },
+   "proton_by_size": {
+    "class": "B",
+    "pass": 2,
+    "bounds": 0,
+    "not_tested": [
+     "yukawa",
+     "higgs",
+     "F_zero",
+     "forces"
+    ],
+    "lacks": [
+     "masses",
+     "joint"
+    ]
+   }
+  },
+  {
+   "content": "5FFD60EB0115",
+   "scenario": "triality",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "wall",
+     ""
+    ],
+    "sm_factor": [
+     false,
+     "one_code",
+     "w2f",
+     ""
+    ],
+    "pairs": [
+     20,
+     "one_code",
+     "w2f",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "w2f",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "impossible",
+     "exact",
+     "lean",
+     "no character lets every extra e-type vector get a mass"
+    ],
+    "net_N": [
+     "impossible",
+     "one_code",
+     "w2f",
+     "27"
+    ],
+    "D_flat": [
+     "impossible",
+     "exact",
+     "lean",
+     "with the Z3"
+    ],
+    "masses": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "yukawa": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "higgs": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "joint": [
+     "impossible",
+     "exact",
+     "lean",
+     ""
+    ],
+    "F_zero": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "forces": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "w2f",
+     "d, u >= 1e16 GeV, one loop"
+    ],
+    "neutrinos": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "triplet_exchange": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "condensate": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ]
+   },
+   "strict": {
+    "class": "C",
+    "pass": 1,
+    "bounds": 0,
+    "not_tested": [
+     "masses",
+     "yukawa",
+     "higgs",
+     "F_zero",
+     "forces"
+    ],
+    "lacks": [
+     "proton",
+     "D_flat",
+     "joint"
+    ]
+   },
+   "proton_by_size": {
+    "class": "C",
+    "pass": 1,
+    "bounds": 0,
+    "not_tested": [
+     "masses",
+     "yukawa",
+     "higgs",
+     "F_zero",
+     "forces"
+    ],
+    "lacks": [
+     "D_flat",
+     "joint"
+    ]
+   }
+  },
+  {
+   "content": "E7640B694C90",
+   "scenario": "none chosen",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "one_code",
+     "wide2",
+     "second engine running"
+    ],
+    "sm_factor": [
+     true,
+     "one_code",
+     "wide2",
+     ""
+    ],
+    "pairs": [
+     13,
+     "one_code",
+     "wide2",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "wide2",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "net_N": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "D_flat": [
+     "bounds",
+     "one_code",
+     "wide2",
+     "Cartan part only"
+    ],
+    "masses": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "yukawa": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "higgs": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "joint": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "F_zero": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "forces": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "wide2",
+     "force rule only"
+    ],
+    "neutrinos": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "triplet_exchange": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "condensate": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ]
+   },
+   "strict": {
+    "class": "A",
+    "pass": 1,
+    "bounds": 1,
+    "not_tested": [
+     "proton",
+     "masses",
+     "yukawa",
+     "higgs",
+     "joint",
+     "F_zero",
+     "forces"
+    ],
+    "lacks": []
+   },
+   "proton_by_size": {
+    "class": "A",
+    "pass": 1,
+    "bounds": 1,
+    "not_tested": [
+     "masses",
+     "yukawa",
+     "higgs",
+     "joint",
+     "F_zero",
+     "forces"
+    ],
+    "lacks": []
+   }
+  },
+  {
+   "content": "FB6C0481D80E",
+   "scenario": "none chosen",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "one_code",
+     "wide2",
+     "second engine running"
+    ],
+    "sm_factor": [
+     true,
+     "one_code",
+     "wide2",
+     ""
+    ],
+    "pairs": [
+     13,
+     "one_code",
+     "wide2",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "wide2",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "net_N": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "D_flat": [
+     "bounds",
+     "one_code",
+     "wide2",
+     "Cartan part only"
+    ],
+    "masses": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "yukawa": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "higgs": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "joint": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "F_zero": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "forces": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "wide2",
+     "force rule only"
+    ],
+    "neutrinos": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "triplet_exchange": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "condensate": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ]
+   },
+   "strict": {
+    "class": "A",
+    "pass": 1,
+    "bounds": 1,
+    "not_tested": [
+     "proton",
+     "masses",
+     "yukawa",
+     "higgs",
+     "joint",
+     "F_zero",
+     "forces"
+    ],
+    "lacks": []
+   },
+   "proton_by_size": {
+    "class": "A",
+    "pass": 1,
+    "bounds": 1,
+    "not_tested": [
+     "masses",
+     "yukawa",
+     "higgs",
+     "joint",
+     "F_zero",
+     "forces"
+    ],
+    "lacks": []
+   }
+  },
+  {
+   "content": "7F5B675CA9CA",
+   "scenario": "B + L - 2Y, net +3",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "wall",
+     ""
+    ],
+    "sm_factor": [
+     false,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "pairs": [
+     16,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "f91",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "pass",
+     "one_code",
+     "f91",
+     "exact Z3, D = 0 with hidden generators (one character)"
+    ],
+    "net_N": [
+     "pass",
+     "one_code",
+     "f91",
+     "+3"
+    ],
+    "D_flat": [
+     "pass",
+     "one_code",
+     "f91",
+     ""
+    ],
+    "masses": [
+     "pass",
+     "one_code",
+     "wp",
+     "six vevs"
+    ],
+    "yukawa": [
+     "bounds",
+     "one_code",
+     "wp",
+     "(3, 3, 3) with everything on; best set (3, 1, 2)"
+    ],
+    "higgs": [
+     "pass",
+     "one_code",
+     "wp",
+     "delayed: absent to 6 vevs"
+    ],
+    "joint": [
+     "not_found",
+     "one_code",
+     "wp",
+     "best set (3, 1, 2)"
+    ],
+    "F_zero": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "forces": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "f91",
+     "colour floor 2.5 TeV, one loop"
+    ],
+    "neutrinos": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "triplet_exchange": [
+     "pass",
+     "one_code",
+     "wp",
+     ""
+    ],
+    "condensate": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ]
+   },
+   "strict": {
+    "class": "A",
+    "pass": 5,
+    "bounds": 1,
+    "not_tested": [
+     "F_zero",
+     "forces"
+    ],
+    "lacks": [
+     "joint"
+    ]
+   },
+   "proton_by_size": {
+    "class": "A",
+    "pass": 4,
+    "bounds": 1,
+    "not_tested": [
+     "F_zero",
+     "forces"
+    ],
+    "lacks": [
+     "joint"
+    ]
+   }
+  },
+  {
+   "content": "EE9FA312E5A0",
+   "scenario": "B + L - 2Y, net +3",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "wall",
+     ""
+    ],
+    "sm_factor": [
+     false,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "pairs": [
+     17,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "f91",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "bounds",
+     "one_code",
+     "f91",
+     "D = 0 rests on a test that skips vectors with hypercharge (lean)"
+    ],
+    "net_N": [
+     "pass",
+     "one_code",
+     "f91",
+     "+3"
+    ],
+    "D_flat": [
+     "bounds",
+     "one_code",
+     "lean",
+     "hypercharged vectors to be checked"
+    ],
+    "masses": [
+     "impossible_to_n",
+     "one_code",
+     "aw",
+     "n = 8: one L with the H_u of the top"
+    ],
+    "yukawa": [
+     "bounds",
+     "one_code",
+     "aw",
+     ""
+    ],
+    "higgs": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "joint": [
+     "impossible_to_n",
+     "one_code",
+     "aw",
+     "n = 8"
+    ],
+    "F_zero": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "forces": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "f91",
+     "colour floor 2.5 TeV, one loop"
+    ],
+    "neutrinos": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "triplet_exchange": [
+     "pass",
+     "one_code",
+     "nu",
+     ""
+    ],
+    "condensate": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ]
+   },
+   "strict": {
+    "class": "B",
+    "pass": 1,
+    "bounds": 3,
+    "not_tested": [
+     "higgs",
+     "F_zero",
+     "forces"
+    ],
+    "lacks": [
+     "masses",
+     "joint"
+    ]
+   },
+   "proton_by_size": {
+    "class": "B",
+    "pass": 1,
+    "bounds": 2,
+    "not_tested": [
+     "higgs",
+     "F_zero",
+     "forces"
+    ],
+    "lacks": [
+     "masses",
+     "joint"
+    ]
+   }
+  },
+  {
+   "content": "C4FEBEC13A70",
+   "scenario": "B + L - 2Y, net +3",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "wall",
+     ""
+    ],
+    "sm_factor": [
+     false,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "pairs": [
+     18,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "f91",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "pass",
+     "one_code",
+     "f91",
+     "exact Z3, D = 0 with hidden generators"
+    ],
+    "net_N": [
+     "pass",
+     "one_code",
+     "f91",
+     "+3"
+    ],
+    "D_flat": [
+     "pass",
+     "one_code",
+     "f91",
+     ""
+    ],
+    "masses": [
+     "impossible_to_n",
+     "one_code",
+     "aw",
+     "n = 8: d and e"
+    ],
+    "yukawa": [
+     "bounds",
+     "one_code",
+     "aw",
+     ""
+    ],
+    "higgs": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "joint": [
+     "impossible_to_n",
+     "one_code",
+     "aw",
+     "n = 8"
+    ],
+    "F_zero": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "forces": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "f91",
+     "colour floor 2.5 TeV, one loop"
+    ],
+    "neutrinos": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "triplet_exchange": [
+     "pass",
+     "one_code",
+     "nu",
+     ""
+    ],
+    "condensate": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ]
+   },
+   "strict": {
+    "class": "B",
+    "pass": 3,
+    "bounds": 1,
+    "not_tested": [
+     "higgs",
+     "F_zero",
+     "forces"
+    ],
+    "lacks": [
+     "masses",
+     "joint"
+    ]
+   },
+   "proton_by_size": {
+    "class": "B",
+    "pass": 2,
+    "bounds": 1,
+    "not_tested": [
+     "higgs",
+     "F_zero",
+     "forces"
+    ],
+    "lacks": [
+     "masses",
+     "joint"
+    ]
+   }
+  },
+  {
+   "content": "0D0A9B9832EE",
+   "scenario": "matter parity",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "wall",
+     ""
+    ],
+    "sm_factor": [
+     false,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "pairs": [
+     16,
+     "one_code",
+     "f91",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "f91",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "impossible",
+     "one_code",
+     "f91",
+     "only matter parity: QQQL and uude stay allowed (family-independent W-neutral symmetries of order 2 and 3 scanned)"
+    ],
+    "net_N": [
+     "pass",
+     "one_code",
+     "f91",
+     "0"
+    ],
+    "D_flat": [
+     "pass",
+     "one_code",
+     "pc",
+     ""
+    ],
+    "masses": [
+     "pass",
+     "one_code",
+     "pc",
+     ""
+    ],
+    "yukawa": [
+     "pass",
+     "one_code",
+     "pc",
+     "rank 3 within 7 vevs"
+    ],
+    "higgs": [
+     "pass",
+     "one_code",
+     "pc",
+     "delayed: mu absent to 10 vevs"
+    ],
+    "joint": [
+     "pass",
+     "one_code",
+     "pc",
+     ""
+    ],
+    "F_zero": [
+     "bounds",
+     "one_code",
+     "pc",
+     "necessary condition, W to degree 6; not solved"
+    ],
+    "forces": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "f91",
+     "d, u >= 1e16 GeV, one loop"
+    ],
+    "neutrinos": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "triplet_exchange": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "condensate": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ]
+   },
+   "strict": {
+    "class": "C",
+    "pass": 6,
+    "bounds": 1,
+    "not_tested": [
+     "forces"
+    ],
+    "lacks": [
+     "proton"
+    ]
+   },
+   "proton_by_size": {
+    "class": "A",
+    "pass": 6,
+    "bounds": 1,
+    "not_tested": [
+     "forces"
+    ],
+    "lacks": []
+   }
+  },
+  {
+   "content": "0EF54B38C4FD",
+   "scenario": "matter parity",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "wall",
+     ""
+    ],
+    "sm_factor": [
+     false,
+     "one_code",
+     "w2f",
+     ""
+    ],
+    "pairs": [
+     13,
+     "one_code",
+     "w2f",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "w2f",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "impossible",
+     "one_code",
+     "w2f",
+     "only matter parity: QQQL and uude stay allowed (family-independent W-neutral symmetries of order 2 and 3 scanned)"
+    ],
+    "net_N": [
+     "pass",
+     "one_code",
+     "w2f",
+     "0"
+    ],
+    "D_flat": [
+     "pass",
+     "one_code",
+     "w2f",
+     ""
+    ],
+    "masses": [
+     "bounds",
+     "one_code",
+     "w2j",
+     "joint problem feasible"
+    ],
+    "yukawa": [
+     "bounds",
+     "one_code",
+     "w2j",
+     ""
+    ],
+    "higgs": [
+     "bounds",
+     "one_code",
+     "w2j",
+     "mu absent to 6 vevs"
+    ],
+    "joint": [
+     "bounds",
+     "one_code",
+     "w2j",
+     ""
+    ],
+    "F_zero": [
+     "bounds",
+     "one_code",
+     "w2j",
+     "necessary condition, W to degree 6"
+    ],
+    "forces": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "w2f",
+     "d, u >= 1e16 GeV, one loop"
+    ],
+    "neutrinos": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "triplet_exchange": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "condensate": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ]
+   },
+   "strict": {
+    "class": "C",
+    "pass": 2,
+    "bounds": 5,
+    "not_tested": [
+     "forces"
+    ],
+    "lacks": [
+     "proton"
+    ]
+   },
+   "proton_by_size": {
+    "class": "A",
+    "pass": 2,
+    "bounds": 5,
+    "not_tested": [
+     "forces"
+    ],
+    "lacks": []
+   }
+  },
+  {
+   "content": "F73D172E8E3C",
+   "scenario": "matter parity",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "wall",
+     ""
+    ],
+    "sm_factor": [
+     false,
+     "one_code",
+     "w2f",
+     ""
+    ],
+    "pairs": [
+     13,
+     "one_code",
+     "w2f",
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "w2f",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "impossible",
+     "one_code",
+     "w2f",
+     "only matter parity: QQQL and uude stay allowed (family-independent W-neutral symmetries of order 2 and 3 scanned)"
+    ],
+    "net_N": [
+     "pass",
+     "one_code",
+     "w2f",
+     "0"
+    ],
+    "D_flat": [
+     "pass",
+     "one_code",
+     "w2f",
+     ""
+    ],
+    "masses": [
+     "bounds",
+     "one_code",
+     "w2s",
+     "joint problem feasible in most classes"
+    ],
+    "yukawa": [
+     "bounds",
+     "one_code",
+     "w2s",
+     ""
+    ],
+    "higgs": [
+     "bounds",
+     "one_code",
+     "w2s",
+     "mu absent to 6 vevs"
+    ],
+    "joint": [
+     "bounds",
+     "one_code",
+     "w2s",
+     ""
+    ],
+    "F_zero": [
+     "bounds",
+     "one_code",
+     "w2s",
+     "necessary condition, W to degree 6"
+    ],
+    "forces": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "w2f",
+     "d, u >= 1e16 GeV, one loop"
+    ],
+    "neutrinos": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "triplet_exchange": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "condensate": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ]
+   },
+   "strict": {
+    "class": "C",
+    "pass": 2,
+    "bounds": 5,
+    "not_tested": [
+     "forces"
+    ],
+    "lacks": [
+     "proton"
+    ]
+   },
+   "proton_by_size": {
+    "class": "A",
+    "pass": 2,
+    "bounds": 5,
+    "not_tested": [
+     "forces"
+    ],
+    "lacks": []
+   }
+  },
+  {
+   "content": "A6 (1, 2), Z3 x Z6",
+   "scenario": "matter parity",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "one_code",
+     "zs",
+     "with fractional pairs"
+    ],
+    "sm_factor": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "pairs": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "zy",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "impossible",
+     "one_code",
+     "zy",
+     "parity only; QQQL from order 2 or 3"
+    ],
+    "net_N": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "D_flat": [
+     "pass",
+     "one_code",
+     "zy",
+     ""
+    ],
+    "masses": [
+     "pass",
+     "one_code",
+     "zy",
+     "V1, V2 by 11 vevs"
+    ],
+    "yukawa": [
+     "not_found",
+     "one_code",
+     "zy",
+     "y_t 0.002 to 0.012"
+    ],
+    "higgs": [
+     "not_found",
+     "one_code",
+     "zy",
+     "the light H_u is not the one of the top"
+    ],
+    "joint": [
+     "not_found",
+     "one_code",
+     "zy",
+     ""
+    ],
+    "F_zero": [
+     "pass",
+     "one_code",
+     "zy",
+     "F = D = W = 0 to degree 12"
+    ],
+    "forces": [
+     "not_found",
+     "one_code",
+     "zt",
+     "two chosen masses, eps and m_S"
+    ],
+    "forces_free": [
+     "pass",
+     "one_code",
+     "zt",
+     ""
+    ],
+    "neutrinos": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "triplet_exchange": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "condensate": [
+     "impossible",
+     "one_code",
+     "zd",
+     "the hidden SU(2) must break"
+    ]
+   },
+   "strict": {
+    "class": "C",
+    "pass": 4,
+    "bounds": 0,
+    "not_tested": [],
+    "lacks": [
+     "proton",
+     "yukawa",
+     "higgs",
+     "joint",
+     "forces"
+    ]
+   },
+   "proton_by_size": {
+    "class": "A",
+    "pass": 4,
+    "bounds": 0,
+    "not_tested": [],
+    "lacks": [
+     "yukawa",
+     "higgs",
+     "joint",
+     "forces"
+    ]
+   }
+  },
+  {
+   "content": "28:684, det 192",
+   "scenario": "not chosen",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "d28",
+     ""
+    ],
+    "sm_factor": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "pairs": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "d28",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "net_N": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "D_flat": [
+     "pass",
+     "one_code",
+     "d28",
+     ""
+    ],
+    "masses": [
+     "pass",
+     "one_code",
+     "d28",
+     "without the top"
+    ],
+    "yukawa": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "higgs": [
+     "not_found",
+     "one_code",
+     "d28",
+     "with top and masses impossible for a pure H_u; mixtures open"
+    ],
+    "joint": [
+     "not_found",
+     "one_code",
+     "d28",
+     "same"
+    ],
+    "F_zero": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "forces": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "forces_free": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "neutrinos": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "triplet_exchange": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "condensate": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ]
+   },
+   "strict": {
+    "class": "A",
+    "pass": 3,
+    "bounds": 0,
+    "not_tested": [
+     "proton",
+     "yukawa",
+     "F_zero",
+     "forces"
+    ],
+    "lacks": [
+     "higgs",
+     "joint"
+    ]
+   },
+   "proton_by_size": {
+    "class": "A",
+    "pass": 3,
+    "bounds": 0,
+    "not_tested": [
+     "yukawa",
+     "F_zero",
+     "forces"
+    ],
+    "lacks": [
+     "higgs",
+     "joint"
+    ]
+   }
+  },
+  {
+   "content": "content 16 of z6ii-rest",
+   "scenario": "Z2 for the Higgs",
+   "cells": {
+    "spectrum": [
+     "pass",
+     "two_codes",
+     "z6c",
+     ""
+    ],
+    "sm_factor": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "pairs": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "top": [
+     "pass",
+     "one_code",
+     "z6f",
+     "cubic, rank 1"
+    ],
+    "proton": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "net_N": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "D_flat": [
+     "pass",
+     "one_code",
+     "z6f",
+     ""
+    ],
+    "masses": [
+     "pass",
+     "one_code",
+     "z6f",
+     "a hidden SU(2) stays"
+    ],
+    "yukawa": [
+     "not_found",
+     "one_code",
+     "z6f",
+     "two heavy families"
+    ],
+    "higgs": [
+     "pass",
+     "one_code",
+     "z6f",
+     "protected only with that SU(2)"
+    ],
+    "joint": [
+     "not_found",
+     "one_code",
+     "z6f",
+     ""
+    ],
+    "F_zero": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "forces": [
+     "not_found",
+     "one_code",
+     "z6f",
+     "natural miss 6.1 to 8.0"
+    ],
+    "forces_free": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "neutrinos": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "triplet_exchange": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ],
+    "condensate": [
+     "not_tested",
+     null,
+     null,
+     ""
+    ]
+   },
+   "strict": {
+    "class": "A",
+    "pass": 4,
+    "bounds": 0,
+    "not_tested": [
+     "proton",
+     "F_zero"
+    ],
+    "lacks": [
+     "yukawa",
+     "joint",
+     "forces"
+    ]
+   },
+   "proton_by_size": {
+    "class": "A",
+    "pass": 4,
+    "bounds": 0,
+    "not_tested": [
+     "F_zero"
+    ],
+    "lacks": [
+     "yukawa",
+     "joint",
+     "forces"
+    ]
+   }
+  }
+ ]
+}

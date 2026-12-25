@@ -8,7 +8,8 @@ At the end the signs of the hidden doublets are absorbed, so the programs of a2c
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE gens F28.pkl SYM.json GEN.json       (outputs of higher_couplings_run.py fields 28 and a2cubed_28_z4r_symmetry.py)
      ... python FILE rules CACHE9.pkl TABLE.pkl GEN.json RULES.pkl
      ... python FILE run CACHE9.pkl TABLE.pkl RULES.pkl PART1.json DRAWS SECONDS OUT.json [STARTS] [CLIMBS]
-     ... python FILE sets CACHE9.pkl TABLE.pkl RULES.pkl DRAWS SECONDS OUT.json PART1.json [PULL]       (PART1: output `28` of vacua_recheck.py)
+     ... python FILE sets CACHE9.pkl TABLE.pkl RULES.pkl DRAWS SECONDS OUT.json PART1.json [PULL] [DEGREE]
+     ... python FILE summary TABLE.pkl RULES.pkl PART1.json OUT.json P2.json SETS.json PULL.json       (PART1: output `28` of vacua_recheck.py)
 """
 
 import json
@@ -500,7 +501,10 @@ def sets(cache, table, path, draws, seconds, out, old, pull=0, k0=7, most=5):
             if pull:
                 w.J.draw(np.random.default_rng(100))
                 w.m.pull = w.J.pos[six], w.J.c[six], pull, 0.01 / pull
-            x, V = w.restricted(x, int(k0), 400)
+            try:
+                x, V = w.restricted(x, int(k0), 400)
+            except np.linalg.LinAlgError:                                # the least squares ran away
+                V = np.inf
             w.m.pull = None
             rec, y = w.descend(x, int(k0)) if V < 1e-24 else (None, None)
             hits += V < 1e-24
@@ -518,6 +522,56 @@ def sets(cache, table, path, draws, seconds, out, old, pull=0, k0=7, most=5):
         save(out, s, res)
 
 
+def summary(table, path, part1, out, *files):
+    """Counts per draw and degree, and the numbers of points 2 to 12 (12 draws of masses) for the best refined vacua and for the stored best one with the old tables."""
+    rows, res = [], {"counts": {}, "vacua": {}}
+    for f in files:
+        for s, d in json.loads(Path(f).read_text()).items():
+            kind = Path(f).stem
+            lists = list(d["climbs"].values()) if isinstance(d["climbs"], dict) else d["climbs"]
+            w = d.get("walk") or {}
+            rows += [(s, kind, r) for r in [*d.get("best", []), *(r for c in lists for r in c), *w.get("parts", []), *(w[f"back to degree {k}"] for k in (7, 8) if w.get(f"back to degree {k}"))]]
+            if kind == "p2":
+                res["counts"][s + ", starts at degree 7"] = [len(d["starts"]), *(sum(g(r[3]) for r in d["starts"]) for g in GOALS.values())]
+            else:
+                res["counts"][f"{s}, {kind}"] = {k: v for k, v in d.items() if k not in ("best", "climbs")}
+    rows = list({(s, r["degree"], round(float(np.abs(np.array(r["v"])).sum()), 7)): (s, k, r) for s, k, r in reversed(rows)}.values())[::-1]   # the first step of a climb repeats its start
+    print("goals:", list(GOALS))
+    for s in sorted({r[0] for r in rows}):
+        for k in (7, 8, 9):
+            z = [r for a, _, r in rows if a == s and r["degree"] == k]
+            res["counts"][f"{s}, all refined of degree {k}"] = c = [len(z), *(sum(g(r["numbers"]) for r in z) for g in GOALS.values())]
+            print(s, "degree", k, c)
+    J, seeds = Masses(table, path), range(100, 112)
+    small = [r for r in rows if r[2]["largest vev"] <= 0.6]
+    pick = {f"best of degree {k}": min((r for r in small if r[2]["degree"] == k), key=lambda r: score(r[2]["numbers"])) for k in (7, 8, 9)}
+    pick |= {f"best of degree {k} with the H_u of the top": min((r for r in small if r[2]["degree"] == k and r[2]["numbers"]["top weight"] >= 0.9), key=lambda r: score(r[2]["numbers"]), default=None) for k in (7, 8, 9)}
+    for name, r in pick.items():
+        if r:
+            v = np.array([complex(*a) for a in r[2]["v"]])
+            res["vacua"][name] = {"draw": r[0], "found by": r[1], **{a: b for a, b in r[2].items() if a != "numbers"}, "numbers": describe(J, v, seeds), "extra": more(J, v, seeds)}
+    old = jt.Joint(table)
+    for name in ("joint: V24, seed 1, degree 8 (best)", "tuned: V24 13, degree 9"):
+        q = json.loads(Path(part1).read_text())[name]
+        v = np.array([complex(*a) for a in q["v"]])
+        res["vacua"][name] = {"numbers": describe(old, v, seeds), "extra": more(old, v, seeds)}
+    for n, r in res["vacua"].items():
+        print(n, r.get("draw"), r.get("found by"), "moved", r.get("moved from the degree below"), "on", r.get("fields on"), line(r["numbers"]), {a: r["numbers"][a] for a in ("p5", "p6", "points 3-12")}, r["extra"])
+    Path(out).write_text(json.dumps(res, separators=(",", ":"), default=float) + "\n")
+
+
+GOALS = {"d, e, L massive": lambda z: not {"d", "e", "L"} & set(z["massless"]), "sextet massive": lambda z: "sextet" not in z["massless"], "rank 3": lambda z: sum(z["ranks"]) == 9,
+         "H_u of the top": lambda z: z["top weight"] >= 0.9, "forces <= 5": lambda z: z["forces"] <= 5,
+         "all but the forces": lambda z: not set(z["massless"]) - {"W3"} and sum(z["ranks"]) == 9 and z["top weight"] >= 0.9}
+
+
+def more(J, v, seeds):
+    z = [r for _, r in rx.numbers(J, v, seeds)]
+    f = lambda g: float(f"{np.median([g(r) for r in z]):.2g}")  # noqa: E731
+    return {"up": [f(lambda r, i=i: r["yu"][i]) for i in range(3)], "down": [f(lambda r, i=i: r["yd"][i]) for i in range(3)], "lepton": [f(lambda r, i=i: r["ye"][i]) for i in range(3)],
+            "dim 6 passes": float(np.mean([r["p5, p6"][1] <= 0 for r in z])), "sextet, W3": [f(lambda r, i=i: r["six, W3"][i]) for i in range(2)], "forces at m_S": f(lambda r: r["forces at"])}
+
+
 def save(out, s, res):
     p = Path(out)
     d = json.loads(p.read_text()) if p.exists() else {}
@@ -526,4 +580,4 @@ def save(out, s, res):
 
 
 if __name__ == "__main__":
-    {"gens": gens, "rules": rules, "run": run, "sets": sets}[sys.argv[1]](*sys.argv[2:])
+    {"gens": gens, "rules": rules, "run": run, "sets": sets, "summary": summary}[sys.argv[1]](*sys.argv[2:])

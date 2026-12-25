@@ -30,6 +30,7 @@ bt.PARITIES = lambda: json.loads((bt.DATA / "b565_classes.json").read_text())[18
 s.EXACT = "b565_top_rule_quartic.json"
 ck.TOTAL = {k: 10 for k in ck.TOTAL}
 say, MS, VH = bt.say, s.MS, 174.0
+TOP = {"MN": 8, "yn": 9}                                               # total degree of the neutrino tensors: the cut of the first code's table (N N to 6 vevs, L H_u N to 6); all others 10
 DELTA_K = (-4.93337448, -5.09642232, -5.50411946)                      # colour, weak, hypercharge (class_thresholds.py)
 
 
@@ -167,7 +168,7 @@ def terms(cert_path, out):
             assert sum(x[k] for k, _ in zz) % 2 == 0
             st = [i for _, i in zz]
             extra = int(sum(int(c.hq[i]) for i in st)) & bt.MASK
-            for k in range(0 if len(zz) >= 3 else 1, 10 - len(zz) + 1):
+            for k in range(0 if len(zz) >= 3 else 1, TOP.get(name, 10) - len(zz) + 1):
                 p = j.solve(extra, k)
                 if not len(p):
                     continue
@@ -201,24 +202,33 @@ class Rows:
 
     def __init__(self, out, f74):
         self.f = np.array(f74)
-        name, ent, st, pos, flag, deg, self.legs = [], [], [], [], [], [], {}
-        for file in ("tensor_terms.json.gz", "check_terms.json.gz"):
-            with gzip.open(Path(out) / file, "rt", encoding="utf8") as h:
-                tt = json.load(h)
-            self.legs |= tt["legs"]
-            sh = {t: tuple(len(a) for a in tt["legs"][t]) for t in tt["legs"]}
-            for nm, e, k, fl, row in tt["rows"]:
-                en = tuple(int(t) for t in np.unravel_index(e, sh[nm]))
-                name.append(nm)
-                ent.append(en)
-                st.append([*(tt["legs"][nm][a][i][1] for a, i in enumerate(en)), *[-1] * (4 - len(en))])
-                pos.append([*row, *[-1] * (8 - len(row))])
-                flag.append(bool(fl))
-                deg.append(len(en) + k)
-            del tt
-            bt.guard()
-        self.name, self.ent, self.st, self.pos = np.array(name), ent, np.array(st, np.int16), np.array(pos, np.int8)
-        self.flag, self.deg = np.array(flag), np.array(deg)
+        cache = Path(out) / "r2_rows.npz"
+        if not cache.exists():
+            parts, legs = [], {}
+            for file in ("tensor_terms.json.gz", "check_terms.json.gz"):
+                with gzip.open(Path(out) / file, "rt", encoding="utf8") as h:
+                    tt = json.load(h)
+                legs |= tt["legs"]
+                sh = {t: tuple(len(a) for a in tt["legs"][t]) for t in tt["legs"]}
+                n = len(tt["rows"])
+                name, ent, st = np.empty(n, "U6"), np.zeros((n, 4), np.int8), np.full((n, 4), -1, np.int16)
+                pos, flag, deg = np.full((n, 8), -1, np.int8), np.zeros(n, bool), np.zeros(n, np.int8)
+                for a, (nm, e, k, fl, row) in enumerate(tt["rows"]):
+                    en = np.unravel_index(e, sh[nm])
+                    name[a], flag[a], deg[a] = nm, fl, len(en) + k
+                    for b, i in enumerate(en):
+                        ent[a, b], st[a, b] = i, tt["legs"][nm][b][i][1]
+                    pos[a, : len(row)] = row
+                parts.append((name, ent, st, pos, flag, deg))
+                del tt
+                bt.guard()
+            np.savez_compressed(cache, legs=json.dumps(legs), **{k: np.concatenate([p[i] for p in parts]) for i, k in enumerate(("name", "ent", "st", "pos", "flag", "deg"))})
+            del parts
+        d = np.load(cache)
+        self.legs = json.loads(str(d["legs"]))
+        self.name, self.st, self.pos, self.flag, self.deg = d["name"], d["st"], d["pos"], d["flag"], d["deg"].astype(int)
+        nl = {t: len(v) for t, v in self.legs.items()}
+        self.ent = [tuple(int(t) for t in r[: nl[n]]) for r, n in zip(d["ent"], self.name, strict=True)]
 
     def __len__(self):
         return len(self.ent)

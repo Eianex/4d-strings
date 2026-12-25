@@ -3245,3 +3245,72 @@ def test_r7600_r7609_chosen_against_reproduced():
     assert len(_stored("chosen_review_z3xz6")) == 42
     n = _stored("chosen_review_nosusy")
     assert n["starts"] == 8 and n["minima with V > 0"] == 0
+
+
+def _lines(name):
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    return [json.loads(x) for x in (root / name).read_text().splitlines() if x.strip()]
+
+
+def test_r7640_r7649_rule_i_replaced_by_the_exact_projection():
+    """Stored counts of the audit: what the hidden-spin shortcut dropped and wrongly kept."""
+    def total(d, start, nth=0):
+        return [v for k, v in d["totals"].items() if k.startswith(start)][nth]
+    b = _stored("rule_i_audit_b565_class18")
+    assert total(b, "W: MISSING") == 2244
+    assert total(b, "W: kept by the shortcut, outside every invariant") == 1092
+    assert total(b, "tensors: MISSING") + total(b, "tensors: MISSING", 1) == 8106
+    assert total(b, "tensors: kept by the shortcut, outside", 0) + total(b, "tensors: kept by the shortcut, outside", 1) == 803
+    s = _stored("rule_i_audit_551d_character39")
+    assert total(s, "W: MISSING") == 42
+    assert total(s, "tensors: MISSING") + total(s, "tensors: MISSING", 1) == 1624
+    law = _stored("rule_i_audit_551d_law")
+    eleven = [[v for k, v in law[x].items() if k.startswith("fraction with 11")][0]
+              for x in law if x.startswith("moduli")]
+    assert eleven == [0.395, 0.17]
+    assert len(_stored("rule_i_audit_scope")["scripts"]) == 82
+
+
+def test_r7700_r7745_second_code_counts():
+    """W monomials of the two second codes, with and without the shortcut; the 13 checks of 551D."""
+    b = _stored("b565_second_w_counts")
+    assert [b[str(n)]["allowed by G, S, H, P, N"] for n in range(3, 11)] == [21, 62, 10, 248, 732, 2752, 6405, 23382]
+    assert [b[str(n)]["allowed and not flagged"] for n in range(3, 11)] == [21, 62, 10, 236, 706, 2584, 5479, 17725]
+    s = _stored("s551d_second_w_counts")
+    assert [s[str(n)]["allowed by G, S, H, P, N"] for n in range(3, 11)] == [16, 13, 10, 51, 108, 270, 617, 2823]
+    assert [s[str(n)]["allowed and not flagged"] for n in range(3, 11)] == [16, 13, 10, 51, 107, 263, 606, 2746]
+    laws = [x["summary"] for x in _stored("s551d_second_check_count")["laws"].values()]
+    assert [x["nine or more of the ten"] for x in laws] == [0.335, 0.195]
+    assert all(x["pass by item"]["13"] == 0.0 and x["pass by item"]["4-5"] == 1.0 for x in laws)
+    assert all(x["items 3 to 13 passed together: histogram (0 to 10)"][10] == 0 for x in laws)
+
+
+def test_r7610_r7629_first_code_551d_and_exact_coefficients():
+    """Best degree-7 point of 551D40AD725A in the first code; class-18 table without rule I."""
+    c = _stored("chosen_551d_count_best")
+    assert c["degree"] == 7 and c["fields on"] == 38 and c["V"] < 1e-60
+    hist = c["items 3 to 13 passed together: histogram"]
+    assert hist[9] == 79 and hist[10] == 0 and c["pass by item"]["13 neutrinos"] == 0.0
+    t = _stored("exact_higher_table_complete")
+    assert [n for _, n in t["W rows by degree"]][-2:] == [6405, 23382]
+    assert sum(n for _, n in t["new W rows by degree"]) == 12 + 26 + 168 + 926 + 5657
+    grid = _stored("exact_higher_structure")["grid"]["sets"]
+    assert sum(x.get("on the grid", 0) for x in grid.values()) == 1126
+    assert all(x.get("off the grid", 0) == 0 for x in grid.values())
+
+
+def test_r7480_r7495_r7590_r7599_r7720_r7722_stored_scans():
+    """The Z4 R sweep of 48 contents, the degree-9 count of F73D172E8E3C and the zero rules."""
+    rows = _lines("z4r_rest.jsonl")
+    assert len(rows) == 48
+    assert sum(str(x.get("verdict", "")).startswith("not conservable") for x in rows) == 18
+    f = _lines("allorders_scan_f73d_point.jsonl")
+    nine = [x for x in f if x.get("degree of W") == 9 and len(x.get("set", [])) == 30]
+    assert nine and nine[0]["terms with every field on"] == 0
+    assert nine[0]["F count (terms on with a common weight, lone equations, equations too many, "
+                   "rank of the terms on, equations of fields off)"][2] == 1
+    z = _stored("b565_descent_zeros")
+    zero_w = sum(x[4] for x in z["counts (W or tensors, degree, twist fields, result)"]
+                 if x[0] == "W" and x[3] == "zero")
+    assert zero_w == 830 and z["largest degree reached"] == 8

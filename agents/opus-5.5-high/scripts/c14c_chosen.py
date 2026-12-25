@@ -472,6 +472,59 @@ def greedy(path, points, tag, out, k, tries=60, seconds=600, bare=""):
     cd.greedy(path, out, r["seed"], tries, "", k, seconds, bare)
 
 
+def keep(path, points, tag, out, k, fields, tries=200, seconds=600):
+    """Supports without one-term equations that keep FIELDS on (names joined by ";", e.g. "(75, 2);(34, 0)"), around the zero with TAG and with its draw; solved and certified.
+    The fields are put on with vevs between 0.03 and 0.2; in half of the tries other fields that are off are put on too."""
+    k = int(k)
+    patch(k)
+    r, v0 = LOAD(points, tag)
+    d, m, p = setup(path, r["seed"], r["high"], k)
+    names = [str(a) for a in d["keys"]]
+    kept = [names.index(a.strip()) for a in fields.split(";")]
+    so.lm(m, v0, k, steps=0)
+    x = np.asarray(m.x)
+    x = x[x.sum(1) <= k]
+    rng, t0, seen, stat = np.random.default_rng(7000 + k), time.time(), set(), Counter()
+    with open(out, "a", encoding="utf8") as h:
+        for n in range(int(tries)):
+            if time.time() - t0 > float(seconds):
+                break
+            v = v0.copy()
+            v[kept] = 10 ** rng.uniform(-1.5, -0.7, len(kept)) * np.exp(2j * np.pi * rng.random(len(kept)))
+            off = np.flatnonzero(v == 0)
+            if n % 2 and len(off):
+                pick = rng.choice(off, rng.integers(1, len(off) + 1), replace=False)
+                v[pick] = 10 ** rng.uniform(-3, -1, len(pick)) * np.exp(2j * np.pi * rng.random(len(pick)))
+            on = cd.prune(x, v, rng, keep=tuple(kept))
+            if on is None:
+                stat["no support"] += 1
+                continue
+            if on.tobytes() in seen:
+                stat["seen"] += 1
+                continue
+            seen.add(on.tobytes())
+            ids = np.flatnonzero(on)
+            y = aw.bw.flat_point(m.Q[ids], m.xi, np.maximum(np.abs(v[ids]) ** 2, 1e-5) * np.exp(0.3 * rng.normal(size=len(ids))))
+            if y is None or y.max() > 0.3:
+                stat["not D-flat"] += 1
+                continue
+            w = np.zeros(m.n, complex)
+            w[ids] = np.sqrt(y) * np.exp(1j * np.angle(v[ids]))
+            z, e, big_v = cd.settle(m, w, k)
+            name = f"keep {fields} degree {k} try {n} from {r['tag'][-45:]}"
+            if not (e < 1e-9 and np.abs(z).max() < 0.6):
+                stat["no zero"] += 1
+                print(name, f"on {len(ids)} least squares V {big_v:.1e} largest vev {np.abs(z).max():.2f}: no zero", flush=True)
+                continue
+            rec = finish(d, m, p, z, k, name, h, {"seed": r["seed"], "high": r["high"], "from": r["tag"], "fields on at the start of the solver": len(ids), "kept": fields})
+            stat["certified" if rec["solved"] else "zero in double only"] += 1
+            if not rec["solved"]:
+                continue
+            y = np.array([complex(*a) for a in rec["v"]])
+            print("    kept fields still on:", [names[i] for i in kept if y[i] != 0], "| off:", [names[i] for i in np.flatnonzero(y == 0)], flush=True)
+    print(json.dumps(stat), round(time.time() - t0), "s", flush=True)
+
+
 def supports(path, points, tag, out, k, tries=600, top=30, mode="strict"):
     """Random supports ranked by the masses at a D-flat point, the best solved and certified (chosen_551d_descent.supports), around the zero with TAG."""
     r = LOAD(points, tag)[0]
@@ -733,4 +786,4 @@ def check(file, point=""):
 
 
 if __name__ == "__main__":
-    {"complete": complete, "exact": exact, "zeros": zeros, "apply": apply, "control": control, "old": old, "base": base, "hidden": hidden, "nu": nu, "climb": climb, "greedy": greedy, "supports": supports, "table": table, "descend": descend, "count": count, "store": store, "check": check}[sys.argv[1]](*sys.argv[2:])
+    {"complete": complete, "exact": exact, "zeros": zeros, "apply": apply, "control": control, "old": old, "base": base, "hidden": hidden, "nu": nu, "climb": climb, "greedy": greedy, "keep": keep, "supports": supports, "table": table, "descend": descend, "count": count, "store": store, "check": check}[sys.argv[1]](*sys.argv[2:])

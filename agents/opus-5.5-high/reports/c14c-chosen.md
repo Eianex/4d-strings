@@ -1,6 +1,146 @@
 # C14C91A0588D con B + L − 2Y: números elegidos contra cantidades medidas
 
-Tarea `c14c-chosen`, `opus-5.5-high` (Fable 5.2), 25 de diciembre de 2026. IDs propuestos R7630 a R7639 (solo propuestas). Un solo código. (Informe pendiente: esta versión solo contiene los criterios, subidos antes de calcular.)
+Tarea `c14c-chosen`, `opus-5.5-high` (Fable 5.2), 25 de diciembre de 2026. IDs propuestos R7630 a R7639 (solo propuestas). Un solo código. Los criterios, subidos antes de calcular (commit a2c5e73b), van al final sin cambios.
+
+## Resultado, en corto
+
+**Veredicto: abierto.** El contenido tiene vacíos certificados con el W exacto (cúbicos y cuárticos exactos, regla de ceros, sin la regla I) a grado 7, 8, 9 y 10, varios con los 18 generadores ocultos rotos. Pero **la entrada «8 de 13» del ranking no se sostiene**: se apoyaba en términos de masa por encima del orden consistente y en coeficientes bajos sorteados. A orden consistente, en los 104 ceros certificados (18 de grado 7, 86 de grado 8 a 10) quedan **al menos cinco pares extra sin masa**. Mejor punto de grado 10: **7 de 13 con 3 números elegidos** (los comunes), en el 100 % de 100 sorteos; con cinco masas de pares puestas a mano, **8 de 13 con 8 elegidos**. Ningún fallo es experimental ni matemático demostrado: todos son «del punto, no resuelto» (dependen del soporte que F = 0 deja encendido). No se encontró un vacío con todos los pares masivos; no se demostró que no exista.
+
+Lo que falla primero, dicho antes que lo demás:
+
+1. **Las masas de los vacíos de grado 7 (R7222, R7532) dependían de términos más allá del orden consistente.** Con W de grado 7 las masas se leen con ≤ 5 vevs. Así leídas, en los 18 ceros exactos de grado 7 hay 5 a 8 pares sin masa, μ = 0 y neutrinos de Dirac de 10⁸–10⁹ eV. Con todos los términos de la tabla (hasta 8 vevs) todos los pares tienen masa, que es lo que se había informado.
+2. **Los dos vacíos guardados de la clase «154» (semillas 12 y 14) no se reprodujeron** como ceros por mi vía (V = 5·10⁻²¹ y 6·10⁻¹³ tras Newton en 113 bits). Los tres de la clase «177» sí. La clase 154 no se siguió.
+3. **Mi comprobador viejo dice NO** sobre todos los certificados nuevos: `b565_degree9_check.py check` pasa Q y ξ a doble precisión y el D relativo queda en 3·10⁻¹⁷, por encima de nada físico pero muy por encima del residuo real. `c14c_chosen.py check` (mpmath, lee todos los dígitos) dice SÍ en los 15 puntos guardados (D relativo ≤ 5·10⁻²⁷). No son dos comprobaciones independientes: es el mismo autor.
+4. **μ ≈ 10⁻⁹ GeV** en el mejor punto: pasa el umbral escrito (μ ≤ m_S) pero es incompatible con un higgsino cargado no visto (cota de LEP ~100 GeV, de memoria, sin referencia abierta). Debe leerse como fallo aunque la tabla lo cuente como pasado.
+
+## 1. Coeficientes exactos, W → −W, regla de ceros
+
+- **Cúbicos y cuárticos** (`c14c_chosen_couplings.py quartic`, `data/c14c_chosen_quartic.json`): 174 cúbicos y 448 cuárticos entre los campos del contenido, 430 no nulos, ninguno con oscilador, ninguno sin valor. Controles: dispersión 1,6·10⁻⁸ (0 o 2 campos de torsión) y 7,4·10⁻⁸ (4), cruce 7,8·10⁻⁷, identidad gauge 1,4·10⁻¹⁶ (432 ecuaciones cúbicas) y 4,4·10⁻¹⁶ (1440 cuárticas); con un signo cambiado sube a 1,58–5,02. *Estado: numerical.*
+- **En W de la clase 177**: los 9 cúbicos y 13 cuárticos son exactos, ninguno nulo; invariancia bajo las raíces ocultas que actúan: 0,0. *numerical.*
+- **W → −W en la red** (`su3_551d_symmetry.py`, caso 13, 168 modelos; `data/c14c_chosen_symmetry.json`): ningún elemento con determinante −1 para C14C91A0588D. **No hay simetría W → −W.** *numerical.*
+- **Regla de ceros** (`c14c_chosen.py zeros`, 1200 s): ceros de W por grado: 30 de 40 (grado 6), 66 de 80 (grado 7; 67 de 81 en la tabla completa), 0 de 134 (grado 8), 51 (grado 9), 11 (grado 10). W que queda, grados 3 a 10: 9, 13, 22, 10, 14, 134, 217, 1226 monomios con coeficiente; invariantes ocultos 5, 5, 10, 7, 7, 39, 76, 307. Control sobre los cuárticos exactos: la regla de imágenes no da ningún cero falso, pero encuentra 0 de los 12 ceros exactos con dos campos de torsión: es una cota inferior de ceros. *numerical; la regla es de un solo código.*
+
+## 2. La regla I (corrección del coordinador)
+
+Se quitó la regla I y los invariantes ocultos se construyen de verdad (`c14c_chosen.py complete`: tabla sin la regla I, proyección sobre los invariantes de las raíces que actúan).
+
+- **Control, B565D9970A05 clase 18** (`c14c_chosen_control.py`): monomios de W con la regla I, grados 3 a 8: 21, 62, 10, 236, 706, 2584; sin ella: 21, 62, 10, 248, 732, 2752, **los mismos números del segundo código**. Un invariante más en cada uno de los grados 6, 7 y 8 (24→25, 43→44, 166→167; mis números absolutos son antes de la regla de ceros, los suyos después). Los seis monomios nuevos de grado 6 llevan la marca «I» de la regla vieja y forman un solo invariante con coeficientes ±1/√6. *numerical, coincide con el segundo código.*
+- **C14C91A0588D clase 177, lo que perdían las tablas viejas**: en W, 4 monomios (1 de grado 7, 1 de grado 9, 2 de grado 10). El de grado 7 es cero por la regla de ceros y los otros tres no entran en ningún invariante: **W es el mismo**, con los mismos monomios con coeficiente y el mismo número de invariantes por grado (`data/c14c_chosen_complete_w.json`). En los tensores de masa y Yukawa sí faltaban filas: MQ 2, Md 13, Me 23, ML 20, yu 15, yd 18, ye 27, MN 852, yn 523 (1493 en total, 124 con patas ocultas neutras). *numerical.*
+- **Vacíos de grado 7 llevados al W completo**: el sorteo 1 de la tabla vieja y de la completa coincide hasta grado 7, y los ceros se certificaron otra vez sobre la tabla completa con el mismo resultado. Todo lo de grado 8 a 10 de este informe está hecho con la tabla completa. *numerical.*
+- **Cuasi-homogeneidad de W, reglas completas** (rangos exactos con sympy): vale hasta **grado 9** (rangos 14, 22, 24, 29, 30, 31 para grados ≤ 4 … ≤ 9, igual con y sin la columna de unos), tanto para los monomios con coeficiente como para todos los permitidos. **Falla a grado 10** (31 contra 32). Es más fuerte que «hasta grado 8»: W = 0 sobre F = 0 hasta grado 9, no a grado 10. *symbolic.*
+
+## 3. Vacíos certificados
+
+Criterio: V < 10⁻⁵⁰ en 113 bits y cada ecuación F y D por debajo de 10⁻⁹ relativo, D con todos los generadores ocultos y cargas enteras exactas.
+
+| Qué | Puntos certificados | V | Campos encendidos | Generadores rotos |
+|---|---|---|---|---|
+| Grado 7, W todo sorteado (los guardados, clase 177) | 3 de 3 | 3·10⁻⁶⁰ a 1·10⁻⁶³ | 36, 38, 29 | 17 de 18 |
+| Grado 7, W exacto, sorteo 1 | 18 de 18 arranques | 10⁻⁵⁹ a 10⁻⁷⁰ | 33 a 39 | 17 de 18; dos con 18 de 18 |
+| Grado 8, W exacto | 15 (sorteo 1) + los de tres sorteos altos | hasta 4·10⁻⁶⁴ | hasta 38 | hasta 17 de 18 |
+| Grado 9 | 9 (sorteo 1) + sorteos 1001 y 1002 | hasta 5·10⁻⁶⁴ | hasta 38 | |
+| Grado 10 | 9 (sorteo 1) + 28 por subida + tres sorteos altos | hasta 6·10⁻⁷⁰ | 36 | 18 de 18 |
+
+- Los puntos de grado 7 **no continúan sobre su propio soporte** a grado 8 (queda una ecuación de un solo término, V = 10⁻¹¹ en el punto). Los ceros de grado 8 a 10 salen de soportes podados (`greedy`) y de subidas (`climb`).
+- Mejor punto de grado 10 (sorteo alto 1001, «climb degree 10 try 0 from seed 11, degree 7] start 4»): V = 6·10⁻⁷⁰, F relativo 1,5·10⁻³⁴, D relativo 2,5·10⁻³⁴, 36 campos, 18 de 18 generadores, mayor vev 0,271, menor 2,2·10⁻⁸.
+- Guardados con nombres de campo en `data/c14c_chosen_cert_degree{7_random_seed11,7_random_seed13,7_random_seed15,7_exact,8,9,10_seed1,10_high1001,10_descent_high1001}.json.gz` (15 puntos); `c14c_chosen.py check` dice SÍ en todos.
+- En **todos** los ceros de grado 8 a 10 están apagados (1,0), (3,0), (20,2), y (75,2) en más del 90 %. Con valores genéricos y solo esos apagados ningún par queda sin masa a orden 10: los pares sin masa vienen de los demás campos que F = 0 apaga en cada cero (36 de 46 encendidos). Los soportes con 0 pares sin masa en un punto D-plano existen (42 de 69 a grado 8, 105 de 110 a grado 10), pero al resolver F pierden campos (39 → 16–30) y dejan 10 a 16 pares sin masa. *numerical; «no encontrado», no «imposible».*
+
+## 4. El generador oculto sin romper
+
+En 17 de los 18 ceros de grado 7 (y en los tres guardados) queda un generador sin romper; es el mismo en todos.
+
+- **Qué es**: G = (una dirección U(1) del Cartan oculto) + 1,5 · T₃ de la SU(2) oculta. Un estado de peso SU(2) m y carga q bajo la U(1) tiene carga q + 1,5 m. Es ortogonal a la hipercarga, el término de Fayet-Iliopoulos a lo largo de él es 0 y la traza de q es 0. Grupo oculto: SU(3) × SU(3) × SU(2). *numerical (espacio nulo complejo de la matriz de generadores sobre el punto).*
+- **Quién lleva su carga** (q normalizado al mayor = 1): todos los dobletes de quarks +0,1, todos los u +0,1, los d entre −0,8 y +0,2, los L entre −0,8 y +0,2, los Higgs −0,2 y +0,3, los e entre −0,4 y +0,6. **La materia ordinaria lleva carga.** Tr(Y q) = 2,2 con Tr Y² = 34,67 y Tr q² = 51,88.
+- **¿Excluido?** En esos puntos sí: un vector sin masa acoplado a quarks y leptones con acoplo de tamaño gauge es una fuerza de largo alcance nueva (excluida por las búsquedas de quinta fuerza; cota de memoria, sin referencia abierta). 
+- **¿Se puede romper?** Sí, y se hizo: los campos encendidos son neutros bajo G (los dobletes encendidos (4,4/5), (81,0/1), (91,0/1) están alineados); el doblete (42,0),(42,1), con q = 0,75, está apagado. Encenderlo rompe G. Hay puntos certificados con 18 de 18 generadores rotos a grado 7 (dos), 8, 9 y 10. **Es un fallo del punto, curable, no del contenido.** En los puntos con 14 de 18 quedan además dos U(1) de Cartan puras.
+
+## 5. Las 13 cosas medidas
+
+Mejor punto de grado 10 (18 de 18), 100 sorteos de los coeficientes no exactos, masas a orden consistente (≤ 8 vevs, Yukawas ≤ 7). `data/c14c_chosen_count_degree10.json`.
+
+| Cosa | Resultado | Pasa | Naturaleza del fallo |
+|---|---|---|---|
+| 1 grupo, tres familias, sin vector ligero acoplado | 18 de 18 rotos | sí | |
+| 2 cargas enteras | | sí | |
+| 3 un par de Higgs, μ ≤ m_S | μ ≈ 1,4·10⁻⁹ GeV | sí (umbral escrito; ver aviso 4 de arriba) | |
+| 4–5 fuerzas | fallo 16,4 (16,2–16,8) en 1/α | no | del punto (pares sin masa) |
+| 6 protón, dimensión 5 | Z₃ exacta en el punto | sí | |
+| 7 protón, dimensión 6 y 4 | Z₃ exacta | sí | |
+| 8 pares extra con masa | sin masa: 1 d, 3 e, 1 L; otro e a 10⁷ GeV | no | del punto, no resuelto |
+| 9 top | y_t = 0,794, peso 1,00 | sí | |
+| 10 up y charm | charm/top 0,49, up/top 10⁻¹² | no | del punto |
+| 11 bottom/top | 0,49 | sí | |
+| 12 tau/bottom | 5·10⁻⁵ | no | del punto y del sorteo |
+| 13 neutrinos | Dirac 7·10³ eV; 3 pares N extra sin masa | no | del punto, no resuelto |
+
+**7 de 13 en el 100 % de los sorteos, con 3 números elegidos.** El punto de grado 7 con 18 de 18 (orden consistente 7; `c14c_chosen_count_degree7.json`) da también 7 de 13: pasa tau/bottom (1,41) y falla bottom/top (1,35), con 2 d y 3 e sin masa y Dirac de 2,6·10⁹ eV.
+
+**Fuerzas con masas elegidas** (`data/c14c_chosen_forces_five_masses.json`). Lectura libre: con 1, 2, 3, 4 masas el fallo baja a unos 13, 9, 4,7 y 1,4; con **cinco** (cuatro pares e, tres de ellos los que el punto deja sin masa, puestos a ~10¹⁷·⁹ GeV, y un par d bajado de 10¹⁵·⁷ a ~10⁸·⁵ GeV; m_S = 1,6·10⁴ GeV) **pasa en los 100 sorteos** (fallo 0,04 / 0,20 / 0,36 en los percentiles 5 / 50 / 95). Eso da **8 de 13 con 8 elegidos**. Avisos: tres de esas masas se ponen donde el vacío calcula cero, sin que ningún vev del punto las dé; 10¹⁷·⁹ GeV es del tamaño de la mayor masa calculada (10¹⁷·⁶); y el par d y el par L sin masa siguen fallando la cosa 8. Lectura estricta (hasta diez veces la calculada): 16,1–16,4 con tres masas; no pasa. (La búsqueda de masas usa una rejilla más gruesa de m_S: ahí el fallo sin masas elegidas es 17,4–17,8 en vez de 16,4.) *numerical.*
+
+**Descenso conjunto** (dos arranques, 420 s cada uno, grado 10, 6 sorteos): coste 138,0 → 133,2 (102 pasos) y 148,9 → 142,0 (70 pasos), cortados por tiempo; finales certificados (V = 2·10⁻⁶⁴). Los pares sin masa no cambian (5 y 6): el descenso se mueve por el conjunto plano con el soporte fijo y no puede darles masa. Mejora lo demás poco (up/top hasta 9·10⁻⁷ en uno, tau/bottom 1,41 en el otro). M no sube; las direcciones planas no se cuentan en N.
+
+## 6. Neutrinos
+
+- **Con la Z₃ exacta**: solo Dirac. El acoplo L H_u N existe sin vevs (1 término exacto) y con 1 vev (2). En los puntos la masa de Dirac aparece desde orden 4: 10⁹ eV en el punto de grado 7, 7·10³ a 3·10⁸ eV en los de grado 10. Mejor valor visto: 4 eV para el más ligero en un final de descenso, con los otros dos a 3·10⁸ eV. **No se encontró** un punto con y ≤ 2,9·10⁻¹². El término cúbico es de rango 1 y tres N ligeros pueden evitarlo, así que no hay argumento exacto de fallo: **del punto, no resuelto**, no experimental. Quedan además 3 pares N extra sin masa (8 direcciones N ligeras). *numerical.*
+- **Rompiendo la Z₃ con un vev elegido** (cuenta de cargas *symbolic*, el resto *heuristic*). Cargas mod 3: Q 0, u +1, d −1, L −1, e 0, H_u −1, H_d +1, N −1. Prohibidos con la Z₃ exacta: N N, u d d, Q L d, L L e, L H_u, Q Q Q L, u u d e, L L H_u H_u. Un vev ε de un campo de tipo N abre N N (ε, por los 8 cúbicos N N N permitidos), Q L d y L H_u (ε), u d d (ε²), Q Q Q L, u u d e y Weinberg (ε²). Con y = 10⁻⁵–10⁻⁴ el balancín pide M_N = y²(174 GeV)²/m_ν ≈ 6·10⁴–6·10⁶ GeV, es decir ε ~ 10⁻¹³–10⁻¹¹ en unidades de cuerda. Entonces λ′·λ″ ~ ε³ ≤ 10⁻³³ y la dimensión 5 ~ ε² ≤ 10⁻²²: protón seguro por muchos órdenes. El bilineal L H_u ~ ε pide μ alto. **No se resolvió ningún vacío con ese vev**; contaría 1 elegido más y exige antes y ~ 10⁻⁵, que tampoco se tiene (en el mejor punto y ~ 4·10⁻⁸ con N extra sin masa).
+
+## 7. Cuenta final y tabla
+
+| Contenido | Punto | N elegidos | M reproducidas | Qué falla y de qué tipo |
+|---|---|---|---|---|
+| **C14C91A0588D** (B + L − 2Y), clase 177 | certificado a grado 10, 18 de 18 | 3 | **7 de 13** (100 % de los sorteos) | fuerzas, pares, up, tau/bottom, neutrinos: del punto, no resuelto; μ diminuto |
+| mismo, cinco masas elegidas | mismo | 8 | **8 de 13** (100 %) | lo mismo menos fuerzas |
+| 551D40AD725A, carácter 39 (copiado de `551d-chosen`) | certificado a grado 7; no sobrevive a grado 8 | 6 (28 con 22 direcciones planas) | 11 de 13 en el 39,5 % de 200 sorteos (10 de mediana) | neutrinos (Dirac 310 eV); sin W → −W |
+| B565D9970A05 clase 18 (copiado de `b565-descent`, `chosen-review`) | certificado a grado 10 | 40 (42 con octete y W₃) | 6 de 12 en todos los sorteos, 7 en la mitad (6–8 con 42) | segundo código: 5 de 12 con la regla corregida, y sus puntos son ceros de un W incompleto |
+
+Los números de las dos últimas filas no se recalcularon. C14C91A0588D es el único de los tres con el W completo (sin regla I) certificado a grado 10 y con masas a orden consistente; por eso su cuenta baja de 8 a 7 con 3 elegidos.
+
+## Qué está calculado y qué supuesto
+
+- *Calculado (numerical)*: coeficientes exactos y sus controles; regla de ceros; tabla sin regla I y control B565; ceros certificados y sus certificados; generador sin romper y cargas; cuentas de 100 sorteos; fuerzas con masas elegidas; dos descensos.
+- *Calculado (symbolic)*: cuasi-homogeneidad hasta grado 9; cargas Z₃ de los operadores.
+- *Heurístico*: la cura de los neutrinos por rotura de la Z₃; que el vector sin romper esté excluido (cota de memoria).
+- *Supuesto*: coeficientes de grado ≥ 5 sorteados; Kähler canónico; supersimetría rota a mano con m_S; umbrales de cuerda heredados.
+
+## Desviaciones de los criterios
+
+- Clase 154: no reproducida, no seguida. Solo la clase 177.
+- Continuación: un sorteo base (semilla 1) más tres sorteos altos por `climb` con 60 intentos, no seis arranques por sorteo y grado.
+- Dos descensos de 7 minutos, cortados por tiempo; ninguno con masas elegidas en el coste.
+- Masas elegidas: búsqueda completa hasta 3; de 4 a 7 por la lista reducida de `chosen_review_forces.subsets` en dos sorteos, y la de cinco repetida en 100.
+- Regla de ceros: no completada para los tensores de grado 9–10 ni para los monomios nuevos de grado 9–10 de la tabla completa (segunda pasada de 150 s).
+- `b565_degree9_check.py check` dice NO (doble precisión en D); vale `c14c_chosen.py check`.
+- Cosa 3: se mantuvo el umbral escrito aunque μ ~ 10⁻⁹ GeV no es aceptable.
+
+## Límites
+
+- Un código, un autor; el comprobador es del mismo autor.
+- W se hace invariante solo bajo las 2 raíces ocultas (de 7) que actúan dentro de los 46 campos invariantes; las raíces con carga Z₃ relacionan coeficientes de W y no se imponen. En las filas de tensores con patas ocultas cargadas (todo ye e yn, casi todo Me) no se impone invariancia oculta y, quitada la regla I, sus rangos son cotas superiores.
+- Los ceros de regla son cota inferior; los coeficientes de grado ≥ 5 son sorteos.
+- 104 ceros no agotan los soportes: «al menos cinco pares sin masa» es lo visto, no un teorema.
+- Una torsión; cuatro horas.
+
+## Títulos propuestos para el registro (solo propuestas)
+
+- R7630 — C14C91A0588D: exact cubic and quartic couplings (174 and 448), gauge identity to 4e-16, no W → −W symmetry on the lattice (numerical).
+- R7631 — C14C91A0588D class 177: zero rule on W to degree 10; W left has 9, 13, 22, 10, 14, 134, 217, 1226 monomials at degrees 3 to 10 (numerical).
+- R7632 — Dropping rule I leaves W of C14C91A0588D class 177 unchanged and adds 1493 rows to the mass and Yukawa tensors; B565D9970A05 class 18 control reproduces the second code (numerical).
+- R7633 — W of C14C91A0588D class 177 is quasi-homogeneous to degree 9 and not at degree 10, with the complete rules (symbolic).
+- R7634 — Certified zeros of the exact W of C14C91A0588D at degrees 7, 8, 9 and 10, with all 18 hidden generators broken at degrees 7 and 10 (numerical).
+- R7635 — The generator left unbroken at 17 of 18 degree-7 zeros is a hidden U(1) plus 1.5 T3 of the hidden SU(2); quarks and leptons carry its charge; a vev of the doublet (42,0/1) breaks it (numerical).
+- R7636 — At consistent order every certified zero of C14C91A0588D class 177 found (104) has at least five massless extra pairs; the masses of R7222 and R7532 used terms beyond consistent order (numerical; challenge to R7222, R7532).
+- R7637 — C14C91A0588D best degree-10 point: 7 of 13 measured items with 3 chosen numbers; 8 of 13 with five chosen pair masses (numerical).
+- R7638 — C14C91A0588D neutrinos: Dirac only with exact Z3, 7e3 eV at best; Z3 charges of the operators opened by an N-type vev and proton safety estimate (symbolic and heuristic).
+- R7639 — The two stored degree-7 vacua of class 154 of C14C91A0588D are not reproduced as zeros (numerical).
+
+## Siguiente paso exacto
+
+Buscar un cero de grado 8 con todos los pares masivos poniendo las masas en el problema, no después: añadir a F = 0 y D = 0 la condición de rango completo de Md, Me y ML a orden 6 como penalización sobre el soporte (encender (1,0), (3,0), (20,2) obliga a cancelar en grupo sus ecuaciones de un solo término; ver cuáles de las 134 filas de grado 8 lo permiten). Si ningún soporte F-plano contiene los campos que dan masa a los tres pares e, eso sería el argumento exacto que falta; si lo hay, repetir la cuenta ahí. Después, segundo código sobre los certificados de `data/c14c_chosen_cert_degree10_high1001.json.gz`.
+
+## Cómo repetirlo
+
+Desde `agents/opus-5.5-high/scripts`, con `PYTHONPATH=../../../src:.`: `c14c_chosen_couplings.py quartic`; `a2cubed_alist_walk.py table ../data/a2cubed_alist_ceiling_6.jsonl 23 T.pkl 10 8 8`; `c14c_chosen.py complete`, `exact`, `zeros`, `apply`; `old`, `base`, `greedy`, `climb`, `table`, `hidden`, `nu`, `count`, `descend`, `store`, `check` (uso en la cabecera del guion). Control: `c14c_chosen_control.py`. Las líneas «154» y «177» de los informes viejos son hoy las líneas 0 y 23 del fichero.
 
 # Criterios, escritos y subidos antes de calcular
 

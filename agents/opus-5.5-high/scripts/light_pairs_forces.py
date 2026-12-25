@@ -110,7 +110,7 @@ def parse(name):
 def power(scan, seed=0, tries=400):
     """Invented models: extra pairs drawn from the numbers that the real models have; light set drawn at random (1 to 4 pairs) from them."""
     import light_pairs_hand as h
-    rng = np.random.default_rng(seed)
+    rng, tries = np.random.default_rng(int(seed)), int(tries)
     tab = [v["pairs"] for v in json.load(open(scan, encoding="utf8")).values()]
     types = sorted({k for p in tab for k in p if k[0] != '('})
     c = Counter()
@@ -127,6 +127,7 @@ def power(scan, seed=0, tries=400):
         c["forces, at most one copy"] += z[0] <= 1
         c["admitted by the rule"] += a
         c["both"] += a and z[0] <= 1
+        c["forces, no copy"] += z[0] == 0
     print(dict(c))
 
 

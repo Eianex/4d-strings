@@ -153,7 +153,7 @@ class Mass:
                     "down": [[[(i, j, h) for j in st.dweight(i)] for i in at[pv.Q]] for h in downs],
                     "lepton": [[[(i, j, h) for j in at[pv.E]] for i in at[pv.L]] for h in downs]}
         self.lab = lab
-        self.cache = {}
+        self.cache, self.every = {}, [i for i in at[pv.ONE] if y[i] == 0]
 
     def add(self, name, ent, want):
         self.blocks.append((name, ent, want))
@@ -167,9 +167,21 @@ class Mass:
                 return True
             if not good and fs <= z:
                 return False
-        r = pf.inside(g, t) and pf.lp(cone, t)
-        c.append((bool(r), fs))
-        return bool(r)
+        z = fs
+        good = pf.inside(g, t)
+        if good:                                               # keep the small support of the rational solution when its group is enough
+            r = linprog(np.zeros(cone.shape[1]), A_eq=cone[:33], b_eq=np.array(t[:33], float), method="highs-ds")
+            good = r.status == 0
+            if good:
+                s = [S[i] for i in range(len(S)) if r.x[i] > 1e-9]
+                if s and pf.inside(self.full.group(s), t):
+                    z = frozenset(s)
+            else:                                              # covector that forbids the entry: valid for every vev on its good side
+                y = linprog(np.array(t[:33], float), A_ub=-cone[:33].T, b_ub=np.zeros(cone.shape[1]), bounds=(-1, 1), method="highs-ds")
+                if y.status == 0 and y.fun < -1e-6:
+                    z = frozenset(i for i in self.every if self.full.lab[i][:33] @ y.x > -1e-9) | fs
+        c.append((good, z))
+        return good
 
     def fail(self, S):
         """Name of the first condition that fails for the vevs S (field indices), or None."""
@@ -183,7 +195,7 @@ class Mass:
         return None
 
 
-def solve(q, tr, eq, ncut, cuts, rank_cuts, fixed=11, limit=600, need=None, forbid=()):
+def solve(q, tr, eq, ncut, cuts, rank_cuts, fixed=11, limit=600, dflat=True, forbid=()):
     """Integer program. q: charges of the vevs (n x 11 reduced), eq: {X: supports}. Returns (excess, set) or None."""
     n, X = len(q), list(eq)
     sup = [(j, s) for j, x in enumerate(X) for s in eq[x]]
@@ -223,7 +235,7 @@ def solve(q, tr, eq, ncut, cuts, rank_cuts, fixed=11, limit=600, need=None, forb
     lo.append(11)
     hi.append(np.inf)
     r += 1
-    for k in range(q.shape[1]):
+    for k in range(q.shape[1] if dflat else 0):
         for i in range(n):
             A[r, o + i] = q[i, k]
         lo.append(-tr[k])

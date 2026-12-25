@@ -2,12 +2,11 @@
 r"""Subsets of the gamma-invariant vevs with F = 0 countable at every order and every mass at a known order (task z4r-e16b).
 
 Same integer program as z4r_e16b_count.py with two changes.
-  F       an equation is active as soon as charges allow a term at ANY order (integer group and rational cone of the vevs on): supports are added lazily, so the
-          final count is an upper bound of the number of equations at all orders;
+  F       an equation is active as soon as it has a real term with at most TOP vevs (default 99) among the vevs on; terms are found by an integer program and added lazily;
   masses  the entries of the mass and Yukawa matrices are enumerated with every rule up to KM vevs; rank = matching with those terms only.
 Then the strong F condition (Rado / Bernstein): with one random vector in the span of the exponent differences of each active equation (terms up to K vevs)
 the vectors must be independent. If not, the set is excluded and the search goes on.
-Run: python FILE PHASES.pkl GAMMAS.pkl CLASS INDEX K KM OUT.pkl [NSETS] [any]   (any: masses at any order by charges)
+Run: python FILE PHASES.pkl GAMMAS.pkl CLASS INDEX K KM OUT.pkl [NSETS] [TOP] [any]   (any: masses at any order by charges; nod: also without D = 0, a lower bound)
 """
 
 import pickle
@@ -18,7 +17,7 @@ import a2cubed_lattices as al
 import numpy as np
 import plane_exchange_flat as pf
 import plane_exchange_vacuum as pv
-from scipy.optimize import linprog
+from scipy.optimize import Bounds, LinearConstraint, milp
 from z4r_e16b_count import RNG, Mass, Terms, extend, guard, minimal, reduced, solve
 from z4r_e16b_gamma import load
 
@@ -82,25 +81,41 @@ class Orders:
 
 
 class AllOrders:
-    """Is X fed at some order by the vevs `on`? Support of a rational solution, or None."""
+    """Term of lowest degree in the F equation of X with the vevs `on`: an actual monomial (integer program with charges, sectors, H-momentum,
+    right momentum and half turn), so an equation counted as active has a real term. None if there is none with at most `top` vevs."""
 
-    def __init__(self, st, S, tensor):
-        self.st, self.S, self.no, self.tensor = st, S, {}, tensor
+    def __init__(self, st, S, tensor, top):
+        self.st, self.S, self.no, self.tensor, self.top, self.log = st, S, {}, tensor, top, {}
 
     def support(self, x, on):
         s = frozenset(on)
         if any(s <= z for z in self.no.get(x, [])):
             return None
-        idx = [self.S[i] for i in on]
-        t = np.array(pf.W) - self.st.full.lab[x]
-        if pf.inside(self.st.full.group(idx), t):
-            c = self.st.full.cone(idx)
-            up = {}
-            if x in self.tensor:                               # needs at least two fields with weight under the hidden SU(2)
-                up = {"A_ub": np.array([[-float(k < len(idx) and idx[k] in self.tensor[x]) for k in range(c.shape[1])]]), "b_ub": [-2.0]}
-            r = linprog(np.concatenate([np.ones(len(idx)), np.zeros(c.shape[1] - len(idx))]), A_eq=c[:33], b_eq=np.array(t[:33], float), method="highs-ds", **up)
-            if r.status == 0:
-                return on                                      # the group condition needs the whole set: the full set is a safe support
+        idx, full = [self.S[i] for i in on], self.st.full
+        t = np.array(pf.W) - full.lab[x]
+        r = None
+        if pf.inside(full.group(idx), t) and pf.lp(full.cone(idx), t):
+            c = np.array([*(full.lab[i] for i in idx), *(-p for p in full.pic), *full.rel], float).T
+            nc, n = c.shape[1], len(idx)
+            twist = [float(k < n and self.st.fl.f[idx[k]].n[0] % 2) for k in range(nc)]
+            rows, lo, hi = [c, np.array([[1.0] * n + [0.0] * (nc - n)])], [*t, 2], [*t, self.top]
+            if not self.st.fl.f[x].n[0] % 2:                    # two twist fields: then the N rule is empty
+                rows.append(np.array([twist]))
+                lo, hi = [*lo, 2], [*hi, np.inf]
+            if x in self.tensor:
+                rows.append(np.array([[float(k < n and idx[k] in self.tensor[x]) for k in range(nc)]]))
+                lo, hi = [*lo, 2], [*hi, np.inf]
+            free = len(full.rel)
+            r = milp(np.array([1.0] * n + [0.0] * (nc - n)), constraints=LinearConstraint(np.vstack(rows), lo, hi), integrality=np.ones(nc),
+                     bounds=Bounds(np.array([0.0] * (nc - free) + [-200.0] * free), np.full(nc, 200.0)), options={"time_limit": 60})
+            if r.status not in (0, 2):
+                print("   undecided term", x, r.message, flush=True)
+            if r.x is not None:
+                k = np.round(r.x).astype(int)
+                assert np.array_equal((c.astype(int) @ k), t), "not a solution"
+                m = [i for i in range(n) if k[i]]
+                self.log[x, tuple(on[i] for i in m)] = int(k[:n].sum()), {idx[i]: int(k[i]) for i in m}
+                return [on[i] for i in m]
         self.no.setdefault(x, []).append(s)
         return None
 
@@ -118,7 +133,7 @@ def strong(eq, on, deg=99):
     return len(vec), int(np.linalg.matrix_rank(np.array(vec), 1e-7)) if vec else 0
 
 
-def main(phases, gam, cls, index, K, KM, out, nsets="6", anyorder=""):
+def main(phases, gam, cls, index, K, KM, out, nsets="6", top="99", anyorder=""):
     d, fl, act = load(phases)
     st, t0 = pf.Study(act, pv.Labels(act)), time.time()
     g = [x for x in pickle.load(open(gam, "rb"))["gammas"] if x["class"] == cls][int(index)]
@@ -127,7 +142,7 @@ def main(phases, gam, cls, index, K, KM, out, nsets="6", anyorder=""):
     eq = T.equations(S, X, K)
     sup = {x: minimal(eq[x]) for x in X}
     q, tr, k = reduced(d, S)
-    O, A = Orders(T, M, S, KM), AllOrders(st, S, T.tensor)
+    O, A = Orders(T, M, S, KM), AllOrders(st, S, T.tensor, float(top))
     n = len(S)
     if anyorder:                                               # masses by charges at any order: a lower bound of the excess
         O.fail = lambda s: M.fail([S[i] for i in s])
@@ -136,15 +151,15 @@ def main(phases, gam, cls, index, K, KM, out, nsets="6", anyorder=""):
         print("  not all masses up to this order")
         return
     cuts, rc, forbid, good, steps = [], [], [], [], 0
-    while len(good) < int(nsets) and time.time() - t0 < 500:
+    while len(good) < int(nsets) and time.time() - t0 < 1500:
         steps += 1
-        r = solve(q, tr, sup, 0, cuts, rc, forbid=forbid, limit=200)
+        r = solve(q, tr, sup, 0, cuts, rc, forbid=forbid, limit=200, dflat=anyorder != "nod")
         if r is None or r[0] == "time":
             print("  integer program:", "no further set" if r is None else r, flush=True)
             break
         ex, on, ac, status, bound = r
         if ex > 0:
-            print("  least excess at all orders is positive:", ex, "bound", bound, "vevs", len(on), flush=True)
+            print("  least excess is positive:", ex, "bound", bound, "vevs", len(on), [S[i] for i in on], "| terms found beyond the table (X, degree, vevs):", sorted(((x, *v) for (x, _), v in A.log.items()), key=lambda v: v[:2]), flush=True)
             break
         rk = lambda s: np.linalg.matrix_rank(q[s], 1e-8) < k  # noqa: E731
         if rk(on):
@@ -162,12 +177,6 @@ def main(phases, gam, cls, index, K, KM, out, nsets="6", anyorder=""):
         new = [(x, s) for x in X if x not in ac and (s := A.support(x, on))]
         if new:
             for x, s in new:
-                # shrink the support while the charges still allow a term
-                s = list(s)
-                for i in list(s):
-                    z = [j for j in s if j != i]
-                    if len(z) > 1 and A.support(x, z):
-                        s = z
                 sup[x].append(tuple(s))
             continue
         forbid.append(on)

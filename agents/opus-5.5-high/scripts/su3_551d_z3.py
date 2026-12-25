@@ -1,42 +1,46 @@
-"""Does the R character with one light Q pair keep SU(3)? all 50 characters."""
-import sys, json
+# ruff: noqa: E501
+"""The order-3 R character of 551D40AD725A with one light Q pair (R7424, local-light-pairs @ 1ebf04cd): does the hidden SU(3) stay, and what is W_0? (task 551d-su3)
+
+For every such character with a cubic top: is it trivial on the SU(3) roots, D = 0 with only invariant SU(3)-neutral vevs and rank 12, SU(3) triplet pairs left without a mass by the phases.
+W carries phase 1/3, the vevs phase 0: W_0 = 0 and F = 0 on them hold at every degree, exactly.
+Needs light_pairs_scan.py of that branch, and an (empty) module other_torsions, in PYTHONPATH. Run: python FILE OUT.json
+"""
+
+import json
+import sys
 from collections import Counter
-import numpy as np
+
+import a2cubed_filters as fl
+import a2cubed_filters_protect as pr
+import a2cubed_rank_tests as rt
 import light_pairs_scan as lp
-import a2cubed_filters_protect as pr, a2cubed_filters_all as fa, a2cubed_filters as fl, a2cubed_rank_tests as rt
+import numpy as np
 import su3_551d_classes as cl
-v=pr.Vac("551D40AD725A"); c=v.c; r=v.ru
-print("rk",c.rk,len(c.neutral))
-s,rest=cl.su3(r); lab=cl.labels(r,s); F=cl.Flat(v,s)
-y=fl.yukawas(rt.Study(c.m.f)); g=lp.Group(c)
-S=np.array(s); iv=np.array([[2,1],[1,2]])
-def su3ok(x):
-    tri={}
-    for a,i in r.neutral.items():
-        if lab[i].any():
-            p=3*r.q[i]-lab[i]@iv@S
-            tri.setdefault((a[0],tuple(p.tolist())),set()).add(int(x[c.top[a]]))
-    return all(len(z)==1 for z in tri.values()), tri
-n=Counter(); rows=[]
-for z in g.scan(1):
-    name="+".join(f"{m if m>1 else ''}{a}" for a,m in z["light"].items() if m) or "none"
-    proton="Z3" if not set(z["ops"])-{"LLHuHu"} else "other"
-    if name!="Q" or proton!="Z3" or not lp.top(c,y,z): continue
-    n["R Q Z3 top"]+=1
-    x=z["x"]; ok,_=su3ok(x)
-    n["SU(3) kept" if ok else "SU(3) roots charged"]+=1
-    ev=[a for a in F.keys if int(x[c.top[a]])==0]
-    on=F.point(ev)
-    n["D=0 on singlets" if on else "no D=0"]+=1
-    t=Counter(); 
-    for a,i in r.neutral.items():
-        if tuple(lab[i])in((1,0),(-1,0)): t[(tuple(lab[i]),int(x[c.top[a]]))]+=1
-    q=len({tuple(sorted(t.items()))}); 
-    # net massless: 3 phase f pairs with 3bar phase w-f
-    w=z["w"]; up=[t[(1,0),f] for f in range(3)]; dn=[t[(-1,0),f] for f in range(3)]
-    # the rank of invariance by phases: component 1,0 charges under chi
-    left=sum(max(0,up[f]-dn[(w-f)%3]) for f in range(3))
-    rows.append((ok,bool(on),len(ev),up,dn,w,left)); 
-    n[f"kept={ok} D={bool(on)} triplets left {left}"]+=1
-print(n)
-for q,m in Counter(map(str,rows)).items(): print(m,q)
+
+
+def main(out):
+    v = pr.Vac("551D40AD725A")
+    c, r = v.c, v.ru
+    s, _ = cl.su3(r)
+    lab, flat, inv = cl.labels(r, s), cl.Flat(v, s), np.array([[2, 1], [1, 2]])
+    y, g, n = fl.yukawas(rt.Study(c.m.f)), lp.Group(c), Counter()
+    for z in g.scan(1):
+        name = "+".join(f"{m if m > 1 else ''}{a}" for a, m in z["light"].items() if m)
+        if name != "Q" or set(z["ops"]) - {"LLHuHu"} or not lp.top(c, y, z):
+            continue
+        x, tri, t = z["x"], {}, Counter()
+        for a, i in r.neutral.items():
+            ph = int(x[c.top[a]])
+            if lab[i].any():
+                tri.setdefault((a[0], tuple((3 * r.q[i] - lab[i] @ inv @ np.array(s)).tolist())), set()).add(ph)
+            t[tuple(lab[i].tolist()), ph] += 1
+        on = flat.point([a for a in flat.keys if int(x[c.top[a]]) == 0])
+        left = sum(max(0, t[(1, 0), f] - t[(-1, 0), (z["w"] - f) % 3]) for f in range(3))
+        n[f"trivial on the SU(3) roots: {all(len(q) == 1 for q in tri.values())}; D = 0 with SU(3) kept: {on is not None}; SU(3) pairs without mass: {left}"] += 1
+    print(dict(n))
+    with open(out, "w", encoding="utf8") as h:
+        json.dump(n, h, indent=1)
+
+
+if __name__ == "__main__":
+    main(*sys.argv[1:])

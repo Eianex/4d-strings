@@ -9,6 +9,8 @@ Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE table CLASSES.json 
      ... python FILE scan TABLE.pkl OUT.json SEEDS(a-b) SECONDS K [SETS.jsonl]        solved vacua of many draws of W, before any walk
      ... python FILE seek TABLE.pkl OUT.json SEEDS(a-b) SECONDS K [SETS.jsonl]        vacua with W_0 not zero, any size of the vevs
      ... python FILE generic TABLE.pkl OUT.json SEEDS(a-b) SECONDS K        vacua with every field on, W_0 not zero
+     ... python FILE table12 TABLE.pkl WALK.json OUT.json
+     ... python FILE exact TABLE.pkl WALK.json OUT.json
      ... python FILE higher TABLE.pkl SCAN.json OUT.json TOP SECONDS [SEEDS]         the vacua of a scan with the terms of the next degrees
      ... python FILE walk TABLE.pkl OUT.json SEED SECONDS K TOP [SETS.jsonl] [SCAN SECONDS]     b565_walk.walk with the triplets of SU(3) in the cost, then terms up to degree TOP
 """
@@ -28,6 +30,8 @@ import hidden_condense_min as hm
 import numpy as np
 import su3_551d_classes as cl
 from scipy.optimize import brentq, least_squares
+from scipy.sparse import csr_matrix
+from scipy.sparse.linalg import lsmr
 
 U3 = (1.36e18 / hm.MP) ** 3
 
@@ -77,12 +81,45 @@ def setup(path, k):
     return bz.setup(path, k)
 
 
-def fine(m, v, k, steps=12, cut=1e-13):
+def sharp(m):
+    """Coefficients of W made invariant under the unbroken-before-vevs hidden SU(2) to 1e-30: the draw projects in double precision, and the 1e-16 left over puts a floor of
+    about 1e-20 under F and W in the classes with a hidden root (14 generators)."""
+    n, c = np.asarray(m.x), np.asarray(m.c).astype(np.clongdouble)
+    if not m.op:
+        return c
+    at, r, q, w = {}, [], [], []
+    for a, o in enumerate(m.op):
+        for t, e in enumerate(n):
+            for i in np.flatnonzero(e):
+                for j in np.flatnonzero(o[:, i]):
+                    y = e.copy()
+                    y[i] -= 1
+                    y[j] += 1
+                    r.append(at.setdefault((a, y.tobytes()), len(at)))
+                    q.append(t)
+                    w.append(e[i] * o[j, i])
+    if not r:
+        return c
+    r, q, w = np.array(r), np.array(q), np.array(w)
+    big = csr_matrix((w.astype(float), (r, q)), shape=(len(at), len(n)))
+    for _ in range(4):
+        f = np.zeros(len(at), np.clongdouble)
+        np.add.at(f, r, w.astype(np.longdouble) * c[q])
+        z = np.abs(f).max()
+        if z < 1e-31:
+            break
+        g = (f / z).astype(complex)
+        c = c - z * (lsmr(big, g.real, atol=1e-14, btol=1e-14)[0] + 1j * lsmr(big, g.imag, atol=1e-14, btol=1e-14)[0]).astype(np.clongdouble)
+    print("    invariance left", float(np.abs(f).max()), flush=True)
+    return c
+
+
+def fine(m, v, k, steps=12, cut=1e-13, coef=None):
     """F = D = 0 once more with 113-bit numbers (np.longdouble on aarch64), steps from the double pseudoinverse: (v, V, W by degree, largest mass scale skipped).
     Fields at zero stay at zero. In double precision W is known only to about 1e-17, which is larger than the W_0 that matters when P is small."""
     assert np.finfo(np.longdouble).nmant > 100
     x = np.asarray(m.x)
-    x, c = x[x.sum(1) <= k], np.asarray(m.c)[x.sum(1) <= k].astype(np.clongdouble)
+    x, c = x[x.sum(1) <= k], np.asarray(m.c if coef is None else coef)[x.sum(1) <= k].astype(np.clongdouble)
     on = np.flatnonzero(np.abs(v) > 1e-9)
     keep = x[:, np.setdiff1d(np.arange(m.n), on)].sum(1)
     x1, c1 = x[keep <= 1], c[keep <= 1]                                  # terms with two fields at zero give nothing to F
@@ -382,6 +419,59 @@ def higher(path, source, out, top, seconds, seeds=""):
     f.write_text(json.dumps(old, separators=(",", ":"), default=float) + "\n")
 
 
+def table12(path, source, out):
+    """Points 2 to 13 of b565_walk.points for the walked vacua, at the degree of the walk and at the last degree where they are still solved: 12 new draws of masses and Yukawas."""
+    d, m, p = setup(path, 7)
+    f = Path(out)
+    old = json.loads(f.read_text()) if f.exists() else {}
+    for name, r in json.loads(Path(source).read_text()).items():
+        if not name.startswith(f"class {d['line']},"):
+            continue
+        for i, z in enumerate(r["vacua"]):
+            m.draw(np.random.default_rng(0))
+            last = [y for y in z["higher"] if not y.get("lost")]
+            for y in [z, *last[-1:]]:
+                rows = bz.rows_of(p, np.array([complex(*a) for a in y["v"]]))
+                q = np.array([a["points"] for a in rows])
+                med = lambda g, rows=rows: float(f"{np.median([g(a) for a in rows]):.2g}")  # noqa: E731
+                old[f"{name}, vacuum {i}, at degree {y['degree']}"] = e = {"median of points 2 to 13": np.median(q, 0).tolist(), "fraction that pass": (q == 2).mean(0).round(2).tolist(), "mu (GeV)": med(lambda a: a["mu"] * aw.MS), "top weight": med(lambda a: a["top weight"]), "forces": med(lambda a: np.min(a["forces"])),
+                    "log10 m_S for dim 5": med(lambda a: 10 + a["p5, p6"][0] / 2), "log10 dim 6 over limit": med(lambda a: a["p5, p6"][1]), "y_t": med(lambda a: a["yu"][2]), "charm/top": med(lambda a: a["yu"][1] / a["yu"][2]), "up/top": med(lambda a: a["yu"][0] / a["yu"][2]),
+                    "bottom/top": med(lambda a: a["yd"][2] / a["yu"][2]), "tau/bottom": med(lambda a: a["ye"][2] / a["yd"][2]), "nu3 eV": med(lambda a: a["neutrinos, eV"][2]), "Dirac eV": med(lambda a: a["Dirac, eV"]), "massless": y["massless"], "|W_0|": y["W"]["|W| (string units)"], "P": y["P"]}
+                print("  ", name, i, "degree", y["degree"], [int(a) for a in e["median of points 2 to 13"]], "pass", sum(a == 2 for a in e["median of points 2 to 13"]), {k: a for k, a in e.items() if k[:3] not in ("med", "fra")}, flush=True)
+    f.write_text(json.dumps(old, separators=(",", ":"), default=float) + "\n")
+
+
+def exact(path, source, out):
+    """W_0 of the walked vacua once more, with coefficients that are invariant to 1e-30 and smaller cuts of the pseudoinverse; and the sizes of the terms made of the vevs."""
+    d, m, p = setup(path, 11)
+    f = Path(out)
+    old = json.loads(f.read_text()) if f.exists() else {}
+    for name, r in json.loads(Path(source).read_text()).items():
+        if not name.startswith(f"class {d['line']},"):
+            continue
+        m.draw(np.random.default_rng(int(name.split("seed ")[1].split(",")[0])))
+        m.c = sharp(m)                                                   # the double steps read it as complex below
+        c = m.c
+        for i, z in enumerate(r["vacua"]):
+            y = [z, *(q for q in z["higher"] if not q.get("lost"))][-1]
+            v, k = np.array([complex(*a) for a in y["v"]]), y["degree"]
+            best = None
+            for cut in (1e-9, 1e-11, 1e-13, 1e-15, 1e-17):
+                m.c = c.astype(complex)
+                e = fine(m, v, k, 25, cut, coef=c)
+                if best is None or e[1] < best[1]:
+                    best = e
+            u, V, by, w = best
+            made, j = lost(np.asarray(m.x), np.abs(u) > 1e-9, k)
+            m.k = k
+            q = look(p, m, np.where(np.abs(u) > 1e-9, u, 0).astype(complex))
+            m.k = 11
+            old[f"{name}, vacuum {i}, at degree {k}"] = e = {"|W_0|": w, "error": float(np.sqrt(V) * np.abs(v).max()), "V": V, "moved": float(np.abs(u - v).max()), "by degree": {a: abs(b) for a, b in by.items()}, "common weight lost at degree": j, "terms made of the vevs": made, "P": y["P"], "massless before": y["massless"],
+                                                               "after": {b: q[b] for b in ("massless", "P", "mu (GeV)", "top weight", "forces", "vevs on", "generators broken")}, "v": [[float(a.real), float(a.imag)] for a in u]}
+            print("  ", name, i, "degree", k, "W0", f"{w:.1e} +- {e['error']:.0e}", "moved", f"{e['moved']:.0e}", "lost", j, {a: f"{b:.0e}" for a, b in e["by degree"].items()}, "massless before", y["massless"], "after", q["massless"], "P", f"{y['P']:.1e} -> {q['P']:.1e}", "vevs", y["vevs on"], "->", q["vevs on"], "top", round(q["top weight"], 2), flush=True)
+    f.write_text(json.dumps(old, separators=(",", ":"), default=float) + "\n")
+
+
 def walk(path, out, seed, seconds, k, top, sets="", first=60):
     """One draw of W: scan, walk at degree K, then the terms up to degree TOP."""
     d, m, p = setup(path, int(k))
@@ -409,5 +499,5 @@ def walk(path, out, seed, seconds, k, top, sets="", first=60):
 
 
 if __name__ == "__main__":
-    {"table": table, "scan": scan, "walk": walk, "higher": higher, "seek": seek, "generic": generic}[sys.argv[1]](*sys.argv[2:])
+    {"table": table, "scan": scan, "walk": walk, "higher": higher, "seek": seek, "generic": generic, "table12": table12, "exact": exact}[sys.argv[1]](*sys.argv[2:])
     _ = pi, bw

@@ -1,0 +1,6688 @@
+{
+ "supports found (maximal, list not complete)": 60,
+ "orders tried": 60,
+ "with D cone and U(1) rank 14": 25,
+ "of those, keeping every pair at all orders (bound)": 0,
+ "of those, keeping the quark pairs at all orders (bound)": 0,
+ "of those, keeping every pair with the terms up to 8 vevs": 0,
+ "rows": [
+  {
+   "order kind": 0,
+   "seed": 0,
+   "fields on": 31,
+   "on": [
+    "(0, 2)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(9, 0)",
+    "(23, 2)",
+    "(27, 2)",
+    "(33, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(60, 0)",
+    "(62, 0)",
+    "(69, 0)",
+    "(70, 1)",
+    "(72, 0)",
+    "(73, 0)",
+    "(76, 2)",
+    "(79, 0)",
+    "(80, 0)",
+    "(87, 1)",
+    "(90, 0)",
+    "(91, 0)",
+    "(94, 0)",
+    "(111, 0)",
+    "(112, 0)",
+    "(113, 0)",
+    "(115, 1)",
+    "(116, 0)"
+   ],
+   "of the 38 fields of the point": 26,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 5)": 2,
+    "(1, 0)": 2,
+    "(10, 1)": 2,
+    "(20, 0)": 3,
+    "(23, 1)": 4,
+    "(28, 1)": 4,
+    "(31, 2)": 7,
+    "(59, 2)": 6,
+    "(61, 1)": 3,
+    "(65, 0)": 5,
+    "(67, 1)": 2,
+    "(92, 2)": 10,
+    "(101, 1)": 3,
+    "(110, 0)": 2,
+    "(120, 0)": 2,
+    "(121, 1)": 2,
+    "(123, 0)": 3,
+    "(124, 0)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     2,
+     2,
+     2
+    ],
+    "d even": [
+     3,
+     4,
+     6
+    ],
+    "Higgs": [
+     2,
+     2,
+     4
+    ],
+    "L": [
+     1,
+     1,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d even",
+    "L"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d even",
+    "L"
+   ]
+  },
+  {
+   "order kind": 1,
+   "seed": 1,
+   "fields on": 28,
+   "on": [
+    "(0, 2)",
+    "(4, 1)",
+    "(23, 1)",
+    "(23, 4)",
+    "(27, 2)",
+    "(28, 1)",
+    "(31, 1)",
+    "(33, 1)",
+    "(48, 0)",
+    "(57, 0)",
+    "(61, 1)",
+    "(62, 0)",
+    "(64, 0)",
+    "(65, 0)",
+    "(69, 0)",
+    "(72, 0)",
+    "(73, 0)",
+    "(76, 2)",
+    "(87, 1)",
+    "(90, 0)",
+    "(91, 0)",
+    "(92, 1)",
+    "(94, 0)",
+    "(101, 1)",
+    "(112, 0)",
+    "(115, 1)",
+    "(116, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 21,
+   "U(1) rank of the fields on": 14,
+   "D cone": true,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 0)": 3,
+    "(0, 5)": 2,
+    "(10, 1)": 2,
+    "(20, 0)": 7,
+    "(23, 2)": 3,
+    "(54, 0)": 8,
+    "(56, 0)": 6,
+    "(59, 2)": 3,
+    "(67, 1)": 2,
+    "(79, 0)": 3,
+    "(101, 0)": 7,
+    "(121, 1)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     0,
+     0,
+     1
+    ],
+    "d odd": [
+     1,
+     2,
+     2
+    ],
+    "d even": [
+     4,
+     4,
+     6
+    ],
+    "Higgs": [
+     3,
+     3,
+     4
+    ],
+    "L": [
+     1,
+     2,
+     2
+    ],
+    "e": [
+     0,
+     0,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "Q",
+    "d even",
+    "e"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "Q",
+    "d odd",
+    "d even",
+    "L",
+    "e"
+   ]
+  },
+  {
+   "order kind": 2,
+   "seed": 2,
+   "fields on": 39,
+   "on": [
+    "(3, 0)",
+    "(4, 1)",
+    "(4, 2)",
+    "(10, 1)",
+    "(20, 0)",
+    "(23, 2)",
+    "(23, 4)",
+    "(27, 2)",
+    "(28, 1)",
+    "(31, 1)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(57, 0)",
+    "(58, 0)",
+    "(60, 0)",
+    "(61, 1)",
+    "(62, 0)",
+    "(67, 1)",
+    "(70, 1)",
+    "(76, 2)",
+    "(80, 0)",
+    "(87, 1)",
+    "(90, 0)",
+    "(91, 0)",
+    "(92, 1)",
+    "(92, 2)",
+    "(94, 0)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(110, 0)",
+    "(111, 0)",
+    "(112, 0)",
+    "(113, 0)",
+    "(115, 1)",
+    "(115, 2)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 22,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 0)": 2,
+    "(0, 2)": 2,
+    "(1, 0)": 2,
+    "(56, 0)": 3,
+    "(72, 0)": 2,
+    "(79, 0)": 2,
+    "(121, 0)": 2,
+    "(121, 1)": 2,
+    "(124, 0)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     0,
+     0,
+     1
+    ],
+    "d odd": [
+     1,
+     2,
+     2
+    ],
+    "d even": [
+     4,
+     4,
+     6
+    ],
+    "Higgs": [
+     3,
+     3,
+     4
+    ],
+    "L": [
+     1,
+     1,
+     2
+    ],
+    "e": [
+     1,
+     1,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "Q",
+    "d even",
+    "L",
+    "e"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "Q",
+    "d odd",
+    "d even",
+    "L",
+    "e"
+   ]
+  },
+  {
+   "order kind": 3,
+   "seed": 3,
+   "fields on": 18,
+   "on": [
+    "(0, 0)",
+    "(0, 5)",
+    "(1, 0)",
+    "(2, 0)",
+    "(3, 0)",
+    "(10, 1)",
+    "(23, 1)",
+    "(27, 2)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(56, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(80, 0)",
+    "(90, 0)",
+    "(92, 1)",
+    "(111, 0)"
+   ],
+   "of the 38 fields of the point": 12,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(4, 2)": 2,
+    "(9, 0)": 7,
+    "(54, 0)": 4,
+    "(79, 0)": 2,
+    "(121, 1)": 3
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     1,
+     1,
+     2
+    ],
+    "d even": [
+     2,
+     2,
+     6
+    ],
+    "Higgs": [
+     1,
+     1,
+     4
+    ],
+    "L": [
+     2,
+     2,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d odd",
+    "d even"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d odd",
+    "d even"
+   ]
+  },
+  {
+   "order kind": 0,
+   "seed": 4,
+   "fields on": 25,
+   "on": [
+    "(2, 0)",
+    "(3, 0)",
+    "(20, 0)",
+    "(23, 1)",
+    "(28, 1)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(59, 2)",
+    "(65, 0)",
+    "(67, 1)",
+    "(79, 0)",
+    "(80, 0)",
+    "(92, 1)",
+    "(110, 0)",
+    "(111, 0)",
+    "(112, 0)",
+    "(115, 1)",
+    "(116, 0)",
+    "(120, 0)",
+    "(121, 1)",
+    "(123, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 18,
+   "U(1) rank of the fields on": 14,
+   "D cone": true,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 2)": 2,
+    "(4, 2)": 18,
+    "(10, 1)": 2,
+    "(23, 4)": 11,
+    "(27, 2)": 4,
+    "(31, 1)": 11,
+    "(57, 0)": 6,
+    "(58, 0)": 9,
+    "(64, 0)": 7,
+    "(72, 0)": 2,
+    "(73, 0)": 2,
+    "(90, 0)": 4,
+    "(91, 0)": 2,
+    "(94, 0)": 6,
+    "(101, 1)": 3,
+    "(104, 1)": 22,
+    "(113, 0)": 3,
+    "(121, 0)": 11
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     2,
+     2,
+     2
+    ],
+    "d even": [
+     5,
+     5,
+     6
+    ],
+    "Higgs": [
+     2,
+     3,
+     4
+    ],
+    "L": [
+     1,
+     2,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d even"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d even",
+    "L"
+   ]
+  },
+  {
+   "order kind": 1,
+   "seed": 5,
+   "fields on": 32,
+   "on": [
+    "(0, 0)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(10, 1)",
+    "(23, 4)",
+    "(27, 2)",
+    "(28, 1)",
+    "(31, 1)",
+    "(33, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(57, 0)",
+    "(59, 2)",
+    "(65, 0)",
+    "(72, 0)",
+    "(73, 0)",
+    "(76, 2)",
+    "(79, 0)",
+    "(87, 1)",
+    "(90, 0)",
+    "(91, 0)",
+    "(94, 0)",
+    "(101, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(113, 0)",
+    "(116, 0)",
+    "(120, 0)",
+    "(121, 1)",
+    "(123, 0)"
+   ],
+   "of the 38 fields of the point": 25,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 2)": 2,
+    "(4, 2)": 2,
+    "(31, 2)": 5,
+    "(61, 1)": 3,
+    "(80, 0)": 2,
+    "(92, 1)": 3,
+    "(110, 0)": 2,
+    "(115, 1)": 2,
+    "(124, 0)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     0,
+     0,
+     1
+    ],
+    "d odd": [
+     1,
+     1,
+     2
+    ],
+    "d even": [
+     4,
+     4,
+     6
+    ],
+    "Higgs": [
+     2,
+     2,
+     4
+    ],
+    "L": [
+     0,
+     0,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     0,
+     0,
+     1
+    ],
+    "octet": [
+     0,
+     0,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "Q",
+    "d odd",
+    "d even",
+    "L",
+    "W3",
+    "octet"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "Q",
+    "d odd",
+    "d even",
+    "L",
+    "W3",
+    "octet"
+   ]
+  },
+  {
+   "order kind": 2,
+   "seed": 6,
+   "fields on": 28,
+   "on": [
+    "(0, 2)",
+    "(0, 5)",
+    "(1, 0)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(9, 0)",
+    "(23, 2)",
+    "(31, 1)",
+    "(33, 1)",
+    "(52, 0)",
+    "(57, 0)",
+    "(59, 2)",
+    "(64, 0)",
+    "(69, 0)",
+    "(70, 1)",
+    "(76, 2)",
+    "(90, 0)",
+    "(92, 1)",
+    "(94, 0)",
+    "(101, 0)",
+    "(104, 1)",
+    "(113, 0)",
+    "(116, 0)",
+    "(120, 0)",
+    "(123, 0)",
+    "(124, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 20,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(10, 1)": 2,
+    "(20, 0)": 5,
+    "(23, 1)": 3,
+    "(28, 1)": 5,
+    "(35, 1)": 5,
+    "(56, 0)": 3,
+    "(62, 0)": 2,
+    "(79, 0)": 3,
+    "(91, 0)": 2,
+    "(112, 0)": 2,
+    "(121, 1)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     0,
+     0,
+     1
+    ],
+    "d odd": [
+     1,
+     1,
+     2
+    ],
+    "d even": [
+     3,
+     4,
+     6
+    ],
+    "Higgs": [
+     3,
+     3,
+     4
+    ],
+    "L": [
+     1,
+     1,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     0,
+     0,
+     1
+    ],
+    "octet": [
+     0,
+     0,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "Q",
+    "d odd",
+    "d even",
+    "L",
+    "W3",
+    "octet"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "Q",
+    "d odd",
+    "d even",
+    "L",
+    "W3",
+    "octet"
+   ]
+  },
+  {
+   "order kind": 3,
+   "seed": 7,
+   "fields on": 27,
+   "on": [
+    "(0, 0)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 2)",
+    "(9, 0)",
+    "(20, 0)",
+    "(23, 2)",
+    "(27, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(60, 0)",
+    "(69, 0)",
+    "(87, 1)",
+    "(90, 0)",
+    "(92, 2)",
+    "(94, 0)",
+    "(101, 1)",
+    "(110, 0)",
+    "(111, 0)",
+    "(112, 0)",
+    "(115, 1)",
+    "(120, 0)",
+    "(121, 0)",
+    "(123, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 17,
+   "U(1) rank of the fields on": 14,
+   "D cone": true,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 5)": 2,
+    "(4, 1)": 10,
+    "(10, 1)": 2,
+    "(28, 1)": 10,
+    "(31, 2)": 7,
+    "(57, 0)": 8,
+    "(62, 0)": 2,
+    "(64, 0)": 9,
+    "(65, 0)": 12,
+    "(72, 0)": 2,
+    "(73, 0)": 2,
+    "(79, 0)": 3,
+    "(92, 1)": 10,
+    "(101, 0)": 12,
+    "(113, 0)": 3,
+    "(116, 0)": 6,
+    "(124, 0)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     2,
+     2,
+     2
+    ],
+    "d even": [
+     5,
+     5,
+     6
+    ],
+    "Higgs": [
+     2,
+     2,
+     4
+    ],
+    "L": [
+     2,
+     2,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d even"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d even"
+   ]
+  },
+  {
+   "order kind": 0,
+   "seed": 8,
+   "fields on": 32,
+   "on": [
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(20, 0)",
+    "(23, 2)",
+    "(23, 4)",
+    "(31, 1)",
+    "(31, 2)",
+    "(33, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(61, 1)",
+    "(72, 0)",
+    "(73, 0)",
+    "(76, 2)",
+    "(79, 0)",
+    "(80, 0)",
+    "(90, 0)",
+    "(92, 1)",
+    "(92, 2)",
+    "(111, 0)",
+    "(115, 1)",
+    "(115, 2)",
+    "(116, 0)",
+    "(121, 0)",
+    "(121, 1)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 21,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(10, 1)": 2,
+    "(28, 1)": 4,
+    "(60, 0)": 4,
+    "(70, 1)": 2,
+    "(91, 0)": 2,
+    "(101, 0)": 3,
+    "(101, 1)": 3,
+    "(110, 0)": 2,
+    "(112, 0)": 4,
+    "(113, 0)": 3,
+    "(123, 0)": 6
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     2,
+     2,
+     2
+    ],
+    "d even": [
+     3,
+     3,
+     6
+    ],
+    "Higgs": [
+     3,
+     3,
+     4
+    ],
+    "L": [
+     1,
+     1,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d even",
+    "L"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d even",
+    "L"
+   ]
+  },
+  {
+   "order kind": 1,
+   "seed": 9,
+   "fields on": 31,
+   "on": [
+    "(0, 2)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 2)",
+    "(9, 0)",
+    "(10, 1)",
+    "(23, 4)",
+    "(31, 1)",
+    "(33, 1)",
+    "(48, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(67, 1)",
+    "(69, 0)",
+    "(70, 1)",
+    "(72, 0)",
+    "(73, 0)",
+    "(80, 0)",
+    "(87, 1)",
+    "(91, 0)",
+    "(92, 1)",
+    "(94, 0)",
+    "(101, 0)",
+    "(115, 2)",
+    "(121, 1)",
+    "(123, 0)",
+    "(124, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 24,
+   "U(1) rank of the fields on": 14,
+   "D cone": true,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 0)": 2,
+    "(4, 1)": 2,
+    "(20, 0)": 4,
+    "(23, 1)": 3,
+    "(23, 2)": 2,
+    "(28, 1)": 4,
+    "(35, 1)": 9,
+    "(52, 0)": 13,
+    "(54, 0)": 7,
+    "(57, 0)": 28,
+    "(64, 0)": 29,
+    "(79, 0)": 2,
+    "(110, 0)": 2,
+    "(111, 0)": 2,
+    "(113, 0)": 2,
+    "(115, 1)": 2,
+    "(121, 0)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     0,
+     0,
+     1
+    ],
+    "d odd": [
+     2,
+     2,
+     2
+    ],
+    "d even": [
+     6,
+     6,
+     6
+    ],
+    "Higgs": [
+     4,
+     4,
+     4
+    ],
+    "L": [
+     1,
+     2,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     0,
+     0,
+     1
+    ],
+    "octet": [
+     0,
+     0,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "Q",
+    "W3",
+    "octet"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "Q",
+    "L",
+    "W3",
+    "octet"
+   ]
+  },
+  {
+   "order kind": 2,
+   "seed": 10,
+   "fields on": 35,
+   "on": [
+    "(0, 0)",
+    "(1, 0)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 2)",
+    "(9, 0)",
+    "(23, 4)",
+    "(31, 2)",
+    "(33, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(60, 0)",
+    "(62, 0)",
+    "(72, 0)",
+    "(73, 0)",
+    "(76, 2)",
+    "(79, 0)",
+    "(80, 0)",
+    "(87, 1)",
+    "(90, 0)",
+    "(92, 1)",
+    "(101, 1)",
+    "(104, 1)",
+    "(112, 0)",
+    "(113, 0)",
+    "(115, 2)",
+    "(116, 0)",
+    "(121, 0)",
+    "(123, 0)",
+    "(124, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 21,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(4, 1)": 6,
+    "(10, 1)": 2,
+    "(20, 0)": 3,
+    "(23, 1)": 5,
+    "(23, 2)": 4,
+    "(28, 1)": 4,
+    "(31, 1)": 7,
+    "(61, 1)": 3,
+    "(65, 0)": 5,
+    "(67, 1)": 2,
+    "(70, 1)": 2,
+    "(91, 0)": 2,
+    "(101, 0)": 3,
+    "(110, 0)": 2,
+    "(111, 0)": 2,
+    "(115, 1)": 3,
+    "(120, 0)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     2,
+     2,
+     2
+    ],
+    "d even": [
+     3,
+     3,
+     6
+    ],
+    "Higgs": [
+     3,
+     3,
+     4
+    ],
+    "L": [
+     1,
+     1,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     0,
+     0,
+     1
+    ],
+    "octet": [
+     0,
+     0,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d even",
+    "L",
+    "W3",
+    "octet"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d even",
+    "L",
+    "W3",
+    "octet"
+   ]
+  },
+  {
+   "order kind": 3,
+   "seed": 11,
+   "fields on": 31,
+   "on": [
+    "(0, 0)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(9, 0)",
+    "(23, 1)",
+    "(23, 4)",
+    "(28, 1)",
+    "(33, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(59, 2)",
+    "(62, 0)",
+    "(64, 0)",
+    "(65, 0)",
+    "(70, 1)",
+    "(79, 0)",
+    "(87, 1)",
+    "(90, 0)",
+    "(91, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(113, 0)",
+    "(115, 2)",
+    "(121, 1)",
+    "(123, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 23,
+   "U(1) rank of the fields on": 14,
+   "D cone": true,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(1, 0)": 2,
+    "(20, 0)": 3,
+    "(23, 2)": 2,
+    "(31, 2)": 5,
+    "(58, 0)": 6,
+    "(60, 0)": 8,
+    "(61, 1)": 3,
+    "(67, 1)": 2,
+    "(92, 2)": 3,
+    "(101, 0)": 3,
+    "(115, 1)": 2,
+    "(116, 0)": 3,
+    "(120, 0)": 2,
+    "(121, 0)": 2,
+    "(124, 0)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     0,
+     0,
+     2
+    ],
+    "d even": [
+     5,
+     5,
+     6
+    ],
+    "Higgs": [
+     3,
+     3,
+     4
+    ],
+    "L": [
+     0,
+     0,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d odd",
+    "d even",
+    "L"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d odd",
+    "d even",
+    "L"
+   ]
+  },
+  {
+   "order kind": 0,
+   "seed": 12,
+   "fields on": 31,
+   "on": [
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(4, 2)",
+    "(9, 0)",
+    "(10, 1)",
+    "(27, 2)",
+    "(31, 1)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(65, 0)",
+    "(69, 0)",
+    "(72, 0)",
+    "(73, 0)",
+    "(90, 0)",
+    "(94, 0)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(113, 0)",
+    "(120, 0)",
+    "(121, 0)",
+    "(121, 1)",
+    "(123, 0)"
+   ],
+   "of the 38 fields of the point": 22,
+   "U(1) rank of the fields on": 14,
+   "D cone": true,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 0)": 2,
+    "(0, 2)": 2,
+    "(1, 0)": 3,
+    "(20, 0)": 3,
+    "(33, 1)": 8,
+    "(62, 0)": 2,
+    "(67, 1)": 19,
+    "(92, 1)": 3,
+    "(92, 2)": 3,
+    "(110, 0)": 2,
+    "(112, 0)": 2,
+    "(116, 0)": 6,
+    "(131, 0)": 4
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     0,
+     2,
+     2
+    ],
+    "d even": [
+     4,
+     4,
+     6
+    ],
+    "Higgs": [
+     2,
+     2,
+     4
+    ],
+    "L": [
+     1,
+     2,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d even"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d odd",
+    "d even",
+    "L"
+   ]
+  },
+  {
+   "order kind": 1,
+   "seed": 13,
+   "fields on": 22,
+   "on": [
+    "(0, 2)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(9, 0)",
+    "(20, 0)",
+    "(31, 1)",
+    "(54, 0)",
+    "(57, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(69, 0)",
+    "(70, 1)",
+    "(92, 1)",
+    "(110, 0)",
+    "(111, 0)",
+    "(112, 0)",
+    "(113, 0)",
+    "(115, 2)",
+    "(121, 1)",
+    "(123, 0)"
+   ],
+   "of the 38 fields of the point": 18,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 5)": 2,
+    "(1, 0)": 2,
+    "(10, 1)": 2,
+    "(23, 1)": 3,
+    "(23, 2)": 2,
+    "(27, 2)": 17,
+    "(31, 2)": 6,
+    "(72, 0)": 2,
+    "(73, 0)": 2,
+    "(90, 0)": 9,
+    "(131, 0)": 7
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     0,
+     0,
+     1
+    ],
+    "d odd": [
+     2,
+     2,
+     2
+    ],
+    "d even": [
+     2,
+     2,
+     6
+    ],
+    "Higgs": [
+     0,
+     1,
+     4
+    ],
+    "L": [
+     0,
+     0,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     0,
+     0,
+     1
+    ],
+    "octet": [
+     0,
+     0,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "Q",
+    "d even",
+    "L",
+    "W3",
+    "octet"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "Q",
+    "d even",
+    "L",
+    "W3",
+    "octet"
+   ]
+  },
+  {
+   "order kind": 2,
+   "seed": 14,
+   "fields on": 28,
+   "on": [
+    "(0, 5)",
+    "(1, 0)",
+    "(2, 0)",
+    "(9, 0)",
+    "(10, 1)",
+    "(20, 0)",
+    "(23, 2)",
+    "(23, 4)",
+    "(33, 1)",
+    "(54, 0)",
+    "(59, 2)",
+    "(62, 0)",
+    "(64, 0)",
+    "(65, 0)",
+    "(72, 0)",
+    "(76, 2)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(110, 0)",
+    "(111, 0)",
+    "(112, 0)",
+    "(113, 0)",
+    "(115, 1)",
+    "(115, 2)",
+    "(121, 0)",
+    "(121, 1)",
+    "(124, 0)"
+   ],
+   "of the 38 fields of the point": 13,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(3, 0)": 2,
+    "(69, 0)": 2,
+    "(70, 1)": 2,
+    "(73, 0)": 2,
+    "(87, 1)": 2,
+    "(91, 0)": 2,
+    "(92, 1)": 3,
+    "(92, 2)": 3,
+    "(120, 0)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     0,
+     0,
+     1
+    ],
+    "d odd": [
+     1,
+     1,
+     2
+    ],
+    "d even": [
+     3,
+     3,
+     6
+    ],
+    "Higgs": [
+     0,
+     0,
+     4
+    ],
+    "L": [
+     0,
+     0,
+     2
+    ],
+    "e": [
+     1,
+     1,
+     2
+    ],
+    "W3": [
+     0,
+     0,
+     1
+    ],
+    "octet": [
+     0,
+     0,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "Q",
+    "d odd",
+    "d even",
+    "L",
+    "e",
+    "W3",
+    "octet"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "Q",
+    "d odd",
+    "d even",
+    "L",
+    "e",
+    "W3",
+    "octet"
+   ]
+  },
+  {
+   "order kind": 3,
+   "seed": 15,
+   "fields on": 27,
+   "on": [
+    "(0, 0)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(9, 0)",
+    "(23, 1)",
+    "(23, 4)",
+    "(28, 1)",
+    "(31, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(67, 1)",
+    "(69, 0)",
+    "(70, 1)",
+    "(76, 2)",
+    "(79, 0)",
+    "(101, 0)",
+    "(104, 1)",
+    "(111, 0)",
+    "(113, 0)",
+    "(120, 0)",
+    "(121, 1)"
+   ],
+   "of the 38 fields of the point": 21,
+   "U(1) rank of the fields on": 14,
+   "D cone": true,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(20, 0)": 3,
+    "(23, 2)": 2,
+    "(27, 2)": 4,
+    "(33, 1)": 5,
+    "(58, 0)": 9,
+    "(62, 0)": 2,
+    "(64, 0)": 11,
+    "(65, 0)": 15,
+    "(90, 0)": 4,
+    "(92, 2)": 3,
+    "(115, 2)": 2,
+    "(121, 0)": 2,
+    "(123, 0)": 13,
+    "(131, 0)": 7
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     1,
+     2,
+     2
+    ],
+    "d even": [
+     5,
+     5,
+     6
+    ],
+    "Higgs": [
+     2,
+     3,
+     4
+    ],
+    "L": [
+     1,
+     1,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d even",
+    "L"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d odd",
+    "d even",
+    "L"
+   ]
+  },
+  {
+   "order kind": 0,
+   "seed": 16,
+   "fields on": 36,
+   "on": [
+    "(0, 0)",
+    "(0, 5)",
+    "(1, 0)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(9, 0)",
+    "(27, 2)",
+    "(31, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(61, 1)",
+    "(62, 0)",
+    "(64, 0)",
+    "(65, 0)",
+    "(67, 1)",
+    "(69, 0)",
+    "(70, 1)",
+    "(76, 2)",
+    "(80, 0)",
+    "(87, 1)",
+    "(90, 0)",
+    "(91, 0)",
+    "(92, 1)",
+    "(94, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(113, 0)",
+    "(116, 0)",
+    "(121, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 27,
+   "U(1) rank of the fields on": 14,
+   "D cone": true,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(20, 0)": 3,
+    "(23, 1)": 3,
+    "(23, 4)": 2,
+    "(59, 2)": 6,
+    "(60, 0)": 8,
+    "(101, 0)": 12,
+    "(112, 0)": 2,
+    "(115, 2)": 2,
+    "(120, 0)": 2,
+    "(123, 0)": 3,
+    "(124, 0)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     2,
+     2,
+     2
+    ],
+    "d even": [
+     5,
+     5,
+     6
+    ],
+    "Higgs": [
+     3,
+     3,
+     4
+    ],
+    "L": [
+     2,
+     2,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d even"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d even"
+   ]
+  },
+  {
+   "order kind": 1,
+   "seed": 17,
+   "fields on": 32,
+   "on": [
+    "(0, 2)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(9, 0)",
+    "(20, 0)",
+    "(23, 2)",
+    "(28, 1)",
+    "(31, 1)",
+    "(52, 0)",
+    "(54, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(62, 0)",
+    "(64, 0)",
+    "(65, 0)",
+    "(69, 0)",
+    "(76, 2)",
+    "(79, 0)",
+    "(80, 0)",
+    "(90, 0)",
+    "(92, 1)",
+    "(101, 0)",
+    "(111, 0)",
+    "(113, 0)",
+    "(115, 1)",
+    "(116, 0)",
+    "(121, 1)",
+    "(123, 0)",
+    "(124, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 23,
+   "U(1) rank of the fields on": 14,
+   "D cone": true,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 0)": 23,
+    "(1, 0)": 19,
+    "(10, 1)": 2,
+    "(23, 1)": 3,
+    "(27, 2)": 8,
+    "(33, 1)": 4,
+    "(67, 1)": 2,
+    "(70, 1)": 2,
+    "(87, 1)": 2,
+    "(91, 0)": 2,
+    "(120, 0)": 2,
+    "(121, 0)": 23
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     0,
+     0,
+     1
+    ],
+    "d odd": [
+     2,
+     2,
+     2
+    ],
+    "d even": [
+     5,
+     6,
+     6
+    ],
+    "Higgs": [
+     1,
+     2,
+     4
+    ],
+    "L": [
+     1,
+     2,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     0,
+     0,
+     1
+    ],
+    "octet": [
+     0,
+     0,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "Q",
+    "W3",
+    "octet"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "Q",
+    "d even",
+    "L",
+    "W3",
+    "octet"
+   ]
+  },
+  {
+   "order kind": 2,
+   "seed": 18,
+   "fields on": 29,
+   "on": [
+    "(1, 0)",
+    "(2, 0)",
+    "(4, 1)",
+    "(4, 2)",
+    "(9, 0)",
+    "(10, 1)",
+    "(20, 0)",
+    "(35, 1)",
+    "(48, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(64, 0)",
+    "(67, 1)",
+    "(70, 1)",
+    "(76, 2)",
+    "(80, 0)",
+    "(92, 1)",
+    "(92, 2)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(115, 1)",
+    "(115, 2)",
+    "(116, 0)",
+    "(120, 0)",
+    "(121, 0)",
+    "(121, 1)",
+    "(123, 0)"
+   ],
+   "of the 38 fields of the point": 17,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 0)": 2,
+    "(0, 2)": 2,
+    "(3, 0)": 9,
+    "(23, 1)": 7,
+    "(23, 2)": 2,
+    "(23, 4)": 2,
+    "(52, 0)": 3,
+    "(62, 0)": 2,
+    "(79, 0)": 2,
+    "(87, 1)": 6,
+    "(91, 0)": 2,
+    "(111, 0)": 3,
+    "(112, 0)": 2,
+    "(113, 0)": 3,
+    "(131, 0)": 4
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     2,
+     2,
+     2
+    ],
+    "d even": [
+     3,
+     3,
+     6
+    ],
+    "Higgs": [
+     2,
+     2,
+     4
+    ],
+    "L": [
+     1,
+     1,
+     2
+    ],
+    "e": [
+     1,
+     1,
+     2
+    ],
+    "W3": [
+     0,
+     0,
+     1
+    ],
+    "octet": [
+     0,
+     0,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d even",
+    "L",
+    "e",
+    "W3",
+    "octet"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d even",
+    "L",
+    "e",
+    "W3",
+    "octet"
+   ]
+  },
+  {
+   "order kind": 3,
+   "seed": 19,
+   "fields on": 36,
+   "on": [
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(4, 2)",
+    "(9, 0)",
+    "(10, 1)",
+    "(20, 0)",
+    "(23, 2)",
+    "(23, 4)",
+    "(27, 2)",
+    "(28, 1)",
+    "(31, 1)",
+    "(31, 2)",
+    "(33, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(60, 0)",
+    "(61, 1)",
+    "(64, 0)",
+    "(70, 1)",
+    "(72, 0)",
+    "(73, 0)",
+    "(79, 0)",
+    "(87, 1)",
+    "(92, 1)",
+    "(92, 2)",
+    "(101, 0)",
+    "(101, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(116, 0)",
+    "(120, 0)",
+    "(123, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 24,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 0)": 2,
+    "(0, 2)": 2,
+    "(1, 0)": 2,
+    "(58, 0)": 5,
+    "(62, 0)": 2,
+    "(80, 0)": 2,
+    "(90, 0)": 4,
+    "(94, 0)": 6,
+    "(110, 0)": 2,
+    "(113, 0)": 3,
+    "(115, 1)": 3,
+    "(115, 2)": 3,
+    "(121, 0)": 2,
+    "(121, 1)": 2,
+    "(124, 0)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     0,
+     0,
+     2
+    ],
+    "d even": [
+     5,
+     5,
+     6
+    ],
+    "Higgs": [
+     2,
+     2,
+     4
+    ],
+    "L": [
+     2,
+     2,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d odd",
+    "d even"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d odd",
+    "d even"
+   ]
+  },
+  {
+   "order kind": 0,
+   "seed": 20,
+   "fields on": 27,
+   "on": [
+    "(0, 2)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(9, 0)",
+    "(23, 1)",
+    "(23, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(67, 1)",
+    "(76, 2)",
+    "(101, 0)",
+    "(111, 0)",
+    "(112, 0)",
+    "(113, 0)",
+    "(116, 0)",
+    "(123, 0)",
+    "(124, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 20,
+   "U(1) rank of the fields on": 14,
+   "D cone": true,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(4, 2)": 69,
+    "(10, 1)": 2,
+    "(20, 0)": 3,
+    "(23, 4)": 29,
+    "(28, 1)": 28,
+    "(31, 1)": 5,
+    "(64, 0)": 7,
+    "(80, 0)": 18,
+    "(87, 1)": 2,
+    "(90, 0)": 6,
+    "(91, 0)": 2,
+    "(92, 1)": 3,
+    "(101, 1)": 29,
+    "(104, 1)": 32,
+    "(115, 1)": 2,
+    "(121, 0)": 17
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     1,
+     1,
+     2
+    ],
+    "d even": [
+     4,
+     6,
+     6
+    ],
+    "Higgs": [
+     2,
+     3,
+     4
+    ],
+    "L": [
+     2,
+     2,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d odd"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d odd",
+    "d even"
+   ]
+  },
+  {
+   "order kind": 1,
+   "seed": 21,
+   "fields on": 33,
+   "on": [
+    "(2, 0)",
+    "(4, 2)",
+    "(9, 0)",
+    "(20, 0)",
+    "(23, 1)",
+    "(23, 4)",
+    "(28, 1)",
+    "(31, 1)",
+    "(33, 1)",
+    "(48, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(59, 2)",
+    "(62, 0)",
+    "(64, 0)",
+    "(65, 0)",
+    "(67, 1)",
+    "(69, 0)",
+    "(70, 1)",
+    "(72, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(87, 1)",
+    "(92, 1)",
+    "(94, 0)",
+    "(101, 0)",
+    "(110, 0)",
+    "(112, 0)",
+    "(115, 1)",
+    "(121, 1)",
+    "(123, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 24,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 2)": 2,
+    "(0, 5)": 2,
+    "(1, 0)": 2,
+    "(3, 0)": 2,
+    "(4, 1)": 7,
+    "(23, 2)": 2,
+    "(60, 0)": 4,
+    "(73, 0)": 2,
+    "(90, 0)": 5,
+    "(91, 0)": 2,
+    "(113, 0)": 3,
+    "(116, 0)": 3,
+    "(120, 0)": 2,
+    "(121, 0)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     2,
+     2,
+     2
+    ],
+    "d even": [
+     2,
+     2,
+     6
+    ],
+    "Higgs": [
+     2,
+     2,
+     4
+    ],
+    "L": [
+     1,
+     2,
+     2
+    ],
+    "e": [
+     1,
+     1,
+     2
+    ],
+    "W3": [
+     0,
+     0,
+     1
+    ],
+    "octet": [
+     0,
+     0,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d even",
+    "e",
+    "W3",
+    "octet"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d even",
+    "L",
+    "e",
+    "W3",
+    "octet"
+   ]
+  },
+  {
+   "order kind": 2,
+   "seed": 22,
+   "fields on": 32,
+   "on": [
+    "(1, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(10, 1)",
+    "(23, 1)",
+    "(23, 2)",
+    "(23, 4)",
+    "(28, 1)",
+    "(31, 1)",
+    "(31, 2)",
+    "(35, 1)",
+    "(52, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(58, 0)",
+    "(60, 0)",
+    "(62, 0)",
+    "(67, 1)",
+    "(76, 2)",
+    "(79, 0)",
+    "(87, 1)",
+    "(90, 0)",
+    "(92, 1)",
+    "(92, 2)",
+    "(104, 1)",
+    "(112, 0)",
+    "(116, 0)",
+    "(121, 0)",
+    "(121, 1)",
+    "(123, 0)",
+    "(124, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 17,
+   "U(1) rank of the fields on": 14,
+   "D cone": true,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(2, 0)": 14,
+    "(20, 0)": 4,
+    "(33, 1)": 11,
+    "(48, 0)": 9,
+    "(54, 0)": 7,
+    "(64, 0)": 11,
+    "(70, 1)": 2,
+    "(73, 0)": 12,
+    "(80, 0)": 2,
+    "(101, 0)": 4,
+    "(101, 1)": 4,
+    "(111, 0)": 2,
+    "(120, 0)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     1,
+     2,
+     2
+    ],
+    "d even": [
+     1,
+     2,
+     6
+    ],
+    "Higgs": [
+     1,
+     3,
+     4
+    ],
+    "L": [
+     1,
+     2,
+     2
+    ],
+    "e": [
+     1,
+     1,
+     2
+    ],
+    "W3": [
+     0,
+     0,
+     1
+    ],
+    "octet": [
+     0,
+     0,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d even",
+    "e",
+    "W3",
+    "octet"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d odd",
+    "d even",
+    "L",
+    "e",
+    "W3",
+    "octet"
+   ]
+  },
+  {
+   "order kind": 3,
+   "seed": 23,
+   "fields on": 24,
+   "on": [
+    "(0, 0)",
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 2)",
+    "(20, 0)",
+    "(27, 2)",
+    "(31, 1)",
+    "(33, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(61, 1)",
+    "(64, 0)",
+    "(69, 0)",
+    "(72, 0)",
+    "(73, 0)",
+    "(87, 1)",
+    "(101, 0)",
+    "(104, 1)",
+    "(111, 0)",
+    "(115, 2)",
+    "(123, 0)"
+   ],
+   "of the 38 fields of the point": 17,
+   "U(1) rank of the fields on": 14,
+   "D cone": true,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(4, 1)": 9,
+    "(10, 1)": 2,
+    "(23, 1)": 4,
+    "(23, 4)": 3,
+    "(52, 0)": 9,
+    "(62, 0)": 5,
+    "(67, 1)": 2,
+    "(70, 1)": 13,
+    "(79, 0)": 3,
+    "(92, 2)": 7,
+    "(94, 0)": 9,
+    "(110, 0)": 2,
+    "(112, 0)": 2,
+    "(113, 0)": 3,
+    "(115, 1)": 9,
+    "(120, 0)": 10,
+    "(121, 1)": 8,
+    "(124, 0)": 2,
+    "(131, 0)": 4
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     2,
+     2,
+     2
+    ],
+    "d even": [
+     5,
+     5,
+     6
+    ],
+    "Higgs": [
+     2,
+     2,
+     4
+    ],
+    "L": [
+     0,
+     1,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d even",
+    "L"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d even",
+    "L"
+   ]
+  },
+  {
+   "order kind": 0,
+   "seed": 24,
+   "fields on": 30,
+   "on": [
+    "(0, 2)",
+    "(1, 0)",
+    "(2, 0)",
+    "(3, 0)",
+    "(10, 1)",
+    "(20, 0)",
+    "(23, 1)",
+    "(28, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(56, 0)",
+    "(59, 2)",
+    "(62, 0)",
+    "(64, 0)",
+    "(65, 0)",
+    "(67, 1)",
+    "(70, 1)",
+    "(72, 0)",
+    "(73, 0)",
+    "(79, 0)",
+    "(90, 0)",
+    "(91, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(116, 0)",
+    "(120, 0)",
+    "(121, 1)",
+    "(124, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 20,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(4, 1)": 2,
+    "(9, 0)": 2,
+    "(23, 2)": 2,
+    "(31, 1)": 6,
+    "(52, 0)": 3,
+    "(58, 0)": 5,
+    "(60, 0)": 7,
+    "(80, 0)": 2,
+    "(87, 1)": 2,
+    "(92, 1)": 3,
+    "(94, 0)": 6,
+    "(110, 0)": 2,
+    "(112, 0)": 2,
+    "(113, 0)": 2,
+    "(115, 1)": 2,
+    "(123, 0)": 3
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     0,
+     0,
+     2
+    ],
+    "d even": [
+     5,
+     5,
+     6
+    ],
+    "Higgs": [
+     3,
+     3,
+     4
+    ],
+    "L": [
+     0,
+     0,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d odd",
+    "d even",
+    "L"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d odd",
+    "d even",
+    "L"
+   ]
+  },
+  {
+   "order kind": 1,
+   "seed": 25,
+   "fields on": 34,
+   "on": [
+    "(0, 2)",
+    "(2, 0)",
+    "(3, 0)",
+    "(20, 0)",
+    "(23, 1)",
+    "(23, 4)",
+    "(27, 2)",
+    "(31, 1)",
+    "(33, 1)",
+    "(48, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(61, 1)",
+    "(62, 0)",
+    "(64, 0)",
+    "(65, 0)",
+    "(69, 0)",
+    "(72, 0)",
+    "(73, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(87, 1)",
+    "(90, 0)",
+    "(91, 0)",
+    "(92, 1)",
+    "(94, 0)",
+    "(101, 0)",
+    "(112, 0)",
+    "(115, 1)",
+    "(120, 0)",
+    "(123, 0)",
+    "(124, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 27,
+   "U(1) rank of the fields on": 14,
+   "D cone": true,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 0)": 3,
+    "(0, 5)": 2,
+    "(4, 2)": 6,
+    "(9, 0)": 2,
+    "(23, 2)": 3,
+    "(28, 1)": 4,
+    "(59, 2)": 3,
+    "(60, 0)": 4,
+    "(67, 1)": 2,
+    "(110, 0)": 2,
+    "(111, 0)": 2,
+    "(113, 0)": 2,
+    "(121, 1)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     2,
+     2,
+     2
+    ],
+    "d even": [
+     4,
+     4,
+     6
+    ],
+    "Higgs": [
+     3,
+     3,
+     4
+    ],
+    "L": [
+     1,
+     1,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d even",
+    "L"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d even",
+    "L"
+   ]
+  },
+  {
+   "order kind": 2,
+   "seed": 26,
+   "fields on": 37,
+   "on": [
+    "(0, 0)",
+    "(0, 2)",
+    "(1, 0)",
+    "(2, 0)",
+    "(4, 1)",
+    "(4, 2)",
+    "(20, 0)",
+    "(23, 1)",
+    "(23, 2)",
+    "(23, 4)",
+    "(27, 2)",
+    "(28, 1)",
+    "(35, 1)",
+    "(52, 0)",
+    "(56, 0)",
+    "(60, 0)",
+    "(61, 1)",
+    "(64, 0)",
+    "(69, 0)",
+    "(73, 0)",
+    "(76, 2)",
+    "(79, 0)",
+    "(80, 0)",
+    "(92, 1)",
+    "(92, 2)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(113, 0)",
+    "(115, 1)",
+    "(115, 2)",
+    "(116, 0)",
+    "(121, 0)",
+    "(121, 1)",
+    "(124, 0)"
+   ],
+   "of the 38 fields of the point": 19,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 5)": 2,
+    "(3, 0)": 8,
+    "(10, 1)": 2,
+    "(31, 1)": 5,
+    "(31, 2)": 5,
+    "(33, 1)": 4,
+    "(48, 0)": 3,
+    "(54, 0)": 4,
+    "(58, 0)": 6,
+    "(59, 2)": 3,
+    "(62, 0)": 5,
+    "(67, 1)": 2,
+    "(70, 1)": 2,
+    "(87, 1)": 2,
+    "(90, 0)": 4,
+    "(91, 0)": 2,
+    "(110, 0)": 2,
+    "(120, 0)": 3,
+    "(131, 0)": 6
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     1,
+     1,
+     2
+    ],
+    "d even": [
+     2,
+     3,
+     6
+    ],
+    "Higgs": [
+     0,
+     1,
+     4
+    ],
+    "L": [
+     2,
+     2,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     0,
+     0,
+     1
+    ],
+    "octet": [
+     0,
+     0,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d odd",
+    "d even",
+    "W3",
+    "octet"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d odd",
+    "d even",
+    "W3",
+    "octet"
+   ]
+  },
+  {
+   "order kind": 3,
+   "seed": 27,
+   "fields on": 24,
+   "on": [
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 2)",
+    "(10, 1)",
+    "(23, 4)",
+    "(31, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(60, 0)",
+    "(69, 0)",
+    "(70, 1)",
+    "(76, 2)",
+    "(92, 2)",
+    "(101, 0)",
+    "(104, 1)",
+    "(110, 0)",
+    "(111, 0)",
+    "(113, 0)",
+    "(120, 0)",
+    "(123, 0)",
+    "(124, 0)"
+   ],
+   "of the 38 fields of the point": 15,
+   "U(1) rank of the fields on": 14,
+   "D cone": true,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 0)": 2,
+    "(20, 0)": 3,
+    "(28, 1)": 12,
+    "(31, 2)": 6,
+    "(33, 1)": 9,
+    "(57, 0)": 8,
+    "(59, 2)": 10,
+    "(67, 1)": 11,
+    "(72, 0)": 2,
+    "(73, 0)": 2,
+    "(87, 1)": 2,
+    "(91, 0)": 2,
+    "(101, 1)": 12,
+    "(115, 1)": 9,
+    "(121, 0)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     1,
+     1,
+     2
+    ],
+    "d even": [
+     5,
+     5,
+     6
+    ],
+    "Higgs": [
+     2,
+     2,
+     4
+    ],
+    "L": [
+     1,
+     2,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d odd",
+    "d even"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d odd",
+    "d even",
+    "L"
+   ]
+  },
+  {
+   "order kind": 0,
+   "seed": 28,
+   "fields on": 31,
+   "on": [
+    "(0, 0)",
+    "(0, 2)",
+    "(1, 0)",
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(59, 2)",
+    "(61, 1)",
+    "(62, 0)",
+    "(64, 0)",
+    "(65, 0)",
+    "(67, 1)",
+    "(70, 1)",
+    "(80, 0)",
+    "(87, 1)",
+    "(90, 0)",
+    "(91, 0)",
+    "(94, 0)",
+    "(104, 1)",
+    "(111, 0)",
+    "(113, 0)",
+    "(116, 0)",
+    "(121, 0)",
+    "(121, 1)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 24,
+   "U(1) rank of the fields on": 14,
+   "D cone": true,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(20, 0)": 3,
+    "(23, 2)": 2,
+    "(23, 4)": 2,
+    "(60, 0)": 8,
+    "(69, 0)": 6,
+    "(101, 0)": 15,
+    "(101, 1)": 15,
+    "(112, 0)": 2,
+    "(115, 1)": 2,
+    "(115, 2)": 2,
+    "(120, 0)": 2,
+    "(123, 0)": 3,
+    "(124, 0)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     2,
+     2,
+     2
+    ],
+    "d even": [
+     5,
+     5,
+     6
+    ],
+    "Higgs": [
+     3,
+     3,
+     4
+    ],
+    "L": [
+     2,
+     2,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d even"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d even"
+   ]
+  },
+  {
+   "order kind": 1,
+   "seed": 29,
+   "fields on": 32,
+   "on": [
+    "(0, 0)",
+    "(0, 2)",
+    "(1, 0)",
+    "(2, 0)",
+    "(23, 2)",
+    "(23, 4)",
+    "(31, 1)",
+    "(31, 2)",
+    "(33, 1)",
+    "(35, 1)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(62, 0)",
+    "(64, 0)",
+    "(65, 0)",
+    "(67, 1)",
+    "(69, 0)",
+    "(72, 0)",
+    "(76, 2)",
+    "(79, 0)",
+    "(90, 0)",
+    "(92, 1)",
+    "(92, 2)",
+    "(94, 0)",
+    "(111, 0)",
+    "(113, 0)",
+    "(120, 0)",
+    "(123, 0)",
+    "(124, 0)"
+   ],
+   "of the 38 fields of the point": 23,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(9, 0)": 2,
+    "(23, 1)": 3,
+    "(28, 1)": 5,
+    "(52, 0)": 3,
+    "(87, 1)": 2,
+    "(91, 0)": 2,
+    "(101, 0)": 4,
+    "(101, 1)": 4,
+    "(115, 1)": 2,
+    "(115, 2)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     1,
+     1,
+     2
+    ],
+    "d even": [
+     3,
+     3,
+     6
+    ],
+    "Higgs": [
+     1,
+     1,
+     4
+    ],
+    "L": [
+     2,
+     2,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     0,
+     0,
+     1
+    ],
+    "octet": [
+     0,
+     0,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d odd",
+    "d even",
+    "W3",
+    "octet"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d odd",
+    "d even",
+    "W3",
+    "octet"
+   ]
+  },
+  {
+   "order kind": 2,
+   "seed": 30,
+   "fields on": 34,
+   "on": [
+    "(3, 0)",
+    "(4, 1)",
+    "(4, 2)",
+    "(20, 0)",
+    "(23, 2)",
+    "(23, 4)",
+    "(28, 1)",
+    "(31, 1)",
+    "(31, 2)",
+    "(33, 1)",
+    "(57, 0)",
+    "(58, 0)",
+    "(62, 0)",
+    "(64, 0)",
+    "(65, 0)",
+    "(70, 1)",
+    "(73, 0)",
+    "(76, 2)",
+    "(79, 0)",
+    "(87, 1)",
+    "(90, 0)",
+    "(91, 0)",
+    "(92, 1)",
+    "(92, 2)",
+    "(101, 0)",
+    "(101, 1)",
+    "(110, 0)",
+    "(112, 0)",
+    "(115, 1)",
+    "(115, 2)",
+    "(116, 0)",
+    "(120, 0)",
+    "(124, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 18,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(1, 0)": 2,
+    "(2, 0)": 2,
+    "(9, 0)": 2,
+    "(35, 1)": 4,
+    "(48, 0)": 3,
+    "(52, 0)": 3,
+    "(72, 0)": 2,
+    "(94, 0)": 9,
+    "(111, 0)": 2,
+    "(113, 0)": 2,
+    "(121, 0)": 2,
+    "(121, 1)": 2,
+    "(123, 0)": 3
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     0,
+     0,
+     1
+    ],
+    "d odd": [
+     0,
+     0,
+     2
+    ],
+    "d even": [
+     3,
+     3,
+     6
+    ],
+    "Higgs": [
+     2,
+     2,
+     4
+    ],
+    "L": [
+     1,
+     1,
+     2
+    ],
+    "e": [
+     1,
+     1,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "Q",
+    "d odd",
+    "d even",
+    "L",
+    "e"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "Q",
+    "d odd",
+    "d even",
+    "L",
+    "e"
+   ]
+  },
+  {
+   "order kind": 3,
+   "seed": 31,
+   "fields on": 20,
+   "on": [
+    "(1, 0)",
+    "(2, 0)",
+    "(3, 0)",
+    "(23, 1)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(56, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(67, 1)",
+    "(79, 0)",
+    "(92, 1)",
+    "(104, 1)",
+    "(110, 0)",
+    "(111, 0)",
+    "(116, 0)",
+    "(120, 0)",
+    "(123, 0)",
+    "(124, 0)"
+   ],
+   "of the 38 fields of the point": 13,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(52, 0)": 3,
+    "(72, 0)": 2,
+    "(73, 0)": 2,
+    "(87, 1)": 2,
+    "(90, 0)": 6,
+    "(94, 0)": 6
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     0,
+     0,
+     2
+    ],
+    "d even": [
+     3,
+     3,
+     6
+    ],
+    "Higgs": [
+     2,
+     2,
+     4
+    ],
+    "L": [
+     1,
+     1,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d odd",
+    "d even",
+    "L"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d odd",
+    "d even",
+    "L"
+   ]
+  },
+  {
+   "order kind": 0,
+   "seed": 32,
+   "fields on": 35,
+   "on": [
+    "(0, 2)",
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(23, 2)",
+    "(31, 1)",
+    "(33, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(62, 0)",
+    "(64, 0)",
+    "(65, 0)",
+    "(70, 1)",
+    "(72, 0)",
+    "(73, 0)",
+    "(79, 0)",
+    "(80, 0)",
+    "(87, 1)",
+    "(90, 0)",
+    "(91, 0)",
+    "(94, 0)",
+    "(104, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(113, 0)",
+    "(115, 1)",
+    "(120, 0)",
+    "(123, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 28,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(1, 0)": 2,
+    "(9, 0)": 2,
+    "(10, 1)": 2,
+    "(20, 0)": 3,
+    "(28, 1)": 4,
+    "(61, 1)": 3,
+    "(67, 1)": 2,
+    "(69, 0)": 2,
+    "(101, 1)": 3,
+    "(110, 0)": 2,
+    "(116, 0)": 3,
+    "(121, 1)": 2,
+    "(124, 0)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     1,
+     1,
+     2
+    ],
+    "d even": [
+     5,
+     5,
+     6
+    ],
+    "Higgs": [
+     3,
+     3,
+     4
+    ],
+    "L": [
+     2,
+     2,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d odd",
+    "d even"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d odd",
+    "d even"
+   ]
+  },
+  {
+   "order kind": 1,
+   "seed": 33,
+   "fields on": 34,
+   "on": [
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(23, 4)",
+    "(27, 2)",
+    "(28, 1)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(54, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(62, 0)",
+    "(64, 0)",
+    "(65, 0)",
+    "(67, 1)",
+    "(70, 1)",
+    "(76, 2)",
+    "(80, 0)",
+    "(87, 1)",
+    "(90, 0)",
+    "(91, 0)",
+    "(92, 1)",
+    "(101, 1)",
+    "(104, 1)",
+    "(110, 0)",
+    "(111, 0)",
+    "(112, 0)",
+    "(113, 0)",
+    "(115, 2)",
+    "(116, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 24,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 0)": 2,
+    "(1, 0)": 2,
+    "(57, 0)": 8,
+    "(72, 0)": 2,
+    "(73, 0)": 2,
+    "(121, 0)": 2,
+    "(123, 0)": 3,
+    "(124, 0)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     0,
+     0,
+     1
+    ],
+    "d odd": [
+     2,
+     2,
+     2
+    ],
+    "d even": [
+     5,
+     5,
+     6
+    ],
+    "Higgs": [
+     3,
+     3,
+     4
+    ],
+    "L": [
+     1,
+     1,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "Q",
+    "d even",
+    "L"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "Q",
+    "d even",
+    "L"
+   ]
+  },
+  {
+   "order kind": 2,
+   "seed": 34,
+   "fields on": 24,
+   "on": [
+    "(1, 0)",
+    "(2, 0)",
+    "(4, 2)",
+    "(20, 0)",
+    "(23, 1)",
+    "(23, 2)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(67, 1)",
+    "(70, 1)",
+    "(72, 0)",
+    "(79, 0)",
+    "(87, 1)",
+    "(90, 0)",
+    "(91, 0)",
+    "(92, 2)",
+    "(111, 0)",
+    "(113, 0)",
+    "(115, 1)",
+    "(120, 0)"
+   ],
+   "of the 38 fields of the point": 15,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 2)": 2,
+    "(56, 0)": 3,
+    "(101, 1)": 3,
+    "(112, 0)": 2,
+    "(121, 1)": 2,
+    "(124, 0)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     0,
+     0,
+     1
+    ],
+    "d odd": [
+     0,
+     0,
+     2
+    ],
+    "d even": [
+     2,
+     2,
+     6
+    ],
+    "Higgs": [
+     1,
+     1,
+     4
+    ],
+    "L": [
+     0,
+     0,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     0,
+     0,
+     1
+    ],
+    "octet": [
+     0,
+     0,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "Q",
+    "d odd",
+    "d even",
+    "L",
+    "W3",
+    "octet"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "Q",
+    "d odd",
+    "d even",
+    "L",
+    "W3",
+    "octet"
+   ]
+  },
+  {
+   "order kind": 3,
+   "seed": 35,
+   "fields on": 36,
+   "on": [
+    "(0, 0)",
+    "(0, 5)",
+    "(1, 0)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(9, 0)",
+    "(10, 1)",
+    "(23, 2)",
+    "(27, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(60, 0)",
+    "(62, 0)",
+    "(64, 0)",
+    "(65, 0)",
+    "(67, 1)",
+    "(69, 0)",
+    "(70, 1)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(91, 0)",
+    "(92, 1)",
+    "(94, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(115, 1)",
+    "(116, 0)",
+    "(121, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 24,
+   "U(1) rank of the fields on": 14,
+   "D cone": true,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 2)": 2,
+    "(4, 2)": 2,
+    "(23, 1)": 3,
+    "(23, 4)": 2,
+    "(31, 1)": 10,
+    "(61, 1)": 8,
+    "(79, 0)": 2,
+    "(92, 2)": 3,
+    "(112, 0)": 2,
+    "(115, 2)": 2,
+    "(120, 0)": 2,
+    "(121, 1)": 2,
+    "(123, 0)": 3
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     2,
+     2,
+     2
+    ],
+    "d even": [
+     4,
+     4,
+     6
+    ],
+    "Higgs": [
+     2,
+     2,
+     4
+    ],
+    "L": [
+     2,
+     2,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d even"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d even"
+   ]
+  },
+  {
+   "order kind": 0,
+   "seed": 36,
+   "fields on": 30,
+   "on": [
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(4, 2)",
+    "(9, 0)",
+    "(10, 1)",
+    "(20, 0)",
+    "(27, 2)",
+    "(33, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(61, 1)",
+    "(62, 0)",
+    "(69, 0)",
+    "(70, 1)",
+    "(72, 0)",
+    "(73, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(91, 0)",
+    "(94, 0)",
+    "(111, 0)",
+    "(112, 0)",
+    "(116, 0)",
+    "(124, 0)"
+   ],
+   "of the 38 fields of the point": 23,
+   "U(1) rank of the fields on": 14,
+   "D cone": true,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 0)": 2,
+    "(0, 2)": 2,
+    "(0, 5)": 2,
+    "(1, 0)": 2,
+    "(23, 1)": 4,
+    "(28, 1)": 4,
+    "(31, 1)": 7,
+    "(31, 2)": 7,
+    "(60, 0)": 4,
+    "(65, 0)": 5,
+    "(67, 1)": 5,
+    "(79, 0)": 2,
+    "(87, 1)": 2,
+    "(101, 0)": 6,
+    "(101, 1)": 6,
+    "(110, 0)": 2,
+    "(113, 0)": 2,
+    "(120, 0)": 2,
+    "(123, 0)": 3
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     2,
+     2,
+     2
+    ],
+    "d even": [
+     4,
+     5,
+     6
+    ],
+    "Higgs": [
+     3,
+     3,
+     4
+    ],
+    "L": [
+     0,
+     0,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d even",
+    "L"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d even",
+    "L"
+   ]
+  },
+  {
+   "order kind": 1,
+   "seed": 37,
+   "fields on": 31,
+   "on": [
+    "(0, 0)",
+    "(0, 2)",
+    "(2, 0)",
+    "(4, 1)",
+    "(4, 2)",
+    "(9, 0)",
+    "(20, 0)",
+    "(27, 2)",
+    "(31, 1)",
+    "(31, 2)",
+    "(35, 1)",
+    "(56, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(62, 0)",
+    "(64, 0)",
+    "(65, 0)",
+    "(69, 0)",
+    "(70, 1)",
+    "(76, 2)",
+    "(87, 1)",
+    "(90, 0)",
+    "(104, 1)",
+    "(110, 0)",
+    "(112, 0)",
+    "(121, 0)",
+    "(121, 1)",
+    "(123, 0)",
+    "(124, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 22,
+   "U(1) rank of the fields on": 14,
+   "D cone": true,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 5)": 2,
+    "(1, 0)": 2,
+    "(10, 1)": 2,
+    "(23, 2)": 2,
+    "(23, 4)": 2,
+    "(54, 0)": 23,
+    "(73, 0)": 2,
+    "(79, 0)": 4,
+    "(111, 0)": 2,
+    "(116, 0)": 3,
+    "(120, 0)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     1,
+     2,
+     2
+    ],
+    "d even": [
+     4,
+     4,
+     6
+    ],
+    "Higgs": [
+     0,
+     0,
+     4
+    ],
+    "L": [
+     1,
+     1,
+     2
+    ],
+    "e": [
+     1,
+     2,
+     2
+    ],
+    "W3": [
+     0,
+     0,
+     1
+    ],
+    "octet": [
+     0,
+     0,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d even",
+    "L",
+    "W3",
+    "octet"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d odd",
+    "d even",
+    "L",
+    "e",
+    "W3",
+    "octet"
+   ]
+  },
+  {
+   "order kind": 2,
+   "seed": 38,
+   "fields on": 28,
+   "on": [
+    "(0, 2)",
+    "(1, 0)",
+    "(23, 4)",
+    "(28, 1)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(62, 0)",
+    "(64, 0)",
+    "(65, 0)",
+    "(67, 1)",
+    "(69, 0)",
+    "(76, 2)",
+    "(79, 0)",
+    "(87, 1)",
+    "(90, 0)",
+    "(92, 1)",
+    "(94, 0)",
+    "(101, 1)",
+    "(115, 2)",
+    "(120, 0)",
+    "(123, 0)",
+    "(124, 0)"
+   ],
+   "of the 38 fields of the point": 19,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 0)": 2,
+    "(9, 0)": 2,
+    "(23, 1)": 3,
+    "(23, 2)": 3,
+    "(52, 0)": 3,
+    "(101, 0)": 3,
+    "(111, 0)": 2,
+    "(115, 1)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     0,
+     0,
+     2
+    ],
+    "d even": [
+     2,
+     2,
+     6
+    ],
+    "Higgs": [
+     1,
+     1,
+     4
+    ],
+    "L": [
+     0,
+     0,
+     2
+    ],
+    "e": [
+     1,
+     1,
+     2
+    ],
+    "W3": [
+     0,
+     0,
+     1
+    ],
+    "octet": [
+     0,
+     0,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d odd",
+    "d even",
+    "L",
+    "e",
+    "W3",
+    "octet"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d odd",
+    "d even",
+    "L",
+    "e",
+    "W3",
+    "octet"
+   ]
+  },
+  {
+   "order kind": 3,
+   "seed": 39,
+   "fields on": 25,
+   "on": [
+    "(0, 2)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(9, 0)",
+    "(23, 4)",
+    "(31, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(61, 1)",
+    "(64, 0)",
+    "(69, 0)",
+    "(70, 1)",
+    "(87, 1)",
+    "(92, 1)",
+    "(101, 1)",
+    "(110, 0)",
+    "(111, 0)",
+    "(115, 1)",
+    "(116, 0)",
+    "(121, 1)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 18,
+   "U(1) rank of the fields on": 14,
+   "D cone": true,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 0)": 3,
+    "(10, 1)": 2,
+    "(23, 2)": 2,
+    "(27, 2)": 11,
+    "(28, 1)": 9,
+    "(33, 1)": 10,
+    "(54, 0)": 7,
+    "(57, 0)": 13,
+    "(65, 0)": 6,
+    "(67, 1)": 2,
+    "(72, 0)": 2,
+    "(73, 0)": 2,
+    "(79, 0)": 3,
+    "(91, 0)": 2,
+    "(101, 0)": 19,
+    "(104, 1)": 10,
+    "(121, 0)": 2,
+    "(124, 0)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     1,
+     2,
+     2
+    ],
+    "d even": [
+     2,
+     2,
+     6
+    ],
+    "Higgs": [
+     1,
+     2,
+     4
+    ],
+    "L": [
+     2,
+     2,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d even"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d odd",
+    "d even"
+   ]
+  },
+  {
+   "order kind": 0,
+   "seed": 40,
+   "fields on": 18,
+   "on": [
+    "(2, 0)",
+    "(3, 0)",
+    "(31, 1)",
+    "(33, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(56, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(64, 0)",
+    "(67, 1)",
+    "(90, 0)",
+    "(92, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(121, 0)",
+    "(123, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 17,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(116, 0)": 6
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     0,
+     0,
+     2
+    ],
+    "d even": [
+     2,
+     2,
+     6
+    ],
+    "Higgs": [
+     1,
+     1,
+     4
+    ],
+    "L": [
+     0,
+     0,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d odd",
+    "d even",
+    "L"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d odd",
+    "d even",
+    "L"
+   ]
+  },
+  {
+   "order kind": 1,
+   "seed": 41,
+   "fields on": 40,
+   "on": [
+    "(0, 5)",
+    "(4, 1)",
+    "(4, 2)",
+    "(9, 0)",
+    "(10, 1)",
+    "(23, 2)",
+    "(23, 4)",
+    "(27, 2)",
+    "(31, 1)",
+    "(31, 2)",
+    "(33, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(58, 0)",
+    "(60, 0)",
+    "(61, 1)",
+    "(64, 0)",
+    "(67, 1)",
+    "(70, 1)",
+    "(72, 0)",
+    "(73, 0)",
+    "(76, 2)",
+    "(79, 0)",
+    "(87, 1)",
+    "(90, 0)",
+    "(91, 0)",
+    "(92, 1)",
+    "(92, 2)",
+    "(94, 0)",
+    "(110, 0)",
+    "(111, 0)",
+    "(113, 0)",
+    "(115, 1)",
+    "(115, 2)",
+    "(116, 0)",
+    "(120, 0)",
+    "(123, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 27,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 0)": 2,
+    "(0, 2)": 2,
+    "(2, 0)": 2,
+    "(3, 0)": 2,
+    "(62, 0)": 2,
+    "(80, 0)": 2,
+    "(101, 0)": 3,
+    "(101, 1)": 3,
+    "(121, 0)": 2,
+    "(121, 1)": 2,
+    "(124, 0)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     0,
+     0,
+     1
+    ],
+    "d odd": [
+     1,
+     1,
+     2
+    ],
+    "d even": [
+     3,
+     3,
+     6
+    ],
+    "Higgs": [
+     2,
+     2,
+     4
+    ],
+    "L": [
+     0,
+     0,
+     2
+    ],
+    "e": [
+     1,
+     1,
+     2
+    ],
+    "W3": [
+     0,
+     0,
+     1
+    ],
+    "octet": [
+     0,
+     0,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "Q",
+    "d odd",
+    "d even",
+    "L",
+    "e",
+    "W3",
+    "octet"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "Q",
+    "d odd",
+    "d even",
+    "L",
+    "e",
+    "W3",
+    "octet"
+   ]
+  },
+  {
+   "order kind": 2,
+   "seed": 42,
+   "fields on": 26,
+   "on": [
+    "(0, 0)",
+    "(0, 5)",
+    "(3, 0)",
+    "(4, 2)",
+    "(20, 0)",
+    "(23, 1)",
+    "(23, 2)",
+    "(31, 2)",
+    "(33, 1)",
+    "(54, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(60, 0)",
+    "(61, 1)",
+    "(73, 0)",
+    "(76, 2)",
+    "(87, 1)",
+    "(91, 0)",
+    "(101, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(113, 0)",
+    "(115, 2)",
+    "(116, 0)",
+    "(123, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 16,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 2)": 3,
+    "(10, 1)": 2,
+    "(23, 4)": 3,
+    "(27, 2)": 4,
+    "(35, 1)": 6,
+    "(48, 0)": 3,
+    "(67, 1)": 2,
+    "(69, 0)": 2,
+    "(94, 0)": 3,
+    "(121, 0)": 2,
+    "(124, 0)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     1,
+     1,
+     2
+    ],
+    "d even": [
+     2,
+     3,
+     6
+    ],
+    "Higgs": [
+     3,
+     3,
+     4
+    ],
+    "L": [
+     1,
+     1,
+     2
+    ],
+    "e": [
+     1,
+     1,
+     2
+    ],
+    "W3": [
+     0,
+     0,
+     1
+    ],
+    "octet": [
+     0,
+     0,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d odd",
+    "d even",
+    "L",
+    "e",
+    "W3",
+    "octet"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d odd",
+    "d even",
+    "L",
+    "e",
+    "W3",
+    "octet"
+   ]
+  },
+  {
+   "order kind": 3,
+   "seed": 43,
+   "fields on": 28,
+   "on": [
+    "(0, 2)",
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(20, 0)",
+    "(23, 2)",
+    "(27, 2)",
+    "(31, 2)",
+    "(33, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(59, 2)",
+    "(61, 1)",
+    "(62, 0)",
+    "(67, 1)",
+    "(69, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(91, 0)",
+    "(104, 1)",
+    "(111, 0)",
+    "(115, 2)",
+    "(120, 0)",
+    "(121, 1)",
+    "(124, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 20,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 0)": 2,
+    "(9, 0)": 2,
+    "(31, 1)": 12,
+    "(60, 0)": 4,
+    "(65, 0)": 16,
+    "(70, 1)": 2,
+    "(87, 1)": 2,
+    "(90, 0)": 12,
+    "(112, 0)": 2,
+    "(113, 0)": 2,
+    "(115, 1)": 2,
+    "(121, 0)": 2,
+    "(123, 0)": 4
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     1,
+     1,
+     2
+    ],
+    "d even": [
+     3,
+     3,
+     6
+    ],
+    "Higgs": [
+     2,
+     3,
+     4
+    ],
+    "L": [
+     0,
+     1,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d odd",
+    "d even",
+    "L"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d odd",
+    "d even",
+    "L"
+   ]
+  },
+  {
+   "order kind": 0,
+   "seed": 44,
+   "fields on": 39,
+   "on": [
+    "(0, 0)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 2)",
+    "(23, 1)",
+    "(23, 4)",
+    "(27, 2)",
+    "(31, 2)",
+    "(33, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(60, 0)",
+    "(62, 0)",
+    "(64, 0)",
+    "(65, 0)",
+    "(70, 1)",
+    "(72, 0)",
+    "(73, 0)",
+    "(76, 2)",
+    "(79, 0)",
+    "(80, 0)",
+    "(87, 1)",
+    "(90, 0)",
+    "(91, 0)",
+    "(92, 1)",
+    "(94, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(113, 0)",
+    "(115, 2)",
+    "(120, 0)",
+    "(121, 1)",
+    "(123, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 28,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(1, 0)": 2,
+    "(4, 1)": 6,
+    "(9, 0)": 2,
+    "(10, 1)": 2,
+    "(20, 0)": 3,
+    "(23, 2)": 2,
+    "(28, 1)": 4,
+    "(31, 1)": 5,
+    "(54, 0)": 4,
+    "(61, 1)": 3,
+    "(67, 1)": 2,
+    "(101, 0)": 3,
+    "(110, 0)": 2,
+    "(115, 1)": 2,
+    "(116, 0)": 3,
+    "(121, 0)": 2,
+    "(124, 0)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     1,
+     1,
+     2
+    ],
+    "d even": [
+     5,
+     5,
+     6
+    ],
+    "Higgs": [
+     3,
+     3,
+     4
+    ],
+    "L": [
+     2,
+     2,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d odd",
+    "d even"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d odd",
+    "d even"
+   ]
+  },
+  {
+   "order kind": 1,
+   "seed": 45,
+   "fields on": 28,
+   "on": [
+    "(0, 2)",
+    "(3, 0)",
+    "(4, 1)",
+    "(9, 0)",
+    "(27, 2)",
+    "(28, 1)",
+    "(31, 1)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(70, 1)",
+    "(72, 0)",
+    "(76, 2)",
+    "(79, 0)",
+    "(80, 0)",
+    "(87, 1)",
+    "(92, 1)",
+    "(94, 0)",
+    "(101, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(115, 1)",
+    "(120, 0)",
+    "(121, 1)"
+   ],
+   "of the 38 fields of the point": 24,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(1, 0)": 2,
+    "(10, 1)": 2,
+    "(23, 1)": 3,
+    "(23, 2)": 2,
+    "(48, 0)": 3,
+    "(62, 0)": 2,
+    "(67, 1)": 2,
+    "(91, 0)": 2,
+    "(110, 0)": 2,
+    "(124, 0)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     2,
+     2,
+     2
+    ],
+    "d even": [
+     2,
+     2,
+     6
+    ],
+    "Higgs": [
+     0,
+     0,
+     4
+    ],
+    "L": [
+     0,
+     0,
+     2
+    ],
+    "e": [
+     1,
+     1,
+     2
+    ],
+    "W3": [
+     0,
+     0,
+     1
+    ],
+    "octet": [
+     0,
+     0,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d even",
+    "L",
+    "e",
+    "W3",
+    "octet"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d even",
+    "L",
+    "e",
+    "W3",
+    "octet"
+   ]
+  },
+  {
+   "order kind": 2,
+   "seed": 46,
+   "fields on": 27,
+   "on": [
+    "(0, 0)",
+    "(3, 0)",
+    "(10, 1)",
+    "(23, 1)",
+    "(23, 4)",
+    "(27, 2)",
+    "(28, 1)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(62, 0)",
+    "(64, 0)",
+    "(65, 0)",
+    "(67, 1)",
+    "(69, 0)",
+    "(72, 0)",
+    "(80, 0)",
+    "(87, 1)",
+    "(91, 0)",
+    "(92, 2)",
+    "(94, 0)",
+    "(101, 1)",
+    "(120, 0)",
+    "(121, 0)",
+    "(124, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 15,
+   "U(1) rank of the fields on": 14,
+   "D cone": true,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(1, 0)": 3,
+    "(4, 2)": 2,
+    "(9, 0)": 2,
+    "(23, 2)": 13,
+    "(31, 2)": 6,
+    "(35, 1)": 10,
+    "(48, 0)": 4,
+    "(59, 2)": 3,
+    "(60, 0)": 7,
+    "(61, 1)": 3,
+    "(70, 1)": 2,
+    "(73, 0)": 5,
+    "(79, 0)": 2,
+    "(90, 0)": 7,
+    "(92, 1)": 13,
+    "(101, 0)": 15,
+    "(104, 1)": 10,
+    "(110, 0)": 2,
+    "(111, 0)": 2,
+    "(113, 0)": 2,
+    "(115, 2)": 2,
+    "(116, 0)": 5
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     2,
+     2,
+     2
+    ],
+    "d even": [
+     4,
+     5,
+     6
+    ],
+    "Higgs": [
+     1,
+     2,
+     4
+    ],
+    "L": [
+     1,
+     2,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d even"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d even",
+    "L"
+   ]
+  },
+  {
+   "order kind": 3,
+   "seed": 47,
+   "fields on": 27,
+   "on": [
+    "(0, 2)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(20, 0)",
+    "(27, 2)",
+    "(31, 2)",
+    "(33, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(58, 0)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(67, 1)",
+    "(69, 0)",
+    "(70, 1)",
+    "(92, 2)",
+    "(111, 0)",
+    "(112, 0)",
+    "(115, 2)",
+    "(116, 0)",
+    "(120, 0)",
+    "(121, 0)"
+   ],
+   "of the 38 fields of the point": 19,
+   "U(1) rank of the fields on": 14,
+   "D cone": true,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 0)": 2,
+    "(0, 5)": 2,
+    "(1, 0)": 2,
+    "(10, 1)": 2,
+    "(23, 4)": 2,
+    "(28, 1)": 10,
+    "(31, 1)": 6,
+    "(59, 2)": 8,
+    "(64, 0)": 7,
+    "(76, 2)": 5,
+    "(80, 0)": 4,
+    "(91, 0)": 2,
+    "(92, 1)": 6,
+    "(94, 0)": 6,
+    "(101, 1)": 12,
+    "(113, 0)": 3,
+    "(115, 1)": 2,
+    "(131, 0)": 11
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     1,
+     1,
+     2
+    ],
+    "d even": [
+     5,
+     5,
+     6
+    ],
+    "Higgs": [
+     2,
+     3,
+     4
+    ],
+    "L": [
+     2,
+     2,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d odd",
+    "d even"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d odd",
+    "d even"
+   ]
+  },
+  {
+   "order kind": 0,
+   "seed": 48,
+   "fields on": 25,
+   "on": [
+    "(0, 2)",
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(31, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(62, 0)",
+    "(64, 0)",
+    "(65, 0)",
+    "(69, 0)",
+    "(70, 1)",
+    "(87, 1)",
+    "(90, 0)",
+    "(91, 0)",
+    "(92, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(113, 0)",
+    "(121, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 21,
+   "U(1) rank of the fields on": 14,
+   "D cone": true,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 0)": 17,
+    "(4, 2)": 10,
+    "(20, 0)": 3,
+    "(23, 1)": 3,
+    "(23, 4)": 2,
+    "(28, 1)": 10,
+    "(33, 1)": 12,
+    "(52, 0)": 11,
+    "(54, 0)": 11,
+    "(60, 0)": 9,
+    "(79, 0)": 8,
+    "(80, 0)": 6,
+    "(94, 0)": 11,
+    "(101, 1)": 8,
+    "(115, 2)": 2,
+    "(120, 0)": 2,
+    "(124, 0)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     0,
+     1,
+     2
+    ],
+    "d even": [
+     4,
+     5,
+     6
+    ],
+    "Higgs": [
+     3,
+     3,
+     4
+    ],
+    "L": [
+     1,
+     1,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d odd",
+    "d even",
+    "L"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d odd",
+    "d even",
+    "L"
+   ]
+  },
+  {
+   "order kind": 1,
+   "seed": 49,
+   "fields on": 31,
+   "on": [
+    "(1, 0)",
+    "(2, 0)",
+    "(4, 1)",
+    "(9, 0)",
+    "(10, 1)",
+    "(23, 2)",
+    "(27, 2)",
+    "(31, 2)",
+    "(33, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(67, 1)",
+    "(70, 1)",
+    "(72, 0)",
+    "(76, 2)",
+    "(87, 1)",
+    "(90, 0)",
+    "(91, 0)",
+    "(92, 1)",
+    "(101, 0)",
+    "(110, 0)",
+    "(111, 0)",
+    "(113, 0)",
+    "(115, 1)",
+    "(120, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 23,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 2)": 2,
+    "(3, 0)": 2,
+    "(20, 0)": 3,
+    "(23, 1)": 4,
+    "(52, 0)": 3,
+    "(57, 0)": 5,
+    "(62, 0)": 2,
+    "(73, 0)": 2,
+    "(112, 0)": 2,
+    "(121, 1)": 2,
+    "(123, 0)": 4,
+    "(124, 0)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     1,
+     1,
+     2
+    ],
+    "d even": [
+     3,
+     4,
+     6
+    ],
+    "Higgs": [
+     3,
+     3,
+     4
+    ],
+    "L": [
+     0,
+     0,
+     2
+    ],
+    "e": [
+     1,
+     1,
+     2
+    ],
+    "W3": [
+     0,
+     0,
+     1
+    ],
+    "octet": [
+     0,
+     0,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d odd",
+    "d even",
+    "L",
+    "e",
+    "W3",
+    "octet"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d odd",
+    "d even",
+    "L",
+    "e",
+    "W3",
+    "octet"
+   ]
+  },
+  {
+   "order kind": 2,
+   "seed": 50,
+   "fields on": 27,
+   "on": [
+    "(2, 0)",
+    "(4, 1)",
+    "(20, 0)",
+    "(23, 4)",
+    "(31, 2)",
+    "(48, 0)",
+    "(54, 0)",
+    "(57, 0)",
+    "(58, 0)",
+    "(62, 0)",
+    "(64, 0)",
+    "(65, 0)",
+    "(70, 1)",
+    "(72, 0)",
+    "(76, 2)",
+    "(79, 0)",
+    "(90, 0)",
+    "(92, 1)",
+    "(101, 0)",
+    "(110, 0)",
+    "(111, 0)",
+    "(112, 0)",
+    "(115, 1)",
+    "(116, 0)",
+    "(120, 0)",
+    "(124, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 17,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(1, 0)": 2,
+    "(3, 0)": 2,
+    "(4, 2)": 12,
+    "(9, 0)": 2,
+    "(23, 1)": 6,
+    "(28, 1)": 12,
+    "(33, 1)": 5,
+    "(35, 1)": 4,
+    "(52, 0)": 3,
+    "(60, 0)": 12,
+    "(73, 0)": 2,
+    "(87, 1)": 2,
+    "(92, 2)": 15,
+    "(101, 1)": 3,
+    "(104, 1)": 13,
+    "(115, 2)": 3,
+    "(121, 0)": 2,
+    "(123, 0)": 3
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     0,
+     0,
+     1
+    ],
+    "d odd": [
+     1,
+     2,
+     2
+    ],
+    "d even": [
+     5,
+     5,
+     6
+    ],
+    "Higgs": [
+     2,
+     2,
+     4
+    ],
+    "L": [
+     2,
+     2,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     0,
+     0,
+     1
+    ],
+    "octet": [
+     0,
+     0,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "Q",
+    "d even",
+    "W3",
+    "octet"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "Q",
+    "d odd",
+    "d even",
+    "W3",
+    "octet"
+   ]
+  },
+  {
+   "order kind": 3,
+   "seed": 51,
+   "fields on": 32,
+   "on": [
+    "(0, 0)",
+    "(0, 2)",
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(10, 1)",
+    "(20, 0)",
+    "(23, 1)",
+    "(28, 1)",
+    "(33, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(64, 0)",
+    "(69, 0)",
+    "(70, 1)",
+    "(72, 0)",
+    "(73, 0)",
+    "(79, 0)",
+    "(87, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(116, 0)",
+    "(120, 0)",
+    "(121, 0)",
+    "(121, 1)",
+    "(123, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 24,
+   "U(1) rank of the fields on": 14,
+   "D cone": true,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 5)": 2,
+    "(1, 0)": 2,
+    "(4, 1)": 2,
+    "(4, 2)": 2,
+    "(23, 2)": 2,
+    "(23, 4)": 2,
+    "(31, 1)": 5,
+    "(31, 2)": 5,
+    "(58, 0)": 5,
+    "(62, 0)": 2,
+    "(76, 2)": 5,
+    "(80, 0)": 2,
+    "(90, 0)": 4,
+    "(92, 1)": 3,
+    "(92, 2)": 3,
+    "(94, 0)": 6,
+    "(110, 0)": 2,
+    "(113, 0)": 3,
+    "(124, 0)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     0,
+     2,
+     2
+    ],
+    "d even": [
+     5,
+     5,
+     6
+    ],
+    "Higgs": [
+     2,
+     2,
+     4
+    ],
+    "L": [
+     2,
+     2,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d even"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d odd",
+    "d even"
+   ]
+  },
+  {
+   "order kind": 0,
+   "seed": 52,
+   "fields on": 34,
+   "on": [
+    "(0, 0)",
+    "(0, 2)",
+    "(0, 5)",
+    "(1, 0)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(4, 2)",
+    "(9, 0)",
+    "(28, 1)",
+    "(31, 1)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(62, 0)",
+    "(67, 1)",
+    "(69, 0)",
+    "(70, 1)",
+    "(72, 0)",
+    "(73, 0)",
+    "(87, 1)",
+    "(90, 0)",
+    "(91, 0)",
+    "(92, 1)",
+    "(92, 2)",
+    "(111, 0)",
+    "(113, 0)",
+    "(121, 0)",
+    "(121, 1)"
+   ],
+   "of the 38 fields of the point": 24,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(10, 1)": 2,
+    "(20, 0)": 3,
+    "(23, 1)": 3,
+    "(23, 2)": 2,
+    "(23, 4)": 2,
+    "(65, 0)": 6,
+    "(80, 0)": 4,
+    "(101, 0)": 6,
+    "(101, 1)": 6,
+    "(110, 0)": 2,
+    "(112, 0)": 2,
+    "(115, 1)": 2,
+    "(115, 2)": 2,
+    "(120, 0)": 2,
+    "(124, 0)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     1,
+     1,
+     2
+    ],
+    "d even": [
+     2,
+     3,
+     6
+    ],
+    "Higgs": [
+     1,
+     2,
+     4
+    ],
+    "L": [
+     1,
+     1,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d odd",
+    "d even",
+    "L"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d odd",
+    "d even",
+    "L"
+   ]
+  },
+  {
+   "order kind": 1,
+   "seed": 53,
+   "fields on": 28,
+   "on": [
+    "(0, 2)",
+    "(2, 0)",
+    "(4, 1)",
+    "(9, 0)",
+    "(27, 2)",
+    "(28, 1)",
+    "(31, 1)",
+    "(52, 0)",
+    "(54, 0)",
+    "(57, 0)",
+    "(59, 2)",
+    "(61, 1)",
+    "(62, 0)",
+    "(64, 0)",
+    "(65, 0)",
+    "(67, 1)",
+    "(73, 0)",
+    "(76, 2)",
+    "(79, 0)",
+    "(80, 0)",
+    "(87, 1)",
+    "(90, 0)",
+    "(92, 1)",
+    "(113, 0)",
+    "(116, 0)",
+    "(123, 0)",
+    "(124, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 23,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(1, 0)": 20,
+    "(3, 0)": 14,
+    "(10, 1)": 2,
+    "(20, 0)": 15,
+    "(23, 1)": 3,
+    "(23, 2)": 3,
+    "(33, 1)": 5,
+    "(35, 1)": 10,
+    "(48, 0)": 4,
+    "(58, 0)": 5,
+    "(69, 0)": 11,
+    "(70, 1)": 3,
+    "(91, 0)": 2,
+    "(101, 0)": 10,
+    "(104, 1)": 23,
+    "(110, 0)": 2,
+    "(111, 0)": 2,
+    "(115, 1)": 2,
+    "(120, 0)": 2,
+    "(121, 0)": 24
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     0,
+     0,
+     1
+    ],
+    "d odd": [
+     2,
+     2,
+     2
+    ],
+    "d even": [
+     4,
+     6,
+     6
+    ],
+    "Higgs": [
+     1,
+     2,
+     4
+    ],
+    "L": [
+     0,
+     2,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     0,
+     0,
+     1
+    ],
+    "octet": [
+     0,
+     0,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "Q",
+    "W3",
+    "octet"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "Q",
+    "d even",
+    "L",
+    "W3",
+    "octet"
+   ]
+  },
+  {
+   "order kind": 2,
+   "seed": 54,
+   "fields on": 29,
+   "on": [
+    "(0, 2)",
+    "(0, 5)",
+    "(3, 0)",
+    "(9, 0)",
+    "(23, 1)",
+    "(23, 4)",
+    "(27, 2)",
+    "(31, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(57, 0)",
+    "(61, 1)",
+    "(64, 0)",
+    "(67, 1)",
+    "(70, 1)",
+    "(72, 0)",
+    "(76, 2)",
+    "(79, 0)",
+    "(87, 1)",
+    "(90, 0)",
+    "(91, 0)",
+    "(92, 1)",
+    "(101, 1)",
+    "(104, 1)",
+    "(112, 0)",
+    "(115, 2)",
+    "(121, 1)",
+    "(123, 0)"
+   ],
+   "of the 38 fields of the point": 22,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 0)": 2,
+    "(1, 0)": 2,
+    "(20, 0)": 4,
+    "(23, 2)": 2,
+    "(33, 1)": 9,
+    "(54, 0)": 6,
+    "(59, 2)": 3,
+    "(69, 0)": 2,
+    "(94, 0)": 3,
+    "(101, 0)": 3,
+    "(110, 0)": 2,
+    "(115, 1)": 2,
+    "(121, 0)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     0,
+     0,
+     1
+    ],
+    "d odd": [
+     1,
+     2,
+     2
+    ],
+    "d even": [
+     4,
+     4,
+     6
+    ],
+    "Higgs": [
+     3,
+     3,
+     4
+    ],
+    "L": [
+     2,
+     2,
+     2
+    ],
+    "e": [
+     1,
+     1,
+     2
+    ],
+    "W3": [
+     0,
+     0,
+     1
+    ],
+    "octet": [
+     0,
+     0,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "Q",
+    "d even",
+    "e",
+    "W3",
+    "octet"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "Q",
+    "d odd",
+    "d even",
+    "e",
+    "W3",
+    "octet"
+   ]
+  },
+  {
+   "order kind": 3,
+   "seed": 55,
+   "fields on": 24,
+   "on": [
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(10, 1)",
+    "(27, 2)",
+    "(31, 1)",
+    "(31, 2)",
+    "(33, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(65, 0)",
+    "(70, 1)",
+    "(110, 0)",
+    "(111, 0)",
+    "(112, 0)",
+    "(113, 0)",
+    "(115, 1)",
+    "(115, 2)",
+    "(120, 0)"
+   ],
+   "of the 38 fields of the point": 16,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(1, 0)": 2,
+    "(20, 0)": 3,
+    "(23, 1)": 4,
+    "(62, 0)": 2,
+    "(69, 0)": 2,
+    "(72, 0)": 2,
+    "(73, 0)": 2,
+    "(123, 0)": 6
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     1,
+     1,
+     2
+    ],
+    "d even": [
+     3,
+     3,
+     6
+    ],
+    "Higgs": [
+     2,
+     2,
+     4
+    ],
+    "L": [
+     1,
+     1,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d odd",
+    "d even",
+    "L"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d odd",
+    "d even",
+    "L"
+   ]
+  },
+  {
+   "order kind": 0,
+   "seed": 56,
+   "fields on": 31,
+   "on": [
+    "(0, 0)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(9, 0)",
+    "(10, 1)",
+    "(27, 2)",
+    "(28, 1)",
+    "(31, 1)",
+    "(33, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(56, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(64, 0)",
+    "(67, 1)",
+    "(69, 0)",
+    "(70, 1)",
+    "(80, 0)",
+    "(94, 0)",
+    "(101, 1)",
+    "(110, 0)",
+    "(111, 0)",
+    "(112, 0)",
+    "(113, 0)",
+    "(115, 1)",
+    "(121, 1)",
+    "(123, 0)",
+    "(124, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 24,
+   "U(1) rank of the fields on": 14,
+   "D cone": true,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 2)": 2,
+    "(0, 5)": 2,
+    "(1, 0)": 2,
+    "(4, 2)": 2,
+    "(20, 0)": 3,
+    "(23, 2)": 2,
+    "(31, 2)": 5,
+    "(52, 0)": 8,
+    "(57, 0)": 8,
+    "(58, 0)": 6,
+    "(61, 1)": 7,
+    "(65, 0)": 7,
+    "(72, 0)": 2,
+    "(73, 0)": 2,
+    "(76, 2)": 8,
+    "(79, 0)": 2,
+    "(87, 1)": 2,
+    "(91, 0)": 2,
+    "(92, 1)": 3,
+    "(104, 1)": 10,
+    "(115, 2)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     1,
+     1,
+     2
+    ],
+    "d even": [
+     3,
+     3,
+     6
+    ],
+    "Higgs": [
+     1,
+     1,
+     4
+    ],
+    "L": [
+     0,
+     0,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d odd",
+    "d even",
+    "L"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d odd",
+    "d even",
+    "L"
+   ]
+  },
+  {
+   "order kind": 1,
+   "seed": 57,
+   "fields on": 34,
+   "on": [
+    "(0, 0)",
+    "(0, 2)",
+    "(1, 0)",
+    "(2, 0)",
+    "(3, 0)",
+    "(20, 0)",
+    "(23, 2)",
+    "(23, 4)",
+    "(31, 1)",
+    "(31, 2)",
+    "(33, 1)",
+    "(48, 0)",
+    "(54, 0)",
+    "(59, 2)",
+    "(64, 0)",
+    "(67, 1)",
+    "(69, 0)",
+    "(72, 0)",
+    "(73, 0)",
+    "(79, 0)",
+    "(87, 1)",
+    "(90, 0)",
+    "(91, 0)",
+    "(94, 0)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(113, 0)",
+    "(116, 0)",
+    "(121, 0)",
+    "(121, 1)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 23,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 5)": 2,
+    "(35, 1)": 4,
+    "(56, 0)": 3,
+    "(58, 0)": 5,
+    "(61, 1)": 3,
+    "(70, 1)": 2,
+    "(110, 0)": 2,
+    "(115, 1)": 2,
+    "(115, 2)": 2,
+    "(124, 0)": 2
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     0,
+     0,
+     1
+    ],
+    "d odd": [
+     1,
+     1,
+     2
+    ],
+    "d even": [
+     4,
+     4,
+     6
+    ],
+    "Higgs": [
+     3,
+     3,
+     4
+    ],
+    "L": [
+     0,
+     0,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     0,
+     0,
+     1
+    ],
+    "octet": [
+     0,
+     0,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "Q",
+    "d odd",
+    "d even",
+    "L",
+    "W3",
+    "octet"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "Q",
+    "d odd",
+    "d even",
+    "L",
+    "W3",
+    "octet"
+   ]
+  },
+  {
+   "order kind": 2,
+   "seed": 58,
+   "fields on": 42,
+   "on": [
+    "(0, 0)",
+    "(0, 2)",
+    "(1, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(4, 2)",
+    "(9, 0)",
+    "(20, 0)",
+    "(27, 2)",
+    "(31, 1)",
+    "(31, 2)",
+    "(35, 1)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(62, 0)",
+    "(64, 0)",
+    "(65, 0)",
+    "(70, 1)",
+    "(76, 2)",
+    "(79, 0)",
+    "(80, 0)",
+    "(90, 0)",
+    "(92, 1)",
+    "(92, 2)",
+    "(94, 0)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(110, 0)",
+    "(111, 0)",
+    "(113, 0)",
+    "(115, 1)",
+    "(115, 2)",
+    "(116, 0)",
+    "(121, 0)",
+    "(121, 1)",
+    "(124, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 24,
+   "U(1) rank of the fields on": 14,
+   "D cone": false,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(10, 1)": 2,
+    "(23, 1)": 3,
+    "(23, 2)": 2,
+    "(23, 4)": 2,
+    "(48, 0)": 3,
+    "(67, 1)": 2,
+    "(72, 0)": 2,
+    "(87, 1)": 2,
+    "(91, 0)": 2,
+    "(112, 0)": 2,
+    "(120, 0)": 2,
+    "(123, 0)": 3
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     2,
+     2,
+     2
+    ],
+    "d even": [
+     3,
+     3,
+     6
+    ],
+    "Higgs": [
+     1,
+     1,
+     4
+    ],
+    "L": [
+     1,
+     1,
+     2
+    ],
+    "e": [
+     1,
+     1,
+     2
+    ],
+    "W3": [
+     0,
+     0,
+     1
+    ],
+    "octet": [
+     0,
+     0,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d even",
+    "L",
+    "e",
+    "W3",
+    "octet"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d even",
+    "L",
+    "e",
+    "W3",
+    "octet"
+   ]
+  },
+  {
+   "order kind": 3,
+   "seed": 59,
+   "fields on": 33,
+   "on": [
+    "(1, 0)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(9, 0)",
+    "(10, 1)",
+    "(23, 1)",
+    "(23, 2)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(62, 0)",
+    "(64, 0)",
+    "(65, 0)",
+    "(67, 1)",
+    "(70, 1)",
+    "(80, 0)",
+    "(90, 0)",
+    "(91, 0)",
+    "(92, 1)",
+    "(94, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(115, 1)",
+    "(116, 0)",
+    "(131, 0)"
+   ],
+   "of the 38 fields of the point": 22,
+   "U(1) rank of the fields on": 14,
+   "D cone": true,
+   "checks": {
+    "W-type monomial with every field on, integer program with exponents <= 40 (must be None)": null
+   },
+   "off fields with a non-empty F equation at some order: least number of vevs": {
+    "(0, 2)": 2,
+    "(0, 5)": 3,
+    "(27, 2)": 4,
+    "(31, 1)": 10,
+    "(61, 1)": 8,
+    "(76, 2)": 5,
+    "(79, 0)": 2,
+    "(101, 0)": 10,
+    "(112, 0)": 2,
+    "(120, 0)": 2,
+    "(121, 1)": 2,
+    "(123, 0)": 3
+   },
+   "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {
+    "Q": [
+     1,
+     1,
+     1
+    ],
+    "d odd": [
+     2,
+     2,
+     2
+    ],
+    "d even": [
+     4,
+     4,
+     6
+    ],
+    "Higgs": [
+     2,
+     2,
+     4
+    ],
+    "L": [
+     2,
+     2,
+     2
+    ],
+    "e": [
+     2,
+     2,
+     2
+    ],
+    "W3": [
+     1,
+     1,
+     1
+    ],
+    "octet": [
+     1,
+     1,
+     1
+    ]
+   },
+   "blocks below full rank at all orders (exact loss of a pair)": [
+    "d even"
+   ],
+   "blocks below full rank up to 8 vevs": [
+    "d even"
+   ]
+  }
+ ]
+}

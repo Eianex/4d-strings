@@ -16,6 +16,7 @@ Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE COMMAND ...
 import gzip
 import itertools
 import json
+import os
 import sys
 
 import chosen_551d_descent as cd
@@ -30,9 +31,17 @@ BEST, TAG = DATA / "chosen_551d_cert_degree7_best.json.gz", "seed 1 start 1 | jo
 SEED, HIGH = 1, 1002
 
 
+ZEROS = os.environ.get("ZEROS")                                         # a file of `zeros`: the W monomials found zero by the rules are taken out
+
+
 def load(path, k=10):
     d, m, p = cs.setup(path, SEED, HIGH, k)
     keys = [str(a) for a in d["keys"]]
+    if ZEROS:
+        gone = {tuple(r) for r in json.load(open(ZEROS))["zero monomials (exponents of the 62 fields)"]}
+        keep = np.array([tuple(r) not in gone for r in np.asarray(m.x).tolist()])
+        m.x, m.c = np.asarray(m.x)[keep], np.asarray(m.c)[keep]
+        print("W monomials taken out as exact zeros:", int((~keep).sum()), flush=True)
     c = json.load(gzip.open(BEST))
     at = {a: i for i, a in enumerate(keys)}
     v = np.zeros(d["n"], complex)
@@ -204,6 +213,10 @@ def clean_sets(x, on0, size):
     return out
 
 
+SIX = {"(3, 0) (35, 1) (48, 0) (61, 1) (64, 0) (111, 0) (113, 0) (123, 0)": "A", "(35, 1)^2 (48, 0)^2 (57, 0)^2 (73, 0)^2": "B", "(2, 0) (4, 2) (31, 1) (33, 1) (54, 0) (69, 0) (80, 0) (91, 0)": "C",
+       "(31, 1) (35, 1) (48, 0) (57, 0) (69, 0) (73, 0) (92, 2) (131, 0)": "D", "(4, 1) (23, 4) (48, 0) (54, 0) (56, 0) (69, 0) (70, 1) (131, 0)": "E", "(4, 1) (48, 0) (54, 0) (56, 0) (69, 0) (91, 0) (115, 2) (131, 0)": "F"}
+
+
 def decisive(path, out):
     d, m, p, keys, v = load(path)
     on0, xall = v != 0, np.asarray(m.x)
@@ -211,7 +224,9 @@ def decisive(path, out):
     ms, bl = Masses(d), blocks(d)
     sg = cd.singles(x8, on0)
     six = sorted({j for _, j in sg}, key=lambda j: (int(x8[j, ~on0].sum()), mono(keys, x8[j])))
-    label = dict(zip(six, "ABCDEF", strict=True))
+    spare = iter("GHIJKLMNOPQRSTUVWXYZ")
+    label = {j: SIX[mono(keys, x8[j])] if mono(keys, x8[j]) in SIX else next(spare) for j in six}    # the letters of the complete W stay; new single-term monomials get new ones
+    six = sorted(six, key=lambda j: label[j])
     res = {"point": TAG, "fields on": {keys[i]: float(abs(v[i])) for i in np.argsort(-np.abs(v)) if on0[i]}, "fields off": [keys[i] for i in np.flatnonzero(~on0)],
            "W monomials by degree 3 to 10": np.bincount(xall.sum(1))[3:].tolist(),
            "the six monomials": {label[j]: {"monomial": mono(keys, x8[j]), "single-term equations of": [keys[i] for i, jj in sg if jj == j], "value at the point": float(np.prod(np.abs(v[on0]) ** x8[j, on0])) if not x8[j, ~on0].any() else None,
@@ -247,10 +262,10 @@ def decisive(path, out):
                 "keeps the quark pairs (6 vevs)": not set(lost6) & set(quark), "keeps the quark pairs (8 vevs)": not set(lost8) & set(quark), "keeps every pair (8 vevs)": not [z for z in lost8 if z != "Higgs"]}
 
     table, memo = {}, {}
-    for r in range(1, 7):
+    for r in range(1, len(six) + 1):
         for t in itertools.combinations(six, r):
             x = x8[[j for j in range(len(x8)) if j not in six or j in t]]
-            size = 4 if r == 6 else 3
+            size = 4 if r == len(six) else 3
             sets = clean_sets(x, on0, size)
             rows = []
             for f in sets:
@@ -262,7 +277,7 @@ def decisive(path, out):
             table[name] = {"largest size searched": size, "minimal clean sets": len(sets), "by size": np.bincount([len(f) for f in sets], minlength=size + 1).tolist(), "with D cone and rank 14": len(ok),
                            "of those, keep the quark pairs up to 6 vevs": sum(z["keeps the quark pairs (6 vevs)"] for z in ok), "up to 8 vevs": sum(z["keeps the quark pairs (8 vevs)"] for z in ok),
                            "keep every pair up to 8 vevs": sum(z["keeps every pair (8 vevs)"] for z in ok),
-                           "examples that keep the quark pairs (8 vevs)": [z for z in ok if z["keeps the quark pairs (8 vevs)"]][:6], "sets": rows if r in (1, 6) else None}
+                           "examples that keep the quark pairs (8 vevs)": [z for z in ok if z["keeps the quark pairs (8 vevs)"]][:6], "sets": rows if r in (1, len(six)) else None}
             print(name, {k: w for k, w in table[name].items() if k not in ("sets", "examples that keep the quark pairs (8 vevs)")}, flush=True)
             json.dump(res | {"subsets of the six taken as non-zero": table}, open(out, "w"), indent=1)
     res["subsets of the six taken as non-zero"] = table
@@ -440,15 +455,17 @@ def ties(d, m, x, keys, j, control):
     seen, todo = {j}, [j]
     while todo:
         r = x[todo.pop()]
-        for f in np.flatnonzero(r):
-            if int(f) in pair:
-                t = r.copy()
-                t[f] -= 1
-                t[pair[int(f)]] += 1
-                k = at.get(tuple(t.tolist()))
-                if k is not None and k not in seen:
-                    seen.add(k)
-                    todo.append(k)
+        fs = [int(f) for f in np.flatnonzero(r) if int(f) in pair]
+        for f, g in itertools.permutations(fs, 2):                      # one component raised and another lowered: the weight of the root stays zero
+            t = r.copy()
+            t[f] -= 1
+            t[pair[f]] += 1
+            t[g] -= 1
+            t[pair[g]] += 1
+            k = at.get(tuple(t.tolist()))
+            if k is not None and k not in seen:
+                seen.add(k)
+                todo.append(k)
     out = []
     for k in sorted(seen - {j}):
         r1, r2 = m.c[k] / m.c[j], control[k] / control[j]
@@ -475,7 +492,8 @@ def coeffs(path, fields, out, seconds=900):
     x8 = xall[xall.sum(1) <= 8]
     sg = cd.singles(x8, on)
     six = sorted({j for _, j in sg}, key=lambda j: (int(x8[j, ~on].sum()), mono(keys, x8[j])))
-    rows = {lab: xall[np.flatnonzero((xall == x8[j]).all(1))[0]] for lab, j in zip("ABCDEF", six, strict=True)}
+    spare = iter("GHIJKLMNOPQRSTUVWXYZ")
+    rows = {SIX.get(mono(keys, x8[j])) or next(spare): xall[np.flatnonzero((xall == x8[j]).all(1))[0]] for j in six}
     x9 = xall[(xall.sum(1) == 9) & (xall[:, ~on].sum(1) == 0)]
     for k, r in enumerate(x9):
         rows[f"degree 9, all on, {k}"] = r
@@ -652,5 +670,417 @@ def orders(path, out, most=200):
     json.dump(res, open(out, "w"), indent=1)
 
 
+def unit(p, d, seed):
+    """Coefficients of the tensors: the exact value where it is known, modulus 1 and a phase of the control seed elsewhere."""
+    rng = np.random.default_rng(seed)
+    p.draw(np.random.default_rng(seed))                                  # sets the index of the tensors
+    c = np.exp(2j * np.pi * rng.random(len(d["value"])))
+    p.c = np.where(np.isnan(d["value"]), c, d["value"])
+
+
+def textures(path, out):
+    import b565_degree9_solve as so
+
+    d, m, p, keys, v = load(path)
+    c, tw = content(d)
+    on, n = v != 0, d["n"]
+    av = np.append(np.abs(v), 1.0)
+    res = {"note": "size = |coefficient| x product of |vev| at the point; the coefficient is the exact one when the term has at most four fields, else 1"}
+    # 1. leading monomial of every entry
+    val = np.where(np.isnan(d["value"]), 1.0, np.abs(d["value"]))
+    size = val * av[d["pos"]].prod(1)
+    deg = (d["pos"] < n).sum(1)
+    okrow = (np.append(on, True)[d["pos"]]).all(1)
+    lead = {}
+    for name in ("MQ", "Md", "Me", "ML", "MW3", "Moctet", "yu", "yd", "ye", "yn", "MN"):
+        k = np.flatnonzero((d["ten"] == d["names"].index(name)) & okrow)
+        rows = {}
+        for i in k:
+            e = int(d["ent"][i])
+            if e not in rows or size[i] > rows[e][0]:
+                rows[e] = (float(size[i]), int(i))
+        cnt = np.bincount(d["ent"][k], minlength=int(np.prod(d["shape"][name])))
+        low = {}
+        for i in k:
+            low[int(d["ent"][i])] = min(low.get(int(d["ent"][i]), 99), int(deg[i]))
+        lead[name] = {"shape": list(d["shape"][name]), "entries that are not zero": len(rows),
+                      "rows [entry, size of the leading term, its vevs, exact coefficient?, least number of vevs of any term, terms]":
+                      [[list(map(int, np.unravel_index(e, d["shape"][name]))), sz, " ".join(keys[a] for a in d["pos"][i] if a < n) or "(no vev)", bool(not np.isnan(d["value"][i])), low[e], int(cnt[e])] for e, (sz, i) in sorted(rows.items())]}
+        print(name, d["shape"][name], "non-zero entries", len(rows), flush=True)
+    res["leading term of every entry on the 38 fields"] = lead
+    # 2. light states with unit moduli (three control phases) at every cut; the cut of the point is 7 (masses up to 5 vevs, Yukawas up to 4): above it, trend only
+    light = {}
+    for k in range(4, 11):
+        rows = []
+        for seed in (201, 202, 203):
+            unit(p, d, seed)
+            so.cut(p, d, k)
+            with np.errstate(all="ignore"):
+                r = p.numbers(v, True)
+            rows.append({"yu": np.sort(r["yu"])[::-1].tolist(), "yd": np.sort(r["yd"])[::-1].tolist(), "ye": np.sort(r["ye"])[::-1].tolist(), "mu": float(r["mu"]), "top weight": float(r["top weight"]),
+                         "pairs": {t: np.sort(np.asarray(r[t]).ravel()).tolist() for t in p.kinds}, "N without mass (double precision, absolute 1e-13)": int(r["N without mass"])})
+        light[str(k)] = rows
+        g = lambda t, j: [float(f"{z[t][j]:.2e}") for z in rows]  # noqa: E731, B023
+        print("cut", k, "yu", g("yu", 0), g("yu", 1), g("yu", 2), "| yd", g("yd", 0), g("yd", 1), g("yd", 2), "| ye", g("ye", 0), g("ye", 1), g("ye", 2), "| mu", [float(f"{z['mu']:.1e}") for z in rows], flush=True)
+    res["light states with unit moduli and three control phases, by cut (total degree of the term: masses have cut - 2 vevs, Yukawas cut - 3)"] = light
+    # 3. structural ranks by cut: random vevs of order one on the support (controls)
+    gen = {}
+    for k in range(3, 11):
+        rows = []
+        for seed in (301, 302, 303):
+            rng = np.random.default_rng(seed)
+            w = np.where(on, rng.uniform(0.5, 1.5, n) * np.exp(2j * np.pi * rng.random(n)), 0)
+            p.draw(np.random.default_rng(seed))
+            so.cut(p, d, k)
+            with np.errstate(all="ignore"):
+                r = p.numbers(w, True)
+            rk = lambda x: int((np.asarray(x) > 1e-9 * max(np.max(x), 1e-300)).sum()) if np.max(x) > 1e-12 else 0  # noqa: E731
+            rows.append({"rank yu": rk(r["yu"]), "rank yd": rk(r["yd"]), "rank ye": rk(r["ye"]), "massless pairs": {t: int((np.asarray(r[t]).ravel() < 1e-9).sum()) for t in p.kinds}, "mu is zero": bool(r["mu"] < 1e-9)})
+        assert all(json.dumps(z) == json.dumps(rows[0]) for z in rows), (k, rows)
+        gen[str(k)] = rows[0]
+        print("generic, cut", k, rows[0], flush=True)
+    res["generic ranks on the 38 fields by cut (vevs of order one at random, three controls that agree)"] = gen
+    # 4. Majorana matrix of the odd neutral fields: generic rank by number of vevs, and the fields of the null vectors
+    k = np.flatnonzero((d["ten"] == d["names"].index("MN")) & okrow)
+    e = np.array(np.unravel_index(d["ent"][k], d["shape"]["MN"])).T
+    nn = d["shape"]["MN"][0]
+    nu = [kk for kk in c.by["1"] if d["parity"][kk]]
+    maj = {}
+    for kv in range(1, int(deg[k].max()) + 1):
+        ranks, null = [], None
+        for seed in (401, 402, 403):
+            rng = np.random.default_rng(seed)
+            w = np.append(np.where(on, rng.uniform(0.5, 1.5, n) * np.exp(2j * np.pi * rng.random(n)), 0), 1)
+            cf = rng.uniform(0.5, 1.5, len(k)) * np.exp(2j * np.pi * rng.random(len(k)))
+            sel = deg[k] <= kv
+            a = np.zeros((nn, nn), complex)
+            np.add.at(a, (e[sel, 0], e[sel, 1]), cf[sel] * w[d["pos"][k[sel]]].prod(1))
+            a = a + a.T
+            gold = [x for g in d["vec N"] if np.linalg.norm(x := g @ w[:n]) > 1e-9]
+            pr = np.linalg.svd(np.array(gold))[2][np.linalg.matrix_rank(np.array(gold), 1e-9):].conj().T if gold else np.eye(nn)
+            b = pr.T @ a @ pr
+            sv = np.linalg.svd(b, compute_uv=False)
+            ranks.append(int((sv > 1e-9 * sv[0]).sum()))
+            if null is None:
+                u = np.linalg.svd(b)[2][ranks[-1]:].conj().T
+                null = sorted({str(nu[i]) for i in np.flatnonzero((np.abs(pr @ u) > 1e-6).any(1))}) if u.size else []
+        assert len(set(ranks)) == 1
+        maj[str(kv)] = {"states (66 odd fields minus the eaten directions)": int(b.shape[0]), "generic rank": ranks[0], "without mass": int(b.shape[0] - ranks[0]), "odd fields in the massless directions": null if len(null) <= 12 else len(null)}
+        print("MN up to", kv, "vevs", maj[str(kv)], flush=True)
+    res["Majorana matrix by number of vevs (generic vevs of order one on the 38 fields)"] = maj
+    json.dump(res, open(out, "w"), indent=1)
+
+
+def balance(path, source, out):
+    """All-orders count for the supports of `orders`: unknowns = fields on - 14 (- 2 if a doublet has both components on); equations = fields that are off and have a
+    term linear in them with the rest on at SOME order (rules G, S, H, P; exponents <= 40), minus the ties of the hidden root, plus the equations of the fields that
+    are on (none if no W-type monomial has every field on). Also: is rule P a character on the gauge-invariant monomials it removes up to degree 7?"""
+    from scipy.optimize import Bounds, LinearConstraint, milp
+
+    d, m, p, keys, v = load(path)
+    c, tw = content(d)
+    on0, ids, n = v != 0, d["ids"], d["n"]
+    ru_ = Rules(c, ids)
+    src = json.load(open(source))
+    res = {}
+    # rule P on the monomials it removes: with picture-changing numbers of any sign (the question a character would ask) does the monomial pass?
+    f = cs.ru.Finder(c, ids, 4)
+    cnt = {}
+    for k in range(3, 8):
+        a, b = k // 2, k - k // 2
+        with np.errstate(over="ignore"):
+            want = -f.lev[a][0]
+        hb, tb = f.lev[b]
+        lo, hi = np.searchsorted(hb, want), np.searchsorted(hb, want, "right")
+        seen, row = set(), {"removed by P": 0, "of those, also removed when the numbers of picture-changing roots may be negative (a lattice condition, i.e. a character)": 0}
+        for i in np.flatnonzero(hi > lo):
+            x = f.ids[f.lev[a][1][i]].tolist()
+            for j in range(lo[i], hi[i]):
+                t = tuple(sorted(x + f.ids[tb[j]].tolist()))
+                if t in seen:
+                    continue
+                seen.add(t)
+                if c.allowed(t, why=True) != "P":
+                    continue
+                row["removed by P"] += 1
+                bb = ru_.rhs(list(t), [], 1)
+                nv = ru_.nv - n
+                r = milp(np.zeros(nv), constraints=LinearConstraint(ru_.A[:, n:], bb, bb), integrality=np.ones(nv), bounds=Bounds(np.full(nv, -1e4), np.full(nv, 1e4)))
+                row["of those, also removed when the numbers of picture-changing roots may be negative (a lattice condition, i.e. a character)"] += r.status != 0
+        cnt[str(k)] = row
+        print("rule P, degree", k, row, flush=True)
+    res["rule P as a character"] = cnt
+
+    def count(on):
+        lin = {}
+        for a in np.flatnonzero(~on):
+            k, _ = ru_.solve([int(ids[a])], [], 1, on=on)
+            if k is not None:
+                lin[keys[a]] = k
+        groups = [[i for i in g if keys[i] in lin] for g in root_groups(d, on)]
+        tied = sum(len(g) >= 2 for g in groups)
+        op = d["ops"][0][0]
+        both = any(on[a] and on[b] for a, b in zip(*np.nonzero(op), strict=True))
+        k0, _ = ru_.solve([], [], 1, on=on)
+        unknown = int(on.sum()) - 14 - (2 if both else 0)
+        return {"fields on": int(on.sum()), "unknowns (fields on minus the complex gauge directions)": unknown, "fields off": int((~on).sum()), "of them with a linear term at some order": len(lin),
+                "least number of vevs of those linear terms": sorted(lin.values()), "ties of the hidden root": tied, "least degree of a W-type monomial with every field on": k0,
+                "equations of off fields minus unknowns (positive: more equations than unknowns at high enough order, before counting the fields that are on)": len(lin) - tied - unknown}
+
+    rows = {"the 38 fields": count(on0)}
+    print("the 38", rows["the 38 fields"], flush=True)
+    for z in src["maximal sub-supports of the 38 with a positive functional"]["rows"]:
+        on = on0.copy()
+        on[[keys.index(k) for k in z["off (of the 38)"]]] = False
+        rows["off " + " ".join(z["off (of the 38)"])] = count(on) | {"D cone": z["D cone"], "U(1) rank": z["U(1) rank"], "blocks that lose rank (up to 8 vevs)": z["blocks that lose rank (up to 8 vevs)"]}
+    for name in src["other supports"]:
+        if name.startswith("all 62"):
+            on = np.ones(n, bool)
+        else:
+            on = on0.copy()
+            on[[keys.index(k) for k in src["other supports"][name]["off (of the 38)"]]] = False
+            for k in name.split("on ")[1].replace(") (", ")|(").split("|") if "on (" in name else []:
+                on[keys.index(k.strip())] = True
+        rows[name] = count(on)
+        print(name, rows[name], flush=True)
+    res["all-orders count by support"] = rows
+    bal = [z["equations of off fields minus unknowns (positive: more equations than unknowns at high enough order, before counting the fields that are on)"] for k, z in rows.items() if k.startswith("off ") and "D cone" in z]
+    res["maximal positive sub-supports: equations minus unknowns, smallest and largest"] = [min(bal), max(bal)] if bal else None
+    print("maximal positive: equations minus unknowns", res["maximal positive sub-supports: equations minus unknowns, smallest and largest"], flush=True)
+    json.dump(res, open(out, "w"), indent=1)
+
+
+def zeros(path, fields, out, kmax=9, seconds=3000):
+    """The two cheap zero rules on every W monomial of degree 5 to kmax (picture rule with 0 or 2 twist fields, level sums with 4), after a control on the exact
+    quartics of this content: every quartic the rules call zero must be an exact zero. A lower bound on the zeros."""
+    import signal
+    import time
+
+    import b565_descent_zeros as bz
+    import e16b_couplings_zeros as ez
+    import twist_phase as tp
+    import twist_phase_zeros as tz
+
+    d, m, p, keys, v = load(path)
+    ids, n, on = d["ids"], d["n"], v != 0
+    xall = np.asarray(m.x)
+    amp, at, osc = bz.amplitude(fields)
+    al = amp.al
+    cl, lev = ez.Closure(amp), tz.Levels(tp.Form(amp), cut=10.0, most=60)
+    signal.signal(signal.SIGALRM, bz._late)
+
+    def rule(q):
+        idx = tuple(sorted(at[i] for i in q))
+        nt = sum(bool(al.tw[i]) for i in idx)
+        if nt <= 2:
+            return nt, bool(cl.zero(idx))
+        if nt == 4:
+            return nt, bool(lev.zero(idx)[0])
+        return nt, None
+
+    quart = json.load(open(DATA / "chosen_551d_quartic.json"))
+    ctl = {}
+    for t, z in quart["lambda"]:
+        if set(t) & osc:
+            continue
+        nt, r = rule(t)
+        key = f"{nt} twist fields, rule says {'zero' if r else 'not zero'}, exact value is {'zero' if z == 0 else 'not zero'}"
+        ctl[key] = ctl.get(key, 0) + 1
+    print("control on the exact quartics:", ctl, flush=True)
+    res = {"control on the exact quartics of the content (651)": ctl, "false zeros in the control (must be 0)": sum(w for k, w in ctl.items() if "says zero" in k and "is not zero" in k)}
+    t0, rows, stat = time.time(), [], {}
+    order = np.argsort(xall.sum(1), kind="stable")
+    for j in order:
+        r = xall[j]
+        deg = int(r.sum())
+        if deg < 5 or deg > int(kmax):
+            continue
+        q = [int(ids[a]) for a in np.repeat(np.arange(n), r)]
+        if time.time() - t0 > float(seconds):
+            z, nt = "not tried (time)", -1
+        elif set(q) & osc:
+            z, nt = "oscillator state", -1
+        else:
+            signal.alarm(60)
+            try:
+                nt, zz = rule(q)
+                z = "zero" if zz else "not zero by the rule" if zz is not None else "six or more twist fields: no rule"
+            except bz.Late:
+                z, nt = "over 60 s", -1
+            except AssertionError:
+                z, nt = "rule fails", -1
+            signal.alarm(0)
+        key = f"degree {deg}, {nt} twist fields, {z}"
+        stat[key] = stat.get(key, 0) + 1
+        if z == "zero":
+            rows.append(r.tolist())
+            print("zero:", deg, mono(keys, r), "| every field on" if not r[~on].any() else "", f"| {time.time() - t0:.0f} s", flush=True)
+    res |= {"counts": dict(sorted(stat.items())), "zero monomials": [mono(keys, np.array(r)) for r in rows], "zero monomials (exponents of the 62 fields)": rows, "largest degree": int(kmax), "seconds": round(time.time() - t0)}
+    for k, w in sorted(stat.items()):
+        print(k, w, flush=True)
+    # a zero must come with its whole hidden invariant
+    m2 = cs.setup(path, 2, 2002, 10)[1]
+    gone = {tuple(r) for r in rows}
+    broken = 0
+    for r in rows:
+        j = np.flatnonzero((xall == np.array(r)).all(1))[0]
+        for t in ties(d, m, xall, keys, j, m2.c):
+            hit = [x for x in xall if mono(keys, x) == t["monomial"]]
+            broken += bool(hit) and tuple(hit[0].tolist()) not in gone
+    res["zeros whose partner under the hidden root is not found zero (the rule is a lower bound, so this can be positive)"] = int(broken)
+    print("partners not found zero:", broken, flush=True)
+    json.dump(res, open(out, "w"), indent=1)
+
+
+def echelon(rows):
+    """Echelon basis (exact integers) of the lattice spanned by integer vectors."""
+    rows = [list(map(int, r)) for r in rows if any(r)]
+    piv, dim = [], len(rows[0]) if rows else 0
+    for col in range(dim):
+        act = [r for r in rows if r[col]]
+        rows = [r for r in rows if not r[col]]
+        while len(act) > 1:
+            act.sort(key=lambda r: abs(r[col]))
+            a = act[0]
+            new = [a]
+            for r in act[1:]:
+                f = r[col] // a[col]
+                r = [x - f * y for x, y in zip(r, a, strict=True)]
+                (new if r[col] else rows).append(r)
+            act = new
+        if act:
+            piv.append((col, act[0]))
+        rows = [r for r in rows if any(r)]
+    return piv
+
+
+def member(piv, b):
+    b = list(map(int, b))
+    for col, a in piv:
+        if b[col] % a[col]:
+            return False
+        f = b[col] // a[col]
+        if f:
+            b = [x - f * y for x, y in zip(b, a, strict=True)]
+    return not any(b)
+
+
+def rsym(path, out, most=120, seconds=1500):
+    """Maximal supports inside the 62 fields that keep a discrete R symmetry: the label of W (gauge charges and the labels of rules S, H, P) is not in the lattice
+    spanned by the labels of the fields that are on. Then a character of the label group is 1 on every field that is on and not 1 on W, so no monomial of W has
+    every field on, at any degree (rules G, S, H, P; exact integer arithmetic). Greedy closure over fixed orders of the fields (the fields of the point first, then
+    the rest; seeds 0, 1, ...): each result is maximal, the list is not complete. For each: the D cone test (R7585), the pair-mass blocks with the terms of the
+    table (up to 8 vevs) and at all orders (pattern of the entries allowed at some order by G, S, H, P), and the off fields whose F equation is not empty."""
+    import time
+
+    d, m, p, keys, v = load(path)
+    c, tw = content(d)
+    on0, ids, n = v != 0, d["ids"], d["n"]
+    ms, bl = Masses(d), blocks(d)
+    names = list(bl)
+    ru_ = Rules(c, ids)
+    A, b = ru_.A, ru_.rhs([], [], 1)
+    assert np.abs(A - np.round(A)).max() < 1e-9 and np.abs(b - np.round(b)).max() < 1e-9, "labels are not integers"
+    Ai, bi = np.round(A).astype(int), np.round(b).astype(int)
+    aux = [Ai[:, j] for j in range(n, Ai.shape[1])]
+    charged = lambda on: not member(echelon(aux + [Ai[:, j] for j in np.flatnonzero(on)]), bi)  # noqa: E731
+    assert not charged(on0), "the 38 fields have monomial A of degree 8 fully on"
+    full = {nm: ms.rank(nm, on0, 8) for nm in names}
+    lgs = {nm: tw.legs_of(d, c, bl[nm][0]) for nm in names}
+    crit = [list(keys).index(str(k)) for k in ((56, 0), (2, 0), (3, 0), (35, 1), (48, 0), (111, 0))]
+    found, out_rows, t0, seed = set(), [], time.time(), 0
+    while len(out_rows) < int(most) and time.time() - t0 < float(seconds) and seed < 4 * int(most):
+        rng = np.random.default_rng(seed)
+        kind = seed % 4                                                  # 0: critical fields, the 38, the rest; 1: the 38, the rest; 2: any order; 3: critical, any order
+        first = [j for j in crit] if kind in (0, 3) else []
+        mid = [j for j in rng.permutation(np.flatnonzero(on0)) if j not in first] if kind in (0, 1) else []
+        rest = [j for j in rng.permutation(n) if j not in first and j not in mid]
+        on = np.zeros(n, bool)
+        for j in [*first, *mid, *rest]:
+            on[j] = True
+            if not charged(on):
+                on[j] = False
+        seed += 1
+        key = tuple(np.flatnonzero(on))
+        if key in found:
+            continue
+        found.add(key)
+        for j in np.flatnonzero(~on):                                    # maximal
+            t = on.copy()
+            t[j] = True
+            assert not charged(t)
+        check = {"W-type monomial with every field on, integer program with exponents <= 40 (must be None)": ru_.solve([], [], 1, on=on)[0]}
+        dcone = cone(d, on)[0]
+        rk8 = {nm: ms.rank(nm, on, 8) for nm in names}
+        allo = {}
+        for nm in names:                                                 # pattern at all orders
+            t, rr, cc = bl[nm]
+            lg = lgs[nm]
+            pat = np.zeros((len(rr), len(cc)), int)
+            for i, a_ in enumerate(rr):
+                for j, b_ in enumerate(cc):
+                    pat[i, j] = ru_.solve([lg[0][a_], lg[1][b_]], [], 1, on=on)[0] is not None
+            allo[nm] = int((maximum_bipartite_matching(csr_matrix(pat), perm_type="column") >= 0).sum()) if pat.any() else 0
+        lin = {}
+        for j in np.flatnonzero(~on):                                    # F equation of an off field: W-type monomial linear in it, the rest on
+            k_, x_ = ru_.solve([ids[j]], [], 1, on=on)
+            if k_ is not None:
+                lin[str(keys[j])] = int(k_)
+        row = {"order kind": kind, "seed": seed - 1, "fields on": int(on.sum()), "on": [str(keys[i]) for i in np.flatnonzero(on)], "of the 38 fields of the point": int((on & on0).sum()),
+               "U(1) rank of the fields on": int(np.linalg.matrix_rank(d["Q"][on], 1e-8)), "D cone": dcone, "checks": check,
+               "off fields with a non-empty F equation at some order: least number of vevs": lin,
+               "pair blocks [rank up to 8 vevs, bound at all orders, rank on the 38 fields]": {nm: [rk8[nm], allo[nm], full[nm]] for nm in names},
+               "blocks below full rank at all orders (exact loss of a pair)": [nm for nm in names if nm != "Higgs" and allo[nm] < full[nm]],
+               "blocks below full rank up to 8 vevs": [nm for nm in names if nm != "Higgs" and rk8[nm] < full[nm]]}
+        out_rows.append(row)
+        print(len(out_rows), "kind", kind, "on", row["fields on"], "of the 38:", row["of the 38 fields of the point"], "rank", row["U(1) rank of the fields on"], "cone", dcone, "| F equations left", len(lin),
+              "| lose at all orders", row["blocks below full rank at all orders (exact loss of a pair)"], "| up to 8 vevs", row["blocks below full rank up to 8 vevs"], "| check", list(check.values()),
+              f"{time.time() - t0:.0f} s", flush=True)
+        good = [z_ for z_ in out_rows if z_["D cone"] and z_["U(1) rank of the fields on"] == 14]
+        res = {"supports found (maximal, list not complete)": len(out_rows), "orders tried": seed, "with D cone and U(1) rank 14": len(good),
+               "of those, keeping every pair at all orders (bound)": sum(not z_["blocks below full rank at all orders (exact loss of a pair)"] for z_ in good),
+               "of those, keeping the quark pairs at all orders (bound)": sum(not {"Q", "d odd", "d even"} & set(z_["blocks below full rank at all orders (exact loss of a pair)"]) for z_ in good),
+               "of those, keeping every pair with the terms up to 8 vevs": sum(not z_["blocks below full rank up to 8 vevs"] for z_ in good), "rows": out_rows}
+        json.dump(res, open(out, "w"), indent=1)
+    if out_rows:
+        print({k: w for k, w in res.items() if k != "rows"}, flush=True)
+
+
+def computed(path, out):
+    """Run with ZEROS = a file that also holds the monomials whose computed coefficient is zero within its error (here the degree-5 monomial of the equation of
+    (0, 5)). Torus test of the 38 fields at degree 5 to 8, the terms of each single-term equation, and for each field of the 38 switched off alone: torus test at
+    degree 7 and 8, D cone and the pair blocks (terms up to 8 vevs)."""
+    d, m, p, keys, v = load(path)
+    xall = np.asarray(m.x)
+    on0 = v != 0
+    ms, bl = Masses(d), blocks(d)
+    names = list(bl)
+    full = {nm: ms.rank(nm, on0, 8) for nm in names}
+    short = lambda z: {k: z[k] for k in ("monomials with every field on", "single-term equations", "independent equations", "independent directions they can use (Rado rank)", "passes")}  # noqa: E731
+    res = {"W monomials by degree 3 to 10": [int((xall.sum(1) == k).sum()) for k in range(3, 11)],
+           "torus test of the 38 fields at degree 5, 6, 7, 8": [short(torus(xall[xall.sum(1) <= k], on0, d, keys)) for k in (5, 6, 7, 8)]}
+    single = {}
+    for k in (7, 8):
+        x = xall[xall.sum(1) <= k]
+        for i in range(d["n"]):
+            others = x[:, ~on0].sum(1) - (0 if on0[i] else x[:, i])
+            t = x[(x[:, i] >= 1) & (others == 0) & (on0[i] | (x[:, i] == 1))]
+            if len(t) == 1:
+                single.setdefault(str(k), []).append({"equation of": keys[i], "its only term": mono(keys, t[0]), "degree": int(t[0].sum())})
+    res["single-term equations at degree 7 and 8"] = single
+    rows = []
+    for i in np.flatnonzero(on0):
+        on = on0.copy()
+        on[i] = False
+        t7, t8 = (short(torus(xall[xall.sum(1) <= k], on, d, keys)) for k in (7, 8))
+        flat, rank, _ = cone(d, on)
+        rk = {nm: ms.rank(nm, on, 8) for nm in names}
+        rows.append({"off": keys[i], "torus test at degree 7": t7, "at degree 8": t8, "D cone": flat, "U(1) rank": rank, "blocks that lose rank (up to 8 vevs)": [nm for nm in names if rk[nm] < full[nm]]})
+        print(keys[i], "torus 7:", t7["passes"], "8:", t8["passes"], "cone", flat, "lose", rows[-1]["blocks that lose rank (up to 8 vevs)"], flush=True)
+    res["one field of the 38 switched off"] = rows
+    print({k: w for k, w in res.items() if k != "one field of the 38 switched off"}, flush=True)
+    json.dump(res, open(out, "w"), indent=1)
+
+
 if __name__ == "__main__":
-    {"decisive": decisive, "residual": residual, "coeffs": coeffs, "orders": orders}[sys.argv[1]](*sys.argv[2:])
+    {"decisive": decisive, "residual": residual, "coeffs": coeffs, "orders": orders, "textures": textures, "balance": balance, "zeros": zeros, "rsym": rsym, "computed": computed}[sys.argv[1]](*sys.argv[2:])

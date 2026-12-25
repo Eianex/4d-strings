@@ -46,7 +46,9 @@ La prueba está en el par de dobletes que se come la rotura del SU(3) débil. Ti
 | Grado 9, 7 vevs (coherente) | 2 | 0 | 2 | 83, con 0,4 a 6 % de 21 | 0,005 a 0,08 |
 | Grado 10, 8 vevs (coherente) | 2 | 1 | 3 (sorteo 4: 0) | casi todo 83 | 0 a 0,07 |
 
-**Por qué faltan los pares d.** Con vevs al azar en los mismos campos las seis masas salen distintas de cero. En los puntos con F = 0 se anulan entradas enteras: las de 37.0 y 80.0 con 87.0 bajan de 10⁻⁶ a 10⁻²⁰. Quedan dos filas que solo tocan el campo 90.0, y una combinación se queda sin masa. Lo he visto en los cinco sorteos a grado 9 y a grado 10 (*numerical*). Mi lectura es que esas entradas son múltiplos de ecuaciones F (*heuristic*). Las masas pequeñas de e62f-set serían entonces el error de F, no masas.
+**Por qué faltan los pares d.** Con vevs al azar en los mismos campos las seis masas salen distintas de cero. En los puntos con F = 0 se anulan entradas enteras: las de 37.0 y 80.0 con 87.0 bajan de 10⁻⁶ a 10⁻²⁰. Quedan dos filas que solo tocan el campo 90.0, y una combinación se queda sin masa. Lo he visto en los cinco sorteos a grado 9 y a grado 10 (*numerical*). 
+
+La causa se ve escribiendo las entradas en invariantes del grupo oculto. Cada una es una suma de contracciones como 56.5·(103.2·0.0 ± 103.0·0.1), (109·103)·70, 98·51, 111·(7·73) y 8·(109·73). Son las mismas que aparecen en las ecuaciones F de 86.0, 113.0 y otros campos. En los puntos de grado 9 y 10 cada contracción se anula por separado: los dos sumandos se cancelan hasta 2·10⁻¹⁶ de su tamaño (*numerical*, `e62f_check_invariants.py`; 8·10⁻¹⁴ en el punto sin refinar del sorteo 4). Por eso desaparecen las entradas 37.0–87.0, 80.0–87.0 y la fila 116.0. Las masas pequeñas de e62f-set aparecen a 7 u 8 vevs, donde su punto no cumple F = 0. Creo que miden ese incumplimiento (*heuristic*).
 
 # 3. Grado 9 y grado 10
 
@@ -142,11 +144,11 @@ Las fuerzas de las columnas 1 y 2 son las de sus informes, no rehechas. B565 tie
 
 # Siguiente paso exacto
 
-Escribir las entradas 37.0–87.0 y 80.0–87.0 de la matriz d como combinación de las ecuaciones F y ver si eso vale a todo orden. Si vale, dos pares d quedan sin masa en toda esta familia y E62F se aparta. Si no, buscar a grado 9 con los 58 campos puntos donde esas entradas no se anulen.
+Los puntos hallados viven en una rama donde cinco contracciones ocultas valen cero. Falta ver dos cosas. Primero, si en esa rama algún invariante de más de 8 vevs da masa a los dos pares d. Segundo, si hay otra rama, con los 58 campos y esas contracciones distintas de cero, que cumpla F = 0 a grado 9. Si las dos respuestas son no, E62F se aparta.
 
 # Archivos
 
-`scripts/e62f_check_{spectrum,names,rules,halfturn,wsign,phases}.py` (espectro y reglas), `e62f_check_vacuum.py` (F, D y precisión múltiple), `e62f_check_matter.py`, `e62f_check_physics.py`, `e62f_check_run.py` (todas las pruebas, en orden). `data/e62f_check.json`: vevs, residuos, masas y fuerzas. En ese archivo «degree 1058» es el grado 10 empezado con los 58 campos y «degree 1030» el mismo después del paseo del top.
+`scripts/e62f_check_{spectrum,names,rules,halfturn,wsign,phases}.py` (espectro y reglas), `e62f_check_vacuum.py` (F, D y precisión múltiple), `e62f_check_matter.py`, `e62f_check_physics.py`, `e62f_check_run.py` (todas las pruebas, en orden), `e62f_check_invariants.py`. `data/e62f_check.json`: vevs, residuos, masas y fuerzas. En ese archivo «degree 1058» es el grado 10 empezado con los 58 campos y «degree 1030» el mismo después del paseo del top.
 
 # Criterio, escrito y subido antes de calcular
 

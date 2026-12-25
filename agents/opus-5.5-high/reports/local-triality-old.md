@@ -1,8 +1,107 @@
 # Contenidos 27 y 47 con trialidad bariónica: ¿cabe todo en un solo conjunto de vevs?
 
-`opus-5.5-high`, tarea triality-old, 2026-12-25. En curso. IDs R7340 a R7349, solo propuestas.
+`opus-5.5-high`, tarea triality-old, 2026-12-25. IDs R7340 a R7349, solo propuestas. Nadie más lo ha comprobado.
 
-(Resultados: pendientes. Lo que sigue se escribió antes de calcular.)
+## Resultado
+
+| contenido | veredicto según el criterio | qué lo decide |
+|---|---|---|
+| **47** | **no existe hasta orden 8**, en ninguna de sus dos clases (24 caracteres) | exacto: el segundo par Q no recibe masa con 8 vevs o menos |
+| **27** | **existe un conjunto** (33 vevs, μ ausente hasta orden 8 incluido) | hallado con un árbol exacto y evaluado aparte |
+| 27, más allá del criterio | **ese conjunto no puede dar F = 0** con W hasta grado 8 y coeficientes genéricos | exacto en los exponentes de W |
+
+La condición de F que fijé antes de calcular («ninguna ecuación con un solo término») **resultó demasiado débil**. No la cambio: por ella, 27 pasa. Pero una condición más fuerte, añadida después, tumba el conjunto encontrado. 27 da un candidato, no un vacío.
+
+## Contenido 47
+
+1. **Hasta orden 8, imposible (exacto).** Con todos los campos invariantes encendidos, la matriz de masas de Q se queda sin un par. Vale para todo conjunto que conserve la trialidad con 0 singletes netos, sin usar D, F ni coeficientes.
+2. **Órdenes 9 y 10 para Q, y 8 para lo demás.** La primera masa de ese par aparece a orden 9. Con ella y la condición de F, hasta grado 8 de W, sigue siendo imposible en las dos clases y con los cuatro tops cúbicos (exacto).
+3. **Por qué.** Los términos de masa de ese par hasta orden 10 llevan siempre los campos 61 y 115. W contiene el cúbico 19·61·115. Hasta grado 6 es el único término de la ecuación F de 19, así que esa ecuación no se puede anular. Desde grado 7 hay más términos, pero en la clase 0 no bastan y en la 1 falla además un par L.
+
+No calculado: masas de los otros pares y Yukawas a orden 9 o más. A orden mayor, 47 queda abierto.
+
+## Contenido 27
+
+**El conjunto publicado de 26 vevs (@ aea2cead) no sirve aquí.** Conserva una trialidad con 9 singletes cargados netos, no 0, y falla la condición de F: de 10 a 16 ecuaciones con un solo término, según el grado de W (de 3 a 8). El de 30 vevs también falla (de 6 a 17).
+
+**Clases con 0 singletes netos y D = 0:** dos, con 3 caracteres en total, los mismos de la lista de partida. La clase 2 (48 campos invariantes) es imposible hasta orden 7 porque el triplete débil W necesita orden 8. La clase 6 (42 campos) es imposible hasta orden 6 porque el último L necesita orden 7. Ambas cotas son exactas.
+
+**Mejor conjunto** (clase 6, H_u = 166.0, una componente por multiplete), en `data/triality_old_sets.json`:
+
+| condición | resultado | tipo |
+|---|---|---|
+| D = 0, generadores de Cartan, con el signo de Fayet–Iliopoulos | sí, con \|v\|² racionales positivos | exacto |
+| D = 0, todos los generadores ocultos | residuo 9·10⁻¹⁵, ningún generador sin romper | numérico |
+| grupo que queda | solo la Z₃; ninguna raíz oculta | exacto |
+| pares extra | todos con masa a orden 8 | rangos numéricos |
+| último orden: d 6, u 1, Q 3, L 7, e 8, W 5 | | rangos numéricos |
+| Yukawas up, down, leptones | rango 3 desde orden 5, 5 y 7 | rangos numéricos |
+| H_u ligero | uno solo, y es el del top (peso 1) | numérico |
+| μ | ausente hasta orden 8; las cargas lo permiten a algún orden | exacto / condición necesaria |
+| intercambio de tripletes para QQQL y uude | ninguno | exacto (fases) |
+
+**Número leptónico y neutrinos.**
+- L y H_d tienen la misma carga, así que **H_d se mezcla con los leptones**: la simetría no los distingue.
+- Q L d: un L ligero se acopla ya a orden 0 (puede ser H_d) y el segundo a orden 3. Ese es el primer término que viola número leptónico. En L L e, el tercer L entra a orden 6.
+- L H_u: ausente hasta orden 8 para los cuatro L.
+- L H_u N: el primero, con N = 146.0, sale a orden 2. **No encontré masa para ese N hasta seis vevs.** Tampoco para los otros N apagados que se acoplan a orden 4 y 5 (133, 88 y 110). Sin masa, el neutrino saldría demasiado pesado. Con masa a orden mayor podría haber balancín. No está mostrado.
+
+**Fuerzas a un lazo** (umbrales de cuerda y dos lazos fuera; colores ligeros permitidos porque el protón está protegido):
+
+| m_S | sin elegir ninguna masa | una elegida | dos elegidas (d y Q) |
+|---|---|---|---|
+| 10³ GeV | falla por 4,3 | 2,2 | 0,0 |
+| 10⁶ GeV | falla por 5,3 | 2,4 | 0,2 |
+
+El fallo es la mayor diferencia en 1/α. El ajuste elige además ε = 0,5, el borde de la rejilla: son **tres cantidades elegidas para tres fuerzas**, no una predicción. Con el suelo de 10¹⁶ GeV para los colores el cálculo no terminó.
+
+**Choque de tamaños (heurístico).** Si μ apareciera a orden 9, tenerlo en 1 TeV pide ε ≈ 0,02. Las fuerzas piden ε ≈ 0,5. Con un mismo ε no salen las dos cosas.
+
+## Por qué ese conjunto no da F = 0
+
+1. **Siempre queda un término de W encendido (exacto).** Con W hasta grado 8 y masas y Yukawas hasta orden 8, ningún conjunto de las dos clases evita que algún término de W tenga todos sus campos encendidos.
+2. **Entonces W = 0 y dW = 0 a la vez es imposible con coeficientes genéricos.** Es el teorema de Bertini: donde ningún vev es cero, el miembro general de una familia de monomios no tiene puntos singulares.
+3. **En el conjunto encontrado, dW = 0 obliga a W = 0.** Hay pesos racionales con los que todos sus términos de W hasta grado 8 pesan 1 (35 términos, rango 17), y W es una suma de vevs por ecuaciones F (Euler). Luego F = 0 no tiene solución.
+
+Alcance por clase:
+
+| clase de 27 | W = 0 y F = 0, hasta grado 8 | F = 0 sola |
+|---|---|---|
+| 6 | imposible | imposible con W cortado a grado 7; a grado 8 los pesos comunes no existen y **queda abierto** para otros conjuntos |
+| 2 | imposible | **abierto**: el árbol a grado 7 no terminó en 240 s |
+
+**Supuestos.** «Genérico» es una hipótesis: los coeficientes de la cuerda no son libres. Si están encendidas varias componentes de un multiplete, sus monomios se tratan como independientes; el conjunto encontrado solo tiene una. Términos de W de grado 9 o más podrían cambiarlo, pero con vevs pequeños serían correcciones.
+
+## Las dos lecturas del Higgs ligero
+
+- **(A) μ ausente.** 27, clase 6: hay conjuntos con M = 4, 6 y 8, y también sin términos hasta orden 8 incluido (M = 9). Clase 2: hay para M = 4, 6 y 8; con M = 9 se acabó el tiempo. 47: ninguno, con μ o sin él.
+- **(B) un doblete afinado.** Con trialidad los cuatro L tienen la carga de H_d. Afinar un par pide **cuatro** condiciones, no una (`tuned-higgs` @ 22f0fd45, leído, no repetido). Con «exactamente una» no hay caso. En 27 no hace falta, porque (A) existe.
+
+## Control y límites
+
+- **Control:** en B8CDD4279DA2 el segundo par Q sale imposible a orden 6 y 7 y posible a orden 8, como lo publicado.
+- «Exacto» significa aritmética entera con las reglas de selección del repositorio. No hay un segundo código que las compruebe aquí.
+- Una condición adicional para vevs pequeños (que los términos de una ecuación F no sean todos múltiplos de uno) la cumplen conjuntos de las dos clases de 27, pero en la clase 6 no junto con μ ausente a orden 8. Es heurística.
+- No evalué con números un conjunto de la clase 2.
+- No se resolvió F = 0, ni se miraron umbrales, dos lazos u otras torsiones.
+
+## Propuestas para el registro
+
+- **R7340** (`numerical`): 47 no tiene ningún conjunto con trialidad de 0 singletes netos y todos los pares con masa hasta orden 8.
+- **R7341** (`numerical`): 47 sigue sin conjunto con Q hasta orden 10, lo demás hasta 8 y la condición necesaria de F hasta grado 8.
+- **R7342** (`numerical`): los conjuntos publicados de 26 y 30 vevs de 27 fallan la condición necesaria de F; el de 26 conserva una trialidad con 9 singletes netos.
+- **R7343** (`numerical`): 27 tiene un conjunto de 33 vevs que cumple el criterio, con μ ausente hasta orden 8.
+- **R7344** (`numerical`, con coeficientes genéricos): en 27 ningún conjunto da W = 0 y F = 0 con W hasta grado 8; el de R7343 tampoco da F = 0.
+
+R7345 a R7349 quedan libres.
+
+## Siguiente paso
+
+Usar «ningún término de W encendido, o sin pesos comunes» como filtro de F desde el principio, en lugar de contar términos por ecuación. Es barato: segundos en la clase 6. Para 27 falta decidir F = 0 con W ≠ 0 a grado 8.
+
+## Archivos
+
+`scripts/triality_old_{classes,fcheck,ceiling,terms,high,tree,evaluate,lepton,weights}.py`; `data/triality_old_classes_{27,47}.json`; `data/triality_old_sets.json`. Fuerzas: `protected_two_forces.py`, sin cambios.
 
 ---
 

@@ -356,7 +356,7 @@ def main_known(out, *files):
 
     cs, done, res = load_cases(), {}, json.load(open(out, encoding="utf8")) if Path(out).exists() else []
     for f in files:
-        for key, ic, h, s, _ in models(f, cs):
+        for key, ic, h, s, x0 in models(f, cs):
             if any(x["file"] == f.split("/")[-1] and x["key"] == key and x["h, s"] == [h, s] for x in res):
                 continue
             if ic not in done:
@@ -366,8 +366,10 @@ def main_known(out, *files):
             one = case.symmetries(h, s, (1,))
             assert any(k == "1+++" for k, *_ in one)
             r = case.symmetries(h, s)
-            res.append({"file": f.split("/")[-1], "key": key, "case": ic, "h, s": [h, s], "det -1": r, "det +1": len(one), "det +1 kinds": sorted({k for k, *_ in one})})
-            print(key, ic, "W -> -W:", len(r), sorted({k for k, *_ in r}), "| det +1:", len(one), res[-1]["det +1 kinds"], f"{time.time() - t:.1f} s {al.memory():.0f} MB", flush=True)
+            fr = x0.get("432 frame a, b, w, F")
+            sm = sorted({k for k, *_ in case.keeps(h, s, fr, r)}) if r and fr else []
+            res.append({"file": f.split("/")[-1], "key": key, "case": ic, "h, s": [h, s], "det -1": len(r), "kinds": sorted({k for k, *_ in r}), "SM frame kept": sm if fr else None, "det +1": len(one), "det +1 kinds": sorted({k for k, *_ in one})})
+            print(key, ic, "W -> -W:", len(r), sorted({k for k, *_ in r}), "SM frame:", sm if fr else None, "| det +1:", len(one), res[-1]["det +1 kinds"], f"{time.time() - t:.1f} s {al.memory():.0f} MB", flush=True)
             json.dump(res, open(out, "w", encoding="utf8"))
 
 

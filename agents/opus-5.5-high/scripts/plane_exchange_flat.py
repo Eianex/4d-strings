@@ -217,9 +217,8 @@ class Study:
             left += [f"{want - rank(m)} x {k}"] if rank(m) != want else []
         ph = self.phases(y)["phases Q, u, d, L, e, H_u, H_d"]
         hu, hd = ph[5], ph[6]
-        cq = [i for i, f in enumerate(fl.f) if f.lab == (0, -1, 1, 1)]  # another colour and weak component of Q, for d and e couplings
         um = [i for i, f in enumerate(fl.f) if f.lab == (0, -1, 0, -4)]
-        dm = [i for i, f in enumerate(fl.f) if f.lab == (0, 1, 0, 2) or f.lab == (0, 1, 0, 2)]
+        dm = [i for i, f in enumerate(fl.f) if f.lab == (0, 1, 0, 2)]
         dm = [i for i, f in enumerate(fl.f) if f.lab == (-1, 1, 0, 2)] if not dm else dm
         up, down, lep = [], [], []
         for h, f in enumerate(fl.f):

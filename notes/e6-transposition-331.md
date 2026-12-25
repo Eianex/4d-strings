@@ -3470,7 +3470,7 @@ Era lo primero pendiente de la sección 176. Se resolvió otra vez con los 24 c�
 | puntos de doce | 8 pasan, 1 roza, 3 fallan | 6 pasan, 1 roza, 5 fallan |
 
 * **Grado 9** (R7515): con los términos de grado 9 al azar no aparece ningún cero exacto cerca. Un paseo directo a grado 9 conserva el top y deja un d sin masa. Que el grado 9 quite siempre alguna masa es una *conjecture*.
-* **Por qué fallaba el top antes** (R7511): en las clases 0 a 20 el Q del top no tiene término de masa hasta seis vevs; en las 21 a 30 lo tiene con un solo vev, y las dos andadas ayer (23 y 24) eran de estas.
+* **Por qué fallaba el top antes** (R7511): en las clases 0 a 20 el Q del top no tiene término de masa hasta seis vevs; en las 21 a 30 lo tiene con un solo vev, y las dos andadas antes (23 y 24) eran de estas.
 * **La regla W → −W no se aplica a este modelo** (R7510, prueba exacta de red). La sección 169 ya lo decía; sus listas de términos y el techo de R7250 quedan como estaban.
 * **Acoplos exactos** (R7513): cúbicos y 520 de los 556 cuárticos; 27 nulos, ninguno en W. Los otros 36 y todo desde grado 5, al azar.
 * Prueba entera por clase (R7512): solo cae la clase 15. Quedan 18 de 24 clases sin andar.

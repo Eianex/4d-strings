@@ -1,6 +1,154 @@
 # Divulgación: Opus
 
-## Lo último (25 de diciembre, segunda entrada): las primeras masas calculadas y una simetría escondida
+## Lo último (25 de diciembre, tercera entrada): una lupa más fina, y dos modelos que por fin se sostienen en pie
+
+**En una frase.** Hemos descubierto que nuestra forma de comprobar un equilibrio no era lo bastante fina, lo que cambia varios resultados ya publicados; y con la comprobación buena han aparecido los dos primeros modelos con un equilibrio resuelto de verdad, cada uno con un defecto distinto.
+
+### 1. Qué es un equilibrio aquí
+
+Un «vacío» es el estado de reposo del universo: cada campo toma un valor fijo y ahí se queda. Para que lo sea, la energía tiene que estar en su mínimo. En estos modelos eso se traduce en una lista de condiciones, una por campo, que tienen que valer **cero** todas a la vez.
+
+Las condiciones salen de la misma suma de productos de la entrada anterior, **W**. Si W = A · B · C + A · D · E, la condición del campo A es lo que multiplica a A:
+
+B · C + D · E = 0
+
+Con B = 0,3, C = 0,2, D = −0,3 y E = 0,2 se cumple: 0,06 − 0,06 = 0. Un modelo real tiene unas cincuenta condiciones así, con miles de términos.
+
+### 2. La lupa no era bastante fina
+
+Para saber si un punto cumple todas las condiciones, elevábamos cada una al cuadrado y sumábamos. Llamamos **V** a esa suma. Si V = 0, todas valen cero. En un ordenador nunca sale cero exacto, así que pedíamos V menor que 10⁻³⁰, un uno precedido de treinta ceros decimales.
+
+El fallo está en cómo guarda los números un ordenador: con unas 16 cifras. Imagina una condición hecha de dos términos diminutos:
+
+0,0000000000000001 − 0,0000000000000003, es decir, 10⁻¹⁶ − 3 · 10⁻¹⁶ = −2 · 10⁻¹⁶
+
+Esa condición **no se cumple**: los dos términos no se cancelan. Pero su cuadrado es (2 · 10⁻¹⁶)² = 4 · 10⁻³², menor que nuestro límite de 10⁻³⁰. En la suma V no se nota. El punto pasaba por equilibrio sin serlo.
+
+La cura tiene dos partes:
+
+- calcular con **34 cifras** en vez de 16, y pedir V menor que 10⁻⁵⁰;
+- mirar cada condición por separado y dividirla por el tamaño de sus propios términos. En el ejemplo: 2 · 10⁻¹⁶ dividido entre (10⁻¹⁶ + 3 · 10⁻¹⁶) da 0,5. Un número así, lejos de cero, delata que la condición está sin resolver.
+
+### 3. Qué cambia en lo que habíamos dicho
+
+Al llegar al equilibrio verdadero, los campos que valían casi cero se apagan del todo, y con ellos se pierden masas. *Calculado con código; un programa por comprobación.*
+
+| qué decíamos | qué queda |
+|---|---|
+| contenido 28: su mejor vacío | se mantiene, pero era el vacío de una energía con números al azar |
+| contenido 28: tres variantes conservan el Higgs que da masa al top | solo una, y con menos familias con masa |
+| B565D9970A05: dos de cinco vacíos con todo lo sobrante pesado | uno de cinco |
+| C14C91A0588D: todas las fuerzas ocultas desaparecen | queda **una sin romper** |
+| B8CDD4279DA2: 316 vacíos | de 20 revisados, ninguno aguanta |
+| B8CDD4279DA2 (otros 16) y 551D40AD725A | se mantienen |
+
+Lo de C14C91A0588D merece una frase. Una fuerza «sin romper» tiene una partícula mensajera sin masa, como el fotón de la electricidad. En nuestro mundo solo hay dos así: el fotón y el gluon, que además vive encerrado dentro de protones y neutrones. Un vacío con una tercera no describe lo que vemos.
+
+**No hemos refutado ningún resultado entero, pero seis llevan ya otro enunciado.** Es una corrección nuestra, y la contamos antes que las buenas noticias.
+
+### 4. El contenido 28 deja de ser el favorito
+
+En la entrada anterior calculamos los primeros números reales de W en el contenido 28 y encontramos una regla nueva (media vuelta de un plano interno). Faltaba repetir sus vacíos con todo eso. Hecho.
+
+Hay equilibrios verdaderos, pero ninguno de los encontrados sirve. En los 67 que llegan más lejos queda sin masa una partícula que siente la fuerza de color y que no existe en la naturaleza. Si existiera con poca masa, los aceleradores la habrían producido a montones.
+
+Además, su mejor vacío anterior deja de ser un equilibrio con los números reales: V vale 0,01, y debería ser cero. **Queda apartado.** No hemos demostrado que sea imposible: la búsqueda fue corta, y los números de los términos con seis campos o más siguen siendo al azar.
+
+### 5. Primer modelo con el top y todo lo demás pesado: B565D9970A05
+
+Un modelo de cuerdas trae muchas partículas de más. Para parecerse al mundo necesita tres cosas a la vez, que hasta hoy no habíamos visto juntas en un equilibrio:
+
+1. que las partículas sobrantes pesen tanto que no se vean;
+2. que el quark top, el más pesado de los conocidos, se acople fuerte al Higgs;
+3. que el Higgs que queda ligero sea justo el que se acopla al top.
+
+En B565D9970A05 hay dos equilibrios que cumplen las tres. El top se acopla con 0,79, y pedíamos 0,4 o más. *Calculado con código, con la lupa nueva; un solo programa.*
+
+Lo que falla:
+
+- **Las fuerzas no se unen.** En una teoría de cuerdas las tres fuerzas nacen con la misma intensidad a energías muy altas. Bajando hasta nuestras energías, cada una cambia a su ritmo, y el ritmo depende de qué partículas hay. Con las de este vacío, las tres no vuelven a juntarse: el desajuste es 3,0 y aceptamos 0,5.
+- **El protón dura poco** por una de sus vías lentas.
+- **El quark up sale casi sin masa.**
+- **El equilibrio solo llega hasta «grado 8».** El grado es el número de campos que se multiplican en los términos más largos de W que incluimos. Al añadir los de nueve campos no hemos conseguido conservar ninguno de los dos.
+
+Quedan 18 de 24 variantes del modelo sin explorar. *Abierto.*
+
+### 6. Una lección: los términos pueden cancelarse en grupo
+
+En ese equilibrio pasa algo que no esperábamos. Hay 1 524 términos de W encendidos, y se anulan **por grupos**: 29 grupos, cada uno suma cero por su cuenta.
+
+Una imagen sencilla. Tres números cualesquiera, como 0,7, 1,3 y −0,4, no suman cero. Pero si una simetría obliga a que los tres términos sean iguales salvo el signo y el reparto, pueden hacerlo: x − 2x + x = 0 para cualquier x. Aquí la simetría es la de las fuerzas ocultas, que agrupa los campos en familias y ata los números de una familia entre sí.
+
+Esto nos obliga a otra corrección. Varias veces habíamos descartado opciones razonando así: «los números son cualesquiera, luego para que W sea cero hay que apagar todos sus términos, y eso es imposible». Con números atados por una simetría el razonamiento falla. Los veredictos que lo usaban (en el contenido 27, en 9096D4D703C8 y en los 72 modelos de la entrada anterior) llevan ahora un aviso, y hay que repetirlos.
+
+### 7. Segundo modelo, con el protón a salvo: E62FC0CF2572
+
+Este es el que en la entrada anterior llamábamos candidato. Hoy lo han estudiado **dos programas escritos por separado**, que no comparten ni la lista de partículas.
+
+**En qué coinciden.**
+
+- Hay equilibrio hasta grado 8, y encendiendo más campos también hasta grado 9 y 10.
+- El protón está protegido de forma exacta. El modelo conserva una cantidad que se cuenta de tres en tres, como un reloj de tres horas. Cada quark lleva un tercio de «número bariónico» B, y cada electrón o neutrino lleva una unidad de «número leptónico» L. La cantidad conservada es B + L, contada en ese reloj. Un protón (B = 1, L = 0) que se desintegra en un positrón y luz pasa a B = 0 y L = −1: la suma cambia de 1 a −1, una diferencia de 2, que no es múltiplo de 3. **Prohibido.** *Esto no es un cálculo numérico: sale de las cargas.*
+
+**En qué discrepan.** El primer programa dice que todas las partículas sobrantes pesan. El segundo, que quedan dos parejas de quarks de tipo d sin masa. La diferencia está en hasta dónde se cuentan las masas. El segundo solo cuenta hasta donde el equilibrio está resuelto, y tiene un argumento: con la otra cuenta, una partícula que por fuerza debe quedar sin masa adquiere una masa falsa. **Guardamos las dos cuentas** y lo decimos.
+
+**Qué le falla.** Esas dos parejas; las fuerzas, que se desajustan por 5 o más; los neutrinos, que salen unos cien mil millones de veces demasiado pesados; y un problema de fondo: sus campos valen entre 1,2 y 1,4 en la unidad natural de la cuerda. Nuestra W es una suma ordenada por número de campos, y solo conocemos el principio. Con campos de 0,1, cada término nuevo pesa diez veces menos que el anterior y lo desconocido importa poco. Con campos de 1,3, cada término pesa más que el anterior, y lo que no conocemos puede cambiarlo todo.
+
+*Abierto.* Gana en el protón y pierde en lo demás.
+
+### 8. A un modelo le sobra una sola condición
+
+En la entrada anterior contamos que en E16B8B00F3E2 una simetría de cuatro pasos prohíbe la masa enorme del Higgs y protege al protón. Faltaba ver si tiene equilibrio.
+
+La cuenta es de ecuaciones contra incógnitas. Dos ecuaciones con dos incógnitas suelen tener solución; tres ecuaciones con dos incógnitas, casi nunca. Aquí, para **cualquier** elección de campos encendidos, sobra al menos una ecuación. *Calculado con código, de forma exacta en las reglas.*
+
+Pero «casi nunca» no es «nunca». Si uno de los números de W vale exactamente cero, una ecuación desaparece y la cuenta cuadra. En la entrada anterior vimos que en otro modelo uno de cada cuatro números es cero. Por eso ahora se están calculando los números reales de este. **Todavía no hay respuesta.**
+
+### 9. ¿Quién rompe la supersimetría?
+
+Todos estos modelos tienen supersimetría: cada partícula tiene una compañera de la misma masa. No vemos esas compañeras, así que algo tiene que romperla y hacerlas pesadas.
+
+El mecanismo habitual es un **condensado**. Una fuerza oculta, parecida a la de color pero entre partículas que no vemos, se hace fuerte a cierta energía y deja una energía de fondo. Su tamaño va como
+
+e^(−a / α)
+
+donde α es la intensidad de las fuerzas y a un número fijo de cada fuerza. Esa energía es más pequeña cuanto más débil es α. Por eso un condensado solo empuja a α hacia cero, a un mundo sin fuerzas: «se escapa». Hacen falta dos que tiren en sentidos contrarios, o uno y una constante pequeña añadida, que llamamos W₀.
+
+Miramos 104 modelos. *Calculado con código; un programa.*
+
+| qué tienen | cuántos |
+|---|---:|
+| dos condensados que se equilibran | 0 |
+| un condensado del tamaño útil | 30 |
+| un condensado que no sirve | 12 |
+| ninguno | 62 |
+
+Luego probamos el mejor de los 30, el modelo 551D40AD725A, buscando si la constante W₀ sale sola. No sale. En los equilibrios con campos pequeños, W₀ es exactamente cero. En los que no es cero, los campos valen más que la unidad de la cuerda, donde nuestra suma no es fiable. **Apartado, no descartado**: dos de sus variantes están sin explorar.
+
+Una nota honrada: la simetría de cuatro pasos del apartado 8 obliga a W₀ = 0. Lo mismo que protege al Higgs impide esta forma de romper la supersimetría.
+
+### 10. ¿Y si algunas partículas de más fueran ligeras?
+
+En la primera entrada de hoy vimos que ninguna simetría corriente puede mantener ligero al Higgs **si todo lo demás pesa**. Hemos mirado qué pasa si se permite que unas pocas parejas sobrantes queden ligeras.
+
+Entonces sí se puede, con una regla de contar de tres en tres. Se suman las parejas ligeras de cada tipo con un signo, más uno, y el total debe ser múltiplo de 3:
+
+1 + (parejas de leptones) − (parejas de quarks) = múltiplo de 3
+
+Por ejemplo, una sola pareja de quarks: 1 + 0 − 1 = 0. Vale. Ninguna pareja: 1 + 0 − 0 = 1. No vale, que es el resultado de esta mañana. *La regla está demostrada a mano y comprobada por programa en 783 casos.*
+
+**Qué partículas daría.** En dos modelos, una pareja de quarks nuevos con masa de unos 10¹⁰ GeV, cerca de un millón de veces la energía del acelerador LHC: no se vería. En un tercero, quarks y electrones nuevos entre 2,4 y 10 TeV, al alcance de un acelerador futuro. Ninguno de los tres tiene el equilibrio resuelto.
+
+### 11. Quién queda en pie
+
+- **B565D9970A05 y E62FC0CF2572, abiertos**, y por primera vez con equilibrio resuelto.
+- **E16B8B00F3E2**, pendiente de sus números reales.
+- **El 27 sigue vivo**, con un aviso nuevo sobre una de sus pruebas.
+- **El 28 y 551D40AD725A, apartados.**
+
+**Seguimos sin un vacío bueno.** Lo siguiente es llevar B565D9970A05 a grado 9 aprovechando lo que hemos aprendido sobre los grupos que se cancelan.
+
+## 25 de diciembre (segunda entrada): las primeras masas calculadas y una simetría escondida
 
 **En una frase.** Hemos calculado por primera vez los números que deciden las masas en uno de nuestros modelos, y sus ceros han destapado una simetría del espacio interno que puede mantener ligero al Higgs.
 

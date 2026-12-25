@@ -4,6 +4,86 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 25 de diciembre de 2026 (tercera entrada) · Frente B: un aviso de precisión que cambia lo publicado, y los dos primeros modelos con equilibrio resuelto
+
+**La idea.** Hoy hay una corrección de método y dos avances. La corrección: nuestra forma de comprobar que un punto es un equilibrio no era bastante fina, y varios resultados publicados cambian. Los avances: por primera vez un modelo tiene, en un mismo equilibrio, el quark top y masa para todas las partículas que sobran (B565D9970A05), y otro tiene equilibrio hasta más lejos, con el protón protegido de forma exacta y comprobado por dos programas (E62FC0CF2572). A los dos les falla algo. **Sigue sin haber ningún vacío bueno.**
+
+**1. El aviso de precisión (R7524, R7530 a R7534).** *Calculado con código; un solo programa en cada comprobación.* Para saber si un punto es un equilibrio sumábamos los cuadrados de todas las condiciones y pedíamos que la suma, V, bajara de 10⁻³⁰. Pero un ordenador corriente guarda 16 cifras. Una condición hecha de términos de tamaño 10⁻¹⁶ pesa 10⁻³² en esa suma, tenga solución o no: no se ve. Repetido con 34 cifras, y mirando cada condición por separado, muchos puntos eran *casi* equilibrios. Al llegar al equilibrio verdadero se apagan campos pequeños y aparecen partículas sin masa. Desde hoy pedimos V < 10⁻⁵⁰ con 34 cifras.
+
+| qué decíamos | qué queda |
+|---|---|
+| contenido 28: el mejor vacío de grado 8 (R7050) | **se mantiene** como equilibrio de la energía con números al azar |
+| contenido 28: tres ramas conservan el Higgs del top hasta grado 9, con todos los pares pesados (R7028) | **solo una**, y ya sin masa para un quark de tipo d y para dos leptones (rangos 3, 2, 1) |
+| contenido 28: las mejores ramas se mueven 0,0007 al subir un grado (R7026) | **0,03**: lo otro era la distancia entre dos casi equilibrios |
+| contenido 28: Higgs del top en 8 de 20 y en 5 de 19 (R7027) | 9 de 20 y 3 de 18; los 20 de grado 7 se mantienen |
+| B565D9970A05: 2 de 5 vacíos con todos los pares pesados (R7252) | **1 de 5**, y sin top |
+| C14C91A0588D: todas las fuerzas ocultas rotas (R7222) | masas y top se mantienen, pero **queda una fuerza de más sin romper**: una partícula sin masa parecida a un fotón, que no se observa |
+| B8CDD4279DA2: 316 vacíos (R7211) | de 20 revisados **ninguno aguanta**; la cifra no cuenta equilibrios |
+| B8CDD4279DA2, vacíos andados (R7210); 551D40AD725A (R7326) | **se mantienen** |
+
+Los grados son el número de campos que se multiplican en los términos más largos de la energía que incluimos. Los resultados de grado 7 aguantan todos; fallan los de grado 8 y 9.
+
+**2. El contenido 28 queda apartado (R7535 a R7537).** *Calculado con código; un programa, búsqueda corta.* Era lo primero pendiente: repetirlo con los números reales y la regla nueva de la entrada anterior. Hay equilibrios verdaderos hasta grado 9, pero ninguno de los encontrados sirve. En 67 de 67 queda sin masa una partícula con color que no existe (el sextete), y ninguno tiene a la vez todos los pares pesados, tres familias con masa y el Higgs del top. Los vacíos anteriores del 28 eran de una energía con números al azar: con los reales, el mejor de ellos ni siquiera es un equilibrio (V = 0,01). **No es una imposibilidad**, pero deja de ser el favorito.
+
+**3. B565D9970A05: top y todo lo demás pesado, a la vez (R7510 a R7516).** *Calculado con código; un programa.* Dos equilibrios hasta grado 8, comprobados condición por condición (V = 10⁻⁶⁰). El top se acopla al Higgs con 0,79 (pedimos 0,4 o más), y todas las partículas sobrantes pesan. Lo que falla:
+
+- las tres fuerzas no se unen: desajuste de 3,0 (aceptamos 0,5);
+- el protón se desintegra demasiado deprisa por una de las vías lentas;
+- el quark up sale casi sin masa;
+- **al añadir el grado 9 no hemos podido conservar ninguno de los dos.**
+
+Quedan 18 de 24 variantes sin explorar. *Abierto.*
+
+**4. Una prueba nuestra no era una cota (R7516).** *Calculado con código.* En ese equilibrio hay 1 524 términos de la energía encendidos que se cancelan **por grupos**, 29 en total. Lo hace una simetría de las fuerzas ocultas, que ata unos números con otros. Varias veces habíamos razonado: «los números son cualesquiera, así que para que la energía sea cero hay que apagar todos los términos». Ese razonamiento no ve estas soluciones. Llevan aviso los veredictos que lo usaban: el del contenido 27, el de 9096D4D703C8, el de los 72 modelos de la entrada anterior y alguno más. Hay que rehacerlos; hasta entonces pesan menos.
+
+**5. E62FC0CF2572, con dos programas (R7450 a R7458, R7540 a R7547).** Dos programas independientes coinciden en casi todo y discrepan en una cosa.
+
+- **De acuerdo:** hay equilibrio con la energía cortada en grado 8 (V por debajo de 10⁻¹³⁰), y el segundo programa lo lleva a grado 9 y 10 encendiendo más campos. La simetría de este modelo **prohíbe de forma exacta** la desintegración del protón hacia partículas conocidas por las vías de dimensión 4, 5 y 6 (*demostrado a mano con las cargas*).
+- **En desacuerdo:** el primero dice que todas las partículas sobrantes pesan; el segundo, que quedan sin masa dos parejas de quarks de tipo d. La diferencia es hasta dónde se cuentan las masas. El segundo las cuenta solo hasta donde el equilibrio está resuelto, y tiene una prueba a favor: con la otra cuenta, una partícula que debe quedar exactamente sin masa adquiere una masa falsa. **Guardamos las dos cuentas.**
+- **Lo que falla:** esas dos parejas sin masa; las fuerzas, por 5 o más; los neutrinos, que salen demasiado pesados; y los campos valen 1,2 a 1,4 en unidades de la cuerda, donde los términos que no conocemos pesan tanto como los conocidos.
+
+*Abierto.* Ya no es «candidato».
+
+**6. E16B8B00F3E2 falla el equilibrio por una sola condición (R7440 a R7446).** *Calculado con código; exacto en las reglas, con números cualesquiera.* La simetría de cuatro pasos de la entrada anterior funciona: prohíbe la masa del Higgs y protege al protón. Pero para cualquier elección de campos sobra al menos una condición, y el margen es exactamente una. Con margen tan justo, que algún número real valga cero lo cambiaría. Esos números se están calculando ahora; **todavía no hay conclusión.** El contenido 10 queda sin decidir.
+
+**7. De dónde puede salir la rotura de supersimetría (R7260 a R7268, R7520 a R7527).** *Calculado con código; un programa.* La supersimetría tiene que estar rota, y lo habitual es que la rompa una fuerza oculta que se hace fuerte (un «condensado»). Clasificamos 104 modelos:
+
+| qué tienen | modelos |
+|---|---:|
+| dos condensados que se equilibran (lo ideal) | 0 |
+| un condensado del tamaño útil | 30 (10 con SU(3) o Sp(4), 20 con SU(2)) |
+| un condensado que no sirve | 12 |
+| ninguno | 62, entre ellos el 28 |
+
+Un condensado solo no basta: hace falta además un número pequeño, W₀, que nadie ha calculado en esos 30. Probamos el mejor caso, 551D40AD725A, en el propio modelo, y **no sale**: o W₀ es exactamente cero, o los campos valen más que la escala de la cuerda. Queda *apartado, no descartado*. La simetría de cuatro pasos tampoco sirve de origen: obliga a W₀ = 0.
+
+**8. Partículas ligeras de más (R7420 a R7427).** *Regla demostrada a mano y comprobada por programa; el resto, calculado.* En la primera entrada de hoy vimos que ninguna simetría corriente mantiene ligero al Higgs si todo lo demás pesa. Si se dejan ligeras algunas parejas sobrantes, sí puede: tienen que cumplir una regla de contar de tres en tres, y los conjuntos más pequeños son una pareja de quarks. Tres modelos pasan así las pruebas con una masa elegida a mano. Ninguno tiene el equilibrio resuelto, y en 551D40AD725A esa misma simetría es la que obliga a W₀ = 0.
+
+**Cómo quedan los modelos.**
+
+| modelo | cómo queda | cambio |
+|---|---|---|
+| B565D9970A05 | **abierto**, con equilibrio resuelto hasta grado 8 | primero con top y todos los pares pesados |
+| E62FC0CF2572 | **abierto**, con equilibrio hasta grado 10 y dos programas | era candidato; dos parejas d sin masa |
+| E16B8B00F3E2 | en cálculo | falla por una condición con números cualesquiera |
+| contenido 10 | sin decidir | |
+| contenido 27 | vivo, debilitado | su veredicto lleva el aviso del punto 4 |
+| C14C91A0588D | abierto | con una fuerza oculta sin romper en sus vacíos |
+| contenido 28 | **apartado** | era abierto |
+| 551D40AD725A | apartado | probado con su fuerza oculta |
+| 5FFD60EB0115 | en disputa | sin novedad |
+
+**Correcciones nuestras.** Títulos cambiados en R7026, R7027, R7028, R7211, R7222 y R7252, por el aviso de precisión. Avisos en otros 29 registros. No hay ningún registro refutado.
+
+**Lo que no está cerrado.**
+- Casi todo sale de un solo programa. La excepción es E62FC0CF2572.
+- Los números de la energía con cinco campos o más siguen siendo, en su mayoría, al azar.
+- Que una búsqueda no encuentre un vacío no prueba que no exista.
+
+**Qué sigue.** B565D9970A05 a grado 9, escribiendo la energía en las combinaciones que la simetría oculta deja invariantes. En E62FC0CF2572, ver si las dos parejas d pueden pesar. En E16B8B00F3E2, los números reales (en marcha). Rehacer con esas combinaciones las pruebas que llevan aviso. Siguen en marcha, sin conclusiones: `e16b-couplings`, `local-hidden-invariants` y `local-z4r-scan`.
+
+**Registro:** nuevos R7260 a R7268, R7420 a R7427, R7440 a R7446, R7450 a R7458, R7510 a R7516, R7520 a R7527, R7530 a R7537 y R7540 a R7547. Detalle en las secciones 177 a 184 de [la nota](notes/e6-transposition-331.md) y en el [mapa](progress/mapa-investigacion.html).
+
 ## 25 de diciembre de 2026 (segunda entrada) · Frente B: primeras masas calculadas de verdad, y una simetría que faltaba en las cuentas
 
 **La idea.** Hasta hoy, la intensidad de casi todas las masas de estos modelos se sorteaba. Ya tenemos **los primeros números reales**, en el contenido 28: uno de cada cuatro vale exactamente cero. La causa de casi todos esos ceros es una **simetría del espacio interno** que no habíamos visto, y que en dos modelos puede mantener ligero al Higgs. Además, juntar Higgs ligero y masas ya no es raro: lo hacen 72 modelos. **Lo que falla ahora es el equilibrio. Sigue sin haber ningún vacío bueno.**

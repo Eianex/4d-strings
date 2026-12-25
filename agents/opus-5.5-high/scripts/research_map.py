@@ -134,7 +134,7 @@ def join(words):
 
 VERDICT = {
     "10": ("O", "Abierto: una simetría del espacio interno prohíbe la masa del Higgs y salva al protón, pero falta el equilibrio y no hay un top único.",
-           "Con 42 campos encendidos todo lo demás puede pesar. El recuento va en contra: 37 condiciones para 31 direcciones libres. ", "R7384"),
+           "Con 42 campos encendidos todo lo demás puede pesar. De sus seis variantes limpias solo una deja masa a las tres familias de tipo d. En ella un conjunto de 25 campos tiene 14 condiciones para 14 direcciones libres, pero con diez campos por término deja doce partículas de más sin pareja. Sin decidir. ", "R7384; R7445; R7446"),
     "26": ("A", "Pierde su protector del protón: con todas las fuerzas ocultas en cuenta no se halló equilibrio con la simetría.",
            "Esto último venía de una primera cuenta que miraba solo una parte de las condiciones de equilibrio. ", "R7102"),
     "31": ("A", "El top directo y la simetría que protege al protón no caben juntos.",
@@ -298,8 +298,10 @@ WIDE = {
     "C14C91A0588D": ("O", "Abierto: con la simetría B + L − 2Y ninguno de los 194 puntos en equilibrio hallados da masa a todos los pares.",
                      "Con la trialidad bariónica sí está cerrado: un cálculo exacto dice que no cabe todo hasta orden 10. Con B + L − 2Y una fuerza derecha puede "
                      "romperse tarde sin tocar al protón, y el programa encuentra conjuntos posibles hasta grado 8, pero al resolver el equilibrio siempre queda un par "
-                     "sin masa. Las fuerzas fallan por 6,3 o más en los vacíos y los neutrinos pesan demasiado. Queda sin andar una variante con 35 campos. ",
-                     ["lr-protected.md", "R7240-R7246", *WALK, "R7222-R7224", "R7227", "local-triality-bounds.md", "R7300", "local-alist-hidden.md", "R7160-R7166"]),
+                     "sin masa. Las fuerzas fallan por 6,3 o más en los vacíos y los neutrinos pesan demasiado. Queda sin andar una variante con 35 campos. "
+                     "Revisados con 34 cifras, sus cinco vacíos de grado 7 conservan masas y top, pero dejan una fuerza oculta sin romper: "
+                     "una partícula mensajera sin masa de más. ",
+                     ["lr-protected.md", "R7240-R7246", *WALK, "R7222-R7224", "R7227", "vacua-recheck.md", "R7532", "local-triality-bounds.md", "R7300", "local-alist-hidden.md", "R7160-R7166"]),
     "9096D4D703C8": ("A", "Apartado: no cabe todo a la vez hasta orden 8, y a orden 10 salen un tau y unos tripletes de color demasiado ligeros.",
                      "Hay dos conjuntos de 33 campos que cumplen lo necesario, con el tau en 5·10⁻⁷ o menos y las fuerzas fuera por 3,4 y 3,8. ",
                      ["local-triality-bounds.md", "R7301-R7306", "local-alist-hidden.md", "R7160-R7166", *WALK, "R7221"]),
@@ -317,20 +319,25 @@ WIDE = {
     "1D979620E344": ("A", "Apartado: no pasa la prueba del techo con el Higgs del top ligero, hasta ocho campos.", CEILING + FORCES.format("2,06"),
                      [*WALK, "R7221", "local-wide-tests.md", "R6891", "local-wide-proton.md", "R6973"]),
     "B8CDD4279DA2": ("A", "Apartado: resuelto el equilibrio hasta grado 8 con el Higgs como mezcla, siempre queda alguna pareja sin masa, también ajustando a mano el Higgs.",
-                     "Hay dos familias de vacíos: en una faltan un par Q y un d; en la otra, con 316 vacíos, un par L. Sus neutrinos salen entre 170 eV y "
+                     "Hay dos familias de vacíos: en una faltan un par Q y un d; en la otra, con 316 puntos, un par L. Revisados con 34 cifras, "
+                     "los de la primera aguantan (12 de 16) y de 20 de los 316 no aguanta ninguno: esa cifra no cuenta equilibrios. Sus neutrinos salen entre 170 eV y "
                      "49 GeV, demasiado. Es una búsqueda con un solo programa. Que sus fuerzas encajen no es señal: lo hace el 88 % de unos contenidos inventados. ",
-                     ["a2cubed-b8-walk.md", "R7210-R7216", "local-tuned-higgs.md", "R7322; R7323", "local-triality-bounds.md", "R7307", "local-protected-two.md", "R6990-R6999", "local-b8-hidden.md", "R7130-R7139"]),
+                     ["a2cubed-b8-walk.md", "R7210-R7216", "vacua-recheck.md", "R7534", "local-tuned-higgs.md", "R7322; R7323", "local-triality-bounds.md", "R7307", "local-protected-two.md", "R6990-R6999", "local-b8-hidden.md", "R7130-R7139"]),
     "847A0ABC2637": ("R", "En reserva: con su fuerza derecha a 2·10⁶ GeV esa fuerza se dispara, y sus conjuntos publicados no protegen al protón.",
                      "Con 14 pares extra es el más ligero de los 17. La fuerza derecha se haría intensa cerca de 10⁹ GeV. En esos conjuntos ningún leptón cargado gana "
                      "masa. Tiene simetrías que cuidan del protón, pero no se ha hallado un conjunto completo con ellas. ",
                      ["local-lr-check.md", "R7122", "local-light-vector.md", "R6906; R6907", "R6859"]),
-    "B565D9970A05": ("O", "Abierto, más débil: ya hay vacíos con todos los pares pesados, pero en los cinco hallados desaparece el quark top.",
-                     "Falla al revés que el contenido 28: allí sale el top y fallan las fuerzas; aquí las fuerzas quedan más cerca, a 1,3, y falta el top. El quark que "
-                     "debería ser el top se empareja con una partícula de más, o el Higgs ligero es otro. Se ha andado por 2 de sus 25 clases posibles. ",
-                     ["b565-walk.md", "R7250-R7255", "R7208", "local-wide-tests.md", "R6893"]),
-    "E16B8B00F3E2": ("O", "Abierto: una simetría del espacio interno prohíbe la masa del Higgs y salva al protón, pero falta el equilibrio y no hay un top único.",
-                     "Con 29 campos encendidos todo lo demás puede pesar. El recuento va en contra: 22 condiciones para 18 direcciones libres. El acoplo directo "
-                     "que le queda daría la misma masa a dos familias. ", ["local-plane-exchange.md", "R7384", "R7173"]),
+    "B565D9970A05": ("O", "Abierto: tiene dos equilibrios hasta grado 8 con el quark top y todas las partículas de más pesadas; fallan las fuerzas, el protón y el quark up, y no se conservan a grado 9.",
+                     "Es el primer modelo de la familia con las dos cosas a la vez. El top se acopla con 0,79. Las fuerzas fallan por 3,0, con límite 0,5. "
+                     "De los cinco vacíos anteriores, revisados con 34 cifras, solo uno era un equilibrio de verdad, y sin top. La regla de la media vuelta no se "
+                     "aplica a este modelo. Sus acoplos de tres campos y 520 de los 556 de cuatro son exactos; el resto, sorteado. Quedan 18 de 24 clases sin andar. "
+                     "Un solo programa. ",
+                     ["b565-top-rule.md", "R7510-R7516", "vacua-recheck.md", "R7533", "b565-walk.md", "R7250-R7255", "R7208", "local-wide-tests.md", "R6893"]),
+    "E16B8B00F3E2": ("O", "Abierto, en cálculo: la simetría protege al Higgs y al protón, pero al equilibrio le sobra una condición si los coeficientes son cualesquiera.",
+                     "Las fases de la simetría se han deducido por dos caminos y coinciden. Para cualquier elección de sus 29 campos sobra al menos una condición, "
+                     "y el margen es exactamente una: bastaría que un coeficiente real fuera cero para cambiarlo. Esos coeficientes se están calculando; sin conclusión "
+                     "todavía. Ninguna fuerza oculta puede condensar aquí con esa simetría. El acoplo directo que le queda daría la misma masa a dos familias. ",
+                     ["local-z4r-e16b.md", "R7440-R7444", "local-plane-exchange.md", "R7384", "hidden-condense.md", "R7268", "R7173"]),
     "BA989B046878": ("A", "Apartado: tiene un vacío limpio, pero los quarks down, up y charm se quedan sin masa hasta siete campos.",
                      "Ese vacío cumple todas las condiciones de equilibrio hasta grado 6 y deja solo el Modelo Estándar y cuatro pares extra ligeros. "
                      "Encender más campos no lo arregla. ", ["R7206; R7207"]),
@@ -338,9 +345,13 @@ WIDE = {
                      "Proteger su Higgs deja sin masa el octete de color. ", ["local-wide-tests.md", "R6894"]),
     "0D0A9B9832EE": ("R", "En reserva: sobre el papel todo puede pesar, pero proteger su Higgs deja sin masa el octete de color.", "", ["local-wide-tests.md", "R6894"]),
     "1DA63C5D8ADB": ("R", "En reserva: su equilibrio de cargas existe, pero exige encender varias componentes del mismo campo oculto.", "", ["local-wide-check-all.md", "R7172"]),
-    "551D40AD725A": ("A", "Apartado: tiene un vacío real hasta grado 6, pero el Higgs del top pesa y al subir un grado se pierde el top.",
-                     "Un segundo vacío, resuelto con la norma nueva, da masas y familias correctas en el 17 % de los sorteos, con dos masas elegidas y sin prohibir la "
-                     "vía lenta del protón. Falta ver si aguanta un grado más. ", ["local-tuned-higgs.md", "R7326", "local-wide-tests.md", "R6892; R6895-R6897"]),
+    "551D40AD725A": ("A", "Apartado: con su fuerza oculta intacta no sale ningún vacío que fije la intensidad de la cuerda sin poner un número a mano.",
+                     "Era el mejor caso para romper la supersimetría con una fuerza oculta. Con campos pequeños la constante que haría falta es exactamente cero y "
+                     "siempre queda algún par sin masa; cuando no es cero, los campos valen más que la escala de la cuerda. No es una imposibilidad: dos de sus seis "
+                     "clases están sin andar. Su vacío de grado 6 aguanta la revisión con 34 cifras. Una simetría exacta con una pareja de quarks ligera prohíbe en él "
+                     "la masa del Higgs, pero esa misma simetría anula la constante. ",
+                     ["551d-su3.md", "R7520-R7527", "hidden-condense.md", "R7263; R7266", "local-light-pairs.md", "R7425; R7426", "local-tuned-higgs.md", "R7326",
+                      "local-wide-tests.md", "R6892; R6895-R6897"]),
     "2AD64AE1B09D": ("R", "En reserva: un conjunto de 31 campos protege el Higgs y da masa a todos los pares, pero no admite equilibrio hasta seis campos.",
                      "La simetría que cuida de su protón es de un tipo que se rompe al romperse la supersimetría. ", ["local-wide-proton.md", "R6974; R6977"]),
     "ADE85C047396": ("A", "Apartado: las simetrías que conserva separan una familia de leptones, y siempre queda algún par sin masa.",
@@ -359,7 +370,8 @@ WIDE = {
 def touched(refs):
     """True if a wide content cites a report integrated on 25 December."""
     new = ("alist-walk", "triality-bounds", "alist-hidden", "b8-walk", "lr-check", "light-vector",
-           "plane-exchange", "b565-walk", "lr-protected", "tuned-higgs")  # fmt: skip
+           "plane-exchange", "b565-walk", "lr-protected", "tuned-higgs", "b565-top-rule", "z4r-e16b", "551d-su3",
+           "vacua-recheck")  # fmt: skip
     return any(r.endswith(f"{name}.md") for r in refs for name in new)
 
 
@@ -889,7 +901,7 @@ def main():
         n | {"state": STATES[n["state"]], "certainty": CERTAINTY[n["certainty"]]} for n in nodes
     ]
     text = {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "counts": counts,
         "nodes": full,
         "links": [dict(zip(("a", "b", "label"), x, strict=True)) for x in links],

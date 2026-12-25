@@ -1,0 +1,11 @@
+F73D172E8E3C character 0 x 6 fields 62 top 0 {'MNFUDLm': 'possible'} 168 MB 18 s
+F73D172E8E3C character 1 x 2 fields 60 top 0 {'MNFUDLm': 'possible'} 107 MB 13 s
+F73D172E8E3C character 2 x 4 fields 58 top 0 {'MNFUDLm': 'infeasible', 'MNF': 'possible', 'MNFm': 'possible', 'MNFUDL': 'infeasible', 'U': 'possible', 'D': 'possible', 'L': 'possible', 'MNFU': 'possible', 'MNFD': 'possible', 'MNFL': 'infeasible'} 105 MB 14 s
+F73D172E8E3C character 5 x 1 fields 60 top 0 {'MNFUDLm': 'infeasible', 'MNF': 'infeasible', 'MNFm': 'infeasible', 'MNFUDL': 'infeasible', 'U': 'possible', 'D': 'possible', 'L': 'infeasible', 'MNFU': 'infeasible', 'MNFD': 'infeasible', 'MNFL': 'infeasible'} 104 MB 15 s
+F73D172E8E3C character 8 x 4 fields 58 top 0 {'MNFUDLm': 'possible'} 174 MB 18 s
+F73D172E8E3C character 9 x 1 fields 64 top 0 {'MNFUDLm': 'possible'} 114 MB 17 s
+F73D172E8E3C character 10 x 2 fields 62 top 0 {'MNFUDLm': 'infeasible', 'MNF': 'possible', 'MNFm': 'possible', 'MNFUDL': 'infeasible', 'U': 'possible', 'D': 'possible', 'L': 'possible', 'MNFU': 'possible', 'MNFD': 'possible', 'MNFL': 'infeasible'} 107 MB 23 s
+F73D172E8E3C character 11 x 2 fields 64 top 0 {'MNFUDLm': 'possible'} 158 MB 30 s
+F73D172E8E3C character 13 x 2 fields 56 top 0 {'MNFUDLm': 'infeasible', 'MNF': 'infeasible', 'MNFm': 'infeasible', 'MNFUDL': 'infeasible', 'U': 'possible', 'D': 'possible', 'L': 'infeasible', 'MNFU': 'infeasible', 'MNFD': 'infeasible', 'MNFL': 'infeasible'} 104 MB 15 s
+F73D172E8E3C character 18 x 1 fields 68 top 0 {'MNFUDLm': 'possible'} 180 MB 28 s
+F73D172E8E3C character 22 x 2 fields 66 top 0 {'MNFUDLm': 'possible'} 135 MB 21 s

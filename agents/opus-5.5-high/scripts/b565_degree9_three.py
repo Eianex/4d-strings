@@ -249,7 +249,7 @@ def push(path, three, zeros, out, seconds=600, which="descent on up/top", vacua=
             print(tag, "from the end of the", which, "joint cost", round(joint(here), 3), flush=True)
             x, c, n, acc = descend(d, m, p, v, k, joint, ok, float(seconds), np.random.default_rng(21), here, True)
             print("   steps", n, "accepted", acc, "joint cost", round(joint(c), 3), c, flush=True)
-            so.finish(d, m, p, x, k, tag + " | after the descents", h, {"vacuum": r["vacuum"], "draw": r["draw"], "start": r["start"], "kind": r["kind"], "route": "descent", "switched off": r.get("switched off"), "one draw of the masses": c})
+            so.finish_quad(d, m, p, x, k, tag + " | after the descents", h, {"vacuum": r["vacuum"], "draw": r["draw"], "start": r["start"], "kind": r["kind"], "route": "descent", "switched off": r.get("switched off"), "one draw of the masses": c})
 
 
 def main(path, zeros, out, seconds=600, tag="", vacua=None, limit=9, only=""):

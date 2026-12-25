@@ -170,6 +170,43 @@ def finish(d, m, p, x, k, tag, h, extra):
     return rec
 
 
+def relative(m, y, k, coef):
+    """Largest |F_i| over the sum of the moduli of its terms, and the same for the D terms, in 113-bit numbers (the double-precision value stops near 1e-9)."""
+    x = np.asarray(m.x)
+    keep = x.sum(1) <= k
+    x, c = x[keep], np.asarray(coef)[keep].astype(np.clongdouble)
+    pos = np.array([np.r_[np.repeat(np.arange(m.n), r), np.full(k - r.sum(), m.n)] for r in x], dtype=int).reshape(-1, k)
+    e = np.append(y.astype(np.clongdouble), 1)[pos]
+    f, s = np.zeros(m.n + 1, np.clongdouble), np.zeros(m.n + 1, np.longdouble)
+    for a in range(k):
+        t = c * np.delete(e, a, 1).prod(1)
+        np.add.at(f, pos[:, a], t)
+        np.add.at(s, pos[:, a], np.abs(t))
+    f, s = f[:-1], s[:-1]
+    a2 = np.abs(y.astype(np.clongdouble)) ** 2
+    q = m.Q.astype(np.longdouble)
+    dd = np.abs(a2 @ q - np.asarray(m.xi).astype(np.longdouble)) / (a2 @ np.abs(q) + np.abs(np.asarray(m.xi)))
+    return float(np.max(np.abs(f[s > 0]) / s[s > 0])), float(dd.max())
+
+
+def finish_quad(d, m, p, v, k, tag, h, extra):
+    """As `finish`, with the relative residual also taken in 113-bit numbers."""
+    coef = tz.sharp(m)
+    y, V, _, _ = tz.fine(m, v, k, 30, 1e-15, coef)
+    rf, rd = relative(m, y, k, coef)
+    x = y.astype(complex)
+    a, b = m.broken(x)
+    rec = {"tag": tag, "degree": k, "V": V, "relative residual": rf, "relative residual of D": rd, "on": int((x != 0).sum()), "generators": [a, b], "U(1) rank": int(np.linalg.matrix_rank(m.Q[np.abs(x) > aw.TINY], 1e-6)),
+           "largest vev": float(np.abs(x).max()), "least vev": float(np.abs(x[x != 0]).min()), "solved": bool(V < 1e-50 and rf < 1e-9 and rd < 1e-9), **extra}
+    if rec["solved"]:
+        rec["numbers"] = numbers(d, m, p, x, k, V)
+        rec["v"] = [[z.real, z.imag] for z in x.tolist()]
+    h.write(json.dumps(rec, default=lambda z: z.tolist() if hasattr(z, "tolist") else float(z)) + "\n")
+    h.flush()
+    print("   ", tag, f"V {V:.0e} relative F {rf:.0e} D {rd:.0e} on {rec['on']} gen {a}/{b}", "SOLVED" if rec["solved"] else "not a zero", json.dumps(rec.get("numbers", {}).get("consistent", {}), default=float), flush=True)
+    return rec
+
+
 def cont(path, file, out, k, draws=3, starts=6, name=""):
     """Every start is solved at degree 9, and its zero (if any) at degree k with the same draw; then the stored point straight at degree k.
     Starts: 0 the stored point; 1 the same with the fields that were off put at 1e-5 to 1e-3; from 2 on, points moved along the flat directions of degree 8 (odd ones with the off fields on).

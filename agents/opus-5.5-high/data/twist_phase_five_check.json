@@ -1,0 +1,90 @@
+{
+ "note": "d^5 W / (g_st^3 alpha') for terms with four twist fields and one untwisted field, E16B8B00F3E2; direct integral is only valid if every corner converges (see the report).",
+ "cases": [
+  {
+   "twist fields (-1/2, -1/2, c, d)": [
+    122,
+    59,
+    60,
+    139
+   ],
+   "E": 175,
+   "pictures of c, d": [
+    0,
+    -1
+   ],
+   "picture of E": 0,
+   "pieces": 4,
+   "grid 12 8 6": {
+    "mu direct": [
+     -1.4162068998979969,
+     -4.141613019803724e-15
+    ],
+    "mu continued": [
+     -1.4162071487899106,
+     -4.057571921119585e-15
+    ],
+    "least exponent margin at the twist points": 0.33333333333333304,
+    "worst misfit of the series": 0.00903947683993467,
+    "dropped pole / scale": 0.0,
+    "leading powers p0": [
+     [
+      5,
+      5,
+      5
+     ],
+     [
+      5,
+      5,
+      9
+     ],
+     [
+      5,
+      5,
+      5
+     ],
+     [
+      5,
+      5,
+      9
+     ]
+    ]
+   }
+  },
+  {
+   "twist fields (-1/2, -1/2, c, d)": [
+    122,
+    59,
+    31,
+    60
+   ],
+   "E": 9,
+   "pictures of c, d": [
+    0,
+    -1
+   ],
+   "picture of E": 0,
+   "pieces": 1,
+   "grid 12 8 6": {
+    "mu direct": [
+     4.6274981696565596e-05,
+     -2.786128075427565e-15
+    ],
+    "mu continued": [
+     4.5728493425681566e-05,
+     -1.2614005872014468e-15
+    ],
+    "least exponent margin at the twist points": 0.6666666666666665,
+    "worst misfit of the series": 0.009169625894796588,
+    "dropped pole / scale": 0.0,
+    "leading powers p0": [
+     [
+      5,
+      5,
+      9
+     ]
+    ]
+   }
+  }
+ ]
+}

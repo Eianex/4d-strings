@@ -7,6 +7,7 @@ Run: python FILE defs WIDE2.json[,WIDE2.json] DEFS.json      one definition file
      python FILE orient DEFS.json OUT.jsonl                  published models whose Q changes orientation with the corrected Case
      python FILE spectra DEFS.json OUT.jsonl                 exact spectrum of every other torsion, tests of a2cubed_check_all.py
      python FILE run DEFS.json OUT.json NAME,..|@SPECTRA     the unchanged entry() of a2cubed_filters_all.py on these models
+     python FILE hexality DEFS.json OUT.jsonl NAME,..|@SPECTRA  the unchanged content() of a2cubed_hexality_scan.py (order 6, parity x triality)
 """
 
 import json
@@ -157,10 +158,30 @@ def run(d, out, which):
         p.write_text("{" + ",\n".join(json.dumps(a) + ":" + json.dumps(b, default=lambda x: x.item(), separators=(",", ":")) for a, b in res.items()) + "}\n")
 
 
+def hexality(d, out, which):
+    import a2cubed_hexality_scan as hs
+    if which[0] == "@":
+        which = ",".join(r["key"] for r in lines(which[1:]) if r["three"] and r["passes"])
+    fac = {r["key"]: r["Standard Model a factor"] for r in lines("spectra.jsonl")} if Path("spectra.jsonl").exists() else {}
+    done = {r["key"] for r in lines(out)}
+    for name in which.split(","):
+        if name in done:
+            continue
+        wait()
+        i, o, t = d.parse(name)
+        try:
+            r = {"key": name, **hs.content(i, {i: (o, t, fac.get(name))}, d.path)}
+        except (AssertionError, StopIteration, KeyError, ValueError) as e:
+            print(name, "ERROR", repr(e), flush=True)
+            continue
+        print(name, r["MB"], "MB", r["seconds"], "s", r["characters"], *(f"| {k}: {r[k]['order 3 alone']} products {r[k]['products']} good {r[k]['good charges']} D {r[k]['D']}" for k in ("hexality", "R")), flush=True)
+        add(out, r)
+
+
 if __name__ == "__main__":
     guard()
     if sys.argv[1] == "defs":
         defs(*sys.argv[2:])
     else:
         assert np.__version__
-        {"orient": orient, "spectra": spectra, "run": run}[sys.argv[1]](Models(sys.argv[2]), *sys.argv[3:])
+        {"orient": orient, "spectra": spectra, "run": run, "hexality": hexality}[sys.argv[1]](Models(sys.argv[2]), *sys.argv[3:])

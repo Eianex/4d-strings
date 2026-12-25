@@ -1,4 +1,4 @@
-# ruff: noqa: E501
+# ruff: noqa: B023, E501, E741
 r"""Does the hidden SU(2) x SU(2) tie the F equations or the coefficients of W kept by gamma? (task z4r-e16b)
 
 For every gamma of a class: phase of each hidden root; the multiplets of the hidden group (fields joined by its roots) with more than one component

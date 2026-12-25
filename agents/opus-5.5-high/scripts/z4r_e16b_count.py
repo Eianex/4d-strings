@@ -1,4 +1,4 @@
-# ruff: noqa: E501
+# ruff: noqa: B023, E501, E741
 r"""Exact count of F equations against flat directions over every subset of the gamma-invariant vevs (task z4r-e16b).
 
 terms    monomials X S^k, k <= K, that pass the label group, the half turn and fl.allowed (H-momentum, right momentum, N rule); minimal supports for each X

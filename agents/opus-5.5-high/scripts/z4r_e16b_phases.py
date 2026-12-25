@@ -1,4 +1,4 @@
-# ruff: noqa: E501
+# ruff: noqa: B023, E501, E741
 r"""Half turn of one right plane in E16B8B00F3E2 or content 10, derived on the covariant lattice (task z4r-e16b).
 
 Uses Lift, flips and labels of a2cubed_28_z4r_{symmetry,labels}.py; no phase formula of plane_exchange_action.py enters the derivation. That
@@ -72,7 +72,7 @@ def compare(mine, theirs, lab, mod, pairs):
 def aligned(eta, fl, rows, swapped):
     """The lift may contain a rotation in the Cartan of SU(3) x SU(2): undone here, so that all components of a multiplet share one phase."""
     at = {}
-    for i, (n, q, _, pr, _, r, lab) in enumerate(rows):
+    for i, (n, q, _, pr, _, r, _lab) in enumerate(rows):
         if i not in swapped:
             at.setdefault((n, tuple(q.tolist()), tuple(map(int, pr)), tuple(r.tolist())), []).append(i)
     step = []
@@ -147,12 +147,10 @@ def main(key, out):
     assert all((e * N48).denominator == 1 for e in eta)
     x = flux(act, e48)
     print("anomalies with my phases: residues", any(map(any, x["residues"])), x["hidden roots by level: [found], c x level"], "shift", x["shift c"])
-    assert all((l3 @ np.ones(1) if False else True) for l3 in ())
     pickle.dump({"key": key, "free": free, "tor": tors, "mod": mod, "eta": eta, "etaW": w, "img": img, "root free": rf, "root tor": rt, "roots": np.array(roots), "frame": frame,
                  "lab": [f.lab for f in fl.f], "q": np.array([f.charge for f in fl.f]), "n": [f.n for f in fl.f], "r": [f.r.tolist() for f in fl.f], "pr": [list(map(int, f.pr)) for f in fl.f],
                  "gram": fl.lat.gram, "cubic": cub}, open(out, "wb"))
     print(f"{al.memory():.0f} MB")
-    _ = itertools
 
 
 if __name__ == "__main__":

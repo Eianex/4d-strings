@@ -1,4 +1,4 @@
-# ruff: noqa: E501
+# ruff: noqa: B023, E501, E741
 r"""All gamma of order 4 with W -> -W in E16B8B00F3E2 or content 10, with my own phases, and the hidden roots (task z4r-e16b).
 
 The sweep of plane_exchange_vacuum.py is run on the phases of z4r_e16b_phases.py. Every gamma with all pairs massive by phase, one protected H_u, mu forbidden and
@@ -12,7 +12,6 @@ import sys
 from collections import Counter, defaultdict
 
 import a2cubed_lattices as al
-import numpy as np
 import plane_exchange_all as pa
 import plane_exchange_flat as pf
 import plane_exchange_vacuum as pv

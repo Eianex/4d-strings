@@ -1,4 +1,4 @@
-# ruff: noqa: E501
+# ruff: noqa: B023, E501, E741
 r"""Complete search: is there ANY subset of the gamma-invariant vevs with (F equations) <= (flat directions)? (task z4r-e16b)
 
 Same conditions as z4r_e16b_sets.py, but the main program is a complete tree over all subsets (z4r_e16b_enum.cs) and every condition is added lazily

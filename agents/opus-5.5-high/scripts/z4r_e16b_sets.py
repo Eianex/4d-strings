@@ -1,4 +1,4 @@
-# ruff: noqa: E501
+# ruff: noqa: B023, E501, E741
 r"""Subsets of the gamma-invariant vevs with F = 0 countable at every order and every mass at a known order (task z4r-e16b).
 
 Same integer program as z4r_e16b_count.py with two changes.
@@ -154,6 +154,7 @@ def main(phases, gam, cls, index, K, KM, out, nsets="6", top="99", anyorder=""):
         print("  not all masses up to this order")
         return
     cuts, rc, forbid, good, steps, clock = [], [], [], [], 0, [0, 0, 0]
+    ex = None
     while len(good) < int(nsets) and time.time() - t0 < 5000:
         steps += 1
         if steps % 10 == 0 and steps > 10:

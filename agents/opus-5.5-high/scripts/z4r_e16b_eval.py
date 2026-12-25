@@ -1,4 +1,4 @@
-# ruff: noqa: E501
+# ruff: noqa: B023, E501, E741
 r"""A surviving set of z4r_e16b_all.py with real terms: orders of the F equations, masses and Yukawas, and the strong F rank by degree (task z4r-e16b).
 
 Run: python FILE PHASES.pkl GAMMAS.pkl CLASS INDEX RESULT.pkl KF KM

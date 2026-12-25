@@ -99,6 +99,8 @@ def certify(d, m, p, v, tag, h, extra):
         rows = [measure(d, p, x, K, s)[0] for s in range(100, 106)]
         rec["six draws"] = {"points": [q["points"] for q in rows], "passes all twelve with the additions": [strict(q) for q in rows], "the same with octet and W3 chosen": [strict(q, True) for q in rows], "forces, octet and W3 chosen": [q["forces, octet and W3 chosen"] for q in rows], "cost": [cost(q)[0] for q in rows],
                             "pass, points 2 to 13": (np.array([q["points"] for q in rows]) == 2).mean(0).round(2).tolist(), "scores (names in SCORES)": [q["scores"] for q in rows]}
+        h.write(json.dumps({"tag": tag, "solved": False, "kind": "six draws of the masses of the point above", "draw": extra.get("draw"), **rec["six draws"]}, default=float) + "\n")
+        h.flush()
         print("    six draws of the masses: pass", rec["six draws"]["pass, points 2 to 13"], "all twelve", rec["six draws"]["passes all twelve with the additions"], "with octet and W3 chosen", rec["six draws"]["the same with octet and W3 chosen"], "cost", [round(c, 2) for c in rec["six draws"]["cost"]], flush=True)
     return rec
 

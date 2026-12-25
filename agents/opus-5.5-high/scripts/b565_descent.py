@@ -69,15 +69,17 @@ def measure(d, p, v, k=K, seed=100):
 CHOSEN = False                                                           # second column (owner, 25 December): the masses of the octet and the weak triplet are chosen by hand
 
 
-def cost(q):
-    """The joint cost of the criteria (section 4), zero inside every window. With CHOSEN the miss of the forces is the one with the octet and W3 masses chosen."""
+def parts(q):
+    """The terms of the joint cost of the criteria (section 4), each zero inside its window. With CHOSEN the miss of the forces is the one with the octet and W3 masses chosen."""
     lg = lambda x: float(np.log10(max(x, 1e-300)))  # noqa: E731
     up, ch, bt, tb, nu = lg(q["up/top"]), lg(q["charm/top"] / 0.03), lg(q["bottom/top"]), lg(q["tau/bottom"]), q["nu eV"]
-    parts = {"forces": 2 * max(0, q["forces, octet and W3 chosen" if CHOSEN else "forces"] - 0.5), "dim 5": 0.7 * max(0, q["dim 5"] - 10), "dim 6": 0.5 * max(0, q["dim 6"]), "up": max(0, -6 - up) + max(0, up + 3), "charm": 2 * max(0, ch),
-             "bottom": max(0, -3 - bt) + 2 * max(0, bt + 1), "tau": max(0, abs(tb) - 1), "nu": 0.5 * (max(0, lg(0.03 / max(nu, 1e-300))) + max(0, lg(nu / 0.5))), "mu": 0.6 * max(0, lg(q["mu GeV"]) - 10), "vev": 10 * max(0, q["vev"] - 0.5)}
-    return float(sum(parts.values())), {a: round(b, 3) for a, b in parts.items() if b}
+    return {"forces": 2 * max(0, q["forces, octet and W3 chosen" if CHOSEN else "forces"] - 0.5), "dim 5": 0.7 * max(0, q["dim 5"] - 10), "dim 6": 0.5 * max(0, q["dim 6"]), "up": max(0, -6 - up) + max(0, up + 3), "charm": 2 * max(0, ch),
+            "bottom": max(0, -3 - bt) + 2 * max(0, bt + 1), "tau": max(0, abs(tb) - 1), "nu": 0.5 * (max(0, lg(0.03 / max(nu, 1e-300))) + max(0, lg(nu / 0.5))), "mu": 0.6 * max(0, lg(q["mu GeV"]) - 10), "vev": 10 * max(0, q["vev"] - 0.5)}
 
 
+def cost(q):
+    pr = parts(q)
+    return float(sum(pr.values())), {a: round(b, 3) for a, b in pr.items() if b}
 
 
 def strict(q, chosen=False):
@@ -196,6 +198,22 @@ def jac(path, points, tag, out, eps=0.03):
     print(json.dumps({k: z for k, z in res.items() if k not in ("J", "J pair masses", "at the point")}, indent=1, default=float), flush=True)
 
 
+def moduli(m, v):
+    """Orthonormal flat directions (log v, real and imaginary parts) without the gauge ones, and the fields that are on."""
+    base, on = th.flat(m, v, K)
+    w = v[on]
+    gauge = [np.r_[np.zeros(len(on)), q] for q in m.Q[on].T]
+    for o in m.op:
+        for t in ((o - o.T) @ v, 1j * (o + o.T) @ v):
+            z = t[on] / w
+            gauge.append(np.r_[z.real, z.imag])
+    gq = np.linalg.svd(np.array(gauge), full_matrices=False)
+    gq = gq[2][gq[1] > 1e-9 * gq[1][0]]
+    rest = base - (base @ gq.T) @ gq
+    u, s, vt = np.linalg.svd(rest, full_matrices=False)
+    return vt[s > 1e-6], on
+
+
 def descend(path, points, tag, seconds, out, chosen=""):
     global CHOSEN
     CHOSEN = bool(chosen)
@@ -208,42 +226,131 @@ def descend(path, points, tag, seconds, out, chosen=""):
     print(r["tag"], "start: cost", round(f[0], 3), f[1], c["points"], flush=True)
     n = acc = fail = 0
     hist = [[0.0, f[0]]]
+
+    def attempt(y):
+        """The point solved again and its numbers, or None."""
+        y, e, _, _ = so.solve(m, y, K, 15)
+        if e > 1e-9 or (y != 0).sum() != (x != 0).sum():
+            return None
+        q = measure(d, p, y)[0]
+        return (y, q, cost(q)) if ok(q) and cost(q)[0] < f[0] - 1e-6 else None
+
     while time.time() - t1 < float(seconds) and fail < 4:
         n += 1
-        base, on = th.flat(m, x, K)
+        base, on = moduli(m, x)
         k, g = len(on), []
-        for b in base:                                                   # slope of the cost along each flat direction (moduli and phases; the gauge ones give zero)
-            y = x.copy()
-            y[on] = y[on] * np.exp(0.04 * (b[:k] + 1j * b[k:]))
-            g.append((cost(measure(d, p, y)[0])[0] - f[0]) / 0.04)
-        dlt, done = -(base.T @ np.array(g)), False
-        slope = float(np.linalg.norm(g))
+        for b in base:                                                   # slope of the cost along each flat direction that is not gauge, central differences (they average the two sides of a kink)
+            two = []
+            for sg in (1, -1):
+                y = x.copy()
+                y[on] = y[on] * np.exp(sg * 0.04 * (b[:k] + 1j * b[k:]))
+                two.append(cost(measure(d, p, y)[0])[0])
+            g.append((two[0] - two[1]) / 0.08)
+        dlt, got = -(base.T @ np.array(g)), None
+        slope, how = float(np.linalg.norm(g)), "none"
         if np.abs(dlt).max() > 1e-12:
-            for size in (0.5, 0.2, 0.07, 0.02, 0.006):
+            for size in (0.5, 0.2, 0.07, 0.02, 0.006, 0.002):
                 y, e = x.copy(), size * dlt / np.abs(dlt).max()
                 y[on] = y[on] * np.exp(e[:k] + 1j * e[k:])
-                y, e, _, _ = so.solve(m, y, K, 15)
-                if e > 1e-9 or (y != 0).sum() != (x != 0).sum():
-                    continue
-                q = measure(d, p, y)[0]
-                if ok(q) and cost(q)[0] < f[0] - 1e-6:
-                    x, c, f, acc, done = y, q, cost(q), acc + 1, True
+                if got := attempt(y):
+                    how = f"gradient {size}"
                     break
-        if not done:
-            for _ in range(3):
-                y = th.step(m, x, K, rng, 10 ** rng.uniform(-1.5, -0.5))
-                if y is not None and ok(q := measure(d, p, y)[0]) and cost(q)[0] < f[0] - 1e-6:
-                    x, c, f, acc, done = y, q, cost(q), acc + 1, True
+        if not got:                                                      # random directions of the flat set, both signs: a point is called stationary only if these fail too
+            for _ in range(10):
+                e = base.T @ rng.normal(size=len(base))
+                e = 10 ** rng.uniform(-2.3, -0.7) * e / np.abs(e).max()
+                for sg in (1, -1):
+                    y = x.copy()
+                    y[on] = y[on] * np.exp(sg * (e[:k] + 1j * e[k:]))
+                    if got := attempt(y):
+                        how = "random"
+                        break
+                if got:
                     break
-        fail = 0 if done else fail + 1
+        if got:
+            (x, c, f), acc = got, acc + 1
+        fail = 0 if got else fail + 1
         hist.append([round(time.time() - t1), f[0]])
-        print("   ", n, acc, f"{time.time() - t1:.0f} s cost {f[0]:.3f} slope {slope:.2f}", f[1], c["points"], {t: float(f"{c[t]:.3g}") for t in ("forces", "dim 5", "dim 6", "up/top", "charm/top", "bottom/top", "tau/bottom", "nu eV", "mu GeV", "vev")}, flush=True)
+        print("   ", n, acc, f"{time.time() - t1:.0f} s cost {f[0]:.3f} slope {slope:.2f} step {how}", f[1], c["points"], {t: float(f"{c[t]:.3g}") for t in ("forces", "forces, octet and W3 chosen", "dim 5", "dim 6", "up/top", "charm/top", "bottom/top", "tau/bottom", "nu eV", "mu GeV", "vev")}, flush=True)
         np.save(out + ".last.npy", x)
     why = "four tries in a row without an accepted step" if fail >= 4 else "time"
     print("   stopped by:", why, "| steps", n, "accepted", acc, flush=True)
     with open(out, "a", encoding="utf8") as h:
         certify(d, m, p, x, r["tag"].split(" | joint descent")[0] + (" | joint descent, octet and W3 chosen" if CHOSEN else " | joint descent"), h, {"draw": r["draw"], "start": r["start"], "steps": n, "accepted": acc, "stopped by": why, "octet and W3 masses chosen in the cost": CHOSEN, "seconds": round(time.time() - t1), "cost at the start": hist[0][1], "cost at the end, first draw of masses": f[0],
                                                               "cost by part": f[1], "history (seconds, cost)": hist[:: max(1, len(hist) // 60)], "one draw of the masses": {a: b for a, b in c.items() if a != "scores"}})
+
+
+def seek(path, points, tag, seconds, out, chosen=""):
+    """Gauss-Newton with damping on the sum of the squares of the same terms (a smooth merit: the plain sum has kinks where the gradient descent stops); a step is accepted if the
+    merit goes down under the same hard conditions. The cost reported and every pass or fail are those of the criteria."""
+    global CHOSEN
+    CHOSEN = bool(chosen)
+    r, v = load(points, tag)
+    d, m, p = setup(path, r["draw"])
+    rng, t1 = np.random.default_rng(41), time.time()
+    vec = lambda q: np.array(list(parts(q).values()))  # noqa: E731
+    x, c = v, measure(d, p, v)[0]
+    pr, first = vec(c), c["massless"]
+    ok = lambda q: q["y_t"] >= 0.4 and q["top weight"] >= 0.9 and q["massless"] <= first and q["vev"] <= 0.6  # noqa: E731
+    print(r["tag"], "seek, octet and W3 chosen" if CHOSEN else "seek", "start: cost", round(cost(c)[0], 3), cost(c)[1], c["points"], flush=True)
+    n = acc = fail = 0
+    hist = [[0.0, cost(c)[0]]]
+
+    def attempt(y):
+        y, e, _, _ = so.solve(m, y, K, 15)
+        if e > 1e-9 or (y != 0).sum() != (x != 0).sum():
+            return None
+        q = measure(d, p, y)[0]
+        return (y, q, vec(q)) if ok(q) and vec(q) @ vec(q) < (pr @ pr) * (1 - 1e-4) else None
+
+    while time.time() - t1 < float(seconds) and fail < 4 and pr @ pr > 0:
+        n += 1
+        base, on = moduli(m, x)
+        k, jac, got, how = len(on), [], None, "none"
+        for b in base:
+            two = []
+            for sg in (1, -1):
+                y = x.copy()
+                y[on] = y[on] * np.exp(sg * 0.03 * (b[:k] + 1j * b[k:]))
+                two.append(vec(measure(d, p, y)[0]))
+            jac.append((two[0] - two[1]) / 0.06)
+        jac, lam = np.array(jac).T, 1e-2                                 # terms x directions
+        for _ in range(7):
+            step = -np.linalg.solve(jac.T @ jac + lam * np.eye(len(base)), jac.T @ pr)
+            e = base.T @ step
+            e = e * min(1, 0.5 / max(np.abs(e).max(), 1e-300))
+            y = x.copy()
+            y[on] = y[on] * np.exp(e[:k] + 1j * e[k:])
+            if got := attempt(y):
+                how = f"Gauss-Newton, damping {lam:.0e}"
+                break
+            lam *= 6
+        if not got:
+            for _ in range(10):
+                e = base.T @ rng.normal(size=len(base))
+                e = 10 ** rng.uniform(-2.3, -0.7) * e / np.abs(e).max()
+                for sg in (1, -1):
+                    y = x.copy()
+                    y[on] = y[on] * np.exp(sg * (e[:k] + 1j * e[k:]))
+                    if got := attempt(y):
+                        how = "random"
+                        break
+                if got:
+                    break
+        if got:
+            (x, c, pr), acc = got, acc + 1
+        fail = 0 if got else fail + 1
+        f = cost(c)
+        hist.append([round(time.time() - t1), f[0]])
+        print("   ", n, acc, f"{time.time() - t1:.0f} s cost {f[0]:.3f} merit {pr @ pr:.3f} step {how}", f[1], c["points"], {t: float(f"{c[t]:.3g}") for t in ("forces", "forces, octet and W3 chosen", "dim 5", "dim 6", "up/top", "charm/top", "bottom/top", "tau/bottom", "nu eV", "mu GeV", "vev")}, flush=True)
+        np.save(out + ".last.npy", x)
+    why = "every term zero" if pr @ pr == 0 else "four tries in a row without an accepted step" if fail >= 4 else "time"
+    print("   stopped by:", why, "| steps", n, "accepted", acc, flush=True)
+    f = cost(c)
+    with open(out, "a", encoding="utf8") as h:
+        certify(d, m, p, x, r["tag"].split(" | ")[0] + " | " + r["tag"].split(" | ")[1] + (" | Gauss-Newton, octet and W3 chosen" if CHOSEN else " | Gauss-Newton"), h,
+                {"draw": r["draw"], "start": r["start"], "from": r["tag"], "steps": n, "accepted": acc, "stopped by": why, "octet and W3 masses chosen in the cost": CHOSEN, "seconds": round(time.time() - t1), "cost at the start": hist[0][1],
+                 "cost at the end, first draw of masses": f[0], "cost by part": f[1], "history (seconds, cost)": hist[:: max(1, len(hist) // 60)], "one draw of the masses": {a: b for a, b in c.items() if a != "scores"}})
 
 
 def store(path, points, high, out, tag=""):
@@ -295,4 +402,4 @@ def table(path, points, tag, out):
 
 
 if __name__ == "__main__":
-    {"carry": carry, "jac": jac, "descend": descend, "store": store, "table": table}[sys.argv[1]](*sys.argv[2:])
+    {"carry": carry, "jac": jac, "descend": descend, "seek": seek, "store": store, "table": table}[sys.argv[1]](*sys.argv[2:])

@@ -4,6 +4,106 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 25 de diciembre de 2026 (quinta entrada) · Frente B: un punto comprobado entero por dos programas, y un defecto nuestro que obliga a repetir cálculos
+
+**La idea.** Hoy hay una buena noticia y una mala, y las dos salen de lo mismo: de haber puesto un segundo programa, escrito aparte, a repetir lo que decía el primero. La buena: por primera vez tenemos un punto de equilibrio (en el modelo 551D40AD725A) en el que **cada una de las 13 comprobaciones la han hecho dos programas distintos, y caen del mismo lado**. La mala: el segundo programa ha encontrado **un defecto en una regla del primero**, que llevaba días quitando términos que sí existen. Corregida, el mejor punto del otro modelo (B565D9970A05) pierde casi todo lo que lo hacía bueno. **Sigue sin haber ningún punto que lo pase todo.**
+
+**1. 551D40AD725A: 5 números elegidos, 11 de 13 cosas medidas, en un tercio de los sorteos (R7610 a R7619, R7710 a R7719, R7740 a R7745).** *Calculado con código, por dos programas independientes; el segundo usa las fórmulas del protón que enuncia el primero.*
+
+Primero una corrección nuestra. El punto de este modelo que dimos en la entrada anterior («5 elegidos, 10 de 13») era un equilibrio de unas ecuaciones en las que **todos** los números eran sorteos, también los pocos que sí sabemos calcular. Con los números verdaderos puestos (16 términos de tres campos y 13 de cuatro) ese punto deja de ser un equilibrio. Se ha buscado otro con los números verdaderos, y este es el que cuenta:
+
+| comprobación | primer programa | segundo programa |
+|---|---|---|
+| grupo, tres familias, cargas enteras | sí | sí |
+| Higgs ligero (su masa μ no supera la escala de la supersimetría) | 93,5 % de los sorteos | 100 % |
+| las tres fuerzas se unen, eligiendo dos masas | 100 % | 100 % |
+| protón, vía rápida (dimensión 5) | 100 % | 100 % |
+| protón, vía lenta (dimensión 6) | 63,5 % | 51 % |
+| todas las partículas sobrantes pesan | 100 % | 100 % |
+| top: acoplo 0,891 con el Higgs ligero | 100 % | 100 % |
+| las tres masas de tipo up, ordenadas | 91,5 % | 91,5 % |
+| bottom/top | 100 % | 100 % |
+| tau/bottom | 68,5 % | 69 % |
+| neutrinos | **0 %** | **0 %** |
+
+«Sorteo» quiere decir esto: los términos largos de las ecuaciones (cinco campos o más) tienen números que todavía no sabemos calcular, así que se sortean muchas veces y se mira en qué fracción de las veces sale bien cada cosa. El resultado depende de **cómo** se sortea, y hay que decirlo:
+
+| ley del sorteo | primer programa | segundo programa |
+|---|---|---|
+| tamaño de cada número entre 0,5 y 1,5 (la que usa el código) | 11 de 13 en el 39,5 % | 34 % |
+| tamaño entre 1/3 y 3 (más ancha) | 17 % | 20 % |
+
+Doce de 13 no sale nunca. Los cinco números elegidos a mano: la intensidad de la cuerda, la escala de la supersimetría, el ajuste electrodébil y las masas de dos partículas sobrantes (un octete con color y un triplete débil). El primer programa creía que hacían falta tres masas; el segundo ve que bastan dos.
+
+Tres límites serios:
+
+- **los neutrinos fallan siempre**, en los dos programas: queda un neutrino de unos 300 eV, unas 600 veces más pesado de lo permitido;
+- **el punto solo existe a «grado 7»** (con términos de hasta siete campos). Al añadir los de ocho, doce condiciones quedan con un único término cada una y no pueden cumplirse sin apagar campos; los equilibrios cercanos de grado 8 pierden la masa de una pareja de quarks;
+- muón, electrón y quark down salen casi sin masa.
+
+**2. El defecto de nuestra regla de selección (R7700 a R7708, R7712, R7640 a R7649).** *Encontrado por el segundo programa; corregido y comprobado contra él con igualdad exacta en todas las cuentas publicadas.*
+
+Qué era. Para saber si un producto de campos puede aparecer en las ecuaciones hay que comprobar que es «neutro» bajo las fuerzas ocultas del modelo. Nuestro programa lo hacía con un atajo: tratar cada campo como una flecha y pedir que ninguna sea más larga que todas las demás juntas (si lo es, no pueden cerrarse en un triángulo y sumar cero). Eso es correcto cuando todos los campos son pares sencillos de una sola fuerza oculta. **No lo es cuando un campo siente dos fuerzas ocultas a la vez**: entonces puede formar una combinación neutra él solo, y el atajo la descartaba.
+
+El reemplazo es el cálculo exacto, sin atajo: se construyen todas las combinaciones posibles y se buscan las que de verdad son neutras. Es ahora el comportamiento por defecto de los 81 programas que usaban la regla; el antiguo se puede pedir para reproducir tablas viejas.
+
+El atajo fallaba además en el otro sentido: dejaba pasar algunos términos que no existen.
+
+| modelo | qué faltaba | qué se ha rehecho ya | qué hay que repetir |
+|---|---|---|---|
+| B565D9970A05, clase 18 | 2244 términos de la energía y 8106 de masas; sobraban 803 | equilibrios y sus doce pruebas (punto 3) | masas con campos de carga oculta, direcciones libres |
+| B565D9970A05, las 25 clases | 42 en los términos de seis campos | la criba: una clase que caía ya no cae (9 caídas, no 10) | el resto de pruebas por clase |
+| 551D40AD725A | 42 términos de ocho a diez campos; 1624 de masas | sus equilibrios siguen siéndolo | la subida a grado 8 a 10 |
+| B8CDD4279DA2 | 46 en los términos de seis campos | nada | **todo**: 19 resultados, entre ellos el «siempre queda una pareja sin masa» que lo tenía apartado |
+| otros 17 modelos | hasta 126 términos | cuatro cribas, idénticas | sus equilibrios guardados, filtros y tres cribas sin decidir |
+| 16, 37, 51, ADE85C047396 | nada hasta seis campos | — | nada |
+
+En el registro, **82 resultados llevan desde hoy un aviso con fecha**: se calcularon con el atajo y hay que repetirlos antes de usarlos. No cambia el estado de ninguno, porque lo único que se ha invertido al recalcular es esa clase de B565D9970A05. No usan la regla, y no cambian: los estudios del Higgs ligero (`zero-scan`, `mu-nogo`), la cadena del contenido 28 y los programas de la otra máquina.
+
+**3. B565D9970A05 después de la corrección (R7590 a R7599, R7625 a R7628).** *Calculado con código; donde los dos programas dan números distintos, van los dos.*
+
+- **El equilibrio de grado 10 aguanta.** Es un equilibrio también de las ecuaciones completas, en tres sorteos de tres, con energía por debajo de 10⁻⁶⁰, el top acoplado con 0,79 y todas las partículas sobrantes pesadas. Pero sigue fallando lo de antes (fuerzas, protón por la vía lenta, masa del quark up): pasa 3 o 4 pruebas de 12.
+- **El «mejor punto» que salió de pasear por ese valle cae.** Antes de la corrección pasaba 6 de 12 con 40 números elegidos (las 20 direcciones libres del valle). Con las ecuaciones completas: **3 de 12** según el primer programa, que vuelve a resolver el punto, y **5 de 12** según el segundo, que lo evalúa donde estaba. La masa del Higgs sube de 10⁸ a 10¹¹ GeV, y en dos de tres sorteos el Higgs ligero deja de ser el que da masa al top.
+
+No se ha buscado un punto mejor con las ecuaciones completas: que este caiga no dice que no haya otro.
+
+**4. Los números de las ecuaciones: un signo fijado, una forma común, y casi todo todavía al azar (R7620 a R7629).** *Calculado con código; un programa.*
+
+- **El signo que faltaba, fijado.** En la entrada anterior quedaba una comprobación pendiente para los términos con cuatro «campos de giro». Hecha: sale +1 en cuatro modelos, con 15 cifras, y en uno de ellos 20 términos de 20 coinciden con el cálculo directo.
+- **Todos los valores exactos tienen la misma forma.** Los 1126 que conocemos son: un signo, por una constante fija (2,2353) elevada al número de campos menos tres, por una potencia de la raíz sexta de 2, por una potencia de 3. No hay todavía una regla sencilla que diga qué potencia toca.
+- **El hecho duro.** En B565D9970A05 siguen sorteados **26 894 de los 27 095 números de la energía: el 99,3 %**. Y los que deciden las masas ligeras, la masa del Higgs y el protón son justo los de términos largos (ocho a diez campos). Haber calculado los de cinco y seis campos no ha reducido la dependencia del sorteo.
+
+**5. Lo que llega de la otra máquina.** *Un programa cada resultado.*
+
+- **Simetría protectora (Z₄ᴿ) en los modelos que quedaban (R7490 a R7495).** De 47 modelos, en 18 la simetría mueve las propias cargas del Modelo Estándar, así que un equilibrio con exactamente ese grupo no puede conservarla (*comparación exacta más un argumento escrito a mano, sin revisar*). En los otros 29 ninguna versión de la simetría es limpia. El mejor, 34D17760649D, prohíbe tres de las cuatro cosas peligrosas. **Esto ordena los modelos; no aparta ninguno.**
+- **E62FC0CF2572 a todo orden (R7480 a R7482).** Su autora encontró y corrigió un defecto propio (otro, no el nuestro); repetido todo, **sigue sin haber conjunto de campos que funcione** en sus tres clases. Los tres resultados que estaban «sin confirmar» quedan confirmados por repetición, bajo las mismas hipótesis.
+- **F73D172E8E3C (R7485, R7720 a R7722).** Su conjunto más prometedor, de 30 campos, **no es un equilibrio**: a grado 9 le sobra una condición y a grado 10, siete. El modelo queda sin decidir, igual que 0EF54B38C4FD. En 0D0A9B9832EE ningún grupo de casos tiene conjunto.
+
+**Cómo quedan los modelos.**
+
+| modelo | cómo queda | cambio |
+|---|---|---|
+| 551D40AD725A | **abierto**; 5 elegidos contra 11 de 13, dos programas | antes «10 de 13», que era de unas ecuaciones sorteadas |
+| B565D9970A05 | **abierto**; equilibrio de grado 10 firme, 3 a 4 de 12 | su mejor punto baja de 6 a 3 (o 5) de 12 |
+| E62FC0CF2572 | abierto; sin conjunto a todo orden bajo hipótesis | confirmado por repetición |
+| F73D172E8E3C, 0EF54B38C4FD | sin decidir | el conjunto de 30 campos no vale |
+| B8CDD4279DA2 | apartado, **con el motivo por repetir** | su cálculo usaba el atajo |
+| contenido 28, S5c | apartados | sin cambios |
+
+En el [mapa](progress/mapa-investigacion.html): 807 nodos; 8 vivos, ningún candidato (el arreglo de signos pasa a resultado), 129 abiertos, 92 en reserva, 365 apartados, 150 descartados.
+
+**Correcciones nuestras.** El punto de 551D40AD725A de la entrada anterior era de unas ecuaciones sorteadas (R7326, R7604). El mejor punto de B565D9970A05 pasa de 6 a 3 de 12 (R7594, con los dos números en su título). La criba de B565D9970A05 tiene 9 caídas, no 10 (R7250). Avisos en 82 resultados. No sube el estado de ninguno.
+
+**Lo que no está cerrado.**
+- Las cinco reglas de selección restantes no se han deducido de nuevo: dos programas coinciden, lo que descarta errores de programa, no un error común de enunciado.
+- Las tablas de masas de B565D9970A05 siguen incompletas en 3880 términos.
+- El punto de 551D40AD725A no pasa de grado 7 y no tiene calculadas sus correcciones propias de cuerda a las fuerzas.
+- Ningún resultado de hoy ha sido revisado por otro modelo.
+
+**Qué sigue.** Rehacer las tablas de B565D9970A05 con la regla corregida y pasear de nuevo desde el equilibrio que aguanta. Subir 551D40AD725A a grado 8 con las tablas completas y calcular las masas de sus dos neutrinos pesados sin masa. Repetir B8CDD4279DA2. En marcha, sin conclusiones: `c14c-chosen`, las correcciones de cuerda de 551D40AD725A y `local-wide2-chosen`.
+
+**Registro:** nuevos R7480 a R7495, R7590 a R7599, R7610 a R7629, R7640 a R7649, R7700 a R7722 y R7740 a R7745. Detalle en las secciones 192 a 198 de [la nota](notes/e6-transposition-331.md).
+
 ## 25 de diciembre de 2026 (cuarta entrada) · Frente B: cambia la regla para apartar modelos, y el mejor vacío llega a grado 10
 
 **La idea.** Hoy cambia el criterio con el que juzgamos los modelos, por orden del dueño del proyecto: **solo un hecho experimental o una inconsistencia matemática pueden apartar un modelo. Cuántos números hay que elegir a mano, o lo natural que parezca, solo sirve para ordenarlos.** Aplicada la regla, vuelven a estar abiertos unos 18 modelos que habíamos apartado por gusto. Además, el mejor vacío que tenemos aguanta dos pasos más del cálculo, y se arregla casi del todo un problema de signos. **Sigue sin haber ningún punto que lo pase todo.**

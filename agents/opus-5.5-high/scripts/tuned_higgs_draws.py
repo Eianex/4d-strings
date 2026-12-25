@@ -292,6 +292,7 @@ def main(path, draws, out, cut=99, delta=None, fixed=""):
     if ok:
         js = [judge(r) for r in ok]
         res["pass"] = {k: round(sum(j[k] for j in js) / len(rs), 4) for k in js[0]}
+        res["5 to 7 together"] = round(sum(all(v for k, v in j.items() if k[0] in "567") for j in js) / len(rs), 4)
         res["5 to 8 together"] = round(sum(all(v for k, v in j.items() if k[0] != "9") for j in js) / len(rs), 4)
         res["5 to 9 together"] = round(sum(all(j.values()) for j in js) / len(rs), 4)
         res["points passed (without 9), best"] = max(sum(v for k, v in j.items() if k[0] != "9") for j in js)

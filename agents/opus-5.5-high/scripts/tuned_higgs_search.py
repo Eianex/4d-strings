@@ -108,7 +108,7 @@ def cost(c, x, seed, limit=1e9):
         for a in e:
             if a[0] in c.hu and a[1] in c.hd:
                 z[np.flatnonzero(c.hu == a[0])[0], np.flatnonzero(c.hd == a[1])[0]] = rng.normal()
-        p["not tunable"] = 25.0 + 4 * (min(z.shape) - np.linalg.matrix_rank(z))
+        p["not tunable"] = 45.0 + 4 * (min(z.shape) - np.linalg.matrix_rank(z)) + 1.5 * int((z == 0).sum())  # 25 flat was a plateau: sets without lone F and without a tunable block
         return sum(p.values()), p, r
     dec = lambda v: max(0.0, np.log10(max(v, 1e-30)))  # noqa: E731
     m = {t: np.array(v) / 1.22e18 / 1.12 for t, v in r["masses (GeV)"].items()}

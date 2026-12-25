@@ -190,29 +190,39 @@ def maps(fl, case_id, h432, s432):
 
 # ------------------------------------------------------------------ 2. lift
 def action(amp, F):
-    """image, phase (picture -1), phase of W. From e62f_set_halfphase.py: the twisted ground states may move."""
+    """image, phase (picture -1), phase of W. From e62f_set_halfphase.py: the twisted ground states may move.
+    Fields with the same lattice vector (copies) are matched in order, the k-th copy to the k-th copy: an assumption on the basis of the copies."""
     from a2cubed_28_z4r_symmetry import Lift
 
     g, al = Lift(amp, F), amp.al
-    key, img, ph = {}, {}, {}
+    key, img, ph, grp, mine = {}, {}, {}, {}, {}
     for i, t in enumerate(al.tw):
         if not t:
-            key[tuple(al.coef(al.vec(i)))] = i, Fr(0)
-            key.setdefault(tuple(al.coef(al.vec(i)) @ al.NN), (i, al.eta(al.coef(al.vec(i)))))
+            k = tuple(al.coef(al.vec(i)))
+            grp.setdefault(k, []).append(i)
+            mine[i] = k
+            key.setdefault(k, (k, Fr(0)))
+            key.setdefault(tuple(al.coef(al.vec(i)) @ al.NN), (k, al.eta(al.coef(al.vec(i)))))
     for i, t in enumerate(al.tw):
         if not t:
             k = al.coef(al.vec(i))
             j, e = key[tuple(k @ g.FF)]
-            img[i], ph[i] = j, (g.xi(k) - e) % 1
+            assert len(grp[j]) == len(grp[mine[i]]), "copies"
+            img[i], ph[i] = grp[j][grp[mine[i]].index(i)], (g.xi(k) - e) % 1
     dq = g.xi(amp.Q[1][1]), g.xi(amp.Q[-1][1])
     assert dq[0] == dq[1], "supercharge phases"
     ket = {i: amp.tket(i, -1) for i in amp.T}
     b0 = al.b0 @ F
-    at = {tuple(np.round(v[0]).astype(int).tolist()): i for i, v in ket.items()}
+    at = {}
+    for i, v in ket.items():
+        mine[i] = tuple(np.round(v[0]).astype(int).tolist())
+        at.setdefault(mine[i], []).append(i)
     rel = {}
     for i, (b, tp) in ket.items():
         n = al.sect(b)
-        img[i] = j = at[tuple(np.round(b @ F).astype(int).tolist())]
+        h = at[tuple(np.round(b @ F).astype(int).tolist())]
+        assert len(h) == len(at[mine[i]]), "copies"
+        img[i] = j = h[at[mine[i]].index(i)]
         rel[i] = (g.xi(n) + al.c(n @ g.FF, b0) + tp - ket[j][1]) % 1
     val = set()
     for a, b in itertools.product(amp.T, repeat=2):
@@ -224,7 +234,9 @@ def action(amp, F):
     for i in amp.T:
         ph[i] = (rel[i] + phi - dq[0]) % 1
     n = len(al.tw)
-    return [img[i] for i in range(n)], [ph[i] for i in range(n)], (-2 * dq[0]) % 1
+    out = [img[i] for i in range(n)]
+    assert sorted(out) == list(range(n)), "the image is not a permutation"
+    return out, [ph[i] for i in range(n)], (-2 * dq[0]) % 1, max(map(len, [*grp.values(), *at.values()]))
 
 
 def power(img, ph, w, k):
@@ -275,7 +287,8 @@ def checks(amp, fl, img, ph, w, quartic=False):
             c3[tuple(sorted(t))] = complex(amp.cubic(t))
         except AssertionError:
             continue
-    ph2 = [(ph[0] + Fr(1, 2)) % 1, *ph[1:]]
+    k = min(i for t in c3 for i in t)                        # a field that enters some cubic term
+    ph2 = [(x + Fr(1, 2)) % 1 if i == k else x for i, x in enumerate(ph)]
     out = {"cubic": len(c3), "cubic violations": test(img, ph, w, c3)[0], "cubic kinds": test(img, ph, w, c3)[1],
            "control W + 1/2: violations": test(img, ph, (w + Fr(1, 2)) % 1, c3)[0], "control one field changed: violations": test(img, ph2, w, c3)[0]}
     if quartic:
@@ -475,6 +488,59 @@ class Study:
         return out | {"massless pairs": left, "up rank": max(up, default=0), "down rank": max(down, default=0), "lepton rank": max(lep, default=0), "F equations with an allowed term": sum(ok(i) for i in two)}
 
 
+def stream(lb, base, group, table, visit):
+    """plane_exchange_vacuum.sweep, unchanged in its filters, calling visit(y) for every gamma that passes instead of keeping them all."""
+    from plane_exchange_vacuum import DC, HU, ONE, UC, E, L, Q, bar, counts, light, matching
+
+    at = lb.at
+    half = len(group) // 2
+    a, b = table(group[:half]), table(group[half:])
+    b = (b + base) % 4
+    q0 = at[Q][0]
+    need = [k for k in (Q, UC, DC, E) if k in at]
+    neg = [2, 1, 0, 3]
+    real = [at[k] for k in ((1, 1, 0, 0), (0, 0, 2, 0)) if k in at]
+    other = [k for k in at if min(k[:3]) >= 0 and k not in (Q, UC, DC, L, HU, E, ONE, (1, 1, 0, 0), (0, 0, 2, 0)) and bar(k) not in (Q, UC, DC, E)]
+    other = [k for k in other if k <= bar(k) and bar(k) in at]
+    stat = Counter()
+    for v in a:
+        x = b[(b[:, q0] + v[q0]) % 4 == 0]
+        x = (x + v) % 4
+        stat["all"] += len(x)
+        ok = np.ones(len(x), bool)
+        for k in need:
+            m = counts(x[:, at[k]])
+            if bar(k) in at:
+                m = m - counts(x[:, at[bar(k)]])[:, neg]
+            ok &= (m >= 0).all(1)
+        x = x[ok]
+        stat["Q, u, d, e pairs"] += len(x)
+        for i in real:
+            m = counts(x[:, i])
+            x = x[m[:, 0] == m[:, 2]]
+        for k in other:
+            m = counts(x[:, at[k]]) - counts(x[:, at[bar(k)]])[:, neg]
+            x = x[(m == 0).all(1)]
+        stat["real and other"] += len(x)
+        m = counts(x[:, at[L]]) - counts(x[:, at[HU]])[:, neg]
+        stat["all doublet pairs, mu allowed"] += int((m >= 0).all(1).sum())
+        one = ((m < 0).sum(1) == 1) & (m.min(1, initial=0) == -1)
+        x, m = x[one], m[one]
+        stat["one H_u protected"] += len(x)
+        for y, z in zip(x, m, strict=True):
+            c = int(np.argmin(z))
+            hu = (2 - c) % 4
+            low = [i for i in range(4) for _ in range(max(0, z[i]))]
+            u = matching(y[at[Q]].tolist(), y[at[UC]].tolist(), 2 - hu)
+            d = light(y, at, DC, neg)
+            e = light(y, at, E, neg)
+            best = max((min(u, 3), matching(y[at[Q]].tolist(), d, 2 - h) + matching([t for i, t in enumerate(low) if i != low.index(h)], e, 2 - h), h) for h in set(low))
+            if best[0] >= 1 and best[1] == 6:
+                visit(y)
+        guard()
+    return stat
+
+
 def sweep(fl, img, ph, top=6):
     import plane_exchange_vacuum as pv
 
@@ -495,39 +561,42 @@ def sweep(fl, img, ph, top=6):
             t = np.concatenate([(t + k * g) % 4 for k in range(o)]).astype(np.int8)
         return t
 
-    pv.table = table
-    found, stat = pv.sweep(lb, base, group)
-    rec["sweep"] = {k: v for k, v in stat.items() if not k.startswith("ranks")}
-    rec["gamma that pass"] = len(found)
     st = Study(fl, lb)
-    rows, kinds = [], Counter()
-    for y in found:
+    kinds, sets, lost = Counter(), {}, Counter()
+
+    def visit(y):
         a = st.ev.phases(y)
         op = set(a["allowed by phase"])
         cls = "clean" if not op & {*BAD4, "QQQL", "uude"} else ("dim 4" if op & BAD4 else "dim 5")
-        kinds[cls, a["up rank by phase"]] += 1
-        rows.append((cls != "clean" or a["up rank by phase"] < 3, bool(op & BAD4), a["up rank by phase"] < 3, len(op & {"QQQL", "uude"}), len(op), -a["up rank by phase"], len(rows), y, a, cls))
-        guard()
+        up = a["up rank by phase"]
+        kinds[cls, up] += 1
+        k = (cls != "clean" or up < 3, bool(op & BAD4), up < 3, len(op & {"QQQL", "uude"}), len(op), -up, cls, tuple(a["allowed by phase"]), hash(tuple(i for i in lb.at[pv.ONE] if y[i] == 0)))
+        if k in sets:
+            sets[k][1] += 1
+        elif len(sets) < 20000 or cls != "dim 4":
+            sets[k] = [y.copy(), 1]
+        else:
+            lost[cls] += 1
+
+    stat = stream(lb, base, group, table, visit)
+    guard()
+    rec["sweep"] = {k: v for k, v in stat.items() if not k.startswith("ranks")}
+    rec["gamma that pass"] = sum(kinds.values())
     rec["class, up rank by phase"] = {f"{k[0]}, {k[1]}": v for k, v in sorted(kinds.items())}
-    rec["dim 5 with up rank 3"] = kinds["dim 5", 3] + sum(v for (c, u), v in kinds.items() if c == "dim 5" and u > 3)
+    rec["dim 5 with up rank 3"] = sum(v for (c, u), v in kinds.items() if c == "dim 5" and u >= 3)
     rec["clean with up rank 3"] = sum(v for (c, u), v in kinds.items() if c == "clean" and u >= 3)
-    rows.sort(key=lambda t: t[:7])
-    sets, best = {}, []
-    for r in rows:
-        y = r[7]
-        k = (r[9], tuple(r[8]["allowed by phase"]), r[8]["up rank by phase"], tuple(i for i in lb.at[pv.ONE] if y[i] == 0))
-        sets.setdefault(k, []).append(y)
-    rec["distinct (class, operators, up rank, vevs) among the passing gamma"] = len(sets)
+    rec["distinct (class, operators, up rank, vevs) among the passing gamma"] = len(sets) + sum(lost.values())
+    sets = dict(sorted(sets.items(), key=lambda t: t[0][:6]))
+    best = []
     t0 = time.time()
-    for (cls, op, up, _s), ys in sets.items():
-        if len(best) >= top or time.time() - t0 > 300:
+    for (*_r, up, cls, op, _s), (y, number) in sets.items():
+        if len(best) >= int(os.environ.get("Z4R_TOP", top)) or time.time() - t0 > float(os.environ.get("Z4R_BEST_SECONDS", "300")):
             break
-        y = ys[0]
         try:
             b = st.best(y)
         except Exception as err:  # noqa: BLE001
             b = {"failed": repr(err)[:200]}
-        best.append({"class": cls, "allowed by phase": list(op), "up rank by phase": up, "number of gamma": len(ys), "phases Q, u, d, L, e, H_u, H_d": st.ev.phases(y)["phases Q, u, d, L, e, H_u, H_d"], "gamma": y.tolist()} | b)
+        best.append({"class": cls, "allowed by phase": list(op), "up rank by phase": -up, "number of gamma": number, "phases Q, u, d, L, e, H_u, H_d": st.ev.phases(y)["phases Q, u, d, L, e, H_u, H_d"], "gamma": y.tolist()} | b)
         guard()
     rec["best"] = best
     return rec, lb, (base, group)
@@ -569,7 +638,9 @@ def main(key, out, quartic=""):
         save()
         return
     d = zp.export(fl)
+    print("   memory before the amplitude", round(ME.memory_info().private / 2**20), "MB", flush=True)
     amp = setup(d)
+    print("   memory after", round(ME.memory_info().private / 2**20), "MB", flush=True)
     acts, seen = [], {}
     rec["actions"] = acts
     for m in good:
@@ -597,7 +668,7 @@ def main(key, out, quartic=""):
             a.setdefault("lift", "none: no right transposition keeps the lattice")
             print("  ", m["kind"], m["glue"], a["lift"], flush=True)
             continue
-        img, ph, w = got
+        img, ph, w, a["largest number of copies of one lattice vector"] = got
         a["W phase of the lift"] = str(w)
         if w.denominator == 6:
             img, ph, w = power(img, ph, w, 3)

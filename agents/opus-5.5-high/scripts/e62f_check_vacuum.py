@@ -150,25 +150,6 @@ class Potential:
             J.append(np.vstack([np.hstack([da.real, db.real]), np.hstack([da.imag, db.imag])]))
         return np.concatenate(rows), np.vstack(J)
 
-    def start(self, on, rng, big=2.0):
-        """Random point with Cartan D = 0: vertices of the solution polytope plus rays of the cone sum x q = 0, x = |v|^2 / XI."""
-        from scipy.optimize import linprog
-
-        a = (self.q[on] @ self.b).T
-        b = -(self.tr @ self.b)
-        k = int(on.sum())
-        x = np.zeros(k)
-        low = [(v, None) for v in 10 ** rng.uniform(-6, -1, k)]
-        for _ in range(3):
-            r = linprog(rng.exponential(size=k), A_eq=a, b_eq=b, bounds=low)
-            assert r.status == 0
-            x += r.x / 3
-        for _ in range(rng.integers(1, 6)):
-            r = linprog(rng.normal(size=k), A_eq=np.vstack([a, np.ones(k)]), b_eq=np.append(0 * b, 1.0), bounds=(0, None))
-            if r.status == 0:
-                x += 10 ** rng.uniform(0, big) * r.x
-        return np.concatenate([np.log(XI * x) / 2, rng.uniform(0, 2 * np.pi, k)])
-
     def moment(self, on, a, steps=200):
         """Complexified torus: the unique rescaling a -> a + q.t with Cartan D = 0 (convex: sum |v|^2 e^(2 q.t) + 2 XI Tr q.t)."""
         qb, t0 = self.q[on] @ self.b, self.tr @ self.b
@@ -192,82 +173,6 @@ class Potential:
                 st /= 2
             t, f, w = t + st, fn, wn
         return a + qb @ t
-
-    def prepare(self, on):
-        """Terms of every equation as rows (equation, log|c|, exponents over `on`)."""
-        ev = self.E[:, ~on].sum(1)
-        rows = []
-        for t in np.flatnonzero(ev <= 1):
-            e = self.E[t]
-            if ev[t]:
-                rows.append((int(np.flatnonzero(~on & (e > 0))[0]), np.log(abs(self.c[t])), e[on]))
-            else:
-                for i in np.flatnonzero(e):
-                    d = e.copy()
-                    d[i] -= 1
-                    rows.append((int(i), np.log(abs(self.c[t]) * e[i]), d[on]))
-        idx = np.flatnonzero(on)
-        for z, (_, t) in enumerate(self.T):
-            t = t[np.ix_(on, on)]
-            for i, j in zip(*np.nonzero(t), strict=True):
-                e = np.zeros(len(idx))
-                e[i] += 1
-                e[j] += 1
-                rows.append((1000 + z, 0.0, e))
-        return np.array([r[0] for r in rows]), np.array([r[1] for r in rows]), np.array([r[2] for r in rows]).astype(float)
-
-    def polygon(self, on, a, steps=150, margin=0.7, cap=None, soft=1.0):
-        """Moduli first: in every equation the largest term must not exceed the sum of the others (times e^-margin), with Cartan D = 0."""
-        i, c, e = self.prepare(on)
-        eq = np.unique(i)
-        qb = self.q[on] @ self.b
-        t0 = self.tr @ self.b
-
-        def full(a):
-            l = c + e @ a
-            r, J = [], []
-            for k in eq:
-                z = np.flatnonzero(i == k)
-                o = z[np.argmax(l[z])]
-                w = z[z != o]
-                if not len(w):
-                    r.append(5.0)
-                    J.append(np.zeros(len(a)))
-                    continue
-                m = l[w].max()
-                p = np.exp(l[w] - m)
-                h = l[o] - m - np.log(p.sum()) + (margin if len(w) > 1 else 0)
-                r.append(max(h, 0))
-                J.append((e[o] - p @ e[w] / p.sum()) if h > 0 else np.zeros(len(a)))
-            a2 = np.exp(2 * a)
-            d, n = a2 @ qb + XI * t0, a2 @ np.abs(qb) + XI * np.abs(t0)
-            r += list(3 * d / n)
-            J += list(3 * (2 * a2[:, None] * (qb - np.abs(qb) * (d / n))).T / n[:, None])
-            if cap is not None:
-                r += list(soft * np.maximum(a - cap, 0))
-                J += list(np.diag(soft * (a > cap)))
-            return np.array(r), np.array(J)
-
-        lam = 1e-2
-        r, J = full(a)
-        k = r @ r
-        for _ in range(steps):
-            A, g = J.T @ J, J.T @ r
-            for _ in range(10):
-                st = np.linalg.solve(A + lam * (np.diag(np.diag(A)) + 1e-4 * np.eye(len(A))), -g)
-                st *= min(1, 1.0 / max(np.abs(st).max(), 1e-12))
-                rn, Jn = full(a + st)
-                if rn @ rn < k:
-                    break
-                lam *= 4
-            else:
-                break
-            a, r, J = a + st, rn, Jn
-            k = r @ r
-            lam = max(lam / 5, 1e-12)
-            if k < 1e-16:
-                break
-        return a, k
 
     def solve(self, on, y, steps=400, tol=1e-13, soft=0.0, cap=None, d_terms=True):
         """Levenberg-Marquardt; `cap`: penalty for log|v| above it."""

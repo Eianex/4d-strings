@@ -325,6 +325,17 @@ def top(seed, weight=30):
         lin[names.index(x)] = c * weight / 100
     y = p.shrink(on, np.concatenate([np.log(np.abs(w)), np.angle(w)]), steps=300, linear=lin)
     a = dict(zip(names, np.exp(y[: len(w)]), strict=True))
+    big = np.exp(y[: len(w)]) > 1e-9
+    if not big.all():
+        print("fields that go to zero", [x for x, q in zip(names, big, strict=True) if not q])
+        y = np.concatenate([y[: len(w)][big], y[len(w) :][big]])
+        on = np.array([x in d and a[x] > 1e-9 for x in n])
+        y, c = p.solve(on, y, steps=200)
+        assert c < 1e-18, c
+        y = p.shrink(on, y, steps=150)
+        s = p.rank_info(on, y)
+        r = int((s > 1e-9 * s[0]).sum())
+        print("rank", r, "gap", s[r - 1] / s[0], "free real directions beyond gauge", 2 * int(on.sum()) - p.rank - r)
     print("largest", max(a.values()), {x: round(float(a[x]), 4) for x in ("4.0", "31.0", "69.0", "41.0")}, "ratio", a["4.0"] * a["31.0"] * a["69.0"] / a["41.0"])
     keep(p, on, y, n, seed, 1000 + weight)
 
@@ -341,7 +352,7 @@ def physics(seed, deg, yk, nk=None):  # deg 1058: the point of degree 10 started
         if a != "light vectors":
             print(a, b)
     pr = [("Q", s) for s in r["Q", "Qb"] if s > 1e-12] + [("d", s) for s in r["db", "d"]] + [("e", s) for s in r["eb", "e"]]
-    pr += [("L", s) for s in r["H", "Hd"][:-1]] + [("L", s) for s in r["Hb", "L"]]
+    pr += [("L", s) for s in r["H", "Hd"][:-1]] + [("L", s) for s in r["Hb", "L"][:-1]]  # the last one is the pair eaten by the broken weak roots
     out = {"pairs": [[a, float(f"{s:.3g}")] for a, s in pr], "Hu": r["Hu parts"], "y_t/g cubic": r.get("y_t/g cubic"), "light": r["light"]}
     for x in ("up", "down", "lepton"):
         out[x] = [float(f"{s:.3g}") for s in r[x]]

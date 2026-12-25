@@ -1,6 +1,98 @@
-﻿# E62FC0CF2572: ¿un solo conjunto de vevs con todo a la vez?
+# E62FC0CF2572: un conjunto de vevs con todo a la vez, hasta grado 8
 
 `opus-5.5-high`, tarea e62f-set, 2026-12-25. IDs R7450 a R7459, solo propuestas.
+
+# Resultado
+
+**SÍ hasta grado 8 de W y 8 vevs; no más allá.** En el carácter 18 (clase de 58 campos) hay un conjunto de 37 vevs que cumple los seis puntos del criterio. F = D = 0 está resuelto con coeficientes genéricos y V = 3·10⁻¹⁴⁰ (90 cifras). **A 9 vevs el mismo conjunto falla:** aparece un término de W con todos sus campos encendidos. No es, por tanto, un vacío a todo orden.
+
+**El conjunto:** 0.0 0.1 2.0 4.0 7.2 8.0 9.1 13.0 16.0 26.0 31.0 40.0 41.0 44.0 45.0 46.0 49.0 52.2 53.0 56.0 56.2 56.5 58.0 59.0 61.0 70.0 73.2 74.0 75.0 98.2 98.4 102.0 109.0 109.3 109.5 111.0 113.0 (multiplete.componente).
+
+| Punto del criterio | Resultado | Estado |
+|---|---|---|
+| 1. Solo campos invariantes Z₃ | sí, por construcción | exacto |
+| 2. D = 0 | solución positiva en fracciones en las 22 direcciones de carga; las partes de raíz se anulan en el punto numérico; 14 cargas y 8 vectores de raíz ocultos rotos (22 de 22); 40.0 y 41.0 encendidos, para las raíces con hipercarga | exacto (cargas), numérico (raíces) |
+| 3. Pares extra | todos con masa; el único par de dobletes ligero es el de Higgs | numérico, 90 cifras |
+| 4. Up, down, leptones | rango 3 los tres, con un producto explícito por entrada | numérico; productos exactos |
+| 5. Sin μ | valor singular 10⁻⁹², cero hasta 8 vevs; primer μ permitido a 9 vevs | exacto por reglas; numérico |
+| 6. F fuerte, W a grado 8 | A vacío; 19 ecuaciones, 18 independientes, las 18 resolubles | reglas exactas; rango numérico |
+
+**Dos puntos (dos juegos de coeficientes aleatorios):**
+
+| | juego 0 | juego 1 |
+|---|---|---|
+| V | 3·10⁻¹⁴⁰ | < 10⁻¹³⁰ |
+| mayor \|x\| (unidades de cuerda) | 0,75 | 0,92 |
+| menor \|x\| del conjunto | 1,1·10⁻⁴ | 5·10⁻⁴ |
+| menor masa de los pares d | 3·10⁻¹¹ | 8·10⁻⁹ |
+| up | 12; 0,29; 0,006 | 12; 0,53; 0,010 |
+| parte de H_u en el campo 21 (top cúbico) | 0,11 | 0,05 |
+
+Los números son «para coeficientes genéricos»: no son predicciones de masas.
+
+# Lo que limita el resultado
+
+1. **Falla a 9 vevs.** El término 9.1·31·40·41·44·58·73.2·98.2·111 está permitido y todo encendido. Pasa todas mis reglas, también la de W → −W; no he calculado su coeficiente. Tampoco he mirado si a grado 9 otros términos ligados por el grupo oculto lo compensan: por el criterio literal, falla.
+2. **Los vevs son grandes.** Con W cortado en grado 6 no hay ningún conjunto en las tres clases (tabla de abajo). F = 0 necesita términos de grado 7 u 8, que han de pesar tanto como los bajos. El menor de los máximos hallados es |x| = 0,75, con minutos de búsqueda y sin prueba de que sea el mínimo. La serie en vevs no está bajo control.
+3. **El H_u ligero es una mezcla.** El criterio pedía «el H_u del top cúbico». Aquí es una combinación de 21, que tiene top cúbico, y 83, que no. Lo cuento como cumplido porque contiene 21; con la lectura estricta (H_u = 21 puro) no lo está.
+4. **Un par d muy ligero** (3·10⁻¹¹ y 8·10⁻⁹). No es cero, pero puede ser peligroso. No he mirado desintegración del protón ni acoplamientos.
+5. El conjunto usa varias componentes de un mismo multiplete oculto (0, 56, 98, 109). Con una sola por multiplete no sale nada en grado 7.
+
+# Las otras clases
+
+Árbol completo, W → −W incluida, masas y Yukawas hasta 8 vevs, varias componentes por multiplete permitidas.
+
+| Clase | grado 6 | grado 7 | grado 8 |
+|---|---|---|---|
+| 58 campos (carácter 18) | imposible (523 347 nudos) | hay un conjunto que pasa las reglas; no resuelto | **pasa y está resuelto** |
+| 54 campos (carácter 22) | imposible | imposible | imposible |
+| 50 campos (carácter 24) | imposible (7143) | imposible (45 467) | imposible (350 713) |
+
+En la clase de 54 el motivo es corto: el par eb18 × e17 solo tenía cinco términos de masa hasta 8 vevs y W → −W prohíbe los cinco.
+«Imposible» usa reglas en enteros, rangos genéricos y D = 0 en coma flotante, y supone que todo término permitido tiene coeficiente no nulo. No cubre puntos no genéricos dentro del toro de un conjunto (ecuaciones con rango menor del habitual). He calculado un representante por clase; no he comprobado la igualdad término a término de los otros cinco.
+
+# La regla W → −W
+
+Se aplica a este contenido aunque no por construcción: medio giro de un plano derecho combinado con un cambio de dos factores SU(3) (exacto en la red). Las 169 constantes cúbicas exactas y 446 de las 449 cuárticas la cumplen sin excepción; los controles alterados fallan. Las 3 cuárticas con cuatro campos de giro no se han mirado.
+
+- En W de campos neutros hasta grado 8 no prohíbe ningún término.
+- En las matrices sí: quita 162, 144 y 94 términos (caracteres 18, 22 y 24).
+- **Cambia un resultado:** sin ella, la clase de 50 daba un conjunto a grado 8. Con ella, ninguno.
+
+# Controles
+
+- Código propio, sin importar el programa conjunto. El carácter 18 da 1032 términos F a grado 6 y 55 ecuaciones, igual que sus controles.
+- Todos los términos de matriz hasta orden 4 en campos (54 en las tres clases) están en la lista exacta del otro motor.
+- Tensores ocultos: dos métodos coinciden en 600 productos.
+- W es invariante bajo la raíz oculta que queda entre los campos neutros (10⁻¹⁵).
+- Mi primera cuenta de ecuaciones trataba como independientes coeficientes ligados por el grupo oculto y dejaba pasar conjuntos falsos: 4 en la clase de 50 a grado 8. La cuenta final los rechaza.
+
+# Otros datos
+
+- L H_u N aparece desde orden 0 (N 95.0) y 1 vev (30.0, 66.0, 112.0); otros 15 campos N desde 4 a 6 vevs. No he calculado masas de neutrinos.
+- La búsqueda anterior sin Z₃ (`zero-scan`) descontaba dos veces el par L comido: pedía rango 2 en vez de 3 en ese bloque. No he rehecho su búsqueda.
+
+# Lo que no se muestra
+
+Un vacío a todo orden; el coeficiente real de ningún término de grado mayor que 4; que los vevs puedan ser pequeños; tamaños reales de masas, estabilidad de módulos, otras torsiones ni dos lazos.
+
+# Títulos propuestos para el registro
+
+- R7450 (numerical): *E62FC0CF2572 has a set of 37 Z3-invariant vevs that passes D = 0, all masses, rank-3 Yukawas, no mu and the strong F condition with W cut at degree 8.*
+- R7451 (numerical): *F = D = 0 is solved on that set for two sets of generic coefficients with V < 1e-130; one light Higgs pair and no other massless pair to 8 vevs.*
+- R7452 (symbolic): *A term of W with nine vevs is fully on in that set, so it fails the strong F condition at degree 9.*
+- R7453 (numerical): *With W cut at degree 6 no set exists in any of the three classes of surviving Z3 characters.*
+- R7454 (numerical): *The classes with 54 and 50 invariant fields have no set up to degree 8 and 8 vevs.*
+- R7455 (numerical): *E62FC0CF2572 has a half turn with W to -W; it forbids no neutral term up to degree 8 but removes mass and Yukawa terms.*
+- R7456 a R7459: sin usar.
+
+# Siguiente paso exacto
+
+Repetir el árbol del carácter 18 a grado 8 con las letras `C` y `Z` (cuenta de F con todo el grupo y ningún término de W encendido a ningún orden) en `e62f_set_tree.py`. Si sale un conjunto, pasar `e62f_set_point.py` y bajar |x|. Si el árbol termina sin él, la clase de 58 queda cerrada a todo orden en W para la parte A, y con ella el contenido hasta 8 vevs en las masas.
+
+# Archivos
+
+`scripts/e62f_set_*.py`; `data/e62f_set_certificate.json` (fracciones, ecuaciones, un producto por entrada), `e62f_set_points.jsonl` (los dos puntos), `e62f_set_trees.jsonl`, `e62f_set_orders.jsonl`.
 
 # Criterio de aceptación, escrito y subido antes de calcular
 

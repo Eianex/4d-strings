@@ -258,7 +258,7 @@ class Content:
             assert not ((s > 1e-9) & (s < 1e-5)).any()
             if len(self.slot) > 200:
                 self.slot.clear()
-            self.slot[key] = mono, v[:, s < 1e-9].copy()
+            self.slot[key] = mono, exact(v[:, s < 1e-9], a)
         return self.slot[key]
 
     def product(self, f):
@@ -266,12 +266,12 @@ class Content:
         t = self.vector(f)
         return t is not None and bool(np.abs(t).max(initial=0) > 1e-9)
 
-    def vector(self, f):
+    def vector(self, f, whole=False):
         """Coefficient of the component monomial f in a fixed (perhaps redundant) list of hidden invariants of its multiplets: invariants factor by factor, summed over exchanges of
         equal multiplets. None if it vanishes by weight."""
         big = sorted(self.comp[j] for j in f if len(self.d["mult"][self.comp[j][0]]["high"]) > 1)
         if not big:
-            return np.ones(1)
+            return (np.ones(1), 1) if whole else np.ones(1)
         fac = self.d["factors"]
         lab = [self.d["mult"][i]["hid"] for i, _ in big]
         ind = [np.unravel_index(h, [len(fac[k]["irreps"][x][0]) for k, x in enumerate(z)]) for (_, h), z in zip(big, lab, strict=True)]
@@ -286,7 +286,8 @@ class Content:
                     return None
                 t = np.outer(t, b[mono[m]]).ravel()
             tot = tot + t
-        return tot / np.prod([math.factorial(n) for n in Counter(big).values()])
+        n = math.prod(math.factorial(n) for n in Counter(big).values())
+        return (tot, n) if whole else tot / n
 
     def exists(self, f):
         """Does some hidden invariant contain this component monomial?"""
@@ -313,6 +314,25 @@ class Content:
         for c in range(rows.shape[1]):
             out |= np.uint64(1) << rows[:, c].astype(np.uint64)
         return out
+
+
+def exact(v, a):
+    """The same space of invariants with whole numbers: reduced echelon form, rounded and checked in A v = 0."""
+    v, row = v.T.copy(), 0
+    for c in range(v.shape[1]):
+        if row == len(v):
+            break
+        k = row + int(np.abs(v[row:, c]).argmax())
+        if abs(v[k, c]) < 1e-7:
+            continue
+        v[[row, k]] = v[[k, row]]
+        v[row] /= v[row, c]
+        o = np.arange(len(v)) != row
+        v[o] -= np.outer(v[o, c], v[row])
+        row += 1
+    w = np.rint(12 * v)
+    assert row == len(v) and np.abs(12 * v - w).max(initial=0) < 1e-6 and not (np.rint(a) @ w.T).any()
+    return w.T
 
 
 def minimal(m):

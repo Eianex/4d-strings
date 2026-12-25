@@ -43,6 +43,7 @@ class Full:
             if np.abs(k := x @ y - y @ x).max() > 1e-9:
                 every.append(k)
         v = [at[c.comp[j]] for j in c.v]
+        self.every, self.place = every, v
         self.roots = [m for e in every if (m := e[np.ix_(v, v)]).any()]
         self.t = p.b * xi
         self.gen = [np.diag(q).astype(complex) for q in p.a]
@@ -143,6 +144,7 @@ class Full:
                     return None, t, len(zs), rank
         x = np.zeros(self.n, complex)
         x[on] = np.exp(z)
+        self.now = rows, expo, co[k]
         return x, t, len(zs), rank
 
     def moment(self, x):

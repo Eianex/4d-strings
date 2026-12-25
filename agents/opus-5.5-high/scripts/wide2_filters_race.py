@@ -11,9 +11,11 @@ Run: python wide2_filters_run.py run TREE wide2_filters_race HIDDEN.jsonl OUT.js
 
 import json
 from collections import Counter
+from fractions import Fraction as Fr
 from pathlib import Path
 
 import a2cubed_check_models as cm
+import a2cubed_dilaton_hidden as hd
 import a2cubed_filters_all as al
 import a2cubed_filters_second as se
 import numpy as np
@@ -25,18 +27,19 @@ CAS = {"A1": 2, "A2": 3, "A3": 4}
 def main(hidden, out, keys):
     hid = {d["key"]: d for d in map(json.loads, Path(hidden).read_text(encoding="utf8").splitlines())}
     for key in keys.split(","):
-        c = se.case(key)[0]
+        c, study = se.case(key)
         f, d = c.m.f, hid[key]
-        lab = []
-        for x in f.factors:
-            v = 2 * f.lat.ip(c.q.astype(float), x.s.astype(float)) / x.nrm
-            assert np.abs(v - np.round(v)).max() < 1e-6
-            lab.append(np.round(v).astype(int))
-        b = [3 * CAS[f"A{x.rank}"] - int((v[:, -1] ** 2).sum()) / 4 for x, v in zip(f.factors, lab, strict=True)]
-        want = [(g["group"], float(int(g["b all"].split("/")[0]) / int((g["b all"] + "/1").split("/")[1]))) for g in d["factors"]]
-        mine = [(f"A{x.rank}", v) for x, v in zip(f.factors, b, strict=True)]
-        assert sorted(want) == sorted(mine) and len(set(want)) == len(want), (want, mine)
-        ix = [mine.index(w) for w in want]                              # hidden.jsonl order -> order here
+        sp, (fa, fb, fw, ff) = cm.Spectrum(study.mod), study.fr       # the hidden factors exactly as a2cubed_dilaton_hidden.analyse() finds them
+        lat, fy = sp.lat, ff - (4 * fa + 2 * fb) / 3 - fw
+        roots = np.array([q for q in sp.gauge if any(q)])
+        dot = np.abs(np.stack([lat.ip(roots / cm.U, v) for v in (fa, fb, fw, fy)])).max(0)
+        comp = hd.simple_system(lat, roots[dot < 1e-6])
+        lab = [hd.labels(lat, c.q.astype(float), s) for _, s in comp]
+        simple = [s for _, s in comp]
+        ix = list(range(len(comp)))
+        for (k, _), v, g in zip(comp, lab, d["factors"], strict=True):  # control: same factor, same b from the components
+            dbl = sum(1 for i, z in enumerate(c.m.sm) if not any(z[:2]) and tuple(c.m.sm[c.top[c.m.id[i]]][:2]) == (1, 1))
+            assert k == g["group"] and (abs(3 * CAS[k] - float((v[:, -1] ** 2).sum()) / 4 - float(Fr(g["b all"])) ) < 1e-9 or dbl), (key, k, g["b all"])
         ids = [i for _, i in c.neutral]
         par = [np.array(chi) for chi, h, el in al.characters(c, 2) if al.TYPE.get((2, h, el))]
         good = []
@@ -65,7 +68,7 @@ def main(hidden, out, keys):
                 car.append(sum(lab[ix[i]] @ np.array(m).T for i, m in e))
                 for i, m in e:
                     m = np.array(m)
-                    used += [f.factors[ix[i]].s[j] for j in range(m.shape[1]) if m[:, j].any()]
+                    used += [simple[ix[i]][j] for j in range(m.shape[1]) if m[:, j].any()]
             car = np.hstack(car)
             on = [i for i in ids if not car[i].any()]
             dif = [np.array(st_root(c, r)) for r in used]

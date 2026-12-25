@@ -281,6 +281,22 @@ def summary(points, out):
         print(r["tag"], "|", r.get("V"), r.get("share of the six mass draws that pass"), r.get("pass (at least 4 of 6), of the thirteen with the mu window"), r.get("cost"), flush=True)
 
 
+def jacsum(file, out):
+    """The count of b565_descent.jac read again with the thirteen checks (mu window, up/top >= 1e-6): which scores fail at the point and their rank along the flat set."""
+    r = json.load(open(file, encoding="utf8"))
+    j, q = np.array(r["J"]), r["at the point"]
+    sc, pts = q["scores"], q["points"]
+    rows = {0: not WINDOW[0] <= sc[0] <= WINDOW[1], 1: pts[1] < 2, 2: pts[2] < 2, 3: pts[3] < 2, 4: pts[4] < 2, 5: pts[5] < 2, 6: pts[6] < 2, 7: pts[7] < 2, 8: pts[8] < 2 and (sc[8] > -3 or sc[8] < -6) or sc[8] < -6, 9: sc[9] > np.log10(0.03), 10: pts[9] < 2, 11: pts[10] < 2, 12: pts[11] < 2}
+    fail = [i for i, z in rows.items() if z]
+    scale = np.maximum(np.abs(j).max(1), 1e-12)
+    sv = np.linalg.svd(j[fail] / scale[fail, None], compute_uv=False) if fail else np.zeros(0)
+    res = {"tag": r["tag"], "fields on": r["fields on"], "real flat directions": r["real flat directions"], "gauge directions": r["gauge directions"], "complex moduli": r["complex moduli"], "scores at the point (one draw of the masses, seed 100)": dict(zip(bd.SCORES, sc, strict=True)),
+           "failing scores (thirteen checks, first draw of the masses)": [bd.SCORES[i] for i in fail], "singular values of the failing scores (each divided by its largest slope)": sv.round(4).tolist(), "rank of the failing scores (cut 1e-3)": int((sv > 1e-3 * sv.max(initial=1e-300)).sum()),
+           "largest slope of each score": r["largest slope of each score along a flat direction"], "rank of the pair masses": r["rank, pair masses (how many can be chosen independently on the flat set, first order)"], "second differences": r["second differences (largest change of a score, +eps and -eps against the point)"]}
+    json.dump(res, open(out, "w", encoding="utf8"), indent=1, default=float)
+    print(json.dumps(res, indent=1, default=float), flush=True)
+
+
 def with_law(f):
     def run(name, *a):
         law(name)
@@ -292,5 +308,5 @@ if __name__ == "__main__":
     import b565_degree9_classes as cl
     import b565_top_rule_walk as tw
 
-    f = {"counts": counts, "zeros": zeros, "ref": ref, "store": store, "summary": summary, **{k: with_law(getattr(bd, k)) for k in ("jac", "seek", "hop", "cross", "table")}, "walk": with_law(tw.walk), "classcert": with_law(cl.certify)}
+    f = {"counts": counts, "zeros": zeros, "jacsum": jacsum, "ref": ref, "store": store, "summary": summary, **{k: with_law(getattr(bd, k)) for k in ("jac", "seek", "hop", "cross", "table")}, "walk": with_law(tw.walk), "classcert": with_law(cl.certify)}
     f[sys.argv[1]](*sys.argv[2:])

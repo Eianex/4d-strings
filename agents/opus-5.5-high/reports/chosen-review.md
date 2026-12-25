@@ -188,6 +188,8 @@ También dependen de la supersimetría: «el U(1)′ de la órbita 0 no se rompe
 
 **Idea a comprobar** (*conjecture*): los «casi ceros» que `vacua-recheck` y `551d-su3` encontraron (V de 10⁻³² a 10⁻²²) son puntos de este tipo con F demasiado pequeña; casi todos bajan al cero verdadero al afinarlos. Los que no bajaron («cae: no he encontrado un cero a menos de 0,05», 6 de 20 en B8CDD4279DA2) no se miraron como mínimos con V > 0.
 
+**Prueba hecha aquí** (*numerical*, no concluyente; `scripts/chosen_review_nosusy.py`, datos en `data/chosen_review_nosusy.json`). En la clase 18 de B565D9970A05, con W hasta grado 8, minimicé V completa (no F = D = 0) desde 8 arranques al azar, hasta 8000 pasos cada uno, 7 minutos, precisión doble. Seis acabaron en V de 10⁻³⁰ a 10⁻²⁸, que es cero a esa precisión. Dos se pararon en V = 7,6·10⁻²¹ y 1,1·10⁻²¹, casi todo de F, sin llegar a derivada nula: no sé si son valles que siguen bajando a cero o puntos quietos con V > 0. Mínimos con V > 0 encontrados: ninguno. Ocho arranques en un contenido no dicen que no existan; además esos dos valores quedan por debajo de la ventana útil del punto 3 (darían m_S de 10⁸ a 10⁹ GeV). Para decidirlo hace falta seguir esos dos finales en precisión cuádruple hasta derivada nula o hasta V < 10⁻⁵⁰.
+
 ## 5. Paso 3: clasificación de los contenidos abiertos
 
 Orden de los criterios: primero sin fallo E ni M calculado; dentro, M mayor; luego N menor; punto certificado antes que sin certificar.
@@ -279,6 +281,7 @@ $P $S/scripts/chosen_review_forces.py /tmp/b565-top-rule/x/t18.pkl $S/data/b565_
 $P $S/scripts/chosen_review_proton.py /tmp/b565-top-rule/x/t18.pkl $S/data/b565_top_rule_vacua.json "$N" proton.json 10.6
 $P $S/scripts/chosen_review_forces.py /tmp/b565-top-rule/x/t18.pkl $S/data/b565_top_rule_vacua.json "$N" out.json 4 0 10.6 even:3:16.3
 ```
+`$P $S/scripts/chosen_review_nosusy.py /tmp/b565-top-rule/x/t18.pkl 1 420 out.json 8 8000` repite la búsqueda de puntos quietos sin supersimetría (7 minutos).
 `$P $S/scripts/chosen_review_z3xz6.py out.json` repite las 32 filas de Z3 × Z6 en un minuto. Argumentos finales del primero: mayor K, tope de la masa elegida en veces la calculada (0 = sin tope), log₁₀ de la menor m_S, y pares puestos de antemano (`even:3:16.3` = los tres pares d pares más ligeros a 2·10¹⁶ GeV). Datos: `data/chosen_review_forces.json` y `data/chosen_review_proton.json`. De 12 s a 7 minutos por caso, 300 MB.
 
 

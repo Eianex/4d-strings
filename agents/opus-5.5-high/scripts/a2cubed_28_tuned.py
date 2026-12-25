@@ -8,6 +8,7 @@ Tools: a2cubed_28_joint_walk.py (F, D, Newton), a2cubed_28_joint.py (masses, pro
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE cache OUT.pkl             light copy of the degree-9 terms (2.3 GB, 3 min)
      ... python FILE follow CACHE.pkl TABLE.pkl V24|S30 SEEDS OUT.json                 TABLE: a2cubed_28_joint_table.py
      ... python FILE improve CACHE.pkl TABLE.pkl IN.json "V24 4,V24 8" SECONDS OUT.json
+     ... python FILE chosen IN.json "V24 8,V24 13"
      ... python FILE summary OUT.json
 """
 
@@ -205,6 +206,38 @@ def improve(path, table, src, keys, seconds, out, k=9):
         p.write_text(json.dumps(old, separators=(",", ":"), default=float) + "\n")
 
 
+def chosen(src, keys, draws=3, most=4):
+    """Least number of pair masses that must be set by hand (any value from 1 TeV to 1e17 GeV) for the forces to miss by <= 0.5,
+    with the other masses as the vacuum gives them. One mass: all; two: all pairs; then greedy. Per draw of masses."""
+    f, grid = jt.Forces(), 10 ** np.arange(3, 17.1, 1.0)
+    q = json.loads(Path(src).read_text())
+    for key in keys.split(","):
+        rec = q[key]["vacua"][-1]
+        for r in rec["draws of masses"][: int(draws)]:
+            base = {"6": [r["six, W3"][0]], "T": [r["six, W3"][1]], "d": r["d"], "L": r["L"], "e": r["e"]}
+            base = {t: jt.MS * np.maximum(np.array(m), 1e-30) for t, m in base.items()}
+            slots = [(t, i) for t, m in base.items() for i in range(len(m))]
+
+            def miss(sets, base=base):
+                p = {t: m.copy() for t, m in base.items()}
+                for (t, i), x in sets:
+                    p[t][i] = x
+                return float(f(p).min())
+
+            best, fixed, hist = miss(()), (), []
+            hist.append(round(best, 2))
+            one = min((miss(((s, x),)), ((s, x),)) for s in slots for x in grid)
+            two = min((miss(((a, x), (b, y))), ((a, x), (b, y))) for i, a in enumerate(slots) for b in slots[i + 1:] for x in grid[::2] for y in grid[::2])
+            hist += [round(one[0], 2), round(two[0], 2)]
+            best, fixed = min(one, two) if two[0] < one[0] else one
+            fixed = two[1]
+            best = two[0]
+            while best > 0.5 and len(fixed) < int(most):
+                best, fixed = min((miss((*fixed, (s, x))), (*fixed, (s, x))) for s in slots if s not in [a for a, _ in fixed] for x in grid)
+                hist.append(round(best, 2))
+            print(key, "degree", rec["degree"], "miss with 0, 1, 2, ... chosen masses", hist, "chosen", [(a, f"{x:.0e}") for a, x in fixed], flush=True)
+
+
 def summary(out):
     for name, r in json.loads(Path(out).read_text()).items():
         print(name, "shifts", [(s["to degree"], round(s["largest"], 3), s["way"][:6]) for s in r["shifts"]])
@@ -213,4 +246,4 @@ def summary(out):
 
 
 if __name__ == "__main__":
-    {"cache": cache, "follow": follow, "improve": improve, "summary": summary}[sys.argv[1]](*sys.argv[2:])
+    {"cache": cache, "follow": follow, "improve": improve, "chosen": chosen, "summary": summary}[sys.argv[1]](*sys.argv[2:])

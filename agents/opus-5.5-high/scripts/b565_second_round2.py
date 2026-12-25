@@ -596,7 +596,6 @@ def count(out, draws=12):
     cert_path = Path(out) / "r2_cert_X.json.gz"
     c, cert0, f74, x, _ = bt.setup(cert_path)
     del cert0
-    f = np.array(f74)
     rows = Rows(out, f74)
     legs = rows.legs
     keep = np.load(Path(out) / "r2_verdicts.npz")["T_whole"]

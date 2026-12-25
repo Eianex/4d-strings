@@ -47,7 +47,7 @@ W a grado 8, coeficientes sorteados de orden uno en unidades de la cuerda, térm
 | F73D172E8E3C | 11 de 19 (cinco caracteres perdidos, ver límites) | 2 de 2 | 51 | 7 |
 | 0EF54B38C4FD | 12 de 18 | 2 de 2 (grupo correcto en 1 de 2) | 64 | 2 |
 | 0D0A9B9832EE | 1 de 2 (carácter 16: ninguno en 4 sorteos) | 4 de 4, sin certificar | 41 | 36 |
-| 34D17760649D | 2 de 2 (68 campos cada uno; otros 130 caracteres sin mirar) | 2 de 2 | 48 | la mayoría |
+| 34D17760649D | 2 de 2 (68 campos cada uno; otros 130 caracteres sin mirar) | 2 de 2 | 48 | no contado (los 7 certificados: 5 sí, 2 no) |
 
 - **Certificado:** V entre 1e-121 y 1e-146 con 90 cifras, cada ecuación F y D por debajo de 1e-60 de la suma de los módulos de sus términos. El refinado es cuadrático en 5 a 8 pasos.
 - **Tamaño de los vevs:** el mayor |x| está entre 0,29 y 0,79 en los puntos de la tabla. Hay ceros con vevs de 1 a 3; no se usaron.

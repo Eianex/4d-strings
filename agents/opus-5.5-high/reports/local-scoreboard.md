@@ -22,7 +22,7 @@
 
 ## Tabla
 
-✔ pasa · ○ las cotas lo permiten, sin conjunto publicado · ✘? buscado y no encontrado · ✘n imposible hasta n vevs · ✘ imposible · – sin mirar. Orden: segunda lista. El motivo, la evidencia y la fuente (rama, SHA, archivo) de cada celda, y las otras ocho pruebas, están en `data/scoreboard.json`.
+✔ pasa · ○ las cotas lo permiten, sin conjunto publicado · ✘? buscado y no encontrado · ✘n imposible hasta n vevs · ✘ imposible · `·` sin mirar. Orden: segunda lista. El motivo, la evidencia y la fuente (rama, SHA, archivo) de cada celda, y las otras ocho pruebas, están en `data/scoreboard.json`.
 
 | contenido | escenario | pares | top | protón | D = 0 | masas | Yukawas | Higgs | todo junto | F = 0 | fuerzas |
 |---|---|---|---|---|---|---|---|---|---|---|---|

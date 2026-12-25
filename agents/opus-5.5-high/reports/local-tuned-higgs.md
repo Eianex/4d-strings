@@ -12,7 +12,7 @@ Los criterios, escritos y subidos antes de calcular (commit 22f0fd45), están al
 3. **Con B + L − 2Y la afinación sí es una sola**, deja pesados los tripletes y no mezcla leptones con H_d. *Symbolic.* Pero los neutrinos son de Dirac y su acoplo sale entre 10⁻⁵ y 0,3; hace falta 4·10⁻¹³.
 4. **Fuerzas:** con una sola copia elegida (el límite) no pasa ningún sorteo de ningún conjunto. El mejor, B8CDD4279DA2, pide dos (Q y d): cinco cantidades, «una de más».
 5. **El mejor candidato nuevo es 551D40AD725A**, y no necesita afinar: μ sale sola en 10¹¹ GeV. Pasa masas y Yukawas en el 17 % de los sorteos, pero pide dos copias elegidas y su protón no está protegido.
-6. **Prueba de honradez:** el contenido 28 falla, y de los contenidos inventados pasa los puntos 5 a 8 el **INVENT8**; los puntos 5 a 7, el **INVENT7**. INVENTVERDICT
+6. **Prueba de honradez:** el contenido 28 falla, y de los contenidos inventados de 300 contenidos inventados pasa los puntos 5 a 8 el **0 %**; los puntos 5 a 7, el **3 %** (9 de 300). La prueba no peca de blanda. Peca de lo contrario: el punto de las fuerzas lo rechaza todo, también lo inventado, así que fallarlo dice poco de un contenido concreto.
 
 ## Tabla
 
@@ -118,7 +118,20 @@ Punto del carácter 39 de `a2cubed_filters_walks2.json` (`a2cubed-filters-91` @ 
 **Contenido 28** (paridad de materia, 63 de sus 67 campos pares; dejé fuera los cuatro que menos limita D = 0): no pasa. En mi tabla el triplete débil no tiene término de masa hasta 6 vevs, el charm sale 0,3 del top y las fuerzas fallan por 4,9 con el sextete elegido.
 No es el mejor vacío del 28: `a2cubed-28-tuned` lo trata de verdad, con vacíos resueltos, y lo deja apartado.
 
-**Contenidos inventados.** INVENTTEXT
+**Contenidos inventados.** 300 contenidos con 11 a 18 pares extra de tipos al azar y de 2 a 5 dobletes H_u, con el orden de cada entrada sorteado de las entradas reales de cinco conjuntos (B8CDD4279DA2 dos veces, 51, 7F5B675CA9CA, EE9FA312E5A0), ausentes incluidas. 40 sorteos afinables por contenido, el mismo juez. *Numerical.*
+
+| | inventados (300) | conjuntos reales |
+|---|---:|---|
+| se puede afinar en algún sorteo | 188 (63 %) | todos menos `mu8` y un vacío |
+| pasan 5 a 7 en al menos el 1 % de los sorteos | **9 (3 %)**, el mejor con 12,5 % | B8CDD4279DA2 3 a 3,5 %; 51, 8,5 %; 551D40AD725A, 17 % |
+| pasan 5 a 8 | **0** | ninguno |
+| fallo mediano de las fuerzas con una copia elegida | 3,3; el mejor contenido, 2,0 | 2,2 a 8 |
+| pasan también los neutrinos | 0 | ninguno |
+
+- **El criterio no es blando:** ningún inventado pasa (el umbral de alarma era el 10 %).
+- **Pero el punto 8 no distingue:** con una sola copia elegida no pasa nada, real o inventado. Lo que separa a los contenidos es el número de copias que hacen falta, y ahí B8CDD4279DA2 (dos) es el mejor.
+- **Masas y Yukawas sí distinguen:** los conjuntos reales buenos están entre el 3 % mejor de los inventados. Ojo: los reales salen de una búsqueda que optimiza justo eso, y los inventados no; la comparación favorece a los reales.
+- Los 15 inventados con un solo par de Higgs nunca se pueden afinar: una entrada sola no se cancela.
 
 ## Qué es exacto, numérico o supuesto
 

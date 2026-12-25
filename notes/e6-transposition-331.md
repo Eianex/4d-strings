@@ -3047,7 +3047,7 @@ Los 78 contenidos y los 91 de la búsqueda ancha suman 169 entradas y 157 conten
 | (a) Z₃ exacta que protege al protón, top cúbico, fuerzas y D = 0 | 17 | **17** | 11 con dos, 5 con tres, 1 con dos y un vector ligero |
 | (b) solo paridad de materia, con lo demás igual (**provisional**) | 65 | **61** | 8 con dos, 25 con tres y un vector ligero, 32 con seis |
 
-* **La fila (b) es provisional.** `a2cubed_51_neutrinos_scan.Case` orienta mal Q en el contenido 5 y en C1440B41A0A5, que tienen 2 y 8 paridades de materia donde la tabla dice ninguna (`local-wide-hexality`, sin integrar). Falta repetir la cuenta. Ninguno gana una Z₃ protectora: 157 y la fila (a) se mantienen.
+* **La fila (b) es provisional.** `a2cubed_51_neutrinos_scan.Case` orienta mal Q en el contenido 5 y en C1440B41A0A5, que tienen 2 y 8 paridades de materia donde la tabla dice ninguna (sección 166). Falta repetir la cuenta. Ninguno gana una Z₃ protectora: 157 y la fila (a) se mantienen.
 * Por filtro: top cúbico, 123; Z₃ protectora con D = 0, 28; las dos en el mismo carácter, 18. Los (a) de la lista ancha llevan de 14 a 18 pares extra; los siete antiguos, de 26 a 36.
 * **Regla del octete (R7202).** Con d y u por encima de 10¹⁶ GeV, cuatro copias elegidas o menos y sin vector ligero encajan 12 de 169, todos con octete o sextete. Contar bien los dos pesos cero del octete no cambia ningún total (R7203).
 * **Techo.** Se encienden a la vez todos los campos invariantes: lo que no tiene masa ahí no la tiene en ningún vacío de ese carácter, hasta ese orden. El **65** deja al menos seis pares sin masa a seis vevs en sus 12 caracteres (R7204): cae. El 40 no tiene conjunto con F = 0 término a término y top (R7205) y andando lo pierde: apartado. El 55 sigue abierto.
@@ -3081,7 +3081,7 @@ El «no» vale si todos los pares extra pueden pesar. Informe: [`local-hexality.
 |---|---|---|---|
 | **5** | 15 vevs, μ prohibido a todo orden y todos los pares con masa (R6870) | up de rango 1; ninguna simetría de orden 2 o 3 prohíbe QQQL y uude (R6874); 14 ecuaciones F con un solo término (R6875) | en reserva |
 | **51** | 36 vevs, lo mismo, con B + L − 2Y exacta (R6952) | falta el tercer Yukawa up; las fuerzas piden cinco masas elegidas o más, además de ε (R6951) | apartado |
-| **27** | 26 vevs, todos los pares con masa, Yukawas completos, μ desde orden 11 (R6953) | las fuerzas quieren ε de 0,35 a 0,5 y ahí μ ≥ 10¹³ GeV; con un solo ε, cinco masas o más (R6955) | vivo |
+| **27** | 26 vevs, todos los pares con masa, Yukawas completos, μ desde orden 11 (R6953; ver la sección 164) | las fuerzas quieren ε de 0,35 a 0,5 y ahí μ ≥ 10¹³ GeV; con un solo ε, cinco masas o más (R6955) | vivo |
 
 * En el 51, con todo el color extra por encima de 10¹⁶ GeV las fuerzas fallan por 2,3 o más se elija lo que se elija (R6950). En el 5 el fallo sin ajustar es 0,48 con supercompañeras de 10 TeV y 3,3 a 3,6 con la escala que pide el protón (R6873).
 * En el 5, dos de sus H_u no admiten rango 3 con todas las masas (R6871); el 59.1, por cargas, sí (R6872).
@@ -3106,7 +3106,7 @@ Informes: [`local-protected-two.md`](../agents/opus-5.5-high/reports/local-prote
 
 * **Fuerzas de los 91 (R6970):** 37 encajan con d y u ≥ 10¹⁶ GeV, 18 más solo con d o u ligeros, 21 solo con un vector ligero de tipo e y 15 nunca.
 * **Protón (R6971):** de 32 contenidos recorridos, nueve tienen una simetría plana que prohíbe udd, QQQL y uude; seis encajan además las fuerzas. Hexalidad, ninguno (R6972). En 68A6F7787814, 1D979620E344, ADE85C047396 y 4EB7EC91AF36 siempre queda un par sin masa a seis vevs, y en 36ABA3070535 el H_u ligero no toca el top (R6973).
-* **Contenido 37 (R6976):** conjunto de 39 vevs con B + L − 2Y, D = 0, todos los pares con masa, H_u del top sin μ hasta seis vevs y Yukawas de rango (3, 3, 3) sin afinar. Órdenes: up 0, 1, 3; down 0, 1, 4; leptones 1, 4, 4. Faltan F = 0 y las fuerzas, que piden más de cuatro masas elegidas (R6979).
+* **Contenido 37 (R6976; dejó de ser candidato, sección 160):** conjunto de 39 vevs con B + L − 2Y, D = 0, todos los pares con masa, H_u del top sin μ hasta seis vevs y Yukawas de rango (3, 3, 3) sin afinar. Órdenes: up 0, 1, 3; down 0, 1, 4; leptones 1, 4, 4. Faltan F = 0 y las fuerzas, que piden más de cuatro masas elegidas (R6979).
 * **2AD64AE1B09D (R6974):** 31 vevs con μ prohibido a todo orden y todos los pares con masa, protegido por una simetría **R** de orden 3, que la masa del gravitino rompe. Pedir F = 0 lo hace imposible hasta seis vevs (R6977).
 * **Regla (R6975, *numerical*):** en 27, 37, 51 y 7F5B675CA9CA, con W neutro, no caben a la vez masa para todos los pares a seis vevs y el H_u del top protegido a todo orden.
 
@@ -3127,20 +3127,153 @@ Informe: [`local-wide-tests.md`](../agents/opus-5.5-high/reports/local-wide-test
 * **D = 0.** Los puntos publicados de `a2cubed_wide.json` solo cumplen la parte de Cartan. Fallan en alguna raíz oculta 3 de 5 y 44 de 85 (R7153, R7171): 47 en total. El fichero lleva ahora la etiqueta «Cartan D = 0 only». Hay puntos exactos nuevos con todos los generadores en 90 de los 91 (R7154, R7172); en B47E8F2CB63C no se halló. **Prueban que D = 0 tiene solución; no son vacíos.**
 * **Top.** La conservación del momento derecho quita acoplos Q u H_u publicados en 17 contenidos. Once se quedan sin H_u de rango 1 (R7173): de los 91, 80 conservan un top cúbico. Ninguno de los once está en (a) ni en (b).
 
-El motor `lr_check_engine.py` y `wide2.json` están en ramas sin integrar. Informes: [`local-wide-check.md`](../agents/opus-5.5-high/reports/local-wide-check.md) y [`local-wide-check-all.md`](../agents/opus-5.5-high/reports/local-wide-check-all.md).
+`wide2.json` está en una rama sin integrar. Informes: [`local-wide-check.md`](../agents/opus-5.5-high/reports/local-wide-check.md) y [`local-wide-check-all.md`](../agents/opus-5.5-high/reports/local-wide-check-all.md).
 
 ## 157. El choque repetido, y un desacuerdo sin cerrar
 
-**El choque.** En ningún contenido se han visto juntos, con F = D = 0, un H_u del top ligero por protección, tres familias con masa y masa alta para todos los pares extra. **No hay todavía ningún vacío bueno.** Varios casos son imposibles hasta un orden dado (R6975, R6994, R7051); no hay demostración general. Dos salidas, *conjecture*: que el Higgs ligero sea una mezcla de varios dobletes, que casi todos los programas dejan fuera, o aceptar un número ajustado para μ.
+**El choque.** (La sección 158 da el motivo y la 159, una excepción sin F = 0.) En ningún contenido se han visto juntos, con F = D = 0, un H_u del top ligero por protección, tres familias con masa y masa alta para todos los pares extra. **No hay todavía ningún vacío bueno.** Varios casos son imposibles hasta un orden dado (R6975, R6994, R7051); no hay demostración general. Dos salidas, *conjecture*: que el Higgs ligero sea una mezcla de varios dobletes, que casi todos los programas dejan fuera, o aceptar un número ajustado para μ.
 
-**Desacuerdo sobre las fuerzas.** R6891 deja fuera 7F5B675CA9CA, 1D979620E344, EE9FA312E5A0 y FC476E787E1E; R7200 los pasa. Con las mismas hipótesis los dos códigos dan el mismo fallo (2,52; 2,06; 0,58; 2,28). Una diferencia clara es el suelo de masa: R6891 pide d y u ≥ 10¹⁶ GeV y R7200 admite tripletes desde 2,5 TeV porque la Z₃ protege al protón. No es el vector ligero. 7F5B, 1D97 y FC476 encajan así solo hasta m_S ≈ 10⁶ GeV. Además, R6891 solo recorre supercompañeras de 1 a 10 TeV y R7200 admite cualquier m_S ≥ 1 TeV. **Queda abierto**: los cuatro no están ni excluidos ni aprobados.
+**Desacuerdo sobre las fuerzas.** R6891 deja fuera 7F5B675CA9CA, 1D979620E344, EE9FA312E5A0 y FC476E787E1E; R7200 los pasa. Con las mismas hipótesis los dos códigos dan el mismo fallo (2,52; 2,06; 0,58; 2,28). Una diferencia clara es el suelo de masa: R6891 pide d y u ≥ 10¹⁶ GeV y R7200 admite tripletes desde 2,5 TeV porque la Z₃ protege al protón. No es el vector ligero. 7F5B, 1D97 y FC476 encajan así solo hasta m_S ≈ 10⁶ GeV. Además, R6891 solo recorre supercompañeras de 1 a 10 TeV y R7200 admite cualquier m_S ≥ 1 TeV. **Resuelto en la sección 167**: solo cambia ese suelo.
 
 **Correcciones a resultados anteriores.**
 
 * **R6840 a R6844:** rangos recontados separando los dobletes por su carga (R6978). Todos los pares con masa y rango (3, 3, 3) hasta seis vevs en 16, 18, 22, 27, 32, 37 y 51; sin afinar μ, solo el 37. R6844 dice ahora (2, 2, 3). El conjunto de 39 vevs del 51 sigue en (2, 0, 2).
 * **R6665 y R6666:** el top cúbico publicado no imponía el momento derecho, y su D = 0 es solo de Cartan. 07068F5DE5B3 se queda sin top.
 * **R7007:** ese vacío del 28 tiene μ de 2 a 4·10¹¹ GeV al contar ocho vevs, y es de la truncación.
-* **R7079, R7098, R7101, R7106 y R7107** remiten a la cuenta completa. **R6858** (una masa elegida) está en revisión en `local-lr-check`, sin integrar.
+* **R7079, R7098, R7101, R7106 y R7107** remiten a la cuenta completa. **R6858** (una masa elegida) está corregida en la sección 159.
+
+## 158. R7110 a R7115 y R7360 a R7367: por qué cuesta tanto un Higgs ligero
+
+**Teorema** (*symbolic*, dos deducciones separadas, sin comprobar en Lean). Hipótesis: un solo axión universal con niveles (2, 2, 10/3), cargas enteras, matrices down y de leptones de rango 3, un par de Higgs ligero y todos los demás pares con masa. Entonces ninguna U(1) ni Z_N exacta prohíbe μ, tampoco con cargas distintas por familia.
+
+La prueba es una suma sobre todos los campos cargados, con estos pesos:
+
+| Q | u | d | L, H_u, H_d | e | octete | triplete débil | (3, 2, 5/6) |
+|---|---|---|---|---|---|---|---|
+| −1 | 0 | −1 | +1 | +1 | −8 | +2 | +3 |
+
+* Los pesos salen de ½(A₂ + A₁ − (8/3)A₃): con niveles (2, 2, 10/3), Green–Schwarz obliga a que la suma de las cargas con esos pesos sea cero. Cada par con masa y cada matriz de Yukawa completa fija su trozo de la suma. Lo que sobra es H_u + H_d = 0, que es la carga de μ (R7110).
+* Con una simetría R de fase w para W sale H_u + H_d = 4w, y μ queda prohibido si y solo si 3w ≠ 0 (R7360, R7361; búsqueda exhaustiva para N = 2 a 24, sin excepciones). El caso conocido es W → −W.
+* **Las hipótesis hacen falta (R7362):** sin cargas enteras, con dos axiones, con down o leptones de rango 2, o con otro par ligero, hay contraejemplos. La matriz up no se usa.
+* En los 169 contenidos de A₂³ la suma sale exacta en el grupo entero de etiquetas (R7111; segundo código en 27, R7364). Allí W tiene orden 3, así que ninguna simetría de cargas, sectores y momentos protege μ.
+
+**Las tres salidas.**
+
+1. **Cero holomorfo.** Un covector y, con y·v ≥ 0 en todos los vevs y > 0 en alguno. No es una simetría: usa el U(1) anómalo. Exige una cuenta de profundidades (cuánta carga tienen que aportar los vevs a cada masa):
+
+       y·(H_u + H_d) = prof(leptones, pares L y e, triplete) − prof(down, pares d y Q) − 4 prof(octete)
+
+   con +3 por cada par (3, 2, 5/6), signo contrario para los pares que se comen los vectores rotos, 3 y·(h_e − h_d) si H_d es mezcla (R7366) y −6 p_S si hay un sextete (R7025). Hay una variante sin covector: un **hueco**, vevs cuyos productos nunca suman la carga de μ. Con cargas 10 y 15 no se llega a 5 (R7363). No se conoce ninguno en un modelo de cuerdas.
+2. **Un número afinado.** Se acepta μ y se cancela. En el 51, con todo lo demás completo, μ puede retrasarse hasta orden 11 (R7115): de 10⁹ a 10¹¹ GeV con vevs de 0,15 a 0,2 (*heuristic*), nunca 10³.
+3. **Una simetría R geométrica con W → −W.** Las etiquetas no la dan; tendría que venir de un giro del toro derecho. Ninguno de los 27 espectros mirados es invariante bajo uno así (R7367, condición necesaria y sin control positivo).
+
+**Hasta dónde llega la primera salida** (*numerical*, covector exacto, D = 0 de Cartan). 51: 63 vevs, todos los pares y rangos (2, 3, 3); o (3, 3, 3) con dos tripletes débiles sin masa (R7113). 551D40AD725A: todos los pares y (2, 2, 3) (R7114). Es una búsqueda; que no haya conjunto completo queda abierto. La protección de 2AD64AE1B09D también es de este tipo: su simetría R solo prohíbe tres de los siete términos (R7365).
+
+**Corregido antes de integrar.** El «orden 10» de 551D40AD725A usaba otro doblete como ligero; con el H_u del top da 7. La frase «ni una simetría R» vale para A₂³, no en general. La identidad entre pares d y Higgs del 2790 (R6781) no vale para todo emparejamiento en general.
+
+Informes: [`local-mu-nogo.md`](../agents/opus-5.5-high/reports/local-mu-nogo.md) y [`local-mu-nogo-check.md`](../agents/opus-5.5-high/reports/local-mu-nogo-check.md).
+
+## 159. R7120 a R7125 y R6900 a R6909: 0:2:1 junta las tres cosas una vez
+
+* Los espectros y D = 0 se confirman con un segundo motor. SU(2)_R tiene nivel 1 en 847A0ABC2637 y 2 en 0:2:1 (R7120, R7121).
+* **«Una sola masa elegida» era falso (corrige R6858).** 0:2:1 pide dos cantidades: v_R ≈ 3·10¹² GeV y vevs de 0,3 o más (R6901, R7123). D = 0 solo permite un tamaño común de 0,09, y ahí las fuerzas fallan por 1,2. El 39 % y el 27 % de mil contenidos inventados encajan igual (R7124).
+* **847A0ABC2637 a 2·10⁶ GeV cae:** su SU(2)_R se hace fuerte cerca de 10⁹ GeV (R7122). Sus conjuntos publicados tienen desintegración del protón en dimensión 4 y ningún leptón cargado con masa (R6906). Sí tiene paridades de materia (R6907), sin conjunto completo hallado.
+* **La combinación existe (R6904).** En 0:2:1, con cuatro vevs por término, un conjunto D plano tiene el H_u del top protegido a todo orden, up, down y leptones de rango 3 y todos los pares con masa. Uno de los pares d pesa solo por v_R.
+* **El precio (R6905):** el d ligero es entonces un singlete de SU(2)_R que se une a u d y a Q L con orden uno. El protón se desintegra en dimensión 4. Además las fuerzas fallan por 0,6 y F = 0 no se cumple (R6908).
+* Sin ese par a v_R es imposible con tres vevs por término (R6909, árbol agotado); con cuatro, abierto.
+
+Informes: [`local-lr-check.md`](../agents/opus-5.5-high/reports/local-lr-check.md) y [`local-light-vector.md`](../agents/opus-5.5-high/reports/local-light-vector.md).
+
+## 160. R7190 a R7196: el contenido 37 deja de ser candidato
+
+* El conjunto de 39 vevs se sostiene con otro motor y otras reglas (R7190, R7191).
+* **Los neutrinos no pueden pesar (R7192, *symbolic*).** Con esa Z₃ hay 39 singletes de carga 1 y 33 de carga 2. Una masa junta carga 1 con carga 2. Hay 39 + 3 = 42 estados (los tres neutrinos cuentan con los de carga 1) para 33 parejas: N neto = 33 − 39 = −6, y hace falta +3. Quedan 42 − 33 = nueve fermiones neutros sin masa a todo orden, los tres neutrinos entre ellos. Es contar cargas; no depende de coeficientes ni de F.
+* La única clase con N neto +3 deja sin masa un par u, uno d y uno de dobletes hasta ocho vevs (R7193).
+* F = 0 hasta grado 6 y masas a seis vevs se excluyen (R7194). Coincide con R6977, que cuenta los vevs aparte del campo de la ecuación: imposible con cinco (grado 6), posible con seis (grado 7).
+* Seis vacíos andados dejan siempre un par d y uno de dobletes sin masa, y no aguantan un grado más (R7195). Las fuerzas fallan por unos 9 (R7196).
+
+Informe: [`local-a2cubed-37.md`](../agents/opus-5.5-high/reports/local-a2cubed-37.md). **Regla:** en un modelo con B + L − 2Y, contar primero N neto.
+
+## 161. R7210 a R7216: B8CDD4279DA2 cerrado
+
+* Con F = D = 0 resuelto hasta grado 8 y el Higgs como mezcla, que era lo que R6994 dejaba abierto, hay dos familias de vacíos: en una quedan sin masa un par Q y un d; en la otra, 316 vacíos, un par L (R7210, R7211). *Un código; no hallado no es imposible.*
+* Neutrinos de Dirac entre 170 eV y 49 GeV (R7212). Fuerzas a dos lazos: fallo de 0,9 a 3,1 (R7213).
+* R7307 (exacto): masas y Yukawas hasta siete vevs con la condición de F son imposibles con seis pares de Higgs de una componente, pero caben con mezclas.
+* **Aviso de método (R7215, R7228).** Un vacío aceptado con V < 10⁻²⁰ da masas falsas de tamaño √V. Se exige ahora V < 10⁻³⁰. Tres vacíos de R7211 se quedan en 10⁻²⁷ a 10⁻²⁶, y el de 551D40AD725A (R6896) se comprobó con 3·10⁻²²: están por encima de la norma nueva.
+* Los vectores ocultos rotos con carga Z₃ se comen tantos N como N̄; hay que quitarlos antes de leer neutrinos (R7216, *symbolic*).
+
+Informe: [`a2cubed-b8-walk.md`](../agents/opus-5.5-high/reports/a2cubed-b8-walk.md).
+
+## 162. R7160 a R7166 y R7300 a R7308: el trío con trialidad bariónica
+
+| | C14C91A0588D | 36ABA3070535 | 9096D4D703C8 |
+|---|---|---|---|
+| ¿todo a la vez, con el H_u del top? | imposible hasta orden 10 (R7300, exacto) | falta un par L hasta ocho vevs (R7162) | imposible hasta orden 8; a 10, en una clase de cuatro (R7301, R7302) |
+| fallo a dos lazos, tres cantidades elegidas, m_S = 1 TeV | 3,7 | 3,7 | 2,2 |
+| cantidades que harían falta | 5 | 5 | 4 |
+
+* Los imposibles valen para cualquier mezcla de Higgs y no usan D = 0.
+* **Dos conjuntos de 33 campos en 9096D4D703C8** cumplen las condiciones necesarias, pero dan números malos: tau 5·10⁻⁷ y 10⁻⁸, tripletes a 8·10⁻⁹ y 7·10⁻¹⁰, fuerzas a 3,4 y 3,8 (R7305, R7306). Con W cortada en grado 7 siempre queda una ecuación F con un solo término (R7304). μ aparece con diez vevs como mucho (R7303).
+* Ningún grupo oculto puede condensar (R7160). Los umbrales mueven 0,2 como mucho (R7161). QLd y LLe están permitidos sin vevs (R7166).
+* Los órdenes son los menores posibles. Un vacío con pares más ligeros no está excluido: en C14C91A0588D bastaría Q a orden 8 a 10 y un d a 12 a 14 (R7164).
+
+Informes: [`local-alist-hidden.md`](../agents/opus-5.5-high/reports/local-alist-hidden.md) y [`local-triality-bounds.md`](../agents/opus-5.5-high/reports/local-triality-bounds.md).
+
+## 163. R7220 a R7228: los ocho contenidos nuevos de la lista de 17
+
+* **Techo hasta ocho vevs:** pasan C14C91A0588D (solo con B + L − 2Y), 7F5B675CA9CA y FC476E787E1E, este con siete u ocho vevs (R7220). Los otros cinco dejan algo sin masa (R7221).
+* **C14C91A0588D** tiene vacíos con F = D = 0 a grado 7 y todos los pares con masa (R7222). Fallan las fuerzas por 6,3 a 9,1 y dan neutrinos de 10⁵ a 10⁷ eV (R7223). Al poner el grado 8 se mueven tanto como miden y pierden pares, 10 de 10 (R7224). Con su otra simetría, la trialidad, R7300 lo cierra hasta orden 10. Apartado por las dos razones; con B + L − 2Y no hay imposibilidad demostrada.
+* **7F5B675CA9CA:** ningún punto con F = D = 0 (R7225, búsqueda). En reserva. **FC476E787E1E:** no se ha andado. Abierto.
+* **Dos desacuerdos abiertos.** (a) En la clase de 48 campos de C14C91A0588D este techo da masa a un par L que `alist-hidden` echa en falta. El techo no impone las relaciones no abelianas ocultas; lo probable es que tenga razón `alist-hidden`, sin calcular. (b) `alist-hidden` rechaza D = 0 en clases de 38 y 40 campos que aquí tienen punto racional exacto (R7227); los puntos están guardados para sustituir y nadie lo ha hecho.
+* La parte del programa que trata la trialidad no se ha ejecutado en ningún caso real. Un solo código.
+
+Informe: [`a2cubed-alist-walk.md`](../agents/opus-5.5-high/reports/a2cubed-alist-walk.md).
+
+## 164. R7340 a R7344: contenidos 47 y 27
+
+* **47: ningún conjunto hasta orden 8** en sus 24 caracteres (R7340, enteros exactos). El segundo par Q pesa por primera vez a orden 9. Con Q hasta 10 y la condición de F tampoco (R7341). En reserva.
+* **27: un conjunto pasa el criterio escrito** (R7343): 33 vevs, D = 0 completo, todos los pares, rango 3, H_u del top y μ ausente hasta orden 8.
+* **Pero no puede dar F = 0 (R7344).** La condición fijada antes, «ninguna ecuación con un solo término», era demasiado débil. **La fuerte se añadió después de ver el conjunto**: si todos los términos encendidos de W pesan 1 con unos mismos pesos racionales, dW = 0 obliga a W = 0, y las dos cosas a la vez son imposibles con coeficientes genéricos (Bertini). En ningún conjunto del 27 salen juntas hasta grado 8. Queda abierto F = 0 con W ≠ 0 en otros conjuntos.
+* Los conjuntos de 26 y 30 vevs ya publicados fallan hasta la condición débil (R7342).
+* Un solo código. Las fuerzas piden ε ≈ 0,5 y μ pediría 0,02 (*heuristic*).
+
+Informe: [`local-triality-old.md`](../agents/opus-5.5-high/reports/local-triality-old.md).
+
+## 165. R7020 a R7025: el contenido 28 pierde la protección completa
+
+* Con H_u del top protegido **por cargas** a todo orden no caben a la vez up y down de rango 3 y los nueve pares d (R7020; 30 programas, coma flotante, sin certificado exacto). Con seis vevs por término basta pedir una de las dos últimas (R7021). `parity_light_higgs_31` deja para siempre sin masa un quark up y uno down (R7022).
+* **No cubre los huecos** (R7363) ni un H_u mezcla, que queda abierto: 126 bloques recorridos y siempre falta una cosa (R7023).
+* μ sí puede retrasarse a ocho vevs con todo lo demás a cinco (R7024), pero esos conjuntos no cumplen F = 0. En el vacío ya resuelto a grado 6, μ ≈ 1,6·10¹⁰ GeV.
+* La regla de profundidades necesita aquí −6 p_S (R7025).
+
+Informe: [`a2cubed-28-cone.md`](../agents/opus-5.5-high/reports/a2cubed-28-cone.md).
+
+## 166. R7140 a R7144: tampoco hay hexalidad en la lista ancha
+
+Ninguno de los 91 contenidos ni de los 25 de `wide-2` la tiene (R7140, R7144; completo en orden 6). En C14C91A0588D, 2AD64AE1B09D y CAE4CEBD2AE1 existe en las cargas y los campos neutros dejan otro U(1) (R7141); en el primero, el número bariónico, y faltaría un neutro de carga ±3 (R7142). En B8CDD4279DA2 ningún H_u tendría la carga del top (R7143). Informe: [`local-wide-hexality.md`](../agents/opus-5.5-high/reports/local-wide-hexality.md).
+
+## 167. Estado de la clase y correcciones de esta tanda
+
+**Vacíos buenos: ninguno.** Lista de los 17:
+
+| contenidos | estado |
+|---|---|
+| 27 | vivo, debilitado (sección 164) |
+| 55, FC476E787E1E | abiertos |
+| 47, 7F5B675CA9CA, 847A0ABC2637 | en reserva |
+| 37, 40, 51, B8CDD4279DA2, C14C91A0588D, 9096D4D703C8, 36ABA3070535, EE9FA312E5A0, C4FEBEC13A70, 1D979620E344 | apartados |
+| 65 | descartado |
+
+Fuera de esa lista, el 28 y 0:2:1 siguen abiertos y debilitados.
+
+**Correcciones.**
+* **Sección 157, el choque.** «En ningún contenido se han visto juntos» sigue valiendo **con F = D = 0**. Sin F = 0, 0:2:1 los tiene juntos (R6904), con el protón inestable.
+* **Sección 157, las fuerzas.** Desacuerdo resuelto: con el mismo suelo para d y u los dos programas coinciden (con 10¹⁶ GeV, 2,51; 2,06; 0,58 y 2,30; con 2,5 TeV, 0,00 en los cuatro). 7F5B675CA9CA, 1D979620E344, EE9FA312E5A0 y FC476E787E1E siguen en (a), y necesitan pares de color ligeros mientras el vacío conserve la Z₃. Los datos están en el issue #857 y en `local-wide2-filters`, sin integrar. Lo que aparta a EE9FA312E5A0 y 1D979620E344 es otra prueba, la del techo (R7221).
+* **Sección 149.** El 61 de la fila (b) sigue siendo provisional hasta que acabe `local-other-torsions`.
+* **R6976 y sección 154:** el 37 ya no es candidato. **R6858:** título corregido. **R6953 y R6844:** fallan la condición de F.
+* `lr_check_engine.py` ya está integrado; `wide2.json` no. `local-wide-2` ha dado 39 modelos más del caso 13, sin segundo motor ni filtros: aquí no se usan.
+
+**En marcha, sin conclusiones aquí:** `local-zero-scan`, `local-plane-exchange`, `local-tuned-higgs`, `a2cubed-28-tuned`, `lr-protected`, `higher-couplings`, `local-other-torsions`, `local-parity-ceiling`, `local-wide2-filters`, `local-light-pairs`, `local-lean-fine`, `local-det192-filters`, `local-scoreboard`, `local-wide-20` y `local-wide2b`.
 
 ## Qué no dice esta nota
 
@@ -3154,4 +3287,4 @@ El motor `lr_check_engine.py` y `wide2.json` están en ramas sin integrar. Infor
 
 ## Siguiente paso
 
-(Contenido 37, sección 154) F = 0 término a término en el conjunto de 39 vevs con B + L − 2Y y, si sale, andar por F = D = 0 hasta grado 7 mirando μ, los pares y las fuerzas. (B8CDD4279DA2, sección 153) El mismo programa con el Higgs ligero como mezcla de varios dobletes hasta orden 7: es lo que R6994 deja abierto. (Lista (a), sección 149) C14C91A0588D, 9096D4D703C8 y C4FEBEC13A70: primero el techo, después el paseo. (Contenidos 47 y 27, sección 144) En la trialidad bariónica plana con cero N: masas de Majorana con términos reales y órdenes de QLd, LLe y LH_u. (Contenido 28, sección 145) Protón y familias en el vacío de grado 7 de R7007, con `score(d)`. (Rango 18, sección 147) Pasar los aciertos 18 de E4B 576/108/72 y 3 de E4A 6912/90/6 por `rank12_check_spectrum.py`. (Contenido 28, sección 150) Andar solo por conjuntos cuya W sea cero a todo orden, o que resuelvan un W no nulo, y medir cuánto se mueven al subir un grado. Rama `a2cubed-28-cone`. (Z₃ × Z₆ con δ) Filtros 4 a 7 del espectro de 47 pares y la red 15 entera. (A6 (1, 2)) Terminar el caso H₅ con W = 0 (`z3xz6_tops.py`); si no sale, paridades de orden 4 y 6. (Det 192, en reserva) En 28:684, el caso del H_u mezcla con masas de seis vevs o menos (`det192_28_684_mu.py`). (Paridad) Buscar tres familias con N = 1 solo donde k_P es impar y k = 0 (sección 103). (Hermanos) `tuned(s)` de `e6_siblings_top.py` sobre los 64 toros de (3, 6), con top de una familia y un Higgs ligero; si no sale en todos, se cierra. (S5c) Aparcado: solo se reabre con otro toro en el que δ, con el factor de R6202, baje de 0,5 con y_t ≥ 0,3. (2532) Repetir con puntos simétricos los nodos con τ₂ > 1,5 de R6124. (P2) El cuártico de cuerda entre un escalar neutro de θ² y uno de cada extremo, en P2: ¿sale +q·q con uno y −q·q con el otro (sección 85)? Si sale, buscar valles sin hipermultipletes ligeros. (000000) Las masas exactas de θ³ (sección 77) en P2 = (0,165; 4,6,0), en un punto racional cercano a su valle: ¿siguen positivos todos los escalares con carga? (0000) En V18 (sección 83): el condensado del SU(3) oculto con |z| = 0,35–0,60. ¿Caen m₃/₂ y la masa del tercer par D–dᶜ cerca de 10¹¹ GeV? Después, las tres fuerzas a dos lazos con esas masas. (000b) El contacto |χ|²|A|² del 2532 (sección 72), con dos campos de θ²h; después, la masa de los eᶜ con un A neutro y su par (227, 248) encendidos. (00) Vacío I de S con un N encendido (sección 68): qué campo fuera de las condiciones D abre L L_H eᶜ sin abrir uᶜdᶜdᶜ; después, el signo de la masa blanda de N. (1) Las masas a un lazo de los escalares de los extremos del 610 (sección 64): Higgs, squarks y tripletes (3,1), y las direcciones planas del punto fraccionario con n = 0. Después, el término cuártico que mezcla los dos lados del 610, para el conjunto de 3 vevs de la sección 61. (1b) El modelo 2532: la parte sin polo de la masa a un lazo de los tres escalares de θ³h con T = −24 y del que tiene W = 6 (sección 62), con la función a dos puntos de los campos de torsión Z₂ en el toro. Decide si W se rompe. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.
+(Contenido 27, sección 164) Decidir F = 0 con W ≠ 0 hasta grado 8 en las clases 2 y 6, usando desde el principio el filtro «ningún término de W encendido, o sin pesos comunes» de `triality_old_weights.py`; solo después, resolver con V < 10⁻³⁰. (Higgs ligero, sección 158) El mismo filtro a los conjuntos con cero holomorfo de `local-zero-scan`, cuando otro código los haya comprobado; y buscar códigos izquierdos simétricos al cambiar los planos 1 y 2, que darían W → −W (`local-plane-exchange`). (FC476E787E1E, sección 163) Programa con F = 0 término a término en la clase que pasa el techo, antes de andar. (C14C91A0588D) Sustituir los puntos de `a2cubed_alist_flatcheck.json` en la prueba de `alist_symmetry.py`. (0:2:1, sección 159) Agotar el árbol de cuatro vevs sin pares d a v_R. (Contenido 28, sección 145) Protón y familias en el vacío de grado 7 de R7007, con `score(d)`. (Rango 18, sección 147) Pasar los aciertos 18 de E4B 576/108/72 y 3 de E4A 6912/90/6 por `rank12_check_spectrum.py`. (Contenido 28, sección 150) Andar solo por conjuntos cuya W sea cero a todo orden, o que resuelvan un W no nulo, y medir cuánto se mueven al subir un grado. Ver la sección 165. (Z₃ × Z₆ con δ) Filtros 4 a 7 del espectro de 47 pares y la red 15 entera. (A6 (1, 2)) Terminar el caso H₅ con W = 0 (`z3xz6_tops.py`); si no sale, paridades de orden 4 y 6. (Det 192, en reserva) En 28:684, el caso del H_u mezcla con masas de seis vevs o menos (`det192_28_684_mu.py`). (Paridad) Buscar tres familias con N = 1 solo donde k_P es impar y k = 0 (sección 103). (Hermanos) `tuned(s)` de `e6_siblings_top.py` sobre los 64 toros de (3, 6), con top de una familia y un Higgs ligero; si no sale en todos, se cierra. (S5c) Aparcado: solo se reabre con otro toro en el que δ, con el factor de R6202, baje de 0,5 con y_t ≥ 0,3. (2532) Repetir con puntos simétricos los nodos con τ₂ > 1,5 de R6124. (P2) El cuártico de cuerda entre un escalar neutro de θ² y uno de cada extremo, en P2: ¿sale +q·q con uno y −q·q con el otro (sección 85)? Si sale, buscar valles sin hipermultipletes ligeros. (000000) Las masas exactas de θ³ (sección 77) en P2 = (0,165; 4,6,0), en un punto racional cercano a su valle: ¿siguen positivos todos los escalares con carga? (0000) En V18 (sección 83): el condensado del SU(3) oculto con |z| = 0,35–0,60. ¿Caen m₃/₂ y la masa del tercer par D–dᶜ cerca de 10¹¹ GeV? Después, las tres fuerzas a dos lazos con esas masas. (000b) El contacto |χ|²|A|² del 2532 (sección 72), con dos campos de θ²h; después, la masa de los eᶜ con un A neutro y su par (227, 248) encendidos. (00) Vacío I de S con un N encendido (sección 68): qué campo fuera de las condiciones D abre L L_H eᶜ sin abrir uᶜdᶜdᶜ; después, el signo de la masa blanda de N. (1) Las masas a un lazo de los escalares de los extremos del 610 (sección 64): Higgs, squarks y tripletes (3,1), y las direcciones planas del punto fraccionario con n = 0. Después, el término cuártico que mezcla los dos lados del 610, para el conjunto de 3 vevs de la sección 61. (1b) El modelo 2532: la parte sin polo de la masa a un lazo de los tres escalares de θ³h con T = −24 y del que tiene W = 6 (sección 62), con la función a dos puntos de los campos de torsión Z₂ en el toro. Decide si W se rompe. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.

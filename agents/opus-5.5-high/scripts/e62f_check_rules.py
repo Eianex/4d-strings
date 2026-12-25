@@ -347,6 +347,21 @@ class Model:
             out[z] = tot
         return out
 
+    def symmetric(self, mono, rng, cache):
+        """The same coefficients with W -> -W imposed: c(t) = (c(t) - conj(phase of S on t) c(S t)) / 2. Needs self.im, self.sp."""
+        mono = [tuple(int(i) for i in t) for t in mono]
+        im = [tuple(int(self.im[i]) for i in t) for t in mono]
+        c = self.coefficients([x for y in zip(mono, im, strict=True) for x in y], rng, cache)
+        ph = np.array([np.exp(-2j * np.pi * float(sum(self.sp[self.mult[i]] for i in t))) for t in mono])
+        return (c[::2] - ph * c[1::2]) / 2
+
+    def load_sign(self, path="/tmp/e62f-check/phases.npz"):
+        from fractions import Fraction as Fr
+
+        z = np.load(path)
+        self.im = z["image"]
+        self.sp = [Fr(int(a), int(b)) for a, b in z["phase"]]
+
 
 if __name__ == "__main__":
     from collections import Counter

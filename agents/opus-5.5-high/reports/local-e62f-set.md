@@ -139,8 +139,11 @@ Carácter 18 (58 campos). Todo lo del criterio anterior sigue igual, con estos c
 - «Hay conjunto»: además F = D = 0 con V < 1e-50 y los pares sin masa contados con esa precisión.
 - «Sin decidir»: lo demás, con nudos y tiempo.
 
-**Una condición suficiente, no necesaria.** Un A no vacío y sin peso común también podría dar F = 0. Un NO de este árbol no cubre ese caso.
+**Enmienda, antes del cálculo largo** (solo había dos pruebas de tiempo, de 150 y 300 s, sin terminar). «Ningún término de W encendido» es suficiente, no necesario: varios monomios encendidos pueden formar un invariante del grupo oculto que se anule con sus derivadas. En otro contenido (B565D9970A05) hay puntos así hasta grado 8. Un A sin peso común también podría dar F = 0. Por tanto:
+- un árbol vacío con la letra Z cierra solo los conjuntos con **todos** los monomios apagados, y se dirá así;
+- se escribe el invariante oculto al que pertenece el término de grado 9 del conjunto anterior y se mira si puede anularse, con sus derivadas, sobre ese conjunto;
+- usar invariantes en vez de monomios en el árbol, solo si es barato.
 
 **|x|.** El menor máximo de |x| se da con el esfuerzo de búsqueda; no es una prueba de mínimo. «Pequeño» sería ≤ 0,3.
 
-**Protón.** Con el conjunto que sobreviva o, si no hay, con el de grado 8 (dicho como tal). Prohibido «por fases» quiere decir: la suma de fases Z₃ no es cero módulo 3, con W neutro. Se miran las dimensiones 4 (QdL, LLe, udd), QQQL, uude y el intercambio de cada triplete de color, empezando por el par d ligero. Se prueba para todos los campos de cada tipo que puedan formar parte de un estado ligero. Si las fases no lo prohíben, se da el orden mínimo en vevs.
+**Protón.** Solo con un conjunto nuevo que sobreviva a todo orden; el punto de grado 8 lo revisa otra sesión. Prohibido «por fases» quiere decir: la suma de fases Z₃ no es cero módulo 3, con W neutro. Se miran las dimensiones 4 (QdL, LLe, udd), QQQL, uude y el intercambio de cada triplete de color, empezando por el par d ligero. Se prueba para todos los campos de cada tipo que puedan formar parte de un estado ligero. Si las fases no lo prohíben, se da el orden mínimo en vevs.

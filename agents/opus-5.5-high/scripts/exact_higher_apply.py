@@ -86,25 +86,66 @@ def table(path, fields, out, report, *files):
     print(json.dumps(res, indent=1), flush=True)
 
 
+def constrained(m, known, was):
+    """Coefficients on the rows of m.x: in every block of hidden invariants the invariant vector that fits the computed entries (least squares); the directions of the
+    block that the computed entries do not see keep the old random values. Returns (coefficients, statistics by degree).
+    The misfit of the computed entries is their own gauge identity; an entry not computed whose block is fully seen is fixed by the hidden symmetry."""
+    val, stat = {}, {}
+    for x, blocks, _ in m.part:
+        rows = [tuple(r) for r in x.tolist()]
+        deg = sum(rows[0])
+        st = stat.setdefault(deg, {"blocks with computed entries": 0, "largest misfit of the computed entries": 0.0, "largest computed entry outside every invariant": 0.0,
+                                    "entries fixed by the hidden symmetry": 0, "entries still random": 0, "computed entries": 0})
+        b, inside = np.zeros(len(rows), complex), np.zeros(len(rows), bool)
+        for k, sb in blocks:
+            idx = np.arange(len(rows))[k]
+            inside[idx] = True
+            y_old = sb @ np.array([was.get(rows[i], 0) for i in idx])
+            kn = [j for j, i in enumerate(idx) if deg > 4 and rows[i] in known]
+            if not kn:
+                b[idx] = sb.T @ y_old
+                st["entries still random"] += len(idx) if deg > 4 else 0
+                continue
+            A = sb[:, kn].T
+            aK = np.array([known[rows[idx[j]]] for j in kn])
+            u, sv, vh = np.linalg.svd(A, full_matrices=True)
+            rk = int((sv > 1e-9).sum())
+            y = vh[:rk].conj().T @ ((u[:, :rk].conj().T @ aK) / sv[:rk])
+            null = vh[rk:].conj().T
+            st["blocks with computed entries"] += 1
+            st["largest misfit of the computed entries"] = max(st["largest misfit of the computed entries"], float(np.abs(A @ y - aK).max()))
+            st["computed entries"] += len(kn)
+            st["entries fixed by the hidden symmetry" if rk == len(sb) else "entries still random"] += len(idx) - len(kn)
+            b[idx] = sb.T @ (y + null @ (null.conj().T @ y_old))
+        if deg > 4:
+            out = [abs(known[r]) for r, i in zip(rows, inside, strict=True) if not i and r in known]
+            st["largest computed entry outside every invariant"] = max([st["largest computed entry outside every invariant"], *out])
+        for r, z in zip(rows, b, strict=True):
+            val[r] = z
+    return np.array([c if sum(r) <= 4 else val[tuple(r)] for r, c in zip(m.x.tolist(), m.c, strict=True)]), stat
+
+
 def carry(old, new, points, tag, out, high):
     import b565_degree9_three as th
     import b565_descent as bd
 
     r = next(x for x in map(json.loads, open(points, encoding="utf8")) if x.get("solved") and x["tag"] == tag)
     v = np.array([complex(*z) for z in r["v"]])
-    d0, m0, _ = bd.setup(old, high)
+    d0, m0, p0 = bd.setup(old, high)
+    before = [bd.measure(d0, p0, v, bd.K, s)[0]["scores"] for s in range(100, 106)]     # six draws of the masses on the old table
     was = {tuple(x): c for x, c in zip(np.asarray(m0.x).tolist(), m0.c, strict=True)}
     d, m, p = bd.setup(new, high)
     x = np.asarray(m.x).tolist()
     c0 = bd.projected(m, lambda t: was.get(t, 0))
     target = {t: m.ex[t] if t in m.ex else was.get(t, 0) for t in map(tuple, x)}
-    c1 = bd.projected(m, lambda t: target[t])
+    c1, stat = constrained(m, m.ex, was)
+    print("hidden invariants and computed entries, by degree:", json.dumps({k: v for k, v in stat.items() if 4 < k < 7}), flush=True)
     new_rows = [i for i, t in enumerate(map(tuple, x)) if t in m.ex and sum(t) > 4]
     moved = max((abs(c1[i] - target[tuple(x[i])]) for i in new_rows), default=0.0)
     five = [i for i in new_rows if sum(x[i]) == 5]
     moved5 = max((abs(c1[i] - target[tuple(x[i])]) for i in five), default=0.0)
     change = max((abs(c1[i] - c0[i]) for i in new_rows), default=0.0)
-    print("draw", high, "monomials", len(x), "by degree", np.bincount(np.asarray(m.x).sum(1))[3:].tolist(), "| computed coefficients of degree 5 and 6:", len(new_rows), "| moved by the projection on the hidden invariants: degree 5", float(moved5), "all", float(moved),
+    print("draw", high, "monomials", len(x), "by degree", np.bincount(np.asarray(m.x).sum(1))[3:].tolist(), "| computed coefficients of degree 5 and 6:", len(new_rows), "| difference between the invariant fit and the computed values: degree 5", float(moved5), "all", float(moved),
           "| largest change from the random value", float(change), flush=True)
     log = lambda s: print(s, flush=True)  # noqa: E731
     th.STORE.clear()
@@ -112,8 +153,8 @@ def carry(old, new, points, tag, out, high):
         y, e, off = bd.follow(m, v, c0, c1, log)
         bd.put(m, c1)
         tag2 = f"{tag} | with the computed coefficients of degree 5 and 6"
-        extra = {"draw": int(high), "from": tag, "computed coefficients": len(new_rows), "moved by the projection, degree 5": float(moved5), "moved by the projection, all": float(moved), "switched off": [str(d["keys"][i]) for i in off],
-                 "moved, largest change of log10 |v|": float(np.abs(np.log10(np.abs(y[(y != 0) & (v != 0)]) / np.abs(v[(y != 0) & (v != 0)]))).max()), "numbers before": r.get("numbers")}
+        extra = {"draw": int(high), "from": tag, "computed coefficients": len(new_rows), "moved by the projection, degree 5": float(moved5), "moved by the projection, all": float(moved), "hidden invariants and computed entries, by degree": {str(k): v for k, v in stat.items() if 4 < k < 7}, "switched off": [str(d["keys"][i]) for i in off],
+                 "moved, largest change of log10 |v|": float(np.abs(np.log10(np.abs(y[(y != 0) & (v != 0)]) / np.abs(v[(y != 0) & (v != 0)]))).max()), "numbers before": r.get("numbers"), "scores before, six draws of the masses (names in b565_descent.SCORES)": before}
         if e < 1e-8 and np.abs(y).max() < 0.7:
             bd.certify(d, m, p, y, tag2, h, extra)
         else:

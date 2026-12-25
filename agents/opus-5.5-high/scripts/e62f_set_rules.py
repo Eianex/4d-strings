@@ -516,7 +516,7 @@ def build(path, char, out, kmass=8, kyuk=8, deg=8, amp=None, rule=None):
             if (c.phase[x] + c.phase[y]) % mod == 0:
                 todo[x, y] = kmass
     top = [f for f in itertools.product(st.get("Q", []), st.get("u", []), st.get("H", [])) if [c.phase[i] for i in f] == [ph["Q"], ph["u"], ph["Hu"]]]
-    if not any(len(c.terms(f, 0)) for f in top):  # no cubic top with the light phases: nothing else is computed
+    if not any(len(c.terms(f, 0)) for f in top) and os.environ.get("ALLORDERS_NOTOP") != "1":  # no cubic top with the light phases: nothing else is computed (ALLORDERS_NOTOP=1: go on, task wide2-chosen)
         print("char", char, "fields", len(c.v), "no cubic top with the light phases", flush=True)
         with open(out, "wb") as h:
             pickle.dump({"orders": [kmass, kyuk, deg], "char": char, "v": np.array(c.v), "st": st, "W": [], "no cubic top": True}, h)

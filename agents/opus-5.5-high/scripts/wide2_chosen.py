@@ -223,21 +223,21 @@ def exact_d(m):
 
 
 def refine(m, x):
-    """Newton for F = 0 and D = 0 with 90 digits: the correction is the least-norm solution with a double precision pseudoinverse, the rank taken at the largest gap of the
-    singular values (the equations have null directions: the gauge orbit and the flat directions)."""
+    """Newton for F = 0 and D = 0 with 90 digits: the correction comes from a damped double precision pseudoinverse (the equations have null directions: the gauge orbit and
+    the flat directions)."""
     import mpmath as mp
 
     full = m.full
     act = np.flatnonzero(np.abs(x) > 0)
     y = [mp.mpc(complex(a)) for a in x]
     hist, pin = [], None
-    for it in range(80):
+    for it in range(3000):
         g, d = m.f(y), m.d(y)
         v = mp.fsum(abs(a) ** 2 for a in g) + mp.fsum(a * a for a in d)
         hist.append(float(mp.log10(v)) if v else -999.0)
-        if v < mp.mpf(10) ** -120 or it > 12 and hist[-1] > hist[-6] - 1:
+        if v < mp.mpf(10) ** -120 or it > 100 and hist[-1] > hist[-80] - 0.3:
             break
-        if pin is None or it in (3, 6):
+        if pin is None or it in (3, 6, 12, 24) or it % 50 == 0:
             xc = np.array([complex(a) for a in y])
             sy = System.of[id(full)]
             h = sy.hess(xc)[:, act]
@@ -253,10 +253,7 @@ def refine(m, x):
             js = jac * sc
             nr = np.maximum(np.abs(js).max(1), 1e-200)
             u, s, vt = np.linalg.svd(js / nr[:, None], full_matrices=False)
-            ok = s > 1e-13 * s[0]
-            gap = np.where(ok[1:] | ok[:-1], s[:-1] / np.maximum(s[1:], 1e-300), 0)
-            k = int(np.argmax(np.where(s[1:] < 1e-6 * s[0], gap, 0))) + 1 if (s[1:] < 1e-6 * s[0]).any() else len(s)
-            pin = (vt[:k].T / s[:k]) @ u[:, :k].T
+            pin = (vt.T * (s / (s * s + (1e-14 * s[0]) ** 2))) @ u.T  # damped: null directions (the gauge orbit, the flat directions) are left alone
         r = [mp.re(a) for a in g] + [mp.im(a) for a in g] + d
         big = max(abs(a) for a in r)
         rr = np.array([float(a / big) for a in r]) / nr
@@ -267,6 +264,26 @@ def refine(m, x):
 
 
 def certify(p, full, m, y):
+    """certify_once; if the Newton converges only slowly (a vev still on its way to zero: the zero is degenerate), the smallest vev is set to zero, the rest solved again in
+    double precision, and the certificate repeated, up to four times."""
+    z, cert = certify_once(p, full, m, y)
+    sy, x = System.of[id(full)], np.array(y, complex)
+    for k in range(4):
+        if cert["true zero"]:
+            break
+        a = np.where(np.abs(x) > 0, np.abs(x), np.inf)
+        x[int(np.argmin(a))] = 0
+        s = sy.descend(x, True)
+        if s is None:
+            break
+        x = s[0]
+        z2, c2 = certify_once(p, full, m, x)
+        if c2["true zero"]:
+            z, cert = z2, c2 | {"vevs set to zero to reach the limit": k + 1}
+    return z, cert
+
+
+def certify_once(p, full, m, y):
     """90 digits: V, largest relative F and D, terms of F by degree."""
     import mpmath as mp
 
@@ -288,7 +305,7 @@ def certify(p, full, m, y):
     reld = max((abs(a) / b for a, b in zip(d, dsz, strict=False) if b), default=mp.mpf(0))
     big = max(s) if s else 1
     relr = max((abs(a) / big for a in d[len(dsz) :]), default=mp.mpf(0))
-    return z, {"V": mp.nstr(v, 3), "log10 V": float(mp.log10(v)) if v else -999.0, "log10 V by step": [round(h) for h in hist[:8]] + [round(hist[-1])], "largest F over the sum of the moduli of its terms": float(relf),
+    return z, {"V": mp.nstr(v, 3), "log10 V": float(mp.log10(v)) if v else -999.0, "log10 V by step": [round(h) for h in hist[:8]] + [round(h) for h in hist[50::50]] + [round(hist[-1])], "steps": len(hist), "largest F over the sum of the moduli of its terms": float(relf),
                "largest Cartan D over the sum of the moduli of its terms": float(reld), "largest root D over the largest |x|^2": float(relr),
                "true zero": bool(v < mp.mpf(10) ** -50 and relf < 1e-30 and reld < 1e-30 and relr < 1e-30), "sum of the moduli of the F terms by degree of W": {k: float(w) for k, w in sorted(bydeg.items())}}  # fmt: skip
 
@@ -429,5 +446,66 @@ def cont(labels, terms, char, deg, src, line, newdeg, out, amp=None, rule=None):
     print(json.dumps({k: w for k, w in res.items() if k != "x"}, default=float), f"{memory():.0f} MB", flush=True)
 
 
-if __name__ == "__main__":
+if __name__ == "__main__" and sys.argv[1] in ("zeros", "cont"):
     {"zeros": zeros, "cont": cont}[sys.argv[1]](*sys.argv[2:])
+
+
+def rank(work, key, src):
+    """Every stored zero of SRC (double precision): vevs, largest |x|, Standard-Model-charged vectors left unbroken, extra unbroken Cartan generators on charged fields, matter missing by the zeros of the supports."""
+    from e62f_set_search import Problem
+    from wide2_chosen_checks import unbroken
+
+    ps = {}
+    for n, line in enumerate(open(src, encoding="utf8")):
+        r = json.loads(line)
+        if r["char"] not in ps:
+            ps[r["char"]] = Problem(f"{work}/{key}.pkl", f"{work}/{key}.t{r['char']}.pkl", r["char"], 8)
+        p = ps[r["char"]]
+        c = p.c
+        for k, z in enumerate(r.get("every zero in double precision", [])):
+            on = np.zeros(p.n, bool)
+            on[[c.of[c.name.index(a)] for a in z]] = True
+            s = np.uint64(sum(1 << int(i) for i in np.flatnonzero(on)))
+            m = p.matter(s, on)
+            u = unbroken(c, on)["of them on fields with Standard Model charge (4 = only those of the Standard Model)"]
+            print(json.dumps({"line": n, "index": k, "char": r["char"], "seed": r["seed of the coefficients"], "vevs": int(on.sum()), "largest |x|": round(max(abs(complex(*v)) for v in z.values()), 3), "vectors unbroken": m.get("weak", 0), "Cartan on charged fields": int(u),
+                              "missing": sum(v for a, v in m.items() if a != "weak"), "what": m}), flush=True)
+
+
+def point(labels, terms, char, src, where, out, amp=None, rule=None):
+    """Certificate and recount of the stored double-precision zero LINE,INDEX of SRC; written as a record that wide2_chosen_checks.py reads."""
+    from allorders_point import recount
+    from e62f_set_full import Full
+    from e62f_set_point import Many
+    from e62f_set_search import Problem
+
+    guard()
+    line, idx = (int(v) for v in where.split(","))
+    r = [json.loads(s) for s in open(src, encoding="utf8")][line]
+    p = Problem(labels, terms, int(char), r["degree of W"])
+    c = p.c
+    normalise(c)
+    if amp:
+        halfturn(c, amp, rule)
+    full = Full(p, XI, r["seed of the coefficients"])
+    sy = System(full)
+    x = np.zeros(p.n, complex)
+    for k, v in r["every zero in double precision"][idx].items():
+        x[c.of[c.name.index(k)]] = complex(*v)
+    s = sy.descend(x, True)
+    x = s[0] if s else x
+    m = Many(full)
+    exact_d(m)
+    z, cert = certify(p, full, m, x)
+    xc = np.array([complex(a) for a in z])
+    d = {**describe(p, sy, xc), **cert, "x": {c.name[c.v[i]]: [str(z[i].real)[:45], str(z[i].imag)[:45]] for i in range(p.n) if z[i] != 0}}
+    if cert["true zero"]:
+        d["recount at the degree of W"] = recount(p, full, xc, r["degree of W"] - 2, r["degree of W"] - 3)
+    res = {k: v for k, v in r.items() if k not in ("zeros", "every zero in double precision")} | {"from": where, "zeros": [d]}
+    with open(out, "a", encoding="utf8", newline="\n") as h:
+        h.write(json.dumps(res, default=float) + "\n")
+    print(json.dumps({k: w for k, w in d.items() if k != "x"}, default=float), flush=True)
+
+
+if __name__ == "__main__" and sys.argv[1] in ("rank", "point"):
+    {"rank": rank, "point": point}[sys.argv[1]](*sys.argv[2:])

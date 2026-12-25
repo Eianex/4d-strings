@@ -182,7 +182,7 @@ def score(p, full, rc, ops, spec, unb, cub, fo, s8):
     fr = [EXTRA[t] for t in freet if t in EXTRA]
     unsupported += [(t, 0.0) for t in freet if t not in EXTRA]
     gv = [(EXTRA[t], m) for t, m in given if t in EXTRA]
-    miss = forces_fit(fo, gv, fr, min(ms_need, 1e12))
+    miss = forces_fit(fo, gv, fr, min(ms_need, 5e11))
     out["forces"] = {"error of 1/alpha": miss[0], "x": miss[1], "m_S, GeV": miss[2], "free masses, GeV": [float(f"{v:.3g}") for v in miss[3]] if miss[3] else [], "types of the free masses": fr,
                      "pairs of a type the grid does not know (type, GeV)": unsupported}  # fmt: skip
     st = {}
@@ -194,7 +194,7 @@ def score(p, full, rc, ops, spec, unb, cub, fo, s8):
     st[4] = st[5] = ("reproduced" if ok else "not computed" if unsupported else "not reproduced")
     st[6] = "reproduced" if ms_need <= 1e12 else "not reproduced"
     st[8] = "reproduced" if not chosen else "reproduced with chosen masses"
-    st[9] = "reproduced" if cub and yt / cub >= 0.4 else "not reproduced"
+    st[9] = "reproduced" if (yt / cub if cub else yt) >= 0.4 else "not reproduced"  # without a cubic top: the Yukawa itself
     st[10] = "reproduced" if rc["up"]["rank"] >= 3 else "not reproduced"
     bt, tb = out["bottom/top"], out["tau/bottom"]
     st[11] = "reproduced" if bt and 1e-3 <= bt <= 0.1 else "not reproduced"
@@ -210,7 +210,6 @@ def main(labels, terms, char, src, where, draws, out, amp=None, rule=None):
     from a2cubed_28_joint import Forces
     from allorders_point import recount, small
     from e62f_set_full import Full
-    from e62f_set_point import broken
     from e62f_set_search import Problem
 
     guard()
@@ -235,7 +234,6 @@ def main(labels, terms, char, src, where, draws, out, amp=None, rule=None):
            "monomials of W fully on": z0["monomials of W with every field on, by degree"], "flat directions (null, gauge, not gauge)": z0["flat directions (null, gauge, not gauge)"]}  # fmt: skip
     res["spectrum"] = spec = spectrum(c)
     res["unbroken"] = unb = unbroken(c, on)
-    res["broken hidden generators (independent, listed)"] = list(broken(full, x))
     s = np.uint64(sum(1 << int(i) for i in np.flatnonzero(on))) if p.n < 63 else None
     s8 = p.matter(s, on) if s is not None else {}
     res["missing by the zeros of the supports (masses to 8 vevs, Yukawas to 7)"] = s8

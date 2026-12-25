@@ -164,6 +164,7 @@ def rotate(file, point="", starts=40):
             if la != lb:
                 lab = [la if z == lb else z for z in lab]
     single = np.array([lab.count(z) == 1 for z in lab])
+    val = lambda u: np.exp(ex @ np.log(np.where(np.abs(u) > 1e-300, u, 1e-300).astype(complex)))  # noqa: E731
     for name, p in c["points"].items():
         if point not in name:
             continue
@@ -171,7 +172,6 @@ def rotate(file, point="", starts=40):
         on = v != 0
         mono = ex[:, ~on].sum(1) == 0
         alone = mono & (ex[:, ~single].sum(1) == 0)
-        val = lambda u: np.exp(ex @ np.log(np.where(np.abs(u) > 1e-300, u, 1e-300).astype(complex)))  # noqa: E731
         base = float((np.abs(val(v)) ** 2).sum())
 
         def cost(t, v=v, base=base):
@@ -180,14 +180,19 @@ def rotate(file, point="", starts=40):
 
         rng, best = np.random.default_rng(1), (1.0, None)
         for _ in range(int(starts)):
-            r = minimize(cost, rng.normal(size=2 * len(ops)) * rng.choice([0.1, 1, 3]), method="BFGS", options={"maxiter": 200})
+            r = minimize(cost, rng.normal(size=2 * len(ops)) * rng.choice([0.1, 1, 3]), method="BFGS", options={"maxiter": 60})
             if r.fun < best[0]:
                 best = (float(r.fun), r.x)
+        for _ in range(3):                                               # the best one once more, to the end
+            r = minimize(lambda t: np.log(cost(t) + 1e-300), best[1], method="BFGS", options={"maxiter": 300, "gtol": 1e-12})
+            if cost(r.x) < best[0]:
+                best = (cost(r.x), r.x)
         g = sum((best[1][2 * a] + 1j * best[1][2 * a + 1]) * o - (best[1][2 * a] - 1j * best[1][2 * a + 1]) * o.T for a, o in enumerate(ops))
         u = expm(g) @ v
+        small = np.abs(u) < 1e-6 * np.abs(u).max()
         print(name, "| fields on", int(on.sum()), "| monomials on", int(mono.sum()), "| of them made only of fields that the hidden roots do not move", int(alone.sum()),
-              f"| least sum |monomial|^2 after a rotation, over its value now: {best[0]:.3g}", "| fields below 1e-9 after it", int((np.abs(u) < 1e-9).sum()), "| monomials on after it (all factors above 1e-9)",
-              int((ex[:, np.abs(u) < 1e-9].sum(1) == 0).sum()), flush=True)
+              f"| least sum |monomial|^2 after a rotation, over its value now: {best[0]:.3g}", "| fields below 1e-6 of the largest after it", int(small.sum()), "| monomials with no such field",
+              int((ex[:, small].sum(1) == 0).sum()), "| largest monomial after it over the largest now", float(np.abs(val(u)).max() / np.abs(val(v)).max()), flush=True)
 
 
 if __name__ == "__main__":

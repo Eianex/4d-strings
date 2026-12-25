@@ -454,10 +454,10 @@ def build(path, char, out, kmass=8, kyuk=8, deg=8, amp=None, rule=None):
     w = [c.terms((), k) for k in range(2, deg + 1)]
     data["W"] = w
     print("char", char, "fields", len(c.v), "W terms by degree", [len(x) for x in w], f"{time.time() - t0:.0f} s {memory():.0f} MB", flush=True)
-    todo, ph, n = {}, c.char["phases"], c.mod
+    todo, ph, mod = {}, c.char["phases"], c.mod
     for a, b in pairs(st):  # every pair of conjugate types whose phases allow a mass term
         for x, y in itertools.product(st[a], st[b]):
-            if (c.phase[x] + c.phase[y]) % n == 0:
+            if (c.phase[x] + c.phase[y]) % mod == 0:
                 todo[x, y] = kmass
     top = [f for f in itertools.product(st.get("Q", []), st.get("u", []), st.get("H", [])) if [c.phase[i] for i in f] == [ph["Q"], ph["u"], ph["Hu"]]]
     if not any(len(c.terms(f, 0)) for f in top):  # no cubic top with the light phases: nothing else is computed
@@ -471,7 +471,7 @@ def build(path, char, out, kmass=8, kyuk=8, deg=8, amp=None, rule=None):
                 todo[x, y, z] = kyuk
     ent, bylab, first, done, cut = {}, {}, {}, {}, 0
     for f, top in todo.items():
-        if sum(c.phase[i] for i in f) % n:
+        if sum(c.phase[i] for i in f) % mod:
             continue
         lab = (*c.p[list(f)].sum(0), *(c.g[list(f)].sum(0) % (6, 3)), *c.r[list(f)].sum(0), *c.pr[list(f)].sum(0), all(c.g[i, 0] % 2 == 0 for i in f), top, tuple(sorted(c.d["mult"][c.comp[i][0]]["hid"] for i in f if any(map(any, c.d["mult"][c.comp[i][0]]["hid"])))), () if any(c.g[i, 0] % 2 for i in f) else f)
         if lab not in bylab:

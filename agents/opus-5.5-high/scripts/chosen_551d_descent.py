@@ -145,7 +145,7 @@ def scan(path, out, seed, starts, k=K):
                 v[off] = 10 ** rng.uniform(-4, -1.5, off.sum()) * np.exp(2j * np.pi * rng.random(off.sum()))
             z = least_squares(lambda z: m.residual(z, K)[0] * 1e3, wk.real(v), jac=lambda z: m.residual(z, K)[1] * 1e3, max_nfev=600, xtol=1e-15, ftol=1e-15, gtol=1e-15).x
             V = float((m.residual(z, K)[0] ** 2).sum())
-            y, x, e = z[: m.n] + 1j * z[m.n:], None, 9.0
+            y, x = z[: m.n] + 1j * z[m.n:], None
             if V < 1e-16 and np.abs(y).max() < 0.6:
                 for low in (1e-9, 1e-6, 1e-4):
                     x1, e1 = tz.newton(m, np.where(np.abs(y) > low, y, 0), K)

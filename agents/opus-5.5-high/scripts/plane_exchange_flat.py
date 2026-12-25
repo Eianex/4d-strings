@@ -22,7 +22,7 @@ import a2cubed_rules as ru
 import numpy as np
 from a2cubed_wide_filters import solve, sum_zero
 from plane_exchange_action import Action
-from plane_exchange_vacuum import DC, HU, ONE, UC, E, L, Labels, Q, bar, light
+from plane_exchange_vacuum import DC, HU, ONE, UC, E, L, Labels, Q, bar, light, matching
 from scipy.optimize import linprog
 
 W = (0,) * 22 + (0, 0) + (6, 6, 6) + (0,) * 6 + (24,)
@@ -127,9 +127,10 @@ class Study:
         hu = (2 - c) % 4
         ll = [i for i in range(4) for _ in range(max(0, low[i]))]
         ql, ul, dl, el = light(y, at, Q, neg), light(y, at, UC, neg), light(y, at, DC, neg), light(y, at, E, neg)
-        hd = (0 - hu) % 4  # H_u + H_d = 4 W
-        assert hd in ll
-        ll.remove(hd)
+        # H_d: most down and lepton masses by phase; H_u + H_d = 4 W is forced only when the up matrix has rank 3 by phase, so prefer it but do not assume it
+        rest = {h: [c for k, c in enumerate(ll) if k != ll.index(h)] for h in set(ll)}
+        hd = max(rest, key=lambda h: (matching(ql, dl, 2 - h) + matching(rest[h], el, 2 - h), h == (0 - hu) % 4))
+        ll = rest[hd]
         op = {
             "udd": any((a + b + e) % 4 == 2 for a in ul for b, e in itertools.combinations(dl, 2)),
             "QLd": any((a + b + e) % 4 == 2 for a in ql for b in ll for e in dl),
@@ -215,6 +216,8 @@ class Study:
             m = [[ok(i, j) for j in conj] for i in at[k]]
             want = len(at[k]) if bar(k) == k else min(len(at[k]), len(conj)) - (k == L)
             left += [f"{want - rank(m)} x {k}"] if rank(m) != want else []
+        two = [i for i in at[ONE] if y[i] == 2]  # F equations: dW/dX = 0 for neutral X of phase 2; those without any allowed term hold at every order
+        feq = sum(ok(i) for i in two)
         ph = self.phases(y)["phases Q, u, d, L, e, H_u, H_d"]
         hu, hd = ph[5], ph[6]
         um = [i for i, f in enumerate(fl.f) if f.lab == (0, -1, 0, -4)]
@@ -227,7 +230,7 @@ class Study:
             if f.lab == (0, 0, -1, -3) and y[h] == hd:
                 down.append(rank([[ok(i, j, h) for j in self.dweight(i)] for i in at[Q]]))
                 lep.append(rank([[ok(i, j, h) for j in at[E]] for i in at[L]]))
-        return {"massless pairs": left, "up rank": max(up, default=0), "down rank (one H_d component)": max(down, default=0), "lepton rank over all L": max(lep, default=0), "vevs used": len(s)}
+        return {"massless pairs": left, "up rank": max(up, default=0), "down rank (one H_d component)": max(down, default=0), "lepton rank over all L": max(lep, default=0), "vevs used": len(s), "F equations with an allowed term": feq, "charges broken": int(np.linalg.matrix_rank(np.array(self.q[s], float), tol=1e-6))}
 
     def dweight(self, i):
         """d^c components whose colour weight cancels that of the Q component i."""

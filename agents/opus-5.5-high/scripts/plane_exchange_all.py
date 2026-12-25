@@ -91,7 +91,10 @@ def study(fl, top=40):
     rec["D = 0 (Cartan) and only Y left"] = {f"{a} {b}": v for (a, b), v in sorted(n.items(), key=str)}
     good = Counter((str((bool(set(f["allowed by phase"]) & {"udd", "QLd", "LLe", "L H_u", "mu"}), f["up rank by phase"])), tuple(f["massless pairs"]), f["up rank"], f["down rank (one H_d component)"], f["lepton rank over all L"], f["pairs of vevs joined by a hidden root"] == 0) for f in flat)
     rec["flat ones: (dimension 4, up rank by phase), massless pairs, up, down, lepton rank with the vevs, no root D-term"] = {str(k): v for k, v in sorted(good.items(), key=str)}
-    flat.sort(key=lambda f: (bool(set(f["allowed by phase"]) & {"udd", "QLd", "LLe", "L H_u", "mu"}), len(f["massless pairs"]), -f["up rank"] - f["down rank (one H_d component)"], f["pairs of vevs joined by a hidden root"]))
+    flat.sort(key=lambda f: (bool(set(f["allowed by phase"]) & {"udd", "QLd", "LLe", "L H_u", "mu"}), len(f["massless pairs"]), -f["up rank by phase"], len(f["allowed by phase"]), f["F equations with an allowed term"] - f["vevs used"], f["pairs of vevs joined by a hidden root"]))
+    rec["flat, all pairs massive, ranks 3, 3: allowed operators, unknowns - charges - F equations"] = {
+        str(k): v for k, v in sorted(Counter((*f["allowed by phase"], f["vevs used"] - f["charges broken"] - f["F equations with an allowed term"]) for f in flat if not f["massless pairs"] and f["up rank"] >= 3 and f["down rank (one H_d component)"] >= 3 and f["lepton rank over all L"] >= 3).items(), key=str)
+    }
     rec["singlets left out by rounding"] = ev.dropped
     rec["best"] = flat[:4]
     return rec

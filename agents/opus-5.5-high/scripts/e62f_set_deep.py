@@ -20,8 +20,6 @@ class Deep:
         """on: positions of the fields that are on."""
         self.c, self.on = c, list(on)
         p = c.p[self.on]
-        q, s, vt = np.linalg.svd(c.p[c.v].astype(float), full_matrices=False)
-        k = int((s > 1e-8 * s[0]).sum())
         piv, base = [], np.zeros((0, len(c.p)))
         for j in range(22):  # independent charge columns, whole numbers kept
             b = np.vstack([base, c.p[:, j].astype(float)])

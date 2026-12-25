@@ -4,16 +4,21 @@
 Integers only for the selection rules; ranks are generic ranks (fixed random numbers for allowed entries) of the whole set of fields not yet switched off, which can only fall.
 A branch is closed if   a term of W is fully on;   a wanted rank is out of reach;   (F) some field has exactly one possible term left and it is on;   (D) D = 0 is out of reach.
 Conditions used: letters of WHAT:  M masses  Y Yukawas (any light Higgs pair)  m the light pair by zeros  F lone terms  G  count of F equations, full test at the leaves  D  D = 0 (Cartan)  1 one component of each multiplet
+X  (instead of 1) several components of a multiplet may be on. Then a term of W only closes a branch if every other component monomial of the same multiplets has a field off: the
+   coefficient of each hidden invariant is free, so by Bertini all invariants vanish at a solution with a common weight. The count G is not used, mu only with single components.
+C  at the leaves: count of the F equations with the coefficients tied by the whole hidden group (e62f_set_full.Full.count)
 Z  no term of W with every field on at ANY order (integer programme for the fields already on; closed only with an explicit term)
 Run: python FILE LABELS.pkl TERMS.pkl CHAR DEGREE WHAT SECONDS OUT.jsonl
 """
 
+import itertools
 import json
 import sys
 import time
 
 import numpy as np
 from e62f_set_deep import Deep
+from e62f_set_full import Full
 from e62f_set_rules import guard, memory, minimal
 from e62f_set_search import ONE, Problem
 from scipy.optimize import nnls
@@ -22,8 +27,19 @@ from scipy.optimize import nnls
 class Tree:
     def __init__(self, p, what, seconds):
         self.p, self.what, self.end = p, what, time.time() + seconds
-        self.w = minimal(p.wm)
+        c, group = p.c, {}
+        self.group = np.zeros(len(p.ex), int)
+        for i, e in enumerate(p.ex.astype(int)):
+            ids = tuple(c.comp[c.v[j]][0] for j in np.repeat(np.arange(p.n), e))
+            self.group[i] = group.setdefault(tuple(sorted(ids)), len(group))
+        self.multi = np.uint64(sum(1 << i for i in range(p.n) if p.same[i]))
+        if "m" in what:
+            z = [p.t["entries"].get(x, np.zeros(0, np.uint64)) for x in itertools.product(p.h1, p.l2)]
+            self.mu = [y if len(y) else np.array([2**64 - 1], np.uint64) for y in z]
+            self.mur = np.random.default_rng(5).normal(size=len(self.mu))
+        self.full = Full(p, 1.0) if "C" in what else None
         self.nodes, self.sets, self.why = 0, [], {}
+        self.bias = np.ones(p.n)  # order of the branches only
         self.seen, self.high, self.odd = {}, [], 0
         self.all = np.uint64((1 << p.n) - 1)
         fam = lambda ids: np.concatenate([p.masks[p.start[i] : (p.start[i + 1] if i + 1 < len(p.start) else len(p.masks))] for i in ids])  # noqa: E731
@@ -41,6 +57,13 @@ class Tree:
         self.need = [(a, minimal(b[b != np.uint64(2**64 - 1)])) for a, b in self.need]
         self.rng = np.random.default_rng(1)
         self.vh, self.vl = self.rng.normal(size=3), self.rng.normal(size=3)
+
+    def usable(self, off):
+        """Terms of W that must not be fully on."""
+        ok = (self.p.wm & off) == 0
+        if "X" in self.what:
+            ok &= np.bincount(self.group[ok], minlength=len(self.group))[self.group] == 1
+        return self.p.wm[ok]
 
     def ranks(self, u):
         """First wanted rank that the fields u cannot reach, or None."""
@@ -66,10 +89,10 @@ class Tree:
 
     def node(self, on, off):
         """Propagate; None if closed."""
-        p, w = self.p, self.w
+        p = self.p
         while True:
             old = on, off
-            z = w[(w & off) == 0] & ~on
+            z = self.usable(off) & ~on
             if (z == 0).any():
                 return self.close("W")
             for b in z[np.bitwise_count(z) == 1]:
@@ -104,7 +127,8 @@ class Tree:
         if r:
             return self.close(r)
         if "m" in self.what:
-            m = p.entries(on)["HL"]
+            s = on & ~self.multi if "X" in self.what else on
+            m = (self.mur * [((z & ~s) == 0).any() for z in self.mu]).reshape(len(p.h1), len(p.l2))
             if m.any() and np.linalg.matrix_rank(m, tol=1e-9) == 3:
                 return self.close("mu")
         if "G" in self.what and (n := self.many(on, off, u)):
@@ -182,17 +206,22 @@ class Tree:
                         return False
                     c = p.cost(on)
                     if c[0] < 1e-9:
+                        if "C" in self.what:
+                            need, have = self.full.count(p.bits(on), self.rng)
+                            if need > have:
+                                self.close("leaf F with the whole group")
+                                continue
                         self.sets.append(on)
                         return False
                     for k in (*c[1], *(("A",) if c[2][0] else ()), *(("lone F",) if c[2][1] else ()), *(("too many F",) if c[2][2] else ()), *(("D",) if c[3] or c[4] else ())):
                         self.close("leaf " + k)
                     continue
-                z = self.w[(self.w & off) == 0] & ~on
+                z = self.usable(off) & ~on
                 g = z if len(z) else np.array([free])
             else:
                 g = todo[2]
             g = g[np.bitwise_count(g) == np.bitwise_count(g).min()]
-            cnt = [(int(((g >> np.uint64(i)) & ONE).sum()), i) for i in range(self.p.n) if free >> np.uint64(i) & ONE]
+            cnt = [(int(((g >> np.uint64(i)) & ONE).sum()) * self.bias[i], i) for i in range(self.p.n) if free >> np.uint64(i) & ONE]
             b = ONE << np.uint64(max(cnt)[1])
             stack += [(on, off | b), (on | b, off)]
         return True

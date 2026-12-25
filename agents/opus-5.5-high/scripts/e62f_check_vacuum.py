@@ -85,15 +85,22 @@ class Potential:
         jac, js = np.zeros((n, n), complex), np.zeros((n, n))
         lv = np.zeros(n, complex)
         lv[on] = np.log(v[on])
+        if not hasattr(self, "Ef"):
+            self.Ef = self.E.astype(float)
         k0 = np.flatnonzero(eo == 0)
-        val = self.c[k0] * np.exp(self.E[k0][:, on] @ lv[on])
-        e = self.E[k0]
-        t = val[:, None] * e[:, on] / v[on]
+        e = self.Ef if len(k0) == len(self.E) and on.all() else self.Ef[k0]
+        eo_ = e[:, on]
+        x = eo_ @ np.stack([lv[on].real, lv[on].imag], 1)
+        val = self.c[k0] * np.exp(x[:, 0] + 1j * x[:, 1])
+        t = val[:, None] * eo_ / v[on]
         g[on] = t.sum(0)
         s[on] = np.abs(t).sum(0)
         # derivatives with respect to log v of (dW/dv_i)
-        jac[np.ix_(on, on)] = (t[:, :, None] * (e[:, on][:, None, :] - np.eye(int(on.sum()))[None])).sum(0) if len(k0) else 0
-        js[np.ix_(on, on)] = (np.abs(t)[:, :, None] * (e[:, on][:, None, :] - np.eye(int(on.sum()))[None])).sum(0) if len(k0) else 0
+        jac[np.ix_(on, on)] = (t.real.T @ eo_ + 1j * (t.imag.T @ eo_)) - np.diag(t.sum(0))
+        at = np.abs(t)
+        js[np.ix_(on, on)] = at.T @ eo_ - np.diag(at.sum(0))
+        if on.all():
+            return g, s, jac, js
         k1 = np.flatnonzero(eo == 1)
         i1 = np.argmax(self.E[k1][:, off] > 0, 1)
         io = np.flatnonzero(off)[i1] if len(k1) else np.zeros(0, int)

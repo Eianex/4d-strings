@@ -2898,3 +2898,145 @@ def test_r7430_r7431_power_of_the_tests():
     assert wide["natural orders, eps and m_S only"] == 15
     real = {k: (v["pass"], v["of"]) for k, v in d["a2cubed"]["shares"].items()}
     assert real["cubic top"] == (40, 74) and real["Z3 with D = 0 and good net N"] == (14, 74)
+
+
+def test_r7230_r7234_quartic_coefficients():
+    """The 563 stored quartic coefficients of content 28: zeros, form and sizes."""
+    d = _stored("higher_couplings_28")
+    unit = d["summary"]["unit Lambda = Gamma(1/3)^3 / (2 sqrt3 Gamma(2/3)^3)"]
+    rows = d["lambda"]
+    zero = [r for r in rows if r[1] == 0]
+    assert (len(rows), len(zero)) == (563, 151)
+    sizes = [unit * 2 ** (n / 6) for _, sign, n in rows if sign]
+    assert abs(min(sizes) - 0.7903) < 1e-3 and abs(max(sizes) - 2.509) < 1e-3
+    five = _stored("higher_couplings_28_five")
+    exact = five["exact, no twist fields"]
+    assert (len(exact), sum(abs(v) < 1e-9 for _, v in exact)) == (392, 176)
+    assert _stored("higher_couplings_2")["warning"].startswith("Gauge (Ward) control FAILS")
+
+
+def test_r7500_r7507_half_turn_of_content_28():
+    """The stored phases of the half turn allow every non-zero quartic and forbid 138 zeros."""
+    d = _stored("a2cubed_28_z4r")
+    phase = [Fr(x) for x in d["half turn"]["phase"]]
+    image = d["half turn"]["image"]
+    assert len(phase) == 263 and all(image[image[i]] == i for i in range(263))
+    assert sum(i != k for k, i in enumerate(image)) == 20
+    rows = _stored("higher_couplings_28")["lambda"]
+    size = {tuple(f): (s, n) for f, s, n in rows}
+    forbidden = 0
+    for f, (sign, n) in size.items():
+        g = tuple(sorted(image[i] for i in f))
+        shift = (sum(phase[i] for i in f) - Fr(1, 2)) % 1
+        if g == f:
+            assert sign == 0 or shift == 0
+            forbidden += shift != 0
+        elif g in size:
+            assert (sign == 0) == (size[g][0] == 0) and n == size[g][1]
+    assert forbidden == 138
+    walked = d["physics"]["walked w1"] + d["physics"]["walked w2"]
+    assert all(r["V"] < 1e-30 and r["k"] == 10 for r in walked)
+
+
+def test_r7026_r7029_content_28_with_one_chosen_number():
+    """Shifts of the vevs from degree to degree of W in the stored branches."""
+    d = _stored("a2cubed_28_tuned")
+    assert len(d) == 32
+    vacua = [v for b in d.values() for v in b["vacua"]]
+    assert all(v["V"] < 1e-30 for v in vacua)
+    last = [s["largest"] for b in d.values() for s in b["shifts"] if s["to degree"] == 9]
+    ninth = [b for b in d.values() if any(v["degree"] == 9 for v in b["vacua"])]
+    assert len(ninth) == 27 and min(last) < 1e-3 and 0.01 < sorted(last)[len(last) // 2] < 0.04
+
+
+def test_r7380_r7386_half_turns_of_one_plane():
+    """Counts of the exact lattice test and the 50 models with field phases."""
+    d = _stored("plane_exchange")
+    yes = Counter(x["list"] for x in d["exact test"] if x["W -> -W"])
+    kept = Counter(x["list"] for x in d["exact test"] if x["SM frame kept"])
+    names = ("78", "91", "wide-2 first 25", "wide-2 second 70")
+    assert [yes[n] for n in names] == [51, 28, 14, 17]
+    assert [kept[n] for n in names] == [49, 23, 3, 6]
+    assert all(x["W -> -W"] for x in d["exact test"] if x["by construction"])
+    fields = d["models with the symmetry by construction"]
+    assert len(fields) == 50 and all(x["ten anomaly conditions"] for x in fields)
+    e16 = next(x for x in d["exact test"] if x["key"] == "E16B8B00F3E2")
+    assert e16["case"] == "20" and e16["by construction"]
+
+
+def test_r7240_r7246_right_handed_vector_with_exact_z3():
+    """Survey of 306 contents: both steps, and an exact Z3 that protects the proton."""
+    rows = _lines("lr_protected_survey")
+    assert len(rows) == 306
+    both = [
+        x
+        for x in rows
+        if any(s.get("Cartan") and min(s.get("chi +, -", [0])) > 0 for s in x["step 1"])
+    ]
+    assert len(both) == 199
+    good = {
+        x["name"]
+        for x in rows
+        for s in x["step 1"]
+        for z in ("Z3 B+L-2Y", "Z3 baryon triality")
+        if s.get("symmetries", {}).get(z, {}).get("both steps, flat", 0)
+    }
+    assert len(good) == 35 and {"C14C91A0588D", "7F5B675CA9CA"} <= good
+    assert all(v["V"] < 1e-30 for v in _stored("lr_protected_vacua").values())
+
+
+def test_r6940_r6948_wide_2_lists():
+    """The three lists of wide-2 and its two best contents."""
+    names = ("wide2", "wide2_b", "wide2_c")
+    lists = [_stored(n)["models"] for n in names]
+    assert [len(x) for x in lists] == [70, 39, 181]
+    models = {m["key"]: m for x in lists for m in x}
+    assert len(models) == 290
+    for key in ("E7640B694C90", "FB6C0481D80E"):
+        m = models[key]
+        assert (m["case"], m["kind"], m["P"], m["m"], m["extra vectors"]) == (13, "S", 13, 0, "")
+
+
+def test_r7250_r7255_walks_in_b565d9970a05():
+    """Ceiling of the 35 classes and the five solved vacua, none with a top."""
+    rows = [r for r in _stored("b565_ceiling")]
+    assert len(rows) == 35 and sum(r["characters"] for r in rows) == 142
+    alive = [r for r in rows if not r["fallen"]]
+    assert (len(alive), sum(r["characters"] for r in alive)) == (25, 116)
+    v = _stored("b565_vacua")
+    assert len(v) == 5 and all(x["V"] < 1e-30 and x["rank"] == 14 for x in v.values())
+    assert all(x["broken generators"] == [16, 16] for x in v.values())
+
+
+def test_r7320_r7328_one_tuned_doublet():
+    """Solved vacua of B8CDD4279DA2, 551D40AD725A solved again, and the invented contents."""
+    vacua = _stored("tuned_higgs_b8_vacua")["vacua"]
+    assert len(vacua) == 12 and all(x["V"] < 1e-30 for x in vacua)
+    tunable = [x for x in vacua if x["tunable"]]
+    assert len(tunable) == 11 and all(x["pass"]["5 masses"] == 0 for x in tunable)
+    d = _stored("tuned_higgs_551d")
+    assert d["V after Newton"] < 1e-31 and d["tunable"] == 0 and d["5 to 7 together"] == 0.17
+    invented = _stored("tuned_higgs_invent")
+    assert len(invented) == 300 and sum(x["tunable"] > 0 for x in invented) == 188
+    assert sum(x["5 to 7"] >= 0.01 for x in invented if x["tunable"]) == 9
+    assert not any(x["5 to 8"] for x in invented if x["tunable"])
+
+
+def test_r7370_r7374_protected_top_higgs_with_everything_massive():
+    """The 72 complete sets, and that none of them passes the necessary F condition."""
+    sets = _lines("zero_scan_sets")
+    assert len(sets) == 72
+    assert all(s["M"] == 0 and s["light ranks"] == [3, 3, 3] for s in sets)
+    assert all(s["D = 0 (Cartan)"] and s["H_u L forbidden for every L"] for s in sets)
+    assert sum(r["M"] == 0 for r in _lines("zero_scan_rules")) == 70
+    vacuum = _lines("zero_scan_vacuum")
+    assert len(vacuum) == 72 and all(r["single terms at the last cut"] for r in vacuum)
+
+
+def test_r7310_r7316_filters_of_wide_2():
+    """The 25 models in the filter table, and the hidden groups that admit a race."""
+    assert len(_stored("wide2_filters")) == 25
+    key = "every product of two factors or more with different exponents"
+    race = {x["key"]: len(x[key]) for x in _lines("wide2_filters_hidden")}
+    assert len(race) == 13 and sum(n == 0 for n in race.values()) == 9
+    assert race["F496932F3E68"] == 5 and race["E62FC0CF2572"] == 0

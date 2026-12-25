@@ -4,6 +4,60 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 25 de diciembre de 2026 (segunda entrada) · Frente B: primeras masas calculadas de verdad, y una simetría que faltaba en las cuentas
+
+**La idea.** Hasta hoy, la intensidad de casi todas las masas de estos modelos se sorteaba. Ya tenemos **los primeros números reales**, en el contenido 28: uno de cada cuatro vale exactamente cero. La causa de casi todos esos ceros es una **simetría del espacio interno** que no habíamos visto, y que en dos modelos puede mantener ligero al Higgs. Además, juntar Higgs ligero y masas ya no es raro: lo hacen 72 modelos. **Lo que falla ahora es el equilibrio. Sigue sin haber ningún vacío bueno.**
+
+**Los números reales (R7230 a R7234).** *Calculado con código; un solo programa.* Son 563 términos con cuatro campos. De ellos, 151 son cero (el 27 %) y el resto tiene un tamaño normal, entre 0,8 y 2,5. El efecto en los modelos es moderado: el quark bottom queda en 0,6 veces lo que salía, el strange en 0,25, y nada de lo descartado se recupera. **Un control falla**: en el contenido 2, 8 de 1732 ecuaciones no se cumplen por unos signos relativos. Ahí los números no son fiables. Para cinco campos falta un tercio de los términos, y para siete u ocho el método no llega.
+
+**La simetría que faltaba (R7380 a R7386, R7500 a R7503).** *Dos programas la confirman en el contenido 28.* Es media vuelta de uno de los tres planos internos, junto con un cambio en el lado izquierdo de la cuerda. Cambia de signo la energía W, de la que salen las masas. Se ha probado contra 1686 coeficientes sin un solo fallo y explica 138 de los 151 ceros. La tienen 51 de los 78 contenidos y 28 de los 91 de la lista ancha.
+
+- **Buena noticia.** Puede prohibir la masa del Higgs sin prohibir las demás. En E16B8B00F3E2 y en el contenido 10 lo hace, y de paso cierra las vías conocidas de desintegración del protón. Falta resolver el equilibrio, y el recuento va en contra: 22 condiciones para 18 direcciones libres en uno, y 37 para 31 en el otro. Tampoco tienen un acoplo directo para un solo quark top.
+- **Mala noticia.** Prohíbe términos que usábamos. Los vacíos del 28 hay que rehacerlos, y revisar los de los casos 5, 6, 12, 20 y 21. Los contenidos 27, 37 y 51, C14C91A0588D y B565D9970A05 no la tienen y no cambian.
+
+**El obstáculo es el equilibrio (R7370 a R7374).** *Certificados exactos para las reglas; un solo programa.* De 205 contenidos con top directo, 72 tienen un conjunto de campos con el Higgs protegido, tres familias con masa y masa para todo lo que sobra. En los 72 hay alguna condición de equilibrio con un solo término, que no puede anularse. En 69, además, el protón se desintegra deprisa.
+
+**Dos modelos que fallan en espejo.**
+
+| modelo | qué sale bien | qué falla |
+|---|---|---|
+| contenido 28, con un número ajustado | vacíos que no se mueven hasta grado 9, todos los pares pesados, el top | las fuerzas, por 13 a 17 (el límite es 0,5). Con cuatro masas elegidas, por 2,6 o más (R7026 a R7029) |
+| B565D9970A05 | cinco vacíos nuevos, dos con todos los pares pesados | el top desaparece en los cinco. Las fuerzas fallan por 1,3 a 5,5; con dos masas elegidas, por 0,1 (R7250 a R7255) |
+
+**Otros resultados.**
+- **Ajustar un número no recupera ningún modelo cerrado (R7320 a R7328).** Con la trialidad, además, hacen falta cuatro números y no uno.
+- **Una fuerza derecha que se rompe tarde (R7240 a R7246).** De 306 modelos, solo C14C91A0588D y 7F5B675CA9CA pasan la prueba del techo con ella. En el primero, ninguno de los 194 puntos en equilibrio da masa a todos los pares.
+- **290 modelos nuevos (R6940 a R6948).** El caso 13 ya está visto entero: 4 222 557 clases. Del 17 se ha visto un 0,4 %.
+- **Un candidato nuevo: E62FC0CF2572 (R7310 a R7316).** De 25 modelos filtrados es el mejor sobre el papel. Protege al protón, tiene los tres neutrinos justos y solo 12 pares de más, el número menor entre los que protegen al protón del todo. Pide dos masas elegidas. Falta un segundo programa y buscarle un vacío.
+- **551D40AD725A** tiene un segundo vacío, ya con la norma dura. Es de grado 6; falta ver si aguanta el 7. Sigue apartado.
+
+**Cómo quedan los modelos.**
+
+| modelo | cómo queda | cambio |
+|---|---|---|
+| contenido 27 | **vivo, debilitado** | ninguno |
+| E62FC0CF2572 | **candidato** | nuevo |
+| E16B8B00F3E2, contenido 10 | abiertos | la simetría nueva protege al Higgs |
+| C14C91A0588D | abierto | estaba apartado; con la trialidad sigue cerrado, con B + L − 2Y no |
+| 7F5B675CA9CA | abierto | estaba en reserva; le queda una variante sin andar |
+| contenido 28, B565D9970A05 | abiertos, más débiles | fallan en espejo |
+| 5FFD60EB0115 | en disputa | pasa un estudio, y otro sin terminar dice que cae |
+| F7127FEAD9A5 | apartado | siempre queda algún par sin masa |
+
+**Correcciones nuestras.**
+- **R7367 era falso y queda refutado.** Decía que la simetría geométrica no aparecía en 27 modelos. La prueba usaba un cambio de partículas equivocado: dejaba 221 campos del 28 sin pareja.
+- **Las listas de términos de los casos 5, 6, 12, 20 y 21** no llevaban la regla nueva. Sus fichas lo avisan ahora.
+- **0:2:1 ya no es la única excepción** al choque entre Higgs y masas. Es una de 72.
+
+**Lo que no está cerrado.**
+- Salvo la simetría en el 28, casi todo sale de un solo programa.
+- En B8CDD4279DA2, el contenido 5 y el 65 la red admite la simetría, pero no se ha calculado cómo actúa sobre las partículas.
+- Que una búsqueda no encuentre vacío no prueba que no exista.
+
+**Qué sigue.** Rehacer el contenido 28 con los números reales y la regla nueva. Después, un segundo programa para E62FC0CF2572 y su vacío; el recuento completo del equilibrio en E16B8B00F3E2 y el 10; y otro paseo por B565D9970A05 que exija el top desde el principio.
+
+**Registro:** nuevos R6940 a R6948, R7026 a R7029, R7230 a R7234, R7240 a R7246, R7250 a R7255, R7310 a R7316, R7320 a R7328, R7370 a R7374, R7380 a R7386 y R7500 a R7507. Refutado R7367. Título cambiado en R6740, R6760, R6984 y R7208; avisos en otros 34. Detalle en las secciones 168 a 176 de [la nota](notes/e6-transposition-331.md) y en el [mapa](progress/mapa-investigacion.html).
+
 ## 25 de diciembre de 2026 (primera entrada) · Frente B: por qué cuesta tanto un Higgs ligero, y tres favoritos que se debilitan
 
 **La idea.** Ayer vimos que tres cosas no se dejan juntar: un Higgs ligero, masa para las tres familias y mucha masa para todo lo que sobra. Hoy sabemos **por qué**: una suma de cargas lo impide para cualquier simetría corriente. También sabemos por dónde se puede escapar. Con esa regla en la mano hemos revisado a los mejores modelos. **Sigue sin haber ningún vacío bueno**, y el 37 y B8CDD4279DA2 quedan apartados.

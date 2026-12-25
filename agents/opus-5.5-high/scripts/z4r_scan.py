@@ -48,14 +48,14 @@ def run(args, log, seconds):
         p = subprocess.Popen([sys.executable, *map(str, args)], stdout=fo, stderr=subprocess.STDOUT)
         ps = psutil.Process(p.pid)
         while p.poll() is None:
-            time.sleep(2)
+            time.sleep(0.3)
             try:
-                mb = (ps.memory_info().rss + sum(c.memory_info().rss for c in ps.children())) / 2**20
+                mb = (ps.memory_info().rss + sum(c.memory_info().rss for c in ps.children(recursive=True))) / 2**20
             except psutil.Error:
                 break
             peak = max(peak, mb)
             if mb > CAP or time.time() - t0 > seconds:
-                for c in ps.children():
+                for c in ps.children(recursive=True):
                     c.kill()
                 p.kill()
                 return ("memory" if mb > CAP else "time"), round(peak)

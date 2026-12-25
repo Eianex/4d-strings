@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 r"""z4r_e16b_phases.py for the scan: when the lift of the half turn comes out with W phase 1/6 or 5/6 (it then contains a 120 degree rotation, a known
 symmetry), its cube is used: same exchange of fields, W phase 1/2. The comparison with plane_exchange_action.py that follows is unchanged (task z4r-scan).
 Run: python FILE KEY OUT.pkl

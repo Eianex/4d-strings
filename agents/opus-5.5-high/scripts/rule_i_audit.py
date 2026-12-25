@@ -169,6 +169,9 @@ def second(path, out, km=8, kc=7):
     tens.append(("ye", (l1, ee, l2), 0, kc, False))
     res, tot = {}, Counter()
     neutral_leg = lambda i: not g.lam[i].any()  # noqa: E731
+    y0 = [np.array(r) for r, y, _ in aw.roots(c)[0] if not y]          # hidden roots without hypercharge: the second code calls a leg neutral if these vanish
+    lam0 = np.array([c.dynkin(r) for r in y0]).reshape(len(y0), len(c.id)).T
+    neutral0 = lambda i: not lam0[i].any()  # noqa: E731
     for name, legs, k0, k1, same in tens:
         z = defaultdict(Counter)
         for lg in itertools.product(*legs):
@@ -188,6 +191,16 @@ def second(path, out, km=8, kc=7):
                 z[dg]["(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets"] += sum(a and b for a, b in zip(fl, ins, strict=True)) * single
                 z[dg]["(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge"] += sum(a and b for a, b in zip(fl, ins, strict=True)) * (not single)
                 z[dg]["(a) not flagged, outside every invariant"] += sum((not a) and (not b) for a, b in zip(fl, ins, strict=True))
+                single0 = all(neutral0(i) for i in li)
+                z[dg]["(c) terms whose legs are neutral under the hidden roots without hypercharge"] += len(qs) * single0
+                if single0 and not single and any(fl):
+                    rows = [tuple(pos[i] for i in q) for q in qs]
+                    sup = set()
+                    for kk, sv in aw.invariant(rows, ops):
+                        sup |= {kk[j] for j in np.flatnonzero(np.abs(sv).max(0) > 1e-9)}
+                    z[dg]["(c) flagged, vevs inside an invariant of the stored operators, legs charged only under a root with hypercharge"] += sum(1 for j in range(len(qs)) if fl[j] and j in sup)
+                    z[dg]["(c) of these, inside an invariant of the whole group with the legs"] += sum(1 for j in range(len(qs)) if fl[j] and j in sup and ins[j])
+                    z[dg]["(c) flagged, vevs outside, but the whole term inside an invariant with the legs"] += sum(1 for j in range(len(qs)) if fl[j] and j not in sup and ins[j])
                 if single and any(fl):
                     rows = [tuple(pos[i] for i in q) for q in qs]
                     sup = set()

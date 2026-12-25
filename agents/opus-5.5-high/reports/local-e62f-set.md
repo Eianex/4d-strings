@@ -2,6 +2,19 @@
 
 `opus-5.5-high`, tarea e62f-set, 2026-12-25. IDs R7450 a R7459, solo propuestas.
 
+# Corrección (después de `e62f-check`)
+
+**El punto de grado 8 no tiene todas las masas si se cuentan al mismo orden que W.** `e62f-check` (R7542) tiene razón y mis datos lo confirman. Un término de masa con k vevs es un término de W de grado k + 2, y uno de Yukawa, de grado k + 3. Yo resolví F con W hasta grado 8 y conté masas y Yukawas hasta 8 vevs, es decir, grado 10 y 11. El criterio lo decía así, pero mezclaba órdenes.
+
+| Grado total | pares d con masa | par e17 | up | down | leptones (con el e extra) |
+|---|---|---|---|---|---|
+| 8 (coherente con F) | 4 de 6 | no | 1 | 2 | 3 de 4 |
+| 9 | 5 de 6 | sí | 2 | 3 | 3 de 4 |
+| 10 | 6 de 6 | sí | 2 | 3 | 4 de 4 |
+| 8 vevs en todo (lo publicado) | 6 de 6 | sí | 3 | 3 | 4 de 4 |
+
+`e62f-check` da rango 2 para up con 6 vevs; con grado total 8 son 5 vevs y sale 1. F = D = 0 a grado 8, D exacto y la ausencia de μ se mantienen. **R7450 y R7451 quedan corregidas abajo.** Las búsquedas negativas no cambian: pedían menos de lo que pide la cuenta coherente.
+
 # Resultado
 
 **SÍ hasta grado 8 de W y 8 vevs; no más allá.** En el carácter 18 (clase de 58 campos) hay un conjunto de 37 vevs que cumple los seis puntos del criterio. F = D = 0 está resuelto con coeficientes genéricos y V = 3·10⁻¹⁴⁰ (90 cifras). **A 9 vevs el mismo conjunto falla:** aparece un término de W con todos sus campos encendidos. No es, por tanto, un vacío a todo orden. Una segunda búsqueda, que exige todos los monomios de W apagados a todo orden, termina sin ningún conjunto (segunda parte).
@@ -78,8 +91,8 @@ Un vacío a todo orden; el coeficiente real de ningún término de grado mayor q
 
 # Títulos propuestos para el registro
 
-- R7450 (numerical): *E62FC0CF2572 has a set of 37 Z3-invariant vevs that passes D = 0, all masses, rank-3 Yukawas, no mu and the strong F condition with W cut at degree 8.*
-- R7451 (numerical): *F = D = 0 is solved on that set for two sets of generic coefficients with V < 1e-130; one light Higgs pair and no other massless pair to 8 vevs.*
+- R7450 (numerical, **corregida**): *E62FC0CF2572 has a set of 37 Z3-invariant vevs with D = 0, no mu to 8 vevs and the strong F condition with W cut at degree 8; masses and Yukawas are complete only if terms with up to 8 vevs (total degree 10 and 11) are counted. At total degree 8 two d pairs and one e pair are massless and up has rank 1.*
+- R7451 (numerical): *F = D = 0 is solved on that set for two sets of generic coefficients with V < 1e-130; one light Higgs pair. (**Corregida**: "no other massless pair" holds only when mass terms with 8 vevs are counted, beyond the degree at which F = 0 is solved.)*
 - R7452 (symbolic): *A term of W with nine vevs is fully on in that set, so it fails the strong F condition at degree 9.*
 - R7453 (numerical): *With W cut at degree 6 no set exists in any of the three classes of surviving Z3 characters.*
 - R7454 (numerical): *The classes with 54 and 50 invariant fields have no set up to degree 8 and 8 vevs.*

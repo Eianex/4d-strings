@@ -20,7 +20,18 @@ from fractions import Fraction
 
 import numpy as np
 
+# Standard Model types (colour labels, weak label, 6 Y); any other type is named by its four numbers
 NAME = {(0, 1, 1, 1): "Q", (1, 0, 1, -1): "Qb", (1, 0, 0, -4): "u", (0, 1, 0, 4): "ub", (1, 0, 0, 2): "d", (0, 1, 0, -2): "db", (0, 0, 1, -3): "L", (0, 0, 1, 3): "H", (0, 0, 0, 6): "e", (0, 0, 0, -6): "eb", (0, 0, 0, 0): "1"}
+
+
+def tname(t):
+    return NAME.get(tuple(t)) or "T{},{},{},{}".format(*t)
+
+
+def bar(n):
+    """Name of the conjugate type."""
+    t = next((k for k, v in NAME.items() if v == n), None) or tuple(int(x) for x in n[1:].split(","))
+    return tname((t[1], t[0], t[2], -t[3]))
 
 
 def memory():
@@ -58,14 +69,21 @@ class Content:
         self.comp = [(i, h) for i, m in enumerate(d["mult"]) for h in range(len(m["high"]))]
         self.at = {c: j for j, c in enumerate(self.comp)}
         self.name = [f"{i}.{h}" for i, h in self.comp]
-        self.type = [NAME[t] for m in d["mult"] for t in m["types"]]
-        self.phase = self.char["field"]
+        self.type = [tname(t) for m in d["mult"] for t in m["types"]]
+        self.phase, self.mod = self.char["field"], int(self.char.get("order", 3))  # order of the discrete symmetry
         g, sm = np.rint(d["gram"]).astype(np.int64), np.array(d["sm"], dtype=np.int64)
         q = self.q = np.array([m["high"][h] for m in d["mult"] for h in range(len(m["high"]))], dtype=np.int64)
         # part orthogonal to colour and weak isospin, times 6: subtract the projection with the inverse Cartan matrix
         l1, l2, l3 = (2 * (q @ g @ s) // int(s @ g @ s) for s in sm)
         self.p = 6 * q - 2 * np.outer(2 * l1 + l2, sm[0]) - 2 * np.outer(l1 + 2 * l2, sm[1]) - 3 * np.outer(l3, sm[2])
         assert not (self.p @ g @ sm.T).any()
+        # broken vectors with Standard Model charge (each eats a chiral multiplet): the same projection of the roots, one per multiplet
+        self.eaten = []
+        for r in np.array(d["roots"], dtype=np.int64):
+            lr = [int(2 * (r @ g @ s) // int(s @ g @ s)) for s in sm]
+            p6 = 6 * r - 2 * (2 * lr[0] + lr[1]) * sm[0] - 2 * (lr[0] + 2 * lr[1]) * sm[1] - 3 * lr[2] * sm[2]
+            if min(lr) >= 0 and p6.any() and (any(lr) or abs(float(r @ d["gram"] @ np.array(d["y"], float))) > 1e-6):
+                self.eaten.append(p6)
         lab = lambda k: np.array([d["mult"][i][k] for i, _ in self.comp], dtype=np.int64)  # noqa: E731
         self.g, self.r, self.pr = lab("g"), lab("rB"), lab("PR")
         self.odd = [d["mult"][i]["odd"][h] for i, h in self.comp]
@@ -393,6 +411,15 @@ class Half:
         return rows[ok]
 
 
+def pairs(st):
+    """(rows, columns) of every mass block: (H, L), (Qb, Q), (ub, u), (db, d), (eb, e), then the other types with their conjugates (a real type with itself)."""
+    out = [(a, b) for a, b in (("H", "L"), ("Qb", "Q"), ("ub", "u"), ("db", "d"), ("eb", "e")) if a in st and b in st]
+    for t in sorted(st):
+        if t.startswith("T") and bar(t) in st and t >= bar(t):
+            out.append((bar(t), t))
+    return out
+
+
 def build(path, char, out, kmass=8, kyuk=8, deg=8, amp=None, rule=None):
     """Terms of W (rows) and minimal supports of every entry of the mass and Yukawa matrices."""
     guard()
@@ -407,18 +434,24 @@ def build(path, char, out, kmass=8, kyuk=8, deg=8, amp=None, rule=None):
     w = [c.terms((), k) for k in range(2, deg + 1)]
     data["W"] = w
     print("char", char, "fields", len(c.v), "W terms by degree", [len(x) for x in w], f"{time.time() - t0:.0f} s {memory():.0f} MB", flush=True)
-    todo = {}
-    for a, b in (("H", "L"), ("Qb", "Q"), ("db", "d"), ("eb", "e")):
+    todo, ph, n = {}, c.char["phases"], c.mod
+    for a, b in pairs(st):  # every pair of conjugate types whose phases allow a mass term
         for x, y in itertools.product(st[a], st[b]):
-            todo[x, y] = kmass
-    for a, b, h in (("Q", "u", "H"), ("Q", "d", "L"), ("L", "e", "L")):
-        for x, y, z in itertools.product(st[a], st[b], st[h]):
-            if h == "H" and c.phase[z] != 1 or h == "L" and c.phase[z] != 2 or (a, h) == ("L", "L") and c.phase[x] == 2:
-                continue
-            todo[x, y, z] = kyuk
+            if (c.phase[x] + c.phase[y]) % n == 0:
+                todo[x, y] = kmass
+    top = [f for f in itertools.product(st.get("Q", []), st.get("u", []), st.get("H", [])) if [c.phase[i] for i in f] == [ph["Q"], ph["u"], ph["Hu"]]]
+    if not any(len(c.terms(f, 0)) for f in top):  # no cubic top with the light phases: nothing else is computed
+        print("char", char, "fields", len(c.v), "no cubic top with the light phases", flush=True)
+        with open(out, "wb") as h:
+            pickle.dump({"orders": [kmass, kyuk, deg], "char": char, "v": np.array(c.v), "st": st, "W": [], "no cubic top": True}, h)
+        return
+    for a, b, h, k in (("Q", "u", "H", "Hu"), ("Q", "d", "L", "Hd"), ("L", "e", "L", "Hd")):  # Yukawas of the light phases only
+        for x, y, z in itertools.product(st.get(a, []), st.get(b, []), st.get(h, [])):
+            if c.phase[x] == ph[a] and c.phase[y] == ph[b] and c.phase[z] == ph[k]:
+                todo[x, y, z] = kyuk
     ent, bylab, first, done, cut = {}, {}, {}, {}, 0
     for f, top in todo.items():
-        if sum(c.phase[i] for i in f) % 3:
+        if sum(c.phase[i] for i in f) % n:
             continue
         lab = (*c.p[list(f)].sum(0), *(c.g[list(f)].sum(0) % (6, 3)), *c.r[list(f)].sum(0), *c.pr[list(f)].sum(0), all(c.g[i, 0] % 2 == 0 for i in f), top, tuple(sorted(c.d["mult"][c.comp[i][0]]["hid"] for i in f if any(map(any, c.d["mult"][c.comp[i][0]]["hid"])))), () if any(c.g[i, 0] % 2 for i in f) else f)
         if lab not in bylab:

@@ -1,10 +1,11 @@
 # ruff: noqa: E501
-"""Search for one set of vevs of E62FC0CF2572 that passes everything at once (task e62f-set). Input: e62f_set_labels.py and e62f_set_rules.py.
+"""Search for one set of vevs of one content that passes everything at once (task e62f-set; general since allorders-scan). Input: e62f_set_labels.py or allorders_labels.py and
+e62f_set_rules.py.
 
-With the Z3 of phases (Q, u, d, L, e, H_u, H_d) = (0, 2, 1, 1, 0, 1, 2) every matrix splits in blocks. SU(3)_w -> SU(2) x U(1): the eaten H doublet is 38 (partner of the neutral
-field 40), the eaten L doublet lies among 39, 68, 84, 88.0 (partners 41, 69, 86, 89.0). So the wanted ranks are
-  HL 3x3 = 2 (one light pair, by zeros)   117x88.1 = 1   Qb x Q77 = 1   db1 x d2 = 4   db0 x d0 = 2   eb18 x e17 = 1   [L1 without the eaten one; eb63] x e0 = 4
-  up 3x3 = 3 with the light H_u           down 3x3 = 3 with the light H_d      the light H_u must contain a field with a cubic top coupling.
+The vevs are the neutral fields that the discrete symmetry of the chosen character leaves invariant; with its phases every matrix splits in blocks (Problem.setup_matrices).
+Example, E62FC0CF2572 with the Z3 of phases (Q, u, d, L, e, H_u, H_d) = (0, 2, 1, 1, 0, 1, 2): SU(3)_w -> SU(2) x U(1) eats the H doublet 38 and one L doublet among 39, 68, 84, 88.0,
+and the wanted ranks are HL 3x3 = 2, 117x88.1 = 1, Qb x Q77 = 1, db1 x d2 = 4, db0 x d0 = 2, eb18 x e17 = 1, [L1 without the eaten one; eb63] x e0 = 4, up and down 3x3 = 3.
+The light H_u must contain a field with a cubic top coupling.
 Strong F condition with generic coefficients (W cut at a degree): A = terms with every field on, B(Z) = terms linear in a field Z that is off.
   (a) A empty, or no y with y.a = 1 for all a in A;   (b) no B(Z) of one element, and the differences of the B(Z) modulo span(A) admit independent generic
   representatives (Rado / Bernstein), one equation less for each broken hidden root that ties two of them.
@@ -12,12 +13,13 @@ Run: python FILE LABELS.pkl TERMS.pkl CHAR DEGREE SECONDS SEED OUT.jsonl
 """
 
 import json
+import os
 import pickle
 import sys
 import time
 
 import numpy as np
-from e62f_set_rules import Content, guard, memory
+from e62f_set_rules import Content, bar, guard, memory, pairs
 from scipy.optimize import linprog, nnls
 
 ONE = np.uint64(1)
@@ -43,14 +45,65 @@ class Problem:
         return self.c.name.index(name)
 
     def setup_matrices(self):
-        c, st, ph = self.c, self.t["st"], self.c.phase
-        s = lambda t, p: [j for j in st[t] if ph[j] == p]  # noqa: E731
-        self.h1, self.l2, self.l1 = s("H", 1), s("L", 2), s("L", 1)
-        self.blocks = {"HL": (self.h1, self.l2), "L0": (s("H", 0), s("L", 0)), "Q": (s("Qb", 1), s("Q", 2)), "d1": (s("db", 1), s("d", 2)), "d0": (s("db", 0), s("d", 0)),
-                       "e1": (s("eb", 2), s("e", 1)), "e0": (s("eb", 0), s("e", 0))}  # fmt: skip
-        self.want = {"L0": 1, "Q": 1, "d1": 4, "d0": 2, "e1": 1}
-        q0, u2, d1, e0 = s("Q", 0), s("u", 2), s("d", 1), s("e", 0)
-        self.yuk = {"up": (q0, u2, self.h1), "down": (q0, d1, self.l2), "lep": (self.l1, e0, self.l2)}
+        """Mass blocks, Higgs block, Yukawa stacks and eaten states, all from the types and the phases of the content.
+
+        A mass block pairs the fields of a type at phase a (columns) with those of the conjugate type at phase -a (rows). A broken vector with Standard Model charge eats one
+        combination on each side, so the wanted rank is min(rows, columns) - eaten, and one less in the Higgs block H(H_u phase) x L(H_d phase): one light pair, by zeros.
+        Stack of a Yukawa matrix: [[Y.v, A^T], [B, 0]] with A the mass block of the row fields and B that of the column fields; its wanted rank is that of all those fermions
+        massive. STRONG (environment ALLORDERS_STRONG, default 1): the blocks A and B must also have their own rank; 0 is the convention of the first runs of E62FC0CF2572.
+        """
+        c, st, ph, n = self.c, self.t["st"], self.c.phase, self.c.mod
+        lp = c.char["phases"]
+        s = lambda t, p: [j for j in st.get(t, []) if ph[j] == p % n]  # noqa: E731
+        strong = os.environ.get("ALLORDERS_STRONG", "1") == "1"
+        self.h1, self.l2, self.l1 = s("H", lp["Hu"]), s("L", lp["Hd"]), s("L", lp["L"])
+        # eaten states: field i of class (type, phase) is the partner of the neutral field j under a broken vector
+        self.eat = {}
+        lab = {}
+        for j in range(len(c.comp)):
+            lab.setdefault((*c.p[j].tolist(), *c.g[j].tolist(), *c.r[j].tolist(), *c.pr[j].tolist()), []).append(j)
+        self.eatk = [[] for _ in c.eaten]
+        for k, p6 in enumerate(c.eaten):
+            for j in c.v:
+                for i in lab.get((*(c.p[j] + p6).tolist(), *c.g[j].tolist(), *c.r[j].tolist(), *c.pr[j].tolist()), []):
+                    if c.type[i] != "1":
+                        self.eat.setdefault((c.type[i], ph[i]), {}).setdefault(k, []).append((i, c.of[j]))
+                        self.eatk[k].append(c.of[j])
+        ke = lambda cl: len(self.eat.get(cl, {}))  # noqa: E731
+        self.blocks, self.want, self.sym, info = {}, {}, set(), {}
+        for a, b in pairs(st):
+            for p in sorted({ph[j] for j in st[b]}, reverse=True):
+                rows, cols = s(a, -p), s(b, p)
+                if not rows or a == b and p > -p % n:
+                    continue
+                higgs = (a, b) == ("H", "L") and p == lp["Hd"] % n
+                want = min(len(rows) - ke((a, -p % n)), len(cols) - ke((b, p))) - higgs
+                name = "HL" if higgs else f"{b}{p}"
+                info[b, p] = info[a, -p % n] = name, want
+                if higgs:
+                    self.hwant = want
+                elif want < 1:
+                    continue
+                self.blocks[name] = rows, cols
+                self.want[name] = want
+                if a == b:
+                    self.sym.add(name)
+        self.want.pop("HL", None)
+        assert "HL" in self.blocks, "no Higgs block"
+        self.yuk, self.stk = {}, {}
+        for name, (a, b, h) in {"up": ("Q", "u", "H"), "down": ("Q", "d", "L"), "lep": ("L", "e", "L")}.items():
+            rows, cols = s(a, lp[a]), s(b, lp[b])
+            self.yuk[name] = rows, cols, self.h1 if h == "H" else self.l2
+            ab = [info.get((x, lp[x] % n), (None, 0)) for x in (a, b)]
+            ab = [x if x in self.blocks else None for x, _ in ab]
+            nr = len(rows) - ke((a, lp[a] % n)) + (len(self.blocks[ab[1]][0]) - ke((bar(b), -lp[b] % n)) if ab[1] else 0)
+            nc = len(cols) - ke((b, lp[b] % n)) + (len(self.blocks[ab[0]][0]) - ke((bar(a), -lp[a] % n)) if ab[0] else 0)
+            self.stk[name] = {"A": ab[0], "B": ab[1], "want": min(nr, nc) - ("HL" in ab), "rows": min(nr, nc) == nr and not ke((a, lp[a] % n)), "columns": min(nr, nc) == nc and not ke((b, lp[b] % n)),
+                              "classes": ((a, lp[a] % n), (b, lp[b] % n))}  # fmt: skip
+            if not strong:
+                for x in ab:
+                    if x != "HL":
+                        self.want.pop(x, None)
         self.ent, masks, start = {}, [], [0]
         for k, z in {**self.blocks, **self.yuk}.items():
             shape = tuple(map(len, z))
@@ -65,11 +118,45 @@ class Problem:
         self.masks, self.start = np.concatenate(masks), np.array(start[:-1])
         rng = np.random.default_rng(7)
         self.coef = rng.normal(size=len(start) - 1) + np.sign(rng.normal(size=len(start) - 1))
-        cub = [f for f, o in self.t["first"].items() if o == 0 and len(f) == 3 and c.type[f[2]] == "H"]
+        for k in self.sym:  # a real type: symmetric mass matrix
+            z = self.ent[k][1].reshape(self.ent[k][0])
+            self.coef[z] = self.coef[np.minimum(z, z.T)]
+        cub = [f for f, o in self.t["first"].items() if o == 0 and len(f) == 3 and c.type[f[2]] == "H" and f[0] in self.yuk["up"][0] and f[1] in self.yuk["up"][1]]
         self.cubic = sorted({self.h1.index(f[2]) for f in cub if f[2] in self.h1})
-        part = {"39.0": "41.0", "68.0": "69.0", "84.0": "86.0", "88.0": "89.0"}
-        self.part = [c.of[self.pos(part[c.name[j]])] for j in self.l1]
         self.x = np.random.default_rng(9).uniform(0.6, 1.6, self.n)
+        self.part = [next((j for z in self.eat.get(("L", lp["L"] % n), {}).values() for i, j in z if i == x), None) for x in self.l1]  # partners of the eaten lepton doublet
+
+    def stack(self, m, name, v, bits=None):
+        """Mass matrix of all fermions of one charge with the Higgs direction v; with BITS the eaten combinations are projected out."""
+        z = self.stk[name]
+        (a, b), y = z["classes"], m[name] @ v
+        pr = lambda cl, k: np.eye(k) if bits is None else self.project(cl, bits)  # noqa: E731
+        pa, pb = pr(a, len(y)), pr(b, y.shape[1])
+        top = [pa @ y @ pb]
+        if z["A"]:
+            top.append(pa @ m[z["A"]].T @ pr((bar(a[0]), -a[1] % self.c.mod), len(m[z["A"]])))
+        x = np.hstack(top)
+        if z["B"]:
+            low = pr((bar(b[0]), -b[1] % self.c.mod), len(m[z["B"]])) @ m[z["B"]] @ pb
+            x = np.vstack([x, np.hstack([low, np.zeros((len(low), x.shape[1] - low.shape[1]))])])
+        return x
+
+    def fields(self, cl):
+        return [j for j in self.t["st"].get(cl[0], []) if self.c.phase[j] == cl[1]]
+
+    def project(self, cl, bits):
+        """Projector that removes the combinations eaten in the class cl with the vevs BITS."""
+        f = self.fields(cl)
+        g = np.zeros((len(self.eat.get(cl, {})), len(f)))
+        for k, z in enumerate(self.eat.get(cl, {}).values()):
+            for i, j in z:
+                g[k, f.index(i)] += self.x[j] * bits[j]
+        g = g[np.abs(g).max(1) > 0] if len(g) else g
+        return np.eye(len(f)) - (np.linalg.pinv(g) @ g if len(g) else 0)
+
+    def unbroken(self, bits):
+        """Broken vectors with Standard Model charge that no vev of the set breaks."""
+        return sum(not any(bits[j] for j in z) for z in self.eatk) // 2
 
     def setup_w(self, rows):
         """Exponent table; for each (term, field with exponent 1): the term without the field."""
@@ -112,29 +199,26 @@ class Problem:
                 out[k] = w - r
         u, w, vt = np.linalg.svd(m["HL"])
         r = int((w > 1e-9).sum())
-        if r < 2:
-            out["HL"] = 2 - r
-        if r == 3:
+        if r < self.hwant:
+            out["HL"] = self.hwant - r
+        if r > self.hwant:
             out["mu"] = 1
-        hu, hd = u[:, 2], vt[2]  # with r = 3 the lightest combination
-        if r == 3:  # cheapest repair: judge the Yukawas with the best row
+        if m["HL"].shape[0] == m["HL"].shape[1]:
+            hu, hd = u[:, -1], vt[-1]  # with full rank the lightest combination
+        else:  # some null direction on each side
+            rng = np.random.default_rng(13)
+            hu, hd = (rng.normal(size=len(x) - r) @ x[r:] if len(x) > r else x[-1] for x in (u.T, vt))
+        if r > self.hwant and self.cubic:  # cheapest repair: judge the Yukawas with the best row
             h = min(self.cubic, key=lambda i: int((np.abs(m["HL"][i]) > 0).sum()))
-            hu = np.eye(3)[h]
+            hu = np.eye(len(self.h1))[h]
             out["mu"] = int((np.abs(m["HL"][h]) > 0).sum())
         if not any(abs(hu[i]) > 1e-9 for i in self.cubic):
             out["top"] = 1
-        for k, v in (("up", hu), ("down", hd)):
-            if (x := rk(m[k] @ v)) < 3:
-                out[k] = 3 - x
-        g = np.array([self.x[p] * bits[p] for p in self.part])
-        y = m["lep"] @ hd
-        if g.any():
-            y = y - np.outer(g, g @ y) / (g @ g)
-        else:
-            out["weak"] = 1
-        x = np.vstack([y, m["e0"]])
-        if (x := rk(x)) < 4:
-            out["lep"] = 4 - x
+        if x := self.unbroken(bits):
+            out["weak"] = x
+        for k, v in (("up", hu), ("down", hd), ("lep", hd)):
+            if (x := rk(self.stack(m, k, v, bits))) < self.stk[k]["want"]:
+                out[k] = self.stk[k]["want"] - x
         return out
 
     def fterm(self, s, bits):

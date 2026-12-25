@@ -73,7 +73,7 @@ def main(defs, out):
         seen.setdefault((kind, len(on), cart, full, abs(q[1] - q[2]), json.dumps(short)), []).append([int(v) for v in chi])
     res = {"key": m["key"], "broken vectors": {str(k): v for k, v in Counter(ety).items()}, "protecting characters (one of each conjugate pair)": n, "classes": []}
     for (kind, inv, cart, full, net, short), v in sorted(seen.items(), key=str):
-        r = {"kind": kind, "invariant": inv, "Cartan D = 0 possible": cart, "every U(1) can break": full, "|charge 1 - charge 2| of the neutral fields": net, "vectors that stay massless": json.loads(short), "characters": len(v), "chi": v[0]}
+        r = {"kind": kind, "invariant": inv, "Cartan D = 0 possible": cart, "every U(1) can break": full, "|charge 1 - charge 2| of the neutral fields": net, "vectors that stay massless": json.loads(short), "characters": len(v), "chi": v[0], "all": v}
         res["classes"].append(r)
         print(json.dumps(r))
     ok = [r for r in res["classes"] if r["Cartan D = 0 possible"] and r["every U(1) can break"]]

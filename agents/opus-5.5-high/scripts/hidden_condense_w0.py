@@ -48,7 +48,7 @@ def c28(cache, src, out, only="8"):
             v = np.array([complex(*a) for a in z["v"]])
             V = float((m.residual(wk.real(v), k)[0] ** 2).sum())
             res[f"28 {name} degree {k}"] = {"V": V, **value(m, v, k), "vevs on, terms, weight with W = 1": weight(m, v, k), "largest vev": z["largest vev"], "median vev": z["median vev"]}
-            print(name, k, {a: b if isinstance(b, dict) else float(f"{b:.2g}") for a, b in res[f"28 {name} degree {k}"].items() if a != "by degree"}, flush=True)
+            print(name, k, {a: b if isinstance(b, (dict, tuple)) else float(f"{b:.2g}") for a, b in res[f"28 {name} degree {k}"].items() if a != "by degree"}, flush=True)
     save(out, res)
 
 

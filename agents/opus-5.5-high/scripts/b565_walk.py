@@ -238,6 +238,7 @@ class Phys:
         kn = yn @ b.conj().T
         zero = s < 1e-13
         out["N without mass"], out["lightest N"] = int(zero.sum()), float(s[~zero].min(initial=1))
+        out["N pairs without mass"] = out["N without mass"]
         see = kn[:, ~zero] @ np.diag(1 / s[~zero]) @ (yn @ q.conj())[:, ~zero].T
         dirac = sv(kn[:, zero])[-1] * aw.VH * 1e9 if zero.any() else 0.0
         out["neutrinos, eV"] = sorted((sv(see) * aw.VH**2 / aw.MS * 1e9).tolist())[-3:]
@@ -386,5 +387,59 @@ def walk(path, seed, seconds, out, k=0, starts=0, sup="-", tuned=""):
         finish(d, m, p, c, v, out, name, {"seed": int(seed), "scan": stat})
 
 
+def med(rows):
+    f = {"mu GeV": lambda r: r["mu"] * aw.MS, "top weight": lambda r: r["top weight"], "tuned entry times": lambda r: r["tuned entry times"] or 0, "forces": lambda r: np.min(r["forces"]), "m_S": lambda r: jt.FMS[int(np.argmin(r["forces"]))],
+         "forces, octet and W3 chosen": lambda r: r.get("forces, octet and W3 chosen", np.nan), "y_t": lambda r: r["yu"][2], "charm/top": lambda r: r["yu"][1] / r["yu"][2], "up/top": lambda r: r["yu"][0] / r["yu"][2], "bottom/top": lambda r: r["yd"][2] / r["yu"][2],
+         "strange/bottom": lambda r: r["yd"][1] / r["yd"][2], "tau/bottom": lambda r: r["ye"][2] / r["yd"][2], "log m_S needed, dim 5": lambda r: 10 + r["p5, p6"][0] / 2, "log rate over limit, dim 6": lambda r: r["p5, p6"][1], "nu3 eV": lambda r: r["neutrinos, eV"][2],
+         "Dirac eV": lambda r: r["Dirac, eV"], "N without mass": lambda r: r["N without mass"], "lightest N": lambda r: r["lightest N"], "vector": lambda r: np.min(r["vector"]), **{f"lightest {k}": lambda r, k=k: np.min(r[k]) for k in aw.TYPE if k in rows[0]}}
+    p = np.array([r["points"] for r in rows])
+    with np.errstate(all="ignore"):
+        return {"pass, points 2 to 13": (p == 2).mean(0).round(2).tolist(), "pass or nearly": (p > 0).mean(0).round(2).tolist(), **{k: float(f"{np.median([g(r) for r in rows]):.2g}") for k, g in f.items()}}
+
+
+def rows_of(p, v, seeds=range(100, 112)):
+    out = []
+    for s in seeds:
+        p.draw(np.random.default_rng(s))
+        r = p.numbers(v, True)
+        out.append({k: (x.tolist() if isinstance(x, np.ndarray) else x) for k, x in r.items()} | {"points": points(r)})
+    return out
+
+
+def again(path, out, name, k1=0, draws=2):
+    """A stored vacuum once more: its numbers without and with the tuned H_u, and its shift when the terms of degree K1 are added (drawn) and it is solved again."""
+    q = json.loads(open(out, encoding="utf8").read())
+    rec = q[name]
+    k, v = rec["degree of W"], np.array([complex(*z) for z in rec["v"]])
+    res = {}
+    for tuned in (False, True):
+        d, m, p = setup(path, k, tuned)
+        m.draw(np.random.default_rng(rec["seed"]))
+        V = float((m.residual(wk.real(v), k)[0] ** 2).sum())
+        res["tuned" if tuned else "as it is"] = med(rows_of(p, v)) | {"V": V, "least mass that counts": max(1e-12, 10 * np.sqrt(V))}
+        print(name, "tuned" if tuned else "as it is", res["tuned" if tuned else "as it is"], flush=True)
+    if int(k1):
+        old = {tuple(a): b for a, b in zip(m.x.tolist(), m.c, strict=True)}
+        d, big, p = setup(path, int(k1), False)
+        res["higher degree"] = []
+        for s in range(int(draws)):
+            big.draw(np.random.default_rng(1000 + s))
+            big.c = np.array([old.get(tuple(a), b) for a, b in zip(big.x.tolist(), big.c, strict=True)])
+            big.seen = None
+            assert np.abs(big.f(v, k)[0]).max() < 1e-9
+            x = big.solve(v, big.k, None, 300)[0]
+            x, V = wk.project(big, x, big.k, 60, wk.CUT / 100, 1e-32)
+            a, b = big.broken(np.where(np.abs(x) > aw.TINY, x, 0))
+            h = {"degree": big.k, "V": V, "largest shift": float(np.abs(np.abs(x) - np.abs(v)).max()), "largest vev": float(np.abs(x).max()), "generators broken": [a, b], "as it is": med(rows_of(p, x, range(100, 106)))}
+            p.tuned = True
+            h["tuned"] = med(rows_of(p, x, range(100, 106)))
+            p.tuned = False
+            res["higher degree"].append(h)
+            print(name, "to degree", big.k, h, flush=True)
+    rec["again"] = res
+    with open(out, "w", encoding="utf8") as h:
+        h.write(json.dumps(q, separators=(",", ":"), default=lambda z: z.tolist() if hasattr(z, "tolist") else float(z)) + "\n")
+
+
 if __name__ == "__main__":
-    {"table": table, "walk": walk}[sys.argv[1]](*sys.argv[2:])
+    {"table": table, "walk": walk, "again": again}[sys.argv[1]](*sys.argv[2:])

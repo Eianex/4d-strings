@@ -472,6 +472,27 @@ def greedy(path, points, tag, out, k, tries=60, seconds=600, bare=""):
     cd.greedy(path, out, r["seed"], tries, "", k, seconds, bare)
 
 
+def supports(path, points, tag, out, k, tries=600, top=30, mode="strict"):
+    """Random supports ranked by the masses at a D-flat point, the best solved and certified (chosen_551d_descent.supports), around the zero with TAG."""
+    r = LOAD(points, tag)[0]
+    patch(k, "-", points, tag)
+    cd.supports(path, out, r["seed"], tries, top, k, mode)
+
+
+def table(*files):
+    """One line per certified zero of the files: degree, generators, massless pairs, top, forces, neutrinos; best first."""
+    out = []
+    for f in files:
+        for r in map(json.loads, open(f, encoding="utf8")):
+            if r.get("solved"):
+                n = r["numbers"]
+                out.append((n["massless"] + 20 * (r["generators"][1] - r["generators"][0]), r["degree"], f"{r['generators'][0]}/{r['generators'][1]}", n["massless"], n["N pairs without mass"], round(n["y_t"], 2), n["top weight"], round(n["forces"], 1), f"{n['mu GeV']:.0e}",
+                            f"{n['Dirac eV'][2]:.0e}", sum(n["pass by item"].values()), r["on"], round(r["largest vev"], 2), f"{r['V']:.0e}", r["tag"][-60:]))
+    print("degree, generators, massless pairs, N pairs without mass, y_t, top weight, forces, mu GeV, Dirac eV, items passed (median sum of fractions), fields on, largest vev, V, tag")
+    for z in sorted(out, key=lambda z: (z[1], z[0], -z[10])):
+        print(*z[1:])
+
+
 def descend(path, points, tag, seconds, out, k=10, nseeds=6, chosen=""):
     global FORCES
     patch(k)
@@ -656,6 +677,7 @@ def store(path, source, out, k, *tags):
     for r in map(json.loads, open(source, encoding="utf8")):
         if not r.get("solved") or r["degree"] != k or not any(t in r["tag"] for t in tags):
             continue
+        r = {"seed": r.get("draw"), "high": None} | r
         d, m, _ = setup(path, r["seed"], r["high"], k)
         coef, x = tz.sharp(m), np.asarray(m.x)
         keep = x.sum(1) <= k
@@ -711,4 +733,4 @@ def check(file, point=""):
 
 
 if __name__ == "__main__":
-    {"complete": complete, "exact": exact, "zeros": zeros, "apply": apply, "control": control, "old": old, "base": base, "hidden": hidden, "nu": nu, "climb": climb, "greedy": greedy, "descend": descend, "count": count, "store": store, "check": check}[sys.argv[1]](*sys.argv[2:])
+    {"complete": complete, "exact": exact, "zeros": zeros, "apply": apply, "control": control, "old": old, "base": base, "hidden": hidden, "nu": nu, "climb": climb, "greedy": greedy, "supports": supports, "table": table, "descend": descend, "count": count, "store": store, "check": check}[sys.argv[1]](*sys.argv[2:])

@@ -51,12 +51,12 @@ class Order:
 def main(lab, terms, hc, vevs=None):
     t0 = time.time()
     S = Set(lab, terms, hc, json.loads(vevs) if vevs else None, 1)
-    O = Order(lab, S)
+    order = Order(lab, S)
     ph = lambda i: f"{int(S.z[i]) * 4 / S.E:g}"  # noqa: E731
-    print("F equations: lowest number of vevs", {x: O.lowest((x,)) for x in S.d["n2"]}, round(time.time() - t0), "s", flush=True)
+    print("F equations: lowest number of vevs", {x: order.lowest((x,)) for x in S.d["n2"]}, round(time.time() - t0), "s", flush=True)
     for op in ("D d", "E e", "L H", "six", "W3"):
         a, b = ([i for _, i in r] for r in cr.rows(S.sp, op))
-        m = {(i, j): o for i in a for j in b if (o := O.lowest((i, j))) is not None}
+        m = {(i, j): o for i in a for j in b if (o := order.lowest((i, j))) is not None}
         assert "?" not in m.values()
         ks = sorted(set(m.values()))
         size = {k: match({c for c, o in m.items() if o <= k}, a, b)[0] for k in ks}
@@ -68,7 +68,7 @@ def main(lab, terms, hc, vevs=None):
         a, b, c = ([i for _, i in r if q(i, k)] for r, k in zip(cr.rows(S.sp, op), w, strict=True))
         tot = {}
         for h in c:
-            m = {(i, j): o for i in a for j in b if (o := O.lowest((i, j, h))) is not None}
+            m = {(i, j): o for i in a for j in b if (o := order.lowest((i, j, h))) is not None}
             for k, o in m.items():
                 tot[k] = min(o, tot.get(k, 99))
             print(op, "Higgs", h, "rank up to order", {k: match({x for x, o in m.items() if o <= k}, a, b)[0] for k in sorted(set(m.values()))})

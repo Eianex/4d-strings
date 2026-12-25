@@ -6,7 +6,8 @@ Tables: for every F equation, pair mass and Yukawa entry the supports (sets of v
 rank is 11, no F equation has one term only, and every group of F equations has at least as many independent ratios (tested on
 the whole and by removal), i.e. F = D = 0 is generically solvable with all vevs on, up to KF vevs.
 Score: ranks missing of d (8), e (7), L (7), up, down, leptons (3), sextet, triplet; then the sum of the orders.
-Run: python FILE table LAB.pkl TERMS.pkl HC KF KM OUT.pkl | anneal TABLE.pkl SECONDS SEED OUT.json
+Run: python FILE table LAB.pkl TERMS.pkl HC KF KM OUT.pkl | exact F28.pkl SYM.json TERMS.pkl HC LAB.pkl K TABLE.pkl OUT.pkl
+     python FILE anneal TABLE.pkl SECONDS SEED OUT.json [NEAR]   NEAR: terms with more than NEAR vevs above the lowest do not count
 """
 
 import json
@@ -17,6 +18,32 @@ import time
 import a2cubed_28_challenge_rules as cr
 import numpy as np
 from scipy.optimize import linprog
+
+
+def exact(f28, sym, terms, hc, lab, k, tab, out):
+    """Table with the F equations rewritten from the coefficients: exact ones up to degree 5, random above (none removed)."""
+    from a2cubed_28_z4r_vacuum import Model
+
+    M = Model(f28, sym, terms, hc, int(k), lab)
+    M.draw(np.random.default_rng(0))
+    d = pickle.load(open(tab, "rb"))
+    pos = {i: p for p, i in enumerate(d["on"])}
+    pair = {i: M.img[i] for i in M.raw if M.img[i] != i}
+    eq = {x: set() for x in d["eq"]}
+    for x, c in zip(M.x, M.c, strict=True):
+        if abs(c) < 1e-2:
+            continue
+        ids = [M.raw[i] for i in np.repeat(np.arange(len(M.raw)), x)]
+        for q in range(len(ids)):
+            i = ids[q]
+            rest = ids[:q] + ids[q + 1:]
+            xs = {i, pair.get(i, i)} & set(eq)
+            r = [j if j in pos else pair.get(j) for j in rest]
+            if xs and all(j in pos for j in r):
+                eq[xs.pop()].add(tuple(sorted(pos[j] for j in r)))
+    d["eq"] = {x: sorted(v) for x, v in eq.items()}
+    print("F terms", {x: len(v) for x, v in d["eq"].items()})
+    pickle.dump(d, open(out, "wb"))
 
 
 def table(lab, terms, hc, kf, km, out):
@@ -59,7 +86,8 @@ def table(lab, terms, hc, kf, km, out):
 
 
 class Judge:
-    def __init__(self, path):
+    def __init__(self, path, near=None):
+        self.near = near
         d = self.d = pickle.load(open(path, "rb"))
         self.n = len(d["on"])
         a = d["q"].astype(float) / 432
@@ -84,6 +112,9 @@ class Judge:
         rows, single, out = [], 0, ~mask
         for b, m in self.eq.values():
             ok = (b & out) == 0
+            if ok.any() and self.near is not None:               # only terms close to the largest one can balance it
+                g = m.sum(1)
+                ok &= g <= g[ok].min() + self.near
             k = int(ok.sum())
             if k == 1:
                 single += 1
@@ -158,8 +189,8 @@ class Judge:
         return self.memo[mask]
 
 
-def anneal(path, seconds, seed, out):
-    J, rng, t0 = Judge(path), np.random.default_rng(int(seed)), time.time()
+def anneal(path, seconds, seed, out, near=None):
+    J, rng, t0 = Judge(path, None if near is None else int(near)), np.random.default_rng(int(seed)), time.time()
     seconds = float(seconds)
     on = set(range(J.n))
     c, rec = J.judge(on)
@@ -193,4 +224,4 @@ def anneal(path, seconds, seed, out):
 
 
 if __name__ == "__main__":
-    {"table": table, "anneal": anneal}[sys.argv[1]](*sys.argv[2:])
+    {"exact": exact, "table": table, "anneal": anneal}[sys.argv[1]](*sys.argv[2:])

@@ -4,7 +4,7 @@
 
 # Resultado
 
-**SÍ hasta grado 8 de W y 8 vevs; no más allá.** En el carácter 18 (clase de 58 campos) hay un conjunto de 37 vevs que cumple los seis puntos del criterio. F = D = 0 está resuelto con coeficientes genéricos y V = 3·10⁻¹⁴⁰ (90 cifras). **A 9 vevs el mismo conjunto falla:** aparece un término de W con todos sus campos encendidos. No es, por tanto, un vacío a todo orden.
+**SÍ hasta grado 8 de W y 8 vevs; no más allá.** En el carácter 18 (clase de 58 campos) hay un conjunto de 37 vevs que cumple los seis puntos del criterio. F = D = 0 está resuelto con coeficientes genéricos y V = 3·10⁻¹⁴⁰ (90 cifras). **A 9 vevs el mismo conjunto falla:** aparece un término de W con todos sus campos encendidos. No es, por tanto, un vacío a todo orden. Una segunda búsqueda, que exige todos los monomios de W apagados a todo orden, termina sin ningún conjunto (segunda parte).
 
 **El conjunto:** 0.0 0.1 2.0 4.0 7.2 8.0 9.1 13.0 16.0 26.0 31.0 40.0 41.0 44.0 45.0 46.0 49.0 52.2 53.0 56.0 56.2 56.5 58.0 59.0 61.0 70.0 73.2 74.0 75.0 98.2 98.4 102.0 109.0 109.3 109.5 111.0 113.0 (multiplete.componente).
 
@@ -32,7 +32,7 @@ Los números son «para coeficientes genéricos»: no son predicciones de masas.
 
 # Lo que limita el resultado
 
-1. **Falla a 9 vevs.** El término 9.1·31·40·41·44·58·73.2·98.2·111 está permitido y todo encendido. Pasa todas mis reglas, también la de W → −W; no he calculado su coeficiente. Tampoco he mirado si a grado 9 otros términos ligados por el grupo oculto lo compensan: por el criterio literal, falla.
+1. **Falla a 9 vevs.** El término 9.1·31·40·41·44·58·73.2·98.2·111 está permitido y todo encendido. Pasa todas mis reglas, también la de W → −W; no he calculado su coeficiente. A grado 9 hay siete términos encendidos y no pueden compensarse (segunda parte).
 2. **Los vevs son grandes.** Con W cortado en grado 6 no hay ningún conjunto en las tres clases (tabla de abajo). F = 0 necesita términos de grado 7 u 8, que han de pesar tanto como los bajos. El menor de los máximos hallados es |x| = 0,75, con minutos de búsqueda y sin prueba de que sea el mínimo. La serie en vevs no está bajo control.
 3. **El H_u ligero es una mezcla.** El criterio pedía «el H_u del top cúbico». Aquí es una combinación de 21, que tiene top cúbico, y 83, que no. Lo cuento como cumplido porque contiene 21; con la lectura estricta (H_u = 21 puro) no lo está.
 4. **Un par d muy ligero** (3·10⁻¹¹ y 8·10⁻⁹). No es cero, pero puede ser peligroso. No he mirado desintegración del protón ni acoplamientos.
@@ -84,12 +84,61 @@ Un vacío a todo orden; el coeficiente real de ningún término de grado mayor q
 - R7453 (numerical): *With W cut at degree 6 no set exists in any of the three classes of surviving Z3 characters.*
 - R7454 (numerical): *The classes with 54 and 50 invariant fields have no set up to degree 8 and 8 vevs.*
 - R7455 (numerical): *E62FC0CF2572 has a half turn with W to -W; it forbids no neutral term up to degree 8 but removes mass and Yukawa terms.*
-- R7456 a R7459: sin usar.
+
+# Segunda parte: ningún término de W encendido a ningún orden
+
+**No hay ningún conjunto así en la clase de 58 campos.** El árbol del carácter 18 termina: 303 837 nudos, 1356 s, ninguna hoja sin decidir (*numerical*). Usa las letras `C` y `Z`: F contada con todo el grupo oculto y ningún monomio de W encendido a ningún orden. Las clases de 54 y 50 ya daban «imposible» a grado 8 sin pedir esto último.
+
+**Qué queda cerrado:** los conjuntos con **todos** los monomios de W apagados a todo orden, con F = 0 a grado 8, masas y Yukawas hasta 8 vevs, μ ausente hasta 8 vevs y coeficientes genéricos.
+
+**Qué no queda cerrado:**
+- Conjuntos con monomios encendidos que se compensan dentro de un invariante del grupo oculto, o con un A sin peso común. Este árbol no los mira. No he rehecho el árbol con invariantes: no es barato.
+- Conjuntos que fallan en F a grado 8 y se arreglan con un término de grado 9 o más.
+- Masas que solo aparecen con 9 vevs o más.
+- Puntos no genéricos dentro del toro de un conjunto, y los otros cinco caracteres de cada clase, que no he comprobado.
+
+**Cómo se decide «a ningún orden».** Las ramas se cierran solo con productos explícitos que pasan todas las reglas en enteros, W → −W incluida: 1155 productos, de 9 vevs en adelante. Para probar que no hay ninguno se usan las congruencias sobre el retículo de productos neutros del conjunto. En 600 conjuntos al azar (caracteres 18 y 24) esa prueba nunca declara libre un conjunto que tenga un término hasta grado 8. En coma flotante quedan los rangos genéricos, D = 0 y los programas lineales.
+
+**La obstrucción de grado 9 del conjunto anterior no se puede anular** (*symbolic*, con W cortado en grado 9). Los siete términos encendidos a ese grado contienen todos 31·40·41·44·73.2 y son:
+
+| Invariante oculto | Monomios encendidos |
+|---|---|
+| (9, 44, 56, 73, 98, 109) | 9.1·56.0·98.2·109.5, 9.1·56.0·98.4·109.3, 9.1·56.2·98.2·109.3, 9.1·56.5·98.2·109.0 |
+| ε(44, 73, 98·9) · 58·111 | 9.1·58·98.2·111 |
+| (7, 44, 56, 73, 109) · 102 | 7.2·56.0·102·109.3 |
+| ε(44, 73, 109·8) · 58·102 | 8.0·58·102·109.3 |
+
+1. El segundo invariante, el del término señalado antes, se reduce a un solo monomio en el conjunto. No puede ser cero con todos los campos encendidos.
+2. Los siete vectores de exponentes son linealmente independientes. Σ c_t m_t e_t = 0 obliga a que cada c_t m_t sea cero. Así que las derivadas de W no se anulan a la vez, sean cuales sean los coeficientes, si alguno no es cero.
+3. A grado 8 no hay ningún término encendido que pueda compensarlos. Con términos de grado 10 o más no lo he mirado.
+
+Por tanto el punto de grado 8 no se extiende a grado 9 con los mismos 37 campos encendidos. Podría hacerlo un conjunto distinto.
+
+**Pasos 2 y 3 (nuevo vacío y protón):** no se hacen, porque no hay conjunto nuevo.
+
+**Títulos propuestos:**
+- R7456 (numerical): *In the class of 58 invariant fields no set keeps every monomial of W off at all orders and passes F at degree 8, D = 0, all masses, rank-3 Yukawas and no mu to 8 vevs.*
+- R7457 (symbolic): *On the 37-vev set of R7450 the seven terms of degree 9 have independent exponents, so dW = 0 has no solution with all 37 fields on and W cut at degree 9.*
+- R7458 (symbolic): *A set of neutral fields has no term of W at any order if the congruences of the selection rules have no solution on the lattice of its neutral products.*
+- R7459: sin usar.
+
+# Cómo comprobar esto desde fuera
+
+Basta el espectro publicado de E62FC0CF2572 (caso 13, orden 0, torsión 2) y reglas de selección propias. Los nombres multiplete.componente se traducen con `e62f_set_labels.py`. Afirmaciones mínimas que hay que recalcular con otro código:
+
+1. **Carácter:** el índice 18 deja 58 componentes neutras invariantes; el 22, 54; el 24, 50.
+2. **Listas:** términos de W de grado 3 a 8: 15, 30, 9, 138, 358, 510 (carácter 18); 11, 16, 33, 61, 122, 361 (22); 11, 16, 22, 33, 70, 205 (24).
+3. **Conjunto de 37 vevs:** ningún término de W encendido hasta grado 8; 19 ecuaciones F, con el número de términos de `e62f_set_certificate.json`; 18 independientes y resolubles.
+4. **D = 0:** las fracciones |v|² del mismo archivo, sumadas con las cargas, dan −Tr q en las 22 direcciones.
+5. **Matrices:** el orden mínimo de cada entrada, en el mismo archivo; en H × L los ceros dejan rango 2 hasta 8 vevs.
+6. **Punto numérico:** `e62f_set_points.jsonl` tiene los vevs con 30 cifras. Los coeficientes no están guardados: salen de la semilla y de mi base de invariantes. Otro código debe resolver F = D = 0 con los suyos.
+7. **W → −W:** los cinco términos de masa de 18.0 × 17.0 a 8 vevs en el carácter 22 están prohibidos. Es lo único que cierra esa clase sin árbol.
+8. **Grado 9:** exactamente los siete términos de la tabla, con rango 7.
+9. **Árboles:** las negativas de grado 6 en las tres clases, de grado 8 en 22 y 24, y a todo orden en 18. Otro método (un programa entero, por ejemplo) vale más que repetir mi árbol.
 
 # Siguiente paso exacto
 
-Repetir el árbol del carácter 18 a grado 8 con las letras `C` y `Z` (cuenta de F con todo el grupo y ningún término de W encendido a ningún orden) en `e62f_set_tree.py`. Si sale un conjunto, pasar `e62f_set_point.py` y bajar |x|. Si el árbol termina sin él, la clase de 58 queda cerrada a todo orden en W para la parte A, y con ella el contenido hasta 8 vevs en las masas.
-
+Cambiar en el árbol del carácter 18 la condición «monomio apagado» por «invariante oculto nulo en el conjunto»: la letra `X` ya lo hace hasta grado 8 para los monomios con rivales. Falta contar juntas las ecuaciones de los campos encendidos y de los apagados en un punto donde esos invariantes se anulan.
 # Archivos
 
 `scripts/e62f_set_*.py`; `data/e62f_set_certificate.json` (fracciones, ecuaciones, un producto por entrada), `e62f_set_points.jsonl` (los dos puntos), `e62f_set_trees.jsonl`, `e62f_set_orders.jsonl`.

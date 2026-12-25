@@ -199,7 +199,7 @@ class Deep:
             t = [self.on[i] for i in np.repeat(np.arange(n), x)]
             if self.fine(t):
                 return int(x.sum()), {c.name[self.on[i]]: int(x[i]) for i in np.flatnonzero(x)}
-            for k, (to, ph, w, den) in enumerate(acts):
+            for k, (to, ph, w, den) in enumerate(acts):  # noqa: B007  k is used below
                 same = all(to[i] >= 0 and x[to[i]] == x[i] for i in np.flatnonzero(x))
                 if same and (int(np.dot(ph, x)) - w) % den:
                     break

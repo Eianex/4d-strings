@@ -15,6 +15,7 @@ import a2cubed_51_cone as co
 import a2cubed_check_models as cm
 import a2cubed_proton_sym as ps
 import a2cubed_rank_fields as rf
+import a2cubed_rank_tests as rt
 import mu_nogo_identity as mi
 import numpy as np
 
@@ -29,11 +30,21 @@ def model(defs, check, name):
         o, t = ps.rows(check)[row][:2]
     f = rf.load(defs, row, o, t)
     for m in f.mult:
-        assert len(set(m["types"])) == 1
         m["type"] = m["types"][0]
     g = ps.Group(f)
     co.load = lambda _: (f, g)
-    return co.Model(name), f, g
+    m = co.Model(name)
+    if any(len(set(x["types"])) > 1 for x in f.mult):  # hypercharge inside a hidden group (content 5): types by component
+        m.cubic_up = lambda: by_component(f, m)
+    return m, f, g
+
+
+def by_component(f, m):
+    """[(Q, u, H_u)] of the cubic top couplings when the components of one multiplet have different types."""
+    st = rt.Study(f)
+    st.up()
+    at = {tuple(c): i for i, c in enumerate(m.g.comp)}
+    return [(at[tuple(st.Q[q])], at[tuple(st.u[u])], at[tuple(st.H[h])]) for h, q, u in np.argwhere(np.abs(st.Y) > 0).tolist()]
 
 
 class Bound(co.Programme):

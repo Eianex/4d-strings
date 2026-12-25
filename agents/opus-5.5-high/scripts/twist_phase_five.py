@@ -214,3 +214,56 @@ def nu_of(y, x):
 
     m = mp.mpc(complex(x))
     return complex(mp.ellipf(mp.asin(mp.sqrt(mp.mpc(complex(y)) / m)), m) / (2 * mp.ellipk(m)))
+
+
+def continued(five, nr=16, nt=12, n=8, u0=0.2, deg=6, cut_check=True):
+    """The same integral with the corner x' -> 0 of each channel continued analytically (zero momentum: power divergences and
+    marginal terms whose angular average vanishes). With r = R u^12 the radial integrand is J(u) = u^p0 (c_0 + c_1 u^2 + ...):
+    numerical on u0 < u < 1, the fitted series integrated term by term on 0 < u < u0 (u^-1 gives c (log R / 12 + log u0), its pole dropped).
+    Returns (integral, diagnostics): worst misfit of the series at a held-out point, size of the dropped pole relative to the integral scale,
+    leading exponents p0 by channel."""
+    ch = [five.channel(o) for o in ("abcd", "adcb", "dbca")]
+    if not any(len(c["lev"][1]) for c in ch):
+        return 0.0, {"zero levels": True}
+    g, wg = np.polynomial.legendre.leggauss(nr)
+    th, wth = np.polynomial.legendre.leggauss(nt)
+    un, wn = u0 + (1 - u0) * (g + 1) / 2, wg * (1 - u0) / 2
+    us = np.linspace(0.5 * u0, 1.2 * u0, 2 * deg + 4)
+    hold = 0.35 * u0
+    tot, pole, scale, misfit, p0s = 0, 0, 0, 0.0, []
+
+    def J(c, ai, Ri, u):
+        r = Ri * u**12
+        x = r * np.exp(1j * ai)
+        nu, w = half_torus(modulus(x), n)
+        return (w * five.value(c, x, nu)[1]).sum() * r * Ri * 12 * u**11
+
+    for c in ch:
+        if not len(c["lev"][1]):
+            p0s.append(None)
+            continue
+        v = [abs(J(c, 0.9, 1.0, u)) for u in (0.5 * u0, 0.25 * u0)]
+        p0 = int(np.round(np.log(v[1] / v[0]) / np.log(0.5) / 2)) * 2 + 1 - 2    # odd powers of u; one lower power allowed in the fit
+        p0s.append(p0)
+        for lo, hi in ((-np.pi, -np.pi / 3), (-np.pi / 3, 0), (0, np.pi / 3), (np.pi / 3, np.pi)):
+            a = (hi + lo) / 2 + (hi - lo) / 2 * th
+            R = np.where(np.abs(a) < np.pi / 3 + 1e-9, 0.5 / np.cos(a), 1.0)
+            for ai, Ri, wi in zip(a, R, wth * (hi - lo) / 2, strict=True):
+                outer = sum(wj * J(c, ai, Ri, uj) for uj, wj in zip(un, wn, strict=True))
+                gs = np.array([J(c, ai, Ri, u) * u ** (-p0) for u in us])
+                t = (us / u0) ** 2
+                co = np.linalg.lstsq(np.vander(t, deg + 1, increasing=True).astype(complex), gs, rcond=None)[0]
+                jh = J(c, ai, Ri, hold) * hold ** (-p0)
+                fit = sum(ck * (hold / u0) ** (2 * k) for k, ck in enumerate(co))
+                misfit = max(misfit, abs(fit - jh) / (abs(jh) + 1e-300))
+                inner = 0
+                for k, ck in enumerate(co):
+                    e = p0 + 2 * k + 1
+                    if e == 0:
+                        inner += ck * u0 ** (p0 + 1) * (np.log(Ri) / 12 + np.log(u0))      # ck: coefficient of (u/u0)^(2k) u^p0, 2k = -p0 - 1
+                        pole += wi * ck * u0 ** (p0 + 1)
+                    else:
+                        inner += ck * u0 ** (p0 + 1) / e
+                tot += wi * (outer + inner)
+                scale += wi * abs(outer + inner)
+    return tot, {"misfit": float(misfit), "pole / scale": float(abs(pole) / (scale + 1e-300)), "p0": p0s, "scale": float(scale)}

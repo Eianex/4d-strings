@@ -4,7 +4,10 @@ r"""Controls of the fixed twist-field phase (task twist-phase).
 susy  FIELDS.pkl                 every quartic with two twist fields, twist fields as bosons against twist fields as fermions
 four  FIELDS.pkl OUT.json [all]  every quartic with four twist fields: assignments of pictures, crossing with ratio 1,
                                  gauge identity, one-sign control ("all": the 24 assignments of every non-zero monomial)
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE susy|four ...
+five  FIELDS.pkl OUT.json ASSIGNMENT...   terms with four twist fields and one untwisted field; ASSIGNMENT = "a,b,c,d|E|pc,pd|pe":
+                                 twist fields a, b in picture -1/2, c, d in pictures pc, pd, E in picture pe; mu = I / (2 pi)^2,
+                                 direct integral (if every corner converges) and analytically continued integral, two grids
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE susy|four|five ...
 """
 
 import itertools
@@ -112,5 +115,45 @@ def four(path, out, mode=""):
                "controls": res, "lambda": [[list(map(int, q)), round(z.real, 7) + 0.0] for q, z in sorted(lam.items())]}, open(out, "w"), separators=(",", ":"))
 
 
+def five(path, out, *cases):
+    import twist_phase_five as tf
+
+    d, amp, form = load(path)
+    rec = []
+    for case in cases:
+        ids, e, pics, pe = (tuple(int(x) for x in y.split(",")) for y in case.split("|"))
+        e, pe = e[0], pe[0]
+        t0 = time.time()
+        row = {"twist fields (-1/2, -1/2, c, d)": ids, "E": e, "pictures of c, d": pics, "picture of E": pe, "pieces": 0}
+        for grid in ((12, 8, 6), (16, 12, 8)):
+            direct, cont, conv, diag = 0, 0, 9.0, []
+            for n, v, w in amp.terms(e, pe, 0, True):
+                k = 0
+                while True:
+                    f = tf.Five(form, ids, (n, v), pics, 12.0, k)
+                    k += 1
+                    if not f.ok:
+                        break
+                    assert not f.excited, "excited twist field: not implemented"
+                    z, c = f.integral(*grid)
+                    zc, dg = tf.continued(f, *grid)
+                    conv = min(conv, c)
+                    direct += complex(w) * f.weight * z
+                    cont += complex(w) * f.weight * zc
+                    diag.append(dg)
+                    row["pieces"] += grid == (12, 8, 6)
+            key = "grid " + " ".join(map(str, grid))
+            mis = max((x.get("misfit", 0.0) for x in diag), default=0.0)
+            pole = max((x.get("pole / scale", 0.0) for x in diag), default=0.0)
+            row[key] = {"mu direct": [float((direct / (2 * np.pi) ** 2).real), float((direct / (2 * np.pi) ** 2).imag)],
+                        "mu continued": [float((cont / (2 * np.pi) ** 2).real), float((cont / (2 * np.pi) ** 2).imag)],
+                        "least exponent margin at the twist points": conv, "worst misfit of the series": mis, "dropped pole / scale": pole,
+                        "leading powers p0": [x.get("p0") for x in diag]}
+            print(case, key, json.dumps(row[key]), f"{time.time() - t0:.0f} s", flush=True)
+        rec.append(row)
+        json.dump({"note": "d^5 W / (g_st^3 alpha') for terms with four twist fields and one untwisted field, E16B8B00F3E2; direct integral is only valid if every corner converges (see the report).", "cases": rec},
+                  open(out, "w"), indent=1, default=int)
+
+
 if __name__ == "__main__":
-    {"susy": susy, "four": four}[sys.argv[1]](*sys.argv[2:])
+    {"susy": susy, "four": four, "five": five}[sys.argv[1]](*sys.argv[2:])

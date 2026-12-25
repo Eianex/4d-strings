@@ -243,3 +243,27 @@ Dimensión 4 del protón (udd, QLd, LLe, L H_u): prohibida a todo orden si el ca
 - Un carácter por grupo de caracteres, como en la rama base; los grupos se ordenan por la clasificación que ya dio `allorders-scan`.
 - Reglas de selección comprobadas contra coeficientes exactos solo a orden cúbico.
 - Kähler canónico. Sin umbrales de cuerda en las fuerzas.
+
+# Adenda (segunda parte): criterio, escrito y subido antes de calcular
+
+IDs R7734 a R7739, solo propuestas. Mismas reglas y mismos programas; lo que cambie se dirá.
+
+**Paso 1. 0EF54B38C4FD: materia del carácter 36 con el grupo del Modelo Estándar.**
+- *Búsqueda.* (a) Desde el punto 16,0 del carácter 36: se encienden con valores pequeños al azar los campos compañeros de los vectores con hipercarga que deja sin romper y se vuelve a resolver (F, luego D por la órbita, luego los dos), 60 intentos. (b) Búsqueda nueva en los caracteres 36, 16, 47, 14, 58, 77 y 3, cuatro sorteos nuevos de W cada uno, ordenando los ceros primero por «ningún vector con carga sin romper y ningún U(1) de más sobre campos con carga».
+- *Objetivo:* rangos 3, 3, 3, μ = 0 al orden coherente, como mucho dos pares sin masa, y exactamente el grupo del Modelo Estándar. Si no sale, se da el cero con el grupo correcto de menos pares sin masa y rangos mayores, y se dice que el objetivo no se alcanzó; «no encontrado» con su alcance, no «no existe».
+- *Certificado:* V < 1e-50 y cada ecuación por debajo de 1e-30 de la suma de los módulos de sus términos, a 90 cifras.
+- *Cuenta, en tres columnas separadas:* (a) números que eligen el punto: direcciones planas reales que no son gauge, del rango del jacobiano; (b) masas puestas a mano fuera de lo que da el vacío: pares sin masa al orden coherente, μ si se ajusta, y los 3 comunes; (c) estados ligeros que la puntuación deja fuera: campos neutros sin masa (pares e impares), vectores ocultos sin romper, y cualquier otro estado ligero que no entre en las 13.
+
+**Paso 2. Neutrinos en ese punto, solo este contenido.** Matriz de masas de los fermiones neutros impares bajo la paridad: las componentes neutras de los dobletes L de la fase de los leptones, las de los dobletes H que se emparejan con ellos, y los singletes impares N. Entradas: L × H (masa, hasta 6 vevs), L × H_u ligero × N (Yukawa, hasta 5 vevs, por v = 174 GeV), N × N (hasta 6 vevs). Todo con mpmath a 50 cifras, coeficientes exactos del sorteo.
+- *Sin masa:* valor singular por debajo de 1e-30 del mayor, contado a 50 cifras. No se usa ningún umbral de doble precisión.
+- *Resultado:* cuántos N sin masa; los tres estados más ligeros con componente de doblete y su masa en eV; «Majorana» si el estado no tiene compañero sin masa, «Dirac» si se empareja con un N sin masa. Reproducida si hay exactamente tres estados ligeros de doblete con el más pesado entre 0,03 y 0,5 eV; se da el número en cualquier caso. Cuatro sorteos de los coeficientes de materia.
+- No incluido, y se dice: acoplos H × L(fase de H_d) × N con el vev de H_d, y términos por encima de esos órdenes.
+
+**Paso 3. 0D0A9B9832EE, carácter 41: ¿son ceros?** Newton entero en mpmath (jacobiano y pseudoinversa a 60 cifras, valores singulares cortados en 1e-25 del mayor), sobre los candidatos 6,0, 4,0, 5,0, 7,0 y 7,1. Se da el espectro de valores singulares del jacobiano en el punto.
+- *Cero de verdad:* V < 1e-50 y cada ecuación por debajo de 1e-30 de sus términos.
+- *No es cero:* el residuo se para por encima de eso con el jacobiano entero en multiprecisión.
+- Si la convergencia es lineal por un valor singular casi nulo, se dice: es un cero degenerado si llega; si no llega en 60 pasos, queda «sin decidir» con el ritmo. Con un cero, sus 13 comprobaciones se repiten y la fila de la tabla se actualiza.
+
+**Paso 4. El ayudante heredado.** `local-b565-second` @ 0de119fb: su `Full` agrupaba los multipletes ocultos por pesos del Modelo Estándar y era demasiado estricto cuando una raíz oculta lleva hipercarga. Para mis reglas (`e62f_set_rules.py`): por contenido, cuántas raíces de los factores ocultos llevan hipercarga y cuántos multipletes tienen componentes de tipos distintos; y una prueba directa en los términos con campos con carga: para 300 productos al azar de multipletes con algún campo con carga, que la respuesta de `exists` coincida con la invariancia bajo todas las raíces (incluidas las que llevan hipercarga) calculada aparte con las matrices de subida. Si no coincide, se cuenta cuántas entradas de materia cambian en los cinco puntos de la tabla y se repiten.
+
+**Paso 5, si queda tiempo.** Continuación a grado 9 del mejor punto del paso 1; después E7640B694C90, FB6C0481D80E, E16B8B00F3E2 y el contenido 10, en ese orden, con el mismo método.

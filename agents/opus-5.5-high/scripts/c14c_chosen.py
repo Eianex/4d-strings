@@ -37,6 +37,7 @@ import chosen_551d_solve as cs0
 import chosen_review_forces as cf
 import numpy as np
 import vacua_recheck as vr
+from scipy.optimize import linprog
 
 KEY, GST, LOW = "C14C91A0588D", 1.12, 7
 QUARTIC, VACUA = ru.DATA / "c14c_chosen_quartic.json", ru.DATA / "a2cubed_alist_vacua.json"
@@ -525,6 +526,67 @@ def keep(path, points, tag, out, k, fields, tries=200, seconds=600):
     print(json.dumps(stat), round(time.time() - t0), "s", flush=True)
 
 
+def window(path, points, tag, out, k, fields, tries=6, seconds=900):
+    """Every support whose fields that are off are a subset of FIELDS (names joined by ";"): one-term equations (none: F = 0 can hold), pairs without mass at generic vevs,
+    and, for the supports with neither, TRIES starts of the solver with the certificate. Draw of the zero with TAG."""
+    import itertools
+
+    k = int(k)
+    patch(k)
+    r, v0 = LOAD(points, tag)
+    d, m, p = setup(path, r["seed"], r["high"], k)
+    names = [str(a) for a in d["keys"]]
+    may = [names.index(a.strip()) for a in fields.split(";")]
+    so.lm(m, v0, k, steps=0)
+    x = np.asarray(m.x)
+    x = x[x.sum(1) <= k]
+    rng, t0, stat, good = np.random.default_rng(8000 + k), time.time(), Counter(), []
+    gen = 0.2 * np.exp(2j * np.pi * rng.random(m.n)) * (0.5 + rng.random(m.n))
+    for size in range(len(may) + 1):
+        for off in itertools.combinations(may, size):
+            on = np.ones(m.n, bool)
+            on[list(off)] = False
+            if cd.singles(x, on):
+                stat["with a one-term equation"] += 1
+                continue
+            stat["without one-term equations"] += 1
+            ids = np.flatnonzero(on)                                     # largest t with |v|^2 >= t on every field that is on, D = 0 and |v| <= 0.3: a linear programme
+            lp = linprog(np.r_[np.zeros(len(ids)), -1.0], A_ub=np.c_[-np.eye(len(ids)), np.ones(len(ids))], b_ub=np.zeros(len(ids)), A_eq=np.c_[m.Q[ids].T, np.zeros(m.Q.shape[1])], b_eq=m.xi,
+                         bounds=[(0, 0.09)] * len(ids) + [(None, None)], method="highs")
+            if lp.status != 0 or lp.x[-1] < 1e-9:
+                stat["of those, no D-flat point with every field on"] += 1
+                continue
+            less = int(measure(d, p, np.where(on, gen, 0), k, 100)[0]["massless"])
+            stat[f"of those, D-flat point and {less} pairs without mass at generic vevs"] += 1
+            print("off", [names[i] for i in off], f"| no one-term equation | D-flat with least |v| {np.sqrt(lp.x[-1]):.3f} | pairs without mass at generic vevs:", less, flush=True)
+            if less == 0:
+                good.append((on, lp.x[:-1]))
+    print(json.dumps(stat), flush=True)
+    with open(out, "a", encoding="utf8") as h:
+        for on, centre in good:
+            ids = np.flatnonzero(on)
+            for n in range(int(tries)):
+                if time.time() - t0 > float(seconds):
+                    break
+                y = aw.bw.flat_point(m.Q[ids], m.xi, centre * np.exp(0.5 * (n > 0) * rng.normal(size=len(ids))))
+                if y is None or y.max() > 0.3:
+                    stat["not D-flat"] += 1
+                    continue
+                w = np.zeros(m.n, complex)
+                w[ids] = np.sqrt(y) * np.exp(1j * np.where(v0[ids] != 0, np.angle(v0[ids]), 2 * np.pi * rng.random(len(ids))))
+                z, e, big_v = cd.settle(m, w, k)
+                name = f"window degree {k} off {[names[i] for i in np.flatnonzero(~on)]} try {n}"
+                if not (e < 1e-9 and np.abs(z).max() < 0.6):
+                    stat["no zero"] += 1
+                    print(name, f"least squares V {big_v:.1e} largest vev {np.abs(z).max():.2f}: no zero", flush=True)
+                    continue
+                rec = finish(d, m, p, z, k, name, h, {"seed": r["seed"], "high": r["high"], "from": r["tag"], "fields on at the start of the solver": len(ids)})
+                stat["certified" if rec["solved"] else "zero in double only"] += 1
+                if rec["solved"]:
+                    print("    off at the end:", [names[i] for i in np.flatnonzero(np.array([complex(*a) for a in rec["v"]]) == 0)], flush=True)
+    print(json.dumps(stat), round(time.time() - t0), "s", flush=True)
+
+
 def supports(path, points, tag, out, k, tries=600, top=30, mode="strict"):
     """Random supports ranked by the masses at a D-flat point, the best solved and certified (chosen_551d_descent.supports), around the zero with TAG."""
     r = LOAD(points, tag)[0]
@@ -786,4 +848,4 @@ def check(file, point=""):
 
 
 if __name__ == "__main__":
-    {"complete": complete, "exact": exact, "zeros": zeros, "apply": apply, "control": control, "old": old, "base": base, "hidden": hidden, "nu": nu, "climb": climb, "greedy": greedy, "keep": keep, "supports": supports, "table": table, "descend": descend, "count": count, "store": store, "check": check}[sys.argv[1]](*sys.argv[2:])
+    {"complete": complete, "exact": exact, "zeros": zeros, "apply": apply, "control": control, "old": old, "base": base, "hidden": hidden, "nu": nu, "climb": climb, "greedy": greedy, "keep": keep, "window": window, "supports": supports, "table": table, "descend": descend, "count": count, "store": store, "check": check}[sys.argv[1]](*sys.argv[2:])

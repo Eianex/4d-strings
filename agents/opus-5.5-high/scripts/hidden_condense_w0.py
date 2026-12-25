@@ -5,6 +5,7 @@ The coefficients are drawn again from the stored seeds; V < 1e-28 at the stored 
 in units of alpha'^(-3/2) (canonical fields, coefficients of order one). m_3/2 = e^(K/2) |W| / M_P^2 = |W| U^3 / M_P^2 / sqrt(2 Re S), U = 1.36e18 GeV, x = 10.
 `cancel`: |W| over the sum of the moduli of its terms. Error of <W> from V: about sqrt(V) |v|.
 Run: python FILE 28 CACHE.pkl tuned28.json OUT.json [DEGREE]     python FILE b565 TABLE.pkl b565_vacua.json CLASS OUT.json
+     python FILE next TABLE.pkl b565_vacua.json CLASS OUT.json      (table with a larger degree: does a weight with W = 1 exist on the vevs, and size of the first terms beyond it)
 """
 
 import json
@@ -73,5 +74,48 @@ def b565(table, src, cls, out):
     save(out, res)
 
 
+def weight(m, v, k, cut=1e-9):
+    """(vevs on, terms made of them up to degree k, is there a weight that gives 1 to all of them?)."""
+    x = np.asarray(m.x)
+    on = np.flatnonzero(np.abs(v) > cut)
+    off = np.setdiff1d(np.arange(x.shape[1]), on)
+    s = x[(x.sum(1) <= k) & (x[:, off].sum(1) == 0)][:, on].astype(float)
+    if not len(s):
+        return len(on), 0, True
+    w = np.linalg.lstsq(s, np.ones(len(s)), rcond=None)[0]
+    return len(on), len(s), bool(np.abs(s @ w - 1).max() < 1e-8)
+
+
+def beyond(table, src, cls, out):
+    """With a weight up to degree 8 and F = 0, W changes at first order only by the new terms: |W_d| at the old vevs, median of 20 draws."""
+    import pickle
+
+    import a2cubed_alist_walk as aw
+
+    with open(table, "rb") as h:
+        d = pickle.load(h)
+    res = {}
+    for name, r in json.loads(Path(src).read_text()).items():
+        if f"class {cls}," not in name:
+            continue
+        v = np.array([complex(*a) for a in r["v"]])
+        e = {"vevs on": int((np.abs(v) > 1e-9).sum()), "degrees": {}}
+        for k in range(8, 13):
+            m = aw.Pot(d, k)
+            m.draw(np.random.default_rng(1000))
+            if k > 8 and int(np.asarray(m.x).sum(1).max()) < k:
+                break
+            z = []
+            for s in range(20):
+                m.draw(np.random.default_rng(1000 + s))
+                t = m.c * (np.append(v, 1)[m.pad(np.asarray(m.x))].prod(1)) * (m.x.sum(1) == k)
+                z.append(abs(t.sum()))
+            w = float(np.median(z))
+            e["degrees"][k] = {"terms": weight(m, v, k)[1], "weight with W = 1": weight(m, v, k)[2], "|W_k| median": w, "m_3/2 (GeV)": w * U**3 / MP**2 / sqrt(2 * X / 4 / pi)}
+        res["next: " + name] = e
+        print(name, e, flush=True)
+    save(out, res)
+
+
 if __name__ == "__main__":
-    {"28": c28, "b565": b565}[sys.argv[1]](*sys.argv[2:])
+    {"28": c28, "b565": b565, "next": beyond}[sys.argv[1]](*sys.argv[2:])

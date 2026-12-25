@@ -475,7 +475,19 @@ def degree(data, src, out, dmax, keys):
             fo.write(json.dumps(res, separators=(",", ":")) + "\n")
 
 
+def moduli(data, out, keys):
+    """Massless singlets of zero left momentum (geometric moduli of the untwisted sector) and fields without any gauge charge, per content."""
+    se.DATA, res = Path(data), {}
+    for key in keys.split(","):
+        m = Content(key)
+        res[key] = {"fields without gauge charge": sum(not np.any(q) for x in m.f.mult for q in x["high"]), "fields": len(m.f.mult), "rank": int(m.c.rk), "hidden": [f"{k}_{lv}" for k, lv in zip(m.kinds, m.level, strict=True)]}
+    print(Counter(r["fields without gauge charge"] for r in res.values()), Counter(r["rank"] for r in res.values()))
+    Path(out).write_text(json.dumps(res) + "\n")
+
+
 if __name__ == "__main__":
+    if sys.argv[1] == "moduli":
+        moduli(*sys.argv[2:5])
     if sys.argv[1] == "degree":
         degree(*sys.argv[2:6], sys.argv[6] if len(sys.argv) > 6 else "")
     if sys.argv[1] == "scan":

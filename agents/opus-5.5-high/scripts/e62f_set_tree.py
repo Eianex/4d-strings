@@ -8,7 +8,7 @@ X  (instead of 1) several components of a multiplet may be on. Then a term of W 
    coefficient of each hidden invariant is free, so by Bertini all invariants vanish at a solution with a common weight. The count G is not used, mu only with single components.
 C  at the leaves: count of the F equations with the coefficients tied by the whole hidden group (e62f_set_full.Full.count)
 Z  no term of W with every field on at ANY order (integer programme for the fields already on; closed only with an explicit term)
-Run: python FILE LABELS.pkl TERMS.pkl CHAR DEGREE WHAT SECONDS OUT.jsonl
+Run: python FILE LABELS.pkl TERMS.pkl CHAR DEGREE WHAT SECONDS OUT.jsonl [AMP.pkl RULE.json: half turn, with Z]
 """
 
 import itertools
@@ -17,15 +17,15 @@ import sys
 import time
 
 import numpy as np
-from e62f_set_deep import Deep
+from e62f_set_deep import Deep, closed
 from e62f_set_full import Full
-from e62f_set_rules import guard, memory, minimal
+from e62f_set_rules import Half, guard, memory, minimal
 from e62f_set_search import ONE, Problem
-from scipy.optimize import nnls
+from scipy.optimize import linprog, nnls
 
 
 class Tree:
-    def __init__(self, p, what, seconds):
+    def __init__(self, p, what, seconds, extra=()):
         self.p, self.what, self.end = p, what, time.time() + seconds
         c, group = p.c, {}
         self.group = np.zeros(len(p.ex), int)
@@ -39,8 +39,10 @@ class Tree:
             self.mur = np.random.default_rng(5).normal(size=len(self.mu))
         self.full = Full(p, 1.0) if "C" in what else None
         self.nodes, self.sets, self.why = 0, [], {}
+        self.tried = {}
         self.bias = np.ones(p.n)  # order of the branches only
-        self.seen, self.high, self.odd = {}, [], 0
+        self.seen, self.odd, self.programme, self.orders, self.unknown = {}, 0, 0, {}, []
+        self.long, self.safe, self.half = np.zeros(0, np.uint64), np.zeros(0, np.uint64), Half(p.c, *extra) if extra else None
         self.all = np.uint64((1 << p.n) - 1)
         fam = lambda ids: np.concatenate([p.masks[p.start[i] : (p.start[i + 1] if i + 1 < len(p.start) else len(p.masks))] for i in ids])  # noqa: E731
         self.need = []
@@ -63,7 +65,7 @@ class Tree:
         ok = (self.p.wm & off) == 0
         if "X" in self.what:
             ok &= np.bincount(self.group[ok], minlength=len(self.group))[self.group] == 1
-        return self.p.wm[ok]
+        return np.concatenate([self.p.wm[ok], self.long[(self.long & off) == 0]])
 
     def ranks(self, u):
         """First wanted rank that the fields u cannot reach, or None."""
@@ -137,24 +139,45 @@ class Tree:
             a = p.a[:, p.bits(u)]
             if nnls(a, p.b)[1] > 1e-7:
                 return self.close("D")
-        if "Z" in self.what and self.ever(on):
+        if "Z" in self.what and on and self.ever(on):
             return self.close("W at some order")
         return on, off
 
     def ever(self, on):
-        """Is some term of W, of any order, made only of the fields `on`?"""
-        if int(on) not in self.seen:
-            if any((k & int(on)) == k for k in self.high):
-                self.seen[int(on)] = True
-            else:
-                c = self.p.c
-                z = Deep(c, [c.v[i] for i in np.flatnonzero(self.p.bits(on))]).least((), seconds=30) if on else None
-                self.odd += isinstance(z, str)
-                self.seen[int(on)] = isinstance(z, tuple)
-                if isinstance(z, tuple):  # a proof: an explicit term
-                    self.high.append(sum(1 << c.of[self.p.pos(x)] for x in z[1]))
-        return self.seen[int(on)]
-
+        """True: an explicit term of W, of any order, is made only of the fields `on`. False: proof that there is none. None: neither."""
+        p, c = self.p, self.p.c
+        if ((self.long & ~on) == 0).any():
+            return True
+        if ((on & ~self.safe) == 0).any():
+            return False
+        if int(on) in self.seen:
+            return None
+        b = p.bits(on)
+        q = p.a[:, b].T
+        r = linprog(np.zeros(q.shape[1]), A_ub=-q, b_ub=-np.ones(len(q)), bounds=[(None, None)] * q.shape[1])
+        if r.status == 0:  # covector positive on all charges: no neutral monomial at all; it covers more fields
+            self.safe = np.append(self.safe, np.uint64(sum(1 << int(i) for i in np.flatnonzero(r.x @ p.a > 1e-6))))
+            return False
+        f = [c.v[i] for i in np.flatnonzero(b)]
+        if closed(c, self.half, f, p.a[:, b]):
+            self.safe = np.append(self.safe, on)
+            self.programme += 1
+            return False
+        for i in self.rng.permutation(np.flatnonzero(b)):  # a smallest set that is still open: its products are few
+            b[i] = False
+            if not b.any() or closed(c, self.half, [c.v[k] for k in np.flatnonzero(b)], p.a[:, b]):
+                b[i] = True
+        f = [c.v[i] for i in np.flatnonzero(b)]
+        if tuple(f) not in self.tried:
+            self.tried[tuple(f)] = Deep(c, f, self.half).term()
+        z = self.tried[tuple(f)]
+        if isinstance(z, tuple):
+            self.long = np.append(self.long, np.uint64(sum(1 << c.of[p.pos(x)] for x in z[1])))
+            self.orders[z[0]] = self.orders.get(z[0], 0) + 1
+            return True
+        self.odd += 1
+        self.seen[int(on)] = z
+        return None
     def many(self, on, off, u):
         """Equations of fields that are surely off and surely have a term, against the directions that all terms still possible could give."""
         p = self.p
@@ -211,6 +234,10 @@ class Tree:
                             if need > have:
                                 self.close("leaf F with the whole group")
                                 continue
+                        if "Z" in self.what and self.ever(on) is None:
+                            self.unknown.append(on)
+                            self.close("leaf undecided")
+                            continue
                         self.sets.append(on)
                         return False
                     for k in (*c[1], *(("A",) if c[2][0] else ()), *(("lone F",) if c[2][1] else ()), *(("too many F",) if c[2][2] else ()), *(("D",) if c[3] or c[4] else ())):
@@ -227,13 +254,13 @@ class Tree:
         return True
 
 
-def main(labels, terms, char, deg, what, seconds, out):
+def main(labels, terms, char, deg, what, seconds, out, *extra):
     guard()
     p = Problem(labels, terms, int(char), int(deg))
-    t = Tree(p, what, float(seconds))
+    t = Tree(p, what, float(seconds), extra)
     t0 = time.time()
     res = {True: "impossible", False: "found", None: "time"}[t.run()]
-    r = {"char": int(char), "deg": int(deg), "what": what, "result": res, "nodes": t.nodes, "terms of higher order used": len(t.high), "programmes without answer": t.odd, "seconds": round(time.time() - t0), "closed by": t.why, "orders": p.t.get("orders"),
+    r = {"char": int(char), "deg": int(deg), "what": what, "result": res, "nodes": t.nodes, "terms of any order used": len(t.long), "their orders": dict(sorted(t.orders.items())), "covector or programme proofs": len(t.safe), "of them by congruences": t.programme, "without answer": t.odd, "smallest open sets without a product": [[p.c.name[j] for j in f] for f, z in t.tried.items() if not isinstance(z, tuple)][:30], "undecided leaves": [[p.c.name[p.c.v[i]] for i in np.flatnonzero(p.bits(x))] for x in t.unknown[:20]], "seconds": round(time.time() - t0), "closed by": t.why, "orders": p.t.get("orders"),
          "set": [p.c.name[p.c.v[i]] for i in np.flatnonzero(p.bits(t.sets[0]))] if t.sets else None}  # fmt: skip
     if t.sets:
         r["cost of the set"] = str(p.cost(t.sets[0]))

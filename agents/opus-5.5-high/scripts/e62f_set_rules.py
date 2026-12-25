@@ -11,13 +11,11 @@ Supports are bit masks over the list `v` of neutral fields that the Z3 leaves in
 import ctypes
 import itertools
 import json
-import math
 import os
 import pickle
 import sys
 import threading
 import time
-from collections import Counter
 from fractions import Fraction
 
 import numpy as np
@@ -256,7 +254,7 @@ class Content:
                     np.add.at(a, np.ix_(c, c), np.outer(y := np.array([x[1] for x in z]), y))
             s, v = np.linalg.eigh(a) if len(a) else (np.zeros(0), a)
             assert not ((s > 1e-9) & (s < 1e-5)).any()
-            if len(self.slot) > 200:
+            if sum(len(z[0]) for z in self.slot.values()) > 15000:
                 self.slot.clear()
             self.slot[key] = mono, exact(v[:, s < 1e-9], a)
         return self.slot[key]
@@ -274,20 +272,19 @@ class Content:
             return (np.ones(1), 1) if whole else np.ones(1)
         fac = self.d["factors"]
         lab = [self.d["mult"][i]["hid"] for i, _ in big]
-        ind = [np.unravel_index(h, [len(fac[k]["irreps"][x][0]) for k, x in enumerate(z)]) for (_, h), z in zip(big, lab, strict=True)]
+        ind = [tuple(int(y) for y in np.unravel_index(h, [len(fac[k]["irreps"][x][0]) for k, x in enumerate(z)])) for (_, h), z in zip(big, lab, strict=True)]
         runs = [list(g) for _, g in itertools.groupby(range(len(big)), key=lambda j: big[j][0])]
         tot = 0
-        for perm in itertools.product(*(itertools.permutations(r) for r in runs)):
+        for perm in itertools.product(*(arrange([ind[j] for j in r]) for r in runs)):
             o, t = [j for r in perm for j in r], np.ones(1)
             for k in range(len(fac)):
                 mono, b = self.slots(k, tuple(z[k] for z in lab))
-                m = tuple(int(ind[j][k]) for j in o)
+                m = tuple(int(j[k]) for j in o)
                 if m not in mono:
                     return None
                 t = np.outer(t, b[mono[m]]).ravel()
             tot = tot + t
-        n = math.prod(math.factorial(n) for n in Counter(big).values())
-        return (tot, n) if whole else tot / n
+        return (tot, 1) if whole else tot
 
     def exists(self, f):
         """Does some hidden invariant contain this component monomial?"""
@@ -314,6 +311,17 @@ class Content:
         for c in range(rows.shape[1]):
             out |= np.uint64(1) << rows[:, c].astype(np.uint64)
         return out
+
+
+def arrange(z):
+    """The distinct orders of a list with repetitions."""
+    if len(z) < 2:
+        yield tuple(z)
+        return
+    for i, x in enumerate(z):
+        if x not in z[:i]:
+            for r in arrange(z[:i] + z[i + 1 :]):
+                yield (x, *r)
 
 
 def exact(v, a):

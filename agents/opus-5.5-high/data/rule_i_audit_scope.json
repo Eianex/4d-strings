@@ -1,0 +1,2019 @@
+{
+"note": "Scripts that import a2cubed_51_check_rules.py directly or through another script (rule_i_audit.py excluded), and the registered results whose evidence cites one of them. A result listed here was built with code that could call the shortcut; whether its content is affected is in rule_i_audit_contents.json and in the report.",
+"scripts": [
+"a2cubed_16_18_light",
+"a2cubed_16_18_mu",
+"a2cubed_16_18_top",
+"a2cubed_51_check_cubic",
+"a2cubed_51_check_light",
+"a2cubed_51_check_neutrinos",
+"a2cubed_51_check_orders",
+"a2cubed_51_check_symmetry",
+"a2cubed_51_neutrinos_allorders",
+"a2cubed_51_neutrinos_benders",
+"a2cubed_51_neutrinos_cone",
+"a2cubed_51_neutrinos_milp",
+"a2cubed_51_neutrinos_models",
+"a2cubed_51_neutrinos_scan",
+"a2cubed_51_neutrinos_search",
+"a2cubed_alist_ceiling",
+"a2cubed_alist_flatcheck",
+"a2cubed_alist_walk",
+"a2cubed_b8_walk",
+"a2cubed_filters_all",
+"a2cubed_filters_ceiling",
+"a2cubed_filters_cone",
+"a2cubed_filters_fterm",
+"a2cubed_filters_generators",
+"a2cubed_filters_lowest",
+"a2cubed_filters_minimum",
+"a2cubed_filters_orders",
+"a2cubed_filters_program",
+"a2cubed_filters_protect",
+"a2cubed_filters_reach",
+"a2cubed_filters_second",
+"a2cubed_filters_vacuum",
+"a2cubed_filters_walk",
+"b565_anneal",
+"b565_ceiling",
+"b565_classes",
+"b565_degree9_check",
+"b565_degree9_classes",
+"b565_degree9_count",
+"b565_degree9_solve",
+"b565_degree9_three",
+"b565_sets",
+"b565_top_rule_couplings",
+"b565_top_rule_hinge",
+"b565_top_rule_sets",
+"b565_top_rule_true",
+"b565_top_rule_walk",
+"b565_walk",
+"b565_weights",
+"chosen_review_forces",
+"chosen_review_nosusy",
+"chosen_review_proton",
+"e62f_set_labels",
+"hidden_condense",
+"hidden_condense_w0",
+"hidden_invariants_b565",
+"light_pairs_scan",
+"lr_protected_ceiling",
+"lr_protected_forces",
+"lr_protected_program",
+"lr_protected_survey",
+"lr_protected_walk",
+"protected_two_second",
+"rule_i_audit",
+"su3_551d_classes",
+"su3_551d_sets",
+"su3_551d_strength",
+"su3_551d_walk",
+"su3_551d_z3",
+"tuned_higgs_27",
+"tuned_higgs_551d",
+"tuned_higgs_vacua",
+"vacua_recheck",
+"vacua_recheck_28",
+"wide2_filters_ceiling",
+"wide2_filters_hidden",
+"wide2_filters_joint",
+"wide2_filters_race",
+"wide2_filters_triplets",
+"wide_hexality_left",
+"wide_tests_point",
+"wide_tests_relax"
+],
+"results": [
+{
+"id": "R7070",
+"state": "active",
+"title": "The 39-vev set of R6842 leaves exactly SU(3) x SU(2) x U(1)_Y x Z3; the Z3 charge is X = B + L - 2Y mod 3, a pure gauge transformation with W neutral and colour, weak and gravitational sums 0 mod 3",
+"scripts": [
+"a2cubed_51_check_symmetry"
+]
+},
+{
+"id": "R7072",
+"state": "active",
+"title": "Content 51 of R6522 has a single cubic Q u^c H_u, with y_t = 2^(1/3) g at the string scale",
+"scripts": [
+"a2cubed_51_check_cubic"
+]
+},
+{
+"id": "R7073",
+"state": "active",
+"title": "In the 39-vev set of R6842 the light H_d has no term up to six vevs: the ranks of the up, down and lepton matrices are (2, 0, 2), not (2, 3, 3); with eight vevs the down singular values have effective orders 5, 8 and 12",
+"scripts": [
+"a2cubed_51_check_light",
+"a2cubed_51_check_orders"
+]
+},
+{
+"id": "R7074",
+"state": "active",
+"title": "In the same set the mu term has effective order 9 and one extra L pair effective order 7",
+"scripts": [
+"a2cubed_51_check_light"
+]
+},
+{
+"id": "R7075",
+"state": "active",
+"title": "With the Z3 of R7070 content 51 has at least three right-handed neutrinos without Majorana mass, exactly three in the 39-vev set, where their Dirac couplings have effective orders 1, 3 and 7",
+"scripts": [
+"a2cubed_51_check_neutrinos",
+"a2cubed_51_check_symmetry"
+]
+},
+{
+"id": "R7077",
+"state": "active",
+"title": "The mod 9 count holds for every Z3 with neutral W of the 34 Standard Model factor contents",
+"scripts": [
+"a2cubed_51_neutrinos_scan"
+]
+},
+{
+"id": "R7079",
+"state": "active",
+"title": "No hexality vacuum with all extra pairs massive found in the 34 contents",
+"scripts": [
+"a2cubed_51_neutrinos_scan"
+]
+},
+{
+"id": "R7080",
+"state": "active",
+"title": "Flat baryon triality without forced singlets in contents 7, 18, 21, 27, 32 and 47",
+"scripts": [
+"a2cubed_51_neutrinos_scan"
+]
+},
+{
+"id": "R7081",
+"state": "active",
+"title": "Seven flat vacua of content 51 have a leading Dirac neutrino mass at effective order 3 to 6",
+"scripts": [
+"a2cubed_51_neutrinos_allorders",
+"a2cubed_51_neutrinos_benders",
+"a2cubed_51_neutrinos_search"
+]
+},
+{
+"id": "R7091",
+"state": "active",
+"title": "Content 18 has no Q u H_u coupling with fewer than two vevs, with all 103 neutral components on, while Q d H_d is cubic",
+"scripts": [
+"a2cubed_16_18_top"
+]
+},
+{
+"id": "R7095",
+"state": "active",
+"title": "Content 16 has three cubic Q u H_u with y_t = 2^(1/6) g, g and g, and a 38-vev set with effective orders (0,1,6), (0,2,3), (1,4,5) and every pair massive",
+"scripts": [
+"a2cubed_16_18_light",
+"a2cubed_16_18_top"
+]
+},
+{
+"id": "R7097",
+"state": "active",
+"title": "In that 38-vev set of content 16 there are six more neutral singlets of the charge opposite to the right-handed neutrino, so the light neutrinos stay massless",
+"scripts": [
+"a2cubed_16_18_light"
+]
+},
+{
+"id": "R7102",
+"state": "active",
+"title": "Content 26 has no D-flat point with its Z3 once all hidden generators are included; content 55 has one with two components of one hidden multiplet",
+"scripts": [
+"a2cubed_filters_protect"
+]
+},
+{
+"id": "R7103",
+"state": "active",
+"title": "Content 47 with baryon triality has a D-flat set with up, down and lepton matrices of rank 3 and orders (0,2,2), (0,1,6), (1,3,5), and mu at order 4",
+"scripts": [
+"a2cubed_filters_orders"
+]
+},
+{
+"id": "R7104",
+"state": "active",
+"title": "Minimising the tree potential of content 47 gives V = 0 with 15 to 22 extra pairs massless up to six vevs",
+"scripts": [
+"a2cubed_filters_minimum"
+]
+},
+{
+"id": "R7105",
+"state": "active",
+"title": "B8CDD4279DA2 has 32 D-flat B + L - 2Y characters, all with exactly three net neutrinos",
+"scripts": [
+"a2cubed_filters_protect",
+"a2cubed_filters_second"
+]
+},
+{
+"id": "R7106",
+"state": "active",
+"title": "ADE85C047396 has no D-flat point that breaks the whole extra group with a Z3 that forbids udd, QQQL and uude and allows mu",
+"scripts": [
+"a2cubed_filters_protect",
+"a2cubed_filters_second"
+]
+},
+{
+"id": "R7107",
+"state": "active",
+"title": "In B8CDD4279DA2 and 551D40AD725A no set was found with H_u protected at all orders, an up matrix of rank 3 and every extra pair allowed a mass",
+"scripts": [
+"a2cubed_filters_cone",
+"a2cubed_filters_second"
+]
+},
+{
+"id": "R6890",
+"state": "active",
+"title": "The 55 a2cubed-wide contents that the force rule leaves open have the spectra stated in the list",
+"scripts": [
+"wide_tests_point"
+]
+},
+{
+"id": "R6891",
+"state": "active",
+"title": "18 of the 55 miss the couplings by more than 0.5 in 1/alpha with every pair mass free, d and u above 1e16 GeV and no light charged vector",
+"scripts": [
+"wide_tests_point"
+]
+},
+{
+"id": "R6892",
+"state": "active",
+"title": "551D40AD725A has D-flat sets with the H_u of the top protected at every order and all coloured pairs massive within four vevs; the forces fit with two chosen masses",
+"scripts": [
+"wide_tests_point"
+]
+},
+{
+"id": "R6893",
+"state": "active",
+"title": "B565D9970A05 has such sets too, with QQQL and uude absent up to four vevs, direct and by triplet exchange, in four of five sets; the Standard Model is not a separate factor",
+"scripts": [
+"wide_tests_point"
+]
+},
+{
+"id": "R6894",
+"state": "active",
+"title": "In 0D0A9B9832EE and CAE4CEBD2AE1 a protected H_u leaves the octet massless at every order, with one component per hidden multiplet",
+"scripts": [
+"wide_tests_point"
+]
+},
+{
+"id": "R6895",
+"state": "active",
+"title": "None of the 15 sets of 551D40AD725A solves F = 0 to degree 5; all have an up matrix of rank 1 up to three vevs and triplet exchange that generates QQQL and uude",
+"scripts": [
+"wide_tests_point"
+]
+},
+{
+"id": "R6896",
+"state": "active",
+"title": "The walked vacuum of 551D40AD725A in a2cubed-filters-91 solves F = 0 to degree 6 with three rank-3 Yukawa matrices, but its cubic H_u is heavy, mu is 4e13 GeV and its lightest triplet weighs 8e13 GeV",
+"scripts": [
+"wide_tests_point"
+]
+},
+{
+"id": "R6897",
+"state": "active",
+"title": "With the terms of degree 7 that vacuum moves by 0.30 and loses the top coupling",
+"scripts": [
+"wide_tests_point"
+]
+},
+{
+"id": "R6898",
+"state": "active",
+"title": "The Fayet-Iliopoulos vector of the second code for 551D40AD725A lacked one zero-weight component of the octet",
+"scripts": [
+"wide_tests_point"
+]
+},
+{
+"id": "R6990",
+"state": "active",
+"title": "The 60 exact D-flat points of B8CDD4279DA2 fall in five symmetry classes: three of B + L - 2Y, one of baryon triality and one order-three R symmetry",
+"scripts": [
+"protected_two_second"
+]
+},
+{
+"id": "R6991",
+"state": "active",
+"title": "The exact D-flat points of ADE85C047396 keep only order-three R symmetries that single out one lepton family",
+"scripts": [
+"protected_two_second"
+]
+},
+{
+"id": "R6992",
+"state": "active",
+"title": "Two B + L - 2Y classes and the baryon-triality class of B8CDD4279DA2 leave an extra d pair massless in every set, up to eight and seven vevs",
+"scripts": [
+"protected_two_second"
+]
+},
+{
+"id": "R6993",
+"state": "active",
+"title": "If no F equation of B8CDD4279DA2 may have a single term, its second Q pair has no mass up to seven vevs; eight are allowed",
+"scripts": [
+"protected_two_second"
+]
+},
+{
+"id": "R6994",
+"state": "active",
+"title": "No set of B8CDD4279DA2 with B + L - 2Y has all masses, rank-three Yukawas up to seven vevs with single-component Higgses, and no lone F term up to degree 8 of W",
+"scripts": [
+"protected_two_second"
+]
+},
+{
+"id": "R6995",
+"state": "active",
+"title": "Forbidding mu at every order is incompatible with all masses and rank-three Yukawas in B8CDD4279DA2, to the stated orders",
+"scripts": [
+"protected_two_second"
+]
+},
+{
+"id": "R6996",
+"state": "active",
+"title": "Without F = 0, one D-flat set of B8CDD4279DA2 has all masses, rank-three Yukawas and no mu term below eleven vevs",
+"scripts": [
+"protected_two_second"
+]
+},
+{
+"id": "R6997",
+"state": "active",
+"title": "The set of B8CDD4279DA2 with all masses and no lone F term fits the three forces with one chosen d mass for superpartners from 1e3 to 1e9 GeV",
+"scripts": [
+"protected_two_second"
+]
+},
+{
+"id": "R6998",
+"state": "active",
+"title": "The four best sets of B8CDD4279DA2 have a Dirac neutrino coupling L H_u N with one vev",
+"scripts": [
+"protected_two_second"
+]
+},
+{
+"id": "R6999",
+"state": "active",
+"title": "Two codes agree on the terms of W of B8CDD4279DA2 up to degree 6 except those with a field that is a doublet of two hidden SU(2), where one spin rule is too strict",
+"scripts": [
+"protected_two_second"
+]
+},
+{
+"id": "R7200",
+"state": "active",
+"title": "Among the 169 a2cubed entries (78 + 91, at least 157 distinct contents), with one torsion each, 17 pass at once the one-loop force fit, a cubic top with the light phases and a D-flat W-neutral Z3 that forbids udd, QQQL and uude",
+"scripts": [
+"a2cubed_filters_all",
+"a2cubed_filters_second"
+]
+},
+{
+"id": "R7201",
+"state": "active",
+"title": "Provisional count: another 65 entries (at least 61 distinct) pass the same filters with matter parity only; eight of them need just two chosen masses and no light vector",
+"scripts": [
+"a2cubed_filters_all",
+"a2cubed_filters_second"
+]
+},
+{
+"id": "R7202",
+"state": "active",
+"title": "With d and u above 1e16 GeV, no light vector and at most four chosen masses the force fit works in 12 of the 169 entries, all with an octet or a sextet",
+"scripts": [
+"a2cubed_filters_all",
+"a2cubed_filters_second"
+]
+},
+{
+"id": "R7203",
+"state": "active",
+"title": "Counting both zero-weight states of the octet changes no total of the table of the 169 entries, whose matter-parity totals are provisional (R7201)",
+"scripts": [
+"a2cubed_filters_all",
+"a2cubed_filters_second"
+]
+},
+{
+"id": "R7204",
+"state": "active",
+"title": "Content 65 with baryon triality leaves at least six extra pairs massless up to six vevs even with every invariant field on",
+"scripts": [
+"a2cubed_filters_ceiling",
+"a2cubed_filters_program",
+"a2cubed_filters_walk"
+]
+},
+{
+"id": "R7205",
+"state": "active",
+"title": "Contents 40 and 65 have no D-flat set with F = 0 term by term, one component per hidden multiplet and a cubic top, in the characters tested",
+"scripts": [
+"a2cubed_filters_ceiling",
+"a2cubed_filters_program",
+"a2cubed_filters_walk"
+]
+},
+{
+"id": "R7206",
+"state": "active",
+"title": "BA989B046878 has sets with F = 0 term by term to degree six of W and D = 0 for all generators that leave only the Standard Model and four massless extra pairs",
+"scripts": [
+"a2cubed_filters_ceiling",
+"a2cubed_filters_program",
+"a2cubed_filters_walk"
+]
+},
+{
+"id": "R7207",
+"state": "active",
+"title": "In BA989B046878 with matter parity the up matrix has rank at most two up to six vevs even with every invariant field on",
+"scripts": [
+"a2cubed_filters_ceiling",
+"a2cubed_filters_program",
+"a2cubed_filters_walk"
+]
+},
+{
+"id": "R7208",
+"state": "active",
+"title": "Seven walked characters of B565D9970A05 always leave three or more light d pairs along F = D = 0, with W to degree 6, although every pair can weigh with all invariant fields on",
+"scripts": [
+"a2cubed_filters_ceiling",
+"a2cubed_filters_program",
+"a2cubed_filters_walk"
+]
+},
+{
+"id": "R7140",
+"state": "active",
+"title": "None of the 91 wide a2cubed contents has proton hexality with three equal families, every extra pair allowed a mass and no other U(1) left",
+"scripts": [
+"wide_hexality_left"
+]
+},
+{
+"id": "R7141",
+"state": "active",
+"title": "In C14C91A0588D, 2AD64AE1B09D and CAE4CEBD2AE1 hexality exists in the charges (4536, 4 and 216 products), but all the neutral fields it allows leave another U(1) unbroken, whatever the sign of the Fayet-Iliopoulos term",
+"scripts": [
+"wide_hexality_left"
+]
+},
+{
+"id": "R7142",
+"state": "active",
+"title": "In the best hexality sets of C14C91A0588D the surviving U(1) is baryon number modulo hypercharge: neutral fields carry 0, +-1 and -2, none +-3",
+"scripts": [
+"wide_hexality_left"
+]
+},
+{
+"id": "R7143",
+"state": "active",
+"title": "In B8CDD4279DA2 the 16 products of a parity and a baryon triality that keep the families and all masses have no H_u with the charge of the up couplings",
+"scripts": [
+"wide_hexality_left"
+]
+},
+{
+"id": "R7144",
+"state": "active",
+"title": "None of the 25 models of wide2.json has proton hexality; in 5FFD60EB0115 the charges exist and gauged B - L usually survives",
+"scripts": [
+"wide_hexality_left"
+]
+},
+{
+"id": "R7210",
+"state": "active",
+"title": "In B8CDD4279DA2 with exact Z3 B + L - 2Y no solved vacuum (F = D = 0, W to degree 8, five draws) gives mass to all extra pairs: either one Q and one d pair or one L pair stays massless",
+"scripts": [
+"a2cubed_b8_walk"
+]
+},
+{
+"id": "R7211",
+"state": "active",
+"title": "From the set F_masses of R6994, 316 points of B8CDD4279DA2 with V below 1e-24 give mass to the second Q pair, up to 2e-7 in string units, always with at least one massless L pair; they are not 316 true zeros",
+"scripts": [
+"a2cubed_b8_walk"
+]
+},
+{
+"id": "R7212",
+"state": "active",
+"title": "The Dirac neutrinos of B8CDD4279DA2 come out between 170 eV and 49 GeV in all solved vacua; the coupling L H_u N is cubic",
+"scripts": [
+"a2cubed_b8_walk"
+]
+},
+{
+"id": "R7213",
+"state": "active",
+"title": "Two-loop force misses of the solved vacua of B8CDD4279DA2 with its string thresholds: 0.9 to 1.9 with a Q pair massless and 2.4 to 3.1 with an L pair massless, in 1/alpha",
+"scripts": [
+"a2cubed_b8_walk"
+]
+},
+{
+"id": "R7214",
+"state": "active",
+"title": "With all invariant fields on, up to eight vevs, two classes of B + L - 2Y and the baryon triality of B8CDD4279DA2 leave extra pairs massless; only one class of 16 characters leaves none",
+"scripts": [
+"a2cubed_b8_walk"
+]
+},
+{
+"id": "R7215",
+"state": "active",
+"title": "Vacua accepted at V < 1e-20 give false masses of size sqrt(V): masses must be compared with sqrt(V)",
+"scripts": [
+"a2cubed_b8_walk"
+]
+},
+{
+"id": "R7216",
+"state": "active",
+"title": "Broken hidden vectors with Z3 charge remove as many N as conjugate N; neutrino masses need that projection",
+"scripts": [
+"a2cubed_b8_walk"
+]
+},
+{
+"id": "R7220",
+"state": "active",
+"title": "Ceiling test of eight contents of the list of 17 with all invariant singlets on: only C14C91A0588D with B + L - 2Y, 7F5B675CA9CA and FC476E787E1E survive up to eight vevs",
+"scripts": [
+"a2cubed_alist_ceiling",
+"a2cubed_alist_flatcheck",
+"a2cubed_alist_walk"
+]
+},
+{
+"id": "R7221",
+"state": "active",
+"title": "36ABA3070535, 9096D4D703C8, EE9FA312E5A0, C4FEBEC13A70 and 1D979620E344 leave a pair massless or a Yukawa matrix below rank 3 in every flat character up to eight vevs",
+"scripts": [
+"a2cubed_alist_ceiling",
+"a2cubed_alist_flatcheck",
+"a2cubed_alist_walk"
+]
+},
+{
+"id": "R7222",
+"state": "active",
+"title": "C14C91A0588D with B + L - 2Y has F = D = 0 vacua with W cut at degree 7 in which every extra pair is massive, with rank-3 Yukawas and the H_u of the top; one hidden generator stays unbroken",
+"scripts": [
+"a2cubed_alist_ceiling",
+"a2cubed_alist_flatcheck",
+"a2cubed_alist_walk"
+]
+},
+{
+"id": "R7223",
+"state": "active",
+"title": "Those vacua miss gauge unification by 6.3 to 9.1 in 1/alpha and give Dirac neutrinos of 1e5 to 1e7 eV",
+"scripts": [
+"a2cubed_alist_ceiling",
+"a2cubed_alist_flatcheck",
+"a2cubed_alist_walk"
+]
+},
+{
+"id": "R7224",
+"state": "active",
+"title": "Adding the degree-8 terms moves each of those vacua by its own size and leaves pairs massless, in 10 of 10 draws",
+"scripts": [
+"a2cubed_alist_ceiling",
+"a2cubed_alist_flatcheck",
+"a2cubed_alist_walk"
+]
+},
+{
+"id": "R7225",
+"state": "active",
+"title": "No F = D = 0 point was found for 7F5B675CA9CA in its 48-field class at degrees 3 to 8",
+"scripts": [
+"a2cubed_alist_ceiling",
+"a2cubed_alist_flatcheck",
+"a2cubed_alist_walk"
+]
+},
+{
+"id": "R7226",
+"state": "active",
+"title": "In C14C91A0588D with B + L - 2Y masses within four vevs leave at least one d, four e and one L pair massless in the 46-field class; within six vevs all pairs fit",
+"scripts": [
+"a2cubed_alist_ceiling",
+"a2cubed_alist_flatcheck",
+"a2cubed_alist_walk"
+]
+},
+{
+"id": "R7227",
+"state": "active",
+"title": "Exact rational D-flat points in the Cartan with all 14 U(1) broken for the 43 good characters of C14C91A0588D",
+"scripts": [
+"a2cubed_alist_ceiling",
+"a2cubed_alist_flatcheck",
+"a2cubed_alist_walk"
+]
+},
+{
+"id": "R7228",
+"state": "active",
+"title": "A residual V of 1e-20 fakes masses of size sqrt(V): vacua must be solved to V < 1e-29 before massive pairs are counted",
+"scripts": [
+"a2cubed_alist_ceiling",
+"a2cubed_alist_flatcheck",
+"a2cubed_alist_walk"
+]
+},
+{
+"id": "R7240",
+"state": "active",
+"title": "Survey of 306 A2^3 contents for an unbroken SU(2)_R with an exact Z3 that protects the proton completely: both breaking steps are possible in 199, and the Z3 survives both in 35, all at level 1",
+"scripts": [
+"lr_protected_ceiling",
+"lr_protected_forces",
+"lr_protected_program",
+"lr_protected_survey",
+"lr_protected_walk"
+]
+},
+{
+"id": "R7241",
+"state": "active",
+"title": "Up to six vevs only C14C91A0588D (B + L - 2Y, net N = +3) and 7F5B675CA9CA (net N = +12) keep all pairs massive and rank-3 Yukawas with that SU(2)_R",
+"scripts": [
+"lr_protected_ceiling",
+"lr_protected_forces",
+"lr_protected_program",
+"lr_protected_survey",
+"lr_protected_walk"
+]
+},
+{
+"id": "R7242",
+"state": "active",
+"title": "C14C91A0588D with 44 invariant fields has supports with D = 0, all masses, rank-3 Yukawas and the necessary F condition to degree 8",
+"scripts": [
+"lr_protected_ceiling",
+"lr_protected_forces",
+"lr_protected_program",
+"lr_protected_survey",
+"lr_protected_walk"
+]
+},
+{
+"id": "R7243",
+"state": "active",
+"title": "No solved point (F = D = 0, V < 1e-30) of C14C91A0588D with 44 invariant fields has every pair massive, among 194",
+"scripts": [
+"lr_protected_ceiling",
+"lr_protected_forces",
+"lr_protected_program",
+"lr_protected_survey",
+"lr_protected_walk"
+]
+},
+{
+"id": "R7244",
+"state": "active",
+"title": "The superpotential of those 44 invariant fields is quasi-homogeneous to degree 8, so W = 0 wherever F = 0",
+"scripts": [
+"lr_protected_ceiling",
+"lr_protected_forces",
+"lr_protected_program",
+"lr_protected_survey",
+"lr_protected_walk"
+]
+},
+{
+"id": "R7245",
+"state": "active",
+"title": "With a light W_R and an exact Z3 the one-loop forces miss by 0.9 to 1.6 in 1/alpha with natural orders and by 8.5 at the solved vacua of C14C91A0588D",
+"scripts": [
+"lr_protected_ceiling",
+"lr_protected_forces",
+"lr_protected_program",
+"lr_protected_survey",
+"lr_protected_walk"
+]
+},
+{
+"id": "R7246",
+"state": "active",
+"title": "With the Z3 of B + L - 2Y the Majorana term N N chi' chi' is forbidden and neutrinos are Dirac; with baryon triality or matter parity it is allowed",
+"scripts": [
+"lr_protected_ceiling",
+"lr_protected_forces",
+"lr_protected_program",
+"lr_protected_survey",
+"lr_protected_walk"
+]
+},
+{
+"id": "R7250",
+"state": "active",
+"title": "B565D9970A05 has 142 D-flat matter parities with the cubic top in 35 classes, and 25 classes (116 characters) pass the ceiling test up to six vevs",
+"scripts": [
+"b565_anneal",
+"b565_ceiling",
+"b565_classes",
+"b565_sets",
+"b565_walk",
+"b565_weights"
+]
+},
+{
+"id": "R7251",
+"state": "active",
+"title": "In all 25 surviving classes of B565D9970A05 the mu term of the H_u of the top is allowed with three to five vevs",
+"scripts": [
+"b565_anneal",
+"b565_ceiling",
+"b565_classes",
+"b565_sets",
+"b565_walk",
+"b565_weights"
+]
+},
+{
+"id": "R7252",
+"state": "active",
+"title": "B565D9970A05 has an F = D = 0 vacuum to degree 8 with all hidden generators broken in which every extra pair is massive, octet and weak triplet included: 1 of 5 walked points once refined, not 2 of 5",
+"scripts": [
+"b565_anneal",
+"b565_ceiling",
+"b565_classes",
+"b565_sets",
+"b565_walk",
+"b565_weights"
+]
+},
+{
+"id": "R7253",
+"state": "active",
+"title": "In the five walked vacua of B565D9970A05 the largest up Yukawa is at most 0.002: either the Q of the cubic top pairs with the extra anti-Q or the light H_u is not the one of the top",
+"scripts": [
+"b565_anneal",
+"b565_ceiling",
+"b565_classes",
+"b565_sets",
+"b565_walk",
+"b565_weights"
+]
+},
+{
+"id": "R7254",
+"state": "active",
+"title": "Sets of B565D9970A05 that pass the strong F condition to degree 6 with all mass matchings lose 4 to 13 fields and the mass of the octet once F = 0 is solved on them, in six of six",
+"scripts": [
+"b565_anneal",
+"b565_ceiling",
+"b565_classes",
+"b565_sets",
+"b565_walk",
+"b565_weights"
+]
+},
+{
+"id": "R7255",
+"state": "active",
+"title": "One tuned entry does not make the H_u of the top light in the walked vacua of B565D9970A05: its mu row has entries with four H_d",
+"scripts": [
+"b565_anneal",
+"b565_ceiling",
+"b565_classes",
+"b565_sets",
+"b565_walk",
+"b565_weights"
+]
+},
+{
+"id": "R7320",
+"state": "active",
+"title": "Losing one rank of the doublet mass block costs one condition with B + L - 2Y or matter parity and four with baryon triality, where H_d and the three L share the charge",
+"scripts": [
+"tuned_higgs_27",
+"tuned_higgs_551d",
+"tuned_higgs_vacua"
+]
+},
+{
+"id": "R7321",
+"state": "active",
+"title": "Net number of right-handed neutrinos in every order-3 class with a proton-protecting pattern of eight A2^3 contents; only classes with net +3 can work",
+"scripts": [
+"tuned_higgs_27",
+"tuned_higgs_551d",
+"tuned_higgs_vacua"
+]
+},
+{
+"id": "R7322",
+"state": "active",
+"title": "B8CDD4279DA2 with one tuned doublet: none of the 12 solved vacua gives mass to all extra pairs",
+"scripts": [
+"tuned_higgs_27",
+"tuned_higgs_551d",
+"tuned_higgs_vacua"
+]
+},
+{
+"id": "R7323",
+"state": "active",
+"title": "D-flat sets of B8CDD4279DA2 with one tuned doublet need two chosen pair masses and give Dirac neutrino couplings of order 0.1",
+"scripts": [
+"tuned_higgs_27",
+"tuned_higgs_551d",
+"tuned_higgs_vacua"
+]
+},
+{
+"id": "R7324",
+"state": "active",
+"title": "In the published set of content 27 three tuned entries are needed for a light H_u; one lowers its mass by a factor of two",
+"scripts": [
+"tuned_higgs_27",
+"tuned_higgs_551d",
+"tuned_higgs_vacua"
+]
+},
+{
+"id": "R7325",
+"state": "active",
+"title": "Contents 51, 7F5B675CA9CA and EE9FA312E5A0 with one tuned doublet: no D-flat set found passes the forces or the neutrinos",
+"scripts": [
+"tuned_higgs_27",
+"tuned_higgs_551d",
+"tuned_higgs_vacua"
+]
+},
+{
+"id": "R7326",
+"state": "active",
+"title": "A second point of 551D40AD725A solves F = D = 0 to degree 6 with V = 1e-32; mu is 1e11 GeV without tuning, 17 per cent of the draws pass masses and Yukawas, and the forces need two chosen masses",
+"scripts": [
+"tuned_higgs_27",
+"tuned_higgs_551d",
+"tuned_higgs_vacua"
+]
+},
+{
+"id": "R7327",
+"state": "active",
+"title": "Content 37 with one tuned doublet fails masses and Yukawas in both published sets",
+"scripts": [
+"tuned_higgs_27",
+"tuned_higgs_551d",
+"tuned_higgs_vacua"
+]
+},
+{
+"id": "R7328",
+"state": "active",
+"title": "Test of the one-tuning criterion: 9 of 300 invented contents pass masses and Yukawas and none passes the forces with one chosen mass; content 28 fails too",
+"scripts": [
+"tuned_higgs_27",
+"tuned_higgs_551d",
+"tuned_higgs_vacua"
+]
+},
+{
+"id": "R7310",
+"state": "active",
+"title": "The first 25 models of wide-2 through the filters of R7200: 3 have an exact Z3 that protects the proton, 19 matter parity only and 3 are out",
+"scripts": [
+"wide2_filters_ceiling",
+"wide2_filters_hidden",
+"wide2_filters_joint",
+"wide2_filters_race",
+"wide2_filters_triplets"
+]
+},
+{
+"id": "R7311",
+"state": "active",
+"title": "E62FC0CF2572 passes with the exact Z3 of B + L - 2Y, net N = +3, two chosen masses and 12 extra pairs, fewer than every earlier entry",
+"scripts": [
+"wide2_filters_ceiling",
+"wide2_filters_hidden",
+"wide2_filters_joint",
+"wide2_filters_race",
+"wide2_filters_triplets"
+]
+},
+{
+"id": "R7312",
+"state": "active",
+"title": "Forces of 7F5B675CA9CA, 1D979620E344, EE9FA312E5A0 and FC476E787E1E: the two programs agree at equal floor, and the floor of the d and u masses is the whole difference",
+"scripts": [
+"wide2_filters_ceiling",
+"wide2_filters_hidden",
+"wide2_filters_joint",
+"wide2_filters_race",
+"wide2_filters_triplets"
+]
+},
+{
+"id": "R7313",
+"state": "active",
+"title": "Joint programme over all sets of vevs (masses, D = 0, necessary F = 0, rank-3 Yukawas, no mu): E62FC0CF2572 passes in 18 of 36 characters, and F7127FEAD9A5, 28873897220C, 292168F02B02, 20C9CC39830A and 5408EEF5DD3F fail in all those looked at, up to six vevs",
+"scripts": [
+"wide2_filters_ceiling",
+"wide2_filters_hidden",
+"wide2_filters_joint",
+"wide2_filters_race",
+"wide2_filters_triplets"
+]
+},
+{
+"id": "R7314",
+"state": "active",
+"title": "Hidden groups of the 13 models of wide-2 with an exact Z3 or with two chosen masses: nine of them admit no race of two condensates, with or without a protecting symmetry",
+"scripts": [
+"wide2_filters_ceiling",
+"wide2_filters_hidden",
+"wide2_filters_joint",
+"wide2_filters_race",
+"wide2_filters_triplets"
+]
+},
+{
+"id": "R7315",
+"state": "active",
+"title": "F496932F3E68 admits a race of SU(2) level 1 against SU(3) level 1 compatible with matter parity and Cartan D = 0 in 4 of 12 parities",
+"scripts": [
+"wide2_filters_ceiling",
+"wide2_filters_hidden",
+"wide2_filters_joint",
+"wide2_filters_race",
+"wide2_filters_triplets"
+]
+},
+{
+"id": "R7316",
+"state": "active",
+"title": "Matter parity alone does not forbid proton decay by triplet exchange in any of the ten models of wide-2 with two chosen masses and no exact Z3",
+"scripts": [
+"wide2_filters_ceiling",
+"wide2_filters_hidden",
+"wide2_filters_joint",
+"wide2_filters_race",
+"wide2_filters_triplets"
+]
+},
+{
+"id": "R7260",
+"state": "active",
+"title": "In 104 a2cubed contents of class (a) or (b) no pair of hidden condensates balances at the lowest mass orders; F496932F3E68, the only one that keeps two different groups with parity, misses by a factor 5e4",
+"scripts": [
+"hidden_condense",
+"hidden_condense_w0"
+]
+},
+{
+"id": "R7261",
+"state": "active",
+"title": "With the exact Z3 of the proton, 17 of 20 class (a) contents can keep no non-abelian hidden group at D = 0; only E62FC0CF2572 keeps a useful one, an SU(2) for 1/alpha of the string below about 18",
+"scripts": [
+"hidden_condense",
+"hidden_condense_w0"
+]
+},
+{
+"id": "R7262",
+"state": "active",
+"title": "With matter parity, 29 of 84 class (b) contents can keep one hidden group whose condensate gives a gravitino mass between 1e3 and 1e12 GeV for some coupling in the window; with the Z3 one more, 30 of 104 in all",
+"scripts": [
+"hidden_condense",
+"hidden_condense_w0"
+]
+},
+{
+"id": "R7263",
+"state": "active",
+"title": "Hidden SU(3) at level 1 gives m_3/2 of 1e3 to 1e6 GeV at 1/alpha = 24 in eight contents, F496932F3E68, 551D40AD725A and 1AC4FB002B50 first; hidden SU(2) at level 1 needs 1/alpha below about 20",
+"scripts": [
+"hidden_condense",
+"hidden_condense_w0"
+]
+},
+{
+"id": "R7264",
+"state": "active",
+"title": "The superpotential vanishes within error at 66 stored truncated points of contents 28 and B565D9970A05 (|W| below 1.5e-18 in string units), with every hidden group broken; in 62 of them a common weight of the terms forces it",
+"scripts": [
+"hidden_condense",
+"hidden_condense_w0"
+]
+},
+{
+"id": "R7265",
+"state": "active",
+"title": "With all allowed vevs on, the approximate R symmetry of the superpotential is lost at degree 6, 7 or 8 in 24 of 44 cases, too early for the W_0 that a condensate needs; the other 20 keep it to the last degree checked",
+"scripts": [
+"hidden_condense",
+"hidden_condense_w0"
+]
+},
+{
+"id": "R7266",
+"state": "active",
+"title": "With W_0 chosen by hand, one hidden SU(3) condensate of 551D40AD725A gives a supersymmetric anti-de Sitter minimum for the dilaton at 1/alpha = 24 with m_3/2 near 6e5 GeV, stable in S and under a small hand-made uplift",
+"scripts": [
+"hidden_condense",
+"hidden_condense_w0"
+]
+},
+{
+"id": "R7267",
+"state": "active",
+"title": "None of the 104 contents has a massless field without gauge charge: the right-moving side has no geometric moduli, and the dilaton is the only universal field without a potential",
+"scripts": [
+"hidden_condense",
+"hidden_condense_w0"
+]
+},
+{
+"id": "R7268",
+"state": "active",
+"title": "Content 10 has no non-abelian hidden group, and E16B8B00F3E2 keeps no regular simple one under its proposed Z4 R symmetry; an exact Z4 R symmetry gives W_0 = 0 at every order in the vevs",
+"scripts": [
+"hidden_condense",
+"hidden_condense_w0"
+]
+},
+{
+"id": "R7420",
+"state": "active",
+"title": "An exact order-3 symmetry, ordinary or R with W of order 3, forbids mu at levels (2, 2, 10/3) only if the light extra pairs obey 1 + n_L + n_e + n_W - n_Q - n_d - n_8 = 0 mod 3",
+"scripts": [
+"light_pairs_scan"
+]
+},
+{
+"id": "R7421",
+"state": "active",
+"title": "With equal families the light pairs also obey n_Q + n_u + n_e - n_W - n_8 = 0 (ordinary) or 1 (R) mod 3; an ordinary Z2 that forbids mu leaves a massless higgsino",
+"scripts": [
+"light_pairs_scan"
+]
+},
+{
+"id": "R7422",
+"state": "active",
+"title": "No set of up to six light pairs admitted by that rule unifies the couplings alone, for superpartners between 1e3 and 1e10.5 GeV: the best misses by 1.5 in 1/alpha",
+"scripts": [
+"light_pairs_scan"
+]
+},
+{
+"id": "R7423",
+"state": "active",
+"title": "In 153 of 278 a2cubed models an exact order-3 character forbids mu with three families, rank-3 Yukawas by phases, a cubic top, QQQL and uude forbidden and a D-flat point, always with light pairs that obey R7420",
+"scripts": [
+"light_pairs_scan"
+]
+},
+{
+"id": "R7424",
+"state": "active",
+"title": "A light d pair left by such a character couples to both diquark and leptoquark operators in 72 models and avoids it in two",
+"scripts": [
+"light_pairs_scan"
+]
+},
+{
+"id": "R7425",
+"state": "active",
+"title": "With the light pairs at the superpartner scale and at most one chosen mass, three characters pass: one light Q pair in 551D40AD725A and 2F95BE78E13E near 1e10 GeV, and u + d + e + two weak triplets in 25B5D2621F18 at 2.4 to 10 TeV",
+"scripts": [
+"light_pairs_scan"
+]
+},
+{
+"id": "R7426",
+"state": "active",
+"title": "The order-3 R symmetry of 551D40AD725A with one light Q pair forbids udd, QLd, LLe, L H_u, QQQL and uude and allows L L H_u H_u",
+"scripts": [
+"light_pairs_scan"
+]
+},
+{
+"id": "R7427",
+"state": "active",
+"title": "18 per cent of 600 invented contents with random light pairs fit the forces with one chosen mass, against 23 per cent of the real pairs of model and light set: the force test has no power here",
+"scripts": [
+"light_pairs_scan"
+]
+},
+{
+"id": "R7450",
+"state": "active",
+"title": "E62FC0CF2572 has a set of 37 Z3-invariant vevs that passes exact D = 0, no mu up to 8 vevs and the strong F condition with W cut at degree 8; the mass terms and rank-3 Yukawas it counts up to 8 vevs lie beyond the order at which F = 0 is solved (corrected, see R7542)",
+"scripts": [
+"e62f_set_labels"
+]
+},
+{
+"id": "R7451",
+"state": "active",
+"title": "F = D = 0 is solved on that set for two sets of generic coefficients with V < 1e-130 and there is one light Higgs pair; at the consistent order two d pairs and one e pair are massless (corrected, see R7542)",
+"scripts": [
+"e62f_set_labels"
+]
+},
+{
+"id": "R7452",
+"state": "active",
+"title": "A term of W with nine vevs is fully on in that set, so the set fails the strong F condition at degree 9",
+"scripts": [
+"e62f_set_labels"
+]
+},
+{
+"id": "R7453",
+"state": "active",
+"title": "With W cut at degree 6, no set of E62FC0CF2572 passes in any of the three classes of surviving Z3 characters",
+"scripts": [
+"e62f_set_labels"
+]
+},
+{
+"id": "R7454",
+"state": "active",
+"title": "The classes of E62FC0CF2572 with 54 and 50 invariant fields have no set up to degree 8 and 8 vevs",
+"scripts": [
+"e62f_set_labels"
+]
+},
+{
+"id": "R7455",
+"state": "active",
+"title": "E62FC0CF2572 has a half turn with W -> -W, though not by construction; it forbids no neutral term up to degree 8 but removes 162, 144 and 94 mass and Yukawa terms in the three classes",
+"scripts": [
+"e62f_set_labels"
+]
+},
+{
+"id": "R7456",
+"state": "active",
+"title": "In the class of 58 invariant fields of E62FC0CF2572 no set keeps every monomial of W off at all orders and passes F at degree 8, D = 0, all masses, rank-3 Yukawas and no mu up to 8 vevs",
+"scripts": [
+"e62f_set_labels"
+]
+},
+{
+"id": "R7457",
+"state": "active",
+"title": "On the 37-vev set of R7450 the seven terms of degree 9 have linearly independent exponents, so dW = 0 has no solution with all 37 fields on and W cut at degree 9",
+"scripts": [
+"e62f_set_labels"
+]
+},
+{
+"id": "R7458",
+"state": "active",
+"title": "A set of neutral fields has no term of W at any order if the congruences of the selection rules have no solution on the lattice of its neutral products",
+"scripts": [
+"e62f_set_labels"
+]
+},
+{
+"id": "R7510",
+"state": "active",
+"title": "B565D9970A05 has no W -> -W lattice symmetry of the plane-exchange type; 41 of the 168 models of its case do",
+"scripts": [
+"b565_top_rule_couplings",
+"b565_top_rule_hinge",
+"b565_top_rule_sets",
+"b565_top_rule_true",
+"b565_top_rule_walk"
+]
+},
+{
+"id": "R7511",
+"state": "active",
+"title": "In B565D9970A05 the Q of the cubic top has no mass term up to six vevs in the surviving classes 0 to 20, and one with a single vev in classes 21 to 30",
+"scripts": [
+"b565_top_rule_couplings",
+"b565_top_rule_hinge",
+"b565_top_rule_sets",
+"b565_top_rule_true",
+"b565_top_rule_walk"
+]
+},
+{
+"id": "R7512",
+"state": "active",
+"title": "24 of 25 matter-parity classes of B565D9970A05 have D-flat sets with the cubic top, a light top H_u, a light top Q and all pairs matched; class 15 has none with F to degree 6",
+"scripts": [
+"b565_top_rule_couplings",
+"b565_top_rule_hinge",
+"b565_top_rule_sets",
+"b565_top_rule_true",
+"b565_top_rule_walk"
+]
+},
+{
+"id": "R7513",
+"state": "active",
+"title": "Exact cubic and 520 of 556 quartic couplings of B565D9970A05; 27 allowed quartic couplings vanish, none of them in W",
+"scripts": [
+"b565_top_rule_couplings",
+"b565_top_rule_hinge",
+"b565_top_rule_sets",
+"b565_top_rule_true",
+"b565_top_rule_walk"
+]
+},
+{
+"id": "R7514",
+"state": "active",
+"title": "B565D9970A05, class 18, has two F = D = 0 vacua to degree 8 (V = 1e-60 and 4e-60, two draws of the higher terms) with y_t = 0.79, a pure top H_u and every extra pair massive; unification, dimension-6 proton decay and the up quark fail in both",
+"scripts": [
+"b565_top_rule_couplings",
+"b565_top_rule_hinge",
+"b565_top_rule_sets",
+"b565_top_rule_true",
+"b565_top_rule_walk"
+]
+},
+{
+"id": "R7515",
+"state": "active",
+"title": "No nearby exact zero of either vacuum was found after adding random degree-9 terms; a direct degree-9 walk keeps the top but leaves a d pair massless",
+"scripts": [
+"b565_top_rule_couplings",
+"b565_top_rule_hinge",
+"b565_top_rule_sets",
+"b565_top_rule_true",
+"b565_top_rule_walk"
+]
+},
+{
+"id": "R7516",
+"state": "active",
+"title": "In the two class-18 vacua W vanishes separately in each group of hidden multiplets (29 groups with 1524 terms on; 2 groups with 22), so arguments with generic coefficients (every term of W off) do not bound these vacua",
+"scripts": [
+"b565_top_rule_couplings",
+"b565_top_rule_hinge",
+"b565_top_rule_sets",
+"b565_top_rule_true",
+"b565_top_rule_walk"
+]
+},
+{
+"id": "R7520",
+"state": "active",
+"title": "551D40AD725A has no W -> -W lattice rule; four of the fifty models of the same case have it",
+"scripts": [
+"su3_551d_classes",
+"su3_551d_sets",
+"su3_551d_strength",
+"su3_551d_walk",
+"su3_551d_z3"
+]
+},
+{
+"id": "R7521",
+"state": "active",
+"title": "551D40AD725A: 28 classes of matter parity keep the hidden SU(3) with D = 0; only six give mass to all seven SU(3) pairs with six vevs or fewer",
+"scripts": [
+"su3_551d_classes",
+"su3_551d_sets",
+"su3_551d_strength",
+"su3_551d_walk",
+"su3_551d_z3"
+]
+},
+{
+"id": "R7522",
+"state": "active",
+"title": "The order-3 R characters of 551D40AD725A that forbid mu (R7425, R7426) can keep the hidden SU(3), but force W_0 = 0 at every order and leave one or two SU(3) pairs massless",
+"scripts": [
+"su3_551d_classes",
+"su3_551d_sets",
+"su3_551d_strength",
+"su3_551d_walk",
+"su3_551d_z3"
+]
+},
+{
+"id": "R7523",
+"state": "active",
+"title": "551D40AD725A with the hidden SU(3) kept: in the 28 walked vacua refined to V < 1e-50, W_0 vanishes (error below 2e-30) and some pair stays massless",
+"scripts": [
+"su3_551d_classes",
+"su3_551d_sets",
+"su3_551d_strength",
+"su3_551d_walk",
+"su3_551d_z3"
+]
+},
+{
+"id": "R7524",
+"state": "active",
+"title": "V < 1e-30 in double precision does not certify a vacuum: 14 of the 28 walked vacua of 551D40AD725A that converge in quadruple precision gain massless pairs there",
+"scripts": [
+"su3_551d_classes",
+"su3_551d_sets",
+"su3_551d_strength",
+"su3_551d_walk",
+"su3_551d_z3"
+]
+},
+{
+"id": "R7525",
+"state": "active",
+"title": "551D40AD725A: vacua with W_0 not zero exist in class 1 (15 in 822 starts, V < 1e-63), with vevs of 1.0 to 1.9, above the string scale, and 1/alpha of the string below 3 or no minimum",
+"scripts": [
+"su3_551d_classes",
+"su3_551d_sets",
+"su3_551d_strength",
+"su3_551d_walk",
+"su3_551d_z3"
+]
+},
+{
+"id": "R7526",
+"state": "active",
+"title": "Stronger high-degree terms (up to s = 7) lower the vevs of those vacua to 0.15 to 0.22 but keep 1/alpha below 2.7",
+"scripts": [
+"su3_551d_classes",
+"su3_551d_sets",
+"su3_551d_strength",
+"su3_551d_walk",
+"su3_551d_z3"
+]
+},
+{
+"id": "R7527",
+"state": "active",
+"title": "Small vevs with coefficients of order one restore a common weight of the terms of W, so W_0 is either zero or of the size of the condensate prefactor",
+"scripts": [
+"su3_551d_classes",
+"su3_551d_sets",
+"su3_551d_strength",
+"su3_551d_walk",
+"su3_551d_z3"
+]
+},
+{
+"id": "R7530",
+"state": "active",
+"title": "Of 95 stored vacua of content 28 refined in quadruple precision 37 hold, 53 change and 5 are not refined; all 20 degree-7 vacua from vacuum_degree6_24of25 hold, and only one of 18 at degree 9 keeps the 25 pairs and the H_u of the top",
+"scripts": [
+"vacua_recheck",
+"vacua_recheck_28"
+]
+},
+{
+"id": "R7531",
+"state": "active",
+"title": "The degree-8 vacuum of R7050 is a true zero of its own superpotential, V = 3e-69, with unchanged masses, ranks and forces",
+"scripts": [
+"vacua_recheck",
+"vacua_recheck_28"
+]
+},
+{
+"id": "R7532",
+"state": "active",
+"title": "The five degree-7 vacua of C14C91A0588D keep all pairs massive and rank-3 Yukawas when refined, but one hidden generator stays unbroken: one massless gauge boson beyond the Standard Model",
+"scripts": [
+"vacua_recheck",
+"vacua_recheck_28"
+]
+},
+{
+"id": "R7533",
+"state": "active",
+"title": "Of the five walked vacua of B565D9970A05 only one (class 23, seed 1) keeps every pair massive when refined, and its light H_u is not the one of the top",
+"scripts": [
+"vacua_recheck",
+"vacua_recheck_28"
+]
+},
+{
+"id": "R7534",
+"state": "active",
+"title": "In a sample of 20 of the 316 points of R7211 none holds: 14 change and 6 are not refined; the refined ones keep at least one massless L pair, and 13 of 14 leave one generator unbroken",
+"scripts": [
+"vacua_recheck",
+"vacua_recheck_28"
+]
+},
+{
+"id": "R7535",
+"state": "active",
+"title": "With exact cubic, quartic and most quintic couplings and the rule W -> -W, content 28 has true zeros of F and D up to degree 9 (V < 1e-50, relative residual below 1e-15) with rank 11 and every hidden generator broken, in five draws of the rest",
+"scripts": [
+"vacua_recheck",
+"vacua_recheck_28"
+]
+},
+{
+"id": "R7536",
+"state": "active",
+"title": "In 67 such zeros of degree 8 and 9 the colour sextet of content 28 is always massless, and none has the 25 pairs, rank-3 Yukawas and the H_u of the top together",
+"scripts": [
+"vacua_recheck",
+"vacua_recheck_28"
+]
+},
+{
+"id": "R7537",
+"state": "active",
+"title": "The mass of the top's H_u of content 28 has an exact term with one vev, 121 x (76, 78) x (107, 106), so those two fields must vanish at leading order",
+"scripts": [
+"vacua_recheck",
+"vacua_recheck_28"
+]
+},
+{
+"id": "R7460",
+"state": "refuted",
+"title": "For generic coefficients, a point with D = 0 and W = dW = 0 at all orders has a hidden gauge frame in which every monomial of W is off (rotation rule, stated with two open gaps)",
+"scripts": [
+"hidden_invariants_b565"
+]
+},
+{
+"id": "R7461",
+"state": "active",
+"title": "In the class of 58 invariant fields of E62FC0CF2572 no set with every monomial of W off passes D = 0, the count of F equations at every order, all masses, rank-3 Yukawas and no mu to 8 vevs",
+"scripts": [
+"hidden_invariants_b565"
+]
+},
+{
+"id": "R7462",
+"state": "active",
+"title": "At 15 independent points of degree 9 and 10 of E62FC0CF2572 with 136 to 290 monomials of W on, one hidden SU(2) rotation switches all of them off up to degree 8",
+"scripts": [
+"hidden_invariants_b565"
+]
+},
+{
+"id": "R7463",
+"state": "active",
+"title": "In that frame two d pairs of E62FC0CF2572 have no mass term up to 8 vevs, whatever the coefficients",
+"scripts": [
+"hidden_invariants_b565"
+]
+},
+{
+"id": "R7464",
+"state": "active",
+"title": "The verdict that F = 0 is impossible to degree 8 on the 33-vev set of content 27 also holds with hidden invariants, since the set has one component of each multiplet",
+"scripts": [
+"hidden_invariants_b565"
+]
+},
+{
+"id": "R7465",
+"state": "active",
+"title": "In the class of 50 invariant fields of E62FC0CF2572 no set keeps every monomial of W off at all orders and passes D = 0, the F count at every order, all masses and no mu to 8 vevs and rank-3 Yukawas to 7 vevs",
+"scripts": [
+"hidden_invariants_b565"
+]
+},
+{
+"id": "R7466",
+"state": "active",
+"title": "E62FC0CF2572 has no vacuum with W = dW = 0 at every cut-off at once, D = 0 and complete masses and Yukawas up to total degree 10, for generic coefficients, in one character of each of its three classes, under the hypotheses of R7584",
+"scripts": [
+"hidden_invariants_b565"
+]
+},
+{
+"id": "R7467",
+"state": "superseded",
+"title": "The two stored class-18 vacua of B565D9970A05 could not be reproduced on a second machine from the stored data: they fail F = 0 and D = 0 in the regenerated table",
+"scripts": [
+"hidden_invariants_b565"
+]
+},
+{
+"id": "R7560",
+"state": "active",
+"title": "B565D9970A05 class 18: both stored degree-8 vacua reproduce from a regenerated table (V < 1e-69, each F and D below 1e-33 relative, 40 digits)",
+"scripts": [
+"b565_degree9_check",
+"b565_degree9_classes",
+"b565_degree9_count",
+"b565_degree9_solve",
+"b565_degree9_three"
+]
+},
+{
+"id": "R7561",
+"state": "active",
+"title": "B565D9970A05 class 18: no single-term F equation through degree 10 on either vacuum support or on all 74 fields; W homogeneous on the first support through degree 9",
+"scripts": [
+"b565_degree9_check",
+"b565_degree9_classes",
+"b565_degree9_count",
+"b565_degree9_solve",
+"b565_degree9_three"
+]
+},
+{
+"id": "R7562",
+"state": "active",
+"title": "B565D9970A05 class 18: the degree-9 failure of the first vacuum is one product equation, removed by switching off one field of vev 1.6e-4",
+"scripts": [
+"b565_degree9_check",
+"b565_degree9_classes",
+"b565_degree9_count",
+"b565_degree9_solve",
+"b565_degree9_three"
+]
+},
+{
+"id": "R7563",
+"state": "active",
+"title": "B565D9970A05 class 18: the first vacuum continues to degrees 9 and 10 (V < 1e-56, quadruple precision, three draws) with top, light H_u of the top and all extra pairs massive",
+"scripts": [
+"b565_degree9_check",
+"b565_degree9_classes",
+"b565_degree9_count",
+"b565_degree9_solve",
+"b565_degree9_three"
+]
+},
+{
+"id": "R7564",
+"state": "active",
+"title": "B565D9970A05 class 18: the second vacuum is not found beyond degree 8 without massless pairs (search)",
+"scripts": [
+"b565_degree9_check",
+"b565_degree9_classes",
+"b565_degree9_count",
+"b565_degree9_solve",
+"b565_degree9_three"
+]
+},
+{
+"id": "R7565",
+"state": "active",
+"title": "B565D9970A05 class 18: masses at consistent order equal masses with all table terms in 34 zeros of degrees 9 and 10",
+"scripts": [
+"b565_degree9_check",
+"b565_degree9_classes",
+"b565_degree9_count",
+"b565_degree9_solve",
+"b565_degree9_three"
+]
+},
+{
+"id": "R7566",
+"state": "active",
+"title": "B565D9970A05 class 18: up-type matrix has generic rank 3 from six vevs; the up mass is suppressed, not forbidden",
+"scripts": [
+"b565_degree9_check",
+"b565_degree9_classes",
+"b565_degree9_count",
+"b565_degree9_solve",
+"b565_degree9_three"
+]
+},
+{
+"id": "R7567",
+"state": "active",
+"title": "B565D9970A05 class 18: unification failure, dimension-6 proton decay and up mass all move along the flat set (up/top 2e-14 to 2e-5, dimension-6 log rate 18 to 6, unification miss 3.0 to 2.0, at a certified zero with V 2e-66); no point passes all three",
+"scripts": [
+"b565_degree9_check",
+"b565_degree9_classes",
+"b565_degree9_count",
+"b565_degree9_solve",
+"b565_degree9_three"
+]
+},
+{
+"id": "R7568",
+"state": "active",
+"title": "B565D9970A05 classes 0-20: no single-term F equation with all fields at degrees 8 and 9; 11 of 16 stored F-sets die at degree 9",
+"scripts": [
+"b565_degree9_check",
+"b565_degree9_classes",
+"b565_degree9_count",
+"b565_degree9_solve",
+"b565_degree9_three"
+]
+},
+{
+"id": "R7569",
+"state": "active",
+"title": "B565D9970A05 class 18, first vacuum: one hidden-group rotation switches off every W monomial",
+"scripts": [
+"b565_degree9_check",
+"b565_degree9_classes",
+"b565_degree9_count",
+"b565_degree9_solve",
+"b565_degree9_three"
+]
+},
+{
+"id": "R7600",
+"state": "active",
+"title": "Of 41 filters and scores used since 21 December to set aside or rank contents, 12 are experimental facts, 10 are mathematical consistency or validity, and 19 are assumptions or have an assumed part; the assumed parts alone set aside contents in 11 map nodes",
+"scripts": [
+"chosen_review_forces",
+"chosen_review_nosusy",
+"chosen_review_proton"
+]
+},
+{
+"id": "R7601",
+"state": "active",
+"title": "The limit on the number of chosen pair masses is the only computed reason against 551D40AD725A, DEE022226ED3, nine wide-2 contents and row A0 of Z3 x Z6, and with the neutrino coupling against 51; content 30 was discarded for a one-loop miss of 0.66, which two loops and thresholds can move by 0.4 to 0.5",
+"scripts": [
+"chosen_review_forces",
+"chosen_review_nosusy",
+"chosen_review_proton"
+]
+},
+{
+"id": "R7602",
+"state": "active",
+"title": "B565D9970A05 class 18, first certified point: with pair masses free the three couplings meet within 0.5 at one loop with one chosen mass (the octet near 3e15 GeV) in 9 of 12 draws and with two in 12 of 12; with m_S at least 4e10 GeV, with two (Q and octet) in 12 of 12",
+"scripts": [
+"chosen_review_forces",
+"chosen_review_nosusy",
+"chosen_review_proton"
+]
+},
+{
+"id": "R7603",
+"state": "active",
+"title": "The same point with chosen masses at most ten times the computed ones needs three chosen masses, and four or five with m_S at least 4e10 GeV; the second certified point does not reach 0.5 with five",
+"scripts": [
+"chosen_review_forces",
+"chosen_review_nosusy",
+"chosen_review_proton"
+]
+},
+{
+"id": "R7604",
+"state": "active",
+"title": "Count of chosen against reproduced at certified points: B565D9970A05 class 18 point 1 reproduces 11 of 13 measured items with 8 chosen numbers if any mass may be chosen (10 with 7 or 8 if chosen masses stay within ten times the computed ones) and always fails the up mass and the neutrino scale; 551D40AD725A reproduces 10 of 13 with 5 in 17 % of the draws, with dimension-5 proton decay at the edge and two items not computed",
+"scripts": [
+"chosen_review_forces",
+"chosen_review_nosusy",
+"chosen_review_proton"
+]
+},
+{
+"id": "R7605",
+"state": "active",
+"title": "Z3 x Z6, 32 rows that failed the forces with three tuned masses: with every mass free and the same floors 1 passes (A0, miss 0.24); with the superpartner mass free up to 1e12 GeV, 1; with experimental floors only and vevs up to 0.6, 8; the other 24 miss by 1.2 to 14.4 at one loop",
+"scripts": [
+"chosen_review_forces",
+"chosen_review_nosusy",
+"chosen_review_proton"
+]
+},
+{
+"id": "R7606",
+"state": "active",
+"title": "With the limit on chosen quantities removed, 41 further pairs (model, light set) of the light-pairs sweep with the six operators forbidden fit the forces with two chosen masses, besides the three with one; 79 more were not tried with three or more",
+"scripts": [
+"chosen_review_forces",
+"chosen_review_nosusy",
+"chosen_review_proton"
+]
+},
+{
+"id": "R7607",
+"state": "active",
+"title": "Every vacuum search since 23 December used F = D = 0 as a method; ends with F or D different from zero were not examined as stationary points (48 of 139 starts in the first class-18 walk)",
+"scripts": [
+"chosen_review_forces",
+"chosen_review_nosusy",
+"chosen_review_proton"
+]
+},
+{
+"id": "R7608",
+"state": "active",
+"title": "A stable point without supersymmetry in these models needs a first non-removable F from a term of degree 10 to 17 for superpartners at 1e10 to 1e11 GeV, that is V between 1e-18 and 1e-13 in string units; the near zeros of the precision recheck that did not fall to a true zero may be such points",
+"scripts": [
+"chosen_review_forces",
+"chosen_review_nosusy",
+"chosen_review_proton"
+]
+},
+{
+"id": "R7609",
+"state": "active",
+"title": "B565D9970A05 class 18: dimension-6 proton decay at the two certified points comes from three (two) light even d pairs; with them raised to 2e16 GeV both dimension 5 and 6 pass in 12 of 12 draws at m_S = 4e10 GeV, and the forces then need two more chosen masses",
+"scripts": [
+"chosen_review_forces",
+"chosen_review_nosusy",
+"chosen_review_proton"
+]
+}
+],
+"by content named in the title": {
+"(several contents or none named)": [
+"R6890",
+"R6891",
+"R6897",
+"R7070",
+"R7073",
+"R7074",
+"R7077",
+"R7079",
+"R7140",
+"R7144",
+"R7200",
+"R7201",
+"R7202",
+"R7203",
+"R7215",
+"R7216",
+"R7223",
+"R7224",
+"R7228",
+"R7240",
+"R7244",
+"R7246",
+"R7260",
+"R7262",
+"R7265",
+"R7267",
+"R7310",
+"R7314",
+"R7315",
+"R7316",
+"R7320",
+"R7321",
+"R7420",
+"R7421",
+"R7422",
+"R7423",
+"R7424",
+"R7427",
+"R7451",
+"R7452",
+"R7457",
+"R7458",
+"R7460",
+"R7515",
+"R7516",
+"R7526",
+"R7527",
+"R7531",
+"R7534",
+"R7600",
+"R7603",
+"R7605",
+"R7606",
+"R7607",
+"R7608"
+],
+"content 51": [
+"R7072",
+"R7075",
+"R7081",
+"R7325"
+],
+"content 7": [
+"R7080"
+],
+"content 18": [
+"R7091"
+],
+"content 16": [
+"R7095",
+"R7097"
+],
+"content 26": [
+"R7102"
+],
+"content 55": [
+"R7102"
+],
+"content 47": [
+"R7103",
+"R7104"
+],
+"B8CDD4279DA2": [
+"R6990",
+"R6992",
+"R6993",
+"R6994",
+"R6995",
+"R6996",
+"R6997",
+"R6998",
+"R6999",
+"R7105",
+"R7107",
+"R7143",
+"R7210",
+"R7211",
+"R7212",
+"R7213",
+"R7214",
+"R7322",
+"R7323"
+],
+"ADE85C047396": [
+"R6991",
+"R7106"
+],
+"551D40AD725A": [
+"R6892",
+"R6895",
+"R6896",
+"R6898",
+"R7107",
+"R7263",
+"R7266",
+"R7326",
+"R7425",
+"R7426",
+"R7520",
+"R7521",
+"R7522",
+"R7523",
+"R7524",
+"R7525",
+"R7601",
+"R7604"
+],
+"B565D9970A05": [
+"R6893",
+"R7208",
+"R7250",
+"R7251",
+"R7252",
+"R7253",
+"R7254",
+"R7255",
+"R7264",
+"R7467",
+"R7510",
+"R7511",
+"R7512",
+"R7513",
+"R7514",
+"R7533",
+"R7560",
+"R7561",
+"R7562",
+"R7563",
+"R7564",
+"R7565",
+"R7566",
+"R7567",
+"R7568",
+"R7569",
+"R7602",
+"R7604",
+"R7609"
+],
+"CAE4CEBD2AE1": [
+"R6894",
+"R7141"
+],
+"0D0A9B9832EE": [
+"R6894"
+],
+"content 65": [
+"R7204"
+],
+"content 40": [
+"R7205"
+],
+"BA989B046878": [
+"R7206",
+"R7207"
+],
+"C14C91A0588D": [
+"R7141",
+"R7142",
+"R7220",
+"R7222",
+"R7226",
+"R7227",
+"R7241",
+"R7242",
+"R7243",
+"R7245",
+"R7532"
+],
+"2AD64AE1B09D": [
+"R7141"
+],
+"7F5B675CA9CA": [
+"R7220",
+"R7225",
+"R7241",
+"R7312",
+"R7325"
+],
+"FC476E787E1E": [
+"R7220",
+"R7312"
+],
+"9096D4D703C8": [
+"R7221"
+],
+"36ABA3070535": [
+"R7221"
+],
+"C4FEBEC13A70": [
+"R7221"
+],
+"1D979620E344": [
+"R7221",
+"R7312"
+],
+"EE9FA312E5A0": [
+"R7221",
+"R7312",
+"R7325"
+],
+"content 27": [
+"R7324",
+"R7464"
+],
+"content 37": [
+"R7327"
+],
+"content 28": [
+"R7264",
+"R7328",
+"R7530",
+"R7535",
+"R7536",
+"R7537"
+],
+"E62FC0CF2572": [
+"R7261",
+"R7311",
+"R7313",
+"R7450",
+"R7453",
+"R7454",
+"R7455",
+"R7456",
+"R7461",
+"R7462",
+"R7463",
+"R7465",
+"R7466"
+],
+"F7127FEAD9A5": [
+"R7313"
+],
+"E16B8B00F3E2": [
+"R7268"
+],
+"content 10": [
+"R7268"
+],
+"content 30": [
+"R7601"
+]
+}
+}

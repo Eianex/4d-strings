@@ -21,6 +21,7 @@ from fractions import Fraction
 import numpy as np
 
 TOL = 1e-9
+BIG = 6000                                                              # largest connected block of weight-zero monomials solved (dense, 0.3 GB)
 
 
 class Group:
@@ -144,11 +145,12 @@ class Group:
                 out[tuple(sorted([*y, self.up[a][i]]))] += mono.count(i) * self.coef[a][i]
         return out
 
-    def invariants(self, orbs, exact=False):
-        """(monomials, basis of the invariants as rows). exact=True: rational arithmetic (only if every squared modulus is 1)."""
+    def invariants(self, orbs, exact=False, mask=False):
+        """(monomials, basis of the invariants as rows). exact=True: rational arithmetic (only if every squared modulus is 1).
+        mask=True: (monomials, boolean array: the monomial has a non-zero coefficient in some invariant), without the dense basis."""
         mons = self.space(orbs)
         if not mons:
-            return mons, np.zeros((0, 0))
+            return mons, (np.zeros(0, bool) if mask else np.zeros((0, 0)))
         col = {m: k for k, m in enumerate(mons)}
         img, ent = {}, []
         for a in range(len(self.simple)):
@@ -157,21 +159,60 @@ class Group:
                     ent.append((img.setdefault((a, y), len(img)), k, v))
         if exact:
             return mons, _null_exact(ent, len(img), len(mons))
-        mat = np.zeros((max(len(img), 1), len(mons)))
+        # connected blocks (monomials linked by a common image), each solved alone: kernel of M = kernel of M^T M
+        par = list(range(len(mons)))
+
+        def find(x):
+            while par[x] != x:
+                par[x] = par[par[x]]
+                x = par[x]
+            return x
+
+        first, by_row = {}, defaultdict(list)
         for r, k, v in ent:
-            mat[r, k] += v
-        _, sv, vh = np.linalg.svd(mat, full_matrices=True)
-        rank = int((sv > TOL).sum())
-        if rank and rank < len(sv):
-            self.stats["smallest kept singular value x 1e6"] = min(self.stats.get("smallest kept singular value x 1e6", 10**9), int(sv[rank - 1] * 1e6))
-            assert sv[rank] < 1e-11 * sv[0], "no clean gap in the singular values"
-        return mons, vh[rank:]
+            by_row[r].append((k, v))
+            if r in first:
+                par[find(k)] = find(first[r])
+            else:
+                first[r] = k
+        blocks = defaultdict(list)
+        for k in range(len(mons)):
+            blocks[find(k)].append(k)
+        rows_of = defaultdict(list)
+        for r, lst in by_row.items():
+            rows_of[find(lst[0][0])].append(lst)
+        out, inside = [], np.zeros(len(mons), bool)
+        for root, cols in blocks.items():
+            assert len(cols) <= BIG, f"a block of {len(cols)} weight-zero monomials is above the limit {BIG}: not decided"
+            pos = {k: i for i, k in enumerate(cols)}
+            gram = np.zeros((len(cols), len(cols)))
+            for lst in rows_of.get(root, []):
+                ii = [pos[k] for k, _ in lst]
+                vv = np.array([v for _, v in lst])
+                gram[np.ix_(ii, ii)] += np.outer(vv, vv)
+            w, u = np.linalg.eigh(gram)
+            top = max(float(w[-1]), 1.0)
+            zero = w < TOL * top
+            if zero.any() and not zero.all():
+                assert w[zero].max() < 1e-11 * top, "no clean gap in the eigenvalues"
+                self.stats["smallest kept eigenvalue x 1e6"] = min(self.stats.get("smallest kept eigenvalue x 1e6", 10**9), int(w[~zero].min() * 1e6))
+            if zero.any():
+                inside[np.array(cols)[np.abs(u[:, zero]).max(1) > TOL]] = True
+            if not mask:
+                for vec in u[:, zero].T:
+                    full = np.zeros(len(mons))
+                    full[cols] = vec
+                    out.append(full)
+            self.stats["largest connected block"] = max(self.stats["largest connected block"], len(cols))
+        if mask:
+            return mons, inside
+        return mons, np.array(out).reshape(len(out), len(mons))
 
     def support(self, orbs):
         key = tuple(sorted(orbs))
         if key not in self.cache:
-            mons, inv = self.invariants(key)
-            self.cache[key] = frozenset(m for k, m in enumerate(mons) if len(inv) and np.abs(inv[:, k]).max() > TOL)
+            mons, inside = self.invariants(key, mask=True) if len(key) else ([], np.zeros(0, bool))
+            self.cache[key] = frozenset(m for k, m in enumerate(mons) if inside[k])
             self.stats["blocks"] += 1
             self.stats["largest block"] = max(self.stats["largest block"], len(mons))
         return self.cache[key]

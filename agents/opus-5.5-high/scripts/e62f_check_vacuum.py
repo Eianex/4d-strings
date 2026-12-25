@@ -23,10 +23,12 @@ class Potential:
         self.mono, self.coef, self.deg = [], [], []
         rng = np.random.default_rng(seed)
         self.zero = 0
+        self.rng, self.cache = rng, {}
+        m.load_sign()
         for n in range(3, top + 1):
             t = np.load(terms.format(n)) if isinstance(terms, str) else terms[n]
             t = np.array([x for x in t if (pos[x] >= 0).all()], dtype=int).reshape(-1, n)
-            c = m.coefficients([tuple(x) for x in t], rng, {})
+            c = m.symmetric(t, rng, self.cache.setdefault(n, {}))
             self.zero += int((np.abs(c) < 1e-12).sum())
             k = np.abs(c) > 1e-12
             for x, y in zip(t[k], c[k], strict=True):
@@ -106,7 +108,7 @@ class Potential:
         js[:, on] += jj
         return g, s, jac, js
 
-    def eqs(self, y, on):
+    def eqs(self, y, on, d_terms=True):
         k = int(on.sum())
         v = np.zeros(len(self.cl), complex)
         v[on] = np.exp(y[:k] + 1j * y[k:])
@@ -118,6 +120,8 @@ class Potential:
         # d/da and d/db of log v = a + i b
         ja = j - r[:, None] * js[use][:, on] / s[use][:, None]
         J = [np.hstack([ja.real, -j.imag]), np.hstack([ja.imag, j.real])]
+        if not d_terms:
+            return np.concatenate(rows), np.vstack(J)
         a2 = np.abs(v[on]) ** 2
         qb = self.q[on] @ self.b
         d = a2 @ qb + XI * (self.tr @ self.b)
@@ -157,6 +161,30 @@ class Potential:
             if r.status == 0:
                 x += 10 ** rng.uniform(0, big) * r.x
         return np.concatenate([np.log(XI * x) / 2, rng.uniform(0, 2 * np.pi, k)])
+
+    def moment(self, on, a, steps=200):
+        """Complexified torus: the unique rescaling a -> a + q.t with Cartan D = 0 (convex: sum |v|^2 e^(2 q.t) + 2 XI Tr q.t)."""
+        qb, t0 = self.q[on] @ self.b, self.tr @ self.b
+        t = np.zeros(self.rank)
+
+        def fun(t):
+            w = np.exp(2 * (a + qb @ t))
+            return w.sum() + 2 * XI * t0 @ t, w
+
+        f, w = fun(t)
+        for _ in range(steps):
+            g = 2 * (w @ qb + XI * t0)
+            if np.abs(g).max() < 1e-15:
+                break
+            st = -np.linalg.solve(4 * (qb.T * w) @ qb + 1e-300 * np.eye(self.rank), g)
+            st *= min(1, 2.0 / max(np.abs(qb @ st).max(), 1e-12))
+            for _ in range(40):
+                fn, wn = fun(t + st)
+                if fn <= f:
+                    break
+                st /= 2
+            t, f, w = t + st, fn, wn
+        return a + qb @ t
 
     def prepare(self, on):
         """Terms of every equation as rows (equation, log|c|, exponents over `on`)."""
@@ -234,13 +262,13 @@ class Potential:
                 break
         return a, k
 
-    def solve(self, on, y, steps=400, tol=1e-13, soft=0.0, cap=None):
+    def solve(self, on, y, steps=400, tol=1e-13, soft=0.0, cap=None, d_terms=True):
         """Levenberg-Marquardt; `cap`: penalty for log|v| above it."""
         k = int(on.sum())
         lam = 1e-2
 
         def full(y):
-            r, J = self.eqs(y, on)
+            r, J = self.eqs(y, on, d_terms)
             if cap is not None:
                 e = np.maximum(y[:k] - cap, 0) * soft
                 r = np.concatenate([r, e])
@@ -267,6 +295,38 @@ class Potential:
             if c < tol**2 or (old - c) < 1e-9 * old:
                 break
         return y, c
+
+    def shrink(self, on, y, steps=300, p=12.0, tol=1e-20):
+        """Walk along the solutions (null space of the Jacobian) to lower the largest |v|; every step is corrected back to F = D = 0."""
+        k = int(on.sum())
+        h = 0.2
+
+        def size(y):
+            t = y[:k]
+            return np.log(np.exp(p * (t - t.max())).sum()) / p + t.max()
+
+        f = size(y)
+        for _ in range(steps):
+            _, J = self.eqs(y, on)
+            _, s, vt = np.linalg.svd(J, full_matrices=True)
+            r = int((s > 1e-7 * s[0]).sum())
+            n = vt[r:]
+            w = np.exp(p * (y[:k] - y[:k].max()))
+            g = np.concatenate([w / w.sum(), np.zeros(k)])
+            d = n.T @ (n @ g)
+            if np.abs(d).max() < 1e-6:
+                break
+            d /= np.abs(d).max()
+            while h > 1e-4:
+                z, c = self.solve(on, y - h * d, steps=60)
+                if c < tol and size(z) < f - 1e-7:
+                    break
+                h /= 2
+            else:
+                break
+            y, f = z, size(z)
+            h = min(h * 1.6, 0.4)
+        return y
 
     # ---------------------------------------------------------------- multiple precision
     def fine(self, on, y, digits=90, steps=60):

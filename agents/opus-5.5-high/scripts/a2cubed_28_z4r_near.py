@@ -71,10 +71,10 @@ for t in itertools.product(*(range(m) for m in G.tm)):
             continue
         d, cd = unpaired(z, E, R["d"], R["D"], [(E // 4, 3)])
         e, _ = unpaired(z, E, R["e"], R["E"], [(E // 4, 3)])
-        l, cl = unpaired(z, E, R["L"], [j for j in R["H"] if j != h], [(E // 4, 3), (0, 1)])
+        lp, cl = unpaired(z, E, R["L"], [j for j in R["H"] if j != h], [(E // 4, 3), (0, 1)])
         s6 = (z[:, R["six"][0]] + z[:, R["sixb"][0]] - E // 2) % E != 0
         w3 = (2 * z[:, R["W3"][0]] - E // 2) % E != 0
-        tot = d + l + e + 3 * s6 + 2 * w3
+        tot = d + lp + e + 3 * s6 + 2 * w3
         for j in np.flatnonzero(tot <= int(sys.argv[3])):
             keep.append(
                 (
@@ -82,7 +82,7 @@ for t in itertools.product(*(range(m) for m in G.tm)):
                     z[j],
                     X[j],
                     t,
-                    (int(d[j]), int(l[j]), int(e[j]), bool(s6[j]), bool(w3[j])),
+                    (int(d[j]), int(lp[j]), int(e[j]), bool(s6[j]), bool(w3[j])),
                     cd[j],
                     cl[j],
                 )

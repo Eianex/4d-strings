@@ -1,0 +1,583 @@
+{
+ "degree": 8,
+ "draws": 200,
+ "seeds": "100 onward",
+ "thresholds Delta/k (colour, weak, hypercharge)": [
+  -6.65713273,
+  -6.27655853,
+  -6.82010302
+ ],
+ "tag": "climb degree 8 try 128 from joint descent",
+ "V in 113 bits": 4.876880303417521e-68,
+ "relative residual F, D": [
+  1.0,
+  9.098372479021723e-34
+ ],
+ "fields on": 37,
+ "generators broken, of": [
+  16,
+  16
+ ],
+ "largest vev": 0.282557329619625,
+ "least vev": 2.6746337195933565e-08,
+ "law A, without string thresholds": {
+  "pass by item": {
+   "3 mu <= m_S": 1.0,
+   "4-5 forces": 0.0,
+   "6 dim 5": 0.0,
+   "7 dim 6": 0.0,
+   "8 pairs": 1.0,
+   "9 top": 1.0,
+   "10 up": 0.0,
+   "11 bottom/top": 0.0,
+   "12 tau/bottom": 1.0,
+   "13 neutrinos": 0.0
+  },
+  "histogram of the number passed of 13": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   200,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "fraction with at least 11, 12, 13": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "M in at least 5 % and in at least 50 % of the draws": [
+   6,
+   6
+  ],
+  "massless pairs (median, fraction of draws with none)": [
+   0.0,
+   0.585
+  ],
+  "quantiles 5, 50, 95 %": {
+   "mu GeV": [
+    3370000.0,
+    12900000.0,
+    27700000.0
+   ],
+   "forces": [
+    2.34,
+    2.49,
+    2.67
+   ],
+   "forces, octet and W3 chosen": [
+    0.697,
+    0.794,
+    0.918
+   ],
+   "dim 5": [
+    13.0,
+    13.8,
+    14.3
+   ],
+   "dim 6": [
+    18.8,
+    19.3,
+    19.4
+   ],
+   "y_t": [
+    0.891,
+    0.891,
+    0.891
+   ],
+   "top weight": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "charm/top": [
+    0.000232,
+    0.000398,
+    0.000585
+   ],
+   "up/top": [
+    1e-08,
+    3.19e-08,
+    6.02e-08
+   ],
+   "bottom/top": [
+    7.71e-06,
+    1.47e-05,
+    2.05e-05
+   ],
+   "strange/bottom": [
+    0.000108,
+    0.000277,
+    0.000882
+   ],
+   "down/bottom": [
+    4.66e-05,
+    0.000186,
+    0.000609
+   ],
+   "tau/bottom": [
+    0.486,
+    0.953,
+    2.1
+   ],
+   "mu/tau": [
+    0.101,
+    0.149,
+    0.25
+   ],
+   "e/tau": [
+    5.02e-11,
+    1.23e-10,
+    3.19e-10
+   ],
+   "least coloured GeV": [
+    556000.0,
+    1540000.0,
+    3360000.0
+   ],
+   "least colourless GeV": [
+    121000000000.0,
+    232000000000.0,
+    332000000000.0
+   ],
+   "Dirac eV": [
+    826.0,
+    4230.0,
+    31200.0
+   ],
+   "N without mass": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "law B, without string thresholds": {
+  "pass by item": {
+   "3 mu <= m_S": 1.0,
+   "4-5 forces": 0.015,
+   "6 dim 5": 0.015,
+   "7 dim 6": 0.0,
+   "8 pairs": 1.0,
+   "9 top": 1.0,
+   "10 up": 0.07,
+   "11 bottom/top": 0.0,
+   "12 tau/bottom": 1.0,
+   "13 neutrinos": 0.0
+  },
+  "histogram of the number passed of 13": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   180,
+   20,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "fraction with at least 11, 12, 13": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "M in at least 5 % and in at least 50 % of the draws": [
+   7,
+   6
+  ],
+  "massless pairs (median, fraction of draws with none)": [
+   0.0,
+   0.55
+  ],
+  "quantiles 5, 50, 95 %": {
+   "mu GeV": [
+    2580000.0,
+    15000000.0,
+    56800000.0
+   ],
+   "forces": [
+    2.21,
+    2.51,
+    2.79
+   ],
+   "forces, octet and W3 chosen": [
+    0.574,
+    0.794,
+    1.03
+   ],
+   "dim 5": [
+    12.3,
+    13.7,
+    14.5
+   ],
+   "dim 6": [
+    18.3,
+    19.2,
+    19.4
+   ],
+   "y_t": [
+    0.891,
+    0.891,
+    0.891
+   ],
+   "top weight": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "charm/top": [
+    0.000176,
+    0.000469,
+    0.000937
+   ],
+   "up/top": [
+    6.37e-09,
+    3.29e-08,
+    1.09e-07
+   ],
+   "bottom/top": [
+    5.37e-06,
+    1.55e-05,
+    3.74e-05
+   ],
+   "strange/bottom": [
+    4e-05,
+    0.000332,
+    0.00267
+   ],
+   "down/bottom": [
+    1.89e-05,
+    0.000172,
+    0.00126
+   ],
+   "tau/bottom": [
+    0.237,
+    0.893,
+    3.92
+   ],
+   "mu/tau": [
+    0.0573,
+    0.156,
+    0.366
+   ],
+   "e/tau": [
+    1.94e-11,
+    1.21e-10,
+    8.27e-10
+   ],
+   "least coloured GeV": [
+    369000.0,
+    1560000.0,
+    6180000.0
+   ],
+   "least colourless GeV": [
+    81700000000.0,
+    240000000000.0,
+    627000000000.0
+   ],
+   "Dirac eV": [
+    983.0,
+    7890.0,
+    87600.0
+   ],
+   "N without mass": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "law A, with string thresholds": {
+  "pass by item": {
+   "3 mu <= m_S": 1.0,
+   "4-5 forces": 0.0,
+   "6 dim 5": 0.0,
+   "7 dim 6": 0.0,
+   "8 pairs": 1.0,
+   "9 top": 1.0,
+   "10 up": 0.0,
+   "11 bottom/top": 0.0,
+   "12 tau/bottom": 1.0,
+   "13 neutrinos": 0.0
+  },
+  "histogram of the number passed of 13": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   200,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "fraction with at least 11, 12, 13": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "M in at least 5 % and in at least 50 % of the draws": [
+   6,
+   6
+  ],
+  "massless pairs (median, fraction of draws with none)": [
+   0.0,
+   0.585
+  ],
+  "quantiles 5, 50, 95 %": {
+   "mu GeV": [
+    3370000.0,
+    12900000.0,
+    27700000.0
+   ],
+   "forces": [
+    2.28,
+    2.45,
+    2.61
+   ],
+   "forces, octet and W3 chosen": [
+    0.658,
+    0.779,
+    0.925
+   ],
+   "dim 5": [
+    13.0,
+    13.8,
+    14.3
+   ],
+   "dim 6": [
+    18.8,
+    19.3,
+    19.4
+   ],
+   "y_t": [
+    0.891,
+    0.891,
+    0.891
+   ],
+   "top weight": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "charm/top": [
+    0.000232,
+    0.000398,
+    0.000585
+   ],
+   "up/top": [
+    1e-08,
+    3.19e-08,
+    6.02e-08
+   ],
+   "bottom/top": [
+    7.71e-06,
+    1.47e-05,
+    2.05e-05
+   ],
+   "strange/bottom": [
+    0.000108,
+    0.000277,
+    0.000882
+   ],
+   "down/bottom": [
+    4.66e-05,
+    0.000186,
+    0.000609
+   ],
+   "tau/bottom": [
+    0.486,
+    0.953,
+    2.1
+   ],
+   "mu/tau": [
+    0.101,
+    0.149,
+    0.25
+   ],
+   "e/tau": [
+    5.02e-11,
+    1.23e-10,
+    3.19e-10
+   ],
+   "least coloured GeV": [
+    556000.0,
+    1540000.0,
+    3360000.0
+   ],
+   "least colourless GeV": [
+    121000000000.0,
+    232000000000.0,
+    332000000000.0
+   ],
+   "Dirac eV": [
+    826.0,
+    4230.0,
+    31200.0
+   ],
+   "N without mass": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "law B, with string thresholds": {
+  "pass by item": {
+   "3 mu <= m_S": 1.0,
+   "4-5 forces": 0.02,
+   "6 dim 5": 0.015,
+   "7 dim 6": 0.0,
+   "8 pairs": 1.0,
+   "9 top": 1.0,
+   "10 up": 0.07,
+   "11 bottom/top": 0.0,
+   "12 tau/bottom": 1.0,
+   "13 neutrinos": 0.0
+  },
+  "histogram of the number passed of 13": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   179,
+   21,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "fraction with at least 11, 12, 13": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "M in at least 5 % and in at least 50 % of the draws": [
+   7,
+   6
+  ],
+  "massless pairs (median, fraction of draws with none)": [
+   0.0,
+   0.55
+  ],
+  "quantiles 5, 50, 95 %": {
+   "mu GeV": [
+    2580000.0,
+    15000000.0,
+    56800000.0
+   ],
+   "forces": [
+    2.17,
+    2.47,
+    2.73
+   ],
+   "forces, octet and W3 chosen": [
+    0.566,
+    0.77,
+    0.98
+   ],
+   "dim 5": [
+    12.3,
+    13.7,
+    14.5
+   ],
+   "dim 6": [
+    18.3,
+    19.2,
+    19.4
+   ],
+   "y_t": [
+    0.891,
+    0.891,
+    0.891
+   ],
+   "top weight": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "charm/top": [
+    0.000176,
+    0.000469,
+    0.000937
+   ],
+   "up/top": [
+    6.37e-09,
+    3.29e-08,
+    1.09e-07
+   ],
+   "bottom/top": [
+    5.37e-06,
+    1.55e-05,
+    3.74e-05
+   ],
+   "strange/bottom": [
+    4e-05,
+    0.000332,
+    0.00267
+   ],
+   "down/bottom": [
+    1.89e-05,
+    0.000172,
+    0.00126
+   ],
+   "tau/bottom": [
+    0.237,
+    0.893,
+    3.92
+   ],
+   "mu/tau": [
+    0.0573,
+    0.156,
+    0.366
+   ],
+   "e/tau": [
+    1.94e-11,
+    1.21e-10,
+    8.27e-10
+   ],
+   "least coloured GeV": [
+    369000.0,
+    1560000.0,
+    6180000.0
+   ],
+   "least colourless GeV": [
+    81700000000.0,
+    240000000000.0,
+    627000000000.0
+   ],
+   "Dirac eV": [
+    983.0,
+    7890.0,
+    87600.0
+   ],
+   "N without mass": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ }
+}

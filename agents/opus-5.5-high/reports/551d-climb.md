@@ -25,7 +25,9 @@ Lo que se ha aprendido, de más firme a menos:
 4. **De 584 soportes limpios en grado 8, 9 y 10, 16 dan masa a todas las parejas en un punto D-plano antes de resolver F (14 con
    y_t ≥ 0,4); al resolver F ninguno la conserva.** Con el soporte fijo, en los 6 probados el ajuste lleva siempre un campo a cero.
 5. **Neutrinos con la regla completa, 40 sorteos a 50 dígitos:** en el punto de grado 7 hay exactamente 2 N sin masa (no 3), un tercero
-   ligero (2 a 4000 GeV) y un par de estados de 110 a 810 eV: la comprobación 13 falla en 40 de 40. NEUTRINO_TREND
+   ligero (2 a 4000 GeV) y un par de estados de 110 a 810 eV: la comprobación 13 falla en 40 de 40. Con los términos N N de 6 y de 7 vevs en ese mismo punto
+   (tendencia: no es cero a ese orden) todos los N tienen masa, el par de eV desaparece y el neutrino más pesado queda en 5e-4 a 1,3e-2 eV:
+   por debajo de 0,03 eV en 32 de 32 sorteos. Los términos de 7 vevs no lo mueven.
 
 ## 1. La obstrucción de grado 8 y cómo se quita
 
@@ -67,7 +69,7 @@ complejo quita 16 direcciones: el balance es campos encendidos menos ecuaciones 
 
 | soporte | campos | ecuaciones con término (grado 8 / 9 / 10) | balance | ceros hallados |
 |---|---|---|---|---|
-| el de grado 7, en grado 7 | 38 | 13 | +25 | sí (conjunto plano de 10 direcciones complejas) |
+| el de grado 7, en grado 7 | 38 | 13 | +25 | sí (36 direcciones planas reales contando las de gauge; 22 sin ellas según `551d-chosen`) |
 | + (23,1), (58,0), (62,0), (101,1) | 42 | 59 / 61 / 62 | −17 | 0 con todos encendidos |
 | + (62,0), (101,0), (104,1), (124,0) | 42 | 55 / 60 / 60 | −13 | 0 con todos encendidos |
 | − (33,1), (48,0), (59,2), + (28,1) | 36 | 14 / 15 / 16 | +22 | sí, tras apagar 3 más: 4 parejas sin masa |
@@ -125,7 +127,24 @@ W: sorteo 1 hasta grado 6, alto 1002 en grado 7 (idéntico al del punto), y el m
 mpmath a 50 dígitos. N = 66 estados neutros impares menos 6 direcciones comidas = 60. Estados ligeros = valores de Takagi de la matriz
 (3 + N sin masa) × (3 + N sin masa) con el balancín sobre los N masivos.
 
-NEUTRINO_TABLE
+| punto y orden | sorteos (A + B) | N sin masa | N masivo más ligero, GeV (5 %, mediana, 95 %) | tres estados más ligeros, eV (mediana) | estado ligero más pesado, eV | ¿pasa 13? |
+|---|---|---|---|---|---|---|
+| grado 7, consistente (N N ≤ 5 vevs, L H_u N ≤ 4) | 20 + 20 | **2 en 40 de 40** | A: 1,8 – 98 – 3700; B: 2,1 – 140 – 12 800 | 2e-57; 1e-8; 0,018 (A), 0,006 (B) | **par de 165 – 340 – 429 (A), 112 – 414 – 806 (B)** | 0 de 40 |
+| grado 7, N N ≤ 6 vevs (tendencia) | 10 + 10 | 0 | A: 1800 – 19 000 – 150 000 | 7e-10; 3e-5; 1,4e-3 (A), 1,0e-3 (B) | 8e-4 a 4,8e-3 (A); 5e-4 a 3,1e-3 (B) | 0 de 20 |
+| grado 7, N N ≤ 7 vevs (tendencia) | 6 + 6 | 0 | A: 2000 – 7400 – 28 000 | 4e-9; 6e-5; 1,5e-3 (A), 1,2e-3 (B) | 6e-4 a 3,2e-3 (A); 6e-4 a 1,3e-2 (B) | 0 de 12 |
+| grado 8, intento 128, consistente (≤ 6 vevs) | 5 + 5 | 1 en 10 de 10 | 5e-4 a 0,03 | 9e-11; 2e-9; 1,6e-7 | 1,2e-3 a 3,8e-3 | 0 de 10 |
+| grado 10, mejor certificado (N N ≤ 7 vevs: un orden corto) | 5 + 5 | 4 o 5 | 1e-7 a 8e4 | por debajo de 1e-13 | 7e10 o más (un doblete tipo L sin masa entra en la matriz) | 0 de 10 |
+
+- **El estado de 160 a 430 eV sobrevive a orden consistente** (grado 7): es un par casi degenerado, el neutrino ligero que se acopla a
+  uno de los dos N exactamente sin masa con Yukawa de unos 2e-9; el otro N sin masa no se acopla (1e-30 eV). Coincide con el segundo
+  código (R7743: dos N sin masa, 160 a 430 eV). El «3 N sin masa, Dirac de 47 000 eV» que da ahora el primer código con las tablas
+  completas es un artefacto de su umbral absoluto en doble precisión: el tercer N pesa entre 2 y 4000 GeV.
+- **Con términos de 6 y de 7 vevs en el mismo punto** (no es cero a grado 8: tendencia): ningún N sin masa, ningún estado por encima de
+  0,013 eV, tres neutrinos de Majorana con el más pesado en 5e-4 a 1,3e-2 eV. Confirma la tendencia del segundo código (3e-4 a 9e-3 eV)
+  y añade que los términos de 7 vevs no la cambian. Falta un factor 3 a 60 para llegar a 0,03 eV, y la razón entre el segundo y el
+  tercero (0,02 a 0,05 en la mediana) queda un factor 4 a 8 por debajo de la medida (0,17).
+- En el único cero de grado 8 con las parejas casi todas masivas (intento 128) queda un N sin masa pero sin estado de eV: el más pesado
+  de los ligeros está en 1 a 4 meV, otra vez un orden por debajo de la ventana.
 
 Qué números son elegidos aquí: ninguno. Para entrar en la ventana habría que quitar el par de centenares de eV, y eso pide que los dos N
 sin masa reciban masa (términos de 6 vevs) en un punto que sea cero a grado 8: no lo hay con todas las parejas masivas.
@@ -150,7 +169,7 @@ W3 elegidos, sin y con los umbrales de cuerda del contenido (Δ/k = −6,657, �
 | 10 jerarquía up | 0,94 / 0,80 | 0 / 0 | 0 / 0 | del punto |
 | 11 bottom/top | 1 / 1 | 0 / 0 | 0 / 0 | del punto |
 | 12 tau/bottom | 0,675 / 0,62 | 1 / 1 | 0 / 0 | del punto |
-| 13 neutrinos (50 dígitos) | 0 / 0 | NU8 | NU10 | del punto y del orden |
+| 13 neutrinos (50 dígitos) | 0 / 0 | 0 / 0 (5 + 5 sorteos) | 0 / 0 (5 + 5 sorteos) | del punto y del orden |
 | **≥ 11 de 13** | **32,5 % / 16,5 %** | 0 | 0 | |
 | M en ≥ 5 % y en ≥ 50 % de los sorteos | 11 y 10 / 11 y 10 | 6 y 6 | **6 y 6** | |
 | 12 o 13 de 13 | nunca | nunca | nunca | |
@@ -177,7 +196,7 @@ W3 elegidos, sin y con los umbrales de cuerda del contenido (Δ/k = −6,657, �
 | R7654 | Certified zeros of the complete W at degrees 8, 9 and 10 (19, 15, 11; V < 1e-59) from 584 supports clean at all three degrees; fewest massless pairs 3, 4, 3 | numerical, 113 bits |
 | R7655 | 16 of the 584 supports give every pair a mass at a D-flat point before F is solved; none keeps them after solving, and with the support held fixed a field is driven to zero (6 of 6 tried) | numerical |
 | R7656 | Neutral fermions of the best degree-7 point with the complete rules at 50 digits: exactly 2 massless N, a third at 2 to 4000 GeV, a pair of states at 110 to 810 eV; check 13 fails in 40 of 40 draws | numerical, 50 digits |
-| R7657 | The same with N N terms of 6 and 7 vevs at the degree-7 point (trend only, not a zero at that order) | numerical, trend |
+| R7657 | With N N terms of 6 and of 7 vevs at the degree-7 point every N is massive, no eV state is left and the heaviest light neutrino is 5e-4 to 1.3e-2 eV (32 of 32 draws below 0.03 eV); trend only, the point is not a zero at that order | numerical, trend |
 | R7658 | Best certified degree-10 point: 5 chosen against 6 of 13 in 200 of 200 draws under both laws, with and without the string thresholds of the content | numerical |
 | R7659 | Best degree-7 point with the complete tables and the string thresholds: 5 chosen against 11 of 13 in 32.5 % of draws (moduli 0.5 to 1.5) and 16.5 % (log-uniform 1/3 to 3) | numerical, 200 draws per law |
 
@@ -198,7 +217,9 @@ H_u entran en los neutrinos en doble precisión (suelo de unos 1e-5 eV en un aco
 4. Las fuerzas se dan sin y con umbrales de cuerda (los criterios decían «sin»; llegaron durante la tarea).
 5. Los ceros guardados de grado 8 y 9 no se resolvieron otra vez en el W de la tabla completa (otro sorteo de grado 8): se usan como
    arranques, y sus masas, que no dependen de W, se dan en sus puntos guardados.
-6. CERT_NOTE
+6. Puntos guardados con nombres de campo: `data/climb_551d_cert_degree8.json.gz` (2 puntos, 3 parejas sin masa), `…_degree9.json.gz` (1) y
+   `…_degree10.json.gz` (2, el mejor y el segundo). `b565_degree9_check.py check` dice SÍ en los cinco. El resto de los 45 ceros está en
+   `data/climb_551d_hunt10.jsonl` (vevs en doble precisión, V medido en 113 bits).
 
 ## 8. Cómo repetirlo
 

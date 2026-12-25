@@ -1,0 +1,3127 @@
+{
+"note": "rule_i_audit.py content FIELDS OUT 6: structure of the hidden multiplets and the W monomials of ALL neutral states up to degree 6 under the old shortcut and the exact rule",
+"contents": {
+"0D0A9B9832EE": {
+"fields": "a2cubed_0D0A9B9832EE_fields.json",
+"states": 218,
+"simple hidden factors (rank: number)": {
+"1": 2,
+"2": 2
+},
+"hidden multiplets (size: number)": {
+"2": 13,
+"3": 22,
+"6": 1
+},
+"multiplets that form a singlet alone (first state, size, lowest power)": [],
+"multiplets charged under two factors (first state, name, size, factors)": [
+[
+[
+23,
+0
+],
+"e",
+6,
+2
+]
+],
+"neutral states": 92,
+"smallest missing": [
+6,
+[
+[
+23,
+1
+],
+[
+23,
+5
+],
+[
+24,
+0
+],
+[
+46,
+0
+],
+[
+68,
+1
+],
+[
+74,
+0
+]
+]
+],
+"W monomials of all neutral states by degree": {
+"3": {
+"pass G S H P N": 29,
+"kept by the shortcut": 29,
+"kept by the exact rule": 29,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"4": {
+"pass G S H P N": 104,
+"kept by the shortcut": 104,
+"kept by the exact rule": 104,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"5": {
+"pass G S H P N": 117,
+"kept by the shortcut": 114,
+"kept by the exact rule": 114,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"6": {
+"pass G S H P N": 1216,
+"kept by the shortcut": 1160,
+"kept by the exact rule": 1172,
+"missing with the shortcut": 12,
+"kept by the shortcut, outside every invariant": 0
+}
+}
+},
+"16": {
+"fields": "a2cubed_16_fields.json",
+"states": 269,
+"simple hidden factors (rank: number)": {},
+"hidden multiplets (size: number)": {},
+"multiplets that form a singlet alone (first state, size, lowest power)": [],
+"multiplets charged under two factors (first state, name, size, factors)": [],
+"neutral states": 116,
+"W monomials of all neutral states by degree": {
+"3": {
+"pass G S H P N": 89,
+"kept by the shortcut": 89,
+"kept by the exact rule": 89,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"4": {
+"pass G S H P N": 187,
+"kept by the shortcut": 187,
+"kept by the exact rule": 187,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"5": {
+"pass G S H P N": 917,
+"kept by the shortcut": 917,
+"kept by the exact rule": 917,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"6": {
+"pass G S H P N": 5117,
+"kept by the shortcut": 5117,
+"kept by the exact rule": 5117,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+}
+}
+},
+"18": {
+"fields": "a2cubed_18_fields.json",
+"states": 241,
+"simple hidden factors (rank: number)": {
+"1": 1
+},
+"hidden multiplets (size: number)": {
+"2": 28,
+"3": 1
+},
+"multiplets that form a singlet alone (first state, size, lowest power)": [
+[
+[
+95,
+0
+],
+3,
+2
+]
+],
+"multiplets charged under two factors (first state, name, size, factors)": [],
+"neutral states": 103,
+"smallest missing": [
+6,
+[
+[
+15,
+0
+],
+[
+74,
+0
+],
+[
+91,
+0
+],
+[
+95,
+0
+],
+[
+95,
+2
+],
+[
+99,
+0
+]
+]
+],
+"W monomials of all neutral states by degree": {
+"3": {
+"pass G S H P N": 80,
+"kept by the shortcut": 80,
+"kept by the exact rule": 80,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"4": {
+"pass G S H P N": 89,
+"kept by the shortcut": 89,
+"kept by the exact rule": 88,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 1
+},
+"5": {
+"pass G S H P N": 338,
+"kept by the shortcut": 337,
+"kept by the exact rule": 337,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"6": {
+"pass G S H P N": 2180,
+"kept by the shortcut": 2174,
+"kept by the exact rule": 2152,
+"missing with the shortcut": 1,
+"kept by the shortcut, outside every invariant": 23
+}
+}
+},
+"1D979620E344": {
+"fields": "a2cubed_1D979620E344_fields.json",
+"states": 260,
+"simple hidden factors (rank: number)": {
+"1": 4
+},
+"hidden multiplets (size: number)": {
+"2": 54,
+"4": 11
+},
+"multiplets that form a singlet alone (first state, size, lowest power)": [
+[
+[
+0,
+0
+],
+4,
+2
+],
+[
+[
+7,
+0
+],
+4,
+2
+],
+[
+[
+16,
+0
+],
+4,
+2
+],
+[
+[
+46,
+0
+],
+4,
+2
+],
+[
+[
+51,
+0
+],
+4,
+2
+],
+[
+[
+55,
+0
+],
+4,
+2
+],
+[
+[
+70,
+0
+],
+4,
+2
+],
+[
+[
+94,
+0
+],
+4,
+2
+],
+[
+[
+104,
+0
+],
+4,
+2
+],
+[
+[
+106,
+0
+],
+4,
+2
+],
+[
+[
+115,
+0
+],
+4,
+2
+]
+],
+"multiplets charged under two factors (first state, name, size, factors)": [
+[
+[
+0,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+7,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+16,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+46,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+51,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+55,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+70,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+94,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+104,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+106,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+115,
+0
+],
+"1",
+4,
+2
+]
+],
+"neutral states": 140,
+"smallest missing": [
+4,
+[
+[
+16,
+0
+],
+[
+16,
+3
+],
+[
+49,
+0
+],
+[
+77,
+0
+]
+]
+],
+"W monomials of all neutral states by degree": {
+"3": {
+"pass G S H P N": 101,
+"kept by the shortcut": 101,
+"kept by the exact rule": 101,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"4": {
+"pass G S H P N": 142,
+"kept by the shortcut": 140,
+"kept by the exact rule": 142,
+"missing with the shortcut": 2,
+"kept by the shortcut, outside every invariant": 0
+},
+"5": {
+"pass G S H P N": 382,
+"kept by the shortcut": 358,
+"kept by the exact rule": 372,
+"missing with the shortcut": 14,
+"kept by the shortcut, outside every invariant": 0
+},
+"6": {
+"pass G S H P N": 2901,
+"kept by the shortcut": 2839,
+"kept by the exact rule": 2875,
+"missing with the shortcut": 36,
+"kept by the shortcut, outside every invariant": 0
+}
+}
+},
+"1DA63C5D8ADB": {
+"fields": "a2cubed_1DA63C5D8ADB_fields.json",
+"states": 244,
+"simple hidden factors (rank: number)": {
+"1": 2,
+"2": 1,
+"3": 1
+},
+"hidden multiplets (size: number)": {
+"2": 33,
+"3": 16,
+"4": 6,
+"6": 1,
+"8": 1,
+"12": 1
+},
+"multiplets that form a singlet alone (first state, size, lowest power)": [
+[
+[
+63,
+0
+],
+12,
+4
+]
+],
+"multiplets charged under two factors (first state, name, size, factors)": [
+[
+[
+41,
+0
+],
+"1",
+8,
+2
+],
+[
+[
+60,
+0
+],
+"1",
+6,
+2
+],
+[
+[
+63,
+0
+],
+"1",
+12,
+2
+]
+],
+"neutral states": 112,
+"smallest missing": [
+6,
+[
+[
+19,
+0
+],
+[
+26,
+2
+],
+[
+32,
+0
+],
+[
+45,
+1
+],
+[
+60,
+0
+],
+[
+60,
+4
+]
+]
+],
+"W monomials of all neutral states by degree": {
+"3": {
+"pass G S H P N": 61,
+"kept by the shortcut": 61,
+"kept by the exact rule": 61,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"4": {
+"pass G S H P N": 67,
+"kept by the shortcut": 67,
+"kept by the exact rule": 67,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"5": {
+"pass G S H P N": 415,
+"kept by the shortcut": 397,
+"kept by the exact rule": 397,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"6": {
+"pass G S H P N": 1123,
+"kept by the shortcut": 1041,
+"kept by the exact rule": 1045,
+"missing with the shortcut": 4,
+"kept by the shortcut, outside every invariant": 0
+}
+}
+},
+"2AD64AE1B09D": {
+"fields": "a2cubed_2AD64AE1B09D_fields.json",
+"states": 262,
+"simple hidden factors (rank: number)": {
+"1": 4
+},
+"hidden multiplets (size: number)": {
+"2": 54,
+"4": 9
+},
+"multiplets that form a singlet alone (first state, size, lowest power)": [
+[
+[
+0,
+0
+],
+4,
+2
+],
+[
+[
+1,
+0
+],
+4,
+2
+],
+[
+[
+4,
+0
+],
+4,
+2
+],
+[
+[
+11,
+0
+],
+4,
+2
+],
+[
+[
+47,
+0
+],
+4,
+2
+],
+[
+[
+81,
+0
+],
+4,
+2
+],
+[
+[
+86,
+0
+],
+4,
+2
+],
+[
+[
+86,
+0
+],
+4,
+2
+],
+[
+[
+119,
+0
+],
+4,
+2
+]
+],
+"multiplets charged under two factors (first state, name, size, factors)": [
+[
+[
+0,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+1,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+4,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+11,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+47,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+81,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+86,
+0
+],
+"L",
+4,
+2
+],
+[
+[
+86,
+0
+],
+"L",
+4,
+2
+],
+[
+[
+119,
+0
+],
+"1",
+4,
+2
+]
+],
+"neutral states": 137,
+"smallest missing": [
+5,
+[
+[
+4,
+0
+],
+[
+4,
+3
+],
+[
+13,
+0
+],
+[
+66,
+0
+],
+[
+67,
+0
+]
+]
+],
+"W monomials of all neutral states by degree": {
+"3": {
+"pass G S H P N": 113,
+"kept by the shortcut": 113,
+"kept by the exact rule": 113,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"4": {
+"pass G S H P N": 106,
+"kept by the shortcut": 106,
+"kept by the exact rule": 106,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"5": {
+"pass G S H P N": 784,
+"kept by the shortcut": 777,
+"kept by the exact rule": 783,
+"missing with the shortcut": 6,
+"kept by the shortcut, outside every invariant": 0
+},
+"6": {
+"pass G S H P N": 4562,
+"kept by the shortcut": 4480,
+"kept by the exact rule": 4517,
+"missing with the shortcut": 37,
+"kept by the shortcut, outside every invariant": 0
+}
+}
+},
+"36ABA3070535": {
+"fields": "a2cubed_36ABA3070535_fields.json",
+"states": 250,
+"simple hidden factors (rank: number)": {
+"1": 1,
+"2": 2
+},
+"hidden multiplets (size: number)": {
+"2": 9,
+"3": 24,
+"6": 1,
+"9": 3
+},
+"multiplets that form a singlet alone (first state, size, lowest power)": [
+[
+[
+33,
+0
+],
+9,
+3
+],
+[
+[
+83,
+0
+],
+9,
+3
+],
+[
+[
+86,
+0
+],
+9,
+3
+]
+],
+"multiplets charged under two factors (first state, name, size, factors)": [
+[
+[
+0,
+0
+],
+"1",
+6,
+2
+],
+[
+[
+33,
+0
+],
+"1",
+9,
+2
+],
+[
+[
+83,
+0
+],
+"1",
+9,
+2
+],
+[
+[
+86,
+0
+],
+"1",
+9,
+2
+]
+],
+"neutral states": 123,
+"smallest missing": [
+6,
+[
+[
+1,
+0
+],
+[
+8,
+0
+],
+[
+15,
+0
+],
+[
+67,
+0
+],
+[
+83,
+4
+],
+[
+83,
+8
+]
+]
+],
+"W monomials of all neutral states by degree": {
+"3": {
+"pass G S H P N": 50,
+"kept by the shortcut": 50,
+"kept by the exact rule": 50,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"4": {
+"pass G S H P N": 182,
+"kept by the shortcut": 182,
+"kept by the exact rule": 182,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"5": {
+"pass G S H P N": 677,
+"kept by the shortcut": 674,
+"kept by the exact rule": 674,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"6": {
+"pass G S H P N": 2054,
+"kept by the shortcut": 1931,
+"kept by the exact rule": 2003,
+"missing with the shortcut": 72,
+"kept by the shortcut, outside every invariant": 0
+}
+}
+},
+"37": {
+"fields": "a2cubed_37_fields.json",
+"states": 276,
+"simple hidden factors (rank: number)": {
+"1": 2
+},
+"hidden multiplets (size: number)": {
+"2": 44
+},
+"multiplets that form a singlet alone (first state, size, lowest power)": [],
+"multiplets charged under two factors (first state, name, size, factors)": [],
+"neutral states": 123,
+"W monomials of all neutral states by degree": {
+"3": {
+"pass G S H P N": 74,
+"kept by the shortcut": 74,
+"kept by the exact rule": 74,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"4": {
+"pass G S H P N": 53,
+"kept by the shortcut": 53,
+"kept by the exact rule": 53,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"5": {
+"pass G S H P N": 189,
+"kept by the shortcut": 189,
+"kept by the exact rule": 189,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"6": {
+"pass G S H P N": 1340,
+"kept by the shortcut": 1340,
+"kept by the exact rule": 1340,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+}
+}
+},
+"40": {
+"fields": "a2cubed_40_fields.json",
+"states": 304,
+"simple hidden factors (rank: number)": {
+"1": 1,
+"2": 1
+},
+"hidden multiplets (size: number)": {
+"2": 16,
+"3": 24,
+"6": 2
+},
+"multiplets that form a singlet alone (first state, size, lowest power)": [],
+"multiplets charged under two factors (first state, name, size, factors)": [
+[
+[
+19,
+0
+],
+"1",
+6,
+2
+],
+[
+[
+79,
+0
+],
+"1",
+6,
+2
+]
+],
+"neutral states": 148,
+"smallest missing": [
+6,
+[
+[
+5,
+0
+],
+[
+10,
+0
+],
+[
+79,
+0
+],
+[
+79,
+3
+],
+[
+107,
+0
+],
+[
+139,
+2
+]
+]
+],
+"W monomials of all neutral states by degree": {
+"3": {
+"pass G S H P N": 141,
+"kept by the shortcut": 141,
+"kept by the exact rule": 141,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"4": {
+"pass G S H P N": 131,
+"kept by the shortcut": 131,
+"kept by the exact rule": 131,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"5": {
+"pass G S H P N": 1221,
+"kept by the shortcut": 1218,
+"kept by the exact rule": 1218,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"6": {
+"pass G S H P N": 5715,
+"kept by the shortcut": 5588,
+"kept by the exact rule": 5654,
+"missing with the shortcut": 66,
+"kept by the shortcut, outside every invariant": 0
+}
+}
+},
+"47": {
+"fields": "a2cubed_47_fields.json",
+"states": 292,
+"simple hidden factors (rank: number)": {
+"1": 4
+},
+"hidden multiplets (size: number)": {
+"2": 50,
+"4": 7
+},
+"multiplets that form a singlet alone (first state, size, lowest power)": [
+[
+[
+2,
+0
+],
+4,
+2
+],
+[
+[
+15,
+0
+],
+4,
+2
+],
+[
+[
+36,
+0
+],
+4,
+2
+],
+[
+[
+50,
+0
+],
+4,
+2
+],
+[
+[
+85,
+0
+],
+4,
+2
+],
+[
+[
+108,
+0
+],
+4,
+2
+],
+[
+[
+115,
+0
+],
+4,
+2
+]
+],
+"multiplets charged under two factors (first state, name, size, factors)": [
+[
+[
+2,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+15,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+36,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+50,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+85,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+108,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+115,
+0
+],
+"1",
+4,
+2
+]
+],
+"neutral states": 117,
+"smallest missing": [
+6,
+[
+[
+2,
+0
+],
+[
+2,
+3
+],
+[
+11,
+0
+],
+[
+22,
+0
+],
+[
+56,
+1
+],
+[
+114,
+1
+]
+]
+],
+"W monomials of all neutral states by degree": {
+"3": {
+"pass G S H P N": 68,
+"kept by the shortcut": 68,
+"kept by the exact rule": 68,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"4": {
+"pass G S H P N": 54,
+"kept by the shortcut": 54,
+"kept by the exact rule": 54,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"5": {
+"pass G S H P N": 109,
+"kept by the shortcut": 107,
+"kept by the exact rule": 107,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"6": {
+"pass G S H P N": 495,
+"kept by the shortcut": 453,
+"kept by the exact rule": 489,
+"missing with the shortcut": 36,
+"kept by the shortcut, outside every invariant": 0
+}
+}
+},
+"51_check": {
+"fields": "a2cubed_51_check_fields.json",
+"states": 284,
+"simple hidden factors (rank: number)": {
+"1": 1
+},
+"hidden multiplets (size: number)": {
+"2": 26
+},
+"multiplets that form a singlet alone (first state, size, lowest power)": [],
+"multiplets charged under two factors (first state, name, size, factors)": [],
+"neutral states": 131,
+"W monomials of all neutral states by degree": {
+"3": {
+"pass G S H P N": 95,
+"kept by the shortcut": 95,
+"kept by the exact rule": 95,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"4": {
+"pass G S H P N": 80,
+"kept by the shortcut": 80,
+"kept by the exact rule": 80,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"5": {
+"pass G S H P N": 577,
+"kept by the shortcut": 575,
+"kept by the exact rule": 575,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"6": {
+"pass G S H P N": 2533,
+"kept by the shortcut": 2520,
+"kept by the exact rule": 2520,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+}
+}
+},
+"55": {
+"fields": "a2cubed_55_fields.json",
+"states": 294,
+"simple hidden factors (rank: number)": {
+"1": 1,
+"2": 1
+},
+"hidden multiplets (size: number)": {
+"2": 17,
+"3": 16,
+"6": 3
+},
+"multiplets that form a singlet alone (first state, size, lowest power)": [],
+"multiplets charged under two factors (first state, name, size, factors)": [
+[
+[
+0,
+0
+],
+"1",
+6,
+2
+],
+[
+[
+3,
+0
+],
+"1",
+6,
+2
+],
+[
+[
+98,
+0
+],
+"1",
+6,
+2
+]
+],
+"neutral states": 118,
+"smallest missing": [
+5,
+[
+[
+3,
+0
+],
+[
+3,
+3
+],
+[
+6,
+2
+],
+[
+78,
+0
+],
+[
+83,
+0
+]
+]
+],
+"W monomials of all neutral states by degree": {
+"3": {
+"pass G S H P N": 59,
+"kept by the shortcut": 59,
+"kept by the exact rule": 59,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"4": {
+"pass G S H P N": 17,
+"kept by the shortcut": 17,
+"kept by the exact rule": 17,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"5": {
+"pass G S H P N": 322,
+"kept by the shortcut": 316,
+"kept by the exact rule": 322,
+"missing with the shortcut": 6,
+"kept by the shortcut, outside every invariant": 0
+},
+"6": {
+"pass G S H P N": 692,
+"kept by the shortcut": 614,
+"kept by the exact rule": 674,
+"missing with the shortcut": 60,
+"kept by the shortcut, outside every invariant": 0
+}
+}
+},
+"551D40AD725A": {
+"fields": "a2cubed_551D40AD725A_fields.json",
+"states": 272,
+"simple hidden factors (rank: number)": {
+"1": 1,
+"2": 1
+},
+"hidden multiplets (size: number)": {
+"2": 20,
+"3": 10,
+"6": 2
+},
+"multiplets that form a singlet alone (first state, size, lowest power)": [],
+"multiplets charged under two factors (first state, name, size, factors)": [
+[
+[
+0,
+0
+],
+"1",
+6,
+2
+],
+[
+[
+23,
+0
+],
+"1",
+6,
+2
+]
+],
+"neutral states": 128,
+"smallest missing": [
+6,
+[
+[
+0,
+0
+],
+[
+0,
+3
+],
+[
+2,
+0
+],
+[
+89,
+0
+],
+[
+101,
+2
+],
+[
+107,
+0
+]
+]
+],
+"W monomials of all neutral states by degree": {
+"3": {
+"pass G S H P N": 90,
+"kept by the shortcut": 90,
+"kept by the exact rule": 90,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"4": {
+"pass G S H P N": 238,
+"kept by the shortcut": 238,
+"kept by the exact rule": 238,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"5": {
+"pass G S H P N": 287,
+"kept by the shortcut": 283,
+"kept by the exact rule": 283,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"6": {
+"pass G S H P N": 3596,
+"kept by the shortcut": 3528,
+"kept by the exact rule": 3582,
+"missing with the shortcut": 54,
+"kept by the shortcut, outside every invariant": 0
+}
+}
+},
+"65": {
+"fields": "a2cubed_65_fields.json",
+"states": 346,
+"simple hidden factors (rank: number)": {
+"1": 3,
+"2": 1
+},
+"hidden multiplets (size: number)": {
+"2": 50,
+"3": 28,
+"4": 2,
+"6": 6
+},
+"multiplets that form a singlet alone (first state, size, lowest power)": [
+[
+[
+8,
+0
+],
+4,
+2
+],
+[
+[
+110,
+0
+],
+4,
+2
+]
+],
+"multiplets charged under two factors (first state, name, size, factors)": [
+[
+[
+0,
+0
+],
+"1",
+6,
+2
+],
+[
+[
+3,
+0
+],
+"1",
+6,
+2
+],
+[
+[
+8,
+0
+],
+"e",
+4,
+2
+],
+[
+[
+49,
+0
+],
+"e",
+6,
+2
+],
+[
+[
+53,
+0
+],
+"e",
+6,
+2
+],
+[
+[
+108,
+0
+],
+"1",
+6,
+2
+],
+[
+[
+110,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+113,
+0
+],
+"1",
+6,
+2
+]
+],
+"neutral states": 145,
+"smallest missing": [
+5,
+[
+[
+0,
+0
+],
+[
+0,
+3
+],
+[
+7,
+2
+],
+[
+65,
+0
+],
+[
+70,
+1
+]
+]
+],
+"W monomials of all neutral states by degree": {
+"3": {
+"pass G S H P N": 103,
+"kept by the shortcut": 103,
+"kept by the exact rule": 103,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"4": {
+"pass G S H P N": 120,
+"kept by the shortcut": 120,
+"kept by the exact rule": 120,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"5": {
+"pass G S H P N": 653,
+"kept by the shortcut": 635,
+"kept by the exact rule": 653,
+"missing with the shortcut": 18,
+"kept by the shortcut, outside every invariant": 0
+},
+"6": {
+"pass G S H P N": 3821,
+"kept by the shortcut": 3484,
+"kept by the exact rule": 3604,
+"missing with the shortcut": 120,
+"kept by the shortcut, outside every invariant": 0
+}
+}
+},
+"66": {
+"fields": "a2cubed_66_fields.json",
+"states": 314,
+"simple hidden factors (rank: number)": {
+"1": 1
+},
+"hidden multiplets (size: number)": {
+"2": 40,
+"3": 1
+},
+"multiplets that form a singlet alone (first state, size, lowest power)": [
+[
+[
+116,
+0
+],
+3,
+2
+]
+],
+"multiplets charged under two factors (first state, name, size, factors)": [],
+"neutral states": 104,
+"smallest missing": [
+6,
+[
+[
+38,
+0
+],
+[
+49,
+0
+],
+[
+77,
+0
+],
+[
+77,
+1
+],
+[
+116,
+1
+],
+[
+154,
+0
+]
+]
+],
+"W monomials of all neutral states by degree": {
+"3": {
+"pass G S H P N": 51,
+"kept by the shortcut": 51,
+"kept by the exact rule": 50,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 1
+},
+"4": {
+"pass G S H P N": 105,
+"kept by the shortcut": 105,
+"kept by the exact rule": 104,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 1
+},
+"5": {
+"pass G S H P N": 198,
+"kept by the shortcut": 195,
+"kept by the exact rule": 191,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 4
+},
+"6": {
+"pass G S H P N": 1626,
+"kept by the shortcut": 1612,
+"kept by the exact rule": 1598,
+"missing with the shortcut": 1,
+"kept by the shortcut, outside every invariant": 15
+}
+}
+},
+"7F5B675CA9CA": {
+"fields": "a2cubed_7F5B675CA9CA_fields.json",
+"states": 218,
+"simple hidden factors (rank: number)": {
+"1": 4
+},
+"hidden multiplets (size: number)": {
+"2": 42,
+"4": 4
+},
+"multiplets that form a singlet alone (first state, size, lowest power)": [
+[
+[
+20,
+0
+],
+4,
+2
+],
+[
+[
+57,
+0
+],
+4,
+2
+],
+[
+[
+70,
+0
+],
+4,
+2
+],
+[
+[
+90,
+0
+],
+4,
+2
+]
+],
+"multiplets charged under two factors (first state, name, size, factors)": [
+[
+[
+20,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+57,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+70,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+90,
+0
+],
+"1",
+4,
+2
+]
+],
+"neutral states": 110,
+"smallest missing": [
+6,
+[
+[
+7,
+0
+],
+[
+13,
+1
+],
+[
+57,
+0
+],
+[
+57,
+3
+],
+[
+77,
+0
+],
+[
+100,
+1
+]
+]
+],
+"W monomials of all neutral states by degree": {
+"3": {
+"pass G S H P N": 57,
+"kept by the shortcut": 57,
+"kept by the exact rule": 57,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"4": {
+"pass G S H P N": 66,
+"kept by the shortcut": 66,
+"kept by the exact rule": 66,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"5": {
+"pass G S H P N": 170,
+"kept by the shortcut": 169,
+"kept by the exact rule": 169,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"6": {
+"pass G S H P N": 943,
+"kept by the shortcut": 902,
+"kept by the exact rule": 910,
+"missing with the shortcut": 8,
+"kept by the shortcut, outside every invariant": 0
+}
+}
+},
+"9096D4D703C8": {
+"fields": "a2cubed_9096D4D703C8_fields.json",
+"states": 246,
+"simple hidden factors (rank: number)": {
+"1": 3
+},
+"hidden multiplets (size: number)": {
+"2": 50,
+"4": 3
+},
+"multiplets that form a singlet alone (first state, size, lowest power)": [
+[
+[
+0,
+0
+],
+4,
+2
+],
+[
+[
+85,
+0
+],
+4,
+2
+],
+[
+[
+115,
+0
+],
+4,
+2
+]
+],
+"multiplets charged under two factors (first state, name, size, factors)": [
+[
+[
+0,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+85,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+115,
+0
+],
+"1",
+4,
+2
+]
+],
+"neutral states": 117,
+"smallest missing": [
+5,
+[
+[
+0,
+0
+],
+[
+0,
+3
+],
+[
+28,
+0
+],
+[
+53,
+0
+],
+[
+80,
+1
+]
+]
+],
+"W monomials of all neutral states by degree": {
+"3": {
+"pass G S H P N": 63,
+"kept by the shortcut": 63,
+"kept by the exact rule": 63,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"4": {
+"pass G S H P N": 93,
+"kept by the shortcut": 93,
+"kept by the exact rule": 93,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"5": {
+"pass G S H P N": 183,
+"kept by the shortcut": 181,
+"kept by the exact rule": 183,
+"missing with the shortcut": 2,
+"kept by the shortcut, outside every invariant": 0
+},
+"6": {
+"pass G S H P N": 1190,
+"kept by the shortcut": 1180,
+"kept by the exact rule": 1188,
+"missing with the shortcut": 8,
+"kept by the shortcut, outside every invariant": 0
+}
+}
+},
+"ADE85C047396": {
+"fields": "a2cubed_ADE85C047396_fields.json",
+"states": 248,
+"simple hidden factors (rank: number)": {
+"1": 2
+},
+"hidden multiplets (size: number)": {
+"2": 30
+},
+"multiplets that form a singlet alone (first state, size, lowest power)": [],
+"multiplets charged under two factors (first state, name, size, factors)": [],
+"neutral states": 120,
+"W monomials of all neutral states by degree": {
+"3": {
+"pass G S H P N": 53,
+"kept by the shortcut": 53,
+"kept by the exact rule": 53,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"4": {
+"pass G S H P N": 77,
+"kept by the shortcut": 77,
+"kept by the exact rule": 77,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"5": {
+"pass G S H P N": 276,
+"kept by the shortcut": 275,
+"kept by the exact rule": 275,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"6": {
+"pass G S H P N": 1151,
+"kept by the shortcut": 1145,
+"kept by the exact rule": 1145,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+}
+}
+},
+"B565D9970A05": {
+"fields": "a2cubed_B565D9970A05_fields.json",
+"states": 256,
+"simple hidden factors (rank: number)": {
+"1": 3,
+"2": 1
+},
+"hidden multiplets (size: number)": {
+"2": 36,
+"3": 10,
+"4": 2,
+"6": 4
+},
+"multiplets that form a singlet alone (first state, size, lowest power)": [
+[
+[
+40,
+0
+],
+4,
+2
+],
+[
+[
+89,
+0
+],
+4,
+2
+]
+],
+"multiplets charged under two factors (first state, name, size, factors)": [
+[
+[
+3,
+0
+],
+"1",
+6,
+2
+],
+[
+[
+40,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+41,
+0
+],
+"1",
+6,
+2
+],
+[
+[
+81,
+0
+],
+"1",
+6,
+2
+],
+[
+[
+86,
+0
+],
+"1",
+6,
+2
+],
+[
+[
+89,
+0
+],
+"1",
+4,
+2
+]
+],
+"neutral states": 126,
+"smallest missing": [
+6,
+[
+[
+2,
+0
+],
+[
+6,
+0
+],
+[
+40,
+0
+],
+[
+40,
+3
+],
+[
+61,
+0
+],
+[
+82,
+2
+]
+]
+],
+"W monomials of all neutral states by degree": {
+"3": {
+"pass G S H P N": 78,
+"kept by the shortcut": 78,
+"kept by the exact rule": 78,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"4": {
+"pass G S H P N": 168,
+"kept by the shortcut": 168,
+"kept by the exact rule": 168,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"5": {
+"pass G S H P N": 179,
+"kept by the shortcut": 179,
+"kept by the exact rule": 179,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"6": {
+"pass G S H P N": 2202,
+"kept by the shortcut": 2113,
+"kept by the exact rule": 2155,
+"missing with the shortcut": 42,
+"kept by the shortcut, outside every invariant": 0
+}
+}
+},
+"B8CDD4279DA2": {
+"fields": "a2cubed_B8CDD4279DA2_fields.json",
+"states": 294,
+"simple hidden factors (rank: number)": {
+"1": 4
+},
+"hidden multiplets (size: number)": {
+"2": 62,
+"4": 6,
+"8": 1
+},
+"multiplets that form a singlet alone (first state, size, lowest power)": [
+[
+[
+6,
+0
+],
+8,
+4
+],
+[
+[
+23,
+0
+],
+4,
+2
+],
+[
+[
+56,
+0
+],
+4,
+2
+],
+[
+[
+103,
+0
+],
+4,
+2
+],
+[
+[
+113,
+0
+],
+4,
+2
+],
+[
+[
+116,
+0
+],
+4,
+2
+],
+[
+[
+120,
+0
+],
+4,
+2
+]
+],
+"multiplets charged under two factors (first state, name, size, factors)": [
+[
+[
+6,
+0
+],
+"1",
+8,
+3
+],
+[
+[
+23,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+56,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+103,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+113,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+116,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+120,
+0
+],
+"1",
+4,
+2
+]
+],
+"neutral states": 155,
+"smallest missing": [
+5,
+[
+[
+9,
+0
+],
+[
+26,
+1
+],
+[
+76,
+0
+],
+[
+113,
+0
+],
+[
+113,
+3
+]
+]
+],
+"W monomials of all neutral states by degree": {
+"3": {
+"pass G S H P N": 134,
+"kept by the shortcut": 134,
+"kept by the exact rule": 134,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"4": {
+"pass G S H P N": 198,
+"kept by the shortcut": 198,
+"kept by the exact rule": 198,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"5": {
+"pass G S H P N": 990,
+"kept by the shortcut": 976,
+"kept by the exact rule": 984,
+"missing with the shortcut": 8,
+"kept by the shortcut, outside every invariant": 0
+},
+"6": {
+"pass G S H P N": 3621,
+"kept by the shortcut": 3540,
+"kept by the exact rule": 3586,
+"missing with the shortcut": 46,
+"kept by the shortcut, outside every invariant": 0
+}
+}
+},
+"BA989B046878": {
+"fields": "a2cubed_BA989B046878_fields.json",
+"states": 256,
+"simple hidden factors (rank: number)": {
+"1": 2,
+"2": 1
+},
+"hidden multiplets (size: number)": {
+"2": 27,
+"3": 8,
+"4": 1,
+"6": 3
+},
+"multiplets that form a singlet alone (first state, size, lowest power)": [
+[
+[
+84,
+0
+],
+4,
+2
+]
+],
+"multiplets charged under two factors (first state, name, size, factors)": [
+[
+[
+0,
+0
+],
+"1",
+6,
+2
+],
+[
+[
+37,
+0
+],
+"1",
+6,
+2
+],
+[
+[
+46,
+0
+],
+"1",
+6,
+2
+],
+[
+[
+84,
+0
+],
+"1",
+4,
+2
+]
+],
+"neutral states": 94,
+"W monomials of all neutral states by degree": {
+"3": {
+"pass G S H P N": 19,
+"kept by the shortcut": 19,
+"kept by the exact rule": 19,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"4": {
+"pass G S H P N": 46,
+"kept by the shortcut": 46,
+"kept by the exact rule": 46,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"5": {
+"pass G S H P N": 8,
+"kept by the shortcut": 8,
+"kept by the exact rule": 8,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"6": {
+"pass G S H P N": 301,
+"kept by the shortcut": 301,
+"kept by the exact rule": 301,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+}
+}
+},
+"C14C91A0588D": {
+"fields": "a2cubed_C14C91A0588D_fields.json",
+"states": 248,
+"simple hidden factors (rank: number)": {
+"1": 1,
+"2": 2
+},
+"hidden multiplets (size: number)": {
+"2": 12,
+"3": 28,
+"6": 2
+},
+"multiplets that form a singlet alone (first state, size, lowest power)": [],
+"multiplets charged under two factors (first state, name, size, factors)": [
+[
+[
+4,
+0
+],
+"eb",
+6,
+2
+],
+[
+[
+91,
+0
+],
+"1",
+6,
+2
+]
+],
+"neutral states": 125,
+"W monomials of all neutral states by degree": {
+"3": {
+"pass G S H P N": 65,
+"kept by the shortcut": 65,
+"kept by the exact rule": 65,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"4": {
+"pass G S H P N": 119,
+"kept by the shortcut": 119,
+"kept by the exact rule": 119,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"5": {
+"pass G S H P N": 454,
+"kept by the shortcut": 453,
+"kept by the exact rule": 453,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"6": {
+"pass G S H P N": 1745,
+"kept by the shortcut": 1717,
+"kept by the exact rule": 1717,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+}
+}
+},
+"C4FEBEC13A70": {
+"fields": "a2cubed_C4FEBEC13A70_fields.json",
+"states": 272,
+"simple hidden factors (rank: number)": {
+"1": 2,
+"2": 2
+},
+"hidden multiplets (size: number)": {
+"2": 25,
+"3": 28,
+"4": 5,
+"6": 1,
+"9": 1,
+"12": 1
+},
+"multiplets that form a singlet alone (first state, size, lowest power)": [
+[
+[
+33,
+0
+],
+4,
+2
+],
+[
+[
+41,
+0
+],
+4,
+2
+],
+[
+[
+68,
+0
+],
+4,
+2
+],
+[
+[
+69,
+0
+],
+9,
+3
+],
+[
+[
+72,
+0
+],
+4,
+2
+],
+[
+[
+77,
+0
+],
+4,
+2
+]
+],
+"multiplets charged under two factors (first state, name, size, factors)": [
+[
+[
+4,
+0
+],
+"1",
+12,
+3
+],
+[
+[
+33,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+41,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+64,
+0
+],
+"1",
+6,
+2
+],
+[
+[
+68,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+69,
+0
+],
+"1",
+9,
+2
+],
+[
+[
+72,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+77,
+0
+],
+"1",
+4,
+2
+]
+],
+"neutral states": 131,
+"smallest missing": [
+4,
+[
+[
+6,
+0
+],
+[
+54,
+0
+],
+[
+64,
+2
+],
+[
+64,
+5
+]
+]
+],
+"W monomials of all neutral states by degree": {
+"3": {
+"pass G S H P N": 120,
+"kept by the shortcut": 120,
+"kept by the exact rule": 120,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"4": {
+"pass G S H P N": 73,
+"kept by the shortcut": 67,
+"kept by the exact rule": 73,
+"missing with the shortcut": 6,
+"kept by the shortcut, outside every invariant": 0
+},
+"5": {
+"pass G S H P N": 275,
+"kept by the shortcut": 275,
+"kept by the exact rule": 275,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"6": {
+"pass G S H P N": 1507,
+"kept by the shortcut": 1351,
+"kept by the exact rule": 1465,
+"missing with the shortcut": 114,
+"kept by the shortcut, outside every invariant": 0
+}
+}
+},
+"CAE4CEBD2AE1": {
+"fields": "a2cubed_CAE4CEBD2AE1_fields.json",
+"states": 242,
+"simple hidden factors (rank: number)": {
+"1": 3,
+"2": 1
+},
+"hidden multiplets (size: number)": {
+"2": 38,
+"3": 10,
+"4": 4
+},
+"multiplets that form a singlet alone (first state, size, lowest power)": [
+[
+[
+4,
+0
+],
+4,
+2
+],
+[
+[
+27,
+0
+],
+4,
+2
+],
+[
+[
+71,
+0
+],
+4,
+2
+],
+[
+[
+81,
+0
+],
+4,
+2
+]
+],
+"multiplets charged under two factors (first state, name, size, factors)": [
+[
+[
+4,
+0
+],
+"eb",
+4,
+2
+],
+[
+[
+27,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+71,
+0
+],
+"1",
+4,
+2
+],
+[
+[
+81,
+0
+],
+"1",
+4,
+2
+]
+],
+"neutral states": 98,
+"smallest missing": [
+5,
+[
+[
+26,
+0
+],
+[
+46,
+0
+],
+[
+81,
+0
+],
+[
+81,
+3
+],
+[
+85,
+1
+]
+]
+],
+"W monomials of all neutral states by degree": {
+"3": {
+"pass G S H P N": 37,
+"kept by the shortcut": 37,
+"kept by the exact rule": 37,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"4": {
+"pass G S H P N": 132,
+"kept by the shortcut": 132,
+"kept by the exact rule": 132,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"5": {
+"pass G S H P N": 107,
+"kept by the shortcut": 101,
+"kept by the exact rule": 105,
+"missing with the shortcut": 4,
+"kept by the shortcut, outside every invariant": 0
+},
+"6": {
+"pass G S H P N": 626,
+"kept by the shortcut": 618,
+"kept by the exact rule": 618,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+}
+}
+},
+"EE9FA312E5A0": {
+"fields": "a2cubed_EE9FA312E5A0_fields.json",
+"states": 236,
+"simple hidden factors (rank: number)": {
+"1": 3
+},
+"hidden multiplets (size: number)": {
+"2": 42,
+"4": 2
+},
+"multiplets that form a singlet alone (first state, size, lowest power)": [
+[
+[
+47,
+0
+],
+4,
+2
+],
+[
+[
+97,
+0
+],
+4,
+2
+]
+],
+"multiplets charged under two factors (first state, name, size, factors)": [
+[
+[
+47,
+0
+],
+"eb",
+4,
+2
+],
+[
+[
+97,
+0
+],
+"1",
+4,
+2
+]
+],
+"neutral states": 116,
+"smallest missing": [
+6,
+[
+[
+13,
+0
+],
+[
+28,
+0
+],
+[
+33,
+0
+],
+[
+58,
+1
+],
+[
+97,
+0
+],
+[
+97,
+3
+]
+]
+],
+"W monomials of all neutral states by degree": {
+"3": {
+"pass G S H P N": 68,
+"kept by the shortcut": 68,
+"kept by the exact rule": 68,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"4": {
+"pass G S H P N": 72,
+"kept by the shortcut": 72,
+"kept by the exact rule": 72,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"5": {
+"pass G S H P N": 235,
+"kept by the shortcut": 229,
+"kept by the exact rule": 229,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"6": {
+"pass G S H P N": 1246,
+"kept by the shortcut": 1218,
+"kept by the exact rule": 1222,
+"missing with the shortcut": 4,
+"kept by the shortcut, outside every invariant": 0
+}
+}
+},
+"FC476E787E1E": {
+"fields": "a2cubed_FC476E787E1E_fields.json",
+"states": 256,
+"simple hidden factors (rank: number)": {
+"2": 2
+},
+"hidden multiplets (size: number)": {
+"3": 34,
+"9": 3
+},
+"multiplets that form a singlet alone (first state, size, lowest power)": [
+[
+[
+39,
+0
+],
+9,
+3
+],
+[
+[
+101,
+0
+],
+9,
+3
+],
+[
+[
+103,
+0
+],
+9,
+3
+]
+],
+"multiplets charged under two factors (first state, name, size, factors)": [
+[
+[
+39,
+0
+],
+"1",
+9,
+2
+],
+[
+[
+101,
+0
+],
+"1",
+9,
+2
+],
+[
+[
+103,
+0
+],
+"1",
+9,
+2
+]
+],
+"neutral states": 140,
+"smallest missing": [
+6,
+[
+[
+15,
+0
+],
+[
+39,
+0
+],
+[
+80,
+2
+],
+[
+101,
+0
+],
+[
+101,
+7
+],
+[
+103,
+8
+]
+]
+],
+"W monomials of all neutral states by degree": {
+"3": {
+"pass G S H P N": 84,
+"kept by the shortcut": 84,
+"kept by the exact rule": 84,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"4": {
+"pass G S H P N": 217,
+"kept by the shortcut": 217,
+"kept by the exact rule": 217,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"5": {
+"pass G S H P N": 741,
+"kept by the shortcut": 726,
+"kept by the exact rule": 726,
+"missing with the shortcut": 0,
+"kept by the shortcut, outside every invariant": 0
+},
+"6": {
+"pass G S H P N": 4243,
+"kept by the shortcut": 4078,
+"kept by the exact rule": 4204,
+"missing with the shortcut": 126,
+"kept by the shortcut, outside every invariant": 0
+}
+}
+}
+}
+}

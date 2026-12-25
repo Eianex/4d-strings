@@ -5,7 +5,7 @@ Uses the term table of a2cubed-28-joint (a2cubed_28_joint_table.py, KM = 8, KF =
 removing every entry whose phases do not add up to that of W. Pairs of total phase 0 (the light 5 + 5bar and the Higgs pairs)
 get their mass from the breaking of the R symmetry: random entries of size m_R, scanned together with m_S = m_R.
 Mass terms reach 8 vevs: the charged pair and the weak triplet, whose lowest orders are 10 or more, are massless here.
-Run: python FILE TABLE.pkl TERMS.pkl VACUA.json OUT.json [DRAWS] [MAX]
+Run: python FILE TABLE.pkl TERMS.pkl VACUA.json OUT.json [DRAWS] [MAX] | ideal TABLE.pkl TERMS.pkl OUT.json
 """
 
 import json
@@ -117,5 +117,39 @@ def main(table, terms, vac, out, draws=2, most=6):
     json.dump(res, open(out, "w"))
 
 
+def ideal(table, terms, out, draws=12, least=0.02):
+    """Best imaginable case: every vev of the set on, at random D-flat points, F ignored. Not a vacuum."""
+    P = Physics(table, terms)
+    t = pickle.load(open(terms, "rb"))
+    on = [P.ids.index(i) for i in t["n0"]]
+    q, xi = P.J.d["Dq"][on], -P.J.d["Dt"]
+    rng, res = np.random.default_rng(3), []
+    from scipy.optimize import linprog
+
+    n = len(on)
+    # least largest |v|^2 with every |v| >= least
+    r = linprog(np.r_[np.zeros(n), 1], A_ub=np.hstack([np.eye(n), -np.ones((n, 1))]), b_ub=np.zeros(n), A_eq=np.hstack([q.T, np.zeros((q.shape[1], 1))]), b_eq=xi,
+                bounds=[(float(least) ** 2, None)] * n + [(0, None)], method="highs")
+    top = float(r.x[-1])
+    print("least possible largest |v|", round(top**0.5, 3))
+    for s in range(int(draws)):
+        y = np.zeros(n)
+        for w in rng.dirichlet(np.ones(6)):
+            z = linprog(-rng.exponential(size=n), A_eq=q.T, b_eq=xi, bounds=(float(least) ** 2, 1.5 * top), method="highs")
+            y += w * z.x
+        v = np.zeros(len(P.ids), complex)
+        v[on] = np.sqrt(y) * np.exp(2j * np.pi * rng.random(n))
+        o = P.evaluate(v, s)
+        res.append(o)
+        if s < 2:
+            show(o)
+    med = lambda f: float(np.median([f(o) for o in res]))  # noqa: E731
+    print("medians: light triplet", {k: f"{med(lambda o, k=k: o['light triplet couplings'][k]):.1e}" for k in ("QQD", "ueD", "QLd", "udd")})
+    for i, r in enumerate(res[0]["by scale"]):
+        g = lambda k, i=i: float(np.median([o["by scale"][i][k] for o in res]))  # noqa: E731
+        print("  m_S = m_R", f"{r['m_S']:.0e}", {k: round(g(k), 2) for k in ("forces", "dim5", "dim6", "top weight")}, "best dim6", round(min(o["by scale"][i]["dim6"] for o in res), 1), "best forces", round(min(o["by scale"][i]["forces"] for o in res), 1))
+    json.dump(res, open(out, "w"))
+
+
 if __name__ == "__main__":
-    main(*sys.argv[1:])
+    ideal(*sys.argv[2:]) if sys.argv[1] == "ideal" else main(*sys.argv[1:])

@@ -1,5 +1,6 @@
 # ruff: noqa: E501
-"""Published list of wide-2: the models that pass F1 to F5 with their definitions, and the V list. Run: python FILE OUT.json KNOWN.json FILTERED.jsonl..."""
+"""Published list of wide-2: the models that pass F1 to F5 with their definitions, and the V list. Run: python FILE OUT.json KNOWN.json [-EARLIER.json...] FILTERED.jsonl...      -EARLIER.json: a published list, its models are left out
+"""
 
 import json
 import sys
@@ -20,7 +21,9 @@ DEF = {
 
 def main(out, known, *files):
     rows, seen, tested = [], set(), 0
-    for f in files:
+    for f in [f[1:] for f in files if f[0] == "-"]:
+        seen |= {m["key"] for m in json.load(open(f, encoding="utf8"))["models"]}
+    for f in [f for f in files if f[0] != "-"]:
         for x in open(f, encoding="utf8"):
             r = json.loads(x)
             tested += 1

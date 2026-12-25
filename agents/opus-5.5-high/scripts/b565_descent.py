@@ -61,24 +61,31 @@ def measure(d, p, v, k=K, seed=100):
     low = lambda *t: lg(min(float(np.min(r[a])) for a in t if a in r and len(r[a])) * aw.MS)  # noqa: E731
     q |= {"bottom/top": float(r["yd"][2] / r["yu"][2]), "tau/bottom": float(r["ye"][2] / max(r["yd"][2], 1e-300)), "nu eV": float(max(r["neutrinos, eV"][2], r["Dirac, eV"])), "vev": float(np.abs(v).max()),
           "strange/bottom": float(r["yd"][1] / max(r["yd"][2], 1e-300)), "down/bottom": float(r["yd"][0] / max(r["yd"][2], 1e-300)), "mu/tau": float(r["ye"][1] / max(r["ye"][2], 1e-300)), "e/tau": float(r["ye"][0] / max(r["ye"][2], 1e-300))}
+    q["log pair masses GeV"] = [lg(float(x) * aw.MS) for t in p.kinds for x in np.sort(np.asarray(r[t]).ravel())]
     q["scores"] = [lg(q["mu GeV"]), q["top weight"], low("Q", "d", "octet"), low("e"), low("L", "W3"), q["forces"], q["dim 5"], q["dim 6"], lg(q["up/top"]), lg(q["charm/top"]), lg(q["bottom/top"]), lg(q["tau/bottom"]), lg(q["nu eV"]), lg(q["y_t"])]
     return q, r
 
 
+CHOSEN = False                                                           # second column (owner, 25 December): the masses of the octet and the weak triplet are chosen by hand
+
+
 def cost(q):
-    """The joint cost of the criteria (section 4), zero inside every window."""
+    """The joint cost of the criteria (section 4), zero inside every window. With CHOSEN the miss of the forces is the one with the octet and W3 masses chosen."""
     lg = lambda x: float(np.log10(max(x, 1e-300)))  # noqa: E731
     up, ch, bt, tb, nu = lg(q["up/top"]), lg(q["charm/top"] / 0.03), lg(q["bottom/top"]), lg(q["tau/bottom"]), q["nu eV"]
-    parts = {"forces": 2 * max(0, q["forces"] - 0.5), "dim 5": 0.7 * max(0, q["dim 5"] - 10), "dim 6": 0.5 * max(0, q["dim 6"]), "up": max(0, -6 - up) + max(0, up + 3), "charm": 2 * max(0, ch),
+    parts = {"forces": 2 * max(0, q["forces, octet and W3 chosen" if CHOSEN else "forces"] - 0.5), "dim 5": 0.7 * max(0, q["dim 5"] - 10), "dim 6": 0.5 * max(0, q["dim 6"]), "up": max(0, -6 - up) + max(0, up + 3), "charm": 2 * max(0, ch),
              "bottom": max(0, -3 - bt) + 2 * max(0, bt + 1), "tau": max(0, abs(tb) - 1), "nu": 0.5 * (max(0, lg(0.03 / max(nu, 1e-300))) + max(0, lg(nu / 0.5))), "mu": 0.6 * max(0, lg(q["mu GeV"]) - 10), "vev": 10 * max(0, q["vev"] - 0.5)}
     return float(sum(parts.values())), {a: round(b, 3) for a, b in parts.items() if b}
 
 
 
 
-def strict(q):
-    """All twelve points of b565_walk.points and the three additions of the criteria."""
-    return bool(min(q["points"]) == 2 and q["up/top"] >= 1e-6 and q["y_t"] >= 0.4 and q["vev"] <= 0.5)
+def strict(q, chosen=False):
+    """All twelve points of b565_walk.points and the three additions of the criteria; `chosen`: point 7 with the octet and W3 masses chosen by hand."""
+    pts = list(q["points"])
+    if chosen:
+        pts[5] = 2 if q["forces, octet and W3 chosen"] <= 0.5 else 0
+    return bool(min(pts) == 2 and q["up/top"] >= 1e-6 and q["y_t"] >= 0.4 and q["vev"] <= 0.5)
 
 
 def certify(d, m, p, v, tag, h, extra):
@@ -86,9 +93,9 @@ def certify(d, m, p, v, tag, h, extra):
     if rec["solved"]:
         x = np.array([complex(*z) for z in rec["v"]])
         rows = [measure(d, p, x, K, s)[0] for s in range(100, 106)]
-        rec["six draws"] = {"points": [q["points"] for q in rows], "passes all twelve with the additions": [strict(q) for q in rows], "cost": [cost(q)[0] for q in rows],
+        rec["six draws"] = {"points": [q["points"] for q in rows], "passes all twelve with the additions": [strict(q) for q in rows], "the same with octet and W3 chosen": [strict(q, True) for q in rows], "forces, octet and W3 chosen": [q["forces, octet and W3 chosen"] for q in rows], "cost": [cost(q)[0] for q in rows],
                             "pass, points 2 to 13": (np.array([q["points"] for q in rows]) == 2).mean(0).round(2).tolist(), "scores (names in SCORES)": [q["scores"] for q in rows]}
-        print("    six draws of the masses: pass", rec["six draws"]["pass, points 2 to 13"], "all twelve", rec["six draws"]["passes all twelve with the additions"], "cost", [round(c, 2) for c in rec["six draws"]["cost"]], flush=True)
+        print("    six draws of the masses: pass", rec["six draws"]["pass, points 2 to 13"], "all twelve", rec["six draws"]["passes all twelve with the additions"], "with octet and W3 chosen", rec["six draws"]["the same with octet and W3 chosen"], "cost", [round(c, 2) for c in rec["six draws"]["cost"]], flush=True)
     return rec
 
 
@@ -163,11 +170,14 @@ def jac(path, points, tag, out, eps=0.03):
             y = v.copy()
             y[on] = y[on] * np.exp(sg * eps * (g[:n] + 1j * g[n:]))
             y, e, _, _ = so.lm(m, y, K, 40, seconds=10)
-            s.append(measure(d, p, y)[0]["scores"] if e < 1e-9 else None)
+            q = measure(d, p, y)[0]
+            s.append(q["scores"] + q["log pair masses GeV"] if e < 1e-9 else None)
         if s[0] and s[1]:
             rows.append((np.array(s[0]) - np.array(s[1])) / 2 / eps)
-            moved.append(float(np.abs(np.array(s[0]) + np.array(s[1]) - 2 * np.array(here["scores"])).max()))
+            moved.append(float(np.abs(np.array(s[0]) + np.array(s[1]) - 2 * np.array(here["scores"] + here["log pair masses GeV"])).max()))
     j = np.array(rows).T                                                 # scores x directions
+    ns = len(SCORES)
+    j, jm = j[:ns], j[ns:]                                               # the scores, and log10 of every pair mass
     fail = [i for i, z in enumerate(here["points"]) if z < 2]
     idx = {2: 0, 3: 1, 4: 2, 5: 3, 6: 4, 7: 5, 8: 6, 9: 7, 10: (8, 9), 11: 10, 12: 11, 13: 12}
     rows_fail = sorted({z for i in fail for z in np.atleast_1d(idx[i + 2]).tolist()} | ({8} if here["up/top"] < 1e-6 else set()))
@@ -178,13 +188,17 @@ def jac(path, points, tag, out, eps=0.03):
            "largest slope of each score along a flat direction": dict(zip(SCORES, np.abs(j).max(1).round(4).tolist(), strict=True)), "singular values, all scores": sv(j[:13]).round(5).tolist(), "rank, twelve points (13 numbers)": rk(sv(j[:13])),
            "singular values, each score divided by its largest slope": sv(j[:13] / scale[:13, None]).round(5).tolist(), "rank after that scaling": rk(sv(j[:13] / scale[:13, None])),
            "failing scores": [SCORES[i] for i in rows_fail], "singular values, failing scores (scaled)": sv(j[rows_fail] / scale[rows_fail, None]).round(5).tolist(), "rank, failing scores": rk(sv(j[rows_fail] / scale[rows_fail, None])),
-           "second differences (largest change of a score, +eps and -eps against the point)": float(max(moved, default=0)), "J": j.round(5).tolist()}
+           "second differences (largest change of a score, +eps and -eps against the point)": float(max(moved, default=0)), "J": j.round(5).tolist(), "pair masses (kinds in order, sorted inside each)": {t: int(np.asarray(measure(d, p, v)[1][t]).size) for t in p.kinds}, "log10 pair masses GeV at the point": here["log pair masses GeV"],
+           "singular values, log pair masses against the flat directions": sv(jm).round(5).tolist(), "rank, pair masses (how many can be chosen independently on the flat set, first order)": rk(sv(jm)),
+           "rank with a cut at 1e-2": int((sv(jm) > 1e-2 * sv(jm).max(initial=1e-300)).sum()), "largest slope of each log pair mass": np.abs(jm).max(1).round(3).tolist(), "J pair masses": jm.round(5).tolist()}
     with open(out, "w", encoding="utf8") as h:
         h.write(json.dumps(res, indent=1, default=float) + "\n")
-    print(json.dumps({k: z for k, z in res.items() if k not in ("J", "at the point")}, indent=1, default=float), flush=True)
+    print(json.dumps({k: z for k, z in res.items() if k not in ("J", "J pair masses", "at the point")}, indent=1, default=float), flush=True)
 
 
-def descend(path, points, tag, seconds, out):
+def descend(path, points, tag, seconds, out, chosen=""):
+    global CHOSEN
+    CHOSEN = bool(chosen)
     r, v = load(points, tag)
     d, m, p = setup(path, r["draw"])
     rng, t1 = np.random.default_rng(31), time.time()
@@ -228,7 +242,7 @@ def descend(path, points, tag, seconds, out):
     why = "four tries in a row without an accepted step" if fail >= 4 else "time"
     print("   stopped by:", why, "| steps", n, "accepted", acc, flush=True)
     with open(out, "a", encoding="utf8") as h:
-        certify(d, m, p, x, r["tag"] + " | joint descent", h, {"draw": r["draw"], "start": r["start"], "steps": n, "accepted": acc, "stopped by": why, "seconds": round(time.time() - t1), "cost at the start": hist[0][1], "cost at the end, first draw of masses": f[0],
+        certify(d, m, p, x, r["tag"].split(" | joint descent")[0] + (" | joint descent, octet and W3 chosen" if CHOSEN else " | joint descent"), h, {"draw": r["draw"], "start": r["start"], "steps": n, "accepted": acc, "stopped by": why, "octet and W3 masses chosen in the cost": CHOSEN, "seconds": round(time.time() - t1), "cost at the start": hist[0][1], "cost at the end, first draw of masses": f[0],
                                                               "cost by part": f[1], "history (seconds, cost)": hist[:: max(1, len(hist) // 60)], "one draw of the masses": {a: b for a, b in c.items() if a != "scores"}})
 
 
@@ -273,7 +287,7 @@ def table(path, points, tag, out):
     a, b = m.broken(v)
     res = {"tag": r["tag"], "V": r["V"], "relative residual": r["relative residual"], "fields on": int((v != 0).sum()), "largest vev": float(np.abs(v).max()), "vevs above 0.3": int((np.abs(v) > 0.3).sum()), "hidden generators broken": [a, b],
            "U(1) rank": int(np.linalg.matrix_rank(m.Q[np.abs(v) > aw.TINY], 1e-6)), "real flat directions": len(base), "complex moduli = numbers chosen by hand": (len(base) - a) / 2, "min, median, max over six draws": med,
-           "points by draw": [q["points"] for q in rows], "strict by draw": [strict(q) for q in rows], "cost by draw": [cost(q) for q in rows], "masses GeV, first draw": {t: (np.array(raw[0][t]) * aw.MS).tolist() for t in (*p.kinds, "vector")}, "draws": raw, "quark mixing |V| by draw (rows up, charm, top; columns down, strange, bottom)": mix,
+           "points by draw": [q["points"] for q in rows], "strict by draw": [strict(q) for q in rows], "strict with octet and W3 chosen, by draw": [strict(q, True) for q in rows], "forces with every pair mass free (first draw)": th.ideal(p, measure(d, p, v, K, 100)[1]), "cost by draw": [cost(q) for q in rows], "masses GeV, first draw": {t: (np.array(raw[0][t]) * aw.MS).tolist() for t in (*p.kinds, "vector")}, "draws": raw, "quark mixing |V| by draw (rows up, charm, top; columns down, strange, bottom)": mix,
            "mediators of dimension 6": th.mediators(d, p, v, K), "mass scale MS GeV": aw.MS}
     with open(out, "w", encoding="utf8") as h:
         h.write(json.dumps(res, indent=1, default=lambda z: z.tolist() if hasattr(z, "tolist") else float(z)) + "\n")

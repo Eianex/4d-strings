@@ -3,7 +3,7 @@
 
 A certificate file (gzip JSON) holds everything needed to substitute a point without regenerating any table: the names and integer charges of the 74 even neutral fields in
 the order of the table, the D-term data (Q, xi), the hidden root operators, every monomial of W up to the stated degree with its coefficient (36 digits), and the points (36 digits).
-`check`   needs only json, gzip and mpmath (40 digits; works where numpy has no quadruple precision): prints |F_i|, the sum of the moduli of its terms and their ratio for every field,
+`check`   needs only json, gzip and mpmath (40 digits; works where numpy has no quadruple precision; Q, xi and the root operators are read with every digit of the file): prints |F_i|, the sum of the moduli of its terms and their ratio for every field,
           the 14 D terms, the hidden root terms and V = sum |F|^2 + sum D^2 / 2 + sum |v* E v|^2.
 `store`   writes a certificate from a table of b565_walk.py + b565_top_rule_walk.py exact (the coefficients of the draw made invariant to 1e-30 with `sharp`, the points solved again in 113-bit numbers).
 `compare` tells whether a table regenerated on this machine is the one of the certificate: field order, charges, D data, monomials and coefficients, with the first differences.
@@ -31,7 +31,7 @@ def check(file, point=""):
     n, t = len(c["fields"]), c["table"]
     print(f"{c['model']} class {c['class']}, {n} fields, W to degree {t['degree']}: {len(c['W']['exponents'])} monomials; seed {t['seed']}, higher draw {t['high']}; table code {t['commit'][:10]}")
     coef = [mp.mpc(mp.mpf(a), mp.mpf(b)) for a, b in c["W"]["coefficients"]]
-    q, xi = [[mp.mpf(float(z)) for z in r] for r in c["Q"]], [mp.mpf(float(z)) for z in c["xi"]]
+    q, xi = [[mp.mpf(z) for z in r] for r in c["Q"]], [mp.mpf(z) for z in c["xi"]]   # every digit of the file: a text with 36 digits is not cut to a double (it gave D of 1e-17 and NO on true zeros)
     worst = {}
     for name, p in c["points"].items():
         if point not in name:
@@ -50,8 +50,8 @@ def check(file, point=""):
         ds = [sum(abs(v[i]) ** 2 * abs(q[i][a]) for i in range(n)) + abs(xi[a]) for a in range(len(xi))]
         o, osz = [], []
         for r in c["roots"]:
-            o.append(sum(mp.conj(v[i]) * mp.mpf(float(z)) * v[j] for i, j, z in r))
-            osz.append(sum(abs(v[i]) * abs(float(z)) * abs(v[j]) for i, j, z in r))
+            o.append(sum(mp.conj(v[i]) * mp.mpf(z) * v[j] for i, j, z in r))
+            osz.append(sum(abs(v[i]) * abs(mp.mpf(z)) * abs(v[j]) for i, j, z in r))
         big_v = sum(abs(x) ** 2 for x in f) + sum(x**2 for x in d) / 2 + sum(abs(x) ** 2 for x in o)
         print(f"\n{name}\n  fields on {sum(x != 0 for x in v)}, V = {mp.nstr(big_v, 3)}")
         print("  field        |v|          |F|          sum of moduli  ratio")
@@ -62,8 +62,10 @@ def check(file, point=""):
             print(f"  {fl['name']:10s} {mp.nstr(abs(v[i]), 4):>11s}  {mp.nstr(abs(f[i]), 3):>11s}  {mp.nstr(s[i], 3):>11s}  {mp.nstr(r, 3):>11s}" + ("" if v[i] != 0 else "   (off)") + ("" if s[i] else "   no term"))
         print("  D terms (value, relative to the sum of the moduli of its terms):", [(mp.nstr(x, 3), mp.nstr(abs(x) / y, 3)) for x, y in zip(d, ds, strict=True)])
         print("  hidden roots v* E v (modulus, relative):", [(mp.nstr(abs(x), 3), mp.nstr(abs(x) / y, 3) if y else "no term") for x, y in zip(o, osz, strict=True)])
-        worst[name] = (float(big_v), float(max(rel)), float(max(abs(x) / y for x, y in zip(d, ds, strict=True))))
-        print(f"  largest relative F {mp.nstr(max(rel), 3)}, largest relative D {mp.nstr(worst[name][2], 3)}; a zero: V < 1e-50 and both below 1e-9 ->", "YES" if worst[name][0] < 1e-50 and max(worst[name][1:]) < 1e-9 else "NO")
+        reld = max(abs(x) / y for x, y in zip(d, ds, strict=True))
+        yes = bool(big_v < mp.mpf("1e-50") and max(rel) < mp.mpf("1e-9") and reld < mp.mpf("1e-9"))     # compared in multiprecision
+        worst[name] = (float(big_v), float(max(rel)), float(reld), yes)
+        print(f"  largest relative F {mp.nstr(max(rel), 3)}, largest relative D {mp.nstr(reld, 3)}; a zero: V < 1e-50 and both below 1e-9 ->", "YES" if yes else "NO")
     return worst
 
 

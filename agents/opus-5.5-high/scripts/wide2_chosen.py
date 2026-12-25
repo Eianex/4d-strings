@@ -363,11 +363,14 @@ def zeros(labels, terms, char, deg, seeds, starts, seconds, out, amp=None, rule=
             if id(x) in done or time.time() - t1 > 1.6 * share:
                 continue
             done.add(id(x))
-            z, cert = certify(p, full, m, x)
-            xc = np.array([complex(a) for a in z])
-            d = {**describe(p, sy, xc), **cert, "x": {c.name[c.v[i]]: [str(z[i].real)[:45], str(z[i].imag)[:45]] for i in range(p.n) if z[i] != 0}}
-            if cert["true zero"] and n < 2 and time.time() - t1 < 1.2 * share:
-                d["recount at the degree of W"] = recount(p, full, xc, deg - 2, deg - 3)
+            try:
+                z, cert = certify(p, full, m, x)
+                xc = np.array([complex(a) for a in z])
+                d = {**describe(p, sy, xc), **cert, "x": {c.name[c.v[i]]: [str(z[i].real)[:45], str(z[i].imag)[:45]] for i in range(p.n) if z[i] != 0}}
+                if cert["true zero"] and n < 2 and time.time() - t1 < 1.2 * share:
+                    d["recount at the degree of W"] = recount(p, full, xc, deg - 2, deg - 3)
+            except (ValueError, ZeroDivisionError, OverflowError, np.linalg.LinAlgError) as e:  # the 90-digit Newton left the point: not a zero
+                d = {**describe(p, sy, x), "true zero": False, "V": "refinement failed", "error": repr(e)[:200], "monomials of W with every field on, by degree": {}}
             res["zeros"].append(d)
             print("seed", seed, "zero", n, json.dumps({k: w for k, w in d.items() if k != "x"}, default=float), flush=True)
         res["seconds"], res["MB"] = round(time.time() - t1), round(memory())

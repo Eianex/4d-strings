@@ -121,3 +121,26 @@ Repetir el árbol del carácter 18 a grado 8 con las letras `C` y `Z` (cuenta de
 **Clases.** Un representante por clase; antes compruebo que los 6 caracteres de cada clase se relacionan por reflexiones ocultas o tienen idéntica tabla de términos.
 
 **No se mira:** otras torsiones, dos lazos, fuerzas, otros contenidos.
+
+# Adenda al criterio (segunda parte), escrita y subida antes de calcular
+
+Carácter 18 (58 campos). Todo lo del criterio anterior sigue igual, con estos cambios:
+
+**A a todo orden.** Ningún término de W, de ningún grado, puede tener todos sus campos en el conjunto. Se decide por el semigrupo del conjunto, no por un corte:
+- una rama se cierra solo con un término explícito que pase todas las reglas en enteros (sector, momento H, cargas, momento derecho, signos, tensor oculto, W → −W);
+- un conjunto se acepta solo con una prueba de que no hay ninguno: un covector entero positivo en todas las cargas del conjunto (entonces no hay ningún monomio neutro), o la lista completa de generadores del semigrupo y su comprobación;
+- si no hay ni término ni prueba, la hoja cuenta como «sin decidir».
+
+**F.** Ecuaciones de W hasta grado 8, contadas con los coeficientes ligados por todo el grupo oculto. Las ecuaciones de los campos apagados a grado 9 o más no se piden, pero se dicen: qué campos ganarían una ecuación nueva.
+**Masas, Yukawas y μ.** Hasta 8 vevs, con W → −W.
+
+**Veredictos.**
+- «Cerrada»: el árbol termina, sin conjuntos y sin hojas sin decidir. Vale para la clase de 58, coeficientes genéricos, masas hasta 8 vevs y F hasta grado 8.
+- «Hay conjunto»: además F = D = 0 con V < 1e-50 y los pares sin masa contados con esa precisión.
+- «Sin decidir»: lo demás, con nudos y tiempo.
+
+**Una condición suficiente, no necesaria.** Un A no vacío y sin peso común también podría dar F = 0. Un NO de este árbol no cubre ese caso.
+
+**|x|.** El menor máximo de |x| se da con el esfuerzo de búsqueda; no es una prueba de mínimo. «Pequeño» sería ≤ 0,3.
+
+**Protón.** Con el conjunto que sobreviva o, si no hay, con el de grado 8 (dicho como tal). Prohibido «por fases» quiere decir: la suma de fases Z₃ no es cero módulo 3, con W neutro. Se miran las dimensiones 4 (QdL, LLe, udd), QQQL, uude y el intercambio de cada triplete de color, empezando por el par d ligero. Se prueba para todos los campos de cada tipo que puedan formar parte de un estado ligero. Si las fases no lo prohíben, se da el orden mínimo en vevs.

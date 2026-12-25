@@ -5,7 +5,8 @@ El criterio se subió antes de calcular (b4a945cc) y está al final, sin cambios
 
 ## Resultado
 
-**No hay ningún candidato.** Las 60 filas eran 48 contenidos distintos (las dos listas de `wide-2` comparten 12 claves). Uno es el control
+**Ningún contenido tiene una Z₄ᴿ limpia; ninguno queda apartado por eso.** Con la regla de veredictos del propietario (reescrita a las 16:25, leída
+después de terminar el barrido) los contenidos se ordenan por «elegido contra reproducido»: ver la sección siguiente a la tabla. Las 60 filas eran 48 contenidos distintos (las dos listas de `wide-2` comparten 12 claves). Uno es el control
 (E62FC0CF2572); de los otros 47:
 
 - **En 18 la simetría no puede conservarla ningún vacío con el grupo del Modelo Estándar.** Todas las simetrías con W → −W que tiene la red mueven el
@@ -92,7 +93,28 @@ elegida, la γ; cuántas de las cuatro prohibiciones μ, dimensión 4, QQQL, uud
   exclusión; su definición está en `data/z4r_rest_definitions.json`.
 - El contenido 65 está en la lista general de prohibidos de WAVE-10 (vacíos, otra sesión). Aquí solo se cuentan sus simetrías; si no procede, se quita la fila.
 
-## 34D17760649D, el mejor sin ser limpio
+## Lectura con la regla de veredictos (añadido tras el aviso del coordinador)
+
+Solo el experimento y la consistencia matemática apartan. Las masas de pares extra que un conjunto no da y un μ ajustado son columnas permitidas
+(«elegido a mano», contado), no filtros. Con eso, nada de esta tabla es una exclusión, y el orden es:
+
+| contenido | simetría | elegido | reproducido (de μ, dimensión 4, QQQL, uude) | lo que queda por probar con el protón |
+|---|---|---|---|---|
+| 34D17760649D | 192 γ que dejan solo uude | la γ + las masas de 2 a 4 tipos de pares extra que la γ no puede dar | 3 | uude (dimensión 5) |
+| 34D17760649D, 78:36, 440EEF657688, 78:68 | γ que dejan QQQL y uude, rango up 3 | la γ (en 34D17760649D, 70 conjuntos dan todas las masas con la regla optimista; en 78:36 y 78:68 el primero mirado también) | 2 | QQQL y uude |
+| 78:33, 78:59, 78:65 | γ que dejan QQQL y uude, rango up 2 por fase | la γ + un Yukawa up que la γ no da | 2 | QQQL y uude |
+| 78:12, 78:38, 78:46, 78:61 | γ que dejan dimensión 4 | la γ | 1 (μ) | dimensión 4: udd con QLd o LLe |
+| los otros 18 con marco | ninguna γ pasa el filtro de pares o de H_u | sin esta simetría: μ y pares elegidos a mano | 0 | todo |
+| los 18 sin marco | la simetría no puede conservarse (matemático) | igual | 0 | todo |
+
+- **El protón sí es una prueba real** y aquí no está hecha: «permitido por fase» no dice que el operador esté ni con qué coeficiente. Para QQQL y uude
+  haría falta el coeficiente y la escala; para la dimensión 4, si udd aparece junto con QLd o LLe. Ningún contenido queda apartado por el protón en este informe.
+- «Elegido» cuenta decisiones, no números ajustados: el número de masas elegidas depende del vacío concreto, que no se ha resuelto.
+- El filtro de entrada del barrido (todos los pares masivos por fase, un solo H_u protegido) es él mismo una preferencia: una γ que no lo pasa puede
+  servir si esas masas y μ se eligen a mano. Esas γ no están contadas ni clasificadas por operadores; es lo que falta para ordenar las 18 + 18 filas
+  de abajo con el mismo criterio.
+
+## 34D17760649D, el mejor por operadores
 
 - De las 10 544 γ que pasan el filtro, 672 son «dim 5» con rango up 3 por fase: **192 dejan solo uude** (72 conjuntos distintos de vevs) y 480
   dejan QQQL y uude (174 conjuntos). En las 192, Q y L tienen fase 0 y H_u + H_d = 0; una de las tres d tiene fase distinta de las otras, y por eso
@@ -103,8 +125,8 @@ elegida, la γ; cuántas de las cuatro prohibiciones μ, dimensión 4, QQQL, uud
   así que estos «sin masa» son firmes mientras γ se conserve (`numerical`, reglas de selección; `data/z4r_rest_34D1.json`).
 - En los 72 queda además algún generador sin romper aparte de Y.
 - Las γ que dejan QQQL y uude sí tienen conjuntos con todas las masas y rangos 3 con la regla optimista: 70 de sus 174.
-- **Veredicto:** 1 elegido contra 3 reproducidos (μ, dimensión 4, QQQL), pero con pares sin masa; o 1 contra 2 con las masas permitidas. No es un
-  candidato a Z₄ᴿ; tampoco queda excluido como modelo: solo dice que esta simetría no hace ahí el trabajo completo.
+- **Veredicto:** candidato ordenado, no excluido. Con una γ de solo uude: la γ y las masas de esos pares elegidas a mano, contra 3 reproducidos
+  (μ, dimensión 4, QQQL); queda la prueba del protón por uude. Con una γ de QQQL y uude: solo la γ elegida, contra 2.
 
 ## Controles
 

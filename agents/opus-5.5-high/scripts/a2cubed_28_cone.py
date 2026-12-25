@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Can continuous charges keep the H_u of the cubic top light at all orders in content 28, with heavy
 extra pairs and rank-3 Yukawa matrices? (task a2cubed-28-cone)
 
@@ -5,7 +6,12 @@ A = neutral fields with a vev, y = vector of charges with y . q >= 0 on A. A ter
 y . q(X) <= 0, and is absent at all orders if y . q(X) > 0. Charges are exact integers; `Cone` is the
 mixed-integer program over (A, y, matchings), with D = 0 and the Fayet-Iliopoulos term.
 Run: PYTHONPATH=.:../../../src python FILE MODE FIELDS ...
-  FIELDS is written by a2cubed_flat_fields.py for row 28
+  FIELDS is written by a2cubed_flat_fields.py for row 28. Modes of the report:
+  always FIELDS d,up,down 600 : protection at all orders + rank 3 + d pairs is impossible (4 minutes)
+  finite FIELDS 6 d,up 240    : the same with terms of <= 6 vevs (also up,down)
+  late FIELDS 5 7 500         : an explicit set with mu absent up to 7 vevs
+  mixed FIELDS 14             : mixtures as light H_u (30 minutes)
+  report FIELDS OUT           : orders and ranks of the sets, data/a2cubed_28_cone.json
 """
 
 import functools
@@ -14,7 +20,6 @@ import json
 import sys
 import time
 from collections import Counter
-from fractions import Fraction
 from pathlib import Path
 
 import a2cubed_flat_lib as fl
@@ -169,7 +174,16 @@ PARTS = ("d", "e", "up", "down", "lepton")
 
 
 def program(
-    c, h, parts=PARTS, protect=True, block=None, extra=(), flat=True, sup=None, maker=None, loose=False
+    c,
+    h,
+    parts=PARTS,
+    protect=True,
+    block=None,
+    extra=(),
+    flat=True,
+    sup=None,
+    maker=None,
+    loose=False,
 ):
     """The conditions of the report. h: H_u of the cubic top. block = (H rows, L columns) of zeros."""
     p = maker(c) if maker else Cone(c, flat, 0 if loose else 0.02, sup=sup)
@@ -373,7 +387,7 @@ def stored(path, name="parity_light_higgs_31", kmax=6):
     print(round(time.time() - t0), "s")
 
 
-def explicit(path, kmax=6, limit=500, parts=",".join(PARTS), both="", block=None, loose=0):
+def explicit(path, kmax=6, limit=500, parts="d,e,up,down,lepton", both="", block=None, loose=0):
     """`program` with the terms of <= kmax vevs that pass all the selection rules. A set found here is
     explicit. both: S and T as well. loose: a field may be on with vev 0, and both components of a
     hidden doublet may be on, so that "impossible" (status 2) is as strong as it can be."""
@@ -460,12 +474,16 @@ def finite(path, kmax=6, parts="d,up", limit=300, margin=1e-3, first=0, last=99,
             if frozenset() not in sup[v]:
                 p.add({p.support(m): 1 for m in sup[v]}, 1, np.inf)
         p.lb[p.gates[j]] = 1
-        more = [-q[list(v)].sum(0) for v in x] + [-others - q[[k for k in ev["L"] if k != j]].sum(0)]
+        more = [-q[list(v)].sum(0) for v in x] + [
+            -others - q[[k for k in ev["L"] if k != j]].sum(0)
+        ]
         for v in free + more:
             p.add({p.y[k]: a for k, a in enumerate(v) if a}, 0, np.inf)
         off = tighten(p, free + more, margin)
         on = None if off is None else p.solve(float(limit), 1.0, float(goal))
-        word = "impossible" if off is None or p.status == 2 else "open" if on is None else "possible"
+        word = (
+            "impossible" if off is None or p.status == 2 else "open" if on is None else "possible"
+        )
         out[word] += 1
         print("case", n, x, "L", j, "| off", off, "|", word, on and len(on), on,
               round(time.time() - t0), "s", flush=True)  # fmt: skip
@@ -475,7 +493,9 @@ def finite(path, kmax=6, parts="d,up", limit=300, margin=1e-3, first=0, last=99,
     return dict(out), sets
 
 
-def late(path, kmax=6, kmu=7, limit=500, parts=",".join(PARTS), goal=0, both=1, block=None, kf=0):
+def late(
+    path, kmax=6, kmu=7, limit=500, parts="d,e,up,down,lepton", goal=0, both=1, block=None, kf=0
+):
     """No vector y: the products of the light H_u with <= kmu vevs are absent, one by one. All other
     terms with <= kmax vevs. One component of each hidden doublet. block: `program`. kf: in every F
     equation a product of <= kf vevs needs another one of <= kf vevs to cancel it (necessary)."""
@@ -500,7 +520,9 @@ def late(path, kmax=6, kmu=7, limit=500, parts=",".join(PARTS), goal=0, both=1, 
     for x in c.s if int(kf) else ():
         got = []
         for k in range(2, int(kf) + 1):
-            got += [m for m in map(frozenset, s.mono.allowed((x,), k)) if not any(b <= m for b in bad)]
+            got += [
+                m for m in map(frozenset, s.mono.allowed((x,), k)) if not any(b <= m for b in bad)
+            ]
         nf += len(got)
         for a, m in enumerate(got):
             others = Counter(p.support(v) for b, v in enumerate(got) if b != a)
@@ -804,7 +826,7 @@ class AnyOrder(Jump):
     def run(self, start, seconds, seed=0, hot=0.7, cold=0.15):
         rng, a = np.random.default_rng(seed), np.zeros(len(self.c.s), bool)
         a[[self.pos[i] for i in start]] = True
-        now, best, keep, t0, n = self.cost(a), 99.0, a.copy(), time.time(), 0
+        now, best, keep, t0, n = 50.0, 99.0, a.copy(), time.time(), 0  # the start may not protect
         while (t := (time.time() - t0) / seconds) < 1:
             n += 1
             temp = hot * (cold / hot) ** t
@@ -827,27 +849,18 @@ class AnyOrder(Jump):
         return best, [self.c.s[i] for i in np.flatnonzero(keep)], n
 
 
-def anneal(path, kmax=6, seconds=120, seeds=4, start="parity_light_higgs_31"):
-    c = content(path)
-    s = Jump(c, int(kmax))
-    on = json.loads(start) if start[0] == "[" else None
-    if on is None:
-        d = json.loads((DATA / "a2cubed_flat_sets.json").read_text(encoding="utf8"))["sets"]
-        on = d[start]["index"]
-    for k in range(int(seeds)):
-        best, a, n = s.run(on, float(seconds), k)
-        print("seed", k, "best", best, "steps", n, "A", a, flush=True)
-        if best == 0:
-            break
-
-
 def always(path, parts="d,up", limit=600, first=0, last=99, margin=1e-3, seed=0, need_up=3, fix=()):
     """`finite` at all orders. A term X used by a solution but impossible at any order in the closed set
     b = {y . q >= 0} needs a field outside every closed set where X is impossible: an exact cut, added
     when it is needed. A program without solution proves that no set exists (tolerance of HiGHS)."""
     c, t0, margin = content(path), time.time(), float(margin)
     h, ev, od, q, parts = c.top[0], c.even, c.odds, c.q / UNIT, parts.split(",")
-    s, rng, out, sets = AnyOrder(c, seeds=1, clash=False), np.random.default_rng(int(seed)), Counter(), []
+    s, rng, out, sets = (
+        AnyOrder(c, seeds=1, clash=False),
+        np.random.default_rng(int(seed)),
+        Counter(),
+        [],
+    )
     names = {"d": ["d even", "d odd"], "e": ["e", "L odd"]}
     names = [n for k in parts for n in names.get(k, [k])]
     key = {k: n for n, k in enumerate(s.key)}
@@ -894,7 +907,9 @@ def always(path, parts="d,up", limit=600, first=0, last=99, margin=1e-3, seed=0,
         p = program(c, h, [k for k in parts if k != "up"], loose=True)
         p.rows = [(r, margin if lo == 1e-2 else lo, hi) for r, lo, hi in p.rows]
         p.lb[p.gates[j]] = 1
-        more = [-q[list(v)].sum(0) for v in x] + [-others - q[[k for k in ev["L"] if k != j]].sum(0)]
+        more = [-q[list(v)].sum(0) for v in x] + [
+            -others - q[[k for k in ev["L"] if k != j]].sum(0)
+        ]
         for v in free + more:
             p.add({p.y[k]: a for k, a in enumerate(v) if a}, 0, np.inf)
         var = {number(-v): [None] for v in free + more if np.abs(v).max() > 1e-9}
@@ -967,546 +982,14 @@ def mixed(path, seconds=15, first=0, last=999, seeds=1):
               for b in itertools.combinations(ev["L"], 6 - r)]  # fmt: skip
     for n, b in list(enumerate(blocks))[int(first) : int(last)]:
         s.block = b
-        best, a, _ = min((s.run(start, float(seconds), k) for k in range(int(seeds))), key=lambda r: r[0])
+        best, a, _ = min(
+            (s.run(start, float(seconds), k) for k in range(int(seeds))), key=lambda r: r[0]
+        )
         lack = {k: v for k, v in s.lack(np.isin(c.s, a)).items() if v}
         out.append((best, n, b, a))
         print("block", n, b, "| missing", best, lack, a, round(time.time() - t0), "s", flush=True)
     print("mixed", sorted(Counter(r[0] for r in out).items()), flush=True)
     return out
-
-
-class Clauses(Cone):
-    """The same conditions, exactly and at all orders, by clauses made when they are needed.
-
-    Monotone facts about cones: `X possible in A` (minus the charge of X is a sum of charges of A with
-    coefficients >= 0) needs a field of every set K for which X is impossible in the complement of K;
-    `A protects` fails for every set S whose cone contains minus a positive combination of the
-    H_u + L_j. The master program has only binaries: vevs, entries of the matchings, gates."""
-
-    def __init__(self, c, single=False):
-        self.c, self.rows, self.lb, self.ub, self.int = c, [], [], [], []
-        self.qs, self.t = c.q[c.s] / UNIT, c.q[: c.f.n].sum(0) / UNIT
-        self.t = 6 * c.f.t / UNIT
-        self.on = dict(zip(c.s, self.new(len(c.s), 0, 1, 1), strict=True))
-        self.entry, self.light, self.known, self.nclause = {}, [], {}, 0
-        self.charge = {}
-        self.wants(tuple((6 * c.f.t).tolist()), None)
-        if single:
-            for a, b in c.clash:
-                self.add({self.on[a]: 1, self.on[b]: 1}, 0, 1)
-
-    def wants(self, key, var):
-        self.entry.setdefault(key, []).append(var)
-
-    def forbid(self, fields, margin=None):
-        self.light.append(self.c.q[list(fields)].sum(0) / UNIT)
-
-    def dot(self, fields):
-        self.last = tuple(self.c.q[list(fields)].sum(0).tolist())
-        return {}
-
-    def match(self, terms, rows, cols, need, gate=None):
-        by, z = {}, []
-        for r, k, x, g in terms:
-            v = self.new(1, 0, 1, 1)[0]
-            self.dot(x)
-            if any(self.last):
-                self.wants(self.last, v)
-            if g is not None:
-                self.add({v: 1, g: -1}, -np.inf, 0)
-            by.setdefault(("r", r), {})[v] = 1
-            by.setdefault(("c", k), {})[v] = 1
-            z.append(v)
-        for r in by.values():
-            self.add(r, 0, 1)
-        row = dict.fromkeys(z, 1) | ({} if gate is None else {gate: -need})
-        self.add(row, 0 if gate is not None else need, np.inf)
-
-    # ---- facts about cones; a: boolean array over c.s
-    def wall(self, key, a):
-        """None if key is possible in a, else y with y . q >= 0 on a and y . key > 0."""
-        x = np.array(key) / UNIT
-        m = self.qs[a]
-        r = linprog(-x, A_ub=-m, b_ub=np.zeros(len(m)), bounds=(-1, 1), method="highs")
-        return r.x if -r.fun > 1e-7 else None
-
-    def grow(self, key, a, rng):
-        """Largest set with key still impossible that contains a (greedy, random order)."""
-        y, a = self.wall(key, a), a.copy()
-        a |= self.qs @ y > -1e-9
-        for i in rng.permutation(np.flatnonzero(~a)):
-            if a[i]:
-                continue
-            b = a.copy()
-            b[i] = True
-            y = self.wall(key, b)
-            if y is not None:
-                a = b | (self.qs @ y > -1e-9)
-        return a
-
-    def guard(self, a):
-        """(True, y) if a protects, else (False, minimal set that does not)."""
-        q, n = self.qs[a], np.array(self.light)
-        x = np.vstack([q, n]).T
-        r = linprog(np.ones(x.shape[1]), A_eq=np.vstack([x, np.r_[np.zeros(len(q)), np.ones(len(n))]]),
-                    b_eq=np.r_[np.zeros(len(x)), 1], method="highs")  # fmt: skip
-        if r.status == 0:
-            return False, np.flatnonzero(a)[r.x[: len(q)] > 1e-9]
-        return True, None
-
-    def widen(self, a, rng):
-        a = a.copy()
-        for i in rng.permutation(np.flatnonzero(~a)):
-            a[i] = True
-            if not self.guard(a)[0]:
-                a[i] = False
-        return a
-
-    def loop(self, seconds, seed=0, ok=None, grows=2):
-        """('impossible', None), ('possible', set) or ('open', None)."""
-        rng, t0, step, s = np.random.default_rng(seed), time.time(), 0, self.c.s
-        while time.time() - t0 < seconds:
-            step += 1
-            w = rng.choice([-1, 0, 1], len(s))
-            on = self.solve_master(max(5, seconds - time.time() + t0), w)
-            if self.status == 2:
-                return "impossible", step
-            if on is None:
-                return "open", step
-            new = 0
-            a = np.isin(s, on)
-            good, bad = self.guard(a)
-            while not good:
-                self.add({self.on[s[i]]: 1 for i in bad}, 0, len(bad) - 1)
-                new += 1
-                a[rng.choice(bad)] = False
-                good, bad = self.guard(a)
-            b = self.widen(a, rng)
-            miss = 0
-            for key, var in self.entry.items():
-                if any(k <= frozenset(np.flatnonzero(b).tolist()) for k in self.known.get(key, ())):
-                    continue
-                if self.wall(key, b) is None:
-                    continue
-                need = var == [None] or any(self.x[v] > 0.5 for v in var)
-                miss += need
-                for _ in range(grows if need else 1):
-                    k = np.flatnonzero(~self.grow(key, b, rng))
-                    row = {self.on[s[i]]: 1 for i in k}
-                    for v in var:
-                        self.add(
-                            row if v is None else row | {v: -1}, 0 if v is not None else 1, np.inf
-                        )
-                        new += 1
-            self.nclause += new
-            if step % 10 == 1:
-                print("   step", step, "clauses", self.nclause, "missing", miss, "|b|", int(b.sum()),
-                      round(time.time() - t0), "s", flush=True)  # fmt: skip
-            if not miss and (ok is None or ok(b)):
-                return "possible", [s[i] for i in np.flatnonzero(b)]
-        return "open", step
-
-    def solve_master(self, limit, w):
-        n = sum(len(r[0]) for r in self.rows)
-        d, ri, ci = np.empty(n), np.empty(n, int), np.empty(n, int)
-        k = 0
-        for r, (row, _, _) in enumerate(self.rows):
-            for c, v in row.items():
-                d[k], ri[k], ci[k] = v, r, c
-                k += 1
-        a = ss.csr_matrix((d, (ri, ci)), (len(self.rows), len(self.lb)))
-        cost = np.zeros(len(self.lb))
-        cost[list(self.on.values())] = -w * 0.01
-        lo, hi = (np.array([r[k] for r in self.rows], float) for k in (1, 2))
-        r = milp(cost, constraints=LinearConstraint(a, lo, hi), integrality=self.int,
-                 bounds=Bounds(self.lb, self.ub),
-                 options={"time_limit": float(limit), "mip_rel_gap": 1.0})  # fmt: skip
-        self.status, self.x = r.status, r.x
-        return None if r.x is None else [i for i, k in self.on.items() if r.x[k] > 0.5]
-
-
-def clauses(path, parts=",".join(PARTS), seconds=300, single=0, block=None, seed=0):
-    c, t0 = content(path), time.time()
-    p = program(c, c.top[0], [x for x in parts.split(",") if x], block=block,
-                maker=lambda c: Clauses(c, bool(int(single))))  # fmt: skip
-    r = p.loop(float(seconds), int(seed))
-    print(
-        "clauses", parts, "single", single, block, "|", *r, round(time.time() - t0), "s", flush=True
-    )
-    return p, r
-
-
-DETS = ("Higgs", "up", "down", "lepton", "d even", "S", "T")
-
-
-def determinants(
-    path, parts=",".join(DETS), limit=300, flat=1, single=0, big=300.0, goal=0, terms=()
-):
-    """Necessary and small: the determinant of each matrix has one charge, whatever the matching, so
-    minus that charge must be a sum of charges of A with coefficients >= 0. Unknowns: A, y, those
-    coefficients, and how many times each L_j enters as light H_d (up to three times per matrix).
-    single: one component of each hidden doublet. terms: more products of fields that must get vevs."""
-    c, t0 = content(path), time.time()
-    big, h, ev, od, of = float(big), c.top[0], c.even, c.odds, c.of
-    p = Cone(c, bool(int(flat)), big_v=big)
-    if not int(single):
-        for a, b in c.clash:  # drop the condition added by Cone
-            p.rows = [r for r in p.rows if r[0] != {p.on[a]: 1, p.on[b]: 1}]
-    for j in ev["L"]:
-        p.forbid([h, j])
-    q = c.q / UNIT
-
-    def cone(charge, light, n):
-        """-(charge + sum of n light H_d) in the cone of A."""
-        x = p.new(len(c.s), 0, np.inf, 0)
-        for v, i in zip(x, c.s, strict=True):
-            p.add({v: 1, p.on[i]: -big}, -np.inf, 0)
-        nj = p.new(len(light), 0, abs(n), 1)
-        if light:
-            p.add(dict.fromkeys(nj, 1), abs(n), abs(n))
-        for k in range(q.shape[1]):
-            row = {v: q[i, k] for v, i in zip(x, c.s, strict=True) if q[i, k]}
-            row |= {v: np.sign(n) * q[j, k] for v, j in zip(nj, light, strict=True) if q[j, k]}
-            p.add(row, -charge[k], -charge[k])
-
-    s = {k: q[v].sum(0) for k, v in of.items()}
-    e, o = ({k: q[v].sum(0) for k, v in z.items()} for z in (ev, od))
-    for t in parts.split(","):
-        if t == "Higgs":
-            cone(e["H"] - q[h] + e["L"], ev["L"], -1)
-        elif t == "up":
-            cone(s["Q"] + s["u"] + 3 * q[h], [], 0)
-        elif t == "down":
-            cone(s["Q"] + o["d"] + o["dc"], ev["L"], 3)
-        elif t == "lepton":
-            cone(o["L"] + o["H"] + s["e"] + s["ec"], ev["L"], 3)
-        elif t == "d even":
-            cone(e["d"] + e["dc"], [], 0)
-        elif t in "ST" and t:
-            cone(s["S"] + s["Sc"] if t == "S" else 2 * s["T"], [], 0)
-    for x in terms:
-        cone(q[list(x)].sum(0), [], 0)
-    on = p.solve(float(limit), 0.5, float(goal))
-    print("determinants", parts, terms, "| status", p.status, on and len(on), on and fl.unbroken(c.f, on), on,
-          round(time.time() - t0, 1), "s", flush=True)  # fmt: skip
-    return c, p, on
-
-
-def zero_block(m):
-    """(rows, columns) of a block of zeros that keeps the rank of the boolean matrix m from full."""
-    r, k = linear_sum_assignment(-m.astype(int))
-    mate = {int(j): int(i) for i, j in zip(r, k, strict=True) if m[i, j]}
-    free = set(range(m.shape[0])) - set(mate.values())
-    rows, cols, todo = set(free), set(), list(free)
-    while todo:
-        i = todo.pop()
-        for j in np.flatnonzero(m[i]):
-            if int(j) not in cols:
-                cols.add(int(j))
-                rows.add(mate[int(j)])
-                todo.append(mate[int(j)])
-    return sorted(rows), sorted(set(range(m.shape[1])) - cols)
-
-
-def halls(path, parts="d even,up", seconds=500, single=0, need_up=3, big=300.0, relax=0, seed=0):
-    """Exact at all orders. Program over A (binary), y and the coefficients of the cones. It starts
-    with the determinants; when a matrix is singular in the set found, some entry of its block of
-    zeros has to be possible: one binary for each charge, with its own cone. 'impossible' if the
-    program has no solution. Matrices that must be regular: `parts`; up: rank need_up."""
-    c, t0 = content(path), time.time()
-    s, h, big = AnyOrder(c, seeds=1, clash=bool(int(single))), c.top[0], float(big)
-    p = Cone(c, True, big_v=big)
-    if not int(single):
-        for a, b in c.clash:
-            p.rows = [r for r in p.rows if r[0] != {p.on[a]: 1, p.on[b]: 1}]
-    for j in c.even["L"]:
-        p.forbid([h, j])
-    row, gate = c.even["H"].index(h), {}
-
-    def cone(charge, g=None):
-        x = p.new(len(c.s), 0, np.inf, 0)
-        for v, i in zip(x, c.s, strict=True):
-            p.add({v: 1, p.on[i]: -big}, -np.inf, 0)
-        for k in range(len(charge)):
-            r = {v: a for v, a in zip(x, s.q[:, k], strict=True) if a}
-            if g is None:
-                p.add(r, -charge[k], -charge[k])
-            elif r or charge[k]:
-                p.add(r | {g: charge[k]}, 0, 0)
-
-    def var(k):
-        if k not in gate:
-            gate[k] = p.new(1, 0, 1, 1)[0]
-            z = np.array(s.key[k]) / UNIT
-            p.add({p.y[i]: a for i, a in enumerate(z) if a} | {gate[k]: p.big}, -np.inf, p.big)
-            cone(z, gate[k])
-        return gate[k]
-
-    parts, size = parts.split(","), {}
-    for t in parts:
-        g = s.g[t][:, :, row] if t == "up" else np.delete(s.g[t], row, 0) if t == "mu" else s.g[t]
-        size[t] = g
-        if g.shape[0] == g.shape[1] and (t != "up" or int(need_up) == 3):
-            cone(sum(np.array(s.key[g[i, i]]) for i in range(len(g))) / UNIT)
-    step = 0
-    while (left := float(seconds) - time.time() + t0) > 1:
-        step += 1
-        on = p.solve(left, 1.0, 0)
-        if on is None:
-            word = "impossible" if p.status == 2 else "open"
-            print("halls", parts, "up", need_up, "single", single, "|", word, "steps", step, "charges",
-                  len(gate), round(time.time() - t0), "s", flush=True)  # fmt: skip
-            return word, None
-        a = np.isin(c.s, on)
-        y = np.array(p.x)[list(p.y)]
-        got = s.present(a | (s.q @ y > -1e-7) if not int(single) else a)
-        bad = 0
-        for t, g in size.items():
-            m = got[g]
-            want = int(need_up) if t == "up" else min(g.shape)
-            m = m if m.shape[0] <= m.shape[1] else m.T
-            g = g if g.shape[0] <= g.shape[1] else g.T
-            if rank(m) >= want:
-                continue
-            bad += 1
-            i, j = zero_block(m)
-            # rank >= want needs want - rank entries at least in the block; one is asked for
-            keys = {int(k) for k in g[np.ix_(i, j)].ravel()}
-            p.add({var(k): 1 for k in keys}, 1, np.inf)
-        print("   step", step, "singular", bad, "charges", len(gate), "|A|", len(on),
-              round(time.time() - t0), "s", flush=True)  # fmt: skip
-        if not bad:
-            print("halls", parts, "up", need_up, "single", single, "| possible", on, flush=True)
-            return "possible", on
-    return "open", None
-
-
-class Tree:
-    """Exact search over y. All conditions only get easier with more fields, so A = {i : y . q_i >= 0}
-    without loss. A term X is possible if -X is in cone(A), so y . X <= 0; if it is impossible, some y2
-    >= 0 on A has y2 . X > 0, and y + small y2 has the same A and y . X > 0 for all such X at once. So
-    fields q_i and terms -X are items with a sign: in (y . item >= 0) or out (< 0). Every y of a node
-    has its items inside U = {item : some y of the node has it in}; if the matrices are singular with
-    the terms of U that are in cone(fields of U), the node is empty. Items without which they are
-    singular are in. `free`: charges that must be in cone(A) (D = 0, determinants)."""
-
-    def __init__(self, s, names, need_up, free=(), extra=None):
-        self.s, self.names, self.need_up, self.n = s, names, need_up, len(s.c.s)
-        q = s.c.q / UNIT
-        used = {int(k) for m in {"mu", *names, *(["eHH"] if "lepton" in names else [])}
-                for k in s.g[m].ravel() if any(s.key[k])}  # fmt: skip
-        self.keys = np.array(sorted(used))
-        self.item = np.vstack([s.q, -np.array([s.key[k] for k in self.keys]) / UNIT])
-        self.free = np.array(free, float).reshape(-1, s.q.shape[1])
-        self.low = np.array([q[i] + q[j] for i in s.block[0] for j in s.block[1]])
-        self.m = m = len(self.item)
-        self.good, self.bad = np.zeros((0, m), bool), np.zeros((0, 2 * m), bool)
-        self.nodes = self.lps = 0
-        self.extra = extra
-
-    def some(self, a, out):
-        """Is there y >= 0 on a and free, > 0 on H_u + L_j, < 0 on out?"""
-        g = self.good.astype(np.float32)
-        if len(g) and (((1 - g) @ a.astype(np.float32) + g @ out.astype(np.float32)) < 0.5).any():
-            return True
-        if len(self.bad) and ((self.bad @ (~np.r_[a, out]).astype(np.float32)) < 0.5).any():
-            return False
-        self.lps += 1
-        n, q = int(a.sum()), np.vstack([self.item[a], self.free])
-        low = np.vstack([self.low, -self.item[out]])
-        k, m = len(q), len(low)
-        r = linprog(np.zeros(q.shape[1]), A_ub=-np.vstack([q, low]),
-                    b_ub=np.r_[np.zeros(k), -np.ones(m)], bounds=(None, None),
-                    method="highs")  # fmt: skip
-        if r.status == 0:
-            self.good = np.vstack([self.good, self.item @ r.x > -1e-7])
-            return True
-        r = linprog(np.r_[np.ones(k), np.zeros(m)],
-                    A_eq=np.vstack([np.vstack([q, low]).T, np.r_[np.zeros(k), np.ones(m)]]),
-                    b_eq=np.r_[np.zeros(q.shape[1]), 1], method="highs")  # fmt: skip
-        assert r.status == 0, r.status
-        z = np.zeros(2 * self.m, bool)
-        z[np.flatnonzero(a)[r.x[:n] > 1e-9]] = True
-        z[self.m + np.flatnonzero(out)[r.x[k + len(self.low) :] > 1e-9]] = True
-        self.bad = np.vstack([self.bad, z])
-        return False
-
-    def plus(self, a, i):
-        b = a.copy()
-        b[i] = True
-        return b
-
-    def singular(self, got):
-        x = self.s.lack(None, got)
-        if x["Higgs pairs"] or any(x[k] for k in self.names if k != "up"):
-            return True
-        return "up" in self.names and x["up"] > 3 - self.need_up
-
-    def settle(self, inn, out):
-        """(in, out) with everything the node forces, or None if nothing below can work."""
-        n, s = self.n, self.s
-        if not self.some(inn, out):
-            return None
-        while True:
-            size = inn.sum(), out.sum()
-            for i in np.flatnonzero(~out & ~inn):
-                if not self.some(self.plus(inn, i), out):
-                    out = self.plus(out, i)
-                elif not self.some(inn, self.plus(out, i)):
-                    inn = self.plus(inn, i)
-            u = ~out
-            if not s.reach(u[:n]):
-                return None
-            know = s.known(u[:n])
-            for i in np.flatnonzero(u[n:]):  # terms that some y allows but that cone(U) does not
-                k = self.keys[i]
-                if know[k] == 0 or (know[k] < 0 and not s.one(k, u[:n])):
-                    out = self.plus(out, n + i)
-            if (inn & out).any():
-                return None
-            got = np.array([not any(k) for k in s.key])
-            got[self.keys] = ~out[n:]
-            if self.singular(got):
-                return None
-            for i in np.flatnonzero(~out[n:] & ~inn[n:]):
-                got[self.keys[i]] = False
-                if self.singular(got):
-                    inn = self.plus(inn, n + i)
-                got[self.keys[i]] = True
-            u = ~out
-            need = self.keys[inn[n:]]
-            for i in np.flatnonzero(u[:n] & ~inn[:n]):  # without this field a needed term is impossible
-                b = u[:n].copy()
-                b[i] = False
-                if not s.reach(b) or (s.known(b)[need] == 0).any():
-                    inn = self.plus(inn, i)
-            if size == (inn.sum(), out.sum()):
-                return inn, out
-            if not self.some(inn, out):
-                return None
-
-    def pick(self, inn, out):
-        """Branch on the item in most known conflicts that are nearly complete."""
-        b = self.bad & ~np.r_[inn, out]
-        w = 4.0 ** -b.sum(1) @ b if len(b) else np.zeros(2 * self.m)
-        a, b = w[: self.m], w[self.m :]
-        return int(np.argmax(np.where(~inn & ~out, 1e-12 + a * b + 1e-3 * (a + b), 0)))
-
-    def run(self, seconds, every=200):
-        zero = np.zeros(self.m, bool)
-        todo, t0, last, done = [(zero, zero, 1.0)], time.time(), time.time(), 0.0
-        while todo:
-            if time.time() - t0 > seconds:
-                return "open", len(todo), round(done, 5)
-            inn, out, part = todo.pop()
-            self.nodes += 1
-            if time.time() - last > 60:
-                last = time.time()
-                print("   nodes", self.nodes, "waiting", len(todo), "LPs", self.lps, "conflicts",
-                      len(self.bad), "done", round(done, 5), round(time.time() - t0), "s",
-                      flush=True)  # fmt: skip
-            r = self.settle(inn, out)
-            if r is None:
-                done += part
-                continue
-            inn, out = r
-            if (inn | out).all():
-                return "possible", [self.s.c.s[i] for i in np.flatnonzero(inn[: self.n])]
-            i = self.pick(inn, out)
-            todo.append((inn, self.plus(out, i), part / 2))
-            todo.append((self.plus(inn, i), out, part / 2))
-        return "impossible", self.nodes
-
-
-def solve_exact(cols, rhs):
-    """Rational solution of sum v_k cols[k] = rhs for independent integer columns, or None."""
-    m = [[Fraction(int(v[r])) for v in cols] + [Fraction(int(rhs[r]))] for r in range(len(rhs))]
-    piv, r = [], 0
-    for k in range(len(cols)):
-        p = next((i for i in range(r, len(m)) if m[i][k]), None)
-        if p is None:
-            return None
-        m[r], m[p] = m[p], m[r]
-        m[r] = [v / m[r][k] for v in m[r]]
-        for i in range(len(m)):
-            if i != r and m[i][k]:
-                z = m[i][k]
-                m[i] = [u - z * v for u, v in zip(m[i], m[r], strict=True)]
-        piv.append(k)
-        r += 1
-    if any(row[-1] for row in m[r:]):
-        return None
-    return [m[i][-1] for i in range(len(cols))]
-
-
-def integer_vector(q, a, x, zero=()):
-    """Integers y with y . q >= 0 on the rows a of q, y . x > 0, from the tight rows of an LP vertex."""
-    f = q[a].astype(float)
-    r = linprog(-x.astype(float), A_ub=-f, b_ub=np.zeros(len(f)), bounds=(-1, 1), method="highs-ds")
-    for den in itertools.chain(range(1, 2000), (5040, 27720, 720720)):
-        y = np.round(r.x * den).astype(np.int64)
-        if (q[a] @ y >= 0).all() and x @ y > 0:
-            return y
-    for den in (60, 1000, 20000):
-        fr = [Fraction(float(v)).limit_denominator(den) for v in r.x]
-        n = np.lcm.reduce([v.denominator for v in fr]).item()
-        y = np.array([int(v * n) for v in fr], dtype=object)
-        if min(q[a].astype(object) @ y) >= 0 and x.astype(object) @ y > 0:
-            return y
-    return None
-
-
-def certify(t):
-    """Exact check of every fact the tree used: sets of signs that no y has, terms that are impossible
-    in a closed set, sets without D = 0. Returns the numbers of facts and of failures."""
-    s, c = t.s, t.s.c
-    q = c.q[c.s]
-    item = np.vstack([q, -np.array([s.key[k] for k in t.keys])])
-    low = np.array([c.q[i] + c.q[j] for i in s.block[0] for j in s.block[1]])
-    wrong = Counter()
-    for z in t.bad:
-        z, o = z[: t.m], z[t.m :]
-        up = np.vstack([low, -item[o]])
-        cols = np.vstack([item[z], np.rint(t.free * UNIT).astype(np.int64), up])
-        n = len(cols) - len(up)
-        r = linprog(np.r_[np.ones(n), np.zeros(len(up))],
-                    A_eq=np.vstack([cols.T / UNIT, np.r_[np.zeros(n), np.ones(len(up))]]),
-                    b_eq=np.r_[np.zeros(q.shape[1]), 1], method="highs-ds")  # fmt: skip
-        k = np.flatnonzero(r.x > 1e-9) if r.status == 0 else []
-        one = [[*cols[i].tolist(), int(i >= n)] for i in k]
-        v = solve_exact(one, [0] * q.shape[1] + [1]) if len(k) else None
-        wrong["signs"] += v is None or min(v) < 0
-    for k, m in enumerate(s.no):
-        x = np.array(s.key[k], dtype=np.int64)
-        for z in m:
-            wrong["terms"] += integer_vector(q, z, x) is None
-    for z in s.flat_out:
-        wrong["D-flat"] += integer_vector(q, z, 6 * c.f.t) is None
-    n = {"signs": len(t.bad), "terms": sum(map(len, s.no)), "D-flat": len(s.flat_out)}
-    print("exact check, facts", n, "failures", dict(wrong), flush=True)
-    return n, dict(wrong)
-
-
-NAMES = ("d even", "d odd", "L odd", "e", "down", "lepton", "up")
-
-
-def tree(path, want="all", seconds=500, need_up=3):
-    """`want`: names of the matrices that must be complete, or all; the extra Higgs pairs always."""
-    c, t0 = content(path), time.time()
-    s = AnyOrder(c, seeds=2, clash=False)
-    names = NAMES if want == "all" else [x for x in want.split(",") if x]
-    q, ev, od = c.q / UNIT, c.even, c.odds
-    free = [-6 * c.f.t / UNIT]
-    for k, x in (("d even", ev["d"] + ev["dc"]), ("L odd", od["H"] + od["L"])):
-        if k in names and q[x].sum(0).any() and s.g[k].shape[0] == s.g[k].shape[1]:
-            free.append(-q[x].sum(0))
-    t = Tree(s, names, int(need_up), free)
-    r = t.run(float(seconds))
-    print("tree", *names, "| up", need_up, "|", *r, "| nodes", t.nodes, "LPs", t.lps,
-          round(time.time() - t0), "s", flush=True)  # fmt: skip
-    if r[0] == "impossible":
-        certify(t)
-    return r, t
 
 
 def counts(path):
@@ -1517,44 +1000,72 @@ def counts(path):
     print("top H_u", [(h, c.name[h], c.odd[h]) for h in c.top], "clash", len(c.clash))
 
 
-def one(path, limit=100):
-    c, t0 = content(path), time.time()
-    h = c.top[0]
-    st = [c.of["S"] + c.of["Sc"]], [c.of["T"] * 2]
-    for lab, parts, extra in (
-        ("Higgs pairs only", (), ()),
-        ("d", ("d",), ()),
-        ("(a) d, L, e", ("d", "e"), ()),
-        ("(a) and sextet, triplet", ("d", "e"), st[0] + st[1]),
-        ("(b) alone", ("up", "down", "lepton"), ()),
-        ("(a) up", ("d", "e", "up"), ()),
-        ("(a) down", ("d", "e", "down"), ()),
-        ("(a) lepton", ("d", "e", "lepton"), ()),
-        ("(a) up, down", ("d", "e", "up", "down"), ()),
-        ("(a) up, lepton", ("d", "e", "up", "lepton"), ()),
-        ("(a) down, lepton", ("d", "e", "down", "lepton"), ()),
-        ("(a) (b)", PARTS, ()),
-        ("(a) (b) and sextet, triplet", PARTS, st[0] + st[1]),
-    ):
-        p = program(c, h, parts, extra=extra)
-        on = p.solve(limit)
-        print(lab, "| status", p.status, "| A", on and len(on), on and fl.unbroken(c.f, on),
-              on, round(time.time() - t0), "s", flush=True)  # fmt: skip
+SETS = {
+    "all by 5 vevs, mu first at 8": [
+        15, 24, 31, 53, 66, 86, 88, 98, 106, 108, 110, 135, 147, 153, 159, 179, 193, 212, 213, 214,
+        216, 220, 223, 226, 227, 242, 252, 253, 254, 255,
+    ],
+    "all by 6 vevs, mu first at 8": [
+        13, 15, 17, 25, 26, 49, 57, 74, 86, 88, 98, 106, 109, 112, 117, 119, 135, 147, 177, 178, 179,
+        212, 214, 219, 223, 225, 226, 233, 237, 239, 242, 253, 254,
+    ],
+    "protected, up of rank 1, all the rest": [
+        13, 14, 15, 17, 25, 26, 53, 66, 74, 88, 98, 106, 108, 109, 110, 119, 131, 147, 152, 159, 178,
+        179, 193, 212, 214, 220, 223, 224, 226, 227, 229, 230, 233, 239, 242, 243, 252, 253, 254,
+    ],
+}  # fmt: skip
+
+
+def report(path, out, kmax=8):
+    """Orders, ranks, F products and, for a protected set, the depth rule of mu-nogo."""
+    c, res = content(path), {}
+    old = json.loads((DATA / "a2cubed_flat_sets.json").read_text(encoding="utf8"))["sets"]
+    s, all_sets = AnyOrder(c, seeds=1), dict(SETS)
+    all_sets["parity_light_higgs_31"] = old["parity_light_higgs_31"]["index"]
+    for name, on in all_sets.items():
+        a, r = np.isin(c.s, on), study(c, on, int(kmax))[0]
+        m, single = Inside(c, on, 7), 0
+        for x in c.s:
+            n = [len(m.mono.allowed((x,), k)) for k in range(2, 6)]
+            single += sum(n) == 1
+        y = vector(c, on, c.top[0], c.even["L"])
+        res[name] = {
+            "vevs (index)": on,
+            "vevs (id.component)": [c.name.get(i, str(i)) for i in on],
+            "D = 0 with all vevs on": s.flat(a),
+            "y that protects": None if y is None else [int(v) for v in y],
+            "F equations with a single product of <= 5 vevs": single,
+            "W products of vevs only, by order": {
+                k: len(m.mono.allowed((), k)) for k in range(3, 8)
+            },
+            "ranks by order": {str(k): v for k, v in r.items()},
+        }
+        if y is not None:
+            res[name]["depth rule"] = depth(c, on, np.array(y, dtype=np.int64))
+        print(name, json.dumps(res[name])[-700:], flush=True)
+    Path(out).write_text(json.dumps(res, indent=1, default=int) + "\n", encoding="utf8")
+
+
+def depth(c, on, y):
+    """m = delta_e + p_L + p_e + p_3 - delta_d - p_d - p_Q - 6 p_S (sextet coefficient -6), with the L_j of least charge as light H_d. All in units of the integer charges times y."""
+    q, o, h = c.q @ y, c.of, c.top[0]
+    j = min(c.even["L"], key=lambda i: q[i])
+    t = {k: int(q[v].sum()) for k, v in o.items()}
+    down = -(t["Q"] + t["d"] + t["dc"] + 3 * q[j])  # delta_d + p_d (+ p_Q: no extra Q here)
+    lep = -(t["L"] - q[j] + t["H"] - q[h] + t["e"] + t["ec"] + 3 * q[j])  # delta_e + p_L + p_e
+    p3, p6, m = -2 * t["T"], -(t["S"] + t["Sc"]), int(q[h] + q[j])
+    return {"m": m, "lepton side": int(lep), "down side": int(down), "p_3": p3, "p_S": p6,
+            "right hand side": int(lep + p3 - down - 6 * p6)}  # fmt: skip
 
 
 if __name__ == "__main__":
     {
         "counts": counts,
-        "one": one,
         "stored": stored,
         "explicit": explicit,
         "finite": finite,
         "always": always,
         "late": late,
         "mixed": mixed,
-        "anneal": anneal,
-        "clauses": clauses,
-        "halls": halls,
-        "tree": tree,
-        "determinants": determinants,
+        "report": report,
     }[sys.argv[1]](*sys.argv[2:])

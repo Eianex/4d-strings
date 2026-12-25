@@ -75,8 +75,9 @@ def table(path, fields, out, report, *files):
         elif kind != "random":
             value[k] = tw.GST ** (deg - 3) * mu / np.prod([factorial(c) for c in Counter(q).values()])
     d["value"] = value
-    for k in ("ten", "ent", "pos", "size", "value"):
-        d[k] = d[k][keep]
+    for k in ("ten", "ent", "pos", "size", "value", "new rows"):
+        if k in d:
+            d[k] = d[k][keep]
     d["exact-higher"] = "degree 5 and 6 values of exact_higher_b565.py"
     with open(out, "wb") as h:
         pickle.dump(d, h)
@@ -137,6 +138,8 @@ def carry(old, new, points, tag, out, high):
     d, m, p = bd.setup(new, high)
     x = np.asarray(m.x).tolist()
     c0 = bd.projected(m, lambda t: was.get(t, 0))
+    fresh = [t for t in map(tuple, x) if t not in was]                  # monomials that the old table did not have: their random values are those of the new draw
+    was = {**{tuple(t): z for t, z in zip(x, m.c, strict=True)}, **was}
     target = {t: m.ex[t] if t in m.ex else was.get(t, 0) for t in map(tuple, x)}
     c1, stat = constrained(m, m.ex, was)
     print("hidden invariants and computed entries, by degree:", json.dumps({k: v for k, v in stat.items() if 4 < k < 7}), flush=True)
@@ -145,7 +148,7 @@ def carry(old, new, points, tag, out, high):
     five = [i for i in new_rows if sum(x[i]) == 5]
     moved5 = max((abs(c1[i] - target[tuple(x[i])]) for i in five), default=0.0)
     change = max((abs(c1[i] - c0[i]) for i in new_rows), default=0.0)
-    print("draw", high, "monomials", len(x), "by degree", np.bincount(np.asarray(m.x).sum(1))[3:].tolist(), "| computed coefficients of degree 5 and 6:", len(new_rows), "| difference between the invariant fit and the computed values: degree 5", float(moved5), "all", float(moved),
+    print("draw", high, "monomials", len(x), "new", len(fresh), "by degree", np.bincount([sum(t) for t in fresh], minlength=11)[3:].tolist(), "|", "all", "by degree", np.bincount(np.asarray(m.x).sum(1))[3:].tolist(), "| computed coefficients of degree 5 and 6:", len(new_rows), "| difference between the invariant fit and the computed values: degree 5", float(moved5), "all", float(moved),
           "| largest change from the random value", float(change), flush=True)
     log = lambda s: print(s, flush=True)  # noqa: E731
     th.STORE.clear()

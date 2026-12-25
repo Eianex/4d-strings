@@ -1,7 +1,7 @@
 # ruff: noqa: E501
 r"""Degree-5 and degree-6 coefficients of the class-18 table of B565D9970A05 (task exact-higher, section 3).
 
-list   TABLE.pkl FIELDS.pkl OUT.json            every monomial of total degree 5 and 6 of the table (W and the tensors) with its field numbers and number of twist fields
+list   TABLE.pkl FIELDS.pkl OUT.json [VALUES.json ...]   every monomial (not in VALUES.json) of total degree 5 and 6 of the table (W and the tensors) with its field numbers and number of twist fields
 five   FIELDS.pkl LIST.json OUT.json [SECONDS]  degree 5: no twist fields, closed form in two orderings (exact); two twist fields, Monte Carlo, two seeds and two assignments
 six    FIELDS.pkl LIST.json OUT.json SECONDS [SAMPLES] [W | all | two]   degree 6 (zero or two twist fields), Monte Carlo, two seeds and, when there are two, two assignments of pictures
 mu = d^k W / (g_st^(k-2) alpha'^((k-3)/2)); the coefficient of the table is GST^(k-3) mu / (factorials of repeated fields), GST = 1.12 as for the quartics.
@@ -17,7 +17,7 @@ import mpmath as mp
 import numpy as np
 
 
-def listing(table, fields, out):
+def listing(table, fields, out, *known):
     import pickle
 
     import b565_descent_zeros as bz
@@ -26,8 +26,9 @@ def listing(table, fields, out):
         d = pickle.load(h)
     amp, at, osc = bz.amplitude(fields)
     seen, stat = {}, Counter()
+    done = {tuple(r["fields"]) for f in known for r in (lambda z: z.get("rows") or z["monomials"])(json.load(open(f)))}      # monomials already listed or computed: left out
     for _, name, deg, q in bz.rows(d):
-        if deg not in (5, 6):
+        if deg not in (5, 6) or q in done:
             continue
         kind = "W" if name == "W" else "tensors"
         if q not in seen:

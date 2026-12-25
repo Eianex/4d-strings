@@ -67,7 +67,7 @@ def blocks(m):
 
 
 def count(m, on, kmax, lab=None):
-    n, x, rows = m.n, np.asarray(m.x), []
+    x, rows = np.asarray(m.x), []
     deg, out = x.sum(1), x[:, ~on].sum(1)
     bl = blocks(m)
     key = {}
@@ -96,7 +96,7 @@ def count(m, on, kmax, lab=None):
             if len(set(blk[a & (x[:, i] > 0)].tolist())) == 1:
                 one += 1
         offs = np.flatnonzero(~on)
-        for j, i in enumerate(offs):
+        for j in range(len(offs)):
             if eq_off[j] and len(set(blk[b][which == j].tolist())) == 1:
                 one += 1
         r0 = rank(xa)

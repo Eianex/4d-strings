@@ -5,11 +5,13 @@ differences along the flat directions that are not gauge, solving F = D = 0 agai
 
 `scan`     starts around the stored point (widths 0.1 to 0.6 in log v, fields that are off put on in half of them), plain least squares on (F, D) of degree K, Newton on the
            relative equations, certificate in 113-bit numbers (V < 1e-50, relative residuals < 1e-9), numbers at consistent order.
+`supports` many random supports of that kind (mode bare or strict), ranked by the masses at a D-flat point before F is solved; the best are solved and certified.
 `descend`  from a certified zero; every accepted step is a zero in double precision, the end point is certified. Forces in the cost: with the octet and W3 masses chosen.
 `count`    DRAWS draws of the coefficients that are not exact at one certified zero: which of the thirteen items pass, how many together, the chosen pair masses that the
            forces need (chosen_review_forces: any mass, and at most ten times the computed one), the triplets to raise for dimension 6 (chosen_review_proton), all ratios.
 `rank`     generic rank of the up matrix on the light Q by number of vevs (b565_degree9_three.up_rank), and of the masses of the even triplets.
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE scan TABLE.pkl OUT.jsonl SEED STARTS [K] | python FILE descend TABLE.pkl POINTS.jsonl TAG SECONDS OUT.jsonl
+`greedy`   supports on which no F equation has a single term up to degree K (fields switched off at random, small vevs first), then the same solver and certificate.
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE scan TABLE.pkl OUT.jsonl SEED STARTS [K] | python FILE greedy TABLE.pkl OUT.jsonl SEED TRIES [SOURCE.jsonl] [K] [SECONDS] [bare] | python FILE supports TABLE.pkl OUT.jsonl SEED TRIES [TOP] [K] [bare|strict] | python FILE descend TABLE.pkl POINTS.jsonl TAG SECONDS OUT.jsonl
      ... python FILE count TABLE.pkl POINTS.jsonl TAG OUT.json [DRAWS] | python FILE rank TABLE.pkl POINTS.jsonl TAG
 """
 
@@ -47,8 +49,8 @@ def measure(d, p, v, k=K, seed=100):
     oth = min(float(np.min(r[t])) for t in ("e", "L", "W3") if t in r) * aw.MS
     yu, yd, ye = r["yu"], r["yd"], r["ye"]
     q = {"mu GeV": float(r["mu"] * aw.MS), "top weight": float(r["top weight"]), "forces": float(np.min(r["forces"])), "forces, octet and W3 chosen": float(r["forces, octet and W3 chosen"]),
-         "dim 5": float(10 + r["p5, p6"][0] / 2), "dim 6": float(r["p5, p6"][1]), "least coloured GeV": col, "least colourless GeV": oth, "y_t": float(yu[2]), "charm/top": float(yu[1] / yu[2]), "up/top": float(yu[0] / yu[2]),
-         "bottom/top": float(yd[2] / yu[2]), "strange/bottom": float(yd[1] / max(yd[2], 1e-300)), "down/bottom": float(yd[0] / max(yd[2], 1e-300)), "tau/bottom": float(ye[2] / max(yd[2], 1e-300)),
+         "dim 5": float(10 + r["p5, p6"][0] / 2), "dim 6": float(r["p5, p6"][1]), "least coloured GeV": col, "least colourless GeV": oth, "y_t": float(yu[2]), "charm/top": float(yu[1] / max(yu[2], 1e-300)), "up/top": float(yu[0] / max(yu[2], 1e-300)),
+         "bottom/top": float(yd[2] / max(yu[2], 1e-300)), "strange/bottom": float(yd[1] / max(yd[2], 1e-300)), "down/bottom": float(yd[0] / max(yd[2], 1e-300)), "tau/bottom": float(ye[2] / max(yd[2], 1e-300)),
          "mu/tau": float(ye[1] / max(ye[2], 1e-300)), "e/tau": float(ye[0] / max(ye[2], 1e-300)), "nu eV": [float(x) for x in r["neutrinos, eV"]], "Dirac eV": float(r["Dirac, eV"]), "N without mass": int(r["N without mass"]),
          "lightest N GeV": float(r["lightest N"] * aw.MS), "QQQL and uude, direct": r["QQQL and uude, direct"], "vev": float(np.abs(v).max()),
          "massless": sum(int((np.asarray(r[t]) < 1e-12).sum()) for t in p.kinds), "log pair masses GeV": {t: [round(lg(float(x) * aw.MS), 2) for x in np.sort(np.asarray(r[t]).ravel())] for t in p.kinds}}
@@ -68,8 +70,9 @@ def parts(q):
     """Distance of every failing item to its threshold, in decades (in 1/alpha for the forces)."""
     nu, up, bt, tb = max(q["nu eV"][2], q["Dirac eV"]), lg(q["up/top"]), lg(q["bottom/top"]), lg(q["tau/bottom"])
     return {"mu": 0.3 * max(0, lg(q["mu GeV"]) - 11), "forces": 2 * max(0, q["forces, octet and W3 chosen"] - 0.5), "dim 5": 0.7 * max(0, q["dim 5"] - 11), "dim 6": 0.5 * max(0, q["dim 6"]),
-            "pairs": max(0, lg(2.5e3 / q["least coloured GeV"])) + max(0, lg(1e3 / q["least colourless GeV"])), "top": 8 * max(0, lg(0.4 / q["y_t"])), "up": max(0, -7 - up) + max(0, up + 3), "charm": 2 * max(0, lg(q["charm/top"] / 0.03)),
-            "bottom": max(0, -3 - bt) + 2 * max(0, bt - lg(0.6)), "tau": max(0, abs(tb) - 1), "nu": 0.5 * (max(0, lg(0.03 / max(nu, 1e-300))) + max(0, lg(nu / 0.5))), "vev": 10 * max(0, q["vev"] - 0.5)}
+            "pairs": min(12, max(0, 3.4 - lg(q["least coloured GeV"]))) + min(12, max(0, 3 - lg(q["least colourless GeV"]))) + 12 * q["massless"], "top": 8 * min(6, max(0, lg(0.4) - lg(q["y_t"]))),
+            "up": min(12, max(0, -7 - up) + max(0, up + 3)), "charm": 2 * max(0, lg(q["charm/top"]) - lg(0.03)), "bottom": min(12, max(0, -3 - bt) + 2 * max(0, bt - lg(0.6))), "tau": min(12, max(0, abs(tb) - 1)),
+            "nu": 0.5 * min(12, max(0, lg(0.03) - lg(nu)) + max(0, lg(nu) - lg(0.5))), "vev": 10 * max(0, q["vev"] - 0.5)}
 
 
 SEEDS = tuple(range(100, 112))
@@ -91,6 +94,28 @@ def brief(rows):
     out["pass by item"] = dict(zip(ITEMS, it.mean(0).round(2).tolist(), strict=True))
     out["items passed together (of 10 here; 1 and 2 are structural), by draw"] = it.sum(1).tolist()
     return out
+
+
+def relative(m, y, k, coef):
+    """b565_degree9_solve.relative, with 0 for F when no equation has a term (a support on which every monomial has two fields off)."""
+    x = np.asarray(m.x)
+    keep = x.sum(1) <= k
+    x, c = x[keep], np.asarray(coef)[keep].astype(np.clongdouble)
+    pos = np.array([np.r_[np.repeat(np.arange(m.n), r), np.full(k - r.sum(), m.n)] for r in x], dtype=int).reshape(-1, k)
+    e = np.append(y.astype(np.clongdouble), 1)[pos]
+    f, s = np.zeros(m.n + 1, np.clongdouble), np.zeros(m.n + 1, np.longdouble)
+    for a in range(k):
+        t = c * np.delete(e, a, 1).prod(1)
+        np.add.at(f, pos[:, a], t)
+        np.add.at(s, pos[:, a], np.abs(t))
+    f, s = f[:-1], s[:-1]
+    a2 = np.abs(y.astype(np.clongdouble)) ** 2
+    q = m.Q.astype(np.longdouble)
+    dd = np.abs(a2 @ q - np.asarray(m.xi).astype(np.longdouble)) / (a2 @ np.abs(q) + np.abs(np.asarray(m.xi)))
+    return float(np.max(np.abs(f[s > 0]) / s[s > 0], initial=0)), float(dd.max())
+
+
+so.relative = relative
 
 
 def certify(d, m, p, v, tag, h, extra):
@@ -137,6 +162,172 @@ def scan(path, out, seed, starts, k=K):
                 write(h, {"tag": tag + " | cost", "cost": c[0], "parts": c[1], "brief": brief(c[2])})
                 print("    cost", round(c[0], 2), c[1], json.dumps(brief(c[2])), flush=True)
     print("starts", starts, "zeros in double precision", n, round(time.time() - t0), "s")
+
+
+def singles(x, on):
+    """Equations with one term on the support `on` (exponent rows x): [(field, monomial)]; no choice of coefficients solves them."""
+    out = x[:, ~on].sum(1)
+    res, a, b = [], np.flatnonzero(out == 0), np.flatnonzero(out == 1)
+    cnt = (x[a] > 0).sum(0)
+    for i in np.flatnonzero(on & (cnt == 1)):
+        res.append((int(i), int(a[np.flatnonzero(x[a, i] > 0)[0]])))
+    if len(b):
+        which = np.argmax(x[b] * ~on, 1)
+        one = x[b, which] == 1                                           # the field that is off appears once: the term enters its equation
+        ids, c = np.unique(which[one], return_counts=True)
+        for j in ids[c == 1]:
+            res.append((int(j), int(b[one][np.flatnonzero(which[one] == j)[0]])))
+    return res
+
+
+def prune(x, v, rng, keep=(), bare=False):
+    """Fields switched off, one at a time, until no equation has a single term: for one such equation at random, one of the other factors of its term, small vevs first.
+    `bare`: also until no monomial has all its fields on, so that F = 0 holds on the support whatever the vevs and only the equations of the fields that are off are left.
+    bare = "strict": until every monomial has two fields off; then F = 0 for every field at every D-flat point of the support, to the degree of the table."""
+    on = v != 0
+    for _ in range(len(v)):
+        sg = singles(x, on)
+        if bare and not sg:
+            a = np.flatnonzero(x[:, ~on].sum(1) <= (1 if bare == "strict" else 0))
+            sg = [(-1, int(a[rng.integers(len(a))]))] if len(a) else []
+        if not sg:
+            return on
+        i, t = sg[rng.integers(len(sg))]
+        f = [a for a in np.flatnonzero((x[t] > 0) & on) if a != i and a not in keep]
+        if not f:
+            return None
+        w = 1 / (np.abs(v[f]) + 1e-3) ** 2
+        on[rng.choice(f, p=w / w.sum())] = False
+    return None
+
+
+def settle(m, w, k):
+    """Least squares in log v on the relative equations (b565_degree9_solve.reduce); if that fails, plain least squares on (F of every field, D) in the fields that are on and
+    Newton on the relative equations: (v, misfit, V of the plain least squares or 0)."""
+    x, e, off, _, left = so.reduce(m, w, k, rounds=6)                   # first in log v, where no field can drift to zero: a field is switched off only if an equation asks for it
+    if e < 1e-9 and np.abs(x).max() < 0.6:
+        return x, e, 0.0
+    on = np.flatnonzero(w)
+    cols = np.r_[on, on + m.n]
+
+    def emb(z):
+        full = np.zeros(2 * m.n)
+        full[cols] = z
+        return full
+
+    z = least_squares(lambda z: m.residual(emb(z), k)[0] * 1e3, wk.real(w)[cols], jac=lambda z: m.residual(emb(z), k)[1][:, cols] * 1e3, max_nfev=300, xtol=1e-15, ftol=1e-15, gtol=1e-15).x
+    V = float((m.residual(emb(z), k)[0] ** 2).sum())
+    z = emb(z)
+    y = z[: m.n] + 1j * z[m.n:]
+    if V > 1e-18 or np.abs(y).max() > 0.6:
+        return y, 9.0, V
+    for low in (1e-9, 1e-6, 1e-4):
+        x, e = tz.newton(m, np.where(np.abs(y) > low, y, 0), k)
+        if e < 1e-9:
+            return x, e, V
+    return y, 9.0, V
+
+
+def greedy(path, out, seed, tries, source="", k=K, seconds=1e9, bare=""):
+    """Supports without one-term equations up to degree K, from the stored point and from the zeros of SOURCE (jsonl); D-flat point on each, least squares in log v, certificate."""
+    global K
+    K = int(k)
+    d, m, p = cs.setup(path, int(seed), None, K)
+    pts = [("stored point", cs.stored(d))]
+    if source:
+        pts += [(r["tag"], np.array([complex(*z) for z in r["v"]])) for r in map(json.loads, open(source, encoding="utf8")) if r.get("solved") and r.get("seed", r.get("draw")) == int(seed)]
+    so.lm(m, pts[0][1], K, steps=0)
+    x = np.asarray(m.x)
+    x = x[x.sum(1) <= K]
+    rng, t0, seen, stat = np.random.default_rng(4000 + int(seed)), time.time(), set(), {"no support": 0, "seen": 0, "not D-flat or a U(1) left": 0, "no zero": 0, "zero in double": 0, "certified": 0}
+    with open(out, "a", encoding="utf8") as h:
+        for n in range(int(tries)):
+            if time.time() - t0 > float(seconds):
+                break
+            name, v0 = pts[n % len(pts)]
+            v = v0.copy()
+            if n >= len(pts) and rng.random() < 0.5:                     # some fields that are off put on again before pruning
+                off = np.flatnonzero(v == 0)
+                pick = rng.choice(off, rng.integers(1, min(8, len(off)) + 1), replace=False)
+                v[pick] = 10 ** rng.uniform(-3, -1, len(pick)) * np.exp(2j * np.pi * rng.random(len(pick)))
+            on = prune(x, v, rng, bare=bool(bare) and n % 2 == 0)
+            if on is None:
+                stat["no support"] += 1
+                continue
+            key = on.tobytes()
+            if key in seen:
+                stat["seen"] += 1
+                continue
+            seen.add(key)
+            ids = np.flatnonzero(on)
+            y = aw.bw.flat_point(m.Q[ids], m.xi, np.maximum(np.abs(v[ids]) ** 2, 1e-5) * np.exp(0.3 * rng.normal(size=len(ids))))
+            if y is None or y.max() > 0.3 or np.linalg.matrix_rank(m.Q[ids], 1e-6) < m.Q.shape[1]:
+                stat["not D-flat or a U(1) left"] += 1
+                continue
+            w = np.zeros(m.n, complex)
+            w[ids] = np.sqrt(y) * np.exp(1j * np.angle(v[ids]))
+            z, e, V = settle(m, w, K)
+            tag = f"greedy seed {seed} degree {K} try {n} from {name[:40]}"
+            if not (e < 1e-9 and np.abs(z).max() < 0.6):
+                stat["no zero"] += 1
+                print(tag, f"on {len(ids)} all-on monomials {int((x[:, ~on].sum(1) == 0).sum())} least squares V {V:.1e} largest vev {np.abs(z).max():.2f}: no zero", flush=True)
+                continue
+            stat["zero in double"] += 1
+            rec = certify(d, m, p, z, tag, h, {"draw": int(seed), "from": name, "moved from the stored point": float(np.abs(np.abs(z) - np.abs(pts[0][1])).max()), "fields on at the start of the solver": len(ids)})
+            if rec["solved"]:
+                stat["certified"] += 1
+                c = cost(d, p, np.array([complex(*a) for a in rec["v"]]))
+                write(h, {"tag": tag + " | cost", "cost": c[0], "parts": c[1], "brief": brief(c[2])})
+                print("    cost", round(c[0], 2), c[1], json.dumps(brief(c[2])), flush=True)
+    print(json.dumps(stat), round(time.time() - t0), "s", flush=True)
+
+
+def supports(path, out, seed, tries, top=30, k=K, mode="strict"):
+    """Random supports (prune) judged first by the masses at one D-flat point with the fixed draws (cheap: F is not solved), then the best TOP solved and certified."""
+    global K
+    K = int(k)
+    d, m, p = cs.setup(path, int(seed), None, K)
+    v0 = cs.stored(d)
+    so.lm(m, v0, K, steps=0)
+    x = np.asarray(m.x)
+    x = x[x.sum(1) <= K]
+    rng, t0, pool, stat = np.random.default_rng(5000 + int(seed)), time.time(), {}, {"no support": 0, "not D-flat or a U(1) left": 0, "judged": 0}
+    for n in range(int(tries)):
+        v = v0.copy() if n % 3 == 0 else np.zeros(m.n, complex)
+        new = (v == 0) & (rng.random(m.n) < (0.3 if n % 3 == 0 else 1.0))
+        v[new] = 10 ** rng.uniform(-2.5, -0.7, new.sum()) * np.exp(2j * np.pi * rng.random(new.sum()))
+        on = prune(x, v, rng, bare=mode)
+        if on is None:
+            stat["no support"] += 1
+            continue
+        ids = np.flatnonzero(on)
+        if on.tobytes() in pool or np.linalg.matrix_rank(m.Q[ids], 1e-6) < m.Q.shape[1]:
+            stat["not D-flat or a U(1) left"] += on.tobytes() not in pool
+            continue
+        y = aw.bw.flat_point(m.Q[ids], m.xi, np.maximum(np.abs(v[ids]) ** 2, 1e-4))
+        if y is None or y.max() > 0.3:
+            stat["not D-flat or a U(1) left"] += 1
+            continue
+        w = np.zeros(m.n, complex)
+        w[ids] = np.sqrt(y) * np.exp(2j * np.pi * rng.random(len(ids)))
+        c = cost(d, p, w, SEEDS[:3])
+        pool[on.tobytes()] = (c[0], w, c[1], int(np.median([q["massless"] for q in c[2]])), float(np.median([q["y_t"] for q in c[2]])))
+        stat["judged"] += 1
+    rows = sorted(pool.values(), key=lambda z: z[0])
+    print(json.dumps(stat), "distinct supports", len(rows), "massless pairs (count of supports):", np.bincount([z[3] for z in rows]).tolist(), "with y_t >= 0.4:", sum(z[4] >= 0.4 for z in rows),
+          "with both:", sum(z[4] >= 0.4 and z[3] == 0 for z in rows), "fields on, best 10:", [int((z[1] != 0).sum()) for z in rows[:10]], round(time.time() - t0), "s", flush=True)
+    with open(out, "a", encoding="utf8") as h:
+        for n, (c0, w, pr, low, yt) in enumerate(rows[: int(top)]):
+            z, e, V = settle(m, w, K)
+            tag = f"supports seed {seed} degree {K} {mode} rank {n}"
+            print(tag, f"on {(w != 0).sum()} proxy cost {c0:.1f} massless {low} y_t {yt:.2g} {pr} | least squares V {V:.1e} misfit {e:.1e}", flush=True)
+            if not (e < 1e-9 and np.abs(z).max() < 0.6):
+                continue
+            rec = certify(d, m, p, z, tag, h, {"draw": int(seed), "mode": mode, "moved from the stored point": float(np.abs(np.abs(z) - np.abs(v0)).max()), "fields of the stored support kept": int(((z != 0) & (v0 != 0)).sum())})
+            if rec["solved"]:
+                c = cost(d, p, np.array([complex(*a) for a in rec["v"]]))
+                write(h, {"tag": tag + " | cost", "cost": c[0], "parts": c[1], "brief": brief(c[2])})
+                print("    cost", round(c[0], 2), c[1], json.dumps(brief(c[2])), flush=True)
 
 
 def load(points, tag):
@@ -304,4 +495,4 @@ def rank(path, points, tag, k=K):
 
 
 if __name__ == "__main__":
-    {"scan": scan, "descend": descend, "count": count, "rank": rank}[sys.argv[1]](*sys.argv[2:])
+    {"scan": scan, "greedy": greedy, "supports": supports, "descend": descend, "count": count, "rank": rank}[sys.argv[1]](*sys.argv[2:])

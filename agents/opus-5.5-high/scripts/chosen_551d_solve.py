@@ -42,6 +42,8 @@ def setup(path, seed, high=None, k=10):
         r = plain(v, full)
         if not len(r["vector"]):
             r["vector"] = np.array([np.nan])
+        for t in ("yu", "yd", "ye"):                                     # a Yukawa that is exactly zero: b565_walk.med divides by it
+            r[t] = np.maximum(r[t], 1e-300)
         return r
 
     p.numbers = numbers
@@ -54,7 +56,7 @@ def stored(d):
     v = np.zeros(d["n"], complex)
     for k, (a, b) in zip(r["on"], r["v"], strict=True):
         v[at[tuple(k)]] = a + 1j * b
-    return v
+    return np.where(np.abs(v) > 1e-9, v, 0)                              # ten of the 52 stored fields are at 1e-22: they are off
 
 
 def zero(m, v, k, rng=None, log=None):

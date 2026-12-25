@@ -134,7 +134,7 @@ La regla I de `a2cubed_51_check_rules.py` (líneas 112 a 117) dice: «si a lo la
 | marcados por la regla I que están en un invariante verdadero, grado 6 a 10 | 6, 6, 24, 468, 1740 | 6, 6, 24, 468, 1740 | sí |
 | monomios en el soporte de un invariante, con los ceros de b565-descent | 21, 62, 10, 152, 166, 2370, 5935, 18 409 | los mismos (grado 6: 122 tras quitar además 30 ceros de esta tarea) | sí |
 | ejemplo de grado 6: (2,0)(61,0) × [(6,a)(82,b)] × [(40,0)(40,3), (40,1)(40,2)] | un invariante, coeficientes ±1/√6 | los seis están; **su coeficiente calculado: \|μ\| = 11,171 ± 0,068 en los seis (Λ³ = 11,168), signos +, +, −, −, +, +** | sí, y ahora con valor |
-| términos de masa y Yukawa nuevos | 4524 | 4226 puestos (los tensores con patas de carga oculta conservan la regla I: 8375 términos marcados quedan fuera) | **no comparable**: criterio distinto, véase límites |
+| términos de masa y Yukawa nuevos | 4524 | 4226 puestos (los tensores con patas de carga oculta conservan la regla I: 8375 términos marcados quedan fuera) | **no**: 298 de diferencia sin resolver, véase límites |
 
 * Tabla completa: 165 717 términos (179 720 sin la regla I; 23 283 marcados, de los que entran 2244 de W y 4226 de tensores; 1735 ceros de b565-descent aplicados por monomio).
 * Los términos marcados de W que no están en ningún invariante (4545) se dejan en la tabla: la proyección sobre los invariantes los anula, como hace el potencial.
@@ -261,7 +261,7 @@ Los seis puntos se siguen por homotopía en once pasos sin apagar ningún campo.
 
 **Límites.**
 * Un código y un autor en todo menos las cuentas de la tabla.
-* Tensores con patas de carga oculta: mantienen la regla I (no sé proyectarlos sin el Clebsch de las patas). Faltan ahí términos verdaderos; el segundo código cuenta 4524 nuevos y aquí entran 4226 con otro criterio. **Las masas de la tabla completa son por tanto todavía incompletas en ese sector.**
+* Tensores con patas de carga oculta: mantienen la regla I (no sé proyectarlos sin el Clebsch de las patas). Faltan ahí términos verdaderos. El segundo código también se limita a patas singlete y cuenta 4524 términos nuevos; aquí entran 4226. La diferencia de 298 no la he resuelto (topes de grado de los tensores y ceros aplicados distintos; sin comprobar). **Las masas de la tabla completa son por tanto todavía incompletas en ese sector.**
 * Estados de giro con oscilador, cuatro T a cinco o seis campos, seis T: sin método.
 * 24 de las 63 maestras de seis campos no convergen en el reparto elegido: 12 monomios de W y 246 de tensores sin valor.
 * Tres sorteos de W y seis de masas: indicaciones, no medidas. Sin búsqueda: «el mejor punto ya no es bueno» no dice que no haya otro mejor en la W completa.

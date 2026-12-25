@@ -87,6 +87,12 @@ class Content:
         lab = lambda k: np.array([d["mult"][i][k] for i, _ in self.comp], dtype=np.int64)  # noqa: E731
         self.g, self.r, self.pr = lab("g"), lab("rB"), lab("PR")
         self.odd = [d["mult"][i]["odd"][h] for i, h in self.comp]
+        # the odd labels depend on the component of a Standard Model multiplet: {weight: labels} for every weight q - (roots of colour and weak) that the engine lists
+        steps = [i * sm[0] + j * sm[1] + k * sm[2] for i in range(3) for j in range(3) for k in range(3)]
+        self.legs = []
+        for j, (i, _) in enumerate(self.comp):
+            every = d["mult"][i].get("odd of every weight")
+            self.legs.append(None if every is None or self.type[j] == "1" else {w: every[w] for z in steps if (w := tuple((q[j] - z).tolist())) in every})
         self.v = [j for j in range(len(self.comp)) if self.type[j] == "1" and self.phase[j] == 0]
         self.of = {c: k for k, c in enumerate(self.v)}
         self.mult = np.array([self.comp[j][0] for j in self.v])
@@ -127,12 +133,26 @@ class Content:
     def sign(self, f, m):
         if any(self.g[i, 0] % 2 for i in f):
             return True
+        ch = [i for i in f if self.legs[i] is not None]
+        if not ch:
+            return self.cancel([self.odd[i] for i in f], m)
+        # charged fields: every choice of components whose charges add up to zero with the rest (the highest weights alone are wrong when the involution moves the roots
+        # of colour or weak isospin: found in 0D0A9B9832EE and 0EF54B38C4FD, not in E62FC0CF2572)
+        rest = [i for i in f if self.legs[i] is None]
+        goal = -self.q[rest].sum(0) if rest else np.zeros(22, np.int64)
+        for ws in itertools.product(*(self.legs[i] for i in ch)):
+            if (np.sum(ws, 0) == goal).all() and self.cancel([*(self.odd[i] for i in rest), *(self.legs[i][w] for i, w in zip(ch, ws, strict=True))], m):
+                return True
+        return False
+
+    def cancel(self, odd, m):
+        """ODD: for each field the list of its possible odd labels."""
         # (x1 - x2) / 2 of m roots: with n1 - n2 = t, t runs over -m..m; n1, n2 >= 0, n1 + n2 <= m
         half = self.d["UR"] // 2
         pos = {(0,) * 28}
-        for i in f:
+        for opts in odd:
             new = set()
-            for o in self.odd[i]:
+            for o in opts:
                 for p in pos:
                     new.add(tuple(a + b for a, b in zip(p, o, strict=True)))
                     new.add(tuple(a - b for a, b in zip(p, o, strict=True)))

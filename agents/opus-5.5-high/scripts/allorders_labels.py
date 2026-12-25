@@ -103,7 +103,7 @@ def main(key, out):
                           "field": (co @ np.array(chi, dtype=np.int64) % p).tolist(), "roots": (rc @ np.array(chi, dtype=np.int64) % p).tolist()})  # fmt: skip
     lat = f.lat
     mult = [{"g": x["g"], "rB": x["rB"], "PR": x["PR"], "types": x["types"], "high": x["high"], "hid": x["hid"], "sm": x["sm"], "dim": x["dim"],
-             "odd": [sorted(set(x["odd"][tuple(int(v) for v in q)])) for q in x["high"]]} for x in f.mult]  # fmt: skip
+             "odd": [sorted(set(x["odd"][tuple(int(v) for v in q)])) for q in x["high"]], "odd of every weight": {k: sorted(set(v)) for k, v in x["odd"].items()}} for x in f.mult]  # fmt: skip
     fac = [{"simple": z.s, "level": z.level, "irreps": {x["hid"][k]: z.irrep(x["hid"][k]) for x in f.mult}} for k, z in enumerate(f.factors)]
     with open(out, "wb") as h:
         pickle.dump({"key": key, "mult": mult, "trace": np.array(f.t, dtype=float), "gram": lat.gram, "proj": lat.proj, "U": rf.en.U, "UR": rf.UR, "roots": f.roots, "sm": f.sm, "y": f.y, "flip": f.flip,

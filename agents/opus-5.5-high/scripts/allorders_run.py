@@ -5,7 +5,8 @@ Steps, one process at a time, each under its own memory stop (e62f_set_rules.gua
   labels   allorders_labels.py: spectrum, characters, classes                      halfturn  e62f_set_halfturn.py: lattice test of W -> -W and its maps
   amp      e62f_set_halfphase.py export / rule: exact phases of the half turn      check     the cubic terms of the own rules against the exact cubic coefficients of the engine
   per class (most invariant fields first): term lists to total degree 10 (masses and mu to 8 vevs, Yukawas to 7; e62f_set_rules.build), then the tree.
-A class is not run if the Cartan part of D = 0 has no solution, if it has more than 62 invariant fields (64-bit masks) or if no cubic top has the light phases.
+Characters are grouped by symmetry, number of invariant fields, light phases and number of fields of each type at each phase; one character of each group is computed. The cubic top with the light phases is looked for in every character, and is part of the group.
+A group is not run if the Cartan part of D = 0 has no solution, if it has more than 62 invariant fields (64-bit masks) or if no cubic top has the light phases.
 Run, in agents/opus-5.5-high: python scripts/FILE KEY DIR SECONDS OUT.jsonl
 """
 
@@ -14,6 +15,7 @@ import pickle
 import subprocess
 import sys
 import time
+from collections import Counter
 from pathlib import Path
 
 import numpy as np
@@ -53,6 +55,19 @@ def cubic(labels, terms, char, rule):
             "engine not zero that the own rules forbid": sum(v > 1e-9 and k not in own for k, v in eng.items())}  # fmt: skip
 
 
+def top(labels, char):
+    """(number of cubic couplings Q u H_u with the light phases, number of different H_u in them)."""
+    import itertools
+
+    from e62f_set_rules import Content
+
+    c = Content(labels, char)
+    ph = c.char["phases"]
+    s = lambda t, k: [j for j, x in enumerate(c.type) if x == t and c.phase[j] == ph[k]]  # noqa: E731
+    f = [f for f in itertools.product(s("Q", "Q"), s("u", "u"), s("H", "Hu")) if len(c.terms(f, 0))]
+    return len(f), len({x[2] for x in f})
+
+
 def main(key, folder, seconds, out):
     t0, d, seconds = time.time(), Path(folder), float(seconds)
     lab, log, half, amp, rule = d / f"{key}.pkl", d / f"{key}.log", d / f"{key}.halfturn.pkl", d / f"{key}.amp.pkl", d / f"{key}.rule.json"
@@ -70,7 +85,18 @@ def main(key, folder, seconds, out):
         return write()
     with open(lab, "rb") as h:
         data = pickle.load(h)
-    cl = data["classes"]
+    # groups: characters with the same symmetry, number of invariant fields, light phases and number of fields of each type at each phase; one character of each is computed
+    ty = [tuple(t) for m in data["mult"] for t in m["types"]]
+    groups = {}
+    for i, c in enumerate(data["chars"]):
+        tops = top(str(lab), i) if data["classes"][c["class"]]["flat"] and c["invariant"] <= 62 else None
+        sig = c["symmetry"], c["invariant"], json.dumps(c["phases"]), tuple(sorted(Counter((t, p) for t, p in zip(ty, c["field"], strict=True) if any(t)).items())), tops
+        g = groups.setdefault(sig, {"symmetry": c["symmetry"], "order": c["order"], "invariant": c["invariant"], "phases": c["phases"], "first": i, "characters": 0, "flat": 0, "cubic tops, their H_u": tops})
+        g["characters"] += 1
+        g["flat"] += data["classes"][c["class"]]["flat"]
+        if data["classes"][c["class"]]["flat"] and not data["classes"][data["chars"][g["first"]]["class"]]["flat"]:
+            g["first"] = i
+    cl = list(groups.values())
     res["characters"], res["symmetries"] = len(data["chars"]), sorted({z["symmetry"] for z in cl})
     if not cl:
         res["verdict"] = "not applicable: no exact proton symmetry"
@@ -86,8 +112,8 @@ def main(key, folder, seconds, out):
     res["W -> -W"] = {"maps of the lattice test": n_half, "lifted with exact phases": lifted}
     extra = [amp, rule] if lifted else []
     order = sorted(range(len(cl)), key=lambda i: -cl[i]["invariant"])
-    todo = [i for i in order if cl[i]["flat"] and cl[i]["invariant"] <= 62]
-    res["classes"] = [{"class": i, **cl[i], "result": "not run: D = 0 (Cartan) impossible" if not cl[i]["flat"] else "not run: more than 62 invariant fields" if cl[i]["invariant"] > 62 else None} for i in order]
+    todo = [i for i in order if cl[i]["flat"] and cl[i]["invariant"] <= 62 and cl[i]["cubic tops, their H_u"][0]]
+    res["classes"] = [{"class": i, **cl[i], "result": "not run: D = 0 (Cartan) impossible" if not cl[i]["flat"] else "not run: more than 62 invariant fields" if cl[i]["invariant"] > 62 else None if cl[i]["cubic tops, their H_u"][0] else "closed: no cubic top with the light phases"} for i in order]
     by = {z["class"]: z for z in res["classes"]}
     for n, i in enumerate(todo):
         left = seconds - (time.time() - t0)

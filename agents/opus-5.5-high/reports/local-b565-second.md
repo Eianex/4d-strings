@@ -300,3 +300,64 @@ the smallest reproducing example and is not settled here.
 
 **Limits known beforehand.** One author for this second code. The spectrum comes from the same exported field
 list as theirs. Coefficients of degree 5 or more are random in both codes. Memory limit 200 MB, one process.
+
+---
+
+# Second round (addendum): the degree-10 vacuum on the complete W
+
+IDs proposed: R7709, R7756 to R7765. Asked by the coordinator after the first code accepted the defect of rule I
+(`rule-i-audit`, in the model branch since 04e16d1d) and carried the degree-10 vacuum to the complete W
+(`exact-higher` @ d3839f0c, R7620-R7629). A check, not a search.
+
+## Criteria of the second round, fixed before computing
+
+**A fact found while reading, before any computation.** `exact-higher` stores its three degree-10 vacua
+(`data/exact_higher_carried_complete.jsonl`) as vevs in double precision (17 digits) and does not store the
+coefficients of the complete W of any draw (no certificate; only the old one of the incomplete W, draw 2000).
+So "V at their point with their complete W, in multiprecision" cannot be recomputed by any second code. What is
+done instead, declared here: their three stored points are used as starting points and carried by Newton steps
+(least squares, no cost function, no walk along the flat set) to zeros of complete W's built by me, then
+certified in multiprecision. This is the same operation as their `carry`. It answers "does the degree-10 vacuum
+exist on a complete W built by an independent code", not "is their stored number right".
+
+**What my code may use.** As in the first round, plus: the stored exact cubic and quartic numbers and the stored
+gauge generators on all 256 states (`data/b565_top_rule_quartic.json`, data of the first code; the generators
+are checked by me as a representation), and the scripts `s551d_second.py` / `s551d_checks.py` of the local task
+551d-second, which are descendants of my own first-round code (they import nothing of the first code). The
+string thresholds Delta/k = -4.93337448, -5.09642232, -5.50411946 (colour, weak, hypercharge) are taken as given.
+The first code is run only afterwards, as an oracle for the comparison of item 1.
+
+1. *Tables.* (a) W: for each of my 33 612 monomials that pass G, S, H, P, N, my verdict "inside an invariant of
+   the whole hidden group" against `ru.Content.allowed` with RULE_I = exact. Agreement: zero monomials of
+   difference. (b) Invariants: dimension per degree of the invariant space on my monomials against the space
+   spanned on theirs; agreement: equal supports and my dimensions 11, 8, 3, 25, 44, 167, 315, 885 reproduced with
+   the generators on full multiplets. (c) The nine mass and Yukawa tensors (97 888 terms): my shortcut on the
+   17 586 terms with a hidden-charged leg is replaced by the projection on the whole hidden group on full
+   multiplets; verdict term by term against theirs; agreement: zero terms of difference; their counts 3384 +
+   2788 flagged-inside and 961 unflagged-outside reproduced exactly. (d) The eight further tensors (triplet
+   couplings, QQQL, uude, N N, L H_u N): my lists to total degree 10 and the same term-by-term comparison.
+   Every difference is reported with the smallest example.
+2. *Vacuum.* Three complete W's of mine: (X) the coefficients of the old certificate (draw 2000) plus the 116
+   missing invariants with moduli 0.5 to 1.5; (Y) every invariant of degree 5 or more drawn afresh, moduli 0.5 to
+   1.5; (Z) the same with moduli log-uniform in 1/3 to 3. Degrees 3 and 4 exact in all. Starts: their stored B of
+   draws 2000, 2001, 2002. "True zero": V < 1e-50 with relative F and relative D below 1e-9 in at least 50
+   digits, 66 fields on, no field switched off on the way. If Newton does not converge from a start, that is
+   reported as "not carried", not as "no vacuum".
+3. *Masses and Yukawas* at each certified zero, total degree <= 10, exact numbers at degree 3 and 4, both laws of
+   the unknown coefficients (A: 0.5 to 1.5; B: 1/3 to 3), at least 12 draws each. Agreement with `exact-higher`
+   (B, complete W): massless pairs the same checks pass/fail in the majority of draws; medians within one decade;
+   y_t over the cubic coupling within 15 % of 1 (their 0.79 is one cubic coupling in their normalisation); mu
+   within one decade of 4e3 to 9e3 GeV.
+4. *Checks 2 to 13* with the thresholds of `b565-descent` section 2, unchanged, per law: "reproduced" if the same
+   pass/fail as their table in the majority of my draws and the number within one decade (forces: within 0.5;
+   proton: within 2 decades of rate; neutrino: within one decade); else "not reproduced"; "not computed" if I do
+   not compute it. Forces are given twice: without string thresholds (their number is of that kind) and with the
+   content's own thresholds; the second has no number of theirs to compare with. Proton by dimension 4 (parity),
+   5 and 6. Neutrinos: Majorana or Dirac, and the scale.
+5. *Count and (M).* "N chosen against M reproduced" with the list; largest vev and the sums of moduli of dW by
+   order at my zeros.
+
+**Limits known beforehand.** My zeros are not their zeros (other coefficients); the moduli are not fixed, so a
+carried point is one point of a 20-dimensional set and numbers that move along the flat set are not comparable
+beyond order of magnitude. Mass coefficients are random per monomial inside the support, not per invariant, in
+both codes. Their 106 computed coefficients of degree 5 and 6 are not used (random stand-ins). One author.

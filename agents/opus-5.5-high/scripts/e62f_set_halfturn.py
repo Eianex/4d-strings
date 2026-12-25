@@ -7,7 +7,6 @@ FULL gauge group, to themselves in some order; otherwise it only relates coeffic
 Run, in agents/opus-5.5-high: python scripts/FILE LABELS.pkl TERMS.pkl CHAR...
 """
 
-import json
 import pickle
 import sys
 from collections import Counter
@@ -99,12 +98,16 @@ def best_weyl(f, roots, gram, q):
 
 
 def main(labels, terms, *chars):
+    """TERMS: path with CHAR in it, of the term lists of the characters CHARS (only for the count of terms); the maps go to TERMS with tCHAR replaced by halfturn.
+    Without CHARS, TERMS is the output file itself."""
     global LIFT  # noqa: PLW0603
+    from allorders_labels import model
+
     guard()
-    d = next(m for m in json.load(open("data/wide2.json", encoding="utf8"))["models"] if m["key"] == "E62FC0CF2572")
+    c = Content(labels, int(chars[0]) if chars else 0)
+    d = model(c.d["key"])
     case = pt.Case(pt.load_cases()[str(d["case"])])
     LIFT = Lifts(case.lat)
-    c = Content(labels, int(chars[0]))
     k = pt.U // 432
     h, s = np.array(d["432 h"]) * k, np.array(d["432 s"]) * k
     roots = np.array([r for r in c.d["roots"]], float) / c.d["U"]
@@ -137,8 +140,9 @@ def main(labels, terms, *chars):
             size[x] = len(seen)
         return size[x]
 
-    dim = {"Q": 6, "Qb": 6, "u": 3, "ub": 3, "d": 3, "db": 3, "L": 2, "H": 2, "e": 1, "eb": 1, "1": 1}
-    many = lambda cl: {k: round(v, 6) for k, v in sum((Counter({(x, int(g)): dim[t] / orbit(x)}) for x, g, t in zip(cl, c.g[:, 0], c.type, strict=True)), Counter()).items()}  # noqa: E731
+    col = {(0, 0): 1, (1, 0): 3, (0, 1): 3, (2, 0): 6, (0, 2): 6, (1, 1): 8}
+    dim = [col[tuple(t[:2])] * (t[2] + 1) for m in c.d["mult"] for t in m["types"]]
+    many = lambda cl: {k: round(v, 6) for k, v in sum((Counter({(x, int(g)): n / orbit(x)}) for x, g, n in zip(cl, c.g[:, 0], dim, strict=True)), Counter()).items()}  # noqa: E731
     allc = many(cls)
     maps = []
     for kind, p, sg, a, e in case.symmetries(d["432 h"], d["432 s"]):
@@ -175,7 +179,7 @@ def main(labels, terms, *chars):
                     ids = [cc.v[i] for i in t]
                     n["to itself" if Counter(new[i] for i in ids) == Counter(cls[i] for i in ids) else "to another term"] += 1
             print("   character", ch, "terms of W to degree 8:", dict(n), f"{memory():.0f} MB", flush=True)
-    with open(terms.replace("tCHAR", "halfturn"), "wb") as fo:
+    with open(terms.replace("tCHAR", "halfturn") if chars else terms, "wb") as fo:
         pickle.dump(maps, fo)
 
 

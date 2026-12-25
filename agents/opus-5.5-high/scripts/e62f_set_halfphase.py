@@ -21,12 +21,12 @@ import numpy as np
 DATA = Path(__file__).resolve().parent.parent / "data"
 
 
-def export(out):
+def export(out, key="E62FC0CF2572"):
     import a2cubed_check_models as cm
     import a2cubed_rules as ru
+    from allorders_labels import model
 
-    m = next(x for x in json.loads((DATA / "wide2.json").read_text(encoding="utf8"))["models"] if x["key"] == "E62FC0CF2572")
-    m["case"] = str(m["case"])
+    m = model(key)
     cases = {k: v | {"432 chi": v.get("432 chi", [0] * 22)} for k, v in json.loads((DATA / "a2cubed_wide.json").read_text(encoding="utf8"))["cases"].items()}
     with tempfile.TemporaryDirectory() as d:
         p = Path(d) / "defs.json"
@@ -119,7 +119,10 @@ def rule(path, half, labels, out):
         lab.setdefault((tuple(f[0]), tuple(int(x) for x in f[1]), tuple(-int(x) for x in f[5])), []).append(i)
     res = []
     for m in pickle.load(open(half, "rb")):
-        i = 1 if m["kind"] == "1+-+" else 0
+        if m["kind"][0] != "1" or m["kind"].count("-") != 1:  # only the half turn of one right plane is lifted here
+            print(m["kind"], "not lifted: not a half turn of one plane", flush=True)
+            continue
+        i = m["kind"].index("-") - 1
         F = np.eye(DIM)
         F[:22, :22] = m["f"]
         F[22 + 2 * i : 24 + 2 * i, 22 + 2 * i : 24 + 2 * i] = [[0, 1], [1, 0]]

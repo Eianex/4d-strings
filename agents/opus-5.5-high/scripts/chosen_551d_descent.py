@@ -12,7 +12,8 @@ differences along the flat directions that are not gauge, solving F = D = 0 agai
 `rank`     generic rank of the up matrix on the light Q by number of vevs (b565_degree9_three.up_rank), and of the masses of the even triplets.
 `greedy`   supports on which no F equation has a single term up to degree K (fields switched off at random, small vevs first), then the same solver and certificate.
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE scan TABLE.pkl OUT.jsonl SEED STARTS [K] | python FILE greedy TABLE.pkl OUT.jsonl SEED TRIES [SOURCE.jsonl] [K] [SECONDS] [bare] | python FILE supports TABLE.pkl OUT.jsonl SEED TRIES [TOP] [K] [bare|strict] | python FILE descend TABLE.pkl POINTS.jsonl TAG SECONDS OUT.jsonl
-     ... python FILE count TABLE.pkl POINTS.jsonl TAG OUT.json [DRAWS] | python FILE rank TABLE.pkl POINTS.jsonl TAG
+     ... python FILE count TABLE.pkl POINTS.jsonl TAG OUT.json [DRAWS] [K] [DRAWS FOR THE CHOSEN MASSES] | python FILE rank TABLE.pkl POINTS.jsonl TAG
+     ... python FILE store TABLE.pkl POINTS.jsonl OUT.json.gz SEED HIGH(- for none) K TAG [TAG ...] | python FILE store_old OUT.json.gz        certificates for b565_degree9_check.py check
 """
 
 import json
@@ -331,8 +332,11 @@ def supports(path, out, seed, tries, top=30, k=K, mode="strict"):
 
 
 def load(points, tag):
+    """The last certified zero whose tag contains TAG; its draw is (seed, high): r["draw"] is the seed where there is no "seed"."""
     rows = [r for r in map(json.loads, open(points, encoding="utf8")) if r.get("solved") and tag in r["tag"]]
-    return rows[-1], np.array([complex(*z) for z in rows[-1]["v"]])
+    r = rows[-1]
+    r["seed"], r["high"] = r.get("seed", r.get("draw")), r.get("high")
+    return r, np.array([complex(*z) for z in r["v"]])
 
 
 def moduli(m, v):
@@ -355,7 +359,7 @@ def descend(path, points, tag, seconds, out, k=K, nseeds=12):
     global K
     K = int(k)
     r, v = load(points, tag)
-    d, m, p = cs.setup(path, r["draw"], None, K)
+    d, m, p = cs.setup(path, r["seed"], r["high"], K)
     so.lm(m, v, K, steps=0)
     seeds = SEEDS[: int(nseeds)]
     rng, t1 = np.random.default_rng(31), time.time()
@@ -414,7 +418,7 @@ def descend(path, points, tag, seconds, out, k=K, nseeds=12):
         np.save(out + ".last.npy", x)
     why = "four tries in a row without an accepted step" if fail >= 4 else "time"
     with open(out, "a", encoding="utf8") as h:
-        rec = certify(d, m, p, x, r["tag"].split(" | ")[0] + " | joint descent", h, {"draw": r["draw"], "from": r["tag"], "steps": n, "accepted": acc, "stopped by": why, "history (seconds, cost)": hist[:: max(1, len(hist) // 60)],
+        rec = certify(d, m, p, x, r["tag"].split(" | ")[0] + " | joint descent", h, {"seed": r["seed"], "high": r["high"], "from": r["tag"], "steps": n, "accepted": acc, "stopped by": why, "history (seconds, cost)": hist[:: max(1, len(hist) // 60)],
                                                                                  "moved from the start": float(np.abs(np.abs(x) - np.abs(v)).max())})
         if rec["solved"]:
             c = cost(d, p, np.array([complex(*a) for a in rec["v"]]))
@@ -422,11 +426,11 @@ def descend(path, points, tag, seconds, out, k=K, nseeds=12):
             print("    stopped by", why, "| cost", round(c[0], 2), c[1], json.dumps(brief(c[2])), flush=True)
 
 
-def count(path, points, tag, out, draws=100, k=K):
+def count(path, points, tag, out, draws=100, k=K, nch=4):
     global K
     K = int(k)
     r, v = load(points, tag)
-    d, m, p = cs.setup(path, r["draw"], None, K)
+    d, m, p = cs.setup(path, r["seed"], r["high"], K)
     a, b = m.broken(v)
     rows, raw, seen, old = [], [], [], bk.proton
 
@@ -451,9 +455,19 @@ def count(path, points, tag, out, draws=100, k=K):
                                                                                   "least coloured GeV", "least colourless GeV", "Dirac eV", "N without mass", "lightest N GeV")}
     res["quantiles 5, 25, 50, 75, 95 %"] |= {"nu3 eV (seesaw)": qs(lambda q: q["nu eV"][2]), "nu2 eV": qs(lambda q: q["nu eV"][1]), "nu1 eV": qs(lambda q: q["nu eV"][0]), "QQQL direct": qs(lambda q: q["QQQL and uude, direct"][0]), "uude direct": qs(lambda q: q["QQQL and uude, direct"][1])}
     res["log10 pair masses GeV, first draw"] = rows[0]["log pair masses GeV"]
-    # chosen pair masses for the forces and triplets to raise for dimension 6, twelve draws
+    # can mu be cancelled by changing one entry of the Higgs block by a factor between 1/3 and 3 (b565_walk.Phys.higgs with tuned)?
+    p.tuned, tun = True, []
+    for s in range(100, 120):
+        p.c = th.STORE["c", s, K].copy()
+        with np.errstate(all="ignore"):
+            rr = p.numbers(v, True)
+        tun.append((rr["tuned entry times"], float(rr["mu"] * aw.MS), float(rr["yu"][2]), float(rr["top weight"])))
+    p.tuned = False
+    res["mu tuned, 20 draws"] = {"draws where one entry cancels it": sum(t[0] is not None for t in tun), "of them with a factor between 1/3 and 3": sum(t[0] is not None and 1 / 3 <= t[0] <= 3 for t in tun),
+                                 "median factor": float(np.median([t[0] for t in tun if t[0] is not None])) if any(t[0] is not None for t in tun) else None, "median y_t after": float(np.median([t[2] for t in tun]))}
+    # chosen pair masses for the forces and triplets to raise for dimension 6, the first NCH draws
     xs, ch = range(0, len(p.f.x), 2), []
-    for q, (rr, z) in list(zip(rows, raw, strict=True))[:12]:
+    for q, (rr, z) in list(zip(rows, raw, strict=True))[: int(nch)]:
         need = min(max(q["dim 5"], 9.0), 12.0)
         row = {"log m_S needed by dimension 5": round(q["dim 5"], 2), "forces as computed": round(q["forces"], 2)}
         st = np.array(z["S"], float)
@@ -467,12 +481,15 @@ def count(path, points, tag, out, draws=100, k=K):
         row["log10 rate over limit (dim 5, dim 6) with the j lightest triplets at 2e16 GeV"] = six
         ok = [j for j, (p5, p6) in enumerate(six) if p6 <= 0 and p5 <= 0]
         row["least j for dimensions 5 and 6 together"] = ok[0] if ok else None
+        rr = rr | {"vector": np.zeros(0)}                               # no vector eats an e here (the nan put in for b565_walk.med must not reach the fit)
         cps = cf.copies(p, rr)
-        for name, cap, least in (("any mass, m_S free", 0, 0), ("any mass, m_S as dimension 5 asks", 0, need), ("at most ten times the computed mass, m_S as dimension 5 asks", 10, need)):
+        for name, cap, least in (("any mass, m_S as dimension 5 asks", 0, need), ("at most ten times the computed mass, m_S as dimension 5 asks", 10, need)):
             ss = [j for j in range(0, len(jt.FMS), 2) if np.log10(jt.FMS[j]) >= least - 0.21]
-            by = {}
-            for s in cf.subsets(cps, 5):
+            by, t2 = {}, time.time()
+            for s in cf.subsets(cps, 4):
                 kk = len(s)
+                if time.time() - t2 > 25 and kk >= 3:                    # sizes 3 and 4 are an upper bound anyway (only the lightest or heaviest copies of each type)
+                    break
                 if by.get(kk, {"miss": 9})["miss"] <= 0.5 or any(by.get(j, {"miss": 9})["miss"] <= 0.5 for j in range(kk)):
                     continue
                 miss, x, ms, lm = cf.fit(p, cf.base(p, rr, cps, s), [cps[i][0] for i in s], xs, ss, [cps[i][1] + np.log(float(cap)) for i in s] if cap else None)
@@ -482,17 +499,122 @@ def count(path, points, tag, out, draws=100, k=K):
             row[name] = {"least K": kbest, "miss by K": {kk: zz["miss"] for kk, zz in sorted(by.items())}, "best": by.get(kbest)}
         ch.append(row)
         print(json.dumps(row), flush=True)
-    res["chosen masses, twelve draws"] = ch
+    res["chosen masses, first draws"] = ch
     with open(out, "w", encoding="utf8") as h:
         h.write(json.dumps(res, indent=1, default=float) + "\n")
-    print(json.dumps({a: b for a, b in res.items() if a != "chosen masses, twelve draws"}, indent=1, default=float))
+    print(json.dumps({a: b for a, b in res.items() if a != "chosen masses, first draws"}, indent=1, default=float))
+
+
+def text(x):
+    return np.format_float_scientific(x, unique=True)
+
+
+def store(path, source, out, seed, high, k, *tags):
+    """Certificate with field names for b565_degree9_check.py check (same format): the zeros of SOURCE whose tag contains one of TAGS, solved again in 113-bit numbers."""
+    import gzip
+    import subprocess
+
+    k, high = int(k), None if high == "-" else int(high)
+    d, m, _ = cs.setup(path, int(seed), high, k)
+    coef = tz.sharp(m)
+    x = np.asarray(m.x)
+    keep = x.sum(1) <= k
+    commit = subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True, text=True, check=False).stdout.strip()
+    cert = {"model": d["key"], "class": "character 39 of a2cubed_filters_all (matter parity), data/chosen_551d_class.json", "chi": d["chi"],
+            "table": {"commit": commit, "command": f"b565_walk.py table data/chosen_551d_class.json 0 T.pkl {d['kw']} {d['km']} {d['kc']} {d['kd']} {d['kn']}; b565_top_rule_walk.exact(T.pkl, X.pkl) with FILE = data/chosen_551d_quartic.json", "degree": k, "seed": int(seed), "high": high,
+                      "draw": "chosen_551d_solve.setup(X.pkl, seed, high, degree): numpy default_rng(seed) for the terms of degree 5 and more (default_rng(high) above degree 6 if high is given), projected on the hidden invariants",
+                      "exact": "all 16 cubic and 13 quartic terms of W from data/chosen_551d_quartic.json (chosen_551d_couplings.py), quartic ones times g_st = 1.12 over the factorials of repeated fields; everything of degree 5 or more is drawn",
+                      "sharp": "coefficients made invariant under the hidden root to 1e-30 (b565_top_rule_true.sharp)"},
+            "fields": [{"name": str(a), "charges": np.asarray(q).astype(int).tolist()} for a, q in zip(d["keys"], d["charges"], strict=True)], "Q": np.asarray(m.Q).tolist(), "xi": np.asarray(m.xi).tolist(),
+            "roots": [[[int(i), int(j), float(o[i, j])] for i, j in zip(*np.nonzero(o), strict=True)] for o in m.op],
+            "W": {"exponents": [[[int(i), int(r[i])] for i in np.flatnonzero(r)] for r in x[keep]], "coefficients": [[text(z.real), text(z.imag)] for z in coef[keep]]}, "points": {}}
+    for r in map(json.loads, open(source, encoding="utf8")):
+        if not r.get("solved") or r["degree"] != k or not any(t in r["tag"] for t in tags) or r.get("high") != high:
+            continue
+        v = np.array([complex(*z) for z in r["v"]])
+        y, big_v, _, _ = tz.fine(m, v, k, 30, 1e-15, coef)
+        cert["points"][r["tag"]] = {"v": [[text(z.real), text(z.imag)] for z in y], "V at storing": big_v, "source": source.split("/")[-1]}
+        print(r["tag"], f"V {big_v:.1e} on {(y != 0).sum()}", flush=True)
+    with gzip.GzipFile(out, "wb", mtime=0) as h:
+        h.write(json.dumps(cert, separators=(",", ":")).encode())
+    print("written", out, "points", len(cert["points"]), "monomials", int(keep.sum()), flush=True)
+
+
+def store_old(out):
+    """The point of R7326 as it was found: W of a2cubed_filters_walk.Model (EVERY coefficient random, the cubic and quartic ones too, modulus 0.5 to 1.5; one component per
+    hidden multiplet on), Newton in double precision as in tuned_higgs_551d.py and then in 113-bit numbers. Same certificate format; it has no hidden-root terms."""
+    import gzip
+
+    import a2cubed_filters_all as al
+    import a2cubed_filters_protect as pr
+    import a2cubed_filters_walk as wa
+
+    r0 = json.loads(cs.STORED.read_text())[cs.NAME]
+    c = pr.Vac(r0["key"]).c
+    chi, hh, el = next(z for z in al.characters(c, 2) if z[0].tolist() == r0["chi"] and al.TYPE.get((2, *z[1:])) == r0["symmetry"])
+    m = wa.Model(r0["key"], 2, chi, hh, el, 6, r0["KM"], r0["seed"], 1e16)
+    keys = [tuple(m.even[i][0]) for i in range(m.N)]
+    m.on = [keys.index(tuple(a)) for a in r0["on"]]
+    m.n = len(m.on)
+    m.table(m.v.ru, {m.v.ru.neutral[a]: n for n, (a, _) in enumerate(m.even)}, r0["KM"])
+    y = np.array(r0["v"]).T.ravel()
+    for i in range(400):
+        r, j = m.eq(y)
+        if (r**2).sum() < 1e-32:
+            break
+        dd = np.linalg.pinv(j, rcond=1e-8 if i < 200 else 1e-6) @ r
+        y = y - dd * min(1, 0.1 / np.abs(dd).max())
+    on = np.array(m.on)
+    v = (y[: m.n] + 1j * y[m.n:]).astype(np.clongdouble)
+    v[np.abs(v) < 1e-9] = 0                                              # the ten stored fields at 1e-22
+    a, b = m.a.astype(np.longdouble), m.b.astype(np.longdouble)
+
+    def res(v):
+        full = np.zeros(m.N + 1, np.clongdouble)
+        full[on] = v
+        f = np.zeros(m.N, np.clongdouble)
+        for deg, t in m.t.items():
+            w = m.w[deg].astype(np.clongdouble)
+            for i in range(deg):
+                np.add.at(f, t[:, i], w * np.delete(full[t], i, 1).prod(1))
+        dt = (a[:, on] @ np.abs(v) ** 2 - b) / np.sqrt(np.longdouble(2))
+        return np.concatenate([f.real, f.imag, dt])
+
+    live = np.flatnonzero(v != 0)
+    cols = np.r_[live, live + m.n]
+    for _ in range(12):
+        r = res(v)
+        V = float((r**2).sum())
+        if V < 1e-60:
+            break
+        j = m.eq(np.r_[v.real, v.imag].astype(float))[1][:, cols]
+        u, sv, vt = np.linalg.svd(j, full_matrices=False)
+        g = sv > 1e-13 * sv[0]
+        z = max(np.abs(r).max(), np.longdouble(1e-70))
+        dz = (vt[g].T @ ((u[:, g].T @ (r / z).astype(float)) / sv[g])).astype(np.longdouble) * z
+        v[live] -= dz[: len(live)] + 1j * dz[len(live):]
+    full = np.zeros(m.N, np.clongdouble)
+    full[on] = v
+    ex, co = [], []
+    for deg, t in m.t.items():
+        for row, w in zip(t.tolist(), m.w[deg], strict=True):
+            ex.append([[int(i), int(row.count(i))] for i in sorted(set(row))])
+            co.append([text(w.real), text(w.imag)])
+    cert = {"model": r0["key"], "class": "character 39 (matter parity), the walk of a2cubed-filters-91", "chi": r0["chi"],
+            "table": {"commit": "a2cubed_filters_walk.Model(key, 2, chi, h, el, 6, 5, seed 1, 1e16)", "degree": 6, "seed": r0["seed"], "high": None,
+                      "draw": "every coefficient of W random, modulus 0.5 to 1.5 and a free phase, the cubic and quartic ones too: this is NOT the W with the exact coefficients", "exact": "nothing", "sharp": "not applied"},
+            "fields": [{"name": str(k), "charges": []} for k in keys], "Q": m.a.T.tolist(), "xi": m.b.tolist(), "roots": [],
+            "W": {"exponents": ex, "coefficients": co}, "points": {"R7326, " + cs.NAME: {"v": [[text(z.real), text(z.imag)] for z in full], "V at storing": V, "source": "a2cubed_filters_walks2.json"}}}
+    with gzip.GzipFile(out, "wb", mtime=0) as h:
+        h.write(json.dumps(cert, separators=(",", ":")).encode())
+    print("written", out, "V", V, "fields on", int((full != 0).sum()), "monomials", len(ex), flush=True)
 
 
 def rank(path, points, tag, k=K):
     r, v = load(points, tag)
-    d, m, p = cs.setup(path, r["draw"], None, int(k))
+    d, m, p = cs.setup(path, r["seed"], r["high"], int(k))
     print(json.dumps(th.up_rank(d, p, v, int(k), 7), indent=1, default=float))
 
 
 if __name__ == "__main__":
-    {"scan": scan, "greedy": greedy, "supports": supports, "descend": descend, "count": count, "rank": rank}[sys.argv[1]](*sys.argv[2:])
+    {"scan": scan, "greedy": greedy, "supports": supports, "descend": descend, "count": count, "rank": rank, "store": store, "store_old": store_old}[sys.argv[1]](*sys.argv[2:])

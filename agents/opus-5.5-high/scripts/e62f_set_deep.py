@@ -61,17 +61,18 @@ def member(rows, c):
     return True
 
 
-def closed(c, half, on, q):
+def closed(c, half, on, q, off=None):
     """True: proof that no product of the fields ON, of any order, is an allowed term of W. False: the necessary congruences can be solved.
 
     T = fields that occur in a neutral product with powers >= 0 (linear programme, floating point). On the lattice of neutral whole-number vectors of T the rules S, G, R, P are
+    With OFF (a field that is not on; the last column of q): the same for terms linear in it, that is for its equation F = 0 at any order.
     congruences; the half turn is one more if it fixes every vector of that lattice. Whole numbers from there on. Inequalities, rule N and hidden tensors are not used."""
-    on = list(on)
+    on = list(on) + ([] if off is None else [off])
     n = len(on)
     r = linprog(np.r_[np.zeros(n), -np.ones(n)], A_ub=np.hstack([-np.eye(n), np.eye(n)]), b_ub=np.zeros(n), A_eq=np.hstack([q, np.zeros_like(q)]), b_eq=np.zeros(len(q)), bounds=[(0, None)] * n + [(0, 1)] * n)
     assert r.status == 0, r.message
     t = [j for j, z in zip(on, r.x[n:], strict=True) if z > 1e-6]
-    if not t:
+    if not t or off is not None and off not in t:
         return True
     ker = kernel([list(map(int, x)) for x in c.p[t].T if x.any()])
     ur, rb, pr, g = int(c.d["UR"]), c.r[t].tolist(), c.pr[t].tolist(), c.g[t].tolist()
@@ -92,6 +93,8 @@ def closed(c, half, on, q):
     for i in (0, 1):
         need([y[2 * i] + y[2 * i + 1] for y in pr], ur, 0)
         need([-ur * x[i] - 6 * (y[2 * i] + y[2 * i + 1]) for x, y in zip(rb, pr, strict=True)], 3 * k, k)
+    if off is not None:
+        need([int(j == off) for j in t], 0, 1)  # exactly once
     at = {c.of[j]: i for i, j in enumerate(t)}
     for *_, w, den, img, ph in half.acts:
         to = [at.get(int(img[c.of[j]]), -1) for j in t]

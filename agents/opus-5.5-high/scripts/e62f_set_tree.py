@@ -7,14 +7,18 @@ Conditions used: letters of WHAT:  M masses  Y Yukawas (any light Higgs pair)  m
 X  (instead of 1) several components of a multiplet may be on. Then a term of W only closes a branch if every other component monomial of the same multiplets has a field off: the
    coefficient of each hidden invariant is free, so by Bertini all invariants vanish at a solution with a common weight. The count G is not used, mu only with single components.
 C  at the leaves: count of the F equations with the coefficients tied by the whole hidden group (e62f_set_full.Full.count)
+O  (instead of F, G, C) F at every order: independent equations (off fields with a term, less the ties of the hidden roots) at most the fields that are on less the 14 broken charges;
+   a leaf also needs all matter conditions with its own light Higgs pair, D = 0, and counts the equations that only start beyond the lists (e62f_set_deep.closed with a field off)
 Z  no term of W with every field on at ANY order (integer programme for the fields already on; closed only with an explicit term)
 Run: python FILE LABELS.pkl TERMS.pkl CHAR DEGREE WHAT SECONDS OUT.jsonl [AMP.pkl RULE.json: half turn, with Z]
 """
 
 import itertools
 import json
+import pickle
 import sys
 import time
+from pathlib import Path
 
 import numpy as np
 from e62f_set_deep import Deep, closed
@@ -39,7 +43,7 @@ class Tree:
             self.mur = np.random.default_rng(5).normal(size=len(self.mu))
         self.full = Full(p, 1.0) if "C" in what else None
         self.nodes, self.sets, self.why = 0, [], {}
-        self.tried = {}
+        self.tried, self.stack, self.part, self.deep, self.before = {}, None, 0.0, 0, 0
         self.bias = np.ones(p.n)  # order of the branches only
         self.seen, self.odd, self.programme, self.orders, self.unknown = {}, 0, 0, {}, []
         self.long, self.safe, self.half = np.zeros(0, np.uint64), np.zeros(0, np.uint64), Half(p.c, *extra) if extra else None
@@ -139,6 +143,11 @@ class Tree:
             a = p.a[:, p.bits(u)]
             if nnls(a, p.b)[1] > 1e-7:
                 return self.close("D")
+        if "O" in self.what:
+            sure = ((p.bm & ~on) == 0) & ((off >> p.bz.astype(np.uint64)) & ONE).astype(bool)
+            zs = set(p.bz[sure].tolist())
+            if len(zs) > int(np.bitwise_count(u)) - p.full and len(zs) - p.ties(p.bits(u), zs) > int(np.bitwise_count(u)) - p.full:
+                return self.close("too many F at every order")
         if "Z" in self.what and on and self.ever(on):
             return self.close("W at some order")
         return on, off
@@ -163,6 +172,10 @@ class Tree:
             self.safe = np.append(self.safe, on)
             self.programme += 1
             return False
+        lost = [f for f, z in self.tried.items() if not isinstance(z, tuple) and all(b[c.of[j]] for j in f)]
+        if lost and self.rng.random() > 0.15:  # known open set without an explicit product: most times nothing more is tried
+            self.odd += 1
+            return None
         for i in self.rng.permutation(np.flatnonzero(b)):  # a smallest set that is still open: its products are few
             b[i] = False
             if not b.any() or closed(c, self.half, [c.v[k] for k in np.flatnonzero(b)], p.a[:, b]):
@@ -178,6 +191,31 @@ class Tree:
         self.odd += 1
         self.seen[int(on)] = z
         return None
+    def lasts(self, on):
+        """Reason why the set ON does not survive at every order, or None."""
+        p, b = self.p, self.p.bits(on)
+        if m := p.matter(on, b):
+            return "leaf " + min(m)
+        r, low = p.flat(b)
+        if r > 1e-7 or low or len(p.support(b)) < b.sum():
+            return "leaf D"
+        if self.ever(on) is not False:
+            return "leaf W undecided"
+        zs = set(self.equations(on))
+        if len(zs) - p.ties(b, zs) > b.sum() - p.full:
+            return "leaf too many F at every order"
+        return None
+
+    def equations(self, on):
+        """Off fields whose F has a term at some order."""
+        p, c, b = self.p, self.p.c, self.p.bits(on)
+        zs = np.unique(p.bz[((p.bm & ~on) == 0) & ~b[p.bz]]).tolist()
+        f = [c.v[i] for i in np.flatnonzero(b)]
+        for i in np.flatnonzero(~b):
+            if i not in zs and not closed(c, self.half, f, np.c_[p.a[:, b], p.a[:, i]], c.v[i]):
+                zs.append(int(i))
+        return zs
+
     def many(self, on, off, u):
         """Equations of fields that are surely off and surely have a term, against the directions that all terms still possible could give."""
         p = self.p
@@ -203,13 +241,17 @@ class Tree:
 
     def run(self):
         """True if the tree is finished without a set, False if a set is found, None if time is over."""
-        p, stack = self.p, [(np.uint64(0), np.uint64(0))]
+        p, stack = self.p, self.stack or [(np.uint64(0), np.uint64(0), 0)]
+        self.stack = stack
         while stack:
             if time.time() > self.end:
                 return None
             self.nodes += 1
-            z = self.node(*stack.pop())
+            *z, deep = stack.pop()
+            self.deep = max(self.deep, deep)
+            z = self.node(*z)
             if z is None:
+                self.part += 2.0**-deep
                 continue
             on, off = z
             free = self.all & ~off & ~on
@@ -222,8 +264,16 @@ class Tree:
                 if todo is None or s < todo[0]:
                     todo = s, name, g
             if todo is None:
+                if "O" in self.what:
+                    if (why := self.lasts(on)) is None:
+                        self.sets.append(on)
+                        return False
+                    if not free:
+                        self.close(why)
+                        self.part += 2.0**-deep
+                        continue
                 r = self.ranks(on)
-                if r is None and "F" not in self.what or not free:
+                if "O" not in self.what and (r is None and "F" not in self.what or not free):
                     if "G" not in self.what:
                         self.sets.append(on)
                         return False
@@ -250,7 +300,7 @@ class Tree:
             g = g[np.bitwise_count(g) == np.bitwise_count(g).min()]
             cnt = [(int(((g >> np.uint64(i)) & ONE).sum()) * self.bias[i], i) for i in range(self.p.n) if free >> np.uint64(i) & ONE]
             b = ONE << np.uint64(max(cnt)[1])
-            stack += [(on, off | b), (on | b, off)]
+            stack += [(on, off | b, deep + 1), (on | b, off, deep + 1)]
         return True
 
 
@@ -258,9 +308,15 @@ def main(labels, terms, char, deg, what, seconds, out, *extra):
     guard()
     p = Problem(labels, terms, int(char), int(deg))
     t = Tree(p, what, float(seconds), extra)
-    t0 = time.time()
+    t0, state = time.time(), Path(out + f".{char}.{deg}.{what}.state")
+    keys = ("stack", "part", "deep", "nodes", "why", "long", "safe", "seen", "tried", "orders", "odd", "programme", "unknown", "before")
+    if state.exists():  # go on with a tree that ran out of time
+        t.__dict__.update(pickle.loads(state.read_bytes()))
     res = {True: "impossible", False: "found", None: "time"}[t.run()]
-    r = {"char": int(char), "deg": int(deg), "what": what, "result": res, "nodes": t.nodes, "terms of any order used": len(t.long), "their orders": dict(sorted(t.orders.items())), "covector or programme proofs": len(t.safe), "of them by congruences": t.programme, "without answer": t.odd, "smallest open sets without a product": [[p.c.name[j] for j in f] for f, z in t.tried.items() if not isinstance(z, tuple)][:30], "undecided leaves": [[p.c.name[p.c.v[i]] for i in np.flatnonzero(p.bits(x))] for x in t.unknown[:20]], "seconds": round(time.time() - t0), "closed by": t.why, "orders": p.t.get("orders"),
+    t.before += round(time.time() - t0)
+    if res == "time":
+        state.write_bytes(pickle.dumps({k: getattr(t, k) for k in keys}))
+    r = {"char": int(char), "deg": int(deg), "what": what, "result": res, "nodes": t.nodes, "deepest": t.deep, "part of the tree closed (weight 2^-depth)": t.part, "seconds with earlier runs": t.before, "terms of any order used": len(t.long), "their orders": dict(sorted(t.orders.items())), "covector or programme proofs": len(t.safe), "of them by congruences": t.programme, "without answer": t.odd, "smallest open sets without a product": [[p.c.name[j] for j in f] for f, z in t.tried.items() if not isinstance(z, tuple)][:30], "undecided leaves": [[p.c.name[p.c.v[i]] for i in np.flatnonzero(p.bits(x))] for x in t.unknown[:20]], "seconds": round(time.time() - t0), "closed by": t.why, "orders": p.t.get("orders"),
          "set": [p.c.name[p.c.v[i]] for i in np.flatnonzero(p.bits(t.sets[0]))] if t.sets else None}  # fmt: skip
     if t.sets:
         r["cost of the set"] = str(p.cost(t.sets[0]))

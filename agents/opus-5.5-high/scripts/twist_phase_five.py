@@ -243,7 +243,7 @@ def continued(five, nr=16, nt=12, n=8, u0=0.2, deg=6, cut_check=True):
             p0s.append(None)
             continue
         v = [abs(J(c, 0.9, 1.0, u)) for u in (0.5 * u0, 0.25 * u0)]
-        p0 = int(np.round(np.log(v[1] / v[0]) / np.log(0.5) / 2)) * 2 + 1 - 2    # odd powers of u; one lower power allowed in the fit
+        p0 = 2 * int(np.round((np.log(v[1] / v[0]) / np.log(0.5) - 1) / 2)) + 1 - 2    # nearest odd power of u, and one lower power allowed in the fit
         p0s.append(p0)
         for lo, hi in ((-np.pi, -np.pi / 3), (-np.pi / 3, 0), (0, np.pi / 3), (np.pi / 3, np.pi)):
             a = (hi + lo) / 2 + (hi - lo) / 2 * th

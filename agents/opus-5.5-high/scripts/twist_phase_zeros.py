@@ -139,3 +139,28 @@ def closes(res):
     """True if the zero comes with no closing piece at all (the picture rule)."""
     return bool(res[0] and res[1][-1] == 0)
 
+
+
+def test(fields, four):
+    """The rule on the quartics with four twist fields against their exact values (JSON of twist_phase_run.py four)."""
+    import json
+    import pickle
+    from collections import Counter
+
+    import higher_couplings_amplitude as h
+    import twist_phase as tp
+
+    amp = h.Amplitude(pickle.load(open(fields, "rb")))
+    lev = Levels(tp.Form(amp))
+    stat = Counter()
+    for q, z in json.load(open(four))["lambda"]:
+        r = lev.zero(tuple(q))
+        kind = "no piece closes" if closes(r) else "level sums" if r[0] else "not zero by the rule"
+        stat[kind, "exact zero" if abs(z) < 1e-5 else "exact non-zero"] += 1
+    print(fields, sorted(stat.items()))
+
+
+if __name__ == "__main__":
+    import sys
+
+    test(*sys.argv[1:])

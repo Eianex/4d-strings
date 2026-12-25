@@ -118,9 +118,14 @@ class Four(FourTwist):
 
     def __init__(self, form, ids, cut=14.0):
         super().__init__(form.amp, ids, cut)
-        self.form = form
+        self.form, self.done = form, {}
 
     def channel(self, order):
+        if order not in self.done:
+            self.done[order] = self.blocks(order)
+        return self.done[order]
+
+    def blocks(self, order):
         al, (a, b, c, d) = self.al, (self.kets[i] for i in order)
         K0 = self.amp.K0
         base = self.amp.section(c[0] + d[0])

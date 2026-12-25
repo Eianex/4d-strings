@@ -1,7 +1,7 @@
 # ruff: noqa: E501
 """Forces at a certified vacuum when pair masses may be chosen by hand: how many are needed.
 
-Usage: chosen_review_forces.py TABLE VACUA NAME OUT [KMAX] [CAP] [LOG10 OF THE LEAST m_S]
+Usage: chosen_review_forces.py TABLE VACUA NAME OUT [KMAX] [CAP] [LOG10 OF THE LEAST m_S] [PRESET]
 
 TABLE is the class table of b565_walk.py (`table`), VACUA a file like data/b565_top_rule_vacua.json and NAME one
 of its keys. The vevs are not touched. For each of twelve draws of the unknown coefficients (seeds 100 to 111,
@@ -13,7 +13,10 @@ A chosen mass lies between m_S (and at least 2.5 TeV) and the scale where the co
 fermion-plus-scalar running counts and the problem is linear: a bounded least-squares fit per subset and grid
 point. With CAP = R > 0 a chosen mass may not exceed R times the one computed at the point (R = 10 stands for
 what unknown coefficients of size 0.5 to 1.5 in a sum of a few terms can do); it may be as low as wanted, which
-means a cancellation between terms. With CAP = 0 any mass is allowed, as in the filter lists. All subsets up to size 2; for sizes 3 to KMAX, per type only the lightest or the heaviest copies. The
+means a cancellation between terms. With CAP = 0 any mass is allowed, as in the filter lists.
+PRESET = TYPE:COUNT:LOG10 MASS puts the COUNT lightest copies of a type at a mass chosen beforehand; they are then
+left out of the search. TYPE = even takes the lightest d pairs that are even under the matter parity, the triplets
+that mediate proton decay (chosen_review_proton.py). All subsets up to size 2; for sizes 3 to KMAX, per type only the lightest or the heaviest copies. The
 result is therefore an upper bound on K for K >= 3 and exact within the grid for K <= 2.
 """
 
@@ -39,7 +42,7 @@ def copies(p, r):
     return out
 
 
-def base(p, r, cs, skip=()):
+def base(p, r, cs, skip=(), more=()):
     """f(x, m_S, 3) with every copy at its computed mass except those in `skip`."""
     f = p.f.f0.copy()
     by = {}
@@ -48,6 +51,8 @@ def base(p, r, cs, skip=()):
             by.setdefault(t, []).append(m)
     for t, m in by.items():
         f = f - p.f.shift(t, np.array(m))
+    for t, m in more:
+        f = f - p.f.shift(t, np.array([m]))
     if len(r["vector"]):
         f = f + 2 * p.f.shift("e", np.log(aw.MS * np.maximum(r["vector"], 1e-15)))
     return f
@@ -99,7 +104,7 @@ def subsets(cs, kmax):
             yield s
 
 
-def main(table, vacua, name, out, kmax=5, cap=0, least=0):
+def main(table, vacua, name, out, kmax=5, cap=0, least=0, preset=""):
     rec = json.loads(open(vacua, encoding="utf8").read())[name]
     d, m, p = tw.setup(table, rec["degree of W"])
     m.draw(np.random.default_rng(rec["seed"]))
@@ -110,13 +115,23 @@ def main(table, vacua, name, out, kmax=5, cap=0, least=0):
         p.draw(np.random.default_rng(seed))
         r = p.numbers(v, True)
         cs = copies(p, r)
+        fixed = []
+        if preset:
+            t, n, lm = preset.split(":")
+            low = sorted((x, i) for i, (q, x) in enumerate(cs) if q == t)[:int(n)]
+            if t == "even":                                              # the triplets that mediate proton decay: the even d pairs
+                t, low = "d", []
+                for x in np.log(aw.MS * np.maximum(np.sort(r["even d"])[:int(n)], 1e-15)):
+                    low.append(min(((abs(y - x), i) for i, (q, y) in enumerate(cs) if q == "d" and i not in {j for _, j in low}))[::1])
+            fixed = [(t, float(lm) * np.log(10))] * len(low)
+            cs = [c for i, c in enumerate(cs) if i not in {i for _, i in low}]
         row = {"draw": seed, "as computed": float(np.min(r["forces"])), "octet and W3 chosen": r["forces, octet and W3 chosen"],
                "log10 masses GeV": {t: sorted(round(x / np.log(10), 2) for q, x in cs if q == t) for t in sorted({q for q, _ in cs})}, "by K": {}}
         for s in subsets(cs, int(kmax)):
             k = len(s)
             if row["by K"].get(k, {"miss": 9})["miss"] <= LIMIT:
                 continue
-            miss, x, ms, lm = fit(p, base(p, r, cs, s), [cs[i][0] for i in s], xs, ss, [cs[i][1] + np.log(float(cap)) for i in s] if float(cap) else None)
+            miss, x, ms, lm = fit(p, base(p, r, cs, s, fixed), [cs[i][0] for i in s], xs, ss, [cs[i][1] + np.log(float(cap)) for i in s] if float(cap) else None)
             if miss < row["by K"].get(k, {"miss": 9e9})["miss"]:
                 row["by K"][k] = {"miss": round(miss, 3), "x": x, "m_S": ms, "chosen": [[cs[i][0], round(float(cs[i][1] / np.log(10)), 2), round(float(z / np.log(10)), 2)] for i, z in zip(s, lm, strict=True)]}
         row["least K"] = min((k for k, z in row["by K"].items() if z["miss"] <= LIMIT), default=None)
@@ -130,7 +145,7 @@ def main(table, vacua, name, out, kmax=5, cap=0, least=0):
         q = json.loads(open(out, encoding="utf8").read())
     except FileNotFoundError:
         q = {}
-    q[name + (f", chosen masses at most {cap} times the computed ones" if float(cap) else "") + (f", m_S at least 1e{least} GeV" if float(least) else "")] = res
+    q[name + (f", chosen masses at most {cap} times the computed ones" if float(cap) else "") + (f", m_S at least 1e{least} GeV" if float(least) else "") + (f", preset {preset}" if preset else "")] = res
     with open(out, "w", encoding="utf8") as h:
         h.write(json.dumps(q, indent=1) + "\n")
 

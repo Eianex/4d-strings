@@ -6,13 +6,13 @@ Palabras: «vev» es el valor de un campo en el vacío. «Par extra» es una par
 
 ## Resultado
 
-**De 39 filtros y notas usados desde el 21 de diciembre, 12 son hechos experimentales, 10 son matemática y 17 son supuestos nuestros o tienen una parte supuesta. Varios supuestos se usaron para apartar. Propongo que 17 nodos del mapa vuelvan a «abierto» (unos 40 contenidos), que una veintena más pase de «apartado» o «descartado» a «en reserva» o «apartado», y dejar como están los que tienen un fallo experimental o matemático calculado.**
+**De 40 filtros y notas usados desde el 21 de diciembre, 12 son hechos experimentales, 10 son matemática y 18 son supuestos nuestros o tienen una parte supuesta. Varios supuestos se usaron para apartar. Propongo que 16 nodos del mapa vuelvan a «abierto» (unos 40 contenidos), que una veintena más pase de «apartado» o «descartado» a «en reserva» o «apartado», y dejar como están los que tienen un fallo experimental o matemático calculado.**
 
 1. **El supuesto que más ha apartado es el límite de masas elegidas** (una, dos o tres «copias elegidas», y supercompañeras fijas a 1–10 TeV en Z3 × Z6). Detrás van: exigir una simetría exacta para el protón en vez de medir si el protón dura bastante, exigir un acoplo directo para el top, exigir que el Higgs esté protegido por una simetría, y pedir que una fuerza oculta explique sola la rotura de la supersimetría.
-2. **Se reabren** (ningún fallo experimental ni matemático calculado los sostiene): 551D40AD725A, 51, 26, 31, 30, DEE022226ED3, los nueve de wide-2 «con seis masas», 0D0A9B9832EE, 1DA63C5D8ADB, A6 (0, 0) de Z3 × Z6, las ocho filas «grandes» que pasaban las pruebas baratas, y los que cayeron en Z3 × Z6 solo por las fuerzas con tres masas. Detalle y matices en la sección 2.
+2. **Se reabren** (ningún fallo experimental ni matemático calculado los sostiene): 551D40AD725A, 51, 26, 30, DEE022226ED3, los nueve de wide-2 «con seis masas», 0D0A9B9832EE, 1DA63C5D8ADB, A6 (0, 0) de Z3 × Z6, las ocho filas «grandes» que pasaban las pruebas baratas, y los que cayeron en Z3 × Z6 solo por las fuerzas con tres masas. Detalle y matices en la sección 2 (el 31 queda en reserva, no abierto).
 3. **Siguen apartados, con razón que no es de gusto:** 28 (el sextete de color queda sin masa en los 67 equilibrios verdaderos con los coeficientes reales), B8CDD4279DA2 (siempre un par sin masa), S5c (top de 0,17 como mucho), los «gemelos» (charm igual al top), los que fallan las fuerzas con todas las masas libres por 2,7 (regla 2, 3, −3), y los modelos sin supersimetría que no tienen punto quieto.
-4. **Cálculo nuevo, B565D9970A05 clase 18** (los dos puntos certificados, V = 10⁻⁶⁰): con masas elegidas, las tres fuerzas **sí se juntan**. Sin límite a la masa elegida basta **una** (el octete en unos 3·10¹⁵ GeV) en 9 de 12 sorteos y dos en 12 de 12. Con la m_S que pide el protón (4·10¹⁰ GeV o más) hacen falta **dos** (Q y octete) en el primer punto, 12 de 12. Si la masa elegida no puede pasar de diez veces la calculada en ese punto, hacen falta **cuatro o cinco** en el primero y no se consigue con cinco en el segundo. *Numerical, un lazo, un código.*
-5. **Cuenta «elegidos contra reproducidos»** (13 cosas medidas, lista fijada antes): el primer punto de la clase 18 reproduce **10 de 13 con 5 números elegidos** (lectura libre) o con 7 u 8 (lectura estricta). Le fallan el protón por dimensión 6, la masa del quark up y un neutrino 60 veces demasiado ligero. 551D40AD725A reproduce 10 de 13 con 5 elegidos en el 17 % de los sorteos y tiene tres puntos sin calcular. Ningún punto certificado reproduce las 13.
+4. **Cálculo nuevo, B565D9970A05 clase 18** (los dos puntos certificados, V = 10⁻⁶⁰): con masas elegidas, las tres fuerzas **sí se juntan**. Sin límite a la masa elegida basta **una** (el octete en unos 3·10¹⁵ GeV) en 9 de 12 sorteos y dos en 12 de 12. Con la m_S que pide el protón (4·10¹⁰ GeV o más) hacen falta **dos** (Q y octete) en el primer punto, 12 de 12. Si la masa elegida no puede pasar de diez veces la calculada en ese punto, hacen falta **cuatro o cinco** en el primero y no se consigue con cinco en el segundo. **El protón también se arregla eligiendo masas:** subir a 2·10¹⁶ GeV los tres tripletes de color ligeros del primer punto (dos en el segundo) deja la desintegración por dimensión 5 y 6 bajo el límite en 12 de 12 sorteos, y las fuerzas piden entonces dos masas más. *Numerical, un lazo, un código.*
+5. **Cuenta «elegidos contra reproducidos»** (13 cosas medidas, lista fijada antes): el primer punto de la clase 18 reproduce **11 de 13 con 8 números elegidos** en la lectura libre (10 de 13 con 5 si no se arregla el protón), y 10 de 13 con 7 u 8 en la lectura estricta. Le fallan siempre la masa del quark up y un neutrino 60 veces demasiado ligero. La lectura libre pide en realidad otro punto de la misma rama de vacíos, que nadie ha buscado. 551D40AD725A reproduce 10 de 13 con 5 elegidos en el 17 % de los sorteos y tiene tres puntos sin calcular. Ningún punto certificado reproduce las 13.
 6. **Supersimetría:** todas las búsquedas de vacíos desde el 23 de diciembre resolvieron F = D = 0 como método. Solo una (`a2cubed-28-susybreak`) miró un punto con F distinta de cero. La sección 4 dice qué habría que pedir en su lugar.
 
 Nada de esto sube ningún modelo a «vivo». Cambia qué puertas se dan por cerradas.
@@ -62,8 +62,9 @@ E = hecho experimental. M = consistencia matemática o validez de la aproximaci�
 | 37 | duplicado de otro modelo | M | toda | – | – |
 | 38 | segundo programa que lo confirme | M (verificación) | – | ordena la confianza | – |
 | 39 | «quedó atrás», «no se estudió» | A (prioridad) | – | toda | filas «grandes», 2790 (1, 0), órbita 0 |
+| 40 | cocientes de \|v\|² por debajo de 50 al buscar D = 0 | A | – | toda | 26 |
 
-Cuenta: E los filtros 1, 2, 3, 15, 21, 22, 23, 24, 25, 26, 27 y 36 (12); M los 5, 6, 7, 9, 10, 12, 18, 35, 37 y 38 (10); supuestos, métodos o mixtos con parte supuesta los otros 17 (4, 8, 11, 13, 14, 16, 17, 19, 20, 28, 29, 30, 31, 32, 33, 34 y 39).
+Cuenta: E los filtros 1, 2, 3, 15, 21, 22, 23, 24, 25, 26, 27 y 36 (12); M los 5, 6, 7, 9, 10, 12, 18, 35, 37 y 38 (10); supuestos, métodos o mixtos con parte supuesta los otros 18 (4, 8, 11, 13, 14, 16, 17, 19, 20, 28, 29, 30, 31, 32, 33, 34, 39 y 40).
 
 **Los doce puntos, uno a uno.** 1 (F = 0) es M. 2 (μ) es A en su umbral y E en que haya un Higgs ligero. 3 (H_u del top) es E. 4 a 6 (pares) son E con el aviso del orden. 7 (fuerzas) es mixto: filtro 17. 8 y 9 (protón) son E. 10 a 12 (masas) son E. La regla «al menos nueve sin ningún fallo para estar vivo» es A: cuenta igual un fallo de gusto que uno medido.
 
@@ -79,8 +80,9 @@ Regla aplicada (criterios): **sigue apartado** si hay un fallo E o M calculado e
 | **551D40AD725A** | apartado | ninguna fuerza oculta fija el dilatón sin poner W₀ a mano; pide dos copias elegidas | A (31, 32, 17) | no calculado: protón (QQQL directo) y neutrinos; falta subir a grado 7. Tiene vacío certificado (V = 10⁻⁶⁸, grado 6) con μ = 10¹¹ GeV sin ajustar | **se reabre** → abierto (I) |
 | vacío de 551D40 hasta grado 6 (nodo `x551v`) | apartado | el primer punto: V = 3·10⁻²², top perdido a grado 7 | M para el primer punto | el segundo punto aguanta | **se reabre** el segundo punto → abierto (I) |
 | «el mejor caso, probado» (`cond551`) | apartado | W₀ = 0 exacto con vevs pequeños | resultado M sobre un mecanismo | – | pasa a «resultado»: dice algo del mecanismo, no del contenido |
-| **51** | apartado | cinco masas elegidas o más; neutrinos demasiado pesados | A (17) + E con coeficientes sorteados (27) | sus dos conjuntos no son vacíos (M); el acoplo del neutrino sale 10⁻⁵ a 0,3 y hace falta 4·10⁻¹³ | **se reabre** → abierto; primero el neutrino (I, T) |
-| **26** y **31** | apartados | top directo y simetría exacta del protón no caben juntos | A (20) | nada | **se reabren** → abiertos, como el grupo «fuerzas y top, sin protector» (T) |
+| **51** | apartado | cinco masas elegidas o más; neutrinos demasiado pesados | A (17) + E con coeficientes sorteados (27) | en siete vacíos exactos a todo orden el neutrino más pesado sale de un término de 3 a 6 vevs y harían falta 13 a 24 (E, con coeficientes de tamaño 1). `a2cubed-51-neutrinos` da una salida sin probar: masa por el potencial de Kähler si el gravitino pesa unos 10⁵ GeV | **se reabre** → abierto; primero el neutrino (I) |
+| **26** | apartado | con su simetría exacta no se halló equilibrio (con cocientes de \|v\|² por debajo de 50) | A (20, 40) | nada: con solo paridad las fuerzas encajan con seis copias elegidas y tiene dos acoplos directos del top | **se reabre** → abierto, como el grupo «fuerzas y top, sin protector» (dato de `a2cubed_contents.json`) |
+| **31** | apartado | el top directo y su simetría exacta no caben juntos | A (14) + E | sí a medias: sin la simetría sus fuerzas fallan por 2,99 con masas libres, porque el color de más tiene que pesar 10¹⁶ GeV; con ella no hay top directo | pasa a **en reserva**: falta su top con un vev (dato de `a2cubed_contents.json`) |
 | **30** | descartado | fuerzas fuera por 0,66 con masas libres, a un lazo | M insuficiente (18) | no: el código de fuerzas de `a2cubed-28-joint` difiere hasta 0,4 del de dos lazos, y los umbrales de la cuerda mueven la ventana del 28 en 0,5 (R6670) | **se reabre** → abierto; repetir a dos lazos con umbrales (dato de `a2cubed_contents.json`) |
 | **DEE022226ED3** | apartado | cinco masas elegidas con masas de hasta 4 vevs | A (17) | no; con 8 vevs la cota baja a una | **se reabre** → abierto (I) |
 | nueve de wide-2 «con seis masas» (`w2seis`) | en reserva | seis masas elegidas, solo paridad | A (17, 20) | nada calculado | **se reabren** → abiertos (I) |
@@ -135,6 +137,8 @@ Programa `chosen_review_forces.py`. Toma los dos puntos certificados de `b565-to
 | cualquier masa, **m_S ≥ 4·10¹⁰ GeV** (lo que pide el protón) | **K = 2 en 12 de 12**: Q de 2·10¹⁷ a 10¹³ y octete a 10¹⁴ | K = 2 en 8 de 12, K = 3 en 12 de 12 |
 | masa elegida ≤ 10 × la calculada, m_S libre | K = 3 en 12 de 12 | K = 6 en 1 de 12; en 11 no se consigue |
 | masa elegida ≤ 10 × la calculada, m_S ≥ 4·10¹⁰ | K = 4 en 5 de 12, K = 5 en 12 de 12 | no se consigue con 5 (fallo 1,9) |
+| **protón**: tripletes de color (pares d pares bajo la paridad) que hay que subir a 2·10¹⁶ GeV para pasar dimensión 5 y 6 con m_S = 4·10¹⁰ | **3 en 12 de 12** (están entre 10⁷ y 3·10⁸ GeV) | **2 en 12 de 12** (10⁹ y 10¹¹ GeV) |
+| fuerzas con esos tripletes ya subidos, cualquier masa, m_S ≥ 4·10¹⁰ | **K = 2 más en 12 de 12** (Q a 10¹⁵ y otro d o L) | K = 1 más en 5 de 12, K = 2 en 12 de 12 |
 
 Lectura:
 - La diferencia con el 0,9 de la tabla original es el tope de 10¹¹ GeV que aquella ponía al octete. Sin ese tope el octete solo basta.
@@ -142,6 +146,7 @@ Lectura:
 - La lectura estricta (hasta 10 veces arriba, lo que pueden dar coeficientes desconocidos de 0,5 a 1,5) es la honrada para **ese** punto: cuatro o cinco masas en el primero, y el segundo no llega.
 - Este rango no estaba en los criterios. Doy las dos lecturas y no elijo.
 - Con m_S baja la solución cae en el borde de la rejilla (1/α de la cuerda = 5,6). Con m_S ≥ 4·10¹⁰ cae dentro (8,8 a 9,6).
+- El protón (`chosen_review_proton.py`): con las masas calculadas la tasa de dimensión 6 es 10¹⁵ veces el límite en el primer punto. La causan los tres pares d ligeros. Subidos los tres, queda en 10⁻⁸ del límite y la de dimensión 5 en 10⁻² a 10⁻⁴. Subir solo uno o dos empeora la dimensión 5: hoy se compensan entre sí. Es un factor 10⁸ sobre lo calculado, así que solo cabe en la lectura libre.
 
 ### 3.2 La cuenta «N elegidos contra M reproducidos»
 
@@ -149,8 +154,10 @@ Las 13 cosas medidas son las de los criterios. N cuenta siempre tres números co
 
 | punto | certificado | N | M de 13 | lo que reproduce | lo que falla y no se elige | sin calcular |
 |---|---|---|---|---|---|---|
-| **B565D9970A05, clase 18, punto 1** | sí, V = 10⁻⁶⁰ (y 7·10⁻⁷⁰ en `b565-degree9`), grado 8 | **5** (lectura libre) o **7–8** (estricta) | **10** | grupo y familias, cargas enteras, Higgs ligero (μ = 4·10³ GeV sin elegir), las dos relaciones de fuerzas, protón dim 5 (roza: pide m_S 10¹¹), pares pesados, top 0,79, bottom/top 0,021, tau/bottom 0,52 | protón dim 6 (10¹⁸ veces el límite), up/top 5·10⁻¹⁴, neutrino más pesado 8·10⁻⁴ eV (hace falta 0,05) | protón dim 6 con las masas elegidas |
-| B565D9970A05, clase 18, punto 2 | sí, V = 4·10⁻⁶⁰ | 5–6 (libre); estricta no llega | 8 | como el anterior menos bottom/top (rango menor que 3) y con tau/bottom en el 58 % | protón dim 5 (pide 10¹²) y dim 6 (10³ veces), up sin masa, neutrino 5·10⁻³ eV | – |
+| **B565D9970A05, clase 18, punto 1**, lectura libre con el protón arreglado | sí, V = 10⁻⁶⁰ (y 7·10⁻⁷⁰ en `b565-degree9`), grado 8 | **8** (3 comunes, 3 tripletes, 2 más) | **11** | grupo y familias, cargas enteras, Higgs ligero (μ = 4·10³ GeV sin elegir), las dos relaciones de fuerzas, protón dim 5 y dim 6, pares pesados, top 0,79, bottom/top 0,021, tau/bottom 0,52 | up/top 5·10⁻¹⁴, neutrino más pesado 8·10⁻⁴ eV (hace falta 0,05) | las masas y mezclas con los tripletes subidos |
+| el mismo punto, lectura libre sin tocar el protón | – | 5 | 10 | lo mismo menos protón dim 6 | protón dim 6 (10¹⁵ a 10¹⁸ veces el límite), up, neutrino | – |
+| el mismo punto, lectura estricta | – | 7–8 | 10 | lo mismo | protón dim 6, up, neutrino | – |
+| B565D9970A05, clase 18, punto 2, lectura libre con el protón arreglado | sí, V = 4·10⁻⁶⁰ | 6–7 (3 comunes, 2 tripletes, 1 o 2 más); estricta no llega | 10 | como el punto 1 menos bottom/top (rango menor que 3), con tau/bottom en el 58 % de los sorteos | up sin masa, bottom/top, neutrino 5·10⁻³ eV | – |
 | B565D9970A05, clase 23, punto 1 | sí (`vacua-recheck`) | 5 (octete y triplete; fallo 0,15) | 10 | todo menos el top | **top 0,002** (el H_u ligero no es el del top); bottom/top y tau/bottom rozan | – |
 | **551D40AD725A**, carácter 39 | sí, V = 10⁻⁶⁸, grado 6 | 5 (dos copias) | 10 en el 17 % de los sorteos | grupo, cargas, Higgs (μ = 10¹¹ GeV), fuerzas, pares, top, tres rangos y dos cocientes | nada calculado | protón dim 5 y 6, neutrinos, grado 7 |
 | C14C91A0588D, grado 7 (cinco vacíos) | sí tras `vacua-recheck` | 3 + las que hagan falta (no probado) | 8 | grupo, cargas, Higgs, protón (simetría exacta), pares, top, rango 3 | neutrinos demasiado pesados (solo masa de Dirac); fuerzas a 6,3 o más con las masas calculadas | fuerzas con masas elegidas; una fuerza oculta queda sin romper |
@@ -182,12 +189,12 @@ Orden de los criterios: primero sin fallo E ni M calculado; dentro, M mayor; lue
 | puesto | contenido | punto | fallo E o M calculado | M de 13 | N |
 |---|---|---|---|---|---|
 | 1 | **551D40AD725A** | certificado, grado 6 | ninguno (tres sin calcular) | 10 (17 % de los sorteos) | 5 |
-| 2 | **B565D9970A05, clase 18** | certificado, grado 8 | protón dim 6, up, neutrino ligero; no aguanta a grado 9 | 10 | 5 (7–8 estricta) |
+| 2 | **B565D9970A05, clase 18** | certificado, grado 8 | up y neutrino ligero siempre; protón dim 6 salvo en la lectura libre; no aguanta a grado 9 | 11 (libre), 10 (estricta) | 8 (libre), 7–8 (estricta) |
 | 3 | C14C91A0588D con B + L − 2Y | certificado, grado 7 | neutrinos; fuerzas sin probar con masas elegidas | 8 | 3 + ? |
 | 4 | E62FC0CF2572 | certificado, vevs cerca de 1 | dos pares d, up, neutrinos, fuerzas | 5 | 5 o más |
 | 5 | 27 | sin certificar | F contradictorias en su conjunto | – | – |
 | 6 | 0:2:1 | sin certificar | protón dim 4 en el conjunto de rango 3 | – | 2 + 3 |
-| 7 | 0D0A9B9832EE, 0EF54B38C4FD, F73D172E8E3C, E7640B694C90, FB6C0481D80E, 2F95BE78E13E, 25B5D2621F18, 51, 7F5B675CA9CA, FC476E787E1E, 55, 5FFD60EB0115, 26, 31, 30, DEE022226ED3, nueve de wide-2 | sin vacío buscado o sin resolver | ninguno calculado | – | – |
+| 7 | 0D0A9B9832EE, 0EF54B38C4FD, F73D172E8E3C, E7640B694C90, FB6C0481D80E, 2F95BE78E13E, 25B5D2621F18, 51, 7F5B675CA9CA, FC476E787E1E, 55, 5FFD60EB0115, 26, 30, DEE022226ED3, nueve de wide-2 | sin vacío buscado o sin resolver | ninguno calculado | – | – |
 
 Dos avisos. El puesto 1 de 551D40AD725A viene de que le faltan tres cálculos, no de que los pase. Y el orden mide lo trabajado: los del puesto 7 no tienen cuenta porque nadie ha andado sus vacíos.
 
@@ -198,7 +205,7 @@ Dos avisos. El puesto 1 de 551D40AD725A viene de que le faltan tres cálculos, n
 - vacío de 551D40 (`x551v`): apartado → **abierto** para el segundo punto.
 - `cond551`: apartado → **resultado** (dice que ese mecanismo no fija W₀; no es un veredicto del contenido).
 - 51: apartado → **abierto**. El límite de masas era nuestro; lo primero es el acoplo del neutrino.
-- 26 y 31: apartados → **abiertos** (fuerzas y top sin protector exacto, como su grupo).
+- 26: apartado → **abierto** (fuerzas y top sin protector exacto, como su grupo). 31: apartado → **en reserva** (con su simetría falta el top con un vev; sin ella fallan las fuerzas).
 - 30: descartado → **abierto**. Falla por 0,66 a un lazo; dos lazos y umbrales mueven 0,4 a 0,5.
 - DEE022226ED3: apartado → **abierto**.
 - nueve de wide-2 (`w2seis`): en reserva → **abiertos**.
@@ -210,15 +217,15 @@ Dos avisos. El puesto 1 de 551D40AD725A viene de que le faltan tres cálculos, n
 - A0, A22, B12, B16, las once filas de `grx5`, A23, B41, A35 y `zs4`: apartados → **abiertos** hasta repetir las fuerzas con masas y m_S libres.
 - Golay 1010: apartado → **abierto**.
 - Sin cambio de estado, con el texto corregido: 28, B8CDD4279DA2, S5c, 847A0ABC2637, 0:2:1 (quitar los motivos de gusto y dejar el fallo medido).
-- B565D9970A05: sigue **abierto**; añadir «las fuerzas se juntan con una o dos masas elegidas; con masas a menos de diez veces de las calculadas, cuatro o cinco».
+- B565D9970A05: sigue **abierto**; añadir «con masas elegidas sin tope las fuerzas y el protón pasan (cinco masas: tres tripletes de color a 2·10¹⁶ GeV y dos más), y quedan el quark up y la escala de los neutrinos; con masas a menos de diez veces de las calculadas el protón no se arregla».
 
-**Registro** (anotar en `assumptions`, sin cambiar `state`): R7320–R7328 («no content passes» vale con el límite de una copia elegida; con dos, 551D40AD725A pasa los puntos mirados); R7422–R7425 (el límite de tres cantidades es un criterio nuestro); R7520–R7527 (apartar el contenido no se sigue de que el mecanismo falle); R7098 para 26 y 31; R7310 y R7313; R6600–R6605 y R6570–R6576 (fuerzas con tres masas y m_S de 1 a 10 TeV).
+**Registro** (anotar en `assumptions`, sin cambiar `state`): R7320–R7328 («no content passes» vale con el límite de una copia elegida; con dos, 551D40AD725A pasa los puntos mirados); R7422–R7425 (el límite de tres cantidades es un criterio nuestro); R7520–R7527 (apartar el contenido no se sigue de que el mecanismo falle); R7102 para 26; R7310 y R7313; R6600–R6605 y R6570–R6576 (fuerzas con tres masas y m_S de 1 a 10 TeV).
 
 **Texto de criterios para los próximos informes:** «vivo» no debería pedir «ningún fallo» contando fallos de gusto. Propuesta: vivo = ningún fallo E ni M en un punto certificado; la cuenta N contra M se da siempre aparte.
 
 ## 7. Qué se ha calculado y qué se supone
 
-- **Calculado aquí:** solo la sección 3.1 (fuerzas a un lazo en dos puntos, doce sorteos, seis casos). *Numerical, un código, sin umbrales de cuerda ni dos lazos.* El método de fuerzas original yerra hasta 0,4 frente a dos lazos.
+- **Calculado aquí:** solo la sección 3.1 (fuerzas a un lazo y protón en dos puntos, doce sorteos, ocho casos). *Numerical, un código, sin umbrales de cuerda ni dos lazos.* El método de fuerzas original yerra hasta 0,4 frente a dos lazos.
 - **Leído:** la parte de resultados y criterios de 16 informes (`a2cubed-28-joint`, `a2cubed-28-susybreak`, `a2cubed-filters-91`, `b565-walk`, `b565-top-rule`, `551d-su3`, `vacua-recheck`, `e62f-check`, `local-e62f-set`, `lr-protected`, `local-lr-check`, `local-light-vector`, `local-tuned-higgs`, `local-light-pairs`, `local-wide2-filters`, `local-scoreboard`), el texto de los 113 nodos del mapa con estado apartado, descartado o en reserva fechados desde el 21 de diciembre, los abiertos y vivos de A₂³, los veredictos escritos en `research_map.py` y el hilo #857. No he releído los 153 informes. Donde la tabla dice (T), el veredicto sale del texto del mapa.
 - **Supuesto:** que cada informe dice bien lo que calculó. No he repetido ningún cálculo ajeno.
 - **Estado de cada afirmación:** la clasificación E, M, A es un juicio razonado (*heuristic*); las cuentas de la sección 3.1 son *numerical*; la tabla 3.2 es *numerical* de segunda mano salvo el bloque recalculado; la sección 4 es *heuristic* y su idea final *conjecture*.
@@ -227,7 +234,8 @@ Dos avisos. El puesto 1 de 551D40AD725A viene de que le faltan tres cálculos, n
 
 - La frontera entre «fallo E calculado» y «no probado» es de juicio en varios casos (51, 37, 9096D4D703C8). Lo digo en cada fila.
 - La lectura libre de las masas elegidas pide en realidad otro punto del espacio de vacíos, que nadie ha buscado. Hasta entonces la lectura estricta es la que vale para un punto dado.
-- El protón por dimensión 6 en la clase 18 no se ha recalculado con las masas elegidas. Si los d ligeros (10⁷ a 10⁸ GeV) son los que lo rompen, hay que subirlos, y eso suma masas elegidas.
+- Al subir los tripletes no he recalculado las masas de las familias ni el neutrino: el punto es el mismo y solo cambian las masas de los pares en las fórmulas de fuerzas y protón. En un punto de verdad distinto cambiarían.
+- En el protón subí los tripletes a un valor fijo, 2·10¹⁶ GeV; no busqué el mínimo que basta.
 - Las tablas `t18.pkl` que usa el programa están en `/tmp/b565-top-rule/x/`; se regeneran con `b565_walk.py table`.
 - El recuento de 13 cosas medidas no incluye la segunda familia ni las mezclas.
 - No he comprobado en GitHub el estado de los registros citados más allá de R6858.
@@ -236,21 +244,21 @@ Dos avisos. El puesto 1 de 551D40AD725A viene de que le faltan tres cálculos, n
 
 | ID | título | estado |
 |---|---|---|
-| R7600 | Of 39 filters and scores used since 21 December to set aside or rank contents, 12 are experimental facts, 10 are mathematical consistency or validity, and 17 are assumptions or have an assumed part; the assumed parts alone set aside contents in 17 map nodes | heuristic |
+| R7600 | Of 40 filters and scores used since 21 December to set aside or rank contents, 12 are experimental facts, 10 are mathematical consistency or validity, and 18 are assumptions or have an assumed part; the assumed parts alone set aside contents in 16 map nodes | heuristic |
 | R7601 | The limit on the number of chosen pair masses (one to three, and superpartners fixed at 1 to 10 TeV in Z3 x Z6) is the only computed reason against 551D40AD725A, 51, DEE022226ED3, nine wide-2 contents and the Z3 x Z6 rows A0, A22, B12, B16, A23, B41, A35 | heuristic |
 | R7602 | B565D9970A05 class 18, first certified point: with pair masses free the three couplings meet within 0.5 at one loop with one chosen mass (the octet near 3e15 GeV) in 9 of 12 draws and with two in 12 of 12; with m_S at least 4e10 GeV, with two (Q and octet) in 12 of 12 | numerical |
 | R7603 | The same point with chosen masses at most ten times the computed ones needs three chosen masses, and four or five with m_S at least 4e10 GeV; the second certified point does not reach 0.5 with five | numerical |
-| R7604 | Count of chosen against reproduced at certified points: B565D9970A05 class 18 point 1 reproduces 10 of 13 measured items with 5 chosen numbers (7 or 8 in the strict reading) and fails dimension-6 proton decay, the up mass and the neutrino scale; 551D40AD725A reproduces 10 of 13 with 5 in 17 % of the draws with three items not computed | numerical |
+| R7609 | B565D9970A05 class 18: dimension-6 proton decay at the two certified points comes from three (two) light even d pairs; with them raised to 2e16 GeV both dimension 5 and 6 pass in 12 of 12 draws at m_S = 4e10 GeV, and the forces then need two more chosen masses | numerical |
+| R7604 | Count of chosen against reproduced at certified points: B565D9970A05 class 18 point 1 reproduces 11 of 13 measured items with 8 chosen numbers if any mass may be chosen (10 with 7 or 8 if chosen masses stay within ten times the computed ones) and always fails the up mass and the neutrino scale; 551D40AD725A reproduces 10 of 13 with 5 in 17 % of the draws with three items not computed | numerical |
 | R7605 | Content 30 of the 78 was discarded for a one-loop miss of 0.66 against a limit of 0.5; two loops and string thresholds move such a miss by 0.4 to 0.5, so the discard does not follow | heuristic |
 | R7606 | With the limit on chosen quantities removed, 41 further pairs (model, light set) of the light-pairs sweep with the six operators forbidden fit the forces with two chosen masses, besides the three with one; 79 more were not tried with three or more | numerical |
 | R7607 | Every vacuum search since 23 December used F = D = 0 as a method; ends with F or D different from zero were not examined as stationary points (48 of 139 starts in the first class-18 walk) | numerical |
-| R7608 | A stable point without supersymmetry in these models needs a first non-removable F from a term of degree 10 to 17 for superpartners at 1e10 to 1e11 GeV, that is V between 1e-18 and 1e-13 in string units | heuristic |
-| R7609 | The near zeros found by the precision recheck that did not fall to a true zero may be stationary points with broken supersymmetry | conjecture |
+| R7608 | A stable point without supersymmetry in these models needs a first non-removable F from a term of degree 10 to 17 for superpartners at 1e10 to 1e11 GeV, that is V between 1e-18 and 1e-13 in string units; the near zeros of the precision recheck that did not fall to a true zero may be such points (conjecture) | heuristic |
 
 ## 10. Siguiente paso
 
 1. **551D40AD725A:** subir el segundo punto a grado 7 (`tuned_higgs_551d.py … 7`) y calcular en él el protón por dimensión 5 y 6 y los neutrinos. Es el único contenido reabierto con vacío certificado y sin fallo medido.
-2. **B565D9970A05, clase 18:** andar por la rama del primer punto buscando un punto con el octete por encima de 10¹⁴ GeV y los d ligeros por encima de 10¹⁵, y recalcular ahí el protón por dimensión 6. `chosen_review_forces.py` da la cuenta en cada punto en 12 segundos.
+2. **B565D9970A05, clase 18:** andar por la rama del primer punto buscando un punto donde los tres pares d ligeros pesen 10¹⁵ GeV o más (hoy 10⁷ a 3·10⁸), con el top y los demás pares como están. Si existe, la lectura libre pasa a ser un punto de verdad con 11 de 13. `chosen_review_forces.py` y `chosen_review_proton.py` dan la cuenta en cada punto en 12 segundos.
 3. **Z3 × Z6:** repetir `larger_groups_forces.py` y `z3xz6_sib_forces.py` con m_S libre hasta 10¹² GeV y sin tope de tres masas, para decidir las 22 filas abiertas de la sección 2.2.
 4. **Sin supersimetría:** en un paseo de la clase 18, guardar los finales con F o D distinta de cero, minimizar V entera con 34 cifras y anotar V, el gradiente y la menor masa al cuadrado. Empezar por los seis de B8CDD4279DA2 que «caen».
 
@@ -262,8 +270,10 @@ P=/home/ubuntu/work/4d-strings/local/.venv/bin/python; S=agents/opus-5.5-high
 N="B565D9970A05 class 18, exact, seed 1, degree 8"
 $P $S/scripts/chosen_review_forces.py /tmp/b565-top-rule/x/t18.pkl $S/data/b565_top_rule_vacua.json "$N" out.json 6 0
 $P $S/scripts/chosen_review_forces.py /tmp/b565-top-rule/x/t18.pkl $S/data/b565_top_rule_vacua.json "$N" out.json 5 10 10.6
+$P $S/scripts/chosen_review_proton.py /tmp/b565-top-rule/x/t18.pkl $S/data/b565_top_rule_vacua.json "$N" proton.json 10.6
+$P $S/scripts/chosen_review_forces.py /tmp/b565-top-rule/x/t18.pkl $S/data/b565_top_rule_vacua.json "$N" out.json 4 0 10.6 even:3:16.3
 ```
-Argumentos finales: mayor K, tope de la masa elegida en veces la calculada (0 = sin tope), log₁₀ de la menor m_S. Datos: `data/chosen_review_forces.json`. De 12 s a 7 minutos por caso, 300 MB.
+Argumentos finales: mayor K, tope de la masa elegida en veces la calculada (0 = sin tope), log₁₀ de la menor m_S, y pares puestos de antemano (`even:3:16.3` = los tres pares d pares más ligeros a 2·10¹⁶ GeV). Datos: `data/chosen_review_forces.json` y `data/chosen_review_proton.json`. De 12 s a 7 minutos por caso, 300 MB.
 
 
 ## Criterios (escritos y subidos antes de leer veredictos y de calcular nada)

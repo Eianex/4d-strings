@@ -19,7 +19,6 @@ from math import factorial, pi
 import a2cubed_28_joint_walk as wk
 import a2cubed_51_check_rules as ru
 import a2cubed_alist_walk as aw
-import a2cubed_b8_walk as bw
 import b565_top_rule_true as tz
 import b565_walk as bk
 import numpy as np

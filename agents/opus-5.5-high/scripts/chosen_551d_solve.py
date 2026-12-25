@@ -17,8 +17,8 @@ import sys
 import a2cubed_28_joint_walk as wk
 import a2cubed_51_check_rules as ru
 import b565_degree9_solve as so
-import b565_top_rule_walk as tw
 import b565_top_rule_true as tz
+import b565_top_rule_walk as tw
 import numpy as np
 from scipy.optimize import least_squares
 

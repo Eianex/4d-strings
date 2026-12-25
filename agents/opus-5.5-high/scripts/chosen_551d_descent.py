@@ -150,7 +150,7 @@ def scan(path, out, seed, starts, k=K):
                 for low in (1e-9, 1e-6, 1e-4):
                     x1, e1 = tz.newton(m, np.where(np.abs(y) > low, y, 0), K)
                     if e1 < 1e-9 and np.abs(x1).max() < 0.6:
-                        x, e = x1, e1
+                        x = x1
                         break
             tag = f"scan seed {seed} degree {K} start {s} width {w:.1f}{' off fields on' if s % 2 else ''}"
             if x is None:
@@ -599,7 +599,7 @@ def store_old(out):
     for deg, t in m.t.items():
         for row, w in zip(t.tolist(), m.w[deg], strict=True):
             ex.append([[int(i), int(row.count(i))] for i in sorted(set(row))])
-            co.append([text(w.real), text(w.imag)])
+            co.append([text(np.longdouble(w.real)), text(np.longdouble(w.imag))])           # all the digits of the double, mpmath reads decimals
     cert = {"model": r0["key"], "class": "character 39 (matter parity), the walk of a2cubed-filters-91", "chi": r0["chi"],
             "table": {"commit": "a2cubed_filters_walk.Model(key, 2, chi, h, el, 6, 5, seed 1, 1e16)", "degree": 6, "seed": r0["seed"], "high": None,
                       "draw": "every coefficient of W random, modulus 0.5 to 1.5 and a free phase, the cubic and quartic ones too: this is NOT the W with the exact coefficients", "exact": "nothing", "sharp": "not applied"},
@@ -610,6 +610,65 @@ def store_old(out):
     print("written", out, "V", V, "fields on", int((full != 0).sum()), "monomials", len(ex), flush=True)
 
 
+def climb(path, points, tag, out, k, tries=40, seconds=300):
+    """The zero of POINTS with TAG taken to degree k with the same draw: one-term equations on its support, the solver from the point itself, then pruned supports around it
+    (as in greedy); every zero is certified and its pair masses counted."""
+    global K
+    K = int(k)
+    r, v0 = load(points, tag)
+    d, m, p = cs.setup(path, r["seed"], r["high"], K)
+    so.lm(m, v0, K, steps=0)
+    x = np.asarray(m.x)
+    x = x[x.sum(1) <= K]
+    sg = singles(x, v0 != 0)
+    print(f"degree {K}: monomials {len(x)}, all-on monomials {int((x[:, v0 == 0].sum(1) == 0).sum())}, one-term equations on the support {len(sg)}, V at the point {float((m.residual(wk.real(v0), K)[0] ** 2).sum()):.1e}", flush=True)
+    rng, t0, seen, stat = np.random.default_rng(7000 + K), time.time(), set(), {"no support": 0, "seen": 0, "not D-flat or a U(1) left": 0, "no zero": 0, "certified": 0, "certified with every pair massive": 0}
+    with open(out, "a", encoding="utf8") as h:
+        for n in range(int(tries) + 1):
+            if time.time() - t0 > float(seconds):
+                break
+            if n == 0:
+                z, e = cs.zero(m, v0, K, rng=rng)[:2]
+                on = v0 != 0
+            else:
+                v = v0.copy()
+                if rng.random() < 0.5:
+                    off = np.flatnonzero(v == 0)
+                    pick = rng.choice(off, rng.integers(1, min(8, len(off)) + 1), replace=False)
+                    v[pick] = 10 ** rng.uniform(-3, -1, len(pick)) * np.exp(2j * np.pi * rng.random(len(pick)))
+                on = prune(x, v, rng)
+                if on is None:
+                    stat["no support"] += 1
+                    continue
+                if on.tobytes() in seen:
+                    stat["seen"] += 1
+                    continue
+                seen.add(on.tobytes())
+                ids = np.flatnonzero(on)
+                y = aw.bw.flat_point(m.Q[ids], m.xi, np.maximum(np.abs(v[ids]) ** 2, 1e-5) * np.exp(0.3 * rng.normal(size=len(ids))))
+                if y is None or y.max() > 0.3 or np.linalg.matrix_rank(m.Q[ids], 1e-6) < m.Q.shape[1]:
+                    stat["not D-flat or a U(1) left"] += 1
+                    continue
+                w = np.zeros(m.n, complex)
+                w[ids] = np.sqrt(y) * np.exp(1j * np.angle(v[ids]))
+                try:
+                    z, e, _ = settle(m, w, K)
+                except (np.linalg.LinAlgError, ValueError):
+                    e = 9.0
+            name = f"climb degree {K} try {n} from {tag}"
+            if not (e < 1e-9 and np.abs(z).max() < 0.6):
+                stat["no zero"] += 1
+                print(name, f"on {int(on.sum())}: no zero (misfit {e:.1e})", flush=True)
+                continue
+            rec = certify(d, m, p, z, name, h, {"seed": r["seed"], "high": r["high"], "moved from the start": float(np.abs(np.abs(z) - np.abs(v0)).max())})
+            if rec["solved"]:
+                stat["certified"] += 1
+                q = measure(d, p, np.array([complex(*a) for a in rec["v"]]), K)[0]
+                stat["certified with every pair massive"] += q["massless"] == 0
+                print("    massless pairs", q["massless"], "y_t", round(q["y_t"], 3), "top weight", round(q["top weight"], 3), "moved", round(rec["moved from the start"], 3), flush=True)
+    print(json.dumps(stat, default=int), round(time.time() - t0), "s", flush=True)
+
+
 def rank(path, points, tag, k=K):
     r, v = load(points, tag)
     d, m, p = cs.setup(path, r["seed"], r["high"], int(k))
@@ -617,4 +676,4 @@ def rank(path, points, tag, k=K):
 
 
 if __name__ == "__main__":
-    {"scan": scan, "greedy": greedy, "supports": supports, "descend": descend, "count": count, "rank": rank, "store": store, "store_old": store_old}[sys.argv[1]](*sys.argv[2:])
+    {"scan": scan, "greedy": greedy, "supports": supports, "descend": descend, "count": count, "rank": rank, "climb": climb, "store": store, "store_old": store_old}[sys.argv[1]](*sys.argv[2:])

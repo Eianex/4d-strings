@@ -2,11 +2,12 @@
  "date": "2026-12-25",
  "counts": {
   "vivo": 8,
-  "en reserva": 35,
-  "resultado": 37,
-  "descartado": 154,
-  "apartado": 427,
-  "abierto": 116,
+  "en reserva": 92,
+  "resultado": 41,
+  "descartado": 150,
+  "apartado": 365,
+  "abierto": 128,
+  "candidato": 1,
   "fuera de alcance": 19
  },
  "nodes": [
@@ -23,7 +24,7 @@
     "MANDATE.md",
     "docs/origin/conversacion-original.md"
    ],
-   "reason": "Es la pregunta del proyecto: sigue abierta. Hoy hay un modelo vivo, un candidato nuevo y varios abiertos, ninguno con un vacío bueno.",
+   "reason": "Es la pregunta del proyecto: sigue abierta. Hoy hay un modelo vivo y varios abiertos; el más avanzado tiene equilibrios comprobados hasta grado 10, y ninguno pasa todas las pruebas.",
    "text": "Una cuerda bosónica pide 26 dimensiones y una supercuerda pide 10. En la conversación original apareció una regla con los primos 2 y 3 que, dada un paso más, da 4. El proyecto busca si existe una cuerda en la que esas 4 dimensiones salgan de una estructura algebraica, sin esconder otras 6 a mano, y si de ahí sale el Modelo Estándar (las partículas y fuerzas medidas). El mapa parte de aquí: cada rama es una vía que se ha mirado o que queda por mirar."
   },
   {
@@ -342,6 +343,41 @@
    ],
    "reason": "No construyen el giro Z6-II (1/6, 1/3, 1/2) que se buscaba.",
    "text": "Es otra forma de hacer cuerdas de 4 dimensiones: todo se describe con fermiones y signos. Se miró si podía dar la quiralidad con sextos y tercios, y esa construcción no la alcanza. Esto cierra esa vía para nuestro giro; no descarta los fermiones libres como método general, que dan muchos modelos con giros de orden 2."
+  },
+  {
+   "id": "regla25",
+   "parent": "raiz",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Qué puede apartar un modelo: la regla del 25 de diciembre",
+   "cases": "41 filtros: 12 experimentales, 10 matemáticos, 19 supuestos o mixtos",
+   "dates": "25 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7600",
+    "R7601",
+    "R7605-R7608"
+   ],
+   "reason": "Solo un hecho experimental o una inconsistencia matemática apartan un modelo; cuántos números se eligen a mano y lo natural que parezca solo ordenan.",
+   "text": "Es una orden del dueño del proyecto. Revisados los 41 filtros usados desde el 21 de diciembre, 19 eran suposiciones nuestras o tenían una parte supuesta, y esa parte había apartado modelos en 11 nodos de este mapa. El que más apartó fue el límite de masas elegidas a mano. Vuelven a «abierto» unos 18 contenidos y otra veintena pasa a «en reserva». Siguen apartados los que tienen un fallo medido o matemático calculado: una partícula sin masa en un equilibrio verdadero, un top demasiado ligero, fuerzas que no se unen con ninguna masa. Reabrir no es aprobar: ninguno ha pasado nada nuevo. La revisión cubre los nodos fechados desde el 21 de diciembre; los anteriores conservan su estado. También se anotó que todas las búsquedas de vacíos exigían supersimetría exacta como método y tiraban los demás finales sin mirarlos."
+  },
+  {
+   "id": "elegidos",
+   "parent": "regla25",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "calculado con código",
+   "name": "Elegidos contra reproducidos: la cuenta de cada punto",
+   "cases": "13 cosas medidas",
+   "dates": "25 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7602-R7604",
+    "R7609"
+   ],
+   "reason": "Ningún punto comprobado reproduce las 13 cosas medidas; el mejor llega a 11 con 8 números elegidos, o a 10 con 5.",
+   "text": "Para cada equilibrio comprobado se cuenta cuántos números se ponen a mano y cuántas de 13 cosas medidas salen bien: grupo y familias, cargas, Higgs ligero, dos relaciones entre las fuerzas, dos vías del protón, pares pesados, top, tres quarks up con masa, dos cocientes de masas y neutrinos. El primer vacío de la clase 18 de B565D9 da 11 de 13 con 8 elegidos si cualquier masa puede elegirse, lo que pide otro punto de la misma rama aún sin buscar; con las masas a menos de diez veces de las calculadas, 10 de 13 con 7 u 8. Le fallan siempre el quark up y la escala de los neutrinos. 551D40 da 10 de 13 con 5 elegidos en el 17 % de los sorteos. C14C91 da 8 y E62FC0 da 5. Los demás abiertos no tienen punto comprobado y aún no tienen cuenta."
   },
   {
    "id": "hetero",
@@ -1718,19 +1754,21 @@
    "id": "orb0",
    "parent": "trans",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "Órbita 0 (y modelo S)",
    "cases": "32 vectores; vacíos hasta 6, 7 y 10 campos",
-   "dates": "21–24 dic",
+   "dates": "21–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/model-s.md",
     "agents/opus-5.5-high/reports/local-orbit0-forces.md",
     "R6000-R6022",
     "R6090-R6096",
-    "R6400-R6409"
+    "R6400-R6409",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7600"
    ],
-   "reason": "Tres familias supersimétricas, pero le sobra una fuerza y las tres fuerzas medidas no coinciden.",
+   "reason": "Tres familias supersimétricas; le sobra una fuerza mientras haya supersimetría y las tres fuerzas no coinciden en lo mirado. En reserva: sin exigir supersimetría esa fuerza puede romperse.",
    "text": "Fue el primer modelo de esta clase con espectro completo. Una fuerza extra, U(1)′, no se rompe mientras haya supersimetría y deja partículas sobrantes sin masa. Leptones y antiquarks son gemelos: dar masa a los leptones permite términos que rompen el protón. El modelo S resultó ser este mismo, con el espacio interno movido. El «no» de las fuerzas vale dentro de los casos examinados."
   },
   {
@@ -2053,17 +2091,19 @@
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "Modelo S5c",
    "cases": "324 fermiones; 384 conjuntos de campos; 5 formas internas válidas",
-   "dates": "23–24 dic",
+   "dates": "23–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/s5c-point3.md",
     "agents/opus-5.5-high/reports/s5c-top.md",
     "agents/opus-5.5-high/reports/s5c-joint.md",
     "agents/opus-5.5-high/reports/s5c-decision.md",
     "R6169-R6172",
-    "R6190-R6208"
+    "R6190-R6208",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7600"
    ],
    "reason": "Apartado el 24 de diciembre: el punto que lo pasaba todo cayó por un factor 2 mal puesto en nuestra cuenta.",
-   "text": "Fue el favorito durante dos días. Tiene 384 conjuntos de campos que pueden estar en equilibrio hasta orden 16. Un punto parecía cumplir a la vez top, charm, bottom, tau y fuerzas; corregido el factor, el acoplo del top no pasa de 0,17 y hace falta 0,3. Sus fuerzas ocultas tampoco explican la masa de las superpartículas. No está demostrado que sea imposible con otra forma interna."
+   "text": "Fue el favorito durante dos días. Tiene 384 conjuntos de campos que pueden estar en equilibrio hasta orden 16. Un punto parecía cumplir a la vez top, charm, bottom, tau y fuerzas; corregido el factor, el acoplo del top no pasa de 0,17 y hace falta 0,3. No está demostrado que sea imposible con otra forma interna. Lo aparta el top; que sus fuerzas ocultas no expliquen las supercompañeras ya no cuenta como motivo."
   },
   {
    "id": "s5cV",
@@ -2263,35 +2303,39 @@
    "id": "d26a",
    "parent": "z6i192",
    "type": "model",
-   "state": "descartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelos 26:1055, 26:1059 y 25:203",
    "cases": "3 modelos",
-   "dates": "24 dic",
+   "dates": "24–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-det192-check.md",
     "agents/opus-5.5-high/reports/local-det192-tests.md",
     "R6680-R6682",
-    "R6700"
+    "R6700",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7600"
    ],
-   "reason": "Son correctos (dos programas), pero no tienen ningún acoplo directo para el top. Descartados por cálculo.",
-   "text": "Fueron los que tumbaron la afirmación «no hay tres familias con supersimetría» en esta clase. El top aparecería solo con uno o más campos encendidos."
+   "reason": "En reserva: son correctos (dos programas) y no tienen acoplo directo para el top; nadie ha calculado su top con un campo encendido.",
+   "text": "Fueron los que tumbaron la afirmación «no hay tres familias con supersimetría» en esta clase. El top aparecería solo con uno o más campos encendidos. Exigir que el acoplo sea directo era una suposición nuestra."
   },
   {
    "id": "d361527",
    "parent": "z6i192",
    "type": "model",
-   "state": "descartado",
+   "state": "apartado",
    "certainty": "calculado con código",
    "name": "Modelo 36:1527",
    "cases": "sobrantes: 5 d, 8 L, 2 e y 2 octetes",
-   "dates": "24 dic",
+   "dates": "24–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-det192-36-1527.md",
-    "R6850-R6853"
+    "R6850-R6853",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7600"
    ],
-   "reason": "El que menos partículas sobrantes tiene de su clase; no da masa directa al top. Descartado por cálculo.",
-   "text": "Las 22 cargas prohíben el acoplo directo. El primero podría aparecer con cinco campos encendidos. No se calcularon sus fuerzas."
+   "reason": "Apartado, ya no descartado: el primer acoplo del top aparece con cinco campos encendidos, lo que da como mucho 0,12 con campos de 0,6.",
+   "text": "Las 22 cargas prohíben el acoplo directo. El primero podría aparecer con cinco campos encendidos. No se calcularon sus fuerzas. Es una estimación, no una prueba."
   },
   {
    "id": "d28684",
@@ -2467,34 +2511,38 @@
    "id": "z2z6ii",
    "parent": "e64",
    "type": "class",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Z2 × Z6-II con el intercambio en reposo",
    "cases": "56 modelos; 18 contenidos",
-   "dates": "24 dic",
+   "dates": "24–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-z6ii-rest.md",
     "agents/opus-5.5-high/reports/local-z6ii-check.md",
     "agents/opus-5.5-high/reports/local-z6ii-forces.md",
-    "R6920-R6927"
+    "R6920-R6927",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7600"
    ],
-   "reason": "Tres familias con cargas enteras, pero siempre con un par de partículas raras; ninguno compite con el contenido 28.",
+   "reason": "Tres familias con cargas enteras y siempre un par de partículas raras. En reserva: en 15 de 18 contenidos las fuerzas encajan con masas libres.",
    "text": "Los 18 contenidos llevan un par con color, fuerza débil e hipercarga −5/6, que no ayuda a las fuerzas. Un segundo programa confirma los 18 espectros. En 15 las fuerzas pueden encajar con masas libres. El más prometedor, el 16 de esta clase, no da un top único: al proteger su Higgs sobra siempre una fuerza, otro par ligero o un grupo oculto. Es una búsqueda, no una prueba."
   },
   {
    "id": "z2c3",
    "parent": "z2z6ii",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Contenido 3 de Z2 × Z6-II",
    "cases": "258 puntos con cargas equilibradas",
-   "dates": "24 dic",
+   "dates": "24–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-z6ii-check.md",
-    "R6880-R6884"
+    "R6880-R6884",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7600"
    ],
-   "reason": "El mejor de su clase: es real y tiene top directo, pero siempre le queda una SU(2) oculta.",
+   "reason": "El mejor de su clase: es real y tiene top directo. En lo probado le queda una SU(2) oculta sin romper; no se ha mirado si nuestras partículas la sienten.",
    "text": "Un segundo programa confirma el espectro. En los 258 puntos probados ninguno da a la vez un Higgs ligero con su familia pesada y todo lo demás. Es una muestra."
   },
   {
@@ -2534,19 +2582,21 @@
    "id": "z3z6",
    "parent": "e64",
    "type": "family",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "Z3 × Z6: dos giros a la vez",
    "cases": "16 704 clases; 150 336 modelos (sin desplazamiento extra: completo)",
-   "dates": "23–24 dic",
+   "dates": "23–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-z3xz6.md",
     "agents/opus-5.5-high/reports/z3xz6-search.md",
     "R6470-R6475",
-    "R6630-R6633"
+    "R6630-R6633",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7605"
    ],
-   "reason": "Da tres familias en ocho espectros distintos; todos arrastran partículas de carga fraccionaria y ninguno llega entero al final.",
-   "text": "Además del giro de orden 6 se divide el espacio interno por una rotación de orden 3. Fue la primera clase supersimétrica grande con tres familias y proporción 10/3 para la hipercarga con niveles 2 y 2 (la misma relación 5/3 de la unificación clásica). Los pares extra con carga fraccionaria tienen que hacerse muy pesados."
+   "reason": "Da tres familias en ocho espectros distintos; todos llevan partículas de carga fraccionaria, que tendrían que ser pesadas. En reserva: que existan pesadas no contradice ninguna medida.",
+   "text": "Además del giro de orden 6 se divide el espacio interno por una rotación de orden 3. Fue la primera clase supersimétrica grande con tres familias y proporción 10/3 para la hipercarga con niveles 2 y 2 (la misma relación 5/3 de la unificación clásica). Los pares extra con carga fraccionaria tienen que hacerse muy pesados. El 25 de diciembre se repitieron las fuerzas de 32 filas con todas las masas libres: pasa una sola, A0, y 24 siguen fallando."
   },
   {
    "id": "z3z6no",
@@ -2568,20 +2618,22 @@
    "id": "a600",
    "parent": "z3z6",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "A6 (0, 0), o «A, fila 6»",
    "cases": "54 pares extra; 1 masa elegida y un triplete ligero obligado",
-   "dates": "23–24 dic",
+   "dates": "23–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-z3xz6-check.md",
     "agents/opus-5.5-high/reports/z3xz6-yukawas.md",
     "agents/opus-5.5-high/reports/local-z3xz6-siblings.md",
     "R6500-R6504",
     "R6540-R6545",
-    "R6560-R6564"
+    "R6560-R6564",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7600"
    ],
-   "reason": "Top directo del tamaño correcto y equilibrio de cargas conseguido, pero las fuerzas piden elegir masas y queda un triplete débil ligero.",
+   "reason": "En reserva: top directo del tamaño correcto y equilibrio de cargas conseguido, sin ningún fallo medido. Pide elegir dos masas y deja un triplete débil ligero.",
    "text": "El acoplo del top sale exactamente igual a la intensidad de las fuerzas, sin ajustar nada. Las tres fuerzas solo se juntan si se eligen a mano dos masas. Hace falta además romper una fuerza oculta. Se apartó cuando aparecieron modelos sin cargas fraccionarias."
   },
   {
@@ -2659,32 +2711,36 @@
    "id": "m2790",
    "parent": "z3z6",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "2790 (2, 0)",
    "cases": "",
-   "dates": "24 dic",
+   "dates": "24–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/z3xz6-2790.md",
     "R6632",
-    "R6780-R6782"
+    "R6780-R6782",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7600"
    ],
-   "reason": "Falla en el protón y en mantener ligero el Higgs. Queda una puerta: un Higgs mezcla de varios.",
+   "reason": "En reserva: con una masa de supercompañeras elegida y un Higgs ajustado a mano no queda ningún fallo calculado.",
    "text": "Fue el mejor de la búsqueda completa. Para que el protón dure bastante, las partículas supersimétricas tendrían que estar entre 5·10¹¹ y 2·10¹² GeV (estimación). Con el Higgs que toca al top, un argumento simbólico impide protegerlo de una masa enorme."
   },
   {
    "id": "m2790b",
    "parent": "z3z6",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "2790 (1, 0) y clase 2769",
    "cases": "3 espectros",
-   "dates": "24 dic",
+   "dates": "24–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/z3xz6-search.md",
     "R6631",
-    "R6633"
+    "R6633",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7600"
    ],
    "reason": "Espectros nuevos de la búsqueda completa, por detrás de 2790 (2, 0) en la clasificación.",
    "text": "Tienen tres familias y partículas fraccionarias. No se estudiaron sus vacíos porque la clase se dejó al aparecer los modelos con cargas enteras."
@@ -2741,30 +2797,34 @@
    "id": "grandes",
    "parent": "z3z6",
    "type": "class",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelos con el Modelo Estándar dentro de un grupo mayor",
    "cases": "29 filas; 35 lecturas; 25 se rompen al Modelo Estándar",
-   "dates": "24 dic",
+   "dates": "24–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-larger-groups.md",
-    "R6600-R6605"
+    "R6600-R6605",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7605"
    ],
-   "reason": "Once lecturas pasan las pruebas baratas; el mejor en pares extra tiene 52. Quedaron atrás al llegar los modelos de carga entera.",
+   "reason": "Once lecturas pasan las pruebas baratas; el mejor en pares extra tiene 52. En reserva: quedaron sin estudiar al llegar los modelos de carga entera, no por un fallo.",
    "text": "En estos espectros el color forma parte de un SU(4) o SU(5) que los propios campos encendidos rompen. Se comprobó qué lecturas se rompen exactamente al Modelo Estándar, si las partículas extra ganan masa y si las fuerzas encajan con dos o tres masas elegidas."
   },
   {
    "id": "gr0",
    "parent": "grandes",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "B31 (0, 0)",
    "cases": "52 pares extra",
-   "dates": "24 dic",
+   "dates": "24–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-larger-groups.md",
-    "R6600-R6605"
+    "R6600-R6605",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7600"
    ],
    "reason": "Pasa las cinco pruebas baratas con 52 pares extra; quedó sin estudiar su vacío completo.",
    "text": "Grupo: SU(4) × SU(2)² × SU(3). La normalización de la hipercarga es 10/3. Dato propio: quedan ligeros a la fuerza dos tripletes débiles y un e; hay 9 acoplos directos para el top. Todos los modelos de esta lista llevan partículas de carga fraccionaria que tienen que hacerse pesadas."
@@ -2773,14 +2833,16 @@
    "id": "gr1",
    "parent": "grandes",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "A24 (2, 0), segunda hipercarga",
    "cases": "56 pares extra",
-   "dates": "24 dic",
+   "dates": "24–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-larger-groups.md",
-    "R6600-R6605"
+    "R6600-R6605",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7600"
    ],
    "reason": "Pasa las cinco pruebas baratas con 56 pares extra; quedó sin estudiar su vacío completo.",
    "text": "Grupo: SU(5) × SU(2)⁴. La normalización de la hipercarga es 10/3. Dato propio: la masa más baja que pide es solo 23 veces menor que la de la cuerda, la mejor de la lista; el top necesita un campo encendido. Todos los modelos de esta lista llevan partículas de carga fraccionaria que tienen que hacerse pesadas."
@@ -2789,14 +2851,16 @@
    "id": "gr2",
    "parent": "grandes",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "A20 (1, 0)",
    "cases": "56 pares extra",
-   "dates": "24 dic",
+   "dates": "24–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-larger-groups.md",
-    "R6600-R6605"
+    "R6600-R6605",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7600"
    ],
    "reason": "Pasa las cinco pruebas baratas con 56 pares extra; quedó sin estudiar su vacío completo.",
    "text": "Grupo: SU(3)² × SU(2)². La normalización de la hipercarga es 10/3. Dato propio: 4 acoplos directos para el top y dos masas elegidas. Todos los modelos de esta lista llevan partículas de carga fraccionaria que tienen que hacerse pesadas."
@@ -2805,14 +2869,16 @@
    "id": "gr3",
    "parent": "grandes",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "A20 (2, 0)",
    "cases": "56 pares extra",
-   "dates": "24 dic",
+   "dates": "24–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-larger-groups.md",
-    "R6600-R6605"
+    "R6600-R6605",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7600"
    ],
    "reason": "Pasa las cinco pruebas baratas con 56 pares extra; quedó sin estudiar su vacío completo.",
    "text": "Grupo: SU(3)² × SU(2)². La normalización de la hipercarga es 10/3. Dato propio: 2 acoplos directos para el top y dos masas elegidas. Todos los modelos de esta lista llevan partículas de carga fraccionaria que tienen que hacerse pesadas."
@@ -2821,14 +2887,16 @@
    "id": "gr4",
    "parent": "grandes",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "A10 (0, 0), segunda hipercarga",
    "cases": "60 pares extra",
-   "dates": "24 dic",
+   "dates": "24–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-larger-groups.md",
-    "R6600-R6605"
+    "R6600-R6605",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7600"
    ],
    "reason": "Pasa las cinco pruebas baratas con 60 pares extra; quedó sin estudiar su vacío completo.",
    "text": "Grupo: SU(4) × SU(2)³. La normalización de la hipercarga es 10/3. Dato propio: 6 acoplos directos para el top y dos masas elegidas. Todos los modelos de esta lista llevan partículas de carga fraccionaria que tienen que hacerse pesadas."
@@ -2837,14 +2905,16 @@
    "id": "gr5",
    "parent": "grandes",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "B31 (1, 0)",
    "cases": "61 pares extra",
-   "dates": "24 dic",
+   "dates": "24–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-larger-groups.md",
-    "R6600-R6605"
+    "R6600-R6605",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7600"
    ],
    "reason": "Pasa las cinco pruebas baratas con 61 pares extra; quedó sin estudiar su vacío completo.",
    "text": "Grupo: SU(4) × SU(2)² × SU(3). La normalización de la hipercarga es 10/3. Dato propio: el top necesita un campo encendido; el conjunto exacto deja dos dobletes sin masa. Todos los modelos de esta lista llevan partículas de carga fraccionaria que tienen que hacerse pesadas."
@@ -2853,14 +2923,16 @@
    "id": "gr6",
    "parent": "grandes",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "A20 (1, 0), segunda hipercarga",
    "cases": "61 pares extra",
-   "dates": "24 dic",
+   "dates": "24–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-larger-groups.md",
-    "R6600-R6605"
+    "R6600-R6605",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7600"
    ],
    "reason": "Pasa las cinco pruebas baratas con 61 pares extra; quedó sin estudiar su vacío completo.",
    "text": "Grupo: SU(3)² × SU(2)². La normalización de la hipercarga es 13/3. Dato propio: no tiene triplete débil neutro y pide una masa 600 000 veces menor que la de la cuerda. Todos los modelos de esta lista llevan partículas de carga fraccionaria que tienen que hacerse pesadas."
@@ -2869,14 +2941,16 @@
    "id": "gr7",
    "parent": "grandes",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "A1",
    "cases": "66 pares extra",
-   "dates": "24 dic",
+   "dates": "24–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-larger-groups.md",
-    "R6600-R6605"
+    "R6600-R6605",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7600"
    ],
    "reason": "Pasa las cinco pruebas baratas con 66 pares extra; quedó sin estudiar su vacío completo.",
    "text": "Grupo: SU(3) × SU(2)⁴. La normalización de la hipercarga es 13/3. Dato propio: queda un triplete débil ligero a la fuerza. Todos los modelos de esta lista llevan partículas de carga fraccionaria que tienen que hacerse pesadas."
@@ -2949,17 +3023,19 @@
    "id": "grx4",
    "parent": "grandes",
    "type": "class",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
-   "name": "A0, A22, B12 y B16",
+   "name": "A22, B12 y B16",
    "cases": "",
-   "dates": "24 dic",
+   "dates": "24–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-larger-groups.md",
-    "R6600-R6605"
+    "R6600-R6605",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7605"
    ],
-   "reason": "Las fuerzas fallan por 1,6 a 3,4 unidades aun con tres masas elegidas.",
-   "text": "La unidad es la inversa de la intensidad de la fuerza y el margen aceptado es 0,5. Son los fallos más pequeños de la lista."
+   "reason": "En reserva: las fuerzas siguen fallando con todas las masas libres, salvo que pares con color o con carga fraccionaria pesen entre 10³ y 10¹¹ GeV.",
+   "text": "Con tres masas elegidas fallaban por 1,7 a 3,4 unidades; el margen aceptado es 0,5. Falta mirar si ese color ligero haría desintegrarse al protón: si no une quarks con leptones, pasaría a abierto. Cálculo a un lazo, un programa."
   },
   {
    "id": "grx5",
@@ -2967,15 +3043,17 @@
    "type": "class",
    "state": "apartado",
    "certainty": "calculado con código",
-   "name": "A3, A7, A32, A26, A28, A34, B26, A10, B4, B50 y A25",
+   "name": "A7, A32, A26, A28, A34, B26, A10, B4, B50 y A25",
    "cases": "",
-   "dates": "24 dic",
+   "dates": "24–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-larger-groups.md",
-    "R6600-R6605"
+    "R6600-R6605",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7605"
    ],
-   "reason": "Las fuerzas fallan por entre 7,2 y 20,6 unidades.",
-   "text": "Once filas muy lejos de encajar aunque se elijan tres masas. El margen aceptado es 0,5."
+   "reason": "Las fuerzas fallan por mucho: A7, A25 y A32 también con todas las masas libres; las demás no se pudieron repetir.",
+   "text": "Con tres masas elegidas fallaban por entre 7,2 y 20,6 unidades; el margen aceptado es 0,5. Para A26, A28, A34, B26, A10, B4 y B50 los pares no están guardados, y la prueba con todas las masas libres queda pendiente."
   },
   {
    "id": "grx6",
@@ -3029,17 +3107,19 @@
    "id": "zs2",
    "parent": "z3z6",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "B41",
    "cases": "desde 57 pares extra",
-   "dates": "24 dic",
+   "dates": "24–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-z3xz6-siblings.md",
-    "R6570-R6576"
+    "R6570-R6576",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7605"
    ],
-   "reason": "Cae en las pruebas baratas: las fuerzas fallan por 3,4.",
-   "text": "Forma parte de la primera muestra, 837 modelos con 33 espectros de tres familias. La normalización de su hipercarga es 16/3, lejos del 10/3 que facilita la unión de las fuerzas con niveles 2 y 2."
+   "reason": "En reserva: las fuerzas fallan por 3,4 con tres masas, y con todas libres solo pasan si hay color o carga fraccionaria ligeros.",
+   "text": "Forma parte de la primera muestra, 837 modelos con 33 espectros de tres familias. La normalización de su hipercarga es 16/3, lejos del 10/3 que facilita la unión de las fuerzas con niveles 2 y 2. Falta mirar si ese color ligero haría desintegrarse al protón: si no une quarks con leptones, pasaría a abierto. Cálculo a un lazo, un programa."
   },
   {
    "id": "zs3",
@@ -3063,15 +3143,68 @@
    "type": "model",
    "state": "apartado",
    "certainty": "calculado con código",
-   "name": "A6 con proporción 19/3 y 22/3, A20, A31, A37 y B26",
+   "name": "A6 con proporción 22/3, A20, A31, A37 y B26",
    "cases": "desde 46 pares extra",
-   "dates": "24 dic",
+   "dates": "24–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-z3xz6-siblings.md",
-    "R6570-R6576"
+    "R6570-R6576",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7605"
    ],
-   "reason": "Cae en las pruebas baratas: las fuerzas fallan por entre 1,7 y 10,8.",
-   "text": "Forma parte de la primera muestra, 837 modelos con 33 espectros de tres familias. La normalización de su hipercarga es 19/3 y 22/3, lejos del 10/3 que facilita la unión de las fuerzas con niveles 2 y 2."
+   "reason": "Siguen apartados: las fuerzas fallan por 1,2 a 14,4 unidades también con todas las masas libres.",
+   "text": "Forma parte de la primera muestra, 837 modelos con 33 espectros de tres familias. La normalización de su hipercarga es 22/3, lejos del 10/3 que facilita la unión de las fuerzas con niveles 2 y 2. Repetido el 25 de diciembre con todas las masas y la de las supercompañeras libres, a un lazo."
+  },
+  {
+   "id": "grA0",
+   "parent": "grandes",
+   "type": "model",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "A0",
+   "cases": "",
+   "dates": "25 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7605",
+    "agents/opus-5.5-high/reports/local-larger-groups.md"
+   ],
+   "reason": "Abierto: con todas las masas libres las fuerzas fallan solo por 0,24, dentro del margen de 0,5.",
+   "text": "Estaba apartado porque con tres masas elegidas como máximo fallaba por 1,6. Ese tope era un criterio nuestro. Es la única de 32 filas que pasa así. Cálculo a un lazo, un programa; nadie ha buscado su vacío."
+  },
+  {
+   "id": "grA3",
+   "parent": "grandes",
+   "type": "model",
+   "state": "en reserva",
+   "certainty": "calculado con código",
+   "name": "A3",
+   "cases": "",
+   "dates": "25 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7605",
+    "agents/opus-5.5-high/reports/local-larger-groups.md"
+   ],
+   "reason": "En reserva: las fuerzas siguen fallando con todas las masas libres, salvo que pares con color o con carga fraccionaria sean ligeros.",
+   "text": "Falta mirar si ese color ligero haría desintegrarse al protón: si no une quarks con leptones, pasaría a abierto. Cálculo a un lazo, un programa."
+  },
+  {
+   "id": "zsA6",
+   "parent": "z3z6",
+   "type": "model",
+   "state": "en reserva",
+   "certainty": "calculado con código",
+   "name": "A6 (1, 1) con proporción 19/3",
+   "cases": "",
+   "dates": "25 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7605",
+    "agents/opus-5.5-high/reports/local-z3xz6-siblings.md"
+   ],
+   "reason": "En reserva: las fuerzas siguen fallando con todas las masas libres, salvo que pares con color o con carga fraccionaria sean ligeros.",
+   "text": "Falta mirar si ese color ligero haría desintegrarse al protón: si no une quarks con leptones, pasaría a abierto. Cálculo a un lazo, un programa."
   },
   {
    "id": "a2c",
@@ -3300,10 +3433,16 @@
     "R7384",
     "R7385",
     "agents/opus-5.5-high/reports/local-z4r-e16b.md",
-    "R7440-R7446"
+    "R7440-R7446",
+    "agents/opus-5.5-high/reports/e16b-couplings.md",
+    "R7550-R7556",
+    "agents/opus-5.5-high/reports/local-z4r-scan.md",
+    "R7470-R7475",
+    "agents/opus-5.5-high/reports/twist-phase.md",
+    "R7577"
    ],
-   "reason": "En los dos queda prohibida la masa del Higgs y la desintegración del protón. En E16B8B al equilibrio le sobra una condición; el contenido 10 está sin decidir.",
-   "text": "Es la simetría que se suele añadir a mano al Modelo Estándar supersimétrico, y aquí sale del espacio interno. En E16B8B se han recorrido todas las elecciones de campos: sobra siempre al menos una condición, con coeficientes cualesquiera. El margen es de una sola, así que un coeficiente real nulo lo cambiaría; se están calculando. Ninguno de los dos tiene un acoplo directo que dé masa a un solo quark. Con esta simetría exacta, además, no hay forma conocida de romper la supersimetría con una fuerza oculta."
+   "reason": "En los dos queda prohibida la masa del Higgs y la desintegración del protón. En E16B8B al equilibrio le sobra una condición, también con los coeficientes exactos; el contenido 10 está sin decidir.",
+   "text": "Es la simetría que se suele añadir a mano al Modelo Estándar supersimétrico, y aquí sale del espacio interno. En E16B8B se han recorrido todas las elecciones de campos: sobra siempre al menos una condición, con coeficientes cualesquiera. El margen es de una sola, así que un coeficiente real nulo lo cambiaría; calculados los de tres y cuatro campos y parte de los de cinco, no cae. De 26 modelos con esta simetría por construcción, solo estos dos la tienen limpia; los otros 24 quedan ordenados detrás, no apartados. Ninguno de los dos tiene un acoplo directo que dé masa a un solo quark. Con esta simetría exacta, además, no hay forma conocida de romper la supersimetría con una fuerza oculta."
   },
   {
    "id": "regla2",
@@ -3335,10 +3474,12 @@
    "dates": "25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/higher-couplings.md",
-    "R7230-R7234"
+    "R7230-R7234",
+    "agents/opus-5.5-high/reports/twist-phase.md",
+    "R7573"
    ],
    "reason": "En el contenido 28, uno de cada cuatro términos permitidos vale exactamente cero. Los demás son de tamaño normal, entre 0,8 y 2,5.",
-   "text": "Hasta ahora esos números se sorteaban. El tamaño era razonable, pero el patrón de ceros no se conocía. Al ponerlo, los quarks bottom y strange salen más ligeros y nada de lo descartado se recupera. En el contenido 2 un control falla: algunos signos relativos no son fiables y queda por arreglar. Para cinco campos falta un tercio de los términos, y para siete u ocho el método aún no sirve."
+   "text": "Hasta ahora esos números se sorteaban. El tamaño era razonable, pero el patrón de ceros no se conocía. Al ponerlo, los quarks bottom y strange salen más ligeros y nada de lo descartado se recupera. En el contenido 2 fallaba un control de signos; el 25 de diciembre se encontró la fase que faltaba y ahora pasa. Para cinco campos falta un tercio de los términos, y para siete u ocho el método aún no sirve."
   },
   {
    "id": "c169",
@@ -3438,9 +3579,11 @@
     "agents/opus-5.5-high/reports/local-skeptic-3.md",
     "R6858",
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
-    "R7100"
+    "R7100",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7600"
    ],
-   "reason": "Abierto, más débil: junta Higgs protegido, tres familias y pares pesados, pero así el protón se desintegra por la vía rápida.",
+   "reason": "Abierto: junta Higgs protegido, tres familias y pares pesados, pero en ese conjunto el protón se desintegra por la vía rápida y el equilibrio no se cumple.",
    "text": "Es el de menos pares de más de la muestra: 7 d, 5 L, 2 e y 1 u. Lo consigue con una fuerza débil derecha que se rompe cerca de 3·10¹² GeV. En ese conjunto las fuerzas fallan por 0,6 y el equilibrio completo no se cumple. Hay que elegir dos cantidades, no una como se dijo. Que las fuerzas encajen no es señal: lo logran entre el 27 % y el 39 % de mil contenidos inventados. Sin la ayuda de esa fuerza es imposible con tres campos por término; con cuatro está abierto."
   },
   {
@@ -3473,10 +3616,12 @@
     "R6720-R6727",
     "R6740-R6745",
     "R7030-R7035",
-    "R7050-R7054"
+    "R7050-R7054",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7600"
    ],
    "reason": "Apartado: con los coeficientes reales y la regla de la media vuelta hay equilibrios hasta grado 9, pero ninguno de los hallados sirve.",
-   "text": "Tiene exactamente un acoplo directo para el top, de valor 1,12 veces la intensidad de las fuerzas. Solo una paridad de materia cuida del protón. Sobran 9 pares d, 8 L, 7 e, un sextete de color y un triplete débil. Rehecho con los números calculados de verdad, el sextete queda sin masa en 67 de 67 equilibrios de grado 8 y 9, y ninguno tiene a la vez todos los pares pesados, las tres familias y el Higgs del top. Los vacíos anteriores eran de una energía con números sorteados. No es una imposibilidad: la búsqueda fue corta y los términos de seis campos o más siguen sorteados. Tampoco tiene fuerza oculta que rompa la supersimetría."
+   "text": "Tiene exactamente un acoplo directo para el top, de valor 1,12 veces la intensidad de las fuerzas. Solo una paridad de materia cuida del protón. Sobran 9 pares d, 8 L, 7 e, un sextete de color y un triplete débil. Rehecho con los números calculados de verdad, el sextete queda sin masa en 67 de 67 equilibrios de grado 8 y 9, y ninguno tiene a la vez todos los pares pesados, las tres familias y el Higgs del top. Los vacíos anteriores eran de una energía con números sorteados. No es una imposibilidad: la búsqueda fue corta y los términos de seis campos o más siguen sorteados. Lo que lo aparta es el sextete sin masa en equilibrios verdaderos, un fallo medido; que no tenga fuerza oculta útil ya no cuenta como motivo."
   },
   {
    "id": "c28v6",
@@ -3719,11 +3864,11 @@
    "id": "c51",
    "parent": "a2cont",
    "type": "model",
-   "state": "apartado",
+   "state": "abierto",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "Contenido 51",
    "cases": "29 pares extra; 5 masas elegidas o más",
-   "dates": "24 dic",
+   "dates": "24–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-51.md",
     "R6950-R6952",
@@ -3732,10 +3877,12 @@
     "R6842",
     "R7070-R7075",
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
-    "R7098"
+    "R7098",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7601"
    ],
-   "reason": "Apartado: protege al protón del todo, pero las fuerzas piden cinco masas elegidas o más y los neutrinos salen demasiado pesados.",
-   "text": "Su simetría de orden 3 (número bariónico más leptónico menos dos veces la hipercarga) prohíbe a todos los órdenes que el protón se desintegre en un leptón. El top tiene un único acoplo directo, 1,26 veces la intensidad de las fuerzas. Si todo el color extra pesa más de 10¹⁶ GeV, las fuerzas fallan por 2,3 o más se elija lo que se elija. No está descartado: el límite de masas elegidas es un criterio nuestro."
+   "reason": "Abierto otra vez: protege al protón del todo y lo que lo apartaba era nuestro límite de masas elegidas. Queda un fallo medido por resolver: los neutrinos salen demasiado pesados.",
+   "text": "Su simetría de orden 3 (número bariónico más leptónico menos dos veces la hipercarga) prohíbe a todos los órdenes que el protón se desintegre en un leptón. El top tiene un único acoplo directo, 1,26 veces la intensidad de las fuerzas. Si todo el color extra pesa más de 10¹⁶ GeV, las fuerzas fallan por 2,3 o más se elija lo que se elija. No está descartado: el límite de masas elegidas es un criterio nuestro. Reabierto el 25 de diciembre: cuántas masas se eligen ordena los modelos, no los aparta. En siete vacíos exactos el neutrino más pesado sale de un término de 3 a 6 campos, y harían falta de 13 a 24; hay una salida sin probar, por otro tipo de término."
   },
   {
    "id": "c51v",
@@ -3835,21 +3982,23 @@
    "id": "c18",
    "parent": "a2cont",
    "type": "model",
-   "state": "descartado",
+   "state": "apartado",
    "certainty": "calculado con código",
    "name": "Contenido 18",
    "cases": "23 pares extra",
-   "dates": "24 dic",
+   "dates": "24–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-16-18.md",
     "R7091",
     "R7092",
     "R7096",
     "issue #857",
-    "R6843"
+    "R6843",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7600"
    ],
-   "reason": "Cae por el top: no hay acoplo por debajo de dos campos encendidos, mientras el bottom sí es directo.",
-   "text": "El top saldría más ligero que el bottom, al revés que en la naturaleza. Las reglas son exactas; el tamaño de lo que aparece a dos campos es una estimación. Sus fuerzas sí encajaban con tres masas elegidas."
+   "reason": "Apartado, ya no descartado: el top no tiene acoplo por debajo de dos campos encendidos, mientras el bottom sí es directo.",
+   "text": "El top saldría más ligero que el bottom, al revés que en la naturaleza. Las reglas son exactas; el tamaño de lo que aparece a dos campos es una estimación. Sus fuerzas sí encajaban con tres masas elegidas. Con campos de 0,6 y coeficiente 1,5 el top llegaría a 0,54: es una estimación en contra, no una prueba."
   },
   {
    "id": "c27",
@@ -4247,7 +4396,7 @@
    "id": "x551v",
    "parent": "x551D40",
    "type": "vacuum",
-   "state": "apartado",
+   "state": "abierto",
    "certainty": "calculado con código",
    "name": "Vacío de 551D40 hasta grado 6",
    "cases": "dos programas de acuerdo",
@@ -4259,10 +4408,13 @@
     "agents/opus-5.5-high/reports/local-wide-tests.md",
     "R6896",
     "R6897",
-    "agents/opus-5.5-high/reports/a2cubed-filters-91.md"
+    "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7601",
+    "R7604"
    ],
-   "reason": "Es un equilibrio real con tres familias, pero el Higgs del top es pesado y con términos de siete campos el top desaparece.",
-   "text": "Dos programas coinciden en sus 597 términos de energía. El término de masa del Higgs vale 4·10¹³ GeV y el triplete de color más ligero 8·10¹³ GeV, demasiado poco para el protón. Su energía, 3·10⁻²², queda por encima de la norma nueva. Hay un segundo punto mejor, ya rehecho con energía 10⁻³²: el Higgs pesa 10¹¹ GeV sin ajustar nada, y masas y familias salen bien en el 17 % de los sorteos. Revisado con 34 cifras aguanta (energía 10⁻⁶⁸). Falta subirlo a grado 7, donde el primero perdió el top."
+   "reason": "Abierto por su segundo punto: equilibrio comprobado con tres familias y el Higgs en 10¹¹ GeV sin ajustar. El primer punto no era un equilibrio fino y perdía el top.",
+   "text": "Dos programas coinciden en sus 597 términos de energía. El término de masa del Higgs vale 4·10¹³ GeV y el triplete de color más ligero 8·10¹³ GeV, demasiado poco para el protón. Su energía, 3·10⁻²², queda por encima de la norma nueva. Hay un segundo punto mejor, ya rehecho con energía 10⁻³²: el Higgs pesa 10¹¹ GeV sin ajustar nada, y masas y familias salen bien en el 17 % de los sorteos. Revisado con 34 cifras aguanta (energía 10⁻⁶⁸). Falta subirlo a grado 7, donde el primero perdió el top. Reabierto el 25 de diciembre. Con cinco números elegidos reproduce 10 de 13 cosas medidas en el 17 % de los sorteos. El protón queda al borde por una de las vías lentas, y faltan por calcular la otra, los neutrinos y el grado 7."
   },
   {
    "id": "xBA9v",
@@ -4355,10 +4507,12 @@
     "agents/opus-5.5-high/reports/local-e62f-set.md",
     "R7450-R7458",
     "agents/opus-5.5-high/reports/e62f-check.md",
-    "R7540-R7547"
+    "R7540-R7547",
+    "agents/opus-5.5-high/reports/local-hidden-invariants.md",
+    "R7460-R7466"
    ],
    "reason": "Abierto: dos programas hallan equilibrio, uno hasta grado 10, y el protón está prohibido de forma exacta; quedan dos pares d sin masa y fallan fuerzas y neutrinos.",
-   "text": "Partículas de más: 6 d, 3 L, 2 e y 1 Q. Su simetría es B + L contado de tres en tres: prohíbe la desintegración del protón hacia partículas conocidas por las tres vías. Los dos programas coinciden en el espectro y en el equilibrio de grado 8, y discrepan en una cosa, que queda escrita: el primero cuenta todas las partículas de más como pesadas; el segundo, contando solo hasta donde el equilibrio está resuelto, deja dos pares d sin masa. Las fuerzas fallan por 5 o más y los neutrinos salen demasiado pesados. Sus campos valen 1,2 a 1,4 en unidades de la cuerda, donde los términos desconocidos pesan tanto como los conocidos."
+   "text": "Partículas de más: 6 d, 3 L, 2 e y 1 Q. Su simetría es B + L contado de tres en tres: prohíbe la desintegración del protón hacia partículas conocidas por las tres vías. Los dos programas coinciden ya en todo: la autora del primero confirmó la cuenta del segundo, y quedan dos pares d sin masa. Un cálculo a todo orden dice que ningún conjunto de campos lo arregla; depende de hipótesis sin comprobar y su autora lo está repitiendo tras hallar un defecto en una regla, así que está sin confirmar. Las fuerzas fallan por 5 o más y los neutrinos salen demasiado pesados. Sus campos valen 1,2 a 1,4 en unidades de la cuerda, donde los términos desconocidos pesan tanto como los conocidos."
   },
   {
    "id": "x5FFD60",
@@ -4469,16 +4623,18 @@
    "id": "xF7127F",
    "parent": "w290",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelo F7127F",
    "cases": "14 pares extra; 0 de 12 variantes",
    "dates": "25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-wide2-filters.md",
-    "R7313"
+    "R7313",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7600"
    ],
-   "reason": "Apartado: protege al protón, pero en todas sus variantes algún par queda sin masa.",
+   "reason": "En reserva: con la simetría exacta que protege al protón, en todas sus variantes algún par queda sin masa; sin exigirla exacta no se ha mirado.",
    "text": "Se miró hasta seis campos por término, y hasta ocho para los pares e. Es un programa sin certificado exacto."
   },
   {
@@ -4501,17 +4657,19 @@
    "id": "w2seis",
    "parent": "w290",
    "type": "class",
-   "state": "en reserva",
+   "state": "abierto",
    "certainty": "calculado con código",
    "name": "Nueve que piden seis masas elegidas",
    "cases": "13 a 20 pares extra",
    "dates": "25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-wide2-filters.md",
-    "R7310"
+    "R7310",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7601"
    ],
-   "reason": "En reserva: solo tienen paridad de materia y necesitan elegir seis masas para unir las fuerzas.",
-   "text": "Con tantas masas elegidas el encaje no dice nada. No se les han pasado las cotas."
+   "reason": "Abiertos: solo tienen paridad de materia y unir las fuerzas pide elegir seis masas. Eso los ordena detrás de otros; no los aparta.",
+   "text": "No tienen ningún fallo medido ni matemático calculado. No se les han pasado las cotas ni se ha buscado su vacío."
   },
   {
    "id": "w2fuera",
@@ -4561,10 +4719,12 @@
     "agents/opus-5.5-high/reports/e62f-check.md",
     "R7542",
     "agents/opus-5.5-high/reports/local-e62f-set.md",
-    "R7456"
+    "R7456",
+    "agents/opus-5.5-high/reports/rotation-conjecture.md",
+    "R7580-R7587"
    ],
    "reason": "«Coeficientes cualesquiera, luego todo término apagado» no es una cota cuando una simetría oculta ata unos coeficientes con otros.",
-   "text": "En el vacío de B565D9 con top hay 1524 términos encendidos, y cada grupo de campos ocultos suma cero por separado. En E62FC0 pasa lo mismo con cinco combinaciones. Varios veredictos se apoyaban en aquel razonamiento y llevan aviso: el del contenido 27, el de 9096D4 y el de los 72 conjuntos con Higgs protegido. Hay que rehacerlos escribiendo la energía en las combinaciones que la simetría deja invariantes."
+   "text": "En el vacío de B565D9 con top hay 1524 términos encendidos, y cada grupo de campos ocultos suma cero por separado. En E62FC0 pasa lo mismo con cinco combinaciones. Varios veredictos se apoyaban en aquel razonamiento y llevan aviso: el del contenido 27, el de 9096D4 y el de los 72 conjuntos con Higgs protegido. Hay que rehacerlos escribiendo la energía en las combinaciones que la simetría deja invariantes. El 25 de diciembre se precisó: en los dos vacíos de B565D9 un giro de las fuerzas ocultas apaga todos los términos. Pero la regla general que lo garantizaría es falsa tal como se escribió, y solo vale en casos concretos."
   },
   {
    "id": "xB565v18",
@@ -4577,10 +4737,15 @@
    "dates": "25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/b565-top-rule.md",
-    "R7514-R7516"
+    "R7514-R7516",
+    "agents/opus-5.5-high/reports/b565-degree9.md",
+    "R7560",
+    "R7564",
+    "agents/opus-5.5-high/reports/rotation-conjecture.md",
+    "R7586"
    ],
-   "reason": "Equilibrio comprobado condición por condición (energía 10⁻⁶⁰), top de 0,79 y todos los pares pesados; fallan las fuerzas por 3,0, el protón y el quark up.",
-   "text": "Son los primeros de la familia con el top y todas las partículas de más pesadas a la vez. Están rotas todas las fuerzas ocultas. La masa del Higgs sale de 4000 GeV en uno. Al añadir términos de nueve campos sorteados no se ha encontrado un equilibrio cercano, y un paseo directo a grado 9 conserva el top pero deja un par d sin masa. Los términos de cinco campos o más son sorteados. Un programa."
+   "reason": "Equilibrio comprobado condición por condición (energía 10⁻⁶⁰), top de 0,79 y todos los pares pesados; con las masas calculadas fallan las fuerzas por 3,0, el protón y el quark up.",
+   "text": "Son los primeros de la familia con el top y todas las partículas de más pesadas a la vez. Están rotas todas las fuerzas ocultas. La masa del Higgs sale de 4000 GeV en uno. Rehechos desde cero con 40 cifras y guardados con los nombres de los campos, tras no reproducirlos otra máquina. El primero sigue a grado 9 y 10; el segundo no. En los dos, un giro de las fuerzas ocultas apaga todos los términos de la energía. Los términos de cinco campos o más son sorteados. Un programa."
   },
   {
    "id": "xE62v",
@@ -4599,7 +4764,7 @@
     "R7457"
    ],
    "reason": "Resueltos con energía por debajo de 10⁻¹³⁰ por dos programas (el de grado 8); en todos quedan dos pares d sin masa si se cuenta hasta donde el equilibrio vale.",
-   "text": "Con 37 campos el equilibrio no pasa de grado 8, por un término de nueve campos que no puede cancelarse. Encendiendo nueve campos más llega a grado 9 y 10. En un caso de grado 10 el Higgs ligero es el del top, con acoplo 1,26, pero faltan dos pares d, un e y la masa del quark up. Las fuerzas fallan por 5 a 16. Los coeficientes de cuatro campos o más son sorteados y los campos valen más que la unidad de la cuerda: nada aquí es una predicción de masas."
+   "text": "Con 37 campos el equilibrio no pasa de grado 8, por un término de nueve campos que no puede cancelarse. Encendiendo nueve campos más llega a grado 9 y 10. En un caso de grado 10 el Higgs ligero es el del top, con acoplo 1,26, pero faltan dos pares d, un e y la masa del quark up. Las fuerzas fallan por 5 a 16. Los coeficientes de cuatro campos o más son sorteados y los campos valen más que la unidad de la cuerda: nada aquí es una predicción de masas. El desacuerdo sobre las masas quedó resuelto a favor de esta cuenta."
   },
   {
    "id": "cond",
@@ -4621,7 +4786,7 @@
    "id": "cond551",
    "parent": "cond",
    "type": "condition",
-   "state": "apartado",
+   "state": "resultado",
    "certainty": "calculado con código",
    "name": "El mejor caso, probado: la fuerza oculta de 551D40",
    "cases": "28 vacíos con campos pequeños; 15 con campos grandes",
@@ -4630,10 +4795,12 @@
     "agents/opus-5.5-high/reports/551d-su3.md",
     "R7520-R7527",
     "agents/opus-5.5-high/reports/hidden-condense.md",
-    "R7266"
+    "R7266",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7600"
    ],
-   "reason": "Apartado: con campos pequeños la constante que hace falta es exactamente cero; cuando no lo es, los campos valen más que la escala de la cuerda.",
-   "text": "Puesta a mano, esa constante daría un mínimo con supercompañeras de unos 6·10⁵ GeV y energía negativa. En el modelo no sale. No es una imposibilidad: quedan dos clases sin andar, y los modelos F49693 y 1AC4FB, con una fuerza parecida, están sin tocar. De paso se vio que el límite de 10⁻³⁰ no bastaba para dar por bueno un equilibrio."
+   "reason": "Resultado sobre un mecanismo, no sobre el modelo: con campos pequeños la constante que hace falta es exactamente cero; cuando no lo es, los campos valen más que la escala de la cuerda.",
+   "text": "Puesta a mano, esa constante daría un mínimo con supercompañeras de unos 6·10⁵ GeV y energía negativa. En el modelo no sale. No es una imposibilidad: quedan dos clases sin andar, y los modelos F49693 y 1AC4FB, con una fuerza parecida, están sin tocar. De paso se vio que el límite de 10⁻³⁰ no bastaba para dar por bueno un equilibrio. Que este mecanismo falle no aparta el modelo: pedir que una fuerza oculta explique la rotura de la supersimetría es una suposición nuestra."
   },
   {
    "id": "sal3",
@@ -4650,6 +4817,61 @@
    ],
    "reason": "Una simetría exacta de orden 3 sí puede prohibir la masa del Higgs si quedan ligeras ciertas parejas; ninguno de los casos tiene el equilibrio resuelto.",
    "text": "La regla está demostrada a mano y comprobada en 783 conjuntos: uno más las parejas ligeras de leptones menos las de quarks tiene que ser múltiplo de tres. El conjunto más pequeño es una pareja de quarks. Pasan las pruebas con una masa elegida 551D40 y 2F95BE, con todo lo nuevo cerca de 10¹⁰ GeV, y 25B5D2, con quarks y leptones nuevos entre 2,4 y 10 TeV. La prueba de las fuerzas no distingue: la pasa el 18 % de unos contenidos inventados. En 551D40 esa misma simetría anula la constante que haría falta para romper la supersimetría."
+  },
+  {
+   "id": "xB565v10",
+   "parent": "xB565D9",
+   "type": "vacuum",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "El primer vacío de B565D9, seguido hasta grado 10",
+   "cases": "clase 18; 3 sorteos; 10 de 13 medidas con 5 números elegidos",
+   "dates": "25 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/b565-degree9.md",
+    "R7560-R7569",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7602-R7604",
+    "R7609"
+   ],
+   "reason": "Equilibrio comprobado con 34 cifras hasta grado 10, con el top, su Higgs ligero y todos los pares pesados. Lo que falla depende del punto, y ningún punto lo pasa todo todavía.",
+   "text": "El grado 9 no estaba obstruido: fallaba una sola condición, que se quita apagando un campo diminuto. Las fuerzas, el protón por la vía lenta y la masa del quark up cambian mucho al moverse por las direcciones libres: un descenso lleva el cociente up/top de 10⁻¹⁴ a 2·10⁻⁵ y el protón de 10¹⁸ a 10⁶ veces el límite, a costa de empeorar otras cosas. Eligiendo masas, las fuerzas se unen con dos y el protón pasa subiendo tres tripletes de color; eso pide en realidad otro punto de la misma rama, que nadie ha buscado. Fallan siempre el quark up y la escala de los neutrinos. Los términos de cinco campos o más son sorteados. Un programa."
+  },
+  {
+   "id": "fase4",
+   "parent": "a2c",
+   "type": "condition",
+   "state": "candidato",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "El signo de los términos con cuatro campos de giro",
+   "cases": "tres contenidos; 8, 4 y 20 términos no nulos",
+   "dates": "25 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/twist-phase.md",
+    "R7570-R7577",
+    "agents/opus-5.5-high/reports/e16b-couplings.md",
+    "R7551"
+   ],
+   "reason": "Candidato a arreglo: faltaba una fase en la cuenta, y con ella el control pasa en los tres contenidos sin ajustar ningún signo. Falta una comprobación independiente.",
+   "text": "Los campos de giro viven en los puntos fijos del espacio interno. Al calcular un término de la energía con cuatro de ellos, el signo dependía de cómo se repartía la cuenta. Faltaba la fase del campo que se coloca en el infinito. Con ella, el control de simetría baja de 1,77 a 2·10⁻¹⁶ en E16B8B y de 0,89 a 10⁻¹⁶ en el contenido 2. No se hizo la prueba prevista con el intercambio de una partícula de fuerza, así que el veredicto es «fijado salvo un signo por clase». En el contenido 2 solo 2 de 20 términos se calcularon directamente, y hay 5 signos que el control no ve. Sale además la primera fórmula para cuatro campos de giro y uno normal: de los cuatro términos de cinco campos de E16B8B, uno es cero, uno vale −1,417 y dos no se pudieron determinar."
+  },
+  {
+   "id": "rotacion",
+   "parent": "a2c",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "La regla del giro: ¿basta buscar vacíos con todos los términos apagados?",
+   "cases": "tres ejemplos exactos; tres casos demostrados en papel",
+   "dates": "25 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/rotation-conjecture.md",
+    "R7580-R7587",
+    "agents/opus-5.5-high/reports/local-hidden-invariants.md",
+    "R7460"
+   ],
+   "reason": "Tal como se escribió es falsa; vale en tres casos concretos, demostrados en papel y sin formalizar.",
+   "text": "La idea: si en un equilibrio los términos de la energía se cancelan entre sí, un giro de las fuerzas ocultas lo llevaría a otro donde todos están apagados, y bastaría buscar esos. Dos ejemplos exactos lo desmienten: uno cuando el giro debe conservar el equilibrio de cargas, otro con dos fuerzas ocultas y campos cargados bajo las dos. Sí vale si no hay término de Fayet-Iliopoulos, o si el grupo oculto es de los sencillos (solo singletes y dobletes de una fuerza), que según su informe es el caso de E62FC0. Consecuencia: los «no hay vacío» sacados de árboles con términos apagados pierden apoyo en modelos con campos cargados bajo dos fuerzas ocultas, como B565D9. La prueba usa teoremas clásicos que su autor nombra y no abrió. Un programa, sin revisar."
   },
   {
    "id": "geo",
@@ -5070,17 +5292,19 @@
    "id": "gol1010",
    "parent": "golay",
    "type": "model",
-   "state": "apartado",
+   "state": "abierto",
    "certainty": "calculado con código",
    "name": "Red 1010, proporciones 14/3 y 8/3",
    "cases": "",
-   "dates": "24 dic",
+   "dates": "24–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-dot-three-vacua.md",
-    "R6430-R6439"
+    "R6430-R6439",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7600"
    ],
-   "reason": "Solo encaja las fuerzas si tres parejas de tripletes de color son ligeras, lo que pone en peligro al protón.",
-   "text": "Con todos los tripletes pesados las fuerzas fallan por 5,9 unidades, cuando el margen es 0,5."
+   "reason": "Abierto: encaja las fuerzas si tres parejas de tripletes de color son ligeras; nadie ha calculado si eso desintegra al protón.",
+   "text": "Con todos los tripletes pesados las fuerzas fallan por 5,9 unidades, cuando el margen es 0,5. Depende de si esos tripletes se acoplan a la vez a dos quarks y a un quark con un leptón."
   },
   {
    "id": "gol0110",
@@ -5785,7 +6009,7 @@
    "id": "n1",
    "parent": "ct",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Contenido 1",
    "cases": "19 pares extra; 153 campos neutros",
@@ -5825,7 +6049,7 @@
    "id": "n3",
    "parent": "ct",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Contenido 3",
    "cases": "17 pares extra; 114 campos neutros",
@@ -5845,7 +6069,7 @@
    "id": "n4",
    "parent": "ct",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Contenido 4",
    "cases": "16 pares extra; 141 campos neutros",
@@ -5885,7 +6109,7 @@
    "id": "n7",
    "parent": "ct",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Contenido 7",
    "cases": "20 pares extra; 128 campos neutros",
@@ -5905,7 +6129,7 @@
    "id": "n8",
    "parent": "ct",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Contenido 8",
    "cases": "19 pares extra; 88 campos neutros",
@@ -5960,16 +6184,19 @@
     "R7384",
     "R7445",
     "R7446",
-    "agents/opus-5.5-high/reports/local-plane-exchange.md"
+    "agents/opus-5.5-high/reports/local-plane-exchange.md",
+    "agents/opus-5.5-high/reports/local-z4r-scan.md",
+    "R7473",
+    "R7474"
    ],
    "reason": "Abierto: una simetría del espacio interno prohíbe la masa del Higgs y salva al protón, pero falta el equilibrio y no hay un top único.",
-   "text": "Partículas de más: 8 d, 7 L, 6 e, 2 tripletes débiles. El Modelo Estándar es una fuerza aparte. El bottom también es directo. En equilibrio puede conservar la paridad de materia. Con 42 campos encendidos todo lo demás puede pesar. De sus seis variantes limpias solo una deja masa a las tres familias de tipo d. En ella un conjunto de 25 campos tiene 14 condiciones para 14 direcciones libres, pero con diez campos por término deja doce partículas de más sin pareja. Sin decidir."
+   "text": "Partículas de más: 8 d, 7 L, 6 e, 2 tripletes débiles. El Modelo Estándar es una fuerza aparte. El bottom también es directo. En equilibrio puede conservar la paridad de materia. Con 42 campos encendidos todo lo demás puede pesar. De sus seis variantes limpias solo una deja masa a las tres familias de tipo d. En ella un conjunto de 25 campos tiene 14 condiciones para 14 direcciones libres, pero con diez campos por término deja doce partículas de más sin pareja. Sin decidir. Repasadas sus seis variantes limpias, cinco no pueden dar masa a las tres familias de tipo d; la sexta sigue sin decidir tras dos horas de búsqueda."
   },
   {
    "id": "n11",
    "parent": "ct",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Contenido 11",
    "cases": "24 pares extra; 109 campos neutros",
@@ -6069,7 +6296,7 @@
    "id": "n17",
    "parent": "ct",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Contenido 17",
    "cases": "25 pares extra; 109 campos neutros",
@@ -6129,7 +6356,7 @@
    "id": "n21",
    "parent": "ct",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Contenido 21",
    "cases": "24 pares extra; 122 campos neutros",
@@ -6169,7 +6396,7 @@
    "id": "n23",
    "parent": "ct",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Contenido 23",
    "cases": "24 pares extra; 128 campos neutros",
@@ -6229,11 +6456,11 @@
    "id": "n26",
    "parent": "c3",
    "type": "model",
-   "state": "apartado",
+   "state": "abierto",
    "certainty": "calculado con código",
    "name": "Contenido 26",
    "cases": "27 pares extra; 110 campos neutros",
-   "dates": "24 dic",
+   "dates": "24–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
@@ -6241,9 +6468,11 @@
     "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522",
-    "R7102"
+    "R7102",
+    "R7601",
+    "agents/opus-5.5-high/reports/chosen-review.md"
    ],
-   "reason": "Pierde su protector del protón: con todas las fuerzas ocultas en cuenta no se halló equilibrio con la simetría.",
+   "reason": "Abierto otra vez: fuerzas y top directo pasan con solo paridad de materia. Con su simetría exacta no se halló equilibrio, pero exigirla exacta era una elección nuestra.",
    "text": "Partículas de más: 3 Q, 2 u, 7 d, 5 L, 9 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. El acoplo directo del top vale 1,12 veces la intensidad de las fuerzas. El bottom también es directo. En equilibrio puede conservar la paridad de materia y B + L − 2Y. Esto último venía de una primera cuenta que miraba solo una parte de las condiciones de equilibrio."
   },
   {
@@ -6270,47 +6499,51 @@
    "id": "n30",
    "parent": "cx",
    "type": "model",
-   "state": "descartado",
+   "state": "abierto",
    "certainty": "calculado con código",
    "name": "Contenido 30",
    "cases": "25 pares extra; 79 campos neutros",
-   "dates": "24 dic",
+   "dates": "24–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
     "agents/opus-5.5-high/reports/local-hexality.md",
     "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
-    "R6522"
+    "R6522",
+    "R7601",
+    "agents/opus-5.5-high/reports/chosen-review.md"
    ],
-   "reason": "Las fuerzas fallan en 0,7 unidades con cualquier masa; el límite es 0,5.",
-   "text": "Partículas de más: 2 u, 11 d, 6 L, 5 e, 1 sextete de color. El Modelo Estándar está dentro de un grupo mayor. El acoplo directo del top vale 1,12 veces la intensidad de las fuerzas. El bottom también es directo. En equilibrio puede conservar la paridad de materia."
+   "reason": "Abierto otra vez: las fuerzas fallan por 0,66 a un lazo, y la cuenta a dos lazos y las correcciones de la cuerda mueven de 0,4 a 0,5.",
+   "text": "Partículas de más: 2 u, 11 d, 6 L, 5 e, 1 sextete de color. El Modelo Estándar está dentro de un grupo mayor. El acoplo directo del top vale 1,12 veces la intensidad de las fuerzas. El bottom también es directo. En equilibrio puede conservar la paridad de materia. Estaba descartado por ese fallo. Hay que repetirlo a dos lazos con esas correcciones."
   },
   {
    "id": "n31",
    "parent": "c3",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Contenido 31",
    "cases": "26 pares extra; 142 campos neutros",
-   "dates": "24 dic",
+   "dates": "24–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters.md",
     "R7098-R7101",
     "agents/opus-5.5-high/reports/local-hexality.md",
     "R6985",
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
-    "R6522"
+    "R6522",
+    "R7600",
+    "agents/opus-5.5-high/reports/chosen-review.md"
    ],
-   "reason": "El top directo y la simetría que protege al protón no caben juntos.",
+   "reason": "En reserva: con su simetría exacta no hay top directo, y sin ella las fuerzas fallan salvo con color ligero. Falta calcular su top con un campo encendido.",
    "text": "Partículas de más: 1 u, 2 d, 8 L, 14 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. El acoplo directo del top vale 1,12 veces la intensidad de las fuerzas. El bottom también es directo. En equilibrio puede conservar la paridad de materia y B + L − 2Y. El acoplo directo usa partículas que esa simetría deja pesadas."
   },
   {
    "id": "n32",
    "parent": "ct",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Contenido 32",
    "cases": "27 pares extra; 115 campos neutros",
@@ -6350,7 +6583,7 @@
    "id": "n34",
    "parent": "ct",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Contenido 34",
    "cases": "27 pares extra; 130 campos neutros",
@@ -6517,7 +6750,7 @@
    "id": "n42",
    "parent": "ct",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Contenido 42",
    "cases": "27 pares extra; 136 campos neutros",
@@ -6557,7 +6790,7 @@
    "id": "n44",
    "parent": "ct",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Contenido 44",
    "cases": "27 pares extra; 108 campos neutros",
@@ -6577,7 +6810,7 @@
    "id": "n45",
    "parent": "ct",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Contenido 45",
    "cases": "25 pares extra; 120 campos neutros",
@@ -6597,7 +6830,7 @@
    "id": "n46",
    "parent": "ct",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Contenido 46",
    "cases": "26 pares extra; 137 campos neutros",
@@ -6662,7 +6895,7 @@
    "id": "n49",
    "parent": "ct",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Contenido 49",
    "cases": "26 pares extra; 120 campos neutros",
@@ -6742,7 +6975,7 @@
    "id": "n54",
    "parent": "ct",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Contenido 54",
    "cases": "27 pares extra; 130 campos neutros",
@@ -6804,7 +7037,7 @@
    "id": "n57",
    "parent": "ct",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Contenido 57",
    "cases": "30 pares extra; 114 campos neutros",
@@ -6864,7 +7097,7 @@
    "id": "n60",
    "parent": "ct",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Contenido 60",
    "cases": "31 pares extra; 146 campos neutros",
@@ -6904,7 +7137,7 @@
    "id": "n62",
    "parent": "ct",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Contenido 62",
    "cases": "31 pares extra; 134 campos neutros",
@@ -6924,7 +7157,7 @@
    "id": "n63",
    "parent": "ct",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Contenido 63",
    "cases": "30 pares extra; 120 campos neutros",
@@ -6986,7 +7219,7 @@
    "id": "n67",
    "parent": "ct",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Contenido 67",
    "cases": "32 pares extra; 102 campos neutros",
@@ -7006,7 +7239,7 @@
    "id": "n68",
    "parent": "ct",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Contenido 68",
    "cases": "33 pares extra; 140 campos neutros",
@@ -7246,7 +7479,7 @@
    "id": "ct",
    "parent": "a2cont",
    "type": "class",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Sin un top único",
    "cases": "24 contenidos",
@@ -7259,8 +7492,8 @@
     "agents/opus-5.5-high/reports/local-a2cubed-rank.md",
     "R6522"
    ],
-   "reason": "Las fuerzas pueden encajar, pero ningún Higgs da masa directa a una sola familia.",
-   "text": "El quark top pesa mucho más que los demás, así que se busca un acoplo sin campos encendidos que afecte solo a una familia. Aquí no existe a ese orden. Podría venir de un término mayor, y por eso se apartan sin descartarlos."
+   "reason": "Las fuerzas pueden encajar, pero ningún Higgs da masa directa a una sola familia. En reserva: nadie ha calculado su top con un campo encendido.",
+   "text": "El quark top pesa mucho más que los demás, así que se busca un acoplo sin campos encendidos que afecte solo a una familia. Aquí no existe a ese orden. Podría venir de un término con un campo encendido, que con campos de 0,3 a 0,6 llegaría a valer entre 0,75 y 1,5. Exigir que sea directo es una suposición nuestra: desde el 25 de diciembre quedan en reserva, no apartados."
   },
   {
    "id": "cp",
@@ -7300,13 +7533,13 @@
     "R6522"
    ],
    "reason": "Fuerzas, top y protón pasan por separado. Cinco de estos siete también los pasaban a la vez; hoy solo sigue vivo el 27.",
-   "text": "Con los contenidos 27 y 51, que tienen ficha propia, son siete los que pasan todo junto. Los otros dos, 26 y 31, caen al pedir el top y la simetría del protón al mismo tiempo. El 65 ha caído después, el 37 y el 40 están apartados y el 47 queda en reserva."
+   "text": "Con los contenidos 27 y 51, que tienen ficha propia, son siete los que pasan todo junto. Los otros dos, 26 y 31, fallan al pedir el top y una simetría exacta del protón al mismo tiempo: el 26 vuelve a estar abierto y el 31 queda en reserva. El 65 ha caído después, el 37 y el 40 están apartados y el 47 queda en reserva."
   },
   {
    "id": "x07068F",
    "parent": "w13",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelo 07068F",
    "cases": "15 pares extra",
@@ -7319,7 +7552,7 @@
     "agents/opus-5.5-high/reports/local-wide-check-all.md",
     "R7173"
    ],
-   "reason": "Apartado: al exigir una regla que faltaba, ningún acoplo directo da masa a una sola familia.",
+   "reason": "En reserva: al exigir una regla que faltaba, ningún acoplo directo da masa a una sola familia; su top con un campo encendido no se ha calculado.",
    "text": "Partículas de más: 1 u, 4 d, 3 L, 7 e. El Modelo Estándar es una fuerza aparte. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 1 de la lista. Un segundo programa confirma su espectro. No le queda ningún acoplo directo del top."
   },
   {
@@ -7344,7 +7577,7 @@
     "R6859"
    ],
    "reason": "En reserva: con su fuerza derecha a 2·10⁶ GeV esa fuerza se dispara, y sus conjuntos publicados no protegen al protón.",
-   "text": "Partículas de más: 5 d, 3 L, 7 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 2 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Con 14 pares extra es el más ligero de los 17. La fuerza derecha se haría intensa cerca de 10⁹ GeV. En esos conjuntos ningún leptón cargado gana masa. Tiene simetrías que cuidan del protón, pero no se ha hallado un conjunto completo con ellas."
+   "text": "Partículas de más: 5 d, 3 L, 7 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 2 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Con 14 pares extra es el más ligero de los 17. La fuerza derecha se haría intensa cerca de 10⁹ GeV. En esos conjuntos ningún leptón cargado gana masa. Tiene simetrías que cuidan del protón, pero no se ha hallado un conjunto completo con ellas. Con esa fuerza a 2·10¹⁰ GeV las fuerzas fallan por 0,5 a un lazo y 0,9 a dos."
   },
   {
    "id": "x51F24F",
@@ -7387,18 +7620,20 @@
    "id": "xDEE022",
    "parent": "w20",
    "type": "model",
-   "state": "apartado",
+   "state": "abierto",
    "certainty": "calculado con código",
    "name": "Modelo DEE022",
    "cases": "17 pares extra",
-   "dates": "24 dic",
+   "dates": "24–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
     "R6665",
     "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
-    "R7200"
+    "R7200",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7601"
    ],
-   "reason": "Necesita al menos cinco masas elegidas con cualquier vacío de hasta cuatro campos por masa.",
+   "reason": "Abierto otra vez: pedía cinco masas elegidas con vacíos de hasta cuatro campos por masa. Ese límite era nuestro, y con ocho campos la cota baja a una.",
    "text": "Partículas de más: 1 Q, 1 u, 4 d, 4 L, 6 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 5 de la lista. Un segundo programa confirma su espectro."
   },
   {
@@ -7478,20 +7713,22 @@
    "id": "x68A6F7",
    "parent": "w13",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelo 68A6F7",
    "cases": "18 pares extra",
-   "dates": "24 dic",
+   "dates": "24–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
     "R6665",
     "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
     "R7200",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7600",
     "agents/opus-5.5-high/reports/local-wide-proton.md",
     "R6973"
    ],
-   "reason": "Apartado: si se conserva la simetría del protón, quedan pares extra sin masa hasta seis campos.",
+   "reason": "En reserva: si se conserva exacta la simetría del protón, quedan pares extra sin masa hasta seis campos; sin ella no se ha mirado.",
    "text": "Partículas de más: 1 Q, 1 u, 5 d, 3 L, 8 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 10 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
@@ -7554,7 +7791,7 @@
    "id": "x055D28",
    "parent": "w22",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelo 055D28",
    "cases": "11 pares extra",
@@ -7567,14 +7804,14 @@
     "agents/opus-5.5-high/reports/local-wide-check-all.md",
     "R7173"
    ],
-   "reason": "Apartado: al exigir una regla que faltaba, ningún acoplo directo da masa a una sola familia.",
+   "reason": "En reserva: al exigir una regla que faltaba, ningún acoplo directo da masa a una sola familia; su top con un campo encendido no se ha calculado.",
    "text": "Partículas de más: 5 d, 5 L, 1 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 14 de la lista. Un segundo programa confirma su espectro. Le queda un acoplo que daría la misma masa a dos familias."
   },
   {
    "id": "x208B85",
    "parent": "w22",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelo 208B85",
    "cases": "11 pares extra",
@@ -7587,7 +7824,7 @@
     "agents/opus-5.5-high/reports/local-wide-check-all.md",
     "R7173"
    ],
-   "reason": "Apartado: al exigir una regla que faltaba, ningún acoplo directo da masa a una sola familia.",
+   "reason": "En reserva: al exigir una regla que faltaba, ningún acoplo directo da masa a una sola familia; su top con un campo encendido no se ha calculado.",
    "text": "Partículas de más: 5 d, 5 L, 1 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 15 de la lista. Un segundo programa confirma su espectro. Le queda un acoplo que daría la misma masa a dos familias."
   },
   {
@@ -7648,7 +7885,7 @@
    "id": "x181AC3",
    "parent": "w22",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelo 181AC3",
    "cases": "13 pares extra",
@@ -7661,7 +7898,7 @@
     "agents/opus-5.5-high/reports/local-wide-check-all.md",
     "R7173"
    ],
-   "reason": "Apartado: al exigir una regla que faltaba, ningún acoplo directo da masa a una sola familia.",
+   "reason": "En reserva: al exigir una regla que faltaba, ningún acoplo directo da masa a una sola familia; su top con un campo encendido no se ha calculado.",
    "text": "Partículas de más: 3 d, 9 L, 1 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 19 de la lista. Un segundo programa confirma su espectro. Le queda un acoplo que daría la misma masa a dos familias."
   },
   {
@@ -7686,7 +7923,7 @@
    "id": "x20DCB8",
    "parent": "w22",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelo 20DCB8",
    "cases": "13 pares extra",
@@ -7699,7 +7936,7 @@
     "agents/opus-5.5-high/reports/local-wide-check-all.md",
     "R7173"
    ],
-   "reason": "Apartado: al exigir una regla que faltaba, ningún acoplo directo da masa a una sola familia.",
+   "reason": "En reserva: al exigir una regla que faltaba, ningún acoplo directo da masa a una sola familia; su top con un campo encendido no se ha calculado.",
    "text": "Partículas de más: 3 d, 9 L, 1 e. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 21 de la lista. Un segundo programa confirma su espectro. Le queda un acoplo que daría la misma masa a dos familias."
   },
   {
@@ -7742,7 +7979,7 @@
    "id": "x81DCB6",
    "parent": "w20",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelo 81DCB6",
    "cases": "14 pares extra",
@@ -7755,14 +7992,14 @@
     "agents/opus-5.5-high/reports/local-wide-check-all.md",
     "R7173"
    ],
-   "reason": "Apartado: al exigir una regla que faltaba, ningún acoplo directo da masa a una sola familia.",
+   "reason": "En reserva: al exigir una regla que faltaba, ningún acoplo directo da masa a una sola familia; su top con un campo encendido no se ha calculado.",
    "text": "Partículas de más: 1 u, 3 d, 4 L, 6 e. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 24 de la lista. Un segundo programa confirma su espectro. Le queda un acoplo que daría la misma masa a dos familias."
   },
   {
    "id": "x451E83",
    "parent": "w20",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelo 451E83",
    "cases": "15 pares extra",
@@ -7775,7 +8012,7 @@
     "agents/opus-5.5-high/reports/local-wide-check-all.md",
     "R7173"
    ],
-   "reason": "Apartado: al exigir una regla que faltaba, ningún acoplo directo da masa a una sola familia.",
+   "reason": "En reserva: al exigir una regla que faltaba, ningún acoplo directo da masa a una sola familia; su top con un campo encendido no se ha calculado.",
    "text": "Partículas de más: 6 d, 5 L, 4 e. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 25 de la lista. Un segundo programa confirma su espectro. No le queda ningún acoplo directo del top."
   },
   {
@@ -7832,6 +8069,11 @@
     "R6665",
     "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
     "R7200",
+    "agents/opus-5.5-high/reports/b565-degree9.md",
+    "R7560-R7569",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7602-R7604",
+    "R7609",
     "agents/opus-5.5-high/reports/b565-top-rule.md",
     "R7510-R7516",
     "agents/opus-5.5-high/reports/vacua-recheck.md",
@@ -7842,14 +8084,14 @@
     "agents/opus-5.5-high/reports/local-wide-tests.md",
     "R6893"
    ],
-   "reason": "Abierto: tiene dos equilibrios hasta grado 8 con el quark top y todas las partículas de más pesadas; fallan las fuerzas, el protón y el quark up, y no se conservan a grado 9.",
-   "text": "Partículas de más: 1 Q, 6 d, 4 L, 3 e, 1 octete de color, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 28 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Es el primer modelo de la familia con las dos cosas a la vez. El top se acopla con 0,79. Las fuerzas fallan por 3,0, con límite 0,5. De los cinco vacíos anteriores, revisados con 34 cifras, solo uno era un equilibrio de verdad, y sin top. La regla de la media vuelta no se aplica a este modelo. Sus acoplos de tres campos y 520 de los 556 de cuatro son exactos; el resto, sorteado. Quedan 18 de 24 clases sin andar. Un solo programa."
+   "reason": "Abierto: su primer vacío llega a grado 10 con el quark top y todas las partículas de más pesadas. Fuerzas y protón pasan si se eligen masas; fallan siempre el quark up y la escala de los neutrinos.",
+   "text": "Partículas de más: 1 Q, 6 d, 4 L, 3 e, 1 octete de color, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 28 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Es el primer modelo de la familia con las dos cosas a la vez. El top se acopla con 0,79. Las fuerzas fallan por 3,0, con límite 0,5. De los cinco vacíos anteriores, revisados con 34 cifras, solo uno era un equilibrio de verdad, y sin top. La regla de la media vuelta no se aplica a este modelo. Sus acoplos de tres campos y 520 de los 556 de cuatro son exactos; el resto, sorteado. Quedan 18 de 24 clases sin andar. Un solo programa. El grado 9 no estaba obstruido. Con masas elegidas sin tope, fuerzas y protón pasan (cinco masas: tres tripletes de color a 2·10¹⁶ GeV y dos más); con masas a menos de diez veces de las calculadas el protón no se arregla."
   },
   {
    "id": "x05F57C",
    "parent": "w22",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelo 05F57C",
    "cases": "17 pares extra",
@@ -7862,14 +8104,14 @@
     "agents/opus-5.5-high/reports/local-wide-check-all.md",
     "R7173"
    ],
-   "reason": "Apartado: al exigir una regla que faltaba, ningún acoplo directo da masa a una sola familia.",
+   "reason": "En reserva: al exigir una regla que faltaba, ningún acoplo directo da masa a una sola familia; su top con un campo encendido no se ha calculado.",
    "text": "Partículas de más: 5 d, 9 L, 2 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 29 de la lista. Un segundo programa confirma su espectro. No le queda ningún acoplo directo del top."
   },
   {
    "id": "x06BE47",
    "parent": "w22",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelo 06BE47",
    "cases": "17 pares extra",
@@ -7882,7 +8124,7 @@
     "agents/opus-5.5-high/reports/local-wide-check-all.md",
     "R7173"
    ],
-   "reason": "Apartado: al exigir una regla que faltaba, ningún acoplo directo da masa a una sola familia.",
+   "reason": "En reserva: al exigir una regla que faltaba, ningún acoplo directo da masa a una sola familia; su top con un campo encendido no se ha calculado.",
    "text": "Partículas de más: 5 d, 9 L, 2 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 30 de la lista. Un segundo programa confirma su espectro. No le queda ningún acoplo directo del top."
   },
   {
@@ -8063,22 +8305,24 @@
    "id": "xADE85C",
    "parent": "w13",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelo ADE85C",
    "cases": "17 pares extra",
-   "dates": "24 dic",
+   "dates": "24–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
     "R6665",
     "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
     "R7200",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7600",
     "agents/opus-5.5-high/reports/local-protected-two.md",
     "R6991",
     "agents/opus-5.5-high/reports/local-wide-proton.md",
     "R6973"
    ],
-   "reason": "Apartado: las simetrías que conserva separan una familia de leptones, y siempre queda algún par sin masa.",
+   "reason": "En reserva: con la simetría exacta del protón, las simetrías que conserva separan una familia de leptones y queda algún par sin masa; sin exigirla exacta no se ha mirado.",
    "text": "Partículas de más: 1 Q, 1 u, 6 d, 3 L, 5 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 40 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
@@ -8126,6 +8370,11 @@
     "R6665",
     "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
     "R7200",
+    "agents/opus-5.5-high/reports/e16b-couplings.md",
+    "R7550-R7556",
+    "agents/opus-5.5-high/reports/twist-phase.md",
+    "R7575",
+    "R7577",
     "agents/opus-5.5-high/reports/local-z4r-e16b.md",
     "R7440-R7444",
     "agents/opus-5.5-high/reports/local-plane-exchange.md",
@@ -8134,8 +8383,8 @@
     "R7268",
     "R7173"
    ],
-   "reason": "Abierto, en cálculo: la simetría protege al Higgs y al protón, pero al equilibrio le sobra una condición si los coeficientes son cualesquiera.",
-   "text": "Partículas de más: 6 d, 6 L, 5 e. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 42 de la lista. Un segundo programa confirma su espectro. Las fases de la simetría se han deducido por dos caminos y coinciden. Para cualquier elección de sus 29 campos sobra al menos una condición, y el margen es exactamente una: bastaría que un coeficiente real fuera cero para cambiarlo. Esos coeficientes se están calculando; sin conclusión todavía. Ninguna fuerza oculta puede condensar aquí con esa simetría. El acoplo directo que le queda daría la misma masa a dos familias."
+   "reason": "Abierto: la simetría protege al Higgs y al protón, pero al equilibrio le sobra una condición, también con los coeficientes exactos hasta cuatro campos.",
+   "text": "Partículas de más: 6 d, 6 L, 5 e. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 42 de la lista. Un segundo programa confirma su espectro. Las fases de la simetría se han deducido por dos caminos y coinciden. Para cualquier elección de sus 29 campos sobra al menos una condición, y el margen es exactamente una: bastaría que un coeficiente real fuera cero para cambiarlo. Calculados los 206 de tres campos, los 523 de cuatro y dos de los cuatro de cinco que entran, el margen sigue en una. Solo puede caer por términos de más campos con cuatro o más campos de giro, que aún no se saben calcular. Ninguna fuerza oculta puede condensar aquí con esa simetría. El acoplo directo que le queda daría la misma masa a dos familias."
   },
   {
    "id": "x062EDC",
@@ -8177,20 +8426,22 @@
    "id": "x0D0A9B",
    "parent": "w13",
    "type": "model",
-   "state": "en reserva",
+   "state": "abierto",
    "certainty": "calculado con código",
    "name": "Modelo 0D0A9B",
    "cases": "18 pares extra",
-   "dates": "24 dic",
+   "dates": "24–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
     "R6665",
     "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
     "R7200",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7600",
     "agents/opus-5.5-high/reports/local-wide-tests.md",
     "R6894"
    ],
-   "reason": "En reserva: sobre el papel todo puede pesar, pero proteger su Higgs deja sin masa el octete de color.",
+   "reason": "Abierto: sobre el papel todo puede pesar. Proteger su Higgs con una simetría deja sin masa el octete de color; con un Higgs ajustado a mano, no.",
    "text": "Partículas de más: 1 Q, 1 u, 4 d, 2 L, 8 e, 1 octete de color, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 45 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
@@ -8353,27 +8604,29 @@
    "id": "x4EB7EC",
    "parent": "w13",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelo 4EB7EC",
    "cases": "18 pares extra",
-   "dates": "24 dic",
+   "dates": "24–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
     "R6665",
     "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
     "R7200",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7600",
     "agents/opus-5.5-high/reports/local-wide-proton.md",
     "R6973"
    ],
-   "reason": "Apartado: si se conserva la simetría del protón, queda al menos un par d sin masa hasta seis campos.",
+   "reason": "En reserva: si se conserva exacta la simetría del protón, queda al menos un par d sin masa hasta seis campos; sin ella no se ha mirado.",
    "text": "Partículas de más: 1 Q, 2 u, 5 d, 3 L, 6 e, 1 pareja rara (color, débil y carga −5/6). El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 54 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
    "id": "x551D40",
    "parent": "w17",
    "type": "model",
-   "state": "apartado",
+   "state": "abierto",
    "certainty": "calculado con código",
    "name": "Modelo 551D40",
    "cases": "18 pares extra",
@@ -8383,6 +8636,9 @@
     "R6665",
     "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
     "R7200",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7601",
+    "R7604",
     "agents/opus-5.5-high/reports/551d-su3.md",
     "R7520-R7527",
     "agents/opus-5.5-high/reports/hidden-condense.md",
@@ -8397,8 +8653,8 @@
     "R6892",
     "R6895-R6897"
    ],
-   "reason": "Apartado: con su fuerza oculta intacta no sale ningún vacío que fije la intensidad de la cuerda sin poner un número a mano.",
-   "text": "Partículas de más: 1 Q, 8 d, 5 L, 2 e, 1 octete de color, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 55 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Era el mejor caso para romper la supersimetría con una fuerza oculta. Con campos pequeños la constante que haría falta es exactamente cero y siempre queda algún par sin masa; cuando no es cero, los campos valen más que la escala de la cuerda. No es una imposibilidad: dos de sus seis clases están sin andar. Su vacío de grado 6 aguanta la revisión con 34 cifras. Una simetría exacta con una pareja de quarks ligera prohíbe en él la masa del Higgs, pero esa misma simetría anula la constante."
+   "reason": "Abierto otra vez: tiene un equilibrio comprobado con el Higgs sin ajustar y sus fuerzas encajan con dos masas elegidas. El protón queda al borde por una vía lenta; faltan neutrinos y grado 7.",
+   "text": "Partículas de más: 1 Q, 8 d, 5 L, 2 e, 1 octete de color, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 55 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Se apartó porque ninguna fuerza oculta suya explica la rotura de la supersimetría; eso es una suposición nuestra, no un fallo medido. Era el mejor caso para romper la supersimetría con una fuerza oculta. Con campos pequeños la constante que haría falta es exactamente cero y siempre queda algún par sin masa; cuando no es cero, los campos valen más que la escala de la cuerda. No es una imposibilidad: dos de sus seis clases están sin andar. Su vacío de grado 6 aguanta la revisión con 34 cifras. Una simetría exacta con una pareja de quarks ligera prohíbe en él la masa del Higgs, pero esa misma simetría anula la constante."
   },
   {
    "id": "x5AFAC9",
@@ -8788,7 +9044,7 @@
    "id": "x1A39CD",
    "parent": "w20",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelo 1A39CD",
    "cases": "15 pares extra",
@@ -8801,7 +9057,7 @@
     "agents/opus-5.5-high/reports/local-wide-check-all.md",
     "R7173"
    ],
-   "reason": "Apartado: al exigir una regla que faltaba, ningún acoplo directo da masa a una sola familia.",
+   "reason": "En reserva: al exigir una regla que faltaba, ningún acoplo directo da masa a una sola familia; su top con un campo encendido no se ha calculado.",
    "text": "Partículas de más: 1 Q, 5 d, 4 L, 4 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Su grupo oculto deja materia sin pareja. Es el número 76 de la lista. Un segundo programa confirma su espectro. No le queda ningún acoplo directo del top."
   },
   {
@@ -8974,20 +9230,22 @@
    "id": "x1DA63C",
    "parent": "w13",
    "type": "model",
-   "state": "en reserva",
+   "state": "abierto",
    "certainty": "calculado con código",
    "name": "Modelo 1DA63C",
    "cases": "18 pares extra",
-   "dates": "24 dic",
+   "dates": "24–25 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
     "R6665",
     "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
     "R7200",
+    "agents/opus-5.5-high/reports/chosen-review.md",
+    "R7600",
     "agents/opus-5.5-high/reports/local-wide-check-all.md",
     "R7172"
    ],
-   "reason": "En reserva: su equilibrio de cargas existe, pero exige encender varias componentes del mismo campo oculto.",
+   "reason": "Abierto: su equilibrio de cargas existe y exige encender varias componentes del mismo campo oculto; era un límite de nuestro método, no del modelo.",
    "text": "Partículas de más: 2 Q, 1 u, 3 d, 2 L, 8 e, 1 octete de color, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Su grupo oculto deja materia sin pareja. Es el número 86 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez."
   },
   {
@@ -14783,6 +15041,56 @@
    "a": "z4e",
    "b": "cond",
    "label": "con esta simetría exacta nada condensa"
+  },
+  {
+   "a": "regla25",
+   "b": "x551D40",
+   "label": "reabierto por esta regla"
+  },
+  {
+   "a": "regla25",
+   "b": "c51",
+   "label": "reabierto por esta regla"
+  },
+  {
+   "a": "regla25",
+   "b": "grA0",
+   "label": "reabierto por esta regla"
+  },
+  {
+   "a": "elegidos",
+   "b": "xB565v10",
+   "label": "el punto con mejor cuenta"
+  },
+  {
+   "a": "elegidos",
+   "b": "x551v",
+   "label": "el segundo en la cuenta"
+  },
+  {
+   "a": "fase4",
+   "b": "coef",
+   "label": "corrige sus signos"
+  },
+  {
+   "a": "fase4",
+   "b": "xE16B8B",
+   "label": "aplicado aquí"
+  },
+  {
+   "a": "rotacion",
+   "b": "grupos",
+   "label": "precisa este aviso"
+  },
+  {
+   "a": "rotacion",
+   "b": "xE62FC0",
+   "label": "su veredicto a todo orden depende de ella"
+  },
+  {
+   "a": "rotacion",
+   "b": "xB565v18",
+   "label": "se cumple en estos dos puntos"
   }
  ]
 }

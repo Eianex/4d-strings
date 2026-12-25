@@ -10,13 +10,13 @@ El determinante es un número que clasifica las redes. En las 25 de este tipo la
 Aquí sí hay tres familias, cargas enteras y proporción 5/3; ninguno pasa las cuatro pruebas baratas.
 Color y débil salen de fundir dos fuerzas de nivel 1. De 271 filas, 103 tienen un acoplo directo para el top y 71 dejan además solo el Modelo Estándar. Los mejores por masas no pueden ajustar las fuerzas, y al revés.
 
-@d26a|z6i192|model|X|C|Modelos 26:1055, 26:1059 y 25:203|3 modelos|24 dic|agents/opus-5.5-high/reports/local-det192-check.md; agents/opus-5.5-high/reports/local-det192-tests.md; R6680-R6682; R6700
-Son correctos (dos programas), pero no tienen ningún acoplo directo para el top. Descartados por cálculo.
-Fueron los que tumbaron la afirmación «no hay tres familias con supersimetría» en esta clase. El top aparecería solo con uno o más campos encendidos.
+@d26a|z6i192|model|R|C|Modelos 26:1055, 26:1059 y 25:203|3 modelos|24–25 dic|agents/opus-5.5-high/reports/local-det192-check.md; agents/opus-5.5-high/reports/local-det192-tests.md; R6680-R6682; R6700; agents/opus-5.5-high/reports/chosen-review.md; R7600
+En reserva: son correctos (dos programas) y no tienen acoplo directo para el top; nadie ha calculado su top con un campo encendido.
+Fueron los que tumbaron la afirmación «no hay tres familias con supersimetría» en esta clase. El top aparecería solo con uno o más campos encendidos. Exigir que el acoplo sea directo era una suposición nuestra.
 
-@d361527|z6i192|model|X|C|Modelo 36:1527|sobrantes: 5 d, 8 L, 2 e y 2 octetes|24 dic|agents/opus-5.5-high/reports/local-det192-36-1527.md; R6850-R6853
-El que menos partículas sobrantes tiene de su clase; no da masa directa al top. Descartado por cálculo.
-Las 22 cargas prohíben el acoplo directo. El primero podría aparecer con cinco campos encendidos. No se calcularon sus fuerzas.
+@d361527|z6i192|model|A|C|Modelo 36:1527|sobrantes: 5 d, 8 L, 2 e y 2 octetes|24–25 dic|agents/opus-5.5-high/reports/local-det192-36-1527.md; R6850-R6853; agents/opus-5.5-high/reports/chosen-review.md; R7600
+Apartado, ya no descartado: el primer acoplo del top aparece con cinco campos encendidos, lo que da como mucho 0,12 con campos de 0,6.
+Las 22 cargas prohíben el acoplo directo. El primero podría aparecer con cinco campos encendidos. No se calcularon sus fuerzas. Es una estimación, no una prueba.
 
 @d28684|z6i192|model|R|C|Modelo 28:684 (reserva)||24 dic|agents/opus-5.5-high/reports/local-det192-36-1527.md; agents/opus-5.5-high/reports/local-det192-tests.md; R6852; agents/opus-5.5-high/reports/local-det192-28-684.md; R6860-R6864
 En reserva: no se halló un vacío con todos los pares pesados, top directo y Higgs protegido a la vez.
@@ -58,12 +58,12 @@ Un desplazamiento de orden 2 aquí no añade nada nuevo: equivale a otro ya cont
 Aquí sí hay tres familias, y 15 lecturas llegan solo a color, fuerza débil y electromagnetismo.
 Es una muestra. Esas 15 dejan entre 22 y 41 pares de partículas de más y no se ha mirado una de las dos condiciones de equilibrio. Cinco lecturas de un modelo están confirmadas por un segundo programa y dos de ellas tienen acoplo directo para el top, que solo se conserva si se apaga una dirección concreta. Las fuerzas necesitan elegir las masas de dos tipos de partículas.
 
-@z2z6ii|e64|class|A|C|Z2 × Z6-II con el intercambio en reposo|56 modelos; 18 contenidos|24 dic|agents/opus-5.5-high/reports/local-z6ii-rest.md; agents/opus-5.5-high/reports/local-z6ii-check.md; agents/opus-5.5-high/reports/local-z6ii-forces.md; R6920-R6927
-Tres familias con cargas enteras, pero siempre con un par de partículas raras; ninguno compite con el contenido 28.
+@z2z6ii|e64|class|R|C|Z2 × Z6-II con el intercambio en reposo|56 modelos; 18 contenidos|24–25 dic|agents/opus-5.5-high/reports/local-z6ii-rest.md; agents/opus-5.5-high/reports/local-z6ii-check.md; agents/opus-5.5-high/reports/local-z6ii-forces.md; R6920-R6927; agents/opus-5.5-high/reports/chosen-review.md; R7600
+Tres familias con cargas enteras y siempre un par de partículas raras. En reserva: en 15 de 18 contenidos las fuerzas encajan con masas libres.
 Los 18 contenidos llevan un par con color, fuerza débil e hipercarga −5/6, que no ayuda a las fuerzas. Un segundo programa confirma los 18 espectros. En 15 las fuerzas pueden encajar con masas libres. El más prometedor, el 16 de esta clase, no da un top único: al proteger su Higgs sobra siempre una fuerza, otro par ligero o un grupo oculto. Es una búsqueda, no una prueba.
 
-@z2c3|z2z6ii|model|A|C|Contenido 3 de Z2 × Z6-II|258 puntos con cargas equilibradas|24 dic|agents/opus-5.5-high/reports/local-z6ii-check.md; R6880-R6884
-El mejor de su clase: es real y tiene top directo, pero siempre le queda una SU(2) oculta.
+@z2c3|z2z6ii|model|R|C|Contenido 3 de Z2 × Z6-II|258 puntos con cargas equilibradas|24–25 dic|agents/opus-5.5-high/reports/local-z6ii-check.md; R6880-R6884; agents/opus-5.5-high/reports/chosen-review.md; R7600
+El mejor de su clase: es real y tiene top directo. En lo probado le queda una SU(2) oculta sin romper; no se ha mirado si nuestras partículas la sienten.
 Un segundo programa confirma el espectro. En los 258 puntos probados ninguno da a la vez un Higgs ligero con su familia pesada y todo lo demás. Es una muestra.
 
 @adjunta|z6i|condition|S|D|Cuándo sobra por fuerza una partícula adjunta|3846 casos al azar|24 dic|agents/opus-5.5-high/reports/local-adjoint-theorem.md; R6420-R6423

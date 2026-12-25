@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Exact toy for the rotation conjecture (R7460): SU(2) x U(1)_A with a Fayet-Iliopoulos term.
 
 Fields (all SU(2) doublets): a1, a2, b1, b2 neutral under U(1)_A, c with charge +1.
@@ -30,19 +31,19 @@ def invariants(dmax):
         for mult in itertools.product(range(deg + 1), repeat=len(NAMES)):
             if sum(mult) != deg:
                 continue
-            if sum(m * QA[n] for m, n in zip(mult, NAMES)) != 0:
+            if sum(m * QA[n] for m, n in zip(mult, NAMES, strict=False)) != 0:
                 continue
-            if sum(m * ZW[n] for m, n in zip(mult, NAMES)) % 8 != 4:
+            if sum(m * ZW[n] for m, n in zip(mult, NAMES, strict=False)) % 8 != 4:
                 continue
             # monomials with these field degrees and T3 weight 0
             per = []
-            for m, n in zip(mult, NAMES):
+            for m, n in zip(mult, NAMES, strict=False):
                 per.append([X[n][0] ** k * X[n][1] ** (m - k) for k in range(m + 1)])
             mons = []
             for combo in itertools.product(*[range(m + 1) for m in mult]):
                 if 2 * sum(combo) != deg:  # ups = downs
                     continue
-                mons.append(sp.Mul(*[p[k] for p, k in zip(per, combo)]))
+                mons.append(sp.Mul(*[p[k] for p, k in zip(per, combo, strict=False)]))
             if not mons:
                 continue
             raised = [sp.expand(sum(sp.diff(m, X[n][1]) * X[n][0] for n in NAMES)) for m in mons]
@@ -54,11 +55,11 @@ def invariants(dmax):
                 if r == 0:
                     continue
                 p = sp.Poly(r, *VARS)
-                for mono, co in zip(p.monoms(), p.coeffs()):
+                for mono, co in zip(p.monoms(), p.coeffs(), strict=False):
                     mat[targets.index(mono), j] = co
             for vec in mat.nullspace():
                 vec = vec * sp.ilcm(*[sp.fraction(e)[1] for e in vec])
-                out.append((mult, sp.expand(sum(c * m for c, m in zip(vec, mons)))))
+                out.append((mult, sp.expand(sum(c * m for c, m in zip(vec, mons, strict=False)))))
     return out
 
 
@@ -78,7 +79,7 @@ def main():
     print("  per degree:", dict(sorted(by_deg.items())))
     print("  any invariant containing c:", any(m[4] for m, _ in inv))
     coef = [sp.Rational(rng.randint(1, 97), rng.randint(1, 97)) * rng.choice([1, -1]) for _ in inv]
-    W = sp.expand(sum(c * p for c, (_, p) in zip(coef, inv)))
+    W = sp.expand(sum(c * p for c, (_, p) in zip(coef, inv, strict=False)))
     poly = sp.Poly(W, *VARS)
     print(f"  W: {len(poly.monoms())} monomials, random rational coefficients, seed {seed}")
 
@@ -123,7 +124,7 @@ def main():
     print("  every invariant zero at the point:", all(h == 0 for h in hom))
     print("  every invariant has zero gradient at the point:",
           all(sp.simplify(sp.diff(p, v).subs(sub)) == 0 for _, p in inv for v in VARS))
-    on = [m for m in poly.monoms() if sp.simplify(sp.Mul(*[v**e for v, e in zip(VARS, m)]).subs(sub)) != 0]
+    on = [m for m in poly.monoms() if sp.simplify(sp.Mul(*[v**e for v, e in zip(VARS, m, strict=False)]).subs(sub)) != 0]
     print(f"  monomials of W on at the point: {len(on)} of {len(poly.monoms())}")
 
     # no unitary frame: the quartic invariants A^2 and B^2 contain (a1_1 a2_2)^2 and (b1_1 b2_2)^2
@@ -150,7 +151,7 @@ def main():
     for n in NAMES:
         w = sp.simplify(h * pt[n])
         sub2[X[n][0]], sub2[X[n][1]] = w[0], w[1]
-    on2 = [m for m in poly.monoms() if sp.simplify(sp.Mul(*[v**e for v, e in zip(VARS, m)]).subs(sub2)) != 0]
+    on2 = [m for m in poly.monoms() if sp.simplify(sp.Mul(*[v**e for v, e in zip(VARS, m, strict=False)]).subs(sub2)) != 0]
     print(f"complex frame h (det 1): monomials of W on: {len(on2)}")
     print("  support:", [str(v) for v in VARS if sp.simplify(sub2[v]) != 0])
 

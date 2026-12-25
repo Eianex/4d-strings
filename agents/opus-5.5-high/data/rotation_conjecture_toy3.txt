@@ -1,0 +1,11 @@
+B = det(a1 a2 a3) = 0   Bt = det(b1 b2 b3) = 0
+b_j . n = [0, 0, 0]   nu . a_i = [0, 0, 0]
+SU(3) D term, traceless part: [[0, 0, 0], [0, 0, 0], [0, 0, 0]]
+U(1)_A D term zero with xi = -|c|^2 = -12/5
+ranks: a's 2  b's 2  pairwise independent a's: True  b's: True
+monomials of B^2 off in a frame <=> the six products a1_i a2_j a3_k (i, j, k distinct) vanish
+  <=> (Frobenius-Koenig, columns pairwise independent) one row of the matrix (a1 a2 a3) is zero
+  <=> the normal nu of their plane is a coordinate axis; same for Bt and the vector n.
+  A unitary frame does both only if nu and n are parallel or orthogonal:  <nu, n> = 4/5 , |nu| |n| = 1
+complex frame g (g e1 = e1, g e2 = e2, g n = e3): monomials of B on: 0  of Bt on: 0
+numerical sanity: smallest value over unitary frames from 40 starts: 2.191e-01 (as stored: 2.258e-01)

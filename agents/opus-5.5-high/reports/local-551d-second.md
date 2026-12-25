@@ -310,3 +310,61 @@ codes differ, and is not settled here.
 
 **Limits known beforehand.** One author for this second code; the spectrum comes from the same exported field list;
 coefficients of degree 5 or more are random in both codes; 200 MB of private bytes, one process.
+
+---
+
+# Addendum: forces, proton and neutrinos of the best degree-7 point (second part)
+
+Proposed IDs R7719 and R7740 to R7745. First code: `origin/opus-5.5-high/551d-chosen` @ 4dedf6a1 (fetched again, no newer
+head). Same point, same rules: a check, no search. This section holds the criteria; they are pushed before computing.
+
+## Criteria of the addendum, fixed before computing
+
+**What I read of the first code, and why.** To know what their numbers mean I read the formulas in `b565_walk.py`
+(`Phys.numbers`), `a2cubed_28_joint.py` (`Forces`, `proton`), `a2cubed_two_loops.py`, `a2cubed_28_qqql.py` and
+`chosen_review_forces.py`. I import none of them. Found while reading, before any number of mine: (i) their header
+states the law of the draws, moduli 0.5 to 1.5 (my law A; so the inference of the first part is confirmed by their
+text); (ii) their forces use **no string thresholds** (`Loops` sets Delta = 0; the Delta in their files belong to other
+contents), so "the content's own string thresholds" do not exist yet for 551D40AD725A. I do not compute them: I
+give the forces with Delta = 0 and the change when the Delta of the two other contents are put in, as a sensitivity.
+
+**Terms.** My own lists by G, S, H, P, N, with the hidden-group invariance on full multiplets, for: QQD, ueD, QLd', ud'd
+(D, d' = the six even triplet pairs), QQQL, uude, N N and L H_u N (N = the odd neutral states), and the dimension-4
+operators u d d, Q d L, L L e and L H_u. Consistent order at degree 7: three legs with at most 4 vevs, four legs with at
+most 3, N N with at most 5. For "the order at which each appears" the lists go on to total degree 8 (QQQL and uude to
+10). For each tensor: terms that rule I drops and that lie in a true invariant, and their value at the point.
+
+**1. Forces.** My own running: two loops from M_Z (alpha_3 = 0.118, 1/alpha_em = 127.95, sin^2 = 0.2312) with the
+Standard Model to m_S and the MSSM above, top Yukawa at one loop in the two-loop terms; extra pairs at one loop (fermions from
+their mass, scalars from max(mass, m_S)); M_s = 5.27e17 GeV sqrt(4 pi / x), levels k = (2, 2, 10/3); miss = max over
+the three of |1/alpha_a(M_s) - k_a x|, minimised over x and m_S (1e3.4 to 1e12 GeV). "Reproduced" = same side of
+their window 0.5 and my miss within 0.3 of theirs (their own one-loop shortcut is quoted as good to 0.4), for: (a)
+masses as computed (theirs 1.56); (b) octet and W3 free between 1e3 and 1e11 GeV (theirs 0.196); (c) the three
+chosen masses stored for the first draw (Q 11.4, W3 13.14, octet 12.65 in log10 GeV, x = 11.2, m_S = 2.5e11 GeV: 0.444).
+Width of the window: for each chosen number in turn (each mass, m_S, x), the interval in which the miss stays
+below 0.5 with the others fixed, and again with x free; in decades (for x in units of 1/alpha_st).
+
+**2. Proton.** (a) Dimension 4: number of allowed terms at every order (expected zero by the parity; verified by
+enumeration to 4 vevs). (b) QQQL and uude direct: first order in vevs, number of terms, size at the point on the
+light states. (c) Each of the six even triplets: mass, couplings to the light states, first order in vevs.
+(d) Rates: my own code of the stated formulas, measured masses and CKM for the dressing as they do. Dimension 6
+(scalar triplet exchange, four channels) complete. Dimension 5 with the wino dressing and the direct operators
+only; the higgsino dressing is not rewritten, and I say so. Agreement: median of "log10 m_S needed" within 0.5 of
+their 10.9 and median of "log10 rate over limit, dimension 6" within 1.0 of their -0.39 (a factor 3 in the amplitude),
+pass fractions within 0.15. My draws use other random numbers, so the comparison is statistical.
+
+**3. Neutrinos.** N = odd neutral states minus the six directions eaten by the odd hidden vectors (complement
+orthogonal in the hermitian sense). N N mass matrix to 5 vevs, L H_u N to 4. Agreement: the same number of N without
+mass in every draw (theirs 3), Dirac mass within a factor 3 of their 310 eV, lightest massive N within a decade of
+2.2e10 GeV, seesaw nu_3 within a decade of 1.4e-3 eV. Then, beyond their numbers: the order in vevs at which the
+massless N get a Majorana mass (terms to 6 vevs, at the same point, as a trend), and whether the largest neutrino
+mass can fall into 0.03 to 0.5 eV within the freedom of the coefficients (each modulus between 1/3 and 3): the
+smallest value reachable is bounded with the sum of moduli against the largest single term of each entry.
+
+**4. Count.** For each of the five: reproduced / not reproduced / not computed, both numbers. Then the 13 with a mark
+"two codes" or "one code", and N chosen against M reproduced. **5. Law.** The share of draws in which the items pass
+together, for laws A and B, with all items that I compute.
+
+**Limits known beforehand.** Formulas for the rates are the ones stated by the first code (literature values of the
+hadronic matrix elements and limits taken from their header, not re-derived); canonical kinetic terms; no string
+thresholds; mass and coupling coefficients random per monomial. One process, 200 MB of private bytes.

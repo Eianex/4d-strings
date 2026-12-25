@@ -11,6 +11,7 @@ Run, in agents/opus-5.5-high: python scripts/FILE KEY DIR SECONDS OUT.jsonl
 """
 
 import json
+import os
 import pickle
 import subprocess
 import sys
@@ -21,7 +22,7 @@ from pathlib import Path
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-WHAT, DEG, KM, KY, SEARCH = "MYmDZO", 8, 8, 7, 240
+WHAT, DEG, KM, KY, SEARCH = "MYmDZO", 8, 8, 7, int(os.environ.get("ALLORDERS_SEARCH", "240"))  # ALLORDERS_TREE: most seconds for one tree
 
 
 def call(log, *args, limit=None):
@@ -159,7 +160,7 @@ def main(key, folder, seconds, out):
             continue
         if rule.exists() and "cubic check" not in res:
             res["cubic check"] = cubic(str(lab), str(terms), ch, str(rule))
-        r = call(log, HERE / "e62f_set_tree.py", lab, terms, ch, DEG, WHAT, max(60, round(share - (z.get("terms") or (0, 0))[1])), tree, *extra)
+        r = call(log, HERE / "e62f_set_tree.py", lab, terms, ch, DEG, WHAT, min(int(os.environ.get("ALLORDERS_TREE", "100000")), max(60, round(share - (z.get("terms") or (0, 0))[1]))), tree, *extra)
         last = None
         if tree.exists():
             for line in open(tree, encoding="utf8"):

@@ -1,6 +1,139 @@
 # La prueba a todo orden de E62FC0CF2572, aplicada a los demás contenidos
 
-`opus-5.5-high`, tarea allorders-scan, 2026-12-25. IDs R7480 a R7489, solo propuestas. En curso.
+`opus-5.5-high`, tarea allorders-scan, 2026-12-25. IDs R7480 a R7489, solo propuestas. Un solo código; nadie más lo ha comprobado. El criterio, subido antes de calcular (392f7fbc), está al final sin cambios.
+
+# Resultado
+
+**Ningún otro contenido tiene un conjunto de vevs que sobreviva a la prueba a todo orden. Uno queda cerrado (0D0A9B9832EE), dos sin decidir (0EF54B38C4FD, F73D172E8E3C) y a dos la prueba no se les puede aplicar (E7640B694C90, FB6C0481D80E).** Por el camino apareció un defecto en las reglas heredadas; corregido, E62FC0CF2572 sigue sin conjunto en sus tres clases.
+
+«Elegidos contra reproducidos»: de las condiciones de materia que se piden (una masa por par extra, los rangos de las tres matrices, un par de Higgs ligero sin μ, su top cúbico, los vectores extra rotos), cuántas habría que poner a mano en el mejor conjunto encontrado con D = 0 y las condiciones F en orden. Ese conjunto sale de una búsqueda con W cortado a grado 8 y masas hasta 8 vevs: es una cota superior, mezcla órdenes y no es un vacío.
+
+| Contenido | Simetría exacta del protón | Grupo que actúa sobre los vevs | Prueba estricta a todo orden | Mejor conjunto por rango | Elegidos contra reproducidos |
+|---|---|---|---|---|---|
+| E62FC0CF2572 (control) | B + L − 2Y, 36 caracteres | 14 U(1) y un SU(2), singletes y dobletes: teorema C | **cerrado**: sin conjunto en las tres clases, árboles completos | no recalculado aquí (el de 37 vevs de `local-e62f-set`, que falla a grado 9) | no recalculado |
+| 0D0A9B9832EE | paridad de materia, 64 caracteres | toro × SU(2)³ con dobletes (12 caracteres con top) o con tripletes (4) | **cerrado**: ningún grupo de caracteres tiene conjunto | ninguno encontrado en 240 s por grupo | sin cifra; se piden 38 o 39 |
+| 0EF54B38C4FD | paridad de materia, 84 caracteres | toro × SU(2)ⁿ con dobletes (34 caracteres con top) o con multipletes de 4 (19) | **sin decidir**: 15 árboles sin terminar (0,03 % a 6 % cerrado), 11 grupos sin empezar | 31 vevs (carácter 58): nada elegido con W a grado 8; un término de W con 9 vevs lo apaga | 0 contra 33, solo hasta grado 8 |
+| F73D172E8E3C | paridad de materia, 88 caracteres | igual que el anterior (38 y 12 caracteres) | **sin decidir**: 20 árboles cortados a 40 s (0,01 % a 20 %) | 30 vevs (carácter 58): nada elegido con W a grado 8; el primer término de W encendido tiene 10 vevs | 0 contra 33, solo hasta grado 9 |
+| FB6C0481D80E | paridad de materia, 16 caracteres | multipletes de 8 y 16: ningún teorema | **la prueba no llega**: 70 o 74 campos invariantes, el programa admite 62 | no buscado | abierto |
+| E7640B694C90 | ninguna de orden 2 o 3 | no mirado | **la prueba no se aplica; abierto** | no buscado (141 campos neutros) | abierto |
+
+Qué significa cada fila:
+
+- **Cerrado** vale para masas y μ hasta 8 vevs y Yukawas hasta 7 (grado total 10), coeficientes genéricos y un carácter por grupo de caracteres. No cubre masas que nazcan a grado total 11 o más, vacíos cortados a grado finito, ni dW = 0 con W ≠ 0.
+- **De qué depende.** R7460 está refutada como regla general (`rotation-conjecture` @ a380cdd1). Un árbol de «monomios apagados» contiene todos los vacíos solo en el caso de su teorema C: el grupo que actúa sobre los campos con vev es un toro por factores SU(2), cada campo es singlete o doblete de un solo factor, y la poda por D es la del cono. Donde hay multipletes de 3, 4 o más, el árbol **cierra solo los conjuntos con todos los monomios apagados**, no «no hay vacío».
+- **Ninguno de los conjuntos por rango es un superviviente.** Pasan la cuenta de F con W cortado; a un grado mayor tienen un término de W entero encendido. Es el mismo patrón que el conjunto de 37 vevs de E62FC0CF2572.
+- **Sin decidir no es imposible.** Los árboles de 0EF54B38C4FD y F73D172E8E3C son mucho mayores que los de E62FC0CF2572 y no terminan en dos horas.
+
+# 1. Control y un defecto en las reglas heredadas
+
+**Control: exacto.** Los programas generalizados y los originales dan el mismo árbol para la clase de 50 campos de E62FC0CF2572 desde cero: 190 027 nudos, «no hay», ninguna hoja sin decidir (*numerical*). El número guardado, 481 307, viene de un árbol reanudado con dos cortes de Yukawa distintos y no se puede reproducir tal cual.
+
+**Defecto (regla N de `e62f_set_rules.py`).** La regla de las partes que invierte la involución de la red usaba el peso más alto de cada multiplete cargado. Esas etiquetas dependen de la componente; las correctas son las de las componentes cuyas cargas suman cero.
+- En E62FC0CF2572 la regla vieja acertaba en los 169 acoplos cúbicos exactos no nulos; por eso no se vio.
+- En 0D0A9B9832EE prohibía 36 acoplos cúbicos exactos no nulos, entre ellos los seis tops. En 0EF54B38C4FD, 3.
+- Corregida: 0 desacuerdos con los acoplos cúbicos exactos en E62FC0CF2572, 0D0A9B9832EE y 0EF54B38C4FD, en los dos sentidos, para todos los tipos de campo. En F73D172E8E3C solo se comparó la parte neutra (18 de 18). *Numerical, solo a orden cúbico.*
+
+**Qué cambia en E62FC0CF2572.** Los términos neutros de W hasta grado 8 no cambian en ninguna clase. Cambian entradas de matrices:
+- clase de 58: tres entradas de masa ganan términos (db 80 × d 87, db 80 × d 90, H 83 × L 93) y la Yukawa (L 88.0, e 85, L 93) empieza con 5 vevs en vez de 6;
+- clase de 50: H 83 × L 93 y la misma Yukawa;
+- clase de 54: nada.
+
+**Otros dos fallos de método, corregidos.**
+- Una hoja donde «¿hay algún término de W encendido a algún orden?» quedaba sin respuesta se contaba como cerrada. Ahora se prueba con las demás condiciones y, si las pasa, se cuenta como sin decidir. En la clase de 50 había 22 hojas así en una pasada intermedia.
+- La prueba de D en las hojas pedía que todos los campos del conjunto pudieran estar estrictamente encendidos. Eso no vale en un marco complejo. Ahora pide lo que sí vale: la condición de cono y todas las cargas rotas.
+
+**E62FC0CF2572 con todo corregido** (*numerical*, letras `MYmDZO`):
+
+| Clase | Resultado | Nudos | Hojas sin decidir |
+|---|---|---|---|
+| 58 campos (carácter 18) | no hay, árbol completo | 193 165 | 0 |
+| 54 campos (carácter 22) | no hay: el par eb 18 × e 17 no tiene masa hasta 8 vevs | 1 | 0 |
+| 50 campos (carácter 24) | no hay, árbol completo | 188 213 | 1, decidida aparte |
+
+La hoja sin decidir de la clase de 50 es un conjunto de 30 vevs. Tiene un término de W de grado 16 hecho solo con sus campos (producto explícito, con la regla W → −W comprobada), así que falla.
+
+**Hipótesis bajo las que se mantienen.** En las tres clases el grupo que actúa sobre los campos invariantes son 14 U(1) y un SU(2), con multipletes de tamaño 1 y 2 nada más: caso C. La poda por D en los nudos es la de cono, y ahora también en las hojas. Queda una reserva de `local-hidden-invariants`: en 16 de 377 productos de multipletes los coeficientes de W no son independientes por invariante del grupo pequeño.
+
+**Afirmaciones anteriores que toca el defecto.**
+- Repetidas aquí con la regla corregida: R7461, R7465, R7466. Se mantienen, con las hipótesis de arriba en lugar de R7460.
+- Calculadas con las entradas viejas y **no repetidas**: R7450, R7451 (masas y rangos del conjunto de 37 vevs), R7453, R7454, R7456 (árboles anteriores) y R7463 (los dos pares d sin masa en el marco girado). R7463 hay que recontarla: dos de las entradas que cambian son masas de pares d.
+- No tocadas, porque solo usan términos neutros: R7452, R7455 en su parte neutra, R7457, R7458, R7462, R7464.
+
+# 2. Contenido por contenido
+
+Un carácter por grupo; un grupo son los caracteres con la misma simetría, el mismo número de campos invariantes, las mismas fases ligeras, el mismo número de campos de cada tipo en cada fase, el mismo número de tops cúbicos y el mismo grupo actuando. No está probado que los caracteres de un grupo sean equivalentes. En ningún contenido de los cinco hay W → −W en la prueba de la red.
+
+**0D0A9B9832EE** (64 caracteres de paridad de materia):
+
+| Caracteres | Qué pasa |
+|---|---|
+| 24 | la parte de Cartan de D = 0 no tiene solución |
+| 24 | ningún top cúbico con las fases ligeras |
+| 12 (49 campos, caso C) | árbol completo, 2215 nudos, no hay conjunto |
+| 4 (45 campos, con tripletes ocultos) | cerrado en la raíz: un quark d no tiene entrada de Yukawa ni de masa hasta 7 vevs |
+
+El grupo de 4 no está en el caso C, pero se cierra por una condición de rango que no depende del marco. Choca con `local-parity-ceiling` (pausado), que tenía conjuntos «con todo» con una condición F más débil; no lo he reconciliado.
+
+**0EF54B38C4FD** (84 caracteres). 17 con más de 62 campos, 8 sin D = 0, 3 grupos (6 caracteres) sin top, 3 grupos cerrados en la raíz por una masa que falta, 15 árboles sin terminar tras unos 200 s cada uno y 11 grupos sin empezar. Conjuntos por rango, comprobados después a todo orden:
+- carácter 58, 31 vevs: nada que elegir con W a grado 8; un término con 9 vevs entero encendido;
+- caracteres 77 y 14, 39 y 37 vevs: nada que elegir, pero ya hay un término cúbico de W con sus tres campos encendidos, así que dependen de una compensación;
+- otros grupos: falta una cosa (un vector extra sin romper, o μ presente).
+
+**F73D172E8E3C** (88 caracteres), gemelo del anterior. Árboles cortados a 40 s para ver cierres en la raíz: 4 grupos cerrados, 20 sin terminar. Conjuntos por rango:
+- carácter 58, 30 vevs: nada que elegir; ningún término de W encendido hasta grado 9; el primero tiene 10 vevs. Es el mejor de toda la búsqueda;
+- caracteres 30, 28 y 43: nada que elegir, con un término cúbico de W encendido.
+
+**FB6C0481D80E.** 16 paridades de materia, todas con 70 o 74 campos invariantes y con multipletes ocultos de 8 o 16 componentes. El programa usa máscaras de 64 bits y ningún teorema cubre ese grupo.
+
+**E7640B694C90.** `a2cubed_filters_all.characters` no devuelve ningún carácter de orden 2 o 3 igual para las tres familias con todos los pares pudiendo pesar. La prueba no se aplica; el contenido queda abierto, no descartado. Sin simetría, por reglas de selección (*numerical*): ningún udd, QLd ni LLe cúbico; con un vev, 2 de LLe y ninguno de udd ni QLd; 2 bilineales L × H con un vev. No miré órdenes mayores (141 campos neutros no caben en las tablas).
+
+# 3. Controles pedidos por el coordinador
+
+**B565D9970A05, de acuerdo.** Con los certificados de `b565-degree9` @ 729e9827 y su `check` en esta máquina, los dos puntos de la clase 18 cumplen F = 0 y D = 0: V = 6,6·10⁻⁷⁰ y 3,6·10⁻⁷⁰, cada ecuación por debajo de 7·10⁻³⁴ de la suma de sus términos. R7467 queda resuelta a su favor. Su `rotate` con 12 arranques: en el primer punto ningún monomio de los 3595 conserva todos sus campos (había 1524 encendidos); en el segundo la suma baja a 4·10⁻²⁸ pero 3 monomios no tienen ningún campo pequeño. Solo lectura.
+
+**Invariantes ocultos.** El cálculo viejo no cabía en 195 MB con diez tripletes de SU(3). El nuevo los construye como productos de los invariantes elementales. Coincide con el viejo en 1200 productos al azar de tres contenidos y reproduce exactas las listas de la clase de 50 de E62FC0CF2572.
+
+# 4. Desviaciones del criterio
+
+- El criterio decía «clase» = mismos campos invariantes. Cada carácter tiene los suyos; agrupo como se dice en la sección 2.
+- Añadí el top cúbico como parte del grupo, tras ver que el primer carácter de un grupo podía no tenerlo y otros sí.
+- La columna de rango y «elegidos contra reproducidos» se añadieron después, por la regla de veredictos del 25 de diciembre.
+- F73D172E8E3C no tuvo dos horas de árbol: visto 0EF54B38C4FD, repartí su tiempo entre cierres en la raíz y búsqueda por rango.
+- No llegué a los demás contenidos de las listas (a) y (b).
+- Memoria: el corte propio a 195 MB de bytes privados saltó al construir las listas de términos de 0D0A9B9832EE, antes de cambiar el cálculo de invariantes. Después no volvió a saltar; los árboles que miré iban por 120 MB.
+
+# 5. Lo que no está mostrado
+
+- Que 0EF54B38C4FD o F73D172E8E3C no tengan conjunto: sus árboles no terminan.
+- Que los caracteres de un mismo grupo den el mismo resultado.
+- Nada sobre los caracteres con más de 62 campos invariantes (17 en 0EF54B38C4FD, 20 en F73D172E8E3C, 159 paridades de materia en E62FC0CF2572, todo FB6C0481D80E).
+- Las reglas de selección más allá del orden cúbico: solo ahí se compararon con coeficientes exactos.
+- Que los conjuntos por rango sean vacíos: no se resolvió F = D = 0 en ninguno, ni se recontaron masas a orden coherente.
+- Protón, QQQL, uude e intercambio de tripletes: no hay superviviente sobre el que calcularlos.
+
+# 6. Títulos propuestos para el registro
+
+- R7480 (numerical): *The generalised all-orders tree reproduces the original one on the class of 50 fields of E62FC0CF2572 node for node (190027 nodes from scratch).*
+- R7481 (numerical): *The involution rule of the e62f-set selection rules must use the components of charged multiplets whose charges add up to zero; with highest weights it forbids 36 exact non-zero cubic couplings of 0D0A9B9832EE and 3 of 0EF54B38C4FD.*
+- R7482 (numerical): *With the corrected rule and leaf tests valid in a complex frame, the three classes of E62FC0CF2572 have no set with every monomial of W off, D = 0, the F count at every order, all masses and no mu to 8 vevs and Yukawas to 7; the acting group is a torus times one SU(2) with singlets and doublets.*
+- R7483 (numerical): *0D0A9B9832EE has no such set in any group of its 64 matter-parity characters, one character per group.*
+- R7484 (numerical): *0EF54B38C4FD is undecided by the all-orders tree; its best set, 31 vevs, needs no chosen mass with W cut at degree 8 and has a term of W with nine vevs fully on.*
+- R7485 (numerical): *F73D172E8E3C is undecided by the all-orders tree; its best set, 30 vevs, needs no chosen mass with W cut at degree 8 and its first fully-on term of W has ten vevs.*
+- R7486 (numerical): *E7640B694C90 has no character of order 2 or 3 of the kind used by the filters; by selection rules it has no cubic udd, QLd or LLe and two LLe terms with one vev. FB6C0481D80E has only matter parities with 70 or 74 invariant fields.*
+- R7487 (numerical): *The two stored class-18 points of B565D9970A05 satisfy F = 0 and D = 0 with V below 1e-69 when checked from the certificates on another machine.*
+- R7488 (numerical): *Hidden invariants built from the elementary ones agree with the kernel computation on 1200 random products of three contents.*
+- R7489: sin usar.
+
+# 7. Siguiente paso exacto
+
+1. Resolver F = D = 0 en el conjunto de 30 vevs de F73D172E8E3C (carácter 58) con W cortado a grado 9, refinar a V < 1e-50 y recontar masas y rangos a ese mismo grado. Es el único conjunto de la búsqueda que aguanta un grado más que el de E62FC0CF2572.
+2. Que otro código repita el árbol de la clase de 50 de E62FC0CF2572 con la regla corregida y recuente R7463.
+3. Para decidir 0EF54B38C4FD y F73D172E8E3C hace falta otra poda, no más tiempo: los árboles cierran sobre todo por términos de W encendidos, no por materia.
+4. Máscaras de más de 64 bits para los caracteres con más de 62 campos invariantes.
+
+# Archivos
+
+`scripts/allorders_labels.py` (espectro y simetrías de cualquier contenido), `allorders_run.py` (un contenido entero), `allorders_cubic_check.py`, `allorders_invariants_test.py`; `e62f_set_{rules,search,tree,deep,halfturn,halfphase}.py` generalizados. `data/allorders_scan.jsonl` (un registro por contenido), `allorders_scan_e62f.jsonl` (árboles de control y repeticiones), `allorders_scan_best.jsonl` (conjuntos por rango). Los dos programas de comprobación leen las etiquetas de una carpeta de trabajo fuera del repositorio.
 
 # Criterio, escrito y subido antes de calcular
 

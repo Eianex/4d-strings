@@ -1,6 +1,6 @@
 # Coeficientes exactos de W por encima del orden cúbico, clase A₂³
 
-Tarea `higher-couplings`, opus-5.5-high (Opus 5.6), 24 y 25 de diciembre de 2026. Contenido 28, con control en el 2.
+Tarea `higher-couplings`, opus-5.5-high (Opus 5.6), 24 y 25 de diciembre de 2026. Contenido 28, con control en el 2 (un control falla allí, ver abajo).
 
 ## Resultado
 
@@ -44,7 +44,13 @@ La amplitud de campos todos quirales no tiene intercambio sin masa a momento cer
 | Quintos sin T, dos ordenaciones | dispersión 2,5e-10; el Monte Carlo coincide |
 | Quintos con 2 T, dos imágenes, 40 comparaciones | desviación cuadrática media 1,1 sigmas, máxima 3,0; diferencia relativa ≤ 3,3 % |
 
-**Contenido 2 (10 + 2 direcciones invertidas).** El intercambio sale bien en 76 pares, con error máximo 6e-9. Los 903 cuárticos con sus controles están aún en cálculo al escribir esta versión; no se cuentan como control superado.
+**Contenido 2 (10 + 2 direcciones invertidas): un control falla.**
+
+* Pasa: intercambio en 76 pares (error máximo 6e-9); cúbicos con simetría gauge a 8e-17; los 903 cuárticos independientes de imagen y posición a 2e-6; todos los no nulos son otra vez ±Λ·2^(n/6), con n de −12 a −2.
+* **Falla:** la simetría gauge de los cuárticos se viola en 8 de 1732 ecuaciones, con valor 0,887. Las 8 mezclan solo términos con cuatro T. Los módulos son correctos y los signos relativos no: al permutar los cuatro campos de giro el signo cambia. Falta una fase del campo de giro en imagen 0 que no he fijado.
+* Alcance del fallo: en el contenido 2, los signos de los 20 cuárticos no nulos con cuatro T no son fiables. Los 848 con cero o dos T no entran en las ecuaciones que fallan.
+* En el contenido 28 la misma comprobación pasa (5e-16) y es sensible a esos términos: cambiar el signo de cualquiera de sus 4 cuárticos no nulos con cuatro T sube la violación a 1,77. Un signo común a los cuatro no lo detecta esta prueba.
+* Números del contenido 2: 903 monomios, 172 cero (19 %), 74 de 371 clases; tamaño de 0,56 a 1,77, mediana 0,89. Tardó 2461 s. Datos en `higher_couplings_2.json`, con el aviso sobre los signos de cuatro T.
 
 **Fallos corregidos por el camino.** La fórmula con 4 T llevaba escritas a mano las 7 + 2 direcciones invertidas del contenido 28; el cruce falló en el 2 y ahora las lee de la red. En el mismo contenido, el corte 14 de la suma de red dejaba un error de 2e-5, mayor que la tolerancia de 1e-5. No se relajó la tolerancia: el corte sube a 18 cuando hace falta (error 4e-8). Los valores del 28 no cambian.
 
@@ -128,6 +134,7 @@ A órdenes 7 y 8 más puntos no arreglan los términos sin imagen convergente: h
 
 * Nivel árbol y punto racional. No hay correcciones de lazo, ni no perturbativas, ni dependencia de los módulos.
 * Todo el detalle es del contenido 28. Otros contenidos necesitan su propia pasada.
+* La fase del campo de giro en imagen 0 no está fijada en general: en el contenido 2 da signos relativos erróneos en los cuárticos con cuatro T. En el 28 los 4 afectados pasan el control gauge, salvo un signo común.
 * El código supone un solo estado de giro (d = 1) y ningún oscilador izquierdo.
 * Desde seis campos puede haber sutilezas de coordenadas normales de Kähler o de términos de contacto. No las he estudiado.
 * Los 20 quintos sin imagen convergente están marcados con `null` en los datos: no son ceros.
@@ -144,6 +151,7 @@ R7235 a R7239 quedan sin usar.
 
 ## Siguiente paso exacto
 
+0. Fijar la fase del campo de giro en imagen 0 (con los cúbicos T T E o con la identidad gauge) hasta que el contenido 2 pase el control.
 1. Resolver de nuevo F = 0 en los conjuntos guardados del contenido 28 con `higher_couplings_28.json` y `higher_couplings_28_five.json`.
 2. Escribir el correlador de 4 T con un E añadido (completa el orden 5).
 3. Pasar la regla barata de ceros por los términos de grado 6 a 8 antes de volver a sortear.

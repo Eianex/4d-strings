@@ -146,22 +146,27 @@ class Content:
         return False
 
     def cancel(self, odd, m):
-        """ODD: for each field the list of its possible odd labels."""
+        """ODD: for each field the list of its possible odd labels. Is there a choice of labels and signs whose sum vanishes outside the right planes 1 and 2 and can be
+        cancelled there by the m roots? The fields are split in two halves and the two sets of sums are matched (the plain set of all sums does not fit in memory when
+        many fields have several labels)."""
         # (x1 - x2) / 2 of m roots: with n1 - n2 = t, t runs over -m..m; n1, n2 >= 0, n1 + n2 <= m
         half = self.d["UR"] // 2
-        pos = {(0,) * 28}
-        for opts in odd:
-            new = set()
-            for o in opts:
-                for p in pos:
-                    new.add(tuple(a + b for a, b in zip(p, o, strict=True)))
-                    new.add(tuple(a - b for a, b in zip(p, o, strict=True)))
-            pos = new
-        for p in pos:
-            if any(p[:22]) or any(p[26:]):
-                continue
-            if all(p[22 + 2 * k] == -p[23 + 2 * k] and p[22 + 2 * k] % half == 0 and abs(p[22 + 2 * k] // half) <= m[k] for k in (0, 1)):
-                return True
+        odd = sorted((o for o in odd if any(map(any, o))), key=len)
+
+        def sums(part):
+            pos = {(0,) * 28}
+            for opts in part:
+                pos = {tuple(a + s * b for a, b in zip(p, o, strict=True)) for o in opts for p in pos for s in (1, -1)}
+            return pos
+
+        one, two = sums(odd[::2]), {}
+        for p in sums(odd[1::2]):
+            two.setdefault((*p[:22], *p[26:]), set()).add(p[22:26])
+        for p in one:
+            for q in two.get(tuple(-x for x in (*p[:22], *p[26:])), ()):
+                z = [x + y for x, y in zip(p[22:26], q, strict=True)]
+                if all(z[2 * k] == -z[2 * k + 1] and z[2 * k] % half == 0 and abs(z[2 * k] // half) <= m[k] for k in (0, 1)):
+                    return True
         return False
 
     # ------------------------------------------------------------ all terms fields x vevs

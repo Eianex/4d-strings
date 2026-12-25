@@ -15,6 +15,7 @@ Run: python FILE LABELS.pkl TERMS.pkl CHAR DEGREE WHAT SECONDS OUT.jsonl [AMP.pk
 
 import itertools
 import json
+import os
 import pickle
 import sys
 import time
@@ -228,13 +229,16 @@ class Tree:
         if m := p.matter(on, b):
             return "leaf " + min(m)
         r, low = p.flat(b)
-        if r > 1e-7 or low or len(p.support(b)) < b.sum():
+        # D = 0 at a leaf: the cone test and all charges broken. Both hold in a complex frame of the hidden group too (rotation-conjecture, section 5); the older
+        # third test, that every field of the set can be strictly on, does not, and is only used with ALLORDERS_SUPPORT=1.
+        if r > 1e-7 or low or os.environ.get("ALLORDERS_SUPPORT") == "1" and len(p.support(b)) < b.sum():
             return "leaf D"
         for _ in range(8):
             if (w := self.ever(on, True)) is not None:
                 break
-        if w is not False:
-            return "leaf W on" if w else "leaf W undecided"
+        if w:
+            return "leaf W on"
+        undecided = w is None  # neither a term of W nor a proof that there is none: the other tests may still close the leaf
         zs = set(self.equations(on))
         k = np.flatnonzero(((p.bm & ~on) == 0) & ~b[p.bz])
         v = []
@@ -252,7 +256,7 @@ class Tree:
             return "leaf dependent F at every order"
         if len(zs) - p.ties(b, zs) > b.sum() - p.full:
             return "leaf too many F at every order"
-        return None
+        return "leaf W undecided" if undecided else None
 
     def room(self, u, e, z):
         """Fields of u that occur in a real x >= 0 with the charges of the term e of the equation of z and x != e: none if that term is alone at every order."""
@@ -346,6 +350,8 @@ class Tree:
                         self.sets.append(on)
                         return False
                     if not free:
+                        if why == "leaf W undecided":
+                            self.unknown.append(on)
                         self.close(why)
                         self.part += 2.0**-deep
                         continue

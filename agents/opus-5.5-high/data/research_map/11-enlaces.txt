@@ -58,3 +58,9 @@
 ~choque|x2AD64A|aquí se ha visto
 ~techo|n65|así se descartó
 ~techo|xBA989B|muestra lo que le falta
+~choque|c0|la excepción, sin equilibrio
+~sal0|c51|hasta dónde llega aquí
+~sal0|c28|aquí no protege del todo
+~sal1|c51|el retraso máximo visto
+~vnorma|x551v|está por encima del límite nuevo
+~vnorma|xB8CDD4|tres vacíos por encima del límite nuevo

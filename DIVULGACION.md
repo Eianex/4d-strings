@@ -61,7 +61,7 @@ Pero sabemos que los neutrinos cambian de tipo al viajar, y para eso al menos do
 - **El 27 sigue vivo, más débil.** Un conjunto de 33 campos da masa a todo y retrasa la del Higgs. Pero no puede estar en equilibrio: las condiciones se contradicen entre sí. Quedan otros conjuntos por mirar.
 - **El 28 y el 0:2:1 siguen abiertos**, también más débiles. En el 28 no cabe un Higgs protegido del todo por cargas si pesan las familias y los quarks sobrantes.
 - **B8CDD4279DA2 se aparta.** Hemos resuelto su equilibrio dejando que el Higgs fuera una mezcla, la idea de ayer. Siempre queda una pareja sin masa.
-- **Los tres candidatos nuevos de ayer se apartan** (C14C91A0588D, 9096D4D703C8 y C4FEBEC13A70). En los dos primeros, con la simetría que mejor protege al protón, es imposible juntarlo todo con ocho campos o menos.
+- **Los tres candidatos nuevos de ayer se apartan** (C14C91A0588D, 9096D4D703C8 y C4FEBEC13A70). En los dos primeros, si se conserva una de las simetrías que protegen al protón, es imposible juntarlo todo con ocho campos o menos.
 
 **Hoy no tenemos ningún equilibrio bueno en ningún modelo.** Lo que tenemos es una regla que dice dónde no buscar.
 

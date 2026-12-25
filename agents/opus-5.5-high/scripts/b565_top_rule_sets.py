@@ -13,7 +13,7 @@ W0 D, no term of W with all its fields on, no F equation with one term. Where al
       there and, with generic coefficients, that every term is off: W0 is then necessary for F = 0 with W cut at DEG.
 Nothing is asked about several components of one hidden multiplet in the first try of a proof: `one` = 1 allows at most one per multiplet (then all D vanish), tried first.
 A class falls only on status 2 (infeasible, floating-point HiGHS) without `one`. Every set found is checked again with generic ranks.
-Run: python FILE tables CLASSES.json CEILING.json DIR | python FILE run DIR OUT.jsonl SECONDS [CLASSES] | python FILE count DIR OUT.jsonl SECONDS CLASSES [DEG] [DRAWS] | python FILE pool DIR OUT.jsonl SECONDS CLASSES DRAWS | python FILE zero DIR OUT.jsonl SECONDS CLASS:DEG,...
+Run: python FILE tables CLASSES.json CEILING.json DIR | python FILE run DIR OUT.jsonl SECONDS [CLASSES] | python FILE count DIR OUT.jsonl SECONDS CLASSES [DEG] [DRAWS] | python FILE pool DIR OUT.jsonl SECONDS CLASSES DRAWS [F or W0] [DEG] [ONE] | python FILE exact DIR OUT.jsonl SECONDS CLASS:DEG,... [KM] [DRAWS] [MODES: 1 one component, 0 any] [small] | python FILE relax DIR OUT.jsonl SECONDS CLASS:DEG,... | python FILE zero DIR OUT.jsonl SECONDS CLASS:DEG,...
 """
 
 import glob
@@ -21,6 +21,7 @@ import json
 import re
 import sys
 import time
+from collections import Counter
 
 import a2cubed_alist_flat as fl
 import numpy as np
@@ -32,6 +33,8 @@ BIG, LOW = 0.12, 1e-5
 
 
 class Top(Table):
+    small, skip = False, ()
+
     def __init__(self, path, km=6):
         super().__init__(path, km, 0)
         d = self.d
@@ -52,7 +55,7 @@ class Top(Table):
                      "L": (len(d["rows"]["L"]) - len(self.oh), {k: b for k, b in s["ML"].items() if k[0] not in self.oh}),
                      "Q": (1, {k: b for k, b in s["MQ"].items() if k[1] != self.q64}), "W3": (1, s["MW3"]), "octet": (1, s["Moctet"])}
 
-    def solve(self, stage, deg, seconds, one=False, cuts=(), rng=None):
+    def solve(self, stage, deg, seconds, one=False, cuts=(), rng=None, flats=()):
         d, n, s = self.d, self.n, np.abs(self.d["xi"]).max()
         r, c, v, lo, hi = [], [], [], [], []
 
@@ -99,12 +102,30 @@ class Top(Table):
                 for x in set(t):
                     if t.count(x) == 1:
                         add([(x, 1)] + [(y, -1) for y in set(t) if y != x], -np.inf, 0)
-        act = []
+        act, live = [], {}
+        if flats:                                                        # at most dim(flat) equations with all their terms on in one coset of the flat
+            es = {i: [frozenset(b) for b in e.values()] for i, e in fl.equations(d, deg).items()}
+            for i in {i for f in flats for i in f[1]}:
+                live[i] = nv
+                nv += 1
+                for x in {term(b, True) for b in es[i]}:
+                    add([(live[i], 1), (x, -1)], 0, np.inf)
+            for need, inside in flats:
+                out = Counter()
+                for i, new in inside.items():
+                    out[live[i]] -= 1
+                    for b in new:
+                        out[term(b, True)] += 1
+                add(list(out.items()), need - len(inside), np.inf)
         if stage in ("S", "W0"):                                         # every term of W off, no equation with one term, count of the equations with some term on
             for b in minimal(frozenset(w) for w in self.w if len(w) <= deg):
                 add([(i, 1) for i in b], 0, len(b) - 1)
             for e in fl.equations(d, deg).values():
                 t = [term(b, True) for b in e.values()]
+                if self.small:                                           # |v| < 0.35: a term is not balanced by its own multiples with three more vevs
+                    k = [Counter(b) for b in e]
+                    for i, a in enumerate(k):
+                        add([(t[i], 1)] + [(y, -1) for y in {y for q, y in zip(k, t, strict=True) if q != a and not (all(q[j] >= n1 for j, n1 in a.items()) and q.total() >= a.total() + 3)} - {t[i]}], -np.inf, 0)
                 if stage == "S":
                     act.append(nv)
                     nv += 1
@@ -114,17 +135,20 @@ class Top(Table):
                     if t.count(x) == 1:
                         add([(x, 1)] + [(y, -1) for y in set(t) if y != x], -np.inf, 0)
         # (a) Koenig group
-        ro = {i: nv + k for k, i in enumerate(self.oh)}
+        ro = {} if "top H_u" in self.skip else {i: nv + k for k, i in enumerate(self.oh)}
         nv += len(ro)
-        co = {j: nv + k for k, j in enumerate(self.ol)}
+        co = {} if "top H_u" in self.skip else {j: nv + k for k, j in enumerate(self.ol)}
         nv += len(co)
-        add([(ro[self.h33], 1)], 1, 1)
-        add([(x, 1) for x in ro.values()] + [(x, -1) for x in co.values()], 1, np.inf)
-        for (i, j), b in self.hd.items():
+        if ro:
+            add([(ro[self.h33], 1)], 1, 1)
+            add([(x, 1) for x in ro.values()] + [(x, -1) for x in co.values()], 1, np.inf)
+        for (i, j), b in self.hd.items() if ro else ():
             for o in b:
                 add([(x, 1) for x in o] + [(ro[i], 1), (co[j], -1)], -np.inf, len(o))
         # (b), (c)
-        for size, sup in self.need.values():
+        for name, (size, sup) in self.need.items():
+            if name in self.skip:
+                continue
             line, xs = {}, []
             for e, b in sup.items():
                 x = nv
@@ -152,14 +176,61 @@ class Top(Table):
             return {2: "infeasible", 1: "time"}.get(o.status, str(o.message)), None, None
         return "set", [i for i in range(n) if o.x[i] > 0.5], np.maximum(o.x[n:2 * n], 0) * s
 
-    def whole(self, stage, deg, seconds, one=False, rng=None, cuts=None):
+    def flat(self, on, deg, rng):
+        """[] if the equations F = 0 with the fields `on` have solutions with all of them non-zero for generic coefficients: by Bernstein (and Rado) every group of k equations
+        must have exponents that span at least k directions. If not, [(fixes needed, {equation: supports outside the span})] for the group of a dependent set."""
+        s, n = set(on), self.n
+        if not hasattr(self, "_eq") or self._eq[0] != deg:
+            self._eq = deg, {i: list(e) for i, e in fl.equations(self.d, deg).items()}
+        vec = lambda b: np.bincount(b, minlength=n)  # noqa: E731
+        act = {i: a for i, e in self._eq[1].items() if (a := [b for b in e if set(b) <= s])}
+        dif = {i: np.array([vec(b) for b in a[1:]]).reshape(-1, n) - vec(a[0]) for i, a in act.items()}
+        names = list(act)
+        r = np.array([rng.normal(size=len(dif[i])) @ dif[i] if len(dif[i]) else np.zeros(n) for i in names]).reshape(-1, n)
+        u, z, _ = np.linalg.svd(r)
+        k = int((z > 1e-7).sum())
+        if k == len(names):
+            return []
+        out = []
+        for c in u[:, k:].T:                                             # the equations of one dependence, made smaller greedily
+            grp = [i for i, x in zip(names, c, strict=True) if abs(x) > 1e-7]
+            for i in list(grp):
+                m = [names.index(j) for j in grp if j != i]
+                if m and np.linalg.matrix_rank(r[m], 1e-7) < len(m):
+                    grp.remove(i)
+            b = np.vstack([dif[i] for i in grp])
+            u2, z2, v2 = np.linalg.svd(b)
+            base = v2[: int((z2 > 1e-7).sum())]
+            far = lambda x: np.abs(x - (x @ base.T) @ base).max() > 1e-6  # noqa: B023, E731
+            inside = {i: [frozenset(b) for b in self._eq[1][i] if far(vec(b) - vec(a[0]))] for i, a in act.items() if not any(far(x) for x in dif[i])}
+            f = len(inside) - len(base), inside
+            if f[0] > 0 and not any(f[1].keys() == g[1].keys() for g in out):
+                out.append(f)
+        return out
+
+    def exact(self, deg, seconds, one=True, rng=None, show=False):
+        """Stage W0 and the condition of Bernstein: (result, on, |v|^2, rounds)."""
+        t0, flats, cuts, g = time.time(), [], [], np.random.default_rng(1)
+        while (left := seconds - (time.time() - t0)) > 1:
+            st, on, y = self.whole("W0", deg, left, one, rng, cuts, flats)
+            if on is None:
+                return st, None, None, len(flats)
+            new = self.flat(on, deg, g)
+            if show:
+                print("    round", len(flats), round(time.time() - t0), "s, on", len(on), "fixes", [f[0] for f in new], flush=True)
+            if not new:
+                return st, on, y, len(flats)
+            flats += new
+        return "time", None, None, len(flats)
+
+    def whole(self, stage, deg, seconds, one=False, rng=None, cuts=None, flats=()):
         """solve, with a cut for each U(1) left unbroken."""
         cuts, q, t0 = [] if cuts is None else cuts, self.d["Q"], time.time()
         while True:
             left = seconds - (time.time() - t0)
             if left < 1:
                 return "time", None, None
-            st, on, y = self.solve(stage, deg, left, one, cuts, rng)
+            st, on, y = self.solve(stage, deg, left, one, cuts, rng, flats)
             if on is None or stage == "abc":
                 return st, on, y
             u, z, _ = np.linalg.svd(q[on].T)
@@ -230,6 +301,20 @@ def run(folder, out, seconds, only=""):
             h.write(json.dumps(r, separators=(",", ":"), default=lambda z: z.item() if hasattr(z, "item") else list(z)) + "\n")
 
 
+def relax(folder, out, seconds, spec):
+    """Which demand is in the way: stage W0 with the condition of Bernstein, small vevs, one component, with one demand left out at a time; and W0 with one demand alone."""
+    names = ["top H_u", "Q", "Md", "Me", "H_u H_d", "L", "W3", "octet"]
+    for c, deg in (map(int, z.split(":")) for z in spec.split(",")):
+        t = Top(f"{folder}/s{c}.pkl", 6)
+        t.small, r = True, {"class": c, "degree": deg}
+        for what, sk in [("nothing", names), *((f"only {n}", [m for m in names if m != n]) for n in names), *((f"without {n}", [n]) for n in names), ("without W3, octet", ["W3", "octet"])]:
+            t.skip = sk
+            r[what] = t.exact(deg, float(seconds), True)[0]
+        print(r, flush=True)
+        with open(out, "a", encoding="utf8") as h:
+            h.write(json.dumps(r) + "\n")
+
+
 def zero(folder, out, seconds, spec, km=6):
     """Stage W0 for CLASS:DEG,...: first with one component per multiplet (a set is a set), then without (infeasible is the bound)."""
     for c, deg in (map(int, z.split(":")) for z in spec.split(",")):
@@ -247,16 +332,37 @@ def zero(folder, out, seconds, spec, km=6):
             h.write(json.dumps(r, separators=(",", ":"), default=lambda z: z.item() if hasattr(z, "item") else list(z)) + "\n")
 
 
-def pool(folder, out, seconds, classes, draws):
-    """More sets of stage F with random preferences: starts of the walk."""
+def exact(folder, out, seconds, spec, km=6, draws=1, modes="10", small=""):
+    """Stage W0 with the condition of Bernstein, CLASS:DEG,... as `zero`."""
+    for c, deg in (map(int, z.split(":")) for z in spec.split(",")):
+        t = Top(f"{folder}/s{c}.pkl", int(km))
+        t.small = bool(small)
+        for one in (z == "1" for z in modes):
+            for s in range(int(draws)):
+                t0 = time.time()
+                st, on, y, k = t.exact(deg, float(seconds), one, np.random.default_rng(s) if s else None)
+                r = {"class": c, "degree": deg, "masses up to": int(km), "one component": one, "small vevs": t.small, "result": st, "cuts": k, "seconds": round(time.time() - t0), "draw": s}
+                if on is not None:
+                    r |= {"on": on, "|v|^2": [float(f"{x:.6g}") for x in y[on]], "check": t.ranks(on), "singles": t.singles(on, deg), "free": len(on) - t.d["Q"].shape[1]}
+                print({k: v for k, v in r.items() if k not in ("on", "|v|^2")}, flush=True)
+                with open(out, "a", encoding="utf8") as h:
+                    h.write(json.dumps(r, separators=(",", ":"), default=lambda z: z.item() if hasattr(z, "item") else list(z)) + "\n")
+                if on is None:
+                    break
+            if on is not None:
+                break
+
+
+def pool(folder, out, seconds, classes, draws, stage="F", deg=6, one=1):
+    """More sets of stage F (or W0) with random preferences: starts of the walk."""
     for c in classes.split(","):
         t, cuts, k = Top(f"{folder}/s{c}.pkl"), [], 0
         for s in range(1, int(draws) + 1):
-            st, on, y = t.whole("F", 6, float(seconds), True, np.random.default_rng(s), cuts)
+            st, on, y = t.whole(stage, int(deg), float(seconds), bool(int(one)), np.random.default_rng(s), cuts)
             if on is not None:
                 k += 1
                 with open(out, "a", encoding="utf8") as h:
-                    h.write(json.dumps({"class": int(c), "draw": s, "on": on, "|v|^2": [float(f"{x:.6g}") for x in y[on]], "check": t.ranks(on), "W": t.strong(on, 6), "singles": t.singles(on, 6)}, default=lambda z: z.item() if hasattr(z, "item") else list(z)) + "\n")
+                    h.write(json.dumps({"class": int(c), "draw": s, "on": on, "|v|^2": [float(f"{x:.6g}") for x in y[on]], "check": t.ranks(on), "W": t.strong(on, 6), "singles": t.singles(on, int(deg)), "free": len(on) - t.d["Q"].shape[1]}, default=lambda z: z.item() if hasattr(z, "item") else list(z)) + "\n")
         print(c, "sets", k, "of", draws, flush=True)
 
 
@@ -278,4 +384,4 @@ def count(folder, out, seconds, classes, deg=6, draws=1):
 
 
 if __name__ == "__main__":
-    {"tables": tables, "run": run, "pool": pool, "zero": zero, "count": count}[sys.argv[1]](*sys.argv[2:])
+    {"tables": tables, "run": run, "pool": pool, "zero": zero, "relax": relax, "exact": exact, "count": count}[sys.argv[1]](*sys.argv[2:])

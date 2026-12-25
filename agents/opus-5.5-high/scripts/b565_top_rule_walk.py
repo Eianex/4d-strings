@@ -7,18 +7,20 @@ times lambda in units where W = C phi^3 + ... and vevs are in 1/sqrt(alpha'); on
 Not fixed: the relative sign between the two weak components of each H (cubic Q u H uses one, the mass H L the other).
 `walk`: the cost is 60 + 15 log10(0.4 / y_t) until y_t >= 0.4, and only then the cost of b565_walk.py; starts near the sets of b565_top_rule_sets.py.
 A point counts only if every F and D equation is zero against the size of its own terms (b565_top_rule_true.py).
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE exact TABLE.pkl OUT.pkl | python FILE walk TABLE.pkl SEED SECONDS OUT.json [K] [SCAN SECONDS] [SETS.jsonl]
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE exact TABLE.pkl OUT.pkl | python FILE walk TABLE.pkl SEED SECONDS OUT.json [K] [SCAN SECONDS] [SETS.jsonl] | python FILE on_sets TABLE.pkl SEED OUT.jsonl SETS.jsonl [K] [TRIES] [SECONDS]
 """
 
 import json
 import pickle
 import sys
+import time
 from collections import Counter
 from math import factorial, pi
 
 import a2cubed_28_joint_walk as wk
 import a2cubed_51_check_rules as ru
 import a2cubed_alist_walk as aw
+import a2cubed_b8_walk as bw
 import b565_top_rule_true as tz
 import b565_walk as bk
 import numpy as np
@@ -168,6 +170,43 @@ def setup(path, k=0):
     return d, m, p
 
 
+def on_sets(path, seed, out, sets, k=9, tries=60, seconds=300):
+    """F = D = 0 with exactly the fields of a set on (stage W0 of b565_top_rule_sets.py), Newton in log v from random phases and sizes near the |v|^2 of the set."""
+    d, m, p = setup(path, k)
+    m.draw(np.random.default_rng(int(seed)))
+    rng, t0, found = np.random.default_rng(1000 + int(seed)), time.time(), []
+    rows = [r for r in map(json.loads, open(sets, encoding="utf8")) if r["class"] == d["line"] and r.get("on")]
+    for r in rows:
+        on, y0, hits, best = r["on"], np.array(r["|v|^2"]), 0, 9.0
+        for _ in range(int(tries)):
+            if time.time() - t0 > float(seconds):
+                break
+            y = np.full(m.n, 1e-300)
+            y[on] = np.maximum(y0, 1e-4) * np.exp(rng.normal(size=len(on)))
+            y = bw.flat_point(m.Q[on], m.xi, y[on])
+            if y is None or y.max() > 0.3:
+                continue
+            v = np.zeros(m.n, complex)
+            v[on] = np.sqrt(y) * np.exp(2j * pi * rng.random(len(on)))
+            v, e = tz.newton(m, v, m.k, 60)
+            best = min(best, e)
+            if e < tz.GOAL and np.abs(v).max() < 0.6 and np.abs(v[on]).min() > 1e-9:
+                hits += 1
+                p.draw(np.random.default_rng(0))
+                q = p.numbers(v)
+                low = {t: int((q[t] < 1e-12).sum()) for t in p.kinds if (q[t] < 1e-12).any()}
+                a, b = m.broken(v)
+                found.append((sum(low.values()) + (b - a), aw.cost(p, v, (0,))[0], v, r.get("draw"), low, [a, b]))
+        print("set", r.get("draw"), "on", len(on), "free", r.get("free"), "zeros found", hits, "least relative residual", f"{best:.0e}", "best", min((z[:2] + z[4:] for z in found if z[3] == r.get("draw")), key=lambda z: z[:2], default=None), flush=True)
+    found.sort(key=lambda z: z[:2])
+    for z in found[:4]:
+        q = aw.cost(p, z[2], (0,))[1][0]
+        print("   set", z[3], "massless", z[4], "generators", z[5], bk.points(q), bk.brief(q), "|v|", np.abs(z[2]).max().round(2), np.abs(z[2][z[2] != 0]).min(), flush=True)
+    with open(out, "a", encoding="utf8") as h:
+        for z in found[:40]:
+            h.write(json.dumps({"class": d["line"], "seed": int(seed), "degree": m.k, "set": z[3], "cost": z[1], "massless": z[4], "v": [[x.real, x.imag] for x in z[2].tolist()]}) + "\n")
+
+
 def walk(path, seed, seconds, out, k=0, starts=0, sup="-"):
     d, m, p = setup(path, k)
     rng = np.random.default_rng(int(seed))
@@ -195,5 +234,5 @@ def walk(path, seed, seconds, out, k=0, starts=0, sup="-"):
 
 
 if __name__ == "__main__":
-    {"exact": exact, "walk": walk}[sys.argv[1]](*sys.argv[2:])
+    {"exact": exact, "walk": walk, "on_sets": on_sets}[sys.argv[1]](*sys.argv[2:])
     _ = pi

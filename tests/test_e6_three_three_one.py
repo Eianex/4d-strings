@@ -3261,7 +3261,8 @@ def test_r7640_r7649_rule_i_replaced_by_the_exact_projection():
     assert total(b, "W: MISSING") == 2244
     assert total(b, "W: kept by the shortcut, outside every invariant") == 1092
     assert total(b, "tensors: MISSING") + total(b, "tensors: MISSING", 1) == 8106
-    assert total(b, "tensors: kept by the shortcut, outside", 0) + total(b, "tensors: kept by the shortcut, outside", 1) == 803
+    out = "tensors: kept by the shortcut, outside"
+    assert total(b, out, 0) + total(b, out, 1) == 803
     s = _stored("rule_i_audit_551d_character39")
     assert total(s, "W: MISSING") == 42
     assert total(s, "tensors: MISSING") + total(s, "tensors: MISSING", 1) == 1624
@@ -3274,12 +3275,14 @@ def test_r7640_r7649_rule_i_replaced_by_the_exact_projection():
 
 def test_r7700_r7745_second_code_counts():
     """W monomials of the two second codes, with and without the shortcut; the 13 checks of 551D."""
-    b = _stored("b565_second_w_counts")
-    assert [b[str(n)]["allowed by G, S, H, P, N"] for n in range(3, 11)] == [21, 62, 10, 248, 732, 2752, 6405, 23382]
-    assert [b[str(n)]["allowed and not flagged"] for n in range(3, 11)] == [21, 62, 10, 236, 706, 2584, 5479, 17725]
-    s = _stored("s551d_second_w_counts")
-    assert [s[str(n)]["allowed by G, S, H, P, N"] for n in range(3, 11)] == [16, 13, 10, 51, 108, 270, 617, 2823]
-    assert [s[str(n)]["allowed and not flagged"] for n in range(3, 11)] == [16, 13, 10, 51, 107, 263, 606, 2746]
+    def column(name, key):
+        d = _stored(name)
+        return [d[str(n)][key] for n in range(3, 11)]
+    allowed, kept = "allowed by G, S, H, P, N", "allowed and not flagged"
+    assert column("b565_second_w_counts", allowed) == [21, 62, 10, 248, 732, 2752, 6405, 23382]
+    assert column("b565_second_w_counts", kept) == [21, 62, 10, 236, 706, 2584, 5479, 17725]
+    assert column("s551d_second_w_counts", allowed) == [16, 13, 10, 51, 108, 270, 617, 2823]
+    assert column("s551d_second_w_counts", kept) == [16, 13, 10, 51, 107, 263, 606, 2746]
     laws = [x["summary"] for x in _stored("s551d_second_check_count")["laws"].values()]
     assert [x["nine or more of the ten"] for x in laws] == [0.335, 0.195]
     assert all(x["pass by item"]["13"] == 0.0 and x["pass by item"]["4-5"] == 1.0 for x in laws)

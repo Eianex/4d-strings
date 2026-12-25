@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Lowest orders of masses, Yukawas and proton-decay terms of the A2^3 class, content 28 (a2cubed-28).
 
 Labels: every rule G, S, H, P of a2cubed_rules.py becomes a sum in one abelian group (15 integers and a

@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Discrete symmetries of content 28 of the A2^3 class and the proton (task a2cubed-28).
 
 G0 = the labels (a2cubed_orders.py) that carry no Standard Model charge: 11 integers and a finite part. All

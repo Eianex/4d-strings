@@ -1,0 +1,75 @@
+@z6i|e64|family|A|M|Dos bloques E₆ intercambiados, giro Z6-I (sin deformaciones)|46 redes; 81 974 modelos|23–24 dic|agents/opus-5.5-high/reports/z6i-class.md; agents/opus-5.5-high/reports/local-index-audit.md; R6186-R6189; R6250-R6252; R6410-R6416
+El espacio interno no se puede deformar. Hay tres familias con y sin supersimetría, pero ninguno pasa todas las pruebas.
+Con el giro 1/6, 1/6, 1/3 no quedan tamaños libres. Se recorrió la clase entera. Una primera conclusión, que con supersimetría no había tres familias, era falsa en 21 de las redes: faltaban ocho cargas en la cuenta.
+
+@z6i768|z6i|class|X|C|Redes de determinante 768 con supersimetría|25 redes; 29 028 clases; 467 884 parejas|24 dic|agents/opus-5.5-high/reports/local-index-audit.md; agents/opus-5.5-high/reports/local-skeptic.md; R6187; R6306; R6413
+Ninguna tiene tres familias. Descartado por cálculo completo.
+El determinante es un número que clasifica las redes. En las 25 de este tipo las familias completas salen siempre en número par: 64 917 lecturas sin excepción. La regla no está demostrada, pero aquí se han mirado todos los casos.
+
+@z6i192|z6i|class|A|C|Redes de determinante 192 con supersimetría|21 redes; 52 946 clases; 284 espectros; 208 con las cargas equilibradas|24 dic|agents/opus-5.5-high/reports/local-index-audit.md; agents/opus-5.5-high/reports/local-det192-tests.md; R6410-R6416; R6700-R6704
+Aquí sí hay tres familias, cargas enteras y proporción 5/3; ninguno pasa las cuatro pruebas baratas.
+Color y débil salen de fundir dos fuerzas de nivel 1. De 271 filas, 103 tienen un acoplo directo para el top y 71 dejan además solo el Modelo Estándar. Los mejores por masas no pueden ajustar las fuerzas, y al revés.
+
+@d26a|z6i192|model|X|C|Modelos 26:1055, 26:1059 y 25:203|3 modelos|24 dic|agents/opus-5.5-high/reports/local-det192-check.md; agents/opus-5.5-high/reports/local-det192-tests.md; R6680-R6682; R6700
+Son correctos (dos programas), pero no tienen ningún acoplo directo para el top. Descartados por cálculo.
+Fueron los que tumbaron la afirmación «no hay tres familias con supersimetría» en esta clase. El top aparecería solo con uno o más campos encendidos.
+
+@d361527|z6i192|model|X|C|Modelo 36:1527|sobrantes: 5 d, 8 L, 2 e y 2 octetes|24 dic|agents/opus-5.5-high/reports/local-det192-36-1527.md; R6850-R6853
+El que menos partículas sobrantes tiene de su clase; no da masa directa al top. Descartado por cálculo.
+Las 22 cargas prohíben el acoplo directo. El primero podría aparecer con cinco campos encendidos. No se calcularon sus fuerzas.
+
+@d28684|z6i192|model|R|C|Modelo 28:684 (reserva)||24 dic|agents/opus-5.5-high/reports/local-det192-36-1527.md; agents/opus-5.5-high/reports/local-det192-tests.md; R6852; agents/opus-5.5-high/reports/local-det192-28-684.md; R6860-R6864
+En reserva: no se halló un vacío con todos los pares pesados, top directo y Higgs protegido a la vez.
+Su espectro está comprobado con dos programas. Las cargas dejan siempre un término que da masa al Higgs del top, si ese Higgs es uno de los cuatro con acoplo directo. La respuesta es de un programa entero en coma flotante, sin certificado exacto. Queda abierto que el Higgs ligero sea una mezcla de varios. La fuerza SU(5) que conserva es oculta: no toca nuestras partículas.
+
+@d31773|z6i192|model|A|C|Modelos 31:773 y 25:242|2 modelos|24 dic|agents/opus-5.5-high/reports/local-det192-tests.md; R6700-R6704
+Los mejores por quarks y masas, pero ninguna elección de masas ajusta las fuerzas.
+Es el choque típico de la clase: lo que arregla las masas de las familias estropea la unión de las fuerzas.
+
+@desigual|z6i|class|A|C|Fuerzas de niveles distintos, (2, 1) y (1, 2)|546 689 parejas; 9892 con buen contenido|24 dic|agents/opus-5.5-high/reports/local-z6i-levels.md; R6450-R6454
+No hay tres familias con 14 cargas; con las 22 sí aparecen, sin estudiar sus fuerzas.
+Si color y débil tienen niveles distintos, la proporción buena de hipercarga cambia. El primer barrido dio que no. La auditoría posterior encontró casos en las redes de determinante 192.
+
+@z6insusy|z6i|class|A|M|Z6-I sin supersimetría|198 espectros con tres familias; 45 pasan el filtro|24 dic|agents/opus-5.5-high/reports/z6i-yukawa-orders.md; agents/opus-5.5-high/reports/z6i-forces.md; agents/opus-5.5-high/reports/z6i-stability.md; R6260-R6286
+45 espectros pasan las pruebas baratas y ninguno se sostiene cerca de su punto de partida.
+La búsqueda cubrió el 5,5 % de las clases. En los 45, la energía baja sin límite al encender campos neutros: en 5 con masas calculadas y en 40 con masas estimadas. Vacíos con campos del tamaño de la escala de la cuerda no están excluidos. Las fuerzas se pueden ajustar en 39, sin predecir nada.
+
+@su4|z6insusy|model|A|C|SU(4)₂: el primero de los 45|fila 13; pendiente −2,3|24 dic|agents/opus-5.5-high/reports/z6i-su4.md; agents/opus-5.5-high/reports/z6i-stability.md; R6230-R6234; R6284
+Exactamente tres quarks izquierdos y sin taquiones de entrada, pero no tiene vacío con campos pequeños.
+A un lazo aparecen inestabilidades con color y con carga eléctrica. Un fallo en una función cambió varios números y el veredicto se rehízo: sigue sin vacío. La energía en el punto de partida es +0,018.
+
+@su5z|z6insusy|model|X|C|El espectro SU(5)₂||24 dic|agents/opus-5.5-high/reports/z6i-yukawa-orders.md; R6260-R6261
+Falla la tabla de órdenes de las masas. Descartado por cálculo.
+Los 13 desplazamientos guardados al principio eran solo dos espectros: SU(4)₂ y este. No se calculó su estabilidad.
+
+@sixaex|z6i|class|X|M|Giros de forma 6A que intercambian dos bloques|234 clases de un desplazamiento; 20 256 modelos con dos|24 dic|agents/opus-5.5-high/reports/local-sixa-exchange.md; R6320-R6329
+No son una clase nueva: cada uno es el giro Z6-I de siempre con un desplazamiento. Demostrado.
+Con un desplazamiento más de orden 2 o 3 nunca salen tres familias. Con dos de orden 2 hay un modelo de tres familias, sin supersimetría y con 20 taquiones. El recuento usa 14 cargas.
+
+@cociente3|z6i|class|A|M|Dividir entre tres con un desplazamiento de orden 3|723 clases en 11 redes nuevas|24 dic|agents/opus-5.5-high/reports/local-quotient-three.md; R6360-R6366
+La vía directa es imposible (demostrado); la indirecta da 0, 2, 4 u 8 familias, y un caso de tres dentro de SU(5).
+La idea era tomar un modelo con nueve copias y dividir. Con dos bloques intercambiados ese paso no mueve los puntos fijos. Girando en vez de trasladar aparecen redes de rango 12 y 10. El motor exacto se pasó en 60 de las 723 clases.
+
+@rango12|cociente3|class|X|C|Redes de rango 12 y 10 con un desplazamiento de orden 2|once redes; al menos 38 clases vecinas|24 dic|agents/opus-5.5-high/reports/local-rank12-order2.md; R6490; R6491
+Sin tres familias completas fuera de SU(5) en ninguna de las 38 clases halladas.
+Un desplazamiento de orden 2 aquí no añade nada nuevo: equivale a otro ya contado (demostrado). El rango es el número de fuerzas eléctricas independientes que quedan. Una lectura anterior atribuía a esta clase un modelo de tres familias; ese modelo está en una red vecina de rango 18, no aquí.
+
+@rango18|cociente3|class|O|C|Redes vecinas de rango 18 con el mismo desplazamiento|224 lecturas; 15 con solo el Modelo Estándar|24 dic|agents/opus-5.5-high/reports/local-rank12-order2.md; agents/opus-5.5-high/reports/local-rank12-check.md; R6492-R6495; R6830-R6832
+Aquí sí hay tres familias, y 15 lecturas llegan solo a color, fuerza débil y electromagnetismo.
+Es una muestra. Esas 15 dejan entre 22 y 41 pares de partículas de más y no se ha mirado una de las dos condiciones de equilibrio. Cinco lecturas de un modelo están confirmadas por un segundo programa y dos de ellas tienen acoplo directo para el top, que solo se conserva si se apaga una dirección concreta. Las fuerzas necesitan elegir las masas de dos tipos de partículas.
+
+@z2z6ii|e64|class|A|C|Z2 × Z6-II con el intercambio en reposo|56 modelos; 18 contenidos|24 dic|agents/opus-5.5-high/reports/local-z6ii-rest.md; agents/opus-5.5-high/reports/local-z6ii-check.md; agents/opus-5.5-high/reports/local-z6ii-forces.md; R6920-R6927
+Tres familias con cargas enteras, pero siempre con un par de partículas raras; ninguno compite con el contenido 28.
+Los 18 contenidos llevan un par con color, fuerza débil e hipercarga −5/6, que no ayuda a las fuerzas. Un segundo programa confirma los 18 espectros. En 15 las fuerzas pueden encajar con masas libres. El más prometedor, el 16 de esta clase, no da un top único: al proteger su Higgs sobra siempre una fuerza, otro par ligero o un grupo oculto. Es una búsqueda, no una prueba.
+
+@z2c3|z2z6ii|model|A|C|Contenido 3 de Z2 × Z6-II|258 puntos con cargas equilibradas|24 dic|agents/opus-5.5-high/reports/local-z6ii-check.md; R6880-R6884
+El mejor de su clase: es real y tiene top directo, pero siempre le queda una SU(2) oculta.
+Un segundo programa confirma el espectro. En los 258 puntos probados ninguno da a la vez un Higgs ligero con su familia pesada y todo lo demás. Es una muestra.
+
+@adjunta|z6i|condition|S|D|Cuándo sobra por fuerza una partícula adjunta|3846 casos al azar|24 dic|agents/opus-5.5-high/reports/local-adjoint-theorem.md; R6420-R6423
+Demostrado: con un solo giro generador, el nivel 2 obliga a tener un octete de color o un triplete débil; con dos giros, no.
+Estas partículas sobran y estropean la unión de fuerzas. Esta regla explica por qué los modelos con dos giros, como los de A₂³, son más limpios. Una primera redacción necesitaba una hipótesis más y se corrigió.
+
+@pares|z6i|condition|O|C|¿Por qué salen familias en número par?|64 917 lecturas|24 dic|agents/opus-5.5-high/reports/local-parity-of-q.md; agents/opus-5.5-high/reports/local-odd-families.md; R6440-R6444
+Se cumple sin excepción en varias clases y no hay demostración; con dos giros de orden 3 es falsa.
+Entenderlo diría dónde buscar tres familias sin gastar cálculo. Hay una regla más precisa que liga las familias impares a un par de partículas raras.

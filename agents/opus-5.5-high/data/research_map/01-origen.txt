@@ -1,0 +1,79 @@
+@raiz||question|V|M|¿Hay una teoría de cuerdas propia de 4 dimensiones que dé nuestro mundo?|unos 1900 resultados registrados|7–24 dic|MANDATE.md; docs/origin/conversacion-original.md
+Es la pregunta del proyecto: sigue abierta, con dos modelos en prueba.
+Una cuerda bosónica pide 26 dimensiones y una supercuerda pide 10. En la conversación original apareció una regla con los primos 2 y 3 que, dada un paso más, da 4. El proyecto busca si existe una cuerda en la que esas 4 dimensiones salgan de una estructura algebraica, sin esconder otras 6 a mano, y si de ahí sale el Modelo Estándar (las partículas y fuerzas medidas). El mapa parte de aquí: cada rama es una vía que se ha mirado o que queda por mirar.
+
+@numeros|raiz|question|R|M|La regla de los números: 26 → 10 → 4||7–18 dic|docs/origin/conversacion-original.md; notes/prime-intercept-rule.md; R001
+La cuenta es exacta, pero nadie ha encontrado un principio físico que obligue a usarla.
+La regla dice D = 2 + 24 dividido por la suma de los divisores de N. Con N = 1 la suma es 1 y sale 26; con N = 2 la suma es 1 + 2 = 3 y sale 2 + 8 = 10; con N = 6 la suma es 1 + 2 + 3 + 6 = 12 y sale 2 + 2 = 4. La aritmética está demostrada en Lean, un programa que comprueba demostraciones. Lo que falta es deducirla de la física. Está en reserva porque desde el 18 de diciembre el trabajo se ha centrado en construir modelos.
+
+@reglaexacta|numeros|condition|S|L|La regla da un número entero de dimensiones solo en unos pocos casos||7 dic|notes/prime-intercept-rule.md; R001
+Demostrado: D es entero solo si la suma de divisores de N divide a 24.
+Lean confirma la fórmula y la lista de casos enteros. N = 1, 2 y 6 dan 26, 10 y 4. Es un resultado de aritmética: no dice por sí solo que exista una cuerda en 4 dimensiones.
+
+@espin|numeros|condition|X|M|Partículas de espín 1/3 o 1/6||7 dic|MANDATE.md; PROGRESS.md; notes/prime-intercept-rule.md
+No hacen falta: las fracciones son energías dentro de la cuerda, no espines de partículas.
+La primera tentación era leer 1/3 y 1/6 como espines nuevos. Basta una permutación que reparte las 24 vibraciones de la cuerda en lazos de 1, 2, 3 y 6 hebras: un lazo de d hebras vibra a pasos de 1/d. Las partículas que salen al espacio tienen espín normal, 0, 1/2 o 1. No es una prohibición de otros espines en general; es que esta vía no los necesita.
+
+@sextos|numeros|condition|S|M|1/2 + 1/3 + 1/6 = 1 como una sola estructura||7–18 dic|PROGRESS.md; R089
+Funciona como álgebra y como regla de acoplamiento, pero hay más de una forma de llegar a ella.
+Las tres fracciones son las energías de los tres sectores retorcidos (cuerdas que se cierran solo después de un giro) de un giro de orden 6. Juntas suman 1, que es lo que pide un acoplamiento entre tres partículas. En la teoría de Leech dan 48 corrientes, el máximo posible, con niveles 6, 3 y 2. La minimalidad sola daría orden 4; solo exigiendo fracciones distintas sale el 6.
+
+@ciclo6a|numeros|condition|S|L|La permutación 6A: 24 vibraciones en lazos de 1, 2, 3 y 6||7 dic|notes/mixed-prime-frames.md; notes/leech-6a-orbifold.md; PROGRESS.md
+Es la pieza común de casi todo el mapa: deja quietas dos hebras, las dos direcciones transversales de un mundo de 4 dimensiones.
+La permutación tiene dos lazos de cada tamaño 1, 2, 3 y 6: 2·(1 + 2 + 3 + 6) = 24. Es una clase clásica del grupo de Mathieu M24, llamada 6A. Lean demuestra que, con dos primos distintos, una hebra quieta y el primer modo sin masa, de las pocas formas posibles solo la de orden 6 deja dos hebras quietas. El punto de partida es una hipótesis razonable, no un teorema.
+
+@padre10|numeros|question|A|M|Deducir D = 4 desde el álgebra, sin un padre de 10 dimensiones||15–16 dic|notes/core-synthesis.md; notes/core-h4.md; R120-R134; R205-R217
+La cadena de argumentos deja D = 4 o 6; para quedarse con 4 hace falta una elección añadida.
+Se intentó llegar a 4 usando solo condiciones de la superficie que barre la cuerda: ajuste de energías, supersimetría de esa superficie y el acoplamiento 1/6 + 1/3 = 1/2. Una de las condiciones usadas resultó ser una suposición, no una consecuencia. Con todo lo demás sobreviven D = 4 y D = 6. El paso que elige 4, llamado H4⁺, no tiene un significado físico conocido y hay un contraejemplo. No está demostrado que sea imposible.
+
+@d6cierre|padre10|condition|S|C|El rival es D = 6, no D = 10|586 formas de giro|16 dic|notes/intrinsic-core-d6.md; notes/intrinsic-core-d6-orbifold.md; R165; R180
+La quiralidad (que izquierda y derecha no sean iguales) no basta para cerrar D = 6.
+Hay modelos consistentes de 6 dimensiones que cumplen todas las condiciones menos la que se añade a mano. De hecho, la dimensión en la que el modelo es único es 6. Esto es lo que impide decir que la regla obliga a D = 4.
+
+@z6dos|padre10|condition|S|M|Un plano por cada fracción: el giro Z6-II||16–18 dic|notes/core-13.md; R303-R308; R340-R343
+Si cada fracción gira su propio plano sale D = 4, pero esa lectura es una elección.
+El espacio interno son tres planos. El giro Z6-II los gira 1/6, 1/3 y 1/2 de vuelta: las tres fracciones de la regla. Es el único que lo hace. Otro giro, Z6-I (1/6, 1/6, 1/3), también da mundos de 4 dimensiones consistentes, y ninguna prueba obliga a elegir uno.
+
+@puntosfijos|numeros|condition|S|D|Tres familias = los tres puntos fijos del giro||18 dic|notes/front-b-24.md; notes/front-b-28.md; PROGRESS.md; R1453
+Con 3 puntos fijos, «familias = puntos fijos» equivale al giro Z6-II; pero «tres familias» a secas no obliga a nada.
+Un giro deja quietos algunos puntos del espacio interno y en cada uno puede vivir una copia de las partículas. Está demostrado que, si las tres familias son esos tres puntos, el giro es 1/2 + 1/3 + 1/6. Un enunciado anterior más fuerte (que tres familias netas ya obligaban a ello) era falso y se corrigió el mismo día.
+
+@veinticuatro|numeros|condition|S|M|El 24, la superficie K3 y la «regla del 4»||16–17 dic|notes/core-iia.md; notes/core-66.md; R210; R211
+Reproduce la regla con geometría conocida; no la impone.
+K3 es un espacio de 4 dimensiones muy estudiado cuyo número característico es 24. Un giro de orden N que lo deja en K3 fija 24 dividido por la suma de divisores de N puntos (para N = 6, 24/12 = 2). Es la misma cuenta que la regla de partida, vista en un espacio concreto. La «regla del 4» sale así con tres caras (cuerdas, K3 y dualidad), pero ninguna obliga a elegir ese giro.
+
+@veinticinco|numeros|condition|X|E|El 25/3 y el 72 como pistas||17 dic|PROGRESS.md; notes/front-a-sixth.md
+Son coincidencias de números, sin mecanismo detrás.
+Se miró si 25/3 = 5 × 5/3 y 72 = 24 × 3 escondían una regla. El argumento físico no encontró ninguna relación y el 25/3 resultó no ser obligatorio: otra lectura de la hipercarga (la carga de la que sale la electricidad) da 3.
+
+@rango10|numeros|condition|X|L|Un número 10 de acoplamientos independientes||7 dic|PROGRESS.md
+En esa familia el número siempre es múltiplo de 3, así que 10 no sale. Demostrado en Lean.
+La propuesta original esperaba un rango 10. En las supercuerdas de tipo II con el canal de órdenes 6, 3 y 2, una simetría reparte los acoplamientos en tres bloques iguales y salen 12, 15 o 6. Solo vale para esa familia de toros.
+
+@twist|raiz|family|A|M|Conexiones con otras matemáticas||15–18 dic|notes/twistor-link.md; notes/twistor-k3.md; notes/twistor-cp3.md
+Dan pistas y traducciones, no un modelo ni una razón para D = 4.
+Aquí están los intentos de apoyar la regla en teorías vecinas: los twistores de Penrose, el espacio K3, las dualidades entre cuerdas y las simetrías excepcionales de la matemática (Mathieu, Conway, Monstruo). Han servido para entender piezas y descartar atajos.
+
+@twistores|twist|construction|A|M|Twistores de Penrose||15 dic|notes/twistor-link.md
+Solo existen bien en D = 2 o 4, pero la cuerda de twistores supone el 4, no lo deduce.
+Un twistor describe un rayo de luz en vez de un punto del espacio. Los que no necesitan condiciones extra existen solo en 2 o 4 dimensiones. Es un argumento sobre el espacio, no sobre la cuerda. En la cuerda de twistores de Witten la parte del espacio no aporta nada a la cuenta de dimensiones, así que no puede contarlas.
+
+@cp3|twist|class|X|C|El espacio CP³ como espacio interno||16 dic|notes/twistor-cp3.md; R450-R452
+No es nuestro espacio interno: su geometría es distinta.
+CP³ es el espacio de los twistores. Tiene curvatura positiva y número característico 4, mientras que los espacios que usamos tienen 48. El vínculo real es otro: CP³ enumera todas las maneras de partir el espacio interno en tres planos. Coinciden algunos números, y el control muestra que es casualidad.
+
+@k3toro|twist|class|X|C|K3 por un toro en su forma directa||16 dic|notes/k3-narain.md; notes/core-15.md; R170-R171; R335-R339
+Lo que se construyó es un modelo ya conocido con otro disfraz, y la versión girada no existe tal cual.
+Se buscó el mundo de 4 dimensiones como un modelo único de 6 dimensiones sobre un toro que gira. La red existe, pero equivale a la cuerda E8×E8 en un espacio de libro. Con el giro añadido, de 4608 simetrías candidatas ninguna cumple el ajuste de energías. Parte de la búsqueda fue parcial.
+
+@iia|twist|construction|A|M|El lado dual (cuerda IIA)||16 dic|notes/core-iia.md; R210-R212
+Vuelve a dar la cuenta 24/12 = 2, sin un mecanismo que la fuerce.
+La cuerda heterótica en un toro equivale a la IIA en K3. En ese lado la regla cuenta puntos fijos de K3. No apareció un principio que obligue a usar el giro de orden 6.
+
+@monstruo|twist|class|A|M|El Monstruo y la serie 6A||17 dic|PROGRESS.md; notes/front-b-13.md
+Explica de dónde salen las piezas de la red, no da partículas.
+La red fija de 6A se descompone como A₂ ⊗ D₄ y la misma serie aparece en la simetría más grande de la matemática finita, el Monstruo. La regla del 4 se puede leer con unas simetrías de las funciones modulares. Es estructura bonita, sin consecuencia física por ahora.
+
+@fermionicos|raiz|family|X|M|Fermiones libres||17 dic|PROGRESS.md; notes/front-a-2.md
+No construyen el giro Z6-II (1/6, 1/3, 1/2) que se buscaba.
+Es otra forma de hacer cuerdas de 4 dimensiones: todo se describe con fermiones y signos. Se miró si podía dar la quiralidad con sextos y tercios, y esa construcción no la alcanza. Esto cierra esa vía para nuestro giro; no descarta los fermiones libres como método general, que dan muchos modelos con giros de orden 2.

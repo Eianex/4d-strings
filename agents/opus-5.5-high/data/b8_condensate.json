@@ -1,0 +1,82 @@
+[
+ {
+  "x": 5.6,
+  "W0 / P (M_P^3)": 1.1800687261963317e-07,
+  "m_3/2 / P (GeV)": 295958931937.17145,
+  "without W0 (runaway): W / sqrt(2 Re S) / P (GeV)": 8411308387.499759,
+  "minimum": true,
+  "gauge instanton exp(-2 pi x)": 5.235821558335396e-16
+ },
+ {
+  "x": 6,
+  "W0 / P (M_P^3)": 3.5918577284924387e-08,
+  "m_3/2 / P (GeV)": 87189165605.33836,
+  "without W0 (runaway): W / sqrt(2 Re S) / P (GeV)": 2312764448.3579106,
+  "minimum": true,
+  "gauge instanton exp(-2 pi x)": 4.241151183016084e-17
+ },
+ {
+  "x": 7,
+  "W0 / P (M_P^3)": 1.8041947076868484e-09,
+  "m_3/2 / P (GeV)": 4069673446.149242,
+  "without W0 (runaway): W / sqrt(2 Re S) / P (GeV)": 92529806.53206861,
+  "minimum": true,
+  "gauge instanton exp(-2 pi x)": 7.920106950798126e-20
+ },
+ {
+  "x": 8,
+  "W0 / P (M_P^3)": 8.885675917579615e-11,
+  "m_3/2 / P (GeV)": 188009234.92759436,
+  "without W0 (runaway): W / sqrt(2 Re S) / P (GeV)": 3740324.885706508,
+  "minimum": true,
+  "gauge instanton exp(-2 pi x)": 1.4790346159617885e-22
+ },
+ {
+  "x": 9,
+  "W0 / P (M_P^3)": 4.310467162957275e-12,
+  "m_3/2 / P (GeV)": 8617456.295669436,
+  "without W0 (runaway): W / sqrt(2 Re S) / P (GeV)": 152390.0851482405,
+  "minimum": true,
+  "gauge instanton exp(-2 pi x)": 2.7620124435223593e-25
+ },
+ {
+  "x": 10,
+  "W0 / P (M_P^3)": 2.0660944223145225e-13,
+  "m_3/2 / P (GeV)": 392537.7971425613,
+  "without W0 (runaway): W / sqrt(2 Re S) / P (GeV)": 6247.433076564231,
+  "minimum": true,
+  "gauge instanton exp(-2 pi x)": 5.157900062542853e-28
+ },
+ {
+  "x": 11,
+  "W0 / P (M_P^3)": 9.80725652449662e-15,
+  "m_3/2 / P (GeV)": 17791.04547204272,
+  "without W0 (runaway): W / sqrt(2 Re S) / P (GeV)": 257.41207542257104,
+  "minimum": true,
+  "gauge instanton exp(-2 pi x)": 9.632082982671902e-31
+ },
+ {
+  "x": 12,
+  "W0 / P (M_P^3)": 4.61788662485518e-16,
+  "m_3/2 / P (GeV)": 803.0071204664166,
+  "without W0 (runaway): W / sqrt(2 Re S) / P (GeV)": 10.650212713351609,
+  "minimum": true,
+  "gauge instanton exp(-2 pi x)": 1.7987363357198726e-33
+ },
+ {
+  "x": 13,
+  "W0 / P (M_P^3)": 2.15969051169048e-17,
+  "m_3/2 / P (GeV)": 36.11803342559189,
+  "without W0 (runaway): W / sqrt(2 Re S) / P (GeV)": 0.44218181188009614,
+  "minimum": true,
+  "gauge instanton exp(-2 pi x)": 3.359037096399114e-36
+ },
+ {
+  "x": 14,
+  "W0 / P (M_P^3)": 1.0042099036010096e-18,
+  "m_3/2 / P (GeV)": 1.6197205169699542,
+  "without W0 (runaway): W / sqrt(2 Re S) / P (GeV)": 0.018413323335937738,
+  "minimum": true,
+  "gauge instanton exp(-2 pi x)": 6.272809411208078e-39
+ }
+]

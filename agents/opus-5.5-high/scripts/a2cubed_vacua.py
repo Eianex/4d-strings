@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Vacuum sets of content 28 inside its matter parity (a2cubed-28).
 
 A = set of even neutral components with a vev; at most one member of each hidden doublet, so that the

@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Orders inside one discrete symmetry of content 28: only its even neutral fields get vevs (a2cubed-28).
 
 Prints the symmetry group kept by those vevs, masses of all pairs, the three Yukawa matrices for every light

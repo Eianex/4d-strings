@@ -23,11 +23,11 @@ from scipy.optimize import linprog, nnls
 
 # criteria added on 24 December: the sextet and the weak triplet should stay light to high order, the up matrix of
 # H_u(121) should have rank 3; down and lepton matrices with any H_d (upper bounds, up to 4 vevs)
-GAIN = {"D d": 1.0, "E e": 1.0, "six": -0.4, "W3": -0.4, "H H": 1.5, "h l": 1.0, "up": 0.5, "down": 0.2,
+GAIN = {"D d": 1.0, "E e": 1.0, "six": -0.4, "W3": -0.4, "H H": 3.0, "h l": 1.0, "up": 0.5, "down": 0.2,
         "lep": 0.1}
 
 
-KH = 7                                              # no mass term for H_u(121) up to this number of vevs
+KH = 6                                              # no mass term for H_u(121) up to this number of vevs
 MU = 0.0                                            # price of each H_d that H_u(121) may pair with
 
 
@@ -79,7 +79,7 @@ class Score:
                     z[r] = True
                     self.sup.append(z)
                     self.ent.append(("up", i, j))
-        top, mo = g["Hu+"][self.top], ao.Monomials(e.m, (KH + 1) // 2, e.ids)
+        top, mo = g["Hu+"][e.hu[self.top]], ao.Monomials(e.m, (KH + 1) // 2, e.ids)
         for (j, y), k in itertools.product(enumerate(e.hd), range(km + 1, KH + 1)):
             for r in mo.find((top, g["L-"][y]), k).tolist():
                 if mo.present((top, g["L-"][y]), r):

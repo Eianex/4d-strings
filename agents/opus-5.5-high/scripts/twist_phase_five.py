@@ -52,14 +52,13 @@ def power(z, a, b):
     """z^a conj(z)^b, a - b integer."""
     n = round(a - b)
     assert abs(a - b - n) < 1e-6, (a, b)
-    r = np.abs(z)
-    return np.exp(2 * b * np.log(r)) * (z / r) ** n
+    return np.exp(2 * b * np.log(np.abs(z))) * z**n
 
 
 class Five:
     """ids = (a, b, c, d): twist fields in pictures -1/2 (spin +), -1/2 (spin -), pc, pd; piece = (coefficients, vector) of the E term."""
 
-    def __init__(self, form, ids, piece, pics=(0, -1), cut=14.0):
+    def __init__(self, form, ids, piece, pics=(0, -1), cut=14.0, which=0):
         self.form, self.amp, self.al = form, form.amp, form.amp.al
         amp, al = self.amp, self.al
         self.tool = FourTwist.__new__(FourTwist)
@@ -67,14 +66,15 @@ class Five:
         a, b, c, d = ids
         self.ne, self.pe = piece
         need = amp.K0 - amp.tket(a, 1)[0] - amp.tket(b, -1)[0] - al.e(self.pe)
-        self.kets, self.weight, self.ok = {"a": amp.tket(a, 1), "b": amp.tket(b, -1)}, 1.0, False
+        self.kets, self.weight, self.ok, self.options = {"a": amp.tket(a, 1), "b": amp.tket(b, -1)}, 1.0, False, 0
         for mc, phc, wc, exc in ([(al.vec(c), 0, 1.0, None)] if pics[0] else form.zero(c)):
             for md, phd, wd, exd in ([(al.vec(d), 0, 1.0, None)] if pics[1] else form.zero(d)):
                 if np.abs(mc + md - need).max() < 1e-6:
-                    assert not self.ok
-                    self.ok = True
-                    self.excited = exc is not None or exd is not None
-                    self.kets["c"], self.kets["d"], self.weight = (mc, phc), (md, phd), wc * wd
+                    if self.options == which:                  # several choices of roots can close: one object per choice
+                        self.ok = True
+                        self.excited = exc is not None or exd is not None
+                        self.kets["c"], self.kets["d"], self.weight = (mc, phc), (md, phd), wc * wd
+                    self.options += 1
 
     def channel(self, order):
         al, amp, (a, b, c, d) = self.al, self.amp, (self.kets[i] for i in order)
@@ -158,3 +158,59 @@ class Five:
             term = term * power(w2, *(2 * ip(e, d[0]) - o2)) * power(1 - w2, *ip(mv[k], pe)) * power(1 + w2, *ip(mv[k], npe))
             tot = tot + term
         return y, tot
+
+    # ------------------------------------------------------------ integration
+    def worst(self, bl):
+        """Least al_L + al_R + 4 over the four twist points: positive means an absolutely convergent nu integral."""
+        return min(float(a.sum()) + 4 for a in bl["al"])
+
+    def integral(self, nr=20, nt=16, n=8):
+        """int d^2x d^2y G over the plane twice: three channels on the fundamental third of the x plane, y on the half torus."""
+        ch = [self.channel(o) for o in ("abcd", "adcb", "dbca")]
+        if not any(len(c["lev"][1]) for c in ch):
+            return 0.0, 9.0
+        conv = min(self.worst(c) for c in ch)
+        t, wt = np.polynomial.legendre.leggauss(nr)
+        th, wth = np.polynomial.legendre.leggauss(nt)
+        tot = 0
+        for c in ch:
+            for lo, hi in ((-np.pi, -np.pi / 3), (-np.pi / 3, 0), (0, np.pi / 3), (np.pi / 3, np.pi)):
+                a = (hi + lo) / 2 + (hi - lo) / 2 * th
+                R = np.where(np.abs(a) < np.pi / 3 + 1e-9, 0.5 / np.cos(a), 1.0)
+                u = (t + 1) / 2
+                for ai, Ri, wi in zip(a, R, wth * (hi - lo) / 2, strict=True):
+                    for uj, wj in zip(u, wt / 2, strict=True):
+                        r = Ri * uj**12
+                        x = r * np.exp(1j * ai)
+                        nu, w = half_torus(modulus(x), n)
+                        inner = (w * self.value(c, x, nu)[1]).sum()
+                        tot += wi * wj * inner * r * Ri * 12 * uj**11
+        return tot, conv
+
+
+def half_torus(lq, n=8, grade=6):
+    """Points and weights (d^2 nu included) on nu = a + b tau/2, graded towards the four twist points (Duffy triangles)."""
+    tau = lq / (1j * np.pi)
+    g, wg = np.polynomial.legendre.leggauss(n)
+    u, wu = (g + 1) / 2, wg / 2
+    s, ws = u**grade, wu * grade * u ** (grade - 1)
+    S_, T_ = np.meshgrid(s, u, indexing="ij")
+    W = np.outer(ws, wu) * S_
+    xi = np.concatenate([S_.ravel(), (S_ * T_).ravel()])
+    eta = np.concatenate([(S_ * T_).ravel(), S_.ravel()])
+    w0 = np.concatenate([W.ravel(), W.ravel()])
+    pts, wts = [], []
+    for a0 in (0.0, 0.5):
+        for b0, sb in ((0.0, 1), (1.0, -1)):
+            for sa in (1, -1):
+                pts.append(a0 + sa * xi / 4 + (b0 + sb * eta / 2) * tau / 2)
+                wts.append(w0 / 8 * tau.imag / 2)
+    return np.concatenate(pts), np.concatenate(wts)
+
+
+def nu_of(y, x):
+    """nu with y = x sn^2(2 K nu) (mpmath, one point)."""
+    import mpmath as mp
+
+    m = mp.mpc(complex(x))
+    return complex(mp.ellipf(mp.asin(mp.sqrt(mp.mpc(complex(y)) / m)), m) / (2 * mp.ellipk(m)))

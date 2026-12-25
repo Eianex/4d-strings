@@ -67,7 +67,7 @@ def content(key, arg, work, exe, budget):
     ph, gm = work / f"{tag}.pkl", work / f"{tag}_g.pkl"
     rec, t0 = {"key": key, "phases argument": arg, "budget": budget}, time.time()
     if not ph.exists():
-        code, mb = run([HERE / "z4r_e16b_phases.py", arg, ph], work / f"{tag}_phases.log", 1800)
+        code, mb = run([HERE / "z4r_scan_phases.py", arg, ph], work / f"{tag}_phases.log", 1800)
         rec["phases run"] = [code, mb]
     log = (work / f"{tag}_phases.log").read_text(encoding="utf8")
     m = re.search(r"comparison: relations (\d+) \| violated, not by a half (\d+) \| violated by a half after the choice of signs (\d+)", log)
@@ -79,7 +79,7 @@ def content(key, arg, work, exe, budget):
         rec["gamma run"] = [code, mb]
     if not gm.exists():
         return rec | {"verdict": "undecided: gamma sweep not finished"}
-    log = (work / f"{tag}_gamma.log").read_text(encoding="utf8")
+    log = (work / f"{tag}_gamma.log").read_text(encoding="utf8") if (work / f"{tag}_gamma.log").exists() else ""
     for pat, name in ((r"^(\{.*\}) kept (\d+)$", "sweep"), (r"^class, up rank by phase (.*)$", "classes")):
         m = re.search(pat, log, re.M)
         rec[name] = m.group(0) if m else None

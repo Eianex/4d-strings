@@ -75,7 +75,7 @@ def main(phases, gam, index, K, KM, top, exe, out, seconds, limit, real):
     S, X, T, K, KM, real = g["S"], g["X"], Terms(d, fl), int(K), int(KM), int(real)
     hid = hidden(d, G, g)
     limit = hid["t2"] if limit == "auto" else int(limit)
-    rec = {"index": int(index), "vevs": len(S), "equations": len(X), "number of gammas": g["number"], "light": [int(v) for v in g["light"]], "allowed": list(g["allowed"]),
+    rec = {"index": int(index), "vevs": len(S), "equations": len(X), "number of gammas": g["number"], "light": str(g["light"]), "allowed": list(g["allowed"]),
            "hidden": hid, "limit": limit, "K": K, "KM": KM, "top": float(top), "real": real}
     print("gamma", index, rec, flush=True)
 

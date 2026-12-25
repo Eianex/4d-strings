@@ -4,6 +4,64 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 25 de diciembre de 2026 (primera entrada) · Frente B: por qué cuesta tanto un Higgs ligero, y tres favoritos que se debilitan
+
+**La idea.** Ayer vimos que tres cosas no se dejan juntar: un Higgs ligero, masa para las tres familias y mucha masa para todo lo que sobra. Hoy sabemos **por qué**: una suma de cargas lo impide para cualquier simetría corriente. También sabemos por dónde se puede escapar. Con esa regla en la mano hemos revisado a los mejores modelos. **Sigue sin haber ningún vacío bueno**, y el 37 y B8CDD4279DA2 quedan apartados.
+
+**El teorema (R7110, R7360 a R7362).** *Demostrado a mano y con álgebra por ordenador, por dos caminos separados. No está comprobado en Lean.* La consistencia de la cuerda obliga a que cierta suma de cargas dé cero. Si pesan los quarks down, los leptones y todas las parejas sobrantes, cada trozo de la suma se cancela solo. Queda uno: carga de H_u + carga de H_d = 0. Eso es justo la carga del término que da una masa enorme al Higgs, así que **ninguna simetría de cargas que respete todo eso puede prohibirlo**. Vale con un solo axión, cargas enteras y un solo par de Higgs ligero; sin alguna de esas hipótesis hay contraejemplos. En nuestros 169 modelos la suma sale exacta (R7111).
+
+**Las tres salidas.**
+
+| salida | en qué consiste | cómo está |
+|---|---|---|
+| un cero que no es simetría | todos los campos encendidos llevan carga del mismo signo y no pueden compensar la del término del Higgs | es la que hemos usado siempre; exige pagar masas de orden alto (R7112, R7363) |
+| un número ajustado | se acepta el término y se cancela casi entero contra otro | en marcha, sin conclusiones |
+| una simetría R geométrica | un giro del espacio interno que también cambia de signo la energía | en 27 modelos mirados no aparece ninguna (R7367); *condición necesaria, sin control positivo* |
+
+**La combinación existe una vez (R6904, R6905).** En el modelo 0:2:1 un conjunto junta por fin las tres cosas, gracias a una fuerza débil derecha que se rompe a baja energía. El precio: el protón se desintegra por la vía rápida, las fuerzas fallan por 0,6 y el equilibrio completo no se cumple. *Comprobado con código.* Además necesita dos cantidades elegidas, no una como dijimos.
+
+**Cómo quedan los modelos.**
+
+| modelo | cómo queda | por qué |
+|---|---|---|
+| contenido 27 | **vivo, debilitado** | un conjunto da todas las masas y retrasa la del Higgs hasta orden 8, pero no puede estar en equilibrio (R7343, R7344) |
+| contenido 28 | abierto, debilitado | el Higgs del top no puede estar protegido del todo por cargas si las familias y los quarks sobrantes pesan (R7020); *programa numérico, sin certificado exacto* |
+| 0:2:1 | abierto, debilitado | dos cantidades elegidas y protón inestable en el conjunto que lo junta todo |
+| contenido 37 | **apartado** | su simetría deja a los tres neutrinos sin masa para siempre (R7192, *deducción exacta*) y no hay equilibrio (R7194, R7195) |
+| B8CDD4279DA2 | **apartado** | resuelto el equilibrio hasta grado 8 con el Higgs como mezcla: siempre queda una pareja sin masa (R7210, R7211) |
+| C14C91A0588D | **apartado** | con la trialidad es imposible hasta orden 10 (R7300, exacto); con su otra simetría los vacíos hallados pierden masas al subir un grado (R7222 a R7224) |
+| 9096D4D703C8 | **apartado** | imposible hasta orden 8; a orden 10 los conjuntos dan un tau y unos tripletes demasiado ligeros (R7301 a R7306) |
+| 36ABA3070535 | **apartado** | le falta una pareja de leptones, y las fuerzas fallan por 3,7 (R7162) |
+| C4FEBEC13A70, EE9FA312E5A0, 1D979620E344 | **apartados** | aun encendiendo todo, algo queda sin masa hasta ocho campos (R7221) |
+| contenido 47 | reserva | ningún conjunto hasta orden 8 (R7340, exacto) |
+| 7F5B675CA9CA | reserva | pasa la prueba del techo, sin ningún punto en equilibrio hallado (R7225) |
+| 847A0ABC2637 | reserva | con su fuerza derecha a 2 millones de GeV esa fuerza se dispara (R7122) |
+| FC476E787E1E | abierto | pasa el techo con siete u ocho campos; nadie lo ha andado (R7220) |
+
+*Apartado no es imposible.* Cuando no hay una deducción exacta, quiere decir que hemos buscado y no ha salido.
+
+**Más resultados.**
+- **Tampoco hay hexalidad en la lista ancha.** Ninguno de los 91 modelos tiene la protección perfecta del protón (R7140).
+- **En los modelos con trialidad ninguna fuerza oculta puede ayudar** a romper la supersimetría (R7160).
+- **Una prueba rápida nueva.** Con la simetría B + L − 2Y hay que contar primero los neutrinos derechos: si el saldo no es +3, no vale la pena buscar vacío.
+
+**Correcciones nuestras.**
+- **0:2:1 (R6858):** «una sola masa elegida» era falso. Son dos.
+- **Contenidos 27 y 37 (R6953, R6976, R6844):** los conjuntos que presentamos ayer no pueden estar en equilibrio.
+- **«Las tres cosas nunca se han visto juntas»** vale si se pide equilibrio. Sin pedirlo, 0:2:1 las junta.
+- **El desacuerdo de las fuerzas está resuelto.** Los dos programas dan lo mismo con el mismo límite para las partículas de color. Cuatro modelos encajan solo si algunas son ligeras.
+- **Una norma más dura para los vacíos.** Aceptábamos una energía menor que 10⁻²⁰ y eso podía fingir masas pequeñas. Ahora pedimos 10⁻³⁰. Tres vacíos de B8CDD4279DA2 y el de 551D40AD725A están por encima y habría que repetirlos.
+
+**Lo que no está cerrado.**
+- Casi todo lo de hoy sale de un solo programa. El teorema sí tiene dos deducciones.
+- Dos estudios discrepan sobre C14C91A0588D: en una clase de 48 campos y en si dos clases menores equilibran sus cargas. No cambia que esté apartado.
+- En el 27, la condición que lo tumba la añadimos **después** de ver el conjunto. Es correcta, pero no estaba en el criterio escrito.
+- El 61 de la tabla de ayer sigue siendo provisional.
+
+**Qué viene.** En el contenido 27, pedir el equilibrio en su forma fuerte desde el principio. Y probar las otras dos salidas. En marcha y sin conclusiones aquí: el Higgs con un número ajustado, el intercambio de planos, las parejas ligeras, la simetría izquierda-derecha y las listas anchas nuevas.
+
+**Registro:** nuevos R6900 a R6909, R7020 a R7025, R7110 a R7115, R7120 a R7125, R7140 a R7144, R7160 a R7166, R7190 a R7196, R7210 a R7216, R7220 a R7228, R7300 a R7308, R7340 a R7344 y R7360 a R7367; cambiado R6858, y notas en R6781, R6783, R6843, R6844, R6891, R6896, R6952, R6953, R6972, R6974 a R6978, R6981, R6994, R6995, R7056, R7098, R7107 y R7200. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 158 a 167. El mapa de todos los modelos: [progress/mapa-investigacion.html](progress/mapa-investigacion.html).
+
 ## 24 de diciembre de 2026 (décima entrada) · Frente B: la cuenta completa de la clase, 157 modelos distintos, y ningún vacío bueno todavía
 
 **La idea.** Ya hemos pasado por el mismo filtro toda la clase A₂³ que tenemos escrita: los 78 modelos de siempre y los 91 de la búsqueda ancha. Después hemos ido a los mejores a buscarles un **vacío**, es decir, un punto de equilibrio de sus campos en el que todo siga bien a la vez. **Hoy no tenemos ninguno que lo cumpla todo.** Sí sabemos mucho mejor qué es lo que choca.

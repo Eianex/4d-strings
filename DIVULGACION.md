@@ -1,6 +1,79 @@
 # Divulgación: Opus
 
-## Lo último (24 de diciembre, décima entrada): 157 modelos contados, y qué tres cosas no quieren ir juntas
+## Lo último (25 de diciembre): por qué es tan difícil tener un Higgs ligero
+
+**En una frase.** Una suma sencilla de cargas explica por qué ninguna simetría corriente mantiene ligero al Higgs en estos modelos, y al aplicarla a los favoritos varios se quedan por el camino.
+
+### 1. El problema
+
+El Higgs pesa 125 GeV, unas 133 veces un protón. La escala natural de la cuerda es de unos 10¹⁷ GeV. Lo normal sería que el Higgs pesara algo así.
+
+En estos modelos hay dos Higgs: **H_u** da masa a los quarks de tipo up y **H_d** a los de tipo down y a los electrones. Un término que los junte, H_u · H_d, les da una masa enorme a los dos. Queremos que ese término no exista.
+
+La forma elegante es una **simetría**. Se da a cada partícula un número, su carga, y solo se permiten los términos cuyas cargas suman cero. Si H_u + H_d no sumara cero, el término estaría prohibido.
+
+### 2. La suma que lo impide
+
+La teoría cuántica solo es coherente si ciertas sumas de cargas cuadran. Aquí una de ellas obliga a que esto valga cero:
+
+− Q − d + L + e, sumado en las tres familias, más H_u + H_d, más lo que aporten las parejas sobrantes
+
+Q es la carga del par de quarks up y down que siente la fuerza débil; d, la del otro quark down; L, la del par neutrino-electrón, y e, la del otro electrón. El otro quark up no aparece: su peso en la suma es cero.
+
+Ahora pedimos que las cosas pesen:
+
+- **Los quarks down pesan.** El término Q · d · H_d debe existir, así que Q + d + H_d = 0. Entonces − Q − d = H_d.
+- **Los electrones pesan.** Existe L · e · H_d, así que L + e = − H_d.
+- **Las parejas sobrantes pesan.** Cada una tiene cargas opuestas y su parte se anula.
+
+Cada familia aporta H_d − H_d = 0. De toda la suma queda
+
+**H_u + H_d = 0**
+
+y eso dice que el término prohibido está permitido.
+
+Un ejemplo con números. Pon Q = 1 y d = 2. Para que el down pese, H_d = − 3. Pon L = 4; entonces e = − 1, porque 4 − 1 − 3 = 0. La familia aporta − 1 − 2 + 4 − 1 = 0. Lo único que queda es H_u + H_d, que tiene que ser cero: H_u = 3. Prueba con otros números y saldrá igual.
+
+*Demostrado a mano y con ordenador por dos caminos separados.* Tiene condiciones: por ejemplo, que solo haya un par de Higgs ligero. Si se quita alguna, deja de valer.
+
+### 3. Tres maneras de escapar
+
+- **Que la protección no sea una simetría.** Imagina que todos los campos encendidos llevan carga positiva y que el término del Higgs también suma positivo. Para compensarlo haría falta algo negativo, y no hay nada. El término no aparece, aunque ninguna simetría lo prohíba. El coste es que las otras masas necesitan muchos campos a la vez y salen pequeñas.
+- **Ajustar un número.** Dos aportaciones grandes que casi se cancelan. Lo estamos calculando.
+- **Un giro del espacio interno** que cambie de signo a la energía además de mover las partículas. La suma de antes no lo prohíbe. En los 27 modelos que hemos mirado no hay ninguno, *con una prueba parcial*.
+
+### 4. Un modelo lo consigue, a un precio
+
+El modelo 0:2:1 tiene una fuerza extra, parecida a la débil pero para partículas que giran al revés. Se rompe hacia 3 · 10¹² GeV. Con su ayuda, un conjunto de campos tiene por fin el Higgs protegido, las tres familias completas y todo lo sobrante pesado.
+
+El precio es alto. Esa misma ayuda mezcla el quark down ligero con otra partícula, y el **protón se desintegra** por la vía más rápida. Los experimentos dicen que vive más de 10³⁴ años. Además ese conjunto no está en equilibrio. No sirve como mundo, pero enseña que la combinación no es imposible.
+
+### 5. El 37 y los neutrinos
+
+El 37 era el mejor situado. Lo tumba una cuenta de parejas.
+
+Una partícula neutra consigue masa casándose con otra de carga opuesta. En el 37 hay 39 de un tipo y 33 del contrario. Los tres neutrinos que conocemos se suman al grupo grande: 39 + 3 = 42. Solo hay 33 parejas posibles, así que 42 − 33 = **9 se quedan sin masa**, y los neutrinos están entre ellas.
+
+Pero sabemos que los neutrinos cambian de tipo al viajar, y para eso al menos dos deben tener masa. Mientras el modelo conserve la simetría que protege al protón, no hay salida. *Es contar cargas; no depende de ningún cálculo fino.*
+
+### 6. Quién queda en pie
+
+- **El 27 sigue vivo, más débil.** Un conjunto de 33 campos da masa a todo y retrasa la del Higgs. Pero no puede estar en equilibrio: las condiciones se contradicen entre sí. Quedan otros conjuntos por mirar.
+- **El 28 y el 0:2:1 siguen abiertos**, también más débiles. En el 28 no cabe un Higgs protegido del todo por cargas si pesan las familias y los quarks sobrantes.
+- **B8CDD4279DA2 se aparta.** Hemos resuelto su equilibrio dejando que el Higgs fuera una mezcla, la idea de ayer. Siempre queda una pareja sin masa.
+- **Los tres candidatos nuevos de ayer se apartan** (C14C91A0588D, 9096D4D703C8 y C4FEBEC13A70). En los dos primeros, con la simetría que mejor protege al protón, es imposible juntarlo todo con ocho campos o menos.
+
+**Hoy no tenemos ningún equilibrio bueno en ningún modelo.** Lo que tenemos es una regla que dice dónde no buscar.
+
+### 7. Un error de medida
+
+Decíamos que un punto estaba en equilibrio si su energía era menor que 10⁻²⁰, en las unidades del cálculo. Parece muy poco. Pero las masas van con la raíz cuadrada: la raíz de 10⁻²⁰ es 10⁻¹⁰, y a veces buscamos masas de ese tamaño. Una pareja sin masa podía parecer ligera cuando solo era error. Ahora pedimos 10⁻³⁰. Algunos puntos antiguos hay que repetirlos.
+
+### 8. Qué viene
+
+Volver al 27 pidiendo desde el principio la condición de equilibrio completa. Y probar en serio las otras dos salidas: el número ajustado y el giro del espacio interno.
+
+## 24 de diciembre (décima entrada): 157 modelos contados, y qué tres cosas no quieren ir juntas
 
 **En una frase.** Hemos pasado por el mismo examen a todos los modelos de la clase; 17 protegen al protón del todo, pero en ninguno hemos encontrado todavía un equilibrio donde todo salga bien a la vez.
 

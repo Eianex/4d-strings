@@ -5,7 +5,8 @@
 zero taken out, and the hidden generators with the phases of the same vertex operators (then the exact terms must be invariant: checked). A quartic term counts g_st = 1.12
 times lambda in units where W = C phi^3 + ... and vevs are in 1/sqrt(alpha'); one over the factorials of repeated fields. Higher terms are drawn as before.
 Not fixed: the relative sign between the two weak components of each H (cubic Q u H uses one, the mass H L the other).
-`walk`: the cost is 60 + 15 log10(0.4 / y_t) until y_t >= 0.4 (median draw of what is not exact), and only then the cost of b565_walk.py; starts near the sets of b565_top_rule_sets.py.
+`walk`: the cost is 60 + 15 log10(0.4 / y_t) until y_t >= 0.4, and only then the cost of b565_walk.py; starts near the sets of b565_top_rule_sets.py.
+A point counts only if every F and D equation is zero against the size of its own terms (b565_top_rule_true.py).
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE exact TABLE.pkl OUT.pkl | python FILE walk TABLE.pkl SEED SECONDS OUT.json [K] [SCAN SECONDS] [SETS.jsonl]
 """
 
@@ -15,13 +16,15 @@ import sys
 from collections import Counter
 from math import factorial, pi
 
+import a2cubed_28_joint_walk as wk
 import a2cubed_51_check_rules as ru
 import a2cubed_alist_walk as aw
 import a2cubed_b8_walk as bw
+import b565_top_rule_true as tz
 import b565_walk as bk
 import numpy as np
 
-GST, YT = 1.12, 0.4
+GST, YT, STRICT = 1.12, 0.4, True
 FILE = ru.DATA / "b565_top_rule_quartic.json"
 
 
@@ -151,14 +154,18 @@ def judge(r):
     yt = float(r["yu"][2])
     if yt < YT:
         return {"top": 60 + 15 * min(np.log10(YT / max(yt, 1e-12)), 6) + 5 * (1 - r["top weight"])}
-    return bk.judge(r)
+    c = OLD(r)
+    return c | {"massless": 2.5 * c["massless"]}                         # pairs without mass weigh more than in b565-walk
+
+
+OLD = bk.judge
 
 
 def setup(path, k=0):
-    bk.Phys, aw.Pot, bk.judge0 = Phys, Pot, None
-    keep = bk.judge
+    bk.Phys, aw.Pot, bk.judge = Phys, Pot, judge
     d, m, p = bk.setup(path, k)
-    bw.judge = aw.judge = lambda r: judge(r) if float(r["yu"][2]) < YT else keep(r)
+    if STRICT:
+        wk.project = tz.project                                          # exact zeros equation by equation, not only V < 1e-30
     return d, m, p
 
 

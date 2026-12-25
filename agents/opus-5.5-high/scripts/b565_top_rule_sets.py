@@ -9,9 +9,11 @@ Unknown: which even neutral fields are on, their |v|^2. Generic coefficients, ma
  F    plus: no F equation, of a field on or off, with exactly one term on, W up to degree DEG.
 S (start points and order of the classes, never used to drop one): D, no term of W with all its fields on, no equation with one term, and the least
       excess = (equations with some term on) - (fields on - rank): F = 0 on the set is generically possible to degree DEG if it is <= 0.
+W0 D, no term of W with all its fields on, no F equation with one term. Where all terms of W up to degree DEG have a common weight (b565_weights.py: W -> aW), F = 0 forces W = 0
+      there and, with generic coefficients, that every term is off: W0 is then necessary for F = 0 with W cut at DEG.
 Nothing is asked about several components of one hidden multiplet in the first try of a proof: `one` = 1 allows at most one per multiplet (then all D vanish), tried first.
 A class falls only on status 2 (infeasible, floating-point HiGHS) without `one`. Every set found is checked again with generic ranks.
-Run: python FILE tables CLASSES.json CEILING.json DIR | python FILE run DIR OUT.jsonl SECONDS [CLASSES] | python FILE count DIR OUT.jsonl SECONDS CLASSES [DEG] [DRAWS] | python FILE pool DIR OUT.jsonl SECONDS CLASSES DRAWS
+Run: python FILE tables CLASSES.json CEILING.json DIR | python FILE run DIR OUT.jsonl SECONDS [CLASSES] | python FILE count DIR OUT.jsonl SECONDS CLASSES [DEG] [DRAWS] | python FILE pool DIR OUT.jsonl SECONDS CLASSES DRAWS | python FILE zero DIR OUT.jsonl SECONDS CLASS:DEG,...
 """
 
 import glob
@@ -22,7 +24,7 @@ import time
 
 import a2cubed_alist_flat as fl
 import numpy as np
-from b565_sets import Table, minimal
+from b565_sets import Table, minimal, weight
 from scipy.optimize import Bounds, LinearConstraint, milp
 from scipy.sparse import coo_matrix
 
@@ -98,15 +100,17 @@ class Top(Table):
                     if t.count(x) == 1:
                         add([(x, 1)] + [(y, -1) for y in set(t) if y != x], -np.inf, 0)
         act = []
-        if stage == "S":                                                 # every term of W off, no equation with one term, count of the equations with some term on
+        if stage in ("S", "W0"):                                         # every term of W off, no equation with one term, count of the equations with some term on
             for b in minimal(frozenset(w) for w in self.w if len(w) <= deg):
                 add([(i, 1) for i in b], 0, len(b) - 1)
             for e in fl.equations(d, deg).values():
                 t = [term(b, True) for b in e.values()]
-                act.append(nv)
-                nv += 1
+                if stage == "S":
+                    act.append(nv)
+                    nv += 1
                 for x in set(t):
-                    add([(act[-1], 1), (x, -1)], 0, np.inf)
+                    if stage == "S":
+                        add([(act[-1], 1), (x, -1)], 0, np.inf)
                     if t.count(x) == 1:
                         add([(x, 1)] + [(y, -1) for y in set(t) if y != x], -np.inf, 0)
         # (a) Koenig group
@@ -226,6 +230,23 @@ def run(folder, out, seconds, only=""):
             h.write(json.dumps(r, separators=(",", ":"), default=lambda z: z.item() if hasattr(z, "item") else list(z)) + "\n")
 
 
+def zero(folder, out, seconds, spec, km=6):
+    """Stage W0 for CLASS:DEG,...: first with one component per multiplet (a set is a set), then without (infeasible is the bound)."""
+    for c, deg in (map(int, z.split(":")) for z in spec.split(",")):
+        t = Top(f"{folder}/s{c}.pkl", int(km))
+        r = {"class": c, "degree": deg, "masses up to": int(km), "common weight": weight([[*np.bincount(w, minlength=t.n).tolist(), 1] for w in t.w if len(w) <= deg], t.n)}
+        for one in (True, False):
+            t0 = time.time()
+            st, on, y = t.whole("W0", deg, float(seconds), one)
+            r["one component" if one else "any"] = [st, round(time.time() - t0)]
+            if on is not None:
+                r |= {"on": on, "|v|^2": [float(f"{x:.6g}") for x in y[on]], "check": t.ranks(on), "equations with one term, with any": t.singles(on, deg)}
+                break
+        print({k: v for k, v in r.items() if k not in ("on", "|v|^2")}, flush=True)
+        with open(out, "a", encoding="utf8") as h:
+            h.write(json.dumps(r, separators=(",", ":"), default=lambda z: z.item() if hasattr(z, "item") else list(z)) + "\n")
+
+
 def pool(folder, out, seconds, classes, draws):
     """More sets of stage F with random preferences: starts of the walk."""
     for c in classes.split(","):
@@ -257,4 +278,4 @@ def count(folder, out, seconds, classes, deg=6, draws=1):
 
 
 if __name__ == "__main__":
-    {"tables": tables, "run": run, "pool": pool, "count": count}[sys.argv[1]](*sys.argv[2:])
+    {"tables": tables, "run": run, "pool": pool, "zero": zero, "count": count}[sys.argv[1]](*sys.argv[2:])

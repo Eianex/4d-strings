@@ -30,7 +30,7 @@ import protected_two_all_on as po
 from scipy.optimize import linprog
 
 CAS = {"A1": 2, "A2": 3, "A3": 4, "C2": 3}
-GAP = 99
+MOST = 12                                                                # sets of vevs of one H whose orders are computed
 
 
 def bar(t):
@@ -358,6 +358,23 @@ class Content:
         return None
 
 
+    def visible(self, st, g, v, n12, kmax=6):
+        """{type: [pairs wanted, pairs with a mass of at most kmax vevs]} of the extra pairs neutral under H, with the vevs of st (generic rank; the lightest doublet pair is the Higgs)."""
+        out, by = {}, defaultdict(list)
+        for n, t in enumerate(self.type):
+            if any(t) and not g["lab"][n].any():
+                by[t].append((None, t, None, n, n, int(v[n])))
+        for t, A in sorted(by.items()):
+            b = bar(t)
+            if b not in by or (b != t and b in out) or (b != t and t not in al.rt.NAME and t < b) or (b in al.rt.NAME and t not in al.rt.NAME):
+                continue
+            B = by[b]
+            ok = {(i, j) for i, x in enumerate(A) for j, y in enumerate(B) if not (x[5] + y[5]) % n12 and self.entry(st, x, y, kmax) is not None}
+            want = min(len(A), len(B)) - (t == (0, 0, 1, -3)) - st.eaten[t]
+            out[t] = [want, min(want, po.ps.rank(range(len(A)), range(len(B)), lambda i, j, ok=ok: (i, j) in ok))]
+        return {al.rt.name(t): x for t, x in out.items()}
+
+
 def show(h):
     return " x ".join(f"{k}_{lv}" + ("" if len(e) == 1 else "diag") for k, lv, e in h)
 
@@ -397,7 +414,7 @@ def scan(data, out, kind, keys):
             sig = {}
             for b in sorted(best, key=lambda b: (b[0] != "proof", -b[1])):
                 sig.setdefault(tuple(sorted(b[6])), b)
-            for b in list(sig.values())[:3]:
+            for b in list(sig.values())[:MOST]:
                 o = m.orders(h, g, b[5], 12 * b[3], b[6])
                 row["orders"].append({"state": b[0], "symmetry": b[2], "chi": b[4].tolist(), **o})
             res["H"].append(row)
@@ -409,7 +426,7 @@ def scan(data, out, kind, keys):
 
 
 def degree(data, src, out, dmax, keys):
-    """For the best single condensate and the best pair of every content of SRC: lowest degree at which the terms of W made of the allowed vevs have no common
+    """For the single condensate with the largest scale and the best pair of every content of SRC: lowest degree at which the terms of W made of the allowed vevs have no common
     weight (an approximate R symmetry holds below it), and the number of massless fields without any gauge charge (geometric moduli)."""
     se.DATA, dmax = Path(data), int(dmax)
     rows = {r["key"]: r for r in map(json.loads, open(src, encoding="utf8"))}
@@ -419,9 +436,9 @@ def degree(data, src, out, dmax, keys):
         t0 = time.time()
         free = sum(not np.any(q) for x in m.f.mult for q in x["high"])
         res = {"key": key, "fields without gauge charge": free, "H": []}
-        good = [(max(float(Fr(k)) for k in o["K"]), -len(h["H"]), n, h, o) for n, h in enumerate(r["H"]) for o in h["orders"][:1] if h["regular"] and o["state"] == "proof" and not o["without mass up to order 6"]]
-        good.sort(key=lambda z: z[:3])
-        pick = good[:1] + [z for z in good if len(z[3]["H"]) > 1][:1]
+        good = [(min(2 * np.pi * 12 * lv / CAS[k] + 1.61 * float(Fr(K)) for (k, lv, _), K in zip(h["H"], o["K"], strict=True)), -len(h["H"]), n, h, o) for n, h in enumerate(r["H"]) for o in h["orders"] if h["regular"] and o["state"] == "proof" and not o["without mass up to order 6"]]
+        good.sort(key=lambda z: z[:3])                                 # largest scale at x = 12, eps = 0.2 first
+        pick = [z for z in good if len(z[3]["H"]) == 1][:1] + [z for z in good if len({Fr(lv, CAS[k]) for k, lv, _ in z[3]["H"]}) > 1][:1]
         for _, _, _, h, o in pick:
             hh = [(k, lv, [(i, np.array(x)) for i, x in e]) for k, lv, e in h["H"]]
             g = m.group(hh)
@@ -450,6 +467,7 @@ def degree(data, src, out, dmax, keys):
                     if np.linalg.matrix_rank(np.c_[a, np.ones(len(a))], 1e-8) > np.linalg.matrix_rank(a, 1e-8):
                         break
                 row["common weight up to degree"] = d
+            row["visible pairs: wanted, massive"] = m.visible(st, g, v, 12 * p)
             res["H"].append(row)
         res["seconds"] = round(time.time() - t0)
         print(json.dumps(res), f"{cm.memory():.0f} MB", flush=True)

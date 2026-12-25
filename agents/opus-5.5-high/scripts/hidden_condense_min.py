@@ -3,8 +3,9 @@
 
 Planck units. S with K = -ln(S + S*), x = 4 pi Re S = 1/alpha of the string (level 1). A pure factor of level k and Casimir C gives
 W_a = P_a C0 (C / 2) exp(-8 pi^2 k S / C) = P_a C0 (C / 2) e^(-2 pi k x / C), C0 as in b8_condensate.py, P_a = product of hidden masses = eps^K_a (hidden_condense.py).
-Anomalous U(1) integrated out exactly for one charged vev: with rho = |phi|^2 in Planck units, K' is unchanged as a function of the physical coupling and
-K'' -> K'' / (1 + rho); so D_S W = 0 is unchanged and V = e^K [ (1 + rho) |(S + S*) W' - W|^2 - 3 |W|^2 ] (symbolic, derivation in the report).
+Anomalous U(1) integrated out exactly for one charged vev phi: K(Z + Z*) = extremum over V of -ln(Z + Z* - d V) + |phi|^2 e^(-q V). With r = 2 Re S (the physical coupling)
+and rho = |phi|^2 = d / (q r) in Planck units: Z + Z* = r + r0 rho0 ln(r / r0), K' = -1 / r, K'' = 1 / (r^2 (1 + rho)) (symbolic, derivation in the report). W is a function of Z, so D W = 0 at a
+given r is the same as without it and V = e^rho / r [ (1 + rho) |r W' - W|^2 - 3 |W|^2 ]. Gauge invariance of eps^K exp(-a S) fixes rho = K / (a r).
 Assumed: canonical Kaehler potential, all other fields fixed at F = D = 0 by larger masses, no loop correction of K, no uplift except where said.
 Run: python FILE [OUT.json]
 """
@@ -20,27 +21,35 @@ C0, MP = 2 * 2.5 * 0.216**3 * 2**1.5, 2.435e18
 
 
 class Dilaton:
-    def __init__(self, terms, w0=0.0, rho=0.0, up=0.0, n=2):
-        """terms: [(amplitude, a)] of W = w0 + sum A exp(-a S); up / (S + S*)^n is an uplift by hand."""
-        self.t, self.w0, self.rho, self.up, self.n = terms, w0, rho, up, n
+    def __init__(self, terms, w0=0.0, rho=0.0, x0=10.0, up=0.0, n=2):
+        """terms: [(amplitude, a)] of W = w0 + sum A exp(-a Z), amplitudes as they are at x0; rho: size of the charged vevs at x0; up / r^n is an uplift by hand."""
+        self.t, self.w0, self.rho0, self.r0, self.up, self.n = terms, w0, rho, x0 / 2 / pi, up, n
 
-    def w(self, s, d=0):
-        return (self.w0 if d == 0 else 0) + sum(z * (-a) ** d * np.exp(-a * s) for z, a in self.t)
+    def r(self, z):
+        """2 Re S of the physical coupling from Z."""
+        u, r, c = 2 * z.real, 2 * z.real, self.rho0 * self.r0
+        for _ in range(60 if c else 0):
+            r = max(r - (r + c * log(r / self.r0) - u) / (1 + c / r), 1e-3)
+        return r
 
-    def v(self, s):
-        r = 2 * s.real
-        w = self.w(s)
-        return float(((1 + self.rho) * abs(r * self.w(s, 1) - w) ** 2 - 3 * abs(w) ** 2) / r + self.up / r**self.n)
+    def w(self, z, d=0):
+        return (self.w0 if d == 0 else 0) + sum(p * (-a) ** d * np.exp(-a * z) for p, a in self.t)
 
-    def m32(self, s):
-        return abs(self.w(s)) / sqrt(2 * s.real) * MP
+    def v(self, z):
+        r = self.r(z)
+        w, rho = self.w(z), self.rho0 * self.r0 / r
+        return float(exp(rho) * ((1 + rho) * abs(r * self.w(z, 1) - w) ** 2 - 3 * abs(w) ** 2) / r + self.up / r**self.n)
 
-    def masses(self, s, h=1e-4):
-        """Masses (GeV) of the real and imaginary part of S (canonical: sqrt(2 K'') dS), sign kept for a negative square."""
-        f, e = self.v, np.eye(2)
-        z = lambda a: f(s + complex(*a))  # noqa: E731
-        hs = np.array([[(z(h * (e[i] + e[j])) - z(h * (e[i] - e[j])) - z(h * (e[j] - e[i])) + z(-h * (e[i] + e[j]))) / 4 / h**2 for j in range(2)] for i in range(2)])
-        k2 = 2 / (2 * s.real) ** 2 / (1 + self.rho)
+    def m32(self, z):
+        r = self.r(z)
+        return exp(self.rho0 * self.r0 / r / 2) * abs(self.w(z)) / sqrt(r) * MP
+
+    def masses(self, z, h=1e-4):
+        """Masses (GeV) of the two parts of Z (canonical: sqrt(2 K'') dZ), sign kept for a negative square."""
+        e, r = np.eye(2), self.r(z)
+        f = lambda a: self.v(z + complex(*a))  # noqa: E731
+        hs = np.array([[(f(h * (e[i] + e[j])) - f(h * (e[i] - e[j])) - f(h * (e[j] - e[i])) + f(-h * (e[i] + e[j]))) / 4 / h**2 for j in range(2)] for i in range(2)])
+        k2 = 2 / r**2 / (1 + self.rho0 * self.r0 / r)
         return [float(np.sign(x) * sqrt(abs(x)) * MP) for x in np.linalg.eigvalsh(hs / k2)]
 
 
@@ -84,8 +93,7 @@ def lifted(d, s0, target=0.0):
             if abs(t) < 1e-10 * s:
                 return s
         return None
-    r = 2 * s0
-    lo, hi = 0.0, abs(d.v(complex(s0))) * r**d.n * 3
+    lo, hi = 0.0, abs(d.v(complex(s0))) * d.r(complex(s0))**d.n * 3
     for _ in range(80):
         m = (lo + hi) / 2
         s = bottom(m)
@@ -96,7 +104,7 @@ def lifted(d, s0, target=0.0):
     s = bottom(lo)
     if s is None:
         return None
-    return {"V": d.v(complex(s)), "x": 4 * pi * s, "m_3/2": d.m32(complex(s)), "masses of S": d.masses(complex(s))}
+    return {"V": d.v(complex(s)), "x": 2 * pi * d.r(complex(s)), "m_3/2": d.m32(complex(s)), "masses of S": d.masses(complex(s))}
 
 
 def main(out=None):

@@ -6,7 +6,7 @@ X S^2 and X S^3 whose exact coefficient is zero, and the any-order term search o
 from the table, where the zeros are already removed). Terms with four or more vevs stay generic.
 Mode two (a hypothesis, not a result): every term with four or more twist fields is dropped as well, the most favourable case for F = 0.
 table   the terms X S^2 and X S^3 of every clean gamma with their exact coefficients
-count   python FILE count PHASES.pkl GAMMAS.pkl INDEX COUPLINGS.json ENUM OUT.pkl [SECONDS] [EXCESS] [exact|generic|two] [ZEROS.json of e16b_couplings_zeros.py, K = 10]
+count   python FILE count PHASES.pkl GAMMAS.pkl INDEX COUPLINGS.json ENUM OUT.pkl [SECONDS] [EXCESS] [exact|generic|two] [ZEROS.json of e16b_couplings_zeros.py, K = 10] [TOP]
 """
 
 import inspect
@@ -117,7 +117,7 @@ def table(phases, gam, coup, out):
     json.dump(rec, open(out, "w"), separators=(",", ":"), default=int)
 
 
-def count(phases, gam, index, coup, exe, out, seconds="3000", limit="0", mode="exact", zeros=""):
+def count(phases, gam, index, coup, exe, out, seconds="3000", limit="0", mode="exact", zeros="", top="99"):
     if mode == "exact":
         Exact.c3, Exact.lam = couplings(coup)
         za.Terms = Exact
@@ -130,7 +130,7 @@ def count(phases, gam, index, coup, exe, out, seconds="3000", limit="0", mode="e
     if mode == "two":
         Exact.c3, Exact.lam = couplings(coup)
         Exact.two, za.Terms = True, Exact
-    za.main(phases, gam, "clean", index, "10", "0", "99", exe, out, seconds, limit)
+    za.main(phases, gam, "clean", index, "10", "0", top, exe, out, seconds, limit)        # top = 10: W cut at ten vevs, strong condition with the real terms
 
 
 if __name__ == "__main__":

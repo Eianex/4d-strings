@@ -595,6 +595,7 @@ def count(out, draws=12):
     mp.mp.dps = 40
     cert_path = Path(out) / "r2_cert_X.json.gz"
     c, cert0, f74, x, _ = bt.setup(cert_path)
+    del cert0
     f = np.array(f74)
     rows = Rows(out, f74)
     legs = rows.legs
@@ -642,6 +643,11 @@ def count(out, draws=12):
         v = be.load_points(cert)[pname]
         vd = np.array([complex(t) for t in v])
         least = max(1e-12, 10 * float(cert["points"][pname]["V at storing"]) ** 0.5)
+        del cert
+        import gc
+
+        gc.collect()
+        say(zname, "point loaded")
         vals = {}
         for a in idx9:
             t = mp.mpc(1)

@@ -6,7 +6,7 @@ so a point that cannot be a zero ends at the least misfit and says WHICH equatio
 A zero counts only with relative residual < 1e-9 in every equation and V < 1e-50 in 113-bit numbers (b565_top_rule_true.certify).
 Masses at consistent order: at a zero of degree k only mass terms of total degree <= k are used (two fields and k - 2 vevs, Yukawas with k - 3, four fields with k - 4).
 Starts: the stored vacuum (its support), the same with the fields that were off put at a small value, and points moved along its flat directions of degree 8.
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE cont TABLE.pkl VACUA.json OUT.jsonl K DRAWS STARTS [NAME]
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE cont TABLE.pkl VACUA.json OUT.jsonl KTOP DRAWS STARTS [NAME]
      ... python FILE fresh TABLE.pkl SEED OUT.jsonl K HIGH SECONDS SETS.jsonl
 """
 
@@ -94,24 +94,40 @@ def common(m, v, k, i):
     return [int(a) for a in np.flatnonzero((e > 0).all(0)) if on[a]] if s.any() else []
 
 
-def reduce(m, v, k, rounds=10, log=None):
-    """Least squares; while an equation is left, the smallest field that is a factor of all its terms is switched off: (v, misfit, fields switched off, equations left)."""
-    off = []
+def solve(m, v, k, seconds=40):
+    """Least squares, then Gauss-Newton steps when it is close (quadratic convergence at an isolated zero)."""
+    x, e, left, dd = lm(m, v, k, seconds=seconds)
+    if 1e-9 < e < 1e-2:
+        y, e2 = tz.newton(m, x.copy(), k, 60)
+        if e2 < e and np.abs(y).max() < 1.2:
+            x, e, left, dd = lm(m, y, k, steps=0)
+    return x, e, left, dd
+
+
+def reduce(m, v, k, rounds=8, log=None, rng=None):
+    """Least squares; while an equation is left, the smallest field that is a factor of all its terms is switched off; if it has no such factor and belongs to a
+    field that is off, that field is put on at a small value: (v, misfit, fields switched off, fields switched on, equations left)."""
+    off, put = [], []
+    rng = rng or np.random.default_rng(0)
     for _ in range(rounds):
-        x, e, left, _ = lm(m, v, k)
+        x, e, left, _ = solve(m, v, k)
         if e < 1e-8 or not left:
-            return x, e, off, left
+            return x, e, off, put, left
         i = max(left, key=lambda z: z[1])[0]
         f = common(m, x, k, i)
         if log:
             log(f"      equation {i} left at {max(left, key=lambda z: z[1])[1]:.1e}, factors of all its terms {f} with |v| {[float(f'{abs(x[a]):.1e}') for a in f]}")
-        if not f:
-            return x, e, off, left
-        a = min(f, key=lambda a: abs(x[a]))
         v = x.copy()
-        v[a] = 0
-        off.append(a)
-    return x, e, off, left
+        if f:
+            a = min(f, key=lambda a: abs(x[a]))
+            v[a] = 0
+            off.append(a)
+        elif x[i] == 0 and i not in put and i not in off:
+            v[i] = 10 ** rng.uniform(-5, -3) * np.exp(2j * np.pi * rng.random())
+            put.append(i)
+        else:
+            return x, e, off, put, left
+    return x, e, off, put, left
 
 
 def cut(p, d, k):
@@ -154,7 +170,10 @@ def finish(d, m, p, x, k, tag, h, extra):
     return rec
 
 
-def cont(path, file, out, k, draws=3, starts=12, name=""):
+def cont(path, file, out, k, draws=3, starts=6, name=""):
+    """Every start is solved at degree 9, and its zero (if any) at degree k with the same draw; then the stored point straight at degree k.
+    Starts: 0 the stored point; 1 the same with the fields that were off put at 1e-5 to 1e-3; from 2 on, points moved along the flat directions of degree 8 (odd ones with the off fields on).
+    When an equation is left, the smallest field that is a factor of all its terms is switched off (`reduce`)."""
     k, draws, starts = int(k), int(draws), int(starts)
     q = json.loads(open(file, encoding="utf8").read())
     with open(out, "a", encoding="utf8") as h:
@@ -163,31 +182,44 @@ def cont(path, file, out, k, draws=3, starts=12, name=""):
                 continue
             v0 = np.array([complex(*z) for z in r["certified"]["v"]])
             d, m8, _ = cn.setup(path, 8, r["seed"])
+            keys = [str(z) for z in d["keys"]]
+            rng, pts = np.random.default_rng(7000), [v0]
+            base = wk.flat(m8, v0, 8)
+            for _ in range(8 * starts):
+                if len(pts) >= max(1, (starts - 1) // 2 + 1):
+                    break
+                z = wk.real(v0) + 10 ** rng.uniform(-2.5, -1) * (base.T @ (base @ (np.tile(np.abs(v0) + 1e-3, 2) * rng.normal(size=2 * m8.n))))
+                v = z[: m8.n] + 1j * z[m8.n:]
+                v[v0 == 0] = 0
+                v, e8, _, _ = lm(m8, v, 8, 200, seconds=20)
+                if e8 < 1e-9:
+                    pts.append(v)
+            print(nm, "points of the flat set of degree 8:", len(pts), "moved", [float(f"{np.abs(np.abs(z) - np.abs(v0)).max():.2g}") for z in pts], flush=True)
             for hs in range(draws):
-                d, m, p = cn.setup(path, k, r["seed"], 1000 + hs)
-                rng = np.random.default_rng(7000 + hs)
-                print(nm, "to degree", k, "draw", hs, flush=True)
+                ms = {j: cn.setup(path, j, r["seed"], 1000 + hs) for j in sorted({9, k})}
+                print(nm, "draw", hs, flush=True)
                 for s in range(starts):
-                    v = v0.copy()
-                    if s >= 2:                                           # a point of the flat set of degree 8, away from the stored one
-                        base = wk.flat(m8, v0, 8)
-                        z = wk.real(v0) + 10 ** rng.uniform(-2.5, -0.5) * (base.T @ (base @ (np.tile(np.abs(v0) + 1e-3, 2) * rng.normal(size=2 * m8.n))))
-                        v = z[: m8.n] + 1j * z[m8.n:]
-                        v[v0 == 0] = 0
-                        v, e8 = tz.newton(m8, v, 8, 60)
-                        if e8 > 1e-9:
-                            continue
-                    if s % 2:                                            # the fields that are off, put on
+                    v = pts[(s // 2) % len(pts)].copy()
+                    if s % 2:
                         off = v == 0
-                        v[off] = 10 ** rng.uniform(-4, -2, off.sum()) * np.exp(2j * np.pi * rng.random(off.sum()))
-                    x, e, left, dd = lm(m, v, k)
-                    kind = ("stored" if s < 2 else "moved") + (", all fields on" if s % 2 else ", same support")
-                    print("  start", s, kind, f"misfit {e:.1e} D {dd:.1e} on {(x != 0).sum()} moved {np.abs(np.abs(x) - np.abs(v)).max():.2g} least {np.abs(x[x != 0]).min():.1e}", "left", left[:8], flush=True)
-                    if e < 1e-8:
-                        finish(d, m, p, x, k, f"{nm} | draw {hs} start {s} {kind}", h, {"vacuum": nm, "draw": hs, "start": s, "kind": kind})
-                    else:
-                        h.write(json.dumps({"tag": f"{nm} | draw {hs} start {s} {kind}", "degree": k, "solved": False, "misfit": e, "left": left, "on": int((x != 0).sum()), "vacuum": nm, "draw": hs, "start": s, "kind": kind}) + "\n")
-                        h.flush()
+                        v[off] = 10 ** rng.uniform(-5, -3, off.sum()) * np.exp(2j * np.pi * rng.random(off.sum()))
+                    kind = ("stored" if s < 2 else f"moved {(s // 2) % len(pts)}") + (", off fields on" if s % 2 else ", same support")
+                    x9 = None
+                    for j, route in ((9, "8 to 9"), (k, f"9 to {k}"), (k, f"8 to {k}")):
+                        if (route.startswith("9") and (x9 is None or k == 9)) or (route == f"8 to {k}" and k == 9):
+                            continue
+                        d, m, p = ms[j]
+                        x, e, off, put, left = reduce(m, x9 if route.startswith("9") else v, j, rng=rng)
+                        tag = f"{nm} | draw {hs} start {s} {kind} | {route}"
+                        extra = {"vacuum": nm, "draw": hs, "start": s, "kind": kind, "route": route, "switched off": [keys[i] for i in off], "switched on": [keys[i] for i in put]}
+                        print("  ", tag, f"misfit {e:.1e} on {(x != 0).sum()} switched off {extra['switched off']} on {extra['switched on']} left {left[:6]}", flush=True)
+                        if e < 1e-8 and np.abs(x).max() < 0.6:
+                            rec = finish(d, m, p, x, j, tag, h, extra)
+                            if route == "8 to 9" and rec["solved"]:
+                                x9 = np.array([complex(*z) for z in rec["v"]])
+                        else:
+                            h.write(json.dumps({"tag": tag, "degree": j, "solved": False, "misfit": e, "left": left, "on": int((x != 0).sum()), **extra}) + "\n")
+                            h.flush()
 
 
 def fresh(path, seed, out, k, high, seconds, sets):
@@ -214,7 +246,7 @@ def fresh(path, seed, out, k, high, seconds, sets):
                 if y is None or y.max() > 0.25:
                     continue
                 v = np.sqrt(y) * np.exp(2j * np.pi * rng.random(m.n))
-            x, e, left, dd = lm(m, v, k, 200, seconds=30)
+            x, e, left, dd = solve(m, v, k, 30)
             if e < 1e-8 and np.abs(x).max() < 0.6:
                 hits += 1
                 finish(d, m, p, x, k, f"fresh seed {seed} high {high} start {n}", h, {"draw": int(high), "start": n, "kind": "fresh"})

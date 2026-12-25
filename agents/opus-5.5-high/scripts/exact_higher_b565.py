@@ -3,7 +3,7 @@ r"""Degree-5 and degree-6 coefficients of the class-18 table of B565D9970A05 (ta
 
 list   TABLE.pkl FIELDS.pkl OUT.json            every monomial of total degree 5 and 6 of the table (W and the tensors) with its field numbers and number of twist fields
 five   FIELDS.pkl LIST.json OUT.json [SECONDS]  degree 5: no twist fields, closed form in two orderings (exact); two twist fields, Monte Carlo, two seeds and two assignments
-six    FIELDS.pkl LIST.json OUT.json SECONDS [SAMPLES] [W | all]   degree 6 (zero or two twist fields), Monte Carlo, two seeds and, when there are two, two assignments of pictures
+six    FIELDS.pkl LIST.json OUT.json SECONDS [SAMPLES] [W | all | two]   degree 6 (zero or two twist fields), Monte Carlo, two seeds and, when there are two, two assignments of pictures
 mu = d^k W / (g_st^(k-2) alpha'^((k-3)/2)); the coefficient of the table is GST^(k-3) mu / (factorials of repeated fields), GST = 1.12 as for the quartics.
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE list|five|six ...
 """
@@ -94,7 +94,7 @@ def six(fields, lst, out, seconds, samples=1000000, which="W"):
 
     amp = load(fields)
     rec, t0 = [], time.time()
-    todo = [m for m in json.load(open(lst))["monomials"] if len(m["fields"]) == 6 and m["twist"] in (0, 2) and (which == "all" or "W" in m["in"])]
+    todo = [m for m in json.load(open(lst))["monomials"] if len(m["fields"]) == 6 and m["twist"] in (0, 2) and (which == "all" or (which == "two" and m["twist"] == 2) or "W" in m["in"])]
     for n, m in enumerate(sorted(todo, key=lambda m: ("W" not in m["in"], m["twist"]))):
         if time.time() - t0 > float(seconds):
             break

@@ -1,7 +1,7 @@
 # ruff: noqa: E501
 r"""The class-18 table of B565D9970A05 with the degree-5 and degree-6 coefficients computed here, and the certified points on it (task exact-higher, sections 3 and 4).
 
-table  TABLE.pkl FIELDS.pkl FIVE.json SIX.json OUT.pkl OUT.json   values put in the table (W and tensors): exact, Monte Carlo with error below 10 %, zeros taken out; the rest stays random
+table  TABLE.pkl FIELDS.pkl OUT.pkl OUT.json VALUES.json ...   values put in the table (W and tensors): exact, Monte Carlo with error below 10 %, zeros taken out; the rest stays random
 carry  OLD.pkl NEW.pkl POINTS.jsonl TAG OUT.jsonl HIGH    the certified point TAG (a zero of OLD.pkl with the draw HIGH) followed to NEW.pkl: the coefficients that stay random keep
        the values of the old draw, only the computed ones change; certificate in 113-bit numbers and six draws of the masses (b565_descent.certify)
 Coefficient of the table = GST^(k-3) mu / (factorials of repeated fields), as b565_top_rule_walk.values does for the quartics.
@@ -37,16 +37,16 @@ def accepted(row):
     return "random", None
 
 
-def table(path, fields, five, six, out, report):
+def table(path, fields, out, report, *files):
     import b565_descent_zeros as bz
     import b565_top_rule_walk as tw
 
     with open(path, "rb") as h:
         d = pickle.load(h)
     val = {}
-    for f in (five, six):
+    for f in files:
         for r in json.load(open(f))["rows"]:
-            val[tuple(r["fields"])] = accepted(r)
+            val[tuple(r["fields"])] = accepted(r)                       # a later file replaces an earlier one
     # control of conventions: the cubic and quartic values of the table against the same amplitude that gives the new values
     amp, at, _ = bz.amplitude(fields)
     import mpmath as mp

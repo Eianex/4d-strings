@@ -39,3 +39,10 @@ Si B + L − 2Y: antes, recuento neto de N = +3. Orden de trabajo si no caben to
 **Controles, antes de mirar nada nuevo.** Los contenidos 28, 37 y 9096D4D703C8, con su torsión publicada y por el mismo camino que los nuevos, repiten su fila de `a2cubed_filters_all.json` en todo menos el tiempo. Si uno falla, se para.
 
 **No se hace:** retículos o desplazamientos nuevos, paseos, vacíos, nada más con la torsión publicada. **Límites:** un proceso, menos de 120 MB con Unity abierto, parada automática a 200 MB, espera con menos de 1,2 GB libres.
+
+## Añadido antes de calcular la tabla entera (25 de diciembre)
+
+Por encargo de la coordinación, el paso 0 se amplía: se repiten **las 169 filas** con la torsión publicada, no solo las que cambian de orientación. Programa: `a2cubed_filters_all.entry`, igual que en ee601730, con `Case` corregido (cb8b516c).
+- *Ya sabido al escribir esto:* solo el 5 y C1440B41A0A5 cambian de orientación (almacenados con 3 Q y 6 conjugados, 4 y 7), y ya están calculados: el 5 sigue sin clase; C1440B41A0A5 gana 6 paridades planas con top, pero le fallan las fuerzas con d y u ≥ 10¹⁶ GeV.
+- *Control:* en las otras 167 filas deben coincidir fuerzas, acoplos, firma, clase y recuentos de caracteres. Pueden cambiar la base en que se escriben los caracteres y la numeración de multipletes empatados (pasa en el 37). Toda otra diferencia se publica.
+- *Se da:* recuentos viejos y nuevos de (a), (b) y distintos, y cada fila que cambie.

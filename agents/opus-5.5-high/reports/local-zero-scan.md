@@ -43,3 +43,16 @@ Los pares que se comen los vectores rotos con carga del Modelo Estándar se desc
 - **«Imposible» se dice solo si fallan las dos puertas.** T0 vale para las dos. Si T1 se cierra, el veredicto es «sin vector; hueco abierto», no «imposible».
 - **T2 busca las dos por separado.** *Vector*: como arriba. *Hueco*: conjuntos con M = 0 (o el menor M) donde ningún producto con cargas, torsión y mᵢ ≥ 0 da H_u L para ningún L, aunque −carga(μ) esté en el cono de los vevs. En la tabla van en columnas distintas.
 - **La regla de profundidades lleva tres correcciones** (par (3,2,5/6) con +3; pares comidos con el signo contrario; H_d mezclado con profundidad efectiva). Mis pruebas no la usan: trabajan con las matrices. La compruebo aparte, primero en un conjunto publicado del 51 y luego en uno con pares comidos.
+
+## La regla, escrita antes de la prueba ciega (2026-12-25, tras los 78 + 91; wide-2 sin mirar)
+
+Datos de partida: 135 contenidos con top cúbico, 133 con nota (60 s cada uno). Completos (M = 0): 39. No completos: 94.
+
+- **R-a. Lo que falta es la matriz up.** En 85 de los 94 no completos el rango up es menor que 3, y en 66 es lo único que falta. Down, leptones y pares casi nunca fallan (5, 6 y 18 de 94).
+  *Predicción ciega:* en wide-2, al menos el 80 % de los no completos fallan por la up, y al menos el 60 % solo por ella.
+- **R-b. Ningún número sencillo del contenido decide.** El mejor que encontré, «campos neutros − 10 × pares L ≥ 48», acierta 99 de 133; decir siempre «no completo» acierta 94. Lo anoto como regla débil.
+  *Predicción ciega:* en wide-2 acierta entre el 65 y el 80 %, es decir, poco más que la respuesta fija. Si pasa del 85 %, me equivoco y la regla vale más de lo que digo.
+- **R-c. Fracción.** Completos en 60 s: 29 % (39 de 133). *Predicción ciega:* entre el 20 y el 45 % en wide-2.
+- **R-d. «No encontrado» depende del tiempo.** Doce contenidos con M = 1 se repiten con otra semilla; predigo que al menos tres pasan a M = 0. Si ocurre, el orden entre M = 0 y M = 1 mide sobre todo la búsqueda, no el contenido.
+
+**T1, mal planteada.** La prueba de profundidades con *un* vector no es una condición necesaria: basta un vector distinto para cada L (así son varios de los conjuntos encontrados). No la ejecuto y no llamo «imposible» a nada. T0 no excluye ningún contenido con top cúbico.

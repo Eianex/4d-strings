@@ -4,8 +4,8 @@
 roots   every hidden root broken by some vev? (one component of each multiplet: the root parts of D vanish one by one)
 F       necessary condition for F = 0 with W cut at degree DEG: no neutral field Z has exactly ONE term Z x (vevs that are on). Terms pass sectors,
         H-momentum, right momentum and rule N (engine rules); hidden invariant tensors and coefficients are not used.
-proton  least number of vevs of a product for udd, QLd, LLe, L H_u, QQQL, uude and for the couplings of d-type triplets (Q Q dbar, u e dbar);
-        any component of each type (light and heavy alike), rules: charges, torsion, m_i >= 0. `none` = no product at any order.
+proton  least number of vevs (up to 4, then the cone) of a product for udd, QLd, LLe, L H_u, QQQL, uude and for the couplings of d-type triplets
+        (Q Q dbar, u e dbar), counted over all components of each type, light and heavy alike. `none` = no product at any order.
 Run: python FILE DEFS.json CACHE.jsonl EXACT.jsonl OUT.jsonl DEG [KEY,...]
 """
 
@@ -42,6 +42,11 @@ def roots(rules, on):
     return len(hid), left
 
 
+def tuples(n, k):
+    """All sorted k-tuples with repetition."""
+    return np.fromiter(itertools.chain.from_iterable(itertools.combinations_with_replacement(range(n), k)), np.int16).reshape(-1, k)
+
+
 def fterms(rules, on, deg):
     """{Z: {degree of W: number of terms Z x vevs}} for every neutral component Z."""
     c, n = rules.c, len(on)
@@ -54,7 +59,7 @@ def fterms(rules, on, deg):
     keys = np.array(sorted(goal))
     idx = {1: np.arange(n).reshape(-1, 1)}
     for k in range(2, min(4, deg - 1) + 1):
-        idx[k] = np.array(list(itertools.combinations_with_replacement(range(n), k)), np.int16)
+        idx[k] = tuples(n, k)
     out, seen = {z: {} for z in c.set[zs.ONE]}, 0
 
     def look(rows, k):
@@ -94,22 +99,34 @@ def lone(terms, deg):
     return res
 
 
-def proton(c, on):
-    out = {}
+def proton(c, on, top=4):
+    """{operator: [number of field combinations allowed with k = 0..top vevs, with more, by no product at all]}, whole numbers up to `top`, the cone beyond."""
+    rng = np.random.default_rng(5)
+    hv = rng.integers(-(2**40), 2**40, c.qi.shape[1])
+    idx = [np.zeros((1, 0), np.int16), *(tuples(len(on), k) for k in range(1, top + 1))]
+    h1, out = c.qi[on] @ hv, {}
+    hs = [h1[x].sum(1) if x.shape[1] else np.zeros(1, np.int64) for x in idx]
+    order = [np.argsort(h) for h in hs]
+    srt = [h[o] for h, o in zip(hs, order, strict=True)]
+
+    def least(ids):
+        g = int(-c.qi[list(ids)].sum(0) @ hv)
+        for k in range(top + 1):
+            for r in range(np.searchsorted(srt[k], g), np.searchsorted(srt[k], g, "right")):
+                f = [*ids, *(on[i] for i in idx[k][order[k][r]])]
+                m = -c.ri[f].sum(0) - 6
+                if not c.qi[f].sum(0).any() and m.min() >= 0 and all(int(a) % d == 0 for a, d in zip(c.co[f].sum(0) - c.w, c.div, strict=True)):
+                    return k
+        return top + 1 if c.possible(ids) and c.inside(ids, on) else None
+
     for name, ts in OPS.items():
-        best, n = None, 0
-        for ids in itertools.combinations_with_replacement(sorted({i for t in ts for i in c.st(t)}), len(ts)):
-            if sorted(c.type[i] for i in ids) != sorted(ts):
-                continue
-            if not c.possible(ids) or not c.inside(ids, on):
-                continue
-            p = c.product(ids, on, np.ones(len(on)), 3)
-            if p is None or p is False:
-                continue
-            n += 1
-            k = sum(p.values())
-            best = k if best is None else min(best, k)
-        out[name] = {"least vevs": best, "combinations with a product": n}
+        n = {}
+        parts = [itertools.combinations_with_replacement(c.st(t), sum(x == t for x in ts)) for t in dict.fromkeys(ts)]
+        for z in itertools.product(*parts):
+            k = least(tuple(i for x in z for i in x))
+            k = "none" if k is None else f">{top}" if k > top else str(k)
+            n[k] = n.get(k, 0) + 1
+        out[name] = dict(sorted(n.items()))
     return out
 
 

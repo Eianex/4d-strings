@@ -25,8 +25,9 @@ class Rules:
         ms = json.load(open(defs, encoding="utf8"))["models"]
         i = next(i for i, m in enumerate(ms) if m["key"] == c.key)
         self.c, self.f = c, rf.load(defs, i, ms[i]["order"], ms[i]["torsion"])
+        rf.FULL, rf.EVEN, rf.ODD = rf.sums()  # Study has room for seven picture changes only
         self.s = rt.Study(self.f, 0)
-        rt.rf.FULL, rt.rf.EVEN, rt.rf.ODD = rf.sums(16)[0], rf.sums(16)[1], rf.sums(16)[2]
+        rf.FULL, rf.EVEN, rf.ODD = rf.sums(20)
         self.comp = [tuple(x) for x in c.r["comp"]]
         assert [m["id"] for m in self.f.mult for _ in range(m["hdim"])] == [x[0] for x in self.comp]
 

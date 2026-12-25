@@ -4,7 +4,7 @@ Tarea `vacua-recheck`, `opus-5.5-high` (Opus 5.6), 25 de diciembre de 2026. IDs 
 
 ## Parte 1. Resultado
 
-**Los vacíos de grado 7 aguantan casi todos. Los de grado 8 y 9 no: muchos eran casi ceros, y al llegar al cero verdadero se apagan campos y pares o Yukawas quedan sin masa.** *Numerical, un solo código, coeficientes al azar como en los originales.*
+**Los vacíos de grado 7 del contenido 28 que usamos aguantan todos. Los de grado 8 y 9 no: muchos eran casi ceros, y al llegar al cero verdadero se apagan campos y pares o Yukawas quedan sin masa.** *Numerical, un solo código, coeficientes al azar como en los originales.*
 
 Por qué V < 10⁻³⁰ no bastaba: V suma los cuadrados de las ecuaciones. Una ecuación hecha solo de términos de tamaño 10⁻¹⁶ no se ve en V aunque no tenga solución. Ahora cada ecuación se divide por el tamaño de sus propios términos.
 
@@ -15,7 +15,8 @@ Por qué V < 10⁻³⁰ no bastaba: V suma los cuadrados de las ecuaciones. Una 
 | R7050 (28, mejor vacío de `a2cubed-28-joint`, grado 8) | todos los pares d, e, L con masa, H_u del top, rango 3, fuerzas a 6,3 | **no cambia**. Aguanta con V = 3·10⁻⁶⁹. El sextete y el triplete débil sin masa ya estaban |
 | R7027, R7028 (28, ramas 4, 8 y 13) | tres ramas conservan el H_u del top a grado 9 con los 25 pares con masa | **cambia**. A grado 9 solo la 13 conserva el H_u del top. En la 4 y la 8 quedan sin masa un e, un L y el sextete. El triplete débil no tiene masa (< 10⁻¹²) en ninguna de las tres, ni antes ni ahora. Rangos de la 13: (3,2,1) |
 | R7026 (28, paso de grado 8 a 9) | se mueven 0,0007 en las mejores ramas | **cambia**: era la distancia entre casi ceros. Los ceros verdaderos de grado 9 de las ramas 8 y 13 están a 0,03 de los guardados |
-| R7027, parte de grado 7 | H_u del top en 20 de 20 | **no cambia** en los que he afinado |
+| R7027, parte de grado 7 | H_u del top en 20 de 20 | **no cambia**: los 20 aguantan, con los 25 pares con masa y rango 3 |
+| R7027, grados 8 y 9 | H_u del top en 8 de 20 y en 5 de 19 | **cambia**: 9 de 20 y 3 de 18 (uno no se afina). Con el top y los 25 pares a la vez: 2 de 20 a grado 8 y 1 de 18 a grado 9 |
 | R7252 (B565) | 2 de 5 con todos los pares con masa | **cambia: 1 de 5** (clase 23, semilla 1), con peso del top 0,00. Coincide con `b565-top-rule` |
 | R7253 (B565) | up de rango y tamaño bajos en los cinco | se mantiene en lo esencial; el rango up baja a 0 en tres |
 | R7222 (C14C, grado 7) | todos los generadores ocultos rotos y todos los pares con masa | **cambia la primera mitad**: los pares siguen con masa en los cinco, con rangos (3,3,3) y H_u del top. Pero en los cinco queda **un generador oculto sin romper**: un bosón gauge sin masa además del Modelo Estándar. Antes su masa era 10⁻¹³–10⁻⁶, y era ruido |
@@ -29,13 +30,15 @@ Por qué V < 10⁻³⁰ no bastaba: V suma los cuadrados de las ecuaciones. Una 
 **Método, desviaciones del criterio.** Las cargas de los términos D se rehacen exactas (enteros): con las redondeadas a doble queda un residuo de 3·10⁻¹⁵ que ningún vev quita, y ceros buenos parecen no tener solución. He añadido la cuenta de generadores sin romper. En los pares sin masa del 28 cuento también sextete y triplete débil.
 La muestra de 20 de los 316: diez de rango 14 con menos pares sin masa y diez al azar, semilla 7530.
 
+«Los 25 pares»: 9 d, 7 e, 8 L y el sextete; el triplete débil se da aparte.
+
 **Límites de la parte 1.** Un cero se busca apagando campos por umbral o de uno en uno: puede haber otro cero cercano con más campos. Los coeficientes son los de cada trabajo original, casi todos al azar. «El mejor, seguido a grado 9» y «V24, semilla 2, grado 9» (`joint`) caen.
 
 ## Tabla completa de la parte 1
 
 «Antes» y «después»: pares sin masa ; rangos (up, down, leptones) ; peso del H_u del top en el ligero ; μ en GeV ; error de las fuerzas en 1/α. Medianas de 6 sorteos de masas.
 
-### Contenido 28: 27 aguanta, 39 cambia, 4 cae
+### Contenido 28: 37 aguanta, 53 cambia, 5 cae
 
 | vacío | veredicto | V doble → afinado | movido | campos | gen. sin romper | antes | después |
 |---|---|---|---:|---|---|---|---|
@@ -109,6 +112,31 @@ La muestra de 20 de los 316: diez de rango 14 con menos pares sin masa y diez al
 | tuned: S30 10, degree 8 | aguanta | 1e-32 → 4e-69 | 3e-16 | 45 → 46 | 0 → 0 | 1 e, 1 L, 1 W3 ; (3, 2, 3) ; 0.00 ; 5e+02 ; 12.8 | 1 e, 1 L, 1 W3 ; (3, 2, 3) ; 0.00 ; 5e+02 ; 12.8 |
 | tuned: S30 11, degree 7 | cambia | 5e-32 → 3e-68 | 6e-04 | 53 → 39 | 0 → 0 | ninguno ; (3, 3, 3) ; 0.01 ; 2e+09 ; 7.8 | ninguno ; (2, 3, 3) ; 0.01 ; 2e+09 ; 7.8 |
 | tuned: S30 11, degree 8 | cambia | 3e-32 → 3e-67 | 2e-04 | 50 → 36 | 0 → 0 | 1 sextet ; (2, 3, 3) ; 0.00 ; 3e+03 ; 10.0 | 1 L, 1 sextet ; (2, 3, 3) ; 0.00 ; <1e-20 ; 9.1 |
+| tuned: S30 11, degree 9 | cambia | 3e-31 → 1e-68 | 7e-05 | 59 → 34 | 0 → 0 | ninguno ; (2, 3, 3) ; 0.00 ; 2e+02 ; 18.0 | 3 d, 3 e, 2 L, 1 sextet, 1 W3 ; (2, 2, 2) ; 0.00 ; <1e-20 ; 38.9 |
+| tuned: S30 12, degree 7 | cambia | 1e-31 → 1e-67 | 2e-07 | 49 → 35 | 0 → 0 | 1 sextet, 1 W3 ; (3, 3, 3) ; 0.01 ; 3e+06 ; 11.0 | 4 d, 2 L, 1 sextet, 1 W3 ; (1, 3, 3) ; 0.00 ; <1e-20 ; 21.2 |
+| tuned: S30 12, degree 8 | cambia | 8e-32 → 8e-67 | 3e-02 | 48 → 33 | 0 → 0 | 1 sextet, 1 W3 ; (2, 3, 3) ; 0.00 ; 1e-03 ; 14.6 | 3 d, 2 e, 4 L, 1 sextet, 1 W3 ; (1, 2, 2) ; 1.00 ; <1e-20 ; 34.9 |
+| tuned: S30 12, degree 9 | cae | 4e-31 → – | – | 55 → – | 0 → – | 1 e, 1 W3 ; (3, 3, 3) ; 0.00 ; 5e+06 ; 15.2 | – |
+| tuned: V24 14, degree 7 | aguanta | 1e-32 → 6e-70 | 2e-16 | 47 → 47 | 0 → 0 | ninguno ; (3, 3, 3) ; 1.00 ; 3e+11 ; 8.3 | ninguno ; (3, 3, 3) ; 1.00 ; 3e+11 ; 8.3 |
+| tuned: V24 14, degree 8 | aguanta | 9e-33 → 7e-70 | 4e-16 | 48 → 50 | 0 → 0 | 1 sextet ; (2, 3, 3) ; 0.00 ; 4e+07 ; 17.7 | 1 sextet ; (2, 3, 3) ; 0.00 ; 4e+07 ; 17.7 |
+| tuned: V24 14, degree 9 | cambia | 2e-32 → 1e-69 | 2e-02 | 56 → 34 | 0 → 0 | 1 sextet ; (2, 3, 3) ; 0.00 ; 2e+05 ; 24.0 | 3 d, 3 e, 1 L, 1 sextet ; (2, 2, 2) ; 0.00 ; <1e-20 ; 42.9 |
+| tuned: V24 15, degree 7 | aguanta | 1e-32 → 2e-69 | 2e-16 | 47 → 47 | 0 → 0 | ninguno ; (3, 3, 3) ; 1.00 ; 2e+11 ; 8.2 | ninguno ; (3, 3, 3) ; 1.00 ; 2e+11 ; 8.2 |
+| tuned: V24 15, degree 8 | cambia | 2e-32 → 1e-69 | 3e-02 | 50 → 46 | 0 → 0 | 1 sextet ; (2, 3, 3) ; 0.08 ; 2e+08 ; 17.1 | 1 e, 1 sextet, 1 W3 ; (2, 3, 3) ; 0.00 ; 6e+07 ; 18.4 |
+| tuned: V24 15, degree 9 | aguanta | 2e-32 → 5e-70 | 6e-15 | 42 → 42 | 0 → 0 | 2 e, 1 L, 1 sextet, 1 W3 ; (2, 3, 3) ; 0.00 ; 6e-06 ; 26.3 | 2 e, 1 L, 1 sextet, 1 W3 ; (2, 3, 3) ; 0.00 ; 1e-05 ; 26.3 |
+| tuned: V24 16, degree 7 | aguanta | 2e-32 → 1e-69 | 2e-16 | 47 → 47 | 0 → 0 | ninguno ; (3, 3, 3) ; 1.00 ; 4e+11 ; 8.3 | ninguno ; (3, 3, 3) ; 1.00 ; 4e+11 ; 8.3 |
+| tuned: V24 16, degree 8 | cambia | 1e-31 → 4e-70 | 1e-02 | 55 → 45 | 0 → 0 | 1 sextet ; (2, 3, 3) ; 0.00 ; 4e+06 ; 19.6 | 1 sextet ; (2, 3, 3) ; 0.00 ; 2e+03 ; 23.7 |
+| tuned: V24 16, degree 9 | cambia | 1e-32 → 1e-69 | 2e-04 | 46 → 36 | 0 → 0 | 1 d, 2 e, 1 L, 1 sextet ; (2, 2, 2) ; 0.00 ; 4e-02 ; 33.7 | 2 d, 4 e, 1 L, 1 sextet ; (2, 2, 2) ; 0.00 ; <1e-20 ; 50.4 |
+| tuned: V24 17, degree 7 | aguanta | 1e-32 → 2e-69 | 2e-16 | 47 → 47 | 0 → 0 | ninguno ; (3, 3, 3) ; 1.00 ; 4e+11 ; 8.2 | ninguno ; (3, 3, 3) ; 1.00 ; 4e+11 ; 8.2 |
+| tuned: V24 17, degree 8 | cambia | 1e-32 → 2e-70 | 2e-02 | 49 → 46 | 0 → 0 | 1 sextet, 1 W3 ; (2, 3, 3) ; 0.01 ; 2e+09 ; 17.7 | 1 sextet, 1 W3 ; (3, 3, 3) ; 0.99 ; 1e+09 ; 18.2 |
+| tuned: V24 17, degree 9 | cambia | 1e-32 → 3e-70 | 6e-07 | 45 → 44 | 0 → 0 | 1 e, 1 sextet, 1 W3 ; (2, 3, 2) ; 0.00 ; 3e+04 ; 21.5 | 1 e, 1 sextet, 1 W3 ; (2, 3, 2) ; 0.00 ; 2e-07 ; 22.2 |
+| tuned: V24 18, degree 7 | aguanta | 1e-32 → 1e-69 | 2e-16 | 47 → 47 | 0 → 0 | ninguno ; (3, 3, 3) ; 1.00 ; 3e+11 ; 8.3 | ninguno ; (3, 3, 3) ; 1.00 ; 3e+11 ; 8.3 |
+| tuned: V24 18, degree 8 | cambia | 1e-32 → 2e-69 | 5e-02 | 48 → 45 | 0 → 0 | 1 e, 1 W3 ; (3, 3, 1) ; 1.00 ; 6e+08 ; 10.4 | 2 e, 1 W3 ; (3, 3, 1) ; 1.00 ; 6e+08 ; 18.8 |
+| tuned: V24 18, degree 9 | aguanta | 1e-32 → 1e-69 | 5e-08 | 47 → 47 | 0 → 0 | 2 e, 1 W3 ; (3, 3, 1) ; 0.00 ; 5e+06 ; 17.0 | 2 e, 1 W3 ; (3, 3, 1) ; 0.00 ; 5e+06 ; 17.0 |
+| tuned: V24 19, degree 7 | aguanta | 1e-32 → 3e-70 | 2e-16 | 47 → 47 | 0 → 0 | ninguno ; (3, 3, 3) ; 1.00 ; 3e+11 ; 8.3 | ninguno ; (3, 3, 3) ; 1.00 ; 3e+11 ; 8.3 |
+| tuned: V24 19, degree 8 | cambia | 2e-32 → 1e-69 | 1e-02 | 52 → 37 | 0 → 0 | 1 d, 1 W3 ; (2, 3, 3) ; 0.00 ; 3e+07 ; 21.8 | 2 d, 2 e, 2 L, 1 sextet, 1 W3 ; (2, 2, 0) ; 0.00 ; <1e-20 ; 34.3 |
+| tuned: V24 19, degree 9 | cambia | 3e-32 → 2e-69 | 3e-03 | 53 → 35 | 0 → 0 | 1 d, 1 e, 1 L ; (2, 3, 2) ; 0.00 ; 1e+07 ; 25.8 | 3 d, 2 e, 2 L, 1 sextet, 1 W3 ; (2, 2, 0) ; 0.00 ; <1e-20 ; 38.1 |
+| tuned: V24 20, degree 7 | aguanta | 1e-32 → 2e-69 | 2e-16 | 47 → 47 | 0 → 0 | ninguno ; (3, 3, 3) ; 1.00 ; 3e+11 ; 8.0 | ninguno ; (3, 3, 3) ; 1.00 ; 3e+11 ; 8.0 |
+| tuned: V24 20, degree 8 | cambia | 2e-32 → 2e-69 | 5e-04 | 46 → 34 | 0 → 0 | ninguno ; (3, 3, 3) ; 1.00 ; 3e+07 ; 14.1 | 1 d, 1 W3 ; (3, 2, 3) ; 1.00 ; 5e+04 ; 17.5 |
+| tuned: V24 20, degree 9 | cambia | 1e-32 → 2e-69 | 5e-04 | 43 → 33 | 0 → 0 | 1 W3 ; (3, 2, 2) ; 1.00 ; 2e+06 ; 14.6 | 1 d, 1 W3 ; (3, 2, 2) ; 1.00 ; <1e-20 ; 17.6 |
 
 ### B565D9970A05: 1 aguanta, 3 cambia, 1 cae
 

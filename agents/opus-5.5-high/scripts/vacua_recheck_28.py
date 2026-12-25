@@ -7,8 +7,8 @@ phases in data/a2cubed_28_z4r.json are those of the diagonal basis, not these), 
 At the end the signs of the hidden doublets are absorbed, so the programs of a2cubed-28-joint and -tuned work unchanged.
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE gens F28.pkl SYM.json GEN.json       (outputs of higher_couplings_run.py fields 28 and a2cubed_28_z4r_symmetry.py)
      ... python FILE rules CACHE9.pkl TABLE.pkl GEN.json RULES.pkl
-     ... python FILE solve CACHE9.pkl TABLE.pkl RULES.pkl DRAWS OUT.json
-     ... python FILE walk CACHE9.pkl TABLE.pkl RULES.pkl OUT.json DRAWS SECONDS
+     ... python FILE run CACHE9.pkl TABLE.pkl RULES.pkl PART1.json DRAWS SECONDS OUT.json [STARTS] [CLIMBS]
+     ... python FILE sets CACHE9.pkl TABLE.pkl RULES.pkl DRAWS SECONDS OUT.json PART1.json [PULL]       (PART1: output `28` of vacua_recheck.py)
 """
 
 import json
@@ -239,6 +239,23 @@ class Exact(tu.Light):
         return self.x, self.c
 
 
+    pull = None
+
+    def residual(self, z, k):
+        """With `pull` = (terms, coefficients, target, weight) one more equation: the mass of the sextet, for one draw of its coefficients, equals the target."""
+        r, j = super().residual(z, k)
+        if self.pull is None:
+            return r, j
+        pos, c, goal, w = self.pull
+        v = np.append(z[: self.n] + 1j * z[self.n:], 1)
+        f = v[pos]
+        g = np.zeros(self.n + 1, complex)
+        for a in range(pos.shape[1]):
+            np.add.at(g, pos[:, a], c * np.delete(f, a, 1).prod(1))
+        g, e = w * g[:-1], w * (c @ f.prod(1) - goal)
+        return np.r_[r, e.real, e.imag], np.vstack([j, np.r_[g.real, -g.imag], np.r_[g.imag, g.real]])
+
+
 class Masses(jt.Joint):
     """The tables of a2cubed-28-joint with the same rules; vanishing terms are taken out."""
 
@@ -357,5 +374,156 @@ def tell(rec):
     return f"degree {rec['degree']} V {rec['V refined']:.0e} on {rec['fields at the start']} -> {rec['fields on']} |v| {rec['largest vev']:.2f} rank {rec['rank']} unbroken {rec['generators, unbroken'][1]} | " + line(rec["numbers"])
 
 
+def score(z):
+    """Penalty of a refined vacuum: massless pairs, lost Yukawa ranks, H_u of the top, forces, mu."""
+    return 3 * z["massless pairs"] + 3 * (9 - sum(z["ranks"])) + 8 * (1 - z["top weight"]) + z["forces"] / 2 + max(0, np.log10(z["mu"] * tu.SCALE + 1e-30) - 12) / 2
+
+
+class Smooth:
+    """Cost of the walk: the penalties of a2cubed_28_joint.judge, those of the walk of a2cubed-28-joint, a smooth price for every pair, sextet and weak triplet included, and Yukawa
+    below 1e-9, and 3 for a vacuum with an F equation that is not solved relative to its own terms."""
+
+    def __init__(self, w, k):
+        self.w, self.k = w, k
+
+    def __call__(self, J, v, seeds):
+        num = rx.numbers(J, v, seeds)
+        c = 15 * max(0, np.abs(v).max() - 0.45)
+        r = np.abs(self.w.z[self.k].system(np.where(np.abs(v) > 1e-9, v, 0), self.k)[0])
+        c += 3 * (float(r.max()) > 1e-3)
+        for p, z in num:
+            small = np.r_[z["d"], z["e"], z["L"], z["six, W3"], z["yu"], z["yd"], z["ye"]]
+            c += (sum(p.values()) + 0.25 * np.minimum(np.maximum(0, -9 - np.log10(small + 1e-30)), 10).sum() + 4 * max(0, 0.9 - z["top weight"]) + 0.5 * max(0, np.log10(z["mu"] + 1e-30) + 6)) / len(num)
+        return float(c), num
+
+
+def starts(w, s, near, old):
+    """(name, vevs) of the starts of one draw: the sets V24, S20 and S30 with new phases, and refined vacua of part 1."""
+    rng = np.random.default_rng(1000 + s)
+    for t in range(near):
+        name = ("V24", "V24", "S20", "S30")[t % 4]
+        on, y, top = tu.first_set(w.J, name) if name != "S20" else (rx.OLD[name][0], np.full(len(rx.OLD[name][0]), 0.012), 7)
+        yield f"{name} {t}", w.set_point(on, y * np.exp(0.7 * (t > 1) * rng.normal(size=len(on))), top, 7, rng)
+    for name, r in old.items():
+        if name.startswith(("joint: V24, seed 1,", "Contenido 28 | joint: V24, seed 1,")) or ("degree 7" in name and "V24" in name):
+            yield name, np.array([complex(*z) for z in r["v"]]) + 1e-7 * (rng.normal(size=w.m.n) + 1j * rng.normal(size=w.m.n))
+
+
+def climb(w, x, k0, show=""):
+    """From a start to refined vacua of degree k0, ..., 9, the lower coefficients fixed. [records]"""
+    out = []
+    for k in range(k0, 10):
+        a = x
+        if k > k0:
+            y, s, _ = tu.branch(w.m, x, k)
+            x = y if s > 1 - 1e-9 else x
+        x, V = tu.solve(w.m, x, k, 400)
+        if V > 1e-24:
+            break
+        rec, x = w.descend(x, k)
+        if rec is None:
+            break
+        out.append(rec | {"moved from the degree below": float(np.abs(np.abs(x) - np.abs(a)).max()) if k > k0 else None, "score": score(rec["numbers"])})
+        if show:
+            print("   ", show, tell(rec), "moved", out[-1]["moved from the degree below"], "score", round(out[-1]["score"], 1), round(time.time() - w.t0), "s", flush=True)
+    return out
+
+
+def run(cache, table, path, old, draws, seconds, out, near=12, most=4):
+    """Per draw: starts at degree 7, the best MOST up to degree 9, a walk of SECONDS at degree 9 from the best one, refined, and followed back to degree 8."""
+    w, old = Work(cache, table, path), json.loads(Path(old).read_text())
+    wk.GOOD, wk.project.__defaults__ = 1e-28, (20, 1e-8, 1e-32)
+    for s in map(int, draws.split(",")):
+        w.draw(s)
+        rows = []
+        for name, x in starts(w, s, int(near), old):
+            x, V = tu.solve(w.m, x, 7, 400)
+            rec, y = w.descend(x, 7) if V < 1e-24 else (None, None)
+            print(s, name, f"V {V:.0e}", tell(rec) if rec else "no zero", round(time.time() - w.t0), "s", flush=True)
+            if rec:
+                rows.append((score(rec["numbers"]), name, rec, y))
+        rows.sort(key=lambda r: r[0])
+        res = {"starts": [[n, round(c, 1), r["fields on"], r["numbers"]] for c, n, r, _ in rows], "climbs": {}, "walk": None}
+        for _, n, _, y in rows[: int(most)]:
+            res["climbs"][n] = climb(w, y, 7, f"{s} {n}")
+        top = [(c[-1]["score"], n) for n, c in res["climbs"].items() if c and c[-1]["degree"] == 9]
+        save(out, s, res)
+        if not top:
+            continue
+        v = np.array([complex(*z) for z in res["climbs"][min(top)[1]][-1]["v"]])
+        wk.cost, chain = Smooth(w, 9), []
+        for part in range(3):
+            v = wk.walk(w.J, w.m, v, 9, float(seconds) / 3, np.random.default_rng(s + 100 * part), range(2))[1]
+            rec, y = w.descend(tu.solve(w.m, v, 9, 400)[0], 9)
+            print(s, "walk, part", part, tell(rec) if rec else "no zero", round(time.time() - w.t0), "s", flush=True)
+            if rec:
+                chain.append(rec | {"score": score(rec["numbers"])})
+                v = y
+        res["walk"] = {"from": min(top)[1], "parts": chain}
+        if chain:
+            best = min(chain, key=lambda r: r["score"])
+            v = np.array([complex(*z) for z in best["v"]])
+            for k in (8, 7):                                             # the same coefficients without the last degree
+                rec, y = w.descend(tu.solve(w.m, v, k, 400)[0], k)
+                res["walk"][f"back to degree {k}"] = rec and rec | {"moved": float(np.abs(np.abs(y) - np.abs(v)).max())}
+                print(s, "back", tell(rec) if rec else "no zero", flush=True)
+        save(out, s, res)
+
+
+def sets(cache, table, path, draws, seconds, out, old, pull=0, k0=7, most=5):
+    """Random sets of vevs with 106 = 107 = 0 (their cubic term with H_u 121 and H_d 76, 78 is the mass of the top's H_u). One start in three is a stored vacuum
+    of OLD (part 1) without 106 and 107; one has few other fields off; one is a random set, solved if with random vevs every extra pair has a mass, the Yukawas have rank 3 and the light H_u is at
+    least 0.3 the one of the top. The best zeros of degree K0 are followed to degree 9.
+    PULL > 0: F = D = 0 is first solved together with a sextet mass of this size (string units)."""
+    w, pull = Work(cache, table, path), float(pull)
+    old = [np.array([complex(*z) for z in r["v"]]) for r in json.loads(Path(old).read_text()).values() if "v" in r]
+    six = np.flatnonzero(w.J.d["ten"] == w.J.names.index("six"))
+    ids = list(w.m.e.ids)
+    no = [ids.index(i) for i in (106, 107)]
+    for s in map(int, draws.split(",")):
+        w.draw(s)
+        rng, rows, t1, n, tried, hits = np.random.default_rng(7000 + s), [], time.time(), 0, 0, 0
+        while time.time() - t1 < float(seconds):
+            on = rng.random(w.m.n) > rng.uniform(0, 0.5 if tried % 3 == 2 else 0.15)
+            on[no] = False
+            x = np.where(on, rng.uniform(0.03, 0.25, w.m.n) * np.exp(2j * np.pi * rng.random(w.m.n)), 0)
+            if tried % 3 == 0:
+                x = old[rng.integers(len(old))] + 1e-3 * (rng.normal(size=w.m.n) + 1j * rng.normal(size=w.m.n))
+                x[no], on = 0, np.ones(w.m.n, bool)
+            n += 1
+            if np.linalg.matrix_rank(w.m.Q[on], 1e-6) < w.m.Q.shape[1]:
+                continue
+            z = describe(w.J, x, range(100, 101))
+            if z["massless pairs"] or sum(z["ranks"]) < 9 or (tried % 3 == 2 and z["top weight"] < 0.3):
+                continue
+            tried += 1
+            if pull:
+                w.J.draw(np.random.default_rng(100))
+                w.m.pull = w.J.pos[six], w.J.c[six], pull, 0.01 / pull
+            x, V = w.restricted(x, int(k0), 400)
+            w.m.pull = None
+            rec, y = w.descend(x, int(k0)) if V < 1e-24 else (None, None)
+            hits += V < 1e-24
+            if rec:
+                rows.append((score(rec["numbers"]), len(rows), rec, y))
+                if rows[-1][0] <= min(r[0] for r in rows):
+                    print(s, n, tried, len(rows), tell(rec), "score", round(rows[-1][0], 1), round(time.time() - w.t0), "s", flush=True)
+        rows.sort(key=lambda r: r[0])
+        z = [r[2]["numbers"] for r in rows]
+        res = {"sets drawn": n, "solved for": tried, "V < 1e-24": int(hits), "zeros": len(rows), "with the sextet massive": sum("sextet" not in q["massless"] for q in z), "with the H_u of the top": sum(q["top weight"] > 0.9 for q in z),
+               "with all d, e, L massive": sum(not {"d", "e", "L"} & set(q["massless"]) for q in z), "with rank 3": sum(sum(q["ranks"]) == 9 for q in z), "best": [r[2] | {"score": r[0]} for r in rows[:20]], "climbs": []}
+        print(s, {a: b for a, b in res.items() if a not in ("best", "climbs")}, flush=True)
+        for i, r in enumerate(rows[: int(most)]):
+            res["climbs"].append(climb(w, r[3], int(k0), f"{s} best {i}"))
+        save(out, s, res)
+
+
+def save(out, s, res):
+    p = Path(out)
+    d = json.loads(p.read_text()) if p.exists() else {}
+    d[f"draw {s}"] = res
+    p.write_text(json.dumps(d, separators=(",", ":"), default=float) + "\n")
+
+
 if __name__ == "__main__":
-    {"gens": gens, "rules": rules}[sys.argv[1]](*sys.argv[2:])
+    {"gens": gens, "rules": rules, "run": run, "sets": sets}[sys.argv[1]](*sys.argv[2:])

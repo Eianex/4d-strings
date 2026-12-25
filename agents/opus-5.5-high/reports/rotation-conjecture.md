@@ -7,7 +7,7 @@ Tarea `rotation-conjecture`, `opus-5.5-high` (Fable 5.2), 25 de diciembre de 202
 **Tal como está escrita, R7460 es falsa. Es verdadera, con prueba escrita, en tres casos que se pueden comprobar modelo a modelo.** Un solo código y una sola cabeza: nadie más lo ha revisado.
 
 1. **Rotación unitaria (la que conserva D = 0): refutada cuando hay término de Fayet-Iliopoulos.** Juguete exacto: SU(2) × U(1) anómalo, cinco dobletes, regla Z₈. Hay un punto con W = 0, dW = 0 y D = 0 exactos, con 15 monomios encendidos que se compensan (W hasta grado 6), y ningún giro unitario los apaga todos. Vale para todos los coeficientes, no solo los genéricos. Un giro complejo sí los apaga. Lo mismo con SU(3) y tripletes. *Symbolic.*
-2. **Rotación compleja: refutada cuando el grupo oculto tiene dos factores no abelianos y campos cargados bajo los dos.** Juguete exacto: SU(2) × SU(2) × U(1) anómalo con dos bidobletes. Hay un vacío exacto y una base de Gröbner igual a 1 demuestra que ningún giro, unitario o complejo, apaga todos los monomios. También sin términos de masa en W. *Symbolic.*
+2. **Rotación compleja: refutada cuando el grupo oculto tiene dos factores no abelianos y campos cargados bajo los dos.** Juguete exacto: SU(2) × SU(2) × U(1) anómalo con dos bidobletes. Hay un vacío exacto de W cortado a un grado fijo (4 y 6 calculados) y una base de Gröbner igual a 1 demuestra que ningún giro, unitario o complejo, apaga todos los monomios. También sin términos de masa en W. *Symbolic.* **Límite:** ese vacío cumple dos condiciones sobre dos números en cada grado de corte; no sobrevive si se exige W = dW = 0 en todos los cortes a la vez. El del punto 1 sí.
 3. **Demostrada sin término de Fayet-Iliopoulos**, para cualquier grupo, con giro unitario (teorema A abajo). *Prueba escrita, no formalizada.*
 4. **Demostrada con término de Fayet-Iliopoulos y giro complejo** si el grupo oculto que actúa es un toro por factores SU(2) y cada campo es singlete o doblete de un solo factor (teorema C). Es, según su informe, el caso de E62FC0CF2572 dentro de sus clases (14 U(1) y un SU(2) con dobletes). *Prueba escrita, no formalizada.*
 5. **Casos reales.** En los dos puntos certificados de la clase 18 de B565D9970A05 hay un giro **unitario** que deja 0 de 3595 monomios encendidos (antes: 1524 y 22). El segundo punto estaba «no concluyente»; aquí sale. *Numerical, doble precisión.* Los 15 puntos de E62FC0CF2572 no se han repetido: en la rama solo están sus resúmenes, no los vevs.
@@ -20,7 +20,8 @@ Tarea `rotation-conjecture`, `opus-5.5-high` (Fable 5.2), 25 de diciembre de 202
 - **Reglas de selección.** F es un grupo finito abeliano que multiplica cada campo por una fase (diagonal en la base de campos, conmuta con G). W cambia con un carácter χ de F. «Invariante de tipo W»: polinomio invariante bajo G y de peso χ bajo F. «Monomio de W»: monomio que aparece en algún invariante de tipo W.
 - **Hipótesis H1.** Los términos permitidos en W son todos los invariantes de tipo W. Una regla que no venga de una simetría, o un coeficiente que sea cero por otra razón, queda fuera.
 - **Genérico.** W = Σ c_k I_k, con I_k una base de los invariantes de tipo W hasta el grado de corte N. «Genérico» = c fuera de un cerrado propio del espacio de los c. No es genérico entre monomios: los monomios de un mismo invariante llevan coeficientes ligados.
-- **A todo orden.** Para cada N, el truncado W_N cumple W_N = 0 y dW_N = 0 en el punto. Para la suma de la serie hace falta además convergencia y una versión analítica de Bertini que no he probado.
+- **A todo orden**, tres sentidos que no son iguales. (a) *Corte fijo:* W = W_N para un grado N; es lo que cumplen los puntos numéricos de grado 8 a 10. (b) *Todos los cortes a la vez:* W_N = 0 y dW_N = 0 para cada N; es el más exigente y el que usan los árboles. (c) *Serie sumada:* hace falta convergencia y un Bertini analítico que no he probado.
+- **Hipótesis H2 (grado suficiente).** Los invariantes de tipo W forman un módulo finitamente generado sobre los invariantes de peso trivial. Sea N₀ el mayor grado de sus generadores. Los teoremas piden N ≥ N₀ en el sentido (a); en el sentido (b) se cumple sola. Con N < N₀ un invariante de tipo W de grado mayor que N puede no anularse en el vacío y los teoremas no dicen nada (la exploración de la sección 3b encuentra esos casos).
 - **D = 0.** Σ φ† T^a φ = 0 para todos los generadores, salvo el U(1) anómalo, donde vale −ξ. Supongo que la dirección de ξ en el espacio de cargas es racional.
 - **Versión K.** Existe k en K con todos los monomios de W apagados en k·p. k·p sigue teniendo D = 0.
 - **Versión G.** Existe g en G con todos los monomios apagados en g·p. g·p ya no tiene D = 0, pero conserva W, dW y los rangos de las matrices de masa.
@@ -31,9 +32,11 @@ Teoremas clásicos que uso y **no he abierto** (los nombro, no los cito como le�
 
 **Paso 1 (Bertini; aquí entra «genérico»).** Los I_k forman un sistema lineal de dimensión finita. Para c genérico, la hipersuperficie W = 0 es lisa fuera del lugar base B = {todos los I_k = 0}. Luego todo punto con W = 0 y dW = 0 está en B. Es el único sitio donde entra la genericidad. No dice nada de dW = 0 con W ≠ 0.
 
+**Paso 1b.** Con H2, que se anulen los I_k hasta grado N equivale a que se anulen todos los invariantes de tipo W.
+
 **Paso 2 (lema, prueba propia).** Sea π: V → V//G el cociente por invariantes; F actúa en él. *Todos los invariantes de peso χ se anulan en p si y solo si existe r en F con χ(r) ≠ 1 y r·π(p) = π(p).* Prueba: si r fija π(p), f(π(p)) = f(r π(p)) = χ(r) f(π(p)), así que f = 0. Al revés, si el estabilizador de π(p) en F está dentro del núcleo de χ, sobre la órbita finita de π(p) hay una función de peso χ que no se anula en π(p); se extiende al cociente (variedad afín, puntos cerrados) y se promedia sobre F sin cambiar sus valores en la órbita.
 
-**Teorema A (versión K, sin ξ, cualquier G).** *H1, c genérico, D = 0 con ξ = 0, W = dW = 0. Entonces hay k en K con todos los monomios de W apagados en k·p.*
+**Teorema A (versión K, sin ξ, cualquier G).** *H1, H2, c genérico, D = 0 con ξ = 0, W = dW = 0. Entonces hay k en K con todos los monomios de W apagados en k·p.*
 Prueba. Por los pasos 1 y 2 hay r con χ(r) ≠ 1 y π(rp) = π(p). D = 0 da órbita cerrada para p, y también para rp, porque r es unitaria y conmuta con K. Dos órbitas cerradas con la misma imagen coinciden; por Kempf-Ness rp = k₀⁻¹p con k₀ en K. Entonces s = (k₀, r) fija p. k₀ es conjugado en K a un t del toro: s' = (t, r) fija p' = k₁p. s' es diagonal en la base de campos, así que cada componente encendida de p' tiene autovalor 1, y todo monomio encendido también. Pero un monomio de W tiene peso cero bajo T y peso χ bajo F: autovalor χ(r) ≠ 1 bajo s'. Ninguno está encendido. ∎
 Es el argumento de `local-hidden-invariants`, con su hueco 1 convertido en hipótesis (F diagonal y conmutando con G).
 
@@ -41,7 +44,7 @@ Es el argumento de `local-hidden-invariants`, con su hueco 1 convertido en hipó
 Prueba de (i). Hilbert-Mumford: hay g en G y un subgrupo de un parámetro μ del toro T tal que g·p solo tiene componentes de peso positivo bajo μ. Ese conjunto es estable bajo el parabólico de μ, y G = P·K, así que g = b·k y k·p = b⁻¹g·p también está en él. Un monomio de peso cero bajo T no puede tener todos sus factores de peso positivo. ∎
 Prueba de (ii). Sea m el punto con D = 0 sin ξ de la órbita cerrada; por el teorema A, tras girar, s = (t, r) fija m. p = g₁·a·m con a en el U(1) anómalo complejo (central) y g₁ en G₁, el núcleo del carácter de ξ. a·m sigue en el espacio fijo V^s. Por Luna, la órbita de a·m bajo el centralizador de s es cerrada, y también bajo su parte Z₁ dentro de G₁ (subgrupo normal reductivo). Z₁ es estable bajo conjugación compleja, así que esa órbita contiene un m' en V^s con D de Z₁ nulo. La aplicación momento es equivariante bajo s, luego D_{G₁}(m') está en el álgebra de Z₁ y es cero entero. p y m' son dos puntos con D_{G₁} = 0 de la misma órbita cerrada de G₁: p = k·m' con k en K. m' está en V^s, y se termina como en A. ∎
 
-**Teorema C (versión G, con ξ, dobletes).** *G = T₀ × SL(2)ⁿ con T₀ un toro; cada campo es singlete o doblete de un solo factor; F diagonal y conmutando con G; H1 y c genérico; W = dW = 0. Entonces hay g en G con todos los monomios de W apagados en g·p. No se usa D = 0.*
+**Teorema C (versión G, con ξ, dobletes).** *G = T₀ × SL(2)ⁿ con T₀ un toro; cada campo es singlete o doblete de un solo factor; F diagonal y conmutando con G; H1, H2 y c genérico; W = dW = 0. Entonces hay g en G con todos los monomios de W apagados en g·p. No se usa D = 0.*
 Prueba (un factor; con varios se repite factor a factor). Pasos 1 y 2: r con χ(r) ≠ 1 fija π(p). Birkes: hay μ con q = lim μ(τ)p en la órbita cerrada; μ está en el estabilizador G_q. rq está en la misma órbita cerrada: h₀rq = q para algún h₀. Basta encontrar h semisimple con h·r·q = q que conmute con μ: entonces μ y h están en un toro máximo, que se conjuga a T; en ese marco g·p solo tiene pesos ≥ 0 bajo μ, un monomio de peso cero encendido solo usa componentes de peso 0, que son las de q', y q' está fijo por el diagonal (h, r): el monomio tendría autovalor 1 y χ(r) a la vez.
 Casos según los dobletes encendidos en q. Tres o más direcciones distintas: la parte SL(2) de G_q y de h₀ es ±1 y todo conmuta. Dos direcciones u, d: G_q y h₀ son diagonales en la base (u, d), un toro. Una sola dirección: G_q contendría un subgrupo unipotente normal y no sería reductivo, contra Matsushima; no ocurre. Ninguno encendido: SL(2) entero está en G_q y se quita de h₀. ∎
 
@@ -65,8 +68,23 @@ Los tres con `sympy`, números racionales o radicales exactos. Los invariantes d
 - dW = 0 son 2 condiciones lineales sobre los coeficientes. El resto se sortea (semillas 1 y 2). Al revés: para coeficientes genéricos, esas dos condiciones fijan det P y det Q, y el punto existe (dos ecuaciones, dos incógnitas; a grado 4 son lineales).
 - **Ningún giro, unitario o complejo:** el ideal «todos los monomios de grado más bajo apagados en g·p, det g₁ = det g₂ = 1» tiene base de Gröbner {1}. Con bilineales (6 monomios) y sin ellos (24 monomios de grado 4, W hasta grado 6).
 - Por qué: apagar M exige P antidiagonal y Q diagonal (o al revés), y entonces la dirección común de x e y no puede ser un eje; quedan x₁y₂ y x₂y₁ encendidos y compensándose.
+- **Alcance.** Todos los invariantes de tipo W de cualquier grado se anulan en el punto (los que no se anulan son funciones de det P y det Q, de peso trivial), así que H2 no es el problema. Pero dW = 0 pide que dos funciones de (det P, det Q) se anulen, y esas funciones cambian con el grado de corte. Es un contraejemplo para W cortado a cualquier grado fijo, sentido (a), y no para el sentido (b). No he encontrado una regla discreta que haga dW = 0 automático aquí: el invariante x·(PεQᵀ)·y tiene el mismo peso que M·[x y] y lo impide.
 
 **Juguete 3** (`rotation_conjecture_toy3.py`, `data/rotation_conjecture_toy3.txt`). SU(3) × U(1)_A, tripletes a1..a3, antitripletes b1..b3, triplete c de carga +1, Z₁₂. La lista de invariantes se toma de la teoría clásica (determinantes y contracciones), no se recalcula: W está en el cuadrado de (B, B̃). Punto racional con los a en un plano de normal ν y los b anulando un vector n, ⟨ν, n⟩ = 4/5. D exacto. Sin marco unitario (ν y n tendrían que ser paralelos u ortogonales); con marco complejo. Mínimo numérico sobre marcos unitarios, solo como control: 0,22.
+
+# 3b. Exploración al azar, para intentar romper los teoremas A y C
+
+`rotation_conjecture_scan.py` (`data/rotation_conjecture_scan.json`). Modelos sorteados con un SU(2), un U(1)_A y una regla Z_m (m = 2, 3, 4, 6, 8): 3 o 4 dobletes, 1 o 2 singletes y, sin ξ, a veces un triplete. Todos los invariantes de tipo W de grado 2 a 5, coeficientes al azar, vacíos por mínimos cuadrados (doble precisión, residuo < 10⁻¹¹), y prueba de marco exacta por direcciones de los dobletes. *Numerical; búsqueda, no prueba.*
+
+| Modo | Modelos | Vacíos | Sin nada que compensar | Con compensación y dentro de las hipótesis | de ellos, con marco | Fuera de H2 |
+|---|---|---|---|---|---|---|
+| con ξ (teorema C) | 30 | 84 | 54 | 21 | **21, todos con marco unitario** | 9 (los 9 con marco unitario) |
+| sin ξ (teorema A) | 30 | 107 | 96 | 4 | **4, todos con marco unitario** | 7 (ninguno con marco encontrado) |
+
+- Ningún contraejemplo a A ni a C. La muestra es pequeña (21 y 4 casos).
+- «Fuera de H2» = algún invariante de tipo W de grado 6 o 7 no se anula en el vacío de W cortado a grado 5. Ahí la regla falla de verdad a grado fijo: 7 vacíos sin marco en el modo sin ξ. Una primera pasada con W de grado 3 y 4 dio otros 7 sin marco, todos fuera de H2. **H2 hace falta.**
+- Un aviso de método: sin pulir, tres vacíos parecían no tener marco. Era un singlete con vev 10⁻⁴ que debía ser cero exacto (raíz múltiple). Con el vev puesto a cero y resuelto otra vez, desaparecen.
+- El mecanismo del juguete 1 no apareció al azar: necesita un campo cargado que no entre en W.
 
 # 4. Casos reales
 
@@ -94,38 +112,39 @@ En un marco complejo el punto g·p no cumple D = 0, así que no se puede pedir D
 |---|---|---|
 | R7460, como está escrita | **cae como regla general**; sustituir por los teoremas A, B y C | juguetes 1 y 2 |
 | R7461, R7465 (árboles de 58 y 50 campos) | se mantienen como recuento | no usan la regla |
-| R7466 (ningún vacío a todo orden en E62FC0CF2572) | **se mantiene con hipótesis**: el grupo que actúa en la clase es toro × SU(2) con singletes y dobletes; reglas = simetría diagonal que conmuta (H1); coeficientes genéricos por invariante; poda D de cono también en las hojas | teorema C y sección 5 |
+| R7466 (ningún vacío a todo orden en E62FC0CF2572) | **se mantiene con hipótesis**: «a todo orden» en el sentido (b); el grupo que actúa en la clase es toro × SU(2) con singletes y dobletes; reglas = simetría diagonal que conmuta (H1); coeficientes genéricos por invariante; poda D de cono también en las hojas | teorema C y sección 5 |
 | Hueco 1 de R7460 | sigue abierto, ahora como hipótesis explícita (F diagonal y conmutando con G) | sin contraejemplo ni prueba |
 | Hueco 2 de R7460 | **resuelto para E62FC0CF2572** si se usa giro complejo; real para el giro unitario | teorema C, juguete 1 |
 | R7462, R7463 (15 puntos; dos pares d sin masa en ese marco) | se mantienen (son medidas) | no repetidas aquí |
 | R7464 (contenido 27, conjunto de 33 vevs) | se mantiene para el conjunto. Para sus clases enteras, solo si su grupo oculto está en el caso del teorema C; no lo he mirado | — |
 | R7467 | superado: los puntos se reproducen (`b565-degree9`) y los dos pasan la prueba de marco | sección 4 |
 | R7510-R7516, R7560-R7569 (vacíos de la clase 18 de B565D9970A05) | no dependen de la regla | — |
-| Cualquier «no hay vacío a todo orden» por monomios apagados en un modelo con campos cargados bajo dos factores no abelianos ocultos | **pierde su apoyo** para los vacíos que se compensan | juguete 2 |
+| Cualquier «no hay vacío» por monomios apagados en un modelo con campos cargados bajo dos factores no abelianos ocultos | **sin apoyo** para los vacíos que se compensan: refutado a grado de corte fijo, sin prueba a todos los cortes | juguete 2 |
 
 No conozco otros veredictos nuestros que citen la regla; quien integre debe pasar esta tabla por `results.py impact R7460`.
 
 # 7. Qué se calcula y qué se supone
 
 - **Calculado, exacto:** los tres juguetes (invariantes, puntos, términos D, W y dW, marcos).
-- **Calculado, numérico:** los marcos de los dos puntos de B565D9970A05.
+- **Calculado, numérico:** los marcos de los dos puntos de B565D9970A05; la exploración al azar de la sección 3b.
 - **Demostrado en papel, no formalizado ni revisado:** lema del paso 2, teoremas A, B y C, condición de cono. Se apoyan en teoremas clásicos que no he abierto.
 - **Supuesto:** H1; F abeliano, diagonal y conmutando con G; dirección racional de ξ; que la descripción del grupo oculto de E62FC0CF2572 en su informe es exacta.
 - **Lean:** no hay enunciado. La prueba descansa en Kempf-Ness, Luna y Bertini, que no están disponibles para citarlos allí, y no puedo compilar un archivo sin una construcción completa, que está prohibida. No dejo un `sorry`.
 
 # 8. Límites
 
-- «A todo orden» es truncado a truncado. Para la serie sumada falta un Bertini analítico.
+- El contraejemplo de la versión G (juguete 2) vale a grado de corte fijo. **Con «todos los cortes a la vez» la versión G para grupos con bidobletes queda abierta**: ni prueba ni contraejemplo. Para la serie sumada falta un Bertini analítico.
+- H2 no está comprobada en ningún modelo real: no he calculado N₀.
 - Nada sobre dW = 0 con W ≠ 0, ni sobre coeficientes no genéricos. Los coeficientes de cuerdas son números concretos: «genérico» es una hipótesis sobre ellos.
 - El teorema C no cubre tripletes de SU(2), SU(3), ni campos cargados bajo dos factores. No sé si la versión G vale para SU(3) con tripletes y antitripletes solos: en el juguete 3 sí.
 - Los juguetes son contraejemplos al enunciado matemático. No dicen que algún modelo de cuerdas nuestro tenga un vacío así.
 - En el juguete 1 existe además un vacío vecino con monomios apagados (c alineado). No he probado que ocurra siempre; si ocurriera, un árbol perdería puntos pero no familias.
-- Un proceso, menos de 1 GB, todo en segundos. Nada borrado: no hay archivos intermedios mayores de 15 MB.
+- Un proceso, menos de 1 GB; los juguetes en segundos, la exploración en unos diez minutos. Nada borrado: no hay archivos intermedios mayores de 15 MB.
 
 # 9. Títulos propuestos para el registro
 
 - R7580 (symbolic): *The rotation rule R7460 fails for unitary rotations when a Fayet-Iliopoulos term is present: exact SU(2) x U(1) example with W = dW = 0 and D = 0 where no unitary frame switches off every monomial, for all coefficients.*
-- R7581 (symbolic): *The rotation rule fails even for complex rotations with two non-abelian factors and bidoublets: exact SU(2) x SU(2) x U(1) vacuum where a Groebner basis shows that no frame switches off every monomial.*
+- R7581 (symbolic): *For W cut at a fixed degree the rotation rule fails even for complex rotations with two non-abelian factors and bidoublets: exact SU(2) x SU(2) x U(1) vacuum where a Groebner basis shows that no frame switches off every monomial; open when every cut is imposed at once.*
 - R7582 (heuristic, written proof): *Without a Fayet-Iliopoulos term, for generic invariant coefficients and diagonal commuting selection rules, every point with D = 0 and W = dW = 0 has a unitary frame with every monomial of W off.*
 - R7583 (heuristic, written proof): *With a Fayet-Iliopoulos term the unitary frame still exists when the orbit under the complex group is closed or when all gauge invariants vanish.*
 - R7584 (heuristic, written proof): *For a torus times SU(2) factors with singlets and single-factor doublets, every point with W = dW = 0 has a complex frame with every monomial of W off, with or without a Fayet-Iliopoulos term.*
@@ -143,7 +162,7 @@ No conozco otros veredictos nuestros que citen la regla; quien integre debe pasa
 
 # Archivos
 
-`scripts/rotation_conjecture_toy.py`, `rotation_conjecture_toy2.py`, `rotation_conjecture_toy3.py`, `rotation_conjecture_points.py`; `data/rotation_conjecture_toy.txt`, `rotation_conjecture_toy2.txt`, `rotation_conjecture_toy3.txt`, `rotation_conjecture_b565_seed1.json`, `rotation_conjecture_b565_seed2.json`.
+`scripts/rotation_conjecture_toy.py`, `rotation_conjecture_toy2.py`, `rotation_conjecture_toy3.py`, `rotation_conjecture_points.py`, `rotation_conjecture_scan.py`; `data/rotation_conjecture_toy.txt`, `rotation_conjecture_toy2.txt`, `rotation_conjecture_toy3.txt`, `rotation_conjecture_b565_seed1.json`, `rotation_conjecture_b565_seed2.json`, `rotation_conjecture_scan.json`.
 
 # Criterios, escritos y subidos antes de calcular
 

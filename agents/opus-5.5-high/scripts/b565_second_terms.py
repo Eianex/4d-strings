@@ -26,6 +26,8 @@ import numpy as np  # noqa: E402
 
 DATA = Path(__file__).resolve().parents[1] / "data"
 U = 432
+FIELDS = "a2cubed_B565D9970A05_fields.json"                      # set by other scripts to work on another content
+PARITIES = lambda: json.loads((DATA / "b565_classes.json").read_text())[18]["parities"]  # noqa: E731
 MASK = (1 << 56) - 1
 NB, SH = 32, 51
 T0 = time.time()
@@ -67,7 +69,7 @@ def say(*a):
 
 class Content:
     def __init__(self):
-        d = self.d = json.loads((DATA / "a2cubed_B565D9970A05_fields.json").read_text())
+        d = self.d = json.loads((DATA / FIELDS).read_text())
         f = d["fields"]
         self.q, self.odd, self.pr, self.ro, self.r, self.n = (np.array([x[k] for x in f], dtype=np.int64) for k in ("charge", "odd", "pr", "ro", "r", "n"))
         self.id = [(x["m"], x["h"]) for x in f]
@@ -279,7 +281,7 @@ def setup(cert_path):
         y = {k: (x[k] + int(c.sm[c.top[k], 3])) % 2 for k in c.top}
         sol, _ = gf2([*rows, *(co[c.top[k]] for k in c.top)], [*rhs, *(y[k] for k in c.top)])
         info["the other character is this one times (-1)^(6Y)"] = sol is not None
-        rec = json.loads((DATA / "b565_classes.json").read_text())[18]["parities"]      # only to take the same one of the two as the first code
+        rec = PARITIES()                                                               # only to take the same one of the two as the first code
         if sol is not None and dict(Counter(f"{c.name[k]}{y[k]}" for k in c.top if c.name[k] != "1")) == rec:
             x = y
     return c, cert, f74, x, info

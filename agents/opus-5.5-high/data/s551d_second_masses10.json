@@ -1,0 +1,2865 @@
+{
+ "counts": {
+  "terms to total degree 10": 30819,
+  "flagged by the shortcut": 1449,
+  "inside a true invariant": 30402,
+  "flagged but inside a true invariant (the shortcut drops them)": 1034,
+  "unflagged but outside every invariant": 2,
+  "by tensor and total degree: all": {
+   "MQ 3": 1,
+   "MQ 6": 2,
+   "MQ 7": 1,
+   "MQ 8": 13,
+   "MQ 9": 43,
+   "MQ 10": 148,
+   "Md 3": 6,
+   "Md 4": 5,
+   "Md 5": 6,
+   "Md 6": 41,
+   "Md 7": 130,
+   "Md 8": 488,
+   "Md 9": 1715,
+   "Md 10": 6795,
+   "Me 3": 3,
+   "Me 5": 1,
+   "Me 6": 7,
+   "Me 7": 10,
+   "Me 8": 42,
+   "Me 9": 189,
+   "Me 10": 753,
+   "ML 3": 2,
+   "ML 4": 2,
+   "ML 5": 7,
+   "ML 6": 12,
+   "ML 7": 88,
+   "ML 8": 271,
+   "ML 9": 877,
+   "ML 10": 3301,
+   "MW3 4": 1,
+   "MW3 6": 1,
+   "MW3 7": 5,
+   "MW3 8": 1,
+   "MW3 9": 42,
+   "MW3 10": 56,
+   "Moctet 4": 1,
+   "Moctet 6": 1,
+   "Moctet 7": 5,
+   "Moctet 8": 1,
+   "Moctet 9": 42,
+   "Moctet 10": 56,
+   "yu 3": 1,
+   "yu 4": 2,
+   "yu 5": 1,
+   "yu 6": 7,
+   "yu 7": 45,
+   "yu 8": 108,
+   "yu 9": 370,
+   "yu 10": 1326,
+   "yd 3": 4,
+   "yd 4": 3,
+   "yd 5": 7,
+   "yd 6": 51,
+   "yd 7": 112,
+   "yd 8": 475,
+   "yd 9": 1642,
+   "yd 10": 6276,
+   "ye 4": 2,
+   "ye 5": 8,
+   "ye 6": 26,
+   "ye 7": 68,
+   "ye 8": 302,
+   "ye 9": 1136,
+   "ye 10": 3676
+  },
+  "by tensor and total degree: flagged but inside an invariant": {
+   "Md 6": 2,
+   "Md 7": 4,
+   "Md 8": 18,
+   "Md 9": 38,
+   "Md 10": 154,
+   "Me 10": 6,
+   "ML 7": 10,
+   "ML 8": 20,
+   "ML 9": 34,
+   "ML 10": 120,
+   "yu 8": 4,
+   "yu 9": 24,
+   "yu 10": 34,
+   "yd 6": 2,
+   "yd 7": 2,
+   "yd 8": 12,
+   "yd 9": 50,
+   "yd 10": 236,
+   "ye 6": 4,
+   "ye 7": 4,
+   "ye 8": 12,
+   "ye 9": 84,
+   "ye 10": 160
+  },
+  "by tensor and total degree: unflagged outside every invariant": {
+   "ye 10": 2
+  },
+  "terms of total degree 3 and 4": 33,
+  "of them with a stored exact number": 33,
+  "of them stored non-zero": 32,
+  "of them inside a true invariant but stored as zero or absent": 1,
+  "stored non-zero but outside every invariant": 0
+ },
+ "info": {
+  "cubic Q u H entries with a stored non-zero number, by H index: [Q, u, value]": {
+   "2": [
+    [
+     0,
+     2,
+     0.89089872
+    ]
+   ]
+  },
+  "H keys": [
+   [
+    14,
+    0
+   ],
+   [
+    37,
+    0
+   ],
+   [
+    51,
+    0
+   ],
+   [
+    78,
+    0
+   ],
+   [
+    106,
+    0
+   ],
+   [
+    125,
+    0
+   ]
+  ],
+  "Q keys": [
+   [
+    34,
+    0
+   ],
+   [
+    41,
+    0
+   ],
+   [
+    117,
+    0
+   ],
+   [
+    126,
+    0
+   ]
+  ],
+  "u keys": [
+   [
+    36,
+    0
+   ],
+   [
+    42,
+    0
+   ],
+   [
+    98,
+    0
+   ]
+  ],
+  "parities of the legs": {
+   "MQ": [
+    [
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ]
+   ],
+   "Md": [
+    [
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "Me": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "ML": [
+    [
+     0,
+     1,
+     1,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0
+    ]
+   ],
+   "MW3": [
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "Moctet": [
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "yu": [
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0,
+     1,
+     1
+    ]
+   ],
+   "yd": [
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0
+    ]
+   ],
+   "ye": [
+    [
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0
+    ]
+   ]
+  }
+ },
+ "total degree": 10,
+ "points": {
+  "greedy seed 1 degree 10 try 22 from seed 1 start 0": {
+   "least mass counted": 1e-12,
+   "summary": {
+    "their selection (shortcut) | log-uniform 1/3 to 3": {
+     "draws": 20,
+     "pass fraction": {
+      "3 mu <= 7.9e10 GeV (their median m_S)": 1.0,
+      "3 mu <= 1e12 GeV": 1.0,
+      "8 pairs": 0.0,
+      "9 top": 0.0,
+      "10 up": 0.0,
+      "11 bottom/top": 0.0,
+      "12 tau/bottom": 0.0
+     },
+     "all computed checks together (3 with their median m_S, 8, 9, 10, 11, 12)": 0.0,
+     "histogram of the number passed of those six": {
+      "1": 20
+     },
+     "massless (max over the draws)": {
+      "Q": 1,
+      "d": 2,
+      "e": 0,
+      "L": 1,
+      "W3": 1,
+      "octet": 1
+     },
+     "ranks (min over the draws)": {
+      "yu": 0,
+      "yd": 1,
+      "ye": 1
+     },
+     "min, 5 %, median, 95 %, max": {
+      "y_t": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "charm/top": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "up/top": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "bottom/top": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "strange/bottom": [
+       0.0,
+       0.0,
+       0.0,
+       3.55e-21,
+       4.33e-21
+      ],
+      "down/bottom": [
+       0.0,
+       0.0,
+       0.0,
+       7.61e-25,
+       1.01e-24
+      ],
+      "tau/bottom": [
+       0.000151,
+       0.000175,
+       0.000728,
+       0.00297,
+       0.00339
+      ],
+      "mu/tau": [
+       0.0,
+       0.0,
+       1.12e-23,
+       3.9e-21,
+       4.47e-21
+      ],
+      "e/tau": [
+       0.0,
+       0.0,
+       0.0,
+       3.98e-23,
+       8.56e-23
+      ],
+      "mu GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "top weight": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest Q pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest d pair, GeV": [
+       2.76,
+       3.99,
+       12.6,
+       125.0,
+       128.0
+      ],
+      "lightest e pair, GeV": [
+       7.77e+16,
+       7.77e+16,
+       7.77e+16,
+       7.77e+16,
+       7.77e+16
+      ],
+      "lightest L pair, GeV": [
+       0.00284,
+       0.00425,
+       0.013,
+       0.0503,
+       0.0507
+      ],
+      "lightest W3 pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest octet pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "log10 pair masses GeV, first draw": {
+      "Q": [
+       -300.0
+      ],
+      "d": [
+       0.82,
+       7.02,
+       7.6,
+       12.19,
+       15.21,
+       15.91,
+       17.29,
+       17.32
+      ],
+      "e": [
+       16.89,
+       17.48
+      ],
+      "L": [
+       -1.29,
+       11.46,
+       16.45,
+       16.98,
+       17.32
+      ],
+      "W3": [
+       -300.0
+      ],
+      "octet": [
+       -300.0
+      ]
+     },
+     "log10 masses GeV of the d pairs of the other parity, first draw": [
+      0.82,
+      7.02,
+      12.19,
+      15.91,
+      17.29,
+      17.32
+     ],
+     "Higgs block moduli, first draw": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.06997091738157156,
+      0.0,
+      1.1216025852083466e-08,
+      0.0,
+      0.0,
+      6.490764821575655e-05,
+      0.15344050121597566,
+      0.0,
+      5.488100315925672e-10,
+      0.0,
+      0.0
+     ]
+    },
+    "their selection (shortcut) | uniform 0.5 to 1.5": {
+     "draws": 6,
+     "pass fraction": {
+      "3 mu <= 7.9e10 GeV (their median m_S)": 1.0,
+      "3 mu <= 1e12 GeV": 1.0,
+      "8 pairs": 0.0,
+      "9 top": 0.0,
+      "10 up": 0.0,
+      "11 bottom/top": 0.0,
+      "12 tau/bottom": 0.0
+     },
+     "all computed checks together (3 with their median m_S, 8, 9, 10, 11, 12)": 0.0,
+     "histogram of the number passed of those six": {
+      "1": 6
+     },
+     "massless (max over the draws)": {
+      "Q": 1,
+      "d": 2,
+      "e": 0,
+      "L": 1,
+      "W3": 1,
+      "octet": 1
+     },
+     "ranks (min over the draws)": {
+      "yu": 0,
+      "yd": 1,
+      "ye": 1
+     },
+     "min, 5 %, median, 95 %, max": {
+      "y_t": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "charm/top": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "up/top": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "bottom/top": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "strange/bottom": [
+       0.0,
+       0.0,
+       0.0,
+       9.65e-25,
+       1.29e-24
+      ],
+      "down/bottom": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "tau/bottom": [
+       0.000166,
+       0.000209,
+       0.000585,
+       0.000929,
+       0.000952
+      ],
+      "mu/tau": [
+       0.0,
+       0.0,
+       1.08e-23,
+       2.45e-21,
+       3.23e-21
+      ],
+      "e/tau": [
+       0.0,
+       0.0,
+       0.0,
+       1.67e-24,
+       2.23e-24
+      ],
+      "mu GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "top weight": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest Q pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest d pair, GeV": [
+       1.44,
+       2.94,
+       11.9,
+       42.2,
+       42.9
+      ],
+      "lightest e pair, GeV": [
+       7.77e+16,
+       7.77e+16,
+       7.77e+16,
+       7.77e+16,
+       7.77e+16
+      ],
+      "lightest L pair, GeV": [
+       0.00573,
+       0.0063,
+       0.0117,
+       0.0188,
+       0.0194
+      ],
+      "lightest W3 pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest octet pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "log10 pair masses GeV, first draw": {
+      "Q": [
+       -300.0
+      ],
+      "d": [
+       0.93,
+       6.78,
+       7.6,
+       12.34,
+       15.2,
+       15.92,
+       17.29,
+       17.32
+      ],
+      "e": [
+       16.89,
+       17.48
+      ],
+      "L": [
+       -1.71,
+       11.23,
+       16.34,
+       16.98,
+       17.32
+      ],
+      "W3": [
+       -300.0
+      ],
+      "octet": [
+       -300.0
+      ]
+     },
+     "log10 masses GeV of the d pairs of the other parity, first draw": [
+      0.93,
+      6.78,
+      12.34,
+      15.92,
+      17.29,
+      17.32
+     ],
+     "Higgs block moduli, first draw": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.06997091738157156,
+      0.0,
+      1.0055676168991148e-08,
+      0.0,
+      0.0,
+      4.196674255162422e-05,
+      0.15344050121597566,
+      0.0,
+      3.626398452032625e-10,
+      0.0,
+      0.0
+     ]
+    },
+    "true hidden invariance | log-uniform 1/3 to 3": {
+     "draws": 20,
+     "pass fraction": {
+      "3 mu <= 7.9e10 GeV (their median m_S)": 1.0,
+      "3 mu <= 1e12 GeV": 1.0,
+      "8 pairs": 0.0,
+      "9 top": 0.0,
+      "10 up": 0.0,
+      "11 bottom/top": 0.0,
+      "12 tau/bottom": 0.0
+     },
+     "all computed checks together (3 with their median m_S, 8, 9, 10, 11, 12)": 0.0,
+     "histogram of the number passed of those six": {
+      "1": 20
+     },
+     "massless (max over the draws)": {
+      "Q": 1,
+      "d": 2,
+      "e": 0,
+      "L": 1,
+      "W3": 1,
+      "octet": 1
+     },
+     "ranks (min over the draws)": {
+      "yu": 0,
+      "yd": 1,
+      "ye": 1
+     },
+     "min, 5 %, median, 95 %, max": {
+      "y_t": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "charm/top": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "up/top": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "bottom/top": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "strange/bottom": [
+       0.0,
+       0.0,
+       0.0,
+       3.55e-21,
+       4.33e-21
+      ],
+      "down/bottom": [
+       0.0,
+       0.0,
+       0.0,
+       7.61e-25,
+       1.01e-24
+      ],
+      "tau/bottom": [
+       0.000151,
+       0.000175,
+       0.000728,
+       0.00297,
+       0.00339
+      ],
+      "mu/tau": [
+       0.0,
+       0.0,
+       1.12e-23,
+       3.9e-21,
+       4.47e-21
+      ],
+      "e/tau": [
+       0.0,
+       0.0,
+       0.0,
+       3.98e-23,
+       8.56e-23
+      ],
+      "mu GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "top weight": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest Q pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest d pair, GeV": [
+       2.76,
+       3.99,
+       12.6,
+       125.0,
+       128.0
+      ],
+      "lightest e pair, GeV": [
+       7.77e+16,
+       7.77e+16,
+       7.77e+16,
+       7.77e+16,
+       7.77e+16
+      ],
+      "lightest L pair, GeV": [
+       0.00284,
+       0.00425,
+       0.013,
+       0.0503,
+       0.0507
+      ],
+      "lightest W3 pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest octet pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "log10 pair masses GeV, first draw": {
+      "Q": [
+       -300.0
+      ],
+      "d": [
+       0.82,
+       7.02,
+       7.6,
+       12.19,
+       15.21,
+       15.91,
+       17.29,
+       17.32
+      ],
+      "e": [
+       16.89,
+       17.48
+      ],
+      "L": [
+       -1.29,
+       11.46,
+       16.45,
+       16.98,
+       17.32
+      ],
+      "W3": [
+       -300.0
+      ],
+      "octet": [
+       -300.0
+      ]
+     },
+     "log10 masses GeV of the d pairs of the other parity, first draw": [
+      0.82,
+      7.02,
+      12.19,
+      15.91,
+      17.29,
+      17.32
+     ],
+     "Higgs block moduli, first draw": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.06997091738157156,
+      0.0,
+      1.1216025852083466e-08,
+      0.0,
+      0.0,
+      6.490764821575655e-05,
+      0.15344050121597566,
+      0.0,
+      5.488100315925672e-10,
+      0.0,
+      0.0
+     ]
+    },
+    "true hidden invariance | uniform 0.5 to 1.5": {
+     "draws": 6,
+     "pass fraction": {
+      "3 mu <= 7.9e10 GeV (their median m_S)": 1.0,
+      "3 mu <= 1e12 GeV": 1.0,
+      "8 pairs": 0.0,
+      "9 top": 0.0,
+      "10 up": 0.0,
+      "11 bottom/top": 0.0,
+      "12 tau/bottom": 0.0
+     },
+     "all computed checks together (3 with their median m_S, 8, 9, 10, 11, 12)": 0.0,
+     "histogram of the number passed of those six": {
+      "1": 6
+     },
+     "massless (max over the draws)": {
+      "Q": 1,
+      "d": 2,
+      "e": 0,
+      "L": 1,
+      "W3": 1,
+      "octet": 1
+     },
+     "ranks (min over the draws)": {
+      "yu": 0,
+      "yd": 1,
+      "ye": 1
+     },
+     "min, 5 %, median, 95 %, max": {
+      "y_t": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "charm/top": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "up/top": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "bottom/top": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "strange/bottom": [
+       0.0,
+       0.0,
+       0.0,
+       9.65e-25,
+       1.29e-24
+      ],
+      "down/bottom": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "tau/bottom": [
+       0.000166,
+       0.000209,
+       0.000585,
+       0.000929,
+       0.000952
+      ],
+      "mu/tau": [
+       0.0,
+       0.0,
+       1.08e-23,
+       2.45e-21,
+       3.23e-21
+      ],
+      "e/tau": [
+       0.0,
+       0.0,
+       0.0,
+       1.67e-24,
+       2.23e-24
+      ],
+      "mu GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "top weight": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest Q pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest d pair, GeV": [
+       1.44,
+       2.94,
+       11.9,
+       42.2,
+       42.9
+      ],
+      "lightest e pair, GeV": [
+       7.77e+16,
+       7.77e+16,
+       7.77e+16,
+       7.77e+16,
+       7.77e+16
+      ],
+      "lightest L pair, GeV": [
+       0.00573,
+       0.0063,
+       0.0117,
+       0.0188,
+       0.0194
+      ],
+      "lightest W3 pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest octet pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "log10 pair masses GeV, first draw": {
+      "Q": [
+       -300.0
+      ],
+      "d": [
+       0.93,
+       6.78,
+       7.6,
+       12.34,
+       15.2,
+       15.92,
+       17.29,
+       17.32
+      ],
+      "e": [
+       16.89,
+       17.48
+      ],
+      "L": [
+       -1.71,
+       11.23,
+       16.34,
+       16.98,
+       17.32
+      ],
+      "W3": [
+       -300.0
+      ],
+      "octet": [
+       -300.0
+      ]
+     },
+     "log10 masses GeV of the d pairs of the other parity, first draw": [
+      0.93,
+      6.78,
+      12.34,
+      15.92,
+      17.29,
+      17.32
+     ],
+     "Higgs block moduli, first draw": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.06997091738157156,
+      0.0,
+      1.0055676168991148e-08,
+      0.0,
+      0.0,
+      4.196674255162422e-05,
+      0.15344050121597566,
+      0.0,
+      3.626398452032625e-10,
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "greedy seed 1 degree 10 try 63 from stored point": {
+   "least mass counted": 1e-12,
+   "summary": {
+    "their selection (shortcut) | log-uniform 1/3 to 3": {
+     "draws": 20,
+     "pass fraction": {
+      "3 mu <= 7.9e10 GeV (their median m_S)": 1.0,
+      "3 mu <= 1e12 GeV": 1.0,
+      "8 pairs": 0.0,
+      "9 top": 0.0,
+      "10 up": 0.0,
+      "11 bottom/top": 0.0,
+      "12 tau/bottom": 0.15
+     },
+     "all computed checks together (3 with their median m_S, 8, 9, 10, 11, 12)": 0.0,
+     "histogram of the number passed of those six": {
+      "1": 17,
+      "2": 3
+     },
+     "massless (max over the draws)": {
+      "Q": 1,
+      "d": 0,
+      "e": 0,
+      "L": 1,
+      "W3": 1,
+      "octet": 1
+     },
+     "ranks (min over the draws)": {
+      "yu": 0,
+      "yd": 2,
+      "ye": 2
+     },
+     "min, 5 %, median, 95 %, max": {
+      "y_t": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "charm/top": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "up/top": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "bottom/top": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "strange/bottom": [
+       0.0352,
+       0.0489,
+       0.239,
+       0.608,
+       0.715
+      ],
+      "down/bottom": [
+       0.0,
+       0.0,
+       0.0,
+       7.4e-22,
+       3.96e-21
+      ],
+      "tau/bottom": [
+       6.01,
+       6.09,
+       29.6,
+       222.0,
+       232.0
+      ],
+      "mu/tau": [
+       0.000453,
+       0.000627,
+       0.00186,
+       0.00769,
+       0.00988
+      ],
+      "e/tau": [
+       0.0,
+       0.0,
+       0.0,
+       3.67e-21,
+       4.38e-21
+      ],
+      "mu GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "top weight": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest Q pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest d pair, GeV": [
+       15200000.0,
+       22000000.0,
+       82200000.0,
+       201000000.0,
+       286000000.0
+      ],
+      "lightest e pair, GeV": [
+       1.1e+17,
+       1.1e+17,
+       1.1e+17,
+       1.1e+17,
+       1.1e+17
+      ],
+      "lightest L pair, GeV": [
+       6.47,
+       8.92,
+       155.0,
+       610.0,
+       851.0
+      ],
+      "lightest W3 pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest octet pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "log10 pair masses GeV, first draw": {
+      "Q": [
+       -300.0
+      ],
+      "d": [
+       8.13,
+       9.74,
+       12.56,
+       15.56,
+       15.88,
+       16.63,
+       17.07,
+       17.5
+      ],
+      "e": [
+       17.04,
+       17.38
+      ],
+      "L": [
+       2.93,
+       13.02,
+       16.2,
+       16.65,
+       17.5
+      ],
+      "W3": [
+       -300.0
+      ],
+      "octet": [
+       -300.0
+      ]
+     },
+     "log10 masses GeV of the d pairs of the other parity, first draw": [
+      8.13,
+      12.56,
+      15.56,
+      15.88,
+      17.07,
+      17.5
+     ],
+     "Higgs block moduli, first draw": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.033146523074902394,
+      0.0,
+      2.7040336719412198e-06,
+      0.0,
+      0.0,
+      0.00038544333001957885,
+      0.2341969564327498,
+      0.0,
+      4.649029380996774e-09,
+      0.0,
+      0.0
+     ]
+    },
+    "their selection (shortcut) | uniform 0.5 to 1.5": {
+     "draws": 6,
+     "pass fraction": {
+      "3 mu <= 7.9e10 GeV (their median m_S)": 1.0,
+      "3 mu <= 1e12 GeV": 1.0,
+      "8 pairs": 0.0,
+      "9 top": 0.0,
+      "10 up": 0.0,
+      "11 bottom/top": 0.0,
+      "12 tau/bottom": 0.0
+     },
+     "all computed checks together (3 with their median m_S, 8, 9, 10, 11, 12)": 0.0,
+     "histogram of the number passed of those six": {
+      "1": 6
+     },
+     "massless (max over the draws)": {
+      "Q": 1,
+      "d": 0,
+      "e": 0,
+      "L": 1,
+      "W3": 1,
+      "octet": 1
+     },
+     "ranks (min over the draws)": {
+      "yu": 0,
+      "yd": 2,
+      "ye": 2
+     },
+     "min, 5 %, median, 95 %, max": {
+      "y_t": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "charm/top": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "up/top": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "bottom/top": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "strange/bottom": [
+       0.0936,
+       0.0975,
+       0.218,
+       0.274,
+       0.279
+      ],
+      "down/bottom": [
+       0.0,
+       0.0,
+       0.0,
+       7.51e-22,
+       1e-21
+      ],
+      "tau/bottom": [
+       25.7,
+       26.7,
+       31.3,
+       83.3,
+       89.9
+      ],
+      "mu/tau": [
+       0.00135,
+       0.00136,
+       0.0015,
+       0.00307,
+       0.00349
+      ],
+      "e/tau": [
+       0.0,
+       0.0,
+       0.0,
+       4.62e-21,
+       5.6e-21
+      ],
+      "mu GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "top weight": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest Q pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest d pair, GeV": [
+       16000000.0,
+       19500000.0,
+       70500000.0,
+       110000000.0,
+       114000000.0
+      ],
+      "lightest e pair, GeV": [
+       1.1e+17,
+       1.1e+17,
+       1.1e+17,
+       1.1e+17,
+       1.1e+17
+      ],
+      "lightest L pair, GeV": [
+       7.91,
+       10.6,
+       84.2,
+       284.0,
+       312.0
+      ],
+      "lightest W3 pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest octet pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "log10 pair masses GeV, first draw": {
+      "Q": [
+       -300.0
+      ],
+      "d": [
+       7.95,
+       9.74,
+       12.71,
+       15.56,
+       15.88,
+       16.62,
+       17.07,
+       17.5
+      ],
+      "e": [
+       17.04,
+       17.38
+      ],
+      "L": [
+       2.49,
+       12.77,
+       16.09,
+       16.65,
+       17.5
+      ],
+      "W3": [
+       -300.0
+      ],
+      "octet": [
+       -300.0
+      ]
+     },
+     "log10 masses GeV of the d pairs of the other parity, first draw": [
+      7.95,
+      12.71,
+      15.56,
+      15.88,
+      17.07,
+      17.5
+     ],
+     "Higgs block moduli, first draw": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.03314653871131984,
+      0.0,
+      2.3795948039688667e-06,
+      0.0,
+      0.0,
+      0.00024921255728451526,
+      0.2341969564327498,
+      0.0,
+      2.997416295152066e-09,
+      0.0,
+      0.0
+     ]
+    },
+    "true hidden invariance | log-uniform 1/3 to 3": {
+     "draws": 20,
+     "pass fraction": {
+      "3 mu <= 7.9e10 GeV (their median m_S)": 1.0,
+      "3 mu <= 1e12 GeV": 1.0,
+      "8 pairs": 0.0,
+      "9 top": 0.0,
+      "10 up": 0.0,
+      "11 bottom/top": 0.0,
+      "12 tau/bottom": 0.15
+     },
+     "all computed checks together (3 with their median m_S, 8, 9, 10, 11, 12)": 0.0,
+     "histogram of the number passed of those six": {
+      "1": 17,
+      "2": 3
+     },
+     "massless (max over the draws)": {
+      "Q": 1,
+      "d": 0,
+      "e": 0,
+      "L": 1,
+      "W3": 1,
+      "octet": 1
+     },
+     "ranks (min over the draws)": {
+      "yu": 0,
+      "yd": 2,
+      "ye": 2
+     },
+     "min, 5 %, median, 95 %, max": {
+      "y_t": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "charm/top": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "up/top": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "bottom/top": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "strange/bottom": [
+       0.0352,
+       0.0489,
+       0.239,
+       0.608,
+       0.715
+      ],
+      "down/bottom": [
+       0.0,
+       0.0,
+       0.0,
+       7.4e-22,
+       3.96e-21
+      ],
+      "tau/bottom": [
+       6.01,
+       6.09,
+       29.6,
+       222.0,
+       232.0
+      ],
+      "mu/tau": [
+       0.000453,
+       0.000627,
+       0.00186,
+       0.00769,
+       0.00988
+      ],
+      "e/tau": [
+       0.0,
+       0.0,
+       0.0,
+       3.67e-21,
+       4.38e-21
+      ],
+      "mu GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "top weight": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest Q pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest d pair, GeV": [
+       15200000.0,
+       22000000.0,
+       82200000.0,
+       201000000.0,
+       286000000.0
+      ],
+      "lightest e pair, GeV": [
+       1.1e+17,
+       1.1e+17,
+       1.1e+17,
+       1.1e+17,
+       1.1e+17
+      ],
+      "lightest L pair, GeV": [
+       6.47,
+       8.92,
+       155.0,
+       610.0,
+       851.0
+      ],
+      "lightest W3 pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest octet pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "log10 pair masses GeV, first draw": {
+      "Q": [
+       -300.0
+      ],
+      "d": [
+       8.13,
+       9.74,
+       12.56,
+       15.56,
+       15.88,
+       16.63,
+       17.07,
+       17.5
+      ],
+      "e": [
+       17.04,
+       17.38
+      ],
+      "L": [
+       2.93,
+       13.02,
+       16.2,
+       16.65,
+       17.5
+      ],
+      "W3": [
+       -300.0
+      ],
+      "octet": [
+       -300.0
+      ]
+     },
+     "log10 masses GeV of the d pairs of the other parity, first draw": [
+      8.13,
+      12.56,
+      15.56,
+      15.88,
+      17.07,
+      17.5
+     ],
+     "Higgs block moduli, first draw": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.033146523074902394,
+      0.0,
+      2.7040336719412198e-06,
+      0.0,
+      0.0,
+      0.00038544333001957885,
+      0.2341969564327498,
+      0.0,
+      4.649029380996774e-09,
+      0.0,
+      0.0
+     ]
+    },
+    "true hidden invariance | uniform 0.5 to 1.5": {
+     "draws": 6,
+     "pass fraction": {
+      "3 mu <= 7.9e10 GeV (their median m_S)": 1.0,
+      "3 mu <= 1e12 GeV": 1.0,
+      "8 pairs": 0.0,
+      "9 top": 0.0,
+      "10 up": 0.0,
+      "11 bottom/top": 0.0,
+      "12 tau/bottom": 0.0
+     },
+     "all computed checks together (3 with their median m_S, 8, 9, 10, 11, 12)": 0.0,
+     "histogram of the number passed of those six": {
+      "1": 6
+     },
+     "massless (max over the draws)": {
+      "Q": 1,
+      "d": 0,
+      "e": 0,
+      "L": 1,
+      "W3": 1,
+      "octet": 1
+     },
+     "ranks (min over the draws)": {
+      "yu": 0,
+      "yd": 2,
+      "ye": 2
+     },
+     "min, 5 %, median, 95 %, max": {
+      "y_t": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "charm/top": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "up/top": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "bottom/top": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "strange/bottom": [
+       0.0936,
+       0.0975,
+       0.218,
+       0.274,
+       0.279
+      ],
+      "down/bottom": [
+       0.0,
+       0.0,
+       0.0,
+       7.51e-22,
+       1e-21
+      ],
+      "tau/bottom": [
+       25.7,
+       26.7,
+       31.3,
+       83.3,
+       89.9
+      ],
+      "mu/tau": [
+       0.00135,
+       0.00136,
+       0.0015,
+       0.00307,
+       0.00349
+      ],
+      "e/tau": [
+       0.0,
+       0.0,
+       0.0,
+       4.62e-21,
+       5.6e-21
+      ],
+      "mu GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "top weight": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest Q pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest d pair, GeV": [
+       16000000.0,
+       19500000.0,
+       70500000.0,
+       110000000.0,
+       114000000.0
+      ],
+      "lightest e pair, GeV": [
+       1.1e+17,
+       1.1e+17,
+       1.1e+17,
+       1.1e+17,
+       1.1e+17
+      ],
+      "lightest L pair, GeV": [
+       7.91,
+       10.6,
+       84.2,
+       284.0,
+       312.0
+      ],
+      "lightest W3 pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest octet pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "log10 pair masses GeV, first draw": {
+      "Q": [
+       -300.0
+      ],
+      "d": [
+       7.95,
+       9.74,
+       12.71,
+       15.56,
+       15.88,
+       16.62,
+       17.07,
+       17.5
+      ],
+      "e": [
+       17.04,
+       17.38
+      ],
+      "L": [
+       2.49,
+       12.77,
+       16.09,
+       16.65,
+       17.5
+      ],
+      "W3": [
+       -300.0
+      ],
+      "octet": [
+       -300.0
+      ]
+     },
+     "log10 masses GeV of the d pairs of the other parity, first draw": [
+      7.95,
+      12.71,
+      15.56,
+      15.88,
+      17.07,
+      17.5
+     ],
+     "Higgs block moduli, first draw": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.03314653871131984,
+      0.0,
+      2.3795948039688667e-06,
+      0.0,
+      0.0,
+      0.00024921255728451526,
+      0.2341969564327498,
+      0.0,
+      2.997416295152066e-09,
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "greedy seed 1 degree 10 try 116 from seed 1 start 3": {
+   "least mass counted": 1e-12,
+   "summary": {
+    "their selection (shortcut) | log-uniform 1/3 to 3": {
+     "draws": 20,
+     "pass fraction": {
+      "3 mu <= 7.9e10 GeV (their median m_S)": 1.0,
+      "3 mu <= 1e12 GeV": 1.0,
+      "8 pairs": 0.0,
+      "9 top": 0.0,
+      "10 up": 0.0,
+      "11 bottom/top": 0.0,
+      "12 tau/bottom": 0.0
+     },
+     "all computed checks together (3 with their median m_S, 8, 9, 10, 11, 12)": 0.0,
+     "histogram of the number passed of those six": {
+      "1": 20
+     },
+     "massless (max over the draws)": {
+      "Q": 1,
+      "d": 4,
+      "e": 1,
+      "L": 1,
+      "W3": 0,
+      "octet": 0
+     },
+     "ranks (min over the draws)": {
+      "yu": 1,
+      "yd": 0,
+      "ye": 1
+     },
+     "min, 5 %, median, 95 %, max": {
+      "y_t": [
+       0.223,
+       0.223,
+       0.223,
+       0.223,
+       0.223
+      ],
+      "charm/top": [
+       0.0,
+       0.0,
+       0.0,
+       5.99e-57,
+       1.14e-56
+      ],
+      "up/top": [
+       0.0,
+       0.0,
+       0.0,
+       7.77e-59,
+       3.57e-58
+      ],
+      "bottom/top": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "strange/bottom": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "down/bottom": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "tau/bottom": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "mu/tau": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "e/tau": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "mu GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "top weight": [
+       0.0,
+       0.0,
+       9.36e-97,
+       3.53e-95,
+       1.27e-94
+      ],
+      "lightest Q pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest d pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest e pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest L pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest W3 pair, GeV": [
+       42000000000000.0,
+       43500000000000.0,
+       111000000000000.0,
+       242000000000000.0,
+       267000000000000.0
+      ],
+      "lightest octet pair, GeV": [
+       31400000000000.0,
+       33300000000000.0,
+       108000000000000.0,
+       244000000000000.0,
+       289000000000000.0
+      ]
+     },
+     "log10 pair masses GeV, first draw": {
+      "Q": [
+       -300.0
+      ],
+      "d": [
+       -300.0,
+       -300.0,
+       -300.0,
+       -300.0,
+       15.43,
+       15.63,
+       17.06,
+       17.13
+      ],
+      "e": [
+       -300.0,
+       17.34
+      ],
+      "L": [
+       -300.0,
+       6.28,
+       14.98,
+       16.04,
+       17.07
+      ],
+      "W3": [
+       14.25
+      ],
+      "octet": [
+       14.35
+      ]
+     },
+     "log10 masses GeV of the d pairs of the other parity, first draw": [
+      -300.0,
+      -300.0,
+      15.43,
+      15.63,
+      17.06,
+      17.13
+     ],
+     "Higgs block moduli, first draw": [
+      0.0,
+      0.0,
+      0.0,
+      0.006715910955148879,
+      0.0,
+      0.0007057043236226904,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.7929427309313755e-11,
+      0.0852101029620775,
+      0.0,
+      0.0,
+      0.0,
+      1.97750683373746e-09
+     ]
+    },
+    "their selection (shortcut) | uniform 0.5 to 1.5": {
+     "draws": 6,
+     "pass fraction": {
+      "3 mu <= 7.9e10 GeV (their median m_S)": 1.0,
+      "3 mu <= 1e12 GeV": 1.0,
+      "8 pairs": 0.0,
+      "9 top": 0.0,
+      "10 up": 0.0,
+      "11 bottom/top": 0.0,
+      "12 tau/bottom": 0.0
+     },
+     "all computed checks together (3 with their median m_S, 8, 9, 10, 11, 12)": 0.0,
+     "histogram of the number passed of those six": {
+      "1": 6
+     },
+     "massless (max over the draws)": {
+      "Q": 1,
+      "d": 4,
+      "e": 1,
+      "L": 1,
+      "W3": 0,
+      "octet": 0
+     },
+     "ranks (min over the draws)": {
+      "yu": 1,
+      "yd": 0,
+      "ye": 1
+     },
+     "min, 5 %, median, 95 %, max": {
+      "y_t": [
+       0.223,
+       0.223,
+       0.223,
+       0.223,
+       0.223
+      ],
+      "charm/top": [
+       0.0,
+       0.0,
+       3.04e-58,
+       1.1e-57,
+       1.24e-57
+      ],
+      "up/top": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "bottom/top": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "strange/bottom": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "down/bottom": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "tau/bottom": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "mu/tau": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "e/tau": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "mu GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "top weight": [
+       0.0,
+       1.17e-97,
+       4.68e-96,
+       8.9e-96,
+       9.36e-96
+      ],
+      "lightest Q pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest d pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest e pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest L pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest W3 pair, GeV": [
+       101000000000000.0,
+       107000000000000.0,
+       126000000000000.0,
+       138000000000000.0,
+       140000000000000.0
+      ],
+      "lightest octet pair, GeV": [
+       83700000000000.0,
+       88700000000000.0,
+       110000000000000.0,
+       145000000000000.0,
+       148000000000000.0
+      ]
+     },
+     "log10 pair masses GeV, first draw": {
+      "Q": [
+       -300.0
+      ],
+      "d": [
+       -300.0,
+       -300.0,
+       -300.0,
+       -300.0,
+       15.43,
+       15.65,
+       17.06,
+       17.13
+      ],
+      "e": [
+       -300.0,
+       17.34
+      ],
+      "L": [
+       -300.0,
+       6.41,
+       14.98,
+       15.93,
+       17.07
+      ],
+      "W3": [
+       14.1
+      ],
+      "octet": [
+       14.13
+      ]
+     },
+     "log10 masses GeV of the d pairs of the other parity, first draw": [
+      -300.0,
+      -300.0,
+      15.43,
+      15.65,
+      17.06,
+      17.13
+     ],
+     "Higgs block moduli, first draw": [
+      0.0,
+      0.0,
+      0.0,
+      0.006707891525616076,
+      0.0,
+      0.0007057227255223348,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      2.4126784731619535e-11,
+      0.0852061578968119,
+      0.0,
+      0.0,
+      0.0,
+      1.3622516191717795e-09
+     ]
+    },
+    "true hidden invariance | log-uniform 1/3 to 3": {
+     "draws": 20,
+     "pass fraction": {
+      "3 mu <= 7.9e10 GeV (their median m_S)": 1.0,
+      "3 mu <= 1e12 GeV": 1.0,
+      "8 pairs": 0.0,
+      "9 top": 0.0,
+      "10 up": 0.0,
+      "11 bottom/top": 0.0,
+      "12 tau/bottom": 0.0
+     },
+     "all computed checks together (3 with their median m_S, 8, 9, 10, 11, 12)": 0.0,
+     "histogram of the number passed of those six": {
+      "1": 20
+     },
+     "massless (max over the draws)": {
+      "Q": 1,
+      "d": 4,
+      "e": 1,
+      "L": 1,
+      "W3": 0,
+      "octet": 0
+     },
+     "ranks (min over the draws)": {
+      "yu": 1,
+      "yd": 0,
+      "ye": 1
+     },
+     "min, 5 %, median, 95 %, max": {
+      "y_t": [
+       0.223,
+       0.223,
+       0.223,
+       0.223,
+       0.223
+      ],
+      "charm/top": [
+       0.0,
+       0.0,
+       0.0,
+       5.99e-57,
+       1.14e-56
+      ],
+      "up/top": [
+       0.0,
+       0.0,
+       0.0,
+       7.77e-59,
+       3.57e-58
+      ],
+      "bottom/top": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "strange/bottom": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "down/bottom": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "tau/bottom": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "mu/tau": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "e/tau": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "mu GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "top weight": [
+       0.0,
+       0.0,
+       9.36e-97,
+       3.53e-95,
+       1.27e-94
+      ],
+      "lightest Q pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest d pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest e pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest L pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest W3 pair, GeV": [
+       42000000000000.0,
+       43500000000000.0,
+       111000000000000.0,
+       242000000000000.0,
+       267000000000000.0
+      ],
+      "lightest octet pair, GeV": [
+       31400000000000.0,
+       33300000000000.0,
+       108000000000000.0,
+       244000000000000.0,
+       289000000000000.0
+      ]
+     },
+     "log10 pair masses GeV, first draw": {
+      "Q": [
+       -300.0
+      ],
+      "d": [
+       -300.0,
+       -300.0,
+       -300.0,
+       -300.0,
+       15.43,
+       15.63,
+       17.06,
+       17.13
+      ],
+      "e": [
+       -300.0,
+       17.34
+      ],
+      "L": [
+       -300.0,
+       6.28,
+       14.98,
+       16.04,
+       17.07
+      ],
+      "W3": [
+       14.25
+      ],
+      "octet": [
+       14.35
+      ]
+     },
+     "log10 masses GeV of the d pairs of the other parity, first draw": [
+      -300.0,
+      -300.0,
+      15.43,
+      15.63,
+      17.06,
+      17.13
+     ],
+     "Higgs block moduli, first draw": [
+      0.0,
+      0.0,
+      0.0,
+      0.006715910955148879,
+      0.0,
+      0.0007057043236226904,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.7929427309313755e-11,
+      0.0852101029620775,
+      0.0,
+      0.0,
+      0.0,
+      1.97750683373746e-09
+     ]
+    },
+    "true hidden invariance | uniform 0.5 to 1.5": {
+     "draws": 6,
+     "pass fraction": {
+      "3 mu <= 7.9e10 GeV (their median m_S)": 1.0,
+      "3 mu <= 1e12 GeV": 1.0,
+      "8 pairs": 0.0,
+      "9 top": 0.0,
+      "10 up": 0.0,
+      "11 bottom/top": 0.0,
+      "12 tau/bottom": 0.0
+     },
+     "all computed checks together (3 with their median m_S, 8, 9, 10, 11, 12)": 0.0,
+     "histogram of the number passed of those six": {
+      "1": 6
+     },
+     "massless (max over the draws)": {
+      "Q": 1,
+      "d": 4,
+      "e": 1,
+      "L": 1,
+      "W3": 0,
+      "octet": 0
+     },
+     "ranks (min over the draws)": {
+      "yu": 1,
+      "yd": 0,
+      "ye": 1
+     },
+     "min, 5 %, median, 95 %, max": {
+      "y_t": [
+       0.223,
+       0.223,
+       0.223,
+       0.223,
+       0.223
+      ],
+      "charm/top": [
+       0.0,
+       0.0,
+       3.04e-58,
+       1.1e-57,
+       1.24e-57
+      ],
+      "up/top": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "bottom/top": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "strange/bottom": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "down/bottom": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "tau/bottom": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "mu/tau": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "e/tau": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "mu GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "top weight": [
+       0.0,
+       1.17e-97,
+       4.68e-96,
+       8.9e-96,
+       9.36e-96
+      ],
+      "lightest Q pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest d pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest e pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest L pair, GeV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "lightest W3 pair, GeV": [
+       101000000000000.0,
+       107000000000000.0,
+       126000000000000.0,
+       138000000000000.0,
+       140000000000000.0
+      ],
+      "lightest octet pair, GeV": [
+       83700000000000.0,
+       88700000000000.0,
+       110000000000000.0,
+       145000000000000.0,
+       148000000000000.0
+      ]
+     },
+     "log10 pair masses GeV, first draw": {
+      "Q": [
+       -300.0
+      ],
+      "d": [
+       -300.0,
+       -300.0,
+       -300.0,
+       -300.0,
+       15.43,
+       15.65,
+       17.06,
+       17.13
+      ],
+      "e": [
+       -300.0,
+       17.34
+      ],
+      "L": [
+       -300.0,
+       6.41,
+       14.98,
+       15.93,
+       17.07
+      ],
+      "W3": [
+       14.1
+      ],
+      "octet": [
+       14.13
+      ]
+     },
+     "log10 masses GeV of the d pairs of the other parity, first draw": [
+      -300.0,
+      -300.0,
+      15.43,
+      15.65,
+      17.06,
+      17.13
+     ],
+     "Higgs block moduli, first draw": [
+      0.0,
+      0.0,
+      0.0,
+      0.006707891525616076,
+      0.0,
+      0.0007057227255223348,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      2.4126784731619535e-11,
+      0.0852061578968119,
+      0.0,
+      0.0,
+      0.0,
+      1.3622516191717795e-09
+     ]
+    }
+   }
+  }
+ }
+}

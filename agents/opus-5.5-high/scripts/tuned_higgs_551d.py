@@ -4,7 +4,7 @@ r"""Task tuned-higgs: the walked point of 551D40AD725A (matter parity, character
 Model, F and D: a2cubed_filters_walk.py (Fayet-Iliopoulos term with the octet counted right in that commit). First Newton back to F = D = 0 from the stored vevs with the same
 coefficients of W; then draws of the mass and Yukawa coefficients, one entry of H_u - H_d changed so that its determinant is zero, and the points 5 to 8 of the report.
 Protons: triplet exchange QQQL and uude at tree level, in units of sqrt(alpha'); the direct terms are NOT computed. Forces: two loops, chosen copies by tuned_higgs_count.least;
-the string thresholds of this content are unknown, those of B8CDD4279DA2 are used. Run in the scripts folder of that commit: python FILE WALKS.json NAME DRAWS OUT.json [K of W]
+the string thresholds of this content are unknown, those of B8CDD4279DA2 are used. Run in the scripts folder of that commit: python FILE WALKS.json NAME DRAWS OUT.json [K of W] [natural: judge also the draws where no entry can be tuned by a factor 1/3 to 3, with mu as it comes]
 """
 
 import itertools
@@ -44,7 +44,7 @@ def tensors(m, con, km, rng, vv):
     return out
 
 
-def main(walks, name, draws, out, kw=6):
+def main(walks, name, draws, out, kw=6, natural=""):
     r0 = json.load(open(walks, encoding="utf8"))[name]
     key, p, km = r0["key"], 2, r0["KM"]
     c = pr.Vac(key).c
@@ -85,7 +85,7 @@ def main(walks, name, draws, out, kw=6):
     q0 = m.slot["Q u H"]
     cubic = (deg == 0) & (m.where >= q0) & (m.where < q0 + np.prod(m.shape["Q u H"]))
     rec = []
-    tries = 0
+    tries = tuned = 0
     while len(rec) < int(draws) and tries < 30 * int(draws):
         tries += 1
         co = np.exp(rng.uniform(-np.log(3), np.log(3), len(m.where)) + 2j * np.pi * rng.random(len(m.where)))
@@ -95,10 +95,13 @@ def main(walks, name, draws, out, kw=6):
         np.add.at(hl, m.where, x)
         hl = hl[s0 : s0 + sh[0] * sh[1]].reshape(sh)[np.ix_(a, b)]
         t = td.tune(hl, rng)
-        if t is None:
+        if t is None and not natural:
             continue
-        _, f, n, (i, j) = t
-        co[m.where == s0 + a[i] * sh[1] + b[j]] *= f
+        f = 1.0
+        if t is not None:
+            _, f, n, (i, j) = t
+            co[m.where == s0 + a[i] * sh[1] + b[j]] *= f
+            tuned += 1
         ma, yk = m.numbers(y, co)
         yk = {k: [1.12 * q for q in w] for k, w in yk.items()}
         d = {"natural mu": float(np.linalg.svd(hl, compute_uv=False)[-1] * GEV), "after": ma.pop("mu")[0] * GEV, "factor": abs(f), "masses": {TYPE[o]: sorted(q * GEV for q in w) for o, w in ma.items() if len(w)}, **yk}
@@ -129,7 +132,7 @@ def main(walks, name, draws, out, kw=6):
         d["judge"] = {k: bool(q) for k, q in j_.items()}
         rec.append(d)
     n = len(rec)
-    info |= {"draws": tries, "tunable": n}
+    info |= {"draws": tries, "tunable": tuned, "judged": n, "entries of the block by size, last draw": np.abs(hl).round(12).tolist()}
     if n:
         info["pass"] = {k: round(float(np.mean([d["judge"][k] for d in rec])), 3) for k in rec[0]["judge"]}
         info["5 to 7 together"] = float(np.mean([all(d["judge"].values()) for d in rec]))

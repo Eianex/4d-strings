@@ -9,6 +9,7 @@ import time
 
 import numpy as np
 from a2cubed_37_model import OPS, D, Model, Terms, memory
+from scipy.optimize import linprog
 
 SIX = {"sixb six": (("sixb", (2, 2, 0)), ("six", (0, 0, 0)))}
 EXTRA = {"N N": (("1", (0, 0, 0)), ("1", (0, 0, 0))), "L H N": (("L", (0, 0, 0)), ("H", (0, 0, 1)), ("1", (0, 0, 0)))}
@@ -22,7 +23,12 @@ def table(fields, classes, number, out, km, ky, kn, kw):
     mod = 2 if parity else 3
     hu, lep, n2 = (0, 1, 1) if parity else (2, 2, 2) if c["kind"] == "B+L-2Y" else (1, 2, 0)
     inv = [k for k in m.by["1"] if chi[k] == 0 and m.q[k].any()]
-    assert len(inv) <= 63
+    if len(inv) > 63:  # the masks have 63 bits: leave out the components with the least largest |v|^2 on the D-flat polytope
+        a, b = m.q[inv].T / D, -np.array(m.d["Tr q"], float) / D
+        top = [-r.fun if not (r := linprog(-np.eye(len(inv))[i], A_eq=a, b_eq=b, bounds=(0, 1e4), method="highs")).status else 0.0 for i in range(len(inv))]
+        out_ = sorted(range(len(inv)), key=lambda i: top[i])[: len(inv) - 63]
+        print("  left out:", [(inv[i], round(float(top[i]), 3)) for i in out_], "never on in D = 0:", sum(t < 1e-6 for t in top))
+        inv = [k for i, k in enumerate(inv) if i not in out_]
     print("==", fields, c["kind"], "class", number, "net N", c["net N (charge 2 minus charge 1)"], len(inv), "invariant components")
     f = Terms(m, inv, (max(km, ky, kn, kw) + 1) // 2)
     pos = {k: n for n, k in enumerate(inv)}

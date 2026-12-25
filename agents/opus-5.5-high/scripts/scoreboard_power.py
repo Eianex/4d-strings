@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Power of the tests (task scoreboard): shares of the invented contents and base rates in the 74 distinct a2cubed.
 
 Run: python scoreboard_power.py <output of scoreboard_invent.py>   writes data/scoreboard_power.json
@@ -66,18 +67,14 @@ def share(rows):
 
 
 d = json.loads(Path(sys.argv[1]).read_text())
-MS10 = min(range(len(d["m_S"])), key=lambda i: abs(d["m_S"][i] - 1e10)) if "m_S" in d else None
-if MS10 is None:
-    from scoreboard_invent import MSS
-
-    MS10 = min(range(len(MSS)), key=lambda i: abs(MSS[i] - 1e10))
+MS10 = 7  # m_S = 10^3 ... 10^12 in scoreboard_invent.MSS
 res = {}
 for prior in ("wide", "flat"):
     rows = [force_tests(e) for e in d[prior]]
     res["invented, " + prior] = {"shares": share(rows), "pairs of tests": pairs_of(rows, [t for t in rows[0] if t.startswith(("free, d and u >= 1e16 GeV", "two chosen copies, rest at M_s, d", "natural orders, eps, "))][:4])}
     by = {}
     for lo, hi in ((11, 13), (14, 16), (17, 18)):
-        sel = [r for r, e in zip(rows, d[prior], strict=True) if lo <= e["pairs"] <= hi]
+        sel = [r for r, e in zip(rows, d[prior], strict=True) if lo <= sum(e["pairs"].values()) <= hi]
         by[f"{lo}-{hi} pairs"] = {t: round(sum(r[t] for r in sel) / len(sel), 3) for t in rows[0]}
     res["invented, " + prior]["by number of pairs"] = by
 real = {k: flags(e) for k, e in json.loads((DATA / "a2cubed_filters_all.json").read_text(encoding="utf8")).items() if len(k) < 4 and k not in ("71", "72", "74", "77")}

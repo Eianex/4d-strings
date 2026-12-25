@@ -31,13 +31,13 @@ REF = {  # name: (branch without the prefix opus-5.5-high/, SHA, file)
     "c5": ("local-a2cubed-5", "ea62fd7a", R + "local-a2cubed-5.md"),
     "c51": ("local-a2cubed-51", "aea2cead", R + "local-a2cubed-51.md"),
     "nu": ("a2cubed-51-neutrinos", "b4505444", R + "a2cubed-51-neutrinos.md"),
-    "told": ("local-triality-old", "10074a6c", R + "local-triality-old.md"),
+    "told": ("local-triality-old", "90aef9d3", R + "local-triality-old.md"),
     "c37": ("local-a2cubed-37", "8aa09910", R + "local-a2cubed-37.md"),
     "wp": ("local-wide-proton", "c8b07746", R + "local-wide-proton.md"),
     "pt": ("local-protected-two", "f50c1ed9", R + "local-protected-two.md"),
     "b8h": ("local-b8-hidden", "e6925535", R + "local-b8-hidden.md"),
     "b8w": ("a2cubed-b8-walk", "a21b0c50", R + "a2cubed-b8-walk.md"),
-    "zero": ("local-zero-scan", "5d317837", R + "local-zero-scan.md"),
+    "zero": ("local-zero-scan", "6f20c92c", R + "local-zero-scan.md"),
     "tb": ("local-triality-bounds", "3d4218c6", R + "local-triality-bounds.md"),
     "ah": ("local-alist-hidden", "c27e1a94", R + "local-alist-hidden.md"),
     "aw": ("a2cubed-alist-walk", "abf3daaa", R + "a2cubed-alist-walk.md"),
@@ -98,8 +98,9 @@ ROWS = [
         "higgs": [P, ONE, "c51", "delayed: mu at order 11"], "joint": [P, ONE, "c51", "26 vevs"], "F_zero": [N, ONE, "told", "this set breaks the necessary condition at degrees 3 to 8"],
         "forces": [N, ONE, "c51", "five or more chosen masses when mu is small"], "neutrinos": [N, HEU, "c51", ""], "triplet_exchange": [P, ONE, "nu", "forbidden by the Z3"], "condensate": DIL}),
     row("27", "triality, net 0", 26, True, "check", {
-        "floor": LOW, "proton": z3(), "net_N": [P, ONE, "told", "0"], "D_flat": [P, ONE, "f91", ""], "masses": [B, EX, "told", "nothing missing by order 8"], "yukawa": [B, EX, "told", ""],
-        "triplet_exchange": [P, ONE, "nu", "forbidden by the Z3"], "condensate": DIL}),
+        "floor": LOW, "proton": z3(), "net_N": [P, ONE, "told", "0"], "D_flat": [P, ONE, "f91", ""], "masses": [P, ONE, "told", "33 vevs, all pairs by order 8"], "yukawa": [P, ONE, "told", "rank 3 at orders 5, 5, 7"], "higgs": [P, ONE, "told", "delayed: mu absent to 8 vevs; H_d mixes with L"],
+        "joint": [P, ONE, "told", "33 vevs"], "F_zero": [N, ONE, "told", "that set cannot give F = 0 with W to degree 8 and generic coefficients; other sets of the class open"],
+        "forces": [N, ONE, "told", "eps, m_S, d and Q chosen; misses by 2.2 with one mass"], "neutrinos": [N, ONE, "told", "L H_u N at order 2 with no mass for that N to 6 vevs"], "triplet_exchange": [P, ONE, "nu", "forbidden by the Z3"], "condensate": DIL}),
     row("37", "B + L - 2Y, 39 vevs (net -6)", 26, False, "check", {
         "floor": LOW, "proton": [P, TWO, "c37", ""], "net_N": [X, EX, "c37", "-6"], "D_flat": [P, TWO, "c37", ""], "masses": [P, TWO, "c37", "six vevs"], "yukawa": [P, TWO, "c37", "(3, 3, 3)"],
         "higgs": [P, TWO, "c37", "delayed: mu at 7 vevs"], "joint": [P, TWO, "c37", "39 vevs"], "F_zero": [IN, ONE, "c37", "n = 6: no set has F = 0 and all masses within 6 vevs"], "forces": [N, ONE, "c37", "more than four chosen masses"],
@@ -108,8 +109,8 @@ ROWS = [
         "floor": LOW, "proton": z3(), "net_N": [P, ONE, "c37", "+3"], "D_flat": [P, ONE, "f91", ""], "masses": [IN, ONE, "c37", "n = 8: a u, a d and a doublet pair"], "joint": [IN, ONE, "c37", "n = 8"],
         "triplet_exchange": [P, ONE, "nu", ""], "condensate": DIL}),
     row("47", "triality, net 0", 29, True, "check", {
-        "floor": LOW, "proton": z3("(24 characters)"), "net_N": [P, ONE, "f91", "0"], "D_flat": [P, EX, "f78", ""], "masses": [N, ONE, "f78", "one Q and two e open at 7 vevs"], "yukawa": [P, ONE, "f78", ""],
-        "higgs": [N, ONE, "f78", "mu at 4 vevs: 1e16 GeV"], "joint": [N, ONE, "f78", ""], "F_zero": [N, ONE, "f78", "V = 0 leaves 15 to 22 pairs massless (10 draws)"], "forces": [N, ONE, "f78", "four chosen copies plus eps"],
+        "floor": LOW, "proton": z3("(24 characters)"), "net_N": [P, ONE, "f91", "0"], "D_flat": [P, EX, "f78", ""], "masses": [IN, EX, "told", "n = 8: one Q pair"], "yukawa": [P, ONE, "f78", ""],
+        "higgs": [N, ONE, "f78", "mu at 4 vevs: 1e16 GeV"], "joint": [IN, EX, "told", "n = 8, both classes"], "F_zero": [N, ONE, "f78", "V = 0 leaves 15 to 22 pairs massless (10 draws)"], "forces": [N, ONE, "f78", "four chosen copies plus eps"],
         "triplet_exchange": [P, ONE, "nu", ""], "condensate": DIL}),
     row("51", "B + L - 2Y", 29, True, "check", {
         "floor": LOW, "proton": [P, TWO, "c51", ""], "net_N": [P, TWO, "c51", "+3"], "D_flat": [P, TWO, "c51", ""], "masses": [P, TWO, "c51", ""], "yukawa": [N, TWO, "c51", "(2, 0, 2) to 6 vevs; the 36-vev set lacks one up quark"],
@@ -126,7 +127,7 @@ ROWS = [
         "higgs": [P, ONE, "pt", "delayed: mu at 11 or later"], "joint": [P, ONE, "pt", "without F"], "F_zero": [IN, EX, "tb", "n = 7, single-component Higgs pairs; 316 solved vacua always leave a massless pair (b8w)"],
         "forces": [P, ONE, "pt", "one loop, set F_masses: eps, m_S and one d; that set lacks Yukawas. Walked vacua miss by 0.9 to 3.1 (b8w)"], "neutrinos": [N, ONE, "b8w", "170 eV to 49 GeV"], "triplet_exchange": [P, ONE, "pt", ""], "condensate": [X, ONE, "b8h", "none with the Z3"]}),
     row("B8CDD4279DA2", "no symmetry, protected H_u", 17, True, "wcheck", {
-        "floor": DU, "D_flat": [B, ONE, "zero", "Cartan part only"], "masses": [P, ONE, "zero", "by selection rules"], "yukawa": [P, ONE, "zero", ""], "higgs": [P, ONE, "zero", "protected at every order"], "joint": [P, ONE, "zero", "32 vevs, Cartan D = 0"]}),
+        "floor": DU, "proton": [N, ONE, "zero", "udd and QLd at 0 or 1 vevs in the set found"], "F_zero": [N, ONE, "zero", "6 to 29 F equations with one term, W to degree 6"], "D_flat": [P, ONE, "zero", "all hidden generators"], "masses": [P, ONE, "zero", "by selection rules"], "yukawa": [P, ONE, "zero", ""], "higgs": [P, ONE, "zero", "protected at every order"], "joint": [P, ONE, "zero", "32 vevs"]}),
     row("9096D4D703C8", "triality, net 0", 17, False, "wcheck", {
         "floor": LOW, "proton": z3(), "net_N": [P, EX, "tb", "0"], "D_flat": [P, ONE, "tb", "all generators"], "masses": [P, ONE, "tb", "order 10; impossible to 9"], "yukawa": [P, ONE, "tb", "tau 5e-7"], "higgs": [P, ONE, "tb", "delayed: mu at 8 vevs"],
         "joint": [P, ONE, "tb", "sets A and B, 33 fields"], "F_zero": [B, ONE, "tb", "necessary condition holds for W cut at 8, 9, 10; not solved"], "forces": [N, ONE, "ah", "four chosen; set A misses by 3.4"], "neutrinos": [N, HEU, "ah", ""],
@@ -138,7 +139,7 @@ ROWS = [
         "floor": LOW, "proton": z3("(29 characters)"), "net_N": [P, ONE, "f91", "+3"], "D_flat": [P, ONE, "aw", ""], "masses": [B, ONE, "ah", "all pairs by 4 vevs"], "F_zero": [N, ONE, "aw", "one vacuum to degree 8 with d and e pairs almost massless"],
         "forces": [N, ONE, "ah", "miss 2.2 with three chosen"], "triplet_exchange": [P, ONE, "nu", ""], "condensate": [X, ONE, "ah", ""]}),
     row("C14C91A0588D", "no symmetry, protected H_u", 16, False, "wcheck", {
-        "floor": DU, "D_flat": [B, EX, "zero", "Cartan part only"], "masses": [P, ONE, "zero", "by selection rules"], "yukawa": [P, ONE, "zero", ""], "higgs": [P, EX, "zero", "protected at every order"], "joint": [P, ONE, "zero", "55 vevs, Cartan D = 0"]}),
+        "floor": DU, "proton": [N, ONE, "zero", "udd and QLd at 0 or 1 vevs in the set found"], "F_zero": [N, ONE, "zero", "6 to 29 F equations with one term, W to degree 6"], "D_flat": [P, ONE, "zero", "all hidden generators"], "masses": [P, ONE, "zero", "by selection rules"], "yukawa": [P, ONE, "zero", ""], "higgs": [P, EX, "zero", "protected at every order"], "joint": [P, ONE, "zero", "55 vevs"]}),
     row("36ABA3070535", "triality", 17, False, "wcheck", {
         "floor": LOW, "proton": z3(), "net_N": [P, ONE, "f91", "0"], "D_flat": [P, ONE, "f91", ""], "masses": [IN, TWO, "ah", "n = 8: one L with the H_u of the top"], "yukawa": [B, ONE, "aw", ""], "joint": [IN, TWO, "ah", "n = 8"], "F_zero": [N, ONE, "f91", ""],
         "forces": [N, ONE, "ah", "five chosen"], "triplet_exchange": [P, ONE, "nu", ""], "condensate": [X, ONE, "ah", ""]}),

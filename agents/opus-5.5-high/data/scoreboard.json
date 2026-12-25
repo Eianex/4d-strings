@@ -132,7 +132,7 @@
   },
   "told": {
    "branch": "opus-5.5-high/local-triality-old",
-   "sha": "10074a6c",
+   "sha": "90aef9d3",
    "file": "agents/opus-5.5-high/reports/local-triality-old.md"
   },
   "c37": {
@@ -162,7 +162,7 @@
   },
   "zero": {
    "branch": "opus-5.5-high/local-zero-scan",
-   "sha": "5d317837",
+   "sha": "6f20c92c",
    "file": "agents/opus-5.5-high/reports/local-zero-scan.md"
   },
   "tb": {
@@ -681,40 +681,40 @@
      ""
     ],
     "masses": [
-     "bounds",
-     "exact",
+     "pass",
+     "one_code",
      "told",
-     "nothing missing by order 8"
+     "33 vevs, all pairs by order 8"
     ],
     "yukawa": [
-     "bounds",
-     "exact",
+     "pass",
+     "one_code",
      "told",
-     ""
+     "rank 3 at orders 5, 5, 7"
     ],
     "higgs": [
-     "not_tested",
-     null,
-     null,
-     ""
+     "pass",
+     "one_code",
+     "told",
+     "delayed: mu absent to 8 vevs; H_d mixes with L"
     ],
     "joint": [
-     "not_tested",
-     null,
-     null,
-     ""
+     "pass",
+     "one_code",
+     "told",
+     "33 vevs"
     ],
     "F_zero": [
-     "not_tested",
-     null,
-     null,
-     ""
+     "not_found",
+     "one_code",
+     "told",
+     "that set cannot give F = 0 with W to degree 8 and generic coefficients; other sets of the class open"
     ],
     "forces": [
-     "not_tested",
-     null,
-     null,
-     ""
+     "not_found",
+     "one_code",
+     "told",
+     "eps, m_S, d and Q chosen; misses by 2.2 with one mass"
     ],
     "forces_free": [
      "pass",
@@ -723,10 +723,10 @@
      "colour floor 2.5 TeV, one loop"
     ],
     "neutrinos": [
-     "not_tested",
-     null,
-     null,
-     ""
+     "not_found",
+     "one_code",
+     "told",
+     "L H_u N at order 2 with no mass for that N to 6 vevs"
     ],
     "triplet_exchange": [
      "pass",
@@ -743,27 +743,23 @@
    },
    "strict": {
     "class": "A",
-    "pass": 3,
-    "bounds": 2,
-    "not_tested": [
-     "higgs",
-     "joint",
+    "pass": 7,
+    "bounds": 0,
+    "not_tested": [],
+    "lacks": [
      "F_zero",
      "forces"
-    ],
-    "lacks": []
+    ]
    },
    "proton_by_size": {
     "class": "A",
-    "pass": 2,
-    "bounds": 2,
-    "not_tested": [
-     "higgs",
-     "joint",
+    "pass": 6,
+    "bounds": 0,
+    "not_tested": [],
+    "lacks": [
      "F_zero",
      "forces"
-    ],
-    "lacks": []
+    ]
    }
   },
   {
@@ -1079,10 +1075,10 @@
      ""
     ],
     "masses": [
-     "not_found",
-     "one_code",
-     "f78",
-     "one Q and two e open at 7 vevs"
+     "impossible_to_n",
+     "exact",
+     "told",
+     "n = 8: one Q pair"
     ],
     "yukawa": [
      "pass",
@@ -1097,10 +1093,10 @@
      "mu at 4 vevs: 1e16 GeV"
     ],
     "joint": [
-     "not_found",
-     "one_code",
-     "f78",
-     ""
+     "impossible_to_n",
+     "exact",
+     "told",
+     "n = 8, both classes"
     ],
     "F_zero": [
      "not_found",
@@ -1140,7 +1136,7 @@
     ]
    },
    "strict": {
-    "class": "A",
+    "class": "B",
     "pass": 4,
     "bounds": 0,
     "not_tested": [],
@@ -1153,7 +1149,7 @@
     ]
    },
    "proton_by_size": {
-    "class": "A",
+    "class": "B",
     "pass": 3,
     "bounds": 0,
     "not_tested": [],
@@ -1729,10 +1725,10 @@
      "cubic, rank 1"
     ],
     "proton": [
-     "not_tested",
-     null,
-     null,
-     ""
+     "not_found",
+     "one_code",
+     "zero",
+     "udd and QLd at 0 or 1 vevs in the set found"
     ],
     "net_N": [
      "not_tested",
@@ -1741,10 +1737,10 @@
      ""
     ],
     "D_flat": [
-     "bounds",
+     "pass",
      "one_code",
      "zero",
-     "Cartan part only"
+     "all hidden generators"
     ],
     "masses": [
      "pass",
@@ -1768,13 +1764,13 @@
      "pass",
      "one_code",
      "zero",
-     "32 vevs, Cartan D = 0"
+     "32 vevs"
     ],
     "F_zero": [
-     "not_tested",
-     null,
-     null,
-     ""
+     "not_found",
+     "one_code",
+     "zero",
+     "6 to 29 F equations with one term, W to degree 6"
     ],
     "forces": [
      "not_tested",
@@ -1809,24 +1805,26 @@
    },
    "strict": {
     "class": "A",
-    "pass": 5,
-    "bounds": 1,
+    "pass": 6,
+    "bounds": 0,
     "not_tested": [
-     "proton",
-     "F_zero",
      "forces"
     ],
-    "lacks": []
+    "lacks": [
+     "proton",
+     "F_zero"
+    ]
    },
    "proton_by_size": {
     "class": "A",
-    "pass": 5,
-    "bounds": 1,
+    "pass": 6,
+    "bounds": 0,
     "not_tested": [
-     "F_zero",
      "forces"
     ],
-    "lacks": []
+    "lacks": [
+     "F_zero"
+    ]
    }
   },
   {
@@ -2256,10 +2254,10 @@
      "cubic, rank 1"
     ],
     "proton": [
-     "not_tested",
-     null,
-     null,
-     ""
+     "not_found",
+     "one_code",
+     "zero",
+     "udd and QLd at 0 or 1 vevs in the set found"
     ],
     "net_N": [
      "not_tested",
@@ -2268,10 +2266,10 @@
      ""
     ],
     "D_flat": [
-     "bounds",
-     "exact",
+     "pass",
+     "one_code",
      "zero",
-     "Cartan part only"
+     "all hidden generators"
     ],
     "masses": [
      "pass",
@@ -2295,13 +2293,13 @@
      "pass",
      "one_code",
      "zero",
-     "55 vevs, Cartan D = 0"
+     "55 vevs"
     ],
     "F_zero": [
-     "not_tested",
-     null,
-     null,
-     ""
+     "not_found",
+     "one_code",
+     "zero",
+     "6 to 29 F equations with one term, W to degree 6"
     ],
     "forces": [
      "not_tested",
@@ -2336,24 +2334,26 @@
    },
    "strict": {
     "class": "A",
-    "pass": 5,
-    "bounds": 1,
+    "pass": 6,
+    "bounds": 0,
     "not_tested": [
-     "proton",
-     "F_zero",
      "forces"
     ],
-    "lacks": []
+    "lacks": [
+     "proton",
+     "F_zero"
+    ]
    },
    "proton_by_size": {
     "class": "A",
-    "pass": 5,
-    "bounds": 1,
+    "pass": 6,
+    "bounds": 0,
     "not_tested": [
-     "F_zero",
      "forces"
     ],
-    "lacks": []
+    "lacks": [
+     "F_zero"
+    ]
    }
   },
   {

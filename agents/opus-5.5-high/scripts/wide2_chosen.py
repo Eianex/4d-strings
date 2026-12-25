@@ -324,10 +324,10 @@ def flat_directions(sy, x):
 
 def describe(p, sy, x):
     on = np.abs(x) > 0
-    s = np.uint64(sum(1 << int(i) for i in np.flatnonzero(on)))
+    s = np.uint64(sum(1 << int(i) for i in np.flatnonzero(on)) % 2**64)
     rows_on = (sy.rows < p.n).sum(1) == np.append(on, True)[sy.rows].sum(1) - (sy.rows == p.n).sum(1)
     return {"vevs": int(on.sum()), "largest |x|": float(np.abs(x).max()), "smallest |x|": float(np.abs(x[on]).min()), "monomials of W with every field on, by degree": {int(k): int(v) for k, v in zip(*np.unique(sy.deg[rows_on], return_counts=True), strict=True)},
-            "matter missing by zeros of the supports (masses to 8 vevs, Yukawas to 7)": p.matter(s, on), "flat directions (null, gauge, not gauge)": flat_directions(sy, x)}  # fmt: skip
+            "matter missing by zeros of the supports (masses to 8 vevs, Yukawas to 7)": p.matter(s, on) if p.n < 63 else {"weak": p.unbroken(on)}, "flat directions (null, gauge, not gauge)": flat_directions(sy, x)}  # fmt: skip
 
 
 def zeros(labels, terms, char, deg, seeds, starts, seconds, out, amp=None, rule=None):

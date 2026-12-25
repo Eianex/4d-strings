@@ -29,14 +29,15 @@ def main(key, work, count, seconds, defs=None):
         print(key, "no labels", flush=True)
         return
     d = pickle.load(open(lab, "rb"))
-    cl = sorted((z for z in d["classes"] if z["flat"] and z["invariant"] <= 62), key=lambda z: -z["invariant"])
+    top = int(os.environ.get("W2_MAXFIELDS", "62"))  # above 62 the bit masks of the older programs are not valid; the solvers here do not use them
+    cl = sorted((z for z in d["classes"] if z["flat"] and z["invariant"] <= top), key=lambda z: -z["invariant"] if top <= 62 else z["invariant"])
     print(key, "characters", len(d["chars"]), "classes", len(d["classes"]), "usable", len(cl), [(z["symmetry"], z["invariant"], z["first"]) for z in cl][:12], "all:", [(z["symmetry"], z["invariant"], z["flat"]) for z in d["classes"]][:30], flush=True)
     os.environ["ALLORDERS_NOTOP"] = "1"
     for z in cl[: int(count)]:
         ch, terms = z["first"], Path(work) / f"{key}.t{z['first']}.pkl"
         if not terms.exists():
             try:
-                run(HERE / "e62f_set_rules.py", lab, ch, terms, 8, 7, 8, t=1500)
+                run(HERE / "e62f_set_rules.py", lab, ch, terms, 8, 7, 8, t=2400)
             except subprocess.TimeoutExpired:
                 print(key, "char", ch, "term lists: time", flush=True)
                 continue

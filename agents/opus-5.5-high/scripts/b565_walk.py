@@ -33,14 +33,16 @@ U = 432
 W10 = 10
 
 
-def table(source, cls, out, kw=8, km=6, kc=4, kd=3, kn=4):
+def table(source, cls, out, kw=8, km=6, kc=4, kd=3, kn=4, single=None, more=None):
+    """single(Content) gives the test of neutrality under a hidden group that must stay (all vevs and N obey it); more(c, x, fill) adds tensors (su3_551d_walk.py)."""
     t0, kw, km, kc, kd, kn = time.time(), int(kw), int(km), int(kc), int(kd), int(kn)
     r = json.loads(open(source, encoding="utf8").read())[int(cls)]
     key, chi = r["key"], np.array(r["chi"])
     v = ce.pr.Vac(key)
     val, even = al.even(v.c, chi, 2)
     c, x = v.ru, {k: int(val[i]) for k, i in v.c.top.items()}
-    keys = sorted((a for a, _ in even), key=lambda k: c.neutral[k])
+    ok = single(c) if single else lambda k: True
+    keys = sorted((a for a, _ in even if ok(a)), key=lambda k: c.neutral[k])
     ids = np.array([c.neutral[k] for k in keys])
     n, pos = len(ids), {int(i): a for a, i in enumerate(ids)}
     f, size = ru.Finder(c, ids, (max(kw, km) + 1) // 2), bw.Size(c)
@@ -90,10 +92,12 @@ def table(source, cls, out, kw=8, km=6, kc=4, kd=3, kn=4):
     fill("Bp", (g("u", (1, 0, 0)), g("d", (-1, 1, 0), ph["d"]), g("d", (0, -1, 0), pd)), 0, kc)
     fill("F", (g("Q", (0, 1, 1)), g("Q", (1, -1, -1)), g("Q", (-1, 0, 1)), g("L", (0, 0, -1), ph["L"])), 0, kd, sym)
     fill("R", (g("u", (1, 0, 0)), g("u", (-1, 1, 0)), g("d", (0, -1, 0), ph["d"]), g("e", (0, 0, 0))), 0, kd)
-    nu = [(k, c.neutral[k]) for k in c.by["1"] if x[k]]
+    nu = [(k, c.neutral[k]) for k in c.by["1"] if x[k] and ok(k)]
     fill("MN", (nu, nu), 1, kn, lambda z: z[0][0] > z[1][0])
     h, el = ru.legs(c, "H L")
     fill("yn", ([z for z in el if x[z[0]] == ph["L"]], [z for z in h if x[z[0]] == ph["Hu"]], nu), 0, kn)
+    if more:
+        more(c, x, fill)
     rt, comps = aw.roots(c)
     at = {k: i for i, k in enumerate(comps)}
     inv, odd = [at[k] for k in keys], [at[k] for k, _ in nu]
@@ -113,7 +117,7 @@ def table(source, cls, out, kw=8, km=6, kc=4, kd=3, kn=4):
             vec.append((up[np.ix_([at[k] for k, _ in ee], inv)], up.T[np.ix_([at[k] for k, _ in ru.legs(c, "eb e")[0]], inv)]))
     chol = np.linalg.cholesky(c.g.astype(float))
     a = c.q / U @ chol
-    b = np.linalg.svd(a[[c.neutral[k] for k in c.by["1"]]], full_matrices=False)
+    b = np.linalg.svd(a[[c.neutral[k] for k in c.by["1"] if ok(k)]], full_matrices=False)
     w = b[2][: int((b[1] > 1e-8).sum())].T
     d = {"key": key, "line": int(cls), "symmetry": "matter parity", "net N": 0, "chi": r["chi"], "n": n, "keys": keys, "ids": ids, "names": names, "shape": shape, "ten": np.array(ten, np.int8), "ent": np.array(ent, np.int32),
          "pos": np.array(row, np.int8), "size": np.array(mod), "phase": ph, "trial": False, "rows": {t: [x[k] for k in c.by[ce.PAIR[t][0]]] for t in kinds}, "cols": {t: [x[k] for k in c.by[ce.PAIR[t][1]]] for t in kinds},

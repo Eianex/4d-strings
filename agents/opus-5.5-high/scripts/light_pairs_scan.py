@@ -27,12 +27,12 @@ import a2cubed_rank_tests as rt
 import numpy as np
 import other_torsions as ot
 
-PAIR = {"Q": "Qb", "u": "ub", "d": "db", "e": "eb", "L": "H"}
-CONJ = {(0, 1, 1, 1): "Q", (1, 0, 1, -1): "Q", (1, 0, 0, -4): "u", (0, 1, 0, 4): "u", (1, 0, 0, 2): "d", (0, 1, 0, -2): "d", (0, 0, 0, 6): "e", (0, 0, 0, -6): "e", (0, 0, 1, -3): "L", (0, 0, 1, 3): "L"}
+FAM = {"Q": (0, 1, 1, 1), "u": (1, 0, 0, -4), "d": (1, 0, 0, 2), "e": (0, 0, 0, 6), "L": (0, 0, 1, -3)}
+CAP = {"Q": 2, "u": 2, "d": 3, "e": 3, "L": 4}   # light pairs of each type, the Higgs pair included in L; any other complex type: none
 
-PLAIN = ((0, 1, 1, 1), (1, 0, 0, -4), (1, 0, 0, 2), (0, 0, 0, 6), (0, 0, 1, -3))
-CAP = {"Q": 2, "u": 2, "d": 3, "e": 3, "L": 4}   # light pairs of each type, the Higgs pair included in L
 
+def bar(t):
+    return (t[1], t[0], t[2], -t[3])
 
 
 def conv(a, b):
@@ -62,9 +62,13 @@ class Group:
             w = [round(2 * float(x @ g @ s) / float(s @ g @ s)) for s in c.m.f.sm]
             y = round(6 * float(x / 432 @ g @ c.m.f.y))
             t = (w[1], w[0], w[2], -y) if flip else (w[0], w[1], w[2], y)
-            if min(w) >= 0 and y and t in CONJ:
+            if min(w) >= 0 and any(t):
                 self.vec.setdefault(t, []).append(ro[i])
         self.vec = {t: np.array(z) for t, z in self.vec.items()}
+        ty = fa.types(c)
+        self.pairs = [(a, ty.get(t, []), ty.get(bar(t), []), CAP[a], self.vec.get(t)) for a, t in FAM.items()]
+        self.pairs += [(str(t), ty[t], ty.get(bar(t), []), 0, self.vec.get(t)) for t in ty if t > bar(t) and t not in FAM.values() and bar(t) not in FAM.values()]
+        self.pairs.sort(key=lambda z: (len(z[1]) + len(z[2])) / (4 if z[0] == "L" else 1))
 
     def characters(self, k, block=1 << 13):
         co, w = self.co, k * self.w % 3
@@ -86,7 +90,6 @@ class Group:
         """Type by type, dropping at once the characters with more light pairs than CAP; at least rank - 4 invariant singlets."""
         c, n_all = self.c, 0
         co = self.co.astype(np.float32).T
-        order = sorted(PAIR, key=lambda a: (len(c.by.get(PAIR[a], [])) + len(c.by.get(a, []))) / (4 if a == "L" else 1))
         neutral = [i for _, i in c.neutral]
         for chi, w in self.characters(k):
             n_all += len(chi)
@@ -95,23 +98,23 @@ class Group:
             def phases(idx, z):
                 return (np.rint(z.astype(np.float32) @ co[:, idx]).astype(np.int16) % 3).astype(np.int8)
 
-            def cnt(r, z):
-                y = phases(c.by[r], z) if r in c.by else np.zeros((len(z), 0), int)
+            def cnt(idx, z):
+                y = phases(idx, z) if len(idx) else np.zeros((len(z), 0), int)
                 return np.stack([(y == v).sum(1) for v in range(3)], 1)
             net = {}
-            for a in order:
-                z = cnt(a, chi) - cnt(PAIR[a], chi)[:, back]
-                for t, r in self.vec.items() if k else ():           # the vector eats fields of its own phase v and of -v
-                    if CONJ[t] != a:
-                        continue
-                    v, plain = chi @ r.T % 3, t in PLAIN
+            for a, plain, conj, cap, vec in self.pairs:
+                z = cnt(plain, chi) - cnt(conj, chi)[:, back]
+                if k and vec is not None:                            # a broken vector of phase v eats a field of phase v and its partner of phase -v
+                    v = chi @ vec.T % 3
                     for q in range(3):
                         m = (v == q).sum(1)
-                        z[:, q if plain else -q % 3] -= m
-                        z[:, (w + (q if plain else -q)) % 3] += m    # the partner of phase -p sits in the entry w + p
+                        z[:, q] -= m
+                        z[:, (w + q) % 3] += m                       # the partner of phase -q sits in the entry w + q
                 m = -np.minimum(z, 0).sum(1)
-                ok = (m <= CAP[a]) & ((m > 0) | (a != "L"))
-                chi, net = chi[ok], {b: y[ok] for b, y in net.items()} | {a: z[ok]}
+                ok = (m <= cap) & ((m > 0) | (a != "L"))
+                chi, net = chi[ok], {b: y[ok] for b, y in net.items()}
+                if a in FAM:
+                    net[a] = z[ok]
             if len(chi):
                 ok = (phases(neutral, chi) == 0).sum(1) >= c.rk - 4
                 chi, net = chi[ok], {b: y[ok] for b, y in net.items()}
@@ -132,7 +135,7 @@ class Group:
                     self.cnt["O and light S"] += int(ok.sum())
                 t = chi[ok]
                 x = phases(np.arange(co.shape[1]), t)
-                adj = {r: cnt(r, t) for r in ("W3", "octet", "six", "sixb")}
+                adj = {r: cnt(c.by.get(r, []), t) for r in ("W3", "octet")}
                 idx = np.flatnonzero(ok)
                 for i, j in enumerate(idx):
                     yield from self.one(t[i], x[i], w, {a: z[j] for a, z in net.items()}, {a: z[i] for a, z in adj.items()}, s)
@@ -164,8 +167,6 @@ class Group:
                         m += z[q] - z[o]
                         ok &= 2 * q % 3 == s
                 light[r] = int(m)
-            z = adj["six"] - adj["sixb"][(w - np.arange(3)) % 3]
-            ok &= not z.any()                                        # no light sextet: recorded as a cut
             if not ok:
                 continue
             hu, hd = sorted({y for _, y in pair["L"]}), sorted({q for q, _ in pair["L"]})
@@ -197,6 +198,7 @@ def study(c):
     if not y["H_u of rank 1"]:
         return res
     g = Group(c)
+    res["vectors"] = {str(t): len(z) for t, z in g.vec.items()}
     for k in (0, 1):
         cnt = Counter()
         for r in g.scan(k):
@@ -224,7 +226,7 @@ def study(c):
             if sig in seen:
                 how = seen[sig]
             else:
-                how = "one component" if fa.flat_one(c, even, 20) else "all generators" if len(seen) < 60 and fa.flat_all(c, even) else None
+                how = "one component" if fa.flat_one(c, even, 20) else "all generators" if len(seen) < 12 and fa.flat_all(c, even) else None
                 seen[sig] = how
             if how:
                 cnt[key + " | S | rank | top | D = 0"] += 1
@@ -239,9 +241,10 @@ def study(c):
 
 def main(defs, out, names=""):
     d = ot.Models(defs)
-    done = {json.loads(x)["key"] for x in open(out, encoding="utf8")} if Path(out).exists() else set()
+    done = {r["key"]: r.get("vectors") for r in map(json.loads, open(out, encoding="utf8"))} if Path(out).exists() else {}
+    redo = None
     for k in names.split(",") if names else [m["key"] for m in d.ms]:
-        if k in done:
+        if k in done and (redo is None or not done[k]):
             continue
         ot.wait()
         t0 = time.time()

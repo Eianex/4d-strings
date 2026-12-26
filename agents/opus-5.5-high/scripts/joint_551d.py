@@ -169,7 +169,8 @@ class Neutral:
     """Neutral odd states to 5 vevs (couplings to 4), double precision, same draws as s551d_checks.count: the coupling of the massless neutral N (95,0) and the seesaw of the massive ones.
     Eaten directions are kept out by Lagrange multipliers; the 12 charged N do not couple to L H_u."""
 
-    def __init__(self, cert, out, names, w, z):
+    def __init__(self, cert, out, names, w, z, cut=7):
+        """cut 7: as s551d_checks. cut 8 (6 vevs in the masses, 5 in the couplings): (95,0) then has mass terms and is integrated out with the other four; no Dirac neutrino is left."""
         import gzip
 
         c, _, f62, _, _ = bt.setup(cert)
@@ -183,7 +184,8 @@ class Neutral:
         neu = [k for k in range(len(st)) if abs(qn[k]) < 1e-9 * np.abs(qn).max()]
         self.i95 = lab.index((95, 0))
         assert self.i95 in neu
-        self.keep = [k for k in neu if k != self.i95]
+        self.mixed, self.wide = cut > 7, max(5, cut - 2)
+        self.keep = [k for k in neu if self.mixed or k != self.i95]
         at = {k: a for a, k in enumerate(self.keep)}
         on = set(np.flatnonzero(z.v0 != 0).tolist())
         tab, fa = s.exact_table(), np.array(f62)
@@ -191,7 +193,7 @@ class Neutral:
         self.n2 = len(r2)
         rows = {"MN": [], "yn": [], "y95": []}
         for a, (n, e, k, _fl, kp, row) in enumerate(r2):
-            if n not in ("MN", "yn") or not kp or (2 if n == "MN" else 3) + k > 7 or not set(row) <= on:
+            if n not in ("MN", "yn") or not kp or (2 if n == "MN" else 3) + k > cut or not set(row) <= on:
                 continue
             idx = tuple(int(t) for t in np.unravel_index(e, (len(st),) * 2 if n == "MN" else shy))
             ex = np.nan
@@ -199,16 +201,16 @@ class Neutral:
                 ex = tab.get(tuple(sorted(([st[idx[0]], st[idx[1]]] if n == "MN" else [leg["yn"][q][i][1] for q, i in enumerate(idx)]) + fa[row].tolist())), np.nan)
                 if not abs(np.nan_to_num(ex)) > 1e-9:
                     continue
-            rec = (a, ex, list(row) + [N] * (5 - len(row)))
+            rec = (a, ex, list(row) + [N] * (self.wide - len(row)))
             if n == "MN":
-                assert self.i95 not in idx, "(95,0) has a mass term at this order"
+                assert self.mixed or self.i95 not in idx, "(95,0) has a mass term at this order"
                 if idx[0] in at and idx[1] in at:
                     rows["MN"].append((*rec, at[idx[0]], at[idx[1]], 0))
-            elif idx[2] == self.i95:
+            elif idx[2] == self.i95 and not self.mixed:
                 rows["y95"].append((*rec, idx[0], idx[1], 0))
             elif idx[2] in at:
                 rows["yn"].append((*rec, idx[0], idx[1], at[idx[2]]))
-        self.r = {k: (np.array([t[0] for t in v]), np.array([t[1] for t in v]), np.array([t[2] for t in v]), np.array([t[3:] for t in v])) for k, v in rows.items()}
+        self.r = {k: (np.array([t[0] for t in v]), np.array([t[1] for t in v]), np.array([t[2] for t in v], int).reshape(-1, self.wide), np.array([t[3:] for t in v], int).reshape(-1, 3)) for k, v in rows.items()}
         self.shy, self.n = shy, len(self.keep)
         ops, _ = s.hidden_ops(c)
         pos, npos = {t: k for k, t in enumerate(f62)}, {i: k for k, i in enumerate(st)}
@@ -218,7 +220,7 @@ class Neutral:
                 g = [(npos[a], pos[b], zz) for a, b, zz in lk if a in npos and b in pos and pos[b] in on]
                 if g and all(t[0] in at for t in g):
                     self.gold.append([(at[a], b, zz) for a, b, zz in g])
-                assert not any(t[0] == self.i95 for t in g)
+                assert self.mixed or not any(t[0] == self.i95 for t in g)
 
     def coefs(self, law, dr, n1):
         rng = u.RNG(7740 + dr)
@@ -390,20 +392,20 @@ class World:
         self.e, self.lms = ck.end_of(ck.XS)[:, None], np.log(ck.FMS)[None, :, None]
         self.b6 = {t: ck.TYPES[t][1] * np.array([ck.TYPES[t][0][2], ck.TYPES[t][0][1], ck.TYPES[t][0][0]]) for t in u.T6}
         self.fast, self.neu, self.mod = lv.Fast(cert, out), Neutral(cert, out, self.names, self.w, self.z), Moduli(self.z, self.names, True)
-        self.cc, self.arg, self.by = {}, (cert, out), {7: self.fast}
+        self.cc, self.arg, self.by = {}, (cert, out, self.names, self.w, self.z), {7: (self.fast, self.neu)}
 
     def draw(self, law, dr):
-        f = self.at_order(self.order)
+        f, g = self.at_order(self.order)
         if (law, dr, self.order) not in self.cc:
-            self.cc[law, dr, self.order] = f.coefs(law, dr), self.neu.coefs(law, dr, f.nrows)
+            self.cc[law, dr, self.order] = f.coefs(law, dr), g.coefs(law, dr, f.nrows)
         return self.cc[law, dr, self.order]
 
-    order = 7                                                              # total degree of the mass terms; 7 is the order of the zero, 8 to 10 only test how much the next terms move the numbers (neutral sector: always 7)
+    order = 7                                                              # total degree of the mass terms; 7 is the order of the zero, 8 to 10 only test how much the next terms move the numbers (tables complete to 10 for the masses and F, R; to 8 for A, A', B, B' of the proton and for the neutral sector)
     ORDERS = (7,)                                                          # orders whose mean the cost takes
 
     def at_order(self, k):
         if k not in self.by:
-            self.by[k] = lv.Fast(*self.arg, k, set(np.flatnonzero(self.z.v0 != 0).tolist()))
+            self.by[k] = lv.Fast(*self.arg[:2], k, set(np.flatnonzero(self.z.v0 != 0).tolist())), Neutral(*self.arg, 8)
         return self.by[k]
 
     worst = True
@@ -415,10 +417,10 @@ class World:
         if self.worst:
             ck.proton = lambda zz: proton_worst(zz, zz["ye"][1] < self.AMB * zz["ye"][2], zz["yd"][1] < self.AMB * zz["yd"][2])
         try:
-            o = self.at_order(self.order).eval(v, a)
+            o = self.at_order(self.order)[0].eval(v, a)
         finally:
             ck.proton = old
-        o["Dirac eV"], o["seesaw eV"], o["four eV"] = self.neu.eval(v, b, *o["light L, H_u"])
+        o["Dirac eV"], o["seesaw eV"], o["four eV"] = self.at_order(self.order)[1].eval(v, b, *o["light L, H_u"])
         return o
 
     def total(self, f0, pairs):
@@ -703,6 +705,43 @@ def explore(cert, out, thr, dest, seconds="1200", law="B1", evals="4000", skip="
         Path(dest).write_text(json.dumps(res, default=float) + "\n")
 
 
+def beyond(cert, out, src, dest, k="0"):
+    """W of degree 8, 9 and 10 restricted to the 34 fields at a stored point: does the zero continue with all of them nonzero? A zero of degree 7 continues to first order in the new terms only if d(W restricted) vanishes along the ten complex flat directions."""
+    z, names, _ = lv.start(cert, "")
+    f = np.load(Path(out) / "w_terms.npz", allow_pickle=True)
+    r = json.loads(Path(src).read_text())[int(k)]
+    v = np.array([complex(float(a), float(b)) for a, b in r["v (re, im)"]])
+    on = np.flatnonzero(v)
+    m, best = Moduli(z, names, True), None
+    x0 = np.log(v[m.free])
+    for b in (1, -1):
+        m.branch = b
+        p = m.point(x0)
+        if p is not None and (best is None or np.linalg.norm(p - v) < best[0]):
+            best = (np.linalg.norm(p - v), b)
+    m.branch, h = best[1], 1e-5
+    tan = np.array([(np.log(m.point(x0 + h * m.basis[:, a])[on] / v[on]) - np.log(m.point(x0 - h * m.basis[:, a])[on] / v[on])) / 2 / h for a in range(m.basis.shape[1])])
+    # the D-flat scaling mixes real and imaginary parts; monomials of W are neutral, so their logarithmic derivative is that of the complex moduli
+    at = {i: a for a, i in enumerate(on.tolist())}
+    res = {"point": [r["law"], r["draw"]], "orders": {}}
+    rng, acc, gg = np.random.default_rng(80), [], []
+    for d in (8, 9, 10):
+        rows = [t for t in f[f"p{d}"].tolist() if all(i in at for i in t)]
+        n = np.zeros((len(rows), len(on)))
+        for a, t in enumerate(rows):
+            for i in t:
+                n[a, at[i]] += 1
+        val = np.array([np.prod(v[t]) for t in rows])
+        g = n @ tan.T
+        acc += list(val * rng.uniform(0.5, 1.5, len(rows)) * np.exp(2j * np.pi * rng.uniform(size=len(rows))))
+        gg += list(g)
+        fmax = np.abs(np.array(acc) @ np.array(gg))
+        res["orders"][d] = {"terms of W with all fields on": [{"fields": [names[i] for i in t], "|monomial|": float(abs(x))} for t, x in zip(rows, val, strict=True)], "rank of the log gradients of these monomials along the ten flat directions, this order": int(np.linalg.matrix_rank(g, 1e-6)),
+                            "rank, orders 8 to this": int(np.linalg.matrix_rank(np.array(gg), 1e-6)), "terms, orders 8 to this": len(gg), "|dW / d ln modulus| largest, orders 8 to this, coefficients of size 0.5 to 1.5": float(fmax.max())}
+        say(d, {k_: x for k_, x in res["orders"][d].items() if k_[:5] != "terms" or k_[5] == ","})
+    Path(dest).write_text(json.dumps(res, indent=1) + "\n")
+
+
 def orders(cert, out, thr, src, dest, n="0"):
     """At stored points, the checks with the mass terms up to total degree 7 (the order of the zero), 8, 9 and 10, own draw (and n more per law)."""
     w = World(cert, out, thr)
@@ -717,9 +756,9 @@ def orders(cert, out, thr, src, dest, n="0"):
             for law, dr in dd:
                 o = w.numbers(v, law, dr)
                 _, it, info = w.judge(o)
-                rec["orders"][k].append({"law": law, "draw": dr, "items": bits(it), "miss": info["miss at the m_S used"], "log10 m_S": info["log10 m_S used"], "need": info["need"], "log10 mu": info["log10 mu"], "p6": info["p6"], "yu": o["yu"].tolist(), "yd": o["yd"].tolist(), "ye": o["ye"].tolist()})
+                rec["orders"][k].append({"law": law, "draw": dr, "items": bits(it), "miss": info["miss at the m_S used"], "log10 m_S": info["log10 m_S used"], "need": info["need"], "log10 mu": info["log10 mu"], "p6": info["p6"], "Dirac eV": info["Dirac eV"], "seesaw eV": info["seesaw eV"], "yu": o["yu"].tolist(), "yd": o["yd"].tolist(), "ye": o["ye"].tolist()})
             z = rec["orders"][k][0]
-            say(r["law"], r["draw"], "order", k, z["items"], "miss", round(z["miss"], 3), "need", round(z["need"], 2), "mu", round(z["log10 mu"], 1), "p6", round(z["p6"], 1), *[f"{a:.1e}" for a in z["yu"] + z["yd"] + z["ye"]])
+            say(r["law"], r["draw"], "order", k, z["items"], "miss", round(z["miss"], 3), "need", round(z["need"], 2), "mu", round(z["log10 mu"], 1), "p6", round(z["p6"], 1), *[f"{a:.1e}" for a in [z["Dirac eV"], *z["seesaw eV"]]], "yuk", *[f"{a:.1e}" for a in z["yu"] + z["yd"] + z["ye"]])
         w.order = 7
         res.append(rec)
         Path(dest).write_text(json.dumps(res, default=float) + "\n")
@@ -901,4 +940,4 @@ def flat(cert, quote, dest):
 
 
 if __name__ == "__main__":
-    {"flat": flat, "relations": relations, "search": search, "explore": explore, "certify": certify, "draws": draws, "fermions": fermions, "sensitivity": sensitivity, "orders": orders}[sys.argv[1]](*sys.argv[2:])
+    {"flat": flat, "relations": relations, "search": search, "explore": explore, "certify": certify, "draws": draws, "fermions": fermions, "sensitivity": sensitivity, "orders": orders, "beyond": beyond}[sys.argv[1]](*sys.argv[2:])

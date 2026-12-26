@@ -374,7 +374,7 @@ class Fast:
                     continue
             sel2.append(a)
             ent2.append(idx)
-            pos2.append(list(row) + [N] * (5 - len(row)))
+            pos2.append(list(row) + [N] * (wide - len(row)))
             fix2.append(ex)
             nm2.append(n)
         self.sel2, self.ent2, self.pos2, self.fix2, self.nm2 = np.array(sel2), ent2, np.array(pos2, int), np.array(fix2), nm2

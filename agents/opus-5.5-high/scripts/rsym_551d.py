@@ -114,7 +114,7 @@ class Labels:
 
 def control(path, out):
     lb = Labels(path)
-    d, x = lb.d, lb.x
+    x = lb.x
     res = {"W monomials by degree 3..10": np.bincount(x.sum(1))[3:].tolist()}
     fails = 0
     for row in x.tolist():
@@ -505,6 +505,203 @@ def every(path, out, seconds=3600):
 
 
 
+class Physical:
+    """The monotone physical filter of a support: eff(S) = the fields of S that can be non-zero at a D-flat point inside S (one linear program), and whether the
+    charges of eff(S) span every U(1) direction under which a state with Standard Model charge is charged (then no such U(1) is left unbroken).
+    Both grow with S, so a node of the search whose largest possible set fails can be dropped."""
+
+    def __init__(self, lb, dt):
+        self.lb, self.dt = lb, dt
+        c = dt.c
+        allq = np.asarray(c.q) @ dt.T
+        idx = [c.top[k] for t, ks in c.by.items() if t != "1" for k in ks]
+        self.types = [t for t in c.by if t != "1"]
+        s, vt = np.linalg.svd(allq[idx])[1:]
+        self.P = vt[: int((s > 1e-9 * s[0]).sum())]                      # directions (in the basis of Q) that charge a state with Standard Model charge
+        self.A, self.b = dt.K.astype(float), -dt.tau.astype(float)
+
+    def eff(self, on):
+        """Mask of the fields that are non-zero at some D-flat point inside the support, or None if there is no D-flat point.
+        LP: K s = -tau lam, s >= 0, lam >= 1, t <= s, t <= 1, maximise sum t (solutions add up, so every field that can be positive reaches t = 1)."""
+        from scipy.optimize import linprog
+
+        ids = np.flatnonzero(on)
+        n = len(ids)
+        if not n:
+            return None
+        A_eq = np.c_[self.A[:, ids], -self.b, np.zeros((len(self.A), n))]
+        A_ub = np.c_[-np.eye(n), np.zeros(n), np.eye(n)]
+        r = linprog(np.r_[np.zeros(n + 1), -np.ones(n)], A_ub=A_ub, b_ub=np.zeros(n), A_eq=A_eq, b_eq=np.zeros(len(self.A)), bounds=[(0, None)] * n + [(1, None)] + [(0, 1)] * n, method="highs")
+        if r.status != 0:
+            return None
+        out = np.zeros(len(on), bool)
+        out[ids[r.x[n + 1:] > 0.5]] = True
+        return out
+
+    def covers(self, eff):
+        """Number of directions of P that the charges of eff do not span (0 = no unbroken U(1) acts on a state with Standard Model charge)."""
+        if eff is None or not eff.any():
+            return len(self.P)
+        Qs = self.dt.Q[eff]
+        s, vt = np.linalg.svd(Qs)[1:]
+        row = vt[: int((s > 1e-9 * s[0]).sum())]
+        res = self.P - (self.P @ row.T) @ row
+        return int((np.linalg.svd(res)[1] > 1e-8).sum())
+
+    def ok(self, on):
+        return self.covers(self.eff(on)) == 0
+
+
+def search(n, strong, fast, upper=None, seconds=3600, log=None, every_found=None, maximal=True):
+    """Every maximal set S of {0..n-1} with the hereditary property `strong` (and `fast` a cheap necessary test of it), restricted to the sets that pass the
+    monotone test `upper` (if a set fails it, all its subsets fail). Maximal means: no field can be added keeping `strong`. Backtracking, fields in order;
+    a node is dropped when (1) its set is not strong, (2) `upper` fails on everything still possible, (3) an excluded field could be added to everything still
+    possible (only if `maximal`; without it every set with the properties is listed, maximal or not, and an empty list is still a proof
+    that there is none). Returns (masks, complete, nodes)."""
+    t0, nodes, found, done = time.time(), [0], [], [True]
+
+    def go(pos, on, excl):
+        nodes[0] += 1
+        if time.time() - t0 > seconds:
+            done[0] = False
+            return
+        big = on.copy()
+        big[pos:] = True
+        if upper is not None and pos < n and not upper(big):
+            return
+        if maximal:
+            for j in excl:
+                t = big.copy()
+                t[j] = True
+                if fast(t) and strong(t):
+                    return
+        if log and nodes[0] % 2000 == 0:
+            print(f"    nodes {nodes[0]}, depth {pos}, on {int(on.sum())}, found {len(found)}, {time.time() - t0:.0f} s", file=log, flush=True)
+        if pos == n:
+            if upper is None or upper(on):
+                found.append(on.copy())
+                if every_found:
+                    every_found(found)
+                if log:
+                    print(f"    found {len(found)}: {int(on.sum())} fields, nodes {nodes[0]}, {time.time() - t0:.0f} s", file=log, flush=True)
+            return
+        t = on.copy()
+        t[pos] = True
+        if fast(t) and strong(t):
+            go(pos + 1, t, excl)
+        go(pos + 1, on, [*excl, pos])
+
+    go(0, np.zeros(n, bool), [])
+    return found, done[0], nodes[0]
+
+
+def physical(path, out, seconds=3600, mode="lattice", maximal="any"):
+    """Complete list of the maximal strong supports that hold a D-flat point with no unbroken U(1) acting on a state with Standard Model charge.
+    mode lattice: strong by the lattice (all orders). mode table: only the table (F = 0 checked by enumeration to degree 10, all 3854 monomials of the rules
+    G, S, H, P, N, I, no zero rule used), then each result is tested with the integer programs."""
+    lb = Labels(path)
+    dt = Dterms(lb)
+    ph = Physical(lb, dt)
+    x = lb.x.astype(np.int64)
+    deg = x.sum(1)
+    fast = lambda on: bool(((deg - x[:, on].sum(1)) >= 2).all())  # noqa: E731
+    strong = lb.strong if mode == "lattice" else (lambda on: True)
+    print(f"mode {mode}; directions that charge a state with Standard Model charge: {len(ph.P)} of {dt.Q.shape[1]}; all 62 fields pass the filter: {ph.ok(np.ones(lb.n, bool))}", flush=True)
+    res = {"mode": mode, "directions of the 14 U(1)s that charge a state with Standard Model charge": len(ph.P)}
+
+    def save(found):
+        res["rows"] = [[lb.keys[i] for i in np.flatnonzero(on)] for on in found]
+        json.dump(res, open(out, "w"), indent=1)
+
+    found, complete, nodes = search(lb.n, strong, fast, ph.ok, float(seconds), sys.stdout, save, maximal=maximal == "maximal")
+    res.update({"maximal supports found": len(found), "complete": complete, "nodes": nodes})
+    save(found)
+    print({k: v for k, v in res.items() if k != "rows"}, flush=True)
+
+
+
+def exists(n, strong, ph, seconds=3600, log=None, first=False, start=None):
+    """Complete search for sets S with the hereditary property `strong` that pass the monotone physical test, with propagation at every node:
+    with `big` = S + undecided, E = eff(big): fields outside E can never be non-zero below this node, so they are dropped (also from S: a subset of a strong
+    set is strong and the test only looks at eff); an undecided field without which the test fails on `big` must be in S; an undecided field that cannot be
+    added to S is excluded. A node ends when nothing is undecided: then S is strong and passes. Lists every such end (not only maximal sets; an empty list
+    is a proof that none exists, if the search is complete). Returns (masks, complete, nodes)."""
+    t0, nodes, found, done = time.time(), [0], [], [True]
+
+    def go(S, R):
+        nodes[0] += 1
+        if time.time() - t0 > seconds or (first and found):
+            done[0] = done[0] and bool(first and found)
+            return
+        if log and nodes[0] % 500 == 0:
+            print(f"    nodes {nodes[0]}, on {int(S.sum())}, undecided {int(R.sum())}, found {len(found)}, {time.time() - t0:.0f} s", file=log, flush=True)
+        while True:
+            big = S | R
+            E = ph.eff(big)
+            if E is None or ph.covers(E):
+                return
+            S, R = S & E, R & E
+            changed = False
+            for i in np.flatnonzero(R):                                  # fields that cannot be added
+                t = S.copy()
+                t[i] = True
+                if not strong(t):
+                    R[i] = False
+                    changed = True
+            if changed:
+                continue
+            for i in np.flatnonzero(R):                                  # fields that must be in
+                t = S | R
+                t[i] = False
+                if not ph.ok(t):
+                    S[i], R[i] = True, False
+                    if not strong(S):
+                        return
+                    changed = True
+                    break
+            if not changed:
+                break
+        if not R.any():
+            if strong(S) and ph.ok(S):
+                found.append(S.copy())
+                if log:
+                    print(f"    found {len(found)}: {int(S.sum())} fields, nodes {nodes[0]}, {time.time() - t0:.0f} s", file=log, flush=True)
+            return
+        i = int(np.flatnonzero(R)[0])
+        S1, R1 = S.copy(), R.copy()
+        S1[i], R1[i] = True, False
+        go(S1, R1)
+        R2 = R.copy()
+        R2[i] = False
+        go(S.copy(), R2)
+
+    go(np.zeros(n, bool), np.ones(n, bool) if start is None else start.copy())
+    return found, done[0], nodes[0]
+
+
+def physical2(path, out, seconds=3600, mode="lattice"):
+    """`exists` with strong = lattice (all orders), or mode table = only the table rows (F = 0 by enumeration to degree 10)."""
+    lb = Labels(path)
+    dt = Dterms(lb)
+    ph = Physical(lb, dt)
+    x = lb.x.astype(np.int64)
+    deg = x.sum(1)
+    fast = lambda on: bool(((deg - x[:, on].sum(1)) >= 2).all())  # noqa: E731
+    strong = (lambda on: fast(on) and lb.strong(on)) if mode == "lattice" else fast
+    E0 = ph.eff(np.ones(lb.n, bool))
+    print(f"mode {mode}; directions that charge a state with Standard Model charge: {len(ph.P)} of {dt.Q.shape[1]}; fields that can be non-zero at some D-flat point: {int(E0.sum())} of {lb.n}", flush=True)
+    found, complete, nodes = exists(lb.n, strong, ph, float(seconds), sys.stdout)
+    rows = []
+    for on in found:
+        e = ph.eff(on)
+        rows.append({"fields on": int(on.sum()), "on": [lb.keys[i] for i in np.flatnonzero(on)], "strong (lattice)": lb.strong(on), "non-zero at a D-flat point": int(e.sum())})
+    res = {"mode": mode, "directions of the 14 U(1)s that charge a state with Standard Model charge": len(ph.P), "fields that can never be non-zero at a D-flat point (of the 62)": [lb.keys[i] for i in np.flatnonzero(~E0)],
+           "supports found (strong, with a D-flat point, no unbroken U(1) acting on a state with Standard Model charge)": len(found), "complete": complete, "nodes": nodes, "rows": rows}
+    json.dump(res, open(out, "w"), indent=1)
+    print({k: v for k, v in res.items() if k != "rows"}, flush=True)
+
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
-    {"control": control, "two": two, "all": every}[a[0]](*a[1:])
+    {"control": control, "two": two, "all": every, "physical": physical, "physical2": physical2}[a[0]](*a[1:])

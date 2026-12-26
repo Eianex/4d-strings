@@ -10,6 +10,7 @@ import json
 import sys
 import time
 
+import goldstone as gs
 import mpmath as mp
 import numpy as np
 from e62f_set_full import Full
@@ -186,7 +187,8 @@ def report(p, y, m):
     g = np.array([y[i] for i in p.part], object)
     n = mp.fsum(abs(a) ** 2 for a in g)
     lep = m["lep"] @ np.array(hd, object)
-    lep = lep - np.outer(g, np.array([mp.conj(a) for a in g], object) @ lep) / n
+    gc = np.array([mp.conj(a) for a in g], object)
+    lep = lep - (np.outer(g, gc @ lep) if gs.old() else np.outer(gc, g @ lep)) / n        # goldstone.py
     r["leptons with the extra e"] = sv(np.vstack([lep, m["e0"]]))
     return r
 

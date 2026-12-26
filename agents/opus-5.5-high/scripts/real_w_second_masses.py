@@ -21,6 +21,7 @@ from math import log, pi
 from pathlib import Path
 
 import b565_second_terms as bt
+import goldstone as gs
 import mpmath as mp
 import numpy as np
 import real_w_second as rw
@@ -592,7 +593,7 @@ def masses(out, export, draws=12):
                 red = pn.T @ np.array(mn.tolist(), dtype=complex).reshape(mn.shape) @ pn
                 qn, svf, bnh = np.linalg.svd(red)
                 zero = svf < 1e-13 * svf[0]
-            yn = np.einsum("ac,ai->ic", t2["yn"][:, 0, :], ll) @ pn.conj()                # legs of L H_u N: the L of the family parity (same order as the light combinations), the one H_u
+            yn = np.einsum("ac,ai->ic", t2["yn"][:, 0, :], ll) @ (pn.conj() if gs.old() else pn)                # legs of L H_u N: the L of the family parity (same order as the light combinations), the one H_u
             kn = yn @ bnh.conj().T
             ksv = np.linalg.svd(kn[:, zero], compute_uv=False) if zero.any() else np.zeros(1)
             see = kn[:, ~zero] @ np.diag(1 / svf[~zero]) @ (yn @ qn.conj())[:, ~zero].T if (~zero).any() else np.zeros((3, 3))

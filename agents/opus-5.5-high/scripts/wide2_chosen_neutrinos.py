@@ -6,7 +6,7 @@ the conjugate phase (their mass partners), and the odd singlets N. Entries: H x 
 with the light H_u of the Higgs block), N x N (up to DEG - 2 vevs). Coefficients: the exact numbers of the draw (e62f_set_point.Many.coef). The terms of every entry are
 found once; the coefficients of the matter terms are drawn DRAWS times, W itself fixed.
 Massless: singular value below 1e-30 of the largest, counted with 50 digits. No double precision threshold is used anywhere.
-Not included: H x L(H_d phase) x N with the vev of H_d; terms above those orders; the diagonal factor 2 of N N.
+Not included: H x L(H_d phase) x N with the vev of H_d; terms above those orders. The diagonal of N N has the factor 2 of the second derivative since goldstone-review (GOLDSTONE=old leaves it out).
 Run, in agents/opus-5.5-high:  python scripts/FILE LABELS TERMS CHAR RESULTS.jsonl LINE,INDEX DRAWS OUT.jsonl
 """
 
@@ -14,6 +14,7 @@ import json
 import sys
 import time
 
+import goldstone as gs
 import mpmath as mp
 import numpy as np
 from e62f_set_rules import guard, memory
@@ -109,7 +110,7 @@ def main(labels, terms, char, src, where, draws, out):
                 mm[b, nl + nh + q] = mm[nl + nh + q, b] = t
         for a, i in enumerate(ns):
             for b in range(a, nn):
-                mm[nl + nh + a, nl + nh + b] = mm[nl + nh + b, nl + nh + a] = val((i, ns[b]))
+                mm[nl + nh + a, nl + nh + b] = mm[nl + nh + b, nl + nh + a] = val((i, ns[b])) * (2 if a == b and not gs.old() else 1)  # second derivative of N_a N_a
         mn = mm[nl + nh :, nl + nh :]
         sn = sorted(mp.svd_c(mn, compute_uv=False), reverse=True)
         uu, sa, _ = mp.svd_c(mm)

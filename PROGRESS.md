@@ -4,6 +4,76 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 26 de diciembre de 2026 · Frente B: una corrección (el mejor punto era de unas ecuaciones sorteadas), y lo que el modelo dice sin sortear nada
+
+**La idea.** Ayer dimos como mejor resultado un punto del modelo 551D40AD725A: 5 números elegidos a mano, 11 de 13 cosas medidas, comprobado por dos programas. Hoy hay que corregirlo. Los dos programas comprobaban bien el punto, pero sobre **las mismas ecuaciones**, y en esas ecuaciones una parte de los números estaba sorteada. Al calcular de verdad diez de esos números, el punto deja de ser un equilibrio. **El «5 contra 11 de 13» queda en suspenso hasta rehacerlo con los números verdaderos; ese cálculo está en marcha.** El resto de la entrada es lo que sí se ha aprendido: qué dice el modelo sin sortear nada, un segundo modelo con su equilibrio confirmado por dos programas, y una tabla de clasificación que ahora dice con qué ecuaciones se hizo cada fila. **Sigue sin haber ningún punto que lo pase todo.**
+
+**1. La corrección: el punto de grado 7 de 551D40AD725A era un equilibrio de las ecuaciones sorteadas (R7673).** *Calculado con código, por un solo programa y un solo método.*
+
+Las ecuaciones del modelo son una suma de productos de campos, cada uno con un número delante. Los números de los productos de tres y cuatro campos los calculamos hace días. Los de cinco campos o más se sorteaban. El modelo tiene diez productos de cinco campos; hoy se han calculado los diez. Nueve valen entre 1,4 y 5,6. El décimo sale **0,0006 ± 0,0012**: cero dentro del error (el número gemelo que sirve de control sale 2,806 ± 0,001, así que el método distingue bien un cero de un no cero).
+
+Ese cero lo cambia todo en una de las condiciones de equilibrio. Con el número sorteado, la condición tenía dos términos que se compensaban. Con el número verdadero queda uno solo, y un único término solo puede valer cero si uno de sus dos campos se apaga. El punto de ayer tenía los dos encendidos: **no es un equilibrio de las ecuaciones verdaderas**.
+
+Qué queda en pie y qué no:
+
+- lo que dijimos ayer del punto sigue siendo cierto **de las ecuaciones sorteadas**; por eso ningún resultado se borra, pero 22 llevan desde hoy una nota con fecha;
+- el número «5 elegidos contra 11 de 13» **no se puede citar** como resultado del modelo hasta rehacerlo;
+- la corrección descansa en un solo cálculo, sin repetir por otro programa. Que el décimo número sea cero exacto, y por qué, no lo sabemos.
+
+La lección es de método: dos programas que coinciden prueban que el cálculo está bien hecho, no que las ecuaciones de partida sean las correctas.
+
+**2. Lo que da la estructura de 551D40AD725A sin sortear nada (R7670 a R7678, R7767, R7790 a R7798).** *Parte demostrada con aritmética exacta por el programa, parte calculada con código; se dice en cada punto.*
+
+- **76 ceros exactos.** Una regla sencilla (sumar ciertos números enteros de cada campo) dice que 76 de los 1045 productos de cinco a nueve campos tienen delante un cero exacto. Comprobada contra los 651 productos de cuatro campos que conocemos: ningún cero falso. *Aritmética exacta.*
+- **Ninguna prueba de que el modelo no pueda funcionar.** Las doce condiciones que paraban el punto a «grado 8» no obligan, por sí solas, a perder la masa de ningún quark sobrante. Pesa una de ellas: obliga a apagar uno de ocho campos, y cuatro de esos ocho son los únicos que dan masa a dos partículas sobrantes (un octete con color y un triplete débil). *Calculado.*
+- **Dos repartos de campos protegidos por una simetría exacta admiten masa para todas las partículas sobrantes**, de 138 examinados. Sus ecuaciones no están resueltas: es una puerta abierta, no un resultado. *Calculado; la lista no es completa.*
+- **Las jerarquías de masas eran estructura.** Poniendo delante de cada producto un número de tamaño exactamente 1 salen las mismas masas escalonadas que salían con los sorteos (top 0,891, charm unas 1500 veces menor, up unos seis millones de veces menor). Los escalones los ponen el número de campos de cada producto y ocho campos muy pequeños, que son elegidos. *Calculado: reproducido dados esos valores, no predicho.*
+- **Octete y triplete comparten sus masas.** Los dos reciben masa de exactamente la misma lista de productos (106). En el punto de ayer solo uno estaba encendido, así que las dos masas salían casi iguales. Pero unir las tres fuerzas pedía que una fuera entre 3000 y más de 5 millones de veces mayor que la otra. **Por eso había que elegir las dos masas a mano: esa rama no puede darlas.** *La igualdad de las listas es exacta; los números del ajuste son del punto sorteado y llevan esa etiqueta.*
+- No es un callejón del modelo: si las palancas son otras partículas sobrantes (pares de quarks y leptones), las fuerzas pueden unirse. *Calculado solo con reglas de selección; ordena caminos, no aparta nada.*
+
+**3. B565D9970A05: un equilibrio certificado por dos programas, y poco reproducido (R7660 a R7669, R7709, R7756 a R7765).** *Calculado con código; el equilibrio y once de doce pruebas, por dos programas.*
+
+Era la tarea pendiente de ayer: rehacer este modelo con la regla corregida y las tablas completas. Hecho.
+
+- Las tablas de los dos programas coinciden término a término: 33 612 productos de la energía y 177 736 de masas, cero diferencias.
+- **El equilibrio de «grado 10» es un equilibrio de verdad para los dos programas**, con energía por debajo de 10⁻⁵⁸, en cinco sorteos y con las dos maneras de sortear (primer programa) y en tres juegos de ecuaciones construidos aparte (segundo).
+- **La cuenta: 40 números elegidos contra 3 de 12 cosas reproducidas en todos los sorteos** (4 con la forma de contar del segundo programa; entre 4 y 7 según el sorteo). Las tres seguras: el top se acopla con 0,79 al Higgs ligero, y dos grupos de partículas sobrantes pesan. Fallan siempre las tres fuerzas (por 3, con límite 0,5), el protón por la vía lenta, la masa del quark up, el cociente bottom/top y el neutrino.
+- **Neutrino: los dos programas coinciden en la clase y no en el valor.** Los dos ven neutrinos de Majorana (cada uno es su propia antipartícula) muy ligeros, pero uno da de 0,000005 a 0,012 eV y el otro de 0,012 a 0,089 eV. No es un número fiable todavía. Lo que ayer llamamos «un neutrino de 100 a 300 eV» era un error de redondeo.
+- **Lección, que pasa a ser regla:** toda cuenta de partículas «sin masa» se hace con 50 cifras. Con las 16 de costumbre, una masa diminuta se confunde con cero. Así, la «pareja sin masa» de ayer era una segunda pareja de Higgs de un millón de GeV.
+- Pasear por el valle baja el desajuste global pero **no sube la cuenta**: empata en 4 de 12.
+
+**4. El barrido ancho de la otra máquina (R7726 a R7738).** *Calculado con código, un solo programa. Todo con ecuaciones sorteadas enteras: ningún número verdadero.*
+
+La otra sesión ha buscado equilibrios en cinco modelos más, sin fijar de antemano qué campos se encienden. Todos los tienen. Los mejores: **0EF54B38C4FD reproduce 10 de 13 con 12 números elegidos, en 4 sorteos de 4**; 0D0A9B9832EE, 7 u 8 con 7 elegidos. Avisos: el primero no sigue siendo equilibrio al añadir los términos de nueve campos, le falla el protón y dos quarks up quedan sin masa; y la mayoría de los equilibrios encontrados tienen **más fuerzas de las observadas**, lo que el experimento excluye en esos puntos. Tras lo del punto 1, ninguna de estas filas se usa hasta rehacerla con los números verdaderos; ese repaso está en marcha.
+
+**5. Tres resultados más, tal como quedan.**
+
+- **C14C91A0588D (R7630 a R7639).** *Un programa.* Su entrada «8 de 13» baja a **7 de 13 con 3 números elegidos**: las masas anteriores usaban términos más largos de lo que las ecuaciones justificaban. Bien leídas, siempre quedan al menos cuatro parejas sobrantes sin masa (en 859 equilibrios; no hay prueba de que tenga que ser así). En 17 de sus 18 puntos antiguos sobrevive una fuerza nueva que sentirían quarks y leptones: esos puntos quedan excluidos por experimento.
+- **La subida de 551D40AD725A (R7650 a R7659).** *Un programa, ecuaciones sorteadas.* Hay equilibrios hasta grado 10, pero ninguno conserva la masa de todas las partículas sobrantes; el mejor da 5 elegidos contra **6 de 13**.
+- **Correcciones de cuerda a las fuerzas (R7746 a R7753, R7793).** *Fórmula e integral directa coinciden con nueve cifras.* Calculadas para cuatro modelos. Son casi iguales para las tres fuerzas, así que apenas cambian nada: ni arreglan las fuerzas de B565D9970A05 ni estropean las de 551D40AD725A. Son las del modelo sin campos encendidos, no las del equilibrio.
+
+**6. Clasificación: números elegidos contra cosas reproducidas.** El dueño fijó la regla el 25 de diciembre: nada se descarta por tener números elegidos; solo apartan el experimento y la consistencia matemática.
+
+| modelo y punto | elegidos | reproducidos | ecuaciones usadas | programas |
+|---|---|---|---|---|
+| 551D40AD725A, grado 7 | 5 | 11 de 13 en un tercio o un quinto de los sorteos | verdaderas hasta cuatro campos, **sorteadas desde cinco** | dos · **en suspenso** |
+| 0EF54B38C4FD, grado 8 | 12 | 10 de 13 | **sorteadas enteras** | uno |
+| 34D17760649D, grado 8 | 17 | 8 de 13 (neutrinos sin calcular) | sorteadas enteras | uno |
+| 0D0A9B9832EE, grado 8 | 7 | 7 u 8 de 13 (neutrinos sin calcular) | sorteadas enteras | uno |
+| C14C91A0588D, grado 10 | 3 | 7 de 13 | verdaderas hasta cuatro campos, con ceros exactos; resto sorteado | uno |
+| E62FC0CF2572, grado 8 | 9 | 6 a 8 de 13 | sorteadas enteras | uno |
+| F73D172E8E3C, grado 8 | 8 | 6 o 7 de 13 | sorteadas enteras | uno |
+| 551D40AD725A, grado 10 | 5 | 6 de 13 | verdaderas hasta cuatro campos, sorteadas desde cinco | uno |
+| B565D9970A05, grado 10 | 40 | 3 de 12 seguros (4 a 7 según el sorteo) | verdaderas hasta cuatro campos y 136 valores de cinco y seis; resto sorteado | dos |
+
+Ninguna fila lo pasa todo y ningún modelo se aparta. El mejor certificado (B565D9970A05) es el que menos reproduce; los que más reproducen son los menos comprobados.
+
+**Qué significa para la meta.** Hemos perdido el mejor número, y era nuestro mejor número por una razón que ahora entendemos: las ecuaciones sorteadas son más permisivas que las verdaderas. A cambio tenemos por primera vez una lista de lo que el modelo fija sin ningún sorteo, y sabemos qué hay que calcular para dejar de sortear.
+
+**Lo siguiente.** Rehacer el punto de 551D40AD725A con los diez números verdaderos y los 76 ceros (en marcha). Repetir el barrido ancho con números verdaderos (en marcha, en la otra máquina). Calcular si el octete y el triplete tienen exactamente el mismo número delante. Dejar el neutrino de B565D9970A05 en un valor en el que coincidan los dos programas.
+
+*Registro: 90 resultados nuevos (R7630 a R7639, R7650 a R7678, R7709, R7726 a R7738, R7746 a R7753, R7756 a R7775, R7790 a R7798). Detalle técnico: secciones 199 a 206 de `notes/e6-transposition-331.md`.*
+
 ## 25 de diciembre de 2026 (quinta entrada) · Frente B: un punto comprobado entero por dos programas, y un defecto nuestro que obliga a repetir cálculos
 
 **La idea.** Hoy hay una buena noticia y una mala, y las dos salen de lo mismo: de haber puesto un segundo programa, escrito aparte, a repetir lo que decía el primero. La buena: por primera vez tenemos un punto de equilibrio (en el modelo 551D40AD725A) en el que **cada una de las 13 comprobaciones la han hecho dos programas distintos, y caen del mismo lado**. La mala: el segundo programa ha encontrado **un defecto en una regla del primero**, que llevaba días quitando términos que sí existen. Corregida, el mejor punto del otro modelo (B565D9970A05) pierde casi todo lo que lo hacía bueno. **Sigue sin haber ningún punto que lo pase todo.**

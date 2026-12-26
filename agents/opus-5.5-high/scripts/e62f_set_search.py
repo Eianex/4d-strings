@@ -38,7 +38,7 @@ class Problem:
         u = u[:, s > 1e-8 * s[0]]
         assert np.abs(u @ (u.T @ c.dt) - c.dt).max() < 1e-7
         self.a, self.b = (c.dq @ u).T, u.T @ c.dt
-        self.same = [np.uint64(sum(1 << j for j in range(self.n) if c.mult[j] == c.mult[i] and j != i)) for i in range(self.n)]
+        self.same = [np.uint64(sum(1 << j for j in range(self.n) if c.mult[j] == c.mult[i] and j != i) % 2**64) for i in range(self.n)]  # above 64 fields the masks are not valid: only the solvers of wide2_chosen.py, which do not use them, may be run
         self.links()
 
     def pos(self, name):

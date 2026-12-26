@@ -1,0 +1,1524 @@
+{
+ "A2^3 class (Z6-I x Z3)": {
+  "lists": {
+   "a2cubed_definitions": {
+    "models": 78,
+    "T = 0": 0
+   },
+   "a2cubed_wide": {
+    "models": 400,
+    "T = 0": 5
+   },
+   "wide2": {
+    "models": 70,
+    "T = 0": 0
+   },
+   "wide2_b": {
+    "models": 39,
+    "T = 0": 0
+   },
+   "wide2_c": {
+    "models": 181,
+    "T = 0": 0
+   }
+  },
+  "T = 0": [
+   {
+    "key": "EE876EACA315",
+    "det I": 48,
+    "rank I": 18,
+    "group": [
+     [
+      1,
+      2,
+      2.0
+     ],
+     [
+      1,
+      2,
+      2.0
+     ],
+     [
+      1,
+      2,
+      2.0
+     ],
+     [
+      2,
+      6,
+      1.0
+     ],
+     [
+      2,
+      6,
+      1.0
+     ],
+     [
+      2,
+      6,
+      2.0
+     ],
+     [
+      2,
+      6,
+      2.0
+     ],
+     [
+      2,
+      6,
+      2.0
+     ],
+     [
+      2,
+      6,
+      2.0
+     ]
+    ]
+   },
+   {
+    "key": "AFC8B5BBFA11",
+    "det I": 48,
+    "rank I": 18,
+    "group": [
+     [
+      1,
+      2,
+      2.0
+     ],
+     [
+      2,
+      6,
+      1.0
+     ],
+     [
+      2,
+      6,
+      1.0
+     ],
+     [
+      2,
+      6,
+      2.0
+     ],
+     [
+      2,
+      6,
+      2.0
+     ],
+     [
+      2,
+      6,
+      2.0
+     ],
+     [
+      2,
+      6,
+      2.0
+     ],
+     [
+      2,
+      6,
+      2.0
+     ],
+     [
+      2,
+      6,
+      2.0
+     ]
+    ]
+   },
+   {
+    "key": "04A4BC50408C",
+    "det I": 3072,
+    "rank I": 12,
+    "group": [
+     [
+      1,
+      2,
+      2.0
+     ],
+     [
+      2,
+      6,
+      1.0
+     ],
+     [
+      2,
+      6,
+      1.0
+     ]
+    ]
+   },
+   {
+    "key": "0BD94F2B2C3F",
+    "det I": 48,
+    "rank I": 18,
+    "group": [
+     [
+      1,
+      2,
+      2.0
+     ],
+     [
+      2,
+      6,
+      1.0
+     ],
+     [
+      2,
+      6,
+      1.0
+     ],
+     [
+      2,
+      6,
+      2.0
+     ],
+     [
+      2,
+      6,
+      2.0
+     ],
+     [
+      2,
+      6,
+      2.0
+     ],
+     [
+      2,
+      6,
+      2.0
+     ],
+     [
+      2,
+      6,
+      2.0
+     ],
+     [
+      2,
+      6,
+      2.0
+     ]
+    ]
+   },
+   {
+    "key": "8B43F05E4615",
+    "det I": 48,
+    "rank I": 18,
+    "group": [
+     [
+      1,
+      2,
+      2.0
+     ],
+     [
+      1,
+      2,
+      2.0
+     ],
+     [
+      1,
+      2,
+      2.0
+     ],
+     [
+      2,
+      6,
+      1.0
+     ],
+     [
+      2,
+      6,
+      1.0
+     ],
+     [
+      2,
+      6,
+      2.0
+     ],
+     [
+      2,
+      6,
+      2.0
+     ],
+     [
+      2,
+      6,
+      2.0
+     ],
+     [
+      2,
+      6,
+      2.0
+     ]
+    ]
+   }
+  ]
+ },
+ "det 192": {
+  "entries": 284,
+  "entries with T = 0": 6,
+  "models with T = 0": [
+   "25:392",
+   "25:394",
+   "33:1054"
+  ]
+ },
+ "Z2 x Z6-II |T|": {
+  "z6ii_check_definitions 3": 34.64102,
+  "z6ii_check_definitions 5": 26.83282,
+  "z6ii_check_definitions 6": 26.83282,
+  "z6ii_check_definitions 7": 26.83282,
+  "z6ii_check_definitions 8": 26.83282,
+  "z6ii_check_definitions 9": 26.83282,
+  "z6ii_check_definitions 11": 26.83282,
+  "z6ii_check_definitions 12": 26.83282,
+  "z6ii_check_definitions 16": 15.49193,
+  "z6ii_rest_definitions 3": 34.64102,
+  "z6ii_rest_definitions 5": 26.83282,
+  "z6ii_rest_definitions 6": 26.83282,
+  "z6ii_rest_definitions 7": 26.83282,
+  "z6ii_rest_definitions 8": 26.83282,
+  "z6ii_rest_definitions 9": 26.83282,
+  "z6ii_rest_definitions 11": 26.83282,
+  "z6ii_rest_definitions 12": 26.83282,
+  "z6ii_rest_definitions 16": 15.49193
+ },
+ "Z3 x Z6-I |T| (3 torsions x 3 lifts)": {
+  "A6": [
+   25.923,
+   26.8328,
+   30.1993,
+   28.5657,
+   36.0,
+   24.98,
+   22.9783,
+   31.749,
+   43.8178
+  ],
+  "A7": [
+   41.5692,
+   24.98,
+   48.0,
+   24.98,
+   41.5692,
+   33.9411,
+   33.2265,
+   46.4758,
+   37.3095
+  ],
+  "A20": [
+   50.9117,
+   36.0,
+   36.0,
+   15.4919,
+   53.2165,
+   53.2165,
+   53.2165,
+   15.4919,
+   53.2165
+  ],
+  "A31": [
+   37.3095,
+   45.4313,
+   37.3095,
+   27.7128,
+   12.0,
+   46.9894,
+   33.9411,
+   34.641,
+   13.8564
+  ],
+  "A35": [
+   16.9706,
+   37.9473,
+   26.8328,
+   35.327,
+   40.9878,
+   30.9839,
+   18.3303,
+   32.4962,
+   42.1426
+  ],
+  "B10": [
+   36.0,
+   36.0,
+   33.9411,
+   33.9411,
+   36.0,
+   36.0,
+   36.0,
+   33.9411,
+   36.0
+  ],
+  "B26": [
+   69.9714,
+   48.0,
+   43.2666,
+   24.0,
+   24.0,
+   24.0,
+   24.0,
+   24.0,
+   24.0
+  ],
+  "B41": [
+   33.9411,
+   33.9411,
+   33.9411,
+   12.0,
+   12.0,
+   12.0,
+   12.0,
+   12.0,
+   12.0
+  ],
+  "A8": [
+   30.9839,
+   39.7995,
+   34.641,
+   46.4758,
+   27.7128,
+   40.9878,
+   30.9839,
+   33.9411,
+   27.7128
+  ],
+  "A23": [
+   33.9411,
+   31.749,
+   26.8328,
+   22.9783,
+   20.7846,
+   27.7128,
+   22.9782,
+   27.7128,
+   20.7846
+  ],
+  "A29": [
+   27.7128,
+   33.9411,
+   30.9839,
+   40.9878,
+   27.7128,
+   46.4758,
+   34.641,
+   39.7995,
+   30.9839
+  ],
+  "A37": [
+   27.7128,
+   30.9839,
+   43.2666,
+   30.9839,
+   40.9878,
+   40.9878,
+   37.9473,
+   45.9565,
+   38.5746
+  ],
+  "A38": [
+   48.0,
+   41.5692,
+   24.98,
+   46.4758,
+   37.3095,
+   33.2265,
+   24.98,
+   41.5692,
+   33.9411
+  ],
+  "A40": [
+   36.0,
+   36.0,
+   50.9117,
+   53.2165,
+   53.2165,
+   15.4919,
+   53.2165,
+   53.2165,
+   15.4919
+  ],
+  "A43": [
+   26.8328,
+   16.9706,
+   37.9473,
+   35.327,
+   40.9878,
+   30.9839,
+   32.4962,
+   42.1426,
+   18.3303
+  ],
+  "A45": [
+   27.7128,
+   33.9411,
+   30.9839,
+   39.7995,
+   30.9839,
+   34.641,
+   27.7128,
+   46.4758,
+   40.9878
+  ]
+ },
+ "dot lattices": {
+  "golay 21 susy": {
+   "levels": [
+    2,
+    1
+   ],
+   "T2": 0.0,
+   "rank": 14,
+   "SM singlets": 126,
+   "zero charge": 0,
+   "can be on": 123,
+   "commutant": 23,
+   "left of the commutant (Y included)": 2,
+   "roots left": 10,
+   "D-flat complex dimension": 102
+  },
+  "1010 12 susy": {
+   "levels": [
+    1,
+    2
+   ],
+   "T2": 960.0,
+   "rank": 14,
+   "SM singlets": 139,
+   "zero charge": 0,
+   "can be on": 139,
+   "commutant": 21,
+   "left of the commutant (Y included)": 1,
+   "roots left": 8,
+   "D-flat complex dimension": 119
+  },
+  "0110 11 susy": {
+   "levels": [
+    1,
+    1
+   ],
+   "T2": 3840.0,
+   "rank": 14,
+   "SM singlets": 167,
+   "zero charge": 0,
+   "can be on": 167,
+   "commutant": 15,
+   "left of the commutant (Y included)": 1,
+   "roots left": 8,
+   "D-flat complex dimension": 153
+  }
+ },
+ "Z6-II siblings and no-supersymmetry": {
+  "lattice 0, class 0": {
+   "group at the enhanced point": [
+    "A2_1",
+    "A2_2",
+    "A8_2"
+   ],
+   "T max": 3.552713678800501e-15,
+   "chirals": 280,
+   "flat": {
+    "rank": 14,
+    "SM singlets": 92,
+    "zero charge": 13,
+    "can be on": 92,
+    "commutant": 17,
+    "left of the commutant (Y included)": 1,
+    "roots left": 0,
+    "D-flat complex dimension": 76
+   },
+   "Q u H by charge, sectors": {
+    "(3, 3, 3)": 72
+   },
+   "content (l1, l2, 2T, 6Y)": {
+    "(0, 0, 0, -6)": 1,
+    "(0, 0, 0, 0)": 92,
+    "(0, 0, 0, 6)": 4,
+    "(0, 0, 1, -3)": 13,
+    "(0, 0, 1, 3)": 10,
+    "(0, 0, 2, 0)": 1,
+    "(0, 1, 0, -4)": 4,
+    "(0, 1, 0, 2)": 13,
+    "(0, 1, 1, -1)": 1,
+    "(0, 1, 1, 5)": 1,
+    "(1, 0, 0, -2)": 10,
+    "(1, 0, 0, 4)": 1,
+    "(1, 0, 1, -5)": 1,
+    "(1, 0, 1, 1)": 4,
+    "(1, 1, 0, 0)": 1
+   }
+  },
+  "lattice 4, class 6": {
+   "group at the enhanced point": [
+    "A2_1",
+    "A2_2",
+    "A8_2"
+   ],
+   "T max": 2.5757174171303632e-14,
+   "chirals": 280,
+   "flat": {
+    "rank": 14,
+    "SM singlets": 92,
+    "zero charge": 13,
+    "can be on": 92,
+    "commutant": 17,
+    "left of the commutant (Y included)": 1,
+    "roots left": 0,
+    "D-flat complex dimension": 76
+   },
+   "Q u H by charge, sectors": {
+    "(1, 1, 1)": 72
+   },
+   "content (l1, l2, 2T, 6Y)": {
+    "(0, 0, 0, -6)": 1,
+    "(0, 0, 0, 0)": 92,
+    "(0, 0, 0, 6)": 4,
+    "(0, 0, 1, -3)": 13,
+    "(0, 0, 1, 3)": 10,
+    "(0, 0, 2, 0)": 1,
+    "(0, 1, 0, -4)": 4,
+    "(0, 1, 0, 2)": 13,
+    "(0, 1, 1, -1)": 1,
+    "(0, 1, 1, 5)": 1,
+    "(1, 0, 0, -2)": 10,
+    "(1, 0, 0, 4)": 1,
+    "(1, 0, 1, -5)": 1,
+    "(1, 0, 1, 1)": 4,
+    "(1, 1, 0, 0)": 1
+   }
+  },
+  "lattice 2, class 7": {
+   "group at the enhanced point": [
+    "A2_2",
+    "A2_2",
+    "A2_2"
+   ],
+   "T max": 1.1879386363489175e-14,
+   "chirals": 154,
+   "flat": {
+    "rank": 14,
+    "SM singlets": 60,
+    "zero charge": 13,
+    "can be on": 54,
+    "commutant": 11,
+    "left of the commutant (Y included)": 2,
+    "roots left": 0,
+    "D-flat complex dimension": 45
+   },
+   "Q u H by charge, sectors": {},
+   "content (l1, l2, 2T, 6Y)": {
+    "(0, 0, 0, -6)": 2,
+    "(0, 0, 0, 0)": 60,
+    "(0, 0, 0, 6)": 5,
+    "(0, 0, 1, -3)": 7,
+    "(0, 0, 1, 3)": 4,
+    "(0, 0, 2, 0)": 1,
+    "(0, 1, 0, -4)": 3,
+    "(0, 1, 0, 2)": 6,
+    "(1, 0, 0, -2)": 3,
+    "(1, 0, 1, 1)": 3,
+    "(1, 1, 0, 0)": 1
+   }
+  },
+  "lattice 12, class 0": {
+   "group at the enhanced point": [
+    "A2_2",
+    "A2_2",
+    "A2_2"
+   ],
+   "T max": 5.329070518200751e-15,
+   "chirals": 154,
+   "flat": {
+    "rank": 14,
+    "SM singlets": 60,
+    "zero charge": 13,
+    "can be on": 54,
+    "commutant": 11,
+    "left of the commutant (Y included)": 2,
+    "roots left": 0,
+    "D-flat complex dimension": 45
+   },
+   "Q u H by charge, sectors": {},
+   "content (l1, l2, 2T, 6Y)": {
+    "(0, 0, 0, -6)": 2,
+    "(0, 0, 0, 0)": 60,
+    "(0, 0, 0, 6)": 5,
+    "(0, 0, 1, -3)": 7,
+    "(0, 0, 1, 3)": 4,
+    "(0, 0, 2, 0)": 1,
+    "(0, 1, 0, -4)": 3,
+    "(0, 1, 0, 2)": 6,
+    "(1, 0, 0, -2)": 3,
+    "(1, 0, 1, 1)": 3,
+    "(1, 1, 0, 0)": 1
+   }
+  },
+  "no supersymmetry, 607": {
+   "T2": 1440.0
+  },
+  "no supersymmetry, 610": {
+   "T2": 576.0
+  },
+  "no supersymmetry, 42": {
+   "T2": 1440.0
+  }
+ },
+ "flat directions, wide": [
+  {
+   "key": "B565D9970A05",
+   "chiral": 256,
+   "T": 19.33333333333332,
+   "rank": 18,
+   "SM singlets": 126,
+   "zero charge": 0,
+   "can be on": 126,
+   "commutant": 25,
+   "left of the commutant (Y included)": 1,
+   "roots left": 8,
+   "D-flat complex dimension": 102,
+   "extra pairs": {
+    "(0, 0, 0, 6)": 3,
+    "(0, 0, 1, -3)": 4,
+    "(0, 0, 2, 0)": 1,
+    "(0, 1, 1, 1)": 1,
+    "(1, 0, 0, 2)": 6,
+    "(1, 1, 0, 0)": 1
+   }
+  },
+  {
+   "key": "0D0A9B9832EE",
+   "chiral": 218,
+   "T": 27.999999999999986,
+   "rank": 18,
+   "SM singlets": 92,
+   "zero charge": 0,
+   "can be on": 92,
+   "commutant": 27,
+   "left of the commutant (Y included)": 1,
+   "roots left": 8,
+   "D-flat complex dimension": 66,
+   "extra pairs": {
+    "(0, 0, 0, 6)": 8,
+    "(0, 0, 1, -3)": 2,
+    "(0, 0, 2, 0)": 1,
+    "(0, 1, 1, 1)": 1,
+    "(1, 0, 0, -4)": 1,
+    "(1, 0, 0, 2)": 4,
+    "(1, 1, 0, 0)": 1
+   }
+  },
+  {
+   "key": "551D40AD725A",
+   "chiral": 272,
+   "T": 12.000000000000012,
+   "rank": 18,
+   "SM singlets": 128,
+   "zero charge": 0,
+   "can be on": 128,
+   "commutant": 23,
+   "left of the commutant (Y included)": 1,
+   "roots left": 8,
+   "D-flat complex dimension": 106,
+   "extra pairs": {
+    "(0, 0, 0, 6)": 2,
+    "(0, 0, 1, -3)": 5,
+    "(0, 0, 2, 0)": 1,
+    "(0, 1, 1, 1)": 1,
+    "(1, 0, 0, 2)": 8,
+    "(1, 1, 0, 0)": 1
+   }
+  },
+  {
+   "key": "C14C91A0588D",
+   "chiral": 248,
+   "T": 38.6666666666667,
+   "rank": 18,
+   "SM singlets": 125,
+   "zero charge": 0,
+   "can be on": 125,
+   "commutant": 25,
+   "left of the commutant (Y included)": 1,
+   "roots left": 8,
+   "D-flat complex dimension": 101,
+   "extra pairs": {
+    "(0, 0, 0, 6)": 8,
+    "(0, 0, 1, -3)": 4,
+    "(0, 1, 1, 1)": 1,
+    "(1, 0, 0, 2)": 5
+   }
+  },
+  {
+   "key": "EE876EACA315",
+   "chiral": 272,
+   "T": 2.886579864025407e-14,
+   "rank": 18,
+   "SM singlets": 149,
+   "zero charge": 0,
+   "can be on": 143,
+   "commutant": 45,
+   "left of the commutant (Y included)": 2,
+   "roots left": 12,
+   "D-flat complex dimension": 100,
+   "extra pairs": {
+    "(0, 0, 0, 6)": 6,
+    "(0, 0, 1, -3)": 2,
+    "(1, 0, 0, 2)": 5,
+    "(1, 0, 1, 5)": 2
+   }
+  },
+  {
+   "key": "AFC8B5BBFA11",
+   "chiral": 304,
+   "T": 1.0524914273446484e-13,
+   "rank": 18,
+   "SM singlets": 187,
+   "zero charge": 0,
+   "can be on": 181,
+   "commutant": 45,
+   "left of the commutant (Y included)": 2,
+   "roots left": 12,
+   "D-flat complex dimension": 138,
+   "extra pairs": {
+    "(0, 0, 0, 6)": 6,
+    "(0, 0, 1, -3)": 4,
+    "(0, 0, 2, 0)": 2,
+    "(1, 0, 0, 2)": 3,
+    "(1, 1, 0, 0)": 2
+   }
+  },
+  {
+   "key": "04A4BC50408C",
+   "chiral": 228,
+   "T": 1.4988010832439613e-15,
+   "rank": 12,
+   "SM singlets": 105,
+   "zero charge": 0,
+   "can be on": 105,
+   "commutant": 11,
+   "left of the commutant (Y included)": 1,
+   "roots left": 8,
+   "D-flat complex dimension": 95,
+   "extra pairs": {
+    "(0, 0, 0, 6)": 4,
+    "(0, 0, 1, -3)": 6,
+    "(1, 0, 0, 2)": 7
+   }
+  },
+  {
+   "key": "0BD94F2B2C3F",
+   "chiral": 394,
+   "T": 1.851852005074761e-13,
+   "rank": 18,
+   "SM singlets": 223,
+   "zero charge": 0,
+   "can be on": 217,
+   "commutant": 45,
+   "left of the commutant (Y included)": 2,
+   "roots left": 12,
+   "D-flat complex dimension": 174,
+   "extra pairs": {
+    "(0, 0, 0, 6)": 6,
+    "(0, 0, 1, -3)": 4,
+    "(0, 0, 2, 0)": 2,
+    "(0, 1, 1, 1)": 3,
+    "(1, 0, 0, 2)": 6,
+    "(1, 1, 0, 0)": 2
+   }
+  },
+  {
+   "key": "8B43F05E4615",
+   "chiral": 344,
+   "T": 7.061018436615996e-14,
+   "rank": 18,
+   "SM singlets": 187,
+   "zero charge": 0,
+   "can be on": 187,
+   "commutant": 41,
+   "left of the commutant (Y included)": 1,
+   "roots left": 8,
+   "D-flat complex dimension": 147,
+   "extra pairs": {
+    "(0, 0, 0, 6)": 8,
+    "(0, 0, 1, -3)": 5,
+    "(0, 1, 1, 1)": 2,
+    "(1, 0, 0, -4)": 2,
+    "(1, 0, 0, 2)": 6
+   }
+  }
+ ],
+ "wide T = 0: cubic and exact u": {
+  "EE876EACA315": {
+   "singlet weights": 149,
+   "never on": 6,
+   "integer u": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -2,
+    -1,
+    -2,
+    -2,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cubic (ordered triples)": {
+    "Q u H": 0,
+    "Q d L": 0,
+    "L L e": 0,
+    "u d d": 0,
+    "Q Q D": 6,
+    "1 d D": 0,
+    "1 L H": 0,
+    "1 e E": 0,
+    "1 1 1": 1116
+   }
+  },
+  "AFC8B5BBFA11": {
+   "singlet weights": 187,
+   "never on": 6,
+   "integer u": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    2,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cubic (ordered triples)": {
+    "Q u H": 0,
+    "Q d L": 0,
+    "L L e": 0,
+    "u d d": 0,
+    "Q Q D": 6,
+    "1 d D": 0,
+    "1 L H": 0,
+    "1 e E": 0,
+    "1 1 1": 1620
+   }
+  },
+  "04A4BC50408C": {
+   "singlet weights": 99,
+   "never on": 0,
+   "integer u": null,
+   "cubic (ordered triples)": {
+    "Q u H": 0,
+    "Q d L": 2,
+    "L L e": 18,
+    "u d d": 18,
+    "Q Q D": 6,
+    "1 d D": 18,
+    "1 L H": 34,
+    "1 e E": 8,
+    "1 1 1": 720
+   }
+  },
+  "0BD94F2B2C3F": {
+   "singlet weights": 223,
+   "never on": 6,
+   "integer u": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    1,
+    2,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cubic (ordered triples)": {
+    "Q u H": 0,
+    "Q d L": 0,
+    "L L e": 12,
+    "u d d": 12,
+    "Q Q D": 0,
+    "1 d D": 9,
+    "1 L H": 12,
+    "1 e E": 0,
+    "1 1 1": 3240
+   }
+  },
+  "8B43F05E4615": {
+   "singlet weights": 187,
+   "never on": 0,
+   "integer u": null,
+   "cubic (ordered triples)": {
+    "Q u H": 0,
+    "Q d L": 0,
+    "L L e": 12,
+    "u d d": 12,
+    "Q Q D": 0,
+    "1 d D": 6,
+    "1 L H": 18,
+    "1 e E": 12,
+    "1 1 1": 2268
+   }
+  }
+ },
+ "rigid": {
+  "A5^4D4 #23": {
+   "T = 0 (exact)": true,
+   "chirals": 256,
+   "flat": {
+    "rank": 22,
+    "SM singlets": 45,
+    "zero charge": 0,
+    "can be on": 45,
+    "commutant": 91,
+    "left of the commutant (Y included)": 79,
+    "roots left": 74,
+    "D-flat complex dimension": 33
+   },
+   "multiplets (SU(3)xSU(2), Y)": {
+    "(1,2) -1/2": 18,
+    "(1,2) 1/2": 15,
+    "(1,1) 0": 45,
+    "(3,1) -1/3": 12,
+    "(1,1) -1": 8,
+    "(1,1) 1": 11,
+    "(3b,1) -2/3": 6,
+    "(3b,1) 1/3": 15,
+    "(3,2) 1/6": 3,
+    "(3,1) 2/3": 3
+   },
+   "cubic components": {
+    "Q u H": {
+     "by charge": 0,
+     "by all rules": 0
+    },
+    "Q d L": {
+     "by charge": 18,
+     "by all rules": 18
+    },
+    "L L e": {
+     "by charge": 44,
+     "by all rules": 36
+    },
+    "u d d": {
+     "by charge": 144,
+     "by all rules": 144
+    },
+    "Q Q D": {
+     "by charge": 0,
+     "by all rules": 0
+    }
+   }
+  },
+  "A5^4D4 #24": {
+   "T = 0 (exact)": true,
+   "chirals": 654,
+   "flat": {
+    "rank": 22,
+    "SM singlets": 177,
+    "zero charge": 0,
+    "can be on": 177,
+    "commutant": 75,
+    "left of the commutant (Y included)": 9,
+    "roots left": 14,
+    "D-flat complex dimension": 111
+   },
+   "multiplets (SU(3)xSU(2), Y)": {
+    "(1,2) 0": 56,
+    "(1,1) -1/2": 79,
+    "(1,1) 0": 177,
+    "(3b,1) -2/3": 3,
+    "(1,1) 1/2": 79,
+    "(3,2) 1/6": 3,
+    "(1,1) 1": 3,
+    "(3,1) 1/6": 9,
+    "(1,2) 1/2": 18,
+    "(3,1) -1/3": 6,
+    "(3b,1) 1/3": 9,
+    "(1,2) -1/2": 21,
+    "(3b,1) -1/6": 9
+   },
+   "cubic components": {
+    "Q u H": {
+     "by charge": 0,
+     "by all rules": 0
+    },
+    "Q d L": {
+     "by charge": 108,
+     "by all rules": 108
+    },
+    "L L e": {
+     "by charge": 60,
+     "by all rules": 60
+    },
+    "u d d": {
+     "by charge": 36,
+     "by all rules": 36
+    },
+    "Q Q D": {
+     "by charge": 0,
+     "by all rules": 0
+    }
+   }
+  },
+  "A3^8 #9": {
+   "T = 0 (exact)": true,
+   "chirals": 336,
+   "flat": {
+    "rank": 22,
+    "SM singlets": 117,
+    "zero charge": 0,
+    "can be on": 117,
+    "commutant": 59,
+    "left of the commutant (Y included)": 7,
+    "roots left": 12,
+    "D-flat complex dimension": 65
+   },
+   "multiplets (SU(3)xSU(2), Y)": {
+    "(1,1) -1": 18,
+    "(1,1) 0": 117,
+    "(3b,1) 1/3": 15,
+    "(1,2) 1/2": 12,
+    "(3,1) -1/3": 12,
+    "(3b,1) -2/3": 6,
+    "(3,2) 1/6": 3,
+    "(1,1) 1": 21,
+    "(1,2) -1/2": 15,
+    "(3,1) 2/3": 3
+   },
+   "cubic components": {
+    "Q u H": {
+     "by charge": 0,
+     "by all rules": 0
+    },
+    "Q d L": {
+     "by charge": 72,
+     "by all rules": 72
+    },
+    "L L e": {
+     "by charge": 48,
+     "by all rules": 0
+    },
+    "u d d": {
+     "by charge": 48,
+     "by all rules": 48
+    },
+    "Q Q D": {
+     "by charge": 0,
+     "by all rules": 0
+    }
+   }
+  }
+ },
+ "symmetry census (f = dimension fixed by Stab(h))": [
+  {
+   "lattice": 0,
+   "classes": 31,
+   "[f, T = 0, chiral, count]": [
+    [
+     0,
+     1,
+     0,
+     2
+    ],
+    [
+     0,
+     1,
+     1,
+     6
+    ],
+    [
+     1,
+     0,
+     1,
+     6
+    ],
+    [
+     1,
+     1,
+     1,
+     4
+    ],
+    [
+     2,
+     0,
+     1,
+     7
+    ],
+    [
+     2,
+     1,
+     1,
+     2
+    ],
+    [
+     3,
+     0,
+     1,
+     3
+    ],
+    [
+     3,
+     1,
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "lattice": 1,
+   "classes": 184,
+   "[f, T = 0, chiral, count]": [
+    [
+     0,
+     1,
+     0,
+     5
+    ],
+    [
+     1,
+     0,
+     1,
+     4
+    ],
+    [
+     1,
+     1,
+     1,
+     9
+    ],
+    [
+     2,
+     0,
+     1,
+     62
+    ],
+    [
+     2,
+     1,
+     1,
+     18
+    ],
+    [
+     3,
+     0,
+     1,
+     42
+    ],
+    [
+     3,
+     1,
+     1,
+     5
+    ],
+    [
+     4,
+     0,
+     1,
+     27
+    ],
+    [
+     4,
+     1,
+     1,
+     3
+    ],
+    [
+     5,
+     0,
+     1,
+     9
+    ]
+   ]
+  },
+  {
+   "lattice": 2,
+   "classes": 135,
+   "[f, T = 0, chiral, count]": [
+    [
+     0,
+     1,
+     0,
+     3
+    ],
+    [
+     0,
+     1,
+     1,
+     10
+    ],
+    [
+     1,
+     0,
+     1,
+     5
+    ],
+    [
+     1,
+     1,
+     1,
+     4
+    ],
+    [
+     2,
+     0,
+     1,
+     21
+    ],
+    [
+     2,
+     1,
+     1,
+     3
+    ],
+    [
+     3,
+     0,
+     1,
+     25
+    ],
+    [
+     3,
+     1,
+     1,
+     4
+    ],
+    [
+     4,
+     0,
+     1,
+     26
+    ],
+    [
+     4,
+     1,
+     1,
+     3
+    ],
+    [
+     5,
+     0,
+     1,
+     20
+    ],
+    [
+     5,
+     1,
+     1,
+     1
+    ],
+    [
+     6,
+     0,
+     1,
+     10
+    ]
+   ]
+  },
+  {
+   "lattice": 3,
+   "classes": 322,
+   "[f, T = 0, chiral, count]": [
+    [
+     0,
+     1,
+     0,
+     4
+    ],
+    [
+     1,
+     0,
+     1,
+     5
+    ],
+    [
+     1,
+     1,
+     1,
+     3
+    ],
+    [
+     2,
+     0,
+     1,
+     16
+    ],
+    [
+     2,
+     1,
+     1,
+     16
+    ],
+    [
+     3,
+     0,
+     1,
+     51
+    ],
+    [
+     3,
+     1,
+     1,
+     6
+    ],
+    [
+     4,
+     0,
+     1,
+     60
+    ],
+    [
+     4,
+     1,
+     1,
+     10
+    ],
+    [
+     5,
+     0,
+     1,
+     70
+    ],
+    [
+     5,
+     1,
+     1,
+     8
+    ],
+    [
+     6,
+     0,
+     1,
+     60
+    ],
+    [
+     6,
+     1,
+     1,
+     3
+    ],
+    [
+     7,
+     0,
+     1,
+     10
+    ]
+   ]
+  },
+  {
+   "lattice": 4,
+   "classes": 92,
+   "[f, T = 0, chiral, count]": [
+    [
+     0,
+     1,
+     0,
+     3
+    ],
+    [
+     0,
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     0,
+     1,
+     3
+    ],
+    [
+     1,
+     1,
+     1,
+     8
+    ],
+    [
+     2,
+     0,
+     1,
+     13
+    ],
+    [
+     2,
+     1,
+     1,
+     6
+    ],
+    [
+     3,
+     0,
+     1,
+     19
+    ],
+    [
+     3,
+     1,
+     1,
+     6
+    ],
+    [
+     4,
+     0,
+     1,
+     21
+    ],
+    [
+     4,
+     1,
+     1,
+     1
+    ],
+    [
+     5,
+     0,
+     1,
+     8
+    ],
+    [
+     5,
+     1,
+     1,
+     2
+    ]
+   ]
+  }
+ ]
+}

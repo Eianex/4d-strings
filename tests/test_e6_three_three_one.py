@@ -3747,3 +3747,76 @@ def test_r7858_r8048_stored_data_of_integration_21():
     aligned = _stored_lines("m2_redo_aligned.jsonl")
     assert [r["vevs"] for r in aligned] == [24, 20]
     assert all(float(r["V"]) < 1e-114 for r in aligned)
+
+
+def test_r8030_r8069_stored_data_of_integration_22(capsys):
+    """Stored numbers of three branches; the glue-code spectrum of T1 and T2 is computed again."""
+    import re
+    from pathlib import Path
+
+    # neutral sector with coefficients invariant under the hidden group
+    m1 = _stored("goldstone_review_m1")
+
+    def massless(point, version):
+        return {d[version]["N without mass"] for d in m1[point]["draws"].values()}
+
+    for point in ("m1_real7", "m1_A2", "m1_B2"):
+        assert len(m1[point]["draws"]) == 12
+        assert massless(point, "published") == {5} and massless(point, "invariant") == {7}
+    assert massless("m1_28", "invariant") == {6} and massless("m1_28_z20", "invariant") == {7}
+    own = next(iter(m1["m1_B2own"]["draws"].values()))
+    assert own["published"]["Dirac eV"][-1] == 0.4665 and own["published"]["N without mass"] == 5
+    assert own["invariant"]["Dirac eV"][-1] == 6.77 and own["invariant"]["N without mass"] == 7
+    assert min(d["invariant"]["Dirac eV"][-1] for d in m1["m1_B2"]["draws"].values()) > 3
+    assert float(own["invariant"]["|M g|"]) < 1e-30 < float(own["published"]["|M g|"])
+    eight = [d["invariant"]["Dirac eV"][-1] for d in m1["m1_deg8_z20"]["draws"].values()]
+    assert 1.3 < min(eight) and max(eight) < 5.7
+    three = _stored("goldstone_review_m3_m4")
+    for key, block, count, before, after in (
+        ("M3", "neutral", "N without mass", 0, 3),  # the third is light, not zero
+        ("M4 C14C91A0588D, degree 10", "MN", "pairs without mass", 3, 3),
+        ("M4 C14C91A0588D, degree 7", "MN", "pairs without mass", 5, 5),
+    ):
+        row = next(v for k, v in three.items() if k.startswith(key))
+        for draw in row["draws"].values():
+            assert draw["published"][block][count] == before
+            assert draw["invariant"][block][count] == after
+    # forces of 0D0A9B9832EE with one rule for m_S in both programs
+    new = _stored("goldstone_review_forces")["rows"][3]
+    assert new["second program: with the vectors, m_S free"][0] == 2.85
+    assert new["with the vectors, m_S >= 3.1e10"][0] == 6.79
+    assert new["first program: without the vectors, m_S >= 3.1e10"][0] == 8.08
+    # sets with W = 0 to every degree
+    sets = _stored("generic_count_sets")
+    m2 = _stored("generic_count_M2")
+    assert len(m2) == 23 and sum(r["solvable from"] is not None for r in m2) == 15
+    assert all(r["solvable from"] is None for r in _stored("generic_count_M9"))
+    for model, name, size, degree in (
+        ("M1", "M1_point31", 31, 13),
+        ("M1", "M1_point30", 30, 13),
+        ("M2", "M2_point25", 25, 12),
+        ("M4", "M4_point49", 49, 8),
+        ("M10", "M10_point37", 37, 10),
+    ):
+        point = _stored(f"generic_count_{name}")
+        assert (len(point["vevs"]), point["degree"]) == (size, degree)
+        assert set(point["vevs"]) == set(sets[model][f"{size} vevs"])
+        assert 1e-50 < float(point["V with 60 digits"]) < 1e-30  # existence, not a counted vacuum
+    tuned = [_stored(f"generic_count_{n}")["light pair"] for n in ("M1_point31", "M2_point25")]
+    assert [len(x) for x in tuned] == [0, 1]
+    # T1 and T2
+    found = _stored("t2_vacuum_sets")
+    points = _stored("t2_vacuum_points")
+    assert len(found["T1-exact-75"]) == 75 and len(found["T2-exact-52"]) == 52
+    assert {int(k) for k in points["T1-exact-75"]} == set(found["T1-exact-75"])
+    _program()
+    from t2_vacuum_check import main
+
+    data = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data/t2_vacuum_defs.json"
+    for which in "12":
+        main(str(data), which)
+        text = capsys.readouterr().out
+        assert "gauginos seen among the untwisted states 48" in text
+        assert float(re.search(r"sum of charges\| = (\S+)", text)[1]) < 1e-9
+        assert float(re.search(r"sum q q q\| = (\S+)", text)[1]) < 1e-9
+        assert sum(int(x) for x in re.findall(r"\d: (\d+)", text)) == 252

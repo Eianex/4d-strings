@@ -4,7 +4,7 @@
 One mixed-integer program with lazy cuts (HiGHS through scipy.optimize.milp). Unknowns: z_i in {0, 1} (field i has a vev), s_i >= 0 (|v_i|^2 in units of
 lam / 48 pi^2), lam >= 1. Constraints:
   (T) every W monomial of the table (rules G, S, H, P, N, I; degree <= 10) has total degree >= 2 in fields that are off:  sum_i n_i z_i <= degree - 2;
-  (D) K s = -tau lam (exact integers, rsym_551d.Dterms);  z_i <= s_i <= BIG z_i  (so the vevs are non-zero exactly on the support);
+  (D) Q^T s = xi lam (rsym_551d.Dterms.scaled; each support found is checked with an exact rational point of the integer system);  z_i <= s_i <= BIG z_i  (so the vevs are non-zero exactly on the support);
   (need) optional: fields that must be on.
   (P) env PAIRS=1: every pair block (env BLOCKS="Q;d odd;..." for some of them) has a matching of the wanted size among the entries that have a mass term
       of the table (at most 8 vevs) with every vev on; (R) env ROOT=1 (default): at most one component of each doublet of the hidden root is on;
@@ -104,9 +104,9 @@ def solve(path, out, mode="lattice", most=20, need=""):
 
     for r_ in range(len(x)):                                             # (T)
         add(x[r_], -np.inf, deg[r_] - 2)
-    for k in range(len(dt.K) if os.environ.get("DFLAT", "1") == "1" else 0):   # (D)
-        idx = np.flatnonzero(dt.K[k])
-        row([n + int(i) for i in idx] + [2 * n], [float(dt.K[k, i]) for i in idx] + [float(dt.tau[k])], 0.0, 0.0)
+    QT, xi1 = dt.scaled()                                                # Q^T s = xi lam / |xi|, entries of order one
+    for k in range(len(QT) if os.environ.get("DFLAT", "1") == "1" else 0):   # (D)
+        row([*range(n, 2 * n), 2 * n], [*QT[k].tolist(), -float(xi1[k])], 0.0, 0.0)
     for i in range(n):
         row([i, n + i], [1.0, -1.0], -np.inf, 0.0)
         row([i, n + i], [-BIG, 1.0], -np.inf, 0.0)
@@ -204,7 +204,7 @@ def solve(path, out, mode="lattice", most=20, need=""):
             break
         on = r.x[:n] > 0.5
         s = r.x[n: 2 * n] / r.x[2 * n]
-        assert os.environ.get("DFLAT", "1") != "1" or np.abs(dt.K @ np.where(on, s, 0) + dt.tau).max() < 1e-5 * max(1.0, np.abs(dt.tau).max()), "D equations of the solution"
+        assert os.environ.get("DFLAT", "1") != "1" or np.abs(QT @ np.where(on, s, 0) - xi1).max() < 1e-5, "D equations of the solution"
         assert ((deg - lb.x[:, on].sum(1)) >= 2).all()
         left = ph.covers(on)
         line = f"{it}: {int(on.sum())} fields on, unbroken directions that charge Standard Model states {left}"
@@ -258,13 +258,14 @@ def solve(path, out, mode="lattice", most=20, need=""):
                 continue
             if low:
                 line += f" | {len(low)} terms of degree <= 10 allowed by G, S, H, P but absent from the table (rules N, I): {[st.mono(keys, e) for e in low[:4]]}"
-        rat = dt.rational(on, np.where(on, s, 0))
+        ok_, least_, s0 = dt.cone(on, 0.36)
+        rat = dt.rational(on, s0) if ok_ else None
         rank, nfree, by, _ = dt.unbroken(on)
         found.append({"fields on": int(on.sum()), "on": [keys[i] for i in np.flatnonzero(on)], "strong by the lattice (F = 0 at all orders)": bad is None, "U(1) rank": rank, "unbroken U(1) directions": nfree,
                       "unbroken directions that charge a state with Standard Model charge": left, "states charged under an unbroken U(1), by type": {t: z for t, z in by.items() if z},
                       "pair blocks: [matching bound up to 8 vevs, generic rank up to 8 vevs, wanted]": {nm: [ms.bound(nm, on, 8), ms.rank(nm, on, 8), blk["want"]] for nm, blk in pr.items()},
                       "exact rational D-flat point, |v|^2 in units of 1/(48 pi^2)": None if rat is None else {k: f"{v.numerator}/{v.denominator}" for k, v in rat.items()},
-                      "largest and least |v|^2": [float(s[on].max() * dt.kappa), float(s[on].min() * dt.kappa)], "note": line})
+                      "largest and least |v|^2 of the best-conditioned point": [float(s0[on].max() * dt.kappa), float(s0[on].min() * dt.kappa)] if ok_ else None, "note": line})
         cuts["found"] += 1
         print(line, "-> FOUND", "strong by the lattice" if bad is None else ("table only" if mode == "table" else "no term allowed by G, S, H, P up to exponent 40"), found[-1]["pair blocks: [matching bound up to 8 vevs, generic rank up to 8 vevs, wanted]"], flush=True)
         add((~on).astype(float), 1, np.inf)                              # next: a support that is not a subset of this one

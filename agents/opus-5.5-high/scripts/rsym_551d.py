@@ -165,6 +165,12 @@ class Dterms:
         self.control = [float(np.abs(self.K - f * self.Q @ self.Q.T).max() / np.abs(self.K).max()), float(np.abs(self.tau / 48 / np.pi**2 + f * self.Q @ np.asarray(d["xi"])).max() / np.abs(self.tau / 48 / np.pi**2).max())]
         self.kappa = 1 / (48 * np.pi**2)
 
+    def scaled(self):
+        """The D equations with entries of order one: (Q^T, xi / |xi|); the solution s is then in units of |v|^2 / |xi| (rounding noise of xi below 1e-14 removed)."""
+        xi = -np.linalg.lstsq(self.Q, self.tau.astype(float), rcond=None)[0]
+        xi = xi / np.linalg.norm(xi)
+        return self.Q.T.copy(), np.where(np.abs(xi) > 1e-13, xi, 0.0)
+
     def cone(self, on, top=None):
         """(feasible with every field of `on` strictly positive, least s of the best point in units of |v|^2, s) by a linear program in doubles."""
         from scipy.optimize import linprog
@@ -188,7 +194,8 @@ class Dterms:
 
         ids = np.flatnonzero(on)
         n = len(ids)
-        A, b = self.K[:, ids].astype(float), -self.tau.astype(float)
+        A, b = self.scaled()
+        A = A[:, ids]
         r0 = linprog(np.zeros(n), A_eq=A, b_eq=b, bounds=[(0, None)] * n, method="highs")
         if r0.status != 0:
             return None
@@ -197,7 +204,7 @@ class Dterms:
             cst = np.zeros(n)
             cst[a] = -1
             r = linprog(cst, A_eq=A, b_eq=b, bounds=[(0, 1e9)] * n, method="highs")
-            if r.status == 0 and -r.fun < 1e-7:
+            if r.status == 0 and -r.fun < 1e-6:
                 zero.append(int(i))
         return zero
 
@@ -518,11 +525,13 @@ class Physical:
         self.types = [t for t in c.by if t != "1"]
         s, vt = np.linalg.svd(allq[idx])[1:]
         self.P = vt[: int((s > 1e-9 * s[0]).sum())]                      # directions (in the basis of Q) that charge a state with Standard Model charge
-        self.A, self.b = dt.K.astype(float), -dt.tau.astype(float)
+        # D = 0 as Q^T s = xi lam with the orthonormal charges and xi / |xi| (entries of order one). With the raw integers K, tau (up to 4e6) the solver called
+        # systems infeasible that have an exact rational solution.
+        self.A, self.b = dt.scaled()
 
     def eff(self, on):
         """Mask of the fields that are non-zero at some D-flat point inside the support, or None if there is no D-flat point.
-        LP: K s = -tau lam, s >= 0, lam >= 1, t <= s, t <= 1, maximise sum t (solutions add up, so every field that can be positive reaches t = 1)."""
+        LP: Q^T s = xi lam, s >= 0, lam >= 1, t <= s, t <= 1, maximise sum t (solutions add up, so every field that can be positive reaches t = 1)."""
         from scipy.optimize import linprog
 
         ids = np.flatnonzero(on)

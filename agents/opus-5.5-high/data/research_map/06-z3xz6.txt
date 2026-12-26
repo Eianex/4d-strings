@@ -1,13 +1,13 @@
-@z3z6|e64|family|A|M|Z3 × Z6: dos giros a la vez|16 704 clases; 150 336 modelos (sin desplazamiento extra: completo)|23–24 dic|agents/opus-5.5-high/reports/local-z3xz6.md; agents/opus-5.5-high/reports/z3xz6-search.md; R6470-R6475; R6630-R6633
-Da tres familias en ocho espectros distintos; todos arrastran partículas de carga fraccionaria y ninguno llega entero al final.
-Además del giro de orden 6 se divide el espacio interno por una rotación de orden 3. Fue la primera clase supersimétrica grande con tres familias y proporción 10/3 para la hipercarga con niveles 2 y 2 (la misma relación 5/3 de la unificación clásica). Los pares extra con carga fraccionaria tienen que hacerse muy pesados.
+@z3z6|e64|family|R|M|Z3 × Z6: dos giros a la vez|16 704 clases; 150 336 modelos (sin desplazamiento extra: completo)|23–25 dic|agents/opus-5.5-high/reports/local-z3xz6.md; agents/opus-5.5-high/reports/z3xz6-search.md; R6470-R6475; R6630-R6633; agents/opus-5.5-high/reports/chosen-review.md; R7605
+Da tres familias en ocho espectros distintos; todos llevan partículas de carga fraccionaria, que tendrían que ser pesadas. En reserva: que existan pesadas no contradice ninguna medida.
+Además del giro de orden 6 se divide el espacio interno por una rotación de orden 3. Fue la primera clase supersimétrica grande con tres familias y proporción 10/3 para la hipercarga con niveles 2 y 2 (la misma relación 5/3 de la unificación clásica). Los pares extra con carga fraccionaria tienen que hacerse muy pesados. El 25 de diciembre se repitieron las fuerzas de 32 filas con todas las masas libres: pasa una sola, A0, y 24 siguen fallando.
 
 @z3z6no|z3z6|condition|X|D|La rotación de orden 3 necesaria no existe con el giro Z6-I o Z6-II puesto en E₆|51 840 elementos mirados|23 dic|agents/opus-5.5-high/reports/local-z3xz6.md; R6470
 Demostrado recorriendo el grupo entero: hay que ponerla en otro sitio.
 Se buscó un elemento de orden 3 que conmute con el giro y deje el color bien. En el grupo de simetrías de E₆, con 51 840 elementos, no hay ninguno. Por eso la clase usa un giro Z3 a la derecha y una rotación aparte.
 
-@a600|z3z6|model|A|C|A6 (0, 0), o «A, fila 6»|54 pares extra; 1 masa elegida y un triplete ligero obligado|23–24 dic|agents/opus-5.5-high/reports/local-z3xz6-check.md; agents/opus-5.5-high/reports/z3xz6-yukawas.md; agents/opus-5.5-high/reports/local-z3xz6-siblings.md; R6500-R6504; R6540-R6545; R6560-R6564
-Top directo del tamaño correcto y equilibrio de cargas conseguido, pero las fuerzas piden elegir masas y queda un triplete débil ligero.
+@a600|z3z6|model|R|C|A6 (0, 0), o «A, fila 6»|54 pares extra; 1 masa elegida y un triplete ligero obligado|23–25 dic|agents/opus-5.5-high/reports/local-z3xz6-check.md; agents/opus-5.5-high/reports/z3xz6-yukawas.md; agents/opus-5.5-high/reports/local-z3xz6-siblings.md; R6500-R6504; R6540-R6545; R6560-R6564; agents/opus-5.5-high/reports/chosen-review.md; R7600
+En reserva: top directo del tamaño correcto y equilibrio de cargas conseguido, sin ningún fallo medido. Pide elegir dos masas y deja un triplete débil ligero.
 El acoplo del top sale exactamente igual a la intensidad de las fuerzas, sin ajustar nada. Las tres fuerzas solo se juntan si se eligen a mano dos masas. Hace falta además romper una fuerza oculta. Se apartó cuando aparecieron modelos sin cargas fraccionarias.
 
 @a612|z3z6|model|A|M|A6 (1, 2)|53 pares extra; vacíos con 20 y 21 campos|24 dic|agents/opus-5.5-high/reports/local-z3xz6-siblings.md; agents/opus-5.5-high/reports/z3xz6-yukawas.md; R6543; R6544; R6574; R6783
@@ -26,11 +26,11 @@ Tiene seis acoplos directos y dos tripletes débiles que pueden hacerse pesados 
 No existe ningún punto de equilibrio. Calculado, con un certificado exacto en las seis lecturas.
 La cuerda genera un pequeño desequilibrio en una de las fuerzas extra, el término de Fayet–Iliopoulos, que hay que compensar encendiendo campos. Aquí ningún campo tiene la carga del signo necesario.
 
-@m2790|z3z6|model|A|M|2790 (2, 0)||24 dic|agents/opus-5.5-high/reports/z3xz6-2790.md; R6632; R6780-R6782
-Falla en el protón y en mantener ligero el Higgs. Queda una puerta: un Higgs mezcla de varios.
+@m2790|z3z6|model|R|M|2790 (2, 0)||24–25 dic|agents/opus-5.5-high/reports/z3xz6-2790.md; R6632; R6780-R6782; agents/opus-5.5-high/reports/chosen-review.md; R7600
+En reserva: con una masa de supercompañeras elegida y un Higgs ajustado a mano no queda ningún fallo calculado.
 Fue el mejor de la búsqueda completa. Para que el protón dure bastante, las partículas supersimétricas tendrían que estar entre 5·10¹¹ y 2·10¹² GeV (estimación). Con el Higgs que toca al top, un argumento simbólico impide protegerlo de una masa enorme.
 
-@m2790b|z3z6|model|A|C|2790 (1, 0) y clase 2769|3 espectros|24 dic|agents/opus-5.5-high/reports/z3xz6-search.md; R6631; R6633
+@m2790b|z3z6|model|R|C|2790 (1, 0) y clase 2769|3 espectros|24–25 dic|agents/opus-5.5-high/reports/z3xz6-search.md; R6631; R6633; agents/opus-5.5-high/reports/chosen-review.md; R7600
 Espectros nuevos de la búsqueda completa, por detrás de 2790 (2, 0) en la clasificación.
 Tienen tres familias y partículas fraccionarias. No se estudiaron sus vacíos porque la clase se dejó al aparecer los modelos con cargas enteras.
 
@@ -46,39 +46,39 @@ Las cuerdas muy pesadas corrigen un poco la intensidad de cada fuerza. Se calcul
 No se encontró un mecanismo que fije la intensidad de la cuerda con las fuerzas ocultas disponibles.
 El dilatón es el campo cuyo valor decide la intensidad de todas las fuerzas. Se necesita una o dos fuerzas ocultas que se vuelvan intensas y lo frenen. Las de estos modelos se rompen o tienen demasiada materia.
 
-@grandes|z3z6|class|A|C|Modelos con el Modelo Estándar dentro de un grupo mayor|29 filas; 35 lecturas; 25 se rompen al Modelo Estándar|24 dic|agents/opus-5.5-high/reports/local-larger-groups.md; R6600-R6605
-Once lecturas pasan las pruebas baratas; el mejor en pares extra tiene 52. Quedaron atrás al llegar los modelos de carga entera.
+@grandes|z3z6|class|R|C|Modelos con el Modelo Estándar dentro de un grupo mayor|29 filas; 35 lecturas; 25 se rompen al Modelo Estándar|24–25 dic|agents/opus-5.5-high/reports/local-larger-groups.md; R6600-R6605; agents/opus-5.5-high/reports/chosen-review.md; R7605
+Once lecturas pasan las pruebas baratas; el mejor en pares extra tiene 52. En reserva: quedaron sin estudiar al llegar los modelos de carga entera, no por un fallo.
 En estos espectros el color forma parte de un SU(4) o SU(5) que los propios campos encendidos rompen. Se comprobó qué lecturas se rompen exactamente al Modelo Estándar, si las partículas extra ganan masa y si las fuerzas encajan con dos o tres masas elegidas.
 
-@gr0|grandes|model|A|C|B31 (0, 0)|52 pares extra|24 dic|agents/opus-5.5-high/reports/local-larger-groups.md; R6600-R6605
+@gr0|grandes|model|R|C|B31 (0, 0)|52 pares extra|24–25 dic|agents/opus-5.5-high/reports/local-larger-groups.md; R6600-R6605; agents/opus-5.5-high/reports/chosen-review.md; R7600
 Pasa las cinco pruebas baratas con 52 pares extra; quedó sin estudiar su vacío completo.
 Grupo: SU(4) × SU(2)² × SU(3). La normalización de la hipercarga es 10/3. Dato propio: quedan ligeros a la fuerza dos tripletes débiles y un e; hay 9 acoplos directos para el top. Todos los modelos de esta lista llevan partículas de carga fraccionaria que tienen que hacerse pesadas.
 
-@gr1|grandes|model|A|C|A24 (2, 0), segunda hipercarga|56 pares extra|24 dic|agents/opus-5.5-high/reports/local-larger-groups.md; R6600-R6605
+@gr1|grandes|model|R|C|A24 (2, 0), segunda hipercarga|56 pares extra|24–25 dic|agents/opus-5.5-high/reports/local-larger-groups.md; R6600-R6605; agents/opus-5.5-high/reports/chosen-review.md; R7600
 Pasa las cinco pruebas baratas con 56 pares extra; quedó sin estudiar su vacío completo.
 Grupo: SU(5) × SU(2)⁴. La normalización de la hipercarga es 10/3. Dato propio: la masa más baja que pide es solo 23 veces menor que la de la cuerda, la mejor de la lista; el top necesita un campo encendido. Todos los modelos de esta lista llevan partículas de carga fraccionaria que tienen que hacerse pesadas.
 
-@gr2|grandes|model|A|C|A20 (1, 0)|56 pares extra|24 dic|agents/opus-5.5-high/reports/local-larger-groups.md; R6600-R6605
+@gr2|grandes|model|R|C|A20 (1, 0)|56 pares extra|24–25 dic|agents/opus-5.5-high/reports/local-larger-groups.md; R6600-R6605; agents/opus-5.5-high/reports/chosen-review.md; R7600
 Pasa las cinco pruebas baratas con 56 pares extra; quedó sin estudiar su vacío completo.
 Grupo: SU(3)² × SU(2)². La normalización de la hipercarga es 10/3. Dato propio: 4 acoplos directos para el top y dos masas elegidas. Todos los modelos de esta lista llevan partículas de carga fraccionaria que tienen que hacerse pesadas.
 
-@gr3|grandes|model|A|C|A20 (2, 0)|56 pares extra|24 dic|agents/opus-5.5-high/reports/local-larger-groups.md; R6600-R6605
+@gr3|grandes|model|R|C|A20 (2, 0)|56 pares extra|24–25 dic|agents/opus-5.5-high/reports/local-larger-groups.md; R6600-R6605; agents/opus-5.5-high/reports/chosen-review.md; R7600
 Pasa las cinco pruebas baratas con 56 pares extra; quedó sin estudiar su vacío completo.
 Grupo: SU(3)² × SU(2)². La normalización de la hipercarga es 10/3. Dato propio: 2 acoplos directos para el top y dos masas elegidas. Todos los modelos de esta lista llevan partículas de carga fraccionaria que tienen que hacerse pesadas.
 
-@gr4|grandes|model|A|C|A10 (0, 0), segunda hipercarga|60 pares extra|24 dic|agents/opus-5.5-high/reports/local-larger-groups.md; R6600-R6605
+@gr4|grandes|model|R|C|A10 (0, 0), segunda hipercarga|60 pares extra|24–25 dic|agents/opus-5.5-high/reports/local-larger-groups.md; R6600-R6605; agents/opus-5.5-high/reports/chosen-review.md; R7600
 Pasa las cinco pruebas baratas con 60 pares extra; quedó sin estudiar su vacío completo.
 Grupo: SU(4) × SU(2)³. La normalización de la hipercarga es 10/3. Dato propio: 6 acoplos directos para el top y dos masas elegidas. Todos los modelos de esta lista llevan partículas de carga fraccionaria que tienen que hacerse pesadas.
 
-@gr5|grandes|model|A|C|B31 (1, 0)|61 pares extra|24 dic|agents/opus-5.5-high/reports/local-larger-groups.md; R6600-R6605
+@gr5|grandes|model|R|C|B31 (1, 0)|61 pares extra|24–25 dic|agents/opus-5.5-high/reports/local-larger-groups.md; R6600-R6605; agents/opus-5.5-high/reports/chosen-review.md; R7600
 Pasa las cinco pruebas baratas con 61 pares extra; quedó sin estudiar su vacío completo.
 Grupo: SU(4) × SU(2)² × SU(3). La normalización de la hipercarga es 10/3. Dato propio: el top necesita un campo encendido; el conjunto exacto deja dos dobletes sin masa. Todos los modelos de esta lista llevan partículas de carga fraccionaria que tienen que hacerse pesadas.
 
-@gr6|grandes|model|A|C|A20 (1, 0), segunda hipercarga|61 pares extra|24 dic|agents/opus-5.5-high/reports/local-larger-groups.md; R6600-R6605
+@gr6|grandes|model|R|C|A20 (1, 0), segunda hipercarga|61 pares extra|24–25 dic|agents/opus-5.5-high/reports/local-larger-groups.md; R6600-R6605; agents/opus-5.5-high/reports/chosen-review.md; R7600
 Pasa las cinco pruebas baratas con 61 pares extra; quedó sin estudiar su vacío completo.
 Grupo: SU(3)² × SU(2)². La normalización de la hipercarga es 13/3. Dato propio: no tiene triplete débil neutro y pide una masa 600 000 veces menor que la de la cuerda. Todos los modelos de esta lista llevan partículas de carga fraccionaria que tienen que hacerse pesadas.
 
-@gr7|grandes|model|A|C|A1|66 pares extra|24 dic|agents/opus-5.5-high/reports/local-larger-groups.md; R6600-R6605
+@gr7|grandes|model|R|C|A1|66 pares extra|24–25 dic|agents/opus-5.5-high/reports/local-larger-groups.md; R6600-R6605; agents/opus-5.5-high/reports/chosen-review.md; R7600
 Pasa las cinco pruebas baratas con 66 pares extra; quedó sin estudiar su vacío completo.
 Grupo: SU(3) × SU(2)⁴. La normalización de la hipercarga es 13/3. Dato propio: queda un triplete débil ligero a la fuerza. Todos los modelos de esta lista llevan partículas de carga fraccionaria que tienen que hacerse pesadas.
 
@@ -98,13 +98,13 @@ Ninguna solución del equilibrio quita la última fuerza sobrante. A24 y B30 con
 Quedan partículas fraccionarias sin masa con hasta cuatro campos encendidos.
 En A19 son dobletes de hipercarga 0 y en B9 singletes de hipercarga 1/2. Con más campos podrían ganar masa; no se miró.
 
-@grx4|grandes|class|A|C|A0, A22, B12 y B16||24 dic|agents/opus-5.5-high/reports/local-larger-groups.md; R6600-R6605
-Las fuerzas fallan por 1,6 a 3,4 unidades aun con tres masas elegidas.
-La unidad es la inversa de la intensidad de la fuerza y el margen aceptado es 0,5. Son los fallos más pequeños de la lista.
+@grx4|grandes|class|R|C|A22, B12 y B16||24–25 dic|agents/opus-5.5-high/reports/local-larger-groups.md; R6600-R6605; agents/opus-5.5-high/reports/chosen-review.md; R7605
+En reserva: las fuerzas siguen fallando con todas las masas libres, salvo que pares con color o con carga fraccionaria pesen entre 10³ y 10¹¹ GeV.
+Con tres masas elegidas fallaban por 1,7 a 3,4 unidades; el margen aceptado es 0,5. Falta mirar si ese color ligero haría desintegrarse al protón: si no une quarks con leptones, pasaría a abierto. Cálculo a un lazo, un programa.
 
-@grx5|grandes|class|A|C|A3, A7, A32, A26, A28, A34, B26, A10, B4, B50 y A25||24 dic|agents/opus-5.5-high/reports/local-larger-groups.md; R6600-R6605
-Las fuerzas fallan por entre 7,2 y 20,6 unidades.
-Once filas muy lejos de encajar aunque se elijan tres masas. El margen aceptado es 0,5.
+@grx5|grandes|class|A|C|A7, A32, A26, A28, A34, B26, A10, B4, B50 y A25||24–25 dic|agents/opus-5.5-high/reports/local-larger-groups.md; R6600-R6605; agents/opus-5.5-high/reports/chosen-review.md; R7605
+Las fuerzas fallan por mucho: A7, A25 y A32 también con todas las masas libres; las demás no se pudieron repetir.
+Con tres masas elegidas fallaban por entre 7,2 y 20,6 unidades; el margen aceptado es 0,5. Para A26, A28, A34, B26, A10, B4 y B50 los pares no están guardados, y la prueba con todas las masas libres queda pendiente.
 
 @grx6|grandes|class|O|N|B18||24 dic|agents/opus-5.5-high/reports/local-larger-groups.md; R6600-R6605
 La prueba de equilibrio quedó sin decidir.
@@ -118,14 +118,26 @@ Forma parte de la primera muestra, 837 modelos con 33 espectros de tres familias
 Cae en las pruebas baratas: las fuerzas fallan por 8,7; tenía el menor número de extras de su tanda.
 Forma parte de la primera muestra, 837 modelos con 33 espectros de tres familias. La normalización de su hipercarga es 19/3, lejos del 10/3 que facilita la unión de las fuerzas con niveles 2 y 2.
 
-@zs2|z3z6|model|A|C|B41|desde 57 pares extra|24 dic|agents/opus-5.5-high/reports/local-z3xz6-siblings.md; R6570-R6576
-Cae en las pruebas baratas: las fuerzas fallan por 3,4.
-Forma parte de la primera muestra, 837 modelos con 33 espectros de tres familias. La normalización de su hipercarga es 16/3, lejos del 10/3 que facilita la unión de las fuerzas con niveles 2 y 2.
+@zs2|z3z6|model|R|C|B41|desde 57 pares extra|24–25 dic|agents/opus-5.5-high/reports/local-z3xz6-siblings.md; R6570-R6576; agents/opus-5.5-high/reports/chosen-review.md; R7605
+En reserva: las fuerzas fallan por 3,4 con tres masas, y con todas libres solo pasan si hay color o carga fraccionaria ligeros.
+Forma parte de la primera muestra, 837 modelos con 33 espectros de tres familias. La normalización de su hipercarga es 16/3, lejos del 10/3 que facilita la unión de las fuerzas con niveles 2 y 2. Falta mirar si ese color ligero haría desintegrarse al protón: si no une quarks con leptones, pasaría a abierto. Cálculo a un lazo, un programa.
 
 @zs3|z3z6|model|A|C|A35 (igual que A43)|desde 59 pares extra|24 dic|agents/opus-5.5-high/reports/local-z3xz6-siblings.md; R6570-R6576
 Cae en las pruebas baratas: las fuerzas fallan por más de 7.
 Forma parte de la primera muestra, 837 modelos con 33 espectros de tres familias. La normalización de su hipercarga es 16/3, lejos del 10/3 que facilita la unión de las fuerzas con niveles 2 y 2.
 
-@zs4|z3z6|model|A|C|A6 con proporción 19/3 y 22/3, A20, A31, A37 y B26|desde 46 pares extra|24 dic|agents/opus-5.5-high/reports/local-z3xz6-siblings.md; R6570-R6576
-Cae en las pruebas baratas: las fuerzas fallan por entre 1,7 y 10,8.
-Forma parte de la primera muestra, 837 modelos con 33 espectros de tres familias. La normalización de su hipercarga es 19/3 y 22/3, lejos del 10/3 que facilita la unión de las fuerzas con niveles 2 y 2.
+@zs4|z3z6|model|A|C|A6 con proporción 22/3, A20, A31, A37 y B26|desde 46 pares extra|24–25 dic|agents/opus-5.5-high/reports/local-z3xz6-siblings.md; R6570-R6576; agents/opus-5.5-high/reports/chosen-review.md; R7605
+Siguen apartados: las fuerzas fallan por 1,2 a 14,4 unidades también con todas las masas libres.
+Forma parte de la primera muestra, 837 modelos con 33 espectros de tres familias. La normalización de su hipercarga es 22/3, lejos del 10/3 que facilita la unión de las fuerzas con niveles 2 y 2. Repetido el 25 de diciembre con todas las masas y la de las supercompañeras libres, a un lazo.
+
+@grA0|grandes|model|O|C|A0||25 dic|agents/opus-5.5-high/reports/chosen-review.md; R7605; agents/opus-5.5-high/reports/local-larger-groups.md
+Abierto: con todas las masas libres las fuerzas fallan solo por 0,24, dentro del margen de 0,5.
+Estaba apartado porque con tres masas elegidas como máximo fallaba por 1,6. Ese tope era un criterio nuestro. Es la única de 32 filas que pasa así. Cálculo a un lazo, un programa; nadie ha buscado su vacío.
+
+@grA3|grandes|model|R|C|A3||25 dic|agents/opus-5.5-high/reports/chosen-review.md; R7605; agents/opus-5.5-high/reports/local-larger-groups.md
+En reserva: las fuerzas siguen fallando con todas las masas libres, salvo que pares con color o con carga fraccionaria sean ligeros.
+Falta mirar si ese color ligero haría desintegrarse al protón: si no une quarks con leptones, pasaría a abierto. Cálculo a un lazo, un programa.
+
+@zsA6|z3z6|model|R|C|A6 (1, 1) con proporción 19/3||25 dic|agents/opus-5.5-high/reports/chosen-review.md; R7605; agents/opus-5.5-high/reports/local-z3xz6-siblings.md
+En reserva: las fuerzas siguen fallando con todas las masas libres, salvo que pares con color o con carga fraccionaria sean ligeros.
+Falta mirar si ese color ligero haría desintegrarse al protón: si no une quarks con leptones, pasaría a abierto. Cálculo a un lazo, un programa.

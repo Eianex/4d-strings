@@ -1,0 +1,106 @@
+{
+ "vevs": 32,
+ "parameters: Cartan (rank of the charges), hidden root generators": [
+  18,
+  16
+ ],
+ "rank on the vevs": 24,
+ "singular values around the gap (relative)": [
+  0.15282957190117927,
+  0.11083275609456278,
+  4.460607223910017e-16,
+  1.0646338789819911e-16
+ ],
+ "unbroken generators": 10,
+ "unbroken Cartan directions": 5,
+ "hidden roots whose generators annihilate the vevs": [
+  2
+ ],
+ "hidden roots that enter an unbroken generator (largest coefficient)": {
+  "0": 0.7152977248372344,
+  "1": 0.2647538873401365,
+  "2": 0.6714052544982414,
+  "3": 0.4364266341285725
+ },
+ "rank of the unbroken generators on the fields with Standard Model charge": 4,
+ "of it beyond the Cartan generators of the Standard Model (0 = exactly the Standard Model group on charged fields; colour and weak roots act on no vev)": 0,
+ "6Y of the hidden roots": [
+  0,
+  0,
+  0,
+  0,
+  6,
+  0,
+  6,
+  0
+ ],
+ "norm of E phi by hidden root, times M_s in GeV": {
+  "0": 2.002504312737518e+17,
+  "1": 3.8451986022871674e+17,
+  "2": 0.0,
+  "3": 3.2826100542858963e+17,
+  "4": 6.714647505926054e+17,
+  "5": 6.722899511781924e+17,
+  "6": 6.721379022412877e+17,
+  "7": 2.799659251321223e+17
+ },
+ "broken generators (gauge directions in the space of all fields)": 24,
+ "gauge directions inside the support of the 32 vevs": 16,
+ "Jacobian of F and D on the support: real unknowns, singular values over the largest (last 40, log10)": [
+  64,
+  [
+   -1.6,
+   -1.6,
+   -1.9,
+   -1.9,
+   -16.4,
+   -16.6,
+   -16.7,
+   -16.8,
+   -16.8,
+   -17.0,
+   -17.0,
+   -17.1,
+   -17.1,
+   -17.2,
+   -17.2,
+   -17.2,
+   -17.4,
+   -17.5,
+   -17.5,
+   -17.5,
+   -17.6,
+   -17.7,
+   -17.8,
+   -17.9,
+   -18.0,
+   -18.0,
+   -18.1,
+   -19.3,
+   -19.7,
+   -20.7,
+   -23.5,
+   -24.3,
+   -24.4,
+   -24.7,
+   -25.5,
+   -27.2,
+   -27.8,
+   -34.1,
+   -34.4,
+   -35.9
+  ]
+ ],
+ "null directions with threshold 1e-06: all, not gauge": [
+  36,
+  20
+ ],
+ "null directions with threshold 1e-09: all, not gauge": [
+  36,
+  20
+ ],
+ "null directions with threshold 1e-12: all, not gauge": [
+  36,
+  20
+ ]
+}

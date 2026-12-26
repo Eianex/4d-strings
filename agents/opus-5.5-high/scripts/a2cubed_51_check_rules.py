@@ -6,11 +6,17 @@ Input: data/a2cubed_51_check_fields.json only (labels, no rules). For n fields o
   H  m_i = sum r_i / 6 - 1 is an integer >= 0 (sum m = n - 3 follows: every chiral field has sum r = 6);
   P  minus the sum of the right momenta is a sum of m_i roots of plane i, all from the three roots in dbar X_i;
   N  if every sector is N-even the N-odd parts close for some choice of images, with the odd parts of those roots;
-  I  the hidden SU(2) weights add up to 0 (inside G) and no single multiplet carries more than half of the spin.
+  I  hidden invariance. RULE_I = "exact" (default since task rule-i-audit, 25 December 2026): the monomial lies in an invariant of the
+     whole hidden group, computed on full multiplets (hidden_exact.py). RULE_I = "shortcut": the old rule, kept ONLY to reproduce old
+     tables: the hidden weights add up to 0 (inside G) and no single multiplet carries more than half of the spin. The shortcut is
+     WRONG: it removes true invariants when one multiplet alone forms a singlet (bidoublet determinant, square of a triplet) or when
+     copies of a multiplet charged under two factors are contracted antisymmetrically (reports local-b565-second, local-551d-second,
+     rule-i-audit). RULE_I = "off": no hidden test beyond G. The environment variable RULE_I sets the default.
 """
 
 import itertools
 import json
+import os
 from collections import defaultdict
 from functools import lru_cache
 from pathlib import Path
@@ -18,6 +24,7 @@ from pathlib import Path
 import numpy as np
 
 DATA = Path(__file__).resolve().parents[1] / "data"
+RULE_I = os.environ.get("RULE_I", "exact")                             # "exact", "shortcut" (old, wrong) or "off"
 U = 432
 NAMES = {(0, 1, 1, 1): "Q", (1, 0, 1, -1): "Qb", (1, 0, 0, -4): "u", (0, 1, 0, 4): "ub", (1, 0, 0, 2): "d", (0, 1, 0, -2): "db",
          (0, 0, 1, -3): "L", (0, 0, 1, 3): "H", (0, 0, 0, 6): "e", (0, 0, 0, -6): "eb", (0, 0, 2, 0): "W3",
@@ -109,13 +116,31 @@ class Content:
                     have = {tuple(x + s * y for x, y in zip(z, o, strict=True)) for z in have for s in (1, -1)}
             if not any(not any(z[:22]) and z[22:] in goal for z in have):
                 return "N" if why else False
+        if RULE_I == "exact":
+            if not self.hidden().inside(idx):
+                return "I" if why else False
+        elif RULE_I == "shortcut" and self.shortcut(idx):
+            return "I" if why else False
+        else:
+            assert RULE_I in ("exact", "shortcut", "off"), RULE_I
+        return "" if why else True
+
+    def hidden(self):
+        if getattr(self, "_hidden", None) is None:
+            import hidden_exact
+
+            self._hidden = hidden_exact.Group(self, "hidden")
+        return self._hidden
+
+    def shortcut(self, idx):
+        """The old rule I (wrong, see the header): True if it would remove the term."""
         for c in range(self.hw.shape[1]):
             spin = defaultdict(int)
             for i in idx:
                 spin[self.id[i][0]] += abs(int(self.hw[i, c]))
             if 2 * max(spin.values()) > sum(spin.values()) and self.symmetric(idx):
-                return "I" if why else False
-        return "" if why else True
+                return True
+        return False
 
     def symmetric(self, idx):
         """True if repeated multiplets are the same Standard Model component (then their spins add up)."""

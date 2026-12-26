@@ -1,0 +1,2257 @@
+{
+ "fields": {
+  "(0, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    0,
+    0
+   ],
+   "r": [
+    6,
+    0,
+    0
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.0,
+   "hidden doublet": true
+  },
+  "(0, 2)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    0,
+    0
+   ],
+   "r": [
+    6,
+    0,
+    0
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.28443543982058067,
+   "hidden doublet": true
+  },
+  "(0, 5)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    0,
+    0
+   ],
+   "r": [
+    6,
+    0,
+    0
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.0,
+   "hidden doublet": false
+  },
+  "(1, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    0,
+    0
+   ],
+   "r": [
+    6,
+    0,
+    0
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.0,
+   "hidden doublet": false
+  },
+  "(2, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    0,
+    0
+   ],
+   "r": [
+    6,
+    0,
+    0
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.2133164902087086,
+   "hidden doublet": false
+  },
+  "(3, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    0,
+    0
+   ],
+   "r": [
+    6,
+    0,
+    0
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.27101677093760895,
+   "hidden doublet": false
+  },
+  "(4, 1)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    0,
+    0
+   ],
+   "r": [
+    0,
+    6,
+    0
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.131316946507826,
+   "hidden doublet": true
+  },
+  "(4, 2)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    0,
+    0
+   ],
+   "r": [
+    0,
+    6,
+    0
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.0,
+   "hidden doublet": true
+  },
+  "(9, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    0,
+    0
+   ],
+   "r": [
+    0,
+    6,
+    0
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 7.371826620021751e-05,
+   "hidden doublet": false
+  },
+  "(10, 1)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    0,
+    0
+   ],
+   "r": [
+    0,
+    0,
+    6
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.0,
+   "hidden doublet": false
+  },
+  "(20, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    0,
+    1
+   ],
+   "r": [
+    4,
+    2,
+    0
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.0,
+   "hidden doublet": false
+  },
+  "(23, 1)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    0,
+    2
+   ],
+   "r": [
+    2,
+    4,
+    0
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.0,
+   "hidden doublet": false
+  },
+  "(23, 2)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    0,
+    2
+   ],
+   "r": [
+    2,
+    4,
+    0
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.0,
+   "hidden doublet": true
+  },
+  "(23, 4)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    0,
+    2
+   ],
+   "r": [
+    2,
+    4,
+    0
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.0,
+   "hidden doublet": true
+  },
+  "(27, 2)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    0,
+    2
+   ],
+   "r": [
+    2,
+    4,
+    0
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.006024034344807596,
+   "hidden doublet": false
+  },
+  "(28, 1)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    0,
+    2
+   ],
+   "r": [
+    2,
+    4,
+    0
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.0,
+   "hidden doublet": false
+  },
+  "(31, 1)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    1,
+    1
+   ],
+   "r": [
+    3,
+    1,
+    2
+   ],
+   "twist field (N-odd sector)": true,
+   "oscillator state": false,
+   "|vev|": 0.18458563239096556,
+   "hidden doublet": true
+  },
+  "(31, 2)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    1,
+    1
+   ],
+   "r": [
+    3,
+    1,
+    2
+   ],
+   "twist field (N-odd sector)": true,
+   "oscillator state": false,
+   "|vev|": 0.0,
+   "hidden doublet": true
+  },
+  "(33, 1)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    1,
+    1
+   ],
+   "r": [
+    3,
+    1,
+    2
+   ],
+   "twist field (N-odd sector)": true,
+   "oscillator state": false,
+   "|vev|": 0.05892997152172099,
+   "hidden doublet": false
+  },
+  "(35, 1)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    1,
+    1
+   ],
+   "r": [
+    3,
+    1,
+    2
+   ],
+   "twist field (N-odd sector)": true,
+   "oscillator state": false,
+   "|vev|": 0.30030180436854226,
+   "hidden doublet": false
+  },
+  "(48, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    1,
+    2
+   ],
+   "r": [
+    1,
+    3,
+    2
+   ],
+   "twist field (N-odd sector)": true,
+   "oscillator state": false,
+   "|vev|": 0.13320802494629724,
+   "hidden doublet": false
+  },
+  "(52, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    1,
+    2
+   ],
+   "r": [
+    1,
+    3,
+    2
+   ],
+   "twist field (N-odd sector)": true,
+   "oscillator state": false,
+   "|vev|": 0.0,
+   "hidden doublet": false
+  },
+  "(54, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    1,
+    2
+   ],
+   "r": [
+    1,
+    3,
+    2
+   ],
+   "twist field (N-odd sector)": true,
+   "oscillator state": false,
+   "|vev|": 0.050520164638207604,
+   "hidden doublet": false
+  },
+  "(56, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    1,
+    2
+   ],
+   "r": [
+    1,
+    3,
+    2
+   ],
+   "twist field (N-odd sector)": true,
+   "oscillator state": false,
+   "|vev|": 0.05379292624218782,
+   "hidden doublet": false
+  },
+  "(57, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    2,
+    1
+   ],
+   "r": [
+    2,
+    0,
+    4
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.0020504267445601333,
+   "hidden doublet": false
+  },
+  "(58, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    2,
+    1
+   ],
+   "r": [
+    2,
+    0,
+    4
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.0,
+   "hidden doublet": false
+  },
+  "(59, 2)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    2,
+    1
+   ],
+   "r": [
+    2,
+    0,
+    4
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 2.380174145303022e-05,
+   "hidden doublet": false
+  },
+  "(60, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    2,
+    1
+   ],
+   "r": [
+    2,
+    0,
+    4
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 1.3965231342818298e-06,
+   "hidden doublet": false
+  },
+  "(61, 1)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    2,
+    1
+   ],
+   "r": [
+    2,
+    0,
+    4
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.3168626262961004,
+   "hidden doublet": false
+  },
+  "(62, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    2,
+    1
+   ],
+   "r": [
+    2,
+    0,
+    4
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.0,
+   "hidden doublet": false
+  },
+  "(64, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    2,
+    1
+   ],
+   "r": [
+    2,
+    0,
+    4
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 8.171000024248743e-05,
+   "hidden doublet": false
+  },
+  "(65, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    2,
+    1
+   ],
+   "r": [
+    2,
+    0,
+    4
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.014952835412933465,
+   "hidden doublet": false
+  },
+  "(67, 1)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    2,
+    2
+   ],
+   "r": [
+    0,
+    2,
+    4
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.15028547927673164,
+   "hidden doublet": false
+  },
+  "(69, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    2,
+    2
+   ],
+   "r": [
+    0,
+    2,
+    4
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.013666593440449097,
+   "hidden doublet": false
+  },
+  "(70, 1)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    2,
+    2
+   ],
+   "r": [
+    0,
+    2,
+    4
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 8.88665344723222e-05,
+   "hidden doublet": false
+  },
+  "(72, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    2,
+    2
+   ],
+   "r": [
+    0,
+    2,
+    4
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.19361415973645585,
+   "hidden doublet": false
+  },
+  "(73, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    2,
+    2
+   ],
+   "r": [
+    0,
+    2,
+    4
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.24598512908323905,
+   "hidden doublet": false
+  },
+  "(76, 2)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    3,
+    0
+   ],
+   "r": [
+    3,
+    3,
+    0
+   ],
+   "twist field (N-odd sector)": true,
+   "oscillator state": false,
+   "|vev|": 0.01226728250087297,
+   "hidden doublet": false
+  },
+  "(79, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    3,
+    0
+   ],
+   "r": [
+    3,
+    3,
+    0
+   ],
+   "twist field (N-odd sector)": true,
+   "oscillator state": false,
+   "|vev|": 1.12233968864575e-05,
+   "hidden doublet": false
+  },
+  "(80, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    3,
+    0
+   ],
+   "r": [
+    3,
+    3,
+    0
+   ],
+   "twist field (N-odd sector)": true,
+   "oscillator state": false,
+   "|vev|": 0.014886415355566163,
+   "hidden doublet": false
+  },
+  "(87, 1)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    4,
+    0
+   ],
+   "r": [
+    2,
+    2,
+    2
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 9.12165471318739e-05,
+   "hidden doublet": false
+  },
+  "(90, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    4,
+    0
+   ],
+   "r": [
+    2,
+    2,
+    2
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.1288151483146199,
+   "hidden doublet": false
+  },
+  "(91, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    4,
+    0
+   ],
+   "r": [
+    2,
+    2,
+    2
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.18468810760897186,
+   "hidden doublet": false
+  },
+  "(92, 1)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    4,
+    0
+   ],
+   "r": [
+    2,
+    2,
+    2
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.2883708782670984,
+   "hidden doublet": true
+  },
+  "(92, 2)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    4,
+    0
+   ],
+   "r": [
+    2,
+    2,
+    2
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.0,
+   "hidden doublet": true
+  },
+  "(94, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    4,
+    0
+   ],
+   "r": [
+    2,
+    2,
+    2
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.14818541472400257,
+   "hidden doublet": false
+  },
+  "(101, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    4,
+    0
+   ],
+   "r": [
+    2,
+    2,
+    2
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.0,
+   "hidden doublet": true
+  },
+  "(101, 1)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    4,
+    0
+   ],
+   "r": [
+    2,
+    2,
+    2
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.0,
+   "hidden doublet": true
+  },
+  "(104, 1)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    4,
+    0
+   ],
+   "r": [
+    2,
+    2,
+    2
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.0,
+   "hidden doublet": false
+  },
+  "(110, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    4,
+    1
+   ],
+   "r": [
+    0,
+    4,
+    2
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.0,
+   "hidden doublet": false
+  },
+  "(111, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    4,
+    1
+   ],
+   "r": [
+    0,
+    4,
+    2
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.22353536735157495,
+   "hidden doublet": false
+  },
+  "(112, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    4,
+    1
+   ],
+   "r": [
+    0,
+    4,
+    2
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.005003097339257065,
+   "hidden doublet": false
+  },
+  "(113, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    4,
+    1
+   ],
+   "r": [
+    0,
+    4,
+    2
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.00011040260302013246,
+   "hidden doublet": false
+  },
+  "(115, 1)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    4,
+    1
+   ],
+   "r": [
+    0,
+    4,
+    2
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.0,
+   "hidden doublet": true
+  },
+  "(115, 2)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    4,
+    1
+   ],
+   "r": [
+    0,
+    4,
+    2
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.0,
+   "hidden doublet": true
+  },
+  "(116, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    4,
+    1
+   ],
+   "r": [
+    0,
+    4,
+    2
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.0,
+   "hidden doublet": false
+  },
+  "(120, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    4,
+    2
+   ],
+   "r": [
+    4,
+    0,
+    2
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.1383715619207441,
+   "hidden doublet": false
+  },
+  "(121, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    4,
+    2
+   ],
+   "r": [
+    4,
+    0,
+    2
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.0,
+   "hidden doublet": true
+  },
+  "(121, 1)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    4,
+    2
+   ],
+   "r": [
+    4,
+    0,
+    2
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.2314524576061408,
+   "hidden doublet": true
+  },
+  "(123, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    4,
+    2
+   ],
+   "r": [
+    4,
+    0,
+    2
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.25211156871146717,
+   "hidden doublet": false
+  },
+  "(124, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    4,
+    2
+   ],
+   "r": [
+    4,
+    0,
+    2
+   ],
+   "twist field (N-odd sector)": false,
+   "oscillator state": false,
+   "|vev|": 0.0,
+   "hidden doublet": false
+  },
+  "(131, 0)": {
+   "sector (theta power mod 6, second label mod 3)": [
+    5,
+    0
+   ],
+   "r": [
+    1,
+    1,
+    4
+   ],
+   "twist field (N-odd sector)": true,
+   "oscillator state": false,
+   "|vev|": 0.26799894739085517,
+   "hidden doublet": false
+  }
+ },
+ "monomials": {
+  "A": {
+   "monomial": "(3, 0) (35, 1) (48, 0) (61, 1) (64, 0) (111, 0) (113, 0) (123, 0)",
+   "degree": 8,
+   "twist fields": 2,
+   "sectors": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ]
+   ],
+   "m (picture changes per plane)": [
+    2,
+    1,
+    2
+   ],
+   "passes all rules of the table": true,
+   "tied by the hidden root to": [],
+   "zero rule": "not zero by the rule (some assignment closes)",
+   "coefficient in the draw of the point (not a result)": [
+    -0.9829,
+    0.6846
+   ],
+   "exact value known": false
+  },
+  "B": {
+   "monomial": "(35, 1)^2 (48, 0)^2 (57, 0)^2 (73, 0)^2",
+   "degree": 8,
+   "twist fields": 4,
+   "sectors": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "m (picture changes per plane)": [
+    1,
+    1,
+    3
+   ],
+   "passes all rules of the table": true,
+   "tied by the hidden root to": [],
+   "zero rule": "zero by the level sums",
+   "coefficient in the draw of the point (not a result)": [
+    -1.2181,
+    -0.3091
+   ],
+   "exact value known": false
+  },
+  "C": {
+   "monomial": "(2, 0) (4, 2) (31, 1) (33, 1) (54, 0) (69, 0) (80, 0) (91, 0)",
+   "degree": 8,
+   "twist fields": 4,
+   "sectors": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "m (picture changes per plane)": [
+    2,
+    2,
+    1
+   ],
+   "passes all rules of the table": true,
+   "tied by the hidden root to": [
+    {
+     "monomial": "(2, 0) (4, 1) (31, 2) (33, 1) (54, 0) (69, 0) (80, 0) (91, 0)",
+     "coefficient / coefficient of the monomial": [
+      -1.0,
+      -0.0
+     ],
+     "same ratio in a second draw (then it is fixed by the hidden root)": true
+    }
+   ],
+   "zero rule": "not zero by the rule",
+   "coefficient in the draw of the point (not a result)": [
+    -0.9317,
+    -0.1649
+   ],
+   "exact value known": false
+  },
+  "D": {
+   "monomial": "(31, 1) (35, 1) (48, 0) (57, 0) (69, 0) (73, 0) (92, 2) (131, 0)",
+   "degree": 8,
+   "twist fields": 4,
+   "sectors": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "m (picture changes per plane)": [
+    1,
+    1,
+    3
+   ],
+   "passes all rules of the table": true,
+   "tied by the hidden root to": [
+    {
+     "monomial": "(31, 2) (35, 1) (48, 0) (57, 0) (69, 0) (73, 0) (92, 1) (131, 0)",
+     "coefficient / coefficient of the monomial": [
+      -1.0,
+      -0.0
+     ],
+     "same ratio in a second draw (then it is fixed by the hidden root)": true
+    }
+   ],
+   "zero rule": "not zero by the rule",
+   "coefficient in the draw of the point (not a result)": [
+    -0.2531,
+    -0.9469
+   ],
+   "exact value known": false
+  },
+  "E": {
+   "monomial": "(4, 1) (23, 4) (48, 0) (54, 0) (56, 0) (69, 0) (70, 1) (131, 0)",
+   "degree": 8,
+   "twist fields": 4,
+   "sectors": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "m (picture changes per plane)": [
+    0,
+    3,
+    2
+   ],
+   "passes all rules of the table": true,
+   "tied by the hidden root to": [
+    {
+     "monomial": "(4, 2) (23, 2) (48, 0) (54, 0) (56, 0) (69, 0) (70, 1) (131, 0)",
+     "coefficient / coefficient of the monomial": [
+      -1.0,
+      -0.0
+     ],
+     "same ratio in a second draw (then it is fixed by the hidden root)": true
+    }
+   ],
+   "zero rule": "not zero by the rule",
+   "coefficient in the draw of the point (not a result)": [
+    -0.4702,
+    -0.5133
+   ],
+   "exact value known": false
+  },
+  "F": {
+   "monomial": "(4, 1) (48, 0) (54, 0) (56, 0) (69, 0) (91, 0) (115, 2) (131, 0)",
+   "degree": 8,
+   "twist fields": 4,
+   "sectors": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "m (picture changes per plane)": [
+    0,
+    3,
+    2
+   ],
+   "passes all rules of the table": true,
+   "tied by the hidden root to": [
+    {
+     "monomial": "(4, 2) (48, 0) (54, 0) (56, 0) (69, 0) (91, 0) (115, 1) (131, 0)",
+     "coefficient / coefficient of the monomial": [
+      -1.0,
+      -0.0
+     ],
+     "same ratio in a second draw (then it is fixed by the hidden root)": true
+    }
+   ],
+   "zero rule": "not zero by the rule",
+   "coefficient in the draw of the point (not a result)": [
+    -0.241,
+    0.0194
+   ],
+   "exact value known": false
+  },
+  "degree 9, all on, 0": {
+   "monomial": "(0, 2) (2, 0) (4, 1) (35, 1) (48, 0) (61, 1) (73, 0)^2 (112, 0)",
+   "degree": 9,
+   "twist fields": 2,
+   "sectors": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "m (picture changes per plane)": [
+    2,
+    2,
+    2
+   ],
+   "passes all rules of the table": true,
+   "tied by the hidden root to": [
+    {
+     "monomial": "(0, 0) (2, 0) (4, 2) (35, 1) (48, 0) (61, 1) (73, 0)^2 (112, 0)",
+     "coefficient / coefficient of the monomial": [
+      -1.0,
+      -0.0
+     ],
+     "same ratio in a second draw (then it is fixed by the hidden root)": true
+    }
+   ],
+   "zero rule": "not zero by the rule (some assignment closes)",
+   "coefficient in the draw of the point (not a result)": [
+    -0.3952,
+    0.2931
+   ],
+   "exact value known": false
+  },
+  "degree 9, all on, 1": {
+   "monomial": "(0, 2) (3, 0) (4, 1) (35, 1) (48, 0) (59, 2) (69, 0) (70, 1) (112, 0)",
+   "degree": 9,
+   "twist fields": 2,
+   "sectors": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "m (picture changes per plane)": [
+    2,
+    2,
+    2
+   ],
+   "passes all rules of the table": true,
+   "tied by the hidden root to": [
+    {
+     "monomial": "(0, 0) (3, 0) (4, 2) (35, 1) (48, 0) (59, 2) (69, 0) (70, 1) (112, 0)",
+     "coefficient / coefficient of the monomial": [
+      -1.0,
+      -0.0
+     ],
+     "same ratio in a second draw (then it is fixed by the hidden root)": true
+    }
+   ],
+   "zero rule": "not zero by the rule (some assignment closes)",
+   "coefficient in the draw of the point (not a result)": [
+    -1.0865,
+    0.0777
+   ],
+   "exact value known": false
+  },
+  "degree 9, all on, 2": {
+   "monomial": "(0, 2) (3, 0) (4, 1) (35, 1) (48, 0) (61, 1) (72, 0) (73, 0) (112, 0)",
+   "degree": 9,
+   "twist fields": 2,
+   "sectors": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "m (picture changes per plane)": [
+    2,
+    2,
+    2
+   ],
+   "passes all rules of the table": true,
+   "tied by the hidden root to": [
+    {
+     "monomial": "(0, 0) (3, 0) (4, 2) (35, 1) (48, 0) (61, 1) (72, 0) (73, 0) (112, 0)",
+     "coefficient / coefficient of the monomial": [
+      -1.0,
+      -0.0
+     ],
+     "same ratio in a second draw (then it is fixed by the hidden root)": true
+    }
+   ],
+   "zero rule": "not zero by the rule (some assignment closes)",
+   "coefficient in the draw of the point (not a result)": [
+    0.6407,
+    -1.0853
+   ],
+   "exact value known": false
+  },
+  "degree 9, all on, 3": {
+   "monomial": "(2, 0) (3, 0) (33, 1) (35, 1) (60, 0) (61, 1) (94, 0) (111, 0) (112, 0)",
+   "degree": 9,
+   "twist fields": 2,
+   "sectors": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "m (picture changes per plane)": [
+    3,
+    1,
+    2
+   ],
+   "passes all rules of the table": true,
+   "tied by the hidden root to": [],
+   "zero rule": "not zero by the rule (some assignment closes)",
+   "coefficient in the draw of the point (not a result)": [
+    -0.7525,
+    0.0577
+   ],
+   "exact value known": false
+  },
+  "degree 9, all on, 4": {
+   "monomial": "(2, 0) (31, 1) (33, 1) (35, 1) (56, 0) (73, 0) (111, 0) (121, 1) (123, 0)",
+   "degree": 9,
+   "twist fields": 4,
+   "sectors": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     2
+    ]
+   ],
+   "m (picture changes per plane)": [
+    3,
+    1,
+    2
+   ],
+   "passes all rules of the table": true,
+   "tied by the hidden root to": [
+    {
+     "monomial": "(2, 0) (31, 2) (33, 1) (35, 1) (56, 0) (73, 0) (111, 0) (121, 0) (123, 0)",
+     "coefficient / coefficient of the monomial": [
+      -1.0,
+      0.0
+     ],
+     "same ratio in a second draw (then it is fixed by the hidden root)": true
+    }
+   ],
+   "zero rule": "not zero by the rule",
+   "coefficient in the draw of the point (not a result)": [
+    0.2156,
+    0.1806
+   ],
+   "exact value known": false
+  },
+  "degree 9, all on, 5": {
+   "monomial": "(2, 0) (33, 1) (35, 1) (56, 0) (67, 1) (73, 0) (80, 0) (94, 0) (111, 0)",
+   "degree": 9,
+   "twist fields": 4,
+   "sectors": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "m (picture changes per plane)": [
+    2,
+    2,
+    2
+   ],
+   "passes all rules of the table": true,
+   "tied by the hidden root to": [],
+   "zero rule": "not zero by the rule",
+   "coefficient in the draw of the point (not a result)": [
+    0.191,
+    0.8351
+   ],
+   "exact value known": false
+  },
+  "degree 9, all on, 6": {
+   "monomial": "(2, 0) (35, 1) (48, 0) (61, 1) (73, 0)^2 (79, 0) (80, 0) (112, 0)",
+   "degree": 9,
+   "twist fields": 4,
+   "sectors": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "m (picture changes per plane)": [
+    2,
+    2,
+    2
+   ],
+   "passes all rules of the table": true,
+   "tied by the hidden root to": [],
+   "zero rule": "not zero by the rule",
+   "coefficient in the draw of the point (not a result)": [
+    -0.465,
+    -1.0691
+   ],
+   "exact value known": false
+  },
+  "degree 9, all on, 7": {
+   "monomial": "(3, 0) (31, 1) (33, 1) (35, 1) (56, 0) (72, 0) (111, 0) (121, 1) (123, 0)",
+   "degree": 9,
+   "twist fields": 4,
+   "sectors": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     2
+    ]
+   ],
+   "m (picture changes per plane)": [
+    3,
+    1,
+    2
+   ],
+   "passes all rules of the table": true,
+   "tied by the hidden root to": [
+    {
+     "monomial": "(3, 0) (31, 2) (33, 1) (35, 1) (56, 0) (72, 0) (111, 0) (121, 0) (123, 0)",
+     "coefficient / coefficient of the monomial": [
+      -1.0,
+      0.0
+     ],
+     "same ratio in a second draw (then it is fixed by the hidden root)": true
+    }
+   ],
+   "zero rule": "not zero by the rule",
+   "coefficient in the draw of the point (not a result)": [
+    -0.0483,
+    0.4025
+   ],
+   "exact value known": false
+  },
+  "degree 9, all on, 8": {
+   "monomial": "(3, 0) (33, 1) (35, 1) (56, 0) (67, 1) (72, 0) (80, 0) (94, 0) (111, 0)",
+   "degree": 9,
+   "twist fields": 4,
+   "sectors": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "m (picture changes per plane)": [
+    2,
+    2,
+    2
+   ],
+   "passes all rules of the table": true,
+   "tied by the hidden root to": [],
+   "zero rule": "not zero by the rule",
+   "coefficient in the draw of the point (not a result)": [
+    0.3006,
+    -1.4155
+   ],
+   "exact value known": false
+  },
+  "degree 9, all on, 9": {
+   "monomial": "(3, 0) (35, 1) (48, 0) (56, 0) (59, 2) (69, 0) (80, 0) (87, 1) (111, 0)",
+   "degree": 9,
+   "twist fields": 4,
+   "sectors": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "m (picture changes per plane)": [
+    2,
+    2,
+    2
+   ],
+   "passes all rules of the table": true,
+   "tied by the hidden root to": [],
+   "zero rule": "not zero by the rule",
+   "coefficient in the draw of the point (not a result)": [
+    -0.7069,
+    0.194
+   ],
+   "exact value known": false
+  },
+  "degree 9, all on, 10": {
+   "monomial": "(3, 0) (35, 1) (48, 0) (56, 0) (59, 2) (69, 0) (80, 0) (91, 0) (113, 0)",
+   "degree": 9,
+   "twist fields": 4,
+   "sectors": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "m (picture changes per plane)": [
+    2,
+    2,
+    2
+   ],
+   "passes all rules of the table": true,
+   "tied by the hidden root to": [],
+   "zero rule": "not zero by the rule",
+   "coefficient in the draw of the point (not a result)": [
+    0.0933,
+    0.9809
+   ],
+   "exact value known": false
+  },
+  "degree 9, all on, 11": {
+   "monomial": "(3, 0) (35, 1) (48, 0) (59, 2) (69, 0) (70, 1) (79, 0) (80, 0) (112, 0)",
+   "degree": 9,
+   "twist fields": 4,
+   "sectors": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "m (picture changes per plane)": [
+    2,
+    2,
+    2
+   ],
+   "passes all rules of the table": true,
+   "tied by the hidden root to": [],
+   "zero rule": "not zero by the rule",
+   "coefficient in the draw of the point (not a result)": [
+    -0.073,
+    1.421
+   ],
+   "exact value known": false
+  },
+  "degree 9, all on, 12": {
+   "monomial": "(3, 0) (35, 1) (48, 0) (61, 1) (72, 0) (73, 0) (79, 0) (80, 0) (112, 0)",
+   "degree": 9,
+   "twist fields": 4,
+   "sectors": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "m (picture changes per plane)": [
+    2,
+    2,
+    2
+   ],
+   "passes all rules of the table": true,
+   "tied by the hidden root to": [],
+   "zero rule": "not zero by the rule",
+   "coefficient in the draw of the point (not a result)": [
+    -0.4235,
+    -1.1997
+   ],
+   "exact value known": false
+  },
+  "degree 9, all on, 13": {
+   "monomial": "(33, 1) (35, 1)^2 (48, 0) (57, 0)^2 (73, 0) (91, 0) (94, 0)",
+   "degree": 9,
+   "twist fields": 4,
+   "sectors": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "m (picture changes per plane)": [
+    2,
+    1,
+    3
+   ],
+   "passes all rules of the table": true,
+   "tied by the hidden root to": [],
+   "zero rule": "zero by the level sums",
+   "coefficient in the draw of the point (not a result)": [
+    -0.4973,
+    -1.1747
+   ],
+   "exact value known": false
+  },
+  "competing: (0, 5) (69, 0) (112, 0)": {
+   "monomial": "(0, 5) (69, 0) (112, 0)",
+   "degree": 3,
+   "twist fields": 0,
+   "sectors": [
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "m (picture changes per plane)": [
+    0,
+    0,
+    0
+   ],
+   "passes all rules of the table": true,
+   "tied by the hidden root to": [],
+   "zero rule": "not zero by the rule (some assignment closes)",
+   "coefficient in the draw of the point (not a result)": [
+    -1.0,
+    0.0
+   ],
+   "exact value known": true
+  },
+  "competing: (0, 5) (56, 0) (69, 0) (123, 0) (131, 0)": {
+   "monomial": "(0, 5) (56, 0) (69, 0) (123, 0) (131, 0)",
+   "degree": 5,
+   "twist fields": 2,
+   "sectors": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "m (picture changes per plane)": [
+    1,
+    0,
+    1
+   ],
+   "passes all rules of the table": true,
+   "tied by the hidden root to": [],
+   "zero rule": "not zero by the rule (some assignment closes)",
+   "coefficient in the draw of the point (not a result)": [
+    0.4667,
+    -1.295
+   ],
+   "exact value known": false
+  },
+  "competing: (1, 0) (70, 1) (112, 0)": {
+   "monomial": "(1, 0) (70, 1) (112, 0)",
+   "degree": 3,
+   "twist fields": 0,
+   "sectors": [
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "m (picture changes per plane)": [
+    0,
+    0,
+    0
+   ],
+   "passes all rules of the table": true,
+   "tied by the hidden root to": [],
+   "zero rule": "not zero by the rule (some assignment closes)",
+   "coefficient in the draw of the point (not a result)": [
+    1.0,
+    0.0
+   ],
+   "exact value known": true
+  },
+  "competing: (1, 0) (56, 0) (70, 1) (123, 0) (131, 0)": {
+   "monomial": "(1, 0) (56, 0) (70, 1) (123, 0) (131, 0)",
+   "degree": 5,
+   "twist fields": 2,
+   "sectors": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "m (picture changes per plane)": [
+    1,
+    0,
+    1
+   ],
+   "passes all rules of the table": true,
+   "tied by the hidden root to": [],
+   "zero rule": "not zero by the rule (some assignment closes)",
+   "coefficient in the draw of the point (not a result)": [
+    0.9467,
+    -0.2199
+   ],
+   "exact value known": false
+  }
+ }
+}

@@ -1,0 +1,3171 @@
+{
+ "support": "the 38 fields of the old point without (69,0), (76,2), (59,2), (27,2)",
+ "largest number of extra fields switched off": 3,
+ "sets without single-term equation at degree 8": 194,
+ "of them with a D cone": 76,
+ "with a D cone, no single-term equation at 9 and 10 either, every pair block of full rank with at most 8 vevs": 3,
+ "of those, passing the torus test at degree 10": 0,
+ "rows": [
+  {
+   "off": [
+    "(48, 0)",
+    "(64, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    3,
+    3
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.04341685650558821,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    5,
+    13
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(111, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    1
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.02000000000000049,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    0,
+    7
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": true,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(113, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    3,
+    3
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.040862923769965434,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    5,
+    13
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(64, 0)",
+    "(111, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    1
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.022500000000000586,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    4,
+    11
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(64, 0)",
+    "(113, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    1,
+    3
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.05142857142857196,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    9,
+    19
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "Higgs"
+    ],
+    "6": [],
+    "7": [],
+    "8": []
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(4, 1)",
+    "(48, 0)",
+    "(64, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    3,
+    3
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.0434168565055882,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    5,
+    11
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(4, 1)",
+    "(48, 0)",
+    "(111, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    1
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.020000000000000472,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    0,
+    5
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(4, 1)",
+    "(48, 0)",
+    "(113, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    3,
+    3
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.04086292376996543,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    5,
+    11
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(4, 1)",
+    "(64, 0)",
+    "(111, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    3,
+    1
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.022500000000000558,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    2,
+    7
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(4, 1)",
+    "(64, 0)",
+    "(113, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    1,
+    3
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.05142857142857184,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    7,
+    15
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "Higgs"
+    ],
+    "6": [],
+    "7": [],
+    "8": []
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(9, 0)",
+    "(48, 0)",
+    "(64, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    3,
+    3
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.04500000000000057,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    5,
+    13
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "Higgs",
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(9, 0)",
+    "(48, 0)",
+    "(111, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    1
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.021176470588235675,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    0,
+    7
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": true,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(9, 0)",
+    "(48, 0)",
+    "(113, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    3,
+    3
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.043416856505588367,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    5,
+    13
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(9, 0)",
+    "(64, 0)",
+    "(111, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    1
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.0240000000000006,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    4,
+    11
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "Higgs",
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(9, 0)",
+    "(64, 0)",
+    "(113, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    1,
+    3
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.05142857142857203,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    9,
+    19
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "Higgs"
+    ],
+    "6": [
+     "d even",
+     "Higgs"
+    ],
+    "7": [
+     "d even",
+     "Higgs"
+    ],
+    "8": [
+     "Higgs"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(31, 1)",
+    "(64, 0)",
+    "(111, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    1
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.022500000000000082,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    4,
+    9
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(31, 1)",
+    "(64, 0)",
+    "(113, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    1,
+    2
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.05142857142857201,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    7,
+    14
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "Higgs"
+    ],
+    "6": [
+     "Higgs"
+    ],
+    "7": [],
+    "8": []
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(33, 1)",
+    "(48, 0)",
+    "(64, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    0
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.022311313605961013,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    0,
+    0
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "Higgs",
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": true,
+    "10": true
+   }
+  },
+  {
+   "off": [
+    "(33, 1)",
+    "(48, 0)",
+    "(111, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    0
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.011540334623773076,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    0,
+    0
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "Higgs",
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": true,
+    "10": true
+   }
+  },
+  {
+   "off": [
+    "(33, 1)",
+    "(48, 0)",
+    "(113, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    0
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.020916856505588315,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    0,
+    0
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "Higgs",
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": true,
+    "10": true
+   }
+  },
+  {
+   "off": [
+    "(33, 1)",
+    "(64, 0)",
+    "(111, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    0
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.02250000000000057,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    4,
+    4
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": false,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(33, 1)",
+    "(64, 0)",
+    "(113, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    0
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.03999999999999965,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    4,
+    6
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "Higgs"
+    ],
+    "6": [
+     "Higgs"
+    ],
+    "7": [],
+    "8": []
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": false,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(54, 0)",
+    "(64, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    3,
+    3
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.0434168565055882,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    5,
+    13
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(54, 0)",
+    "(111, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    1
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.02117647058823578,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    0,
+    7
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": true,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(54, 0)",
+    "(113, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    3,
+    3
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.040862923769965406,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    5,
+    13
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(56, 0)",
+    "(64, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    9,
+    3
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.043842958582975766,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    1,
+    8
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "Q",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "Q",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "Q",
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "Q",
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(56, 0)",
+    "(111, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    1,
+    2
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.02117647058823571,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    0,
+    7
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "Q",
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "Q",
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "Q",
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "Q",
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(56, 0)",
+    "(113, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    9,
+    3
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.04341685650558822,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    1,
+    8
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "Q",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "Q",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "Q",
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "Q",
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(57, 0)",
+    "(64, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    3,
+    2
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.045000000000000547,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    5,
+    12
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(57, 0)",
+    "(111, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    0
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.020000000000000438,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    0,
+    6
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": true,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(57, 0)",
+    "(113, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    3,
+    2
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.046311313605960865,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    5,
+    12
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(60, 0)",
+    "(64, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    1,
+    3
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.046311313605960726,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    4,
+    12
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(60, 0)",
+    "(111, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    1
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.022500000000000547,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    0,
+    7
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(60, 0)",
+    "(113, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    1,
+    3
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.043416856505588255,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    4,
+    12
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(64, 0)",
+    "(65, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    3,
+    3
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.04631131360596067,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    5,
+    12
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "L",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "L",
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(64, 0)",
+    "(87, 1)"
+   ],
+   "single-term equations at degree 9, 10": [
+    3,
+    3
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.04631131360596072,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    5,
+    13
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(64, 0)",
+    "(92, 1)"
+   ],
+   "single-term equations at degree 9, 10": [
+    3,
+    3
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.0434168565055882,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    5,
+    13
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(64, 0)",
+    "(111, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    1
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.022500000000000478,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    0,
+    7
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": true,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(64, 0)",
+    "(112, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    1,
+    3
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.04500000000000056,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    4,
+    6
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(64, 0)",
+    "(113, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    3,
+    3
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.04631131360596077,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    5,
+    13
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(65, 0)",
+    "(111, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    1
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.020000000000000497,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    0,
+    7
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "d even",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "d even",
+     "L",
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": false,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(65, 0)",
+    "(113, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    3,
+    3
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.043416856505588304,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    5,
+    12
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "L",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "L",
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(67, 1)",
+    "(113, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    6,
+    3
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.04086292376996537,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    3,
+    11
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(70, 1)",
+    "(113, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    3,
+    3
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.04341685650558825,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    5,
+    13
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(72, 0)",
+    "(113, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    9,
+    5
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.04341685650558823,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    3,
+    8
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(73, 0)",
+    "(113, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    9,
+    5
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.04341685650558823,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    3,
+    8
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(87, 1)",
+    "(111, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    1
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.024000000000000597,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    0,
+    7
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": true,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(87, 1)",
+    "(113, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    3,
+    3
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.043416856505588255,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    5,
+    13
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(90, 0)",
+    "(111, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    1
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.021176470588235807,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    0,
+    7
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": true,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(92, 1)",
+    "(111, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    1
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.021176470588235845,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    0,
+    7
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(92, 1)",
+    "(113, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    3,
+    3
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.040862923769965406,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    5,
+    13
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(111, 0)",
+    "(112, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    5
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.02117647058823581,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    0,
+    1
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(111, 0)",
+    "(120, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    1
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.021176470588235803,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    0,
+    7
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": true,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(112, 0)",
+    "(113, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    1,
+    3
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.043416856505588276,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    4,
+    6
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(113, 0)",
+    "(121, 1)"
+   ],
+   "single-term equations at degree 9, 10": [
+    5,
+    2
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.040862923769965344,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    3,
+    10
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(54, 0)",
+    "(64, 0)",
+    "(111, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    1
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.02400000000000063,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    4,
+    11
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(54, 0)",
+    "(64, 0)",
+    "(113, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    1,
+    3
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.05142857142857205,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    9,
+    19
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "Higgs"
+    ],
+    "6": [
+     "Higgs"
+    ],
+    "7": [],
+    "8": []
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(56, 0)",
+    "(64, 0)",
+    "(111, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    1,
+    1
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.0240000000000004,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    4,
+    11
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "Q",
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "Q",
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "Q",
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "Q",
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(56, 0)",
+    "(64, 0)",
+    "(113, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    4,
+    2
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.05142857142857195,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    5,
+    14
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "Q",
+     "Higgs"
+    ],
+    "6": [
+     "Q"
+    ],
+    "7": [
+     "Q"
+    ],
+    "8": [
+     "Q"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(57, 0)",
+    "(64, 0)",
+    "(111, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    0
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.022500000000000603,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    4,
+    10
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(57, 0)",
+    "(64, 0)",
+    "(113, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    1,
+    2
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.05142857142857202,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    9,
+    18
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "Higgs"
+    ],
+    "6": [],
+    "7": [],
+    "8": []
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(60, 0)",
+    "(64, 0)",
+    "(111, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    1
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.02571428571428637,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    4,
+    11
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(60, 0)",
+    "(64, 0)",
+    "(113, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    1,
+    3
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.060000000000000636,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    8,
+    18
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "Higgs"
+    ],
+    "6": [],
+    "7": [],
+    "8": []
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(64, 0)",
+    "(65, 0)",
+    "(111, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    1
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.022500000000000586,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    4,
+    11
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "d even",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "L",
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": false,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(64, 0)",
+    "(65, 0)",
+    "(113, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    1,
+    3
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.060000000000000664,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    9,
+    18
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "Higgs",
+     "L"
+    ],
+    "6": [
+     "L"
+    ],
+    "7": [
+     "L"
+    ],
+    "8": []
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(64, 0)",
+    "(87, 1)",
+    "(111, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    1
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.02769230769230824,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    4,
+    11
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(64, 0)",
+    "(87, 1)",
+    "(113, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    1,
+    3
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.060000000000000615,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    9,
+    19
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "Higgs"
+    ],
+    "6": [],
+    "7": [],
+    "8": []
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(64, 0)",
+    "(90, 0)",
+    "(111, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    1
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.02400000000000044,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    4,
+    11
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(64, 0)",
+    "(92, 1)",
+    "(111, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    1
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.024000000000000712,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    4,
+    11
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(64, 0)",
+    "(92, 1)",
+    "(113, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    1,
+    3
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.051428571428572024,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    9,
+    17
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "Higgs"
+    ],
+    "6": [],
+    "7": [],
+    "8": []
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(64, 0)",
+    "(94, 0)",
+    "(111, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    0
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.02250000000000033,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    4,
+    6
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": false,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(64, 0)",
+    "(94, 0)",
+    "(123, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    0
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.01590762702215059,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    4,
+    6
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "Higgs"
+    ],
+    "6": [],
+    "7": [],
+    "8": []
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": false,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(64, 0)",
+    "(111, 0)",
+    "(112, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    5
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.02400000000000039,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    0,
+    1
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": true,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(64, 0)",
+    "(111, 0)",
+    "(120, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    1
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.02400000000000043,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    4,
+    11
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "6": [
+     "d even",
+     "W3",
+     "octet"
+    ],
+    "7": [
+     "W3",
+     "octet"
+    ],
+    "8": [
+     "W3",
+     "octet"
+    ]
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(64, 0)",
+    "(112, 0)",
+    "(113, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    3
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.05142857142857201,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    4,
+    6
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "d even",
+     "Higgs"
+    ],
+    "6": [
+     "Higgs"
+    ],
+    "7": [],
+    "8": []
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": true,
+    "9": false,
+    "10": false
+   }
+  },
+  {
+   "off": [
+    "(94, 0)",
+    "(113, 0)",
+    "(123, 0)"
+   ],
+   "single-term equations at degree 9, 10": [
+    0,
+    0
+   ],
+   "U(1) rank": 13,
+   "least |v|^2 of the widest D-flat point": 0.016475756558656178,
+   "monomials with every field on at degree 8, 9, 10": [
+    0,
+    4,
+    6
+   ],
+   "pair blocks below full rank by the matching bound, with at most 5, 6, 7, 8 vevs": {
+    "5": [
+     "Higgs"
+    ],
+    "6": [],
+    "7": [],
+    "8": []
+   },
+   "torus test at degree 8, 9, 10": {
+    "8": false,
+    "9": false,
+    "10": false
+   }
+  }
+ ]
+}

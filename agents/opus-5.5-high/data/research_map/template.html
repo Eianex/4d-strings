@@ -48,7 +48,7 @@ font-family:var(--font-sans,system-ui,-apple-system,"Segoe UI",sans-serif);font-
 <canvas class="mini" aria-hidden="true"></canvas>
 <div class="zoom"><button data-a="mas" aria-label="Acercar">+</button><button data-a="menos" aria-label="Alejar">−</button></div>
 <div class="tip" hidden></div><div class="panel" hidden></div></div>
-<p class="nota">Estado a 24 de diciembre de 2026 por la noche; varias búsquedas siguen en marcha. «Resultado» es una regla o un hecho que se mantiene, no un modelo. «Fuera de alcance» es lo que existe y no se ha explorado aquí. Toca un nodo para leer su ficha.</p>
+<p class="nota">Estado a 26 de diciembre de 2026 por la tarde; varias búsquedas siguen en marcha. Desde el 26 cada ficha dice si sus ecuaciones eran las verdaderas o tenían números sorteados. Desde ese día «apartado» y «descartado» piden un hecho experimental o una inconsistencia matemática; lo que solo choca con una suposición nuestra queda «abierto» o «en reserva» (revisados los nodos desde el 21 de diciembre). «Resultado» es una regla o un hecho que se mantiene, no un modelo. «Fuera de alcance» es lo que existe y no se ha explorado aquí. Toca un nodo para leer su ficha.</p>
 </div>
 <script id="datos" type="application/octet-stream">__DATA__</script>
 <script>
@@ -64,7 +64,7 @@ const top0=N.find(n=>n.p<0);
 (function f(n,d){n.d=d;n.leaves=0;n.size=1;n.live=n.s=="V"||n.s=="K";for(const c of n.ch){f(c,d+1);n.leaves+=c.leaves;n.size+=c.size;n.live=n.live||c.live}if(!n.ch.length)n.leaves=1})(top0,0);
 const norm=s=>s.normalize("NFKD").replace(/[̀-ͯ]/g,"").toLowerCase();
 for(const n of N){n.key=norm(n.name);n.all=norm(n.name+" "+n.why+" "+n.text)}
-const star=N.find(n=>n.name=="Contenido 37");
+const star=N.find(n=>n.name=="Contenido 27");
 
 /* theme */
 const PAL={light:{V:"#008a17",K:"#257de0",O:"#d28e05",R:"#6a4ce2",X:"#ec4647"},dark:{V:"#0aac23",K:"#338ced",O:"#d28e05",R:"#9887ef",X:"#eb6263"}};

@@ -1,0 +1,124 @@
+{
+ "seed 1 start 1 | joint descent": {
+  "fields on": 38,
+  "degree 8, invariants of the whole hidden group": {
+   "monomials": 269,
+   "monomials with every field on": 2,
+   "F equations with a term of this degree on": 26,
+   "of them for a field that is off": 16,
+   "equations with exactly one term of this degree and none of lower degree": 12,
+   "their fields": [
+    "(3, 0)",
+    "(61, 1)",
+    "(64, 0)",
+    "(111, 0)",
+    "(113, 0)",
+    "(123, 0)",
+    "(92, 2)",
+    "(57, 0)",
+    "(73, 0)",
+    "(115, 2)",
+    "(4, 2)",
+    "(23, 4)"
+   ],
+   "norm of the F part with random coefficients (median of 20 draws, per-monomial draws)": 1.4883203237054026e-06,
+   "norm of the sums of moduli": 2.014911036111263e-06,
+   "largest single term": 9.306964698598537e-07
+  },
+  "degree 8, their selection (shortcut)": {
+   "monomials": 263,
+   "monomials with every field on": 2,
+   "F equations with a term of this degree on": 26,
+   "of them for a field that is off": 16,
+   "equations with exactly one term of this degree and none of lower degree": 12,
+   "their fields": [
+    "(23, 4)",
+    "(3, 0)",
+    "(61, 1)",
+    "(64, 0)",
+    "(111, 0)",
+    "(113, 0)",
+    "(123, 0)",
+    "(92, 2)",
+    "(57, 0)",
+    "(73, 0)",
+    "(115, 2)",
+    "(4, 2)"
+   ],
+   "norm of the F part with random coefficients (median of 20 draws, per-monomial draws)": 1.9023130375432676e-06,
+   "norm of the sums of moduli": 2.014911036111263e-06,
+   "largest single term": 9.306964698598537e-07
+  },
+  "degree 9, invariants of the whole hidden group": {
+   "monomials": 608,
+   "monomials with every field on": 14,
+   "F equations with a term of this degree on": 42,
+   "of them for a field that is off": 14,
+   "equations with exactly one term of this degree and none of lower degree": 5,
+   "their fields": [
+    "(113, 0)",
+    "(115, 2)",
+    "(57, 0)",
+    "(60, 0)",
+    "(87, 1)"
+   ],
+   "norm of the F part with random coefficients (median of 20 draws, per-monomial draws)": 2.753587909539492e-05,
+   "norm of the sums of moduli": 2.828358033139236e-05,
+   "largest single term": 1.227426963082598e-05
+  },
+  "degree 9, their selection (shortcut)": {
+   "monomials": 606,
+   "monomials with every field on": 14,
+   "F equations with a term of this degree on": 42,
+   "of them for a field that is off": 14,
+   "equations with exactly one term of this degree and none of lower degree": 5,
+   "their fields": [
+    "(113, 0)",
+    "(115, 2)",
+    "(57, 0)",
+    "(60, 0)",
+    "(87, 1)"
+   ],
+   "norm of the F part with random coefficients (median of 20 draws, per-monomial draws)": 2.753587909539492e-05,
+   "norm of the sums of moduli": 2.828358033139236e-05,
+   "largest single term": 1.227426963082598e-05
+  },
+  "degree 10, invariants of the whole hidden group": {
+   "monomials": 2780,
+   "monomials with every field on": 15,
+   "F equations with a term of this degree on": 44,
+   "of them for a field that is off": 15,
+   "equations with exactly one term of this degree and none of lower degree": 6,
+   "their fields": [
+    "(70, 1)",
+    "(60, 0)",
+    "(57, 0)",
+    "(56, 0)",
+    "(65, 0)",
+    "(120, 0)"
+   ],
+   "norm of the F part with random coefficients (median of 20 draws, per-monomial draws)": 5.126539031975282e-06,
+   "norm of the sums of moduli": 5.707924232149333e-06,
+   "largest single term": 2.4409614814099524e-06
+  },
+  "degree 10, their selection (shortcut)": {
+   "monomials": 2746,
+   "monomials with every field on": 15,
+   "F equations with a term of this degree on": 44,
+   "of them for a field that is off": 15,
+   "equations with exactly one term of this degree and none of lower degree": 6,
+   "their fields": [
+    "(70, 1)",
+    "(60, 0)",
+    "(57, 0)",
+    "(56, 0)",
+    "(65, 0)",
+    "(120, 0)"
+   ],
+   "norm of the F part with random coefficients (median of 20 draws, per-monomial draws)": 5.126539031975282e-06,
+   "norm of the sums of moduli": 5.707924232149333e-06,
+   "largest single term": 2.4409614814099524e-06
+  },
+  "norm of the sums of moduli of the degree-7 part (their coefficients)": 0.00030784729975161294
+ }
+}

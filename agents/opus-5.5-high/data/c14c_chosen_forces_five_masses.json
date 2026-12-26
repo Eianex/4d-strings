@@ -1,0 +1,4626 @@
+{
+ "point": "climb degree 10 try 0 from seed 11, degree 7] start 4",
+ "chosen": "masses of one d pair and four e pairs (three of them massless at the point), any value; m_S free",
+ "draws": 100,
+ "fraction with miss <= 0.5": 1.0,
+ "miss quantiles 5 50 95": [
+  0.035,
+  0.198,
+  0.359
+ ],
+ "items 3 to 13 together, histogram": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  100,
+  0,
+  0,
+  0,
+  0
+ ],
+ "rows": [
+  {
+   "draw": 100,
+   "forces as computed": 16.61922430053758,
+   "forces, 5 chosen": 0.411,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.45
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     7.33,
+     17.88
+    ]
+   ],
+   "mu GeV": 1.8692702766914766e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 101,
+   "forces as computed": 16.326522718408206,
+   "forces, 5 chosen": 0.287,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.71
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     7.41,
+     17.88
+    ]
+   ],
+   "mu GeV": 8.019051485950931e-10,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 102,
+   "forces as computed": 16.427625943796155,
+   "forces, 5 chosen": 0.229,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     7.66
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     7.06,
+     17.88
+    ]
+   ],
+   "mu GeV": 2.7824665731873176e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 103,
+   "forces as computed": 16.380158415825754,
+   "forces, 5 chosen": 0.112,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     7.93
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     6.96,
+     17.88
+    ]
+   ],
+   "mu GeV": 1.5350817366316038e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 104,
+   "forces as computed": 16.27846184657048,
+   "forces, 5 chosen": 0.08,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     7.65
+    ],
+    [
+     "e",
+     3.13,
+     17.84
+    ],
+    [
+     "e",
+     3.13,
+     17.84
+    ],
+    [
+     "e",
+     3.13,
+     17.84
+    ],
+    [
+     "e",
+     6.96,
+     17.84
+    ]
+   ],
+   "mu GeV": 9.323186740610802e-10,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 105,
+   "forces as computed": 16.68480653674429,
+   "forces, 5 chosen": 0.33,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.95
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     6.95,
+     17.9
+    ]
+   ],
+   "mu GeV": 4.662695254185241e-10,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 106,
+   "forces as computed": 15.891073356407011,
+   "forces, 5 chosen": 0.129,
+   "m_S": 630957.3444801917,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     7.01
+    ],
+    [
+     "e",
+     3.13,
+     17.73
+    ],
+    [
+     "e",
+     3.13,
+     17.73
+    ],
+    [
+     "e",
+     3.13,
+     17.73
+    ],
+    [
+     "e",
+     7.33,
+     17.73
+    ]
+   ],
+   "mu GeV": 8.983760569430677e-10,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 107,
+   "forces as computed": 16.239999142558005,
+   "forces, 5 chosen": 0.259,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     9.36
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     7.31,
+     17.87
+    ]
+   ],
+   "mu GeV": 1.7106746096166253e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 108,
+   "forces as computed": 16.23064044585525,
+   "forces, 5 chosen": 0.285,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     9.62
+    ],
+    [
+     "e",
+     3.13,
+     17.78
+    ],
+    [
+     "e",
+     3.13,
+     17.78
+    ],
+    [
+     "e",
+     3.13,
+     17.78
+    ],
+    [
+     "e",
+     6.88,
+     17.78
+    ]
+   ],
+   "mu GeV": 1.7063133174907217e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 109,
+   "forces as computed": 16.44868173590409,
+   "forces, 5 chosen": 0.201,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     10.14
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     7.25,
+     17.88
+    ]
+   ],
+   "mu GeV": 7.905903935429065e-10,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 110,
+   "forces as computed": 16.55827546548675,
+   "forces, 5 chosen": 0.296,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.08
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     7.07,
+     17.88
+    ]
+   ],
+   "mu GeV": 2.52156132902379e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 111,
+   "forces as computed": 16.17955751429836,
+   "forces, 5 chosen": 0.001,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     10.16
+    ],
+    [
+     "e",
+     3.13,
+     17.81
+    ],
+    [
+     "e",
+     3.13,
+     17.81
+    ],
+    [
+     "e",
+     3.13,
+     17.81
+    ],
+    [
+     "e",
+     7.34,
+     17.81
+    ]
+   ],
+   "mu GeV": 8.962184340008779e-10,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 112,
+   "forces as computed": 16.397276859352182,
+   "forces, 5 chosen": 0.045,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     9.02
+    ],
+    [
+     "e",
+     3.13,
+     17.85
+    ],
+    [
+     "e",
+     3.13,
+     17.85
+    ],
+    [
+     "e",
+     3.13,
+     17.85
+    ],
+    [
+     "e",
+     7.03,
+     17.85
+    ]
+   ],
+   "mu GeV": 2.693414030927783e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 113,
+   "forces as computed": 16.47398182938767,
+   "forces, 5 chosen": 0.17,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     9.03
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     7.38,
+     17.9
+    ]
+   ],
+   "mu GeV": 1.963907201130243e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 114,
+   "forces as computed": 16.436634067732165,
+   "forces, 5 chosen": 0.092,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.0
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     6.9,
+     17.88
+    ]
+   ],
+   "mu GeV": 1.0465220218173056e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 115,
+   "forces as computed": 16.613508661388003,
+   "forces, 5 chosen": 0.291,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.63
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     7.29,
+     17.88
+    ]
+   ],
+   "mu GeV": 1.5083981595380496e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 116,
+   "forces as computed": 16.52397548255602,
+   "forces, 5 chosen": 0.197,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     7.73
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     6.76,
+     17.88
+    ]
+   ],
+   "mu GeV": 1.3418453171700097e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 117,
+   "forces as computed": 16.556578018410264,
+   "forces, 5 chosen": 0.169,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     9.41
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     6.97,
+     17.9
+    ]
+   ],
+   "mu GeV": 1.7284242178540862e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 118,
+   "forces as computed": 16.191286374655036,
+   "forces, 5 chosen": 0.025,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.76
+    ],
+    [
+     "e",
+     3.13,
+     17.76
+    ],
+    [
+     "e",
+     3.13,
+     17.76
+    ],
+    [
+     "e",
+     3.13,
+     17.76
+    ],
+    [
+     "e",
+     6.92,
+     17.76
+    ]
+   ],
+   "mu GeV": 1.1642159912712034e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 119,
+   "forces as computed": 16.505456007823813,
+   "forces, 5 chosen": 0.304,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     7.47
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     7.05,
+     17.88
+    ]
+   ],
+   "mu GeV": 1.2211358779715487e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 120,
+   "forces as computed": 16.405843631293337,
+   "forces, 5 chosen": 0.197,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     7.48
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     6.94,
+     17.88
+    ]
+   ],
+   "mu GeV": 1.529670525101826e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 121,
+   "forces as computed": 16.73429592099568,
+   "forces, 5 chosen": 0.216,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.32
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     7.02,
+     17.9
+    ]
+   ],
+   "mu GeV": 2.5348147555993677e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 122,
+   "forces as computed": 16.22585402905832,
+   "forces, 5 chosen": 0.13,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     9.54
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     7.42,
+     17.88
+    ]
+   ],
+   "mu GeV": 5.986744957959567e-10,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 123,
+   "forces as computed": 16.418379519574096,
+   "forces, 5 chosen": 0.247,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.87
+    ],
+    [
+     "e",
+     3.13,
+     17.77
+    ],
+    [
+     "e",
+     3.13,
+     17.77
+    ],
+    [
+     "e",
+     3.13,
+     17.77
+    ],
+    [
+     "e",
+     6.98,
+     17.77
+    ]
+   ],
+   "mu GeV": 1.3710299849586207e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 124,
+   "forces as computed": 16.317761439631713,
+   "forces, 5 chosen": 0.13,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     9.15
+    ],
+    [
+     "e",
+     3.13,
+     17.86
+    ],
+    [
+     "e",
+     3.13,
+     17.86
+    ],
+    [
+     "e",
+     3.13,
+     17.86
+    ],
+    [
+     "e",
+     7.11,
+     17.86
+    ]
+   ],
+   "mu GeV": 2.7034708574478547e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 125,
+   "forces as computed": 16.43686041706065,
+   "forces, 5 chosen": 0.305,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     9.35
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     7.27,
+     17.88
+    ]
+   ],
+   "mu GeV": 1.241178677337763e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 126,
+   "forces as computed": 16.310043323007534,
+   "forces, 5 chosen": 0.121,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     9.51
+    ],
+    [
+     "e",
+     3.13,
+     17.84
+    ],
+    [
+     "e",
+     3.13,
+     17.84
+    ],
+    [
+     "e",
+     3.13,
+     17.84
+    ],
+    [
+     "e",
+     7.04,
+     17.84
+    ]
+   ],
+   "mu GeV": 1.1860846607262668e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 127,
+   "forces as computed": 16.414170410034046,
+   "forces, 5 chosen": 0.316,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     7.38
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     7.07,
+     17.88
+    ]
+   ],
+   "mu GeV": 6.307294405211336e-10,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 128,
+   "forces as computed": 16.13359539529812,
+   "forces, 5 chosen": 0.08,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.05
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     7.41,
+     17.87
+    ]
+   ],
+   "mu GeV": 1.038903217247921e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 129,
+   "forces as computed": 16.464568674008653,
+   "forces, 5 chosen": 0.104,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     7.9
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     6.82,
+     17.88
+    ]
+   ],
+   "mu GeV": 1.0680471388994735e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 130,
+   "forces as computed": 16.467757508243647,
+   "forces, 5 chosen": 0.289,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.85
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     7.07,
+     17.9
+    ]
+   ],
+   "mu GeV": 1.707389943001844e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 131,
+   "forces as computed": 16.307483304232456,
+   "forces, 5 chosen": 0.08,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     9.18
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     7.23,
+     17.87
+    ]
+   ],
+   "mu GeV": 6.167584600466909e-10,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 132,
+   "forces as computed": 16.540200985974614,
+   "forces, 5 chosen": 0.198,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     9.25
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     6.77,
+     17.9
+    ]
+   ],
+   "mu GeV": 1.8584057980217964e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 133,
+   "forces as computed": 16.403428067545217,
+   "forces, 5 chosen": 0.21,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.91
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     6.84,
+     17.87
+    ]
+   ],
+   "mu GeV": 1.6496711515829099e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 134,
+   "forces as computed": 16.118795987251872,
+   "forces, 5 chosen": 0.176,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.09
+    ],
+    [
+     "e",
+     3.13,
+     17.84
+    ],
+    [
+     "e",
+     3.13,
+     17.84
+    ],
+    [
+     "e",
+     3.13,
+     17.84
+    ],
+    [
+     "e",
+     7.21,
+     17.84
+    ]
+   ],
+   "mu GeV": 1.1164981741238547e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 135,
+   "forces as computed": 16.44363694912208,
+   "forces, 5 chosen": 0.266,
+   "m_S": 100000.0,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     7.0
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     6.86,
+     17.87
+    ]
+   ],
+   "mu GeV": 1.2689605919223643e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 136,
+   "forces as computed": 16.266850957280347,
+   "forces, 5 chosen": 0.21,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     9.96
+    ],
+    [
+     "e",
+     3.13,
+     17.78
+    ],
+    [
+     "e",
+     3.13,
+     17.78
+    ],
+    [
+     "e",
+     3.13,
+     17.78
+    ],
+    [
+     "e",
+     6.91,
+     17.78
+    ]
+   ],
+   "mu GeV": 2.0771608898462e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 137,
+   "forces as computed": 16.90238473036809,
+   "forces, 5 chosen": 0.46,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     9.78
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     7.22,
+     17.9
+    ]
+   ],
+   "mu GeV": 1.6623584574262703e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 138,
+   "forces as computed": 16.595384487339643,
+   "forces, 5 chosen": 0.164,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.39
+    ],
+    [
+     "e",
+     3.13,
+     17.89
+    ],
+    [
+     "e",
+     3.13,
+     17.89
+    ],
+    [
+     "e",
+     3.13,
+     17.89
+    ],
+    [
+     "e",
+     7.19,
+     17.89
+    ]
+   ],
+   "mu GeV": 8.634673496859047e-10,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 139,
+   "forces as computed": 16.797692014648128,
+   "forces, 5 chosen": 0.303,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     9.05
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     6.38,
+     17.9
+    ]
+   ],
+   "mu GeV": 1.1934158213076654e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 140,
+   "forces as computed": 16.750948319619688,
+   "forces, 5 chosen": 0.299,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     9.49
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     6.7,
+     17.9
+    ]
+   ],
+   "mu GeV": 1.7747453086349569e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 141,
+   "forces as computed": 16.453284954196327,
+   "forces, 5 chosen": 0.063,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     9.24
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     7.01,
+     17.9
+    ]
+   ],
+   "mu GeV": 1.6267298823338205e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 142,
+   "forces as computed": 16.253239159509523,
+   "forces, 5 chosen": 0.261,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     9.32
+    ],
+    [
+     "e",
+     3.13,
+     17.79
+    ],
+    [
+     "e",
+     3.13,
+     17.79
+    ],
+    [
+     "e",
+     3.13,
+     17.79
+    ],
+    [
+     "e",
+     7.07,
+     17.79
+    ]
+   ],
+   "mu GeV": 1.5435323253441324e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 143,
+   "forces as computed": 16.119738629261626,
+   "forces, 5 chosen": 0.035,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.27
+    ],
+    [
+     "e",
+     3.13,
+     17.81
+    ],
+    [
+     "e",
+     3.13,
+     17.81
+    ],
+    [
+     "e",
+     3.13,
+     17.81
+    ],
+    [
+     "e",
+     7.09,
+     17.81
+    ]
+   ],
+   "mu GeV": 1.938268571826029e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 144,
+   "forces as computed": 16.42875872563193,
+   "forces, 5 chosen": 0.126,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.84
+    ],
+    [
+     "e",
+     3.13,
+     17.78
+    ],
+    [
+     "e",
+     3.13,
+     17.78
+    ],
+    [
+     "e",
+     3.13,
+     17.78
+    ],
+    [
+     "e",
+     7.16,
+     17.78
+    ]
+   ],
+   "mu GeV": 1.2310511484980422e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 145,
+   "forces as computed": 17.18809671389922,
+   "forces, 5 chosen": 0.479,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     10.79
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     7.17,
+     17.9
+    ]
+   ],
+   "mu GeV": 1.0142996546712763e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 146,
+   "forces as computed": 16.43404625219026,
+   "forces, 5 chosen": 0.161,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     7.38
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     7.09,
+     17.88
+    ]
+   ],
+   "mu GeV": 1.0274750556721581e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 147,
+   "forces as computed": 16.29565517012042,
+   "forces, 5 chosen": 0.091,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.3
+    ],
+    [
+     "e",
+     3.13,
+     17.82
+    ],
+    [
+     "e",
+     3.13,
+     17.82
+    ],
+    [
+     "e",
+     3.13,
+     17.82
+    ],
+    [
+     "e",
+     7.47,
+     17.82
+    ]
+   ],
+   "mu GeV": 8.709589466322745e-10,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 148,
+   "forces as computed": 16.415366741395744,
+   "forces, 5 chosen": 0.058,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.99
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     6.73,
+     17.87
+    ]
+   ],
+   "mu GeV": 1.656477152533584e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 149,
+   "forces as computed": 16.388125046977358,
+   "forces, 5 chosen": 0.136,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.09
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     6.96,
+     17.88
+    ]
+   ],
+   "mu GeV": 1.3440161283463905e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 150,
+   "forces as computed": 16.61611072915685,
+   "forces, 5 chosen": 0.23,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.63
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     7.41,
+     17.9
+    ]
+   ],
+   "mu GeV": 6.120073125516806e-10,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 151,
+   "forces as computed": 16.283399427983646,
+   "forces, 5 chosen": 0.278,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     9.4
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     7.12,
+     17.87
+    ]
+   ],
+   "mu GeV": 3.3305637351662376e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 152,
+   "forces as computed": 16.417419488047006,
+   "forces, 5 chosen": 0.263,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.88
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     7.13,
+     17.87
+    ]
+   ],
+   "mu GeV": 1.8469306077218563e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 153,
+   "forces as computed": 16.775015370915987,
+   "forces, 5 chosen": 0.213,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     9.45
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     6.11,
+     17.87
+    ]
+   ],
+   "mu GeV": 8.493274330986772e-10,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 154,
+   "forces as computed": 16.523228553334526,
+   "forces, 5 chosen": 0.062,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.59
+    ],
+    [
+     "e",
+     3.13,
+     17.83
+    ],
+    [
+     "e",
+     3.13,
+     17.83
+    ],
+    [
+     "e",
+     3.13,
+     17.83
+    ],
+    [
+     "e",
+     6.88,
+     17.83
+    ]
+   ],
+   "mu GeV": 1.91449481122915e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 155,
+   "forces as computed": 16.56956367748679,
+   "forces, 5 chosen": 0.01,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.47
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     7.46,
+     17.9
+    ]
+   ],
+   "mu GeV": 1.2490497598455947e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 156,
+   "forces as computed": 16.54227396922169,
+   "forces, 5 chosen": 0.186,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.54
+    ],
+    [
+     "e",
+     3.13,
+     17.89
+    ],
+    [
+     "e",
+     3.13,
+     17.89
+    ],
+    [
+     "e",
+     3.13,
+     17.89
+    ],
+    [
+     "e",
+     6.93,
+     17.89
+    ]
+   ],
+   "mu GeV": 1.1114123577144679e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 157,
+   "forces as computed": 16.44862942629495,
+   "forces, 5 chosen": 0.106,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.41
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     6.86,
+     17.88
+    ]
+   ],
+   "mu GeV": 8.133906540498929e-10,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 158,
+   "forces as computed": 16.322472682969163,
+   "forces, 5 chosen": 0.165,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     7.7
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     7.12,
+     17.88
+    ]
+   ],
+   "mu GeV": 2.124886115859154e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 159,
+   "forces as computed": 16.24514573141655,
+   "forces, 5 chosen": 0.141,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     9.35
+    ],
+    [
+     "e",
+     3.13,
+     17.75
+    ],
+    [
+     "e",
+     3.13,
+     17.75
+    ],
+    [
+     "e",
+     3.13,
+     17.75
+    ],
+    [
+     "e",
+     6.87,
+     17.75
+    ]
+   ],
+   "mu GeV": 1.0732676108336476e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 160,
+   "forces as computed": 16.37135628761935,
+   "forces, 5 chosen": 0.245,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     9.0
+    ],
+    [
+     "e",
+     3.13,
+     17.86
+    ],
+    [
+     "e",
+     3.13,
+     17.86
+    ],
+    [
+     "e",
+     3.13,
+     17.86
+    ],
+    [
+     "e",
+     7.12,
+     17.86
+    ]
+   ],
+   "mu GeV": 2.5120048008890424e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 161,
+   "forces as computed": 16.386220096897368,
+   "forces, 5 chosen": 0.119,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.96
+    ],
+    [
+     "e",
+     3.13,
+     17.83
+    ],
+    [
+     "e",
+     3.13,
+     17.83
+    ],
+    [
+     "e",
+     3.13,
+     17.83
+    ],
+    [
+     "e",
+     7.25,
+     17.83
+    ]
+   ],
+   "mu GeV": 8.332923474941187e-10,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 162,
+   "forces as computed": 16.463171417183247,
+   "forces, 5 chosen": 0.198,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     9.4
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     7.21,
+     17.9
+    ]
+   ],
+   "mu GeV": 1.272801999517937e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 163,
+   "forces as computed": 16.384900749919638,
+   "forces, 5 chosen": 0.285,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     7.8
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     7.02,
+     17.88
+    ]
+   ],
+   "mu GeV": 1.6981876526549807e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 164,
+   "forces as computed": 16.316853030248016,
+   "forces, 5 chosen": 0.193,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     9.15
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     7.18,
+     17.88
+    ]
+   ],
+   "mu GeV": 1.314715740293766e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 165,
+   "forces as computed": 16.44537845045424,
+   "forces, 5 chosen": 0.088,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.8
+    ],
+    [
+     "e",
+     3.13,
+     17.86
+    ],
+    [
+     "e",
+     3.13,
+     17.86
+    ],
+    [
+     "e",
+     3.13,
+     17.86
+    ],
+    [
+     "e",
+     7.29,
+     17.86
+    ]
+   ],
+   "mu GeV": 1.8932974462392797e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 166,
+   "forces as computed": 16.53800492502198,
+   "forces, 5 chosen": 0.312,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.13
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     6.8,
+     17.88
+    ]
+   ],
+   "mu GeV": 9.751109969184394e-10,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 167,
+   "forces as computed": 16.403112385126,
+   "forces, 5 chosen": 0.313,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     7.84
+    ],
+    [
+     "e",
+     3.13,
+     17.86
+    ],
+    [
+     "e",
+     3.13,
+     17.86
+    ],
+    [
+     "e",
+     3.13,
+     17.86
+    ],
+    [
+     "e",
+     6.59,
+     17.86
+    ]
+   ],
+   "mu GeV": 2.6130359865051437e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 168,
+   "forces as computed": 16.224975788420096,
+   "forces, 5 chosen": 0.303,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.08
+    ],
+    [
+     "e",
+     3.13,
+     17.82
+    ],
+    [
+     "e",
+     3.13,
+     17.82
+    ],
+    [
+     "e",
+     3.13,
+     17.82
+    ],
+    [
+     "e",
+     6.84,
+     17.82
+    ]
+   ],
+   "mu GeV": 1.5594966049617403e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 169,
+   "forces as computed": 16.31551497891224,
+   "forces, 5 chosen": 0.1,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.16
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     6.93,
+     17.87
+    ]
+   ],
+   "mu GeV": 1.1628953631218532e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 170,
+   "forces as computed": 16.229521957459873,
+   "forces, 5 chosen": 0.03,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     9.68
+    ],
+    [
+     "e",
+     3.13,
+     17.85
+    ],
+    [
+     "e",
+     3.13,
+     17.85
+    ],
+    [
+     "e",
+     3.13,
+     17.85
+    ],
+    [
+     "e",
+     7.29,
+     17.85
+    ]
+   ],
+   "mu GeV": 1.9496319127860163e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 171,
+   "forces as computed": 16.615412644745,
+   "forces, 5 chosen": 0.203,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.43
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     6.96,
+     17.9
+    ]
+   ],
+   "mu GeV": 1.4067085831273084e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 172,
+   "forces as computed": 16.422353189322404,
+   "forces, 5 chosen": 0.138,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.86
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     7.37,
+     17.9
+    ]
+   ],
+   "mu GeV": 1.935997105834922e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 173,
+   "forces as computed": 16.213180590408193,
+   "forces, 5 chosen": 0.2,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     9.43
+    ],
+    [
+     "e",
+     3.13,
+     17.81
+    ],
+    [
+     "e",
+     3.13,
+     17.81
+    ],
+    [
+     "e",
+     3.13,
+     17.81
+    ],
+    [
+     "e",
+     7.39,
+     17.81
+    ]
+   ],
+   "mu GeV": 1.2651966798472402e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 174,
+   "forces as computed": 16.483307137047976,
+   "forces, 5 chosen": 0.217,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.7
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     7.0,
+     17.88
+    ]
+   ],
+   "mu GeV": 1.279880011985549e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 175,
+   "forces as computed": 16.606600108864775,
+   "forces, 5 chosen": 0.358,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.16
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     7.17,
+     17.88
+    ]
+   ],
+   "mu GeV": 8.14635340411975e-10,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 176,
+   "forces as computed": 16.402328671837118,
+   "forces, 5 chosen": 0.344,
+   "m_S": 100000.0,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     7.13
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     7.17,
+     17.87
+    ]
+   ],
+   "mu GeV": 4.1097651505799906e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 177,
+   "forces as computed": 16.517426995316264,
+   "forces, 5 chosen": 0.231,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     6.14
+    ],
+    [
+     "e",
+     3.13,
+     17.75
+    ],
+    [
+     "e",
+     3.13,
+     17.75
+    ],
+    [
+     "e",
+     3.13,
+     17.75
+    ],
+    [
+     "e",
+     6.97,
+     17.75
+    ]
+   ],
+   "mu GeV": 6.2093530317065025e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 178,
+   "forces as computed": 16.254430695432724,
+   "forces, 5 chosen": 0.305,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     7.82
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     6.89,
+     17.87
+    ]
+   ],
+   "mu GeV": 1.5297507062142945e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 179,
+   "forces as computed": 16.582375607785487,
+   "forces, 5 chosen": 0.045,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     7.45
+    ],
+    [
+     "e",
+     3.13,
+     17.5
+    ],
+    [
+     "e",
+     3.13,
+     17.5
+    ],
+    [
+     "e",
+     3.13,
+     17.5
+    ],
+    [
+     "e",
+     6.36,
+     17.5
+    ]
+   ],
+   "mu GeV": 1.9426235170502475e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 180,
+   "forces as computed": 16.357727516040192,
+   "forces, 5 chosen": 0.2,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.6
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     7.07,
+     17.87
+    ]
+   ],
+   "mu GeV": 2.3289506630539007e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 181,
+   "forces as computed": 16.273500512466008,
+   "forces, 5 chosen": 0.28,
+   "m_S": 100000.0,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     7.29
+    ],
+    [
+     "e",
+     3.13,
+     17.85
+    ],
+    [
+     "e",
+     3.13,
+     17.85
+    ],
+    [
+     "e",
+     3.13,
+     17.85
+    ],
+    [
+     "e",
+     7.0,
+     17.85
+    ]
+   ],
+   "mu GeV": 1.7210960410940524e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 182,
+   "forces as computed": 16.57536116509948,
+   "forces, 5 chosen": 0.1,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     9.5
+    ],
+    [
+     "e",
+     3.13,
+     17.79
+    ],
+    [
+     "e",
+     3.13,
+     17.79
+    ],
+    [
+     "e",
+     3.13,
+     17.79
+    ],
+    [
+     "e",
+     6.1,
+     17.79
+    ]
+   ],
+   "mu GeV": 1.4805170661794425e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 183,
+   "forces as computed": 17.02210400327983,
+   "forces, 5 chosen": 0.418,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     9.59
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     7.21,
+     17.88
+    ]
+   ],
+   "mu GeV": 2.1149003529621494e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 184,
+   "forces as computed": 16.545624205128725,
+   "forces, 5 chosen": 0.315,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     10.01
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     7.29,
+     17.9
+    ]
+   ],
+   "mu GeV": 2.6398602888232724e-10,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 185,
+   "forces as computed": 16.23798992152725,
+   "forces, 5 chosen": 0.011,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     7.92
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     7.04,
+     17.88
+    ]
+   ],
+   "mu GeV": 1.4887610587499422e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 186,
+   "forces as computed": 17.286824885998804,
+   "forces, 5 chosen": 0.162,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     7.23
+    ],
+    [
+     "e",
+     3.13,
+     17.84
+    ],
+    [
+     "e",
+     3.13,
+     17.84
+    ],
+    [
+     "e",
+     3.13,
+     17.84
+    ],
+    [
+     "e",
+     6.81,
+     17.84
+    ]
+   ],
+   "mu GeV": 1.2193165529218598e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 187,
+   "forces as computed": 16.6816850653397,
+   "forces, 5 chosen": 0.235,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.33
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     5.9,
+     17.88
+    ]
+   ],
+   "mu GeV": 1.1932518125984117e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 188,
+   "forces as computed": 16.37056953673496,
+   "forces, 5 chosen": 0.184,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     7.4
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     7.39,
+     17.88
+    ]
+   ],
+   "mu GeV": 5.357116185928806e-10,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 189,
+   "forces as computed": 16.23046551832173,
+   "forces, 5 chosen": 0.193,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     9.72
+    ],
+    [
+     "e",
+     3.13,
+     17.81
+    ],
+    [
+     "e",
+     3.13,
+     17.81
+    ],
+    [
+     "e",
+     3.13,
+     17.81
+    ],
+    [
+     "e",
+     7.06,
+     17.81
+    ]
+   ],
+   "mu GeV": 9.74754232621437e-10,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 190,
+   "forces as computed": 16.497072823501902,
+   "forces, 5 chosen": 0.081,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.73
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     6.76,
+     17.9
+    ]
+   ],
+   "mu GeV": 1.8986844571604452e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 191,
+   "forces as computed": 16.698796561666832,
+   "forces, 5 chosen": 0.375,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     9.06
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     7.27,
+     17.88
+    ]
+   ],
+   "mu GeV": 8.676357007544055e-10,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 192,
+   "forces as computed": 16.063135603539884,
+   "forces, 5 chosen": 0.161,
+   "m_S": 100000.0,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     7.69
+    ],
+    [
+     "e",
+     3.13,
+     17.8
+    ],
+    [
+     "e",
+     3.13,
+     17.8
+    ],
+    [
+     "e",
+     3.13,
+     17.8
+    ],
+    [
+     "e",
+     7.31,
+     17.8
+    ]
+   ],
+   "mu GeV": 2.339340808158118e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 193,
+   "forces as computed": 16.308797116511894,
+   "forces, 5 chosen": 0.104,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     9.17
+    ],
+    [
+     "e",
+     3.13,
+     17.81
+    ],
+    [
+     "e",
+     3.13,
+     17.81
+    ],
+    [
+     "e",
+     3.13,
+     17.81
+    ],
+    [
+     "e",
+     7.14,
+     17.81
+    ]
+   ],
+   "mu GeV": 1.4779576068274493e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 194,
+   "forces as computed": 16.26915352088816,
+   "forces, 5 chosen": 0.136,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     9.38
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     3.13,
+     17.87
+    ],
+    [
+     "e",
+     7.15,
+     17.87
+    ]
+   ],
+   "mu GeV": 1.387038314144082e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 195,
+   "forces as computed": 16.32389423620031,
+   "forces, 5 chosen": 0.081,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     9.14
+    ],
+    [
+     "e",
+     3.13,
+     17.84
+    ],
+    [
+     "e",
+     3.13,
+     17.84
+    ],
+    [
+     "e",
+     3.13,
+     17.84
+    ],
+    [
+     "e",
+     6.72,
+     17.84
+    ]
+   ],
+   "mu GeV": 1.5025305761037565e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 196,
+   "forces as computed": 16.34439552213437,
+   "forces, 5 chosen": 0.316,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     7.65
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     7.3,
+     17.88
+    ]
+   ],
+   "mu GeV": 2.9201230892615105e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 197,
+   "forces as computed": 16.4846534002942,
+   "forces, 5 chosen": 0.203,
+   "m_S": 2511.88643150958,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     8.74
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     3.13,
+     17.9
+    ],
+    [
+     "e",
+     6.8,
+     17.9
+    ]
+   ],
+   "mu GeV": 2.1464466433451024e-09,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 198,
+   "forces as computed": 16.66543058319099,
+   "forces, 5 chosen": 0.283,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     7.57
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     3.13,
+     17.88
+    ],
+    [
+     "e",
+     6.65,
+     17.88
+    ]
+   ],
+   "mu GeV": 7.409991526994714e-10,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "draw": 199,
+   "forces as computed": 16.45225695305692,
+   "forces, 5 chosen": 0.271,
+   "m_S": 15848.931924611108,
+   "chosen": [
+    [
+     "d",
+     15.66,
+     7.18
+    ],
+    [
+     "e",
+     3.13,
+     17.85
+    ],
+    [
+     "e",
+     3.13,
+     17.85
+    ],
+    [
+     "e",
+     3.13,
+     17.85
+    ],
+    [
+     "e",
+     7.06,
+     17.85
+    ]
+   ],
+   "mu GeV": 6.291739295578665e-10,
+   "items": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ]
+  }
+ ]
+}

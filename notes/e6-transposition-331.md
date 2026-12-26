@@ -2827,7 +2827,7 @@ Informe: [`a2cubed-28-qqql.md`](../agents/opus-5.5-high/reports/a2cubed-28-qqql.
 
 ## 132. R6760 a R6766: simetrías R en el 28 y el conjunto S20
 
-* Ninguna simetría R exacta es compatible con la paridad, pares pesados y Yukawas de rango 3 (R6760). Sin la paridad, las de orden 3 dejan pasar la desintegración de dimensión 4 (R6761).
+* Ninguna simetría R exacta **del grupo de etiquetas** es compatible con la paridad, pares pesados y Yukawas de rango 3 (R6760; la geométrica, en las secciones 169 y 170). Sin la paridad, las de orden 3 dejan pasar la desintegración de dimensión 4 (R6761).
 * El número de osciladores de un término de W nunca es negativo. Eso da cargas R de un solo signo, que prohíben términos a todo orden aunque los vevs las rompan (R6762, *symbolic*).
 * `parity_light_higgs_31` no tiene arreglo dentro de su protección: como mucho 14 de sus 24 pares quedan con masa y F = 0 hasta grado 7 (R6764).
 * **S20 (R6766, R7033):** 20 vevs, D = 0, sin ecuación F hasta 6 vevs. Con masas de tripletes hasta 8 vevs pasa las dos pruebas del protón, con un margen de 200 en la dimensión 6. No está terminado: cinco F de un término, de 7 a 9 vevs, y siguen sin masa un par d, cinco dobletes y el quark up.
@@ -3047,7 +3047,7 @@ Los 78 contenidos y los 91 de la búsqueda ancha suman 169 entradas y 157 conten
 | (a) Z₃ exacta que protege al protón, top cúbico, fuerzas y D = 0 | 17 | **17** | 11 con dos, 5 con tres, 1 con dos y un vector ligero |
 | (b) solo paridad de materia, con lo demás igual (**provisional**) | 65 | **61** | 8 con dos, 25 con tres y un vector ligero, 32 con seis |
 
-* **La fila (b) es provisional.** `a2cubed_51_neutrinos_scan.Case` orienta mal Q en el contenido 5 y en C1440B41A0A5, que tienen 2 y 8 paridades de materia donde la tabla dice ninguna (`local-wide-hexality`, sin integrar). Falta repetir la cuenta. Ninguno gana una Z₃ protectora: 157 y la fila (a) se mantienen.
+* **La fila (b) es provisional.** `a2cubed_51_neutrinos_scan.Case` orienta mal Q en el contenido 5 y en C1440B41A0A5, que tienen 2 y 8 paridades de materia donde la tabla dice ninguna (sección 166). Falta repetir la cuenta. Ninguno gana una Z₃ protectora: 157 y la fila (a) se mantienen.
 * Por filtro: top cúbico, 123; Z₃ protectora con D = 0, 28; las dos en el mismo carácter, 18. Los (a) de la lista ancha llevan de 14 a 18 pares extra; los siete antiguos, de 26 a 36.
 * **Regla del octete (R7202).** Con d y u por encima de 10¹⁶ GeV, cuatro copias elegidas o menos y sin vector ligero encajan 12 de 169, todos con octete o sextete. Contar bien los dos pesos cero del octete no cambia ningún total (R7203).
 * **Techo.** Se encienden a la vez todos los campos invariantes: lo que no tiene masa ahí no la tiene en ningún vacío de ese carácter, hasta ese orden. El **65** deja al menos seis pares sin masa a seis vevs en sus 12 caracteres (R7204): cae. El 40 no tiene conjunto con F = 0 término a término y top (R7205) y andando lo pierde: apartado. El 55 sigue abierto.
@@ -3070,7 +3070,7 @@ Informe: [`a2cubed-28-joint.md`](../agents/opus-5.5-high/reports/a2cubed-28-join
 Con niveles (2, 2), tres familias iguales, μ permitido y W neutro, la hexalidad del protón es la única simetría discreta que prohíbe udd, QLd, LLe, L H_u, QQQL y uude y deja masas de Majorana, salvo grupos que la contengan (R6980, *symbolic*).
 
 * En 76 contenidos fallan las cargas (R6982). En el 7 y el 18 las cargas existen y falla D = 0; en el 7 queda siempre B − L (R6983).
-* W tiene orden 3 en el grupo de etiquetas de los 78, así que no hay Z₄ᴿ (R6984, *symbolic*).
+* W tiene orden 3 en el grupo de etiquetas de los 78, así que no hay Z₄ᴿ dentro de ese grupo (R6984, *symbolic*); fuera de él sí la hay en parte de los 78 (sección 169).
 * Trialidad bariónica con D = 0 la tienen 13: 7, 18, 21, 22, 27, 32, 37, 40, 47, 51, 55, 65 y 68 (R6985; solo Cartan, condición necesaria).
 
 El «no» vale si todos los pares extra pueden pesar. Informe: [`local-hexality.md`](../agents/opus-5.5-high/reports/local-hexality.md).
@@ -3081,7 +3081,7 @@ El «no» vale si todos los pares extra pueden pesar. Informe: [`local-hexality.
 |---|---|---|---|
 | **5** | 15 vevs, μ prohibido a todo orden y todos los pares con masa (R6870) | up de rango 1; ninguna simetría de orden 2 o 3 prohíbe QQQL y uude (R6874); 14 ecuaciones F con un solo término (R6875) | en reserva |
 | **51** | 36 vevs, lo mismo, con B + L − 2Y exacta (R6952) | falta el tercer Yukawa up; las fuerzas piden cinco masas elegidas o más, además de ε (R6951) | apartado |
-| **27** | 26 vevs, todos los pares con masa, Yukawas completos, μ desde orden 11 (R6953) | las fuerzas quieren ε de 0,35 a 0,5 y ahí μ ≥ 10¹³ GeV; con un solo ε, cinco masas o más (R6955) | vivo |
+| **27** | 26 vevs, todos los pares con masa, Yukawas completos, μ desde orden 11 (R6953; ver la sección 164) | las fuerzas quieren ε de 0,35 a 0,5 y ahí μ ≥ 10¹³ GeV; con un solo ε, cinco masas o más (R6955) | vivo |
 
 * En el 51, con todo el color extra por encima de 10¹⁶ GeV las fuerzas fallan por 2,3 o más se elija lo que se elija (R6950). En el 5 el fallo sin ajustar es 0,48 con supercompañeras de 10 TeV y 3,3 a 3,6 con la escala que pide el protón (R6873).
 * En el 5, dos de sus H_u no admiten rango 3 con todas las masas (R6871); el 59.1, por cargas, sí (R6872).
@@ -3106,7 +3106,7 @@ Informes: [`local-protected-two.md`](../agents/opus-5.5-high/reports/local-prote
 
 * **Fuerzas de los 91 (R6970):** 37 encajan con d y u ≥ 10¹⁶ GeV, 18 más solo con d o u ligeros, 21 solo con un vector ligero de tipo e y 15 nunca.
 * **Protón (R6971):** de 32 contenidos recorridos, nueve tienen una simetría plana que prohíbe udd, QQQL y uude; seis encajan además las fuerzas. Hexalidad, ninguno (R6972). En 68A6F7787814, 1D979620E344, ADE85C047396 y 4EB7EC91AF36 siempre queda un par sin masa a seis vevs, y en 36ABA3070535 el H_u ligero no toca el top (R6973).
-* **Contenido 37 (R6976):** conjunto de 39 vevs con B + L − 2Y, D = 0, todos los pares con masa, H_u del top sin μ hasta seis vevs y Yukawas de rango (3, 3, 3) sin afinar. Órdenes: up 0, 1, 3; down 0, 1, 4; leptones 1, 4, 4. Faltan F = 0 y las fuerzas, que piden más de cuatro masas elegidas (R6979).
+* **Contenido 37 (R6976; dejó de ser candidato, sección 160):** conjunto de 39 vevs con B + L − 2Y, D = 0, todos los pares con masa, H_u del top sin μ hasta seis vevs y Yukawas de rango (3, 3, 3) sin afinar. Órdenes: up 0, 1, 3; down 0, 1, 4; leptones 1, 4, 4. Faltan F = 0 y las fuerzas, que piden más de cuatro masas elegidas (R6979).
 * **2AD64AE1B09D (R6974):** 31 vevs con μ prohibido a todo orden y todos los pares con masa, protegido por una simetría **R** de orden 3, que la masa del gravitino rompe. Pedir F = 0 lo hace imposible hasta seis vevs (R6977).
 * **Regla (R6975, *numerical*):** en 27, 37, 51 y 7F5B675CA9CA, con W neutro, no caben a la vez masa para todos los pares a seis vevs y el H_u del top protegido a todo orden.
 
@@ -3127,20 +3127,1093 @@ Informe: [`local-wide-tests.md`](../agents/opus-5.5-high/reports/local-wide-test
 * **D = 0.** Los puntos publicados de `a2cubed_wide.json` solo cumplen la parte de Cartan. Fallan en alguna raíz oculta 3 de 5 y 44 de 85 (R7153, R7171): 47 en total. El fichero lleva ahora la etiqueta «Cartan D = 0 only». Hay puntos exactos nuevos con todos los generadores en 90 de los 91 (R7154, R7172); en B47E8F2CB63C no se halló. **Prueban que D = 0 tiene solución; no son vacíos.**
 * **Top.** La conservación del momento derecho quita acoplos Q u H_u publicados en 17 contenidos. Once se quedan sin H_u de rango 1 (R7173): de los 91, 80 conservan un top cúbico. Ninguno de los once está en (a) ni en (b).
 
-El motor `lr_check_engine.py` y `wide2.json` están en ramas sin integrar. Informes: [`local-wide-check.md`](../agents/opus-5.5-high/reports/local-wide-check.md) y [`local-wide-check-all.md`](../agents/opus-5.5-high/reports/local-wide-check-all.md).
+`wide2.json` está en una rama sin integrar. Informes: [`local-wide-check.md`](../agents/opus-5.5-high/reports/local-wide-check.md) y [`local-wide-check-all.md`](../agents/opus-5.5-high/reports/local-wide-check-all.md).
 
 ## 157. El choque repetido, y un desacuerdo sin cerrar
 
-**El choque.** En ningún contenido se han visto juntos, con F = D = 0, un H_u del top ligero por protección, tres familias con masa y masa alta para todos los pares extra. **No hay todavía ningún vacío bueno.** Varios casos son imposibles hasta un orden dado (R6975, R6994, R7051); no hay demostración general. Dos salidas, *conjecture*: que el Higgs ligero sea una mezcla de varios dobletes, que casi todos los programas dejan fuera, o aceptar un número ajustado para μ.
+**El choque.** (La sección 158 da el motivo; las 159 y 171, las excepciones sin F = 0.) En ningún contenido se han visto juntos, con F = D = 0, un H_u del top ligero por protección, tres familias con masa y masa alta para todos los pares extra. **No hay todavía ningún vacío bueno.** Varios casos son imposibles hasta un orden dado (R6975, R6994, R7051); no hay demostración general. Dos salidas, *conjecture*: que el Higgs ligero sea una mezcla de varios dobletes, que casi todos los programas dejan fuera, o aceptar un número ajustado para μ.
 
-**Desacuerdo sobre las fuerzas.** R6891 deja fuera 7F5B675CA9CA, 1D979620E344, EE9FA312E5A0 y FC476E787E1E; R7200 los pasa. Con las mismas hipótesis los dos códigos dan el mismo fallo (2,52; 2,06; 0,58; 2,28). Una diferencia clara es el suelo de masa: R6891 pide d y u ≥ 10¹⁶ GeV y R7200 admite tripletes desde 2,5 TeV porque la Z₃ protege al protón. No es el vector ligero. 7F5B, 1D97 y FC476 encajan así solo hasta m_S ≈ 10⁶ GeV. Además, R6891 solo recorre supercompañeras de 1 a 10 TeV y R7200 admite cualquier m_S ≥ 1 TeV. **Queda abierto**: los cuatro no están ni excluidos ni aprobados.
+**Desacuerdo sobre las fuerzas.** R6891 deja fuera 7F5B675CA9CA, 1D979620E344, EE9FA312E5A0 y FC476E787E1E; R7200 los pasa. Con las mismas hipótesis los dos códigos dan el mismo fallo (2,52; 2,06; 0,58; 2,28). Una diferencia clara es el suelo de masa: R6891 pide d y u ≥ 10¹⁶ GeV y R7200 admite tripletes desde 2,5 TeV porque la Z₃ protege al protón. No es el vector ligero. 7F5B, 1D97 y FC476 encajan así solo hasta m_S ≈ 10⁶ GeV. Además, R6891 solo recorre supercompañeras de 1 a 10 TeV y R7200 admite cualquier m_S ≥ 1 TeV. **Resuelto en la sección 167**: solo cambia ese suelo.
 
 **Correcciones a resultados anteriores.**
 
 * **R6840 a R6844:** rangos recontados separando los dobletes por su carga (R6978). Todos los pares con masa y rango (3, 3, 3) hasta seis vevs en 16, 18, 22, 27, 32, 37 y 51; sin afinar μ, solo el 37. R6844 dice ahora (2, 2, 3). El conjunto de 39 vevs del 51 sigue en (2, 0, 2).
 * **R6665 y R6666:** el top cúbico publicado no imponía el momento derecho, y su D = 0 es solo de Cartan. 07068F5DE5B3 se queda sin top.
 * **R7007:** ese vacío del 28 tiene μ de 2 a 4·10¹¹ GeV al contar ocho vevs, y es de la truncación.
-* **R7079, R7098, R7101, R7106 y R7107** remiten a la cuenta completa. **R6858** (una masa elegida) está en revisión en `local-lr-check`, sin integrar.
+* **R7079, R7098, R7101, R7106 y R7107** remiten a la cuenta completa. **R6858** (una masa elegida) está corregida en la sección 159.
+
+## 158. R7110 a R7115 y R7360 a R7367: por qué cuesta tanto un Higgs ligero
+
+**Teorema** (*symbolic*, dos deducciones separadas, sin comprobar en Lean). Hipótesis: un solo axión universal con niveles (2, 2, 10/3), cargas enteras, matrices down y de leptones de rango 3, un par de Higgs ligero y todos los demás pares con masa. Entonces ninguna U(1) ni Z_N exacta prohíbe μ, tampoco con cargas distintas por familia.
+
+La prueba es una suma sobre todos los campos cargados, con estos pesos:
+
+| Q | u | d | L, H_u, H_d | e | octete | triplete débil | (3, 2, 5/6) |
+|---|---|---|---|---|---|---|---|
+| −1 | 0 | −1 | +1 | +1 | −8 | +2 | +3 |
+
+* Los pesos salen de ½(A₂ + A₁ − (8/3)A₃): con niveles (2, 2, 10/3), Green–Schwarz obliga a que la suma de las cargas con esos pesos sea cero. Cada par con masa y cada matriz de Yukawa completa fija su trozo de la suma. Lo que sobra es H_u + H_d = 0, que es la carga de μ (R7110).
+* Con una simetría R de fase w para W sale H_u + H_d = 4w, y μ queda prohibido si y solo si 3w ≠ 0 (R7360, R7361; búsqueda exhaustiva para N = 2 a 24, sin excepciones). El caso conocido es W → −W.
+* **Las hipótesis hacen falta (R7362):** sin cargas enteras, con dos axiones, con down o leptones de rango 2, o con otro par ligero, hay contraejemplos. La matriz up no se usa.
+* En los 169 contenidos de A₂³ la suma sale exacta en el grupo entero de etiquetas (R7111; segundo código en 27, R7364). Allí W tiene orden 3, así que ninguna simetría de cargas, sectores y momentos protege μ.
+
+**Las tres salidas.**
+
+1. **Cero holomorfo.** Un covector y, con y·v ≥ 0 en todos los vevs y > 0 en alguno. No es una simetría: usa el U(1) anómalo. Exige una cuenta de profundidades (cuánta carga tienen que aportar los vevs a cada masa):
+
+       y·(H_u + H_d) = prof(leptones, pares L y e, triplete) − prof(down, pares d y Q) − 4 prof(octete)
+
+   con +3 por cada par (3, 2, 5/6), signo contrario para los pares que se comen los vectores rotos, 3 y·(h_e − h_d) si H_d es mezcla (R7366) y −6 p_S si hay un sextete (R7025). Hay una variante sin covector: un **hueco**, vevs cuyos productos nunca suman la carga de μ. Con cargas 10 y 15 no se llega a 5 (R7363). No se conoce ninguno en un modelo de cuerdas.
+2. **Un número afinado.** Se acepta μ y se cancela. En el 51, con todo lo demás completo, μ puede retrasarse hasta orden 11 (R7115): de 10⁹ a 10¹¹ GeV con vevs de 0,15 a 0,2 (*heuristic*), nunca 10³.
+3. **Una simetría R geométrica con W → −W.** Las etiquetas no la dan; viene de un giro del toro derecho. **Corregido en la sección 169:** existe en parte de la clase. La prueba que decía que no (R7367) era errónea.
+
+**Hasta dónde llega la primera salida** (*numerical*, covector exacto, D = 0 de Cartan). 51: 63 vevs, todos los pares y rangos (2, 3, 3); o (3, 3, 3) con dos tripletes débiles sin masa (R7113). 551D40AD725A: todos los pares y (2, 2, 3) (R7114). Es una búsqueda; que no haya conjunto completo queda abierto. La protección de 2AD64AE1B09D también es de este tipo: su simetría R solo prohíbe tres de los siete términos (R7365).
+
+**Corregido antes de integrar.** El «orden 10» de 551D40AD725A usaba otro doblete como ligero; con el H_u del top da 7. La frase «ni una simetría R» vale para A₂³, no en general. La identidad entre pares d y Higgs del 2790 (R6781) no vale para todo emparejamiento en general.
+
+Informes: [`local-mu-nogo.md`](../agents/opus-5.5-high/reports/local-mu-nogo.md) y [`local-mu-nogo-check.md`](../agents/opus-5.5-high/reports/local-mu-nogo-check.md).
+
+## 159. R7120 a R7125 y R6900 a R6909: 0:2:1 junta las tres cosas una vez
+
+* Los espectros y D = 0 se confirman con un segundo motor. SU(2)_R tiene nivel 1 en 847A0ABC2637 y 2 en 0:2:1 (R7120, R7121).
+* **«Una sola masa elegida» era falso (corrige R6858).** 0:2:1 pide dos cantidades: v_R ≈ 3·10¹² GeV y vevs de 0,3 o más (R6901, R7123). D = 0 solo permite un tamaño común de 0,09, y ahí las fuerzas fallan por 1,2. El 39 % y el 27 % de mil contenidos inventados encajan igual (R7124).
+* **847A0ABC2637 a 2·10⁶ GeV cae:** su SU(2)_R se hace fuerte cerca de 10⁹ GeV (R7122). Sus conjuntos publicados tienen desintegración del protón en dimensión 4 y ningún leptón cargado con masa (R6906). Sí tiene paridades de materia (R6907), sin conjunto completo hallado.
+* **La combinación existe (R6904).** En 0:2:1, con cuatro vevs por término, un conjunto D plano tiene el H_u del top protegido a todo orden, up, down y leptones de rango 3 y todos los pares con masa. Uno de los pares d pesa solo por v_R.
+* **El precio (R6905):** el d ligero es entonces un singlete de SU(2)_R que se une a u d y a Q L con orden uno. El protón se desintegra en dimensión 4. Además las fuerzas fallan por 0,6 y F = 0 no se cumple (R6908).
+* Sin ese par a v_R es imposible con tres vevs por término (R6909, árbol agotado); con cuatro, abierto.
+
+Informes: [`local-lr-check.md`](../agents/opus-5.5-high/reports/local-lr-check.md) y [`local-light-vector.md`](../agents/opus-5.5-high/reports/local-light-vector.md).
+
+## 160. R7190 a R7196: el contenido 37 deja de ser candidato
+
+* El conjunto de 39 vevs se sostiene con otro motor y otras reglas (R7190, R7191).
+* **Los neutrinos no pueden pesar (R7192, *symbolic*).** Con esa Z₃ hay 39 singletes de carga 1 y 33 de carga 2. Una masa junta carga 1 con carga 2. Hay 39 + 3 = 42 estados (los tres neutrinos cuentan con los de carga 1) para 33 parejas: N neto = 33 − 39 = −6, y hace falta +3. Quedan 42 − 33 = nueve fermiones neutros sin masa a todo orden, los tres neutrinos entre ellos. Es contar cargas; no depende de coeficientes ni de F.
+* La única clase con N neto +3 deja sin masa un par u, uno d y uno de dobletes hasta ocho vevs (R7193).
+* F = 0 hasta grado 6 y masas a seis vevs se excluyen (R7194). Coincide con R6977, que cuenta los vevs aparte del campo de la ecuación: imposible con cinco (grado 6), posible con seis (grado 7).
+* Seis vacíos andados dejan siempre un par d y uno de dobletes sin masa, y no aguantan un grado más (R7195). Las fuerzas fallan por unos 9 (R7196).
+
+Informe: [`local-a2cubed-37.md`](../agents/opus-5.5-high/reports/local-a2cubed-37.md). **Regla:** en un modelo con B + L − 2Y, contar primero N neto.
+
+## 161. R7210 a R7216: B8CDD4279DA2 cerrado
+
+* Con F = D = 0 resuelto hasta grado 8 y el Higgs como mezcla, que era lo que R6994 dejaba abierto, hay dos familias de vacíos: en una quedan sin masa un par Q y un d; en la otra, 316 vacíos, un par L (R7210, R7211). *Un código; no hallado no es imposible.*
+* Neutrinos de Dirac entre 170 eV y 49 GeV (R7212). Fuerzas a dos lazos: fallo de 0,9 a 3,1 (R7213).
+* R7307 (exacto): masas y Yukawas hasta siete vevs con la condición de F son imposibles con seis pares de Higgs de una componente, pero caben con mezclas.
+* **Aviso de método (R7215, R7228).** Un vacío aceptado con V < 10⁻²⁰ da masas falsas de tamaño √V. Se exige ahora V < 10⁻³⁰. Tres vacíos de R7211 se quedan en 10⁻²⁷ a 10⁻²⁶, y el de 551D40AD725A (R6896) se comprobó con 3·10⁻²²: están por encima de la norma nueva.
+* Los vectores ocultos rotos con carga Z₃ se comen tantos N como N̄; hay que quitarlos antes de leer neutrinos (R7216, *symbolic*).
+
+Informe: [`a2cubed-b8-walk.md`](../agents/opus-5.5-high/reports/a2cubed-b8-walk.md).
+
+## 162. R7160 a R7166 y R7300 a R7308: el trío con trialidad bariónica
+
+| | C14C91A0588D | 36ABA3070535 | 9096D4D703C8 |
+|---|---|---|---|
+| ¿todo a la vez, con el H_u del top? | imposible hasta orden 10 (R7300, exacto) | falta un par L hasta ocho vevs (R7162) | imposible hasta orden 8; a 10, en una clase de cuatro (R7301, R7302) |
+| fallo a dos lazos, tres cantidades elegidas, m_S = 1 TeV | 3,7 | 3,7 | 2,2 |
+| cantidades que harían falta | 5 | 5 | 4 |
+
+* Los imposibles valen para cualquier mezcla de Higgs y no usan D = 0.
+* **Dos conjuntos de 33 campos en 9096D4D703C8** cumplen las condiciones necesarias, pero dan números malos: tau 5·10⁻⁷ y 10⁻⁸, tripletes a 8·10⁻⁹ y 7·10⁻¹⁰, fuerzas a 3,4 y 3,8 (R7305, R7306). Con W cortada en grado 7 siempre queda una ecuación F con un solo término (R7304). μ aparece con diez vevs como mucho (R7303).
+* Ningún grupo oculto puede condensar (R7160). Los umbrales mueven 0,2 como mucho (R7161). QLd y LLe están permitidos sin vevs (R7166).
+* Los órdenes son los menores posibles. Un vacío con pares más ligeros no está excluido: en C14C91A0588D bastaría Q a orden 8 a 10 y un d a 12 a 14 (R7164).
+
+Informes: [`local-alist-hidden.md`](../agents/opus-5.5-high/reports/local-alist-hidden.md) y [`local-triality-bounds.md`](../agents/opus-5.5-high/reports/local-triality-bounds.md).
+
+## 163. R7220 a R7228: los ocho contenidos nuevos de la lista de 17
+
+* **Techo hasta ocho vevs:** pasan C14C91A0588D (solo con B + L − 2Y), 7F5B675CA9CA y FC476E787E1E, este con siete u ocho vevs (R7220). Los otros cinco dejan algo sin masa (R7221).
+* **C14C91A0588D** tiene vacíos con F = D = 0 a grado 7 y todos los pares con masa (R7222). Fallan las fuerzas por 6,3 a 9,1 y dan neutrinos de 10⁵ a 10⁷ eV (R7223). Al poner el grado 8 se mueven tanto como miden y pierden pares, 10 de 10 (R7224). Con su otra simetría, la trialidad, R7300 lo cierra hasta orden 10. Apartado por las dos razones; con B + L − 2Y no hay imposibilidad demostrada.
+* **7F5B675CA9CA:** ningún punto con F = D = 0 (R7225, búsqueda). En reserva. **FC476E787E1E:** no se ha andado. Abierto.
+* **Dos desacuerdos abiertos.** (a) En la clase de 48 campos de C14C91A0588D este techo da masa a un par L que `alist-hidden` echa en falta. El techo no impone las relaciones no abelianas ocultas; lo probable es que tenga razón `alist-hidden`, sin calcular. (b) `alist-hidden` rechaza D = 0 en clases de 38 y 40 campos que aquí tienen punto racional exacto (R7227); los puntos están guardados para sustituir y nadie lo ha hecho.
+* La parte del programa que trata la trialidad no se ha ejecutado en ningún caso real. Un solo código.
+
+Informe: [`a2cubed-alist-walk.md`](../agents/opus-5.5-high/reports/a2cubed-alist-walk.md).
+
+## 164. R7340 a R7344: contenidos 47 y 27
+
+* **47: ningún conjunto hasta orden 8** en sus 24 caracteres (R7340, enteros exactos). El segundo par Q pesa por primera vez a orden 9. Con Q hasta 10 y la condición de F tampoco (R7341). En reserva.
+* **27: un conjunto pasa el criterio escrito** (R7343): 33 vevs, D = 0 completo, todos los pares, rango 3, H_u del top y μ ausente hasta orden 8.
+* **Pero no puede dar F = 0 (R7344).** La condición fijada antes, «ninguna ecuación con un solo término», era demasiado débil. **La fuerte se añadió después de ver el conjunto**: si todos los términos encendidos de W pesan 1 con unos mismos pesos racionales, dW = 0 obliga a W = 0, y las dos cosas a la vez son imposibles con coeficientes genéricos (Bertini). En ningún conjunto del 27 salen juntas hasta grado 8. Queda abierto F = 0 con W ≠ 0 en otros conjuntos.
+* Los conjuntos de 26 y 30 vevs ya publicados fallan hasta la condición débil (R7342).
+* Un solo código. Las fuerzas piden ε ≈ 0,5 y μ pediría 0,02 (*heuristic*).
+
+Informe: [`local-triality-old.md`](../agents/opus-5.5-high/reports/local-triality-old.md).
+
+## 165. R7020 a R7025: el contenido 28 pierde la protección completa
+
+* Con H_u del top protegido **por cargas** a todo orden no caben a la vez up y down de rango 3 y los nueve pares d (R7020; 30 programas, coma flotante, sin certificado exacto). Con seis vevs por término basta pedir una de las dos últimas (R7021). `parity_light_higgs_31` deja para siempre sin masa un quark up y uno down (R7022).
+* **No cubre los huecos** (R7363) ni un H_u mezcla, que queda abierto: 126 bloques recorridos y siempre falta una cosa (R7023).
+* μ sí puede retrasarse a ocho vevs con todo lo demás a cinco (R7024), pero esos conjuntos no cumplen F = 0. En el vacío ya resuelto a grado 6, μ ≈ 1,6·10¹⁰ GeV.
+* La regla de profundidades necesita aquí −6 p_S (R7025).
+
+Informe: [`a2cubed-28-cone.md`](../agents/opus-5.5-high/reports/a2cubed-28-cone.md).
+
+## 166. R7140 a R7144: tampoco hay hexalidad en la lista ancha
+
+Ninguno de los 91 contenidos ni de los 25 de `wide-2` la tiene (R7140, R7144; completo en orden 6). En C14C91A0588D, 2AD64AE1B09D y CAE4CEBD2AE1 existe en las cargas y los campos neutros dejan otro U(1) (R7141); en el primero, el número bariónico, y faltaría un neutro de carga ±3 (R7142). En B8CDD4279DA2 ningún H_u tendría la carga del top (R7143). Informe: [`local-wide-hexality.md`](../agents/opus-5.5-high/reports/local-wide-hexality.md).
+
+## 167. Estado de la clase y correcciones de esta tanda
+
+**Vacíos buenos: ninguno.** Lista de los 17:
+
+| contenidos | estado |
+|---|---|
+| 27 | vivo, debilitado (sección 164) |
+| 55, FC476E787E1E | abiertos |
+| 47, 7F5B675CA9CA, 847A0ABC2637 | en reserva |
+| 37, 40, 51, B8CDD4279DA2, C14C91A0588D, 9096D4D703C8, 36ABA3070535, EE9FA312E5A0, C4FEBEC13A70, 1D979620E344 | apartados |
+| 65 | descartado |
+
+Fuera de esa lista, el 28 y 0:2:1 siguen abiertos y debilitados.
+
+**Correcciones.**
+* **Sección 157, el choque.** «En ningún contenido se han visto juntos» sigue valiendo **con F = D = 0**. Sin F = 0, 0:2:1 los tiene juntos (R6904), con el protón inestable.
+* **Sección 157, las fuerzas.** Desacuerdo resuelto: con el mismo suelo para d y u los dos programas coinciden (con 10¹⁶ GeV, 2,51; 2,06; 0,58 y 2,30; con 2,5 TeV, 0,00 en los cuatro). 7F5B675CA9CA, 1D979620E344, EE9FA312E5A0 y FC476E787E1E siguen en (a), y necesitan pares de color ligeros mientras el vacío conserve la Z₃. Los datos están en el issue #857 y en `local-wide2-filters`, sin integrar. Lo que aparta a EE9FA312E5A0 y 1D979620E344 es otra prueba, la del techo (R7221).
+* **Sección 149.** El 61 de la fila (b) sigue siendo provisional hasta que acabe `local-other-torsions`.
+* **R6976 y sección 154:** el 37 ya no es candidato. **R6858:** título corregido. **R6953 y R6844:** fallan la condición de F.
+* `lr_check_engine.py` ya está integrado; `wide2.json` no. `local-wide-2` ha dado 39 modelos más del caso 13, sin segundo motor ni filtros: aquí no se usan.
+
+**R7430 y R7431: marcador común.** Una tabla de 37 filas junta lo publicado de 32 contenidos; es una auditoría y no repite cálculos. Ninguno pasa las nueve pruebas del núcleo.
+* **Cuánto vale cada prueba (R7430).** De mil contenidos inventados, encajan las fuerzas el 68 % con masas libres, el 32 % si d y u pesan más de 10¹⁶ GeV y el 1,5 % con masas naturales y dos cantidades elegidas. Con todos los tipos de par igual de probables: 98, 96 y 3,8 %. Que un contenido encaje con masas libres no dice casi nada de él.
+* **En los 74 distintos de la primera muestra (R7431):** 40 tienen top cúbico, 14 una Z₃ exacta con N neto bueno, 67 paridad con D = 0. Solo «Modelo Estándar separado» y «fuerzas con color pesado» se estorban de forma clara (9 frente a 18,3 esperados).
+* **Dos dudas que deja abiertas.** (a) Las cotas de F de 9096D4D703C8 usan la condición débil; lo que lo aparta es la cota de rangos y pares hasta orden 8. (b) «D = 0 con todos los generadores» no miraba los vectores con hipercarga: la Z₃ de EE9FA312E5A0 queda en duda en esa prueba; lo que lo aparta es un par L sin masa.
+* El orden de los contenidos mide también cuánto se ha trabajado cada uno. No es un resultado. Informe: [`local-scoreboard.md`](../agents/opus-5.5-high/reports/local-scoreboard.md).
+
+**En marcha, sin conclusiones aquí:** `local-zero-scan`, `local-plane-exchange`, `local-tuned-higgs`, `a2cubed-28-tuned`, `lr-protected`, `higher-couplings`, `local-other-torsions`, `local-parity-ceiling`, `local-wide2-filters`, `local-light-pairs`, `local-lean-fine`, `local-det192-filters`, `local-wide-20` y `local-wide2b`.
+
+## 168. R7230 a R7234: los primeros coeficientes reales de las masas
+
+Hasta aquí todo coeficiente de W por encima del orden cúbico era un número al azar. En el contenido 28 ya están calculados **los 563 cuárticos** que permiten las etiquetas (nivel árbol, punto racional, *numerical*, precisión 1,4·10⁻⁶).
+
+* Los que no son cero valen ±Λ·2^(n/6), con Λ = 2,2353 y n entero de −9 a 1: tamaños de 0,79 a 2,51 (R7230). «De orden uno» era una buena apuesta. La forma es un ajuste, no una demostración.
+* **151 de los 563 (27 %) son cero**, entre ellos los 30 de tipo Q Q d u (R7231). Lo que fallaba en los sorteos no era el tamaño, sino el patrón.
+* Quintos: sin campos de giro, exactos, 176 ceros de 392; con dos, Monte Carlo al 1 %, 146 clases nulas de 534; los 1114 términos con cuatro están sin hacer (R7233). A órdenes 7 y 8 el método no da números utilizables.
+* Normalización: W₄ = g_st² √α′ I/2π, fijada con el intercambio de bosones (R7232, *symbolic*).
+* Puestos los ceros, y lo demás al azar: bottom ×0,6, strange ×0,25, τ/b ×1,4 a 1,6 e intercambio de tripletes ×1,2 (R7234). **Nada de lo excluido se salva.** Los vacíos guardados hay que resolverlos de nuevo; no está hecho.
+
+**Un control falla en el contenido 2:** la identidad gauge de los cuárticos se viola en 8 de 1732 ecuaciones, todas con cuatro campos de giro. Los módulos son correctos y los signos relativos no; falta fijar una fase del campo de giro en imagen 0. En el 28 la misma prueba pasa a 5·10⁻¹⁶, salvo un signo común a sus 4 términos de esa clase. Un solo código.
+
+Informe: [`higher-couplings.md`](../agents/opus-5.5-high/reports/higher-couplings.md).
+
+## 169. R7380 a R7386 y R7500 a R7503: sí hay una simetría geométrica con W → −W
+
+**Corrige la salida 3 de la sección 158.** La simetría existe. Es **media vuelta de un solo plano derecho** junto con el volteo de diagrama de un bloque A₂ izquierdo, no el intercambio de dos planos.
+
+* **Criterio** (R7380, *symbolic*): un giro derecho da W → −W si y solo si tiene determinante −1 sobre L*/L, más una condición exacta sobre (h, s).
+* **En los casos 5, 6, 12, 20 y 21 la tiene todo modelo por construcción** (R7381, *symbolic*), porque ese bloque A₂ se separa de la red. No actúa sobre ninguna carga gauge: por eso nadie la veía en las etiquetas U(1)ⁿ × Z_N.
+* **Recuento** (R7382, enteros exactos; entre paréntesis, los que conservan el marco del Modelo Estándar): 51 (49) de los 78, 28 (23) de los 91, 14 (3) de los 25 y 17 (6) de los 70 de `wide-2`.
+* En 50 modelos las fases sobre los campos cumplen las diez condiciones de anomalía y dejan invariantes 7315 acoplos cúbicos (R7383).
+
+**Comprobada con otro código en el contenido 28** (R7500 a R7502). Se deduce en la red covariante de rango 34, sin las fórmulas de fase del primer programa: 0 violaciones en 1686 coeficientes, 138 de los 151 ceros cuárticos explicados y las mismas fases salvo un carácter de las etiquetas conocidas. Quedan 13 ceros sin explicar.
+
+**R7367 queda refutado.** Su prueba de espejo deja 221 campos del 28 sin imagen donde la acción correcta deja 0 (R7503), y falla el control positivo en 16, 18 y 66 (R7386). Nada dependía de él.
+
+**Aviso para todo lo anterior: faltaba una regla de selección.** Vale en cualquier vacío, aunque sus vevs rompan la simetría. Las tablas de términos de `a2cubed-28-joint` y `a2cubed-28-tuned`, y las de cualquier paseo en los casos 5, 6, 12, 20 y 21, permiten términos que son cero. Esos vacíos hay que rehacerlos (notas en R6725, R6740, R6764 a R6766, R7000, R7001, R7007, R7033, R7050 a R7052, R7054 a R7056). Los contenidos 27, 37 y 51, C14C91A0588D y B565D9970A05 no tienen esta simetría y no cambian. B8CDD4279DA2, el 5 y el 65 la tienen según la prueba de red, pero su acción sobre los campos está sin calcular (R7382).
+
+**Correcciones de alcance.** R6760 y R6984 decían que no existe ninguna simetría R así en el 28 y en los 78. Vale solo dentro del grupo de etiquetas; los títulos lo dicen ahora.
+
+Informes: [`local-plane-exchange.md`](../agents/opus-5.5-high/reports/local-plane-exchange.md) y [`a2cubed-28-z4r.md`](../agents/opus-5.5-high/reports/a2cubed-28-z4r.md).
+
+## 170. R7384, R7385 y R7504 a R7507: qué hace esa simetría con el Higgs
+
+**Donde sale bien, sobre el papel** (R7384). En E16B8B00F3E2 y en el contenido 10 un conjunto de vevs con D = 0 de Cartan exacto conserva la Z₄ᴿ del MSSM: μ, dimensión 4, QQQL y uude prohibidos, todos los pares con masa y rango 3 por reglas de selección. Falta mucho:
+
+* **F = 0 no está resuelto** y el recuento genérico va en contra: 22 ecuaciones para 18 direcciones, y 37 para 31.
+* Ninguno de los dos tiene un H_u cúbico de rango 1 (R6525, R7173): el top único tendría que venir de órdenes más altos.
+
+En los demás modelos con la simetría por construcción, el mejor vacío deja QQQL y uude, o la dimensión 4 (R7385).
+
+**En el contenido 28 no basta** (R7504, *numerical*; el árbol se recorre entero). Con cargas iguales para las tres Q y las tres u, toda combinación que da masa a los pares extra permite μ, a cualquier orden finito. La más cercana es de orden 4 y deja ligero un 5 + 5̄ de carga 0 (R7505). Su triplete de color rompe el límite del protón de dimensión 6. F = 0 a todo orden: 31 ecuaciones para 23 direcciones (R7506, *heuristic*). Hay vacíos hasta grado 10 con V < 10⁻³⁰, con más pares y dos familias down sin masa (R7507). Con W = 0, μ sería del tamaño del gravitino (*heuristic*) y nada fija el dilatón.
+
+**Esta vía del 28 queda apartada**, en lo buscado: volteos de un bloque y un plano.
+
+## 171. R7370 a R7374: masas y Higgs ligero caben juntos; el obstáculo es el equilibrio
+
+En **72 de los 205 contenidos con top cúbico** (11 de los 78, 34 de los 91, 27 de `wide-2`) hay un conjunto de vevs con el H_u del top sin μ a ningún orden, tres matrices de rango 3, término de masa para todos los pares y D = 0 para todos los generadores ocultos (R7370; certificados exactos, un código). 70 siguen completos con todas las reglas del motor (R7371).
+
+**Corrige las secciones 157 y 159:** 0:2:1 ya no es la única excepción sin F = 0. El choque de las tres cosas no está en las cargas.
+
+**Ninguno es candidato** (R7372): los 72 tienen al menos una ecuación F con un solo término, y 69 permiten udd, QLd o LLe con 0 o 1 vevs. La búsqueda no pedía ni F = 0 ni el protón. Por eso no contradice los techos de R7221 y R7300, que sí conservan una simetría.
+
+Lo que falta en los incompletos es casi siempre la matriz up (119 de 136, R7374). La regla numérica probada a ciegas acertó 30 de 69: no sirve. «No encontrado en 60 s» no es «imposible».
+
+Informe: [`local-zero-scan.md`](../agents/opus-5.5-high/reports/local-zero-scan.md).
+
+## 172. R7026 a R7029 y R7250 a R7255: el 28 y B565D9970A05 fallan en espejo
+
+| | contenido 28, un número elegido | B565D9970A05 |
+|---|---|---|
+| vacíos con V < 10⁻³⁰ | 32 sorteos, hasta grado 9 | 5, a grado 8 |
+| pares extra con masa | todos en las 3 ramas buenas | todos en 2 de 5 |
+| top | sí, en esas 3 ramas | **no**: Yukawa ≤ 0,002 |
+| fuerzas, fallo en 1/α (límite 0,5) | **13 a 17** | 1,3 a 5,5; 0,09 a 0,15 con dos masas elegidas (4 de 5) |
+
+**Contenido 28.** Hay ramas que convergen al subir el grado de W: de 8 a 9 se mueven 0,023 de mediana y 0,0007 las mejores (R7026). El H_u ligero deja de ser el del top en la mayoría (R7027). En las tres ramas que lo conservan μ sale sola en 6·10⁶ a 5·10⁷ GeV, y las fuerzas fallan aun eligiendo cuatro masas, por 2,6 a 3,7 (R7028, R7029). *Apartado* con un número elegido; no se pasearon las direcciones planas. **Coeficientes al azar y sin la regla de la sección 169: por rehacer.**
+
+**B565D9970A05.** Pasan el techo 25 de 35 clases (R7250), y en ninguna está protegido el Higgs (R7251). R7208 decía «siempre tres o más d ligeros»; era cierto en sus siete paseos y no en general (R7252, título corregido). El top falla porque su Q se empareja con el Q̄ extra, o porque el H_u ligero es otro (R7253, medido en cinco vacíos, no demostrado). Un número ajustado no lo arregla (R7255). **La condición F fuerte de R7344 tampoco es suficiente** (R7254). *Abierto*, más débil; andadas 2 de 25 clases.
+
+Informes: [`a2cubed-28-tuned.md`](../agents/opus-5.5-high/reports/a2cubed-28-tuned.md) y [`b565-walk.md`](../agents/opus-5.5-high/reports/b565-walk.md).
+
+## 173. R7320 a R7328: un solo Higgs ajustado
+
+* **Cuánto cuesta** (R7320, *symbolic*): una condición con B + L − 2Y o paridad; **cuatro** con trialidad bariónica, porque H_d y los tres L tienen la misma carga. En el conjunto publicado del 27 hacen falta tres entradas (R7324).
+* **No reabre ningún contenido cerrado.** B8CDD4279DA2 sigue con un par sin masa en sus 12 vacíos (R7322) y 51, 7F5B675CA9CA y EE9FA312E5A0 no pasan fuerzas ni neutrinos (R7325, búsquedas cortas). El 37 también falla (R7327).
+* **551D40AD725A** (R7326): un segundo punto, resuelto otra vez a V = 10⁻³², tiene μ ≈ 10¹¹ GeV sin ajustar y pasa masas y Yukawas en el 17 % de los sorteos. Pide dos masas elegidas, su paridad no prohíbe QQQL, y solo llega a grado 6. El primer punto perdió el top a grado 7.
+* **La prueba de las fuerzas con una sola masa elegida no distingue:** no la pasa nada, real o inventado (R7328).
+
+Informe: [`local-tuned-higgs.md`](../agents/opus-5.5-high/reports/local-tuned-higgs.md).
+
+## 174. R7240 a R7246: una fuerza derecha que se rompe tarde, con el protón protegido
+
+De 306 contenidos, 199 admiten los dos pasos de ruptura, y en 35 una Z₃ que protege del todo al protón sobrevive a ambos, todos con nivel 1 (R7240). Hasta seis vevs solo quedan dos (R7241):
+
+* **C14C91A0588D, B + L − 2Y, N neto +3.** Con 44 campos invariantes el programa entero encuentra conjuntos (R7242), pero ninguno de los 194 puntos resueltos da masa a todos los pares (R7243). W es cuasihomogéneo hasta grado 8, así que W = 0 donde F = 0 (R7244, *symbolic*). De ahí a «no hay vacío» el paso es *heuristic*. Con 35 invariantes está sin pasear.
+* **7F5B675CA9CA, N neto +12.** Sin pasear; sobran nueve neutros ligeros.
+
+Fuerzas a un lazo: 1,22 y 0,92 en C14C91A0588D, 1,61 en 7F5B675CA9CA con órdenes naturales; 8,5 en los vacíos resueltos (R7245). Con B + L − 2Y los neutrinos son de Dirac (R7246, *symbolic*).
+
+**Cómo casa con la sección 162.** R7300 aparta C14C91A0588D **con la trialidad bariónica**. Con B + L − 2Y el contenido sigue abierto, sin vacío encontrado.
+
+Informe: [`lr-protected.md`](../agents/opus-5.5-high/reports/lr-protected.md).
+
+## 175. R6940 a R6948 y R7310 a R7316: 290 modelos nuevos
+
+**Búsqueda.** Los automorfismos de bloques reducen el trabajo (R6940, argumento a mano): el caso 13 baja a 4 222 557 clases y se recorre entero; el 20 tiene 7 476 379 y está sin recorrer; del 17 se ha visto un 0,4 % (R6941, R6942, R6944). Pasan los filtros **109 + 181 = 290 modelos nuevos**. Los mejores son **E7640B694C90 y FB6C0481D80E** (R6943): Modelo Estándar como factor aparte, 13 pares extra y ninguna masa elegida según la cota. Límites: D = 0 solo de Cartan, sin F, sin protón, y casi todos sin segundo motor. Las etiquetas de contenido fino de la búsqueda ancha contaban de más (R6946).
+
+**Los 25 primeros, por los filtros de siempre** (R7310): 3 con Z₃ exacta, 19 con paridad de materia y 3 fuera.
+
+* **E62FC0CF2572** (R7311): Z₃ de B + L − 2Y con N neto +3 y **12 pares extra**, el menor número entre los que tienen una Z₃ exacta para el protón (hay dos con 11 en la lista ancha, apartados por otra razón). En la cota conjunta pasa en 18 de 36 caracteres (R7313). Es el mejor situado sobre el papel; le faltan un segundo código y un conjunto con D = 0 y F fuerte.
+* F7127FEAD9A5 cae en todos sus caracteres. **5FFD60EB0115 está en disputa:** aquí pasa, y un estudio parado y sin comprobar dice que cae.
+* 0EF54B38C4FD y F73D172E8E3C pasan con paridad sola y 13 pares.
+* **F496932F3E68** admite una carrera de dos condensados, SU(2) contra SU(3), compatible con la paridad y con D = 0 de Cartan en 4 de 12 paridades (R7315; los números son *heuristic*). Nueve de los 13 no admiten ninguna (R7314).
+* La paridad sola no prohíbe el intercambio de tripletes en ninguno de los diez con dos masas elegidas (R7316).
+
+Informes: [`local-wide-2.md`](../agents/opus-5.5-high/reports/local-wide-2.md) y [`local-wide2-filters.md`](../agents/opus-5.5-high/reports/local-wide2-filters.md).
+
+## 176. Estado y correcciones de esta tanda
+
+**Vacíos buenos: ninguno.**
+
+| estado | contenidos |
+|---|---|
+| vivo, debilitado | 27 |
+| mejor situado sobre el papel, sin vacío | E62FC0CF2572 |
+| abiertos | 28 (coeficientes reales y regla nueva por aplicar), 55, 0:2:1, FC476E787E1E, B565D9970A05, C14C91A0588D con B + L − 2Y, 7F5B675CA9CA con N neto +12, E16B8B00F3E2 y 10 con la Z₄ᴿ, E7640B694C90, FB6C0481D80E |
+| en disputa | 5FFD60EB0115 |
+| apartados ahora | la vía del número ajustado y la de la Z₄ᴿ en el 28; F7127FEAD9A5 |
+
+**Correcciones:** R7367 refutado; títulos de R6740, R6760, R6984 y R7208; avisos en R6660, R6663, R6725, R6761, R6764 a R6766, R6893, R6897, R6904, R6975, R7000, R7001, R7007, R7020, R7024, R7033, R7050 a R7052, R7054 a R7056, R7078, R7111, R7175, R7210, R7221, R7223, R7225, R7300, R7343, R7344 y R7361.
+
+**En marcha o parado, sin conclusiones aquí:** `hidden-condense`, `local-light-pairs`, `local-parity-ceiling`, `local-lean-fine`, `local-other-torsions`, `local-det192-filters`, `local-wide2b`, `local-wide-20` y la segunda parte de `local-mu-nogo`.
+
+## 177. R7524 y R7530 a R7534: el corte V < 10⁻³⁰ no certificaba un vacío
+
+**Aviso de método, y afecta a lo publicado.** V suma los cuadrados de las ecuaciones F y D. Una ecuación hecha solo de términos de tamaño 10⁻¹⁶ no se ve en V, tenga o no solución. Con números de doble precisión (16 cifras), un punto con V < 10⁻³⁰ puede ser un *casi cero*: al resolverlo con 34 cifras se apagan vevs pequeños y aparecen pares sin masa.
+
+* **Dónde se vio** (R7524, *numerical*, un código): en 551D40AD725A, 14 de los 28 vacíos andados que convergen con 34 cifras ganan pares sin masa. Tres de la clase 17 parecían tener masa para todo y ser estables de grado 8 a 11.
+* **La norma desde hoy:** V < 10⁻⁵⁰ en precisión cuádruple, cada ecuación dividida por el tamaño de sus propios términos (residuo relativo < 10⁻¹⁵), las cargas de los términos D rehechas con enteros, y recuento de los generadores sin romper. Programas: `fine` y `sharp` de `su3_551d_walk.py`, y `vacua_recheck.py`. R7215 (masas falsas de tamaño √V) queda corto y lleva nota.
+
+**Qué enunciados publicados cambian** (R7530 a R7534; *numerical*, un código, con los coeficientes al azar de cada trabajo original). «Cae» quiere decir «no se encontró un cero a menos de 0,05», no «no existe».
+
+| registro | decía | ahora |
+|---|---|---|
+| R7050 (28, mejor vacío de grado 8) | pares d, e y L con masa, H_u del top, rango 3, fuerzas a 6,3 | **no cambia**: cero verdadero de su W, V = 3·10⁻⁶⁹ (R7531). Sextete y triplete débil sin masa, como antes |
+| R7026 (28, de grado 8 a 9) | las mejores ramas se mueven 0,0007 | **cambia**: era la distancia entre casi ceros; los ceros verdaderos de las ramas 8 y 13 están a 0,03. Título corregido |
+| R7027 (28, H_u del top) | 20 de 20 a grado 7; 8 de 20 a grado 8; 5 de 19 a grado 9 | grado 7 **no cambia**; grados 8 y 9 **cambian**: 9 de 20 y 3 de 18. Con el top y los 25 pares a la vez: 2 de 20 y 1 de 18. Título corregido |
+| R7028 (28, ramas 4, 8 y 13) | tres ramas conservan el H_u del top a grado 9, con los 25 pares con masa | **cambia**: solo la 13 lo conserva, con rangos (3, 2, 1). En la 4 y la 8 quedan sin masa un e, un L y el sextete. Título corregido; R7029 lleva nota |
+| R7252 (B565D9970A05) | 2 de 5 vacíos con todos los pares con masa | **cambia: 1 de 5** (clase 23, semilla 1), y su H_u ligero no es el del top (R7533). Título corregido |
+| R7253 (B565D9970A05) | up de tamaño y rango bajos en los cinco | se mantiene; el rango up baja a 0 en tres |
+| R7222 (C14C91A0588D, grado 7) | todos los generadores ocultos rotos y todos los pares con masa | **cambia la primera mitad**: pares, rangos (3, 3, 3) y H_u del top siguen, pero en los cinco queda **un generador oculto sin romper**, es decir, un bosón gauge sin masa de más (R7532). Título corregido |
+| R7224 (C14C91A0588D, grado 8, semilla 2) | un d y un e sin masa | dos d, tres e y un L |
+| R7211 (B8CDD4279DA2, 316 puntos) | 316 vacíos, siempre un L sin masa, el segundo Q con masa | de 20 afinados **ninguno aguanta**: 14 cambian y 6 caen; «siempre un L» se mantiene en la muestra. La cifra 316 no es un recuento de ceros (R7534). Título corregido |
+| R7210 (B8CDD4279DA2, vacíos andados) | queda sin masa un Q y un d, o un L | **no cambia**: 12 de 16 aguantan y los otros 4 cumplen la misma regla |
+| R7326 (551D40AD725A, grado 6) | V = 10⁻³², pares y Yukawas | **no cambia**: V = 10⁻⁶⁸ |
+
+En total, del contenido 28 aguantan 37 de 95 puntos, cambian 53 y caen 5. **Los vacíos de grado 7 aguantan todos; los de grado 8 y 9, en su mayoría no.**
+
+Informes: [`551d-su3.md`](../agents/opus-5.5-high/reports/551d-su3.md) y [`vacua-recheck.md`](../agents/opus-5.5-high/reports/vacua-recheck.md).
+
+## 178. R7535 a R7537: el contenido 28 con los acoplos exactos, apartado
+
+Era lo primero pendiente de la sección 176. Se resolvió otra vez con los 24 cúbicos y los 38 cuárticos de W exactos, 18 de los 27 quintos con su valor (7 prohibidos, 2 al azar), el resto al azar desde grado 6, y la regla W → −W en W, masas y Yukawas. Esa regla prohíbe 1 570 de los 8 260 términos de W hasta grado 9. *Numerical, un código, cinco sorteos.*
+
+* **Hay ceros verdaderos hasta grado 9** en los cinco sorteos, con rango 11 y ningún generador oculto sin romper (R7535).
+* **Ninguno de los encontrados sirve** (R7536). A grado 8 y 9 el sextete de color queda sin masa en 67 de 67, y ninguno tiene a la vez los 25 pares, rango 3 y el H_u del top.
+
+| ceros verdaderos guardados | grado 7 | grado 8 | grado 9 |
+|---|---:|---:|---:|
+| total, cinco sorteos | 81 | 35 | 32 |
+| d, e y L con masa | 13 | 9 | 4 |
+| sextete con masa | 5 | 0 | 0 |
+| rango (3, 3, 3) | 17 | 6 | 0 |
+| H_u del top | 20 | 4 | 2 |
+| los 25 pares, top y rango 3 | 0 | 0 | 0 |
+
+* **Dos choques.** La masa del H_u del top tiene un término exacto con un solo vev, 121 × (76, 78) × (107, 106), así que esos dos campos tienen que valer cero a primer orden (R7537). Y en la mayoría de los ceros los vevs intercambiados por la media vuelta salen iguales, con lo que los términos del sextete se cancelan de dos en dos: *observado, no demostrado*.
+* **Los vacíos viejos del 28 son de una W al azar.** El punto de R7050 da V = 10⁻² con la W exacta. Sirve de referencia, no de candidato.
+* El que más cerca queda es de grado 7: rangos (3, 3, 3), H_u del top 0,99, sextete y triplete débil con masa. Le falta un par d y las fuerzas fallan por 19,6.
+
+**Veredicto, con criterios escritos antes: apartado.** No es una imposibilidad: la búsqueda es corta (184 conjuntos a grado 7 y 132 a grado 9) y los coeficientes son al azar desde grado 6.
+
+**Aviso sobre un fichero.** Las fases «half turn» de `data/a2cubed_28_z4r.json` son las de la base diagonal. Para ligar términos entre campos hay que usar `data/vacua_recheck_28_rules.json`. R7500 a R7507 usaron las buenas y no cambian.
+
+## 179. R7510 a R7516: B565D9970A05 tiene vacíos con el top y todos los pares pesados, hasta grado 8
+
+**Primer equilibrio de la clase con las dos cosas a la vez** (R7514, *numerical*, un código, búsqueda). Clase 18, dos sorteos de los términos de grado 5 o más: F = D = 0 hasta grado 8 con V = 10⁻⁶⁰ y 4·10⁻⁶⁰, resuelto ecuación por ecuación. Yukawa del top 0,79, con el H_u ligero igual al del top (peso 1,00). Todos los pares Q, d, e y L, el octete y el triplete débil con masa. Rotos los 14 U(1) y los 24 generadores ocultos.
+
+| qué falla | vacío 18/1 | vacío 18/2 |
+|---|---|---|
+| fuerzas, fallo en 1/α (límite 0,5) | 3,0 | 3,3 |
+| protón por dimensión 6 | 10¹⁸ veces el límite | 10³ veces |
+| quark up | up/top 5·10⁻¹⁴ | sin masa |
+| grado 9 | no se conserva | no se conserva |
+| puntos de doce | 8 pasan, 1 roza, 3 fallan | 6 pasan, 1 roza, 5 fallan |
+
+* **Grado 9** (R7515): con los términos de grado 9 al azar no aparece ningún cero exacto cerca. Un paseo directo a grado 9 conserva el top y deja un d sin masa. Que el grado 9 quite siempre alguna masa es una *conjecture*.
+* **Por qué fallaba el top antes** (R7511): en las clases 0 a 20 el Q del top no tiene término de masa hasta seis vevs; en las 21 a 30 lo tiene con un solo vev, y las dos andadas antes (23 y 24) eran de estas.
+* **La regla W → −W no se aplica a este modelo** (R7510, prueba exacta de red). La sección 169 ya lo decía; sus listas de términos y el techo de R7250 quedan como estaban.
+* **Acoplos exactos** (R7513): cúbicos y 520 de los 556 cuárticos; 27 nulos, ninguno en W. Los otros 36 y todo desde grado 5, al azar.
+* Prueba entera por clase (R7512): solo cae la clase 15. Quedan 18 de 24 clases sin andar.
+
+**La condición F fuerte no es una cota** (R7516). En el vacío 18/1 hay 1 524 términos de W encendidos con peso común. Se agrupan en 29 combinaciones de multipletes ocultos y cada grupo se cancela por separado, a 10⁻¹⁵ relativo. El argumento «coeficientes genéricos, luego todo término de W apagado» no ve estas soluciones: los coeficientes no son genéricos, porque la simetría oculta no abeliana los relaciona. **Llevan aviso los registros que se apoyan en ese argumento:** R7254, R7301 y R7302 (9096D4D703C8), R7341 a R7344 (47 y 27), R7372 (los 72 conjuntos de `zero-scan`) y R7506. Hay que rehacerlos con W escrito en invariantes del grupo oculto. No está hecho, y hasta entonces esos veredictos pesan menos.
+
+**Estado: abierto.** Informe: [`b565-top-rule.md`](../agents/opus-5.5-high/reports/b565-top-rule.md).
+
+## 180. R7450 a R7458 y R7540 a R7547: E62FC0CF2572, con dos códigos
+
+Es el contenido que la sección 175 dejaba «mejor situado sobre el papel». Ahora tiene puntos resueltos, por dos programas que no comparten ni espectro ni reglas (`local-e62f-set` y `e62f-check`).
+
+| afirmación | primer código | segundo código |
+|---|---|---|
+| espectro, 58 campos invariantes bajo la Z₃, 14 cargas rotas | sí | **de acuerdo**, estado a estado (256 campos) |
+| W → −W en este contenido (R7455) | sí, y quita 162, 144 y 94 términos de matriz | la simetría está en la red; no recontó los términos |
+| F = D = 0 con W cortado en grado 8, 37 vevs (R7451, R7541) | dos sorteos, V < 10⁻¹³⁰ | **de acuerdo**: cinco de cinco, V ≤ 10⁻¹⁶⁴ |
+| sin μ hasta 8 vevs | sí | **de acuerdo** |
+| todos los pares con masa y rangos 3 (R7450, R7451) | sí, contando hasta 8 vevs | **en desacuerdo en la conclusión** (R7542): esos términos son de W de grado 9 y 10, donde el punto ya no cumple F = 0. Contando hasta 6 vevs quedan sin masa dos pares d y uno e, y up tiene rango 2 |
+| los 37 vevs no llegan a grado 9 (R7452, R7457, R7543) | sí, *symbolic* | **de acuerdo**, y tampoco a grado 10 |
+| otro conjunto podría llegar | no buscado | **hecho** (R7544): 46 vevs a grado 9 (5 de 5) y 45 a grado 10 (4 de 5) |
+
+**Se guardan las dos cuentas de masas.** La del segundo código tiene una prueba a favor: el par de dobletes que se come la rotura del SU(3) débil tiene que quedar sin masa. Con 6 vevs lo está; con 8 adquiere una masa falsa de 5·10⁻⁴ a 6·10⁻². Que las masas pequeñas del primer código midan el incumplimiento de F = 0 es *heuristic*.
+
+**Qué tiene y qué le falla** (*numerical* salvo donde se dice):
+
+* **Equilibrio hasta grado 10**, con solo la Z₃ sin romper y ningún grupo oculto. Los vevs valen 1,2 a 1,4 en unidades de cuerda: **la serie no está controlada**. Con W cortado en grado 6 no hay conjunto en ninguna clase (R7453).
+* **Protón prohibido exactamente** (R7545, *symbolic*): la Z₃ es −(B + L) módulo 3, salvo hipercarga. Prohíbe las dimensiones 4, 5 y 6 a campos del Modelo Estándar. Permite uddNN, sin ritmo calculado. No prohíbe μ.
+* **Pares sin masa:** dos pares d en los tres grados (R7542). En los puntos de grado 9 y 10 cinco contracciones del grupo oculto se anulan por separado, y con ellas entradas enteras de la matriz d.
+* **Top:** y_t/g ≤ 0,08 a grado 9. Un vacío de grado 10 tiene y_t/g = 1,26 con el H_u ligero del top y sin μ, pero deja dos d y un e sin masa y el up sin masa (R7547, un sorteo).
+* **Fuerzas:** faltan 5 o más en 1/α a dos lazos (R7546). **Neutrinos:** solo de Dirac, con acoplos de 0,03 a 0,14 donde haría falta 10⁻¹³.
+* **Sin monomios encendidos no hay conjunto** en la clase de 58 (R7456, árbol completo de 303 837 nudos). No cubre los que se cancelan dentro de un invariante oculto, que son justo los de R7544. Las clases de 54 y 50 no tienen conjunto hasta grado 8 (R7454, un código).
+
+**Estado: abierto.** Gana en el protón y pierde en fuerzas, pares d y neutrinos. Informes: [`local-e62f-set.md`](../agents/opus-5.5-high/reports/local-e62f-set.md) y [`e62f-check.md`](../agents/opus-5.5-high/reports/e62f-check.md).
+
+## 181. R7440 a R7446: E16B8B00F3E2 con la Z₄ᴿ falla el equilibrio por una ecuación
+
+La sección 170 dejaba pendiente contar ecuaciones contra direcciones a todo orden. Hecho (*numerical*; exacto en exponentes, coeficientes genéricos).
+
+* **Fases confirmadas** con otra deducción, sobre la red covariante: 205 relaciones en E16B8B00F3E2 y 245 en el contenido 10, ninguna violada (R7440). Las dos deducciones comparten la lista de campos.
+* **La simetría hace su trabajo** (R7441): 16 γ de orden 4 dan la Z₄ᴿ limpia, con μ, dimensión 4, QQQL y uude prohibidos y ningún triplete de color ligero. Son 8 conjuntos de 29 vevs y 22 ecuaciones, dos distintos salvo reflexiones ocultas.
+* **F = 0 no** (R7442): sobre todos los subconjuntos de los 29 vevs, con D = 0 de Cartan, solo hipercarga sin romper y masas y rangos admitidos a cualquier orden, sobra siempre **al menos una ecuación; el margen es exactamente +1**. Un segundo programa rehace el último paso con otro método y da lo mismo; los cortes de los que parte son de un solo código.
+* Las raíces de los dos SU(2) ocultos tienen fase impar: no atan ni ecuaciones ni coeficientes (R7443).
+* **Contenido 10: sin decidir** (R7445, R7446). Una sola γ de seis admite rango 3 en down. Un conjunto de 25 vevs tiene 14 ecuaciones para 14 direcciones, pero con diez vevs deja doce estados extra sin pareja.
+
+**Límite que importa.** «Genérico» es una hipótesis: los coeficientes de la cuerda no son libres, y con margen de una ecuación basta un cero accidental o una relación para cambiar el «no». Los acoplos cúbicos y cuárticos exactos de este contenido se están calculando (`e16b-couplings`) y el recuento se rehace con invariantes ocultos (`local-hidden-invariants`). **Sin conclusiones aquí.**
+
+Informe: [`local-z4r-e16b.md`](../agents/opus-5.5-high/reports/local-z4r-e16b.md).
+
+## 182. R7260 a R7268 y R7520 a R7527: de dónde puede salir la rotura de supersimetría
+
+**Clasificación de 104 contenidos** (20 con Z₃ exacta, 84 con paridad de materia; *numerical*, un código, órdenes de masa más bajos).
+
+| clase | contenidos con su simetría del protón | qué quiere decir |
+|---|---:|---|
+| I, dos condensados que se equilibran | 0 | fijaría el acoplo sin poner nada a mano |
+| II, un condensado útil | 30 | gravitino de 10³ a 10¹² GeV; **se escapa** hacia acoplo cero si no hay una W₀ pequeña |
+| III, condensado no útil o con reservas | 12 | |
+| IV, ninguno | 62 | otra vía; abierto, no muerto |
+
+* **Dos condensados** (R7260): ninguno. F496932F3E68 es el único con dos fuerzas distintas, SU(2) y SU(3), y falla por un factor 5·10⁴. No excluido en un vacío con órdenes de masa mayores.
+* **Uno útil** (R7262, R7263): 30 de 104. De ellos, 10 con SU(3) o Sp(4) y 20 con SU(2), que pide 1/α por debajo de unos 20. Los mejores: SU(3) oculta de F496932F3E68, 551D40AD725A y 1AC4FB002B50. La W₀ que hace falta no está calculada en ninguno.
+* **La Z₃ exacta estorba** (R7261): 17 de 20 no pueden conservar ninguna fuerza oculta. Solo E62FC0CF2572 conserva una útil.
+* **En los puntos guardados de 28 y B565D9970A05 no hay ni condensado ni W₀** (R7264): fuerzas ocultas rotas y |W| ≤ 1,5·10⁻¹⁸ en los 66. Muchos de esos puntos no son ceros verdaderos (sección 177); el enunciado es sobre los puntos guardados.
+* **La Z₄ᴿ exacta** da W₀ = 0 a todo orden (R7268, argumento físico) y en E16B8B00F3E2 no deja nada que condense. Queda apartada como origen.
+* **Mejor caso, puesto a mano** (R7266): SU(3) oculta de 551D40AD725A con W₀ = −3,6·10⁻¹³ M_P³ elegida. Mínimo en 1/α = 24, m₃/₂ ≈ 6·10⁵ GeV, energía negativa, subida a cero supuesta.
+* Ningún contenido tiene campos sin masa sin carga (R7267): no hay moduli de forma.
+* **Límites:** la regla W → −W no está en estas tablas; unos 45 contenidos nuevos de `wide-2` no están cubiertos; la clase IV incluye el 28.
+
+**El mejor caso, probado en el propio modelo, no sale** (R7520 a R7527; *numerical*, un código). 551D40AD725A con su SU(3) oculta sin romper:
+
+| tipo de vacío | vevs | W₀ | qué pasa |
+|---|---|---|---|
+| vevs pequeños, 28 vacíos afinados a V < 10⁻⁵⁰ (R7523) | 0,13 a 0,3 | cero, error < 2·10⁻³⁰ | sin W₀ no hay mínimo del dilatón; además siempre queda algún par sin masa |
+| todos los campos encendidos, 15 vacíos de la clase 1 (R7525) | 1,0 a 1,9 | 0,01 a 4 | por encima de la escala de cuerda; 1/α < 3 |
+
+* El carácter R de orden 3 que prohíbe μ en este contenido (sección 183) puede conservar la SU(3), pero **la misma fase obliga a W₀ = 0 a todo orden** (R7522; esa parte es *symbolic*).
+* Por qué no hay término medio (R7527, *heuristic*): con vevs pequeños gana el grado bajo y la solución apaga campos hasta recuperar un peso común.
+* Este contenido no tiene la regla W → −W (R7520).
+* **Apartado, no descartado.** Las clases 1 y 5 no se han andado, y F496932F3E68 y 1AC4FB002B50 están sin tocar.
+
+Informes: [`hidden-condense.md`](../agents/opus-5.5-high/reports/hidden-condense.md) y [`551d-su3.md`](../agents/opus-5.5-high/reports/551d-su3.md).
+
+## 183. R7420 a R7427: pares ligeros que acompañan a una simetría exacta que prohíbe μ
+
+La sección 158 demostraba que, con un solo Higgs ligero y nada más, ninguna simetría exacta prohíbe μ (R7360). Aquí se dejan pares extra ligeros.
+
+* **Regla** (R7420, *symbolic*; comprobada por programa en 783 conjuntos y en 199 tipos de carácter de 278 modelos, sin excepción). Una simetría exacta de orden 3, ordinaria o R con W de orden 3, prohíbe μ solo si los pares ligeros cumplen 1 + n_L + n_e + n_W − n_Q − n_d − n_8 = 0 módulo 3. Los conjuntos más pequeños: un par d (ordinaria, con un singlete ligero), un par Q (R), o un segundo par de Higgs más un e (R).
+* Una Z₂ ordinaria que prohíbe μ deja el higgsino sin masa (R7421).
+* **Ningún conjunto unifica solo** (R7422): hace falta al menos una masa elegida.
+* **Barrido** (R7423): en 153 de los 232 modelos con top cúbico hay un carácter así con D = 0. Un par d ligero acopla a la vez a diquarks y leptoquarks en 72 modelos (R7424).
+* **Pasan con una masa elegida** (R7425): un par Q ligero en 551D40AD725A y 2F95BE78E13E, con supercompañeras cerca de 10¹⁰ GeV; y u + d + e + dos tripletes débiles en 25B5D2621F18, entre 2,4 y 10 TeV. En los dos primeros la simetría prohíbe todos los operadores que rompen B o L hasta dimensión 5 salvo L L H_u H_u (R7426).
+* **La prueba de fuerzas no distingue** (R7427): la pasan el 18 % de 600 contenidos inventados y el 23 % de los reales.
+
+**Ninguno es un vacío:** F = 0 no se ha mirado, y los demás pares están puestos a mano en la escala de cuerda. En 551D40AD725A, además, esa misma simetría obliga a W₀ = 0 (sección 182).
+
+Informe: [`local-light-pairs.md`](../agents/opus-5.5-high/reports/local-light-pairs.md).
+
+## 184. Estado y correcciones de esta tanda
+
+**Vacíos buenos: ninguno.**
+
+| estado | contenidos | por qué |
+|---|---|---|
+| abiertos, con equilibrio resuelto | B565D9970A05 (clase 18, hasta grado 8), E62FC0CF2572 (hasta grado 10, dos códigos) | sección 179: fuerzas, protón de dimensión 6, up y grado 9. Sección 180: dos pares d sin masa, fuerzas, neutrinos, vevs de orden 1 |
+| abiertos | 27 (lleva el aviso de la sección 179), 55, 0:2:1, FC476E787E1E, C14C91A0588D con B + L − 2Y (con un generador oculto sin romper), 7F5B675CA9CA con N neto +12, contenido 10 con la Z₄ᴿ, E7640B694C90, FB6C0481D80E | sin cambios de fondo |
+| en cálculo | E16B8B00F3E2 con la Z₄ᴿ | falla F = 0 por una ecuación con coeficientes genéricos; acoplos exactos en marcha |
+| en disputa | 5FFD60EB0115 | sin novedad |
+| apartados ahora | contenido 28; 551D40AD725A con su SU(3) oculta | secciones 178 y 182; ninguno es una imposibilidad |
+
+**Correcciones:** títulos de R7026, R7027, R7028, R7211, R7222 y R7252 (sección 177). Avisos en R7029, R7050, R7054, R7056, R7107, R7208, R7210, R7215, R7223, R7224, R7250, R7253, R7255, R7313, R7315, R7326, R7360, R7370, R7384 y R7500, y el aviso de la sección 179 en R7254, R7301, R7302, R7341 a R7344, R7372 y R7506.
+
+**Desacuerdos que quedan escritos:** las dos cuentas de masas de E62FC0CF2572 (R7450 y R7451 contra R7542). El informe de `551d-su3` cita el carácter de `local-light-pairs` como R7424; los registros son R7425 y R7426.
+
+**En marcha, sin conclusiones aquí:** `e16b-couplings`, `local-hidden-invariants` y `local-z4r-scan`. **Parado o parcial, sin integrar:** la segunda parte de `local-mu-nogo`, `local-parity-ceiling`, `local-lean-fine`, `local-other-torsions`, `local-det192-filters`, `local-wide2b` y `local-wide-20`.
+
+## 185. R7600, R7601 y R7605 a R7608: qué puede apartar un modelo (regla del 25 de diciembre)
+
+**La regla (orden del dueño, 25 de diciembre).** Solo dos cosas apartan un modelo o un vacío: un hecho experimental (E) o una inconsistencia matemática o de la aproximación (M). El número de cantidades elegidas a mano, la naturalidad y que una simetría sea exacta en vez de suficiente son suposiciones nuestras (A): **ordenan, no apartan.** «No probado» tampoco es «falla».
+
+**Auditoría** (R7600, *heuristic*: es un juicio razonado sobre 16 informes y el texto del mapa; nada ajeno se recalculó). De los 41 filtros y marcadores usados desde el 21 de diciembre, 12 son E, 10 son M y 19 son A o tienen una parte A. La parte A, sola, había apartado contenidos en 11 nodos del mapa.
+
+| suposición | qué pedíamos | qué se puede pedir de verdad |
+|---|---|---|
+| límite de masas elegidas (una, dos o tres) | que las fuerzas se unan casi sin elegir masas | que exista **algún** reparto de masas permitido que las una |
+| simetría exacta para el protón | que una simetría prohíba su desintegración | que el protón dure más que el límite medido |
+| acoplo directo del top | un término de tres campos para una sola familia | un Yukawa de 0,5 o más a alta energía, venga de donde venga |
+| Higgs protegido | una simetría que prohíba su masa, o μ ≤ 10¹⁰ GeV | que haya un par de Higgs y que su masa pueda ajustarse |
+| fuerza oculta que rompa la supersimetría | que explique sola m_S y fije el dilatón | nada: ningún modelo lo hace |
+| vacío con F = D = 0 | supersimetría exacta en el vacío | es un método de búsqueda, no un requisito |
+
+**Qué se reabre** (R7601, *heuristic*; ningún fallo E ni M calculado los sostenía). A «abierto»: 551D40AD725A y su segundo vacío, 51, 26, 30, DEE022226ED3, los nueve de wide-2 «con seis masas», 0D0A9B9832EE, 1DA63C5D8ADB, la fila A0 de Z3 × Z6 y Golay 1010. A «en reserva»: 31, ADE85C047396, 68A6F7787814, 4EB7EC91AF36, F7127FEAD9A5, el grupo «sin un top único» y los wide «sin acoplo directo», 26:1055, 26:1059 y 25:203, A6 (0, 0), las ocho filas «grandes», 2790 (1, 0) y (2, 0), el nodo de Z3 × Z6, la órbita 0, Z2 × Z6-II y su contenido 3, y A22, B12, B16, A3, A6 (1, 1) con 19/3 y B41. De «descartado» a «apartado»: 18 y 36:1527. **Reabrir no es aprobar: ninguno ha pasado una prueba nueva.**
+
+**Qué sigue apartado, con motivo E o M:** 28 (sextete sin masa en 67 de 67 equilibrios verdaderos), B8CDD4279DA2 (un par sin masa en los 12 vacíos que aguantan), S5c (top de 0,17 como mucho), los gemelos (charm igual al top), los que fallan la regla 2, 3, −3 y los modelos sin supersimetría sin punto quieto. En sus textos se borran los motivos de gusto.
+
+**Z3 × Z6 con todas las masas libres** (R7605, *numerical*, un lazo, un código). De 32 filas que fallaban las fuerzas con tres masas, con todas libres pasa una, A0 (fallo 0,24). Con suelos solo experimentales y vevs hasta 0,6 pasarían 8, si pares con color o carga fraccionaria pesan entre 10³ y 10¹¹ GeV. Las otras 24 fallan por 1,2 a 14,4. El autor proponía al principio reabrir 22 filas; el cálculo lo desmintió y lo dice.
+
+**Pares ligeros** (R7606, *numerical*). Sin el límite de tres cantidades, 41 parejas (modelo, conjunto ligero) más encajan las fuerzas con dos masas elegidas.
+
+**Supersimetría como método** (R7607 *numerical*, R7608 *heuristic* con una parte *conjecture*). Todos los paseos desde el 23 de diciembre resolvían F = D = 0 y tiraban los finales con F o D distinta de cero (48 de 139 arranques en el primer paseo de la clase 18). Un punto estable sin supersimetría con m_S de 10¹⁰ a 10¹¹ GeV pediría V entre 10⁻¹⁸ y 10⁻¹³, justo lo que se descartaba como «no resuelto». Primera prueba: 8 arranques en la clase 18, ningún mínimo con V > 0; no concluyente.
+
+Registros anotados sin cambiar su estado: R7320 a R7328, R7422 a R7425, R7520 a R7527, R7102, R7310, R7313, R6600 a R6605 y R6570 a R6576. Informe: [`chosen-review.md`](../agents/opus-5.5-high/reports/chosen-review.md).
+
+## 186. R7602 a R7604 y R7609: la cuenta «elegidos contra reproducidos»
+
+**La cuenta.** N = números continuos puestos a mano (cada masa elegida, m_S, el acoplo de la cuerda, el ajuste de la escala electrodébil). M = cuántas de 13 cosas medidas salen en el mismo punto: grupo y tres familias; cargas enteras; par de Higgs ligero; las dos relaciones entre las tres fuerzas; protón por dimensión 5 y por dimensión 6; pares extra fuera de alcance; top; rango 3 de los up; bottom/top; tau/bottom; tres neutrinos ligeros. La lista se fijó antes de calcular. Solo cuentan puntos certificados.
+
+| punto | N | M de 13 | falla siempre |
+|---|---|---|---|
+| B565D9970A05, clase 18, punto 1, cualquier masa elegible y protón arreglado | 8 | 11 | up/top 5·10⁻¹⁴; neutrino 60 veces demasiado ligero |
+| el mismo, sin tocar el protón | 5 | 10 | además protón por dimensión 6 |
+| el mismo, masas elegidas a menos de 10 veces de las calculadas | 7 u 8 | 10 | lo mismo |
+| 551D40AD725A, grado 6 | 5 | 10 en el 17 % de los sorteos | protón por dimensión 5 al borde; dimensión 6 y neutrinos sin calcular |
+| C14C91A0588D, grado 7 | 3 + ? | 8 | neutrinos; fuerzas sin probar con masas elegidas |
+| E62FC0CF2572, grados 8 a 10 | 5 o más | 5 | dos pares d, up, neutrinos, fuerzas |
+
+*Numerical*, de segunda mano salvo el bloque de la clase 18 (R7604). **Ningún punto certificado reproduce las 13.**
+
+**Fuerzas en la clase 18** (R7602, R7603, *numerical*, un lazo, 12 sorteos). Con cualquier masa elegible basta una (el octete cerca de 3·10¹⁵ GeV) en 9 de 12 sorteos y dos en 12 de 12. Con m_S ≥ 4·10¹⁰ GeV, que es lo que pide el protón, dos (Q y octete) en 12 de 12. Si la masa elegida no puede pasar de diez veces la calculada: tres, y cuatro o cinco con esa m_S; el segundo punto no llega con cinco.
+
+**Protón** (R7609). La desintegración por dimensión 6 viene de tres pares d ligeros (dos en el segundo punto). Subidos a 2·10¹⁶ GeV, dimensión 5 y 6 pasan en 12 de 12 sorteos y las fuerzas piden dos masas más.
+
+**El límite que importa.** En un punto resuelto las masas ya están calculadas. «Elegir» un par 10⁵ o 10⁸ veces más pesado no es mover un número libre: es pedir **otro punto** de la misma rama de vacíos, que nadie ha buscado. Hasta que exista, la lectura estricta (10 de 13) es la que vale para el punto que tenemos.
+
+## 187. R7560 a R7569: la clase 18 de B565D9970A05 sigue hasta grado 10
+
+*Numerical salvo R7561 y R7568 (symbolic); un código; los coeficientes de grado 5 o más son sorteos.*
+
+* **Los dos puntos guardados se reproducen** (R7560). La otra máquina no los había reproducido (R7467, ahora *superseded*). Desde una copia limpia: V = 6·10⁻⁷⁰ y 7·10⁻⁷⁰, cada ecuación F y D por debajo de 10⁻³³ de la suma de sus términos, con 40 cifras. Ahora están guardados con nombres de campo, cargas y los 3595 coeficientes, y `b565_degree9_check.py check` los comprueba solo con `mpmath`. La causa probable del fallo ajeno (orden de campos distinto) no está verificada: la otra máquina aún no ha repetido la prueba.
+* **El grado 9 no está obstruido** (R7561, R7562). No hay ninguna ecuación F de un solo término hasta grado 10. Lo que fallaba era una ecuación producto, que se quita apagando un campo de vev 1,6·10⁻⁴. Corrige la lectura de R7515.
+* **El primer vacío sigue a grado 9 y 10** (R7563): V < 10⁻⁵⁶ en precisión cuádruple, tres sorteos, y_t = 0,79, H_u ligero del top con peso 1,00 y todos los pares con masa. De 18 arranques por ruta: 9 ceros a grado 9 (7 con todo), 8 de 9 siguen a 10 (5 con todo), 7 directos de 8 a 10 (los 7 con todo). Las masas a orden consistente y con todos los términos coinciden en los 34 ceros (R7565).
+* **El segundo vacío no pasa de grado 8** sin pares sin masa (R7564, búsqueda).
+* **Los fallos dependen del punto** (R7566, R7567). La matriz up tiene rango genérico 3 desde seis vevs: la masa del up está suprimida, no prohibida. Un descenso por las direcciones planas acaba en otro cero certificado (V = 2·10⁻⁶⁶) con up/top 2·10⁻⁵ (antes 2·10⁻¹⁴), protón de dimensión 6 a 10⁶ veces el límite (antes 10¹⁸) y fuerzas a 2,0 (antes 3,0), a costa de empeorar el protón de dimensión 5 y charm/top, con un vev de 0,59. **Ningún punto pasa las tres.** Pocos arranques y paseos cortos: por debajo de los criterios que la tarea se puso.
+* **Otras clases** (R7568): ninguna de las clases 0 a 20 tiene obstrucción segura a grado 8 o 9; las clases 14 y 8 dan ceros certificados peores que la 18.
+* **Marco sin monomios** (R7569, R7586): en los dos puntos un giro unitario del grupo oculto deja 0 de 3595 monomios de W encendidos (antes 1524 y 22). Es un hecho de esos puntos: el contenido tiene un bidoblete y campos (3, 2), fuera de los teoremas de la sección 190.
+
+**Estado: abierto.** En marcha, sin conclusiones aquí: `b565-descent`. Informe: [`b565-degree9.md`](../agents/opus-5.5-high/reports/b565-degree9.md).
+
+## 188. R7570 a R7577: el signo de los cuárticos con cuatro campos de giro, y la primera fórmula de cinco campos
+
+**Qué faltaba** (R7570, *symbolic*). El campo de giro colocado en el infinito lleva una fase κ, la de la conjugación BPZ (la forma bilineal invariante del módulo de giro). Los cúbicos y los cuárticos con dos campos de giro ya la usaban; la costura de cuatro, no. Por eso módulos y ceros salían bien y el signo dependía del reparto. κ queda fijada por los operadores de la red salvo dos constantes: una no es física y la otra la fija la supersimetría de los cuárticos con dos campos de giro (R7571, *numerical*, 10⁻⁸).
+
+| identidad gauge de los cuárticos con cuatro campos de giro | antes | con κ |
+|---|---|---|
+| E16B8B00F3E2 (86 ecuaciones) | 1,77 | 2·10⁻¹⁶ |
+| contenido 28 (100 ecuaciones) | – | 4·10⁻¹⁶ |
+| contenido 2 (96 ecuaciones) | 0,887 | 10⁻¹⁶ |
+
+(R7572, R7573, *numerical*.) Ningún signo ajustado; los tres canales dan cociente 1.
+
+**Por qué «casi fijado» y no «fijado».** La prueba del residuo de intercambio, que era la comprobación independiente prevista, **no se hizo**: por los criterios escritos antes el veredicto es «fijado salvo un signo por clase». En el contenido 2 solo 2 de 20 monomios se calcularon directamente (el resto, por ruta algebraica), y 5 de sus 20 signos no los ve la identidad gauge. Para los dos canales con estado intermedio fermiónico el signo no está derivado: se comprueba el cociente.
+
+**Cinco campos** (R7574, *numerical* con forma cerrada). Cuatro campos de giro y uno sin giro: fórmula cerrada en el toro de la cubierta, de acuerdo con la costura de género cero y con el cruce a 10⁻³. En E16B8B00F3E2 hay cuatro términos de grado 5 de este tipo (R7575): uno es cero, uno vale −1,417 y **dos quedan sin determinar** (integral divergente en los repartos calculables).
+
+**Regla barata de ceros** (R7576): acierta los 71 ceros exactos de grado 4 con cuatro campos de giro, sin ningún cero falso; sin probar con campos sin giro añadidos.
+
+Quien use `FourTwist` de `higher_couplings_amplitude.py` para signos debe usar `twist_phase.Four`. Informe: [`twist-phase.md`](../agents/opus-5.5-high/reports/twist-phase.md).
+
+## 189. R7550 a R7556 y R7470 a R7475: E16B8B00F3E2 sigue a una ecuación, también con los coeficientes exactos
+
+* **Coeficientes** (R7550, *numerical*): los 206 cúbicos y los 523 cuárticos en el punto racional. Los cuárticos no nulos valen ±Λ·2^(n/6), de 0,56 a 2,82; 156 son cero.
+* **El recuento no cambia** (R7552, R7553, R7555). Los 20 términos de las ecuaciones F con dos y tres vevs son todos distintos de cero, cada monomio en una sola ecuación, ninguno con cuatro campos de giro. Con los coeficientes exactos y quitando los ceros de la regla barata hasta diez vevs: ningún subconjunto, exceso mínimo +1, en los dos casos. El recuento usa el programa de R7442: **misma lógica, no es una comprobación independiente.**
+* **Con el grado 5** (R7577): quitando el cero de grado 5 y los ceros nuevos, el margen sigue en +1, también suponiendo cero los dos términos sin determinar.
+* **Qué puede hacerlo caer** (R7556, *conjecture*): solo términos con cuatro o más campos de giro de grado mayor, entre el 79 % y el 86 % de la tabla hasta diez vevs, que no se saben calcular. Prueba de hipótesis, no resultado: si todos fueran cero pasarían 12 subconjuntos del segundo caso; a grado 4 son cero 38 de 46, no todos.
+* **Barrido de la Z₄ᴿ** (R7470 a R7475, *numerical*, un código). De 26 contenidos con la media vuelta por construcción, 24 no tienen ninguna Z₄ᴿ limpia (que prohíba μ, dimensión 4, QQQL y uude con rango 3 en up). Exigir esa simetría exacta es una suposición nuestra: **los ordena, no los excluye.** Solo E16B8B00F3E2 y el contenido 10 la tienen. Contenido 10: cinco de sus seis conjuntos limpios no pueden dar rango 3 a los down; el sexto queda sin decidir tras 202 rondas (R7474, *heuristic*, búsqueda incompleta).
+
+**Estado: E16B8B00F3E2 abierto, a una ecuación; contenido 10 sin decidir.** Informes: [`e16b-couplings.md`](../agents/opus-5.5-high/reports/e16b-couplings.md), [`local-z4r-scan.md`](../agents/opus-5.5-high/reports/local-z4r-scan.md).
+
+## 190. R7460 a R7467 y R7580 a R7587: la regla de la rotación, refutada como estaba escrita y demostrada con hipótesis
+
+**La regla** (R7460, *conjecture*, ahora **refuted**). Con coeficientes genéricos, un punto con D = 0 y W = dW = 0 a todo orden se podría girar con el grupo oculto a un marco donde todo monomio de W está apagado. De ser cierta, bastaría buscar conjuntos con los monomios apagados para tener todos los vacíos.
+
+| caso | veredicto | tipo |
+|---|---|---|
+| giro unitario con término de Fayet-Iliopoulos | **falsa**: ejemplo exacto SU(2) × U(1) anómalo, cinco dobletes, para cualquier coeficiente (R7580); también SU(3) con tripletes (R7587) | *symbolic* |
+| giro complejo, grado de corte fijo, dos factores no abelianos y bidobletes | **falsa**: base de Gröbner igual a 1 (R7581); abierta si se exigen todos los cortes a la vez | *symbolic* |
+| (A) sin Fayet-Iliopoulos, giro unitario, cualquier grupo | cierta (R7582) | prueba escrita, *heuristic* |
+| (B) con Fayet-Iliopoulos, giro unitario, si la órbita compleja es cerrada o todos los invariantes se anulan | cierta (R7583) | prueba escrita, *heuristic* |
+| (C) con Fayet-Iliopoulos, giro complejo, grupo toro × SU(2)ⁿ con singletes y dobletes de un solo factor | cierta (R7584) | prueba escrita, *heuristic* |
+
+Las pruebas no están formalizadas ni revisadas, y usan teoremas clásicos (Bertini, Kempf-Ness, Hilbert-Mumford, Birkes, Matsushima, Luna, King) que el autor nombra y **no abrió**. Hipótesis: las reglas de selección son una simetría diagonal que conmuta con el grupo (sin probar en nuestros modelos), coeficientes genéricos por invariante, y W cortado a grado suficiente (no calculado en ningún modelo real). En un marco complejo la única poda por D válida es la de cono (R7585).
+
+**Qué veredictos se debilitan.**
+
+* **E62FC0CF2572 a todo orden** (R7461, R7465, R7466, *numerical*, un código). Árboles completos de las clases de 58, 54 y 50 campos: ningún conjunto con los monomios apagados pasa D = 0, la cuenta de F a todo orden, las masas y los Yukawas hasta grado total 10. R7461 y R7465 son recuentos y no usan la regla. R7466 («no hay vacío») dependía de R7460: ahora depende del teorema C y de que el grupo oculto de cada clase sea toro × SU(2) con singletes y dobletes, cosa tomada del informe y no comprobada aparte. **Además los tres están sin confirmar:** su autora halló un defecto en la regla de la involución de sus programas y los está repitiendo (`local-allorders-scan`, sin terminar; adelanta que el veredicto no cambia). No cubre vacíos cortados a grado finito, que existen y a los que les faltan pares d.
+* **Medidas que se mantienen:** en 15 puntos de grado 9 y 10 del segundo código un giro del SU(2) oculto apaga todos los monomios hasta grado 8 (R7462), y en ese marco los dos pares d sin masa son ceros exactos hasta 8 vevs (R7463). No repetidas por nadie más.
+* **Contenido 27** (R7464, *symbolic*): el «F = 0 imposible hasta grado 8» del conjunto de 33 vevs vale también con invariantes ocultos, porque tiene una componente por multiplete. Para sus clases enteras, solo si su grupo oculto cae en el caso C; nadie lo ha mirado.
+* **Modelos con bidobletes o campos (3, 2)**, como B565D9970A05: un «no hay vacío» sacado de un árbol de monomios apagados **no tiene apoyo** para los vacíos cuyos términos se compensan. Los registros con el aviso de la sección 179 (R7254, R7301, R7302, R7341 a R7344, R7372, R7506) llevan ahora también este.
+
+**El desacuerdo de E62FC0CF2572 queda resuelto** (R7450, R7451, R7542). La autora del primer código confirmó el segundo: una masa con k vevs es un término de W de grado k + 2, así que sus masas de 7 y 8 vevs estaban más allá de donde F = 0 estaba resuelto. A grado total 8 sus puntos dejan dos pares d y un par e sin masa, y up con rango 1. Títulos corregidos.
+
+Informes: [`rotation-conjecture.md`](../agents/opus-5.5-high/reports/rotation-conjecture.md), [`local-hidden-invariants.md`](../agents/opus-5.5-high/reports/local-hidden-invariants.md).
+
+## 191. Estado y correcciones de esta tanda
+
+**Vacíos buenos: ninguno. Ningún punto pasa todas las pruebas.**
+
+| estado | contenidos | por qué |
+|---|---|---|
+| abierto, con vacío certificado hasta grado 10 | B565D9970A05, clase 18 | secciones 186 y 187: 10 de 13 con 5 elegidos; fallan up y neutrinos; fuerzas y protón piden otro punto de la rama |
+| abierto, con vacío certificado | 551D40AD725A (grado 6, reabierto), C14C91A0588D (grado 7), E62FC0CF2572 (grados 8 a 10) | sección 186 |
+| abierto, a una ecuación | E16B8B00F3E2 con la Z₄ᴿ | sección 189 |
+| reabiertos, sin vacío buscado | 51, 26, 30, DEE022226ED3, nueve de wide-2, 0D0A9B9832EE, 1DA63C5D8ADB, A0, Golay 1010 | sección 185 |
+| abiertos sin cambios | 27 (vivo en el mapa), 55, 0:2:1, FC476E787E1E, 7F5B675CA9CA, contenido 10, E7640B694C90, FB6C0481D80E | – |
+| apartados con motivo E o M | 28, B8CDD4279DA2, S5c | sección 185 |
+
+**Correcciones.** R7460 *refuted*; R7467 *superseded* por R7560. Títulos de R7450 y R7451 corregidos y desacuerdo con R7542 resuelto. Avisos nuevos en R7510 a R7516, R7442, R7444, R7446, en los nueve registros de la sección 179 y en los de la sección 185. `impact R7460` e `impact R7467` no dan dependientes: R7466 se registra apoyado en R7584. Ningún estado sube.
+
+**Sin confirmar o parcial, y así queda:** R7461, R7465 y R7466 (repetición en marcha); R7474 (búsqueda incompleta); el contenido 10.
+
+**En marcha, sin conclusiones aquí:** `b565-descent`, `local-allorders-scan`, `local-z4r-rest`. **Parado o parcial, sin integrar:** la segunda parte de `local-mu-nogo`, `local-parity-ceiling`, `local-lean-fine`, `local-other-torsions`, `local-det192-filters`, `local-wide2b` y `local-wide-20`.
+
+## 192. R7610 a R7619, R7710 a R7719, R7740 a R7745: 551D40AD725A, el primer punto con sus 13 comprobaciones en dos códigos
+
+Ramas `551d-chosen` (primer código) y `local-551d-second` (segundo código, escrito aparte: no importa nada del primero; comparte la lista de campos exportada, los 16 cúbicos y 13 cuárticos exactos y las fórmulas de los ritmos del protón). Estado: *numerical* en todo; R7619 *heuristic* (tabla de números de informes).
+
+**Corrección de R7326 (R7610).** El punto de grado 6 de la sección 185 se reproduce, pero era un cero de una W con **todos** los coeficientes sorteados, también los cúbicos y cuárticos. Con los exactos, las 26 ecuaciones de orden cúbico tienen allí residuo relativo de orden uno. La fila «5 elegidos, 10 de 13 en el 17 %» de la sección 186 era de esa W sorteada y queda sustituida por lo que sigue.
+
+**El punto (R7613, R7615, R7713).** Carácter 39, W con cúbicos y cuárticos exactos (R7611: 371 y 651 calculados, identidad gauge a 4·10⁻¹⁶) y 3783 monomios de grado 5 a 10 sorteados. Mejor punto certificado: **W cortada en grado 7**, V = 2,7·10⁻⁶⁹ con 113 bits, 38 campos encendidos, mayor vev 0,317, los 16 generadores ocultos rotos. El segundo código confirma que los 16 puntos guardados son ceros (V igual al 0,3 %) y que los 15 con coeficientes exactos lo son también de la W completa.
+
+**Las 13 comprobaciones, con dos códigos (R7714, R7715, R7719, R7740 a R7745).** Fracción de sorteos que pasa; ley A = módulos de los coeficientes desconocidos uniformes entre 0,5 y 1,5 (la del código), ley B = log-uniformes entre 1/3 y 3 (la que decían los criterios del informe y el código nunca usó).
+
+| n.º | comprobación | primer código, ley A | segundo, ley A | segundo, ley B |
+|---|---|---|---|---|
+| 1, 2 | grupo, tres familias netas, cargas enteras | estructural | sí | sí |
+| 3 | μ ≤ m_S (μ = 3,5·10¹⁰ y 3,8·10¹⁰ GeV) | 0,935 | 1,00 | 0,97 |
+| 4, 5 | fuerzas a menos de 0,5 con octete y W3 elegidos | 1,00 | 1,00 | 1,00 |
+| 6 | protón, dimensión 5 (pide log m_S ≈ 10,9 y 11,2) | 1,00 | 1,00 | 0,99 |
+| 7 | protón, dimensión 6 | 0,635 | 0,51 | 0,46 |
+| 8 | todos los pares extra con masa | 1,00 | 1,00 | 1,00 |
+| 9 | top: y_t = 0,891 en el H_u ligero | 1,00 | 1,00 | 1,00 |
+| 10 | jerarquía de los quarks up | 0,915 | 0,915 | 0,73 |
+| 11 | bottom/top | 1,00 | 1,00 | 1,00 |
+| 12 | tau/bottom | 0,685 | 0,69 | 0,60 |
+| 13 | neutrinos | 0,00 | 0,00 | 0,00 |
+
+**Cuenta: 5 números elegidos contra 11 de 13.** Con la ley A en el 39,5 % de 200 sorteos (primer código) y el 34 % (segundo); con la ley B en el 17 % (primer código, R7648) y el 20 % (segundo). Doce de 13, nunca. Los cinco elegidos: acoplo de cuerdas, m_S, ajuste electrodébil, masa del octete y masa del W3. El primer código contaba 6 (tres masas de pares; el segundo ve que bastan dos en 7 de 7 sorteos, con el W3 entre 1 y 10 TeV, doce décadas por debajo de su masa calculada); con las 22 direcciones planas del descenso, 27 o 28. Ningún código usa umbrales de cuerda en las fuerzas.
+
+**Lo que falla.**
+
+* **Neutrinos, siempre, en los dos códigos (R7743).** Queda un neutrino de Dirac de 160 a 430 eV. El mecanismo del primer informe se corrige: no son tres N sin masa sino dos exactos y un tercero ligero (1 MeV con la regla I, 23 GeV con las reglas completas). La regla I quitaba 60 términos N N y 44 L H_u N encendidos en el punto. Con términos de 6 vevs (solo tendencia: el punto no es cero a grado 8) todos los N pesan y el neutrino más pesado queda en 3·10⁻⁴ a 9·10⁻³ eV, por debajo de 0,03 (R7744).
+* **Solo a grado 7 (R7617, R7717, R7647).** El soporte de 38 campos tiene 12 ecuaciones F de un solo término de grado 8: no puede ser cero a grado 8 sin mover el soporte. Los ceros de grado 8 más cercanos pierden un par d y μ cae por debajo de 1 GeV; a grado 9, de 4 a 10 pares sin masa; a grado 10, 52 ceros y el mejor deja 2 pares (R7614, búsqueda limitada). Una excepción encontrada por la auditoría: un cero de grado 8 (intento 128) sin ningún par contado sin masa, con el d más ligero en el umbral y el protón fallando.
+* Dimensión 6 y tau/bottom dependen del sorteo. Fuera de las 13: muón, electrón y down casi sin masa. Convergencia de la serie no mostrada (R7718).
+
+Límites: un sorteo bueno de tres de los grados altos; reglas de ceros no aplicadas; Kähler canónico; el segundo código toma del primero las fórmulas y los números hadrónicos y solo viste la dimensión 5 con el wino. Sin W → −W (R7612). μ es una sola entrada y no se puede ajustar con un factor entre 1/3 y 3 (R7618); allí no hace falta.
+
+## 193. R7700 a R7708, R7712 y R7640 a R7649: el defecto de la regla I y su sustitución exacta
+
+**Qué era.** La regla I de `a2cubed_51_check_rules.py` decide si un producto de campos puede ser invariante bajo el grupo oculto. Usaba un atajo: mirar el «espín» oculto de cada multiplete y exigir que ninguno lleve más de la mitad del total (la desigualdad triangular). Eso solo es correcto cuando todos los multipletes ocultos son dobletes de un único SU(2).
+
+**Cómo se encontró.** El segundo código de la clase 18 de B565D9970A05 (`local-b565-second`, R7700 a R7708) calcula los invariantes de verdad, como núcleo de los operadores de subida. Coincide con el primero en espectro, términos D y cuentas de W *con* el atajo (21, 62, 10, 236, 706, 2584, 5479, 17 725 de grado 3 a 10, R7701), y encuentra lo que el atajo quita: el determinante del bidoblete oculto (40, 0…3), un multiplete que forma singlete él solo. Ejemplo más pequeño, grado 6: (2,0)(61,0) × [(6,0)(82,2), (6,1)(82,1), (6,2)(82,0)] × [(40,0)(40,3), (40,1)(40,2)], un invariante con seis coeficientes ±1/√6. En 551D40AD725A el fallo es otro (R7712): dos copias de un multiplete cargado bajo SU(3) × SU(2) ocultos, contraídas con el símbolo antisimétrico, ε_ij A_ai A_bj ε^abc T_c.
+
+**La sustitución (R7640).** `hidden_exact.py`: para cada monomio de peso cero se toma el multiplete completo de cada estado bajo todas las raíces ocultas, se forman todos los monomios de peso cero de esos multipletes y se calcula el núcleo de los operadores de subida; el monomio se admite si tiene coeficiente no nulo en ese núcleo. `RULE_I=exact` es el valor por defecto de los 81 guiones que importan el archivo; `RULE_I=shortcut` reproduce las tablas antiguas (35 de 35 filas de `b565_ceiling.json`). Iguala todas las cuentas publicadas del segundo código. Los «298» (4524 contra 4226 términos de masa) eran dos conjuntos distintos, no un desacuerdo (R7641).
+
+**El atajo falla en los dos sentidos (R7643, R7644):** quita términos verdaderos en 20 de los 26 contenidos con lista de campos (ya en grado 4 en 1D979620E344 y C4FEBEC13A70) y deja pasar términos que no están en ningún invariante.
+
+| contenido | qué faltaba (W de los neutros a grado 6, o la tabla entera) | qué se rehízo | qué hay que repetir |
+|---|---|---|---|
+| B565D9970A05 clase 18 | W: 2244 (grados 6 a 10); masas y Yukawas: 8106; sobraban 1092 y 803 | W completa, ceros y doce comprobaciones (sección 194) | masas con patas de carga oculta (3880 términos), μ, las doce, direcciones planas, ecuación de grado 9 |
+| B565D9970A05, 25 clases | 42 a grado 6 | techo: 9 caídas, no 10; la clase 4 ya no cae (R7645) | conjuntos y prueba entera de `b565-top-rule`, techo a 9 vevs |
+| 551D40AD725A carácter 39 | W: 42 (grados 8 a 10); tensores: 1624 | 12 ecuaciones de grado 8 y los 60 + 34 ceros siguen (R7647) | subida a grados 8 a 10; tablas `su3_551d_*` y `tuned_higgs_551d` |
+| B8CDD4279DA2 | 46 (8 en grado 5) | nada | tablas y puntos guardados: 19 resultados, entre ellos «siempre queda un par L sin masa» |
+| 1D979620E344, 7F5B675CA9CA, 9096D4D703C8, EE9FA312E5A0 | 36, 8, 8, 4 | techos a 8 vevs idénticos (R7646) | vacíos guardados de la lista |
+| 36ABA3070535, C4FEBEC13A70, FC476E787E1E | 72, 114, 126 | no decidido (bloques demasiado grandes) | techos |
+| 47, 40, 55, 65 | 36, 66, 60, 120 | nada | filtros y techos a 5 vevs |
+| 18, 66 | 1 faltaba, 23 y 15 sobraban | nada | μ y pares ligeros |
+| 2AD64AE1B09D, CAE4CEBD2AE1, 0D0A9B9832EE, 1DA63C5D8ADB | 37, 0 (4 en grado 5), 12, 4 | nada | lo que se apoye en ellos |
+| `lr-protected` | — | nada | techos y «W casi homogéneo» |
+| wide-2 con filtros del primer código | sin lista de campos: **no se sabe** | nada | mirar su lista antes de usar |
+| 16, 37, 51, ADE85C047396 | 0 hasta grado 6 | — | nada |
+| BA989B046878, C14C91A0588D | 0 hasta grado 6, expuestos por encima | — | — |
+
+No usan la regla (R7649): `zero-scan`, `mu-nogo`, la cadena del contenido 28 y el segundo código de E62FC0CF2572; tampoco las reglas propias de `local-allorders-scan` (R7489). Su otra prueba de invariante no se ha auditado.
+
+En el registro, 82 resultados llevan desde hoy un aviso fechado «rule-I audit (R7640)» con lo que les faltaba y la orden de repetirlos. Ningún estado cambia: lo único que se ha invertido al recalcular es la clase 4 de B565D9970A05. Límites: las reglas G, S, H, P, N no se han derivado otra vez (dos códigos coinciden, lo que descarta errores de programa, no un error común de enunciado); solo se decide qué monomios existen, no su coeficiente.
+
+## 194. R7590 a R7599, R7703 a R7708, R7625 a R7628: la clase 18 de B565D9970A05 después de la corrección
+
+Tres cálculos sobre los mismos puntos, en este orden: `b565-descent` (tabla con el atajo), `local-b565-second` (segundo código, punto sin volver a resolver) y `exact-higher` (W completa, puntos resueltos otra vez). *Numerical*, y donde difieren se dan los dos números.
+
+**El vacío de grado 10 aguanta.** Con los ceros de la regla de imágenes puestos (830 términos de W de grado 6 a 8, R7591) sigue en cinco sorteos, 15 de 15 puntos con V ≤ 7·10⁻⁶⁰ (R7592). En la W completa es un cero en 3 de 3 sorteos, V entre 4·10⁻⁶³ y 5·10⁻⁶¹, y_t = 0,79, peso del H_u del top 1,00, 66 campos, 24 de 24 generadores ocultos rotos, μ entre 4·10³ y 9·10³ GeV (R7627). No mejora lo que fallaba: fuerzas 3,0, protón de dimensión 6 a 20 décadas, up/top 10⁻¹⁴: 40 elegidos contra 3 a 4 de 12.
+
+**El «mejor punto» del descenso cae.**
+
+| | tabla con el atajo (R7594) | segundo código, mismo punto (R7705, R7708) | W completa, resuelto otra vez (R7628) |
+|---|---|---|---|
+| ¿cero? | sí, V 2·10⁻⁶⁵ | de la W guardada sí; de la completa no (gradiente 6·10⁻⁸ a 1,7·10⁻⁷) | sí, V ≤ 3·10⁻⁶⁵, moviendo vevs hasta 3,6 décadas |
+| μ | 1,4·10⁸ GeV | 2·10¹⁰ GeV | 1,4 a 1,9·10¹¹ GeV |
+| H_u ligero | el del top, y_t 0,73 | el del top | el del top en 1 de 3 sorteos de W |
+| charm/top | 0,15 | 0,086 | 0,66; 0,52; 0,025 |
+| protón dim. 6, décadas sobre el límite | 2,1 a 6,0 | no calculado | 7,6 a 12,6 |
+| pasan de 12 | 6 siempre, 7 en la mitad | 5 | 3 |
+| elegidos contra reproducidos | 40 contra 6 (42 contra 6 a 8 con octete y triplete elegidos) | 40 contra 5 | 40 contra 3 (42 contra 3 a 5) |
+
+La diferencia entre 5 y 3 es el punto: el segundo código evalúa el punto guardado, que ya no es un cero; el primero lo vuelve a resolver. Ninguna de las dos tablas de masas es completa: faltan 3880 términos con una pata de carga oculta (R7642).
+
+Lo demás de `b565-descent`, todo con el aviso de la sección 193: 20 módulos complejos y rango completo de las cantidades que fallan a lo largo del conjunto plano (R7593: pasar las doce no está excluido por cuenta; no recontado en la W completa); charm/top rígido (R7597, no encontrado, no excluido); familias ligeras casi sin masa y el bottom en el doblete del charm (R7598); el protón de dimensión 6 cambia de 2 a 6 décadas entre sorteos de W (R7596). El segundo código añade: marco unitario con 0 de 23 321 monomios encendidos (R7706) y serie sin convergencia mostrada con vevs de 0,5 (R7707).
+
+**No hay búsqueda nueva en la W completa:** «el mejor punto ya no es bueno» no dice que no exista otro.
+
+## 195. R7620 a R7624, R7626, R7629: el signo fijado, la forma común de los coeficientes y lo que sigue al azar
+
+Rama `exact-higher`, un código.
+
+* **Signo de los cuárticos con cuatro campos de giro: fijado (R7620, R7621).** Era el control que faltaba en la sección 188. El residuo del polo del vector sin masa da c = +1 en cuatro contenidos (10⁻¹⁵ con campos de giro, 5·10⁻⁹ sin ellos); en el contenido 2, los 20 cuárticos no nulos por integración directa coinciden con la ruta algebraica a 4·10⁻⁶. R7570 a R7573 llevan la nota.
+* **Forma común (R7622, R7623).** Los 1126 valores exactos caen en signo · Λ^(k−3) · 2^(n/6) · 3^j, con k el número de campos, Λ = Γ(1/3)³ / (2√3 Γ(2/3)³) = 2,2353 y n, j enteros. La conjetura con j = 0 es falsa: 49 cuárticos de B565D9970A05 llevan 1/3. Para los cuárticos sin campos de giro hay demostración: λ = Λ√3 por una suma de red con signos y pesos 1, ±1/2 (*symbolic*). No hay fórmula sencilla para n.
+* **Grados 5 y 6 (R7624, R7626).** Sumas cortas de pocas integrales maestras. En la clase 18: W de grado 5 entero y 108 de 122 monomios de grado 6 (8 exactos, 98 por Monte Carlo al 1 %, 12 fijados por la simetría oculta, 30 ceros); 1076 términos de masa. La regla barata de ceros no da ningún cero falso (37 de 37) y no ve 139 de 176.
+* **El hecho duro (R7629).** En la W completa de la clase 18 siguen sorteados **26 894 de 27 095 monomios, el 99,3 %**, y lo que decide las masas ligeras, μ y el protón está en grado 8 a 10. Lo calculado no reduce la dependencia del sorteo (tres sorteos: indicación).
+
+## 196. R7490 a R7495: la Z₄ᴿ en los contenidos donde W → −W no viene por construcción
+
+Rama `local-z4r-rest`, un código. De 48 contenidos distintos (uno es el control):
+
+* **en 18, toda simetría de la red con W → −W mueve el marco del Modelo Estándar** (a, b, w y la hipercarga). Comparación numérica exacta, de acuerdo con `plane-exchange` en 48 de 48. De ahí a «ningún vacío con exactamente el grupo del Modelo Estándar puede conservarla» hay un argumento escrito a mano, sin revisor: R7492 queda *heuristic*;
+* **en los otros 29 ninguna γ de orden 4 es limpia** (R7493, *numerical*): ninguna prohíbe a la vez μ, la dimensión 4, QQQL y uude con rango up 3 por fase. En 18 de ellos ninguna γ pasa el filtro de entrada, que es una preferencia nuestra;
+* **el mejor por operadores es 34D17760649D** (R7494): 192 γ dejan solo uude, pero con cualquiera de ellas conservada quedan sin masa de 2 a 4 tipos de pares extra a todo orden. Después 78:36, 440EEF657688 y 78:68 (dejan QQQL y uude).
+
+Ordena, no aparta. No excluye una simetría de orden 8, con otro H_d o que no sea un automorfismo de la red. La parte 2 (contenido 10 a 8 vevs) no se hizo. En cuatro contenidos hay campos repetidos con el mismo vector y la base de las copias es una elección.
+
+## 197. R7480 a R7489, R7720 a R7722: la prueba a todo orden en E62FC0CF2572 y los demás
+
+Rama `local-allorders-scan`, un código, con reglas propias que calculan los invariantes ocultos de verdad (R7489: sin el defecto de la sección 193).
+
+* **Un defecto propio, corregido (R7481):** la regla de la involución usaba el peso más alto de cada multiplete cargado; debe usar las componentes cuyas cargas suman cero. En 0D0A9B9832EE prohibía 36 acoplos cúbicos exactos no nulos, los seis tops entre ellos.
+* **E62FC0CF2572 (R7482):** con todo corregido sigue sin conjunto en sus tres clases (árboles completos de 193 165 y 188 213 nudos; en la de 54 campos un par no tiene masa hasta 8 vevs). R7461, R7465 y R7466 dejan de estar «sin confirmar». Vale bajo las hipótesis del teorema C (R7584, *heuristic*). R7450, R7451, R7453, R7454, R7456 y R7463 se calcularon con las entradas viejas y **no se han repetido**; R7463 hay que recontarla.
+* **0D0A9B9832EE (R7483):** ningún grupo de sus 64 caracteres tiene conjunto. No choca con `local-parity-ceiling`, cuyos conjuntos solo cumplían la condición F necesaria.
+* **0EF54B38C4FD y F73D172E8E3C (R7484, R7485):** sin decidir, los árboles no terminan.
+* **F73D172E8E3C, el conjunto de 30 vevs (R7720 a R7722):** no es un vacío. A grado 8, D = 0 empuja vevs a cero y no sale ningún cero en 12 arranques; a grado 9 sobran una ecuación (15 contra 14); a grado 10, siete. La autora retira su frase de que «aguanta un grado más».
+* E7640B694C90 y FB6C0481D80E: la prueba no se aplica; abiertos (R7486). Los dos puntos de la clase 18 se comprueban en la otra máquina (R7487): R7467 queda resuelto a favor de los puntos.
+
+«Cerrado» cubre masas hasta 8 vevs y Yukawas hasta 7, coeficientes genéricos y un carácter por grupo. Sin decidir no es imposible.
+
+## 198. Estado y correcciones de esta tanda
+
+**Vacíos buenos: ninguno. Ningún punto pasa todas las pruebas.**
+
+| estado | contenidos | por qué |
+|---|---|---|
+| abierto, con todas sus comprobaciones en dos códigos | 551D40AD725A, carácter 39, grado 7 | sección 192: 5 elegidos contra 11 de 13 en un tercio de los sorteos; neutrinos fallan; no pasa de grado 7 |
+| abierto, con vacío certificado hasta grado 10 en la W completa | B565D9970A05, clase 18 | sección 194: el vacío aguanta (3 a 4 de 12); el mejor punto cae a 3 de 12 con 40 elegidos |
+| abierto, sin conjunto a todo orden bajo hipótesis | E62FC0CF2572 | sección 197 |
+| sin decidir | 0EF54B38C4FD, F73D172E8E3C (su conjunto de 30 vevs no es un vacío), contenido 10 | sección 197 |
+| ordenados por su mejor γ, ninguno apartado | 34D17760649D, 78:36, 440EEF657688, 78:68 y los demás de la sección 196 | sección 196 |
+| apartado con motivo que hay que repetir | B8CDD4279DA2 | «siempre queda un par L sin masa» se calculó con el atajo (sección 193) |
+| apartados con motivo E o M, sin cambios | 28, S5c | la cadena del 28 no usa la regla I |
+
+**Correcciones.** R7326: su W era toda sorteada (R7610); la fila de 551D40AD725A de la sección 186 se sustituye por la sección 192. R7604 lleva la nota. R7594: 6 de 12 pasa a 3 de 12 (primer código, W completa) y 5 de 12 (segundo código); los dos números quedan en el título. R7250: 9 filas caídas, no 10. R7461, R7465, R7466: confirmados por repetición. R7570 a R7573: signo fijado. 82 resultados con el aviso de la regla I. Ningún estado sube ni baja; `impact` de R7326, R7594, R7461 y R7250 solo lista resultados que ya llevan el aviso o que se registran hoy con él.
+
+**Dudas que quedan escritas.** (1) R7492 se registra *heuristic*, aunque su lista de 18 es exacta. (2) B8CDD4279DA2 sigue «apartado» en el mapa con el motivo bajo aviso; con la regla del 25 de diciembre podría pasar a «en reserva» cuando se repita. (3) R7574 y R7576 siguen *numerical* (duda de la tanda anterior). (4) La tabla de masas «completa» de la clase 18 no lo es (R7642).
+
+**En marcha, sin conclusiones aquí:** `c14c-chosen` (C14C91A0588D), los umbrales de cuerda de 551D40AD725A y `local-wide2-chosen`. **Parado o parcial, sin integrar:** la segunda parte de `local-mu-nogo`, `local-parity-ceiling`, `local-lean-fine`, `local-other-torsions`, `local-det192-filters`, `local-wide2b`, `local-wide-20`.
+
+## 199. R7673: CORRECCIÓN. El punto de grado 7 de 551D40AD725A era un cero del W sorteado
+
+*Numérico, un código (`structure_551d.py`, Monte Carlo de un solo método). Informe `agents/opus-5.5-high/reports/551d-structure.md`.*
+
+La sección 192 daba el punto de grado 7 del carácter 39 como «5 elegidos contra 11 de 13, con dos códigos». Los dos códigos comprobaban el mismo punto sobre **el mismo W**, y en ese W los coeficientes de grado 5 o más eran sorteos. `551d-structure` ha calculado los diez coeficientes de grado 5 del contenido (no estaban):
+
+| monomio | valor (unidades de `exact_higher`) |
+|---|---|
+| (1,0)(56,0)(70,1)(123,0)(131,0) | 2,809 |
+| (2,0)(20,0)(33,1)(60,0)(80,0) | 3,970 |
+| (2,0)(28,1)(48,0)(73,0)(80,0) | −1,447 |
+| (3,0)(28,1)(48,0)(72,0)(80,0) | 2,528 |
+| (20,0)(35,1)(79,0)(90,0)(112,0) | 3,969 |
+| (23,1)(27,2)(54,0)(56,0)(111,0) | −3,543 |
+| (23,2)(35,1)(79,0)(90,0)(101,1) y (23,4)(35,1)(79,0)(90,0)(101,0) | 3,976 y −3,976 (atados por la raíz oculta) |
+| (70,1)(79,0)(123,0)(124,0)(131,0) | −5,611 |
+| **(0,5)(56,0)(69,0)(123,0)(131,0)** | **0,0006 ± 0,0012** (4 × 2·10⁷ muestras; su compañero de control, 2,806 ± 0,001) |
+
+Con el décimo compatible con cero, la ecuación F del campo apagado (0,5) tiene hasta grado 7 un solo término, (69,0)(112,0), con coeficiente exacto −1: obliga a apagar (112,0) o (69,0). El punto guardado la equilibraba con un coeficiente sorteado 0,467 − 1,295i. **El punto no es un cero del W de la cuerda hasta donde este se conoce.** El número «5 contra 11 de 13» queda **suspendido**: vale para el W sorteado y no se ha rehecho con el real. Que el décimo coeficiente sea cero exacto es una conjetura; ninguna regla nuestra lo explica.
+
+Alcance: llevan la nota con fecha R7613 a R7619, R7647, R7648, R7713 a R7719 y R7740 a R7745 (22 resultados); R7615, R7648 y R7745 también en el título. Ningún estado cambia: lo que dicen esos registros sigue siendo cierto del W sorteado. Los resultados de esta tanda sobre ese punto (R7650 a R7659, R7750 a R7753, R7766 a R7775) llevan la etiqueta «W sorteado». El descenso con los diez coeficientes calculados y los 76 ceros fuera está en marcha (`551d-real`, R7680 a R7689) y no entra aquí.
+
+## 200. R7670 a R7678, R7767, R7790 a R7798: lo que da la estructura de 551D40AD725A sin ningún sorteo
+
+*Simbólico (enteros exactos) donde se dice; el resto numérico. Un código para R7670 a R7678; R7767 y R7790 a R7798 son de la otra sesión, con el segundo código.*
+
+* **76 ceros exactos de 1045 monomios (R7672, simbólico).** La regla de sumas de niveles anula 0, 5, 6, 20 y 45 monomios de W de grado 5 a 9. Control sobre los 651 cuárticos exactos: 0 ceros falsos, 21 acertados, 42 ceros que la regla no ve (es cota inferior). Uno de los seis monomios de las 12 ecuaciones de grado 8, B = (35,1)²(48,0)²(57,0)²(73,0)², es cero. Grado 10 (2780 monomios) sin barrer.
+* **Ninguna obstrucción exacta del contenido (R7670, R7671, R7675, R7676).** Ningún subconjunto de los seis monomios fuerza la pérdida de rango de Q o de d. El decisivo es A = (3,0)(35,1)(48,0)(61,1)(64,0)(111,0)(113,0)(123,0): si su coeficiente no es cero hay que apagar uno de sus ocho campos, y cuatro son los únicos que dan masa al triplete W3 y al octete. Ninguno de los 22 arreglos mínimos con cono D pasa la prueba de toro a grado 10 (12 a grado 8, 2 a grado 9). La prueba de toro es un argumento propio, escrito y no formalizado; es condición necesaria. El teorema C de R7584 no se aplica tal cual: la forma del grupo se cumple, H1 y la genericidad no.
+* **Dos soportes con simetría R exacta admiten masa para todas las parejas (R7676, numérico, lista incompleta).** De 300 soportes máximos, 138 tienen cono D; 2 conservan todas las parejas y 5 las de quarks, y ninguno con términos de hasta 8 vevs. Sus ecuaciones F de campos apagados no se han resuelto: no se demuestra ni existencia ni ausencia.
+* **Solo queda la paridad de materia (R7674, simbólico).** Los 38 vevs no dejan ninguna otra simetría, ni aproximada por encima de |vev| 0,01. Las jerarquías vienen del orden (número de vevs) y de ocho vevs pequeños, que son elegidos.
+* **Las jerarquías de Yukawa son estructura, no sorteo (R7677).** Con coeficientes de módulo 1 y tres fases de control salen las medianas publicadas: yu (0,891; ~6·10⁻⁴; 1,5·10⁻⁷), yd (0,0101; ~3·10⁻³; ~5·10⁻¹⁰), ye (1,2·10⁻³; ~10⁻¹⁴; ~10⁻²⁶), μ 2,7·10⁻⁸. Sin los siete vevs menores que 10⁻⁴, μ y la masa del down son cero con todos los términos hasta grado 10; a grado 7 los dos dependen de un solo campo, (64,0). Dados los vevs: reproducido, no predicho.
+* **Neutrinos (R7678).** Nada los prohíbe: la matriz de Majorana de los 60 estados impares tiene rango genérico 60 desde 6 vevs.
+* **Octete y W3 comparten sus monomios de masa (R7767, R7790; estructural).** Las dos listas son idénticas: 106 monomios hasta grado 10 en el carácter 39; a nivel de contenido 128 hasta grado 7 en 551D40AD725A y 189 en B565D9970A05; en 0D0A9B9832EE difieren (55 y 49); C14C91A0588D no tiene esos estados. El único coeficiente conocido (grado 4) es igual para los dos con 11 cifras; que lo sean a todo orden es una conjetura (R7775).
+* **Consecuencia para la unificación, en el vacío sorteado (R7766, R7768 a R7774; etiqueta «W sorteado por debajo de grado 6, vacío guardado»).** El ajuste pide el octete entre 3,5 y 6,75 décadas por encima de W3 si m_S es al menos la que pide el protón de dimensión 5 (0 a 6,75 con m_S libre). En el punto guardado solo un monomio está encendido, (3,0)(35,1)(48,0)(111,0), y el cociente W3/octete es de orden uno a lo largo de las 14 direcciones planas complejas. Sin nada reajustado las fuerzas fallan por 1,38 (m_S libre) o 4,40 (m_S del protón); ajustadas a mano, 0,04 a 0,05; lo mejor alcanzable sin elegir, 0,40 o 3,3. **La unificación no puede salir de esa rama sin elegir las dos masas.**
+* **No es un bloqueo del contenido (R7794, R7795, R7797).** Solo con reglas de selección, y sin aplicar la regla de niveles ni la proyección oculta: con los pares d, L, e y Q como palancas el fallo mínimo es 0 en los cuatro contenidos leídos, también con octete = W3 y m_S ≥ 10¹¹ GeV. Con solo octete y W3 no basta ningún cociente hasta 8 décadas (3,99 y 3,64). Ordena rutas; no aparta nada.
+
+Página «predicho, elegido, desconocido»: sección 5 del informe. Elegido: el carácter 39, el soporte de 38 campos, los módulos de los vevs y el sorteo con que se halló el punto. Desconocido: los coeficientes de A, C, D, E, F y de todo grado ≥ 6.
+
+## 201. R7660 a R7669, R7709, R7756 a R7765: la clase 18 de B565D9970A05 rehecha, con dos códigos
+
+*Numérico. El vacío y once de doce comprobaciones, dos códigos; masas, descenso y cuenta por sorteo, un código cada número.*
+
+* **Las tablas coinciden (R7709, R7660).** Con `RULE_I=exact` los dos códigos dan el mismo veredicto en 33 612 monomios de W y 177 736 términos de 17 tensores: 0 diferencias. La tabla completa del primer código tiene 164 892 filas; entran los 3880 términos que faltaban (R7642, cerrado) y salen 803.
+* **El vacío de grado 10 está certificado por dos códigos (R7663, R7757).** Primer código: cero de la W completa en cinco sorteos y con las dos leyes (diez certificados, V de 10⁻⁶⁵ a 10⁻⁵⁸ en 113 bits, 24 de 24 generadores ocultos). Segundo: cero de tres W completas construidas por él (V de 2·10⁻⁷² a 10⁻⁷¹ en 70 cifras, 66 campos, 64 direcciones planas reales). El comprobador del primero dice SÍ sobre los certificados del segundo.
+* **La cuenta (R7664, R7763).** 40 números elegidos (20 módulos complejos). De doce comprobaciones con μ en la ventana 10² a 10⁴ GeV pasan 4, 5, 6, 6, 6 (módulos 0,5 a 1,5) y 4, 5, 7, 7, 5 (log-uniforme 1/3 a 3) según el sorteo; **en todos los sorteos pasan 3**: el H_u ligero es el del top (y_t = 0,79), los pares Q, d y octete tienen masa, los pares e tienen masa. En la forma del segundo código (μ ≤ 10¹⁰ GeV): **4 de 12**. Fallan siempre: fuerzas (2,6 a 3,4; los umbrales de cuerda las mueven 0,16 como mucho, R7665, R7759), protón de dimensión 6 (19 a 20 décadas sobre el límite), jerarquía up (up/top 10⁻¹⁴), bottom/top y el neutrino.
+* **Neutrino: misma naturaleza en los dos códigos, valor no reproducido (R7666, R7762).** En 50 cifras los 52 fermiones neutros impares tienen masa y los neutrinos son de Majorana; el «Dirac de 100 a 300 eV» de `exact-higher` era el umbral 10⁻¹³ de la doble precisión. Valor: 5·10⁻⁶ a 0,012 eV (primer código, N N hasta grado 10, 48 sorteos, ninguno en la ventana) contra 0,012 a 0,089 eV (segundo, N N cortado en grado 8). **No es un número convergido.**
+* **Lección (regla desde hoy).** Toda cuenta de estados «sin masa» se hace en multiprecisión. El «par L sin masa» era un segundo par de Higgs de 2·10⁵ a 4·10⁶ GeV, a caballo del umbral 10⁻¹².
+* **Descenso (R7667, R7668).** 20 módulos complejos; las cantidades que fallan tienen rango completo sobre el conjunto plano (no excluido por cuenta, primer orden). El descenso baja el coste (27-29 a 16-21 con el top exigido en los seis sorteos de masas) y **no sube la cuenta**: empata en 4 de 12, con μ fuera de la ventana y mayor vev 0,60.
+* **Herramientas (R7661, R7662, R7764, R7765).** `b565_degree9_check.py check` leía Q y ξ en doble precisión y decía NO sobre ceros verdaderos: arreglado. `b565_descent_zeros.py apply` quita ceros por número de fila y falla sobre una tabla rehecha: usar `b565_redo.py zeros`. `s551d_second.Full` era demasiado estricto con una raíz oculta con hipercarga (4607 monomios aquí); 551D40AD725A no tiene ninguna. `exact-higher` no guardó ni su W completa ni sus puntos más allá de doble precisión; `b565-redo` guarda coeficientes y puntos con 51 cifras.
+* **Otras clases (R7669).** Techo de las 25 clases reproducido (35 de 35 filas). Paseos de cinco minutos: clase 4, un cero certificado de grado 8 con d, W3 y octete sin masa; clases 3 y 7, sin cero certificado. No encontrado, no excluido.
+
+## 202. R7726 a R7738: el barrido ancho de la otra sesión, con W sorteado hasta grado 8
+
+*Numérico (fuerzas y protón, heurístico). Un código, sin comprobar por nadie más. **Etiqueta de toda la sección: W sorteado**, con coeficientes genéricos de orden uno en todos los grados y ningún coeficiente exacto. `local-real-w` (R7776 a R7789) lo está rehaciendo con cúbicos y cuárticos exactos y reglas de ceros; está en marcha y no entra aquí.*
+
+| contenido, carácter | cero | reproducidos de 13 | elegidos | qué falla |
+|---|---|---|---|---|
+| 0EF54B38C4FD, 16 | certificado, V 9·10⁻¹²³ | **10, en 4 de 4 sorteos**, las 13 evaluadas | 9 masas + 3 comunes = 12 (40 direcciones planas aparte) | protón por tripletes, rango up 1, neutrinos (Dirac de 1 a 240 GeV) |
+| 34D17760649D, 43 | certificado | 8 (neutrinos sin calcular) | 14 + 3 = 17 | ninguna Yukawa hasta 5 vevs |
+| 0D0A9B9832EE, 41 | certificado con convergencia lineal (4 de 5 candidatos; R7737) | 7 a 8 (neutrinos sin calcular) | 3 + μ + 3 = 7 | fuerzas, rango up 2, bottom/top |
+| E62FC0CF2572, 24 | certificado | 6 a 8 | 5 + μ + 3 = 9 | fuerzas, protón por tripletes, tau/bottom |
+| F73D172E8E3C, 76 | certificado | 6 a 7 | 5 + 3 = 8 | fuerzas, protón por tripletes, rango up |
+
+* El punto de 0EF54B38C4FD **no continúa a grado 9** en su soporte (0 de 8 arranques; no encontrado). Su μ sale de 3·10⁻⁷ a 2·10⁻⁶ GeV y habría que subirlo a mano (un elegido más). 20 de sus 59 singletes impares no tienen masa de Majorana hasta 6 vevs, en 50 cifras (R7736).
+* **La mayoría de los ceros no tiene el grupo del Modelo Estándar (R7727):** exactamente ese grupo en 5 de 15, 7 de 51 y 2 de 64 ceros guardados. En 0EF54B38C4FD no se halló un cero con rangos 3, 3, 3 y el grupo correcto (R7734; observación sobre unos 60 ceros).
+* Los tres ceros probados siguen a grado 9 solo como ceros distintos (R7732). E7640B694C90, FB6C0481D80E, E16B8B00F3E2 y el contenido 10, sin calcular.
+* Dos defectos del código heredado de `local-allorders-scan`, arreglados (R7733): un factor 12 por factor oculto en los términos con un multiplete oculto, y segundos miembros de D tomados de un ajuste.
+
+## 203. R7630 a R7639: C14C91A0588D con B + L − 2Y
+
+*Numérico, un código (el comprobador es del mismo autor). R7633 simbólico; R7638 heurístico.*
+
+* W exacto hasta grado 4 (174 cúbicos, 448 cuárticos), sin simetría W → −W; quitar la regla I no cambia W y añade 1493 filas a los tensores. W es cuasi-homogéneo hasta grado 9 y deja de serlo a grado 10.
+* Ceros certificados a grado 7, 8, 9 y 10; mejor punto de grado 10 con 18 de 18 generadores ocultos rotos, V = 6·10⁻⁷⁰.
+* **La entrada «8 de 13» baja a 7 de 13 con 3 elegidos** (100 de 100 sorteos); 8 de 13 con 8 elegidos (cinco masas de pares a mano). μ ≈ 10⁻⁹ GeV pasa el umbral escrito y debe leerse como fallo: hay que corregir el umbral.
+* **Las masas de R7222 y R7532 usaban términos más allá del orden consistente** (R7636). A orden consistente, en los 859 ceros certificados quedan al menos cuatro pares sin masa. No hay obstrucción exacta: 744 soportes pasan las pruebas de un solo término y de D.
+* El generador sin romper de 17 de los 18 puntos de grado 7 es una U(1) oculta más 1,5·T₃ de la SU(2) oculta, **bajo la que quarks y leptones tienen carga** (R7635): esos puntos quedan excluidos por experimento, como puntos. Se rompe con un vev del doblete (42,0/1).
+* Neutrinos: Dirac, 7·10³ eV como poco. Los dos vacíos guardados de la clase «154» no se reproducen (R7639).
+
+## 204. R7650 a R7659, R7746 a R7753, R7793: la subida de 551D40AD725A y los umbrales de cuerda
+
+*Numérico. La subida, un código y un sorteo de W, **sobre el W sorteado** (sección 199). Los umbrales: fórmula cerrada e integral directa, una sola función de partición.*
+
+* **Por qué el punto se para en grado 8 (R7650, R7651; enumeración exacta).** Hasta grado 7 el soporte de 38 campos no tiene ningún monomio de W entero encendido; a grado 8 aparecen dos, y seis monomios dan las 12 ecuaciones de un término. Quitarlas pide cambiar 3 campos a grado 8, 2 a grado 9, 1 a grado 10; 4 para los tres grados a la vez (31 conjuntos, 9 con punto D-plano).
+* **Ceros certificados a grado 8, 9 y 10 (19, 15, 11; V < 10⁻⁵⁹), ninguno con todas las parejas masivas (R7654, R7655):** como poco 3, 4 y 3 sin masa. De 584 soportes limpios, 16 dan masa a todas antes de resolver F y ninguno después. No encontrado.
+* **Mejor punto certificado de grado 10: 5 elegidos contra 6 de 13**, en 200 de 200 sorteos con las dos leyes (R7658). A grado 7, con tablas completas y umbrales: 11 de 13 en el 32,5 % y el 16,5 % (R7659, suspendido).
+* **Neutrinos del punto de grado 7 en 50 cifras (R7656, R7657):** exactamente 2 N sin masa y estados de 110 a 810 eV, 40 de 40 sorteos. Con términos de 6 y 7 vevs (tendencia) todos los N pesan y el más pesado queda en 5·10⁻⁴ a 1,3·10⁻² eV.
+* **Umbrales a un lazo en el punto del orbifold, Δ/k para color, débil, hipercarga (R7746, R7748, R7793):** 551D40AD725A −6,65713273, −6,27655853, −6,82010302 (b = 10, 11, 77/3); B565D9970A05 −4,93337448, −5,09642232, −5,50411946 (8, 10, 58/3); C14C91A0588D −4,55064579, −4,41464335, −4,50149880 (4, 8, 68/3; ya publicado); 0D0A9B9832EE −2,60025148, −2,56625087, −3,20762406 (7, 8, 68/3; solo fórmula). Fórmula e integral coinciden a 3·10⁻⁹. El término h = 1/2 de R6671 se confirma por primera vez en un modelo (R7749).
+* Casi iguales para las tres fuerzas: mueven la constante de la cuerda (x sube 0,55) y poco más. Las fuerzas de 551D40AD725A siguen pasando con ellos en 200 de 200 sorteos, con las dos masas elegidas (R7750). **Límite: son los del punto sin vevs, no los del vacío.**
+
+## 205. Clasificación «elegidos contra reproducidos» a 26 de diciembre
+
+Regla del dueño (25 de diciembre): nada se descarta por tener números elegidos; solo apartan el experimento y la consistencia matemática. La columna nueva dice **qué W se usó**, porque hoy un número ha caído por eso.
+
+| contenido y punto | elegidos | reproducidos | W usada | códigos | nota |
+|---|---|---|---|---|---|
+| 551D40AD725A, carácter 39, grado 7 | 5 | 11 de 13 en el 34 % y el 20 % de los sorteos según la ley (32,5 % y 16,5 % con tablas completas y umbrales) | real hasta grado 4; **sorteada desde grado 5** | dos | **SUSPENDIDO:** no es cero con los grado 5 calculados (sección 199, un código); `551d-real` en marcha |
+| 0EF54B38C4FD, carácter 16, grado 8 | 12 (y 40 direcciones planas) | 10 de 13 en 4 de 4 sorteos | **sorteada entera** | uno | no continúa a grado 9; `local-real-w` en marcha |
+| 34D17760649D, carácter 43, grado 8 | 17 | 8 de 13 (neutrinos sin calcular) | sorteada entera | uno | ninguna Yukawa |
+| 0D0A9B9832EE, carácter 41, grado 8 | 7 | 7 a 8 de 13 (neutrinos sin calcular) | sorteada entera | uno | `local-real-w` en marcha |
+| C14C91A0588D, clase 177, grado 10 | 3 (8 con cinco masas) | 7 de 13 (8) en 100 de 100 | real hasta grado 4 y regla de ceros; resto sorteado | uno | μ ≈ 10⁻⁹ GeV: léase como fallo |
+| E62FC0CF2572, carácter 24, grado 8 | 9 | 6 a 8 de 13 (neutrinos sin calcular) | sorteada entera | uno | |
+| F73D172E8E3C, carácter 76, grado 8 | 8 | 6 a 7 de 13 (neutrinos sin calcular) | sorteada entera | uno | |
+| 551D40AD725A, mejor punto de grado 10 | 5 | 6 de 13 en 200 de 200, dos leyes | real hasta grado 4; sorteada desde grado 5 (un sorteo) | uno | quedan 3 parejas sin masa |
+| B565D9970A05, clase 18, vacío de grado 10 | 40 | 3 de 12 en todos los sorteos (4 a 7 según el sorteo); 4 de 12 en la forma del segundo código | real hasta grado 4, más 106 valores y 30 ceros de grado 5 y 6 (primer código); el segundo sortea desde grado 5 | dos (vacío y once de doce comprobaciones) | el mejor certificado y el que menos reproduce |
+
+Las cuentas no son idénticas entre filas (doce o trece comprobaciones; protón como cota en el barrido ancho; neutrinos sin calcular en cuatro filas). Ninguna fila pasa todo.
+
+## 206. Estado y correcciones de esta tanda
+
+**Vacíos buenos: ninguno.** Todos los contenidos de la sección 205 quedan **abiertos**; ninguno se aparta.
+
+**Correcciones.** (1) Sección 192 y sus 22 registros: el número de 551D40AD725A queda suspendido (sección 199). (2) R7222, R7532, R7223, R7224: masas leídas más allá del orden consistente (R7636); R7222 y R7532 lo llevan en el título. (3) R7627, R7594, R7628: el número de referencia de la clase 18 es R7664; el neutrino de Dirac era un artefacto. (4) R7642: cerrado por R7660. (5) R7720: nota por los dos defectos de R7733. Ningún estado cambia; `impact` de R7615, R7222 y R7594 solo lista registros que hoy llevan la nota.
+
+**Dudas que quedan escritas.** (1) R7673 es de un código y un método: la suspensión del punto de dos códigos descansa en un cálculo sin repetir. (2) R7671 se registra *numerical* aunque su prueba de toro es un argumento propio no formalizado. (3) R7728, R7729, R7735 se registran *heuristic* (fuerzas y protón), R7797 *heuristic* (es una lectura). (4) La lectura «el factor 12 de R7733 solo cambia la normalización del sorteo» es del integrador, sin comprobar. (5) El umbral de μ de la lista de comprobaciones deja pasar μ ≈ 10⁻⁹ GeV: hay que añadirle un suelo. (6) Siguen las de la sección 198: B8CDD4279DA2 apartado con motivo bajo aviso; R7492; R7574 y R7576.
+
+**Bloques de identificadores.** R7680 a R7689: `551d-real` (en marcha). R7690 a R7699: `551d-origin` (en cola). R7776 a R7789: `local-real-w` (otra sesión, en marcha). Siguientes: la otra sesión R7800 a R7899; esta, R7900 a R7999.
+
+**En marcha, sin conclusiones aquí:** `551d-real`, `local-real-w`. **Parado o parcial, sin integrar:** lo mismo que en la sección 198.
+
+## 207. R7680 a R7689: 551D40AD725A con el W real hasta grado 5. El punto antiguo muere; hay otro cero a grado 7 y a grado 8
+
+*Numérico salvo R7681 (simbólico, enteros exactos). Un código y un autor; el certificado es solo de mpmath (80 cifras). Informe `agents/opus-5.5-high/reports/551d-real.md`. **Etiqueta de toda la sección: W real hasta grado 5** (los diez coeficientes de grado 5 de la sección 199, el nulo en cero, y los 76 ceros de la regla de niveles fuera); el grado 6 en adelante de W y los términos de masas y Yukawas de grado total 5 o más siguen sorteados, con dos leyes (A: módulo uniforme de 0,5 a 1,5; B: logarítmico uniforme de 1/3 a 3), salvo el término de masa del octete y de W3.*
+
+* **El punto guardado no es un cero (R7680).** Con los diez coeficientes calculados hay que apagar (112,0) o (69,0), como anunciaba la sección 199. No depende de ningún sorteo.
+* **La rama con (69,0) apagado (R7681, simbólico).** Los términos D obligan entonces a (27,2), (59,2) y (76,2) a valer cero exacto (programas lineales con cargas enteras; rango entero 13). Queda un soporte de 34 campos y **una U(1) oculta sin romper**. Ningún estado con carga del Modelo Estándar la lleva. Catorce singletes impares N sí: 5 con carga +1 y 9 con −1. Un término de masa empareja +1 con −1, así que al menos 9 − 5 = 4 quedan sin masa **a todo orden** mientras esa U(1) siga sin romper. La otra sesión lo recuenta desde las cargas con su lista de campos, quitando antes las direcciones comidas: 4 contra 8 (R7827). Es un vector oculto sin masa y cuatro fermiones neutros sin masa fuera de la puntuación: **pregunta abierta, no defecto**; su efecto en la nucleosíntesis no lo ha calculado nadie.
+* **Cero certificado a grado 7 (R7682).** V = 1,7·10⁻¹⁵⁶ con 80 cifras, 34 campos, 15 de 16 generadores ocultos rotos, mayor vev 0,357, 20 direcciones planas reales no gauge. Sigue siendo cero a ±2σ de los coeficientes de grado 5 (se mueve 0,001 como mucho). En otros seis sorteos de W hay cero en el mismo soporte, en doble precisión y sin certificar.
+* **La cuenta (R7683).** **5 números elegidos** (acoplo de la cuerda, m_S, ajuste electrodébil, masa del octete, masa de W3) **contra 11 de 13 reproducidas en el 5 % (ley A) o el 15 % (ley B) de los sorteos de masas**; 10 (A) o 9 (B) en la mitad; 12 o 13, nunca. A ±2σ de los coeficientes de grado 5 baja a **10**: μ ≤ m_S era fruto del descenso y no es robusto. y_t = 0,891; charm/top 2,4·10⁻⁴; up/top 1,5·10⁻⁷; bottom/top 0,011; tau/bottom 0,13. Aparte, sin sumar: las 20 direcciones planas y las elecciones discretas (rama, sorteo, variante).
+* **Lo que falla ahí.** El neutrino, en 20 de 20 sorteos: 5 N sin masa (4 exactos) y un estado de Dirac de 1700 a 4400 eV (A) o 1160 a 8300 eV (B). **El electrón no tiene masa a orden 7** (e/tau = 10⁻⁹¹ en multiprecisión; la doble precisión daba 2,5·10⁻²⁶).
+* **El neutrino del punto antiguo era real (R7686).** En el punto antiguo, con su W sorteado, la multiprecisión da 2 N sin masa exactos y un par de Dirac de 150 a 830 eV: no era un artefacto del umbral.
+* **Octete y W3: los dos coeficientes de grado 6 son iguales (R7685).** El único término de masa de los dos con 8 vevs o menos es (3,0)(35,1)(48,0)(111,0). Su coeficiente, por Monte Carlo (2 semillas, 10⁶ muestras), es μ = −7,040 ± 0,031 para los dos, iguales muestra a muestra (diferencia 10⁻¹⁵: es el mismo integrando); en la tabla, −9,89. Luego m_W3/m_octete = 1 hasta 8 vevs y responde a R7775 a ese orden. **Aviso (R7808):** el signo de un coeficiente de seis campos depende del orden de los campos en el Monte Carlo y hay que fijarlo con la identidad gauge; lo establecido es la igualdad, no el signo. Con el valor calculado el octete y W3 suben una década y el residuo de fuerzas sin reajustar empeora de 1,5 a 2,3.
+* **La otra rama, con (112,0) apagado (R7684).** 37 campos, cero certificado, pero **una pareja d sin masa exacta a orden 7**; 9 de 13; sin cero a grado 8.
+* **Grado 8 (R7687).** Cero certificado a 0,056 del de grado 7, con (64,0) y (113,0) apagados (V = 2,9·10⁻¹⁶¹; W3 y el octete conservan su masa). Sin descenso propio: **8 de 13**. Fallan el protón de dimensión 5 y 6, up/top (2,5·10⁻⁹) y el neutrino. Allí el acoplo de Dirac a los cuatro N protegidos es exactamente cero y el balancín daría 0,001 a 0,005 eV; esa lectura alternativa es heurística y no se suma.
+* **Grado 9 y 10 (R7688, R7689).** A grado 9 no se ha encontrado cero. A grado 10 solo ceros en doble precisión que apagan de 2 a 12 campos más y pierden el top o dejan parejas sin masa: no es el mismo vacío. Búsqueda sin éxito, no imposibilidad; los rangos son genéricos, no con los coeficientes reales.
+
+Qué ya no depende del sorteo: qué campos hay que apagar, la U(1) sin romper y sus 4 N, la pareja d sin masa de la otra rama, W3/octete = 1. Qué sí: la posición del cero y todas las demás masas.
+
+## 208. R7813 a R7829: la otra sesión sobre ese punto. El cero confirmado, y un punto donde las fuerzas se unen sin ajustar nada
+
+*Numérico; R7821 simbólico (reglas de selección y coeficientes a un lazo); R7816 y R7818 heurísticos. **Un código** (el segundo de 551D40AD725A y un guion que desciende de él). Informes `local-551d-unify.md` (segunda adenda) y `local-551d-levers.md`. Misma etiqueta que la sección 207, con el coeficiente del octete y de W3 puesto en el calculado, −9,89, para los dos.*
+
+* **El cero de R7682, leído por un segundo evaluador (R7813, R7819).** El envoltorio `s551d_unify.py all` no corría sobre el certificado tal cual, contra lo que decía R7798: hicieron falta cuatro cambios en la lectura (ξ tomado del punto con 60 cifras, campos apagados mantenidos apagados, el término D de la U(1) sin romper proyectado, el coeficiente igual) y dos arreglos. Con ellos V = 2,7·10⁻⁹³, limitado por la matriz de cargas redondeada del archivo. Es una segunda evaluación del mismo certificado, no un segundo cálculo independiente del W.
+* **Los tres residuos en el punto guardado (R7813).** Fallo en 1/α, con corte 0,5: nada reajustado, 2,15 (m_S libre) y 4,99 (m_S la que pide el protón de dimensión 5); octete y W3 ajustados a mano, 0,03 a 0,05; mejor punto de la línea con las masas como salen, 0,34 (m_S libre, a 2,5 TeV) y 3,12.
+* **El ajuste con dos palancas queda excluido en esa rama hasta 8 vevs (R7814).** Un solo término de masa, coeficientes iguales, y las fuerzas piden un cociente octete/W3 de 10³ a 10⁶·⁷⁵. No cubre 9 vevs o más, otro soporte, ni el corrimiento de las dos masas.
+* **Qué parejas pueden ser palanca (R7815, R7820, R7821).** Con todas las parejas como salen, la primera condición ya se cumple y a la segunda le faltan 3,8. Las parejas d y L actúan sobre las dos condiciones a lo largo de una misma recta (coseno 0,9998), así que no pueden aportar lo que falta: la segunda palanca tiene que ser la pareja Q, cuya masa es el vev de (56,0) por un cúbico exacto, o la masa común del octete y W3.
+* **Un punto que pasa (R7824, R7825).** Dentro del soporte de 34 campos hay un cero certificado (V = 2,4·10⁻⁶⁶) donde **las tres fuerzas se unen sin ajustar nada**: fallo 0,025, con cada pareja en la masa que sale, m_S = 10¹¹ GeV (el protón de dimensión 5 pide allí solo 10⁹). Lo hace con las ocho tiradas de los coeficientes de masa probadas (0,03 a 0,17). Las palancas: (56,0) de 0,050 a 8,6·10⁻⁵ (pareja Q a 9·10¹³ GeV) y (48,0) de 0,13 a 1,8·10⁻⁷ (octete y W3 a 1,2·10¹¹ GeV). Vevs con 45 cifras en `data/s551d_levers_point_A2.json`.
+* **La cuenta ahí (R7826): 3 elegidos, ninguna masa a mano, contra 8 de 13.** Fallan μ (4·10¹² GeV, por encima de m_S), el protón de dimensión 6 (5,6 veces el límite), la jerarquía up (up/top 1,7·10⁻¹⁰) y el neutrino (Dirac de 2,3 MeV). Ninguna de esas cuatro cosas estaba en el coste de la búsqueda. No es un candidato tal como está.
+* **La búsqueda (R7822, R7823).** 16 casos: 2 pasan, 9 fallos certificados, 5 inservibles (el término del octete se hunde). Con campos de fuera del soporte encendidos se pierde siempre la Yukawa del top. Local y corta: no dice cuán frecuentes son esos puntos.
+* **Sector neutro, contado por sectores con 40 cifras y quitando antes las direcciones comidas (R7827, R7828).** Los cuatro N protegidos no se acoplan a L H_u (el producto llevaría carga). El neutrino de Dirac del punto guardado (1,1 a 6,6 keV aquí; 1700 a 4400 eV en el primer código) es real a orden 7 y pertenece a un **quinto** N, neutro y sin proteger, sin masa solo a este orden. `s551d_checks.count` quita las direcciones comidas con vevs de doble precisión y da una masa falsa de 60 a 250 eV a un estado protegido: defecto anotado, sin arreglar.
+
+**Pendiente:** la comprobación del punto de R7824 por el primer código con cargas exactas. Está pedida y no hecha.
+
+## 209. R7776 a R7785 y R7800 a R7812: 0D0A9B9832EE y 0EF54B38C4FD con el W real hasta grado 5
+
+*Numérico (fuerzas y protón, heurístico: R7782, R7783, R7810). `local-real-w`, un código; `local-real-w-second`, segundo código sobre el punto de 0D0A9B9832EE. **Etiqueta: W real hasta grado 5**; por encima quedan sorteados 197 monomios (0D0A9B9832EE, carácter 41) y 500 (0EF54B38C4FD, carácter 16), y el grado 9 entero.*
+
+* **Coeficientes exactos (R7776 a R7778).** 0D0A9B9832EE: 123 cúbicos y 537 cuárticos (37 cero); identidad gauge con sus 24 generadores de raíz a 8·10⁻¹⁰. 0EF54B38C4FD: 135 y 347 (6 cero), identidad a 4·10⁻¹⁶, y los seis monomios de grado 5 del carácter 16 (cuatro valen Λ²/2 en forma cerrada; dos, 3,969 ± 0,008). El carácter 41 de 0D0A9B9832EE no tiene monomios de grado 5.
+* **Ceros por regla (R7779).** De grado 6 a 8 la regla de imágenes anula 228 de 425 monomios en 0D0A9B9832EE y 48 de 548 en 0EF54B38C4FD. Su validez por encima de grado 5 es un argumento físico.
+* **Ningún punto muere (R7780, R7781).** Los siete puntos guardados no son ceros del W real (V de 10⁻⁷ a 2·10⁻²), pero los siete se continúan hasta ceros certificados con exactamente el grupo del Modelo Estándar: dos casi sin moverse, cinco desplazados. Corrige R7737.
+* **0D0A9B9832EE, carácter 41 (R7782): 7 elegidos contra 8 a 9 de 13.** 20 direcciones planas. Fallan las fuerzas, el rango de la Yukawa up (2) y los neutrinos.
+* **0EF54B38C4FD, carácter 16 (R7783): 13 elegidos contra 9 a 10 de 13.** 40 direcciones planas. Su μ es **cero exacto a este orden** (10⁻⁹⁹ con 50 cifras), así que es un número elegido más; el «10 de 13 en 4 de 4» de R7735 baja a 9 o 10 porque bottom/top deja de pasar siempre. Fallan el protón por tripletes, el rango up (1) y los neutrinos. **Un código.**
+* **Ninguno sigue a grado 9 en su soporte (R7785);** una búsqueda nueva con el W real halla de 1 a 4 soportes por sorteo, ninguno mejor.
+* **El segundo código confirma el punto de 0D0A9B9832EE (R7805, R7806, R7809, R7812).** V = 1,713·10⁻⁶² contra 1,71·10⁻⁶²; cada número del certificado igual; el grupo sobre campos con carga es exactamente el del Modelo Estándar; 20 direcciones planas. La tabla de cúbicos y cuárticos se identifica con los estados desde la tabla sola, salvo los 1728 elementos del grupo de Weyl gauge, y coincide entrada a entrada, con signos, con una regenerada (R7802 a R7804). Masas de parejas, μ, top, rangos y cocientes coinciden. **Cuenta: 7 elegidos contra 8 a 9 de 13, dos códigos.**
+* **Lo que el segundo código no reproduce.** El número de las fuerzas (3,3 a 4,2 contra 7,5 a 8,2; fallan en los dos, R7810). El sector neutro (R7811): un acoplo de Dirac de 0,01 a 2,7 GeV aquí, tres neutrinos por debajo de 10⁻⁵ eV allí; la comprobación falla en los dos por motivos distintos. Un bloque de parejas e pesadas. Sin resolver.
+* **Nuevo en ese punto (R7806):** dos SU(2) ocultas quedan sin romper; no actúan sobre ningún campo con carga del Modelo Estándar. Sector ligero fuera de la puntuación, pregunta abierta.
+* **Límite común:** ninguna amplitud calculada por un programa independiente. Signos y tamaños de los 29 + 92 invariantes independientes descansan en el primer código.
+
+## 210. R7690 a R7695: de dónde salen las cargas de 551D40AD725A
+
+*Numérico (aritmética exacta de redes sobre las definiciones guardadas); R7692 simbólico; R7695 heurístico. Un código, sin revisar. Informe `551d-origin.md`. Los registros R5032 a R5036 que cita el informe son de la rama `model/opus-5.5-b` y no están en este registro.*
+
+* **El mecanismo (R7690).** El color es la diagonal de dos bloques A₂ que el giro intercambia (5 y 8); la fuerza débil, la diagonal de **otros** dos bloques A₂ intercambiados (1 y 7). El vector F que fija las cargas es una palabra de peso 6 del código ternario de pegado: un peso mínimo en cada uno de esos cuatro bloques y en dos bloques fijos. y² = 0 + 1/3 + 4/3 = 5/3, k_Y = 10/3 a nivel 2, y ninguna raíz lleva a la vez color y carga débil.
+* **Es el pegado de tres bloques E₆ de la línea B, escrito en planos (R7692).** Cada uno de los 54 pesos mínimos de E₆ es un peso mínimo de A₂ en dos de los tres planos de A₂³ ⊂ E₆ y cero en el tercero (18 + 18 + 18).
+* **El 5/3 no es evidencia en esta clase (R7691, R7693).** Los marcos se eligieron con nivel 2 y F² = 4. De los 400 modelos guardados, 304 cumplen los cinco criterios (22 son el caso de tres E₆ literal), 89 tienen el espectador en un tercer par intercambiado y 7 llegan a 5/3 a nivel 2, fuera de SU(5) y con tres familias, sin intercambio ni pegado (plegando un solo bloque E₆).
+* **La estructura de cargas no fija D = 4 (R7694).** Con la misma regla de redes existe para D = 8, 6, 4 y 2, y no para D = 10; en D = 8 la única red es E₆³ con la palabra (1, 1, 1).
+* **D = 4 entra a mano (R7695, heurístico):** el reparto 22 + 6, la parte derecha A₂³, el giro derecho y la lectura de familias. El giro izquierdo de 551D tiene forma 1¹⁶2⁴ sobre las 24 direcciones izquierdas, no 1²2²3²6².
+
+## 211. R7910 a R7916: giros izquierdos de orden 6 en esa familia. Ninguna condición selecciona D = 4
+
+*Numérico (aritmética exacta sobre redes sin desplazar); R7914 simbólico; R7916 heurístico. Un código, sin revisar. Informe `d4-left-order6.md`.*
+
+* **La forma 6A existe en todas partes (R7911).** El polinomio de 1²2²3²6² sobre las 24 direcciones izquierdas se realiza, con un código de pegado invariante explícito, en los 15 tipos de red de D = 10, 8, 6 y 4 (5636 modelos) y en 6 de 9 en D = 2 (3 sin buscar).
+* **La igualdad de niveles y la energía del vacío girado no ven D (R7914, simbólico):** dependen solo de la forma sobre las 24 direcciones (−1/6, −1/3, −1/2 en toda D).
+* **Las dos lecturas de «la parte fija es el espacio-tiempo» son aritmética.** «Parte fija = D − 2» da D = 10 (existe en E₈²); «ciclos de longitud 1 = D − 2» da D = 4 por definición (la hipótesis A2 de R126).
+* **Lo nuevo (R7912).** Como permutación literal de bloques A₂, la forma existe solo en A₂¹¹ (D = 4, ciclos de 2, 3 y 6; con el plano del espacio-tiempo los doce planos se reparten en ciclos de 1, 2, 3 y 6) y en A₂¹² (D = 2). En D = 4: red fija de rango 6 y determinante 3888 = 2⁴·3⁵, red coinvariante de rango 16 sin raíces, álgebra que queda SU(3) a niveles 2, 3 y 6. **No está construida como modelo.** Exigir permutación genuina es una elección, y preferir D = 4 a D = 2 es otra vez A2.
+* **No lleva las cargas de 551D (R7913):** 0 de 5636 modelos conservan dos pares intercambiados y la palabra de pegado; dos pares gastan los cuatro autovalores −1 de 6A.
+* **Una cota, no una selección (R7915).** Un marco 5/3 a un nivel común aparece, por plegado, solo en D = 4 entre D ≥ 4 (215 de 4943 modelos): es D ≤ 4 por el rango 10 − D de la red fija.
+* **Aviso de R173:** solo 10 de los 5636 modelos tienen la red coinvariante sin raíces; en los demás el polinomio es una presentación de una permutación de bloques más un desplazamiento.
+
+Veredicto (R7916): **D = 4 se elige, no se deriva**, también en la familia de nuestro mejor contenido. No contradice ningún registro (R126, R187, R214, R173, R254 y R398 decían lo mismo en otras familias). La permutación 2·3·6 sobre A₂¹¹ queda **en reserva**; 551D40AD725A no cambia.
+
+## 212. Lecciones de herramienta de los segundos códigos
+
+1. **Quitar las direcciones de Goldstone antes de contar estados neutros sin masa** (R7811, R7828). En 0D0A9B9832EE los dos códigos locales contaban 4 o 5 con una masa falsa de 10⁻¹⁰. En 551D40AD725A la cuenta por sectores (R7827) confirma los cuatro N de R7681; la de B565D9970A05 (R7666, R7762) no se ha repasado y lleva el aviso.
+2. **El signo de un coeficiente de seis campos depende del orden de los campos en el Monte Carlo** (R7808). Hay que fijarlo con la identidad gauge, como se hizo con cuatro campos de giro. Afecta al signo de −7,040 de R7685, no a la igualdad.
+3. **Los ceros de la regla de niveles no están comprobados por integración por encima de grado 4.** A grado 6 hay ocho ceros de la regla de imágenes sin ninguna pieza del correlador en ningún orden, en la amplitud del primer código (R7807); grados 7 y 8, sin probar. R7672 lleva el aviso.
+4. **Hay ceros que ninguna regla predice.** Cuatro coeficientes de grado 6 de 0D0A9B9832EE son compatibles con cero (0,009 ± 0,014 frente a 1,32), como el décimo de grado 5 de 551D40AD725A.
+5. **Todo punto guardado lleva su diccionario de etiquetas con cargas y su W.** El punto de `real-w` nombraba 21 componentes de otra manera que la lista de campos subida y no guardaba su W (R7800); el certificado de 551d-real necesitó cuatro cambios de lectura (R7819).
+6. **La constante de Fayet-Iliopoulos en doble precisión** deja los D de Cartan a 4·10⁻¹⁸ con la constante exacta (R7805). Las cargas, en enteros exactos (R7682).
+
+## 213. Clasificación «elegidos contra reproducidos» a 26 de diciembre, segunda
+
+Regla del dueño (25 de diciembre): nada se descarta por tener números elegidos. Sustituye a la tabla de la sección 205 en las filas que repite.
+
+| contenido y punto | elegidos | reproducidos | W usada | códigos | nota |
+|---|---|---|---|---|---|
+| 551D40AD725A, carácter 39, cero de grado 7 del soporte de 34 (R7683) | 5 (dos son masas a mano) | 11 de 13 en el 5 % (A) o 15 % (B) de los sorteos; 10 o 9 en la mitad; 10 a ±2σ | **real hasta grado 5**; sorteada desde 6 | uno (el cero, leído además por un segundo evaluador) | neutrino falla; electrón sin masa a orden 7; U(1) oculta sin romper |
+| 551D40AD725A, mismo soporte, punto de las palancas (R7826) | 3 (ninguna masa a mano) | 8 de 13, fuerzas sin ajustar en 8 de 8 tiradas | real hasta grado 5; sorteada desde 6 | **uno**; falta el primer código | fallan μ, dimensión 6, up y neutrino |
+| 551D40AD725A, cero de grado 8 (R7687) | 5 | 8 de 13 | real hasta grado 5; sorteada desde 6 | uno | sin descenso propio; sin cero hallado a grado 9 |
+| 0EF54B38C4FD, carácter 16 (R7783) | 13 | 9 a 10 de 13 | **real hasta grado 5**; 500 monomios sorteados | uno | μ exactamente cero a este orden; no sigue a grado 9 |
+| 0D0A9B9832EE, carácter 41 (R7812) | 7 | 8 a 9 de 13 | **real hasta grado 5** (sin grado 5); 197 sorteados | **dos** | fuerzas, rango up y neutrinos; no sigue a grado 9 |
+| C14C91A0588D, clase 177, grado 10 | 3 (8 con cinco masas) | 7 de 13 (8) | real hasta grado 4 y regla de ceros; resto sorteado | uno | μ ≈ 10⁻⁹ GeV: léase como fallo |
+| 34D17760649D, carácter 43, grado 8 | 17 | 8 de 13 (neutrinos sin calcular) | sorteada entera | uno | sin repetir |
+| E62FC0CF2572, carácter 24, grado 8 | 9 | 6 a 8 de 13 | sorteada entera | uno | sin repetir |
+| F73D172E8E3C, carácter 76, grado 8 | 8 | 6 a 7 de 13 | sorteada entera | uno | sin repetir |
+| 551D40AD725A, punto antiguo de grado 7 | 5 | 11 de 13 en un tercio o un quinto | real hasta grado 4; **sorteada desde 5** | dos | **no es cero del W real** (R7680); solo vale para el W sorteado |
+| B565D9970A05, clase 18, grado 10 | 40 | 3 de 12 en todos los sorteos (4 en la forma del segundo código) | real hasta grado 4 y 136 valores de grado 5 y 6 | dos | el mejor certificado y el que menos reproduce |
+
+El primer vacío con W real hasta grado 5 **confirmado por dos códigos** es el de 0D0A9B9832EE. Ninguna fila pasa todo y ningún contenido se aparta.
+
+## 214. Estado y correcciones de esta tanda
+
+**Vacíos buenos: ninguno.** Todos los contenidos de la sección 213 quedan **abiertos**.
+
+**Correcciones.** (1) Los 22 registros suspendidos de la sección 199 llevan una segunda nota con fecha: el número se ha rehecho y es R7683; siguen siendo ciertos del W sorteado. R7615, R7648 y R7745, también en el título. (2) Los 13 registros del barrido ancho (R7726 a R7738) llevan la nota de que 0EF54B38C4FD y 0D0A9B9832EE están rehechos (R7780 a R7785, R7812); R7735, R7736 y R7737 quedan corregidos por R7783, R7784 y R7780. (3) R7798 corregido por R7819. (4) R7775 apoyado a grado 6 por R7685, con el aviso del signo. (5) R7672, R7666 y R7762 llevan los avisos de la sección 212. (6) R7656 confirmado por R7686; R7766 y R7773 remiten a R7813 y R7824. Ningún estado cambia.
+
+**Dudas que quedan escritas.** (1) R7682 y R7683 son de un código; la segunda evaluación (R7813) lee el mismo certificado. (2) El punto de R7824 no tiene comprobación del primer código. (3) R7827 y R7829 se registran *numerical* aunque su parte de cargas es exacta; R7814 se registra *numerical* y es una deducción de registros numéricos. (4) R7782, R7783 y R7810 se registran *heuristic* (fuerzas y protón), como R7735. (5) El sector neutro de 0D0A9B9832EE no coincide entre códigos. (6) El recuento de direcciones planas de R7814 (9 complejas) no coincide con las 20 reales de R7682 y R7820. (7) Siguen las de la sección 206.
+
+**Bloques de identificadores.** Esta sesión: R7900 a R7999 (R7900 a R7909 `551d-rsym`, en marcha; R7910 a R7916 usados; R7920 a R7929 reservados para la permutación 2·3·6). La otra sesión: R7800 a R7899 (usados hasta R7829; R7830 a R7845 en marcha).
+
+**En marcha, sin conclusiones aquí:** `551d-rsym` (soportes con simetría R exacta en 551D40AD725A) y la búsqueda de la otra sesión con μ, dimensión 6 y Yukawas en el coste.
+
+## 215. R7920 a R7925, R7928 y R7929: la permutación 2·3·6 de A₂¹¹, construida
+
+Informe `a2-11-build.md`. Motor exacto de R1120; un motor, un autor, sin revisar. Es lo que R7912 dejó en reserva.
+
+**Red y pegado (R7920).** σ = (1 2)(3 4 5)(6…11) conserva exactamente 24 códigos ternarios (búsqueda exhaustiva), en dos clases de 12 según cómo actúe sobre el pegado Z₃³. El pegado con A₂³ es único en cada clase. La clase A admite el giro derecho Z3; la B, Z6-I y Z6-II **solo intercambiando dos planos derechos** (mismos autovalores). Las rotaciones Z6 plano a plano no pegan con ningún código.
+
+**Sin desplazamiento (R7921, R7922).** Tres modelos: cierre modular < 2·10⁻¹² en 36 pares, multiplicidades enteras, N = 1, 0 taquiones, 0 anomalías. Con Z6-I y Z6-II el álgebra es SU(3)₂ × SU(3)₃ × SU(3)₆. Los tres son vectoriales, y es forzoso: −1 sobre Γ conmuta con el giro, invierte las cargas y conserva la helicidad (*symbolic*, a mano).
+
+**Desplazamientos (R7923 a R7925).** Exhaustivo en órdenes 6, 12 y 18. A orden 6 solo h = 0 cumple la igualdad de niveles; a orden 12 las 36 clases son autoconjugadas; a orden 18 ninguna de las 240 lo es, y son 9 inequivalentes por red. Las nueve se han corrido con Z6-I y dos con Z6-II; ninguna con Z3. La clase (3,1,1) conserva SU(3)₂ × SU(3)₃ × SU(3)₆ con materia neta
+
+3 (1,3,3) + 3 (1,3,6̄) + (1,10̄,1) + 2 (1,1,10),
+
+la misma (conjugada) con Z6-I y Z6-II.
+
+**Toda elección de color falla (R7929, *symbolic* sobre ese contenido).** Un homomorfismo SU(3) → SU(3)³ es en cada factor trivial, identidad o conjugación. El factor de nivel 2 no lleva materia quiral neta, así que quedan cuatro casos, contados por pesos en la prueba guardada:
+
+| color | contenido neto de color |
+|---|---|
+| SU(3)₃ | 27 (3) + (10̄) |
+| SU(3)₆ | 9 (3) + 9 (6̄) + 2 (10) |
+| diagonal de SU(3)₃ y SU(3)₆ | 3 (15̄) + 3 (6) + 6 (3̄) + (10) |
+| diagonal con uno conjugado | nada: 3 (10) + 3 (10̄) y reales |
+| SU(3)₂ solo | nada |
+
+El informe trataba las dos primeras; la cuenta a mano del coordinador sobre las diagonales queda confirmada. El modelo literal quiral queda **apartado como Modelo Estándar** y se conserva como modelo de cuerdas consistente.
+
+## 216. R7926 y R7927: el orbifold de orden 6 de E₆³A₂² con SU(3)⁷ y tres familias netas
+
+La clase (3,3,3) de orden 18 con Z6-I es, dividiendo primero por g⁶, el orbifold de orden 6 de la red de raíces E₆³A₂² con dos E₆ y dos A₂ intercambiados y cada E₆ roto a SU(3)³. Las dos construcciones coinciden sector a sector (656, 54, 216, 236, 216, 54), con el **mismo motor**. **No es una propiedad de la permutación 2·3·6** (R173 en un caso concreto).
+
+Grupo SU(3)₁³ × SU(3)₂⁴, rango 14, sin U(1) anómala. De 30 pares ordenados (color, débil) con materia común, 24 tienen materia quiral con color, y en los 24 hay una hipercarga (barrido en múltiplos de 1/3, SU(2) dentro de un solo SU(3)) que deja **exactamente tres familias netas y nada más quiral**. Con los dos a nivel 2, una elección da niveles (2, 2, 10/3) y ninguna carga fraccionaria entre los 358 fermiones de Weyl sin masa; la otra da k_Y = 22/9 y 48 estados fraccionarios. Con Z6-II el mismo desplazamiento no admite hipercarga con familias completas en el barrido (R7928).
+
+**Elegido:** la red, el giro derecho, el desplazamiento, qué SU(3) es color y cuál contiene la fuerza débil, la hipercarga. **Sin estudiar:** la ruptura de SU(3)⁷, F, D, masas, superpotencial. El 5/3 no es evidencia (R7691, R7693). D = 4 sigue elegido (R7916).
+
+## 217. R7830 a R7837 y R7905: 551D40AD725A, puntos A2, 28, 23 y 26
+
+**Reparación (R7830).** El lector de `s551d_unify.py` tomaba los coeficientes de W y los vevs antes de subir la precisión: los puntos certificados hasta el 26 de diciembre son ceros de W redondeado a 16 cifras (V ≈ 7·10⁻³⁴ con el exacto). A2 y 32 puntos finales reparados: V ≤ 8·10⁻⁶⁶, movidos ≤ 10⁻¹⁶, ninguna comprobación cambia. El bueno es A2 en `s551d_levers_points_quoted.json`; `s551d_levers_point_A2.json` queda sustituido. Los puntos anteriores de `local-551d-unify.md` están anotados, no rehechos. Al integrar se ha vuelto a pasar `s551d_levers_filecheck.py`: Σ|F|² entre 6·10⁻⁹¹ y 1,4·10⁻⁸⁸ en los cuatro puntos citados.
+
+**Primer código sobre A2 y 28 (R7905).** Mismos 185 monomios; con 48π² exacto V = 4·10⁻³⁵ y refinado 7·10⁻¹⁶³ en el mismo punto; ninguna pareja sin masa en 40 de 40 sorteos por punto. **A2:** fuerzas sin ajustar nada en 40 de 40, falta 0,10 a 0,34 (el 0,03 de R7824 es el extremo favorable); 8 de 13 en 16 de 20 (ley A) y 13 de 20 (B). **28:** 9 típico, 10 en 5 de 20 con las dos leyes.
+
+*Nota de integración sobre el 28.* Las comprobaciones 4-5 del primer código se juzgan con las masas del octete y de W3 **elegidas** y con el m_S que pide la dimensión 5. En ese recuento el 28 pasa las fuerzas y falla μ, con 5 elegidos. Con nada ajustado y m_S = 10¹¹·⁸ GeV, que es la lectura de R7834, fallan las fuerzas (1,75 a 2,44) y pasa μ (1 a 6·10¹¹ GeV): se intercambian dos comprobaciones y el total es el mismo. Leído de los cuantiles guardados, no sorteo a sorteo.
+
+**Cinco N sin masa (R7831, R7905).** Con las direcciones comidas construidas en multiprecisión: cuatro cargados bajo la U(1) oculta (9 − 5) y sin acoplo a L H_u, y el neutro (95,0), que da el Dirac (1,1 a 6,6 keV en el cero de R7682; 1,5 a 9,1 MeV en A2). Corrige la cuenta de «cuatro exactos» y la masa falsa de 60 a 250 eV.
+
+**Búsqueda con todo en el coste (R7833 a R7836, un código salvo el 28).** 32 finales certificados, ninguna masa a mano, ninguno pasa todo salvo neutrinos.
+
+| punto | elegidos | de 13 | pasa | falla |
+|---|---|---|---|---|
+| 28 | 3 | 10 en su sorteo; 9 típico | todo de 3 a 12 menos las fuerzas | fuerzas 2,46; Dirac 1,6 MeV |
+| 23 | 4 (μ a mano) | 9 | fuerzas 0,48, dimensión 5 y 6 a la vez en 4 de 8 | μ 1,6·10¹⁴ GeV, up/top 8,9·10⁻⁹, Dirac 5,3 MeV |
+| A2 | 3 | 8 | fuerzas | μ 4·10¹² GeV, dimensión 6, up/top 1,7·10⁻¹⁰, Dirac 2,3 MeV |
+| 26 (m_S = 4·10¹² GeV, fuera de la malla) | – | – | μ, dimensión 5 y 6 | fuerzas 0,54 por poco; up/top 3,3·10⁻¹⁰ |
+
+**Tensión de μ con las fuerzas (R7837).** μ ∝ (3,0)(35,1)(64,0)(65,0)(131,0) y un par L ligero ∝ (61,1)(64,0)(94,0)(131,0): comparten (64,0) y (131,0). Los monomios son reglas de selección; que dominen está visto en cuatro puntos. No es una exclusión. Que el up caiga porque cae (79,0) no está derivado: es la pregunta de `551d-joint`, en marcha.
+
+## 218. R7900 a R7904 y R7906: 551D40AD725A, soportes donde F se anula idénticamente
+
+Informe `551d-rsym.md`. Condición: cada monomio de W tiene al menos **dos** campos fuera del soporte.
+
+* **Refutados los dos soportes de R7676** (semillas 243 y 320): W = 0 pero hay cúbicos de coeficiente ±1 lineales en un campo apagado (R7900, exacto). Corrige a `551d-structure`, que solo miraba W.
+* **Ninguno a todo orden con todo (R7901).** F = 0 idénticamente, D = 0, ninguna U(1) sobrante con campos del Modelo Estándar y masa (≤ 8 vevs) para toda pareja: ninguno. **Búsqueda completa por casos con código, no demostración formal**: filtro D en doble precisión, términos aprendidos con programa entero. Supone no nulos los términos de grado 11 a 13 que las reglas permiten.
+* **Hasta grado 10, exactamente ocho** soportes maximales de 27 campos (R7902); los ocho tienen un término permitido de grado 12 y ninguno la Yukawa cúbica del top. Punto certificado V = 7·10⁻¹⁵¹: 6 elegidos contra 6 de 13 en 40 de 40 (R7906).
+* **A todo orden con dos parejas cortas (R7903).** E0 a E3, F = 0 demostrado con certificados racionales exactos; E0 y E1 conservan el top. Pasan 4 de 13. Salen de 74 hallados en una muestra: **lista parcial**. Otros tres con una sola pareja corta quedan fuera, porque sus dobletes ocultos se alinean y sobrevive una U(1) que llevan quarks y leptones.
+* **Un vev más** recupera a lo sumo una de las dos parejas (R7904).
+
+Nada de esto excluye vacíos por cancelación entre términos (R7682, R7824), que siguen siendo los mejores.
+
+## 219. El término D de la raíz oculta que faltaba en los filtros
+
+`551d-rsym` vio que su filtro D usaba solo las 14 cargas U(1). En 551D40AD725A actúa además una raíz oculta (8 dobletes) y D = 0 pide que las longitudes de los dobletes cierren un polígono. Es la misma omisión que R7153 y R7171 encontraron en los puntos publicados. Leído el código de los demás filtros:
+
+| registro | qué filtro | efecto |
+|---|---|---|
+| R7651, R7655 (`climb_551d.py`) | `flat_point` con las 14 cargas | 9 conjuntos y 16 soportes son cotas superiores; lo resuelto no cambia |
+| R7670, R7671, R7676 (`structure_551d.py cone`) | programa lineal con las 14 cargas | las listas D-planas son condiciones necesarias; que ninguna pase la prueba de toro sigue en pie; las 138 son cota superior |
+| R7636 (`c14c_chosen.py`) | cargas; faltan 2 raíces ocultas | 744 soportes, cota superior; los 859 ceros no cambian |
+| R7682, R7687, R7824, R7830 y los certificados de `chosen_551d`, `real_551d`, `c14c` | todos los generadores | sin efecto |
+
+Un filtro más débil solo deja pasar de más: las negativas («ningún soporte») se mantienen y las cuentas positivas son cotas superiores. Los registros de otros contenidos que ya dicen «solo Cartan» (R6942 a R6944, R6985, R7113, R7310, R7315, R7384, R7442) no se tocan.
+
+## 220. Clasificación «elegidos contra reproducidos» a 26 de diciembre, tercera
+
+Sustituye a la de la sección 213 en las filas que repite. Regla del dueño: nada se descarta por tener números elegidos.
+
+| contenido y punto | elegidos | reproducidos | fracción de sorteos | W usada | códigos |
+|---|---|---|---|---|---|
+| 551D40AD725A, cero de grado 7 (R7683) | 5 (dos masas a mano) | 11 de 13 | 5 % (A), 15 % (B); 10 o 9 en la mitad | real hasta grado 5, sorteada desde 6 | uno (y segunda lectura) |
+| 551D40AD725A, punto 28 (R7834, R7905) | 3 | 9 de 13; 10 | 11 de 20; 5 de 20 (las dos leyes) | igual | **dos** (con la nota de la sección 217) |
+| 551D40AD725A, punto 23 (R7833) | 4 (μ a mano) | 9 de 13 | fuerzas y protón juntos, 4 de 8 | igual | uno |
+| 551D40AD725A, punto A2 (R7824, R7905) | 3 | 8 de 13 | 16 de 20 (A), 13 de 20 (B) | igual | **dos** |
+| 551D40AD725A, cero de grado 8 (R7687) | 5 | 8 de 13 | – | igual | uno |
+| 551D40AD725A, lista 0 de R7902 (R7906) | 6 | 6 de 13 | 40 de 40 | el cero no depende de W hasta grado 10; masas sorteadas | uno |
+| 551D40AD725A, E0 y E1 (R7906) | los comunes y dos parejas sin masa | 4 de 13 | 40 y 38 de 40 | el cero no depende de W | uno |
+| 0EF54B38C4FD, carácter 16 (R7783) | 13 | 9 a 10 de 13 | – | real hasta grado 5 | uno |
+| 0D0A9B9832EE, carácter 41 (R7812) | 7 | 8 a 9 de 13 | – | real hasta grado 5 | **dos** |
+| C14C91A0588D, clase 177, grado 10 | 3 (8 con cinco masas) | 7 de 13 (8) | 100 de 100 | real hasta grado 4 y regla de ceros | uno |
+| 34D17760649D, carácter 43, grado 8 | 17 | 8 de 13 | – | sorteada entera | uno |
+| E62FC0CF2572, carácter 24, grado 8 | 9 | 6 a 8 de 13 | – | sorteada entera | uno |
+| F73D172E8E3C, carácter 76, grado 8 | 8 | 6 a 7 de 13 | – | sorteada entera | uno |
+| B565D9970A05, clase 18, grado 10 | 40 | 3 de 12 | todos | real hasta grado 4 y 136 valores de grado 5 y 6 | dos |
+
+El orbifold E₆³A₂² de la sección 216 no entra: sin vacío ni masas.
+
+## 221. Estado, correcciones y trabajo abierto
+
+**Vacíos buenos: ninguno.** Todos los contenidos de la tabla siguen **abiertos**. La permutación literal quiral, apartada como Modelo Estándar (R7929). El modelo E₆³A₂² con SU(3)⁷, abierto.
+
+**Correcciones a registros (29 con nota (c), ningún estado cambia).** R7676 corregido por R7900 (también en el título). R7824 a R7829: punto reparado y comprobado por el primer código; cinco N, no cuatro. R7768 a R7774, R7813, R7815, R7817, R7820, R7822 y R7823: certificados con W redondeado. R7683: Dirac 1200 a 6600 eV. R7651, R7655, R7670, R7671, R7636: filtro D incompleto. R7912 y R7916: construido.
+
+**La otra sesión ha terminado** por orden del dueño; esta línea sigue sola. Trabajo abierto:
+
+1. `551d-joint` (R7930 a R7939), **en marcha, sin conclusiones aquí**: si las ecuaciones obligan a (79,0) a caer; búsqueda desde el punto 26 con m_S por encima de 10¹¹·⁸ GeV en el coste; la dirección que baja la masa de Dirac; y las 9 direcciones planas complejas de R7814 contra las 20 reales de R7682 y R7820.
+2. `su3-7-breaking` (R7940 a R7949), en cola: la ruptura de SU(3)⁷.
+3. Sector neutro de 0D0A9B9832EE: no coincide entre los dos códigos (2c7a1b60 y b10009fa).
+4. Ramas parciales de la otra sesión, paradas el 25 de diciembre y **no integradas**: `local-parity-ceiling` 2552857b, `local-lean-fine` b9c2f419, `local-other-torsions` 484f8190, `local-det192-filters` 6436fed6, `local-mu-nogo` (parte 2) 5aec7aec, `local-wide2b` 67be603a, `local-wide-20` 61763f7d.
+
+**Dudas que quedan escritas.** (1) R7920 a R7928 son de un solo motor. (2) R7901 depende de coeficientes no conocidos de grado 11 a 13. (3) El recuento del 28 entre códigos (sección 217) está leído de cuantiles. (4) R7903 se registra *symbolic* por F = 0; su D = 0 es numérico. (5) R5032 a R5036 existen solo en `model/opus-5.5-b`. (6) Siguen las de la sección 214 no citadas aquí.
+
+**Bloques de identificadores.** R7838 a R7899 y R7950 a R7999, libres de esta sesión; R7907 a R7909 y R7917 a R7919, sin usar; R7930 a R7949, reservados como arriba.
 
 ## Qué no dice esta nota
 
@@ -3154,4 +4227,16 @@ El motor `lr_check_engine.py` y `wide2.json` están en ramas sin integrar. Infor
 
 ## Siguiente paso
 
-(Contenido 37, sección 154) F = 0 término a término en el conjunto de 39 vevs con B + L − 2Y y, si sale, andar por F = D = 0 hasta grado 7 mirando μ, los pares y las fuerzas. (B8CDD4279DA2, sección 153) El mismo programa con el Higgs ligero como mezcla de varios dobletes hasta orden 7: es lo que R6994 deja abierto. (Lista (a), sección 149) C14C91A0588D, 9096D4D703C8 y C4FEBEC13A70: primero el techo, después el paseo. (Contenidos 47 y 27, sección 144) En la trialidad bariónica plana con cero N: masas de Majorana con términos reales y órdenes de QLd, LLe y LH_u. (Contenido 28, sección 145) Protón y familias en el vacío de grado 7 de R7007, con `score(d)`. (Rango 18, sección 147) Pasar los aciertos 18 de E4B 576/108/72 y 3 de E4A 6912/90/6 por `rank12_check_spectrum.py`. (Contenido 28, sección 150) Andar solo por conjuntos cuya W sea cero a todo orden, o que resuelvan un W no nulo, y medir cuánto se mueven al subir un grado. Rama `a2cubed-28-cone`. (Z₃ × Z₆ con δ) Filtros 4 a 7 del espectro de 47 pares y la red 15 entera. (A6 (1, 2)) Terminar el caso H₅ con W = 0 (`z3xz6_tops.py`); si no sale, paridades de orden 4 y 6. (Det 192, en reserva) En 28:684, el caso del H_u mezcla con masas de seis vevs o menos (`det192_28_684_mu.py`). (Paridad) Buscar tres familias con N = 1 solo donde k_P es impar y k = 0 (sección 103). (Hermanos) `tuned(s)` de `e6_siblings_top.py` sobre los 64 toros de (3, 6), con top de una familia y un Higgs ligero; si no sale en todos, se cierra. (S5c) Aparcado: solo se reabre con otro toro en el que δ, con el factor de R6202, baje de 0,5 con y_t ≥ 0,3. (2532) Repetir con puntos simétricos los nodos con τ₂ > 1,5 de R6124. (P2) El cuártico de cuerda entre un escalar neutro de θ² y uno de cada extremo, en P2: ¿sale +q·q con uno y −q·q con el otro (sección 85)? Si sale, buscar valles sin hipermultipletes ligeros. (000000) Las masas exactas de θ³ (sección 77) en P2 = (0,165; 4,6,0), en un punto racional cercano a su valle: ¿siguen positivos todos los escalares con carga? (0000) En V18 (sección 83): el condensado del SU(3) oculto con |z| = 0,35–0,60. ¿Caen m₃/₂ y la masa del tercer par D–dᶜ cerca de 10¹¹ GeV? Después, las tres fuerzas a dos lazos con esas masas. (000b) El contacto |χ|²|A|² del 2532 (sección 72), con dos campos de θ²h; después, la masa de los eᶜ con un A neutro y su par (227, 248) encendidos. (00) Vacío I de S con un N encendido (sección 68): qué campo fuera de las condiciones D abre L L_H eᶜ sin abrir uᶜdᶜdᶜ; después, el signo de la masa blanda de N. (1) Las masas a un lazo de los escalares de los extremos del 610 (sección 64): Higgs, squarks y tripletes (3,1), y las direcciones planas del punto fraccionario con n = 0. Después, el término cuártico que mezcla los dos lados del 610, para el conjunto de 3 vevs de la sección 61. (1b) El modelo 2532: la parte sin polo de la masa a un lazo de los tres escalares de θ³h con T = −24 y del que tiene W = 6 (sección 62), con la función a dos puntos de los campos de torsión Z₂ en el toro. Decide si W se rompe. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.
+**Lo primero (sección 216).** Decidir si el modelo E₆³A₂² con SU(3)⁷ rompe a SU(3) × SU(2) × U(1)_Y: listar los campos sin masa neutros bajo el Modelo Estándar (color X₁, débil en X₂, la hipercarga con niveles (2, 2, 10/3) de `a2_11_sm.py`), y buscar D = 0 con **todos** los generadores de SU(3)⁷; no hay U(1) anómala, así que son direcciones planas. Después, compararlo con sus posibles hijos por un segundo Z₃ entre los 400 modelos de R7691, y un segundo código para el espectro. **(551D40AD725A, sección 217)** Terminar `551d-joint`: ¿obligan F y D a que (79,0) caiga?, y una búsqueda local desde el punto 26 con m_S por encima de 10¹¹·⁸ GeV y todo en el coste. **(551D40AD725A, sección 218)** Tabla finita de dos campos más sobre E0 y E1 (unas 1400 parejas, `rsym_551d_third.py` ampliado), empezando por E0 + (57,0), quedándose con las que rompan F a grado ≥ 9. **(0D0A9B9832EE)** Comparar entre los dos códigos, entrada a entrada, el bloque e impar y las entradas L H_u N. **(Permutación literal, sección 215)** Los desplazamientos de orden 18 con el giro derecho Z3, sin prioridad.
+
+Anteriores (26 de diciembre, segunda entrada): **Lo primero (sección 208).** Comprobar con el primer código y cargas enteras exactas el punto `agents/opus-5.5-high/data/s551d_levers_point_A2.json`: F = D = 0 con el W del certificado `real_551d_cert_Z0_A0_degree7.json.gz` (`real_551d_mp.py cert`), masas de todas las parejas en multiprecisión, las fuerzas sin ajustar nada con m_S = 10¹¹ GeV y las trece comprobaciones. **(551D40AD725A, sección 207)** Descenso conjunto a grado 8 desde el cero certificado del soporte reducido, con tiempo largo: `python real_551d.py descend X.pkl data/real_551d_support_degree8.jsonl "without (64, 0);(113, 0)" 1800 desc8.jsonl`, luego `real_551d_mp.py cert` y `SIX=1 … checks … 20 200 8`; después, qué campo apagar para quitar la ecuación de un término de grado 9. **(Regla de cuatro, sección 211)** Construir el modelo de la permutación 2·3·6 sobre A₂¹¹ con el giro derecho Z6-II o Z6-I sobre A₂³: igualdad de niveles en todos los sectores con el levantamiento de g, y solo el espectro sin masa y las anomalías (R7920 a R7929). **(0D0A9B9832EE, sección 209)** Fijar con la identidad gauge el signo de los coeficientes de seis campos y calcular los 26 monomios de grado 6 que la regla no anula; comparar entre los dos códigos, entrada a entrada, el bloque e impar y las entradas L H_u N sobre los singletes sin masa. **(Herramientas, sección 212)** Quitar las direcciones de Goldstone con los vevs de 40 cifras en `s551d_checks.count`; repasar con esa regla el neutrino de B565D9970A05; guardar con cada punto su diccionario de etiquetas y su W. **(Lista de comprobaciones)** Poner un suelo a μ.
+
+Anteriores (26 de diciembre, primera entrada): **Lo primero (secciones 199 y 200).** Terminar `551d-real`: el descenso de grado 7 de 551D40AD725A, carácter 39, con el W real hasta grado 5 (los diez coeficientes de `data/structure_551d_degree5.json`, el nulo puesto a cero y a ±2σ) y los 76 ceros fuera (`ZEROS=zeros5.json`, `chosen_551d_descent.py`), desde el punto guardado con (112,0) apagado y con (69,0) apagado; todas las cuentas de «sin masa» y el neutrino en multiprecisión; si hay cero, `structure_551d.py decisive` y `approx` sobre él y `s551d_unify.py all` (sección 200). **(Coeficiente nulo)** 10⁸ muestras más con `structure_551d_five_high.py` y buscar la razón del cero. **(R7775)** Calcular el coeficiente de grado 6 de (3,0)(35,1)(48,0)(111,0) para el octete y para W3: si son iguales, el cociente es 1. **(B565D9970A05, sección 201)** Neutrino convergido: N N y L H_u N al mismo grado en los dos códigos, en multiprecisión, sobre un mismo certificado de `b565-redo`; descenso con el top y μ exigidos en los seis sorteos de masas y la mediana como coste. **(Barrido ancho, sección 202)** Esperar a `local-real-w` antes de usar ninguna fila. **(Lista de comprobaciones)** Poner un suelo a μ.
+
+Anteriores (25 de diciembre, quinta entrada): **Lo primero (secciones 193 y 194).** Rehacer la tabla de la clase 18 de B565D9970A05 con `RULE_I=exact b565_walk.py table ../data/b565_classes.json 18 T.pkl 10 8 7 6 6` (unos 25 minutos), aplicar los ceros con `exact_higher_apply.py` y repetir μ, las doce comprobaciones y la cuenta de direcciones planas con los 3880 términos de masa dentro; después, el descenso conjunto **desde el vacío de grado 10**, que es el punto que aguanta, con μ y el peso del top en el coste. **(551D40AD725A, sección 192)** Repetir la subida a grados 8 a 10 con las tablas completas, calcular las masas de Majorana de los dos N sin masa a 6 y 7 vevs en un punto que sea cero a ese grado, y sus umbrales de cuerda. **(Regla I, sección 193)** B8CDD4279DA2: rehacer la tabla y pasar `vacua_recheck.py` por los puntos guardados; factorizar el núcleo por factor simple en `hidden_exact.py` para cerrar los tres techos no decididos; comparar la prueba de invariante de `a2cubed_orders` con la exacta. **(Coeficientes, sección 195)** La lista de integrales maestras por grado y la suma de signos de la red para los grados 8 a 10. **(E62FC0CF2572, sección 197)** Recontar R7463 con la regla corregida.
+
+Anteriores (25 de diciembre, cuarta entrada): **Lo primero (secciones 186 y 187).** En la rama del primer vacío de la clase 18 de B565D9970A05, buscar un punto donde los tres pares d ligeros pesen 10¹⁵ GeV o más con el top y los demás pares como están; `chosen_review_forces.py` y `chosen_review_proton.py` dan la cuenta de cada punto en 12 segundos. Si existe, la lectura libre (11 de 13) pasa a ser un punto de verdad. **(551D40AD725A, sección 185)** Subir su segundo punto a grado 7, separar por sabores el coeficiente de QQQL y calcular dimensión 6 y neutrinos. **(Signos, sección 188)** El polo del vector sin masa en un cuártico T T T̄ T̄ con `higher_couplings_exchange.py`: es la prueba que falta para dar el signo por fijado. **(Sin supersimetría, sección 185)** Guardar los finales con F o D distinta de cero de un paseo y minimizar V entera con 34 cifras.
+
+Anteriores (25 de diciembre, tercera entrada): **Lo primero (B565D9970A05, sección 179).** Resolver la clase 18 a grado 9 con W escrito en combinaciones invariantes del grupo oculto (las 2 o las 29 de los vacíos de `data/b565_top_rule_vacua.json` y las nuevas de grado 9), pidiendo F = 0 sobre ellas; si sale un cero con todos los pares con masa, repetir la tabla con cinco sorteos, y si no, andar las clases 7, 5 y 17. **(E62FC0CF2572, sección 180)** En la rama donde cinco contracciones ocultas valen cero, ver si algún invariante de más de 8 vevs da masa a los dos pares d; y si hay otra rama, con los 58 campos y esas contracciones distintas de cero, que cumpla F = 0 a grado 9. Si las dos respuestas son no, se aparta. **(E16B8B00F3E2, sección 181)** Esperar a `e16b-couplings` y a `local-hidden-invariants`. **(Aviso de la sección 179)** Rehacer con invariantes ocultos la condición F de R7344 (27), R7301 y R7302 (9096D4D703C8) y R7372. **(Todo vacío nuevo)** Afinar con `vacua_recheck.py` a V < 10⁻⁵⁰ y contar los generadores sin romper antes de publicar masas. **(Contenido 28, sección 178)** Solo si alguien lo retoma: con φ106 = φ107 = 0, ¿está la masa del sextete en el ideal de las ecuaciones F a grado bajo? **(551D40AD725A, sección 182)** En el soporte de los vacíos afinados, el primer grado en que se pierde el peso común.
+
+Anteriores: (Contenido 27, sección 164) Decidir F = 0 con W ≠ 0 hasta grado 8 en las clases 2 y 6, usando desde el principio el filtro «ningún término de W encendido, o sin pesos comunes» de `triality_old_weights.py`; solo después, resolver con V < 10⁻³⁰. (Higgs ligero, sección 158) El mismo filtro a los conjuntos con cero holomorfo de `local-zero-scan`, cuando otro código los haya comprobado; y buscar códigos izquierdos simétricos al cambiar los planos 1 y 2, que darían W → −W (`local-plane-exchange`). (FC476E787E1E, sección 163) Programa con F = 0 término a término en la clase que pasa el techo, antes de andar. (C14C91A0588D) Sustituir los puntos de `a2cubed_alist_flatcheck.json` en la prueba de `alist_symmetry.py`. (0:2:1, sección 159) Agotar el árbol de cuatro vevs sin pares d a v_R. (Contenido 28, sección 145) Protón y familias en el vacío de grado 7 de R7007, con `score(d)`. (Rango 18, sección 147) Pasar los aciertos 18 de E4B 576/108/72 y 3 de E4A 6912/90/6 por `rank12_check_spectrum.py`. (Contenido 28, sección 150) Andar solo por conjuntos cuya W sea cero a todo orden, o que resuelvan un W no nulo, y medir cuánto se mueven al subir un grado. Ver la sección 165. (Z₃ × Z₆ con δ) Filtros 4 a 7 del espectro de 47 pares y la red 15 entera. (A6 (1, 2)) Terminar el caso H₅ con W = 0 (`z3xz6_tops.py`); si no sale, paridades de orden 4 y 6. (Det 192, en reserva) En 28:684, el caso del H_u mezcla con masas de seis vevs o menos (`det192_28_684_mu.py`). (Paridad) Buscar tres familias con N = 1 solo donde k_P es impar y k = 0 (sección 103). (Hermanos) `tuned(s)` de `e6_siblings_top.py` sobre los 64 toros de (3, 6), con top de una familia y un Higgs ligero; si no sale en todos, se cierra. (S5c) Aparcado: solo se reabre con otro toro en el que δ, con el factor de R6202, baje de 0,5 con y_t ≥ 0,3. (2532) Repetir con puntos simétricos los nodos con τ₂ > 1,5 de R6124. (P2) El cuártico de cuerda entre un escalar neutro de θ² y uno de cada extremo, en P2: ¿sale +q·q con uno y −q·q con el otro (sección 85)? Si sale, buscar valles sin hipermultipletes ligeros. (000000) Las masas exactas de θ³ (sección 77) en P2 = (0,165; 4,6,0), en un punto racional cercano a su valle: ¿siguen positivos todos los escalares con carga? (0000) En V18 (sección 83): el condensado del SU(3) oculto con |z| = 0,35–0,60. ¿Caen m₃/₂ y la masa del tercer par D–dᶜ cerca de 10¹¹ GeV? Después, las tres fuerzas a dos lazos con esas masas. (000b) El contacto |χ|²|A|² del 2532 (sección 72), con dos campos de θ²h; después, la masa de los eᶜ con un A neutro y su par (227, 248) encendidos. (00) Vacío I de S con un N encendido (sección 68): qué campo fuera de las condiciones D abre L L_H eᶜ sin abrir uᶜdᶜdᶜ; después, el signo de la masa blanda de N. (1) Las masas a un lazo de los escalares de los extremos del 610 (sección 64): Higgs, squarks y tripletes (3,1), y las direcciones planas del punto fraccionario con n = 0. Después, el término cuártico que mezcla los dos lados del 610, para el conjunto de 3 vevs de la sección 61. (1b) El modelo 2532: la parte sin polo de la masa a un lazo de los tres escalares de θ³h con T = −24 y del que tiene W = 6 (sección 62), con la función a dos puntos de los campos de torsión Z₂ en el toro. Decide si W se rompe. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.

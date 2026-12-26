@@ -1,0 +1,385 @@
+{
+ "W": {
+  "3": {
+   "pass G S H P N": 21,
+   "inside, whole group": 21,
+   "inside, without the hypercharged root": 21,
+   "inside, operators of the certificate on the 74": 21,
+   "whole differs from certificate operators on": 0,
+   "neutral differs from certificate operators on": 0,
+   "dimension of the invariants (certificate operators)": 11
+  },
+  "4": {
+   "pass G S H P N": 62,
+   "inside, whole group": 62,
+   "inside, without the hypercharged root": 62,
+   "inside, operators of the certificate on the 74": 62,
+   "whole differs from certificate operators on": 0,
+   "neutral differs from certificate operators on": 0,
+   "dimension of the invariants (certificate operators)": 8
+  },
+  "5": {
+   "pass G S H P N": 10,
+   "inside, whole group": 10,
+   "inside, without the hypercharged root": 10,
+   "inside, operators of the certificate on the 74": 10,
+   "whole differs from certificate operators on": 0,
+   "neutral differs from certificate operators on": 0,
+   "dimension of the invariants (certificate operators)": 3
+  },
+  "6": {
+   "pass G S H P N": 248,
+   "inside, whole group": 242,
+   "inside, without the hypercharged root": 242,
+   "inside, operators of the certificate on the 74": 242,
+   "whole differs from certificate operators on": 0,
+   "neutral differs from certificate operators on": 0,
+   "dimension of the invariants (certificate operators)": 25
+  },
+  "7": {
+   "pass G S H P N": 732,
+   "inside, whole group": 712,
+   "inside, without the hypercharged root": 712,
+   "inside, operators of the certificate on the 74": 712,
+   "whole differs from certificate operators on": 0,
+   "neutral differs from certificate operators on": 0,
+   "dimension of the invariants (certificate operators)": 44
+  },
+  "8": {
+   "pass G S H P N": 2752,
+   "inside, whole group": 2584,
+   "inside, without the hypercharged root": 2584,
+   "inside, operators of the certificate on the 74": 2584,
+   "whole differs from certificate operators on": 0,
+   "neutral differs from certificate operators on": 0,
+   "dimension of the invariants (certificate operators)": 167
+  },
+  "9": {
+   "pass G S H P N": 6405,
+   "inside, whole group": 5935,
+   "inside, without the hypercharged root": 5935,
+   "inside, operators of the certificate on the 74": 5935,
+   "whole differs from certificate operators on": 0,
+   "neutral differs from certificate operators on": 0,
+   "dimension of the invariants (certificate operators)": 315
+  },
+  "10": {
+   "pass G S H P N": 23382,
+   "inside, whole group": 18409,
+   "inside, without the hypercharged root": 18409,
+   "inside, operators of the certificate on the 74": 18409,
+   "whole differs from certificate operators on": 0,
+   "neutral differs from certificate operators on": 0,
+   "dimension of the invariants (certificate operators)": 885
+  }
+ },
+ "hidden multiplets (size: number), whole group; without the hypercharged root": [
+  {
+   "1": 122,
+   "2": 36,
+   "4": 2,
+   "6": 4,
+   "3": 10
+  },
+  {
+   "1": 150,
+   "2": 22,
+   "4": 2,
+   "6": 4,
+   "3": 10
+  }
+ ],
+ "tensors": {
+  "terms": 177736,
+  "nine first tensors": 97888,
+  "whole and neutral differ on": 285,
+  "of them by tensor": {
+   "Me": 24,
+   "ye": 261
+  },
+  "nine: flagged": 13147,
+  "nine: inside (whole)": 89952,
+  "nine: flagged, inside, legs hidden singlets": 4524,
+  "nine: flagged, inside, a leg with hidden charge": 1648,
+  "nine: not flagged, outside": 961,
+  "nine: terms with a leg with hidden charge": 17586,
+  "by tensor: terms, flagged, inside (whole), flagged and inside, unflagged and outside": {
+   "MQ": [
+    858,
+    176,
+    710,
+    52,
+    24
+   ],
+   "Md": [
+    26941,
+    4180,
+    24899,
+    2246,
+    108
+   ],
+   "Me": [
+    7820,
+    1237,
+    6787,
+    364,
+    160
+   ],
+   "ML": [
+    12395,
+    2429,
+    10786,
+    916,
+    96
+   ],
+   "MW3": [
+    1140,
+    0,
+    1113,
+    0,
+    27
+   ],
+   "Moctet": [
+    1140,
+    0,
+    1113,
+    0,
+    27
+   ],
+   "yu": [
+    3149,
+    438,
+    2935,
+    248,
+    24
+   ],
+   "yd": [
+    23852,
+    2847,
+    22543,
+    1610,
+    72
+   ],
+   "ye": [
+    20593,
+    1840,
+    19066,
+    736,
+    423
+   ],
+   "A": [
+    2501,
+    245,
+    2264,
+    64,
+    56
+   ],
+   "Ap": [
+    2339,
+    190,
+    2209,
+    60,
+    0
+   ],
+   "B": [
+    14895,
+    1303,
+    14420,
+    840,
+    12
+   ],
+   "Bp": [
+    10451,
+    1463,
+    9949,
+    1018,
+    57
+   ],
+   "F": [
+    1016,
+    36,
+    916,
+    12,
+    76
+   ],
+   "R": [
+    1477,
+    1092,
+    1302,
+    924,
+    7
+   ],
+   "MN": [
+    28461,
+    2251,
+    27318,
+    1120,
+    12
+   ],
+   "yn": [
+    18708,
+    779,
+    18177,
+    248,
+    0
+   ]
+  },
+  "by tensor and total degree: inside (whole)": {
+   "MQ": {
+    "3": 1,
+    "6": 6,
+    "7": 2,
+    "8": 36,
+    "9": 89,
+    "10": 576
+   },
+   "Md": {
+    "3": 2,
+    "4": 1,
+    "5": 17,
+    "6": 62,
+    "7": 190,
+    "8": 1116,
+    "9": 5163,
+    "10": 18348
+   },
+   "Me": {
+    "3": 5,
+    "4": 2,
+    "5": 4,
+    "6": 31,
+    "7": 62,
+    "8": 372,
+    "9": 791,
+    "10": 5520
+   },
+   "ML": {
+    "3": 1,
+    "4": 2,
+    "5": 2,
+    "6": 63,
+    "7": 72,
+    "8": 762,
+    "9": 2245,
+    "10": 7639
+   },
+   "MW3": {
+    "7": 41,
+    "8": 228,
+    "9": 252,
+    "10": 592
+   },
+   "Moctet": {
+    "7": 41,
+    "8": 228,
+    "9": 252,
+    "10": 592
+   },
+   "yu": {
+    "3": 1,
+    "5": 1,
+    "6": 6,
+    "7": 22,
+    "8": 250,
+    "9": 687,
+    "10": 1968
+   },
+   "yd": {
+    "3": 2,
+    "4": 6,
+    "5": 6,
+    "6": 21,
+    "7": 230,
+    "8": 1255,
+    "9": 4729,
+    "10": 16294
+   },
+   "ye": {
+    "3": 4,
+    "4": 4,
+    "5": 6,
+    "6": 38,
+    "7": 86,
+    "8": 468,
+    "9": 3370,
+    "10": 15090
+   },
+   "A": {
+    "3": 1,
+    "6": 6,
+    "7": 14,
+    "8": 290,
+    "9": 577,
+    "10": 1376
+   },
+   "Ap": {
+    "5": 2,
+    "7": 41,
+    "8": 32,
+    "9": 398,
+    "10": 1736
+   },
+   "B": {
+    "4": 5,
+    "5": 5,
+    "6": 2,
+    "7": 160,
+    "8": 913,
+    "9": 3286,
+    "10": 10049
+   },
+   "Bp": {
+    "4": 2,
+    "5": 8,
+    "6": 11,
+    "7": 45,
+    "8": 590,
+    "9": 2020,
+    "10": 7273
+   },
+   "F": {
+    "8": 36,
+    "9": 0,
+    "10": 880
+   },
+   "R": {
+    "9": 384,
+    "10": 918
+   },
+   "MN": {
+    "3": 57,
+    "4": 106,
+    "5": 136,
+    "6": 1518,
+    "7": 4191,
+    "8": 21310
+   },
+   "yn": {
+    "4": 3,
+    "5": 13,
+    "6": 240,
+    "7": 669,
+    "8": 3292,
+    "9": 13960
+   }
+  },
+  "largest block, blocks (whole)": [
+   1296,
+   8517
+  ],
+  "theirs, nine tensors (rule_i_audit_b565_nine_tensors.json)": {
+   "terms": 97888,
+   "flagged by the shortcut": 13147,
+   "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 3384,
+   "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 2788,
+   "(a) not flagged, outside every invariant": 961,
+   "(c) terms whose legs are neutral under the hidden roots without hypercharge": 80302,
+   "(b) flagged, vevs inside an invariant of the stored operators, legs hidden singlets": 3384,
+   "(b) and not (a)": 0,
+   "(a) and not (b)": 0,
+   "(c) flagged, vevs inside an invariant of the stored operators, legs charged only under a root with hypercharge": 1140,
+   "(c) of these, inside an invariant of the whole group with the legs": 1140,
+   "(c) flagged, vevs outside, but the whole term inside an invariant with the legs": 0
+  }
+ }
+}

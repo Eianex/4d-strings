@@ -1,0 +1,186 @@
+{
+ "cases of each row": {
+  "Q row 0": 7,
+  "d odd row 0": 111,
+  "d odd row 1": 86,
+  "d even row 0": 76,
+  "d even row 1": 87,
+  "d even row 2": 213,
+  "d even row 3": 124,
+  "d even row 4": 99,
+  "d even row 5": 190,
+  "d even column 0": 48,
+  "d even column 1": 191,
+  "d even column 2": 157,
+  "d even column 3": 99,
+  "d even column 4": 206,
+  "d even column 5": 78,
+  "L row 0": 107,
+  "L row 1": 107,
+  "e row 0": 16,
+  "e row 1": 43,
+  "W3 row 0": 12,
+  "W3 column 0": 12,
+  "octet row 0": 12,
+  "octet column 0": 12
+ },
+ "steps": [
+  {
+   "row": "Q row 0",
+   "unions": 7,
+   "tested": 7,
+   "left": 7,
+   "terms learnt": 0,
+   "seconds": 22.644140005111694
+  },
+  {
+   "row": "W3 row 0",
+   "unions": 21,
+   "tested": 21,
+   "left": 21,
+   "terms learnt": 0,
+   "seconds": 25.72871494293213
+  },
+  {
+   "row": "d even column 5",
+   "unions": 21,
+   "tested": 21,
+   "left": 21,
+   "terms learnt": 0,
+   "seconds": 33.735682010650635
+  },
+  {
+   "row": "W3 column 0",
+   "unions": 21,
+   "tested": 21,
+   "left": 21,
+   "terms learnt": 0,
+   "seconds": 41.74080181121826
+  },
+  {
+   "row": "octet row 0",
+   "unions": 21,
+   "tested": 21,
+   "left": 21,
+   "terms learnt": 0,
+   "seconds": 49.95332455635071
+  },
+  {
+   "row": "octet column 0",
+   "unions": 21,
+   "tested": 21,
+   "left": 21,
+   "terms learnt": 0,
+   "seconds": 57.96712803840637
+  },
+  {
+   "row": "d even row 4",
+   "unions": 64,
+   "tested": 64,
+   "left": 56,
+   "terms learnt": 9,
+   "seconds": 68.82999968528748
+  },
+  {
+   "row": "e row 0",
+   "unions": 105,
+   "tested": 105,
+   "left": 87,
+   "terms learnt": 10,
+   "seconds": 90.21495866775513
+  },
+  {
+   "row": "e row 1",
+   "unions": 198,
+   "tested": 198,
+   "left": 173,
+   "terms learnt": 14,
+   "seconds": 117.62818765640259
+  },
+  {
+   "row": "d odd row 1",
+   "unions": 365,
+   "tested": 365,
+   "left": 222,
+   "terms learnt": 40,
+   "seconds": 157.50210690498352
+  },
+  {
+   "row": "d even row 0",
+   "unions": 384,
+   "tested": 384,
+   "left": 228,
+   "terms learnt": 95,
+   "seconds": 196.52441835403442
+  },
+  {
+   "row": "d even column 4",
+   "unions": 280,
+   "tested": 280,
+   "left": 170,
+   "terms learnt": 143,
+   "seconds": 227.90680265426636
+  },
+  {
+   "row": "d even column 0",
+   "unions": 316,
+   "tested": 316,
+   "left": 216,
+   "terms learnt": 202,
+   "seconds": 261.1786093711853
+  },
+  {
+   "row": "d even row 5",
+   "unions": 346,
+   "tested": 346,
+   "left": 207,
+   "terms learnt": 315,
+   "seconds": 294.5120675563812
+  },
+  {
+   "row": "d even row 1",
+   "unions": 330,
+   "tested": 330,
+   "left": 178,
+   "terms learnt": 389,
+   "seconds": 327.14645290374756
+  },
+  {
+   "row": "d even row 3",
+   "unions": 278,
+   "tested": 278,
+   "left": 105,
+   "terms learnt": 420,
+   "seconds": 358.8194706439972
+  },
+  {
+   "row": "d even column 3",
+   "unions": 124,
+   "tested": 124,
+   "left": 66,
+   "terms learnt": 526,
+   "seconds": 380.95675468444824
+  },
+  {
+   "row": "L row 0",
+   "unions": 47,
+   "tested": 47,
+   "left": 28,
+   "terms learnt": 530,
+   "seconds": 396.3684103488922
+  },
+  {
+   "row": "d even column 1",
+   "unions": 0,
+   "tested": 0,
+   "left": 0,
+   "terms learnt": 530,
+   "seconds": 401.82775378227234
+  }
+ ],
+ "complete": true,
+ "cases left after every row": 0,
+ "cases closed by the tree": 0,
+ "supports found": [],
+ "seconds": 401.8283293247223
+}

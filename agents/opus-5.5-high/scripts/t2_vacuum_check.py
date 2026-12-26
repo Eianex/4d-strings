@@ -1,4 +1,4 @@
-# ruff: noqa: E501
+# ruff: noqa: E501, E741, E731, UP031, B007, F841
 """Second code for T1 and T2 (task t2-vacuum): spectrum, anomalies and cubic top from the glue code of A3^8, without strings4d.
 
 Left lattice: A3^8 in R^32 with the octacode-type glue [3(2001011)] generated here.  The model definition is read from data/t2_vacuum_defs.json

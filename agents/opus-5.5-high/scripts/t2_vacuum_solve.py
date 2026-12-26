@@ -1,4 +1,4 @@
-# ruff: noqa: E501
+# ruff: noqa: E501, E741, E731, UP031, B007
 """D = F = 0 at small vevs for one R-symmetric set S of T1 or T2 (task t2-vacuum).
 
 W restricted to one field outside S: every monomial S^(n-1) x allowed by the exact rules up to degree N (meet in the middle on the charges).

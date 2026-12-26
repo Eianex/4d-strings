@@ -1,4 +1,4 @@
-# ruff: noqa: E501
+# ruff: noqa: E501, E741, E731, UP031, B007
 """D = 0 points of T1 and T2 with every generator, hidden non-abelian ones included (task t2-vacuum).
 
 The neutral fields sit in small (minuscule) representations of the hidden group: simple root vectors act with +1 and the others follow from commutators.
@@ -15,6 +15,7 @@ from pathlib import Path
 import mpmath as mp
 import numpy as np
 from scipy.linalg import expm
+from scipy.linalg import qr as scipy_qr
 from scipy.optimize import linprog
 from t2_vacuum import Model
 
@@ -121,16 +122,23 @@ def point(m, S, zero=(), digits=60, tweak=None):
     qi = [[mp.mpf(x) / 6 for x in m.v[i][:22]] for i in allidx]
     piv = _pivots(m.q[allidx])
     hm = [[(a, a, qi[a][c]) for a in range(len(allidx)) if qi[a][c]] for c in piv] + hm
-    p = [mp.mpc(z.real, z.imag) for z in phi]
+    p = [mp.mpc(z.real, z.imag) if abs(z) > 1e-4 else mp.mpc(0) for z in phi]
+    # an unbroken hidden subgroup leaves null directions: solve on independent generators, test D on all (D is orthogonal to the unbroken algebra)
+    fl = np.array([[complex(_apply(h, p).get(a, 0)) for a in range(len(p))] for h in hm])
+    fl = np.c_[fl.real, fl.imag]
+    qr = scipy_qr(fl.T, pivoting=True, mode="r")
+    dg = np.abs(np.diag(qr[0]))
+    keep = sorted(qr[1][: int((dg > 1e-6 * dg[0]).sum())])
     for _ in range(12):
         tp = [_apply(h, p) for h in hm]
         g = [mp.fsum((mp.conj(p[a]) * t.get(a, 0)).real for a in t) for t in tp]
         err = max(abs(x) for x in g)
         if err < mp.mpf(10) ** (-digits + 8):
             break
-        a = mp.matrix(len(hm), len(hm))
-        for x in range(len(hm)):
-            for y in range(x, len(hm)):
+        tp, g = [tp[x] for x in keep], [g[x] for x in keep]
+        a = mp.matrix(len(tp), len(tp))
+        for x in range(len(tp)):
+            for y in range(x, len(tp)):
                 a[x, y] = a[y, x] = 2 * mp.fsum((mp.conj(v) * tp[y][c]).real for c, v in tp[x].items() if c in tp[y])
         sol = mp.lu_solve(a, mp.matrix([-x for x in g]))
         dp = [mp.mpc(0)] * len(p)
@@ -139,7 +147,7 @@ def point(m, S, zero=(), digits=60, tweak=None):
                 dp[x] += c * v
         # second order term of the exponential keeps the step inside the orbit up to third order; the orbit is only used through D
         p = [x + y for x, y in zip(p, dp, strict=True)]
-    return {i: p[pos[i]] for i in allidx if p[pos[i]] != 0}, err, ev, len(hm)
+    return {i: p[pos[i]] for i in allidx if p[pos[i]] != 0}, err, ev, len(hm) - len(keep)
 
 
 def _apply(h, p):
@@ -166,5 +174,5 @@ if __name__ == "__main__":
         print("no positive relation")
     else:
         ph, er, ev_, ng = res
-        print("fields on", len(ph), "max |D| =", mp.nstr(er, 3), "generators", ng, "smallest and largest vector mass^2", ev_[:3], ev_[-1], "largest vev", mp.nstr(max(abs(x) for x in ph.values()), 4), "smallest", mp.nstr(min(abs(x) for x in ph.values()), 4))
+        print("fields on", len(ph), "max |D| =", mp.nstr(er, 3), "unbroken hidden generators", ng, "smallest and largest non-zero vector mass^2", ev_[ev_ > 1e-6][0], ev_[-1], "largest vev", mp.nstr(max(abs(x) for x in ph.values()), 4), "smallest", mp.nstr(min(abs(x) for x in ph.values()), 4))
         Path(sys.argv[3]).write_text(json.dumps({str(i): [mp.nstr(x.real, 55), mp.nstr(x.imag, 55)] for i, x in ph.items()}))

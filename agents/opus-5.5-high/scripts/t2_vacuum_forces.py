@@ -1,4 +1,4 @@
-# ruff: noqa: E501
+# ruff: noqa: E501, E741, E731, UP031, B007
 """One-loop forces of T1 (k_Y = 8/3) and T2 (k_Y = 11/3), levels (k_Y, 1, 1), no thresholds (task t2-vacuum).
 
 Inputs: 1/alpha_em(M_Z) = 127.95, sin^2 = 0.23122, alpha_s = 0.1180.  Standard Model up to m_S, then the MSSM and the extra pairs, all from m_S or from

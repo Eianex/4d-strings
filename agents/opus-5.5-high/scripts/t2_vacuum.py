@@ -1,4 +1,4 @@
-# ruff: noqa: E501
+# ruff: noqa: E501, E741, E731, UP031, B007
 """Integer selection rules of the rigid models T1 and T2 with the right-moving momentum (task t2-vacuum).
 
 Every massless field is one exponential in the frame where the twist is a shift: charge q (22), H-momentum h (3), right momentum r (A2 + D4).

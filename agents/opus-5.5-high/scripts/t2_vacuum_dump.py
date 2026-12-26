@@ -1,3 +1,4 @@
+# ruff: noqa: E501, E741, E731, UP031, B007
 """Exact field table of T1 and T2 (task t2-vacuum) from the census engine, for the integer selection rules.
 
 T1 = A3^8 #8 at k_Y = 8/3, T2 = A3^8 #8 at k_Y = 11/3 (R1, R2 of reports/t0-top.md).  Output (JSON, exact strings):

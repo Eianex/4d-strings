@@ -1,0 +1,8698 @@
+{
+ "group on the 62 fields": {
+  "U(1) rank": 14,
+  "hidden roots that act": 1,
+  "doublets": [
+   [
+    "(0, 2)",
+    "(0, 0)"
+   ],
+   [
+    "(4, 2)",
+    "(4, 1)"
+   ],
+   [
+    "(23, 4)",
+    "(23, 2)"
+   ],
+   [
+    "(31, 2)",
+    "(31, 1)"
+   ],
+   [
+    "(92, 2)",
+    "(92, 1)"
+   ],
+   [
+    "(101, 1)",
+    "(101, 0)"
+   ],
+   [
+    "(115, 2)",
+    "(115, 1)"
+   ],
+   [
+    "(121, 1)",
+    "(121, 0)"
+   ]
+  ],
+  "singlets": 46,
+  "fields in a larger multiplet of that root": 0,
+  "doublets with a component on": [
+   [
+    "(0, 2)",
+    true,
+    "(0, 0)",
+    false
+   ],
+   [
+    "(4, 2)",
+    false,
+    "(4, 1)",
+    true
+   ],
+   [
+    "(31, 2)",
+    false,
+    "(31, 1)",
+    true
+   ],
+   [
+    "(92, 2)",
+    false,
+    "(92, 1)",
+    true
+   ],
+   [
+    "(121, 1)",
+    true,
+    "(121, 0)",
+    false
+   ]
+  ]
+ },
+ "gauge-invariant monomials of the 62 fields by degree: allowed, or the first rule that removes them (order S, H, P, N, I)": {
+  "3": {
+   "allowed": 16,
+   "H, some m < 0 (not a character)": 1
+  },
+  "4": {
+   "allowed": 13,
+   "P (reach of the picture-changing roots)": 4,
+   "H, some m < 0 (not a character)": 1
+  },
+  "5": {
+   "allowed": 10,
+   "P (reach of the picture-changing roots)": 3
+  },
+  "6": {
+   "P (reach of the picture-changing roots)": 155,
+   "allowed": 51,
+   "H, some m < 0 (not a character)": 1
+  },
+  "7": {
+   "allowed": 107,
+   "P (reach of the picture-changing roots)": 398,
+   "H, some m < 0 (not a character)": 1,
+   "I (hidden invariance beyond the weights)": 1
+  }
+ },
+ "quasi-homogeneity: largest |sum w n - 1| over the W monomials up to the degree (0 means weights exist, then dW = 0 gives W = 0)": {
+  "4": 1.5543122344752192e-15,
+  "5": 2.886579864025407e-15,
+  "6": 2.6645352591003757e-15,
+  "7": 0.44434532146007344,
+  "8": 0.6030217672471103,
+  "9": 0.6671177115282739,
+  "10": 0.7081938036552597
+ },
+ "the 38 fields": {
+  "fields on": 38,
+  "off (of the 38)": [],
+  "positive functional": false,
+  "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": 8,
+  "that monomial": "(3, 0) (35, 1) (48, 0) (61, 1) (64, 0) (111, 0) (113, 0) (123, 0)",
+  "D cone": true,
+  "U(1) rank": 14,
+  "blocks that lose rank (up to 8 vevs)": [],
+  "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+   [
+    false,
+    19,
+    14,
+    6
+   ],
+   [
+    false,
+    29,
+    24,
+    1
+   ],
+   [
+    false,
+    37,
+    24,
+    1
+   ]
+  ]
+ },
+ "maximal sub-supports of the 38 with a positive functional": {
+  "number": 200,
+  "complete (the search ended by itself; functionals bounded by 50)": false,
+  "sizes": [
+   32,
+   33,
+   34,
+   35,
+   36
+  ],
+  "with D cone and rank 14": 0,
+  "of those, losing no pair": 0,
+  "of those, keeping Q and d": 0,
+  "rows": [
+   {
+    "fields on": 36,
+    "off (of the 38)": [
+     "(35, 1)",
+     "(61, 1)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      15,
+      9,
+      6
+     ],
+     [
+      false,
+      17,
+      12,
+      4
+     ],
+     [
+      false,
+      17,
+      12,
+      4
+     ]
+    ]
+   },
+   {
+    "fields on": 36,
+    "off (of the 38)": [
+     "(35, 1)",
+     "(54, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d odd",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      13,
+      10,
+      2
+     ],
+     [
+      false,
+      13,
+      11,
+      1
+     ],
+     [
+      false,
+      15,
+      12,
+      2
+     ]
+    ]
+   },
+   {
+    "fields on": 36,
+    "off (of the 38)": [
+     "(2, 0)",
+     "(35, 1)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "Higgs",
+     "L",
+     "e",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      15,
+      8,
+      6
+     ],
+     [
+      false,
+      15,
+      11,
+      3
+     ],
+     [
+      false,
+      16,
+      12,
+      2
+     ]
+    ]
+   },
+   {
+    "fields on": 35,
+    "off (of the 38)": [
+     "(35, 1)",
+     "(48, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      13,
+      8,
+      6
+     ],
+     [
+      false,
+      15,
+      10,
+      5
+     ],
+     [
+      false,
+      15,
+      11,
+      4
+     ]
+    ]
+   },
+   {
+    "fields on": 35,
+    "off (of the 38)": [
+     "(33, 1)",
+     "(35, 1)",
+     "(48, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      9,
+      0
+     ],
+     [
+      false,
+      10,
+      9,
+      0
+     ],
+     [
+      false,
+      10,
+      9,
+      0
+     ]
+    ]
+   },
+   {
+    "fields on": 35,
+    "off (of the 38)": [
+     "(35, 1)",
+     "(65, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      14,
+      9,
+      6
+     ],
+     [
+      false,
+      17,
+      11,
+      6
+     ],
+     [
+      false,
+      17,
+      12,
+      5
+     ]
+    ]
+   },
+   {
+    "fields on": 35,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(33, 1)",
+     "(35, 1)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      14,
+      7,
+      6
+     ],
+     [
+      false,
+      15,
+      9,
+      4
+     ],
+     [
+      false,
+      15,
+      9,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 35,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(35, 1)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      14,
+      9,
+      6
+     ],
+     [
+      false,
+      17,
+      11,
+      6
+     ],
+     [
+      false,
+      17,
+      12,
+      5
+     ]
+    ]
+   },
+   {
+    "fields on": 35,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(33, 1)",
+     "(73, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      12,
+      9,
+      3
+     ],
+     [
+      true,
+      12,
+      12,
+      0
+     ],
+     [
+      true,
+      12,
+      12,
+      0
+     ]
+    ]
+   },
+   {
+    "fields on": 34,
+    "off (of the 38)": [
+     "(35, 1)",
+     "(48, 0)",
+     "(91, 0)",
+     "(92, 1)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      12,
+      7,
+      4
+     ],
+     [
+      false,
+      14,
+      8,
+      5
+     ],
+     [
+      false,
+      14,
+      8,
+      5
+     ]
+    ]
+   },
+   {
+    "fields on": 34,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(35, 1)",
+     "(79, 0)",
+     "(121, 1)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      13,
+      6,
+      7
+     ],
+     [
+      false,
+      14,
+      9,
+      4
+     ],
+     [
+      false,
+      14,
+      10,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 34,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(35, 1)",
+     "(79, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      12,
+      5,
+      7
+     ],
+     [
+      false,
+      13,
+      5,
+      8
+     ],
+     [
+      false,
+      13,
+      8,
+      5
+     ]
+    ]
+   },
+   {
+    "fields on": 34,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(35, 1)",
+     "(80, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      11,
+      5,
+      5
+     ],
+     [
+      false,
+      11,
+      5,
+      5
+     ],
+     [
+      false,
+      11,
+      6,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 34,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(48, 0)",
+     "(91, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      5,
+      3
+     ],
+     [
+      false,
+      12,
+      7,
+      4
+     ],
+     [
+      false,
+      14,
+      9,
+      4
+     ]
+    ]
+   },
+   {
+    "fields on": 34,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(27, 2)",
+     "(33, 1)",
+     "(48, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      11,
+      8,
+      3
+     ],
+     [
+      false,
+      14,
+      10,
+      3
+     ],
+     [
+      false,
+      15,
+      11,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 34,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(33, 1)",
+     "(48, 0)",
+     "(91, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      11,
+      8,
+      3
+     ],
+     [
+      false,
+      14,
+      10,
+      4
+     ],
+     [
+      false,
+      15,
+      10,
+      4
+     ]
+    ]
+   },
+   {
+    "fields on": 34,
+    "off (of the 38)": [
+     "(35, 1)",
+     "(48, 0)",
+     "(91, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      12,
+      7,
+      4
+     ],
+     [
+      false,
+      12,
+      7,
+      4
+     ],
+     [
+      false,
+      13,
+      7,
+      4
+     ]
+    ]
+   },
+   {
+    "fields on": 34,
+    "off (of the 38)": [
+     "(48, 0)",
+     "(69, 0)",
+     "(94, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      true,
+      9,
+      9,
+      0
+     ],
+     [
+      false,
+      12,
+      11,
+      0
+     ],
+     [
+      true,
+      13,
+      13,
+      0
+     ]
+    ]
+   },
+   {
+    "fields on": 34,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(35, 1)",
+     "(48, 0)",
+     "(91, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      6,
+      3
+     ],
+     [
+      false,
+      12,
+      7,
+      5
+     ],
+     [
+      false,
+      12,
+      7,
+      5
+     ]
+    ]
+   },
+   {
+    "fields on": 34,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(3, 0)",
+     "(35, 1)",
+     "(91, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      12,
+      6,
+      5
+     ],
+     [
+      false,
+      15,
+      7,
+      8
+     ],
+     [
+      false,
+      16,
+      8,
+      8
+     ]
+    ]
+   },
+   {
+    "fields on": 34,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(33, 1)",
+     "(48, 0)",
+     "(131, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      7,
+      3
+     ],
+     [
+      false,
+      12,
+      9,
+      3
+     ],
+     [
+      false,
+      13,
+      10,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 34,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(35, 1)",
+     "(67, 1)",
+     "(91, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      12,
+      9,
+      2
+     ],
+     [
+      false,
+      13,
+      10,
+      2
+     ],
+     [
+      false,
+      14,
+      10,
+      1
+     ]
+    ]
+   },
+   {
+    "fields on": 34,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(33, 1)",
+     "(48, 0)",
+     "(69, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      8,
+      2
+     ],
+     [
+      false,
+      12,
+      10,
+      2
+     ],
+     [
+      false,
+      12,
+      10,
+      2
+     ]
+    ]
+   },
+   {
+    "fields on": 34,
+    "off (of the 38)": [
+     "(4, 1)",
+     "(35, 1)",
+     "(80, 0)",
+     "(92, 1)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d odd",
+     "d even",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      12,
+      7,
+      4
+     ],
+     [
+      false,
+      12,
+      8,
+      3
+     ],
+     [
+      false,
+      12,
+      8,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 34,
+    "off (of the 38)": [
+     "(35, 1)",
+     "(48, 0)",
+     "(67, 1)",
+     "(91, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      11,
+      9,
+      1
+     ],
+     [
+      false,
+      12,
+      10,
+      1
+     ],
+     [
+      false,
+      12,
+      10,
+      1
+     ]
+    ]
+   },
+   {
+    "fields on": 34,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(35, 1)",
+     "(91, 0)",
+     "(92, 1)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      13,
+      8,
+      4
+     ],
+     [
+      false,
+      15,
+      9,
+      5
+     ],
+     [
+      false,
+      16,
+      9,
+      5
+     ]
+    ]
+   },
+   {
+    "fields on": 34,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(35, 1)",
+     "(80, 0)",
+     "(121, 1)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d odd",
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      11,
+      5,
+      5
+     ],
+     [
+      false,
+      11,
+      7,
+      3
+     ],
+     [
+      false,
+      11,
+      8,
+      2
+     ]
+    ]
+   },
+   {
+    "fields on": 34,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(35, 1)",
+     "(91, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      13,
+      6,
+      6
+     ],
+     [
+      false,
+      14,
+      7,
+      6
+     ],
+     [
+      false,
+      15,
+      7,
+      5
+     ]
+    ]
+   },
+   {
+    "fields on": 34,
+    "off (of the 38)": [
+     "(4, 1)",
+     "(35, 1)",
+     "(79, 0)",
+     "(92, 1)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      13,
+      8,
+      4
+     ],
+     [
+      false,
+      14,
+      10,
+      3
+     ],
+     [
+      false,
+      14,
+      10,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 34,
+    "off (of the 38)": [
+     "(31, 1)",
+     "(48, 0)",
+     "(91, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      11,
+      7,
+      3
+     ],
+     [
+      false,
+      13,
+      9,
+      3
+     ],
+     [
+      false,
+      15,
+      11,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 34,
+    "off (of the 38)": [
+     "(4, 1)",
+     "(35, 1)",
+     "(79, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      11,
+      7,
+      3
+     ],
+     [
+      false,
+      12,
+      7,
+      4
+     ],
+     [
+      false,
+      13,
+      8,
+      4
+     ]
+    ]
+   },
+   {
+    "fields on": 34,
+    "off (of the 38)": [
+     "(57, 0)",
+     "(61, 1)",
+     "(69, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      9,
+      1
+     ],
+     [
+      false,
+      13,
+      11,
+      1
+     ],
+     [
+      false,
+      13,
+      12,
+      1
+     ]
+    ]
+   },
+   {
+    "fields on": 34,
+    "off (of the 38)": [
+     "(33, 1)",
+     "(57, 0)",
+     "(61, 1)",
+     "(69, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      12,
+      10,
+      1
+     ],
+     [
+      false,
+      14,
+      13,
+      0
+     ],
+     [
+      false,
+      14,
+      13,
+      0
+     ]
+    ]
+   },
+   {
+    "fields on": 34,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(57, 0)",
+     "(80, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      12,
+      6,
+      5
+     ],
+     [
+      false,
+      14,
+      9,
+      3
+     ],
+     [
+      false,
+      14,
+      11,
+      2
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(48, 0)",
+     "(61, 1)",
+     "(69, 0)",
+     "(94, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      8,
+      2
+     ],
+     [
+      false,
+      11,
+      8,
+      2
+     ],
+     [
+      false,
+      13,
+      9,
+      2
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(35, 1)",
+     "(65, 0)",
+     "(79, 0)",
+     "(91, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      11,
+      6,
+      4
+     ],
+     [
+      false,
+      12,
+      7,
+      4
+     ],
+     [
+      false,
+      14,
+      7,
+      5
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(35, 1)",
+     "(65, 0)",
+     "(70, 1)",
+     "(91, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      6,
+      3
+     ],
+     [
+      false,
+      11,
+      7,
+      3
+     ],
+     [
+      false,
+      12,
+      7,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(3, 0)",
+     "(35, 1)",
+     "(79, 0)",
+     "(92, 1)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "e",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      14,
+      6,
+      8
+     ],
+     [
+      false,
+      16,
+      8,
+      8
+     ],
+     [
+      false,
+      16,
+      8,
+      8
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(33, 1)",
+     "(48, 0)",
+     "(61, 1)",
+     "(69, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      7,
+      2
+     ],
+     [
+      false,
+      9,
+      7,
+      2
+     ],
+     [
+      false,
+      10,
+      8,
+      2
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(33, 1)",
+     "(57, 0)",
+     "(61, 1)",
+     "(131, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      11,
+      7,
+      3
+     ],
+     [
+      false,
+      14,
+      10,
+      3
+     ],
+     [
+      false,
+      14,
+      10,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(4, 1)",
+     "(35, 1)",
+     "(80, 0)",
+     "(111, 0)",
+     "(131, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      5,
+      5
+     ],
+     [
+      false,
+      10,
+      5,
+      5
+     ],
+     [
+      false,
+      11,
+      5,
+      5
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(2, 0)",
+     "(3, 0)",
+     "(33, 1)",
+     "(57, 0)",
+     "(131, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "e",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      8,
+      2
+     ],
+     [
+      false,
+      11,
+      10,
+      1
+     ],
+     [
+      false,
+      11,
+      10,
+      1
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(35, 1)",
+     "(80, 0)",
+     "(92, 1)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d odd",
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      12,
+      3,
+      9
+     ],
+     [
+      false,
+      13,
+      3,
+      10
+     ],
+     [
+      false,
+      13,
+      4,
+      9
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(33, 1)",
+     "(48, 0)",
+     "(80, 0)",
+     "(92, 1)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d odd",
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      11,
+      8,
+      3
+     ],
+     [
+      false,
+      14,
+      9,
+      5
+     ],
+     [
+      false,
+      15,
+      10,
+      4
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(4, 1)",
+     "(35, 1)",
+     "(80, 0)",
+     "(121, 1)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d odd",
+     "d even",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      4,
+      6
+     ],
+     [
+      false,
+      12,
+      4,
+      8
+     ],
+     [
+      false,
+      14,
+      6,
+      8
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(33, 1)",
+     "(48, 0)",
+     "(61, 1)",
+     "(80, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      11,
+      9,
+      2
+     ],
+     [
+      false,
+      13,
+      10,
+      3
+     ],
+     [
+      false,
+      14,
+      10,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(33, 1)",
+     "(48, 0)",
+     "(61, 1)",
+     "(67, 1)",
+     "(69, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      9,
+      1
+     ],
+     [
+      false,
+      11,
+      9,
+      1
+     ],
+     [
+      false,
+      12,
+      11,
+      1
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(48, 0)",
+     "(61, 1)",
+     "(69, 0)",
+     "(91, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      6,
+      4
+     ],
+     [
+      false,
+      11,
+      7,
+      4
+     ],
+     [
+      false,
+      13,
+      8,
+      4
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(35, 1)",
+     "(70, 1)",
+     "(80, 0)",
+     "(92, 1)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d odd",
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      5,
+      5
+     ],
+     [
+      false,
+      10,
+      6,
+      4
+     ],
+     [
+      false,
+      10,
+      6,
+      4
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(3, 0)",
+     "(35, 1)",
+     "(80, 0)",
+     "(92, 1)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d odd",
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      12,
+      4,
+      7
+     ],
+     [
+      false,
+      13,
+      4,
+      8
+     ],
+     [
+      false,
+      13,
+      4,
+      8
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(35, 1)",
+     "(79, 0)",
+     "(92, 1)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      13,
+      5,
+      9
+     ],
+     [
+      false,
+      16,
+      6,
+      11
+     ],
+     [
+      false,
+      16,
+      7,
+      10
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(4, 1)",
+     "(35, 1)",
+     "(80, 0)",
+     "(111, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      5,
+      5
+     ],
+     [
+      false,
+      10,
+      5,
+      5
+     ],
+     [
+      false,
+      13,
+      6,
+      7
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(33, 1)",
+     "(56, 0)",
+     "(57, 0)",
+     "(61, 1)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "Q",
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      11,
+      5,
+      5
+     ],
+     [
+      false,
+      13,
+      6,
+      5
+     ],
+     [
+      false,
+      13,
+      7,
+      5
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(48, 0)",
+     "(80, 0)",
+     "(94, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      6,
+      2
+     ],
+     [
+      false,
+      11,
+      7,
+      2
+     ],
+     [
+      false,
+      13,
+      8,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(3, 0)",
+     "(33, 1)",
+     "(48, 0)",
+     "(80, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      11,
+      7,
+      4
+     ],
+     [
+      false,
+      13,
+      8,
+      5
+     ],
+     [
+      false,
+      14,
+      8,
+      6
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(35, 1)",
+     "(48, 0)",
+     "(80, 0)",
+     "(92, 1)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d odd",
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      5,
+      3
+     ],
+     [
+      false,
+      10,
+      6,
+      3
+     ],
+     [
+      false,
+      10,
+      6,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(33, 1)",
+     "(48, 0)",
+     "(69, 0)",
+     "(111, 0)",
+     "(131, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      6,
+      3
+     ],
+     [
+      false,
+      10,
+      6,
+      3
+     ],
+     [
+      false,
+      12,
+      8,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(33, 1)",
+     "(48, 0)",
+     "(61, 1)",
+     "(69, 0)",
+     "(94, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      9,
+      1
+     ],
+     [
+      false,
+      11,
+      9,
+      1
+     ],
+     [
+      false,
+      12,
+      10,
+      1
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(4, 1)",
+     "(35, 1)",
+     "(79, 0)",
+     "(121, 1)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      11,
+      6,
+      5
+     ],
+     [
+      false,
+      15,
+      7,
+      9
+     ],
+     [
+      false,
+      16,
+      7,
+      9
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(33, 1)",
+     "(48, 0)",
+     "(56, 0)",
+     "(61, 1)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "Q",
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      11,
+      6,
+      5
+     ],
+     [
+      false,
+      11,
+      6,
+      5
+     ],
+     [
+      false,
+      12,
+      7,
+      5
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(35, 1)",
+     "(65, 0)",
+     "(91, 0)",
+     "(111, 0)",
+     "(131, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      6,
+      4
+     ],
+     [
+      false,
+      11,
+      7,
+      4
+     ],
+     [
+      false,
+      12,
+      7,
+      4
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(65, 0)",
+     "(69, 0)",
+     "(73, 0)",
+     "(94, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "L"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      11,
+      8,
+      3
+     ],
+     [
+      false,
+      14,
+      12,
+      2
+     ],
+     [
+      false,
+      14,
+      12,
+      2
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(35, 1)",
+     "(48, 0)",
+     "(79, 0)",
+     "(92, 1)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      12,
+      4,
+      8
+     ],
+     [
+      false,
+      14,
+      6,
+      8
+     ],
+     [
+      false,
+      14,
+      7,
+      7
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(61, 1)",
+     "(69, 0)",
+     "(73, 0)",
+     "(94, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      8,
+      2
+     ],
+     [
+      false,
+      13,
+      9,
+      4
+     ],
+     [
+      false,
+      13,
+      10,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(69, 0)",
+     "(73, 0)",
+     "(94, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      8,
+      7,
+      1
+     ],
+     [
+      false,
+      8,
+      7,
+      1
+     ],
+     [
+      false,
+      8,
+      7,
+      1
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(4, 1)",
+     "(35, 1)",
+     "(67, 1)",
+     "(79, 0)",
+     "(121, 1)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      12,
+      7,
+      4
+     ],
+     [
+      false,
+      12,
+      8,
+      3
+     ],
+     [
+      false,
+      13,
+      8,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(33, 1)",
+     "(61, 1)",
+     "(69, 0)",
+     "(73, 0)",
+     "(94, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      12,
+      7,
+      5
+     ],
+     [
+      false,
+      14,
+      9,
+      5
+     ],
+     [
+      false,
+      14,
+      9,
+      5
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(35, 1)",
+     "(70, 1)",
+     "(79, 0)",
+     "(92, 1)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      12,
+      6,
+      7
+     ],
+     [
+      false,
+      13,
+      8,
+      6
+     ],
+     [
+      false,
+      13,
+      8,
+      6
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(69, 0)",
+     "(73, 0)",
+     "(91, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      5,
+      4
+     ],
+     [
+      false,
+      9,
+      5,
+      4
+     ],
+     [
+      false,
+      11,
+      5,
+      6
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(2, 0)",
+     "(3, 0)",
+     "(33, 1)",
+     "(57, 0)",
+     "(69, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "e",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      8,
+      1
+     ],
+     [
+      true,
+      10,
+      10,
+      0
+     ],
+     [
+      true,
+      10,
+      10,
+      0
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(33, 1)",
+     "(61, 1)",
+     "(69, 0)",
+     "(73, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      6,
+      4
+     ],
+     [
+      false,
+      11,
+      7,
+      4
+     ],
+     [
+      false,
+      11,
+      8,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(33, 1)",
+     "(61, 1)",
+     "(69, 0)",
+     "(73, 0)",
+     "(90, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      12,
+      7,
+      5
+     ],
+     [
+      false,
+      14,
+      9,
+      5
+     ],
+     [
+      false,
+      14,
+      9,
+      5
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(61, 1)",
+     "(69, 0)",
+     "(73, 0)",
+     "(91, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      6,
+      4
+     ],
+     [
+      false,
+      12,
+      7,
+      4
+     ],
+     [
+      false,
+      13,
+      9,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(33, 1)",
+     "(48, 0)",
+     "(69, 0)",
+     "(90, 0)",
+     "(120, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      9,
+      1
+     ],
+     [
+      true,
+      11,
+      11,
+      0
+     ],
+     [
+      true,
+      11,
+      11,
+      0
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(3, 0)",
+     "(73, 0)",
+     "(91, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      8,
+      3,
+      4
+     ],
+     [
+      false,
+      9,
+      4,
+      4
+     ],
+     [
+      false,
+      9,
+      4,
+      4
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(4, 1)",
+     "(57, 0)",
+     "(69, 0)",
+     "(79, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      7,
+      3
+     ],
+     [
+      false,
+      13,
+      8,
+      3
+     ],
+     [
+      false,
+      13,
+      11,
+      2
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(73, 0)",
+     "(80, 0)",
+     "(94, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      12,
+      5,
+      7
+     ],
+     [
+      false,
+      14,
+      7,
+      6
+     ],
+     [
+      false,
+      14,
+      9,
+      4
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(33, 1)",
+     "(48, 0)",
+     "(56, 0)",
+     "(92, 1)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "Q",
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      7,
+      3
+     ],
+     [
+      false,
+      11,
+      7,
+      3
+     ],
+     [
+      false,
+      13,
+      9,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(56, 0)",
+     "(57, 0)",
+     "(61, 1)",
+     "(64, 0)",
+     "(69, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "Q",
+     "d even",
+     "Higgs"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      12,
+      9,
+      3
+     ],
+     [
+      false,
+      15,
+      12,
+      3
+     ],
+     [
+      false,
+      15,
+      12,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(27, 2)",
+     "(33, 1)",
+     "(48, 0)",
+     "(90, 0)",
+     "(120, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      11,
+      8,
+      2
+     ],
+     [
+      false,
+      12,
+      10,
+      1
+     ],
+     [
+      false,
+      14,
+      11,
+      2
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(33, 1)",
+     "(48, 0)",
+     "(61, 1)",
+     "(69, 0)",
+     "(90, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      8,
+      2
+     ],
+     [
+      false,
+      11,
+      9,
+      2
+     ],
+     [
+      false,
+      12,
+      9,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(73, 0)",
+     "(91, 0)",
+     "(112, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      8,
+      4,
+      4
+     ],
+     [
+      false,
+      13,
+      6,
+      8
+     ],
+     [
+      false,
+      13,
+      7,
+      7
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(73, 0)",
+     "(76, 2)",
+     "(91, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      5,
+      5
+     ],
+     [
+      false,
+      14,
+      7,
+      8
+     ],
+     [
+      false,
+      14,
+      7,
+      8
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(57, 0)",
+     "(80, 0)",
+     "(112, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      7,
+      3
+     ],
+     [
+      false,
+      13,
+      8,
+      4
+     ],
+     [
+      false,
+      15,
+      9,
+      5
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(57, 0)",
+     "(69, 0)",
+     "(73, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      6,
+      3
+     ],
+     [
+      false,
+      11,
+      7,
+      4
+     ],
+     [
+      false,
+      11,
+      9,
+      2
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(2, 0)",
+     "(3, 0)",
+     "(57, 0)",
+     "(69, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "e",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      8,
+      7,
+      1
+     ],
+     [
+      false,
+      10,
+      8,
+      1
+     ],
+     [
+      false,
+      10,
+      9,
+      1
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(61, 1)",
+     "(69, 0)",
+     "(73, 0)",
+     "(94, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      8,
+      2
+     ],
+     [
+      false,
+      12,
+      9,
+      3
+     ],
+     [
+      false,
+      13,
+      9,
+      4
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(2, 0)",
+     "(3, 0)",
+     "(57, 0)",
+     "(69, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "e",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      true,
+      8,
+      8,
+      0
+     ],
+     [
+      true,
+      10,
+      10,
+      0
+     ],
+     [
+      true,
+      10,
+      10,
+      0
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(57, 0)",
+     "(61, 1)",
+     "(69, 0)",
+     "(94, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      9,
+      0
+     ],
+     [
+      false,
+      14,
+      11,
+      0
+     ],
+     [
+      false,
+      14,
+      12,
+      0
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(2, 0)",
+     "(57, 0)",
+     "(69, 0)",
+     "(72, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "L",
+     "e",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      7,
+      2
+     ],
+     [
+      false,
+      12,
+      8,
+      2
+     ],
+     [
+      false,
+      12,
+      10,
+      2
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(31, 1)",
+     "(73, 0)",
+     "(91, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      5,
+      4
+     ],
+     [
+      false,
+      11,
+      6,
+      4
+     ],
+     [
+      false,
+      11,
+      6,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(33, 1)",
+     "(61, 1)",
+     "(67, 1)",
+     "(69, 0)",
+     "(73, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      12,
+      8,
+      4
+     ],
+     [
+      false,
+      14,
+      10,
+      4
+     ],
+     [
+      false,
+      14,
+      11,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(69, 0)",
+     "(73, 0)",
+     "(91, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      8,
+      4,
+      4
+     ],
+     [
+      false,
+      10,
+      5,
+      5
+     ],
+     [
+      false,
+      10,
+      5,
+      5
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(73, 0)",
+     "(76, 2)",
+     "(91, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      11,
+      5,
+      5
+     ],
+     [
+      false,
+      12,
+      7,
+      4
+     ],
+     [
+      false,
+      13,
+      7,
+      5
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(56, 0)",
+     "(57, 0)",
+     "(61, 1)",
+     "(69, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "Q",
+     "d even",
+     "Higgs"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      11,
+      9,
+      2
+     ],
+     [
+      false,
+      14,
+      12,
+      2
+     ],
+     [
+      false,
+      14,
+      12,
+      2
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(2, 0)",
+     "(57, 0)",
+     "(64, 0)",
+     "(69, 0)",
+     "(72, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "e"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      8,
+      2
+     ],
+     [
+      false,
+      13,
+      11,
+      2
+     ],
+     [
+      false,
+      13,
+      11,
+      2
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(2, 0)",
+     "(3, 0)",
+     "(57, 0)",
+     "(64, 0)",
+     "(69, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "e",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      true,
+      8,
+      8,
+      0
+     ],
+     [
+      true,
+      10,
+      10,
+      0
+     ],
+     [
+      true,
+      10,
+      10,
+      0
+     ]
+    ]
+   },
+   {
+    "fields on": 33,
+    "off (of the 38)": [
+     "(2, 0)",
+     "(57, 0)",
+     "(69, 0)",
+     "(72, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "L",
+     "e"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      7,
+      3
+     ],
+     [
+      false,
+      13,
+      10,
+      3
+     ],
+     [
+      false,
+      13,
+      10,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(33, 1)",
+     "(48, 0)",
+     "(69, 0)",
+     "(79, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      6,
+      3,
+      3
+     ],
+     [
+      false,
+      6,
+      3,
+      3
+     ],
+     [
+      false,
+      6,
+      3,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(31, 1)",
+     "(48, 0)",
+     "(54, 0)",
+     "(69, 0)",
+     "(94, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      8,
+      1
+     ],
+     [
+      false,
+      11,
+      9,
+      1
+     ],
+     [
+      false,
+      14,
+      10,
+      1
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(2, 0)",
+     "(3, 0)",
+     "(48, 0)",
+     "(91, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "e",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      8,
+      4,
+      3
+     ],
+     [
+      false,
+      11,
+      4,
+      6
+     ],
+     [
+      false,
+      11,
+      5,
+      5
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(3, 0)",
+     "(48, 0)",
+     "(91, 0)",
+     "(94, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      5,
+      3
+     ],
+     [
+      false,
+      15,
+      5,
+      10
+     ],
+     [
+      false,
+      15,
+      6,
+      8
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(61, 1)",
+     "(73, 0)",
+     "(80, 0)",
+     "(91, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      8,
+      3,
+      4
+     ],
+     [
+      false,
+      11,
+      4,
+      6
+     ],
+     [
+      false,
+      11,
+      5,
+      4
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(33, 1)",
+     "(48, 0)",
+     "(80, 0)",
+     "(112, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      6,
+      4
+     ],
+     [
+      false,
+      11,
+      7,
+      4
+     ],
+     [
+      false,
+      11,
+      7,
+      4
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(31, 1)",
+     "(48, 0)",
+     "(91, 0)",
+     "(94, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      7,
+      3
+     ],
+     [
+      false,
+      14,
+      8,
+      6
+     ],
+     [
+      false,
+      15,
+      8,
+      7
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(33, 1)",
+     "(35, 1)",
+     "(65, 0)",
+     "(79, 0)",
+     "(111, 0)",
+     "(113, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      11,
+      5,
+      4
+     ],
+     [
+      false,
+      12,
+      7,
+      4
+     ],
+     [
+      false,
+      12,
+      8,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(2, 0)",
+     "(48, 0)",
+     "(69, 0)",
+     "(91, 0)",
+     "(111, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "e",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      8,
+      4,
+      4
+     ],
+     [
+      false,
+      10,
+      4,
+      5
+     ],
+     [
+      false,
+      14,
+      5,
+      7
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(33, 1)",
+     "(48, 0)",
+     "(79, 0)",
+     "(80, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      8,
+      4,
+      4
+     ],
+     [
+      false,
+      9,
+      4,
+      5
+     ],
+     [
+      false,
+      10,
+      4,
+      6
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(33, 1)",
+     "(35, 1)",
+     "(65, 0)",
+     "(70, 1)",
+     "(111, 0)",
+     "(113, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      5,
+      3
+     ],
+     [
+      false,
+      11,
+      6,
+      3
+     ],
+     [
+      false,
+      11,
+      6,
+      2
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(33, 1)",
+     "(48, 0)",
+     "(61, 1)",
+     "(80, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      6,
+      3
+     ],
+     [
+      false,
+      10,
+      7,
+      3
+     ],
+     [
+      false,
+      12,
+      7,
+      4
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(33, 1)",
+     "(48, 0)",
+     "(67, 1)",
+     "(112, 0)",
+     "(121, 1)",
+     "(131, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      6,
+      3
+     ],
+     [
+      false,
+      9,
+      7,
+      2
+     ],
+     [
+      false,
+      11,
+      8,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(4, 1)",
+     "(33, 1)",
+     "(35, 1)",
+     "(79, 0)",
+     "(113, 0)",
+     "(121, 1)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      4,
+      3
+     ],
+     [
+      false,
+      11,
+      5,
+      5
+     ],
+     [
+      false,
+      12,
+      5,
+      6
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(48, 0)",
+     "(69, 0)",
+     "(79, 0)",
+     "(94, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      7,
+      4,
+      3
+     ],
+     [
+      false,
+      8,
+      5,
+      2
+     ],
+     [
+      false,
+      9,
+      5,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(33, 1)",
+     "(57, 0)",
+     "(59, 2)",
+     "(61, 1)",
+     "(111, 0)",
+     "(131, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      5,
+      4
+     ],
+     [
+      false,
+      12,
+      6,
+      4
+     ],
+     [
+      false,
+      12,
+      6,
+      4
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(31, 1)",
+     "(48, 0)",
+     "(67, 1)",
+     "(91, 0)",
+     "(112, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      5,
+      4
+     ],
+     [
+      false,
+      12,
+      7,
+      5
+     ],
+     [
+      false,
+      14,
+      7,
+      7
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(2, 0)",
+     "(3, 0)",
+     "(48, 0)",
+     "(69, 0)",
+     "(91, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "e",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      8,
+      5,
+      3
+     ],
+     [
+      false,
+      8,
+      5,
+      3
+     ],
+     [
+      false,
+      10,
+      5,
+      5
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(3, 0)",
+     "(48, 0)",
+     "(56, 0)",
+     "(64, 0)",
+     "(91, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "Q",
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      5,
+      4
+     ],
+     [
+      false,
+      13,
+      6,
+      8
+     ],
+     [
+      false,
+      15,
+      6,
+      9
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(4, 1)",
+     "(35, 1)",
+     "(67, 1)",
+     "(80, 0)",
+     "(121, 1)",
+     "(131, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      11,
+      4,
+      7
+     ],
+     [
+      false,
+      11,
+      5,
+      6
+     ],
+     [
+      false,
+      11,
+      5,
+      6
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(48, 0)",
+     "(65, 0)",
+     "(69, 0)",
+     "(91, 0)",
+     "(111, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      8,
+      5,
+      3
+     ],
+     [
+      false,
+      10,
+      6,
+      3
+     ],
+     [
+      false,
+      13,
+      6,
+      4
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(4, 1)",
+     "(33, 1)",
+     "(48, 0)",
+     "(69, 0)",
+     "(79, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      7,
+      5,
+      2
+     ],
+     [
+      false,
+      7,
+      5,
+      2
+     ],
+     [
+      false,
+      7,
+      5,
+      2
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(48, 0)",
+     "(67, 1)",
+     "(91, 0)",
+     "(112, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      7,
+      5,
+      2
+     ],
+     [
+      false,
+      10,
+      5,
+      5
+     ],
+     [
+      false,
+      11,
+      5,
+      6
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(57, 0)",
+     "(76, 2)",
+     "(79, 0)",
+     "(91, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      4,
+      3
+     ],
+     [
+      false,
+      12,
+      6,
+      3
+     ],
+     [
+      false,
+      13,
+      6,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(57, 0)",
+     "(69, 0)",
+     "(79, 0)",
+     "(91, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      7,
+      4,
+      2
+     ],
+     [
+      false,
+      9,
+      5,
+      1
+     ],
+     [
+      false,
+      9,
+      5,
+      1
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(3, 0)",
+     "(48, 0)",
+     "(67, 1)",
+     "(91, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      5,
+      3
+     ],
+     [
+      false,
+      14,
+      5,
+      8
+     ],
+     [
+      false,
+      15,
+      7,
+      7
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(2, 0)",
+     "(3, 0)",
+     "(48, 0)",
+     "(64, 0)",
+     "(91, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "e",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      8,
+      5,
+      2
+     ],
+     [
+      false,
+      11,
+      6,
+      3
+     ],
+     [
+      false,
+      11,
+      7,
+      2
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(48, 0)",
+     "(67, 1)",
+     "(69, 0)",
+     "(91, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      8,
+      7,
+      1
+     ],
+     [
+      false,
+      12,
+      8,
+      4
+     ],
+     [
+      false,
+      13,
+      11,
+      2
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(33, 1)",
+     "(35, 1)",
+     "(65, 0)",
+     "(111, 0)",
+     "(113, 0)",
+     "(131, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      5,
+      3
+     ],
+     [
+      false,
+      10,
+      6,
+      3
+     ],
+     [
+      false,
+      10,
+      6,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(2, 0)",
+     "(3, 0)",
+     "(48, 0)",
+     "(69, 0)",
+     "(91, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "e",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      8,
+      6,
+      2
+     ],
+     [
+      false,
+      10,
+      6,
+      4
+     ],
+     [
+      false,
+      10,
+      7,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(48, 0)",
+     "(69, 0)",
+     "(91, 0)",
+     "(111, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      8,
+      4,
+      4
+     ],
+     [
+      false,
+      10,
+      4,
+      5
+     ],
+     [
+      false,
+      13,
+      5,
+      6
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(2, 0)",
+     "(3, 0)",
+     "(31, 1)",
+     "(48, 0)",
+     "(91, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "e",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      6,
+      3
+     ],
+     [
+      false,
+      11,
+      6,
+      5
+     ],
+     [
+      false,
+      12,
+      7,
+      5
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(31, 1)",
+     "(33, 1)",
+     "(48, 0)",
+     "(61, 1)",
+     "(67, 1)",
+     "(91, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      7,
+      1
+     ],
+     [
+      false,
+      11,
+      9,
+      1
+     ],
+     [
+      false,
+      13,
+      9,
+      2
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(48, 0)",
+     "(80, 0)",
+     "(91, 0)",
+     "(112, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      8,
+      5,
+      3
+     ],
+     [
+      false,
+      11,
+      5,
+      6
+     ],
+     [
+      false,
+      12,
+      6,
+      6
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(33, 1)",
+     "(48, 0)",
+     "(80, 0)",
+     "(111, 0)",
+     "(131, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      8,
+      3,
+      5
+     ],
+     [
+      false,
+      8,
+      3,
+      5
+     ],
+     [
+      false,
+      10,
+      4,
+      6
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(4, 1)",
+     "(48, 0)",
+     "(69, 0)",
+     "(79, 0)",
+     "(91, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      8,
+      5,
+      3
+     ],
+     [
+      false,
+      9,
+      6,
+      3
+     ],
+     [
+      false,
+      10,
+      6,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(31, 1)",
+     "(48, 0)",
+     "(67, 1)",
+     "(91, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      7,
+      2
+     ],
+     [
+      false,
+      12,
+      8,
+      4
+     ],
+     [
+      false,
+      13,
+      9,
+      4
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(31, 1)",
+     "(48, 0)",
+     "(61, 1)",
+     "(67, 1)",
+     "(91, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      7,
+      3
+     ],
+     [
+      false,
+      13,
+      9,
+      4
+     ],
+     [
+      false,
+      16,
+      11,
+      5
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(2, 0)",
+     "(3, 0)",
+     "(48, 0)",
+     "(91, 0)",
+     "(112, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "e",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      7,
+      5,
+      2
+     ],
+     [
+      false,
+      10,
+      5,
+      5
+     ],
+     [
+      false,
+      10,
+      6,
+      4
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(31, 1)",
+     "(48, 0)",
+     "(67, 1)",
+     "(91, 0)",
+     "(94, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      8,
+      1
+     ],
+     [
+      false,
+      11,
+      9,
+      2
+     ],
+     [
+      false,
+      14,
+      10,
+      4
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(2, 0)",
+     "(3, 0)",
+     "(33, 1)",
+     "(48, 0)",
+     "(56, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "Q",
+     "d even",
+     "Higgs",
+     "L",
+     "e",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      5,
+      4
+     ],
+     [
+      false,
+      9,
+      5,
+      4
+     ],
+     [
+      false,
+      10,
+      5,
+      5
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(27, 2)",
+     "(33, 1)",
+     "(57, 0)",
+     "(59, 2)",
+     "(61, 1)",
+     "(76, 2)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      14,
+      9,
+      3
+     ],
+     [
+      false,
+      16,
+      14,
+      0
+     ],
+     [
+      false,
+      16,
+      15,
+      0
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(33, 1)",
+     "(48, 0)",
+     "(59, 2)",
+     "(61, 1)",
+     "(111, 0)",
+     "(131, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      5,
+      4
+     ],
+     [
+      false,
+      9,
+      5,
+      4
+     ],
+     [
+      false,
+      10,
+      6,
+      4
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(27, 2)",
+     "(33, 1)",
+     "(57, 0)",
+     "(61, 1)",
+     "(80, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      12,
+      7,
+      4
+     ],
+     [
+      false,
+      15,
+      8,
+      5
+     ],
+     [
+      false,
+      15,
+      9,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(31, 1)",
+     "(57, 0)",
+     "(59, 2)",
+     "(61, 1)",
+     "(80, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      11,
+      6,
+      4
+     ],
+     [
+      false,
+      13,
+      7,
+      4
+     ],
+     [
+      false,
+      13,
+      8,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(65, 0)",
+     "(69, 0)",
+     "(73, 0)",
+     "(91, 0)",
+     "(111, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      4,
+      5
+     ],
+     [
+      false,
+      12,
+      5,
+      5
+     ],
+     [
+      false,
+      14,
+      7,
+      5
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(57, 0)",
+     "(61, 1)",
+     "(65, 0)",
+     "(67, 1)",
+     "(69, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      11,
+      8,
+      3
+     ],
+     [
+      false,
+      15,
+      10,
+      3
+     ],
+     [
+      false,
+      17,
+      10,
+      4
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(33, 1)",
+     "(57, 0)",
+     "(61, 1)",
+     "(80, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      12,
+      5,
+      6
+     ],
+     [
+      false,
+      14,
+      6,
+      7
+     ],
+     [
+      false,
+      14,
+      7,
+      6
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(3, 0)",
+     "(48, 0)",
+     "(73, 0)",
+     "(91, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      8,
+      2,
+      6
+     ],
+     [
+      false,
+      13,
+      4,
+      10
+     ],
+     [
+      false,
+      13,
+      5,
+      9
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(4, 1)",
+     "(48, 0)",
+     "(69, 0)",
+     "(79, 0)",
+     "(94, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      6,
+      3
+     ],
+     [
+      false,
+      10,
+      6,
+      3
+     ],
+     [
+      false,
+      12,
+      6,
+      4
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(57, 0)",
+     "(69, 0)",
+     "(79, 0)",
+     "(111, 0)",
+     "(121, 1)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      7,
+      5,
+      2
+     ],
+     [
+      false,
+      10,
+      6,
+      2
+     ],
+     [
+      false,
+      10,
+      6,
+      1
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(2, 0)",
+     "(3, 0)",
+     "(48, 0)",
+     "(76, 2)",
+     "(91, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "e",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      6,
+      3
+     ],
+     [
+      false,
+      12,
+      6,
+      6
+     ],
+     [
+      false,
+      12,
+      9,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(3, 0)",
+     "(33, 1)",
+     "(48, 0)",
+     "(56, 0)",
+     "(121, 1)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "Q",
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      8,
+      4,
+      4
+     ],
+     [
+      false,
+      9,
+      4,
+      5
+     ],
+     [
+      false,
+      11,
+      4,
+      7
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(27, 2)",
+     "(33, 1)",
+     "(57, 0)",
+     "(61, 1)",
+     "(76, 2)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      13,
+      7,
+      5
+     ],
+     [
+      false,
+      16,
+      11,
+      3
+     ],
+     [
+      false,
+      16,
+      11,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(61, 1)",
+     "(70, 1)",
+     "(73, 0)",
+     "(91, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      6,
+      3,
+      3
+     ],
+     [
+      false,
+      10,
+      4,
+      6
+     ],
+     [
+      false,
+      12,
+      5,
+      7
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(35, 1)",
+     "(65, 0)",
+     "(70, 1)",
+     "(87, 1)",
+     "(91, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      6,
+      2
+     ],
+     [
+      false,
+      11,
+      7,
+      4
+     ],
+     [
+      false,
+      12,
+      7,
+      4
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(33, 1)",
+     "(35, 1)",
+     "(65, 0)",
+     "(70, 1)",
+     "(87, 1)",
+     "(113, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      6,
+      1
+     ],
+     [
+      false,
+      10,
+      8,
+      0
+     ],
+     [
+      false,
+      10,
+      8,
+      0
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(48, 0)",
+     "(61, 1)",
+     "(76, 2)",
+     "(91, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      11,
+      5,
+      5
+     ],
+     [
+      false,
+      13,
+      6,
+      6
+     ],
+     [
+      false,
+      15,
+      7,
+      7
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(33, 1)",
+     "(59, 2)",
+     "(61, 1)",
+     "(73, 0)",
+     "(111, 0)",
+     "(131, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      5,
+      5
+     ],
+     [
+      false,
+      11,
+      6,
+      5
+     ],
+     [
+      false,
+      11,
+      6,
+      5
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(31, 1)",
+     "(33, 1)",
+     "(59, 2)",
+     "(61, 1)",
+     "(73, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      12,
+      6,
+      6
+     ],
+     [
+      false,
+      13,
+      7,
+      5
+     ],
+     [
+      false,
+      13,
+      9,
+      4
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(69, 0)",
+     "(73, 0)",
+     "(79, 0)",
+     "(94, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      3,
+      6
+     ],
+     [
+      false,
+      10,
+      4,
+      6
+     ],
+     [
+      false,
+      10,
+      5,
+      5
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(31, 1)",
+     "(54, 0)",
+     "(64, 0)",
+     "(73, 0)",
+     "(91, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d odd",
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      6,
+      3
+     ],
+     [
+      false,
+      12,
+      7,
+      4
+     ],
+     [
+      false,
+      12,
+      7,
+      4
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(31, 1)",
+     "(48, 0)",
+     "(61, 1)",
+     "(64, 0)",
+     "(67, 1)",
+     "(91, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      11,
+      8,
+      2
+     ],
+     [
+      false,
+      15,
+      9,
+      3
+     ],
+     [
+      false,
+      16,
+      12,
+      2
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(3, 0)",
+     "(48, 0)",
+     "(56, 0)",
+     "(91, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "Q",
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      8,
+      5,
+      2
+     ],
+     [
+      false,
+      13,
+      5,
+      8
+     ],
+     [
+      false,
+      14,
+      5,
+      8
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(27, 2)",
+     "(48, 0)",
+     "(59, 2)",
+     "(76, 2)",
+     "(94, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      8,
+      3
+     ],
+     [
+      false,
+      15,
+      11,
+      3
+     ],
+     [
+      false,
+      16,
+      13,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(48, 0)",
+     "(56, 0)",
+     "(61, 1)",
+     "(64, 0)",
+     "(69, 0)",
+     "(94, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "Q",
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      12,
+      8,
+      4
+     ],
+     [
+      false,
+      13,
+      8,
+      4
+     ],
+     [
+      false,
+      15,
+      9,
+      4
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(33, 1)",
+     "(61, 1)",
+     "(73, 0)",
+     "(80, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      5,
+      5
+     ],
+     [
+      false,
+      12,
+      6,
+      5
+     ],
+     [
+      false,
+      13,
+      7,
+      5
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(35, 1)",
+     "(65, 0)",
+     "(70, 1)",
+     "(87, 1)",
+     "(91, 0)",
+     "(92, 1)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      7,
+      3
+     ],
+     [
+      false,
+      11,
+      8,
+      3
+     ],
+     [
+      false,
+      12,
+      8,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(31, 1)",
+     "(48, 0)",
+     "(80, 0)",
+     "(94, 0)",
+     "(112, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      6,
+      3
+     ],
+     [
+      false,
+      10,
+      6,
+      4
+     ],
+     [
+      false,
+      11,
+      6,
+      4
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(2, 0)",
+     "(3, 0)",
+     "(57, 0)",
+     "(111, 0)",
+     "(112, 0)",
+     "(131, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "e",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      7,
+      5,
+      2
+     ],
+     [
+      false,
+      8,
+      5,
+      3
+     ],
+     [
+      false,
+      8,
+      5,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(35, 1)",
+     "(65, 0)",
+     "(67, 1)",
+     "(70, 1)",
+     "(87, 1)",
+     "(91, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      8,
+      1
+     ],
+     [
+      true,
+      9,
+      9,
+      0
+     ],
+     [
+      true,
+      10,
+      10,
+      0
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(31, 1)",
+     "(33, 1)",
+     "(48, 0)",
+     "(69, 0)",
+     "(90, 0)",
+     "(94, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      8,
+      1
+     ],
+     [
+      false,
+      10,
+      9,
+      0
+     ],
+     [
+      false,
+      10,
+      9,
+      0
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(2, 0)",
+     "(31, 1)",
+     "(48, 0)",
+     "(69, 0)",
+     "(94, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "e",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      7,
+      3
+     ],
+     [
+      false,
+      11,
+      8,
+      3
+     ],
+     [
+      false,
+      14,
+      8,
+      4
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(2, 0)",
+     "(3, 0)",
+     "(57, 0)",
+     "(76, 2)",
+     "(91, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "e",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      5,
+      4
+     ],
+     [
+      false,
+      12,
+      8,
+      3
+     ],
+     [
+      false,
+      12,
+      8,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(73, 0)",
+     "(79, 0)",
+     "(80, 0)",
+     "(91, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      8,
+      2,
+      5
+     ],
+     [
+      false,
+      9,
+      3,
+      5
+     ],
+     [
+      false,
+      9,
+      3,
+      5
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(2, 0)",
+     "(3, 0)",
+     "(48, 0)",
+     "(69, 0)",
+     "(94, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "e",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      8,
+      7,
+      1
+     ],
+     [
+      false,
+      8,
+      7,
+      1
+     ],
+     [
+      false,
+      10,
+      7,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(2, 0)",
+     "(57, 0)",
+     "(61, 1)",
+     "(67, 1)",
+     "(69, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "e"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      11,
+      8,
+      3
+     ],
+     [
+      false,
+      15,
+      10,
+      5
+     ],
+     [
+      false,
+      17,
+      11,
+      6
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(70, 1)",
+     "(73, 0)",
+     "(80, 0)",
+     "(91, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      6,
+      4,
+      2
+     ],
+     [
+      false,
+      7,
+      5,
+      2
+     ],
+     [
+      false,
+      8,
+      6,
+      2
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(2, 0)",
+     "(57, 0)",
+     "(80, 0)",
+     "(111, 0)",
+     "(112, 0)",
+     "(131, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "e",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      3,
+      6
+     ],
+     [
+      false,
+      11,
+      5,
+      6
+     ],
+     [
+      false,
+      12,
+      6,
+      6
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(73, 0)",
+     "(80, 0)",
+     "(91, 0)",
+     "(111, 0)",
+     "(131, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      7,
+      2,
+      5
+     ],
+     [
+      false,
+      9,
+      3,
+      6
+     ],
+     [
+      false,
+      9,
+      4,
+      5
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(31, 1)",
+     "(33, 1)",
+     "(48, 0)",
+     "(59, 2)",
+     "(111, 0)",
+     "(131, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      6,
+      3
+     ],
+     [
+      false,
+      10,
+      6,
+      3
+     ],
+     [
+      false,
+      12,
+      6,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(31, 1)",
+     "(48, 0)",
+     "(61, 1)",
+     "(64, 0)",
+     "(69, 0)",
+     "(94, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      11,
+      9,
+      2
+     ],
+     [
+      false,
+      13,
+      9,
+      2
+     ],
+     [
+      false,
+      14,
+      10,
+      2
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(69, 0)",
+     "(73, 0)",
+     "(79, 0)",
+     "(91, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      7,
+      3,
+      4
+     ],
+     [
+      false,
+      7,
+      4,
+      3
+     ],
+     [
+      false,
+      7,
+      4,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(31, 1)",
+     "(48, 0)",
+     "(64, 0)",
+     "(67, 1)",
+     "(91, 0)",
+     "(94, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      11,
+      9,
+      1
+     ],
+     [
+      false,
+      14,
+      10,
+      2
+     ],
+     [
+      false,
+      15,
+      12,
+      2
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(2, 0)",
+     "(3, 0)",
+     "(33, 1)",
+     "(48, 0)",
+     "(56, 0)",
+     "(112, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "Q",
+     "d even",
+     "Higgs",
+     "L",
+     "e",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      8,
+      5,
+      3
+     ],
+     [
+      false,
+      8,
+      5,
+      3
+     ],
+     [
+      false,
+      8,
+      5,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(4, 1)",
+     "(69, 0)",
+     "(73, 0)",
+     "(79, 0)",
+     "(91, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      5,
+      4
+     ],
+     [
+      false,
+      9,
+      6,
+      3
+     ],
+     [
+      false,
+      10,
+      6,
+      4
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(2, 0)",
+     "(3, 0)",
+     "(48, 0)",
+     "(76, 2)",
+     "(91, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "e",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      5,
+      3
+     ],
+     [
+      false,
+      10,
+      5,
+      4
+     ],
+     [
+      false,
+      12,
+      6,
+      5
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(31, 1)",
+     "(33, 1)",
+     "(48, 0)",
+     "(90, 0)",
+     "(120, 0)",
+     "(131, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      7,
+      3
+     ],
+     [
+      false,
+      11,
+      9,
+      2
+     ],
+     [
+      false,
+      12,
+      10,
+      2
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(31, 1)",
+     "(33, 1)",
+     "(48, 0)",
+     "(54, 0)",
+     "(90, 0)",
+     "(131, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      11,
+      7,
+      4
+     ],
+     [
+      false,
+      12,
+      9,
+      3
+     ],
+     [
+      false,
+      14,
+      10,
+      4
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(31, 1)",
+     "(48, 0)",
+     "(54, 0)",
+     "(64, 0)",
+     "(69, 0)",
+     "(94, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      11,
+      10,
+      1
+     ],
+     [
+      false,
+      14,
+      12,
+      1
+     ],
+     [
+      false,
+      15,
+      14,
+      1
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(27, 2)",
+     "(31, 1)",
+     "(48, 0)",
+     "(59, 2)",
+     "(94, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      8,
+      2
+     ],
+     [
+      false,
+      14,
+      11,
+      3
+     ],
+     [
+      false,
+      15,
+      12,
+      2
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(73, 0)",
+     "(79, 0)",
+     "(91, 0)",
+     "(111, 0)",
+     "(131, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      8,
+      2,
+      6
+     ],
+     [
+      false,
+      11,
+      3,
+      8
+     ],
+     [
+      false,
+      11,
+      3,
+      7
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(2, 0)",
+     "(3, 0)",
+     "(57, 0)",
+     "(111, 0)",
+     "(131, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "e",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      8,
+      2,
+      6
+     ],
+     [
+      false,
+      10,
+      5,
+      4
+     ],
+     [
+      false,
+      10,
+      6,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(31, 1)",
+     "(33, 1)",
+     "(48, 0)",
+     "(90, 0)",
+     "(111, 0)",
+     "(131, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      6,
+      3
+     ],
+     [
+      false,
+      10,
+      7,
+      3
+     ],
+     [
+      false,
+      13,
+      8,
+      4
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(33, 1)",
+     "(48, 0)",
+     "(67, 1)",
+     "(69, 0)",
+     "(121, 1)",
+     "(131, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      10,
+      7,
+      3
+     ],
+     [
+      false,
+      11,
+      8,
+      3
+     ],
+     [
+      false,
+      12,
+      10,
+      2
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(3, 0)",
+     "(54, 0)",
+     "(73, 0)",
+     "(94, 0)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d odd",
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      8,
+      4,
+      3
+     ],
+     [
+      false,
+      9,
+      4,
+      3
+     ],
+     [
+      false,
+      9,
+      5,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(0, 2)",
+     "(3, 0)",
+     "(54, 0)",
+     "(73, 0)",
+     "(91, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d odd",
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      7,
+      2,
+      5
+     ],
+     [
+      false,
+      9,
+      3,
+      6
+     ],
+     [
+      false,
+      9,
+      3,
+      6
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(27, 2)",
+     "(33, 1)",
+     "(48, 0)",
+     "(59, 2)",
+     "(111, 0)",
+     "(131, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      6,
+      3
+     ],
+     [
+      false,
+      10,
+      6,
+      3
+     ],
+     [
+      false,
+      12,
+      8,
+      3
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(48, 0)",
+     "(76, 2)",
+     "(91, 0)",
+     "(111, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      4,
+      5
+     ],
+     [
+      false,
+      12,
+      4,
+      7
+     ],
+     [
+      false,
+      16,
+      5,
+      9
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(2, 0)",
+     "(69, 0)",
+     "(72, 0)",
+     "(73, 0)",
+     "(94, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "e"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      7,
+      2
+     ],
+     [
+      false,
+      10,
+      8,
+      2
+     ],
+     [
+      false,
+      10,
+      8,
+      2
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(3, 0)",
+     "(31, 1)",
+     "(48, 0)",
+     "(73, 0)",
+     "(91, 0)",
+     "(123, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "L",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      9,
+      5,
+      4
+     ],
+     [
+      false,
+      13,
+      6,
+      7
+     ],
+     [
+      false,
+      14,
+      6,
+      8
+     ]
+    ]
+   },
+   {
+    "fields on": 32,
+    "off (of the 38)": [
+     "(27, 2)",
+     "(57, 0)",
+     "(59, 2)",
+     "(61, 1)",
+     "(76, 2)",
+     "(111, 0)"
+    ],
+    "positive functional": true,
+    "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": null,
+    "that monomial": null,
+    "D cone": false,
+    "U(1) rank": 14,
+    "blocks that lose rank (up to 8 vevs)": [
+     "d even",
+     "Higgs",
+     "W3",
+     "octet"
+    ],
+    "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+     [
+      false,
+      13,
+      9,
+      4
+     ],
+     [
+      false,
+      16,
+      12,
+      3
+     ],
+     [
+      false,
+      16,
+      15,
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ "other supports": {
+  "off (54, 0) (57, 0) (64, 0) (113, 0)": {
+   "fields on": 34,
+   "off (of the 38)": [
+    "(54, 0)",
+    "(57, 0)",
+    "(64, 0)",
+    "(113, 0)"
+   ],
+   "positive functional": false,
+   "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": 9,
+   "that monomial": "(2, 0) (3, 0) (33, 1) (35, 1) (60, 0) (61, 1) (94, 0) (111, 0) (112, 0)",
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": [],
+   "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+    [
+     false,
+     13,
+     12,
+     0
+    ],
+    [
+     false,
+     22,
+     18,
+     1
+    ],
+    [
+     false,
+     32,
+     18,
+     2
+    ]
+   ]
+  },
+  "climb: on (23, 1) (58, 0) (62, 0) (101, 1)": {
+   "fields on": 42,
+   "off (of the 38)": [],
+   "positive functional": false,
+   "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": 3,
+   "that monomial": "(9, 0) (62, 0) (120, 0)",
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": [],
+   "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+    [
+     false,
+     43,
+     28,
+     0
+    ],
+    [
+     false,
+     45,
+     28,
+     0
+    ],
+    [
+     false,
+     46,
+     28,
+     0
+    ]
+   ]
+  },
+  "climb: on (62, 0) (101, 0) (104, 1) (124, 0)": {
+   "fields on": 42,
+   "off (of the 38)": [],
+   "positive functional": false,
+   "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": 3,
+   "that monomial": "(87, 1) (111, 0) (124, 0)",
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": [],
+   "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+    [
+     false,
+     38,
+     28,
+     0
+    ],
+    [
+     false,
+     44,
+     28,
+     0
+    ],
+    [
+     false,
+     45,
+     28,
+     0
+    ]
+   ]
+  },
+  "climb: off (33, 1) (48, 0) (59, 2), on (28, 1)": {
+   "fields on": 36,
+   "off (of the 38)": [
+    "(33, 1)",
+    "(48, 0)",
+    "(59, 2)"
+   ],
+   "positive functional": false,
+   "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": 11,
+   "that monomial": "(3, 0) (35, 1)^2 (61, 1) (64, 0) (79, 0) (90, 0) (111, 0) (123, 0)^2 (131, 0)",
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": [
+    "Higgs",
+    "W3",
+    "octet"
+   ],
+   "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+    [
+     false,
+     14,
+     13,
+     0
+    ],
+    [
+     false,
+     15,
+     14,
+     0
+    ],
+    [
+     false,
+     16,
+     15,
+     0
+    ]
+   ]
+  },
+  "climb: off (33, 1) (48, 0) (59, 2) (113, 0)": {
+   "fields on": 34,
+   "off (of the 38)": [
+    "(33, 1)",
+    "(48, 0)",
+    "(59, 2)",
+    "(113, 0)"
+   ],
+   "positive functional": false,
+   "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": 11,
+   "that monomial": "(3, 0) (35, 1)^2 (61, 1) (64, 0) (79, 0) (90, 0) (111, 0) (123, 0)^2 (131, 0)",
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": [
+    "Higgs",
+    "W3",
+    "octet"
+   ],
+   "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+    [
+     false,
+     12,
+     11,
+     0
+    ],
+    [
+     false,
+     15,
+     14,
+     0
+    ],
+    [
+     false,
+     16,
+     15,
+     0
+    ]
+   ]
+  },
+  "all 62 fields": {
+   "fields on": 62,
+   "off (of the 38)": [],
+   "positive functional": false,
+   "least degree of a monomial of W type (G, S, H, P) with every field on, exponents <= 40": 3,
+   "that monomial": "(0, 0) (4, 2) (10, 1)",
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": [],
+   "torus test at degree 8, 9, 10: [passes, independent equations, Rado rank, single-term]": [
+    [
+     true,
+     48,
+     48,
+     0
+    ],
+    [
+     true,
+     48,
+     48,
+     0
+    ],
+    [
+     true,
+     48,
+     48,
+     0
+    ]
+   ]
+  }
+ }
+}

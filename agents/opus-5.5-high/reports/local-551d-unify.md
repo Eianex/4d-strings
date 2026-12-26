@@ -555,8 +555,8 @@ string scale by a vev that cannot be small (the other session reports at least 4
 zeros: that is the opposite problem and is not judged here).
 
 **0D0A9B9832EE (ours): structurally possible**, no forced ratio: its octet and W3 have different lists (55 and 49
-terms, 6 monomials apart), so their ratio is free by structure. This is the content of the four in which a fit
-with octet and W3 as the two levers is not against the structure. *Falsified* if the six monomials of difference
+terms), so their ratio is free by structure. This is the content of the four in which a fit
+with octet and W3 as the two levers is not against the structure. *Falsified* if the monomials in which the two lists differ
 are zero by an exact rule or are off in every vacuum.
 
 **0EF54B38C4FD, E62FC0CF2572: not done.** They are defined in `wide2.json` (weak SU(3)) and have no field list in
@@ -598,7 +598,8 @@ R7799 unused.
   vacuum puts the pairs there. The m_S of the proton is a proxy (1e11 GeV) outside 551D40AD725A.
 - Two things changed after the first look at the numbers, before anything was published: a sign in the
   contribution of the tied pair was wrong and was corrected, and x was restricted to 10 to 14 because the
-  programme otherwise used x = 6.6. With x from 5.6 the verdicts are the same.
+  programme otherwise used x = 6.6. A wider range of x can only add solutions, so the "possible" lines stand; the
+  two "not enough" numbers (3.99, 3.64) were not recomputed with x below 10.
 - The d-with-L and Q-with-d coincidences of single entries are not turned into constraints.
 - Degree 7 only; one code.
 

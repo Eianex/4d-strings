@@ -6,7 +6,10 @@ multiplets: a restricted family is enough). If it has a solution a with W cut at
 W'' contains the image of dF/da (the criterion of task generic-count), every small change of these coefficients moves the solution instead of killing it: vacua of the cut W exist for
 an open set of coefficients (F = 0 alone for a dense set, the condition being algebraic). If W'' has rank n - dim(orbit) as well, the solution is isolated and also survives small
 terms of any higher degree. It says nothing about the actual coefficients of the string, nor about the size of the vevs.
+With SETS.jsonl (parity_ceiling_sets.py) the same on the fields of each found set: phi is a general vev on them, F is asked of ALL even fields, and D = 0
+is asked of its orbit (F = 0 and all ranks are the same along the complexified gauge orbit, so the D = 0 point may have more components on).
 Run: python FILE DEFS.json CLASSES.json DEG [CLASS,...]     (CLASSES of parity_ceiling_close.py classes; the answer is written there)
+     python FILE DEFS.json CLASSES.json DEG CLASS SETS.jsonl OUT.jsonl
 """
 
 import json
@@ -68,7 +71,26 @@ def rank(a, tol=1e-9):
     return k, [float(s[k - 1] / s[0]), float(s[k] / s[0]) if k < len(s) else 0.0]
 
 
-def main(defs, out, deg, which=None):
+OPEN = "vacuum for an open set of coefficients"
+
+
+def solve(gs, hs, use, rng):
+    a = np.array(gs).T
+    _, s, vh = np.linalg.svd(a)
+    k = int((s > 1e-9 * s[0]).sum())
+    null = vh[k:].conj()
+    o = {"rank of dF/da": k, "free coefficients left by F = 0": len(null)}
+    if len(null):
+        q = null.T @ (rng.normal(size=len(null)) + 1j * rng.normal(size=len(null)))
+        o["invariants forced to zero"] = int((np.abs(q) < 1e-9 * np.abs(q).max()).sum())
+        w2 = np.einsum("k,kij->ij", q, np.array(hs))[:, use]
+        kh, gap = rank(w2)
+        both, _ = rank(np.c_[w2 / np.abs(w2).max(), a])
+        o |= {"rank of W''": kh, "gap": gap, "equations too many": both - kh, OPEN: both == kh and o["invariants forced to zero"] == 0}
+    return o
+
+
+def main(defs, out, deg, which=None, sets=None, answer=None):
     _, g, m = lp.start(defs)
     h, p, deg = lm.Hidden(g.f, g), Path(out), int(deg)
     t, b = pc.generators(g, h)
@@ -84,47 +106,64 @@ def main(defs, out, deg, which=None):
         inv, skipped = invariants(m, e, deg, 1)
         on = np.array([m.ph[j] == (0,) for j in g.s])
         pos = [g.s.index(i) for i in m.vev]
-        r = c["vacuum, rank test"] = {"invariants left out": skipped}
-        for seed in range(2):
-            rng = np.random.default_rng(seed)
+        tasks = [("all even fields", None)]
+        if sets:
+            got = [json.loads(x) for x in Path(sets).read_text(encoding="utf8").splitlines()]
+            tasks = [(f"line {i}: {x['asked']} K {x['K']} mode {x['mode']}", set(x["set"])) for i, x in enumerate(got) if x["class"] == c["class"] and "set" in x]
+        for label, chosen in tasks:
+            r = {"set": label, "invariants left out": skipped}
+            test(g, h, m, t, b, inv, deg, on if chosen is None else np.array([m.name(j) in chosen for j in g.s]), pos, r, chosen is None)
+            if answer:
+                with open(answer, "a", encoding="utf8") as fo:
+                    fo.write(json.dumps({"class": c["class"]} | r) + "\n")
+            else:
+                c["vacuum, rank test"] = r
+            print("class", c["class"], len(pos), "fields", label, f"{time.time() - t0:.0f} s {cm.memory():.0f} MB")
+            for k, o in r.items():
+                print("   ", k, o, flush=True)
+        if not answer:
+            p.write_text(json.dumps(res) + "\n", encoding="utf8")
+
+
+def test(g, h, m, t, b, inv, deg, on, pos, r, everything):
+    for seed in range(2):
+        rng = np.random.default_rng(seed)
+        if everything:
             z = rng.normal(size=(2, len(g.s)))
             v, d = pc.descend(t, b, (z[0] + 1j * z[1]) * on / 8, 200)
-            if d > 1e-9:
-                r["no D = 0"] = d
+        else:
+            v = (rng.normal(size=len(on)) + 1j * rng.normal(size=len(on))) * on / 8
+            d = pc.descend(t, b, v, 200)[1]
+        if d > 1e-9:
+            r["no D = 0"] = d
+            if everything:
                 break
-            v = v / np.abs(v).max()
-            orbit = np.array([x @ v for x in t] + [x[np.ix_(g.s, g.s)] @ v for _, y, x in h.ops if not y] + [x[np.ix_(g.s, g.s)].T @ v for _, y, x in h.ops if not y])[:, pos]
-            orbit = orbit[np.abs(orbit).max(1) > 1e-12]
-            dim, _ = rank(orbit)
-            v = v[pos]
-            gs, hs, deg_of = [], [], []
-            for n in range(3, deg + 1):
-                for x, k in inv[n]:
-                    a, w = derivatives(x, k, v)
-                    s = np.abs(a).max()
-                    gs.append(a / s)
-                    hs.append(w / s)
-                    deg_of.append(n)
-                if not gs:
+        v = v / np.abs(v).max()
+        orbit = np.array([x @ v for x in t] + [x[np.ix_(g.s, g.s)] @ v for _, y, x in h.ops if not y] + [x[np.ix_(g.s, g.s)].T @ v for _, y, x in h.ops if not y])[:, pos]
+        orbit = orbit[np.abs(orbit).max(1) > 1e-12]
+        use = np.flatnonzero(on[pos])
+        r[f"seed {seed}: fields on, smallest, |D|"] = [len(use), float(np.abs(v[pos][use]).min()), d]  # of the orbit
+        dim, _ = rank(orbit)
+        v = v[pos]
+        gs, hs, deg_of = [], [], []
+        for n in range(3, deg + 1):
+            for x, k in inv[n]:
+                a, w = derivatives(x, k, v)
+                s = np.abs(a).max()
+                if s < 1e-12:  # two or more fields off: nothing in F nor in its derivative along the vevs
                     continue
-                a = np.array(gs).T
-                leak = float(np.abs(orbit @ a).max())
-                _, s, vh = np.linalg.svd(a)
-                k = int((s > 1e-9 * s[0]).sum())
-                null = vh[k:].conj()
-                o = {"invariants": len(gs), "rank of dF/da": k, "fields minus gauge directions": len(pos) - dim, "free coefficients left by F = 0": len(null), "gauge invariance": leak}
-                if len(null):
-                    q = null.T @ (rng.normal(size=len(null)) + 1j * rng.normal(size=len(null)))
-                    o["invariants forced to zero"] = int((np.abs(q) < 1e-9 * np.abs(q).max()).sum())
-                    w2 = np.einsum("k,kij->ij", q, np.array(hs))
-                    kh, gap = rank(w2)
-                    both, _ = rank(np.c_[w2 / np.abs(w2).max(), a])
-                    o |= {"rank of W''": kh, "gap": gap, "flat directions": len(pos) - dim - kh, "vacuum for an open set of coefficients": both == kh and o["invariants forced to zero"] == 0}
-                r[f"seed {seed}, degree {n}"] = o
-        print("class", c["class"], len(pos), "fields", f"{time.time() - t0:.0f} s {cm.memory():.0f} MB")
-        for k, o in r.items():
-            print("   ", k, o, flush=True)
-        p.write_text(json.dumps(res) + "\n", encoding="utf8")
+                gs.append(a / s)
+                hs.append(w / s)
+                deg_of.append(n)
+            if not gs:
+                continue
+            a = np.array(gs).T
+            leak = float(np.abs(orbit @ a).max())
+            o = {"invariants": len(gs), "fields on minus gauge directions": len(use) - dim, "gauge invariance": leak} | solve(gs, hs, use, rng)
+            if n == deg and o.get(OPEN):  # exact zeros not known: the answer with a random 40 % of the invariants above degree 3 set to zero
+                cut = [[k for k, x in enumerate(deg_of) if x == 3 or rng.random() < 0.6] for _ in range(10)]
+                o["the same without 40 % of the invariants of degree 4 or more, times of 10"] = sum(bool(solve([gs[k] for k in q], [hs[k] for k in q], use, rng).get(OPEN)) for q in cut)
+            r[f"seed {seed}, degree {n}"] = o
 
 
 if __name__ == "__main__":

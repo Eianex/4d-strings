@@ -1,0 +1,102 @@
+{
+ "stored point": {
+  "fields on": 34,
+  "broken generators, all fields": 15,
+  "of them moving fields of the support": 13,
+  "rank of the F equations on the support (complex)": 11,
+  "least non-zero, largest zero singular value": [
+   0.0003262493190365204,
+   7.769865556484432e-17
+  ],
+  "real null directions of (F, D) on the support": 33,
+  "rank": 35,
+  "flat real directions, gauge ones inside the support removed": 20,
+  "the subtraction of s551d_unify.local (all broken generators)": 18,
+  "all 62 fields free: rank of the second derivatives of W": 30,
+  "all 62 fields free: complex flat directions": 17,
+  "hidden root D term: |sum conj(a) b|, doublets with both components on": [
+   0.0,
+   0
+  ]
+ },
+ "A2": {
+  "fields on": 34,
+  "broken generators, all fields": 15,
+  "of them moving fields of the support": 13,
+  "rank of the F equations on the support (complex)": 11,
+  "least non-zero, largest zero singular value": [
+   9.987614785983214e-05,
+   5.3812782661789163e-17
+  ],
+  "real null directions of (F, D) on the support": 33,
+  "rank": 35,
+  "flat real directions, gauge ones inside the support removed": 20,
+  "the subtraction of s551d_unify.local (all broken generators)": 18,
+  "all 62 fields free: rank of the second derivatives of W": 30,
+  "all 62 fields free: complex flat directions": 17,
+  "hidden root D term: |sum conj(a) b|, doublets with both components on": [
+   0.0,
+   0
+  ]
+ },
+ "end point 28": {
+  "fields on": 34,
+  "broken generators, all fields": 15,
+  "of them moving fields of the support": 13,
+  "rank of the F equations on the support (complex)": 11,
+  "least non-zero, largest zero singular value": [
+   0.00020605855529239053,
+   6.436902909144717e-17
+  ],
+  "real null directions of (F, D) on the support": 33,
+  "rank": 35,
+  "flat real directions, gauge ones inside the support removed": 20,
+  "the subtraction of s551d_unify.local (all broken generators)": 18,
+  "all 62 fields free: rank of the second derivatives of W": 30,
+  "all 62 fields free: complex flat directions": 17,
+  "hidden root D term: |sum conj(a) b|, doublets with both components on": [
+   0.0,
+   0
+  ]
+ },
+ "end point 23": {
+  "fields on": 37,
+  "broken generators, all fields": 15,
+  "of them moving fields of the support": 13,
+  "rank of the F equations on the support (complex)": 11,
+  "least non-zero, largest zero singular value": [
+   4.5224700767968846e-05,
+   7.525602432028534e-17
+  ],
+  "real null directions of (F, D) on the support": 39,
+  "rank": 35,
+  "flat real directions, gauge ones inside the support removed": 26,
+  "the subtraction of s551d_unify.local (all broken generators)": 24,
+  "all 62 fields free: rank of the second derivatives of W": 30,
+  "all 62 fields free: complex flat directions": 17,
+  "hidden root D term: |sum conj(a) b|, doublets with both components on": [
+   0.0,
+   0
+  ]
+ },
+ "end point 26": {
+  "fields on": 37,
+  "broken generators, all fields": 15,
+  "of them moving fields of the support": 13,
+  "rank of the F equations on the support (complex)": 11,
+  "least non-zero, largest zero singular value": [
+   0.00010053362143957643,
+   7.872767038194643e-17
+  ],
+  "real null directions of (F, D) on the support": 39,
+  "rank": 35,
+  "flat real directions, gauge ones inside the support removed": 26,
+  "the subtraction of s551d_unify.local (all broken generators)": 24,
+  "all 62 fields free: rank of the second derivatives of W": 30,
+  "all 62 fields free: complex flat directions": 17,
+  "hidden root D term: |sum conj(a) b|, doublets with both components on": [
+   0.0,
+   0
+  ]
+ }
+}

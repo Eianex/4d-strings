@@ -13,6 +13,7 @@ Search on the zero set of F = D = 0 of the stored W (degree 7) for points where 
 The zero set, the masses and the checks are those of s551d_unify.py / s551d_checks.py. Stops above 190 MB of private bytes.
 """
 
+import functools
 import gzip
 import json
 import sys
@@ -337,19 +338,26 @@ def neutral(cert_path, out, dest, draws="6"):
 
 
 # ---------------------------------------------------------------- everything in the cost (fifth part)
+@functools.cache
+def tensors(cert_path, out):
+    return s.load_tensors(cert_path, out)
+
+
 class Fast:
     """The per-draw part of s551d_checks.count in double precision (no neutral sector): pair masses, mu, top, Yukawas, proton dimension 5 and 6."""
 
-    def __init__(self, cert_path, out):
-        _, _, _, _, rows, shape, par, _, keep, _, deg, exact = s.load_tensors(cert_path, out)
+    def __init__(self, cert_path, out, cut=7, on=None):
+        """cut: largest total degree of the mass terms kept (7: consistent with the zero; up to 10 only to see how much the next orders move the numbers). on: fields allowed to be nonzero."""
+        _, _, _, _, rows, shape, par, _, keep, _, deg, exact = tensors(cert_path, out)
+        wide = max(5, cut - 2)
         keep = keep.copy()
         keep[list(u.DROP)] = False
-        ok = lambda a: deg[a] <= 7 and keep[a] and (deg[a] > 4 or abs(np.nan_to_num(exact[a])) > 1e-9)  # noqa: E731
+        ok = lambda a: deg[a] <= cut and keep[a] and (deg[a] > 4 or abs(np.nan_to_num(exact[a])) > 1e-9) and (on is None or set(rows[a][4]) <= on)  # noqa: E731
         self.sel = np.array([a for a in range(len(rows)) if ok(a)])
         self.nrows, self.shape, self.par = len(rows), shape, par
         self.nm = [rows[a][0] for a in self.sel]
         self.ent = [tuple(int(t) for t in np.unravel_index(rows[a][1], shape[rows[a][0]])) for a in self.sel]
-        self.pos = np.array([list(rows[a][4]) + [N] * (5 - len(rows[a][4])) for a in self.sel], int)
+        self.pos = np.array([list(rows[a][4]) + [N] * (wide - len(rows[a][4])) for a in self.sel], int)
         self.fix = np.array([exact[a] if deg[a] <= 4 else np.nan for a in self.sel])
         self.c6 = [k for k, a in enumerate(self.sel) if rows[a][0] in ("Moctet", "MW3") and tuple(rows[a][4]) == u.IB]
         self.top = [int(np.unravel_index(e, shape["yu"])[2]) for a, (n, e, k, _fl, _row) in enumerate(rows) if n == "yu" and k == 0 and abs(np.nan_to_num(exact[a])) > 1e-9][0]
@@ -362,7 +370,7 @@ class Fast:
         sel2, ent2, pos2, fix2, nm2 = [], [], [], [], []
         for a, (n, e, k, _fl, kp, row) in enumerate(r2):
             d = len(self.sh2[n]) + k
-            if n not in ("A", "Ap", "B", "Bp", "F", "R") or d > 7 or not kp:
+            if n not in ("A", "Ap", "B", "Bp", "F", "R") or d > cut or not kp or not (on is None or set(row) <= on):
                 continue
             idx = tuple(int(t_) for t_ in np.unravel_index(e, self.sh2[n]))
             ex = np.nan
@@ -372,7 +380,7 @@ class Fast:
                     continue
             sel2.append(a)
             ent2.append(idx)
-            pos2.append(list(row) + [N] * (5 - len(row)))
+            pos2.append(list(row) + [N] * (wide - len(row)))
             fix2.append(ex)
             nm2.append(n)
         self.sel2, self.ent2, self.pos2, self.fix2, self.nm2 = np.array(sel2), ent2, np.array(pos2, int), np.array(fix2), nm2
@@ -388,17 +396,23 @@ class Fast:
         co2 = np.where(np.isnan(self.fix2), (md(u2) * np.exp(1j * ph2))[self.sel2], self.fix2)
         return co, co2
 
+    def group(self, nm, ent, key):
+        if not hasattr(self, key):
+            g = {n: [k for k, a in enumerate(nm) if a == n] for n in dict.fromkeys(nm)}
+            setattr(self, key, {n: (np.array(ks), tuple(np.array([ent[k] for k in ks]).T)) for n, ks in g.items()})
+        return getattr(self, key)
+
     def eval(self, v, cc):
         co, co2 = cc
         ve = np.append(v, 1.0)
         val = co * ve[self.pos].prod(1)
         ten = {t_: np.zeros(self.shape[t_], complex) for t_ in self.shape}
-        for k, nm in enumerate(self.nm):
-            ten[nm][self.ent[k]] += val[k]
+        for nm, (ks, ix) in self.group(self.nm, self.ent, "g1").items():
+            np.add.at(ten[nm], ix, val[ks])
         val2 = co2 * ve[self.pos2].prod(1)
         t2 = {t_: np.zeros(self.sh2[t_], complex) for t_ in ("A", "Ap", "B", "Bp", "F", "R")}
-        for k, nm in enumerate(self.nm2):
-            t2[nm][self.ent2[k]] += val2[k]
+        for nm, (ks, ix) in self.group(self.nm2, self.ent2, "g2").items():
+            np.add.at(t2[nm], ix, val2[ks])
         out, light, fam = {}, {}, {}
         for name, typ in (("MQ", "Q"), ("Md", "d"), ("Me", "e"), ("ML", "L")):
             bl = s.blocks(self.par, name)
@@ -442,9 +456,10 @@ class Fast:
         f_t = t2["F"] + t2["F"].transpose(1, 0, 2, 3) * (1 - np.eye(3))[:, :, None, None]
         zz = {"A": np.einsum("abd,ds->abs", a_t, ua.conj()), "Ap": np.einsum("ued,eb,ds->ubs", t2["Ap"], le_, ua.conj()), "B": np.einsum("qld,la,sd->qas", t2["B"], ll, vbh.conj()),
               "Bp": np.einsum("ucd,ca,sd->uas", t2["Bp"], ld, vbh.conj()), "F": np.einsum("abcl,lm->abcm", f_t, ll), "R": np.einsum("uvde,da,eb->uvab", t2["R"], ld, le_), "S": np.maximum(st, 1e-15),
-              "qu": rot["yu"][0], "ur": rot["yu"][1], "dr": rot["yd"][1], "le": rot["ye"][0], "er": rot["ye"][1]}
+              "qu": rot["yu"][0], "ur": rot["yu"][1], "dr": rot["yd"][1], "le": rot["ye"][0], "er": rot["ye"][1], "yd": out["yd"], "ye": out["ye"]}
         p5, p6, _ = ck.proton(zz)
         out["need"], out["p6"] = 10 + p5 / 2, p6
+        out["light L, H_u"] = (ll, hu[1])                                    # for the neutral sector (551d-joint)
         return out
 
 

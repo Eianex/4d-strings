@@ -4,6 +4,88 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 26 de diciembre de 2026 (cuarta entrada) · Frente B: un equilibrio exacto sin ningún número desconocido, un modelo que protege al protón para siempre, y lo que el mejor punto no predice
+
+**La idea.** Hasta ahora casi todos nuestros equilibrios dependían en parte de números sorteados, porque no sabemos calcular todos los que aparecen en las ecuaciones. Hoy tenemos el primero del modelo SU(3)⁷ que **vale para cualquier valor de esos números y a todo orden**, con las fuerzas del Modelo Estándar. Tiene un precio alto: deja sin masa muchas partículas de más y también el quark top. Aparece además un modelo, M8, con una simetría exacta que impide que el protón se desintegre y con el top pesado de forma directa; falta mirar si tiene equilibrio. Y en el modelo de siempre, M1, las condiciones **no se contradicen entre sí**, pero el punto que lo enseña se ha buscado a medida y no predice nada. **Sigue sin haber ningún vacío que sea nuestro universo.**
+
+Desde esta entrada los modelos llevan nombres cortos: M1 = 551D40AD725A · M2 = 0D0A9B9832EE · M3 = B565D9970A05 · M4 = C14C91A0588D · M5 = E62FC0CF2572 · M6 = E16B8B00F3E2 · M7 = 0EF54B38C4FD · M8 = 28:666 (redes de determinante 192) · M9 = A2875013B181:0:2 · M10 = ADE85C047396:0:1.
+
+**1. SU(3)⁷, el modelo de las tres familias: un equilibrio exacto (R7940 a R7947, R7960 a R7969).** *Demostración corta a mano, más 41 comprobaciones exactas por programa; el equilibrio de cargas, con 60 cifras. Un autor, sin revisar.*
+
+- **El contenido se confirma por otro camino.** Contando a mano los vectores de la red, sin el programa principal, salen las mismas 56 partículas mensajeras y 302 de materia. Hay doce maneras de decidir qué fuerza es cuál, y todas dan tres familias completas.
+- **De dónde sale aquí el 3.** En la mejor de las doce, las tres familias son los tres «colores» de otra de las siete fuerzas. El número de familias es el tamaño de un grupo, no una resta.
+- **El equilibrio.** Se encienden los 24 campos neutros de cuatro tipos. Las derivadas de la energía se anulan todas por una cuenta de restos al dividir por 3, sin que importe el valor de los números que no conocemos. Quedan exactamente SU(3) × SU(2) × U(1) y una fuerza oculta. Entre los que se sostienen solo por reglas de este tipo, es el único en esa lectura.
+- **Lo que tiene en contra.** A ningún orden reciben masa una pareja de quarks Q, una de tipo u, seis de tipo d, seis de electrones, quince de dobletes, dos octetes de color, un triplete débil **ni el quark top**. Con esas partículas cerca de 1 TeV, la fuerza del color se dispara hacia 400 TeV. Para evitarlo tendrían que pesar más de unos 2·10¹⁵ GeV (*estimación a un lazo*). Pasa 3 de las 13 comprobaciones, con ningún número ajustado.
+- **El top.** El primer término que da masa a las tres familias las reparte como 1 : 1 : 0, dos iguales y una nula. No se parece a lo medido. Un top pesado y solo tendría que venir de otras partículas del modelo.
+- **Una corrección nuestra.** El primer estudio del modelo encontró equilibrios más bonitos, sin parejas de más. No valen: usaban cuatro tipos de término y dos de ellos son cero exacto (R7944, R7945). La regla de simetría de aquel informe también estaba mal (R7947, refutado).
+- **Qué podría salvarlo.** La simetría que impide las masas se rompería si la fuerza oculta se vuelve intensa y sus partículas se agrupan. Al integrar hemos visto que esa fuerza lleva además una partícula propia que tampoco recibe masa a ningún orden, y eso cambia la cuenta. Se está estudiando.
+
+**2. M8: el protón protegido para siempre y el top directo (R7848 a R7854).** *Calculado con código, un programa, sin sortear nada.*
+
+- De los 284 modelos guardados de esta clase, dos admiten la simetría completa que protege al protón con las cargas equilibradas y solo el Modelo Estándar. Se llama trialidad bariónica y dice que el número de protones más neutrones solo puede cambiar de tres en tres; un protón suelto no puede desintegrarse.
+- **M8 tiene además el término del top sin ayuda de otros campos**, dentro de esa simetría. El otro, 31:773, no lo tiene, y sus fuerzas no se unen con ninguna elección de masas (falla por 2,19 con un límite de 0,5).
+- **Queda una espina.** Todas las parejas de más *pueden* recibir masa con cinco campos o menos, salvo un octete de color, que no la recibe con menos de dieciséis. Tendría que venir de la rotura de la supersimetría.
+- **Falta lo decisivo.** Las cargas se equilibran, pero nadie ha mirado todavía las derivadas de la energía. No es un vacío. Las fuerzas encajan solo eligiendo dos masas para dos condiciones, así que no cuentan como acierto.
+- 54 de los 284, M8 incluido, tienen una simetría que cambia el signo de la energía y que podría proteger la masa del Higgs. No se sabe aún cómo actúa sobre sus partículas.
+
+**3. M1: las condiciones no chocan, pero el punto no predice nada (R7930 a R7937).** *Calculado con código, un programa; la forma de las ecuaciones es exacta.*
+
+La pregunta de esta tarde era si el quark up, el Higgs, las fuerzas y el neutrino se estorban por obligación. **Hasta los productos de siete campos, no.** Las once ecuaciones se resuelven enteras, y hay un punto, B2, que pasa todas las comprobaciones: 12 de 13 en nuestra cuenta de siempre. Cuatro razones para no celebrarlo:
+
+- Se ha hallado moviendo **20 posiciones** además de los 3 números elegidos, y las doce cantidades que se comprueban se mueven por separado. Con esa libertad, acertar no es predecir.
+- Pasa todo en **1 de 80** sorteos: el que se usó para buscarlo. Con los demás, lo típico es 9 de 13, y 10 en el 16 %.
+- Al añadir los términos de ocho, nueve y diez campos fallan las fuerzas y las dos vías del protón. A ocho campos el equilibrio no continúa, salvo que dos números concretos valgan cero.
+- Los neutrinos salen de 0,47 y 0,00002 eV; las oscilaciones piden 0,05 y 0,009. El electrón no tiene masa.
+
+**Lo que M1 sí dice, sean cuales sean los números desconocidos:** el top directo con intensidad 0,89; la masa de una pareja de quarks de más; que el octete y el triplete pesan lo mismo; que el electrón no tiene masa hasta siete campos; y que uno de los campos no puede apagarse. Y una relación nueva: la masa del octete y la de tres neutrinos pesados salen del mismo producto, así que las fuerzas y los neutrinos van atados. Además, fuera de la fuerza y las familias, **ninguna comprobación está garantizada**.
+
+**4. Las otras torsiones: 45 modelos nuevos y una puerta cerrada (R7838 a R7845).** *Calculado con código, un programa; una parte es deducción exacta.*
+
+La clase de M1 tiene tres versiones de cada construcción, que solo difieren en una fase llamada torsión. Se había mirado una. Vistas las otras dos: 395 modelos, 67 con tres familias, 45 de ellos nuevos. Cuatro reúnen fuerzas limpias, top directo, cargas equilibradas y una simetría que cuida del protón; los mejores son **M9** y **M10**. M9 deja 106 cantidades por fijar, contra 124 de M1 y 75 del mejor publicado igual de limpio.
+
+- **La torsión decide cuántas familias hay**, y no puede tocar las fuerzas, sus niveles ni la hipercarga (*deducido y comprobado en 582 espectros*).
+- **Ninguna versión libra del problema de fondo:** en los 67, y en los 194 publicados, sobra una fuerza que obliga a encender campos y a alejarse del punto donde todo se sabe calcular. Para evitarlo hay que cambiar de red o de desplazamientos.
+- Nada en la torsión explica que haya un top pesado.
+- De paso, la cuenta de protección del protón en los 169 modelos anteriores, que era provisional, queda como definitiva.
+
+**5. Qué son los números que sorteamos.** Un término con N campos lleva delante una integral sobre los puntos en que esos campos tocan la superficie de la cuerda. Con tres campos no hay integral; con N, una de 2(N − 3) dimensiones. Los 1126 que tenemos exactos se escriben con un 2, un 3 y una sola constante (Λ = 2,2353), sin excepción. *Demostrado para cuatro campos en un caso; en el resto, reconocido con muchas cifras.* Por eso damos preferencia a lo que se puede afirmar por estructura, como en los puntos 1 y 2; los sorteos siguen sirviendo, con menos peso.
+
+**6. Correcciones a resultados anteriores.**
+
+- Las direcciones libres del equilibrio de M1 son 20 reales, o sea **10 complejas**; el 9 publicado era una resta mal hecha (R7814).
+- La escala que pide el protón en la vía de dimensión 5 dependía de unas fases que el programa elegía al azar: hasta 0,22 décadas en los puntos conocidos, y 0,73 en uno. Ningún veredicto cambia; los registros que la usan llevan aviso.
+- Los modelos de determinante 192 con la simetría del Higgs son **54, no 48**.
+- La lista guardada de esos 284 modelos depende de la biblioteca de álgebra del ordenador: aquí 43 salían mal leídos. Se han reconstruido y los registros que se apoyan en ella llevan aviso.
+
+**7. Clasificación: números elegidos contra cosas reproducidas.** Regla del dueño: nada se descarta por tener números elegidos. La última columna dice qué parte depende de sorteos.
+
+| modelo y punto | elegidos | reproducidos | qué depende de sorteos | programas |
+|---|---|---|---|---|
+| M1, punto B2 | 3 y 20 posiciones ajustadas | 12 de 13 en 1 de 80; 9 lo típico | casi todo: lo que lleva seis campos o más | uno |
+| M1, equilibrio de grado 7 | 5 (dos masas a mano) | 11 de 13 en el 5 % o 15 %; 10 o 9 en la mitad | igual | uno (y una segunda lectura) |
+| M1, punto 28 | 3 | 9 lo típico; 10 en 5 de 20 | igual | **dos** |
+| M1, punto 23 | 4 (el Higgs a mano) | 9 de 13 | igual | uno |
+| M1, punto A2 | 3 | 8 de 13 en 29 de 40 | igual | **dos** |
+| M1, grado 8 | 5 | 8 de 13 | igual | uno |
+| M1, cada término cero hasta diez campos | 6 | 6 de 13 | solo las masas; el equilibrio no | uno |
+| M1, cada término cero a todo orden | dos parejas sin masa, además | 4 de 13 | solo las masas | uno |
+| **SU(3)⁷, equilibrio exacto** | **0** (4 direcciones complejas libres) | 3 de 13 | **nada** | uno |
+| M7 | 13 | 9 o 10 de 13 | seis campos o más | uno |
+| M2 | 7 | 8 o 9 de 13 | seis campos o más | **dos** |
+| M4, grado 10 | 3 | 7 de 13 | cinco campos o más, con ceros exactos | uno |
+| 34D17760649D | 17 | 8 de 13 | todo, sin repetir | uno |
+| M5 | 9 | 6 a 8 de 13 | todo, sin repetir | uno |
+| F73D172E8E3C | 8 | 6 o 7 de 13 | todo, sin repetir | uno |
+| M3, grado 10 | 40 | 3 de 12 | parte de cinco y seis campos, y el resto | dos |
+
+M8, M9 y M10 no entran: no tienen todavía equilibrio ni masas.
+
+**Qué significa para la meta.** Tenemos por primera vez las dos mitades por separado: un equilibrio que no depende de nada desconocido, pero con partículas de más, y puntos con casi todas las cantidades en su sitio, pero dependientes de sorteos. Lo que hace falta es una cosa que tenga las dos.
+
+**Cómo se sigue.** En marcha y sin conclusiones: si los dos números de ocho campos de M1 valen cero, y qué pasa en el punto exacto de estos modelos. Lo siguiente es si la fuerza oculta de SU(3)⁷ puede dar masa a lo que sobra, y mirar las derivadas de la energía en M8.
+
+*Registro: 41 resultados nuevos (R7838 a R7845, R7848 a R7854, R7930 a R7937, R7940 a R7947, R7960 a R7969) y notas con fecha en los anteriores afectados. Detalle técnico: secciones 222 a 229 de `notes/e6-transposition-331.md`.*
+
 ## 26 de diciembre de 2026 (tercera entrada) · Frente B: la idea de partida construida como modelo de cuerdas, un modelo con exactamente tres familias, y el punto de las fuerzas confirmado por dos programas
 
 **La idea.** El proyecto nació de repartir las 24 vibraciones de la cuerda en ciclos de longitudes 1, 2, 3 y 6. Esta mañana sabíamos que esa idea, tomada al pie de la letra (mover planos enteros), solo cabe de una manera en cuatro dimensiones, y que nadie la había construido. **Ya está construida, y es una teoría de cuerdas consistente.** Como modelo de partículas no sirve tal cual: le salen quarks con cargas de color que no existen. Por el camino ha aparecido otro modelo, emparentado con los que ya estudiábamos, con **exactamente tres familias** y nada más quiral; falta ver si sus fuerzas se pueden romper hasta las nuestras. En el mejor modelo de siempre, 551D40AD725A, el punto donde las tres fuerzas se unen sin ajustar nada **ya lo han visto dos programas**. Y una vía que parecía elegante, vacíos protegidos por una simetría exacta, queda cerrada en ese modelo. **Sigue sin haber ningún punto que lo pase todo.**

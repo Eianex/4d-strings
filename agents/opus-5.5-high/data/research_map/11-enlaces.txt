@@ -119,3 +119,10 @@
 ~su3siete|a2c|tres bloques E6, sin el segundo giro
 ~x551todo|x551lev|parte de este punto
 ~x551sim|x551estr|refuta sus dos candidatos
+
+~x551B2|x551todo|la búsqueda siguiente
+~x551fijo|x551estr|lo amplía
+~torsion|c169|la misma lista, con las otras dos torsiones
+~su3exacto|x551sim|aquí sí hay un equilibrio protegido término a término
+~d28666|a2sim|la misma protección del protón
+~w192|z4rresto|la misma idea, en otra clase

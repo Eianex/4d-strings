@@ -75,7 +75,7 @@ Con H_u 5.0, el único con top cúbico, protegido frente a los seis L, y D = 0 d
 # Z₃ × Z₆
 
 - **Modelo 2790 (2, 0), sin paridad.** Conjunto de 30 vevs con los dos H_u del top protegidos a todo orden, los seis pares de tripletes con masa, rangos 3, 3 y 3 y D = 0 de Cartan. Quedan sin masa una segunda pareja de Higgs y un par de carga fraccionaria.
-  El choque «tripletes contra H_u» de R6781 es de los emparejamientos que deja la paridad; sin ella desaparece. Pedir solo L, D y up se queda en 11 de 12 tras diez pasos.
+  El choque «tripletes contra H_u» de R6781 es de los emparejamientos que deja la paridad; sin ella desaparece. Pedir solo L, D y up se queda en 11 de 12 tras catorce pasos.
 - **A6 (1, 2), sin paridad.** Conjunto de 34 vevs, rangos 3, 3 y 3 y H_u protegido; faltan 7 pares (1 d, 5 fraccionarios, el triplete débil).
 - **A6 (0, 0):** solo una búsqueda de 180 s: up de rango 1 y un d sin masa.
 - F = 0 sobra en los dos primeros conjuntos: al menos 11 y 12 ecuaciones.

@@ -4,7 +4,8 @@
 W = sum of a . v(monomial); v from e62f_set_rules.Content.vector (whole numbers over a power of 12: made exact fractions here), so that hidden invariance is exact and Newton can go on
 in 60 digits.  The exact coefficients are in the frame of the vertex operators: one sign per component, found from the stored generators, takes them to the frame of Content; the
 residual of the fit to invariants is a check.  Units: polynomial coefficient = GST^(k-3) Lambda^(k-3) r / (factorials), r = 1 times a random phase for the drawn ones (law U of the older tasks).
-Run: python FILE LABELS.pkl SETS.json KEY DEGREE STARTS OUT.json [SEED] [MORE] [H,H:L,L]     MORE: degrees added afterwards, one by one, by continuation; H:L the class whose doublet pair is tuned light
+Run: python FILE LABELS.pkl SETS.json KEY DEGREE STARTS OUT.json [SEED] [MORE] [H,H:L,L] [ZEROS]     MORE: degrees added afterwards, one by one, by continuation; H:L the class whose doublet pair is tuned light (or -);
+     then FIELDS.pkl,CACHE.json,MOST: exact zeros of the coefficients put in to degree MOST (coefficient_rule_pictures through generic_count_zeros.Rule)
 """
 
 import json
@@ -125,6 +126,7 @@ class Zero:
         rng = np.random.default_rng(seed)
         self.k, self.f, self.e, self.c, self.worst, self.free = [], [], [], [], 0.0, 0
         self.known = []
+        self.zero = zero
         for ids in sorted(by, key=lambda i: (len(i), i)):
             rows = by[ids]
             v = np.array([[float(z) for z in tidy(m[4])] for m, _, _ in rows])
@@ -301,6 +303,7 @@ class Zero:
             big = max(abs(a) for a in res)
             dy = inv @ np.array([float(a / big) for a in res])
             z = [a - big * mp.mpc(dy[i], dy[n + i]) for i, a in enumerate(z)]
+        self.last = z
         return hist[-1], np.r_[[float(mp.re(a)) for a in z], [float(mp.im(a)) for a in z]]
 
     def flat(self, y):
@@ -321,6 +324,17 @@ class Zero:
         return int(2 * n - r - ins), r, int(ins), int(tot), float(s[r - 1] / s[0]), float(s[r] / s[0]) if r < len(s) else 0.0
 
 
+def export(p, z, digits=70):
+    """Everything a second program needs to check the zero z (vevs in many digits, from Zero.sharp) without this one."""
+    n, u = p.t.n, int(p.ct.m.c.d["U"])
+    word = lambda a: [mp.nstr(mp.re(a), digits), mp.nstr(mp.im(a), digits)]  # noqa: E731
+    on = np.flatnonzero(p.w > 0)
+    return {"charges (rows) times": u, "charges": np.rint(p.q * u).astype(int).tolist(), "D: sum |v|^2 charge = -trace / (48 pi^2 times)": [str(Fraction(float(v)).limit_denominator(10**4)) for v in p.ct.m.c.d["trace"]],
+            "raising operators on the vevs": [[[int(i), int(j), int(e[i, j])] for i, j in np.argwhere(e)] for e in p.g], "log vevs (then log of the unknowns of the null vector)": [word(a) for a in z], "vevs": n,
+            "terms of F (equation, exponents, coefficient)": [[int(p.r[i]), [[int(k), int(p.e[i][k])] for k in np.flatnonzero(p.e[i])], word(mp.fsum(mp.mpc(a) * f.numerator / f.denominator for a, f in p.c[i])), bool(p.known[i])] for i in on],
+            "fields of the equations": [p.t.c.name[j] if j >= 0 else "null vector of the row " + p.t.c.name[-1 - j] for j in p.rows]}
+
+
 def grow(p, y, log=True):
     """Terms of the new degree (weight 0 now) switched on step by step, Newton after each: y or None, and the weight reached."""
     new, w, h = p.w == 0, 0.0, 0.05
@@ -337,11 +351,21 @@ def grow(p, y, log=True):
     return y, 1.0
 
 
-def main(labels, sets, key, top, starts, out, seed=1, more=0, light=None):
+def main(labels, sets, key, top, starts, out, seed=1, more=0, light=None, zeros=None):
     names, top, more = json.load(open(sets))[key], int(top), int(more)
     t0 = time.time()
-    light = [light.split(":")[0].split(","), light.split(":")[1].split(","), 100] if light else None
-    p = Zero(labels, names, top + more, int(seed), light=light)
+    rule, zero = None, None
+    if zeros:
+        from generic_count_zeros import Rule
+
+        fields, cache, most = zeros.split(",")
+        rule = Rule(fields, cache)
+        q = Model(labels).c.q
+        zero = lambda fl: len(fl) <= int(most) and len(fl) > 4 and rule([tuple(q[j].tolist()) for j in fl]) == "zero"  # noqa: E731
+    light = [light.split(":")[0].split(","), light.split(":")[1].split(","), 100] if light and light != "-" else None
+    p = Zero(labels, names, top + more, int(seed), zero=zero, light=light)
+    if rule:
+        rule.save()
     n, m = p.t.n + p.aux, p.t.n
     p.w = (p.k <= top).astype(float)
     print(key, "vevs", n, "| F", p.ne, "| terms by degree", {k: v for k, v in sorted(Counter(p.k.tolist()).items())}, "| status", {f"{a} {b}": v for (a, b), v in sorted(p.stat.items())}, "| misfit of the exact terms", f"{p.worst:.1e}", "| moduli of generators", dict(p.ex.scale), f"{time.time() - t0:.0f} s", flush=True)
@@ -353,6 +377,8 @@ def main(labels, sets, key, top, starts, out, seed=1, more=0, light=None):
         x = np.exp(y[:m])
         fl = p.flat(y)
         print(f"  V = {mp.nstr(V, 3)} | vevs {x.min():.3g} to {x.max():.3g}, median {np.median(x):.3g} | real flat directions {fl[0]} (conditions {fl[1]}, gauge directions on the set {fl[2]}, broken generators {fl[3]}, gap {fl[4]:.0e} {fl[5]:.0e})", flush=True)
+        if not rec["points"]:
+            rec["check"] = export(p, p.last)
         r = {"degree": top, "V": mp.nstr(V, 5), "vevs": [[float(y[i]), float(y[n + i])] for i in range(m)], "largest": float(x.max()), "median": float(np.median(x)), "flat": fl[0], "then": []}
         w = y
         for k in range(top + 1, top + more + 1):

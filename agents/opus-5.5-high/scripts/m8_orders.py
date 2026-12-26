@@ -51,6 +51,18 @@ class Least:
         return out
 
 
+    def fields(self, t):
+        """Positions of the vevs of a shortest product with label t, [] when there is none (cap: `top` of each)."""
+        n = len(self.a)
+        eq = np.zeros((17, n + 1))
+        eq[:16, :n], eq[16, :n], eq[16, n] = self.a[:, 1:].T, self.a[:, 0], -3
+        r = np.r_[np.array(t[1:], float), int(t[0]) % 3]
+        z = milp(np.r_[np.ones(n), 0], constraints=LinearConstraint(eq, r, r), integrality=np.ones(n + 1),
+                 bounds=Bounds(np.r_[np.zeros(n), -200], np.r_[np.full(n, self.top), 200]), options={"time_limit": 30})
+        assert z.x is not None or z.status == 2, z.message
+        return [] if z.x is None else np.flatnonzero(np.round(z.x[:n]) > 0).tolist()
+
+
 def steps(a, light):
     """{number of vevs: rank up to there}; `light`: rows that stay light."""
     a = np.array(a)

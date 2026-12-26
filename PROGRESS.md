@@ -4,7 +4,89 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
-## 26 de diciembre de 2026 · Frente B: una corrección (el mejor punto era de unas ecuaciones sorteadas), y lo que el modelo dice sin sortear nada
+## 26 de diciembre de 2026 (segunda entrada) · Frente B: el mejor modelo rehecho con las ecuaciones verdaderas, un punto donde las fuerzas se unen sin ajustar nada, y de dónde salen sus cargas
+
+**La idea.** Esta mañana quedó en suspenso nuestro mejor número, porque el punto que lo daba era un equilibrio de unas ecuaciones con parte de los números sorteados. Ya está rehecho con los números verdaderos hasta los productos de cinco campos. El punto antiguo muere, pero aparece otro equilibrio, certificado, que recupera casi el mismo resultado: **5 números elegidos contra 11 de 13 cosas medidas**, aunque en menos sorteos que antes. En ese mismo valle la otra máquina ha encontrado un punto donde **las tres fuerzas se unen sin ajustar ninguna masa a mano**. Y un segundo modelo, 0D0A9B9832EE, tiene el primer equilibrio con ecuaciones verdaderas hasta ese tamaño **confirmado por dos programas**. En paralelo se ha estudiado de dónde salen las cargas del mejor modelo y si algo en su construcción obliga a que el espacio tenga cuatro dimensiones: no, de momento se eligen. **Sigue sin haber ningún punto que lo pase todo, y no se aparta ningún modelo.**
+
+Una aclaración de vocabulario que vale para toda la entrada. «Ecuaciones verdaderas hasta cinco campos» quiere decir que los números que van delante de los productos de tres, cuatro y cinco campos están calculados; los de seis campos o más siguen sorteados, con dos maneras de sortear (tamaños entre 0,5 y 1,5, o entre 1/3 y 3). Cada resultado dice con cuál se hizo.
+
+**1. 551D40AD725A rehecho con las ecuaciones verdaderas (R7680 a R7689).** *Calculado con código, por un solo programa; una parte es aritmética exacta y se dice.*
+
+- **El punto antiguo no es un equilibrio.** Con los diez números de cinco campos calculados hay que apagar uno de dos campos, como se anunció esta mañana.
+- **Al apagar uno, las condiciones de equilibrio obligan a apagar otros tres**, y eso deja sin romper una fuerza nueva de tipo electromagnético en el sector oculto. Ninguna partícula conocida la siente. Consecuencia segura: **cuatro neutrinos pesados quedan sin masa para siempre** mientras esa fuerza siga ahí. La cuenta es de enteros: hay cinco con carga +1 y nueve con carga −1 bajo esa fuerza, una masa solo puede unir uno de cada signo, y 9 − 5 = 4 se quedan sin pareja. *Aritmética exacta hecha por el programa.* Siguiendo la regla del dueño, esto se anota como **pregunta abierta, no como defecto**: son una partícula mensajera sin masa y cuatro fermiones neutros de más; nadie ha calculado todavía si la cosmología los tolera.
+- **Hay un equilibrio certificado con 34 campos encendidos**, con energía 1,7·10⁻¹⁵⁶ (un cero con 156 decimales, calculado con 80 cifras). Sigue siéndolo si los diez números se mueven dentro de su margen de error.
+- **La cuenta: 5 números elegidos contra 11 de 13 cosas reproducidas, en el 5 % o el 15 % de los sorteos** según la manera de sortear; en la mitad de los sorteos salen 10 o 9. Antes eran un tercio o un quinto de los sorteos: las ecuaciones verdaderas son más exigentes. Los cinco elegidos son la intensidad de la cuerda, la masa de las supercompañeras, el ajuste del Higgs y las masas de dos partículas sobrantes (el octete con color y el triplete débil). Si los números de cinco campos se mueven dos veces su error, baja a 10 de 13.
+- **Qué falla ahí.** El neutrino, siempre: sale un neutrino de unos miles de eV, cuando lo medido pide menos de 1 eV. Y **el electrón no tiene masa a este orden** (con 80 cifras sale un cero limpio; con las 16 de costumbre parecía una masa diminuta).
+- **Un paso más arriba aguanta.** Añadiendo los productos de ocho campos hay un equilibrio certificado muy cerca del anterior, pero sin repetir la búsqueda fina reproduce 8 de 13. Con los de nueve campos no se ha encontrado; eso es una búsqueda sin éxito, no una imposibilidad.
+- **Respuesta a la pregunta de esta mañana:** el octete y el triplete débil llevan **exactamente el mismo número** delante de su único término de masa (calculado: −7,040 ± 0,031 para los dos, idénticos muestra a muestra). Luego sus masas son iguales y esa pareja no puede unir las fuerzas por sí sola: la unión tiene que venir de otras partículas. Un aviso del segundo programa: el signo de ese número depende de un convenio que hay que fijar; lo firme es que los dos son iguales.
+
+**2. La otra máquina, sobre ese mismo equilibrio (R7813 a R7829).** *Calculado con código, un solo programa; el punto nuevo no lo ha comprobado todavía el primer programa.*
+
+- **El equilibrio es un equilibrio también para su evaluador** (energía 2,7·10⁻⁹³), después de cuatro cambios en la manera de leer el archivo. Es una segunda lectura del mismo punto, no un segundo cálculo de las ecuaciones.
+- **Por qué fallaban las fuerzas.** Unir las tres fuerzas pide dos condiciones. Las partículas sobrantes de tipo d y de tipo L empujan las dos condiciones en una misma dirección, así que no pueden arreglar una sin estropear la otra. *Regla de selección más un cálculo a un lazo.* Solo dos cosas pueden: una pareja de quarks sobrante (la pareja Q) o la masa común del octete y el triplete.
+- **Un punto que pasa.** Moviéndose por el valle de equilibrios, sin salir de los 34 campos, hay un equilibrio certificado (energía 2,4·10⁻⁶⁶) donde **las tres fuerzas se unen sin ajustar nada**: el desajuste es 0,03 con límite 0,5, y cada partícula sobrante está en la masa que le sale. Pasa con las ocho tiradas de los números de masas probadas (entre 0,03 y 0,17). Lo hacen dos campos: uno baja de 0,050 a 0,00009 y pone la pareja Q en 9·10¹³ GeV; otro baja de 0,13 a 0,0000002 y pone octete y triplete en 1,2·10¹¹ GeV.
+- **La cuenta ahí: 3 números elegidos, ninguna masa a mano, contra 8 de 13.** Se ganan dos elegidos y se pierden tres cosas: la masa del Higgs sale demasiado grande, el protón por la vía lenta se desintegra 5,6 veces más deprisa que el límite, y el quark up sale demasiado ligero. El neutrino sigue fallando. Ninguna de esas cosas estaba en el objetivo de la búsqueda, que fue corta. **No es un candidato tal como está.**
+- **Los neutrinos, mirados despacio.** Los cuatro neutrinos pesados sin masa de la fuerza nueva no se acoplan a los neutrinos corrientes: no son ellos los que estropean el neutrino. El culpable es un **quinto**, sin protección, que queda sin masa solo a este orden; un término más largo podría dársela.
+
+**3. Dos modelos más con ecuaciones verdaderas hasta cinco campos (R7776 a R7785, R7800 a R7812).** *Calculado con código. 0D0A9B9832EE, por dos programas; 0EF54B38C4FD, por uno.*
+
+Eran las filas del barrido ancho de esta mañana, hechas con todos los números sorteados. Calculados los números de tres y cuatro campos de los dos modelos (y los seis de cinco campos que tiene el segundo):
+
+- **Ningún punto muere.** Los siete puntos guardados dejan de ser equilibrios, pero los siete se pueden seguir, moviéndolos, hasta equilibrios certificados de las ecuaciones verdaderas, con exactamente las fuerzas del Modelo Estándar.
+- **0D0A9B9832EE: 7 elegidos contra 8 o 9 de 13, confirmado por dos programas.** El segundo programa, escrito aparte, encuentra la misma energía (1,713·10⁻⁶² contra 1,71·10⁻⁶²), las mismas fuerzas sobrevivientes y las mismas masas. Es **el primer equilibrio con ecuaciones verdaderas hasta cinco campos que ven dos programas**. Fallan las fuerzas, un quark up sin masa y los neutrinos. Los dos programas no coinciden en el número de las fuerzas ni en por qué falla el neutrino; está sin resolver. Novedad: en ese punto quedan sin romper dos fuerzas ocultas más, que no tocan a ninguna partícula conocida.
+- **0EF54B38C4FD: 13 elegidos contra 9 o 10 de 13, un programa.** Baja un poco respecto a esta mañana (era 10 con 12). La masa del Higgs sale **cero exacto** a este orden, así que hay que ponerla a mano: un elegido más.
+- Ninguno de los dos sigue siendo equilibrio al añadir los productos de nueve campos (búsqueda corta, sin éxito).
+
+**4. De dónde salen las cargas de 551D40AD725A (R7690 a R7695).** *Aritmética exacta sobre las definiciones guardadas; un programa, sin revisar.*
+
+El modelo está hecho de bloques, y ocho de ellos son planos, cada uno con una simetría como la del color, SU(3). El giro que lo define **intercambia dos parejas de planos**. El color del Modelo Estándar vive en una de esas parejas (en la combinación de los dos planos), y la fuerza débil en la **otra**. La hipercarga la fija un vector que reparte un trozo en cada uno de esos cuatro planos y en otros dos que no se mueven, siguiendo una palabra del código que pega los planos. Sumando las tres aportaciones al cuadrado de la hipercarga: 0 + 1/3 + 4/3 = 5/3, el número que relaciona la hipercarga con la fuerza débil en las teorías unificadas.
+
+Tres avisos honestos sobre esto:
+
+- **El 5/3 no es una prueba de nada aquí**: los modelos de esta clase se escogieron pidiéndolo. De los 400 guardados, 304 lo consiguen así; 7 lo consiguen sin intercambio ni pegado.
+- **Esa estructura de cargas no obliga a cuatro dimensiones.** La misma construcción existe con 8, 6, 4 y 2 dimensiones grandes (no con 10).
+- **Las cuatro dimensiones se ponen a mano** en esta familia. *Esto último es una lectura de la construcción, no un cálculo.*
+
+**5. ¿Hay alguna condición que seleccione cuatro dimensiones en esa familia? (R7910 a R7916).** *Aritmética exacta; un programa, sin revisar.*
+
+La intuición de partida del proyecto es una permutación de las 24 vibraciones de la cuerda en ciclos de longitudes 1, 2, 3 y 6 (dos de cada), la forma «6A». Se ha buscado en toda la familia del modelo anterior:
+
+- **Como forma, existe en todas partes**: en los 15 tipos de red con 10, 8, 6 y 4 dimensiones (5636 modelos). Las condiciones de consistencia que hemos mirado dan lo mismo en todas las dimensiones. **Ninguna selecciona cuatro: cuatro se elige, no se deriva.**
+- **Lo nuevo:** como permutación literal de planos (mover planos enteros, sin más), la forma solo existe con once planos, que es justo el caso de cuatro dimensiones, y con doce (dos dimensiones). Con once: un ciclo de 2 planos, uno de 3 y uno de 6, y el plano del espacio-tiempo quieto; 1 + 2 + 3 + 6 = 12 planos, los divisores de 6. Sobreviven tres simetrías SU(3). **No está construida como modelo**: queda en reserva y es el siguiente paso.
+- **No lleva las cargas de 551D40AD725A**: en ninguno de los 5636 modelos caben a la vez la forma 6A y las dos parejas intercambiadas.
+
+**6. Lo que los segundos programas nos han enseñado de las herramientas.**
+
+- Antes de contar partículas neutras «sin masa» hay que quitar las direcciones que se come una fuerza al romperse; si no, salen masas falsas diminutas. En 551D40AD725A la cuenta está repasada así; en B565D9970A05 no, y lleva el aviso.
+- El signo de los números de seis campos depende del orden en que se escriben los campos en el cálculo; hay que fijarlo con una identidad.
+- La regla que da ceros exactos está comprobada con una integral solo hasta cuatro campos.
+- Aparecen ceros que ninguna regla nuestra predice (cuatro más, con seis campos).
+- Cada punto guardado debe llevar su diccionario de nombres y sus ecuaciones: dos de los nuestros no se podían leer sin ayuda.
+
+**7. Clasificación: números elegidos contra cosas reproducidas.** Regla del dueño: nada se descarta por tener números elegidos.
+
+| modelo y punto | elegidos | reproducidos | ecuaciones usadas | programas |
+|---|---|---|---|---|
+| 551D40AD725A, equilibrio nuevo de grado 7 | 5 (dos masas a mano) | 11 de 13 en el 5 % o 15 % de los sorteos; 10 o 9 en la mitad | **verdaderas hasta cinco campos**, sorteadas desde seis | uno (y una segunda lectura) |
+| 551D40AD725A, punto de las fuerzas | 3 (ninguna masa a mano) | 8 de 13 | verdaderas hasta cinco campos | **uno**, falta el primero |
+| 551D40AD725A, grado 8 | 5 | 8 de 13 | verdaderas hasta cinco campos | uno |
+| 0EF54B38C4FD | 13 | 9 o 10 de 13 | **verdaderas hasta cinco campos** | uno |
+| 0D0A9B9832EE | 7 | 8 o 9 de 13 | **verdaderas hasta cinco campos** (no tiene de cinco) | **dos** |
+| C14C91A0588D, grado 10 | 3 | 7 de 13 | verdaderas hasta cuatro campos, con ceros exactos | uno |
+| 34D17760649D | 17 | 8 de 13 | sorteadas enteras, sin repetir | uno |
+| E62FC0CF2572 | 9 | 6 a 8 de 13 | sorteadas enteras, sin repetir | uno |
+| F73D172E8E3C | 8 | 6 o 7 de 13 | sorteadas enteras, sin repetir | uno |
+| B565D9970A05, grado 10 | 40 | 3 de 12 | verdaderas hasta cuatro campos y parte de cinco y seis | dos |
+
+El punto antiguo de 551D40AD725A (11 de 13 en un tercio de los sorteos) sale de la tabla: no es un equilibrio de las ecuaciones verdaderas.
+
+**Qué significa para la meta.** El mejor modelo ha sobrevivido a que le quiten los números sorteados más importantes, y ahora sabemos qué fija sin sorteo: qué campos se apagan, la fuerza oculta de más con sus cuatro neutrinos pesados, y que octete y triplete pesan lo mismo. Tenemos dos puntos del mismo valle que se reparten los aciertos: uno acierta 11 con dos masas a mano, otro une las fuerzas sin ninguna y acierta 8. Falta saber si hay un punto que junte las dos cosas. Sobre las cuatro dimensiones, la respuesta de hoy es clara y modesta: en esta familia no salen de ninguna condición; hay una realización literal de la intuición de partida, con once planos, que todavía no se ha construido.
+
+**Lo siguiente.** Comprobar con el primer programa el punto de las fuerzas. Buscar en ese valle con la masa del Higgs, el protón y el quark up dentro del objetivo (en marcha, en la otra máquina). Buscar equilibrios protegidos por una simetría exacta, que valdrían a todo orden (en marcha). Construir el modelo de la permutación de once planos y mirar solo su espectro sin masa y sus anomalías.
+
+*Registro: 63 resultados nuevos (R7680 a R7695, R7776 a R7785, R7800 a R7829, R7910 a R7916) y nota con fecha en 43 anteriores. Detalle técnico: secciones 207 a 214 de `notes/e6-transposition-331.md`.*
+
+## 26 de diciembre de 2026 (primera entrada) · Frente B: una corrección (el mejor punto era de unas ecuaciones sorteadas), y lo que el modelo dice sin sortear nada
 
 **La idea.** Ayer dimos como mejor resultado un punto del modelo 551D40AD725A: 5 números elegidos a mano, 11 de 13 cosas medidas, comprobado por dos programas. Hoy hay que corregirlo. Los dos programas comprobaban bien el punto, pero sobre **las mismas ecuaciones**, y en esas ecuaciones una parte de los números estaba sorteada. Al calcular de verdad diez de esos números, el punto deja de ser un equilibrio. **El «5 contra 11 de 13» queda en suspenso hasta rehacerlo con los números verdaderos; ese cálculo está en marcha.** El resto de la entrada es lo que sí se ha aprendido: qué dice el modelo sin sortear nada, un segundo modelo con su equilibrio confirmado por dos programas, y una tabla de clasificación que ahora dice con qué ecuaciones se hizo cada fila. **Sigue sin haber ningún punto que lo pase todo.**
 

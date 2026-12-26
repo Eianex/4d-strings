@@ -21,7 +21,7 @@ Partículas de carga ±½ (o fraccionaria sin confinar): singletes ±½, parejas
 5. **El top cúbico no es cero, y = g exacto**, como en T1 y T2. T3 es por dentro un modelo de Pati y Salam: el mismo acoplo da top, bottom, tau y neutrino.
 6. **Protón.** En los 82 tipos de vacío con contenido mínimo, y en X y el B de abajo, uᶜdᶜdᶜ y uᶜuᶜdᶜeᶜ son **cero a todo orden** entre los campos ligeros. No hay desintegración del protón de dimensión 4.
    **Queda un problema con el experimento:** Q dᶜ L y L L eᶜ están permitidos en A desde grado 3; darían neutrinos unas mil veces por encima de lo medido en amplitud si su mezcla es de orden 1 (§4). En X, Q dᶜ L y Q Q Q L son cero.
-7. **Fuerzas.** Con el contenido mínimo de A y **sin ajustar nada**, el fallo es **0,86** en 1/α (compañeros a 3 TeV). El umbral era 0,5: **no pasa**, pero T1 daba 6,7 y T2 8,6. Es el mejor hasta ahora.
+7. **Fuerzas.** Con el contenido mínimo de A y **sin ajustar nada**, el fallo es **0,86** en 1/α (compañeros a 3 TeV). El umbral era 0,5: **no pasa**, pero T1 daba 6,7 y T2 8,6. Es el mejor de los tres.
 
 ## 1. Segundo código y estructura (R8070, numerical y symbolic)
 

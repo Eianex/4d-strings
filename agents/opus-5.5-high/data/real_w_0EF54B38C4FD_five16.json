@@ -1,0 +1,91 @@
+{
+"note": "d^5 W / (g^3 alpha') of the degree-5 monomials of W of the character, fields of the amplitude (numbers of real_w.py).",
+"key": "0EF54B38C4FD",
+"char": 16,
+"rows": [
+{
+"fields": [
+0,
+5,
+150,
+151,
+153
+],
+"twist": 0,
+"mu": 2.498194823291006,
+"imaginary": 0.0,
+"error": 7.385603240095406e-11,
+"method": "closed form, two orderings"
+},
+{
+"fields": [
+20,
+74,
+113,
+207,
+241
+],
+"twist": 2,
+"mu": 3.9691644916697397,
+"imaginary": -9.725342549306028e-16,
+"error": 0.007794993253607804,
+"method": "Monte Carlo, two seeds"
+},
+{
+"fields": [
+20,
+74,
+115,
+207,
+242
+],
+"twist": 2,
+"mu": 3.9691644916697397,
+"imaginary": -1.458579585004101e-15,
+"error": 0.007794993253607804,
+"method": "Monte Carlo, two seeds"
+},
+{
+"fields": [
+25,
+88,
+91,
+151,
+226
+],
+"twist": 0,
+"mu": 2.4981948232562767,
+"imaginary": 0.0,
+"error": 7.284395309170577e-11,
+"method": "closed form, two orderings"
+},
+{
+"fields": [
+26,
+88,
+90,
+151,
+226
+],
+"twist": 0,
+"mu": 2.4981948232562767,
+"imaginary": 0.0,
+"error": 7.284395309170577e-11,
+"method": "closed form, two orderings"
+},
+{
+"fields": [
+27,
+88,
+89,
+151,
+226
+],
+"twist": 0,
+"mu": 2.498194823402489,
+"imaginary": 0.0,
+"error": 8.342171398112441e-11,
+"method": "closed form, two orderings"
+}
+]
+}

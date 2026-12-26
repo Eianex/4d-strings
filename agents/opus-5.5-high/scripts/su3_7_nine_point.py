@@ -22,13 +22,13 @@ class Eqs:
     def __init__(self, n, top, seed=1):
         self.p = p = nw.Potential(n, seed)
         self.on = p.on
+        w = nw.build(n, top, seed)
+        self.bad = w["bad"]
         s = la.Search()
-        b, bad = s.violations(np.array(p.on))
-        self.bad = [x for x in bad if x >= 0]
-        po = p.poly([(x,) for x in self.bad], top)
+        b, _ = s.violations(np.array(p.on))
         self.f = {}
         for x in self.bad:
-            r = [([list(p.on).index(i) for i in m if i != x], v) for m, v in po.items() if x in m]
+            r = [([list(p.on).index(i) for i in m if i != x], v) for m, v in w["poly"].items() if x in m]
             if r:
                 self.f[x] = r
         # D terms: the Cartan charges, and the generators that map the set into itself
@@ -146,7 +146,7 @@ def main(n, top, size, seed=1):
     z, v, s = refine(e, b[1])
     print("V =", mp.nstr(v, 3), "| rank of the conditions", int((s > 1e-9 * s[0]).sum()), "of", len(z) * 2, "real numbers")
     print({e.p.t.name(i): mp.nstr(abs(x), 5) for i, x in zip(e.on, z, strict=True)})
-    out = {"what": "one example of the unknown coefficients (seed), W up to degree top", "set": n, "top": top, "seed": seed, "fields": [[int(i), e.p.t.name(i)] for i in e.on], "z": [[mp.nstr(x.real, 50), mp.nstr(x.imag, 50)] for x in z], "V": mp.nstr(v, 5)}
+    out = {"what": "one example of the unknown coefficients (seed), W up to degree top", "set": n, "top": top, "seed": seed, "size": size, "fields": [[int(i), e.p.t.name(i)] for i in e.on], "z": [[mp.nstr(x.real, 50), mp.nstr(x.imag, 50)] for x in z], "V": mp.nstr(v, 5)}
     (nn.ss.DATA / f"su3_7_nine_point_{n}.json").write_text(json.dumps(out, indent=0))
 
 

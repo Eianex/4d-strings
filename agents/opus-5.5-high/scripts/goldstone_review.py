@@ -4,7 +4,8 @@
 toy                                   SU(2) broken by two complex triplets, F = D = 0 in 40 digits: M g = 0, the spectrum with gauginos, and the wrong complement
 programs                              every function that takes a Goldstone direction out, against a matrix with a known answer
 m1 X.pkl CERT.json.gz NAME OUT.json [DRAWS] [LAWS]    551D40AD725A: |M g|, N without mass and light neutrinos in multiprecision, the same draws three ways:
-                                      conj (as published), drawn (right complement), invariant (right complement and N N coefficients made invariant under the odd hidden roots)
+                                      published (conjugate, generators without the phases), complement (only the conjugate corrected), drawn (phases too: the true g),
+                                      invariant (true g, and the N N coefficients of the draw made invariant under the odd hidden roots)
 m4 T.pkl CERT.json.gz NAME [DRAWS]    C14C91A0588D: |M g| and N pairs without mass, drawn and invariant
 m3 X.pkl CERT.json.gz NAME [DRAWS]    B565D9970A05 class 18: the e block with its eaten pair, drawn and invariant
 Invariance: for a root E that is odd under the matter parity, W = W0(phi) + N^T M(phi) N / 2 + ... is invariant to first order in N iff M(phi) (E phi) + E^T grad W0(phi) = 0 as a
@@ -14,6 +15,7 @@ Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE COMMAND ...
 
 import json
 import os
+import pickle
 import sys
 
 import goldstone as gs
@@ -25,53 +27,75 @@ from scipy.sparse.linalg import lsqr
 L = np.longdouble
 
 
-class Tie:
-    """Equations that tie the coefficients of a mass tensor NAME (rows a, columns b) to W0. gens: (side, B, A): side 0 = the root maps the invariant fields to the COLUMN fields
-    by B (columns <- inv) and the ROW fields to the invariant ones by A (inv <- rows); side 1 the other way round. sym: the tensor is used as T + T^T."""
+def links(d):
+    """[{from: [(to, z)]}] of the stored generators of the hidden roots on all the fields (phases of the exact couplings), each root and its negative."""
+    import a2cubed_51_check_rules as ru
 
-    def __init__(self, d, m, k, name, gens, sym):
-        n, self.k = d["n"], k
-        t = np.flatnonzero(d["ten"] == d["names"].index(name))
-        t = t[(d["pos"][t] < n).sum(1) + 2 <= k]
-        x = np.zeros((len(t), n), int)
-        for a in range(d["pos"].shape[1]):
-            q = d["pos"][t][:, a]
-            np.add.at(x, (np.flatnonzero(q < n), q[q < n]), 1)
-        ea, eb = np.divmod(d["ent"][t], d["shape"][name][1])
-        wx, eq, a, b = np.asarray(m.x), {}, [], []
-        ok = np.flatnonzero(wx.sum(1) <= k)
-        for r, (side, up, low) in enumerate(gens):
-            for u in range(len(t)):
-                ij = {(ea[u], eb[u]), (eb[u], ea[u])} if sym else {(ea[u], eb[u]) if side == 0 else (eb[u], ea[u])}
-                for i, j in ij:
-                    f = 2 if sym and ea[u] == eb[u] else 1
-                    for q in np.flatnonzero(up[j]):
-                        e = x[u].copy()
-                        e[q] += 1
-                        a.append((eq.setdefault((r, int(i), e.tobytes()), len(eq)), u, f * int(up[j, q])))
-            for u in ok:
-                for q in np.flatnonzero(wx[u]):
-                    for i in np.flatnonzero(low[q]):
-                        e = wx[u].copy()
-                        e[q] -= 1
-                        b.append((eq.setdefault((r, int(i), e.tobytes()), len(eq)), u, int(wx[u, q]) * int(low[q, i])))
-        self.t, self.a, self.neq = t, np.array(a), len(eq)
-        b = np.array(b)
-        self.rhs = np.zeros(self.neq, np.clongdouble)
-        np.add.at(self.rhs, b[:, 0], -b[:, 2].astype(L) * np.asarray(m.c).astype(np.clongdouble)[b[:, 1]])
-        self.big = csr_matrix((self.a[:, 2].astype(float), (self.a[:, 0], self.a[:, 1])), shape=(self.neq, len(t)))
+    out = []
+    for _, r in json.loads((ru.DATA / gs.QUARTIC[d["key"]]).read_text())["generators"]:
+        for flip in (0, 1):
+            g = {}
+            for j, i, x, _y in r:
+                assert abs(_y) < 1e-9
+                z = np.sign(x) * np.sqrt(L(round(2 * x * x)) / 2)          # moduli 1 and 1/sqrt(2)
+                assert abs(abs(z) - abs(x)) < 1e-6
+                a, b = (int(i), int(j)) if flip else (int(j), int(i))
+                g.setdefault(b, []).append((a, z))
+            out.append(g)
+    return out
+
+
+class Tie:
+    """The coefficients of some tensors made invariant under the hidden roots. legs: {tensor: [ids of each leg]}; close(ids) says which monomials of the variation are
+    closed, that is, get contributions from tabulated terms only. known: terms (coefficient, ids) with fixed numbers. phi_i -> E_ij phi_j in every factor, coefficient by coefficient."""
+
+    def __init__(self, d, k, gens, legs, close, known=()):
+        n, ids, eq, a, rhs, self.t = d["n"], [int(i) for i in d["ids"]], {}, [], [], []
+        back = []                                                        # {i: [(j, z)]}: phi_i -> sum_j E_ij phi_j
+        for g in gens:
+            b = {}
+            for j, to in g.items():
+                for i, z in to:
+                    b.setdefault(i, []).append((j, z))
+            back.append(b)
+
+        def vary(mono, put):
+            for r, b in enumerate(back):
+                for q, i in enumerate(mono):
+                    for j, z in b.get(i, ()):
+                        out = tuple(sorted([*mono[:q], j, *mono[q + 1:]]))
+                        if close(out):
+                            put(eq.setdefault((r, out), len(eq)), z)
+
+        for name, lg in legs.items():
+            for t in np.flatnonzero(d["ten"] == d["names"].index(name)):
+                q = [ids[a_] for a_ in d["pos"][t] if a_ < n]
+                if len(q) + len(lg) > k:
+                    continue
+                e = np.unravel_index(d["ent"][t], d["shape"][name])
+                u = len(self.t)
+                self.t.append(int(t))
+                vary([*(lg[a_][i] for a_, i in enumerate(e)), *q], lambda s, z, u=u: a.append((s, u, z)))
+        for c, q in known:
+            vary(list(q), lambda s, z, c=c: rhs.append((s, -c * z)))
+        self.t = np.array(self.t)
+        self.r, self.c, self.z = np.array([q[0] for q in a]), np.array([q[1] for q in a]), np.array([q[2] for q in a], L)
+        self.rhs = np.zeros(len(eq), np.clongdouble)
+        for s, z in rhs:
+            self.rhs[s] += z
+        self.big = csr_matrix((self.z.astype(float), (self.r, self.c)), shape=(len(eq), len(self.t)))
 
     def miss(self, c):
         r = -self.rhs.copy()
-        np.add.at(r, self.a[:, 0], self.a[:, 2].astype(L) * c[self.a[:, 1]])
+        np.add.at(r, self.r, self.z * c[self.c])
         return r
 
     def __call__(self, c):
-        """All coefficients of the draw, those of the tensor moved the least distance: (113-bit numbers, residual before, after, relative move)."""
+        """All coefficients of the draw, those of the tensors moved the least distance: (113-bit numbers, largest miss before, after, relative move)."""
         c = np.asarray(c).astype(np.clongdouble)
         z = c[self.t].copy()
         z0, r0 = z.copy(), float(np.abs(self.miss(z)).max())
-        for _ in range(8):
+        for _ in range(12):
             r = self.miss(z)
             s = np.abs(r).max()
             if s < 1e-29:
@@ -80,6 +104,36 @@ class Tie:
             z = z - s * (lsqr(self.big, g.real, atol=1e-13, btol=1e-13, iter_lim=20000)[0] + 1j * lsqr(self.big, g.imag, atol=1e-13, btol=1e-13, iter_lim=20000)[0])
         c[self.t] = z
         return c, r0, float(np.abs(self.miss(z)).max()), float(np.linalg.norm((z - z0).astype(complex)) / np.linalg.norm(z0.astype(complex)))
+
+
+def ties(d, m, k):
+    """The two closed systems of a matter-parity table: N N with W0, and H L with L H_u N."""
+    import a2cubed_51_check_rules as ru
+    import a2cubed_alist_ceiling as ce
+
+    c, x, ph = ce.pr.Vac(d["key"]).ru, d["parity"], d["phase"]
+    ids = [int(i) for i in d["ids"]]
+    odd = [c.neutral[q] for q in c.by["1"] if x[q]]
+    h, el = ru.legs(c, "H L")
+    assert (len(h), len(el)) == tuple(d["shape"]["ML"]) and len(odd) == d["shape"]["MN"][0]
+    lep, hu = [i for q, i in el if x[q] == ph["L"]], [i for q, i in h if x[q] == ph["Hu"]]
+    ro, co, so_, si, sl, su = ({i for _, i in h}, {i for _, i in el}, set(odd), set(ids), set(lep), set(hu))
+    w = [(np.clongdouble(z), [ids[i] for i in np.repeat(np.arange(d["n"]), e)]) for e, z in zip(np.asarray(m.x), m.c, strict=True) if e.sum() <= k]
+
+    def nn(out):
+        q = sum(i in so_ for i in out)
+        return all(i in so_ or i in si for i in out) and 1 <= q <= 2      # one N: odd roots, from W0 and N N; two N: even roots, from N N
+
+    def hl(out):
+        a, b, q = [i for i in out if i in ro], [i for i in out if i in co], [i for i in out if i in so_]
+        rest = sum(i in si for i in out)
+        if len(a) != 1 or len(b) != 1 or rest + len(q) + 2 != len(out):
+            return False
+        lepton, up = b[0] in sl, a[0] in su
+        return lepton and up and len(q) <= 1 or not q and lepton != up    # not q: with lepton == up an odd root, needs only H L and L H_u N if (lepton, up)
+
+    gens = links(d)
+    return (Tie(d, k, gens, {"MN": [odd, odd]}, nn, w), Tie(d, k, gens, {"ML": [[i for _, i in h], [i for _, i in el]], "yn": [lep, hu, odd]}, hl))
 
 
 # ---------------------------------------------------------------- known answers
@@ -215,8 +269,11 @@ def m1(path, cert, name, out, draws=6, laws="AB"):
     d, m, p = rl.build(path, rec["variant"], rec["wdraw"], k, show=False)
     m.c = rl.tz.sharp(m)
     b = d["vec N"]
-    tie = Tie(d, m, k, "MN", [(0, b[r], b[r ^ 1].T) for r in range(len(b))], True)
-    gold = [x for x in (act(a, y) for a in b) if norm(x) > mp.mpf("1e-30")]
+    tn, tl = ties(d, m, k)
+    print("terms and equations: N N", tn.big.shape[::-1], "H L with L H_u N", tl.big.shape[::-1], flush=True)
+    with open(path, "rb") as h:
+        plain = pickle.load(h)["vec N"]                                  # entries without the phases of the vertex operators
+    gold, bare = ([x for x in (act(a, y) for a in q) if norm(x) > mp.mpf("1e-30")] for q in (b, plain))
     ph, res = d["phase"], {"point": rec["name"], "degree": k, "Goldstone vectors on the odd N": len(gold), "draws": {}}
     big = np.array([[complex(z) for z in g] for g in gold])
     res["|sum g_i g_i| / |g|^2 (1 = conj(g) is the same direction)"] = np.round(np.abs((big**2).sum(1)) / (np.abs(big) ** 2).sum(1), 3).tolist()
@@ -229,24 +286,30 @@ def m1(path, cert, name, out, draws=6, laws="AB"):
             p.draw(np.random.default_rng(seed))
             so.cut(p, d, k)
             c0 = p.c.astype(np.clongdouble)
-            c1, before, after, move = tie(c0)
-            ml = tensors(d, y, c0, ["ML", "yn"], live)
-            u = rm.svd(ml["ML"][np.ix_(p.oh, p.ol)])[0]
-            hu = rm.conj(u[:, min(len(p.oh), len(p.ol)) - 1])
-            ll = rm.null(ml["ML"][np.ix_(p.r["L"] != ph["Hu"], p.co["L"] == ph["L"])], 3)
-            yn = np.einsum("abc,ai,b->ic", ml["yn"], ll, hu)
-            row = {"invariance: largest miss as drawn, after, relative move of the coefficients": [before, after, move]}
-            for kind, c, env in (("conj", c0, "old"), ("drawn", c0, ""), ("invariant", c1, "")):
-                a = tensors(d, y, c, ["MN"], live)["MN"]
+            c1, *miss = tn(c0)
+            c1, *miss2 = tl(c1)
+
+            def light(c):
+                ml = tensors(d, y, c, ["ML", "yn"], live)
+                u = rm.svd(ml["ML"][np.ix_(p.oh, p.ol)])[0]
+                hu = rm.conj(u[:, min(len(p.oh), len(p.ol)) - 1])
+                ll = rm.null(ml["ML"][np.ix_(p.r["L"] != ph["Hu"], p.co["L"] == ph["L"])], 3)
+                return np.einsum("abc,ai,b->ic", ml["yn"], ll, hu)
+
+            y0, y1 = light(c0), light(c1)
+            lo = lambda t: np.array([(d["pos"][q] < d["n"]).sum() + (3 if d["names"][d["ten"][q]] == "yn" else 2) <= 4 for q in t.t])  # noqa: E731, B023
+            row = {"exact terms (degree 3 and 4) moved by the invariance": [float(np.abs((c1 - c0)[t.t][lo(t)]).max()) for t in (tn, tl)], "invariance of N N, of H L: largest miss as drawn, after, relative move": [miss, miss2]}
+            for kind, c, env, gg in (("published", c0, "old", bare), ("complement", c0, "", bare), ("drawn", c0, "", gold), ("invariant", c1, "", gold)):
+                a, yn = tensors(d, y, c, ["MN"], live)["MN"], y1 if kind == "invariant" else y0
                 nn = a + a.T
                 os.environ["GOLDSTONE"] = env
-                pr, eaten = rm.complement(gold, len(nn))
+                pr, eaten = rm.complement(gg, len(nn))
                 os.environ["GOLDSTONE"] = ""
                 q = rm.neutral(mp.matrix((pr.T @ nn @ pr).tolist()), mp.matrix((yn @ pr).tolist()) * mp.mpf(aw.VH) / mp.mpf(aw.MS))
-                row[kind] = {"|M g| / |M| |g|": [float(norm(nn @ np.array(g, dtype=object)) / norm(nn) / norm(g)) for g in gold], "eaten": eaten, "N without mass": q["N without mass"], "least pivots": q["least pivots over the largest"],
+                row[kind] = {"|M g| / |M| |g|": [float(norm(nn @ np.array(g, dtype=object)) / norm(nn) / norm(g)) for g in gg], "|L H_u N along g| / |g|": [float(norm(yn @ np.array(g, dtype=object)) / norm(g)) for g in gg], "eaten": eaten, "N without mass": q["N without mass"], "least pivots": q["least pivots over the largest"],
                              "lightest massive N GeV": q["lightest N with mass, GeV (pivot)"], "light eV": q["light states eV"], "seesaw eV": q["seesaw alone eV"], "Dirac eV": q["Dirac with the massless N, eV"], "13": cn.passes(q)}
             res["draws"][f"{law} {seed}"] = row
-            print(law, seed, "miss", f"{before:.1f} -> {after:.0e} move {move:.2f}", {a: (row[a]["N without mass"], f"Dirac {max(row[a]['Dirac eV'], default=0):.3g} eV", f"seesaw {row[a]['seesaw eV'][2]:.3g} eV", f"least N {row[a]['lightest massive N GeV']:.2g} GeV", f"Mg {max(row[a]['|M g| / |M| |g|']):.0e}", row[a]["13"]) for a in ("conj", "drawn", "invariant")}, flush=True)
+            print(law, seed, "miss", [f"{z:.1e}" for z in (*miss, *miss2)], {a: (row[a]["N without mass"], f"Dirac {max(row[a]['Dirac eV'], default=0):.3g} eV", f"seesaw {row[a]['seesaw eV'][2]:.3g} eV", f"least N {row[a]['lightest massive N GeV']:.2g} GeV", f"Mg {max(row[a]['|M g| / |M| |g|']):.0e}", row[a]["13"]) for a in ("published", "complement", "drawn", "invariant")}, flush=True)
             json.dump(res, open(out, "w"), indent=0, default=float)
     cl.law("A")
 

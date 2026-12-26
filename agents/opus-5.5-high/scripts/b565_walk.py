@@ -301,7 +301,7 @@ def brief(r):
 def setup(path, k=0, tuned=False):
     with open(path, "rb") as h:
         d = pickle.load(h)
-    d["cubic"] = aw.one_top(d)
+    d["cubic"] = aw.one_top(gs.signs(d))
     m = aw.Pot(d, int(k) or min(d["kw"], 8))
     p = Phys(d, m, tuned)
     bw.PAIRS = {q: None for q in d["kinds"]}

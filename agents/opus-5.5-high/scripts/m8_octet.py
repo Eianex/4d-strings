@@ -1,4 +1,4 @@
-# ruff: noqa: E501
+# ruff: noqa: B023, E501, UP031
 """28:666: how heavy the octet can be from its own superpotential term (16 vevs), with D = 0 and every vev below a cap.
 
 phi in units sqrt(2 / alpha'), |phi|^2 = |v|^2 2|T| / (192 pi^2) (no string coupling in it); mass = sqrt(2 / alpha') prod phi for a

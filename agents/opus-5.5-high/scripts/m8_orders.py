@@ -74,7 +74,7 @@ def main(m, s):
     g, least = m.g, Least(m, s)
     x, w = m.x, m.w
     print("vevs", len(s))
-    for t, need in (("Q", 1), ("u", 2), ("d", 6), ("e", 5), ("L", 17)):
+    for t in ("Q", "u", "d", "e", "L"):
         a, b = m.ids(t), m.ids(bar(NM[t]))
         mat = [[least(w - x[i] - x[j]) for j in b] for i in a]
         eat = sum(1 for q in g.et if q == NM[t])
@@ -85,13 +85,9 @@ def main(m, s):
         print("octets", i, j, "| W:", least(w - x[i] - x[j]), "| Kaehler:", least(-x[i] - x[j], True), "| gluino mixing:", least(-x[i]) if i == j else "")
     for n, a, b, h in (("up", "Q", "u", bar(NM["L"])), ("down", "Q", "d", "L"), ("lepton", "L", "e", "L")):
         a, b, h = m.ids(a), m.ids(b), m.ids(h)
-        t = np.array([[min(((q := least(w - x[i] - x[j] - x[k])) if q_ok(least, w - x[i] - x[j] - x[k]) else INF) for k in h) for j in b] for i in a])
+        t = np.array([[min(least(w - x[i] - x[j] - x[k]) % 1000 for k in h) for j in b] for i in a])
         print(n, "matrix of least orders (rows", a, "columns", b, ")")
         print(t, "rank", steps(t, 0)[0], flush=True)
-
-
-def q_ok(least, t):
-    return least(t) >= 0
 
 
 if __name__ == "__main__":

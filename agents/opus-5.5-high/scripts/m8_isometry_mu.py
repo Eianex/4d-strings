@@ -64,6 +64,27 @@ def triality(m, img):
               "| D = 0 excluded:", y0 is not None, "| with F:", y1 is not None, "" if y1 is None else f"certificate max entry {max(map(abs, y1))}")
 
 
+def equivalences(m, img):
+    """Orbits of the kept trialities, modulo hypercharge, under the hidden Weyl reflections, F and complex conjugation."""
+    f = m.f
+    key = {(*np.round(f.p[i], 3).tolist(), *np.round(f.pr[i], 3).tolist(), *f.r[i].tolist()): i for i in range(len(f.p))}
+    key = {tuple(v + 0. for v in k): i for k, i in key.items()}
+    sm, moves = np.vstack([f.halves, f.y]), [np.asarray(img)]
+    for a in f.roots:
+        if np.abs(sm @ a).max() < 1e-5:
+            q = f.p - np.outer(f.p @ a, a)
+            moves.append(np.array([key[tuple(v + 0. for v in (*np.round(q[i], 3).tolist(), *np.round(f.pr[i], 3).tolist(), *f.r[i].tolist()))] for i in range(len(q))]))
+    y = np.round(6 * f.p @ f.y).astype(int)
+    ph = [m.phases(z, m.lab) for z in m.kept]
+    lab = list(range(len(ph)))
+    for i, a in enumerate(ph):
+        for b in [-a, *(a[v] for v in moves)]:
+            for j, c in enumerate(ph):
+                if any(((b - c - k * y) % 3 == 0).all() for k in range(3)):
+                    lab = [lab[i] if v == lab[j] else v for v in lab]
+    print("classes of the kept trialities:", lab, "| D = 0 possible:", [z["D"] for z in m.kept])
+
+
 def basis22():
     lift = ff.iy.Hit.lift
     return (lift.big @ lift.proj22) * ff.iy.FLAT
@@ -305,5 +326,6 @@ if __name__ == "__main__":
     iso = m.isometry()
     if sys.argv[1] == "triality":
         triality(m, np.array(iso["img"]))
+        equivalences(m, iso["img"])
     else:
         mu(m, iso, float(sys.argv[2]))

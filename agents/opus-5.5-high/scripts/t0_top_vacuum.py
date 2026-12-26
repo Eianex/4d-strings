@@ -2,13 +2,14 @@
 """D = 0 and F = 0 vacua of the rigid T = 0 models that have a cubic top and reach the Standard Model (task t0-top).
 
 For a hypercharge of a t0_top_rigid.py block file: neutral singlets, every neutral monomial of degree 3, 4 (and 5 with DEG = 5) that
-the rules allow, and a mixed-integer search (HiGHS, deterministic) of the smallest set S of single-weight values with
+gauge charge, twist and (cubic) H-momentum allow - more than the exact rules allow, so F = 0 is safe - and a mixed-integer search (HiGHS, deterministic) of a large set S of single-weight values with
   sum_S w c = 0, w > 0   no two members in one gauge multiplet   no F source: no allowed monomial with all fields but one in S
   the gauge group fixing S = colour x weak x U(1)_Y x a semisimple hidden group (lazy cuts).
 First the fields that the non-abelian D-terms keep off are removed (refine).  Then the masses: terms (X Xb S) and (X Xb S S) of the charged fields, as the largest matching (an upper bound of the rank:
 allowed is not non-zero), and which Q, u^c, H of the top survive it.  The D = 0 relation is re-solved in exact fractions.
 Run: CENSUS_PKL=DIR PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE BLOCK.json INDEX[,INDEX...] DEG SECONDS OUT.json
      ... FILE survey HYPER.json OUT.json   (refine only)
+     ... FILE final VAC.json SURVEY.json INDEX[,INDEX...] OUT.json   (top coupling with all rules, in the vacuum)
 """
 
 import itertools
@@ -28,10 +29,16 @@ import strings4d.rigid_census_vacua as rv
 import strings4d.rigid_wl_three as tw
 
 
-def setup(b, cm=None):
+def setup(b, cm=None, stored=False):
+    """Exact model, the embedding that belongs to the stored Y, and the labels of every field; stored = census fields (fast, no rules)."""
     tag, pi, a = b["lattice"], b["plane"], tuple(b["a"])
     plane = pickle.loads((PKL / f"census_{tag}.pkl").read_bytes())["planes"][pi - 1]
     rec = pickle.loads((PKL / f"models_{tag}.pkl").read_bytes())[pi - 1, a]
+    if stored and cm is None:
+        sys.path.insert(0, str(Path(__file__).parent.parent / "rigid/census/vacua"))
+        from cv import Census
+
+        cm = Census(name_of(tag), pi, a, rec)
     cm = cm or rv.CensusModel(name_of(tag), plane["u"], plane["w"], a)
     fm = Model(tag, pi, rec, plane)
     mo, y = cm.M, tuple(Fr(x) for x in b["Y"])
@@ -47,13 +54,18 @@ def setup(b, cm=None):
     raise ValueError("embedding not found")
 
 
+def same_multiplet(cm, p, q):
+    """Two weights of one gauge multiplet joined by a root: then an off-diagonal D-term could survive."""
+    return tuple(a - b for a, b in zip(p, q, strict=True)) in cm.rs and cm.twist[p] == cm.twist[q] and cm.hmom[p] == cm.hmom[q]
+
+
 def simple(mo, roots):
     """Simple roots of one factor for a generic ordering."""
     f = [Fr(1000003 ** (i % 5) + 7919 * i * i) for i in range(mo.n)]
     pos = [r for r in roots if sum((a * b for a, b in zip(f, r, strict=True)), Fr(0)) > 0]
     ps = {tuple(r) for r in pos}
     s = [r for r in pos if not any(tuple(a - b for a, b in zip(r, t, strict=True)) in ps for t in pos)]
-    if len(s) == 1:
+    if len(s) == 1 or len(roots) != len(s) * (len(s) + 1):  # A1, or not of type A (then the test below is not used)
         return s
     path = [next(r for r in s if sum(mo.ip(r, t) != 0 for t in s) == 2)] if len(s) > 1 else s
     while len(path) < len(s):
@@ -68,6 +80,7 @@ def refine(cm, e, y, cands):
     mo = cm.M
     com = [r for r in mo.roots if all(mo.ip(r, z) == 0 for z in (*e, y))]
     fac = [simple(mo, f) for f in mo.factors(com)] if com else []
+    fac = [f for f in fac if sum(mo.ip(r, t) != 0 for r in f for t in f) == 3 * len(f) - 2]  # chains only
     on, log = list(cands), []
     while True:
         ok, al, _ = tw.d_flat_support(mo, on, None)
@@ -102,7 +115,7 @@ def monomials(cm, ne, deg):
             for z in left.get(q[list(c)].sum(0).tobytes(), ()):
                 if z[-1] <= c[0]:
                     m = (*z, *c)
-                    if cm.rules([cm.M.fields[ne[i]] for i in m]) == "pass":
+                    if cm.rules([cm.M.fields[ne[i]] for i in m], block=False) == "pass":
                         out.append(m)
     return out
 
@@ -127,7 +140,7 @@ def solve(cm, e, ne, mons, seconds):
         r[i], r[n + i] = -1, 1 / 400
         add(r, -np.inf, 0)  # w >= b / 400
     for i, j in itertools.combinations(range(n), 2):
-        if not cm.conflict_free((fs[i], fs[j])):
+        if same_multiplet(cm, fs[i], fs[j]):
             r = np.zeros(2 * n)
             r[n + i] = r[n + j] = 1
             add(r, 0, 1)
@@ -146,14 +159,14 @@ def solve(cm, e, ne, mons, seconds):
             add(np.r_[np.zeros(n), np.array([mo.ip(r, q) != 0 for q in fs], float)], 1, n)
     t0, cuts = time.time(), 0
     while time.time() - t0 < seconds:
-        s = milp(np.r_[np.zeros(n), np.ones(n)], constraints=LinearConstraint(np.array(rows), lo, hi), integrality=np.r_[np.zeros(n), np.ones(n)],
-                 bounds=Bounds(0, 1), options={"time_limit": max(5, seconds - time.time() + t0)})
+        s = milp(np.r_[np.zeros(n), -np.ones(n)], constraints=LinearConstraint(np.array(rows), lo, hi), integrality=np.r_[np.zeros(n), np.ones(n)],
+                 bounds=Bounds(0, 1), options={"time_limit": max(5, seconds - time.time() + t0), "mip_rel_gap": 0.3})
         if s.x is None:
             return {"status": s.message, "cuts": cuts, "F-forbidden sets": len(bad)}
         on = [i for i in range(n) if s.x[n + i] > 0.5]
         got = tw.stabiliser(mo, e, [fs[i] for i in on])
         if got[:3] == (6, 2, 1):
-            return {"status": "found" + ("" if s.status == 0 else " (time limit, not minimal)"), "S": [ne[i] for i in on], "group": got, "cuts": cuts, "F-forbidden sets": len(bad)}
+            return {"status": "found", "w": [float(s.x[i]) for i in on], "S": [ne[i] for i in on], "group": got, "cuts": cuts, "F-forbidden sets": len(bad)}
         # U(1)s still unbroken (orthogonal to the unbroken roots): each must be charged on a member.  This excludes sets where that
         # generator would sit inside an unbroken hidden non-abelian factor, so "infeasible" after such cuts is not a proof.
         ub = [r for r in mo.roots if all(mo.ip(r, fs[i]) == 0 for i in on)]
@@ -179,7 +192,7 @@ def masses(cm, lab, on):
     for i in ch:
         for s in ins:
             j = key.get((-q[i] - q[list(s)].sum(0)).tobytes())
-            if j is not None and not m[i, j] and cm.rules([fs[i], fs[j], *[fs[z] for z in s]]) == "pass":
+            if j is not None and not m[i, j] and cm.rules([fs[i], fs[j], *[fs[z] for z in s]], block=False) == "pass":
                 m[i, j] = m[j, i] = 1
     left = {}
     for x in sorted({x for x in lab if any(x)}):
@@ -199,40 +212,91 @@ def main(blocks, idx, deg, seconds, out):
     bl = json.loads(Path(blocks).read_text())
     for z in idx.split(","):
         b = bl[int(z)]
-        cm, e, y, lab = setup(b)
+        t0 = time.time()
+        cm, e, y, lab = setup(b, stored=True)
         fs = cm.M.fields
         ne = [i for i, x in enumerate(lab) if not any(x)]
         good, grp, log = refine(cm, e, y, [fs[i] for i in ne])
         ne = [i for i in ne if fs[i] in set(good)]
         mons = monomials(cm, ne, int(deg)) if grp[:3] == (6, 2, 1) else []
         r = {k: b[k] for k in ("lattice", "plane", "roots", "a", "class", "kY")}
-        r |= {"neutrals": len(ne), "neutrals after non-abelian D = 0": [log, grp], "neutral monomials allowed, by degree": dict(Counter(map(len, mons)))}
+        r |= {"neutrals": len(ne), "neutrals after non-abelian D = 0": [log, grp], "neutral monomials, by degree": dict(Counter(map(len, mons)))}
         if grp[:3] == (6, 2, 1):
-            r |= solve(cm, e, ne, mons, float(seconds))
+            r["tried"] = {}
+            for dd in range(int(deg), 1, -1):  # F = 0 up to degree dd - 1 of the F-terms; dd = 2: D = 0 only
+                v = solve(cm, e, ne, [m for m in mons if len(m) <= dd], float(seconds))
+                r["tried"][dd] = v["status"]
+                if "S" in v or dd == 2:
+                    r |= v | {"F-safe through monomials of degree": dd}
+                    break
         if "S" in r:
             on = r["S"]
             kern = tw.nullspace([[Fr(fs[i][c]) for i in on] for c in range(22)], len(on))
             r["kernel"] = len(kern)
-            if len(kern) == 1:
-                r["exact relation positive"] = all(x > 0 for x in kern[0]) or all(x < 0 for x in kern[0])
-                r["weights"] = [str(x) for x in kern[0]]
+            k = np.array([[float(x) for x in z] for z in kern]).T
+            co = [Fr(float(x)).limit_denominator(10**6) for x in np.linalg.lstsq(k, np.array(r.pop("w")), rcond=None)[0]]
+            w = [sum((c * z[i] for c, z in zip(co, kern, strict=True)), Fr(0)) for i in range(len(on))]
+            assert not any(sum((x * Fr(fs[i][c]) for x, i in zip(w, on, strict=True)), Fr(0)) for c in range(22))
+            r["exact positive D = 0 relation"] = all(x > 0 for x in w)
             left, m = masses(cm, lab, on)
             hw = {k: v for k, v in left.items() if k[0] >= 0 and k[1] >= 0 and k[2] >= 0}
             r["highest weights (label: number, matched by S and S S, massless)"] = {" ".join(map(str, k)): v for k, v in hw.items()}
+        r["s"] = round(time.time() - t0)
         res.append(r)
         print(json.dumps(r), flush=True)
         Path(out).write_text(json.dumps(res))
 
 
+def final(vacfile, blocks, idx, out):
+    """For vacua found by main: all exact rules on the top couplings, and whether their u^c and H are touched by any allowed mass term."""
+    res = []
+    vac, bl = json.loads(Path(vacfile).read_text()), json.loads(Path(blocks).read_text())
+    for z in idx.split(","):
+        r = vac[int(z)]
+        b = next(x for x in bl if all(x[k] == r[k] for k in ("lattice", "plane", "roots", "a", "class", "kY")) and x["on"] == r["neutrals"])
+        cm, _, _, lab = setup(b, stored=True)
+        fs = cm.M.fields
+        _, m = masses(cm, lab, r["S"])
+        c = int(sum(x == (0, 1, 1, Fr(1, 6)) for x in lab) > sum(x == (1, 0, 1, Fr(1, 6)) for x in lab))
+        sel = {n: [i for i, x in enumerate(lab) if x == t] for n, t in {"Q": (1 - c, c, 1, Fr(1, 6)), "u": (c - 1, -c, 0, Fr(-2, 3)), "H": (0, 0, -1, Fr(1, 2))}.items()}
+        key = {q: i for i, q in enumerate(fs)}
+        top = []
+        for i, j in itertools.product(sel["Q"], sel["u"]):
+            k = key.get(tuple(-p - q for p, q in zip(fs[i], fs[j], strict=True)))
+            if k in sel["H"]:
+                v = cm.rules([fs[i], fs[j], fs[k]])
+                top.append({"Q u H": [i, j, k], "rules": v, "mass terms touching Q, u, H": [int(m[x].sum()) for x in (i, j, k)]})
+        t = [sum(Fr(f[i]) for f in fs) for i in range(22)]
+        x = {k: r[k] for k in ("lattice", "plane", "roots", "class", "kY")} | {"T = 0": not any(t), "top": top}
+        x["top rank bound (matching of Q with u)"] = _rank([y["Q u H"] for y in top if y["rules"] == "pass"])
+        res.append(x)
+        print(json.dumps(x), flush=True)
+        Path(out).write_text(json.dumps(res))
+
+
+def _rank(tr):
+    q, u = sorted({x[0] for x in tr}), sorted({x[1] for x in tr})
+    if not tr:
+        return 0
+    m = np.zeros((len(q), len(u)), int)
+    for x in tr:
+        m[q.index(x[0]), u.index(x[1])] = 1
+    r, c = linear_sum_assignment(-m)
+    return int(m[r, c].sum())
+
+
 def survey(hyperfile, out):
     """refine() for every hypercharge of a hyper file: does D = 0, hidden non-abelian factors included, still reach the Standard Model?"""
-    res, last = [], None
+    res, last = json.loads(Path(out).read_text()) if Path(out).exists() else [], None
+    done = {(b["lattice"], b["plane"], tuple(b["a"]), b["kY"], b["neutrals"]) for b in res}
     for row in json.loads(Path(hyperfile).read_text()):
         for c in row["classes"]:
             for y in c["Y"]:
                 b = {k: row[k] for k in ("lattice", "plane", "roots", "a")} | {"class": c["class"], "kY": y["kY"], "Y": y["Y"], "top by rules": y["top by rules"]}
                 k = (b["lattice"], b["plane"], tuple(b["a"]))
-                cm, e, yy, lab = setup(b, last[1] if last and last[0] == k else None)
+                if (*k, b["kY"], y["D = 0 leaves"][0]) in done:
+                    continue
+                cm, e, yy, lab = setup(b, last[1] if last and last[0] == k else None, stored=True)
                 last = (k, cm)
                 ne = [q for q, x in zip(cm.M.fields, lab, strict=True) if not any(x)]
                 on, grp, log = refine(cm, e, yy, ne)
@@ -243,4 +307,7 @@ def survey(hyperfile, out):
 
 
 if __name__ == "__main__":
-    (survey if sys.argv[1] == "survey" else main)(*sys.argv[2 if sys.argv[1] == "survey" else 1 :])
+    if sys.argv[1] in ("survey", "final"):
+        {"survey": survey, "final": final}[sys.argv[1]](*sys.argv[2:])
+    else:
+        main(*sys.argv[1:])

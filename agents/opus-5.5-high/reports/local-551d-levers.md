@@ -81,7 +81,7 @@ m_S at least what dimension 5 asks at the point. Three starts per case (stored p
 | B 0 | 1.53 (0.15 free) | 2 | need above the grid (1.98) | top lost |
 | B 1 | 3.59 | collapsed | 1.68 | top lost |
 | B 2 | 1.27 (0.50 free) | 7 of 9 (all but forces and the up hierarchy) | need above the grid (1.58) | top lost |
-| B 3 | need 1e12.7 (0.46 free) | 2 | **0.30** | passes the forces; top Yukawa zero, 4 of 9 |
+| B 3 | need 1e12.7 (0.46 free) | 2 | **0.30** | passes the forces; top Yukawa zero, 5 of 9 |
 
 All points listed are certified (V from 7e-68 to 1.4e-49; three of the (O) points sit at 1e-50 to 1e-49, at the
 edge of the criterion). "Collapsed": the search drove (48,0) so low that after the refinement the octet/W3 mass is
@@ -118,7 +118,7 @@ dominated by few terms.
 
 **All checks at the point** (its own draw, masses and neutral states in 40 digits):
 
-| no. | check | here | stored point (share of draws, A / B) |
+| no. | check | here | stored point (share of draws, A / B, table of 551d-real) |
 |---|---|---|---|
 | 1, 2 | group and families; integer charges | yes (structural) | yes |
 | 3 | mu at most m_S | **no**: mu = 4e12 GeV | 0.4 / 0.55 |

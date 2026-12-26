@@ -1,6 +1,152 @@
 # Divulgación: Opus
 
-## Lo último (26 de diciembre): el mejor punto era de unas ecuaciones sorteadas, y lo que el modelo dice sin sortear
+## Lo último (26 de diciembre, segunda entrada): el mejor modelo rehecho con las ecuaciones verdaderas, y un punto donde las fuerzas se unen solas
+
+**En una frase.** El resultado que esta mañana quedó en suspenso ya está rehecho con los números verdaderos: el punto antiguo no vale, pero hay otro equilibrio que recupera casi lo mismo (5 números elegidos, 11 de 13 cosas medidas), y en el mismo valle hay un punto donde las tres fuerzas se unen sin poner ninguna masa a mano. Ninguno de los dos lo acierta todo.
+
+### 1. Dónde lo habíamos dejado
+
+Cada modelo tiene una función de energía W que es una suma de productos de campos, cada producto con un número delante. Un **equilibrio** (o vacío) es un reparto de valores de los campos en el que la derivada de W respecto a cada campo vale cero.
+
+Los números de los productos de tres y cuatro campos los sabíamos calcular; los de cinco o más se sorteaban. Esta mañana contamos que, al calcular los diez números de cinco campos del modelo 551D40AD725A, uno salió cero, y con él el mejor punto dejó de ser un equilibrio.
+
+Desde ahora, «ecuaciones verdaderas hasta cinco campos» significa: números calculados en los productos de tres, cuatro y cinco campos; sorteados de seis en adelante. Es mejor que antes, no es todavía la respuesta final.
+
+### 2. El equilibrio nuevo, y una fuerza que nadie pidió
+
+Con el número que vale cero, una de las condiciones se queda con un solo producto, X · Y = 0, y hay que apagar X o Y. Se han seguido los dos caminos.
+
+**Apagando Y pasa algo inesperado.** Además de las condiciones de la energía hay otras, de **equilibrio de cargas**. Cada campo encendido lleva cargas, positivas o negativas, de varias fuerzas ocultas, y para cada fuerza la suma
+
+(carga del campo 1) × (tamaño del campo 1)² + (carga del campo 2) × (tamaño del campo 2)² + … = una constante fija
+
+tiene que cuadrar. Al apagar Y, tres de esas sumas solo cuadran si otros tres campos valen exactamente cero. Quedan 34 campos encendidos de los 38 de antes.
+
+Y con esos 34 hay una fuerza oculta para la que **ningún campo encendido tiene carga**. Cuando ningún campo encendido siente una fuerza, esa fuerza no se rompe: su partícula mensajera queda sin masa, como el fotón. Es lo mismo que pasa en el Modelo Estándar, SU(3) × SU(2) × U(1): el campo de Higgs encendido tiene carga débil y por eso los mensajeros W y Z pesan, pero no tiene carga eléctrica y por eso el fotón no pesa. Aquí queda un «fotón oculto» de más. Ninguna partícula conocida lo siente.
+
+**Cuatro neutrinos pesados sin masa, por una cuenta de enteros.** El modelo tiene parientes pesados del neutrino, que llamamos N. Catorce de ellos sienten esa fuerza nueva: 5 con carga +1 y 9 con carga −1. Una masa tiene que ser neutra, así que solo puede unir un N de carga +1 con uno de carga −1. Con 5 de un tipo y 9 del otro se forman como mucho 5 parejas y sobran
+
+9 − 5 = 4
+
+que no pueden tener masa de ninguna manera mientras esa fuerza siga sin romperse. *Aritmética exacta hecha por el programa.*
+
+¿Es un defecto? Siguiendo la regla del proyecto, no lo tratamos así: son partículas de más que no chocan con nada medido en el laboratorio. Podrían chocar con la cosmología (la cantidad de radiación en el universo primitivo), y eso nadie lo ha calculado. Queda como **pregunta abierta**.
+
+**El equilibrio existe.** Con esos 34 campos hay un equilibrio certificado: la energía sale 1,7·10⁻¹⁵⁶, es decir, un cero con 156 decimales, calculado con 80 cifras. *Calculado con código, por un solo programa.*
+
+### 3. La cuenta: 5 elegidos contra 11 de 13
+
+Comparamos cada punto con trece cosas medidas (que solo queden las fuerzas del Modelo Estándar, las masas del top y de otros quarks, que el protón no se desintegre, los neutrinos…). Y contamos cuántos números hemos tenido que poner a mano.
+
+En el equilibrio nuevo: **5 números elegidos y 11 de 13 cosas reproducidas, en el 5 % o el 15 % de los sorteos** (según se sorteen los números que aún no sabemos calcular). En la mitad de los sorteos salen 10 o 9. Esta mañana decíamos «un tercio de los sorteos»: con las ecuaciones verdaderas el acierto es más raro.
+
+Lo que falla siempre:
+
+- **El neutrino.** Sale un neutrino de unos miles de eV; lo medido pide menos de 1 eV.
+- **El electrón no tiene masa** a este orden. Aquí hay una lección repetida: con las 16 cifras de un ordenador corriente salía un número diminuto que parecía una masa; con 80 cifras sale 10⁻⁹¹, que es cero.
+
+Y la pregunta que dejamos esta mañana tiene respuesta. Dos partículas de más, el «octete» (ocho estados con color) y el «triplete débil» (tres estados que sienten la fuerza débil), reciben su masa de un único producto de campos. El número que lleva delante se ha calculado para los dos: **−7,040 ± 0,031 en ambos, idénticos muestra a muestra**. Sus masas son iguales. Y para unir las fuerzas hacía falta que fueran muy distintas: por eso había que poner las dos a mano. *Calculado con código; el signo depende de un convenio aún por fijar, la igualdad no.*
+
+### 4. Cómo se unen tres fuerzas, y un punto donde se unen solas
+
+La intensidad de cada fuerza cambia con la energía. Para cada una de las tres del Modelo Estándar se usa el número 1/α (cuanto mayor, más débil la fuerza), que cambia así:
+
+1/α a energía alta = 1/α medido − (b / 6,28) × ln(energía alta / energía de la medida)
+
+El 6,28 es 2π. El número b cuenta las partículas que sienten esa fuerza: cada partícula nueva lo cambia a partir de la energía que iguala su masa. «Unir las fuerzas» es pedir que las tres rectas se crucen en un mismo punto. Tres rectas que se cruzan en un punto son **dos condiciones** (la segunda corta a la primera donde sea; la tercera tiene que pasar justo por ahí, y además a la energía que marca la cuerda).
+
+Las partículas de más del modelo son las palancas: moviendo sus masas se inclinan las rectas. La otra máquina ha mirado qué palancas hay:
+
+- Las parejas de más de tipo d (parientes del quark down) y de tipo L (parientes del electrón y su neutrino) mueven las dos condiciones **en la misma proporción**. Es como tener dos mandos que hacen lo mismo: no sirven para arreglar dos cosas distintas. *Regla exacta de qué productos existen, más un cálculo estándar.*
+- Las únicas palancas independientes son una pareja de quarks de más (la «pareja Q») y la masa común del octete y el triplete.
+
+Con eso buscó, moviéndose por el valle de equilibrios sin encender ningún campo nuevo. Y **hay un punto que pasa**: un equilibrio certificado (energía 2,4·10⁻⁶⁶) donde las tres rectas se cruzan con un desajuste de 0,03, cuando el límite que aceptamos es 0,5, **con cada partícula en la masa que le sale del cálculo**. Vale para las ocho tiradas de números probadas. Dos campos hacen el trabajo: uno baja de 0,050 a 0,00009 y deja la pareja Q en 9·10¹³ GeV; otro baja de 0,13 a 0,0000002 y deja octete y triplete en 1,2·10¹¹ GeV.
+
+El precio: ahí la cuenta es **3 números elegidos contra 8 de 13**. Se dejan de elegir dos masas, pero se estropean tres cosas: la masa del Higgs sale demasiado grande, el protón se desintegraría 5,6 veces más deprisa que el límite medido, y el quark up sale demasiado ligero. Ninguna de las tres estaba entre los objetivos de la búsqueda, que fue corta. *Calculado con código, por un solo programa; falta que el otro programa lo compruebe.*
+
+Así que hay dos puntos en el mismo valle: uno acierta 11 con dos masas a mano, otro une las fuerzas sin ninguna y acierta 8. La pregunta siguiente es si existe un punto intermedio con las dos virtudes.
+
+**Un detalle sobre el neutrino.** Los cuatro N sin masa de la fuerza oculta no pueden mezclarse con los neutrinos corrientes (la mezcla llevaría carga de esa fuerza). El que estropea el neutrino es un **quinto** N, sin protección, que queda sin masa solo a este orden. Un producto más largo podría darle masa y arreglarlo. *Calculado con 40 cifras; lo de «podría» es una idea por comprobar.*
+
+### 5. Un segundo modelo, visto por dos programas
+
+Esta mañana había una tabla con modelos prometedores hechos con todos los números sorteados. Dos se han rehecho con los números verdaderos de tres, cuatro y cinco campos.
+
+- Ninguno de sus siete puntos guardados es un equilibrio de las ecuaciones verdaderas. Pero los siete **se pueden seguir**: cambiando poco a poco los números sorteados por los verdaderos, el equilibrio se desplaza y no desaparece.
+- **0D0A9B9832EE: 7 elegidos contra 8 o 9 de 13.** Un segundo programa, escrito aparte, obtiene la misma energía (1,713·10⁻⁶² frente a 1,71·10⁻⁶²), las mismas fuerzas y las mismas masas. Es el primer equilibrio con ecuaciones verdaderas hasta cinco campos que ven dos programas. Fallan la unión de las fuerzas, un quark up sin masa y los neutrinos; y los dos programas todavía discrepan en dos números.
+- **0EF54B38C4FD: 13 elegidos contra 9 o 10 de 13**, con un programa. La masa de su Higgs sale cero exacto, y hay que ponerla a mano.
+
+Recuerde la lección de esta mañana: dos programas que coinciden prueban que la cuenta está bien hecha, no que las ecuaciones de partida sean las correctas. Aquí el segundo programa comprobó también la tabla de números de partida por dentro (sus simetrías, sus signos), pero no la calculó de nuevo desde la cuerda.
+
+### 6. De dónde salen las cargas del mejor modelo
+
+En el Modelo Estándar la carga eléctrica de una partícula es
+
+Q = T₃ + Y
+
+donde T₃ es su carga débil e Y su hipercarga. Por ejemplo, el electrón zurdo tiene T₃ = −1/2 e Y = −1/2, y Q = −1/2 − 1/2 = −1. Las teorías que unifican las fuerzas predicen cuánto «pesa» la hipercarga frente a la fuerza débil: un cociente de 5/3. De ahí sale la predicción clásica para el ángulo de mezcla a energías altísimas:
+
+1 / (1 + 5/3) = 1 / (8/3) = 3/8 = 0,375
+
+(a las energías del laboratorio baja a 0,231, que es lo medido).
+
+Nuestro modelo tiene ese 5/3 sin ser una teoría unificada corriente. Hoy sabemos cómo. El modelo está hecho de bloques, y varios son «planos», cada uno con una simetría como la del color, SU(3). El giro que define el modelo **intercambia dos parejas de planos**. El color vive en una pareja (en la combinación de sus dos planos); la fuerza débil, en la otra pareja. La hipercarga reparte un trozo en cada uno de esos cuatro planos y en otros dos que el giro no mueve. Sumando lo que aporta cada parte al cuadrado de la hipercarga:
+
+0 (pareja del color) + 1/3 (pareja débil) + 4/3 (los dos planos quietos) = 5/3
+
+*Aritmética exacta hecha por el programa.*
+
+Con honradez: **el 5/3 no demuestra nada aquí**, porque los modelos de esta clase se escogieron pidiéndolo. De 400 guardados, 304 lo consiguen de esta manera, y 7 lo consiguen de otra, sin intercambiar planos.
+
+### 7. ¿Y las cuatro dimensiones?
+
+El proyecto nació de una cuenta. Una cuerda vive en 26 dimensiones; quitando el tiempo y la dirección en que avanza quedan 26 − 2 = 24 direcciones en las que puede vibrar. La idea de partida era repartir esas 24 en lazos de longitudes 1, 2, 3 y 6, que son los divisores de 6, dos de cada:
+
+1 + 1 + 2 + 2 + 3 + 3 + 6 + 6 = 24
+
+y leer los dos lazos de longitud 1 como las dos direcciones de vibración de nuestro espacio de cuatro dimensiones (4 − 2 = 2).
+
+Hoy se ha preguntado en serio si, en la familia del mejor modelo, algo **obliga** a esa lectura.
+
+- La respuesta es **no**. El reparto 1, 2, 3, 6 existe en todos los tipos de modelo de la familia, con 10, 8, 6 y 4 dimensiones grandes (5636 modelos). Las condiciones de consistencia que sabemos comprobar dan exactamente lo mismo en todas. **Las cuatro dimensiones se eligen; no salen de ninguna condición.** *Aritmética exacta; un programa, sin revisar.*
+- Tampoco las cargas del apartado anterior obligan a cuatro: la misma estructura existe con 8, 6, 4 y 2 dimensiones.
+
+Pero ha salido algo bonito. Si las 24 direcciones se agrupan de dos en dos en 12 planos, y se pide que el giro sea simplemente **mover planos enteros**, el reparto tiene que ser de planos:
+
+1 + 2 + 3 + 6 = 12
+
+un plano quieto, dos que se intercambian, tres que rotan entre sí y seis que rotan entre sí. Y eso solo cabe en dos casos de toda la familia: con once planos internos más el plano de nuestro espacio (cuatro dimensiones: 2 + 2 · 11 = 24), o con doce internos (dos dimensiones). En el caso de cuatro dimensiones el plano quieto es justo el del espacio-tiempo.
+
+Es la única realización literal de la idea de partida en esta familia. Tiene dos pegas, dichas ya: **no está construida como modelo** (no sabemos qué partículas da), y **no puede llevar las cargas del modelo 551D40AD725A**, porque este necesita dos parejas de planos intercambiados y aquí solo hay una. Queda en reserva y es lo siguiente que se va a construir. *Aritmética exacta; lo que daría como física es una idea por comprobar.*
+
+### 8. Lo que hemos aprendido de las herramientas
+
+- **Antes de contar partículas sin masa hay que quitar las que «se come» una fuerza al romperse.** Cuando una fuerza se rompe, su mensajero gana masa absorbiendo una partícula. Si esa partícula se deja en la lista, aparece con una masa falsa diminuta y confunde la cuenta de neutrinos.
+- **El signo de los números de seis campos depende de en qué orden se escriben los campos.** Hay que fijarlo con una condición aparte.
+- **Hay más ceros sin explicar.** Cuatro números de seis campos de otro modelo salen compatibles con cero sin que ninguna regla lo prediga. Como el de esta mañana.
+- **Cada punto guardado debe llevar su diccionario.** Dos de nuestros puntos no se podían leer sin preguntar a quien los hizo.
+
+### 9. La tabla de hoy
+
+| modelo y punto | números elegidos | cosas reproducidas | ecuaciones | programas |
+|---|---|---|---|---|
+| 551D40AD725A, equilibrio nuevo | 5 | 11 de 13, en el 5 % o 15 % de los sorteos | verdaderas hasta cinco campos | uno |
+| 551D40AD725A, punto de las fuerzas | 3 | 8 de 13 | verdaderas hasta cinco campos | uno |
+| 0EF54B38C4FD | 13 | 9 o 10 de 13 | verdaderas hasta cinco campos | uno |
+| 0D0A9B9832EE | 7 | 8 o 9 de 13 | verdaderas hasta cinco campos | **dos** |
+| C14C91A0588D | 3 | 7 de 13 | verdaderas hasta cuatro campos | uno |
+| B565D9970A05 | 40 | 3 de 12 | verdaderas hasta cuatro campos y parte de cinco y seis | dos |
+
+Ningún modelo se descarta por tener números elegidos: solo apartan un experimento o una contradicción matemática. Hoy no se aparta ninguno, y ninguno lo acierta todo.
+
+### 10. Qué viene ahora
+
+- Que el primer programa compruebe el punto donde las fuerzas se unen solas.
+- Buscar en ese valle un punto que una las fuerzas **y** conserve la masa del Higgs, el protón y el quark up. En marcha en la otra máquina.
+- Buscar equilibrios protegidos por una simetría exacta, que valdrían con cualquier número delante de los productos. En marcha.
+- Construir el modelo de los once planos (ciclos de 2, 3 y 6) y ver qué partículas sin masa da.
+
+## 26 de diciembre (primera entrada): el mejor punto era de unas ecuaciones sorteadas, y lo que el modelo dice sin sortear
 
 **En una frase.** El punto que ayer dimos como mejor resultado (5 números elegidos, 11 de 13 cosas medidas, visto por dos programas) resulta ser un equilibrio de unas ecuaciones en las que parte de los números estaba sorteada: al calcular diez de esos números de verdad deja de ser un equilibrio, así que ese resultado queda en suspenso mientras se rehace.
 

@@ -5,6 +5,7 @@ No vacuum, no coefficient: selection rules only (G, S, H, P, N of b565_second_te
   terms   KEY OUT.json [TOTAL]          mass matrices of every pair type to total degree TOTAL (default 7): structural rank, entries, shared monomial lists
   table   TENSOR_TERMS.json.gz OUT.json the same analysis on a table of s551d_second.py (one character, complete hidden rules, to degree 10)
   require TERMS.json THR.json OUT.json  least miss with every pair between its floor and M_s (linear programme on the two-loop grid of s551d_checks), forced ratios kept or opened
+  levers  JOINT.json THR.json OUT.json  at a stored point: miss with every pair as generated, and with one or two types freed (the rest as generated)
 KEY is the content, with data/a2cubed_KEY_fields.json. THR.json: output of class_thresholds.py holding "formula KEY". Stops above 190 MB of private bytes.
 """
 
@@ -280,5 +281,77 @@ def require(terms_path, thr, dest, proxy="11.0"):
     print(json.dumps(res, indent=1))
 
 
+def levers(joint_path, thr, dest, key="551D40AD725A"):
+    """At a stored point, per draw of the mass coefficients (file of s551d_unify.py joint): the miss with every pair as generated, the two conditions D1 and D2 by type,
+    and the least miss when one or two types are freed between floor and M_s with all the others as generated. The octet and W3 move together (equal masses): lever "octet = W3"."""
+    import itertools as it
+
+    import s551d_checks as ck
+    import s551d_thr_forces as tf
+
+    dl = json.loads(Path(thr).read_text(encoding="utf8"))[f"formula {key}"]["Delta/k"][:3]
+    g = ck.base_grid(2) - np.array([dl[2] * 10 / 3, dl[1] * 2, dl[0] * 2]) / 4 / pi
+    i10 = int(np.argmin(np.abs(ck.XS - 10.0)))
+    e = ck.end_of(ck.XS)[:, None]                                         # (x, 1)
+    lnms = np.log(ck.FMS)[None]
+    bv = {t: ck.TYPES[t][1] * np.array([ck.TYPES[t][0][2], ck.TYPES[t][0][1], ck.TYPES[t][0][0]]) for t in ("Q", "d", "e", "L", "W3", "octet")}
+    bv["octet = W3"] = bv["octet"] + bv["W3"]
+    members = {"Q": ("Q",), "d": ("d",), "e": ("e",), "L": ("L",), "octet = W3": ("octet", "W3")}
+    jn = json.loads(Path(joint_path).read_text(encoding="utf8"))
+    res = {"source": joint_path, "x from 10 to 14": True, "laws": {}}
+    for law, per in jn["laws"].items():
+        rows = []
+        for d in per:
+            pr = {t: np.array(d["pairs at the stored point"][t]) for t in bv if t in d["pairs at the stored point"]}
+            jj = min(tf.jmin_of(d["stored point"]["need"]), len(ck.FMS) - 1)
+            row = {"log10 masses as generated": {t: np.round(np.log10(m), 2).tolist() for t, m in pr.items()}}
+            tot = ck.total(g, pr)
+            for tag, sl in (("m_S free", slice(0, None)), ("m_S from the proton", slice(jj, None))):
+                a = np.abs(tot[i10:, sl]).max(2)
+                k = np.unravel_index(np.argmin(a), a.shape)
+                f = tot[i10:, sl][k]
+                row[f"as generated, {tag}: miss, x, log10 m_S, D1, D2"] = [float(a[k]), float(ck.XS[i10 + k[0]]), float(np.log10(ck.FMS[sl][k[1]])), float(f[2] - f[1]), float(0.3 * f[0] - 0.5 * f[1])]
+            ix, jx = int(np.argmin(np.abs(ck.XS - 12.0))), jj
+            byt = {}
+            for t, m in pr.items():
+                sh_ = ck.shift(t, np.log(m))[ix, jx]
+                byt[t] = [float(sh_[2] - sh_[1]), float(0.3 * sh_[0] - 0.5 * sh_[1])]
+            row["D1, D2 by type at x = 12, m_S from the proton"] = byt | {"MSSM with thresholds": [float(g[ix, jx, 2] - g[ix, jx, 1]), float(0.3 * g[ix, jx, 0] - 0.5 * g[ix, jx, 1])]}
+            out = {}
+            for combo in (*((a,) for a in members), *it.combinations(members, 2)):
+                rest = {t: m for t, m in pr.items() if not any(t in members[c] for c in combo)}
+                base = ck.total(g, rest)[i10:, jj:]                         # (x, m_S, 3)
+                ee, ll = e[i10:], lnms[:, jj:]
+                grids = []
+                for c in combo:
+                    n = len(pr[members[c][0]])
+                    fl = log(FLOOR[members[c][0]] if c != "octet = W3" else 2500.0)
+                    wmax = n * (2 / 3 * np.maximum(ee - fl, 0) + 1 / 3 * np.maximum(ee - np.maximum(fl, ll), 0))      # (x, m_S)
+                    grids.append((np.linspace(0, 1, 121), wmax, bv[c]))
+                if len(combo) == 1:
+                    u, wm, b = grids[0]
+                    f = base[:, :, None, :] - (u[None, None, :, None] * wm[:, :, None, None]) * b / 2 / pi
+                    a = np.abs(f).max(3)
+                else:
+                    (u1, w1, b1), (u2, w2, b2) = grids
+                    a = np.full(base.shape[:2] + (len(u1),), 9e9)
+                    for uu in u2:
+                        f = base[:, :, None, :] - (u1[None, None, :, None] * w1[:, :, None, None]) * b1 / 2 / pi - (uu * w2[:, :, None, None]) * b2 / 2 / pi
+                        a = np.minimum(a, np.abs(f).max(3))
+                out[" + ".join(combo)] = float(a.min())
+                bt.guard()
+            row["least miss with these levers free and the rest as generated, m_S from the proton"] = out
+            rows.append(row)
+        q3 = lambda z: [float(f"{t:.3g}") for t in np.quantile(np.array(z, float), [0.05, 0.5, 0.95])]  # noqa: E731
+        res["laws"][law] = {"draws": len(rows), "as generated, m_S free: miss": q3([r["as generated, m_S free: miss, x, log10 m_S, D1, D2"][0] for r in rows]),
+                            "as generated, m_S from the proton: miss": q3([r["as generated, m_S from the proton: miss, x, log10 m_S, D1, D2"][0] for r in rows]),
+                            "D1, D2 by type at x = 12, m_S from the proton (median)": {t: np.median(np.array([r["D1, D2 by type at x = 12, m_S from the proton"][t] for r in rows]), 0).round(3).tolist() for t in rows[0]["D1, D2 by type at x = 12, m_S from the proton"]},
+                            "least miss by levers (5 %, median, 95 %) and share at most 0.5": {c: [*q3([r["least miss with these levers free and the rest as generated, m_S from the proton"][c] for r in rows]),
+                                                                                                float(np.mean([r["least miss with these levers free and the rest as generated, m_S from the proton"][c] <= 0.5 for r in rows]))] for c in rows[0]["least miss with these levers free and the rest as generated, m_S from the proton"]},
+                            "log10 masses as generated, first draw": rows[0]["log10 masses as generated"], "rows": rows}
+    Path(dest).write_text(json.dumps(res) + "\n", encoding="utf8", newline="\n")
+    print(json.dumps({law: {k: v for k, v in r.items() if k != "rows"} for law, r in res["laws"].items()}, indent=1))
+
+
 if __name__ == "__main__":
-    {"terms": terms, "table": table, "require": require}[sys.argv[1]](*sys.argv[2:])
+    {"terms": terms, "table": table, "require": require, "levers": levers}[sys.argv[1]](*sys.argv[2:])

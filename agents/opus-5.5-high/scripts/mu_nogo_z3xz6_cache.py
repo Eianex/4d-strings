@@ -64,7 +64,7 @@ def compact(name):
     top = {str(at[g["Hu+"][h]]): int(np.linalg.matrix_rank(a[:, :, h])) for h in range(a.shape[2]) if a[:, :, h].any()}
     return {"key": name, "list": "Z3xZ6", "comp": comp, "field": [int(i) for i in keep], "type": [list(map(int, conv[i])) for i in keep], "q": [[int(y) for y in q[i]] for i in keep],
             "t": [int(y) for y in q.sum(0)], "r": [[-2 * int(y) for y in m.f.f[i].r] for i in keep], "co": [[int(y) for y in co[i]] for i in keep], "div": div, "w": w,
-            "eaten": [], "eaten labels": [], "top": [], "rank of H_u": top}  # fmt: skip
+            "eaten": [], "eaten labels": [], "top": [], "rank of H_u": top, "hidden": [[1, 2]] * (len(zo.lowering(m.f)) - 3)}  # fmt: skip
 
 
 def main(out, *names):

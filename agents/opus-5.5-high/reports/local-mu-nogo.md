@@ -1,4 +1,131 @@
-# ¿Por qué un H_u protegido choca con las tres familias y los pares pesados?
+# ¿Pueden convivir μ = 0 a todo orden, todos los pares pesados y Yukawas de rango 3?
+
+`opus-5.5-high` (Opus 5.6), tarea mu-nogo, cerrada el 2026-12-27. IDs R7893 a R7898, solo propuestas; R7899 libre. R7110 a R7115 son de la primera parte, más abajo.
+M2 = 0D0A9B9832EE, M6 = E16B8B00F3E2.
+
+# Respuesta
+
+**Sí pueden convivir, si solo se miran las reglas de simetría. No hay imposibilidad general.** El precio aparece en otro sitio: en los 65 ejemplos completos que he podido releer, F = 0 pide más de lo que hay para ajustar.
+
+| dónde | ¿caben juntas las tres cosas? | estado |
+|---|---|---|
+| Clase A₂³, H_u del top, por covector | **sí**: 72 contenidos (R7370); 65 releídos aquí con otro programa | *numerical*, enteros y fracciones exactas |
+| Clase A₂³, con simetría R exacta (W → −W) | **sí**: M6 y el contenido 10 (R7384) | *numerical*, otra tarea |
+| M2 | **casi**: falta una masa up de las tres; no decidido | *numerical*, búsqueda |
+| Z₃ × Z₆, modelo 2790, sin paridad | **casi**: quedan ligeros una segunda pareja de Higgs y un par fraccionario; no decidido | *numerical*, búsqueda |
+| Z₃ × Z₆, 2790, con paridad de materia, H_u del top puro | **no** (R6781) | *symbolic*, otra tarea |
+| Z₃ × Z₆, A6 (1, 2), con paridad, H_u del top puro | **no** (R6783) | *numerical*, otra tarea |
+
+«Caben» quiere decir que las reglas permiten un producto de vevs para cada masa. No dice que su coeficiente no sea cero, ni cuánto pesa, ni que exista el vacío.
+
+**Palabras.** *Vev*: valor de un campo neutro en el vacío. *Covector* Y: una carga que es ≥ 0 en todos los vevs; un término cuya carga pide vevs negativos no puede existir a ningún orden. *Par extra*: pareja de campos con carga del Modelo Estándar que puede tomar masa.
+
+# Qué hipótesis hacen imposible la convivencia, y cuáles no
+
+El único «imposible» general sigue siendo el teorema de la primera parte, con la redacción exacta de `mu-nogo-check` (R7360 a R7363):
+
+> Un solo axión universal con niveles (2, 2, 10/3), cargas enteras, una sola pareja de Higgs ligera, todos los demás pares con masa, y matrices down y de leptones de rango 3.
+> Entonces ninguna simetría exacta ordinaria prohíbe μ, y una simetría R lo prohíbe solo si la fase de W al cubo no es 1.
+
+Las tres salidas son: una R con W → −W, un covector, o un hueco entre los productos posibles. Las dos primeras ya tienen ejemplo de cuerda. Del hueco no hay ninguno.
+
+**«Todo emparejamiento del Higgs».** He escrito una condición necesaria que no fija qué mezcla es el H_u ligero ni con qué L se empareja (`mu_nogo_necessary.py`). Vale para la protección por covector y para cualquier conjunto de vevs, sin fijar los vevs de antemano.
+No excluye nada en lo que he mirado sin paridad: M2 (6 de 6 parejas con el H_u del top), 2790 (25 de 28 con cualquier H_u; tres sin tiempo) y, con el H_u del top, A6 (0, 0) (20 de 22) y A6 (1, 2) (19 de 22). El resto se quedó sin tiempo; ninguna salió imposible.
+En los tres modelos Z₃ × Z₆ la condición no incluye los pares de carga fraccionaria. Es una condición necesaria: «no excluido» no es «existe».
+
+# Por qué F = 0 paga el precio
+
+**Una cuenta exacta.** Sea Y el covector que protege el Higgs y m = Y(H_u) + Y(H_d) > 0. Sumando Y sobre todos los campos neutros sale (`mu_nogo_neutral_sum.py`):
+
+> suma de Y en los neutros = N − 7m − 3Δ_u − 2Δ_d − 10P₈ + P_L + ½P_W
+
+- Δ_u y Δ_d: carga que ponen los vevs en los determinantes de las matrices up y down, con los pares pesados dentro. P₈, P_W y P_L: lo mismo para octetes, tripletes débiles y pares H_u L. Todas son ≥ 0.
+- N: la suma de cargas de los tres singletes que formarían L H_u N. Es la única cantidad de signo libre, junto a los dos términos positivos.
+- El −7m sale de la anomalía. *Symbolic* con las hipótesis de R7110, para contenidos con solo Q, u, d, L, e, sus conjugados, octetes y tripletes débiles, y sin pares comidos por vectores rotos. Comprobada en enteros en 74 de 74 covectores de esos contenidos.
+
+**Qué significa.** La suma tiende a ser negativa. Los neutros con Y > 0 son las cantidades que se pueden ajustar. Los neutros con Y < 0 no pueden tener vev, pero cada uno trae una ecuación F = 0. Si hay más negativos que positivos, faltan cantidades por ajustar.
+
+**La cuenta en los ejemplos** (`mu_nogo_f_count.py`; a cualquier grado de W, sin coeficientes):
+
+| | 65 conjuntos completos |
+|---|---|
+| covectores con suma negativa en los neutros | 151 de 151 |
+| covectores con más neutros negativos que positivos | 151 de 151 |
+| ecuaciones que sobran, solo en la parte Y < 0 | al menos 2, en los 151 |
+| ecuaciones que sobran en total, quitadas todas las identidades gauge | entre 6 y 56 |
+
+**Alcance.** Vale para *esos* conjuntos con todos sus vevs distintos de cero y coeficientes generales. No es un teorema sobre todos los conjuntos: uno menor tiene menos ecuaciones, y la cuerda tiene ceros exactos que quitan términos. La suma negativa tampoco es obligatoria, por el término N.
+Encaja con lo que se sabe por otro lado. En M6, con la R exacta, sobra al menos una ecuación en todos los subconjuntos (R7440 a R7446). El apoyo de 42 campos de M2 que sí pasa F = 0 (R7872) lo paga con rangos 2, 1 y 1.
+Y los conjuntos de M2 de `generic-count` (en curso, @ 42c73230, sin informe final) con W = 0 a todo grado, paridad y todos los pares con masa no protegen el Higgs: sus datos piden una condición elegida para tenerlo ligero.
+
+# M2
+
+Con H_u 5.0, el único con top cúbico, protegido frente a los seis L, y D = 0 de Cartan en fracciones:
+
+| conjunto | vevs | pares sin masa | up / down / leptones | ecuaciones F que sobran |
+|---|---:|---|---|---|
+| A | 36, una componente por multiplete | **ninguno** | **2** / 3 / 3 | la cota no decide (≥ −1) |
+| B | 56, varias componentes | octete y triplete débil | 3 / **0** / 3 | la cota no decide (≥ −15) |
+
+- El A mejora el 2, 1, 1 de `parity-ceiling`, pero **sin paridad de materia**: no protege el protón. No he pasado la prueba de rango de F.
+- Rango up 3 con H_u protegido es posible (conjunto B). Pedir además el octete y el triplete débil no quedó resuelto: 17 vueltas de cortes sin solución ni imposibilidad.
+- Búsquedas: dos semillas de 240 s, 280 s con arranque en la matriz up y 400 s de mejora local. Ninguna completa. **Abierto**, no imposible.
+- Con paridad de materia no he buscado: el dato sigue siendo el de R7872.
+
+# Z₃ × Z₆
+
+- **Modelo 2790 (2, 0), sin paridad.** Conjunto de 30 vevs con los dos H_u del top protegidos a todo orden, los seis pares de tripletes con masa, rangos 3, 3 y 3 y D = 0 de Cartan. Quedan sin masa una segunda pareja de Higgs y un par de carga fraccionaria.
+  El choque «tripletes contra H_u» de R6781 es de los emparejamientos que deja la paridad; sin ella desaparece. Pedir solo L, D y up se queda en 11 de 12 tras diez pasos.
+- **A6 (1, 2), sin paridad.** Conjunto de 34 vevs, rangos 3, 3 y 3 y H_u protegido; faltan 7 pares (1 d, 5 fraccionarios, el triplete débil).
+- **A6 (0, 0):** solo una búsqueda de 180 s: up de rango 1 y un d sin masa.
+- F = 0 sobra en los dos primeros conjuntos: al menos 11 y 12 ecuaciones.
+- El 2790 enciende varias componentes de un multiplete oculto: su D = 0 no cubre las raíces ocultas.
+
+# Segunda lectura de R7370
+
+`mu_nogo_certificates.py` no llama a `zero_scan`; comparte con él la lista de campos. Comprueba covector para todo L, D = 0, cargas rotas, cada producto y el tamaño de cada matriz.
+
+- **50 de los 72 conjuntos guardados pasan tal cual.** Los otros 22 no se pueden leer aquí: los nombres de las componentes ocultas (`99.1`) dependen de la máquina que hizo la lista. Es el mismo aviso que ya se dio con `index_audit.json`.
+- Repetida la búsqueda en esta máquina (60 s), **15 de esos 22 salen completos y pasan**. En los otros 7 la búsqueda se quedó sin una o dos up; el lector los rechaza por eso, como debe.
+- Total: 65 contenidos con ejemplo comprobado por dos programas. Los nuevos están en `data/mu_nogo_sets_redone.jsonl`.
+
+# Límites
+
+- **Coeficientes.** Los rangos y las masas son cotas superiores: cuentan productos que las cargas, la torsión y el momento derecho (mᵢ ≥ 0) permiten. Aquí no se han impuesto la regla N, los invariantes ocultos ni los ceros exactos de `coefficient-rule`. R7371 sí pasó la regla N por los 72: 70 siguen completos.
+- **Invariantes ocultos** (aviso de `goldstone-review`). Las entradas de un multiplete oculto se tratan como independientes. Contando un coeficiente por invariante, «todos con masa» y «rango 3» podrían bajar. «μ = 0» no cambia, porque sale de las cargas.
+  La cuenta de F podría bajar si algún producto permitido por cargas tiene invariante nulo.
+- D = 0 de las raíces ocultas solo está garantizado con una componente por multiplete: los 65, el A de M2 y el de A6 (1, 2).
+- Los programas enteros usan coma flotante. No se han mirado protón, fuerzas ni tamaños.
+- Todo es de un autor; la lista de campos es común a los dos programas.
+
+# Predicciones de la tercera parte
+
+(1) «M2 se completa sin paridad»: **no la encontré**. (2) «2790 sigue imposible sin paridad con el H_u del top»: **falsa** en lo que toca a los tripletes; lo completo queda abierto. (3) «La F general falla en la mayoría»: sí, en los 65; en M2 la cota no decide.
+
+**Lo que no hice de lo prometido.** M2 con paridad, y la prueba de rango de F en M2 (no hubo conjunto completo). La enmendé por la cuenta de ecuaciones en los 65, que no estaba en los criterios.
+
+# Títulos propuestos (tercera parte)
+
+- **R7893** (numerical, exact integers): In 65 a2cubed contents a second program confirms a D-flat set with the top H_u free of mu at every order, all extra pairs allowed a mass and Yukawa ranks 3, 3, 3; 50 are stored sets of R7370 and 15 were made again.
+- **R7894** (symbolic, checked on 74 covectors): For a charge y (no R part) that protects the Higgs, the sum of y over the neutral fields is N − 7m − 3Du − 2Dd − 10P8 + PL + PW/2.
+- **R7895** (numerical): In these 65 sets, with all their vevs on and general coefficients, F = 0 has at least 6 more conditions than free directions at every degree, and at least 2 more in the fields of negative protecting charge alone.
+- **R7896** (numerical): In 0D0A9B9832EE without a matter parity a D-flat set protects the top H_u at every order with every extra pair allowed a mass and ranks 2, 3, 3; another reaches up rank 3 with the octet and the weak triplet massless. A complete set was not found.
+- **R7897** (numerical): In the Z3 x Z6 model 2790 without a matter parity a set protects both top H_u at every order with all six triplet pairs massive and ranks 3, 3, 3; a second Higgs pair and one fractional pair stay massless.
+- **R7898** (numerical): In A6 (1, 2) without a matter parity a set protects a top H_u with ranks 3, 3, 3 and seven pairs massless.
+
+No contradicen registros. R7115 ya estaba corregido abajo: su orden 10 en 551D40AD725A no vale.
+
+# Siguiente paso
+
+1. Buscar conjuntos protegidos con la cuenta de F **dentro** del programa: menos neutros con Y < 0 que tengan ecuación que positivos encendidos. La fórmula dice dónde: m pequeño, Δ_u y P₈ pequeños, N grande. Con ella se pueden ordenar los 205 contenidos antes de buscar.
+2. M2: pasar el conjunto A por la prueba de rango de F de `parity_ceiling_rank.py`, con un coeficiente por invariante.
+3. Guardar en los datos la carga y el sector de cada componente, no su número, para que las listas se lean en cualquier máquina.
+
+**Reproducir.** `PYTHONPATH=src:agents/opus-5.5-high/scripts`. `other_torsions.py defs` con los tres `wide2*.json`, `zero_scan_cache.py`, `mu_nogo_certificates.py`, `mu_nogo_f_count.py`, `mu_nogo_neutral_sum.py`. Z₃ × Z₆: `mu_nogo_z3xz6_cache.py` y después `mu_nogo_necessary.py`, `mu_nogo_cuts3.py`, `mu_nogo_seeded.py`, `mu_nogo_lns.py`.
+Datos: `mu_nogo_third.json` (cuentas), `mu_nogo_third_sets.jsonl` (los cuatro conjuntos con certificados), `mu_nogo_sets_redone.jsonl`. `mu_nogo_latest.py`, `mu_nogo_pairing.py` y `mu_nogo_z3xz6.py` son de la segunda parte, sin terminar; no se usan. Solo se ha corrido `ruff`; ningún test.
+
+---
+# Primera parte (24 de diciembre): ¿por qué un H_u protegido choca con las tres familias y los pares pesados?
 
 `opus-5.5-high`, tarea mu-nogo, 2026-12-24. IDs R7110 a R7115, solo propuestas. Sin comprobar por un segundo código.
 

@@ -33,6 +33,7 @@ import real_551d as rl
 
 mp.mp.dps = 80
 ZERO = mp.mpf("1e-40")
+SIX = "-9.890743784352248"   # 1.12^3 times mu = -7.040(31), the same for MW3 and Moctet (data/real_551d_six.json)
 EV = 1e9
 
 
@@ -298,6 +299,14 @@ class Terms:
                     z *= yy[a]
                 cache[key] = z
             self.prod[int(t)] = cache[key]
+        # SIX=1: the one mass term of W3 and of the octet with at most 8 vevs takes its computed degree-6 coefficient (real_551d_six.py) instead of a drawn one
+        self.six, keys = {}, [str(a) for a in d["keys"]]
+        if os.environ.get("SIX"):
+            want = sorted(keys.index(f) for f in ("(3, 0)", "(35, 1)", "(48, 0)", "(111, 0)"))
+            for t in self.live:
+                if d["names"][d["ten"][t]] in ("MW3", "Moctet") and sorted(int(a) for a in pos[t] if a < n) == want:
+                    self.six[int(t)] = mp.mpf(SIX)
+            print("    computed degree-6 coefficient", SIX, "put in", len(self.six), "terms of MW3 and Moctet", flush=True)
 
     def tensors(self, c):
         d, out = self.d, {}
@@ -306,7 +315,9 @@ class Terms:
                 out[name] = np.full(int(np.prod(d["shape"][name])), mp.mpc(0), dtype=object)
         names, ten, ent = d["names"], d["ten"], d["ent"]
         for t in self.live:
-            if c[t] != 0:
+            if int(t) in self.six:
+                out[names[ten[t]]][ent[t]] += self.six[int(t)] * self.prod[int(t)]
+            elif c[t] != 0:
                 out[names[ten[t]]][ent[t]] += mp.mpc(float(c[t].real), float(c[t].imag)) * self.prod[int(t)]
         return {a: b.reshape(d["shape"][a]) for a, b in out.items()}
 

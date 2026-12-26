@@ -7,10 +7,11 @@ stored census ones (pickles in $CENSUS_PKL, not committed; rebuilt by agents/opu
 free OUT      no hypercharge used: for every Weyl class of regular three-family embedding of the 1592 models, the number of
               multiplet triples (3,2)(3b,1)(1,2) with zero charge, and with the twist and H-momentum rules.
               Zero = no top (nor bottom) at cubic order for ANY hypercharge.
-hyper K SECONDS OUT [T0|T1]   with hypercharge.  Y is a point of the dominant chamber of H (the commutant of SU(3) x SU(2)); face K
+hyper K SECONDS OUT [T0|T1] [STRIDE]   with hypercharge.  Y is a point of the dominant chamber of H (the commutant of SU(3) x SU(2)); face K
               = Y breaks at most K simple roots of H.  Two exact searches per class and face (rigid_wl_three.hypercharges):
               all three-family Y for K = 0, and for K >= 1 only those that make one of the allowed triples a top coupling
               (Y(Q) = 1/6, Y(u^c) = -2/3 imposed first).  SECONDS = cap per class; what is cut is recorded.
+block FILES OUT  the remaining exact rules (right-moving momentum of the three planes) on the top couplings found by hyper
 Run: CENSUS_PKL=DIR PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE free OUT.json
 """
 
@@ -131,13 +132,28 @@ def free(out):
     Path(out).write_text(json.dumps({"table (T=0, semisimple, cubic allowed)": {str(k): v for k, v in tab.items()}, "models": res}))
 
 
-def hyper(kmax, seconds, out, which="T0"):
+def flat(cm, e, y):
+    """What D = 0 leaves with every neutral field that can be on: sizes of the root systems around colour and weak SU(2)
+    (6 and 2 = Standard Model), number of U(1)s, sizes of all factors; None if D = 0 is impossible."""
+    can = sorted(set(tw.candidates(cm.M, e, y)))
+    ok, alive, _ = tw.d_flat_support(cm.M, can, cm.L if cm.anom else None)
+    return [len(can), len(alive), *tw.stabiliser(cm.M, e, alive)] if ok else None
+
+
+def pairs(cm, e, y):
+    """Multiplets of each kind (one member of a pair and the other counted apart)."""
+    import strings4d.rigid_census_vacua as rv
+
+    return {f"{r} {h}": n for (r, h), n in sorted(rv.multiplets(cm.M, e, y).items(), key=str)}
+
+
+def hyper(kmax, seconds, out, which="T0", stride=1):
     """Three-family hypercharges and their top couplings, exact."""
     sys.path.insert(0, str(Path(__file__).parent.parent / "rigid/census/vacua"))
     from cv import Census
 
     kmax, seconds, res = int(kmax), float(seconds), []
-    for tag, pi, a, rec, plane, _ in models(which != "T0"):
+    for tag, pi, a, rec, plane, _ in list(models(which != "T0"))[:: int(stride)]:
         fm = Model(tag, pi, rec, plane)
         free_ok = {c: fm.triples(v)[1] for c, v in fm.emb.items()}
         cm = Census(name_of(tag), pi, a, rec)
@@ -175,15 +191,43 @@ def hyper(kmax, seconds, out, which="T0"):
                             yy = np.array([float(x) for x in y])
                             h = fm.q @ fm.gi @ yy
                             s = 1
+                            sd = flat(cm, e, y)
                             top = [x for x in tr if abs(h[x[0]] - s / 6) < 1e-9 and abs(h[x[1]] + 2 * s / 3) < 1e-9]
-                            rows.append({"face": list(face), "dim": sp.dim, "imposed": job is not None, "kY": str(2 * cm.M.ip(y, y)), "Y": [str(x) for x in y],
+                            rows.append({"face": list(face), "dim": sp.dim, "imposed": job is not None, "kY": str(2 * cm.M.ip(y, y)), "D = 0 leaves": sd, "multiplets": pairs(cm, e, y) if not k and job is None else None, "Y": [str(x) for x in y],
                                          "top by charge": len(top), "top by rules": sum(x[3] for x in top),
                                          "sectors": dict(Counter("".join(str(fm.t[z]) for z in x[:3]) for x in top if x[3]))})
             row["classes"].append({"class": list(c), "net Q": net, "triples": len(tr), "H simple roots": fr.ns, "Y": rows, "cut faces": len(cut), "s": round(time.time() - t0, 1)})
         assert free_ok is not None
         res.append(row)
-        print(tag, pi, rec["label"], [(x["class"], x["triples"], len(x["Y"]), [(y["face"], y["dim"], y["kY"], y["top by rules"]) for y in x["Y"] if y["top by rules"]], x["cut faces"], x["s"]) for x in row["classes"]], flush=True)
+        print(tag, pi, rec["label"], [(x["class"], x["triples"], len(x["Y"]), [(y["face"], y["dim"], y["kY"], y["top by rules"], y["D = 0 leaves"]) for y in x["Y"] if y["top by rules"]], x["cut faces"], x["s"]) for x in row["classes"]], flush=True)
         Path(out).write_text(json.dumps(res))
+
+
+def block(files, out):
+    """Second set of exact rules (sphere test of the three right planes, rigid_census_vacua.CensusModel.rules with the
+    lattice vertices) on every top coupling that hyper found: OUT = {model: [Y, top by charge, twist + H, all rules]}."""
+    import strings4d.rigid_census_vacua as rv
+
+    res = []
+    for f in files.split(","):
+        for row in json.loads(Path(f).read_text()):
+            hits = [(c, y) for c in row["classes"] for y in c["Y"] if y["top by rules"]]
+            if not hits:
+                continue
+            tag, pi, a = row["lattice"], row["plane"], tuple(row["a"])
+            plane = pickle.loads((PKL / f"census_{tag}.pkl").read_bytes())["planes"][pi - 1]
+            rec = pickle.loads((PKL / f"models_{tag}.pkl").read_bytes())[pi - 1, a]
+            fm = Model(tag, pi, rec, plane)
+            cm = rv.CensusModel(name_of(tag), plane["u"], plane["w"], a)
+            exact = {tuple(np.round([float(x) * 6 for x in q]).astype(int).tolist()): q for q in cm.fset}
+            for c, y in hits:
+                h = fm.q @ fm.gi @ np.array([float(Fr(x)) for x in y["Y"]])
+                v = fm.emb[tuple(c["class"])]
+                tr = [x[:3] for x in fm.triples(v)[1] if abs(h[x[0]] - 1 / 6) < 1e-9 and abs(h[x[1]] + 2 / 3) < 1e-9 and x[3]]
+                ver = Counter(cm.rules([exact[tuple(np.round(fm.q[z] * 6).astype(int).tolist())] for z in x]) for x in tr)
+                res.append({"lattice": tag, "plane": pi, "roots": row["roots"], "a": row["a"], "class": c["class"], "kY": y["kY"], "dim": y["dim"], "Y": y["Y"], "verdicts": dict(ver)})
+                print(tag, pi, row["roots"], c["class"], y["kY"], dict(ver), flush=True)
+    Path(out).write_text(json.dumps(res))
 
 
 def search(its, tgt, d, ineq, job, limit):
@@ -217,4 +261,4 @@ class Dead(Exception):
 
 
 if __name__ == "__main__":
-    {"free": free, "hyper": hyper}[sys.argv[1]](*sys.argv[2:])
+    {"free": free, "hyper": hyper, "block": block}[sys.argv[1]](*sys.argv[2:])

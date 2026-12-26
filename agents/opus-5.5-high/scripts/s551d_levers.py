@@ -388,17 +388,23 @@ class Fast:
         co2 = np.where(np.isnan(self.fix2), (md(u2) * np.exp(1j * ph2))[self.sel2], self.fix2)
         return co, co2
 
+    def group(self, nm, ent, key):
+        if not hasattr(self, key):
+            g = {n: [k for k, a in enumerate(nm) if a == n] for n in dict.fromkeys(nm)}
+            setattr(self, key, {n: (np.array(ks), tuple(np.array([ent[k] for k in ks]).T)) for n, ks in g.items()})
+        return getattr(self, key)
+
     def eval(self, v, cc):
         co, co2 = cc
         ve = np.append(v, 1.0)
         val = co * ve[self.pos].prod(1)
         ten = {t_: np.zeros(self.shape[t_], complex) for t_ in self.shape}
-        for k, nm in enumerate(self.nm):
-            ten[nm][self.ent[k]] += val[k]
+        for nm, (ks, ix) in self.group(self.nm, self.ent, "g1").items():
+            np.add.at(ten[nm], ix, val[ks])
         val2 = co2 * ve[self.pos2].prod(1)
         t2 = {t_: np.zeros(self.sh2[t_], complex) for t_ in ("A", "Ap", "B", "Bp", "F", "R")}
-        for k, nm in enumerate(self.nm2):
-            t2[nm][self.ent2[k]] += val2[k]
+        for nm, (ks, ix) in self.group(self.nm2, self.ent2, "g2").items():
+            np.add.at(t2[nm], ix, val2[ks])
         out, light, fam = {}, {}, {}
         for name, typ in (("MQ", "Q"), ("Md", "d"), ("Me", "e"), ("ML", "L")):
             bl = s.blocks(self.par, name)
@@ -442,7 +448,7 @@ class Fast:
         f_t = t2["F"] + t2["F"].transpose(1, 0, 2, 3) * (1 - np.eye(3))[:, :, None, None]
         zz = {"A": np.einsum("abd,ds->abs", a_t, ua.conj()), "Ap": np.einsum("ued,eb,ds->ubs", t2["Ap"], le_, ua.conj()), "B": np.einsum("qld,la,sd->qas", t2["B"], ll, vbh.conj()),
               "Bp": np.einsum("ucd,ca,sd->uas", t2["Bp"], ld, vbh.conj()), "F": np.einsum("abcl,lm->abcm", f_t, ll), "R": np.einsum("uvde,da,eb->uvab", t2["R"], ld, le_), "S": np.maximum(st, 1e-15),
-              "qu": rot["yu"][0], "ur": rot["yu"][1], "dr": rot["yd"][1], "le": rot["ye"][0], "er": rot["ye"][1]}
+              "qu": rot["yu"][0], "ur": rot["yu"][1], "dr": rot["yd"][1], "le": rot["ye"][0], "er": rot["ye"][1], "yd": out["yd"], "ye": out["ye"]}
         p5, p6, _ = ck.proton(zz)
         out["need"], out["p6"] = 10 + p5 / 2, p6
         out["light L, H_u"] = (ll, hu[1])                                    # for the neutral sector (551d-joint)

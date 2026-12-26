@@ -12,6 +12,7 @@ minimum of sum |v|^2 exp(2 q.t) / 2 - xi.t over the 13 broken directions t (conv
 The masses and checks are those of s551d_levers.Fast / judge.
 """
 
+import itertools
 import json
 import sys
 import time
@@ -34,7 +35,10 @@ def quoted(path):
 
 
 class Moduli:
-    def __init__(self, z, names):
+    """free60: (60,0) is a free vev and the (20,0) equation fixes (112,0) instead (the same zero set in other coordinates)."""
+
+    def __init__(self, z, names, free60=False, branch=1):
+        self.free60, self.branch = free60, branch
         self.z, self.names = z, names
         self.on = np.flatnonzero(z.v0 != 0)
         on = set(self.on.tolist())
@@ -48,7 +52,10 @@ class Moduli:
         self.eq = eq
         assert sorted(eq) == sorted(pos[a] for a, _ in CHAIN)
         self.chain = []
-        for a, b in CHAIN:
+        order = CHAIN
+        if free60:
+            order = CHAIN[:6] + (CHAIN[7], CHAIN[8], ("(20, 0)", "(112, 0)"), CHAIN[6], CHAIN[10])
+        for a, b in order:
             k = pos[b]
             lin = [(co, [i for i in m if i != k]) for co, m in eq[pos[a]] if k in m]
             assert all(m.count(k) <= 1 for _, m in eq[pos[a]])
@@ -70,31 +77,60 @@ class Moduli:
         w = max([len(m) for _, m in ts] + [1])
         return np.array([co for co, _ in ts]), np.array([m + [N] * (w - len(m)) for _, m in ts], int).reshape(len(ts), w)
 
-    def solve_f(self, lnfree, x9=None):
+    def sweep(self, v, x9):
+        """All vevs of the chain from a trial value of (9,0); returns the value the last equation gives for it."""
+        v[self.dep[-1]] = x9
+        for k, (cl, ml), (cr, mr) in self.chain[:-1]:
+            v[k] = -(cr * v[mr].prod(1)).sum() / (cl * v[ml].prod(1)).sum()
+        _, (cl, ml), (cr, mr) = self.chain[-1]
+        return -(cr * v[mr].prod(1)).sum() / (cl * v[ml].prod(1)).sum()
+
+    def solve_f(self, lnfree):
         v = np.zeros(N + 1, complex)
         v[N] = 1
         v[self.free] = np.exp(lnfree)
-        k9 = self.dep[-1]
-        v[k9] = 0 if x9 is None else x9
-        for it in range(60):
-            for k, (cl, ml), (cr, mr) in self.chain[:-1]:
-                v[k] = -(cr * v[mr].prod(1)).sum() / (cl * v[ml].prod(1)).sum()
-            _, (cl, ml), (cr, mr) = self.chain[-1]
-            new = -(cr * v[mr].prod(1)).sum() / (cl * v[ml].prod(1)).sum()
-            if not np.isfinite(new):
+        if not self.free60:                                               # a contraction
+            x = 0.0
+            for _ in range(60):
+                new = self.sweep(v, x)
+                if not np.isfinite(new):
+                    return None
+                if abs(new - x) <= 1e-15 * abs(new):
+                    return v[:N]
+                x = new
+            return None
+        # (112,0) = C / (9,0) and (9,0) = -(A (112,0) + B): x new(x) is linear in x up to small terms; two roots, one per branch
+        x, y = 1e-6, 2e-6
+        for it in range(40):
+            lx, ly = x * self.sweep(v, x), y * self.sweep(v, y)
+            r = (ly - lx) / (y - x)
+            p = lx - r * x
+            if not (np.isfinite(r) and np.isfinite(p)):
                 return None
-            d = abs(new - v[k9])
-            v[k9] = new
-            if it and d <= 1e-15 * abs(new):
+            sq = np.sqrt(r * r / 4 + p + 0j)
+            if it == 0:
+                root = r / 2 + self.branch * (sq if (np.conj(r) * sq).real >= 0 else -sq)
+            else:
+                root = min((r / 2 + sq, r / 2 - sq), key=lambda t: abs(t - x))
+            if root == 0:
+                return None
+            if abs(root - x) <= 1e-15 * abs(root):
+                self.sweep(v, x)
                 return v[:N]
+            y, x = (x if it else root * (1 + 1e-4)), root
+            if abs(y - x) < 1e-7 * abs(x):
+                y = x * (1 + 1e-6)
         return None
 
-    def solve_d(self, v):
+    def solve_d(self, v, t0=None):
         on = self.on
         m0, q = np.abs(v[on]) ** 2, self.qt[on]
-        t = np.zeros(self.rank)
+        t = np.zeros(self.rank) if t0 is None else t0.copy()
         phi = lambda t_: 0.5 * (m0 * np.exp(np.minimum(2 * q @ t_, 300))).sum() - self.xt @ t_  # noqa: E731
         f = phi(t)
+        if t0 is not None and not f <= phi(np.zeros(self.rank)):
+            t = np.zeros(self.rank)
+            f = phi(t)
         for _ in range(200):
             m = m0 * np.exp(np.minimum(2 * q @ t, 300))
             g = q.T @ m - self.xt
@@ -118,12 +154,15 @@ class Moduli:
                 return None
         w = v.copy()
         w[on] *= np.exp(q @ t)
+        self.last = t
         return w
 
-    def point(self, lnfree):
+    last = None
+
+    def point(self, lnfree, warm=False):
         with np.errstate(all="ignore"):
             v = self.solve_f(lnfree)
-            return None if v is None or not np.isfinite(v).all() else self.solve_d(v)
+            return None if v is None or not np.isfinite(v).all() else self.solve_d(v, self.last if warm else None)
 
 
 class Neutral:
@@ -265,6 +304,76 @@ def cma(f, x0, sigma, evals, rng, stop=0.0, patience=60):
     return best, fb, used
 
 
+def proton_worst(z, amb_l, amb_d, ms=1e10):
+    """s551d_checks.proton with two changes: where two light families have no mass at this order (amb_l: e and mu; amb_d: d and s) their mixing is not determined, and every channel is
+    given the largest value any mixing allows (the length of the amplitude in that plane); and the two relative phases of the quark mass states, which the CKM matrix put in by hand
+    leaves free (s551d_checks.proton keeps whatever phases the singular value routine returns), take their worst value: a grid for dimension 5, sums of moduli for dimension 6."""
+    qu, ur, dr, le, er = z["qu"], z["ur"], z["dr"], z["le"], z["er"]
+
+    def worst(x, on):                                                      # last axis: light, middle, heavy family
+        if not on:
+            return x
+        y = x.copy()
+        y[..., 0] = y[..., 1] = np.sqrt(np.abs(x[..., 0]) ** 2 + np.abs(x[..., 1]) ** 2)
+        return y
+
+    gst, wz = ck.GST, ck.W0
+    mass0 = z["S"] * ck.MS
+    gr = np.array([ck.grow("dd", max(m, ms)) for m in mass0])
+    mass = mass0 * gr
+    prop = mass0 * gr**2 / (mass**2 + ms**2)
+    cl = (-(gst**2) * np.einsum("ijs,kls,s->ijkl", z["A"], z["B"], prop) / 2 + gst**2 * z["F"] / 2 / ck.MS) * ck.grow("QQQL", ms)
+    t0 = np.einsum("ijkl,rs,tu->irjsktlu", cl, ck.EPS, ck.EPS)
+    t = 0
+    for perm, sign in PERMS:
+        t = t + sign * t0.transpose(*[2 * a + b for a in perm for b in (0, 1)], 6, 7)
+    t = t / 6
+    k = 3 * (np.einsum("irjskalb,atbu->irjsktlu", t, ck.TT) + np.einsum("iajbktlu,arbs->irjsktlu", t, ck.TT))
+    k = k / ck.inv_alpha(ms)[1] / 2 / np.pi * (0.5 / ms) * ck.four_fermi(ms, True)
+    # the three quark slots on the mass states: isospin 1 columns carry two relative phases that the CKM matrix put in by hand does not fix
+    g3 = np.einsum("irjsktlu,ix->xrjsktlu", k, qu)
+    g3 = np.einsum("xrjsktlu,jy->xrysktlu", g3, qu)
+    g3 = np.einsum("xrysktlu,kz->xrysztlu", g3, qu)
+    dd = PHASES[:, :, None] * ck.CKM[None]                                 # (phase choice, family of the up state, down mass state)
+    f0 = g3[0, 0, :, 1, :, 1, :, 0]                                        # u d d nu: (y', z', l)
+    nuk = 2 * (np.einsum("py,pz,yzl->pl", dd[:, :, 0], dd[:, :, 1], f0) * wz["ud s"][0] + np.einsum("py,pz,yzl->pl", dd[:, :, 1], dd[:, :, 0], g3[0, 0, :, 1, :, 1, :, 0]) * wz["us d"][0]
+               + np.einsum("px,py,xyl->pl", dd[:, :, 0], dd[:, :, 1], g3[:, 1, :, 1, 0, 0, :, 0]) * wz["ds u"][0])
+    lim = {n: ck.HBAR / (ck.LIMIT[n][0] * ck.YEAR) for n in ck.LIMIT}
+    ch = np.einsum("pyx,yl->pxl", dd, g3[0, 0, :, 1, 0, 0, :, 1]) @ le     # u d u e: (phase, down state, lepton)
+    ch = np.sort(np.abs(ch), 0)[-1:]                                       # the largest over the phases
+    c1, c2 = worst(ch[0, 0], amb_l), worst(ch[0, 1], amb_l)
+    a5 = {"nu K+": nuk[np.argmax((np.abs(nuk) ** 2).sum(1))], "e+ pi0": 2 * c1[0] * wz["ud u"][0], "mu+ pi0": 2 * c1[1] * wz["ud u"][0], "mu+ K0": 2 * c2[1] * wz["us u"][0]}
+    p5 = max(ck.rate(a5[n], n) / lim[n] for n in ck.LIMIT)
+    a6 = {n: 0.0 for n in ck.LIMIT}
+    for h, m in enumerate(mass):
+        mu = max(m, ms)
+        p = gst**2 * gr[h] / (m**2 + ms**2) * ck.four_fermi(mu, False)
+        a = np.abs(np.einsum("ij,ix,jy->xy", z["A"][:, :, h], qu, qu)) @ np.abs(ck.CKM)
+        e = worst(np.einsum("ue,ux,ey->xy", z["Ap"][:, :, h], ur, er).conj(), amb_l)
+        c = p * ck.grow("QQue", mu)
+        one = {n: np.zeros((2, 3), complex) for n in ck.LIMIT}
+        one["e+ pi0"][1, 0] += c * a[0, 0] * e[0, 0] * wz["ud u"][1]
+        one["mu+ pi0"][1, 1] += c * a[0, 0] * e[0, 1] * wz["ud u"][1]
+        one["mu+ K0"][1, 1] += c * a[0, 1] * e[0, 1] * wz["us u"][1]
+        b = np.einsum("ql,qx->xl", z["B"][:, :, h], qu)
+        b = np.stack([np.abs(b), np.abs(ck.CKM).T @ np.abs(b)])
+        r = worst(np.einsum("ud,ux,dy->xy", z["Bp"][:, :, h], ur, dr).conj(), amb_d)
+        c = p * ck.grow("QLud", mu)
+        one["nu K+"][0] += np.abs(c) * (np.abs(r[0, 0]) * b[1, 1] * abs(wz["ud s"][1]) + np.abs(r[0, 1]) * b[1, 0] * abs(wz["us d"][1]))
+        tt = worst((z["B"][:, :, h].T @ qu[:, 0]) @ le, amb_l)
+        one["e+ pi0"][0, 0] += c * r[0, 0] * tt[0] * wz["ud u"][1]
+        one["mu+ pi0"][0, 1] += c * r[0, 0] * tt[1] * wz["ud u"][1]
+        one["mu+ K0"][0, 1] += c * r[0, 1] * tt[1] * wz["us u"][1]
+        for n in ck.LIMIT:
+            a6[n] = a6[n] + np.abs(one[n])
+    p6 = max(ck.rate(a6[n], n) / lim[n] for n in ck.LIMIT)
+    return float(np.log10(max(p5, 1e-300))), float(np.log10(max(p6, 1e-300))), []
+
+
+PHASES = np.exp(1j * np.array([(0, a, b) for a in np.arange(8) * np.pi / 4 for b in np.arange(8) * np.pi / 4]))
+PERMS = [(p, round(np.linalg.det(np.eye(3)[list(p)]))) for p in itertools.permutations(range(3))]
+
+
 class World:
     """Point -> every number and every check, with one m_S (grid to 10^13.8 GeV) for forces, dimension 5 and mu."""
 
@@ -274,7 +383,9 @@ class World:
         u.DROP.update(r[0] for r in json.loads((root / "s551d_levers_zero_rule.json").read_text())["rows"] if r[5] == "zero")
         ck.FMS = 10 ** np.arange(3.4, top + 0.01, 0.4)
         self.fa = ck.base_grid(2) - u.thr_shift(thr)
-        self.fast, self.neu, self.mod = lv.Fast(cert, out), Neutral(cert, out, self.names, self.w, self.z), Moduli(self.z, self.names)
+        self.e, self.lms = ck.end_of(ck.XS)[:, None], np.log(ck.FMS)[None, :, None]
+        self.b6 = {t: ck.TYPES[t][1] * np.array([ck.TYPES[t][0][2], ck.TYPES[t][0][1], ck.TYPES[t][0][0]]) for t in u.T6}
+        self.fast, self.neu, self.mod = lv.Fast(cert, out), Neutral(cert, out, self.names, self.w, self.z), Moduli(self.z, self.names, True)
         self.cc = {}
 
     def draw(self, law, dr):
@@ -282,18 +393,45 @@ class World:
             self.cc[law, dr] = self.fast.coefs(law, dr), self.neu.coefs(law, dr, self.fast.nrows)
         return self.cc[law, dr]
 
+    worst = True
+    AMB = 1e-9                                                             # below this share of the third family the double-precision mixing of two light families is rounding
+
     def numbers(self, v, law, dr):
         a, b = self.draw(law, dr)
-        o = self.fast.eval(v, a)
+        old = ck.proton
+        if self.worst:
+            ck.proton = lambda zz: proton_worst(zz, zz["ye"][1] < self.AMB * zz["ye"][2], zz["yd"][1] < self.AMB * zz["yd"][2])
+        try:
+            o = self.fast.eval(v, a)
+        finally:
+            ck.proton = old
         o["Dirac eV"], o["seesaw eV"] = self.neu.eval(v, b, *o["light L, H_u"])
         return o
 
+    def total(self, f0, pairs):
+        """s551d_checks.total, all pairs at once (the running of the pair masses is linear in ln m)."""
+        lnm = np.concatenate([np.log(np.maximum(np.asarray(m, float), 1.0)) for m in pairs.values()])
+        b = np.concatenate([np.repeat(self.b6[t][None], len(m), 0) for t, m in pairs.items()])
+        fer = np.maximum(self.e - lnm, 0) @ b
+        sca = np.maximum(self.e[:, None] - np.maximum(lnm[None, None], self.lms), 0) @ b
+        return f0 - (2 / 3 * fer[:, None] + sca / 3) / 2 / np.pi
+
     def judge(self, o, skip=()):
-        cost, items, info = lv.judge(o, self.fa, False)
+        slow, ck.total = ck.total, self.total
+        try:
+            cost, items, info = lv.judge(o, self.fa, False)
+        finally:
+            ck.total = slow
         vi = info["violations"]
         nu = max(o["Dirac eV"], o["seesaw eV"][-1])
         vi["13 neutrinos"] = max(0.0, float(np.log10(nu / 0.5))) + max(0.0, float(np.log10(0.03 / max(nu, 1e-300))))
         vi["3 mu too small"] = max(0.0, 3.0 - info["log10 mu"])            # the charged higgsino: the floor of a colourless pair
+        lg = lambda a, b: float(np.log10(max(a, 1e-300) / max(b, 1e-300)))  # noqa: E731
+        up, dn, lep = o["yu"], o["yd"], o["ye"]
+        mar = [lg(1e-7 * up[2], up[0]), lg(up[0], 1e-3 * up[2]), lg(up[1], 0.03 * up[2]), lg(1e-3 * up[2], dn[2]), lg(dn[2], 0.6 * up[2]), lg(0.1 * dn[2], lep[2]), lg(lep[2], 10 * dn[2]), o["need"] - 12.0, info["log10 mu"] - info["log10 m_S used"]]
+        mar += [lg(nu, 0.4), lg(0.0375, nu), o["p6"]]
+        vi["margin"] = sum(min(max(0.0, x + 0.1), 0.1) for x in mar)        # end points a tenth of a decade inside the windows
+        cost += vi["margin"]
         items["13"] = bool(0.03 <= nu <= 0.5)
         items["3"] = bool(items["3"] and info["log10 mu"] >= 3)
         info["Dirac eV"], info["seesaw eV"] = o["Dirac eV"], [float(x) for x in o["seesaw eV"]]
@@ -307,7 +445,7 @@ class World:
         return self.mod.basis @ (x[:k] + 1j * x[k:])
 
     def cost(self, x, law, dr, skip=()):
-        v = self.mod.point(self.split(x))
+        v = self.mod.point(self.split(x), True)
         if v is None:
             return 1e3
         big = float(np.abs(v).max())
@@ -327,33 +465,105 @@ def bits(it):
     return "".join(str(int(it[k])) for k in KEYS)
 
 
-def search(cert, out, thr, quote, dest, seconds="1800", laws="A0,B0,A1,B1,A2,B2,A3,B3", skip=""):
+def search(cert, out, thr, quote, dest, seconds="1800", laws="A0,B0,A1,B1,A2,B2,A3,B3", skip="", old="", evals="15000"):
     w = World(cert, out, thr)
     skip = tuple(x for x in skip.split(";") if x)
     m = w.mod
-    coord = lambda v: np.r_[(m.basis.T @ np.log(np.abs(v[m.free]))), (m.basis.T @ np.angle(v[m.free]))]  # noqa: E731
+
+    def coord(v):
+        """Coordinates of a known point, and the branch it lies on."""
+        x = np.r_[(m.basis.T @ np.log(np.abs(v[m.free]))), (m.basis.T @ np.angle(v[m.free]))]
+        d = []
+        for b in (1, -1):
+            m.branch = b
+            q = m.point(w.split(x))
+            d.append(np.inf if q is None else np.linalg.norm(np.abs(q) - np.abs(np.where(w.z.v0 != 0, v, 0))))
+        return x, 1 if d[0] <= d[1] else -1
+
     starts = {"stored point": w.z.v0} | {k: v for k, (_, v) in quoted(quote).items()}
     t0, res, rnd = time.time(), [], 0
+    prev = json.loads(Path(old).read_text()) if old else []
     f0 = Path(dest)
     pairs = [(x[0], int(x[1:])) for x in laws.split(",")]
     while time.time() - t0 < float(seconds):
         for law, dr in pairs:
             rng = np.random.default_rng(79300 + 1000 * rnd + 10 * dr + (law == "B"))
             tags = ["end point 26", "end point 28", "end point 23", "A2", "stored point"]
-            mine = sorted([r for r in res if (r["law"], r["draw"]) != (law, dr)], key=lambda r: r["cost"])[:3]
-            tag = tags[rnd % 5] if rnd % 2 == 0 or not mine else "best of the other draws"
-            x0 = coord(starts[tag]) if tag in starts else np.array(mine[rng.integers(len(mine))]["x"])
+            own = sorted([r for r in res + prev if (r["law"], r["draw"]) == (law, dr)], key=lambda r: r["cost"])[:1]
+            mine = own if own and rnd % 3 == 0 else sorted(res + prev, key=lambda r: r["cost"])[:4]
+            tag = tags[(rnd // 3) % 5] if (rnd % 3 == 2) or not mine else "a stored end point"
+            if tag in starts:
+                x0, m.branch = coord(starts[tag])
+            else:
+                r = mine[rng.integers(len(mine))]
+                x0, m.branch = coord(np.array([complex(a, b) for a, b in r["v"]]))
             x0 = x0 + rng.normal(size=len(x0)) * (0.5 if rnd else 0.05)
-            x, f, n = cma(lambda x, law=law, dr=dr: w.cost(x, law, dr, skip), x0, 0.6, 9000, rng)
+            x, f, n = cma(lambda x, law=law, dr=dr: w.cost(x, law, dr, skip), x0, 0.6 if tag in starts else 0.3, int(evals), rng)
             v = m.point(w.split(x))
             _, it, info = w.judge(w.numbers(v, law, dr))
-            res.append({"law": law, "draw": dr, "start": tag, "cost": f, "evaluations": n, "items": it, "numbers": info, "x": x.tolist(), "vevs": {w.names[i]: float(abs(v[i])) for i in m.on}, "residual": float(np.linalg.norm(w.z.res(v)))})
+            res.append({"law": law, "draw": dr, "start": tag, "cost": f, "evaluations": n, "items": it, "numbers": info, "v": [[c_.real, c_.imag] for c_ in v], "vevs": {w.names[i]: float(abs(v[i])) for i in m.on}, "residual": float(np.linalg.norm(w.z.res(v)))})
             say(round(time.time() - t0), law, dr, tag, "cost", round(f, 3), n, bits(it), sum(it.values()), "miss", round(info["miss at the m_S used"], 2), "mS", round(info["log10 m_S used"], 1), "need", round(info["need"], 1), "mu", round(info["log10 mu"], 1), "p6", round(info["p6"], 1),
                 "nu", f"{info['Dirac eV']:.1e} {info['seesaw eV'][-1]:.1e}", "viol", {k[:9]: round(x_, 2) for k, x_ in info["violations"].items() if x_ > 0})
             f0.write_text(json.dumps(res, default=float) + "\n")
             if time.time() - t0 > float(seconds):
                 break
         rnd += 1
+
+
+def refine(z, v, digits=60):
+    """Newton in multiprecision on (F, D) with the Jacobian in double precision, until every equation is below 1e-25 of the sum of the moduli of its terms. Returns the point, V, the worst relative residual."""
+    import mpmath as mp
+
+    x, _ = z.certify(v, rounds=60)
+    mp.mp.dps = digits
+    on = set(np.flatnonzero(z.v0 != 0).tolist())
+    x = [t if i in on else mp.mpc(0) for i, t in enumerate(x)]
+    _, dt, rt, pot = z.potential(x)
+    f, sz = [mp.mpc(0)] * N, [mp.mpf(0)] * N
+    for m, zc in z.w_mp.items():
+        for i in set(m):
+            t = zc * m.count(i)
+            r = list(m)
+            r.remove(i)
+            for k in r:
+                t *= x[k]
+            f[i] += t
+            sz[i] += abs(t)
+    rel = max(abs(a) / b for a, b in zip(f, sz, strict=True) if b > 0)
+    return x, float(pot), float(rel), float(max(abs(t) for t in dt)), float(max([abs(t) for t in rt] or [0]))
+
+
+def certify(cert, out, thr, src, dest, which="", draws="4"):
+    """40-digit check of stored end points: zero of W as stored (60 digits), all masses, neutral states and checks by s551d_checks.count, at its own draw."""
+    import mpmath as mp
+
+    w = World(cert, out, thr)
+    cnt = u.Count(cert, out)
+    rows = json.loads(Path(src).read_text())
+    idx = [int(k) for k in which.split(",")] if which else range(len(rows))
+    res = []
+    for k in idx:
+        r = rows[k]
+        v = np.array([complex(a, b) for a, b in r["v"]])
+        x, pot, rel, dmax, rmax = refine(w.z, v)
+        xd = np.array([complex(t) for t in x])
+        law, dr = r["law"], r["draw"]
+        o = cnt.run(x, 1, dr, law, True)
+        c = o["consistent"]
+        fd = w.numbers(xd, law, dr)
+        of = {t: np.array(o[t]) * s.MS for t in u.T6} | {"octet": fd["octet"], "W3": fd["W3"], "need": o["need"], "mu": o["mu GeV"], "p6": c["p6"], "yu": np.array(o["yu"]), "yd": np.array(o["yd"]), "ye": np.array(o["ye"]), "top weight": o["top weight"],
+                                                         "Dirac eV": c["Dirac eV"], "seesaw eV": [0.0, 0.0, 0.0, *c["nu eV"]][-3:]}
+        cost, it, info = w.judge(of)
+        _, itd, infod = w.judge(fd)
+        mp.mp.dps = 60
+        row = {"law": law, "draw": dr, "V (W as stored, 60 digits)": pot, "worst equation over the sum of its moduli": rel, "largest |D|, |hidden root D|": [dmax, rmax], "moved": float(np.linalg.norm(xd - v)), "largest vev": float(np.abs(xd).max()), "fields on": int((np.abs(xd) > 0).sum()),
+               "items in 40 digits": it, "passed of 3 to 13": int(sum(it.values())), "items in double precision": itd, "numbers": info, "numbers in double precision": infod, "N without mass": c["N without mass"], "least singular values of the N masses (GeV)": c["least singular values of the N masses (GeV)"],
+               "Dirac eV, all": c["Dirac eV, all"], "yu": o["yu"], "yd": o["yd"], "ye": o["ye"], "top weight": o["top weight"], "pairs log10 GeV": {t: np.round(np.log10(np.maximum(of[t], 1e-300)), 3).tolist() for t in u.T6}, "mu GeV": o["mu GeV"],
+               "vevs": {w.names[i]: float(abs(xd[i])) for i in w.mod.on}, "v (re, im)": [[mp.nstr(mp.re(t), 58), mp.nstr(mp.im(t), 58)] for t in x]}
+        res.append(row)
+        say(k, law, dr, "V", f"{pot:.1e}", "rel", f"{rel:.1e}", "D", f"{dmax:.0e}", "40 digits", bits(it), "double", bits(itd), "miss", round(info["miss at the m_S used"], 3), "mS", round(info["log10 m_S used"], 1), "need", round(info["need"], 2), "mu", round(info["log10 mu"], 2), "p6", round(info["p6"], 2),
+            "Dirac", c["Dirac eV, all"], "seesaw", c["nu eV"], "N0", c["N without mass"], [f"{t:.1e}" for t in c["least singular values of the N masses (GeV)"]])
+        Path(dest).write_text(json.dumps(res, default=float) + "\n")
 
 
 def relations(cert, quote, dest):
@@ -425,4 +635,4 @@ def flat(cert, quote, dest):
 
 
 if __name__ == "__main__":
-    {"flat": flat, "relations": relations, "search": search}[sys.argv[1]](*sys.argv[2:])
+    {"flat": flat, "relations": relations, "search": search, "certify": certify}[sys.argv[1]](*sys.argv[2:])

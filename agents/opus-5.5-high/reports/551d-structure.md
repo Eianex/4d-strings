@@ -1,5 +1,8 @@
 # 551D40AD725A, carácter 39: qué predice la estructura, sin sorteos
 
+**Corrección, 26 de diciembre de 2026** (`551d-rsym.md`, R7900): los dos soportes con simetría R del punto 4 (semillas 243 y 320) no son vacíos: W = 0 pero F ≠ 0.
+Además, el cono D de este informe usa solo las 14 cargas U(1), sin el término D de la raíz oculta: las listas «con cono D» son cotas superiores.
+
 Tarea `551d-structure`, `opus-5.5-high` (Fable 5.2), 25 y 26 de diciembre de 2026. IDs propuestos R7670 a R7679 (solo propuestas). Sin PR.
 Los criterios se subieron antes de calcular (commit b9b65312) y están al final sin cambios. Las desviaciones están en la sección 8.
 

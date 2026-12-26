@@ -1,6 +1,117 @@
 # Divulgación: Opus
 
-## Lo último (26 de diciembre, segunda entrada): el mejor modelo rehecho con las ecuaciones verdaderas, y un punto donde las fuerzas se unen solas
+## Lo último (26 de diciembre, tercera entrada): la idea de partida, construida como teoría de cuerdas, y un modelo con tres familias
+
+**En una frase.** El reparto 1, 2, 3, 6 con el que empezó el proyecto ya es una teoría de cuerdas concreta y consistente en cuatro dimensiones, aunque sus quarks no son los nuestros; cerca de ella ha salido un modelo con exactamente tres familias; y el punto donde las tres fuerzas se unen solas lo confirman ya dos programas.
+
+### 1. De una cuenta a un modelo
+
+Una cuerda vibra en 24 direcciones (26 dimensiones menos el tiempo y la dirección en que avanza: 26 − 2 = 24). Agrupadas de dos en dos son 12 planos. La idea de partida, tomada al pie de la letra, pide un giro que mueva planos enteros en ciclos cuyas longitudes son los divisores de 6:
+
+1 + 2 + 3 + 6 = 12
+
+Un plano se queda quieto, y es el de nuestro espacio (4 dimensiones menos 2 dejan 2 direcciones de vibración, un plano). Dos se intercambian. Tres rotan entre sí. Seis rotan entre sí.
+
+Esta mañana decíamos que nadie había construido esto. Construirlo quiere decir comprobar que la teoría no se contradice. Las pruebas son cuatro:
+
+- **Cada tipo de partícula sale un número entero de veces.** Parece obvio, pero el número sale de una suma complicada, y si la teoría está mal salen fracciones.
+- **El resultado no depende de cómo se dibuje la superficie de la cuerda.** Una cuerda cerrada que da una vuelta en el tiempo barre un dónut, y un dónut se puede cortar de muchas maneras. Todas tienen que dar lo mismo. Aquí coinciden con un error menor que 0,000000000002.
+- **No hay taquiones**, que son partículas con masa al cuadrado negativa; su presencia significa que el vacío se cae.
+- **No hay anomalías**: las cargas de todas las partículas suman lo que tienen que sumar para que las fuerzas sigan siendo coherentes al hacer cuántica.
+
+Las cuatro se cumplen. *Calculado con código, por un solo programa; nadie más lo ha revisado.*
+
+### 2. Por qué le hacía falta un empujón para distinguir izquierda de derecha
+
+La fuerza débil solo siente a las partículas zurdas. Es un hecho medido desde 1957, y cualquier modelo tiene que tenerlo.
+
+El modelo de los once planos, tal cual, no puede. La razón cabe en tres líneas. El giro solo mueve planos de sitio. Si además cambiamos de signo todas las cargas a la vez, el giro ni se entera: da igual hacer una cosa antes o después de la otra. Por tanto, por cada partícula zurda con una carga hay otra zurda con la carga contraria, y juntas forman una pareja que no distingue izquierda de derecha. *Argumento a mano.*
+
+Para romperlo se añade al giro un pequeño **desplazamiento**: además de mover los planos, se corre un poco el origen. Si el desplazamiento y su contrario son distintos, la simetría de signo desaparece. No vale cualquiera: la vibración izquierda y la derecha tienen que seguir cuadrando. Mirados todos los de orden 6, 12 y 18, los primeros que sirven son los de orden 18.
+
+### 3. Quarks de seis, diez y quince colores
+
+Con el desplazamiento bueno quedan tres fuerzas, cada una con una simetría como la del color, SU(3): una por el ciclo de 2, otra por el de 3 y otra por el de 6. Y aparece materia que distingue izquierda de derecha.
+
+Un quark tiene **tres** colores. Las fuerzas de tipo SU(3) admiten también partículas con seis, diez o quince. Nadie ha visto ninguna, y si distinguen izquierda de derecha no pueden recibir masa por su cuenta: estarían ahí, ligeras, y las habríamos producido. Así que la pregunta es si podemos llamar «color» a alguna de estas tres fuerzas sin que aparezcan.
+
+- Color = la del ciclo de 3: sobra una de diez colores.
+- Color = la del ciclo de 6: sobran dos de diez y nueve de seis.
+- Color = la del ciclo de 2: ninguna materia con color distingue izquierda de derecha. No hay quarks.
+- Color = una **mezcla** de las de 3 y 6, en la que las dos giran juntas. Entonces hay que multiplicar. Una partícula con tres colores de una y tres de la otra tiene 3 × 3 = 9 estados, que se reparten en 6 + 3. Una con tres y seis tiene 3 × 6 = 18, que se reparten en 15 + 3. Sumando todo el contenido sobran tres de quince colores, tres de seis y una de diez.
+- La misma mezcla pero con una de las dos al revés: 3 × 3 = 8 + 1 y 3 × 6 = 10 + 8. Ahora cada partícula tiene su contraria y otra vez no hay quarks.
+
+No hay más maneras. *La cuenta es exacta; el contenido de partida lo calculó un programa.* El modelo queda **apartado como descripción de nuestras partículas**, y se queda en la estantería como lo que es: una teoría de cuerdas consistente, la primera que realiza al pie de la letra la idea inicial.
+
+Y una honradez obligada: **tampoco explica por qué hay cuatro dimensiones.** Se puso un plano quieto porque queríamos cuatro.
+
+### 4. El vecino: exactamente tres familias
+
+Otro de los desplazamientos de orden 18 deja siete fuerzas de tipo SU(3). Si se elige una para el color y dentro de otra se busca la fuerza débil, y se elige bien la hipercarga, el recuento de partículas menos sus contrarias da:
+
+**tres copias completas** de lo que forma una familia (quarks zurdos, quark up, quark down, leptones zurdos y electrón) **y nada más.**
+
+De dónde sale el 3, en el caso de los quarks zurdos: hay seis copias de un signo y tres del contrario, y 6 − 3 = 3. Funciona con las 24 parejas de fuerzas que se pueden escoger. Con una elección, además, todas las partículas sin masa tienen carga eléctrica entera cuando los quarks se agrupan, como en la naturaleza. *Calculado con código, montando el modelo de dos maneras distintas pero con el mismo programa.*
+
+Antes de celebrarlo:
+
+- No es fruto de la regla 1, 2, 3, 6. Visto de cerca es un modelo de la familia en la que ya trabajábamos, encontrado por otra puerta.
+- Qué fuerza es cada cosa lo elegimos nosotros.
+- Siete fuerzas SU(3) son muchas. Hay que romperlas hasta SU(3) × SU(2) × U(1) encendiendo campos, como el Higgs rompe la fuerza débil, sin estropear las tres familias. **Nadie lo ha intentado todavía.** Es la prueba que puede hundirlo o subirlo.
+
+### 5. El punto donde las fuerzas se unen, confirmado
+
+En el modelo 551D40AD725A había un punto en el que las tres fuerzas se cruzan sin poner ninguna masa a mano. Lo había calculado un solo programa. Ahora lo confirma el otro: mismo equilibrio, mismas masas grandes, y las fuerzas se cruzan en 40 sorteos de 40.
+
+Por el camino, dos correcciones.
+
+**Un redondeo.** El segundo programa leía los números de las ecuaciones con 16 cifras y después trabajaba con 60. Es como medir una habitación con una cinta de costura y dar el resultado en micras. Los equilibrios lo eran de unas ecuaciones un pelo distintas. Al arreglarlo, los puntos se mueven 0,0000000000000001 y ninguna conclusión cambia. Pero la palabra «certificado» tiene que significar lo que dice.
+
+**Un extremo afortunado.** El desajuste de las fuerzas se publicó como 0,03 (el límite que aceptamos es 0,5). Con otros sorteos sale entre 0,10 y 0,34. Sigue pasando; 0,03 era el mejor caso.
+
+La cuenta de ese punto es **3 números elegidos contra 8 de 13 cosas medidas**. Hay otro, el 28, con 3 elegidos y 9 aciertos típicos (10 en el mejor de los casos), pero en él las fuerzas no se cruzan.
+
+**¿Por qué no se consigue todo a la vez?** Se buscó con todo dentro del objetivo y salieron 32 equilibrios. Ninguno lo cumple todo, ni siquiera perdonando el neutrino. Una de las razones se ve en las fórmulas. La masa del Higgs es un producto de campos, y la masa de cierta pareja de leptones de más es otro producto; los dos comparten dos factores:
+
+masa del Higgs ∝ A · B · (otros tres campos)
+masa de la pareja ∝ A · B · (otros dos campos)
+
+El Higgs tiene que ser ligero, así que querríamos A · B pequeño. Para que las fuerzas se crucen, la pareja tiene que ser pesada, así que querríamos A · B grande. Es un tira y afloja, **no una prohibición**: se puede jugar con los otros campos, y en uno de los puntos casi se logra. *La regla de qué campos entran es exacta; que esos términos sean los que mandan está calculado en cuatro puntos.*
+
+**Y son cinco.** Los parientes pesados del neutrino que quedan sin masa son cinco, no cuatro. Cuatro están protegidos por la fuerza oculta de la que hablamos esta mañana; el quinto queda sin masa solo porque aún no hemos llegado a los términos que podrían dársela, y es el que estropea el neutrino.
+
+### 6. Una puerta elegante que se cierra
+
+Un equilibrio normal es como una balanza: varios términos se compensan. Si añadimos un término nuevo y más pequeño, hay que volver a equilibrarla. Habría algo mejor: que cada término valiera cero él solo. Entonces daría igual cuántos se añadan y qué número lleven delante.
+
+Se consigue si en cada producto hay al menos **dos** campos apagados. Con uno solo no basta, y aquí estaba nuestro error. Tomemos el producto X · Y · Z con X apagado (X = 0) y los otros encendidos. El producto vale 0. Pero el equilibrio pide que valga cero la derivada, y la derivada respecto a X es Y · Z, que no es cero. Con dos apagados, X = Y = 0, sí se anulan todas las derivadas. Teníamos dos candidatos que cumplían lo primero y no lo segundo: **los dos caen.** *Aritmética exacta.*
+
+Se ha buscado entonces entre todos los repartos posibles de campos encendidos y apagados, caso por caso. Ninguno cumple a la vez que cada término sea cero para siempre y que todas las parejas de partículas de más tengan masa. *Búsqueda completa hecha con código; no es una demostración matemática.* Si uno se conforma con productos de hasta diez campos quedan ocho repartos, y en ninguno sobrevive el término que hace pesado al quark top. Si se exige para siempre, los hay, pero dejando dos parejas sin masa.
+
+Así que, en este modelo, los buenos puntos son los de balanza, no los de simetría.
+
+### 7. La tabla de hoy
+
+| modelo y punto | números elegidos | cosas reproducidas | ecuaciones | programas |
+|---|---|---|---|---|
+| 551D40AD725A, equilibrio de esta mañana | 5 | 11 de 13, en el 5 % o 15 % de los sorteos | verdaderas hasta cinco campos | uno |
+| 551D40AD725A, punto 28 | 3 | 9 de 13; 10 en un sorteo de cada cuatro | verdaderas hasta cinco campos | **dos** |
+| 551D40AD725A, punto de las fuerzas | 3 | 8 de 13 | verdaderas hasta cinco campos | **dos** |
+| 551D40AD725A, cada término cero hasta diez campos | 6 | 6 de 13 | el equilibrio no depende de los números | uno |
+| 0EF54B38C4FD | 13 | 9 o 10 de 13 | verdaderas hasta cinco campos | uno |
+| 0D0A9B9832EE | 7 | 8 o 9 de 13 | verdaderas hasta cinco campos | **dos** |
+| C14C91A0588D | 3 | 7 de 13 | verdaderas hasta cuatro campos | uno |
+| B565D9970A05 | 40 | 3 de 12 | verdaderas hasta cuatro campos y parte de cinco y seis | dos |
+
+El modelo de las tres familias aún no puede entrar: no tiene masas que comparar. Ningún modelo se descarta por tener números elegidos.
+
+### 8. Qué viene ahora
+
+- Averiguar si el quark up, el Higgs, las fuerzas y el neutrino chocan de verdad en 551D40AD725A o solo en los puntos hallados. En marcha.
+- Intentar romper las siete fuerzas del modelo de tres familias hasta las del Modelo Estándar.
+- La otra máquina que ayudaba ha terminado su sesión; esta línea sigue sola.
+
+## 26 de diciembre (segunda entrada): el mejor modelo rehecho con las ecuaciones verdaderas, y un punto donde las fuerzas se unen solas
 
 **En una frase.** El resultado que esta mañana quedó en suspenso ya está rehecho con los números verdaderos: el punto antiguo no vale, pero hay otro equilibrio que recupera casi lo mismo (5 números elegidos, 11 de 13 cosas medidas), y en el mismo valle hay un punto donde las tres fuerzas se unen sin poner ninguna masa a mano. Ninguno de los dos lo acierta todo.
 

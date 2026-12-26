@@ -14,7 +14,7 @@ import time
 from collections import Counter
 
 import numpy as np
-from generic_count_lib import Model, hnf, inside, reduce
+from generic_count_lib import Model, hnf, reduce
 from scipy.optimize import linprog
 
 
@@ -335,17 +335,23 @@ def main(path, out, worst=6):
         if len(s) < len(on) and ct.leftover(s)[0]:
             st["leftover U(1) on the flat part"] += 1
             continue
-        kept.append((s, per, lost))
         st["D = 0 and no U(1)"] += 1
+        key = ct.canon(s)
+        if len(s) < len(on) and key in seen and seen[key] == 2:
+            continue
+        seen[key] = 2
+        kept.append((s, per, lost))
+        st["different flat parts"] = len(kept)
         if st["D = 0 and no U(1)"] % 2000 == 0:
             print("  ", dict(st), f"{time.time() - t0:.0f} s", flush=True)
     print("massless pairs beside one Higgs pair, number of characters:", dict(sorted(hist.items())), dict(st), f"{time.time() - t0:.0f} s", flush=True)
+    with open(out + ".kept", "wb") as h:
+        pickle.dump(kept, h)
     res = []
     for s, _, _ in kept:
+        if len(res) % 1000 == 0:
+            print("   counted", len(res), "of", len(kept), "best excess", max((x["excess"] for x in res), default=None), f"{time.time() - t0:.0f} s", flush=True)
         b = ct.m.lattice(ct.neu[s])
-        on = [i for i in range(len(ct.neu)) if inside(b, ct.m.x[ct.neu[i]])]
-        if len(on) > len(s):  # fields of the same class that D = 0 cannot switch on stay as F conditions of nothing: they have no equation; kept off
-            st["set not closed"] += 1
         lost, light = ct.massless(b)
         k = ct.count(s, b)
         res.append({"on": [int(i) for i in s], "massless": lost, **k, "excess": k["D-flat"] - k["F"] + k["relations"], "top": ct.top(b, light), "U1": ct.leftover(s)})

@@ -1,0 +1,334 @@
+{
+ "support": [
+  "(0, 0)",
+  "(0, 2)",
+  "(0, 5)",
+  "(2, 0)",
+  "(3, 0)",
+  "(31, 1)",
+  "(31, 2)",
+  "(33, 1)",
+  "(48, 0)",
+  "(52, 0)",
+  "(54, 0)",
+  "(56, 0)",
+  "(59, 2)",
+  "(61, 1)",
+  "(62, 0)",
+  "(64, 0)",
+  "(65, 0)",
+  "(70, 1)",
+  "(76, 2)",
+  "(80, 0)",
+  "(90, 0)",
+  "(91, 0)",
+  "(101, 0)",
+  "(101, 1)",
+  "(104, 1)",
+  "(111, 0)",
+  "(131, 0)"
+ ],
+ "fields on": 27,
+ "W monomials of the table by degree 3..10: [number, least total degree in off fields]": {
+  "3": [
+   16,
+   2
+  ],
+  "4": [
+   13,
+   2
+  ],
+  "5": [
+   10,
+   2
+  ],
+  "6": [
+   51,
+   2
+  ],
+  "7": [
+   107,
+   2
+  ],
+  "8": [
+   269,
+   2
+  ],
+  "9": [
+   608,
+   2
+  ],
+  "10": [
+   2780,
+   2
+  ]
+ },
+ "least off-degree over the whole table (must be >= 2)": 2,
+ "strong by the lattice": false,
+ "U(1) rank": 14,
+ "unbroken U(1) directions": 0,
+ "complex flat directions of the D-flat set of the support (fields on minus rank)": 13,
+ "hidden root: doublets with both components on": 3,
+ "pair blocks: matching bound by number of vevs 0..8, and generic rank at 8": {
+  "Q": [
+   [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   1
+  ],
+  "d odd": [
+   [
+    0,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   2
+  ],
+  "d even": [
+   [
+    0,
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   5
+  ],
+  "Higgs": [
+   [
+    0,
+    1,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   3
+  ],
+  "L": [
+   [
+    0,
+    0,
+    0,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   2
+  ],
+  "e": [
+   [
+    0,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   2
+  ],
+  "W3": [
+   [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   1
+  ],
+  "octet": [
+   [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   1
+  ]
+ },
+ "terms beyond the table with at most one field off, by F equation (None = the term with every field on)": [
+  {
+   "off field": null,
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(1, 0)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(4, 1)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(4, 2)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(9, 0)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(10, 1)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(20, 0)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(23, 1)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(23, 2)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(23, 4)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(27, 2)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(28, 1)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(35, 1)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(57, 0)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(58, 0)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(60, 0)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(67, 1)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(69, 0)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(72, 0)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(73, 0)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(79, 0)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(87, 1)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(92, 1)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(92, 2)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(94, 0)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(110, 0)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(112, 0)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(113, 0)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(115, 1)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(115, 2)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(116, 0)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(120, 0)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(121, 0)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(121, 1)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(123, 0)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  },
+  {
+   "off field": "(124, 0)",
+   "least term (G, S, H, P; exponents <= 40)": null
+  }
+ ],
+ "least degree of such a term (G, S, H, P)": null,
+ "least degree of such a term among the least ones that the complete rules allow": null
+}

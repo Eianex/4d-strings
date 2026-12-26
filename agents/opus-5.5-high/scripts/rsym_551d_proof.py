@@ -7,7 +7,8 @@ to the right side), s free integers: the integer system of structure_551d.Rules 
   farkas     a rational vector y with y.A >= 0 on the columns of n, m, a, y.A = 0 on the columns of s and y.b < 0: exact fractions, checked here, no solution even with
              real exponents (the vector is found by a linear program, but the check does not use it);
   finite     the exponents are bounded (each bound by an exact rational vector z with z.A >= unit vector on that column, >= 0 on the others: n_i <= z.b), and
-             none of the finitely many vectors solves the integer system: exhaustive, exact.
+             none of the finitely many vectors solves the integer system: exhaustive, exact;
+  periodic   as finite, but some exponents have no bound because the product P of those fields is neutral under every rule: see `periodic`.
 prove X.pkl LEAVES.json INDEX OUT.json       INDEX: position in the file (key leaves, found or a list), or -1 for all; the certificate is stored
 check CERT.json X.pkl                        repeats only the exact checks from the stored vectors
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE COMMAND ...
@@ -21,6 +22,7 @@ from math import floor
 
 import numpy as np
 import rsym_551d as rs
+import sympy as sp
 from scipy.optimize import linprog
 
 
@@ -176,6 +178,75 @@ def exhaust(S, on, b, tops, linear=False, low=None):
     return True, size
 
 
+def periodic(S, on, b, tops):
+    """For equations where some exponents have no bound (tops[i] is None): a monomial P of exactly those fields, each once, that is neutral under every rule. A solution n is n' + t P with
+    min n' = 0 on P; the bounded exponents are those of n, n' obeys the gauge rows, and the label system with auxiliary integers of ANY sign. No such n' -> no solution. (proved, vectors, cap)."""
+    lb, loose = S.lb, [i for i, t in tops.items() if t is None]
+    v = [0] * len(b)
+    for i in loose:
+        v = [p - z for p, z in zip(v, lb.lab[i], strict=True)]
+    if not aux_solves(S, v):
+        return None, None, None
+    G = [[Fraction(int(S.A[r, i])) for i in loose] for r in range(22)]
+    cap = 0
+    for p, q in itertools.permutations(range(len(loose)), 2):            # u with u.G = e_p - e_q: then n_p - n_q = u.(b - bounded part) has an exact upper bound
+        want = [Fraction(int(k == p) - int(k == q)) for k in range(len(loose))]
+        u = None
+        for rows in itertools.combinations(range(22), len(loose) - 1):
+            M = sp.Matrix([[G[r][k] for r in rows] for k in range(len(loose))])
+            if M.rank() < len(rows):
+                continue
+            try:
+                z = M.gauss_jordan_solve(sp.Matrix(want))[0]
+            except ValueError:
+                continue
+            u = [Fraction(0)] * 22
+            for r, t in zip(rows, z, strict=True):
+                u[r] = Fraction(int(t.p), int(t.q))
+            break
+        if u is None:
+            return None, None, None
+        top = sum(x * int(c) for x, c in zip(u, b[:22], strict=True))
+        for i, t in tops.items():
+            if t:
+                top += t * max(Fraction(0), -sum(x * int(S.A[r, i]) for r, x in enumerate(u)))
+        cap = max(cap, floor(top))
+    act = sorted((i for i, t in tops.items() if t), key=lambda i: -tops[i])
+    halves, prod = [[], []], [1, 3 * (cap + 1) ** (len(loose) - 1)]
+    for i in act:
+        h = 0 if prod[0] <= prod[1] else 1
+        halves[h].append(i)
+        prod[h] *= tops[i] + 1
+    if max(prod) > 4_000_000:
+        return None, prod[0] * prod[1], cap
+
+    def table(ids, n, q):
+        for i in ids:
+            e = np.zeros(S.n, np.int16)
+            e[i] = 1
+            n, q = np.vstack([n + t * e for t in range(tops[i] + 1)]), np.vstack([q + t * S.A[:22, i].astype(np.int64) for t in range(tops[i] + 1)])
+        return n, q
+
+    lo = np.array([t for t in itertools.product(range(cap + 1), repeat=len(loose)) if min(t) == 0], np.int16)
+    n0 = np.zeros((len(lo), S.n), np.int16)
+    n0[:, loose] = lo
+    n1, q1 = table(halves[0], np.zeros((1, S.n), np.int16), np.zeros((1, 22), np.int64))
+    n2, q2 = table(halves[1], n0, lo.astype(np.int64) @ S.A[:22][:, loose].T.astype(np.int64))
+    need = np.array([int(t) for t in b[:22]], np.int64) - q2
+    d1, piv = {}, lb.lattice(np.zeros(lb.n, bool))
+    for k, r in enumerate(q1):
+        d1.setdefault(r.tobytes(), []).append(k)
+    for k2, r in enumerate(need):
+        for k1 in d1.get(r.tobytes(), ()):
+            v = list(b)
+            for i in np.flatnonzero(n1[k1] + n2[k2]):
+                t = int(n1[k1, i] + n2[k2, i])
+                v = [p - t * z for p, z in zip(v, lb.lab[i], strict=True)]
+            if rs.inside(piv, v):
+                return False, prod[0] * prod[1], cap
+    return True, prod[0] * prod[1], cap
+
+
 def equations(S, on):
     lb = S.lb
     piv = lb.lattice(on)
@@ -209,14 +280,18 @@ def prove(path, file, index, out):
             for i in np.flatnonzero(on):
                 q = bound(S, on, b, int(i))
                 if q is None:
-                    tops = None
-                    break
+                    tops[int(i)] = None
+                    continue
                 tops[int(i)], zs[lb.keys[i]] = floor(q[0]), [str(q[0]), [str(t) for t in q[1]]]
-            low = []
-            good, size = exhaust(S, on, b, tops, j is not None, low) if tops is not None else (None, None)
-            cert[nm] = {"by": "finite" if good else "NOT PROVED", "vectors tried": size, "solutions of G, S, H, P of degree <= 10 that the table (rules N, I) does not have": len(low), "bounds": zs if good else None}
+            low, cap, by = [], None, "finite"
+            if None in tops.values():
+                by = "periodic"
+                good, size, cap = periodic(S, on, b, tops)
+            else:
+                good, size = exhaust(S, on, b, tops, j is not None, low)
+            cert[nm] = {"by": by if good else "NOT PROVED", "cap of the unbounded exponents": cap, "vectors tried": size, "solutions of G, S, H, P of degree <= 10 that the table (rules N, I) does not have": len(low), "bounds": zs if good else None}
             ok &= bool(good)
-        cnt = {t: sum(v["by"] == t for v in cert.values()) for t in ("lattice", "farkas", "finite", "NOT PROVED")}
+        cnt = {t: sum(v["by"] == t for v in cert.values()) for t in ("lattice", "farkas", "finite", "periodic", "NOT PROVED")}
         res.append({"on": z["on"], "F = 0 at all orders, proved": ok, "equations by kind of proof": cnt, "certificate": cert})
         print(int(on.sum()), "proved" if ok else "NOT PROVED", cnt, [k for k, v in cert.items() if v["by"] == "NOT PROVED"], flush=True)
         json.dump(res, open(out, "w"))
@@ -236,13 +311,16 @@ def check(file, path):
             elif c["by"] == "farkas":
                 assert good_farkas(S, on, b, [Fraction(t) for t in c["y"]])
             else:
-                assert c["by"] == "finite"
+                assert c["by"] in ("finite", "periodic")
                 tops = {}
                 for i in np.flatnonzero(on):
+                    if lb.keys[i] not in c["bounds"]:
+                        tops[int(i)] = None
+                        continue
                     z = [Fraction(t) for t in c["bounds"][lb.keys[i]][1]]
                     assert good_bound(S, on, int(i), z)
                     tops[int(i)] = floor(sum(p * int(q) for p, q in zip(z, b, strict=True)))
-                assert exhaust(S, on, b, tops, j is not None)[0]
+                assert periodic(S, on, b, tops)[0] if c["by"] == "periodic" else exhaust(S, on, b, tops, j is not None)[0]
             n += 1
         print(int(on.sum()), "fields:", n, "equations, every certificate checked in exact arithmetic")
 

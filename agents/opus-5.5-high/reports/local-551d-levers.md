@@ -295,3 +295,50 @@ hand, light states outside the score.
 **Limits known beforehand.** One code for the search; rounded charge matrix in the certificate (certification to
 about 1e-65); mass coefficients drawn; 4 draws per law in the search; thresholds at the orbifold point; (O) may
 fail to certify where the rounded charges matter, and is then reported as not certified.
+
+---
+
+# Addendum: everything in the cost (fifth part)
+
+Proposed IDs R7830 to R7845. Same branch, same label. This section holds the criteria; pushed before computing.
+
+## Criteria of the addendum, fixed before computing
+
+**0a. The neutral count.** In `s551d_checks.count` the eaten directions and the N mass matrix are built from the
+40-digit vevs (not from their double-precision copies) and the complement is taken in 40 digits. Then the count is
+rerun at the stored point and at the point A2, 6 draws per law. "What changes" = number of N without mass, the
+least singular values, the Dirac mass, before and after. Expected from the sector count: four protected states at
+numerical zero, one neutral state massless at this order, no state at 60 to 250 eV.
+**0b. The level-sum zero rule.** The rule of 551d-structure @ f2fd6337, called from their code extracted outside
+the commit, applied to every mass term of total degree 5 to 7 (two legs plus vevs) that is on at the point A2.
+"Survives" = with the terms that the rule calls zero removed, the forces miss at A2 with nothing fitted stays at
+most 0.5 (all 8 draws). If their code cannot be run here in reasonable time (Windows, its own tables), I say so and
+give only what can be read from their published list of zeros.
+**0c.** The m_S that dimension 5 asks at A2, recomputed for each of the 8 draws, and the miss with that floor.
+
+**1. Cost.** Items as in the base, evaluated by a double-precision copy of the per-draw part of `count` (checked
+against `count` at the stored point and at A2 to 1e-6 in every number used): forces with nothing fitted; dimension
+5 (m_S needed at most 1e12 GeV); dimension 6; no pair below the floors; top (y_t at least 0.4 on the light H_u);
+up hierarchy; bottom/top; tau/bottom; mu. **One m_S for all**: a point passes forces, dimension 5 and mu together
+only if a single m_S of the grid is at least what dimension 5 asks, at least mu (version M1) and gives miss at
+most 0.5. (The base took item 3 at the least allowed m_S and the forces at any larger one; the base items are also
+given at every reported point.) Version M2: mu left free and counted as one more chosen number.
+The cost is the sum of the violations (in units of 1/alpha for the forces, in decades for the others); neutrinos
+are not in the cost. To stop the collapse: the octet/W3 mass at least 1e6 GeV in the search, tolerance of the
+zero 2e-15, and the certification holds the octet/W3 monomial fixed.
+**Search.** From A2, from the stored point, from the line points and from random displacements of A2 along flat
+directions; laws A and B, 4 draws each, inside the support (S) and with the 14 outside fields (O), versions M1 and
+M2. Every end point is certified (V below 1e-50) and run through `count` (40 digits, corrected neutral count).
+
+**2. Output.** The Pareto set over certified points: no point of the set passes a subset of checks of another
+with the same or more chosen numbers. For each: the checks passed with nothing fitted, the chosen numbers (3, or
+4 with mu), and for the two named points (best with forces, dimension 5 and 6; most checks) the share of the 8
+draws in which each check passes at that fixed point. "Pull against each other" is stated from which vevs enter
+which term (selection rules), and from the sign of the first derivatives where rules alone do not decide.
+**3. Neutrinos** at the named points with the corrected count: the unprotected N, its Dirac mass, the monomials
+that carry the coupling, and the first derivative of the Dirac coupling along the flat directions.
+**4. Files.** Every quoted point: field names, vevs to 45 digits, V, the W used (monomials as exponents of the 62
+fields and coefficients as stored in the certificate), the draw, the checks.
+**Stop rule.** A certified point passing all items but the neutrinos, or all: report at once.
+**Limits known beforehand.** The cost uses double precision (the report uses 40 digits at the end points); local
+search; drawn mass coefficients above degree 4 except the computed ones; thresholds at the orbifold point.

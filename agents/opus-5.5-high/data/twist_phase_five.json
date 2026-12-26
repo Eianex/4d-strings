@@ -1,0 +1,185 @@
+{
+ "note": "d^5 W / (g_st^3 alpha') for terms with four twist fields and one untwisted field, E16B8B00F3E2; direct integral is only valid if every corner converges (see the report). Cases with a divergent direct integral: the continued value changes sign with the grid and is NOT a result.",
+ "cases": [
+  {
+   "twist fields (-1/2, -1/2, c, d)": [
+    122,
+    59,
+    107,
+    60
+   ],
+   "E": 206,
+   "pictures of c, d": [
+    0,
+    -1
+   ],
+   "picture of E": 0,
+   "pieces": 2,
+   "grid 12 8 6": {
+    "mu direct": [
+     430723571.20969254,
+     3.750196770804529e-05
+    ],
+    "mu continued": [
+     -56.966093712354954,
+     -6.829575139537133e-07
+    ],
+    "least exponent margin at the twist points": 0.6666666666666665,
+    "worst misfit of the series": 0.0007618665359844032,
+    "dropped pole / scale": 0.03324901173674506,
+    "leading powers p0": [
+     [
+      5,
+      5,
+      -7
+     ],
+     [
+      5,
+      5,
+      -7
+     ]
+    ]
+   },
+   "grid 16 12 8": {
+    "mu direct": [
+     3827857116.6468935,
+     -0.021047995331843337
+    ],
+    "mu continued": [
+     7.324558029211724,
+     4.109941661253593e-06
+    ],
+    "least exponent margin at the twist points": 0.6666666666666665,
+    "worst misfit of the series": 9.337080653405976e-05,
+    "dropped pole / scale": 0.015627642735652363,
+    "leading powers p0": [
+     [
+      5,
+      5,
+      -7
+     ],
+     [
+      5,
+      5,
+      -7
+     ]
+    ]
+   }
+  },
+  {
+   "twist fields (-1/2, -1/2, c, d)": [
+    122,
+    55,
+    107,
+    59
+   ],
+   "E": 175,
+   "pictures of c, d": [
+    0,
+    -1
+   ],
+   "picture of E": 0,
+   "pieces": 4,
+   "grid 12 8 6": {
+    "mu direct": [
+     172473304.79432756,
+     2.9187870449692916e-05
+    ],
+    "mu continued": [
+     -47.408223062192285,
+     -5.434182319934023e-07
+    ],
+    "least exponent margin at the twist points": 0.33333333333333304,
+    "worst misfit of the series": 0.16901472466268505,
+    "dropped pole / scale": 0.029996279902560707,
+    "leading powers p0": [
+     [
+      17,
+      5,
+      -7
+     ],
+     [
+      17,
+      5,
+      5
+     ],
+     [
+      17,
+      5,
+      -7
+     ],
+     [
+      17,
+      5,
+      5
+     ]
+    ]
+   },
+   "grid 16 12 8": {
+    "mu direct": [
+     1515216368.337014,
+     -0.016702558292754865
+    ],
+    "mu continued": [
+     18.768405632381217,
+     3.2616056691406066e-06
+    ],
+    "least exponent margin at the twist points": 0.33333333333333304,
+    "worst misfit of the series": 0.010927055661736053,
+    "dropped pole / scale": 0.09164429230339571,
+    "leading powers p0": [
+     [
+      17,
+      5,
+      -7
+     ],
+     [
+      17,
+      5,
+      5
+     ],
+     [
+      17,
+      5,
+      -7
+     ],
+     [
+      17,
+      5,
+      5
+     ]
+    ]
+   }
+  }
+ ],
+ "convergent cases (logs of the session, mu on grids)": {
+  "122,59,31,60|9|0,-1|0": {
+   "14 12 8": 0.0,
+   "20 16 10": -1e-06,
+   "12 8 6 direct": 4.63e-05,
+   "12 8 6 continued": 4.57e-05
+  },
+  "59,60,31,122|9|0,-1|0": {
+   "14 12 8": 1.1e-05,
+   "20 16 10": 0.0
+  },
+  "122,59,60,139|175|0,-1|0": {
+   "12 8 6": -1.416207,
+   "14 12 8": -1.41682,
+   "16 12 8": -1.416821,
+   "12 8 6 continued": -1.4162071
+  },
+  "59,139,60,122|175|0,-1|0": {
+   "12 8 6": -1.417043,
+   "16 12 8": -1.417027
+  },
+  "122,139,60,59|175|0,-1|0": {
+   "12 8 6": -1.416483,
+   "16 12 8": -1.416903
+  }
+ },
+ "recount of gamma 2 (e16b_couplings_count.py, exact strong condition)": {
+  "35 zeros (23 old, 1 by integration, 11 by level sums)": "RESULT complete: excess <= 0: no subset | rounds 72 | 473 s",
+  "hypothesis, 37 zeros (also the two undetermined degree-5 terms)": "RESULT complete: excess <= 0: no subset | rounds 81 | 528 s"
+ }
+}

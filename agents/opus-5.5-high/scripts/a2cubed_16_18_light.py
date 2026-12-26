@@ -21,7 +21,7 @@ import a2cubed_rank_fields as rf
 import mpmath as mp
 import numpy as np
 
-OPS = ("Qb Q", "db d", "ub u", "eb e", "W3 W3", "H L", "Q u H", "Q d L", "L L e")
+OPS = ("Qb Q", "db d", "ub u", "eb e", "W3 W3", "H L", "Q u H", "Q d L", "L L e", "octet octet", "Xb X", "sixb six")
 
 
 def collect(c, f, x, w, n, lg, k, skip):
@@ -67,7 +67,7 @@ def null_and_sv(cl, size, extra=None):
 def run(c, x, w, n, comps, k, hu=None, size=None):
     f = ru.Finder(c, comps, 3 if k <= 6 else 4)
     lg = {o: ru.legs(c, o) for o in OPS if all(c.by.get(r) for r, _ in ru.OPS[o])}
-    tab = {o: collect(c, f, x, w, n, lg[o], k, (lambda t: t[0] >= t[1]) if o == "L L e" else (lambda t: t[0] > t[1]) if o == "W3 W3" else (lambda t: False)) for o in lg}
+    tab = {o: collect(c, f, x, w, n, lg[o], k, (lambda t: t[0] >= t[1]) if o == "L L e" else (lambda t: t[0] > t[1]) if o in ("W3 W3", "octet octet") else (lambda t: False)) for o in lg}
     res = {"entries by lowest order": {o: dict(sorted(Counter(min(y) for y in t.values()).items())) for o, t in tab.items()}}
     names = {o: [list(z[0]) for z in lg[o][0]] for o in lg}
     # class of the light Higgs pair: the only class of H rows that has too few leptons, or the mu class
@@ -90,6 +90,8 @@ def run(c, x, w, n, comps, k, hu=None, size=None):
         if "W3 W3" in lg:
             m = len(lg["W3 W3"][0])
             sv["W3"] = li.svals(li.mat(co["W3 W3"], (m, m), v, True))
+        for o in {"octet octet", "Xb X", "sixb six"} & set(lg):
+            sv[o] = li.svals(li.mat(co[o], tuple(map(len, lg[o])), v, o == "octet octet"))
         a, b = lg["H L"]
         m = li.mat(co["H L"], (len(a), len(b)), v)
         cl = split(m, x, a, b, w, n)

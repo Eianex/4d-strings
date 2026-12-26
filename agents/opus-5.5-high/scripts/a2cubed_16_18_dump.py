@@ -37,6 +37,10 @@ def main(row, tor, out, *syms):
     for i, h, g, c, r, pr in comps:
         x = pool[g, c, r, pr].pop(0)
         fields.append({"m": i, "h": h, "n": g, "charge": c, "odd": x.odd, "pr": x.pr.tolist(), "ro": x.ro.tolist(), "r": r})
+    for (g, c, r, pr), left in pool.items():                           # the second state of zero weight of an octet
+        for x in left:
+            i, h = next((i, h) for i, h, *z in comps if tuple(z) == (g, c, r, pr))
+            fields.append({"m": i, "h": h, "n": g, "charge": c, "odd": x.odd, "pr": x.pr.tolist(), "ro": x.ro.tolist(), "r": r})
     sets = [json.loads(s) for s in (DATA / "a2cubed_proton_vacua.jsonl").read_text().splitlines()]
     sets = [{"name": f"{s['n']} {s['grade']}", "chi": s["chi"], "set": s["set"], "v2": s["|v|^2"]} for s in sets if s["row"] == row and s.get("set")]
     for p in syms:

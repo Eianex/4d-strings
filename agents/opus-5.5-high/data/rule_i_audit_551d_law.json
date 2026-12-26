@@ -1,0 +1,67 @@
+{
+ "tag": "seed 1 start 1 | joint descent",
+ "degree": 7,
+ "draws": 200,
+ "seeds": "100 to 100 + draws - 1, as chosen_551d_descent.count",
+ "where the law is": "a2cubed_b8_walk.Phys.draw (inherited by b565_walk.Phys): rng.uniform(0.5, 1.5) times a free phase for every term whose exact value is not known",
+ "moduli uniform in 0.5 to 1.5 (the law of the code)": {
+  "pass by item": {
+   "3 mu <= m_S": 0.935,
+   "4-5 forces": 1.0,
+   "6 dim 5": 1.0,
+   "7 dim 6": 0.635,
+   "8 pairs": 1.0,
+   "9 top": 1.0,
+   "10 up": 0.915,
+   "11 bottom/top": 1.0,
+   "12 tau/bottom": 0.685,
+   "13 neutrinos": 0.0
+  },
+  "items 3 to 13 passed together: histogram": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   6,
+   30,
+   84,
+   79,
+   0
+  ],
+  "fraction with 11 of 13 or more (9 of these 10, plus the 2 structural)": 0.395,
+  "fraction with 10 of 13 or more": 0.815,
+  "the six items recomputed by the second code (3, 8, 9, 10, 11, 12) together": 0.6
+ },
+ "moduli log-uniform in 1/3 to 3": {
+  "pass by item": {
+   "3 mu <= m_S": 0.81,
+   "4-5 forces": 1.0,
+   "6 dim 5": 1.0,
+   "7 dim 6": 0.56,
+   "8 pairs": 1.0,
+   "9 top": 1.0,
+   "10 up": 0.75,
+   "11 bottom/top": 1.0,
+   "12 tau/bottom": 0.61,
+   "13 neutrinos": 0.0
+  },
+  "items 3 to 13 passed together: histogram": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   18,
+   49,
+   98,
+   34,
+   0
+  ],
+  "fraction with 11 of 13 or more (9 of these 10, plus the 2 structural)": 0.17,
+  "fraction with 10 of 13 or more": 0.66,
+  "the six items recomputed by the second code (3, 8, 9, 10, 11, 12) together": 0.375
+ }
+}

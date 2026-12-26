@@ -1,0 +1,899 @@
+{
+ "m_S grid, log10 GeV": [
+  3.4,
+  13.799999999999999
+ ],
+ "points": {
+  "A2": {
+   "own draw": [
+    "A",
+    2
+   ],
+   "items": {
+    "3": true,
+    "4-5": false,
+    "6": true,
+    "7": false,
+    "8": true,
+    "9": true,
+    "10": false,
+    "11": true,
+    "12": true
+   },
+   "passed of 3 to 12": 6,
+   "numbers": {
+    "miss at the m_S used": 1.202492544990231,
+    "log10 m_S used": 12.999999999999998,
+    "need": 8.969967079931449,
+    "log10 mu": 12.63158983905429,
+    "p6": 0.7470058826550269
+   },
+   "share of 8 draws: forces, mu, dimension 5 with one m_S": 0.0,
+   "the same and dimension 6": 0.0
+  },
+  "end point 0": {
+   "own draw": [
+    "A",
+    0
+   ],
+   "items": {
+    "3": true,
+    "4-5": false,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": false,
+    "11": true,
+    "12": true
+   },
+   "passed of 3 to 12": 7,
+   "numbers": {
+    "miss at the m_S used": 2.7817960251733305,
+    "log10 m_S used": 10.999999999999998,
+    "need": 10.745968604296467,
+    "log10 mu": 10.917941010613399,
+    "p6": -1.364473824482857
+   },
+   "share of 8 draws: forces, mu, dimension 5 with one m_S": 0.0,
+   "the same and dimension 6": 0.0
+  },
+  "end point 1": {
+   "own draw": [
+    "A",
+    0
+   ],
+   "items": {
+    "3": true,
+    "4-5": false,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": false,
+    "11": true,
+    "12": false
+   },
+   "passed of 3 to 12": 6,
+   "numbers": {
+    "miss at the m_S used": 4.824272357526086,
+    "log10 m_S used": 13.799999999999999,
+    "need": 8.902183368961406,
+    "log10 mu": 13.677232991569351,
+    "p6": -1.5888526426995182
+   },
+   "share of 8 draws: forces, mu, dimension 5 with one m_S": 0.0,
+   "the same and dimension 6": 0.0
+  },
+  "end point 2": {
+   "own draw": [
+    "A",
+    0
+   ],
+   "items": {
+    "3": true,
+    "4-5": false,
+    "6": true,
+    "7": false,
+    "8": true,
+    "9": true,
+    "10": false,
+    "11": true,
+    "12": false
+   },
+   "passed of 3 to 12": 5,
+   "numbers": {
+    "miss at the m_S used": 1.0842241245888795,
+    "log10 m_S used": 12.599999999999998,
+    "need": 9.346595309121193,
+    "log10 mu": 12.207534511329502,
+    "p6": 1.7872442962114723
+   },
+   "share of 8 draws: forces, mu, dimension 5 with one m_S": 0.0,
+   "the same and dimension 6": 0.0
+  },
+  "end point 3": {
+   "own draw": [
+    "A",
+    0
+   ],
+   "items": {
+    "3": false,
+    "4-5": false,
+    "6": true,
+    "7": false,
+    "8": true,
+    "9": true,
+    "10": false,
+    "11": true,
+    "12": false
+   },
+   "passed of 3 to 12": 4,
+   "numbers": {
+    "miss at the m_S used": 3.802881674284416,
+    "log10 m_S used": 13.799999999999999,
+    "need": 9.685925120684653,
+    "log10 mu": 14.511022969092295,
+    "p6": 1.4636986943890022
+   },
+   "share of 8 draws: forces, mu, dimension 5 with one m_S": 0.0,
+   "the same and dimension 6": 0.0
+  },
+  "end point 4": {
+   "own draw": [
+    "A",
+    1
+   ],
+   "items": {
+    "3": true,
+    "4-5": false,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": true,
+    "11": true,
+    "12": false
+   },
+   "passed of 3 to 12": 7,
+   "numbers": {
+    "miss at the m_S used": 1.9236366698290874,
+    "log10 m_S used": 10.999999999999998,
+    "need": 10.712451327971001,
+    "log10 mu": 10.92142845413209,
+    "p6": -0.30772252619265456
+   },
+   "share of 8 draws: forces, mu, dimension 5 with one m_S": 0.0,
+   "the same and dimension 6": 0.0
+  },
+  "end point 5": {
+   "own draw": [
+    "A",
+    1
+   ],
+   "items": {
+    "3": true,
+    "4-5": false,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": true,
+    "11": true,
+    "12": true
+   },
+   "passed of 3 to 12": 8,
+   "numbers": {
+    "miss at the m_S used": 3.5706906101960065,
+    "log10 m_S used": 12.999999999999998,
+    "need": 8.979899275210514,
+    "log10 mu": 12.72540470879219,
+    "p6": -0.3866158106826595
+   },
+   "share of 8 draws: forces, mu, dimension 5 with one m_S": 0.0,
+   "the same and dimension 6": 0.0
+  },
+  "end point 6": {
+   "own draw": [
+    "A",
+    1
+   ],
+   "items": {
+    "3": true,
+    "4-5": false,
+    "6": true,
+    "7": false,
+    "8": true,
+    "9": true,
+    "10": false,
+    "11": true,
+    "12": true
+   },
+   "passed of 3 to 12": 6,
+   "numbers": {
+    "miss at the m_S used": 0.9803066820548851,
+    "log10 m_S used": 12.599999999999998,
+    "need": 9.395039331124744,
+    "log10 mu": 12.225838148991867,
+    "p6": 1.4211826992707428
+   },
+   "share of 8 draws: forces, mu, dimension 5 with one m_S": 0.0,
+   "the same and dimension 6": 0.0
+  },
+  "end point 7": {
+   "own draw": [
+    "A",
+    1
+   ],
+   "items": {
+    "3": false,
+    "4-5": false,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": false,
+    "11": true,
+    "12": true
+   },
+   "passed of 3 to 12": 6,
+   "numbers": {
+    "miss at the m_S used": 3.8494762380291725,
+    "log10 m_S used": 13.799999999999999,
+    "need": 9.481545852937398,
+    "log10 mu": 14.335667492968934,
+    "p6": -0.19595139771297684
+   },
+   "share of 8 draws: forces, mu, dimension 5 with one m_S": 0.0,
+   "the same and dimension 6": 0.0
+  },
+  "end point 8": {
+   "own draw": [
+    "A",
+    2
+   ],
+   "items": {
+    "3": true,
+    "4-5": false,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": false,
+    "11": true,
+    "12": false
+   },
+   "passed of 3 to 12": 6,
+   "numbers": {
+    "miss at the m_S used": 2.6687312266227896,
+    "log10 m_S used": 10.599999999999998,
+    "need": 10.453835322726313,
+    "log10 mu": 10.401286932302398,
+    "p6": -0.5505819491383633
+   },
+   "share of 8 draws: forces, mu, dimension 5 with one m_S": 0.0,
+   "the same and dimension 6": 0.0
+  },
+  "end point 9": {
+   "own draw": [
+    "A",
+    2
+   ],
+   "items": {
+    "3": false,
+    "4-5": false,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": true,
+    "11": true,
+    "12": true
+   },
+   "passed of 3 to 12": 7,
+   "numbers": {
+    "miss at the m_S used": 5.78457663291499,
+    "log10 m_S used": 13.799999999999999,
+    "need": 8.800189107371917,
+    "log10 mu": 13.958321527653476,
+    "p6": -0.17323520867841172
+   },
+   "share of 8 draws: forces, mu, dimension 5 with one m_S": 0.0,
+   "the same and dimension 6": 0.0
+  },
+  "end point 10": {
+   "own draw": [
+    "A",
+    2
+   ],
+   "items": {
+    "3": true,
+    "4-5": false,
+    "6": true,
+    "7": false,
+    "8": true,
+    "9": true,
+    "10": false,
+    "11": true,
+    "12": true
+   },
+   "passed of 3 to 12": 6,
+   "numbers": {
+    "miss at the m_S used": 0.9257734799118538,
+    "log10 m_S used": 12.599999999999998,
+    "need": 9.201875299453082,
+    "log10 mu": 12.586040695697939,
+    "p6": 0.747796659728381
+   },
+   "share of 8 draws: forces, mu, dimension 5 with one m_S": 0.0,
+   "the same and dimension 6": 0.0
+  },
+  "end point 11": {
+   "own draw": [
+    "A",
+    2
+   ],
+   "items": {
+    "3": false,
+    "4-5": false,
+    "6": true,
+    "7": false,
+    "8": true,
+    "9": true,
+    "10": false,
+    "11": true,
+    "12": true
+   },
+   "passed of 3 to 12": 5,
+   "numbers": {
+    "miss at the m_S used": 3.954199583440171,
+    "log10 m_S used": 13.799999999999999,
+    "need": 9.236417849765068,
+    "log10 mu": 14.341194708843199,
+    "p6": 0.438895498238602
+   },
+   "share of 8 draws: forces, mu, dimension 5 with one m_S": 0.0,
+   "the same and dimension 6": 0.0
+  },
+  "end point 12": {
+   "own draw": [
+    "A",
+    3
+   ],
+   "items": {
+    "3": true,
+    "4-5": false,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": false,
+    "11": true,
+    "12": false
+   },
+   "passed of 3 to 12": 6,
+   "numbers": {
+    "miss at the m_S used": 1.7620355280540707,
+    "log10 m_S used": 11.399999999999999,
+    "need": 9.534232187787412,
+    "log10 mu": 11.387253549563802,
+    "p6": -0.6107925370712937
+   },
+   "share of 8 draws: forces, mu, dimension 5 with one m_S": 0.0,
+   "the same and dimension 6": 0.0
+  },
+  "end point 13": {
+   "own draw": [
+    "A",
+    3
+   ],
+   "items": {
+    "3": true,
+    "4-5": false,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": true,
+    "11": true,
+    "12": true
+   },
+   "passed of 3 to 12": 8,
+   "numbers": {
+    "miss at the m_S used": 4.556629001946312,
+    "log10 m_S used": 13.799999999999999,
+    "need": 10.128681130178808,
+    "log10 mu": 13.716211094547154,
+    "p6": -2.1539388875103964
+   },
+   "share of 8 draws: forces, mu, dimension 5 with one m_S": 0.0,
+   "the same and dimension 6": 0.0
+  },
+  "end point 14": {
+   "own draw": [
+    "A",
+    3
+   ],
+   "items": {
+    "3": true,
+    "4-5": false,
+    "6": true,
+    "7": false,
+    "8": true,
+    "9": true,
+    "10": false,
+    "11": true,
+    "12": true
+   },
+   "passed of 3 to 12": 6,
+   "numbers": {
+    "miss at the m_S used": 1.0114206349880481,
+    "log10 m_S used": 12.599999999999998,
+    "need": 8.9162131797557,
+    "log10 mu": 12.319842462931701,
+    "p6": 1.0872821769951309
+   },
+   "share of 8 draws: forces, mu, dimension 5 with one m_S": 0.0,
+   "the same and dimension 6": 0.0
+  },
+  "end point 15": {
+   "own draw": [
+    "A",
+    3
+   ],
+   "items": {
+    "3": true,
+    "4-5": false,
+    "6": true,
+    "7": false,
+    "8": true,
+    "9": true,
+    "10": false,
+    "11": true,
+    "12": true
+   },
+   "passed of 3 to 12": 6,
+   "numbers": {
+    "miss at the m_S used": 3.532017288616255,
+    "log10 m_S used": 13.799999999999999,
+    "need": 9.392554085440546,
+    "log10 mu": 13.76973440334051,
+    "p6": 0.8824735787075715
+   },
+   "share of 8 draws: forces, mu, dimension 5 with one m_S": 0.0,
+   "the same and dimension 6": 0.0
+  },
+  "end point 16": {
+   "own draw": [
+    "B",
+    0
+   ],
+   "items": {
+    "3": true,
+    "4-5": false,
+    "6": true,
+    "7": false,
+    "8": true,
+    "9": true,
+    "10": true,
+    "11": true,
+    "12": false
+   },
+   "passed of 3 to 12": 6,
+   "numbers": {
+    "miss at the m_S used": 2.3735394195605792,
+    "log10 m_S used": 12.199999999999998,
+    "need": 10.612108931641496,
+    "log10 mu": 12.00359186457551,
+    "p6": 0.09451558827918298
+   },
+   "share of 8 draws: forces, mu, dimension 5 with one m_S": 0.0,
+   "the same and dimension 6": 0.0
+  },
+  "end point 17": {
+   "own draw": [
+    "B",
+    0
+   ],
+   "items": {
+    "3": true,
+    "4-5": false,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": true,
+    "11": true,
+    "12": false
+   },
+   "passed of 3 to 12": 7,
+   "numbers": {
+    "miss at the m_S used": 3.922129155330583,
+    "log10 m_S used": 13.399999999999999,
+    "need": 10.038647343379042,
+    "log10 mu": 13.07412832428031,
+    "p6": -0.8051340348570479
+   },
+   "share of 8 draws: forces, mu, dimension 5 with one m_S": 0.0,
+   "the same and dimension 6": 0.0
+  },
+  "end point 18": {
+   "own draw": [
+    "B",
+    0
+   ],
+   "items": {
+    "3": true,
+    "4-5": false,
+    "6": true,
+    "7": false,
+    "8": true,
+    "9": true,
+    "10": false,
+    "11": true,
+    "12": false
+   },
+   "passed of 3 to 12": 5,
+   "numbers": {
+    "miss at the m_S used": 0.9769453791719487,
+    "log10 m_S used": 12.599999999999998,
+    "need": 8.862749994597664,
+    "log10 mu": 12.513940774936884,
+    "p6": 1.9362391449182004
+   },
+   "share of 8 draws: forces, mu, dimension 5 with one m_S": 0.0,
+   "the same and dimension 6": 0.0
+  },
+  "end point 19": {
+   "own draw": [
+    "B",
+    0
+   ],
+   "items": {
+    "3": false,
+    "4-5": false,
+    "6": true,
+    "7": false,
+    "8": true,
+    "9": true,
+    "10": false,
+    "11": true,
+    "12": false
+   },
+   "passed of 3 to 12": 4,
+   "numbers": {
+    "miss at the m_S used": 3.6041782642783398,
+    "log10 m_S used": 13.799999999999999,
+    "need": 10.082409259620011,
+    "log10 mu": 14.280378096281973,
+    "p6": 1.803043153044988
+   },
+   "share of 8 draws: forces, mu, dimension 5 with one m_S": 0.0,
+   "the same and dimension 6": 0.0
+  },
+  "end point 20": {
+   "own draw": [
+    "B",
+    1
+   ],
+   "items": {
+    "3": true,
+    "4-5": false,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": false,
+    "11": true,
+    "12": false
+   },
+   "passed of 3 to 12": 6,
+   "numbers": {
+    "miss at the m_S used": 2.4075295142974262,
+    "log10 m_S used": 12.199999999999998,
+    "need": 8.687311787137165,
+    "log10 mu": 11.878741593156061,
+    "p6": -0.21178633597532298
+   },
+   "share of 8 draws: forces, mu, dimension 5 with one m_S": 0.0,
+   "the same and dimension 6": 0.0
+  },
+  "end point 21": {
+   "own draw": [
+    "B",
+    1
+   ],
+   "items": {
+    "3": true,
+    "4-5": false,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": true,
+    "11": true,
+    "12": true
+   },
+   "passed of 3 to 12": 8,
+   "numbers": {
+    "miss at the m_S used": 4.1525202846677045,
+    "log10 m_S used": 13.399999999999999,
+    "need": 9.626587084068449,
+    "log10 mu": 13.37154863750504,
+    "p6": -2.976336906222316
+   },
+   "share of 8 draws: forces, mu, dimension 5 with one m_S": 0.0,
+   "the same and dimension 6": 0.0
+  },
+  "end point 22": {
+   "own draw": [
+    "B",
+    1
+   ],
+   "items": {
+    "3": true,
+    "4-5": false,
+    "6": true,
+    "7": false,
+    "8": true,
+    "9": true,
+    "10": false,
+    "11": true,
+    "12": true
+   },
+   "passed of 3 to 12": 6,
+   "numbers": {
+    "miss at the m_S used": 1.1667216252565615,
+    "log10 m_S used": 12.999999999999998,
+    "need": 9.463404883934341,
+    "log10 mu": 12.927554910218722,
+    "p6": 1.6950263376808163
+   },
+   "share of 8 draws: forces, mu, dimension 5 with one m_S": 0.0,
+   "the same and dimension 6": 0.0
+  },
+  "end point 23": {
+   "own draw": [
+    "B",
+    1
+   ],
+   "items": {
+    "3": false,
+    "4-5": false,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": false,
+    "11": true,
+    "12": true
+   },
+   "passed of 3 to 12": 6,
+   "numbers": {
+    "miss at the m_S used": 4.032571517912672,
+    "log10 m_S used": 13.799999999999999,
+    "need": 9.021639545241543,
+    "log10 mu": 14.19918689854878,
+    "p6": -1.612729331360067
+   },
+   "share of 8 draws: forces, mu, dimension 5 with one m_S": 0.0,
+   "the same and dimension 6": 0.0
+  },
+  "end point 24": {
+   "own draw": [
+    "B",
+    2
+   ],
+   "items": {
+    "3": true,
+    "4-5": false,
+    "6": true,
+    "7": false,
+    "8": true,
+    "9": true,
+    "10": true,
+    "11": true,
+    "12": true
+   },
+   "passed of 3 to 12": 7,
+   "numbers": {
+    "miss at the m_S used": 2.1628940906080283,
+    "log10 m_S used": 12.199999999999998,
+    "need": 9.836103868090468,
+    "log10 mu": 11.804548885924252,
+    "p6": 0.1002870107490816
+   },
+   "share of 8 draws: forces, mu, dimension 5 with one m_S": 0.0,
+   "the same and dimension 6": 0.0
+  },
+  "end point 25": {
+   "own draw": [
+    "B",
+    2
+   ],
+   "items": {
+    "3": true,
+    "4-5": false,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": false,
+    "11": true,
+    "12": true
+   },
+   "passed of 3 to 12": 7,
+   "numbers": {
+    "miss at the m_S used": 5.214308533299301,
+    "log10 m_S used": 13.799999999999999,
+    "need": 8.50879695920833,
+    "log10 mu": 13.459909544536158,
+    "p6": -3.5684688174729704
+   },
+   "share of 8 draws: forces, mu, dimension 5 with one m_S": 0.0,
+   "the same and dimension 6": 0.0
+  },
+  "end point 26": {
+   "own draw": [
+    "B",
+    2
+   ],
+   "items": {
+    "3": true,
+    "4-5": false,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": false,
+    "11": true,
+    "12": true
+   },
+   "passed of 3 to 12": 7,
+   "numbers": {
+    "miss at the m_S used": 0.5383594192958867,
+    "log10 m_S used": 12.599999999999998,
+    "need": 8.980274114587415,
+    "log10 mu": 12.488096650382333,
+    "p6": -0.07599213936202046
+   },
+   "share of 8 draws: forces, mu, dimension 5 with one m_S": 0.125,
+   "the same and dimension 6": 0.0
+  },
+  "end point 27": {
+   "own draw": [
+    "B",
+    2
+   ],
+   "items": {
+    "3": false,
+    "4-5": false,
+    "6": true,
+    "7": false,
+    "8": true,
+    "9": true,
+    "10": false,
+    "11": true,
+    "12": true
+   },
+   "passed of 3 to 12": 5,
+   "numbers": {
+    "miss at the m_S used": 4.079527092016368,
+    "log10 m_S used": 13.799999999999999,
+    "need": 9.215766029010485,
+    "log10 mu": 14.441074689061379,
+    "p6": 0.18066066056218785
+   },
+   "share of 8 draws: forces, mu, dimension 5 with one m_S": 0.0,
+   "the same and dimension 6": 0.0
+  },
+  "end point 28": {
+   "own draw": [
+    "B",
+    3
+   ],
+   "items": {
+    "3": true,
+    "4-5": false,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": true,
+    "11": true,
+    "12": true
+   },
+   "passed of 3 to 12": 8,
+   "numbers": {
+    "miss at the m_S used": 2.4551172296634522,
+    "log10 m_S used": 11.799999999999999,
+    "need": 10.641516977310344,
+    "log10 mu": 11.614909064302564,
+    "p6": -0.19058355752650397
+   },
+   "share of 8 draws: forces, mu, dimension 5 with one m_S": 0.0,
+   "the same and dimension 6": 0.0
+  },
+  "end point 29": {
+   "own draw": [
+    "B",
+    3
+   ],
+   "items": {
+    "3": true,
+    "4-5": false,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": true,
+    "11": true,
+    "12": true
+   },
+   "passed of 3 to 12": 8,
+   "numbers": {
+    "miss at the m_S used": 2.2507482215948293,
+    "log10 m_S used": 12.599999999999998,
+    "need": 9.142996871280664,
+    "log10 mu": 12.50600124299432,
+    "p6": -0.9514967336615104
+   },
+   "share of 8 draws: forces, mu, dimension 5 with one m_S": 0.0,
+   "the same and dimension 6": 0.0
+  },
+  "end point 30": {
+   "own draw": [
+    "B",
+    3
+   ],
+   "items": {
+    "3": true,
+    "4-5": false,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": false,
+    "11": true,
+    "12": true
+   },
+   "passed of 3 to 12": 7,
+   "numbers": {
+    "miss at the m_S used": 3.053614700177934,
+    "log10 m_S used": 10.999999999999998,
+    "need": 10.697418758456818,
+    "log10 mu": 10.6873316491018,
+    "p6": -0.05760426714120568
+   },
+   "share of 8 draws: forces, mu, dimension 5 with one m_S": 0.0,
+   "the same and dimension 6": 0.0
+  },
+  "end point 31": {
+   "own draw": [
+    "B",
+    3
+   ],
+   "items": {
+    "3": true,
+    "4-5": false,
+    "6": true,
+    "7": false,
+    "8": true,
+    "9": true,
+    "10": false,
+    "11": true,
+    "12": true
+   },
+   "passed of 3 to 12": 6,
+   "numbers": {
+    "miss at the m_S used": 3.404648297099076,
+    "log10 m_S used": 13.799999999999999,
+    "need": 9.397544129594474,
+    "log10 mu": 13.591138895226516,
+    "p6": 0.9928117572002944
+   },
+   "share of 8 draws: forces, mu, dimension 5 with one m_S": 0.0,
+   "the same and dimension 6": 0.0
+  }
+ }
+}

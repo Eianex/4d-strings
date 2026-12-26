@@ -90,14 +90,15 @@ class Vac:
 
     def ranks(self, on, x, p, hu):
         """Rank allowed at any order for the pairs; and for the Yukawas with this H_u."""
-        by = {r: [k for k in self.c.top if self.c.name[k] == r] for r in set(self.c.name.values())}
+        by = self.ru.by
         X = lambda *k: sum(int(x[self.c.top[z]]) for z in k) % p  # noqa: E731
         out = {}
-        for a, b in (("Qb", "Q"), ("ub", "u"), ("db", "d"), ("eb", "e"), ("H", "L"), ("W3", "W3"), ("octet", "octet"), ("sixb", "six")):
+        for a, b in (("Qb", "Q"), ("ub", "u"), ("db", "d"), ("eb", "e"), ("H", "L"), ("W3", "W3"), ("octet", "octet"), ("sixb", "six"), ("Xb", "X")):
             if by.get(a) and by.get(b):
                 m = [[X(i, j) == 0 and self.cone(on, self.dot(i, j)) for j in by[b]] for i in by[a]]
                 out[b] = [term_rank(m), min(len(by[a]), len(by[b]))]
         out["up with this H_u"] = term_rank([[X(i, j, hu) == 0 and self.cone(on, self.dot(i, j, hu)) for j in by["u"]] for i in by["Q"]])
+        out["down with any H_d"] = term_rank([[any(X(i, j, h) == 0 and self.cone(on, self.dot(i, j, h)) for h in by["L"] if X(h, hu) == 0) for j in by["d"]] for i in by["Q"]])
         return out
 
 

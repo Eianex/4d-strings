@@ -1,0 +1,880 @@
+{
+ "states": 218,
+ "classes of states with equal labels": 218,
+ "classes with more than one state": [],
+ "stored cubics, quartics": [
+  123,
+  537
+ ],
+ "stored zeros (cubic, quartic)": [
+  0,
+  37
+ ],
+ "multisets of classes allowed by G, S, H, P, N (3, 4)": [
+  123,
+  537
+ ],
+ "identifications found (search stopped at 4000)": 1728,
+ "field numbers that appear in no stored monomial": [
+  199,
+  200,
+  201
+ ],
+ "fields whose class differs between identifications": [
+  1,
+  2,
+  3,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  40,
+  41,
+  42,
+  43,
+  44,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  70,
+  71,
+  72,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  97,
+  98,
+  101,
+  102,
+  103,
+  106,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112,
+  113,
+  114,
+  115,
+  116,
+  117,
+  118,
+  119,
+  120,
+  121,
+  122,
+  123,
+  124,
+  125,
+  126,
+  127,
+  128,
+  129,
+  130,
+  131,
+  132,
+  133,
+  134,
+  135,
+  136,
+  137,
+  138,
+  139,
+  140,
+  141,
+  142,
+  143,
+  144,
+  145,
+  146,
+  147,
+  148,
+  149,
+  150,
+  151,
+  152,
+  153,
+  154,
+  156,
+  157,
+  158,
+  159,
+  160,
+  161,
+  162,
+  163,
+  164,
+  165,
+  167,
+  168,
+  169,
+  170,
+  171,
+  172,
+  173,
+  174,
+  175,
+  176,
+  177,
+  179,
+  180,
+  182,
+  183,
+  184,
+  185,
+  186,
+  187,
+  188,
+  189,
+  190,
+  191,
+  192,
+  193,
+  196,
+  197,
+  198,
+  202,
+  203,
+  204,
+  205,
+  206,
+  207,
+  208,
+  209,
+  210,
+  211,
+  212,
+  213,
+  214,
+  215,
+  216,
+  217
+ ],
+ "number of fields whose class differs between identifications": 191,
+ "identifications that move a field to a state of another Standard Model type": 1680,
+ "states left for the fields that appear nowhere": [
+  [
+   [
+    77,
+    0
+   ],
+   "1"
+  ],
+  [
+   [
+    77,
+    1
+   ],
+   "1"
+  ],
+  [
+   [
+    77,
+    2
+   ],
+   "1"
+  ]
+ ],
+ "largest |sum of charges| over the stored monomials": 0,
+ "stored monomials that pass S, H, P, N of the second code (cubic, quartic)": [
+  123,
+  537
+ ],
+ "twisted fields (states with a reversed part) among the identified": 86,
+ "types of the identified fields": {
+  "1": 92,
+  "H": 6,
+  "L": 12,
+  "Q": 24,
+  "Qb": 6,
+  "W3": 3,
+  "d": 21,
+  "db": 12,
+  "e": 11,
+  "eb": 8,
+  "octet": 8,
+  "u": 12,
+  "ub": 3
+ },
+ "generators": [
+  {
+   "root": 0,
+   "hypercharge of the root (6Y)": 0,
+   "links by charge": 5,
+   "identities": 29,
+   "null dimension (relative 1e-7 in the singular values)": 1,
+   "smallest singular values over the largest": [
+    1.4760109589103822e-08,
+    0.16496142938260985,
+    0.8189290172345198
+   ],
+   "largest |[E, E+] - H|": 1.554312234475219e-14,
+   "sign of the scale": 1,
+   "moduli of the matrix elements": [
+    1.0
+   ],
+   "links used (|E| > 1e-6)": 5
+  },
+  {
+   "root": 1,
+   "hypercharge of the root (6Y)": 0,
+   "links by charge": 5,
+   "identities": 29,
+   "null dimension (relative 1e-7 in the singular values)": 1,
+   "smallest singular values over the largest": [
+    1.0811936593768437e-08,
+    0.16496142938260983,
+    0.8189290172345198
+   ],
+   "largest |[E, E+] - H|": 7.993605777301127e-15,
+   "sign of the scale": 1,
+   "moduli of the matrix elements": [
+    1.0
+   ],
+   "links used (|E| > 1e-6)": 5
+  },
+  {
+   "root": 2,
+   "hypercharge of the root (6Y)": 0,
+   "links by charge": 6,
+   "identities": 24,
+   "null dimension (relative 1e-7 in the singular values)": 1,
+   "smallest singular values over the largest": [
+    9.835413012924771e-09,
+    0.2895322784313683,
+    0.5226583262492335
+   ],
+   "largest |[E, E+] - H|": 1.3322676295501878e-15,
+   "sign of the scale": 1,
+   "moduli of the matrix elements": [
+    1.0
+   ],
+   "links used (|E| > 1e-6)": 6
+  },
+  {
+   "root": 3,
+   "hypercharge of the root (6Y)": 0,
+   "links by charge": 5,
+   "identities": 29,
+   "null dimension (relative 1e-7 in the singular values)": 1,
+   "smallest singular values over the largest": [
+    1.2097836485689044e-08,
+    0.16496142938260985,
+    0.8189290172345197
+   ],
+   "largest |[E, E+] - H|": 9.769962616701378e-15,
+   "sign of the scale": 1,
+   "moduli of the matrix elements": [
+    1.0
+   ],
+   "links used (|E| > 1e-6)": 5
+  },
+  {
+   "root": 4,
+   "hypercharge of the root (6Y)": 0,
+   "links by charge": 5,
+   "identities": 29,
+   "null dimension (relative 1e-7 in the singular values)": 1,
+   "smallest singular values over the largest": [
+    1.4093642738805892e-08,
+    0.16496142938260988,
+    0.8189290172345197
+   ],
+   "largest |[E, E+] - H|": 1.4210854715202004e-14,
+   "sign of the scale": 1,
+   "moduli of the matrix elements": [
+    1.0
+   ],
+   "links used (|E| > 1e-6)": 5
+  },
+  {
+   "root": 5,
+   "hypercharge of the root (6Y)": 0,
+   "links by charge": 6,
+   "identities": 24,
+   "null dimension (relative 1e-7 in the singular values)": 1,
+   "smallest singular values over the largest": [
+    9.835413012924771e-09,
+    0.2895322784313683,
+    0.5226583262492335
+   ],
+   "largest |[E, E+] - H|": 1.3322676295501878e-15,
+   "sign of the scale": 1,
+   "moduli of the matrix elements": [
+    1.0
+   ],
+   "links used (|E| > 1e-6)": 6
+  },
+  {
+   "root": 6,
+   "hypercharge of the root (6Y)": 0,
+   "links by charge": 5,
+   "identities": 29,
+   "null dimension (relative 1e-7 in the singular values)": 1,
+   "smallest singular values over the largest": [
+    1.4760109589103822e-08,
+    0.16496142938260985,
+    0.8189290172345198
+   ],
+   "largest |[E, E+] - H|": 1.554312234475219e-14,
+   "sign of the scale": 1,
+   "moduli of the matrix elements": [
+    1.0
+   ],
+   "links used (|E| > 1e-6)": 5
+  },
+  {
+   "root": 7,
+   "hypercharge of the root (6Y)": 0,
+   "links by charge": 5,
+   "identities": 29,
+   "null dimension (relative 1e-7 in the singular values)": 1,
+   "smallest singular values over the largest": [
+    2.5213515368262643e-09,
+    0.16496142938260974,
+    0.8189290172345196
+   ],
+   "largest |[E, E+] - H|": 8.881784197001252e-16,
+   "sign of the scale": 1,
+   "moduli of the matrix elements": [
+    1.0
+   ],
+   "links used (|E| > 1e-6)": 5
+  },
+  {
+   "root": 8,
+   "hypercharge of the root (6Y)": 6,
+   "links by charge": 18,
+   "identities": 77,
+   "null dimension (relative 1e-7 in the singular values)": 1,
+   "smallest singular values over the largest": [
+    0.0,
+    0.1292714424756013,
+    0.15104201558010327
+   ],
+   "largest |[E, E+] - H|": 1.554312234475219e-14,
+   "sign of the scale": 1,
+   "moduli of the matrix elements": [
+    1.0
+   ],
+   "links used (|E| > 1e-6)": 18
+  },
+  {
+   "root": 9,
+   "hypercharge of the root (6Y)": -6,
+   "links by charge": 18,
+   "identities": 77,
+   "null dimension (relative 1e-7 in the singular values)": 1,
+   "smallest singular values over the largest": [
+    0.0,
+    0.1292714424756013,
+    0.15104201558010327
+   ],
+   "largest |[E, E+] - H|": 1.554312234475219e-14,
+   "sign of the scale": 1,
+   "moduli of the matrix elements": [
+    1.0
+   ],
+   "links used (|E| > 1e-6)": 18
+  },
+  {
+   "root": 10,
+   "hypercharge of the root (6Y)": -6,
+   "links by charge": 18,
+   "identities": 77,
+   "null dimension (relative 1e-7 in the singular values)": 1,
+   "smallest singular values over the largest": [
+    0.0,
+    0.1292714424756013,
+    0.15104201558010327
+   ],
+   "largest |[E, E+] - H|": 1.554312234475219e-14,
+   "sign of the scale": 1,
+   "moduli of the matrix elements": [
+    1.0
+   ],
+   "links used (|E| > 1e-6)": 18
+  },
+  {
+   "root": 11,
+   "hypercharge of the root (6Y)": 0,
+   "links by charge": 18,
+   "identities": 77,
+   "null dimension (relative 1e-7 in the singular values)": 1,
+   "smallest singular values over the largest": [
+    8.441459882975136e-09,
+    0.12927144247560077,
+    0.15104201558010327
+   ],
+   "largest |[E, E+] - H|": 1.1102230246251565e-14,
+   "sign of the scale": 1,
+   "moduli of the matrix elements": [
+    1.0
+   ],
+   "links used (|E| > 1e-6)": 18
+  },
+  {
+   "root": 12,
+   "hypercharge of the root (6Y)": 0,
+   "links by charge": 18,
+   "identities": 77,
+   "null dimension (relative 1e-7 in the singular values)": 1,
+   "smallest singular values over the largest": [
+    9.958697384897556e-09,
+    0.12927144247560177,
+    0.15104201558010344
+   ],
+   "largest |[E, E+] - H|": 1.3322676295501878e-14,
+   "sign of the scale": 1,
+   "moduli of the matrix elements": [
+    1.0
+   ],
+   "links used (|E| > 1e-6)": 18
+  },
+  {
+   "root": 13,
+   "hypercharge of the root (6Y)": 6,
+   "links by charge": 18,
+   "identities": 77,
+   "null dimension (relative 1e-7 in the singular values)": 1,
+   "smallest singular values over the largest": [
+    8.441459882975136e-09,
+    0.12927144247560077,
+    0.15104201558010327
+   ],
+   "largest |[E, E+] - H|": 1.1102230246251565e-14,
+   "sign of the scale": 1,
+   "moduli of the matrix elements": [
+    1.0
+   ],
+   "links used (|E| > 1e-6)": 18
+  },
+  {
+   "root": 14,
+   "hypercharge of the root (6Y)": 0,
+   "links by charge": 10,
+   "identities": 25,
+   "null dimension (relative 1e-7 in the singular values)": 1,
+   "smallest singular values over the largest": [
+    5.514016284748395e-09,
+    0.10187567995999099,
+    0.15469972257202122
+   ],
+   "largest |[E, E+] - H|": 1.1546319456101628e-14,
+   "sign of the scale": 1,
+   "moduli of the matrix elements": [
+    1.0
+   ],
+   "links used (|E| > 1e-6)": 10
+  },
+  {
+   "root": 15,
+   "hypercharge of the root (6Y)": 0,
+   "links by charge": 10,
+   "identities": 25,
+   "null dimension (relative 1e-7 in the singular values)": 1,
+   "smallest singular values over the largest": [
+    5.514016284748395e-09,
+    0.10187567995999099,
+    0.15469972257202122
+   ],
+   "largest |[E, E+] - H|": 1.1546319456101628e-14,
+   "sign of the scale": 1,
+   "moduli of the matrix elements": [
+    1.0
+   ],
+   "links used (|E| > 1e-6)": 10
+  },
+  {
+   "root": 16,
+   "hypercharge of the root (6Y)": 0,
+   "links by charge": 40,
+   "identities": 201,
+   "null dimension (relative 1e-7 in the singular values)": 1,
+   "smallest singular values over the largest": [
+    9.551329313031272e-09,
+    0.17847216000463456,
+    0.23288345756261247
+   ],
+   "largest |[E, E+] - H|": 1.3322676295501878e-14,
+   "sign of the scale": 1,
+   "moduli of the matrix elements": [
+    1.0
+   ],
+   "links used (|E| > 1e-6)": 32
+  },
+  {
+   "root": 17,
+   "hypercharge of the root (6Y)": 0,
+   "links by charge": 40,
+   "identities": 201,
+   "null dimension (relative 1e-7 in the singular values)": 1,
+   "smallest singular values over the largest": [
+    0.0,
+    0.1784721600046347,
+    0.23288345756261272
+   ],
+   "largest |[E, E+] - H|": 3.175237850427948e-14,
+   "sign of the scale": 1,
+   "moduli of the matrix elements": [
+    1.0
+   ],
+   "links used (|E| > 1e-6)": 32
+  },
+  {
+   "root": 18,
+   "hypercharge of the root (6Y)": 0,
+   "links by charge": 40,
+   "identities": 201,
+   "null dimension (relative 1e-7 in the singular values)": 1,
+   "smallest singular values over the largest": [
+    6.734168826503078e-09,
+    0.17847216000463445,
+    0.23288345756261275
+   ],
+   "largest |[E, E+] - H|": 2.7977620220553945e-14,
+   "sign of the scale": 1,
+   "moduli of the matrix elements": [
+    1.0
+   ],
+   "links used (|E| > 1e-6)": 32
+  },
+  {
+   "root": 19,
+   "hypercharge of the root (6Y)": 0,
+   "links by charge": 40,
+   "identities": 201,
+   "null dimension (relative 1e-7 in the singular values)": 1,
+   "smallest singular values over the largest": [
+    0.0,
+    0.17847216000463437,
+    0.2328834575626126
+   ],
+   "largest |[E, E+] - H|": 1.887379141862766e-14,
+   "sign of the scale": 1,
+   "moduli of the matrix elements": [
+    1.0
+   ],
+   "links used (|E| > 1e-6)": 32
+  },
+  {
+   "root": 20,
+   "hypercharge of the root (6Y)": 0,
+   "links by charge": 40,
+   "identities": 201,
+   "null dimension (relative 1e-7 in the singular values)": 1,
+   "smallest singular values over the largest": [
+    1.386647990035174e-08,
+    0.1784721600046346,
+    0.23288345756261278
+   ],
+   "largest |[E, E+] - H|": 2.731148640577885e-14,
+   "sign of the scale": 1,
+   "moduli of the matrix elements": [
+    1.0
+   ],
+   "links used (|E| > 1e-6)": 32
+  },
+  {
+   "root": 21,
+   "hypercharge of the root (6Y)": 0,
+   "links by charge": 40,
+   "identities": 201,
+   "null dimension (relative 1e-7 in the singular values)": 1,
+   "smallest singular values over the largest": [
+    0.0,
+    0.1784721600046345,
+    0.2328834575626128
+   ],
+   "largest |[E, E+] - H|": 2.042810365310288e-14,
+   "sign of the scale": 1,
+   "moduli of the matrix elements": [
+    1.0
+   ],
+   "links used (|E| > 1e-6)": 32
+  },
+  {
+   "root": 22,
+   "hypercharge of the root (6Y)": 0,
+   "links by charge": 36,
+   "identities": 177,
+   "null dimension (relative 1e-7 in the singular values)": 1,
+   "smallest singular values over the largest": [
+    0.0,
+    0.1308921138441778,
+    0.19390187654194618
+   ],
+   "largest |[E, E+] - H|": 1.554312234475219e-14,
+   "sign of the scale": 1,
+   "moduli of the matrix elements": [
+    1.0
+   ],
+   "links used (|E| > 1e-6)": 28
+  },
+  {
+   "root": 23,
+   "hypercharge of the root (6Y)": 0,
+   "links by charge": 36,
+   "identities": 177,
+   "null dimension (relative 1e-7 in the singular values)": 1,
+   "smallest singular values over the largest": [
+    0.0,
+    0.13089211384417718,
+    0.19390187654194582
+   ],
+   "largest |[E, E+] - H|": 1.1324274851176597e-14,
+   "sign of the scale": 1,
+   "moduli of the matrix elements": [
+    1.0
+   ],
+   "links used (|E| > 1e-6)": 28
+  }
+ ],
+ "largest violation of [E(a), E(b)] = +-E(a+b) or 0": 2.3203661214665772e-14,
+ "entries flipped in turn: seen (smallest singular value above 1e-3 for some root)": {
+  "cubic, 0 twist fields": 27,
+  "cubic, 1 twist fields": 47,
+  "cubic, 3 twist fields": 36,
+  "quartic, 0 twist fields": 118,
+  "quartic, 1 twist fields": 115,
+  "quartic, 2 twist fields": 192,
+  "quartic, 3 twist fields": 72
+ },
+ "entries flipped in turn: NOT seen": {
+  "cubic, 0 twist fields": 13,
+  "quartic, 0 twist fields": 3
+ },
+ "not seen: examples (field numbers, value, names)": [
+  [
+   [
+    0,
+    69,
+    166
+   ],
+   1.0,
+   [
+    "2.0 1",
+    "33.0 1",
+    "70.0 1"
+   ]
+  ],
+  [
+   [
+    1,
+    71,
+    166
+   ],
+   -1.0,
+   [
+    "0.2 1",
+    "31.0 1",
+    "70.0 1"
+   ]
+  ],
+  [
+   [
+    2,
+    70,
+    166
+   ],
+   -1.0,
+   [
+    "0.1 1",
+    "31.1 1",
+    "70.0 1"
+   ]
+  ],
+  [
+   [
+    3,
+    72,
+    166
+   ],
+   1.0,
+   [
+    "0.0 1",
+    "31.2 1",
+    "70.0 1"
+   ]
+  ],
+  [
+   [
+    4,
+    74,
+    170
+   ],
+   1.0,
+   [
+    "1.0 1",
+    "35.1 1",
+    "66.0 1"
+   ]
+  ],
+  [
+   [
+    4,
+    78,
+    171
+   ],
+   -1.0,
+   [
+    "1.0 1",
+    "35.0 1",
+    "66.1 1"
+   ]
+  ],
+  [
+   [
+    19,
+    96,
+    99
+   ],
+   1.0,
+   [
+    "8.0 1",
+    "42.0 1",
+    "43.0 1"
+   ]
+  ],
+  [
+   [
+    20,
+    45,
+    166
+   ],
+   -1.0,
+   [
+    "10.0 1",
+    "22.0 1",
+    "70.0 1"
+   ]
+  ],
+  [
+   [
+    20,
+    57,
+    171
+   ],
+   1.0,
+   [
+    "10.0 1",
+    "25.0 1",
+    "66.1 1"
+   ]
+  ],
+  [
+   [
+    20,
+    61,
+    170
+   ],
+   -1.0,
+   [
+    "10.0 1",
+    "25.1 1",
+    "66.0 1"
+   ]
+  ],
+  [
+   [
+    31,
+    39,
+    104
+   ],
+   -1.0,
+   [
+    "13.0 1",
+    "21.0 1",
+    "47.0 1"
+   ]
+  ],
+  [
+   [
+    31,
+    47,
+    96
+   ],
+   -1.0,
+   [
+    "13.0 1",
+    "27.0 1",
+    "42.0 1"
+   ]
+  ]
+ ],
+ "smallest singular value after a flip, over the seen ones: least, median": [
+  0.018635811465112208,
+  0.06614048898059456
+ ],
+ "cubic: non-zero entries, independent invariants on their support": [
+  123,
+  29
+ ],
+ "quartic: non-zero entries, independent invariants on their support": [
+  500,
+  92
+ ]
+}

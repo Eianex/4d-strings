@@ -1,0 +1,169 @@
+{
+ "W": {
+  "3": {
+   "theirs allowed": 21,
+   "differs from mine (whole group)": 0,
+   "differs from mine (without the hypercharged root)": 0,
+   "differs from the certificate operators": 0
+  },
+  "4": {
+   "theirs allowed": 62,
+   "differs from mine (whole group)": 0,
+   "differs from mine (without the hypercharged root)": 0,
+   "differs from the certificate operators": 0
+  },
+  "5": {
+   "theirs allowed": 10,
+   "differs from mine (whole group)": 0,
+   "differs from mine (without the hypercharged root)": 0,
+   "differs from the certificate operators": 0
+  },
+  "6": {
+   "theirs allowed": 242,
+   "differs from mine (whole group)": 0,
+   "differs from mine (without the hypercharged root)": 0,
+   "differs from the certificate operators": 0
+  },
+  "7": {
+   "theirs allowed": 712,
+   "differs from mine (whole group)": 0,
+   "differs from mine (without the hypercharged root)": 0,
+   "differs from the certificate operators": 0
+  },
+  "8": {
+   "theirs allowed": 2584,
+   "differs from mine (whole group)": 0,
+   "differs from mine (without the hypercharged root)": 0,
+   "differs from the certificate operators": 0
+  },
+  "9": {
+   "theirs allowed": 5935,
+   "differs from mine (whole group)": 0,
+   "differs from mine (without the hypercharged root)": 0,
+   "differs from the certificate operators": 0
+  },
+  "10": {
+   "theirs allowed": 18409,
+   "differs from mine (whole group)": 0,
+   "differs from mine (without the hypercharged root)": 0,
+   "differs from the certificate operators": 0
+  }
+ },
+ "tensors": {
+  "terms": 177736,
+  "theirs allowed": 166507,
+  "differs from mine (whole)": 0,
+  "differences by tensor (whole): mine inside and theirs not; theirs allowed and mine not": {},
+  "differs from mine (neutral)": 285,
+  "differences by tensor (neutral): mine inside and theirs not; theirs allowed and mine not": {
+   "Me": [
+    24,
+    0
+   ],
+   "ye": [
+    261,
+    0
+   ]
+  },
+  "theirs allowed by tensor": {
+   "MQ": 710,
+   "Md": 24899,
+   "Me": 6787,
+   "ML": 10786,
+   "MW3": 1113,
+   "Moctet": 1113,
+   "yu": 2935,
+   "yd": 22543,
+   "ye": 19066,
+   "A": 2264,
+   "Ap": 2209,
+   "B": 14420,
+   "Bp": 9949,
+   "F": 916,
+   "R": 1302,
+   "MN": 27318,
+   "yn": 18177
+  }
+ },
+ "smallest examples (tensor, total degree, states, mine, theirs)": {
+  "whole": [],
+  "neutral": [
+   [
+    "ye",
+    6,
+    [
+     29,
+     1,
+     253,
+     0,
+     121,
+     139
+    ],
+    true,
+    false
+   ],
+   [
+    "ye",
+    6,
+    [
+     254,
+     1,
+     28,
+     0,
+     121,
+     139
+    ],
+    true,
+    false
+   ],
+   [
+    "ye",
+    8,
+    [
+     29,
+     1,
+     253,
+     0,
+     2,
+     3,
+     119,
+     139
+    ],
+    true,
+    false
+   ],
+   [
+    "ye",
+    8,
+    [
+     185,
+     1,
+     253,
+     0,
+     3,
+     98,
+     115,
+     241
+    ],
+    true,
+    false
+   ]
+  ]
+ },
+ "their audit totals (all their tensors)": {
+  "W: MISSING in old tables: flagged by the shortcut, inside a true invariant": 2244,
+  "W: kept by the exact rule": 27975,
+  "W: kept by the shortcut": 26823,
+  "W: kept by the shortcut, outside every invariant": 1092,
+  "W: of the missing, zeros of the stored list": 0,
+  "W: rows that pass G S H P N": 33612,
+  "tensors: MISSING in old tables: flagged by the shortcut, inside a true invariant": 4226,
+  "tensors: MISSING in old tables: flagged by the shortcut, inside a true invariant (a leg has hidden charge)": 3880,
+  "tensors: kept by the exact rule": 136917,
+  "tensors: kept by the shortcut": 129614,
+  "tensors: kept by the shortcut, outside every invariant": 477,
+  "tensors: kept by the shortcut, outside every invariant (a leg has hidden charge)": 326,
+  "tensors: of the missing, zeros of the stored list": 0,
+  "tensors: rows that pass G S H P N": 146108
+ }
+}

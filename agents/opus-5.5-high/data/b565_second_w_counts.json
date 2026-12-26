@@ -1,0 +1,97 @@
+{
+ "3": {
+  "hash hits (rule G)": 27,
+  "first failing rule": {
+   "G": 0,
+   "S": 0,
+   "H": 6
+  },
+  "allowed by G, S, H, P, N": 21,
+  "of them flagged by the hidden-spin shortcut": 0,
+  "allowed and not flagged": 21
+ },
+ "4": {
+  "hash hits (rule G)": 68,
+  "first failing rule": {
+   "G": 0,
+   "S": 0,
+   "H": 0,
+   "P": 6
+  },
+  "allowed by G, S, H, P, N": 62,
+  "of them flagged by the hidden-spin shortcut": 0,
+  "allowed and not flagged": 62
+ },
+ "5": {
+  "hash hits (rule G)": 34,
+  "first failing rule": {
+   "G": 0,
+   "S": 0,
+   "H": 0,
+   "P": 24
+  },
+  "allowed by G, S, H, P, N": 10,
+  "of them flagged by the hidden-spin shortcut": 0,
+  "allowed and not flagged": 10
+ },
+ "6": {
+  "hash hits (rule G)": 696,
+  "first failing rule": {
+   "G": 0,
+   "S": 0,
+   "H": 21,
+   "P": 427
+  },
+  "allowed by G, S, H, P, N": 248,
+  "of them flagged by the hidden-spin shortcut": 12,
+  "allowed and not flagged": 236
+ },
+ "7": {
+  "hash hits (rule G)": 3222,
+  "first failing rule": {
+   "G": 0,
+   "S": 0,
+   "H": 0,
+   "P": 2490
+  },
+  "allowed by G, S, H, P, N": 732,
+  "of them flagged by the hidden-spin shortcut": 26,
+  "allowed and not flagged": 706
+ },
+ "8": {
+  "hash hits (rule G)": 6639,
+  "first failing rule": {
+   "G": 0,
+   "S": 0,
+   "H": 0,
+   "P": 3887
+  },
+  "allowed by G, S, H, P, N": 2752,
+  "of them flagged by the hidden-spin shortcut": 168,
+  "allowed and not flagged": 2584
+ },
+ "9": {
+  "hash hits (rule G)": 22444,
+  "first failing rule": {
+   "G": 0,
+   "S": 0,
+   "H": 56,
+   "P": 15983
+  },
+  "allowed by G, S, H, P, N": 6405,
+  "of them flagged by the hidden-spin shortcut": 926,
+  "allowed and not flagged": 5479
+ },
+ "10": {
+  "hash hits (rule G)": 110721,
+  "first failing rule": {
+   "G": 0,
+   "S": 0,
+   "H": 0,
+   "P": 87339
+  },
+  "allowed by G, S, H, P, N": 23382,
+  "of them flagged by the hidden-spin shortcut": 5657,
+  "allowed and not flagged": 17725
+ }
+}

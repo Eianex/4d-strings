@@ -1,0 +1,2916 @@
+[
+{
+"tag": "climb degree 8 try 1 from joint descent",
+"degree": 8,
+"fields on": 27,
+"moved from the degree-7 point": 0.22929815269085732,
+"fields changed": 15,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.8908806780727365,
+"top weight": 0.9999594972358141,
+"mu GeV": 5.029371492690911,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.00034878199196263995,
+"items 3 to 13 passed, median": 5.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.8908687392272725,
+"top weight": 0.9999326911157911,
+"mu GeV": 7.006768575746866,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0005882572145182603,
+"items 3 to 13 passed, median": 5.0
+}
+},
+{
+"tag": "climb degree 8 try 11 from joint descent",
+"degree": 8,
+"fields on": 28,
+"moved from the degree-7 point": 0.07011920520617003,
+"fields changed": 10,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+5.0,
+0.0
+],
+"y_t": 0.8908986422990173,
+"top weight": 0.9999998241594337,
+"mu GeV": 1.0863958292331688,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.006131528202364555,
+"items 3 to 13 passed, median": 6.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+5.0,
+0.0
+],
+"y_t": 0.8908986624387649,
+"top weight": 0.9999998698705207,
+"mu GeV": 0.9316225919373171,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.009313374473588126,
+"items 3 to 13 passed, median": 6.0
+}
+},
+{
+"tag": "climb degree 8 try 24 from joint descent",
+"degree": 8,
+"fields on": 30,
+"moved from the degree-7 point": 0.058929971521721,
+"fields changed": 12,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+2.0,
+0.0
+],
+"y_t": 0.3027049159346179,
+"top weight": 2.0577162702769056e-26,
+"mu GeV": 1153.9891461427483,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.056337866910652686,
+"items 3 to 13 passed, median": 5.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+2.0,
+0.0
+],
+"y_t": 0.30270491593461796,
+"top weight": 2.114924802140698e-26,
+"mu GeV": 1153.9891461421432,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.025337343297527615,
+"items 3 to 13 passed, median": 5.0
+}
+},
+{
+"tag": "climb degree 8 try 26 from joint descent",
+"degree": 8,
+"fields on": 27,
+"moved from the degree-7 point": 0.24598512908323908,
+"fields changed": 15,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.16555757566305845,
+"top weight": 0.8477378487611587,
+"mu GeV": 450.13958083047686,
+"least coloured GeV": 0.0,
+"least colourless GeV": 1.5894073515195727e-07,
+"items 3 to 13 passed, median": 2.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.17239020058818577,
+"top weight": 0.8345458056698021,
+"mu GeV": 468.71701474925123,
+"least coloured GeV": 0.0,
+"least colourless GeV": 9.474488149467743e-08,
+"items 3 to 13 passed, median": 2.0
+}
+},
+{
+"tag": "climb degree 8 try 44 from joint descent",
+"degree": 8,
+"fields on": 27,
+"moved from the degree-7 point": 0.17418015995558636,
+"fields changed": 13,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.012032209625115302,
+"top weight": 3.0588122605068443e-28,
+"mu GeV": 1153.9891461428888,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 2.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.0120322096251153,
+"top weight": 3.042948451048287e-28,
+"mu GeV": 1153.989146143468,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 2.0
+}
+},
+{
+"tag": "climb degree 8 try 50 from joint descent",
+"degree": 8,
+"fields on": 29,
+"moved from the degree-7 point": 0.13320802494629722,
+"fields changed": 11,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.395429078515789,
+"top weight": 8.037587142221156e-18,
+"mu GeV": 1254.1882028106302,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 5.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.395434895762767,
+"top weight": 5.457417904235314e-18,
+"mu GeV": 1254.654084957599,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 5.0
+}
+},
+{
+"tag": "climb degree 8 try 53 from joint descent",
+"degree": 8,
+"fields on": 22,
+"moved from the degree-7 point": 0.13320802494629722,
+"fields changed": 18,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+7.0,
+0.0
+],
+"y_t": 0.89089872,
+"top weight": 0.9999999999999997,
+"mu GeV": 6.176029551267672e-13,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 5.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+7.0,
+0.0
+],
+"y_t": 0.8908987199999998,
+"top weight": 0.9999999999999993,
+"mu GeV": 5.028677478788989e-13,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 5.0
+}
+},
+{
+"tag": "climb degree 8 try 65 from joint descent",
+"degree": 8,
+"fields on": 28,
+"moved from the degree-7 point": 0.12491677098993684,
+"fields changed": 10,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+5.0,
+0.0
+],
+"y_t": 0.89089636192847,
+"top weight": 0.9999946930414438,
+"mu GeV": 4.489570525289574,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.01077818474443656,
+"items 3 to 13 passed, median": 6.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+5.0,
+0.0
+],
+"y_t": 0.8908956133950896,
+"top weight": 0.999993015744552,
+"mu GeV": 4.861956289095424,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.010811958246337877,
+"items 3 to 13 passed, median": 6.0
+}
+},
+{
+"tag": "climb degree 8 try 66 from joint descent",
+"degree": 8,
+"fields on": 28,
+"moved from the degree-7 point": 0.1674277658577921,
+"fields changed": 10,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+5.0,
+0.0
+],
+"y_t": 0.8908987193894184,
+"top weight": 0.9999999986266764,
+"mu GeV": 0.08460356462155572,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.00556925821441538,
+"items 3 to 13 passed, median": 4.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+5.0,
+0.0
+],
+"y_t": 0.8908987190321105,
+"top weight": 0.9999999978256205,
+"mu GeV": 0.09876194035345645,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.009194695864422918,
+"items 3 to 13 passed, median": 4.0
+}
+},
+{
+"tag": "climb degree 8 try 74 from joint descent",
+"degree": 8,
+"fields on": 25,
+"moved from the degree-7 point": 0.058929971521721,
+"fields changed": 13,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.0008803190492275396,
+"top weight": 0.9999999999999645,
+"mu GeV": 0.0005101689753349846,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 4.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.0007550617061439196,
+"top weight": 0.9999999999999657,
+"mu GeV": 0.0004974396850691877,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 4.0
+}
+},
+{
+"tag": "climb degree 8 try 75 from joint descent",
+"degree": 8,
+"fields on": 29,
+"moved from the degree-7 point": 0.018277897807494496,
+"fields changed": 11,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+2.0,
+0.0
+],
+"y_t": 0.8908985587411667,
+"top weight": 0.9999996379861931,
+"mu GeV": 0.20291382193952212,
+"least coloured GeV": 0.0,
+"least colourless GeV": 464885417038.8131,
+"items 3 to 13 passed, median": 5.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+2.0,
+0.0
+],
+"y_t": 0.8908985306919952,
+"top weight": 0.9999995750179447,
+"mu GeV": 0.23393183904508233,
+"least coloured GeV": 0.0,
+"least colourless GeV": 567088415913.4138,
+"items 3 to 13 passed, median": 5.0
+}
+},
+{
+"tag": "climb degree 8 try 76 from joint descent",
+"degree": 8,
+"fields on": 32,
+"moved from the degree-7 point": 0.13320802494629722,
+"fields changed": 14,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.4308948684175986,
+"top weight": 1.870958682206349e-20,
+"mu GeV": 1361.9287510183508,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 5.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.4307835544780877,
+"top weight": 1.1734368517994952e-20,
+"mu GeV": 1357.4792485462322,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 5.0
+}
+},
+{
+"tag": "climb degree 8 try 117 from joint descent",
+"degree": 8,
+"fields on": 26,
+"moved from the degree-7 point": 0.1846881076089719,
+"fields changed": 12,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+8.0,
+0.0
+],
+"y_t": 0.422875743087597,
+"top weight": 1.9258249030640206e-23,
+"mu GeV": 720.767479584094,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 6.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+8.0,
+0.0
+],
+"y_t": 0.42287592489780823,
+"top weight": 1.5241072283579885e-23,
+"mu GeV": 720.767479584094,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 6.0
+}
+},
+{
+"tag": "climb degree 8 try 124 from joint descent",
+"degree": 8,
+"fields on": 25,
+"moved from the degree-7 point": 0.24590974451925837,
+"fields changed": 15,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+5.0,
+0.0
+],
+"y_t": 0.8908987199999998,
+"top weight": 0.9999999999999998,
+"mu GeV": 8.686851017378136e-13,
+"least coloured GeV": 0.0,
+"least colourless GeV": 2.3473700750732206e-06,
+"items 3 to 13 passed, median": 5.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+5.0,
+0.0
+],
+"y_t": 0.8908987199999998,
+"top weight": 0.9999999999999999,
+"mu GeV": 8.892331657350338e-13,
+"least coloured GeV": 0.0,
+"least colourless GeV": 1.5656532674479012e-06,
+"items 3 to 13 passed, median": 5.0
+}
+},
+{
+"tag": "climb degree 8 try 126 from joint descent",
+"degree": 8,
+"fields on": 33,
+"moved from the degree-7 point": 0.13320802494629722,
+"fields changed": 7,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.40662817854882966,
+"top weight": 2.9509645343651106e-18,
+"mu GeV": 1257.9414401986462,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 6.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.4066271190996259,
+"top weight": 1.8840928957048263e-18,
+"mu GeV": 1258.5361784021088,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 6.0
+}
+},
+{
+"tag": "climb degree 8 try 128 from joint descent",
+"degree": 8,
+"fields on": 37,
+"moved from the degree-7 point": 0.14814078162629915,
+"fields changed": 7,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+0.0,
+0.6
+],
+"y_t": 0.890898619633913,
+"top weight": 0.9999997746857661,
+"mu GeV": 12649736.593922865,
+"least coloured GeV": 1503537.8896797472,
+"least colourless GeV": 262067082690.2011,
+"items 3 to 13 passed, median": 4.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+0.0,
+0.6
+],
+"y_t": 0.8908985609910274,
+"top weight": 0.999999643036959,
+"mu GeV": 18054059.281371083,
+"least coloured GeV": 2022797.7787955736,
+"least colourless GeV": 319681369524.38196,
+"items 3 to 13 passed, median": 4.0
+}
+},
+{
+"tag": "climb degree 8 try 138 from joint descent",
+"degree": 8,
+"fields on": 33,
+"moved from the degree-7 point": 0.18322922533481342,
+"fields changed": 9,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.4594568246263854,
+"top weight": 2.658371378285253e-18,
+"mu GeV": 1283.2189612187058,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 5.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.4591690280237214,
+"top weight": 1.381704192238099e-18,
+"mu GeV": 1276.7471980711732,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 5.0
+}
+},
+{
+"tag": "climb degree 8 try 139 from joint descent",
+"degree": 8,
+"fields on": 24,
+"moved from the degree-7 point": 0.22308256759153375,
+"fields changed": 14,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+7.0,
+0.0
+],
+"y_t": 0.00034651417991108985,
+"top weight": 0.9999999784862755,
+"mu GeV": 0.3103476580895711,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 4.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+7.0,
+0.0
+],
+"y_t": 0.00029832578402532795,
+"top weight": 0.9999999741806502,
+"mu GeV": 0.35477105663027997,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 4.0
+}
+},
+{
+"tag": "climb degree 8 try 145 from joint descent",
+"degree": 8,
+"fields on": 29,
+"moved from the degree-7 point": 0.058929971521721,
+"fields changed": 11,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.8908986500469341,
+"top weight": 0.9999998421946201,
+"mu GeV": 0.9110333360582291,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.022984731214546358,
+"items 3 to 13 passed, median": 7.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.8908986434419388,
+"top weight": 0.9999998277158345,
+"mu GeV": 0.8301340138387261,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.026525898995073037,
+"items 3 to 13 passed, median": 7.0
+}
+},
+{
+"tag": "climb degree 8 try 146 from joint descent",
+"degree": 8,
+"fields on": 25,
+"moved from the degree-7 point": 0.26751390226341504,
+"fields changed": 13,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+5.0,
+0.0
+],
+"y_t": 0.8908987181699177,
+"top weight": 0.999999995881336,
+"mu GeV": 0.17937032629955957,
+"least coloured GeV": 0.0,
+"least colourless GeV": 1265.8947785415883,
+"items 3 to 13 passed, median": 4.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+5.0,
+0.0
+],
+"y_t": 0.8908987186405681,
+"top weight": 0.9999999969405516,
+"mu GeV": 0.15495057382869065,
+"least coloured GeV": 0.0,
+"least colourless GeV": 1265.4318822043995,
+"items 3 to 13 passed, median": 4.0
+}
+},
+{
+"tag": "climb degree 8 try 147 from joint descent",
+"degree": 8,
+"fields on": 29,
+"moved from the degree-7 point": 0.13617514172080544,
+"fields changed": 9,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.41788268560927566,
+"top weight": 1.8109074141781222e-18,
+"mu GeV": 1252.8385328580594,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 6.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.4178941548915567,
+"top weight": 1.3282442126682038e-18,
+"mu GeV": 1254.3080115784394,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 6.0
+}
+},
+{
+"tag": "climb degree 8 try 151 from joint descent",
+"degree": 8,
+"fields on": 30,
+"moved from the degree-7 point": 0.09937516898017158,
+"fields changed": 10,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+2.0,
+0.0
+],
+"y_t": 0.10142145082631868,
+"top weight": 1.3522541706846376e-22,
+"mu GeV": 1153.9891461413954,
+"least coloured GeV": 0.0,
+"least colourless GeV": 12025260273239.19,
+"items 3 to 13 passed, median": 4.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+2.0,
+0.0
+],
+"y_t": 0.10142145082631869,
+"top weight": 1.3388364271714113e-22,
+"mu GeV": 1153.9891461415182,
+"least coloured GeV": 0.0,
+"least colourless GeV": 12929678448418.57,
+"items 3 to 13 passed, median": 4.0
+}
+},
+{
+"tag": "climb degree 8 try 152 from joint descent",
+"degree": 8,
+"fields on": 29,
+"moved from the degree-7 point": 0.26799894739085517,
+"fields changed": 9,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.8908791536275282,
+"top weight": 0.9999557923862481,
+"mu GeV": 4.951525239212247,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 6.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.8908759535345243,
+"top weight": 0.9999485617470245,
+"mu GeV": 5.317086289907488,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 6.0
+}
+},
+{
+"tag": "climb degree 8 try 155 from joint descent",
+"degree": 8,
+"fields on": 30,
+"moved from the degree-7 point": 0.23919996981231229,
+"fields changed": 14,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+3.0,
+0.0
+],
+"y_t": 0.890898719988672,
+"top weight": 0.9999999999745481,
+"mu GeV": 0.009696771701425352,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0017499451967831858,
+"items 3 to 13 passed, median": 5.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+3.0,
+0.0
+],
+"y_t": 0.8908987199873166,
+"top weight": 0.9999999999714788,
+"mu GeV": 0.010940671957856762,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0028119088771098254,
+"items 3 to 13 passed, median": 5.0
+}
+},
+{
+"tag": "climb degree 8 try 165 from joint descent",
+"degree": 8,
+"fields on": 29,
+"moved from the degree-7 point": 0.08252057601075459,
+"fields changed": 11,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+2.0,
+0.0
+],
+"y_t": 0.8908986880278615,
+"top weight": 0.9999999282249774,
+"mu GeV": 0.14178972636544923,
+"least coloured GeV": 0.0,
+"least colourless GeV": 68403816486.58499,
+"items 3 to 13 passed, median": 5.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+2.0,
+0.0
+],
+"y_t": 0.8908986749076395,
+"top weight": 0.9999998987710762,
+"mu GeV": 0.15903538593816302,
+"least coloured GeV": 0.0,
+"least colourless GeV": 83442092376.34827,
+"items 3 to 13 passed, median": 5.0
+}
+},
+{
+"tag": "climb degree 8 try 168 from joint descent",
+"degree": 8,
+"fields on": 29,
+"moved from the degree-7 point": 0.058929971521721,
+"fields changed": 15,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.8908987132258991,
+"top weight": 0.9999999847182317,
+"mu GeV": 0.2963876919116436,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.02482929204047829,
+"items 3 to 13 passed, median": 6.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.8908987092924457,
+"top weight": 0.9999999758125285,
+"mu GeV": 0.362995808878139,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.02630922321850256,
+"items 3 to 13 passed, median": 7.0
+}
+},
+{
+"tag": "climb degree 8 try 171 from joint descent",
+"degree": 8,
+"fields on": 35,
+"moved from the degree-7 point": 0.08016891931642237,
+"fields changed": 9,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+1.0,
+0.0
+],
+"y_t": 0.8908985585151119,
+"top weight": 0.9999996374787172,
+"mu GeV": 0.19707564717589893,
+"least coloured GeV": 0.0,
+"least colourless GeV": 8790817264063.898,
+"items 3 to 13 passed, median": 6.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+1.0,
+0.0
+],
+"y_t": 0.890898549077306,
+"top weight": 0.9999996162915632,
+"mu GeV": 0.23552470128365566,
+"least coloured GeV": 0.0,
+"least colourless GeV": 9060987527675.988,
+"items 3 to 13 passed, median": 6.0
+}
+},
+{
+"tag": "climb degree 8 try 175 from joint descent",
+"degree": 8,
+"fields on": 28,
+"moved from the degree-7 point": 0.058929971521721,
+"fields changed": 12,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.8908986947610099,
+"top weight": 0.9999999431246178,
+"mu GeV": 0.4940728492630546,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.018919965264162553,
+"items 3 to 13 passed, median": 7.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.8908986946518476,
+"top weight": 0.9999999430528519,
+"mu GeV": 0.48205856748185116,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.02669086246199981,
+"items 3 to 13 passed, median": 7.0
+}
+},
+{
+"tag": "climb degree 8 try 205 from joint descent",
+"degree": 8,
+"fields on": 30,
+"moved from the degree-7 point": 0.058929971521721,
+"fields changed": 16,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.890898601532653,
+"top weight": 0.9999997330212489,
+"mu GeV": 1.2213732829564659,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.026720230749786363,
+"items 3 to 13 passed, median": 7.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.8908985488229869,
+"top weight": 0.9999996140993668,
+"mu GeV": 1.3976972275212018,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.022475518302844964,
+"items 3 to 13 passed, median": 7.0
+}
+},
+{
+"tag": "climb degree 8 try 207 from joint descent",
+"degree": 8,
+"fields on": 27,
+"moved from the degree-7 point": 0.18475565896450274,
+"fields changed": 11,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.42024285400027434,
+"top weight": 9.472232784642212e-13,
+"mu GeV": 846.3244459253365,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 5.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.42023555499294296,
+"top weight": 7.928626061154135e-13,
+"mu GeV": 845.0051140698184,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 5.0
+}
+},
+{
+"tag": "climb degree 8 try 239 from joint descent",
+"degree": 8,
+"fields on": 33,
+"moved from the degree-7 point": 0.12290813454495954,
+"fields changed": 7,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+1.0,
+0.0
+],
+"y_t": 0.8908987097072338,
+"top weight": 0.999999976893522,
+"mu GeV": 0.08099983099870778,
+"least coloured GeV": 0.0,
+"least colourless GeV": 47496722326.92478,
+"items 3 to 13 passed, median": 5.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+1.0,
+0.0
+],
+"y_t": 0.8908986959834344,
+"top weight": 0.9999999460846344,
+"mu GeV": 0.10738126355462092,
+"least coloured GeV": 0.0,
+"least colourless GeV": 57938666310.47197,
+"items 3 to 13 passed, median": 4.5
+}
+},
+{
+"tag": "climb degree 8 try 243 from joint descent",
+"degree": 8,
+"fields on": 27,
+"moved from the degree-7 point": 0.050520164638207604,
+"fields changed": 11,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.8908987069220126,
+"top weight": 0.9999999705973874,
+"mu GeV": 0.24168086451972481,
+"least coloured GeV": 0.0,
+"least colourless GeV": 1266.3791592516643,
+"items 3 to 13 passed, median": 5.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.8908987006213149,
+"top weight": 0.9999999563119616,
+"mu GeV": 0.33017867548582314,
+"least coloured GeV": 0.0,
+"least colourless GeV": 1265.6219276140957,
+"items 3 to 13 passed, median": 6.0
+}
+},
+{
+"tag": "climb degree 8 try 247 from joint descent",
+"degree": 8,
+"fields on": 24,
+"moved from the degree-7 point": 0.15361613456521328,
+"fields changed": 16,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+5.0,
+0.0
+],
+"y_t": 0.0007325697764928064,
+"top weight": 0.9999999924343411,
+"mu GeV": 0.18149738248357294,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 2.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+5.0,
+0.0
+],
+"y_t": 0.000628668592400648,
+"top weight": 0.9999999854583426,
+"mu GeV": 0.21536035409697704,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 2.0
+}
+},
+{
+"tag": "climb degree 8 try 258 from joint descent",
+"degree": 8,
+"fields on": 28,
+"moved from the degree-7 point": 0.058929971521721,
+"fields changed": 10,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+5.0,
+0.0
+],
+"y_t": 0.8908986955246654,
+"top weight": 0.9999999448715249,
+"mu GeV": 0.5294493152412019,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.023306472319160658,
+"items 3 to 13 passed, median": 6.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+5.0,
+0.0
+],
+"y_t": 0.8908986923379325,
+"top weight": 0.9999999376884794,
+"mu GeV": 0.5005584843365058,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.03467037778886236,
+"items 3 to 13 passed, median": 6.0
+}
+},
+{
+"tag": "climb degree 8 try 273 from joint descent",
+"degree": 8,
+"fields on": 31,
+"moved from the degree-7 point": 0.09583044860332182,
+"fields changed": 11,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+3.0,
+0.0
+],
+"y_t": 0.8908987005317917,
+"top weight": 0.9999999562876583,
+"mu GeV": 0.39042409629409325,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.005482023793569329,
+"items 3 to 13 passed, median": 5.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+3.0,
+0.0
+],
+"y_t": 0.8908986991308334,
+"top weight": 0.9999999531366197,
+"mu GeV": 0.39268868624413567,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.00762617187922753,
+"items 3 to 13 passed, median": 5.0
+}
+},
+{
+"tag": "climb degree 8 try 284 from joint descent",
+"degree": 8,
+"fields on": 26,
+"moved from the degree-7 point": 0.058929971521721,
+"fields changed": 12,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+5.0,
+0.0
+],
+"y_t": 0.0009116220282018095,
+"top weight": 0.9999996421102397,
+"mu GeV": 1.3929703858473061,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 3.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+5.0,
+0.0
+],
+"y_t": 0.0007851711358899309,
+"top weight": 0.9999995655231624,
+"mu GeV": 1.327628166748307,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 3.0
+}
+},
+{
+"tag": "climb degree 8 try 293 from joint descent",
+"degree": 8,
+"fields on": 29,
+"moved from the degree-7 point": 0.12220953909085604,
+"fields changed": 11,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+5.0,
+0.0
+],
+"y_t": 0.8908907902792544,
+"top weight": 0.999982051634337,
+"mu GeV": 11.322249947318996,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.002587773409025472,
+"items 3 to 13 passed, median": 6.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+5.0,
+0.0
+],
+"y_t": 0.8908943399464906,
+"top weight": 0.9999900850019434,
+"mu GeV": 8.531755402372346,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0024033916784895358,
+"items 3 to 13 passed, median": 6.0
+}
+},
+{
+"tag": "climb degree 8 try 301 from joint descent",
+"degree": 8,
+"fields on": 28,
+"moved from the degree-7 point": 0.13320802494629722,
+"fields changed": 12,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.36894359381157493,
+"top weight": 2.0025157720759037e-15,
+"mu GeV": 1255.3737775978643,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 5.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.3689405863855264,
+"top weight": 1.1979367914731722e-15,
+"mu GeV": 1254.7101058312048,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 5.0
+}
+},
+{
+"tag": "climb degree 8 try 320 from joint descent",
+"degree": 8,
+"fields on": 26,
+"moved from the degree-7 point": 0.13320802494629722,
+"fields changed": 12,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.367425738667242,
+"top weight": 8.611963748406767e-15,
+"mu GeV": 1256.4747135716652,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 5.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.3674152617252343,
+"top weight": 3.997744967324465e-15,
+"mu GeV": 1255.408912057283,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 5.0
+}
+},
+{
+"tag": "climb degree 8 try 321 from joint descent",
+"degree": 8,
+"fields on": 21,
+"moved from the degree-7 point": 0.24598512908323908,
+"fields changed": 17,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.8908987199992058,
+"top weight": 0.9999999999982172,
+"mu GeV": 0.0006087232280354749,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 4.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.8908987199990643,
+"top weight": 0.9999999999978998,
+"mu GeV": 0.0007028532347944517,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 4.0
+}
+},
+{
+"tag": "climb degree 8 try 331 from joint descent",
+"degree": 8,
+"fields on": 30,
+"moved from the degree-7 point": 0.21368249901202757,
+"fields changed": 12,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+5.0,
+0.0
+],
+"y_t": 0.4582247647886876,
+"top weight": 2.4185369237337323e-14,
+"mu GeV": 1256.9146049986039,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 5.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+5.0,
+0.0
+],
+"y_t": 0.4582208726008639,
+"top weight": 8.299159247504598e-15,
+"mu GeV": 1255.7451218734413,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 5.0
+}
+},
+{
+"tag": "climb degree 8 try 341 from joint descent",
+"degree": 8,
+"fields on": 34,
+"moved from the degree-7 point": 0.056046791341207866,
+"fields changed": 8,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+1.0,
+0.0
+],
+"y_t": 0.3226152316034704,
+"top weight": 0.01879112930939926,
+"mu GeV": 1143.0956769705608,
+"least coloured GeV": 0.0,
+"least colourless GeV": 924468219316.3284,
+"items 3 to 13 passed, median": 4.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+1.0,
+0.0
+],
+"y_t": 0.3281658626841413,
+"top weight": 0.023931088957901834,
+"mu GeV": 1140.0881757697307,
+"least coloured GeV": 0.0,
+"least colourless GeV": 764945946364.2468,
+"items 3 to 13 passed, median": 5.0
+}
+},
+{
+"tag": "climb degree 8 try 363 from joint descent",
+"degree": 8,
+"fields on": 30,
+"moved from the degree-7 point": 0.16297564244035007,
+"fields changed": 14,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+3.0,
+0.0
+],
+"y_t": 0.8908987139223395,
+"top weight": 0.9999999863529692,
+"mu GeV": 0.22193390009611008,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.019032463947684444,
+"items 3 to 13 passed, median": 5.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+3.0,
+0.0
+],
+"y_t": 0.8908987101894557,
+"top weight": 0.9999999779704134,
+"mu GeV": 0.28235385250221545,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.023183359773908317,
+"items 3 to 13 passed, median": 5.0
+}
+},
+{
+"tag": "climb degree 8 try 369 from joint descent",
+"degree": 8,
+"fields on": 23,
+"moved from the degree-7 point": 0.24598512908323908,
+"fields changed": 15,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+7.0,
+0.0
+],
+"y_t": 2.1959451464928073e-06,
+"top weight": 0.9999999993784741,
+"mu GeV": 0.01818780821847489,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 3.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+7.0,
+0.0
+],
+"y_t": 2.3753182486546778e-06,
+"top weight": 0.9999999992824027,
+"mu GeV": 0.01924691930997864,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 3.0
+}
+},
+{
+"tag": "climb degree 8 try 384 from joint descent",
+"degree": 8,
+"fields on": 25,
+"moved from the degree-7 point": 0.2844354398205807,
+"fields changed": 17,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+9.0,
+0.0
+],
+"y_t": 0.8908987199892542,
+"top weight": 0.9999999999756185,
+"mu GeV": 0.00361668028879944,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 3.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+9.0,
+0.0
+],
+"y_t": 0.8908987199876011,
+"top weight": 0.9999999999718714,
+"mu GeV": 0.003930095838157738,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 3.0
+}
+},
+{
+"tag": "climb degree 8 try 396 from joint descent",
+"degree": 8,
+"fields on": 32,
+"moved from the degree-7 point": 0.18871133727711079,
+"fields changed": 8,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+2.0,
+0.0
+],
+"y_t": 8.98708749606753e-09,
+"top weight": 1.017616600242179e-16,
+"mu GeV": 3480.4182709616675,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 4.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+2.0,
+0.0
+],
+"y_t": 8.500092220702914e-09,
+"top weight": 9.103906250418059e-17,
+"mu GeV": 3480.345842361373,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 4.0
+}
+},
+{
+"tag": "climb degree 8 try 407 from joint descent",
+"degree": 8,
+"fields on": 33,
+"moved from the degree-7 point": 0.05478884439495868,
+"fields changed": 7,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+1.0,
+0.0
+],
+"y_t": 0.890898635047382,
+"top weight": 0.99999980928783,
+"mu GeV": 0.16026076975109182,
+"least coloured GeV": 0.0,
+"least colourless GeV": 3077106702278.1465,
+"items 3 to 13 passed, median": 4.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+1.0,
+0.0
+],
+"y_t": 0.8908986420555749,
+"top weight": 0.9999998250206902,
+"mu GeV": 0.1913783563674414,
+"least coloured GeV": 0.0,
+"least colourless GeV": 2607101161497.0776,
+"items 3 to 13 passed, median": 4.0
+}
+},
+{
+"tag": "climb degree 8 try 415 from joint descent",
+"degree": 8,
+"fields on": 26,
+"moved from the degree-7 point": 0.058929971521721,
+"fields changed": 12,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.00069452152058228,
+"top weight": 0.999999999999983,
+"mu GeV": 0.00035744474725288614,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 4.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.000595700621605419,
+"top weight": 0.9999999999999873,
+"mu GeV": 0.00030223383073921354,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 4.0
+}
+},
+{
+"tag": "climb degree 8 try 421 from joint descent",
+"degree": 8,
+"fields on": 33,
+"moved from the degree-7 point": 0.028683658357305918,
+"fields changed": 7,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+1.0,
+0.0
+],
+"y_t": 0.8908986269060393,
+"top weight": 0.9999997910111356,
+"mu GeV": 0.12427013710261646,
+"least coloured GeV": 0.0,
+"least colourless GeV": 280192567095.9612,
+"items 3 to 13 passed, median": 5.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+1.0,
+0.0
+],
+"y_t": 0.890898618488547,
+"top weight": 0.9999997721145064,
+"mu GeV": 0.157866191157722,
+"least coloured GeV": 0.0,
+"least colourless GeV": 341791661312.9763,
+"items 3 to 13 passed, median": 5.0
+}
+},
+{
+"tag": "climb degree 8 try 444 from joint descent",
+"degree": 8,
+"fields on": 30,
+"moved from the degree-7 point": 0.08629761428647018,
+"fields changed": 12,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+3.0,
+0.0
+],
+"y_t": 0.8908987003561715,
+"top weight": 0.9999999558035437,
+"mu GeV": 0.4564327935815857,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0187518161257373,
+"items 3 to 13 passed, median": 7.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+3.0,
+0.0
+],
+"y_t": 0.8908986954169786,
+"top weight": 0.9999999446629633,
+"mu GeV": 0.5098066854453742,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.02183323688849311,
+"items 3 to 13 passed, median": 6.5
+}
+},
+{
+"tag": "climb degree 8 try 455 from joint descent",
+"degree": 8,
+"fields on": 26,
+"moved from the degree-7 point": 0.23139410116078923,
+"fields changed": 12,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.8908987199999635,
+"top weight": 0.9999999999999184,
+"mu GeV": 0.00046203280634030315,
+"least coloured GeV": 0.0,
+"least colourless GeV": 1.5489835316392987e-06,
+"items 3 to 13 passed, median": 5.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.8908987199999623,
+"top weight": 0.9999999999999162,
+"mu GeV": 0.00047338072757104977,
+"least coloured GeV": 0.0,
+"least colourless GeV": 3.2336246664461705e-06,
+"items 3 to 13 passed, median": 5.0
+}
+},
+{
+"tag": "climb degree 8 try 456 from joint descent",
+"degree": 8,
+"fields on": 23,
+"moved from the degree-7 point": 0.3010207519777536,
+"fields changed": 19,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+7.0,
+0.0
+],
+"y_t": 0.00010975502928503621,
+"top weight": 0.9999998023522405,
+"mu GeV": 0.3753516043888674,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 4.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+7.0,
+0.0
+],
+"y_t": 0.00011815289773370716,
+"top weight": 0.9999997707488947,
+"mu GeV": 0.40489810455446584,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 4.0
+}
+},
+{
+"tag": "climb degree 8 try 463 from joint descent",
+"degree": 8,
+"fields on": 27,
+"moved from the degree-7 point": 0.050520164638207604,
+"fields changed": 13,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.8908986823886821,
+"top weight": 0.9999999155576805,
+"mu GeV": 0.19002703805609705,
+"least coloured GeV": 0.0,
+"least colourless GeV": 1269.421097413299,
+"items 3 to 13 passed, median": 5.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.8908986783184042,
+"top weight": 0.9999999063776399,
+"mu GeV": 0.2595017037682569,
+"least coloured GeV": 0.0,
+"least colourless GeV": 1268.8734188025064,
+"items 3 to 13 passed, median": 6.0
+}
+},
+{
+"tag": "climb degree 8 try 475 from joint descent",
+"degree": 8,
+"fields on": 32,
+"moved from the degree-7 point": 0.18341788950853383,
+"fields changed": 10,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.412215961080306,
+"top weight": 4.673156633311536e-17,
+"mu GeV": 1360.014697831446,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 5.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.411934942623964,
+"top weight": 4.1697761974181553e-17,
+"mu GeV": 1362.439063188771,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 5.0
+}
+},
+{
+"tag": "climb degree 8 try 484 from joint descent",
+"degree": 8,
+"fields on": 33,
+"moved from the degree-7 point": 0.058929971521721,
+"fields changed": 13,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+2.0,
+0.0
+],
+"y_t": 0.26650194166426916,
+"top weight": 1.0159572283530306e-25,
+"mu GeV": 1153.9891461418686,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.01220475492727128,
+"items 3 to 13 passed, median": 5.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+2.0,
+0.0
+],
+"y_t": 0.2665019416642691,
+"top weight": 1.0114303003590877e-25,
+"mu GeV": 1153.9891461421325,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.020557957853267625,
+"items 3 to 13 passed, median": 5.0
+}
+},
+{
+"tag": "climb degree 8 try 494 from joint descent",
+"degree": 8,
+"fields on": 26,
+"moved from the degree-7 point": 0.13837156192074412,
+"fields changed": 16,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+5.0,
+0.0
+],
+"y_t": 0.8908987028669866,
+"top weight": 0.9999999615376542,
+"mu GeV": 0.3625222025003152,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.03790343954687552,
+"items 3 to 13 passed, median": 4.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+5.0,
+0.0
+],
+"y_t": 0.890898688850994,
+"top weight": 0.9999999300728345,
+"mu GeV": 0.49062617367196854,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.057873421201032935,
+"items 3 to 13 passed, median": 4.0
+}
+},
+{
+"tag": "climb degree 8 try 498 from joint descent",
+"degree": 8,
+"fields on": 29,
+"moved from the degree-7 point": 0.058929971521721,
+"fields changed": 11,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.8908986936328495,
+"top weight": 0.9999999406703672,
+"mu GeV": 0.5088467119767437,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.014342423251573144,
+"items 3 to 13 passed, median": 7.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.8908986912337177,
+"top weight": 0.9999999352266205,
+"mu GeV": 0.5087264347829631,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.013265597730533728,
+"items 3 to 13 passed, median": 7.0
+}
+},
+{
+"tag": "climb degree 8 try 560 from joint descent",
+"degree": 8,
+"fields on": 27,
+"moved from the degree-7 point": 0.058929971521721,
+"fields changed": 13,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.27391126791993997,
+"top weight": 4.829519030696949e-26,
+"mu GeV": 1153.9891461420225,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 2.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.27391126791993997,
+"top weight": 4.7433174652781356e-26,
+"mu GeV": 1153.9891461423958,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 2.0
+}
+},
+{
+"tag": "climb degree 8 try 575 from joint descent",
+"degree": 8,
+"fields on": 31,
+"moved from the degree-7 point": 0.14444926247925,
+"fields changed": 9,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+3.0,
+0.0
+],
+"y_t": 0.8908986871796087,
+"top weight": 0.9999999263180288,
+"mu GeV": 0.20607937057229628,
+"least coloured GeV": 0.0,
+"least colourless GeV": 1272.1145876163196,
+"items 3 to 13 passed, median": 4.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+3.0,
+0.0
+],
+"y_t": 0.8908986820140319,
+"top weight": 0.9999999147214913,
+"mu GeV": 0.24288849117751207,
+"least coloured GeV": 0.0,
+"least colourless GeV": 1265.8733087778169,
+"items 3 to 13 passed, median": 4.5
+}
+},
+{
+"tag": "climb degree 8 try 598 from joint descent",
+"degree": 8,
+"fields on": 31,
+"moved from the degree-7 point": 0.06033966502811326,
+"fields changed": 11,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+2.0,
+0.0
+],
+"y_t": 0.39241434676110176,
+"top weight": 1.3588639413230537e-27,
+"mu GeV": 1153.9891461397533,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.042538561187454124,
+"items 3 to 13 passed, median": 5.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+2.0,
+0.0
+],
+"y_t": 0.3924143467611018,
+"top weight": 1.363897453472752e-27,
+"mu GeV": 1153.9891461405848,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.030622167281652703,
+"items 3 to 13 passed, median": 5.0
+}
+},
+{
+"tag": "climb degree 9 try 0 from try 421 ",
+"degree": 9,
+"fields on": 22,
+"moved from the degree-7 point": 0.31686262200541176,
+"fields changed": 18,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.89089872,
+"top weight": 1.0000000000000004,
+"mu GeV": 3.4454261825466014e-13,
+"least coloured GeV": 0.0,
+"least colourless GeV": 2.3698197723202797e-12,
+"items 3 to 13 passed, median": 4.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.89089872,
+"top weight": 1.0000000000000004,
+"mu GeV": 3.4454261825466014e-13,
+"least coloured GeV": 0.0,
+"least colourless GeV": 2.6076061626334667e-12,
+"items 3 to 13 passed, median": 4.0
+}
+},
+{
+"tag": "climb degree 9 try 4 from try 421 ",
+"degree": 9,
+"fields on": 22,
+"moved from the degree-7 point": 0.2314524576061408,
+"fields changed": 18,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+7.0,
+0.0
+],
+"y_t": 1.2139446558115455e-09,
+"top weight": 0.9999999999999993,
+"mu GeV": 2.8972884083882396e-05,
+"least coloured GeV": 0.0,
+"least colourless GeV": 3.5969654277083416e-08,
+"items 3 to 13 passed, median": 4.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+7.0,
+0.0
+],
+"y_t": 1.413325687095322e-09,
+"top weight": 0.9999999999999994,
+"mu GeV": 3.3250076731454735e-05,
+"least coloured GeV": 0.0,
+"least colourless GeV": 6.652941716552283e-08,
+"items 3 to 13 passed, median": 4.0
+}
+},
+{
+"tag": "climb degree 9 try 11 from try 421 ",
+"degree": 9,
+"fields on": 24,
+"moved from the degree-7 point": 0.13320802494629722,
+"fields changed": 16,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+8.0,
+0.0
+],
+"y_t": 0.3129751631883435,
+"top weight": 3.217100103156871e-05,
+"mu GeV": 1252.9032794896832,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 4.5
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+8.0,
+0.0
+],
+"y_t": 0.3129850144908023,
+"top weight": 2.3607425962776187e-05,
+"mu GeV": 1254.0205632830484,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 4.0
+}
+},
+{
+"tag": "climb degree 9 try 34 from try 421 ",
+"degree": 9,
+"fields on": 26,
+"moved from the degree-7 point": 0.24598488891510836,
+"fields changed": 14,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+8.0,
+0.0
+],
+"y_t": 0.8908987199999996,
+"top weight": 0.9999999999999998,
+"mu GeV": 1.1224195114979468e-09,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 5.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+8.0,
+0.0
+],
+"y_t": 0.8908987199999998,
+"top weight": 0.9999999999999999,
+"mu GeV": 1.7926096710450646e-09,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 5.0
+}
+},
+{
+"tag": "climb degree 9 try 50 from try 421 ",
+"degree": 9,
+"fields on": 22,
+"moved from the degree-7 point": 0.21431703708701288,
+"fields changed": 16,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+10.0,
+0.0
+],
+"y_t": 0.2727598629162859,
+"top weight": 7.115415152317889e-07,
+"mu GeV": 1254.0350811851945,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 3.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+9.0,
+0.0
+],
+"y_t": 0.2727660965230262,
+"top weight": 5.307066499143013e-07,
+"mu GeV": 1254.8377605933456,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 3.0
+}
+},
+{
+"tag": "climb degree 9 try 58 from try 421 ",
+"degree": 9,
+"fields on": 23,
+"moved from the degree-7 point": 0.22624470679437086,
+"fields changed": 15,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.29155541745657726,
+"top weight": 2.2464249164738142e-07,
+"mu GeV": 1254.5276050226228,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 1.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.2915588903821623,
+"top weight": 1.7949085395438487e-07,
+"mu GeV": 1255.3883874162693,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 1.0
+}
+},
+{
+"tag": "climb degree 9 try 62 from try 421 ",
+"degree": 9,
+"fields on": 20,
+"moved from the degree-7 point": 0.31686262629610035,
+"fields changed": 20,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+8.0,
+0.0
+],
+"y_t": 0.89089872,
+"top weight": 1.0,
+"mu GeV": 7.04360586838898e-14,
+"least coloured GeV": 0.0,
+"least colourless GeV": 3.942217988438059e-07,
+"items 3 to 13 passed, median": 4.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+8.0,
+0.0
+],
+"y_t": 0.89089872,
+"top weight": 1.0,
+"mu GeV": 7.04360586838898e-14,
+"least coloured GeV": 0.0,
+"least colourless GeV": 3.26085916598411e-07,
+"items 3 to 13 passed, median": 4.0
+}
+},
+{
+"tag": "climb degree 9 try 67 from try 421 ",
+"degree": 9,
+"fields on": 22,
+"moved from the degree-7 point": 0.13320802494629722,
+"fields changed": 18,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+9.0,
+0.0
+],
+"y_t": 3.999305248805333e-05,
+"top weight": 0.9999999999999998,
+"mu GeV": 6.243967825017638e-13,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 3.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+9.0,
+0.0
+],
+"y_t": 3.43025889453585e-05,
+"top weight": 1.0,
+"mu GeV": 5.735319268288537e-13,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 3.0
+}
+},
+{
+"tag": "climb degree 9 try 76 from try 421 ",
+"degree": 9,
+"fields on": 27,
+"moved from the degree-7 point": 0.2314524576061408,
+"fields changed": 17,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+5.0,
+0.0
+],
+"y_t": 1.1634617390812034e-08,
+"top weight": 0.999999999999982,
+"mu GeV": 0.00037022104312840645,
+"least coloured GeV": 0.0,
+"least colourless GeV": 1267.3315356743415,
+"items 3 to 13 passed, median": 4.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+5.0,
+0.0
+],
+"y_t": 6.601238983851227e-09,
+"top weight": 0.9999999999999934,
+"mu GeV": 0.00021044019051262705,
+"least coloured GeV": 0.0,
+"least colourless GeV": 1263.2556287823006,
+"items 3 to 13 passed, median": 3.5
+}
+},
+{
+"tag": "climb degree 9 try 81 from try 421 ",
+"degree": 9,
+"fields on": 22,
+"moved from the degree-7 point": 0.31686262629610035,
+"fields changed": 18,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+7.0,
+0.0
+],
+"y_t": 0.8908987199999999,
+"top weight": 0.9999999999999996,
+"mu GeV": 4.10061863884153e-13,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 3.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+7.0,
+0.0
+],
+"y_t": 0.8908987199999999,
+"top weight": 0.9999999999999996,
+"mu GeV": 4.10061863884153e-13,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 3.0
+}
+},
+{
+"tag": "climb degree 9 try 82 from try 421 ",
+"degree": 9,
+"fields on": 24,
+"moved from the degree-7 point": 0.13320802494629722,
+"fields changed": 16,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.32509966739241614,
+"top weight": 4.0897084689393575e-14,
+"mu GeV": 1257.2282367432003,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 4.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.3250878580355484,
+"top weight": 1.7124085423608307e-14,
+"mu GeV": 1255.5014670258183,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 4.0
+}
+},
+{
+"tag": "climb degree 9 try 101 from try 421 ",
+"degree": 9,
+"fields on": 23,
+"moved from the degree-7 point": 0.2679989320238358,
+"fields changed": 17,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+5.0,
+0.0
+],
+"y_t": 0.8908987200000003,
+"top weight": 1.0,
+"mu GeV": 7.920743164189947e-13,
+"least coloured GeV": 0.0,
+"least colourless GeV": 1396.1436862030048,
+"items 3 to 13 passed, median": 5.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+5.5,
+0.0
+],
+"y_t": 0.8908987200000003,
+"top weight": 1.0,
+"mu GeV": 7.920743164189947e-13,
+"least coloured GeV": 0.0,
+"least colourless GeV": 1396.1436862030048,
+"items 3 to 13 passed, median": 5.0
+}
+},
+{
+"tag": "climb degree 9 try 107 from try 421 ",
+"degree": 9,
+"fields on": 24,
+"moved from the degree-7 point": 0.1845855291505284,
+"fields changed": 16,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+9.0,
+0.0
+],
+"y_t": 0.3488648600390979,
+"top weight": 3.2513450518376535e-06,
+"mu GeV": 1253.6891113084566,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 4.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+9.0,
+0.0
+],
+"y_t": 0.348854991147849,
+"top weight": 2.875170064964772e-06,
+"mu GeV": 1252.51941237713,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 4.0
+}
+},
+{
+"tag": "climb degree 9 try 124 from try 421 ",
+"degree": 9,
+"fields on": 25,
+"moved from the degree-7 point": 0.17269855805306605,
+"fields changed": 19,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.29840026794406327,
+"top weight": 4.047918248556649e-19,
+"mu GeV": 1363.6862430133733,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 2.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.29840087638364543,
+"top weight": 4.0475027369495817e-19,
+"mu GeV": 1363.6802642768907,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 2.0
+}
+},
+{
+"tag": "climb degree 9 try 140 from try 421 ",
+"degree": 9,
+"fields on": 23,
+"moved from the degree-7 point": 0.25211156871146717,
+"fields changed": 21,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+5.0,
+0.0
+],
+"y_t": 0.1802667896196753,
+"top weight": 2.144097871976436e-08,
+"mu GeV": 1153.9891337751874,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 3.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+5.0,
+0.0
+],
+"y_t": 0.18026678887031528,
+"top weight": 2.9754877967021148e-08,
+"mu GeV": 1153.989128983702,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 3.0
+}
+},
+{
+"tag": "climb degree 9 try 156 from try 421 ",
+"degree": 9,
+"fields on": 23,
+"moved from the degree-7 point": 0.18293994743329686,
+"fields changed": 15,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.348016033561424,
+"top weight": 6.442437136124483e-13,
+"mu GeV": 1252.3874106669284,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 4.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.3480277689116642,
+"top weight": 5.219788789930265e-13,
+"mu GeV": 1253.1983248392537,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 4.0
+}
+},
+{
+"tag": "climb degree 9 try 161 from try 421 ",
+"degree": 9,
+"fields on": 22,
+"moved from the degree-7 point": 0.18458563239096556,
+"fields changed": 18,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+9.0,
+0.0
+],
+"y_t": 6.236120112535417e-05,
+"top weight": 1.0000000000000004,
+"mu GeV": 7.461990447243188e-13,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 4.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+9.0,
+0.0
+],
+"y_t": 5.3488056431322804e-05,
+"top weight": 1.0,
+"mu GeV": 5.207386576503157e-13,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 4.0
+}
+},
+{
+"tag": "climb degree 9 try 175 from try 421 ",
+"degree": 9,
+"fields on": 22,
+"moved from the degree-7 point": 0.25211156871146717,
+"fields changed": 16,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.8908987200000003,
+"top weight": 1.0000000000000002,
+"mu GeV": 4.706689851526642e-07,
+"least coloured GeV": 0.0,
+"least colourless GeV": 1264.4137980747128,
+"items 3 to 13 passed, median": 4.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.8908987200000001,
+"top weight": 1.0,
+"mu GeV": 8.909989456946526e-07,
+"least coloured GeV": 0.0,
+"least colourless GeV": 1265.5238494102578,
+"items 3 to 13 passed, median": 4.0
+}
+},
+{
+"tag": "climb degree 9 try 185 from try 421 ",
+"degree": 9,
+"fields on": 26,
+"moved from the degree-7 point": 0.2420362817734584,
+"fields changed": 20,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+7.0,
+0.0
+],
+"y_t": 3.632144735249923e-15,
+"top weight": 1.0,
+"mu GeV": 4.315487347413504e-11,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 3.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+7.0,
+0.0
+],
+"y_t": 4.497589029785066e-15,
+"top weight": 1.0,
+"mu GeV": 5.7646109288468504e-11,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 3.0
+}
+},
+{
+"tag": "climb degree 9 try 249 from try 421 ",
+"degree": 9,
+"fields on": 23,
+"moved from the degree-7 point": 0.13320802494629722,
+"fields changed": 17,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+9.0,
+0.0
+],
+"y_t": 0.00028600361285045415,
+"top weight": 1.0000000000000004,
+"mu GeV": 5.651962800532164e-13,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 3.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+9.0,
+0.0
+],
+"y_t": 0.0002453092164302089,
+"top weight": 1.0,
+"mu GeV": 5.594068482099706e-13,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 3.0
+}
+},
+{
+"tag": "climb degree 9 try 277 from try 421 ",
+"degree": 9,
+"fields on": 23,
+"moved from the degree-7 point": 0.3167927200839817,
+"fields changed": 21,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+8.0,
+0.0
+],
+"y_t": 3.384086089933295e-17,
+"top weight": 0.9999999999999998,
+"mu GeV": 1.9292433006691708e-13,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 3.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+8.0,
+0.0
+],
+"y_t": 3.384086089933295e-17,
+"top weight": 0.9999999999999998,
+"mu GeV": 1.9292433006691708e-13,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 2.5
+}
+},
+{
+"tag": "climb degree 9 try 278 from try 421 ",
+"degree": 9,
+"fields on": 24,
+"moved from the degree-7 point": 0.18037958423803085,
+"fields changed": 14,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+5.0,
+0.0
+],
+"y_t": 0.3128624588231823,
+"top weight": 1.3959365278615492e-12,
+"mu GeV": 1256.7262261381939,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 4.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+5.0,
+0.0
+],
+"y_t": 0.3128611844471778,
+"top weight": 4.938383821662872e-13,
+"mu GeV": 1256.6001612379719,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 4.0
+}
+},
+{
+"tag": "climb degree 9 try 319 from try 421 ",
+"degree": 9,
+"fields on": 27,
+"moved from the degree-7 point": 0.23116505363069295,
+"fields changed": 15,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.42405101989742566,
+"top weight": 0.1437972085260864,
+"mu GeV": 1186.6696150255389,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 6.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.3234179369554758,
+"top weight": 0.03737674459987049,
+"mu GeV": 1235.2271076993457,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 6.0
+}
+},
+{
+"tag": "climb degree 9 try 387 from try 421 ",
+"degree": 9,
+"fields on": 23,
+"moved from the degree-7 point": 0.27180195695811127,
+"fields changed": 19,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.24024336285920755,
+"top weight": 2.529054716798653e-27,
+"mu GeV": 1392.3504808340401,
+"least coloured GeV": 0.0,
+"least colourless GeV": 3.746779612519723e-10,
+"items 3 to 13 passed, median": 2.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.24024336285920755,
+"top weight": 2.529054716798653e-27,
+"mu GeV": 1392.3504808340401,
+"least coloured GeV": 0.0,
+"least colourless GeV": 3.366307459386612e-10,
+"items 3 to 13 passed, median": 2.0
+}
+},
+{
+"tag": "climb degree 9 try 391 from try 421 ",
+"degree": 9,
+"fields on": 29,
+"moved from the degree-7 point": 0.2314524576061408,
+"fields changed": 17,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.89089872,
+"top weight": 1.0,
+"mu GeV": 1.6355535436999867e-06,
+"least coloured GeV": 0.0,
+"least colourless GeV": 1264.276697621321,
+"items 3 to 13 passed, median": 5.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.8908987199999998,
+"top weight": 0.9999999999999998,
+"mu GeV": 4.343519925002007e-06,
+"least coloured GeV": 0.0,
+"least colourless GeV": 1265.1424467995432,
+"items 3 to 13 passed, median": 5.0
+}
+},
+{
+"tag": "climb degree 9 try 392 from try 421 ",
+"degree": 9,
+"fields on": 23,
+"moved from the degree-7 point": 0.19815075261193182,
+"fields changed": 17,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+8.0,
+0.0
+],
+"y_t": 1.7575193357656456e-06,
+"top weight": 0.9999999999999379,
+"mu GeV": 0.0005699444156445718,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 3.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+8.0,
+0.0
+],
+"y_t": 1.507642907931029e-06,
+"top weight": 0.9999999999999151,
+"mu GeV": 0.0006650800987299391,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 3.0
+}
+},
+{
+"tag": "climb degree 9 try 405 from try 421 ",
+"degree": 9,
+"fields on": 27,
+"moved from the degree-7 point": 0.2509715397667696,
+"fields changed": 15,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+5.0,
+0.0
+],
+"y_t": 0.2887535580199869,
+"top weight": 5.725855274222614e-25,
+"mu GeV": 1363.664460382244,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 4.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+5.0,
+0.0
+],
+"y_t": 0.2887535489948077,
+"top weight": 5.708050075313285e-25,
+"mu GeV": 1363.6648106941839,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 4.0
+}
+},
+{
+"tag": "climb degree 9 try 436 from try 421 ",
+"degree": 9,
+"fields on": 34,
+"moved from the degree-7 point": 0.13320802494629722,
+"fields changed": 12,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.3449527531798736,
+"top weight": 6.336560428809071e-16,
+"mu GeV": 1255.7207903364183,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 4.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.3449460932038556,
+"top weight": 5.695975081876034e-16,
+"mu GeV": 1255.1798105410126,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 4.0
+}
+},
+{
+"tag": "climb degree 9 try 493 from try 421 ",
+"degree": 9,
+"fields on": 25,
+"moved from the degree-7 point": 0.31686260502276375,
+"fields changed": 15,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.8908987200000001,
+"top weight": 1.0,
+"mu GeV": 2.981363113067125e-09,
+"least coloured GeV": 0.0,
+"least colourless GeV": 1265.5954469998032,
+"items 3 to 13 passed, median": 3.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+4.0,
+0.0
+],
+"y_t": 0.89089872,
+"top weight": 1.0,
+"mu GeV": 3.0810969479915657e-09,
+"least coloured GeV": 0.0,
+"least colourless GeV": 1268.5619133571422,
+"items 3 to 13 passed, median": 3.0
+}
+},
+{
+"tag": "climb degree 9 try 517 from try 421 ",
+"degree": 9,
+"fields on": 26,
+"moved from the degree-7 point": 0.20320867427637965,
+"fields changed": 16,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+9.0,
+0.0
+],
+"y_t": 0.030292342954617208,
+"top weight": 0.9825575239712923,
+"mu GeV": 293.62607597895845,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 4.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+9.0,
+0.0
+],
+"y_t": 0.04536952629786026,
+"top weight": 0.9622438669294069,
+"mu GeV": 417.7736488202513,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 4.0
+}
+},
+{
+"tag": "climb degree 9 try 537 from try 421 ",
+"degree": 9,
+"fields on": 22,
+"moved from the degree-7 point": 0.22791981115146026,
+"fields changed": 16,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+9.0,
+0.0
+],
+"y_t": 0.271507087545913,
+"top weight": 5.315623173362165e-07,
+"mu GeV": 1256.152147251137,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 4.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+9.0,
+0.0
+],
+"y_t": 0.2714874988276453,
+"top weight": 4.6961742442235606e-07,
+"mu GeV": 1253.3914020726318,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 3.5
+}
+},
+{
+"tag": "climb degree 9 try 539 from try 421 ",
+"degree": 9,
+"fields on": 26,
+"moved from the degree-7 point": 0.3152750997016983,
+"fields changed": 18,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.8908987200000006,
+"top weight": 1.0000000000000009,
+"mu GeV": 2.1952642873062688e-13,
+"least coloured GeV": 0.0,
+"least colourless GeV": 3.7877933353417885e-11,
+"items 3 to 13 passed, median": 5.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+6.0,
+0.0
+],
+"y_t": 0.8908987200000005,
+"top weight": 1.0000000000000009,
+"mu GeV": 2.1952642873062688e-13,
+"least coloured GeV": 0.0,
+"least colourless GeV": 3.876386314844462e-11,
+"items 3 to 13 passed, median": 4.0
+}
+},
+{
+"tag": "climb degree 9 try 564 from try 421 ",
+"degree": 9,
+"fields on": 26,
+"moved from the degree-7 point": 0.13320802494629722,
+"fields changed": 18,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+9.0,
+0.0
+],
+"y_t": 0.00074331853306359,
+"top weight": 0.00026997982527093975,
+"mu GeV": 1435.115602504027,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 3.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+9.0,
+0.0
+],
+"y_t": 0.0007002699700660187,
+"top weight": 0.00012652878905004074,
+"mu GeV": 1434.9595678331589,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 3.0
+}
+},
+{
+"tag": "climb degree 9 try 581 from try 421 ",
+"degree": 9,
+"fields on": 24,
+"moved from the degree-7 point": 0.13320802494629722,
+"fields changed": 18,
+"law A": {
+"massless pairs: median, fraction of draws with none": [
+7.0,
+0.0
+],
+"y_t": 0.3190409134177519,
+"top weight": 4.830662810073089e-16,
+"mu GeV": 1363.5181271604451,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 2.0
+},
+"law B": {
+"massless pairs: median, fraction of draws with none": [
+7.0,
+0.0
+],
+"y_t": 0.3190401227885584,
+"top weight": 4.761220477898805e-16,
+"mu GeV": 1363.5528678199494,
+"least coloured GeV": 0.0,
+"least colourless GeV": 0.0,
+"items 3 to 13 passed, median": 2.0
+}
+}
+]

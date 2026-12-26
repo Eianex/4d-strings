@@ -1,0 +1,76 @@
+{
+ "note": "Rows of the class-18 table of total degree 5 and 6 by what is now in them.",
+ "quartics of the table recomputed with the same amplitude: number, largest difference": [
+  60,
+  4.637327410961234e-09
+ ],
+ "rows (W or tensors, degree, kind)": [
+  [
+   "W",
+   5,
+   "exact",
+   8
+  ],
+  [
+   "W",
+   5,
+   "monte carlo",
+   2
+  ],
+  [
+   "W",
+   6,
+   "monte carlo",
+   90
+  ],
+  [
+   "W",
+   6,
+   "random",
+   26
+  ],
+  [
+   "W",
+   6,
+   "zero",
+   30
+  ],
+  [
+   "tensors",
+   5,
+   "exact",
+   10
+  ],
+  [
+   "tensors",
+   5,
+   "monte carlo",
+   114
+  ],
+  [
+   "tensors",
+   5,
+   "random",
+   64
+  ],
+  [
+   "tensors",
+   6,
+   "monte carlo",
+   944
+  ],
+  [
+   "tensors",
+   6,
+   "random",
+   756
+  ],
+  [
+   "tensors",
+   6,
+   "zero",
+   138
+  ]
+ ],
+ "rows taken out as zero": 168
+}

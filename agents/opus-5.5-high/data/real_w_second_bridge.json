@@ -1,0 +1,58 @@
+{
+ "largest imaginary part after one phase per root": 0.0,
+ "largest |[E, E^T] - H| on the fields of the table": 1.554312234475219e-14,
+ "links of multiplet 77: all, with a sign from the export": [
+  3,
+  1
+ ],
+ "[E(q), E(p)] = n E(p + q) on the multiplets of the table: n, residual": [
+  -1.0,
+  1.0658141036401503e-14
+ ],
+ "links of multiplet 77 (root, to, from, value)": [
+  [
+   0,
+   195,
+   194,
+   -1.0
+  ],
+  [
+   1,
+   193,
+   194,
+   1.0
+  ],
+  [
+   3,
+   195,
+   193,
+   1.0
+  ]
+ ],
+ "the same relation with multiplet 77 included: residual": 1.0658141036401503e-14,
+ "root matrices of the export over my generators, link by link (one list per root; one number = equal up to that sign)": [
+  [
+   [
+    1.0
+   ]
+  ],
+  [
+   [
+    1.0
+   ]
+  ],
+  [
+   [
+    1.0
+   ]
+  ]
+ ],
+ "entries": [
+  123,
+  537
+ ],
+ "exact coefficients of W on the 49 rebuilt from this table against the export: monomials, largest difference": [
+  25,
+  4.8713781897191666e-09
+ ]
+}

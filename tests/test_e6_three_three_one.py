@@ -2552,3 +2552,1095 @@ def test_r7090_r7107_filters_of_the_78_contents():
     majorana = {(i, j) for i in range(3) for j in range(3)
                 if (lepton[i] + lepton[j] + 2 * hu) % 4 == 0}
     assert not any((i == 0) != (j == 0) for i, j in charged | majorana)
+
+
+def test_r7200_r7208_the_169_entries():
+    """157 distinct contents, 17 with an exact Z3 and 61 with parity only; the disputed forces."""
+    t = _stored("a2cubed_filters_all")
+
+    def force(k, floor):
+        for tag in ("", ", light vector"):
+            z = t[k]["forces"].get(floor + tag, {})
+            if z.get("miss at 1 TeV", 9) <= 0.5:
+                return (z["chosen"][0] if z["chosen"] else 99), bool(tag)
+        return None
+
+    def flat(k, names):
+        return any(
+            s.startswith("D = 0")
+            and ", top" in s
+            and (n != "B+L-2Y" or int(s.split("net ")[1]) > 0)
+            for n in names
+            for s in t[k]["symmetries"].get(n, {})
+        )
+
+    kinds = {}
+    for k, r in t.items():
+        ch = sorted(
+            (n, z, x["characters"]) for n, s in r["symmetries"].items() for z, x in s.items()
+        )
+        y = r["yukawas"]
+        kinds.setdefault(
+            json.dumps([r["signature"]["fine"], y["Q, u, H_u"], y["couplings"], y["y_t / g"], ch]),
+            k,
+        )
+    strong = {k for k in t if force(k, "protected") and flat(k, ("baryon triality", "B+L-2Y"))}
+    weak = {k for k in t if k not in strong and force(k, "parity") and flat(k, ("matter parity",))}
+    first = set(kinds.values())
+    assert (len(t), len(first), len(strong), len(strong & first)) == (169, 157, 17, 17)
+    assert (len(weak), len(weak & first)) == (65, 61)
+    assert {k for k in strong if k.isdigit()} == {"27", "37", "40", "47", "51", "55", "65"}
+    few = {k for k in t if (z := force(k, "parity")) and z[0] <= 4 and not z[1]}
+    assert len(few) == 12 and all(
+        {"8", "(2, 0, 0, -2)"} & set(t[k]["forces"]["pairs"]) for k in few
+    )
+    # same misses as wide-proton once d and u weigh 1e16 GeV: the disagreement is the floor
+    other = _stored("wide_proton_table")["wide"]
+    for k in ("7F5B675CA9CA", "1D979620E344", "EE9FA312E5A0", "FC476E787E1E"):
+        hard, soft = (
+            other[k]["miss in 1/alpha at m_S = 1e3, 1e10, 1e12 GeV"][f"d, u >= {x}"][0]
+            for x in ("1e16", "1e4")
+        )
+        f = t[k]["forces"]
+        assert abs(f["parity"]["miss at 1 TeV"] - hard) < 0.02 and hard > 0.5
+        assert f["protected"]["miss at 1 TeV"] == soft == 0
+    reach = _stored("a2cubed_filters_reach")["65 Z3"]
+    assert len(reach) == 12
+    assert min(sum(x["without mass up to K vevs"]["6"].values()) for x in reach) >= 6
+
+
+def test_r7150_r7175_wide_check():
+    """Spectra of the wide contents in a second engine; what is wrong with the old lists."""
+    c = _stored("wide_check_all")["contents"]
+    old = [x for x in c if x["list"] == "a2cubed_wide.json"]
+    assert (len(c), len(old)) == (110, 85)
+    assert all(x["spectrum"] == "holds" and x["states that differ"] == 0 for x in c)
+    point = [x["published point"] for x in old]
+    assert all(p["Cartan D = 0"] for p in point)
+    assert sum(not p["hidden root D = 0"] for p in point) == 44
+    good = {x["key"] for x in old if x["published point"]["good: every D = 0 and only the SM left"]}
+    assert good == {"42CA9A871CA8", "5AFAC9B1DAB2", "06BE47E2E969", "666CD70FC01D"}
+    rule = "coupled H_u [sector, rank, entries], all rules"
+    lost = {x["key"] for x in old if not any(h[1] == 1 for h in x[rule])}
+    assert len(lost) == 11 and sum(not x[rule] for x in old) == 5
+    every = [m for m in _stored("a2cubed_wide")["models"] if "exact point" in m["D-flat (F3)"]]
+    assert {
+        m["key"] for m in every if m["D-flat (F3)"]["exact point satisfies"] != "Cartan D = 0 only"
+    } == good
+    six = _stored("wide_check_flat")
+    bad = {
+        k
+        for k, x in six.items()
+        if not x["a choice of fields with every root part of D zero exists"]
+    }
+    assert bad == {"C14C91A0588D", "551D40AD725A", "2AD64AE1B09D"}
+
+
+def test_r7050_r7056_content_28_vacua():
+    """Best vacuum of content 28: V = 0 at degree 8; it moves at degree 9."""
+    v = _stored("a2cubed_28_joint_vacua")
+    seven, best = v["V24, seed 1, degree 7"], v["V24, seed 1, degree 8 (best)"]
+    assert max(seven["V"], best["V"]) < 1e-30 and len(best["v"]) == 67
+    assert sum(abs(complex(*z)) > 1e-12 for z in best["v"]) == 44
+    draws = [d for d in best["draws of masses"] if not d["seen by the walk"]]
+    assert len(draws) == 12 and all(sum(d["light"].values()) == 0 for d in draws)
+    forces = sorted(d["forces"] for d in draws)
+    assert 0.5 < forces[0] and 5.5 < (forces[5] + forces[6]) / 2 < 7
+    moves = [next(h["largest shift"] for h in x["higher degree"]) for x in (seven, best)]
+    assert 0.2 < moves[0] < 0.26 and 0.06 < moves[1] < 0.08
+
+
+def test_r6890_r6979_wide_tests_and_proton():
+    """Force counts of the 91, the exact answers of the programmes, and the recount of the 25."""
+    t = _stored("wide_proton_table")
+    miss = [x["miss in 1/alpha at m_S = 1e3, 1e10, 1e12 GeV"] for x in t["wide"].values()]
+    fits = [
+        [
+            min(m.get(f, [9])) <= 0.5
+            for f in (
+                "d, u >= 1e16",
+                "d, u >= 1e4",
+                "light vector too, d, u >= 1e16",
+                "light vector too, d, u >= 1e4",
+            )
+        ]
+        for m in miss
+    ]
+    first = [next((i for i, b in enumerate([f[0], f[1], f[2] or f[3]]) if b), 3) for f in fits]
+    assert [first.count(i) for i in range(4)] == [37, 18, 21, 15]
+    answers = _stored("wide_proton_sets")["answers of the programme"]
+    for key in ("27", "37", "51", "7F5B675CA9CA"):
+        assert {a["answer"] for a in answers if a["key"] == key and a["massless"] == "every"} == {
+            "impossible"
+        }
+        assert any(
+            a["answer"] == "found" for a in answers if a["key"] == key and a["massless"] == "low"
+        )
+    full = {
+        r["content"]
+        for r in t["recount of R6840 sets"]
+        if not r["pairs without mass"] and r["ranks up, down, lepton"] == [3, 3, 3]
+    }
+    assert full | {37} == {16, 18, 22, 27, 32, 37, 51}  # the set of 37 is new, in wide_proton_sets
+    w = _stored("wide_tests")
+    assert len(w["test 0"]) == 55 and all(x["test 0"] for x in w["test 0"])
+    assert not any(x["passes to degree 5"] for x in w["F terms"])
+    assert (
+        w["check of the walked vacuum of a2cubed-filters-91 @ 38d23f96"]["C1 terms of W"]["mine"]
+        == 597
+    )
+
+
+def test_r6990_r7139_b8cdd4279da2():
+    """Four sets of B8CDD4279DA2: lone F terms, second Q pair, forces; thresholds of b8-hidden."""
+    s = {x["name"]: x for x in _stored("protected_two_sets")}
+    assert {k: x["orders"]["Q"] for k, x in s.items()} == {
+        "mu8": [1, 3],
+        "mu10": [1, 3],
+        "mu11": [1, 3],
+        "F_masses": [1, 8],
+    }
+    assert [
+        len(s[k]["of them with a single term"]) for k in ("mu8", "mu10", "mu11", "F_masses")
+    ] == [11, 11, 13, 0]
+    assert all(
+        x["D residual with all generators"] < 1e-12
+        and x["generators left"] == 0
+        and not x["extra pairs without mass"]
+        for x in s.values()
+    )
+    b = _stored("b8_thresholds")["formula b8 0:0:0:0"]
+    assert [round(x, 5) for x in b["Delta/k"][:3]] == [-7.79886, -7.59485, -7.98617]
+    free = _stored("b8_forces")["free"]
+    assert all(
+        free[f"colour >= 2.5 TeV, 2 loop, m_S 1e+{i:02d}"]["miss"] < 1e-3 for i in range(3, 13)
+    )
+
+
+def test_r6870_r6875_contents_5_27_and_51():
+    """Stored sets of contents 5, 27 and 51: vevs, order of mu, and what stays massless."""
+    five = _stored("a2cubed_5_forces")
+    assert abs(five["e4"]["1e3 to 1e4"]["0"]["miss"] - 0.484) < 1e-3
+    assert len(_stored("a2cubed_5_sets")["e4"]["vevs"]) == 15
+    a, b = _stored("a2cubed_51_sets")["content 51"]
+    assert (a["vevs"], b["vevs"], a["orders"]["mu"], b["orders"]["mu"]) == (
+        36,
+        32,
+        60,
+        60,
+    )  # 60: never
+    assert (
+        max(max(a["orders"][t]) for t in "dLeuW") < 60 == a["orders"]["up"][2]
+        and max(b["orders"]["e"]) == 60
+    )
+    late, _, never = _stored("a2cubed_27_sets")["sets"]
+    assert (late["vevs"], late["mu order"], never["mu order"]) == (26, 11, None)
+    assert max(never["orders"]["d"]) == max(never["orders"]["e"]) == 60
+    assert all(Fr(x) > 0 for x in a["|v|^2"])
+
+
+def _lines(name):
+    from pathlib import Path
+
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    return [json.loads(x) for x in (root / f"{name}.jsonl").read_text().splitlines()]
+
+
+def test_r7110_r7367_no_symmetry_forbids_mu():
+    """The sum over all fields, the search over Z_N charges and the example with a gap."""
+    # columns: 2 T_3, 2 T_2, 2 sum Y^2 of one multiplet; the weights remove levels (2, 2, 10/3)
+    index = {
+        "Q": (2, 3, Fr(1, 3)), "u": (1, 0, Fr(8, 3)), "d": (1, 0, Fr(2, 3)), "L": (0, 1, 1),
+        "e": (0, 0, 2), "octet": (6, 0, 0), "triplet": (0, 4, 0), "X": (2, 3, Fr(25, 3)),
+    }  # fmt: skip
+    c = {f: (b + y - Fr(8, 3) * a) / 2 for f, (a, b, y) in index.items()}
+    assert c == {"Q": -1, "u": 0, "d": -1, "L": 1, "e": 1, "octet": -8, "triplet": 2, "X": 3}
+    # stored exhaustive search over the charge sums: ordinary symmetries never forbid mu
+    search = [x for x in _stored("mu_nogo_check")["search"] if " ordinary: " in x]
+    assert len(search) == 23 and all("mu forbidden 0;" in x for x in search)
+    assert all("exceptions to 'forbidden iff 3W != 0': 0;" in x for x in search)
+    rows = _lines("mu_nogo_identity")
+    assert len(rows) == 169 and all(r["zero"] and r["Phi on the U(1)s is zero"] for r in rows)
+    sets = [s for s in _lines("mu_nogo_sets") if s["every L forbidden, exact"]]
+    assert [(s["content"], s["vevs"]) for s in sets] == [
+        ("51", 63), ("51", 58), ("551D40AD725A", 53)
+    ]  # fmt: skip
+    assert all(s["D = 0 exact"] and s["missing"] > 0 for s in sets)
+    # the gap: vevs of charge 10 and 15 never reach the 5 that mu needs
+    q, u, d, lep, e, hu, hd = -32, 38, (31, 21, 21), 96, (-97, -97, -112), -6, 1
+    reach = {10 * a + 15 * b for a in range(9) for b in range(9)}
+    assert q + u + hu == 0 and all(-(q + x + hd) in reach for x in d)
+    assert all(-(lep + x + hd) in reach for x in e) and -(hu + hd) == 5 not in reach
+    assert 3 * (2 * q + u) + sum(d) == 3 * (3 * q + lep) + hu + hd == -5
+
+
+def test_r7190_r7196_content_37():
+    """Neutrinos by counting, the programme with F = 0 and the next degree of W in content 37."""
+    c = [x for x in _stored("a2cubed_37_classes")["classes"] if x["D-flat"]]
+    net = [x["net N (charge 2 minus charge 1)"] for x in c]
+    assert (len(c), net.count(3), all((n - 3) % 9 == 0 for n in net)) == (8, 1, True)
+    _, one, two = c[1]["singlets with charge 0, 1, 2"]
+    assert (one, two) == (39, 33) and one + 3 - two == 9  # 3 neutrinos join the 39: 9 massless
+    v = _stored("a2cubed_37_vacua")
+    assert {(p["F up to degree"], p["answer"]) for p in v["integer programme"]} == {
+        (6, "impossible"), (7, "found")
+    }  # fmt: skip
+    old = _stored("wide_proton_sets")["answers with F-terms (wide_proton_fterm.py)"]
+    assert {(p["KF"], p["answer"]) for p in old if p["key"] == "37" and p["KF"] >= 5} == {
+        (5, "impossible"), (6, "found")
+    }  # fmt: skip  # KF vevs besides the field: degree KF + 1
+    assert len(v["walked vacua"]) == 6 and all(
+        {"db d", "H L"} <= set(p["study"]["pairs without mass"]) for p in v["walked vacua"]
+    )
+    moved = [p["moved, relative"] for p in v["next degree of W"]]
+    assert len(moved) == 22 and min(moved) > 0.21
+
+
+def test_r7140_r7144_wide_hexality():
+    """No wide content and no model of wide2 has proton hexality."""
+    h = _stored("wide_hexality_summary")
+    assert [sum(x["list"] == k for x in h.values()) for k in ("wide", "wide2")] == [91, 25]
+    assert not any(x["hexality"] for x in h.values())
+    assert {k: x["products with good charges"] for k, x in h.items()
+            if x["products with good charges"]} == {
+        "C14C91A0588D": 4536, "2AD64AE1B09D": 4, "CAE4CEBD2AE1": 216, "5FFD60EB0115": 1080
+    }  # fmt: skip
+
+
+def test_r7120_r7125_and_r6900_r6909_right_handed_vector():
+    """Covectors of the stored sets with SU(2)_R, and the d pair that weighs only through v_R."""
+    data = _stored("light_vector_sets")
+    assert set(data) == {"0:2:1", "847A0ABC2637"}
+    fit, rank3 = data["0:2:1"]["sets"][:2]
+    assert fit["pairs at v_R eps^k"] == [["d", 4]] and rank3["pairs at v_R eps^k"] == [["d", 3]]
+    assert fit["forces"]["miss"] < 0.5 < rank3["forces"]["miss"]
+    assert 1e12 < fit["forces"]["v_R GeV"] < 1e13
+
+
+def test_r7160_r7166_and_r7300_r7308_baryon_triality():
+    """Classes of the two contents, the doublet 73.2 and the 33-field set of 9096D4D703C8."""
+    y = _stored("alist_higgs")
+    assert [round(y[k]["y_t / g"], 3) for k in ("C14C91A0588D", "9096D4D703C8")] == [1.122, 1.26]
+    classes = _stored("triality_bounds_classes")
+    assert [x["net N"] for x in classes["9096D4D703C8"]] == [0, -9, -9, -18]
+    assert [x["net N"] for x in classes["C14C91A0588D"]] == [0, 0, 0]
+    first = [x for x in _lines("triality_bounds_first") if x["entry"].startswith("73.2,")]
+    assert {x["class"] for x in first} == {0, 1, 2}
+    assert all(x["first order"] is None and x["searched"][1] == 10 for x in first)
+    for name, fields in (("triality_bounds_set_9096", 33), ("triality_bounds_set_9096_b", 33)):
+        s = _stored(name)
+        assert len(s["set"]) == fields and s["Cartan left (4 = Standard Model)"] == 4
+        assert s["discrete group left"] == [3] and s["root combinations left, of"][0] == 0
+        assert all(Fr(x) > 0 for x in s["|v|^2, units 1/(48 pi^2 alpha')"])
+
+
+def test_r7340_r7344_contents_27_and_47():
+    """Characters with net 0 and D = 0, and the 33-field set of content 27."""
+    good = {}
+    for n in (27, 47):
+        rows = _stored(f"triality_old_classes_{n}")["characters"]
+        good[n] = sum(r["net"] == 0 and r["D = 0, one component each"] for r in rows)
+    assert good == {27: 3, 47: 24}
+    s = _stored("triality_old_sets")[0]
+    assert len(s["fields"]) == 33 and all(Fr(x) > 0 for x in s["|v|^2 exact"])
+    assert s["pairs without mass"] == {} and s["roots left"] == 0 and s["group"] == [3]
+    assert not s["first orders on components"]["mu of the top's H_u"]["by order"]
+
+
+def test_r7020_r7025_content_28_protection():
+    """Ranks by charges in the protected set of content 28, and the sets with a late mu."""
+    d = _stored("a2cubed_28_cone")
+    key = "by charges, any order"
+    old = d["parity_light_higgs_31"]["ranks by order"][key]
+    assert (old["up"], old["down"], old["lepton"], old["mu entries of the top H_u"]) == (2, 2, 3, 0)
+    late = d["all by 5 vevs, mu first at 8"]["ranks by order"]
+    assert [late["5"][k] for k in ("up", "down", "lepton", "d even", "d odd")] == [3, 3, 3, 7, 2]
+    assert late["7"]["mu entries of the top H_u"] == 0 < late["8"]["mu entries of the top H_u"]
+
+
+def test_r7210_r7216_walks_in_b8cdd4279da2():
+    """Every stored vacuum keeps a Q, d or L pair without mass, or its V is not below 1e-30."""
+    v = _stored("a2cubed_b8_walk_vacua")
+    seen = 0
+    for name, group in v.items():
+        if not name.startswith("solved vacua"):
+            continue
+        for x in group.values():
+            low = min(m for t in "QdL" for m in x["draws of masses"][0][t])
+            assert x["V"] < 1e-24 and low < 1e-9
+            seen += 1
+    assert seen >= 15
+
+
+def test_r7220_r7228_walks_in_the_short_list():
+    """Degree-7 vacua of C14C91A0588D: solved, all pairs massive, and far from stable."""
+    v = _stored("a2cubed_alist_vacua")
+    assert len(v) == 5 and all(x["V"] < 1e-29 and x["rank"] == 14 for x in v.values())
+    assert all(x["net N"] == 3 and x["broken generators"] == [18, 18] for x in v.values())
+    for x in v.values():
+        assert all(m > 1e-12 for d in x["draws of masses"] for t in "QdeL" for m in d[t])
+        assert all(h["largest shift"] > 0.2 for h in x["higher degree"] if h["degree"] == 8)
+    f = _stored("a2cubed_alist_flatcheck")
+    assert len(f) == 43 and all(x["exact Cartan D = 0"] and x["rank"] == x["of"] for x in f)
+    alive = {
+        r["key"]
+        for r in _lines("a2cubed_alist_ceiling_8")
+        if not r["fallen"]
+    }
+    assert alive == {"7F5B675CA9CA", "FC476E787E1E"}
+
+
+def test_r7430_r7431_power_of_the_tests():
+    """Shares stored by the scoreboard: which force tests an invented content passes by chance."""
+    d = _stored("scoreboard_power")
+    wide = {k: v["pass"] for k, v in d["invented, wide"]["shares"].items()}
+    assert wide["free, colour floor 2.5 TeV"] == 684 and wide["free, d and u >= 1e16 GeV"] == 321
+    assert wide["natural orders, eps and m_S only"] == 15
+    real = {k: (v["pass"], v["of"]) for k, v in d["a2cubed"]["shares"].items()}
+    assert real["cubic top"] == (40, 74) and real["Z3 with D = 0 and good net N"] == (14, 74)
+
+
+def test_r7230_r7234_quartic_coefficients():
+    """The 563 stored quartic coefficients of content 28: zeros, form and sizes."""
+    d = _stored("higher_couplings_28")
+    unit = d["summary"]["unit Lambda = Gamma(1/3)^3 / (2 sqrt3 Gamma(2/3)^3)"]
+    rows = d["lambda"]
+    zero = [r for r in rows if r[1] == 0]
+    assert (len(rows), len(zero)) == (563, 151)
+    sizes = [unit * 2 ** (n / 6) for _, sign, n in rows if sign]
+    assert abs(min(sizes) - 0.7903) < 1e-3 and abs(max(sizes) - 2.509) < 1e-3
+    five = _stored("higher_couplings_28_five")
+    exact = five["exact, no twist fields"]
+    assert (len(exact), sum(abs(v) < 1e-9 for _, v in exact)) == (392, 176)
+    assert _stored("higher_couplings_2")["warning"].startswith("Gauge (Ward) control FAILS")
+
+
+def test_r7500_r7507_half_turn_of_content_28():
+    """The stored phases of the half turn allow every non-zero quartic and forbid 138 zeros."""
+    d = _stored("a2cubed_28_z4r")
+    phase = [Fr(x) for x in d["half turn"]["phase"]]
+    image = d["half turn"]["image"]
+    assert len(phase) == 263 and all(image[image[i]] == i for i in range(263))
+    assert sum(i != k for k, i in enumerate(image)) == 20
+    rows = _stored("higher_couplings_28")["lambda"]
+    size = {tuple(f): (s, n) for f, s, n in rows}
+    forbidden = 0
+    for f, (sign, n) in size.items():
+        g = tuple(sorted(image[i] for i in f))
+        shift = (sum(phase[i] for i in f) - Fr(1, 2)) % 1
+        if g == f:
+            assert sign == 0 or shift == 0
+            forbidden += shift != 0
+        elif g in size:
+            assert (sign == 0) == (size[g][0] == 0) and n == size[g][1]
+    assert forbidden == 138
+    walked = d["physics"]["walked w1"] + d["physics"]["walked w2"]
+    assert all(r["V"] < 1e-30 and r["k"] == 10 for r in walked)
+
+
+def test_r7026_r7029_content_28_with_one_chosen_number():
+    """Shifts of the vevs from degree to degree of W in the stored branches."""
+    d = _stored("a2cubed_28_tuned")
+    assert len(d) == 32
+    vacua = [v for b in d.values() for v in b["vacua"]]
+    assert all(v["V"] < 1e-30 for v in vacua)
+    last = [s["largest"] for b in d.values() for s in b["shifts"] if s["to degree"] == 9]
+    ninth = [b for b in d.values() if any(v["degree"] == 9 for v in b["vacua"])]
+    assert len(ninth) == 27 and min(last) < 1e-3 and 0.01 < sorted(last)[len(last) // 2] < 0.04
+
+
+def test_r7380_r7386_half_turns_of_one_plane():
+    """Counts of the exact lattice test and the 50 models with field phases."""
+    d = _stored("plane_exchange")
+    yes = Counter(x["list"] for x in d["exact test"] if x["W -> -W"])
+    kept = Counter(x["list"] for x in d["exact test"] if x["SM frame kept"])
+    names = ("78", "91", "wide-2 first 25", "wide-2 second 70")
+    assert [yes[n] for n in names] == [51, 28, 14, 17]
+    assert [kept[n] for n in names] == [49, 23, 3, 6]
+    assert all(x["W -> -W"] for x in d["exact test"] if x["by construction"])
+    fields = d["models with the symmetry by construction"]
+    assert len(fields) == 50 and all(x["ten anomaly conditions"] for x in fields)
+    e16 = next(x for x in d["exact test"] if x["key"] == "E16B8B00F3E2")
+    assert e16["case"] == "20" and e16["by construction"]
+
+
+def test_r7240_r7246_right_handed_vector_with_exact_z3():
+    """Survey of 306 contents: both steps, and an exact Z3 that protects the proton."""
+    rows = _lines("lr_protected_survey")
+    assert len(rows) == 306
+    both = [
+        x
+        for x in rows
+        if any(s.get("Cartan") and min(s.get("chi +, -", [0])) > 0 for s in x["step 1"])
+    ]
+    assert len(both) == 199
+    good = {
+        x["name"]
+        for x in rows
+        for s in x["step 1"]
+        for z in ("Z3 B+L-2Y", "Z3 baryon triality")
+        if s.get("symmetries", {}).get(z, {}).get("both steps, flat", 0)
+    }
+    assert len(good) == 35 and {"C14C91A0588D", "7F5B675CA9CA"} <= good
+    assert all(v["V"] < 1e-30 for v in _stored("lr_protected_vacua").values())
+
+
+def test_r6940_r6948_wide_2_lists():
+    """The three lists of wide-2 and its two best contents."""
+    names = ("wide2", "wide2_b", "wide2_c")
+    lists = [_stored(n)["models"] for n in names]
+    assert [len(x) for x in lists] == [70, 39, 181]
+    models = {m["key"]: m for x in lists for m in x}
+    assert len(models) == 290
+    for key in ("E7640B694C90", "FB6C0481D80E"):
+        m = models[key]
+        assert (m["case"], m["kind"], m["P"], m["m"], m["extra vectors"]) == (13, "S", 13, 0, "")
+
+
+def test_r7250_r7255_walks_in_b565d9970a05():
+    """Ceiling of the 35 classes and the five solved vacua, none with a top."""
+    rows = [r for r in _stored("b565_ceiling")]
+    assert len(rows) == 35 and sum(r["characters"] for r in rows) == 142
+    alive = [r for r in rows if not r["fallen"]]
+    assert (len(alive), sum(r["characters"] for r in alive)) == (25, 116)
+    v = _stored("b565_vacua")
+    assert len(v) == 5 and all(x["V"] < 1e-30 and x["rank"] == 14 for x in v.values())
+    assert all(x["broken generators"] == [16, 16] for x in v.values())
+
+
+def test_r7320_r7328_one_tuned_doublet():
+    """Solved vacua of B8CDD4279DA2, 551D40AD725A solved again, and the invented contents."""
+    vacua = _stored("tuned_higgs_b8_vacua")["vacua"]
+    assert len(vacua) == 12 and all(x["V"] < 1e-30 for x in vacua)
+    tunable = [x for x in vacua if x["tunable"]]
+    assert len(tunable) == 11 and all(x["pass"]["5 masses"] == 0 for x in tunable)
+    d = _stored("tuned_higgs_551d")
+    assert d["V after Newton"] < 1e-31 and d["tunable"] == 0 and d["5 to 7 together"] == 0.17
+    invented = _stored("tuned_higgs_invent")
+    assert len(invented) == 300 and sum(x["tunable"] > 0 for x in invented) == 188
+    assert sum(x["5 to 7"] >= 0.01 for x in invented if x["tunable"]) == 9
+    assert not any(x["5 to 8"] for x in invented if x["tunable"])
+
+
+def test_r7370_r7374_protected_top_higgs_with_everything_massive():
+    """The 72 complete sets, and that none of them passes the necessary F condition."""
+    sets = _lines("zero_scan_sets")
+    assert len(sets) == 72
+    assert all(s["M"] == 0 and s["light ranks"] == [3, 3, 3] for s in sets)
+    assert all(s["D = 0 (Cartan)"] and s["H_u L forbidden for every L"] for s in sets)
+    assert sum(r["M"] == 0 for r in _lines("zero_scan_rules")) == 70
+    vacuum = _lines("zero_scan_vacuum")
+    assert len(vacuum) == 72 and all(r["single terms at the last cut"] for r in vacuum)
+
+
+def test_r7310_r7316_filters_of_wide_2():
+    """The 25 models in the filter table, and the hidden groups that admit a race."""
+    assert len(_stored("wide2_filters")) == 25
+    key = "every product of two factors or more with different exponents"
+    race = {x["key"]: len(x[key]) for x in _lines("wide2_filters_hidden")}
+    assert len(race) == 13 and sum(n == 0 for n in race.values()) == 9
+    assert race["F496932F3E68"] == 5 and race["E62FC0CF2572"] == 0
+
+
+def test_r7260_r7268_hidden_condensates():
+    """Classes of the 104 contents, and W at the 66 stored vacua of contents 28 and B565."""
+    t = _stored("hidden_condense_table")
+    rows = t["table"]["protect"]
+    kinds = Counter((r["symmetry"], r["class"]) for r in rows)
+    assert len(rows) == 104 and not any(r["class"] == "I" for r in rows)
+    assert kinds[("Z3", "IV")] == 17 and kinds[("Z3", "II")] == 1
+    assert kinds[("parity", "II")] == 29 and kinds[("parity", "IV")] == 45
+    assert Counter(r["class"] for r in t["table"]["none"]) == {"II": 56, "IV": 34, "III": 14}
+    assert all(m["fields without gauge charge"] == 0 for m in t["moduli"].values())
+    vacua = [x for x in _stored("hidden_condense_vacua")["vacua"].values() if "|W|" in x]
+    assert len(vacua) == 66 and max(x["|W|"] for x in vacua) < 2e-18
+    assert sum(x["vevs on, terms, weight with W = 1"][2] for x in vacua) == 62
+    alone = "one condensate alone, V has a minimum for x in 0.5 to 14"
+    assert _stored("hidden_condense_min")["control"][alone] is False
+
+
+def test_r7420_r7427_light_pairs_with_an_exact_symmetry():
+    """Scan of 278 models: 232 with a cubic top, 153 with a character that passes."""
+    scan = _lines("light_pairs_scan")
+    assert len(scan) == 278 and sum(bool(x["cubic top"]) for x in scan) == 232
+    assert sum(bool(x["good"]) for x in scan) == 153
+    forces = _stored("light_pairs_forces")
+    chosen, miss = forces["551D40AD725A"]["sets"]["R | Q | equal families | Z3"][1::2]
+    assert chosen == ["octet"] and miss < 0.5
+
+
+def test_r7440_r7446_z4r_in_e16b8b00f3e2():
+    """Stored phases, the eight clean sets of 29 vevs and 22 equations, and the certificates."""
+    d = _stored("z4r_e16b")
+    e = d["E16B8B00F3E2"]
+    assert len(e["eta"]) == 219 and all(e["image"][e["image"][i]] == i for i in range(219))
+    assert len(e["clean gammas"]) == 8
+    assert all((len(g["vevs"]), len(g["equations"])) == (29, 22) for g in e["clean gammas"])
+    assert len(d["content 10"]["clean gammas"]) == 6
+    assert all(c["result"] == "complete" for c in d["certificate, any order"].values())
+    left = d["content 10, gamma 0, surviving set"]
+    assert (len(left["on"]), len(left["active"]), left["excess"]) == (25, 14, 0)
+
+
+def test_r7450_r7458_set_of_e62fc0cf2572():
+    """The 37-vev set, its certificate to degree 8 and the eleven stored trees."""
+    c = _stored("e62f_set_certificate")
+    assert (c["char"], c["degree of W"], c["terms of W fully on"]) == (18, 8, 0)
+    assert len(c["|v|^2 / XI"]) == 37 and len(c["F equations: terms"]) == 19
+    assert all(Fr(x) > 0 for x in c["|v|^2 / XI"].values())
+    trees = {(x["char"], x["deg"], x["what"]): x["result"] for x in _lines("e62f_set_trees")}
+    assert all(trees[(ch, 6, w)] == "impossible" for ch, w in ((18, "MYFGmDC"), (24, "MYFGmDC")))
+    assert all(trees[(22, k, "MYFGmD")] == "impossible" for k in (6, 7, 8))
+    assert trees[(18, 8, "MYFGmDC")] == "found" and trees[(18, 8, "MYFGmDCZ")] == "impossible"
+    points = _lines("e62f_set_points")
+    assert len(points) == 2 and all(float(p["V"]) < 1e-130 and len(p["set"]) == 37 for p in points)
+
+
+def test_r7540_r7547_second_code_for_e62fc0cf2572():
+    """Five draws solved at degree 8 and 9, four at degree 10, with a second code."""
+    d = _stored("e62f_check")
+    draws = range(1, 6)
+    v = {(s, k): float(d[f"point seed {s} degree {k}"]["V"]) for s in draws for k in (8, 9, 10)}
+    assert all(v[(s, k)] < 1e-150 for s in range(1, 6) for k in (8, 9))
+    assert sum(v[(s, 10)] < 1e-50 for s in range(1, 6)) == 4 and v[(4, 10)] > 1e-30
+    light = d["physics seed 1 degree 9 vevs 7"]["light"]
+    assert (light["d"], light["db"], light["Q"], light["Hu"], light["Hd"]) == (5, 2, 3, 1, 1)
+
+
+def test_r7510_r7516_top_and_massive_pairs_in_b565d9970a05():
+    """Two certified vacua of class 18 at degree 8, with the top and what fails."""
+    v = _stored("b565_top_rule_vacua")
+    assert len(v) == 2
+    for x in v.values():
+        cert = x["certified"]
+        assert cert["V"] < 1e-59 and cert["relative residual"] < 1e-8
+        m = cert["medians"]
+        assert m["y_t"] == 0.79 and m["top weight"] == 1.0 and m["forces"] >= 3.0
+        assert m["up/top"] < 1e-12
+    assert len(_lines("b565_top_rule_sets")) == 27
+
+
+def test_r7520_r7527_hidden_su3_of_551d40ad725a():
+    """No W -> -W rule, 28 refined vacua with W_0 = 0, and 15 vacua with W_0 at large vevs."""
+    s = _stored("su3_551d_symmetry")
+    assert s["result"]["det -1"] == 0 and s["models of the case"] == 50
+    assert len(s["of them with W -> -W"]) == 4
+    d = _stored("su3_551d_vacua")
+    walked = list(d["walked vacua, quadruple precision"].values())
+    fine = [x for x in walked if x["V"] < 1e-50]
+    assert (len(walked), len(fine)) == (36, 28)
+    assert max(x["|W_0|"] for x in fine) < 2e-30 and all(x["after"]["massless"] for x in fine)
+    count = lambda m: sum(m.values())  # noqa: E731
+    more = [x for x in fine if count(x["after"]["massless"]) > count(x["massless before"])]
+    assert len(more) == 14
+    big = [x for b in d["every field on, W_0 not zero"].values() for x in b["vacua"]]
+    assert len(big) == 15 and min(x["largest vev"] for x in big) > 1.0
+    assert all(k.endswith(("1", "2")) for k in d["order-3 R character"])
+
+
+def test_r7530_r7537_stored_vacua_in_quadruple_precision():
+    """Verdicts of the 144 stored vacua, and the unbroken hidden generator of C14C91A0588D."""
+    d = _stored("vacua_recheck")
+    verdict = Counter((k.split(" |")[0], x["verdict"]) for k, x in d.items())
+    assert len(d) == 144
+    assert [verdict[("Contenido 28", w)] for w in ("holds", "changes", "falls")] == [37, 53, 5]
+    assert [verdict[("B565D9970A05", w)] for w in ("holds", "changes", "falls")] == [1, 3, 1]
+    assert [verdict[("B8CDD4279DA2", w)] for w in ("holds", "changes", "falls")] == [12, 18, 6]
+    c14 = [x for k, x in d.items() if k.startswith("C14C91A0588D")]
+    assert len(c14) == 7 and all(x["generators, unbroken"][1] == 1 for x in c14)
+    held = [x for x in d.values() if x["verdict"] != "falls"]
+    assert all(x["V refined"] < 1e-50 for x in held)
+    best = d["Contenido 28 | joint: V24, seed 1, degree 8 (best)"]
+    assert best["verdict"] == "holds" and best["V refined"] < 1e-68
+    new = _stored("vacua_recheck_28")["vacua"]
+    assert new["best of degree 9"]["V refined"] < 1e-50 and new["best of degree 9"]["rank"] == 11
+    assert new["best of degree 9"]["numbers"]["massless"] == {"sextet": 1}
+
+
+def test_r7460_r7467_hidden_invariants_of_e62fc0cf2572():
+    """Monomials-off trees of the three classes: the two finished ones leave no set."""
+    rows = _lines("hidden_invariants_trees")
+    assert len(rows) == 6 and {x["char"] for x in rows} >= {18, 24}
+    done = [x for x in rows if x["result"] != "time"]
+    assert done and all("nodes" in x for x in rows)
+
+
+def test_r7470_r7475_clean_z4r_scan():
+    """26 contents with the half turn by construction: 24 have no clean order-4 symmetry."""
+    rows = _lines("z4r_scan")
+    assert len(rows) == 26
+    assert all(x["phases: relations, violated, violated by a half"][1:] == [0, 0] for x in rows)
+    clean = [x for x in rows if x["clean gammas"]]
+    assert len(clean) == 2 and sorted(x["clean gammas"] for x in clean) == [12, 16]
+
+
+def test_r7550_r7556_exact_couplings_of_e16b8b00f3e2():
+    """Cubic and quartic coefficients, the gauge identity by number of twist fields."""
+    d = _stored("e16b_couplings")
+    c = d["controls"]
+    assert (c["fields"], c["cubics"], c["non-zero cubics"], c["quartics"]) == (219, 206, 206, 523)
+    assert len(d["C3"]) == 206 and len(d["lambda"]) == 523
+    assert sum(1 for _, v in d["lambda"] if v == 0) == 156
+    size = [abs(v) for _, v in d["lambda"] if v]
+    assert 0.55 < min(size) < 0.57 and 2.81 < max(size) < 2.83
+    assert c["Ward violation cubic (value, equations)"][0] < 1e-15
+    assert c["Ward violation quartic, only terms with 0 twist fields"][0] < 1e-15
+    assert c["Ward violation quartic, only terms with 2 twist fields"][0] < 1e-15
+    assert c["Ward violation quartic (value, equations)"][0] > 1.7
+
+
+def test_r7560_r7569_class_18_of_b565d9970a05_to_degree_10():
+    """No single-term F equation from degree 4 to 10; zeros of degree 9 and 10."""
+    d = _stored("b565_degree9_count")
+    first = d["B565D9970A05 class 18, exact, seed 1, degree 8"]["support"]
+    assert [(x["degree"], x["on"]) for x in first][-3:] == [(8, 1524), (9, 1856), (10, 6295)]
+    assert all(x["single"] == 0 for x in first if x["degree"] >= 4)
+    zeros = _lines("b565_degree9_zeros")
+    assert len(zeros) == 30
+    solved = [x for x in zeros if x["solved"]]
+    assert solved and all(x["V"] < 1e-50 and x["degree"] in (9, 10) for x in solved)
+    assert {x["degree"] for x in solved} == {9, 10}
+
+
+def test_r7570_r7577_out_state_phase_of_four_twist_fields():
+    """With the out-state phase the gauge identity of the four-twist quartics passes."""
+    for name, total, nonzero, eqs in (("e16b", 46, 8, 86), ("28", 37, 4, 100)):
+        c = _stored(f"twist_phase_{name}")["controls"]
+        assert (c["quartics with four twist fields"], c["non-zero"]) == (total, nonzero)
+        value, n = c["Ward violation (value, equations)"]
+        assert value < 1e-14 and n == eqs
+        assert c["Ward violation after flipping each non-zero term: least, largest"][0] > 1.7
+        assert c["largest |ratio of channels - 1| on non-zero terms"] < 1e-5
+    two = _stored("twist_phase_2")
+    assert (two["quartics with four twist fields"], two["non-zero"]) == (55, 20)
+    assert two["Ward violation with the old signs (value, equations)"][0] > 0.88
+    assert two["Ward violation with the invariant form (value, equations)"][0] < 1e-14
+    assert two["non-zero terms whose sign the gauge identity does not see"] == 5
+
+
+def test_r7580_r7587_rotation_rule():
+    """The exact toy without a unitary frame, and the unitary frames of the two class-18 points."""
+    from pathlib import Path
+
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    toy = (root / "rotation_conjecture_toy.txt").read_text()
+    assert "dW all zero: True" in toy and "monomials of W on at the point: 42 of 242" in toy
+    assert "complex frame h (det 1): monomials of W on: 0" in toy
+    for seed in (1, 2):
+        best = _stored(f"rotation_conjecture_b565_seed{seed}")["best"]
+        assert best["monomials_on"] == 0 and best["complex"] is False
+
+
+def test_r7600_r7609_chosen_against_reproduced():
+    """Class-18 forces with chosen pair masses, the proton, and Z3 x Z6 with free masses."""
+    f = _stored("chosen_review_forces")
+    least = [x["least K by draw"] for x in f.values()]
+    assert len(least) == 10 and all(len(x) == 12 for x in least)
+    assert Counter(least[0]) == {1: 9, 2: 3}  # first point, any mass, m_S free
+    assert set(least[1]) == {3}  # chosen masses within ten times the computed ones
+    assert set(least[4]) == {2}  # m_S at least 4e10 GeV
+    assert set(least[5]) == {4, 5} and set(least[7]) == {None}
+    p = _stored("chosen_review_proton")
+    assert [set(x["least j by draw"]) for x in p.values()] == [{3}, {2}]
+    assert len(_stored("chosen_review_z3xz6")) == 42
+    n = _stored("chosen_review_nosusy")
+    assert n["starts"] == 8 and n["minima with V > 0"] == 0
+
+
+def _lines(name):
+    """One JSON object per line. The last definition here: names with and without the suffix."""
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    name = name if name.endswith(".jsonl") else f"{name}.jsonl"
+    return [json.loads(x) for x in (root / name).read_text().splitlines() if x.strip()]
+
+
+def test_r7640_r7649_rule_i_replaced_by_the_exact_projection():
+    """Stored counts of the audit: what the hidden-spin shortcut dropped and wrongly kept."""
+    def total(d, start, nth=0):
+        return [v for k, v in d["totals"].items() if k.startswith(start)][nth]
+    b = _stored("rule_i_audit_b565_class18")
+    assert total(b, "W: MISSING") == 2244
+    assert total(b, "W: kept by the shortcut, outside every invariant") == 1092
+    assert total(b, "tensors: MISSING") + total(b, "tensors: MISSING", 1) == 8106
+    out = "tensors: kept by the shortcut, outside"
+    assert total(b, out, 0) + total(b, out, 1) == 803
+    s = _stored("rule_i_audit_551d_character39")
+    assert total(s, "W: MISSING") == 42
+    assert total(s, "tensors: MISSING") + total(s, "tensors: MISSING", 1) == 1624
+    law = _stored("rule_i_audit_551d_law")
+    eleven = [[v for k, v in law[x].items() if k.startswith("fraction with 11")][0]
+              for x in law if x.startswith("moduli")]
+    assert eleven == [0.395, 0.17]
+    assert len(_stored("rule_i_audit_scope")["scripts"]) == 82
+
+
+def test_r7700_r7745_second_code_counts():
+    """W monomials of the two second codes, with and without the shortcut; the 13 checks of 551D."""
+    def column(name, key):
+        d = _stored(name)
+        return [d[str(n)][key] for n in range(3, 11)]
+    allowed, kept = "allowed by G, S, H, P, N", "allowed and not flagged"
+    assert column("b565_second_w_counts", allowed) == [21, 62, 10, 248, 732, 2752, 6405, 23382]
+    assert column("b565_second_w_counts", kept) == [21, 62, 10, 236, 706, 2584, 5479, 17725]
+    assert column("s551d_second_w_counts", allowed) == [16, 13, 10, 51, 108, 270, 617, 2823]
+    assert column("s551d_second_w_counts", kept) == [16, 13, 10, 51, 107, 263, 606, 2746]
+    laws = [x["summary"] for x in _stored("s551d_second_check_count")["laws"].values()]
+    assert [x["nine or more of the ten"] for x in laws] == [0.335, 0.195]
+    assert all(x["pass by item"]["13"] == 0.0 and x["pass by item"]["4-5"] == 1.0 for x in laws)
+    assert all(x["items 3 to 13 passed together: histogram (0 to 10)"][10] == 0 for x in laws)
+
+
+def test_r7610_r7629_first_code_551d_and_exact_coefficients():
+    """Best degree-7 point of 551D40AD725A in the first code; class-18 table without rule I."""
+    c = _stored("chosen_551d_count_best")
+    assert c["degree"] == 7 and c["fields on"] == 38 and c["V"] < 1e-60
+    hist = c["items 3 to 13 passed together: histogram"]
+    assert hist[9] == 79 and hist[10] == 0 and c["pass by item"]["13 neutrinos"] == 0.0
+    t = _stored("exact_higher_table_complete")
+    assert [n for _, n in t["W rows by degree"]][-2:] == [6405, 23382]
+    assert sum(n for _, n in t["new W rows by degree"]) == 12 + 26 + 168 + 926 + 5657
+    grid = _stored("exact_higher_structure")["grid"]["sets"]
+    assert sum(x.get("on the grid", 0) for x in grid.values()) == 1126
+    assert all(x.get("off the grid", 0) == 0 for x in grid.values())
+
+
+def test_r7480_r7495_r7590_r7599_r7720_r7722_stored_scans():
+    """The Z4 R sweep of 48 contents, the degree-9 count of F73D172E8E3C and the zero rules."""
+    rows = _lines("z4r_rest.jsonl")
+    assert len(rows) == 48
+    assert sum(str(x.get("verdict", "")).startswith("not conservable") for x in rows) == 18
+    f = _lines("allorders_scan_f73d_point.jsonl")
+    nine = [x for x in f if x.get("degree of W") == 9 and len(x.get("set", [])) == 30]
+    assert nine and nine[0]["terms with every field on"] == 0
+    assert nine[0]["F count (terms on with a common weight, lone equations, equations too many, "
+                   "rank of the terms on, equations of fields off)"][2] == 1
+    z = _stored("b565_descent_zeros")
+    zero_w = sum(x[4] for x in z["counts (W or tensors, degree, twist fields, result)"]
+                 if x[0] == "W" and x[3] == "zero")
+    assert zero_w == 830 and z["largest degree reached"] == 8
+
+
+def test_r7630_r7798_stored_data_of_integration_16():
+    """Stored numbers behind the correction of the degree-7 point and the class-18 count."""
+    five = _stored("structure_551d_degree5_high")
+    null, control = five["[5, 130, 150, 252, 270]"], five["[6, 130, 154, 252, 270]"]
+    assert abs(null["mean"]) < 2 * null["error of the mean"] < 0.003
+    assert abs(control["mean"] - 2.806) < 0.003
+    zeros = _stored("structure_551d_zeros")
+    assert len(zeros["zero monomials"]) == 76 and zeros["largest degree"] == 9
+    assert zeros["false zeros in the control (must be 0)"] == 0
+    ref = _stored("b565_redo_reference")
+    assert len(ref["points"]) == 10
+    assert all(p["V"] < 1e-50 and p["generators"] == [24, 24] for p in ref["points"])
+    for law, counts in (("U", [4, 5, 6, 6, 6]), ("L", [4, 5, 5, 7, 7])):
+        by = ref["by law, the degree-10 vacuum B"][law]
+        assert sorted(by["of thirteen, passing by W draw"]) == counts
+        assert len(by["pass in every W draw (at least 4 of 6 mass draws)"]) == 3
+    thr = _stored("s551d_thresholds")
+    assert thr["formula 551D40AD725A"]["Delta/k"][:3] == [-6.65713273, -6.27655853, -6.82010302]
+    direct = thr["integral 551D40AD725A"]["Delta/k"]
+    closed = thr["formula 551D40AD725A"]["Delta/k"][: len(direct)]
+    assert len(direct) == 3 and max(abs(a - b) for a, b in zip(closed, direct, strict=True)) < 1e-8
+
+
+def test_r7680_r7916_stored_data_of_integration_17():
+    """Stored numbers: redone 551D40AD725A, second code of 0D0A9B9832EE, lattice readings."""
+    six = {(r["tensor"], r["degree"]): r for r in _stored("real_551d_six")["rows"]}
+    w3, octet = six[("MW3", 6)], six[("Moctet", 6)]
+    assert abs(w3["mu"] - octet["mu"]) < 1e-12 and abs(w3["mu"] + 7.040) < 0.001
+    assert w3["error"] < 0.04
+    u1 = _stored("real_551d_u1")
+    assert u1["odd singlets N: number with charge +1, -1, 0"] == [5, 9, 52]
+    assert u1["types with a charged state"] == ["1"] and u1["of them on in the support"] == []
+    exact = "N exactly massless at every order while the U(1) is unbroken"
+    assert u1[exact + " (difference of the two charge classes)"] == 4
+    neutral = _stored("s551d_levers_neutral")
+    key = "physical odd neutral states with charge +, -: numbers after removing the eaten ones"
+    assert neutral[key] == [4, 8] and neutral["fields of the support charged under it"] == 0
+    point = _stored("s551d_levers_point_A2")
+    assert point["V in 50 digits"] < 1e-50
+    checks = point["checks at the point, its own draw"]
+    assert checks["miss, nothing chosen, m_S at least what dimension 5 asks"][0] < 0.5
+    assert [k for k, v in checks["items"].items() if not v] == ["3", "7", "10", "13"]
+    other = "the same point with the other draws of the mass coefficients: "
+    draws = point[other + "miss (m_S at least 1e11 GeV), log10 Q, lightest L, lightest d"]
+    assert len(draws) == 8 and max(v[0] for v in draws.values()) < 0.5
+    zero = _stored("real_w_second_zero")
+    assert zero["monomials: mine, theirs, mine without a coefficient"] == [311, 459, 0]
+    name = "V = sum |F|^2 + sum D^2 (their rows and right-hand sides, root D included)"
+    assert float(zero["stored zero (carry line 4)"][name]) < 1e-60
+    assert float(zero["old zero of the drawn W (control, must fail)"][name]) > 1e-6
+    frames = _stored("origin_551d_frames")
+    assert frames["551D40AD725A"]["word of F"] == [0, 2, 0, 2, 0, 1, 2, 1, 1]
+    census = frames["census of the 400 stored models"]
+    assert census["models"] == 400 and census["all five points"] == 304
+    assert frames["E6 minimal weights on A2^3"]["minimal weights"] == 54
+    match = _stored("d4_left_order6_match")
+    assert all(row["6A present"] for row in match if row["D"] >= 4)
+
+
+def _su3_product(x, y):
+    out = Counter()
+    for (a, b), n in x.items():
+        for (c, d), k in y.items():
+            out[a + c, b + d] += n * k
+    return out
+
+
+def _su3(p, q):
+    """Weights (Dynkin labels, with multiplicity) of the SU(3) representation (p, q)."""
+
+    def power(n, sign):
+        out = Counter()
+        for i in range(n + 1):
+            for j in range(n - i + 1):
+                out[sign * (i - j), sign * (2 * j + i - n)] += 1
+        return out
+
+    out = _su3_product(power(p, 1), power(q, -1))
+    if p and q:
+        out.subtract(_su3_product(power(p - 1, 1), power(q - 1, -1)))
+    return +out
+
+
+def _su3_net(weights):
+    """Net chiral content {(p, q): number} of a sum of weights."""
+    left, found = Counter(weights), Counter()
+    while +left:
+        top = max((w for w in +left if min(w) >= 0), key=lambda w: (sum(w), w))
+        n = left[top]
+        found[top] += n
+        for w, k in _su3(*top).items():
+            left[w] -= n * k
+    return {(p, q): n - found[q, p] for (p, q), n in found.items() if n > found[q, p]}
+
+
+def test_r7830_r7929_stored_data_of_integration_18():
+    """Stored numbers (repaired points, R supports, A2^11) and the colour count of R7929."""
+    fixed = _stored("s551d_levers_recertified")
+    assert len(fixed) == 33 and all(r["items unchanged"] for r in fixed.values())
+    after = [r["V after the correction, exact W"] for r in fixed.values()]
+    before = [r["V of the point as stored before, exact W"] for r in fixed.values()]
+    assert max(after) < 1e-65 and 6e-34 < min(before) and max(before) < 8e-34
+    neutral = _stored("s551d_levers_neutral_fixed")
+    assert {r["N without mass"] for rows in neutral.values() for r in rows} == {5}
+    points = _stored("s551d_levers_pareto")["points"]
+    key = "items with one m_S (3, 4-5, 6, 7, 8, 9, 10, 11, 12, 13)"
+    assert [k for k, v in points[28][key].items() if not v] == ["4-5", "13"]
+    assert [k for k, v in points[23][key].items() if not v] == ["3", "10", "13"]
+    assert len(points) == 32 and all(p["certified (V < 1e-50)"] for p in points)
+    law = "law A, without string thresholds"
+    first = _stored("rsym_551d_levers_checks_A2")[law]["multiprecision"]
+    assert first["histogram of the number passed of 13"][7:9] == [4, 16]
+    assert first["quantiles 5, 50, 95 %"]["forces, nothing refitted, m_S from dimension 5"][2] < 0.5
+    other = _stored("rsym_551d_levers_checks_endpoint28")[law]["multiprecision"]
+    assert other["histogram of the number passed of 13"][8:11] == [4, 11, 5]
+    assert other["quantiles 5, 50, 95 %"]["forces, nothing refitted, m_S from dimension 5"][0] > 0.5
+    n = _stored("rsym_551d_levers_neutral_A2")["law A draw 100"]
+    assert (n["charged"]["exactly massless"], n["neutral"]["exactly massless"]) == (4, 1)
+    for name in ("rsym_551d_cases_all", "rsym_551d_cases_gshp"):
+        run = _stored(name)
+        assert run["complete"] and run["supports found"] == []
+    assert len(_stored("rsym_551d_list8")["found"]) == 8
+    short = {s["name"]: s["pair blocks"] for s in _stored("rsym_551d_allorders")["found"]}
+    assert len(short) == 7 and all(
+        sum(short[k][b] for b in ("Q", "d odd", "d even")) == 7 for k in ("E0", "E1", "E2", "E3")
+    )
+    models = _stored("a2_11_build")["models"]
+    assert max(m["closure defect"] for m in models.values()) < 2e-12
+    assert not any(m["below zero"] for m in models.values())
+    sectors = models["second_Z6I-swap_0"]["massless per sector"]
+    assert list(sectors.values()) == [656, 54, 216, 236, 216, 54]
+    # net matter of the chiral 2.3.6 model: (number, representation of SU(3)_3, of SU(3)_6)
+    net = [(3, (1, 0), (1, 0)), (3, (1, 0), (0, 2)), (1, (0, 3), (0, 0)), (2, (0, 0), (3, 0))]
+
+    def colour(on3, on6):
+        total = Counter()
+        for number, a, b in net:
+            for w, k in _su3_product(on3(a), on6(b)).items():
+                total[w] += number * k
+        return _su3_net(total)
+
+    def same(r):
+        return _su3(*r)
+
+    def conjugate(r):
+        return _su3(*r[::-1])
+
+    def silent(r):
+        return Counter({(0, 0): sum(_su3(*r).values())})
+
+    assert colour(same, silent) == {(1, 0): 27, (0, 3): 1}
+    assert colour(silent, same) == {(1, 0): 9, (0, 2): 9, (3, 0): 2}
+    assert colour(same, same) == {(1, 2): 3, (2, 0): 3, (0, 1): 6, (3, 0): 1}
+    assert colour(same, conjugate) == {}
+
+
+def _stored_lines(name):
+    import gzip
+    from pathlib import Path
+
+    path = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data" / name
+    text = gzip.decompress(path.read_bytes()).decode() if name.endswith(".gz") else path.read_text()
+    return [json.loads(line) for line in text.splitlines()]
+
+
+def _su3_pair(p, q):
+    """(dimension, cubic anomaly) of the SU(3) representation (p, q)."""
+    dim = (p + 1) * (q + 1) * (p + q + 2) // 2
+    return dim, Fr(dim * (p - q) * (p + 2 * q + 3) * (2 * p + q + 3), 60)
+
+
+def test_r7838_r7969_stored_data_of_integration_19():
+    """Stored numbers, the anomalies of SU(3)^7 and the hand proof of F = 0 of R7963."""
+    from math import prod
+
+    # other torsions
+    rows = _stored_lines("other_torsions_spectra.jsonl")
+    assert (len(rows), sum(r["three"] for r in rows)) == (395, 67)
+    exact = _stored("other_torsions_exact")
+    assert len(exact) == 45 and min(r["|t|^2"] for r in exact) == 120
+    good = [
+        r["undetermined"]
+        for r in exact
+        if r["Standard Model a factor"]
+        and r["y_t / g"]
+        and r["exact symmetry with D = 0 and top"]
+    ]
+    assert good == [106, 111, 126, 133]
+    definitions = {}
+    for s in _stored_lines("other_torsions_sectors.jsonl.gz"):
+        assert s["fields without any charge"] == 0
+        definitions.setdefault(s["key"].rsplit(":", 1)[0], []).append(s)
+    patterns = Counter()
+    for three in definitions.values():
+        for sector in ("(0, 0)", "(3, 0)"):
+            nets = {str(sorted(s["net by sector"].get(sector, {}).items())) for s in three}
+            assert len(nets) == 1
+            assert len({s["left-handed fields by sector"].get(sector) for s in three}) == 1
+        nets = [[s["net"].get(k, 0) for k in "QudLe"] for s in three]
+        if all(len(set(n)) == 1 for n in nets):
+            n = sorted(n[0] for n in nets)
+            patterns[tuple(n if sum(n) >= 0 else sorted(-x for x in n))] += 1
+    assert (len(definitions), patterns[1, 3, 3], patterns[-3, 0, 3]) == (194, 25, 12)
+    # det 192
+    ranking = _stored("det192_filters_ranking")
+    assert Counter(r["class"] for r in ranking) == {0: 195, 1: 75, 2: 12, 3: 2}
+    assert [r["name"] for r in ranking if r["class"] == 3] == ["28:666", "31:773"]
+    assert sum(r["W -> -W isometry"] for r in ranking) == 54
+    embed = Counter(r["how"] for r in _stored_lines("det192_filters_embed.jsonl"))
+    assert embed["stored"] == 241 and sum(embed.values()) == 284
+    # 551D40AD725A, point B2
+    flat = _stored("joint_551d_flat")
+    key = "flat real directions, gauge ones inside the support removed"
+    assert [flat[k][key] for k in ("stored point", "A2", "end point 28")] == [20, 20, 20]
+    orders = _stored("joint_551d_orders_B2")[0]["orders"]
+    assert orders["7"][0]["items"] == "1" * 10
+    assert all(orders[k][0]["items"][1:4] == "000" for k in ("8", "9", "10"))
+    draws = _stored("joint_551d_draws_B2")["points"]["0: law B draw 2"]["summary"]
+    assert draws["main, generated"]["share: all of 3 to 13"] == 1 / 80
+    # SU(3)^7: spectrum, choices and exact vacuum
+    fields = _stored("su3_7_spectrum")["fields"]
+    total, anomaly = 0, [Fr(0)] * 7
+    for _, w, n in fields:
+        parts = [_su3_pair(w[2 * i], w[2 * i + 1]) for i in range(7)]
+        dim = prod(d for d, _ in parts)
+        total += n * dim
+        for i, (d, a) in enumerate(parts):
+            anomaly[i] += n * a * dim / d
+    assert total == 302 and anomaly == [0] * 7
+    solutions = _stored("su3_7_embeddings")["solutions"]
+    assert len(solutions) == 12 and {s["families"] for s in solutions} == {3}
+    contents = _stored("su3_7_contents")["contents"]
+    assert contents["3"] == ["B1 B2 B3", "B3 C P1", "B3 C P2", "B3 C P3"]
+    assert [len(contents[k]) for k in "456"] == [34, 105, 289]
+    # r = Cartan rule minus family triality, modulo 3: r(W) = 1 and every field of the vacuum has 0
+    triality = {"B1": 1, "B2": 1, "B3": 1, "C": -1, "D1": -1, "D3": -1, "E2": 1, "F2": -1}
+    names = ["A", "B1", "B2", "B3", "C"] + [f"{x}{i}" for x in "DEFP" for i in (1, 2, 3)] + ["PZ"]
+    r = {x: ((x == "B1" or x[0] in "EP") - triality.get(x, 0)) % 3 for x in names}
+    assert {x for x in names if r[x] == 0} == {"A", "B1", "D2", "E2", "F1", "F3"}
+    assert all(sum(r[x] for x in c.split()) % 3 == 1 for c in contents["3"])
+    odd = {x for x in names if x[0] in "CFP"}
+    assert {x for x in names if r[x] == 1} - odd == {"D1", "D3", "E1", "E3"}  # none is neutral
+    assert 2 * r["PZ"] % 3 != 1  # the hidden adjoint gets no mass
+    vacuum = _stored("su3_7_exact_vacuum")
+    assert set(vacuum["names"]) == {"A", "B1", "D2", "E2"} and len(vacuum["certificates"]) == 41
+    assert vacuum["unbroken generators of 48"] == 12 and float(vacuum["V_D"]) < 1e-120
+    pairs = _stored("su3_7_unique")["pairs"]
+    left = {k: min(v["massless to every degree"]) for k, v in pairs.items()}
+    assert left == {"Q": 1, "u": 1, "d": 6, "e": 6, "L": 15, "8": 2, "W": 1}
+
+
+def test_r7970_r8027_stored_data_of_integration_20():
+    """Stored numbers; the grid of R7971 and the place of the new zeros of R7973 are recomputed."""
+    from math import gamma, log2
+    from pathlib import Path
+
+    # coefficients of W
+    lam = gamma(1 / 3) ** 3 / (2 * 3**0.5 * gamma(2 / 3) ** 3)
+    five = [r["mu"] / lam**2 for r in _stored("coefficient_rule_five_551d")["rows"]]
+
+    def off_grid(r):
+        steps = [6 * log2(r / 3.0**j) for j in (-1, 0, 1)]
+        return min(abs(x - round(x)) for x in steps)
+
+    assert sum(abs(r) < 1e-9 for r in five) == 1
+    off = sorted({round(abs(r), 5) for r in five if abs(r) > 1e-9 and off_grid(abs(r)) > 1e-4})
+    assert off == [0.28840, 0.50530]
+    assert abs(sum(abs(r) for r in five if round(abs(r), 5) in off) - 2 ** (-1 / 3)) < 1e-9
+    grid = _stored("coefficient_rule_grid")["summary"]["G1, all"]
+    assert (grid["different values"], grid["hits within 2 errors"]) == (100, 92)
+    six = _stored("coefficient_rule_six_check")["rows"]
+    assert len(six) == 19
+    assert all(abs(abs(r["Monte Carlo"]) - abs(r["rule"])) < 2 * r["error"] for r in six)
+    zeros = _stored("coefficient_rule_zeros")
+    new = {}
+    for key in ("551D40AD725A", "0D0A9B9832EE"):
+        rows = zeros[key]["exact zeros, new"]
+        degrees = Counter(
+            n for n, kind, k in zeros[key]["counts"] for _ in range(k) if "new, exact" in kind
+        )
+        new[key] = (len(rows), dict(degrees))
+    assert new["551D40AD725A"] == (19, {5: 1, 6: 4, 7: 6, 8: 8})
+    assert new["0D0A9B9832EE"] == (54, {6: 4, 7: 36, 8: 14})
+    # no new zero enters the F equations of the 34 fields of R7682
+    on = {k.replace(" ", "") for k in _stored("joint_551d_point_B2")[0]["vevs"]}
+    assert len(on) == 34
+    for row in zeros["551D40AD725A"]["exact zeros, new"]:
+        assert sum(f not in on for f in row.split()) >= 2
+    # exact point
+    exact = _stored("exact_point")
+    lists = exact["A2^3 class (Z6-I x Z3)"]["lists"].values()
+    assert sum(x["models"] for x in lists) == 768 and sum(x["T = 0"] for x in lists) == 5
+    census = [
+        r
+        for x in exact["symmetry census (f = dimension fixed by Stab(h))"]
+        for r in x["[f, T = 0, chiral, count]"]
+    ]
+    assert sum(n for *_, n in census) == 2157
+    assert sum(n for f, zero, chiral, n in census if chiral) == 2103
+    assert sum(n for f, zero, chiral, n in census if chiral and zero) == 396
+    assert sum(n for f, zero, chiral, n in census if chiral and f == 0) == 30
+    assert not any(n for f, zero, chiral, n in census if chiral and f == 0 and not zero)
+    wide = {m["key"]: m for m in _stored("a2cubed_wide")["models"]}
+    for key in ("EE876EACA315", "AFC8B5BBFA11", "0BD94F2B2C3F"):
+        assert exact["wide T = 0: cubic and exact u"][key]["never on"] == 6
+        assert not wide[key]["D-flat (F3)"]["flat"] and wide[key]["D-flat (F3)"]["left"] == [5, 12]
+    # 28:666
+    m8 = _stored("m8_fields")
+    assert len(m8["fields"]) == 310 and len(m8["neutral vevs (first state of each piece)"]) == 54
+    sets, any_order = _stored("m8_rsets"), _stored_lines("m8_anyorder.jsonl.gz")
+    assert len(sets) == len(any_order) == 1564 and {r["verdict"] for r in any_order} == {"none"}
+    assert len(_stored("m8_mirror_sets")) == 4
+    # SU(3)^7
+    hidden = _stored("su3_7_hidden")
+    assert {k for k, v in hidden["P_Z powers"].items() if v} == {"4", "10"}
+    path = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data/su3_7_nine_every.txt"
+    every = [int(line.split("excess ")[1].split()[0]) for line in path.read_text().splitlines()[1:]]
+    assert len(every) == 47 and sorted(x for x in every if x > 0) == [1, 1, 2, 3, 4]
+    assert every.count(0) == 13
+    for number, bound in ((1, 1e-114), (2, 1e-119)):
+        assert float(_stored(f"su3_7_nine_point_{number}")["V"]) < bound
+        rows = _stored(f"su3_7_nine_mass_{number}")["sectors"]
+        assert [len(rows[k]["masses"]) for k in "Qud"] == [1, 1, 6]

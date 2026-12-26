@@ -1,0 +1,142 @@
+{
+ "X": {
+  "fields on at the start": 66,
+  "scaled residual at the start (norm)": 0.005421691679311619,
+  "double steps": 8,
+  "rank used": 68,
+  "unknowns (real)": 132,
+  "flat real directions (unknowns - rank)": 64,
+  "singular values around the cut": [
+   5.8413678529930455e-05,
+   2.716497880834736e-05,
+   2.5222292957418683e-05,
+   4.433110085192731e-15,
+   2.7491901436287917e-15,
+   2.620662197490145e-15
+  ],
+  "scaled residual after the double steps": 7.786565183824302e-15,
+  "V by mp step": [
+   5.36656285163584e-34,
+   1.092439092830025e-50,
+   2.3470540716119734e-72
+  ],
+  "V": 2.3470540716119734e-72,
+  "largest relative F": 7.698506487770804e-35,
+  "largest relative D": 1.916112315234023e-35,
+  "fields on": 66,
+  "largest vev": 0.22465385802789534,
+  "least vev that is on": 4.25599987440226e-08,
+  "largest change of log10 |vev| from the start": 0.14394042330576548,
+  "median change": 0.012895137338476227,
+  "a zero (V < 1e-50, relative F and D < 1e-9)": true,
+  "W": {
+   "new coefficients 3": 0,
+   "largest non-invariant part left": 8.150111170944041e-71,
+   "missing invariants 6": 1,
+   "new coefficients 6": 0,
+   "missing invariants 7": 1,
+   "missing invariants 8": 1,
+   "missing invariants 9": 31,
+   "new coefficients 10": 0,
+   "missing invariants 10": 82,
+   "monomials": 27125
+  },
+  "start": "their stored B of draw 2000 (their V on their own W: 4.0e-63)",
+  "law": "A",
+  "seed": 7756
+ },
+ "Y": {
+  "fields on at the start": 66,
+  "scaled residual at the start (norm)": 0.03735798510928451,
+  "double steps": 7,
+  "rank used": 68,
+  "unknowns (real)": 132,
+  "flat real directions (unknowns - rank)": 64,
+  "singular values around the cut": [
+   4.5208111196212263e-05,
+   1.9376272260678848e-05,
+   1.8208268587361606e-05,
+   3.482323786239725e-15,
+   2.2790342526755597e-15,
+   2.164174371218983e-15
+  ],
+  "scaled residual after the double steps": 7.240401251607938e-15,
+  "V by mp step": [
+   6.417487696789089e-34,
+   5.789868334906766e-51,
+   9.616170683223964e-72
+  ],
+  "V": 9.616170683223964e-72,
+  "largest relative F": 4.747982831709307e-34,
+  "largest relative D": 4.206312049402144e-35,
+  "fields on": 66,
+  "largest vev": 0.22263430934275436,
+  "least vev that is on": 5.1753296478694895e-08,
+  "largest change of log10 |vev| from the start": 0.40671518194489115,
+  "median change": 0.01350069719565583,
+  "a zero (V < 1e-50, relative F and D < 1e-9)": true,
+  "W": {
+   "new coefficients 3": 0,
+   "largest non-invariant part left": 8.47445410293615e-71,
+   "invariants drawn 5": 3,
+   "invariants drawn 6": 12,
+   "new coefficients 6": 0,
+   "invariants drawn 7": 24,
+   "invariants drawn 8": 150,
+   "invariants drawn 9": 315,
+   "invariants drawn 10": 880,
+   "new coefficients 10": 0,
+   "monomials": 27125
+  },
+  "start": "their stored B of draw 2001 (their V on their own W: 5.3e-61)",
+  "law": "A",
+  "seed": 7757
+ },
+ "Z": {
+  "fields on at the start": 66,
+  "scaled residual at the start (norm)": 0.16877337293199648,
+  "double steps": 6,
+  "rank used": 68,
+  "unknowns (real)": 132,
+  "flat real directions (unknowns - rank)": 64,
+  "singular values around the cut": [
+   8.167702881794979e-05,
+   2.5093125890244035e-05,
+   2.4277200285620088e-05,
+   3.992952409473964e-15,
+   2.742541323527822e-15,
+   2.379841414258449e-15
+  ],
+  "scaled residual after the double steps": 7.231363630684604e-15,
+  "V by mp step": [
+   7.208594702917737e-34,
+   9.358067064680426e-51,
+   9.896720079651744e-72
+  ],
+  "V": 9.896720079651744e-72,
+  "largest relative F": 2.470386123287249e-34,
+  "largest relative D": 1.5039282584864134e-35,
+  "fields on": 66,
+  "largest vev": 0.2246591762198904,
+  "least vev that is on": 7.322256147853675e-08,
+  "largest change of log10 |vev| from the start": 0.17556936122595806,
+  "median change": 0.019813816786101817,
+  "a zero (V < 1e-50, relative F and D < 1e-9)": true,
+  "W": {
+   "new coefficients 3": 0,
+   "largest non-invariant part left": 9.858454329790672e-71,
+   "invariants drawn 5": 3,
+   "invariants drawn 6": 12,
+   "new coefficients 6": 0,
+   "invariants drawn 7": 24,
+   "invariants drawn 8": 150,
+   "invariants drawn 9": 315,
+   "invariants drawn 10": 880,
+   "new coefficients 10": 0,
+   "monomials": 27125
+  },
+  "start": "their stored B of draw 2002 (their V on their own W: 2.0e-62)",
+  "law": "B",
+  "seed": 7758
+ }
+}

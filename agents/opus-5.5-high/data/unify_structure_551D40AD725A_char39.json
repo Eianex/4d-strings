@@ -1,0 +1,246 @@
+{
+ "MQ": {
+  "type": "Q",
+  "multiplets (conjugate, type)": [
+   1,
+   4
+  ],
+  "pairs": 1,
+  "structural rank by cumulative total degree": {
+   "3": 1,
+   "4": 1,
+   "5": 1,
+   "6": 1,
+   "7": 1,
+   "8": 1,
+   "9": 1,
+   "10": 1
+  },
+  "pairs with no mass term to the top degree": 0,
+  "entries with a term": 1,
+  "entries by the degree of their first term": {
+   "3": 1
+  },
+  "terms": 208
+ },
+ "Md": {
+  "type": "d",
+  "multiplets (conjugate, type)": [
+   8,
+   11
+  ],
+  "pairs": 8,
+  "structural rank by cumulative total degree": {
+   "3": 6,
+   "4": 6,
+   "5": 6,
+   "6": 8,
+   "7": 8,
+   "8": 8,
+   "9": 8,
+   "10": 8
+  },
+  "pairs with no mass term to the top degree": 0,
+  "entries with a term": 46,
+  "entries by the degree of their first term": {
+   "3": 6,
+   "4": 4,
+   "5": 6,
+   "6": 9,
+   "7": 11,
+   "8": 10
+  },
+  "terms": 9186
+ },
+ "Me": {
+  "type": "e",
+  "multiplets (conjugate, type)": [
+   2,
+   5
+  ],
+  "pairs": 2,
+  "structural rank by cumulative total degree": {
+   "3": 2,
+   "4": 2,
+   "5": 2,
+   "6": 2,
+   "7": 2,
+   "8": 2,
+   "9": 2,
+   "10": 2
+  },
+  "pairs with no mass term to the top degree": 0,
+  "entries with a term": 10,
+  "entries by the degree of their first term": {
+   "3": 3,
+   "5": 1,
+   "6": 2,
+   "7": 2,
+   "8": 1,
+   "9": 1
+  },
+  "terms": 1005
+ },
+ "ML": {
+  "type": "L",
+  "multiplets (conjugate, type)": [
+   6,
+   9
+  ],
+  "pairs": 6,
+  "structural rank by cumulative total degree": {
+   "3": 1,
+   "4": 2,
+   "5": 4,
+   "6": 6,
+   "7": 6,
+   "8": 6,
+   "9": 6,
+   "10": 6
+  },
+  "pairs with no mass term to the top degree": 0,
+  "entries with a term": 26,
+  "entries by the degree of their first term": {
+   "3": 2,
+   "4": 2,
+   "5": 5,
+   "6": 3,
+   "7": 11,
+   "8": 3
+  },
+  "terms": 4560
+ },
+ "MW3": {
+  "type": "W3",
+  "multiplets (conjugate, type)": [
+   1,
+   1
+  ],
+  "pairs": 1,
+  "structural rank by cumulative total degree": {
+   "3": 0,
+   "4": 1,
+   "5": 1,
+   "6": 1,
+   "7": 1,
+   "8": 1,
+   "9": 1,
+   "10": 1
+  },
+  "pairs with no mass term to the top degree": 0,
+  "entries with a term": 1,
+  "entries by the degree of their first term": {
+   "4": 1
+  },
+  "terms": 106
+ },
+ "Moctet": {
+  "type": "octet",
+  "multiplets (conjugate, type)": [
+   1,
+   1
+  ],
+  "pairs": 1,
+  "structural rank by cumulative total degree": {
+   "3": 0,
+   "4": 1,
+   "5": 1,
+   "6": 1,
+   "7": 1,
+   "8": 1,
+   "9": 1,
+   "10": 1
+  },
+  "pairs with no mass term to the top degree": 0,
+  "entries with a term": 1,
+  "entries by the degree of their first term": {
+   "4": 1
+  },
+  "terms": 106
+ },
+ "monomial lists shared by entries of different types": [
+  {
+   "entries (tensor, row, column)": [
+    [
+     "Md",
+     2,
+     9
+    ],
+    [
+     "ML",
+     2,
+     7
+    ]
+   ],
+   "monomials in the list": 422
+  },
+  {
+   "entries (tensor, row, column)": [
+    [
+     "Md",
+     0,
+     1
+    ],
+    [
+     "ML",
+     0,
+     0
+    ]
+   ],
+   "monomials in the list": 281
+  },
+  {
+   "entries (tensor, row, column)": [
+    [
+     "Md",
+     1,
+     2
+    ],
+    [
+     "ML",
+     1,
+     2
+    ]
+   ],
+   "monomials in the list": 215
+  },
+  {
+   "entries (tensor, row, column)": [
+    [
+     "Md",
+     6,
+     9
+    ],
+    [
+     "ML",
+     4,
+     7
+    ]
+   ],
+   "monomials in the list": 165
+  },
+  {
+   "entries (tensor, row, column)": [
+    [
+     "MW3",
+     0,
+     0
+    ],
+    [
+     "Moctet",
+     0,
+     0
+    ]
+   ],
+   "monomials in the list": 106
+  }
+ ],
+ "forced ratios: pairs of types with one pair each and the same monomial list": [
+  [
+   "W3",
+   "octet"
+  ]
+ ],
+ "entries whose list is shared with another entry of any type": 10,
+ "source": "table of s551d_second.py tensors: the even neutral fields of one character, rules G, S, H, P, N (flagged terms included), to total degree 10; all parities of the legs"
+}

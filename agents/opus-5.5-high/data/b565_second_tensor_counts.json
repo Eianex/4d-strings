@@ -1,0 +1,211 @@
+{
+ "MQ": {
+  "shape": [
+   1,
+   4
+  ],
+  "terms by total degree": {
+   "10": 698,
+   "3": 1,
+   "6": 6,
+   "7": 2,
+   "8": 36,
+   "9": 115,
+   "flagged 10": 122,
+   "flagged 3": 0,
+   "flagged 6": 0,
+   "flagged 7": 0,
+   "flagged 8": 0,
+   "flagged 9": 54
+  }
+ },
+ "Md": {
+  "shape": [
+   6,
+   9
+  ],
+  "terms by total degree": {
+   "10": 20059,
+   "3": 2,
+   "4": 1,
+   "5": 17,
+   "6": 63,
+   "7": 204,
+   "8": 1189,
+   "9": 5406,
+   "flagged 10": 3483,
+   "flagged 3": 0,
+   "flagged 4": 0,
+   "flagged 5": 0,
+   "flagged 6": 9,
+   "flagged 7": 46,
+   "flagged 8": 189,
+   "flagged 9": 453
+  }
+ },
+ "Me": {
+  "shape": [
+   3,
+   6
+  ],
+  "terms by total degree": {
+   "10": 6478,
+   "3": 5,
+   "4": 2,
+   "5": 4,
+   "6": 31,
+   "7": 63,
+   "8": 373,
+   "9": 864,
+   "flagged 10": 1082,
+   "flagged 3": 0,
+   "flagged 4": 0,
+   "flagged 5": 0,
+   "flagged 6": 0,
+   "flagged 7": 1,
+   "flagged 8": 1,
+   "flagged 9": 153
+  }
+ },
+ "ML": {
+  "shape": [
+   5,
+   8
+  ],
+  "terms by total degree": {
+   "10": 9007,
+   "3": 1,
+   "4": 2,
+   "5": 2,
+   "6": 63,
+   "7": 73,
+   "8": 834,
+   "9": 2413,
+   "flagged 10": 1786,
+   "flagged 3": 0,
+   "flagged 4": 0,
+   "flagged 5": 0,
+   "flagged 6": 0,
+   "flagged 7": 1,
+   "flagged 8": 304,
+   "flagged 9": 338
+  }
+ },
+ "MW3": {
+  "shape": [
+   1,
+   1
+  ],
+  "terms by total degree": {
+   "10": 613,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 41,
+   "8": 228,
+   "9": 258,
+   "flagged 10": 0,
+   "flagged 4": 0,
+   "flagged 5": 0,
+   "flagged 6": 0,
+   "flagged 7": 0,
+   "flagged 8": 0,
+   "flagged 9": 0
+  }
+ },
+ "Moctet": {
+  "shape": [
+   1,
+   1
+  ],
+  "terms by total degree": {
+   "10": 613,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 41,
+   "8": 228,
+   "9": 258,
+   "flagged 10": 0,
+   "flagged 4": 0,
+   "flagged 5": 0,
+   "flagged 6": 0,
+   "flagged 7": 0,
+   "flagged 8": 0,
+   "flagged 9": 0
+  }
+ },
+ "yu": {
+  "shape": [
+   4,
+   3,
+   5
+  ],
+  "terms by total degree": {
+   "10": 2114,
+   "3": 1,
+   "5": 1,
+   "6": 6,
+   "7": 23,
+   "8": 258,
+   "9": 746,
+   "flagged 10": 200,
+   "flagged 3": 0,
+   "flagged 5": 0,
+   "flagged 6": 0,
+   "flagged 7": 1,
+   "flagged 8": 42,
+   "flagged 9": 195
+  }
+ },
+ "yd": {
+  "shape": [
+   4,
+   9,
+   8
+  ],
+  "terms by total degree": {
+   "10": 17416,
+   "3": 2,
+   "4": 6,
+   "5": 6,
+   "6": 21,
+   "7": 234,
+   "8": 1298,
+   "9": 4869,
+   "flagged 10": 2388,
+   "flagged 3": 0,
+   "flagged 4": 0,
+   "flagged 5": 0,
+   "flagged 6": 0,
+   "flagged 7": 20,
+   "flagged 8": 139,
+   "flagged 9": 300
+  }
+ },
+ "ye": {
+  "shape": [
+   8,
+   6,
+   8
+  ],
+  "terms by total degree": {
+   "10": 16384,
+   "3": 4,
+   "4": 4,
+   "5": 6,
+   "6": 40,
+   "7": 88,
+   "8": 530,
+   "9": 3537,
+   "flagged 10": 1490,
+   "flagged 3": 0,
+   "flagged 4": 0,
+   "flagged 5": 0,
+   "flagged 6": 4,
+   "flagged 7": 2,
+   "flagged 8": 100,
+   "flagged 9": 244
+  }
+ }
+}

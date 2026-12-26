@@ -1,0 +1,35 @@
+{
+ "W monomials by degree 3..10": [
+  16,
+  13,
+  10,
+  51,
+  107,
+  269,
+  608,
+  2780
+ ],
+ "W monomials of the table whose label is not w mod M (must be 0)": 0,
+ "rank of M": 12,
+ "rank of M + all field labels": 26,
+ "pivots of M (absolute leading entries)": [
+  3,
+  3,
+  3,
+  3,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  12,
+  12
+ ],
+ "w in the lattice of all 62 fields (must be True: W exists)": true,
+ "w in M (a constant term in W; must be False)": false,
+ "fields with w - l_j in M (a tadpole of field j alone; must be none)": [],
+ "empty support strong": true,
+ "the 38 fields of the old point: weak R support": false,
+ "single fields that are not a strong support by themselves (never on in any strong support)": []
+}

@@ -1,0 +1,891 @@
+{
+ "W monomials by degree 3 to 10": [
+  16,
+  13,
+  9,
+  46,
+  101,
+  249,
+  563,
+  2780
+ ],
+ "torus test of the 38 fields at degree 5, 6, 7, 8": [
+  {
+   "monomials with every field on": 0,
+   "single-term equations": 2,
+   "independent equations": 11,
+   "independent directions they can use (Rado rank)": 8,
+   "passes": false
+  },
+  {
+   "monomials with every field on": 0,
+   "single-term equations": 1,
+   "independent equations": 11,
+   "independent directions they can use (Rado rank)": 10,
+   "passes": false
+  },
+  {
+   "monomials with every field on": 0,
+   "single-term equations": 1,
+   "independent equations": 13,
+   "independent directions they can use (Rado rank)": 12,
+   "passes": false
+  },
+  {
+   "monomials with every field on": 1,
+   "single-term equations": 5,
+   "independent equations": 18,
+   "independent directions they can use (Rado rank)": 13,
+   "passes": false
+  }
+ ],
+ "single-term equations at degree 7 and 8": {
+  "7": [
+   {
+    "equation of": "(0, 5)",
+    "its only term": "(0, 5) (69, 0) (112, 0)",
+    "degree": 3
+   }
+  ],
+  "8": [
+   {
+    "equation of": "(3, 0)",
+    "its only term": "(3, 0) (35, 1) (48, 0) (61, 1) (64, 0) (111, 0) (113, 0) (123, 0)",
+    "degree": 8
+   },
+   {
+    "equation of": "(4, 2)",
+    "its only term": "(2, 0) (4, 2) (31, 1) (33, 1) (54, 0) (69, 0) (80, 0) (91, 0)",
+    "degree": 8
+   },
+   {
+    "equation of": "(23, 4)",
+    "its only term": "(4, 1) (23, 4) (48, 0) (54, 0) (56, 0) (69, 0) (70, 1) (131, 0)",
+    "degree": 8
+   },
+   {
+    "equation of": "(35, 1)",
+    "its only term": "(3, 0) (35, 1) (48, 0) (61, 1) (64, 0) (111, 0) (113, 0) (123, 0)",
+    "degree": 8
+   },
+   {
+    "equation of": "(48, 0)",
+    "its only term": "(3, 0) (35, 1) (48, 0) (61, 1) (64, 0) (111, 0) (113, 0) (123, 0)",
+    "degree": 8
+   },
+   {
+    "equation of": "(61, 1)",
+    "its only term": "(3, 0) (35, 1) (48, 0) (61, 1) (64, 0) (111, 0) (113, 0) (123, 0)",
+    "degree": 8
+   },
+   {
+    "equation of": "(64, 0)",
+    "its only term": "(3, 0) (35, 1) (48, 0) (61, 1) (64, 0) (111, 0) (113, 0) (123, 0)",
+    "degree": 8
+   },
+   {
+    "equation of": "(92, 2)",
+    "its only term": "(31, 1) (35, 1) (48, 0) (57, 0) (69, 0) (73, 0) (92, 2) (131, 0)",
+    "degree": 8
+   },
+   {
+    "equation of": "(111, 0)",
+    "its only term": "(3, 0) (35, 1) (48, 0) (61, 1) (64, 0) (111, 0) (113, 0) (123, 0)",
+    "degree": 8
+   },
+   {
+    "equation of": "(113, 0)",
+    "its only term": "(3, 0) (35, 1) (48, 0) (61, 1) (64, 0) (111, 0) (113, 0) (123, 0)",
+    "degree": 8
+   },
+   {
+    "equation of": "(115, 2)",
+    "its only term": "(4, 1) (48, 0) (54, 0) (56, 0) (69, 0) (91, 0) (115, 2) (131, 0)",
+    "degree": 8
+   },
+   {
+    "equation of": "(123, 0)",
+    "its only term": "(3, 0) (35, 1) (48, 0) (61, 1) (64, 0) (111, 0) (113, 0) (123, 0)",
+    "degree": 8
+   }
+  ]
+ },
+ "one field of the 38 switched off": [
+  {
+   "off": "(0, 2)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 4,
+    "independent equations": 13,
+    "independent directions they can use (Rado rank)": 9,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 1,
+    "single-term equations": 5,
+    "independent equations": 18,
+    "independent directions they can use (Rado rank)": 13,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": []
+  },
+  {
+   "off": "(2, 0)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 4,
+    "independent equations": 13,
+    "independent directions they can use (Rado rank)": 9,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 1,
+    "single-term equations": 6,
+    "independent equations": 17,
+    "independent directions they can use (Rado rank)": 11,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": [
+    "e"
+   ]
+  },
+  {
+   "off": "(3, 0)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 2,
+    "independent equations": 12,
+    "independent directions they can use (Rado rank)": 10,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 0,
+    "single-term equations": 5,
+    "independent equations": 17,
+    "independent directions they can use (Rado rank)": 12,
+    "passes": false
+   },
+   "D cone": false,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": [
+    "W3",
+    "octet"
+   ]
+  },
+  {
+   "off": "(4, 1)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 1,
+    "independent equations": 13,
+    "independent directions they can use (Rado rank)": 12,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 1,
+    "single-term equations": 4,
+    "independent equations": 16,
+    "independent directions they can use (Rado rank)": 13,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": []
+  },
+  {
+   "off": "(9, 0)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 1,
+    "independent equations": 13,
+    "independent directions they can use (Rado rank)": 11,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 1,
+    "single-term equations": 5,
+    "independent equations": 18,
+    "independent directions they can use (Rado rank)": 13,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": []
+  },
+  {
+   "off": "(27, 2)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 2,
+    "independent equations": 13,
+    "independent directions they can use (Rado rank)": 11,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 1,
+    "single-term equations": 6,
+    "independent equations": 18,
+    "independent directions they can use (Rado rank)": 12,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": []
+  },
+  {
+   "off": "(31, 1)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 1,
+    "independent equations": 13,
+    "independent directions they can use (Rado rank)": 12,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 1,
+    "single-term equations": 3,
+    "independent equations": 17,
+    "independent directions they can use (Rado rank)": 14,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": []
+  },
+  {
+   "off": "(33, 1)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 1,
+    "independent equations": 13,
+    "independent directions they can use (Rado rank)": 10,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 1,
+    "single-term equations": 6,
+    "independent equations": 17,
+    "independent directions they can use (Rado rank)": 11,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": []
+  },
+  {
+   "off": "(35, 1)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 1,
+    "independent equations": 12,
+    "independent directions they can use (Rado rank)": 11,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 0,
+    "single-term equations": 6,
+    "independent equations": 16,
+    "independent directions they can use (Rado rank)": 11,
+    "passes": false
+   },
+   "D cone": false,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": [
+    "W3",
+    "octet"
+   ]
+  },
+  {
+   "off": "(48, 0)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 1,
+    "independent equations": 13,
+    "independent directions they can use (Rado rank)": 12,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 0,
+    "single-term equations": 3,
+    "independent equations": 15,
+    "independent directions they can use (Rado rank)": 13,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": [
+    "W3",
+    "octet"
+   ]
+  },
+  {
+   "off": "(54, 0)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 2,
+    "independent equations": 13,
+    "independent directions they can use (Rado rank)": 11,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 1,
+    "single-term equations": 3,
+    "independent equations": 15,
+    "independent directions they can use (Rado rank)": 13,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": []
+  },
+  {
+   "off": "(56, 0)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 2,
+    "independent equations": 13,
+    "independent directions they can use (Rado rank)": 11,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 1,
+    "single-term equations": 3,
+    "independent equations": 16,
+    "independent directions they can use (Rado rank)": 13,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": [
+    "Q"
+   ]
+  },
+  {
+   "off": "(57, 0)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 1,
+    "independent equations": 13,
+    "independent directions they can use (Rado rank)": 12,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 1,
+    "single-term equations": 5,
+    "independent equations": 17,
+    "independent directions they can use (Rado rank)": 13,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": []
+  },
+  {
+   "off": "(59, 2)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 2,
+    "independent equations": 13,
+    "independent directions they can use (Rado rank)": 11,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 1,
+    "single-term equations": 5,
+    "independent equations": 18,
+    "independent directions they can use (Rado rank)": 13,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": []
+  },
+  {
+   "off": "(60, 0)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 1,
+    "independent equations": 13,
+    "independent directions they can use (Rado rank)": 12,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 1,
+    "single-term equations": 5,
+    "independent equations": 18,
+    "independent directions they can use (Rado rank)": 13,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": []
+  },
+  {
+   "off": "(61, 1)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 2,
+    "independent equations": 13,
+    "independent directions they can use (Rado rank)": 11,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 0,
+    "single-term equations": 5,
+    "independent equations": 18,
+    "independent directions they can use (Rado rank)": 13,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": []
+  },
+  {
+   "off": "(64, 0)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 1,
+    "independent equations": 13,
+    "independent directions they can use (Rado rank)": 12,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 0,
+    "single-term equations": 6,
+    "independent equations": 18,
+    "independent directions they can use (Rado rank)": 12,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": []
+  },
+  {
+   "off": "(65, 0)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 1,
+    "independent equations": 13,
+    "independent directions they can use (Rado rank)": 12,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 1,
+    "single-term equations": 5,
+    "independent equations": 18,
+    "independent directions they can use (Rado rank)": 13,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": []
+  },
+  {
+   "off": "(67, 1)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 2,
+    "independent equations": 13,
+    "independent directions they can use (Rado rank)": 11,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 1,
+    "single-term equations": 5,
+    "independent equations": 18,
+    "independent directions they can use (Rado rank)": 13,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": []
+  },
+  {
+   "off": "(69, 0)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 0,
+    "independent equations": 12,
+    "independent directions they can use (Rado rank)": 12,
+    "passes": true
+   },
+   "at degree 8": {
+    "monomials with every field on": 1,
+    "single-term equations": 1,
+    "independent equations": 13,
+    "independent directions they can use (Rado rank)": 12,
+    "passes": false
+   },
+   "D cone": false,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": []
+  },
+  {
+   "off": "(70, 1)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 2,
+    "independent equations": 13,
+    "independent directions they can use (Rado rank)": 11,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 1,
+    "single-term equations": 4,
+    "independent equations": 17,
+    "independent directions they can use (Rado rank)": 13,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": []
+  },
+  {
+   "off": "(72, 0)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 2,
+    "independent equations": 13,
+    "independent directions they can use (Rado rank)": 11,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 1,
+    "single-term equations": 5,
+    "independent equations": 18,
+    "independent directions they can use (Rado rank)": 13,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": []
+  },
+  {
+   "off": "(73, 0)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 2,
+    "independent equations": 13,
+    "independent directions they can use (Rado rank)": 11,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 1,
+    "single-term equations": 5,
+    "independent equations": 17,
+    "independent directions they can use (Rado rank)": 13,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": []
+  },
+  {
+   "off": "(76, 2)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 1,
+    "independent equations": 13,
+    "independent directions they can use (Rado rank)": 12,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 1,
+    "single-term equations": 5,
+    "independent equations": 18,
+    "independent directions they can use (Rado rank)": 13,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": []
+  },
+  {
+   "off": "(79, 0)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 2,
+    "independent equations": 13,
+    "independent directions they can use (Rado rank)": 11,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 1,
+    "single-term equations": 5,
+    "independent equations": 18,
+    "independent directions they can use (Rado rank)": 13,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": []
+  },
+  {
+   "off": "(80, 0)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 2,
+    "independent equations": 13,
+    "independent directions they can use (Rado rank)": 11,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 1,
+    "single-term equations": 6,
+    "independent equations": 17,
+    "independent directions they can use (Rado rank)": 12,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": []
+  },
+  {
+   "off": "(87, 1)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 1,
+    "independent equations": 13,
+    "independent directions they can use (Rado rank)": 12,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 1,
+    "single-term equations": 5,
+    "independent equations": 18,
+    "independent directions they can use (Rado rank)": 13,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": []
+  },
+  {
+   "off": "(90, 0)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 2,
+    "independent equations": 13,
+    "independent directions they can use (Rado rank)": 11,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 1,
+    "single-term equations": 6,
+    "independent equations": 18,
+    "independent directions they can use (Rado rank)": 12,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": []
+  },
+  {
+   "off": "(91, 0)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 2,
+    "independent equations": 13,
+    "independent directions they can use (Rado rank)": 11,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 1,
+    "single-term equations": 4,
+    "independent equations": 16,
+    "independent directions they can use (Rado rank)": 13,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": []
+  },
+  {
+   "off": "(92, 1)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 2,
+    "independent equations": 13,
+    "independent directions they can use (Rado rank)": 11,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 1,
+    "single-term equations": 6,
+    "independent equations": 18,
+    "independent directions they can use (Rado rank)": 13,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": []
+  },
+  {
+   "off": "(94, 0)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 2,
+    "independent equations": 13,
+    "independent directions they can use (Rado rank)": 11,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 1,
+    "single-term equations": 6,
+    "independent equations": 18,
+    "independent directions they can use (Rado rank)": 12,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": []
+  },
+  {
+   "off": "(111, 0)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 2,
+    "independent equations": 12,
+    "independent directions they can use (Rado rank)": 9,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 0,
+    "single-term equations": 7,
+    "independent equations": 17,
+    "independent directions they can use (Rado rank)": 10,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": [
+    "W3",
+    "octet"
+   ]
+  },
+  {
+   "off": "(112, 0)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 0,
+    "independent equations": 12,
+    "independent directions they can use (Rado rank)": 12,
+    "passes": true
+   },
+   "at degree 8": {
+    "monomials with every field on": 1,
+    "single-term equations": 5,
+    "independent equations": 17,
+    "independent directions they can use (Rado rank)": 12,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": []
+  },
+  {
+   "off": "(113, 0)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 1,
+    "independent equations": 13,
+    "independent directions they can use (Rado rank)": 12,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 0,
+    "single-term equations": 5,
+    "independent equations": 18,
+    "independent directions they can use (Rado rank)": 13,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": []
+  },
+  {
+   "off": "(120, 0)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 2,
+    "independent equations": 13,
+    "independent directions they can use (Rado rank)": 11,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 1,
+    "single-term equations": 6,
+    "independent equations": 18,
+    "independent directions they can use (Rado rank)": 12,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": []
+  },
+  {
+   "off": "(121, 1)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 2,
+    "independent equations": 13,
+    "independent directions they can use (Rado rank)": 11,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 1,
+    "single-term equations": 5,
+    "independent equations": 18,
+    "independent directions they can use (Rado rank)": 12,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": []
+  },
+  {
+   "off": "(123, 0)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 2,
+    "independent equations": 12,
+    "independent directions they can use (Rado rank)": 10,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 0,
+    "single-term equations": 7,
+    "independent equations": 18,
+    "independent directions they can use (Rado rank)": 11,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": []
+  },
+  {
+   "off": "(131, 0)",
+   "torus test at degree 7": {
+    "monomials with every field on": 0,
+    "single-term equations": 2,
+    "independent equations": 13,
+    "independent directions they can use (Rado rank)": 11,
+    "passes": false
+   },
+   "at degree 8": {
+    "monomials with every field on": 1,
+    "single-term equations": 4,
+    "independent equations": 15,
+    "independent directions they can use (Rado rank)": 12,
+    "passes": false
+   },
+   "D cone": true,
+   "U(1) rank": 14,
+   "blocks that lose rank (up to 8 vevs)": []
+  }
+ ]
+}

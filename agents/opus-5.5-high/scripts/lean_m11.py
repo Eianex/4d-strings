@@ -114,7 +114,7 @@ class Hidden:
         rows = np.array(rows)
         sv = np.linalg.svd(np.c_[rows.real, rows.imag], compute_uv=False)
         ch = [x if y > 0 else x.T for _, y, x in self.ops if y]
-        up, dn = (np.linalg.svd(np.array([w @ v for w in q]), compute_uv=False) for q in (ch, [x.T for x in ch]))
+        up, dn = (np.linalg.svd(np.array([w @ v for w in q]), compute_uv=False) if q else np.zeros(0) for q in (ch, [x.T for x in ch]))
         rk = int((sv > 1e-7).sum())
         return {"fields": m, "D residual": float(np.abs(res(best)).max()), "generators": len(rows), "broken": rk, "unbroken": len(rows) - rk, "smallest nonzero, largest zero": [float(sv[rk - 1]), float(sv[rk]) if rk < len(sv) else 0.0],
                 "singular values of X v (6Y = +6)": np.round(up, 6).tolist(), "of X^+ v": np.round(dn, 6).tolist()}

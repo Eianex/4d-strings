@@ -1,0 +1,94 @@
+{
+ "support": "the 38 fields of the old point without (69,0), (76,2), (59,2), (27,2)",
+ "singular values of the charges of the support (the last one is zero: one U(1) unbroken)": [
+  1.174693527763207,
+  1.03047101976437,
+  3.280514761381993e-16
+ ],
+ "unbroken direction in the basis of Q": [
+  -0.0,
+  0.0,
+  0.0,
+  -0.0,
+  0.0,
+  0.0,
+  -0.0,
+  0.5,
+  -0.866025403784,
+  0.0,
+  0.0,
+  -0.0,
+  0.0,
+  0.0
+ ],
+ "xi along it": -1.130078004121448e-19,
+ "charge unit": 0.7071067811865468,
+ "charges by type of state (charge: number of states)": {
+  "1": {
+   "-1": 14,
+   "0": 100,
+   "1": 14
+  },
+  "L": {
+   "0": 9
+  },
+  "e": {
+   "0": 5
+  },
+  "eb": {
+   "0": 2
+  },
+  "octet": {
+   "0": 1
+  },
+  "W3": {
+   "0": 1
+  },
+  "H": {
+   "0": 6
+  },
+  "d": {
+   "0": 11
+  },
+  "db": {
+   "0": 8
+  },
+  "Q": {
+   "0": 4
+  },
+  "u": {
+   "0": 3
+  },
+  "Qb": {
+   "0": 1
+  }
+ },
+ "types with a charged state": [
+  "1"
+ ],
+ "even singlets (the 62 fields) with charge": {
+  "(0, 0)": -1,
+  "(0, 5)": 1,
+  "(4, 2)": 1,
+  "(23, 1)": -1,
+  "(23, 4)": 1,
+  "(27, 2)": 1,
+  "(31, 2)": 1,
+  "(59, 2)": 1,
+  "(69, 0)": -1,
+  "(76, 2)": 1,
+  "(92, 2)": 1,
+  "(101, 0)": -1,
+  "(115, 2)": 1,
+  "(121, 0)": -1
+ },
+ "of them on in the support": [],
+ "odd singlets N: number with charge +1, -1, 0": [
+  5,
+  9,
+  52
+ ],
+ "N exactly massless at every order while the U(1) is unbroken (difference of the two charge classes)": 4,
+ "every W monomial of the table is neutral": true,
+ "W monomials linear in one charged field and with no other charged field (they would give its F equation a term on the branch)": 0
+}

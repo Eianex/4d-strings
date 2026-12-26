@@ -15,6 +15,7 @@ Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE COMMAND ...
 
 import gzip
 import json
+import os
 import sys
 import time
 
@@ -507,7 +508,7 @@ def checks(path, file, name, out, draws=20, double=200, order=None):
            "zero threshold (relative, multiprecision)": float(ZERO), "digits": mp.mp.dps, "thresholds Delta/k (colour, weak, hypercharge)": cl.THR}
     print(json.dumps(res), flush=True)
     v = np.array([complex(z) for z in y])
-    for thr in (False, True):
+    for thr in (False,) if os.environ.get("NOTHR") else (False, True):   # NOTHR=1: only without the string thresholds (they move the forces item alone)
         cl.thresholds(thr)
         d, m, p = rl.build(path, rec["variant"], rec["wdraw"], k, show=False)
         cd.K = k

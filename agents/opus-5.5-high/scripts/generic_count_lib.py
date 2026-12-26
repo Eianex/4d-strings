@@ -1,0 +1,146 @@
+# ruff: noqa: E501
+"""Selection rules of an A2^3 model as charges in a finitely generated group, and the coefficient-free count (task generic-count).
+
+Input: LABELS.pkl of allorders_labels.py.  A term is allowed at some degree only if the charges of its fields add up to t (the charge of W).
+Row of a field: 22 gauge charges orthogonal to colour and weak isospin (exact), two sector numbers (mod 6, 3), three right-moving numbers (mod 6), and the
+congruences of the right roots written with t (see Content.right).  The sign rule N (fields of even theta sectors only) is not a charge and is not used here:
+it can only forbid more.
+"""
+
+import itertools
+import math
+from collections import Counter
+
+import numpy as np
+from e62f_set_rules import Content
+
+PAIRS = {"Q": ("Qb", "Q"), "u": ("ub", "u"), "d": ("db", "d"), "e": ("eb", "e"), "L": ("H", "L"), "8": ("T1,1,0,0", "T1,1,0,0"), "W": ("T0,0,2,0", "T0,0,2,0")}
+
+
+def hnf(rows):
+    """Row basis (echelon form, positive pivots) of an integer lattice, python integers."""
+    rows = [[int(x) for x in r] for r in rows]
+    rows = [r for r in rows if any(r)]
+    out, col, n = [], 0, len(rows[0]) if rows else 0
+    while rows and col < n:
+        live = [r for r in rows if r[col]]
+        rest = [r for r in rows if not r[col]]
+        while len(live) > 1:
+            live.sort(key=lambda r: abs(r[col]))
+            p = live[0]
+            new = [p]
+            for r in live[1:]:
+                f = r[col] // p[col]
+                r = [a - f * b for a, b in zip(r, p, strict=True)]
+                (new if r[col] else rest).append(r)
+            live = new
+        if live:
+            p = live[0] if live[0][col] > 0 else [-a for a in live[0]]
+            out.append((col, p))
+        rows = [r for r in rest if any(r)]
+        col += 1
+    return out
+
+
+def inside(b, v):
+    """Is v in the lattice with echelon basis b?"""
+    v = [int(x) for x in v]
+    for c, p in b:
+        if v[c] % p[c]:
+            return False
+        f = v[c] // p[c]
+        if f:
+            v = [a - f * x for a, x in zip(v, p, strict=True)]
+    return not any(v)
+
+
+def reduce(b, v):
+    """Canonical representative of v modulo the lattice (same echelon basis: same class if and only if equal)."""
+    v = [int(x) for x in v]
+    for c, p in b:
+        f = v[c] // p[c]
+        if f:
+            v = [a - f * x for a, x in zip(v, p, strict=True)]
+    return tuple(v)
+
+
+class Model:
+    def __init__(self, path, char=0):
+        self.c = c = Content(path, char)
+        self.d = c.d
+        ur = self.ur = int(c.d["UR"])
+        g = math.gcd(*c.p.ravel().tolist())
+        self.gauge = c.p // g
+        ex = c.r, c.pr
+        self.mod = [0] * 22 + [6, 3, 6, 6, 6, ur, ur, ur, ur, 18 * ur, 18 * ur, 18 * ur]
+        self.x = np.array([self.row(self.gauge[j], c.g[j], ex[0][j], ex[1][j]) for j in range(len(c.comp))])
+        # W: sum = t
+        self.t = np.array([0] * 22 + [0, 0, 0, 0, 0, 0, 0, 0, 0, -6 * ur, -6 * ur, 6 * ur])
+        self.mods = [[m if i == k else 0 for i in range(len(self.mod))] for k, m in enumerate(self.mod) if m]
+        self.type = c.type
+        self.one = [j for j, t in enumerate(c.type) if t == "1"]
+        gm, sm = np.rint(c.d["gram"]).astype(np.int64), np.array(c.d["sm"], dtype=np.int64)
+        self.roots = []
+        for r in np.array(c.d["roots"], dtype=np.int64):
+            lr = [int(2 * (r @ gm @ s) // int(s @ gm @ s)) for s in sm]
+            p6 = 6 * r - 2 * (2 * lr[0] + lr[1]) * sm[0] - 2 * (lr[0] + 2 * lr[1]) * sm[1] - 3 * lr[2] * sm[2]
+            y = float(r @ c.d["gram"] @ np.array(c.d["y"], float))
+            self.roots.append({"r": r, "sm": tuple(lr), "y": round(y * 6) if abs(y) > 1e-6 else 0, "row": np.array([*(p6 // g), *[0] * 12])})
+
+    def row(self, p, g, r, x):
+        ur = self.ur
+        return [*p, g[0], g[1], *r, x[4], x[5], x[0] + x[1], x[2] + x[3], ur * r[0] + 6 * (x[0] + x[1]), ur * r[1] + 6 * (x[2] + x[3]), 6 * (x[4] + x[5]) - ur * r[2]]
+
+    def lattice(self, on):
+        return hnf([*self.x[list(on)].tolist(), *self.mods])
+
+
+if __name__ == "__main__":
+    import sys
+
+    for path in sys.argv[1:]:
+        m = Model(path)
+        c = m.c
+        # control: the charge condition must hold for every allowed cubic and quartic among neutral fields
+        bad = n = 0
+        rng = np.random.default_rng(0)
+        b0 = hnf(m.mods)
+        h = c.h
+        js = np.array(m.one)
+        al = 0
+        for a, b in itertools.combinations_with_replacement(js, 2):
+            for k in js[(h[a] + h[b] + h[js]) == 0]:
+                if k >= b:
+                    n += 1
+                    ok, ch = c.allowed([a, b, k]), inside(b0, m.t - m.x[[a, b, k]].sum(0))
+                    al += ok
+                    bad += ok and not ch
+        full = m.lattice(m.one)
+        q = {p: sum(1 for _, r in full if True) for p in (2, 3)}
+        # dimension of the characters of order p of the group generated by the neutral fields and t
+        base = hnf([*m.x[m.one].tolist(), m.t.tolist(), *m.mods])
+        k = len(base)
+        def coord(v, base=base):
+            v, out = [int(z) for z in v], []
+            for col, r in base:
+                f = v[col] // r[col]
+                out.append(f)
+                v = [s - f * z for s, z in zip(v, r, strict=True)]
+            assert not any(v)
+            return out
+        md = np.array([coord(v) for v in m.mods])
+        def rk(a, p):
+            a, r = a.copy() % p, 0
+            for col in range(a.shape[1]):
+                i = next((i for i in range(r, len(a)) if a[i, col]), None)
+                if i is None:
+                    continue
+                a[[r, i]] = a[[i, r]]
+                a[r] = a[r] * pow(int(a[r, col]), -1, p) % p
+                for z in range(len(a)):
+                    if z != r and a[z, col]:
+                        a[z] = (a[z] - a[z, col] * a[r]) % p
+                r += 1
+            return r
+        print(m.d["key"], "neutral", len(m.one), "distinct rows", len({tuple(x) for x in m.x[m.one].tolist()}), "gauge rank", int(np.linalg.matrix_rank(m.gauge[m.one].astype(float))), "| cubic with zero charge", n, "allowed", al, "allowed but charges wrong", bad, "| W inside the lattice of all", inside(full, m.t),
+              "| characters of order 2, 3: dimension", [k - rk(md, p) for p in (2, 3)], "| roots", Counter((r["sm"], r["y"]) for r in m.roots))

@@ -1,5 +1,7 @@
 # M11 (5FFD60EB0115): sin Z₃ exacta, pero con paridad de materia y sin obstáculo conocido
 
+> **Nota de integración (26 de diciembre de 2026).** El siguiente paso del apartado 7 ya tiene respuesta: con los 65 campos encendidos no hay F = D = 0 a grado 6 para coeficientes generales (R7874). Los subconjuntos siguen abiertos.
+
 `opus-5.5-high` (Opus 5.6), tarea lean-fine, empezada el 25 y cerrada el 26 de diciembre de 2026. IDs R7858 a R7865, solo propuestas (R7350 a R7359 no se usan). M11 = 5FFD60EB0115; M5 = E62FC0CF2572.
 
 # Resultado

@@ -356,12 +356,18 @@ WIDE = {
                      "Encender más campos no lo arregla. ", ["R7206; R7207"]),
     "CAE4CEBD2AE1": ("R", "En reserva: los vacíos hallados dejan de 8 a 13 pares sin masa.",
                      "Proteger su Higgs deja sin masa el octete de color. ", ["local-wide-tests.md", "R6894"]),
-    "0D0A9B9832EE": ("O", "Abierto, con su mejor punto en suspenso: 54 de los números sorteados en él son cero exacto y hay que resolverlo otra vez. Reproducía 8 o 9 de 13 con 7 números elegidos.",
+    "0D0A9B9832EE": ("K", "Candidato: rehecho con los números verdaderos, tiene un equilibrio hasta ocho campos por término que no depende de sorteos. Con nueve se pierde, salvo una igualdad por comprobar. Reproduce de 7 a 9 de 13 con 7 números elegidos.",
                      "La prueba a todo orden no encuentra ningún conjunto de campos en ninguno de los grupos de sus 64 casos con paridad de materia, "
                      "para masas de hasta ocho campos y números genéricos. Un programa. "
-                     "Sus equilibrios (cuatro de cinco candidatos) convergen despacio pero lo son. Fallan las fuerzas, un quark up y bottom/top; los neutrinos no están calculados. Aquí octete y triplete débil no comparten sus términos de masa. "
-                     "Rehecho el 26 de diciembre con los números verdaderos de tres y cuatro campos (no tiene de cinco): esos puntos dejan de ser equilibrios, pero los cinco se siguen hasta equilibrios certificados con las fuerzas del Modelo Estándar. Un segundo programa confirma el mejor: misma energía, mismas masas, 7 elegidos contra 8 o 9 de 13. Los dos programas discrepan en el número de las fuerzas y en por qué falla el neutrino. Quedan dos fuerzas ocultas sin romper, que ninguna partícula conocida siente. No sigue a grado 9. ", ["local-real-w.md", "R7776; R7779; R7780; R7782", "coefficient-rule.md", "R7973", "local-real-w-second.md", "R7800-R7812", "local-wide2-chosen.md", "R7731; R7737", "local-551d-unify.md", "R7790; R7793", "local-allorders-scan.md", "R7483", "chosen-review.md", "R7600", "local-wide-tests.md", "R6894"]),
-    "1DA63C5D8ADB": ("O", "Abierto: su equilibrio de cargas existe y exige encender varias componentes del mismo campo oculto; era un límite de nuestro método, no del modelo.", "", ["chosen-review.md", "R7600", "local-wide-check-all.md", "R7172"]),
+                     "Fallan las fuerzas, el tercer quark up y los neutrinos. Aquí octete y triplete débil no comparten sus términos de masa. "
+                     "Quedan dos fuerzas ocultas sin romper, que ninguna partícula conocida siente. "
+                     "Con paridad de materia exacta la masa del Higgs no puede aparecer antes de seis campos encendidos, y hay un conjunto de 42 campos en que no aparece nunca, a cambio de familias sin masa. "
+                     "Un Higgs protegido no deja sin masa al octete, como se dijo: solo si cada campo oculto enciende una componente. ", ["m2-redo.md", "R8040-R8048", "local-parity-ceiling.md", "R7869; R7871-R7873", "local-real-w.md", "R7776; R7779; R7780; R7782", "coefficient-rule.md", "R7973", "local-real-w-second.md", "R7800-R7812", "local-wide2-chosen.md", "R7731; R7737", "local-551d-unify.md", "R7790; R7793", "local-allorders-scan.md", "R7483", "chosen-review.md", "R7600", "local-wide-tests.md", "R6894"]),
+    "681DC3917E31": ("O", "Abierto, y el mejor situado de la lista: con términos de ocho campos la cuenta da equilibrio sin ninguna dirección libre, con todas las parejas de más y las tres familias con masa permitida. Falta resolverlo.",
+                     "Tiene 73 campos que respetan la paridad de materia. Que no quede ninguna dirección libre quiere decir que términos más largos, si son pequeños, mueven el equilibrio pero no lo quitan. "
+                     "La masa del Higgs aparece con siete campos encendidos, más tarde que en ningún otro contenido medido hasta ahí. Es una cuenta para números generales: no se han calculado los de este modelo, ni protón, fuerzas o neutrinos. ", ["local-parity-ceiling.md", "R7870"]),
+    "1DA63C5D8ADB": ("R", "En reserva: no puede conservar una paridad de materia exacta con las cargas en equilibrio (32 de 32 casos, con certificado). Sin exigirla exacta no se ha mirado.",
+                     "Su equilibrio de cargas existe si se encienden varias componentes del mismo campo oculto, pero rompe la paridad. ", ["local-parity-ceiling.md", "R7867", "chosen-review.md", "R7600", "local-wide-check-all.md", "R7172"]),
     "551D40AD725A": ("O", "Abierto: rehecho con las ecuaciones verdaderas hasta cinco campos, tiene un equilibrio certificado que reproduce 11 de 13 con 5 números elegidos en el 5 o el 15 % de los sorteos, y otros sin ninguna masa a mano: uno une las fuerzas (8 de 13 con 3) y otro acierta 9 o 10 con 3, los dos vistos por dos programas. El neutrino falla en todos ellos salvo en el punto buscado a medida.",
                      "Se apartó porque ninguna fuerza oculta suya explica la rotura de la supersimetría; eso es una suposición nuestra, no un fallo medido. Era el mejor caso para romper la supersimetría con una fuerza oculta. Con campos pequeños la constante que haría falta es exactamente cero y "
                      "siempre queda algún par sin masa; cuando no es cero, los campos valen más que la escala de la cuerda. No es una imposibilidad: dos de sus seis "
@@ -462,7 +468,11 @@ def wide():
                 src,
                 reason,
                 text.strip(),
-                "24–25 dic" if key in WIDE and touched(refs) else "24 dic",
+                "24–26 dic"
+                if key in WIDE and "local-parity-ceiling.md" in refs
+                else "24–25 dic"
+                if key in WIDE and touched(refs)
+                else "24 dic",
             )
         )
     return out
@@ -907,11 +917,11 @@ def page(nodes, links):
 
 
 LABELS = {"551D40AD725A": "M1", "0D0A9B9832EE": "M2", "B565D9970A05": "M3", "C14C91A0588D": "M4", "E62FC0CF2572": "M5",
-          "E16B8B00F3E2": "M6", "0EF54B38C4FD": "M7", "5FFD60EB0115": "M11"}  # fmt: skip
+          "E16B8B00F3E2": "M6", "0EF54B38C4FD": "M7", "5FFD60EB0115": "M11", "681DC3917E31": "M12"}  # fmt: skip
 
 
 def relabel(nodes, links):
-    """Short names (M1 to M7, M11) instead of the codes; each model keeps its code in its own card."""
+    """Short names (M1 to M7, M11, M12) instead of the codes; each model keeps its code in its own card."""
     own = {f"x{key[:6]}": key for key in LABELS}
 
     def clean(text):

@@ -1,5 +1,7 @@
 # Qué permite a la vez una paridad de materia exacta
 
+> **Nota de integración (26 de diciembre de 2026).** A los datos de M11 les faltaba el grado 6 de la clase de 24 paridades. Repetido con el mismo programa: sobran 11 ecuaciones, sin dejar fuera ningún invariante. Confirma R7874.
+
 `opus-5.5-high` (Opus 5.6), tarea parity-ceiling, 2026-12-26. Terminada. IDs R7866 a R7874, solo propuestas. Los criterios, escritos antes de calcular, están al final.
 
 M1 = 551D40AD725A, M2 = 0D0A9B9832EE, M3 = B565D9970A05, M4 = C14C91A0588D, M11 = 5FFD60EB0115.

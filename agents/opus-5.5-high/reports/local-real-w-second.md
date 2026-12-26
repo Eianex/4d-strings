@@ -1,5 +1,7 @@
 # 0D0A9B9832EE, character 41: a second, independent code for the point of real-w
 
+> **Nota de integración (26 de diciembre de 2026).** El desacuerdo de los neutros está resuelto en `m2-redo.md` (R8045): los acoplos de Dirac de 0,01 a 2,7 GeV no existen, y el bloque e impar es 0,493 y 0,238.
+
 > **Nota de integración (26 de diciembre de 2026).** El punto de 0D0A9B9832EE de este informe usa 54 coeficientes sorteados que son cero exacto (R7973): queda en suspenso hasta resolverlo de nuevo.
 
 Task `real-w-second`, `opus-5.5-high` (run on Fable 5.2), 26 December 2026. Proposed IDs R7800 to R7812 (proposals only).

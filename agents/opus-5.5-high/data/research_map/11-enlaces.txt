@@ -133,3 +133,13 @@
 ~puntoexacto|torsion|cambiar la torsión tampoco quita la anomalía
 ~semisimple|su3siete|es el ejemplo
 ~su3genericos|d28666|el mismo problema: proteger una masa y no otra
+
+~sinanom|puntoexacto|refuta la sospecha sobre el top
+~sinanom|semisimple|la misma falta de anomalía, sin ser semisimples
+~semilista|su3siete|es uno de los cinco
+~m2nuevo|x0D0Av|lo sustituye
+~coefregla|m2nuevo|con sus ceros puestos
+~paridad|x5FFD60|con todos los campos no hay equilibrio a grado seis
+~paridad|x681DC3|el mejor de la lista, sin direcciones libres
+~paridad|x1DA63C|el único que se pierde
+~m2higgs|su3genericos|el mismo precio: proteger al Higgs quita masas

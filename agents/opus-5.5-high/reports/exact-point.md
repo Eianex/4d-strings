@@ -1,5 +1,7 @@
 # exact-point: qué modelos no necesitan salir del punto exacto
 
+> **Nota de integración (26 de diciembre de 2026).** La conjetura R7988 (T = 0 excluye el top cúbico) es falsa: ver `t0-top.md`, R8010. En las lecturas de SU(3)⁷ el top lo prohíben las reglas, no las cargas.
+
 Tarea `exact-point`, `opus-5.5-high` (Opus 5.6), 26 de diciembre de 2026. IDs propuestos R7980 a R7989 (solo propuestas). Sin PR.
 Los criterios se subieron antes de calcular y están al final sin cambios. Un autor; nadie lo ha revisado. No se ha sorteado ningún coeficiente.
 

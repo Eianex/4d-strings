@@ -1,5 +1,7 @@
 # t0-top: ¿los modelos sin U(1) anómalo no pueden tener un top a orden cúbico?
 
+> **Nota de integración (26 de diciembre de 2026).** Los modelos R1, R2 y R3 de este informe se llaman **T1, T2 y T3** en los textos para personas, para no confundirlos con los identificadores del registro.
+
 Tarea `t0-top`, `opus-5.5-high` (Opus 5.6), 26 de diciembre de 2026. IDs propuestos R8010 a R8019 (solo propuestas). Sin PR.
 Los criterios se subieron antes de calcular y están al final sin cambios. Un autor, nadie lo ha revisado.
 

@@ -3,7 +3,7 @@ Aquí está el modelo que sigue vivo, el 27, y casi todos los abiertos.
 En la cuerda heterótica las ondas que van hacia la izquierda y hacia la derecha son de tipos distintos. Se puede girar cada lado de forma distinta (orbifold asimétrico: un espacio plano dividido por un giro). Las cargas posibles forman una red de puntos de 24 direcciones a la izquierda. La elección de esa red, del giro y de un desplazamiento fija fuerzas y partículas. Es la rama más explorada del proyecto.
 
 @niemeier|hetero|family|R|M|Las 24 redes de Niemeier, a nivel 1|382 fondos, 4411 modelos|7–18 dic|notes/rigid-lattice-census.md; R073; R069
-Hay modelos con tres familias, pero ninguno llega entero al Modelo Estándar sin cargas o fuerzas equivocadas.
+Hay modelos con tres familias. Tres de ellos (T1, T2 y T3) llegan al Modelo Estándar con el top directo permitido y equilibrio a grado bajo; falta casi todo lo demás.
 Una red par y autodual de 24 direcciones es de uno de 24 tipos, clasificados por Niemeier. Veintitrés tienen raíces (vectores cortos que dan fuerzas como la del color) y una, la de Leech, no tiene. Aquí están las construcciones que usan una sola de esas redes sin permutar bloques o con permutaciones simples. Lo aprendido llevó a los modelos posteriores con bloques E6.
 
 @leech|niemeier|class|A|M|Red de Leech (sin raíces)|60 planos posibles: 12 quirales y 48 no|7–18 dic|notes/leech-6a-orbifold.md; notes/leech-spacetime-plane.md; notes/front-b-18.md; R1420; R1123; R1840
@@ -79,8 +79,8 @@ Exactamente tres familias, pero no es el Modelo Estándar; 20 de los 24 casos po
 Existe un vacío con las cargas equilibradas y tres familias. Al buscar la hipercarga en toda la red original, 20 de 24 casos quedaron cerrados con aritmética exacta. Dos (A5 y A6) quedaron abiertos por tamaño.
 
 @census|niemeier|class|R|C|Censo de modelos rígidos con líneas de Wilson|4411 modelos; 4348 quirales; 1592 con tres familias|15–16 dic|notes/rigid-lattice-census.md; notes/rigid-wilson-lines.md; R069; R073
-Hay 1592 con tres familias, pero sus hipercargas no dan bien las fuerzas medidas.
-Una línea de Wilson es un giro extra al dar la vuelta por la parte interna; equivale a cambiar de red. El censo de fondos es completo: 382, de los que 381 están en redes con raíces y uno en Leech. De los 1592 con tres familias se estudiaron a fondo unos pocos, los de los nodos hijos.
+Hay 1592 con tres familias. Las hipercargas más sencillas no daban bien las fuerzas; al buscar otras han salido tres candidatos.
+Una línea de Wilson es un giro extra al dar la vuelta por la parte interna; equivale a cambiar de red. El censo de fondos es completo: 382, de los que 381 están en redes con raíces y uno en Leech. De los 1592 con tres familias se estudiaron a fondo unos pocos, los de los nodos hijos. Las primeras búsquedas de hipercarga no rompían el grupo que rodea al color y a la fuerza débil; el 26 de diciembre se ha permitido romperlo en un paso, y solo en los 107 sin fuerza anómala.
 
 @wl12|census|model|A|C|Modelo 12 (red A8 A5 A3 A2 A1²)|18 campos encendidos|15 dic|notes/rigid-wl-sm-vacua.md; R071; R072
 Primer vacío rígido con exactamente el grupo del Modelo Estándar; quedan dos términos que lo empujan.
@@ -221,3 +221,23 @@ Sobran direcciones respecto a las ecuaciones, así que hay solución salvo relac
 @su3cubico|su3siete|vacuum|X|C|Primer punto de SU(3)⁷, con términos que no existen|seis lecturas|26 dic|agents/opus-5.5-high/reports/su3-7-breaking.md; R7944; R7945; R7947; agents/opus-5.5-high/reports/su3-7-vacuum.md; R7961
 Descartado: era un equilibrio de unas ecuaciones con dos tipos de término que valen cero exacto en el modelo.
 Con los cuatro tipos de término de tres campos y números sorteados salían equilibrios sin parejas Q ni u de más. Al calcular los términos, dos de los cuatro desaparecen. El punto sencillo del mismo informe tampoco aguanta a todo orden: es exacto hasta trece campos y a catorce aparece el primer término.
+
+@sinanom|census|class|O|C|Modelos rígidos sin fuerza anómala y con top directo|107 modelos; 43 con top permitido; 24 lecturas de 14 modelos con equilibrio|26 dic|agents/opus-5.5-high/reports/t0-top.md; R8010; R8012; R8013; R8019
+Abierto: nada los empuja fuera del punto exacto, y 14 de los 107 llegan a las fuerzas del Modelo Estándar con tres familias, top permitido y equilibrio a grado 3 o 4.
+Se sospechaba que era imposible. La sospecha salía de mirar solo hipercargas que no rompen el grupo que rodea al color y a la fuerza débil. «Permitido» quiere decir que ninguna regla conocida prohíbe el término; nadie ha calculado su valor. La regla más fina se ha pasado a 13 de las 40 lecturas, y las 13 la cumplen. La lista es una cota inferior: en 20 modelos se cortó la búsqueda y no se han mirado hipercargas que rompan más. Otros cinco modelos se quedan en un grupo SU(5) que no se puede romper así. No se ha sorteado nada. Un programa, un autor.
+
+@t1|sinanom|model|K|C|T1: equilibrio seguro hasta siete campos y top permitido|k_Y = 8/3; 24 campos encendidos; 10 direcciones libres|26 dic|agents/opus-5.5-high/reports/t0-top.md; R8010; R8017
+Candidato: tres familias, el Modelo Estándar más dos fuerzas ocultas, y ningún término que estropee el equilibrio por debajo de ocho campos. Falta el valor del top, todos los órdenes y las fuerzas.
+Red A₃⁸, número 8. Las fuerzas ocultas son SU(2) y SU(4). Tiene tres Q justos y dos parejas u de más, con masa permitida. Una de sus cinco ternas de top no toca ningún término de masa. Permite dos términos directos (u d d y Q d L) que juntos desintegrarían el protón: es su mayor riesgo. Tiene partículas sin color con media carga eléctrica. La red, el desplazamiento, la hipercarga y los campos encendidos se eligen. Un programa. Se está estudiando a fondo.
+
+@t2|sinanom|model|K|C|T2: exactamente el Modelo Estándar, con un solo quark pesado|k_Y = 11/3; F = 0 hasta cinco campos; 14 direcciones libres|26 dic|agents/opus-5.5-high/reports/t0-top.md; R8010; R8018
+Candidato, el más limpio: exactamente las fuerzas del Modelo Estándar sin nada oculto, tres Q y tres u sin sobrantes, y el término directo solo puede dar masa a un quark de tipo up. Falta comprobar que el término no es cero, todos los órdenes y las fuerzas.
+Red A₃⁸, número 8, con otro desplazamiento. Que solo uno de los tres quarks de tipo up sea pesado a primer orden no se había pedido, y es lo que se mide. No permite a ese orden los términos peligrosos para el protón. En contra: su proporción de hipercarga, 11/3, da sen²θ = 3/14 en la escala de la cuerda, lejos del 3/8 habitual, y nadie ha calculado si las fuerzas llegan a los valores medidos. Quedan parejas de más de otros tipos. El bottom no tiene término directo. Un programa. Hay un estudio en marcha.
+
+@t3|sinanom|model|K|C|T3: la proporción de hipercarga buena, 5/3|k_Y = 5/3; F = 0 hasta cinco campos; 15 direcciones libres|26 dic|agents/opus-5.5-high/reports/t0-top.md; R8010; R8017
+Candidato: tres familias, top permitido, el Modelo Estándar con una SU(3) oculta y el 5/3 que piden las fuerzas. Riesgo de protón y muchas partículas con carga fraccionaria.
+Red A₄⁶, número 9. Es el único de los tres con la proporción habitual, sen²θ = 3/8 en la escala de la cuerda. La tabla del top puede tener rango 3 a primer orden, es decir, tres quarks pesados a la vez, y habría que ver qué los separa. Permite los mismos términos directos peligrosos que T1. Tiene partículas con fracciones de carga, también con color. Un programa.
+
+@semilista|sinanom|class|A|M|Los cinco puntos E₆³A₂² sin ninguna fuerza suelta|5 clases; 10 modelos|26 dic|agents/opus-5.5-high/reports/t0-top.md; R8014-R8016
+Apartados como camino al top directo: la lista está completa y ninguno lo tiene con tres familias. SU(3)⁷ es el mejor de ellos.
+Aquí la prohibición es real y tiene causa: en un sector de giro puro de 120 grados, tres partículas iguales llevan la misma etiqueta y el término las pide distintas. Deducido a mano. En la bibliografía hay un modelo de este tipo, sin tres familias, con ese término distinto de cero (arXiv:hep-th/9704113), así que no es una ley general.

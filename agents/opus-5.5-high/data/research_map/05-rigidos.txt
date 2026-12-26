@@ -6,9 +6,21 @@ Con el giro 1/6, 1/6, 1/3 no quedan tamaños libres. Se recorrió la clase enter
 Ninguna tiene tres familias. Descartado por cálculo completo.
 El determinante es un número que clasifica las redes. En las 25 de este tipo las familias completas salen siempre en número par: 64 917 lecturas sin excepción. La regla no está demostrada, pero aquí se han mirado todos los casos.
 
-@z6i192|z6i|class|A|C|Redes de determinante 192 con supersimetría|21 redes; 52 946 clases; 284 espectros; 208 con las cargas equilibradas|24 dic|agents/opus-5.5-high/reports/local-index-audit.md; agents/opus-5.5-high/reports/local-det192-tests.md; R6410-R6416; R6700-R6704
-Aquí sí hay tres familias, cargas enteras y proporción 5/3; ninguno pasa las cuatro pruebas baratas.
-Color y débil salen de fundir dos fuerzas de nivel 1. De 271 filas, 103 tienen un acoplo directo para el top y 71 dejan además solo el Modelo Estándar. Los mejores por masas no pueden ajustar las fuerzas, y al revés.
+@z6i192|z6i|class|O|C|Redes de determinante 192 con supersimetría|21 redes; 52 946 clases; 284 espectros; 208 con las cargas equilibradas|24–26 dic|agents/opus-5.5-high/reports/local-index-audit.md; agents/opus-5.5-high/reports/local-det192-tests.md; R6410-R6416; R6700-R6704; agents/opus-5.5-high/reports/local-det192-filters.md; R7848; R7853; R7854
+Abierto otra vez: ordenados los 284 por la simetría que protege al protón, dos la tienen exacta, y uno de ellos (M8) conserva además el top directo.
+Color y débil salen de fundir dos fuerzas de nivel 1. De 271 filas, 103 tienen un acoplo directo para el top y 71 dejan además solo el Modelo Estándar. En la lista nueva hay 2 con protección completa del protón, 12 a los que les falla algo al equilibrar las cargas, 75 con protección a medias (la mejor, 33:247) y 195 detrás, de los que 91 están sin decidir. Es un orden, no una criba. En ninguno se han mirado las derivadas de la energía, así que no hay ningún vacío. Aviso: la lista guardada depende de la biblioteca de álgebra; en otra máquina 43 de 284 salían mal y se han rehecho.
+
+@d28666|z6i192|model|K|C|M8: protón protegido para siempre y top directo|8 maneras de la misma simetría; 54 campos encendidos|26 dic|agents/opus-5.5-high/reports/local-det192-filters.md; R7849; R7850; R7852
+Candidato: una simetría exacta prohíbe que el protón se desintegre, el top pesa sin ayuda y las cargas se equilibran con solo el Modelo Estándar. Falta mirar las derivadas de la energía.
+Código 28:666, entrada 129. Es la trialidad bariónica: el número de protones más neutrones solo puede cambiar de tres en tres, así que uno suelto no se desintegra. No se ha sorteado nada. Todas las parejas de más pueden recibir masa con cinco campos o menos, salvo un octete de color, que no la recibe con menos de 16: tendría que venir de la rotura de la supersimetría. «Puede» quiere decir que las reglas no lo prohíben. Las tres fuerzas encajan solo eligiendo dos masas para dos condiciones, así que eso no cuenta como acierto. La masa del Higgs está permitida. Un programa.
+
+@d174|z6i192|model|A|C|31:773 con protección exacta del protón|20 de 108 simetrías miradas|26 dic|agents/opus-5.5-high/reports/local-det192-filters.md; R7851
+Apartado: el protón está protegido, pero las tres fuerzas no se unen con ninguna elección de masas (fallo 2,19; límite 0,5) y el top no es directo.
+Entrada 174. Es otra manera de leer el mismo modelo 31:773 de la ficha vecina. Cuenta a un lazo, sin correcciones de la cuerda.
+
+@w192|z6i192|condition|O|C|Una simetría que podría proteger al Higgs en 54 de los 284|54 entradas, M8 entre ellas|26 dic|agents/opus-5.5-high/reports/local-det192-filters.md; R7852
+Abierto: la simetría existe en la red y respeta color, fuerza débil e hipercarga; no se sabe cómo actúa sobre las partículas.
+Cambia el signo de la energía de los campos. Si además actúa bien sobre las dos partes del Higgs, prohibiría su masa. Es una cuenta finita en M8 y no está hecha.
 
 @d26a|z6i192|model|R|C|Modelos 26:1055, 26:1059 y 25:203|3 modelos|24–25 dic|agents/opus-5.5-high/reports/local-det192-check.md; agents/opus-5.5-high/reports/local-det192-tests.md; R6680-R6682; R6700; agents/opus-5.5-high/reports/chosen-review.md; R7600
 En reserva: son correctos (dos programas) y no tienen acoplo directo para el top; nadie ha calculado su top con un campo encendido.

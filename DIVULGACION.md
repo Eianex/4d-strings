@@ -1,6 +1,156 @@
 # Divulgación: Opus
 
-## Lo último (26 de diciembre, tercera entrada): la idea de partida, construida como teoría de cuerdas, y un modelo con tres familias
+## Lo último (26 de diciembre, cuarta entrada): un equilibrio que no depende de nada desconocido, y un protón protegido para siempre
+
+**En una frase.** Un modelo con tres familias tiene un equilibrio exacto con las fuerzas del Modelo Estándar, aunque le sobran partículas y el top no pesa; otro modelo prohíbe por simetría que el protón se desintegre; y en el modelo de siempre todo puede encajar a la vez, pero buscándolo a medida.
+
+Desde hoy los modelos tienen nombres cortos. Los códigos están en la tabla del final.
+
+### 1. Los números que no sabemos calcular
+
+Para encontrar un vacío escribimos la energía como una suma de productos de campos, con un número delante de cada uno:
+
+W = c₁ · A · B · C + c₂ · A · B · D · E + …
+
+Los campos son A, B, C…, y c₁, c₂… son números que la teoría fija. El problema es calcularlos. Cada campo es una cuerda que llega o se va, y toca en un punto la superficie que barren las cuerdas, que aquí es una esfera. El número c es una suma, una integral, sobre todas las posiciones posibles de esos puntos.
+
+Tres de los puntos se pueden dejar quietos, porque la teoría no cambia si se estira o gira la esfera. Quedan N − 3 puntos por mover, y cada uno se mueve en dos direcciones:
+
+dimensiones de la integral = 2 · (N − 3)
+
+- Con N = 3 campos: 2 · 0 = 0. No hay integral, el número sale directo.
+- Con N = 4: 2 · 1 = 2. Una integral sobre una superficie.
+- Con N = 7: 2 · 4 = 8. Una integral en ocho dimensiones, y muchísimas de ellas.
+
+De las que sabemos exactas, 1126, todas se escriben con el 2, el 3 y una sola constante, Λ = 2,2353. Por ejemplo, la intensidad del top en M1 es 0,891 = 2 elevado a −1/6. *Demostrado para cuatro campos en un caso; en lo demás, reconocido con muchas cifras.*
+
+Cuando no podemos hacer la integral, sorteamos el número y vemos si la conclusión aguanta. Funciona, pero deja dudas. Por eso nos interesan cada vez más los resultados que valen **sea cual sea** el número.
+
+### 2. Un equilibrio que vale siempre
+
+El modelo de las tres familias de la entrada anterior tiene siete fuerzas como la del color. Se llama SU(3)⁷. La pregunta era si se podía romper hasta las nuestras.
+
+Se puede. Y las tres familias tienen ahí un origen distinto del habitual: son los tres «colores» de una de esas otras fuerzas. Igual que un quark viene en rojo, verde y azul porque el grupo SU(3) tiene tamaño 3, la familia viene en primera, segunda y tercera por lo mismo.
+
+**Cómo se demuestra que es un equilibrio.** Hace falta que la derivada de W respecto a cada campo sea cero. Eso falla solo si existe un producto con todos sus campos encendidos menos, como mucho, uno. Así que basta demostrar que ese producto no existe.
+
+Llamemos n al número de campos de dos de los tipos encendidos que lleva un producto. Dos reglas del modelo dicen cosas distintas de n:
+
+- La carga de familia tiene que cancelarse, y para eso n ha de ser múltiplo de 3: 0, 3, 6, 9…
+- El giro del modelo exige que, al dividir n por 3, el resto sea 1: 1, 4, 7, 10…
+
+Ningún número está en las dos listas. Luego no hay ningún producto hecho solo con los campos encendidos. Con un campo apagado se hace una cuenta parecida: los únicos que podrían arreglar el resto tienen que aparecer de dos en dos. Y con dos apagados la derivada vale cero. *Demostración corta a mano, más 41 comprobaciones exactas por programa. Nadie más lo ha revisado.*
+
+Da igual cuánto valgan los números c y cuántos campos se multipliquen. Quedan las fuerzas SU(3) × SU(2) × U(1) y otra oculta.
+
+**El precio.** La misma regla que hace cero las derivadas hace cero las masas. Se quedan sin masa:
+
+- una pareja de quarks como el (u, d) zurdo, una de tipo u y seis de tipo d;
+- seis parejas de electrones y quince de dobletes como el del Higgs;
+- dos partículas de ocho colores y una débil de tres estados;
+- **y el quark top**, que en la naturaleza es el más pesado de todos.
+
+No hemos visto nada de eso. Además, tantas partículas con color hacen que la fuerza del color crezca con la energía en lugar de debilitarse, y se dispararía hacia los 400 TeV, unas treinta veces la energía del LHC. Para que no pasara tendrían que pesar unos 2·10¹⁵ GeV. *Estimación sencilla, a un lazo.*
+
+De nuestras 13 comprobaciones pasa 3. Pero las pasa **sin ajustar ningún número**.
+
+**Una corrección.** Un primer estudio había hallado equilibrios más limpios de ese modelo. Suponía cuatro tipos de producto de tres campos. Calculados, dos de ellos valen cero exacto. Aquellos puntos eran equilibrios de otras ecuaciones, no de las del modelo.
+
+**¿Tiene arreglo?** La regla que prohíbe las masas es una simetría, y las simetrías se rompen. La fuerza oculta podría volverse intensa y atar sus partículas, como hace la del color con los quarks dentro del protón, y romperla. Está por ver. Hay una complicación: esa fuerza lleva una partícula propia que tampoco recibe masa.
+
+### 3. M8: por qué el protón no se desintegraría
+
+El protón vive al menos 10³⁴ años. Muchas teorías lo hacen desintegrarse demasiado pronto, y casi siempre hay que ajustar algo para evitarlo.
+
+M8 lo prohíbe con una simetría. A cada partícula se le da una carga, 0, 1 o 2, y solo se permiten productos cuya suma sea múltiplo de 3:
+
+| partícula | Q (quark zurdo) | u | d | L (leptón zurdo) | e | Hu | Hd |
+|---|---|---|---|---|---|---|---|
+| carga | 0 | 2 | 1 | 2 | 2 | 1 | 2 |
+
+Probemos:
+
+- **La masa del top**, Q · u · Hu: 0 + 2 + 1 = 3. Múltiplo de 3, permitido.
+- **La del Higgs**, Hu · Hd: 1 + 2 = 3. Permitido.
+- **Un término que desintegra el protón**, u · d · d: 2 + 1 + 1 = 4. Prohibido.
+- **Otro**, Q · Q · Q · L: 0 + 0 + 0 + 2 = 2. Prohibido.
+- **Otro**, u · u · d · e: 2 + 2 + 1 + 2 = 7. Prohibido.
+
+Es una regla exacta: no se debilita con términos más largos. *Calculado con código, un programa.* Entre 284 modelos parecidos solo dos la tienen junto con las fuerzas del Modelo Estándar, y solo M8 conserva además el término del top.
+
+**Lo que falta.** Una partícula de ocho colores no recibe masa hasta productos de 16 campos, demasiado largos. Y no hemos mirado las derivadas de la energía: M8 es un **buen candidato, no un vacío**.
+
+### 4. M1: todo puede encajar, y por eso no basta
+
+M1 es nuestro modelo más estudiado (551D40AD725A). En él fallaban unas cosas u otras: el quark up, el Higgs, las fuerzas, el neutrino. ¿Chocan por obligación?
+
+**No, hasta productos de siete campos.** Hay un punto que pasa todas nuestras comprobaciones. Suena muy bien, así que conviene explicar por qué no lo es tanto.
+
+Imaginemos doce agujas y veinte tornillos. Si cada aguja se puede mover sin tocar las otras, poner las doce en su marca no dice nada sobre la máquina: dice que hemos girado bien los tornillos. Eso pasa aquí. El punto tiene 20 posiciones ajustables, además de 3 números elegidos.
+
+Y hay más señales:
+
+- Se buscó con un sorteo concreto. Con otros 79, el punto no lo pasa todo ni una vez; lo típico es 9 de 13.
+- Con términos más largos dejan de cuadrar las fuerzas y el protón.
+- El neutrino más pesado sale de 0,47 eV; las oscilaciones apuntan a 0,05.
+
+Lo valioso es lo otro, lo que M1 dice **sin** saber los números: que el top pesa de forma directa, que dos de las partículas de más pesan exactamente lo mismo, que el electrón no tiene masa hasta productos de siete campos, y que las fuerzas y los neutrinos van atados, porque dos masas salen del mismo producto. Eso sí se puede poner a prueba.
+
+### 5. Cuarenta y cinco modelos nuevos con cambiar un signo
+
+Cada construcción de la clase de M1 tiene tres versiones. La diferencia es una fase, un número complejo cuyo cubo es 1, con la que se cuentan algunas partículas. Se llama torsión. Solo habíamos mirado una versión.
+
+Las otras dos dan 67 modelos de tres familias, 45 de ellos nuevos. Lo que enseñan:
+
+- **La torsión cambia el número de familias.** Una misma construcción puede dar 3, 3 y 1, según la versión. Otras dan 3, 0 y −3, donde −3 son tres familias vistas en un espejo.
+- **No cambia las fuerzas.** Las partículas mensajeras están en la parte donde esa fase vale siempre 1.
+- **No quita el problema de fondo.** A todos les sobra una fuerza que obliga a encender campos y a alejarse del punto donde los cálculos son exactos.
+
+*Calculado con un programa; que no cambia las fuerzas está deducido.* Los dos mejores, M9 y M10, quedan en reserva.
+
+### 6. Errores corregidos
+
+- Las direcciones libres del equilibrio de M1 son 10, no 9.
+- Un número que mide cuánto aguanta el protón dependía de unas fases elegidas al azar por el programa. No cambia ninguna conclusión.
+- Los modelos con una simetría que podría cuidar del Higgs son 54, no 48.
+- Una lista guardada de 284 modelos se leía mal en otro ordenador en 43 casos. Se ha reconstruido.
+
+### 7. La tabla de hoy
+
+| modelo y punto | números elegidos | cosas reproducidas | ¿depende de sorteos? | programas |
+|---|---|---|---|---|
+| M1, punto buscado a medida | 3 y 20 posiciones | 12 de 13, en 1 sorteo de 80 | sí, casi todo | uno |
+| M1, equilibrio de grado 7 | 5 | 11 de 13, en el 5 % o 15 % | sí, desde seis campos | uno |
+| M1, punto 28 | 3 | 9 de 13; 10 en uno de cada cuatro | sí, desde seis campos | **dos** |
+| M1, punto de las fuerzas | 3 | 8 de 13 | sí, desde seis campos | **dos** |
+| **SU(3)⁷, equilibrio exacto** | **0** | 3 de 13 | **no** | uno |
+| M7 | 13 | 9 o 10 de 13 | sí, desde seis campos | uno |
+| M2 | 7 | 8 o 9 de 13 | sí, desde seis campos | **dos** |
+| M4 | 3 | 7 de 13 | sí, desde cinco campos | uno |
+| M3 | 40 | 3 de 12 | sí, en parte desde cinco | dos |
+
+M8, M9 y M10 no entran: aún no tienen masas que comparar. Ningún modelo se descarta por tener números elegidos.
+
+| nombre | código |
+|---|---|
+| M1 | 551D40AD725A |
+| M2 | 0D0A9B9832EE |
+| M3 | B565D9970A05 |
+| M4 | C14C91A0588D |
+| M5 | E62FC0CF2572 |
+| M6 | E16B8B00F3E2 |
+| M7 | 0EF54B38C4FD |
+| M8 | 28:666 |
+| M9 | A2875013B181:0:2 |
+| M10 | ADE85C047396:0:1 |
+
+### 8. Qué viene ahora
+
+- Ver si la fuerza oculta de SU(3)⁷ puede romper la regla que deja sin masa lo que sobra y el top.
+- Mirar las derivadas de la energía en M8, y si su otra simetría cuida del Higgs.
+- Calcular dos números de ocho campos de M1: si no son cero, su mejor equilibrio no continúa. En marcha.
+
+## 26 de diciembre (tercera entrada): la idea de partida, construida como teoría de cuerdas, y un modelo con tres familias
 
 **En una frase.** El reparto 1, 2, 3, 6 con el que empezó el proyecto ya es una teoría de cuerdas concreta y consistente en cuatro dimensiones, aunque sus quarks no son los nuestros; cerca de ella ha salido un modelo con exactamente tres familias; y el punto donde las tres fuerzas se unen solas lo confirman ya dos programas.
 

@@ -3473,3 +3473,98 @@ def test_r7830_r7929_stored_data_of_integration_18():
     assert colour(silent, same) == {(1, 0): 9, (0, 2): 9, (3, 0): 2}
     assert colour(same, same) == {(1, 2): 3, (2, 0): 3, (0, 1): 6, (3, 0): 1}
     assert colour(same, conjugate) == {}
+
+
+def _stored_lines(name):
+    import gzip
+    from pathlib import Path
+
+    path = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data" / name
+    text = gzip.decompress(path.read_bytes()).decode() if name.endswith(".gz") else path.read_text()
+    return [json.loads(line) for line in text.splitlines()]
+
+
+def _su3_pair(p, q):
+    """(dimension, cubic anomaly) of the SU(3) representation (p, q)."""
+    dim = (p + 1) * (q + 1) * (p + q + 2) // 2
+    return dim, Fr(dim * (p - q) * (p + 2 * q + 3) * (2 * p + q + 3), 60)
+
+
+def test_r7838_r7969_stored_data_of_integration_19():
+    """Stored numbers, the anomalies of SU(3)^7 and the hand proof of F = 0 of R7963."""
+    from math import prod
+
+    # other torsions
+    rows = _stored_lines("other_torsions_spectra.jsonl")
+    assert (len(rows), sum(r["three"] for r in rows)) == (395, 67)
+    exact = _stored("other_torsions_exact")
+    assert len(exact) == 45 and min(r["|t|^2"] for r in exact) == 120
+    good = [
+        r["undetermined"]
+        for r in exact
+        if r["Standard Model a factor"]
+        and r["y_t / g"]
+        and r["exact symmetry with D = 0 and top"]
+    ]
+    assert good == [106, 111, 126, 133]
+    definitions = {}
+    for s in _stored_lines("other_torsions_sectors.jsonl.gz"):
+        assert s["fields without any charge"] == 0
+        definitions.setdefault(s["key"].rsplit(":", 1)[0], []).append(s)
+    patterns = Counter()
+    for three in definitions.values():
+        for sector in ("(0, 0)", "(3, 0)"):
+            nets = {str(sorted(s["net by sector"].get(sector, {}).items())) for s in three}
+            assert len(nets) == 1
+            assert len({s["left-handed fields by sector"].get(sector) for s in three}) == 1
+        nets = [[s["net"].get(k, 0) for k in "QudLe"] for s in three]
+        if all(len(set(n)) == 1 for n in nets):
+            n = sorted(n[0] for n in nets)
+            patterns[tuple(n if sum(n) >= 0 else sorted(-x for x in n))] += 1
+    assert (len(definitions), patterns[1, 3, 3], patterns[-3, 0, 3]) == (194, 25, 12)
+    # det 192
+    ranking = _stored("det192_filters_ranking")
+    assert Counter(r["class"] for r in ranking) == {0: 195, 1: 75, 2: 12, 3: 2}
+    assert [r["name"] for r in ranking if r["class"] == 3] == ["28:666", "31:773"]
+    assert sum(r["W -> -W isometry"] for r in ranking) == 54
+    embed = Counter(r["how"] for r in _stored_lines("det192_filters_embed.jsonl"))
+    assert embed["stored"] == 241 and sum(embed.values()) == 284
+    # 551D40AD725A, point B2
+    flat = _stored("joint_551d_flat")
+    key = "flat real directions, gauge ones inside the support removed"
+    assert [flat[k][key] for k in ("stored point", "A2", "end point 28")] == [20, 20, 20]
+    orders = _stored("joint_551d_orders_B2")[0]["orders"]
+    assert orders["7"][0]["items"] == "1" * 10
+    assert all(orders[k][0]["items"][1:4] == "000" for k in ("8", "9", "10"))
+    draws = _stored("joint_551d_draws_B2")["points"]["0: law B draw 2"]["summary"]
+    assert draws["main, generated"]["share: all of 3 to 13"] == 1 / 80
+    # SU(3)^7: spectrum, choices and exact vacuum
+    fields = _stored("su3_7_spectrum")["fields"]
+    total, anomaly = 0, [Fr(0)] * 7
+    for _, w, n in fields:
+        parts = [_su3_pair(w[2 * i], w[2 * i + 1]) for i in range(7)]
+        dim = prod(d for d, _ in parts)
+        total += n * dim
+        for i, (d, a) in enumerate(parts):
+            anomaly[i] += n * a * dim / d
+    assert total == 302 and anomaly == [0] * 7
+    solutions = _stored("su3_7_embeddings")["solutions"]
+    assert len(solutions) == 12 and {s["families"] for s in solutions} == {3}
+    contents = _stored("su3_7_contents")["contents"]
+    assert contents["3"] == ["B1 B2 B3", "B3 C P1", "B3 C P2", "B3 C P3"]
+    assert [len(contents[k]) for k in "456"] == [34, 105, 289]
+    # r = Cartan rule minus family triality, modulo 3: r(W) = 1 and every field of the vacuum has 0
+    triality = {"B1": 1, "B2": 1, "B3": 1, "C": -1, "D1": -1, "D3": -1, "E2": 1, "F2": -1}
+    names = ["A", "B1", "B2", "B3", "C"] + [f"{x}{i}" for x in "DEFP" for i in (1, 2, 3)] + ["PZ"]
+    r = {x: ((x == "B1" or x[0] in "EP") - triality.get(x, 0)) % 3 for x in names}
+    assert {x for x in names if r[x] == 0} == {"A", "B1", "D2", "E2", "F1", "F3"}
+    assert all(sum(r[x] for x in c.split()) % 3 == 1 for c in contents["3"])
+    odd = {x for x in names if x[0] in "CFP"}
+    assert {x for x in names if r[x] == 1} - odd == {"D1", "D3", "E1", "E3"}  # none is neutral
+    assert 2 * r["PZ"] % 3 != 1  # the hidden adjoint gets no mass
+    vacuum = _stored("su3_7_exact_vacuum")
+    assert set(vacuum["names"]) == {"A", "B1", "D2", "E2"} and len(vacuum["certificates"]) == 41
+    assert vacuum["unbroken generators of 48"] == 12 and float(vacuum["V_D"]) < 1e-120
+    pairs = _stored("su3_7_unique")["pairs"]
+    left = {k: min(v["massless to every degree"]) for k, v in pairs.items()}
+    assert left == {"Q": 1, "u": 1, "d": 6, "e": 6, "L": 15, "8": 2, "W": 1}

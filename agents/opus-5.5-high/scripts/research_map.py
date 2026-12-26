@@ -362,25 +362,25 @@ WIDE = {
                      "Sus equilibrios (cuatro de cinco candidatos) convergen despacio pero lo son. Fallan las fuerzas, un quark up y bottom/top; los neutrinos no están calculados. Aquí octete y triplete débil no comparten sus términos de masa. "
                      "Rehecho el 26 de diciembre con los números verdaderos de tres y cuatro campos (no tiene de cinco): esos puntos dejan de ser equilibrios, pero los cinco se siguen hasta equilibrios certificados con las fuerzas del Modelo Estándar. Un segundo programa confirma el mejor: misma energía, mismas masas, 7 elegidos contra 8 o 9 de 13. Los dos programas discrepan en el número de las fuerzas y en por qué falla el neutrino. Quedan dos fuerzas ocultas sin romper, que ninguna partícula conocida siente. No sigue a grado 9. ", ["local-real-w.md", "R7776; R7779; R7780; R7782", "local-real-w-second.md", "R7800-R7812", "local-wide2-chosen.md", "R7731; R7737", "local-551d-unify.md", "R7790; R7793", "local-allorders-scan.md", "R7483", "chosen-review.md", "R7600", "local-wide-tests.md", "R6894"]),
     "1DA63C5D8ADB": ("O", "Abierto: su equilibrio de cargas existe y exige encender varias componentes del mismo campo oculto; era un límite de nuestro método, no del modelo.", "", ["chosen-review.md", "R7600", "local-wide-check-all.md", "R7172"]),
-    "551D40AD725A": ("O", "Abierto: rehecho con las ecuaciones verdaderas hasta cinco campos, tiene un equilibrio certificado que reproduce 11 de 13 con 5 números elegidos en el 5 o el 15 % de los sorteos, y otros sin ninguna masa a mano: uno une las fuerzas (8 de 13 con 3) y otro acierta 9 o 10 con 3, los dos vistos por dos programas. El neutrino falla en todos.",
+    "551D40AD725A": ("O", "Abierto: rehecho con las ecuaciones verdaderas hasta cinco campos, tiene un equilibrio certificado que reproduce 11 de 13 con 5 números elegidos en el 5 o el 15 % de los sorteos, y otros sin ninguna masa a mano: uno une las fuerzas (8 de 13 con 3) y otro acierta 9 o 10 con 3, los dos vistos por dos programas. El neutrino falla en todos ellos salvo en el punto buscado a medida.",
                      "Se apartó porque ninguna fuerza oculta suya explica la rotura de la supersimetría; eso es una suposición nuestra, no un fallo medido. Era el mejor caso para romper la supersimetría con una fuerza oculta. Con campos pequeños la constante que haría falta es exactamente cero y "
                      "siempre queda algún par sin masa; cuando no es cero, los campos valen más que la escala de la cuerda. No es una imposibilidad: dos de sus seis "
                      "clases están sin andar. Su vacío de grado 6 era de unas ecuaciones con todos los números sorteados; el que cuenta ahora es de grado 7, con los números verdaderos de tres y cuatro campos. Una simetría exacta con una pareja de quarks ligera prohíbe en él "
                      "la masa del Higgs, pero esa misma simetría anula la constante. "
                      "Corrección del 26 de diciembre: de los diez números de cinco campos, calculados por primera vez, uno sale cero dentro del error, y con él una condición de equilibrio se queda con un solo término. Sin sortear nada se sabe que 76 de 1045 números son cero exactos, que solo sobrevive la paridad de materia, que las jerarquías de masas salen de la estructura y que el octete y el triplete débil reciben masa de los mismos 106 términos, por lo que esa rama no une las fuerzas sin elegir dos masas. No hay ninguna obstrucción exacta del modelo. La subida a grado 10, con ecuaciones sorteadas, da 6 de 13. "
                      "Rehecho el 26 de diciembre: el punto antiguo no es un equilibrio. El nuevo tiene 34 campos encendidos y deja sin romper una fuerza oculta que ninguna partícula conocida siente; con ella quedan cuatro neutrinos pesados sin masa a todo orden (pregunta abierta, no defecto). El electrón no tiene masa a este orden. Octete y triplete débil llevan el mismo número delante de su masa, así que pesan igual. A grado 8 hay un equilibrio certificado cercano (8 de 13); a grado 9 no se ha encontrado. Sus cargas vienen de dos parejas de planos intercambiados; sus cuatro dimensiones se eligen, no se derivan. "
-                     "Una búsqueda con todo en el objetivo dio 32 equilibrios certificados y ninguno lo cumple todo. La masa del Higgs y la unión de las fuerzas tiran en sentidos contrarios, sin que sea una prohibición. No existe en él un equilibrio que se anule término a término a todo orden con todas las parejas pesadas (búsqueda completa con código). ",
-                     ["551d-real.md", "R7680-R7689", "local-551d-levers.md", "R7820-R7837", "551d-rsym.md", "R7900-R7906", "551d-origin.md", "R7690-R7695", "551d-structure.md", "R7670-R7678", "551d-climb.md", "R7650-R7659", "local-551d-unify.md", "R7766-R7775; R7790-R7798", "local-551d-thresholds.md", "R7746-R7753", "551d-chosen.md", "R7610-R7619", "local-551d-second.md", "R7710-R7719; R7740-R7745", "chosen-review.md", "R7601; R7604", "551d-su3.md", "R7520-R7527", "hidden-condense.md", "R7263; R7266", "local-light-pairs.md", "R7425; R7426", "local-tuned-higgs.md", "R7326",
+                     "Hasta grado 7 las condiciones no se contradicen: un punto las pasa casi todas, pero solo con los números para los que se buscó. Una búsqueda con todo en el objetivo dio 32 equilibrios certificados y ninguno lo cumple todo. La masa del Higgs y la unión de las fuerzas tiran en sentidos contrarios, sin que sea una prohibición. No existe en él un equilibrio que se anule término a término a todo orden con todas las parejas pesadas (búsqueda completa con código). ",
+                     ["551d-joint.md", "R7930-R7937", "551d-real.md", "R7680-R7689", "local-551d-levers.md", "R7820-R7837", "551d-rsym.md", "R7900-R7906", "551d-origin.md", "R7690-R7695", "551d-structure.md", "R7670-R7678", "551d-climb.md", "R7650-R7659", "local-551d-unify.md", "R7766-R7775; R7790-R7798", "local-551d-thresholds.md", "R7746-R7753", "551d-chosen.md", "R7610-R7619", "local-551d-second.md", "R7710-R7719; R7740-R7745", "chosen-review.md", "R7601; R7604", "551d-su3.md", "R7520-R7527", "hidden-condense.md", "R7263; R7266", "local-light-pairs.md", "R7425; R7426", "local-tuned-higgs.md", "R7326",
                       "local-wide-tests.md", "R6892; R6895-R6897"]),
     "2AD64AE1B09D": ("R", "En reserva: un conjunto de 31 campos protege el Higgs y da masa a todos los pares, pero no admite equilibrio hasta seis campos.",
                      "La simetría que cuida de su protón es de un tipo que se rompe al romperse la supersimetría. ", ["local-wide-proton.md", "R6974; R6977"]),
-    "ADE85C047396": ("R", "En reserva: con la simetría exacta del protón, las simetrías que conserva separan una familia de leptones y queda algún par sin masa; sin exigirla exacta no se ha mirado.",
+    "ADE85C047396": ("R", "En reserva: con la simetría exacta del protón, las simetrías que conserva separan una familia de leptones y queda algún par sin masa; sin exigirla exacta no se ha mirado. Con otra torsión es M10.",
                      "", ["chosen-review.md", "R7600", "local-protected-two.md", "R6991", "local-wide-proton.md", "R6973"]),
     "68A6F7787814": ("R", "En reserva: si se conserva exacta la simetría del protón, quedan pares extra sin masa hasta seis campos; sin ella no se ha mirado.", "", ["chosen-review.md", "R7600", "local-wide-proton.md", "R6973"]),
     "4EB7EC91AF36": ("R", "En reserva: si se conserva exacta la simetría del protón, queda al menos un par d sin masa hasta seis campos; sin ella no se ha mirado.", "", ["chosen-review.md", "R7600", "local-wide-proton.md", "R6973"]),
     "116F192282FE": ("O", "Solo encaja las fuerzas con un bosón de fuerza ligero; una búsqueda corta no ha dado un conjunto completo.", "",
                      ["local-light-vector.md"]),
-    "C1440B41A0A5": ("O", "Abierto: su paridad de materia no se había visto por un error de orientación; hay que repetir sus filtros.", "", ["R7201"]),
+    "C1440B41A0A5": ("O", "Abierto: su paridad de materia no se había visto por un error de orientación. Repetidos sus filtros, la tiene junto con el top directo, pero con ella las fuerzas no encajan.", "", ["local-other-torsions.md", "R7844"]),
     "DEE022226ED3": ("O", "Abierto otra vez: pedía cinco masas elegidas con vacíos de hasta cuatro campos por masa. Ese límite era nuestro, y con ocho campos la cota baja a una.", "", ["chosen-review.md", "R7601"]),
     "B5D572C08D8E": ("O", "Puede bastar con una masa elegida; un veredicto anterior en contra se retiró al corregir la unidad de masas.", "", ["local-wide-tests.md"]),
     "D6119D648693": ("O", "Puede bastar con una masa elegida; un veredicto anterior en contra se retiró al corregir la unidad de masas.", "", ["local-wide-tests.md"]),
@@ -906,9 +906,31 @@ def page(nodes, links):
     return template.replace("__DATA__", packed)
 
 
+LABELS = {"551D40AD725A": "M1", "0D0A9B9832EE": "M2", "B565D9970A05": "M3", "C14C91A0588D": "M4", "E62FC0CF2572": "M5",
+          "E16B8B00F3E2": "M6", "0EF54B38C4FD": "M7"}  # fmt: skip
+
+
+def relabel(nodes, links):
+    """Short names M1 to M7 instead of the codes; each model keeps its code in its own card."""
+    own = {f"x{key[:6]}": key for key in LABELS}
+
+    def clean(text):
+        for key, name in LABELS.items():
+            text = re.sub(f"{key[:6]}[0-9A-F]*", name, text)
+        return text
+
+    for n in nodes:
+        for field in ("name", "cases", "reason", "text"):
+            n[field] = clean(n[field])
+        if n["id"] in own:
+            n["text"] = f"Código {own[n['id']]}. {n['text']}"
+    return nodes, [[a, b, clean(t)] for a, b, t in links]
+
+
 def main():
     nodes, links = handwritten()
     nodes += contents() + wide() + z6i_rows() + siblings() + z2z6() + z6i_lattices() + census()
+    nodes, links = relabel(nodes, links)
     problems, warnings = validate(nodes, links, "--check-sources" in sys.argv)
     for line in warnings:
         print("aviso:", line)

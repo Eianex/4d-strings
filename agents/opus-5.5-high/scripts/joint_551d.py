@@ -241,7 +241,8 @@ class Neutral:
         y0 = np.zeros(self.shy[:2], complex)
         ix = self.r["y95"][3]
         np.add.at(y0, (ix[:, 0], ix[:, 1]), val["y95"])
-        dirac = float(np.linalg.norm(ll.T @ y0 @ hu) * 174e9)
+        yd = ll.T @ y0 @ hu * 174e9
+        dirac = float(np.linalg.norm(yd))
         yn = np.einsum("abc,ai,b->ic", y, ll, hu)
         g = np.zeros((len(self.gold), self.n), complex)
         for k, t in enumerate(self.gold):
@@ -259,7 +260,10 @@ class Neutral:
             d /= np.sqrt(np.maximum(np.abs(big * d[:, None] * d[None]).max(1), 1e-300))
         sol = d[:, None] * np.linalg.solve(big * d[:, None] * d[None], d[:, None] * rhs)
         see = yn @ sol[: self.n]
-        return dirac, np.sort(np.linalg.svd(see, compute_uv=False)) * 174.0**2 / s.MS * 1e9
+        see = see * 174.0**2 / s.MS * 1e9
+        four = np.zeros((4, 4), complex)                                   # the three nu and (95,0) together, eV
+        four[:3, :3], four[:3, 3], four[3, :3] = -(see + see.T) / 2, yd, yd
+        return dirac, np.sort(np.linalg.svd(see, compute_uv=False)), np.sort(np.linalg.svd(four, compute_uv=False))
 
 
 
@@ -405,7 +409,7 @@ class World:
             o = self.fast.eval(v, a)
         finally:
             ck.proton = old
-        o["Dirac eV"], o["seesaw eV"] = self.neu.eval(v, b, *o["light L, H_u"])
+        o["Dirac eV"], o["seesaw eV"], o["four eV"] = self.neu.eval(v, b, *o["light L, H_u"])
         return o
 
     def total(self, f0, pairs):
@@ -434,6 +438,7 @@ class World:
         cost += vi["margin"]
         items["13"] = bool(0.03 <= nu <= 0.5)
         items["3"] = bool(items["3"] and info["log10 mu"] >= 3)
+        info["nu and (95,0) together, eV"] = [float(x) for x in o.get("four eV", [])]
         info["Dirac eV"], info["seesaw eV"] = o["Dirac eV"], [float(x) for x in o["seesaw eV"]]
         cost += vi["13 neutrinos"] + vi["3 mu too small"]
         for k in skip:
@@ -441,13 +446,15 @@ class World:
         return cost, items, info
 
     MARGIN = 0.03
+    STRICT = False                                                         # neutrinos against oscillations (NuFIT 6.0, arXiv:2410.05380, normal ordering, m1 = 0) in place of the window 0.03 to 0.5 eV
+    M3, M2 = 0.0501, 0.00865
 
     def smooth(self, o, skip=()):
         """Sum of squares of the violations, each window narrowed by MARGIN decades (forces: cut 0.5 - MARGIN), for the evolution strategy; below 1e-9 every check passes with that margin."""
         lg = lambda a, b: float(np.log10(max(a, 1e-300) / max(b, 1e-300)))  # noqa: E731
         g = self.MARGIN
         up, dn, lep = o["yu"], o["yd"], o["ye"]
-        nu = max(o["Dirac eV"], o["seesaw eV"][-1])
+        nu = max(o["Dirac eV"], o["seesaw eV"][-1], o["four eV"][-1])
         lms = np.log10(ck.FMS)
         p6 = {t: np.asarray(o[t], float) for t in u.T6}
         miss = np.abs(self.total(self.fa, p6)).max(2).min(0)
@@ -455,7 +462,10 @@ class World:
         fit = {"4-5": (np.maximum(miss - 0.5 + g, 0) / 0.3) ** 2 if "4-5" not in skip else 0 * lms, "3": np.maximum(lmu + g - lms, 0) ** 2 if "3" not in skip else 0 * lms, "6": np.maximum(need + g - lms, 0) ** 2 if "6" not in skip else 0 * lms}
         out = {"m_S": [float(sum(fit.values()).min())], "3": [3 + g - lmu], "6": [need + g - 12], "7": [float(o["p6"]) + g], "8": [g + max(np.log10(u.FLOOR[t] / p6[t].min()) for t in u.T6)],
                "9": [g + lg(0.4, up[2] * max(o["top weight"], 1e-300) ** 0.5)], "10": [g + lg(1e-7 * up[2], up[0]), g + lg(up[0], 1e-3 * up[2]), g + lg(up[1], 0.03 * up[2])], "11": [g + lg(1e-3 * up[2], dn[2]), g + lg(dn[2], 0.6 * up[2])],
-               "12": [g + lg(0.1 * dn[2], lep[2]), g + lg(lep[2], 10 * dn[2])], "13": [g + lg(nu, 0.5), g + lg(0.03, nu)]}
+               "12": [g + lg(0.1 * dn[2], lep[2]), g + lg(lep[2], 10 * dn[2])], "13": [g + lg(nu, 0.5), g + lg(0.03, o["seesaw eV"][-1])]}
+        if self.STRICT:
+            four = o["four eV"]
+            out["13"] = [2 * abs(lg(four[3], self.M3)), 2 * abs(lg(four[2], self.M2)) if self.STRICT == "both" else lg(four[2], self.M2)]
         return out["m_S"][0] + sum(max(0.0, min(x, 30.0)) ** 2 for k, xs in out.items() if k != "m_S" and k not in skip for x in xs)
 
     def split(self, x):
@@ -484,8 +494,9 @@ def bits(it):
     return "".join(str(int(it[k])) for k in KEYS)
 
 
-def search(cert, out, thr, quote, dest, seconds="1800", laws="A0,B0,A1,B1,A2,B2,A3,B3", skip="", old="", evals="15000"):
+def search(cert, out, thr, quote, dest, seconds="1800", laws="A0,B0,A1,B1,A2,B2,A3,B3", skip="", old="", evals="15000", strict=""):
     w = World(cert, out, thr)
+    w.STRICT = strict
     skip = tuple(x for x in skip.split(";") if x)
     m = w.mod
 
@@ -525,7 +536,7 @@ def search(cert, out, thr, quote, dest, seconds="1800", laws="A0,B0,A1,B1,A2,B2,
             say(round(time.time() - t0), law, dr, tag, "cost", round(f, 3), n, bits(it), sum(it.values()), "miss", round(info["miss at the m_S used"], 2), "mS", round(info["log10 m_S used"], 1), "need", round(info["need"], 1), "mu", round(info["log10 mu"], 1), "p6", round(info["p6"], 1),
                 "nu", f"{info['Dirac eV']:.1e} {info['seesaw eV'][-1]:.1e}", "viol", {k[:9]: round(x_, 2) for k, x_ in info["violations"].items() if x_ > 0})
             f0.write_text(json.dumps(res, default=float) + "\n")
-            if time.time() - t0 > float(seconds) or f == 0:
+            if time.time() - t0 > float(seconds) or f == 0 and not laws.count(","):
                 break
         rnd += 1
 
@@ -590,22 +601,22 @@ NAMES = {"3": "mu", "4-5": "forces", "6": "proton dim 5", "7": "proton dim 6", "
 
 
 def by_hand(w, o):
-    """The same numbers with octet and W3 put by hand (two more chosen numbers): the pair of masses, 1e3 to 1e14 GeV in quarter decades, with the least miss for one m_S at least what dimension 5 and mu ask."""
-    g = np.arange(3.5, 14.01, 0.25)
+    """The same numbers with octet and W3 put by hand (two more chosen numbers): the pair of masses, 1e3.5 to 1e14.5 GeV, to a quarter decade, with the least miss for one m_S at least what dimension 5 and mu ask."""
     f = w.total(w.fa, {t: o[t] for t in ("Q", "d", "e", "L")})
     lo = max(o["need"], np.log10(max(o["mu"], 1e-300)))
-    j = np.flatnonzero(np.log10(ck.FMS) >= lo - 1e-9)
+    j = np.flatnonzero(np.log10(ck.FMS) >= lo - 1e-9)[::2]
     if not len(j):
         j = np.array([len(ck.FMS) - 1])
-    zero = np.zeros_like(f)
-    s8 = [w.total(zero, {"octet": [10.0**a]})[:, j] for a in g]
-    s3 = np.array([w.total(zero, {"W3": [10.0**a]})[:, j] for a in g])
     best = (9e9, 0, 0)
-    for a, x in zip(g, s8, strict=True):
-        m = np.abs(f[None, :, j] + x[None] + s3).max(3).min((1, 2))
-        k = int(np.argmin(m))
-        if m[k] < best[0]:
-            best = (float(m[k]), a, g[k])
+    for step in (1.0, 0.25):
+        g8, g3 = (np.arange(3.5, 14.6, 1.0),) * 2 if step == 1 else (np.arange(best[i] - 0.75, best[i] + 0.76, 0.25) for i in (1, 2))
+        fc, zero = f[::4][:, j], np.zeros_like(f)
+        s3 = np.array([w.total(zero, {"W3": [10.0**a]})[::4][:, j] for a in g3])
+        for a in g8:
+            m = np.abs(fc[None] + w.total(zero, {"octet": [10.0**a]})[::4][:, j][None] + s3).max(3).min((1, 2))
+            k = int(np.argmin(m))
+            if m[k] < best[0]:
+                best = (float(m[k]), a, g3[k])
     q = dict(o)
     q["octet"], q["W3"] = np.array([10.0 ** best[1]]), np.array([10.0 ** best[2]])
     return q, best
@@ -678,6 +689,113 @@ def explore(cert, out, thr, dest, seconds="1200", law="B1", evals="4000", skip="
         Path(dest).write_text(json.dumps(res, default=float) + "\n")
 
 
+# running Yukawas of the Standard Model at 10 TeV, S. Antusch and V. Maurer, arXiv:1306.6879, table 1
+SEEN = {"u": 5.7e-6, "c": 2.776e-3, "t": 0.7894, "d": 1.223e-5, "s": 2.42e-4, "b": 1.224e-2, "e": 2.8782e-6, "mu": 6.0761e-4, "tau": 1.0329e-2}
+
+
+def fermions(cert, out, src, dest, k="0", draws_="3"):
+    """The nine charged fermions at one stored point, 80 digits, with all terms of total degree up to 7 (consistent), 8, 9 and 10; and the rank of the three light Yukawa matrices at generic vevs of the support."""
+    import mpmath as mp
+
+    c, _, _, _, rows, shape, par, _, keep, _, deg, exact = s.load_tensors(cert, out)
+    root = Path(__file__).resolve().parents[1] / "data"
+    keep = keep.copy()
+    keep[[r[0] for r in json.loads((root / "s551d_levers_zero_rule.json").read_text())["rows"] if r[5] == "zero"]] = False
+    r = json.loads(Path(src).read_text())[int(k)]
+    mp.mp.dps = 80
+    x = [mp.mpc(mp.mpf(a), mp.mpf(b)) for a, b in r["v (re, im)"]]
+    on = {i for i, t in enumerate(x) if t != 0}
+    top = [int(np.unravel_index(e, shape["yu"])[2]) for a, (n, e, q, _fl, _row) in enumerate(rows) if n == "yu" and q == 0 and abs(np.nan_to_num(exact[a])) > 1e-9][0]
+    c6 = [a for a, w in enumerate(rows) if w[0] in ("Moctet", "MW3") and tuple(w[4]) == u.IB]
+    sel = [a for a in range(len(rows)) if keep[a] and set(rows[a][4]) <= on and not (deg[a] <= 4 and not abs(np.nan_to_num(exact[a])) > 1e-9)]
+    say("terms on the support", len(sel), {n: {int(d): int(sum(1 for a in sel if rows[a][0] == n and deg[a] == d)) for d in range(3, 11)} for n in ("yu", "yd", "ye")})
+    names = ("u", "c", "t", "d", "s", "b", "e", "mu", "tau")
+
+    def run(vev, seed, law, tot):
+        rng = np.random.default_rng(seed)
+        u1, ph = rng.uniform(0, 1, len(rows)), rng.uniform(0, 2 * np.pi, len(rows))
+        md = 0.5 + u1 if law == "A" else 3.0 ** (2 * u1 - 1)
+        ten = {t: np.full(shape[t], mp.mpc(0), dtype=object) for t in shape}
+        for a in sel:
+            if deg[a] > tot:
+                continue
+            co = mp.mpf(float(exact[a])) if deg[a] <= 4 else mp.mpf(lv.C6) if a in c6 else mp.mpc(md[a] * np.cos(ph[a]), md[a] * np.sin(ph[a]))
+            for i in rows[a][4]:
+                co = co * vev[i]
+            ten[rows[a][0]][np.unravel_index(rows[a][1], shape[rows[a][0]])] += co
+        o = s.numbers(ten, par, top, 1e-30)
+        return dict(zip(names, [*o["yu"], *o["yd"], *o["ye"]], strict=True)) | {"mu GeV": o["mu GeV"], "top weight": o["top weight"], "octet GeV": o["octet"][0] * s.MS, "lightest pair GeV": min(min(o[t]) for t in u.T6) * s.MS}
+
+    res = {"point": [r["law"], r["draw"]], "measured Yukawas of the SM at 10 TeV, arXiv:1306.6879 table 1": SEEN, "orders": {}}
+    dr = r["draw"]
+    for tot in (7, 8, 9, 10):
+        ow = run(x, 7740 + dr, r["law"], tot)
+        ot = [run(x, 7740 + q, law, tot) for law in ("A", "B") for q in range(int(draws_)) if (law, q) != (r["law"], dr)]
+        gen = [mp.mpc(*(np.random.default_rng(5 + i).uniform(0.3, 1.0, 2))) if i in on else mp.mpc(0) for i in range(len(x))]
+        g = run(gen, 11, "A", tot)
+        rank = {n: int(sum(g[q] > 1e-28 * g[z[2]] for q in z)) for n, z in (("up", names[:3]), ("down", names[3:6]), ("charged leptons", names[6:]))}
+        res["orders"][str(tot)] = {"own draw": ow, "other draws, least and largest": {q: [min(o[q] for o in ot), max(o[q] for o in ot)] for q in ow}, "rank at generic vevs of the support": rank}
+        say(tot, {q: f"{float(z):.1e}" for q, z in ow.items()}, rank)
+        Path(dest).write_text(json.dumps(res, indent=1, default=float) + "\n")
+
+
+def sensitivity(cert, out, thr, src, dest, k="0"):
+    """Derivatives of the checked quantities along the 20 real moduli at a stored point (rank, singular values), the forces against m_S, and each window in units of the moduli."""
+    w = World(cert, out, thr)
+    r = json.loads(Path(src).read_text())[int(k)]
+    v = np.array([complex(float(a), float(b)) for a, b in (r.get("v (re, im)") or r["v"])])
+    law, dr = r["law"], r["draw"]
+    lms = np.log10(ck.FMS)
+
+    def q_(vv):
+        o = w.numbers(vv, law, dr)
+        f = w.total(w.fa, {t: o[t] for t in u.T6})
+        j = int(np.argmin(np.abs(lms - r["numbers"]["log10 m_S used"])))
+        g = np.abs(f[:, j]).max(1)
+        fj = f[int(np.argmin(g)), j]
+        return np.array([np.log10(o["mu"]), fj @ [1, 0, 0], fj @ [0, 1, 0], fj @ [0, 0, 1], o["need"], o["p6"], np.log10(o["yu"][0]), np.log10(o["yu"][1]), np.log10(o["yd"][2]), np.log10(o["ye"][2]), np.log10(o["seesaw eV"][-1]), np.log10(o["Dirac eV"])]), o, f
+
+    lab = ["log10 mu", "force Y", "force 2", "force 3", "dimension 5: log10 m_S needed", "dimension 6: log10 rate", "log10 up", "log10 charm", "log10 bottom", "log10 tau", "log10 seesaw nu3", "log10 Dirac"]
+    q0, o0, f0 = q_(v)
+    lv.set_off(w.z, np.flatnonzero(v == 0))
+    # moduli as in the search: ten complex combinations of ln(free vevs)
+    m = w.mod
+    x0 = np.log(v[m.free])
+    d = []
+    best = None
+    for b in (1, -1):
+        m.branch = b
+        p = m.point(x0)
+        if p is not None and (best is None or np.linalg.norm(p - v) < best[0]):
+            best = (np.linalg.norm(p - v), b)
+    m.branch = best[1]
+    h = 1e-4
+    for a in range(m.basis.shape[1]):
+        for z in (1.0, 1j):
+            d.append((q_(m.point(x0 + h * z * m.basis[:, a]))[0] - q_(m.point(x0 - h * z * m.basis[:, a]))[0]) / 2 / h)
+    d = np.array(d).T                                                      # (quantities, 20)
+    sv = np.linalg.svd(d, compute_uv=False)
+    miss = np.abs(f0).max(2).min(0)
+    res = {"point": [law, dr], "branch, distance of the closed form": [best[1], float(best[0])], "quantities": dict(zip(lab, q0.tolist(), strict=True)), "rank of the 12 quantities along the 20 real moduli (singular values above 1e-6 of the largest)": int((sv > 1e-6 * sv[0]).sum()), "singular values": sv.tolist(),
+           "length of each gradient (change per e-fold of a modulus)": dict(zip(lab, np.linalg.norm(d, axis=1).tolist(), strict=True)), "moduli with gradient, real parts (sizes) and imaginary parts (phases): norm of each column": [np.linalg.norm(d[:, 0::2], axis=0).tolist(), np.linalg.norm(d[:, 1::2], axis=0).tolist()],
+           "least miss at each m_S (log10 GeV)": {f"{a:.1f}": float(b) for a, b in zip(lms, miss, strict=True)}, "m_S window with miss at most 0.5 and at least what dimension 5 and mu ask": [f"{a:.1f}" for a, b in zip(lms, miss, strict=True) if b <= 0.5 and a >= max(o0["need"], np.log10(o0["mu"])) - 1e-9],
+           "vevs below 1e-3": {w.names[i]: float(abs(v[i])) for i in m.on if abs(v[i]) < 1e-3}}
+    # random displacements of all moduli: how far until a check fails
+    rng = np.random.default_rng(7930)
+    share = {}
+    for size in (0.003, 0.01, 0.03, 0.1, 0.3, 1.0):
+        ok = []
+        for _ in range(150):
+            e = rng.normal(size=20)
+            e *= size / np.linalg.norm(e)
+            p = m.point(x0 + m.basis @ (e[:10] + 1j * e[10:]))
+            ok.append(p is not None and sum(w.judge(w.numbers(p, law, dr))[1].values()) == 10)
+        share[str(size)] = float(np.mean(ok))
+    res["share of random displacements (length in e-folds over the 20 moduli) that still pass 3 to 13"] = share
+    Path(dest).write_text(json.dumps(res, indent=1) + "\n")
+    print(json.dumps(res, indent=1))
+
+
 def relations(cert, quote, dest):
     """The eleven F equations of the support as monomials, the relations that follow from them, checked at the known points of the same support, and the D cone (linear programs in |v|^2)."""
     from scipy.optimize import linprog
@@ -747,4 +865,4 @@ def flat(cert, quote, dest):
 
 
 if __name__ == "__main__":
-    {"flat": flat, "relations": relations, "search": search, "explore": explore, "certify": certify, "draws": draws}[sys.argv[1]](*sys.argv[2:])
+    {"flat": flat, "relations": relations, "search": search, "explore": explore, "certify": certify, "draws": draws, "fermions": fermions, "sensitivity": sensitivity}[sys.argv[1]](*sys.argv[2:])

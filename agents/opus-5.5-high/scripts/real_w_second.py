@@ -1,4 +1,4 @@
-# ruff: noqa: E501
+# ruff: noqa: E501, B023, B008
 """0D0A9B9832EE, character 41: second code for the point of real-w (task real-w-second). Part 1: the stored table of exact cubic and quartic numbers.
 
 Uses the committed field list, my rules G, S, H, P, N (b565_second_terms) and the stored file real_w_0D0A9B9832EE.json (numbers of the first code). Imports nothing of the first code.

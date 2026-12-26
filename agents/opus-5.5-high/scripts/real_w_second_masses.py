@@ -1,4 +1,4 @@
-# ruff: noqa: E501
+# ruff: noqa: E501, B023, B008, B007, F841
 """0D0A9B9832EE, character 41: second code for the point of real-w (task real-w-second). Part 2: masses, Yukawas, group, forces, proton, neutrinos.
 
 Built on real_w_second.py and on my older second-code helpers (b565_second_*, s551d_*); imports nothing of the first code.
@@ -58,13 +58,14 @@ def bridge(stored, export, out, carry):
     idf = json.loads((out / "fresh" / "ident.json").read_text())["state of field number"]
     g = np.load(out / "fresh" / "gens.npz")
     n = len(c.q)
-    gens, info = [], {"largest imaginary part after one phase per root": 0.0, "largest |[E, E^T] - H| on the fields of the table": 0.0, "links of multiplet 77 added by hand": 0}
+    gens, info = [], {"largest imaginary part after one phase per root": 0.0, "largest |[E, E^T] - H| on the fields of the table": 0.0}
     lone = [st[nm] for nm in names if nm.startswith("77.")] + [i for i in range(n) if c.id[i][0] == c.id[st["77.0"]][0] and i not in [st[nm] for nm in names if nm.startswith("77.")]]
     pos = {nm: k for k, nm in enumerate(names)}
     their = {}
     for e in ex["roots"]:
         for a, b, v in e:
             their[(st.get(names[a]), st.get(names[b]))] = v * sign.get(names[a], 1) * sign.get(names[b], 1)
+    mats = {}
     for ci, r in enumerate(c.hroots):
         ri = next(k for k, x in enumerate(c.allroots) if np.array_equal(x, r))
         e0 = g[f"g{ri}"]
@@ -74,11 +75,30 @@ def bridge(stored, export, out, carry):
         e = np.zeros((n, n))
         for j, i in zip(*np.nonzero(np.abs(e0) > 1e-9), strict=True):
             e[idf[j], idf[i]] = e0[j, i].real
-        for i in lone:                                                  # multiplet 77 enters no cubic or quartic: its links come from the weights; sign from the root matrices of the export where they exist
-            for j in lone:
-                if np.array_equal(c.q[j], c.q[i] + r):
-                    e[j, i] = their.get((j, i), their.get((i, j), 1.0))
-                    info["links of multiplet 77 added by hand"] += 1
+        mats[ci] = e
+    # multiplet 77 enters no cubic or quartic, so the table does not give its links. They come from the weights; signs: the root matrices of the export where they exist, +1 for one
+    # more (a redefinition of a field without vev), and the last one from [E(q), E(p)] = n E(p + q) with n read on the other multiplets.
+    link = {(ci, j, i): their.get((j, i), their.get((i, j))) for ci, r in enumerate(c.hroots) for i in lone for j in lone if np.array_equal(c.q[j], c.q[i] + r)}
+    info["links of multiplet 77: all, with a sign from the export"] = [len(link), sum(v_ is not None for v_ in link.values())]
+    chain = [(a_, b_, s_) for a_ in link for b_ in link for s_ in link if a_[2] != b_[2] and a_[1] == b_[2] and s_[2] == a_[2] and s_[1] == b_[1]]   # x -p-> y -q-> z and x -(p+q)-> z
+    assert len(chain) == 1, chain
+    kp, kq, ks = chain[0]
+    cm = mats[kq[0]] @ mats[kp[0]] - mats[kp[0]] @ mats[kq[0]]
+    nn = float(np.vdot(mats[ks[0]], cm) / np.vdot(mats[ks[0]], mats[ks[0]]))
+    info["[E(q), E(p)] = n E(p + q) on the multiplets of the table: n, residual"] = [nn, float(np.abs(cm - nn * mats[ks[0]]).max())]
+    free = [k for k in (kp, kq, ks) if link[k] is None]
+    for k in free[:-1]:
+        link[k] = 1.0
+    if free:
+        k = free[-1]
+        link[k] = link[kq] * link[kp] / nn if k == ks else nn * link[ks] / link[kq if k == kp else kp]
+    info["links of multiplet 77 (root, to, from, value)"] = [[k[0], k[1], k[2], float(v_)] for k, v_ in link.items()]
+    for (ci, j, i), v_ in link.items():
+        mats[ci][j, i] = v_
+    cm = mats[kq[0]] @ mats[kp[0]] - mats[kp[0]] @ mats[kq[0]]
+    info["the same relation with multiplet 77 included: residual"] = float(np.abs(cm - nn * mats[ks[0]]).max())
+    for ci, r in enumerate(c.hroots):
+        e = mats[ci]
         info["largest |[E, E^T] - H| on the fields of the table"] = max(info["largest |[E, E^T] - H| on the fields of the table"], float(np.abs(e @ e.T - e.T @ e - np.diag(c.hw[:, ci])).max()))
         for sgn, m in ((1, e), (-1, e.T)):
             gens.append([(sgn * r).tolist(), [[int(j), int(i), float(m[j, i]), 0.0] for j, i in zip(*np.nonzero(m), strict=True)]])
@@ -380,7 +400,7 @@ def masses(out, export, draws=12):
                 return mp.eye(dim)
             g = mp.matrix([[mp.conj(z) if conj else z for z in vec] for vec in vecs])
             _, sv, vh = mp.svd_c(g, full_matrices=True)
-            r = sum(1 for i in range(len(sv)) if sv[i] > mp.mpf(10) ** -30 * max(sv))
+            r = sum(1 for i in range(len(sv)) if sv[i] > mp.mpf(10) ** -20 * max(sv))   # the stored vevs have 42 digits: a combination that vanishes exactly shows up near 1e-35
             return mp.matrix([[mp.conj(vh[i, j]) for i in range(r, dim)] for j in range(dim)])
         pl, pr = comp(left, mat.rows, True), comp(right, mat.cols, True)
         return pl.T * mat * pr, pl, pr
@@ -400,6 +420,33 @@ def masses(out, export, draws=12):
     info["weak raising between the components of the lepton doublets: signs (relative)"] = (wsign * wsign[0]).tolist()
     wsign = wsign * wsign[0]
     del weak_phase
+    # the W of the point fixes part of every invariant: a block that contains monomials of the 49 even fields has those coefficients given by the export (the mass terms are the
+    # same W). Only what is left free is drawn. This keeps the Goldstone directions exact null vectors, as gauge invariance asks.
+    ex = rw.load_export(export)
+    sgn = [f_["sign of the label in this frame"] for f_ in cert["fields"]]
+    single = {st_: k for k, st_ in enumerate(f49) if "." in cert["fields"][k]["label"] and cert["fields"][k]["label"].split(".")[0] not in ("60", "61", "62")}
+    wco = {tuple(sorted(mon)): float(co_[0]) * float(np.prod([sgn[i] for i in mon])) for mon, co_, _, _ in ex["W"]}
+    fixed, tie = {}, {"groups": 0, "groups with coefficients fixed by W": 0, "invariants": 0, "invariants fixed by W": 0, "largest misfit of the W coefficients to the invariants": 0.0}
+    for (key, rest), members in grp.items():
+        cols, nb = inv.block(key)
+        tie["groups"] += 1
+        tie["invariants"] += len(nb)
+        if not all(t in single for t in rest):
+            continue
+        kn = [(k, wco.get(tuple(sorted(single[t] for t in (*ch, *rest))), 0.0)) for ch, k in cols.items() if all(t in single for t in ch)]
+        if not kn:
+            continue
+        a_k = nb[:, [k for k, _ in kn]].T
+        val = np.array([z for _, z in kn])
+        sol, _, rk, _ = np.linalg.lstsq(a_k, val, rcond=1e-9)
+        tie["largest misfit of the W coefficients to the invariants"] = max(tie["largest misfit of the W coefficients to the invariants"], float(np.abs(a_k @ sol - val).max()))
+        _, sv_, vt_ = np.linalg.svd(a_k, full_matrices=True)
+        r_ = int((sv_ > 1e-9 * max(sv_[0], 1e-300)).sum()) if len(sv_) else 0
+        fixed[(key, rest)] = (nb.T @ sol, vt_[r_:])
+        tie["groups with coefficients fixed by W"] += 1
+        tie["invariants fixed by W"] += r_
+    info["tie to the W of the point"] = tie
+    say(json.dumps(tie))
     f0 = ck.base_grid(2)
     sh = np.array([DELTA_K[2] * 10 / 3, DELTA_K[1] * 2, DELTA_K[0] * 2]) / 4 / pi
     grid = np.log(10.0 ** np.arange(3, 17.01, 1.0))
@@ -412,9 +459,14 @@ def masses(out, export, draws=12):
                 cols, nb = inv.block(key)
                 rng = np.random.default_rng([zlib.crc32(repr((key, rest)).encode()), dr, law == "B"])
                 u = rng.normal(size=nb.shape[1]) + 0.5 * np.sign(rng.normal(size=nb.shape[1])) if law == "A" else np.exp(rng.uniform(-np.log(3), np.log(3), nb.shape[1])) * np.sign(rng.normal(size=nb.shape[1]))
-                w = nb.T @ (nb @ u)
+                if (key, rest) in fixed:
+                    w0, free_ = fixed[(key, rest)]
+                    nbf = free_ @ nb                                     # invariants that the W of the point leaves free
+                    w = nbf.T @ (nbf @ u) if len(nbf) else np.zeros(nb.shape[1])
+                else:
+                    w0, w = 0.0, nb.T @ (nb @ u)
                 nw = np.linalg.norm(w)
-                w = w * (np.linalg.norm(u[np.abs(w) > 1e-12 * max(nw, 1e-300)]) / nw) if nw > 0 else w
+                w = w0 + (w * (np.linalg.norm(u[np.abs(w) > 1e-12 * max(nw, 1e-300)]) / nw) if nw > 0 else w)
                 for a in members:
                     if deg[a] >= 5:
                         co[a] = w[col[a]]
@@ -447,7 +499,7 @@ def masses(out, export, draws=12):
                                            "massless pairs (below 1e-30 of the largest, 50 digits)": int(sum(1 for z in sv if z < least * top)), "light states left": int(nv.shape[1])}
                     light[(typ, p)] = (c_, nv)
             o["blocks"] = blocks
-            o["W3"], o["octet"] = [float(abs(2 * z)) for z in ten["MW3"].ravel()], [float(abs(2 * z)) for z in ten["Moctet"].ravel()]
+            o["W3"], o["octet"] = [float(abs(z)) for z in ten["MW3"].ravel()], [float(abs(z)) for z in ten["Moctet"].ravel()]   # the entry pairs the two charged components of the multiplet
             # light states: Q, u, d, e, L of the family parity; Higgs pair of the other parity of ML
             fam = {typ: next(p for p in (0, 1) if (typ, p) in light and light[(typ, p)][1].shape[1] >= 3 and blocks[f"{typ}{p}"]["shape"][1] - blocks[f"{typ}{p}"]["shape"][0] == 3) for typ in ("Q", "u", "d", "e", "L")}
             hp = 1 - fam["L"]
@@ -510,12 +562,17 @@ def masses(out, export, draws=12):
                 for ms_ in (1e10,):
                     p5, p6, _ = ck.proton(zz, ms_)
                     need.append(10 + p5 / 2)
-            o["proton"] = {"dimension 5 at m_S = 1e10 GeV: log10 rate over limit": p5, "log10 m_S needed (rate falls as m_S^-2)": need[0], "dimension 6: log10 rate over limit": p6, "largest |QQQL| on the light states": float(np.abs(zz["F"]).max()),
+            o["proton"] = {"dimension 5 at m_S = 1e10 GeV: log10 rate over limit": p5, "log10 m_S needed (rate falls as m_S^-2)": need[0], "dimension 6: log10 rate over limit": p6, "largest |QQQL| on the light states": float(np.abs(zz["F"]).max()), "largest |QQQL| entry before the projection on the light states": float(np.abs(f_t).max()),
                            "uude terms used": int((use & (names == "R")).sum()), "largest |uude| entry": float(np.abs(np.array(ten["R"].tolist(), dtype=complex)).max()) if "R" in ten else 0.0}
             # neutral odd fields
             exact_n = dr < 2
             mn = ten["MN"]
             gn = gvec("MN", 0)
+            mnc = np.array(mn.tolist(), dtype=complex).reshape(mn.shape)
+            gnc = [np.array([complex(z) for z in vec]) for vec in gn]
+            ward_n = [float(np.linalg.norm(mnc @ g_) / np.linalg.norm(g_)) for g_ in gnc]
+            mec = np.array(ten["Me"].tolist(), dtype=complex).reshape(shape["Me"])
+            ward_e = [float(np.linalg.norm(mec @ np.array([complex(z) for z in vec])) / float(mp.sqrt(sum(abs(z) ** 2 for z in vec)))) for vec in gvec("Me", 1)]
             if exact_n:
                 red, pl, _ = strip(mp.matrix(mn.tolist()), gn, gn)
                 red = pl.T * mp.matrix(mn.tolist()) * pl
@@ -540,7 +597,7 @@ def masses(out, export, draws=12):
             ksv = np.linalg.svd(kn[:, zero], compute_uv=False) if zero.any() else np.zeros(1)
             see = kn[:, ~zero] @ np.diag(1 / svf[~zero]) @ (yn @ qn.conj())[:, ~zero].T if (~zero).any() else np.zeros((3, 3))
             nu = sorted((np.linalg.svd(see, compute_uv=False) * VH**2 / MS * 1e9).tolist())
-            o["neutrinos"] = {"odd singlets": int(mn.shape[0]), "Goldstone directions among them (eaten by broken hidden generators)": int(mn.shape[0] - pn.shape[1]), "without Majorana mass after taking those out": int(zero.sum()),
+            o["neutrinos"] = {"|M_N g| / |g| for the Goldstone directions on the odd singlets": ward_n, "|M_e g| / |g| for those on the e states": ward_e, "odd singlets": int(mn.shape[0]), "Goldstone directions among them (eaten by broken hidden generators)": int(mn.shape[0] - pn.shape[1]), "without Majorana mass after taking those out": int(zero.sum()),
                               "without Majorana mass, Goldstone directions not taken out": None, "exact (50 digits)": bool(exact_n), "lightest massive N, GeV": float(svf[~zero].min(initial=1) * MS), "heaviest N, GeV": float(svf.max() * MS),
                               "Dirac masses with the massless N, eV": [float(z * VH * 1e9) for z in ksv[:3]], "seesaw masses, eV": nu, "largest |L H_u N| entry": float(np.abs(t2["yn"]).max()), "L H_u N terms used": int((use & (names == "yn")).sum())}
             if exact_n:

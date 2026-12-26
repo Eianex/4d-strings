@@ -4,21 +4,23 @@
   18,
   16
  ],
- "rank on the vevs": 26,
+ "rank on the vevs": 24,
  "singular values around the gap (relative)": [
-  0.1528295719011794,
-  0.11083275609456268,
-  4.515068155177817e-16,
-  7.850749288751948e-17
+  0.15282957190117927,
+  0.11083275609456278,
+  4.460607223910017e-16,
+  1.0646338789819911e-16
  ],
- "unbroken generators": 8,
+ "unbroken generators": 10,
  "unbroken Cartan directions": 5,
  "hidden roots whose generators annihilate the vevs": [
   2
  ],
  "hidden roots that enter an unbroken generator (largest coefficient)": {
-  "1": 0.23030951103192124,
-  "2": 0.9391373075905716
+  "0": 0.7152977248372344,
+  "1": 0.2647538873401365,
+  "2": 0.6714052544982414,
+  "3": 0.4364266341285725
  },
  "rank of the unbroken generators on the fields with Standard Model charge": 4,
  "of it beyond the Cartan generators of the Standard Model (0 = exactly the Standard Model group on charged fields; colour and weak roots act on no vev)": 0,
@@ -42,7 +44,7 @@
   "6": 6.721379022412877e+17,
   "7": 2.799659251321223e+17
  },
- "broken generators (gauge directions in the space of all fields)": 26,
+ "broken generators (gauge directions in the space of all fields)": 24,
  "gauge directions inside the support of the 32 vevs": 16,
  "Jacobian of F and D on the support: real unknowns, singular values over the largest (last 40, log10)": [
   64,

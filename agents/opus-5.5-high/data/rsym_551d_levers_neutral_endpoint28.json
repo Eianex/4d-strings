@@ -1,0 +1,731 @@
+{
+ "point": "levers end point 28",
+ "odd N by charge +1, -1, 0": [
+  5,
+  9,
+  52
+ ],
+ "Goldstone directions": 4,
+ "their charges": [
+  [
+   -1
+  ],
+  [
+   1
+  ],
+  [
+   0
+  ],
+  [
+   0
+  ]
+ ],
+ "law A draw 100": {
+  "charged": {
+   "states": 12,
+   "eaten": 2,
+   "exactly massless": 4,
+   "their coupling to L H_u": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Dirac mass GeV": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lightest with mass, GeV": [
+    13200000000000.0,
+    13200000000000.0,
+    3.35e+16
+   ]
+  },
+  "neutral": {
+   "states": 50,
+   "eaten": 2,
+   "exactly massless": 1,
+   "their coupling to L H_u": [
+    3.15e-05
+   ],
+   "Dirac mass GeV": [
+    0.00549
+   ],
+   "lightest with mass, GeV": [
+    3.9e-10,
+    4620000000.0,
+    7740000000.0
+   ],
+   "fields of the massless neutral state (weight)": [
+    [
+     "(95, 0)",
+     1.0
+    ],
+    [
+     "(109, 0)",
+     0.0
+    ],
+    [
+     "(16, 0)",
+     0.0
+    ],
+    [
+     "(68, 0)",
+     0.0
+    ]
+   ]
+  },
+  "largest charged-neutral mass entry (must be 0)": 0.0
+ },
+ "law A draw 101": {
+  "charged": {
+   "states": 12,
+   "eaten": 2,
+   "exactly massless": 4,
+   "their coupling to L H_u": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Dirac mass GeV": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lightest with mass, GeV": [
+    12300000000000.0,
+    12300000000000.0,
+    3.3e+16
+   ]
+  },
+  "neutral": {
+   "states": 50,
+   "eaten": 2,
+   "exactly massless": 1,
+   "their coupling to L H_u": [
+    2.01e-05
+   ],
+   "Dirac mass GeV": [
+    0.0035
+   ],
+   "lightest with mass, GeV": [
+    3.47e-09,
+    1420000000.0,
+    8550000000.0
+   ],
+   "fields of the massless neutral state (weight)": [
+    [
+     "(95, 0)",
+     1.0
+    ],
+    [
+     "(109, 0)",
+     0.0
+    ],
+    [
+     "(16, 0)",
+     0.0
+    ],
+    [
+     "(68, 0)",
+     0.0
+    ]
+   ]
+  },
+  "largest charged-neutral mass entry (must be 0)": 0.0
+ },
+ "law A draw 102": {
+  "charged": {
+   "states": 12,
+   "eaten": 2,
+   "exactly massless": 4,
+   "their coupling to L H_u": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Dirac mass GeV": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lightest with mass, GeV": [
+    6170000000000.0,
+    6170000000000.0,
+    2.85e+16
+   ]
+  },
+  "neutral": {
+   "states": 50,
+   "eaten": 2,
+   "exactly massless": 1,
+   "their coupling to L H_u": [
+    1.36e-05
+   ],
+   "Dirac mass GeV": [
+    0.00236
+   ],
+   "lightest with mass, GeV": [
+    4.27e-09,
+    23800000.0,
+    4820000000.0
+   ],
+   "fields of the massless neutral state (weight)": [
+    [
+     "(95, 0)",
+     1.0
+    ],
+    [
+     "(109, 0)",
+     0.0
+    ],
+    [
+     "(16, 0)",
+     0.0
+    ],
+    [
+     "(68, 0)",
+     0.0
+    ]
+   ]
+  },
+  "largest charged-neutral mass entry (must be 0)": 0.0
+ },
+ "law A draw 103": {
+  "charged": {
+   "states": 12,
+   "eaten": 2,
+   "exactly massless": 4,
+   "their coupling to L H_u": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Dirac mass GeV": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lightest with mass, GeV": [
+    7280000000000.0,
+    7280000000000.0,
+    3.1e+16
+   ]
+  },
+  "neutral": {
+   "states": 50,
+   "eaten": 2,
+   "exactly massless": 1,
+   "their coupling to L H_u": [
+    2.1e-05
+   ],
+   "Dirac mass GeV": [
+    0.00366
+   ],
+   "lightest with mass, GeV": [
+    3.9e-09,
+    2900000000.0,
+    6290000000.0
+   ],
+   "fields of the massless neutral state (weight)": [
+    [
+     "(95, 0)",
+     1.0
+    ],
+    [
+     "(109, 0)",
+     0.0
+    ],
+    [
+     "(16, 0)",
+     0.0
+    ],
+    [
+     "(68, 0)",
+     0.0
+    ]
+   ]
+  },
+  "largest charged-neutral mass entry (must be 0)": 0.0
+ },
+ "law A draw 104": {
+  "charged": {
+   "states": 12,
+   "eaten": 2,
+   "exactly massless": 4,
+   "their coupling to L H_u": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Dirac mass GeV": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lightest with mass, GeV": [
+    11400000000000.0,
+    11400000000000.0,
+    3.66e+16
+   ]
+  },
+  "neutral": {
+   "states": 50,
+   "eaten": 2,
+   "exactly massless": 1,
+   "their coupling to L H_u": [
+    2.76e-05
+   ],
+   "Dirac mass GeV": [
+    0.00479
+   ],
+   "lightest with mass, GeV": [
+    2.7e-09,
+    3420000000.0,
+    5790000000.0
+   ],
+   "fields of the massless neutral state (weight)": [
+    [
+     "(95, 0)",
+     1.0
+    ],
+    [
+     "(109, 0)",
+     0.0
+    ],
+    [
+     "(16, 0)",
+     0.0
+    ],
+    [
+     "(68, 0)",
+     0.0
+    ]
+   ]
+  },
+  "largest charged-neutral mass entry (must be 0)": 0.0
+ },
+ "law A draw 105": {
+  "charged": {
+   "states": 12,
+   "eaten": 2,
+   "exactly massless": 4,
+   "their coupling to L H_u": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Dirac mass GeV": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lightest with mass, GeV": [
+    12100000000000.0,
+    12100000000000.0,
+    3.24e+16
+   ]
+  },
+  "neutral": {
+   "states": 50,
+   "eaten": 2,
+   "exactly massless": 1,
+   "their coupling to L H_u": [
+    2.65e-05
+   ],
+   "Dirac mass GeV": [
+    0.00461
+   ],
+   "lightest with mass, GeV": [
+    1.63e-09,
+    17900000.0,
+    3400000000.0
+   ],
+   "fields of the massless neutral state (weight)": [
+    [
+     "(95, 0)",
+     1.0
+    ],
+    [
+     "(109, 0)",
+     0.0
+    ],
+    [
+     "(16, 0)",
+     0.0
+    ],
+    [
+     "(68, 0)",
+     0.0
+    ]
+   ]
+  },
+  "largest charged-neutral mass entry (must be 0)": 0.0
+ },
+ "law B draw 100": {
+  "charged": {
+   "states": 12,
+   "eaten": 2,
+   "exactly massless": 4,
+   "their coupling to L H_u": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Dirac mass GeV": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lightest with mass, GeV": [
+    23900000000000.0,
+    23900000000000.0,
+    3.41e+16
+   ]
+  },
+  "neutral": {
+   "states": 50,
+   "eaten": 2,
+   "exactly massless": 1,
+   "their coupling to L H_u": [
+    5.07e-05
+   ],
+   "Dirac mass GeV": [
+    0.00883
+   ],
+   "lightest with mass, GeV": [
+    1.15e-09,
+    8400000000.0,
+    16500000000.0
+   ],
+   "fields of the massless neutral state (weight)": [
+    [
+     "(95, 0)",
+     1.0
+    ],
+    [
+     "(109, 0)",
+     0.0
+    ],
+    [
+     "(16, 0)",
+     0.0
+    ],
+    [
+     "(68, 0)",
+     0.0
+    ]
+   ]
+  },
+  "largest charged-neutral mass entry (must be 0)": 0.0
+ },
+ "law B draw 101": {
+  "charged": {
+   "states": 12,
+   "eaten": 2,
+   "exactly massless": 4,
+   "their coupling to L H_u": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Dirac mass GeV": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lightest with mass, GeV": [
+    19200000000000.0,
+    19200000000000.0,
+    3.38e+16
+   ]
+  },
+  "neutral": {
+   "states": 50,
+   "eaten": 2,
+   "exactly massless": 1,
+   "their coupling to L H_u": [
+    1.73e-05
+   ],
+   "Dirac mass GeV": [
+    0.003
+   ],
+   "lightest with mass, GeV": [
+    7.75e-09,
+    2970000000.0,
+    8760000000.0
+   ],
+   "fields of the massless neutral state (weight)": [
+    [
+     "(95, 0)",
+     1.0
+    ],
+    [
+     "(109, 0)",
+     0.0
+    ],
+    [
+     "(16, 0)",
+     0.0
+    ],
+    [
+     "(68, 0)",
+     0.0
+    ]
+   ]
+  },
+  "largest charged-neutral mass entry (must be 0)": 0.0
+ },
+ "law B draw 102": {
+  "charged": {
+   "states": 12,
+   "eaten": 2,
+   "exactly massless": 4,
+   "their coupling to L H_u": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Dirac mass GeV": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lightest with mass, GeV": [
+    4460000000000.0,
+    4460000000000.0,
+    2.56e+16
+   ]
+  },
+  "neutral": {
+   "states": 50,
+   "eaten": 2,
+   "exactly massless": 1,
+   "their coupling to L H_u": [
+    9.3e-06
+   ],
+   "Dirac mass GeV": [
+    0.00162
+   ],
+   "lightest with mass, GeV": [
+    2.99e-08,
+    190000000.0,
+    6020000000.0
+   ],
+   "fields of the massless neutral state (weight)": [
+    [
+     "(95, 0)",
+     1.0
+    ],
+    [
+     "(109, 0)",
+     0.0
+    ],
+    [
+     "(16, 0)",
+     0.0
+    ],
+    [
+     "(68, 0)",
+     0.0
+    ]
+   ]
+  },
+  "largest charged-neutral mass entry (must be 0)": 0.0
+ },
+ "law B draw 103": {
+  "charged": {
+   "states": 12,
+   "eaten": 2,
+   "exactly massless": 4,
+   "their coupling to L H_u": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Dirac mass GeV": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lightest with mass, GeV": [
+    5810000000000.0,
+    5810000000000.0,
+    3.21e+16
+   ]
+  },
+  "neutral": {
+   "states": 50,
+   "eaten": 2,
+   "exactly massless": 1,
+   "their coupling to L H_u": [
+    1.88e-05
+   ],
+   "Dirac mass GeV": [
+    0.00328
+   ],
+   "lightest with mass, GeV": [
+    9.4e-09,
+    3340000000.0,
+    8890000000.0
+   ],
+   "fields of the massless neutral state (weight)": [
+    [
+     "(95, 0)",
+     1.0
+    ],
+    [
+     "(109, 0)",
+     0.0
+    ],
+    [
+     "(16, 0)",
+     0.0
+    ],
+    [
+     "(68, 0)",
+     0.0
+    ]
+   ]
+  },
+  "largest charged-neutral mass entry (must be 0)": 0.0
+ },
+ "law B draw 104": {
+  "charged": {
+   "states": 12,
+   "eaten": 2,
+   "exactly massless": 4,
+   "their coupling to L H_u": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Dirac mass GeV": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lightest with mass, GeV": [
+    15400000000000.0,
+    15400000000000.0,
+    3.65e+16
+   ]
+  },
+  "neutral": {
+   "states": 50,
+   "eaten": 2,
+   "exactly massless": 1,
+   "their coupling to L H_u": [
+    3.49e-05
+   ],
+   "Dirac mass GeV": [
+    0.00607
+   ],
+   "lightest with mass, GeV": [
+    2.32e-09,
+    6340000000.0,
+    9180000000.0
+   ],
+   "fields of the massless neutral state (weight)": [
+    [
+     "(95, 0)",
+     1.0
+    ],
+    [
+     "(109, 0)",
+     0.0
+    ],
+    [
+     "(16, 0)",
+     0.0
+    ],
+    [
+     "(68, 0)",
+     0.0
+    ]
+   ]
+  },
+  "largest charged-neutral mass entry (must be 0)": 0.0
+ },
+ "law B draw 105": {
+  "charged": {
+   "states": 12,
+   "eaten": 2,
+   "exactly massless": 4,
+   "their coupling to L H_u": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Dirac mass GeV": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lightest with mass, GeV": [
+    18300000000000.0,
+    18300000000000.0,
+    3.34e+16
+   ]
+  },
+  "neutral": {
+   "states": 50,
+   "eaten": 2,
+   "exactly massless": 1,
+   "their coupling to L H_u": [
+    3.16e-05
+   ],
+   "Dirac mass GeV": [
+    0.0055
+   ],
+   "lightest with mass, GeV": [
+    2.77e-08,
+    18400000.0,
+    2970000000.0
+   ],
+   "fields of the massless neutral state (weight)": [
+    [
+     "(95, 0)",
+     1.0
+    ],
+    [
+     "(109, 0)",
+     0.0
+    ],
+    [
+     "(16, 0)",
+     0.0
+    ],
+    [
+     "(68, 0)",
+     0.0
+    ]
+   ]
+  },
+  "largest charged-neutral mass entry (must be 0)": 0.0
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "stored generators": 20,
+ "hidden positive roots with a stored pair": 6,
+ "hypercharge (6Y) of those roots": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  36
+ ],
+ "every link is a step by its root inside one multiplet": true,
+ "largest violation of [E_a, F_b] = delta_ab H_a (b - a not a root)": 2.0,
+ "largest |F - E^T|": 2.0,
+ "Gram of the hidden positive roots / 432^2": [
+  [
+   2.0,
+   1.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   1.0,
+   2.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   1.0,
+   -1.0,
+   2.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   2.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   2.0,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   2.0
+  ]
+ ],
+ "factors (indices of roots)": [
+  [
+   0,
+   1,
+   2
+  ],
+  [
+   3
+  ],
+  [
+   4
+  ],
+  [
+   5
+  ]
+ ],
+ "links among the 74: stored generators, certificate operators and transposes, equal with sign": [
+  102,
+  102,
+  84
+ ],
+ "links of a generator from one of the 74 to a state outside": 10
+}

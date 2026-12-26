@@ -1,0 +1,401 @@
+{
+ "tag": "exact W seed 1 degree 7 from [C14C91A0588D 177, seed 11, degree 7] start 4",
+ "degree": 7,
+ "V": 7.742694490920695e-61,
+ "relative residual F, D": [
+  8.013295394380667e-27,
+  6.061599244418698e-29
+ ],
+ "fields on": 39,
+ "largest vev": 0.28154518333584894,
+ "least vev": 0.0001243364890740068,
+ "hidden and U(1) generators broken, of": [
+  18,
+  18
+ ],
+ "U(1) rank": 14,
+ "draws": 100,
+ "pass by item, forces as computed": {
+  "3 mu <= m_S": 1.0,
+  "4-5 forces": 0.0,
+  "6 dim 5 (exact Z3)": 1.0,
+  "7 dim 6 and 4 (exact Z3)": 1.0,
+  "8 pairs": 0.0,
+  "9 top": 1.0,
+  "10 up": 0.0,
+  "11 bottom/top": 0.0,
+  "12 tau/bottom": 1.0,
+  "13 neutrinos": 0.0
+ },
+ "items 3 to 13 together, forces as computed: histogram": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  100,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "forces as computed: number passed together in >= 5 % and >= 50 % of the draws (of 10; add 2 structural)": [
+  5,
+  5
+ ],
+ "chosen masses: number and types": [
+  null,
+  []
+ ],
+ "pass by item, chosen masses": {
+  "3 mu <= m_S": 1.0,
+  "4-5 forces": 0.0,
+  "6 dim 5 (exact Z3)": 1.0,
+  "7 dim 6 and 4 (exact Z3)": 1.0,
+  "8 pairs": 0.0,
+  "9 top": 1.0,
+  "10 up": 0.0,
+  "11 bottom/top": 0.0,
+  "12 tau/bottom": 1.0,
+  "13 neutrinos": 0.0
+ },
+ "items 3 to 13 together, chosen masses: histogram": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  100,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "chosen masses: number passed together in >= 5 % and >= 50 % of the draws": [
+  5,
+  5
+ ],
+ "quantiles 5, 25, 50, 75, 95 %": {
+  "mu GeV": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "forces": [
+   16.2,
+   16.3,
+   16.4,
+   16.5,
+   16.6
+  ],
+  "forces, chosen": [
+   16.2,
+   16.3,
+   16.4,
+   16.5,
+   16.6
+  ],
+  "m_S of the forces GeV": [
+   6310000000.0,
+   15800000000.0,
+   39800000000.0,
+   100000000000.0,
+   270000000000.0
+  ],
+  "m_S, chosen": [
+   6310000000.0,
+   15800000000.0,
+   39800000000.0,
+   100000000000.0,
+   270000000000.0
+  ],
+  "y_t": [
+   0.525,
+   0.525,
+   0.525,
+   0.525,
+   0.525
+  ],
+  "top weight": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "charm/top": [
+   0.00517,
+   0.00897,
+   0.0137,
+   0.019,
+   0.0314
+  ],
+  "up/top": [
+   1.9e-300,
+   1.9e-300,
+   1.9e-300,
+   1.9e-300,
+   1.9e-300
+  ],
+  "bottom/top": [
+   1.35,
+   1.35,
+   1.35,
+   1.35,
+   1.35
+  ],
+  "strange/bottom": [
+   0.0517,
+   0.0518,
+   0.0518,
+   0.0518,
+   0.0518
+  ],
+  "down/bottom": [
+   1.85e-28,
+   4.74e-28,
+   9.87e-28,
+   1.56e-27,
+   3.88e-27
+  ],
+  "tau/bottom": [
+   1.41,
+   1.41,
+   1.41,
+   1.41,
+   1.41
+  ],
+  "mu/tau": [
+   9.37e-15,
+   1.74e-14,
+   2.6e-14,
+   4.19e-14,
+   9.54e-14
+  ],
+  "e/tau": [
+   2.01e-47,
+   9.86e-47,
+   2.67e-46,
+   5.46e-46,
+   1.75e-45
+  ],
+  "least coloured GeV": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "least colourless GeV": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "N pairs without mass": [
+   5.0,
+   5.0,
+   5.0,
+   5.0,
+   5.0
+  ],
+  "N pairs eaten": [
+   3.0,
+   3.0,
+   3.0,
+   3.0,
+   3.0
+  ],
+  "lightest N pair GeV": [
+   231000000.0,
+   493000000.0,
+   800000000.0,
+   1050000000.0,
+   1510000000.0
+  ],
+  "Dirac nu1 eV": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "Dirac nu2 eV": [
+   117000000.0,
+   179000000.0,
+   272000000.0,
+   403000000.0,
+   580000000.0
+  ],
+  "Dirac nu3 eV": [
+   1350000000.0,
+   2140000000.0,
+   2580000000.0,
+   2920000000.0,
+   3050000000.0
+  ]
+ },
+ "log10 pair masses GeV, first draw": {
+  "Q": [
+   15.71
+  ],
+  "d": [
+   -300.0,
+   -300.0,
+   15.38,
+   15.87,
+   16.74
+  ],
+  "e": [
+   -300.0,
+   -20.12,
+   -2.05,
+   11.77,
+   15.0,
+   17.59
+  ],
+  "L": [
+   11.97,
+   13.48,
+   14.88,
+   16.46
+  ]
+ },
+ "vector GeV, first draw": [
+  4.522570482543402e+16,
+  2.8550322532883932e+16
+ ],
+ "chosen masses, first draws": [
+  {
+   "forces as computed": 16.44,
+   "any mass: miss by number of chosen masses": {
+    "0": 16.444,
+    "1": 12.843,
+    "2": 8.605,
+    "3": 4.043
+   },
+   "at most ten times the computed mass": {
+    "0": 16.444,
+    "1": 13.955,
+    "2": 13.638,
+    "3": 13.524
+   },
+   "any mass: least K, m_S, chosen (type, log10 computed GeV, log10 chosen GeV)": [
+    null
+   ],
+   "at most ten times: least K, m_S, chosen (type, log10 computed GeV, log10 chosen GeV)": [
+    null
+   ]
+  },
+  {
+   "forces as computed": 16.45,
+   "any mass: miss by number of chosen masses": {
+    "0": 16.497,
+    "1": 12.623,
+    "2": 8.548,
+    "3": 3.874
+   },
+   "at most ten times the computed mass": {
+    "0": 16.497,
+    "1": 14.004,
+    "2": 13.56,
+    "3": 13.373
+   },
+   "any mass: least K, m_S, chosen (type, log10 computed GeV, log10 chosen GeV)": [
+    null
+   ],
+   "at most ten times: least K, m_S, chosen (type, log10 computed GeV, log10 chosen GeV)": [
+    null
+   ]
+  },
+  {
+   "forces as computed": 16.45,
+   "any mass: miss by number of chosen masses": {
+    "0": 16.577,
+    "1": 12.806,
+    "2": 8.573,
+    "3": 3.601
+   },
+   "at most ten times the computed mass": {
+    "0": 16.577,
+    "1": 14.046,
+    "2": 13.514,
+    "3": 13.439
+   },
+   "any mass: least K, m_S, chosen (type, log10 computed GeV, log10 chosen GeV)": [
+    null
+   ],
+   "at most ten times: least K, m_S, chosen (type, log10 computed GeV, log10 chosen GeV)": [
+    null
+   ]
+  },
+  {
+   "forces as computed": 16.29,
+   "any mass: miss by number of chosen masses": {
+    "0": 16.291,
+    "1": 12.67,
+    "2": 8.482,
+    "3": 3.869
+   },
+   "at most ten times the computed mass": {
+    "0": 16.291,
+    "1": 14.116,
+    "2": 13.592,
+    "3": 13.375
+   },
+   "any mass: least K, m_S, chosen (type, log10 computed GeV, log10 chosen GeV)": [
+    null
+   ],
+   "at most ten times: least K, m_S, chosen (type, log10 computed GeV, log10 chosen GeV)": [
+    null
+   ]
+  },
+  {
+   "forces as computed": 16.24,
+   "any mass: miss by number of chosen masses": {
+    "0": 16.261,
+    "1": 12.49,
+    "2": 8.436,
+    "3": 3.576
+   },
+   "at most ten times the computed mass": {
+    "0": 16.261,
+    "1": 13.876,
+    "2": 13.456,
+    "3": 13.342
+   },
+   "any mass: least K, m_S, chosen (type, log10 computed GeV, log10 chosen GeV)": [
+    null
+   ],
+   "at most ten times: least K, m_S, chosen (type, log10 computed GeV, log10 chosen GeV)": [
+    null
+   ]
+  },
+  {
+   "forces as computed": 16.43,
+   "any mass: miss by number of chosen masses": {
+    "0": 16.547,
+    "1": 12.776,
+    "2": 8.547,
+    "3": 3.576
+   },
+   "at most ten times the computed mass": {
+    "0": 16.547,
+    "1": 14.026,
+    "2": 13.424,
+    "3": 13.384
+   },
+   "any mass: least K, m_S, chosen (type, log10 computed GeV, log10 chosen GeV)": [
+    null
+   ],
+   "at most ten times: least K, m_S, chosen (type, log10 computed GeV, log10 chosen GeV)": [
+    null
+   ]
+  }
+ ]
+}

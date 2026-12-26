@@ -340,16 +340,18 @@ def neutral(cert_path, out, dest, draws="6"):
 class Fast:
     """The per-draw part of s551d_checks.count in double precision (no neutral sector): pair masses, mu, top, Yukawas, proton dimension 5 and 6."""
 
-    def __init__(self, cert_path, out):
+    def __init__(self, cert_path, out, cut=7, on=None):
+        """cut: largest total degree of the mass terms kept (7: consistent with the zero; up to 10 only to see how much the next orders move the numbers). on: fields allowed to be nonzero."""
         _, _, _, _, rows, shape, par, _, keep, _, deg, exact = s.load_tensors(cert_path, out)
+        wide = max(5, cut - 2)
         keep = keep.copy()
         keep[list(u.DROP)] = False
-        ok = lambda a: deg[a] <= 7 and keep[a] and (deg[a] > 4 or abs(np.nan_to_num(exact[a])) > 1e-9)  # noqa: E731
+        ok = lambda a: deg[a] <= cut and keep[a] and (deg[a] > 4 or abs(np.nan_to_num(exact[a])) > 1e-9) and (on is None or set(rows[a][4]) <= on)  # noqa: E731
         self.sel = np.array([a for a in range(len(rows)) if ok(a)])
         self.nrows, self.shape, self.par = len(rows), shape, par
         self.nm = [rows[a][0] for a in self.sel]
         self.ent = [tuple(int(t) for t in np.unravel_index(rows[a][1], shape[rows[a][0]])) for a in self.sel]
-        self.pos = np.array([list(rows[a][4]) + [N] * (5 - len(rows[a][4])) for a in self.sel], int)
+        self.pos = np.array([list(rows[a][4]) + [N] * (wide - len(rows[a][4])) for a in self.sel], int)
         self.fix = np.array([exact[a] if deg[a] <= 4 else np.nan for a in self.sel])
         self.c6 = [k for k, a in enumerate(self.sel) if rows[a][0] in ("Moctet", "MW3") and tuple(rows[a][4]) == u.IB]
         self.top = [int(np.unravel_index(e, shape["yu"])[2]) for a, (n, e, k, _fl, _row) in enumerate(rows) if n == "yu" and k == 0 and abs(np.nan_to_num(exact[a])) > 1e-9][0]
@@ -362,7 +364,7 @@ class Fast:
         sel2, ent2, pos2, fix2, nm2 = [], [], [], [], []
         for a, (n, e, k, _fl, kp, row) in enumerate(r2):
             d = len(self.sh2[n]) + k
-            if n not in ("A", "Ap", "B", "Bp", "F", "R") or d > 7 or not kp:
+            if n not in ("A", "Ap", "B", "Bp", "F", "R") or d > cut or not kp or not (on is None or set(row) <= on):
                 continue
             idx = tuple(int(t_) for t_ in np.unravel_index(e, self.sh2[n]))
             ex = np.nan

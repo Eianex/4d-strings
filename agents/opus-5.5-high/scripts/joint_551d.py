@@ -390,12 +390,21 @@ class World:
         self.e, self.lms = ck.end_of(ck.XS)[:, None], np.log(ck.FMS)[None, :, None]
         self.b6 = {t: ck.TYPES[t][1] * np.array([ck.TYPES[t][0][2], ck.TYPES[t][0][1], ck.TYPES[t][0][0]]) for t in u.T6}
         self.fast, self.neu, self.mod = lv.Fast(cert, out), Neutral(cert, out, self.names, self.w, self.z), Moduli(self.z, self.names, True)
-        self.cc = {}
+        self.cc, self.arg, self.by = {}, (cert, out), {7: self.fast}
 
     def draw(self, law, dr):
-        if (law, dr) not in self.cc:
-            self.cc[law, dr] = self.fast.coefs(law, dr), self.neu.coefs(law, dr, self.fast.nrows)
-        return self.cc[law, dr]
+        f = self.at_order(self.order)
+        if (law, dr, self.order) not in self.cc:
+            self.cc[law, dr, self.order] = f.coefs(law, dr), self.neu.coefs(law, dr, f.nrows)
+        return self.cc[law, dr, self.order]
+
+    order = 7                                                              # total degree of the mass terms; 7 is the order of the zero, 8 to 10 only test how much the next terms move the numbers (neutral sector: always 7)
+    ORDERS = (7,)                                                          # orders whose mean the cost takes
+
+    def at_order(self, k):
+        if k not in self.by:
+            self.by[k] = lv.Fast(*self.arg, k, set(np.flatnonzero(self.z.v0 != 0).tolist()))
+        return self.by[k]
 
     worst = True
     AMB = 1e-9                                                             # below this share of the third family the double-precision mixing of two light families is rounding
@@ -406,7 +415,7 @@ class World:
         if self.worst:
             ck.proton = lambda zz: proton_worst(zz, zz["ye"][1] < self.AMB * zz["ye"][2], zz["yd"][1] < self.AMB * zz["yd"][2])
         try:
-            o = self.fast.eval(v, a)
+            o = self.at_order(self.order).eval(v, a)
         finally:
             ck.proton = old
         o["Dirac eV"], o["seesaw eV"], o["four eV"] = self.neu.eval(v, b, *o["light L, H_u"])
@@ -481,10 +490,15 @@ class World:
         if big > 0.8:
             return 200 + pen
         try:
-            f = np.mean([self.smooth(self.numbers(v, a, b), skip) for a, b in (law if isinstance(law, list) else [(law, dr)])])
+            f = 0.0
+            for k in self.ORDERS:
+                self.order = k
+                f += self.smooth(self.numbers(v, law, dr), skip) / len(self.ORDERS)
             return float(f if f > 1e-9 else 0.0) + pen
         except np.linalg.LinAlgError:
             return 1e3
+        finally:
+            self.order = 7
 
 
 KEYS = ("3", "4-5", "6", "7", "8", "9", "10", "11", "12", "13")
@@ -494,9 +508,9 @@ def bits(it):
     return "".join(str(int(it[k])) for k in KEYS)
 
 
-def search(cert, out, thr, quote, dest, seconds="1800", laws="A0,B0,A1,B1,A2,B2,A3,B3", skip="", old="", evals="15000", strict=""):
+def search(cert, out, thr, quote, dest, seconds="1800", laws="A0,B0,A1,B1,A2,B2,A3,B3", skip="", old="", evals="15000", strict="", orders="7"):
     w = World(cert, out, thr)
-    w.STRICT = strict
+    w.STRICT, w.ORDERS = strict, tuple(int(x) for x in orders.split(","))
     skip = tuple(x for x in skip.split(";") if x)
     m = w.mod
 
@@ -689,6 +703,28 @@ def explore(cert, out, thr, dest, seconds="1200", law="B1", evals="4000", skip="
         Path(dest).write_text(json.dumps(res, default=float) + "\n")
 
 
+def orders(cert, out, thr, src, dest, n="0"):
+    """At stored points, the checks with the mass terms up to total degree 7 (the order of the zero), 8, 9 and 10, own draw (and n more per law)."""
+    w = World(cert, out, thr)
+    res = []
+    for r in json.loads(Path(src).read_text()):
+        v = np.array([complex(float(a), float(b)) for a, b in (r.get("v (re, im)") or r["v"])])
+        dd = [(r["law"], r["draw"])] + [(a, b) for a in "AB" for b in range(int(n)) if (a, b) != (r["law"], r["draw"])]
+        rec = {"law": r["law"], "draw": r["draw"], "orders": {}}
+        for k in (7, 8, 9, 10):
+            w.order = k
+            rec["orders"][k] = []
+            for law, dr in dd:
+                o = w.numbers(v, law, dr)
+                _, it, info = w.judge(o)
+                rec["orders"][k].append({"law": law, "draw": dr, "items": bits(it), "miss": info["miss at the m_S used"], "log10 m_S": info["log10 m_S used"], "need": info["need"], "log10 mu": info["log10 mu"], "p6": info["p6"], "yu": o["yu"].tolist(), "yd": o["yd"].tolist(), "ye": o["ye"].tolist()})
+            z = rec["orders"][k][0]
+            say(r["law"], r["draw"], "order", k, z["items"], "miss", round(z["miss"], 3), "need", round(z["need"], 2), "mu", round(z["log10 mu"], 1), "p6", round(z["p6"], 1), *[f"{a:.1e}" for a in z["yu"] + z["yd"] + z["ye"]])
+        w.order = 7
+        res.append(rec)
+        Path(dest).write_text(json.dumps(res, default=float) + "\n")
+
+
 # running Yukawas of the Standard Model at 10 TeV, S. Antusch and V. Maurer, arXiv:1306.6879, table 1
 SEEN = {"u": 5.7e-6, "c": 2.776e-3, "t": 0.7894, "d": 1.223e-5, "s": 2.42e-4, "b": 1.224e-2, "e": 2.8782e-6, "mu": 6.0761e-4, "tau": 1.0329e-2}
 
@@ -865,4 +901,4 @@ def flat(cert, quote, dest):
 
 
 if __name__ == "__main__":
-    {"flat": flat, "relations": relations, "search": search, "explore": explore, "certify": certify, "draws": draws, "fermions": fermions, "sensitivity": sensitivity}[sys.argv[1]](*sys.argv[2:])
+    {"flat": flat, "relations": relations, "search": search, "explore": explore, "certify": certify, "draws": draws, "fermions": fermions, "sensitivity": sensitivity, "orders": orders}[sys.argv[1]](*sys.argv[2:])

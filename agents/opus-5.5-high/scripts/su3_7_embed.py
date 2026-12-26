@@ -313,7 +313,7 @@ def main():
             sols[key, free] = (abs(q), sol)
     print(dict(stat), "cut:", cut)
     rows = []
-    for (key, free), (q, sol) in sorted(sols.items(), key=lambda kv: (kv[0][1], levels(*kv[0][0]), kv[0])):
+    for (key, free), (q, _) in sorted(sols.items(), key=lambda kv: (kv[0][1], levels(*kv[0][0]), kv[0])):
         emb, ys = key
         k = levels(emb, ys)
         rows.append({"embedding": "".join(emb), "Y": [[str(v) for v in y] for y in ys], "families": q, "free parameters": free, "levels": [str(x) for x in k], "kY/k2": str(k[2] / k[1])})

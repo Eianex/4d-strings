@@ -120,6 +120,9 @@ class Count:
                 lc[w] = y - min(x, y)
             out[k] = sum(la.values())
             light[ta], light[tc] = +la, +lc
+        for k in ("Q", "u", "d", "e", "L", "H"):  # no extra pair of this kind: all are light
+            if k not in light:
+                light[k] = Counter(red(m.x[j]) for j, z in enumerate(m.type) if z == k)
         return out, light
 
     def top(self, b, light):
@@ -161,7 +164,15 @@ class Count:
                 res.append((r["row"], out[tuple(r["r"].tolist())][np.ix_(neu, neu)] if tuple(r["r"].tolist()) in out else np.zeros((len(neu), len(neu)))))
         return res
 
-    def count(self, on, b, seed=0):
+    def vevs(self, on, charge):
+        """Lower bound for the number of vevs of ON in a product with this gauge charge added (positive powers only), or None: never, although the classes may allow it.
+        The anomalous U(1) makes the difference: vevs with D = 0 carry it with one sign."""
+        g = self.m.gauge[self.neu[list(on)]].astype(float)
+        s = np.abs(g).max()
+        o = linprog(np.ones(len(g)), A_eq=g.T / s, b_eq=-np.asarray(charge, float) / s, bounds=[(0, None)] * len(g), method="highs")
+        return round(float(o.fun), 3) if o.status == 0 else None
+
+    def count(self, on, b, seed=0, positive=False):
         """Conditions and unknowns at a generic point of the set: {F: conditions in the class of W, relations: how many the gauge invariance of W makes automatic (broken roots of
         that class, and the ones that an unbroken hidden group forces), D-flat: dimension of the set over the gauge group, W: may W itself be on, unbroken: hidden generators left}."""
         m = self.m
@@ -198,6 +209,9 @@ class Count:
                     left += 1
                     span.append((e / np.abs(e).max()).T[:, vt])
         n = int(vt.sum())
+        if positive:  # equations that no product of vevs can feed drop out
+            keep = np.array([self.vevs(on, m.gauge[self.neu[i]]) is not None for i in np.flatnonzero(vt)], bool)
+            span, n = [z[:, keep] for z in span], int(keep.sum())
         rel = int(np.linalg.matrix_rank(np.vstack(span), tol=1e-7)) if n else 0
         return {"F": n, "relations": rel, "D-flat": len(on) - rank0, "W": z == t, "unbroken": left}
 

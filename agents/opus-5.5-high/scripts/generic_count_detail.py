@@ -67,6 +67,8 @@ def main(labels, sets, key, nm, ny, pair="-", fields=None, cache=None):
         null[c.type[r[0]]], null[c.type[q[0]]] = np.linalg.svd(z.T)[2][rank(z) :].conj(), np.linalg.svd(z)[2][rank(z) :].conj()
         if rule:
             rule.save()
+    for k in "Qude":
+        null.setdefault(k, np.eye(len(st[k])))
     lost, light = ct.massless(b)
     if h is None:
         hc = list(light["H"])[0]

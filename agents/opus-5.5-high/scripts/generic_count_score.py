@@ -46,12 +46,16 @@ def score(labels, ct, on, top):
     first = next((k + 3 for k in range(len(bad)) if not any(bad[k:])), None)
     b = m.lattice(ct.neu[on])
     lost, light = ct.massless(b)
-    out = {"vevs": nm, "too many conditions by degree": dict(enumerate(bad, 3)), "solvable from": first, "flat": t.n - ins - d[-1][1], "massless by classes": {k: v for k, v in lost.items() if v}, "masses": {}}
+    out = {"vevs": nm, "too many conditions by degree": dict(enumerate(bad, 3)), "solvable from": first, "flat": t.n - ins - d[-1][1], "massless by classes": {k: v for k, v in lost.items() if v}, "never": {}, "masses": {}}
     mats = {}
     for k, (r, c) in ct.blocks.items():
         a, low = mt.tensor((r, c), top - 2)
         mats[k] = a
         want = len(r) - (len(ct.gold.get(t.c.type[r[0]], [])) if k not in ("8", "W") else 0) - lost[k]
+        # entries that positive powers of the vevs can reach
+        pat = np.array([[mt.rng.normal() if ct.vevs(on, m.gauge[i] + m.gauge[j]) is not None and reduce(b, m.x[i] + m.x[j]) == reduce(b, m.t) else 0 for j in c] for i in r])
+        out["never"][k] = max(0, want - rank(pat))
+        want -= out["never"][k]
         got = next((n for n in range(top - 1) if rank(np.where(low <= n, a, 0)) >= want), None) if want else 0
         out["masses"][k] = {"last mass, vevs": got, "missing": 0 if got is not None else want - rank(a)}
     st = {}
@@ -82,6 +86,13 @@ def main(labels, sets, out, top, most, only=""):
     res = pickle.load(open(sets, "rb"))
     extra = lambda r: sum(v for k, v in r["massless"].items() if k != "L")  # noqa: E731
     good, n = [], 0
+    for r in res:  # equations that no product of positive powers can feed do not count
+        if -8 <= r["excess"] < 0:
+            k = ct.count(r["on"], ct.m.lattice(ct.neu[r["on"]]), positive=True)
+            r["excess"], r["F"], r["relations"] = k["D-flat"] - k["F"] + k["relations"], k["F"], k["relations"]
+            n += r["excess"] >= 0
+    print("sets that gain excess >= 0 because some equations can never be fed", n, f"{time.time() - t0:.0f} s", flush=True)
+    n = 0
     for r in res:
         if r["excess"] < 0 or r["massless"]["L"] > 1 or r["U1"][0]:
             continue
@@ -103,9 +114,9 @@ def main(labels, sets, out, top, most, only=""):
             print("  ", len(rows), f"{time.time() - t0:.0f} s", flush=True)
             json.dump(rows, open(out, "w"))
     json.dump(rows, open(out, "w"))
-    key = lambda s: (s["solvable from"] or 99, sum(s["massless by classes"].get(k, 0) + v["missing"] for k, v in s["masses"].items() if k != "L"))  # noqa: E731
+    key = lambda s: (s["solvable from"] or 99, sum(s["massless by classes"].get(k, 0) + s["never"][k] + v["missing"] for k, v in s["masses"].items() if k != "L"))  # noqa: E731
     for s in sorted(rows, key=key)[:30]:
-        print(len(s["vevs"]), "vevs, F solvable from", s["solvable from"], "| flat", s["flat"], "| excess", s["excess"], "| no mass", s["massless by classes"], "| last mass (vevs)", {k: v["last mass, vevs"] if not v["missing"] else f"-{v['missing']}" for k, v in s["masses"].items()},
+        print(len(s["vevs"]), "vevs, F solvable from", s["solvable from"], "| flat", s["flat"], "| excess", s["excess"], "| no mass by classes", s["massless by classes"], "or by signs", {k: v for k, v in s["never"].items() if v}, "| last mass (vevs)", {k: v["last mass, vevs"] if not v["missing"] else f"-{v['missing']}" for k, v in s["masses"].items()},
               "| H_u (conditions, top at vevs, rank)", [(h["conditions"], h["top at vevs"], h["up rank"]) for h in s["higgs"]], "| safe", s["safe"], flush=True)
     print(f"{time.time() - t0:.0f} s")
 

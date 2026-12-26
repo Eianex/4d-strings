@@ -36,6 +36,7 @@ N = 62
 BOUND = 0.5
 I29, I42, IB, I120 = 29, 42, (5, 19, 20, 50), 56
 SUPPORT = [False]                                                        # True: fields that are off at the stored point stay off (every path stays in its support)
+DROP = set()                                                             # rows of the term table taken out (terms that an exact zero rule removes)
 COEF6 = [None]                                                           # the computed coefficient of the degree-6 mass term of the octet and of W3 (equal), if given
 
 
@@ -554,7 +555,7 @@ class Masses:
     def __init__(self, cert_path, out):
         _, _, _, _, rows, shape, par, _, keep, _, deg, exact = s.load_tensors(cert_path, out)
         want = {n for n, _ in self.NAMES} | {"MW3", "Moctet"}
-        sel = [a for a, r in enumerate(rows) if r[0] in want and deg[a] <= 7 and keep[a] and (deg[a] > 4 or abs(np.nan_to_num(exact[a])) > 1e-9)]
+        sel = [a for a, r in enumerate(rows) if r[0] in want and deg[a] <= 7 and keep[a] and a not in DROP and (deg[a] > 4 or abs(np.nan_to_num(exact[a])) > 1e-9)]
         self.nrows, self.sel = len(rows), np.array(sel)
         self.name = [rows[a][0] for a in sel]
         self.ent = [np.unravel_index(rows[a][1], shape[rows[a][0]]) for a in sel]
@@ -623,6 +624,7 @@ class Count:
         def load(cp, o):
             if "t" not in cache:
                 cache["t"] = lt(cp, o)
+                cache["t"][8][list(DROP)] = False                              # keep: the terms removed by a zero rule are out of every tensor of count
                 for pt_ in cache["t"][1]["points"].values():                 # certificates of 551d-real do not store V; count only uses it for a floor of 1e-12
                     pt_.setdefault("V at storing", 1e-60)
             return cache["t"]

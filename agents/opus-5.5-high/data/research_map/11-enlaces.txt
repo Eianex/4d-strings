@@ -143,3 +143,12 @@
 ~paridad|x681DC3|el mejor de la lista, sin direcciones libres
 ~paridad|x1DA63C|el único que se pierde
 ~m2higgs|su3genericos|el mismo precio: proteger al Higgs quita masas
+
+~invariancia|x551B2|le quita el acierto del neutrino
+~invariancia|xB565v10|cambia el tipo de neutrino
+~invariancia|sorteado|cómo hay que sortear
+~estructura|x551D40|dos conjuntos con todo a la vez
+~estructura|x0D0A9B|con el Higgs ajustado
+~estructura|xC14C91|el que menos términos necesita
+~estructura|m10|se queda a una partícula
+~t1|su3exacto|otro equilibrio exacto, con partículas de más

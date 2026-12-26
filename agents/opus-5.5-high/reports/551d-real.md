@@ -1,5 +1,7 @@
 # 551D40AD725A, carácter 39: el vacío con el W real hasta donde se conoce
 
+> **Nota de integración (26 de diciembre de 2026).** Los N sin masa a grado 7 son siete, no cinco (R8063, `goldstone-review.md`). La comprobación 13 falla igual; las demás masas sorteadas son provisionales.
+
 Tarea `551d-real`, `opus-5.5-high` (Fable 5.2), 26 de diciembre de 2026. IDs propuestos R7680 a R7689 (solo propuestas). Sin PR.
 Este archivo se sube primero solo con los criterios; los resultados se escriben encima después, sin tocar los criterios.
 

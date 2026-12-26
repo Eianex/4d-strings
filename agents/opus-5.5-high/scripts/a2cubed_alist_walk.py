@@ -29,6 +29,7 @@ import a2cubed_alist_flat as fl
 import a2cubed_b8_walk as bw
 import a2cubed_filters_all as al
 import a2cubed_solve as so
+import goldstone as gs
 import mpmath as mp
 import networkx as nx
 import numpy as np
@@ -612,7 +613,7 @@ def setup(path, k=0):
         d["vec N"] = eaten_n(d)
         with open(path, "wb") as h:
             pickle.dump(d, h)
-    d["cubic"] = one_top(d)
+    d["cubic"] = one_top(gs.signs(d))
     m = Pot(d, int(k) or d["kw"])
     p = Phys(d, m)
     bw.PAIRS = {q: None for q in d["kinds"]}

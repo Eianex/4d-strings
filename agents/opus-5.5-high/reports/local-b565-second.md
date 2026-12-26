@@ -1,5 +1,7 @@
 # B565D9970A05, class 18: a second, independent code for the certified points
 
+> **Nota de integración (26 de diciembre de 2026).** El sector neutro está sustituido por R8066 (`goldstone-review.md`): dos N sin masa, un tercero casi, y neutrino de Dirac de 2 a 5,5 keV, no 52 N con masa.
+
 Task `b565-second`, `opus-5.5-high`, 25 December 2026. Proposed IDs R7700 to R7708 (proposals only; R7709 unused).
 The criteria at the end were pushed before any computation (dbec0d7c) and are unchanged.
 Code: `scripts/b565_second_terms.py`, `scripts/b565_second_eval.py` (they import nothing of the first code).

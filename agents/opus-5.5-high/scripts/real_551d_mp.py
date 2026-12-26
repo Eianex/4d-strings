@@ -27,6 +27,7 @@ import b565_walk as bk
 import chosen_551d_descent as cd
 import climb_551d as cl
 import climb_551d_nu as cn
+import goldstone as gs
 import mpmath as mp
 import numpy as np
 import real_551d as rl
@@ -357,7 +358,7 @@ def complement(g, n):
     """Orthonormal columns x with sum conj(g_i) x_i = 0 for every row g (hermitian complement of the eaten directions), by Gram-Schmidt in mpmath."""
     basis = []
     for row in g:
-        z = [mp.conj(a) for a in row]
+        z = [mp.conj(a) if gs.old() else mp.mpc(a) for a in row]          # until 26 Dec 2026 the conjugate, against the line above (goldstone.py)
         for w in basis:
             c = sum(mp.conj(a) * b for a, b in zip(w, z, strict=True))
             z = [b - c * a for a, b in zip(w, z, strict=True)]

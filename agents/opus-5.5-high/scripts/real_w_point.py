@@ -16,6 +16,7 @@ import json
 import sys
 import time
 
+import goldstone as gs
 import numpy as np
 from e62f_set_rules import guard, memory
 
@@ -223,10 +224,10 @@ def blocks(mapp, zf, law, labels, terms, char, src, where, draws, out):
                 a[i[0], i[1]] = t
             for g in eaten(ra):  # rows: the eaten combination of the row fields is taken out
                 gr = mp.matrix([[g[i] for i in range(a.rows)]])
-                a = a - gr.T * (gr.conjugate() * a)
+                a = a - (gr.T * (gr.conjugate() * a) if gs.old() else gr.H * (gr * a))
             for g in eaten(cb):
                 gc = mp.matrix([[g[i] for i in range(a.cols)]])
-                a = a - (a * gc.H) * gc
+                a = a - ((a * gc.H) * gc if gs.old() else (a * gc.T) * gc.conjugate())
             if not a.rows or not a.cols:
                 continue
             sv = sorted(mp.svd_c(a if a.rows >= a.cols else a.T.copy(), compute_uv=False), reverse=True)

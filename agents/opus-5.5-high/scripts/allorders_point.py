@@ -17,6 +17,7 @@ import pickle
 import sys
 import time
 
+import goldstone as gs
 import numpy as np
 from e62f_set_rules import Content, guard, memory
 
@@ -86,7 +87,7 @@ def recount(p, full, x, kmass, kyuk):
 
     def left(cl, a):  # rows of class cl without the eaten combinations
         g = eaten(cl)
-        return a - g.T @ (g.conj() @ a) if len(g) else a
+        return gs.clear(a, g) if len(g) else a
 
     sv = lambda a: [float(f"{s:.3g}") for s in np.linalg.svd(a, compute_uv=False)] if a.size else []  # noqa: E731
     n, out = c.mod, {"vevs in a mass entry, in a Yukawa entry": [kmass, kyuk], "blocks": {}}

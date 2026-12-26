@@ -3,7 +3,7 @@
 
 A monomial in components has coefficient a . v (a = free numbers of its hidden invariants).  Where the rule gives zero for the components (all fields of equal charges), a . v = 0 is imposed:
 with one invariant the whole tensor is gone.  Monomials with four or more twist fields and those the rule does not see stay free.
-Run: python FILE LABELS.pkl FIELDS.pkl POINTS.json KEY TOP CACHE.json      zeros used to degree 8; FIELDS from real_w.py fields KEY
+Run: python FILE LABELS.pkl FIELDS.pkl POINTS.json KEY TOP CACHE.json      [8]: zeros used to this degree; FIELDS from real_w.py fields KEY
 """
 
 import itertools
@@ -101,7 +101,7 @@ def restrict(t, mons, sizes, rule, most=8):
     return out, {i: b.shape[1] for i, b in base.items() if b.shape[1]}, st, sum(1 for b in base.values() if not b.shape[1]), len(base)
 
 
-def main(labels, fields, points, key, top, cache):
+def main(labels, fields, points, key, top, cache, most=8):
     t0, top = time.time(), int(top)
     pt = json.load(open(points))[key]
     y = None
@@ -111,7 +111,7 @@ def main(labels, fields, points, key, top, cache):
     t = Terms(labels, 0, pt)
     mons, sizes = system(t, top)
     rule = Rule(fields, cache)
-    m2, s2, st, gone, al = restrict(t, mons, sizes, rule)
+    m2, s2, st, gone, al = restrict(t, mons, sizes, rule, int(most))
     ins = gauge(t, np.random.default_rng(5), y)[1]
     print(key, "vevs", t.n, "| components by degree and rule", {f"{k}{z}": n for (k, z), n in sorted(st.items())}, "| tensors that vanish", gone, "of", al, "| stopped by the clock", rule.cut, f"{time.time() - t0:.0f} s", flush=True)
     for k in range(3, top + 1):

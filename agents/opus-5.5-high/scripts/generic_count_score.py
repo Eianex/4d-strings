@@ -16,6 +16,7 @@ from collections import Counter
 import numpy as np
 from generic_count_lib import Model, reduce
 from generic_count_matter import Matter, rank
+from generic_count_point import dflat
 from generic_count_protect import safe
 from generic_count_rank import gauge, system, test
 from generic_count_sets import Count
@@ -80,7 +81,7 @@ def main(labels, sets, out, top, most, only=""):
     ct = Count(Model(labels))
     res = pickle.load(open(sets, "rb"))
     extra = lambda r: sum(v for k, v in r["massless"].items() if k != "L")  # noqa: E731
-    good = []
+    good, n = [], 0
     for r in res:
         if r["excess"] < 0 or r["massless"]["L"] > 1 or r["U1"][0]:
             continue
@@ -89,9 +90,11 @@ def main(labels, sets, out, top, most, only=""):
             r["safe"] = safe(ct.m, b, ct.massless(b)[1])
         if only and (r["safe"] is None or min(r["safe"][:2])):
             continue
-        good.append(r)
+        n += 1
+        if dflat(ct, r["on"]):  # the scan used only the Cartan charges
+            good.append(r)
     good.sort(key=lambda r: (extra(r), -r["excess"], len(r["on"])))
-    print(len(res), "sets,", len(good), "used", f"{time.time() - t0:.0f} s", flush=True)
+    print(len(res), "sets,", n, "with excess >= 0 and at most one light pair by classes; with D = 0 for every hidden generator", len(good), f"{time.time() - t0:.0f} s", flush=True)
     rows = []
     for r in good[: int(most)]:
         s = score(labels, ct, r["on"], int(top)) | {"excess": r["excess"], "safe": r["safe"], "unbroken hidden generators": r["unbroken"], "order of the protector": r.get("protector")}

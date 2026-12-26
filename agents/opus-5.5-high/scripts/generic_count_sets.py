@@ -284,7 +284,7 @@ def level1(ct, worst, log=True, neu=None, p=3, plain=False):  # noqa: C901
                 hig += na - rank
             else:
                 lost += na - rank
-        good = np.flatnonzero((lost + np.maximum(hig - 1, 0) <= worst))
+        good = np.flatnonzero(lost + np.maximum(hig - 1, 0) <= worst)
         for i in good:
             yield pos[np.flatnonzero(z[i] == 0)], {k: int(v[i]) for k, v in per.items()}, (h, int(use[i]))
         if log and h % 200 == 0:

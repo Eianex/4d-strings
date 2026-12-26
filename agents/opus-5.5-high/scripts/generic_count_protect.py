@@ -47,7 +47,7 @@ def main(path, out, worst=1, orders="23"):  # noqa: C901
     m, prot, seen = ct.m, [], set()
     for p in map(int, orders):
         n = Counter()
-        for on, per, _ in level1(ct, worst, False, None, p, True):
+        for on, _, _ in level1(ct, worst, False, None, p, True):
             n["mass"] += 1
             key = ct.canon(on)
             if key in seen or len(on) == len(ct.neu):

@@ -305,7 +305,7 @@ def m1(path, cert, name, out, draws=6, laws="AB", vevs=None):
     V, rf, rd = sy.measure(y)[:3]
     print(rec["name"], "V", mp.nstr(V, 3), "relative F", mp.nstr(rf, 3), "D", mp.nstr(rd, 3), flush=True)
     assert V < mp.mpf("1e-50") or V < mp.mpf("1e-30") and rf < 1e-30             # the xi of the file is rounded at 1e-17
-    k = rec["degree"]
+    k = int(os.environ.get("CUT", rec["degree"]))                        # below the degree of the point only if its F vanishes term by term: the N N terms of the table stop at seven vevs
     d, m, p = rl.build(path, rec["variant"], rec["wdraw"], k, show=False)
     m.c = rl.tz.sharp(m)
     b = d["vec N"]
@@ -496,6 +496,17 @@ def pairs(path, cert, name, out, draws=4):
     for f, z in zip(c["fields"], c["points"][name]["v"], strict=True):
         y[keys.index(str(f["name"]))] = rm.read(z)
     m.c = tz.sharp(m)
+    f = [mp.mpc(0)] * d["n"]
+    for r, z in zip(np.asarray(m.x), m.c, strict=True):
+        if r.sum() <= k and z != 0:
+            on = np.flatnonzero(r)
+            for i in on:
+                w = rm.mpc(z) * int(r[i])
+                for j in on:
+                    w *= y[j] ** int(r[j] - (j == i))
+                f[i] += w
+    print("|F| of the point with the W of this table", mp.nstr(norm(f), 3), flush=True)
+    assert norm(f) < mp.mpf("1e-28")                                     # the right table: for B565D9970A05 the one with the zeros taken out and the computed terms (ZC.pkl)
     z3 = d["net N"] == 3
     with open(path, "rb") as h:
         bare = pickle.load(h)
@@ -536,7 +547,7 @@ def pairs(path, cert, name, out, draws=4):
                 n = min(a.shape)
                 hu = rm.conj(rm.svd(a)[0][:, n - 1])
                 ml = ten["ML"][np.ix_(r_ == -ph["L"] % 3, c_ == ph["L"])]
-                ll = rm.null(ml, ml.shape[1] - ml.shape[0])
+                ll = rm.null(ml, ml.shape[1] - ml.shape[0]) if len(ml) else np.array([[mp.mpc(i == j) for j in range(ml.shape[1])] for i in range(ml.shape[1])], object)
                 yd = np.einsum("abc,ai,b->ic", ten["yn"], ll, hu) @ ln
                 r["Dirac eV"] = [float(z) * aw.VH * 1e9 for z in rm.sv(yd)]
                 r["light L, light N"] = [int(ll.shape[1]), int(ln.shape[1])]

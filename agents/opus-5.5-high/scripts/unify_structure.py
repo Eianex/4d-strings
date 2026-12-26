@@ -191,7 +191,8 @@ def require(terms_path, thr, dest, proxy="11.0"):
     pairs = {t: n for t, n in tr["pairs by type"].items() if n}
     ties = tr["forced ratios: pairs of types with one pair each and the same monomial list"]
     bvec = {t: ck.TYPES[t][1] * np.array([ck.TYPES[t][0][2], ck.TYPES[t][0][1], ck.TYPES[t][0][0]]) for t in pairs}
-    cells = [(a, min(a + 20, len(ck.XS) - 1)) for a in range(0, len(ck.XS) - 1, 20)]
+    i10 = int(np.argmin(np.abs(ck.XS - 10.0)))                          # x from 10 to 14 only: string coupling at most 1.12
+    cells = [(a, min(a + 20, len(ck.XS) - 1)) for a in range(i10, len(ck.XS) - 1, 20)]
     jms = list(range(0, len(ck.FMS), 2))
     if len(ck.FMS) - 1 not in jms:
         jms.append(len(ck.FMS) - 1)
@@ -203,7 +204,7 @@ def require(terms_path, thr, dest, proxy="11.0"):
         """Least miss in the cell of x and at this m_S: variables lambda, s_T of the free types, t."""
         e = float(ck.end_of((ck.XS[i0] + ck.XS[i1]) / 2))
         lnms = log(ck.FMS[jm])
-        g0, g1 = g[i0, jm] - fixed(e, lnms), g[i1, jm] - fixed(e, lnms)
+        g0, g1 = g[i0, jm] + fixed(e, lnms), g[i1, jm] + fixed(e, lnms)                 # fixed: the change of F by the pairs held at given masses
         nv = 2 + len(free)
         cost = np.zeros(nv)
         cost[-1] = 1
@@ -236,7 +237,7 @@ def require(terms_path, thr, dest, proxy="11.0"):
         return out
 
     jp = [j for j in jms if np.log10(ck.FMS[j]) >= float(proxy) - 1e-9]
-    res = {"content": key, "pairs by type": pairs, "Delta_a / 4 pi (Y, weak, colour)": sh.tolist(), "forced ratios": ties, "m_S of the proton used as reference, log10 GeV": float(proxy),
+    res = {"content": key, "range of x": [10.0, 14.0], "pairs by type": pairs, "Delta_a / 4 pi (Y, weak, colour)": sh.tolist(), "forced ratios": ties, "m_S of the proton used as reference, log10 GeV": float(proxy),
            "one loop, per pair and per unit of ln(M_s / m) / 2 pi: D1 = F3 - F2, D2 = 0.3 FY - 0.5 F2": {t: [float(-(b[2] - b[1])), float(-(0.3 * b[0] - 0.5 * b[1]))] for t, b in bvec.items()}}
     ix = int(np.argmin(np.abs(ck.XS - 12.0)))
     res["D1, D2 of the MSSM alone with the thresholds, at x = 12, by log10 m_S"] = {f"{np.log10(ck.FMS[j]):.1f}": [float(g[ix, j, 2] - g[ix, j, 1]), float(0.3 * g[ix, j, 0] - 0.5 * g[ix, j, 1])] for j in jms}

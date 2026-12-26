@@ -444,6 +444,184 @@ code for the new part. One process, stop above 190 MB of private bytes.
 
 Proposed IDs R7790 to R7799. Same branch. This section holds the criteria; they are pushed before computing.
 
+Code: `scripts/unify_structure.py`. Results: `data/unify_structure_KEY.json` (mass terms), `..._require.json` (what the
+couplings ask), `data/unify_structure_thresholds.json`, `data/unify_structure_551D40AD725A_char39.json`.
+Everything here is selection rules and the measured couplings: no vacuum, no drawn coefficient.
+
+## Result of the addendum in plain words
+
+**The structural test, made general, sets nothing aside: in the four contents that could be read, unification is
+structurally possible. What the structure does fix is which masses can serve as levers.**
+
+1. **The octet = W3 tie is a property of two contents, not of a vacuum.** With every Standard Model singlet allowed
+   as a vev, the octet and W3 have identical lists of mass monomials in 551D40AD725A (128 terms to degree 7) and in
+   B565D9970A05 (189; the first term only at degree 6). In 0D0A9B9832EE the lists differ (55 against 49).
+   C14C91A0588D has neither state.
+2. **No pair lacks a mass term** to degree 7 in any of the four (the structural rank of every mass matrix is full).
+   So no line of the third kind ("needs a mass with no term") appears.
+3. **The tie does not block unification once the other pairs are counted.** In 551D40AD725A and B565D9970A05, with
+   octet = W3 exactly and m_S at least 1e11 GeV, the three couplings can be met (miss 0) if the d, e and L pairs sit
+   at suitable masses; their lists are not tied to the octet. With the other pairs out of the running (at M_s) and
+   m_S from the proton, no ratio of octet to W3 up to 8 decades is enough (miss 4.0 and 3.6).
+4. So the finding of the first part is sharpened: at the stored vacuum of 551D40AD725A the fit used the wrong two
+   levers. The structure allows the fit only through the d, L, e or Q pairs, with the octet and W3 near each other.
+   The three-mass fit of the first code (Q pair lowered, W3 / octet = 3) was of that kind.
+
+## A1. Mass terms by selection rules (R7790, R7791)
+
+Vevs: every component of every Standard Model singlet (190 states in 551D40AD725A). Rules G, S, H, P, N. Total
+degree 7 (5 vevs); 2 to 20 seconds per content.
+
+| | 551D40AD725A | B565D9970A05 | C14C91A0588D | 0D0A9B9832EE |
+|---|---|---|---|---|
+| extra pairs | Q 1, d 8, e 2, L 5, W3 1, octet 1 | Q 1, d 6, e 3, L 4, W3 1, octet 1 | Q 1, d 5, e 8, L 4 | Q 1, u 1, d 4, e 8, L 2, W3 1, octet 1 |
+| b (colour, weak, Y) from the pairs; equal to the b of the thresholds function | 10, 11, 77/3 | 8, 10, 58/3 | 4, 8, 68/3 | 7, 8, 68/3 |
+| Delta/k (colour, weak, Y), orbifold point | -6.657, -6.277, -6.820 | -4.933, -5.096, -5.504 | -4.551, -4.415, -4.501 | **-2.600, -2.566, -3.208** (new) |
+| mass terms to degree 7: Q, u, d, e, L, W3, octet | 591, -, 9829, 547, 7364, 128, 128 | 624, -, 6047, 1260, 2983, 189, 189 | 248, -, 3764, 5093, 3366, -, - | 241, 455, 2378, 3958, 1754, 55, 49 |
+| degree at which every pair of the type can have a mass: Q, u, d, e, L, W3, octet | 3, -, 3, 3, 4, 4, 4 | 3, -, 5, 3, 5, 6, 6 | 3, -, 4, 4, 5, -, - | 3, 4, 4, 5, 4, 4, 4 |
+| pairs with no mass term to degree 7 | 0 | 0 | 0 | 0 |
+| forced to order one | **W3 / octet** | **W3 / octet** | none | none |
+| entries of different types with the same list (not used as constraints) | 23: d with L (386, 386, 214, 201, 155 terms), Q with d and L (199), Q with L (117) | 19: d with L (469, 469, 265), Q with d and L (495) | 24: d with L (422, 164, 108), Q with d (80, 69, 50) | 16: d with L (524, 143, 108, 98), Q with d (73) |
+| other representations | none | none | none | none |
+
+"L" counts the pairs of weak doublets beyond the Higgs pair of the MSSM. The d-with-L coincidences are what one
+expects of states that would fill one multiplet of a larger group; they tie single entries of matrices up to
+8 x 11, not masses, so they are listed and not imposed. For 551D40AD725A the same analysis on the character-39
+table of the first part (62 even fields, complete hidden rules, degree 10) gives the same tie (106 terms) and no
+pair without mass term; there the d pairs reach full rank at degree 6 and the L pairs at degree 6.
+
+## A2. What the couplings ask, as inequalities (R7792)
+
+With t_p = ln(M_s / m_p) / 2 pi for each pair p (both members above m_S; below m_S the scalars stop at m_S and the
+pair counts 2/3), and x between 10 and 14:
+
+D_1 = D_1^0(m_S) + sum_L t + sum_Q t - sum_d t - sum_u t + 2 t_W3 - 3 t_octet,
+D_2 = D_2^0(m_S) + 0.2 sum_L t + 1.4 sum_Q t - 0.2 sum_d t - 0.8 sum_u t - 0.6 sum_e t + t_W3,
+
+and both must vanish within the band that the cut 0.5 leaves (|D_1| at most 1, |D_2| at most 0.4 is necessary).
+D_1^0, D_2^0 of the MSSM alone with the thresholds of each content, at x = 12:
+
+| m_S, GeV | 551D40AD725A | B565D9970A05 | C14C91A0588D | 0D0A9B9832EE |
+|---|---|---|---|---|
+| 1e3.4 | 2.54, -1.65 | 2.46, -1.66 | 2.50, -1.69 | 2.49, -1.64 |
+| 1e6.6 | 2.41, -2.69 | 2.32, -2.70 | 2.37, -2.72 | 2.36, -2.68 |
+| 1e9.8 | 2.26, -3.70 | 2.17, -3.71 | 2.22, -3.74 | 2.20, -3.69 |
+| 1e11.8 | 2.16, -4.33 | 2.07, -4.34 | 2.12, -4.36 | 2.10, -4.32 |
+
+Reading: D_1 has to be lowered by about 2.2 and D_2 raised by 1.7 to 4.3. Only Q, L and W3 raise D_2; only d, u
+and the octet lower D_1. With the octet and W3 tied, t_octet = t_W3 = t gives (-t, +t): the tied pair alone moves
+along one line, and reaching (-2.2, +4.3) needs a second lever with D_2 > 0 and little D_1: the Q pair (1, 1.4)
+together with d pairs, or L pairs with d pairs. As ratios: sum_d t - sum_L t - sum_Q t + t must be 2.2 +- 1 and
+0.2 (sum_L t - sum_d t) + 1.4 sum_Q t - 0.6 sum_e t + t must be 4.3 +- 0.4 at m_S = 1e11.8 GeV.
+
+## A3. Least miss by linear programme (R7793 to R7796)
+
+Two-loop grid of the base, thresholds of the content, every pair between its floor and M_s, x from 10 to 14.
+"Reference" = m_S at least 1e11 GeV.
+
+| | 551D40AD725A | B565D9970A05 | C14C91A0588D | 0D0A9B9832EE |
+|---|---|---|---|---|
+| no extra pair in the running: m_S free / reference | 3.63 / 12.9 | 3.60 / 12.6 | 3.66 / 12.5 | 3.60 / 12.2 |
+| every pair free: m_S free / reference | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 |
+| octet = W3 exactly, other pairs free: m_S free / reference | 0 / 0 | 0 / 0 | - | - |
+| octet and W3 only, others at M_s, m_S free: ratio 1 / within a decade | 0.07 / 0.03 | 0.11 / 0.02 | - | - |
+| octet and W3 only, others at M_s, reference: any ratio up to 8 decades | 3.99 | 3.64 | - | - |
+| types that cannot be spared (miss with that type at M_s: m_S free / reference) | none | none | Q (2.75 / 5.8), d (2.0 / 4.0) | none |
+
+Example for 551D40AD725A with octet = W3, m_S = 2.5e11 GeV, x = 11.0: the L pairs with a geometric mean of
+2e13 GeV, the d pairs 5e15 GeV, the e pairs 5e16 GeV, the Q pair at M_s. For comparison the stored vacuum generates
+L pairs from 1e12 to 3e17 and d pairs from 2e11 to 3e17 GeV: the same decades, other values.
+
+## A4. One paragraph per content, and what would falsify it (R7797)
+
+**551D40AD725A: structurally possible** (kind 1), with the octet and W3 forced to a ratio of order one. The fit of
+the ranking, which opens that ratio to 3.5 to 6.75 decades, needs *hierarchical coefficients of at least 3.5
+decades* between two terms with the same monomial (kind 2, it only ranks) or the tuned support of section 4. The
+structural route is the other one: octet near W3 and the d, L, e, Q pairs as levers. *Falsified* if an exact rule
+makes the octet and W3 coefficients differ by decades (then the tie is not of order one), or if the level-sum rule
+removes the mass terms of the d or L pairs that the fit needs light or heavy (not applied here), or if no zero of
+the string W puts those pairs where A3 asks.
+
+**B565D9970A05 (other session's): structurally possible**, same tie. Its octet and W3 get their first mass term
+only at degree 6 (four vevs), so both are light together unless the vevs are large: with m_S free a common mass
+near 1e11 to 1e12.5 GeV is what the couplings ask (miss 0.11 to 0.02) even with nothing else. With m_S of 1e11 GeV
+or more the d and L pairs must do the work. *Falsified* as for 551D40AD725A, or by a term of degree 3 to 5 for the
+octet that these rules miss.
+
+**C14C91A0588D (other session's): structurally possible**, no forced ratio, no octet and no W3. The Q pair and the
+d pairs cannot be spared: with either at the string scale the miss is 2.0 to 5.8. The Q pair has to be far below
+its natural mass (a cubic term exists for it). *Falsified* if the vacua of this content keep the Q pair at the
+string scale by a vev that cannot be small (the other session reports at least 4 massless pairs in all its
+zeros: that is the opposite problem and is not judged here).
+
+**0D0A9B9832EE (ours): structurally possible**, no forced ratio: its octet and W3 have different lists (55 and 49
+terms, 6 monomials apart), so their ratio is free by structure. This is the content of the four in which a fit
+with octet and W3 as the two levers is not against the structure. *Falsified* if the six monomials of difference
+are zero by an exact rule or are off in every vacuum.
+
+**0EF54B38C4FD, E62FC0CF2572: not done.** They are defined in `wide2.json` (weak SU(3)) and have no field list in
+the format the code reads; `class_thresholds.py` is not tested on that file either.
+
+No line of the third kind exists in these four: every pair has a mass term by degree 6 at the latest. No
+statement "at every degree" is made anywhere.
+
+## A5. The wrapper (R7798)
+
+`python s551d_unify.py all CERT DIR THR PREFIX 1` was run once on the stored certificate of 551d-chosen: exit 0,
+the five result files written (one draw per law; not committed). It is ready for the point of 551d-real, with the
+caveat of section 7 on the field positions.
+
+## Status of each statement (addendum)
+
+| ID | statement | status |
+|---|---|---|
+| R7790 | Octet and W3 have identical mass-monomial lists with every singlet allowed as a vev in 551D40AD725A (128 terms to degree 7) and B565D9970A05 (189); different lists in 0D0A9B9832EE (55, 49); C14C91A0588D has neither | numerical count, rules G, S, H, P, N; hidden projection not imposed |
+| R7791 | In the four contents every extra pair has a mass term by total degree 6 (structural rank full) | numerical count, to degree 7 |
+| R7792 | The two conditions on the pair masses as linear forms, with the coefficients per type | symbolic, one loop |
+| R7793 | Thresholds of 0D0A9B9832EE at the orbifold point: Delta/k = -2.60025148, -2.56625087, -3.20762406 (b = 7, 8, 68/3) | numerical, closed formula of `class_thresholds.py`; integral not run |
+| R7794 | With every pair free between its floor and M_s the couplings are met (miss 0) in the four contents, also with m_S at least 1e11 GeV and octet = W3 | numerical, linear programme on the two-loop grid |
+| R7795 | With only the octet and W3 as levers and m_S at least 1e11 GeV no ratio up to 8 decades suffices in 551D40AD725A (3.99) and B565D9970A05 (3.64) | numerical |
+| R7796 | C14C91A0588D cannot spare its Q pair or its d pairs as levers | numerical |
+| R7797 | Verdict by structure: unification is possible in the four; the ranking fit of 551D40AD725A needs coefficients 3.5 decades apart on one monomial or another support | follows from R7766 to R7769 and R7790 to R7795 |
+| R7798 | The wrapper `all` runs on a stored certificate | run once |
+
+R7799 unused.
+
+## What is not shown (addendum)
+
+- 0EF54B38C4FD and E62FC0CF2572.
+- The level-sum zero rule of 551d-structure is not applied: it needs the first code's tables. A monomial counted
+  here can have coefficient zero.
+- Hidden-group invariance on full multiplets is not imposed in the content-level tables (it is in the
+  character-39 table). A list can contain monomials outside every invariant; for the tie this is symmetric.
+- "Structurally possible" is a statement about a linear programme with every pair free. It does not say that any
+  vacuum puts the pairs there. The m_S of the proton is a proxy (1e11 GeV) outside 551D40AD725A.
+- Two things changed after the first look at the numbers, before anything was published: a sign in the
+  contribution of the tied pair was wrong and was corrected, and x was restricted to 10 to 14 because the
+  programme otherwise used x = 6.6. With x from 5.6 the verdicts are the same.
+- The d-with-L and Q-with-d coincidences of single entries are not turned into constraints.
+- Degree 7 only; one code.
+
+## How to check the addendum from outside
+
+```
+export OPENBLAS_NUM_THREADS=1 PYTHONPATH=src; cd agents/opus-5.5-high/scripts; D=../data
+python unify_structure.py terms 551D40AD725A $D/unify_structure_551D40AD725A.json 7          # 20 s; any KEY with $D/a2cubed_KEY_fields.json
+python class_thresholds.py formula $D/a2cubed_wide.json 0D0A9B9832EE $D/unify_structure_thresholds.json
+python unify_structure.py require $D/unify_structure_551D40AD725A.json $D/unify_structure_thresholds.json $D/unify_structure_551D40AD725A_require.json   # 10 min with a tie, seconds without
+```
+
+Without code: the table of A2 and the one-loop b of each type give D_1 and D_2 by hand; the tie is visible in any
+term table as two equal lists. Checks run: these commands for the four contents, `ruff check` on the script
+(passes). No pytest, no Lean.
+
+## Exact next step (addendum)
+
+1. In the vacuum searches of 551D40AD725A and B565D9970A05, replace the two chosen masses by the structural
+   route: octet and W3 as generated, and the cost on D_1 and D_2 of A2 with every pair as generated.
+2. Apply the level-sum rule to the mass lists, and decide R7775 (equal coefficients) by computing one pair.
+3. Export field lists for the `wide2.json` contents so that the same two commands run on them.
+
 ## Criteria of the addendum, fixed before computing
 
 **Idea tested.** What unification asks of the extra pairs is a set of conditions on the logarithms of their masses;

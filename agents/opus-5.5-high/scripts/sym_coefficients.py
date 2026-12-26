@@ -2,6 +2,8 @@
 """Masses and Yukawas with coefficients that respect the whole hidden group (task sym-coefficients); the invariants come from sym_invariants.py.
 
 ranks  POINT OUT.json [SEEDS]   every mass matrix and Yukawa at the point in 50 digits, the published draw as it was (component by component) and made symmetric (nearest combination of invariants)
+aligned OUT.json CERT ...      B565D9970A05: the exact alignment of the doublets of one hidden SU(2) at the stored vacua, and the masses that no selection rule allows after one rotation
+lowest OUT.json                the same model: the order at which those masses can appear
 w      POINT                   is the stored W a restriction of invariants of the whole group? Family by family: misfit of its coefficients; F at the point with the nearest admissible W
 """
 
@@ -188,7 +190,7 @@ def masses(s, c, cache):
             f1, e1 = gr.frame([[x[b] for b in i] for x in g[1]], len(i)) if len(i) else (np.zeros((0, 0), object), 0)
             if e1 or e2:
                 big = [e for e in g[0] if gr.norm([e[b] for b in j]) > mp.mpf("1e-30")]
-                out[f"{q} eaten in block {p} (columns, rows), |M g| / |M| |g|"] = [e2, e1, max((float(gr.norm(a @ np.array([e[b] for b in j], object)) / gr.norm(a) / gr.norm(e)) for e in big), default=0.0)]
+                out[f"{q} eaten in block {p} (columns, rows), |M g| / |M| |g|"] = [e2, e1, max((float(gr.norm(a @ np.array([e[b] for b in j], object)) / (gr.norm(a) or 1) / gr.norm(e)) for e in big), default=0.0)]
             name = f"{q} block {p}"
             if q == "L" and p == ph["Hu"] % n3:
                 name = "L block of Hu, Hd (the least is mu)"
@@ -256,5 +258,98 @@ def ranks(point, out, seeds=3, laws=""):
             json.dump(res, open(out, "w"), indent=0, default=float)
 
 
+def series(g, a, v, t, up):
+    """exp(t E_a) v (up) or exp(t F_a) v on vectors {state: number}, with the entries of the frame; nilpotent, exact."""
+    ent = {i: mp.mpf(int(np.sign(x))) * mp.sqrt(g.sq[a][i]) for i, x in g.coef[a].items()}
+    src = {j: i for i, j in g.up[a].items()} if up else g.up[a]
+    out, term, k = dict(v), v, 0
+    while any(term.values()):
+        k += 1
+        term = {i: (term[src[i]] * ent[src[i] if up else i] * t / k if i in src else mp.mpc(0)) for i in v}
+        out = {i: out[i] + term[i] for i in v}
+    return out
+
+
+def aligned(out="", *files):
+    """B565D9970A05: every stored vacuum against the alignment of the doublets of the third simple root (an SU(2) that is a hidden root with hypercharge zero): five even doublets
+    parallel, the sixth not. One rotation of the complexified group turns off nine vevs (exactly, 1e-30); then the terms of the table that are left by selection rules ALONE."""
+    mp.mp.dps = 50
+    s = Model("M3")
+    d, g, ids = s.d, s.sym.g, [int(i) for i in s.d["ids"]]
+    keys = [str(tuple(q)) for q in d["keys"]]
+    res = []
+    for file in files:
+        cert = json.load(gzip.open(DATA + file, "rt"))
+        names = [str(f["name"]) for f in cert["fields"]]
+        if sorted(names) != sorted(keys):
+            print(file, "other fields:", len(names))
+            continue
+        for tag, pt in cert["points"].items():
+            v = {i: mp.mpc(0) for i in range(len(g.orb))}
+            for f, z in zip(names, pt["v"], strict=True):
+                v[ids[keys.index(f)]] = rm.read(z)
+            pair = [(i, j) for i, j in g.up[2].items() if v[i] != 0 and v[j] != 0 and len(g.members[g.orb[i]]) == 2]          # v_i lower, v_j upper component
+            ratio = [v[i] / v[j] * int(np.sign(g.coef[2][i])) for i, j in pair]
+            best = max(range(len(pair)), key=lambda a: sum(abs(ratio[a] - q) < mp.mpf("1e-25") * abs(q) for q in ratio))
+            same = [pair[a] for a, q in enumerate(ratio) if abs(ratio[best] - q) < mp.mpf("1e-25") * abs(q)]
+            other = [q for q in pair if q not in same]
+            ent = lambda i: int(np.sign(g.coef[2][i])) * mp.sqrt(g.sq[2][i])  # noqa: E731
+            i, j = same[0]
+            v = series(g, 2, v, -v[i] / (ent(i) * v[j]), False)
+            if other:
+                i, j = other[0]
+                v = series(g, 2, v, -v[j] / (ent(i) * v[i]), True)
+            on = [a for a in range(d["n"]) if abs(v[ids[a]]) > mp.mpf("1e-28")]
+            flag = np.zeros(d["n"] + 1, bool)
+            flag[[*on, d["n"]]] = True
+            live_ = flag[d["pos"]].all(1)
+            row = {"file": file, "point": tag, "doublets on": len(pair), "parallel": len(same), "vevs before, after the rotation": [sum(rm.read(z) != 0 for z in pt["v"]), len(on)], "generic rank by selection rules": {}}
+            for t in ("MQ", "Md", "Me", "ML", "MW3", "Moctet"):
+                a = np.zeros(d["shape"][t])
+                r = np.flatnonzero(live_ & (d["ten"] == d["names"].index(t)))
+                a.ravel()[d["ent"][r]] = np.random.default_rng(1).normal(size=len(r))
+                row["generic rank by selection rules"][t] = [int(np.linalg.matrix_rank(a)), *d["shape"][t]]
+            res.append(row)
+            print(json.dumps(row), flush=True)
+    if out:
+        json.dump(res, open(out, "w"), indent=0)
+
+
+def lowest(out="", seconds=60):
+    """B565D9970A05, rotated frame of `aligned`: least total degree of a term for the entries without mass, by an integer programme with the rules of charge, twist, H-momentum and
+    right momentum (necessary conditions: a lower bound), and the full rule on the solution found ("" = allowed)."""
+    import a2cubed_51_check_rules as ru
+    from scipy.optimize import Bounds, LinearConstraint, milp
+
+    s = Model("M3")
+    c, ids = s.c, [int(i) for i in s.d["ids"]]
+    on = [ids[a] for a in range(s.d["n"]) if s.y[a] != 0 and ids[a] not in (90, 96, 98, 141, 208, 233, 235, 237, 240)]
+    steps = [(p, e) for p in range(3) for e in sorted({e for e, _ in c.steps[p]})]
+    n, k = len(on), len(steps)
+    res = []
+
+    def one(legs):
+        a = [([*c.q[on][:, x], *[0] * k, 0, 0], -c.q[legs][:, x].sum()) for x in range(22)]
+        a += [([*c.n[on][:, 0], *[0] * k, -6, 0], -c.n[legs][:, 0].sum()), ([*c.n[on][:, 1], *[0] * k, 0, -3], -c.n[legs][:, 1].sum())]
+        a += [([*c.r[on][:, p], *[-6 * (q == p) for q, _ in steps], 0, 0], 6 - c.r[legs][:, p].sum()) for p in range(3)]
+        a += [([*c.pr[on][:, x], *[e[x] for _, e in steps], 0, 0], -c.pr[legs][:, x].sum()) for x in range(len(steps[0][1]))]
+        b = np.array([z for _, z in a], float)
+        r = milp(np.r_[np.ones(n), np.zeros(k + 2)], constraints=LinearConstraint(np.array([z for z, _ in a], float), b, b), integrality=np.ones(n + k + 2),
+                 bounds=Bounds(np.r_[np.zeros(n + k), -200, -200], np.r_[np.full(n + k, 40.0), 200, 200]), options={"time_limit": float(seconds)})
+        if r.x is None:
+            return {"status": r.message}
+        m = [int(i) for i in (*legs, *np.repeat(on, np.rint(r.x[:n]).astype(int)))]
+        return {"least total degree": len(m), "proved bound": round(r.mip_dual_bound) + 2, "full rule": c.allowed(m, True), "term": m}
+
+    for op, rows, cols in (("octet octet", (0,), (0,)), ("W3 W3", (0,), (0,)), ("db d", (0, 1, 4), (1, 2, 3)), ("H L", (0, 2), (1, 2))):
+        a, b = ru.legs(c, op)
+        for i in rows:
+            for j in cols:
+                res.append({"entry": [op, i, j], **one([a[i][1], b[j][1]])})
+                print(json.dumps(res[-1]), flush=True)
+    if out:
+        json.dump(res, open(out, "w"), indent=0)
+
+
 if __name__ == "__main__":
-    {f.__name__: f for f in (w, ranks)}[sys.argv[1]](*sys.argv[2:])
+    {f.__name__: f for f in (w, ranks, aligned, lowest)}[sys.argv[1]](*sys.argv[2:])

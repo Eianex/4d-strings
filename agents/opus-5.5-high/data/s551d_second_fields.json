@@ -1,0 +1,179 @@
+{
+ "states": 272,
+ "multiplets (Standard Model)": 179,
+ "flip": false,
+ "by type": {
+  "1": 128,
+  "H": 6,
+  "L": 9,
+  "Q": 4,
+  "Qb": 1,
+  "W3": 1,
+  "d": 11,
+  "db": 8,
+  "e": 5,
+  "eb": 2,
+  "octet": 1,
+  "u": 3
+ },
+ "even neutral fields in the certificate": 62,
+ "rank of the charge lattice": 18,
+ "character exists": true,
+ "free bits left by the neutral fields and the Standard Model roots": 1,
+ "components with the parity of their multiplet": true,
+ "parity of the roots (even, odd)": [
+  10,
+  6
+ ],
+ "the other character is this one times (-1)^(6Y)": true,
+ "type and parity, mine": {
+  "H0": 2,
+  "H1": 4,
+  "L0": 5,
+  "L1": 4,
+  "Q0": 3,
+  "Q1": 1,
+  "Qb1": 1,
+  "W31": 1,
+  "d0": 6,
+  "d1": 5,
+  "db0": 6,
+  "db1": 2,
+  "e1": 5,
+  "eb1": 2,
+  "octet1": 1,
+  "u1": 3
+ },
+ "neutral multiplets even, odd": [
+  62,
+  66
+ ],
+ "net families": {
+  "Q": 3,
+  "u": 3,
+  "d": 3,
+  "e": 3,
+  "L": 3
+ },
+ "colourless states with a non-integer electric charge": 0,
+ "colourless states": 170,
+ "hidden": {
+  "positive roots orthogonal to the Standard Model roots": 4,
+  "of them with hypercharge": 0,
+  "factors (positive roots each)": [
+   3,
+   1
+  ],
+  "stored generators": 16,
+  "of them hidden roots (both signs)": 8,
+  "root lengths over the colour root length": [
+   2,
+   2,
+   2,
+   2
+  ],
+  "multiplets": {
+   "1 | hidden components 1 | charged under factors (0, 0) | in the 62": 25,
+   "1 | hidden components 1 | charged under factors (0, 0) | not in the 62": 31,
+   "1 | hidden components 2 | charged under factors (0, 1) | in the 62": 15,
+   "1 | hidden components 3 | charged under factors (1, 0) | in the 62": 10,
+   "1 | hidden components 6 | charged under factors (1, 1) | in the 62": 2,
+   "H | hidden components 1 | charged under factors (0, 0) | not in the 62": 6,
+   "L | hidden components 1 | charged under factors (0, 0) | not in the 62": 7,
+   "L | hidden components 2 | charged under factors (0, 1) | not in the 62": 1,
+   "Q | hidden components 1 | charged under factors (0, 0) | not in the 62": 4,
+   "Qb | hidden components 1 | charged under factors (0, 0) | not in the 62": 1,
+   "W3 | hidden components 1 | charged under factors (0, 0) | not in the 62": 1,
+   "d | hidden components 1 | charged under factors (0, 0) | not in the 62": 9,
+   "d | hidden components 2 | charged under factors (0, 1) | not in the 62": 1,
+   "db | hidden components 1 | charged under factors (0, 0) | not in the 62": 8,
+   "e | hidden components 1 | charged under factors (0, 0) | not in the 62": 5,
+   "eb | hidden components 1 | charged under factors (0, 0) | not in the 62": 2,
+   "octet | hidden components 1 | charged under factors (0, 0) | not in the 62": 1,
+   "u | hidden components 1 | charged under factors (0, 0) | not in the 62": 3
+  },
+  "multiplets charged under two factors": [
+   0,
+   23
+  ],
+  "of them among the 62 even neutral fields": [
+   0,
+   23
+  ],
+  "neutral multiplets that alone form a hidden singlet in Sym^2..6 (multiplet, dimension by degree)": [],
+  "hidden Dynkin labels of the 62 (pattern: count)": {
+   "(1, 0, 1, 1)": 1,
+   "(0, 1, 1, -1)": 1,
+   "(-1, -1, -1, 0)": 1,
+   "(0, 0, 0, 0)": 25,
+   "(0, -1, 0, 1)": 4,
+   "(-1, 0, 0, -1)": 4,
+   "(0, 0, -1, 0)": 9,
+   "(1, 1, -1, 0)": 1,
+   "(0, -1, 1, 1)": 1,
+   "(-1, 0, 1, -1)": 1,
+   "(-1, -1, 0, 0)": 3,
+   "(0, 0, 1, 0)": 6,
+   "(1, 1, 0, 0)": 1,
+   "(1, 0, 0, 1)": 2,
+   "(0, 1, 0, -1)": 2
+  }
+ },
+ "anomalies": {
+  "|Tr q| / 24": 0.9128709291752771,
+  "SU(3)^2 U(1): cosine with Tr q, and its norm over |Tr q| / 24": [
+   0.9999999999999999,
+   1.999999999999999
+  ],
+  "SU(2)^2 U(1): cosine with Tr q, and its norm over |Tr q| / 24": [
+   0.9999999999999997,
+   1.9999999999999991
+  ],
+  "hidden roots (sum of weight^2 q / 4): cosine with Tr q, norm over |Tr q| / 24": [
+   [
+    0.9999999999999999,
+    0.9999999999999996
+   ],
+   [
+    0.9999999999999999,
+    0.9999999999999996
+   ],
+   [
+    1.0,
+    1.0000000000000002
+   ],
+   [
+    0.9999999999999999,
+    0.9999999999999996
+   ]
+  ]
+ },
+ "D terms": {
+  "directions": 14,
+  "theirs": 14,
+  "rank of the charges of the 62": 14,
+  "largest |Q theirs - Q mine . R|": 4.970516477781725e-15,
+  "R orthogonal to": 6.314393452555835e-15,
+  "largest |xi theirs - xi mine . R|": 7.806255641895632e-17,
+  "largest |xi theirs|": 0.03433969797115518,
+  "trace outside the directions": 1.7763568394002505e-14
+ },
+ "hidden roots on the 62": {
+  "links by a hidden root": 16,
+  "links of the stored operator and transpose": 16,
+  "stored links that are root links": 16,
+  "root links outside the stored operator": 0,
+  "links from one of the 62 to a state outside": 49,
+  "stored generators restricted to the 62": {
+   "root 0 sign 1: links inside the 62": 0,
+   "root 0 sign -1: links inside the 62": 0,
+   "root 1 sign 1: links inside the 62": 0,
+   "root 1 sign -1: links inside the 62": 0,
+   "root 2 sign 1: links inside the 62": 0,
+   "root 2 sign -1: links inside the 62": 0,
+   "root 3 sign 1: links inside the 62": 8,
+   "root 3 sign 1": "equal to the stored root operator of the certificate",
+   "root 3 sign -1: links inside the 62": 8
+  }
+ }
+}

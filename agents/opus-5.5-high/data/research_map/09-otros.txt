@@ -38,9 +38,9 @@ Las fuerzas encajaban dejando libres todas las masas, pero no con una sola masa 
 Las fuerzas encajan, pero sus tripletes de color no pueden ser pesados con supersimetría.
 Tiene además partículas con carga eléctrica 1/6 y 1/2. Un informe anterior solo citaba las de 1/2; quedó corregido.
 
-@gol1010|golay|model|A|C|Red 1010, proporciones 14/3 y 8/3||24 dic|agents/opus-5.5-high/reports/local-dot-three-vacua.md; R6430-R6439
-Solo encaja las fuerzas si tres parejas de tripletes de color son ligeras, lo que pone en peligro al protón.
-Con todos los tripletes pesados las fuerzas fallan por 5,9 unidades, cuando el margen es 0,5.
+@gol1010|golay|model|O|C|Red 1010, proporciones 14/3 y 8/3||24–25 dic|agents/opus-5.5-high/reports/local-dot-three-vacua.md; R6430-R6439; agents/opus-5.5-high/reports/chosen-review.md; R7600
+Abierto: encaja las fuerzas si tres parejas de tripletes de color son ligeras; nadie ha calculado si eso desintegra al protón.
+Con todos los tripletes pesados las fuerzas fallan por 5,9 unidades, cuando el margen es 0,5. Depende de si esos tripletes se acoplan a la vez a dos quarks y a un quark con un leptón.
 
 @gol0110|golay|model|X|C|Red 0110 con supersimetría, proporciones 17/3 y 8/3|dos casos|24 dic|agents/opus-5.5-high/reports/local-dot-three-vacua.md; R6430
 Las fuerzas fallan por 10,5 y por 4,8 unidades aun con todas las masas libres. Descartado por cálculo.

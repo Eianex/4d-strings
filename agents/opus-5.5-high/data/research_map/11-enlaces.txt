@@ -72,5 +72,37 @@
 ~coef|c28|calculados aquí
 ~sal1|c28t|la prueba en el contenido 28
 ~sal2|c28z|la prueba en el contenido 28
-~c28t|xB565D9|fallan en espejo: aquí las fuerzas, allí el top
+~c28t|xB565D9|fallaban en espejo; B565D9 ya tiene vacíos con top
 ~sal0|xC14C91|tiene un conjunto completo, sin equilibrio
+~vnorma|c28t|solo una de sus tres ramas aguanta a grado 9
+~vnorma|xC14C91|queda una fuerza oculta sin romper
+~vnorma|cond551|aquí se vio que el límite antiguo no bastaba
+~grupos|xB565v18|visto en este vacío
+~grupos|xE62v|pasa también aquí
+~grupos|c27|su veredicto sobre el equilibrio lleva aviso
+~grupos|sal0|los 72 conjuntos llevan aviso
+~coef|c28x|rehecho con estos números
+~regla2|c28x|con la regla aplicada
+~cond|a2dil|la misma pregunta, con las masas de la materia oculta
+~cond|xF49693|el único con dos fuerzas distintas
+~cond551|x551D40|el modelo
+~sal3|x551D40|uno de los tres que pasan
+~sal3|cond551|la misma simetría anula la constante
+~z4e|cond|con esta simetría exacta nada condensa
+~regla25|x551D40|reabierto por esta regla
+~regla25|c51|reabierto por esta regla
+~regla25|grA0|reabierto por esta regla
+~elegidos|xB565v10|el punto con mejor cuenta
+~elegidos|x551v|el segundo en la cuenta
+~fase4|coef|corrige sus signos
+~fase4|xE16B8B|aplicado aquí
+~rotacion|grupos|precisa este aviso
+~rotacion|xE62FC0|su veredicto a todo orden depende de ella
+~rotacion|xB565v18|se cumple en estos dos puntos
+
+~reglaI|xB565v10|obliga a rehacer sus tablas
+~reglaI|x551v|no cambia este punto
+~reglaI|techo|una criba cambia con la regla exacta
+~coefforma|fase4|usa el signo fijado
+~z4rresto|z4e|los dos casos limpios siguen siendo estos
+~elegidos|xB565v10|su cuenta hay que repetirla

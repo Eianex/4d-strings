@@ -1,0 +1,173 @@
+{
+ "states": 256,
+ "multiplets": 173,
+ "flip": true,
+ "by type": {
+  "1": 126,
+  "H": 5,
+  "L": 8,
+  "Q": 4,
+  "Qb": 1,
+  "W3": 1,
+  "d": 9,
+  "db": 6,
+  "e": 6,
+  "eb": 3,
+  "octet": 1,
+  "u": 3
+ },
+ "neutral multiplets": 126,
+ "even neutral fields in the certificate": 74,
+ "rank of the charge lattice": 18,
+ "character exists": true,
+ "free bits left by the neutral fields and the Standard Model roots": 1,
+ "components with the parity of their multiplet": true,
+ "parity of the roots (even, odd)": [
+  20,
+  0
+ ],
+ "the other character is this one times (-1)^(6Y)": true,
+ "type and parity, mine": {
+  "H0": 3,
+  "H1": 2,
+  "L0": 6,
+  "L1": 2,
+  "Q0": 3,
+  "Q1": 1,
+  "Qb1": 1,
+  "W31": 1,
+  "d0": 3,
+  "d1": 6,
+  "db0": 3,
+  "db1": 3,
+  "e0": 3,
+  "e1": 3,
+  "eb0": 3,
+  "octet1": 1,
+  "u1": 3
+ },
+ "type and parity, theirs": {
+  "H0": 3,
+  "H1": 2,
+  "L0": 6,
+  "L1": 2,
+  "Q0": 3,
+  "Q1": 1,
+  "Qb1": 1,
+  "W31": 1,
+  "d0": 3,
+  "d1": 6,
+  "db0": 3,
+  "db1": 3,
+  "e0": 3,
+  "e1": 3,
+  "eb0": 3,
+  "octet1": 1,
+  "u1": 3
+ },
+ "type and parity equal": true,
+ "hidden positive roots (orthogonal to the Standard Model roots)": 6,
+ "of them with hypercharge": 1,
+ "largest hidden Dynkin label of a state": 1,
+ "largest among the 74": 1,
+ "states with a reversed part": 66,
+ "of the 74": 0,
+ "sectors of the 74": {
+  "(np.int64(0), np.int64(0))": 11,
+  "(np.int64(0), np.int64(1))": 3,
+  "(np.int64(0), np.int64(2))": 1,
+  "(np.int64(1), np.int64(2))": 6,
+  "(np.int64(2), np.int64(1))": 6,
+  "(np.int64(2), np.int64(2))": 15,
+  "(np.int64(3), np.int64(0))": 3,
+  "(np.int64(3), np.int64(1))": 2,
+  "(np.int64(3), np.int64(2))": 1,
+  "(np.int64(4), np.int64(0))": 3,
+  "(np.int64(4), np.int64(1))": 15,
+  "(np.int64(4), np.int64(2))": 6,
+  "(np.int64(5), np.int64(0))": 2
+ },
+ "phases, mine": {
+  "Q": 0,
+  "u": 1,
+  "d": 1,
+  "e": 1,
+  "L": 0,
+  "Hu": 1,
+  "Hd": 1
+ },
+ "phases, theirs": {
+  "Q": 0,
+  "u": 1,
+  "d": 1,
+  "e": 1,
+  "L": 0,
+  "Hu": 1,
+  "Hd": 1
+ },
+ "anomalies": {
+  "|Tr q| / 24": 1.5411035007422453,
+  "SU(3)^2 U(1): cosine with Tr q, and its norm over |Tr q| / 24": [
+   1.0,
+   1.9999999999999982
+  ],
+  "SU(2)^2 U(1): cosine with Tr q, and its norm over |Tr q| / 24": [
+   1.0,
+   1.9999999999999987
+  ],
+  "hidden roots (sum of weight^2 q / 4): cosine with Tr q, norm over |Tr q| / 24": [
+   [
+    1.0,
+    0.9999999999999991
+   ],
+   [
+    1.0,
+    0.9999999999999991
+   ],
+   [
+    0.9999999999999998,
+    0.9999999999999991
+   ],
+   [
+    1.0,
+    0.9999999999999991
+   ],
+   [
+    1.0,
+    0.9999999999999991
+   ],
+   [
+    1.0,
+    0.9999999999999991
+   ]
+  ],
+  "root lengths (a g a / 432^2): colour, colour, weak, hidden": [
+   1.0,
+   1.0,
+   1.0,
+   2.0,
+   2.0,
+   2.0,
+   2.0,
+   2.0,
+   2.0
+  ]
+ },
+ "D terms": {
+  "directions": 14,
+  "theirs": 14,
+  "largest |Q theirs - Q mine . R|": 2.387945399631365e-15,
+  "R orthogonal to": 2.220446049250313e-15,
+  "largest |xi theirs - xi mine . R|, trace over the listed states": 6.103742752439328e-17,
+  "largest |xi theirs|": 0.05635581052483854,
+  "trace outside the 14 directions (all states)": 1.5987211554602254e-14
+ },
+ "hidden roots": {
+  "roots without Standard Model charge (both signs)": 10,
+  "links between two of the 74 by such a root": 102,
+  "links of the 5 stored operators and transposes": 102,
+  "stored links that are root links": 102,
+  "root links outside the stored operators (non-simple roots)": 0,
+  "links from one of the 74 to a state outside": 0
+ }
+}

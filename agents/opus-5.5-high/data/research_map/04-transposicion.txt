@@ -2,8 +2,8 @@
 Primera clase con tres familias, cargas enteras y k_Y/k₂ = 5/3; sus modelos con nombre están todos apartados o caídos.
 Al intercambiar dos copias de E6 las fuerzas se funden a nivel 2, y así se esquiva la regla que obligaba a SU(5). La red es N(E₆⁴) y el giro mezcla ese intercambio con el giro Z6-II del lado derecho. Hay siete formas de colocar el espacio-tiempo, llamadas órbitas 0 a 6. Color y fuerza débil tienen nivel 2 y la hipercarga pesa 10/3, la proporción 5/3 de la gran unificación.
 
-@orb0|trans|model|A|M|Órbita 0 (y modelo S)|32 vectores; vacíos hasta 6, 7 y 10 campos|21–24 dic|agents/opus-5.5-high/reports/model-s.md; agents/opus-5.5-high/reports/local-orbit0-forces.md; R6000-R6022; R6090-R6096; R6400-R6409
-Tres familias supersimétricas, pero le sobra una fuerza y las tres fuerzas medidas no coinciden.
+@orb0|trans|model|R|M|Órbita 0 (y modelo S)|32 vectores; vacíos hasta 6, 7 y 10 campos|21–25 dic|agents/opus-5.5-high/reports/model-s.md; agents/opus-5.5-high/reports/local-orbit0-forces.md; R6000-R6022; R6090-R6096; R6400-R6409; agents/opus-5.5-high/reports/chosen-review.md; R7600
+Tres familias supersimétricas; le sobra una fuerza mientras haya supersimetría y las tres fuerzas no coinciden en lo mirado. En reserva: sin exigir supersimetría esa fuerza puede romperse.
 Fue el primer modelo de esta clase con espectro completo. Una fuerza extra, U(1)′, no se rompe mientras haya supersimetría y deja partículas sobrantes sin masa. Leptones y antiquarks son gemelos: dar masa a los leptones permite términos que rompen el protón. El modelo S resultó ser este mismo, con el espacio interno movido. El «no» de las fuerzas vale dentro de los casos examinados.
 
 @orb1|trans|model|X|C|Órbita 1||22 dic|notes/e6-transposition-331.md; R6024; R6034
@@ -78,9 +78,9 @@ Tiene tres familias, supersimetría y un U(1) cuyas cargas no suman cero, lo que
 Igual que S5 en lo principal; quedó detrás de S5c.
 Es otro espectro de la misma órbita. Sus reglas permiten masa para todos los pares sobrantes. No se calculó un vacío.
 
-@s5c|hermanos|model|A|M|Modelo S5c|324 fermiones; 384 conjuntos de campos; 5 formas internas válidas|23–24 dic|agents/opus-5.5-high/reports/s5c-point3.md; agents/opus-5.5-high/reports/s5c-top.md; agents/opus-5.5-high/reports/s5c-joint.md; agents/opus-5.5-high/reports/s5c-decision.md; R6169-R6172; R6190-R6208
+@s5c|hermanos|model|A|M|Modelo S5c|324 fermiones; 384 conjuntos de campos; 5 formas internas válidas|23–25 dic|agents/opus-5.5-high/reports/s5c-point3.md; agents/opus-5.5-high/reports/s5c-top.md; agents/opus-5.5-high/reports/s5c-joint.md; agents/opus-5.5-high/reports/s5c-decision.md; R6169-R6172; R6190-R6208; agents/opus-5.5-high/reports/chosen-review.md; R7600
 Apartado el 24 de diciembre: el punto que lo pasaba todo cayó por un factor 2 mal puesto en nuestra cuenta.
-Fue el favorito durante dos días. Tiene 384 conjuntos de campos que pueden estar en equilibrio hasta orden 16. Un punto parecía cumplir a la vez top, charm, bottom, tau y fuerzas; corregido el factor, el acoplo del top no pasa de 0,17 y hace falta 0,3. Sus fuerzas ocultas tampoco explican la masa de las superpartículas. No está demostrado que sea imposible con otra forma interna.
+Fue el favorito durante dos días. Tiene 384 conjuntos de campos que pueden estar en equilibrio hasta orden 16. Un punto parecía cumplir a la vez top, charm, bottom, tau y fuerzas; corregido el factor, el acoplo del top no pasa de 0,17 y hace falta 0,3. No está demostrado que sea imposible con otra forma interna. Lo aparta el top; que sus fuerzas ocultas no expliquen las supercompañeras ya no cuenta como motivo.
 
 @s5cV|s5c|vacuum|X|C|Vacío V de S5c|21 campos en V21|23 dic|agents/opus-5.5-high/reports/down-leptons-s5c.md; agents/opus-5.5-high/reports/vacuum-v21.md; R6121-R6136; R6143; R6160
 Candidato con el que se ajustaron fuerzas y charm; la prueba ciega falló en cuatro masas y no era un vacío.

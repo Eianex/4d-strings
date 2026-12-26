@@ -132,7 +132,16 @@ Consecuencias inmediatas:
 
 Coincide con lo guardado: cero en det 192 (las 284 entradas) y en los rígidos, y 10 en R317. Es la condición limpia para tener pocas direcciones de red. No limita las direcciones de campos cargados, que son la mayoría.
 
-**5.3. Censo de Z6-II (numerical).** En curso.
+**5.3. Censo de Z6-II (numerical).** Completo: 2157 parejas (I, h), 16 redes. **T cae en el espacio fijo en todas.** 54 no son quirales. Las 2103 quirales:
+
+| f (dimensión fija) | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| T = 0 | **30** | 103 | 152 | 51 | 33 | 20 | 7 | 0 |
+| T ≠ 0 | **0** | 73 | 439 | 478 | 351 | 223 | 130 | 13 |
+
+Con f = 0 no hay excepciones: 30 de 30. En total hay T = 0 en 396 (19 %), así que la simetría explica solo 30 de ellas y el resto son cancelaciones sin explicar.
+De las 30, 12 tienen grupo semisimple. Cuantos menos U(1) puede haber, más fácil es T = 0. Con tres familias baja a 4 de 71 (6 %).
+Los generadores de Stab(h) se toman al azar dentro del grupo: el f calculado solo puede salir de más, nunca de menos, así que f = 0 es exacto.
 
 ## 6. Qué dice sobre D = 4 y sobre 1² 2² 3² 6²
 
@@ -161,7 +170,7 @@ Coincide con lo guardado: cero en det 192 (las 284 entradas) y en los rígidos, 
 
 * **R7980** (numerical): Anomalous U(1) scan of stored contents: T = 0 in 5 of 768 A2^3 contents, 3 det-192 models, 4 of 71 Z6-II transposition models, 0 of 9 Z2 x Z6-II, 0 of 16 Z3 x Z6-I (all torsions), 0 of 3 without supersymmetry, 0 of M1-M4.
 * **R7981** (symbolic): Symmetry theorem: the FI vector T is fixed by the stabiliser of the shift in O(I); a semisimple gauge group of full rank implies T = 0; T is orthogonal to all unbroken roots.
-* **R7982** (numerical): Census of the symmetry criterion on Z6-II classes: f = 0 always gives T = 0, the converse is false.
+* **R7982** (numerical): Census of the symmetry criterion on all 2157 Z6-II classes: f = 0 gives T = 0 in 30 of 30 chiral classes; T = 0 in 396 of 2103, so the converse is false.
 * **R7983** (symbolic): Torus moduli count: Z6-I freezes all of them iff the left twist has order at most 2; Z6-II iff the invariant lattice has rank 22; the shape 1^2 2^2 3^2 6^2 keeps 10 (Z6-II) or 8 (Z6-I).
 * **R7984** (symbolic): With T = 0 a charge combination non-negative on all neutral fields can never be broken by those with positive charge; the FI term is what lifts this obstruction.
 * **R7985** (numerical, exact certificates): Correction: EE876EACA315, AFC8B5BBFA11 and 0BD94F2B2C3F cannot break to [4,8] with D = 0; six neutral fields are never on and an extra U(1) and four roots survive.

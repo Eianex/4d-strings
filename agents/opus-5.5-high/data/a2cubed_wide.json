@@ -1,6 +1,6 @@
 {
 "conventions": "as agents/opus-5.5-high/data/a2cubed_definitions.json: simple-root coordinates of the blocks, integers over 432; engine labels are those of a2cubed_check_models.models (order, torsion, lift 0). Status: numerical.",
-"labels": {"D-flat (F3), exact point": "Cartan D = 0 only: hidden root components were not tested. 47 of the 91 fail one, and only four leave just the Standard Model (R7153, R7171). Points with every generator, which are existence proofs and not vacua: wide_check_flat.json, wide_check_all_points.json", "cubic top by charges": "sectors, charges and H-momentum only: right-momentum conservation is not imposed. With it 11 of the 91 have no H_u of cubic rank 1 (R7173), corrected counts in wide_check_all.json"},
+"labels": {"D-flat (F3), corrected": "2026-12-26 (R7985): EE876EACA315, AFC8B5BBFA11 and 0BD94F2B2C3F were listed as breakable to [4, 8]; with D = 0 an extra U(1) and four extra roots survive, [5, 12]. The filter took for granted that without an anomalous U(1) every neutral field can be on.", "D-flat (F3), exact point": "Cartan D = 0 only: hidden root components were not tested. 47 of the 91 fail one, and only four leave just the Standard Model (R7153, R7171). Points with every generator, which are existence proofs and not vacua: wide_check_flat.json, wide_check_all_points.json", "cubic top by charges": "sectors, charges and H-momentum only: right-momentum conservation is not imposed. With it 11 of the 91 have no H_u of cubic rank 1 (R7173), corrected counts in wide_check_all.json"},
 "coverage": "models with lower bound of P <= 18 found by a2cubed_wide_index.cs in the cases listed; samples, except where the report says complete",
 "not reproduced by the second engine, left out": [],
 "cases": {
@@ -27860,7 +27860,7 @@ true
 "P": 15,
 "passes [P<=18, F3, F4, F5]": [
 true,
-true,
+false,
 false,
 true
 ],
@@ -27894,12 +27894,13 @@ true
 "coupled H_u (sector, rank, entries)": []
 },
 "D-flat (F3)": {
-"flat": true,
+"flat": false,
 "no anomalous U(1)": true,
 "left": [
-4,
-8
-]
+5,
+12
+],
+"corrected 2026-12-26": "six neutral fields can never be on with D = 0 (R7985)"
 },
 "hidden groups (F5)": [
 {
@@ -32593,7 +32594,7 @@ true
 "P": 17,
 "passes [P<=18, F3, F4, F5]": [
 true,
-true,
+false,
 false,
 true
 ],
@@ -32629,12 +32630,13 @@ true
 "coupled H_u (sector, rank, entries)": []
 },
 "D-flat (F3)": {
-"flat": true,
+"flat": false,
 "no anomalous U(1)": true,
 "left": [
-4,
-8
-]
+5,
+12
+],
+"corrected 2026-12-26": "six neutral fields can never be on with D = 0 (R7985)"
 },
 "hidden groups (F5)": [
 {
@@ -101398,7 +101400,7 @@ true
 "P": 23,
 "passes [P<=18, F3, F4, F5]": [
 false,
-true,
+false,
 false,
 true
 ],
@@ -101436,12 +101438,13 @@ true
 "coupled H_u (sector, rank, entries)": []
 },
 "D-flat (F3)": {
-"flat": true,
+"flat": false,
 "no anomalous U(1)": true,
 "left": [
-4,
-8
-]
+5,
+12
+],
+"corrected 2026-12-26": "six neutral fields can never be on with D = 0 (R7985)"
 },
 "hidden groups (F5)": [
 {

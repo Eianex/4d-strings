@@ -126,3 +126,10 @@
 ~su3exacto|x551sim|aquí sí hay un equilibrio protegido término a término
 ~d28666|a2sim|la misma protección del protón
 ~w192|z4rresto|la misma idea, en otra clase
+
+~coefregla|x0D0Av|obliga a repetirlo
+~coefregla|x551B2|no encuentra nada que impida seguir a grado 8
+~coefregla|sorteado|menos números que sortear
+~puntoexacto|torsion|cambiar la torsión tampoco quita la anomalía
+~semisimple|su3siete|es el ejemplo
+~su3genericos|d28666|el mismo problema: proteger una masa y no otra

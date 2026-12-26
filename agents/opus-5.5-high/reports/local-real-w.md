@@ -1,5 +1,7 @@
 # W real bajo 0D0A9B9832EE y 0EF54B38C4FD: cúbicos y cuárticos exactos, ceros exactos, y los puntos rehechos
 
+> **Nota de integración (26 de diciembre de 2026).** El punto de 0D0A9B9832EE de este informe usa 54 coeficientes sorteados que son cero exacto (R7973): queda en suspenso hasta resolverlo de nuevo.
+
 `opus-5.5-high` (Fable 5.2), tarea real-w, 2026-12-26. IDs R7776 a R7785 usados, solo propuestas (R7786 a R7789 libres). Base: `local-wide2-chosen` @ 6090f208 con `model/opus-5.5-high` @ 04e16d1d fusionado. Un solo código: nadie más lo ha comprobado. El criterio, subido antes de calcular (e6514460), está al final sin cambios; las desviaciones, en §7.
 
 # Resultado

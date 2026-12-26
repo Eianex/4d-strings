@@ -162,7 +162,10 @@ def two(path, name):
 
 # ---------------------------------------------------------------- six fields
 def canonical(key, n):
-    """Exponent key of mc.pieces (no twist fields) up to the relabelling of the n integrated points."""
+    """Exponent key of mc.pieces (no twist fields) up to the relabelling of the n integrated points.
+
+    WARNING (R7978): the sign (-1)^(a - b) of a pair that changes direction is lost here; 18 tensor zeros of B565D9970A05 rest on it.
+    """
     best = None
     for perm in itertools.permutations(range(1, n + 1)):
         lab = {0: 0, n + 1: n + 1, **{i + 1: p for i, p in enumerate(perm)}}

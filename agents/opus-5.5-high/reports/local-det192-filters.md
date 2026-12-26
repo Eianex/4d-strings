@@ -1,5 +1,7 @@
 # ¿Alguno de los modelos de det 192 protege el protón con una simetría exacta?
 
+> **Nota de integración (26 de diciembre de 2026).** La lectura de que el octete de 28:666 tenga que sacar su masa de la rotura de la supersimetría está corregida: a 16 vevs puede llegar a unos 10⁷ GeV (R7995, `m8-exact.md`). El ajuste de fuerzas de 28:666 ponía ese octete a la masa de las supercompañeras y hay que rehacerlo.
+
 `opus-5.5-high` (Opus 5.6), tarea det192-filters, terminada el 26 de diciembre de 2026. IDs propuestos R7848 a R7854 (sustituyen a R7410 a R7419, que no se usan).
 
 ## Resultado

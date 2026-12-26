@@ -20,6 +20,7 @@ import numpy as np
 
 
 class Closure:
+    # a lower bound on the zeros: coefficient_rule_pictures.symmetric finds more (R7972)
     most = 40
 
     def __init__(self, amp):

@@ -3248,8 +3248,10 @@ def test_r7600_r7609_chosen_against_reproduced():
 
 
 def _lines(name):
+    """One JSON object per line. The last definition here: names with and without the suffix."""
     from pathlib import Path
     root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    name = name if name.endswith(".jsonl") else f"{name}.jsonl"
     return [json.loads(x) for x in (root / name).read_text().splitlines() if x.strip()]
 
 
@@ -3568,3 +3570,77 @@ def test_r7838_r7969_stored_data_of_integration_19():
     pairs = _stored("su3_7_unique")["pairs"]
     left = {k: min(v["massless to every degree"]) for k, v in pairs.items()}
     assert left == {"Q": 1, "u": 1, "d": 6, "e": 6, "L": 15, "8": 2, "W": 1}
+
+
+def test_r7970_r8027_stored_data_of_integration_20():
+    """Stored numbers; the grid of R7971 and the place of the new zeros of R7973 are recomputed."""
+    from math import gamma, log2
+    from pathlib import Path
+
+    # coefficients of W
+    lam = gamma(1 / 3) ** 3 / (2 * 3**0.5 * gamma(2 / 3) ** 3)
+    five = [r["mu"] / lam**2 for r in _stored("coefficient_rule_five_551d")["rows"]]
+
+    def off_grid(r):
+        steps = [6 * log2(r / 3.0**j) for j in (-1, 0, 1)]
+        return min(abs(x - round(x)) for x in steps)
+
+    assert sum(abs(r) < 1e-9 for r in five) == 1
+    off = sorted({round(abs(r), 5) for r in five if abs(r) > 1e-9 and off_grid(abs(r)) > 1e-4})
+    assert off == [0.28840, 0.50530]
+    assert abs(sum(abs(r) for r in five if round(abs(r), 5) in off) - 2 ** (-1 / 3)) < 1e-9
+    grid = _stored("coefficient_rule_grid")["summary"]["G1, all"]
+    assert (grid["different values"], grid["hits within 2 errors"]) == (100, 92)
+    six = _stored("coefficient_rule_six_check")["rows"]
+    assert len(six) == 19
+    assert all(abs(abs(r["Monte Carlo"]) - abs(r["rule"])) < 2 * r["error"] for r in six)
+    zeros = _stored("coefficient_rule_zeros")
+    new = {}
+    for key in ("551D40AD725A", "0D0A9B9832EE"):
+        rows = zeros[key]["exact zeros, new"]
+        degrees = Counter(
+            n for n, kind, k in zeros[key]["counts"] for _ in range(k) if "new, exact" in kind
+        )
+        new[key] = (len(rows), dict(degrees))
+    assert new["551D40AD725A"] == (19, {5: 1, 6: 4, 7: 6, 8: 8})
+    assert new["0D0A9B9832EE"] == (54, {6: 4, 7: 36, 8: 14})
+    # no new zero enters the F equations of the 34 fields of R7682
+    on = {k.replace(" ", "") for k in _stored("joint_551d_point_B2")[0]["vevs"]}
+    assert len(on) == 34
+    for row in zeros["551D40AD725A"]["exact zeros, new"]:
+        assert sum(f not in on for f in row.split()) >= 2
+    # exact point
+    exact = _stored("exact_point")
+    lists = exact["A2^3 class (Z6-I x Z3)"]["lists"].values()
+    assert sum(x["models"] for x in lists) == 768 and sum(x["T = 0"] for x in lists) == 5
+    census = [
+        r
+        for x in exact["symmetry census (f = dimension fixed by Stab(h))"]
+        for r in x["[f, T = 0, chiral, count]"]
+    ]
+    assert sum(n for *_, n in census) == 2157
+    assert sum(n for f, zero, chiral, n in census if chiral) == 2103
+    assert sum(n for f, zero, chiral, n in census if chiral and zero) == 396
+    assert sum(n for f, zero, chiral, n in census if chiral and f == 0) == 30
+    assert not any(n for f, zero, chiral, n in census if chiral and f == 0 and not zero)
+    wide = {m["key"]: m for m in _stored("a2cubed_wide")["models"]}
+    for key in ("EE876EACA315", "AFC8B5BBFA11", "0BD94F2B2C3F"):
+        assert exact["wide T = 0: cubic and exact u"][key]["never on"] == 6
+        assert not wide[key]["D-flat (F3)"]["flat"] and wide[key]["D-flat (F3)"]["left"] == [5, 12]
+    # 28:666
+    m8 = _stored("m8_fields")
+    assert len(m8["fields"]) == 310 and len(m8["neutral vevs (first state of each piece)"]) == 54
+    sets, any_order = _stored("m8_rsets"), _stored_lines("m8_anyorder.jsonl.gz")
+    assert len(sets) == len(any_order) == 1564 and {r["verdict"] for r in any_order} == {"none"}
+    assert len(_stored("m8_mirror_sets")) == 4
+    # SU(3)^7
+    hidden = _stored("su3_7_hidden")
+    assert {k for k, v in hidden["P_Z powers"].items() if v} == {"4", "10"}
+    path = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data/su3_7_nine_every.txt"
+    every = [int(line.split("excess ")[1].split()[0]) for line in path.read_text().splitlines()[1:]]
+    assert len(every) == 47 and sorted(x for x in every if x > 0) == [1, 1, 2, 3, 4]
+    assert every.count(0) == 13
+    for number, bound in ((1, 1e-114), (2, 1e-119)):
+        assert float(_stored(f"su3_7_nine_point_{number}")["V"]) < bound
+        rows = _stored(f"su3_7_nine_mass_{number}")["sectors"]
+        assert [len(rows[k]["masses"]) for k in "Qud"] == [1, 1, 6]

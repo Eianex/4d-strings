@@ -4,6 +4,83 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 26 de diciembre de 2026 (quinta entrada) · Frente B: una regla para los números que sorteábamos, y lo que cambia al usarla
+
+**La idea.** Muchos de nuestros puntos dependían de números que no sabíamos calcular y sorteábamos. Hoy tenemos **una regla que da buena parte de ellos con números enteros, sin hacer ninguna integral**, y que dice cuáles son cero exacto. Ha acertado 19 valores antes de medirlos. También trae una mala noticia: 54 de los números que sorteamos en M2 son cero, así que **su mejor punto queda en suspenso**. Aparte, el modelo de las tres familias, SU(3)⁷, tiene dos equilibrios nuevos sin ajustar nada, pero **el top no pesa en ninguno**; y ningún modelo guardado puede quedarse en el punto donde todo se calcula de forma exacta. **Sigue sin haber ningún vacío que sea nuestro universo.**
+
+Nombres cortos: M1 = 551D40AD725A · M2 = 0D0A9B9832EE · M3 = B565D9970A05 · M4 = C14C91A0588D · M5 = E62FC0CF2572 · M6 = E16B8B00F3E2 · M7 = 0EF54B38C4FD · M8 = 28:666 · M9 = A2875013B181:0:2 · M10 = ADE85C047396:0:1 · M11 = 5FFD60EB0115.
+
+**1. La regla de los coeficientes (R7970 a R7978).** *Un programa, un autor, sin revisar. Cada parte lleva su grado de confianza.*
+
+- **Términos de cuatro campos: resuelto, salvo un caso.** Los 2998 valores guardados con dos campos torcidos como mucho salen de una suma finita de datos de la red, con su signo. *Deducido y comprobado uno a uno.* Con cuatro campos torcidos aún falta.
+- **Los ceros tienen explicación.** Algunos números salían cero sin que ninguna regla lo dijera. Es una simetría: al intercambiar dos puntos de la integral, la suma cambia de signo, y algo igual a su contrario es cero. *Deducido; ningún cero falso en los valores probados.* La regla da 54 ceros más en M2 y 19 más en M1.
+- **Términos de cinco y seis campos: en parte.** 821 valores guardados coinciden y ninguno discrepa. En M1 la regla dio 19 números de seis campos **antes** de integrarlos, y los 19 salieron bien (son ocho integrales distintas). *Calculado; el número se reconoce, no se demuestra.*
+- **Dónde falla.** Hay números que no se dejan escribir con potencias de 2 y de 3 (dos de cinco campos en M1), y no sabemos tratar los términos con cuatro campos torcidos o más. No hay una fórmula única.
+- **Corrección nuestra.** Ayer decíamos que todos los números exactos se escriben con un 2, un 3 y una constante, «sin excepción». Hay excepciones. La mayoría sí cumple (92 de 100, cuando el azar daría 64).
+
+**2. Qué cambia en M1 y M2.**
+
+- **M2: punto en suspenso.** De los 197 números que se sortearon en él, 54 son cero. La cuenta de 8 o 9 de 13 con 7 elegidos era correcta para aquellas ecuaciones, pero no son las del modelo. Hay que resolverlo otra vez; ya está encargado.
+- **M1: aguanta.** Hemos mirado sus 19 ceros nuevos y ninguno entra en las ecuaciones de su equilibrio de 34 campos. De los dos números de ocho campos que podían romperlo, uno parece cero por dos vías (*calculado, no demostrado*) y el otro lo es por una regla sin contrastar en ese caso. **Nada de lo hallado impide que el equilibrio siga a ocho campos**; no está probado que siga.
+
+**3. SU(3)⁷: la fuerza oculta no basta, y dos equilibrios nuevos sin top (R8000 a R8007, R8020 a R8027).**
+
+- **La fuerza oculta** podía dar masa a lo que sobra. No llega: hacen falta unos 2·10¹⁵ GeV y con la intensidad habitual daría 10⁻⁵ GeV. Solo se acerca si la cuerda es tan intensa que nuestros cálculos dejan de valer. *Estimación.*
+- **Dos equilibrios nuevos** valen para casi cualquier valor de los números desconocidos, con exactamente las fuerzas del Modelo Estándar, **ningún número ajustado** y la masa del Higgs protegida por una simetría. Las parejas Q, u y d de más pueden pesar. *La cuenta de ecuaciones es exacta; que valga a todo orden es un argumento.*
+- **El top no tiene masa en ninguno, con ningún coeficiente.** Los Higgs que quedan ligeros solo tocan quarks que se vuelven pesados. La simetría que protege al Higgs es la que quita el top. Quedan además sin masa dos o tres parejas de electrones y alguna partícula de color.
+- El modelo pasa a **reserva**: con campos pequeños ya no hay más donde mirar en esta lectura.
+
+**4. M8: se confirma lo bueno, y falta el equilibrio (R7990 a R7998).** *Dos programas para la protección del protón; uno para lo demás.*
+
+- La simetría que protege al protón para siempre está confirmada por un segundo programa.
+- **No hay equilibrio con términos de hasta seis campos**, valgan lo que valgan los números mientras no sean cero. Con siete campos el obstáculo desaparece, pero nadie ha encontrado aún el punto. Por eso baja de candidato a **abierto**.
+- La otra simetría, la que podía cuidar del Higgs, no puede convivir con la del protón. Un Higgs ligero pide un ajuste.
+- **El octete de color puede pasar.** Decíamos que su masa tendría que venir de la rotura de la supersimetría. Puede llegar a unos 10⁷ GeV, y el límite experimental es de unos 2000 GeV.
+
+**5. El punto exacto: ninguno de los nuestros puede quedarse (R7980 a R7989).** *Calculado con enteros; una parte demostrada.*
+
+Hay un punto donde la cuerda se resuelve sin aproximaciones. Casi todos los modelos tienen allí una fuerza «anómala» que los empuja fuera. Los que no la tienen son pocos (5 de 768 en la clase de M1), y ni M1, ni M2, ni M3, ni M4 están entre ellos. A todos los que podrían quedarse les sobran partículas sin masa, y ninguno de los 18 mirados tiene top directo.
+
+Lo que sí ha salido es un criterio limpio: **si las fuerzas forman un grupo semisimple de rango completo (sin fuerzas sueltas de tipo eléctrico), la anomalía es cero.** *Demostrado en unas líneas, y comprobado en un censo de 2157 casos.* SU(3)⁷ es el ejemplo.
+
+**6. Correcciones.**
+
+- El octete de M8 y el ajuste de sus fuerzas, que hay que repetir (R7850, R7849).
+- Tres modelos de la lista ancha figuraban como capaces de romperse hasta el Modelo Estándar y no lo son (EE876EACA315, AFC8B5BBFA11, 0BD94F2B2C3F). No estaban entre los 91 seleccionados.
+- Un programa perdía un signo: 18 ceros de M3 no están establecidos. Falta ver cuánto afecta.
+- El argumento que descartaba 37 conjuntos de SU(3)⁷ era flojo. Rehecha la cuenta en los 47, la conclusión se mantiene para campos pequeños (R8007, R8023).
+- Un fallo en los tests impedía ejecutar unos diez comprobadores antiguos. Arreglado.
+
+**7. Clasificación: números elegidos contra cosas reproducidas.** Nada se descarta por tener números elegidos.
+
+| modelo y punto | elegidos | reproducidos | qué depende de sorteos | programas |
+|---|---|---|---|---|
+| M1, punto B2 | 3 y 20 posiciones ajustadas | 12 de 13 en 1 de 80; 9 lo típico | casi todo: lo que lleva seis campos o más | uno |
+| M1, equilibrio de grado 7 | 5 (dos masas a mano) | 11 de 13 en el 5 % o 15 %; 10 o 9 en la mitad | igual | uno (y una segunda lectura) |
+| M1, punto 28 | 3 | 9 lo típico; 10 en 5 de 20 | igual | **dos** |
+| M1, punto 23 | 4 (el Higgs a mano) | 9 de 13 | igual | uno |
+| M1, punto A2 | 3 | 8 de 13 en 29 de 40 | igual | **dos** |
+| M1, grado 8 | 5 | 8 de 13 | igual | uno |
+| M1, cada término cero hasta diez campos | 6 | 6 de 13 | solo las masas | uno |
+| M1, cada término cero a todo orden | dos parejas sin masa, además | 4 de 13 | solo las masas | uno |
+| **SU(3)⁷, equilibrio exacto** | **0** (4 direcciones complejas libres) | 3 de 13 | **nada** | uno |
+| **SU(3)⁷, los dos nuevos** | **0** (2 y 3 direcciones) | 3 de 13; sin top | **nada** en esa cuenta | uno; dos para las fuerzas |
+| M7 | 13 | 9 o 10 de 13 | seis campos o más | uno |
+| **M2: en suspenso** | 7 | 8 o 9 de 13, con ecuaciones que hay que corregir | seis campos o más; 54 de esos números son cero | dos |
+| M4, grado 10 | 3 | 7 de 13 | cinco campos o más, con ceros exactos | uno |
+| 34D17760649D | 17 | 8 de 13 | todo, sin repetir | uno |
+| M5 | 9 | 6 a 8 de 13 | todo, sin repetir | uno |
+| F73D172E8E3C | 8 | 6 o 7 de 13 | todo, sin repetir | uno |
+| M3, grado 10 | 40 | 3 de 12 | parte de cinco y seis campos, y el resto | dos |
+
+M8, M9 y M10 no entran: no tienen todavía equilibrio.
+
+**Qué significa para la meta.** Cada número que sale de una regla es uno menos que sortear. Es la vía para que un acierto cuente como predicción. Y SU(3)⁷ enseña el problema que queda: las simetrías que protegen lo que queremos ligero también quitan masa a lo que queremos pesado.
+
+**Cómo se sigue.** Lo primero, resolver M2 con sus 54 ceros. En marcha y sin conclusiones: si un modelo sin fuerza anómala puede tener top directo, y la cuenta sin coeficientes de SU(3)⁷ llevada a los demás modelos.
+
+*Registro: 44 resultados nuevos (R7970 a R7978, R7980 a R7998, R8000 a R8007, R8020 a R8027) y notas con fecha en 34 anteriores. Detalle técnico: secciones 230 a 236 de `notes/e6-transposition-331.md`.*
+
 ## 26 de diciembre de 2026 (cuarta entrada) · Frente B: un equilibrio exacto sin ningún número desconocido, un modelo que protege al protón para siempre, y lo que el mejor punto no predice
 
 **La idea.** Hasta ahora casi todos nuestros equilibrios dependían en parte de números sorteados, porque no sabemos calcular todos los que aparecen en las ecuaciones. Hoy tenemos el primero del modelo SU(3)⁷ que **vale para cualquier valor de esos números y a todo orden**, con las fuerzas del Modelo Estándar. Tiene un precio alto: deja sin masa muchas partículas de más y también el quark top. Aparece además un modelo, M8, con una simetría exacta que impide que el protón se desintegre y con el top pesado de forma directa; falta mirar si tiene equilibrio. Y en el modelo de siempre, M1, las condiciones **no se contradicen entre sí**, pero el punto que lo enseña se ha buscado a medida y no predice nada. **Sigue sin haber ningún vacío que sea nuestro universo.**

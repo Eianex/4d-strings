@@ -3340,3 +3340,39 @@ def test_r7630_r7798_stored_data_of_integration_16():
     direct = thr["integral 551D40AD725A"]["Delta/k"]
     closed = thr["formula 551D40AD725A"]["Delta/k"][: len(direct)]
     assert len(direct) == 3 and max(abs(a - b) for a, b in zip(closed, direct, strict=True)) < 1e-8
+
+
+def test_r7680_r7916_stored_data_of_integration_17():
+    """Stored numbers: redone 551D40AD725A, second code of 0D0A9B9832EE, lattice readings."""
+    six = {(r["tensor"], r["degree"]): r for r in _stored("real_551d_six")["rows"]}
+    w3, octet = six[("MW3", 6)], six[("Moctet", 6)]
+    assert abs(w3["mu"] - octet["mu"]) < 1e-12 and abs(w3["mu"] + 7.040) < 0.001
+    assert w3["error"] < 0.04
+    u1 = _stored("real_551d_u1")
+    assert u1["odd singlets N: number with charge +1, -1, 0"] == [5, 9, 52]
+    assert u1["types with a charged state"] == ["1"] and u1["of them on in the support"] == []
+    exact = "N exactly massless at every order while the U(1) is unbroken"
+    assert u1[exact + " (difference of the two charge classes)"] == 4
+    neutral = _stored("s551d_levers_neutral")
+    key = "physical odd neutral states with charge +, -: numbers after removing the eaten ones"
+    assert neutral[key] == [4, 8] and neutral["fields of the support charged under it"] == 0
+    point = _stored("s551d_levers_point_A2")
+    assert point["V in 50 digits"] < 1e-50
+    checks = point["checks at the point, its own draw"]
+    assert checks["miss, nothing chosen, m_S at least what dimension 5 asks"][0] < 0.5
+    assert [k for k, v in checks["items"].items() if not v] == ["3", "7", "10", "13"]
+    other = "the same point with the other draws of the mass coefficients: "
+    draws = point[other + "miss (m_S at least 1e11 GeV), log10 Q, lightest L, lightest d"]
+    assert len(draws) == 8 and max(v[0] for v in draws.values()) < 0.5
+    zero = _stored("real_w_second_zero")
+    assert zero["monomials: mine, theirs, mine without a coefficient"] == [311, 459, 0]
+    name = "V = sum |F|^2 + sum D^2 (their rows and right-hand sides, root D included)"
+    assert float(zero["stored zero (carry line 4)"][name]) < 1e-60
+    assert float(zero["old zero of the drawn W (control, must fail)"][name]) > 1e-6
+    frames = _stored("origin_551d_frames")
+    assert frames["551D40AD725A"]["word of F"] == [0, 2, 0, 2, 0, 1, 2, 1, 1]
+    census = frames["census of the 400 stored models"]
+    assert census["models"] == 400 and census["all five points"] == 304
+    assert frames["E6 minimal weights on A2^3"]["minimal weights"] == 54
+    match = _stored("d4_left_order6_match")
+    assert all(row["6A present"] for row in match if row["D"] >= 4)

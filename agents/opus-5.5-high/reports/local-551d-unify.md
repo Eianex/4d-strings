@@ -437,3 +437,54 @@ residual above the cut is published as it is, with what would repair it; it clos
 is not a zero at degree 8 (R7717) and convergence of the series is not shown (R7718), so every point of the map
 is a zero of the degree-7 W only. Kinetic terms canonical. Thresholds at the orbifold point. One author, one
 code for the new part. One process, stop above 190 MB of private bytes.
+
+---
+
+# Addendum: the structural test, for every content (second part)
+
+Proposed IDs R7790 to R7799. Same branch. This section holds the criteria; they are pushed before computing.
+
+## Criteria of the addendum, fixed before computing
+
+**Idea tested.** What unification asks of the extra pairs is a set of conditions on the logarithms of their masses;
+what a content can give is fixed, before any coefficient and any vacuum, by which pairs share mass monomials.
+
+**Contents.** Those whose field list exists in the format of `data/a2cubed_*_fields.json`: 551D40AD725A,
+B565D9970A05, C14C91A0588D, 0D0A9B9832EE (others of that folder if a run costs under two minutes).
+0EF54B38C4FD and E62FC0CF2572 are defined in `wide2.json` and have no field list in that format: they are done only
+if the same code reads them without changes; otherwise they are listed as not done. No zeros, no walks, no
+coefficient is computed.
+
+**Mass terms, content level.** For every type of extra pair (Q, u, d, e, L with H, W3, octet) the mass matrix
+between all multiplets of the type and all of the conjugate type, with vevs taken from *every* component of *every*
+Standard Model singlet of the content (no matter parity, no vacuum chosen), rules G, S, H, P, N of
+`b565_second_terms.Content.rules`, to total degree 7 (5 vevs), or 6 if a content costs more than ten minutes
+(stated). Invariance under the whole hidden group on full multiplets is imposed only for 551D40AD725A in its
+character-39 table (to degree 10, the table of the first part); elsewhere it is not, and I say so. The level-sum
+zero rule of 551d-structure is applied only if it can be called without the first code's files; otherwise not, stated.
+From the table, per content:
+- *pairs with no mass term to that degree*: number of pairs minus the structural rank of the matrix (largest
+  matching of non-empty entries);
+- *ratios forced to order one*: two masses whose matrices are 1 x 1 with the same set of vev monomials, or, for
+  larger matrices, entries of different types with the same set (listed; only the 1 x 1 case is used as a
+  constraint). "Order one" = within one decade either way, the spread of a ratio of two coefficients in law B;
+- *free*: everything else.
+
+**What is required.** One loop for the statement, as inequalities: with t_p = ln(M_s / m_p) / 2 pi,
+D_1 = D_1^0(m_S) + sum_p d1_p t_p and D_2 = D_2^0(m_S) + sum_p d2_p t_p must vanish within the band of the cut 0.5
+(coefficients of section 1 of the first part, extended to every type). For the number: the two-loop grid of the
+base, thresholds of the content at the orbifold point from `class_thresholds.py`, each pair anywhere between its
+experimental floor (2.5 TeV coloured, 1 TeV colourless) and M_s, x free; least miss by a linear programme at each
+m_S. Two readings of m_S: free (1e3.4 to 1e11.8 GeV), and at least 1e11 GeV, which is what proton dimension 5
+asks in 551D40AD725A and is used for the other contents as a common reference (their own value is not computed here).
+
+**Verdict per content, one of three kinds.**
+1. *Structurally possible*: least miss at most 0.5 with the forced ratios kept within one decade.
+2. *Needs hierarchical coefficients of N decades*: possible only if a forced ratio is opened to N decades (least N on
+   a half-decade scale up to 8). This only ranks; it sets nothing aside.
+3. *Needs a mass with no term to degree d*: a pair without mass term has to be heavy for the fit, or simply has to
+   be massive by experiment. This is a statement to degree d only, not at every degree, unless an exact rule is
+   named; none is claimed beforehand.
+For each line I state what would falsify it. **Limits known beforehand:** selection rules without the hidden-group
+projection outside 551D40AD725A; identical monomial lists mean a ratio of order one only barring a cancellation
+between two monomials; running of the pair masses not included; m_S of the proton is a proxy for the other contents.

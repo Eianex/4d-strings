@@ -8,6 +8,7 @@ m1 X.pkl CERT.json.gz NAME OUT.json [DRAWS] [LAWS] [VEVS.json]    551D40AD725A: 
                                       invariant (true g, and the N N coefficients of the draw made invariant under the odd hidden roots)
 blocks X.pkl CERT NAME [LAW SEED]                     the N N matrix block by block, as drawn and made invariant
 filling CERT DIR LAW DRAW OUT.json.gz                 a filling of s551d_checks.count (DIR: its folder of terms), to be given to m1 as LAWS
+forced CODE T.pkl BEFORE.pkl                          the drawn terms that invariance puts to zero, explained one by one
 table OUT.json M1.json ...                          the outputs of m1 in short form
 pairs T.pkl CERT.json.gz NAME OUT.json [DRAWS]        C14C91A0588D and B565D9970A05 class 18: the e and N Nbar blocks with their eaten pairs, the same way
 Invariance: for a root E that is odd under the matter parity, W = W0(phi) + N^T M(phi) N / 2 + ... is invariant to first order in N iff M(phi) (E phi) + E^T grad W0(phi) = 0 as a
@@ -296,7 +297,7 @@ def m1(path, cert, name, out, draws=6, laws="AB", vevs=None):
     import real_551d_mp as rm
 
     mp.mp.dps = 50
-    rm.ZERO = mp.mpf("1e-25")
+    rm.ZERO = mp.mpf(os.environ.get("ZERO", "1e-25"))
     rec, sy, y, _ = rm.stored(cert, name)
     if vevs:                                                             # a point of another program at the same W: json with 'v (re, im)' in the order of the fields of CERT
         q = json.load(open(vevs))
@@ -478,6 +479,7 @@ def pairs(path, cert, name, out, draws=4):
     import real_551d_mp as rm
 
     mp.mp.dps = 50
+    rm.ZERO = mp.mpf(os.environ.get("ZERO", "1e-25"))
     c = json.load(gzip.open(cert, "rt"))
     name = next(q for q in c["points"] if name in q)
     t = c["table"]
@@ -558,13 +560,104 @@ def pairs(path, cert, name, out, draws=4):
                 lower = ml[np.ix_(p.r["L"] != ph["Hu"], p.co["L"] == ph["L"])]
                 yn = np.einsum("abc,ai,b->ic", ten["yn"], rm.null(lower, 3), hu)
                 q = rm.neutral(mp.matrix(a.tolist()), mp.matrix(yn.tolist()) * mp.mpf(aw.VH) / mp.mpf(aw.MS))
-                r["neutral"] = {x: q[x] for x in ("N", "N without mass", "least pivots over the largest", "lightest N with mass, GeV (pivot)", "light states eV", "seesaw alone eV")}
+                r["neutral"] = {x: q[x] for x in ("N", "N without mass", "least pivots over the largest", "lightest N with mass, GeV (pivot)", "light states eV", "seesaw alone eV", "Dirac with the massless N, eV")}
             row[kind] = r
         res["draws"][str(seed)] = row
         print(seed, {a: [f"{z:.1e}" for z in b] for a, b in miss.items()}, flush=True)
         for a in ("published", "drawn", "invariant"):
             print("  ", a, json.dumps(row[a]), flush=True)
         json.dump(res, open(out, "w"), indent=0, default=float)
+
+
+def forced(which, path, before):
+    """Terms that were drawn and that invariance puts to zero: is that the symmetry itself, or the zeros of W and N N already taken out of the table (BEFORE: the table with them)? The whole
+    orbit of the monomial under the hidden roots is built with every component state, in the table or not, and its invariants are counted. At most about 60 terms per tensor."""
+    from collections import Counter, defaultdict
+
+    import a2cubed_51_check_rules as ru
+    import b565_degree9_solve as so
+    import b565_top_rule_true as tz
+
+    if which == "551D40AD725A":
+        import real_551d as rl
+
+        k = 7
+        d, m, p = rl.build(path, "Z0", "A0", k, show=False)
+    elif which == "C14C91A0588D":
+        import c14c_chosen as cc
+
+        k = 10
+        d, m, p = cc.setup(path, 1, 1001, k)
+    else:
+        import b565_redo as br
+
+        k = 10
+        br.law("U")
+        d, m, p = br.setup(path, 2000)
+    m.c = tz.sharp(m)
+    p.draw(np.random.default_rng(100))
+    so.cut(p, d, k)
+    c0 = p.c.astype(np.clongdouble)
+    fwd, back = links(d), []
+    for g in fwd:
+        b = defaultdict(list)
+        for i, to in g.items():
+            for j, _ in to:
+                b[j].append(i)
+        back.append(b)
+    c, x, n = phases(d)
+    ph, ids = d["phase"], [int(i) for i in d["ids"]]
+    q = -(ph["L"] + ph["Hu"]) % n
+    nu, nb = ([c.neutral[a] for a in c.by["1"] if x[a] % n == s] for s in (q, -q % n))
+    h, el = ru.legs(c, "H L")
+    leg = {"MN": [nb, nu], "ML": [[i for _, i in h], [i for _, i in el]], "yn": [[i for a, i in el if x[a] % n == ph["L"] % n], [i for a, i in h if x[a] % n == ph["Hu"] % n], nu]}
+
+    def mono(z, t):
+        name = z["names"][z["ten"][t]]
+        e = np.unravel_index(z["ent"][t], z["shape"][name]) if name != "W" else ()
+        return tuple(sorted([*(leg[name][a][i] for a, i in enumerate(e)), *(int(z["ids"][a]) for a in z["pos"][t] if a < z["n"])]))
+
+    every = lambda z: {mono(z, t) for t in np.flatnonzero(np.isin(z["ten"], [z["names"].index(a) for a in (*leg, "W")]))}  # noqa: E731
+    with open(before, "rb") as f:
+        old = every(pickle.load(f))
+    now = {a for a in every(d) if not all(i in ids for i in a)} | {tuple(sorted(ids[i] for i in np.repeat(np.arange(d["n"]), r))) for r, z in zip(np.asarray(m.x), m.c, strict=True) if z != 0}
+    for nm, tie in zip(("MN", "HL"), ties(d, m, k), strict=True):
+        c1, stat = tie(c0)[0], Counter()
+        bad = [t for t in tie.t if abs(c1[t]) < 1e-20 and abs(c0[t]) > 0]
+        for t in bad[:: max(1, len(bad) // 60)]:
+            m0 = mono(d, t)
+            s, todo, out = {m0: 0}, [m0], {}
+            while todo:
+                a = todo.pop()
+                for r, g in enumerate(fwd):
+                    for u, i in enumerate(a):
+                        for j, _ in g.get(i, ()):
+                            o = (r, tuple(sorted((*a[:u], j, *a[u + 1:]))))
+                            if o not in out:
+                                out[o] = len(out)
+                                for u2, j2 in enumerate(o[1]):
+                                    for i2 in back[r].get(j2, ()):
+                                        z = tuple(sorted((*o[1][:u2], i2, *o[1][u2 + 1:])))
+                                        if z not in s:
+                                            s[z] = len(s)
+                                            todo.append(z)
+            big = np.zeros((max(len(out), 1), len(s)))
+            for a, col in s.items():
+                for r, g in enumerate(fwd):
+                    for u, i in enumerate(a):
+                        for j, z in g.get(i, ()):
+                            big[out[(r, tuple(sorted((*a[:u], j, *a[u + 1:]))))], col] += float(z)
+            w, v = np.linalg.eigh(big.T @ big)
+            inv = v[:, w < 1e-9]
+            if not inv.size or np.abs(inv[0]).max() < 1e-7:
+                stat["zero by the symmetry"] += 1
+                continue
+            gone = [s[a] for a in s if a in old and a not in now]
+            if gone:
+                w, v = np.linalg.eigh(inv[gone].T @ inv[gone])
+                inv = inv @ v[:, w < 1e-9]
+            stat["zero because partners in the same invariant are zeros already taken out" if not inv.size or np.abs(inv[0]).max() < 1e-7 else "not explained"] += 1
+        print(which, nm, "terms", len(tie.t), "put to zero", len(bad), "looked at", dict(stat), flush=True)
 
 
 def table(dest, *files):
@@ -576,8 +669,8 @@ def table(dest, *files):
             os.path.basename(s): {k: {"N without mass": r[k]["N without mass"], "Dirac eV": [float(f"{z:.4g}") for z in r[k]["Dirac eV"]], "light eV": [float(f"{z:.4g}") for z in r[k]["light eV"]], "seesaw eV": [float(f"{z:.3g}") for z in r[k]["seesaw eV"]],
                       "lightest massive N GeV": r[k]["lightest massive N GeV"], "|M g|": float(f"{max(r[k]['|M g| / |M| |g|']):.2g}"), "13": r[k]["13"]} for k in ("published", "complement", "drawn", "invariant")} for s, r in d["draws"].items()}}
     with open(dest, "w") as h:
-        json.dump(out, h, indent=0)
+        json.dump(out, h, separators=(",", ":"))
 
 
 if __name__ == "__main__":
-    {f.__name__: f for f in (toy, programs, m1, blocks, filling, pairs, table)}[sys.argv[1]](*sys.argv[2:])
+    {f.__name__: f for f in (toy, programs, m1, blocks, filling, pairs, forced, table)}[sys.argv[1]](*sys.argv[2:])

@@ -1,5 +1,7 @@
 # SU(3)⁷: de la ruptura a un vacío
 
+> **Nota de integración (26 de diciembre de 2026).** El SU(3) oculto no es puro: lleva un adjunto quiral P_Z sin masa a todo grado (b = 6, no 9), con dirección plana propia, no contada entre las cuatro.
+
 Tarea `su3-7-vacuum`, `opus-5.5-high` (Opus 5.6), 26 de diciembre de 2026. IDs propuestos R7960 a R7969 (solo propuestas). Sin PR.
 Lectura CNcNNW: color = diag(Y1, Y3bar), fuerza débil en X3, parte derecha en X1, familias = triplete de X2, hipercarga 6Y = (4,−2,−2) en X1 y (−1,−1,2) en X3.
 

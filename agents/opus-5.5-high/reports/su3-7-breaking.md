@@ -1,5 +1,7 @@
 # Ruptura de SU(3)⁷ al grupo del Modelo Estándar
 
+> **Corrección (26 de diciembre de 2026, integración 19).** `su3-7-vacuum.md` calcula los términos cúbicos: det E_i y P_iE_iF_i son cero exacto. Los puntos de R7944 y R7945 son ceros de un W de juguete, no vacíos del modelo, y la regla R de R7947 está mal. El punto especial es exacto solo hasta grado 13.
+
 Tarea `su3-7-breaking`, `opus-5.5-high` (Opus 5.6), 26 de diciembre de 2026. IDs propuestos R7940 a R7947 (solo propuestas). Sin PR.
 Los criterios se subieron antes de calcular (primer commit de la rama) y están al final sin cambios. Un autor, nadie lo ha revisado.
 

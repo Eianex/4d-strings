@@ -1,5 +1,7 @@
 # 551D40AD725A: can the vacuum itself generate the masses that unification needs?
 
+> **Integration note (26 December 2026).** The dimension-5 proton scale here depends on arbitrary phases chosen by the solver (up to 0.22 decades at the known points; `551d-joint.md`). No verdict changes.
+
 **Correction, 26 December 2026.** Every "certified" V of this report was computed with the coefficients of W rounded to
 16 digits by my reader (`local-551d-levers.md`, A5.0, R7830). The points checked again there keep all their verdicts
 after a shift of 1e-16; the points of this report were not redone.

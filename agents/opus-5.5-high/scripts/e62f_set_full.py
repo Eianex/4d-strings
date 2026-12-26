@@ -13,6 +13,7 @@ import json
 import sys
 import time
 
+import goldstone as gs
 import numpy as np
 from e62f_set_rules import Half, guard, memory
 from e62f_set_search import Problem
@@ -211,7 +212,7 @@ def report(p, x, m):
     r["down"] = sv(np.einsum("ijk,k->ij", m["down"], hd))
     g = np.array([x[i] for i in p.part])  # partner fields of the eaten doublet
     y = np.einsum("ijk,k->ij", m["lep"], hd)
-    y = y - np.outer(g, g.conj() @ y) / (np.abs(g) ** 2).sum()
+    y = gs.clear(y, g)
     r["leptons with the extra e"] = sv(np.vstack([y, m["e0"]]))
     return r
 

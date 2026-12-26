@@ -27,6 +27,7 @@ import a2cubed_alist_ceiling as ce
 import a2cubed_alist_walk as aw
 import a2cubed_b8_walk as bw
 import a2cubed_filters_all as al
+import goldstone as gs
 import numpy as np
 
 U = 432
@@ -233,9 +234,7 @@ class Phys:
         # neutrinos
         n, gold = t["MN"] + t["MN"].T, [x for a in d["vec N"] if np.linalg.norm(x := a @ v) > 1e-9]
         out["odd vectors with mass"] = len(gold) == len(d["vec N"]) and (not gold or int((np.linalg.svd(np.array(gold), compute_uv=False) > 1e-9).sum()) == len(gold))
-        p = np.linalg.svd(np.array(gold))[2] if gold else np.eye(len(n))
-        r = np.linalg.matrix_rank(np.array(gold), 1e-9) if gold else 0
-        p = p[r:].conj().T                                              # N orthogonal to the eaten ones
+        p = gs.rest(gold, len(n))                                        # N orthogonal to the eaten ones: sum conj(g_i) x_i = 0 (until 26 Dec 2026: conj(g); GOLDSTONE=old)
         n = p.T @ n @ p
         yn = np.einsum("abc,ai,b->ic", t["yn"], ll, hu) @ p
         q, s, b = np.linalg.svd(n)
@@ -302,7 +301,7 @@ def brief(r):
 def setup(path, k=0, tuned=False):
     with open(path, "rb") as h:
         d = pickle.load(h)
-    d["cubic"] = aw.one_top(d)
+    d["cubic"] = aw.one_top(gs.signs(d))
     m = aw.Pot(d, int(k) or min(d["kw"], 8))
     p = Phys(d, m, tuned)
     bw.PAIRS = {q: None for q in d["kinds"]}

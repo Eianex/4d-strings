@@ -331,5 +331,266 @@ def neutral(cert_path, out, dest, draws="6"):
     print(json.dumps({k: v for k, v in res.items() if k != "laws"}, indent=1))
 
 
+# ---------------------------------------------------------------- everything in the cost (fifth part)
+class Fast:
+    """The per-draw part of s551d_checks.count in double precision (no neutral sector): pair masses, mu, top, Yukawas, proton dimension 5 and 6."""
+
+    def __init__(self, cert_path, out):
+        _, _, _, _, rows, shape, par, _, keep, _, deg, exact = s.load_tensors(cert_path, out)
+        keep = keep.copy()
+        keep[list(u.DROP)] = False
+        ok = lambda a: deg[a] <= 7 and keep[a] and (deg[a] > 4 or abs(np.nan_to_num(exact[a])) > 1e-9)  # noqa: E731
+        self.sel = np.array([a for a in range(len(rows)) if ok(a)])
+        self.nrows, self.shape, self.par = len(rows), shape, par
+        self.nm = [rows[a][0] for a in self.sel]
+        self.ent = [tuple(int(t) for t in np.unravel_index(rows[a][1], shape[rows[a][0]])) for a in self.sel]
+        self.pos = np.array([list(rows[a][4]) + [N] * (5 - len(rows[a][4])) for a in self.sel], int)
+        self.fix = np.array([exact[a] if deg[a] <= 4 else np.nan for a in self.sel])
+        self.c6 = [k for k, a in enumerate(self.sel) if rows[a][0] in ("Moctet", "MW3") and tuple(rows[a][4]) == u.IB]
+        self.top = [int(np.unravel_index(e, shape["yu"])[2]) for a, (n, e, k, _fl, _row) in enumerate(rows) if n == "yu" and k == 0 and abs(np.nan_to_num(exact[a])) > 1e-9][0]
+        with gzip.open(Path(out) / "check_terms.json.gz", "rt", encoding="utf8") as h:
+            tt = json.load(h)
+        l2, r2 = tt["legs"], tt["rows"]
+        self.sh2 = {t_: tuple(len(a) for a in l2[t_]) for t_ in l2}
+        tab, f62 = s.exact_table(), np.array(bt.setup(cert_path)[2])
+        self.n2 = len(r2)
+        sel2, ent2, pos2, fix2, nm2 = [], [], [], [], []
+        for a, (n, e, k, _fl, kp, row) in enumerate(r2):
+            d = len(self.sh2[n]) + k
+            if n not in ("A", "Ap", "B", "Bp", "F", "R") or d > 7 or not kp:
+                continue
+            idx = tuple(int(t_) for t_ in np.unravel_index(e, self.sh2[n]))
+            ex = np.nan
+            if d <= 4:
+                ex = tab.get(tuple(sorted([l2[n][q][i][1] for q, i in enumerate(idx)] + f62[row].tolist())), np.nan)
+                if not abs(np.nan_to_num(ex)) > 1e-9:
+                    continue
+            sel2.append(a)
+            ent2.append(idx)
+            pos2.append(list(row) + [N] * (5 - len(row)))
+            fix2.append(ex)
+            nm2.append(n)
+        self.sel2, self.ent2, self.pos2, self.fix2, self.nm2 = np.array(sel2), ent2, np.array(pos2, int), np.array(fix2), nm2
+
+    def coefs(self, law, dr):
+        """The coefficients of draw dr of s551d_checks.count (same generator, same order), with the computed octet/W3 coefficient."""
+        rng = u.RNG(7740 + dr)
+        u1, phase = rng.uniform(0, 1, self.nrows), rng.uniform(0, 2 * np.pi, self.nrows)
+        u2, ph2 = rng.uniform(0, 1, self.n2), rng.uniform(0, 2 * np.pi, self.n2)
+        md = (lambda x: 0.5 + x) if law == "A" else (lambda x: 3.0 ** (2 * x - 1))
+        co = np.where(np.isnan(self.fix), (md(u1) * np.exp(1j * phase))[self.sel], self.fix)
+        co[self.c6] = C6
+        co2 = np.where(np.isnan(self.fix2), (md(u2) * np.exp(1j * ph2))[self.sel2], self.fix2)
+        return co, co2
+
+    def eval(self, v, cc):
+        co, co2 = cc
+        ve = np.append(v, 1.0)
+        val = co * ve[self.pos].prod(1)
+        ten = {t_: np.zeros(self.shape[t_], complex) for t_ in self.shape}
+        for k, nm in enumerate(self.nm):
+            ten[nm][self.ent[k]] += val[k]
+        val2 = co2 * ve[self.pos2].prod(1)
+        t2 = {t_: np.zeros(self.sh2[t_], complex) for t_ in ("A", "Ap", "B", "Bp", "F", "R")}
+        for k, nm in enumerate(self.nm2):
+            t2[nm][self.ent2[k]] += val2[k]
+        out, light, fam = {}, {}, {}
+        for name, typ in (("MQ", "Q"), ("Md", "d"), ("Me", "e"), ("ML", "L")):
+            bl = s.blocks(self.par, name)
+            fp = next(p for p, (r, c_) in bl.items() if len(c_) - len(r) == 3)
+            fam[typ] = fp
+            r, c_ = bl[fp]
+            m = []
+            if len(r):
+                _, sv, vh = np.linalg.svd(ten[name][np.ix_(r, c_)])
+                light[typ] = (c_, vh[len(r):].conj().T)
+                m = sv.tolist()
+            else:
+                light[typ] = (c_, np.eye(3))
+            r2_, c2_ = bl[1 - fp]
+            if name == "ML":
+                uu, sv, vh = np.linalg.svd(ten[name][np.ix_(r2_, c2_)])
+                hd, hu = (c2_, vh[-1].conj()), (r2_, uu[:, -1].conj())
+                out["mu"] = float(sv[-1] * s.MS)
+                out["top weight"] = float(abs(hu[1][list(r2_).index(self.top)]) ** 2) if self.top in r2_ else 0.0
+                m += sv[:-1].tolist()
+            elif len(r2_):
+                m += np.linalg.svd(ten[name][np.ix_(r2_, c2_)], compute_uv=False).tolist()
+            out[typ] = np.sort(np.array(m)) * s.MS
+        out["W3"], out["octet"] = np.abs(2 * ten["MW3"]).ravel() * s.MS, np.abs(2 * ten["Moctet"]).ravel() * s.MS
+        ucol = np.flatnonzero(self.par["yu"][1] == np.bincount(self.par["yu"][1]).argmax())
+        (qc, lq), (dc, ld), (ec, le_), (lc, ll) = light["Q"], light["d"], light["e"], light["L"]
+        yu = np.einsum("abk,ai,k->ib", ten["yu"][np.ix_(qc, ucol, hu[0])], lq, hu[1])
+        yd = np.einsum("abk,ai,bj,k->ij", ten["yd"][np.ix_(qc, dc, hd[0])], lq, ld, hd[1])
+        ye = np.einsum("abk,ai,bj,k->ij", ten["ye"][np.ix_(lc, ec, hd[0])], ll, le_, hd[1])
+        rot = {}
+        for nm, y in (("yu", yu), ("yd", yd), ("ye", ye)):
+            a_, sv_, b_ = np.linalg.svd(y)
+            od = np.argsort(sv_)
+            out[nm] = np.sort(sv_)[-3:]
+            rot[nm] = (a_[:, od].conj(), b_[od].conj().T)
+        rr, c_ = s.blocks(self.par, "Md")[1 - fam["d"]]
+        ua, st, vbh = np.linalg.svd(ten["Md"][np.ix_(rr, c_)])
+        order = np.argsort(st)
+        ua, st, vbh = ua[:, order], st[order], vbh[order]
+        a_t = t2["A"] + t2["A"].transpose(1, 0, 2) * (1 - np.eye(3))[:, :, None]
+        f_t = t2["F"] + t2["F"].transpose(1, 0, 2, 3) * (1 - np.eye(3))[:, :, None, None]
+        zz = {"A": np.einsum("abd,ds->abs", a_t, ua.conj()), "Ap": np.einsum("ued,eb,ds->ubs", t2["Ap"], le_, ua.conj()), "B": np.einsum("qld,la,sd->qas", t2["B"], ll, vbh.conj()),
+              "Bp": np.einsum("ucd,ca,sd->uas", t2["Bp"], ld, vbh.conj()), "F": np.einsum("abcl,lm->abcm", f_t, ll), "R": np.einsum("uvde,da,eb->uvab", t2["R"], ld, le_), "S": np.maximum(st, 1e-15),
+              "qu": rot["yu"][0], "ur": rot["yu"][1], "dr": rot["yd"][1], "le": rot["ye"][0], "er": rot["ye"][1]}
+        p5, p6, _ = ck.proton(zz)
+        out["need"], out["p6"] = 10 + p5 / 2, p6
+        return out
+
+
+MARGIN = 0.05
+
+
+def judge(o, fa, free_mu):
+    """Violations (forces in 1/alpha, the others in decades) and the items, with one m_S of the grid for forces, dimension 5 and mu. o: output of Fast.eval or the same numbers from count."""
+    p6_ = {t_: np.asarray(o[t_], float) for t_ in u.T6}
+    lms = np.log10(ck.FMS)
+    viol = {}
+    floors = min(float(np.log10(p6_[t_].min() / u.FLOOR[t_])) for t_ in u.T6)
+    viol["8 pairs"] = max(0.0, -floors) + max(0.0, 6.0 - float(np.log10(p6_["octet"].min())))
+    mj = np.abs(ck.total(fa, p6_)).max(2).min(0) if floors > -50 else np.full(len(lms), 9.0)          # least miss over x at each m_S
+    need, lmu = float(o["need"]), float(np.log10(max(o["mu"], 1e-300)))
+    lo = max(need, lmu) if not free_mu else need
+    ok = lms >= lo - 1e-9
+    if ok.any():
+        j = int(np.flatnonzero(ok)[np.argmin(mj[ok])])
+        viol["4-5 forces"], ms_used = max(0.0, float(mj[j]) - 0.5 + MARGIN), float(lms[j])
+        short = 0.0
+    else:
+        j = len(lms) - 1
+        viol["4-5 forces"], ms_used, short = max(0.0, float(mj[j]) - 0.5 + MARGIN), float(lms[j]), lo - float(lms[-1])
+    viol["6 dimension 5"] = max(0.0, need - 12.0) + (max(0.0, need - float(lms[-1])) if need > lmu or free_mu else 0.0)
+    viol["3 mu"] = 0.0 if free_mu else max(0.0, lmu - max(float(lms[-1]), 0)) if short and lmu >= need else 0.0
+    viol["7 dimension 6"] = max(0.0, float(o["p6"]) + MARGIN)
+    up, dn, lep = (np.asarray(o[k], float) for k in ("yu", "yd", "ye"))
+    lg = lambda a, b: float(np.log10(max(a, 1e-300) / max(b, 1e-300)))  # noqa: E731
+    viol["9 top"] = max(0.0, -lg(up[2] * o["top weight"] ** 0.5, 0.4)) + max(0.0, -lg(up[2], 0.4))
+    viol["10 up"] = max(0.0, lg(up[1], 0.03 * up[2])) + max(0.0, lg(up[0], 1e-3 * up[2])) + max(0.0, -lg(up[0], 1e-7 * up[2]))
+    viol["11 bottom/top"] = max(0.0, -lg(dn[2], 1e-3 * up[2])) + max(0.0, lg(dn[2], 0.6 * up[2]))
+    viol["12 tau/bottom"] = max(0.0, -lg(lep[2], 0.1 * dn[2])) + max(0.0, lg(lep[2], 10 * dn[2]))
+    viol = {k: min(v_, 30.0) for k, v_ in viol.items()}
+    items = {"3": bool(not free_mu and lmu <= ms_used + 1e-9), "4-5": bool(mj[j] <= 0.5 and not short), "6": bool(need <= min(12.0, ms_used + 1e-9)), "7": bool(o["p6"] <= 0), "8": viol["8 pairs"] == 0,
+             "9": bool(up[2] * o["top weight"] ** 0.5 >= 0.4 and up[2] >= 0.4), "10": bool(up[2] > 0 and up[1] <= 0.03 * up[2] and 1e-7 * up[2] <= up[0] <= 1e-3 * up[2]),
+             "11": bool(1e-3 <= dn[2] / max(up[2], 1e-300) <= 0.6), "12": bool(dn[2] > 0 and 0.1 <= lep[2] / dn[2] <= 10)}
+    cost = 2 * viol["4-5 forces"] + 2 * short + sum(v_ for k, v_ in viol.items() if k != "4-5 forces")
+    return cost, items, {"miss at the m_S used": float(mj[j]), "log10 m_S used": ms_used, "need": need, "log10 mu": lmu, "p6": float(o["p6"]), "violations": viol}
+
+
+def descend2(z, cost, v, iters, rng):
+    """Local descent of cost(v) on the zero set: gradient steps by finite differences along the flat directions, and random flat steps."""
+    f = cost(v)
+    b = flat(z, v, 1e-6)
+    for it in range(iters):
+        if it % 15 == 0 and b.shape[1]:
+            eps = 1e-6
+            gr = np.array([(cost(v + eps * (b[:N, k] + 1j * b[N:, k])) - f) / eps for k in range(b.shape[1])])
+            trial = [(sz, -(b @ gr) / np.linalg.norm(gr)) for sz in (0.1, 0.03, 0.01, 0.003, 0.001, 3e-4, 1e-4)] if np.isfinite(gr).all() and np.linalg.norm(gr) > 0 else []
+        else:
+            d = b @ rng.normal(size=b.shape[1])
+            trial = [(10 ** rng.uniform(-4, -1), d / np.linalg.norm(d))]
+        for sz, d in trial:
+            w, _, ok = z.solve(v + sz * (d[:N] + 1j * d[N:]), tol=2e-15, iters=25)
+            if not ok or np.abs(w).max() > u.BOUND:
+                continue
+            g = cost(w)
+            if g < f - 1e-9:
+                v, f = w, g
+                b = flat(z, v, 1e-6)
+                break
+        if f == 0:
+            break
+        bt.guard()
+    return v, f
+
+
+def w_of(z):
+    return {"monomials (exponents of the 62 fields, sparse: [[position, power], ...])": z.cert["W"]["exponents"], "coefficients (re, im) as stored in the certificate": z.cert["W"]["coefficients"]}
+
+
+def pareto(cert_path, out, thr, a2_path, dest, draws="4", iters="250"):
+    import mpmath as mp
+
+    draws, iters = int(draws), int(iters)
+    z, names, w = start(cert_path, out)
+    rule = json.loads((Path(__file__).resolve().parents[1] / "data" / "s551d_levers_zero_rule.json").read_text())
+    u.DROP.update(r[0] for r in rule["rows"] if r[5] == "zero")
+    fast = Fast(cert_path, out)
+    cnt = u.Count(cert_path, out)
+    fa = ck.base_grid(2) - u.thr_shift(thr)
+    v0 = z.v0
+    a2 = np.array([complex(float(a), float(b)) for a, b in json.loads(Path(a2_path).read_text())["v (re, im), 45 digits"]])
+    off_s = np.flatnonzero(v0 == 0)
+    off_o = sorted({names.index(n) for n in FORCED} | {i for i in range(N) if abs(z.q[i] @ w) > 1e-9})
+    all_cc = {(law, dr): fast.coefs(law, dr) for law in ("A", "B") for dr in range(draws)}
+    # control of the double-precision copy against count, stored point, draw 0 of law A
+    o_c = cnt.run(None, 1, 0, "A", False)
+    o_f = fast.eval(v0, all_cc[("A", 0)])
+    ctl = {"need": [o_c["need"], o_f["need"]], "p6": [o_c["consistent"]["p6"], o_f["p6"]], "mu GeV": [o_c["mu GeV"], o_f["mu"]], "y_t": [o_c["yu"][2], float(o_f["yu"][2])], "up/top": [o_c["yu"][0] / o_c["yu"][2], float(o_f["yu"][0] / o_f["yu"][2])],
+           "tau/bottom": [o_c["ye"][2] / o_c["yd"][2], float(o_f["ye"][2] / o_f["yd"][2])], "lightest d": [min(o_c["d"]) * s.MS, float(o_f["d"].min())], "top weight": [o_c["top weight"], o_f["top weight"]]}
+    say("control, count against the double-precision copy:", json.dumps(ctl))
+    assert all(abs(a - b) <= 1e-5 * max(abs(a), abs(b), 1e-30) or abs(a - b) < 1e-6 for a, b in ctl.values()), "the double-precision copy does not reproduce count"
+    res = {"label": "W real to degree 5, degree-7 point of 551d-real @ d30f8c98", "zero-rule terms removed from the mass lists": len(u.DROP), "control of the double-precision copy (count, copy)": ctl, "fields": names,
+           "W": w_of(z), "points": []}
+    b0 = abs(np.prod(v0[list(u.IB)]))
+    for law in ("A", "B"):
+        for dr in range(draws):
+            cc = all_cc[(law, dr)]
+            for mode, off in (("S", off_s), ("O", off_o)):
+                set_off(z, off)
+                for ver, free_mu in (("M1: mu below m_S", False), ("M2: mu free, one more chosen number", True)):
+                    rng = u.RNG(7830 + 100 * dr + (law == "B") * 10 + (mode == "O") * 2 + free_mu)
+
+                    def cost(v, cc=cc, free_mu=free_mu):
+                        try:
+                            return judge(fast.eval(v, cc), fa, free_mu)[0]
+                        except np.linalg.LinAlgError:
+                            return 1e9
+
+                    starts = [("A2", a2), ("stored point", v0)]
+                    v1, fr, _, _ = u.lower_b(z, v0, 10.0**13.7 / s.MS / 2 / abs(C6), u.IB[2])
+                    if fr == 1:
+                        starts.append(("line, octet at 1e13.7 GeV", v1))
+                    bf = flat(z, a2, 1e-6)
+                    for k in range(3):
+                        d = bf @ rng.normal(size=bf.shape[1])
+                        wv, _, ok = z.solve(a2 + 0.1 * (d[:N] + 1j * d[N:]) / np.linalg.norm(d), tol=2e-15, iters=40)
+                        if ok and np.abs(wv).max() <= u.BOUND:
+                            starts.append((f"A2 displaced {k}", wv))
+                    best = None
+                    for tag, vs in starts:
+                        v, f = descend2(z, cost, vs, iters, rng)
+                        if best is None or f < best[1]:
+                            best = (v, f, tag)
+                    v = best[0]
+                    x, pot = z.certify(v, beta=complex(np.prod(v[list(u.IB)])))
+                    xd = np.array([complex(t_) for t_ in x])
+                    o1 = cnt.run(x, 1, dr, law, True)
+                    io = u.items_of(o1, fa, fast.eval(xd, cc))
+                    of = {t_: io["pairs"][t_] for t_ in u.T6} | {"need": o1["need"], "mu": o1["mu GeV"], "p6": o1["consistent"]["p6"], "yu": o1["yu"], "yd": o1["yd"], "ye": o1["ye"], "top weight": o1["top weight"]}
+                    c_mp, items, info = judge(of, fa, free_mu)
+                    nu = o1["consistent"]
+                    nuv = max(nu["nu eV"][-1] if nu["nu eV"] else 0, nu["Dirac eV"])
+                    items["13"] = bool(0.03 <= nuv <= 0.5)
+                    share = np.mean([[b_ for b_ in judge(fast.eval(xd, all_cc[k]), fa, free_mu)[1].values()] for k in all_cc], 0)
+                    mp.mp.dps = 50
+                    pt = {"law": law, "draw": dr, "set": mode, "version": ver, "best start": best[2], "cost in the search": best[1], "cost in 40 digits": c_mp, "V in 50 digits": pot, "certified (V < 1e-50)": bool(pot < 1e-50),
+                          "items with one m_S (3, 4-5, 6, 7, 8, 9, 10, 11, 12, 13)": items, "passed of 3 to 12": int(sum(v_ for k, v_ in items.items() if k != "13")), "chosen numbers": 4 if free_mu else 3, "numbers": info,
+                          "share of the draws in which each item passes at this point (3 to 12, double precision)": dict(zip(list(items)[:9], share.round(3).tolist(), strict=True)),
+                          "items of the base definition": io["items"], "ratios": io["ratios"], "pairs log10 GeV": io["pairs log10 GeV"], "N without mass": nu["N without mass"], "Dirac eV": nu["Dirac eV"], "seesaw nu eV": nu["nu eV"],
+                          "lightest massive N GeV": nu["lightest massive N GeV"], "largest vev": float(np.abs(xd).max()), "distance from the stored point": float(np.linalg.norm(xd - v0)), "fields on": int((np.abs(xd) > 0).sum()),
+                          "|b| over the stored |b|": float(abs(np.prod(xd[list(u.IB)])) / b0), "vevs that changed by more than a factor 2": {names[i]: [float(abs(v0[i])), float(abs(xd[i]))] for i in range(N) if abs(xd[i]) > 0 and not 0.5 < abs(xd[i]) / max(abs(v0[i]), 1e-300) < 2},
+                          "v (re, im), 45 digits": [[mp.nstr(mp.re(t_), 45), mp.nstr(mp.im(t_), 45)] for t_ in x]}
+                    res["points"].append(pt)
+                    say(law, dr, mode, ver[:2], "start", best[2], "cost", round(best[1], 3), round(c_mp, 3), "V", f"{pot:.1e}", "items", "".join(str(int(b_)) for b_ in items.values()), "miss", round(info["miss at the m_S used"], 3), "mS", info["log10 m_S used"],
+                        "need", round(info["need"], 2), "mu", round(info["log10 mu"], 2), "p6", round(info["p6"], 2), "Dirac", f"{nu['Dirac eV']:.2e}")
+                    Path(dest).write_text(json.dumps(res, default=float) + "\n", encoding="utf8", newline="\n")
+    say("pareto done")
+
+
 if __name__ == "__main__":
-    {"rules": rules, "search": search, "neutral": neutral}[sys.argv[1]](*sys.argv[2:])
+    {"rules": rules, "search": search, "neutral": neutral, "pareto": pareto}[sys.argv[1]](*sys.argv[2:])

@@ -162,3 +162,24 @@ Variante *signo*: además y·Tr q < 0, necesario para D = 0. Variante *todos los
 - Donde valga, H_u protegido y d pesados son incompatibles a todo orden: ese contenido queda cerrado para la puerta holomorfa.
 
 **Pregunta 3:** Φ = 0 en 2790 y A6. Si falla, el teorema no se aplica allí.
+
+# Tercera parte: qué queda por hacer, escrito antes de calcular (2026-12-26)
+
+Sigo yo (Opus 5.6); la otra sesión paró. IDs R7893 a R7899. M1 = 551D40AD725A, M2 = 0D0A9B9832EE, M6 = E16B8B00F3E2.
+Leído: secciones 200 a 243 de la nota, `mu-nogo-check`, `zero-scan`, `parity-ceiling`, `plane-exchange`, `z4r-e16b`, `z3xz6-2790`, los criterios y programas subidos de `generic-count` y #857.
+
+**La pregunta de la clase A₂³ ya está contestada: sí caben juntos.** R7370 da 72 de 205 contenidos con μ = 0 a todo orden, todos los pares con masa, rangos 3, 3, 3 y D = 0. R7384 lo da además con una simetría R exacta (W → −W) en M6 y en el contenido 10.
+Por eso no termino el programa entero de la primera parte ni el barrido «todo emparejamiento» de los 169: buscaban una imposibilidad que no existe.
+
+**Lo que nadie ha contestado y sí hago:**
+
+1. **M2.** `zero-scan` se quedó en up de rango 2 en 60 s, y `parity-ceiling` en 2, 1, 1 con paridad. ¿Es M2 una excepción? Búsqueda más larga, sin paridad y con ella.
+2. **Z₃ × Z₆ (2790 (2, 0), A6 (0, 0), A6 (1, 2)).** Solo hay respuesta con paridad y H_u puro. Falta sin paridad y con H_u mezcla.
+3. **Una condición necesaria que cubra las mezclas**, para que «imposible» signifique algo. Si μ = 0 a todo orden, ningún emparejamiento completo H_u × L existe. Tomo la pareja (h, j) que sobra con menos vevs.
+   Con ella, un covector Y con Y·(h + j) > 0, Y ≥ 0 en los vevs y Y·Tr q < 0 obliga a: emparejar todo lo demás con carga ≤ 0, y matrices up con h y down y leptones con j, también ≤ 0. Es un solo programa con h, j e Y libres. «Imposible» excluye la protección por covector para *cualquier* conjunto de vevs, mezclas incluidas. No excluye un hueco.
+4. **Segundo código** para los certificados de `zero-scan` (R7370 dice «sin comprobar por otro código»): productos, covectores y D = 0 en enteros.
+5. **F = 0 para coeficientes generales** en los conjuntos completos que salgan en M2, con la prueba de rango de `parity-ceiling`.
+
+**Qué cambia en los criterios viejos.** Los rangos se cuentan con la regla N y el momento derecho completo. Los ceros exactos de `coefficient-rule` pueden quitar términos: se dice dónde se han impuesto. Los números elegidos y los pares ligeros no descartan nada. No hay sorteos de coeficientes ni puntos numéricos; «permitido» no es «distinto de cero».
+**Predicciones.** (1) M2 se completa sin paridad; con paridad, no lo sé. (2) 2790 sigue imposible sin paridad para el H_u del top puro, y con mezcla lo decide el programa. (3) La F general falla en la mayoría de los conjuntos completos.
+**Fin:** cuatro horas, o cuando los cinco puntos tengan respuesta o un «abierto» con motivo.

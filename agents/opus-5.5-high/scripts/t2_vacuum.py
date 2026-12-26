@@ -121,3 +121,64 @@ class Model:
         """Is W (or, for a neutral x, W - x) in the lattice of S and the roots?  False = no such term of any degree."""
         h = hnf([self.v[i] for i in S] + self.R)
         return member(h, self.W), [x for x in self.ne if x not in set(S) and member(h, [a - b for a, b in zip(self.W, self.v[x], strict=True)])]
+
+
+def rep(h, v):
+    """Canonical representative of v modulo the lattice with echelon basis h."""
+    v = list(v)
+    for p in h:
+        c = next(j for j, x in enumerate(p) if x)
+        k = v[c] // p[c]
+        v = [a - k * b for a, b in zip(v, p, strict=True)]
+    return tuple(v)
+
+
+def content(m, S, kinds=None):
+    """Pairs massless to every degree, class by class, for any coefficients: fields of one kind split into classes modulo the lattice of S and the
+    picture-changing roots; class c of X pairs only with one class of the conjugate kind; Goldstones (broken roots with that Standard Model charge) out.
+    Returns {highest-weight label: [(number of X, number of conjugates) in every block, Goldstones removed]}."""
+    h = hnf([m.v[i] for i in S] + m.R)
+    out, seen = {}, set()
+    for x in sorted({x for x in m.lab if any(x) and x[0] >= 0 and x[1] >= 0 and x[2] >= 0}):
+        neg = tuple(-a for a in x)
+        conj = (x[1], x[0], x[2], -x[3])
+        if conj in seen:
+            continue
+        seen.add(x)
+        blocks = defaultdict(lambda: [0, 0, [], []])
+        for i in m.by[x]:
+            b = blocks[rep(h, m.v[i])]
+            b[0] += 1
+            b[2].append(i)
+        for j in m.by.get(neg, []):
+            b = blocks[rep(h, [w - a for w, a in zip(m.W, m.v[j], strict=True)])]
+            b[1] += 1
+            b[3].append(j)
+        for r, lb in zip(m.gauge, m.glab, strict=True):
+            if lb == x:
+                blocks[rep(h, r)][0] -= 1
+            if lb == neg:
+                blocks[rep(h, [w - a for w, a in zip(m.W, r, strict=True)])][1] -= 1
+        out[x] = dict(blocks)
+    return out
+
+
+def summary(m, S):
+    """{label: (X left, conjugates left)} massless to every degree."""
+    r = {}
+    for x, bl in content(m, S).items():
+        if x == tuple(-a for a in x) or (x[0] == x[1] == 0 and x[3] == 0):  # self-conjugate doublets: blocks pair among themselves
+            h = hnf([m.v[i] for i in S] + m.R)
+            weak = m.weak if x[2] else [0] * 32
+            cls = defaultdict(int)
+            for i in m.by[x]:
+                cls[rep(h, m.v[i])] += 1
+            tot = 0
+            for c, n in cls.items():
+                i = next(i for i in m.by[x] if rep(h, m.v[i]) == c)
+                o = rep(h, [w - a + b for w, a, b in zip(m.W, m.v[i], weak, strict=True)])  # partner class, highest weight
+                tot += (n % 2) if o == c else max(0, n - cls.get(o, 0))
+            r[" ".join(map(str, x))] = (tot, tot)
+            continue
+        r[" ".join(map(str, x))] = (sum(max(0, b[0] - b[1]) for b in bl.values()), sum(max(0, b[1] - b[0]) for b in bl.values()))
+    return r

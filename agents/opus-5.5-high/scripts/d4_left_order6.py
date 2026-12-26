@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 r"""Left automorphisms of order 6 in the family of glued A2 / E6 / E8 lattices (task d4-left-order6).
 
 Family (as in origin_551d.py family): m compact right A2 planes, D = 10 - 2m, left lattice L even of
@@ -16,8 +17,9 @@ eigenvalues 1 (the transverse spacetime directions).
   shapes OUT         step A, no code: every distribution of the blocks in cycles, all shapes, for each
                      lattice type of the family; step B: which signed permutations keep some code
   sixa OUT           every realisation of 1^2 2^2 3^2 6^2: codes, fixed and coinvariant lattice, charges
-  match              vacuum level matching of the realised shapes against right rotations
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE classes | shapes OUT | sixa OUT | match
+  compact SRC OUT    small version of the output of sixa (the one stored in data/)
+  match SRC OUT      left vacua of the realised shapes (SRC = output of shapes)
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE classes | shapes OUT [N] | sixa OUT
 Exact integer / rational arithmetic throughout (floats only inside al.short, whose output is rechecked).
 """
 
@@ -457,7 +459,10 @@ class Model:
         binv = np.linalg.inv(self.basis.astype(float))
         img = self.basis @ self.g @ binv
         assert np.abs(img - np.round(img)).max() < 1e-7, "g does not keep the lattice"
-        p, self.proj6 = np.eye(self.rank, dtype=np.int64), np.zeros((self.rank, self.rank), np.int64)
+        p, self.proj6 = (
+            np.eye(self.rank, dtype=np.int64),
+            np.zeros((self.rank, self.rank), np.int64),
+        )
         for _ in range(6):
             self.proj6 += p
             p = p @ self.g
@@ -493,7 +498,9 @@ class Model:
             if k == "8":
                 continue
             x = v[self.off[i] : self.off[i + 1]]
-            cl = next(c for c in range(3) if not ((x - np.round(3 * c * al.GEN[k]).astype(int)) % 3).any())
+            cl = next(
+                c for c in range(3) if not ((x - np.round(3 * c * al.GEN[k]).astype(int)) % 3).any()
+            )
             out.append(cl)
         return tuple(out)
 
@@ -520,14 +527,21 @@ class Model:
             "coinvariant lattice: roots": int((nrm == 0).sum()),
             "projected roots by level (number)": {str(k): v for k, v in sorted(levels.items())},
             "other projected norms": sorted(
-                {str(Fr(int(x), 324)) for x in nrm.tolist() if x and (648 % x or 648 // x not in (1, 2, 3, 6))}
+                {
+                    str(Fr(int(x), 324))
+                    for x in nrm.tolist()
+                    if x and (648 % x or 648 // x not in (1, 2, 3, 6))
+                }
             ),
         }
         if frames:
             res["frames"] = {str(k): self.frames(k, proj) for k in proj}
             f2 = res["frames"].get("2")
             res["charge structure of 551d-origin survives"] = bool(
-                f2 and f2["outside SU(5), glue word not zero, colour and weak from two exchanged pairs"]
+                f2
+                and f2[
+                    "outside SU(5), glue word not zero, colour and weak from two exchanged pairs"
+                ]
             )
         return res
 
@@ -585,7 +599,11 @@ class Model:
                         ] += 1
                         out.setdefault(
                             "example",
-                            {"word of F": wd, "cycle of colour": int(org[a]), "cycle of weak": int(org[w])},
+                            {
+                                "word of F": wd,
+                                "cycle of colour": int(org[a]),
+                                "cycle of weak": int(org[w]),
+                            },
                         )
         return out
 
@@ -611,13 +629,23 @@ def cmd_shapes(out, max_n=8):
         f = TMP / "codes.pkl"
         cache = pickle.loads(f.read_bytes()) if f.exists() else {}
         for h in hts:
-            if sum(k != "8" for k in kinds) > int(max_n) and (kinds, m, h) not in cache:
+            if sum(k != "8" for k in kinds) > int(max_n) and not (
+                (kinds, m, h) in cache or (kinds, m, tuple(sorted(h))) in cache
+            ):
                 exist[h] = (False, "not searched")  # long codes: only the types searched by sixa
+                continue
+            hs = tuple(sorted(h))  # the key used by sixa
+            hit = cache.get((kinds, m, h)) or cache.get((kinds, m, hs))
+            if hit:  # as searched before, capped searches included
+                exist[h] = (bool(hit[0]), hit[1])
                 continue
             codes, how = invariant_codes(kinds, m, h)
             exist[h] = (bool(codes), how)
         row = {"D": d, "blocks": kinds, "rank": 26 - d}
-        for label, flt in (("no code (step A)", lambda h: True), ("with a code (step B)", lambda h: exist[h][0])):
+        for label, flt in (
+            ("no code (step A)", lambda h: True),
+            ("with a code (step B)", lambda h, exist=exist: exist[h][0]),
+        ):
             shapes = {}
             for n, hs in tab.items():
                 if order_of(n) == 6 and any(flt(h) for h in hs):
@@ -625,7 +653,9 @@ def cmd_shapes(out, max_n=8):
             row[label] = {
                 "shapes of order 6": len(shapes),
                 "cycle shapes (all m_d >= 0)": sorted(shape_name(s) for s in shapes if min(s) >= 0),
-                "(F) no fixed vector in L": sorted(shape_name(s) for s, n in shapes.items() if n[0] == 0),
+                "(F) no fixed vector in L": sorted(
+                    shape_name(s) for s, n in shapes.items() if n[0] == 0
+                ),
                 "(M) m1 = D - 2": sorted(shape_name(s) for s in shapes if s[0] == d - 2),
                 "(M) and cycle shape": sorted(
                     shape_name(s) for s in shapes if s[0] == d - 2 and min(s) >= 0
@@ -722,7 +752,9 @@ def cmd_sixa(out, per=4):
             row["realisations"].append(ent)
         nm = sum(len(e["models"]) for e in row["realisations"])
         surv = sum(
-            mo["charge structure of 551d-origin survives"] for e in row["realisations"] for mo in e["models"]
+            mo["charge structure of 551d-origin survives"]
+            for e in row["realisations"]
+            for mo in e["models"]
         )
         row["models built"], row["models where the charge structure survives"] = nm, surv
         res.append(row)
@@ -755,9 +787,7 @@ def matches(n24, m):
     rotation, so it does not depend on the right twist or on D.  strict: right rotations
     (k_1..k_m)/6 with sum k even (the rotation has order 6 on the spinors); loose: all of them (the
     odd ones come with (-1)^F)."""
-    left = all(
-        ((6 // gcd(6, j)) * left_energy(n24, j)).denominator == 1 for j in (1, 2, 3)
-    )
+    left = all(((6 // gcd(6, j)) * left_energy(n24, j)).denominator == 1 for j in (1, 2, 3))
     ks = list(itertools.combinations_with_replacement(range(4), m))
     return left, [k for k in ks if sum(k) % 2 == 0], ks
 
@@ -775,9 +805,7 @@ def cmd_match(src, out):
             "blocks": r["blocks"],
             "shapes of order 6 with a code": len(tab),
             "left vacua level matched in g, g^2, g^3": sum(left.values()),
-            "of them cycle shapes": sorted(
-                k for k, v in left.items() if v and "-" not in k
-            ),
+            "of them cycle shapes": sorted(k for k, v in left.items() if v and "-" not in k),
             "twisted vacuum -1/6 (P1) and level matched": sorted(
                 k for k, v in tab.items() if left[k] and left_energy(v, 1) == Fr(-1, 6)
             ),
@@ -790,6 +818,50 @@ def cmd_match(src, out):
     Path(out).write_text(json.dumps(res, indent=1) + "\n", encoding="utf8")
 
 
+def cmd_compact(src, out):
+    """Small version of the output of sixa: counts for each lattice type and, for each signed
+    permutation, the distinct readings of its models (one example each)."""
+    res = []
+    for r in json.loads(Path(src).read_text()):
+        models = [(e, mo) for e in r["realisations"] for mo in e["models"]]
+        row = {k: v for k, v in r.items() if k != "realisations"}
+        row["signed permutations with a code"] = sum(
+            bool(e["codes found"]) for e in r["realisations"]
+        )
+        row["none found, search capped"] = sum(
+            (not e["codes found"]) and e["search"] == "capped" for e in r["realisations"]
+        )
+        row["models where g is the block permutation itself"] = sum(
+            mo["g is the block permutation itself"] for _, mo in models
+        )
+        row["models whose coinvariant lattice has no roots"] = sum(
+            mo["coinvariant lattice: roots"] == 0 for _, mo in models
+        )
+        for k in ("1", "2", "3", "6"):
+            fr = [mo["frames"].get(k, {}) for _, mo in models]
+            row[f"level {k}: models with a frame / outside SU(5) / with a glue word"] = [
+                sum(bool(f.get("F with a frame")) for f in fr),
+                sum(bool(f.get("outside SU(5)")) for f in fr),
+                sum(bool(f.get("outside SU(5), glue word not zero")) for f in fr),
+            ]
+        row["types"] = []
+        for e in r["realisations"]:
+            seen = {}
+            for mo in e["models"]:
+                key = json.dumps(
+                    [mo[k] for k in mo if k.startswith(("fixed", "coinv", "proj", "g is"))]
+                    + [bool(f.get("outside SU(5)")) for f in mo["frames"].values()]
+                )
+                seen.setdefault(key, mo)
+            ent = {k: v for k, v in e.items() if k != "models"}
+            ent["distinct readings"] = len(seen)
+            pure = [mo for mo in seen.values() if mo["g is the block permutation itself"]]
+            ent["examples"] = pure or list(seen.values())[:1]
+            row["types"].append(ent)
+        res.append(row)
+    Path(out).write_text(json.dumps(res, indent=1) + "\n", encoding="utf8")
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1]
     if cmd == "classes":
@@ -798,5 +870,7 @@ if __name__ == "__main__":
         cmd_shapes(*sys.argv[2:4])
     elif cmd == "sixa":
         cmd_sixa(sys.argv[2])
+    elif cmd == "compact":
+        cmd_compact(sys.argv[2], sys.argv[3])
     elif cmd == "match":
         cmd_match(sys.argv[2], sys.argv[3])

@@ -4,6 +4,88 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 26 de diciembre de 2026 (sexta entrada) · Frente B: tres modelos nuevos que nada empuja fuera de su sitio, M2 resuelto otra vez, y hasta dónde llega la paridad que cuida del protón
+
+**La idea.** Casi todos nuestros modelos llevan una fuerza «anómala» que los obliga a encender campos. En la entrada anterior sospechábamos que los que no la llevan no podían tener un quark top pesado. **Era falso:** hay tres, T1, T2 y T3, con tres familias, las fuerzas del Modelo Estándar, el top permitido y un equilibrio comprobado con términos cortos. Además M2 está resuelto con sus números verdaderos y ya no depende de sorteos hasta términos de ocho campos; con nueve se complica. **Sigue sin haber ningún vacío que sea nuestro universo.**
+
+Nombres nuevos: T1 = A₃⁸ n.º 8 con k_Y = 8/3 · T2 = A₃⁸ n.º 8 con otro desplazamiento y k_Y = 11/3 · T3 = A₄⁶ n.º 9 con k_Y = 5/3 · M12 = 681DC3917E31. Los de M1 a M11 están en la entrada anterior.
+
+**1. T1, T2 y T3 (R8010 a R8019).** *Un programa, un autor, sin revisar. Cargas y anomalía en fracciones exactas; sin sorteos.*
+
+De los 107 modelos rígidos sin fuerza anómala, 43 tienen una lectura con el top permitido, y 14 llegan además al Modelo Estándar con un equilibrio explícito. Los tres mejores:
+
+| | T1 | T2 | T3 |
+|---|---|---|---|
+| fuerzas que quedan | Modelo Estándar y dos ocultas | **solo el Modelo Estándar** | Modelo Estándar y una oculta |
+| equilibrio seguro con términos de hasta | **7 campos** | 5 | 5 |
+| quarks Q y u de más | dos parejas u | **ninguno** | dos parejas u |
+| top directo | permitido | permitido, y **un solo** quark up pesado | permitido, hasta tres a la vez |
+| proporción de hipercarga (la habitual es 5/3) | 8/3 | 11/3 | **5/3** |
+| términos cortos peligrosos para el protón | sí | **no** | sí |
+
+- **T2 es el más limpio.** Que solo uno de los tres quarks de tipo up sea pesado es lo que se mide, y no lo habíamos pedido.
+- **Por qué fallaba la sospecha.** Solo habíamos mirado hipercargas que respetan el grupo que rodea al color y a la fuerza débil. Al permitir romperlo en un paso, aparecen.
+- **Lo que falta, y es mucho.** «Permitido» quiere decir que ninguna regla lo prohíbe: nadie ha calculado si el término del top vale algo. El equilibrio no está probado con términos más largos. No hay cuenta de fuerzas ni de masas, y quedan partículas de más. En T2 la hipercarga es la menos favorable de las tres.
+
+**2. M2, resuelto otra vez (R8040 a R8048).** *Un programa para los ceros y los valores; equilibrio con 90 cifras.*
+
+- **El equilibrio sigue ahí:** los mismos 32 campos, a un 3,5 % del punto antiguo, con las fuerzas justas del Modelo Estándar. En sus ecuaciones queda un solo número sin conocer, y un campo lo compensa valga lo que valga. Hasta términos de ocho campos **no depende de ningún sorteo**.
+- **Con nueve campos se pierde, en general.** Aparecen tres términos nuevos que obligan a apagar campos. Quedan equilibrios con 24 y con 20, pero en ellos bottom, tau, charm y muon no tienen masa. Solo se salvaría si los tres números cumplen una igualdad concreta; está por calcular.
+- **Cuenta: 7 elegidos contra 7 fijos, y de 0 a 2 más según el sorteo.** Antes decíamos 8 o 9. Fallan siempre las dos comprobaciones de las fuerzas, el tercer quark up y los neutrinos, que salen demasiado ligeros. El término que daba masa al charm parece ser cero.
+- **Una duda cerrada.** Los dos programas antiguos discrepaban en los neutrinos. Los dos tenían el mismo error, un signo complejo cambiado al quitar partículas que se comen las fuerzas rotas, cada uno en un sitio. Las masas de neutrino de 0,01 a 2,7 GeV no existen.
+
+**3. Hasta dónde llega una paridad de materia exacta (R7866 a R7874).** *Cálculo por reglas, sin usar los números de la energía; un programa.*
+
+Es un signo que prohíbe las vías rápidas de desintegración del protón. La pregunta es qué más cabe con él en los 169 contenidos de la clase de M1:
+
+| se pide, a la vez que la paridad | contenidos |
+|---|---|
+| cargas en equilibrio con todas las fuerzas ocultas | 147 de 169 |
+| y además top directo | 115 |
+| y además masa permitida para todas las parejas de más y las tres familias | 112 |
+| y además la masa del Higgs prohibida | **ninguno** |
+
+- **El Higgs ligero no sale gratis.** La paridad solo retrasa su masa. Donde más, en M2 (seis campos encendidos) y en M12 (siete).
+- **M12 es el mejor situado.** La cuenta de ecuaciones da equilibrio desde ocho campos y no deja ninguna dirección libre: términos más largos lo moverían sin quitarlo, si son pequeños. No está resuelto.
+- **En M2 hay un conjunto de 42 campos con el Higgs protegido a todo orden** y masa permitida para las 16 parejas de más. **El precio:** solo dos quarks de tipo up, uno de tipo down y un leptón pueden pesar.
+- 1DA63C5D8ADB pasa a reserva: es el único contenido que pierde aquí la paridad.
+
+**4. M11: disputa cerrada (R7858 a R7864).** *El recuento es exacto; lo demás, un programa.*
+
+Dos estudios decían cosas opuestas. M11 **no** puede conservar la simetría que protegía del todo al protón: dejaría sin masa una partícula con carga eléctrica. El estudio que lo aprobaba no miraba esas partículas. Pero **sí** puede conservar la paridad de materia, y sigue abierto. Con todos sus campos encendidos no hay equilibrio con términos de seis campos; faltan conjuntos menores. Sus fuerzas se unen eligiendo una masa, y eso lo hace también el 89 % de los contenidos inventados: no predice nada.
+
+**5. Correcciones.**
+
+- «Sin fuerza anómala no hay top directo» (R7988): refutado.
+- De los 25 modelos de la segunda búsqueda, 2 protegen al protón del todo y 20 en parte; decíamos 3 y 19 (R7310, R7313).
+- Un Higgs protegido en M2 no deja sin masa al octete de color, si se encienden varias componentes de cada campo oculto (R6894).
+- El mismo descuido de los neutrinos aparece en otros cinco programas, usados en M1, M3, M4 y M5. **No sabemos todavía si cambia alguna masa**; se está revisando.
+
+**6. Clasificación: números elegidos contra cosas reproducidas.** Nada se descarta por tener números elegidos.
+
+| modelo y punto | elegidos | reproducidos | qué depende de sorteos | programas |
+|---|---|---|---|---|
+| M1, punto B2 | 3 y 20 posiciones ajustadas | 12 de 13 en 1 de 80; 9 lo típico | casi todo | uno |
+| M1, equilibrio de grado 7 | 5 | 11 de 13 en el 5 % o 15 %; 10 o 9 en la mitad | seis campos o más | uno |
+| M1, punto 28 | 3 | 9 lo típico; 10 en 5 de 20 | seis campos o más | **dos** |
+| M1, punto 23 | 4 | 9 de 13 | seis campos o más | uno |
+| M1, punto A2 | 3 | 8 de 13 en 29 de 40 | seis campos o más | **dos** |
+| **M2, nuevo, 32 campos** | 7 | **7 fijos y de 0 a 2 más** | el equilibrio, nada hasta ocho campos; bottom y tau sí | uno |
+| M2, nuevo, punto de 24 campos | 10 | 9 de 13 | algunas masas | uno |
+| M7 | 13 | 9 o 10 de 13 | seis campos o más | uno |
+| M4, grado 10 | 3 | 7 de 13 | cinco campos o más | uno |
+| SU(3)⁷, los tres equilibrios | **0** | 3 de 13; sin top | **nada** | uno |
+| M3, grado 10 | 40 | 3 de 12 | en parte desde cinco | dos |
+| **T1, T2 y T3** | red, lectura y campos encendidos | aún sin cuenta: ninguna masa calculada | **nada** | uno |
+
+Las filas que no cambian (los otros puntos de M1, M5, 34D177 y F73D17) están en la entrada anterior. M11 y M12 no entran: no tienen equilibrio resuelto.
+
+**Qué significa para la meta.** Tenemos dos caminos distintos. En M2 casi todo es comprobable, y el obstáculo está localizado en tres números. En T1, T2 y T3 el punto de partida es más limpio, pero falta casi todo por calcular. Lo común es el Higgs: ninguna simetría de las miradas lo deja ligero sin quitar masa a otra cosa.
+
+**Cómo se sigue.** En marcha, sin conclusiones aquí: el estudio a fondo de T2 y T1, la cuenta de ecuaciones en los demás modelos y la revisión de los cinco programas. Después, los tres números de nueve campos de M2 y los términos cortos de M12.
+
+*Registro: 35 resultados nuevos (R7858 a R7864, R7866 a R7874, R8010 a R8019, R8040 a R8048), uno refutado (R7988) y notas con fecha en otros 24. Detalle técnico: secciones 237 a 243 de `notes/e6-transposition-331.md`.*
+
 ## 26 de diciembre de 2026 (quinta entrada) · Frente B: una regla para los números que sorteábamos, y lo que cambia al usarla
 
 **La idea.** Muchos de nuestros puntos dependían de números que no sabíamos calcular y sorteábamos. Hoy tenemos **una regla que da buena parte de ellos con números enteros, sin hacer ninguna integral**, y que dice cuáles son cero exacto. Ha acertado 19 valores antes de medirlos. También trae una mala noticia: 54 de los números que sorteamos en M2 son cero, así que **su mejor punto queda en suspenso**. Aparte, el modelo de las tres familias, SU(3)⁷, tiene dos equilibrios nuevos sin ajustar nada, pero **el top no pesa en ninguno**; y ningún modelo guardado puede quedarse en el punto donde todo se calcula de forma exacta. **Sigue sin haber ningún vacío que sea nuestro universo.**

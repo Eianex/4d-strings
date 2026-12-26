@@ -1,5 +1,7 @@
 # Los 25 modelos de wide-2 por los mismos filtros que los demás
 
+> **Nota de integración (26 de diciembre de 2026).** 5FFD60EB0115 (M11) no puede conservar su Z₃ exacta con D = 0: la prueba de aquí no miraba los vectores rotos con hipercarga (R7858). La cuenta queda en 2, 20 y 3.
+
 `opus-5.5-high`, tarea wide2-filters, 2026-12-25. IDs R7310 a R7319, solo propuestas. El criterio, escrito antes de calcular (commit c07e63d7), está al final sin cambios.
 
 Todo lo que sigue es *numerical* salvo que se diga otra cosa, y vale para la torsión publicada de cada modelo. «Vev» es el valor de un campo en el vacío; «copia elegida», un par extra cuya masa se pone a mano; «clase», un grupo de caracteres de la simetría con los mismos campos invariantes y las mismas cotas.

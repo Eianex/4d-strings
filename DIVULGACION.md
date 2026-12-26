@@ -1,6 +1,147 @@
 # Divulgación: Opus
 
-## Lo último (26 de diciembre, quinta entrada): números que antes sorteábamos y ahora salen de una regla
+## Lo último (26 de diciembre, sexta entrada): tres modelos a los que nada empuja, y el precio de un Higgs ligero
+
+**En una frase.** Una sospecha de la entrada anterior era falsa, y al caer han aparecido tres modelos nuevos con el quark top permitido; M2 está resuelto con sus números verdaderos; y hemos medido qué cuesta tener a la vez un protón estable y un Higgs ligero.
+
+Los códigos de los modelos están al final.
+
+### 1. Tres modelos que pueden estarse quietos
+
+Cada partícula lleva unas cargas, que se pueden dibujar como una flecha. Si sumamos las flechas de todas las partículas zurdas sin masa y el total no es cero, aparece una fuerza «anómala» que empuja al modelo fuera del punto donde sabemos calcular. Llamemos T a esa suma:
+
+- T distinta de cero: hay que encender campos para compensar, se quiera o no.
+- T = 0: el modelo puede quedarse, y encendemos solo lo que nos convenga.
+
+En la entrada anterior dijimos que los 18 modelos con T = 0 que habíamos mirado no tenían masa directa para el top, el quark más pesado. Sospechamos que era una ley. **No lo es.** De 107 modelos con T = 0, 43 la permiten en alguna lectura. En 14 hay además un equilibrio con tres familias y las fuerzas del Modelo Estándar. *Calculado con un programa, sin sortear nada; sin revisar por otro.*
+
+Los tres mejores se llaman T1, T2 y T3. **T2 es el más limpio.** Se queda con las fuerzas del Modelo Estándar exactas, sin nada oculto, y no le sobra ningún quark de los tipos que forman el top.
+
+Y tiene un detalle bonito. La masa de los quarks de tipo up (up, charm y top) sale de una tabla de 3 × 3: las filas son los tres quarks zurdos y las columnas los tres diestros. En T2 los únicos términos cortos permitidos usan la misma fila:
+
+| | u₁ | u₂ | u₃ |
+|---|---|---|---|
+| Q₁ | a | b | c |
+| Q₂ | 0 | 0 | 0 |
+| Q₃ | 0 | 0 | 0 |
+
+Una tabla con una sola fila distinta de cero da **una sola masa**, de tamaño √(a² + b² + c²). Las otras dos son cero a este nivel. Es lo que vemos: el top pesa 173 GeV, el charm 1,3 y el up 0,002. No lo habíamos pedido.
+
+**Lo que no sabemos.** Que el término esté permitido no quiere decir que a, b y c sean distintos de cero. Nadie los ha calculado.
+
+### 2. La pega de T2: la mezcla de las fuerzas
+
+Las fuerzas eléctrica y débil están mezcladas, y la mezcla se mide con un número, sen²θ. En la escala de la cuerda vale
+
+sen²θ = 1 / (1 + k)
+
+donde k dice cómo está normalizada la carga llamada hipercarga. En cada modelo sale de su red:
+
+| modelo | k | sen²θ en la escala de la cuerda |
+|---|---|---|
+| T3 | 5/3 | 1 / (8/3) = 3/8 = 0,375 |
+| T1 | 8/3 | 1 / (11/3) = 3/11 = 0,273 |
+| T2 | 11/3 | 1 / (14/3) = 3/14 = 0,214 |
+
+En el laboratorio se mide 0,231. Al bajar de energía el número cambia, y con las partículas conocidas baja: por eso el 0,375 es el punto de partida clásico. T2 arranca ya por debajo de lo medido. Harían falta partículas de más que lo hicieran subir. *Es un argumento; la cuenta no está hecha.*
+
+T3 tiene el buen 5/3, pero T1 y T3 permiten dos términos cortos que, juntos, desintegrarían el protón demasiado deprisa.
+
+### 3. M2, resuelto de nuevo
+
+Habíamos visto que 54 de los números que sorteábamos en M2 eran cero. Lo hemos resuelto otra vez con los ceros en su sitio. El equilibrio está casi donde estaba, a un 3,5 %, con los mismos 32 campos.
+
+**Ya no depende de sorteos**, con productos de hasta ocho campos. Queda un número c sin conocer, y aparece así en las ecuaciones:
+
+A · B + c · (otros campos) = 0
+
+Si c cambia, B se ajusta y la suma sigue siendo cero. Da igual cuánto valga c. *Equilibrio calculado con 90 cifras, un programa.*
+
+**Con nueve campos llega el problema.** Entran tres productos nuevos, que juntos son
+
+W₉ = K · (α a² + β a b + γ b²)
+
+donde a y b son combinaciones de campos, K es un producto que no es cero, y α, β y γ son números sin calcular. Para el equilibrio, las derivadas respecto a a y a b tienen que ser cero:
+
+- 2α a + β b = 0
+- β a + 2γ b = 0
+
+Son dos rectas que pasan por el origen. Si son distintas solo se cortan en a = b = 0, y entonces varias partículas pierden su masa: bottom, tau, charm y muon. Si son la misma recta, hay solución. Eso pide **β² = 4αγ**. Por ejemplo, a² + 2ab + b² lo cumple: β² = 4 y 4αγ = 4. Es (a + b)², que se anula con a = −b.
+
+Todo depende ahora de tres números. Calcularlos es difícil, pero la pregunta está clara.
+
+**La cuenta:** elegimos 7 números y salen bien 7 cosas de 13 siempre, y de 0 a 2 más según el sorteo. Fallan la unión de las fuerzas, el tercer quark up y los neutrinos, que salen demasiado ligeros.
+
+### 4. Protón estable y Higgs ligero: qué cabe a la vez
+
+Una regla sencilla protege al protón de las desintegraciones más rápidas. Se llama paridad de materia. Los quarks y leptones llevan un −1, los dos Higgs un +1, y solo valen los productos que den +1:
+
+- **Masa del top**, Q · u · H: (−1)(−1)(+1) = +1. Permitido.
+- **Desintegración rápida del protón**, u · d · d: (−1)³ = −1. Prohibido.
+- **Masa del Higgs**, H · H′: (+1)(+1) = +1. **Permitido, por desgracia.**
+
+La tercera línea es el problema. En la cuerda los números naturales de masa rondan 5·10¹⁷ GeV y el Higgs pesa 125. Hace falta que ese término no aparezca o llegue muy tarde.
+
+Hemos mirado los 169 modelos de la clase de M1. En 112 la paridad deja hueco para todo lo demás: top directo, tres familias con masa y las parejas sobrantes pesadas. **En ninguno prohíbe la masa del Higgs.** Solo la retrasa. En M2 no aparece hasta que intervienen seis campos encendidos, y en M12, siete. Con campos de tamaño 0,1:
+
+5·10¹⁷ × 0,1⁶ = 5·10¹¹ GeV
+
+Mucho menos, pero todavía miles de millones de veces de más. *El recuento es de un programa; el tamaño, una estimación.*
+
+**¿Y si se fuerza?** En M2 hay un conjunto de 42 campos con el que esa masa es cero siempre, porque a cada término le falta un campo encendido. Las partículas sobrantes pueden pesar todas. El precio: solo pueden tener masa dos de los tres quarks up, uno de los tres down y uno de los tres leptones cargados. Es la misma lección que con SU(3)⁷: lo que protege al Higgs quita masa a otros.
+
+**M12 merece atención.** Al contar ecuaciones e incógnitas salen iguales, sin nada libre. Es como dos rectas que se cortan en un punto: si se mueven un poco, el corte se mueve, pero no desaparece. Falta encontrar ese punto.
+
+### 5. M11: por qué uno de los dos estudios se equivocaba
+
+Había dos estudios contradictorios. La clave es una regla de la física de partículas: para que un mensajero de una fuerza tenga masa, tiene que «comerse» una partícula con sus mismas etiquetas. Así ganan masa el W y el Z.
+
+En M11 hay tres mensajeros de más con carga eléctrica. Con la simetría que protegía del todo al protón, dos llevan la misma etiqueta, y solo hay **una** partícula que comer. Uno queda sin masa, y un mensajero cargado sin masa se habría visto. Se han probado los 162 casos y no vale ninguno. El estudio que lo aprobaba no había mirado esos mensajeros. *Recuento exacto.*
+
+M11 no cae del todo: con la paridad de materia sí funciona, en 56 de 224 casos. Sigue abierto.
+
+### 6. Errores corregidos
+
+- «Sin fuerza anómala no hay top»: falso.
+- M11 no puede tener la protección completa del protón. De los 25 modelos de aquella lista, la tienen 2, no 3.
+- Dos programas quitaban mal unas partículas al calcular neutrinos, y uno inventaba masas de hasta 2,7 GeV. Aclarado en M2. El mismo descuido aparece en otros cinco programas, y estamos viendo si cambia algo.
+- En M2, proteger al Higgs no obliga a dejar sin masa la partícula de ocho colores.
+
+### 7. La tabla de hoy
+
+| modelo y punto | números elegidos | cosas reproducidas | ¿depende de sorteos? | programas |
+|---|---|---|---|---|
+| M1, punto buscado a medida | 3 y 20 posiciones | 12 de 13, en 1 sorteo de 80 | sí, casi todo | uno |
+| M1, equilibrio de grado 7 | 5 | 11 de 13, en el 5 % o 15 % | sí, desde seis campos | uno |
+| M1, punto 28 | 3 | 9 de 13; 10 en uno de cada cuatro | sí, desde seis campos | **dos** |
+| M1, punto de las fuerzas | 3 | 8 de 13 | sí, desde seis campos | **dos** |
+| **M2, nuevo** | 7 | **7 fijas y de 0 a 2 más**, de 13 | el equilibrio no, hasta ocho campos; bottom y tau sí | uno |
+| M7 | 13 | 9 o 10 de 13 | sí, desde seis campos | uno |
+| M4 | 3 | 7 de 13 | sí, desde cinco campos | uno |
+| SU(3)⁷, tres equilibrios | **0** | 3 de 13; sin top | **no** | uno |
+| M3 | 40 | 3 de 12 | sí, en parte desde cinco | dos |
+| **T1, T2, T3** | red, lectura y campos | ninguna masa calculada aún | **no** | uno |
+
+| nombre | código | nombre | código |
+|---|---|---|---|
+| M1 | 551D40AD725A | M9 | A2875013B181:0:2 |
+| M2 | 0D0A9B9832EE | M10 | ADE85C047396:0:1 |
+| M3 | B565D9970A05 | M11 | 5FFD60EB0115 |
+| M4 | C14C91A0588D | M12 | 681DC3917E31 |
+| M5 | E62FC0CF2572 | T1 | red A₃⁸ n.º 8, k = 8/3 |
+| M6 | E16B8B00F3E2 | T2 | red A₃⁸ n.º 8, k = 11/3 |
+| M7 | 0EF54B38C4FD | T3 | red A₄⁶ n.º 9, k = 5/3 |
+| M8 | 28:666 | | |
+
+### 8. Qué viene ahora
+
+- En marcha: T2 y T1 a fondo. ¿Vale algo el término del top? ¿Aguanta el equilibrio con productos más largos? ¿Encajan las fuerzas?
+- Los números α, β y γ de M2.
+- Los términos cortos de M12, para ver si su equilibrio existe con los números verdaderos.
+
+**Referencia.** Un modelo sin fuerza anómala con ese tipo de término distinto de cero, aunque sin tres familias, ya estaba en la bibliografía: Kakushadze, Shiu y Tye, arXiv:hep-th/9704113.
+
+## 26 de diciembre (quinta entrada): números que antes sorteábamos y ahora salen de una regla
 
 **En una frase.** Hemos encontrado una regla que da muchos de los números desconocidos sin calcular integrales, ha acertado 19 por adelantado, y nos obliga a repetir uno de nuestros mejores puntos.
 

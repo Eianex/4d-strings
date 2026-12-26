@@ -106,3 +106,11 @@
 ~coefforma|fase4|usa el signo fijado
 ~z4rresto|z4e|los dos casos limpios siguen siendo estos
 ~elegidos|xB565v10|su cuenta hay que repetirla
+
+~x551real|x551v|lo sustituye con las ecuaciones verdaderas
+~x551lev|x551real|otro punto del mismo valle
+~x551estr|x551real|fija qué campos se apagan
+~perm236|x551origen|no lleva estas cargas
+~d4elige|ciclo6a|la forma existe en toda dimensión de la familia
+~lecciones26|multiprec|otra regla para contar partículas sin masa
+~x0D0Av|sorteado|rehecho con números verdaderos

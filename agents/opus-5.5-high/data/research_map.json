@@ -1,12 +1,12 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "counts": {
   "vivo": 8,
-  "en reserva": 92,
-  "resultado": 48,
+  "en reserva": 93,
+  "resultado": 51,
   "descartado": 150,
-  "apartado": 365,
-  "abierto": 132,
+  "apartado": 366,
+  "abierto": 134,
   "fuera de alcance": 19
  },
  "nodes": [
@@ -383,6 +383,43 @@
    ],
    "reason": "Ningún punto comprobado reproduce las 13 cosas medidas; el único con todo hecho por dos programas llega a 11 con 5 números elegidos, en un tercio de los sorteos.",
    "text": "Para cada equilibrio comprobado se cuenta cuántos números se ponen a mano y cuántas de 13 cosas medidas salen bien: grupo y familias, cargas, Higgs ligero, dos relaciones entre las fuerzas, dos vías del protón, pares pesados, top, tres quarks up con masa, dos cocientes de masas y neutrinos. El primer vacío de la clase 18 de B565D9 da 11 de 13 con 8 elegidos si cualquier masa puede elegirse, lo que pide otro punto de la misma rama aún sin buscar; con las masas a menos de diez veces de las calculadas, 10 de 13 con 7 u 8. Le fallan siempre el quark up y la escala de los neutrinos. 551D40 da 10 de 13 con 5 elegidos en el 17 % de los sorteos. C14C91 da 8 y E62FC0 da 5. Los demás abiertos no tienen punto comprobado y aún no tienen cuenta. Corregido el 25 de diciembre: la fila de 551D40 era de unas ecuaciones sorteadas; con los números verdaderos, a grado 7, da 11 de 13 con 5 elegidos en el 34 a 39,5 % de los sorteos (17 a 20 % con sorteos más anchos), y los neutrinos fallan siempre. Las filas de B565D9 se hicieron con una regla que quitaba términos verdaderos y hay que repetirlas: su mejor punto de descenso queda en 3 de 12 con 40 elegidos (5 según el segundo programa)."
+  },
+  {
+   "id": "d4elige",
+   "parent": "numeros",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "calculado con código",
+   "name": "En la familia de 551D40 ninguna condición selecciona cuatro dimensiones",
+   "cases": "15 tipos de red con 10, 8, 6 y 4 dimensiones; 5636 modelos",
+   "dates": "26 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/d4-left-order6.md",
+    "R7910",
+    "R7911",
+    "R7913-R7916",
+    "agents/opus-5.5-high/reports/551d-origin.md",
+    "R7694",
+    "R7695"
+   ],
+   "reason": "Cuatro dimensiones se eligen, no se derivan: la forma 6A existe en todas las dimensiones de la familia y las condiciones de consistencia miradas dan lo mismo en todas.",
+   "text": "Se buscó un giro de orden 6 con la forma 6A sobre las 24 vibraciones en la familia de redes del mejor modelo. Existe, con un código explícito, en los 15 tipos de red de 10, 8, 6 y 4 dimensiones, y en 6 de 9 con 2 (3 sin buscar). La igualdad de niveles y la energía del vacío girado dependen solo de la forma. Leer «la parte quieta es el espacio-tiempo» da 10 dimensiones de una manera y 4 por definición de la otra. Las cargas de 551D40 no caben con la forma 6A en ninguno de los 5636 modelos. Solo 10 de ellos tienen la propiedad que hace de la forma algo propio de la teoría. Aritmética exacta sobre redes sin desplazar; un programa, sin revisar."
+  },
+  {
+   "id": "perm236",
+   "parent": "numeros",
+   "type": "construction",
+   "state": "en reserva",
+   "certainty": "calculado con código",
+   "name": "6A como permutación de once planos: ciclos de 2, 3 y 6",
+   "cases": "solo con 4 dimensiones (once planos) y con 2 (doce)",
+   "dates": "26 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/d4-left-order6.md",
+    "R7912"
+   ],
+   "reason": "En reserva: es la única realización literal de la regla de cuatro en esta familia, pero no lleva las cargas de 551D40 y no está construida como modelo.",
+   "text": "Si se pide que el giro mueva planos enteros, la forma solo cabe con once planos internos más el del espacio-tiempo, que queda quieto: 1 + 2 + 3 + 6 = 12 planos, los divisores de 6. Sobreviven tres simetrías como la del color, una por ciclo. Con doce planos internos sale el caso de dos dimensiones; preferir cuatro es pedir que ningún plano interno quede quieto, que es una elección. Falta construirlo con un giro derecho y calcular su espectro sin masa y sus anomalías."
   },
   {
    "id": "hetero",
@@ -4401,10 +4438,10 @@
    "id": "x551v",
    "parent": "x551D40",
    "type": "vacuum",
-   "state": "abierto",
+   "state": "apartado",
    "certainty": "calculado con código",
-   "name": "Vacío de 551D40 de grado 7: era un equilibrio de las ecuaciones sorteadas",
-   "cases": "5 elegidos contra 11 de 13, en suspenso",
+   "name": "Vacío antiguo de 551D40 de grado 7: no es equilibrio de las ecuaciones verdaderas",
+   "cases": "5 elegidos contra 11 de 13, solo con números sorteados",
    "dates": "24–26 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-tuned-higgs.md",
@@ -4434,10 +4471,13 @@
     "agents/opus-5.5-high/reports/local-551d-thresholds.md",
     "R7750-R7753",
     "agents/opus-5.5-high/reports/local-551d-unify.md",
-    "R7768-R7773"
+    "R7768-R7773",
+    "agents/opus-5.5-high/reports/551d-real.md",
+    "R7680",
+    "R7686"
    ],
-   "reason": "Abierto y en suspenso: dos programas comprobaron el punto, pero sobre las mismas ecuaciones, con los números de cinco campos sorteados. Con los verdaderos, uno es cero y el punto deja de ser un equilibrio.",
-   "text": "El modelo tiene diez términos de cinco campos. Calculados por primera vez, nueve valen entre 1,4 y 5,6 y el décimo 0,0006 ± 0,0012 (su gemelo de control, 2,806). Con ese cero una condición de equilibrio se queda con un solo término, que obliga a apagar uno de dos campos que el punto tenía encendidos. Lo dicho del punto sigue valiendo para las ecuaciones sorteadas: 11 de 13 cosas en un tercio o un quinto de los sorteos según cómo se sortee, con cinco números elegidos; los neutrinos fallan siempre (dos neutrinos pesados sin masa, comprobado con 50 cifras). Además, dos de los cinco números elegidos son masas que ese punto no puede dar: octete y triplete débil salen casi iguales y las fuerzas piden que difieran entre 3000 y más de 5 millones de veces. El cálculo de los diez números es de un solo programa. Se está rehaciendo el punto con ellos."
+   "reason": "Apartado como punto: con los diez números verdaderos de cinco campos no es un equilibrio (un programa). El modelo sigue abierto con otro equilibrio.",
+   "text": "El modelo tiene diez términos de cinco campos. Calculados por primera vez, nueve valen entre 1,4 y 5,6 y el décimo 0,0006 ± 0,0012 (su gemelo de control, 2,806). Con ese cero una condición de equilibrio se queda con un solo término, que obliga a apagar uno de dos campos que el punto tenía encendidos. Lo dicho del punto sigue valiendo para las ecuaciones sorteadas: 11 de 13 cosas en un tercio o un quinto de los sorteos según cómo se sortee, con cinco números elegidos; los neutrinos fallan siempre (dos neutrinos pesados sin masa, comprobado con 50 cifras). Además, dos de los cinco números elegidos son masas que ese punto no puede dar: octete y triplete débil salen casi iguales y las fuerzas piden que difieran entre 3000 y más de 5 millones de veces. El cálculo de los diez números es de un solo programa. Rehecho el 26 de diciembre: hay que apagar uno de esos dos campos y sale otro equilibrio, con 34 campos, que tiene su propia ficha. El neutrino de unos cientos de eV de este punto era real, no un redondeo."
   },
   {
    "id": "xBA9v",
@@ -4616,7 +4656,7 @@
     "R7734-R7736"
    ],
    "reason": "Sin decidir: pasan las cotas con la paridad de materia sola, y la prueba a todo orden no termina en ninguno de los dos.",
-   "text": "Nada impide que todo encaje en las 18 variantes miradas del primero y en 18 de las 27 del segundo. El conjunto más prometedor de F73D17, de 30 campos, no es un equilibrio: a grado 8 el equilibrio de cargas empuja campos a cero, a grado 9 hay 15 condiciones para 14 incógnitas y a grado 10 sobran siete. El mejor de 0EF54B, de 31 campos, tiene un término de nueve campos encendido entero. Los árboles de la prueba son mucho mayores que los de E62FC0 y se cortaron sin acabar: sin decidir no es imposible. Un programa. Con ecuaciones sorteadas hasta grado 8 los dos tienen equilibrios de verdad (26 dic): el mejor de 0EF54B reproduce 10 de 13 con 12 números elegidos y el de F73D17, 6 o 7 con 8."
+   "text": "Nada impide que todo encaje en las 18 variantes miradas del primero y en 18 de las 27 del segundo. El conjunto más prometedor de F73D17, de 30 campos, no es un equilibrio: a grado 8 el equilibrio de cargas empuja campos a cero, a grado 9 hay 15 condiciones para 14 incógnitas y a grado 10 sobran siete. El mejor de 0EF54B, de 31 campos, tiene un término de nueve campos encendido entero. Los árboles de la prueba son mucho mayores que los de E62FC0 y se cortaron sin acabar: sin decidir no es imposible. Un programa. Con ecuaciones sorteadas hasta grado 8 los dos tienen equilibrios de verdad (26 dic): el mejor de 0EF54B reproduce 10 de 13 con 12 números elegidos y el de F73D17, 6 o 7 con 8. Rehecho 0EF54B con los números verdaderos hasta cinco campos: 9 o 10 con 13 elegidos; F73D17 sigue sin repetir."
   },
   {
    "id": "xF49693",
@@ -5014,10 +5054,13 @@
     "agents/opus-5.5-high/reports/local-551d-unify.md",
     "R7767",
     "R7775",
-    "R7790-R7798"
+    "R7790-R7798",
+    "agents/opus-5.5-high/reports/551d-real.md",
+    "R7681",
+    "R7685"
    ],
    "reason": "Sin sortear nada: 76 términos son cero exactos, solo sobrevive la paridad de materia, las jerarquías de masas salen de la estructura y no hay ninguna obstrucción exacta del modelo.",
-   "text": "Una regla de sumas de enteros anula 76 de los 1045 términos de cinco a nueve campos (sin un cero falso en los 651 términos de cuatro campos conocidos). Con números de tamaño 1 salen las mismas masas escalonadas que con sorteos: las pone el número de campos de cada término y ocho campos pequeños, que son elegidos. Octete y triplete débil reciben masa de la misma lista de 106 términos; por eso el punto guardado no une las fuerzas sin elegir sus dos masas. Con otras parejas como palancas sí pueden unirse. Dos repartos de campos con una simetría exacta, de 138, admiten masa para todas las parejas; sus ecuaciones no están resueltas. Parte es aritmética exacta y parte cálculo de un programa."
+   "text": "Una regla de sumas de enteros anula 76 de los 1045 términos de cinco a nueve campos (sin un cero falso en los 651 términos de cuatro campos conocidos). Con números de tamaño 1 salen las mismas masas escalonadas que con sorteos: las pone el número de campos de cada término y ocho campos pequeños, que son elegidos. Octete y triplete débil reciben masa de la misma lista de 106 términos; por eso el punto guardado no une las fuerzas sin elegir sus dos masas. Con otras parejas como palancas sí pueden unirse. Dos repartos de campos con una simetría exacta, de 138, admiten masa para todas las parejas; sus ecuaciones no están resueltas. Parte es aritmética exacta y parte cálculo de un programa. Añadido el 26 de diciembre: el número que va delante del único término de masa de octete y triplete está calculado y es el mismo para los dos (−7,040 ± 0,031), así que pesan igual hasta términos de ocho campos; y con las ecuaciones verdaderas queda sin romper una fuerza oculta que deja cuatro neutrinos pesados sin masa a todo orden."
   },
   {
    "id": "multiprec",
@@ -5083,15 +5126,20 @@
    "type": "vacuum",
    "state": "abierto",
    "certainty": "calculado con código",
-   "name": "Equilibrio de 0EF54B con 10 de 13 cosas",
-   "cases": "12 números elegidos; ecuaciones sorteadas enteras",
+   "name": "Equilibrio de 0EF54B con 9 o 10 de 13 cosas",
+   "cases": "13 números elegidos; ecuaciones verdaderas hasta cinco campos",
    "dates": "26 dic",
    "sources": [
     "agents/opus-5.5-high/reports/local-wide2-chosen.md",
-    "R7734-R7736"
+    "R7734-R7736",
+    "agents/opus-5.5-high/reports/local-real-w.md",
+    "R7777",
+    "R7781",
+    "R7783",
+    "R7784"
    ],
-   "reason": "Abierto: reproduce 10 de 13 en cuatro sorteos de cuatro, pero con todos los números sorteados y sin seguir a grado 9.",
-   "text": "Fallan el protón (por unos tripletes de color), dos quarks up sin masa y los neutrinos (de 1 a 240 GeV). La masa del Higgs sale un billón de veces demasiado pequeña y habría que subirla a mano. En este modelo, los equilibrios con buenas masas de quarks dejan fuerzas de más sin romper, y los que las rompen tienen un solo quark up con masa. Se está repitiendo con los números verdaderos."
+   "reason": "Abierto: con las ecuaciones verdaderas hasta cinco campos reproduce 9 o 10 de 13 con 13 números elegidos; un programa, y no sigue a grado 9.",
+   "text": "El punto hallado con números sorteados (10 de 13 con 12 elegidos) no es un equilibrio de las ecuaciones verdaderas, pero se sigue hasta uno certificado, con exactamente las fuerzas del Modelo Estándar. La masa del Higgs sale cero exacto a este orden y hay que ponerla a mano: un elegido más. Fallan el protón (por unos tripletes de color), dos quarks up sin masa y los neutrinos. Quedan sorteados 500 números de seis a ocho campos. Nadie más lo ha comprobado."
   },
   {
    "id": "xC14Cv",
@@ -5108,6 +5156,102 @@
    ],
    "reason": "Abierto: equilibrios certificados con todas las fuerzas ocultas rotas, pero siempre con cuatro parejas de más sin masa o más.",
    "text": "Números verdaderos hasta cuatro campos y ceros exactos hasta diez. El mejor punto reproduce 7 de 13 en 100 sorteos de 100; con cinco masas puestas a mano, 8. La masa del Higgs sale diminuta y debe leerse como fallo. Los neutrinos salen de Dirac y demasiado pesados. 744 repartos de campos admitirían masa para todas las parejas; no se ha logrado resolver el equilibrio en ellos. Un programa."
+  },
+  {
+   "id": "x551real",
+   "parent": "x551D40",
+   "type": "vacuum",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "Equilibrio de 551D40 con las ecuaciones verdaderas hasta cinco campos",
+   "cases": "5 elegidos contra 11 de 13 en el 5 o el 15 % de los sorteos",
+   "dates": "26 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/551d-real.md",
+    "R7680-R7689",
+    "agents/opus-5.5-high/reports/local-551d-unify.md",
+    "R7813-R7819"
+   ],
+   "reason": "Abierto: equilibrio certificado a grado 7 y a grado 8; reproduce 11 de 13 con cinco números elegidos en pocos sorteos, y el neutrino falla siempre. Un programa.",
+   "text": "Con los diez números de cinco campos calculados hay que apagar un campo, y el equilibrio de cargas obliga a apagar otros tres: quedan 34 encendidos y una fuerza oculta sin romper, que ninguna partícula conocida siente. Bajo ella hay cinco neutrinos pesados con carga +1 y nueve con −1; una masa une uno de cada signo, así que cuatro quedan sin masa a todo orden. Es una pregunta abierta, no un defecto. Energía 1,7·10⁻¹⁵⁶ con 80 cifras. Once de trece cosas en el 5 % o el 15 % de los sorteos según cómo se sortee lo que aún no se sabe calcular; diez o nueve en la mitad. Dos de los cinco elegidos son las masas del octete y del triplete débil, que el punto da iguales. Sale un neutrino de miles de eV y el electrón no tiene masa a este orden. A grado 8 hay un equilibrio certificado muy cerca, con 8 de 13; a grado 9 no se ha encontrado. El evaluador de la otra máquina lee el mismo punto como equilibrio."
+  },
+  {
+   "id": "x551lev",
+   "parent": "x551D40",
+   "type": "vacuum",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "Punto de 551D40 donde las fuerzas se unen sin ajustar nada",
+   "cases": "3 elegidos, ninguna masa a mano, contra 8 de 13",
+   "dates": "26 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/local-551d-levers.md",
+    "R7820-R7829",
+    "agents/opus-5.5-high/reports/local-551d-unify.md",
+    "R7814",
+    "R7815"
+   ],
+   "reason": "Abierto: en el mismo valle, un equilibrio certificado une las tres fuerzas con cada partícula en la masa que le sale; fallan la masa del Higgs, el protón, el quark up y el neutrino. Un programa, falta el primero.",
+   "text": "Las partículas de más de tipo d y L mueven las dos condiciones de la unión en la misma proporción, así que la segunda palanca tiene que ser una pareja de quarks de más o la masa común de octete y triplete. Bajando dos campos (de 0,050 a 0,00009 y de 0,13 a 0,0000002) la pareja queda en 9·10¹³ GeV y octete y triplete en 1,2·10¹¹ GeV: el desajuste es 0,03 con límite 0,5, y pasa en ocho tiradas de ocho. Energía 2,4·10⁻⁶⁶. La masa del Higgs sale 4·10¹² GeV, el protón se desintegraría 5,6 veces más deprisa que el límite por la vía lenta y el quark up sale demasiado ligero; nada de eso estaba en el objetivo de la búsqueda, que fue corta y local. Los cuatro neutrinos pesados protegidos no se mezclan con los corrientes; el que estropea el neutrino es un quinto, sin protección."
+  },
+  {
+   "id": "x0D0Av",
+   "parent": "x0D0A9B",
+   "type": "vacuum",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "Equilibrio de 0D0A9B con ecuaciones verdaderas, visto por dos programas",
+   "cases": "7 elegidos contra 8 o 9 de 13",
+   "dates": "26 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/local-real-w.md",
+    "R7780",
+    "R7782",
+    "agents/opus-5.5-high/reports/local-real-w-second.md",
+    "R7800-R7812"
+   ],
+   "reason": "Abierto: el primer equilibrio con números verdaderos hasta cinco campos que confirman dos programas; fallan las fuerzas, un quark up sin masa y los neutrinos.",
+   "text": "El segundo programa, escrito aparte, da la misma energía (1,713·10⁻⁶² contra 1,71·10⁻⁶²), las mismas fuerzas sobrevivientes y las mismas masas de las partículas de más. Comprobó la tabla de números de partida por dentro, con signos, pero no la calculó de nuevo desde la cuerda. Los dos discrepan en el número de las fuerzas (3,3 a 4,2 contra 7,5 a 8,2; fallan en ambos), en un grupo de partículas pesadas y en por qué falla el neutrino. Quedan sin romper dos fuerzas ocultas que no tocan a ninguna partícula conocida. Se eligen las masas de tres parejas, la del Higgs y los tres números comunes. Quedan sorteados 197 números de seis a ocho campos, y el punto no sigue a grado 9."
+  },
+  {
+   "id": "x551origen",
+   "parent": "x551D40",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "calculado con código",
+   "name": "De dónde salen las cargas de 551D40",
+   "cases": "dos parejas de planos intercambiados y una palabra del código de pegado",
+   "dates": "26 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/551d-origin.md",
+    "R7690-R7695"
+   ],
+   "reason": "El color vive en una pareja de planos que el giro intercambia y la fuerza débil en otra; el 5/3 de la hipercarga sale de sumar 0 + 1/3 + 4/3. Aritmética exacta, un programa.",
+   "text": "La hipercarga reparte un trozo en cada uno de esos cuatro planos y en otros dos que no se mueven. Es el mismo mecanismo de tres bloques grandes estudiado antes, con cada bloque deshecho en planos. El 5/3 no prueba nada en esta clase, porque los modelos se escogieron pidiéndolo: de 400 guardados, 304 lo consiguen así y 7 sin intercambio ni pegado. La misma estructura de cargas existe con 8, 6, 4 y 2 dimensiones grandes, así que no obliga a cuatro; en esta familia las cuatro dimensiones se ponen a mano. Sin revisar por nadie más."
+  },
+  {
+   "id": "lecciones26",
+   "parent": "a2c",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "calculado con código",
+   "name": "Lo que enseñan los segundos programas sobre las herramientas",
+   "cases": "cinco avisos",
+   "dates": "26 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/local-real-w-second.md",
+    "R7800",
+    "R7807",
+    "R7808",
+    "R7811",
+    "agents/opus-5.5-high/reports/local-551d-levers.md",
+    "R7827",
+    "R7828",
+    "agents/opus-5.5-high/reports/local-551d-unify.md",
+    "R7819"
+   ],
+   "reason": "Antes de contar partículas neutras sin masa hay que quitar las que se come una fuerza al romperse; y cada punto guardado debe llevar su diccionario y sus ecuaciones.",
+   "text": "Si no se quitan, esas direcciones aparecen con una masa falsa diminuta y confunden la cuenta de neutrinos: pasó en 0D0A9B en los dos programas. El signo de los números de seis campos depende del orden en que se escriben los campos y hay que fijarlo con una identidad. La regla que da ceros exactos solo está comprobada con una integral hasta cuatro campos. Cuatro números de seis campos salen compatibles con cero sin que ninguna regla lo prediga. Dos puntos guardados no se podían leer sin ayuda de quien los hizo."
   },
   {
    "id": "geo",
@@ -8685,6 +8829,13 @@
     "R6665",
     "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
     "R7200",
+    "agents/opus-5.5-high/reports/local-real-w.md",
+    "R7776",
+    "R7779",
+    "R7780",
+    "R7782",
+    "agents/opus-5.5-high/reports/local-real-w-second.md",
+    "R7800-R7812",
     "agents/opus-5.5-high/reports/local-wide2-chosen.md",
     "R7731",
     "R7737",
@@ -8698,8 +8849,8 @@
     "agents/opus-5.5-high/reports/local-wide-tests.md",
     "R6894"
    ],
-   "reason": "Abierto: con ecuaciones sorteadas hasta grado 8 tiene equilibrios de verdad con el grupo del Modelo Estándar, que reproducen 7 u 8 de 13 con 7 números elegidos. Falta repetirlo con los números verdaderos.",
-   "text": "Partículas de más: 1 Q, 1 u, 4 d, 2 L, 8 e, 1 octete de color, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 45 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. La prueba a todo orden no encuentra ningún conjunto de campos en ninguno de los grupos de sus 64 casos con paridad de materia, para masas de hasta ocho campos y números genéricos. Un programa. Sus equilibrios (cuatro de cinco candidatos) convergen despacio pero lo son. Fallan las fuerzas, un quark up y bottom/top; los neutrinos no están calculados. Aquí octete y triplete débil no comparten sus términos de masa."
+   "reason": "Abierto: tiene el primer equilibrio con ecuaciones verdaderas hasta cinco campos confirmado por dos programas; reproduce 8 o 9 de 13 con 7 números elegidos. Fallan las fuerzas, un quark up y los neutrinos.",
+   "text": "Partículas de más: 1 Q, 1 u, 4 d, 2 L, 8 e, 1 octete de color, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 45 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. La prueba a todo orden no encuentra ningún conjunto de campos en ninguno de los grupos de sus 64 casos con paridad de materia, para masas de hasta ocho campos y números genéricos. Un programa. Sus equilibrios (cuatro de cinco candidatos) convergen despacio pero lo son. Fallan las fuerzas, un quark up y bottom/top; los neutrinos no están calculados. Aquí octete y triplete débil no comparten sus términos de masa. Rehecho el 26 de diciembre con los números verdaderos de tres y cuatro campos (no tiene de cinco): esos puntos dejan de ser equilibrios, pero los cinco se siguen hasta equilibrios certificados con las fuerzas del Modelo Estándar. Un segundo programa confirma el mejor: misma energía, mismas masas, 7 elegidos contra 8 o 9 de 13. Los dos programas discrepan en el número de las fuerzas y en por qué falla el neutrino. Quedan dos fuerzas ocultas sin romper, que ninguna partícula conocida siente. No sigue a grado 9."
   },
   {
    "id": "x1D9796",
@@ -8893,6 +9044,12 @@
     "R6665",
     "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
     "R7200",
+    "agents/opus-5.5-high/reports/551d-real.md",
+    "R7680-R7689",
+    "agents/opus-5.5-high/reports/local-551d-levers.md",
+    "R7820-R7829",
+    "agents/opus-5.5-high/reports/551d-origin.md",
+    "R7690-R7695",
     "agents/opus-5.5-high/reports/551d-structure.md",
     "R7670-R7678",
     "agents/opus-5.5-high/reports/551d-climb.md",
@@ -8924,8 +9081,8 @@
     "R6892",
     "R6895-R6897"
    ],
-   "reason": "Abierto: su mejor punto (5 números elegidos, 11 de 13) era un equilibrio de unas ecuaciones con parte de los números sorteados; con los diez verdaderos de cinco campos deja de serlo. El número queda en suspenso mientras se rehace.",
-   "text": "Partículas de más: 1 Q, 8 d, 5 L, 2 e, 1 octete de color, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 55 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Se apartó porque ninguna fuerza oculta suya explica la rotura de la supersimetría; eso es una suposición nuestra, no un fallo medido. Era el mejor caso para romper la supersimetría con una fuerza oculta. Con campos pequeños la constante que haría falta es exactamente cero y siempre queda algún par sin masa; cuando no es cero, los campos valen más que la escala de la cuerda. No es una imposibilidad: dos de sus seis clases están sin andar. Su vacío de grado 6 era de unas ecuaciones con todos los números sorteados; el que cuenta ahora es de grado 7, con los números verdaderos de tres y cuatro campos. Una simetría exacta con una pareja de quarks ligera prohíbe en él la masa del Higgs, pero esa misma simetría anula la constante. Corrección del 26 de diciembre: de los diez números de cinco campos, calculados por primera vez, uno sale cero dentro del error, y con él una condición de equilibrio se queda con un solo término. Sin sortear nada se sabe que 76 de 1045 números son cero exactos, que solo sobrevive la paridad de materia, que las jerarquías de masas salen de la estructura y que el octete y el triplete débil reciben masa de los mismos 106 términos, por lo que esa rama no une las fuerzas sin elegir dos masas. No hay ninguna obstrucción exacta del modelo. La subida a grado 10, con ecuaciones sorteadas, da 6 de 13."
+   "reason": "Abierto: rehecho con las ecuaciones verdaderas hasta cinco campos, tiene un equilibrio certificado que reproduce 11 de 13 con 5 números elegidos en el 5 o el 15 % de los sorteos, y otro donde las fuerzas se unen sin ajustar nada (8 de 13 con 3). El neutrino falla en los dos.",
+   "text": "Partículas de más: 1 Q, 8 d, 5 L, 2 e, 1 octete de color, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 55 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Se apartó porque ninguna fuerza oculta suya explica la rotura de la supersimetría; eso es una suposición nuestra, no un fallo medido. Era el mejor caso para romper la supersimetría con una fuerza oculta. Con campos pequeños la constante que haría falta es exactamente cero y siempre queda algún par sin masa; cuando no es cero, los campos valen más que la escala de la cuerda. No es una imposibilidad: dos de sus seis clases están sin andar. Su vacío de grado 6 era de unas ecuaciones con todos los números sorteados; el que cuenta ahora es de grado 7, con los números verdaderos de tres y cuatro campos. Una simetría exacta con una pareja de quarks ligera prohíbe en él la masa del Higgs, pero esa misma simetría anula la constante. Corrección del 26 de diciembre: de los diez números de cinco campos, calculados por primera vez, uno sale cero dentro del error, y con él una condición de equilibrio se queda con un solo término. Sin sortear nada se sabe que 76 de 1045 números son cero exactos, que solo sobrevive la paridad de materia, que las jerarquías de masas salen de la estructura y que el octete y el triplete débil reciben masa de los mismos 106 términos, por lo que esa rama no une las fuerzas sin elegir dos masas. No hay ninguna obstrucción exacta del modelo. La subida a grado 10, con ecuaciones sorteadas, da 6 de 13. Rehecho el 26 de diciembre: el punto antiguo no es un equilibrio. El nuevo tiene 34 campos encendidos y deja sin romper una fuerza oculta que ninguna partícula conocida siente; con ella quedan cuatro neutrinos pesados sin masa a todo orden (pregunta abierta, no defecto). El electrón no tiene masa a este orden. Octete y triplete débil llevan el mismo número delante de su masa, así que pesan igual. A grado 8 hay un equilibrio certificado cercano (8 de 13); a grado 9 no se ha encontrado. Sus cargas vienen de dos parejas de planos intercambiados; sus cuatro dimensiones se eligen, no se derivan."
   },
   {
    "id": "x5AFAC9",
@@ -15394,6 +15551,41 @@
    "a": "elegidos",
    "b": "xB565v10",
    "label": "su cuenta hay que repetirla"
+  },
+  {
+   "a": "x551real",
+   "b": "x551v",
+   "label": "lo sustituye con las ecuaciones verdaderas"
+  },
+  {
+   "a": "x551lev",
+   "b": "x551real",
+   "label": "otro punto del mismo valle"
+  },
+  {
+   "a": "x551estr",
+   "b": "x551real",
+   "label": "fija qué campos se apagan"
+  },
+  {
+   "a": "perm236",
+   "b": "x551origen",
+   "label": "no lleva estas cargas"
+  },
+  {
+   "a": "d4elige",
+   "b": "ciclo6a",
+   "label": "la forma existe en toda dimensión de la familia"
+  },
+  {
+   "a": "lecciones26",
+   "b": "multiprec",
+   "label": "otra regla para contar partículas sin masa"
+  },
+  {
+   "a": "x0D0Av",
+   "b": "sorteado",
+   "label": "rehecho con números verdaderos"
   }
  ]
 }

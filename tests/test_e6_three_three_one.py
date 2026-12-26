@@ -3376,3 +3376,100 @@ def test_r7680_r7916_stored_data_of_integration_17():
     assert frames["E6 minimal weights on A2^3"]["minimal weights"] == 54
     match = _stored("d4_left_order6_match")
     assert all(row["6A present"] for row in match if row["D"] >= 4)
+
+
+def _su3_product(x, y):
+    out = Counter()
+    for (a, b), n in x.items():
+        for (c, d), k in y.items():
+            out[a + c, b + d] += n * k
+    return out
+
+
+def _su3(p, q):
+    """Weights (Dynkin labels, with multiplicity) of the SU(3) representation (p, q)."""
+
+    def power(n, sign):
+        out = Counter()
+        for i in range(n + 1):
+            for j in range(n - i + 1):
+                out[sign * (i - j), sign * (2 * j + i - n)] += 1
+        return out
+
+    out = _su3_product(power(p, 1), power(q, -1))
+    if p and q:
+        out.subtract(_su3_product(power(p - 1, 1), power(q - 1, -1)))
+    return +out
+
+
+def _su3_net(weights):
+    """Net chiral content {(p, q): number} of a sum of weights."""
+    left, found = Counter(weights), Counter()
+    while +left:
+        top = max((w for w in +left if min(w) >= 0), key=lambda w: (sum(w), w))
+        n = left[top]
+        found[top] += n
+        for w, k in _su3(*top).items():
+            left[w] -= n * k
+    return {(p, q): n - found[q, p] for (p, q), n in found.items() if n > found[q, p]}
+
+
+def test_r7830_r7929_stored_data_of_integration_18():
+    """Stored numbers (repaired points, R supports, A2^11) and the colour count of R7929."""
+    fixed = _stored("s551d_levers_recertified")
+    assert len(fixed) == 33 and all(r["items unchanged"] for r in fixed.values())
+    after = [r["V after the correction, exact W"] for r in fixed.values()]
+    before = [r["V of the point as stored before, exact W"] for r in fixed.values()]
+    assert max(after) < 1e-65 and 6e-34 < min(before) and max(before) < 8e-34
+    neutral = _stored("s551d_levers_neutral_fixed")
+    assert {r["N without mass"] for rows in neutral.values() for r in rows} == {5}
+    points = _stored("s551d_levers_pareto")["points"]
+    key = "items with one m_S (3, 4-5, 6, 7, 8, 9, 10, 11, 12, 13)"
+    assert [k for k, v in points[28][key].items() if not v] == ["4-5", "13"]
+    assert [k for k, v in points[23][key].items() if not v] == ["3", "10", "13"]
+    assert len(points) == 32 and all(p["certified (V < 1e-50)"] for p in points)
+    law = "law A, without string thresholds"
+    first = _stored("rsym_551d_levers_checks_A2")[law]["multiprecision"]
+    assert first["histogram of the number passed of 13"][7:9] == [4, 16]
+    assert first["quantiles 5, 50, 95 %"]["forces, nothing refitted, m_S from dimension 5"][2] < 0.5
+    other = _stored("rsym_551d_levers_checks_endpoint28")[law]["multiprecision"]
+    assert other["histogram of the number passed of 13"][8:11] == [4, 11, 5]
+    assert other["quantiles 5, 50, 95 %"]["forces, nothing refitted, m_S from dimension 5"][0] > 0.5
+    n = _stored("rsym_551d_levers_neutral_A2")["law A draw 100"]
+    assert (n["charged"]["exactly massless"], n["neutral"]["exactly massless"]) == (4, 1)
+    for name in ("rsym_551d_cases_all", "rsym_551d_cases_gshp"):
+        run = _stored(name)
+        assert run["complete"] and run["supports found"] == []
+    assert len(_stored("rsym_551d_list8")["found"]) == 8
+    short = {s["name"]: s["pair blocks"] for s in _stored("rsym_551d_allorders")["found"]}
+    assert len(short) == 7 and all(
+        sum(short[k][b] for b in ("Q", "d odd", "d even")) == 7 for k in ("E0", "E1", "E2", "E3")
+    )
+    models = _stored("a2_11_build")["models"]
+    assert max(m["closure defect"] for m in models.values()) < 2e-12
+    assert not any(m["below zero"] for m in models.values())
+    sectors = models["second_Z6I-swap_0"]["massless per sector"]
+    assert list(sectors.values()) == [656, 54, 216, 236, 216, 54]
+    # net matter of the chiral 2.3.6 model: (number, representation of SU(3)_3, of SU(3)_6)
+    net = [(3, (1, 0), (1, 0)), (3, (1, 0), (0, 2)), (1, (0, 3), (0, 0)), (2, (0, 0), (3, 0))]
+
+    def colour(on3, on6):
+        total = Counter()
+        for number, a, b in net:
+            for w, k in _su3_product(on3(a), on6(b)).items():
+                total[w] += number * k
+        return _su3_net(total)
+
+    def same(r):
+        return _su3(*r)
+
+    def conjugate(r):
+        return _su3(*r[::-1])
+
+    def silent(r):
+        return Counter({(0, 0): sum(_su3(*r).values())})
+
+    assert colour(same, silent) == {(1, 0): 27, (0, 3): 1}
+    assert colour(silent, same) == {(1, 0): 9, (0, 2): 9, (3, 0): 2}
+    assert colour(same, same) == {(1, 2): 3, (2, 0): 3, (0, 1): 6, (3, 0): 1}
+    assert colour(same, conjugate) == {}

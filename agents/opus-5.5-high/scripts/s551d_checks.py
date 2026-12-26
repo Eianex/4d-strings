@@ -412,6 +412,41 @@ def count(cert_path, out, draws=200, nu_only=0):
     rk = int(np.linalg.matrix_rank(gold, 1e-9))
     pn = np.linalg.svd(gold.conj())[2][rk:].conj().T                     # N with g^dagger n = 0
     say("N states", len(npos), "odd root vectors on the vevs", len(gold), "rank", rk)
+    # the same in 40 digits (551d-levers): eaten directions and N mass terms from the multiprecision vevs, complement taken in multiprecision.
+    # With the double-precision copies one protected state got a false mass of about 1e-25.
+    gold_mp = []
+    for pair in ops.values():
+        for lk in pair.values():
+            g = [mp.mpc(0)] * len(npos)
+            for a, b, zz in lk:
+                if a in npos and b in pos:
+                    g[npos[a]] += mp.mpf(float(zz)) * v[pos[b]]
+            if max(abs(t) for t in g) > mp.mpf(10) ** -12:
+                gold_mp.append(g)
+    pn_mp = mp.eye(len(npos))
+    if gold_mp:
+        pn_mp = mp.svd_c(mp.matrix(gold_mp).apply(mp.conj), full_matrices=True)[2][rk:, :].transpose_conj()
+    mn_idx = [a for a in range(len(r2)) if nm2[a] == "MN"]
+    mn_val = {}
+    for a in mn_idx:
+        t = mp.mpc(1)
+        for i in r2[a][5]:
+            t *= v[i]
+        mn_val[a] = t
+
+    def mn_exact(co, tot, sel):
+        m = mp.zeros(len(npos), len(npos))
+        for a in mn_idx:
+            if deg2[a] > tot or not sel[a]:
+                continue
+            if deg2[a] <= 4:
+                if not abs(np.nan_to_num(ex2[a])) > 1e-9:
+                    continue
+                cc = mp.mpf(float(ex2[a]))
+            else:
+                cc = mp.mpc(co[a].real, co[a].imag)
+            m[int(ent2[a][0]), int(ent2[a][1])] += cc * mn_val[a]
+        return pn_mp.T * (m + m.T) * pn_mp
     res = {"info": info, "eaten N": {"N": len(npos), "vectors": len(gold), "rank": rk}, "laws": {}}
 
     def tensors2(co, tot, sel):
@@ -472,9 +507,13 @@ def count(cert_path, out, draws=200, nu_only=0):
                      "Bp": np.einsum("ucd,ca,sd->uas", t2["Bp"], ld, vbh.conj()), "F": np.einsum("abcl,lm->abcm", f_t, ll), "R": np.einsum("uvde,da,eb->uvab", t2["R"], ld, le_), "S": np.maximum(st, 1e-15),
                      "qu": rot["yu"][0], "ur": rot["yu"][1], "dr": rot["yd"][1], "le": rot["ye"][0], "er": rot["ye"][1]}
                 p5, p6, each = (0.0, 0.0, [0.0] * len(st)) if nu_only else proton(z)
-                mn = pn.T @ (t2["MN"] + t2["MN"].T) @ pn
-                yn = np.einsum("abc,ai,b->ic", t2["yn"], ll, hu) @ pn
                 exact_svd = dr < 3 or bool(nu_only)
+                if exact_svd and tag == TAGS[0]:
+                    mn = mn_exact(co2, tot, sel)
+                    yn = np.einsum("abc,ai,b->ic", t2["yn"], ll, hu) @ mpm(pn_mp)
+                else:
+                    mn = pn.T @ (t2["MN"] + t2["MN"].T) @ pn
+                    yn = np.einsum("abc,ai,b->ic", t2["yn"], ll, hu) @ pn
                 qn, sn, bnh = svd_mp(mn) if exact_svd else np.linalg.svd(mn)
                 zero = sn < (1e-25 if exact_svd else 1e-13)
                 kn = yn @ bnh.conj().T

@@ -4095,6 +4095,126 @@ El primer vacío con W real hasta grado 5 **confirmado por dos códigos** es el 
 
 **En marcha, sin conclusiones aquí:** `551d-rsym` (soportes con simetría R exacta en 551D40AD725A) y la búsqueda de la otra sesión con μ, dimensión 6 y Yukawas en el coste.
 
+## 215. R7920 a R7925, R7928 y R7929: la permutación 2·3·6 de A₂¹¹, construida
+
+Informe `a2-11-build.md`. Motor exacto de R1120; un motor, un autor, sin revisar. Es lo que R7912 dejó en reserva.
+
+**Red y pegado (R7920).** σ = (1 2)(3 4 5)(6…11) conserva exactamente 24 códigos ternarios (búsqueda exhaustiva), en dos clases de 12 según cómo actúe sobre el pegado Z₃³. El pegado con A₂³ es único en cada clase. La clase A admite el giro derecho Z3; la B, Z6-I y Z6-II **solo intercambiando dos planos derechos** (mismos autovalores). Las rotaciones Z6 plano a plano no pegan con ningún código.
+
+**Sin desplazamiento (R7921, R7922).** Tres modelos: cierre modular < 2·10⁻¹² en 36 pares, multiplicidades enteras, N = 1, 0 taquiones, 0 anomalías. Con Z6-I y Z6-II el álgebra es SU(3)₂ × SU(3)₃ × SU(3)₆. Los tres son vectoriales, y es forzoso: −1 sobre Γ conmuta con el giro, invierte las cargas y conserva la helicidad (*symbolic*, a mano).
+
+**Desplazamientos (R7923 a R7925).** Exhaustivo en órdenes 6, 12 y 18. A orden 6 solo h = 0 cumple la igualdad de niveles; a orden 12 las 36 clases son autoconjugadas; a orden 18 ninguna de las 240 lo es, y son 9 inequivalentes por red. Las nueve se han corrido con Z6-I y dos con Z6-II; ninguna con Z3. La clase (3,1,1) conserva SU(3)₂ × SU(3)₃ × SU(3)₆ con materia neta
+
+3 (1,3,3) + 3 (1,3,6̄) + (1,10̄,1) + 2 (1,1,10),
+
+la misma (conjugada) con Z6-I y Z6-II.
+
+**Toda elección de color falla (R7929, *symbolic* sobre ese contenido).** Un homomorfismo SU(3) → SU(3)³ es en cada factor trivial, identidad o conjugación. El factor de nivel 2 no lleva materia quiral neta, así que quedan cuatro casos, contados por pesos en la prueba guardada:
+
+| color | contenido neto de color |
+|---|---|
+| SU(3)₃ | 27 (3) + (10̄) |
+| SU(3)₆ | 9 (3) + 9 (6̄) + 2 (10) |
+| diagonal de SU(3)₃ y SU(3)₆ | 3 (15̄) + 3 (6) + 6 (3̄) + (10) |
+| diagonal con uno conjugado | nada: 3 (10) + 3 (10̄) y reales |
+| SU(3)₂ solo | nada |
+
+El informe trataba las dos primeras; la cuenta a mano del coordinador sobre las diagonales queda confirmada. El modelo literal quiral queda **apartado como Modelo Estándar** y se conserva como modelo de cuerdas consistente.
+
+## 216. R7926 y R7927: el orbifold de orden 6 de E₆³A₂² con SU(3)⁷ y tres familias netas
+
+La clase (3,3,3) de orden 18 con Z6-I es, dividiendo primero por g⁶, el orbifold de orden 6 de la red de raíces E₆³A₂² con dos E₆ y dos A₂ intercambiados y cada E₆ roto a SU(3)³. Las dos construcciones coinciden sector a sector (656, 54, 216, 236, 216, 54), con el **mismo motor**. **No es una propiedad de la permutación 2·3·6** (R173 en un caso concreto).
+
+Grupo SU(3)₁³ × SU(3)₂⁴, rango 14, sin U(1) anómala. De 30 pares ordenados (color, débil) con materia común, 24 tienen materia quiral con color, y en los 24 hay una hipercarga (barrido en múltiplos de 1/3, SU(2) dentro de un solo SU(3)) que deja **exactamente tres familias netas y nada más quiral**. Con los dos a nivel 2, una elección da niveles (2, 2, 10/3) y ninguna carga fraccionaria entre los 358 fermiones de Weyl sin masa; la otra da k_Y = 22/9 y 48 estados fraccionarios. Con Z6-II el mismo desplazamiento no admite hipercarga con familias completas en el barrido (R7928).
+
+**Elegido:** la red, el giro derecho, el desplazamiento, qué SU(3) es color y cuál contiene la fuerza débil, la hipercarga. **Sin estudiar:** la ruptura de SU(3)⁷, F, D, masas, superpotencial. El 5/3 no es evidencia (R7691, R7693). D = 4 sigue elegido (R7916).
+
+## 217. R7830 a R7837 y R7905: 551D40AD725A, puntos A2, 28, 23 y 26
+
+**Reparación (R7830).** El lector de `s551d_unify.py` tomaba los coeficientes de W y los vevs antes de subir la precisión: los puntos certificados hasta el 26 de diciembre son ceros de W redondeado a 16 cifras (V ≈ 7·10⁻³⁴ con el exacto). A2 y 32 puntos finales reparados: V ≤ 8·10⁻⁶⁶, movidos ≤ 10⁻¹⁶, ninguna comprobación cambia. El bueno es A2 en `s551d_levers_points_quoted.json`; `s551d_levers_point_A2.json` queda sustituido. Los puntos anteriores de `local-551d-unify.md` están anotados, no rehechos. Al integrar se ha vuelto a pasar `s551d_levers_filecheck.py`: Σ|F|² entre 6·10⁻⁹¹ y 1,4·10⁻⁸⁸ en los cuatro puntos citados.
+
+**Primer código sobre A2 y 28 (R7905).** Mismos 185 monomios; con 48π² exacto V = 4·10⁻³⁵ y refinado 7·10⁻¹⁶³ en el mismo punto; ninguna pareja sin masa en 40 de 40 sorteos por punto. **A2:** fuerzas sin ajustar nada en 40 de 40, falta 0,10 a 0,34 (el 0,03 de R7824 es el extremo favorable); 8 de 13 en 16 de 20 (ley A) y 13 de 20 (B). **28:** 9 típico, 10 en 5 de 20 con las dos leyes.
+
+*Nota de integración sobre el 28.* Las comprobaciones 4-5 del primer código se juzgan con las masas del octete y de W3 **elegidas** y con el m_S que pide la dimensión 5. En ese recuento el 28 pasa las fuerzas y falla μ, con 5 elegidos. Con nada ajustado y m_S = 10¹¹·⁸ GeV, que es la lectura de R7834, fallan las fuerzas (1,75 a 2,44) y pasa μ (1 a 6·10¹¹ GeV): se intercambian dos comprobaciones y el total es el mismo. Leído de los cuantiles guardados, no sorteo a sorteo.
+
+**Cinco N sin masa (R7831, R7905).** Con las direcciones comidas construidas en multiprecisión: cuatro cargados bajo la U(1) oculta (9 − 5) y sin acoplo a L H_u, y el neutro (95,0), que da el Dirac (1,1 a 6,6 keV en el cero de R7682; 1,5 a 9,1 MeV en A2). Corrige la cuenta de «cuatro exactos» y la masa falsa de 60 a 250 eV.
+
+**Búsqueda con todo en el coste (R7833 a R7836, un código salvo el 28).** 32 finales certificados, ninguna masa a mano, ninguno pasa todo salvo neutrinos.
+
+| punto | elegidos | de 13 | pasa | falla |
+|---|---|---|---|---|
+| 28 | 3 | 10 en su sorteo; 9 típico | todo de 3 a 12 menos las fuerzas | fuerzas 2,46; Dirac 1,6 MeV |
+| 23 | 4 (μ a mano) | 9 | fuerzas 0,48, dimensión 5 y 6 a la vez en 4 de 8 | μ 1,6·10¹⁴ GeV, up/top 8,9·10⁻⁹, Dirac 5,3 MeV |
+| A2 | 3 | 8 | fuerzas | μ 4·10¹² GeV, dimensión 6, up/top 1,7·10⁻¹⁰, Dirac 2,3 MeV |
+| 26 (m_S = 4·10¹² GeV, fuera de la malla) | – | – | μ, dimensión 5 y 6 | fuerzas 0,54 por poco; up/top 3,3·10⁻¹⁰ |
+
+**Tensión de μ con las fuerzas (R7837).** μ ∝ (3,0)(35,1)(64,0)(65,0)(131,0) y un par L ligero ∝ (61,1)(64,0)(94,0)(131,0): comparten (64,0) y (131,0). Los monomios son reglas de selección; que dominen está visto en cuatro puntos. No es una exclusión. Que el up caiga porque cae (79,0) no está derivado: es la pregunta de `551d-joint`, en marcha.
+
+## 218. R7900 a R7904 y R7906: 551D40AD725A, soportes donde F se anula idénticamente
+
+Informe `551d-rsym.md`. Condición: cada monomio de W tiene al menos **dos** campos fuera del soporte.
+
+* **Refutados los dos soportes de R7676** (semillas 243 y 320): W = 0 pero hay cúbicos de coeficiente ±1 lineales en un campo apagado (R7900, exacto). Corrige a `551d-structure`, que solo miraba W.
+* **Ninguno a todo orden con todo (R7901).** F = 0 idénticamente, D = 0, ninguna U(1) sobrante con campos del Modelo Estándar y masa (≤ 8 vevs) para toda pareja: ninguno. **Búsqueda completa por casos con código, no demostración formal**: filtro D en doble precisión, términos aprendidos con programa entero. Supone no nulos los términos de grado 11 a 13 que las reglas permiten.
+* **Hasta grado 10, exactamente ocho** soportes maximales de 27 campos (R7902); los ocho tienen un término permitido de grado 12 y ninguno la Yukawa cúbica del top. Punto certificado V = 7·10⁻¹⁵¹: 6 elegidos contra 6 de 13 en 40 de 40 (R7906).
+* **A todo orden con dos parejas cortas (R7903).** E0 a E3, F = 0 demostrado con certificados racionales exactos; E0 y E1 conservan el top. Pasan 4 de 13. Salen de 74 hallados en una muestra: **lista parcial**. Otros tres con una sola pareja corta quedan fuera, porque sus dobletes ocultos se alinean y sobrevive una U(1) que llevan quarks y leptones.
+* **Un vev más** recupera a lo sumo una de las dos parejas (R7904).
+
+Nada de esto excluye vacíos por cancelación entre términos (R7682, R7824), que siguen siendo los mejores.
+
+## 219. El término D de la raíz oculta que faltaba en los filtros
+
+`551d-rsym` vio que su filtro D usaba solo las 14 cargas U(1). En 551D40AD725A actúa además una raíz oculta (8 dobletes) y D = 0 pide que las longitudes de los dobletes cierren un polígono. Es la misma omisión que R7153 y R7171 encontraron en los puntos publicados. Leído el código de los demás filtros:
+
+| registro | qué filtro | efecto |
+|---|---|---|
+| R7651, R7655 (`climb_551d.py`) | `flat_point` con las 14 cargas | 9 conjuntos y 16 soportes son cotas superiores; lo resuelto no cambia |
+| R7670, R7671, R7676 (`structure_551d.py cone`) | programa lineal con las 14 cargas | las listas D-planas son condiciones necesarias; que ninguna pase la prueba de toro sigue en pie; las 138 son cota superior |
+| R7636 (`c14c_chosen.py`) | cargas; faltan 2 raíces ocultas | 744 soportes, cota superior; los 859 ceros no cambian |
+| R7682, R7687, R7824, R7830 y los certificados de `chosen_551d`, `real_551d`, `c14c` | todos los generadores | sin efecto |
+
+Un filtro más débil solo deja pasar de más: las negativas («ningún soporte») se mantienen y las cuentas positivas son cotas superiores. Los registros de otros contenidos que ya dicen «solo Cartan» (R6942 a R6944, R6985, R7113, R7310, R7315, R7384, R7442) no se tocan.
+
+## 220. Clasificación «elegidos contra reproducidos» a 26 de diciembre, tercera
+
+Sustituye a la de la sección 213 en las filas que repite. Regla del dueño: nada se descarta por tener números elegidos.
+
+| contenido y punto | elegidos | reproducidos | fracción de sorteos | W usada | códigos |
+|---|---|---|---|---|---|
+| 551D40AD725A, cero de grado 7 (R7683) | 5 (dos masas a mano) | 11 de 13 | 5 % (A), 15 % (B); 10 o 9 en la mitad | real hasta grado 5, sorteada desde 6 | uno (y segunda lectura) |
+| 551D40AD725A, punto 28 (R7834, R7905) | 3 | 9 de 13; 10 | 11 de 20; 5 de 20 (las dos leyes) | igual | **dos** (con la nota de la sección 217) |
+| 551D40AD725A, punto 23 (R7833) | 4 (μ a mano) | 9 de 13 | fuerzas y protón juntos, 4 de 8 | igual | uno |
+| 551D40AD725A, punto A2 (R7824, R7905) | 3 | 8 de 13 | 16 de 20 (A), 13 de 20 (B) | igual | **dos** |
+| 551D40AD725A, cero de grado 8 (R7687) | 5 | 8 de 13 | – | igual | uno |
+| 551D40AD725A, lista 0 de R7902 (R7906) | 6 | 6 de 13 | 40 de 40 | el cero no depende de W hasta grado 10; masas sorteadas | uno |
+| 551D40AD725A, E0 y E1 (R7906) | los comunes y dos parejas sin masa | 4 de 13 | 40 y 38 de 40 | el cero no depende de W | uno |
+| 0EF54B38C4FD, carácter 16 (R7783) | 13 | 9 a 10 de 13 | – | real hasta grado 5 | uno |
+| 0D0A9B9832EE, carácter 41 (R7812) | 7 | 8 a 9 de 13 | – | real hasta grado 5 | **dos** |
+| C14C91A0588D, clase 177, grado 10 | 3 (8 con cinco masas) | 7 de 13 (8) | 100 de 100 | real hasta grado 4 y regla de ceros | uno |
+| 34D17760649D, carácter 43, grado 8 | 17 | 8 de 13 | – | sorteada entera | uno |
+| E62FC0CF2572, carácter 24, grado 8 | 9 | 6 a 8 de 13 | – | sorteada entera | uno |
+| F73D172E8E3C, carácter 76, grado 8 | 8 | 6 a 7 de 13 | – | sorteada entera | uno |
+| B565D9970A05, clase 18, grado 10 | 40 | 3 de 12 | todos | real hasta grado 4 y 136 valores de grado 5 y 6 | dos |
+
+El orbifold E₆³A₂² de la sección 216 no entra: sin vacío ni masas.
+
+## 221. Estado, correcciones y trabajo abierto
+
+**Vacíos buenos: ninguno.** Todos los contenidos de la tabla siguen **abiertos**. La permutación literal quiral, apartada como Modelo Estándar (R7929). El modelo E₆³A₂² con SU(3)⁷, abierto.
+
+**Correcciones a registros (29 con nota (c), ningún estado cambia).** R7676 corregido por R7900 (también en el título). R7824 a R7829: punto reparado y comprobado por el primer código; cinco N, no cuatro. R7768 a R7774, R7813, R7815, R7817, R7820, R7822 y R7823: certificados con W redondeado. R7683: Dirac 1200 a 6600 eV. R7651, R7655, R7670, R7671, R7636: filtro D incompleto. R7912 y R7916: construido.
+
+**La otra sesión ha terminado** por orden del dueño; esta línea sigue sola. Trabajo abierto:
+
+1. `551d-joint` (R7930 a R7939), **en marcha, sin conclusiones aquí**: si las ecuaciones obligan a (79,0) a caer; búsqueda desde el punto 26 con m_S por encima de 10¹¹·⁸ GeV en el coste; la dirección que baja la masa de Dirac; y las 9 direcciones planas complejas de R7814 contra las 20 reales de R7682 y R7820.
+2. `su3-7-breaking` (R7940 a R7949), en cola: la ruptura de SU(3)⁷.
+3. Sector neutro de 0D0A9B9832EE: no coincide entre los dos códigos (2c7a1b60 y b10009fa).
+4. Ramas parciales de la otra sesión, paradas el 25 de diciembre y **no integradas**: `local-parity-ceiling` 2552857b, `local-lean-fine` b9c2f419, `local-other-torsions` 484f8190, `local-det192-filters` 6436fed6, `local-mu-nogo` (parte 2) 5aec7aec, `local-wide2b` 67be603a, `local-wide-20` 61763f7d.
+
+**Dudas que quedan escritas.** (1) R7920 a R7928 son de un solo motor. (2) R7901 depende de coeficientes no conocidos de grado 11 a 13. (3) El recuento del 28 entre códigos (sección 217) está leído de cuantiles. (4) R7903 se registra *symbolic* por F = 0; su D = 0 es numérico. (5) R5032 a R5036 existen solo en `model/opus-5.5-b`. (6) Siguen las de la sección 214 no citadas aquí.
+
+**Bloques de identificadores.** R7838 a R7899 y R7950 a R7999, libres de esta sesión; R7907 a R7909 y R7917 a R7919, sin usar; R7930 a R7949, reservados como arriba.
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -4107,7 +4227,9 @@ El primer vacío con W real hasta grado 5 **confirmado por dos códigos** es el 
 
 ## Siguiente paso
 
-**Lo primero (sección 208).** Comprobar con el primer código y cargas enteras exactas el punto `agents/opus-5.5-high/data/s551d_levers_point_A2.json`: F = D = 0 con el W del certificado `real_551d_cert_Z0_A0_degree7.json.gz` (`real_551d_mp.py cert`), masas de todas las parejas en multiprecisión, las fuerzas sin ajustar nada con m_S = 10¹¹ GeV y las trece comprobaciones. **(551D40AD725A, sección 207)** Descenso conjunto a grado 8 desde el cero certificado del soporte reducido, con tiempo largo: `python real_551d.py descend X.pkl data/real_551d_support_degree8.jsonl "without (64, 0);(113, 0)" 1800 desc8.jsonl`, luego `real_551d_mp.py cert` y `SIX=1 … checks … 20 200 8`; después, qué campo apagar para quitar la ecuación de un término de grado 9. **(Regla de cuatro, sección 211)** Construir el modelo de la permutación 2·3·6 sobre A₂¹¹ con el giro derecho Z6-II o Z6-I sobre A₂³: igualdad de niveles en todos los sectores con el levantamiento de g, y solo el espectro sin masa y las anomalías (R7920 a R7929). **(0D0A9B9832EE, sección 209)** Fijar con la identidad gauge el signo de los coeficientes de seis campos y calcular los 26 monomios de grado 6 que la regla no anula; comparar entre los dos códigos, entrada a entrada, el bloque e impar y las entradas L H_u N sobre los singletes sin masa. **(Herramientas, sección 212)** Quitar las direcciones de Goldstone con los vevs de 40 cifras en `s551d_checks.count`; repasar con esa regla el neutrino de B565D9970A05; guardar con cada punto su diccionario de etiquetas y su W. **(Lista de comprobaciones)** Poner un suelo a μ.
+**Lo primero (sección 216).** Decidir si el modelo E₆³A₂² con SU(3)⁷ rompe a SU(3) × SU(2) × U(1)_Y: listar los campos sin masa neutros bajo el Modelo Estándar (color X₁, débil en X₂, la hipercarga con niveles (2, 2, 10/3) de `a2_11_sm.py`), y buscar D = 0 con **todos** los generadores de SU(3)⁷; no hay U(1) anómala, así que son direcciones planas. Después, compararlo con sus posibles hijos por un segundo Z₃ entre los 400 modelos de R7691, y un segundo código para el espectro. **(551D40AD725A, sección 217)** Terminar `551d-joint`: ¿obligan F y D a que (79,0) caiga?, y una búsqueda local desde el punto 26 con m_S por encima de 10¹¹·⁸ GeV y todo en el coste. **(551D40AD725A, sección 218)** Tabla finita de dos campos más sobre E0 y E1 (unas 1400 parejas, `rsym_551d_third.py` ampliado), empezando por E0 + (57,0), quedándose con las que rompan F a grado ≥ 9. **(0D0A9B9832EE)** Comparar entre los dos códigos, entrada a entrada, el bloque e impar y las entradas L H_u N. **(Permutación literal, sección 215)** Los desplazamientos de orden 18 con el giro derecho Z3, sin prioridad.
+
+Anteriores (26 de diciembre, segunda entrada): **Lo primero (sección 208).** Comprobar con el primer código y cargas enteras exactas el punto `agents/opus-5.5-high/data/s551d_levers_point_A2.json`: F = D = 0 con el W del certificado `real_551d_cert_Z0_A0_degree7.json.gz` (`real_551d_mp.py cert`), masas de todas las parejas en multiprecisión, las fuerzas sin ajustar nada con m_S = 10¹¹ GeV y las trece comprobaciones. **(551D40AD725A, sección 207)** Descenso conjunto a grado 8 desde el cero certificado del soporte reducido, con tiempo largo: `python real_551d.py descend X.pkl data/real_551d_support_degree8.jsonl "without (64, 0);(113, 0)" 1800 desc8.jsonl`, luego `real_551d_mp.py cert` y `SIX=1 … checks … 20 200 8`; después, qué campo apagar para quitar la ecuación de un término de grado 9. **(Regla de cuatro, sección 211)** Construir el modelo de la permutación 2·3·6 sobre A₂¹¹ con el giro derecho Z6-II o Z6-I sobre A₂³: igualdad de niveles en todos los sectores con el levantamiento de g, y solo el espectro sin masa y las anomalías (R7920 a R7929). **(0D0A9B9832EE, sección 209)** Fijar con la identidad gauge el signo de los coeficientes de seis campos y calcular los 26 monomios de grado 6 que la regla no anula; comparar entre los dos códigos, entrada a entrada, el bloque e impar y las entradas L H_u N sobre los singletes sin masa. **(Herramientas, sección 212)** Quitar las direcciones de Goldstone con los vevs de 40 cifras en `s551d_checks.count`; repasar con esa regla el neutrino de B565D9970A05; guardar con cada punto su diccionario de etiquetas y su W. **(Lista de comprobaciones)** Poner un suelo a μ.
 
 Anteriores (26 de diciembre, primera entrada): **Lo primero (secciones 199 y 200).** Terminar `551d-real`: el descenso de grado 7 de 551D40AD725A, carácter 39, con el W real hasta grado 5 (los diez coeficientes de `data/structure_551d_degree5.json`, el nulo puesto a cero y a ±2σ) y los 76 ceros fuera (`ZEROS=zeros5.json`, `chosen_551d_descent.py`), desde el punto guardado con (112,0) apagado y con (69,0) apagado; todas las cuentas de «sin masa» y el neutrino en multiprecisión; si hay cero, `structure_551d.py decisive` y `approx` sobre él y `s551d_unify.py all` (sección 200). **(Coeficiente nulo)** 10⁸ muestras más con `structure_551d_five_high.py` y buscar la razón del cero. **(R7775)** Calcular el coeficiente de grado 6 de (3,0)(35,1)(48,0)(111,0) para el octete y para W3: si son iguales, el cociente es 1. **(B565D9970A05, sección 201)** Neutrino convergido: N N y L H_u N al mismo grado en los dos códigos, en multiprecisión, sobre un mismo certificado de `b565-redo`; descenso con el top y μ exigidos en los seis sorteos de masas y la mediana como coste. **(Barrido ancho, sección 202)** Esperar a `local-real-w` antes de usar ninguna fila. **(Lista de comprobaciones)** Poner un suelo a μ.
 

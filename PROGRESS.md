@@ -4,6 +4,79 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 26 de diciembre de 2026 (tercera entrada) · Frente B: la idea de partida construida como modelo de cuerdas, un modelo con exactamente tres familias, y el punto de las fuerzas confirmado por dos programas
+
+**La idea.** El proyecto nació de repartir las 24 vibraciones de la cuerda en ciclos de longitudes 1, 2, 3 y 6. Esta mañana sabíamos que esa idea, tomada al pie de la letra (mover planos enteros), solo cabe de una manera en cuatro dimensiones, y que nadie la había construido. **Ya está construida, y es una teoría de cuerdas consistente.** Como modelo de partículas no sirve tal cual: le salen quarks con cargas de color que no existen. Por el camino ha aparecido otro modelo, emparentado con los que ya estudiábamos, con **exactamente tres familias** y nada más quiral; falta ver si sus fuerzas se pueden romper hasta las nuestras. En el mejor modelo de siempre, 551D40AD725A, el punto donde las tres fuerzas se unen sin ajustar nada **ya lo han visto dos programas**. Y una vía que parecía elegante, vacíos protegidos por una simetría exacta, queda cerrada en ese modelo. **Sigue sin haber ningún punto que lo pase todo.**
+
+**1. Los once planos: consistente, pero con quarks imposibles (R7920 a R7925, R7928, R7929).** *Calculado con código, un solo programa, sin revisar por otro. Dos partes son argumentos a mano y se dice.*
+
+El giro intercambia dos planos, rota tres entre sí y rota seis entre sí; el plano del espacio-tiempo queda quieto: 1 + 2 + 3 + 6 = 12.
+
+- **Es una cuerda de verdad.** Hay 24 maneras de pegar los once planos, que son solo dos distintas. Con ellas salen tres modelos que cumplen todas las condiciones de consistencia que sabemos comprobar: cuentas enteras de partículas, ninguna inestabilidad (taquión) y ninguna anomalía. Las fuerzas que quedan son tres copias de una como la del color, una por cada ciclo de 2, 3 y 6 planos.
+- **Así, sin más, no puede distinguir izquierda de derecha.** El universo sí lo hace: la fuerza débil solo actúa sobre partículas zurdas. La razón es una simetría: cambiar de signo todas las cargas a la vez no estorba al giro, así que cada partícula viene con su contraria. *Argumento a mano.*
+- **Para romper esa simetría hay que añadir un desplazamiento**, y el primero que sirve es de orden 18 (se han mirado todos los de orden 6, 12 y 18). Con uno de ellos quedan las mismas tres fuerzas y aparece por fin materia que distingue izquierda de derecha.
+- **Pero no es la nuestra.** Un quark es un triplete: tiene tres colores. En ese modelo, elijamos como elijamos qué fuerza es el color, sobran partículas en grupos de seis, diez o quince colores que no pueden recibir masa, o bien no queda ningún quark que distinga izquierda de derecha. El informe lo decía para dos elecciones; al integrar se ha comprobado que vale para **todas**, incluidas las que mezclan varias de las tres fuerzas. *Cuenta exacta sobre el contenido calculado.* Queda **apartado como Modelo Estándar** y se conserva como modelo de cuerdas consistente.
+- **Las cuatro dimensiones se siguen eligiendo.** Construir el modelo no ha dado ninguna razón que obligue a ellas.
+
+**2. Un modelo con exactamente tres familias (R7926, R7927).** *Calculado con código: dos construcciones distintas, pero el mismo programa. Sin revisar.*
+
+Con otro desplazamiento el mismo cálculo da siete fuerzas como la del color. Si se eligen dos de ellas para que contengan el color y la fuerza débil, y se elige la hipercarga adecuada, quedan **tres familias completas netas, y ninguna otra partícula quiral**. Pasa con las 24 maneras posibles de escoger la pareja. Con una de ellas, además, la hipercarga lleva la proporción 5/3 y ninguna partícula sin masa tiene carga eléctrica fraccionaria.
+
+Tres avisos, para no venderlo mejor de lo que es:
+
+- **No es un mérito de la regla 2·3·6.** Al mirarlo despacio, es un modelo de una familia que ya conocíamos (tres bloques grandes y dos planos), al que se ha llegado por otra puerta. Se ha construido también directamente y coincide sector a sector.
+- **Está casi todo elegido:** la red, el giro, el desplazamiento, qué fuerza es cada cosa y la hipercarga. El 5/3 no es prueba de nada en esta clase.
+- **Falta lo que puede hundirlo:** pasar de siete copias de SU(3) a SU(3) × SU(2) × U(1), y luego masas y vacío. No está estudiado. Es lo siguiente.
+
+**3. 551D40AD725A: el punto de las fuerzas, visto por dos programas (R7830 a R7837, R7905).** *Calculado con código. El equilibrio y las masas del punto A2 y del 28, por dos programas; el resto, por uno.*
+
+- **Primero, una corrección.** El lector del segundo programa redondeaba a 16 cifras los números de las ecuaciones. Todos los puntos que llamaba certificados eran equilibrios de unas ecuaciones ligerísimamente distintas. Reparados el punto de las fuerzas (A2) y otros 32, se mueven como mucho 10⁻¹⁶ y **ninguna comprobación cambia**. Los puntos más antiguos de ese informe llevan el aviso y no se han rehecho. El fichero viejo del punto A2 queda sustituido por otro.
+- **El punto A2 se confirma: 3 números elegidos contra 8 de 13, con las tres fuerzas unidas sin ajustar nada.** El primer programa encuentra el mismo equilibrio, las mismas parejas pesadas y la unión en 40 sorteos de 40. Un matiz: el desajuste que obtiene va de 0,10 a 0,34 (el límite es 0,5); el 0,03 que publicamos esta mañana era el extremo afortunado.
+- **El punto 28: 3 elegidos, 9 de 13 lo típico y 10 en el mejor caso** (5 sorteos de 20). Falla la unión de las fuerzas (2,46) y el neutrino. Una advertencia al leer los dos informes: el primer programa cuenta las fuerzas con dos masas puestas a mano y entonces es la masa del Higgs la que falla; con nada puesto a mano se cambian los papeles y el total es el mismo.
+- **La búsqueda con todo dentro del objetivo** dio 32 equilibrios certificados, ninguno con masas a mano, y ninguno que lo pase todo salvo los neutrinos. El punto 23 es el único que une las fuerzas y además protege al protón por las dos vías, pero hay que ajustar a mano el Higgs: 4 elegidos contra 9.
+- **Por qué cuesta tanto.** La masa del Higgs y la de una pareja de leptones de más dependen de los mismos dos campos. El Higgs la quiere pequeña; la unión de las fuerzas quiere esa pareja pesada. Es una **tensión, no una prohibición**: permitiendo supercompañeras algo más pesadas, un punto (el 26) casi cumple las dos cosas.
+- **Son cinco los neutrinos pesados sin masa, no cuatro.** Cuatro están protegidos por la fuerza oculta de más; el quinto queda sin masa solo a este orden y es el que estropea el neutrino. Los dos programas coinciden.
+
+**4. La vía de la simetría exacta queda cerrada en este modelo (R7900 a R7904, R7906).** *Búsqueda completa por casos hecha con código, no una demostración formal; una parte es aritmética exacta y se dice.*
+
+Un equilibrio suele ser una cancelación entre términos y hay que rehacerlo cada vez que se añade un término más largo. Sería mejor uno en el que **cada término valga cero por sí solo**, porque aguantaría a todo orden. Teníamos dos candidatos.
+
+- **Los dos caen.** Se había comprobado que la energía valía cero, pero no que sus derivadas lo fueran, y no lo son. *Aritmética exacta.* Corrige lo publicado en la primera entrada de hoy.
+- **No hay otro.** Recorridos todos los casos, ningún reparto de campos anula cada término a todo orden y a la vez da masa a todas las parejas de más.
+- **Hasta productos de diez campos hay exactamente ocho**, y ninguno conserva el término que hace pesado al quark top. El mejor punto calculado reproduce 6 de 13 con 6 elegidos.
+- **A todo orden los hay, pagando:** cuatro repartos, con prueba exacta de que cada término se anula, dejan dos parejas de partículas de más sin masa. La lista no es completa.
+
+Esto no dice nada contra los equilibrios por cancelación, que son los de los puntos A2 y 28: siguen siendo los mejores.
+
+**5. Más correcciones a registros anteriores.** Uno de los filtros (el del equilibrio de cargas) olvidaba una condición de la fuerza oculta no abeliana. Afecta a cinco cuentas de repartos posibles, cuatro de 551D40AD725A y una de C14C91A0588D, que quedan como cotas superiores. Los equilibrios certificados no están afectados, porque se resuelven con todas las condiciones.
+
+**6. Clasificación: números elegidos contra cosas reproducidas.** Regla del dueño: nada se descarta por tener números elegidos.
+
+| modelo y punto | elegidos | reproducidos | ecuaciones usadas | programas |
+|---|---|---|---|---|
+| 551D40AD725A, equilibrio de grado 7 | 5 (dos masas a mano) | 11 de 13 en el 5 % o 15 % de los sorteos; 10 o 9 en la mitad | verdaderas hasta cinco campos, sorteadas desde seis | uno (y una segunda lectura) |
+| 551D40AD725A, punto 28 | 3 (ninguna masa a mano) | 9 de 13 lo típico; 10 en 5 sorteos de 20 | verdaderas hasta cinco campos | **dos** |
+| 551D40AD725A, punto 23 | 4 (el Higgs a mano) | 9 de 13; fuerzas y protón juntos en 4 sorteos de 8 | verdaderas hasta cinco campos | uno |
+| 551D40AD725A, punto A2, el de las fuerzas | 3 (ninguna masa a mano) | 8 de 13 en 29 sorteos de 40; 7 en 9 y 9 en 2 | verdaderas hasta cinco campos | **dos** |
+| 551D40AD725A, grado 8 | 5 | 8 de 13 | verdaderas hasta cinco campos | uno |
+| 551D40AD725A, cada término cero hasta diez campos | 6 | 6 de 13 en 40 sorteos de 40 | el equilibrio no depende de los números; las masas, sorteadas desde cinco campos | uno |
+| 551D40AD725A, cada término cero a todo orden | dos parejas sin masa, además | 4 de 13 | igual | uno |
+| 0EF54B38C4FD | 13 | 9 o 10 de 13 | verdaderas hasta cinco campos | uno |
+| 0D0A9B9832EE | 7 | 8 o 9 de 13 | verdaderas hasta cinco campos (no tiene de cinco) | **dos** |
+| C14C91A0588D, grado 10 | 3 | 7 de 13 | verdaderas hasta cuatro campos, con ceros exactos | uno |
+| 34D17760649D | 17 | 8 de 13 | sorteadas enteras, sin repetir | uno |
+| E62FC0CF2572 | 9 | 6 a 8 de 13 | sorteadas enteras, sin repetir | uno |
+| F73D172E8E3C | 8 | 6 o 7 de 13 | sorteadas enteras, sin repetir | uno |
+| B565D9970A05, grado 10 | 40 | 3 de 12 | verdaderas hasta cuatro campos y parte de cinco y seis | dos |
+
+El modelo nuevo de las tres familias no entra en la tabla: no tiene todavía vacío ni masas que comparar.
+
+**Qué significa para la meta.** La intuición de partida ha pasado de ser una cuenta a ser una teoría de cuerdas concreta en cuatro dimensiones, y eso no lo teníamos. También sabemos ya su límite: ni obliga a cuatro dimensiones ni contiene nuestros quarks. El camino hacia las partículas reales sigue pasando por los modelos de tres bloques, donde ahora hay dos frentes: el de siempre, con un punto que une las fuerzas confirmado por dos programas, y uno nuevo, con tres familias limpias y todo por estudiar.
+
+**Cómo se sigue.** La otra máquina ha cerrado su sesión por orden del dueño, y esta línea continúa sola. Está en marcha la pregunta de si el quark up, el Higgs, las fuerzas y el neutrino chocan de verdad en 551D40AD725A o solo en los puntos hallados. Después, intentar romper el modelo de las tres familias hasta el Modelo Estándar. Quedan recogidas siete líneas a medio hacer de la otra sesión, ninguna con conclusiones que usar.
+
+*Registro: 25 resultados nuevos (R7830 a R7837, R7900 a R7906, R7920 a R7929) y nota con fecha en 29 anteriores. Detalle técnico: secciones 215 a 221 de `notes/e6-transposition-331.md`.*
+
 ## 26 de diciembre de 2026 (segunda entrada) · Frente B: el mejor modelo rehecho con las ecuaciones verdaderas, un punto donde las fuerzas se unen sin ajustar nada, y de dónde salen sus cargas
 
 **La idea.** Esta mañana quedó en suspenso nuestro mejor número, porque el punto que lo daba era un equilibrio de unas ecuaciones con parte de los números sorteados. Ya está rehecho con los números verdaderos hasta los productos de cinco campos. El punto antiguo muere, pero aparece otro equilibrio, certificado, que recupera casi el mismo resultado: **5 números elegidos contra 11 de 13 cosas medidas**, aunque en menos sorteos que antes. En ese mismo valle la otra máquina ha encontrado un punto donde **las tres fuerzas se unen sin ajustar ninguna masa a mano**. Y un segundo modelo, 0D0A9B9832EE, tiene el primer equilibrio con ecuaciones verdaderas hasta ese tamaño **confirmado por dos programas**. En paralelo se ha estudiado de dónde salen las cargas del mejor modelo y si algo en su construcción obliga a que el espacio tenga cuatro dimensiones: no, de momento se eligen. **Sigue sin haber ningún punto que lo pase todo, y no se aparta ningún modelo.**

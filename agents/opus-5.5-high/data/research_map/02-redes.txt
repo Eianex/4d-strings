@@ -201,3 +201,7 @@ Es el resultado más prometedor de esa línea y quedó sin continuar cuando el t
 @orden12|niemeier|class|X|C|Levantamientos de orden 12 en A₅⁴D₄||17 dic|PROGRESS.md; R1600-R1608
 Quitan el 1/6 que sobraba, pero dejan cero dobletes de quarks. Descartados por cálculo.
 Aquí 12 sigue siendo producto de 2 y 3. Todos los modelos consistentes que salen de este truco pierden los quarks izquierdos.
+
+@su3siete|e64|model|O|C|E₆³A₂² con Z6-I: siete SU(3) y exactamente tres familias|24 maneras de elegir color y fuerza débil|26 dic|agents/opus-5.5-high/reports/a2-11-build.md; R7926; R7927
+Abierto: quedan tres familias completas netas y nada más quiral; falta ver si sus siete fuerzas se rompen hasta las del Modelo Estándar. Un programa.
+Tres bloques E6 y dos planos; el giro intercambia dos bloques y los dos planos. Se llegó a él desde la permutación de once planos, pero no es una propiedad de ella: montado directamente da los mismos estados sector a sector (dos construcciones, el mismo programa). Con una elección de color, fuerza débil e hipercarga, la hipercarga lleva la proporción 5/3 y ninguno de los 358 fermiones sin masa tiene carga fraccionaria. Esas tres cosas se eligen a mano, igual que las cuatro dimensiones, y el 5/3 no es prueba de nada en esta clase. No están estudiados la ruptura, el vacío ni las masas.

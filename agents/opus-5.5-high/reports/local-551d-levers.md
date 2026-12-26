@@ -295,3 +295,212 @@ hand, light states outside the score.
 **Limits known beforehand.** One code for the search; rounded charge matrix in the certificate (certification to
 about 1e-65); mass coefficients drawn; 4 draws per law in the search; thresholds at the orbifold point; (O) may
 fail to certify where the rounded charges matter, and is then reported as not certified.
+
+---
+
+# Addendum: everything in the cost (fifth part)
+
+Proposed IDs R7830 to R7845. Same branch, same label. This section holds the criteria; pushed before computing.
+
+**Read this before the sections above.** Two things in them are corrected here: (1) their certified V refers to a W
+whose coefficients my reader had rounded to 16 digits (A5.0); the points are repaired and nothing else changes;
+(2) "8 of 13" counts the forces as one check, the convention of the whole series; see A5.3.
+
+## A5. Result in plain words
+
+**No point passes everything but the neutrinos. The best points with nothing fitted fail one check besides the
+neutrinos: the forces (8 of the 9 items 3 to 12 pass). The best point with the forces passes 7 of 9: mu and the
+up quark fail. The obstacle that could be traced to selection rules is mu: it shares two vevs with a light lepton
+pair that the forces want heavy.** 32 certified end points, 3 or 4 chosen numbers, no mass by hand anywhere.
+
+### A5.0 Repairs (R7830, R7831, R7832)
+
+- **Precision of W.** `s551d_unify.Zero` read the coefficients of W and the vevs before raising the precision, so
+  they were rounded to 16 digits. Every point I called certified up to commit e52aca51 (this report and the two
+  addenda of `local-551d-unify.md`) is a zero of that rounded W; with the exact W they have V about 7e-34. Found by
+  checking the stored files alone. Now fixed: A2 and the 32 end points were corrected to zeros of W as stored
+  (V at most 8e-66, moved by at most 1e-16); every pass or fail is unchanged and no judged number moves by more than
+  2e-7. The older points of `local-551d-unify.md` were not redone. **`s551d_levers_point_A2.json` is the old file: a
+  check against the exact W will give V near 7e-34; use A2 in `s551d_levers_points_quoted.json`.**
+- **Neutral count.** Eaten directions and N masses now come from the 40-digit vevs. 5 N at numerical zero in 12 of 12
+  draws at the stored point and at A2 (before: 4 or 5, one protected state with a false 60 to 250 eV). The Dirac mass at the stored
+  point does not change (1.1 to 6.6 keV); at A2 it is 1.5 to 9.1 MeV.
+- **Zero rule.** Run from the code of 551d-structure @ f2fd6337 (control on the 651 exact quartics as theirs, 0 false
+  zeros). Of the 41 mass terms of degree 5 to 7 that are on, one is zero (an L term of degree 7). It was in my mass
+  list and is out of it now (checked); A2 does not change to three digits. All of A5 is without it.
+- **Dimension 5 at A2** asks m_S 1e8.7 to 1e9.75 GeV (12 draws), not 1e11. A2 passes the forces in 8 of 8 draws.
+
+### A5.1 The Pareto set (R7833, R7834)
+
+2 laws x 4 draws x (S inside the support, O with 14 outside fields allowed) x (M1: mu below m_S; M2: mu free, one
+more chosen number); six starts each. One m_S is used for forces, dimension 5 and mu together. All 32 end points
+certified, none collapsed.
+
+| | end point 28 | end point 23 | A2 (previous part) |
+|---|---|---|---|
+| found with | law B, draw 3, S, M1 | law B, draw 1, O, M2 | law A, draw 2 |
+| chosen numbers | 3 | 4 (mu tuned) | 3, mu fails; 4 if mu is tuned |
+| items 3 to 12 passed | **8 of 9** | 7 of 9 | 6 of 9 |
+| forces, nothing fitted | **fails: 2.46** (cut 0.5) | passes, 0.48 | passes, 0.03 |
+| m_S used; asked by dimension 5 | 1e11.8; 1e10.2 | 1e9.4; 1e9.05 | 1e11; 1e9.0 |
+| mu | 4e11 GeV, passes | **1.6e14 GeV, 4.8 decades above m_S** | **4e12 GeV, 1.6 decades above m_S** |
+| dimension 6, rate over limit | 0.65 | 0.025 | **5.6** |
+| up/top (window from 1e-7) | 2.0e-6 | **8.9e-9** | **1.7e-10** |
+| top, bottom/top, tau/bottom | 0.891, 0.014, 0.117 | 0.891, 0.022, 0.115 | 0.891, 0.0074, 0.25 |
+| neutrinos: Dirac state | **1.6 MeV** | **5.3 MeV** | **2.3 MeV** |
+| octet = W3; Q pair, GeV | 2.5e11; 7e16 | 7e9; 2.3e16 | 1.2e11; 9e13 |
+
+Share of 8 draws with the point held fixed:
+
+| | stored point | 28 | 23 | A2 |
+|---|---:|---:|---:|---:|
+| forces, nothing fitted (mu left free) | 0 | 0 | 0.75 | 1.00 |
+| forces, dimension 5 and dimension 6 together | 0 | 0 | **0.50** | 0.125 |
+| all of 3 to 12 except the forces | 0.375 | 0.375 | 0 | 0 |
+
+- **Best with forces, dimension 5 and dimension 6, nothing fitted: end point 23**, the only end point of the 32 where
+  its own draw does it. The price is mu at 1.6e14 GeV, to be cancelled by hand, and no mechanism is offered.
+- **Most checks: end point 28**, but the stored point already has the same pattern in the same share of draws. What
+  the search gained there is the miss of the forces, from 4.8 - 5.1 to 2.3 - 2.7, not a check.
+- Over the 32 end points: dimension 5, pairs, top and bottom/top always pass; dimension 6 in 53 %, tau/bottom 66 %, up
+  31 %, mu 19 %, forces 19 %.
+
+### A5.2 Does the end of the m_S grid decide it? Partly (R7835)
+
+In those 32 points mu and the forces never pass together, but the base grid ends at m_S = 1e11.8 GeV. Judged again
+with m_S up to 1e13.8 (no new search; m_S above 1e12 is outside the convention of the series):
+- the incompatibility softens: **end point 26** (law B, draw 2, O) has mu = 3.1e12, m_S = 4e12 GeV and miss 0.54, with
+  dimension 5 and 6 passing (rate 0.84 of the limit); over 8 draws the forces, mu and dimension 5 pass together in 1.
+  It also fails the up quark (3.3e-10). So "forces against mu" is a tension, not an exclusion;
+- end points 5, 13, 21 and 29 reach 8 of 9 like 28, again with only the forces failing (miss 2.2 to 4.6).
+
+### A5.3 The count, kept apart (R7836)
+
+| | 28 | 23 | stored point with two masses by hand |
+|---|---|---|---|
+| flat directions | 20 real in the support | the same plus fields switched on: (52,0), (101,1), (104,1) | 20 |
+| masses by hand | 0 | 0 | 2 |
+| other chosen numbers N | 3 | 4 | 3 |
+| reproduced M of 13 | **10** | **9**, or 10 if a tuned mu is counted as passing | 11, in 5 % / 15 % of draws |
+| light states outside the score | massless vector multiplet of the hidden U(1); 4 protected N; a fifth massless at this order | the same | the same, and W3 at the TeV scale |
+
+M = 2 structural checks + items passed, with the forces (numbers 4 and 5 of the list) counted once, as in the whole
+series; counted twice, 23 and the last column gain one. The check also counts a sixth N as massless in 28 and 23: its
+mass is about 2 eV and 40 eV, below its threshold, not zero.
+
+### A5.4 What pulls against what (R7837)
+
+At the four points one monomial dominates each of these numbers (logarithmic derivative 1.0 in each vev, 0 in others;
+draw 0 of law A):
+
+| number | proportional to |
+|---|---|
+| mu (S) | (3,0) (35,1) (64,0) (65,0) (131,0) |
+| a light L pair | (61,1) (64,0) (94,0) (131,0) |
+| another light L pair | (2,0) (3,0) (65,0) (80,0) |
+| octet = W3 | (3,0) (35,1) (48,0) (111,0) |
+| Q pair | (56,0) |
+| up Yukawa | (54,0) (79,0) (131,0) |
+| Dirac coupling of the unprotected N | (3,0) (35,1) (60,0) (80,0) |
+
+- **mu against the forces: structural link.** mu / (that L pair) = (3,0)(35,1)(65,0) / ((61,1)(94,0)) up to
+  coefficients: (64,0) and (131,0) drop out. At A2 the ratio is about 1/100, so bringing mu under 6e11 GeV through
+  (64,0) takes that L pair down from 4e14 to 6e13. Escapes: change the ratio through vevs that are large already, or
+  a larger m_S (A5.2). In (O) mu gets another term, (3,0)(104,1), and is worse.
+- **Forces against the up quark: not explained by the monomials.** The levers (48,0) and (56,0) are in neither of the
+  three vevs of the up mass. It falls because (79,0) falls at the points with the forces (7.7e-6 stored, 9.4e-5 in
+  28, 3.1e-7 in 23, 4.8e-9 in A2); whether F and D force that was not derived.
+- **Dirac neutrino: made worse by the search**, keV to MeV, because (60,0) and (80,0) grew (3.6e-5 to 1.8e-3, 0.005 to
+  0.13), and (80,0) also carries an L pair. The gradient along the flat directions is not zero, so directions
+  that lower the coupling exist at first order; none was followed. About 0.05 eV needs the product 3e7 times
+  smaller than here. That would still leave the seesaw part, not evaluated at these points.
+
+### Status (addendum)
+
+| ID | statement | status |
+|---|---|---|
+| R7830 | Points up to e52aca51 were zeros of W rounded to 16 digits; A2 and 32 end points repaired, V at most 8e-66 with the exact W, no check changes | numerical, 60 digits; confirmed from the stored file by a separate short script |
+| R7831 | Neutral count in multiprecision: 5 N at numerical zero in 24 of 24 cases; Dirac 1.1 to 6.6 keV (stored), 1.5 to 9.1 MeV (A2) | numerical |
+| R7832 | One of 41 mass terms is zero by the rule of 551d-structure; A2 is unaffected and asks m_S 1e8.7 to 1e9.75 | numerical; rule theirs |
+| R7833 | End point 23: forces, dimension 5 and 6 with nothing fitted (4 of 8 draws); fails mu (1.6e14 GeV), up, neutrinos | numerical, certified zero |
+| R7834 | End point 28: 8 of items 3 to 12 with 3 chosen numbers, fails the forces (2.46); same pattern as the stored point | numerical, certified zero |
+| R7835 | With m_S up to 1e13.8 GeV the forces and mu are close to compatible (end point 26, miss 0.54; 1 draw of 8 passes) | numerical |
+| R7836 | 28: 3 chosen against 10 of 13; 23: 4 against 9 (10 if tuned mu counts) | count, conventions stated |
+| R7837 | mu and one light L pair share (64,0)(131,0); the dominant monomials of the table | selection rules for the monomials; dominance numerical at four points |
+
+R7838 to R7845 unused. No experiment or consistency condition excludes the content on this basis: it stays open.
+
+### What is not shown
+
+- Local search, 6 starts of 250 steps, 4 draws per law: 32 failures to pass all are not absence. m_S above 1e11.8
+  was not in the cost of the search.
+- No second code for any of these points; A2 is with the other session (551d-rsym). Not repeated here.
+- Neutrinos not in the cost; no direction followed to lower the Dirac mass.
+- Degree 7 only, W drawn from degree 6; orbifold-point thresholds; the differential threshold with the vevs on.
+- The per-draw shares hold the point fixed and use double precision.
+
+### How to check this from outside
+
+`data/s551d_levers_points_quoted.json` is self-contained: field names with charges, Q, xi to 58 digits, W, the hidden
+root, and A2 and end points 28, 23, 26 to 58 digits. `python s551d_levers_filecheck.py` (20 lines, mpmath only) gives
+sum |F|^2 between 7e-91 and 1.4e-88 and D at 1e-33. Q is stored in double precision, so D along the unbroken U(1)
+is 5e-18: exact integer charges remove it. All 32 points: `s551d_levers_pareto.json` (before the repair) and
+`s551d_levers_recertified.json` (V before and after).
+
+```
+python s551d_levers.py pareto $B out7 $D/s551d_thresholds.json $D/s551d_levers_point_A2.json $D/s551d_levers_pareto.json 4 250   # 70 min
+python s551d_levers.py front $B out7 $D/s551d_levers_pareto.json $D/s551d_levers_front.json
+python s551d_levers.py pulls|longgrid $B out7 $D/s551d_thresholds.json $D/s551d_levers_point_A2.json $D/s551d_levers_pareto.json OUT.json
+python s551d_levers.py recertify $B out7 $D/s551d_thresholds.json $D/s551d_levers_point_A2.json $D/s551d_levers_pareto.json OUT.json QUOTED.json
+```
+
+B and out7 as in the first part ($B from 551d-real @ d30f8c98, `chosen_551d_quartic.json` from 551d-chosen @ 4dedf6a1; neither is
+copied into this branch). `ruff check` passes. No pytest, no Lean.
+
+### Exact next step
+
+Search again with m_S up to 1e13 GeV in the cost, from end point 26, with (79,0) and the ratio mu / L of A5.4 as
+explicit targets; then the Dirac monomial.
+
+---
+
+## Criteria of the addendum, fixed before computing
+
+**0a. The neutral count.** In `s551d_checks.count` the eaten directions and the N mass matrix are built from the
+40-digit vevs (not from their double-precision copies) and the complement is taken in 40 digits. Then the count is
+rerun at the stored point and at the point A2, 6 draws per law. "What changes" = number of N without mass, the
+least singular values, the Dirac mass, before and after. Expected from the sector count: four protected states at
+numerical zero, one neutral state massless at this order, no state at 60 to 250 eV.
+**0b. The level-sum zero rule.** The rule of 551d-structure @ f2fd6337, called from their code extracted outside
+the commit, applied to every mass term of total degree 5 to 7 (two legs plus vevs) that is on at the point A2.
+"Survives" = with the terms that the rule calls zero removed, the forces miss at A2 with nothing fitted stays at
+most 0.5 (all 8 draws). If their code cannot be run here in reasonable time (Windows, its own tables), I say so and
+give only what can be read from their published list of zeros.
+**0c.** The m_S that dimension 5 asks at A2, recomputed for each of the 8 draws, and the miss with that floor.
+
+**1. Cost.** Items as in the base, evaluated by a double-precision copy of the per-draw part of `count` (checked
+against `count` at the stored point and at A2 to 1e-6 in every number used): forces with nothing fitted; dimension
+5 (m_S needed at most 1e12 GeV); dimension 6; no pair below the floors; top (y_t at least 0.4 on the light H_u);
+up hierarchy; bottom/top; tau/bottom; mu. **One m_S for all**: a point passes forces, dimension 5 and mu together
+only if a single m_S of the grid is at least what dimension 5 asks, at least mu (version M1) and gives miss at
+most 0.5. (The base took item 3 at the least allowed m_S and the forces at any larger one; the base items are also
+given at every reported point.) Version M2: mu left free and counted as one more chosen number.
+The cost is the sum of the violations (in units of 1/alpha for the forces, in decades for the others); neutrinos
+are not in the cost. To stop the collapse: the octet/W3 mass at least 1e6 GeV in the search, tolerance of the
+zero 2e-15, and the certification holds the octet/W3 monomial fixed.
+**Search.** From A2, from the stored point, from the line points and from random displacements of A2 along flat
+directions; laws A and B, 4 draws each, inside the support (S) and with the 14 outside fields (O), versions M1 and
+M2. Every end point is certified (V below 1e-50) and run through `count` (40 digits, corrected neutral count).
+
+**2. Output.** The Pareto set over certified points: no point of the set passes a subset of checks of another
+with the same or more chosen numbers. For each: the checks passed with nothing fitted, the chosen numbers (3, or
+4 with mu), and for the two named points (best with forces, dimension 5 and 6; most checks) the share of the 8
+draws in which each check passes at that fixed point. "Pull against each other" is stated from which vevs enter
+which term (selection rules), and from the sign of the first derivatives where rules alone do not decide.
+**3. Neutrinos** at the named points with the corrected count: the unprotected N, its Dirac mass, the monomials
+that carry the coupling, and the first derivative of the Dirac coupling along the flat directions.
+**4. Files.** Every quoted point: field names, vevs to 45 digits, V, the W used (monomials as exponents of the 62
+fields and coefficients as stored in the certificate), the draw, the checks.
+**Stop rule.** A certified point passing all items but the neutrinos, or all: report at once.
+**Limits known beforehand.** The cost uses double precision (the report uses 40 digits at the end points); local
+search; drawn mass coefficients above degree 4 except the computed ones; thresholds at the orbifold point.

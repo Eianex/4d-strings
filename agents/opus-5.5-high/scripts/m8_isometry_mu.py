@@ -271,7 +271,7 @@ def mu(m, iso, seconds):
                 n = x.same(s, f, hu)
                 if n is None:
                     continue
-                for j, h in enumerate(by[nm["L"]]):
+                for h in by[nm["L"]]:
                     n2 = x.same(n, h, hd)
                     if n2 is None:
                         continue

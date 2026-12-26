@@ -43,7 +43,8 @@ class Labels:
 
 
 class Tree:
-    def __init__(self, m, x, charge, trace, masses, seconds):
+    def __init__(self, m, x, charge, trace, masses, seconds, z=None):
+        self.z = z
         self.m, self.x, self.seconds, self.t0 = m, x, seconds, time.time()
         self.vev = [f for f in x.fields if f[0] == NM["1"]]
         self.q, self.t = np.array([charge(f) for f in self.vev], float), np.array(trace, float)
@@ -66,14 +67,24 @@ class Tree:
         s = [i for i, v in zip(on, z.x[:n] + z.x[n:2 * n], strict=True) if v > 1e-7]
         return s if np.linalg.matrix_rank(self.q[s]) >= self.need else []
 
-    def massless(self, s, cut=False):
-        """Fewest pairs left without mass by type, over the phases still open."""
+    def chi(self, *fs):
+        """Triality of the vevs' stabiliser: the sum of the fields has the triality of W (0)."""
+        return self.z is None or sum(self.m.phases(self.z, np.array([f[1]]))[0] for f in fs) % 3 == 0
+
+    def massless(self, s, cut=False, sure=False):
+        """Pairs left without mass by type: fewest over the phases still open, or (sure) with couplings neutral under every
+        element that the vevs keep. "mu": 0 when the H_u H_d pair can be massive too."""
+        def ok(f, h):
+            n = self.x.pair(s, f, h)
+            return n is s if sure else n is not None and self.chi(f, h)
         out = {}
         for t, light in (("Q", 3), ("u", 3), ("d", 3), ("e", 3), ("L", 4)):
             a, b = self.by[NM[t]], self.by[bar(NM[t])]
             assert len(a) == len(b) + 3
-            mm = np.array([[self.x.pair(s, f, h) is not None for h in b] for f in a])
-            out[t] = len(a) - light - min(rank(mm), len(a) - light)
+            k = rank(np.array([[ok(f, h) for h in b] for f in a]))
+            out[t] = len(a) - light - min(k, len(a) - light)
+            if t == "L" and not cut:
+                out["mu"] = min(1, len(b) - k)
             if cut and out[t]:
                 return None
         return out
@@ -121,7 +132,7 @@ class Tree:
         x, s = self.x, self.leaves[k]
         out = {"vevs": [list(self.vev[i][3]) for i in k], "can be on": [list(self.vev[i][3]) for i in self.flat(list(k))]}
         out["F equations"] = [list(f[3]) for f in self.vev if x.pair(s, f) is s]
-        out["massless"], y = self.massless(s), {}
+        out["massless"], y = self.massless(s, sure=True), {}
         for n, a, b, h in (("up", "Q", "u", bar(NM["L"])), ("down", "Q", "d", NM["L"]), ("lepton", "L", "e", NM["L"])):
             fa, fb, fh = ([f for f in x.fields if f[0] == t] for t in (NM[a], NM[b], h))
             y[n] = min(3, rank(np.array([[any(x.pair(s, p, q, r) is s for r in fh) for q in fb] for p in fa])))
@@ -135,7 +146,7 @@ def main(mode, path, seconds, masses):
     m = M8()
     if mode == "triality":
         x = Labels(m, set(m.neutral(m.kept[0])))
-        tree = Tree(m, x, lambda f: m.x[f[3][0]][1:], m.trace, masses, seconds)
+        tree = Tree(m, x, lambda f: m.x[f[3][0]][1:], m.trace, masses, seconds, m.kept[0])
     else:
         x = Extended(m, m.isometry())
         free = [j for j, d in enumerate(x.div) if d == 0]
@@ -145,7 +156,7 @@ def main(mode, path, seconds, masses):
     mx = [k for k in tree.leaves if not any(set(k) < set(q) for q in tree.leaves)]
     print(mode, "vev fields", len(tree.vev), dict(tree.st), "sets", len(tree.leaves), "maximal", len(mx), "sizes", dict(Counter(map(len, mx))), round(time.time() - tree.t0), "s", flush=True)
     rows = [tree.describe(k) for k in mx]
-    rows.sort(key=lambda r: (sum(r["massless"].values()), len(r["F equations"]) - len(r["vevs"])))
+    rows.sort(key=lambda r: (sum(v for k, v in r["massless"].items() if k != "mu"), len(r["F equations"]) - len(r["vevs"])))
     for r in rows[:25]:
         print(len(r["vevs"]), "vevs", len(r["F equations"]), "F eq", r["massless"], r["yukawa rank"], "octets", r["octet pairs allowed"])
     json.dump(rows, open(path, "w"))

@@ -267,3 +267,102 @@ IDs R7734 a R7739, solo propuestas. Mismas reglas y mismos programas; lo que cam
 **Paso 4. El ayudante heredado.** `local-b565-second` @ 0de119fb: su `Full` agrupaba los multipletes ocultos por pesos del Modelo Estándar y era demasiado estricto cuando una raíz oculta lleva hipercarga. Para mis reglas (`e62f_set_rules.py`): por contenido, cuántas raíces de los factores ocultos llevan hipercarga y cuántos multipletes tienen componentes de tipos distintos; y una prueba directa en los términos con campos con carga: para 300 productos al azar de multipletes con algún campo con carga, que la respuesta de `exists` coincida con la invariancia bajo todas las raíces (incluidas las que llevan hipercarga) calculada aparte con las matrices de subida. Si no coincide, se cuenta cuántas entradas de materia cambian en los cinco puntos de la tabla y se repiten.
 
 **Paso 5, si queda tiempo.** Continuación a grado 9 del mejor punto del paso 1; después E7640B694C90, FB6C0481D80E, E16B8B00F3E2 y el contenido 10, en ese orden, con el mismo método.
+
+# Adenda (segunda parte): resultado
+
+Todo *numerical*, un solo código, coeficientes sorteados (ningún coeficiente exacto), W a grado 8.
+
+**En una frase: el objetivo del paso 1 no se alcanzó; el mejor punto con el grupo correcto sube a 10 de 13 con las 13 evaluadas, y 0D0A9B9832EE sí tiene ceros de verdad.**
+
+## Paso 1. 0EF54B38C4FD: materia del carácter 36 con el grupo del Modelo Estándar
+
+**No encontrado.** Alcance exacto de la búsqueda:
+- Desde el punto 16,0 del carácter 36, encendiendo los ocho campos compañeros de los vectores sin romper: 0 ceros con el grupo correcto en 60 intentos.
+- Búsqueda nueva, caracteres 36, 16, 47, 14, 58, 77 y 3, cuatro sorteos nuevos de W: solo el carácter 16 da ceros con exactamente el grupo del Modelo Estándar (2, en 2 de 4 sorteos). En el carácter 36 solo terminó uno de los cuatro sorteos (el programa cayó en el flujo de D).
+- **Patrón, en todos los caracteres:** los ceros con rangos 3, 3, 2 o mejores dejan 2 o 3 vectores con hipercarga sin romper; los que los rompen todos tienen rangos 1, 1, 2. Es una observación sobre unos 60 ceros, no un teorema.
+
+**Mejor punto con el grupo correcto** (carácter 16, sorteo 3, punto 2,0 de `data/wide2_chosen_0EF54B38C4FD_step1.jsonl`): certificado, V = 9e-123, cada ecuación por debajo de 1e-60 de sus términos; 46 vevs, el mayor 0,82; términos de F por grado 0,42 / 0,042 / 5e-7 / 7e-4 / 3e-5 / 0,018 (grado 8 en 0,04 del dominante: bajo control).
+
+| n.º | Cosa medida | Resultado, 4 sorteos |
+|---|---|---|
+| 1, 2 | grupo, familias, cargas | reproducidas |
+| 3 | Higgs ligero | reproducida por el umbral del criterio; pero μ sale 3e-7 a 2e-6 GeV, por debajo de lo que admiten los charginos: habría que subirlo a mano |
+| 4, 5 | fuerzas | reproducidas, error 0,0, con 9 masas libres (casi automático) |
+| 6 | protón, dimensión 5 | **no**: el par de tripletes más ligero pesa 2e12 a 1e13 GeV con producto de acoplos 0,1 a 0,5 (cota superior); pediría m_S de 1e15 GeV |
+| 7 | protón, dimensión 6 | reproducida (ningún vector roto con color) |
+| 8 | extras fuera de alcance | con 9 masas elegidas |
+| 9 | top | reproducida, 1,0 a 1,1 del cúbico (6,2 en un sorteo) |
+| 10 | tres up con masa | **no**: rango 1 |
+| 11 | bottom/top | reproducida, 0,001 a 0,05 |
+| 12 | tau/bottom | reproducida, 0,2 a 0,9 |
+| 13 | neutrinos | **no** (paso 2) |
+
+**10 de 13 en los 4 sorteos, con las 13 evaluadas.** La cuenta, separada como se pidió:
+- (a) Números que eligen el punto: **40** direcciones planas reales que no son gauge.
+- (b) Puestos a mano fuera de lo que da el vacío: **9** masas de pares (un par Q, dos pares d, tres pares e, dos tripletes débiles, el octete) + 3 comunes = **12**; **13** si se cuenta subir μ.
+- (c) Estados ligeros que la puntuación deja fuera: **19** fermiones neutros impares sin masa a 50 cifras (paso 2), los compañeros de las 40 direcciones planas, y los generadores ocultos sin romper, que no conté.
+
+**Grado 9:** el punto no continúa en su soporte (0 de 8 arranques; V del punto viejo con W de grado 9: 1e-5). No encontrado, no «no existe».
+
+## Paso 2. Neutrinos en ese punto
+
+Matriz de 3 dobletes L y 59 singletes impares N (no hay dobletes H compañeros), con mpmath a 50 cifras. Acoplos L H_u N desde 0 vevs y N N hasta 6 vevs: 410 entradas con términos de 2128.
+
+- **20 de los 59 singletes N no tienen masa de Majorana** en los 4 sorteos: sus valores singulares salen 1e-100 del mayor, que es cero a 50 cifras. No es un umbral de doble precisión: son ceros de la matriz a este orden. Los otros 39 pesan hasta 2e18 GeV.
+- **Neutrinos, por sorteo:** un par de Dirac a 3,4 GeV; dos pares de Dirac a 1,3 y 242 GeV; un par a 2,4 GeV; ninguno. Los demás neutrinos quedan sin masa a este orden. Pesos sobre los dobletes 0,5 y 0,5 en cada par, como corresponde a Dirac.
+- **Veredicto: no reproducida.** Un neutrino de Dirac de GeV está excluido (E) en este punto, en 3 de 4 sorteos. La causa es la del aviso de `b565-second` pero al revés: aquí los N sin masa son de verdad sin masa al orden calculado, y la Yukawa L H_u N es de orden 0,01 a 1.
+- No incluido: acoplos con el vev de H_d, masas de N a 7 vevs o más. Una masa de Majorana a orden mayor para esos 20 N cambiaría el resultado a un balancín; no está calculada.
+
+## Paso 3. 0D0A9B9832EE, carácter 41: sí son ceros
+
+Newton entero en mpmath. **Cuatro de los cinco candidatos son ceros de verdad:** V entre 1e-69 y 1e-73 y cada ecuación F y D en 1e-39 a 1e-40 de la suma de sus términos, por debajo del 1e-30 del criterio. El quinto (4,0) se fue del punto y queda sin decidir.
+
+- La convergencia es lineal, 1,2 décadas por paso, no cuadrática: el jacobiano tiene un valor singular en 1e-23 del mayor además de las direcciones nulas exactas. Son ceros casi degenerados. El cálculo paró a los 40 pasos, todavía bajando.
+- La fila de la tabla pasa de «no certificado» a **certificado con convergencia lineal**. Sus 13 comprobaciones (7 a 8 de 13, 3 masas elegidas y μ ajustado) se calcularon en el mismo punto a 1e-25 y no las repetí. Los cuatro ceros tienen el mismo recuento salvo uno con un par e más sin masa.
+- Con el orden de la clasificación, 0D0A9B9832EE queda tercero con cero certificado.
+
+## Paso 4. El ayudante heredado
+
+**Mis reglas no tienen ese defecto y ninguna línea de la tabla cambia.**
+
+| Contenido | Raíces ocultas | Con hipercarga | Raíces simples de los factores con hipercarga | Multipletes con tipos distintos | Monomios probados | Desacuerdos |
+|---|---|---|---|---|---|---|
+| 0EF54B38C4FD | 12 | 6 | 2 de 5 | 15 de 97 | 5432 | 0 |
+| F73D172E8E3C | 12 | 6 | 2 de 5 | 16 de 102 | 4931 | 0 |
+| 0D0A9B9832EE | 16 | 4 | 1 de 6 | 15 de 86 | 8883 | 0 |
+| 34D17760649D | 10 | 4 | 2 de 4 | 20 de 140 | 6689 | 0 |
+| E62FC0CF2572 | 8 | 0 | 0 de 3 | 0 de 121 | 11345 | 0 |
+
+- En cuatro de los cinco contenidos hay raíces ocultas con hipercarga. Mis etiquetas las incluyen en los factores ocultos, y los multipletes son los del grupo entero: 15 a 20 de ellos tienen componentes de tipos distintos (por ejemplo u y d en el mismo). No agrupo por pesos del Modelo Estándar, que era el fallo de `s551d_second.Full`.
+- La prueba compara `exists` con el núcleo de todos los operadores de subida calculado aparte con álgebra densa, en 300 productos por contenido con al menos un multiplete de tipos mixtos. **Límite de la prueba:** las dos cuentas usan las mismas matrices de subida de las etiquetas, así que comprueba el cálculo de invariantes, no las matrices. En 0EF54B38C4FD los productos se limitaron a 100 componentes por memoria (el primer intento paró en el corte de 195 MB).
+- Esto explica por qué las Yukawas up y down salen iguales a orden dominante en estos contenidos: u y d están en el mismo multiplete.
+
+## Paso 5
+
+Continuación a grado 9: hecha, arriba. **Los cuatro contenidos sin calcular siguen sin calcular** (E7640B694C90, FB6C0481D80E, E16B8B00F3E2, contenido 10).
+
+## Tabla actualizada
+
+| Puesto | Contenido, carácter | Cero | M de 13 | Elegidos (b) | Direcciones planas (a) | Fallan |
+|---|---|---|---|---|---|---|
+| 1 | 0EF54B38C4FD, 16 (sorteo 3) | certificado | **10**, las 13 evaluadas | 9 + 3 | 40 | protón por tripletes, rango up, neutrinos |
+| 2 | 34D17760649D, 43 | certificado | 8 (neutrinos sin calcular) | 14 + 3 | 52 | ninguna Yukawa |
+| 3 | 0D0A9B9832EE, 41 | **certificado**, convergencia lineal | 7 a 8 (neutrinos sin calcular) | 3 + μ + 3 | 20 | fuerzas, rango up, bottom/top |
+| 4 | E62FC0CF2572, 24 | certificado | 6 a 8 (neutrinos sin calcular) | 5 + μ + 3 | 16 | fuerzas, protón por tripletes, tau/bottom |
+| 5 | F73D172E8E3C, 76 | certificado | 6 a 7 (neutrinos sin calcular) | 5 + 3 | 18 | fuerzas, protón por tripletes, rango up |
+
+## Qué significa y siguiente paso
+
+- **0EF54B38C4FD sigue primero**, pero el paso propuesto no salió: en lo buscado, romper los vectores con hipercarga y tener tres quarks up con masa no se dan a la vez. Antes de más búsqueda conviene entender por qué: mirar qué entradas de la Yukawa up se apagan al encender los compañeros de esos vectores. Es una cuenta de reglas de selección, no una búsqueda.
+- **0D0A9B9832EE gana interés:** ceros de verdad, el grupo correcto en casi todos, 3 masas elegidas, ningún acoplo de tripletes. Le falta un quark up (rango 2) y las fuerzas. Es el contenido donde menos cosas hay que poner a mano.
+- Los dos fallos comunes a todos los puntos son el rango de la Yukawa up y, donde hay tripletes, su masa.
+
+**Lo que no está mostrado, además de lo de la primera parte:** que no exista el cero buscado en el paso 1; los neutrinos en los otros cuatro contenidos; las masas de Majorana a 7 vevs o más; nada con coeficientes exactos; nada de los cuatro contenidos sin calcular.
+
+**Títulos propuestos.**
+- R7734 (numerical): *In 0EF54B38C4FD no zero with Yukawa ranks 3, 3, 3 and exactly the Standard Model group was found (60 targeted restarts from the character-36 point, 7 characters with 4 new draws); the zeros that break every hypercharged vector have up rank 1.*
+- R7735 (numerical, heuristic for forces and proton): *Best Standard-Model-group point of 0EF54B38C4FD (character 16): 10 of the 13 checks in 4 of 4 draws with 9 chosen pair masses and 40 flat directions; fails triplet exchange, up rank and neutrinos; no continuation to degree 9 on its support.*
+- R7736 (numerical): *At that point 20 of the 59 parity-odd singlets have no Majorana mass to six vevs at 50 digits, and the neutrinos are Dirac with masses of 1 to 240 GeV in 3 of 4 draws.*
+- R7737 (numerical): *Four of five Standard-Model-group candidates of 0D0A9B9832EE (character 41) are true zeros: V of 1e-69 to 1e-73 and every equation at 1e-39 of its terms, with linear convergence from one singular value at 1e-23.*
+- R7738 (numerical): *The selection rules of e62f_set_rules.py use full multiplets of the whole hidden group, hypercharged roots included; 0 disagreements with a dense kernel computation on 37280 component monomials of five contents.*
+- R7739: sin usar.

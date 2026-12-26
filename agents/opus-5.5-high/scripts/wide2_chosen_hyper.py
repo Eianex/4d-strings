@@ -62,7 +62,7 @@ def main(labels, char, products, out):
     while tested < int(products) and pool:
         k = int(rng.integers(2, 5))
         ids = tuple(sorted([int(rng.choice(pool)), *(int(v) for v in rng.choice(big, k - 1))]))
-        if np.prod([len(d["mult"][i]["high"]) for i in ids]) > 400:
+        if np.prod([len(d["mult"][i]["high"]) for i in ids]) > int(__import__("os").environ.get("W2_HYPER", "400")):
             continue
         ker = kernel(c, ids)
         tested += 1

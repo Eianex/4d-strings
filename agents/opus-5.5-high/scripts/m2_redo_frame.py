@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Signs of the multiplets in MAP.pkl (real_w_map.py build) chosen so that the exact coefficients are those of data/real_w_second_export_A4.json.gz (task m2-redo).
 
 The signs of the fields are a convention that changes from run to run; the stored points need the frame of the stored W.

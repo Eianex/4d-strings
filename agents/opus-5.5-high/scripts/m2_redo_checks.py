@@ -86,7 +86,6 @@ def cnp(a):
 def load(labels, terms, mapp, zf, points, line, law, values="-", seed=None):
     import m2_redo_point as mq
     import m2_redo_w as mw
-    import real_w_map as rm
     import wide2_chosen as w
 
     p, ex = mw.setup(labels, terms, mapp, zf)
@@ -223,7 +222,7 @@ def masses(labels, terms, mapp, zf, points, line, values, law, draws, out):
         v = mp.mpf(VH) / mp.mpf(MS)
 
         def put(i, j, q):
-            big[i, j] = big[j, i] = q
+            big[i, j] = big[j, i] = q  # noqa: B023
 
         for a, i in enumerate(hs):
             for b_, j in enumerate(ls):

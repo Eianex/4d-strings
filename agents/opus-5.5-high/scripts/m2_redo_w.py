@@ -7,7 +7,6 @@ table LABELS TERMS MAP ZEROS.json OUT.json         unknown coefficients = dimens
 Run in agents/opus-5.5-high: PYTHONPATH=../../src:scripts python scripts/FILE MODE ...
 """
 
-import itertools
 import json
 import sys
 import time

@@ -112,7 +112,6 @@ class _Tiny:
 
 
 def carry(labels, terms, mapp, zold, znew, line, out, law="A", seed=None, *sg):
-    import e62f_set_point as esp
     import m2_redo_w as mw
     import real_w_map as rm
     import real_w_point as rp

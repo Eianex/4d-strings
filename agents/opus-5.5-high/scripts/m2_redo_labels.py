@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """LABELS file of allorders_labels.py for 0D0A9B9832EE with the names of data/real_w_second_labels.json (task m2-redo): the order of a few multiplets changes from run to run.
 
 Run in agents/opus-5.5-high: python scripts/FILE IN.pkl OUT.pkl

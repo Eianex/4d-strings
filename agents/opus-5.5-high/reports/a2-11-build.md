@@ -62,3 +62,14 @@ que no se hizo.
 
 **Límites aceptados de antemano.** Punto racional de los módulos (la red derecha es A₂³ exacta). Coeficientes en float64 con
 características exactas (motor de R1120). Un código, un autor, nadie lo revisa. Solo los primos 2 y 3.
+
+## Enmienda a los criterios (26 de diciembre, después de ver los tres espectros sin desplazar)
+
+Ya visto al escribir esto: los tres modelos sin desplazar (Z3, Z6-I, Z6-II, este con intercambio de dos planos derechos) pasan 1 a
+4, no tienen taquión y son **vectoriales**; ninguna de las otras 11 clases de desplazamiento de orden 6 cumple la igualdad de
+niveles. La vectorialidad tiene una razón: −1 sobre Γ conmuta con g, invierte las cargas y conserva la helicidad.
+Los criterios solo preveían desplazamientos «si falla». No falla, pero la pregunta (iv) se queda en «no» por esa simetría, así
+que se añade una prueba **no prevista**: desplazamientos h = v/N con v en I y N = 12 o 18 (g de orden N), clases módulo I*,
+con N h²/2 entero. Se cuentan todas; se calcula el espectro solo de una muestra, elegida por el álgebra que queda en el sector
+sin girar (primero las que dejan un SU(3) y además un SU(2) o SU(3)), y se dirá cuántas de cuántas. Las mismas condiciones 1 a 5.
+No se busca un número de familias ni se optimiza nada. Tope: dos horas de cálculo.

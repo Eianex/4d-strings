@@ -5,7 +5,7 @@ KNOWN: |mu| of the products of degree 6 that enter the F equations (m2_redo_six.
 Coefficients above degree 4 that are not known are drawn: law A = the base (normal plus or minus 0.5 on the invariants), law C = modulus r (1.12 Lambda)^(k-3) / (symmetry factor) with
 log r uniform between 1/8 and 1 (the range of the values known), random sign.
 carry LABELS TERMS MAP OLDZEROS ZEROS LINE OUT.jsonl [LAW SEED SIGN7 SIGN9 SIGN6]   the stored point followed to the new W, then many digits
-rank  LABELS TERMS MAP ZEROS OUT.jsonl LINE       rank of dF/dphi, and of dF/dphi with dF/da for the coefficients a that stay unknown, at that zero
+rank  LABELS TERMS MAP ZEROS POINTS.jsonl OUT.jsonl       at every zero of POINTS: rank of dF/dphi, and with dF/da for the coefficients a that stay unknown
 Run in agents/opus-5.5-high: PYTHONPATH=../../src:scripts python scripts/FILE MODE ...
 """
 
@@ -31,7 +31,7 @@ def known(c, signs=None):
     """{product: coefficients on the invariants} of KNOWN; the relative signs inside a product follow from hidden gauge invariance."""
     out = {}
     for ids, r in KNOWN.items():
-        fs = [f for f in products(c, ids) if c.vector(list(f)) is not None]
+        fs = [f for f in products(c, ids, True) if c.vector(list(f)) is not None]
         t = np.array([c.vector(list(f)) for f in fs])
         fs, t = [f for f, v in zip(fs, t, strict=True) if np.abs(v).max() > 1e-9], t[np.abs(t).max(1) > 1e-9]
         size = GST**3 * r * LAM**3
@@ -54,11 +54,22 @@ def known(c, signs=None):
     return out
 
 
-def products(c, ids):
-    """Component monomials of a product of multiplets with zero charges, neutral components only."""
+def fit(c, rows):
+    """{product: (vectors of the monomials, coefficients)} from rows with keys monomial (names) and coefficient (effective)."""
+    out = {}
+    for r in rows:
+        f = [c.name.index(k) for k in r["monomial"].split()]
+        t, b = out.setdefault(tuple(sorted(c.comp[j][0] for j in f)), ([], []))
+        t.append(c.vector(f))
+        b.append(r["coefficient"])
+    return {k: (np.array(t), np.array(b)) for k, (t, b) in out.items()}
+
+
+def products(c, ids, neutral=False):
+    """Component monomials of a product of multiplets with zero charges, any components, or only those without Standard Model charge."""
     import itertools
 
-    ch = [[j for j in range(len(c.comp)) if c.comp[j][0] == i and c.type[j] == "1"] for i in ids]
+    ch = [[j for j in range(len(c.comp)) if c.comp[j][0] == i and not (neutral and c.type[j] != "1")] for i in ids]
     return sorted({tuple(sorted(f)) for f in itertools.product(*ch) if not c.p[list(f)].sum(0).any()})
 
 
@@ -77,12 +88,16 @@ def full(p, ex, xi, seed, law="A", signs=None, use=True):
                 z = base.coef(self, f)                                         # draws in the order of the base, zeros projected out
                 if ids in kn:
                     self.r[ids] = kn[ids]
-                elif law == "C" and ids in self.r:
+                elif getattr(self, "law", law) == "C" and ids in self.r:
                     r = self.r[ids]
                     top = max((abs(r @ v) * sym(g) for g in products(self.c, ids) if (v := self.c.vector(list(g))) is not None), default=0)
                     if top > 1e-9:
-                        u = np.random.default_rng([seed, *ids]).uniform(-math.log(8), 0)
+                        u = np.random.default_rng([seed, getattr(self, "draw", 0), *ids]).uniform(-math.log(8), 0)
                         self.r[ids] = r / top * math.exp(u) * (GST * LAM) ** (n - 3)
+                if ids in getattr(self, "values", {}):                         # values known on part of the invariants, or on all
+                    t, b = self.values[ids]
+                    a, *_ = np.linalg.lstsq(t, b, rcond=1e-9)
+                    self.r[ids] = self.r[ids] + a - np.linalg.pinv(t, rcond=1e-9) @ (t @ self.r[ids])
                 del z
             return base.coef(self, f)
 
@@ -144,5 +159,79 @@ def carry(labels, terms, mapp, zold, znew, line, out, law="A", seed=None, *sg):
     print({k: round(abs(complex(float(a), float(b))), 4) for k, (a, b) in res["x"].items()})
 
 
+def matrices(p, ex, full, x):
+    """dF/dphi on the fields that are on, and dF/da for every coefficient that stays unknown; with the degree and product of each."""
+    import m2_redo_w as mw
+
+    c, on = p.c, np.flatnonzero(np.abs(x) > 0)
+    f = full.ex.astype(int)
+
+    def grad(e, co):
+        g = np.zeros(p.n, complex)
+        for a in np.flatnonzero(e):
+            q = e.copy()
+            q[a] -= 1
+            if not q[np.abs(x) == 0].any():
+                g[a] = co * e[a] * np.prod(x[on] ** q[on])
+        return g
+
+    j = np.zeros((p.n, p.n), complex)
+    for e, co in zip(f, full.co, strict=True):
+        if abs(co) < 1e-12 or e[np.abs(x) == 0].sum() > 1:
+            continue
+        for b in on:
+            if e[b]:
+                q = e.copy()
+                q[b] -= 1
+                j[:, b] += grad(q, co * e[b])
+    pos = {tuple(e): k for k, e in enumerate(f)}
+    b, lab = [], []
+    for ids, (fs, vs, zs) in mw.spaces(p, ex).items():
+        if len(ids) < 5 or ids in KNOWN:
+            continue
+        vs = np.array(vs)
+        if len(zs):
+            _, s, vt = np.linalg.svd(np.array(zs), full_matrices=True)
+            free = vt[int((s > 1e-9).sum()) :]
+        else:
+            free = np.eye(vs.shape[1])
+        for w in free:
+            g = np.zeros(p.n, complex)
+            for m, t in zip(fs, vs, strict=True):
+                e = np.zeros(p.n, int)
+                for a in m:
+                    e[c.of[a]] += 1
+                assert tuple(e) in pos
+                if abs(t @ w) > 1e-12:
+                    g += grad(e, t @ w)
+            if np.abs(g).max() > 1e-14:
+                b.append(g)
+                lab.append((len(ids), ids))
+    return j[:, on], np.array(b).reshape(-1, p.n).T, lab
+
+
+def rank(labels, terms, mapp, zf, points, out):
+    """At each stored zero: rank of dF/dphi against rank of (dF/dphi, dF/da). Equal: the zero continues for every small change of the unknown coefficients (F = 0; D = 0 follows
+    from the complexified gauge group near a point whose orbit is closed)."""
+    import m2_redo_w as mw
+    import wide2_chosen as w
+
+    p, ex = mw.setup(labels, terms, mapp, zf)
+    c = p.c
+    for n, s in enumerate(open(points)):
+        r = json.loads(s)
+        x = np.zeros(p.n, complex)
+        for k, (a, b) in r["x"].items():
+            x[c.of[c.name.index(k)]] = complex(float(a), float(b))
+        full_ = full(p, ex, w.XI, r["seed"], r["law"], dict(zip(KNOWN, r["signs of the known products"], strict=True)))
+        j, b, lab = matrices(p, ex, full_, x)
+        rk = lambda m: [int((t > 1e-9 * t[0]).sum()) for t in [np.linalg.svd(m, compute_uv=False)]][0] if m.size else 0  # noqa: E731
+        o = {"point": n, "stored line": r["line"], "vevs": int((x != 0).sum()), "equations that depend on the vevs": int((np.abs(j).max(1) > 1e-12).sum()), "rank of dF/dphi": rk(j), "rank with dF/da": rk(np.c_[j, b]),
+             "smallest kept singular value over the largest": float(min(t for t in np.linalg.svd(j, compute_uv=False) / np.linalg.norm(j, 2) if t > 1e-9)), "unknown coefficients in the F equations": [[k, list(i)] for k, i in lab], "equations they enter": [c.name[c.v[i]] for i in np.flatnonzero(np.abs(b).max(1, initial=0) > 1e-14)]}
+        print(json.dumps(o), flush=True)
+        with open(out, "a") as h:
+            h.write(json.dumps(o) + "\n")
+
+
 if __name__ == "__main__":
-    {"carry": carry}[sys.argv[1]](*sys.argv[2:])
+    {"carry": carry, "rank": rank}[sys.argv[1]](*sys.argv[2:])

@@ -1,0 +1,260 @@
+# ruff: noqa: E501
+"""Masses and Yukawas with coefficients that respect the whole hidden group (task sym-coefficients); the invariants come from sym_invariants.py.
+
+ranks  POINT OUT.json [SEEDS]   every mass matrix and Yukawa at the point in 50 digits, the published draw as it was (component by component) and made symmetric (nearest combination of invariants)
+w      POINT                   is the stored W a restriction of invariants of the whole group? Family by family: misfit of its coefficients; F at the point with the nearest admissible W
+"""
+
+import gzip
+import json
+import sys
+
+import a2cubed_alist_ceiling as ce
+import a2cubed_filters_all as al
+import goldstone_review as gr
+import mpmath as mp
+import numpy as np
+import real_551d_mp as rm
+import sym_invariants as si
+
+DATA = str(si.ru.DATA) + "/"
+X1, Z3, Z4 = "/tmp/551d-real/X.pkl", "/tmp/b565-redo/ZC.pkl", "/tmp/c14c-chosen/CZ177.pkl"
+# point: (code of the model, table, certificate, name in it, vevs of another file)
+POINTS = {
+    "M1 main": ("551D40AD725A", X1, "real_551d_cert_Z0_A0_degree7.json.gz", "", None),
+    "M1 A2": ("551D40AD725A", X1, "rsym_551d_levers_cert.json.gz", "A2", None),
+    "M1 28": ("551D40AD725A", X1, "rsym_551d_levers_cert.json.gz", "28", None),
+    "M1 B2": ("551D40AD725A", X1, "real_551d_cert_Z0_A0_degree7.json.gz", "", "joint_551d_point_B2.json"),
+    "M1 degree 8": ("551D40AD725A", X1, "real_551d_cert_Z0_A0_degree8.json.gz", "", None),
+    "M3": ("B565D9970A05", Z3, "b565_redo_cert_draw2000_lawU.json.gz", "", None),
+    "M4": ("C14C91A0588D", Z4, "c14c_chosen_cert_degree10_high1001.json.gz", "", None),
+}
+
+
+class Model:
+    """Table, potential, physics object, vevs and the families of a stored point."""
+
+    def __init__(self, point):
+        import b565_top_rule_true as tz
+        import b565_top_rule_walk as tw
+        import c14c_chosen as cc
+        import real_551d as rl
+
+        self.name = point
+        self.key, path, cert, name, vevs = POINTS[point]
+        cert = json.load(gzip.open(DATA + cert, "rt"))
+        name = next(q for q in cert["points"] if name in q)
+        t = cert["table"]
+        self.k = k = t["degree"]
+        if self.key == "551D40AD725A":
+            self.d, self.m, self.p = rl.build(path, t["variant"], t["wdraw"], k, show=False)
+        elif self.key == "C14C91A0588D":
+            self.d, self.m, self.p = cc.setup(path, t["seed"], t["high"], k)
+        else:
+            import b565_redo as br
+
+            br.law("U")
+            self.d, self.m, self.p = br.setup(path, t["high"])
+        d, m = self.d, self.m
+        m.c = tz.sharp(m)
+        keys = [str(tuple(q)) for q in d["keys"]]
+        self.y = [mp.mpc(0)] * d["n"]
+        v = cert["points"][name]["v"]
+        if vevs:
+            q = json.load(open(DATA + vevs))
+            v = (q[0] if isinstance(q, list) else q)["v (re, im)"]
+        for f, z in zip(cert["fields"], v, strict=True):
+            self.y[keys.index(str(f["name"]))] = rm.read(z)
+        vac = ce.pr.Vac(self.key)
+        self.c, self.gens = vac.ru, si.stored_generators(self.key)
+        if d["net N"] == 3:
+            val = al.even(vac.c, np.array(d["chi"]), 3)[0]
+            x = {q: int(val[i]) for q, i in vac.c.top.items()}
+            legs = lambda t: cc.legs_of(d, self.c, x, t)  # noqa: E731
+        else:
+            legs = lambda t: tw.legs_of(d, self.c, t)  # noqa: E731
+        self.legs = legs
+        self.mono, slots = si.table_monos(d, self.c, legs, self.gens, k)
+        self.sym = si.Sym(self.c, self.gens, self.mono, slots)
+        # the stored W as known numbers of the rows of the table
+        self.w = {}
+        at = {tuple(r): z for r, z in zip(np.asarray(m.x).tolist(), m.c, strict=True) if sum(r) <= k}
+        for r in np.flatnonzero(d["ten"] == d["names"].index("W")):
+            if self.mono[r] is not None:
+                e = np.bincount(d["pos"][r][d["pos"][r] < d["n"]], minlength=d["n"])
+                self.w[int(r)] = at.pop(tuple(e.tolist()), np.clongdouble(0))
+        assert not at, len(at)
+        v = d["value"]
+        self.exact = {int(r): np.clongdouble(v[r]) for r in np.flatnonzero((~np.isnan(v)) & (d["ten"] > 0)) if self.mono[r] is not None}
+
+    def f(self, coef):
+        """F with the W coefficients coef {row: value}."""
+        n, y, out = self.d["n"], self.y, [mp.mpc(0)] * self.d["n"]
+        for r, z in coef.items():
+            if z == 0:
+                continue
+            pos = [a for a in self.d["pos"][r] if a < n]
+            for i, a in enumerate(pos):
+                w = rm.mpc(z)
+                for b in (*pos[:i], *pos[i + 1:]):
+                    w *= y[b]
+                out[a] += w
+        return out
+
+
+def w(point):
+    mp.mp.dps = 50
+    s = Model(point)
+    rows, worst, new, free, fams, unk = set(s.w), [], {}, 0, 0, 0
+    for f in s.sym.families(s.k, rows):
+        r = [int(q) for q in f.rows if int(q) in rows]
+        hard = {q: s.w[q] for q in r}
+        c, miss, _, _ = f.fit(hard, {}, np.zeros(len(f.rows)))
+        fams += 1
+        unk += f.b.shape[1]
+        ix = [i for i, q in enumerate(f.rows) if int(q) in rows]
+        free += np.linalg.matrix_rank(f.b[ix].astype(float), 1e-9) if f.b.shape[1] else 0
+        worst.append((miss, f.degree, [s.mono[q][0] for q in r], [complex(np.round(complex(z), 4)) for z in hard.values()], [complex(np.round(complex(z), 4)) for z in c[ix]], f.b.shape))
+        new |= {int(f.rows[i]): c[i] for i in ix}
+    worst.sort(key=lambda z: -z[0])
+    print(point, "degree", s.k, "| W terms", len(rows), "families", fams, "unknowns seen by W", free, "| families whose stored coefficients are not admissible (misfit > 1e-6):", sum(q[0] > 1e-6 for q in worst), "terms in them", sum(len(q[2]) for q in worst if q[0] > 1e-6), "largest misfit", worst[0][0])
+    for q in worst[:5]:
+        if q[0] > 1e-6:
+            print("   ", q)
+    fold, fnew = s.f(s.w), s.f(new)
+    top = max(abs(z) for z in s.y) ** 2
+    print("    |F| at the point: stored W", mp.nstr(gr.norm(fold), 3), " nearest admissible W", mp.nstr(gr.norm(fnew), 3), " (largest vev^2", mp.nstr(top, 3), ")", flush=True)
+
+
+def draw(s, law, seed):
+    """The coefficients of the published draw (law A, B of 551D40AD725A; U of B565D9970A05; - of C14C91A0588D), cut at the order of the point."""
+    import b565_degree9_solve as so
+    import climb_551d as cl
+
+    if s.key == "551D40AD725A":
+        cl.law(law)
+    s.p.draw(np.random.default_rng(seed))
+    so.cut(s.p, s.d, s.k)
+    return s.p.c.astype(np.clongdouble)
+
+
+def live(s):
+    """Rows of the table with every vev of the monomial on."""
+    on = np.array([z != 0 for z in s.y] + [True])
+    return {int(r) for r in np.flatnonzero(on[s.d["pos"]].all(1)) if s.mono[r] is not None}
+
+
+def symmetric(s, c0, fams):
+    """c0 -> nearest admissible coefficients with the stored W and the exact degree 3 and 4 terms: (c, statistics)."""
+    c, st = c0.copy(), {"largest misfit of W": 0.0, "largest misfit of the exact terms": 0.0, "terms": 0, "free": 0, "terms forced to zero": 0}
+    move = norm = 0.0
+    for f in fams:
+        rows = [int(q) for q in f.rows]
+        v, a, b, free = f.fit({q: s.w[q] for q in rows if q in s.w}, {q: s.exact[q] for q in rows if q in s.exact}, c0[rows])
+        c[rows] = v
+        st["largest misfit of W"] = max(st["largest misfit of W"], a)
+        st["largest misfit of the exact terms"] = max(st["largest misfit of the exact terms"], b)
+        new = [i for i, q in enumerate(rows) if q not in s.w and q not in s.exact]
+        move += float((np.abs(v[new] - c0[rows][new]) ** 2).sum())
+        norm += float((np.abs(c0[rows][new]) ** 2).sum())
+        st["terms"] += len(new)
+        st["free"] += free
+        st["terms forced to zero"] += int((np.abs(v[new]) < 1e-20).sum())
+    st["relative move of the drawn terms"] = (move / max(norm, 1e-300)) ** 0.5
+    return c, st
+
+
+def masses(s, c, cache):
+    """All blocks at the point in multiprecision: {name: singular values in units of M_s, least first}, the light states used by the Yukawas, |M g| of the eaten e."""
+    d, y, ph = s.d, s.y, s.d["phase"]
+    n3 = 3 if d["net N"] == 3 else 2
+    t = gr.tensors(d, y, c, [q for q in d["names"] if q not in ("W", "MN", "yn", "A", "Ap", "B", "Bp", "F", "R")], cache)
+    r, co = ({q: np.array(z) for q, z in d[k].items()} for k in ("rows", "cols"))
+    out, li = {}, {}
+    for q in d["kinds"]:
+        m = t["M" + q]
+        if q in ("W3", "octet"):
+            out[q] = [abs(2 * z) for z in m.ravel()]
+            continue
+        g = ([gr.act(a, y) for a, _ in d["vec"]], [gr.act(b, y) for _, b in d["vec"]]) if q == "e" else ([], [])
+        left = []
+        for p in sorted(set(r[q]) | set(-co[q] % n3)):
+            i, j = np.flatnonzero(r[q] == p), np.flatnonzero(-co[q] % n3 == p)
+            if not len(j):
+                assert not len(i)
+                continue
+            a = m[np.ix_(i, j)]
+            f2, e2 = gr.frame([[x[b] for b in j] for x in g[0]], len(j))
+            f1, e1 = gr.frame([[x[b] for b in i] for x in g[1]], len(i)) if len(i) else (np.zeros((0, 0), object), 0)
+            if e1 or e2:
+                big = [e for e in g[0] if gr.norm([e[b] for b in j]) > mp.mpf("1e-30")]
+                out[f"{q} eaten in block {p} (columns, rows), |M g| / |M| |g|"] = [e2, e1, max((float(gr.norm(a @ np.array([e[b] for b in j], object)) / gr.norm(a) / gr.norm(e)) for e in big), default=0.0)]
+            name = f"{q} block {p}"
+            if q == "L" and p == ph["Hu"] % n3:
+                name = "L block of Hu, Hd (the least is mu)"
+            if not len(i):
+                left.append((j, f2))
+                continue
+            a = f1.T @ a @ f2
+            u, sv, w = rm.svd(a)
+            out[name] = sorted(sv)
+            if q == "L" and p == ph["Hu"] % n3:
+                k = min(a.shape)
+                li["hu"], li["hd"] = rm.conj(u[:, k - 1]), rm.conj(w[k - 1])
+            if a.shape[1] > a.shape[0]:
+                left.append((j, f2 @ rm.conj(w).T[:, a.shape[0]:]))
+        if q == "L":
+            left = [z for z in left if (co[q][z[0]] % n3 == ph["L"] % n3).all()]
+        col = np.full((m.shape[1], sum(z.shape[1] for _, z in left)), mp.mpc(0), dtype=object)
+        a = 0
+        for j, z in left:
+            col[j, a:a + z.shape[1]] = z
+            a += z.shape[1]
+        li[q] = col
+    il = np.flatnonzero(co["L"] == ph["L"])
+    ll = li["L"][il]
+    if d["net N"] == 3 and ph["L"] == ph["Hd"]:
+        raise AssertionError("L and Hd in one class")
+    lq = li.get("Q", np.array([[mp.mpc(a == b) for b in range(d["shape"]["yu"][0])] for a in range(d["shape"]["yu"][0])], object))
+    ld = li["d"][np.flatnonzero(co["d"] == ph["d"])] if d["shape"]["yd"][1] != d["shape"]["Md"][1] else li["d"]
+    yu = np.einsum("abc,ai,c->ib", t["yu"], lq, li["hu"])
+    yd = np.einsum("abc,ai,bj,c->ij", t["yd"], lq, ld, li["hd"])
+    ye = np.einsum("abc,ai,bj,c->ij", t["ye"], ll, li["e"], li["hd"])
+    out |= {"light Q, d, L, e": [int(z.shape[1]) for z in (lq, ld, ll, li["e"])], "yu": sorted(rm.svd(yu)[1]), "yd": sorted(rm.svd(yd)[1]), "ye": sorted(rm.svd(ye)[1]), "top weight": float(abs(li["hu"][d["cubic"][0]]) ** 2)}
+    return out
+
+
+def show(out):
+    g = lambda z: float(mp.nstr(mp.mpf(z), 4))  # noqa: E731
+    ms = gr_ms()
+    return {q: (z if q.startswith(("light", "top")) or "eaten" in q else [g(x) for x in z] if q[0] == "y" else [g(x * ms) for x in z]) for q, z in out.items()}
+
+
+def gr_ms():
+    import a2cubed_alist_walk as aw
+
+    return mp.mpf(aw.MS)
+
+
+def ranks(point, out, seeds=3, laws=""):
+    mp.mp.dps = 50
+    s = Model(point)
+    laws = laws or {"551D40AD725A": "AB"}.get(s.key, "U")
+    on = live(s)
+    fams = list(s.sym.families(s.k, on))
+    print(point, "degree", s.k, "families with a live term", len(fams), "largest space", max(f.size for f in fams), "zeros of the rules used", sum(len(f.zero) for f in fams), flush=True)
+    res, cache = {"point": point, "model": s.key, "degree": s.k, "unit": "GeV for masses", "draws": {}}, {}
+    for law in laws:
+        for seed in range(100, 100 + int(seeds)):
+            c0 = draw(s, law, seed)
+            c1, st = symmetric(s, c0, fams)
+            row = {"statistics": st, "before": show(masses(s, c0, cache)), "after": show(masses(s, c1, cache))}
+            res["draws"][f"{law} {seed}"] = row
+            print(law, seed, json.dumps(st), flush=True)
+            for q in row["after"]:
+                print("   ", q, "\n        before", row["before"].get(q), "\n        after ", row["after"][q], flush=True)
+            json.dump(res, open(out, "w"), indent=0, default=float)
+
+
+if __name__ == "__main__":
+    {f.__name__: f for f in (w, ranks)}[sys.argv[1]](*sys.argv[2:])

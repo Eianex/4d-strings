@@ -1,0 +1,59 @@
+{
+ "case": "13",
+ "model": "C14C91A0588D",
+ "result": {
+  "det -1": 0,
+  "det +1": [
+   "1+++",
+   "1--+"
+  ],
+  "det +1 with the frame": [
+   "1+++",
+   "1--+"
+  ]
+ },
+ "models of the case": 168,
+ "of them with W -> -W": [
+  "0700591ACB7B",
+  "0A095AB46F28",
+  "0FA51F688EA3",
+  "0FFE9496DB26",
+  "13F72EA14833",
+  "178B822C9571",
+  "1B7FF4891F90",
+  "1B94532E0B9E",
+  "1DA45A718F5B",
+  "23B83DCA2189",
+  "2B6BE5A0FF2B",
+  "37516C652793",
+  "380782892021",
+  "3DBC3C777BC6",
+  "49A2FA2749F7",
+  "4B29374A8DDB",
+  "527478A70B8E",
+  "6ABF5A0269D8",
+  "78CFC3620FDF",
+  "81E8F566CDFC",
+  "8A4224EA53F0",
+  "914347AB1E33",
+  "93C77A8EDFB6",
+  "9F166F08A613",
+  "B8CDD4279DA2",
+  "B9B0D3633E6C",
+  "BC5B1F2350C6",
+  "BD260027844B",
+  "C48749D3C6FC",
+  "DF5E78E236A9",
+  "EEE2F018320B",
+  "FE6AE25F8F52",
+  "content 1",
+  "content 36",
+  "content 4",
+  "content 46",
+  "content 57",
+  "content 59",
+  "content 60",
+  "content 65",
+  "content 68"
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "note": "B565D9970A05 class 18: the three tensor terms of total degree 5 with four twist fields and one untwisted field (twist_phase_run.py five, coarse grid 12 8 6 only, one assignment each; field indices of the amplitude without the four oscillator states). mu = fifth derivative / (g_st^3 alpha'). Not put in the table.",
+ "terms": [
+  {
+   "table row": 75536,
+   "tensor": "ye, entry (0, 1, 0), two vevs",
+   "field numbers": [
+    0,
+    29,
+    47,
+    59,
+    139
+   ]
+  },
+  {
+   "table row": 100513,
+   "tensor": "Bp, entry (0, 0, 0), two vevs",
+   "field numbers": [
+    50,
+    53,
+    64,
+    237,
+    241
+   ]
+  },
+  {
+   "table row": 100514,
+   "tensor": "Bp, entry (0, 0, 0), two vevs",
+   "field numbers": [
+    50,
+    53,
+    64,
+    238,
+    240
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "twist fields (-1/2, -1/2, c, d)": [
+    47,
+    29,
+    63,
+    130
+   ],
+   "E": 0,
+   "pictures of c, d": [
+    0,
+    -1
+   ],
+   "picture of E": 0,
+   "pieces": 1,
+   "grid 12 8 6": {
+    "mu direct": [
+     -0.9664705599175849,
+     -3.241523080592936e-16
+    ],
+    "mu continued": [
+     -0.9664708774505651,
+     -3.254741210678786e-16
+    ],
+    "least exponent margin at the twist points": 1.333333333333333,
+    "worst misfit of the series": 0.009884048284341578,
+    "dropped pole / scale": 0.0,
+    "leading powers p0": [
+     [
+      5,
+      9,
+      9
+     ]
+    ]
+   }
+  },
+  {
+   "twist fields (-1/2, -1/2, c, d)": [
+    37,
+    54,
+    59,
+    251
+   ],
+   "E": 220,
+   "pictures of c, d": [
+    0,
+    -1
+   ],
+   "picture of E": 0,
+   "pieces": 3,
+   "grid 12 8 6": {
+    "mu direct": [
+     3.5329777013365162,
+     -1.5951042958305331e-15
+    ],
+    "mu continued": [
+     3.5329792722622333,
+     -1.7072604481384196e-15
+    ],
+    "least exponent margin at the twist points": 0.0,
+    "worst misfit of the series": 0.021215981365946594,
+    "dropped pole / scale": 0.0,
+    "leading powers p0": [
+     [
+      5,
+      5,
+      5
+     ],
+     [
+      5,
+      5,
+      5
+     ],
+     [
+      5,
+      5,
+      5
+     ]
+    ]
+   }
+  },
+  {
+   "twist fields (-1/2, -1/2, c, d)": [
+    37,
+    54,
+    59,
+    250
+   ],
+   "E": 221,
+   "pictures of c, d": [
+    0,
+    -1
+   ],
+   "picture of E": 0,
+   "pieces": 3,
+   "grid 12 8 6": {
+    "mu direct": [
+     3.5329777013365162,
+     -1.5303404744414601e-15
+    ],
+    "mu continued": [
+     3.5329792722622333,
+     -1.5708319269522844e-15
+    ],
+    "least exponent margin at the twist points": 0.0,
+    "worst misfit of the series": 0.021215981365949477,
+    "dropped pole / scale": 0.0,
+    "leading powers p0": [
+     [
+      5,
+      5,
+      5
+     ],
+     [
+      5,
+      5,
+      5
+     ],
+     [
+      5,
+      5,
+      5
+     ]
+    ]
+   }
+  }
+ ]
+}

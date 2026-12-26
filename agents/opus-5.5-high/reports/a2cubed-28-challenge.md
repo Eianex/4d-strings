@@ -102,6 +102,8 @@ Un lazo con los umbrales publicados. A un lazo solo cuenta la suma de logaritmos
 * **Mínimo de copias ligeras: dos**, el sextete y el triplete débil. A m_S = 10¹⁰ GeV, unos 4·10¹¹ y 3·10⁴ GeV; a 10¹¹, 2·10¹¹ y 4·10³ GeV. Todo lo demás, en M_s.
 * **Pero la tabla de órdenes no deja todo lo demás en M_s.** Con cada copia en M_s v^k o por debajo:
 
+  **Unidad vieja, sin rehacer (aviso del 24 de diciembre).** La tabla que sigue mide los vevs en M_s y no en 1/√α′, 2,31 veces mayor, y pone los escalares de los pares ligeros en la masa del fermión. Los topes de m_S de esta sección no valen: los de dos lazos con la unidad buena están en [local-units-rerun.md](local-units-rerun.md) (R6963).
+
 | v | m_S | sextete | triplete débil | pares L | d pares |
 |---|---:|---:|---:|---:|---:|
 | 0,3 | 3·10³ | 10¹² | 10⁵ | 5·10¹⁶ | 2·10¹⁶ |
@@ -112,7 +114,7 @@ Un lazo con los umbrales publicados. A un lazo solo cuenta la suma de logaritmos
 
   Su sitio natural es 2·10¹⁶ (sextete, orden 3) y 2·10¹⁵ GeV (triplete débil, orden 5).
 * **Con un solo v para todo**, sin ajustar ninguna masa, las fuerzas fallan por 4 en 1/α (mejor sorteo, 3,3). *Heuristic.*
-* El tope de m_S con v = 0,3 es 3·10¹¹ GeV. Toca el borde bajo de lo que pide el protón. Con v ≥ 0,5 habría sitio, pero ahí contar órdenes ya no significa nada.
+* (Unidad vieja, sin rehacer.) El tope de m_S con v = 0,3 es 3·10¹¹ GeV. Toca el borde bajo de lo que pide el protón. Con v ≥ 0,5 habría sitio, pero ahí contar órdenes ya no significa nada.
 
 ## 4. Tamaños de las familias
 

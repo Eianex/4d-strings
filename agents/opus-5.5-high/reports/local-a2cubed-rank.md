@@ -5,6 +5,8 @@ IDs R6800 a R6805, propuestos. Todo es numérico y de un solo autor, salvo donde
 
 ## Resultado
 
+> *Aviso del 24 de diciembre ([local-units-rerun.md](local-units-rerun.md), R6962):* con la unidad correcta de los vevs y todos los conjuntos, el 66 pide **una** masa (un conjunto de 37) y el 5 pide **dos**, no tres. El 28 sigue siendo el único que pasa las cinco pruebas, pero ya no es el que menos masas pide.
+
 **No. Ningún modelo de los probados es mejor que el 28 con el criterio fijado.** Es el único que pasa las cinco pruebas.
 Hay un empate, el 66 (mismo número de masas, 9 pares más), y una alternativa seria, el 5: 18 pares extra en vez de 26, sin sextete ni triplete, pero con tres masas elegidas en vez de dos.
 

@@ -1,0 +1,121 @@
+{
+"note": "Constant-term functional against stored values: agrees = within 3 errors (or 1e-6); no row differs. Six primes at degree 5, five at degree 6.",
+"counts": {
+"M1 degree 5": [
+[
+"(5, 2, 'agrees')",
+7
+],
+[
+"(5, 2, 'lambda not rational')",
+2
+],
+[
+"(5, 2, 'volume not found')",
+1
+]
+],
+"28 degree 5, no T": [
+[
+"(5, 0, 'agrees')",
+231
+],
+[
+"(5, 0, 'eigenspace of dimension > 1')",
+8
+],
+[
+"(5, 0, 'right form')",
+2
+],
+[
+"(5, 0, 'volume not found')",
+151
+]
+],
+"M3 degree 5": [
+[
+"no stored value",
+57
+],
+[
+"(5, 0, 'agrees')",
+18
+],
+[
+"(5, 2, 'agrees')",
+93
+],
+[
+"(5, 2, 'eigenspace of dimension > 1')",
+2
+],
+[
+"(5, 2, 'lambda not rational')",
+8
+],
+[
+"(5, 2, 'volume not found')",
+13
+]
+],
+"M3 degree 6, two T": [
+[
+"no stored value",
+321
+],
+[
+"(6, 2, 'agrees')",
+182
+],
+[
+"(6, 2, 'eigenspace of dimension > 1')",
+140
+],
+[
+"(6, 2, 'lambda not rational')",
+146
+],
+[
+"(6, 2, 'volume not found')",
+134
+]
+],
+"M3 degree 6, new": [
+[
+"(6, 0, 'eigenspace of dimension > 1')",
+6
+],
+[
+"(6, 2, 'agrees')",
+2
+],
+[
+"(6, 2, 'volume not found')",
+6
+]
+],
+"28 degree 5, two T": [
+[
+"no stored value",
+20
+],
+[
+"(5, 2, 'agrees')",
+288
+],
+[
+"(5, 2, 'eigenspace of dimension > 1')",
+48
+],
+[
+"(5, 2, 'lambda not rational')",
+107
+],
+[
+"(5, 2, 'volume not found')",
+71
+]
+]
+}
+}

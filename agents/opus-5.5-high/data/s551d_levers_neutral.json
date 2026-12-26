@@ -1,0 +1,458 @@
+{
+ "map from the lattice charges to the U(1) basis of the certificate: largest error": 5.995204332975845e-15,
+ "unbroken U(1) directions": 1,
+ "even fields charged under it (all off)": {
+  "(0, 0)": -1.0,
+  "(0, 5)": 1.0,
+  "(4, 2)": 1.0,
+  "(23, 1)": -1.0,
+  "(23, 4)": 1.0,
+  "(27, 2)": 1.0,
+  "(31, 2)": 1.0,
+  "(59, 2)": 1.0,
+  "(69, 0)": -1.0,
+  "(76, 2)": 1.0,
+  "(92, 2)": 1.0,
+  "(101, 0)": -1.0,
+  "(115, 2)": 1.0,
+  "(121, 0)": -1.0
+ },
+ "fields of the support charged under it": 0,
+ "odd neutral states": 66,
+ "of them with charge +, -, 0": [
+  5,
+  9,
+  52
+ ],
+ "charges that occur": [
+  -1.0,
+  0.0,
+  1.0
+ ],
+ "charge of every Standard Model multiplet (largest)": 1.84096780910201e-15,
+ "eaten directions among the odd neutral states (odd hidden roots on the vevs): vectors, rank": [
+  4,
+  4
+ ],
+ "charges of the states in the eaten directions": [
+  -1.0,
+  -0.0,
+  1.0
+ ],
+ "physical odd neutral states with charge +, -: numbers after removing the eaten ones": [
+  4,
+  8
+ ],
+ "massless N protected by the unbroken U(1), at every order: |N+ - N-|": 4,
+ "do the broken U(1) generators act on odd neutral states at the vacuum": "no: a U(1) generator maps a vev to itself times its charge, an even field; only the odd hidden roots map vevs to odd states",
+ "sectors": {
+  "A": {
+   "terms that are on and violate the U(1) charge": 0,
+   "neutral": {
+    "physical states (eaten removed)": 50,
+    "least singular values, string units": [
+     4.008648057223336e-43,
+     3.5695228947665044e-16,
+     3.77424942671859e-16,
+     0.0006450903887700755,
+     0.0025895117895026816,
+     0.0030178321132830594
+    ],
+    "largest |L H_u N| of the five lightest": [
+     2.485917312298131e-08,
+     0.052272555864682504,
+     0.05373703704346245,
+     0.10293006143492704,
+     0.20478481464013948
+    ]
+   },
+   "charged": {
+    "physical states (eaten removed)": 12,
+    "least singular values, string units": [
+     3.057478447647506e-53,
+     6.088186550606997e-46,
+     8.235137575367192e-45,
+     1.553104814985027e-42,
+     4.4557422116854214e-07,
+     4.4557422116854214e-07
+    ],
+    "largest |L H_u N| of the five lightest": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "B": {
+   "terms that are on and violate the U(1) charge": 0,
+   "neutral": {
+    "physical states (eaten removed)": 50,
+    "least singular values, string units": [
+     1.0587776769469335e-42,
+     2.746325250625232e-16,
+     3.0099620196183525e-16,
+     0.0008210784904209845,
+     0.002979387201653453,
+     0.007695683058352426
+    ],
+    "largest |L H_u N| of the five lightest": [
+     1.914186792162209e-08,
+     0.051651547337018745,
+     0.054092673991719534,
+     0.2312562549317184,
+     0.3523569564599975
+    ]
+   },
+   "charged": {
+    "physical states (eaten removed)": 12,
+    "least singular values, string units": [
+     7.259254409461221e-53,
+     1.5566643427366482e-45,
+     1.4240111981765984e-44,
+     2.0200775645639385e-42,
+     7.762131080729786e-07,
+     7.762131080729786e-07
+    ],
+    "largest |L H_u N| of the five lightest": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "laws": {
+  "A": [
+   {
+    "N without mass (40 digits, eaten directions removed first)": 5,
+    "least singular values of the N masses, GeV": [
+     2.7371770765996425e-25,
+     1.2709824470133146e-24,
+     1.8293800310301954e-24,
+     4.724896394799849e-24,
+     5.798992220830783e-08,
+     115.12937581271935
+    ],
+    "singular values of L H_u N on the massless N": [
+     2.3577124189569696e-08,
+     4.3537998126950793e-16,
+     3.405793261296494e-29
+    ],
+    "Dirac eV, all": [
+     4102.4196089851275,
+     7.575611674089437e-05,
+     5.9260802746558996e-18
+    ],
+    "seesaw nu eV": [
+     3.7650501653658267e-07,
+     7.410469058179715e-07,
+     0.0019141130061380279
+    ],
+    "lightest massive N GeV": 115.12937581271935
+   },
+   {
+    "N without mass (40 digits, eaten directions removed first)": 5,
+    "least singular values of the N masses, GeV": [
+     4.304261895611129e-25,
+     1.7486616741521557e-24,
+     2.056271436067156e-24,
+     3.3582314359342985e-24,
+     3.001052034130554e-08,
+     1200.6396867884932
+    ],
+    "singular values of L H_u N on the massless N": [
+     1.9218216603075256e-08,
+     1.1537985416214781e-16,
+     6.1758678829230405e-28
+    ],
+    "Dirac eV, all": [
+     3343.9696889350944,
+     2.007609462421372e-05,
+     1.0746010116286089e-16
+    ],
+    "seesaw nu eV": [
+     1.3723430790942642e-07,
+     4.6267218464970877e-07,
+     0.0014824220299832103
+    ],
+    "lightest massive N GeV": 1200.6396867884932
+   },
+   {
+    "N without mass (40 digits, eaten directions removed first)": 5,
+    "least singular values of the N masses, GeV": [
+     2.856185628342912e-25,
+     1.5474780085439706e-24,
+     2.4340766824434385e-24,
+     2.8694403896743432e-24,
+     1.0274812876897634e-07,
+     671.1461442774959
+    ],
+    "singular values of L H_u N on the massless N": [
+     9.409026342305957e-09,
+     3.1005869881972696e-16,
+     4.386462257167543e-31
+    ],
+    "Dirac eV, all": [
+     1637.1705835612365,
+     5.395021359463249e-05,
+     7.632444327471525e-20
+    ],
+    "seesaw nu eV": [
+     2.118860528351415e-07,
+     6.470494312661835e-07,
+     0.001169782215788573
+    ],
+    "lightest massive N GeV": 671.1461442774959
+   },
+   {
+    "N without mass (40 digits, eaten directions removed first)": 5,
+    "least singular values of the N masses, GeV": [
+     8.868042697808168e-25,
+     2.2569435267359344e-24,
+     2.7265608276278872e-24,
+     2.852234075773156e-24,
+     3.890403473235236e-08,
+     137.53372667120362
+    ],
+    "singular values of L H_u N on the massless N": [
+     1.0117699268585705e-08,
+     7.515636537239839e-16,
+     3.393131739871657e-29
+    ],
+    "Dirac eV, all": [
+     1760.4796727339128,
+     0.0001307720757479732,
+     5.904049227376682e-18
+    ],
+    "seesaw nu eV": [
+     2.4936250185735634e-07,
+     1.6694688950092888e-05,
+     0.0030768453807457907
+    ],
+    "lightest massive N GeV": 137.53372667120362
+   },
+   {
+    "N without mass (40 digits, eaten directions removed first)": 4,
+    "least singular values of the N masses, GeV": [
+     1.9284236186536355e-25,
+     1.590445258660365e-24,
+     2.1680154628947355e-24,
+     4.693369002687139e-24,
+     1.432645384046276e-07,
+     195.10987994499953
+    ],
+    "singular values of L H_u N on the massless N": [
+     2.0795426783195464e-08,
+     1.3489077515463733e-25,
+     1.7428715381867542e-36
+    ],
+    "Dirac eV, all": [
+     3618.404260276011,
+     2.3470994876906896e-14,
+     3.0325964764449524e-25
+    ],
+    "seesaw nu eV": [
+     1.5097674195985835e-07,
+     1.2792245112496794e-05,
+     0.0012517643553795405
+    ],
+    "lightest massive N GeV": 1.432645384046276e-07
+   },
+   {
+    "N without mass (40 digits, eaten directions removed first)": 5,
+    "least singular values of the N masses, GeV": [
+     3.186543827522072e-25,
+     1.5197086426010042e-24,
+     2.7041514184741833e-24,
+     3.0229860852835295e-24,
+     7.213192529998967e-08,
+     594.1757307891238
+    ],
+    "singular values of L H_u N on the massless N": [
+     1.9619664259032828e-08,
+     7.18238945960623e-16,
+     1.0198718093314832e-29
+    ],
+    "Dirac eV, all": [
+     3413.821581071712,
+     0.0001249735765971484,
+     1.7745769482367807e-18
+    ],
+    "seesaw nu eV": [
+     6.724582929829526e-08,
+     2.9369133677538607e-06,
+     0.008291074544225582
+    ],
+    "lightest massive N GeV": 594.1757307891238
+   }
+  ],
+  "B": [
+   {
+    "N without mass (40 digits, eaten directions removed first)": 5,
+    "least singular values of the N masses, GeV": [
+     7.127756604620819e-25,
+     1.7682737915901482e-24,
+     2.679621847334249e-24,
+     3.879150290162327e-24,
+     1.1031753185021569e-07,
+     68.9207190222139
+    ],
+    "singular values of L H_u N on the massless N": [
+     3.791218040909511e-08,
+     9.584056835224102e-16,
+     6.583922039680963e-30
+    ],
+    "Dirac eV, all": [
+     6596.719391182549,
+     0.0001667625889328994,
+     1.1456024349044877e-18
+    ],
+    "seesaw nu eV": [
+     8.373355229657282e-07,
+     8.00016754600912e-06,
+     0.0015249716321675824
+    ],
+    "lightest massive N GeV": 68.9207190222139
+   },
+   {
+    "N without mass (40 digits, eaten directions removed first)": 4,
+    "least singular values of the N masses, GeV": [
+     6.078340800643103e-25,
+     1.6375946625500149e-24,
+     3.1718611310558026e-24,
+     3.447235773675542e-24,
+     2.4481098415642523e-07,
+     3191.092683013666
+    ],
+    "singular values of L H_u N on the massless N": [
+     2.187147823691745e-08,
+     1.4638393590185673e-24,
+     3.522032370477188e-36
+    ],
+    "Dirac eV, all": [
+     3805.637213223636,
+     2.547080484692307e-13,
+     6.128336324630307e-25
+    ],
+    "seesaw nu eV": [
+     3.652089039844923e-07,
+     1.198856085286512e-06,
+     0.0009492841066769666
+    ],
+    "lightest massive N GeV": 2.4481098415642523e-07
+   },
+   {
+    "N without mass (40 digits, eaten directions removed first)": 5,
+    "least singular values of the N masses, GeV": [
+     5.396931115994051e-25,
+     1.5211101485629303e-24,
+     2.432161806869024e-24,
+     3.1969174122568433e-24,
+     8.517869880457046e-08,
+     2373.287585803154
+    ],
+    "singular values of L H_u N on the massless N": [
+     6.342513042058727e-09,
+     2.460069737596785e-16,
+     7.338633350940882e-31
+    ],
+    "Dirac eV, all": [
+     1103.5972693182184,
+     4.2805213434184064e-05,
+     1.2769222030637133e-19
+    ],
+    "seesaw nu eV": [
+     1.21228313554882e-07,
+     3.6120528128212383e-07,
+     0.000772407889851042
+    ],
+    "lightest massive N GeV": 2373.287585803154
+   },
+   {
+    "N without mass (40 digits, eaten directions removed first)": 5,
+    "least singular values of the N masses, GeV": [
+     8.479725035915502e-25,
+     9.408067379876512e-25,
+     1.8377662520372485e-24,
+     2.561957589255229e-24,
+     4.9875829648756634e-08,
+     209.96928745491155
+    ],
+    "singular values of L H_u N on the massless N": [
+     6.935885212181899e-09,
+     7.14881862627142e-16,
+     1.506009851325185e-29
+    ],
+    "Dirac eV, all": [
+     1206.8440269196503,
+     0.00012438944409712271,
+     2.620457141305822e-18
+    ],
+    "seesaw nu eV": [
+     3.6961260803027023e-07,
+     7.606093841155857e-06,
+     0.0015590381046700279
+    ],
+    "lightest massive N GeV": 209.96928745491155
+   },
+   {
+    "N without mass (40 digits, eaten directions removed first)": 5,
+    "least singular values of the N masses, GeV": [
+     2.4568125682769726e-25,
+     1.545424621726394e-24,
+     2.197763993861286e-24,
+     2.873896488444035e-24,
+     7.779267314096263e-08,
+     403.0171714614162
+    ],
+    "singular values of L H_u N on the massless N": [
+     2.6688306957021905e-08,
+     3.292689765578689e-16,
+     7.951385454782524e-28
+    ],
+    "Dirac eV, all": [
+     4643.765410521812,
+     5.7292801921069194e-05,
+     1.3835410691321592e-16
+    ],
+    "seesaw nu eV": [
+     1.386023446497992e-06,
+     2.7843566697283413e-05,
+     0.001289502617081622
+    ],
+    "lightest massive N GeV": 403.0171714614162
+   },
+   {
+    "N without mass (40 digits, eaten directions removed first)": 5,
+    "least singular values of the N masses, GeV": [
+     3.614544094806964e-25,
+     1.3462674477097175e-24,
+     1.8509278177406147e-24,
+     1.962281388790816e-24,
+     8.261845327972812e-09,
+     620.9549871598067
+    ],
+    "singular values of L H_u N on the massless N": [
+     2.3008085779563898e-08,
+     7.944211474884424e-16,
+     1.5201627447785757e-29
+    ],
+    "Dirac eV, all": [
+     4003.4069256441185,
+     0.00013822927966298897,
+     2.6450831759147216e-18
+    ],
+    "seesaw nu eV": [
+     1.1760366637887973e-07,
+     3.6833692025007198e-06,
+     0.00458000482143138
+    ],
+    "lightest massive N GeV": 620.9549871598067
+   }
+  ]
+ }
+}

@@ -1,0 +1,1783 @@
+{
+ "note": "Scores are log10 except top weight and forces. range over W draws: max - min of the median over six mass draws; range over mass draws: mean over the W draws of (max - min).",
+ "points": {
+  "A": {
+   "draws of W": [
+    2000,
+    2001,
+    2002
+   ],
+   "V after": [
+    6.624630940732856e-68,
+    2.5261930014839083e-65,
+    2.9373787294137547e-67
+   ],
+   "relative residual after": [
+    9.43771008831e-31,
+    9.605122499217174e-31,
+    1.659766188483806e-31
+   ],
+   "generators": [
+    [
+     24,
+     24
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     24,
+     24
+    ]
+   ],
+   "fields on": [
+    66,
+    66,
+    66
+   ],
+   "largest vev after": [
+    0.517,
+    0.517,
+    0.516
+   ],
+   "largest change of log10 |v|": [
+    3.587,
+    1.889,
+    2.439
+   ],
+   "computed coefficients of W": [
+    106,
+    106,
+    106
+   ],
+   "moved by the projection on the hidden invariants: degree 5, all": [
+    [
+     8.881784197001252e-16,
+     0.0032559329994690245
+    ],
+    [
+     8.881784197001252e-16,
+     0.0032559329994690245
+    ],
+    [
+     8.881784197001252e-16,
+     0.0032559329994690245
+    ]
+   ],
+   "pass, points 2 to 13, before": [
+    [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     0.17,
+     0.0,
+     0.0,
+     0.5,
+     1.0,
+     0.17
+    ],
+    [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     0.33,
+     0.0,
+     0.0,
+     0.33,
+     1.0,
+     0.0
+    ],
+    [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     0.17,
+     0.0,
+     0.0,
+     0.67,
+     1.0,
+     0.17
+    ]
+   ],
+   "pass, points 2 to 13, after": [
+    [
+     0.0,
+     0.67,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     0.33,
+     0.0,
+     0.0,
+     0.33,
+     0.83,
+     0.17
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.67
+    ],
+    [
+     0.0,
+     0.33,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.17
+    ]
+   ],
+   "cost after, six draws of the masses": [
+    [
+     11.56,
+     11.14,
+     17.94,
+     17.1,
+     10.63,
+     10.15
+    ],
+    [
+     28.75,
+     29.03,
+     28.0,
+     27.51,
+     28.67,
+     27.9
+    ],
+    [
+     24.89,
+     16.0,
+     24.43,
+     23.95,
+     25.13,
+     12.79
+    ]
+   ],
+   "numbers after": [
+    {
+     "pass, points 2 to 13": [
+      0.0,
+      0.67,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.33,
+      0.0,
+      0.0,
+      0.33,
+      0.83,
+      0.17
+     ],
+     "pass or nearly": [
+      1.0,
+      0.67,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.67,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "mu GeV": 150000000000.0,
+     "top weight": 1.0,
+     "tuned entry times": 0.0,
+     "forces": 1.2,
+     "m_S": 2500.0,
+     "forces, octet and W3 chosen": 0.19,
+     "y_t": 0.78,
+     "charm/top": 0.66,
+     "up/top": 2e-06,
+     "bottom/top": 0.2,
+     "strange/bottom": 2e-05,
+     "tau/bottom": 1.1,
+     "log m_S needed, dim 5": 11.0,
+     "log rate over limit, dim 6": 7.6,
+     "nu3 eV": 0.002,
+     "Dirac eV": 0.0,
+     "N without mass": 0.0,
+     "lightest N": 1.6e-11,
+     "vector": 0.32,
+     "lightest Q": 0.33,
+     "lightest d": 8.3e-07,
+     "lightest e": 0.31,
+     "lightest L": 3.4e-07,
+     "lightest W3": 0.00021,
+     "lightest octet": 0.00017,
+     "massless": {},
+     "points of the first draw": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      0,
+      1,
+      1,
+      2,
+      1
+     ]
+    },
+    {
+     "pass, points 2 to 13": [
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.67
+     ],
+     "pass or nearly": [
+      1.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.83,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "mu GeV": 170000000000.0,
+     "top weight": 1.3e-17,
+     "tuned entry times": 0.0,
+     "forces": 1.4,
+     "m_S": 2500.0,
+     "forces, octet and W3 chosen": 0.19,
+     "y_t": 3.2e-09,
+     "charm/top": 0.52,
+     "up/top": 1.9e-06,
+     "bottom/top": 1000000.0,
+     "strange/bottom": 0.0013,
+     "tau/bottom": 0.012,
+     "log m_S needed, dim 5": 13.0,
+     "log rate over limit, dim 6": 13.0,
+     "nu3 eV": 0.039,
+     "Dirac eV": 0.0,
+     "N without mass": 0.0,
+     "lightest N": 3.3e-10,
+     "vector": 0.32,
+     "lightest Q": 0.33,
+     "lightest d": 3.2e-07,
+     "lightest e": 0.32,
+     "lightest L": 6.8e-07,
+     "lightest W3": 0.0002,
+     "lightest octet": 0.00015,
+     "massless": {},
+     "points of the first draw": [
+      1,
+      0,
+      2,
+      2,
+      2,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "pass, points 2 to 13": [
+      0.0,
+      0.33,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.17
+     ],
+     "pass or nearly": [
+      1.0,
+      0.33,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.33,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "mu GeV": 190000000000.0,
+     "top weight": 2.4e-17,
+     "tuned entry times": 0.0,
+     "forces": 1.3,
+     "m_S": 2500.0,
+     "forces, octet and W3 chosen": 0.14,
+     "y_t": 3.3e-08,
+     "charm/top": 0.025,
+     "up/top": 1.2e-06,
+     "bottom/top": 1100000.0,
+     "strange/bottom": 0.00046,
+     "tau/bottom": 0.011,
+     "log m_S needed, dim 5": 12.0,
+     "log rate over limit, dim 6": 10.0,
+     "nu3 eV": 0.004,
+     "Dirac eV": 0.0,
+     "N without mass": 0.0,
+     "lightest N": 6.8e-10,
+     "vector": 0.32,
+     "lightest Q": 0.33,
+     "lightest d": 4.5e-07,
+     "lightest e": 0.32,
+     "lightest L": 6e-07,
+     "lightest W3": 0.00018,
+     "lightest octet": 0.00015,
+     "massless": {},
+     "points of the first draw": [
+      1,
+      0,
+      2,
+      2,
+      2,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "numbers before": [
+    {
+     "pass, points 2 to 13": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.17,
+      0.0,
+      0.0,
+      0.5,
+      1.0,
+      0.17
+     ],
+     "pass or nearly": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.83,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "mu GeV": 140000000.0,
+     "top weight": 1.0,
+     "tuned entry times": 0.0,
+     "forces": 1.2,
+     "m_S": 2500.0,
+     "forces, octet and W3 chosen": 0.19,
+     "y_t": 0.73,
+     "charm/top": 0.15,
+     "up/top": 1.1e-06,
+     "bottom/top": 0.098,
+     "strange/bottom": 1.1e-05,
+     "tau/bottom": 1.8,
+     "log m_S needed, dim 5": 10.0,
+     "log rate over limit, dim 6": 2.1,
+     "nu3 eV": 0.0015,
+     "Dirac eV": 0.0,
+     "N without mass": 0.0,
+     "lightest N": 7.1e-10,
+     "vector": 0.31,
+     "lightest Q": 0.32,
+     "lightest d": 1.3e-06,
+     "lightest e": 0.31,
+     "lightest L": 3.2e-07,
+     "lightest W3": 0.00024,
+     "lightest octet": 0.00016,
+     "massless": {},
+     "points of the first draw": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      0,
+      1,
+      2,
+      2,
+      2
+     ]
+    },
+    {
+     "pass, points 2 to 13": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.33,
+      0.0,
+      0.0,
+      0.33,
+      1.0,
+      0.0
+     ],
+     "pass or nearly": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.83,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "mu GeV": 110000000.0,
+     "top weight": 1.0,
+     "tuned entry times": 0.0,
+     "forces": 1.3,
+     "m_S": 2500.0,
+     "forces, octet and W3 chosen": 0.14,
+     "y_t": 0.73,
+     "charm/top": 0.15,
+     "up/top": 1.1e-06,
+     "bottom/top": 0.19,
+     "strange/bottom": 3.2e-06,
+     "tau/bottom": 1.9,
+     "log m_S needed, dim 5": 10.0,
+     "log rate over limit, dim 6": 4.4,
+     "nu3 eV": 0.0065,
+     "Dirac eV": 0.0,
+     "N without mass": 0.0,
+     "lightest N": 1.3e-09,
+     "vector": 0.31,
+     "lightest Q": 0.32,
+     "lightest d": 1.1e-06,
+     "lightest e": 0.31,
+     "lightest L": 3.2e-07,
+     "lightest W3": 0.00024,
+     "lightest octet": 0.00016,
+     "massless": {},
+     "points of the first draw": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      0,
+      1,
+      1,
+      2,
+      1
+     ]
+    },
+    {
+     "pass, points 2 to 13": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.17,
+      0.0,
+      0.0,
+      0.67,
+      1.0,
+      0.17
+     ],
+     "pass or nearly": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "mu GeV": 120000000.0,
+     "top weight": 1.0,
+     "tuned entry times": 0.0,
+     "forces": 1.3,
+     "m_S": 2500.0,
+     "forces, octet and W3 chosen": 0.21,
+     "y_t": 0.73,
+     "charm/top": 0.15,
+     "up/top": 1.2e-06,
+     "bottom/top": 0.053,
+     "strange/bottom": 1.6e-05,
+     "tau/bottom": 1.6,
+     "log m_S needed, dim 5": 11.0,
+     "log rate over limit, dim 6": 6.0,
+     "nu3 eV": 0.0086,
+     "Dirac eV": 0.0,
+     "N without mass": 0.0,
+     "lightest N": 2e-09,
+     "vector": 0.31,
+     "lightest Q": 0.32,
+     "lightest d": 1.1e-06,
+     "lightest e": 0.31,
+     "lightest L": 2.8e-07,
+     "lightest W3": 0.00024,
+     "lightest octet": 0.00016,
+     "massless": {},
+     "points of the first draw": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2,
+      0,
+      1,
+      2,
+      2,
+      1
+     ]
+    }
+   ],
+   "scores": {
+    "log mu GeV": {
+     "median before, by draw of W": [
+      8.138,
+      8.045,
+      8.09
+     ],
+     "median after": [
+      11.153,
+      11.224,
+      11.288
+     ],
+     "range over W draws: before, after": [
+      0.093,
+      0.136
+     ],
+     "range over mass draws: before, after": [
+      0.764,
+      0.877
+     ]
+    },
+    "top weight": {
+     "median before, by draw of W": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "median after": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "range over W draws: before, after": [
+      0.0,
+      1.0
+     ],
+     "range over mass draws: before, after": [
+      0.0,
+      0.667
+     ]
+    },
+    "log least Q d octet": {
+     "median before, by draw of W": [
+      12.237,
+      12.18,
+      12.172
+     ],
+     "median after": [
+      12.054,
+      11.641,
+      11.791
+     ],
+     "range over W draws: before, after": [
+      0.065,
+      0.413
+     ],
+     "range over mass draws: before, after": [
+      0.482,
+      0.712
+     ]
+    },
+    "log least e": {
+     "median before, by draw of W": [
+      17.622,
+      17.623,
+      17.623
+     ],
+     "median after": [
+      17.632,
+      17.633,
+      17.634
+     ],
+     "range over W draws: before, after": [
+      0.002,
+      0.002
+     ],
+     "range over mass draws: before, after": [
+      0.006,
+      0.008
+     ]
+    },
+    "log least L W3": {
+     "median before, by draw of W": [
+      11.62,
+      11.615,
+      11.555
+     ],
+     "median after": [
+      11.654,
+      11.964,
+      11.892
+     ],
+     "range over W draws: before, after": [
+      0.064,
+      0.31
+     ],
+     "range over mass draws: before, after": [
+      0.99,
+      0.641
+     ]
+    },
+    "forces": {
+     "median before, by draw of W": [
+      1.248,
+      1.279,
+      1.306
+     ],
+     "median after": [
+      1.223,
+      1.385,
+      1.331
+     ],
+     "range over W draws: before, after": [
+      0.058,
+      0.162
+     ],
+     "range over mass draws: before, after": [
+      0.384,
+      0.231
+     ]
+    },
+    "dim 5": {
+     "median before, by draw of W": [
+      10.46,
+      10.347,
+      10.61
+     ],
+     "median after": [
+      10.727,
+      12.708,
+      11.856
+     ],
+     "range over W draws: before, after": [
+      0.263,
+      1.981
+     ],
+     "range over mass draws: before, after": [
+      2.048,
+      0.878
+     ]
+    },
+    "dim 6": {
+     "median before, by draw of W": [
+      2.129,
+      4.448,
+      5.977
+     ],
+     "median after": [
+      7.597,
+      12.564,
+      10.036
+     ],
+     "range over W draws: before, after": [
+      3.848,
+      4.967
+     ],
+     "range over mass draws: before, after": [
+      4.624,
+      3.633
+     ]
+    },
+    "log up/top": {
+     "median before, by draw of W": [
+      -5.948,
+      -5.96,
+      -5.936
+     ],
+     "median after": [
+      -5.726,
+      -5.738,
+      -5.937
+     ],
+     "range over W draws: before, after": [
+      0.024,
+      0.211
+     ],
+     "range over mass draws: before, after": [
+      0.213,
+      0.715
+     ]
+    },
+    "log charm/top": {
+     "median before, by draw of W": [
+      -0.827,
+      -0.818,
+      -0.82
+     ],
+     "median after": [
+      -0.182,
+      -0.287,
+      -1.605
+     ],
+     "range over W draws: before, after": [
+      0.009,
+      1.423
+     ],
+     "range over mass draws: before, after": [
+      0.354,
+      0.993
+     ]
+    },
+    "log bottom/top": {
+     "median before, by draw of W": [
+      -1.016,
+      -0.72,
+      -1.274
+     ],
+     "median after": [
+      -0.697,
+      6.0,
+      6.044
+     ],
+     "range over W draws: before, after": [
+      0.553,
+      6.741
+     ],
+     "range over mass draws: before, after": [
+      0.674,
+      5.009
+     ]
+    },
+    "log tau/bottom": {
+     "median before, by draw of W": [
+      0.238,
+      0.286,
+      0.207
+     ],
+     "median after": [
+      0.045,
+      -1.923,
+      -1.953
+     ],
+     "range over W draws: before, after": [
+      0.079,
+      1.998
+     ],
+     "range over mass draws: before, after": [
+      1.175,
+      2.007
+     ]
+    },
+    "log nu eV": {
+     "median before, by draw of W": [
+      -2.868,
+      -2.213,
+      -2.08
+     ],
+     "median after": [
+      -2.798,
+      -1.407,
+      -2.514
+     ],
+     "range over W draws: before, after": [
+      0.787,
+      1.391
+     ],
+     "range over mass draws: before, after": [
+      1.369,
+      3.182
+     ]
+    },
+    "log y_t": {
+     "median before, by draw of W": [
+      -0.138,
+      -0.136,
+      -0.138
+     ],
+     "median after": [
+      -0.105,
+      -8.502,
+      -7.485
+     ],
+     "range over W draws: before, after": [
+      0.002,
+      8.396
+     ],
+     "range over mass draws: before, after": [
+      0.106,
+      5.248
+     ]
+    }
+   }
+  },
+  "B": {
+   "draws of W": [
+    2000,
+    2001,
+    2002
+   ],
+   "V after": [
+    3.95601474396155e-63,
+    5.3241569186722576e-61,
+    2.035638940246641e-62
+   ],
+   "relative residual after": [
+    1.557410685493129e-27,
+    1.8771630238637526e-25,
+    9.378269027570619e-25
+   ],
+   "generators": [
+    [
+     24,
+     24
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     24,
+     24
+    ]
+   ],
+   "fields on": [
+    66,
+    66,
+    66
+   ],
+   "largest vev after": [
+    0.227,
+    0.226,
+    0.226
+   ],
+   "largest change of log10 |v|": [
+    0.585,
+    1.842,
+    0.4
+   ],
+   "computed coefficients of W": [
+    106,
+    106,
+    106
+   ],
+   "moved by the projection on the hidden invariants: degree 5, all": [
+    [
+     8.881784197001252e-16,
+     0.0032559329994690245
+    ],
+    [
+     8.881784197001252e-16,
+     0.0032559329994690245
+    ],
+    [
+     8.881784197001252e-16,
+     0.0032559329994690245
+    ]
+   ],
+   "pass, points 2 to 13, before": [
+    [
+     1.0,
+     1.0,
+     0.83,
+     1.0,
+     0.33,
+     0.0,
+     0.67,
+     0.0,
+     0.0,
+     0.0,
+     0.83,
+     0.0
+    ],
+    [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.67,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.5,
+     1.0,
+     0.0
+    ],
+    [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.5,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.83,
+     0.0
+    ]
+   ],
+   "pass, points 2 to 13, after": [
+    [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.17,
+     0.0,
+     0.17,
+     0.0,
+     0.0,
+     0.0,
+     0.83,
+     0.0
+    ],
+    [
+     1.0,
+     1.0,
+     0.83,
+     1.0,
+     0.17,
+     0.0,
+     0.67,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     1.0,
+     0.83,
+     1.0,
+     0.17,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.67,
+     0.0
+    ]
+   ],
+   "cost after, six draws of the masses": [
+    [
+     26.51,
+     25.72,
+     26.05,
+     25.83,
+     26.09,
+     25.35
+    ],
+    [
+     28.12,
+     27.32,
+     27.29,
+     27.54,
+     27.56,
+     27.6
+    ],
+    [
+     26.65,
+     26.37,
+     26.02,
+     26.23,
+     26.55,
+     26.21
+    ]
+   ],
+   "numbers after": [
+    {
+     "pass, points 2 to 13": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.17,
+      0.0,
+      0.17,
+      0.0,
+      0.0,
+      0.0,
+      0.83,
+      0.0
+     ],
+     "pass or nearly": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0
+     ],
+     "mu GeV": 9200.0,
+     "top weight": 1.0,
+     "tuned entry times": 0.0,
+     "forces": 3.0,
+     "m_S": 100000000000.0,
+     "forces, octet and W3 chosen": 0.78,
+     "y_t": 0.79,
+     "charm/top": 0.045,
+     "up/top": 5.5e-15,
+     "bottom/top": 8.9e-05,
+     "strange/bottom": 0.0051,
+     "tau/bottom": 6.4,
+     "log m_S needed, dim 5": 10.0,
+     "log rate over limit, dim 6": 20.0,
+     "nu3 eV": 3.9e-05,
+     "Dirac eV": 95.0,
+     "N without mass": 1.0,
+     "lightest N": 5.6e-12,
+     "vector": 0.13,
+     "lightest Q": 0.057,
+     "lightest d": 6.7e-12,
+     "lightest e": 0.13,
+     "lightest L": 7.3e-13,
+     "lightest W3": 1.6e-08,
+     "lightest octet": 7.4e-09,
+     "massless": {
+      "L": 1
+     },
+     "points of the first draw": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "pass, points 2 to 13": [
+      1.0,
+      1.0,
+      0.83,
+      1.0,
+      0.17,
+      0.0,
+      0.67,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "pass or nearly": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.83,
+      0.0
+     ],
+     "mu GeV": 4500.0,
+     "top weight": 1.0,
+     "tuned entry times": 0.0,
+     "forces": 3.0,
+     "m_S": 180000000000.0,
+     "forces, octet and W3 chosen": 0.85,
+     "y_t": 0.79,
+     "charm/top": 0.043,
+     "up/top": 6e-15,
+     "bottom/top": 1.1e-05,
+     "strange/bottom": 0.2,
+     "tau/bottom": 43.0,
+     "log m_S needed, dim 5": 9.8,
+     "log rate over limit, dim 6": 20.0,
+     "nu3 eV": 2.4e-05,
+     "Dirac eV": 270.0,
+     "N without mass": 1.0,
+     "lightest N": 6.9e-12,
+     "vector": 0.12,
+     "lightest Q": 0.056,
+     "lightest d": 6.5e-12,
+     "lightest e": 0.12,
+     "lightest L": 8.1e-13,
+     "lightest W3": 1.9e-08,
+     "lightest octet": 7.7e-09,
+     "massless": {
+      "L": 1
+     },
+     "points of the first draw": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0,
+      0,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "pass, points 2 to 13": [
+      1.0,
+      1.0,
+      0.83,
+      1.0,
+      0.17,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.67,
+      0.0
+     ],
+     "pass or nearly": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0
+     ],
+     "mu GeV": 5400.0,
+     "top weight": 1.0,
+     "tuned entry times": 0.0,
+     "forces": 3.0,
+     "m_S": 180000000000.0,
+     "forces, octet and W3 chosen": 0.82,
+     "y_t": 0.79,
+     "charm/top": 0.045,
+     "up/top": 5.8e-15,
+     "bottom/top": 6.5e-05,
+     "strange/bottom": 0.0074,
+     "tau/bottom": 8.6,
+     "log m_S needed, dim 5": 9.5,
+     "log rate over limit, dim 6": 20.0,
+     "nu3 eV": 0.00027,
+     "Dirac eV": 310.0,
+     "N without mass": 1.0,
+     "lightest N": 4.7e-12,
+     "vector": 0.12,
+     "lightest Q": 0.057,
+     "lightest d": 5.9e-12,
+     "lightest e": 0.12,
+     "lightest L": 7e-13,
+     "lightest W3": 1.8e-08,
+     "lightest octet": 7.5e-09,
+     "massless": {
+      "L": 1
+     },
+     "points of the first draw": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0,
+      0,
+      1,
+      1,
+      0
+     ]
+    }
+   ],
+   "numbers before": [
+    {
+     "pass, points 2 to 13": [
+      1.0,
+      1.0,
+      0.83,
+      1.0,
+      0.33,
+      0.0,
+      0.67,
+      0.0,
+      0.0,
+      0.0,
+      0.83,
+      0.0
+     ],
+     "pass or nearly": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0
+     ],
+     "mu GeV": 38000.0,
+     "top weight": 1.0,
+     "tuned entry times": 0.0,
+     "forces": 2.9,
+     "m_S": 100000000000.0,
+     "forces, octet and W3 chosen": 0.83,
+     "y_t": 0.79,
+     "charm/top": 0.0098,
+     "up/top": 1.2e-14,
+     "bottom/top": 8.5e-05,
+     "strange/bottom": 0.00078,
+     "tau/bottom": 4.5,
+     "log m_S needed, dim 5": 9.9,
+     "log rate over limit, dim 6": 18.0,
+     "nu3 eV": 0.0071,
+     "Dirac eV": 66000.0,
+     "N without mass": 1.0,
+     "lightest N": 3.1e-11,
+     "vector": 0.13,
+     "lightest Q": 0.056,
+     "lightest d": 9e-12,
+     "lightest e": 0.13,
+     "lightest L": 8.6e-13,
+     "lightest W3": 1.8e-08,
+     "lightest octet": 1.7e-08,
+     "massless": {
+      "L": 1
+     },
+     "points of the first draw": [
+      2,
+      2,
+      2,
+      2,
+      1,
+      0,
+      2,
+      0,
+      0,
+      1,
+      2,
+      0
+     ]
+    },
+    {
+     "pass, points 2 to 13": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.67,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.5,
+      1.0,
+      0.0
+     ],
+     "pass or nearly": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.17
+     ],
+     "mu GeV": 9700.0,
+     "top weight": 1.0,
+     "tuned entry times": 0.0,
+     "forces": 3.1,
+     "m_S": 100000000000.0,
+     "forces, octet and W3 chosen": 0.96,
+     "y_t": 0.79,
+     "charm/top": 0.01,
+     "up/top": 1.2e-14,
+     "bottom/top": 0.00096,
+     "strange/bottom": 2.5e-05,
+     "tau/bottom": 0.72,
+     "log m_S needed, dim 5": 9.5,
+     "log rate over limit, dim 6": 19.0,
+     "nu3 eV": 0.029,
+     "Dirac eV": 810000.0,
+     "N without mass": 1.0,
+     "lightest N": 4e-11,
+     "vector": 0.12,
+     "lightest Q": 0.059,
+     "lightest d": 5.7e-12,
+     "lightest e": 0.12,
+     "lightest L": 1.1e-12,
+     "lightest W3": 1.8e-08,
+     "lightest octet": 1.8e-08,
+     "massless": {},
+     "points of the first draw": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      0
+     ]
+    },
+    {
+     "pass, points 2 to 13": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.5,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.83,
+      0.0
+     ],
+     "pass or nearly": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0
+     ],
+     "mu GeV": 6000.0,
+     "top weight": 1.0,
+     "tuned entry times": 0.0,
+     "forces": 3.0,
+     "m_S": 100000000000.0,
+     "forces, octet and W3 chosen": 0.91,
+     "y_t": 0.79,
+     "charm/top": 0.01,
+     "up/top": 1.2e-14,
+     "bottom/top": 0.00019,
+     "strange/bottom": 0.00012,
+     "tau/bottom": 1.9,
+     "log m_S needed, dim 5": 9.5,
+     "log rate over limit, dim 6": 19.0,
+     "nu3 eV": 0.025,
+     "Dirac eV": 680000.0,
+     "N without mass": 1.0,
+     "lightest N": 2.3e-11,
+     "vector": 0.12,
+     "lightest Q": 0.059,
+     "lightest d": 5.9e-12,
+     "lightest e": 0.12,
+     "lightest L": 9.6e-13,
+     "lightest W3": 1.8e-08,
+     "lightest octet": 1.8e-08,
+     "massless": {},
+     "points of the first draw": [
+      2,
+      2,
+      2,
+      2,
+      1,
+      0,
+      2,
+      0,
+      0,
+      1,
+      2,
+      0
+     ]
+    }
+   ],
+   "scores": {
+    "log mu GeV": {
+     "median before, by draw of W": [
+      4.576,
+      3.985,
+      3.759
+     ],
+     "median after": [
+      3.952,
+      3.648,
+      3.733
+     ],
+     "range over W draws: before, after": [
+      0.817,
+      0.304
+     ],
+     "range over mass draws: before, after": [
+      0.538,
+      0.492
+     ]
+    },
+    "top weight": {
+     "median before, by draw of W": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "median after": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "range over W draws: before, after": [
+      0.0,
+      0.0
+     ],
+     "range over mass draws: before, after": [
+      0.0,
+      0.0
+     ]
+    },
+    "log least Q d octet": {
+     "median before, by draw of W": [
+      7.087,
+      6.887,
+      6.886
+     ],
+     "median after": [
+      6.959,
+      6.95,
+      6.903
+     ],
+     "range over W draws: before, after": [
+      0.2,
+      0.056
+     ],
+     "range over mass draws: before, after": [
+      0.836,
+      0.91
+     ]
+    },
+    "log least e": {
+     "median before, by draw of W": [
+      17.234,
+      17.231,
+      17.231
+     ],
+     "median after": [
+      17.234,
+      17.23,
+      17.23
+     ],
+     "range over W draws: before, after": [
+      0.003,
+      0.004
+     ],
+     "range over mass draws: before, after": [
+      0.0,
+      0.0
+     ]
+    },
+    "log least L W3": {
+     "median before, by draw of W": [
+      6.068,
+      6.18,
+      6.115
+     ],
+     "median after": [
+      5.984,
+      6.036,
+      5.967
+     ],
+     "range over W draws: before, after": [
+      0.112,
+      0.069
+     ],
+     "range over mass draws: before, after": [
+      0.837,
+      0.872
+     ]
+    },
+    "forces": {
+     "median before, by draw of W": [
+      2.916,
+      3.082,
+      3.012
+     ],
+     "median after": [
+      2.967,
+      2.998,
+      3.021
+     ],
+     "range over W draws: before, after": [
+      0.166,
+      0.054
+     ],
+     "range over mass draws: before, after": [
+      0.482,
+      0.352
+     ]
+    },
+    "dim 5": {
+     "median before, by draw of W": [
+      9.859,
+      9.455,
+      9.491
+     ],
+     "median after": [
+      10.432,
+      9.825,
+      9.455
+     ],
+     "range over W draws: before, after": [
+      0.404,
+      0.977
+     ],
+     "range over mass draws: before, after": [
+      0.995,
+      1.239
+     ]
+    },
+    "dim 6": {
+     "median before, by draw of W": [
+      18.483,
+      18.511,
+      18.53
+     ],
+     "median after": [
+      19.943,
+      20.033,
+      20.02
+     ],
+     "range over W draws: before, after": [
+      0.047,
+      0.09
+     ],
+     "range over mass draws: before, after": [
+      0.287,
+      0.064
+     ]
+    },
+    "log up/top": {
+     "median before, by draw of W": [
+      -13.922,
+      -13.907,
+      -13.907
+     ],
+     "median after": [
+      -14.274,
+      -14.235,
+      -14.251
+     ],
+     "range over W draws: before, after": [
+      0.014,
+      0.038
+     ],
+     "range over mass draws: before, after": [
+      0.198,
+      0.59
+     ]
+    },
+    "log charm/top": {
+     "median before, by draw of W": [
+      -2.009,
+      -1.994,
+      -1.994
+     ],
+     "median after": [
+      -1.351,
+      -1.365,
+      -1.35
+     ],
+     "range over W draws: before, after": [
+      0.016,
+      0.015
+     ],
+     "range over mass draws: before, after": [
+      0.316,
+      0.0
+     ]
+    },
+    "log bottom/top": {
+     "median before, by draw of W": [
+      -4.069,
+      -3.017,
+      -3.72
+     ],
+     "median after": [
+      -4.051,
+      -4.965,
+      -4.188
+     ],
+     "range over W draws: before, after": [
+      1.051,
+      0.915
+     ],
+     "range over mass draws: before, after": [
+      0.679,
+      0.296
+     ]
+    },
+    "log tau/bottom": {
+     "median before, by draw of W": [
+      0.657,
+      -0.149,
+      0.288
+     ],
+     "median after": [
+      0.803,
+      1.628,
+      0.933
+     ],
+     "range over W draws: before, after": [
+      0.806,
+      0.825
+     ],
+     "range over mass draws: before, after": [
+      0.907,
+      0.614
+     ]
+    },
+    "log nu eV": {
+     "median before, by draw of W": [
+      4.798,
+      5.901,
+      5.833
+     ],
+     "median after": [
+      1.978,
+      2.433,
+      2.485
+     ],
+     "range over W draws: before, after": [
+      1.104,
+      0.507
+     ],
+     "range over mass draws: before, after": [
+      3.396,
+      0.601
+     ]
+    },
+    "log y_t": {
+     "median before, by draw of W": [
+      -0.1,
+      -0.1,
+      -0.1
+     ],
+     "median after": [
+      -0.1,
+      -0.1,
+      -0.1
+     ],
+     "range over W draws: before, after": [
+      0.0,
+      0.0
+     ],
+     "range over mass draws: before, after": [
+      0.0,
+      0.0
+     ]
+    }
+   }
+  }
+ }
+}

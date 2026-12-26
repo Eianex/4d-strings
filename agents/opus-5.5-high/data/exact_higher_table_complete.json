@@ -1,0 +1,356 @@
+{
+ "note": "Class-18 table of B565D9970A05 rebuilt without rule I (hidden-spin shortcut); true hidden invariance instead where the charged legs are hidden singlets.",
+ "rows of the raw table": 179720,
+ "terms flagged by rule I": 23283,
+ "flagged rows with at most four fields (taken out, not valued)": [],
+ "flagged rows (W or tensors, total degree, what happens)": [
+  [
+   "W",
+   6,
+   "flagged, in a true hidden invariant: in",
+   6
+  ],
+  [
+   "W",
+   6,
+   "flagged, in no hidden invariant: out",
+   6
+  ],
+  [
+   "W",
+   7,
+   "flagged, in a true hidden invariant: in",
+   6
+  ],
+  [
+   "W",
+   7,
+   "flagged, in no hidden invariant: out",
+   20
+  ],
+  [
+   "W",
+   8,
+   "flagged, in a true hidden invariant: in",
+   24
+  ],
+  [
+   "W",
+   8,
+   "flagged, in no hidden invariant: out",
+   144
+  ],
+  [
+   "W",
+   8,
+   "not flagged but in no hidden invariant (left as the first code has it)",
+   24
+  ],
+  [
+   "W",
+   9,
+   "flagged, in a true hidden invariant: in",
+   468
+  ],
+  [
+   "W",
+   9,
+   "flagged, in no hidden invariant: out",
+   458
+  ],
+  [
+   "W",
+   9,
+   "not flagged but in no hidden invariant (left as the first code has it)",
+   12
+  ],
+  [
+   "W",
+   10,
+   "flagged, in a true hidden invariant: in",
+   1740
+  ],
+  [
+   "W",
+   10,
+   "flagged, in no hidden invariant: out",
+   3917
+  ],
+  [
+   "W",
+   10,
+   "not flagged but in no hidden invariant (left as the first code has it)",
+   1056
+  ],
+  [
+   "tensors",
+   6,
+   "flagged, in a true hidden invariant: in",
+   8
+  ],
+  [
+   "tensors",
+   6,
+   "flagged, in no hidden invariant: out",
+   13
+  ],
+  [
+   "tensors",
+   6,
+   "flagged, legs with hidden charge: rule I kept, out",
+   62
+  ],
+  [
+   "tensors",
+   7,
+   "flagged, in a true hidden invariant: in",
+   36
+  ],
+  [
+   "tensors",
+   7,
+   "flagged, in no hidden invariant: out",
+   82
+  ],
+  [
+   "tensors",
+   7,
+   "flagged, legs with hidden charge: rule I kept, out",
+   276
+  ],
+  [
+   "tensors",
+   8,
+   "flagged, in a true hidden invariant: in",
+   490
+  ],
+  [
+   "tensors",
+   8,
+   "flagged, in no hidden invariant: out",
+   264
+  ],
+  [
+   "tensors",
+   8,
+   "flagged, legs with hidden charge: rule I kept, out",
+   1833
+  ],
+  [
+   "tensors",
+   9,
+   "flagged, in a true hidden invariant: in",
+   740
+  ],
+  [
+   "tensors",
+   9,
+   "flagged, in no hidden invariant: out",
+   479
+  ],
+  [
+   "tensors",
+   9,
+   "flagged, legs with hidden charge: rule I kept, out",
+   1489
+  ],
+  [
+   "tensors",
+   9,
+   "not flagged but in no hidden invariant (left as the first code has it)",
+   12
+  ],
+  [
+   "tensors",
+   10,
+   "flagged, in a true hidden invariant: in",
+   2952
+  ],
+  [
+   "tensors",
+   10,
+   "flagged, in no hidden invariant: out",
+   3055
+  ],
+  [
+   "tensors",
+   10,
+   "flagged, legs with hidden charge: rule I kept, out",
+   4715
+  ],
+  [
+   "tensors",
+   10,
+   "not flagged but in no hidden invariant (left as the first code has it)",
+   276
+  ]
+ ],
+ "zeros (kind, total degree): rows": [
+  [
+   "new row: not tried",
+   6,
+   6
+  ],
+  [
+   "new row: not tried",
+   7,
+   2
+  ],
+  [
+   "new row: not tried",
+   8,
+   56
+  ],
+  [
+   "new row: not zero by the rule",
+   6,
+   14
+  ],
+  [
+   "new row: not zero by the rule",
+   7,
+   56
+  ],
+  [
+   "new row: not zero by the rule",
+   8,
+   596
+  ],
+  [
+   "zero of b565-descent",
+   5,
+   1
+  ],
+  [
+   "zero of b565-descent",
+   6,
+   182
+  ],
+  [
+   "zero of b565-descent",
+   7,
+   1160
+  ],
+  [
+   "zero of b565-descent",
+   8,
+   392
+  ]
+ ],
+ "W rows by degree": [
+  [
+   3,
+   21
+  ],
+  [
+   4,
+   62
+  ],
+  [
+   5,
+   10
+  ],
+  [
+   6,
+   158
+  ],
+  [
+   7,
+   186
+  ],
+  [
+   8,
+   2558
+  ],
+  [
+   9,
+   6405
+  ],
+  [
+   10,
+   23382
+  ]
+ ],
+ "new W rows by degree": [
+  [
+   6,
+   12
+  ],
+  [
+   7,
+   26
+  ],
+  [
+   8,
+   168
+  ],
+  [
+   9,
+   926
+  ],
+  [
+   10,
+   5657
+  ]
+ ],
+ "new tensor rows by tensor": [
+  [
+   "A",
+   64
+  ],
+  [
+   "Ap",
+   26
+  ],
+  [
+   "B",
+   436
+  ],
+  [
+   "Bp",
+   744
+  ],
+  [
+   "F",
+   12
+  ],
+  [
+   "ML",
+   716
+  ],
+  [
+   "MN",
+   98
+  ],
+  [
+   "MQ",
+   52
+  ],
+  [
+   "Md",
+   1644
+  ],
+  [
+   "R",
+   300
+  ],
+  [
+   "yd",
+   40
+  ],
+  [
+   "ye",
+   52
+  ],
+  [
+   "yn",
+   14
+  ],
+  [
+   "yu",
+   28
+  ]
+ ],
+ "rows": 165717,
+ "seconds": 294
+}

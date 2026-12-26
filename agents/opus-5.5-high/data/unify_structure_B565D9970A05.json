@@ -1,0 +1,400 @@
+{
+ "MQ": {
+  "type": "Q",
+  "multiplets (conjugate, type)": [
+   1,
+   4
+  ],
+  "pairs": 1,
+  "structural rank by cumulative total degree": {
+   "3": 1,
+   "4": 1,
+   "5": 1,
+   "6": 1,
+   "7": 1
+  },
+  "pairs with no mass term to the top degree": 0,
+  "entries with a term": 4,
+  "entries by the degree of their first term": {
+   "3": 2,
+   "4": 2
+  },
+  "terms": 624
+ },
+ "Md": {
+  "type": "d",
+  "multiplets (conjugate, type)": [
+   6,
+   9
+  ],
+  "pairs": 6,
+  "structural rank by cumulative total degree": {
+   "3": 4,
+   "4": 5,
+   "5": 6,
+   "6": 6,
+   "7": 6
+  },
+  "pairs with no mass term to the top degree": 0,
+  "entries with a term": 51,
+  "entries by the degree of their first term": {
+   "3": 6,
+   "4": 4,
+   "5": 11,
+   "6": 19,
+   "7": 11
+  },
+  "terms": 6047
+ },
+ "Me": {
+  "type": "e",
+  "multiplets (conjugate, type)": [
+   3,
+   6
+  ],
+  "pairs": 3,
+  "structural rank by cumulative total degree": {
+   "3": 3,
+   "4": 3,
+   "5": 3,
+   "6": 3,
+   "7": 3
+  },
+  "pairs with no mass term to the top degree": 0,
+  "entries with a term": 18,
+  "entries by the degree of their first term": {
+   "3": 5,
+   "4": 3,
+   "5": 3,
+   "6": 1,
+   "7": 6
+  },
+  "terms": 1260
+ },
+ "ML": {
+  "type": "L",
+  "multiplets (conjugate, type)": [
+   5,
+   8
+  ],
+  "pairs": 5,
+  "structural rank by cumulative total degree": {
+   "3": 2,
+   "4": 4,
+   "5": 5,
+   "6": 5,
+   "7": 5
+  },
+  "pairs with no mass term to the top degree": 0,
+  "entries with a term": 36,
+  "entries by the degree of their first term": {
+   "3": 3,
+   "4": 6,
+   "5": 7,
+   "6": 9,
+   "7": 11
+  },
+  "terms": 2983
+ },
+ "MW3": {
+  "type": "W3",
+  "multiplets (conjugate, type)": [
+   1,
+   1
+  ],
+  "pairs": 1,
+  "structural rank by cumulative total degree": {
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 1,
+   "7": 1
+  },
+  "pairs with no mass term to the top degree": 0,
+  "entries with a term": 1,
+  "entries by the degree of their first term": {
+   "6": 1
+  },
+  "terms": 189
+ },
+ "Moctet": {
+  "type": "octet",
+  "multiplets (conjugate, type)": [
+   1,
+   1
+  ],
+  "pairs": 1,
+  "structural rank by cumulative total degree": {
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 1,
+   "7": 1
+  },
+  "pairs with no mass term to the top degree": 0,
+  "entries with a term": 1,
+  "entries by the degree of their first term": {
+   "6": 1
+  },
+  "terms": 189
+ },
+ "monomial lists shared by entries of different types": [
+  {
+   "entries (tensor, row, column)": [
+    [
+     "MQ",
+     0,
+     3
+    ],
+    [
+     "Md",
+     3,
+     2
+    ],
+    [
+     "Md",
+     4,
+     0
+    ],
+    [
+     "ML",
+     4,
+     1
+    ]
+   ],
+   "monomials in the list": 495
+  },
+  {
+   "entries (tensor, row, column)": [
+    [
+     "Md",
+     0,
+     5
+    ],
+    [
+     "ML",
+     0,
+     4
+    ]
+   ],
+   "monomials in the list": 469
+  },
+  {
+   "entries (tensor, row, column)": [
+    [
+     "Md",
+     0,
+     6
+    ],
+    [
+     "ML",
+     0,
+     5
+    ]
+   ],
+   "monomials in the list": 469
+  },
+  {
+   "entries (tensor, row, column)": [
+    [
+     "Md",
+     0,
+     8
+    ],
+    [
+     "ML",
+     0,
+     7
+    ]
+   ],
+   "monomials in the list": 265
+  },
+  {
+   "entries (tensor, row, column)": [
+    [
+     "MW3",
+     0,
+     0
+    ],
+    [
+     "Moctet",
+     0,
+     0
+    ]
+   ],
+   "monomials in the list": 189
+  },
+  {
+   "entries (tensor, row, column)": [
+    [
+     "Md",
+     1,
+     4
+    ],
+    [
+     "ML",
+     2,
+     3
+    ],
+    [
+     "ML",
+     3,
+     2
+    ]
+   ],
+   "monomials in the list": 88
+  },
+  {
+   "entries (tensor, row, column)": [
+    [
+     "Md",
+     5,
+     4
+    ],
+    [
+     "ML",
+     4,
+     7
+    ]
+   ],
+   "monomials in the list": 60
+  },
+  {
+   "entries (tensor, row, column)": [
+    [
+     "Md",
+     1,
+     7
+    ],
+    [
+     "ML",
+     2,
+     6
+    ]
+   ],
+   "monomials in the list": 4
+  }
+ ],
+ "forced ratios: pairs of types with one pair each and the same monomial list": [
+  [
+   "W3",
+   "octet"
+  ]
+ ],
+ "entries whose list is shared with another entry of any type": 19,
+ "content": "B565D9970A05",
+ "total degree": 7,
+ "vevs allowed": "every component of every Standard Model singlet; rules G, S, H, P, N; hidden-group invariance on full multiplets not imposed",
+ "multiplets by type": {
+  "1": 126,
+  "e": 6,
+  "eb": 3,
+  "L": 8,
+  "octet": 1,
+  "Q": 4,
+  "W3": 1,
+  "u": 3,
+  "d": 9,
+  "Qb": 1,
+  "db": 6,
+  "H": 5
+ },
+ "multiplets of other types (Dynkin labels of colour, colour, weak; 6Y)": [],
+ "terms by tensor and total degree": {
+  "MQ": {
+   "3": 2,
+   "4": 9,
+   "5": 12,
+   "6": 25,
+   "7": 576
+  },
+  "Md": {
+   "3": 6,
+   "4": 21,
+   "5": 60,
+   "6": 873,
+   "7": 5087
+  },
+  "Me": {
+   "3": 5,
+   "4": 8,
+   "5": 20,
+   "6": 128,
+   "7": 1099
+  },
+  "ML": {
+   "3": 3,
+   "4": 11,
+   "5": 56,
+   "6": 642,
+   "7": 2271
+  },
+  "MW3": {
+   "4": 0,
+   "5": 0,
+   "6": 3,
+   "7": 186
+  },
+  "Moctet": {
+   "4": 0,
+   "5": 0,
+   "6": 3,
+   "7": 186
+  }
+ },
+ "first terms of the single entries": {
+  "MW3": [
+   [
+    51,
+    67,
+    147,
+    219
+   ],
+   [
+    51,
+    68,
+    146,
+    219
+   ],
+   [
+    51,
+    69,
+    145,
+    219
+   ]
+  ],
+  "Moctet": [
+   [
+    51,
+    67,
+    147,
+    219
+   ],
+   [
+    51,
+    68,
+    146,
+    219
+   ],
+   [
+    51,
+    69,
+    145,
+    219
+   ]
+  ]
+ },
+ "pairs by type": {
+  "Q": 1,
+  "d": 6,
+  "e": 3,
+  "L": 4,
+  "W3": 1,
+  "octet": 1
+ },
+ "b (Y, weak, colour) = MSSM (11, 1, -3) + the pairs": [
+  25.333333333333336,
+  10.0,
+  8.0
+ ]
+}

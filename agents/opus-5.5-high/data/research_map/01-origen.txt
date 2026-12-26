@@ -1,0 +1,107 @@
+@raiz||question|V|M|¿Hay una teoría de cuerdas propia de 4 dimensiones que dé nuestro mundo?|más de 2700 resultados registrados|7–26 dic|MANDATE.md; docs/origin/conversacion-original.md
+Es la pregunta del proyecto: sigue abierta. Hoy hay un modelo vivo, cuatro candidatos (M2, T1, T2 y T3) y varios abiertos; ninguno pasa todas las pruebas.
+Una cuerda bosónica pide 26 dimensiones y una supercuerda pide 10. En la conversación original apareció una regla con los primos 2 y 3 que, dada un paso más, da 4. El proyecto busca si existe una cuerda en la que esas 4 dimensiones salgan de una estructura algebraica, sin esconder otras 6 a mano, y si de ahí sale el Modelo Estándar (las partículas y fuerzas medidas). El mapa parte de aquí: cada rama es una vía que se ha mirado o que queda por mirar.
+
+@numeros|raiz|question|R|M|La regla de los números: 26 → 10 → 4||7–18 dic|docs/origin/conversacion-original.md; notes/prime-intercept-rule.md; R001
+La cuenta es exacta, pero nadie ha encontrado un principio físico que obligue a usarla.
+La regla dice D = 2 + 24 dividido por la suma de los divisores de N. Con N = 1 la suma es 1 y sale 26; con N = 2 la suma es 1 + 2 = 3 y sale 2 + 8 = 10; con N = 6 la suma es 1 + 2 + 3 + 6 = 12 y sale 2 + 2 = 4. La aritmética está demostrada en Lean, un programa que comprueba demostraciones. Lo que falta es deducirla de la física. Está en reserva porque desde el 18 de diciembre el trabajo se ha centrado en construir modelos.
+
+@reglaexacta|numeros|condition|S|L|La regla da un número entero de dimensiones solo en unos pocos casos||7 dic|notes/prime-intercept-rule.md; R001
+Demostrado: D es entero solo si la suma de divisores de N divide a 24.
+Lean confirma la fórmula y la lista de casos enteros. N = 1, 2 y 6 dan 26, 10 y 4. Es un resultado de aritmética: no dice por sí solo que exista una cuerda en 4 dimensiones.
+
+@espin|numeros|condition|X|M|Partículas de espín 1/3 o 1/6||7 dic|MANDATE.md; PROGRESS.md; notes/prime-intercept-rule.md
+No hacen falta: las fracciones son energías dentro de la cuerda, no espines de partículas.
+La primera tentación era leer 1/3 y 1/6 como espines nuevos. Basta una permutación que reparte las 24 vibraciones de la cuerda en lazos de 1, 2, 3 y 6 hebras: un lazo de d hebras vibra a pasos de 1/d. Las partículas que salen al espacio tienen espín normal, 0, 1/2 o 1. No es una prohibición de otros espines en general; es que esta vía no los necesita.
+
+@sextos|numeros|condition|S|M|1/2 + 1/3 + 1/6 = 1 como una sola estructura||7–18 dic|PROGRESS.md; R089
+Funciona como álgebra y como regla de acoplamiento, pero hay más de una forma de llegar a ella.
+Las tres fracciones son las energías de los tres sectores retorcidos (cuerdas que se cierran solo después de un giro) de un giro de orden 6. Juntas suman 1, que es lo que pide un acoplamiento entre tres partículas. En la teoría de Leech dan 48 corrientes, el máximo posible, con niveles 6, 3 y 2. La minimalidad sola daría orden 4; solo exigiendo fracciones distintas sale el 6.
+
+@ciclo6a|numeros|condition|S|L|La permutación 6A: 24 vibraciones en lazos de 1, 2, 3 y 6||7 dic|notes/mixed-prime-frames.md; notes/leech-6a-orbifold.md; PROGRESS.md
+Es la pieza común de casi todo el mapa: deja quietas dos hebras, las dos direcciones transversales de un mundo de 4 dimensiones.
+La permutación tiene dos lazos de cada tamaño 1, 2, 3 y 6: 2·(1 + 2 + 3 + 6) = 24. Es una clase clásica del grupo de Mathieu M24, llamada 6A. Lean demuestra que, con dos primos distintos, una hebra quieta y el primer modo sin masa, de las pocas formas posibles solo la de orden 6 deja dos hebras quietas. El punto de partida es una hipótesis razonable, no un teorema.
+
+@puntoexacto|raiz|question|X|M|¿Puede nuestro universo quedarse en el punto donde todo se calcula exacto?|768 contenidos de la clase de M1, 284 de determinante 192, 71 de transposiciones; 18 mirados a fondo|26 dic|agents/opus-5.5-high/reports/exact-point.md; R7980; R7984-R7988; agents/opus-5.5-high/reports/t0-top.md; R8010; R8012
+Descartado para los modelos guardados: a todos los que podrían quedarse les sobran partículas sin masa, aunque algunos sí pueden tener el top directo.
+Casi todos los modelos tienen una fuerza anómala que los empuja fuera de ese punto. No la tienen 5 de 768 en la clase de M1, 3 modelos de determinante 192 y 4 de 71 de transposiciones; M1, M2, M3 y M4 sí la tienen, y también los tres sin supersimetría. Quitarla estorba para romper las fuerzas de más: 9 de los 13 primeros no llegan al Modelo Estándar. Corregido el 26 de diciembre: la sospecha de que sin anomalía no hay top directo era falsa. De los 107 modelos rígidos sin anomalía, 43 tienen una lectura que lo permite, y 14 llegan además al Modelo Estándar encendiendo campos. Eso los saca del punto exacto, pero ya no por obligación. Una red o unos desplazamientos nuevos podrían dar otra respuesta.
+
+@semisimple|puntoexacto|condition|S|D|Cuándo desaparece la fuerza anómala|censo de 2157 casos de Z6-II|26 dic|agents/opus-5.5-high/reports/exact-point.md; R7981-R7983; R7989
+Si no queda ninguna fuerza suelta de tipo eléctrico (grupo semisimple de rango completo), la suma de cargas es cero. Demostrado a mano en unas líneas.
+La suma de las cargas de las partículas zurdas no cambia con las simetrías de la red que respetan el desplazamiento. Si esas simetrías no dejan fija ninguna flecha, la suma solo puede ser cero. El recíproco es falso: en el censo hay 396 casos sin anomalía y solo 30 se explican así. La cuenta de módulos del toro sale también exacta: el reparto 1, 2, 3, 6 deja 8 o 10 libres, así que no congela el toro. La consistencia de la cuerda no obliga a que falte la anomalía (argumento, no demostración).
+
+@padre10|numeros|question|A|M|Deducir D = 4 desde el álgebra, sin un padre de 10 dimensiones||15–16 dic|notes/core-synthesis.md; notes/core-h4.md; R120-R134; R205-R217
+La cadena de argumentos deja D = 4 o 6; para quedarse con 4 hace falta una elección añadida.
+Se intentó llegar a 4 usando solo condiciones de la superficie que barre la cuerda: ajuste de energías, supersimetría de esa superficie y el acoplamiento 1/6 + 1/3 = 1/2. Una de las condiciones usadas resultó ser una suposición, no una consecuencia. Con todo lo demás sobreviven D = 4 y D = 6. El paso que elige 4, llamado H4⁺, no tiene un significado físico conocido y hay un contraejemplo. No está demostrado que sea imposible.
+
+@d6cierre|padre10|condition|S|C|El rival es D = 6, no D = 10|586 formas de giro|16 dic|notes/intrinsic-core-d6.md; notes/intrinsic-core-d6-orbifold.md; R165; R180
+La quiralidad (que izquierda y derecha no sean iguales) no basta para cerrar D = 6.
+Hay modelos consistentes de 6 dimensiones que cumplen todas las condiciones menos la que se añade a mano. De hecho, la dimensión en la que el modelo es único es 6. Esto es lo que impide decir que la regla obliga a D = 4.
+
+@z6dos|padre10|condition|S|M|Un plano por cada fracción: el giro Z6-II||16–18 dic|notes/core-13.md; R303-R308; R340-R343
+Si cada fracción gira su propio plano sale D = 4, pero esa lectura es una elección.
+El espacio interno son tres planos. El giro Z6-II los gira 1/6, 1/3 y 1/2 de vuelta: las tres fracciones de la regla. Es el único que lo hace. Otro giro, Z6-I (1/6, 1/6, 1/3), también da mundos de 4 dimensiones consistentes, y ninguna prueba obliga a elegir uno.
+
+@puntosfijos|numeros|condition|S|D|Tres familias = los tres puntos fijos del giro||18 dic|notes/front-b-24.md; notes/front-b-28.md; PROGRESS.md; R1453
+Con 3 puntos fijos, «familias = puntos fijos» equivale al giro Z6-II; pero «tres familias» a secas no obliga a nada.
+Un giro deja quietos algunos puntos del espacio interno y en cada uno puede vivir una copia de las partículas. Está demostrado que, si las tres familias son esos tres puntos, el giro es 1/2 + 1/3 + 1/6. Un enunciado anterior más fuerte (que tres familias netas ya obligaban a ello) era falso y se corrigió el mismo día.
+
+@veinticuatro|numeros|condition|S|M|El 24, la superficie K3 y la «regla del 4»||16–17 dic|notes/core-iia.md; notes/core-66.md; R210; R211
+Reproduce la regla con geometría conocida; no la impone.
+K3 es un espacio de 4 dimensiones muy estudiado cuyo número característico es 24. Un giro de orden N que lo deja en K3 fija 24 dividido por la suma de divisores de N puntos (para N = 6, 24/12 = 2). Es la misma cuenta que la regla de partida, vista en un espacio concreto. La «regla del 4» sale así con tres caras (cuerdas, K3 y dualidad), pero ninguna obliga a elegir ese giro.
+
+@veinticinco|numeros|condition|X|E|El 25/3 y el 72 como pistas||17 dic|PROGRESS.md; notes/front-a-sixth.md
+Son coincidencias de números, sin mecanismo detrás.
+Se miró si 25/3 = 5 × 5/3 y 72 = 24 × 3 escondían una regla. El argumento físico no encontró ninguna relación y el 25/3 resultó no ser obligatorio: otra lectura de la hipercarga (la carga de la que sale la electricidad) da 3.
+
+@rango10|numeros|condition|X|L|Un número 10 de acoplamientos independientes||7 dic|PROGRESS.md
+En esa familia el número siempre es múltiplo de 3, así que 10 no sale. Demostrado en Lean.
+La propuesta original esperaba un rango 10. En las supercuerdas de tipo II con el canal de órdenes 6, 3 y 2, una simetría reparte los acoplamientos en tres bloques iguales y salen 12, 15 o 6. Solo vale para esa familia de toros.
+
+@twist|raiz|family|A|M|Conexiones con otras matemáticas||15–18 dic|notes/twistor-link.md; notes/twistor-k3.md; notes/twistor-cp3.md
+Dan pistas y traducciones, no un modelo ni una razón para D = 4.
+Aquí están los intentos de apoyar la regla en teorías vecinas: los twistores de Penrose, el espacio K3, las dualidades entre cuerdas y las simetrías excepcionales de la matemática (Mathieu, Conway, Monstruo). Han servido para entender piezas y descartar atajos.
+
+@twistores|twist|construction|A|M|Twistores de Penrose||15 dic|notes/twistor-link.md
+Solo existen bien en D = 2 o 4, pero la cuerda de twistores supone el 4, no lo deduce.
+Un twistor describe un rayo de luz en vez de un punto del espacio. Los que no necesitan condiciones extra existen solo en 2 o 4 dimensiones. Es un argumento sobre el espacio, no sobre la cuerda. En la cuerda de twistores de Witten la parte del espacio no aporta nada a la cuenta de dimensiones, así que no puede contarlas.
+
+@cp3|twist|class|X|C|El espacio CP³ como espacio interno||16 dic|notes/twistor-cp3.md; R450-R452
+No es nuestro espacio interno: su geometría es distinta.
+CP³ es el espacio de los twistores. Tiene curvatura positiva y número característico 4, mientras que los espacios que usamos tienen 48. El vínculo real es otro: CP³ enumera todas las maneras de partir el espacio interno en tres planos. Coinciden algunos números, y el control muestra que es casualidad.
+
+@k3toro|twist|class|X|C|K3 por un toro en su forma directa||16 dic|notes/k3-narain.md; notes/core-15.md; R170-R171; R335-R339
+Lo que se construyó es un modelo ya conocido con otro disfraz, y la versión girada no existe tal cual.
+Se buscó el mundo de 4 dimensiones como un modelo único de 6 dimensiones sobre un toro que gira. La red existe, pero equivale a la cuerda E8×E8 en un espacio de libro. Con el giro añadido, de 4608 simetrías candidatas ninguna cumple el ajuste de energías. Parte de la búsqueda fue parcial.
+
+@iia|twist|construction|A|M|El lado dual (cuerda IIA)||16 dic|notes/core-iia.md; R210-R212
+Vuelve a dar la cuenta 24/12 = 2, sin un mecanismo que la fuerce.
+La cuerda heterótica en un toro equivale a la IIA en K3. En ese lado la regla cuenta puntos fijos de K3. No apareció un principio que obligue a usar el giro de orden 6.
+
+@monstruo|twist|class|A|M|El Monstruo y la serie 6A||17 dic|PROGRESS.md; notes/front-b-13.md
+Explica de dónde salen las piezas de la red, no da partículas.
+La red fija de 6A se descompone como A₂ ⊗ D₄ y la misma serie aparece en la simetría más grande de la matemática finita, el Monstruo. La regla del 4 se puede leer con unas simetrías de las funciones modulares. Es estructura bonita, sin consecuencia física por ahora.
+
+@fermionicos|raiz|family|X|M|Fermiones libres||17 dic|PROGRESS.md; notes/front-a-2.md
+No construyen el giro Z6-II (1/6, 1/3, 1/2) que se buscaba.
+Es otra forma de hacer cuerdas de 4 dimensiones: todo se describe con fermiones y signos. Se miró si podía dar la quiralidad con sextos y tercios, y esa construcción no la alcanza. Esto cierra esa vía para nuestro giro; no descarta los fermiones libres como método general, que dan muchos modelos con giros de orden 2.
+
+@regla25|raiz|condition|S|M|Qué puede apartar un modelo: la regla del 25 de diciembre|41 filtros: 12 experimentales, 10 matemáticos, 19 supuestos o mixtos|25 dic|agents/opus-5.5-high/reports/chosen-review.md; R7600; R7601; R7605-R7608
+Solo un hecho experimental o una inconsistencia matemática apartan un modelo; cuántos números se eligen a mano y lo natural que parezca solo ordenan.
+Es una orden del dueño del proyecto. Revisados los 41 filtros usados desde el 21 de diciembre, 19 eran suposiciones nuestras o tenían una parte supuesta, y esa parte había apartado modelos en 11 nodos de este mapa. El que más apartó fue el límite de masas elegidas a mano. Vuelven a «abierto» unos 18 contenidos y otra veintena pasa a «en reserva». Siguen apartados los que tienen un fallo medido o matemático calculado: una partícula sin masa en un equilibrio verdadero, un top demasiado ligero, fuerzas que no se unen con ninguna masa. Reabrir no es aprobar: ninguno ha pasado nada nuevo. La revisión cubre los nodos fechados desde el 21 de diciembre; los anteriores conservan su estado. También se anotó que todas las búsquedas de vacíos exigían supersimetría exacta como método y tiraban los demás finales sin mirarlos.
+
+@elegidos|regla25|condition|S|C|Elegidos contra reproducidos: la cuenta de cada punto|13 cosas medidas|25 dic|agents/opus-5.5-high/reports/chosen-review.md; R7602-R7604; R7609; agents/opus-5.5-high/reports/551d-chosen.md; R7615; agents/opus-5.5-high/reports/local-551d-second.md; R7745; agents/opus-5.5-high/reports/exact-higher.md; R7628; agents/opus-5.5-high/reports/551d-real.md; R7683; agents/opus-5.5-high/reports/551d-rsym.md; R7905; R7836; agents/opus-5.5-high/reports/551d-joint.md; R7933; agents/opus-5.5-high/reports/coefficient-rule.md; R7973; agents/opus-5.5-high/reports/su3-7-nine.md; R8021; agents/opus-5.5-high/reports/m2-redo.md; R8043
+Ningún modelo reproduce las 13 cosas medidas. Un punto de M1 pasa 12 en un sorteo de cada 80, el que se usó para buscarlo; lo repetible son 9 o 10 con 3 números elegidos.
+Para cada equilibrio comprobado se cuenta cuántos números se ponen a mano y cuántas de 13 cosas medidas salen bien: grupo y familias, cargas, Higgs ligero, dos relaciones entre las fuerzas, dos vías del protón, pares pesados, top, tres quarks up con masa, dos cocientes de masas y neutrinos. El primer vacío de la clase 18 de B565D9 da 11 de 13 con 8 elegidos si cualquier masa puede elegirse, lo que pide otro punto de la misma rama aún sin buscar; con las masas a menos de diez veces de las calculadas, 10 de 13 con 7 u 8. Le fallan siempre el quark up y la escala de los neutrinos. 551D40 da 10 de 13 con 5 elegidos en el 17 % de los sorteos. C14C91 da 8 y E62FC0 da 5. Los demás abiertos no tienen punto comprobado y aún no tienen cuenta. Corregido el 25 de diciembre: la fila de 551D40 era de unas ecuaciones sorteadas; con los números verdaderos, a grado 7, da 11 de 13 con 5 elegidos en el 34 a 39,5 % de los sorteos (17 a 20 % con sorteos más anchos), y los neutrinos fallan siempre. Las filas de B565D9 se hicieron con una regla que quitaba términos verdaderos y hay que repetirlas: su mejor punto de descenso queda en 3 de 12 con 40 elegidos (5 según el segundo programa). Rehecho el 26 de diciembre: 551D40 da 11 de 13 con 5 elegidos en el 5 o el 15 % de los sorteos; su punto 28, 9 de 13 (10 en un sorteo de cada cuatro) con 3; el de las fuerzas, 8 con 3. 0D0A9B da 8 o 9 con 7, y 0EF54B 9 o 10 con 13. Por la noche: la cuenta de 0D0A9B se ha rehecho con sus 54 ceros exactos: 7 elegidos contra 7 fijos y de 0 a 2 más según el sorteo. SU(3)⁷ tiene tres equilibrios sin ningún número elegido, con 3 de 13 y sin top.
+
+@d4elige|numeros|condition|S|C|En la familia de 551D40 ninguna condición selecciona cuatro dimensiones|15 tipos de red con 10, 8, 6 y 4 dimensiones; 5636 modelos|26 dic|agents/opus-5.5-high/reports/d4-left-order6.md; R7910; R7911; R7913-R7916; agents/opus-5.5-high/reports/551d-origin.md; R7694; R7695
+Cuatro dimensiones se eligen, no se derivan: la forma 6A existe en todas las dimensiones de la familia y las condiciones de consistencia miradas dan lo mismo en todas.
+Se buscó un giro de orden 6 con la forma 6A sobre las 24 vibraciones en la familia de redes del mejor modelo. Existe, con un código explícito, en los 15 tipos de red de 10, 8, 6 y 4 dimensiones, y en 6 de 9 con 2 (3 sin buscar). La igualdad de niveles y la energía del vacío girado dependen solo de la forma. Leer «la parte quieta es el espacio-tiempo» da 10 dimensiones de una manera y 4 por definición de la otra. Las cargas de 551D40 no caben con la forma 6A en ninguno de los 5636 modelos. Solo 10 de ellos tienen la propiedad que hace de la forma algo propio de la teoría. Aritmética exacta sobre redes sin desplazar; un programa, sin revisar.
+
+@perm236|numeros|construction|R|C|6A como permutación de once planos: ciclos de 2, 3 y 6|24 maneras de pegarlos, dos distintas; 3 modelos sin desplazar; 9 desplazamientos de orden 18 por red|26 dic|agents/opus-5.5-high/reports/d4-left-order6.md; R7912; agents/opus-5.5-high/reports/a2-11-build.md; R7920-R7923; R7925; R7928
+En reserva: construida, es una teoría de cuerdas consistente en cuatro dimensiones y la única realización literal de la regla de cuatro en esta familia; sin desplazamiento no distingue izquierda de derecha. Un programa, sin revisar.
+El giro mueve planos enteros: 1 + 2 + 3 + 6 = 12 planos, con el del espacio-tiempo quieto. Los tres modelos sin desplazar cumplen todo lo que sabemos comprobar: cuentas enteras, ningún taquión, ninguna anomalía, y coinciden al cortar el dónut de cualquier manera. Quedan tres fuerzas como la del color, una por ciclo. No pueden distinguir izquierda de derecha porque cambiar de signo todas las cargas no estorba al giro (argumento a mano). Con un desplazamiento sí, y el primer orden que sirve es 18: se han mirado todos los de orden 6, 12 y 18. Con el giro derecho más sencillo, los desplazados no se han calculado. Elegir cuatro dimensiones sigue siendo una elección.
+
+@perm236q|perm236|model|A|C|El modelo de los once planos que distingue izquierda de derecha|todas las maneras de elegir el color|26 dic|agents/opus-5.5-high/reports/a2-11-build.md; R7924; R7929
+Apartado como Modelo Estándar: se elija como se elija el color, sobran partículas ligeras de seis, diez o quince colores, o no queda ningún quark. Como teoría de cuerdas es consistente.
+Conserva las tres fuerzas de los ciclos de 2, 3 y 6. Si el color es la del ciclo de 3 sobra un grupo de diez colores; si es la del 6, dos de diez y nueve de seis; si es la mezcla de las dos, tres de quince, tres de seis y uno de diez; con una de las dos al revés, o con la del ciclo de 2, ninguna materia con color distingue izquierda de derecha. No hay más maneras. La cuenta de colores es exacta; el contenido de partida lo calculó un programa.

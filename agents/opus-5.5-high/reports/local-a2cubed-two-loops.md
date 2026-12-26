@@ -84,7 +84,8 @@ La marca escrita antes para «especial» era menos del 10 % de la lista I. Sin t
 
 * **Con el sextete libre** (d ≥ 10¹⁶ y g_st ≤ 1,5) hay encaje exacto. El sextete debe pesar menos de 1,7·10¹³ GeV (m_S = 10⁹), 4·10¹¹ (10¹⁰), 4·10⁹ (10¹¹) y 8·10⁶ (10¹²).
 * **Con solo sextete y triplete ligeros**, el encaje acaba entre 3·10⁹ y 10¹⁰ GeV. En 10¹¹ falla por 0,57 y en 10¹² por 1,08.
-* **Con masas ≤ M_s v^k** (órdenes totales de `a2cubed-28-challenge`), el menor v es 0,32 (10⁹), 0,35 (10¹⁰), 0,45 (10¹¹) y 0,62 (10¹²). Con v = 0,3 no encaja desde 10⁹.
+* Con masas ≤ v^k/√α′, el menor v es 0,21 (10⁹), 0,24 (10¹⁰), 0,29 (10¹¹) y 0,41 (10¹²). Con v = 0,3 encaja hasta 10¹¹ GeV.
+  *Corregido el 24 de diciembre ([local-units-rerun.md](local-units-rerun.md), R6963).* Las masas estaban en M_s v^k, la unidad vieja: salía 0,32, 0,35, 0,45 y 0,62, y ningún encaje con v = 0,3 desde 10⁹. Órdenes totales de `a2cubed-28-challenge`.
 * **Con masas = c M_s ε^k**, ε común y c entre 1/3 y 3, el fallo es 2,0 o más en todo m_S.
 
 **Corrige la tabla de `a2cubed-28-challenge` (R6745).** Su programa pone los escalares de un par más ligero que m_S en la masa del fermión. Los escalares pesan del orden de m_S.
@@ -250,8 +251,8 @@ sextete ≥ 2,5 TeV, triplete ≥ 1 TeV. (a) Solo dos copias ligeras, sextete y 
 
 ## Respuesta adelantada (m_S = 10¹¹–10¹² GeV), escrita durante la tarea
 
-Los encajes con solo sextete y triplete ligeros acaban entre 3·10⁹ y 10¹⁰ GeV. Con masas ≤ M_s v^k el menor v es 0,45 (10¹¹), 0,53 (3·10¹¹) y 0,62 (10¹² GeV), con sextete y triplete en
-su suelo. La diferencia con `a2cubed-28-challenge` no es el segundo lazo: allí los escalares de un par más ligero que m_S van a la masa de su fermión. Aquí van a m_S. *Numerical.*
+Los encajes con solo sextete y triplete ligeros acaban entre 3·10⁹ y 10¹⁰ GeV. Con masas ≤ v^k/√α′ el menor v es 0,29 (10¹¹), 0,35 (3·10¹¹) y 0,41 (10¹² GeV), con sextete y triplete en
+su suelo (corregido el 24 de diciembre; con la unidad vieja, M_s v^k, eran 0,45, 0,53 y 0,62). La diferencia con `a2cubed-28-challenge` no es el segundo lazo: allí los escalares de un par más ligero que m_S van a la masa de su fermión. Aquí van a m_S. *Numerical.*
 
 ## Tercer añadido, antes de calcular: ¿qué m_S sale de m_t y m_h?
 

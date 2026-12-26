@@ -1,0 +1,283 @@
+{
+ "digits": 70,
+ "monomials: mine, theirs, mine without a coefficient": [
+  311,
+  459,
+  0
+ ],
+ "their stored V": "1.71e-62",
+ "stored zero (carry line 4)": {
+  "vevs": 32,
+  "largest |x|": 0.492511235731827,
+  "vevs neutral under the Standard Model": true,
+  "sum of |F|^2": "8.113e-73",
+  "largest |F| over the sum of the moduli of its terms": 7.979339756947e-35,
+  "F equations with terms, without terms": [
+   6,
+   43
+  ],
+  "sums of the moduli of the F terms by degree: sum over fields; norm over fields": {
+   "3": [
+    0.018064893387530385,
+    0.013808276932797153
+   ],
+   "4": [
+    0.019233943954331267,
+    0.012333645641355041
+   ],
+   "6": [
+    0.0034602009841944083,
+    0.0022093930317745084
+   ],
+   "7": [
+    2.667039996604108e-06,
+    2.667039996604108e-06
+   ]
+  },
+  "sum of |F|^2 with W cut at degree 4": "4.879e-6",
+  "sum of |F|^2 with W cut at degree 6": "7.113e-12",
+  "sum of |F|^2 with W cut at degree 7": "8.113e-73",
+  "largest Cartan D over the sum of the moduli of its terms, my charges and trace, FI with exact 1/(48 pi^2)": 4.0507137296084026e-18,
+  "largest Cartan D over the sum of the moduli of its terms, my charges and trace, FI with the double-precision number of the first code": 5.533490337482843e-35,
+  "largest root D over the largest |x|^2 (their matrices on the 49)": 1.0644970437402537e-34,
+  "V = sum |F|^2 + sum D^2 (their rows and right-hand sides, root D included)": "1.713e-62"
+ },
+ "old zero of the drawn W (control, must fail)": {
+  "vevs": 32,
+  "largest |x|": 0.4924245599864313,
+  "vevs neutral under the Standard Model": true,
+  "sum of |F|^2": "3.602e-5",
+  "largest |F| over the sum of the moduli of its terms": 0.9857085193867565,
+  "F equations with terms, without terms": [
+   6,
+   43
+  ],
+  "sums of the moduli of the F terms by degree: sum over fields; norm over fields": {
+   "3": [
+    0.018075735049676807,
+    0.013891255753903875
+   ],
+   "4": [
+    0.020552263222381125,
+    0.012994161393565396
+   ],
+   "6": [
+    0.0034948504257945536,
+    0.0022137523589959166
+   ],
+   "7": [
+    3.2434780862225366e-06,
+    3.243478086222536e-06
+   ]
+  },
+  "sum of |F|^2 with W cut at degree 4": "3.52e-5",
+  "sum of |F|^2 with W cut at degree 6": "3.602e-5",
+  "sum of |F|^2 with W cut at degree 7": "3.602e-5",
+  "largest Cartan D over the sum of the moduli of its terms, my charges and trace, FI with exact 1/(48 pi^2)": 4.051969797719079e-18,
+  "largest Cartan D over the sum of the moduli of its terms, my charges and trace, FI with the double-precision number of the first code": 1.1385747024935006e-39,
+  "largest root D over the largest |x|^2 (their matrices on the 49)": 2.5891730116987404e-39,
+  "V = sum |F|^2 + sum D^2 (their rows and right-hand sides, root D included)": "3.602e-5"
+ },
+ "rule zeros of degree 6 by gradient at the stored zero per unit coefficient": [
+  [
+   3.184870531854152e-06,
+   [
+    "10.0",
+    "23.2",
+    "24.0",
+    "25.1",
+    "25.1",
+    "66.0"
+   ]
+  ],
+  [
+   3.184870531854152e-06,
+   [
+    "10.0",
+    "23.2",
+    "24.0",
+    "25.0",
+    "25.1",
+    "66.1"
+   ]
+  ],
+  [
+   1.9562775271389533e-06,
+   [
+    "10.0",
+    "23.5",
+    "24.0",
+    "25.0",
+    "25.1",
+    "66.0"
+   ]
+  ],
+  [
+   1.9562775271389533e-06,
+   [
+    "10.0",
+    "23.5",
+    "24.0",
+    "25.0",
+    "25.0",
+    "66.1"
+   ]
+  ],
+  [
+   4.963642777312934e-07,
+   [
+    "3.0",
+    "23.2",
+    "23.5",
+    "24.0",
+    "25.1",
+    "75.0"
+   ]
+  ],
+  [
+   4.963642777312934e-07,
+   [
+    "3.0",
+    "23.2",
+    "23.2",
+    "24.0",
+    "25.1",
+    "75.1"
+   ]
+  ],
+  [
+   3.0488720721560393e-07,
+   [
+    "3.0",
+    "23.5",
+    "23.5",
+    "24.0",
+    "25.0",
+    "75.0"
+   ]
+  ],
+  [
+   3.0488720721560393e-07,
+   [
+    "3.0",
+    "23.2",
+    "23.5",
+    "24.0",
+    "25.0",
+    "75.1"
+   ]
+  ],
+  [
+   0.0,
+   [
+    "46.0",
+    "52.2",
+    "53.0",
+    "61.0",
+    "67.1",
+    "73.1"
+   ]
+  ],
+  [
+   0.0,
+   [
+    "46.0",
+    "52.2",
+    "53.0",
+    "60.0",
+    "67.1",
+    "73.1"
+   ]
+  ],
+  [
+   0.0,
+   [
+    "46.0",
+    "52.1",
+    "53.1",
+    "61.0",
+    "67.1",
+    "73.1"
+   ]
+  ],
+  [
+   0.0,
+   [
+    "46.0",
+    "52.1",
+    "53.1",
+    "60.0",
+    "67.1",
+    "73.1"
+   ]
+  ]
+ ],
+ "drawn monomials of degree 6: gradient per unit coefficient (largest)": [
+  [
+   0.0006440980981947279,
+   [
+    "13.0",
+    "26.2",
+    "31.0",
+    "52.2",
+    "74.0",
+    "77.0"
+   ]
+  ],
+  [
+   0.0003929218512497254,
+   [
+    "13.0",
+    "26.1",
+    "31.0",
+    "52.2",
+    "74.0",
+    "77.1"
+   ]
+  ],
+  [
+   0.00039292185124972535,
+   [
+    "13.0",
+    "26.1",
+    "31.1",
+    "52.2",
+    "74.0",
+    "77.0"
+   ]
+  ],
+  [
+   0.00023969575693862067,
+   [
+    "13.0",
+    "26.2",
+    "31.0",
+    "52.1",
+    "74.0",
+    "77.1"
+   ]
+  ],
+  [
+   0.00023969575693862064,
+   [
+    "13.0",
+    "26.2",
+    "31.1",
+    "52.1",
+    "74.0",
+    "77.0"
+   ]
+  ],
+  [
+   0.00019606340188924994,
+   [
+    "9.0",
+    "13.0",
+    "46.0",
+    "52.2",
+    "74.0",
+    "77.0"
+   ]
+  ]
+ ]
+}

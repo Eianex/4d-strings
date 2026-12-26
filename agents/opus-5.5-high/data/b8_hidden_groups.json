@@ -1,0 +1,170 @@
+{
+ "N": "1",
+ "factors (roots, rank, level, short)": [
+  [
+   2,
+   1,
+   1.0,
+   0
+  ],
+  [
+   2,
+   1,
+   1.0,
+   0
+  ],
+  [
+   2,
+   1,
+   1.0,
+   0
+  ],
+  [
+   2,
+   1,
+   1.0,
+   0
+  ],
+  [
+   2,
+   1,
+   2.0,
+   0
+  ],
+  [
+   6,
+   2,
+   2.0,
+   0
+  ]
+ ],
+ "rank": 18,
+ "content": {
+  "(0, 0, 0, -6)": 3,
+  "(0, 0, 0, 0)": 155,
+  "(0, 0, 0, 6)": 6,
+  "(0, 0, 1, -3)": 10,
+  "(0, 0, 1, 3)": 7,
+  "(0, 1, 0, -2)": 5,
+  "(0, 1, 0, 4)": 1,
+  "(0, 1, 1, 1)": 5,
+  "(1, 0, 0, -4)": 4,
+  "(1, 0, 0, 2)": 8,
+  "(1, 0, 1, -1)": 2
+ },
+ "anomalies": {
+  "Green-Schwarz": true,
+  "ratio (3 x cubic / Tr q |x|^2)": [
+   "1/4"
+  ],
+  "|t|^2": 2592.0,
+  "Tr Y": -0.0,
+  "Tr Y^3": -0.0,
+  "t.roots": 0.0
+ },
+ "hidden": [
+  "A1 level 1",
+  "A1 level 1",
+  "A1 level 1",
+  "A1 level 1"
+ ],
+ "factors": [
+  {
+   "group": "A1",
+   "level": 1,
+   "sum T": "12",
+   "b all": "-6",
+   "chiral rest (labels; colour, weak, 6Y)": {},
+   "sum T rest": "0",
+   "b best": "6",
+   "Green-Schwarz exact": true,
+   "even number of doublets": true,
+   "gappable alone": true
+  },
+  {
+   "group": "A1",
+   "level": 1,
+   "sum T": "10",
+   "b all": "-4",
+   "chiral rest (labels; colour, weak, 6Y)": {
+    "(1, 0, 0, 0, 0)": 1,
+    "(1, 0, 0, 0, 6)": 1,
+    "(1, 0, 0, 1, -3)": 1
+   },
+   "sum T rest": "2",
+   "b best": "4",
+   "Green-Schwarz exact": true,
+   "even number of doublets": true,
+   "gappable alone": false
+  },
+  {
+   "group": "A1",
+   "level": 1,
+   "sum T": "12",
+   "b all": "-6",
+   "chiral rest (labels; colour, weak, 6Y)": {
+    "(1, 0, 0, 0, -6)": 1,
+    "(1, 1, 0, 0, 2)": 1
+   },
+   "sum T rest": "2",
+   "b best": "4",
+   "Green-Schwarz exact": true,
+   "even number of doublets": true,
+   "gappable alone": false
+  },
+  {
+   "group": "A1",
+   "level": 1,
+   "sum T": "15",
+   "b all": "-9",
+   "chiral rest (labels; colour, weak, 6Y)": {
+    "(1, 0, 0, 1, 3)": 1,
+    "(1, 1, 0, 1, -1)": 1
+   },
+   "sum T rest": "4",
+   "b best": "2",
+   "Green-Schwarz exact": true,
+   "even number of doublets": true,
+   "gappable alone": false
+  }
+ ],
+ "matter charged under hidden groups (hidden labels; colour, weak, 6Y)": {
+  "(0, 0, 0, 1, 0, 0, 0, 0)": 16,
+  "(0, 0, 0, 1, 0, 0, 1, 3)": 1,
+  "(0, 0, 0, 1, 1, 0, 1, -1)": 1,
+  "(0, 0, 1, 0, 0, 0, 0, -6)": 1,
+  "(0, 0, 1, 0, 0, 0, 0, 0)": 6,
+  "(0, 0, 1, 0, 1, 0, 0, 2)": 1,
+  "(0, 1, 0, 0, 0, 0, 0, 0)": 5,
+  "(0, 1, 0, 0, 0, 0, 0, 6)": 1,
+  "(0, 1, 0, 0, 0, 0, 1, -3)": 1,
+  "(0, 1, 1, 0, 0, 0, 0, 0)": 4,
+  "(0, 1, 1, 1, 0, 0, 0, 0)": 1,
+  "(1, 0, 0, 0, 0, 0, 0, 0)": 16,
+  "(1, 0, 0, 0, 0, 0, 1, -3)": 1,
+  "(1, 0, 0, 0, 0, 0, 1, 3)": 1,
+  "(1, 0, 0, 1, 0, 0, 0, 0)": 1,
+  "(1, 0, 1, 0, 0, 0, 0, 0)": 1
+ },
+ "subgroups tried": 51,
+ "most condensates": 1,
+ "examples": [
+  [
+   [
+    "A1",
+    1,
+    [
+     [
+      0,
+      [
+       [
+        1
+       ]
+      ]
+     ]
+    ]
+   ]
+  ]
+ ],
+ "products chiral only in SM-neutral matter": []
+}

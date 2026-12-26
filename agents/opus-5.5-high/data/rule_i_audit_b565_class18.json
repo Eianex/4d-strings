@@ -1,0 +1,2564 @@
+{
+ "table": "/tmp/rule-i-audit/t18raw.pkl",
+ "key": "B565D9970A05",
+ "even neutral fields": 74,
+ "tensors not classified (no leg list)": [],
+ "totals": {
+  "W: MISSING in old tables: flagged by the shortcut, inside a true invariant": 2244,
+  "W: kept by the exact rule": 27975,
+  "W: kept by the shortcut": 26823,
+  "W: kept by the shortcut, outside every invariant": 1092,
+  "W: of the missing, zeros of the stored list": 0,
+  "W: rows that pass G S H P N": 33612,
+  "tensors: MISSING in old tables: flagged by the shortcut, inside a true invariant": 4226,
+  "tensors: MISSING in old tables: flagged by the shortcut, inside a true invariant (a leg has hidden charge)": 3880,
+  "tensors: kept by the exact rule": 136917,
+  "tensors: kept by the shortcut": 129614,
+  "tensors: kept by the shortcut, outside every invariant": 477,
+  "tensors: kept by the shortcut, outside every invariant (a leg has hidden charge)": 326,
+  "tensors: of the missing, zeros of the stored list": 0,
+  "tensors: rows that pass G S H P N": 146108
+ },
+ "by tensor and total degree": [
+  [
+   "A",
+   3,
+   {
+    "rows that pass G S H P N": 1,
+    "kept by the shortcut": 1,
+    "kept by the exact rule": 1
+   }
+  ],
+  [
+   "A",
+   6,
+   {
+    "rows that pass G S H P N": 6,
+    "kept by the shortcut": 6,
+    "kept by the exact rule": 6
+   }
+  ],
+  [
+   "A",
+   7,
+   {
+    "rows that pass G S H P N": 14,
+    "kept by the shortcut": 14,
+    "kept by the exact rule": 14
+   }
+  ],
+  [
+   "A",
+   8,
+   {
+    "rows that pass G S H P N": 296,
+    "kept by the shortcut": 296,
+    "kept by the exact rule": 296
+   }
+  ],
+  [
+   "A",
+   9,
+   {
+    "rows that pass G S H P N": 693,
+    "kept by the shortcut": 641,
+    "kept by the exact rule": 647,
+    "kept by the shortcut, outside every invariant": 18,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 24,
+    "of the missing, zeros of the stored list": 0
+   }
+  ],
+  [
+   "A",
+   10,
+   {
+    "rows that pass G S H P N": 1834,
+    "kept by the shortcut": 1641,
+    "kept by the exact rule": 1632,
+    "kept by the shortcut, outside every invariant": 49,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 40,
+    "of the missing, zeros of the stored list": 0
+   }
+  ],
+  [
+   "Ap",
+   5,
+   {
+    "rows that pass G S H P N": 2,
+    "kept by the shortcut": 2,
+    "kept by the exact rule": 2
+   }
+  ],
+  [
+   "Ap",
+   7,
+   {
+    "rows that pass G S H P N": 41,
+    "kept by the shortcut": 41,
+    "kept by the exact rule": 41
+   }
+  ],
+  [
+   "Ap",
+   8,
+   {
+    "rows that pass G S H P N": 38,
+    "kept by the shortcut": 32,
+    "kept by the exact rule": 32
+   }
+  ],
+  [
+   "Ap",
+   9,
+   {
+    "rows that pass G S H P N": 426,
+    "kept by the shortcut": 378,
+    "kept by the exact rule": 398,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant (a leg has hidden charge)": 14,
+    "of the missing, zeros of the stored list": 0,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 6
+   }
+  ],
+  [
+   "Ap",
+   10,
+   {
+    "rows that pass G S H P N": 1832,
+    "kept by the shortcut": 1696,
+    "kept by the exact rule": 1736,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 20,
+    "of the missing, zeros of the stored list": 0,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant (a leg has hidden charge)": 20
+   }
+  ],
+  [
+   "B",
+   4,
+   {
+    "rows that pass G S H P N": 5,
+    "kept by the shortcut": 5,
+    "kept by the exact rule": 5
+   }
+  ],
+  [
+   "B",
+   5,
+   {
+    "rows that pass G S H P N": 5,
+    "kept by the shortcut": 5,
+    "kept by the exact rule": 5
+   }
+  ],
+  [
+   "B",
+   6,
+   {
+    "rows that pass G S H P N": 2,
+    "kept by the shortcut": 2,
+    "kept by the exact rule": 2
+   }
+  ],
+  [
+   "B",
+   7,
+   {
+    "rows that pass G S H P N": 163,
+    "kept by the shortcut": 148,
+    "kept by the exact rule": 160,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 12,
+    "of the missing, zeros of the stored list": 0
+   }
+  ],
+  [
+   "B",
+   8,
+   {
+    "rows that pass G S H P N": 928,
+    "kept by the shortcut": 839,
+    "kept by the exact rule": 913,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 74,
+    "of the missing, zeros of the stored list": 0
+   }
+  ],
+  [
+   "B",
+   9,
+   {
+    "rows that pass G S H P N": 3339,
+    "kept by the shortcut": 3160,
+    "kept by the exact rule": 3286,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant (a leg has hidden charge)": 66,
+    "of the missing, zeros of the stored list": 0,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 60
+   }
+  ],
+  [
+   "B",
+   10,
+   {
+    "rows that pass G S H P N": 10453,
+    "kept by the shortcut": 9433,
+    "kept by the exact rule": 10049,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 290,
+    "of the missing, zeros of the stored list": 0,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant (a leg has hidden charge)": 338,
+    "kept by the shortcut, outside every invariant": 12
+   }
+  ],
+  [
+   "Bp",
+   4,
+   {
+    "rows that pass G S H P N": 2,
+    "kept by the shortcut": 2,
+    "kept by the exact rule": 2
+   }
+  ],
+  [
+   "Bp",
+   5,
+   {
+    "rows that pass G S H P N": 8,
+    "kept by the shortcut": 8,
+    "kept by the exact rule": 8
+   }
+  ],
+  [
+   "Bp",
+   6,
+   {
+    "rows that pass G S H P N": 11,
+    "kept by the shortcut": 11,
+    "kept by the exact rule": 11
+   }
+  ],
+  [
+   "Bp",
+   7,
+   {
+    "rows that pass G S H P N": 46,
+    "kept by the shortcut": 45,
+    "kept by the exact rule": 45
+   }
+  ],
+  [
+   "Bp",
+   8,
+   {
+    "rows that pass G S H P N": 591,
+    "kept by the shortcut": 589,
+    "kept by the exact rule": 590,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant (a leg has hidden charge)": 2,
+    "of the missing, zeros of the stored list": 0,
+    "kept by the shortcut, outside every invariant (a leg has hidden charge)": 1
+   }
+  ],
+  [
+   "Bp",
+   9,
+   {
+    "rows that pass G S H P N": 2107,
+    "kept by the shortcut": 1804,
+    "kept by the exact rule": 2020,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 192,
+    "of the missing, zeros of the stored list": 0,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant (a leg has hidden charge)": 24
+   }
+  ],
+  [
+   "Bp",
+   10,
+   {
+    "rows that pass G S H P N": 7686,
+    "kept by the shortcut": 6529,
+    "kept by the exact rule": 7273,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 552,
+    "of the missing, zeros of the stored list": 0,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant (a leg has hidden charge)": 248,
+    "kept by the shortcut, outside every invariant (a leg has hidden charge)": 56
+   }
+  ],
+  [
+   "F",
+   8,
+   {
+    "rows that pass G S H P N": 38,
+    "kept by the shortcut": 38,
+    "kept by the exact rule": 36,
+    "kept by the shortcut, outside every invariant": 2
+   }
+  ],
+  [
+   "F",
+   9,
+   {
+    "rows that pass G S H P N": 28,
+    "kept by the shortcut": 28,
+    "kept by the exact rule": 4,
+    "kept by the shortcut, outside every invariant": 24
+   }
+  ],
+  [
+   "F",
+   10,
+   {
+    "rows that pass G S H P N": 1256,
+    "kept by the shortcut": 1220,
+    "kept by the exact rule": 1160,
+    "kept by the shortcut, outside every invariant": 72,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 12,
+    "of the missing, zeros of the stored list": 0
+   }
+  ],
+  [
+   "ML",
+   3,
+   {
+    "rows that pass G S H P N": 1,
+    "kept by the shortcut": 1,
+    "kept by the exact rule": 1
+   }
+  ],
+  [
+   "ML",
+   4,
+   {
+    "rows that pass G S H P N": 2,
+    "kept by the shortcut": 2,
+    "kept by the exact rule": 2
+   }
+  ],
+  [
+   "ML",
+   5,
+   {
+    "rows that pass G S H P N": 2,
+    "kept by the shortcut": 2,
+    "kept by the exact rule": 2
+   }
+  ],
+  [
+   "ML",
+   6,
+   {
+    "rows that pass G S H P N": 63,
+    "kept by the shortcut": 63,
+    "kept by the exact rule": 63
+   }
+  ],
+  [
+   "ML",
+   7,
+   {
+    "rows that pass G S H P N": 73,
+    "kept by the shortcut": 72,
+    "kept by the exact rule": 72
+   }
+  ],
+  [
+   "ML",
+   8,
+   {
+    "rows that pass G S H P N": 834,
+    "kept by the shortcut": 530,
+    "kept by the exact rule": 762,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 208,
+    "of the missing, zeros of the stored list": 0,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant (a leg has hidden charge)": 24
+   }
+  ],
+  [
+   "ML",
+   9,
+   {
+    "rows that pass G S H P N": 2413,
+    "kept by the shortcut": 2075,
+    "kept by the exact rule": 2245,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 164,
+    "of the missing, zeros of the stored list": 0,
+    "kept by the shortcut, outside every invariant (a leg has hidden charge)": 30,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant (a leg has hidden charge)": 36
+   }
+  ],
+  [
+   "ML",
+   10,
+   {
+    "rows that pass G S H P N": 9007,
+    "kept by the shortcut": 7221,
+    "kept by the exact rule": 7639,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 344,
+    "of the missing, zeros of the stored list": 0,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant (a leg has hidden charge)": 140,
+    "kept by the shortcut, outside every invariant (a leg has hidden charge)": 42,
+    "kept by the shortcut, outside every invariant": 24
+   }
+  ],
+  [
+   "MN",
+   3,
+   {
+    "rows that pass G S H P N": 57,
+    "kept by the shortcut": 57,
+    "kept by the exact rule": 57
+   }
+  ],
+  [
+   "MN",
+   4,
+   {
+    "rows that pass G S H P N": 106,
+    "kept by the shortcut": 106,
+    "kept by the exact rule": 106
+   }
+  ],
+  [
+   "MN",
+   5,
+   {
+    "rows that pass G S H P N": 136,
+    "kept by the shortcut": 136,
+    "kept by the exact rule": 136
+   }
+  ],
+  [
+   "MN",
+   6,
+   {
+    "rows that pass G S H P N": 1556,
+    "kept by the shortcut": 1482,
+    "kept by the exact rule": 1518,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant (a leg has hidden charge)": 36,
+    "of the missing, zeros of the stored list": 0
+   }
+  ],
+  [
+   "MN",
+   7,
+   {
+    "rows that pass G S H P N": 4385,
+    "kept by the shortcut": 4075,
+    "kept by the exact rule": 4191,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant (a leg has hidden charge)": 112,
+    "of the missing, zeros of the stored list": 0,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 4
+   }
+  ],
+  [
+   "MN",
+   8,
+   {
+    "rows that pass G S H P N": 22221,
+    "kept by the shortcut": 20354,
+    "kept by the exact rule": 21310,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant (a leg has hidden charge)": 874,
+    "of the missing, zeros of the stored list": 0,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 94,
+    "kept by the shortcut, outside every invariant (a leg has hidden charge)": 12
+   }
+  ],
+  [
+   "MQ",
+   3,
+   {
+    "rows that pass G S H P N": 1,
+    "kept by the shortcut": 1,
+    "kept by the exact rule": 1
+   }
+  ],
+  [
+   "MQ",
+   6,
+   {
+    "rows that pass G S H P N": 6,
+    "kept by the shortcut": 6,
+    "kept by the exact rule": 6
+   }
+  ],
+  [
+   "MQ",
+   7,
+   {
+    "rows that pass G S H P N": 2,
+    "kept by the shortcut": 2,
+    "kept by the exact rule": 2
+   }
+  ],
+  [
+   "MQ",
+   8,
+   {
+    "rows that pass G S H P N": 36,
+    "kept by the shortcut": 36,
+    "kept by the exact rule": 36
+   }
+  ],
+  [
+   "MQ",
+   9,
+   {
+    "rows that pass G S H P N": 115,
+    "kept by the shortcut": 61,
+    "kept by the exact rule": 89,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 28,
+    "of the missing, zeros of the stored list": 0
+   }
+  ],
+  [
+   "MQ",
+   10,
+   {
+    "rows that pass G S H P N": 698,
+    "kept by the shortcut": 576,
+    "kept by the exact rule": 576,
+    "kept by the shortcut, outside every invariant": 24,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 24,
+    "of the missing, zeros of the stored list": 0
+   }
+  ],
+  [
+   "MW3",
+   7,
+   {
+    "rows that pass G S H P N": 41,
+    "kept by the shortcut": 41,
+    "kept by the exact rule": 41
+   }
+  ],
+  [
+   "MW3",
+   8,
+   {
+    "rows that pass G S H P N": 228,
+    "kept by the shortcut": 228,
+    "kept by the exact rule": 228
+   }
+  ],
+  [
+   "MW3",
+   9,
+   {
+    "rows that pass G S H P N": 258,
+    "kept by the shortcut": 258,
+    "kept by the exact rule": 252,
+    "kept by the shortcut, outside every invariant": 6
+   }
+  ],
+  [
+   "MW3",
+   10,
+   {
+    "rows that pass G S H P N": 613,
+    "kept by the shortcut": 613,
+    "kept by the exact rule": 592,
+    "kept by the shortcut, outside every invariant": 21
+   }
+  ],
+  [
+   "Md",
+   3,
+   {
+    "rows that pass G S H P N": 2,
+    "kept by the shortcut": 2,
+    "kept by the exact rule": 2
+   }
+  ],
+  [
+   "Md",
+   4,
+   {
+    "rows that pass G S H P N": 1,
+    "kept by the shortcut": 1,
+    "kept by the exact rule": 1
+   }
+  ],
+  [
+   "Md",
+   5,
+   {
+    "rows that pass G S H P N": 17,
+    "kept by the shortcut": 17,
+    "kept by the exact rule": 17
+   }
+  ],
+  [
+   "Md",
+   6,
+   {
+    "rows that pass G S H P N": 63,
+    "kept by the shortcut": 54,
+    "kept by the exact rule": 62,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 8,
+    "of the missing, zeros of the stored list": 0
+   }
+  ],
+  [
+   "Md",
+   7,
+   {
+    "rows that pass G S H P N": 204,
+    "kept by the shortcut": 158,
+    "kept by the exact rule": 190,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant (a leg has hidden charge)": 14,
+    "of the missing, zeros of the stored list": 0,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 18
+   }
+  ],
+  [
+   "Md",
+   8,
+   {
+    "rows that pass G S H P N": 1189,
+    "kept by the shortcut": 1000,
+    "kept by the exact rule": 1116,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 112,
+    "of the missing, zeros of the stored list": 0,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant (a leg has hidden charge)": 4
+   }
+  ],
+  [
+   "Md",
+   9,
+   {
+    "rows that pass G S H P N": 5406,
+    "kept by the shortcut": 4953,
+    "kept by the exact rule": 5163,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 164,
+    "of the missing, zeros of the stored list": 0,
+    "kept by the shortcut, outside every invariant": 12,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant (a leg has hidden charge)": 58
+   }
+  ],
+  [
+   "Md",
+   10,
+   {
+    "rows that pass G S H P N": 20059,
+    "kept by the shortcut": 16576,
+    "kept by the exact rule": 18348,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 1342,
+    "of the missing, zeros of the stored list": 0,
+    "kept by the shortcut, outside every invariant": 96,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant (a leg has hidden charge)": 526
+   }
+  ],
+  [
+   "Me",
+   3,
+   {
+    "rows that pass G S H P N": 5,
+    "kept by the shortcut": 5,
+    "kept by the exact rule": 5
+   }
+  ],
+  [
+   "Me",
+   4,
+   {
+    "rows that pass G S H P N": 2,
+    "kept by the shortcut": 2,
+    "kept by the exact rule": 2
+   }
+  ],
+  [
+   "Me",
+   5,
+   {
+    "rows that pass G S H P N": 4,
+    "kept by the shortcut": 4,
+    "kept by the exact rule": 4
+   }
+  ],
+  [
+   "Me",
+   6,
+   {
+    "rows that pass G S H P N": 31,
+    "kept by the shortcut": 31,
+    "kept by the exact rule": 31
+   }
+  ],
+  [
+   "Me",
+   7,
+   {
+    "rows that pass G S H P N": 63,
+    "kept by the shortcut": 62,
+    "kept by the exact rule": 62
+   }
+  ],
+  [
+   "Me",
+   8,
+   {
+    "rows that pass G S H P N": 373,
+    "kept by the shortcut": 372,
+    "kept by the exact rule": 372
+   }
+  ],
+  [
+   "Me",
+   9,
+   {
+    "rows that pass G S H P N": 864,
+    "kept by the shortcut": 711,
+    "kept by the exact rule": 791,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant (a leg has hidden charge)": 80,
+    "of the missing, zeros of the stored list": 0
+   }
+  ],
+  [
+   "Me",
+   10,
+   {
+    "rows that pass G S H P N": 6478,
+    "kept by the shortcut": 5396,
+    "kept by the exact rule": 5520,
+    "kept by the shortcut, outside every invariant (a leg has hidden charge)": 160,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant (a leg has hidden charge)": 284,
+    "of the missing, zeros of the stored list": 0
+   }
+  ],
+  [
+   "Moctet",
+   7,
+   {
+    "rows that pass G S H P N": 41,
+    "kept by the shortcut": 41,
+    "kept by the exact rule": 41
+   }
+  ],
+  [
+   "Moctet",
+   8,
+   {
+    "rows that pass G S H P N": 228,
+    "kept by the shortcut": 228,
+    "kept by the exact rule": 228
+   }
+  ],
+  [
+   "Moctet",
+   9,
+   {
+    "rows that pass G S H P N": 258,
+    "kept by the shortcut": 258,
+    "kept by the exact rule": 252,
+    "kept by the shortcut, outside every invariant": 6
+   }
+  ],
+  [
+   "Moctet",
+   10,
+   {
+    "rows that pass G S H P N": 613,
+    "kept by the shortcut": 613,
+    "kept by the exact rule": 592,
+    "kept by the shortcut, outside every invariant": 21
+   }
+  ],
+  [
+   "R",
+   9,
+   {
+    "rows that pass G S H P N": 432,
+    "kept by the shortcut": 180,
+    "kept by the exact rule": 384,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant (a leg has hidden charge)": 136,
+    "of the missing, zeros of the stored list": 0,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 68
+   }
+  ],
+  [
+   "R",
+   10,
+   {
+    "rows that pass G S H P N": 1045,
+    "kept by the shortcut": 205,
+    "kept by the exact rule": 918,
+    "kept by the shortcut, outside every invariant": 6,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant (a leg has hidden charge)": 488,
+    "of the missing, zeros of the stored list": 0,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 232,
+    "kept by the shortcut, outside every invariant (a leg has hidden charge)": 1
+   }
+  ],
+  [
+   "W",
+   3,
+   {
+    "rows that pass G S H P N": 21,
+    "kept by the shortcut": 21,
+    "kept by the exact rule": 21
+   }
+  ],
+  [
+   "W",
+   4,
+   {
+    "rows that pass G S H P N": 62,
+    "kept by the shortcut": 62,
+    "kept by the exact rule": 62
+   }
+  ],
+  [
+   "W",
+   5,
+   {
+    "rows that pass G S H P N": 10,
+    "kept by the shortcut": 10,
+    "kept by the exact rule": 10
+   }
+  ],
+  [
+   "W",
+   6,
+   {
+    "rows that pass G S H P N": 248,
+    "kept by the shortcut": 236,
+    "kept by the exact rule": 242,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 6,
+    "of the missing, zeros of the stored list": 0
+   }
+  ],
+  [
+   "W",
+   7,
+   {
+    "rows that pass G S H P N": 732,
+    "kept by the shortcut": 706,
+    "kept by the exact rule": 712,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 6,
+    "of the missing, zeros of the stored list": 0
+   }
+  ],
+  [
+   "W",
+   8,
+   {
+    "rows that pass G S H P N": 2752,
+    "kept by the shortcut": 2584,
+    "kept by the exact rule": 2584,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 24,
+    "of the missing, zeros of the stored list": 0,
+    "kept by the shortcut, outside every invariant": 24
+   }
+  ],
+  [
+   "W",
+   9,
+   {
+    "rows that pass G S H P N": 6405,
+    "kept by the shortcut": 5479,
+    "kept by the exact rule": 5935,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 468,
+    "of the missing, zeros of the stored list": 0,
+    "kept by the shortcut, outside every invariant": 12
+   }
+  ],
+  [
+   "W",
+   10,
+   {
+    "rows that pass G S H P N": 23382,
+    "kept by the shortcut": 17725,
+    "kept by the exact rule": 18409,
+    "kept by the shortcut, outside every invariant": 1056,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 1740,
+    "of the missing, zeros of the stored list": 0
+   }
+  ],
+  [
+   "yd",
+   3,
+   {
+    "rows that pass G S H P N": 1,
+    "kept by the shortcut": 1,
+    "kept by the exact rule": 1
+   }
+  ],
+  [
+   "yd",
+   4,
+   {
+    "rows that pass G S H P N": 1,
+    "kept by the shortcut": 1,
+    "kept by the exact rule": 1
+   }
+  ],
+  [
+   "yd",
+   6,
+   {
+    "rows that pass G S H P N": 13,
+    "kept by the shortcut": 13,
+    "kept by the exact rule": 13
+   }
+  ],
+  [
+   "yd",
+   7,
+   {
+    "rows that pass G S H P N": 48,
+    "kept by the shortcut": 47,
+    "kept by the exact rule": 47
+   }
+  ],
+  [
+   "yd",
+   8,
+   {
+    "rows that pass G S H P N": 217,
+    "kept by the shortcut": 203,
+    "kept by the exact rule": 205,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant (a leg has hidden charge)": 2,
+    "of the missing, zeros of the stored list": 0
+   }
+  ],
+  [
+   "yd",
+   9,
+   {
+    "rows that pass G S H P N": 1257,
+    "kept by the shortcut": 1170,
+    "kept by the exact rule": 1180,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 4,
+    "of the missing, zeros of the stored list": 0,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant (a leg has hidden charge)": 6
+   }
+  ],
+  [
+   "yd",
+   10,
+   {
+    "rows that pass G S H P N": 3739,
+    "kept by the shortcut": 3415,
+    "kept by the exact rule": 3441,
+    "kept by the shortcut, outside every invariant": 36,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 36,
+    "of the missing, zeros of the stored list": 0,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant (a leg has hidden charge)": 26
+   }
+  ],
+  [
+   "ye",
+   3,
+   {
+    "rows that pass G S H P N": 2,
+    "kept by the shortcut": 2,
+    "kept by the exact rule": 2
+   }
+  ],
+  [
+   "ye",
+   4,
+   {
+    "rows that pass G S H P N": 1,
+    "kept by the shortcut": 1,
+    "kept by the exact rule": 1
+   }
+  ],
+  [
+   "ye",
+   5,
+   {
+    "rows that pass G S H P N": 1,
+    "kept by the shortcut": 1,
+    "kept by the exact rule": 1
+   }
+  ],
+  [
+   "ye",
+   6,
+   {
+    "rows that pass G S H P N": 16,
+    "kept by the shortcut": 16,
+    "kept by the exact rule": 16
+   }
+  ],
+  [
+   "ye",
+   7,
+   {
+    "rows that pass G S H P N": 20,
+    "kept by the shortcut": 20,
+    "kept by the exact rule": 20
+   }
+  ],
+  [
+   "ye",
+   8,
+   {
+    "rows that pass G S H P N": 136,
+    "kept by the shortcut": 122,
+    "kept by the exact rule": 122
+   }
+  ],
+  [
+   "ye",
+   9,
+   {
+    "rows that pass G S H P N": 1231,
+    "kept by the shortcut": 1151,
+    "kept by the exact rule": 1177,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 16,
+    "of the missing, zeros of the stored list": 0,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant (a leg has hidden charge)": 10
+   }
+  ],
+  [
+   "ye",
+   10,
+   {
+    "rows that pass G S H P N": 5819,
+    "kept by the shortcut": 5436,
+    "kept by the exact rule": 5472,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant (a leg has hidden charge)": 48,
+    "of the missing, zeros of the stored list": 0,
+    "kept by the shortcut, outside every invariant": 24,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 36,
+    "kept by the shortcut, outside every invariant (a leg has hidden charge)": 24
+   }
+  ],
+  [
+   "yn",
+   4,
+   {
+    "rows that pass G S H P N": 3,
+    "kept by the shortcut": 3,
+    "kept by the exact rule": 3
+   }
+  ],
+  [
+   "yn",
+   5,
+   {
+    "rows that pass G S H P N": 13,
+    "kept by the shortcut": 13,
+    "kept by the exact rule": 13
+   }
+  ],
+  [
+   "yn",
+   6,
+   {
+    "rows that pass G S H P N": 240,
+    "kept by the shortcut": 240,
+    "kept by the exact rule": 240
+   }
+  ],
+  [
+   "yn",
+   7,
+   {
+    "rows that pass G S H P N": 685,
+    "kept by the shortcut": 667,
+    "kept by the exact rule": 669,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 2,
+    "of the missing, zeros of the stored list": 0
+   }
+  ],
+  [
+   "yn",
+   8,
+   {
+    "rows that pass G S H P N": 3355,
+    "kept by the shortcut": 3254,
+    "kept by the exact rule": 3292,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 2,
+    "of the missing, zeros of the stored list": 0,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant (a leg has hidden charge)": 36
+   }
+  ],
+  [
+   "yn",
+   9,
+   {
+    "rows that pass G S H P N": 14412,
+    "kept by the shortcut": 13752,
+    "kept by the exact rule": 13960,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 10,
+    "of the missing, zeros of the stored list": 0,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant (a leg has hidden charge)": 198
+   }
+  ],
+  [
+   "yu",
+   3,
+   {
+    "rows that pass G S H P N": 1,
+    "kept by the shortcut": 1,
+    "kept by the exact rule": 1
+   }
+  ],
+  [
+   "yu",
+   5,
+   {
+    "rows that pass G S H P N": 1,
+    "kept by the shortcut": 1,
+    "kept by the exact rule": 1
+   }
+  ],
+  [
+   "yu",
+   6,
+   {
+    "rows that pass G S H P N": 6,
+    "kept by the shortcut": 6,
+    "kept by the exact rule": 6
+   }
+  ],
+  [
+   "yu",
+   7,
+   {
+    "rows that pass G S H P N": 23,
+    "kept by the shortcut": 22,
+    "kept by the exact rule": 22
+   }
+  ],
+  [
+   "yu",
+   8,
+   {
+    "rows that pass G S H P N": 176,
+    "kept by the shortcut": 176,
+    "kept by the exact rule": 176
+   }
+  ],
+  [
+   "yu",
+   9,
+   {
+    "rows that pass G S H P N": 578,
+    "kept by the shortcut": 529,
+    "kept by the exact rule": 541,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant (a leg has hidden charge)": 8,
+    "of the missing, zeros of the stored list": 0,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 4
+   }
+  ],
+  [
+   "yu",
+   10,
+   {
+    "rows that pass G S H P N": 2030,
+    "kept by the shortcut": 1870,
+    "kept by the exact rule": 1892,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant (a leg has hidden charge)": 22,
+    "of the missing, zeros of the stored list": 0,
+    "kept by the shortcut, outside every invariant": 24,
+    "MISSING in old tables: flagged by the shortcut, inside a true invariant": 24
+   }
+  ]
+ ],
+ "smallest examples (first found): tensor, kind, degree, states (multiplet, component)": [
+  [
+   "A",
+   "extra",
+   9,
+   [
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     16,
+     0
+    ],
+    [
+     16,
+     0
+    ],
+    [
+     47,
+     0
+    ],
+    [
+     78,
+     0
+    ],
+    [
+     84,
+     1
+    ]
+   ]
+  ],
+  [
+   "A",
+   "missing",
+   9,
+   [
+    [
+     4,
+     0
+    ],
+    [
+     16,
+     0
+    ],
+    [
+     32,
+     0
+    ],
+    [
+     51,
+     0
+    ],
+    [
+     54,
+     1
+    ],
+    [
+     64,
+     0
+    ],
+    [
+     83,
+     0
+    ],
+    [
+     89,
+     0
+    ],
+    [
+     89,
+     3
+    ]
+   ]
+  ],
+  [
+   "Ap",
+   "missing",
+   9,
+   [
+    [
+     19,
+     0
+    ],
+    [
+     40,
+     0
+    ],
+    [
+     40,
+     3
+    ],
+    [
+     46,
+     0
+    ],
+    [
+     46,
+     0
+    ],
+    [
+     50,
+     0
+    ],
+    [
+     74,
+     1
+    ],
+    [
+     78,
+     0
+    ],
+    [
+     84,
+     1
+    ]
+   ]
+  ],
+  [
+   "B",
+   "extra",
+   10,
+   [
+    [
+     11,
+     0
+    ],
+    [
+     26,
+     0
+    ],
+    [
+     26,
+     1
+    ],
+    [
+     41,
+     3
+    ],
+    [
+     41,
+     5
+    ],
+    [
+     48,
+     0
+    ],
+    [
+     49,
+     0
+    ],
+    [
+     64,
+     0
+    ],
+    [
+     81,
+     2
+    ],
+    [
+     97,
+     0
+    ]
+   ]
+  ],
+  [
+   "B",
+   "missing",
+   10,
+   [
+    [
+     1,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     14,
+     0
+    ],
+    [
+     16,
+     0
+    ],
+    [
+     29,
+     0
+    ],
+    [
+     41,
+     3
+    ],
+    [
+     42,
+     2
+    ],
+    [
+     49,
+     0
+    ],
+    [
+     89,
+     0
+    ],
+    [
+     89,
+     3
+    ]
+   ]
+  ],
+  [
+   "Bp",
+   "extra",
+   8,
+   [
+    [
+     27,
+     0
+    ],
+    [
+     45,
+     0
+    ],
+    [
+     54,
+     0
+    ],
+    [
+     54,
+     1
+    ],
+    [
+     57,
+     0
+    ],
+    [
+     73,
+     0
+    ],
+    [
+     73,
+     1
+    ],
+    [
+     83,
+     0
+    ]
+   ]
+  ],
+  [
+   "Bp",
+   "missing",
+   9,
+   [
+    [
+     4,
+     0
+    ],
+    [
+     19,
+     0
+    ],
+    [
+     21,
+     0
+    ],
+    [
+     26,
+     0
+    ],
+    [
+     41,
+     1
+    ],
+    [
+     41,
+     5
+    ],
+    [
+     48,
+     0
+    ],
+    [
+     89,
+     2
+    ],
+    [
+     92,
+     1
+    ]
+   ]
+  ],
+  [
+   "F",
+   "extra",
+   10,
+   [
+    [
+     4,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     16,
+     0
+    ],
+    [
+     16,
+     0
+    ],
+    [
+     16,
+     0
+    ],
+    [
+     40,
+     2
+    ],
+    [
+     40,
+     3
+    ],
+    [
+     57,
+     0
+    ],
+    [
+     57,
+     0
+    ],
+    [
+     97,
+     0
+    ]
+   ]
+  ],
+  [
+   "F",
+   "missing",
+   10,
+   [
+    [
+     16,
+     0
+    ],
+    [
+     37,
+     0
+    ],
+    [
+     40,
+     0
+    ],
+    [
+     40,
+     3
+    ],
+    [
+     44,
+     0
+    ],
+    [
+     58,
+     1
+    ],
+    [
+     61,
+     0
+    ],
+    [
+     63,
+     0
+    ],
+    [
+     64,
+     0
+    ],
+    [
+     97,
+     0
+    ]
+   ]
+  ],
+  [
+   "ML",
+   "extra",
+   10,
+   [
+    [
+     4,
+     0
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     26,
+     0
+    ],
+    [
+     42,
+     2
+    ],
+    [
+     49,
+     0
+    ],
+    [
+     52,
+     0
+    ],
+    [
+     52,
+     1
+    ],
+    [
+     83,
+     0
+    ],
+    [
+     89,
+     2
+    ],
+    [
+     89,
+     3
+    ]
+   ]
+  ],
+  [
+   "ML",
+   "missing",
+   10,
+   [
+    [
+     1,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     25,
+     0
+    ],
+    [
+     28,
+     0
+    ],
+    [
+     33,
+     0
+    ],
+    [
+     41,
+     2
+    ],
+    [
+     42,
+     2
+    ],
+    [
+     54,
+     1
+    ],
+    [
+     89,
+     0
+    ],
+    [
+     89,
+     3
+    ]
+   ]
+  ],
+  [
+   "MN",
+   "extra",
+   8,
+   [
+    [
+     4,
+     1
+    ],
+    [
+     20,
+     0
+    ],
+    [
+     26,
+     0
+    ],
+    [
+     26,
+     1
+    ],
+    [
+     42,
+     1
+    ],
+    [
+     82,
+     1
+    ],
+    [
+     82,
+     2
+    ],
+    [
+     96,
+     0
+    ]
+   ]
+  ],
+  [
+   "MN",
+   "missing",
+   8,
+   [
+    [
+     3,
+     0
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     26,
+     0
+    ],
+    [
+     41,
+     1
+    ],
+    [
+     41,
+     5
+    ],
+    [
+     42,
+     2
+    ],
+    [
+     43,
+     0
+    ],
+    [
+     54,
+     1
+    ]
+   ]
+  ],
+  [
+   "MQ",
+   "extra",
+   10,
+   [
+    [
+     4,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     26,
+     0
+    ],
+    [
+     26,
+     2
+    ],
+    [
+     30,
+     0
+    ],
+    [
+     41,
+     4
+    ],
+    [
+     41,
+     5
+    ],
+    [
+     45,
+     0
+    ],
+    [
+     55,
+     0
+    ]
+   ]
+  ],
+  [
+   "MQ",
+   "missing",
+   9,
+   [
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     30,
+     0
+    ],
+    [
+     51,
+     0
+    ],
+    [
+     54,
+     1
+    ],
+    [
+     55,
+     0
+    ],
+    [
+     89,
+     0
+    ],
+    [
+     89,
+     3
+    ]
+   ]
+  ],
+  [
+   "MW3",
+   "extra",
+   9,
+   [
+    [
+     1,
+     0
+    ],
+    [
+     17,
+     0
+    ],
+    [
+     17,
+     0
+    ],
+    [
+     26,
+     0
+    ],
+    [
+     28,
+     1
+    ],
+    [
+     54,
+     0
+    ],
+    [
+     54,
+     1
+    ],
+    [
+     61,
+     0
+    ],
+    [
+     82,
+     2
+    ]
+   ]
+  ],
+  [
+   "Md",
+   "extra",
+   9,
+   [
+    [
+     26,
+     0
+    ],
+    [
+     26,
+     1
+    ],
+    [
+     32,
+     0
+    ],
+    [
+     48,
+     0
+    ],
+    [
+     54,
+     0
+    ],
+    [
+     61,
+     0
+    ],
+    [
+     81,
+     4
+    ],
+    [
+     82,
+     1
+    ],
+    [
+     82,
+     2
+    ]
+   ]
+  ],
+  [
+   "Md",
+   "missing",
+   9,
+   [
+    [
+     26,
+     0
+    ],
+    [
+     27,
+     0
+    ],
+    [
+     32,
+     0
+    ],
+    [
+     45,
+     0
+    ],
+    [
+     50,
+     0
+    ],
+    [
+     81,
+     0
+    ],
+    [
+     81,
+     5
+    ],
+    [
+     82,
+     2
+    ],
+    [
+     85,
+     0
+    ]
+   ]
+  ],
+  [
+   "Me",
+   "extra",
+   10,
+   [
+    [
+     4,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     26,
+     0
+    ],
+    [
+     26,
+     2
+    ],
+    [
+     36,
+     0
+    ],
+    [
+     41,
+     4
+    ],
+    [
+     41,
+     5
+    ],
+    [
+     84,
+     1
+    ]
+   ]
+  ],
+  [
+   "Me",
+   "missing",
+   9,
+   [
+    [
+     4,
+     0
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     36,
+     0
+    ],
+    [
+     51,
+     0
+    ],
+    [
+     54,
+     1
+    ],
+    [
+     83,
+     0
+    ],
+    [
+     84,
+     1
+    ],
+    [
+     89,
+     0
+    ],
+    [
+     89,
+     3
+    ]
+   ]
+  ],
+  [
+   "Moctet",
+   "extra",
+   9,
+   [
+    [
+     1,
+     0
+    ],
+    [
+     15,
+     0
+    ],
+    [
+     15,
+     0
+    ],
+    [
+     26,
+     0
+    ],
+    [
+     28,
+     1
+    ],
+    [
+     54,
+     0
+    ],
+    [
+     54,
+     1
+    ],
+    [
+     61,
+     0
+    ],
+    [
+     82,
+     2
+    ]
+   ]
+  ],
+  [
+   "R",
+   "extra",
+   10,
+   [
+    [
+     19,
+     0
+    ],
+    [
+     19,
+     0
+    ],
+    [
+     40,
+     0
+    ],
+    [
+     40,
+     2
+    ],
+    [
+     46,
+     0
+    ],
+    [
+     77,
+     0
+    ],
+    [
+     84,
+     1
+    ],
+    [
+     90,
+     1
+    ],
+    [
+     92,
+     1
+    ],
+    [
+     94,
+     0
+    ]
+   ]
+  ],
+  [
+   "R",
+   "missing",
+   10,
+   [
+    [
+     18,
+     1
+    ],
+    [
+     19,
+     0
+    ],
+    [
+     40,
+     0
+    ],
+    [
+     40,
+     3
+    ],
+    [
+     46,
+     0
+    ],
+    [
+     73,
+     0
+    ],
+    [
+     84,
+     1
+    ],
+    [
+     90,
+     0
+    ],
+    [
+     92,
+     1
+    ],
+    [
+     94,
+     0
+    ]
+   ]
+  ],
+  [
+   "W",
+   "extra",
+   8,
+   [
+    [
+     11,
+     0
+    ],
+    [
+     26,
+     0
+    ],
+    [
+     26,
+     1
+    ],
+    [
+     40,
+     2
+    ],
+    [
+     42,
+     1
+    ],
+    [
+     82,
+     1
+    ],
+    [
+     82,
+     2
+    ],
+    [
+     90,
+     1
+    ]
+   ]
+  ],
+  [
+   "W",
+   "missing",
+   6,
+   [
+    [
+     2,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     40,
+     0
+    ],
+    [
+     40,
+     3
+    ],
+    [
+     61,
+     0
+    ],
+    [
+     82,
+     2
+    ]
+   ]
+  ],
+  [
+   "yd",
+   "extra",
+   10,
+   [
+    [
+     4,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     16,
+     0
+    ],
+    [
+     25,
+     0
+    ],
+    [
+     26,
+     0
+    ],
+    [
+     26,
+     2
+    ],
+    [
+     41,
+     4
+    ],
+    [
+     41,
+     5
+    ],
+    [
+     67,
+     0
+    ]
+   ]
+  ],
+  [
+   "yd",
+   "missing",
+   9,
+   [
+    [
+     4,
+     0
+    ],
+    [
+     16,
+     0
+    ],
+    [
+     25,
+     0
+    ],
+    [
+     51,
+     0
+    ],
+    [
+     54,
+     1
+    ],
+    [
+     67,
+     0
+    ],
+    [
+     83,
+     0
+    ],
+    [
+     89,
+     0
+    ],
+    [
+     89,
+     3
+    ]
+   ]
+  ],
+  [
+   "ye",
+   "extra",
+   10,
+   [
+    [
+     4,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     14,
+     0
+    ],
+    [
+     25,
+     0
+    ],
+    [
+     26,
+     0
+    ],
+    [
+     26,
+     2
+    ],
+    [
+     41,
+     4
+    ],
+    [
+     41,
+     5
+    ],
+    [
+     77,
+     0
+    ]
+   ]
+  ],
+  [
+   "ye",
+   "missing",
+   10,
+   [
+    [
+     4,
+     0
+    ],
+    [
+     14,
+     0
+    ],
+    [
+     51,
+     0
+    ],
+    [
+     52,
+     0
+    ],
+    [
+     54,
+     1
+    ],
+    [
+     74,
+     1
+    ],
+    [
+     83,
+     0
+    ],
+    [
+     83,
+     0
+    ],
+    [
+     89,
+     0
+    ],
+    [
+     89,
+     3
+    ]
+   ]
+  ],
+  [
+   "yn",
+   "missing",
+   8,
+   [
+    [
+     1,
+     0
+    ],
+    [
+     14,
+     0
+    ],
+    [
+     20,
+     0
+    ],
+    [
+     33,
+     0
+    ],
+    [
+     49,
+     0
+    ],
+    [
+     83,
+     0
+    ],
+    [
+     89,
+     0
+    ],
+    [
+     89,
+     3
+    ]
+   ]
+  ],
+  [
+   "yu",
+   "extra",
+   10,
+   [
+    [
+     4,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     19,
+     0
+    ],
+    [
+     26,
+     0
+    ],
+    [
+     26,
+     2
+    ],
+    [
+     33,
+     0
+    ],
+    [
+     41,
+     4
+    ],
+    [
+     41,
+     5
+    ],
+    [
+     64,
+     0
+    ]
+   ]
+  ],
+  [
+   "yu",
+   "missing",
+   9,
+   [
+    [
+     16,
+     0
+    ],
+    [
+     40,
+     0
+    ],
+    [
+     40,
+     3
+    ],
+    [
+     44,
+     0
+    ],
+    [
+     46,
+     0
+    ],
+    [
+     52,
+     1
+    ],
+    [
+     61,
+     0
+    ],
+    [
+     73,
+     0
+    ],
+    [
+     84,
+     1
+    ]
+   ]
+  ]
+ ],
+ "hidden group": {
+  "simple roots": 5,
+  "blocks computed": 6504,
+  "largest block": 1296
+ },
+ "seconds": 63
+}

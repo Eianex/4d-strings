@@ -655,6 +655,7 @@ class Count:
         """law None: both laws, as count does: {"A": [...], "B": [...]}. law "A" or "B": that law only, draw number offset: one dict."""
         self.store.clear()
         self.one, self.exact, self.calls = law, exact, 0
+        s.load_tensors(self.cert_path, self.out)                             # loaded once, before the generator is replaced: the content draws its hash with it
         if x is not None:
             be.load_points = lambda cert: {next(iter(cert["points"])): x}
         np.random.default_rng = (lambda seed: _Gen(RNG(seed + offset), law)) if law else (lambda seed: RNG(seed + offset))

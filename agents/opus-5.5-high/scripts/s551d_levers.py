@@ -57,7 +57,9 @@ def flat(z, v, tol=1e-9):
     gq = ug[:, sg > 1e-9]
     null = null.T - gq @ (gq.T @ null.T)
     uu, ss, _ = np.linalg.svd(null, full_matrices=False)
-    return uu[:, ss > 1e-8]
+    out = uu[:, ss > 1e-8]
+    out[np.r_[z.off, N + z.off]] = 0                                      # exact zeros on the frozen coordinates: rounding noise there would switch the fields on
+    return out
 
 
 def logm(ms, v, co):
@@ -143,7 +145,7 @@ def descend(z, ms, fa, v, co, jmin, iters, rng):
             d = b @ rng.normal(size=b.shape[1])
             trial = [(10 ** rng.uniform(-4, -1), d / np.linalg.norm(d))]
         for sz, d in trial:
-            w, _, ok = z.solve(v + sz * (d[:N] + 1j * d[N:]), tol=1e-13, iters=20)
+            w, _, ok = z.solve(v + sz * (d[:N] + 1j * d[N:]), tol=2e-15, iters=25)
             if not ok or np.abs(w).max() > u.BOUND:
                 continue
             g, g2, _ = objective(ms, fa, w, co, jmin)
@@ -268,6 +270,52 @@ def neutral(cert_path, out, dest, draws="6"):
     res["massless N protected by the unbroken U(1), at every order: |N+ - N-|"] = abs(npl - nmi)
     # the broken U(1) directions do not act on the odd states: their Goldstones are combinations of the even fields that have vevs
     res["do the broken U(1) generators act on odd neutral states at the vacuum"] = "no: a U(1) generator maps a vev to itself times its charge, an even field; only the odd hidden roots map vevs to odd states"
+    # the two charge sectors separately, 40 digits, own draw of the coefficients (seed 7830 + law): singular values and the coupling L H_u N of the lightest states
+    with gzip.open(Path(out) / "check_terms.json.gz", "rt", encoding="utf8") as h:
+        r2 = json.load(h)["rows"]
+    tab, fa_, v = s.exact_table(), np.array(f62), z.v0
+    shy = tuple(len(a) for a in l2["yn"])
+    qi = np.round(qn).astype(int)
+    res["sectors"] = {}
+    for law in ("A", "B"):
+        rng = u.RNG(7830 + (law == "B"))
+        m, y, bad = np.zeros((len(n_states),) * 2, complex), np.zeros(shy, complex), 0
+        for n, e, k, _fl, kp, row in r2:
+            if n not in ("MN", "yn") or not kp or (2 if n == "MN" else 3) + k > 7:
+                continue
+            val = np.prod(v[row]) if row else 1.0
+            idx = np.unravel_index(e, m.shape if n == "MN" else shy)
+            st = tuple(sorted(([n_states[idx[0]], n_states[idx[1]]] if n == "MN" else [l2["yn"][a][t_][1] for a, t_ in enumerate(idx)]) + fa_[row].tolist()))
+            if (2 if n == "MN" else 3) + k <= 4:
+                co = tab.get(st, 0.0)
+                if abs(co) < 1e-9:
+                    continue
+            else:
+                u1, ph = rng.uniform(), rng.uniform(0, 2 * np.pi)
+                co = (0.5 + u1 if law == "A" else 3.0 ** (2 * u1 - 1)) * np.exp(1j * ph)
+            if n == "MN":
+                bad += int(val != 0 and qi[idx[0]] + qi[idx[1]] != 0)
+                m[idx] += co * val
+            else:
+                bad += int(val != 0 and qi[idx[2]] != 0)
+                y[idx] += co * val
+        m = m + m.T
+        sec_out = {"terms that are on and violate the U(1) charge": bad}
+        mp_ = u.mp
+        mp_.mp.dps = 40
+        for tag, sec in (("neutral", np.flatnonzero(qi == 0)), ("charged", np.flatnonzero(qi != 0))):
+            g = gold[:, sec]
+            g = g[np.abs(g).max(1) > 1e-12]
+            rg = int(np.linalg.matrix_rank(g, 1e-9))
+            pn = np.linalg.svd(g.conj())[2][rg:].conj().T
+            pm = mp_.matrix(pn.tolist())
+            _, sv_, vv = mp_.svd_c(pm.T * mp_.matrix(m[np.ix_(sec, sec)].tolist()) * pm)
+            svf = [float(t_) for t_ in sv_]
+            vn = np.array([[complex(vv[i, j]) for j in range(vv.cols)] for i in range(vv.rows)])
+            sec_out[tag] = {"physical states (eaten removed)": int(pn.shape[1]), "least singular values, string units": svf[-6:][::-1],
+                            "largest |L H_u N| of the five lightest": [float(np.abs(np.einsum("abc,c->ab", y[:, :, sec], pn @ vn[-k].conj())).max()) for k in range(1, 6)]}
+        res["sectors"][law] = sec_out
+        say("sectors", law, json.dumps(sec_out))
     cnt = u.Count(cert_path, out)
     res["laws"] = {}
     for law in ("A", "B"):

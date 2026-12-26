@@ -15,7 +15,7 @@ Los criterios se subieron antes de calcular (primer commit de la rama) y están 
    todos los términos cúbicos permitidos he encontrado ceros en **seis**. Queda aparte un SU(3)_Z oculto sin materia cargada salvo un adjunto.
 5. **La mejor es una que el informe anterior no podía ver: color = diagonal de Y₁ e Y₃ (conjugado).** Niveles (2, 2, 10/3), k_Y/k₂ = 5/3,
    ningún estado con carga fraccionaria. En el punto genérico quedan **exactamente tres Q y tres uᶜ, sin parejas de más**, y sobran 3 parejas d,
-   3 parejas e, 5 a 8 dobletes leptónicos emparejados, 2 octetes y un triplete débil. Refinado con un segundo código: V = 4·10⁻¹²⁶.
+   3 parejas e, 8 parejas de dobletes leptónicos (6 o 12 en algún punto; ahí van incluidos los Higgs), 2 octetes y un triplete débil. Refinado con un segundo código: V = 4·10⁻¹²⁶.
 6. **Se lee como trinificación con familia gauge.** Tras encender A, color = Y₁+Ȳ₃, izquierda = X₃, derecha = X₁, y **las tres familias son
    el triplete de X₂**: toda la materia ligera de color es el multiplete D₁ entero (Q y D) y el D₃ entero (uᶜ y dᶜ), un ejemplar de cada uno.
 7. **Lo que no sale.** No hay Yukawa del top a orden cúbico en ninguno de los puntos leídos (lo primero permitido es grado 5 en la mejor,
@@ -103,7 +103,7 @@ Quedan sin masa a orden cúbico: 3 Q, 3 uᶜ, 6 dᶜ + 3 D, 6 eᶜ + 3 E, 11 L +
 | familias netas | 3 | derivado, dadas las elecciones; en esta lectura es la dimensión de SU(3)_X₂ |
 | parejas Q y uᶜ de más | ninguna | calculado |
 | pareja d D | sin masa a orden cúbico; permitida a grado 5: D₁D₃ · A B₃ E₂ | regla de selección |
-| parejas e E y L H | hay términos cúbicos (B₃C P; B₁B₂B₃), que ya dan masa a parte; quedan 3 y 5 a 8 parejas | calculado |
+| parejas e E y L H | hay términos cúbicos (B₃C P; B₁B₂B₃), que ya dan masa a parte; quedan 3 y 8 parejas (6 y 12 en dos puntos) | calculado |
 | Yukawa del top | **cero a orden cúbico**; permitida a grado 5: D₁D₃B₂ · A E₂ | calculado; regla |
 | Yukawa de abajo | mismo grado y misma forma (D₁D₃B₃ · A E₂): no distingue por reglas arriba de abajo ni L de H_d | regla |
 | protón, dimensión 4 | QdL a grado 5; u d d y Q Q D no antes de grado 6 | regla |

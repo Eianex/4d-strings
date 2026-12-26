@@ -2,6 +2,8 @@
 """Masses and Yukawas with coefficients that respect the whole hidden group (task sym-coefficients); the invariants come from sym_invariants.py.
 
 ranks  POINT OUT.json [SEEDS]   every mass matrix and Yukawa at the point in 50 digits, the published draw as it was (component by component) and made symmetric (nearest combination of invariants)
+filling CERT DIR LAW N OUT.gz   a filling of the second program (s551d_checks.count), all tensors
+thirteen POINT OUT.json DRAWS  checks 3 to 13 of 551D40AD725A as drawn and with invariant coefficients
 aligned OUT.json CERT ...      B565D9970A05: the exact alignment of the doublets of one hidden SU(2) at the stored vacua, and the masses that no selection rule allows after one rotation
 lowest OUT.json                the same model: the order at which those masses can appear
 w      POINT                   is the stored W a restriction of invariants of the whole group? Family by family: misfit of its coefficients; F at the point with the nearest admissible W
@@ -258,6 +260,111 @@ def ranks(point, out, seeds=3, laws=""):
             json.dump(res, open(out, "w"), indent=0, default=float)
 
 
+def filling(cert, folder, law, number, out):
+    """The filling (LAW, NUMBER) of s551d_checks.count for every tensor, keyed by states; FOLDER: its files of terms. The exact terms are left out (they are in the table)."""
+    import s551d_second as sd
+
+    f62 = [int(i) for i in sd.bt.setup(cert)[2]]
+    both = [json.load(gzip.open(f"{folder}/{q}.json.gz", "rt")) for q in ("tensor_terms", "check_terms")]
+    rng, got = np.random.default_rng(7740 + int(number)), []
+    for t in both:                                                       # the same calls in the same order as s551d_checks.count
+        u, ph = rng.uniform(0, 1, len(t["rows"])), rng.uniform(0, 2 * np.pi, len(t["rows"]))
+        co = (0.5 + u if law == "A" else 3.0 ** (2 * u - 1)) * np.exp(1j * ph)
+        for z, r in zip(co, t["rows"], strict=True):
+            lg = t["legs"][r[0]]
+            got.append([r[0], [int(lg[a][i][1]) for a, i in enumerate(np.unravel_index(r[1], [len(q) for q in lg]))], sorted(f62[i] for i in r[-1]), z.real, z.imag])
+    with gzip.open(out, "wt") as h:
+        json.dump({"law": law, "draw": int(number), "terms": got}, h)
+    print(len(got), "terms")
+
+
+def placed(s, file):
+    """A file of filling() on the rows of the table (exact terms from the table), and what found no place."""
+    d, c, n = s.d, np.zeros(len(s.d["ten"]), np.clongdouble), s.d["n"]
+    legs = {t: s.legs(t) for t in d["names"]}
+    ids = [int(i) for i in d["ids"]]
+    at = {}
+    for r in range(len(d["ten"])):
+        t = d["names"][d["ten"][r]]
+        if t != "W":
+            st = [legs[t][a][i] for a, i in enumerate(np.unravel_index(d["ent"][r], d["shape"][t]))]
+            if t in ("A", "F", "MN"):
+                st = sorted(st[: 2 if t != "F" else 3]) + st[2 if t != "F" else 3:]
+            at[t, tuple(int(i) for i in st), tuple(sorted(ids[a] for a in d["pos"][r] if a < n))] = r
+    lost = {}
+    used = set()
+    for t, st, v, x, y in json.load(gzip.open(file, "rt"))["terms"]:
+        if t in ("A", "F", "MN"):
+            st = sorted(st[: 2 if t != "F" else 3]) + st[2 if t != "F" else 3:]
+        r = at.get((t, tuple(st), tuple(v)))
+        if r is None:
+            if len(st) + len(v) <= s.k:
+                lost[t] = lost.get(t, 0) + 1
+        else:
+            c[r] = complex(x, y)
+            used.add(r)
+    deg = np.array([len(legs[d["names"][t]]) if t else 0 for t in d["ten"]]) + (d["pos"] < n).sum(1)
+    for r, z in s.exact.items():
+        c[r] = z
+    c[deg > s.k] = 0
+    need = {}
+    for r in live(s):
+        if d["ten"][r] and r not in used and r not in s.exact and deg[r] <= s.k:
+            need[d["names"][d["ten"][r]]] = need.get(d["names"][d["ten"][r]], 0) + 1
+    print("filling: terms placed", len(used), "without a row of the table, by tensor", lost, "| live rows without a number", need, flush=True)
+    return c
+
+
+def thirteen(point, out, *draws):
+    """Checks 3 to 13 (ten items) of 551D40AD725A in multiprecision, as drawn and with invariant coefficients. DRAWS: A:100, B:101 (this code) or a file of filling()."""
+    import a2cubed_b8_walk as bw  # noqa: F401
+    import b565_degree9_three as th
+    import climb_551d as cl
+    import s551d_checks as sk
+
+    mp.mp.dps = 50
+    rm.ZERO = mp.mpf("1e-25")                                            # the invariants are exact to 1e-31
+    s = Model(point)
+    sk.FMS = 10 ** np.arange(3.4, 12.01, 0.2)                            # the grid of 551d-joint
+    fams, f0 = list(s.sym.families(s.k, live(s))), sk.base_grid(2)
+    rm.Terms.tensors = lambda self, c: gr.tensors(self.d, self.y_, c, [q for q in self.d["names"] if q != "W"], self.cache_)
+    tm = rm.Terms(s.d, s.p, s.y)
+    tm.y_, tm.cache_ = s.y, {}
+    rm.cd.K = s.k
+    res = {"point": point, "items": list(rm.cd.ITEMS), "draws": {}}
+    for z in draws:
+        if ":" in z:
+            c0 = draw(s, z[0], int(z[2:]))
+        else:
+            c0 = placed(s, z)
+        c1, st = symmetric(s, c0, fams)
+        row = {"statistics": st}
+        for tag, c in (("before", c0), ("after", c1)):
+            for thr in (False, True):
+                cl.thresholds(thr)
+                th.STORE["c", 0, s.k] = c
+                q = rm.measure(s.d, s.p, tm, s.y, s.k, 0, nu=not thr)
+                if not thr:
+                    ne = q.pop("neutral")
+                    q["neutral"] = {k: ne[k] for k in ("N without mass", "light states eV", "seesaw alone eV", "Dirac with the massless N, eV", "lightest N with mass, GeV (pivot)", "eaten")}
+                    it = rm.cd.items(q)
+                    pairs = {t: 10.0 ** np.array(v) for t, v in q["log pair masses GeV"].items()}
+                    two, ms = sk.chosen_two(f0, pairs), 10 ** (min(max(q["dim 5"], 9.0), 12.0) - 1e-9)
+                    given = float(sk.miss_grid(f0, pairs)[:, sk.FMS >= ms].min())      # masses as generated, m_S at least what proton dimension 5 asks (count of 551d-joint)
+                    row[tag] = {"items": it, "of thirteen": sum(it) + 2, "forces of the second program, octet and W3 chosen (miss, log10 octet, W3, x, m_S)": two, "forces of the second program, masses as generated": given,
+                                "of thirteen, masses as generated": sum(it) + 2 - it[1] + (given <= 0.5), "13 with the stricter rule": rm.cn.passes(ne), "numbers": q}
+                else:
+                    row[tag] |= {"forces, octet and W3 chosen, with string thresholds": q["forces, octet and W3 chosen"]}
+            cl.thresholds(False)
+            q = row[tag]["numbers"]
+            print(z, tag, row[tag]["of thirteen"], dict(zip([i.split()[0] for i in res["items"]], [int(i) for i in row[tag]["items"]], strict=True)),
+                  {k: float(f"{q[k]:.3g}") for k in ("mu GeV", "forces, octet and W3 chosen", "dim 5", "dim 6", "least coloured GeV", "least colourless GeV", "y_t", "charm/top", "up/top", "bottom/top", "tau/bottom", "mu/tau", "e/tau")},
+                  "| masses as generated", row[tag]["of thirteen, masses as generated"], round(row[tag]["forces of the second program, masses as generated"], 3), "| chosen", np.round(row[tag]["forces of the second program, octet and W3 chosen (miss, log10 octet, W3, x, m_S)"], 2).tolist(), "thr", round(row[tag]["forces, octet and W3 chosen, with string thresholds"], 2), "massless N", q["neutral"]["N without mass"], "Dirac eV", max(q["neutral"]["Dirac with the massless N, eV"], default=0), "seesaw", q["neutral"]["seesaw alone eV"][-1], flush=True)
+        res["draws"][z.split("/")[-1]] = row
+        json.dump(res, open(out, "w"), indent=0, default=float)
+    cl.law("A")
+
+
 def series(g, a, v, t, up):
     """exp(t E_a) v (up) or exp(t F_a) v on vectors {state: number}, with the entries of the frame; nilpotent, exact."""
     ent = {i: mp.mpf(int(np.sign(x))) * mp.sqrt(g.sq[a][i]) for i, x in g.coef[a].items()}
@@ -352,4 +459,4 @@ def lowest(out="", seconds=60):
 
 
 if __name__ == "__main__":
-    {f.__name__: f for f in (w, ranks, aligned, lowest)}[sys.argv[1]](*sys.argv[2:])
+    {f.__name__: f for f in (w, ranks, aligned, lowest, filling, thirteen)}[sys.argv[1]](*sys.argv[2:])

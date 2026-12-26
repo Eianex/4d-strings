@@ -8,6 +8,7 @@ m1 X.pkl CERT.json.gz NAME OUT.json [DRAWS] [LAWS] [VEVS.json]    551D40AD725A: 
                                       invariant (true g, and the N N coefficients of the draw made invariant under the odd hidden roots)
 blocks X.pkl CERT NAME [LAW SEED]                     the N N matrix block by block, as drawn and made invariant
 filling CERT DIR LAW DRAW OUT.json.gz                 a filling of s551d_checks.count (DIR: its folder of terms), to be given to m1 as LAWS
+table OUT.json M1.json ...                          the outputs of m1 in short form
 pairs T.pkl CERT.json.gz NAME OUT.json [DRAWS]        C14C91A0588D and B565D9970A05 class 18: the e and N Nbar blocks with their eaten pairs, the same way
 Invariance: for a root E that is odd under the matter parity, W = W0(phi) + N^T M(phi) N / 2 + ... is invariant to first order in N iff M(phi) (E phi) + E^T grad W0(phi) = 0 as a
 polynomial. The programs drew M without it; `Tie` moves the drawn coefficients the least distance that makes it hold (integer equations, residual in 113 bits).
@@ -555,5 +556,17 @@ def pairs(path, cert, name, out, draws=4):
         json.dump(res, open(out, "w"), indent=0, default=float)
 
 
+def table(dest, *files):
+    """The outputs of m1 in short form: per draw and version, N without mass, Dirac masses, seesaw, lightest massive N, largest |M g| / |M| |g|, check 13."""
+    out = {}
+    for f in files:
+        d = json.load(open(f))
+        out[os.path.basename(f)[:-5]] = {"point": d["point"], "degree": d["degree"], "eaten": d["Goldstone vectors on the odd N"], "draws": {
+            os.path.basename(s): {k: {"N without mass": r[k]["N without mass"], "Dirac eV": [float(f"{z:.4g}") for z in r[k]["Dirac eV"]], "light eV": [float(f"{z:.4g}") for z in r[k]["light eV"]], "seesaw eV": [float(f"{z:.3g}") for z in r[k]["seesaw eV"]],
+                      "lightest massive N GeV": r[k]["lightest massive N GeV"], "|M g|": float(f"{max(r[k]['|M g| / |M| |g|']):.2g}"), "13": r[k]["13"]} for k in ("published", "complement", "drawn", "invariant")} for s, r in d["draws"].items()}}
+    with open(dest, "w") as h:
+        json.dump(out, h, indent=0)
+
+
 if __name__ == "__main__":
-    {f.__name__: f for f in (toy, programs, m1, blocks, filling, pairs)}[sys.argv[1]](*sys.argv[2:])
+    {f.__name__: f for f in (toy, programs, m1, blocks, filling, pairs, table)}[sys.argv[1]](*sys.argv[2:])

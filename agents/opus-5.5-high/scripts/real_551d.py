@@ -7,6 +7,7 @@ with the hidden invariance kept. VARIANT: Z0, Z+, Z- (tenth coefficient zero; th
 central value 0.0006, +2 sigma, -2 sigma, the nine as before). WDRAW: A0 = the draw of the certificate (seed 1, high 1002, law A); A<seed> = law A (moduli
 uniform in 0.5 to 1.5); B<seed> = law B (moduli log-uniform in 1/3 to 3); free phase.
 
+old     X.pkl OUT.jsonl                            the old stored point as a zero of the drawn W (variant D0: nothing computed put in), for controls
 seven   X.pkl OUT.jsonl VARIANTS WDRAWS [STARTS]   zeros of degree 7 from the stored point with (112,0) off, with (69,0) off, as it is (38 on) and with random
                                                    off fields put on; each certified in 113 bits (finish_quad) with the cost of 551d-chosen
 carry   X.pkl POINTS.jsonl TAG OUT.jsonl VARIANTS [WDRAWS]   a certified zero followed to other variants (same draw) and other draws (same variant)
@@ -75,6 +76,9 @@ def build(path, variant="Z0", wdraw="A0", k=7, show=True):
         d, m, p = SETUP(path, 1, 1002, k) if wdraw == "A0" else SETUP(path, seed, None, k)
     finally:
         ZS.coefficient = old
+    if variant == "D0":                                                  # the drawn W of the old certificate, untouched (controls at the old stored point)
+        cl.law(lw)
+        return d, m, p
     x, c = np.asarray(m.x), np.asarray(m.c).copy()
     gone = {tuple(r) for r in json.load(open(DATA / "structure_551d_zeros.json"))["zero monomials (exponents of the 62 fields)"]}
     val = five(d, variant)
@@ -93,6 +97,46 @@ def build(path, variant="Z0", wdraw="A0", k=7, show=True):
         print(f"W_R {variant} {wdraw} degree {k}: monomials {len(m.x)} by degree {[int((m.x.sum(1) == j).sum()) for j in range(3, k + 1)]}, taken out {int((~keep).sum())}, computed put in {put},"
               f" hidden invariance: largest change of a coefficient by the projection {float(np.abs(z - m.c).max()):.1e}", flush=True)
     return d, m, p
+
+
+def clean(m, v, show=True):
+    """On a support that leaves U(1) directions unbroken, D = 0 needs xi to vanish along them. Three entries of the stored xi are rounding noise (1e-17 instead of 0):
+    the part of xi along the unbroken directions is removed if it is below 1e-13 (otherwise the support has no D-flat point and this stops). Returns the directions."""
+    q = np.asarray(m.Q)[v != 0]
+    s, vt = np.linalg.svd(q)[1:]
+    null = vt[int((s > 1e-9 * s[0]).sum()):]
+    xi = np.array(m.xi, float)
+    for u in null:
+        c = float(u @ xi)
+        assert abs(c) < 1e-13, ("xi does not vanish along an unbroken U(1)", c)
+        xi = xi - c * u
+    if len(null) and show:
+        print(f"    unbroken U(1) directions on this support: {len(null)}; xi along them before the projection: {[float(u @ np.asarray(m.xi)) for u in null]}", flush=True)
+    m.xi = xi
+    return null
+
+
+def finish(d, m, p, x, k, tag, h, extra):
+    """b565_degree9_solve.finish_quad; on a support with an unbroken U(1) the 113-bit code cannot work (Q is a rounded orthonormal basis, so the rank of the support
+    is 14 by rounding): the double-precision zero is written and its certificate is the one of real_551d_mp.cert, which uses the integer charges."""
+    free = clean(m, x, False)
+    if not len(free):
+        return so.finish_quad(d, m, p, x, k, tag, h, extra)
+    so.lm(m, x, k, steps=0)
+    e = float(np.abs(tz.system(m, x, k)[0]).max())
+    V = float((m.residual(np.r_[x.real, x.imag], k)[0] ** 2).sum())
+    a, b = m.broken(x)
+    rec = {"tag": tag, "degree": k, "V": V, "relative residual": e, "relative residual of D": None, "on": int((x != 0).sum()), "generators": [a, b], "U(1) rank": int(np.linalg.matrix_rank(m.Q[x != 0], 1e-8)),
+           "largest vev": float(np.abs(x).max()), "least vev": float(np.abs(x[x != 0]).min()), "solved": bool(e < 1e-9), "certified in 113 bits": False, "unbroken U(1) directions": len(free), **extra}
+    if rec["solved"]:
+        rec["numbers"] = so.numbers(d, m, p, x, k, 1e-30)
+        rec["v"] = [[z.real, z.imag] for z in x.tolist()]
+    cd.write(h, rec)
+    print("   ", tag, f"double precision only: V {V:.0e} relative {e:.0e} on {rec['on']} gen {a}/{b}", "zero in double precision, one U(1) unbroken" if rec["solved"] else "not a zero", flush=True)
+    return rec
+
+
+FORCED = ["(69, 0)", "(76, 2)", "(59, 2)", "(27, 2)"]                     # with (69,0) off the D equations force the other three to zero (linear programs, exact xi)
 
 
 def stored(d):
@@ -114,7 +158,7 @@ def seven(path, out, variants, wdraws, starts=4, k=7):
                 cd.K = k
                 v0, keys, at = stored(d)
                 rng = np.random.default_rng(77)
-                kinds = [("112 off", ["(112, 0)"]), ("69 off", ["(69, 0)"]), ("38 on", [])]
+                kinds = [("112 off", ["(112, 0)"]), ("69+3 off", FORCED), ("38 on", [])]
                 for s in range(int(starts)):
                     name, off = kinds[s % 3] if s < 3 else (f"112 off, off fields on {s}", ["(112, 0)"])
                     if name == "38 on" and variant[0] == "Z":
@@ -128,6 +172,8 @@ def seven(path, out, variants, wdraws, starts=4, k=7):
                         pick = rng.choice(z, rng.integers(2, 8), replace=False)
                         v[pick] = 10 ** rng.uniform(-5, -3, len(pick)) * np.exp(2j * np.pi * rng.random(len(pick)))
                     t0 = time.time()
+                    m.xi = np.asarray(d["xi"], float).copy()
+                    clean(m, v)
                     x, e, gone, put, left = cs.zero(m, v, k, rng, log=print)
                     tag = f"real {variant} {wdraw} degree {k} | {name}"
                     extra = {"variant": variant, "wdraw": wdraw, "start": name, "switched off by the solver": [keys[i] for i in gone], "switched on by the solver": [keys[i] for i in put],
@@ -137,11 +183,20 @@ def seven(path, out, variants, wdraws, starts=4, k=7):
                     if not (e < 1e-8 and np.abs(x).max() < 0.6):
                         cd.write(h, {"tag": tag, "degree": k, "solved": False, "misfit": e, "left": [[keys[i], z] for i, z in left], "on": int((x != 0).sum()), **extra})
                         continue
-                    rec = so.finish_quad(d, m, p, x, k, tag, h, extra)
+                    rec = finish(d, m, p, x, k, tag, h, extra)
                     if rec["solved"]:
                         c = cd.cost(d, p, np.array([complex(*a) for a in rec["v"]]))
                         cd.write(h, {"tag": tag + " | cost", "cost": c[0], "parts": c[1], "brief": cd.brief(c[2])})
                         print("    cost", round(c[0], 2), c[1], json.dumps(cd.brief(c[2])), flush=True)
+
+
+def old(path, out):
+    """The old stored point as a record of the drawn W (variant D0), for the controls of real_551d_mp.py."""
+    d, m, p = build(path, "D0", "A0", 7)
+    v0, _, _ = stored(d)
+    cd.K = 7
+    with open(out, "a", encoding="utf8") as h:
+        so.finish_quad(d, m, p, v0, 7, "old stored point, drawn W", h, {"variant": "D0", "wdraw": "A0", "start": "stored"})
 
 
 def find(points, tag):
@@ -155,12 +210,19 @@ def descend(path, points, tag, seconds, out, nseeds=12):
     r, v = find(points, tag)
     k = r["degree"]
     old_setup, old_load = cs.setup, cd.load
-    cs.setup = lambda path, seed, high, kk: build(path, r["variant"], r["wdraw"], kk)
+    def setup(path, seed, high, kk):
+        d, m, p = build(path, r["variant"], r["wdraw"], kk)
+        clean(m, v)
+        return d, m, p
+
+    old_cert = cd.certify
+    cs.setup = setup
     cd.load = lambda points, tag: (r | {"seed": 0, "high": 0}, v)
+    cd.certify = lambda d, m, p, x, tag, h, extra: finish(d, m, p, x, cd.K, tag, h, extra)
     try:
         cd.descend(path, points, tag, seconds, out, k, nseeds)
     finally:
-        cs.setup, cd.load = old_setup, old_load
+        cs.setup, cd.load, cd.certify = old_setup, old_load, old_cert
     rows = [json.loads(z) for z in open(out, encoding="utf8")]
     last = max(i for i, z in enumerate(rows) if z.get("solved") is not None and "joint descent" in z["tag"])
     rows[last] |= {"variant": r["variant"], "wdraw": r["wdraw"], "start": r["start"]}
@@ -176,6 +238,7 @@ def climb(path, points, tag, out, ktop=10):
     with open(out, "a", encoding="utf8") as h:
         for k in range(r["degree"] + 1, int(ktop) + 1):
             d, m, p = build(path, r["variant"], r["wdraw"], k)
+            clean(m, x)
             cd.K = k
             keys = [str(a) for a in d["keys"]]
             xs = np.asarray(m.x)
@@ -190,7 +253,8 @@ def climb(path, points, tag, out, ktop=10):
             if not (e < 1e-8 and np.abs(x).max() < 0.6):
                 cd.write(h, {"tag": name, "degree": k, "solved": False, "misfit": e, "left": [[keys[i], z] for i, z in left], "on": int((x != 0).sum()), **extra})
                 break
-            rec = so.finish_quad(d, m, p, x, k, name, h, extra)
+            m.xi = np.asarray(d["xi"], float).copy()
+            rec = finish(d, m, p, x, k, name, h, extra)
             if not rec["solved"]:
                 break
             x = np.array([complex(*z) for z in rec["v"]])
@@ -208,6 +272,7 @@ def carry(path, points, tag, out, variants, wdraws=""):
     with open(out, "a", encoding="utf8") as h:
         for variant, wdraw in todo:
             d, m, p = build(path, variant, wdraw, k)
+            clean(m, v)
             cd.K = k
             keys = [str(a) for a in d["keys"]]
             x, e, gone, put, left = cs.zero(m, v, k, rng)
@@ -218,7 +283,7 @@ def carry(path, points, tag, out, variants, wdraws=""):
             if not (e < 1e-8 and np.abs(x).max() < 0.6):
                 cd.write(h, {"tag": name, "degree": k, "solved": False, "misfit": e, "on": int((x != 0).sum()), **extra})
                 continue
-            rec = so.finish_quad(d, m, p, x, k, name, h, extra)
+            rec = finish(d, m, p, x, k, name, h, extra)
             if rec["solved"]:
                 c = cd.cost(d, p, np.array([complex(*a) for a in rec["v"]]))
                 cd.write(h, {"tag": name + " | cost", "cost": c[0], "parts": c[1], "brief": cd.brief(c[2])})
@@ -233,6 +298,7 @@ def support(path, points, tag, out, wdraws, tries=8, variant=None):
     with open(out, "a", encoding="utf8") as h:
         for wdraw in wdraws.split(","):
             d, m, p = build(path, variant or r["variant"], wdraw, k)
+            clean(m, v)
             cd.K = k
             so.lm(m, v, k, steps=0)
             rng, hits, best = np.random.default_rng(int(wdraw[1:]) + 17), 0, None
@@ -255,7 +321,7 @@ def support(path, points, tag, out, wdraws, tries=8, variant=None):
                 cd.write(h, {"tag": name, "degree": k, "solved": False, "tries": int(tries), "variant": variant or r["variant"], "wdraw": wdraw})
                 print(name, "no zero in", tries, "tries", flush=True)
                 continue
-            rec = so.finish_quad(d, m, p, best[1], k, name, h, {"variant": variant or r["variant"], "wdraw": wdraw, "start": f"support of {r['tag']}", "tries": int(tries), "zeros found": hits, "same support": not best[0][0],
+            rec = finish(d, m, p, best[1], k, name, h, {"variant": variant or r["variant"], "wdraw": wdraw, "start": f"support of {r['tag']}", "tries": int(tries), "zeros found": hits, "same support": not best[0][0],
                                                                  "moved from the reference zero": float(np.abs(np.abs(best[1]) - np.abs(v)).max())})
             if rec["solved"]:
                 c = cd.cost(d, p, np.array([complex(*a) for a in rec["v"]]))
@@ -264,4 +330,4 @@ def support(path, points, tag, out, wdraws, tries=8, variant=None):
 
 
 if __name__ == "__main__":
-    {"seven": seven, "descend": descend, "climb": climb, "carry": carry, "support": support}[sys.argv[1]](*sys.argv[2:])
+    {"seven": seven, "old": old, "descend": descend, "climb": climb, "carry": carry, "support": support}[sys.argv[1]](*sys.argv[2:])

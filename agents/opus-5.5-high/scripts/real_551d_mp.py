@@ -56,10 +56,25 @@ def read(t):
     return mp.mpc(mp.mpf(t[0]), mp.mpf(t[1]))
 
 
-class System:
-    """F, D and the hidden-root equations of W cut at degree k, in mpmath. x: exponent rows, c: mp coefficients, q, xi: charges and Fayet-Iliopoulos terms, ops: root matrices."""
+def integer_d(d):
+    """(integer charges of the 62 fields, sum of the integer charges over the whole content, T): the D terms of the table are
+    D_a = sum_A (sum_i q_iA |v_i|^2 + trace_A / 48 pi^2) T_Aa, with Q = q T and xi = -trace T / 48 pi^2 (b565_walk.table). The bracket is exact arithmetic."""
+    c = bk.ce.pr.Vac(d["key"]).ru
+    chol = np.linalg.cholesky(c.g.astype(float))
+    a = c.q / bk.U @ chol
+    lst = np.linalg.lstsq(a[d["ids"]], np.asarray(d["Q"]), rcond=None)[0]   # the basis w of the table, recovered from Q = a w (a w is unique on the span of the singlets)
+    T = chol @ lst / bk.U
+    q, tr = np.asarray(c.q)[d["ids"]].astype(int), np.asarray(c.q).sum(0).astype(int)
+    assert np.abs(q @ T - np.asarray(d["Q"])).max() < 1e-12 and np.abs(-(tr @ T) / 48 / np.pi**2 - np.asarray(d["xi"])).max() < 1e-12
+    return q, tr, T
 
-    def __init__(self, x, c, q, xi, ops):
+
+class System:
+    """F, D and the hidden-root equations of W cut at degree k, in mpmath. x: exponent rows, c: mp coefficients, q, xi: charges and Fayet-Iliopoulos terms, ops: root matrices.
+    If `integer` = (integer charges, trace, T) is given, the D terms are computed from the integers (exact), which is needed when a U(1) stays unbroken."""
+
+    def __init__(self, x, c, q, xi, ops, integer=None):
+        self.integer = integer
         self.x, self.c, self.n = [np.flatnonzero(r).tolist() for r in x], c, x.shape[1]
         self.e = [[int(r[i]) for i in idx] for r, idx in zip(x, self.x, strict=True)]
         self.q = [[exact(a) for a in row] for row in np.asarray(q)]
@@ -88,7 +103,12 @@ class System:
                 s[off[0]] += abs(t)
         a2 = [abs(z) ** 2 for z in y]
         nq = len(self.xi)
-        d = [sum(a2[i] * self.q[i][a] for i in range(n)) - self.xi[a] for a in range(nq)]
+        if self.integer is None:
+            d = [sum(a2[i] * self.q[i][a] for i in range(n)) - self.xi[a] for a in range(nq)]
+        else:
+            qi, tr, T = self.integer
+            dq = [sum(a2[i] * int(qi[i][A]) for i in range(n) if qi[i][A]) + int(tr[A]) / (48 * mp.pi**2) for A in range(len(tr))]
+            d = [sum(dq[A] * mp.mpf(float(T[A][a])) for A in range(len(tr))) for a in range(nq)]
         ds = [sum(a2[i] * abs(self.q[i][a]) for i in range(n)) + abs(self.xi[a]) for a in range(nq)]
         o = [sum(mp.conj(y[i]) * w * y[j] for i, j, w in op) for op in self.ops]
         return f, s, d, ds, o
@@ -102,13 +122,13 @@ class System:
         return V, rf, rd, r, sum(1 for b in s if b > 0)
 
 
-def refine(m, v, k, steps=10, show=True):
-    """(system, vevs as mp numbers, V, relative F, relative D): Newton steps from the 113-bit point of b565_top_rule_true.fine."""
+def refine(m, v, k, steps=10, show=True, integer=None):
+    """(system, vevs as mp numbers, V, relative F, relative D): Newton steps from the double-precision point."""
     coef = tz.sharp(m)
-    y0, _, _, _ = tz.fine(m, v, k, 30, 1e-15, coef)
+    y0 = np.asarray(v, complex)                                          # no cut on small vevs: a field is off only if it is exactly zero
     x = np.asarray(m.x)
     keep = x.sum(1) <= k
-    sy = System(x[keep], [mpc(z) for z in coef[keep]], m.Q, m.xi, m.op)
+    sy = System(x[keep], [mpc(z) for z in coef[keep]], m.Q, m.xi, m.op, integer)
     on = np.flatnonzero(np.abs(y0) > 0)
     y = [mpc(z) if abs(z) > 0 else mp.mpc(0) for z in y0]
     best = None
@@ -134,58 +154,86 @@ def refine(m, v, k, steps=10, show=True):
     return sy, y, V, rf, rd
 
 
+def exact_span(integer, on):
+    """(rank of the integer charges of the fields that are on, rank with the trace vector added), by exact rational elimination."""
+    from fractions import Fraction
+
+    def rank(rows):
+        a, r = [[Fraction(int(z)) for z in row] for row in rows], 0
+        for col in range(len(a[0])):
+            piv = next((i for i in range(r, len(a)) if a[i][col] != 0), None)
+            if piv is None:
+                continue
+            a[r], a[piv] = a[piv], a[r]
+            for i in range(r + 1, len(a)):
+                if a[i][col] != 0:
+                    f = a[i][col] / a[r][col]
+                    a[i] = [u - f * w for u, w in zip(a[i], a[r], strict=True)]
+            r += 1
+        return r
+
+    q, tr, _ = integer
+    return [rank(q[on].tolist()), rank([*q[on].tolist(), tr.tolist()])]
+
+
 def cert(path, points, tag, out, name=None):
+    """The format of chosen_551d_descent.store (read by b565_degree9_check.py check and by the second code), with 70-digit vevs and the exact 113-bit coefficients."""
     r, v = rl.find(points, tag)
     k = r["degree"]
     d, m, p = rl.build(path, r["variant"], r["wdraw"], k)
     keys = [str(a) for a in d["keys"]]
-    sy, y, V, rf, rd = refine(m, v, k)
+    free = rl.clean(m, v)
+    integer = integer_d(d)
+    sy, y, V, rf, rd = refine(m, v, k, 14, integer=integer)
+    span = exact_span(integer, [i for i in range(len(y)) if y[i] != 0])
     a, b = m.broken(np.array([complex(z) for z in y]))
     coef = tz.sharp(m)
     x = np.asarray(m.x)
     keep = x.sum(1) <= k
     name = name or r["tag"]
-    rec = {"tag": r["tag"], "variant": r["variant"], "wdraw": r["wdraw"], "start": r.get("start"), "degree": k, "digits": mp.mp.dps, "V": mp.nstr(V, 5), "relative residual F": mp.nstr(rf, 5), "relative residual D": mp.nstr(rd, 5),
-           "fields on": int(sum(z != 0 for z in y)), "generators broken, of": [a, b], "largest vev": float(max(abs(z) for z in y)), "least vev": float(min(abs(z) for z in y if z != 0)),
-           "is a zero (V < 1e-50, relative residuals < 1e-9, every generator broken, largest vev <= 0.6)": bool(V < mp.mpf("1e-50") and rf < 1e-9 and rd < 1e-9 and a == b and max(abs(z) for z in y) <= 0.6),
-           "call": f"real_551d.build(X.pkl, '{r['variant']}', '{r['wdraw']}', {k})", "v (real, imaginary), 70 digits": {keys[i]: text(y[i]) for i in range(len(y)) if y[i] != 0}}
-    try:
-        old = json.load(gzip.open(out, "rt"))
-    except FileNotFoundError:
-        old = {"note": "551D40AD725A character 39, zeros of the real W (task 551d-real). W = sum of coefficient x product of fields^exponent; D_a = sum_i Q_ia |v_i|^2 - xi_a; root equations v^dagger O v. V = sum |F|^2 + sum D^2 / 2 + sum |v^dagger O v|^2.",
-               "fields": keys, "Q (exact doubles as text)": [[mp.nstr(exact(a), 40) for a in row] for row in np.asarray(m.Q)], "xi": [mp.nstr(exact(a), 40) for a in np.asarray(m.xi)],
-               "hidden root matrices (row, column, value)": [[[int(i), int(j), float(o[i, j])] for i, j in zip(*np.nonzero(o), strict=True)] for o in m.op], "W": {}, "points": {}}
     wkey = f"{r['variant']} {r['wdraw']} degree {k}"
-    if wkey not in old["W"]:
-        old["W"][wkey] = [[[[int(i), int(row[i])] for i in np.flatnonzero(row)], mp.nstr(mp.re(mpc(c)), 40), mp.nstr(mp.im(mpc(c)), 40)] for row, c in zip(x[keep], coef[keep], strict=True)]
-    rec["W"] = wkey
-    old["points"][name] = rec
-    with gzip.open(out, "wt") as h:
-        json.dump(old, h)
-    print(json.dumps({a: b for a, b in rec.items() if not a.startswith("v ")}), flush=True)
+    try:
+        c = json.load(gzip.open(out, "rt"))
+        assert c["table"]["W_R"] == wkey, "one file for each W"
+    except FileNotFoundError:
+        c = {"model": d["key"], "class": "character 39 of a2cubed_filters_all (matter parity), data/chosen_551d_class.json", "chi": d["chi"],
+             "table": {"W_R": wkey, "variant": r["variant"], "wdraw": r["wdraw"], "degree": k, "call": f"real_551d.build(X.pkl, '{r['variant']}', '{r['wdraw']}', {k})",
+                       "what": "exact cubic and quartic terms; the ten computed degree-5 coefficients (variant: Z = tenth zero, N = tenth at its value; 0, +, - = central, +2 sigma, -2 sigma); the 76 level-sum zeros of degree 5 to 9 taken out; "
+                               "the rest drawn (A0 = seed 1, high 1002; A<seed> moduli uniform 0.5 to 1.5; B<seed> log-uniform 1/3 to 3) and projected on the hidden invariants; made invariant to 1e-30 (b565_top_rule_true.sharp)",
+                       "V": "sum |F|^2 + sum D^2 / 2 + sum |v^dagger O v|^2"},
+             "fields": [{"name": str(a), "charges": np.asarray(q).astype(int).tolist()} for a, q in zip(d["keys"], d["charges"], strict=True)], "Q": np.asarray(m.Q).tolist(), "xi": np.asarray(m.xi).tolist(), "xi of the table": np.asarray(d["xi"]).tolist(),
+             "D terms": "D_a = sum_A (sum_i q_iA |v_i|^2 + trace_A / (48 pi^2)) T_Aa with q the integer charges of `fields`; Q and xi are the same in double precision", "trace": integer[1].tolist(), "T": integer[2].tolist(),
+             "roots": [[[int(i), int(j), float(o[i, j])] for i, j in zip(*np.nonzero(o), strict=True)] for o in m.op],
+             "W": {"exponents": [[[int(i), int(row[i])] for i in np.flatnonzero(row)] for row in x[keep]], "coefficients": [[mp.nstr(exact(z.real), 40), mp.nstr(exact(z.imag), 40)] for z in coef[keep]]}, "points": {}}
+    ok = bool(V < mp.mpf("1e-50") and rf < 1e-9 and rd < 1e-9 and max(abs(z) for z in y) <= 0.6)
+    c["points"][name] = {"v": [text(z) for z in y], "tag": r["tag"], "start": r.get("start"), "digits": mp.mp.dps, "V": mp.nstr(V, 5), "relative residual F": mp.nstr(rf, 5), "relative residual D": mp.nstr(rd, 5),
+                         "fields on": int(sum(z != 0 for z in y)), "fields off": [keys[i] for i in range(len(y)) if y[i] == 0], "generators broken, of": [a, b], "largest vev": float(max(abs(z) for z in y)),
+                         "least vev": float(min(abs(z) for z in y if z != 0)), "F = D = 0 (V < 1e-50, relative residuals < 1e-9, largest vev <= 0.6)": ok, "every generator broken": bool(a == b), "exact (integer) rank of the charges of the support, and with the trace added (equal: D = 0 is consistent exactly)": span, "unbroken U(1) directions (in the basis of Q)": [u.tolist() for u in free],
+                         "xi used": "the stored xi" + (", its rounding noise along the unbroken directions removed" if len(free) else "")}
+    with gzip.GzipFile(out, "wb", mtime=0) as h:
+        h.write(json.dumps(c, separators=(",", ":")).encode())
+    print(name, json.dumps({a: b for a, b in c["points"][name].items() if a != "v"}), flush=True)
 
 
 def stored(file, name):
-    """(record, System, y) from the text of a certificate; the coefficients are read from the 40-digit text."""
+    """(record, System, y, field names) from the text of a certificate alone."""
     c = json.load(gzip.open(file, "rt"))
-    rec = c["points"][name]
-    keys = c["fields"]
-    w = c["W"][rec["W"]]
-    x = np.zeros((len(w), len(keys)), int)
-    for t, (row, _, _) in enumerate(w):
+    name = next(n for n in c["points"] if name in n)
+    rec = c["points"][name] | {"variant": c["table"]["variant"], "wdraw": c["table"]["wdraw"], "degree": c["table"]["degree"], "name": name}
+    keys = [f["name"] for f in c["fields"]]
+    x = np.zeros((len(c["W"]["exponents"]), len(keys)), int)
+    for t, row in enumerate(c["W"]["exponents"]):
         for i, e in row:
             x[t, i] = e
     ops = []
-    for o in c["hidden root matrices (row, column, value)"]:
+    for o in c["roots"]:
         a = np.zeros((len(keys), len(keys)))
         for i, j, z in o:
             a[i, j] = z
         ops.append(a)
-    sy = System(x, [mp.mpc(mp.mpf(a), mp.mpf(b)) for _, a, b in w], np.zeros((len(keys), 1)), [0], ops)
-    sy.q = [[mp.mpf(a) for a in row] for row in c["Q (exact doubles as text)"]]
-    sy.xi = [mp.mpf(a) for a in c["xi"]]
-    y = [read(rec["v (real, imaginary), 70 digits"][k]) if k in rec["v (real, imaginary), 70 digits"] else mp.mpc(0) for k in keys]
-    return rec, sy, y, keys
+    integer = (np.array([f["charges"] for f in c["fields"]]), np.array(c["trace"]), np.array(c["T"]))
+    sy = System(x, [mp.mpc(mp.mpf(a), mp.mpf(b)) for a, b in c["W"]["coefficients"]], np.array(c["Q"]), np.array(c["xi"]), ops, integer)
+    return rec, sy, [read(t) for t in rec["v"]], keys
 
 
 def verify(file):
@@ -193,7 +241,7 @@ def verify(file):
     for name in c["points"]:
         rec, sy, y, _ = stored(file, name)
         V, rf, rd, _, neq = sy.measure(y)
-        print(name, "| V", mp.nstr(V, 3), "relative F", mp.nstr(rf, 3), "D", mp.nstr(rd, 3), "equations with a term", neq, "fields on", sum(z != 0 for z in y), "| a zero:", "YES" if V < mp.mpf("1e-50") and rf < 1e-9 and rd < 1e-9 else "NO", flush=True)
+        print(c["table"]["W_R"], "|", name, "| V", mp.nstr(V, 3), "relative F", mp.nstr(rf, 3), "D", mp.nstr(rd, 3), "equations with a term", neq, "fields on", sum(z != 0 for z in y), "| a zero:", "YES" if V < mp.mpf("1e-50") and rf < 1e-9 and rd < 1e-9 else "NO", flush=True)
 
 
 # ---------------------------------------------------------------- physics in multiprecision
@@ -368,6 +416,8 @@ def numbers(d, p, tm, y, nu=True):
     for one in (p.one8, p.f.one["T"]):
         h = (h[:, None] - one[None]).reshape(-1, *f.shape)
     out["forces, octet and W3 chosen"] = float(np.abs(h).max(3).min())
+    out["forces by m_S, octet and W3 chosen"] = np.abs(h).max(3).min((0, 1))
+    out["W3 over octet"] = float(full["W3"][0] / full["octet"][0]) if full["octet"][0] != 0 else float("inf")
     # proton: the rotations in multiprecision, the rates in double precision
     A, F = t["A"], t["F"]
     a2 = A + A.transpose(1, 0, 2) * (1 - np.eye(len(A), dtype=int))[:, :, None]
@@ -413,6 +463,12 @@ def measure(d, p, tm, y, k, seed, nu=True, order=None):
     finally:
         p.numbers = old
     q["massless in multiprecision"], q["mu is zero in multiprecision"] = r["massless in multiprecision"], r["mu is zero in multiprecision"]
+    # the residuals of the forces in the form of task 551d-unify: nothing refitted or octet and W3 fitted; m_S free or at least what proton dimension 5 asks
+    need = min(max(q["dim 5"], 9.0), 12.0)
+    sel = np.log10(cd.jt.FMS) >= need - 0.21
+    q |= {"W3 over octet": r["W3 over octet"], "log10 octet GeV": cd.lg(float(r["octet"][0]) * aw.MS), "log10 W3 GeV": cd.lg(float(r["W3"][0]) * aw.MS), "forces, nothing refitted, m_S free": float(np.min(r["forces"])),
+          "forces, nothing refitted, m_S from dimension 5": float(np.min(np.asarray(r["forces"])[sel])), "forces, octet and W3 fitted, m_S free": float(np.min(r["forces by m_S, octet and W3 chosen"])),
+          "forces, octet and W3 fitted, m_S from dimension 5": float(np.min(np.asarray(r["forces by m_S, octet and W3 chosen"])[sel]))}
     if nu:
         q["neutral"] = r["neutral"]
     return q
@@ -431,6 +487,8 @@ def summary(rows, its):
     tot = it.sum(1) + 2
     qs = lambda f: [float(f"{x:.3g}") for x in np.percentile([f(q) for q in rows], [5, 50, 95])]  # noqa: E731
     keys = ("mu GeV", "forces", "forces, octet and W3 chosen", "dim 5", "dim 6", "y_t", "top weight", "charm/top", "up/top", "bottom/top", "strange/bottom", "down/bottom", "tau/bottom", "mu/tau", "e/tau", "least coloured GeV", "least colourless GeV")
+    if "W3 over octet" in rows[0]:
+        keys = (*keys, "W3 over octet", "log10 octet GeV", "log10 W3 GeV", "forces, nothing refitted, m_S free", "forces, nothing refitted, m_S from dimension 5", "forces, octet and W3 fitted, m_S free", "forces, octet and W3 fitted, m_S from dimension 5")
     out = {"draws": len(rows), "pass by item": dict(zip(cd.ITEMS, it.mean(0).round(3).tolist(), strict=True)), "histogram of the number passed of 13": np.bincount(tot, minlength=14).tolist(),
            "fraction with at least 11, 12, 13": [float((tot >= n).mean()) for n in (11, 12, 13)], "M in at least 5 % and in at least 50 % of the draws": [int(np.sort(tot)[::-1][max(0, int(np.ceil(0.05 * len(tot))) - 1)]), int(np.median(tot))],
            "quantiles 5, 50, 95 %": {key: qs(lambda q, key=key: q[key]) for key in keys},
@@ -444,7 +502,7 @@ def checks(path, file, name, out, draws=20, double=200, order=None):
     k = rec["degree"]
     order = int(order) if order else None
     V, rf, rd, _, neq = sy.measure(y)
-    res = {"point": name, "variant": rec["variant"], "wdraw": rec["wdraw"], "degree": k, "order of the masses": order or k, "V": mp.nstr(V, 3), "relative residual F, D": [mp.nstr(rf, 3), mp.nstr(rd, 3)], "equations with a term": neq, "fields on": int(sum(z != 0 for z in y)),
+    res = {"point": rec["name"], "variant": rec["variant"], "wdraw": rec["wdraw"], "degree": k, "order of the masses": order or k, "V": mp.nstr(V, 3), "relative residual F, D": [mp.nstr(rf, 3), mp.nstr(rd, 3)], "equations with a term": neq, "fields on": int(sum(z != 0 for z in y)),
            "fields of monomial A that are off": [f for f in ("(3, 0)", "(35, 1)", "(48, 0)", "(61, 1)", "(64, 0)", "(111, 0)", "(113, 0)", "(123, 0)") if y[keys.index(f)] == 0],
            "zero threshold (relative, multiprecision)": float(ZERO), "digits": mp.mp.dps, "thresholds Delta/k (colour, weak, hypercharge)": cl.THR}
     print(json.dumps(res), flush=True)

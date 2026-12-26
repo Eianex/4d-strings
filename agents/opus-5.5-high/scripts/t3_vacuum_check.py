@@ -1,4 +1,4 @@
-# ruff: noqa: E501, E741, E731, B007
+# ruff: noqa: E501, E741, E731, B007, B023
 """Second code for T3 (task t3-vacuum): spectrum, anomalies and cubic top from the glue code of A4^6, without strings4d.
 
 Left lattice: A4^6 in R^30 with the glue words 1(01441) and cyclic shifts of the last five letters.  Plane u, w and left shift s are read from

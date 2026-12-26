@@ -4,7 +4,8 @@
 S lies in the kernel of an R character, so W itself has no term.  Its F sources are fields x with W - x in the lattice of S.  F_x = 0 for any coefficients
 if no product S'^n x is allowed by the exact integer rules (charge, H-momentum, right momentum, picture changes k_i >= 0).  Every allowed product gives a cut: one of
 its fields is off.  Mixed-integer program (HiGHS, deterministic), cuts added until no product of any degree is left (m.first, an integer program per x).
-Torus D = 0: sum w q = 0, w > 0 on S'.  upto = N keeps only the cuts of degree <= N (degree counts x: cubic = 3).  Rank: every hidden charge is broken (lazy cuts); with free > 0 up to that many Cartan generators may stay.
+Torus D = 0: sum w q = 0, w > 0 on S'.  upto = N keeps only the cuts of degree <= N (degree counts x: cubic = 3).  clean: never two weights joined
+by a hidden root, so D = 0 of the non-abelian generators is automatic.  size = largest |S'| wanted.  Rank: every hidden charge is broken (lazy cuts); with free > 0 up to that many Cartan generators may stay.
 Run: python FILE TABLE SETS.json OUT.json [SECONDS per set] [UPTO] [FREE]
 """
 
@@ -15,7 +16,7 @@ from pathlib import Path
 
 import numpy as np
 from scipy.optimize import Bounds, LinearConstraint, milp
-from t2_vacuum import Model
+from t2_vacuum import Model, hnf, member
 from t2_vacuum_solve import sources, terms
 from t3_vacuum_two import Torus
 
@@ -25,7 +26,7 @@ class Cone:
         self.m, self.T = m, Torus(m)
         self.pos = {i: a for a, i in enumerate(self.T.ne)}
 
-    def best(self, S, seconds=60, deg=4, must=(), gap=0.0, say=False, no_rank=False, upto=10**9):
+    def best(self, S, seconds=60, deg=4, must=(), gap=0.0, say=False, no_rank=False, upto=10**9, clean=True, size=None):
         """(status, S') with |S'| as large as possible; status 'exact' = no product of any degree."""
         m, S = self.m, sorted(S)
         n, q, k = len(S), self.T.q[[self.pos[i] for i in S]], self.T.k
@@ -56,6 +57,14 @@ class Cone:
 
         for c in cuts:
             off(c)
+        if clean:  # no two weights that differ by a hidden root: every off-diagonal D term vanishes
+            rt = {tuple(r) for r in self.T.hidden}
+            for a in range(n):
+                for b in range(a):
+                    if tuple(x - y for x, y in zip(m.v[S[a]], m.v[S[b]], strict=True)) in rt:
+                        off((a, b))
+        if size:
+            add(np.r_[np.zeros(n), np.ones(n)], k + 1, size)
         for i in must:
             r = np.zeros(2 * n)
             r[n + p[i]] = 1
@@ -77,8 +86,13 @@ class Cone:
                     add(np.r_[np.zeros(n), (np.abs(q @ v) > 1e-7).astype(float)], 1, n)
                 continue
             new, later = 0, []
+            h = hnf([m.v[S[a]] for a in on] + m.R)
             for x in xs:
+                if not member(h, [a - b for a, b in zip(m.W, m.v[x], strict=True)]):
+                    continue
                 f = m.first([S[a] for a in on], x, least=2, cap=60, limit=5)
+                if f is not None and len(f) < 3:
+                    f = m.first([S[a] for a in on], x, least=2, cap=40, limit=60)
                 if f is not None and len(f) == 3 and f[0] > upto:
                     later.append(f[0])
                 elif f is not None and len(f) == 3:

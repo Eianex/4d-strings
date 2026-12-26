@@ -6,7 +6,7 @@ Then S lies in the kernel of a character of order 3^k with chi(W) != 1.  Order 3
   kernels(p): every element of order p of the torus felt by the neutral fields (chi(W) = 1); its fixed fields K, one per signature under the Weyl group
               (number of fields, roots and sectors, and cubic sums of the inner products), kept if D = 0 on the torus is possible with full rank.
   scan:       on the lattice of K all R characters of order 3 (this contains the order 9 ones when p = 3).  n_F <= MAX_NF, n_D >= 0, D = 0 on the torus, full rank.
-Run: python FILE TABLE BINARY P MAX_NF OUT.json [SECONDS]
+Run: python FILE TABLE BINARY P MAX_NF OUT.json [SECONDS] [FIRST KERNEL]
 """
 
 import itertools
@@ -161,7 +161,10 @@ if __name__ == "__main__":
     ker = mo.kernels(p)
     print(round(time.time() - t0), "s", flush=True)
     res, tot, n = [], 0, 0
+    start = int(sys.argv[7]) if len(sys.argv) > 7 else 1
     for n, k_ in enumerate(ker, 1):
+        if n < start:
+            continue
         a, r = mo.rscan(k_, sys.argv[2], mx)
         tot += a
         if r:

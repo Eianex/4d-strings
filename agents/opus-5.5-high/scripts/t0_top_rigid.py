@@ -1,0 +1,220 @@
+# ruff: noqa: E501
+"""Cubic top couplings in the rigid Z6-II models of rank 22 (task t0-top).
+
+A model is a plane of a Niemeier lattice and a central shift a/6 (notes/rigid-lattice-census.md); the spectra are the
+stored census ones (pickles in $CENSUS_PKL, not committed; rebuilt by agents/opus-5.5-high/rigid/census).
+
+free OUT      no hypercharge used: for every Weyl class of regular three-family embedding of the 1592 models, the number of
+              multiplet triples (3,2)(3b,1)(1,2) with zero charge, and with the twist and H-momentum rules.
+              Zero = no top (nor bottom) at cubic order for ANY hypercharge.
+hyper K SECONDS OUT [T0|T1]   with hypercharge.  Y is a point of the dominant chamber of H (the commutant of SU(3) x SU(2)); face K
+              = Y breaks at most K simple roots of H.  Two exact searches per class and face (rigid_wl_three.hypercharges):
+              all three-family Y for K = 0, and for K >= 1 only those that make one of the allowed triples a top coupling
+              (Y(Q) = 1/6, Y(u^c) = -2/3 imposed first).  SECONDS = cap per class; what is cut is recorded.
+Run: CENSUS_PKL=DIR PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE free OUT.json
+"""
+
+import ast
+import itertools
+import json
+import os
+import pickle
+import sys
+import time
+from collections import Counter, defaultdict
+from fractions import Fraction as Fr
+from pathlib import Path
+
+import numpy as np
+
+import strings4d.rigid_lattice_census as rc
+import strings4d.rigid_wl_three as tw
+from strings4d.rigid_wilson_lines import invariant_data
+
+PKL = Path(os.environ.get("CENSUS_PKL", "/tmp/census_pkl"))
+
+
+def models(anomalous=None):
+    """(lattice, plane index from 1, shift, record) of the models with a regular three-family embedding."""
+    names = {f.stem[7:]: f for f in PKL.glob("census_*.pkl")}
+    for tag, f in sorted(names.items()):
+        g = PKL / f"models_{tag}.pkl"
+        if not g.exists():
+            continue
+        cen = pickle.loads(f.read_bytes())
+        for (i, a), rec in sorted(pickle.loads(g.read_bytes()).items()):
+            if 3 in rec["reg"] and (anomalous is None or bool(rec["anomalous"]) == anomalous):
+                yield tag, i + 1, a, rec, cen["planes"][i], cen
+
+
+def name_of(tag):
+    return next(n for n in rc.GLUE if n.replace("^", "") == tag)
+
+
+class Model:
+    """Float arrays of one model: fields q (22 components), sector t, H-momentum r, multiplicity n."""
+
+    cache: dict = {}
+
+    def __init__(self, tag, pi, rec, plane):
+        if (tag, pi) not in Model.cache:
+            Model.cache.clear()
+            nm = name_of(tag)
+            u, w = np.array(plane["u"]), np.array(plane["w"])
+            m = rc.background(nm, u, w)
+            _, g1 = invariant_data(m)
+            _, rq = rc.i_root_charges(nm, m, u, w)
+            gi = np.linalg.inv(np.array(g1.tolist(), float))
+            Model.cache[tag, pi] = gi, rq.astype(float), rc.factors_of(rq.astype(float), gi)
+        self.gi, self.roots, self.factors = Model.cache[tag, pi]
+        fs = list(rec["fields"].items())
+        self.q = np.array([[float(x) for x in k[0]] for k, _ in fs])
+        self.t = np.array([k[1] for k, _ in fs])
+        self.r = np.array([[float(x) for x in k[2]] for k, _ in fs])
+        self.n = np.array([n for _, n in fs])
+        self.keys = [k for k, _ in fs]
+        three = rec["three"]
+        three = ast.literal_eval(three) if isinstance(three, str) else three
+        self.emb = {}
+        for e in three:
+            if e[0] == "regular":
+                v = np.array([[float(x) for x in e[2]], [float(x) for x in e[3]], [float(x) for x in e[4][0]]])
+                self.emb.setdefault((self.factor(v[0]), self.factor(v[2])), v)
+
+    def factor(self, root):
+        return next(i for i, f in enumerate(self.factors) if (np.abs(f - root).max(1) < 1e-9).any() or (np.abs(f + root).max(1) < 1e-9).any())
+
+    def rank(self):
+        return int(np.linalg.matrix_rank(self.roots))
+
+    def labels(self, v):
+        return np.round(self.q @ self.gi @ v.T).astype(int)
+
+    def triples(self, v):
+        """[(i, j, k)] charge-neutral field triples: Q (highest colour, weak +), q^c, doublet; and which pass the rules."""
+        lab = self.labels(v)
+        net = int((self.n * ((lab == (1, 0, 1)).all(1).astype(int) - (lab == (-1, 0, 1)).all(1).astype(int))).sum())
+        s = 1 if net > 0 else -1
+        qi = np.flatnonzero((lab == (s, 0, 1)).all(1))
+        ui = np.flatnonzero((lab == (-s, 0, 0)).all(1))
+        where = defaultdict(list)
+        for k in np.flatnonzero((lab == (0, 0, -1)).all(1)):
+            where[tuple(np.round(self.q[k] * 6).astype(int))].append(k)
+        out = []
+        for i in qi:
+            for j, key in zip(ui, np.round(-(self.q[i] + self.q[ui]) * 6).astype(int).tolist(), strict=True):
+                for k in where.get(tuple(key), ()):
+                    ok = (self.t[i] + self.t[j] + self.t[k]) % 6 == 0
+                    ok = ok and np.abs(self.r[i] + self.r[j] + self.r[k] - 1).max() < 1e-9
+                    out.append((i, int(j), k, bool(ok)))
+        return net, out
+
+
+def free(out):
+    res, tab = [], Counter()
+    for tag, pi, a, rec, plane, _ in models():
+        m = Model(tag, pi, rec, plane)
+        assert np.abs(m.q * 6 - np.round(m.q * 6)).max() < 1e-6 or tag, tag
+        cls = {}
+        for c, v in m.emb.items():
+            net, tr = m.triples(v)
+            good = [x for x in tr if x[3]]
+            cls[f"{c[0]},{c[1]}"] = [net, len(tr), len(good), dict(Counter("".join(sorted(str(m.t[z]) for z in x[:3])) for x in good))]
+        row = {"lattice": tag, "plane": pi, "roots": rec["label"], "a": [int(x) for x in a], "T=0": not rec["anomalous"],
+               "semisimple": m.rank() == 22, "classes (net Q, by charge, by rules, sectors)": cls}
+        res.append(row)
+        best = max(x[2] for x in cls.values())
+        tab[row["T=0"], row["semisimple"], best > 0] += 1
+        if row["T=0"]:
+            print(tag, pi, rec["label"], "ss" if row["semisimple"] else "", {k: x[1:] for k, x in cls.items()}, flush=True)
+    print(tab)
+    Path(out).write_text(json.dumps({"table (T=0, semisimple, cubic allowed)": {str(k): v for k, v in tab.items()}, "models": res}))
+
+
+def hyper(kmax, seconds, out, which="T0"):
+    """Three-family hypercharges and their top couplings, exact."""
+    sys.path.insert(0, str(Path(__file__).parent.parent / "rigid/census/vacua"))
+    from cv import Census
+
+    kmax, seconds, res = int(kmax), float(seconds), []
+    for tag, pi, a, rec, plane, _ in models(which != "T0"):
+        fm = Model(tag, pi, rec, plane)
+        free_ok = {c: fm.triples(v)[1] for c, v in fm.emb.items()}
+        cm = Census(name_of(tag), pi, a, rec)
+        row = {"lattice": tag, "plane": pi, "roots": rec["label"], "a": [int(x) for x in a], "classes": []}
+        for e in cm.embs:
+            t0 = time.time()
+            v = np.array([[float(x) for x in z] for z in e])
+            c = (fm.factor(v[0]), fm.factor(v[2]))
+            tr = fm.triples(v)[1]
+            net = fm.triples(v)[0]
+            tgt = tw.target(3, 1 if net > 0 else -1)
+            fr = tw.Frame(cm.M, e)
+            rows, cut = [], []
+            kap = {}
+            for q, k in zip(cm.M.fields, fr.kappa, strict=True):
+                kap[tuple(np.round([float(x) * 6 for x in q]).astype(int).tolist())] = k
+            for k in range(kmax + 1):
+                for face in itertools.combinations(range(fr.ns), k):
+                    if time.time() - t0 > seconds:
+                        cut.append(list(face))
+                        continue
+                    coords, its, ineq = fr.items(face)
+                    jobs = [None] if k == 0 else []
+                    if any(x[3] for x in tr):
+                        jobs += sorted({tuple(tuple(kap[tuple(np.round(fm.q[z] * 6).astype(int).tolist())][w] for w in coords) for z in x[:2]) for x in tr if x[3]})
+                    for job in jobs:
+                        forms = list(ineq)
+                        try:
+                            sols, _ = search(its, tgt, len(coords), forms, job, 5000 if k == 0 else 800)
+                        except RuntimeError:
+                            cut.append(list(face))
+                            continue
+                        for sp in tw.maximal(sols):
+                            y = fr.y(coords, sp.point())
+                            yy = np.array([float(x) for x in y])
+                            h = fm.q @ fm.gi @ yy
+                            s = 1
+                            top = [x for x in tr if abs(h[x[0]] - s / 6) < 1e-9 and abs(h[x[1]] + 2 * s / 3) < 1e-9]
+                            rows.append({"face": list(face), "dim": sp.dim, "imposed": job is not None, "kY": str(2 * cm.M.ip(y, y)), "Y": [str(x) for x in y],
+                                         "top by charge": len(top), "top by rules": sum(x[3] for x in top),
+                                         "sectors": dict(Counter("".join(str(fm.t[z]) for z in x[:3]) for x in top if x[3]))})
+            row["classes"].append({"class": list(c), "net Q": net, "triples": len(tr), "H simple roots": fr.ns, "Y": rows, "cut faces": len(cut), "s": round(time.time() - t0, 1)})
+        assert free_ok is not None
+        res.append(row)
+        print(tag, pi, rec["label"], [(x["class"], x["triples"], len(x["Y"]), [(y["face"], y["dim"], y["kY"], y["top by rules"]) for y in x["Y"] if y["top by rules"]], x["cut faces"], x["s"]) for x in row["classes"]], flush=True)
+        Path(out).write_text(json.dumps(res))
+
+
+def search(its, tgt, d, ineq, job, limit):
+    """rigid_wl_three.hypercharges, optionally with Y(Q) and Y(u^c) of one triple imposed (as two extra equalities)."""
+    if job is None:
+        return tw.hypercharges(its, tgt, d, limit=limit, ineq=ineq)
+    # eliminate: p = p0 + sum t f on the affine subspace, then the items become affine; handled by a wrapped Space
+    q, u = job
+    orig = tw.Space.__init__
+
+    def init(self, its_, d_, ineq_=()):
+        orig(self, its_, d_, ineq_)
+        self.dead = False
+        for x, val in ((q, Fr(1, 6)), (u, Fr(-2, 3))):
+            # express x in the current coordinates through the d coordinate forms
+            cc = sum((a * self.c[self.n + i] for i, a in enumerate(x)), Fr(0))
+            ww = [sum((a * self.w[self.n + i][j] for i, a in enumerate(x)), Fr(0)) for j in range(self.dim)]
+            if not self.impose(cc, ww, val):
+                raise Dead
+    tw.Space.__init__ = init
+    try:
+        return tw.hypercharges(its, tgt, d, limit=limit, ineq=ineq)
+    except Dead:
+        return [], 0
+    finally:
+        tw.Space.__init__ = orig
+
+
+class Dead(Exception):
+    pass
+
+
+if __name__ == "__main__":
+    {"free": free, "hyper": hyper}[sys.argv[1]](*sys.argv[2:])

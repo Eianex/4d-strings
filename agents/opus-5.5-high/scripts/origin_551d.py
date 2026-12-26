@@ -1,21 +1,21 @@
 r"""Where the hypercharge 5/3 at level 2 of 551D40AD725A comes from (task 551d-origin).
 
-Exact lattice arithmetic (integers: every vector is stored as 6 x its simple-root coordinates,
-every
-inner product as 36 x its value).  Nothing here recomputes a spectrum.
+Exact lattice arithmetic: every vector is stored as 6 x its simple-root coordinates (integers) and
+every inner product as 36 x its value.  Nothing here recomputes a spectrum.
 
 A left lattice is a sum of blocks E8, E6, A2 ('8', '6', '2') glued by a ternary code; nu is an
-involution: swaps of equal blocks, possibly with the diagram automorphism (sign -1).  I = fixed
-lattice
-of nu.  A frame is (a, b, w, F): a, b, w projections of norm 1 of roots (level 2), a.b = -1/2,
-w orthogonal to both, F in I with F^2 = 4, a.F = w.F = 1, b.F = 0.  y = F - (4a + 2b)/3 - w,
-k_Y = 2 y^2 = 10/3.  "Inside SU(5)": F = r + nu r for a root r.
+involution: swaps of equal blocks, possibly with the diagram automorphism (sign -1).  I is the
+fixed lattice of nu.  A frame is (a, b, w, F): a, b, w projections of norm 1 of roots (level 2),
+a.b = -1/2, w orthogonal to both, F in I with F^2 = 4, a.F = w.F = 1, b.F = 0.  Then
+y = F - (4a + 2b)/3 - w and k_Y = 2 y^2 = 10/3.  "Inside SU(5)": F = r + nu r for a root r.
 
-  frame     the stored frame of one model of data/a2cubed_wide.json, block by block
-  census    the same reading for the 400 stored models
-  family    for m = 0..4 compact right planes (D = 10, 8, 6, 4, 2): lattices of the rule, involutions,
-            frames outside SU(5)
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE frame KEY | census | family [OUT]
+  frame KEY   the stored frame of one model of data/a2cubed_wide.json, block by block
+              (KEY = a content key, or caseN for the first stored model of case N)
+  census      the same reading for the 400 stored models
+  resolve     the minimal weights of E6 seen from A2^3 inside E6
+  family OUT  for m = 0..4 compact right planes (D = 10, 8, 6, 4, 2): lattices of the rule,
+              involutions, frames outside SU(5) and their mechanism
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE frame KEY | census | resolve | family
 """
 
 import itertools
@@ -63,6 +63,7 @@ class G:
         assert np.array_equal(self.nu @ self.nu, np.eye(self.rank, dtype=np.int64))
         self.words = al.span3(self.code) if len(self.code) else np.zeros((1, len(kinds)), int)
         self.wset = {tuple(w) for w in self.words.tolist()}
+        self._two = None
 
     def ip(self, x, y):
         return x @ self.gram @ np.asarray(y).T  # 36 x the inner product
@@ -80,6 +81,11 @@ class G:
 
     def level2(self):
         """Projections of norm 1 of block roots r with r.nu(r) = 0: rows (6 x vector), origin."""
+        if self._two is None:
+            self._two = self._level2()
+        return self._two
+
+    def _level2(self):
         out, org = [], []
         for i, k in enumerate(self.kinds):
             j = self.perm[i]
@@ -127,15 +133,14 @@ class G:
         return np.unique(np.vstack(res), axis=0)
 
     def frames(self, norm=4):
-        """Counts: F with a frame outside SU(5), F with a frame inside, and one example outside."""
+        """Counts of F with a frame outside and inside SU(5), and one frame for each F outside."""
         two, org = self.level2()
         if not len(two):
-            return {"level-2 roots": 0, "F outside": 0, "F inside": 0}, None
+            return {"level-2 roots": 0, "F outside": 0, "F inside": 0}, []
         fs = self.f_vectors(norm)
         keys = {tuple(x) for x in (2 * two).tolist()}
         ip = self.ip(two, two)
-        out = inside = 0
-        ex = None
+        inside, hits = 0, []
         for f in fs:
             t = self.ip(two, f)
             one, zero = np.flatnonzero(t == 36), np.flatnonzero(t == 0)
@@ -152,9 +157,9 @@ class G:
             if tuple(f.tolist()) in keys:
                 inside += 1
             else:
-                out += 1
-                ex = ex or hit
-        return {"level-2 roots": len(two), "F": len(fs), "F outside": out, "F inside": inside}, ex
+                hits.append(hit)
+        cnt = {"level-2 roots": len(two), "F": len(fs), "F outside": len(hits), "F inside": inside}
+        return cnt, hits
 
     # ------------------------------------------------------------------ reading a frame
     def cls(self, i, x6):
@@ -253,6 +258,17 @@ class G:
                 for x, z in ((a, b), (a, f), (b, f), (w, f), (a, w), (b, w))
             ],
             "origin of a, b, w": [oa, ob, ow],
+            "smallest 3/2 x norm of a non-zero glue word (3 would be a root)": int(
+                min(
+                    (
+                        2 * sum(1 for x, k in zip(wd, self.kinds, strict=True) if x and k == "6")
+                        + sum(1 for x, k in zip(wd, self.kinds, strict=True) if x and k == "2")
+                        for wd in self.words
+                        if any(wd)
+                    ),
+                    default=0,
+                )
+            ),
             "word of F": word,
             "F in L": in_l,
             "F fixed by nu": fixed,
@@ -336,34 +352,54 @@ def census():
     return res
 
 
+def resolve():
+    """Minimal weights of E6 (norm 4/3) projected on the three planes of A2^3 inside E6
+    (simple roots 1, 3 / 5, 6 / 2 and minus the highest root): norms of the three projections."""
+    g = al.cartan("6")
+    x, c, n = pts("6", 2.0)
+    roots = x[(c == 0) & (n == 72)]
+    high = roots[np.argmax(roots.sum(1))]
+    e = 6 * np.eye(6, dtype=np.int64)
+    planes = [(e[0], e[2]), (e[4], e[5]), (e[1], -high)]
+    for (u, v), (u2, v2) in itertools.combinations(planes, 2):
+        assert not any(int(p @ g @ q) for p in (u, v) for q in (u2, v2))
+    assert all(int(u @ g @ v) == -36 for u, v in planes)
+    tab = Counter()
+    for wt in x[(c != 0) & (n == 48)]:
+        norms = []
+        for u, v in planes:  # projection on the plane with Gram [[2, -1], [-1, 2]]
+            p, q = Fr(int(wt @ g @ u), 36), Fr(int(wt @ g @ v), 36)
+            norms.append(Fr(2, 3) * (p * p + p * q + q * q))
+        assert sum(norms) == Fr(4, 3)
+        tab[tuple(str(t) for t in norms)] += 1
+    res = {"minimal weights": int(((c != 0) & (n == 48)).sum()), "norms on the three planes": {}}
+    for k, v in sorted(tab.items()):
+        res["norms on the three planes"][" ".join(k)] = v
+    print(json.dumps(res, indent=1))
+    return res
+
+
 # ---------------------------------------------------------------------- the family in D
 def quotient_ok(code, k6, k2, m):
     """C_perp / C has dimension m and the form of A2^m (sum of squares over F3)."""
     n = k6 + k2
+    if n == 0:
+        return m == 0
+    code = np.array(code, int).reshape(-1, n)
     form = np.array([-1] * k6 + [1] * k2)
-    perp, _ = al.null3(np.array(code).reshape(-1, n) * form, n)
+    perp, _ = al.null3(code * form, n) if len(code) else (np.eye(n, dtype=int), None)
     if len(perp) - len(code) != m:
         return False
     if m == 0:
         return True
-    words = {tuple(w) for w in (al.span3(code) if len(code) else np.zeros((1, n), int)).tolist()}
-    reps = []
-    for v in perp:  # complete a basis of the quotient
-        if len(reps) == m:
-            break
-        sp = al.span3(reps + [v]) if reps else al.span3([v])
-        cand = {tuple(x) for x in sp.tolist()}
-        if all(
-            tuple((np.array(x) - np.array(c)) % 3) not in words or not any(x)
-            for x in cand
-            for c in [(0,) * n]
-        ) and len({tuple((np.array(x)) % 3) for x in cand} & words) == 1:
+    gens, reps = [list(x) for x in code], []
+    for v in perp:  # complete the code to a basis of its orthogonal
+        if len({tuple(x) for x in al.span3(gens + [list(v)]).tolist()}) == 3 ** (len(gens) + 1):
+            gens.append(list(v))
             reps.append(v)
-    if len(reps) != m:
-        return False
+    assert len(reps) == m
     g = (np.array(reps) * form) @ np.array(reps).T % 3
-    det = round(np.linalg.det(g)) % 3
-    return det == 1
+    return round(np.linalg.det(g)) % 3 == 1
 
 
 def all_codes(k6, k2, dim, cap=200000):
@@ -408,7 +444,22 @@ def all_codes(k6, k2, dim, cap=200000):
     return out
 
 
-def family(out=None):
+def kind_of(r):
+    """Name of the mechanism of a frame read by `read`."""
+    org = [o["nu"] for o in r["origin of a, b, w"] if o]
+    if all(x == "swap" for x in org):
+        if r["three E6 blocks with a word of weight 3"]:
+            return "exchange + glue, three E6 blocks (R5033 b)"
+        if all(r["points 1-5"]):
+            return "exchange + glue, fixed spectators"
+        return "exchange + glue, other" if r["weight of the word of F"] else "exchange, no glue"
+    if all(x != "swap" for x in org):
+        return "folding, " + ("no glue" if not r["weight of the word of F"] else "with glue")
+    return "mixed exchange and folding"
+
+
+def family(out=None, per=24):
+    """per: frames read for each involution (the first `per` vectors F outside SU(5))."""
     rng = np.random.default_rng(1)
     res = []
     for m in range(5):
@@ -430,65 +481,74 @@ def family(out=None):
                 "left rank": rank,
                 "blocks": kinds,
                 "codes": len(cs),
+                "codes looked at": min(len(cs), 40),
                 "enumeration": how,
                 "involutions": 0,
                 "involutions with a frame outside SU(5)": 0,
                 "involutions with a frame only inside SU(5)": 0,
+                "mechanisms (involutions that have one)": Counter(),
             }
-            best = None
-            seen = set()
+            examples, seen = {}, set()
             for c in cs[:40]:
                 code = np.hstack([np.zeros((len(c), m8), int), c])
                 for pi, s in al.involutions(kinds, code):
                     if pi == list(range(len(kinds))) and all(x == 1 for x in s):
                         continue
-                    key = (
-                        tuple(map(tuple, code.tolist())),
-                        tuple(sorted(zip(kinds, (p != i for i, p in enumerate(pi)), s))),
-                    )
                     lat = G(kinds, code, pi, s)
                     fx = sum(1 for w in lat.words if lat.image_word(w) == tuple(map(int, w)))
-                    key = key[1] + (fx,)
+                    flags = zip(kinds, (p != i for i, p in enumerate(pi)), s, strict=True)
+                    key = (*sorted(flags), fx)
                     if key in seen:
                         continue
                     seen.add(key)
-                    cnt, ex = lat.frames()
+                    cnt, hits = lat.frames()
                     row["involutions"] += 1
-                    if cnt["F outside"]:
+                    if hits:
                         row["involutions with a frame outside SU(5)"] += 1
-                        if best is None:
-                            r = lat.read(*ex)
-                            best = {
-                                "code": code.tolist(),
-                                "perm": pi,
-                                "sign": s,
-                                "counts": cnt,
-                                "points 1-5": r["points 1-5"],
-                                "F by orbit of blocks": r["F by orbit of blocks"],
-                                "origin of a, b, w": r["origin of a, b, w"],
-                            }
+                        found = set()
+                        for h in hits[:: max(1, len(hits) // int(per))]:
+                            r = lat.read(*h)
+                            assert r["k_Y / k_2"] == "5/3"
+                            name = kind_of(r)
+                            found.add(name)
+                            examples.setdefault(
+                                name,
+                                {
+                                    "code": code.tolist(),
+                                    "perm": pi,
+                                    "sign": s,
+                                    "counts": cnt,
+                                    "points 1-5": r["points 1-5"],
+                                    "F by orbit of blocks": r["F by orbit of blocks"],
+                                    "origin of a, b, w": r["origin of a, b, w"],
+                                    "X bosons": r["of them with hypercharge 5/6 (X bosons)"],
+                                },
+                            )
+                        row["mechanisms (involutions that have one)"].update(found)
                     elif cnt["F inside"]:
                         row["involutions with a frame only inside SU(5)"] += 1
-            row["example outside SU(5)"] = best
-            res.append(row)
-            print(
-                {k: v for k, v in row.items() if k != "example outside SU(5)"},
-                "| example:",
-                None if best is None else (best["perm"], best["sign"], best["points 1-5"]),
-                flush=True,
+            row["mechanisms (involutions that have one)"] = dict(
+                row["mechanisms (involutions that have one)"]
             )
+            row["examples"] = examples
+            res.append(row)
+            print({k: v for k, v in row.items() if k != "examples"}, flush=True)
     summary = {}
     for r in res:
         s = summary.setdefault(
-            str(r["D"]), {"lattice types with codes": 0, "with a frame outside SU(5)": []}
+            str(r["D"]),
+            {"lattice types with codes": [], "with a frame outside SU(5)": [], "mechanisms": {}},
         )
-        s["lattice types with codes"] += bool(r["codes"])
+        if r["codes"]:
+            s["lattice types with codes"].append(r["blocks"])
         if r["involutions with a frame outside SU(5)"]:
             s["with a frame outside SU(5)"].append(r["blocks"])
+        for k, v in r["mechanisms (involutions that have one)"].items():
+            s["mechanisms"][k] = s["mechanisms"].get(k, 0) + v
     print(json.dumps(summary, indent=1))
     if out:
         Path(out).write_text(
-            json.dumps({"summary": summary, "rows": res}, indent=1), encoding="utf8"
+            json.dumps({"summary": summary, "rows": res}, indent=1) + "\n", encoding="utf8"
         )
     return res
 
@@ -499,5 +559,7 @@ if __name__ == "__main__":
         frame(sys.argv[2])
     elif cmd == "census":
         census()
+    elif cmd == "resolve":
+        resolve()
     elif cmd == "family":
         family(*sys.argv[2:3])

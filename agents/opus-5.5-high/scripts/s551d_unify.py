@@ -10,6 +10,7 @@ Running, pair masses, proton and neutrino code are those of s551d_checks.py / s5
   reach  CERT DIR OUT.json            free sampling of the zero set and directed paths (the monomials a and b)
   joint  CERT DIR THR.json OUT.json N per draw: the point tuned on the zero set, all checks there, three residuals
   delta  DIR THR.json JOINT.json OUT  sensitivity to a differential threshold
+  all    CERT DIR THR.json PREFIX N [C6]  C6: the computed coefficient of the degree-6 mass term of the octet and W3, the same for both (table units);
   all    CERT DIR THR.json PREFIX N   the five steps on any stored certificate (point and W coefficients), results in PREFIX_*.json
 DIR is the folder of s551d_second.py / s551d_checks.py. Stops above 190 MB of private bytes (b565_second_terms.guard).
 """
@@ -34,6 +35,8 @@ say = bt.say
 N = 62
 BOUND = 0.5
 I29, I42, IB, I120 = 29, 42, (5, 19, 20, 50), 56
+SUPPORT = [False]                                                        # True: fields that are off at the stored point stay off (every path stays in its support)
+COEF6 = [None]                                                           # the computed coefficient of the degree-6 mass term of the octet and of W3 (equal), if given
 
 
 class Zero:
@@ -45,10 +48,25 @@ class Zero:
         self.w_mp = {m: mp.mpc(mp.mpf(a), mp.mpf(b)) for m, (a, b) in be.cert_w(cert).items()}
         self.w = [(Counter(m), complex(z)) for m, z in self.w_mp.items()]
         self.q, self.xi = np.array(cert["Q"], float), np.array(cert["xi"], float)
+
         self.roots = cert["roots"]
         self.v0_mp = be.load_points(cert)[self.name]
         self.v0 = np.array([complex(t) for t in self.v0_mp])
+        # The stored xi is a double-precision vector; the stored point solves D = 0 with the exact one. So xi is taken from the stored point itself, in 60 digits:
+        # sum_i q_ia |v_i|^2. (With the rounded xi a point of 551d-real, where D forces three fields to vanish exactly, has V = 1e-33.)
+        mp.mp.dps = 60
+        self.xi_mp = [sum(abs(self.v0_mp[i]) ** 2 * mp.mpf(float(self.q[i, a])) for i in range(N)) for a in range(len(self.xi))]
+        assert max(abs(float(t) - x) for t, x in zip(self.xi_mp, self.xi, strict=True)) < 1e-12, "xi of the stored point differs from the stored xi"
+        self.xi = np.array([float(t) for t in self.xi_mp])
         self.nd, self.nr = len(self.xi), len(self.roots)
+        self.off = np.flatnonzero(self.v0 == 0) if SUPPORT[0] else np.zeros(0, int)
+        # A U(1) under which no field of the support is charged has D identically zero there; with the stored (rounded) charges it is noise of 1e-17. Those directions are projected out of D.
+        self.dproj = np.eye(self.nd)
+        if SUPPORT[0]:
+            _, sq, vq = np.linalg.svd(self.q[self.v0 != 0])
+            for w in vq[np.r_[sq, np.zeros(self.nd - len(sq))] < 1e-12]:
+                self.dproj -= np.outer(w, w)
+        self.unbroken = int(round(self.nd - np.trace(self.dproj)))
 
     def tables(self):
         """Index tables of the first and second derivatives of W: rows of positions padded with N (a dummy field equal to 1)."""
@@ -60,8 +78,9 @@ class Zero:
                 for j, e2 in m1.items():
                     t2.append((i, j, c * e * e2, sorted((m1 - Counter([j])).elements())))
         pad = lambda rows, w: np.array([r + [N] * (w - len(r)) for r in rows], int)  # noqa: E731
-        self.i1, self.c1, self.m1 = np.array([a[0] for a in t1]), np.array([a[1] for a in t1]), pad([a[2] for a in t1], 6)
-        self.i2, self.j2, self.c2, self.m2 = np.array([a[0] for a in t2]), np.array([a[1] for a in t2]), np.array([a[2] for a in t2]), pad([a[3] for a in t2], 5)
+        top = max(sum(cnt.values()) for cnt, _ in self.w)
+        self.i1, self.c1, self.m1 = np.array([a[0] for a in t1]), np.array([a[1] for a in t1]), pad([a[2] for a in t1], top - 1)
+        self.i2, self.j2, self.c2, self.m2 = np.array([a[0] for a in t2]), np.array([a[1] for a in t2]), np.array([a[2] for a in t2]), pad([a[3] for a in t2], top - 2)
 
     def fh(self, v, hess=True):
         if not hasattr(self, "i1"):
@@ -76,7 +95,7 @@ class Zero:
 
     def res(self, v):
         f, _ = self.fh(v, False)
-        d = (np.abs(v) ** 2) @ self.q - self.xi
+        d = self.dproj @ ((np.abs(v) ** 2) @ self.q - self.xi)
         rt = [sum(np.conj(v[i]) * zz * v[j] for i, j, zz in r) for r in self.roots]
         return np.r_[f.real, f.imag, d / 2**0.5, np.real(rt), np.imag(rt)]
 
@@ -84,8 +103,8 @@ class Zero:
         _, h = self.fh(v)
         j = np.zeros((2 * N + self.nd + 2 * self.nr, 2 * N))
         j[:N, :N], j[:N, N:], j[N : 2 * N, :N], j[N : 2 * N, N:] = h.real, -h.imag, h.imag, h.real
-        j[2 * N : 2 * N + self.nd, :N] = (2 * self.q * v.real[:, None]).T / 2**0.5
-        j[2 * N : 2 * N + self.nd, N:] = (2 * self.q * v.imag[:, None]).T / 2**0.5
+        j[2 * N : 2 * N + self.nd, :N] = self.dproj @ (2 * self.q * v.real[:, None]).T / 2**0.5
+        j[2 * N : 2 * N + self.nd, N:] = self.dproj @ (2 * self.q * v.imag[:, None]).T / 2**0.5
         for k, r in enumerate(self.roots):
             row = np.zeros(2 * N, complex)
             for a, b, zz in r:
@@ -94,6 +113,8 @@ class Zero:
                 row[a] += zz * v[b]
                 row[N + a] += -1j * zz * v[b]
             j[2 * N + self.nd + 2 * k], j[2 * N + self.nd + 2 * k + 1] = row.real, row.imag
+        j[:, self.off] = 0                                                   # with SUPPORT: no step ever moves a field that is off (least-norm steps, null directions)
+        j[:, N + self.off] = 0
         return j
 
     def gauge(self, v):
@@ -113,13 +134,16 @@ class Zero:
             r, j = self.res(v), self.jac(v)
             if extra is not None:
                 er, eg = extra(v)
+                eg = eg.copy()
+                eg[:, self.off] = 0
                 r = np.r_[r, np.real(er), np.imag(er)]
                 j = np.vstack([j, np.c_[eg.real, -eg.imag], np.c_[eg.imag, eg.real]])
             nr = np.linalg.norm(r)
             if nr < tol:
                 return v, nr, True
-            sc = np.maximum(np.linalg.norm(j, axis=1), 1e-30) if extra is not None else 1.0
+            sc = (lambda nn: np.where(nn < 1e-12, 1.0, nn))(np.linalg.norm(j, axis=1)) if extra is not None else 1.0
             step = -np.linalg.lstsq(j / (sc[:, None] if extra is not None else 1.0), r / sc, rcond=1e-11)[0]
+            step[self.off] = step[N + self.off] = 0
             big = np.abs(step).max()
             if big > maxstep:
                 step *= maxstep / big
@@ -134,7 +158,9 @@ class Zero:
             for i, t in g.items():
                 f[i] += t
         mod = [abs(t) ** 2 for t in v]
-        dt = [sum(mod[i] * mp.mpf(float(self.q[i, a])) for i in range(N)) - mp.mpf(float(self.xi[a])) for a in range(self.nd)]
+        dt = [sum(mod[i] * mp.mpf(float(self.q[i, a])) for i in range(N)) - self.xi_mp[a] for a in range(self.nd)]
+        if self.unbroken:
+            dt = [sum(mp.mpf(float(self.dproj[a, c])) * dt[c] for c in range(self.nd)) for a in range(self.nd)]
         rt = [sum(mp.conj(v[i]) * mp.mpf(float(zz)) * v[j] for i, j, zz in r) for r in self.roots]
         return f, dt, rt, sum(abs(t) ** 2 for t in f) + sum(t**2 for t in dt) / 2 + sum(abs(t) ** 2 for t in rt)
 
@@ -163,11 +189,15 @@ class Zero:
             r = np.r_[[float(mp.re(t) / scale) for t in f], [float(mp.im(t) / scale) for t in f], [float(t / scale) / 2**0.5 for t in dt], [float(mp.re(t) / scale) for t in rt], [float(mp.im(t) / scale) for t in rt]]
             if ex is not None:
                 _, eg = ex(vd)
+                eg = eg.copy()
+                eg[:, self.off] = 0
                 r = np.r_[r, [float(mp.re(t) / scale) for t in er], [float(mp.im(t) / scale) for t in er]]
                 j = np.vstack([j, np.c_[eg.real, -eg.imag], np.c_[eg.imag, eg.real]])
-                sc = np.maximum(np.linalg.norm(j, axis=1), 1e-30)
+                sc = np.linalg.norm(j, axis=1)
+                sc = np.where(sc < 1e-12, 1.0, sc)
                 j, r = j / sc[:, None], r / sc
             step = -np.linalg.lstsq(j, r, rcond=1e-13)[0]
+            step[self.off] = step[N + self.off] = 0
             x = [x[i] + mp.mpf(scale) * mp.mpc(step[i], step[N + i]) for i in range(N)]
         return x, float(pot)
 
@@ -206,14 +236,17 @@ def local(cert_path, out, dest):
     _, h = z.fh(v)
     hs = np.linalg.svd(h, compute_uv=False)
     j = z.jac(v)
-    u, sv, vt = np.linalg.svd(j)
+    live = np.setdiff1d(np.arange(2 * N), np.r_[z.off, N + z.off])       # with SUPPORT the coordinates of the fields that are off are not variables
+    u, sv, vl = np.linalg.svd(j[:, live])
+    vt = np.zeros((len(live), 2 * N))
+    vt[:, live] = vl
     g = z.gauge(v)
-    res = {"fields on": int((np.abs(v) > 0).sum()), "largest vev": float(np.abs(v).max()), "second derivatives of W: singular values": hs.tolist(),
+    res = {"paths and flat directions restricted to the support of the stored point": SUPPORT[0], "fields on": int((np.abs(v) > 0).sum()), "largest vev": float(np.abs(v).max()), "second derivatives of W: singular values": hs.tolist(),
            "rank of the second derivatives (above 1e-12; above 1e-6)": [int((hs > 1e-12).sum()), int((hs > 1e-6).sum())],
-           "real Jacobian of (F, D): singular values below 1e-5": sv[sv < 1e-5].tolist(), "broken gauge directions (real)": int(np.linalg.matrix_rank(g, 1e-9)), "largest |J . gauge|": float(np.abs(j @ g.T).max())}
+           "real Jacobian of (F, D): singular values below 1e-5": sv[sv < 1e-5].tolist(), "broken gauge directions (real)": int(np.linalg.matrix_rank(g, 1e-9)), "U(1) directions under which no field of the support is charged (D projected out)": z.unbroken, "largest |J . gauge|": float(np.abs(j @ g.T).max())}
     for tol in (1e-12, 1e-6):
         rk = int((sv > tol).sum())
-        res[f"flat directions with singular values up to {tol:g}: real null dimension, complex dimension after the gauge directions"] = [2 * N - rk, (2 * N - rk - res["broken gauge directions (real)"]) / 2]
+        res[f"flat directions with singular values up to {tol:g}: real null dimension, complex dimension after the gauge directions"] = [len(live) - rk, (len(live) - rk - res["broken gauge directions (real)"]) / 2]
     rk = int((sv > 1e-12).sum())
     null = vt[rk:].T                                                     # (124, d)
     gq = np.linalg.svd(g.T, full_matrices=False)[0][:, : res["broken gauge directions (real)"]]
@@ -343,8 +376,10 @@ def reach(cert_path, out, dest):
         nstep = max(4, int(length / 0.02))
         ok = True
         for it in range(nstep):
-            _, s1, vt = np.linalg.svd(z.jac(v))
-            null = vt[int((s1 > 1e-6).sum()):]
+            live = np.setdiff1d(np.arange(2 * N), np.r_[z.off, N + z.off])
+            _, s1, vl = np.linalg.svd(z.jac(v)[:, live])
+            null = np.zeros((len(live) - int((s1 > 1e-6).sum()), 2 * N))
+            null[:, live] = vl[int((s1 > 1e-6).sum()):]
             if trial % 2 == 0 or it == 0:
                 d = null.T @ rng.normal(size=len(null))
                 d /= np.linalg.norm(d)
@@ -534,7 +569,10 @@ class Masses:
         rng = RNG(7740 + dr)
         u1, phase = rng.uniform(0, 1, self.nrows), rng.uniform(0, 2 * np.pi, self.nrows)
         mod = 0.5 + u1 if law == "A" else 3.0 ** (2 * u1 - 1)
-        return np.where(np.isnan(self.fix), (mod * np.exp(1j * phase))[self.sel], self.fix)
+        out = np.where(np.isnan(self.fix), (mod * np.exp(1j * phase))[self.sel], self.fix)
+        if COEF6[0] is not None:
+            out[self.ib8] = out[self.ib3] = COEF6[0]
+        return out
 
     def pairs(self, v, co):
         val = co * np.append(v, 1.0)[self.pos].prod(1)
@@ -585,6 +623,8 @@ class Count:
         def load(cp, o):
             if "t" not in cache:
                 cache["t"] = lt(cp, o)
+                for pt_ in cache["t"][1]["points"].values():                 # certificates of 551d-real do not store V; count only uses it for a floor of 1e-12
+                    pt_.setdefault("V at storing", 1e-60)
             return cache["t"]
 
         def grid(loops=2, tanb=10.0):
@@ -615,6 +655,7 @@ class Count:
         """law None: both laws, as count does: {"A": [...], "B": [...]}. law "A" or "B": that law only, draw number offset: one dict."""
         self.store.clear()
         self.one, self.exact, self.calls = law, exact, 0
+        s.load_tensors(self.cert_path, self.out)                             # loaded once, before the generator is replaced: the content draws its hash with it
         if x is not None:
             be.load_points = lambda cert: {next(iter(cert["points"])): x}
         np.random.default_rng = (lambda seed: _Gen(RNG(seed + offset), law)) if law else (lambda seed: RNG(seed + offset))
@@ -631,9 +672,12 @@ FLOOR = {"Q": 2500.0, "d": 2500.0, "octet": 2500.0, "e": 1000.0, "L": 1000.0, "W
 T6 = ("Q", "d", "e", "L", "W3", "octet")
 
 
-def items_of(o, fa):
-    """The ten items at a point from one draw of count, forces with thresholds and every mass as generated; item 8 by the experimental floors."""
+def items_of(o, fa, fix=None):
+    """The ten items at a point from one draw of count, forces with thresholds and every mass as generated; item 8 by the experimental floors.
+    fix: pair masses from Masses.pairs at the same point, used for the octet and W3 when their coefficient is given (COEF6)."""
     pr = {t: np.array(o[t]) * s.MS for t in T6}
+    if fix is not None and COEF6[0] is not None:
+        pr["octet"], pr["W3"] = np.array(fix["octet"]), np.array(fix["W3"])
     need = o["need"]
     jn = tf.jmin_of(need)
     un = unfitted(fa, pr, jn) if jn < len(ck.FMS) else [float("nan")] * 3
@@ -672,7 +716,9 @@ def joint(cert_path, out, thr, dest, draws="12"):
             o0 = base[law][dr]
             ref = {t: np.array(o0[t]) * s.MS for t in T6}
             agree = max(float(np.abs(np.log(np.sort(p0[t]) / np.sort(ref[t]))).max()) for t in T6)
-            i0_ = items_of(o0, fa)
+            if COEF6[0] is not None:
+                ref["octet"], ref["W3"] = p0["octet"], p0["W3"]
+            i0_ = items_of(o0, fa, p0)
             jj = min(tf.jmin_of(i0_["need"]), len(ck.FMS) - 1)
             row = {"draw": dr, "double-precision masses against count, largest |ln ratio|": agree, "stored point": {k: v for k, v in i0_.items() if k != "pairs"}}
             row["stored point"]["miss without thresholds, nothing chosen, m_S free"] = unfitted(f2, ref)
@@ -696,7 +742,7 @@ def joint(cert_path, out, thr, dest, draws="12"):
                                "mu log10 GeV": float(np.log10(max(pp["mu"], 1e-300))), "largest vev": float(np.abs(vv).max()), "miss, nothing chosen, m_S free": unfitted(fa, {t: pp[t] for t in T6})[0]})
                 row["along the least-norm path that lowers b at a = 0"] = tr
 
-            def finish(v, alpha, beta, info, exact, dr=dr, law=law):
+            def finish(v, alpha, beta, info, exact, dr=dr, law=law, co=co):
                 """Certify in 50 digits and run every check of count at the point, for this draw."""
                 x, pot = z.certify(v, alpha=alpha, beta=beta)
                 xd = np.array([complex(t) for t in x])
@@ -704,9 +750,10 @@ def joint(cert_path, out, thr, dest, draws="12"):
                          "|x29|, |x48|": [float(abs(xd[I29])), float(abs(xd[IB[2]]))], "vevs of the four fields of b": [float(abs(xd[i])) for i in IB],
                          "fields that were above 1e-3 and fall below a hundredth": [names[i] for i in range(N) if abs(v0[i]) > 1e-3 and abs(xd[i]) < 1e-2 * abs(v0[i])]}
                 o1 = cnt.run(x, 1, dr, law, exact)
-                info["checks"] = {k: v_ for k, v_ in items_of(o1, fa).items() if k != "pairs"}
+                io = items_of(o1, fa, ms.pairs(xd, co))
+                info["checks"] = {k: v_ for k, v_ in io.items() if k != "pairs"}
                 info["neutral states counted in 40 digits"] = bool(exact)
-                info["pairs"] = {t: (np.array(o1[t]) * s.MS).tolist() for t in T6}
+                info["pairs"] = io["pairs"]
                 return info, x
 
             # ---- points on the branch a = 0: |b| moved until the octet sits at the best place of the line (one real number used), five routes
@@ -740,7 +787,7 @@ def joint(cert_path, out, thr, dest, draws="12"):
             if good:
                 bk = max(good, key=lambda k: (routes[k]["checks"]["passed of 3 to 12"], -routes[k]["checks"]["miss, nothing chosen, m_S free"][0]))
                 o1 = cnt.run(routes[bk]["_x"], 1, dr, law, True)
-                routes[bk]["checks"] = {k: v_ for k, v_ in items_of(o1, fa).items() if k != "pairs"}
+                routes[bk]["checks"] = {k: v_ for k, v_ in items_of(o1, fa, ms.pairs(np.array([complex(t_) for t_ in routes[bk]["_x"]]), co)).items() if k != "pairs"}
                 routes[bk]["neutral states counted in 40 digits"] = True
                 row["best line point"] = bk
             for q in routes.values():
@@ -750,6 +797,10 @@ def joint(cert_path, out, thr, dest, draws="12"):
             tuned = {"status": "not found"}
             tgt, v, alpha, beta = fit, v0, None, None
             for rnd in range(3):
+                if abs(c8 - c3) < 1e-12:
+                    tuned = {"status": "not possible: the two degree-6 coefficients are equal, so no choice of a and b separates the two masses"}
+                    v = None
+                    break
                 m8, m3 = 10.0 ** tgt[1] / s.MS, 10.0 ** tgt[2] / s.MS
                 beta = (m8 - m3) / 2 / (c8 - c3)
                 alpha = (m3 / 2 - c3 * beta) / ca
@@ -855,9 +906,12 @@ def delta(out, thr, joint_path, dest):
     print(json.dumps({k: (v if k != "laws" else {a: {c: d for c, d in b.items() if c != "rows"} for a, b in v.items()}) for k, v in res.items()}, indent=1))
 
 
-def everything(cert_path, out, thr, prefix, draws="20"):
+def everything(cert_path, out, thr, prefix, draws="20", coef6=None):
     """The whole chain on a stored certificate (point and coefficients of W in one file, the format of chosen_551d_cert_*.json.gz). DIR must hold the tables that
     s551d_second.py (fields, w, tensors) and s551d_checks.py (terms) build from the same certificate. The positions of x29, x42, the four fields of b and (120, 0) are checked by name."""
+    if coef6 is not None:
+        COEF6[0] = complex(float(coef6))
+        SUPPORT[0] = True
     nm = [f["name"] for f in bt.load_cert(cert_path)["fields"]]
     assert [nm[i] for i in (I29, I42, *IB, I120)] == ["(62, 0)", "(91, 0)", "(3, 0)", "(35, 1)", "(48, 0)", "(111, 0)", "(120, 0)"], "another field order: set I29, I42, IB, I120"
     local(cert_path, out, prefix + "_local.json")

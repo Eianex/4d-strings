@@ -667,3 +667,169 @@ asks in 551D40AD725A and is used for the other contents as a common reference (t
 For each line I state what would falsify it. **Limits known beforehand:** selection rules without the hidden-group
 projection outside 551D40AD725A; identical monomial lists mean a ratio of order one only barring a cancellation
 between two monomials; running of the pair masses not included; m_S of the proton is a proxy for the other contents.
+
+---
+
+# Second addendum: the point of 551d-real (W real to degree 5)
+
+Proposed IDs R7813 to R7819. Input: `origin/opus-5.5-high/551d-real` @ d30f8c98, certificate
+`data/real_551d_cert_Z0_A0_degree7.json.gz` (sha256 fa9a48a8...b527fe, checked), first point "69+3 off, joint
+descent". No search and no descent: the wrapper of the first part, `s551d_unify.py all CERT DIR THR PREFIX 10 -9.89`,
+and `unify_structure.py levers`. Results: `data/s551d_unify_real7_{local,target,reach,joint,delta,levers}.json`.
+**Label of every number here: W real to degree 5, drawn from degree 6 (their draw A0), mass coefficients drawn from
+total degree 5 except the octet and W3 term, set to the computed -9.89 for both; 10 draws per law.**
+
+## What had to change before the wrapper ran (said first, because "ready" was too optimistic)
+
+The wrapper did not run on their certificate as it stood. Four changes to the reading of the point, none to the
+physics, and two repairs:
+1. The stored xi is a double-precision vector; with it their point has V = 1e-33 in my evaluator. xi is now taken
+   from the stored point itself in 60 digits (sum of q |v|^2); their point then has V = 2.7e-93 (theirs 1.7e-156 with
+   exact charges; mine is limited by the rounded charge matrix of the file).
+2. Fields that are off stay off: every path is kept inside the 34-field support. Without this the solver switches
+   on, at about 1e-9, the fields that D forces to zero, the artefact their report describes. So fields outside the
+   support are not explored here.
+3. The D term of the hidden U(1) that the support leaves unbroken is identically zero there; with the rounded
+   charges it is noise of 1e-17 and is projected out.
+4. The octet and W3 coefficient of the degree-6 term is the computed one, equal for both.
+5. Repairs: their file has no stored V (the checks code read it for a floor); with the support frozen the count of
+   flat directions and the free sampling counted the frozen coordinates. A first run failed on these; the numbers
+   below are from the rerun.
+New points are certified with V at most 2.6e-65 (criterion 1e-50). The degree-8 certificate reads (V = 4.4e-70) but
+the chain is not run on it: my checks are hard-wired to masses of order 7, which is not the consistent order for a
+degree-8 zero. Their numbers are quoted for it.
+
+## B1. The three residuals, W real to degree 5 (R7813)
+
+Miss in 1/alpha, cut 0.5, thresholds of the content in; 5 %, median, 95 %.
+
+| | law A | law B | drawn W (first part), A / B medians |
+|---|---|---|---|
+| (a) nothing refitted, m_S free | 2.12 - 2.15 - 2.21 | 2.04 - 2.16 - 2.26 | 1.38 / 1.48 |
+| (a) the same without thresholds | 2.13 - 2.21 - 2.25 | 2.07 - 2.19 - 2.27 | 1.45 / 1.53 |
+| (a) nothing refitted, m_S from proton dimension 5 | 4.87 - 4.99 - 5.08 | 4.85 - 5.02 - 5.12 | 4.40 / 4.53 |
+| (b) octet and W3 fitted by hand, m_S free | 0.023 - 0.033 - 0.041 | 0.019 - 0.034 - 0.052 | 0.038 / 0.043 |
+| (b) the same, m_S from the proton | 0.033 - 0.044 - 0.065 | 0.032 - 0.047 - 0.076 | 0.055 / 0.052 |
+| (c) best reachable point of the line, masses as generated, m_S free | 0.27 - 0.34 - 0.41 (10 of 10 pass) | 0.22 - 0.36 - 0.54 (8 of 10) | 0.40 / 0.41 |
+| (c) the same, m_S from the proton there | 3.02 - 3.12 - 3.28 | 3.03 - 3.22 - 3.59 | 3.3 / 3.3 |
+
+Their table gives 2.16 - 2.30 - 2.41 and 4.85 - 4.96 - 5.10 for (a) with the computed coefficient: the same
+numbers within the spread (20 draws there, 10 here). With the real coefficient the octet and W3 are generated at
+7e16 GeV, both, a decade above the drawn value, and the unfitted residual is worse than on the old point. Fitted by
+hand: octet 1e8.1 to 1e8.75, W3 1e3.1 to 1e4.0 GeV, eight and thirteen decades below what is generated.
+
+## B2. The structural verdict with the ratio exactly 1 (R7814, R7815)
+
+**On this branch the two-lever fit is excluded up to terms with 8 vevs. This is a mathematical statement for those
+orders, with three inputs:** (i) the octet and W3 have one mass term to 8 vevs in this support,
+(3,0)(35,1)(48,0)(111,0) (their rank table; in my table to 5 vevs every other monomial needs (62,0), (0,0) or a
+(23,.) field, all off here); (ii) its coefficient is the same for both (their computation, equal sample by sample);
+(iii) the couplings need octet / W3 between 1e3.0 and 1e6.75 when m_S is at least what dimension 5 asks (R7766; at
+this point the line of ratio 1 is 1.9 - 2.1 - 2.4 decades from the target region, best miss on it 1.25). What it
+does not cover: terms with 9 or more vevs, another support (with (62,0) on the quartic term enters, but its exact
+coefficient is also equal for both), and the running of the two masses below the string scale, which is not in any
+of these codes and separates them by a factor of order one. (62,0) cannot be switched on inside the support, also
+with the vev of (120,0) sent to zero (three sizes, all fail).
+
+The line itself is still there: the point has 9 complex flat directions inside its support (their count: 20 real,
+not reconciled with my 18), |b| varies from 3.6e-4 to 0.045 in 223 completed random walks, and was lowered 12 decades
+on a certified zero (V = 2.9e-66) by the vev of (48,0).
+
+**Which pairs must be the levers.** Pair masses as generated (first draw, log10 GeV): Q 16.7; d 11.7, 13.8, 14.4,
+15.0, 16.4, 16.8, 17.4, 17.5; e 17.5, 17.6; L 12.6, 12.65, 16.0, 16.2, 17.5; octet = W3 16.87. The two conditions at
+x = 12 and m_S from the proton, by type (D_1, D_2): MSSM with thresholds (+2.18, -4.20); d (-6.9, -1.4);
+L (+5.0, +1.0); octet (-0.95, 0); W3 (+0.63, +0.32); Q (+0.37, +0.51); e (0, -0.08). Sum: (+0.3, -3.8). So D_1 is
+already met by the d and L pairs as generated; **what is missing is D_2, by 3.8**, and only W3, Q and L raise D_2.
+
+Least miss with m_S from the proton when one or two types are freed between floor and M_s and everything else
+stays as generated (x from 10 to 14; medians, law A / B; the octet and W3 move together):
+
+| freed | least miss | passes |
+|---|---|---|
+| nothing | 4.99 / 5.02 | 0 |
+| octet = W3 alone | 1.26 / 1.27 | 0 |
+| Q alone | 1.69 / 1.70 | 0 |
+| d alone, e alone, L alone | 4.9 | 0 |
+| octet = W3 and d | 0.04 / 0.07 | all draws |
+| octet = W3 and L | 0.04 / 0.05 | all draws |
+| octet = W3 and Q | 0.04 / 0.04 | all draws |
+| Q and d; Q and L | 0.04, 0.05 | all draws |
+| d and L; d and e; e and L; Q and e; e and octet = W3 | 1.2 to 4.9 | 0 |
+
+So no single type is enough, and the octet with W3 at a common mass is still the best first lever: it needs one
+partner, the d pairs, the L pairs or the Q pair. With every pair as generated the miss is 5.0 (2.15 with m_S free).
+
+## B3. The unbroken U(1) and the four massless N (R7816)
+
+- **Running of the three couplings:** they do not enter. No state with Standard Model charge carries that U(1)
+  (their statement, from the integer charges), so its vector multiplet and the N are singlets: no term at one or
+  two loops, and no kinetic mixing with hypercharge at one loop from the massless spectrum.
+- **Thresholds:** the orbifold-point thresholds used do not know about the vacuum at all (limit already stated).
+- **Checks:** only the neutrino item. At the stored point my rerun finds 5 N without mass in the draws counted in
+  40 digits and 7 in the draws counted in double precision, the same pair of numbers as their report; a Dirac
+  neutrino of 2400 - 4100 - 16000 eV (law A). At the best line point: 5 N without mass and a Dirac mass of 2 to
+  5 MeV. Item 13 fails everywhere.
+- **Count of chosen numbers: unchanged** (string coupling, m_S, electroweak adjustment, and either two masses by
+  hand or one real flat direction for the line point). What changes is the third line of the count, light states
+  outside the score: one massless hidden vector multiplet and four exactly massless singlet fermions are added.
+  They are neutral, so the thirteen checks do not see them; radiation at nucleosynthesis would, and that is not
+  computed by anyone here. Flat directions: 9 complex inside the support (17 if fields outside it could move).
+
+## B4. The other conditions at the best line point (R7817)
+
+Route by the vev of (48,0) in 19 of 20 draws ((48,0) from 0.131 to about 1e-3; octet = W3 = 7e13 GeV). Share of draws,
+law A / B: mu at most m_S 0.9 / 1.0; forces with m_S from the proton 0 / 0 (with m_S free 1.0 / 0.8, m_S = 2.5 TeV
+against 4e10 GeV asked by dimension 5); dimension 5 1.0 / 1.0; **dimension 6 1.0 / 0.7** (it was 0.1 to 0.2 on the
+old point); pairs 1.0; top 1.0; **up hierarchy 0 / 0.1**; bottom/top 1.0; tau/bottom 0.5; neutrinos 0. Items 3 to
+12: 5 to 7 of 9, never all. The other routes: least norm 5 or 6 of 9 with dimension 6 failing by 4 decades; by
+(3,0) 3 of 9; by (35,1) no path; by (111,0) the vev bound in 17 of 20.
+
+## B5. What this point needs, in order (R7818)
+
+To reproduce the forces without chosen masses, this vacuum needs, first, **a source for D_2**: about 3.8 units with
+m_S from the proton, which at these orders can only come from W3 with the octet at a common mass near 1e8 to 1e11
+GeV plus one partner type moved by decades (a d pair lighter, or the L pairs or the Q pair lighter), since the
+ratio octet / W3 is fixed at 1; the cheapest reading is |b| lowered by five to eight decades along the vev of (48,0),
+which exists on certified zeros, together with a second flat direction acting on the d, L or Q masses, which was
+not searched. Second, **m_S**: every reading with the forces passing and nothing chosen has m_S at 2.5 TeV, seven
+decades below what dimension 5 asks, so either the dimension-5 operators must be smaller at the moved point than
+here or the partner lever must do the work at high m_S. Third, **the up-quark Yukawa survives the move**: it falls
+two decades when (48,0) is lowered. Fourth, the things that fail independently of the forces: the neutrinos (four
+massless N from the unbroken U(1) and a Dirac state at keV), the electron mass at order 7, and a zero at degree 9.
+Fifth, the unknown differential threshold with the vevs on: the fitted verdict flips from 0.27 per unit of level,
+the line-point verdict from 0.18.
+
+## Status of each statement (second addendum)
+
+| ID | statement | status |
+|---|---|---|
+| R7813 | Degree-7 point of 551d-real: miss with nothing refitted 2.15 (m_S free) and 5.0 (m_S from the proton); fitted by hand 0.03 to 0.05; best line point 0.34 / 0.36 with m_S free and 3.1 / 3.2 with m_S from the proton | numerical, 10 draws per law; W real to degree 5 |
+| R7814 | On that branch the fit with the octet and W3 as the two levers is excluded to 8 vevs: one mass term, equal coefficients, required ratio 1e3 to 1e6.75 | follows from R7766, R7767 and the rank table and coefficient of 551d-real (theirs, numerical) |
+| R7815 | With every pair as generated D_1 is met and D_2 misses by 3.8; no single type suffices; octet = W3 with d, L or Q, or Q with d or L, do (miss 0.04 to 0.07 in all draws) | numerical, grid of 121 values per lever |
+| R7816 | The unbroken hidden U(1) and its massless N do not enter the running of the three couplings; they enter the neutrino item only; the count of chosen numbers does not change, the list of light states outside the score grows by one vector multiplet and four N | physical argument from the charges stated by 551d-real; neutrino numbers numerical |
+| R7817 | Best line point on the real-W branch: items 3 to 12 pass 5 to 7 of 9; dimension 6 passes there, the up hierarchy does not | numerical, certified zeros (V at most 2.6e-65) |
+| R7818 | Order of needs: a source for D_2 beyond the octet and W3, m_S, the up Yukawa, then neutrinos, electron, degree 9 | reading of R7813 to R7817 |
+| R7819 | `s551d_unify.py all` runs on certificates of 551d-real after the four changes listed; before them it did not | run once, exit 0 |
+
+## What is not shown (second addendum)
+
+- No search over the second lever (which flat direction moves the d, L or Q masses where B2 asks, with the other
+  items kept). That is the exact next step.
+- Fields outside the support are frozen; branches that switch them on are not explored.
+- 10 draws per law; the degree-6 coefficient of W itself is their draw A0; mass coefficients of total degree 5 and
+  7 are drawn. The degree-8 zero is not run through the chain.
+- The lever table uses x from 10 to 14; the joint table uses the grid of the base from 5.6 (that is why "nothing
+  refitted, m_S free" is 2.15 there and 2.9 in the lever file).
+- One code; the certification of new points uses the rounded charge matrix of the file.
+
+## How to check (second addendum)
+
+```
+cd agents/opus-5.5-high/scripts; D=../data; B=$D/real_551d_cert_Z0_A0_degree7.json.gz; mkdir out7
+git checkout origin/opus-5.5-high/551d-real -- $B; git checkout origin/opus-5.5-high/551d-chosen -- $D/chosen_551d_quartic.json
+python s551d_second.py fields $B out7; python s551d_second.py w $B out7; python s551d_second.py tensors $B out7; python s551d_checks.py terms $B out7
+python s551d_unify.py all $B out7 $D/s551d_thresholds.json $D/s551d_unify_real7 10 -9.89      # 30 min
+python unify_structure.py levers $D/s551d_unify_real7_joint.json $D/s551d_thresholds.json $D/s551d_unify_real7_levers.json
+```
+
+Checks run: these commands, `ruff check` on the two scripts (passes). No pytest, no Lean.

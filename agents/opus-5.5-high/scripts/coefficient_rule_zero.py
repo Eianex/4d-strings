@@ -8,7 +8,6 @@ The right-moving form is an eigenvector H of K (the holomorphic top form). lambd
 Rule: coefficient = V_H sum_t w_t lambda(L_t) lambda(R_t), V_H = int |H|^2; zero if the sum is 0 mod p.
 """
 
-import itertools
 import math
 from collections import defaultdict
 from fractions import Fraction as Fr
@@ -16,7 +15,7 @@ from fractions import Fraction as Fr
 import coefficient_rule as cr
 import numpy as np
 
-O = cr.O
+ORIGIN = cr.O
 
 
 def forms(amp, ids, acc=None):
@@ -34,7 +33,7 @@ def forms(amp, ids, acc=None):
 
 
 def origin(k, n):
-    return k[1] == O or k[1] == n + 1
+    return k[1] == ORIGIN or k[1] == n + 1
 
 
 def expand(powers, n):
@@ -216,18 +215,18 @@ class Rule:
             if len(ker):
                 eig.append((u, ker, nullspace(Mk.T % p, p)))   # generalized eigenspace and its left partner
         self.eig = [(u, len(k)) for u, k, _ in eig]
-        used = [(u, k, l) for u, k, l in eig if any((l @ g % p).any() for g in cand)]
+        used = [(u, k, d) for u, k, d in eig if any((d @ g % p).any() for g in cand)]
         self.used = [(u, len(k)) for u, k, _ in used]
         if not used:
             return 0, None, None, []
         parts = []
-        for u, k, l in used:
-            # pairing in this eigenspace: matrices l.L and l.R in the dual basis
-            G = l @ k.T % p
+        for u, k, dual in used:
+            # pairing in this eigenspace: matrices dual.L and dual.R in the dual basis
+            G = dual @ k.T % p
             Gi = inverse(G, p)
             T = np.zeros((len(k), len(k)), np.int64)
             for (a, b), w in zip(L, self.w, strict=True):
-                x, y = Gi @ (l @ a % p) % p, Gi @ (l @ b % p) % p
+                x, y = Gi @ (dual @ a % p) % p, Gi @ (dual @ b % p) % p
                 T = (T + w.numerator * pow(w.denominator, -1, p) * np.outer(x, y)) % p
             parts.append((u, T, k))
         self.parts = parts

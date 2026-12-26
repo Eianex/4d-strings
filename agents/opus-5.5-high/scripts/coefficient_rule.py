@@ -322,7 +322,7 @@ def identify(r, tol=1e-9):
 
 
 # ---------------------------------------------------------------- the same on the cover, for two twist fields
-O = "o"                                                        # the point w = 0; the others are (label, sign) for sign * w_label, w_0 = 1
+O = "o"  # noqa: E741                                                        # the point w = 0; the others are (label, sign) for sign * w_label, w_0 = 1
 
 
 def cover_terms(acc):

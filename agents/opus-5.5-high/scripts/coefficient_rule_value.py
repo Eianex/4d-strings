@@ -3,7 +3,7 @@ r"""Values from the coefficient rule (task coefficient-rule, section 2): coeffic
 
 lambda: rational number read from its residues modulo several primes p = 1 mod 6. V = int |H|^2, H the right-moving form: from one member of the same family
 (same exponents modulo 1) that integrates point by point (coefficient_rule.exact), divided by its own lambda. No integral is evaluated numerically.
-Run: python FILE FIELDS.pkl VALUES.json KEY OUT.json NAME [MAX]
+Run: python FILE FIELDS.pkl VALUES.json KEY OUT.json NAME [MAX]   |   python FILE table FIELDS.pkl SCAN.json OUT.json [DEGREE]
 """
 
 import itertools
@@ -18,7 +18,7 @@ import coefficient_rule as cr
 import coefficient_rule_zero as cz
 import numpy as np
 
-PRIMES = (7, 13, 19, 31, 37)
+PRIMES = (7, 13, 19, 31, 37, 43)
 
 
 def crt(res):
@@ -120,7 +120,7 @@ def modp(P, p):
     return {k: Fr(v).numerator * pow(Fr(v).denominator, -1, p) % p for k, v in P.items()}
 
 
-def solve(terms, n, volumes, primes=PRIMES[:4]):
+def solve(terms, n, volumes, primes=PRIMES):
     """(value / (2 pi)^n Lambda^n as float, sum w lambda lambda, V) or a string."""
     r = Value(terms, n)
     H = right_sum(r)
@@ -188,6 +188,38 @@ def volume(r, n, rf, H, primes, most=3):
     return None
 
 
+def table(fields, rows, out, top=7):
+    """Closed values of the monomials of a file of coefficient_rule_scan.py that are not zero: |coefficient| / Lambda^(k-3) = V x (sum w lambda lambda)."""
+    import b565_descent_zeros as bz
+
+    amp, at, _ = bz.amplitude(fields)
+    vol, stat, res, t0 = {}, Counter(), [], time.time()
+    for r in json.load(open(rows))["rows"]:
+        if r["degree"] > int(top) or r["degree"] < 5 or r["verdict"].startswith("zero") or (r["degree"] > 6 and not r["twist"]):
+            continue
+        ids = [at[i] for i in r["fields"]]
+        tw = [i for i in ids if amp.al.tw[i]]
+        got = []
+        for o in cr.orders(amp, [*tw, *(i for i in ids if not amp.al.tw[i])]):
+            f, n = cz.forms(amp, o)
+            got.append(solve(f, n, vol, PRIMES if n < 3 else PRIMES[:5] if n < 4 else PRIMES[:3]) if f else (0.0, Fr(0), None))
+            if not isinstance(got[-1], str) and isinstance(got[-1][0], float):
+                break
+        x = next((g for g in got if not isinstance(g, str) and isinstance(g[0], float)), None)
+        kind = "closed value" if x else next((g if isinstance(g, str) else g[0] for g in got if g[0] == "volume not found"), got[0] if isinstance(got[0], str) else got[0][0])
+        stat[r["degree"], r["twist"], kind] += 1
+        row = {"names": r["names"], "degree": r["degree"], "twist": r["twist"], "result": kind}
+        if x:
+            row |= {"value / Lambda^(k-3)": abs(x[0]), "2^(n/6) 3^j": (cr.identify(abs(x[0])) or [None] * 3)[1:], "rational factor": str(x[1])}
+        elif kind == "volume not found":
+            row["rational factor"] = str(next(g[1] for g in got if g[0] == kind))
+        res.append(row)
+        if n > 3:
+            print(row, f"{time.time() - t0:.0f} s", flush=True)
+    json.dump({"counts": [[*k, v] for k, v in sorted(stat.items())], "rows": res}, open(out, "w"), indent=0)
+    print(*(f"{k}: {v}" for k, v in sorted(stat.items())), Counter(str(r.get("2^(n/6) 3^j")) for r in res), f"{time.time() - t0:.0f} s", sep="\n", flush=True)
+
+
 def main(fields, values, key, out, name, most=10**9):
     import b565_descent_zeros as bz
 
@@ -217,7 +249,7 @@ def main(fields, values, key, out, name, most=10**9):
             if not f:
                 res = (0.0, Fr(0), None)
                 break
-            res = solve(f, n, vol)
+            res = solve(f, n, vol, PRIMES if n < 3 else PRIMES[:5])
             if not isinstance(res, str) and isinstance(res[0], float):
                 break
         x = abs(v) / L**n
@@ -235,4 +267,4 @@ def main(fields, values, key, out, name, most=10**9):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:])
+    table(*sys.argv[2:]) if sys.argv[1] == "table" else main(*sys.argv[1:])

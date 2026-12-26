@@ -57,7 +57,7 @@ class Module:
         for (i, j), v in self.c.items():
             self.near[i][j] = self.near[j][i] = v.numerator * pow(v.denominator, -1, q) % q
         monos = [m for d in range(deg + 1) for m in self.mono(d)]
-        for v, dv in self.fields():
+        for v, _ in self.fields():
             low = max(sum(k) for x in v.values() for k in x) - 1
             base = self.divergence(v)
             for g in monos:

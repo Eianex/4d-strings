@@ -106,7 +106,7 @@ def main(table, fields, known, out, top):
     name = {int(i): str(k) for i, k in zip(d["ids"], d["keys"], strict=False)}
     stat, rows, t0, seen = Counter(), [], time.time(), set()
     done = {tuple(r["fields"]): r for r in json.load(open(out))["rows"]} if os.path.exists(out) else {}  # resume
-    for _, t, deg, q in sorted((r for r in bz.rows(d) if r[1] == "W"), key=lambda r: r[2]):
+    for *_, deg, q in sorted((r for r in bz.rows(d) if r[1] == "W"), key=lambda r: r[2]):
         if deg < 4 or deg > int(top) or q in seen:
             continue
         seen.add(q)

@@ -3,9 +3,10 @@
 
 toy                                   SU(2) broken by two complex triplets, F = D = 0 in 40 digits: M g = 0, the spectrum with gauginos, and the wrong complement
 programs                              every function that takes a Goldstone direction out, against a matrix with a known answer
-m1 X.pkl CERT.json.gz NAME OUT.json [DRAWS] [LAWS]    551D40AD725A: |M g|, N without mass and light neutrinos in multiprecision, the same draws three ways:
+m1 X.pkl CERT.json.gz NAME OUT.json [DRAWS] [LAWS] [VEVS.json]    551D40AD725A: |M g|, N without mass and light neutrinos in multiprecision, the same draws three ways:
                                       published (conjugate, generators without the phases), complement (only the conjugate corrected), drawn (phases too: the true g),
                                       invariant (true g, and the N N coefficients of the draw made invariant under the odd hidden roots)
+blocks X.pkl CERT NAME [LAW SEED]                     the N N matrix block by block, as drawn and made invariant
 pairs T.pkl CERT.json.gz NAME OUT.json [DRAWS]        C14C91A0588D and B565D9970A05 class 18: the e and N Nbar blocks with their eaten pairs, the same way
 Invariance: for a root E that is odd under the matter parity, W = W0(phi) + N^T M(phi) N / 2 + ... is invariant to first order in N iff M(phi) (E phi) + E^T grad W0(phi) = 0 as a
 polynomial. The programs drew M without it; `Tie` moves the drawn coefficients the least distance that makes it hold (integer equations, residual in 113 bits).
@@ -284,7 +285,7 @@ def norm(x):
     return mp.sqrt(mp.fsum(abs(z) ** 2 for z in np.asarray(x, dtype=object).ravel()))
 
 
-def m1(path, cert, name, out, draws=6, laws="AB"):
+def m1(path, cert, name, out, draws=6, laws="AB", vevs=None):
     import a2cubed_alist_walk as aw
     import b565_degree9_solve as so
     import climb_551d as cl
@@ -294,7 +295,14 @@ def m1(path, cert, name, out, draws=6, laws="AB"):
 
     mp.mp.dps = 50
     rm.ZERO = mp.mpf("1e-25")
-    rec, _, y, _ = rm.stored(cert, name)
+    rec, sy, y, _ = rm.stored(cert, name)
+    if vevs:                                                             # a point of another program at the same W: json with 'v (re, im)' in the order of the fields of CERT
+        q = json.load(open(vevs))
+        q = q[0] if isinstance(q, list) else q
+        y, rec["name"] = [rm.read(z) for z in q["v (re, im)"]], os.path.basename(vevs)
+    V, rf, rd = sy.measure(y)[:3]
+    print(rec["name"], "V", mp.nstr(V, 3), "relative F", mp.nstr(rf, 3), "D", mp.nstr(rd, 3), flush=True)
+    assert V < mp.mpf("1e-50") or V < mp.mpf("1e-30") and rf < 1e-30             # the xi of the file is rounded at 1e-17
     k = rec["degree"]
     d, m, p = rl.build(path, rec["variant"], rec["wdraw"], k, show=False)
     m.c = rl.tz.sharp(m)
@@ -342,6 +350,57 @@ def m1(path, cert, name, out, draws=6, laws="AB"):
             print(law, seed, "miss", [f"{z:.1e}" for z in (*miss, *miss2)], {a: (row[a]["N without mass"], f"Dirac {max(row[a]['Dirac eV'], default=0):.3g} eV", f"seesaw {row[a]['seesaw eV'][2]:.3g} eV", f"least N {row[a]['lightest massive N GeV']:.2g} GeV", f"Mg {max(row[a]['|M g| / |M| |g|']):.0e}", row[a]["13"]) for a in ("published", "complement", "drawn", "invariant")}, flush=True)
             json.dump(res, open(out, "w"), indent=0, default=float)
     cl.law("A")
+
+
+def blocks(path, cert, name, law="A", seed=100):
+    """Connected blocks of the N N matrix at a point (states linked by an entry that is on): size, eaten directions, rank as drawn and made invariant, coupling to the light L."""
+    import b565_degree9_solve as so
+    import climb_551d as cl
+    import real_551d as rl
+    import real_551d_mp as rm
+
+    mp.mp.dps = 50
+    rec, _, y, _ = rm.stored(cert, name)
+    k = rec["degree"]
+    d, m, p = rl.build(path, rec["variant"], rec["wdraw"], k, show=False)
+    m.c = rl.tz.sharp(m)
+    tn, tl = ties(d, m, k)
+    gold = [x for x in (act(a, y) for a in d["vec N"]) if norm(x) > mp.mpf("1e-30")]
+    cl.law(law)
+    p.draw(np.random.default_rng(int(seed)))
+    so.cut(p, d, k)
+    c0 = p.c.astype(np.clongdouble)
+    c1 = tl(tn(c0)[0])[0]
+    got = {}
+    for kind, c in (("drawn", c0), ("invariant", c1)):
+        a = tensors(d, y, c, ["MN"], {})["MN"]
+        got[kind] = a + a.T
+    n = len(got["drawn"])
+    on = np.array([[abs(z) > 1e-25 for z in r] for r in got["drawn"]])
+    for g in gold:
+        s = [i for i in range(n) if abs(g[i]) > 1e-25]
+        on[np.ix_(s, s)] = True
+    lab, q = -np.ones(n, int), 0
+    for i in range(n):
+        if lab[i] < 0:
+            todo = [i]
+            while todo:
+                j = todo.pop()
+                if lab[j] < 0:
+                    lab[j] = q
+                    todo += np.flatnonzero(on[j]).tolist()
+            q += 1
+    print("states", n, "eaten", len(gold))
+    for b in range(q):
+        s = np.flatnonzero(lab == b)
+        gs_ = [[g[i] for i in s] for g in gold]
+        gs_ = [g for g in gs_ if norm(g) > mp.mpf("1e-30")]
+        pr, e = rm.complement(gs_, len(s))
+        line = {}
+        for kind, a in got.items():
+            sv = rm.svd(pr.T @ a[np.ix_(s, s)] @ pr)[1]
+            line[kind] = [int(sum(z > mp.mpf("1e-25") for z in sv)), *(mp.nstr(z, 2) for z in sorted(sv))]
+        print("block", b, "labels", s.tolist(), "eaten", e, "kept", pr.shape[1], "\n  rank and values, drawn", line["drawn"], "\n  invariant", line["invariant"], flush=True)
 
 
 def frame(vecs, n):
@@ -433,4 +492,4 @@ def pairs(path, cert, name, out, draws=4):
 
 
 if __name__ == "__main__":
-    {f.__name__: f for f in (toy, programs, m1, pairs)}[sys.argv[1]](*sys.argv[2:])
+    {f.__name__: f for f in (toy, programs, m1, blocks, pairs)}[sys.argv[1]](*sys.argv[2:])

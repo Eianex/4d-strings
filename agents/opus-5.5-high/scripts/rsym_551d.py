@@ -565,6 +565,25 @@ class Physical:
         res = self.P - (self.P @ row.T) @ row
         return int((np.linalg.svd(res)[1] > 1e-8).sum())
 
+    def aligned(self, eff):
+        """D = 0 can force N_k = sum of the other lengths for one doublet k (largest slack 0): then all the doublets point along one axis, and after a rotation of the root the point has only the
+        upper component of k and the lower ones of the others: a U(1) may stay unbroken that the charges of the support do not show. Returns `covers` for that rotated support, or None if no
+        doublet is saturated."""
+        from scipy.optimize import linprog
+
+        up, low = np.nonzero(np.asarray(self.lb.d["ops"][0][0]))
+        ids = np.flatnonzero(eff)
+        g, a = self.dt.G[:, ids], [k for k in range(len(up)) if eff[up[k]] or eff[low[k]]]
+        for k in a:
+            r = linprog(g[k], A_ub=g, b_ub=np.zeros(len(g)), A_eq=self.A[:, ids], b_eq=self.b, bounds=[(0, None)] * len(ids), method="highs")
+            assert r.status in (0, 3), r.message
+            if r.status == 0 and -r.fun < 1e-9:
+                s = eff.copy()
+                for q in a:
+                    s[up[q]], s[low[q]] = q == k, q != k
+                return self.covers(s)
+        return None
+
     def ok(self, on):
         return self.covers(self.eff(on)) == 0
 

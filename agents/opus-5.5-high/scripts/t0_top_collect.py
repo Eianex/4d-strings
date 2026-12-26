@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Collect the outputs of t0_top_rigid.py and t0_top_semisimple.py in agents/opus-5.5-high/data/t0_top.json.
 
 Run: python agents/opus-5.5-high/scripts/t0_top_collect.py DIR   (DIR holds free, h0, h1, exact0, block0, higher, sm0, sm3a, sm2e .json)

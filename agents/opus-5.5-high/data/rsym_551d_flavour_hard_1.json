@@ -1,0 +1,18 @@
+{
+ "mode": "table",
+ "cover cuts": true,
+ "pair constraints": true,
+ "one component per hidden doublet": true,
+ "need": "",
+ "status": "infeasible",
+ "iterations": 1,
+ "cuts": {
+  "U": 0,
+  "L": 0,
+  "H": 0,
+  "found": 0
+ },
+ "seconds": 39.25826382637024,
+ "meaning of infeasible": "no further support (not contained in one already listed) satisfies the constraints",
+ "found": []
+}

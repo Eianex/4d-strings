@@ -58,3 +58,64 @@
 ~choque|x2AD64A|aquí se ha visto
 ~techo|n65|así se descartó
 ~techo|xBA989B|muestra lo que le falta
+~choque|c0|una de las excepciones, sin equilibrio
+~sal0|c51|hasta dónde llega aquí
+~sal0|c28|aquí no protege del todo
+~sal1|c51|el retraso máximo visto
+~vnorma|x551v|el primero, por encima; el segundo, rehecho
+~vnorma|xB8CDD4|tres vacíos por encima del límite nuevo
+~z4e|n10|es uno de los dos
+~z4e|xE16B8B|es uno de los dos
+~regla2|c28|dos programas la ven aquí
+~regla2|w20|la tienen todos sus modelos
+~regla2|sal2|la misma simetría
+~coef|c28|calculados aquí
+~sal1|c28t|la prueba en el contenido 28
+~sal2|c28z|la prueba en el contenido 28
+~c28t|xB565D9|fallaban en espejo; B565D9 ya tiene vacíos con top
+~sal0|xC14C91|tiene un conjunto completo, sin equilibrio
+~vnorma|c28t|solo una de sus tres ramas aguanta a grado 9
+~vnorma|xC14C91|queda una fuerza oculta sin romper
+~vnorma|cond551|aquí se vio que el límite antiguo no bastaba
+~grupos|xB565v18|visto en este vacío
+~grupos|xE62v|pasa también aquí
+~grupos|c27|su veredicto sobre el equilibrio lleva aviso
+~grupos|sal0|los 72 conjuntos llevan aviso
+~coef|c28x|rehecho con estos números
+~regla2|c28x|con la regla aplicada
+~cond|a2dil|la misma pregunta, con las masas de la materia oculta
+~cond|xF49693|el único con dos fuerzas distintas
+~cond551|x551D40|el modelo
+~sal3|x551D40|uno de los tres que pasan
+~sal3|cond551|la misma simetría anula la constante
+~z4e|cond|con esta simetría exacta nada condensa
+~regla25|x551D40|reabierto por esta regla
+~regla25|c51|reabierto por esta regla
+~regla25|grA0|reabierto por esta regla
+~elegidos|xB565v10|el punto con mejor cuenta
+~elegidos|x551v|el segundo en la cuenta
+~fase4|coef|corrige sus signos
+~fase4|xE16B8B|aplicado aquí
+~rotacion|grupos|precisa este aviso
+~rotacion|xE62FC0|su veredicto a todo orden depende de ella
+~rotacion|xB565v18|se cumple en estos dos puntos
+
+~reglaI|xB565v10|obliga a rehacer sus tablas
+~reglaI|x551v|no cambia este punto
+~reglaI|techo|una criba cambia con la regla exacta
+~coefforma|fase4|usa el signo fijado
+~z4rresto|z4e|los dos casos limpios siguen siendo estos
+~elegidos|xB565v10|su cuenta hay que repetirla
+
+~x551real|x551v|lo sustituye con las ecuaciones verdaderas
+~x551lev|x551real|otro punto del mismo valle
+~x551estr|x551real|fija qué campos se apagan
+~perm236|x551origen|no lleva estas cargas
+~d4elige|ciclo6a|la forma existe en toda dimensión de la familia
+~lecciones26|multiprec|otra regla para contar partículas sin masa
+~x0D0Av|sorteado|rehecho con números verdaderos
+~perm236|su3siete|se llegó desde aquí, pero no es propiedad de los once planos
+~perm236|ciclo6a|la realización literal
+~su3siete|a2c|tres bloques E6, sin el segundo giro
+~x551todo|x551lev|parte de este punto
+~x551sim|x551estr|refuta sus dos candidatos

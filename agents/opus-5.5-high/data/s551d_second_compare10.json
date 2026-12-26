@@ -1,0 +1,294 @@
+{
+ "chosen_551d_cert_degree10.json.gz": {
+  "3": {
+   "mine, rules G S H P N": 16,
+   "flagged by the shortcut": 0,
+   "mine without the flagged": 16,
+   "in the certificate": 16,
+   "certificate equals mine without the flagged": true,
+   "monomials inside an invariant of the whole hidden group": 16,
+   "flagged but inside one (missing in their table)": 0,
+   "in their table but outside every invariant of the whole group": 0,
+   "even monomials inside an invariant that fail my rules G S H P N": 0,
+   "free coefficients: invariants of the whole group restricted to the even fields, on my monomials": 12,
+   "the same on the unflagged monomials only": 12,
+   "free coefficients in their W: invariants of the stored root only, on their monomials": 12,
+   "the same on my monomials": 12,
+   "their stored coefficients: norm of the part outside the invariants of the whole group, over the norm": 2.0770370905276122e-16,
+   "largest block": 6
+  },
+  "4": {
+   "mine, rules G S H P N": 13,
+   "flagged by the shortcut": 0,
+   "mine without the flagged": 13,
+   "in the certificate": 13,
+   "certificate equals mine without the flagged": true,
+   "monomials inside an invariant of the whole hidden group": 13,
+   "flagged but inside one (missing in their table)": 0,
+   "in their table but outside every invariant of the whole group": 0,
+   "even monomials inside an invariant that fail my rules G S H P N": 0,
+   "free coefficients: invariants of the whole group restricted to the even fields, on my monomials": 9,
+   "the same on the unflagged monomials only": 9,
+   "free coefficients in their W: invariants of the stored root only, on their monomials": 9,
+   "the same on my monomials": 9,
+   "their stored coefficients: norm of the part outside the invariants of the whole group, over the norm": 5.166375122126988e-16,
+   "largest block": 30
+  },
+  "5": {
+   "mine, rules G S H P N": 10,
+   "flagged by the shortcut": 0,
+   "mine without the flagged": 10,
+   "in the certificate": 10,
+   "certificate equals mine without the flagged": true,
+   "monomials inside an invariant of the whole hidden group": 10,
+   "flagged but inside one (missing in their table)": 0,
+   "in their table but outside every invariant of the whole group": 0,
+   "even monomials inside an invariant that fail my rules G S H P N": 0,
+   "free coefficients: invariants of the whole group restricted to the even fields, on my monomials": 9,
+   "the same on the unflagged monomials only": 9,
+   "free coefficients in their W: invariants of the stored root only, on their monomials": 9,
+   "the same on my monomials": 9,
+   "their stored coefficients: norm of the part outside the invariants of the whole group, over the norm": 1.0148691735202395e-16,
+   "largest block": 30
+  },
+  "6": {
+   "mine, rules G S H P N": 51,
+   "flagged by the shortcut": 0,
+   "mine without the flagged": 51,
+   "in the certificate": 51,
+   "certificate equals mine without the flagged": true,
+   "monomials inside an invariant of the whole hidden group": 51,
+   "flagged but inside one (missing in their table)": 0,
+   "in their table but outside every invariant of the whole group": 0,
+   "even monomials inside an invariant that fail my rules G S H P N": 0,
+   "free coefficients: invariants of the whole group restricted to the even fields, on my monomials": 35,
+   "the same on the unflagged monomials only": 35,
+   "free coefficients in their W: invariants of the stored root only, on their monomials": 35,
+   "the same on my monomials": 35,
+   "their stored coefficients: norm of the part outside the invariants of the whole group, over the norm": 2.475199236660918e-16,
+   "largest block": 186
+  },
+  "7": {
+   "mine, rules G S H P N": 108,
+   "flagged by the shortcut": 1,
+   "mine without the flagged": 107,
+   "in the certificate": 107,
+   "certificate equals mine without the flagged": true,
+   "monomials inside an invariant of the whole hidden group": 107,
+   "flagged but inside one (missing in their table)": 0,
+   "in their table but outside every invariant of the whole group": 0,
+   "even monomials inside an invariant that fail my rules G S H P N": 0,
+   "free coefficients: invariants of the whole group restricted to the even fields, on my monomials": 73,
+   "the same on the unflagged monomials only": 73,
+   "free coefficients in their W: invariants of the stored root only, on their monomials": 73,
+   "the same on my monomials": 73,
+   "their stored coefficients: norm of the part outside the invariants of the whole group, over the norm": 3.587732095224095e-16,
+   "largest block": 186
+  },
+  "8": {
+   "mine, rules G S H P N": 270,
+   "flagged by the shortcut": 7,
+   "mine without the flagged": 263,
+   "in the certificate": 263,
+   "certificate equals mine without the flagged": true,
+   "monomials inside an invariant of the whole hidden group": 269,
+   "flagged but inside one (missing in their table)": 6,
+   "in their table but outside every invariant of the whole group": 0,
+   "even monomials inside an invariant that fail my rules G S H P N": 0,
+   "free coefficients: invariants of the whole group restricted to the even fields, on my monomials": 168,
+   "the same on the unflagged monomials only": 165,
+   "free coefficients in their W: invariants of the stored root only, on their monomials": 165,
+   "the same on my monomials": 168,
+   "their stored coefficients: norm of the part outside the invariants of the whole group, over the norm": 4.082746004695204e-16,
+   "largest block": 774,
+   "missing monomials (field names)": [
+    [
+     "(0, 0)",
+     "(0, 5)",
+     "(1, 0)",
+     "(2, 0)",
+     "(28, 1)",
+     "(101, 1)",
+     "(120, 0)",
+     "(123, 0)"
+    ],
+    [
+     "(0, 0)",
+     "(0, 5)",
+     "(2, 0)",
+     "(20, 0)",
+     "(28, 1)",
+     "(120, 0)",
+     "(121, 1)",
+     "(123, 0)"
+    ],
+    [
+     "(0, 2)",
+     "(0, 5)",
+     "(1, 0)",
+     "(2, 0)",
+     "(28, 1)",
+     "(101, 0)",
+     "(120, 0)",
+     "(123, 0)"
+    ],
+    [
+     "(0, 2)",
+     "(0, 5)",
+     "(2, 0)",
+     "(20, 0)",
+     "(28, 1)",
+     "(120, 0)",
+     "(121, 0)",
+     "(123, 0)"
+    ]
+   ],
+   "missing monomials at the stored points: largest |d/dx_i| of a single one, unit coefficient": {
+    "greedy seed 1 degree 10 try 22 from seed 1 start 0": 0.0,
+    "greedy seed 1 degree 10 try 63 from stored point": 0.0,
+    "greedy seed 1 degree 10 try 116 from seed 1 start 3": 0.0
+   }
+  },
+  "9": {
+   "mine, rules G S H P N": 617,
+   "flagged by the shortcut": 11,
+   "mine without the flagged": 606,
+   "in the certificate": 606,
+   "certificate equals mine without the flagged": true,
+   "monomials inside an invariant of the whole hidden group": 608,
+   "flagged but inside one (missing in their table)": 2,
+   "in their table but outside every invariant of the whole group": 0,
+   "even monomials inside an invariant that fail my rules G S H P N": 0,
+   "free coefficients: invariants of the whole group restricted to the even fields, on my monomials": 353,
+   "the same on the unflagged monomials only": 352,
+   "free coefficients in their W: invariants of the stored root only, on their monomials": 352,
+   "the same on my monomials": 353,
+   "their stored coefficients: norm of the part outside the invariants of the whole group, over the norm": 4.920577237584893e-16,
+   "largest block": 888,
+   "missing monomials (field names)": [
+    [
+     "(23, 1)",
+     "(23, 2)",
+     "(31, 2)",
+     "(33, 1)",
+     "(54, 0)",
+     "(57, 0)",
+     "(58, 0)",
+     "(72, 0)",
+     "(79, 0)"
+    ],
+    [
+     "(23, 1)",
+     "(23, 4)",
+     "(31, 1)",
+     "(33, 1)",
+     "(54, 0)",
+     "(57, 0)",
+     "(58, 0)",
+     "(72, 0)",
+     "(79, 0)"
+    ]
+   ],
+   "missing monomials at the stored points: largest |d/dx_i| of a single one, unit coefficient": {
+    "greedy seed 1 degree 10 try 22 from seed 1 start 0": 0.0,
+    "greedy seed 1 degree 10 try 63 from stored point": 0.0,
+    "greedy seed 1 degree 10 try 116 from seed 1 start 3": 0.0
+   }
+  },
+  "10": {
+   "mine, rules G S H P N": 2823,
+   "flagged by the shortcut": 77,
+   "mine without the flagged": 2746,
+   "in the certificate": 2746,
+   "certificate equals mine without the flagged": true,
+   "monomials inside an invariant of the whole hidden group": 2780,
+   "flagged but inside one (missing in their table)": 34,
+   "in their table but outside every invariant of the whole group": 0,
+   "even monomials inside an invariant that fail my rules G S H P N": 0,
+   "free coefficients: invariants of the whole group restricted to the even fields, on my monomials": 1422,
+   "the same on the unflagged monomials only": 1411,
+   "free coefficients in their W: invariants of the stored root only, on their monomials": 1408,
+   "the same on my monomials": 1422,
+   "their stored coefficients: norm of the part outside the invariants of the whole group, over the norm": 5.6905965801296e-16,
+   "largest block": 2190,
+   "missing monomials (field names)": [
+    [
+     "(0, 0)",
+     "(0, 5)",
+     "(1, 0)",
+     "(1, 0)",
+     "(2, 0)",
+     "(65, 0)",
+     "(92, 1)",
+     "(101, 1)",
+     "(101, 1)",
+     "(120, 0)"
+    ],
+    [
+     "(0, 0)",
+     "(0, 5)",
+     "(1, 0)",
+     "(1, 0)",
+     "(2, 0)",
+     "(65, 0)",
+     "(92, 2)",
+     "(101, 0)",
+     "(101, 1)",
+     "(120, 0)"
+    ],
+    [
+     "(0, 0)",
+     "(0, 5)",
+     "(1, 0)",
+     "(2, 0)",
+     "(20, 0)",
+     "(65, 0)",
+     "(92, 1)",
+     "(101, 1)",
+     "(120, 0)",
+     "(121, 1)"
+    ],
+    [
+     "(0, 0)",
+     "(0, 5)",
+     "(1, 0)",
+     "(2, 0)",
+     "(20, 0)",
+     "(65, 0)",
+     "(92, 2)",
+     "(101, 0)",
+     "(120, 0)",
+     "(121, 1)"
+    ]
+   ],
+   "missing monomials at the stored points: largest |d/dx_i| of a single one, unit coefficient": {
+    "greedy seed 1 degree 10 try 22 from seed 1 start 0": 0.0,
+    "greedy seed 1 degree 10 try 63 from stored point": 0.0,
+    "greedy seed 1 degree 10 try 116 from seed 1 start 3": 0.0
+   }
+  },
+  "largest coefficient of (stored root operator) W": 2.202271554554524e-34,
+  "exact numbers": {
+   "C3": {
+    "stored entries on the 62": 16,
+    "non-zero": 16,
+    "monomials of the certificate": 16,
+    "of them in the stored list": 16,
+    "largest |certificate - stored x factor|": 0.0,
+    "stored non-zero entries not in the certificate": 0,
+    "stored non-zero entries allowed by my rules": 16,
+    "my monomials stored as zero or absent": 0
+   },
+   "lambda": {
+    "stored entries on the 62": 13,
+    "non-zero": 13,
+    "monomials of the certificate": 13,
+    "of them in the stored list": 13,
+    "largest |certificate - stored x factor|": 0.0,
+    "stored non-zero entries not in the certificate": 0,
+    "stored non-zero entries allowed by my rules": 13,
+    "my monomials stored as zero or absent": 0
+   }
+  }
+ }
+}

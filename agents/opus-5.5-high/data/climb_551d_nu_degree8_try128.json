@@ -1,0 +1,457 @@
+{
+"tag": "climb degree 8 try 128 from joint descent",
+"degree": 8,
+"V in 113 bits": 4.876880303417521e-68,
+"order": "N N with at most 6 vevs, L H_u N with at most 5 (consistent)",
+"digits": 50,
+"law A": {
+"draws": 5,
+"N without mass (counts)": [
+0,
+5
+],
+"lightest N with mass GeV, 5 50 95 %": [
+0.000523,
+0.000996,
+0.0035
+],
+"heaviest of the three lightest states eV": [
+9.18e-08,
+1.63e-07,
+3.04e-07
+],
+"second eV": [
+7.73e-10,
+1.98e-09,
+5.11e-09
+],
+"lightest eV": [
+2.05e-11,
+9.04e-11,
+5.94e-10
+],
+"heaviest light state of all, eV": [
+0.00231,
+0.0027,
+0.00381
+],
+"check 13 passes": 0.0,
+"rows": [
+{
+"N": 60,
+"eaten": 6,
+"N without mass": 1,
+"least pivots over the largest": [
+2.738854900475983e-07,
+4.986456670710059e-09,
+1.0639342632410962e-20
+],
+"lightest N with mass, GeV (pivot)": 0.0036695003185836465,
+"N masses GeV, five lightest in double precision": [
+2.023817862019738,
+11.74388651024834,
+1323784664.155587,
+83600135099.88016,
+83600896382.45718
+],
+"light states eV": [
+1.3033235902703586e-10,
+1.204711981698041e-09,
+1.7869142923541932e-07,
+0.0040662484309759465
+],
+"seesaw alone eV": [
+1.0746148180134815e-09,
+1.7869118320311807e-07,
+0.0040662484309759465
+],
+"Dirac with the massless N, eV": [
+4.4802844713270494e-10
+],
+"first code: N without mass, Dirac eV, nu3 eV": [
+2,
+63.097660358216466,
+0.00400938704076775
+],
+"passes": false
+},
+{
+"N": 60,
+"eaten": 6,
+"N without mass": 1,
+"least pivots over the largest": [
+3.8898330528149685e-07,
+1.0770684636905321e-09,
+1.3571618833407134e-21
+],
+"lightest N with mass, GeV (pivot)": 0.0004680565321831274,
+"N masses GeV, five lightest in double precision": [
+6.134278811876838,
+24.435030532249158,
+294478045.19805235,
+118733669039.34967,
+118737339422.61282
+],
+"light states eV": [
+1.7176846174773222e-11,
+5.121599376396645e-09,
+3.3472663896596983e-07,
+0.002795231403620429
+],
+"seesaw alone eV": [
+5.104409116319947e-09,
+3.3472657140991364e-07,
+0.002795231403620429
+],
+"Dirac with the massless N, eV": [
+3.3265104523007505e-10
+],
+"first code: N without mass, Dirac eV, nu3 eV": [
+2,
+134.4950503305379,
+0.008785754006179732
+],
+"passes": false
+},
+{
+"N": 60,
+"eaten": 6,
+"N without mass": 1,
+"least pivots over the largest": [
+1.0846644537241229e-07,
+2.053608650774568e-09,
+2.1553667704309176e-21
+],
+"lightest N with mass, GeV (pivot)": 0.000743446557118883,
+"N masses GeV, five lightest in double precision": [
+1.330437549515298,
+9.754069276263582,
+557964857.908342,
+33217460241.88558,
+33224638697.99055
+],
+"light states eV": [
+3.358383364321407e-11,
+6.654904842185382e-10,
+1.2481878795854168e-07,
+0.0026165997005180896
+],
+"seesaw alone eV": [
+6.318767412717215e-10,
+1.248187578921267e-07,
+0.0026165997005180896
+],
+"Dirac with the massless N, eV": [
+1.6162143181535179e-10
+],
+"first code: N without mass, Dirac eV, nu3 eV": [
+2,
+16.90496617554973,
+0.0039595604921361036
+],
+"passes": false
+},
+{
+"N": 60,
+"eaten": 6,
+"N without mass": 1,
+"least pivots over the largest": [
+4.837349213594042e-08,
+5.738401249894053e-10,
+8.11380553455231e-21
+],
+"lightest N with mass, GeV (pivot)": 0.0027988108609845515,
+"N masses GeV, five lightest in double precision": [
+1.9030850892839806,
+13.063415523005665,
+147001428.20895156,
+15018995458.880789,
+15023372278.138334
+],
+"light states eV": [
+7.094795298293276e-10,
+5.084142896801293e-09,
+1.6319503671878297e-07,
+0.0027018246519643486
+],
+"seesaw alone eV": [
+4.376471286145527e-09,
+1.6318360319405083e-07,
+0.0027018246519643486
+],
+"Dirac with the massless N, eV": [
+2.33777044185995e-09
+],
+"first code: N without mass, Dirac eV, nu3 eV": [
+2,
+74.89265673001412,
+0.00525029470921675
+],
+"passes": false
+},
+{
+"N": 60,
+"eaten": 6,
+"N without mass": 1,
+"least pivots over the largest": [
+3.229281890230475e-07,
+1.3985202709672935e-08,
+2.888426679799532e-21
+],
+"lightest N with mass, GeV (pivot)": 0.0009962651628682682,
+"N masses GeV, five lightest in double precision": [
+2.2334241299508837,
+5.397211698287014,
+3425732808.9571247,
+98576088875.33339,
+98580408100.18901
+],
+"light states eV": [
+9.043855269178866e-11,
+1.9766787568692356e-09,
+8.3604232645149e-08,
+0.0022374732585540365
+],
+"seesaw alone eV": [
+1.886275512612845e-09,
+8.360415374260585e-08,
+0.0022374732585540365
+],
+"Dirac with the massless N, eV": [
+4.304631183589342e-10
+],
+"first code: N without mass, Dirac eV, nu3 eV": [
+2,
+22.448026348285484,
+0.00253491074990886
+],
+"passes": false
+}
+]
+},
+"law B": {
+"draws": 5,
+"N without mass (counts)": [
+0,
+5
+],
+"lightest N with mass GeV, 5 50 95 %": [
+0.000534,
+0.00595,
+0.0285
+],
+"heaviest of the three lightest states eV": [
+3.71e-08,
+9.96e-08,
+1.64e-07
+],
+"second eV": [
+9.93e-10,
+2.45e-09,
+3.77e-09
+],
+"lightest eV": [
+1.7e-11,
+4.55e-11,
+8.56e-11
+],
+"heaviest light state of all, eV": [
+0.00122,
+0.00216,
+0.00325
+],
+"check 13 passes": 0.0,
+"rows": [
+{
+"N": 60,
+"eaten": 6,
+"N without mass": 1,
+"least pivots over the largest": [
+2.486582284059153e-07,
+5.6053372179183355e-09,
+9.860690801395043e-20
+],
+"lightest N with mass, GeV (pivot)": 0.0340094230393517,
+"N masses GeV, five lightest in double precision": [
+1.6926219078676081,
+11.86568254922716,
+1485738056.5295255,
+75938689138.87048,
+75940539209.18913
+],
+"light states eV": [
+4.548002271190118e-11,
+9.686655707173129e-10,
+1.0223647594718522e-07,
+0.002387198911635034
+],
+"seesaw alone eV": [
+9.254586970399289e-10,
+1.0223408989285225e-07,
+0.002387198911635034
+],
+"Dirac with the massless N, eV": [
+5.347069625811294e-10
+],
+"first code: N without mass, Dirac eV, nu3 eV": [
+2,
+102.14842070770845,
+0.0025556813665645246
+],
+"passes": false
+},
+{
+"N": 60,
+"eaten": 6,
+"N without mass": 1,
+"least pivots over the largest": [
+5.424443259808445e-07,
+1.4237211548483021e-09,
+1.1009282622090324e-21
+],
+"lightest N with mass, GeV (pivot)": 0.0003796900690428513,
+"N masses GeV, five lightest in double precision": [
+1.125792174516356,
+17.242212430005583,
+388462079.5874089,
+165566687411.20493,
+165570941644.1961
+],
+"light states eV": [
+4.3002155378815055e-11,
+2.45411788428795e-09,
+1.7981465923399116e-07,
+0.0034699443400461297
+],
+"seesaw alone eV": [
+2.4110272038079016e-09,
+1.798144330514864e-07,
+0.0034699443400461297
+],
+"Dirac with the massless N, eV": [
+3.82648097739275e-10
+],
+"first code: N without mass, Dirac eV, nu3 eV": [
+2,
+50.1192578781199,
+0.0023464288858240897
+],
+"passes": false
+},
+{
+"N": 60,
+"eaten": 6,
+"N without mass": 1,
+"least pivots over the largest": [
+1.3504564387811366e-07,
+5.2588856658484076e-09,
+1.7255349043570484e-20
+],
+"lightest N with mass, GeV (pivot)": 0.005952252175332402,
+"N masses GeV, five lightest in double precision": [
+1.165146007717286,
+2.534087458918168,
+1391404988.245603,
+41461722062.33851,
+41489912047.76992
+],
+"light states eV": [
+1.0490798048038137e-11,
+1.0880626325409673e-09,
+3.874866063520882e-08,
+0.001166249321328337
+],
+"seesaw alone eV": [
+1.0774074398838666e-09,
+3.8748493721743016e-08,
+0.001166249321328337
+],
+"Dirac with the massless N, eV": [
+1.3438541458475265e-10
+],
+"first code: N without mass, Dirac eV, nu3 eV": [
+2,
+11.826664989491182,
+0.0012736108298880588
+],
+"passes": false
+},
+{
+"N": 60,
+"eaten": 6,
+"N without mass": 1,
+"least pivots over the largest": [
+3.9620346593067937e-08,
+1.4585450238374113e-09,
+3.3407070069285657e-21
+],
+"lightest N with mass, GeV (pivot)": 0.0011523386941028238,
+"N masses GeV, five lightest in double precision": [
+4.219285737703548,
+7.992552033099708,
+357238942.54611975,
+12608840707.522484,
+12636463325.01271
+],
+"light states eV": [
+8.491095744527926e-11,
+3.876455379640079e-09,
+9.956257979751206e-08,
+0.0021614948016933032
+],
+"seesaw alone eV": [
+3.792873028388979e-09,
+9.955965776434894e-08,
+0.0021614948016933032
+],
+"Dirac with the massless N, eV": [
+7.84259201591649e-10
+],
+"first code: N without mass, Dirac eV, nu3 eV": [
+2,
+25.410080131235294,
+0.0016065571536201732
+],
+"passes": false
+},
+{
+"N": 60,
+"eaten": 6,
+"N without mass": 1,
+"least pivots over the largest": [
+3.1939350135052965e-07,
+3.3183033297106164e-08,
+1.902626620562569e-20
+],
+"lightest N with mass, GeV (pivot)": 0.00656248358535862,
+"N masses GeV, five lightest in double precision": [
+1.7480355037174278,
+13.682357086764585,
+7657026667.611466,
+97475799512.99107,
+97497399434.75946
+],
+"light states eV": [
+8.572515699598605e-11,
+3.3446645266092353e-09,
+3.669818047226392e-08,
+0.0014486193936116866
+],
+"seesaw alone eV": [
+3.26040272416065e-09,
+3.669599877731618e-08,
+0.0014486193936116866
+],
+"Dirac with the massless N, eV": [
+6.01677416341451e-10
+],
+"first code: N without mass, Dirac eV, nu3 eV": [
+2,
+70.50706978216334,
+0.0021137264729183887
+],
+"passes": false
+}
+]
+}
+}

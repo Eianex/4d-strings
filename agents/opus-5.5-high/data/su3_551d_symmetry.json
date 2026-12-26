@@ -1,0 +1,22 @@
+{
+ "case": "17",
+ "model": "551D40AD725A",
+ "result": {
+  "det -1": 0,
+  "det +1": [
+   "1+++",
+   "1--+"
+  ],
+  "det +1 with the frame": [
+   "1+++",
+   "1--+"
+  ]
+ },
+ "models of the case": 50,
+ "of them with W -> -W": [
+  "324D9BAD249E",
+  "3EA2061D539D",
+  "892FDDF57225",
+  "E054944FCFEC"
+ ]
+}

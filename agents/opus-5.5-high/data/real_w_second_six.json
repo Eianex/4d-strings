@@ -1,0 +1,2729 @@
+{
+ "samples per master and seed": 4000000,
+ "rows": [
+  {
+   "fields": [
+    "10.0",
+    "23.2",
+    "24.0",
+    "25.1",
+    "25.1",
+    "66.0"
+   ],
+   "kind": "rule zero",
+   "orderings": 360,
+   "orderings without any piece": 360,
+   "different sets of pieces": 0,
+   "values": []
+  },
+  {
+   "fields": [
+    "10.0",
+    "23.2",
+    "24.0",
+    "25.0",
+    "25.1",
+    "66.1"
+   ],
+   "kind": "rule zero",
+   "orderings": 720,
+   "orderings without any piece": 720,
+   "different sets of pieces": 0,
+   "values": []
+  },
+  {
+   "fields": [
+    "10.0",
+    "23.5",
+    "24.0",
+    "25.0",
+    "25.1",
+    "66.0"
+   ],
+   "kind": "rule zero",
+   "orderings": 720,
+   "orderings without any piece": 720,
+   "different sets of pieces": 0,
+   "values": []
+  },
+  {
+   "fields": [
+    "10.0",
+    "23.5",
+    "24.0",
+    "25.0",
+    "25.0",
+    "66.1"
+   ],
+   "kind": "rule zero",
+   "orderings": 360,
+   "orderings without any piece": 360,
+   "different sets of pieces": 0,
+   "values": []
+  },
+  {
+   "fields": [
+    "3.0",
+    "23.2",
+    "23.5",
+    "24.0",
+    "25.1",
+    "75.0"
+   ],
+   "kind": "rule zero",
+   "orderings": 720,
+   "orderings without any piece": 720,
+   "different sets of pieces": 0,
+   "values": []
+  },
+  {
+   "fields": [
+    "3.0",
+    "23.2",
+    "23.2",
+    "24.0",
+    "25.1",
+    "75.1"
+   ],
+   "kind": "rule zero",
+   "orderings": 360,
+   "orderings without any piece": 360,
+   "different sets of pieces": 0,
+   "values": []
+  },
+  {
+   "fields": [
+    "3.0",
+    "23.5",
+    "23.5",
+    "24.0",
+    "25.0",
+    "75.0"
+   ],
+   "kind": "rule zero",
+   "orderings": 360,
+   "orderings without any piece": 360,
+   "different sets of pieces": 0,
+   "values": []
+  },
+  {
+   "fields": [
+    "3.0",
+    "23.2",
+    "23.5",
+    "24.0",
+    "25.0",
+    "75.1"
+   ],
+   "kind": "rule zero",
+   "orderings": 720,
+   "orderings without any piece": 720,
+   "different sets of pieces": 0,
+   "values": []
+  },
+  {
+   "fields": [
+    "23.5",
+    "24.0",
+    "25.0",
+    "44.2",
+    "69.0",
+    "74.0"
+   ],
+   "kind": "drawn",
+   "orderings": 720,
+   "orderings without any piece": 144,
+   "different sets of pieces": 60,
+   "values": [
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333359999999,
+     "mu": -0.008965709304016004,
+     "imaginary": 0.01322535189939306,
+     "error": 0.023902178924909725
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333359999999,
+     "mu": 0.008965709304016004,
+     "imaginary": -0.01322535189939306,
+     "error": 0.023902178924909725
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": 0.0007041829693616216,
+     "imaginary": 0.025019778181994645,
+     "error": 0.0410776187249076
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": -0.0007041829693616216,
+     "imaginary": -0.025019778181994645,
+     "error": 0.0410776187249076
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": 0.002174626109601189,
+     "imaginary": -0.0013614732577765468,
+     "error": 0.040536941218916565
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": -0.002174626109601189,
+     "imaginary": 0.0013614732577765468,
+     "error": 0.040536941218916565
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.0021112131091872307,
+     "imaginary": 0.027227725080003217,
+     "error": 0.052576851666766906
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.0021112131091872307,
+     "imaginary": -0.027227725080003217,
+     "error": 0.052576851666766906
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.010413719471669214,
+     "imaginary": 0.028136516120698188,
+     "error": 0.03836089939531145
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.010413719471669214,
+     "imaginary": -0.028136516120698188,
+     "error": 0.03836089939531145
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": 0.009090277911625299,
+     "imaginary": 0.021479825907149013,
+     "error": 0.03405415451127209
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": -0.009090277911625299,
+     "imaginary": -0.021479825907149013,
+     "error": 0.03405415451127209
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.026518040893618842,
+     "imaginary": -0.03221070188727886,
+     "error": 0.05428373781379351
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.026518040893618842,
+     "imaginary": 0.03221070188727886,
+     "error": 0.05428373781379351
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": 0.04325781287981968,
+     "imaginary": -0.01668321717347615,
+     "error": 0.060706803592287105
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": -0.04325781287981968,
+     "imaginary": 0.01668321717347615,
+     "error": 0.060706803592287105
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.012092703740967221,
+     "imaginary": 0.005497042072740344,
+     "error": 0.028853728918117875
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.012092703740967221,
+     "imaginary": -0.005497042072740344,
+     "error": 0.028853728918117875
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333359999999,
+     "mu": 0.0007081114265345506,
+     "imaginary": 0.03226355756746768,
+     "error": 0.028062906510164316
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333359999999,
+     "mu": -0.0007081114265345506,
+     "imaginary": -0.03226355756746768,
+     "error": 0.028062906510164316
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.0074480445303452495,
+     "imaginary": 0.0009219499286536718,
+     "error": 0.041564893325559744
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.0074480445303452495,
+     "imaginary": -0.0009219499286536718,
+     "error": 0.041564893325559744
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333359999999,
+     "mu": -0.009314532549609001,
+     "imaginary": -0.00893204749992335,
+     "error": 0.013686103278961212
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333359999999,
+     "mu": 0.009314532549609001,
+     "imaginary": 0.00893204749992335,
+     "error": 0.013686103278961212
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333359999999,
+     "mu": 0.002410861594637614,
+     "imaginary": 0.006027247571191231,
+     "error": 0.020023605554026318
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333359999999,
+     "mu": -0.002410861594637614,
+     "imaginary": -0.006027247571191231,
+     "error": 0.020023605554026318
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333359999999,
+     "mu": 0.002664876900791488,
+     "imaginary": 0.0307504220952535,
+     "error": 0.020527522478359123
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333359999999,
+     "mu": -0.002664876900791488,
+     "imaginary": -0.0307504220952535,
+     "error": 0.020527522478359123
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.022621750838464162,
+     "imaginary": 0.004188134897573406,
+     "error": 0.0514071671827614
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.022621750838464162,
+     "imaginary": -0.004188134897573406,
+     "error": 0.0514071671827614
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.022462311510156513,
+     "imaginary": -0.008594838550371246,
+     "error": 0.05735370989290432
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.022462311510156513,
+     "imaginary": 0.008594838550371246,
+     "error": 0.05735370989290432
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": 0.0016666076443792714,
+     "imaginary": -0.020792820134015316,
+     "error": 0.03253959298817939
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": -0.0016666076443792714,
+     "imaginary": 0.020792820134015316,
+     "error": 0.03253959298817939
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": 0.011868830269946595,
+     "imaginary": -0.003324582718035177,
+     "error": 0.0310183459145025
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": -0.011868830269946595,
+     "imaginary": 0.003324582718035177,
+     "error": 0.0310183459145025
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -2.000000165480742e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333359999999,
+     "mu": -0.004488842523745956,
+     "imaginary": -0.0165710362227299,
+     "error": 0.024309994485970297
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333359999999,
+     "mu": 0.004488842523745956,
+     "imaginary": 0.0165710362227299,
+     "error": 0.024309994485970297
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.013096425995203527,
+     "imaginary": -0.015645255332657388,
+     "error": 0.03678685126413956
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.013096425995203527,
+     "imaginary": 0.015645255332657388,
+     "error": 0.03678685126413956
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.01213518115448458,
+     "imaginary": -0.03391578924176824,
+     "error": 0.05587411496696515
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.01213518115448458,
+     "imaginary": 0.03391578924176824,
+     "error": 0.05587411496696515
+    },
+    {
+     "orderings": 12,
+     "largest margin": -2.000000165480742e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -2.000000165480742e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -2.000000165480742e-09,
+     "mu": null
+    }
+   ]
+  },
+  {
+   "fields": [
+    "23.5",
+    "24.0",
+    "25.0",
+    "46.0",
+    "67.1",
+    "73.1"
+   ],
+   "kind": "drawn",
+   "orderings": 720,
+   "orderings without any piece": 144,
+   "different sets of pieces": 60,
+   "values": [
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.0021112131091872307,
+     "imaginary": 0.027227725080003217,
+     "error": 0.052576851666766906
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.0021112131091872307,
+     "imaginary": -0.027227725080003217,
+     "error": 0.052576851666766906
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.010413719471669214,
+     "imaginary": 0.028136516120698188,
+     "error": 0.03836089939531145
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.010413719471669214,
+     "imaginary": -0.028136516120698188,
+     "error": 0.03836089939531145
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": 0.009090277911625299,
+     "imaginary": 0.021479825907149013,
+     "error": 0.03405415451127209
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": -0.009090277911625299,
+     "imaginary": -0.021479825907149013,
+     "error": 0.03405415451127209
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333359999999,
+     "mu": -0.008965709304016004,
+     "imaginary": 0.01322535189939306,
+     "error": 0.023902178924909725
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333359999999,
+     "mu": 0.008965709304016004,
+     "imaginary": -0.01322535189939306,
+     "error": 0.023902178924909725
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": 0.0007041829693616216,
+     "imaginary": 0.025019778181994645,
+     "error": 0.0410776187249076
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": -0.0007041829693616216,
+     "imaginary": -0.025019778181994645,
+     "error": 0.0410776187249076
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": 0.002174626109601189,
+     "imaginary": -0.0013614732577765468,
+     "error": 0.040536941218916565
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": -0.002174626109601189,
+     "imaginary": 0.0013614732577765468,
+     "error": 0.040536941218916565
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": 0.04325781287981968,
+     "imaginary": -0.01668321717347615,
+     "error": 0.060706803592287105
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": -0.04325781287981968,
+     "imaginary": 0.01668321717347615,
+     "error": 0.060706803592287105
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.026518040893618842,
+     "imaginary": -0.03221070188727886,
+     "error": 0.05428373781379351
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.026518040893618842,
+     "imaginary": 0.03221070188727886,
+     "error": 0.05428373781379351
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333359999999,
+     "mu": 0.0007081114265345506,
+     "imaginary": 0.03226355756746768,
+     "error": 0.028062906510164316
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333359999999,
+     "mu": -0.0007081114265345506,
+     "imaginary": -0.03226355756746768,
+     "error": 0.028062906510164316
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.012092703740967221,
+     "imaginary": 0.005497042072740344,
+     "error": 0.028853728918117875
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.012092703740967221,
+     "imaginary": -0.005497042072740344,
+     "error": 0.028853728918117875
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.0074480445303452495,
+     "imaginary": 0.0009219499286536718,
+     "error": 0.041564893325559744
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.0074480445303452495,
+     "imaginary": -0.0009219499286536718,
+     "error": 0.041564893325559744
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333359999999,
+     "mu": -0.009314532549609001,
+     "imaginary": -0.00893204749992335,
+     "error": 0.013686103278961212
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333359999999,
+     "mu": 0.009314532549609001,
+     "imaginary": 0.00893204749992335,
+     "error": 0.013686103278961212
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333359999999,
+     "mu": 0.002410861594637614,
+     "imaginary": 0.006027247571191231,
+     "error": 0.020023605554026318
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333359999999,
+     "mu": -0.002410861594637614,
+     "imaginary": -0.006027247571191231,
+     "error": 0.020023605554026318
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333359999999,
+     "mu": 0.002664876900791488,
+     "imaginary": 0.0307504220952535,
+     "error": 0.020527522478359123
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333359999999,
+     "mu": -0.002664876900791488,
+     "imaginary": -0.0307504220952535,
+     "error": 0.020527522478359123
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.022621750838464162,
+     "imaginary": 0.004188134897573406,
+     "error": 0.0514071671827614
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.022621750838464162,
+     "imaginary": -0.004188134897573406,
+     "error": 0.0514071671827614
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": 0.0016666076443792714,
+     "imaginary": -0.020792820134015316,
+     "error": 0.03253959298817939
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": -0.0016666076443792714,
+     "imaginary": 0.020792820134015316,
+     "error": 0.03253959298817939
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.022462311510156513,
+     "imaginary": -0.008594838550371246,
+     "error": 0.05735370989290432
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.022462311510156513,
+     "imaginary": 0.008594838550371246,
+     "error": 0.05735370989290432
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": 0.011868830269946595,
+     "imaginary": -0.003324582718035177,
+     "error": 0.0310183459145025
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": -0.011868830269946595,
+     "imaginary": 0.003324582718035177,
+     "error": 0.0310183459145025
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -2.000000165480742e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.013096425995203527,
+     "imaginary": -0.015645255332657388,
+     "error": 0.03678685126413956
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.013096425995203527,
+     "imaginary": 0.015645255332657388,
+     "error": 0.03678685126413956
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333359999999,
+     "mu": -0.004488842523745956,
+     "imaginary": -0.0165710362227299,
+     "error": 0.024309994485970297
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333359999999,
+     "mu": 0.004488842523745956,
+     "imaginary": 0.0165710362227299,
+     "error": 0.024309994485970297
+    },
+    {
+     "orderings": 12,
+     "largest margin": -2.000000165480742e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.01213518115448458,
+     "imaginary": -0.03391578924176824,
+     "error": 0.05587411496696515
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.01213518115448458,
+     "imaginary": 0.03391578924176824,
+     "error": 0.05587411496696515
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -2.000000165480742e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -2.000000165480742e-09,
+     "mu": null
+    }
+   ]
+  },
+  {
+   "fields": [
+    "44.2",
+    "52.2",
+    "53.0",
+    "62.0",
+    "69.0",
+    "74.0"
+   ],
+   "kind": "drawn",
+   "orderings": 720,
+   "orderings without any piece": 0,
+   "different sets of pieces": 39,
+   "values": [
+    {
+     "orderings": 18,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 24,
+     "largest margin": 0.666666664000001,
+     "mu": 1.3187543474737609,
+     "imaginary": 0.004505224064815794,
+     "error": 0.006283499923310298
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.666666664000001,
+     "mu": -1.3187543474737609,
+     "imaginary": -0.004505224064815794,
+     "error": 0.006283499923310298
+    },
+    {
+     "orderings": 24,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.666666666,
+     "mu": 1.3117643772064878,
+     "imaginary": 0.006222138100453513,
+     "error": 0.005165943773281021
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.666666666,
+     "mu": -1.3117643772064878,
+     "imaginary": -0.006222138100453513,
+     "error": 0.005165943773281021
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.666666664000001,
+     "mu": 1.3216646212812706,
+     "imaginary": -9.514486279991835e-06,
+     "error": 0.006656414155832898
+    },
+    {
+     "orderings": 18,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 24,
+     "largest margin": 0.666666664000001,
+     "mu": -1.3216646212812706,
+     "imaginary": 9.514486279991835e-06,
+     "error": 0.006656414155832898
+    },
+    {
+     "orderings": 36,
+     "largest margin": -2.0,
+     "mu": null
+    },
+    {
+     "orderings": 24,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 24,
+     "largest margin": 0.666666664000001,
+     "mu": -1.3244165028677244,
+     "imaginary": -0.0021313407383988393,
+     "error": 0.007912661056857622
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.666666664000001,
+     "mu": 1.3244165028677244,
+     "imaginary": 0.0021313407383988393,
+     "error": 0.007912661056857622
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.666666666,
+     "mu": 1.3187828120802758,
+     "imaginary": 0.00480385316347964,
+     "error": 0.004336514880771698
+    },
+    {
+     "orderings": 24,
+     "largest margin": 0.666666666,
+     "mu": 1.3119208718807613,
+     "imaginary": -0.009120454967462279,
+     "error": 0.0050937617289188945
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.666666666,
+     "mu": -1.3187828120802758,
+     "imaginary": -0.00480385316347964,
+     "error": 0.004336514880771698
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.666666666,
+     "mu": 1.3163144792120682,
+     "imaginary": 0.0017412566217461878,
+     "error": 0.006445916334061082
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.666666666,
+     "mu": -1.3163144792120682,
+     "imaginary": -0.0017412566217461878,
+     "error": 0.006445916334061082
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.666666666,
+     "mu": -1.3119208718807613,
+     "imaginary": 0.009120454967462279,
+     "error": 0.0050937617289188945
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.666666664000001,
+     "mu": 1.318491178783049,
+     "imaginary": -0.002242529644611703,
+     "error": 0.0067150366050234495
+    },
+    {
+     "orderings": 24,
+     "largest margin": 0.666666664000001,
+     "mu": -1.318491178783049,
+     "imaginary": 0.002242529644611703,
+     "error": 0.0067150366050234495
+    },
+    {
+     "orderings": 24,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.666666666,
+     "mu": 1.3223082075890882,
+     "imaginary": 0.003879456064748074,
+     "error": 0.0051944551181259775
+    },
+    {
+     "orderings": 24,
+     "largest margin": 0.666666666,
+     "mu": -1.3112426605112386,
+     "imaginary": 0.0026883358755476453,
+     "error": 0.004906045844997787
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.666666666,
+     "mu": -1.3223082075890882,
+     "imaginary": -0.003879456064748074,
+     "error": 0.0051944551181259775
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.666666666,
+     "mu": 1.3112426605112386,
+     "imaginary": -0.0026883358755476453,
+     "error": 0.004906045844997787
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.0,
+     "mu": null
+    }
+   ]
+  },
+  {
+   "fields": [
+    "23.2",
+    "24.0",
+    "25.1",
+    "44.2",
+    "69.0",
+    "74.0"
+   ],
+   "kind": "drawn",
+   "orderings": 720,
+   "orderings without any piece": 144,
+   "different sets of pieces": 60,
+   "values": [
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.0021112131091872307,
+     "imaginary": 0.027227725080003217,
+     "error": 0.052576851666766906
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.0021112131091872307,
+     "imaginary": -0.027227725080003217,
+     "error": 0.052576851666766906
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.010413719471669214,
+     "imaginary": 0.028136516120698188,
+     "error": 0.03836089939531145
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.010413719471669214,
+     "imaginary": -0.028136516120698188,
+     "error": 0.03836089939531145
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": 0.009090277911625299,
+     "imaginary": 0.021479825907149013,
+     "error": 0.03405415451127209
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": -0.009090277911625299,
+     "imaginary": -0.021479825907149013,
+     "error": 0.03405415451127209
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333359999999,
+     "mu": -0.008965709304016004,
+     "imaginary": 0.01322535189939306,
+     "error": 0.023902178924909725
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333359999999,
+     "mu": 0.008965709304016004,
+     "imaginary": -0.01322535189939306,
+     "error": 0.023902178924909725
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": 0.0007041829693616216,
+     "imaginary": 0.025019778181994645,
+     "error": 0.0410776187249076
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": -0.0007041829693616216,
+     "imaginary": -0.025019778181994645,
+     "error": 0.0410776187249076
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": 0.002174626109601189,
+     "imaginary": -0.0013614732577765468,
+     "error": 0.040536941218916565
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": -0.002174626109601189,
+     "imaginary": 0.0013614732577765468,
+     "error": 0.040536941218916565
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": 0.04325781287981968,
+     "imaginary": -0.01668321717347615,
+     "error": 0.060706803592287105
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": -0.04325781287981968,
+     "imaginary": 0.01668321717347615,
+     "error": 0.060706803592287105
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.026518040893618842,
+     "imaginary": -0.03221070188727886,
+     "error": 0.05428373781379351
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.026518040893618842,
+     "imaginary": 0.03221070188727886,
+     "error": 0.05428373781379351
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333359999999,
+     "mu": 0.0007081114265345506,
+     "imaginary": 0.03226355756746768,
+     "error": 0.028062906510164316
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333359999999,
+     "mu": -0.0007081114265345506,
+     "imaginary": -0.03226355756746768,
+     "error": 0.028062906510164316
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.012092703740967221,
+     "imaginary": 0.005497042072740344,
+     "error": 0.028853728918117875
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.012092703740967221,
+     "imaginary": -0.005497042072740344,
+     "error": 0.028853728918117875
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.0074480445303452495,
+     "imaginary": 0.0009219499286536718,
+     "error": 0.041564893325559744
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.0074480445303452495,
+     "imaginary": -0.0009219499286536718,
+     "error": 0.041564893325559744
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333359999999,
+     "mu": -0.009314532549609001,
+     "imaginary": -0.00893204749992335,
+     "error": 0.013686103278961212
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333359999999,
+     "mu": 0.009314532549609001,
+     "imaginary": 0.00893204749992335,
+     "error": 0.013686103278961212
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333359999999,
+     "mu": 0.002410861594637614,
+     "imaginary": 0.006027247571191231,
+     "error": 0.020023605554026318
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333359999999,
+     "mu": -0.002410861594637614,
+     "imaginary": -0.006027247571191231,
+     "error": 0.020023605554026318
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333359999999,
+     "mu": 0.002664876900791488,
+     "imaginary": 0.0307504220952535,
+     "error": 0.020527522478359123
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333359999999,
+     "mu": -0.002664876900791488,
+     "imaginary": -0.0307504220952535,
+     "error": 0.020527522478359123
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.022621750838464162,
+     "imaginary": 0.004188134897573406,
+     "error": 0.0514071671827614
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.022621750838464162,
+     "imaginary": -0.004188134897573406,
+     "error": 0.0514071671827614
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": 0.0016666076443792714,
+     "imaginary": -0.020792820134015316,
+     "error": 0.03253959298817939
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": -0.0016666076443792714,
+     "imaginary": 0.020792820134015316,
+     "error": 0.03253959298817939
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.022462311510156513,
+     "imaginary": -0.008594838550371246,
+     "error": 0.05735370989290432
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.022462311510156513,
+     "imaginary": 0.008594838550371246,
+     "error": 0.05735370989290432
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": 0.011868830269946595,
+     "imaginary": -0.003324582718035177,
+     "error": 0.0310183459145025
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": -0.011868830269946595,
+     "imaginary": 0.003324582718035177,
+     "error": 0.0310183459145025
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -2.000000165480742e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.013096425995203527,
+     "imaginary": -0.015645255332657388,
+     "error": 0.03678685126413956
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.013096425995203527,
+     "imaginary": 0.015645255332657388,
+     "error": 0.03678685126413956
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333359999999,
+     "mu": -0.004488842523745956,
+     "imaginary": -0.0165710362227299,
+     "error": 0.024309994485970297
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333359999999,
+     "mu": 0.004488842523745956,
+     "imaginary": 0.0165710362227299,
+     "error": 0.024309994485970297
+    },
+    {
+     "orderings": 12,
+     "largest margin": -2.000000165480742e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.01213518115448458,
+     "imaginary": -0.03391578924176824,
+     "error": 0.05587411496696515
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.01213518115448458,
+     "imaginary": 0.03391578924176824,
+     "error": 0.05587411496696515
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -2.000000165480742e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -2.000000165480742e-09,
+     "mu": null
+    }
+   ]
+  },
+  {
+   "fields": [
+    "23.2",
+    "24.0",
+    "25.1",
+    "46.0",
+    "67.1",
+    "73.1"
+   ],
+   "kind": "drawn",
+   "orderings": 720,
+   "orderings without any piece": 144,
+   "different sets of pieces": 60,
+   "values": [
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333359999999,
+     "mu": -0.008965709304016004,
+     "imaginary": 0.01322535189939306,
+     "error": 0.023902178924909725
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333359999999,
+     "mu": 0.008965709304016004,
+     "imaginary": -0.01322535189939306,
+     "error": 0.023902178924909725
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": 0.0007041829693616216,
+     "imaginary": 0.025019778181994645,
+     "error": 0.0410776187249076
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": -0.0007041829693616216,
+     "imaginary": -0.025019778181994645,
+     "error": 0.0410776187249076
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": 0.002174626109601189,
+     "imaginary": -0.0013614732577765468,
+     "error": 0.040536941218916565
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": -0.002174626109601189,
+     "imaginary": 0.0013614732577765468,
+     "error": 0.040536941218916565
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.0021112131091872307,
+     "imaginary": 0.027227725080003217,
+     "error": 0.052576851666766906
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.0021112131091872307,
+     "imaginary": -0.027227725080003217,
+     "error": 0.052576851666766906
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.010413719471669214,
+     "imaginary": 0.028136516120698188,
+     "error": 0.03836089939531145
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.010413719471669214,
+     "imaginary": -0.028136516120698188,
+     "error": 0.03836089939531145
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": 0.009090277911625299,
+     "imaginary": 0.021479825907149013,
+     "error": 0.03405415451127209
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": -0.009090277911625299,
+     "imaginary": -0.021479825907149013,
+     "error": 0.03405415451127209
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.026518040893618842,
+     "imaginary": -0.03221070188727886,
+     "error": 0.05428373781379351
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.026518040893618842,
+     "imaginary": 0.03221070188727886,
+     "error": 0.05428373781379351
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": 0.04325781287981968,
+     "imaginary": -0.01668321717347615,
+     "error": 0.060706803592287105
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": -0.04325781287981968,
+     "imaginary": 0.01668321717347615,
+     "error": 0.060706803592287105
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.012092703740967221,
+     "imaginary": 0.005497042072740344,
+     "error": 0.028853728918117875
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.012092703740967221,
+     "imaginary": -0.005497042072740344,
+     "error": 0.028853728918117875
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333359999999,
+     "mu": 0.0007081114265345506,
+     "imaginary": 0.03226355756746768,
+     "error": 0.028062906510164316
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333359999999,
+     "mu": -0.0007081114265345506,
+     "imaginary": -0.03226355756746768,
+     "error": 0.028062906510164316
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.0074480445303452495,
+     "imaginary": 0.0009219499286536718,
+     "error": 0.041564893325559744
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.0074480445303452495,
+     "imaginary": -0.0009219499286536718,
+     "error": 0.041564893325559744
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333359999999,
+     "mu": -0.009314532549609001,
+     "imaginary": -0.00893204749992335,
+     "error": 0.013686103278961212
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333359999999,
+     "mu": 0.009314532549609001,
+     "imaginary": 0.00893204749992335,
+     "error": 0.013686103278961212
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333359999999,
+     "mu": 0.002410861594637614,
+     "imaginary": 0.006027247571191231,
+     "error": 0.020023605554026318
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333359999999,
+     "mu": -0.002410861594637614,
+     "imaginary": -0.006027247571191231,
+     "error": 0.020023605554026318
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333359999999,
+     "mu": 0.002664876900791488,
+     "imaginary": 0.0307504220952535,
+     "error": 0.020527522478359123
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333359999999,
+     "mu": -0.002664876900791488,
+     "imaginary": -0.0307504220952535,
+     "error": 0.020527522478359123
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.022621750838464162,
+     "imaginary": 0.004188134897573406,
+     "error": 0.0514071671827614
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.022621750838464162,
+     "imaginary": -0.004188134897573406,
+     "error": 0.0514071671827614
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.022462311510156513,
+     "imaginary": -0.008594838550371246,
+     "error": 0.05735370989290432
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.022462311510156513,
+     "imaginary": 0.008594838550371246,
+     "error": 0.05735370989290432
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": 0.0016666076443792714,
+     "imaginary": -0.020792820134015316,
+     "error": 0.03253959298817939
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": -0.0016666076443792714,
+     "imaginary": 0.020792820134015316,
+     "error": 0.03253959298817939
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": 0.011868830269946595,
+     "imaginary": -0.003324582718035177,
+     "error": 0.0310183459145025
+    },
+    {
+     "orderings": 6,
+     "largest margin": 0.33333333200000004,
+     "mu": -0.011868830269946595,
+     "imaginary": 0.003324582718035177,
+     "error": 0.0310183459145025
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -2.000000165480742e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333359999999,
+     "mu": -0.004488842523745956,
+     "imaginary": -0.0165710362227299,
+     "error": 0.024309994485970297
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333359999999,
+     "mu": 0.004488842523745956,
+     "imaginary": 0.0165710362227299,
+     "error": 0.024309994485970297
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.013096425995203527,
+     "imaginary": -0.015645255332657388,
+     "error": 0.03678685126413956
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.013096425995203527,
+     "imaginary": 0.015645255332657388,
+     "error": 0.03678685126413956
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": -0.01213518115448458,
+     "imaginary": -0.03391578924176824,
+     "error": 0.05587411496696515
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.3333333320000005,
+     "mu": 0.01213518115448458,
+     "imaginary": 0.03391578924176824,
+     "error": 0.05587411496696515
+    },
+    {
+     "orderings": 12,
+     "largest margin": -2.000000165480742e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -2.000000165480742e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -2.000000165480742e-09,
+     "mu": null
+    }
+   ]
+  },
+  {
+   "fields": [
+    "44.2",
+    "52.1",
+    "53.1",
+    "62.0",
+    "69.0",
+    "74.0"
+   ],
+   "kind": "drawn",
+   "orderings": 720,
+   "orderings without any piece": 0,
+   "different sets of pieces": 39,
+   "values": [
+    {
+     "orderings": 24,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.666666666,
+     "mu": -1.3117643772064878,
+     "imaginary": -0.006222138100453513,
+     "error": 0.005165943773281021
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.666666666,
+     "mu": 1.3117643772064878,
+     "imaginary": 0.006222138100453513,
+     "error": 0.005165943773281021
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.666666664000001,
+     "mu": -1.3216646212812706,
+     "imaginary": 9.514486279991835e-06,
+     "error": 0.006656414155832898
+    },
+    {
+     "orderings": 18,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 24,
+     "largest margin": 0.666666664000001,
+     "mu": 1.3216646212812706,
+     "imaginary": -9.514486279991835e-06,
+     "error": 0.006656414155832898
+    },
+    {
+     "orderings": 18,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 24,
+     "largest margin": 0.666666664000001,
+     "mu": -1.3187543474737609,
+     "imaginary": -0.004505224064815794,
+     "error": 0.006283499923310298
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.666666664000001,
+     "mu": 1.3187543474737609,
+     "imaginary": 0.004505224064815794,
+     "error": 0.006283499923310298
+    },
+    {
+     "orderings": 36,
+     "largest margin": -2.0,
+     "mu": null
+    },
+    {
+     "orderings": 24,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 24,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.666666666,
+     "mu": 1.3223082075890882,
+     "imaginary": 0.003879456064748074,
+     "error": 0.0051944551181259775
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.666666666,
+     "mu": -1.3223082075890882,
+     "imaginary": -0.003879456064748074,
+     "error": 0.0051944551181259775
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.666666666,
+     "mu": -1.3112426605112386,
+     "imaginary": 0.0026883358755476453,
+     "error": 0.004906045844997787
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 24,
+     "largest margin": 0.666666666,
+     "mu": 1.3112426605112386,
+     "imaginary": -0.0026883358755476453,
+     "error": 0.004906045844997787
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.666666666,
+     "mu": 1.3187828120802758,
+     "imaginary": 0.00480385316347964,
+     "error": 0.004336514880771698
+    },
+    {
+     "orderings": 24,
+     "largest margin": 0.666666664000001,
+     "mu": 1.318491178783049,
+     "imaginary": -0.002242529644611703,
+     "error": 0.0067150366050234495
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.666666666,
+     "mu": -1.3187828120802758,
+     "imaginary": -0.00480385316347964,
+     "error": 0.004336514880771698
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.666666666,
+     "mu": 1.3163144792120682,
+     "imaginary": 0.0017412566217461878,
+     "error": 0.006445916334061082
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.666666666,
+     "mu": -1.3163144792120682,
+     "imaginary": -0.0017412566217461878,
+     "error": 0.006445916334061082
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.666666664000001,
+     "mu": -1.318491178783049,
+     "imaginary": 0.002242529644611703,
+     "error": 0.0067150366050234495
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.666666666,
+     "mu": 1.3119208718807613,
+     "imaginary": -0.009120454967462279,
+     "error": 0.0050937617289188945
+    },
+    {
+     "orderings": 24,
+     "largest margin": 0.666666666,
+     "mu": -1.3119208718807613,
+     "imaginary": 0.009120454967462279,
+     "error": 0.0050937617289188945
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 24,
+     "largest margin": 0.666666664000001,
+     "mu": 1.3244165028677244,
+     "imaginary": 0.0021313407383988393,
+     "error": 0.007912661056857622
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.666666664000001,
+     "mu": -1.3244165028677244,
+     "imaginary": -0.0021313407383988393,
+     "error": 0.007912661056857622
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.0,
+     "mu": null
+    }
+   ]
+  },
+  {
+   "fields": [
+    "46.0",
+    "52.2",
+    "53.0",
+    "62.0",
+    "67.1",
+    "73.1"
+   ],
+   "kind": "drawn",
+   "orderings": 720,
+   "orderings without any piece": 0,
+   "different sets of pieces": 39,
+   "values": [
+    {
+     "orderings": 18,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.666666664000001,
+     "mu": -1.3187543474737609,
+     "imaginary": -0.004505224064815794,
+     "error": 0.006283499923310298
+    },
+    {
+     "orderings": 18,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 24,
+     "largest margin": 0.666666664000001,
+     "mu": 1.3187543474737609,
+     "imaginary": 0.004505224064815794,
+     "error": 0.006283499923310298
+    },
+    {
+     "orderings": 18,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 24,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.666666666,
+     "mu": -1.3117643772064878,
+     "imaginary": -0.006222138100453513,
+     "error": 0.005165943773281021
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.666666666,
+     "mu": 1.3117643772064878,
+     "imaginary": 0.006222138100453513,
+     "error": 0.005165943773281021
+    },
+    {
+     "orderings": 18,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 24,
+     "largest margin": 0.666666664000001,
+     "mu": -1.3216646212812706,
+     "imaginary": 9.514486279991835e-06,
+     "error": 0.006656414155832898
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.666666664000001,
+     "mu": 1.3216646212812706,
+     "imaginary": -9.514486279991835e-06,
+     "error": 0.006656414155832898
+    },
+    {
+     "orderings": 36,
+     "largest margin": -2.0,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 24,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.666666664000001,
+     "mu": 1.3244165028677244,
+     "imaginary": 0.0021313407383988393,
+     "error": 0.007912661056857622
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 24,
+     "largest margin": 0.666666664000001,
+     "mu": -1.3244165028677244,
+     "imaginary": -0.0021313407383988393,
+     "error": 0.007912661056857622
+    },
+    {
+     "orderings": 24,
+     "largest margin": 0.666666666,
+     "mu": 1.3119208718807613,
+     "imaginary": -0.009120454967462279,
+     "error": 0.0050937617289188945
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.666666666,
+     "mu": 1.3187828120802758,
+     "imaginary": 0.00480385316347964,
+     "error": 0.004336514880771698
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.666666666,
+     "mu": -1.3163144792120682,
+     "imaginary": -0.0017412566217461878,
+     "error": 0.006445916334061082
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.666666666,
+     "mu": -1.3187828120802758,
+     "imaginary": -0.00480385316347964,
+     "error": 0.004336514880771698
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.666666666,
+     "mu": 1.3163144792120682,
+     "imaginary": 0.0017412566217461878,
+     "error": 0.006445916334061082
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.666666666,
+     "mu": -1.3119208718807613,
+     "imaginary": 0.009120454967462279,
+     "error": 0.0050937617289188945
+    },
+    {
+     "orderings": 24,
+     "largest margin": 0.666666664000001,
+     "mu": -1.318491178783049,
+     "imaginary": 0.002242529644611703,
+     "error": 0.0067150366050234495
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.666666664000001,
+     "mu": 1.318491178783049,
+     "imaginary": -0.002242529644611703,
+     "error": 0.0067150366050234495
+    },
+    {
+     "orderings": 24,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 24,
+     "largest margin": 0.666666666,
+     "mu": -1.3112426605112386,
+     "imaginary": 0.0026883358755476453,
+     "error": 0.004906045844997787
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.666666666,
+     "mu": 1.3223082075890882,
+     "imaginary": 0.003879456064748074,
+     "error": 0.0051944551181259775
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.666666666,
+     "mu": -1.3223082075890882,
+     "imaginary": -0.003879456064748074,
+     "error": 0.0051944551181259775
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.666666666,
+     "mu": 1.3112426605112386,
+     "imaginary": -0.0026883358755476453,
+     "error": 0.004906045844997787
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.0,
+     "mu": null
+    }
+   ]
+  },
+  {
+   "fields": [
+    "46.0",
+    "52.1",
+    "53.1",
+    "62.0",
+    "67.1",
+    "73.1"
+   ],
+   "kind": "drawn",
+   "orderings": 720,
+   "orderings without any piece": 0,
+   "different sets of pieces": 39,
+   "values": [
+    {
+     "orderings": 18,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 24,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.666666666,
+     "mu": 1.3117643772064878,
+     "imaginary": 0.006222138100453513,
+     "error": 0.005165943773281021
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.666666666,
+     "mu": -1.3117643772064878,
+     "imaginary": -0.006222138100453513,
+     "error": 0.005165943773281021
+    },
+    {
+     "orderings": 18,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 24,
+     "largest margin": 0.666666664000001,
+     "mu": 1.3216646212812706,
+     "imaginary": -9.514486279991835e-06,
+     "error": 0.006656414155832898
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.666666664000001,
+     "mu": -1.3216646212812706,
+     "imaginary": 9.514486279991835e-06,
+     "error": 0.006656414155832898
+    },
+    {
+     "orderings": 18,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.666666664000001,
+     "mu": 1.3187543474737609,
+     "imaginary": 0.004505224064815794,
+     "error": 0.006283499923310298
+    },
+    {
+     "orderings": 18,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 24,
+     "largest margin": 0.666666664000001,
+     "mu": -1.3187543474737609,
+     "imaginary": -0.004505224064815794,
+     "error": 0.006283499923310298
+    },
+    {
+     "orderings": 36,
+     "largest margin": -2.0,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 24,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 12,
+     "largest margin": -1.9999992773023223e-09,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 24,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.666666666,
+     "mu": -1.3223082075890882,
+     "imaginary": -0.003879456064748074,
+     "error": 0.0051944551181259775
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.666666666,
+     "mu": 1.3223082075890882,
+     "imaginary": 0.003879456064748074,
+     "error": 0.0051944551181259775
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 24,
+     "largest margin": 0.666666666,
+     "mu": 1.3112426605112386,
+     "imaginary": -0.0026883358755476453,
+     "error": 0.004906045844997787
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.666666666,
+     "mu": -1.3112426605112386,
+     "imaginary": 0.0026883358755476453,
+     "error": 0.004906045844997787
+    },
+    {
+     "orderings": 24,
+     "largest margin": 0.666666664000001,
+     "mu": 1.318491178783049,
+     "imaginary": -0.002242529644611703,
+     "error": 0.0067150366050234495
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.666666666,
+     "mu": 1.3187828120802758,
+     "imaginary": 0.00480385316347964,
+     "error": 0.004336514880771698
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.666666666,
+     "mu": -1.3163144792120682,
+     "imaginary": -0.0017412566217461878,
+     "error": 0.006445916334061082
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.666666666,
+     "mu": -1.3187828120802758,
+     "imaginary": -0.00480385316347964,
+     "error": 0.004336514880771698
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.666666666,
+     "mu": 1.3163144792120682,
+     "imaginary": 0.0017412566217461878,
+     "error": 0.006445916334061082
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.666666664000001,
+     "mu": -1.318491178783049,
+     "imaginary": 0.002242529644611703,
+     "error": 0.0067150366050234495
+    },
+    {
+     "orderings": 24,
+     "largest margin": 0.666666666,
+     "mu": -1.3119208718807613,
+     "imaginary": 0.009120454967462279,
+     "error": 0.0050937617289188945
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.666666666,
+     "mu": 1.3119208718807613,
+     "imaginary": -0.009120454967462279,
+     "error": 0.0050937617289188945
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.0,
+     "mu": null
+    },
+    {
+     "orderings": 24,
+     "largest margin": 0.666666664000001,
+     "mu": 1.3244165028677244,
+     "imaginary": 0.0021313407383988393,
+     "error": 0.007912661056857622
+    },
+    {
+     "orderings": 12,
+     "largest margin": 0.666666664000001,
+     "mu": -1.3244165028677244,
+     "imaginary": -0.0021313407383988393,
+     "error": 0.007912661056857622
+    },
+    {
+     "orderings": 18,
+     "largest margin": 0.0,
+     "mu": null
+    }
+   ]
+  }
+ ]
+}

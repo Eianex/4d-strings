@@ -1,0 +1,908 @@
+{
+ "hidden multiplets of the 74 (size: number)": {
+  "1": 19,
+  "2": 10,
+  "3": 5,
+  "4": 2,
+  "6": 2
+ },
+ "3": {
+  "mine, rules G S H P N": 21,
+  "mine without those flagged by the hidden-spin shortcut": 21,
+  "theirs before zeros": 21,
+  "equal": true,
+  "in the certificate": 21,
+  "certificate inside mine": true,
+  "their zeros of this degree": 0,
+  "zeros inside mine": true,
+  "flagged monomials that are in the support of an invariant (the shortcut is wrong there)": 0,
+  "unflagged monomials outside every invariant": 0,
+  "invariants on my monomials: dimension, support": [
+   11,
+   21
+  ],
+  "after removing their zeros: dimension, support": [
+   11,
+   21
+  ],
+  "invariants on the monomials of the certificate: dimension, support": [
+   11,
+   21
+  ],
+  "theirs left": 21,
+  "support after zeros equals the certificate": true,
+  "in the certificate but not in my support": 0,
+  "in my support but not in the certificate": 0,
+  "of these, flagged by the shortcut": 0,
+  "invariants missing in the certificate": 0,
+  "largest block": 4
+ },
+ "4": {
+  "mine, rules G S H P N": 62,
+  "mine without those flagged by the hidden-spin shortcut": 62,
+  "theirs before zeros": 62,
+  "equal": true,
+  "in the certificate": 62,
+  "certificate inside mine": true,
+  "their zeros of this degree": 0,
+  "zeros inside mine": true,
+  "flagged monomials that are in the support of an invariant (the shortcut is wrong there)": 0,
+  "unflagged monomials outside every invariant": 0,
+  "invariants on my monomials: dimension, support": [
+   8,
+   62
+  ],
+  "after removing their zeros: dimension, support": [
+   8,
+   62
+  ],
+  "invariants on the monomials of the certificate: dimension, support": [
+   8,
+   62
+  ],
+  "theirs left": 62,
+  "support after zeros equals the certificate": true,
+  "in the certificate but not in my support": 0,
+  "in my support but not in the certificate": 0,
+  "of these, flagged by the shortcut": 0,
+  "invariants missing in the certificate": 0,
+  "largest block": 36
+ },
+ "5": {
+  "mine, rules G S H P N": 10,
+  "mine without those flagged by the hidden-spin shortcut": 10,
+  "theirs before zeros": 10,
+  "equal": true,
+  "in the certificate": 10,
+  "certificate inside mine": true,
+  "their zeros of this degree": 0,
+  "zeros inside mine": true,
+  "flagged monomials that are in the support of an invariant (the shortcut is wrong there)": 0,
+  "unflagged monomials outside every invariant": 0,
+  "invariants on my monomials: dimension, support": [
+   3,
+   10
+  ],
+  "after removing their zeros: dimension, support": [
+   3,
+   10
+  ],
+  "invariants on the monomials of the certificate: dimension, support": [
+   3,
+   10
+  ],
+  "theirs left": 10,
+  "support after zeros equals the certificate": true,
+  "in the certificate but not in my support": 0,
+  "in my support but not in the certificate": 0,
+  "of these, flagged by the shortcut": 0,
+  "invariants missing in the certificate": 0,
+  "largest block": 4
+ },
+ "6": {
+  "mine, rules G S H P N": 248,
+  "mine without those flagged by the hidden-spin shortcut": 236,
+  "theirs before zeros": 236,
+  "equal": true,
+  "in the certificate": 146,
+  "certificate inside mine": true,
+  "their zeros of this degree": 90,
+  "zeros inside mine": true,
+  "flagged monomials that are in the support of an invariant (the shortcut is wrong there)": 6,
+  "unflagged monomials outside every invariant": 0,
+  "invariants on my monomials: dimension, support": [
+   25,
+   242
+  ],
+  "after removing their zeros: dimension, support": [
+   14,
+   152
+  ],
+  "invariants on the monomials of the certificate: dimension, support": [
+   13,
+   146
+  ],
+  "theirs left": 146,
+  "support after zeros equals the certificate": false,
+  "in the certificate but not in my support": 0,
+  "in my support but not in the certificate": 6,
+  "of these, flagged by the shortcut": 6,
+  "invariants missing in the certificate": 1,
+  "largest block": 36,
+  "missing invariants at the stored points: largest |d/dx_i| with unit norm of the coefficients (max, median over the invariants)": {
+   "draw 2000 | A, end of the old joint descent | kicks and Gauss-Newton": [
+    1.3452386320137226e-22,
+    1.3452386320137226e-22
+   ],
+   "draw 2000 | A, end of the old joint descent | kicks and Gauss-Newton, octet and W3 chosen": [
+    1.1247520523731412e-22,
+    1.1247520523731412e-22
+   ],
+   "draw 2000 | B, degree-10 vacuum": [
+    1.0926927524663031e-23,
+    1.0926927524663031e-23
+   ]
+  },
+  "smallest missing invariant (coefficient, fields)": [
+   [
+    -0.408248,
+    [
+     "(2, 0)",
+     "(6, 0)",
+     "(40, 0)",
+     "(40, 3)",
+     "(61, 0)",
+     "(82, 2)"
+    ]
+   ],
+   [
+    -0.408248,
+    [
+     "(2, 0)",
+     "(6, 0)",
+     "(40, 1)",
+     "(40, 2)",
+     "(61, 0)",
+     "(82, 2)"
+    ]
+   ],
+   [
+    0.408248,
+    [
+     "(2, 0)",
+     "(6, 1)",
+     "(40, 0)",
+     "(40, 3)",
+     "(61, 0)",
+     "(82, 1)"
+    ]
+   ],
+   [
+    0.408248,
+    [
+     "(2, 0)",
+     "(6, 1)",
+     "(40, 1)",
+     "(40, 2)",
+     "(61, 0)",
+     "(82, 1)"
+    ]
+   ],
+   [
+    -0.408248,
+    [
+     "(2, 0)",
+     "(6, 2)",
+     "(40, 0)",
+     "(40, 3)",
+     "(61, 0)",
+     "(82, 0)"
+    ]
+   ],
+   [
+    -0.408248,
+    [
+     "(2, 0)",
+     "(6, 2)",
+     "(40, 1)",
+     "(40, 2)",
+     "(61, 0)",
+     "(82, 0)"
+    ]
+   ]
+  ],
+  "example monomials (mine only), positions": [
+   [
+    2,
+    5,
+    23,
+    26,
+    50,
+    62
+   ],
+   [
+    2,
+    5,
+    24,
+    25,
+    50,
+    62
+   ],
+   [
+    2,
+    6,
+    23,
+    26,
+    50,
+    61
+   ]
+  ]
+ },
+ "7": {
+  "mine, rules G S H P N": 732,
+  "mine without those flagged by the hidden-spin shortcut": 706,
+  "theirs before zeros": 706,
+  "equal": true,
+  "in the certificate": 160,
+  "certificate inside mine": true,
+  "their zeros of this degree": 546,
+  "zeros inside mine": true,
+  "flagged monomials that are in the support of an invariant (the shortcut is wrong there)": 6,
+  "unflagged monomials outside every invariant": 0,
+  "invariants on my monomials: dimension, support": [
+   44,
+   712
+  ],
+  "after removing their zeros: dimension, support": [
+   24,
+   166
+  ],
+  "invariants on the monomials of the certificate: dimension, support": [
+   23,
+   160
+  ],
+  "theirs left": 160,
+  "support after zeros equals the certificate": false,
+  "in the certificate but not in my support": 0,
+  "in my support but not in the certificate": 6,
+  "of these, flagged by the shortcut": 6,
+  "invariants missing in the certificate": 1,
+  "largest block": 324,
+  "missing invariants at the stored points: largest |d/dx_i| with unit norm of the coefficients (max, median over the invariants)": {
+   "draw 2000 | A, end of the old joint descent | kicks and Gauss-Newton": [
+    4.807072877624915e-22,
+    4.807072877624915e-22
+   ],
+   "draw 2000 | A, end of the old joint descent | kicks and Gauss-Newton, octet and W3 chosen": [
+    3.194170588933142e-22,
+    3.194170588933142e-22
+   ],
+   "draw 2000 | B, degree-10 vacuum": [
+    3.523206991484559e-24,
+    3.523206991484559e-24
+   ]
+  },
+  "smallest missing invariant (coefficient, fields)": [
+   [
+    -0.408248,
+    [
+     "(6, 0)",
+     "(40, 0)",
+     "(40, 3)",
+     "(50, 0)",
+     "(57, 0)",
+     "(82, 2)",
+     "(85, 0)"
+    ]
+   ],
+   [
+    -0.408248,
+    [
+     "(6, 0)",
+     "(40, 1)",
+     "(40, 2)",
+     "(50, 0)",
+     "(57, 0)",
+     "(82, 2)",
+     "(85, 0)"
+    ]
+   ],
+   [
+    0.408248,
+    [
+     "(6, 1)",
+     "(40, 0)",
+     "(40, 3)",
+     "(50, 0)",
+     "(57, 0)",
+     "(82, 1)",
+     "(85, 0)"
+    ]
+   ],
+   [
+    0.408248,
+    [
+     "(6, 1)",
+     "(40, 1)",
+     "(40, 2)",
+     "(50, 0)",
+     "(57, 0)",
+     "(82, 1)",
+     "(85, 0)"
+    ]
+   ],
+   [
+    -0.408248,
+    [
+     "(6, 2)",
+     "(40, 0)",
+     "(40, 3)",
+     "(50, 0)",
+     "(57, 0)",
+     "(82, 0)",
+     "(85, 0)"
+    ]
+   ],
+   [
+    -0.408248,
+    [
+     "(6, 2)",
+     "(40, 1)",
+     "(40, 2)",
+     "(50, 0)",
+     "(57, 0)",
+     "(82, 0)",
+     "(85, 0)"
+    ]
+   ]
+  ],
+  "example monomials (mine only), positions": [
+   [
+    5,
+    23,
+    26,
+    43,
+    47,
+    62,
+    65
+   ],
+   [
+    5,
+    24,
+    25,
+    43,
+    47,
+    62,
+    65
+   ],
+   [
+    6,
+    23,
+    26,
+    43,
+    47,
+    61,
+    65
+   ]
+  ]
+ },
+ "8": {
+  "mine, rules G S H P N": 2752,
+  "mine without those flagged by the hidden-spin shortcut": 2584,
+  "theirs before zeros": 2584,
+  "equal": true,
+  "in the certificate": 2346,
+  "certificate inside mine": true,
+  "their zeros of this degree": 194,
+  "zeros inside mine": true,
+  "flagged monomials that are in the support of an invariant (the shortcut is wrong there)": 24,
+  "unflagged monomials outside every invariant": 24,
+  "invariants on my monomials: dimension, support": [
+   167,
+   2584
+  ],
+  "after removing their zeros: dimension, support": [
+   150,
+   2370
+  ],
+  "invariants on the monomials of the certificate: dimension, support": [
+   149,
+   2346
+  ],
+  "theirs left": 2346,
+  "support after zeros equals the certificate": false,
+  "in the certificate but not in my support": 0,
+  "in my support but not in the certificate": 24,
+  "of these, flagged by the shortcut": 24,
+  "invariants missing in the certificate": 1,
+  "largest block": 252,
+  "missing invariants at the stored points: largest |d/dx_i| with unit norm of the coefficients (max, median over the invariants)": {
+   "draw 2000 | A, end of the old joint descent | kicks and Gauss-Newton": [
+    3.6749940774979126e-08,
+    3.6749940774979126e-08
+   ],
+   "draw 2000 | A, end of the old joint descent | kicks and Gauss-Newton, octet and W3 chosen": [
+    5.8830630020896204e-08,
+    5.8830630020896204e-08
+   ],
+   "draw 2000 | B, degree-10 vacuum": [
+    1.9619786909998758e-11,
+    1.9619786909998758e-11
+   ]
+  },
+  "smallest missing invariant (coefficient, fields)": [
+   [
+    0.072169,
+    [
+     "(6, 0)",
+     "(11, 0)",
+     "(26, 0)",
+     "(28, 2)",
+     "(40, 2)",
+     "(41, 1)",
+     "(41, 5)",
+     "(90, 1)"
+    ]
+   ],
+   [
+    0.072169,
+    [
+     "(6, 0)",
+     "(11, 0)",
+     "(26, 0)",
+     "(28, 2)",
+     "(40, 2)",
+     "(41, 2)",
+     "(41, 4)",
+     "(90, 1)"
+    ]
+   ],
+   [
+    0.072169,
+    [
+     "(6, 0)",
+     "(11, 0)",
+     "(26, 0)",
+     "(28, 2)",
+     "(40, 3)",
+     "(41, 1)",
+     "(41, 5)",
+     "(90, 0)"
+    ]
+   ],
+   [
+    0.072169,
+    [
+     "(6, 0)",
+     "(11, 0)",
+     "(26, 0)",
+     "(28, 2)",
+     "(40, 3)",
+     "(41, 2)",
+     "(41, 4)",
+     "(90, 0)"
+    ]
+   ],
+   [
+    -0.072169,
+    [
+     "(6, 0)",
+     "(11, 0)",
+     "(26, 1)",
+     "(28, 2)",
+     "(40, 2)",
+     "(41, 0)",
+     "(41, 5)",
+     "(90, 1)"
+    ]
+   ],
+   [
+    -0.072169,
+    [
+     "(6, 0)",
+     "(11, 0)",
+     "(26, 1)",
+     "(28, 2)",
+     "(40, 2)",
+     "(41, 2)",
+     "(41, 3)",
+     "(90, 1)"
+    ]
+   ],
+   [
+    -0.072169,
+    [
+     "(6, 0)",
+     "(11, 0)",
+     "(26, 1)",
+     "(28, 2)",
+     "(40, 3)",
+     "(41, 0)",
+     "(41, 5)",
+     "(90, 0)"
+    ]
+   ],
+   [
+    -0.072169,
+    [
+     "(6, 0)",
+     "(11, 0)",
+     "(26, 1)",
+     "(28, 2)",
+     "(40, 3)",
+     "(41, 2)",
+     "(41, 3)",
+     "(90, 0)"
+    ]
+   ],
+   [
+    -0.072169,
+    [
+     "(6, 0)",
+     "(11, 0)",
+     "(26, 2)",
+     "(28, 0)",
+     "(40, 2)",
+     "(41, 1)",
+     "(41, 5)",
+     "(90, 1)"
+    ]
+   ],
+   [
+    -0.072169,
+    [
+     "(6, 0)",
+     "(11, 0)",
+     "(26, 2)",
+     "(28, 0)",
+     "(40, 2)",
+     "(41, 2)",
+     "(41, 4)",
+     "(90, 1)"
+    ]
+   ],
+   [
+    -0.072169,
+    [
+     "(6, 0)",
+     "(11, 0)",
+     "(26, 2)",
+     "(28, 0)",
+     "(40, 3)",
+     "(41, 1)",
+     "(41, 5)",
+     "(90, 0)"
+    ]
+   ],
+   [
+    -0.072169,
+    [
+     "(6, 0)",
+     "(11, 0)",
+     "(26, 2)",
+     "(28, 0)",
+     "(40, 3)",
+     "(41, 2)",
+     "(41, 4)",
+     "(90, 0)"
+    ]
+   ]
+  ],
+  "example monomials (mine only), positions": [
+   [
+    5,
+    12,
+    17,
+    20,
+    25,
+    27,
+    31,
+    71
+   ],
+   [
+    5,
+    12,
+    17,
+    20,
+    25,
+    28,
+    30,
+    71
+   ],
+   [
+    5,
+    12,
+    17,
+    20,
+    26,
+    27,
+    31,
+    70
+   ]
+  ]
+ },
+ "9": {
+  "mine, rules G S H P N": 6405,
+  "mine without those flagged by the hidden-spin shortcut": 5479,
+  "theirs before zeros": 5479,
+  "equal": true,
+  "in the certificate": 5443,
+  "certificate inside mine": true,
+  "their zeros of this degree": 0,
+  "zeros inside mine": true,
+  "flagged monomials that are in the support of an invariant (the shortcut is wrong there)": 468,
+  "unflagged monomials outside every invariant": 12,
+  "invariants on my monomials: dimension, support": [
+   315,
+   5935
+  ],
+  "after removing their zeros: dimension, support": [
+   315,
+   5935
+  ],
+  "invariants on the monomials of the certificate: dimension, support": [
+   284,
+   5443
+  ],
+  "theirs left": 5443,
+  "support after zeros equals the certificate": false,
+  "in the certificate but not in my support": 0,
+  "in my support but not in the certificate": 492,
+  "of these, flagged by the shortcut": 468,
+  "invariants missing in the certificate": 31,
+  "largest block": 552,
+  "missing invariants at the stored points: largest |d/dx_i| with unit norm of the coefficients (max, median over the invariants)": {
+   "draw 2000 | A, end of the old joint descent | kicks and Gauss-Newton": [
+    9.13116726905671e-15,
+    0.0
+   ],
+   "draw 2000 | A, end of the old joint descent | kicks and Gauss-Newton, octet and W3 chosen": [
+    2.169750850390423e-12,
+    0.0
+   ],
+   "draw 2000 | B, degree-10 vacuum": [
+    2.309987967062973e-13,
+    0.0
+   ]
+  },
+  "smallest missing invariant (coefficient, fields)": [
+   [
+    -0.5,
+    [
+     "(0, 0)",
+     "(4, 0)",
+     "(44, 0)",
+     "(51, 0)",
+     "(54, 1)",
+     "(83, 0)",
+     "(84, 1)",
+     "(89, 0)",
+     "(89, 3)"
+    ]
+   ],
+   [
+    -0.5,
+    [
+     "(0, 0)",
+     "(4, 0)",
+     "(44, 0)",
+     "(51, 0)",
+     "(54, 1)",
+     "(83, 0)",
+     "(84, 1)",
+     "(89, 1)",
+     "(89, 2)"
+    ]
+   ],
+   [
+    0.5,
+    [
+     "(0, 0)",
+     "(4, 1)",
+     "(44, 0)",
+     "(51, 0)",
+     "(54, 0)",
+     "(83, 0)",
+     "(84, 1)",
+     "(89, 0)",
+     "(89, 3)"
+    ]
+   ],
+   [
+    0.5,
+    [
+     "(0, 0)",
+     "(4, 1)",
+     "(44, 0)",
+     "(51, 0)",
+     "(54, 0)",
+     "(83, 0)",
+     "(84, 1)",
+     "(89, 1)",
+     "(89, 2)"
+    ]
+   ]
+  ],
+  "example monomials (mine only), positions": [
+   [
+    0,
+    3,
+    27,
+    44,
+    46,
+    59,
+    64,
+    66,
+    69
+   ],
+   [
+    0,
+    3,
+    27,
+    44,
+    46,
+    59,
+    64,
+    67,
+    68
+   ],
+   [
+    0,
+    3,
+    28,
+    44,
+    46,
+    58,
+    64,
+    66,
+    69
+   ]
+  ]
+ },
+ "10": {
+  "mine, rules G S H P N": 23382,
+  "mine without those flagged by the hidden-spin shortcut": 17725,
+  "theirs before zeros": 17725,
+  "equal": true,
+  "in the certificate": 15133,
+  "certificate inside mine": true,
+  "their zeros of this degree": 0,
+  "zeros inside mine": true,
+  "flagged monomials that are in the support of an invariant (the shortcut is wrong there)": 1740,
+  "unflagged monomials outside every invariant": 1056,
+  "invariants on my monomials: dimension, support": [
+   885,
+   18409
+  ],
+  "after removing their zeros: dimension, support": [
+   885,
+   18409
+  ],
+  "invariants on the monomials of the certificate: dimension, support": [
+   803,
+   15133
+  ],
+  "theirs left": 15133,
+  "support after zeros equals the certificate": false,
+  "in the certificate but not in my support": 0,
+  "in my support but not in the certificate": 3276,
+  "of these, flagged by the shortcut": 1740,
+  "invariants missing in the certificate": 82,
+  "largest block": 1296,
+  "missing invariants at the stored points: largest |d/dx_i| with unit norm of the coefficients (max, median over the invariants)": {
+   "draw 2000 | A, end of the old joint descent | kicks and Gauss-Newton": [
+    1.6583857910697061e-07,
+    1.0646391896608552e-21
+   ],
+   "draw 2000 | A, end of the old joint descent | kicks and Gauss-Newton, octet and W3 chosen": [
+    1.245357364718834e-07,
+    9.34993646990319e-23
+   ],
+   "draw 2000 | B, degree-10 vacuum": [
+    7.20954898800008e-11,
+    1.0537319698227936e-24
+   ]
+  },
+  "smallest missing invariant (coefficient, fields)": [
+   [
+    -0.5,
+    [
+     "(0, 0)",
+     "(4, 0)",
+     "(8, 0)",
+     "(46, 0)",
+     "(51, 0)",
+     "(54, 1)",
+     "(84, 1)",
+     "(84, 1)",
+     "(89, 0)",
+     "(89, 3)"
+    ]
+   ],
+   [
+    -0.5,
+    [
+     "(0, 0)",
+     "(4, 0)",
+     "(8, 0)",
+     "(46, 0)",
+     "(51, 0)",
+     "(54, 1)",
+     "(84, 1)",
+     "(84, 1)",
+     "(89, 1)",
+     "(89, 2)"
+    ]
+   ],
+   [
+    0.5,
+    [
+     "(0, 0)",
+     "(4, 1)",
+     "(8, 0)",
+     "(46, 0)",
+     "(51, 0)",
+     "(54, 0)",
+     "(84, 1)",
+     "(84, 1)",
+     "(89, 0)",
+     "(89, 3)"
+    ]
+   ],
+   [
+    0.5,
+    [
+     "(0, 0)",
+     "(4, 1)",
+     "(8, 0)",
+     "(46, 0)",
+     "(51, 0)",
+     "(54, 0)",
+     "(84, 1)",
+     "(84, 1)",
+     "(89, 1)",
+     "(89, 2)"
+    ]
+   ]
+  ],
+  "example monomials (mine only), positions": [
+   [
+    0,
+    3,
+    5,
+    13,
+    15,
+    17,
+    28,
+    32,
+    38,
+    64
+   ],
+   [
+    0,
+    3,
+    5,
+    13,
+    15,
+    17,
+    28,
+    32,
+    41,
+    51
+   ],
+   [
+    0,
+    3,
+    5,
+    13,
+    15,
+    17,
+    29,
+    31,
+    38,
+    64
+   ]
+  ]
+ },
+ "largest coefficient of (root operator) W, stored coefficients": 2.3e-34
+}

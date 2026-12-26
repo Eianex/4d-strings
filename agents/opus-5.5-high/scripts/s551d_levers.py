@@ -445,6 +445,7 @@ class Fast:
               "qu": rot["yu"][0], "ur": rot["yu"][1], "dr": rot["yd"][1], "le": rot["ye"][0], "er": rot["ye"][1]}
         p5, p6, _ = ck.proton(zz)
         out["need"], out["p6"] = 10 + p5 / 2, p6
+        out["light L, H_u"] = (ll, hu[1])                                    # for the neutral sector (551d-joint)
         return out
 
 

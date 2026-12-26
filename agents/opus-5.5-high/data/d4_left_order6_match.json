@@ -1,0 +1,462 @@
+[
+ {
+  "D": 10,
+  "blocks": "88",
+  "shapes of order 6 with a code": 212,
+  "left vacua level matched in g, g^2, g^3": 9,
+  "of them cycle shapes": [
+   "1^2 2^2 3^2 6^2",
+   "1^5 2^5 3^1 6^1"
+  ],
+  "twisted vacuum -1/6 (P1) and level matched": [
+   "1^-1 2^8 3^3",
+   "1^1 2^7 3^-3 6^3",
+   "1^2 2^2 3^2 6^2"
+  ],
+  "6A present": true,
+  "right rotations with even sum (number, with the trivial one)": 1,
+  "right rotations in all": 1
+ },
+ {
+  "D": 8,
+  "blocks": "666",
+  "shapes of order 6 with a code": 279,
+  "left vacua level matched in g, g^2, g^3": 9,
+  "of them cycle shapes": [
+   "1^2 2^2 3^2 6^2",
+   "1^5 2^5 3^1 6^1"
+  ],
+  "twisted vacuum -1/6 (P1) and level matched": [
+   "1^-1 2^8 3^3",
+   "1^1 2^7 3^-3 6^3",
+   "1^2 2^2 3^2 6^2",
+   "1^5 2^-4 3^1 6^4"
+  ],
+  "6A present": true,
+  "right rotations with even sum (number, with the trivial one)": 2,
+  "right rotations in all": 4
+ },
+ {
+  "D": 8,
+  "blocks": "882",
+  "shapes of order 6 with a code": 345,
+  "left vacua level matched in g, g^2, g^3": 14,
+  "of them cycle shapes": [
+   "1^2 2^2 3^2 6^2",
+   "1^5 2^5 3^1 6^1"
+  ],
+  "twisted vacuum -1/6 (P1) and level matched": [
+   "1^-1 2^8 3^3",
+   "1^1 2^7 3^-3 6^3",
+   "1^2 2^2 3^2 6^2",
+   "1^4 2^1 3^-4 6^5",
+   "1^5 2^-4 3^1 6^4"
+  ],
+  "6A present": true,
+  "right rotations with even sum (number, with the trivial one)": 2,
+  "right rotations in all": 4
+ },
+ {
+  "D": 6,
+  "blocks": "2222222222",
+  "shapes of order 6 with a code": 61,
+  "left vacua level matched in g, g^2, g^3": 4,
+  "of them cycle shapes": [
+   "1^2 2^2 3^2 6^2",
+   "1^5 2^5 3^1 6^1"
+  ],
+  "twisted vacuum -1/6 (P1) and level matched": [
+   "1^2 2^2 3^2 6^2",
+   "1^5 2^-4 3^1 6^4"
+  ],
+  "6A present": true,
+  "right rotations with even sum (number, with the trivial one)": 6,
+  "right rotations in all": 10
+ },
+ {
+  "D": 6,
+  "blocks": "662222",
+  "shapes of order 6 with a code": 405,
+  "left vacua level matched in g, g^2, g^3": 17,
+  "of them cycle shapes": [
+   "1^2 2^2 3^2 6^2",
+   "1^5 2^5 3^1 6^1"
+  ],
+  "twisted vacuum -1/6 (P1) and level matched": [
+   "1^-1 2^8 3^3",
+   "1^1 2^7 3^-3 6^3",
+   "1^2 2^2 3^2 6^2",
+   "1^4 2^1 3^-4 6^5",
+   "1^5 2^-4 3^1 6^4",
+   "1^7 2^-5 3^-5 6^7"
+  ],
+  "6A present": true,
+  "right rotations with even sum (number, with the trivial one)": 6,
+  "right rotations in all": 10
+ },
+ {
+  "D": 6,
+  "blocks": "6662",
+  "shapes of order 6 with a code": 429,
+  "left vacua level matched in g, g^2, g^3": 17,
+  "of them cycle shapes": [
+   "1^2 2^2 3^2 6^2",
+   "1^5 2^5 3^1 6^1"
+  ],
+  "twisted vacuum -1/6 (P1) and level matched": [
+   "1^-1 2^8 3^3",
+   "1^1 2^7 3^-3 6^3",
+   "1^2 2^2 3^2 6^2",
+   "1^4 2^1 3^-4 6^5",
+   "1^5 2^-4 3^1 6^4",
+   "1^7 2^-5 3^-5 6^7"
+  ],
+  "6A present": true,
+  "right rotations with even sum (number, with the trivial one)": 6,
+  "right rotations in all": 10
+ },
+ {
+  "D": 6,
+  "blocks": "866",
+  "shapes of order 6 with a code": 461,
+  "left vacua level matched in g, g^2, g^3": 19,
+  "of them cycle shapes": [
+   "1^2 2^2 3^2 6^2",
+   "1^5 2^5 3^1 6^1"
+  ],
+  "twisted vacuum -1/6 (P1) and level matched": [
+   "1^-1 2^8 3^3",
+   "1^1 2^7 3^-3 6^3",
+   "1^2 2^2 3^2 6^2",
+   "1^4 2^1 3^-4 6^5",
+   "1^5 2^-4 3^1 6^4",
+   "1^7 2^-5 3^-5 6^7"
+  ],
+  "6A present": true,
+  "right rotations with even sum (number, with the trivial one)": 6,
+  "right rotations in all": 10
+ },
+ {
+  "D": 6,
+  "blocks": "8822",
+  "shapes of order 6 with a code": 471,
+  "left vacua level matched in g, g^2, g^3": 19,
+  "of them cycle shapes": [
+   "1^2 2^2 3^2 6^2",
+   "1^5 2^5 3^1 6^1"
+  ],
+  "twisted vacuum -1/6 (P1) and level matched": [
+   "1^-1 2^8 3^3",
+   "1^1 2^7 3^-3 6^3",
+   "1^2 2^2 3^2 6^2",
+   "1^4 2^1 3^-4 6^5",
+   "1^5 2^-4 3^1 6^4",
+   "1^7 2^-5 3^-5 6^7"
+  ],
+  "6A present": true,
+  "right rotations with even sum (number, with the trivial one)": 6,
+  "right rotations in all": 10
+ },
+ {
+  "D": 4,
+  "blocks": "22222222222",
+  "shapes of order 6 with a code": 187,
+  "left vacua level matched in g, g^2, g^3": 8,
+  "of them cycle shapes": [
+   "1^2 2^2 3^2 6^2",
+   "1^5 2^5 3^1 6^1"
+  ],
+  "twisted vacuum -1/6 (P1) and level matched": [
+   "1^-1 2^8 3^3",
+   "1^2 2^2 3^2 6^2",
+   "1^5 2^-4 3^1 6^4"
+  ],
+  "6A present": true,
+  "right rotations with even sum (number, with the trivial one)": 10,
+  "right rotations in all": 20
+ },
+ {
+  "D": 4,
+  "blocks": "622222222",
+  "shapes of order 6 with a code": 420,
+  "left vacua level matched in g, g^2, g^3": 17,
+  "of them cycle shapes": [
+   "1^2 2^2 3^2 6^2",
+   "1^5 2^5 3^1 6^1"
+  ],
+  "twisted vacuum -1/6 (P1) and level matched": [
+   "1^-1 2^8 3^3",
+   "1^1 2^7 3^-3 6^3",
+   "1^2 2^2 3^2 6^2",
+   "1^4 2^1 3^-4 6^5",
+   "1^5 2^-4 3^1 6^4",
+   "1^7 2^-5 3^-5 6^7"
+  ],
+  "6A present": true,
+  "right rotations with even sum (number, with the trivial one)": 10,
+  "right rotations in all": 20
+ },
+ {
+  "D": 4,
+  "blocks": "6622222",
+  "shapes of order 6 with a code": 558,
+  "left vacua level matched in g, g^2, g^3": 20,
+  "of them cycle shapes": [
+   "1^2 2^2 3^2 6^2",
+   "1^5 2^5 3^1 6^1"
+  ],
+  "twisted vacuum -1/6 (P1) and level matched": [
+   "1^-1 2^8 3^3",
+   "1^1 2^7 3^-3 6^3",
+   "1^2 2^2 3^2 6^2",
+   "1^4 2^1 3^-4 6^5",
+   "1^5 2^-4 3^1 6^4",
+   "1^7 2^-5 3^-5 6^7"
+  ],
+  "6A present": true,
+  "right rotations with even sum (number, with the trivial one)": 10,
+  "right rotations in all": 20
+ },
+ {
+  "D": 4,
+  "blocks": "66622",
+  "shapes of order 6 with a code": 602,
+  "left vacua level matched in g, g^2, g^3": 23,
+  "of them cycle shapes": [
+   "1^2 2^2 3^2 6^2",
+   "1^5 2^5 3^1 6^1"
+  ],
+  "twisted vacuum -1/6 (P1) and level matched": [
+   "1^-1 2^8 3^3",
+   "1^1 2^7 3^-3 6^3",
+   "1^2 2^2 3^2 6^2",
+   "1^4 2^1 3^-4 6^5",
+   "1^5 2^-4 3^1 6^4",
+   "1^7 2^-5 3^-5 6^7"
+  ],
+  "6A present": true,
+  "right rotations with even sum (number, with the trivial one)": 10,
+  "right rotations in all": 20
+ },
+ {
+  "D": 4,
+  "blocks": "862222",
+  "shapes of order 6 with a code": 586,
+  "left vacua level matched in g, g^2, g^3": 21,
+  "of them cycle shapes": [
+   "1^2 2^2 3^2 6^2",
+   "1^5 2^5 3^1 6^1"
+  ],
+  "twisted vacuum -1/6 (P1) and level matched": [
+   "1^-1 2^8 3^3",
+   "1^1 2^7 3^-3 6^3",
+   "1^2 2^2 3^2 6^2",
+   "1^4 2^1 3^-4 6^5",
+   "1^5 2^-4 3^1 6^4",
+   "1^7 2^-5 3^-5 6^7"
+  ],
+  "6A present": true,
+  "right rotations with even sum (number, with the trivial one)": 10,
+  "right rotations in all": 20
+ },
+ {
+  "D": 4,
+  "blocks": "8662",
+  "shapes of order 6 with a code": 612,
+  "left vacua level matched in g, g^2, g^3": 23,
+  "of them cycle shapes": [
+   "1^2 2^2 3^2 6^2",
+   "1^5 2^5 3^1 6^1"
+  ],
+  "twisted vacuum -1/6 (P1) and level matched": [
+   "1^-1 2^8 3^3",
+   "1^1 2^7 3^-3 6^3",
+   "1^2 2^2 3^2 6^2",
+   "1^4 2^1 3^-4 6^5",
+   "1^5 2^-4 3^1 6^4",
+   "1^7 2^-5 3^-5 6^7"
+  ],
+  "6A present": true,
+  "right rotations with even sum (number, with the trivial one)": 10,
+  "right rotations in all": 20
+ },
+ {
+  "D": 4,
+  "blocks": "88222",
+  "shapes of order 6 with a code": 616,
+  "left vacua level matched in g, g^2, g^3": 23,
+  "of them cycle shapes": [
+   "1^2 2^2 3^2 6^2",
+   "1^5 2^5 3^1 6^1"
+  ],
+  "twisted vacuum -1/6 (P1) and level matched": [
+   "1^-1 2^8 3^3",
+   "1^1 2^7 3^-3 6^3",
+   "1^2 2^2 3^2 6^2",
+   "1^4 2^1 3^-4 6^5",
+   "1^5 2^-4 3^1 6^4",
+   "1^7 2^-5 3^-5 6^7"
+  ],
+  "6A present": true,
+  "right rotations with even sum (number, with the trivial one)": 10,
+  "right rotations in all": 20
+ },
+ {
+  "D": 2,
+  "blocks": "222222222222",
+  "shapes of order 6 with a code": 12,
+  "left vacua level matched in g, g^2, g^3": 2,
+  "of them cycle shapes": [
+   "1^2 2^2 3^2 6^2"
+  ],
+  "twisted vacuum -1/6 (P1) and level matched": [
+   "1^2 2^2 3^2 6^2"
+  ],
+  "6A present": true,
+  "right rotations with even sum (number, with the trivial one)": 19,
+  "right rotations in all": 35
+ },
+ {
+  "D": 2,
+  "blocks": "6222222222",
+  "shapes of order 6 with a code": 0,
+  "left vacua level matched in g, g^2, g^3": 0,
+  "of them cycle shapes": [],
+  "twisted vacuum -1/6 (P1) and level matched": [],
+  "6A present": false,
+  "right rotations with even sum (number, with the trivial one)": 19,
+  "right rotations in all": 35
+ },
+ {
+  "D": 2,
+  "blocks": "66222222",
+  "shapes of order 6 with a code": 0,
+  "left vacua level matched in g, g^2, g^3": 0,
+  "of them cycle shapes": [],
+  "twisted vacuum -1/6 (P1) and level matched": [],
+  "6A present": false,
+  "right rotations with even sum (number, with the trivial one)": 19,
+  "right rotations in all": 35
+ },
+ {
+  "D": 2,
+  "blocks": "666222",
+  "shapes of order 6 with a code": 772,
+  "left vacua level matched in g, g^2, g^3": 32,
+  "of them cycle shapes": [
+   "1^2 2^2 3^2 6^2",
+   "1^5 2^5 3^1 6^1"
+  ],
+  "twisted vacuum -1/6 (P1) and level matched": [
+   "1^-1 2^8 3^3",
+   "1^1 2^7 3^-3 6^3",
+   "1^12 2^-12 3^-12 6^12",
+   "1^2 2^2 3^2 6^2",
+   "1^4 2^1 3^-4 6^5",
+   "1^5 2^-4 3^1 6^4",
+   "1^7 2^-5 3^-5 6^7"
+  ],
+  "6A present": true,
+  "right rotations with even sum (number, with the trivial one)": 19,
+  "right rotations in all": 35
+ },
+ {
+  "D": 2,
+  "blocks": "6666",
+  "shapes of order 6 with a code": 758,
+  "left vacua level matched in g, g^2, g^3": 32,
+  "of them cycle shapes": [
+   "1^2 2^2 3^2 6^2",
+   "1^5 2^5 3^1 6^1"
+  ],
+  "twisted vacuum -1/6 (P1) and level matched": [
+   "1^-1 2^8 3^3",
+   "1^1 2^7 3^-3 6^3",
+   "1^12 2^-12 3^-12 6^12",
+   "1^2 2^2 3^2 6^2",
+   "1^4 2^1 3^-4 6^5",
+   "1^5 2^-4 3^1 6^4",
+   "1^7 2^-5 3^-5 6^7"
+  ],
+  "6A present": true,
+  "right rotations with even sum (number, with the trivial one)": 19,
+  "right rotations in all": 35
+ },
+ {
+  "D": 2,
+  "blocks": "822222222",
+  "shapes of order 6 with a code": 0,
+  "left vacua level matched in g, g^2, g^3": 0,
+  "of them cycle shapes": [],
+  "twisted vacuum -1/6 (P1) and level matched": [],
+  "6A present": false,
+  "right rotations with even sum (number, with the trivial one)": 19,
+  "right rotations in all": 35
+ },
+ {
+  "D": 2,
+  "blocks": "8622222",
+  "shapes of order 6 with a code": 768,
+  "left vacua level matched in g, g^2, g^3": 32,
+  "of them cycle shapes": [
+   "1^2 2^2 3^2 6^2",
+   "1^5 2^5 3^1 6^1"
+  ],
+  "twisted vacuum -1/6 (P1) and level matched": [
+   "1^-1 2^8 3^3",
+   "1^1 2^7 3^-3 6^3",
+   "1^12 2^-12 3^-12 6^12",
+   "1^2 2^2 3^2 6^2",
+   "1^4 2^1 3^-4 6^5",
+   "1^5 2^-4 3^1 6^4",
+   "1^7 2^-5 3^-5 6^7"
+  ],
+  "6A present": true,
+  "right rotations with even sum (number, with the trivial one)": 19,
+  "right rotations in all": 35
+ },
+ {
+  "D": 2,
+  "blocks": "86622",
+  "shapes of order 6 with a code": 782,
+  "left vacua level matched in g, g^2, g^3": 32,
+  "of them cycle shapes": [
+   "1^2 2^2 3^2 6^2",
+   "1^5 2^5 3^1 6^1"
+  ],
+  "twisted vacuum -1/6 (P1) and level matched": [
+   "1^-1 2^8 3^3",
+   "1^1 2^7 3^-3 6^3",
+   "1^12 2^-12 3^-12 6^12",
+   "1^2 2^2 3^2 6^2",
+   "1^4 2^1 3^-4 6^5",
+   "1^5 2^-4 3^1 6^4",
+   "1^7 2^-5 3^-5 6^7"
+  ],
+  "6A present": true,
+  "right rotations with even sum (number, with the trivial one)": 19,
+  "right rotations in all": 35
+ },
+ {
+  "D": 2,
+  "blocks": "882222",
+  "shapes of order 6 with a code": 782,
+  "left vacua level matched in g, g^2, g^3": 32,
+  "of them cycle shapes": [
+   "1^2 2^2 3^2 6^2",
+   "1^5 2^5 3^1 6^1"
+  ],
+  "twisted vacuum -1/6 (P1) and level matched": [
+   "1^-1 2^8 3^3",
+   "1^1 2^7 3^-3 6^3",
+   "1^12 2^-12 3^-12 6^12",
+   "1^2 2^2 3^2 6^2",
+   "1^4 2^1 3^-4 6^5",
+   "1^5 2^-4 3^1 6^4",
+   "1^7 2^-5 3^-5 6^7"
+  ],
+  "6A present": true,
+  "right rotations with even sum (number, with the trivial one)": 19,
+  "right rotations in all": 35
+ }
+]

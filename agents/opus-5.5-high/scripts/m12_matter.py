@@ -3,7 +3,7 @@ r"""The zeros of m12_vacuum.py track: 90 digits, and what they give for matter (
 
 certify LABELS MAP ZEROS POINTS.jsonl LINE OUT.jsonl        Newton with 90 digits for F = 0 and D = 0; every coefficient is moved (by about 1e-10 for the exact ones) onto the hidden invariants,
                                                             whose integer components are exact; V, terms of W by degree, ranks
-matter  LABELS MAP FIELDS CERT.jsonl LINE VEVS DRAWS OUT.jsonl    all mass matrices and Yukawa matrices with up to VEVS vevs: exact values of degree 3 and 4, one drawn number per invariant
+matter  LABELS MAP FIELDS CERT.jsonl LINE VEVS DRAWS OUT.jsonl [BLOCK]    all mass matrices and Yukawa matrices with up to VEVS vevs: exact values of degree 3 and 4, one drawn number per invariant
                                                             above; Goldstone directions T v taken out; repeated after a random hidden rotation of the vevs (nothing may change)
 """
 
@@ -54,7 +54,7 @@ def certify(labels, mapp, zf, points, line, out):
     r = json.loads(open(points, encoding="utf8").read().splitlines()[int(line)])
     p = mv.Plain(labels, r["deg"])
     tab = mv.Table(p, mapp, zf)
-    co = tab.coefficients(tab.draw(r["draw"]))
+    co = tab.coefficients(np.array(r["u"]) * mv.SCALE ** (np.array(tab.deg) - 3.0) if "u" in r else tab.draw(r["draw"]))
     full, m, move = many(p, co)
     x = np.array([complex(*a) for a in r["x"]])
     t0 = time.time()
@@ -113,7 +113,7 @@ class Matter:
                 sol = np.linalg.lstsq(b, val, rcond=1e-10)[0]
                 miss = float(np.abs(b @ sol - val).max())
                 ch = [i for x in lst[:1] for i in Counter(self.c.comp[j][0] for j in x[3] if self.c.type[j] != "1").values()]
-                self.stat[len(ids), "copies of one charged multiplet" if max(ch) > 1 else "all charged multiplets different", "outside the span" if miss > 1e-6 else "in the span, not zero" if np.abs(val).max() > 1e-9 else "exact zero"] += 1
+                self.stat[len(ids), "copies of one charged multiplet" if max(ch, default=0) > 1 else "no charged multiplet" if not ch else "all charged multiplets different", "outside the span" if miss > 1e-6 else "in the span, not zero" if np.abs(val).max() > 1e-9 else "exact zero"] += 1
             self.rows.append((len(ids), lst, b, val))
 
     def matrices(self, x, rng, shape, upto):
@@ -128,7 +128,7 @@ class Matter:
         return out
 
 
-def main(labels, mapp, fields, cert, line, vevs, draws, out):
+def main(labels, mapp, fields, cert, line, vevs, draws, out, only=None):
     import m2_redo_sector as se
     from e62f_set_rules import bar
 
@@ -152,14 +152,17 @@ def main(labels, mapp, fields, cert, line, vevs, draws, out):
                 print("no partner:", t, ph, len(f), flush=True)
             continue
         blocks[f"{t}-{b} {ph}"] = ((t, ph), (b, ph))
-    yuk = {"up": (("Q", 1), ("u", 1), ("H", 0)), "down": (("Q", 1), ("d", 1), ("L", 0)), "lepton": (("L", 1), ("e", 1), ("L", 0)), "neutrino Dirac": (("L", 1), ("1", 1), ("H", 0))}
+    # the character is matter parity times (-1)^(2 T): light quark and lepton doublets have phase 0, Higgs doublets phase 1
+    yuk = {"up": (("Q", 0), ("u", 1), ("H", 1)), "down": (("Q", 0), ("d", 1), ("L", 1)), "lepton": (("L", 0), ("e", 1), ("L", 1)), "neutrino Dirac": (("L", 0), ("1", 1), ("H", 1))}
+    if only:
+        blocks, yuk = {only: blocks[only]}, {}
     print({k: [len(lists[a]) for a in v] for k, v in {**blocks, **yuk}.items() if all(a in lists for a in v)}, flush=True)
     shape = {}
     for k, v in {**blocks, **{k: v for k, v in yuk.items() if all(a in lists for a in v)}}.items():
         shape[k] = tuple(len(lists[a]) for a in v)
         m.add(k, [lists[a] for a in v], top if len(v) == 2 else max(1, top - 1))
         print(k, shape[k], f"{time.time() - t0:.0f} s", flush=True)
-    odd = lists.get(("1", 1), [])
+    odd = lists.get(("1", 1), []) if not only else []
     m.add("Majorana", [odd, odd], min(top, 4))
     shape["Majorana"] = (len(odd),) * 2
     m.fix()
@@ -191,8 +194,8 @@ def main(labels, mapp, fields, cert, line, vevs, draws, out):
                 worst = max(worst, float(np.abs(s - q).max() / max(s[0], 1e-300)))
                 lone = max(float(np.abs(a[k] @ gold[j].T).max(initial=0)), float(np.abs(gold[i] @ a[k]).max(initial=0)))
                 res["pairs"][k] = {"size": list(shape[k]), "eaten": [len(gold[i]), len(gold[j])], "chiral excess": [len(lists[i]) - len(gold[i]) - rank, len(lists[j]) - len(gold[j]) - rank], "rank": rank, "of": want, "singular values": [float(f"{t:.3g}") for t in s[:want]], "block on Goldstones": lone}
-            # Higgs pair: null directions of H L with phase 0
-            k = next((k for k, v in blocks.items() if set(v) == {("H", 0), ("L", 0)}), None)
+            # Higgs pair: null directions of H L with phase 1
+            k = next((k for k, v in blocks.items() if set(v) == {("H", 1), ("L", 1)}), None)
             if k:
                 hl = cut(a[k], gold[blocks[k][0]], gold[blocks[k][1]])
                 if blocks[k][0][0] == "L":
@@ -200,9 +203,12 @@ def main(labels, mapp, fields, cert, line, vevs, draws, out):
                 u_, s, vh = np.linalg.svd(hl)
                 res["Higgs pair (lightest)"] = float(s[-1])
                 hu, hd = u_[:, -1].conj(), vh[-1].conj()
+                if only:
+                    k = None
+            if k:
                 gl = {t: gold[t] for t in gold}
                 light = {}
-                for t, ph in (("Q", 1), ("u", 1), ("d", 1), ("L", 1), ("e", 1)):  # light states: null space of the mass matrix outside the Goldstones
+                for t, ph in (("Q", 0), ("u", 1), ("d", 1), ("L", 0), ("e", 1)):  # light states: null space of the mass matrix outside the Goldstones
                     nm = next((q for q, v in blocks.items() if (t, ph) in v), None)
                     if nm is None:
                         light[t] = np.eye(len(lists[t, ph]))

@@ -5,7 +5,7 @@ zeros LABELS FIELDS MAP OUT.json              monomials of degree 5 to 8 that va
 rank  LABELS MAP ZEROS.json|- DEG SEEDS       dF/da and W'' at a general D-flat point when the coefficients of degree 3 and 4 are the exact ones and only those above are free
 solve LABELS MAP ZEROS.json|- DEG STARTS SEED OUT.jsonl     F = D = 0 from random D-flat starts, one drawn coefficient per hidden invariant of degree 5 and more
 track LABELS MAP ZEROS.json|- DEG STARTS SEED OUT.jsonl     the same zeros by continuation from a point with every field on
-near  LABELS MAP ZEROS.json|- DEG STARTS SEED OUT.jsonl [WEIGHT]     how small the unknown coefficients can be (chosen, not drawn)
+near  LABELS MAP ZEROS.json|- DEG STARTS SEED OUT.jsonl [WEIGHT STOP]     how small the unknown coefficients can be (chosen, not drawn)
 Drawn coefficients: law C, modulus log-uniform between 1/8 and 1 times (GST Lambda)^(degree - 3), random sign (the range of the known values of 0D0A9B9832EE and 551D40AD725A).
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python agents/opus-5.5-high/scripts/m12_vacuum.py MODE ...
 """
@@ -313,9 +313,9 @@ def track(labels, mapp, zf, deg, starts, seed, out, size=0.3, seconds=600):
         print({a: b for a, b in o.items() if a != "x"}, flush=True)
 
 
-def near(labels, mapp, zf, deg, starts, seed, out, weight=1.0, steps=250):
+def near(labels, mapp, zf, deg, starts, seed, out, weight=1.0, stop=1.0, steps=250):
     """How small can the unknown coefficients and the vevs be together? Minimum of sum (z_a / unit_a)^2 + WEIGHT sum |x_i|^2 over D-flat x and real z with F(x, z) = 0 (sequential
-    quadratic steps from general points). An existence statement: the coefficients are chosen, not drawn."""
+    quadratic steps from general points; it stops when every |z_a / unit_a| is below STOP: the minimum itself sends most vevs to zero). An existence statement: the coefficients are chosen, not drawn."""
     p = Plain(labels, int(deg))
     tab = Table(p, mapp, zf)
     unit = SCALE ** (np.array(tab.deg) - 3.0)
@@ -334,31 +334,37 @@ def near(labels, mapp, zf, deg, starts, seed, out, weight=1.0, steps=250):
     for k in range(int(starts)):
         t0 = time.time()
         x = flat_start(p, full, rng, 0.3)
-        u, lam, it = np.zeros(m), 1.0, 0
-        merit = lambda x, u: float(np.sum(u**2) + w * np.sum(np.abs(x) ** 2) + 1e6 * np.abs(cons(x, u)).sum())  # noqa: E731
-        now = merit(x, u)
-        for _ in range(int(steps)):
-            r = cons(x, u)
-            it += 1
-            jx = sy.jac(x)
-            a = grads(p, tab, x) * unit
+        lam, it = 1.0, 0
+        a, g0 = grads(p, tab, x) * unit, cons(x, np.zeros(m))[: 2 * n]
+        u = np.linalg.lstsq(np.vstack([a.real, a.imag]), -g0, rcond=1e-11)[0]
+        size = lambda x, u: float(np.sum(u**2) + w * np.sum(np.abs(x) ** 2))  # noqa: E731
+
+        def step(x, u, lam, wt):
+            """Least of |u|^2 + wt |x|^2 + lam |dx|^2 on the linearised equations; wt = 0: only back to F = D = 0."""
+            r, jx, a = cons(x, u), sy.jac(x), grads(p, tab, x) * unit
             jz = np.vstack([a.real, a.imag, np.zeros((len(r) - 2 * n, m))])
-            c = np.hstack([jx / np.sqrt(w + lam), jz])  # variables sqrt(w + lam) (dx + w x / (w + lam)), u + du
-            xr = np.r_[x.real, x.imag]
-            c0 = -(r - jx @ (w / (w + lam) * xr) - jz @ u)
-            s = np.linalg.lstsq(c, c0, rcond=1e-10)[0]
-            dx, un = s[: 2 * n] / np.sqrt(w + lam) - w / (w + lam) * xr, s[2 * n :]
-            y = x + dx[:n] + 1j * dx[n:]
-            new = merit(y, un)
-            if np.isfinite(new) and new < now:
-                small = now - new < 1e-9 * now
-                x, u, now, lam = y, un, new, max(lam / 3, 1e-6)
-                if small:
+            q, xr = np.sqrt(wt + lam), np.r_[x.real, x.imag]
+            x0, u0 = (-wt / (wt + lam) * xr, np.zeros(m)) if wt else (np.zeros(2 * n), u)
+            s = np.linalg.lstsq(np.hstack([jx / q, jz]), -(r + jx @ x0 + jz @ (u0 - u)), rcond=1e-10)[0]
+            dx = x0 + s[: 2 * n] / q
+            return x + dx[:n] + 1j * dx[n:], u0 + s[2 * n :]
+
+        now = size(x, u)
+        print("start", k, "residual", float(np.abs(cons(x, u)).max()), "largest u", float(np.abs(u).max()), flush=True)
+        while it < int(steps) and lam < 1e12:
+            it += 1
+            y, v = step(x, u, lam, w)
+            for _ in range(6):
+                if not np.isfinite(y).all() or np.abs(cons(y, v)).max() < 1e-13:
                     break
+                y, v = step(y, v, 100.0, 0)
+            if np.isfinite(y).all() and np.abs(cons(y, v)).max() < 1e-12 and size(y, v) < now:
+                x, u, new, lam = y, v, size(y, v), lam / 3
+                if now - new < 1e-6 * now or np.abs(u).max() < float(stop):
+                    break
+                now = new
             else:
                 lam *= 5
-                if lam > 1e12:
-                    break
         r = cons(x, u)
         a = np.sort(np.abs(x))
         h = sy.hess(x)

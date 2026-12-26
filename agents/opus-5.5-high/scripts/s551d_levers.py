@@ -4,6 +4,11 @@
 Search on the zero set of F = D = 0 of the stored W (degree 7) for points where the forces come out with nothing fitted and m_S from proton dimension 5.
   rules   CERT DIR OUT.json                 which vevs enter which pair mass; first derivatives of all pair masses and of D1, D2 along the flat directions
   search  CERT DIR THR.json OUT.json [N]    local search in the support (S) and with fields outside it allowed (O), N draws per law (default 4); checks at the best points
+  pareto  CERT DIR THR.json A2.json OUT.json [N] [ITERS]   search with every check but the neutrinos in the cost; stores vevs and W
+  front   CERT DIR PARETO.json OUT.json    Pareto set, fields per check, monomials of the Dirac coupling
+  pulls   CERT DIR THR.json A2.json PARETO.json OUT.json [K,K]      joint shares and logarithmic derivatives at the named points
+  longgrid CERT DIR THR.json A2.json PARETO.json OUT.json [TOP]     the stored points judged with m_S up to 10^TOP GeV
+  recertify CERT DIR THR.json A2.json PARETO.json OUT.json QUOTED.json [K,K]   the stored points corrected to zeros of W exactly as stored; QUOTED holds everything needed to check them
   neutral CERT DIR OUT.json [N]             odd neutral states: charges under the unbroken U(1), eaten directions removed, massless states and Dirac couplings in 40 digits
 The zero set, the masses and the checks are those of s551d_unify.py / s551d_checks.py. Stops above 190 MB of private bytes.
 """
@@ -592,5 +597,240 @@ def pareto(cert_path, out, thr, a2_path, dest, draws="4", iters="250"):
     say("pareto done")
 
 
+def front(cert_path, out, pareto_path, dest):
+    """Pareto set of the stored end points, which fields enter which check (selection rules), and the Dirac coupling of the unprotected N by monomial at three points."""
+    import mpmath as mp
+
+    z, names, w = start(cert_path, out)
+    res = json.loads(Path(pareto_path).read_text(encoding="utf8"))
+    pts = res["points"]
+    keys = ["3", "4-5", "6", "7", "8", "9", "10", "11", "12"]
+    vec = [tuple(bool(p["items with one m_S (3, 4-5, 6, 7, 8, 9, 10, 11, 12, 13)"][k]) for k in keys) for p in pts]
+    dom = lambda a, b: all(x >= y for x, y in zip(vec[a], vec[b], strict=True)) and pts[a]["chosen numbers"] <= pts[b]["chosen numbers"] and (vec[a] != vec[b] or pts[a]["chosen numbers"] < pts[b]["chosen numbers"])  # noqa: E731
+    par = [k for k in range(len(pts)) if pts[k]["certified (V < 1e-50)"] and not any(dom(a, k) for a in range(len(pts)) if a != k)]
+    seen, front_ = set(), []
+    for k in par:
+        sig_ = (vec[k], pts[k]["chosen numbers"])
+        if sig_ in seen:
+            continue
+        seen.add(sig_)
+        same = [a for a in par if (vec[a], pts[a]["chosen numbers"]) == sig_]
+        p = pts[k]
+        front_.append({"passes": [x for x, y in zip(keys, vec[k], strict=True) if y], "fails": [x for x, y in zip(keys, vec[k], strict=True) if not y], "passed of 3 to 12": sum(vec[k]), "chosen numbers": p["chosen numbers"], "points with this pattern": len(same),
+                       "example (index in the file, law, draw, set)": [k, p["law"], p["draw"], p["set"]], "numbers": p["numbers"], "share of draws at the example": p["share of the draws in which each item passes at this point (3 to 12, double precision)"],
+                       "Dirac eV": p["Dirac eV"], "N without mass": p["N without mass"]})
+    out_ = {"label": res["label"], "end points": len(pts), "certified": int(sum(p["certified (V < 1e-50)"] for p in pts)), "Pareto set (patterns)": sorted(front_, key=lambda f: -f["passed of 3 to 12"]),
+            "how often each item passes over the end points": {k: float(np.mean([v_[i] for v_ in vec])) for i, k in enumerate(keys)},
+            "pairs of items that never pass together": [[a, b] for i, a in enumerate(keys) for j, b in enumerate(keys) if i < j and any(v_[i] for v_ in vec) and any(v_[j] for v_ in vec) and not any(v_[i] and v_[j] for v_ in vec)]}
+    fd6 = [k for k in range(len(pts)) if vec[k][1] and vec[k][2] and vec[k][3]]
+    out_["points with forces, dimension 5 and dimension 6 together, nothing fitted"] = [[k, pts[k]["law"], pts[k]["draw"], pts[k]["set"], pts[k]["version"][:2], sum(vec[k]), pts[k]["numbers"]["miss at the m_S used"]] for k in fd6]
+    # selection rules: fields of the support in the terms of each check
+    with gzip.open(Path(out) / "tensor_terms.json.gz", "rt", encoding="utf8") as h:
+        tt = json.load(h)
+    on = set(np.flatnonzero(z.v0 != 0).tolist())
+    par_ = {t_: [np.array([p_ for _, _, p_ in lg]) for lg in tt["legs"][t_]] for t_ in tt["legs"]}
+    hb = s.blocks(par_, "ML")
+    fpar = next(p_ for p_, (r, c_) in hb.items() if len(c_) - len(r) == 3)
+    use = {}
+    for n, e, k, _fl, row in tt["rows"]:
+        if n not in ("MQ", "ML", "yu", "yd", "ye", "MW3") or len(tt["legs"][n]) + k > 7 or not row or not set(row) <= on:
+            continue
+        idx = np.unravel_index(e, tuple(len(a) for a in tt["legs"][n]))
+        tag = n if n != "ML" else ("ML, Higgs block (mu)" if par_["ML"][0][idx[0]] != fpar else "ML, family block")
+        use.setdefault(tag, set()).update(row)
+    out_["fields of the support in the terms of"] = {t_: sorted(names[i] for i in f_) for t_, f_ in use.items()}
+    lever = {names.index("(48, 0)"), names.index("(56, 0)")}
+    out_["of the two lever fields (48,0) and (56,0), which enter"] = {t_: sorted(names[i] for i in f_ & lever) for t_, f_ in use.items()}
+    out_["fields shared by the Higgs block of ML and the up Yukawa"] = sorted(names[i] for i in use.get("ML, Higgs block (mu)", set()) & use.get("yu", set()))
+    # the Dirac coupling of the unprotected N by monomial
+    c, cert, f62, x_, _ = bt.setup(cert_path)
+    with gzip.open(Path(out) / "check_terms.json.gz", "rt", encoding="utf8") as h:
+        tc = json.load(h)
+    l2, r2 = tc["legs"], tc["rows"]
+    a_map = np.linalg.lstsq(c.q[f62].astype(float), z.q, rcond=None)[0]
+    n_states = [i for _, i, _ in l2["MN"][0]]
+    qv = np.array([float(c.q[i].astype(float) @ a_map @ w) for i in n_states])
+    neu = np.flatnonzero(np.abs(qv) < 1e-9 * np.abs(qv).max())
+    tab, fa_ = s.exact_table(), np.array(f62)
+    shy = tuple(len(a) for a in l2["yn"])
+    fast = Fast(cert_path, out)
+    ops, _ = s.hidden_ops(c)
+    pos, npos = {t_: k for k, t_ in enumerate(f62)}, {i: k for k, i in enumerate(n_states)}
+    named = {"stored point": z.v0}
+    for k in sorted({f["example (index in the file, law, draw, set)"][0] for f in out_["Pareto set (patterns)"][:2]} | set(fd6[:1])):
+        named[f"end point {k}"] = np.array([complex(float(a), float(b)) for a, b in pts[k]["v (re, im), 45 digits"]])
+    out_["Dirac coupling of the massless neutral N, by monomial"] = {}
+    mp.mp.dps = 40
+    for tag, v in named.items():
+        rng = u.RNG(7840)
+        m, terms_ = np.zeros((len(n_states),) * 2, complex), []
+        for n, e, k, _fl, kp, row in r2:
+            if n not in ("MN", "yn") or not kp or (2 if n == "MN" else 3) + k > 7:
+                continue
+            val = np.prod(v[row]) if row else 1.0
+            idx = np.unravel_index(e, m.shape if n == "MN" else shy)
+            st = tuple(sorted(([n_states[idx[0]], n_states[idx[1]]] if n == "MN" else [l2["yn"][a][t_][1] for a, t_ in enumerate(idx)]) + fa_[row].tolist()))
+            if (2 if n == "MN" else 3) + k <= 4:
+                co = tab.get(st, 0.0)
+                if abs(co) < 1e-9:
+                    continue
+            else:
+                co = (0.5 + rng.uniform()) * np.exp(1j * rng.uniform(0, 2 * np.pi))
+            if n == "MN":
+                m[idx] += co * val
+            elif val != 0:
+                terms_.append((idx, co * val, row))
+        m = m + m.T
+        gold = []
+        for pair in ops.values():
+            for lk in pair.values():
+                g = np.zeros(len(npos), complex)
+                for a, b, zz in lk:
+                    if a in npos and b in pos:
+                        g[npos[a]] += zz * v[pos[b]]
+                if np.abs(g).max() > 1e-12:
+                    gold.append(g)
+        g = np.array(gold)[:, neu]
+        g = g[np.abs(g).max(1) > 1e-12]
+        pn = np.linalg.svd(g.conj())[2][int(np.linalg.matrix_rank(g, 1e-9)):].conj().T
+        pm = mp.matrix(pn.tolist())
+        _, sv_, vv = mp.svd_c(pm.T * mp.matrix(m[np.ix_(neu, neu)].tolist()) * pm)
+        n0 = np.zeros(len(n_states), complex)
+        n0[neu] = pn @ np.array([complex(vv[vv.rows - 1, j]) for j in range(vv.cols)]).conj()
+        o = fast.eval(v, fast.coefs("A", 0))
+        del o
+        contrib = {}
+        for idx, cv, row in terms_:
+            if abs(n0[idx[2]]) < 1e-14:
+                continue
+            key = tuple(sorted(row))
+            contrib[key] = contrib.get(key, 0) + abs(cv * n0[idx[2]])
+        topc = sorted(contrib.items(), key=lambda t_: -t_[1])[:6]
+        out_["Dirac coupling of the massless neutral N, by monomial"][tag] = {"least singular values of the neutral block, string units": [float(t_) for t_ in sv_][-3:][::-1], "weight of the massless state by N state (largest four)": sorted(((float(abs(n0[k]) ** 2), int(k)) for k in neu), reverse=True)[:4],
+                                                                             "largest contributions to L H_u N before the projection on the light L and H_u: [vevs, size]": [[[names[i] for i in key], float(val_)] for key, val_ in topc]}
+        say(tag, json.dumps(out_["Dirac coupling of the massless neutral N, by monomial"][tag]))
+        bt.guard()
+    Path(dest).write_text(json.dumps(out_, indent=1, default=float) + "\n", encoding="utf8", newline="\n")
+
+
+def pulls(cert_path, out, thr, a2_path, pareto_path, dest, which="28,23"):
+    """No search: the stored point, A2 and named end points judged by one rule over the 8 draws (joint shares), and the logarithmic derivatives of the checked numbers in each vev."""
+    z, names, w = start(cert_path, out)
+    root = Path(__file__).resolve().parents[1] / "data"
+    zero = [r[0] for r in json.loads((root / "s551d_levers_zero_rule.json").read_text())["rows"] if r[5] == "zero"]
+    ms_all = u.Masses(cert_path, out)
+    u.DROP.update(zero)
+    fast = Fast(cert_path, out)
+    fa = ck.base_grid(2) - u.thr_shift(thr)
+    rd = lambda v_: np.array([complex(float(a), float(b)) for a, b in v_])  # noqa: E731
+    pts = json.loads(Path(pareto_path).read_text(encoding="utf8"))["points"]
+    named = {"stored point": z.v0, "A2": rd(json.loads(Path(a2_path).read_text())["v (re, im), 45 digits"])}
+    named |= {f"end point {k}": rd(pts[int(k)]["v (re, im), 45 digits"]) for k in which.split(",")}
+    draws = {(law, d): fast.coefs(law, d) for law in ("A", "B") for d in range(4)}
+    res = {"zero-rule rows: were they in the mass table before, are they in it after": [[int(a in ms_all.sel), int(a in fast.sel)] for a in zero], "points": {}}
+    quant = {"up": lambda o: o["yu"][0], "charm": lambda o: o["yu"][1], "mu": lambda o: o["mu"], "Q": lambda o: o["Q"][0], "octet": lambda o: o["octet"][0], "tau/bottom": lambda o: o["ye"][2] / o["yd"][2],
+             "L1": lambda o: o["L"][0], "L2": lambda o: o["L"][1], "L3": lambda o: o["L"][2], "d1": lambda o: o["d"][0], "rate6": lambda o: 10.0 ** o["p6"]}
+    for tag, v in named.items():
+        per = {}
+        for k, cc in draws.items():
+            o = fast.eval(v, cc)
+            c1, i1, n1 = judge(o, fa, False)
+            _, i2, n2 = judge(o, fa, True)
+            per[f"{k[0]} {k[1]}"] = {"M1": i1, "M2": i2, "miss M1, M2": [n1["miss at the m_S used"], n2["miss at the m_S used"]], "m_S M1, M2": [n1["log10 m_S used"], n2["log10 m_S used"]], "need": o["need"], "log10 mu": float(np.log10(o["mu"])), "p6": o["p6"], "up/top": float(o["yu"][0] / o["yu"][2]), "tau/bottom": float(o["ye"][2] / o["yd"][2])}
+        al = lambda ver, ks, per=per: float(np.mean([all(q[ver][k] for k in ks) for q in per.values()]))  # noqa: E731
+        info = {"by draw": per, "share: forces": al("M2", ["4-5"]), "share: forces, dimension 5 and 6": al("M2", ["4-5", "6", "7"]), "share: 3 to 12 except forces": al("M1", ["3", "6", "7", "8", "9", "10", "11", "12"]),
+                "share: 3 to 12 except mu and up": al("M2", ["4-5", "6", "7", "8", "9", "11", "12"])}
+        cc = draws[("A", 0)]
+        o0 = fast.eval(v, cc)
+        ld = {}
+        for i in np.flatnonzero(np.abs(v) > 1e-12):
+            vv = v.copy()
+            vv[i] *= 1 + 1e-4
+            o = fast.eval(vv, cc)
+            for q, f in quant.items():
+                d = float(np.log(f(o) / f(o0)) / np.log(1 + 1e-4)) if f(o0) > 0 and f(o) > 0 else 0.0
+                if abs(d) > 0.2:
+                    ld.setdefault(q, {})[names[i]] = round(d, 2)
+        info["d ln(quantity) / d ln(vev), one vev at a time, draw 0 of law A"] = ld
+        set_off(z, np.flatnonzero(z.v0 == 0) if tag != "end point 23" else np.flatnonzero(np.abs(v) < 1e-12))
+        b = flat(z, v, 1e-6)
+        mono_ = [names.index(n) for n in ("(3, 0)", "(35, 1)", "(60, 0)", "(80, 0)")]
+        g = np.array([sum((b[i, k] + 1j * b[N + i, k]) / v[i] for i in mono_).real for k in range(b.shape[1])])
+        info["Dirac monomial (3,0)(35,1)(60,0)(80,0): size, largest d ln / d(unit flat step)"] = [float(abs(np.prod(v[mono_]))), float(np.linalg.norm(g))]
+        info["vevs of (60,0) and (80,0)"] = [float(abs(v[mono_[2]])), float(abs(v[mono_[3]]))]
+        res["points"][tag] = info
+        bt.guard()
+    Path(dest).write_text(json.dumps(res, indent=1, default=float) + "\n", encoding="utf8", newline="\n")
+
+
+def longgrid(cert_path, out, thr, a2_path, pareto_path, dest, top="14.0"):
+    """No search: every stored end point and A2 judged again with the m_S grid continued to 10^top GeV (the grid of the base ends at 10^11.8), one m_S for forces, dimension 5 and mu."""
+    root = Path(__file__).resolve().parents[1] / "data"
+    u.DROP.update(r[0] for r in json.loads((root / "s551d_levers_zero_rule.json").read_text())["rows"] if r[5] == "zero")
+    z, names, w = start(cert_path, out)
+    fast = Fast(cert_path, out)
+    short = ck.base_grid(2)
+    n0 = len(ck.FMS)
+    ck.FMS = 10 ** np.arange(3.4, float(top) + 0.01, 0.4)
+    full = ck.base_grid(2)
+    assert np.allclose(full[:, :n0], short), "the longer grid changes the old part"
+    fa = full - u.thr_shift(thr)
+    rd = lambda v_: np.array([complex(float(a), float(b)) for a, b in v_])  # noqa: E731
+    pts = json.loads(Path(pareto_path).read_text(encoding="utf8"))["points"]
+    cases = [("A2", rd(json.loads(Path(a2_path).read_text())["v (re, im), 45 digits"]), "A", 2)] + [(f"end point {k}", rd(p["v (re, im), 45 digits"]), p["law"], p["draw"]) for k, p in enumerate(pts)]
+    draws = {(law, d): fast.coefs(law, d) for law in ("A", "B") for d in range(4)}
+    res = {"m_S grid, log10 GeV": [3.4, float(np.log10(ck.FMS[-1]))], "points": {}}
+    for tag, v, law, dr in cases:
+        own = judge(fast.eval(v, draws[(law, dr)]), fa, False)
+        every = [judge(fast.eval(v, c_), fa, False)[1] for c_ in draws.values()]
+        res["points"][tag] = {"own draw": [law, dr], "items": own[1], "passed of 3 to 12": int(sum(own[1].values())), "numbers": {k: x for k, x in own[2].items() if k != "violations"},
+                              "share of 8 draws: forces, mu, dimension 5 with one m_S": float(np.mean([e["3"] and e["4-5"] and e["6"] for e in every])), "the same and dimension 6": float(np.mean([e["3"] and e["4-5"] and e["6"] and e["7"] for e in every]))}
+        bt.guard()
+    Path(dest).write_text(json.dumps(res, indent=1, default=float) + "\n", encoding="utf8", newline="\n")
+
+
+def recertify(cert_path, out, thr, a2_path, pareto_path, dest, quoted, which="28,23,26"):
+    """Every stored point corrected to a zero of W exactly as stored in the certificate (70-digit coefficients); QUOTED: self-contained file of A2 and the named points."""
+    import hashlib
+
+    import mpmath as mp
+
+    root = Path(__file__).resolve().parents[1] / "data"
+    z, names, w = start(cert_path, out)
+    u.DROP.update(r[0] for r in json.loads((root / "s551d_levers_zero_rule.json").read_text())["rows"] if r[5] == "zero")
+    fast = Fast(cert_path, out)
+    fa = ck.base_grid(2) - u.thr_shift(thr)
+    pts = json.loads(Path(pareto_path).read_text(encoding="utf8"))["points"]
+    a2 = json.loads(Path(a2_path).read_text())
+    cases = [("A2", a2["v (re, im), 45 digits"], "A", 2, True)] + [(f"end point {k}", p["v (re, im), 45 digits"], p["law"], p["draw"], p["version"].startswith("M2")) for k, p in enumerate(pts)]
+    res, keep = {}, {}
+    for tag, vs, law, dr, free in cases:
+        mp.mp.dps = 60
+        x0 = [mp.mpc(mp.mpf(a), mp.mpf(b)) for a, b in vs]
+        x0 = [t if abs(t) > mp.mpf(10) ** -30 else mp.mpc(0) for t in x0]
+        d0 = np.array([complex(t) for t in x0])
+        set_off(z, np.flatnonzero(d0 == 0))
+        v_before = float(z.potential(x0)[3])
+        x, _ = z.certify(d0, rounds=60)
+        mp.mp.dps = 60
+        f, dt, rt, pot = z.potential(x)
+        d1 = np.array([complex(t) for t in x])
+        cc = fast.coefs(law, dr)
+        (_, i0, n0), (_, i1, n1) = judge(fast.eval(d0, cc), fa, free), judge(fast.eval(d1, cc), fa, free)
+        res[tag] = {"V of the point as stored before, exact W": v_before, "V after the correction, exact W": float(pot), "largest |F|": float(max(abs(t) for t in f)), "largest |D| (unbroken U(1) left out)": float(max(abs(t) for t in dt)), "moved": float(np.linalg.norm(d1 - d0)),
+                    "fields on": int((d1 != 0).sum()), "unbroken U(1)": z.unbroken, "items unchanged": i0 == i1, "largest change of the numbers judged": max(abs(n0[k] - n1[k]) for k in n0 if k != "violations")}
+        keep[tag] = (x, law, dr)
+        say(tag, json.dumps(res[tag]))
+    Path(dest).write_text(json.dumps(res, indent=1) + "\n", encoding="utf8", newline="\n")
+    mp.mp.dps = 60
+    raw = Path(cert_path).read_bytes()
+    st = lambda t: [mp.nstr(mp.re(t), 58), mp.nstr(mp.im(t), 58)]  # noqa: E731
+    q = {"label": "W real to degree 5, degree-7 point of 551d-real @ d30f8c98", "source": {"branch": "opus-5.5-high/551d-real @ d30f8c98", "file": Path(cert_path).name, "sha256": hashlib.sha256(raw).hexdigest()},
+         "fields (order of every list; name = (multiplet, component), 22 lattice charges)": z.cert["fields"], "D: Q (field, direction)": z.cert["Q"], "D: xi, 58 digits (sum of Q |v|^2 at the stored point of the source)": [mp.nstr(t, 58) for t in z.xi_mp],
+         "D: direction of the unbroken hidden U(1) (no field of the support is charged; Q along it is rounding noise of 1e-17)": w.tolist(), "hidden root (to, from, coefficient)": z.cert["roots"], "W": z.cert["W"],
+         "computed coefficient of the degree-6 octet and W3 mass term": C6, "points": {k: {"law": keep[k][1], "draw": keep[k][2], "v (re, im)": [st(t) for t in keep[k][0]]} for k in ["A2", *(f"end point {i}" for i in which.split(","))]}}
+    Path(quoted).write_text(json.dumps(q) + "\n", encoding="utf8", newline="\n")
+
+
 if __name__ == "__main__":
-    {"rules": rules, "search": search, "neutral": neutral, "pareto": pareto}[sys.argv[1]](*sys.argv[2:])
+    {"rules": rules, "search": search, "neutral": neutral, "pareto": pareto, "front": front, "pulls": pulls, "longgrid": longgrid, "recertify": recertify}[sys.argv[1]](*sys.argv[2:])

@@ -44,6 +44,7 @@ class Zero:
     """F = D = 0 of the stored W: residual, Jacobian, projection, certification."""
 
     def __init__(self, cert_path):
+        mp.mp.dps = 60                                                       # before any number is read: at the default 15 digits W and the vevs were rounded (points up to e52aca51 are zeros of that rounded W)
         self.cert = cert = bt.load_cert(cert_path)
         self.name = next(iter(cert["points"]))
         self.w_mp = {m: mp.mpc(mp.mpf(a), mp.mpf(b)) for m, (a, b) in be.cert_w(cert).items()}

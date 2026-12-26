@@ -12,7 +12,7 @@ enmienda antes de calcular ningún espectro desplazado; los dos están al final 
 2. **Sin desplazamiento no hay quiralidad, y no puede haberla.** Cambiar de signo todo el espacio de momentos conmuta con el giro,
    invierte las cargas y conserva la helicidad. Grupo SU(3)₂ × SU(3)₃ × SU(3)₆ con Z6-I y Z6-II. Además, de las 12 clases de
    desplazamiento de orden 6 **solo la nula** cumple la igualdad de niveles.
-3. **Con un desplazamiento de orden 18 sí hay quiralidad, y un caso conserva intacta la estructura literal.** Con Z6-I y el
+3. **Con un desplazamiento de orden 18 sí hay quiralidad, y un caso conserva el grupo literal.** Con Z6-I o Z6-II y el
    desplazamiento de la clase (3,1,1): exactamente SU(3)₂ × SU(3)₃ × SU(3)₆, rango 6, ninguna U(1), sin anomalías ni taquiones, N = 1, y
    materia quiral neta **3 (1,3,3) + 3 (1,3,6̄) + (1,10̄,1) + 2 (1,1,10)**. La materia girada sale de tres en tres. **No es el Modelo
    Estándar**: con el color en cualquiera de los dos SU(3) quirales quedan sextetes o decupletes de color quirales, sin masa posible.
@@ -32,7 +32,7 @@ enmienda antes de calcular ningún espectro desplazado; los dos están al final 
 |---|---|---|---|---|---|
 | sin desplazar | Z6-I, Z6-II | SU(3)₂ SU(3)₃ SU(3)₆ | no | sí | no |
 | sin desplazar | Z3 | SU(3)₁² SU(3)₃³ | no | no: g³ es solo izquierdo | no |
-| orden 18, (3,1,1) | Z6-I | SU(3)₂ SU(3)₃ SU(3)₆ | **sí** | grupo y rango, sí (sección 4) | no: sextetes y decupletes |
+| orden 18, (3,1,1) | Z6-I, Z6-II | SU(3)₂ SU(3)₃ SU(3)₆ | **sí** | grupo y rango, sí (sección 4) | no: sextetes y decupletes |
 | orden 18, (3,3,3) y (0,3,3) | Z6-I | SU(3)₁³ SU(3)₂⁴ | **sí** | no: es E₆³A₂² | contenido neto sí, 3 familias; ruptura sin estudiar |
 
 ## 1. La red y los pegados (R7920)
@@ -94,7 +94,7 @@ dar quiralidad es 18**. Con el giro derecho de orden 6 g⁶ es entonces un despl
 ## 4. Los nueve modelos de orden 18 con Z6-I (R7924, R7925)
 
 `a2_11_shifts.py run`, `a2_11_read.py`. Los nueve pasan: invariancia bajo T en cada sector < 10⁻¹² (S se comprobó entre sectores solo
-SCHECK), multiplicidades enteras, 0 taquiones, N = 1, anomalías canceladas o de Green-Schwarz.
+en 10 pares del modelo (3,1,1): peor 7·10⁻¹⁴, y en 8 de ellos el motor llega al par destino por el mismo camino, así que no prueban nada), multiplicidades enteras, 0 taquiones, N = 1, anomalías canceladas o de Green-Schwarz.
 
 | clases (raíces positivas que quedan en los ciclos 2, 3, 6) | raíces de la red tras dividir por g⁶ | grupo | Weyl | materia quiral neta |
 |---|---|---|---|---|
@@ -123,6 +123,9 @@ signo, h = (ω₄/3; ω₄/3, ω₄/3; 0, 0)). Cierre 2,5·10⁻¹⁴. Factores:
 
     neto = (3̄,3̄,3̄)_Y + 2 (3̄,3̄,3̄)_X + (3; X₂X₃: 3,3)_Y₁ + (3; X₁X₂: 3,3)_Y₂ + (3; X₁X₃: 3,3)_Y₃
 
+* **Comprobación a mano del sector sin girar** (*symbolic*). El E₆ fijo da (3̄,3̄,3̄)_Y con fase ±1/3, que casa solo con el plano derecho −1/3: una
+  copia. En el par de E₆ la combinación simétrica casa con el plano −1/3 y la antisimétrica (fase 1/3 + 1/2 = −1/6) con los dos planos 1/6:
+  tres copias del mismo signo. Es lo que da el motor; una más, conjugada, sale en el sector 3 y deja el 2 neto.
 * **Tres dobletes de quark sin mirar la hipercarga.** Para color = X₁ y débil dentro de X₂: tres copias de (3,3) (las tres componentes de Y₂) y
   seis de (3̄,3̄) (2 × las tres de X₃). Neto 3. El 3 es 6 − 3: dimensiones de otros SU(3), no puntos fijos.
 * **Hipercarga.** Barrido sobre todos los pares (color, débil) con valores múltiplos de 1/3 (o t = ±1/6, ±1/3, ±1/2, 0 en el débil) en
@@ -142,7 +145,10 @@ signo, h = (ω₄/3; ω₄/3, ω₄/3; 0, 0)). Cierre 2,5·10⁻¹⁴. Factores:
 * **Z6-II con el mismo desplazamiento** (R7928): consistente (5·10⁻¹⁴), mismo grupo, N = 1, sin anomalías, 358 fermiones, otra materia: 3 [un
   par nivel 1 – nivel 2 con (3̄,3) + (3̄,6̄)] + (3,3,3)_Y + 2 (3,3,3)_X. **Ninguna hipercarga del barrido deja familias completas.** Con
   color y débil a nivel 1 el neto de dobletes de quark es también 3; con los dos a nivel 2 es 6 y hay sextetes.
-Z6II311
+* **La clase (3,1,1) con Z6-II** (primera presentación, orden 18): también consistente, sin taquiones, N = 1, con SU(3)₂ × SU(3)₃ × SU(3)₆ y 242
+  fermiones, y **la misma materia quiral neta que con Z6-I**, conjugada, aunque repartida en otros sectores. El modelo literal quiral
+  no depende de cuál de los dos giros se elija, en su contenido neto.
+
 ## 6. Lectura contra el experimento
 
 | pregunta del criterio | literal, clase (3,1,1) | clase (3,3,3), Z6-I |
@@ -172,8 +178,9 @@ A₂¹² con ciclos 1·2·3·6: los cuatro códigos guardados por la tarea anter
 
 * Los modelos desplazados son una prueba añadida después de ver que los tres sin desplazar son vectoriales (enmienda). Con N > 18 o con un
   segundo elemento independiente (líneas de Wilson) hay más modelos; no se han mirado.
-* Desplazamientos: nueve de nueve clases con Z6-I. Con Z6-II, DONEZ6II. **Con Z3 (red A), ninguno.** Orden 12: ORD12. El
-  tope de dos horas de la enmienda se superó (unas tres horas de un proceso), sin cambiar criterios.
+* Desplazamientos: nueve de nueve clases con Z6-I. Con Z6-II, dos de nueve: (3,1,1) y (3,3,3), esta en la segunda presentación. **Con Z3 (red A), ninguno.** Orden 12: las dos clases con Z6-I, consistentes, 246 y 270
+  fermiones y quiralidad neta cero, como predice la simetría. El
+  tope de dos horas de la enmienda se superó (unas tres horas y cuarto de un proceso), sin cambiar criterios.
 * A orden 18 los sectores 10 a 17 salen por CPT. Los taquiones se cuentan en los sectores 0 a 9; en la segunda presentación no
   se contaron (N = 1 los excluye).
 * Coeficientes en doble precisión. Dos construcciones distintas del modelo (3,3,3), pero **el mismo motor**.
@@ -195,7 +202,7 @@ A₂¹² con ciclos 1·2·3·6: los cuatro códigos guardados por la tarea anter
   commutes with the twist and preserves four-dimensional helicity; a shift h gives chirality only if h and -h are inequivalent.*
 * **R7923** (numerical): *For the 2.3.6 permutation only the zero shift of order 6 is level matched (1 of 12 classes); at order 12 all 36
   matched classes are self-conjugate and at order 18 all 240 are not, in 9 inequivalent classes per lattice.*
-* **R7924** (numerical): *With Z6-I and one shift of order 18 the 2.3.6 model keeps exactly SU(3)_2 x SU(3)_3 x SU(3)_6 at rank 6 and is chiral
+* **R7924** (numerical): *With Z6-I or Z6-II and one shift of order 18 the 2.3.6 model keeps exactly SU(3)_2 x SU(3)_3 x SU(3)_6 at rank 6 and is chiral
   and anomaly free, with net 3(1,3,3) + 3(1,3,6b) + (1,10b,1) + 2(1,1,10); colour in either chiral factor leaves chiral sextets or decuplets.*
 * **R7925** (numerical): *The nine shift classes of order 18 with Z6-I are all consistent, tachyon free and N = 1, with six different
   spectra; only the class with E6^3 A2^2 roots has coloured weak doublets without chiral colour exotics.*
@@ -214,9 +221,10 @@ Dependencias: R173, R1120, R2180, R2242, R7690 a R7693, R7912, R7914, R7916.
 1. **Decidir si el modelo de las tres familias rompe a SU(3) × SU(2) × U(1)_Y**: listar los campos sin masa neutros bajo el Modelo Estándar
    (color X₁, débil en X₂, la hipercarga de arriba), y buscar D = 0 con todos los generadores de SU(3)⁷; no hay U(1) anómala, así que el
    punto sin valores de campos es ya un vacío y la ruptura sería por direcciones planas. Es la única prueba que puede hundirlo o subirlo.
-2. Comparar con los modelos guardados de la clase sobre E₆³A₂² (R7691): ver si alguno es este con más desplazamiento, porque entonces la
-   ruptura y el superpotencial ya están calculados.
-3. Un segundo código para el espectro (3,3,3): `a2cubed_index.py` acepta la red `66622` y es independiente del motor.
+2. Comparar con los modelos guardados de la clase sobre E₆³A₂² (R7691). Son Z6-I × Z3, así que este modelo solo puede ser su «padre» sin el
+   segundo Z3: ver si alguno sale dividiéndolo, porque su ruptura y su superpotencial ya están calculados.
+3. Un segundo código para el espectro (3,3,3). El de la clase (`a2cubed_index.py`) **no sirve tal cual**: calcula Z6-I × Z3, con un segundo
+   giro derecho (1/3, −1/3, 0) que aquí no está. Habría que escribir la versión sin ese Z3; o añadirlo aquí y comparar los hijos.
 4. Los desplazamientos de orden 18 con Z3 en la red A.
 
 ## Criterios (fijados antes de calcular)

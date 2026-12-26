@@ -1,5 +1,9 @@
 # 551D40AD725A: can the vacuum itself generate the masses that unification needs?
 
+**Correction, 26 December 2026.** Every "certified" V of this report was computed with the coefficients of W rounded to
+16 digits by my reader (`local-551d-levers.md`, A5.0, R7830). The points checked again there keep all their verdicts
+after a shift of 1e-16; the points of this report were not redone.
+
 Task `551d-unify`, `opus-5.5-high`, 25 and 26 December 2026. Base: `opus-5.5-high/local-551d-thresholds` @ 74d77e6b.
 Proposed IDs R7766 to R7775 (proposals only). The criteria at the end were pushed before any computation (650a3a24)
 and are unchanged; the deviations are listed in "What is not shown".

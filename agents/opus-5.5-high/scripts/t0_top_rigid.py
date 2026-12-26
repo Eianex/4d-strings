@@ -12,6 +12,9 @@ hyper K SECONDS OUT [T0|T1] [STRIDE]   with hypercharge.  Y is a point of the do
               all three-family Y for K = 0, and for K >= 1 only those that make one of the allowed triples a top coupling
               (Y(Q) = 1/6, Y(u^c) = -2/3 imposed first).  SECONDS = cap per class; what is cut is recorded.
 block FILES OUT  the remaining exact rules (right-moving momentum of the three planes) on the top couplings found by hyper
+higher H0 OUT  for the K = 0 hypercharges whose D = 0 leaves colour and weak SU(2) alone: number of Q u^c H N^n, n = 1, 2,
+              with total charge zero, and what CensusModel.rules says of them (N = neutral singlets)
+exact BLOCK OUT  the models of a block file again, in exact fractions with CensusModel and without the float path above
 Run: CENSUS_PKL=DIR PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE free OUT.json
 """
 
@@ -81,6 +84,7 @@ class Model:
             if e[0] == "regular":
                 v = np.array([[float(x) for x in e[2]], [float(x) for x in e[3]], [float(x) for x in e[4][0]]])
                 self.emb.setdefault((self.factor(v[0]), self.factor(v[2])), v)
+                self.all = [*getattr(self, "all", []), v]
 
     def factor(self, root):
         return next(i for i, f in enumerate(self.factors) if (np.abs(f - root).max(1) < 1e-9).any() or (np.abs(f + root).max(1) < 1e-9).any())
@@ -230,6 +234,120 @@ def block(files, out):
     Path(out).write_text(json.dumps(res))
 
 
+def exact(blockfile, out):
+    """T, the whole net content and the top couplings, exact (CensusModel); colour and weak roots read from the stored embedding."""
+    import strings4d.rigid_census_vacua as rv
+
+    res = []
+    for b in json.loads(Path(blockfile).read_text()):
+        tag, pi, a = b["lattice"], b["plane"], tuple(b["a"])
+        plane = pickle.loads((PKL / f"census_{tag}.pkl").read_bytes())["planes"][pi - 1]
+        rec = pickle.loads((PKL / f"models_{tag}.pkl").read_bytes())[pi - 1, a]
+        cm = rv.CensusModel(name_of(tag), plane["u"], plane["w"], a)
+        mo, fs, y = cm.M, cm.M.fields, tuple(Fr(x) for x in b["Y"])
+        fm = Model(tag, pi, rec, plane)
+        for v in fm.all:
+            if (fm.factor(v[0]), fm.factor(v[2])) != tuple(b["class"]):
+                continue
+            e = [tuple(Fr(str(round(x * 6))) / 6 for x in z) for z in v]
+            if any(mo.ip(z, y) for z in e):
+                continue
+            lab = [tuple(mo.ip(q, z) for z in (*e, y)) for q in fs]
+            if abs(sum((x == (1, 0, 1, Fr(1, 6))) + (x == (0, 1, 1, Fr(1, 6))) - (x == (1, 0, 1, Fr(-1, 6))) - (x == (0, 1, 1, Fr(-1, 6))) for x in lab)) == 3:
+                break
+        else:
+            raise ValueError("embedding not found")
+        roots = [tuple(Fr(x) for x in r) for r in mo.roots]
+        rl = Counter(tuple(mo.ip(r, z) for z in (*e, y)) for r in roots)
+        net = Counter()
+        for x in lab:
+            if x[0] >= 0 and x[1] >= 0 and x[2] >= 0:  # highest weights
+                net[tuple(map(str, x))] += 1
+                net[tuple(map(str, (x[1], x[0], x[2], -x[3])))] -= 1
+        key = {q: i for i, q in enumerate(fs)}
+        c = int(net["0", "1", "1", "1/6"] > 0)  # 1: the quark doublets are 3b of this embedding
+        sel = {n: [i for i, x in enumerate(lab) if x == z] for n, z in
+               {"Q": (1 - c, c, 1, Fr(1, 6)), "u": (c - 1, -c, 0, Fr(-2, 3)), "H": (0, 0, -1, Fr(1, 2))}.items()}
+        top = Counter()
+        for i in sel["Q"]:
+            for j in sel["u"]:
+                k = key.get(tuple(-x - z for x, z in zip(fs[i], fs[j], strict=True)))
+                if k in sel["H"]:
+                    top[cm.rules([fs[i], fs[j], fs[k]])] += 1
+        # every cubic coupling among multiplets with neutral or Standard Model labels, by kind (weights, all rules)
+        kind = Counter()
+        name = {}
+        for i, x in enumerate(lab):
+            name[i] = f"{'1' if x[:2] == (0, 0) else 't'}{'2' if x[2] else '1'}({x[3]})" if x[:2] == (0, 0) else f"{'3' if x[:2] in ((1, 0), (-1, 1), (0, -1)) else '3b'}{'2' if x[2] else '1'}({x[3]})"
+        for i, j in itertools.combinations(range(len(fs)), 2):
+            k = key.get(tuple(-x - z for x, z in zip(fs[i], fs[j], strict=True)))
+            if k is not None and k > j and cm.rules([fs[i], fs[j], fs[k]]) == "pass":
+                kind[" ".join(sorted((name[i], name[j], name[k])))] += 1
+        r = {"lattice": tag, "plane": pi, "roots": b["roots"], "class": b["class"], "cubic terms by kind": dict(sorted(kind.items())), "multiplets": pairs(cm, e, y), "sectors of Q, u": [dict(Counter(cm.twist[fs[i]] for i in sel[n])) for n in ("Q", "u")], "fields": len(fs), "T = 0": all(sum(Fr(f[i]) for f in fs) == 0 for i in range(22)),
+             "kY": str(2 * mo.ip(y, y)), "net": {" ".join(k): n for k, n in sorted(net.items()) if n > 0}, "X, Y bosons (roots with Y = 5/6)": sum(n for k, n in rl.items() if abs(k[3]) == Fr(5, 6)),
+             "top": dict(top)}
+        res.append(r)
+        print(r, flush=True)
+    Path(out).write_text(json.dumps(res))
+
+
+def higher(h0, out):
+    """Lowest order at which gauge charge and the twist rule allow a top coupling with neutral fields: necessary conditions only."""
+    import strings4d.rigid_census_vacua as rv
+
+    res, seen = [], set()
+    for tag, pi, a, rec, plane, _ in models(False):
+        for row in json.loads(Path(h0).read_text()):
+            if (row["lattice"], row["plane"], tuple(row["a"])) != (tag, pi, tuple(int(x) for x in a)):
+                continue
+            fm = cm = None
+            for c in row["classes"]:
+                for y in c["Y"]:
+                    d = y["D = 0 leaves"]
+                    if y["imposed"] or y["dim"] or not d or d[2:4] != [6, 2]:
+                        continue
+                    tagk = (tag, pi, tuple(a), y["kY"], str(sorted(y["multiplets"].values())))
+                    if tagk in seen:
+                        continue
+                    seen.add(tagk)
+                    fm = fm or Model(tag, pi, rec, plane)
+                    h = np.round(fm.q @ fm.gi @ np.array([float(Fr(x)) for x in y["Y"]]) * 6).astype(int)
+                    # the stored Y belongs to one of the equivalent embeddings: the one with three net Q of Y = 1/6
+                    sg = 1 if c["net Q"] > 0 else -1
+                    for v in fm.all:
+                        lab = fm.labels(v)
+                        n3 = [int(((lab == (z * sg, 0, 1)).all(1) & (h == z)).sum()) for z in (1, -1)]
+                        if (fm.factor(v[0]), fm.factor(v[2])) == tuple(c["class"]) and n3[0] - n3[1] == 3 and ((lab == 0).all(1) & (h == 0)).sum() == d[0]:
+                            break
+                    else:
+                        raise ValueError("embedding not found")
+                    s = 1 if c["net Q"] > 0 else -1
+                    sel = {"Q": (lab == (s, 0, 1)).all(1) & (h == 1), "u": (lab == (-s, 0, 0)).all(1) & (h == -4), "H": (lab == (0, 0, -1)).all(1) & (h == 3)}
+                    sel = {k: np.flatnonzero(v) for k, v in sel.items()}
+                    ne = np.flatnonzero((lab == 0).all(1) & (h == 0))
+                    qi = np.round(fm.q * 6).astype(np.int64)
+                    one, two = defaultdict(list), defaultdict(list)
+                    if cm is None:
+                        cm = rv.CensusModel(name_of(tag), plane["u"], plane["w"], tuple(int(x) for x in a))
+                        ex = {tuple(np.round([float(x) * 6 for x in q]).astype(int).tolist()): q for q in cm.fset}
+                    for i in ne:
+                        one[qi[i].tobytes()].append((i,))
+                    for i, j in itertools.combinations_with_replacement(ne, 2):
+                        two[(qi[i] + qi[j]).tobytes()].append((i, j))
+                    cnt = Counter()
+                    for i, j, k in itertools.product(sel["Q"], sel["u"], sel["H"]):
+                        m, t = (-(qi[i] + qi[j] + qi[k])), int(fm.t[i] + fm.t[j] + fm.t[k])
+                        for n, tab in ((1, one), (2, two)):
+                            for z in tab.get(m.tobytes(), ()):
+                                cnt[f"{n} by charge"] += 1
+                                if (t + sum(int(fm.t[w]) for w in z)) % 6 == 0:
+                                    cnt[f"{n} {cm.rules([ex[tuple(qi[w].tolist())] for w in (i, j, k, *z)])}"] += 1
+                    r = {"lattice": tag, "plane": pi, "roots": row["roots"], "class": c["class"], "kY": y["kY"], "D = 0 leaves": d, "Q u H": [len(x) for x in sel.values()], "neutrals": len(ne), "Q u H N^n": dict(cnt)}
+                    res.append(r)
+                    print(r, flush=True)
+    Path(out).write_text(json.dumps(res))
+
+
 def search(its, tgt, d, ineq, job, limit):
     """rigid_wl_three.hypercharges, optionally with Y(Q) and Y(u^c) of one triple imposed (as two extra equalities)."""
     if job is None:
@@ -261,4 +379,4 @@ class Dead(Exception):
 
 
 if __name__ == "__main__":
-    {"free": free, "hyper": hyper, "block": block}[sys.argv[1]](*sys.argv[2:])
+    {"free": free, "hyper": hyper, "block": block, "exact": exact, "higher": higher}[sys.argv[1]](*sys.argv[2:])

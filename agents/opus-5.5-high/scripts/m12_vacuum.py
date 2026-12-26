@@ -4,6 +4,8 @@ r"""681DC3917E31 (M12), matter parity of class 2 (character 3 of allorders_label
 zeros LABELS FIELDS MAP OUT.json              monomials of degree 5 to 8 that vanish exactly: every picture assignment and the symmetry rule (0 or 2 twist fields), level sums (4)
 rank  LABELS MAP ZEROS.json|- DEG SEEDS       dF/da and W'' at a general D-flat point when the coefficients of degree 3 and 4 are the exact ones and only those above are free
 solve LABELS MAP ZEROS.json|- DEG STARTS SEED OUT.jsonl     F = D = 0 from random D-flat starts, one drawn coefficient per hidden invariant of degree 5 and more
+track LABELS MAP ZEROS.json|- DEG STARTS SEED OUT.jsonl     the same zeros by continuation from a point with every field on
+near  LABELS MAP ZEROS.json|- DEG STARTS SEED OUT.jsonl [WEIGHT]     how small the unknown coefficients can be (chosen, not drawn)
 Drawn coefficients: law C, modulus log-uniform between 1/8 and 1 times (GST Lambda)^(degree - 3), random sign (the range of the known values of 0D0A9B9832EE and 551D40AD725A).
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python agents/opus-5.5-high/scripts/m12_vacuum.py MODE ...
 """
@@ -311,5 +313,61 @@ def track(labels, mapp, zf, deg, starts, seed, out, size=0.3, seconds=600):
         print({a: b for a, b in o.items() if a != "x"}, flush=True)
 
 
+def near(labels, mapp, zf, deg, starts, seed, out, weight=1.0, steps=250):
+    """How small can the unknown coefficients and the vevs be together? Minimum of sum (z_a / unit_a)^2 + WEIGHT sum |x_i|^2 over D-flat x and real z with F(x, z) = 0 (sequential
+    quadratic steps from general points). An existence statement: the coefficients are chosen, not drawn."""
+    p = Plain(labels, int(deg))
+    tab = Table(p, mapp, zf)
+    unit = SCALE ** (np.array(tab.deg) - 3.0)
+    full = full_of(p, tab.known + 1e-300)
+    full.co = np.ones(len(p.ex), complex)
+    sy = w2.System(full)
+    assert len(sy.co) == len(p.ex)
+    rng = np.random.default_rng(7000 + int(seed))
+    n, m = p.n, len(unit)
+    w = float(weight)
+
+    def cons(x, u):
+        sy.co = tab.coefficients(u * unit)
+        return sy.res(x)
+
+    for k in range(int(starts)):
+        t0 = time.time()
+        x = flat_start(p, full, rng, 0.3)
+        u, lam, it = np.zeros(m), 1.0, 0
+        merit = lambda x, u: float(np.sum(u**2) + w * np.sum(np.abs(x) ** 2) + 1e6 * np.abs(cons(x, u)).sum())  # noqa: E731
+        now = merit(x, u)
+        for _ in range(int(steps)):
+            r = cons(x, u)
+            it += 1
+            jx = sy.jac(x)
+            a = grads(p, tab, x) * unit
+            jz = np.vstack([a.real, a.imag, np.zeros((len(r) - 2 * n, m))])
+            c = np.hstack([jx / np.sqrt(w + lam), jz])  # variables sqrt(w + lam) (dx + w x / (w + lam)), u + du
+            xr = np.r_[x.real, x.imag]
+            c0 = -(r - jx @ (w / (w + lam) * xr) - jz @ u)
+            s = np.linalg.lstsq(c, c0, rcond=1e-10)[0]
+            dx, un = s[: 2 * n] / np.sqrt(w + lam) - w / (w + lam) * xr, s[2 * n :]
+            y = x + dx[:n] + 1j * dx[n:]
+            new = merit(y, un)
+            if np.isfinite(new) and new < now:
+                small = now - new < 1e-9 * now
+                x, u, now, lam = y, un, new, max(lam / 3, 1e-6)
+                if small:
+                    break
+            else:
+                lam *= 5
+                if lam > 1e12:
+                    break
+        r = cons(x, u)
+        a = np.sort(np.abs(x))
+        h = sy.hess(x)
+        o = {"draw": None, "deg": int(deg), "start": k, "V": float(r @ r), "steps": it, "largest and rms unknown coefficient in units of the scale": [float(np.abs(u).max()), float(np.sqrt(np.mean(u**2)))], "vevs: least, median, largest": [float(a[0]), float(np.median(a)), float(a[-1])],
+             "on above 1e-6": int((a > 1e-6).sum()), "rank of W''": numrank(h, 1e-9), "orbit": numrank(orbit(full, x), 1e-9), "seconds": round(time.time() - t0, 1), "x": [[float(b.real), float(b.imag)] for b in x], "u": u.tolist()}
+        with open(out, "a") as fo:
+            fo.write(json.dumps(o) + "\n")
+        print({a: b for a, b in o.items() if a not in "xu"}, flush=True)
+
+
 if __name__ == "__main__":
-    {"zeros": zeros, "rank": ranktest, "solve": solve, "track": track}[sys.argv[1]](*sys.argv[2:])
+    {"zeros": zeros, "rank": ranktest, "solve": solve, "track": track, "near": near}[sys.argv[1]](*sys.argv[2:])

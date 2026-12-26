@@ -5,6 +5,7 @@ A support S is a set of weight components of the neutral scalars.  It is flat if
 is neutral under the 7 Cartan charges of the commutant and passes the rules of su3_7_rules.py (integer program, degree <= TOP).
 Any generic point on S then has F = 0; F = 0 is kept by the complexified gauge group, so the Kempf-Ness flow from it gives a
 D = F = 0 point whenever the orbit is polystable.  Greedy maximal supports in random order.
+A partial search: its failures decide nothing; the complete answer is su3_7_lattice.py.
 Run: python FILE SEED TRIES       (appends to data/su3_7_supports.jsonl)
 """
 
@@ -122,13 +123,14 @@ class Weights:
 
 
 def dflat(w, on, rng, tries=2):
-    """Generic point on the support, flowed to D = 0; (unbroken structure, point, |D|) or None."""
+    """Generic point on the support, flowed to D = 0; (unbroken structure, point, |D|) or None (also if the orbit is not closed)."""
     md = w.md
     gen = md.gen.reshape(-1, md.dim, md.dim)
     best = None
     for _ in range(tries):
         c = np.where(on, rng.normal(size=w.n) + 1j * rng.normal(size=w.n), 0)
         phi = c @ w.vec
+        rank = np.linalg.matrix_rank(gen @ phi, 1e-10)
         z = w.pr.basis.conj().T @ phi
         z, _ = w.pr.flow(z, 600)
         if z is None:
@@ -138,6 +140,8 @@ def dflat(w, on, rng, tries=2):
         if d > 1e-9:
             continue
         ub, s = sf.unbroken(md, phi, 1e-3)
+        if 48 - len(ub) != rank:  # the orbit is not closed and rounding has left it: not a D = 0 point of this support
+            continue
         st = sf.structure(ub)
         if best is None or st < best[0]:
             best = (st, phi, d)

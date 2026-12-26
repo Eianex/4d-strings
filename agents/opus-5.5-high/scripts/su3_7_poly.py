@@ -1,5 +1,5 @@
 # ruff: noqa: E501
-"""Polynomials of W on chosen components of the SU(3)^7 model, and the F and D equations on the 64 neutral scalars (task su3-7-vacuum).
+"""Polynomials of W on chosen components of the SU(3)^7 model (task su3-7-vacuum).
 
 Every invariant of su3_7_w.py is expanded on the weight-zero monomials of its content by a linear fit at random points (checked at
 other points).  Stored per invariant, so W can be redrawn at once.

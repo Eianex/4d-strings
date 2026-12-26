@@ -236,14 +236,17 @@ def local(cert_path, out, dest):
     _, h = z.fh(v)
     hs = np.linalg.svd(h, compute_uv=False)
     j = z.jac(v)
-    u, sv, vt = np.linalg.svd(j)
+    live = np.setdiff1d(np.arange(2 * N), np.r_[z.off, N + z.off])       # with SUPPORT the coordinates of the fields that are off are not variables
+    u, sv, vl = np.linalg.svd(j[:, live])
+    vt = np.zeros((len(live), 2 * N))
+    vt[:, live] = vl
     g = z.gauge(v)
     res = {"paths and flat directions restricted to the support of the stored point": SUPPORT[0], "fields on": int((np.abs(v) > 0).sum()), "largest vev": float(np.abs(v).max()), "second derivatives of W: singular values": hs.tolist(),
            "rank of the second derivatives (above 1e-12; above 1e-6)": [int((hs > 1e-12).sum()), int((hs > 1e-6).sum())],
            "real Jacobian of (F, D): singular values below 1e-5": sv[sv < 1e-5].tolist(), "broken gauge directions (real)": int(np.linalg.matrix_rank(g, 1e-9)), "U(1) directions under which no field of the support is charged (D projected out)": z.unbroken, "largest |J . gauge|": float(np.abs(j @ g.T).max())}
     for tol in (1e-12, 1e-6):
         rk = int((sv > tol).sum())
-        res[f"flat directions with singular values up to {tol:g}: real null dimension, complex dimension after the gauge directions"] = [2 * N - rk, (2 * N - rk - res["broken gauge directions (real)"]) / 2]
+        res[f"flat directions with singular values up to {tol:g}: real null dimension, complex dimension after the gauge directions"] = [len(live) - rk, (len(live) - rk - res["broken gauge directions (real)"]) / 2]
     rk = int((sv > 1e-12).sum())
     null = vt[rk:].T                                                     # (124, d)
     gq = np.linalg.svd(g.T, full_matrices=False)[0][:, : res["broken gauge directions (real)"]]
@@ -373,8 +376,10 @@ def reach(cert_path, out, dest):
         nstep = max(4, int(length / 0.02))
         ok = True
         for it in range(nstep):
-            _, s1, vt = np.linalg.svd(z.jac(v))
-            null = vt[int((s1 > 1e-6).sum()):]
+            live = np.setdiff1d(np.arange(2 * N), np.r_[z.off, N + z.off])
+            _, s1, vl = np.linalg.svd(z.jac(v)[:, live])
+            null = np.zeros((len(live) - int((s1 > 1e-6).sum()), 2 * N))
+            null[:, live] = vl[int((s1 > 1e-6).sum()):]
             if trial % 2 == 0 or it == 0:
                 d = null.T @ rng.normal(size=len(null))
                 d /= np.linalg.norm(d)
@@ -618,6 +623,8 @@ class Count:
         def load(cp, o):
             if "t" not in cache:
                 cache["t"] = lt(cp, o)
+                for pt_ in cache["t"][1]["points"].values():                 # certificates of 551d-real do not store V; count only uses it for a floor of 1e-12
+                    pt_.setdefault("V at storing", 1e-60)
             return cache["t"]
 
         def grid(loops=2, tanb=10.0):

@@ -3644,3 +3644,106 @@ def test_r7970_r8027_stored_data_of_integration_20():
         assert float(_stored(f"su3_7_nine_point_{number}")["V"]) < bound
         rows = _stored(f"su3_7_nine_mass_{number}")["sectors"]
         assert [len(rows[k]["masses"]) for k in "Qud"] == [1, 1, 6]
+
+
+def test_r7858_r8048_stored_data_of_integration_21():
+    """Stored numbers of four branches; the counts over the lists are recomputed, nothing else."""
+    # rigid models without anomalous U(1)
+    top = _stored("t0_top")
+    tally = top["all three-family rigid models (T=0, semisimple, triple allowed): number"]
+    assert tally["(True, False, True)"] == 85 and tally["(True, False, False)"] == 22
+    assert tally["(False, False, True)"] == 1098 and sum(tally.values()) == 1592
+    rigid = top["rigid T=0"]
+    whole = "Y with K=0 (kY, free parameters, top components, D=0 leaves, multiplets)"
+    broken = "K=1 with top imposed (kY, free parameters, top, D=0 leaves)"
+    assert len(rigid) == 107 and sum(bool(r[whole]) for r in rigid) == 17
+    assert sum(bool(r[broken]) or any(y[2] for y in r[whole]) for r in rigid) == 43
+    five = top["cubic top: exact check"]
+    assert len(five) == 5 and all(r["T = 0"] and r["top"]["pass"] for r in five)
+    assert len(top["K=1 with a top: D=0 with the hidden non-abelian factors"]) == 40
+    vacua = [
+        r
+        for r in top["vacua (monomials through degree 4)"]
+        if r["status"] == "found" and r["F-safe through monomials of degree"] >= 3
+    ]
+    assert all(r["group"][:3] == [6, 2, 1] for r in vacua)
+    assert len(vacua) == 24 == sum(r["exact positive D = 0 relation"] for r in vacua)
+    assert len({(r["lattice"], r["plane"], tuple(r["a"])) for r in vacua}) == 14
+    best = top["R1, R2, R3: vacua through degree 5"]
+    assert [r["kY"] for r in best] == ["8/3", "11/3", "5/3"]
+    assert [r["group"][3] for r in best] == [[2, 2, 6, 12], [2, 6], [2, 6, 6]]
+    first = "lowest degree of an F source (charge and twist only), number of neutrals with one,"
+    assert best[0][first + " not decided"][0] == 8
+    assert all(r["F-safe through monomials of degree"] == 5 for r in best[1:])
+    spectra = top["R1, R2, R3: exact spectrum and cubic terms"]
+    assert all(r["T = 0"] and set(r["net"].values()) == {3} for r in spectra)
+    clean = spectra[1]["multiplets"]
+    assert clean["(3b,2) 1/6"] == clean["(3,1) -2/3"] == 3 and "(3,2) -1/6" not in clean
+    # matter parity in the 169 contents
+    parity = _stored("parity_ceiling")
+    scan = {r["key"]: r["classes"] for r in parity["scan"]}
+    flat = {k: [c for c in v if c.get("verdict") == "D = 0"] for k, v in scan.items()}
+    assert (len(scan), sum(map(bool, flat.values()))) == (169, 147)
+    assert sum(c["characters"] for v in scan.values() for c in v) == 5284
+    with_top = [k for k, v in flat.items() if any(c.get("cubic tops") for c in v)]
+    assert len(with_top) == 115 == len(parity["ceiling with every even field on"])
+    lost = scan["1DA63C5D8ADB"]
+    assert {c["verdict"] for c in lost} == {"impossible"}
+    assert sum(c["characters"] for c in lost) == 32
+    complete = [
+        r["key"]
+        for r in parity["ceiling with every even field on"]
+        if any(not c["pairs without mass"] and c["ranks"] == [3, 3, 3] for c in r["classes"])
+    ]
+    assert len(complete) == 112
+
+    def passes(test, degree):
+        return test[f"seed 0, degree {degree}"]["vacuum for an open set of coefficients"]
+
+    ranks = parity["rank test, every even field on"]
+    m12 = ranks["681DC3917E31"][0]["test"]
+    assert not passes(m12, 7) and passes(m12, 8)
+    assert m12["seed 0, degree 8"]["rank of W''"] == 53
+    assert passes(ranks["content 66"][0]["test"], 6)
+    assert all(passes(r["test"], 9) for r in ranks["0D0A9B9832EE"])
+    late = "degree 6, run while integrating (no invariant left out)"
+    assert not any(passes(r.get(late, r["test"]), 6) for r in ranks["5FFD60EB0115"])
+    name = "set found, in the field names of character 41, exact zeros up to degree 8 imposed"
+    found = parity["protected Higgs in 0D0A9B9832EE"][name]
+    own = found["rank tests"][1]
+    assert len(found["fields"]) == 42 and [passes(own, n) for n in (8, 9, 10)] == [0, 1, 1]
+    masses = found["masses and ranks to 8 vevs"]
+    assert not any(r["without mass"] for r in masses["masses"].values())
+    assert masses["tops"][0]["mu of this H_u, least order"] is None
+    # 5FFD60EB0115
+    lean = _stored("lean_m11")
+    eaten = lean["count of eaten fields, order 3"]
+    kept = "of them with every vector massive possible"
+    for key, counts in (
+        ("5FFD60EB0115", (162, 76, 0)),
+        ("E62FC0CF2572", (36, 36, 36)),
+        ("F7127FEAD9A5", (18, 14, 14)),
+        ("EE9FA312E5A0", (6, 2, 2)),
+    ):
+        row = eaten[key]
+        assert (row["characters"], row["with the Cartan part of D = 0"], row[kept]) == counts
+    two = lean["matrices, order 2"]["summary"]
+    assert (two["characters"], two["all vectors massive with D = 0 not excluded"]) == (224, 56)
+    # 0D0A9B9832EE
+    table = _stored("m2_redo_table")["by degree"]
+    assert sum(r["monomials"] for r in table.values()) == 459
+    assert sum(r.get("unknown coefficients", 0) for r in table.values()) == 52
+    assert sum(r.get("zero by rule", 0) for r in table.values()) == 282
+    point = _stored_lines("m2_redo_points_signs.jsonl")[0]
+    assert point["vevs"] == 32 and float(point["V"]) < 1e-62 and point["true zero"]
+    for row in _stored_lines("m2_redo_rank.jsonl"):
+        assert row["rank of dF/dphi"] == row["equations that depend on the vevs"]
+    checks = _stored_lines("m2_redo_checks.jsonl")[:8]
+    assert [r["count"] for r in checks] == [8, 8, 7, 8, 8, 8, 9, 9]
+    assert set.intersection(*(set(r["passes"]) for r in checks)) == {1, 2, 3, 6, 7, 8, 9}
+    assert all(r["three lightest states with weight on L, eV"][-1] < 3e-5 for r in checks)
+    nine = _stored("m2_redo_nine")["monomials with every field on"]
+    assert len(nine) == 10 and len({tuple(r["product"]) for r in nine}) == 3
+    aligned = _stored_lines("m2_redo_aligned.jsonl")
+    assert [r["vevs"] for r in aligned] == [24, 20]
+    assert all(float(r["V"]) < 1e-114 for r in aligned)

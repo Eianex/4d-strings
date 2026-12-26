@@ -131,9 +131,10 @@ def aux_solves(S, v):
     return False
 
 
-def exhaust(S, on, b, tops):
+def exhaust(S, on, b, tops, linear=False, low=None):
     """(no vector 0 <= n_i <= tops[i] solves the integer system, number of vectors covered). The vectors are split in two halves joined on the exact gauge charges
     (22 rows: no auxiliary column enters them), so all of them are covered; every match is tested exactly."""
+    low = [] if low is None else low
     act = sorted((i for i, t in tops.items() if t > 0), key=lambda i: -tops[i])
     size, halves = 1, [[], []]
     prod = [1, 1]
@@ -168,7 +169,10 @@ def exhaust(S, on, b, tops):
                     if t:
                         v = [p - int(t) * z for p, z in zip(v, S.lb.lab[i], strict=True)]
             if aux_solves(S, v):
-                return False, size
+                k = int(n1[k1].sum() + n2[k2].sum())
+                if k + (1 if linear else 0) > 10:
+                    return False, size
+                low.append(k)                                            # degree <= 10: the table (all rules) decides, and `prove` checks that it has no such term
     return True, size
 
 
@@ -189,6 +193,7 @@ def prove(path, file, index, out):
     res = []
     for z in rows:
         on = lb.mask(z["on"])
+        assert (lb.x[:, ~on].sum(1) >= 2).all()                          # no term of the table (degree <= 10, all rules)
         cert, ok = {}, True
         for j, allowed in equations(S, on).items():
             nm = "every field on" if j is None else lb.keys[j]
@@ -207,8 +212,9 @@ def prove(path, file, index, out):
                     tops = None
                     break
                 tops[int(i)], zs[lb.keys[i]] = floor(q[0]), [str(q[0]), [str(t) for t in q[1]]]
-            good, size = exhaust(S, on, b, tops) if tops is not None else (None, None)
-            cert[nm] = {"by": "finite" if good else "NOT PROVED", "vectors tried": size, "bounds": zs if good else None}
+            low = []
+            good, size = exhaust(S, on, b, tops, j is not None, low) if tops is not None else (None, None)
+            cert[nm] = {"by": "finite" if good else "NOT PROVED", "vectors tried": size, "solutions of G, S, H, P of degree <= 10 that the table (rules N, I) does not have": len(low), "bounds": zs if good else None}
             ok &= bool(good)
         cnt = {t: sum(v["by"] == t for v in cert.values()) for t in ("lattice", "farkas", "finite", "NOT PROVED")}
         res.append({"on": z["on"], "F = 0 at all orders, proved": ok, "equations by kind of proof": cnt, "certificate": cert})
@@ -221,6 +227,7 @@ def check(file, path):
     S = System(lb)
     for r in json.load(open(file)):
         on, n = lb.mask(r["on"]), 0
+        assert (lb.x[:, ~on].sum(1) >= 2).all()
         for j, allowed in equations(S, on).items():
             c = r["certificate"]["every field on" if j is None else lb.keys[j]]
             b = S.rhs(j)
@@ -235,7 +242,7 @@ def check(file, path):
                     z = [Fraction(t) for t in c["bounds"][lb.keys[i]][1]]
                     assert good_bound(S, on, int(i), z)
                     tops[int(i)] = floor(sum(p * int(q) for p, q in zip(z, b, strict=True)))
-                assert exhaust(S, on, b, tops)[0]
+                assert exhaust(S, on, b, tops, j is not None)[0]
             n += 1
         print(int(on.sum()), "fields:", n, "equations, every certificate checked in exact arithmetic")
 

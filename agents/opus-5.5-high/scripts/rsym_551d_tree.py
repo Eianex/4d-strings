@@ -31,6 +31,21 @@ def tools(path):
     return lb, dt, rs.Physical(lb, dt), st.Masses(lb.d), {"x": lb.x.astype(np.int64), "sets": []}
 
 
+def beyond(ru, plus, on, least):
+    """A term with at least `least` fields of the support (exponents <= 40) by G, S, H, P, or None."""
+    n, top = ru.n, ru.top
+    lo = np.r_[np.zeros(ru.nv - 2), np.full(2, -40.0 * top)]
+    hi = np.r_[np.where(on, top, 0), np.full(ru.nv - n - 2, 6 * top), np.full(2, 40 * top)].astype(float)
+    b = ru.rhs(plus, (), 1)
+    c = np.r_[np.ones(n), np.zeros(ru.nv - n)]
+    r = ru.milp(c, constraints=[ru.LC(ru.A, b, b), ru.LC(c[None], least, np.inf)], integrality=np.ones(ru.nv), bounds=ru.B(lo, hi))
+    if r.x is None:
+        assert r.status == 2, (r.status, r.message)
+        return None
+    assert np.abs(ru.A @ np.round(r.x) - b).max() < 1e-6
+    return np.round(r.x[:n]).astype(np.int64)
+
+
 def tree(path, out, mode="table", seconds=1800, shared=None, start=None, slack=0):
     """shared: the output of `tools` (its last entry keeps the conflicts learnt from one call to the next); start: mask of the fields to use; slack: how many
     pairs may stay short of the wanted ranks in total (with PAIRS=1)."""
@@ -97,8 +112,13 @@ def tree(path, out, mode="table", seconds=1800, shared=None, start=None, slack=0
                 e = x_.astype(np.int64)
                 if j is not None:
                     e[j] += 1
-                if e.sum() > 10:                                         # of degree <= 10 and not in the table: removed by the rules N or I
-                    new.append(e)
+                if e.sum() <= 10:                                        # of degree <= 10 and not in the table: removed by the rules N or I; is there one of degree > 10?
+                    e = beyond(lb.ru, [] if j is None else [lb.ids[j]], on, 11 - (j is not None))
+                    if e is None:
+                        continue
+                    if j is not None:
+                        e[j] += 1
+                new.append(e)
         if not new:
             return None
         store["x"] = np.vstack([store["x"], *[e[None] for e in new]])

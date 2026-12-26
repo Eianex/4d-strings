@@ -20,6 +20,8 @@ from generic_count_sets import Count
 def solve(t, mons, sizes, top, x, rng):
     """{ids: coefficients of the invariants} with F = 0 at x."""
     ms = [m for m in mons if m[0] <= top]
+    if not ms:
+        return {}
     ids = sorted({m[3] for m in ms})
     at = dict(zip(ids, np.cumsum([0, *(sizes[i] for i in ids)]), strict=False))
     na = sum(sizes[i] for i in ids)

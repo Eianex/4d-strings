@@ -3,7 +3,7 @@
 
 1. Every ordinary character of order 2 and 3: massless pairs by classes, and with one L class (or a part of the classes) as down Higgs, the couplings QdL, LLe, LH, udd (degree 4) and QQQL, uude (5).
 2. For each different protected set: `level1` inside it, D = 0, leftover U(1), count of conditions (generic_count_sets.Count).
-Run: python FILE LABELS.pkl OUT.pkl WORST [ORDERS 23]
+Run: python FILE LABELS.pkl OUT.pkl WORST [ORDERS 23, or - to reuse step 1] [SECONDS]
 """
 
 import itertools
@@ -41,10 +41,14 @@ def safe(m, b, light):
     return best
 
 
-def main(path, out, worst=1, orders="23"):  # noqa: C901
+def main(path, out, worst=1, orders="23", most=0):  # noqa: C901
     t0, worst = time.time(), int(worst)
     ct = Count(Model(path))
     m, prot, seen = ct.m, [], set()
+    if orders == "-":  # step 1 read from an earlier run
+        with open(out + ".protected", "rb") as h:
+            prot = pickle.load(h)
+        orders = ""
     for p in map(int, orders):
         n = Counter()
         for on, _, _ in level1(ct, worst, False, None, p, True):
@@ -76,6 +80,9 @@ def main(path, out, worst=1, orders="23"):  # noqa: C901
         pickle.dump(prot, h)
     res, done = [], set()
     for i, (on, rs) in enumerate(sorted(sets.items(), key=lambda z: (min(r["safe"][2] for r in z[1]), -len(z[0])))):
+        if int(most) and time.time() - t0 > int(most):
+            print("stopped by the clock at", i)
+            break
         n = Counter()
         for s0, _, _ in level1(ct, worst, False, on):
             n["characters"] += 1

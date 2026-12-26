@@ -114,3 +114,8 @@
 ~d4elige|ciclo6a|la forma existe en toda dimensión de la familia
 ~lecciones26|multiprec|otra regla para contar partículas sin masa
 ~x0D0Av|sorteado|rehecho con números verdaderos
+~perm236|su3siete|se llegó desde aquí, pero no es propiedad de los once planos
+~perm236|ciclo6a|la realización literal
+~su3siete|a2c|tres bloques E6, sin el segundo giro
+~x551todo|x551lev|parte de este punto
+~x551sim|x551estr|refuta sus dos candidatos

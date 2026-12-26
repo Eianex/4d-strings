@@ -5,7 +5,7 @@ ops SET      proton and lepton operators allowed by the lattice on the set, to e
 top SET      top matrix at the stored point: light Q, light u^c, light H_u (Goldstone out), couplings up to degree 7; canonical kinetic terms assumed
 forces SET   one loop with the masses of the stored point: least miss of the three forces over the string coupling and the partner scale;
              the pairs without mass in the example are taken (a) at the partner scale, (b) anywhere up to 1e-10 of the string scale unless massless to every degree
-Run: python FILE ops|top|forces|window|classes|higgs SET
+Run: python FILE ops|top|forces|window|classes|higgs|guaranteed SET, or every
 """
 
 import itertools
@@ -144,7 +144,7 @@ def classes(n):
                     cl[-1][1 + part][x[0]] += c
         # Goldstones: class of the W charge zero, i.e. x + y = 0 instead of t
         print(k, "eaten pairs", eaten.get(k, 0))
-        for r, a, c in cl:
+        for _, a, c in cl:
             print("     class", "| fields", dict(a), "| partners", dict(c), "| net", sum(a.values()) - sum(c.values()))
         must[k] = cl
     print("top couplings between classes (Q, u, H_u numbers in the class):")
@@ -183,9 +183,94 @@ def higgs(n):
         print("set 3 without B2[202], B3[202]: stable", la.stable(s.rows[rest][:, :7].astype(float)), "| F of B2[122], B3[122] there:", [ex.prove(rows, rest, [x])[0] for x in (10, 16)])
 
 
+def guaranteed(n):
+    """Pairs without mass to every degree for any coefficients: in every class the rank is at most (rows - Goldstones, columns - Goldstones)."""
+    s, p = la.Search(), sp.Pairs()
+    b, _ = s.violations(np.array(nn.sets()[n - 1]))
+    inside = lambda v: la.coords(b, v) is not None  # noqa: E731
+    pad = lambda *v: np.array([*v, *[0] * 12])  # noqa: E731
+    # broken generators with the charge of the sector, both signs: e = X1 index 0 with 1 or 2, L = X3 doublet, 8 = relative colour rotation
+    gold = {"e": [pad(0, 0, 2, -1, 0, 0, 0), pad(0, 0, 1, 1, 0, 0, 0)], "L": [pad(0, 0, 0, 0, 0, 0, 3)], "8": [pad(*[0] * 7)]}
+    out = {}
+    for k in "QudeL8W":
+        a, c = ([(x[0], sp.row(*x).astype(int)) for x, m in p.types(q).items() for _ in range(m)] for q in (sp.KEYS[k], sp.anti(sp.KEYS[k])))
+        # sign of the Goldstone rows: the one whose charges occur in the sector
+        ga, gc = [], []
+        for g in gold.get(k, []):
+            v = [x for x in (g, -g) if any(inside(y[1] - x) for y in a)] or [g]
+            ga.append(v[0])
+            gc.append(-v[0])
+        left, rank, where = list(range(len(a))), 0, []
+        used = set()
+        while left:
+            r0 = a[left[0]][1]
+            row = [i for i in left if inside(a[i][1] - r0)]
+            col = [j for j in range(len(c)) if inside(s.t - r0 - c[j][1])]
+            nr, nc = sum(inside(g - r0) for g in ga), sum(inside(s.t - r0 - g) for g in gc)
+            r = min(len(row) - nr, len(col) - nc)
+            rank += r
+            used |= set(col)
+            left = [i for i in left if i not in row]
+            if len(col) - nc > r:
+                where.append((len(col) - nc - r, dict(Counter(c[j][0] for j in col))))
+        rest = [j for j in range(len(c)) if j not in used]
+        nr = sum(any(inside(g - c[j][1]) for j in rest) for g in gc)
+        if rest:
+            where.append((len(rest) - nr, dict(Counter(c[j][0] for j in rest))))
+        g = len(ga)
+        out[k] = len(c) - rank - g
+        print(k, "copies", len(a), len(c), "| Goldstone pairs", g, "| largest possible rank", rank, "| pairs without mass to every degree >=", len(c) - rank - g, "| light partners in", where)
+    return out
+
+
+def every(_=0):
+    """All stable sets that leave the Standard Model group: conditions against D-flat dimensions, and whether a doublet H_u that is massless to every degree
+    (counted by classes) couples at some degree to a Q and a u^c that stay light.  No coefficient enters."""
+    import su3_7_top_singlets as ts
+    s, p = la.Search(), sp.Pairs()
+    todo, seen, sm, rng = [np.arange(64)], {}, [], np.random.default_rng(1)
+    while todo:
+        on = todo.pop()
+        b, bad = s.violations(on)
+        if ts.stabiliser(s.w, on, rng) == 12:
+            sm.append((on, b, bad))
+        for q in (2, 3):
+            for z in s.children(on, b, q)[0] if bad else []:
+                key = s.canon(z)
+                if key not in seen:
+                    seen[key] = la.stable(s.rows[z][:, :7].astype(float))
+                    if seen[key]:
+                        todo.append(z)
+    f = lambda k: [(x[0], sp.row(*x).astype(int)) for x, c in p.types(k).items() for _ in range(c)]  # noqa: E731
+    q_, u_, aq, au, hu, ld = (f(k) for k in (sp.KEYS["Q"], sp.KEYS["u"], sp.anti(sp.KEYS["Q"]), sp.anti(sp.KEYS["u"]), sp.anti(sp.KEYS["L"]), sp.KEYS["L"]))
+    gold = np.array([0] * 6 + [-3] + [0] * 12)
+    print("sets with the Standard Model group:", len(sm))
+    for on, b, bad in sorted(sm, key=lambda t: len(t[0])):
+        inside = lambda v, b=b: la.coords(b, v) is not None  # noqa: E731
+        kept, rel = (sum(inside(g(r[3])) for r in nn.roots()) for g in (lambda r: r, lambda r: s.t - r))
+        eq, dim = len([x for x in bad if x >= 0]) - rel - 6 * (-1 in bad), len(on) - 6 - kept
+        lq = [x for x in q_ if not any(inside(s.t - x[1] - y[1]) for y in aq)]
+        lu = [x for x in u_ if not any(inside(s.t - x[1] - y[1]) for y in au)]
+        vevs = [sp.row(s.w.tag[i], s.w.q[i]) for i in on]
+        good, done = [], []
+        for h in hu:
+            if any(inside(h[1] - x) for x in done):
+                continue
+            done.append(h[1])
+            cl = [x for x in hu if inside(h[1] - x[1])]
+            ls = [y for y in ld if inside(s.t - h[1] - y[1])]
+            gh, gl = inside(h[1] - gold), inside(s.t - h[1] + gold)
+            free = len(cl) - gh - min(len(cl) - gh, len(ls) - gl)
+            if free > 0:
+                deg = [int(p.lowest(vevs, [x[1], q[1], u[1]])[0]) for x in cl for q in lq for u in lu if inside(s.t - h[1] - q[1] - u[1])]
+                good.append((free, dict(Counter(x[0] for x in cl)), min(deg) if deg else "no top"))
+        c = ts.cubic(s.w, on, bad)
+        print(len(on), dict(Counter(s.w.tag[i] for i in on)), "| conditions", eq, "D-flat", dim, "excess", dim - eq, "| lone cubic" if c else "|", "| light Q, u:", len(lq), len(lu), "| protected H_u (number, class, lowest degree of a top):", good, flush=True)
+
+
 def window(n):
     """No coefficient used: only the pairs massless to every degree sit at the partner scale, all other extra pairs anywhere between it and M."""
-    exact = {1: {"8": 2, "W": 1, "L": 1}, 2: {"8": 1, "W": 1, "e": 1}}[n]
+    exact = {1: {"8": 2, "W": 1, "L": 2, "e": 2}, 2: {"8": 1, "W": 1, "e": 3, "L": 2}}[n]  # guaranteed(n), one doublet pair taken as the Higgs
     tot = {"Q": 1, "u": 1, "d": 6, "e": 6, "L": 20, "8": 2, "W": 1}
     for ms in (1e3, 1e4, 1e6, 1e8, 1e10, 1e12):
         res = []
@@ -202,7 +287,7 @@ def window(n):
 def forces(n):
     d = json.loads((nn.ss.DATA / f"su3_7_nine_mass_{n}.json").read_text())["sectors"]
     eaten = {"e": 2, "L": 1, "8": 1}
-    exact = {1: {"8": 2, "W": 1, "L": 1}, 2: {"8": 1, "W": 1, "e": 1}}[n]
+    exact = {1: {"8": 2, "W": 1, "L": 2, "e": 2}, 2: {"8": 1, "W": 1, "e": 3, "L": 2}}[n]  # guaranteed(n), one doublet pair taken as the Higgs
     heavy = [(k, float(x)) for k, r in d.items() for x in r["masses"]]
     light = {k: r["zero"] - eaten.get(k, 0) - (k == "L") for k, r in d.items()}  # one doublet pair is the Higgs
     print("heavy", Counter(k for k, _ in heavy), "light beside the Higgs pair", light)
@@ -235,4 +320,4 @@ def forces(n):
 
 
 if __name__ == "__main__":
-    {"ops": ops, "top": top, "forces": forces, "window": window, "classes": classes, "higgs": higgs}[sys.argv[1]](int(sys.argv[2]))
+    {"ops": ops, "top": top, "forces": forces, "window": window, "classes": classes, "higgs": higgs, "guaranteed": guaranteed, "every": every}[sys.argv[1]](int(sys.argv[2]) if len(sys.argv) > 2 else 0)

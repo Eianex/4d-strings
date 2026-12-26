@@ -251,12 +251,14 @@ class Potential:
         return out
 
 
-def build(n, top, seed=1, yuk=7):
-    """W on set n: neutral F conditions, all mass matrices (degree <= top) and Q u H_u, Q d H_d couplings (degree <= yuk).  Cached."""
+def build(n, top, seed=1, yuk=None):
+    """W on set n: neutral F conditions, all mass matrices (degree <= top) and Q u H_u, Q d H_d couplings (degree <= yuk).  Cached.
+    Set 1 is slower: no Yukawa couplings and at most 40 contractions per monomial."""
+    yuk = (7 if n == 2 else 0) if yuk is None else yuk
     path = TMP / f"w_{n}_{top}_{seed}_{yuk}.pkl"
     if path.exists():
         return pickle.loads(path.read_bytes())
-    p = Potential(n, seed)
+    p = Potential(n, seed, 200 if n == 2 else 40)
     bad = [x for x in la.Search().violations(np.array(p.on))[1] if x >= 0]
     ch = p.charged
     pairs = [(x, y) for a, b in ch.values() for x in a for y in b]

@@ -20,12 +20,14 @@ import su3_7_poly as po
 import su3_7_supports as ss
 import su3_7_w as sw
 
+# the only other set with the Standard Model group and more D-flat dimensions than conditions (su3_7_nine_read.py every)
+TENTH = [2, 3, 10, 16, 21, 30, 35, 39, 42, 43]
 SM_BLOCKS = {"Y2": 0, "X1": 2, "X2": 4}
 
 
 def sets():
     line = next(x for x in (ss.DATA / "su3_7_top_singlets.txt").read_text().splitlines() if "| without: [" in x)
-    return [[int(i) for i in r.split(",")] for r in re.findall(r"\}, \[([\d, ]+)\]\)", line.split("| without: ")[1])]
+    return [[int(i) for i in r.split(",")] for r in re.findall(r"\}, \[([\d, ]+)\]\)", line.split("| without: ")[1])] + [TENTH]
 
 
 def roots():
@@ -46,7 +48,7 @@ def count():
     s = la.Search()
     for n, on in enumerate(sets(), 1):
         b, bad = s.violations(np.array(on))
-        inside = lambda v: la.coords(b, v) is not None  # noqa: E731
+        inside = lambda v, b=b: la.coords(b, v) is not None  # noqa: E731
         kept = [r[:3] for r in roots() if inside(r[3])]
         rel = [r[:3] for r in roots() if inside(s.t - r[3])]
         nb, nr = len([x for x in bad if x >= 0]), len(rel) + 6 * (-1 in bad)
@@ -68,7 +70,7 @@ class Terms:
         self.m = np.round(w.m.T).astype(int)
 
     def name(self, i):
-        return f"{self.w.tag[i]}[{''.join(map(str, self.comp[i][0][0])) if len(self.comp[i]) == 1 else 'h%d' % i}]"
+        return f"{self.w.tag[i]}[{''.join(map(str, self.comp[i][0][0])) if len(self.comp[i]) == 1 else f'h{i}'}]"
 
     def ok(self, t):
         i = np.flatnonzero((t[:, :7] == 0).all(1))

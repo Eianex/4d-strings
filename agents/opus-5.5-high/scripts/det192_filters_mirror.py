@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Is there an exact symmetry of a det 192 model that sends W to minus W (times a cube root of 1)?
 
 On the right only -1 (times the centraliser of the twist in the Weyl group of E6, all of whose elements turn W by cube roots of 1)
@@ -5,7 +6,7 @@ does it. -1 inverts E6*/E6, so on the left it needs an isometry g of L' that inv
 with SU(3) x SU(2) x U(1)_Y. Such a g normalises the Cartan torus, fixes the sums of the two halves and Y, may exchange the halves,
 and up to the hidden Weyl group permutes the hidden simple roots. All such isometries of the massless charges are listed (colour
 refinement and backtracking), then the exact conditions are tested in integers.
-Run: PYTHONPATH=<repo>/src;. python FILE OUT.jsonl [i ...]       
+Run: PYTHONPATH=<repo>/src:. python FILE OUT.jsonl [i ...]
 """
 
 import json

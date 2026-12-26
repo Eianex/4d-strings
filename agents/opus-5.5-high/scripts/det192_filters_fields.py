@@ -1,10 +1,11 @@
+# ruff: noqa: E501
 """Exact labels of all Standard Model multiplets of the (2, 2, 10/3) models on det 192.
 
 Label of a field: (36 p.b_j for a basis b of L', 6 P_R.a_i for the simple roots of E6, 6 r), all integers.
 Relations: every root (0, a, -e_i) in the support of the lowered current dX_i. W = (0, 0, (1, 1, 1)).
 A symmetry must commute with the diagonal colour and weak groups, so it is trivial on the six half roots: relations too.
-Run: PYTHONPATH=<repo>/src;. python FILE right            order of W (no model needed)
-     PYTHONPATH=<repo>/src;. python FILE dump DIR [i ...]  one file per entry of data/index_audit.json
+Run: PYTHONPATH=<repo>/src:. python FILE right            order of W (no model needed)
+     PYTHONPATH=<repo>/src:. python FILE dump DIR [i ...]  one file per entry of data/index_audit.json
 """
 
 import json
@@ -21,23 +22,12 @@ import index_audit_y as iy
 import numpy as np
 
 DATA = Path(__file__).resolve().parents[1] / "data"
-LIMIT = 200
+LIMIT = 2400
 
 
 def memory():
-    import ctypes
-    from ctypes import wintypes as w
-
-    class C(ctypes.Structure):
-        _fields_ = [("cb", w.DWORD), ("f", w.DWORD), ("peak", ctypes.c_size_t), ("ws", ctypes.c_size_t),
-                    *[(f"x{i}", ctypes.c_size_t) for i in range(6)]]
-    c = C()
-    c.cb = ctypes.sizeof(c)
-    k = ctypes.windll.kernel32
-    k.GetCurrentProcess.restype = w.HANDLE
-    ctypes.windll.psapi.GetProcessMemoryInfo.argtypes = [w.HANDLE, ctypes.c_void_p, w.DWORD]
-    ctypes.windll.psapi.GetProcessMemoryInfo(k.GetCurrentProcess(), ctypes.byref(c), c.cb)
-    return c.ws / 2**20
+    """Resident memory in MB (Linux)."""
+    return int(Path("/proc/self/statm").read_text().split()[1]) * 4096 / 2**20
 
 
 def guard():
@@ -46,7 +36,12 @@ def guard():
 
 
 def entries():
-    return json.loads((DATA / "index_audit.json").read_text())["three families at (2, 2, 10/3)"]
+    """The audit list, with colour, weak and F in the frame of this machine (det192_filters_embed.py)."""
+    es = json.loads((DATA / "index_audit.json").read_text())["three families at (2, 2, 10/3)"]
+    for z in (DATA / "det192_filters_embed.jsonl").open():
+        z = json.loads(z)
+        es[z["entry"]].update({"colour": z["colour"], "weak": z["weak"], "F (14 | 8)": z["F"]})
+    return es
 
 
 def lowered(right):

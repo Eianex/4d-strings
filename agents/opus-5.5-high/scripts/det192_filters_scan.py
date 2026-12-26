@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """All characters of order 2 and 3 of the exact labels of the det 192 models that can protect the proton, and their products.
 
 A character chi is trivial on the six half roots (it commutes with the diagonal colour and weak groups) and is counted modulo
@@ -5,10 +6,11 @@ hypercharge. It qualifies when the net number of each type is three with one pha
 generators having eaten their multiplets, and the Yukawa couplings are allowed. The search is complete: a tree over the components
 of chi, cut type by type.
 D = 0: linear programme over the charges that commute with the Standard Model (necessary: Cartan part only).
-Run: PYTHONPATH=<repo>/src;. python FILE DIR OUT.jsonl [i ...]
+Run: PYTHONPATH=<repo>/src:. python FILE DIR OUT.jsonl [i ...]
 """
 
 import json
+import math
 import pickle
 import sys
 import time
@@ -20,6 +22,8 @@ import numpy as np
 from det192_filters_fields import KIND, bar, basis, guard, memory, peel, smith
 from scipy.optimize import linprog
 
+SUPPORTS = 400                                                         # order 6: supports tried per class, largest first
+ENOUGH = 20                                                            # flat characters kept per class (with and without top)
 NAME = {v: k for k, v in KIND.items()}
 Q, U, D, L, E, ONE = (NAME[k] for k in ("Q", "u", "d", "L", "e", "1"))
 OPS = {"udd": lambda c: c["u"] + 2 * c["d"], "QLd": lambda c: c["Q"] + c["L"] + c["d"], "LLe": lambda c: 2 * c["L"] + c["e"],
@@ -291,8 +295,9 @@ class Flat:
         s = np.abs(self.t).max()
         z = linprog(-self.t / s, A_ub=-a, b_ub=np.zeros(n), bounds=[(-1, 1)] * r, method="highs")
         y = [Fr(float(v)).limit_denominator(5040) for v in z.x]
-        ok = all(sum(u * int(v) for u, v in zip(y, k, strict=True)) >= 0 for k in a.tolist()) and sum(
-            u * int(v) for u, v in zip(y, self.g.trace, strict=True)) > 0
+        m = math.lcm(*(v.denominator for v in y))
+        y = np.array([int(v * m) for v in y], dtype=object)
+        ok = bool((a.astype(int).astype(object) @ y >= 0).all() and sum(y * np.array([int(v) for v in self.g.trace], dtype=object)) > 0)
         return False, int(left), ok
 
 
@@ -309,79 +314,95 @@ def study(rec):
         sets[p] = [(c, q, name(q, p), ch.x[g.one] @ c % p) for c, q in got]
         out[f"classes {p}"] = dict(Counter(z[2] for z in sets[p]))
         tab, keep, memo = Counter(), [], {}
-        for c, q, nm, ph in sets[p]:
-            if nm in ("other", "R other"):
+        good = [(z, top(g, ch, z[0], z[1], p)) for z in sets[p] if z[2] not in ("other", "R other")]
+        good.sort(key=lambda z: (z[0][2], not z[1], int(np.count_nonzero(z[0][3]))))
+        full = Counter()
+        out[f"good {p}"] = {f"{nm}; top {t}": n for (nm, t), n in Counter((z[2], t) for z, t in good).items()}
+        for (c, q, nm, ph), t in good:
+            nn = singlets(g, ch, c, q, p)
+            if full[nm, t, nn] >= ENOUGH:
+                tab["not looked at"] += 1
                 continue
             on = np.flatnonzero(ph == 0)
             k = on.tobytes()
             if k not in memo:
                 memo[k] = fl.look(on)
             d, left, cert = memo[k]
-            nn = singlets(g, ch, c, q, p)
             tab[f"{nm}; N {nn}; D {'yes' if d else 'no (exact)' if cert else 'no'}; U(1) left {left}"] += 1
-            keep.append({"p": p, "chi": (c @ ch.inv.T % p).tolist(), "on": ch.on, "class": nm, "charges": q, "N": nn, "D": d, "left": left, "even": len(on)})
+            full[nm, t, nn] += d and left == 1
+            keep.append({"p": p, "top": t, "chi": (c @ ch.inv.T % p).tolist(), "on": ch.on, "class": nm, "charges": q, "N": nn, "D": d, "left": left, "even": len(on)})
         out[f"table {p}"] = dict(sorted(tab.items()))
         out[f"kept {p}"] = keep
     # order 6: matter parity x order 3 (baryon triality gives hexality, B + L - 2Y and R the rest)
-    tab, memo = Counter(), {}
     par = [s for s in sets[2] if s[2] == "parity"]
     tri = [s for s in sets[3] if s[2] not in ("other", "R other")]
-    out["products"] = len(par) * len(tri)
-    pch, tch = Chars(g, 2), Chars(g, 3)
-    best = []
-    if len(par) * len(tri) <= 4e5:
-        pre = {}
-        for i, a in enumerate(par):
-            for j, b in enumerate(tri):
-                if not joint(g, pch, a, tch, b, pre, i, j):
-                    continue
-                on = np.flatnonzero((a[3] == 0) & (b[3] == 0))
-                k = on.tobytes()
-                if k not in memo:
-                    memo[k] = fl.look(on)
-                d, left, cert = memo[k]
-                tab[f"parity x {b[2]}; D {'yes' if d else 'no (exact)' if cert else 'no'}; U(1) left {left}"] += 1
+    out["products"], out["order 6"], out["kept 6"] = len(par) * len(tri), {}, []
+    if par and tri:
+        pch, tch = Chars(g, 2), Chars(g, 3)
+        ok = joint(g, pch, par, tch, tri)
+        out["joint"] = dict(Counter(tri[j][2] for _, j in np.argwhere(ok)))
+        q = np.array([s[3] for s in par]) != 0
+        for nm in out["joint"]:
+            todo, memo = {}, 0
+            for i, j in np.argwhere(ok):
+                if tri[j][2] == nm:
+                    on = ~q[i] & (tri[j][3] == 0)
+                    todo.setdefault(on.tobytes(), (int(on.sum()), int(i), int(j)))
+            best = None
+            for _, i, j in sorted(todo.values(), reverse=True)[:SUPPORTS]:
+                memo += 1
+                on = np.flatnonzero(~q[i] & (tri[j][3] == 0))
+                d, left, _ = fl.look(on)
+                if d and (best is None or left < best[0]):
+                    best = left, i, j, len(on)
                 if d and left == 1:
-                    best.append([i, j])
-        out["order 6"] = dict(sorted(tab.items()))
-        out["order 6 flat"] = best[:50]
-    else:
-        out["order 6"] = "too many"
+                    break
+            out["order 6"][nm] = {"supports": len(todo), "looked": memo, "best U(1) left": best and best[0]}
+            if best:
+                a, b = par[best[1]], tri[best[2]]
+                out["kept 6"].append({"class": "parity x " + nm, "chi 2": (a[0] @ pch.inv.T % 2).tolist(), "chi 3": (b[0] @ tch.inv.T % 3).tolist(),
+                                      "on 2": pch.on, "on 3": tch.on, "charges 2": a[1], "charges 3": b[1], "N": singlets(g, tch, b[0], b[1], 3),
+                                      "D": True, "left": best[0], "even": best[3]})
     return out
 
 
-def joint(g, a, pa, b, tb, pre, i, j):
-    """Net count for the product: phases (mod 2, mod 3) together."""
-    for key, ch, c in ((("a", i), a, pa[0]), (("b", j), b, tb[0])):
-        if key not in pre:
-            pre[key] = ch.x @ c % ch.p, ch.e @ c % ch.p if len(ch.e) else np.zeros(0, int)
-    ph = 3 * pre["a", i][0] + pre["b", j][0]
-    eh = 3 * pre["a", i][1] + pre["b", j][1]
-    qa, qb = pa[1], tb[1]
-    for t in a.types:
-        m = np.zeros(6, int)
-        ids, bids = a.ids[t], a.ids[bar(t)]
-        np.add.at(m, ph[ids], g.n[ids])
-        np.add.at(m, eh[a.eat[t]], -1)
-        k = ph[bids]
-        np.add.at(m, 3 * (k // 3) + (qb["w"] - k % 3) % 3, -g.n[bids])
-        k = eh[a.eat[bar(t)]]
-        np.add.at(m, 3 * (k // 3) + (qb["w"] - k % 3) % 3, 1)
-        want = np.zeros(6, int)
-        if t in (Q, U, D, E, L):
-            s = KIND[t]
-            want[3 * qa[s] + qb[s]] += 3
-            if t == L:
-                want[3 * qa["Hd"] + qb["Hd"]] += 1
-                want[3 * qa["Hu"] + (qb["w"] - qb["Hu"]) % 3] -= 1
-        if t == bar(t):
-            m = np.zeros(6, int)
-            np.add.at(m, ph[ids], g.n[ids])
-            np.add.at(m, eh[a.eat[t]], -1)
-            m = m - m[[3 * (k // 3) + (qb["w"] - k % 3) % 3 for k in range(6)]]
-        if (m != want).any():
-            return False
-    return True
+def joint(g, a, par, b, tri):
+    """par x tri: is the net content right for both phases at once? The sum over parities is already right, so only the
+    difference even - odd is needed."""
+    pc, qa = np.array([s[0] for s in par]), [s[1] for s in par]
+    sx = 1 - 2 * (pc @ a.x.T % 2)
+    se = 1 - 2 * (pc @ a.e.T % 2) if len(a.e) else np.zeros((len(pc), 0), int)
+    sg = {k: 1 - 2 * np.array([q[k] for q in qa]) for k in ("Q", "u", "d", "L", "e", "Hu", "Hd")}
+    ok = np.ones((len(par), len(tri)), bool)
+    for j, (c, qb, _, _) in enumerate(tri):
+        w, ph, eh = qb["w"], b.x @ c % 3, b.e @ c % 3 if len(b.e) else np.zeros(0, int)
+
+        def diff(t, k, w=w, ph=ph, eh=eh):
+            i, m = [z for z in a.ids[t] if ph[z] == k], [z for z in a.eat[t] if eh[z] == k]
+            return sx[:, i] @ g.n[i].astype(int) - se[:, m].sum(1)
+        for t in a.types:
+            for k in range(3):
+                want = np.zeros(len(par), int)
+                if t in (Q, U, D, E, L):
+                    want += 3 * sg[KIND[t]] * (qb[KIND[t]] == k)
+                    if t == L:
+                        want += sg["Hd"] * (qb["Hd"] == k) - sg["Hu"] * ((w - qb["Hu"]) % 3 == k)
+                ok[:, j] &= diff(t, k) - diff(bar(t), (w - k) % 3) == want
+    return ok
+
+
+def top(g, ch, c, q, p):
+    """Number of cubic Q u H_u monomials with the three phases of the light fields."""
+    if not hasattr(g, "tops"):
+        at = {k: i for i, s in enumerate(g.states) for k in s}
+        w = [tuple(z) for z in g.rec["q"].tolist()]
+        g.tops = set()
+        for m in g.rec["cubic"].tolist():
+            z = {w[k]: at[k] for k in m}
+            if set(z) == {(1, 0, 1, 1), (-1, 0, 0, -4), (0, 0, -1, 3)}:
+                g.tops.add((z[1, 0, 1, 1], z[-1, 0, 0, -4], z[0, 0, -1, 3]))
+    ph = ch.x @ c % p
+    return any(int(ph[a]) == q["Q"] and int(ph[b]) == q["u"] and int(ph[h]) == q["Hu"] for a, b, h in g.tops)
 
 
 def singlets(g, ch, c, q, p):

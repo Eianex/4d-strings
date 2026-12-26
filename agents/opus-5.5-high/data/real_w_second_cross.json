@@ -1,0 +1,17 @@
+{
+ "entries (stored, fresh)": [
+  660,
+  660
+ ],
+ "identifications of the stored table": 1728,
+ "same set of monomials on the states": 1728,
+ "same moduli to 1e-6": 1728,
+ "same numbers up to signs of the fields": 1728,
+ "largest difference of moduli in a passing one": 0.0,
+ "free signs left (min, max)": [
+  26,
+  26
+ ],
+ "non-zero entries compared with sign in each passing identification": 623,
+ "zeros compared": 37
+}

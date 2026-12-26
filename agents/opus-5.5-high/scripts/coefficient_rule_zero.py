@@ -65,7 +65,7 @@ def expand(powers, n):
 class Rule:
     """Set up for a list of terms: base c, polynomials of the left and right forms."""
 
-    def __init__(self, terms, n, cut=6e8):
+    def __init__(self, terms, n, cut=1.2e8):
         self.n, self.terms, self.cut = n, terms, cut
         ex = [e for t in terms for e in t[1:]]
         keys = set().union(*ex)

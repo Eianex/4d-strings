@@ -1,0 +1,866 @@
+{
+"P_Z powers": {
+"1": null,
+"2": null,
+"3": null,
+"4": [
+3,
+"E2^1 E2^1 E2^1"
+],
+"5": null,
+"6": null,
+"7": null,
+"8": null,
+"9": null,
+"10": [
+3,
+"E2^1 E2^1 E2^1"
+]
+},
+"P_Z^n X": {
+"1": {},
+"2": {
+"B2": [
+6,
+3
+],
+"B3": [
+6,
+3
+]
+},
+"3": {
+"C": [
+6,
+4
+],
+"P1": [
+4,
+3
+],
+"F2": [
+9,
+1
+],
+"P2": [
+8,
+3
+],
+"P3": [
+1,
+3
+]
+},
+"4": {}
+},
+"pairs": {
+"Q": {
+"copies": [
+4,
+1
+],
+"eaten": 0,
+"powers of Lambda, parity kept": [
+2
+],
+"powers of Lambda, parity broken": [
+2
+],
+"tree": {
+"rank": 0,
+"blocks": {},
+"rank up to here": 0
+},
+"P": {
+"rank": 0,
+"blocks": {},
+"rank up to here": 0
+},
+"u": {
+"rank": 1,
+"blocks": {
+"D1 E3": [
+2,
+"A^1 E2^1"
+]
+},
+"rank up to here": 1
+},
+"v": {
+"rank": 1,
+"blocks": {
+"F3 E3": [
+0,
+""
+]
+},
+"rank up to here": 1
+},
+"u^2": {
+"rank": 0,
+"blocks": {},
+"rank up to here": 1
+},
+"u v": {
+"rank": 0,
+"blocks": {},
+"rank up to here": 1
+}
+},
+"u": {
+"copies": [
+4,
+1
+],
+"eaten": 0,
+"powers of Lambda, parity kept": [
+2
+],
+"powers of Lambda, parity broken": [
+2
+],
+"tree": {
+"rank": 0,
+"blocks": {},
+"rank up to here": 0
+},
+"P": {
+"rank": 0,
+"blocks": {},
+"rank up to here": 0
+},
+"u": {
+"rank": 1,
+"blocks": {
+"D3 E1": [
+2,
+"A^1 E2^1"
+]
+},
+"rank up to here": 1
+},
+"v": {
+"rank": 1,
+"blocks": {
+"F1 E1": [
+0,
+""
+]
+},
+"rank up to here": 1
+},
+"u^2": {
+"rank": 0,
+"blocks": {},
+"rank up to here": 1
+},
+"u v": {
+"rank": 0,
+"blocks": {},
+"rank up to here": 1
+}
+},
+"d": {
+"copies": [
+9,
+6
+],
+"eaten": 0,
+"powers of Lambda, parity kept": [
+2,
+2,
+2,
+2,
+2,
+4
+],
+"powers of Lambda, parity broken": [
+2,
+2,
+2,
+2,
+2,
+3
+],
+"tree": {
+"rank": 0,
+"blocks": {},
+"rank up to here": 0
+},
+"P": {
+"rank": 0,
+"blocks": {},
+"rank up to here": 0
+},
+"u": {
+"rank": 5,
+"blocks": {
+"D3 D1": [
+3,
+"A^1 B1^1 E2^1"
+],
+"D3 E1": [
+2,
+"A^1 E2^1"
+],
+"E3 D1": [
+2,
+"A^1 E2^1"
+],
+"E3 E1": [
+2,
+"A^1 D2^1"
+]
+},
+"rank up to here": 5
+},
+"v": {
+"rank": 3,
+"blocks": {
+"F1 D1": [
+1,
+"B1^1"
+],
+"F1 E1": [
+0,
+""
+],
+"D3 F3": [
+1,
+"B1^1"
+],
+"E3 F3": [
+0,
+""
+]
+},
+"rank up to here": 5
+},
+"u^2": {
+"rank": 1,
+"blocks": {
+"F1 F3": [
+5,
+"A^1 A^1 B1^1 E2^1 E2^1"
+]
+},
+"rank up to here": 6
+},
+"u v": {
+"rank": 0,
+"blocks": {},
+"rank up to here": 6
+}
+},
+"e": {
+"copies": [
+11,
+8
+],
+"eaten": 2,
+"powers of Lambda, parity kept": [
+2,
+2,
+2,
+2,
+2,
+99,
+99,
+99
+],
+"powers of Lambda, parity broken": [
+1,
+1,
+1,
+1,
+1,
+2,
+3,
+3
+],
+"tree": {
+"rank": 0,
+"blocks": {},
+"rank up to here": 0
+},
+"P": {
+"rank": 5,
+"blocks": {
+"B2 C": [
+3,
+"E2^1 E2^1 E2^1"
+],
+"B2 P1": [
+3,
+"D2^1 E2^1 E2^1"
+],
+"B3 C": [
+3,
+"E2^1 E2^1 E2^1"
+],
+"B3 P1": [
+3,
+"D2^1 E2^1 E2^1"
+]
+},
+"rank up to here": 0
+},
+"u": {
+"rank": 5,
+"blocks": {
+"B2 D2": [
+2,
+"E2^1 E2^1"
+],
+"B3 D2": [
+2,
+"E2^1 E2^1"
+],
+"P1 C": [
+4,
+"B1^1 E2^1 E2^1 E2^1"
+],
+"P1 P1": [
+3,
+"E2^1 E2^1 E2^1"
+]
+},
+"rank up to here": 5
+},
+"v": {
+"rank": 5,
+"blocks": {
+"B1 C": [
+3,
+"E2^1 E2^1 E2^1"
+],
+"B1 P1": [
+3,
+"D2^1 E2^1 E2^1"
+],
+"P1 D2": [
+3,
+"B1^1 E2^1 E2^1"
+]
+},
+"rank up to here": 5
+},
+"u^2": {
+"rank": 3,
+"blocks": {
+"B1 D2": [
+2,
+"E2^1 E2^1"
+]
+},
+"rank up to here": 5
+},
+"u v": {
+"rank": 0,
+"blocks": {},
+"rank up to here": 5
+}
+},
+"L": {
+"copies": [
+25,
+22
+],
+"eaten": 1,
+"powers of Lambda, parity kept": [
+0,
+0,
+0,
+0,
+0,
+0,
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+4,
+4,
+4,
+99,
+99,
+99
+],
+"powers of Lambda, parity broken": [
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+1,
+1,
+1,
+1,
+1,
+2,
+3,
+3,
+3,
+4,
+4,
+4,
+4,
+4,
+4
+],
+"tree": {
+"rank": 6,
+"blocks": {
+"B2 B2": [
+4,
+"B1^1 E2^1 E2^1 E2^1"
+],
+"B2 B3": [
+4,
+"B1^1 E2^1 E2^1 E2^1"
+],
+"B3 B2": [
+4,
+"B1^1 E2^1 E2^1 E2^1"
+],
+"B3 B3": [
+4,
+"B1^1 E2^1 E2^1 E2^1"
+]
+},
+"rank up to here": 6
+},
+"P": {
+"rank": 11,
+"blocks": {
+"B2 C": [
+3,
+"E2^1 E2^1 E2^1"
+],
+"B2 P3": [
+3,
+"D2^1 E2^1 E2^1"
+],
+"B3 C": [
+3,
+"E2^1 E2^1 E2^1"
+],
+"B3 P3": [
+3,
+"D2^1 E2^1 E2^1"
+],
+"C B2": [
+3,
+"E2^1 E2^1 E2^1"
+],
+"C B3": [
+3,
+"E2^1 E2^1 E2^1"
+],
+"P3 B2": [
+5,
+"B1^1 B1^1 E2^1 E2^1 E2^1"
+],
+"P3 B3": [
+5,
+"B1^1 B1^1 E2^1 E2^1 E2^1"
+]
+},
+"rank up to here": 6
+},
+"u": {
+"rank": 19,
+"blocks": {
+"B1 B2": [
+4,
+"B1^1 E2^1 E2^1 E2^1"
+],
+"B1 B3": [
+4,
+"B1^1 E2^1 E2^1 E2^1"
+],
+"B2 B1": [
+4,
+"B1^1 E2^1 E2^1 E2^1"
+],
+"B2 D2": [
+2,
+"E2^1 E2^1"
+],
+"B3 B1": [
+4,
+"B1^1 E2^1 E2^1 E2^1"
+],
+"B3 D2": [
+2,
+"E2^1 E2^1"
+],
+"C C": [
+3,
+"D2^1 E2^1 E2^1"
+],
+"C P3": [
+3,
+"D2^1 D2^1 E2^1"
+],
+"D2 B2": [
+2,
+"E2^1 E2^1"
+],
+"D2 B3": [
+2,
+"E2^1 E2^1"
+],
+"P3 C": [
+4,
+"B1^1 E2^1 E2^1 E2^1"
+],
+"P3 P3": [
+3,
+"E2^1 E2^1 E2^1"
+]
+},
+"rank up to here": 19
+},
+"v": {
+"rank": 11,
+"blocks": {
+"B1 C": [
+3,
+"E2^1 E2^1 E2^1"
+],
+"B1 P3": [
+3,
+"D2^1 E2^1 E2^1"
+],
+"C B1": [
+3,
+"E2^1 E2^1 E2^1"
+],
+"C D2": [
+2,
+"D2^1 E2^1"
+],
+"D2 C": [
+2,
+"D2^1 E2^1"
+],
+"D2 P3": [
+2,
+"D2^1 D2^1"
+],
+"P3 B1": [
+5,
+"B1^1 B1^1 E2^1 E2^1 E2^1"
+],
+"P3 D2": [
+3,
+"B1^1 E2^1 E2^1"
+]
+},
+"rank up to here": 19
+},
+"u^2": {
+"rank": 9,
+"blocks": {
+"B1 B1": [
+4,
+"B1^1 E2^1 E2^1 E2^1"
+],
+"B1 D2": [
+2,
+"E2^1 E2^1"
+],
+"D2 B1": [
+2,
+"E2^1 E2^1"
+],
+"D2 D2": [
+4,
+"A^1 A^2 D2^1"
+]
+},
+"rank up to here": 19
+},
+"u v": {
+"rank": 0,
+"blocks": {},
+"rank up to here": 19
+}
+},
+"8": {
+"copies": [
+3,
+3
+],
+"eaten": 1,
+"powers of Lambda, parity kept": [
+4,
+4,
+4
+],
+"powers of Lambda, parity broken": [
+4,
+4,
+4
+],
+"tree": {
+"rank": 0,
+"blocks": {},
+"rank up to here": 0
+},
+"P": {
+"rank": 0,
+"blocks": {},
+"rank up to here": 0
+},
+"u": {
+"rank": 0,
+"blocks": {},
+"rank up to here": 0
+},
+"v": {
+"rank": 0,
+"blocks": {},
+"rank up to here": 0
+},
+"u^2": {
+"rank": 3,
+"blocks": {
+"A A": [
+4,
+"A^1 E2^1 E2^1 E2^1"
+]
+},
+"rank up to here": 3
+},
+"u v": {
+"rank": 0,
+"blocks": {},
+"rank up to here": 3
+}
+},
+"W": {
+"copies": [
+1,
+1
+],
+"eaten": 0,
+"powers of Lambda, parity kept": [
+2
+],
+"powers of Lambda, parity broken": [
+2
+],
+"tree": {
+"rank": 0,
+"blocks": {},
+"rank up to here": 0
+},
+"P": {
+"rank": 0,
+"blocks": {},
+"rank up to here": 0
+},
+"u": {
+"rank": 1,
+"blocks": {
+"P3 P3": [
+3,
+"E2^1 E2^1 E2^1"
+]
+},
+"rank up to here": 1
+},
+"v": {
+"rank": 0,
+"blocks": {},
+"rank up to here": 1
+},
+"u^2": {
+"rank": 0,
+"blocks": {},
+"rank up to here": 1
+},
+"u v": {
+"rank": 0,
+"blocks": {},
+"rank up to here": 1
+}
+}
+},
+"top": {
+"tree": {
+"D1 D3 B2": [
+2,
+"A^1 E2^1"
+],
+"D1 D3 B3": [
+2,
+"A^1 E2^1"
+]
+},
+"P": {
+"D1 F1 B2": [
+0,
+""
+],
+"D1 F1 B3": [
+0,
+""
+],
+"D1 D3 C": [
+5,
+"A^1 D2^1 E2^2 E2^1"
+],
+"D1 D3 P3": [
+5,
+"A^1 D2^1 D2^1 E2^2"
+],
+"F3 D3 B2": [
+0,
+""
+],
+"F3 D3 B3": [
+0,
+""
+]
+},
+"u": {
+"D1 F1 C": [
+3,
+"D2^1 E2^1 E2^1"
+],
+"D1 F1 P3": [
+3,
+"D2^1 D2^1 E2^1"
+],
+"D1 D3 B1": [
+2,
+"A^1 E2^1"
+],
+"D1 D3 D2": [
+4,
+"A^1 D2^1 E2^1 E2^1"
+],
+"F3 F1 B2": [
+4,
+"A^1 A^1 E2^1 E2^1"
+],
+"F3 F1 B3": [
+4,
+"A^1 A^1 E2^1 E2^1"
+],
+"F3 D3 C": [
+3,
+"D2^1 E2^1 E2^1"
+],
+"F3 D3 P3": [
+3,
+"D2^1 D2^1 E2^1"
+]
+},
+"v": {
+"D1 F1 B1": [
+0,
+""
+],
+"D1 F1 D2": [
+2,
+"D2^1 E2^1"
+],
+"F3 F1 C": [
+4,
+"A^1 A^1 D2^1 E2^1"
+],
+"F3 F1 P3": [
+4,
+"A^2 D2^1 D2^1"
+],
+"F3 D3 B1": [
+0,
+""
+],
+"F3 D3 D2": [
+2,
+"D2^1 E2^1"
+]
+},
+"u^2": {
+"F3 F1 B1": [
+4,
+"A^1 A^1 E2^1 E2^1"
+],
+"F3 F1 D2": [
+3,
+"A^2 D2^1"
+]
+},
+"u v": {}
+},
+"fields with hidden charge": [
+[
+"T3",
+[
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+1
+],
+1
+]
+],
+"odd neutrals": {
+"number": 28,
+"with u X X' (matching)": 28,
+"with X X'": 0,
+"X^4": [
+"C",
+"C",
+"C",
+"C",
+"C",
+"C",
+"P1",
+"P1",
+"P1",
+"P1",
+"F2",
+"F2",
+"F2",
+"F2",
+"F2",
+"F2",
+"F2",
+"F2",
+"F2",
+"P2",
+"P2",
+"P2",
+"P2",
+"P2",
+"P2",
+"P2",
+"P2",
+"P3"
+],
+"X1 X2 X3 X4 allowed for every X": true
+}
+}

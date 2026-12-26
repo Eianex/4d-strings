@@ -27718,7 +27718,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7550"]
-assumptions = ["a lower bound on the zeros; tested on the quartics of one content", "one code, one author"]
+assumptions = ["a lower bound on the zeros; tested on the quartics of one content", "one code, one author", "2026-12-26 (e): the implementation stops at 40 assignments of pictures without twist fields and does not see cancellations between pieces; coefficient_rule_pictures.symmetric does (R7972)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7550_r7556_exact_couplings_of_e16b8b00f3e2", "agents/opus-5.5-high/scripts/e16b_couplings.py", "agents/opus-5.5-high/scripts/e16b_couplings_count.py", "agents/opus-5.5-high/scripts/e16b_couplings_enum.c", "agents/opus-5.5-high/scripts/e16b_couplings_zeros.py", "agents/opus-5.5-high/data/e16b_couplings.json", "agents/opus-5.5-high/data/e16b_couplings_hypothesis.json", "agents/opus-5.5-high/data/e16b_couplings_zeros.json", "agents/opus-5.5-high/reports/e16b-couplings.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -28390,7 +28390,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7560"]
-assumptions = ["the argument of the rules is symbolic, its control numerical: 21 of 27 exact zero quartics found, no false zero, all with two twist fields", "for terms without twist fields (812 of the 830) and with untwisted legs no exact zero by integration exists in this content to compare with; a lower bound on the zeros", "applied row by row to the table built with the hidden-spin shortcut; exact-higher keeps the 830 and 905 and finds no new row to degree 8 that is zero by the rule (R7625)", "one code, one author"]
+assumptions = ["the argument of the rules is symbolic, its control numerical: 21 of 27 exact zero quartics found, no false zero, all with two twist fields", "for terms without twist fields (812 of the 830) and with untwisted legs no exact zero by integration exists in this content to compare with; a lower bound on the zeros", "applied row by row to the table built with the hidden-spin shortcut; exact-higher keeps the 830 and 905 and finds no new row to degree 8 that is zero by the rule (R7625)", "one code, one author", "2026-12-26 (e): the stronger zero rule of R7972 was not applied to this content"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7480_r7495_r7590_r7599_r7720_r7722_stored_scans", "agents/opus-5.5-high/scripts/b565_descent.py", "agents/opus-5.5-high/scripts/b565_descent_zeros.py", "agents/opus-5.5-high/scripts/e16b_couplings_zeros.py", "agents/opus-5.5-high/scripts/twist_phase.py", "agents/opus-5.5-high/scripts/twist_phase_apply.py", "agents/opus-5.5-high/scripts/twist_phase_five.py", "agents/opus-5.5-high/scripts/twist_phase_old.py", "agents/opus-5.5-high/scripts/twist_phase_run.py", "agents/opus-5.5-high/scripts/twist_phase_terms.py", "agents/opus-5.5-high/scripts/twist_phase_zeros.py", "agents/opus-5.5-high/data/b565_descent_cert_draw2000.json.gz", "agents/opus-5.5-high/data/b565_descent_check_draw2000.txt", "agents/opus-5.5-high/data/b565_descent_five.json", "agents/opus-5.5-high/data/b565_descent_jac_best.json", "agents/opus-5.5-high/data/b565_descent_jac_vacuum.json", "agents/opus-5.5-high/data/b565_descent_points.jsonl", "agents/opus-5.5-high/data/b565_descent_table_column1.json", "agents/opus-5.5-high/data/b565_descent_table_column2.json", "agents/opus-5.5-high/data/b565_descent_zeros.json", "agents/opus-5.5-high/data/twist_phase_2.json", "agents/opus-5.5-high/data/twist_phase_28.json", "agents/opus-5.5-high/data/twist_phase_e16b.json", "agents/opus-5.5-high/data/twist_phase_five.json", "agents/opus-5.5-high/data/twist_phase_five_check.json", "agents/opus-5.5-high/data/twist_phase_zeros.json", "agents/opus-5.5-high/reports/b565-descent.md", "agents/opus-5.5-high/reports/twist-phase.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -28647,14 +28647,14 @@ evidence = ["tests/test_e6_three_three_one.py::test_r7610_r7629_first_code_551d_
 
 [[result]]
 id = "R7623"
-title = "All 1126 exact coefficients lie on sign x Lambda^(k-3) x 2^(n/6) x 3^j; the form with j = 0 is false (49 quartics of B565D9970A05 carry 1/3); no simple lattice formula for n"
+title = "All 1126 exact coefficients lie on sign x Lambda^(k-3) x 2^(n/6) x 3^j; the form with j = 0 is false (49 quartics of B565D9970A05 carry 1/3); no simple lattice formula for n [2026-12-26 (e): not a general rule, R7971]"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = []
-assumptions = ["1126 of 1126; not proved with twist fields nor at five fields", "identification of the rationals of the Monte Carlo values (1/2, 1/3, 1/6, 9/16) is heuristic: ratios within 1.5 sigma", "one code, one author"]
+assumptions = ["1126 of 1126; not proved with twist fields nor at five fields", "identification of the rationals of the Monte Carlo values (1/2, 1/3, 1/6, 9/16) is heuristic: ratios within 1.5 sigma", "one code, one author", "2026-12-26 (e): NOT a general rule: two exact degree-5 values lie off the grid (R7971); the quartics with at most two twist fields do have a formula by a finite lattice sum (R7970)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7610_r7629_first_code_551d_and_exact_coefficients", "agents/opus-5.5-high/scripts/b565_descent.py", "agents/opus-5.5-high/scripts/b565_descent_zeros.py", "agents/opus-5.5-high/scripts/exact_higher_apply.py", "agents/opus-5.5-high/scripts/exact_higher_b565.py", "agents/opus-5.5-high/scripts/exact_higher_compare.py", "agents/opus-5.5-high/scripts/exact_higher_direct.py", "agents/opus-5.5-high/scripts/exact_higher_exchange.py", "agents/opus-5.5-high/scripts/exact_higher_masters.py", "agents/opus-5.5-high/scripts/exact_higher_structure.py", "agents/opus-5.5-high/scripts/exact_higher_table.py", "agents/opus-5.5-high/data/b565_descent_cert_draw2000.json.gz", "agents/opus-5.5-high/data/b565_descent_check_draw2000.txt", "agents/opus-5.5-high/data/b565_descent_five.json", "agents/opus-5.5-high/data/b565_descent_jac_best.json", "agents/opus-5.5-high/data/b565_descent_jac_vacuum.json", "agents/opus-5.5-high/data/b565_descent_points.jsonl", "agents/opus-5.5-high/data/b565_descent_table_column1.json", "agents/opus-5.5-high/data/b565_descent_table_column2.json", "agents/opus-5.5-high/data/b565_descent_zeros.json", "agents/opus-5.5-high/data/exact_higher_b565_five.json", "agents/opus-5.5-high/data/exact_higher_b565_six_masters.json", "agents/opus-5.5-high/data/exact_higher_b565_six_new.json", "agents/opus-5.5-high/data/exact_higher_b565_six_two.json", "agents/opus-5.5-high/data/exact_higher_carried_complete.jsonl", "agents/opus-5.5-high/data/exact_higher_carried_incomplete.jsonl", "agents/opus-5.5-high/data/exact_higher_compare_complete_table.json", "agents/opus-5.5-high/data/exact_higher_compare_incomplete_table.json", "agents/opus-5.5-high/data/exact_higher_direct_2.json", "agents/opus-5.5-high/data/exact_higher_exchange_2.json", "agents/opus-5.5-high/data/exact_higher_exchange_28.json", "agents/opus-5.5-high/data/exact_higher_exchange_b565.json", "agents/opus-5.5-high/data/exact_higher_exchange_e16b.json", "agents/opus-5.5-high/data/exact_higher_masters.json", "agents/opus-5.5-high/data/exact_higher_structure.json", "agents/opus-5.5-high/data/exact_higher_table_complete.json", "agents/opus-5.5-high/data/exact_higher_table_complete_values.json", "agents/opus-5.5-high/data/exact_higher_table_incomplete.json", "agents/opus-5.5-high/reports/b565-descent.md", "agents/opus-5.5-high/reports/exact-higher.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -28666,7 +28666,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = []
-assumptions = ["37 of 37 zeros confirmed, 139 of 176 exact zeros not seen by the rule", "24 of the 63 six-field masters do not converge in the chosen split", "one code, one author"]
+assumptions = ["37 of 37 zeros confirmed, 139 of 176 exact zeros not seen by the rule", "24 of the 63 six-field masters do not converge in the chosen split", "one code, one author", "2026-12-26 (e): the relabelling of the masters loses a sign for some terms (R7978); the four-field and five-field controls are not affected"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7610_r7629_first_code_551d_and_exact_coefficients", "agents/opus-5.5-high/scripts/b565_descent.py", "agents/opus-5.5-high/scripts/b565_descent_zeros.py", "agents/opus-5.5-high/scripts/exact_higher_apply.py", "agents/opus-5.5-high/scripts/exact_higher_b565.py", "agents/opus-5.5-high/scripts/exact_higher_compare.py", "agents/opus-5.5-high/scripts/exact_higher_direct.py", "agents/opus-5.5-high/scripts/exact_higher_exchange.py", "agents/opus-5.5-high/scripts/exact_higher_masters.py", "agents/opus-5.5-high/scripts/exact_higher_structure.py", "agents/opus-5.5-high/scripts/exact_higher_table.py", "agents/opus-5.5-high/data/b565_descent_cert_draw2000.json.gz", "agents/opus-5.5-high/data/b565_descent_check_draw2000.txt", "agents/opus-5.5-high/data/b565_descent_five.json", "agents/opus-5.5-high/data/b565_descent_jac_best.json", "agents/opus-5.5-high/data/b565_descent_jac_vacuum.json", "agents/opus-5.5-high/data/b565_descent_points.jsonl", "agents/opus-5.5-high/data/b565_descent_table_column1.json", "agents/opus-5.5-high/data/b565_descent_table_column2.json", "agents/opus-5.5-high/data/b565_descent_zeros.json", "agents/opus-5.5-high/data/exact_higher_b565_five.json", "agents/opus-5.5-high/data/exact_higher_b565_six_masters.json", "agents/opus-5.5-high/data/exact_higher_b565_six_new.json", "agents/opus-5.5-high/data/exact_higher_b565_six_two.json", "agents/opus-5.5-high/data/exact_higher_carried_complete.jsonl", "agents/opus-5.5-high/data/exact_higher_carried_incomplete.jsonl", "agents/opus-5.5-high/data/exact_higher_compare_complete_table.json", "agents/opus-5.5-high/data/exact_higher_compare_incomplete_table.json", "agents/opus-5.5-high/data/exact_higher_direct_2.json", "agents/opus-5.5-high/data/exact_higher_exchange_2.json", "agents/opus-5.5-high/data/exact_higher_exchange_28.json", "agents/opus-5.5-high/data/exact_higher_exchange_b565.json", "agents/opus-5.5-high/data/exact_higher_exchange_e16b.json", "agents/opus-5.5-high/data/exact_higher_masters.json", "agents/opus-5.5-high/data/exact_higher_structure.json", "agents/opus-5.5-high/data/exact_higher_table_complete.json", "agents/opus-5.5-high/data/exact_higher_table_complete_values.json", "agents/opus-5.5-high/data/exact_higher_table_incomplete.json", "agents/opus-5.5-high/reports/b565-descent.md", "agents/opus-5.5-high/reports/exact-higher.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -28690,7 +28690,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7625"]
-assumptions = ["degree 5 exact to 30 digits (gauge control 9e-16); degree 6 and two-twist terms by Monte Carlo, error at most 1 %; 30 zeros and 14 random in W; 138 zeros and 820 random among the mass terms", "oscillator twist states, four twist fields at five or six fields and six twist fields: no method", "one code, one author"]
+assumptions = ["degree 5 exact to 30 digits (gauge control 9e-16); degree 6 and two-twist terms by Monte Carlo, error at most 1 %; 30 zeros and 14 random in W; 138 zeros and 820 random among the mass terms", "oscillator twist states, four twist fields at five or six fields and six twist fields: no method", "one code, one author", "2026-12-26 (e): 18 zeros of tensors with repeated fields are not established and four values read as zero are not (R7978)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7610_r7629_first_code_551d_and_exact_coefficients", "agents/opus-5.5-high/scripts/b565_descent.py", "agents/opus-5.5-high/scripts/b565_descent_zeros.py", "agents/opus-5.5-high/scripts/exact_higher_apply.py", "agents/opus-5.5-high/scripts/exact_higher_b565.py", "agents/opus-5.5-high/scripts/exact_higher_compare.py", "agents/opus-5.5-high/scripts/exact_higher_direct.py", "agents/opus-5.5-high/scripts/exact_higher_exchange.py", "agents/opus-5.5-high/scripts/exact_higher_masters.py", "agents/opus-5.5-high/scripts/exact_higher_structure.py", "agents/opus-5.5-high/scripts/exact_higher_table.py", "agents/opus-5.5-high/data/b565_descent_cert_draw2000.json.gz", "agents/opus-5.5-high/data/b565_descent_check_draw2000.txt", "agents/opus-5.5-high/data/b565_descent_five.json", "agents/opus-5.5-high/data/b565_descent_jac_best.json", "agents/opus-5.5-high/data/b565_descent_jac_vacuum.json", "agents/opus-5.5-high/data/b565_descent_points.jsonl", "agents/opus-5.5-high/data/b565_descent_table_column1.json", "agents/opus-5.5-high/data/b565_descent_table_column2.json", "agents/opus-5.5-high/data/b565_descent_zeros.json", "agents/opus-5.5-high/data/exact_higher_b565_five.json", "agents/opus-5.5-high/data/exact_higher_b565_six_masters.json", "agents/opus-5.5-high/data/exact_higher_b565_six_new.json", "agents/opus-5.5-high/data/exact_higher_b565_six_two.json", "agents/opus-5.5-high/data/exact_higher_carried_complete.jsonl", "agents/opus-5.5-high/data/exact_higher_carried_incomplete.jsonl", "agents/opus-5.5-high/data/exact_higher_compare_complete_table.json", "agents/opus-5.5-high/data/exact_higher_compare_incomplete_table.json", "agents/opus-5.5-high/data/exact_higher_direct_2.json", "agents/opus-5.5-high/data/exact_higher_exchange_2.json", "agents/opus-5.5-high/data/exact_higher_exchange_28.json", "agents/opus-5.5-high/data/exact_higher_exchange_b565.json", "agents/opus-5.5-high/data/exact_higher_exchange_e16b.json", "agents/opus-5.5-high/data/exact_higher_masters.json", "agents/opus-5.5-high/data/exact_higher_structure.json", "agents/opus-5.5-high/data/exact_higher_table_complete.json", "agents/opus-5.5-high/data/exact_higher_table_complete_values.json", "agents/opus-5.5-high/data/exact_higher_table_incomplete.json", "agents/opus-5.5-high/reports/b565-descent.md", "agents/opus-5.5-high/reports/exact-higher.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -28726,7 +28726,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7626"]
-assumptions = ["three draws: an indication; what decides the light masses and the proton sits at degrees 8 to 10", "one code, one author"]
+assumptions = ["three draws: an indication; what decides the light masses and the proton sits at degrees 8 to 10", "one code, one author", "2026-12-26 (e): uses the coefficients of R7626, see R7978; not recomputed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7610_r7629_first_code_551d_and_exact_coefficients", "agents/opus-5.5-high/scripts/b565_descent.py", "agents/opus-5.5-high/scripts/b565_descent_zeros.py", "agents/opus-5.5-high/scripts/exact_higher_apply.py", "agents/opus-5.5-high/scripts/exact_higher_b565.py", "agents/opus-5.5-high/scripts/exact_higher_compare.py", "agents/opus-5.5-high/scripts/exact_higher_direct.py", "agents/opus-5.5-high/scripts/exact_higher_exchange.py", "agents/opus-5.5-high/scripts/exact_higher_masters.py", "agents/opus-5.5-high/scripts/exact_higher_structure.py", "agents/opus-5.5-high/scripts/exact_higher_table.py", "agents/opus-5.5-high/data/b565_descent_cert_draw2000.json.gz", "agents/opus-5.5-high/data/b565_descent_check_draw2000.txt", "agents/opus-5.5-high/data/b565_descent_five.json", "agents/opus-5.5-high/data/b565_descent_jac_best.json", "agents/opus-5.5-high/data/b565_descent_jac_vacuum.json", "agents/opus-5.5-high/data/b565_descent_points.jsonl", "agents/opus-5.5-high/data/b565_descent_table_column1.json", "agents/opus-5.5-high/data/b565_descent_table_column2.json", "agents/opus-5.5-high/data/b565_descent_zeros.json", "agents/opus-5.5-high/data/exact_higher_b565_five.json", "agents/opus-5.5-high/data/exact_higher_b565_six_masters.json", "agents/opus-5.5-high/data/exact_higher_b565_six_new.json", "agents/opus-5.5-high/data/exact_higher_b565_six_two.json", "agents/opus-5.5-high/data/exact_higher_carried_complete.jsonl", "agents/opus-5.5-high/data/exact_higher_carried_incomplete.jsonl", "agents/opus-5.5-high/data/exact_higher_compare_complete_table.json", "agents/opus-5.5-high/data/exact_higher_compare_incomplete_table.json", "agents/opus-5.5-high/data/exact_higher_direct_2.json", "agents/opus-5.5-high/data/exact_higher_exchange_2.json", "agents/opus-5.5-high/data/exact_higher_exchange_28.json", "agents/opus-5.5-high/data/exact_higher_exchange_b565.json", "agents/opus-5.5-high/data/exact_higher_exchange_e16b.json", "agents/opus-5.5-high/data/exact_higher_masters.json", "agents/opus-5.5-high/data/exact_higher_structure.json", "agents/opus-5.5-high/data/exact_higher_table_complete.json", "agents/opus-5.5-high/data/exact_higher_table_complete_values.json", "agents/opus-5.5-high/data/exact_higher_table_incomplete.json", "agents/opus-5.5-high/reports/b565-descent.md", "agents/opus-5.5-high/reports/exact-higher.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -29578,7 +29578,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R7650", "R7611"]
-assumptions = ["control on the 651 exact quartics: 0 false zeros, 21 found, 42 exact zeros the rule does not see (a lower bound on the zeros); degree 10 (2780 monomials) not swept", "one code, one author; Monte Carlo of one method without a second implementation", "the torus test is an own written argument, not formalised, and assumes generic coefficients term by term, which they are not entirely here", "repairs only switch fields off, up to 4; the search of supports with an R symmetry is incomplete and uses rules G, S, H, P (not N, I); ranks to all orders are matching bounds; orders above cut 7 are a trend", "2026-12-26 (b): CAVEAT: the level-sum rule is checked by integration only at degree 4 (and against the exact quartics); its zeros of degree 7 and 8 are untested by integration. In 0D0A9B9832EE eight degree-6 zeros of the picture rule have no correlator piece in any ordering (R7807) and four degree-6 coefficients that no rule calls zero are compatible with zero (R7808): unpredicted zeros may exist"]
+assumptions = ["control on the 651 exact quartics: 0 false zeros, 21 found, 42 exact zeros the rule does not see (a lower bound on the zeros); degree 10 (2780 monomials) not swept", "one code, one author; Monte Carlo of one method without a second implementation", "the torus test is an own written argument, not formalised, and assumes generic coefficients term by term, which they are not entirely here", "repairs only switch fields off, up to 4; the search of supports with an R symmetry is incomplete and uses rules G, S, H, P (not N, I); ranks to all orders are matching bounds; orders above cut 7 are a trend", "2026-12-26 (b): CAVEAT: the level-sum rule is checked by integration only at degree 4 (and against the exact quartics); its zeros of degree 7 and 8 are untested by integration. In 0D0A9B9832EE eight degree-6 zeros of the picture rule have no correlator piece in any ordering (R7807) and four degree-6 coefficients that no rule calls zero are compatible with zero (R7808): unpredicted zeros may exist", "2026-12-26 (e): its zeros with four twist fields are still untested by integration; R7977 has the other degree-8 term of the support"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7630_r7798_stored_data_of_integration_16", "agents/opus-5.5-high/scripts/structure_551d.py", "agents/opus-5.5-high/scripts/structure_551d_five_high.py", "agents/opus-5.5-high/scripts/structure_551d_five_list.py", "agents/opus-5.5-high/scripts/structure_551d_zeros5.py", "agents/opus-5.5-high/data/structure_551d_approx.json", "agents/opus-5.5-high/data/structure_551d_balance.json", "agents/opus-5.5-high/data/structure_551d_coeffs.json", "agents/opus-5.5-high/data/structure_551d_computed.json", "agents/opus-5.5-high/data/structure_551d_decisive.json", "agents/opus-5.5-high/data/structure_551d_decisive_zeros.json", "agents/opus-5.5-high/data/structure_551d_degree5.json", "agents/opus-5.5-high/data/structure_551d_degree5_high.json", "agents/opus-5.5-high/data/structure_551d_orders.json", "agents/opus-5.5-high/data/structure_551d_residual.json", "agents/opus-5.5-high/data/structure_551d_rsym.json", "agents/opus-5.5-high/data/structure_551d_textures.json", "agents/opus-5.5-high/data/structure_551d_zeros.json", "agents/opus-5.5-high/reports/551d-structure.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -29590,7 +29590,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R7611", "R7615"]
-assumptions = ["CORRECTS R7615, R7648, R7745 and their dependents: with the computed value the F equation of the off field (0,5) has the single term (69,0)(112,0) with exact coefficient -1 up to degree 7 and forces (112,0) or (69,0) off; the stored point balanced it with a drawn coefficient 0.467 - 1.295i", "that the tenth coefficient is exactly zero is a conjecture; no rule of ours explains it; control partner 2.806 +- 0.001", "Monte Carlo, 4 x 2e7 samples for the small one, errors 0.005 to 0.009 for the others", "one code, one author; Monte Carlo of one method without a second implementation", "the torus test is an own written argument, not formalised, and assumes generic coefficients term by term, which they are not entirely here", "repairs only switch fields off, up to 4; the search of supports with an R symmetry is incomplete and uses rules G, S, H, P (not N, I); ranks to all orders are matching bounds; orders above cut 7 are a trend"]
+assumptions = ["CORRECTS R7615, R7648, R7745 and their dependents: with the computed value the F equation of the off field (0,5) has the single term (69,0)(112,0) with exact coefficient -1 up to degree 7 and forces (112,0) or (69,0) off; the stored point balanced it with a drawn coefficient 0.467 - 1.295i", "that the tenth coefficient is exactly zero is a conjecture; no rule of ours explains it; control partner 2.806 +- 0.001", "Monte Carlo, 4 x 2e7 samples for the small one, errors 0.005 to 0.009 for the others", "one code, one author; Monte Carlo of one method without a second implementation", "the torus test is an own written argument, not formalised, and assumes generic coefficients term by term, which they are not entirely here", "repairs only switch fields off, up to 4; the search of supports with an R symmetry is incomplete and uses rules G, S, H, P (not N, I); ranks to all orders are matching bounds; orders above cut 7 are a trend", "2026-12-26 (e): the zero of degree 5 is now exact (R7972); nine values known to ten digits (R7971)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7630_r7798_stored_data_of_integration_16", "agents/opus-5.5-high/scripts/structure_551d.py", "agents/opus-5.5-high/scripts/structure_551d_five_high.py", "agents/opus-5.5-high/scripts/structure_551d_five_list.py", "agents/opus-5.5-high/scripts/structure_551d_zeros5.py", "agents/opus-5.5-high/data/structure_551d_approx.json", "agents/opus-5.5-high/data/structure_551d_balance.json", "agents/opus-5.5-high/data/structure_551d_coeffs.json", "agents/opus-5.5-high/data/structure_551d_computed.json", "agents/opus-5.5-high/data/structure_551d_decisive.json", "agents/opus-5.5-high/data/structure_551d_decisive_zeros.json", "agents/opus-5.5-high/data/structure_551d_degree5.json", "agents/opus-5.5-high/data/structure_551d_degree5_high.json", "agents/opus-5.5-high/data/structure_551d_orders.json", "agents/opus-5.5-high/data/structure_551d_residual.json", "agents/opus-5.5-high/data/structure_551d_rsym.json", "agents/opus-5.5-high/data/structure_551d_textures.json", "agents/opus-5.5-high/data/structure_551d_zeros.json", "agents/opus-5.5-high/reports/551d-structure.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -30298,7 +30298,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R7680", "R7681", "R7672"]
-assumptions = ["joint descent of 900 s, 20 real flat directions that are not gauge, largest vev 0.357", "stable at +-2 sigma of the degree-5 coefficients (moved at most 0.001); a zero on the same support in 6 of 6 further W draws, double precision only, not certified", "the stored xi has three entries of 1e-17 instead of 0: a solver can report false zeros with vevs of 1e-9; D terms use the integer charges", "LABEL: W real to degree 5 (ten computed degree-5 coefficients, the null one at zero, 76 level-sum zeros out); W of degree 6 and more and the mass and Yukawa terms of total degree 5 and more are DRAWN (law A moduli 0.5 to 1.5, law B log-uniform 1/3 to 3), except the octet and W3 term", "one code and one author; the certificate is mpmath only (80 digits): the 113-bit code fine/sharp cannot be used on a branch with an unbroken U(1); no second code for the certificate itself (the sister's evaluator reads it with V = 2.7e-93, R7813)", "Monte Carlo of one method; canonical Kahler; supersymmetry broken by hand with m_S; convergence of the series not shown; the tenth degree-5 coefficient is zero within the error, not proved zero; the level-sum zero rule is untested by integration above degree 4 (R7807, R7808)", "cuts against the criteria: massless threshold 1e-40; secondary points with 8 to 12 multiprecision draws; R-symmetric supports not tried; two process slips (two runs overlapped for minutes; a kill by pattern hit the agent's own chain)", "2026-12-26 (c): supports where F vanishes by symmetry instead of by cancellation have now been searched: none keeps every pair massive at every order (R7901)", "2026-12-26 (d): the 20 real flat directions are confirmed (R7932); a certified zero of the same support that passes checks 3 to 13 for one filling of the coefficients is R7933, and its continuation to degree 8 is R7935"]
+assumptions = ["joint descent of 900 s, 20 real flat directions that are not gauge, largest vev 0.357", "stable at +-2 sigma of the degree-5 coefficients (moved at most 0.001); a zero on the same support in 6 of 6 further W draws, double precision only, not certified", "the stored xi has three entries of 1e-17 instead of 0: a solver can report false zeros with vevs of 1e-9; D terms use the integer charges", "LABEL: W real to degree 5 (ten computed degree-5 coefficients, the null one at zero, 76 level-sum zeros out); W of degree 6 and more and the mass and Yukawa terms of total degree 5 and more are DRAWN (law A moduli 0.5 to 1.5, law B log-uniform 1/3 to 3), except the octet and W3 term", "one code and one author; the certificate is mpmath only (80 digits): the 113-bit code fine/sharp cannot be used on a branch with an unbroken U(1); no second code for the certificate itself (the sister's evaluator reads it with V = 2.7e-93, R7813)", "Monte Carlo of one method; canonical Kahler; supersymmetry broken by hand with m_S; convergence of the series not shown; the tenth degree-5 coefficient is zero within the error, not proved zero; the level-sum zero rule is untested by integration above degree 4 (R7807, R7808)", "cuts against the criteria: massless threshold 1e-40; secondary points with 8 to 12 multiprecision draws; R-symmetric supports not tried; two process slips (two runs overlapped for minutes; a kill by pattern hit the agent's own chain)", "2026-12-26 (c): supports where F vanishes by symmetry instead of by cancellation have now been searched: none keeps every pair massive at every order (R7901)", "2026-12-26 (d): the 20 real flat directions are confirmed (R7932); a certified zero of the same support that passes checks 3 to 13 for one filling of the coefficients is R7933, and its continuation to degree 8 is R7935", "2026-12-26 (e): 19 further exact zeros of W to degree 8 and 19 closed degree-6 values are known (R7973, R7975); none of the zeros enters the F equations of this support; the counts were not recomputed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7680_r7916_stored_data_of_integration_17", "agents/opus-5.5-high/scripts/real_551d.py", "agents/opus-5.5-high/scripts/real_551d_mp.py", "agents/opus-5.5-high/scripts/real_551d_clean.py", "agents/opus-5.5-high/scripts/real_551d_ranks.py", "agents/opus-5.5-high/scripts/real_551d_six.py", "agents/opus-5.5-high/scripts/real_551d_u1.py", "agents/opus-5.5-high/data/real_551d_cert_Z0_A0_degree7.json.gz", "agents/opus-5.5-high/data/real_551d_cert_Z0_A0_degree8.json.gz", "agents/opus-5.5-high/data/real_551d_cert_Zplus_A0_degree7.json.gz", "agents/opus-5.5-high/data/real_551d_cert_Zminus_A0_degree7.json.gz", "agents/opus-5.5-high/data/real_551d_cert_D0_A0_degree7.json.gz", "agents/opus-5.5-high/data/real_551d_checks_69_Z0_A0.json", "agents/opus-5.5-high/data/real_551d_checks_69_Z0_A0_six.json", "agents/opus-5.5-high/data/real_551d_checks_112_Z0_A0.json", "agents/opus-5.5-high/data/real_551d_checks_69_Z0_A0_degree8_support_six.json", "agents/opus-5.5-high/data/real_551d_checks_old_D0_A0.json", "agents/opus-5.5-high/data/real_551d_ranks.json", "agents/opus-5.5-high/data/real_551d_six.json", "agents/opus-5.5-high/data/real_551d_u1.json", "agents/opus-5.5-high/data/real_551d_clean.json", "agents/opus-5.5-high/data/real_551d_support_degree8.jsonl", "agents/opus-5.5-high/data/real_551d_support_degree10.jsonl", "agents/opus-5.5-high/data/real_551d_support_draws.jsonl", "agents/opus-5.5-high/reports/551d-real.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -30310,7 +30310,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R7682"]
-assumptions = ["chosen: string coupling, m_S, electroweak adjustment, octet mass, W3 mass; apart and not added: 20 flat directions used by the descent and the discrete choices (branch (69,0), draw A0, variant Z0)", "20 multiprecision draws per law, 200 in double precision (6 % and 9.5 %); 12 or 13 never", "neutrinos fail in 20 of 20: 5 N massless (4 exact), Dirac state of 1700 to 4400 eV (law A), 1160 to 8300 (law B); the electron is massless at order 7 (e/tau = 1e-91)", "mu at most m_S is a product of the descent, not robust: at +-2 sigma check 3 goes from 40 % to 0 %", "y_t = 0.891; charm/top 2.4e-4; up/top 1.5e-7; bottom/top 0.011; tau/bottom 0.13", "the neutral count was redone sector by sector with the eaten directions removed by the sister (R7827, R7828): four protected N and a fifth massless only to this order", "LABEL: W real to degree 5 (ten computed degree-5 coefficients, the null one at zero, 76 level-sum zeros out); W of degree 6 and more and the mass and Yukawa terms of total degree 5 and more are DRAWN (law A moduli 0.5 to 1.5, law B log-uniform 1/3 to 3), except the octet and W3 term", "one code and one author; the certificate is mpmath only (80 digits): the 113-bit code fine/sharp cannot be used on a branch with an unbroken U(1); no second code for the certificate itself (the sister's evaluator reads it with V = 2.7e-93, R7813)", "Monte Carlo of one method; canonical Kahler; supersymmetry broken by hand with m_S; convergence of the series not shown; the tenth degree-5 coefficient is zero within the error, not proved zero; the level-sum zero rule is untested by integration above degree 4 (R7807, R7808)", "cuts against the criteria: massless threshold 1e-40; secondary points with 8 to 12 multiprecision draws; R-symmetric supports not tried; two process slips (two runs overlapped for minutes; a kill by pattern hit the agent's own chain)", "2026-12-26 (c): with the eaten directions removed the first code gives five massless N and a Dirac neutrino of 1200 to 6600 eV (R7905), instead of 1700 to 4400; the item still fails"]
+assumptions = ["chosen: string coupling, m_S, electroweak adjustment, octet mass, W3 mass; apart and not added: 20 flat directions used by the descent and the discrete choices (branch (69,0), draw A0, variant Z0)", "20 multiprecision draws per law, 200 in double precision (6 % and 9.5 %); 12 or 13 never", "neutrinos fail in 20 of 20: 5 N massless (4 exact), Dirac state of 1700 to 4400 eV (law A), 1160 to 8300 (law B); the electron is massless at order 7 (e/tau = 1e-91)", "mu at most m_S is a product of the descent, not robust: at +-2 sigma check 3 goes from 40 % to 0 %", "y_t = 0.891; charm/top 2.4e-4; up/top 1.5e-7; bottom/top 0.011; tau/bottom 0.13", "the neutral count was redone sector by sector with the eaten directions removed by the sister (R7827, R7828): four protected N and a fifth massless only to this order", "LABEL: W real to degree 5 (ten computed degree-5 coefficients, the null one at zero, 76 level-sum zeros out); W of degree 6 and more and the mass and Yukawa terms of total degree 5 and more are DRAWN (law A moduli 0.5 to 1.5, law B log-uniform 1/3 to 3), except the octet and W3 term", "one code and one author; the certificate is mpmath only (80 digits): the 113-bit code fine/sharp cannot be used on a branch with an unbroken U(1); no second code for the certificate itself (the sister's evaluator reads it with V = 2.7e-93, R7813)", "Monte Carlo of one method; canonical Kahler; supersymmetry broken by hand with m_S; convergence of the series not shown; the tenth degree-5 coefficient is zero within the error, not proved zero; the level-sum zero rule is untested by integration above degree 4 (R7807, R7808)", "cuts against the criteria: massless threshold 1e-40; secondary points with 8 to 12 multiprecision draws; R-symmetric supports not tried; two process slips (two runs overlapped for minutes; a kill by pattern hit the agent's own chain)", "2026-12-26 (c): with the eaten directions removed the first code gives five massless N and a Dirac neutrino of 1200 to 6600 eV (R7905), instead of 1700 to 4400; the item still fails", "2026-12-26 (e): 19 further exact zeros of W to degree 8 and 19 closed degree-6 values are known (R7973, R7975); none of the zeros enters the F equations of this support; the counts were not recomputed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7680_r7916_stored_data_of_integration_17", "agents/opus-5.5-high/scripts/real_551d.py", "agents/opus-5.5-high/scripts/real_551d_mp.py", "agents/opus-5.5-high/scripts/real_551d_clean.py", "agents/opus-5.5-high/scripts/real_551d_ranks.py", "agents/opus-5.5-high/scripts/real_551d_six.py", "agents/opus-5.5-high/scripts/real_551d_u1.py", "agents/opus-5.5-high/data/real_551d_cert_Z0_A0_degree7.json.gz", "agents/opus-5.5-high/data/real_551d_cert_Z0_A0_degree8.json.gz", "agents/opus-5.5-high/data/real_551d_cert_Zplus_A0_degree7.json.gz", "agents/opus-5.5-high/data/real_551d_cert_Zminus_A0_degree7.json.gz", "agents/opus-5.5-high/data/real_551d_cert_D0_A0_degree7.json.gz", "agents/opus-5.5-high/data/real_551d_checks_69_Z0_A0.json", "agents/opus-5.5-high/data/real_551d_checks_69_Z0_A0_six.json", "agents/opus-5.5-high/data/real_551d_checks_112_Z0_A0.json", "agents/opus-5.5-high/data/real_551d_checks_69_Z0_A0_degree8_support_six.json", "agents/opus-5.5-high/data/real_551d_checks_old_D0_A0.json", "agents/opus-5.5-high/data/real_551d_ranks.json", "agents/opus-5.5-high/data/real_551d_six.json", "agents/opus-5.5-high/data/real_551d_u1.json", "agents/opus-5.5-high/data/real_551d_clean.json", "agents/opus-5.5-high/data/real_551d_support_degree8.jsonl", "agents/opus-5.5-high/data/real_551d_support_degree10.jsonl", "agents/opus-5.5-high/data/real_551d_support_draws.jsonl", "agents/opus-5.5-high/reports/551d-real.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -30358,7 +30358,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R7682", "R7685"]
-assumptions = ["V = 2.9e-161, 32 fields; W3 and octet keep their mass; no own descent at degree 8 (a short one lowered the cost from 22.8 to 15.6, log only, not certified)", "fails proton dimension 5 (asks m_S at least 1e13), dimension 6, up/top 2.5e-9 and neutrinos; the Dirac coupling to the four protected N is exactly zero there and the seesaw gives 0.001 to 0.005 eV (alternative reading of check 13, heuristic, not added)", "LABEL: W real to degree 5 (ten computed degree-5 coefficients, the null one at zero, 76 level-sum zeros out); W of degree 6 and more and the mass and Yukawa terms of total degree 5 and more are DRAWN (law A moduli 0.5 to 1.5, law B log-uniform 1/3 to 3), except the octet and W3 term", "one code and one author; the certificate is mpmath only (80 digits): the 113-bit code fine/sharp cannot be used on a branch with an unbroken U(1); no second code for the certificate itself (the sister's evaluator reads it with V = 2.7e-93, R7813)", "Monte Carlo of one method; canonical Kahler; supersymmetry broken by hand with m_S; convergence of the series not shown; the tenth degree-5 coefficient is zero within the error, not proved zero; the level-sum zero rule is untested by integration above degree 4 (R7807, R7808)", "cuts against the criteria: massless threshold 1e-40; secondary points with 8 to 12 multiprecision draws; R-symmetric supports not tried; two process slips (two runs overlapped for minutes; a kill by pattern hit the agent's own chain)"]
+assumptions = ["V = 2.9e-161, 32 fields; W3 and octet keep their mass; no own descent at degree 8 (a short one lowered the cost from 22.8 to 15.6, log only, not certified)", "fails proton dimension 5 (asks m_S at least 1e13), dimension 6, up/top 2.5e-9 and neutrinos; the Dirac coupling to the four protected N is exactly zero there and the seesaw gives 0.001 to 0.005 eV (alternative reading of check 13, heuristic, not added)", "LABEL: W real to degree 5 (ten computed degree-5 coefficients, the null one at zero, 76 level-sum zeros out); W of degree 6 and more and the mass and Yukawa terms of total degree 5 and more are DRAWN (law A moduli 0.5 to 1.5, law B log-uniform 1/3 to 3), except the octet and W3 term", "one code and one author; the certificate is mpmath only (80 digits): the 113-bit code fine/sharp cannot be used on a branch with an unbroken U(1); no second code for the certificate itself (the sister's evaluator reads it with V = 2.7e-93, R7813)", "Monte Carlo of one method; canonical Kahler; supersymmetry broken by hand with m_S; convergence of the series not shown; the tenth degree-5 coefficient is zero within the error, not proved zero; the level-sum zero rule is untested by integration above degree 4 (R7807, R7808)", "cuts against the criteria: massless threshold 1e-40; secondary points with 8 to 12 multiprecision draws; R-symmetric supports not tried; two process slips (two runs overlapped for minutes; a kill by pattern hit the agent's own chain)", "2026-12-26 (e): 19 further exact zeros of W to degree 8 and 19 closed degree-6 values are known (R7973, R7975); none of the zeros enters the F equations of this support; the counts were not recomputed"]
 evidence = ["agents/opus-5.5-high/scripts/real_551d.py", "agents/opus-5.5-high/scripts/real_551d_mp.py", "agents/opus-5.5-high/scripts/real_551d_clean.py", "agents/opus-5.5-high/scripts/real_551d_ranks.py", "agents/opus-5.5-high/scripts/real_551d_six.py", "agents/opus-5.5-high/scripts/real_551d_u1.py", "agents/opus-5.5-high/data/real_551d_cert_Z0_A0_degree7.json.gz", "agents/opus-5.5-high/data/real_551d_cert_Z0_A0_degree8.json.gz", "agents/opus-5.5-high/data/real_551d_cert_Zplus_A0_degree7.json.gz", "agents/opus-5.5-high/data/real_551d_cert_Zminus_A0_degree7.json.gz", "agents/opus-5.5-high/data/real_551d_cert_D0_A0_degree7.json.gz", "agents/opus-5.5-high/data/real_551d_checks_69_Z0_A0.json", "agents/opus-5.5-high/data/real_551d_checks_69_Z0_A0_six.json", "agents/opus-5.5-high/data/real_551d_checks_112_Z0_A0.json", "agents/opus-5.5-high/data/real_551d_checks_69_Z0_A0_degree8_support_six.json", "agents/opus-5.5-high/data/real_551d_checks_old_D0_A0.json", "agents/opus-5.5-high/data/real_551d_ranks.json", "agents/opus-5.5-high/data/real_551d_six.json", "agents/opus-5.5-high/data/real_551d_u1.json", "agents/opus-5.5-high/data/real_551d_clean.json", "agents/opus-5.5-high/data/real_551d_support_degree8.jsonl", "agents/opus-5.5-high/data/real_551d_support_degree10.jsonl", "agents/opus-5.5-high/data/real_551d_support_draws.jsonl", "agents/opus-5.5-high/reports/551d-real.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -30502,7 +30502,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R7778", "R7624"]
-assumptions = ["the validity of the rule above degree 5 is heuristic; its application is numerical; 0 false zeros at degree 4", "the second code finds that 145 of the 228 need no picture rule (forbidden by its rule N) and 83 rest on it (R7801)", "LABEL: W real to degree 5 in both characters (0D0A9B9832EE character 41 has no degree-5 monomial; 0EF54B38C4FD character 16 has six); above it 197 and 500 monomials of degree 6 to 8 stay DRAWN, degree 9 entirely", "one code (first code of the other session); the point of 0D0A9B9832EE is rechecked by a second code in R7800-R7812, that of 0EF54B38C4FD is not", "validity of the picture zero rule above degree 5 is a physical argument, checked by integration at degree 4 (and at degree 5 in content 28, R7624); without it the point of 0D0A9B9832EE is still a zero but loses 3 vevs", "the control against the published table of E16B8B00F3E2 could only be done on moduli as multisets: field numbering is not reproducible between runs; the phase convention for matter entries with charged fields is argued, not checked", "forces and proton: one loop, grid, no string thresholds, proton as an upper bound; one W draw per law; other characters not computed"]
+assumptions = ["the validity of the rule above degree 5 is heuristic; its application is numerical; 0 false zeros at degree 4", "the second code finds that 145 of the 228 need no picture rule (forbidden by its rule N) and 83 rest on it (R7801)", "LABEL: W real to degree 5 in both characters (0D0A9B9832EE character 41 has no degree-5 monomial; 0EF54B38C4FD character 16 has six); above it 197 and 500 monomials of degree 6 to 8 stay DRAWN, degree 9 entirely", "one code (first code of the other session); the point of 0D0A9B9832EE is rechecked by a second code in R7800-R7812, that of 0EF54B38C4FD is not", "validity of the picture zero rule above degree 5 is a physical argument, checked by integration at degree 4 (and at degree 5 in content 28, R7624); without it the point of 0D0A9B9832EE is still a zero but loses 3 vevs", "the control against the published table of E16B8B00F3E2 could only be done on moduli as multisets: field numbering is not reproducible between runs; the phase convention for matter entries with charged fields is argued, not checked", "forces and proton: one loop, grid, no string thresholds, proton as an upper bound; one W draw per law; other characters not computed", "2026-12-26 (e): 54 of the 197 drawn coefficients of 0D0A9B9832EE are exactly zero (R7973), so 143 stay unknown; the new rule was not run on 0EF54B38C4FD"]
 evidence = ["agents/opus-5.5-high/scripts/real_w.py", "agents/opus-5.5-high/scripts/real_w_five.py", "agents/opus-5.5-high/scripts/real_w_map.py", "agents/opus-5.5-high/scripts/real_w_point.py", "agents/opus-5.5-high/data/real_w_0D0A9B9832EE.json", "agents/opus-5.5-high/data/real_w_0EF54B38C4FD.json", "agents/opus-5.5-high/data/real_w_0EF54B38C4FD_five16.json", "agents/opus-5.5-high/data/real_w_0D0A9B9832EE_zeros41.json", "agents/opus-5.5-high/data/real_w_0EF54B38C4FD_zeros16.json", "agents/opus-5.5-high/data/real_w_0D0A9B9832EE_carry.jsonl", "agents/opus-5.5-high/data/real_w_0EF54B38C4FD_carry.jsonl", "agents/opus-5.5-high/data/real_w_0D0A9B9832EE_carryB.jsonl", "agents/opus-5.5-high/data/real_w_0EF54B38C4FD_carryB.jsonl", "agents/opus-5.5-high/data/real_w_0D0A9B9832EE_carry_norule.jsonl", "agents/opus-5.5-high/data/real_w_0D0A9B9832EE_search.jsonl", "agents/opus-5.5-high/data/real_w_0EF54B38C4FD_search.jsonl", "agents/opus-5.5-high/data/real_w_checks_A.jsonl", "agents/opus-5.5-high/data/real_w_checks_B.jsonl", "agents/opus-5.5-high/data/real_w_blocks.jsonl", "agents/opus-5.5-high/data/real_w_neutrinos.jsonl", "agents/opus-5.5-high/data/real_w_cont.jsonl", "agents/opus-5.5-high/reports/local-real-w.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -30514,7 +30514,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R7779", "R7737"]
-assumptions = ["CORRECTS R7737: its four true zeros were zeros of the drawn W", "homotopy in 10 steps, certificate at 90 digits, V 1e-62 (linear convergence, full Newton in mpmath)", "LABEL: W real to degree 5 in both characters (0D0A9B9832EE character 41 has no degree-5 monomial; 0EF54B38C4FD character 16 has six); above it 197 and 500 monomials of degree 6 to 8 stay DRAWN, degree 9 entirely", "one code (first code of the other session); the point of 0D0A9B9832EE is rechecked by a second code in R7800-R7812, that of 0EF54B38C4FD is not", "validity of the picture zero rule above degree 5 is a physical argument, checked by integration at degree 4 (and at degree 5 in content 28, R7624); without it the point of 0D0A9B9832EE is still a zero but loses 3 vevs", "the control against the published table of E16B8B00F3E2 could only be done on moduli as multisets: field numbering is not reproducible between runs; the phase convention for matter entries with charged fields is argued, not checked", "forces and proton: one loop, grid, no string thresholds, proton as an upper bound; one W draw per law; other characters not computed"]
+assumptions = ["CORRECTS R7737: its four true zeros were zeros of the drawn W", "homotopy in 10 steps, certificate at 90 digits, V 1e-62 (linear convergence, full Newton in mpmath)", "LABEL: W real to degree 5 in both characters (0D0A9B9832EE character 41 has no degree-5 monomial; 0EF54B38C4FD character 16 has six); above it 197 and 500 monomials of degree 6 to 8 stay DRAWN, degree 9 entirely", "one code (first code of the other session); the point of 0D0A9B9832EE is rechecked by a second code in R7800-R7812, that of 0EF54B38C4FD is not", "validity of the picture zero rule above degree 5 is a physical argument, checked by integration at degree 4 (and at degree 5 in content 28, R7624); without it the point of 0D0A9B9832EE is still a zero but loses 3 vevs", "the control against the published table of E16B8B00F3E2 could only be done on moduli as multisets: field numbering is not reproducible between runs; the phase convention for matter entries with charged fields is argued, not checked", "forces and proton: one loop, grid, no string thresholds, proton as an upper bound; one W draw per law; other characters not computed", "2026-12-26 (e): the point of 0D0A9B9832EE was solved with 54 coefficients drawn that are exactly zero (R7973): SUSPENDED until it is solved again; the calculation stands for the W that was used"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7680_r7916_stored_data_of_integration_17", "agents/opus-5.5-high/scripts/real_w.py", "agents/opus-5.5-high/scripts/real_w_five.py", "agents/opus-5.5-high/scripts/real_w_map.py", "agents/opus-5.5-high/scripts/real_w_point.py", "agents/opus-5.5-high/data/real_w_0D0A9B9832EE.json", "agents/opus-5.5-high/data/real_w_0EF54B38C4FD.json", "agents/opus-5.5-high/data/real_w_0EF54B38C4FD_five16.json", "agents/opus-5.5-high/data/real_w_0D0A9B9832EE_zeros41.json", "agents/opus-5.5-high/data/real_w_0EF54B38C4FD_zeros16.json", "agents/opus-5.5-high/data/real_w_0D0A9B9832EE_carry.jsonl", "agents/opus-5.5-high/data/real_w_0EF54B38C4FD_carry.jsonl", "agents/opus-5.5-high/data/real_w_0D0A9B9832EE_carryB.jsonl", "agents/opus-5.5-high/data/real_w_0EF54B38C4FD_carryB.jsonl", "agents/opus-5.5-high/data/real_w_0D0A9B9832EE_carry_norule.jsonl", "agents/opus-5.5-high/data/real_w_0D0A9B9832EE_search.jsonl", "agents/opus-5.5-high/data/real_w_0EF54B38C4FD_search.jsonl", "agents/opus-5.5-high/data/real_w_checks_A.jsonl", "agents/opus-5.5-high/data/real_w_checks_B.jsonl", "agents/opus-5.5-high/data/real_w_blocks.jsonl", "agents/opus-5.5-high/data/real_w_neutrinos.jsonl", "agents/opus-5.5-high/data/real_w_cont.jsonl", "agents/opus-5.5-high/reports/local-real-w.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -30531,14 +30531,14 @@ evidence = ["agents/opus-5.5-high/scripts/real_w.py", "agents/opus-5.5-high/scri
 
 [[result]]
 id = "R7782"
-title = "Best point of 0D0A9B9832EE on the real W: 8 to 9 of the 13 checks with 7 chosen numbers and 20 flat directions; fails forces, up rank 2 and neutrinos"
+title = "Best point of 0D0A9B9832EE on the real W: 8 to 9 of the 13 checks with 7 chosen numbers and 20 flat directions; fails forces, up rank 2 and neutrinos [2026-12-26 (e): suspended, 54 of the drawn coefficients are exactly zero, R7973]"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R7780"]
-assumptions = ["zero and masses numerical; forces and proton heuristic", "chosen: masses of one u, one d and one e pair, a tuned mu, and the 3 common numbers", "confirmed by a second code as 7 against 8 to 9 (R7812); the reason of the neutrino failure differs between the codes (R7811)", "LABEL: W real to degree 5 in both characters (0D0A9B9832EE character 41 has no degree-5 monomial; 0EF54B38C4FD character 16 has six); above it 197 and 500 monomials of degree 6 to 8 stay DRAWN, degree 9 entirely", "one code (first code of the other session); the point of 0D0A9B9832EE is rechecked by a second code in R7800-R7812, that of 0EF54B38C4FD is not", "validity of the picture zero rule above degree 5 is a physical argument, checked by integration at degree 4 (and at degree 5 in content 28, R7624); without it the point of 0D0A9B9832EE is still a zero but loses 3 vevs", "the control against the published table of E16B8B00F3E2 could only be done on moduli as multisets: field numbering is not reproducible between runs; the phase convention for matter entries with charged fields is argued, not checked", "forces and proton: one loop, grid, no string thresholds, proton as an upper bound; one W draw per law; other characters not computed"]
+assumptions = ["zero and masses numerical; forces and proton heuristic", "chosen: masses of one u, one d and one e pair, a tuned mu, and the 3 common numbers", "confirmed by a second code as 7 against 8 to 9 (R7812); the reason of the neutrino failure differs between the codes (R7811)", "LABEL: W real to degree 5 in both characters (0D0A9B9832EE character 41 has no degree-5 monomial; 0EF54B38C4FD character 16 has six); above it 197 and 500 monomials of degree 6 to 8 stay DRAWN, degree 9 entirely", "one code (first code of the other session); the point of 0D0A9B9832EE is rechecked by a second code in R7800-R7812, that of 0EF54B38C4FD is not", "validity of the picture zero rule above degree 5 is a physical argument, checked by integration at degree 4 (and at degree 5 in content 28, R7624); without it the point of 0D0A9B9832EE is still a zero but loses 3 vevs", "the control against the published table of E16B8B00F3E2 could only be done on moduli as multisets: field numbering is not reproducible between runs; the phase convention for matter entries with charged fields is argued, not checked", "forces and proton: one loop, grid, no string thresholds, proton as an upper bound; one W draw per law; other characters not computed", "2026-12-26 (e): SUSPENDED: 54 of the 197 drawn coefficients of that W are exactly zero (R7973); the point and the count have to be redone"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7680_r7916_stored_data_of_integration_17", "agents/opus-5.5-high/scripts/real_w.py", "agents/opus-5.5-high/scripts/real_w_five.py", "agents/opus-5.5-high/scripts/real_w_map.py", "agents/opus-5.5-high/scripts/real_w_point.py", "agents/opus-5.5-high/data/real_w_0D0A9B9832EE.json", "agents/opus-5.5-high/data/real_w_0EF54B38C4FD.json", "agents/opus-5.5-high/data/real_w_0EF54B38C4FD_five16.json", "agents/opus-5.5-high/data/real_w_0D0A9B9832EE_zeros41.json", "agents/opus-5.5-high/data/real_w_0EF54B38C4FD_zeros16.json", "agents/opus-5.5-high/data/real_w_0D0A9B9832EE_carry.jsonl", "agents/opus-5.5-high/data/real_w_0EF54B38C4FD_carry.jsonl", "agents/opus-5.5-high/data/real_w_0D0A9B9832EE_carryB.jsonl", "agents/opus-5.5-high/data/real_w_0EF54B38C4FD_carryB.jsonl", "agents/opus-5.5-high/data/real_w_0D0A9B9832EE_carry_norule.jsonl", "agents/opus-5.5-high/data/real_w_0D0A9B9832EE_search.jsonl", "agents/opus-5.5-high/data/real_w_0EF54B38C4FD_search.jsonl", "agents/opus-5.5-high/data/real_w_checks_A.jsonl", "agents/opus-5.5-high/data/real_w_checks_B.jsonl", "agents/opus-5.5-high/data/real_w_blocks.jsonl", "agents/opus-5.5-high/data/real_w_neutrinos.jsonl", "agents/opus-5.5-high/data/real_w_cont.jsonl", "agents/opus-5.5-high/reports/local-real-w.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -30562,7 +30562,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R7782", "R7783"]
-assumptions = ["CAVEAT (R7811): in 0D0A9B9832EE 4 to 5 directions among the odd singlets are Goldstone directions of broken hidden generators, which both local codes count with a false mass of 1e-10; after removing them 7 to 8 are massless. Not redone for 0EF54B38C4FD", "CORRECTS R7736: the Dirac pair of 0EF54B38C4FD appears in 2 of 6 draws at 0.75 to 1.1 GeV, not 1 to 240 GeV in 3 of 4", "LABEL: W real to degree 5 in both characters (0D0A9B9832EE character 41 has no degree-5 monomial; 0EF54B38C4FD character 16 has six); above it 197 and 500 monomials of degree 6 to 8 stay DRAWN, degree 9 entirely", "one code (first code of the other session); the point of 0D0A9B9832EE is rechecked by a second code in R7800-R7812, that of 0EF54B38C4FD is not", "validity of the picture zero rule above degree 5 is a physical argument, checked by integration at degree 4 (and at degree 5 in content 28, R7624); without it the point of 0D0A9B9832EE is still a zero but loses 3 vevs", "the control against the published table of E16B8B00F3E2 could only be done on moduli as multisets: field numbering is not reproducible between runs; the phase convention for matter entries with charged fields is argued, not checked", "forces and proton: one loop, grid, no string thresholds, proton as an upper bound; one W draw per law; other characters not computed"]
+assumptions = ["CAVEAT (R7811): in 0D0A9B9832EE 4 to 5 directions among the odd singlets are Goldstone directions of broken hidden generators, which both local codes count with a false mass of 1e-10; after removing them 7 to 8 are massless. Not redone for 0EF54B38C4FD", "CORRECTS R7736: the Dirac pair of 0EF54B38C4FD appears in 2 of 6 draws at 0.75 to 1.1 GeV, not 1 to 240 GeV in 3 of 4", "LABEL: W real to degree 5 in both characters (0D0A9B9832EE character 41 has no degree-5 monomial; 0EF54B38C4FD character 16 has six); above it 197 and 500 monomials of degree 6 to 8 stay DRAWN, degree 9 entirely", "one code (first code of the other session); the point of 0D0A9B9832EE is rechecked by a second code in R7800-R7812, that of 0EF54B38C4FD is not", "validity of the picture zero rule above degree 5 is a physical argument, checked by integration at degree 4 (and at degree 5 in content 28, R7624); without it the point of 0D0A9B9832EE is still a zero but loses 3 vevs", "the control against the published table of E16B8B00F3E2 could only be done on moduli as multisets: field numbering is not reproducible between runs; the phase convention for matter entries with charged fields is argued, not checked", "forces and proton: one loop, grid, no string thresholds, proton as an upper bound; one W draw per law; other characters not computed", "2026-12-26 (e): the point of 0D0A9B9832EE was solved with 54 coefficients drawn that are exactly zero (R7973): SUSPENDED until it is solved again; the calculation stands for the W that was used"]
 evidence = ["agents/opus-5.5-high/scripts/real_w.py", "agents/opus-5.5-high/scripts/real_w_five.py", "agents/opus-5.5-high/scripts/real_w_map.py", "agents/opus-5.5-high/scripts/real_w_point.py", "agents/opus-5.5-high/data/real_w_0D0A9B9832EE.json", "agents/opus-5.5-high/data/real_w_0EF54B38C4FD.json", "agents/opus-5.5-high/data/real_w_0EF54B38C4FD_five16.json", "agents/opus-5.5-high/data/real_w_0D0A9B9832EE_zeros41.json", "agents/opus-5.5-high/data/real_w_0EF54B38C4FD_zeros16.json", "agents/opus-5.5-high/data/real_w_0D0A9B9832EE_carry.jsonl", "agents/opus-5.5-high/data/real_w_0EF54B38C4FD_carry.jsonl", "agents/opus-5.5-high/data/real_w_0D0A9B9832EE_carryB.jsonl", "agents/opus-5.5-high/data/real_w_0EF54B38C4FD_carryB.jsonl", "agents/opus-5.5-high/data/real_w_0D0A9B9832EE_carry_norule.jsonl", "agents/opus-5.5-high/data/real_w_0D0A9B9832EE_search.jsonl", "agents/opus-5.5-high/data/real_w_0EF54B38C4FD_search.jsonl", "agents/opus-5.5-high/data/real_w_checks_A.jsonl", "agents/opus-5.5-high/data/real_w_checks_B.jsonl", "agents/opus-5.5-high/data/real_w_blocks.jsonl", "agents/opus-5.5-high/data/real_w_neutrinos.jsonl", "agents/opus-5.5-high/data/real_w_cont.jsonl", "agents/opus-5.5-high/reports/local-real-w.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -30574,7 +30574,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R7780", "R7781"]
-assumptions = ["0 of 8 starts at degree 9: not found, not excluded; degree 9 is drawn entirely", "LABEL: W real to degree 5 in both characters (0D0A9B9832EE character 41 has no degree-5 monomial; 0EF54B38C4FD character 16 has six); above it 197 and 500 monomials of degree 6 to 8 stay DRAWN, degree 9 entirely", "one code (first code of the other session); the point of 0D0A9B9832EE is rechecked by a second code in R7800-R7812, that of 0EF54B38C4FD is not", "validity of the picture zero rule above degree 5 is a physical argument, checked by integration at degree 4 (and at degree 5 in content 28, R7624); without it the point of 0D0A9B9832EE is still a zero but loses 3 vevs", "the control against the published table of E16B8B00F3E2 could only be done on moduli as multisets: field numbering is not reproducible between runs; the phase convention for matter entries with charged fields is argued, not checked", "forces and proton: one loop, grid, no string thresholds, proton as an upper bound; one W draw per law; other characters not computed"]
+assumptions = ["0 of 8 starts at degree 9: not found, not excluded; degree 9 is drawn entirely", "LABEL: W real to degree 5 in both characters (0D0A9B9832EE character 41 has no degree-5 monomial; 0EF54B38C4FD character 16 has six); above it 197 and 500 monomials of degree 6 to 8 stay DRAWN, degree 9 entirely", "one code (first code of the other session); the point of 0D0A9B9832EE is rechecked by a second code in R7800-R7812, that of 0EF54B38C4FD is not", "validity of the picture zero rule above degree 5 is a physical argument, checked by integration at degree 4 (and at degree 5 in content 28, R7624); without it the point of 0D0A9B9832EE is still a zero but loses 3 vevs", "the control against the published table of E16B8B00F3E2 could only be done on moduli as multisets: field numbering is not reproducible between runs; the phase convention for matter entries with charged fields is argued, not checked", "forces and proton: one loop, grid, no string thresholds, proton as an upper bound; one W draw per law; other characters not computed", "2026-12-26 (e): the point of 0D0A9B9832EE was solved with 54 coefficients drawn that are exactly zero (R7973): SUSPENDED until it is solved again; the calculation stands for the W that was used"]
 evidence = ["agents/opus-5.5-high/scripts/real_w.py", "agents/opus-5.5-high/scripts/real_w_five.py", "agents/opus-5.5-high/scripts/real_w_map.py", "agents/opus-5.5-high/scripts/real_w_point.py", "agents/opus-5.5-high/data/real_w_0D0A9B9832EE.json", "agents/opus-5.5-high/data/real_w_0EF54B38C4FD.json", "agents/opus-5.5-high/data/real_w_0EF54B38C4FD_five16.json", "agents/opus-5.5-high/data/real_w_0D0A9B9832EE_zeros41.json", "agents/opus-5.5-high/data/real_w_0EF54B38C4FD_zeros16.json", "agents/opus-5.5-high/data/real_w_0D0A9B9832EE_carry.jsonl", "agents/opus-5.5-high/data/real_w_0EF54B38C4FD_carry.jsonl", "agents/opus-5.5-high/data/real_w_0D0A9B9832EE_carryB.jsonl", "agents/opus-5.5-high/data/real_w_0EF54B38C4FD_carryB.jsonl", "agents/opus-5.5-high/data/real_w_0D0A9B9832EE_carry_norule.jsonl", "agents/opus-5.5-high/data/real_w_0D0A9B9832EE_search.jsonl", "agents/opus-5.5-high/data/real_w_0EF54B38C4FD_search.jsonl", "agents/opus-5.5-high/data/real_w_checks_A.jsonl", "agents/opus-5.5-high/data/real_w_checks_B.jsonl", "agents/opus-5.5-high/data/real_w_blocks.jsonl", "agents/opus-5.5-high/data/real_w_neutrinos.jsonl", "agents/opus-5.5-high/data/real_w_cont.jsonl", "agents/opus-5.5-high/reports/local-real-w.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -30598,7 +30598,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R7779"]
-assumptions = ["two codes", "second code (imports nothing of the first for spectrum, monomials, zero, group and masses; the exporter and the degree-6 integrator do import the first code); one author", "no amplitude computed by an independent program: signs and sizes of the 29 + 92 independent invariants and 16 entries without twist fields rest on the first code alone; the spectrum comes from the same field list", "LABEL: W real to degree 5; 197 monomials of degree 6 to 8 drawn (eight now computed up to an ordering sign); degree 9 not shown", "the zero uses the Fayet-Iliopoulos constant in double precision: with the exact 1/(48 pi^2) the Cartan D equations miss by 4e-18; a nearby exact zero is expected, not computed"]
+assumptions = ["two codes", "second code (imports nothing of the first for spectrum, monomials, zero, group and masses; the exporter and the degree-6 integrator do import the first code); one author", "no amplitude computed by an independent program: signs and sizes of the 29 + 92 independent invariants and 16 entries without twist fields rest on the first code alone; the spectrum comes from the same field list", "LABEL: W real to degree 5; 197 monomials of degree 6 to 8 drawn (eight now computed up to an ordering sign); degree 9 not shown", "the zero uses the Fayet-Iliopoulos constant in double precision: with the exact 1/(48 pi^2) the Cartan D equations miss by 4e-18; a nearby exact zero is expected, not computed", "2026-12-26 (e): 54 of those 197 drawn coefficients are exactly zero (R7973)"]
 evidence = ["agents/opus-5.5-high/scripts/real_w_second.py", "agents/opus-5.5-high/scripts/real_w_second_masses.py", "agents/opus-5.5-high/scripts/real_w_second_oracle.py", "agents/opus-5.5-high/scripts/real_w_second_six.py", "agents/opus-5.5-high/data/real_w_second_labels.json", "agents/opus-5.5-high/data/real_w_second_export_A4.json.gz", "agents/opus-5.5-high/data/real_w_second_cert.json.gz", "agents/opus-5.5-high/data/real_w_second_zero.json", "agents/opus-5.5-high/data/real_w_second_group.json", "agents/opus-5.5-high/data/real_w_second_table.json", "agents/opus-5.5-high/data/real_w_second_table_fresh.json", "agents/opus-5.5-high/data/real_w_second_six.json", "agents/opus-5.5-high/data/real_w_second_masses.json", "agents/opus-5.5-high/data/real_w_second_thresholds.json", "agents/opus-5.5-high/data/real_w_second_diff.json", "agents/opus-5.5-high/data/real_w_second_term_counts.json", "agents/opus-5.5-high/reports/local-real-w-second.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -30646,7 +30646,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R7780", "R7801"]
-assumptions = ["70 digits; first code 1.71e-62; control: the old point with the real W gives 3.602e-5 in both codes", "second code (imports nothing of the first for spectrum, monomials, zero, group and masses; the exporter and the degree-6 integrator do import the first code); one author", "no amplitude computed by an independent program: signs and sizes of the 29 + 92 independent invariants and 16 entries without twist fields rest on the first code alone; the spectrum comes from the same field list", "LABEL: W real to degree 5; 197 monomials of degree 6 to 8 drawn (eight now computed up to an ordering sign); degree 9 not shown", "the zero uses the Fayet-Iliopoulos constant in double precision: with the exact 1/(48 pi^2) the Cartan D equations miss by 4e-18; a nearby exact zero is expected, not computed"]
+assumptions = ["70 digits; first code 1.71e-62; control: the old point with the real W gives 3.602e-5 in both codes", "second code (imports nothing of the first for spectrum, monomials, zero, group and masses; the exporter and the degree-6 integrator do import the first code); one author", "no amplitude computed by an independent program: signs and sizes of the 29 + 92 independent invariants and 16 entries without twist fields rest on the first code alone; the spectrum comes from the same field list", "LABEL: W real to degree 5; 197 monomials of degree 6 to 8 drawn (eight now computed up to an ordering sign); degree 9 not shown", "the zero uses the Fayet-Iliopoulos constant in double precision: with the exact 1/(48 pi^2) the Cartan D equations miss by 4e-18; a nearby exact zero is expected, not computed", "2026-12-26 (e): the point of 0D0A9B9832EE was solved with 54 coefficients drawn that are exactly zero (R7973): SUSPENDED until it is solved again; the calculation stands for the W that was used"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7680_r7916_stored_data_of_integration_17", "agents/opus-5.5-high/scripts/real_w_second.py", "agents/opus-5.5-high/scripts/real_w_second_masses.py", "agents/opus-5.5-high/scripts/real_w_second_oracle.py", "agents/opus-5.5-high/scripts/real_w_second_six.py", "agents/opus-5.5-high/data/real_w_second_labels.json", "agents/opus-5.5-high/data/real_w_second_export_A4.json.gz", "agents/opus-5.5-high/data/real_w_second_cert.json.gz", "agents/opus-5.5-high/data/real_w_second_zero.json", "agents/opus-5.5-high/data/real_w_second_group.json", "agents/opus-5.5-high/data/real_w_second_table.json", "agents/opus-5.5-high/data/real_w_second_table_fresh.json", "agents/opus-5.5-high/data/real_w_second_six.json", "agents/opus-5.5-high/data/real_w_second_masses.json", "agents/opus-5.5-high/data/real_w_second_thresholds.json", "agents/opus-5.5-high/data/real_w_second_diff.json", "agents/opus-5.5-high/data/real_w_second_term_counts.json", "agents/opus-5.5-high/reports/local-real-w-second.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -30658,7 +30658,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R7805"]
-assumptions = ["the two unbroken hidden SU(2) are new (the first code left hidden generators uncounted); they act on no field with Standard Model charge: a light sector outside the score, an open question", "second code (imports nothing of the first for spectrum, monomials, zero, group and masses; the exporter and the degree-6 integrator do import the first code); one author", "no amplitude computed by an independent program: signs and sizes of the 29 + 92 independent invariants and 16 entries without twist fields rest on the first code alone; the spectrum comes from the same field list", "LABEL: W real to degree 5; 197 monomials of degree 6 to 8 drawn (eight now computed up to an ordering sign); degree 9 not shown", "the zero uses the Fayet-Iliopoulos constant in double precision: with the exact 1/(48 pi^2) the Cartan D equations miss by 4e-18; a nearby exact zero is expected, not computed"]
+assumptions = ["the two unbroken hidden SU(2) are new (the first code left hidden generators uncounted); they act on no field with Standard Model charge: a light sector outside the score, an open question", "second code (imports nothing of the first for spectrum, monomials, zero, group and masses; the exporter and the degree-6 integrator do import the first code); one author", "no amplitude computed by an independent program: signs and sizes of the 29 + 92 independent invariants and 16 entries without twist fields rest on the first code alone; the spectrum comes from the same field list", "LABEL: W real to degree 5; 197 monomials of degree 6 to 8 drawn (eight now computed up to an ordering sign); degree 9 not shown", "the zero uses the Fayet-Iliopoulos constant in double precision: with the exact 1/(48 pi^2) the Cartan D equations miss by 4e-18; a nearby exact zero is expected, not computed", "2026-12-26 (e): the point of 0D0A9B9832EE was solved with 54 coefficients drawn that are exactly zero (R7973): SUSPENDED until it is solved again; the calculation stands for the W that was used"]
 evidence = ["agents/opus-5.5-high/scripts/real_w_second.py", "agents/opus-5.5-high/scripts/real_w_second_masses.py", "agents/opus-5.5-high/scripts/real_w_second_oracle.py", "agents/opus-5.5-high/scripts/real_w_second_six.py", "agents/opus-5.5-high/data/real_w_second_labels.json", "agents/opus-5.5-high/data/real_w_second_export_A4.json.gz", "agents/opus-5.5-high/data/real_w_second_cert.json.gz", "agents/opus-5.5-high/data/real_w_second_zero.json", "agents/opus-5.5-high/data/real_w_second_group.json", "agents/opus-5.5-high/data/real_w_second_table.json", "agents/opus-5.5-high/data/real_w_second_table_fresh.json", "agents/opus-5.5-high/data/real_w_second_six.json", "agents/opus-5.5-high/data/real_w_second_masses.json", "agents/opus-5.5-high/data/real_w_second_thresholds.json", "agents/opus-5.5-high/data/real_w_second_diff.json", "agents/opus-5.5-high/data/real_w_second_term_counts.json", "agents/opus-5.5-high/reports/local-real-w-second.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -30682,7 +30682,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R7807"]
-assumptions = ["exactly zero would be a conjecture: an unpredicted zero rule may exist (the same was seen at degree 5 in 551D40AD725A, R7673)", "consequence for every degree-6 coefficient computed so far (R7685): the sign must be fixed by the gauge identity", "second code (imports nothing of the first for spectrum, monomials, zero, group and masses; the exporter and the degree-6 integrator do import the first code); one author", "no amplitude computed by an independent program: signs and sizes of the 29 + 92 independent invariants and 16 entries without twist fields rest on the first code alone; the spectrum comes from the same field list", "LABEL: W real to degree 5; 197 monomials of degree 6 to 8 drawn (eight now computed up to an ordering sign); degree 9 not shown", "the zero uses the Fayet-Iliopoulos constant in double precision: with the exact 1/(48 pi^2) the Cartan D equations miss by 4e-18; a nearby exact zero is expected, not computed"]
+assumptions = ["exactly zero would be a conjecture: an unpredicted zero rule may exist (the same was seen at degree 5 in 551D40AD725A, R7673)", "consequence for every degree-6 coefficient computed so far (R7685): the sign must be fixed by the gauge identity", "second code (imports nothing of the first for spectrum, monomials, zero, group and masses; the exporter and the degree-6 integrator do import the first code); one author", "no amplitude computed by an independent program: signs and sizes of the 29 + 92 independent invariants and 16 entries without twist fields rest on the first code alone; the spectrum comes from the same field list", "LABEL: W real to degree 5; 197 monomials of degree 6 to 8 drawn (eight now computed up to an ordering sign); degree 9 not shown", "the zero uses the Fayet-Iliopoulos constant in double precision: with the exact 1/(48 pi^2) the Cartan D equations miss by 4e-18; a nearby exact zero is expected, not computed", "2026-12-26 (e): EXPLAINED: the four are exactly zero by the symmetry of the integral (R7972)"]
 evidence = ["agents/opus-5.5-high/scripts/real_w_second.py", "agents/opus-5.5-high/scripts/real_w_second_masses.py", "agents/opus-5.5-high/scripts/real_w_second_oracle.py", "agents/opus-5.5-high/scripts/real_w_second_six.py", "agents/opus-5.5-high/data/real_w_second_labels.json", "agents/opus-5.5-high/data/real_w_second_export_A4.json.gz", "agents/opus-5.5-high/data/real_w_second_cert.json.gz", "agents/opus-5.5-high/data/real_w_second_zero.json", "agents/opus-5.5-high/data/real_w_second_group.json", "agents/opus-5.5-high/data/real_w_second_table.json", "agents/opus-5.5-high/data/real_w_second_table_fresh.json", "agents/opus-5.5-high/data/real_w_second_six.json", "agents/opus-5.5-high/data/real_w_second_masses.json", "agents/opus-5.5-high/data/real_w_second_thresholds.json", "agents/opus-5.5-high/data/real_w_second_diff.json", "agents/opus-5.5-high/data/real_w_second_term_counts.json", "agents/opus-5.5-high/reports/local-real-w-second.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -30694,7 +30694,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R7805", "R7782"]
-assumptions = ["not reproduced: one block of heavy e pairs (0.493 and 0.237 against 0.238 and 0.208) although the exact entries are equal term by term; no effect on any check; not settled", "second code (imports nothing of the first for spectrum, monomials, zero, group and masses; the exporter and the degree-6 integrator do import the first code); one author", "no amplitude computed by an independent program: signs and sizes of the 29 + 92 independent invariants and 16 entries without twist fields rest on the first code alone; the spectrum comes from the same field list", "LABEL: W real to degree 5; 197 monomials of degree 6 to 8 drawn (eight now computed up to an ordering sign); degree 9 not shown", "the zero uses the Fayet-Iliopoulos constant in double precision: with the exact 1/(48 pi^2) the Cartan D equations miss by 4e-18; a nearby exact zero is expected, not computed"]
+assumptions = ["not reproduced: one block of heavy e pairs (0.493 and 0.237 against 0.238 and 0.208) although the exact entries are equal term by term; no effect on any check; not settled", "second code (imports nothing of the first for spectrum, monomials, zero, group and masses; the exporter and the degree-6 integrator do import the first code); one author", "no amplitude computed by an independent program: signs and sizes of the 29 + 92 independent invariants and 16 entries without twist fields rest on the first code alone; the spectrum comes from the same field list", "LABEL: W real to degree 5; 197 monomials of degree 6 to 8 drawn (eight now computed up to an ordering sign); degree 9 not shown", "the zero uses the Fayet-Iliopoulos constant in double precision: with the exact 1/(48 pi^2) the Cartan D equations miss by 4e-18; a nearby exact zero is expected, not computed", "2026-12-26 (e): the point of 0D0A9B9832EE was solved with 54 coefficients drawn that are exactly zero (R7973): SUSPENDED until it is solved again; the calculation stands for the W that was used"]
 evidence = ["agents/opus-5.5-high/scripts/real_w_second.py", "agents/opus-5.5-high/scripts/real_w_second_masses.py", "agents/opus-5.5-high/scripts/real_w_second_oracle.py", "agents/opus-5.5-high/scripts/real_w_second_six.py", "agents/opus-5.5-high/data/real_w_second_labels.json", "agents/opus-5.5-high/data/real_w_second_export_A4.json.gz", "agents/opus-5.5-high/data/real_w_second_cert.json.gz", "agents/opus-5.5-high/data/real_w_second_zero.json", "agents/opus-5.5-high/data/real_w_second_group.json", "agents/opus-5.5-high/data/real_w_second_table.json", "agents/opus-5.5-high/data/real_w_second_table_fresh.json", "agents/opus-5.5-high/data/real_w_second_six.json", "agents/opus-5.5-high/data/real_w_second_masses.json", "agents/opus-5.5-high/data/real_w_second_thresholds.json", "agents/opus-5.5-high/data/real_w_second_diff.json", "agents/opus-5.5-high/data/real_w_second_term_counts.json", "agents/opus-5.5-high/reports/local-real-w-second.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -30706,7 +30706,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R7809", "R7746"]
-assumptions = ["verdict reproduced, number not; thresholds numerical, the one-loop formulas heuristic", "second code (imports nothing of the first for spectrum, monomials, zero, group and masses; the exporter and the degree-6 integrator do import the first code); one author", "no amplitude computed by an independent program: signs and sizes of the 29 + 92 independent invariants and 16 entries without twist fields rest on the first code alone; the spectrum comes from the same field list", "LABEL: W real to degree 5; 197 monomials of degree 6 to 8 drawn (eight now computed up to an ordering sign); degree 9 not shown", "the zero uses the Fayet-Iliopoulos constant in double precision: with the exact 1/(48 pi^2) the Cartan D equations miss by 4e-18; a nearby exact zero is expected, not computed"]
+assumptions = ["verdict reproduced, number not; thresholds numerical, the one-loop formulas heuristic", "second code (imports nothing of the first for spectrum, monomials, zero, group and masses; the exporter and the degree-6 integrator do import the first code); one author", "no amplitude computed by an independent program: signs and sizes of the 29 + 92 independent invariants and 16 entries without twist fields rest on the first code alone; the spectrum comes from the same field list", "LABEL: W real to degree 5; 197 monomials of degree 6 to 8 drawn (eight now computed up to an ordering sign); degree 9 not shown", "the zero uses the Fayet-Iliopoulos constant in double precision: with the exact 1/(48 pi^2) the Cartan D equations miss by 4e-18; a nearby exact zero is expected, not computed", "2026-12-26 (e): the point of 0D0A9B9832EE was solved with 54 coefficients drawn that are exactly zero (R7973): SUSPENDED until it is solved again; the calculation stands for the W that was used"]
 evidence = ["agents/opus-5.5-high/scripts/real_w_second.py", "agents/opus-5.5-high/scripts/real_w_second_masses.py", "agents/opus-5.5-high/scripts/real_w_second_oracle.py", "agents/opus-5.5-high/scripts/real_w_second_six.py", "agents/opus-5.5-high/data/real_w_second_labels.json", "agents/opus-5.5-high/data/real_w_second_export_A4.json.gz", "agents/opus-5.5-high/data/real_w_second_cert.json.gz", "agents/opus-5.5-high/data/real_w_second_zero.json", "agents/opus-5.5-high/data/real_w_second_group.json", "agents/opus-5.5-high/data/real_w_second_table.json", "agents/opus-5.5-high/data/real_w_second_table_fresh.json", "agents/opus-5.5-high/data/real_w_second_six.json", "agents/opus-5.5-high/data/real_w_second_masses.json", "agents/opus-5.5-high/data/real_w_second_thresholds.json", "agents/opus-5.5-high/data/real_w_second_diff.json", "agents/opus-5.5-high/data/real_w_second_term_counts.json", "agents/opus-5.5-high/reports/local-real-w-second.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -30718,19 +30718,19 @@ status = "numerical"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R7809", "R7784"]
-assumptions = ["not settled; check 13 fails in both codes for different reasons", "LESSON for every count of massless neutral states: take the Goldstone directions of the broken hidden generators out first", "second code (imports nothing of the first for spectrum, monomials, zero, group and masses; the exporter and the degree-6 integrator do import the first code); one author", "no amplitude computed by an independent program: signs and sizes of the 29 + 92 independent invariants and 16 entries without twist fields rest on the first code alone; the spectrum comes from the same field list", "LABEL: W real to degree 5; 197 monomials of degree 6 to 8 drawn (eight now computed up to an ordering sign); degree 9 not shown", "the zero uses the Fayet-Iliopoulos constant in double precision: with the exact 1/(48 pi^2) the Cartan D equations miss by 4e-18; a nearby exact zero is expected, not computed"]
+assumptions = ["not settled; check 13 fails in both codes for different reasons", "LESSON for every count of massless neutral states: take the Goldstone directions of the broken hidden generators out first", "second code (imports nothing of the first for spectrum, monomials, zero, group and masses; the exporter and the degree-6 integrator do import the first code); one author", "no amplitude computed by an independent program: signs and sizes of the 29 + 92 independent invariants and 16 entries without twist fields rest on the first code alone; the spectrum comes from the same field list", "LABEL: W real to degree 5; 197 monomials of degree 6 to 8 drawn (eight now computed up to an ordering sign); degree 9 not shown", "the zero uses the Fayet-Iliopoulos constant in double precision: with the exact 1/(48 pi^2) the Cartan D equations miss by 4e-18; a nearby exact zero is expected, not computed", "2026-12-26 (e): the point of 0D0A9B9832EE was solved with 54 coefficients drawn that are exactly zero (R7973): SUSPENDED until it is solved again; the calculation stands for the W that was used"]
 evidence = ["agents/opus-5.5-high/scripts/real_w_second.py", "agents/opus-5.5-high/scripts/real_w_second_masses.py", "agents/opus-5.5-high/scripts/real_w_second_oracle.py", "agents/opus-5.5-high/scripts/real_w_second_six.py", "agents/opus-5.5-high/data/real_w_second_labels.json", "agents/opus-5.5-high/data/real_w_second_export_A4.json.gz", "agents/opus-5.5-high/data/real_w_second_cert.json.gz", "agents/opus-5.5-high/data/real_w_second_zero.json", "agents/opus-5.5-high/data/real_w_second_group.json", "agents/opus-5.5-high/data/real_w_second_table.json", "agents/opus-5.5-high/data/real_w_second_table_fresh.json", "agents/opus-5.5-high/data/real_w_second_six.json", "agents/opus-5.5-high/data/real_w_second_masses.json", "agents/opus-5.5-high/data/real_w_second_thresholds.json", "agents/opus-5.5-high/data/real_w_second_diff.json", "agents/opus-5.5-high/data/real_w_second_term_counts.json", "agents/opus-5.5-high/reports/local-real-w-second.md", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R7812"
-title = "Count at the point of 0D0A9B9832EE character 41: 7 chosen against 8 to 9 of 13 in two codes, W real to degree 5"
+title = "Count at the point of 0D0A9B9832EE character 41: 7 chosen against 8 to 9 of 13 in two codes, W real to degree 5 [2026-12-26 (e): suspended, 54 of the drawn coefficients are exactly zero, R7973]"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R7782", "R7809", "R7810", "R7811"]
-assumptions = ["second code: 8 in 10 and 9 in 2 of 12 draws (law A), 8 in 7 and 9 in 5 (law B); forces and proton checks heuristic", "fails forces, up rank 2 and neutrinos; light states outside the score: two unbroken hidden SU(2), 7 to 8 massless odd singlets, the three chosen pairs", "second code (imports nothing of the first for spectrum, monomials, zero, group and masses; the exporter and the degree-6 integrator do import the first code); one author", "no amplitude computed by an independent program: signs and sizes of the 29 + 92 independent invariants and 16 entries without twist fields rest on the first code alone; the spectrum comes from the same field list", "LABEL: W real to degree 5; 197 monomials of degree 6 to 8 drawn (eight now computed up to an ordering sign); degree 9 not shown", "the zero uses the Fayet-Iliopoulos constant in double precision: with the exact 1/(48 pi^2) the Cartan D equations miss by 4e-18; a nearby exact zero is expected, not computed", "2026-12-26 (d): the superpartner scale asked by proton dimension 5 comes from s551d_checks.proton, which depends on arbitrary phases (R7937): 0.22 to 0.73 decades in the worst case where it was measured; this record was not recomputed"]
+assumptions = ["second code: 8 in 10 and 9 in 2 of 12 draws (law A), 8 in 7 and 9 in 5 (law B); forces and proton checks heuristic", "fails forces, up rank 2 and neutrinos; light states outside the score: two unbroken hidden SU(2), 7 to 8 massless odd singlets, the three chosen pairs", "second code (imports nothing of the first for spectrum, monomials, zero, group and masses; the exporter and the degree-6 integrator do import the first code); one author", "no amplitude computed by an independent program: signs and sizes of the 29 + 92 independent invariants and 16 entries without twist fields rest on the first code alone; the spectrum comes from the same field list", "LABEL: W real to degree 5; 197 monomials of degree 6 to 8 drawn (eight now computed up to an ordering sign); degree 9 not shown", "the zero uses the Fayet-Iliopoulos constant in double precision: with the exact 1/(48 pi^2) the Cartan D equations miss by 4e-18; a nearby exact zero is expected, not computed", "2026-12-26 (d): the superpartner scale asked by proton dimension 5 comes from s551d_checks.proton, which depends on arbitrary phases (R7937): 0.22 to 0.73 decades in the worst case where it was measured; this record was not recomputed", "2026-12-26 (e): SUSPENDED: 54 of the 197 drawn coefficients of that W are exactly zero (R7973); the point and the count have to be redone"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7680_r7916_stored_data_of_integration_17", "agents/opus-5.5-high/scripts/real_w_second.py", "agents/opus-5.5-high/scripts/real_w_second_masses.py", "agents/opus-5.5-high/scripts/real_w_second_oracle.py", "agents/opus-5.5-high/scripts/real_w_second_six.py", "agents/opus-5.5-high/data/real_w_second_labels.json", "agents/opus-5.5-high/data/real_w_second_export_A4.json.gz", "agents/opus-5.5-high/data/real_w_second_cert.json.gz", "agents/opus-5.5-high/data/real_w_second_zero.json", "agents/opus-5.5-high/data/real_w_second_group.json", "agents/opus-5.5-high/data/real_w_second_table.json", "agents/opus-5.5-high/data/real_w_second_table_fresh.json", "agents/opus-5.5-high/data/real_w_second_six.json", "agents/opus-5.5-high/data/real_w_second_masses.json", "agents/opus-5.5-high/data/real_w_second_thresholds.json", "agents/opus-5.5-high/data/real_w_second_diff.json", "agents/opus-5.5-high/data/real_w_second_term_counts.json", "agents/opus-5.5-high/reports/local-real-w-second.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -31438,7 +31438,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R7848"]
-assumptions = ["the forbidden operators (udd, QQQL, uude, any change of baryon number not a multiple of 3) are selection rules, valid for every coefficient; the allowed masses are upper bounds: allowed is not non-zero", "mu is allowed by the labels; neutrino masses open; the one-loop forces fit only with two chosen scales for two relations, so they are not reproduced", "a RANKING, nothing is set aside; F = 0 is not looked at in any entry: there is no vacuum here", "one code, one author; the hypercharge of entry 129 has no second program (the spectrum of class 28:666 was checked with the exact engine in R6412)", "only the 284 stored entries (repeated contents stored once); same charges for the three families; no coefficient is drawn, only the starts of the D = 0 solver"]
+assumptions = ["the forbidden operators (udd, QQQL, uude, any change of baryon number not a multiple of 3) are selection rules, valid for every coefficient; the allowed masses are upper bounds: allowed is not non-zero", "mu is allowed by the labels; neutrino masses open; the one-loop forces fit only with two chosen scales for two relations, so they are not reproduced", "a RANKING, nothing is set aside; F = 0 is not looked at in any entry: there is no vacuum here", "one code, one author; the hypercharge of entry 129 has no second program (the spectrum of class 28:666 was checked with the exact engine in R6412)", "only the 284 stored entries (repeated contents stored once); same charges for the three families; no coefficient is drawn, only the starts of the D = 0 solver", "2026-12-26 (e): the one-loop fit of the forces put the octet at the partner mass; its mass is free between 1 TeV and about 1e11 GeV (R7995), so that fit has to be redone. F = 0 is now studied: R7992, R7993"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7838_r7969_stored_data_of_integration_19", "agents/opus-5.5-high/scripts/det192_filters_anomaly.py", "agents/opus-5.5-high/scripts/det192_filters_forces.py", "agents/opus-5.5-high/scripts/det192_filters_embed.py", "agents/opus-5.5-high/scripts/det192_filters_fields.py", "agents/opus-5.5-high/scripts/det192_filters_scan.py", "agents/opus-5.5-high/scripts/det192_filters_masses.py", "agents/opus-5.5-high/scripts/det192_filters_orders.py", "agents/opus-5.5-high/scripts/det192_filters_rank.py", "agents/opus-5.5-high/data/det192_filters_ranking.json", "agents/opus-5.5-high/data/det192_filters_masses.jsonl.gz", "agents/opus-5.5-high/data/det192_filters_embed.jsonl", "agents/opus-5.5-high/reports/local-det192-filters.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -31450,7 +31450,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R7849"]
-assumptions = ["exact integer program on the integer labels, in the eight characters; the labels come from a numerical spectrum", "in practice its mass must come from supersymmetry breaking"]
+assumptions = ["exact integer program on the integer labels, in the eight characters; the labels come from a numerical spectrum", "in practice its mass must come from supersymmetry breaking", "2026-12-26 (e): the reading \"must come from supersymmetry breaking\" is CORRECTED by R7995: the 16-vev mass can reach about 1e7 GeV"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7838_r7969_stored_data_of_integration_19", "agents/opus-5.5-high/scripts/det192_filters_orders.py", "agents/opus-5.5-high/scripts/det192_filters_masses.py", "agents/opus-5.5-high/data/det192_filters_masses.jsonl.gz", "agents/opus-5.5-high/reports/local-det192-filters.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -31474,7 +31474,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R6412"]
-assumptions = ["54 replaces the 48 of the partial version of the branch, never registered", "nothing is claimed about mu until the phases on the fields are known", "a RANKING, nothing is set aside; F = 0 is not looked at in any entry: there is no vacuum here", "one code, one author; the hypercharge of entry 129 has no second program (the spectrum of class 28:666 was checked with the exact engine in R6412)", "only the 284 stored entries (repeated contents stored once); same charges for the three families; no coefficient is drawn, only the starts of the D = 0 solver"]
+assumptions = ["54 replaces the 48 of the partial version of the branch, never registered", "nothing is claimed about mu until the phases on the fields are known", "a RANKING, nothing is set aside; F = 0 is not looked at in any entry: there is no vacuum here", "one code, one author; the hypercharge of entry 129 has no second program (the spectrum of class 28:666 was checked with the exact engine in R6412)", "only the 284 stored entries (repeated contents stored once); same charges for the three families; no coefficient is drawn, only the starts of the D = 0 solver", "2026-12-26 (e): the action on the 310 fields of 28:666 is now computed (R7990) and cannot be kept together with the triality (R7991)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7838_r7969_stored_data_of_integration_19", "agents/opus-5.5-high/scripts/det192_filters_mirror.py", "agents/opus-5.5-high/scripts/det192_filters_action.py", "agents/opus-5.5-high/data/det192_filters_mirror.jsonl", "agents/opus-5.5-high/reports/local-det192-filters.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -31546,7 +31546,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R7930", "R7932"]
-assumptions = ["B2 was SEARCHED against that filling; 3 chosen numbers and 20 positions along flat directions against 12 of 13, and the 12 quantities have independent derivatives along them (rank 12), so it predicts nothing", "on the edge: miss of the forces 0.469 (cut 0.5), one single value of m_S on the grid, seesaw neutrino 0.466 eV (cut 0.5)", "fails the data outside the list: neutrinos 0.466 and 1.7e-5 eV against 0.050 and 0.0087 eV; electron 0, muon 7e-18, down 5e-15", "does not survive the next orders (R7935)", "ONE CODE (the second code of 551D40AD725A, whose term tables it reuses), one author, unreviewed", "W computed to degree 5 and DRAWN from degree 6; mass and Yukawa terms drawn from total degree 5 except the octet and W3 term; vevs up to 0.5, convergence of the series not shown; quark mixing by hand; thresholds at the orbifold point"]
+assumptions = ["B2 was SEARCHED against that filling; 3 chosen numbers and 20 positions along flat directions against 12 of 13, and the 12 quantities have independent derivatives along them (rank 12), so it predicts nothing", "on the edge: miss of the forces 0.469 (cut 0.5), one single value of m_S on the grid, seesaw neutrino 0.466 eV (cut 0.5)", "fails the data outside the list: neutrinos 0.466 and 1.7e-5 eV against 0.050 and 0.0087 eV; electron 0, muon 7e-18, down 5e-15", "does not survive the next orders (R7935)", "ONE CODE (the second code of 551D40AD725A, whose term tables it reuses), one author, unreviewed", "W computed to degree 5 and DRAWN from degree 6; mass and Yukawa terms drawn from total degree 5 except the octet and W3 term; vevs up to 0.5, convergence of the series not shown; quark mixing by hand; thresholds at the orbifold point", "2026-12-26 (e): 19 further exact zeros of W to degree 8 and 19 closed degree-6 values are known (R7973, R7975); none of the zeros enters the F equations of this support; the counts were not recomputed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7838_r7969_stored_data_of_integration_19", "agents/opus-5.5-high/scripts/joint_551d.py", "agents/opus-5.5-high/scripts/s551d_checks.py", "agents/opus-5.5-high/scripts/s551d_levers.py", "agents/opus-5.5-high/data/joint_551d_point_B2.json", "agents/opus-5.5-high/data/joint_551d_draws_B2.json", "agents/opus-5.5-high/data/joint_551d_sensitivity_B2.json", "agents/opus-5.5-high/data/joint_551d_fermions_B2.json", "agents/opus-5.5-high/reports/551d-joint.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -31570,7 +31570,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R7933"]
-assumptions = ["the two terms (3,0)(35,1)(48,0)(61,1)(64,0)(111,0)(113,0)(123,0) and (35,1)^2(48,0)^2(57,0)^2(73,0)^2 have independent gradients along the ten flat directions (rank 2); first order in the new terms, at B2", "R7672 gives zero for the second one by the level-sum rule, which is untested by integration above degree 4; whether both vanish is the open question of coefficient-rule", "proton and neutral tables reach degree 8 only: the rows of degree 9 and 10 are incomplete", "ONE CODE (the second code of 551D40AD725A, whose term tables it reuses), one author, unreviewed", "W computed to degree 5 and DRAWN from degree 6; mass and Yukawa terms drawn from total degree 5 except the octet and W3 term; vevs up to 0.5, convergence of the series not shown; quark mixing by hand; thresholds at the orbifold point"]
+assumptions = ["the two terms (3,0)(35,1)(48,0)(61,1)(64,0)(111,0)(113,0)(123,0) and (35,1)^2(48,0)^2(57,0)^2(73,0)^2 have independent gradients along the ten flat directions (rank 2); first order in the new terms, at B2", "R7672 gives zero for the second one by the level-sum rule, which is untested by integration above degree 4; whether both vanish is the open question of coefficient-rule", "proton and neutral tables reach degree 8 only: the rows of degree 9 and 10 are incomplete", "ONE CODE (the second code of 551D40AD725A, whose term tables it reuses), one author, unreviewed", "W computed to degree 5 and DRAWN from degree 6; mass and Yukawa terms drawn from total degree 5 except the octet and W3 term; vevs up to 0.5, convergence of the series not shown; quark mixing by hand; thresholds at the orbifold point", "2026-12-26 (e): the first of the two terms is compatible with zero (modulo four primes and -0.0007 +- 0.0008 by integration, not proved, R7977); nothing found stops the vacuum at degree 8"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7838_r7969_stored_data_of_integration_19", "agents/opus-5.5-high/scripts/joint_551d.py", "agents/opus-5.5-high/scripts/s551d_checks.py", "agents/opus-5.5-high/scripts/s551d_levers.py", "agents/opus-5.5-high/data/joint_551d_orders_B2.json", "agents/opus-5.5-high/data/joint_551d_beyond_B2.json", "agents/opus-5.5-high/reports/551d-joint.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -31739,7 +31739,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R7962", "R7943"]
-assumptions = ["F = 0 is symbolic: a short hand proof (family triality against the Cartan rule, both modulo 3) and 41 lattice certificates; D = 0 and the unbroken group are NUMERICAL (60 digits, V_D = 2e-123, 12 generators, least non-zero eigenvalue 8.6e-3)", "four complex flat directions in the sector that acts; no anomalous U(1); non-perturbative effects not included", "NOTE of the integrator: the hidden SU(3) is not pure, as the report says. The chiral adjoint P_Z of R7940 has the right-moving numbers of P_i, and the same count (n_B1 + n_E2 = 0 and n_B1 + n_E2 + 2 = 1 modulo 3) forbids its mass at every degree: b = 6, not 9, and its own flat direction is not in the four. Argument by hand", "the right-moving rules are derived by hand (one of them checked with the known ratio 1/2 of the symmetric orbifold), not in Lean", "one author, unreviewed; tree level at the rational point; D = 4, the lattice, the twist, the shift, colour, weak and hypercharge are chosen"]
+assumptions = ["F = 0 is symbolic: a short hand proof (family triality against the Cartan rule, both modulo 3) and 41 lattice certificates; D = 0 and the unbroken group are NUMERICAL (60 digits, V_D = 2e-123, 12 generators, least non-zero eigenvalue 8.6e-3)", "four complex flat directions in the sector that acts; no anomalous U(1); non-perturbative effects not included", "NOTE of the integrator: the hidden SU(3) is not pure, as the report says. The chiral adjoint P_Z of R7940 has the right-moving numbers of P_i, and the same count (n_B1 + n_E2 = 0 and n_B1 + n_E2 + 2 = 1 modulo 3) forbids its mass at every degree: b = 6, not 9, and its own flat direction is not in the four. Argument by hand", "the right-moving rules are derived by hand (one of them checked with the known ratio 1/2 of the symmetric orbifold), not in Lean", "one author, unreviewed; tree level at the rational point; D = 4, the lattice, the twist, the shift, colour, weak and hypercharge are chosen", "2026-12-26 (e): P_Z confirmed massless to every degree with lattice certificates, b = 6 (R8000)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7838_r7969_stored_data_of_integration_19", "agents/opus-5.5-high/scripts/su3_7_exact.py", "agents/opus-5.5-high/scripts/su3_7_cert.py", "agents/opus-5.5-high/scripts/su3_7_supports.py", "agents/opus-5.5-high/data/su3_7_exact_vacuum.json", "agents/opus-5.5-high/reports/su3-7-vacuum.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -31751,7 +31751,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R7963"]
-assumptions = ["finite list of kernels of characters of prime order (186 sets with D = 0 possible, two flat, one with the right group), rational certificates for the discarded ones; the bound 16 on the index is numerical", "does NOT exclude vacua where terms cancel or where an allowed coefficient vanishes; other readings and their conjugates not looked at", "the right-moving rules are derived by hand (one of them checked with the known ratio 1/2 of the symmetric orbifold), not in Lean", "one author, unreviewed; tree level at the rational point; D = 4, the lattice, the twist, the shift, colour, weak and hypercharge are chosen"]
+assumptions = ["finite list of kernels of characters of prime order (186 sets with D = 0 possible, two flat, one with the right group), rational certificates for the discarded ones; the bound 16 on the index is numerical", "does NOT exclude vacua where terms cancel or where an allowed coefficient vanishes; other readings and their conjugates not looked at", "the right-moving rules are derived by hand (one of them checked with the known ratio 1/2 of the symmetric orbifold), not in Lean", "one author, unreviewed; tree level at the rational point; D = 4, the lattice, the twist, the shift, colour, weak and hypercharge are chosen", "2026-12-26 (e): the colour-conjugate reading gives the same list (R8005); two other readings have none (R8006). Vacua by cancellation exist for generic coefficients: R8021"]
 evidence = ["agents/opus-5.5-high/scripts/su3_7_lattice.py", "agents/opus-5.5-high/scripts/su3_7_cert.py", "agents/opus-5.5-high/reports/su3-7-vacuum.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -31763,7 +31763,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R7963"]
-assumptions = ["with those states light the colour force diverges near 400 TeV if they weigh 1 TeV; they would need about 2e15 GeV or more (heuristic: one loop, superpartners at 1 TeV)", "breaking only the R symmetry would allow masses for all but three e pairs and three doublets; size not computed", "the hidden adjoint P_Z is massless too (note of the integrator, R7963)", "eaten directions counted in double precision", "the right-moving rules are derived by hand (one of them checked with the known ratio 1/2 of the symmetric orbifold), not in Lean", "one author, unreviewed; tree level at the rational point; D = 4, the lattice, the twist, the shift, colour, weak and hypercharge are chosen"]
+assumptions = ["with those states light the colour force diverges near 400 TeV if they weigh 1 TeV; they would need about 2e15 GeV or more (heuristic: one loop, superpartners at 1 TeV)", "breaking only the R symmetry would allow masses for all but three e pairs and three doublets; size not computed", "the hidden adjoint P_Z is massless too (note of the integrator, R7963)", "eaten directions counted in double precision", "the right-moving rules are derived by hand (one of them checked with the known ratio 1/2 of the symmetric orbifold), not in Lean", "one author, unreviewed; tree level at the rational point; D = 4, the lattice, the twist, the shift, colour, weak and hypercharge are chosen", "2026-12-26 (e): breaking the R symmetry gives masses of very different size, Lambda^2/M and Lambda^4/M^3 (R8002): not enough in the calculable range (R8004)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7838_r7969_stored_data_of_integration_19", "agents/opus-5.5-high/scripts/su3_7_unique.py", "agents/opus-5.5-high/scripts/su3_7_pairs.py", "agents/opus-5.5-high/data/su3_7_unique.json", "agents/opus-5.5-high/reports/su3-7-vacuum.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -31787,7 +31787,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R7966"]
-assumptions = ["pattern y_t ~ v, y_c and y_u ~ v^2; nothing forces the up quark to be much lighter than charm", "the right-moving rules are derived by hand (one of them checked with the known ratio 1/2 of the symmetric orbifold), not in Lean", "one author, unreviewed; tree level at the rational point; D = 4, the lattice, the twist, the shift, colour, weak and hypercharge are chosen"]
+assumptions = ["pattern y_t ~ v, y_c and y_u ~ v^2; nothing forces the up quark to be much lighter than charm", "the right-moving rules are derived by hand (one of them checked with the known ratio 1/2 of the symmetric orbifold), not in Lean", "one author, unreviewed; tree level at the rational point; D = 4, the lattice, the twist, the shift, colour, weak and hypercharge are chosen", "2026-12-26 (e): that top exists at degree 4, but in the two generic vacua it couples to an H_u that becomes heavy (R8025)"]
 evidence = ["agents/opus-5.5-high/scripts/su3_7_w.py", "agents/opus-5.5-high/reports/su3-7-vacuum.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -31811,5 +31811,528 @@ status = "symbolic"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R7963", "R7965"]
-assumptions = ["counts what holds for every value of the unknown coefficients; both proton checks and neutrinos undecided", "the flat directions of the hidden adjoint and the dilaton are not in the four", "the right-moving rules are derived by hand (one of them checked with the known ratio 1/2 of the symmetric orbifold), not in Lean", "one author, unreviewed; tree level at the rational point; D = 4, the lattice, the twist, the shift, colour, weak and hypercharge are chosen"]
+assumptions = ["counts what holds for every value of the unknown coefficients; both proton checks and neutrinos undecided", "the flat directions of the hidden adjoint and the dilaton are not in the four", "the right-moving rules are derived by hand (one of them checked with the known ratio 1/2 of the symmetric orbifold), not in Lean", "one author, unreviewed; tree level at the rational point; D = 4, the lattice, the twist, the shift, colour, weak and hypercharge are chosen", "2026-12-26 (e): two more vacua without tuned numbers, for generic coefficients, are R8021; they fail on the top too"]
 evidence = ["agents/opus-5.5-high/scripts/su3_7_unique.py", "agents/opus-5.5-high/data/su3_7_unique.json", "agents/opus-5.5-high/data/su3_7_exact_vacuum.json", "agents/opus-5.5-high/reports/su3-7-vacuum.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7970"
+title = "All 2998 stored quartic coefficients of W with at most two twist fields (five contents of the A2^3 class) follow, signs and zeros included, from a finite sum of lattice data without any integral"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R7622", "R7620"]
+assumptions = ["exact rational exponents and Gamma factors; the lattice weights (signs times roots of rationals) enter as machine numbers; agreement 4e-8, the precision stored", "quartics with four twist fields are not covered", "the pieces of the lattice sum and their weights come from the earlier code (higher_couplings_*): a common error there would not be seen", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7970_r8027_stored_data_of_integration_20", "agents/opus-5.5-high/scripts/coefficient_rule.py", "agents/opus-5.5-high/scripts/coefficient_rule_grid.py", "agents/opus-5.5-high/data/coefficient_rule_grid.json", "agents/opus-5.5-high/reports/coefficient-rule.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7971"
+title = "The grid 2^(n/6) 3^j Lambda^(k-3) (j = -1, 0, 1) holds for 92 of 100 stored different values of degree 5 and 6 (64 expected by chance) and is REFUTED as a general rule by exact degree-5 values: 0.2883957827 and 0.5053047433 Lambda^2 in 551D40AD725A"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R7970"]
+assumptions = ["three values are more than 5 sigma off; the Monte Carlo values alone could not decide, the grid is dense", "the readings 9/8 Lambda^2 and 9/16 Lambda^3 of earlier reports were coincidences: the exact values are 2^(1/6) and 2^(-5/6) Lambda^2", "the pieces of the lattice sum and their weights come from the earlier code (higher_couplings_*): a common error there would not be seen", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7970_r8027_stored_data_of_integration_20", "agents/opus-5.5-high/scripts/coefficient_rule.py", "agents/opus-5.5-high/scripts/coefficient_rule_grid.py", "agents/opus-5.5-high/data/coefficient_rule_grid.json", "agents/opus-5.5-high/data/coefficient_rule_five_551d.json", "agents/opus-5.5-high/reports/coefficient-rule.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7972"
+title = "Zero rule for the coefficients of W with zero or two twist fields: a coefficient vanishes if in some assignment of pictures the sum of pieces vanishes after averaging over the permutations of the points that keep the exponents modulo 1; it explains the five zeros that no rule predicted"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R7970", "R7554"]
+assumptions = ["independence of the assignment of pictures is a standard property (literature, not re-derived); the identity between rational functions is checked at a random point modulo 2^61 - 1", "controls: no false zero among the stored non-zero values tested (degrees 4 to 6 of four contents); it misses six quartic zeros of 551D40AD725A that the inversion w to 1/w gives", "not run on the quartics of contents 28:666 and 2", "the pieces of the lattice sum and their weights come from the earlier code (higher_couplings_*): a common error there would not be seen", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7970_r8027_stored_data_of_integration_20", "agents/opus-5.5-high/scripts/coefficient_rule.py", "agents/opus-5.5-high/scripts/coefficient_rule_pictures.py", "agents/opus-5.5-high/scripts/coefficient_rule_zero.py", "agents/opus-5.5-high/data/coefficient_rule_control.json", "agents/opus-5.5-high/reports/coefficient-rule.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7973"
+title = "That rule kills 54 further monomials of W of 0D0A9B9832EE (4 of degree 6, 36 of degree 7, 14 of degree 8) and 19 of 551D40AD725A (1, 4, 6, 8 at degrees 5 to 8), all with zero or two twist fields"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R7972", "R7779"]
+assumptions = ["the 54 were among the 197 coefficients drawn at the stored point of 0D0A9B9832EE: that point has to be solved again", "fields of 0D0A9B9832EE identified by their charges; a monomial with one of the three mixed singlets counts as zero only if all its components are", "note of the integrator: each of the 19 of 551D40AD725A contains at least two fields that are off on the 34-field support of R7682, so none enters its F equations and the zeros themselves are not affected; the masses of neutral fields were not recomputed", "the pieces of the lattice sum and their weights come from the earlier code (higher_couplings_*): a common error there would not be seen", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7970_r8027_stored_data_of_integration_20", "agents/opus-5.5-high/scripts/coefficient_rule.py", "agents/opus-5.5-high/scripts/coefficient_rule_pictures.py", "agents/opus-5.5-high/scripts/coefficient_rule_scan.py", "agents/opus-5.5-high/data/coefficient_rule_zeros.json", "agents/opus-5.5-high/reports/coefficient-rule.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7974"
+title = "Constant-term rule modulo primes 1 mod 6: no disagreement with stored values up to degree 6; it marks 22 further candidate zeros in 551D40AD725A (6 seen with two or more primes); one prime alone gives false zeros"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R7972"]
+assumptions = ["NOT proved; the background argument is heuristic; 16 of the 22 rest on p = 7 and one integral compatible with zero each", "two monomials that vanish modulo 7 have the value 0.469 +- 0.008 Lambda^5 by integration and were removed", "the pieces of the lattice sum and their weights come from the earlier code (higher_couplings_*): a common error there would not be seen", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7970_r8027_stored_data_of_integration_20", "agents/opus-5.5-high/scripts/coefficient_rule.py", "agents/opus-5.5-high/scripts/coefficient_rule_scan.py", "agents/opus-5.5-high/scripts/coefficient_rule_mc.py", "agents/opus-5.5-high/data/coefficient_rule_zeros.json", "agents/opus-5.5-high/reports/coefficient-rule.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7975"
+title = "Closed values of degree 5 and 6 as a volume times a rational: 821 stored values reproduced (268 non-zero), none in disagreement; 19 degree-6 coefficients of 551D40AD725A predicted before integration, all within 1.2 sigma"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R7974"]
+assumptions = ["the rational is recognised from its residues, not proved; six primes (five at degree 6) were taken AFTER 14 false recognitions with four", "the 19 are 8 different integrals; of the 42 non-zero degree-6 coefficients 23 stay without a closed value; nine tried at degree 7, none solved", "the pieces of the lattice sum and their weights come from the earlier code (higher_couplings_*): a common error there would not be seen", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7970_r8027_stored_data_of_integration_20", "agents/opus-5.5-high/scripts/coefficient_rule.py", "agents/opus-5.5-high/scripts/coefficient_rule_value.py", "agents/opus-5.5-high/scripts/coefficient_rule_check.py", "agents/opus-5.5-high/data/coefficient_rule_values_551d.json", "agents/opus-5.5-high/data/coefficient_rule_six_check.json", "agents/opus-5.5-high/data/coefficient_rule_control.json", "agents/opus-5.5-high/reports/coefficient-rule.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7976"
+title = "Five degree-5 values off the grid (551D40AD725A and B565D9970A05) share a one-sided simple pole; no integer relation found with 18 digits; two pairs add up to 2^(-1/3) and 2^(-1/2)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R7971"]
+assumptions = ["a search without success, with a finite basis and bounded coefficients: not a proof that they are new numbers", "that only a redefinition-invariant combination is closed is a conjecture", "the rule also stops with several holomorphic forms (154 monomials of degree 7 and 8 in 551D40AD725A, 64 in 0D0A9B9832EE) and with four or more twist fields; no recursion in the degree was found", "the pieces of the lattice sum and their weights come from the earlier code (higher_couplings_*): a common error there would not be seen", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7970_r8027_stored_data_of_integration_20", "agents/opus-5.5-high/scripts/coefficient_rule.py", "agents/opus-5.5-high/scripts/coefficient_rule_ibp.py", "agents/opus-5.5-high/data/coefficient_rule_five_551d.json", "agents/opus-5.5-high/reports/coefficient-rule.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7977"
+title = "The degree-8 coefficient (3)(35,1)(48)(61,1)(64)(111)(113)(123) of 551D40AD725A vanishes modulo 7, 13, 19 and 31 and is -0.0007 +- 0.0008 in units of Lambda^5 by integration; not proved"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R7974", "R7935"]
+assumptions = ["the other degree-8 term on that support, (35,1)^2 (48)^2 (57)^2 (73)^2, is zero only by the level-sum rule (R7672), never tested by an integral with four twist fields and untwisted legs", "reading: nothing found stops the 34-field vacuum at degree 8; this is not a proof that it continues", "the pieces of the lattice sum and their weights come from the earlier code (higher_couplings_*): a common error there would not be seen", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7970_r8027_stored_data_of_integration_20", "agents/opus-5.5-high/scripts/coefficient_rule.py", "agents/opus-5.5-high/scripts/coefficient_rule_mc.py", "agents/opus-5.5-high/data/coefficient_rule_zeros.json", "agents/opus-5.5-high/reports/coefficient-rule.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7978"
+title = "CORRECTION: exact_higher_masters.canonical loses a sign when it renames pairs whose left and right exponents differ by an odd integer; 18 zeros of mass and coupling tensors of B565D9970A05 with repeated fields are not established, and four degree-6 values read as zero within the error are not zero (-0.0149 +- 0.0016 and -0.0142 +- 0.0016)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R7626"]
+assumptions = ["the effect on the points of B565D9970A05 was not recomputed", "the pieces of the lattice sum and their weights come from the earlier code (higher_couplings_*): a common error there would not be seen", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/coefficient_rule.py", "agents/opus-5.5-high/scripts/exact_higher_masters.py", "agents/opus-5.5-high/reports/coefficient-rule.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7980"
+title = "Anomalous U(1) in the stored contents: none (T = 0) in 5 of 768 A2^3 contents, 3 det 192 models, 4 of 71 Z6-II transposition models with three families; present in the 9 Z2 x Z6-II, the 16 Z3 x Z6-I shifts with every torsion, the three models without supersymmetry (610, 607, 42) and 551D40AD725A, 0D0A9B9832EE, B565D9970A05, C14C91A0588D"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-26"
+assumptions = ["exact indices; the 107 of 1592 rigid models with T = 0 are read from R073", "with T different from zero the exactly solvable point is not a vacuum", "the stored list of each class is taken as correct; usual phases in the twisted sectors", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7970_r8027_stored_data_of_integration_20", "agents/opus-5.5-high/scripts/exact_point_siblings.py", "agents/opus-5.5-high/scripts/exact_point.py", "agents/opus-5.5-high/data/exact_point.json", "agents/opus-5.5-high/reports/exact-point.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7981"
+title = "The Fayet-Iliopoulos vector T is fixed by the stabiliser of the shift in the automorphisms of the invariant lattice; a semisimple gauge group of full rank therefore has T = 0, and T is orthogonal to every unbroken root"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-26"
+assumptions = ["short written proof: the symmetry permutes the massless fields keeping sector and chirality; not formalised", "the converse is false (R7982)", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/exact_point_census.py", "agents/opus-5.5-high/reports/exact-point.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7982"
+title = "Census of that criterion on the 2157 Z6-II classes: T lies in the fixed space in all of them; fixed dimension 0 gives T = 0 in 30 of 30 chiral classes; T = 0 in 396 of 2103 chiral classes, so the converse is false"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R7981"]
+assumptions = ["the generators of the stabiliser are sampled: the fixed dimension can only be over-estimated, so 0 is exact", "the stored list of each class is taken as correct; usual phases in the twisted sectors", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7970_r8027_stored_data_of_integration_20", "agents/opus-5.5-high/scripts/exact_point_census.py", "agents/opus-5.5-high/scripts/exact_point.py", "agents/opus-5.5-high/data/exact_point.json", "agents/opus-5.5-high/reports/exact-point.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7983"
+title = "Torus moduli without charge: Z6-I freezes all of them if and only if the left twist has order at most 2, Z6-II if and only if the invariant lattice has rank 22; the left shape 1^2 2^2 3^2 6^2 keeps 10 (Z6-II) or 8 (Z6-I)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-26"
+assumptions = ["a count of eigenvalues; agrees with the stored det 192 and rigid spectra and with the 10 of R317", "charged flat directions are not limited by it", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/exact_point.py", "agents/opus-5.5-high/reports/exact-point.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7984"
+title = "With T = 0 a combination of charges that is non-negative on all neutral fields switches off with D = 0 every field where it is positive; the Fayet-Iliopoulos term is what lifts this obstruction"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-26"
+assumptions = ["one line of proof; the anomalous U(1) also breaks the extra group", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/exact_point.py", "agents/opus-5.5-high/reports/exact-point.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7985"
+title = "CORRECTION: the contents EE876EACA315, AFC8B5BBFA11 and 0BD94F2B2C3F of a2cubed_wide.json cannot break to the Standard Model group with D = 0: six neutral fields can never be on, and an extra U(1) and four extra roots survive"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R7984"]
+assumptions = ["exact integer certificates on numerical spectra", "none of the three is among the 91 contents of R6665 (they fail its cubic top filter), so no older record changes; the stored flags were corrected in integration 20", "the stored list of each class is taken as correct; usual phases in the twisted sectors", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7970_r8027_stored_data_of_integration_20", "agents/opus-5.5-high/scripts/exact_point_yukawas.py", "agents/opus-5.5-high/data/a2cubed_wide.json", "agents/opus-5.5-high/scripts/exact_point.py", "agents/opus-5.5-high/data/exact_point.json", "agents/opus-5.5-high/reports/exact-point.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7986"
+title = "D-flat directions of the models with T = 0: from 25 (one reading of SU(3)^7) to 174; 9 of 13 non-rigid and non-semisimple ones cannot reach the Standard Model group with D = 0"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R7980", "R7984"]
+assumptions = ["upper bounds: F = 0 is solved only for SU(3)^7 (4 in the exact vacuum R7963); then A5^4D4 #23 with 33, S with 42, A3^8 #9 with 65, 04A4BC50408C with 95", "the stored list of each class is taken as correct; usual phases in the twisted sectors", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7970_r8027_stored_data_of_integration_20", "agents/opus-5.5-high/scripts/exact_point_siblings.py", "agents/opus-5.5-high/scripts/exact_point.py", "agents/opus-5.5-high/data/exact_point.json", "agents/opus-5.5-high/reports/exact-point.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7987"
+title = "None of the 18 models with T = 0 that were examined has a cubic top Yukawa; A5^4D4 #23, #24, A3^8 #9 and 04A4BC50408C allow Q d L and u d d at cubic order"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R7980"]
+assumptions = ["counts triples of components allowed by the rules, not values; every listed extra pair is massless at the exact point itself, so no stored model can be our universe while it stays there", "golay is allowed by the rules and zero by its value (R6438); det 192 and golay read from stored data; 107 rigid models with T = 0 not examined", "the stored list of each class is taken as correct; usual phases in the twisted sectors", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7970_r8027_stored_data_of_integration_20", "agents/opus-5.5-high/scripts/exact_point_yukawas.py", "agents/opus-5.5-high/scripts/exact_point.py", "agents/opus-5.5-high/data/exact_point.json", "agents/opus-5.5-high/reports/exact-point.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7988"
+title = "T = 0 with three net families excludes a cubic top Yukawa"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "conjecture"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R7987"]
+assumptions = ["18 of 18 models examined; with T different from zero 186 of 395 and 58 of 136 have one; by chance about one in a hundred; no common cause found", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/exact-point.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7989"
+title = "In D = 4 the charge-weighted chiral trace has modular weight 0 and equals T: modular invariance allows any constant, so it neither forces T = 0 nor selects D = 4"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-26"
+assumptions = ["weight count, not a proof", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/exact-point.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7990"
+title = "In 28:666 the W to -W lattice isometry acts on all 310 massless fields (234 fixed, 76 exchanged in pairs) with W phase 1/2, unique up to the known label group"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R7852"]
+assumptions = ["40 supercurrent and root equations solved in integers; 0 violations in 260 cubic terms, which were not used", "one model and one hypercharge; spectrum not recomputed; the field list is shared by the two codes", "one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7970_r8027_stored_data_of_integration_20", "agents/opus-5.5-high/scripts/m8_isometry.py", "agents/opus-5.5-high/data/m8_fields.json", "agents/opus-5.5-high/reports/m8-exact.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7991"
+title = "In 28:666 no D = 0 point is invariant under both that isometry (times any gauge element) and a baryon triality"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R7990", "R7849"]
+assumptions = ["integer certificates; the eight stored trialities are one, up to hidden symmetries and conjugation; field 84 is needed for D = 0 and its image is not neutral", "one model and one hypercharge; spectrum not recomputed; the field list is shared by the two codes", "one author, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/m8_isometry_mu.py", "agents/opus-5.5-high/scripts/m8_isometry.py", "agents/opus-5.5-high/reports/m8-exact.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7992"
+title = "In 28:666 with the baryon triality W cut at degree 6 or below has no vacuum with only the Standard Model group for any non-zero coefficients; at degree 7 the obstruction is gone with 53 of the 54 neutral vevs on"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R7849"]
+assumptions = ["complete tree at each degree: some F equation always has a single term; up to degree 5 only the cubic coefficients are used", "at degree 7 a zero is NOT shown to exist: the count of equations is heuristic and the compensating coefficients (products 12.53, 12.57, 13.53, 13.57) are not computed", "one model and one hypercharge; spectrum not recomputed; the field list is shared by the two codes", "one author, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/m8_single.py", "agents/opus-5.5-high/scripts/m8_degree.py", "agents/opus-5.5-high/scripts/m8_count.py", "agents/opus-5.5-high/reports/m8-exact.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7993"
+title = "In 28:666 with the triality there are 1564 maximal sets of vevs with W = 0 at any order and D = 0 in the Cartan; none of their subsets has F = 0 free of single-term equations, at any order"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R7992"]
+assumptions = ["integer arithmetic, complete lists, up to 40 repetitions of each field; a series of much higher terms balancing the first one is not excluded, except at small vevs", "only R symmetries that commute with the triality among labels and charges; non-abelian combinations of planes 1 and 2 not examined", "one model and one hypercharge; spectrum not recomputed; the field list is shared by the two codes", "one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7970_r8027_stored_data_of_integration_20", "agents/opus-5.5-high/scripts/m8_rsets.py", "agents/opus-5.5-high/scripts/m8_anyorder.py", "agents/opus-5.5-high/data/m8_rsets.json", "agents/opus-5.5-high/data/m8_anyorder.jsonl.gz", "agents/opus-5.5-high/reports/m8-exact.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7994"
+title = "40 of those sets would leave exactly one massless Higgs pair and no other Q, u, d, e or L pair; all 40 leave the octet massless in W, and none is a vacuum"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R7993"]
+assumptions = ["allowed masses are upper bounds on the rank", "one model and one hypercharge; spectrum not recomputed; the field list is shared by the two codes", "one author, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/m8_rsets.py", "agents/opus-5.5-high/data/m8_rsets.json", "agents/opus-5.5-high/reports/m8-exact.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7995"
+title = "In 28:666 the 16-vev octet mass reaches about 1e7 GeV times its unknown coefficient at D = 0 with all vevs below 0.3 (4e9 GeV below 0.4); corrects the reading of R7850"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R7850"]
+assumptions = ["16 vevs do not mean light: long-lived gluinos are excluded below 2000 GeV (arXiv:1902.01636, abstract only), so the octet can pass from vevs just below 0.25 if the coefficient is of order one", "if the coefficient is zero this route closes", "one model and one hypercharge; spectrum not recomputed; the field list is shared by the two codes", "one author, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/m8_octet.py", "arXiv:1902.01636", "agents/opus-5.5-high/reports/m8-exact.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7996"
+title = "Second short code for the baryon triality and D = 0 of 28:666: 0 violations in 260 cubic terms, D^2 = 5e-31 with 54 neutral singlets and exactly 12 unbroken generators"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R7849"]
+assumptions = ["imports nothing of the first code but reads the same field list; with one phase changed the control fails six times", "one model and one hypercharge; spectrum not recomputed; the field list is shared by the two codes", "one author, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/m8_check.py", "agents/opus-5.5-high/data/m8_fields.json", "agents/opus-5.5-high/reports/m8-exact.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7997"
+title = "Least vev orders of masses, Yukawas and neutrino operators of 28:666 with the triality: every extra pair within five vevs, up Yukawa cubic with rank 3, seesaw operators allowed; H_u can be massive from seven vevs"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R7849"]
+assumptions = ["selection rules: bounds, not values; a light Higgs pair needs a tuning; lepton number is not conserved and the lightest superpartner is not stable", "one model and one hypercharge; spectrum not recomputed; the field list is shared by the two codes", "one author, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/m8_orders.py", "agents/opus-5.5-high/reports/m8-exact.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7998"
+title = "In 28:666 without the triality the four vev sets found invariant under the W to -W isometry that let every extra pair be massive also allow mu; any such set leaves the octet massless in W"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R7990"]
+assumptions = ["INCOMPLETE search (20 minutes of tree) for the four sets; the statement on the octet is symbolic", "one model and one hypercharge; spectrum not recomputed; the field list is shared by the two codes", "one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7970_r8027_stored_data_of_integration_20", "agents/opus-5.5-high/scripts/m8_isometry_mu.py", "agents/opus-5.5-high/data/m8_mirror_sets.json", "agents/opus-5.5-high/reports/m8-exact.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8000"
+title = "Exact vacuum of the SU(3)^7 model: the only matter of the hidden SU(3) is one chiral adjoint P_Z; P_Z^n is allowed in W only for n = 4 mod 6, so it is massless to every degree and b = 6"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R7963", "R7940"]
+assumptions = ["confirms by lattice certificates the note of the integrator on R7963", "the right-moving rules are derived by hand, not in Lean", "one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7970_r8027_stored_data_of_integration_20", "agents/opus-5.5-high/scripts/su3_7_hidden.py", "agents/opus-5.5-high/data/su3_7_hidden.json", "agents/opus-5.5-high/reports/su3-7-condensate.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8001"
+title = "That hidden sector is N = 2 SU(3) without matter deformed by u^2; the vacua that break the R symmetry have u of order Lambda^2, and one at u = v = 0 keeps it"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R8000"]
+assumptions = ["own argument on the known curves (hep-th/9411057 and hep-th/9411048, abstracts only); the dilaton and the flat directions are not stabilised", "the right-moving rules are derived by hand, not in Lean", "one author, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/su3_7_hidden.py", "agents/opus-5.5-high/data/su3_7_hidden.json", "agents/opus-5.5-high/reports/su3-7-condensate.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8002"
+title = "Masses from that hidden sector: at most Lambda^2/M for Q, u, five d and the weak triplet, Lambda^4/M^3 for both octets; with the sector parity kept three e and three doublet pairs stay massless, and mu = 0 is tied to the massless e pairs"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R8000", "R7965"]
+assumptions = ["the powers are symbolic; the sizes are heuristic upper bounds with coefficients and vevs of order one", "the right-moving rules are derived by hand, not in Lean", "one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7970_r8027_stored_data_of_integration_20", "agents/opus-5.5-high/scripts/su3_7_hidden.py", "agents/opus-5.5-high/data/su3_7_hidden.json", "agents/opus-5.5-high/reports/su3-7-condensate.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8003"
+title = "With b = 6 and level 2 the order-2 masses pass 2e15 GeV only for 1/alpha <= 3.2 at the string scale and the octets only for 1/alpha <= 1.7; at 1/alpha = 25 the order-2 masses are 1e-5 GeV"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R8002"]
+assumptions = ["unknown numbers of order one; with a factor 10 the limits are 4.2 and 2.2", "the right-moving rules are derived by hand, not in Lean", "one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7970_r8027_stored_data_of_integration_20", "agents/opus-5.5-high/scripts/su3_7_hidden_forces.py", "agents/opus-5.5-high/data/su3_7_hidden_forces.json", "agents/opus-5.5-high/reports/su3-7-condensate.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8004"
+title = "No self-consistent one-loop unification for alpha <= 0.2 even with all masses free below their maxima; with the masses at their maxima the best miss is 2.0 in 1/alpha (limit 0.5); the top Yukawa is at most about (Lambda/M)^2, 2e-3 there"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R8003"]
+assumptions = ["no string thresholds; with alpha about 0.3 one loop is not reliable; the forces fit only with a dozen free masses and alpha >= 0.34", "the right-moving rules are derived by hand, not in Lean", "one author, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/su3_7_hidden_forces.py", "agents/opus-5.5-high/data/su3_7_hidden_forces.json", "agents/opus-5.5-high/reports/su3-7-condensate.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8005"
+title = "The colour-conjugate reading of the SU(3)^7 model has the same neutral scalars and rules, hence the same list of vacua"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R7964"]
+assumptions = ["the right-moving rules are derived by hand, not in Lean", "one author, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/su3_7_top_singlets.py", "agents/opus-5.5-high/reports/su3-7-condensate.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8006"
+title = "In the readings NWWNCN and NNNCNW (levels 2, 2, 10/3) of the SU(3)^7 model no set of fields with F = 0 by selection rules leaves the Standard Model group"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R7964"]
+assumptions = ["finite walk with primes 2 and 3 only; larger primes not followed", "the right-moving rules are derived by hand, not in Lean", "one author, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/su3_7_top_singlets.py", "agents/opus-5.5-high/data/su3_7_top_singlets.txt", "agents/opus-5.5-high/reports/su3-7-condensate.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8007"
+title = "Of the 187 stable sets of the reading CNcNNW 47 leave the Standard Model group; 46 of them allow a top with the family singlets F1 or F3, and none of these has F = 0 by selection rules; 37 have a lone exact cubic term in some F equation and nine do not"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R7964"]
+assumptions = ["CORRECTED reading: a lone cubic term does not by itself exclude a set, because larger terms can balance it when some vev is small; the 47 sets are recounted in R8023", "unbroken dimension 12 is a numerical rank", "the right-moving rules are derived by hand, not in Lean", "one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7970_r8027_stored_data_of_integration_20", "agents/opus-5.5-high/scripts/su3_7_top_singlets.py", "agents/opus-5.5-high/data/su3_7_top_singlets.txt", "agents/opus-5.5-high/reports/su3-7-condensate.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8020"
+title = "SU(3)^7, the nine sets with a singlet top: D-flat dimensions minus F conditions (exact gauge relations taken out) are +2, +3, +1, -8, -18, -12, -12, 0, 0"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R8007"]
+assumptions = ["HEURISTIC conclusion: sets 4 to 7 need at least 8, 18, 12 and 12 relations among unknown coefficients; not a proof of impossibility; sets 8 and 9 are isolated points at vevs of order one, undecided", "the terms of A, B, C, P beyond the cubic one are removed by N = 2 (physical argument); the hidden sector and non-perturbative effects are not included", "the right-moving rules are derived by hand, not in Lean", "one author, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/su3_7_nine.py", "agents/opus-5.5-high/reports/su3-7-nine.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8021"
+title = "Sets 1 and 2 are supersymmetric vacua with exactly the Standard Model group for generic values of the unknown coefficients: four conditions, linear in four products of vevs at leading order; two and three complex flat directions left"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R8020"]
+assumptions = ["the counting is symbolic; that it holds to all orders is heuristic; the condition is a non-zero determinant, not a precise value", "the degree-4 term B2 P1 D2 F2 does not vanish on set 1 but cancels against the other degree-4 terms", "the terms of A, B, C, P beyond the cubic one are removed by N = 2 (physical argument); the hidden sector and non-perturbative effects are not included", "the right-moving rules are derived by hand, not in Lean", "one author, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/su3_7_nine.py", "agents/opus-5.5-high/scripts/su3_7_nine_w.py", "agents/opus-5.5-high/reports/su3-7-nine.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8022"
+title = "Example points on sets 1 and 2 with D = F = 0 for W up to degree 13 and one fixed choice of the unknown coefficients: V = 2e-115 and 3e-120"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R8021"]
+assumptions = ["ONE choice of coefficients (seed 1), an example and not a search", "the report proposed V < 1e-119, which holds for set 2 only", "the terms of A, B, C, P beyond the cubic one are removed by N = 2 (physical argument); the hidden sector and non-perturbative effects are not included", "the right-moving rules are derived by hand, not in Lean", "one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7970_r8027_stored_data_of_integration_20", "agents/opus-5.5-high/scripts/su3_7_nine_point.py", "agents/opus-5.5-high/data/su3_7_nine_point_1.json", "agents/opus-5.5-high/data/su3_7_nine_point_2.json", "agents/opus-5.5-high/reports/su3-7-nine.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8023"
+title = "Of the 47 sets with the Standard Model group only five have more D-flat dimensions than conditions; at small vevs and generic coefficients only the exact vacuum and sets 1 and 2 survive; corrects the reading of R8007"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R8007", "R8020"]
+assumptions = ["the counts are symbolic; set 3 is a vacuum at small vevs only if the degree-5 coefficients of B2^2, B2 B3 and B3^2 with D2^2 E2 satisfy 4 alpha gamma = beta^2", "13 sets with as many directions as conditions, at vevs of order one, are undecided", "the terms of A, B, C, P beyond the cubic one are removed by N = 2 (physical argument); the hidden sector and non-perturbative effects are not included", "the right-moving rules are derived by hand, not in Lean", "one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7970_r8027_stored_data_of_integration_20", "agents/opus-5.5-high/scripts/su3_7_nine_read.py", "agents/opus-5.5-high/data/su3_7_nine_every.txt", "agents/opus-5.5-high/reports/su3-7-nine.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8024"
+title = "Pairs massless to every degree for any coefficients: set 1: 2 e, 3 doublets, 2 octets, 1 weak triplet; set 2: 3 e, 3 doublets, 1 octet, 1 weak triplet; the extra Q, u and all six d can get mass, and mu = 0 is protected"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R8021"]
+assumptions = ["class by class with the Goldstone directions taken out; a plain matching misses protected pairs", "in set 2 the second octet has no mass at least to degree 13", "the terms of A, B, C, P beyond the cubic one are removed by N = 2 (physical argument); the hidden sector and non-perturbative effects are not included", "the right-moving rules are derived by hand, not in Lean", "one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7970_r8027_stored_data_of_integration_20", "agents/opus-5.5-high/scripts/su3_7_nine_read.py", "agents/opus-5.5-high/scripts/su3_7_nine_mass.py", "agents/opus-5.5-high/data/su3_7_nine_mass_1.json", "agents/opus-5.5-high/data/su3_7_nine_mass_2.json", "agents/opus-5.5-high/reports/su3-7-nine.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8025"
+title = "In sets 1 and 2 the doublets H_u that stay massless couple only to quarks that become heavy: the top Yukawa vanishes to every degree for any coefficients"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R8024"]
+assumptions = ["another Higgs chosen by hand: the degree-4 top needs 3 and 4 tuned conditions, more than the flat directions; one condition in set 2 gives a degree-6 top of 0.04 for vevs up to 0.54 and 0.13 up to 0.77, one family only (numerical, one example of the coefficients)", "the terms of A, B, C, P beyond the cubic one are removed by N = 2 (physical argument); the hidden sector and non-perturbative effects are not included", "the right-moving rules are derived by hand, not in Lean", "one author, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/su3_7_nine_read.py", "agents/opus-5.5-high/scripts/su3_7_nine_higgs.py", "agents/opus-5.5-high/reports/su3-7-nine.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8026"
+title = "One loop, all unprotected masses free: no unification with partners at 1 TeV; not excluded near 1e6 to 1e10 GeV (set 1) and near 1e8 GeV (set 2)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R8024"]
+assumptions = ["no string thresholds; many more free masses than forces; the two example points miss by 3.1 and 6.5; the proton is not protected", "the terms of A, B, C, P beyond the cubic one are removed by N = 2 (physical argument); the hidden sector and non-perturbative effects are not included", "the right-moving rules are derived by hand, not in Lean", "one author, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/su3_7_nine_read.py", "agents/opus-5.5-high/reports/su3-7-nine.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8027"
+title = "Second code: D = 0 to 4e-51 and exactly the 12 generators of the Standard Model unbroken at the examples of sets 1 and 2"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-26"
+depends_on = ["R8022"]
+assumptions = ["F = 0 was not repeated with a second code", "same author", "the right-moving rules are derived by hand, not in Lean"]
+evidence = ["agents/opus-5.5-high/scripts/su3_7_nine_check.py", "agents/opus-5.5-high/data/su3_7_nine_point_1.json", "agents/opus-5.5-high/data/su3_7_nine_point_2.json", "agents/opus-5.5-high/reports/su3-7-nine.md", "notes/e6-transposition-331.md"]

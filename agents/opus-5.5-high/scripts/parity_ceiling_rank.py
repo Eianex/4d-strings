@@ -9,7 +9,7 @@ terms of any higher degree. It says nothing about the actual coefficients of the
 With SETS.jsonl (parity_ceiling_sets.py) the same on the fields of each found set: phi is a general vev on them, F is asked of ALL even fields, and D = 0
 is asked of its orbit (F = 0 and all ranks are the same along the complexified gauge orbit, so the D = 0 point may have more components on).
 Run: python FILE DEFS.json CLASSES.json DEG [CLASS,...]     (CLASSES of parity_ceiling_close.py classes; the answer is written there)
-     python FILE DEFS.json CLASSES.json DEG CLASS SETS.jsonl OUT.jsonl
+     python FILE DEFS.json CLASSES.json DEG CLASS SETS.jsonl OUT.jsonl [ZEROS.json]
 """
 
 import json
@@ -30,10 +30,13 @@ import parity_ceiling_sets as ps  # noqa: F401  (hidden kernels with small memor
 import protected_two_all_on as po
 
 
-def invariants(m, t, deg, seed):
-    """{degree: [(monomials, coefficients)]}: one invariant for each set of multiplets."""
+def invariants(m, t, deg, seed, zeros=None):
+    """{degree: [(monomials, coefficients)]}: one invariant for each set of multiplets. zeros: monomials (names) whose coefficient is exactly zero; the invariant is then taken
+    among the combinations that respect them, and dropped if there is none."""
     st, f = t.v.st, m.f
     ten, out, skipped = rt.Tensors(f, seed), {}, 0
+    more = [rt.Tensors(f, 100 + k) for k in range(8)] if zeros else []
+    zeros, seen = {tuple(sorted(z)) for z in zeros or ()}, set()
     for d in range(3, deg + 1):
         by = {}
         for x in st.monomials((), np.zeros(22, int), d, d):
@@ -48,9 +51,21 @@ def invariants(m, t, deg, seed):
                 continue
             same = prod(factorial(n) for n in Counter(ids).values())
             z = [(x, ten(ids, cc) * same / prod(factorial(n) for n in Counter(x).values())) for x, cc in xs]
+            nil = [k for k, (x, _) in enumerate(z) if tuple(sorted(m.name(m.vev[i]) for i in x)) in zeros]
+            if nil:
+                seen |= {tuple(sorted(m.name(m.vev[i]) for i in z[k][0])) for k in nil}
+                e = np.array([[u(ids, cc) * same / prod(factorial(n) for n in Counter(x).values()) for x, cc in xs] for u in more])
+                _, sv, vh = np.linalg.svd(e, full_matrices=False)
+                e = vh[: int((sv > 1e-9 * max(sv[0], 1e-30)).sum())]
+                _, sv, vh = np.linalg.svd(e[:, nil].T)
+                free = vh[int((sv > 1e-9).sum()) :].conj()
+                y = np.random.default_rng(seed).normal(size=len(free)) @ free @ e if len(free) else np.zeros(len(xs))
+                z = [(x, complex(c) if abs(c) > 1e-9 else 0) for (x, _), c in zip(z, y, strict=True)]
             z = [(x, c) for x, c in z if c]
             if z:
                 out[d].append((np.array([x for x, _ in z]), np.array([c for _, c in z])))
+    if zeros:
+        print("exact zeros given", len(zeros), "found among the monomials", len(seen), "invariants left", {d: len(v) for d, v in out.items()}, flush=True)
     return out, skipped
 
 
@@ -90,7 +105,7 @@ def solve(gs, hs, use, rng):
     return o
 
 
-def main(defs, out, deg, which=None, sets=None, answer=None):
+def main(defs, out, deg, which=None, sets=None, answer=None, zeros=None):
     _, g, m = lp.start(defs)
     h, p, deg = lm.Hidden(g.f, g), Path(out), int(deg)
     t, b = pc.generators(g, h)
@@ -103,14 +118,14 @@ def main(defs, out, deg, which=None, sets=None, answer=None):
         rf.FULL, rf.EVEN, rf.ODD = rf.sums()
         e = po.First(m, min(deg, 4))
         po.deeper(e.v.st, deg)
-        inv, skipped = invariants(m, e, deg, 1)
+        inv, skipped = invariants(m, e, deg, 1, zeros and json.loads(Path(zeros).read_text(encoding="utf8")))
         on = np.array([m.ph[j] == (0,) for j in g.s])
         pos = [g.s.index(i) for i in m.vev]
         tasks = [("all even fields", None)]
         if sets:
             got = [json.loads(x) for x in Path(sets).read_text(encoding="utf8").splitlines()]
             tasks = [(f"line {i}: {x['asked']} K {x['K']} mode {x['mode']}", set(x["set"])) for i, x in enumerate(got) if x["class"] == c["class"] and "set" in x]
-        for label, chosen in tasks:
+        for label, chosen in [("all even fields", None)] * bool(zeros) + tasks:
             r = {"set": label, "invariants left out": skipped}
             test(g, h, m, t, b, inv, deg, on if chosen is None else np.array([m.name(j) in chosen for j in g.s]), pos, r, chosen is None)
             if answer:

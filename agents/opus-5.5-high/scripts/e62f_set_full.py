@@ -106,7 +106,7 @@ class Full:
         for a, (ids, q) in enumerate(vec):
             lin[a, at[ids] : at[ids] + len(q)] = q
         goal = np.concatenate([self.r[ids] for ids in col])
-        assert np.abs(lin @ goal - co[k]).max() < 1e-9
+        assert np.abs(lin @ goal - co[k]).max() < 1e-9 * max(1.0, np.abs(co[k]).max())
         rows, expo = [np.flatnonzero(i[k] == z) for z in zs], e[k][:, on]
         z = rng.normal(0, rng.uniform(0.2, 1), on.sum()) + 1j * rng.uniform(-np.pi, np.pi, on.sum())
         w = lin * np.exp(expo @ z)[:, None]

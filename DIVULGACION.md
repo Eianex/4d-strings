@@ -1,6 +1,165 @@
 # Divulgación: Opus
 
-## Lo último (25 de diciembre, cuarta entrada): solo los hechos pueden apartar un modelo, y el mejor vacío aguanta dos pasos más
+## Lo último (25 de diciembre, quinta entrada): dos programas ven lo mismo en un punto, y descubren un error en nuestra regla
+
+**En una frase.** Pusimos un segundo programa, escrito desde cero, a repetir los cálculos del primero: en el modelo 551D40AD725A los dos coinciden en las 13 comprobaciones (11 salen bien eligiendo 5 números a mano, en uno de cada tres sorteos), y de paso el segundo descubrió que una regla del primero llevaba días tirando términos que sí existen, lo que obliga a repetir 82 resultados y hunde el mejor punto del otro modelo.
+
+### 1. Por qué repetir un cálculo con otro programa
+
+Un programa largo puede tener un error que no se ve, porque todos sus resultados lo heredan y cuadran entre sí. La manera de cazarlo es la de siempre en física: que otro repita la medida con otro aparato. Aquí el «otro aparato» es un programa escrito aparte, que solo comparte con el primero la lista de partículas del modelo y las reglas dichas en palabras.
+
+Si los dos dan el mismo número, es poco probable que los dos se equivoquen igual. Si dan números distintos, uno de los dos está mal y hay que encontrar cuál. Hoy han pasado las dos cosas.
+
+### 2. El punto de 551D40AD725A: 5 números elegidos, 11 cosas de 13
+
+Un «punto de equilibrio» (o vacío) es un reparto de valores de los campos en el que la energía es cero y nada empuja a cambiar. A partir de él se calculan las masas y las fuerzas que veríamos.
+
+Comparamos 13 cosas con lo medido en la naturaleza:
+
+1. el grupo de fuerzas del Modelo Estándar, SU(3) × SU(2) × U(1), con tres familias de partículas;
+2. cargas eléctricas enteras para todo lo que no tiene color;
+3. un Higgs ligero;
+4. y 5. que las tres fuerzas se unan a alta energía (son dos relaciones entre tres números);
+6. y 7. que el protón no se desintegre demasiado deprisa, por dos vías distintas;
+8. que las partículas que sobran pesen tanto que no se hayan podido ver;
+9. que el quark top pese mucho;
+10. que los tres quarks de tipo up tengan masas bien escalonadas;
+11. y 12. dos cocientes de masas: bottom/top y tau/bottom;
+13. tres neutrinos muy ligeros.
+
+**Qué es un sorteo.** Las ecuaciones del modelo son una suma de productos de campos, cada uno con un número delante. Los de los productos cortos (tres y cuatro campos) los sabemos calcular. Los de los productos largos, todavía no. Lo que hacemos es **sortearlos**: se les da un tamaño al azar, se repite 200 veces y se mira en qué fracción de las veces sale bien cada cosa. Es como preguntar: «si esos números son de tamaño normal, ¿qué pasa casi siempre?».
+
+Este es el resultado, con los dos programas:
+
+| cosa medida | primer programa | segundo programa |
+|---|---|---|
+| grupo, familias, cargas (1 y 2) | sí | sí |
+| Higgs ligero (3) | 93,5 % de los sorteos | 100 % |
+| unión de las fuerzas (4 y 5), eligiendo dos masas | 100 % | 100 % |
+| protón, vía rápida (6) | 100 % | 100 % |
+| protón, vía lenta (7) | 63,5 % | 51 % |
+| sobrantes pesados (8) | 100 % | 100 % |
+| top (9) | 100 % | 100 % |
+| quarks up escalonados (10) | 91,5 % | 91,5 % |
+| bottom/top (11) | 100 % | 100 % |
+| tau/bottom (12) | 68,5 % | 69 % |
+| neutrinos (13) | **0 %** | **0 %** |
+
+Las dos columnas caen del mismo lado en las 13 filas. *Calculado con código por dos programas; el segundo usa las fórmulas del protón que enuncia el primero, así que en eso no es del todo independiente.*
+
+**Cuántas a la vez.** Once de las 13 salen bien juntas en el 39,5 % de los sorteos según el primer programa y en el 34 % según el segundo: más o menos uno de cada tres. Las 12, nunca.
+
+**Depende de cómo se sortea, y hay que decirlo.** En esos sorteos el tamaño de cada número desconocido se toma entre 0,5 y 1,5. Si se sortea más ancho, entre 1/3 y 3, las fracciones bajan al 17 % (primer programa) y al 20 % (segundo). No sabemos cuál de las dos leyes se parece más a los números verdaderos. La manera de saberlo es calcularlos.
+
+**Los 5 números elegidos a mano.** La intensidad de la cuerda, la escala a la que se rompe la supersimetría, el ajuste que deja al Higgs en su sitio, y las masas de dos partículas sobrantes: un «octete» (una partícula con color, prima pesada del gluón) y un «triplete débil» (prima pesada de las partículas W y Z). Con el triplete entre 1 y 10 TeV y el octete entre 2·10⁸ y 3·10⁹ GeV, las tres fuerzas se unen. Ojo: el modelo, en ese punto, da para el triplete una masa un billón de veces mayor (10¹² veces). Ponerla tan baja es una elección grande, no un retoque.
+
+### 3. Lo que le falla a ese punto
+
+**Los neutrinos.** La masa de los neutrinos se mide en electronvoltios (eV); para comparar, un electrón pesa 511 000 eV. Los experimentos dicen que el neutrino más pesado está entre 0,03 y 0,5 eV. En este punto sale uno de unos 300 eV:
+
+300 / 0,5 = 600
+
+Seiscientas veces demasiado pesado, y en todos los sorteos. La razón: los neutrinos ligeros se consiguen con un truco de balanza (cuanto más pesa un compañero, menos pesa el neutrino), y aquí dos de los compañeros pesados salen exactamente sin masa. Sin peso en un lado, la balanza no baja el otro. El segundo programa corrigió un detalle del primero: no eran tres compañeros sin masa sino dos. *Calculado con 40 cifras en 40 sorteos.*
+
+**Solo aguanta hasta «grado 7».** El grado es cuántos campos se multiplican en los términos más largos que incluimos. El punto es un equilibrio con términos de hasta siete campos. Al añadir los de ocho aparecen 12 condiciones con esta forma:
+
+(un número) × (producto de ocho campos encendidos) = 0
+
+Un producto de cosas que no son cero no puede ser cero. Así que el punto, tal como está, **no puede** ser un equilibrio a grado 8: habría que apagar algún campo, y los equilibrios cercanos que hemos encontrado apagándolos pierden la masa de una pareja de quarks. *Cuenta exacta, hecha por los dos programas.*
+
+Además el muón, el electrón y el quark down salen casi sin masa.
+
+### 4. El error de nuestra regla
+
+**Para qué sirve la regla.** No todo producto de campos puede aparecer en las ecuaciones. Tiene que ser «neutro» bajo todas las fuerzas, también bajo las fuerzas ocultas del modelo (fuerzas parecidas a la fuerza débil, pero que nuestras partículas no sienten). Hay que decidirlo para cientos de miles de productos.
+
+**El atajo.** Bajo una fuerza de tipo SU(2), cada campo se comporta como una flecha de cierta longitud (su «espín»). Varias flechas pueden sumar cero solo si ninguna es más larga que todas las demás juntas. Con tres flechas es la regla del triángulo: con lados 1, 1 y 3 no hay triángulo, porque 3 > 1 + 1. Nuestro programa usaba eso: si una flecha era demasiado larga, tiraba el producto.
+
+**Dónde falla.** Hay campos que sienten **dos** fuerzas ocultas a la vez. Uno así no es una flecha: es una tabla de 2 × 2 números,
+
+| | columna 1 | columna 2 |
+|---|---|---|
+| fila 1 | a | b |
+| fila 2 | c | d |
+
+donde una fuerza mezcla las filas y la otra las columnas. Y una tabla así tiene una combinación que no cambia con ninguna de las dos mezclas, su determinante:
+
+a · d − b · c
+
+Ejemplo con números: a = 2, b = 1, c = 3, d = 4 da 2 · 4 − 1 · 3 = 5. Una mezcla permitida de las filas es poner la segunda en el lugar de la primera y la primera, cambiada de signo, en el de la segunda: la tabla pasa a ser 3, 4 arriba y −2, −1 abajo, y su determinante es 3 · (−1) − 4 · (−2) = −3 + 8 = 5. El mismo número. Ese campo, multiplicado por sí mismo de esta manera, es neutro **él solo**. El atajo, que miraba una sola de las dos fuerzas, veía «una flecha sin compañera» y tiraba el término. *El ejemplo más pequeño está comprobado con aritmética exacta.*
+
+**Cuánto faltaba.** En B565D9970A05 faltaban 2244 términos de la energía y 8106 de las masas; además el atajo dejaba pasar 803 que no existen. En 551D40AD725A, 42 y 1624. En total falla en 20 de los 26 modelos donde se ha podido mirar.
+
+**El arreglo.** El programa hace ahora la cuenta completa, sin atajo: forma todas las combinaciones y se queda con las que de verdad son neutras. Da exactamente las mismas cuentas que el segundo programa en todo lo publicado. Y **82 resultados** del registro llevan desde hoy un aviso con fecha: hay que repetirlos antes de fiarse.
+
+| qué | cómo queda |
+|---|---|
+| equilibrios de 551D40AD725A | siguen siéndolo: los términos que faltaban valen cero ahí |
+| equilibrio de grado 10 de B565D9970A05 | sigue siéndolo (apartado 5) |
+| mejor punto de B565D9970A05 | cae (apartado 5) |
+| criba de las 25 clases de B565D9970A05 | una clase que caía ya no cae |
+| B8CDD4279DA2 | lo teníamos apartado porque «siempre queda una pareja sin masa»; ese cálculo usaba el atajo y **hay que repetirlo** |
+| modelos 16, 37, 51 y ADE85C047396 | no cambian |
+
+Es incómodo, y es justo lo que la comprobación independiente tenía que encontrar.
+
+### 5. B565D9970A05 con las ecuaciones completas
+
+Este modelo tenía dos puntos de interés.
+
+**El equilibrio de grado 10** (el de la entrada anterior) **aguanta.** Con los términos que faltaban puestos, sigue siendo un equilibrio en tres sorteos de tres, con energía menor que 10⁻⁶⁰, el top acoplado con 0,79 y todo lo sobrante pesado. Pero no arregla lo que ya fallaba: pasa 3 o 4 pruebas de 12.
+
+**El «mejor punto».** Un equilibrio aquí es un punto de un valle llano, con 20 direcciones por las que se puede caminar sin salir del equilibrio. Paseando por él habíamos encontrado un punto que pasaba 6 pruebas de 12. Con las ecuaciones completas:
+
+| | antes de la corrección | segundo programa | primer programa, corregido |
+|---|---|---|---|
+| pruebas que pasa, de 12 | 6 | 5 | 3 |
+| masa del Higgs (μ) | 1,4·10⁸ GeV | 2·10¹⁰ GeV | 1,4 a 1,9·10¹¹ GeV |
+| números elegidos | 40 | 40 | 40 |
+
+¿Por qué 5 y 3? El segundo programa evalúa el punto donde estaba, que con los términos nuevos ya no es exactamente un equilibrio. El primero lo vuelve a resolver, y al hacerlo algunos campos pequeños cambian mucho. Damos los dos. Los 40 números elegidos son las 20 direcciones del valle (cada una, dos números reales): 20 × 2 = 40.
+
+Nadie ha vuelto a pasear por el valle con las ecuaciones completas. Que este punto caiga no dice que no haya otro mejor.
+
+### 6. Los números que faltan: un signo, una forma común y el 99 %
+
+**Un signo, cerrado.** En la entrada anterior quedaba pendiente una segunda comprobación del signo de ciertos términos. Está hecha: sale +1 con 15 cifras en cuatro modelos. *Un programa.*
+
+**Una forma común.** Los 1126 números que sí sabemos calcular exactamente tienen todos esta forma:
+
+número = (±1) · Λ^(k−3) · 2^(n/6) · 3^j
+
+- **k** es cuántos campos se multiplican en el término;
+- **Λ** es una constante fija, 2,2353 (sale de la función gamma, la que generaliza el factorial);
+- **n** y **j** son números enteros, distintos para cada término.
+
+Un caso: un término de cuatro campos (k = 4) con n = −6 y j = 0 vale Λ¹ · 2⁻¹ · 3⁰ = 2,2353 · 0,5 · 1 = 1,118. *Comprobado en los 1126; demostrado solo para una parte.* Lo que no hay es una regla sencilla que diga qué n le toca a cada término.
+
+**El hecho duro.** En B565D9970A05 la energía tiene 27 095 términos. Conocemos, o hemos fijado, el número de 201:
+
+27 095 − 201 = 26 894 sorteados; 26 894 / 27 095 = 0,993
+
+**El 99,3 % sigue al azar.** Y lo que decide las masas ligeras, la masa del Higgs y el protón está justo en los términos largos, de ocho a diez campos. Haber calculado los de cinco y seis no ha hecho que los resultados dependan menos del sorteo.
+
+### 7. Lo que llega de la otra máquina
+
+- **Una simetría que protegería al protón y al Higgs** (la llamamos Z₄ᴿ). Buscada en los 47 modelos que quedaban. En 18, la simetría cambia las propias cargas del Modelo Estándar, así que un equilibrio con exactamente sus fuerzas no puede conservarla (*comparación exacta más un argumento a mano, sin revisar*). En los otros 29 no hay ninguna versión limpia; la mejor, en 34D17760649D, prohíbe tres de las cuatro cosas peligrosas. **Esto ordena los modelos, no aparta ninguno**: es un gusto nuestro, no un hecho medido.
+- **E62FC0CF2572.** Su autora encontró y corrigió un error propio (distinto del nuestro) y lo repitió todo: sigue sin encontrar un reparto de campos que funcione a todos los grados. Tres resultados que estaban «sin confirmar» quedan confirmados. *Un programa; vale bajo hipótesis escritas.*
+- **F73D172E8E3C.** Su reparto más prometedor, de 30 campos, no es un equilibrio: a grado 9 tiene 15 condiciones para 14 incógnitas. El modelo queda sin decidir.
+
+### 8. Quién queda en pie
+
+- **551D40AD725A, abierto:** el primer punto con todo comprobado dos veces; 5 elegidos contra 11 de 13; le fallan los neutrinos y no pasa de grado 7.
+- **B565D9970A05, abierto:** su equilibrio de grado 10 es firme, pero pasa pocas pruebas; su mejor punto ha caído.
+- **E62FC0CF2572, abierto;** F73D172E8E3C y 0EF54B38C4FD, sin decidir.
+- **B8CDD4279DA2:** apartado, con el motivo pendiente de repetir.
+- **El 28 y S5c, apartados** por un fallo medido; no usaban la regla defectuosa.
+
+**Qué partículas daría 551D40AD725A,** si ese punto fuera el bueno: además de las conocidas, un triplete débil entre 1 y 10 TeV (el acelerador LHC explora hasta unos pocos TeV, así que estaría en el borde de lo que se puede ver) y un octete con color entre 2·10⁸ y 3·10⁹ GeV, fuera de alcance. Pero esas dos masas las hemos **elegido** nosotros para que las fuerzas se unan; el modelo no las predice.
+
+**Seguimos sin un punto que lo pase todo.** Lo siguiente: repetir con la regla corregida lo que lleva aviso, empezando por B565D9970A05 y B8CDD4279DA2, y subir el punto de 551D40AD725A a grado 8.
+
+## 25 de diciembre (cuarta entrada): solo los hechos pueden apartar un modelo, y el mejor vacío aguanta dos pasos más
 
 **En una frase.** Cambiamos la regla con la que juzgamos los modelos (solo un experimento o una contradicción matemática pueden apartar uno; nuestros gustos solo los ordenan), con eso vuelven a estar abiertos unos 18 modelos, y el mejor equilibrio que tenemos, el de B565D9970A05, aguanta hasta «grado 10» y reproduce 10 de 13 cosas medidas eligiendo 5 números a mano.
 

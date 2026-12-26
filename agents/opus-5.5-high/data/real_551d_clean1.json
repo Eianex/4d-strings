@@ -1,0 +1,9 @@
+{
+ "support": "the 38 fields of the old point without (69,0), (76,2), (59,2), (27,2)",
+ "largest number of extra fields switched off": 1,
+ "sets without single-term equation at degree 8": 0,
+ "of them with a D cone": 0,
+ "with a D cone, no single-term equation at 9 and 10 either, every pair block of full rank with at most 8 vevs": 0,
+ "of those, passing the torus test at degree 10": 0,
+ "rows": []
+}

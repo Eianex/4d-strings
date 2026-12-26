@@ -1,0 +1,164 @@
+{
+ "note": "degree-4 and degree-6 rows of the octet and W3 mass tensors of 551D40AD725A character 39; mu = d^6 W / (g_st^4 alpha'^(3/2)), Monte Carlo of higher_couplings_mc",
+ "samples": 1000000,
+ "rows": [
+  {
+   "tensor": "MW3",
+   "degree": 4,
+   "fields": [
+    28,
+    30,
+    140,
+    189
+   ],
+   "vevs": [
+    "(62, 0)",
+    "(91, 0)"
+   ],
+   "legs": [
+    28,
+    30
+   ],
+   "oscillator state": false,
+   "twist fields": 0,
+   "factorials of repeated fields": 1
+  },
+  {
+   "tensor": "MW3",
+   "degree": 6,
+   "fields": [
+    8,
+    28,
+    30,
+    82,
+    111,
+    229
+   ],
+   "vevs": [
+    "(3, 0)",
+    "(35, 1)",
+    "(48, 0)",
+    "(111, 0)"
+   ],
+   "legs": [
+    28,
+    30
+   ],
+   "oscillator state": false,
+   "twist fields": 2,
+   "factorials of repeated fields": 1,
+   "runs [ordering, mu, imaginary, error, margin]": [
+    [
+     [
+      74,
+      126,
+      42,
+      38,
+      231,
+      8
+     ],
+     -7.060074499931344,
+     0.01568875008781624,
+     0.040133897896640874,
+     0.3333333340000002
+    ],
+    [
+     [
+      74,
+      126,
+      42,
+      38,
+      231,
+      8
+     ],
+     -7.01999762383905,
+     0.004061960152872005,
+     0.047462529303605075,
+     0.3333333340000002
+    ]
+   ],
+   "mu": -7.040036061885196,
+   "error": 0.03107821362415143,
+   "table coefficient": -9.890743784352248
+  },
+  {
+   "tensor": "Moctet",
+   "degree": 4,
+   "fields": [
+    21,
+    27,
+    140,
+    189
+   ],
+   "vevs": [
+    "(62, 0)",
+    "(91, 0)"
+   ],
+   "legs": [
+    21,
+    27
+   ],
+   "oscillator state": false,
+   "twist fields": 0,
+   "factorials of repeated fields": 1
+  },
+  {
+   "tensor": "Moctet",
+   "degree": 6,
+   "fields": [
+    8,
+    21,
+    27,
+    82,
+    111,
+    229
+   ],
+   "vevs": [
+    "(3, 0)",
+    "(35, 1)",
+    "(48, 0)",
+    "(111, 0)"
+   ],
+   "legs": [
+    21,
+    27
+   ],
+   "oscillator state": false,
+   "twist fields": 2,
+   "factorials of repeated fields": 1,
+   "runs [ordering, mu, imaginary, error, margin]": [
+    [
+     [
+      74,
+      126,
+      32,
+      24,
+      231,
+      8
+     ],
+     -7.060074499931344,
+     0.015688750087817102,
+     0.04013389789664088,
+     0.3333333340000002
+    ],
+    [
+     [
+      74,
+      126,
+      32,
+      24,
+      231,
+      8
+     ],
+     -7.019997623839051,
+     0.004061960152872869,
+     0.04746252930360505,
+     0.3333333340000002
+    ]
+   ],
+   "mu": -7.040036061885197,
+   "error": 0.03107821362415142,
+   "table coefficient": -9.89074378435225
+  }
+ ]
+}

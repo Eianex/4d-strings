@@ -99,3 +99,10 @@
 ~rotacion|grupos|precisa este aviso
 ~rotacion|xE62FC0|su veredicto a todo orden depende de ella
 ~rotacion|xB565v18|se cumple en estos dos puntos
+
+~reglaI|xB565v10|obliga a rehacer sus tablas
+~reglaI|x551v|no cambia este punto
+~reglaI|techo|una criba cambia con la regla exacta
+~coefforma|fase4|usa el signo fijado
+~z4rresto|z4e|los dos casos limpios siguen siendo estos
+~elegidos|xB565v10|su cuenta hay que repetirla

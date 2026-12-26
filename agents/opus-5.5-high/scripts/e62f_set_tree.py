@@ -15,6 +15,7 @@ Run: python FILE LABELS.pkl TERMS.pkl CHAR DEGREE WHAT SECONDS OUT.jsonl [AMP.pk
 
 import itertools
 import json
+import os
 import pickle
 import sys
 import time
@@ -53,17 +54,22 @@ class Tree:
         self.need = []
         for k, (sh, idx) in p.ent.items():
             z = idx.reshape(sh)
-            if "M" in what and k in ("e1", "L0", "Q"):
-                self.need.append((k, fam(idx)))
-            if "M" in what and k in ("d1", "d0"):
-                self.need += [(f"{k} row {i}", fam(z[i])) for i in range(sh[0])] + [(f"{k} column {i}", fam(z[:, i])) for i in range(sh[1])]
-            if "Y" in what and k in ("up", "down"):
-                self.need += [(f"{k} row {i}", fam(z[i].ravel())) for i in range(3)] + [(f"{k} column {i}", fam(z[:, i].ravel())) for i in range(3)]
-            if "Y" in what and k == "lep":
-                self.need += [(f"e column {i}", np.concatenate([fam(z[:, i].ravel()), fam(p.ent["e0"][1].reshape(p.ent["e0"][0])[:, i])])) for i in range(sh[1])]
+            if "M" in what and k in p.want:
+                if sh == (1, 1) or p.want[k] < min(sh):
+                    self.need.append((k, fam(idx)))
+                else:  # full rank: an entry in every row or column
+                    self.need += [(f"{k} row {i}", fam(z[i])) for i in range(sh[0]) if p.want[k] == sh[0]] + [(f"{k} column {i}", fam(z[:, i])) for i in range(sh[1]) if p.want[k] == sh[1]]
+            if "Y" in what and k in p.stk:
+                st = p.stk[k]
+                ab = [p.ent[st[x]][1].reshape(p.ent[st[x]][0]) if st[x] else None for x in "AB"]
+                both = lambda y, x, i: np.concatenate([fam(y.ravel()), *([fam(x[:, i])] if x is not None else [])])  # noqa: E731
+                if st["rows"]:
+                    self.need += [(f"{k} row {i}", both(z[i], ab[0], i)) for i in range(sh[0])]
+                if st["columns"]:
+                    self.need += [(f"{k} column {i}", both(z[:, i], ab[1], i)) for i in range(sh[1])]
         self.need = [(a, minimal(b[b != np.uint64(2**64 - 1)])) for a, b in self.need]
         self.rng = np.random.default_rng(1)
-        self.vh, self.vl = self.rng.normal(size=3), self.rng.normal(size=3)
+        self.vh, self.vl = self.rng.normal(size=len(p.h1)), self.rng.normal(size=len(p.l2))
 
     def usable(self, off):
         """Terms of W that must not be fully on."""
@@ -80,15 +86,12 @@ class Tree:
             for k, w in p.want.items():
                 if rk(m[k]) < w:
                     return k
-            if rk(m["HL"]) < 2:
+            if rk(m["HL"]) < p.hwant:
                 return "HL"
         if "Y" in self.what:
-            if rk(m["up"] @ self.vh) < 3:
-                return "up"
-            if rk(m["down"] @ self.vl) < 3:
-                return "down"
-            if rk(np.vstack([m["lep"] @ self.vl, m["e0"]])) < 4:
-                return "lepton"
+            for k, v, name in (("up", self.vh, "up"), ("down", self.vl, "down"), ("lep", self.vl, "lepton")):
+                if rk(p.stack(m, k, v)) < p.stk[k]["want"]:
+                    return name
         return None
 
     def close(self, name):
@@ -136,7 +139,7 @@ class Tree:
         if "m" in self.what:
             s = on & ~self.multi if "X" in self.what else on
             m = (self.mur * [((z & ~s) == 0).any() for z in self.mu]).reshape(len(p.h1), len(p.l2))
-            if m.any() and np.linalg.matrix_rank(m, tol=1e-9) == 3:
+            if m.any() and np.linalg.matrix_rank(m, tol=1e-9) > p.hwant:
                 return self.close("mu")
             if "Y" in self.what and not self.pair(m != 0, u):
                 return self.close("light Higgs pair")
@@ -202,19 +205,21 @@ class Tree:
     def pair(self, sure, u):
         """Can some light Higgs pair still give the top and three Yukawa matrices of rank 3 with the fields u?
 
-        The 3 x 3 block H L has rank 2 by zeros only with a block of zeros of r rows and c columns, r + c = 4 (Koenig): a row, a column or 2 x 2. The light H_u then lies in the rows
+        The n x n block H L has rank n - 1 by zeros only with a block of zeros of r rows and c columns, r + c = n + 1 (Koenig); for n = 3: a row, a column or 2 x 2. The light H_u then lies in the rows
         of the block and the light H_d in its columns. SURE: entries that are on for certain. Generic vectors on those rows and columns bound the ranks from above."""
         p = self.p
-        m = p.entries(u)
+        m, n = p.entries(u), len(p.h1)
+        if n != len(p.l2) or p.hwant != n - 1:  # not a square block with one light pair: no bound from here
+            return True
         rk = lambda a: int(np.linalg.matrix_rank(a, tol=1e-9)) if a.any() else 0  # noqa: E731
-        all3 = (0, 1, 2)
-        blocks = [((i,), all3) for i in all3] + [(all3, (j,)) for j in all3] + [(r, c) for r in itertools.combinations(all3, 2) for c in itertools.combinations(all3, 2)]
+        every = range(n)
+        blocks = [(r, c) for k in range(1, n + 1) for r in itertools.combinations(every, k) for c in itertools.combinations(every, n + 1 - k)]
         for r, c in blocks:
             if sure[np.ix_(r, c)].any() or not set(r) & set(p.cubic):
                 continue
-            vh, vl = np.zeros(3), np.zeros(3)
+            vh, vl = np.zeros(n), np.zeros(n)
             vh[list(r)], vl[list(c)] = self.vh[list(r)], self.vl[list(c)]
-            if rk(m["up"] @ vh) == 3 and rk(m["down"] @ vl) == 3 and rk(np.vstack([m["lep"] @ vl, m["e0"]])) >= 4:
+            if all(rk(p.stack(m, k, v)) >= p.stk[k]["want"] for k, v in (("up", vh), ("down", vl), ("lep", vl))):
                 return True
         return False
 
@@ -224,13 +229,16 @@ class Tree:
         if m := p.matter(on, b):
             return "leaf " + min(m)
         r, low = p.flat(b)
-        if r > 1e-7 or low or len(p.support(b)) < b.sum():
+        # D = 0 at a leaf: the cone test and all charges broken. Both hold in a complex frame of the hidden group too (rotation-conjecture, section 5); the older
+        # third test, that every field of the set can be strictly on, does not, and is only used with ALLORDERS_SUPPORT=1.
+        if r > 1e-7 or low or os.environ.get("ALLORDERS_SUPPORT") == "1" and len(p.support(b)) < b.sum():
             return "leaf D"
         for _ in range(8):
             if (w := self.ever(on, True)) is not None:
                 break
-        if w is not False:
-            return "leaf W on" if w else "leaf W undecided"
+        if w:
+            return "leaf W on"
+        undecided = w is None  # neither a term of W nor a proof that there is none: the other tests may still close the leaf
         zs = set(self.equations(on))
         k = np.flatnonzero(((p.bm & ~on) == 0) & ~b[p.bz])
         v = []
@@ -248,7 +256,7 @@ class Tree:
             return "leaf dependent F at every order"
         if len(zs) - p.ties(b, zs) > b.sum() - p.full:
             return "leaf too many F at every order"
-        return None
+        return "leaf W undecided" if undecided else None
 
     def room(self, u, e, z):
         """Fields of u that occur in a real x >= 0 with the charges of the term e of the equation of z and x != e: none if that term is alone at every order."""
@@ -342,6 +350,8 @@ class Tree:
                         self.sets.append(on)
                         return False
                     if not free:
+                        if why == "leaf W undecided":
+                            self.unknown.append(on)
                         self.close(why)
                         self.part += 2.0**-deep
                         continue

@@ -96,7 +96,7 @@ def closed(c, half, on, q, off=None):
     if off is not None:
         need([int(j == off) for j in t], 0, 1)  # exactly once
     at = {c.of[j]: i for i, j in enumerate(t)}
-    for *_, w, den, img, ph in half.acts:
+    for *_, w, den, img, ph in half.acts if half else ():
         to = [at.get(int(img[c.of[j]]), -1) for j in t]
         if all(all((x[to[i]] if to[i] >= 0 else 0) == x[i] for i in range(len(t))) for x in ker):
             need([int(ph[c.of[j]]) for j in t], den, w)
@@ -172,7 +172,7 @@ class Deep:
         at = {c.of[j]: i for i, j in enumerate(self.on)}
         b = np.array([g(()) for g in self.goal], float)
         acts = []
-        for *_, w, den, img, ph in self.half.acts:
+        for *_, w, den, img, ph in self.half.acts if self.half else ():
             to = [at.get(int(img[c.of[j]]), -1) for j in self.on]
             acts.append((to, [int(ph[c.of[j]]) for j in self.on], w, den))
         na = len(acts)

@@ -9,6 +9,10 @@ lam / 48 pi^2), lam >= 1. Constraints:
   (P) env PAIRS=1: every pair block (env BLOCKS="Q;d odd;..." for some of them) has a matching of the wanted size among the entries that have a mass term
       of the table (at most 8 vevs) with every vev on; (R) env ROOT=1 (default): at most one component of each doublet of the hidden root is on;
       env DFLAT=0 drops (D), env COVER=0 drops (U).
+  (Y) env FLAVOUR=h (0..3): the Hu of the cubic top coupling and the Hd number h have no mass term (they are the light Higgs pair, mu = 0 up to 8 vevs), the
+      quark doublet of the cubic couplings has no mass term, and the Yukawa matrices yu (with that Hu), yd and ye (with that Hd) have a matching of size 3
+      among the entries with a term of at most 7 vevs with every vev on. Necessary conditions for masses of the nine charged fermions, not sufficient.
+      env FPARTS picks the conditions: H, Q, u, d, e as above; h, q, U, D, E the soft versions (light states as mixtures); YRANK the size of the Yukawa matchings.
 Lazy cuts, added after each solution S:
   (U) if the charges of S leave unbroken a U(1) direction u that charges a state with Standard Model charge: sum over the fields charged under u of z_i >= 1;
   (L) mode lattice: if S is not a strong support by the lattice (w or some w - l_j in L(S)): a minimal subset S' of S with the same defect cannot be all on;
@@ -52,6 +56,20 @@ def pair_rows(lb, kmax=8):
     return out, ms
 
 
+def tensor_terms(lb, name, kmax):
+    """{entry index tuple: set of the field sets of its terms with at most kmax vevs} of a tensor of the table."""
+    d = lb.d
+    k = np.flatnonzero(d["ten"] == d["names"].index(name))
+    pos = d["pos"][k]
+    ent = np.array(np.unravel_index(d["ent"][k], d["shape"][name])).T
+    out = {}
+    for e, p in zip(ent.tolist(), pos, strict=True):
+        f = [int(a) for a in p if a < d["n"]]
+        if len(f) <= kmax:
+            out.setdefault(tuple(e), set()).add(tuple(sorted(set(f))))
+    return out
+
+
 def solve(path, out, mode="lattice", most=20, need=""):
     lb = rs.Labels(path)
     dt = rs.Dterms(lb)
@@ -77,7 +95,7 @@ def solve(path, out, mode="lattice", most=20, need=""):
         nvar[0] += 1
         vlo.append(np.array([a], float))
         vhi.append(np.array([b], float))
-        vint.append(np.zeros(1))
+        vint.append(np.full(1, float(os.environ.get("AUXINT", "0") == "1")))
         return nvar[0] - 1
 
     def add(vec, a, b):
@@ -119,6 +137,55 @@ def solve(path, out, mode="lattice", most=20, need=""):
             for grp in (*by_r.values(), *by_c.values()):
                 row(grp, [1.0] * len(grp), -np.inf, 1.0)
             row(tot_c, tot_v, float(blk["want"]), np.inf)
+    flav = os.environ.get("FLAVOUR")                                     # the Hd index (0..3) that stays light; the light Hu is the one of the cubic top coupling
+    if flav is not None:
+        hd, hu = int(flav), int(lb.d["cubic"][0])
+        t_, rr, cc = ms.bl["Higgs"]
+        ml, mq = tensor_terms(lb, "ML", 8), tensor_terms(lb, "MQ", 8)
+
+        def off(terms):                                                  # no term of the entry has every vev on
+            for t in terms:
+                assert t, "an entry without vevs cannot be switched off"
+                row(list(t), [1.0] * len(t), -np.inf, len(t) - 1.0)
+
+        def matching(ents, want):                                        # ents: {(i, j): term sets}; a matching of size `want` among the entries that are there
+            by_r, by_c, tot = {}, {}, []
+            for (a, b), terms in ents.items():
+                ys = []
+                for t in terms:
+                    y = var(0, 1)
+                    for i in t:
+                        row([y, i], [1.0, -1.0], -np.inf, 0.0)
+                    ys.append(y)
+                e = var(0, 1)
+                row([e, *ys], [1.0] + [-1.0] * len(ys), -np.inf, 0.0)
+                tot.append(e)
+                by_r.setdefault(a, []).append(e)
+                by_c.setdefault(b, []).append(e)
+            for grp in (*by_r.values(), *by_c.values()):
+                row(grp, [1.0] * len(grp), -np.inf, 1.0)
+            row(tot, [1.0] * len(tot), float(want), np.inf)
+
+        parts, yr = os.environ.get("FPARTS", "HQude"), int(os.environ.get("YRANK", "3"))   # which of the conditions, and the size of the Yukawa matchings
+        for (a, b), terms in ml.items():                                 # the row of the top Hu and the column of the chosen Hd carry no mass term
+            if "H" in parts and ((a == rr[hu] and b in cc) or (b == cc[hd] and a in rr)):
+                off(terms)
+        if "Q" in parts:
+            off(mq.get((0, 0), ()))                                      # the quark doublet of the top and bottom cubics is light
+        # soft versions: the light state is a mixture with a component on the wanted one (generic null vector), not exactly that one
+        if "h" in parts:                                                 # Higgs block: a matching of size 3 that avoids the row of the top Hu
+            matching({(a, b): v for (a, b), v in ml.items() if a in rr and b in cc and a != rr[hu]}, 3)
+        if "q" in parts:                                                 # MQ: an entry outside the column of the cubic quark doublet
+            matching({(a, b): v for (a, b), v in mq.items() if b != 0}, 1)
+        for letter, name in (("U", "yu"), ("D", "yd"), ("E", "ye")):     # yu with any Hu, yd and ye with any Hd (the light Higgs is a mixture)
+            if letter in parts:
+                un = {}
+                for (a, b, _c), v in tensor_terms(lb, name, 7).items():
+                    un.setdefault((a, b), set()).update(v)
+                matching(un, yr)
+        for letter, name, h in (("u", "yu", hu), ("d", "yd", hd), ("e", "ye", hd)):
+            if letter in parts:
+                matching({(a, b): v for (a, b, c), v in tensor_terms(lb, name, 7).items() if c == h}, yr)
     for k in [k for k in need.split(";") if k]:
         vlo[0][keys.index(k)] = 1
     cuts = {"U": 0, "L": 0, "H": 0, "found": 0}
@@ -130,8 +197,8 @@ def solve(path, out, mode="lattice", most=20, need=""):
         it += 1
         nv = nvar[0]
         A = csr_matrix((V, (R, C)), shape=(len(lo), nv))
-        cost = np.r_[-np.ones(n), np.zeros(nv - n)]                      # as many fields on as possible
-        r = milp(cost, constraints=LinearConstraint(A, np.array(lo, float), np.array(hi, float)), integrality=np.concatenate(vint), bounds=Bounds(np.concatenate(vlo), np.concatenate(vhi)), options={"time_limit": 900.0})
+        cost = np.r_[-np.ones(n) * (os.environ.get("OBJ", "1") == "1"), np.zeros(nv - n)]   # as many fields on as possible (OBJ=0: any feasible point)
+        r = milp(cost, constraints=LinearConstraint(A, np.array(lo, float), np.array(hi, float)), integrality=np.concatenate(vint), bounds=Bounds(np.concatenate(vlo), np.concatenate(vhi)), options={"time_limit": float(os.environ.get("LIMIT", "900"))})
         if r.status == 2 or r.x is None:
             status = "infeasible" if r.status == 2 else f"solver stopped: {r.message}"
             break

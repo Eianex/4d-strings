@@ -1,0 +1,6 @@
+551D40AD725A MN terms 4335 put to zero 27 looked at {'zero because partners in the same invariant are zeros already taken out': 27}
+551D40AD725A HL terms 946 put to zero 0 looked at {}
+B565D9970A05 MN terms 26657 put to zero 42 looked at {'zero because partners in the same invariant are zeros already taken out': 42}
+B565D9970A05 HL terms 28907 put to zero 0 looked at {}
+C14C91A0588D MN terms 72935 put to zero 932 looked at {'zero by the symmetry': 54, 'zero because partners in the same invariant are zeros already taken out': 9}
+C14C91A0588D HL terms 5654 put to zero 131 looked at {'zero by the symmetry': 66}

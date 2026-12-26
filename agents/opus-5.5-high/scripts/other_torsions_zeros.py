@@ -61,7 +61,7 @@ def safe(*args):
 
 
 def zeros(work, key, which, seeds, seconds, out):
-    env = {**os.environ, "ALLORDERS_NOTOP": "1"}
+    env = {**os.environ, "ALLORDERS_NOTOP": "1", "E62F_MB": "1500"}  # the 195 MB stop of the other machine is too small for a hidden SU(4)
     for ch in which.split(","):
         t = f"{work}/{key}.t{ch}.pkl"
         with open(f"{work}/{key}.log", "a", encoding="utf8") as log:

@@ -6,15 +6,15 @@ Código: `scripts/b565_redo.py`, `scripts/b565_degree9_check.py` (arreglado). Da
 
 ## Resultado
 
-**Abierto. El vacío de grado 10 es un cero de la W completa en los cinco sorteos y con las dos leyes (diez certificados, V entre 10⁻⁶⁵ y 10⁻⁵⁸ en 113 bits, SÍ de `check` en los diez), pero con las tablas de masas completas pasa menos de lo que se decía: entre 4 y 7 de las doce comprobaciones (con μ en la ventana) según el sorteo, y solo 3 en todos los sorteos a la vez. El descenso conjunto desde ahí no lo mejora: el punto al que llega pierde el Higgs del top en cuatro de seis sorteos de masas y se queda en 3 de 12.** Nada se aparta: no hay razón experimental ni matemática; «no encontrado» no es «imposible».
+**Abierto. El vacío de grado 10 es un cero de la W completa en los cinco sorteos y con las dos leyes (diez certificados, V entre 10⁻⁶⁵ y 10⁻⁵⁸ en 113 bits, SÍ de `check` en los diez), pero con las tablas de masas completas pasa menos de lo que se decía: entre 4 y 7 de las doce comprobaciones (con μ en la ventana) según el sorteo, y solo 3 en todos los sorteos a la vez. El descenso conjunto desde ahí no lo mejora: el punto al que llega pierde el Higgs del top en cuatro de seis sorteos de masas y se queda en 3 de 12; un segundo descenso, añadido después y con el top exigido en los seis sorteos, lo conserva, baja el coste en los seis (de 27-29 a 16-21) y empata en la cuenta: 4 de 12, con μ fuera de la ventana (§9).** Nada se aparta: no hay razón experimental ni matemática; «no encontrado» no es «imposible».
 
 1. **Número de referencia (vacío B, tablas completas).** Comprobaciones que pasan, de doce (la lista de los criterios tiene trece entradas, dos de ellas sobre μ: «μ ≤ 10¹⁰» y la ventana 10² a 10⁴ GeV; la ventana implica la otra y se cuenta una sola; contando las dos, súmese uno a cada número), por sorteo de W: ley U (módulos 0,5 a 1,5) **4, 5, 6, 6, 6**; ley L (log-uniforme 1/3 a 3) **4, 5, 7, 7, 5**. Mediana 6 y 5. **En los cinco sorteos y las dos leyes pasan 3: el H_u ligero es el del top (y_t = 0,79), y los pares Q, d, octeto y e tienen masa.** μ cae en la ventana en 4 de 5 sorteos con la ley U (3,8 a 9,7·10³ GeV) y en 4 de 5 con la ley L (4,5·10³ a 1,6·10⁴).
 2. **Cuenta pedida.** Elegidos: **40 números reales** (20 módulos complejos; 38 en los cuatro sorteos donde un campo se apaga) **contra 3 reproducidos en todos los sorteos, 4 a 7 según el sorteo.** En la forma del segundo código (doce, con μ ≤ 10¹⁰): 40 contra 4 a 7 por sorteo, 4 seguros. Con las masas del octeto y del triplete débil elegidas (42 números) las fuerzas siguen sin juntarse en el vacío: 0,63 a 1,11 contra el umbral 0,5.
 3. **Lo que falla siempre:** fuerzas (2,6 a 3,4, con o sin umbrales de cuerda), protón de dimensión 6 (10²⁰ veces el límite), jerarquía up (up/top 10⁻¹⁴), bottom/top (2·10⁻⁵ en un sorteo, cerca de 1 en los otros cuatro: nunca en la ventana) y el neutrino.
-4. **Neutrino: el segundo código tenía razón.** En 50 cifras los 52 fermiones neutros impares tienen masa (el más ligero, 3·10² a 2·10⁵ GeV); el «neutrino de Dirac de 10³ a 10⁵ eV» era el umbral de doble precisión 10⁻¹³. Los neutrinos son de Majorana. Con mis tablas (N N hasta grado 10) el más pesado sale en 10⁻⁴ a 2·10⁻³ eV: **la comprobación 13 falla igual, por ligero**, no por pesado. El segundo código da 0,012 a 0,089 eV con N N cortado en grado 8: misma naturaleza, valor no reproducido (§3).
-5. **El «par L sin masa» es el segundo par de Higgs,** con masa real 3·10⁵ a 4·10⁶ GeV, justo en el umbral de masa 10⁻¹² (1,4·10⁶ GeV). En 50 cifras vale lo mismo que en doble precisión: no es un cero, es un par ligero, y el umbral decide.
+4. **Neutrino: el segundo código tenía razón.** En 50 cifras los 52 fermiones neutros impares tienen masa (el más ligero, 30 a 2·10⁵ GeV); el «neutrino de Dirac de 10³ a 10⁵ eV» era el umbral de doble precisión 10⁻¹³. Los neutrinos son de Majorana. Con mis tablas (N N hasta grado 10) el más pesado sale entre 5·10⁻⁶ y 0,012 eV (medianas por sorteo 2·10⁻⁵ a 4·10⁻⁴; ocho puntos, 48 sorteos de masas, ninguno en la ventana 0,03 a 0,5 eV): **la comprobación 13 falla igual, por ligero**, no por pesado. El segundo código da 0,012 a 0,089 eV con N N cortado en grado 8: misma naturaleza, valor no reproducido (§3).
+5. **El «par L sin masa» es el segundo par de Higgs,** con masa real 2·10⁵ a 4·10⁶ GeV, justo en el umbral de masa 10⁻¹² (1,4·10⁶ GeV). En 50 cifras vale lo mismo que en doble precisión: no es un cero, es un par ligero, y el umbral decide.
 6. **Herramientas.** (a) `check` leía Q y ξ pasándolos por `float`; arreglado, y dice SÍ donde decía NO. (b) **`b565_descent_zeros.py apply` quita los ceros por número de fila de la tabla antigua: sobre una tabla rehecha quita filas equivocadas.** Aquí se quitan por monomio (`b565_redo.py zeros`).
-7. **Otras clases, paseo corto:** clase 4, un cero certificado de grado 8 con tres pares sin masa (d, triplete débil, octeto); clase 7, el punto del paseo no llega a cero certificado; clase 3, el barrido da 68 ceros y ninguno con todos los pares con masa (mínimo 5 sin masa). Ninguna mejora a la 18.
+7. **Otras clases, paseo corto:** clase 4, un cero certificado de grado 8 con tres pares sin masa (d, triplete débil, octeto); clase 7, el punto del paseo no llega a cero certificado; clase 3, dos barridos (68 y 65 ceros), ninguno con todos los pares con masa (mínimo 5 sin masa), y el paseo tampoco llega a cero certificado. Ninguna mejora a la 18.
 
 ## 1. Tablas completas y herramientas
 
@@ -99,16 +99,18 @@ En cuatro de los cinco sorteos un vev baja de 10⁻⁹ y `fine` lo pone a cero (
 
 | | doble precisión (`b565_walk.Phys.numbers`, umbral 10⁻¹³) | 50 cifras |
 |---|---|---|
-| estados N con masa, de 52 | 51 (uno «sin masa») | **52** |
-| N más ligero | – | 3·10² a 2·10⁵ GeV (10⁻¹⁵·⁷ a 10⁻¹²·⁹ en unidades de cuerda; por debajo de 10⁻¹³ en 17 de 18 sorteos); el segundo, 10⁻¹³·⁰ a 10⁻¹⁰·⁶ |
-| neutrino | Dirac, 2·10³ a 5·10⁵ eV | **Majorana; el más pesado 8·10⁻⁵ a 2·10⁻³ eV** (ley L, sorteos 2000, 2002, 2004: medianas 1,2·10⁻⁴, 2,0·10⁻⁴, 4,1·10⁻⁴) |
-| comprobación 13 | falla (demasiado pesado) | **falla (demasiado ligero, 1 a 2,5 décadas)**: 0 de 18 |
+| estados N con masa, de 52 | 51 casi siempre (uno «sin masa»; a veces 50 o 52) | **52 en los 48 sorteos** |
+| N más ligero | – | 30 a 2·10⁵ GeV (10⁻¹⁶·⁷ a 10⁻¹²·⁹ en unidades de cuerda); el segundo, 10⁻¹³·³ a 10⁻¹⁰·⁵ |
+| neutrino | Dirac, 2·10³ a 9·10⁵ eV | **Majorana** |
+| el más pesado, ley U, sorteos 2000 a 2004: mínimo, mediana, máximo de seis sorteos de masas (eV) | – | 3·10⁻⁵, 2,0·10⁻⁴, 9·10⁻⁴; 5·10⁻⁶, 1,6·10⁻⁵, 6·10⁻⁵; 4·10⁻⁵, 2,4·10⁻⁴, 0,012; 3·10⁻⁵, 2,4·10⁻⁴, 0,009; 6·10⁻⁵, 3,5·10⁻⁴, 0,003 |
+| ídem, ley L, sorteos 2000, 2002, 2004 | – | 8·10⁻⁵, 1,2·10⁻⁴, 4·10⁻⁴; 1,2·10⁻⁴, 2,0·10⁻⁴, 6·10⁻⁴; 1,6·10⁻⁴, 4,1·10⁻⁴, 1,8·10⁻³ |
+| comprobación 13 | falla (demasiado pesado) | **falla (demasiado ligero): 0 de 48**; el más cercano, 0,012 eV contra 0,03 |
 
-* **Cuál queda:** la de multiprecisión. El Dirac era un artefacto del umbral, como dijo el segundo código (R7762). Su valor (Majorana 0,012 a 0,089 eV, pasa en 3 de 6) **no lo reproduzco**: el mío es 30 a 300 veces menor. Diferencias conocidas entre los dos cálculos: él corta N N en grado total 8 y L H_u N en 9; aquí llegan a 10 y 8 (6 vevs); sorteos y puntos del conjunto plano distintos. No he aislado cuál manda. **El neutrino no es un número convergido en ninguno de los dos códigos.**
-* **Pares.** Los valores singulares de los bloques de masa de Q, d (par e impar), L, bloque de Higgs, triplete débil y octeto coinciden en 50 cifras y en doble precisión a las dos cifras dadas (no hay ningún otro cero falso). El «L sin masa» es el **segundo valor singular del bloque de Higgs: un segundo par H_u H_d de 3·10⁵ a 4·10⁶ GeV**, a caballo del umbral 10⁻¹² (1,4·10⁶ GeV). Es una masa real, no un cero: la comprobación 6 mide de qué lado del umbral cae. Un segundo par de Higgs a 10⁶ GeV es una pregunta abierta, no un fallo.
+* **Cuál queda:** la de multiprecisión. El Dirac era un artefacto del umbral, como dijo el segundo código (R7762). Su valor (Majorana 0,012 a 0,089 eV, pasa en 3 de 6) **no lo reproduzco**: el mío es, en la mediana, de 30 a 300 veces menor (el mayor de mis 48 sorteos, 0,012 eV, toca su mínimo). Diferencias conocidas entre los dos cálculos: él corta N N en grado total 8 y L H_u N en 9; aquí llegan a 10 y 8 (6 vevs); sorteos y puntos del conjunto plano distintos. No he aislado cuál manda. **El neutrino no es un número convergido en ninguno de los dos códigos.**
+* **Pares.** Los valores singulares de los bloques de masa de Q, d (par e impar), L, bloque de Higgs, triplete débil y octeto coinciden en 50 cifras y en doble precisión a las dos cifras dadas (no hay ningún otro cero falso). El «L sin masa» es el **segundo valor singular del bloque de Higgs: un segundo par H_u H_d de 2·10⁵ a 4·10⁶ GeV**, a caballo del umbral 10⁻¹² (1,4·10⁶ GeV). Es una masa real, no un cero: la comprobación 6 mide de qué lado del umbral cae. Un segundo par de Higgs a 10⁶ GeV es una pregunta abierta, no un fallo.
 * El d más ligero (10⁻¹²·⁰ a 10⁻¹¹·⁰, es decir 1,5·10⁶ a 1,5·10⁷ GeV) queda por encima del umbral por poco: una décima de década en el peor sorteo. Es el segundo estado ligero del vacío, junto al segundo par de Higgs. Los y el octeto y el triplete débil (10⁻⁷·⁵ y 10⁻⁷·⁹: 4·10¹⁰ y 2·10¹⁰ GeV) están por encima con margen.
 
-*Numerical, 50 cifras. Falta la ley U (en cola al escribir esto; ver §9).*
+*Numerical, 50 cifras; ley U en los cinco sorteos, ley L en tres (2000, 2002, 2004; 2001 y 2003 con la ley L no se hicieron).*
 
 ## 4. Conjunto plano y descenso conjunto
 
@@ -140,7 +142,7 @@ En cuatro de los cinco sorteos un vev baja de 10⁻⁹ y `fine` lo pone a cero (
 | neutrino más pesado en 50 cifras, mediana | 10⁻⁴ eV (ley L) | 93 eV (entre 3·10⁻⁶ y 270) | 94 eV | – |
 | mayor vev | 0,23 | 0,45 | 0,45 | 0,45 |
 
-* **El descenso baja el coste del sorteo de masas con el que desciende y estropea el punto en los demás.** Al subir el up y bajar las fuerzas, μ sube a 4·10⁷ GeV (mediana) y el H_u ligero deja de ser el del top en cuatro de seis sorteos de masas. Es lo que `exact-higher` vio en el antiguo «mejor punto». **El vacío B sigue siendo el mejor punto certificado.**
+* **El descenso baja el coste del sorteo de masas con el que desciende y estropea el punto en los demás.** Al subir el up y bajar las fuerzas, μ sube a 4·10⁷ GeV (mediana) y el H_u ligero deja de ser el del top en cuatro de seis sorteos de masas. Es lo que `exact-higher` vio en el antiguo «mejor punto». **De estos tres puntos, B sigue siendo el mejor** (el descenso añadido de §9 corrige esto en parte).
 * Lo único que mejora de forma estable: las fuerzas con octeto y triplete débil elegidos pasan (0,21; 6 de 6) y la comprobación 6 pasa (todos los pares por encima de 10⁸ GeV). A cambio se pierden μ y el top.
 * El punto existe en el sorteo 2001 (seguido en once pasos, V 5·10⁻⁶⁴) con los mismos 3 de doce.
 * No son puntos parados: los dos descensos se cortaron por tiempo.
@@ -154,7 +156,7 @@ Techo de las 35 filas (25 clases) con la regla exacta, 6 vevs: **idéntico fila 
 | clase | campos pares; techo | barrido de 60 s a grado 8 | paseo de 300 s y certificado (113 bits) |
 |---|---|---|---|
 | **4** | 62; ningún par sin masa en el techo, up de rango 3 con 5 vevs, μ de orden 3 | 73 ceros con las U(1) rotas; **ninguno con todos los pares con masa** (mínimo 3 sin masa: un d, el triplete débil y el octeto); 12 con peso del top > 0,9 | **cero certificado**, V = 4·10⁻⁶⁹, 48 campos, 20 de 20 generadores; d, triplete débil y octeto sin masa; y_t = 0,79; μ = 1,3·10¹² GeV; fuerzas 4,1; up/top 5·10⁻⁶; charm/top 10⁻³; pasa 5 de las doce de `b565_walk` (top, e, protón de dimensión 5 en 4 de 6 y de dimensión 6, jerarquía up) |
-| **3** | 66; μ de orden 5 | 68 ceros; ninguno con todos los pares con masa (mínimo 5 sin masa); rangos de Yukawa 2, 1, 1 | el paseo se rompió («SVD did not converge») tras el barrido; segundo intento con otra semilla en cola (§9) |
+| **3** | 66; μ de orden 5 | 68 ceros; ninguno con todos los pares con masa (mínimo 5 sin masa); rangos de Yukawa 2, 1, 1 | semilla 1: el paseo se rompió («SVD did not converge») tras el barrido. Semilla 2: barrido con 65 ceros (mínimo 6 sin masa); el final del paseo **no** es un cero certificado (V = 7·10⁻⁷⁰, residuo relativo 1,5·10⁻⁹; un vev de 10⁻⁹), 50 campos, 18 de 18 generadores; ahí d, L, triplete débil y octeto sin masa, y_t = 0,79, μ ≈ 0 |
 | **7** | 68; up de rango 3 con 4 vevs | 12 ceros; ninguno con todos los pares con masa (mínimo 3); 6 con peso del top > 0,9 | el final del paseo **no** es un cero certificado: V = 5·10⁻⁶⁰ pero residuo relativo 1,5·10⁻⁹ (umbral 10⁻⁹) |
 
 En las tres, el triplete débil y el octeto quedan sin masa en todos los ceros del barrido aunque el techo (todos los campos encendidos, 6 vevs) les da masa: hacen falta más campos encendidos de los que los ceros encontrados tienen. **Paseos de cinco minutos: «no encontrado».** Ninguna de las tres mejora a la clase 18. Estas masas son a grado 8 con tensores hasta 6 vevs y sin la lista de ceros.
@@ -188,9 +190,9 @@ B565D9970A05 clase 18 tiene el vacío mejor certificado y el que menos reproduce
 | R7663 | B565D9970A05 class 18: the degree-10 vacuum is a zero of the complete W in five draws and both laws of the draws (V between 1e-65 and 1e-58 in 113 bits, 24 of 24 hidden generators) | numerical; ten certificates with field names |
 | R7664 | The same vacuum with complete mass tables passes 4 to 6 (moduli 0.5 to 1.5) or 4 to 7 (log-uniform 1/3 to 3) of twelve checks (mu in the window 1e2 to 1e4 GeV) by draw, and 3 in every draw: 40 chosen against 3 | numerical |
 | R7665 | String thresholds of the content change the unification miss at that vacuum by 0.16 or less (median 0.03) (2.6 to 3.4 either way; 0.6 to 1.1 with octet and weak triplet chosen) | numerical |
-| R7666 | In 50-digit arithmetic all 52 odd neutral fermions are massive and the neutrinos are Majorana with the heaviest at 1e-4 to 2e-3 eV; the Dirac neutrino was the double-precision threshold; the pair counted massless is a second Higgs pair at 2e5 to 3e6 GeV | numerical, 50 digits; the value differs from the second code (0.012 to 0.089 eV) |
+| R7666 | In 50-digit arithmetic all 52 odd neutral fermions are massive and the neutrinos are Majorana with the heaviest between 5e-6 and 0.012 eV (48 mass draws, none in the window); the Dirac neutrino was the double-precision threshold; the pair counted massless is a second Higgs pair at 2e5 to 3e6 GeV | numerical, 50 digits; the value differs from the second code (0.012 to 0.089 eV) |
 | R7667 | 20 complex moduli at the vacuum in both laws; the failing scores have full rank along the flat set (9 of 9, 10 of 10) | numerical, first order |
-| R7668 | Joint descent from the vacuum lowers the cost of one mass draw (27 to 16) but loses the top Higgs in 4 of 6 mass draws: 3 of twelve; the vacuum stays the best certified point | numerical, local search |
+| R7668 | Joint descent from the vacuum lowers the cost of one mass draw (27 to 16) but loses the top Higgs in 4 of 6 mass draws: 3 of twelve; with the top required in the six mass draws a second certified point keeps it, costs 16 to 21 in the six and passes 4 of twelve like the vacuum (mu out of the window, largest vev 0.60) | numerical, local search |
 | R7669 | Ceiling of the 25 classes with the exact rule reproduced (35 of 35 rows); short walks of classes 4, 3 and 7 find no zero with every pair massive (class 4: certified degree-8 zero with d, weak triplet and octet massless) | numerical; not found, not excluded |
 
 **Cambios propuestos al integrador.** R7627 (vacío en la W completa): añadir «five draws, both laws (R7663)». R7628 y R7594: el número de referencia de la clase pasa a ser R7664. R7762 (segundo código, neutrino): confirmado en naturaleza, no en valor (R7666). Aviso en los resultados que usaron `b565_descent_zeros.py apply` sobre una tabla distinta de la que generó la lista: solo `exact-higher` lo evitó (aplicaba por monomio); la tabla de `b565-descent` es la original y está bien.
@@ -203,15 +205,34 @@ B565D9970A05 clase 18 tiene el vacío mejor certificado y el que menos reproduce
 4. **Ceros por monomio**, no con `b565_descent_zeros.py apply` (§1).
 5. **Sorteo 2001**: el primer intento tomó mal el punto de partida (mi filtro por etiqueta cogía otro punto de ese sorteo y la aserción lo paró); repetido al final con la etiqueta exacta. Los certificados vacíos de ese sorteo que estuvieron subidos unos minutos están sustituidos.
 6. **Descenso**: primera columna 22 minutos (pedía 25: 4 + 21), segunda 15 (pedía 12; el último paso tardó). Solo un sorteo de W. Ningún descenso con la ley L.
-7. **Descenso añadido después de ver el resultado** (no estaba en los criterios): el mismo con el peso del top exigido en los seis sorteos de masas (`U+top`); ver §9.
-8. **Clase 3**: el paseo se rompió; **clase 7**: sin cero certificado. No se repitieron con más tiempo.
+7. **Descenso añadido después de ver el resultado** (no estaba en los criterios): el mismo con el peso del top exigido en los seis sorteos de masas (`U+top`); ver §9. Se da aparte y no cambia el número de referencia.
+8. **Clase 3**: el paseo con la semilla 1 se rompió; repetido con la semilla 2, sin cero certificado; **clase 7**: sin cero certificado. No se repitieron con más tiempo. Los paseos de clases solo con la ley U.
 9. Llevar los puntos del descenso a otro sorteo: hecho solo al 2001. La jacobiana con la ley L sí se hizo.
 10. Corte de la sesión de unos 80 minutos por límite de uso; nada se perdió salvo tiempo. Guiones de segundos (lecturas de resultados) corrieron mientras había un cálculo en marcha; nunca dos cálculos largos a la vez.
 11. La segunda mitad de la prueba (ii) de `check` no se hizo (§1).
 
-## 9. Añadidos de última hora
+## 9. Añadidos después de ver el primer descenso (no estaban en los criterios)
 
-(se rellena al acabar la cola: neutrino con la ley U, descenso con el top exigido en los seis sorteos, segundo intento de la clase 3)
+**Descenso con el top exigido en los seis sorteos de masas** (`seek U+top`: el peso del top que entra en el coste es el mínimo de los seis sorteos; mismo arranque B, sorteo 2000, ley U, 4 + 21 minutos; cortado por tiempo con 42 de 43 pasos aceptados, seguía bajando):
+
+| | B | primer descenso (§4) | **con el top en los seis** |
+|---|---|---|---|
+| V; `check` | 1·10⁻⁶²; SÍ | 5·10⁻⁶⁰; SÍ | **4·10⁻⁶⁷; SÍ**; 65 campos, 24 de 24 |
+| coste en los seis sorteos de masas | 27,1 a 29,3 | 16,4 a 27,0 | **16,1 a 20,7** |
+| H_u del top; y_t | 6 de 6; 0,79 | 2 de 6; 0,016 | **6 de 6; 0,80** |
+| μ, mediana | 4,5·10³ GeV | 4·10⁷ | 5·10⁶ (fuera de la ventana en 6 de 6) |
+| fuerzas / con octeto y W3 elegidos | 2,94 / 0,78 a 0,91 | 1,17 / 0,08 a 0,21 | 1,41 (1,20 a 1,57) / **0,09 a 0,22: pasa 6 de 6** |
+| par más ligero entre L y W3; entre Q, d, octeto | 7·10⁵; 9·10⁶ GeV | 1,4·10⁸; – | 4·10⁷; 1,7·10⁸ GeV: **ya no hay estados en el umbral** |
+| medianas: up/top; charm/top; bottom/top; tau/bottom | 10⁻¹⁴; 0,045; 2,5·10⁻⁵; 98 | 9·10⁻¹⁰; 0,064; 1,4; 0,003 | 3·10⁻¹⁰; 0,056; 0,024; 10 |
+| protón dim 6 (décadas sobre el límite); dim 5 (log m_S) | 19,9; 10,1 | 13,9; 13,2 | 12,0; 12,5 |
+| **pasan, de doce con la ventana** | 4 (μ, top, Q-d-octeto, e) | 3 | **4 (top, Q-d-octeto, e, L-W3)** |
+| mayor vev | 0,23 | 0,45 | **0,60** (el añadido «vev ≤ 0,5» falla) |
+
+* **Cuenta:** 40 elegidos contra 4 de doce, como B, con otro reparto: gana el par L-W3 y pierde μ. Con μ y las masas del octeto y del triplete débil elegidas (43 números) pasan 5: las cuatro y las fuerzas.
+* Mejora real respecto de B, en los seis sorteos de masas: fuerzas de 2,9 a 1,4, up/top cuatro décadas y media, protón de dimensión 6 ocho décadas, bottom/top y tau/bottom dentro o al borde de sus ventanas en la mediana (pasan en 0 y 1 de 6: la comprobación exige además la jerarquía). Empeora: μ (10³ veces), protón de dimensión 5 (2,4 décadas) y el mayor vev (0,60: la serie en vevs converge peor ahí; el grado 10 es el techo calculado).
+* **Es el mejor punto certificado por coste; por cuenta empata con B.** Un sorteo de W, una ley, sin llevar a otro sorteo, y no es un punto parado. El neutrino de esta tabla no se rehízo en 50 cifras.
+
+En los dos finales del primer descenso el neutrino en 50 cifras sale Majorana con el más pesado entre 3·10⁻⁶ y 270 eV (mediana 93 eV; en la ventana en 2 de 6 sorteos de masas): ahí el N ligero pesa 3·10³ a 6·10⁴ GeV y la masa del neutrino sube. Indica que la ventana de 0,03 a 0,5 eV se cruza a lo largo del conjunto plano.
 
 ## 10. Límites
 
@@ -239,6 +260,7 @@ $P b565_redo.py summary ref.jsonl reference.json; $P b565_redo.py nu L ZC.pkl re
 $P b565_redo.py jac U ZC.pkl ref.jsonl "draw 2000 law U | B" jac.json; $P b565_redo.py jacsum jac.json flat.json
 $P b565_redo.py seek U ZC.pkl ref.jsonl "draw 2000 law U | B" 1500 seek1.jsonl - 240
 $P b565_redo.py seek U ZC.pkl seek1.jsonl "draw 2000 law U | B" 720 seek2.jsonl chosen
+$P b565_redo.py seek U+top ZC.pkl ref.jsonl "draw 2000 law U | B" 1500 seek3.jsonl - 240     # §9
 $P b565_redo.py cross U ZC.pkl seek1.jsonl "draw 2000 law U | B" cross.jsonl 2001
 $P b565_ceiling.py $D/b565_classes.json ceiling.json 6
 $P b565_walk.py table $D/b565_classes.json 4 t4.pkl 8 6 4 3 4; $P b565_top_rule_walk.py exact t4.pkl x4.pkl
@@ -246,7 +268,7 @@ $P b565_redo.py walk U x4.pkl 1 300 walk4.json 8 60 $D/b565_top_rule_sets.jsonl;
 ```
 
 **Para recalcular sin regenerar nada:** cada `data/b565_redo_cert_*.json.gz` lleva los 74 campos con nombre y cargas, Q, ξ, las raíces, **los 27 095 coeficientes de la W de ese sorteo y esa ley** (51 cifras) y el punto (51 cifras: es el número de 113 bits escrito entero, no 51 cifras de exactitud de la solución). La W también se rehace bit a bit con `b565_redo.law(LEY); b565_redo.setup("ZC.pkl", SEMILLA)` (`numpy.random.default_rng(SEMILLA)`, coeficiente = módulo de la ley por e^(2πi·u), proyectado sobre los invariantes ocultos, con los valores calculados de grado 5 y 6 impuestos). Los sorteos de masas: `default_rng(100…105)` con la misma ley.
-Datos: `b565_redo_points.jsonl` (todos los puntos certificados y sus trece comprobaciones), `b565_redo_reference.json`, `b565_redo_neutrino.jsonl`, `b565_redo_counts.json`, `b565_redo_jac_vacuum_law{U,L}.json`, `b565_redo_flat_vacuum_law{U,L}.json`, `b565_redo_ceiling.json`, `b565_redo_classes.jsonl`, `b565_redo_walk_class{4,7}.json`.
+Datos: `b565_redo_points.jsonl` (todos los puntos certificados y sus trece comprobaciones), `b565_redo_cert_descent_top_draw2000_lawU.json.gz` (el punto de §9), `b565_redo_reference.json`, `b565_redo_neutrino.jsonl`, `b565_redo_counts.json`, `b565_redo_jac_vacuum_law{U,L}.json`, `b565_redo_flat_vacuum_law{U,L}.json`, `b565_redo_ceiling.json`, `b565_redo_classes.jsonl`, `b565_redo_walk_class{3,4,7}.json`.
 Comprobaciones corridas: las de este informe y `ruff check` de los dos guiones. Ni pytest ni Lean. Un proceso de cálculo a la vez, `nice -n 10`, pico 1,6 GB.
 
 ## 12. Siguiente paso exacto

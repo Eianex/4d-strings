@@ -48,7 +48,7 @@ def run(ci, right, shift=None):
     print("lift obstruction (I coordinates of lam):", m, "characters:", dict(orb.lift_z), flush=True)
     print("shift h:", orb.h, flush=True)
     res = {"code": codes[ci], "right": right, "shift": mu, "obstruction": m,
-           "I": orb.I.basis * orb.ambient, "lats": {d: (l.r, l.det, l.signature) for d, l in orb.lats.items()}}
+           "I": orb.I.basis * orb.ambient, "lats": {d: (lt.r, lt.det, lt.signature) for d, lt in orb.lats.items()}}
     name = ab.TMP / f"model_{ci}_{right}{'' if shift is None else '_' + shift.replace(',', '')}.pkl"
     try:
         res["closure"] = orb.closure_defect()

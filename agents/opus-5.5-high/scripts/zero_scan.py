@@ -123,7 +123,7 @@ class Content:
         a = np.r_[self.x[on], self.slack].T
         if scale is not None:
             a = a * np.r_[scale, np.ones(3)]
-        z, _ = nnls(a, e)
+        z, _ = nnls(a, e, maxiter=50 * a.shape[1])
         r = e - a @ z
         n = r @ r
         return (z, None) if n < 1e-16 else (None, -r / n)

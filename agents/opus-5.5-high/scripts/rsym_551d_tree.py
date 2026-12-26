@@ -46,7 +46,7 @@ def beyond(ru, plus, on, least):
     return np.round(r.x[:n]).astype(np.int64)
 
 
-def tree(path, out, mode="table", seconds=1800, shared=None, start=None, slack=0):
+def tree(path, out, mode="table", seconds=1800, shared=None, start=None, slack=0, force=None):
     """shared: the output of `tools` (its last entry keeps the conflicts learnt from one call to the next); start: mask of the fields to use; slack: how many
     pairs may stay short of the wanted ranks in total (with PAIRS=1)."""
     lb, dt, ph, ms, store = shared or tools(path)
@@ -158,6 +158,9 @@ def tree(path, out, mode="table", seconds=1800, shared=None, start=None, slack=0
         if eff is None or ph.covers(eff):
             cnt["closed: no D-flat point or U(1) left"] += 1
             return
+        if force is not None and (force & ~eff).any():
+            cnt["closed: no D-flat point or U(1) left"] += 1             # a forced field that no D-flat point can use
+            return
         S, R = S & eff, R & eff                                          # fields that no D-flat point can use play no part
         if pairs:
             short = 0
@@ -193,7 +196,8 @@ def tree(path, out, mode="table", seconds=1800, shared=None, start=None, slack=0
         z = json.load(open(f))
         r0 = lb.mask(z["found"][int(i)]["on"])
         print("inside", inside, int(r0.sum()), "fields", flush=True)
-    go(np.zeros(n, bool), r0, 0, 1.0)
+    s0 = np.zeros(n, bool) if force is None else force.copy()
+    go(s0, r0 & ~s0, 0, 1.0)
     res = save(True)
     if start is None:
         print({k: v for k, v in res.items() if k != "leaves"}, flush=True)
@@ -227,6 +231,41 @@ def batch(path, files, out, seconds=1200, slack=0, mode="rules", each=60):
             json.dump({"mode": mode, "pairs allowed short": slack, "supports looked inside": done, "of": len(rows), "not finished": stopped, "leaves": list(leaves.values())}, open(out, "w"), indent=1)
     json.dump({"mode": mode, "pairs allowed short": slack, "supports looked inside": done, "of": len(rows), "not finished": stopped, "leaves": list(leaves.values())}, open(out, "w"), indent=1)
     print("end", done, len(leaves), stopped, flush=True)
+
+
+def forced(path, out, seconds=1200, mode="rules", each=60, column=1):
+    """Complete by cases: every pair block at the wanted rank needs a mass for each column of the d even block, so the support contains the fields of one monomial of the chosen column
+    (at most 8 vevs, table). For each minimal field set of those monomials that has F = 0 itself, `tree` with these fields on, PAIRS=1; the conflicts learnt are shared."""
+    os.environ["PAIRS"] = "1"
+    sh = tools(path)
+    lb, ms, t0 = sh[0], sh[3], time.time()
+    t, rr, cc = ms.bl["d even"]
+    e, x, deg = ms.rows[t]
+    m = (e[:, 1] == cc[int(column)]) & np.isin(e[:, 0], rr) & (deg <= 8)
+    sets = {tuple(np.flatnonzero(z).tolist()) for z in x[m]}
+    sets = sorted((q for q in sets if not any(set(p) < set(q) for p in sets)), key=lambda q: (len(q), q))
+    res = {"mode": mode, "column of the d even block": int(column), "monomials": int(m.sum()), "minimal field sets": len(sets), "sets": [], "leaves": []}
+    todo = []
+    for q in sets:
+        on = np.zeros(lb.n, bool)
+        on[list(q)] = True
+        if (lb.x[:, ~on].sum(1) >= 2).all():
+            todo.append(on)
+    res["sets with F = 0 to degree 10 by themselves"] = len(todo)
+    print(len(sets), "minimal sets,", len(todo), "to search", flush=True)
+    leaves = {}
+    for on in todo:
+        left = float(seconds) - (time.time() - t0)
+        if left < 1:
+            break
+        q = tree(path, out + ".part", mode, min(float(each), left), sh, None, 0, on)
+        for z in q["leaves"]:
+            leaves.setdefault(tuple(z["on"]), z)
+        res["sets"].append({"on": [lb.keys[i] for i in np.flatnonzero(on)], "complete": q["complete"], "leaves": len(q["leaves"]), "nodes": q["counts"]["nodes"], "share closed": q["share of the tree closed (even splitting)"]})
+        res |= {"searched": len(res["sets"]), "complete": sum(r["complete"] for r in res["sets"]), "leaves": list(leaves.values()), "seconds": time.time() - t0}
+        json.dump(res, open(out, "w"), indent=1)
+        print(f"{time.time() - t0:.0f} s", len(res["sets"]), "of", len(todo), "complete", res["complete"], "leaves", len(leaves), "nodes", q["counts"]["nodes"], "share", round(res["sets"][-1]["share closed"], 4), "learnt", len(sh[4]["x"]) - len(lb.x), flush=True)
+    print("end", res["searched"], res["complete"], len(leaves), flush=True)
 
 
 def finite(path, file, out, most=10):
@@ -272,4 +311,4 @@ def finite(path, file, out, most=10):
 
 if __name__ == "__main__":
     a = sys.argv[1:]
-    {"tree": tree, "batch": batch, "finite": finite}[a[0]](*a[1:])
+    {"tree": tree, "batch": batch, "finite": finite, "forced": forced}[a[0]](*a[1:])

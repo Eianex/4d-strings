@@ -6,13 +6,13 @@ programs                              every function that takes a Goldstone dire
 m1 X.pkl CERT.json.gz NAME OUT.json [DRAWS] [LAWS]    551D40AD725A: |M g|, N without mass and light neutrinos in multiprecision, the same draws three ways:
                                       published (conjugate, generators without the phases), complement (only the conjugate corrected), drawn (phases too: the true g),
                                       invariant (true g, and the N N coefficients of the draw made invariant under the odd hidden roots)
-m4 T.pkl CERT.json.gz NAME [DRAWS]    C14C91A0588D: |M g| and N pairs without mass, drawn and invariant
-m3 X.pkl CERT.json.gz NAME [DRAWS]    B565D9970A05 class 18: the e block with its eaten pair, drawn and invariant
+pairs T.pkl CERT.json.gz NAME OUT.json [DRAWS]        C14C91A0588D and B565D9970A05 class 18: the e and N Nbar blocks with their eaten pairs, the same way
 Invariance: for a root E that is odd under the matter parity, W = W0(phi) + N^T M(phi) N / 2 + ... is invariant to first order in N iff M(phi) (E phi) + E^T grad W0(phi) = 0 as a
 polynomial. The programs drew M without it; `Tie` moves the drawn coefficients the least distance that makes it hold (integer equations, residual in 113 bits).
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE COMMAND ...
 """
 
+import gzip
 import json
 import os
 import pickle
@@ -106,34 +106,64 @@ class Tie:
         return c, r0, float(np.abs(self.miss(z)).max()), float(np.linalg.norm((z - z0).astype(complex)) / np.linalg.norm(z0.astype(complex)))
 
 
-def ties(d, m, k):
-    """The two closed systems of a matter-parity table: N N with W0, and H L with L H_u N."""
-    import a2cubed_51_check_rules as ru
+def phases(d):
     import a2cubed_alist_ceiling as ce
+    import a2cubed_filters_all as al
 
-    c, x, ph = ce.pr.Vac(d["key"]).ru, d["parity"], d["phase"]
-    ids = [int(i) for i in d["ids"]]
-    odd = [c.neutral[q] for q in c.by["1"] if x[q]]
+    v, n = ce.pr.Vac(d["key"]), 3 if d["net N"] == 3 else 2
+    val = al.even(v.c, np.array(d["chi"]), n)[0]
+    return v.ru, {q: int(val[i]) for q, i in v.c.top.items()}, n
+
+
+def ties(d, m, k, what=("MN", "HL")):
+    """The closed systems of a table: MN (N N with W0), HL (H L with L H_u N), Me (eb e with W0). A monomial of the variation is closed if only tabulated terms reach it."""
+    import a2cubed_51_check_rules as ru
+
+    c, x, n = phases(d)
+    ph, ids = d["phase"], [int(i) for i in d["ids"]]
+    of = {}
+    for t in c.by:
+        for q in c.by[t]:
+            if t == "1":
+                of[c.neutral[q]] = x[q] % n
+    p = -(ph["L"] + ph["Hu"]) % n
+    nu, nb = ([c.neutral[q] for q in c.by["1"] if x[q] % n == s] for s in (p, -p % n))
     h, el = ru.legs(c, "H L")
-    assert (len(h), len(el)) == tuple(d["shape"]["ML"]) and len(odd) == d["shape"]["MN"][0]
-    lep, hu = [i for q, i in el if x[q] == ph["L"]], [i for q, i in h if x[q] == ph["Hu"]]
-    ro, co, so_, si, sl, su = ({i for _, i in h}, {i for _, i in el}, set(odd), set(ids), set(lep), set(hu))
-    w = [(np.clongdouble(z), [ids[i] for i in np.repeat(np.arange(d["n"]), e)]) for e, z in zip(np.asarray(m.x), m.c, strict=True) if e.sum() <= k]
+    eb, e = ru.legs(c, "eb e")
+    of |= {i: x[q] % n for lg in (h, el, eb, e) for q, i in lg}
+    assert (len(h), len(el)) == tuple(d["shape"]["ML"]) and (len(nb), len(nu)) == tuple(d["shape"]["MN"]) and (len(eb), len(e)) == tuple(d["shape"]["Me"])
+    lep, hu = [i for q, i in el if x[q] % n == ph["L"] % n], [i for q, i in h if x[q] % n == ph["Hu"] % n]
+    allids = lambda lg: [i for _, i in lg]  # noqa: E731
+    ro, co, si, sn, sb, sl, su, se, seb = (set(q) for q in (allids(h), allids(el), ids, nu, nb, lep, hu, allids(e), allids(eb)))
+    w = [(np.clongdouble(z), [ids[i] for i in np.repeat(np.arange(d["n"]), r)]) for r, z in zip(np.asarray(m.x), m.c, strict=True) if r.sum() <= k]
+
+    def split(out, *sets):
+        """Fields of OUT in each set, or None if one is neither there nor a vev."""
+        q = [i for i in out if i not in si]
+        return [[i for i in q if i in s] for s in sets] if all(any(i in s for s in sets) for i in q) else None
+
+    zero = lambda out: sum(of[i] for i in out) % n == 0  # noqa: E731
 
     def nn(out):
-        q = sum(i in so_ for i in out)
-        return all(i in so_ or i in si for i in out) and 1 <= q <= 2      # one N: odd roots, from W0 and N N; two N: even roots, from N N
+        q = [i for i in out if i not in si]
+        if not all(i in sn or i in sb for i in q) or not q:
+            return False
+        return len(q) == 1 or len(q) == 2 and zero(out) and (n == 2 or (q[0] in sn) != (q[1] in sn))
+
+    def ee(out):
+        q = split(out, se, seb)
+        return bool(q) and (len(q[0]) + len(q[1]) == 1 or len(q[0]) == len(q[1]) == 1 and zero(out))
 
     def hl(out):
-        a, b, q = [i for i in out if i in ro], [i for i in out if i in co], [i for i in out if i in so_]
-        rest = sum(i in si for i in out)
-        if len(a) != 1 or len(b) != 1 or rest + len(q) + 2 != len(out):
+        q = split(out, ro, co, sn)
+        if not q or len(q[0]) != 1 or len(q[1]) != 1:
             return False
-        lepton, up = b[0] in sl, a[0] in su
-        return lepton and up and len(q) <= 1 or not q and lepton != up    # not q: with lepton == up an odd root, needs only H L and L H_u N if (lepton, up)
+        light = q[0][0] in su and q[1][0] in sl
+        return len(q[2]) == 0 and (light or zero(out)) or len(q[2]) == 1 and light and zero(out)
 
     gens = links(d)
-    return (Tie(d, k, gens, {"MN": [odd, odd]}, nn, w), Tie(d, k, gens, {"ML": [[i for _, i in h], [i for _, i in el]], "yn": [lep, hu, odd]}, hl))
+    one = {"MN": lambda: Tie(d, k, gens, {"MN": [nb, nu]}, nn, w), "HL": lambda: Tie(d, k, gens, {"ML": [allids(h), allids(el)], "yn": [lep, hu, nu]}, hl), "Me": lambda: Tie(d, k, gens, {"Me": [allids(eb), allids(e)]}, ee, w)}
+    return [one[q]() for q in what]
 
 
 # ---------------------------------------------------------------- known answers
@@ -314,5 +344,93 @@ def m1(path, cert, name, out, draws=6, laws="AB"):
     cl.law("A")
 
 
+def frame(vecs, n):
+    """(orthonormal directions of the span, orthonormal basis of its hermitian complement as columns) in mpmath."""
+    import real_551d_mp as rm
+
+    g = [q for q in vecs if norm(q) > mp.mpf("1e-30")]
+    pr, r = rm.complement(g, n)
+    return pr, r
+
+
+def pairs(path, cert, name, out, draws=4):
+    """The blocks from which a pair with the charges of e, or N Nbar, is eaten (C14C91A0588D, B565D9970A05 class 18): published = directions without the phases, drawn = with them,
+    invariant = also the coefficients of the draw made invariant. Singular values in multiprecision at consistent order."""
+    import a2cubed_alist_walk as aw
+    import b565_degree9_solve as so
+    import b565_top_rule_true as tz
+    import real_551d_mp as rm
+
+    mp.mp.dps = 50
+    c = json.load(gzip.open(cert, "rt"))
+    name = next(q for q in c["points"] if name in q)
+    t = c["table"]
+    k = t["degree"]
+    if c["model"] == "C14C91A0588D":
+        import c14c_chosen as cc
+
+        d, m, p = cc.setup(path, t["seed"], t["high"], k)
+    else:
+        import b565_redo as br
+
+        br.law("U")
+        d, m, p = br.setup(path, t["high"])
+    keys = [str(tuple(q)) for q in d["keys"]]
+    y = [mp.mpc(0)] * d["n"]
+    for f, z in zip(c["fields"], c["points"][name]["v"], strict=True):
+        y[keys.index(str(f["name"]))] = rm.read(z)
+    m.c = tz.sharp(m)
+    z3 = d["net N"] == 3
+    with open(path, "rb") as h:
+        bare = pickle.load(h)
+    res = {"model": c["model"], "point": name, "degree": k, "draws": {}}
+    what = ("Me", "MN", "HL") if z3 else ("Me",)
+    tie = ties(d, m, k, what)
+    ph, live = d["phase"], {}
+    r_, c_ = np.array(d["rows"]["L"]), np.array(d["cols"]["L"])
+
+    def direct(q, side):
+        """Directions on (columns, rows) of the block: e and eb, or N and Nbar."""
+        if side == "Me":
+            return [act(a, y) for a, _ in q["vec"]], [act(b, y) for _, b in q["vec"]]
+        return [act(a, y) for a in q["vec N"][0]], [act(b, y) for b in q["vec N"][1]]
+
+    for seed in range(100, 100 + int(draws)):
+        p.draw(np.random.default_rng(seed))
+        so.cut(p, d, k)
+        c0 = p.c.astype(np.clongdouble)
+        c1, miss = c0, {}
+        for q, u in zip(what, tie, strict=True):
+            c1, *miss[q] = u(c1)
+        row = {"invariance: largest miss as drawn, after, relative move": miss}
+        for kind, co, q in (("published", c0, bare), ("drawn", c0, d), ("invariant", c1, d)):
+            ten, r = tensors(d, y, co, ["Me", *(["MN", "ML", "yn"] if z3 else [])], live), {}
+            for b in ("Me", "MN") if z3 else ("Me",):
+                a = ten[b]
+                g1, g2 = direct(q, b)
+                (p1, n1), (p2, n2) = frame(g1, a.shape[1]), frame(g2, a.shape[0])
+                s, v = rm.svd(p2.T @ a @ p1)[1:]
+                zero = sum(1 for z in s if z < mp.mpf("1e-25") * s[0])
+                r[b] = {"eaten (columns, rows)": [n1, n2], "|M g| / |M| |g|": [float(max((norm(e @ np.array(g, dtype=object)) / norm(a) / norm(g) for e, gg in ((a, g1), (a.T, g2)) for g in gg if norm(g) > mp.mpf("1e-30")), default=0))],
+                        "pairs without mass": zero, "masses GeV, least first": [float(z * aw.MS) for z in sorted(s)[:8]]}
+                if b == "MN":
+                    ln = p1 @ rm.conj(v).T[:, len(s) - zero:]
+            if z3:
+                a = ten["ML"][np.ix_(r_ == ph["Hu"], c_ == ph["Hd"])]
+                n = min(a.shape)
+                hu = rm.conj(rm.svd(a)[0][:, n - 1])
+                ml = ten["ML"][np.ix_(r_ == -ph["L"] % 3, c_ == ph["L"])]
+                ll = rm.null(ml, ml.shape[1] - ml.shape[0])
+                yd = np.einsum("abc,ai,b->ic", ten["yn"], ll, hu) @ ln
+                r["Dirac eV"] = [float(z) * aw.VH * 1e9 for z in rm.sv(yd)]
+                r["light L, light N"] = [int(ll.shape[1]), int(ln.shape[1])]
+            row[kind] = r
+        res["draws"][str(seed)] = row
+        print(seed, {a: [f"{z:.1e}" for z in b] for a, b in miss.items()}, flush=True)
+        for a in ("published", "drawn", "invariant"):
+            print("  ", a, json.dumps(row[a]), flush=True)
+        json.dump(res, open(out, "w"), indent=0, default=float)
+
+
 if __name__ == "__main__":
-    {f.__name__: f for f in (toy, programs, m1)}[sys.argv[1]](*sys.argv[2:])
+    {f.__name__: f for f in (toy, programs, m1, pairs)}[sys.argv[1]](*sys.argv[2:])

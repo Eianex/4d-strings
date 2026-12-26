@@ -5,6 +5,160 @@ Este archivo se sube primero solo con los criterios; los resultados se escriben 
 
 ---
 
+## Resultado
+
+**En una frase.** Con el W real hasta grado 5 existe un cero certificado a grado 7 y a grado 8, pero es otro vacío que el antiguo: obliga a
+apagar (69,0) y, por las ecuaciones D, también (27,2), (59,2) y (76,2); deja una U(1) oculta sin romper; reproduce **11 de 13 con 5
+números elegidos** en el 5 % (ley A) o 15 % (ley B) de los sorteos de masas a grado 7, baja a **8 de 13** a grado 8 sin descenso propio, y
+el neutrino falla siempre. A grado 9 y 10 el mismo vacío no se ha encontrado. Estado del modelo: **abierto**.
+
+### Fallos y desviaciones primero
+
+- **Dos errores de proceso.** Un barrido y un descenso corrieron a la vez unos minutos (parado por PID). Un `pgrep -f … | kill` mío mató mi
+  propia cadena en espera (ningún proceso ajeno); desde entonces solo PID explícitos. Varios guiones de análisis de pocos segundos corrieron
+  junto a la cadena.
+- **Primer barrido inservible en la rama (69,0).** Tres entradas del xi guardado son ruido de 1e-17 y los D obligan a tres campos a cero:
+  los «ceros» con vevs de 1e-9 y 16/16 generadores eran artefactos. Arreglado (términos D con cargas enteras exactas, proyección del
+  ruido, Newton en mpmath sin corte). Los «ceros» de las variantes N con «(69,0) apagado» y desajuste 4e-9 en `real_551d_seven_variants.jsonl`
+  son de ese tipo: no se cuentan.
+- **El código de 113 bits (`fine`/`sharp`) no sirve en la rama con U(1) sin romper** (exige 16/16 generadores). El certificado es solo el
+  de mpmath (80 dígitos); no hay segundo código.
+- **Recortes respecto a los criterios:** umbral de «sin masa» 1e-40 (no 1e-35); puntos secundarios con 8 a 12 sorteos en multiprecisión y
+  60 a 100 en doble (no 20/200); los umbrales de cuerda solo en los dos puntos principales de grado 7; el descenso a grado 8 se cortó al
+  acabar (coste 22,8 → 15,6 en 600 s, **sin certificar, solo registro**); los otros sorteos de W tienen cero en doble precisión, sin
+  descenso ni certificado; los soportes con simetría R exacta no se probaron; el mapa de la hermana (`s551d_unify.py all`) **no se
+  ejecutó** sobre mi certificado (solo se guarda en su formato). Los 200 sorteos en doble no usan el coeficiente de grado 6 calculado.
+- La orden `support` fallaba en silencio en esta rama (el generador de puntos D-planos no admite una U(1) sin romper): las primeras
+  salidas «no zero in N tries» de grado 7, 8 y 10 no eran pruebas. Corregido y repetido; lo que se cita es la repetición.
+
+### 1. El W real y qué obliga (no depende de ningún sorteo) — `symbolic`/`numerical`
+
+W_R a grado 7: 185 monomios (16, 13, 9, 46, 101), 12 quitados, 9 puestos con su valor calculado; invariancia oculta 2,5e-16. Ley del
+sorteo antiguo comprobada: A (uniforme 0,5 a 1,5).
+
+| Hecho | De qué depende |
+|---|---|
+| El punto antiguo (38 campos) no es cero de W_R: hay que apagar (112,0) **o** (69,0) | grados 3 a 5 y los 76 ceros |
+| Con (69,0) apagado, D = 0 obliga a (27,2), (59,2), (76,2) = 0 exactos (programas lineales; rango entero 13) → soporte de 34 | cargas enteras |
+| En ese soporte queda **una U(1) oculta sin romper**; ningún estado con carga del Modelo Estándar la lleva; 14 singletes pares cargados, todos apagados | cargas enteras |
+| 14 singletes impares N cargados (5 con +1, 9 con −1) → **4 N sin masa exactos a todo orden** mientras la U(1) siga | cargas enteras |
+| De los cinco monomios de grado 8 que daban ecuaciones de un término, solo A sobrevive (C a F se anulan por esa U(1); B es cero) | tabla |
+| Soporte de 34: todos los bloques de parejas de rango completo con ≤ 5 vevs; ecuaciones de un término: ninguna a grado 7, las 8 de A a grado 8 | tabla (rango genérico, tres semillas) |
+| Rama (112,0) apagado (37 campos): el bloque d par tiene rango 5 de 6 con ≤ 5 vevs → **una pareja d sin masa exacta a orden 7** | tabla; confirmado en multiprecisión |
+| Apagando ≤ 3 campos más del soporte de 34: 194 conjuntos sin ecuación de un término a grado 8, 76 con cono D; solo 3 pasan la condición necesaria («toro») hasta grado 10, todos con (33,1) y (48,0) apagados y W3, octete y Higgs sin rango completo | tabla; coeficientes genéricos |
+| Masa de W3 y del octete: un único término con ≤ 8 vevs, (3,0)(35,1)(48,0)(111,0); **coeficiente de grado 6 calculado: μ = −7,040 ± 0,031 para los dos, iguales muestra a muestra (diferencia 1e-15)** → coeficiente de tabla −9,89 (el sorteo daba módulo 0,5 a 1,5) | Monte Carlo, 2 semillas, 1e6 muestras |
+
+Respuesta a R7775 de la hermana: **los dos coeficientes son iguales** (mismo integrando; `numerical`). Luego m_W3/m_octete = 1 exacto hasta
+8 vevs en estos soportes, y la salida por «coeficientes distintos» queda cerrada a ese orden.
+
+### 2. Los ceros certificados (mpmath 80 dígitos, V < 1e-150, D con cargas enteras) — `numerical`
+
+| Punto | grado | campos | V | 16 gen. | mayor vev | nota |
+|---|---|---|---|---|---|---|
+| «69+3 off, joint descent» (principal) | 7 | 34 | 1,7e-156 | 15 (U(1)) | 0,357 | descenso 900 s, 20 direcciones planas no gauge, coste 2,0 |
+| «112 off, joint descent» | 7 | 37 | 2,6e-163 | 16 | — | descenso atascado en coste 22,8 |
+| «climbed to degree 8» | 8 | 32 | 3,4e-155 | 15 | 0,191 | movido 0,217 (> 0,1): no cuenta como el mismo |
+| soporte de 34 sin (64,0) y (113,0) | 8 | 32 | 2,9e-161 | 15 | 0,336 | **movido 0,056: sobrevive a grado 8** según el criterio |
+| punto antiguo, W sorteado (control) | 7 | 38 | 9,3e-163 | 16 | — | reproduce 2 N sin masa y el par de Dirac |
+
+Certificados en el formato que lee `s551d_unify.py` (el primero de cada archivo es el principal):
+`agents/opus-5.5-high/data/real_551d_cert_Z0_A0_degree7.json.gz` sha256 `fa9a48a8dd5faae8eeecb5de4fe870ec31a24e3e1e21b255b92c0aa431b527fe`;
+`…/real_551d_cert_Z0_A0_degree8.json.gz` sha256 `4d103a341da01003a68dd92ba3fd855d22022e3cfeb6c81952887b726cac2e65`. Vevs y coeficientes
+en texto de 70 dígitos.
+
+**Frente al error de grado 5.** El punto principal llevado a Z+, Z−, N0, N+, N− sigue siendo cero (movido ≤ 0,001; certificados Z±). El
+décimo coeficiente no influye (sus dos campos (0,5) y (69,0) están apagados): Z y N dan lo mismo. Lo que sí cambia es μ: a ±2σ sube de
+1e11 a 5e11–7e11 GeV y la comprobación 3 pasa de 40 % a 0 % (A) y 0–12 % (B): **M baja de 11 a 10**. μ ≤ m_S es fruto del descenso, no robusto.
+**Frente al sorteo de grado ≥ 6.** En el mismo soporte hay cero en 6 de 6 sorteos más (A2001–3, B3001–3; 5 de 5 intentos cada uno; doble
+precisión, sin certificar ni descender; coste 3,3 a 5,6). En el primer barrido la rama (112,0) dio cero en 8 de 12 sorteos (indicación).
+
+### 3. Las trece comprobaciones en el punto principal (grado 7, Z0, sorteo A0; 20 sorteos en multiprecisión, 200 en doble)
+
+| | 3 μ | 4-5 fuerzas* | 6 dim 5 | 7 dim 6 | 8 parejas | 9 top | 10 up | 11 b/t | 12 τ/b | 13 ν | ≥ 11 de 13 | M (≥5 %, ≥50 %) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| ley A, multiprecisión | 0,40 | 1,00 | 1,00 | 0,60 | 1,00 | 1,00 | 1,00 | 1,00 | 0,65 | 0,00 | 5 % | 11, 10 |
+| ley A, doble | 0,42 | 1,00 | 1,00 | 0,45 | 1,00 | 1,00 | 0,90 | 1,00 | 0,74 | 0,00 | 6 % | 11, 10 |
+| ley B, multiprecisión | 0,55 | 1,00 | 0,95 | 0,55 | 1,00 | 1,00 | 0,80 | 1,00 | 0,65 | 0,00 | 15 % | 11, 9 |
+| ley B, doble | 0,53 | 1,00 | 0,99 | 0,47 | 1,00 | 1,00 | 0,77 | 1,00 | 0,66 | 0,00 | 9,5 % | 11, 9 |
+
+\* con las masas del octete y de W3 **elegidas** (dos números). Con umbrales de cuerda las fracciones son las mismas. 12 o 13: nunca.
+La doble precisión cambia el veredicto en ≤ 3 de 20 sorteos (comprobación 3; una vez la 6).
+
+- Ninguna pareja sin masa en multiprecisión. y_t = 0,891 (peso del top 1); charm/top 2,4e-4; up/top 1,5e-7; bottom/top 0,011;
+  tau/bottom 0,13; μ 5e10 a 1,2e11 GeV. **El electrón no tiene masa a orden 7** (e/tau = 1e-91 en multiprecisión; la doble daba 2,5e-26).
+- **Neutrinos (falla en 20/20).** 62 N, 4 comidos, **5 N sin masa** (4 exactos por la U(1); la doble decía 7); N más ligero con masa 5 a
+  820 GeV; estado de Dirac con un N sin masa de 1700–3500–4420 eV (ley A; 1160–8300 ley B); el balancín solo daría 0,001–0,004 eV.
+  Control en el punto antiguo: **2 N sin masa de verdad** (12/12; la doble decía 3) y par de Dirac de 199–433 eV (A), 147–830 eV (B):
+  el neutrino de 160–430 eV antiguo **es real**, no un artefacto del umbral.
+- **W3, octete y fuerzas (forma de la hermana; 5–50–95 %, ley A).**
+
+| | W3/octete | log10 m (GeV) | nada reajustado, m_S libre | idem, m_S de dim 5 | octete y W3 ajustados, m_S libre | idem, m_S de dim 5 |
+|---|---|---|---|---|---|---|
+| grado 7, coeficiente sorteado | 0,52–1,05–2,12 | 15,8 / 15,9 | 1,37–1,53–1,75 | 4,15–4,32–4,48 | 0,03–0,11–0,18 | 0,06–0,12–0,18 |
+| grado 7, **coeficiente calculado** | **1,000** | 16,87 los dos | 2,16–2,30–2,41 | 4,85–4,96–5,10 | 0,03–0,11–0,18 | 0,06–0,12–0,18 |
+| grado 8 (soporte reducido), calculado | 1,000 | 16,79 los dos | 2,86–2,98–3,09 | 5,84–5,98–6,08 | 0,39–0,53–0,58 | 0,97–1,08–1,17 |
+| rama (112,0), sorteado | 0,52–1,05–2,12 | 15,8 / 15,9 | 2,11–2,25–2,44 | 5,08–5,29–5,45 | 0,32–0,42–0,53 | 0,53–0,78–0,91 |
+
+  Con el coeficiente real el residuo sin reajustar **empeora** (el octete y W3 suben una década y quedan degenerados). La unificación solo
+  sale eligiendo las dos masas a mano. A grado 8 el monomio A pierde (64,0) y (113,0), que no están entre los cuatro campos de la masa:
+  W3 y el octete **conservan su masa**; apagar uno de los cuatro (48,0, 111,0, 3,0 o 35,1) los deja sin masa hasta 8 vevs (rangos de §1).
+- **Rama (112,0) (grado 7):** 9 de 13 (≥ 5 %), nunca 11; pareja d sin masa exacta (falla 7 y 8), 2 N sin masa, Dirac 1e4–3e4 eV.
+
+### 4. Grado 8 a 10
+
+- **Grado 8: sobrevive** en el soporte de 34 sin (64,0) y (113,0) (cero en 5 de 5 intentos, movido 0,056, sin pareja sin masa, y_t 0,891).
+  Sin descenso propio a grado 8, con el coeficiente de grado 6 calculado: pasan 3, 8, 9, 11, 12 siempre; fuerzas 33–42 %; fallan 6 (dim 5
+  pide m_S ≥ 1e13), 7, 10 (up/top 2,5e-9) y 13 → **M = 8 (≥ 5 %), 7 (mediana)**. μ = 1e7–7e7 GeV, coloreado más ligero 1e6–2e7 GeV.
+  Neutrinos: 4 N sin masa (los de la U(1)), **acoplo de Dirac a ellos exactamente cero**, balancín 0,001–0,005 eV (demasiado ligero; en el
+  punto «climbed» 0,02–0,08 eV, dentro del rango en la mediana). La comprobación 13 falla tal como está escrita porque cuenta los N sin
+  masa como estados ligeros; si no se mezclan (lo que dice el cálculo), la lectura alternativa depende solo del balancín. Se da el
+  veredicto registrado (falla) y esta lectura aparte, sin sumarla.
+- **Grado 9: no encontrado.** La subida no converge (desajuste 0,96); el soporte de grado 8 tiene una ecuación de un término a grado 9 y no
+  pasa la condición del toro (obstrucción exacta para coeficientes genéricos, no para los reales).
+- **Grado 10 (no barrido por la regla de niveles):** en los tres soportes que pasan el toro hay cero en doble precisión, pero se apagan de
+  2 a 12 campos más (19 a 29 encendidos), y_t cae a 0,19 o menos o quedan 2 a 10 parejas sin masa: **no es el mismo vacío**. Sin certificar.
+- Rama (112,0): sin cero a grado 8 (desajuste 0,92).
+
+### 5. La cuenta, en la forma del propietario
+
+**5 números elegidos** (acoplo de cuerdas, m_S, ajuste electrodébil, masa del octete, masa de W3) **contra 11 de 13 reproducidas** a grado 7
+en el 5 % (A) / 15 % (B) de los sorteos de masas, 10 (A) o 9 (B) en la mitad; **10** si los coeficientes de grado 5 se mueven 2σ. A grado
+8: 5 elegidos contra 8 de 13. Sorteos de W con cero en el soporte: 7 de 7 (uno certificado); con M ≥ 11 comprobado: 1 de 1 descendido.
+Aparte, sin sumar: 20 direcciones planas usadas en el descenso; elecciones discretas (rama (69,0), sorteo A0, variante Z0).
+
+| Ya no depende del sorteo | Todavía depende |
+|---|---|
+| qué campos hay que apagar; la U(1) sin romper y sus 4 N sin masa; la pareja d sin masa de la rama (112,0); que solo A da ecuaciones de un término a grado 8; W3/octete = 1 y su coeficiente | la posición del cero y todas las masas salvo W3/octete (grado ≥ 6 de W y tensores de grado ≥ 5 sorteados): μ, protón, up, tau/bottom, neutrinos, las fracciones de arriba |
+
+### Estado de cada afirmación y límites
+
+`numerical`: ceros certificados, comprobaciones, coeficiente de grado 6. `symbolic` (enteros exactos): campos obligados a cero, U(1),
+cuenta de N. `heuristic`: lectura alternativa del neutrino a grado 8. Límites: un autor y un código; Monte Carlo de un método; Kähler
+canónico; supersimetría rota a mano; serie sin convergencia demostrada; el décimo coeficiente es cero dentro del error; «no encontrado» a
+grado 9 no es «imposible»; rangos genéricos, no con los coeficientes reales. No se ejecutó pytest ni Lean; `ruff` pasa en `real_551d*.py`.
+
+### Títulos propuestos para el registro (solo propuestas)
+
+- R7680 `551D40AD725A char 39: with the computed degree-5 coefficients the stored 38-field point is not a zero; (112,0) or (69,0) must vanish` (numerical)
+- R7681 `…: (69,0) off forces (27,2), (59,2), (76,2) to zero by the D terms and leaves one hidden U(1) unbroken with 4 exactly massless odd singlets` (symbolic)
+- R7682 `…: certified degree-7 zero of the real W on the 34-field support (V < 1e-150, 80 digits)` (numerical)
+- R7683 `…: that zero passes 11 of 13 with 5 chosen numbers in 5-15 % of mass draws; 10 of 13 at +-2 sigma of the degree-5 coefficients` (numerical)
+- R7684 `…: the (112,0)-off branch has one exactly massless d pair at consistent order 7` (numerical)
+- R7685 `…: degree-6 coefficients of the W3 and octet mass term are equal, mu = -7.040(31); m_W3/m_octet = 1 up to 8 vevs` (numerical)
+- R7686 `…: the Dirac neutrino of 150-830 eV at the old point is real in multiprecision (2 exactly massless N)` (numerical)
+- R7687 `…: certified degree-8 zero within 0.056 of the degree-7 one with (64,0) and (113,0) off; 8 of 13 without descent` (numerical)
+- R7688 `…: among supports with at most 3 more fields off only 3 pass the torus condition to degree 10; none keeps the top and all pair masses` (numerical)
+- R7689 `…: no degree-9 zero found on the degree-8 support` (numerical, negative search)
+
+### Siguiente paso exacto
+
+Descenso conjunto a grado 8 desde el punto certificado del soporte reducido, con tiempo largo (el corto bajó el coste de 22,8 a 15,6):
+`python real_551d.py descend X.pkl data/real_551d_support_degree8.jsonl "without (64, 0);(113, 0)" 1800 desc8.jsonl`, luego `real_551d_mp.py
+cert` y `SIX=1 … checks … 20 200 8`; después atacar el grado 9 buscando qué campo apagar para quitar su ecuación de un término, y ejecutar
+`s551d_unify.py all` de la hermana sobre los dos certificados.
+
+---
+
 ## Criterios fijados antes de calcular
 
 **Leído antes de escribirlos (abierto, no de memoria).** `reports/551d-structure.md` entero (rama `551d-structure` @ f2fd6337);

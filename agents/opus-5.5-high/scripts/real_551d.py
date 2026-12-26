@@ -314,7 +314,9 @@ def support(path, points, tag, out, wdraws, tries=8, variant=None, k=None, off="
             rng, hits, best = np.random.default_rng(int(wdraw[1:]) + 17 + k), 0, None
             for n in range(int(tries)):
                 y = aw.bw.flat_point(m.Q[ids], m.xi, np.abs(v[ids]) ** 2 * np.exp((0.0 if n == 0 else 0.3) * rng.normal(size=len(ids))))
-                if y is None or y.max() > 0.3:
+                if y is None:   # the D-flat generator fails when a U(1) is unbroken on the support: start from the |v|^2 of the point itself (try 0) or shaken by 10 %
+                    y = np.abs(v[ids]) ** 2 * np.exp((0.0 if n == 0 else 0.1) * rng.normal(size=len(ids)))
+                if y.max() > 0.3:
                     continue
                 w = np.zeros(m.n, complex)
                 w[ids] = np.sqrt(y) * (np.exp(1j * np.angle(v[ids])) if n < 2 else np.exp(2j * np.pi * rng.random(len(ids))))

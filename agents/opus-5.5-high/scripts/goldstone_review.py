@@ -7,6 +7,7 @@ m1 X.pkl CERT.json.gz NAME OUT.json [DRAWS] [LAWS] [VEVS.json]    551D40AD725A: 
                                       published (conjugate, generators without the phases), complement (only the conjugate corrected), drawn (phases too: the true g),
                                       invariant (true g, and the N N coefficients of the draw made invariant under the odd hidden roots)
 blocks X.pkl CERT NAME [LAW SEED]                     the N N matrix block by block, as drawn and made invariant
+filling CERT DIR LAW DRAW OUT.json.gz                 a filling of s551d_checks.count (DIR: its folder of terms), to be given to m1 as LAWS
 pairs T.pkl CERT.json.gz NAME OUT.json [DRAWS]        C14C91A0588D and B565D9970A05 class 18: the e and N Nbar blocks with their eaten pairs, the same way
 Invariance: for a root E that is odd under the matter parity, W = W0(phi) + N^T M(phi) N / 2 + ... is invariant to first order in N iff M(phi) (E phi) + E^T grad W0(phi) = 0 as a
 polynomial. The programs drew M without it; `Tie` moves the drawn coefficients the least distance that makes it hold (integer equations, residual in 113 bits).
@@ -318,12 +319,16 @@ def m1(path, cert, name, out, draws=6, laws="AB", vevs=None):
     s_ = np.linalg.svd(np.vstack([big, big.conj()]), compute_uv=False)
     res["rank of g, and of g with conj(g)"] = [int(np.linalg.matrix_rank(big, 1e-9)), int((s_ > 1e-9 * s_[0]).sum())]
     live = {}
-    for law in laws:
-        cl.law(law)
-        for seed in range(100, 100 + int(draws)):
-            p.draw(np.random.default_rng(seed))
-            so.cut(p, d, k)
-            c0 = p.c.astype(np.clongdouble)
+    for law in laws.split(",") if "." in laws else laws:                 # A, B: draws of this session's codes; or a file of filling()
+        if law in "AB":
+            cl.law(law)
+        for seed in range(100, 100 + int(draws)) if law in "AB" else [0]:
+            if law in "AB":
+                p.draw(np.random.default_rng(seed))
+                so.cut(p, d, k)
+                c0 = p.c.astype(np.clongdouble)
+            else:
+                c0, _ = other(d, law)
             c1, *miss = tn(c0)
             c1, *miss2 = tl(c1)
 
@@ -403,6 +408,57 @@ def blocks(path, cert, name, law="A", seed=100):
         print("block", b, "labels", s.tolist(), "eaten", e, "kept", pr.shape[1], "\n  rank and values, drawn", line["drawn"], "\n  invariant", line["invariant"], flush=True)
 
 
+def filling(cert, out, law, draw, dest):
+    """The filling (LAW, DRAW) of s551d_checks.count for the terms of N N, H L and L H_u N, keyed by component states; OUT: its folder of terms. Its own process: that program stops above 190 MB."""
+    import s551d_second as s
+
+    _, _, f62, legs, rows, shape, _, _, keep, _, deg, exact = s.load_tensors(cert, out)
+    with gzip.open(os.path.join(out, "check_terms.json.gz"), "rt", encoding="utf8") as h:
+        tt = json.load(h)
+    r2, l2 = tt["rows"], tt["legs"]
+    rng, tab = np.random.default_rng(7740 + int(draw)), s.exact_table()
+    u1, p1 = rng.uniform(0, 1, len(rows)), rng.uniform(0, 2 * np.pi, len(rows))
+    u2, p2 = rng.uniform(0, 1, len(r2)), rng.uniform(0, 2 * np.pi, len(r2))
+    mod = lambda u: 0.5 + u if law == "A" else 3.0 ** (2 * u - 1)  # noqa: E731
+    got = []
+    for a, (n, e, _k, _f, row) in enumerate(rows):
+        if n == "ML" and deg[a] <= 7 and keep[a]:
+            z = complex(np.nan_to_num(exact[a]) if deg[a] <= 4 else mod(u1[a]) * np.exp(1j * p1[a]))
+            got.append([n, [int(legs[n][b][i][1]) for b, i in enumerate(np.unravel_index(e, shape[n]))], sorted(int(f62[i]) for i in row), z.real, z.imag])
+    for a, (n, e, k, _f, kp, row) in enumerate(r2):
+        g = (2 if n == "MN" else 3) + k
+        if n in ("MN", "yn") and g <= 7 and kp:
+            at = [int(l2[n][b][i][1]) for b, i in enumerate(np.unravel_index(e, [len(q) for q in l2[n]]))]
+            v = sorted(int(f62[i]) for i in row)
+            z = complex(np.nan_to_num(tab.get(tuple(sorted((*at, *v))), 0.0)) if g <= 4 else mod(u2[a]) * np.exp(1j * p2[a]))
+            got.append([n, at, v, z.real, z.imag])
+    with gzip.open(dest, "wt") as h:
+        json.dump({"law": law, "draw": int(draw), "N": [int(i) for _, i, _ in l2["MN"][0]], "terms": got}, h)
+    print(len(got), "terms", s.bt.PEAK if hasattr(s, "bt") else "")
+
+
+def other(d, src):
+    """A file of filling() put on the terms of the table D: (coefficients, largest difference in the exact terms)."""
+    import a2cubed_51_check_rules as ru
+
+    q = json.load(gzip.open(src, "rt"))
+    got = {(n, tuple(a), tuple(v)): complex(x, y) for n, a, v, x, y in q["terms"]}
+    lg = {"ML": [[i for _, i in z] for z in ru.legs(phases(d)[0], "H L")], "MN": [q["N"]] * 2}
+    lg["yn"] = [[lg["ML"][1][i] for i in np.flatnonzero(np.array(d["cols"]["L"]) == d["phase"]["L"])], [lg["ML"][0][i] for i in np.flatnonzero(np.array(d["rows"]["L"]) == d["phase"]["Hu"])], q["N"]]
+    ids, co, used, gap = [int(i) for i in d["ids"]], np.zeros(len(d["ten"]), np.clongdouble), set(), 0.0
+    for t in np.flatnonzero(np.isin(d["ten"], [d["names"].index(z) for z in lg])):
+        n = d["names"][d["ten"][t]]
+        at = tuple(lg[n][b][i] for b, i in enumerate(np.unravel_index(d["ent"][t], d["shape"][n])))
+        key = (n, at, tuple(sorted(ids[a] for a in d["pos"][t] if a < d["n"])))
+        if key in got:
+            co[t] = got[key]
+            used.add(key)
+            if len(at) + len(key[2]) <= 4 and d["value"][t] == d["value"][t]:
+                gap = max(gap, float(abs(co[t] - d["value"][t])))
+    print("filling of the other program: terms", len(got), "placed", len(used), "| exact terms, largest difference", gap, flush=True)
+    return co, gap
+
+
 def frame(vecs, n):
     """(orthonormal directions of the span, orthonormal basis of its hermitian complement as columns) in mpmath."""
     import real_551d_mp as rm
@@ -443,7 +499,7 @@ def pairs(path, cert, name, out, draws=4):
     with open(path, "rb") as h:
         bare = pickle.load(h)
     res = {"model": c["model"], "point": name, "degree": k, "draws": {}}
-    what = ("Me", "MN", "HL") if z3 else ("Me",)
+    what = ("Me", "MN", "HL")
     tie = ties(d, m, k, what)
     ph, live = d["phase"], {}
     r_, c_ = np.array(d["rows"]["L"]), np.array(d["cols"]["L"])
@@ -463,7 +519,7 @@ def pairs(path, cert, name, out, draws=4):
             c1, *miss[q] = u(c1)
         row = {"invariance: largest miss as drawn, after, relative move": miss}
         for kind, co, q in (("published", c0, bare), ("drawn", c0, d), ("invariant", c1, d)):
-            ten, r = tensors(d, y, co, ["Me", *(["MN", "ML", "yn"] if z3 else [])], live), {}
+            ten, r = tensors(d, y, co, ["Me", "MN", "ML", "yn"], live), {}
             for b in ("Me", "MN") if z3 else ("Me",):
                 a = ten[b]
                 g1, g2 = direct(q, b)
@@ -483,6 +539,14 @@ def pairs(path, cert, name, out, draws=4):
                 yd = np.einsum("abc,ai,b->ic", ten["yn"], ll, hu) @ ln
                 r["Dirac eV"] = [float(z) * aw.VH * 1e9 for z in rm.sv(yd)]
                 r["light L, light N"] = [int(ll.shape[1]), int(ln.shape[1])]
+            else:                                                        # matter parity: the odd N are their own partners and no odd root exists in class 18
+                assert not d["vec N"]
+                a, ml, sel = ten["MN"] + ten["MN"].T, ten["ML"], np.ix_(p.oh, p.ol)
+                hu = rm.conj(rm.svd(ml[sel])[0][:, min(len(p.oh), len(p.ol)) - 1])
+                lower = ml[np.ix_(p.r["L"] != ph["Hu"], p.co["L"] == ph["L"])]
+                yn = np.einsum("abc,ai,b->ic", ten["yn"], rm.null(lower, 3), hu)
+                q = rm.neutral(mp.matrix(a.tolist()), mp.matrix(yn.tolist()) * mp.mpf(aw.VH) / mp.mpf(aw.MS))
+                r["neutral"] = {x: q[x] for x in ("N", "N without mass", "least pivots over the largest", "lightest N with mass, GeV (pivot)", "light states eV", "seesaw alone eV")}
             row[kind] = r
         res["draws"][str(seed)] = row
         print(seed, {a: [f"{z:.1e}" for z in b] for a, b in miss.items()}, flush=True)
@@ -492,4 +556,4 @@ def pairs(path, cert, name, out, draws=4):
 
 
 if __name__ == "__main__":
-    {f.__name__: f for f in (toy, programs, m1, blocks, pairs)}[sys.argv[1]](*sys.argv[2:])
+    {f.__name__: f for f in (toy, programs, m1, blocks, filling, pairs)}[sys.argv[1]](*sys.argv[2:])

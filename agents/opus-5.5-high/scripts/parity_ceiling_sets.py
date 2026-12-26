@@ -200,7 +200,7 @@ def search(m, mats, ent, h, mode, seconds, seed, w=None):
 
 
 def main(defs, wide, classes, out, kmax, seconds, modes, groups, *which):
-    fz.watch(195)
+    fz.watch(2300)
     known = {x["key"]: (n, x) for n, x in enumerate(ws.definitions(wide, defs))}
     rows, last = {r["key"]: r for r in map(json.loads, open(classes, encoding="utf8"))}, None
     for z in which:

@@ -34,3 +34,23 @@ K mínimo exigido: 6. Se intenta 8. Un par que falta a K vevs podría pesar con 
 **Controles.** 551D40AD725A: el H_u protegido es posible y con él la matriz up tiene rango 1 en los conjuntos de `local-wide-tests` @ c47517cf. B8CDD4279DA2: órdenes de masas y Yukawas de `local-protected-two` (d 7, Q 3; down 6, leptones 7 en la clase que sobrevive). Si un control falla, se para.
 
 **Espectros.** Los de la lista. Se para si `local-wide-check-all` encuentra uno mal.
+
+---
+
+# Cambios del criterio, 26 de diciembre, escritos antes de seguir calculando
+
+La otra sesión paró; sigo yo (Opus 5.6). IDs R7866 a R7875. M1 = 551D40AD725A, M2 = 0D0A9B9832EE, M3 = B565D9970A05, M11 = 5FFD60EB0115; el contenido 1DA63C5D8ADB se nombra con su código y el 66 es el de los 78.
+Leído: secciones 200 a 236 de la nota, `coefficient-rule`, `su3-7-nine`, `lean-fine`, `mu-nogo` y su comprobación, `allorders-scan`, y los criterios de `generic-count` y `m2-redo` (en curso). Nada calculado, salvo la lista de paridades por clase de M2 y 1DA63.
+
+**¿Merece la pena acabar?** Sí, en pequeño. Los vacíos de M2, M1, M4, M8 a M10 los llevan `m2-redo` y `generic-count`: aquí no se repiten. Lo que nadie ha dicho es el **techo**: qué deja como mucho una paridad de materia exacta, para cualquier vacío con ella.
+
+**Qué cambia:**
+1. *Ya no se sortean coeficientes ni se buscan puntos.* `parity_ceiling_vacuum.py` se aparta. Todo lo que se diga vale para coeficientes generales, y se marca dónde los ceros exactos conocidos podrían quitar algo.
+2. *Los pares de más sin masa y los números elegidos no eliminan*; se cuentan.
+3. *Antes de nada, los vectores rotos.* Los que llevan hipercarga deben poder pesar con D = 0 y paridad exacta, con las matrices del grupo oculto (la prueba que cambió a M11).
+4. *D = 0 con todos los generadores ocultos*, incluidas las raíces.
+5. *F = 0* se mira con dos preguntas sin coeficientes: el peso racional de `lean-fine` (si todo término de W pesa uno, F = 0 obliga a W = 0) y la cuenta de ecuaciones y direcciones de `su3-7-nine`.
+6. El Higgs ligero se separa en tres: protegido por simetría exacta, protegido por un cero holomorfo, o solo retrasado (mu desde k vevs).
+
+**Lo que se dará por contenido y clase de paridades**, con todos los campos pares encendidos (cota para cualquier vacío con esa paridad): pares sin masa hasta 8 vevs; rangos de up, down y leptones; primer orden de mu; prueba de F.
+Luego, los choques de dos en dos y de tres en tres entre {pares pesados, H_u protegido, rangos 3, F = 0}: *teorema*, *imposible en estos contenidos* o *no excluido*. Si algo no se decide en una hora de programa entero, queda abierto y se dice.

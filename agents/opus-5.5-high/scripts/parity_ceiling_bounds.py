@@ -221,13 +221,13 @@ def main(defs, wide, classes, out, kmax, what, *which):
                                     if parity_term(real, m, ids, q):
                                         low[a, b] = q
                                         break
-                                    if cm.memory() > 200:
-                                        sys.exit("over 200 MB")
+                                    if cm.memory() > 2300:
+                                        sys.exit("over 2300 MB")
                     z["missing with <= k vevs"] = [max(0, want - ps.rank(r, k, lambda a, b, q=q, low=low: low.get((a, b), 99) <= q)) for q in range(kmax + 1)]
                 o[name] = z
                 print(key, "class", p["class"], "H_u", m.name(h), name, z, f"{time.time() - t0:.0f} s {cm.memory():.0f} MB", flush=True)
-                if cm.memory() > 200:
-                    sys.exit("over 200 MB")
+                if cm.memory() > 2300:
+                    sys.exit("over 2300 MB")
             rec["H_u of a cubic top"][m.name(h)] = o
             print("   ", {a: b for a, b in o.items() if not isinstance(b, dict)}, flush=True)
         with open(out, "a", encoding="utf8", newline="\n") as fo:

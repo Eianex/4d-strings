@@ -75,7 +75,7 @@ def build(m, h, what, mats):
 
 
 def main(defs, wide, classes, out, seconds, groups, *which):
-    fz.watch(195)
+    fz.watch(2300)
     known = {x["key"]: (n, x) for n, x in enumerate(ws.definitions(wide, defs))}
     rows = {r["key"]: r for r in map(json.loads, open(classes, encoding="utf8"))}
     for w in which:

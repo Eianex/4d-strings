@@ -742,6 +742,33 @@ def beyond(cert, out, src, dest, k="0"):
     Path(dest).write_text(json.dumps(res, indent=1) + "\n")
 
 
+def known(cert, out, thr, src, dest, k="0"):
+    """No draw: the mass terms on the support to degree 7 by status of the coefficient (exact, computed, unknown), and the masses that survive at a stored point when every unknown coefficient is zero, against 80 fillings of the unknown ones."""
+    w = World(cert, out, thr)
+    r = json.loads(Path(src).read_text())[int(k)]
+    v = np.array([complex(float(a), float(b)) for a, b in (r.get("v (re, im)") or r["v"])])
+    f, on = w.fast, set(np.flatnonzero(v).tolist())
+    a, b = f.coefs("A", 0)
+    unknown, unk2 = np.isnan(f.fix), np.isnan(f.fix2)
+    unknown[f.c6] = False
+    table = {}
+    for i, nm in enumerate(f.nm):
+        fields = [w.names[q] for q in f.pos[i] if q != N]
+        if {q for q in f.pos[i].tolist() if q != N} <= on:
+            table.setdefault(nm, []).append({"entry": f.ent[i], "fields": fields, "coefficient": "unknown" if unknown[i] else float(a[i].real), "|product of vevs|": float(abs(np.prod([v[q] for q in f.pos[i] if q != N])))})
+    lg = lambda x: [round(float(np.log10(max(t, 1e-60))), 3) for t in np.atleast_1d(x)]  # noqa: E731
+    tags = ("Q", "d", "e", "L", "octet", "W3", "mu", "yu", "yd", "ye", "top weight")
+    zero = f.eval(v, (np.where(unknown, 0, a), np.where(unk2, 0, b)))
+    runs = [f.eval(v, f.coefs(law, dr)) for law in "AB" for dr in range(40)]
+    res = {"terms on the support, degree at most 7": {n: {"exact or computed": sum(t["coefficient"] != "unknown" for t in x), "unknown": sum(t["coefficient"] == "unknown" for t in x)} for n, x in table.items()}, "terms": table,
+           "log10 (GeV for masses) with every unknown coefficient zero": {t: lg(zero[t]) for t in tags}, "log10, least and largest over 80 fillings": {t: [lg(np.min([o[t] for o in runs], 0)), lg(np.max([o[t] for o in runs], 0))] for t in tags}}
+    Path(dest).write_text(json.dumps(res, default=float) + "\n")
+    print(json.dumps({q: x for q, x in res.items() if q != "terms"}, indent=1, default=float))
+    for n in ("yu", "yd", "ye", "MQ", "Moctet", "MW3", "ML"):
+        for t in table.get(n, []):
+            print(n, t["entry"], " ".join(t["fields"]), t["coefficient"], f"{t['|product of vevs|']:.1e}")
+
+
 def orders(cert, out, thr, src, dest, n="0"):
     """At stored points, the checks with the mass terms up to total degree 7 (the order of the zero), 8, 9 and 10, own draw (and n more per law)."""
     w = World(cert, out, thr)
@@ -940,4 +967,4 @@ def flat(cert, quote, dest):
 
 
 if __name__ == "__main__":
-    {"flat": flat, "relations": relations, "search": search, "explore": explore, "certify": certify, "draws": draws, "fermions": fermions, "sensitivity": sensitivity, "orders": orders, "beyond": beyond}[sys.argv[1]](*sys.argv[2:])
+    {"flat": flat, "relations": relations, "search": search, "explore": explore, "certify": certify, "draws": draws, "fermions": fermions, "sensitivity": sensitivity, "orders": orders, "beyond": beyond, "known": known}[sys.argv[1]](*sys.argv[2:])

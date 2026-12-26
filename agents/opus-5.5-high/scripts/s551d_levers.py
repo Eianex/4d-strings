@@ -13,6 +13,7 @@ Search on the zero set of F = D = 0 of the stored W (degree 7) for points where 
 The zero set, the masses and the checks are those of s551d_unify.py / s551d_checks.py. Stops above 190 MB of private bytes.
 """
 
+import functools
 import gzip
 import json
 import sys
@@ -337,12 +338,17 @@ def neutral(cert_path, out, dest, draws="6"):
 
 
 # ---------------------------------------------------------------- everything in the cost (fifth part)
+@functools.cache
+def tensors(cert_path, out):
+    return s.load_tensors(cert_path, out)
+
+
 class Fast:
     """The per-draw part of s551d_checks.count in double precision (no neutral sector): pair masses, mu, top, Yukawas, proton dimension 5 and 6."""
 
     def __init__(self, cert_path, out, cut=7, on=None):
         """cut: largest total degree of the mass terms kept (7: consistent with the zero; up to 10 only to see how much the next orders move the numbers). on: fields allowed to be nonzero."""
-        _, _, _, _, rows, shape, par, _, keep, _, deg, exact = s.load_tensors(cert_path, out)
+        _, _, _, _, rows, shape, par, _, keep, _, deg, exact = tensors(cert_path, out)
         wide = max(5, cut - 2)
         keep = keep.copy()
         keep[list(u.DROP)] = False

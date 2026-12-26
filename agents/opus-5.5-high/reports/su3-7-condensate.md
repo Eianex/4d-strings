@@ -14,10 +14,11 @@ Lectura CNcNNW y vacío exacto S = {A, B1, D2, E2} de `su3-7-vacuum.md`. Los cri
 3. **Top: no.** Su Yukawa es como mucho del orden de (Λ/M)², unas 2·10⁻³ en el punto donde las fuerzas encajan mejor. Se necesitan unas 0,4.
 4. **μ:** cero exacto si la paridad se mantiene. Si se rompe, hasta Λ⁴/M³, y habría que elegir a mano que sea pequeño. **La misma paridad que protege μ deja sin masa a las tres parejas e**: no se puede tener lo uno sin lo otro.
 5. **Lectura conjugada (color ↔ anticolor): la lista no cambia.** Es el mismo grupo, con los mismos campos neutros y las mismas reglas.
-6. **Top a partir de los singletes de familia F1 o F3: no.** De los 187 conjuntos posibles, 185 lo permiten y ninguno de esos tiene F = 0 por reglas. Los dos que sí tienen F = 0 no lo permiten.
+6. **Top a partir de los singletes de familia F1 o F3, con F = 0 solo por reglas: no.** De los 187 conjuntos posibles, 47 dejan el grupo del Modelo Estándar. Uno es el vacío exacto, que no permite ese top. Los otros 46 sí
+   lo permiten, pero en todos queda alguna ecuación F sin proteger. En 37 la rompe un término cúbico exacto que no puede anularse solo. **Quedan nueve abiertos**; el mejor tiene cinco ecuaciones sin proteger.
 
 **Orden de preferencia:** el vacío exacto sirve como ejemplo resuelto, pero no como candidato a nuestro universo. El modelo SU(3)⁷ queda **en reserva**. Solo puede avanzar con un vacío en el que varios
-términos se cancelen, y eso depende de coeficientes que no conocemos.
+términos se cancelen. La lista de sitios donde buscarlo es corta (nueve conjuntos) y en el primero, hasta grado 7, solo falta decidir un término de grado 4 (sección 10).
 
 ## 2. El sector oculto (R8000, R8001)
 
@@ -27,7 +28,7 @@ términos se cancelen, y eso depende de coeficientes que no conocemos.
   El término más bajo es P_Z⁴E2³. (P_Z⁴A³ pasa las reglas de carga, pero lo anula la regla R4.)
 * Es el contenido de SU(3) con N = 2 sin materia, más W = c u²/M, con u = tr P_Z² y v = tr P_Z³. Las superficies de Seiberg-Witten para SU(n) (hep-th/9411057, 9411048) dan las variables u, v y la escala Λ.
 * **Clásicamente** quedaría una dirección plana: P_Z ∝ diag(1, ω, ω²), con u = 0 y v libre. Pero v·X·Sⁿ está permitido para los 28 neutros X de sector impar (C, P, F2; el más bajo es v F2 con un solo campo de S). Eso la levanta
-  si los coeficientes no son cero. Por reglas no hay ninguna dirección con P_Z grande, porque todo conjunto con el grupo del Modelo Estándar permite P_Z⁴.
+  si los coeficientes no son cero. Por reglas no hay ninguna dirección con P_Z grande, porque los dos conjuntos con F = 0 por reglas permiten P_Z⁴.
 * **Vacíos cuánticos** (*heuristic*): uno en u = v = 0, con dos fotones ocultos, que no rompe la simetría R y no da masa a nada; y tres con confinamiento, con u ~ Λ² y v = 0. Estos rompen la simetría R (r(u) = 2) y son
   los que se usan aquí. Los 28 neutros impares reciben ahí masa por u X X′.
 * **Paridad rota:** W = u X²/M + X⁴/M tiene también ceros con X² ~ u, es decir X ~ Λ. X tiene r = 1 y sector impar, igual que P_Z. Que ese punto exista con D = 0 depende de coeficientes: se usa solo como el caso más favorable.
@@ -80,7 +81,7 @@ El paso de b = 9 a b = 6 es lo que más daño hace: con el acoplo habitual (1/α
 
 * La línea «encaja» no es una predicción: usa una docena de masas libres para ajustar tres números.
 * **Umbrales de la cuerda:** no están calculados para este modelo. Tendrían que aportar entre 2 y 18 en 1/α según la fila.
-* Con α ≈ 0,3 y tantos estados, un lazo no es fiable. La respuesta sólida es la contraria: **para α ≤ 0,2 no hay solución** ni con todas las masas a su gusto por debajo del máximo (falla por 4 o más; con factor 10, por 1,3 o más).
+* Con α ≈ 0,3 y tantos estados, un lazo no es fiable. La respuesta sólida es la contraria: **para α ≤ 0,2 no hay solución** ni con todas las masas a su gusto por debajo del máximo (falla por 4 o más; con factor 10, por 1,3 o más; haría falta un factor 100).
 * Si esta misma condensación rompiera la supersimetría, daría m₃/₂ ~ Λ⁴/(M·M_P²), hasta 10¹² GeV con 1/α = 3. Con compañeros a 10¹² GeV el mejor desajuste es 3,1.
 
 ## 6. La lectura conjugada y las otras (R8005, R8006)
@@ -88,7 +89,7 @@ El paso de b = 9 a b = 6 es lo que más daño hace: con el acoplo habitual (1/α
 * **Conjugada (cNCNNW), symbolic:** su contenido es el de CNcNNW con 3 y 3̄ cambiados. Los singletes de color y débil son los mismos, luego también los 64 neutros, las reglas y la lista de conjuntos planos. Es el mismo grupo dentro
   de SU(3)⁷; solo cambia a qué llamamos partícula. Todo lo anterior vale igual.
 * **NWWNCN (niveles 2, 2, 10/3):** el mismo recorrido termina (1347 conjuntos, primos 2 y 3). Hay dos conjuntos con F = 0 por reglas y ninguno sirve: el grupo complejo que dejan tiene dimensión 20 y 26 (hace falta 12), y la órbita se va a cero. **Sin vacío exacto.**
-* **NNNCNW en k_Y = 10/3:** OTROS13
+* **NNNCNW en k_Y = 10/3:** el recorrido también termina (3130 conjuntos, primos 2 y 3). Hay un conjunto con F = 0 por reglas; el grupo complejo que deja tiene dimensión 14, no 12, y no se ha encontrado en él un punto D = 0. **Sin vacío exacto.**
 
 En estas dos, a diferencia de CNcNNW, no se han recorrido los primos 5 o mayores.
 
@@ -97,9 +98,12 @@ En estas dos, a diferencia de CNcNNW, no se han recorrido los primos 5 o mayores
 *Symbolic* (retículo) más la lista finita de R7964. `su3_7_top_singlets.py top`.
 
 * 187 conjuntos estables (el completo y los 186 de antes). Planos: S y S sin A. En S el único acoplo del top permitido es D1D3 con H_u de B2 o B3 (pesados); en S sin A, ninguno.
-* El conjunto que menos se aleja y sí permite D1F1 y F3D3 es {B1, C, F2, P2} con 9 componentes: tiene tres condiciones F no protegidas.
+* 47 conjuntos dejan el grupo del Modelo Estándar en un punto genérico (*numerical*: rango del álgebra sin romper, 12). Son S y otros 46, y **los 46 permiten el top con F1 y F3**.
+* En 37 de esos 46, alguna ecuación F lleva un único monomio del término cúbico exacto W₃. No se anula con otro del mismo grado; haría falta un término de grado mayor igual de grande.
+* Quedan **nueve**. El mejor es A(1) B1(1) B2(2) B3(2) P1(1) D2(1) E2(2) F2(2) P2(2), 14 componentes. Tiene D = 0 con el grupo correcto (3·10⁻¹⁶, doble precisión, sin refinar), el top D1F1·B2·P2 y F3D3·B2·P2 a grado 4,
+  y cinco ecuaciones F sin proteger, cuyos primeros términos son de grado 3, 4, 8, 9 y 11. La de grado 3 es B3 P2 + B3 P1 (más B2), con coeficientes conocidos, y se puede anular eligiendo una razón de vevs.
 * Si no se pide el grupo del Modelo Estándar, sí hay conjuntos planos con ese top (por ejemplo P2 solo, con D1F1B2). Al menos 21 de los 26 acoplos posibles lo tienen; cinco se quedaron sin decidir en 60 s.
-* **Qué implica:** un top grande y el grupo correcto a la vez necesitan que una ecuación F se cumpla por cancelación entre coeficientes.
+* **Qué implica:** un top grande y el grupo correcto a la vez necesitan que alguna ecuación F se cumpla por cancelación o porque un coeficiente permitido sea cero. Es lo contrario de lo que daba valor al vacío exacto.
 
 ## 8. Calculado, supuesto y límites
 
@@ -119,17 +123,18 @@ En estas dos, a diferencia de CNcNNW, no se han recorrido los primos 5 o mayores
 * **R8003** (heuristic): *With b = 6 and level 2 the order-2 masses exceed 2e15 GeV only for 1/alpha <= 3.2 at the string scale, the octets only for 1/alpha <= 1.7; at 1/alpha = 25 they are 1e-5 GeV.*
 * **R8004** (heuristic): *No self-consistent one-loop unification for alpha <= 0.2 even with all masses free below their maxima; with masses at their maxima the best miss is 2.0 in 1/alpha; the top Yukawa is at most about (Lambda/M)^2.*
 * **R8005** (symbolic): *The colour-conjugate reading cNCNNW has the same neutral scalars and rules, hence the same list of vacua.*
-* **R8006** (numerical): *In the reading NWWNCN no set of fields with F = 0 by selection rules leaves the Standard Model group (primes 2 and 3).* OTROSR
-* **R8007** (symbolic): *Of the 187 stable sets of the reading CNcNNW, none has both F = 0 by selection rules and a top coupling with the family singlets F1 or F3.*
+* **R8006** (numerical): *In the readings NWWNCN and NNNCNW (k_Y = 10/3) no set of fields with F = 0 by selection rules leaves the Standard Model group (primes 2 and 3 followed).*
+* **R8007** (symbolic): *Of the 187 stable sets of the reading CNcNNW, 47 leave the Standard Model group; 46 of them allow a top with the family singlets F1 or F3, and none of these has F = 0 by selection rules; in 37 a lone exact cubic term breaks it, nine stay open.*
 
 Nota propuesta para R7965: «romper solo la simetría R» permite esas masas, pero con tamaños distintos (Λ²/M y Λ⁴/M³).
 
 ## 10. Siguiente paso exacto
 
-Pregunta finita, si se quiere seguir con este modelo: en el conjunto de nueve campos {B1, C, F2, P2} (tres condiciones F no protegidas, top con F1 y F3 permitido), **¿qué grado tienen esos tres términos y son cero sus coeficientes por la supersimetría N = 2
-del orbifold por g³ o por otro argumento exacto?** Solo lleva campos sin girar, de g³ y de g. Si los tres se anulan, hay un vacío nuevo con top. Si uno no se anula, el modelo queda en reserva. Se puede hacer con las reglas ya escritas, sin sorteos.
+Pregunta finita, si se quiere seguir con este modelo: en el conjunto de 14 componentes de la sección 7, **¿se anula la ecuación F de grado 4, la que sale del término B2 P1 D2 F2?** Es el único término sin decidir de grado menor que 8. Primero se
+construye su invariante con tensores (`su3_7_w.py`) y se mira si es cero sobre ese conjunto; si no lo es, hace falta su coeficiente. Si se anula, el conjunto es un vacío con top hasta grado 7 y se pueden leer sus masas.
+Si no, se pasa a los otros ocho de la lista, que está en `data/su3_7_top_singlets.txt`. No hacen falta sorteos.
 
-Para repetir (desde la carpeta de programas, `PYTHONPATH=../../../src:.`): `su3_7_hidden.py`; `su3_7_hidden_forces.py`; `su3_7_top_singlets.py conj`, `top`, `others 3`, `others 13 3000`.
+Para repetir (desde la carpeta de programas, `PYTHONPATH=../../../src:.`): `su3_7_hidden.py`; `su3_7_hidden_forces.py`; `su3_7_top_singlets.py conj`, `top` (cinco minutos; `top short`, medio), `others 3`, `others 13 3000`.
 
 ---
 

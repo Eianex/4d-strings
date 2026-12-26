@@ -6,7 +6,7 @@ top      Is there a set S of neutral scalars with F = 0 by selection rules only,
          Then, without asking for the group: does any flat S (powers up to 12) allow one coupling (su3_7_decide.Decide.solve)?
 conj     The reading cNCNNW (colour conjugated): same commutant, same neutral scalars, same rows.
 others   The lattice search for the other readings with levels (2, 2, 10/3) and rank left to break (primes 2 and 3 only).
-Run: python FILE top | conj | others NUMBER [SECONDS]
+Run: python FILE top [short] | conj | others NUMBER [SECONDS]
 """
 
 import itertools
@@ -33,15 +33,15 @@ def couplings():
     return out
 
 
-def top(seconds=1500):
+def top(short=False, seconds=1500):
     s, c = la.Search(), couplings()
-    names = {k: "".join(k) for k in c}
+    names, rng = {k: "".join(k) for k in c}, np.random.default_rng(1)
     todo, seen, flat, rows = [np.arange(64)], {}, [], []
     while todo:
         on = todo.pop()
         b, bad = s.violations(on)
         has = {names[k] for k, v in c.items() if any(la.coords(b, s.t - r) is not None for _, r in v)}
-        rows.append((len(on), len(bad), sorted(has), dict(Counter(s.w.tag[i] for i in on))))
+        rows.append((len(on), len(bad), sorted(has), dict(Counter(s.w.tag[i] for i in on)), stabiliser(s.w, on, rng), on, bad))
         if not bad:
             flat.append(rows[-1])
             continue
@@ -53,10 +53,17 @@ def top(seconds=1500):
                     if seen[key]:
                         todo.append(z)
     single = [r for r in rows if set(r[2]) & {"D1F1", "F3D3", "F3F1"}]
-    print("stable closed sets", len(rows), "| flat", flat)
+    print("stable closed sets", len(rows), "| flat", [r[:5] for r in flat], "| with stabiliser 12:", sum(r[4] == 12 for r in rows))
     print("sets that allow a top with F1 or F3:", len(single), "| smallest number of F conditions broken", min((r[1] for r in single), default=None))
-    for r in sorted(single, key=lambda r: r[1])[:4]:
-        print("  ", r)
+    single = sorted((r for r in single if r[4] == 12), key=lambda r: r[1])
+    print("of them with generic stabiliser of dimension 12 (the Standard Model group and nothing else):", len(single))
+    dead = [r for r in single if cubic(s.w, r[5], r[6])]
+    print("of these, with an F condition broken by a single exact cubic term:", len(dead), "| without:", [r[:2] + (r[3], [int(i) for i in r[5]]) for r in single if not cubic(s.w, r[5], r[6])])
+    for r in single[:6]:
+        g = ss.dflat(s.w, np.isin(np.arange(64), r[5]), rng, 3)
+        print("  ", r[:5], "D = 0 point:", g and (g[0], g[2]), "F conditions broken:", dict(Counter("W" if x < 0 else s.w.tag[x] + ("" if x in r[5] else " (off)") for x in r[6])))
+    if short:
+        return
     from su3_7_decide import GROUP, Decide, permute
     d, t0, seen, res = Decide(), time.time(), set(), Counter()
     for (q, u), v in c.items():
@@ -109,6 +116,26 @@ class Reading(la.Search):
         return b, bad + [x for x in range(self.n) if la.coords(b, self.t - self.rows[x]) is not None]
 
 
+def stabiliser(w, on, rng):
+    """Dimension of the unbroken complex algebra (of 48) at a generic point of the set."""
+    phi = np.where(np.isin(np.arange(w.n), on), rng.normal(size=w.n) + 1j * rng.normal(size=w.n), 0) @ w.vec
+    return int(48 - np.linalg.matrix_rank(w.md.gen.reshape(-1, w.md.dim, w.md.dim) @ phi, 1e-10))
+
+
+def cubic(w, on, bad):
+    """F conditions broken by exactly one monomial of the exact cubic W3 = B1B2B3 + sum B3[P_i, C] (root component of P_i): not zero, no partner at that degree."""
+    out = []
+    for x in bad:
+        ms = []
+        for a, b in itertools.combinations_with_replacement(on, 2):
+            t = sorted((w.tag[a], w.tag[b], w.tag[x]))
+            if not np.any(w.q[a] + w.q[b] + w.q[x]) and (t == ["B1", "B2", "B3"] or (t[:2] == ["B3", "C"] and t[2][0] == "P")):
+                ms.append(all(w.tag[i][0] != "P" or np.any(w.q[i]) for i in (a, b, x)))
+        if ms == [True]:
+            out.append(x)
+    return out
+
+
 def report(w, on, rng):
     """A flat set: unbroken complex algebra at a generic point (no D-term asked) and the D = 0 point of its orbit, if the flow reaches one."""
     gen = w.md.gen.reshape(-1, w.md.dim, w.md.dim)
@@ -154,7 +181,7 @@ def stable(q):
 if __name__ == "__main__":
     a = sys.argv[1]
     if a == "top":
-        top()
+        top(len(sys.argv) > 2)
     elif a == "conj":
         conj()
     else:

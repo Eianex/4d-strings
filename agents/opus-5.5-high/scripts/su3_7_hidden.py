@@ -99,6 +99,7 @@ def main():
         ta, tb = ([t for t, n in h.p.types(x).items() for _ in range(n)] for x in (key, sp.anti(key)))
         res = {}
         total = np.zeros((len(ta), len(tb)), bool)
+        cost = even = np.full((len(ta), len(tb)), 99)
         for name, n in INS.items():
             m = np.array([[h.ok(sp.row(*x), sp.row(*y), *[PZ] * n) for y in tb] for x in ta])
             if name in ("tree", "u", "u^2"):
@@ -110,8 +111,9 @@ def main():
                     bl[q] = h.low(sp.row(*ta[i]), sp.row(*tb[j]), *[PZ] * n)
             res[name] = {"rank": sp.matching(np.where(m, 1, 99), 1), "blocks": bl}
             res[name]["rank up to here"] = sp.matching(np.where(total, 1, 99), 1)
-            cost = np.where(m, np.minimum(cost, n), cost) if name != "tree" else np.where(m, 0, 99)
-            even = np.where(m, np.minimum(even, n), even) if n % 2 == 0 and n else (np.where(m, 0, 99) if not n else even)
+            cost = np.where(m, np.minimum(cost, n), cost)
+            if n % 2 == 0:
+                even = np.where(m, np.minimum(even, n), even)
         out["pairs"][k] = {"copies": [len(ta), len(tb)], "eaten": EATEN.get(k, 0), "powers of Lambda, parity kept": tropical(even), "powers of Lambda, parity broken": tropical(cost), **res}
         print(k, len(ta), len(tb), flush=True)
         print({a: b for a, b in out["pairs"][k].items() if "powers" in a})

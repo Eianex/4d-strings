@@ -15,7 +15,10 @@ import sys
 from collections import Counter
 
 import numpy as np
+import sm_exchange as sx
 from e62f_set_rules import Content
+
+sx.OLD = True  # Content.vector as it was; the sign is in `signed` below (the programs themselves have it since task sign-fix)
 
 
 def pair(c, f):

@@ -11,6 +11,7 @@ Supports are bit masks over the list `v` of neutral fields that the Z3 leaves in
 import ctypes
 import itertools
 import json
+import math
 import os
 import pickle
 import sys
@@ -19,6 +20,7 @@ import time
 from fractions import Fraction
 
 import numpy as np
+import sm_exchange as sx
 
 # Standard Model types (colour labels, weak label, 6 Y); any other type is named by its four numbers
 NAME = {(0, 1, 1, 1): "Q", (1, 0, 1, -1): "Qb", (1, 0, 0, -4): "u", (0, 1, 0, 4): "ub", (1, 0, 0, 2): "d", (0, 1, 0, -2): "db", (0, 0, 1, -3): "L", (0, 0, 1, 3): "H", (0, 0, 0, 6): "e", (0, 0, 0, -6): "eb", (0, 0, 0, 0): "1"}
@@ -341,9 +343,52 @@ class Content:
         t = self.vector(f)
         return t is not None and bool(np.abs(t).max(initial=0) > 1e-9)
 
+    def moved(self, f):
+        """Two legs of F with the same colour and weak labels: their exchange also acts on the Standard Model part (sm_exchange.py)."""
+        return sx.matters([self.smlab(j) for j in f if self.type[j] != "1"])
+
+    def smlab(self, j):
+        i, h = self.comp[j]
+        return tuple(int(x) for x in self.d["mult"][i]["types"][h][:3])
+
+    def exchanged(self, f):
+        """`vector` when the colour and weak indices move with the hidden ones: sum over the orders of equal multiplets of (hidden part) x sm_exchange.rho, over the hidden invariants
+        times the Standard Model invariants of the legs in the order of F. None if it vanishes by weight or the legs have no Standard Model invariant."""
+        f, d = [int(j) for j in f], self.d["mult"]
+        leg = [k for k, j in enumerate(f) if sx.charged(self.smlab(j))]
+        slot = sorted((k for k, j in enumerate(f) if k in leg or len(d[self.comp[j][0]]["high"]) > 1), key=lambda k: (self.comp[f[k]], k))
+        lab, fac, same = tuple(self.smlab(f[k]) for k in leg), self.d["factors"], 1
+        ind = {k: tuple(int(y) for y in np.unravel_index(self.comp[f[k]][1], [len(z["irreps"][x][0]) for z, x in zip(fac, d[self.comp[f[k]][0]]["hid"], strict=True)])) for k in slot}
+        runs = []
+        for _, g in itertools.groupby(slot, key=lambda k: self.comp[f[k]][0]):
+            g = list(g)
+            if g[0] in leg:
+                runs.append(list(itertools.permutations(g)))
+                for _, e in itertools.groupby(g, key=lambda k: f[k]):
+                    same *= math.factorial(len(list(e)))
+            else:  # neutral copies: the distinct orders
+                runs.append([tuple(next(k for k in g if ind[k] == x) for x in z) for z in arrange([ind[k] for k in g])])
+        tot = 0
+        for perm in itertools.product(*runs):
+            o, t = [k for r in perm for k in r], np.ones(1)
+            sm = sx.rho(lab, tuple(leg.index(k) for k in o if k in leg))
+            if not sm.size:
+                return None
+            hid = [k for k in o if len(d[self.comp[f[k]][0]]["high"]) > 1]
+            for q in range(len(fac)) if hid else ():
+                r = self.row(q, tuple(d[self.comp[f[k]][0]]["hid"][q] for k in hid), tuple(ind[k][q] for k in hid))
+                if r is None:
+                    return None
+                t = np.outer(t, r).ravel()
+            tot = tot + np.outer(t, sm).ravel()
+        return tot / same
+
     def vector(self, f, whole=False):
         """Coefficient of the component monomial f in a fixed (perhaps redundant) list of hidden invariants of its multiplets: invariants factor by factor, summed over exchanges of
-        equal multiplets. None if it vanishes by weight."""
+        equal multiplets (with their colour and weak indices, `exchanged`). None if it vanishes by weight."""
+        if self.moved(f):
+            tot = self.exchanged(f)
+            return (tot, 1) if whole and tot is not None else tot
         big = sorted(self.comp[j] for j in f if len(self.d["mult"][self.comp[j][0]]["high"]) > 1)
         if not big:
             return (np.ones(1), 1) if whole else np.ones(1)
@@ -364,6 +409,12 @@ class Content:
 
     def exists(self, f):
         """Does some hidden invariant contain this component monomial?"""
+        ch = [self.comp[j][0] for j in f if self.type[j] != "1" and sx.charged(self.smlab(j))]
+        if not sx.OLD and len(set(ch)) < len(ch):  # copies of one charged multiplet: the colour and weak indices move with the hidden ones
+            key = "exchange", tuple(sorted(self.comp[j] for j in f if self.type[j] != "1" or len(self.d["mult"][self.comp[j][0]]["high"]) > 1))
+            if key not in self.large:
+                self.large[key] = self.product(f)
+            return self.large[key]
         big = tuple(sorted(self.comp[j] for j in f if len(self.d["mult"][self.comp[j][0]]["high"]) > 1))
         if not big:
             return True
@@ -387,6 +438,12 @@ class Content:
         for c in range(rows.shape[1]):
             out |= np.uint64(1) << rows[:, c].astype(np.uint64)
         return out
+
+
+def share(c, f):
+    """Which legs sit in one multiplet, and in which component: part of the label of an entry, because the exchange decides what is allowed."""
+    m = [c.comp[i][0] for i in f]
+    return () if sx.OLD else tuple((k, c.comp[i]) for k, i in enumerate(f) if m.count(m[k]) > 1)
 
 
 def groupings(labs, rank):
@@ -529,7 +586,7 @@ def build(path, char, out, kmass=8, kyuk=8, deg=8, amp=None, rule=None):
     for f, top in todo.items():
         if sum(c.phase[i] for i in f) % mod:
             continue
-        lab = (*c.p[list(f)].sum(0), *(c.g[list(f)].sum(0) % (6, 3)), *c.r[list(f)].sum(0), *c.pr[list(f)].sum(0), all(c.g[i, 0] % 2 == 0 for i in f), top, tuple(sorted(c.d["mult"][c.comp[i][0]]["hid"] for i in f if any(map(any, c.d["mult"][c.comp[i][0]]["hid"])))), () if any(c.g[i, 0] % 2 for i in f) else f)
+        lab = (*c.p[list(f)].sum(0), *(c.g[list(f)].sum(0) % (6, 3)), *c.r[list(f)].sum(0), *c.pr[list(f)].sum(0), all(c.g[i, 0] % 2 == 0 for i in f), top, tuple(sorted(c.d["mult"][c.comp[i][0]]["hid"] for i in f if any(map(any, c.d["mult"][c.comp[i][0]]["hid"])))), () if any(c.g[i, 0] % 2 for i in f) else f, share(c, f))
         if lab not in bylab:
             bylab[lab] = [c.terms(f, k) for k in range(top + 1)]
         rows = bylab[lab]

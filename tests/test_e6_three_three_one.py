@@ -3317,3 +3317,26 @@ def test_r7480_r7495_r7590_r7599_r7720_r7722_stored_scans():
     zero_w = sum(x[4] for x in z["counts (W or tensors, degree, twist fields, result)"]
                  if x[0] == "W" and x[3] == "zero")
     assert zero_w == 830 and z["largest degree reached"] == 8
+
+
+def test_r7630_r7798_stored_data_of_integration_16():
+    """Stored numbers behind the correction of the degree-7 point and the class-18 count."""
+    five = _stored("structure_551d_degree5_high")
+    null, control = five["[5, 130, 150, 252, 270]"], five["[6, 130, 154, 252, 270]"]
+    assert abs(null["mean"]) < 2 * null["error of the mean"] < 0.003
+    assert abs(control["mean"] - 2.806) < 0.003
+    zeros = _stored("structure_551d_zeros")
+    assert len(zeros["zero monomials"]) == 76 and zeros["largest degree"] == 9
+    assert zeros["false zeros in the control (must be 0)"] == 0
+    ref = _stored("b565_redo_reference")
+    assert len(ref["points"]) == 10
+    assert all(p["V"] < 1e-50 and p["generators"] == [24, 24] for p in ref["points"])
+    for law, counts in (("U", [4, 5, 6, 6, 6]), ("L", [4, 5, 5, 7, 7])):
+        by = ref["by law, the degree-10 vacuum B"][law]
+        assert sorted(by["of thirteen, passing by W draw"]) == counts
+        assert len(by["pass in every W draw (at least 4 of 6 mass draws)"]) == 3
+    thr = _stored("s551d_thresholds")
+    assert thr["formula 551D40AD725A"]["Delta/k"][:3] == [-6.65713273, -6.27655853, -6.82010302]
+    direct = thr["integral 551D40AD725A"]["Delta/k"]
+    closed = thr["formula 551D40AD725A"]["Delta/k"][: len(direct)]
+    assert len(direct) == 3 and max(abs(a - b) for a, b in zip(closed, direct, strict=True)) < 1e-8

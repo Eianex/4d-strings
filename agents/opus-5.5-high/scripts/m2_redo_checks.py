@@ -246,5 +246,109 @@ def masses(labels, terms, mapp, zf, points, line, values, law, draws, out):
         print(json.dumps(o), flush=True)
 
 
+def score(labels, terms, mapp, zf, points, line, values, law, src, out):
+    """The thirteen checks with the thresholds of wide2_chosen_checks.py, from the records of `masses` in SRC with this law and line; proton operators and forces with its functions."""
+    import wide2_chosen_checks as wc
+    from a2cubed_28_joint import Forces
+    from allorders_point import small
+
+    p, ex, full, x, r = load(labels, terms, mapp, zf, points, line, law, values)
+    c = p.c
+    on = sorted(x)
+    xd = np.zeros(p.n, complex)
+    for j in on:
+        xd[c.of[j]] = complex(x[j])
+    spec, unb, fo = wc.spectrum(c), wc.unbroken(c, np.abs(xd) > 0), Forces()
+    keep = dict(full.r)
+    for s in open(src):
+        o = json.loads(s)
+        if o["law"] != law or o["line"] != int(line) or o["points"] != points.split("/")[-1]:
+            continue
+        full.r, full.draw, full.rng = dict(keep), o["draw"], np.random.default_rng(7000 + o["draw"])
+        ops = wc.operators(p, full, small(c, on), xd[[c.of[j] for j in on]], on, 4)
+        given, chosen = [], []
+        for k, b in o["blocks"].items():
+            t = {"Q": "Q", "u": "u", "d": "d", "e": "e", "L": "L"}.get(k[:-1], k)
+            if k == "L1":
+                continue
+            m = [float(v) * MS for v in b["singular values"]]
+            heavy = [v for v in m if v > 1e-14 * MS]                           # below: zero up to the double precision of the coefficients
+            given += [(wc.EXTRA[t], v) for v in heavy]
+            chosen += [wc.EXTRA[t]] * (len(m) - len(heavy))
+        up, dn, le = ([float(v) for v in o["Yukawas " + n]] for n in ("up", "down", "lepton"))
+        kap = max(ops["QQQL"]["largest size at that order"], ops["uude"]["largest size at that order"])
+        need = kap * 2.7e-3 / 1e-31 / MS
+        d = min(v for t, v in given if t == "d")
+        trip = max(ops["QQD"]["largest size at that order"] * ops["QLDbar"]["largest size at that order"], ops["ueD"]["largest size at that order"] * ops["udDbar"]["largest size at that order"])
+        fit = wc.forces_fit(fo, given, chosen, min(max(need, 1e3), 5e11))
+        nu = [m for m, w in o["single matrix"]["lightest: mass in eV, weight on L"] if w > 0.05][:3]
+        cub = max(abs(ex.value([i, j, p.h1[0]]) or 0) for i in p.yuk["up"][0] for j in p.yuk["up"][1])
+        q = {"law": law, "draw": o["draw"], "mu, GeV": o["mu, GeV"], "chosen pairs": chosen, "lightest given pair, GeV": min(v for _, v in given), "y_t": up[0], "largest cubic up entry": float(cub), "charm/top": up[1] / up[0], "up/top": up[2] / up[0], "bottom/top": dn[0] / up[0], "strange/bottom": dn[1] / dn[0] if dn[0] else None,
+             "tau/bottom": le[0] / dn[0] if dn[0] else None, "mu/tau": le[1] / le[0] if le[0] else None, "forces: miss, x, m_S, free masses": fit, "proton: QQQL, uude, QQD, QLDbar, ueD, udDbar (least vevs, size)": [[ops[k]["least vevs"], ops[k]["largest size at that order"]] for k in ("QQQL", "uude", "QQD", "QLDbar", "ueD", "udDbar")],
+             "m_S asked by the direct operators, GeV": need, "m_S asked by the triplets, GeV": trip * 2.7e-3 / 1e-31 / d, "three lightest states with weight on L, eV": nu}
+        st = {1: spec["three net families"] and unb["of them on fields with Standard Model charge (4 = only those of the Standard Model)"] <= 4, 2: not spec["types with fractional charge"], 3: True, 4: fit[0] <= 0.5, 5: fit[0] <= 0.5, 6: max(need, q["m_S asked by the triplets, GeV"]) <= 1e12, 7: True, 8: True,
+              9: up[0] / cub >= 0.4, 10: up[2] / up[0] > 1e-10, 11: 1e-3 <= q["bottom/top"] <= 0.1, 12: bool(dn[0]) and 0.1 <= q["tau/bottom"] <= 10, 13: any(0.03 <= m <= 0.5 for m in nu)}
+        q |= {"passes": [k for k, v in st.items() if v], "count": sum(map(bool, st.values()))}
+        with open(out, "a") as h:
+            h.write(json.dumps(q, default=float) + "\n")
+        print(json.dumps(q, default=float), flush=True)
+
+
+def weigh(labels, terms, mapp, zf, points, line, values, prod, out):
+    """How much each unknown coefficient of the matter terms moves mu and the light Yukawas: size of its term between the light states with modulus r = 1 (largest of its monomials),
+    that is coefficient (1.12 Lambda)^(k-3); light states of draw 0 of law C. PROD: products with the unknown left (m2_redo_matter.py zeros)."""
+    import m2_redo_point as mq
+    from allorders_point import small
+
+    p, ex, full, x, r = load(labels, terms, mapp, zf, points, line, "C", values)
+    c = p.c
+    full.draw, full.rng = 0, np.random.default_rng(7000)
+    on = sorted(x)
+    z = small(c, on)
+    xd = np.zeros(p.n, complex)
+    for j in on:
+        xd[c.of[j]] = complex(x[j])
+    st, info = p.t["st"], json.load(open(prod))["products"]
+    fixed = {tuple(sorted(k)) for k in full.values} | set(mq.KNOWN)
+    hu, hd = p.h1[0], p.l2[0]
+    cls = lambda t, ph: [j for j in st.get(t, []) if c.phase[j] == ph]  # noqa: E731
+    gens = roots(c)
+
+    def null(a, b, ph):
+        ro, co = cls(a, ph), cls(b, ph)
+        m = np.array([[sum(full.coef([i, j, *(on[q] for q in y)]) * np.prod([xd[c.of[on[q]]] for q in y]) for n in range(7) for y in z.terms((i, j), n)) for j in co] for i in ro], complex).reshape(len(ro), len(co))
+        g = directions(c, gens, x, co)
+        m = np.r_[m, np.array([[complex(q).conjugate() for q in v] for v in g]).reshape(-1, len(co))]
+        _, s, vt = np.linalg.svd(m)
+        return vt[int((s > 1e-12 * s[0]).sum()) :].conj().T if len(ro) else np.eye(len(co))
+
+    lt = {"Q": null("Qb", "Q", 0), "u": np.eye(len(cls("u", 1))), "d": null("db", "d", 1), "e": null("eb", "e", 1), "L": null("H", "L", 0)}
+    fam = {"Q": cls("Q", 0), "u": cls("u", 1), "d": cls("d", 1), "e": cls("e", 1), "L": cls("L", 0)}
+    todo = {"mu": ([hu], [hd], None, np.eye(1), np.eye(1), 6), "up": (fam["Q"], fam["u"], hu, lt["Q"], lt["u"], 5), "down": (fam["Q"], fam["d"], hd, lt["Q"], lt["d"], 5), "lepton": (fam["L"], fam["e"], hd, lt["L"], lt["e"], 5)}
+    res = {}
+    for name, (ra, cb, h, la, lb, top) in todo.items():
+        mats, unk = {}, {}
+        for a, i in enumerate(ra):
+            for b, j in enumerate(cb):
+                f = [i, j, *([] if h is None else [h])]
+                for n in range(top + 1):
+                    for y in z.terms(f, n):
+                        g = [*f, *(on[q] for q in y)]
+                        ids = tuple(sorted(c.comp[q][0] for q in g))
+                        v = full.coef(g) * np.prod([xd[c.of[on[q]]] for q in y])
+                        mats.setdefault(ids, np.zeros((len(ra), len(cb)), complex))[a, b] += v
+        tot = np.linalg.norm(la.T @ sum(mats.values()) @ lb, 2)
+        for ids, m in mats.items():
+            k = ",".join(map(str, ids))
+            if len(ids) > 4 and info.get(k, {}).get("unknown") and ids not in fixed:
+                big = max(abs(full.coef(list(g))) * mq.sym(g) for g in mq.products(c, ids) if c.vector(list(g)) is not None)
+                unk[k] = float(np.linalg.norm(la.T @ m @ lb, 2) * (mq.GST * mq.LAM) ** (len(ids) - 3) / big) if big else 0.0
+        o = sorted(unk.items(), key=lambda q: -q[1])
+        res[name] = {"largest light entry in this draw": float(tot), "from exact or known terms alone": float(np.linalg.norm(la.T @ (sum(m for i, m in mats.items() if ",".join(map(str, i)) not in unk) + 0 * next(iter(mats.values()))) @ lb, 2)), "unknown products": len(o),
+                     "largest, with r = 1": [[k, info[k]["twist"], v] for k, v in o[:8]]}
+        print(name, json.dumps(res[name]), flush=True)
+    json.dump(res, open(out, "w"), indent=0)
+
+
 if __name__ == "__main__":
-    {"masses": masses}[sys.argv[1]](*sys.argv[2:])
+    {"masses": masses, "score": score, "weigh": weigh}[sys.argv[1]](*sys.argv[2:])

@@ -4,7 +4,7 @@
 KNOWN: |mu| of the products of degree 6 that enter the F equations (m2_redo_six.py), in units of Lambda^3; r0 = 0.5053047433 is the degree 5 number of 551D40AD725A.
 Coefficients above degree 4 that are not known are drawn: law A = the base (normal plus or minus 0.5 on the invariants), law C = modulus r (1.12 Lambda)^(k-3) / (symmetry factor) with
 log r uniform between 1/8 and 1 (the range of the values known), random sign.
-carry LABELS TERMS MAP OLDZEROS ZEROS LINE OUT.jsonl [LAW SEED SIGN7 SIGN9 SIGN6]   the stored point followed to the new W, then many digits
+carry LABELS TERMS MAP OLDZEROS ZEROS LINE OUT.jsonl [LAW SEED SIGN7 SIGN9 SIGN6 SIGN26]   the stored point followed to the new W, then many digits
 rank  LABELS TERMS MAP ZEROS POINTS.jsonl OUT.jsonl       at every zero of POINTS: rank of dF/dphi, and with dF/da for the coefficients a that stay unknown
 Run in agents/opus-5.5-high: PYTHONPATH=../../src:scripts python scripts/FILE MODE ...
 """
@@ -124,7 +124,7 @@ def carry(labels, terms, mapp, zold, znew, line, out, law="A", seed=None, *sg):
     exn = rm.Exact(c, mapp, znew)
     r = [json.loads(s) for s in open("data/real_w_0D0A9B9832EE_carry.jsonl")][int(line)]
     sd = r["seed of the coefficients"] if seed in (None, "-") else int(seed)
-    signs = {k: int(v) for k, v in zip(((7, 13, 44, 52, 74, 77), (9, 13, 46, 52, 74, 77), (6, 13, 46, 52, 73, 77)), sg, strict=False)}
+    signs = {k: int(v) for k, v in zip(((7, 13, 44, 52, 74, 77), (9, 13, 46, 52, 74, 77), (6, 13, 46, 52, 73, 77), (13, 26, 31, 52, 74, 77)), sg, strict=False)}
     old, new = full(p, exo, w.XI, r["seed of the coefficients"], use=False), full(p, exn, w.XI, sd, law, signs)
     x0 = rp.start(r, 0, c, p.n)
     so, sn = w.System(old), w.System(new)

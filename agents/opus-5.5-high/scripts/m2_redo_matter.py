@@ -144,13 +144,62 @@ def five(labels, trm, fields, mapp, tf, zf, out):
                     res.append({"product": k, "monomial": m, "states": s, "mu": None})
                     continue
                 got = []
-                for o in cr.orders(amp, [*tw, *(i for i in s if not amp.al.tw[i])])[:2]:
-                    a, n, _ = cr.plane(amp, o)
+                for o in cr.orders(amp, [*tw, *(i for i in s if not amp.al.tw[i])]):
+                    if len(got) == 2:
+                        break
+                    try:
+                        a, n, _ = cr.plane(amp, o)
+                    except AssertionError:
+                        continue
                     z, err = cr.five(a) if a else (0j, 0)
                     got.append((z.real, err))
+                if not got:
+                    res.append({"product": k, "kinds": e["kinds"], "monomial": m, "states": s, "mu": None})
+                    print("no ordering", m, flush=True)
+                    continue
                 res.append({"product": k, "kinds": e["kinds"], "monomial": m, "states": s, "mu": got[0][0], "other ordering": got[-1][0], "spread": max(g[1] for g in got), "r": abs(got[0][0]) / float(cr.lam()) ** 2})
                 print({q: v for q, v in res[-1].items() if q != "states"}, flush=True)
     json.dump(res, open(out, "w"), indent=0)
+
+
+def values(labels, trm, fields, mapp, five_, six_, out):
+    """Effective coefficients (GST^(k-3) mu, vectors of the labels, factorials) of the values found; checked against the hidden invariants of each product."""
+    import math
+    from collections import Counter as C
+
+    p, ex, amp = tools(labels, trm, fields, mapp)
+    c, val, rows, by = p.c, {}, [], defaultdict(list)
+    for n in (five_, six_):
+        for r in json.load(open(n)):
+            if r["mu"] is not None:
+                val[r["monomial"], tuple(r["states"])] = r["mu"], r["r"], r["kinds"]
+    for m in dict.fromkeys(k for k, _ in val):
+        f = [c.name.index(x) for x in m.split()]
+        tot, ok = 0, True
+        for q in itertools.product(*(v.items() for v in ex.legs(f))):
+            s = tuple(sorted(k for k, _ in q))
+            ok &= (m, s) in val
+            tot += np.prod([z for _, z in q]) * val.get((m, s), (0,))[0]
+        if not ok:
+            print("not every state known", m)
+            continue
+        z = complex(1.12 ** (len(f) - 3) * tot / math.prod(math.factorial(n) for n in C(f).values()))
+        assert abs(z.imag) < 1e-9
+        rows.append({"monomial": m, "coefficient": z.real, "r": next(v[1] for k, v in val.items() if k[0] == m)})
+        by[tuple(sorted(c.comp[j][0] for j in f))].append(rows[-1])
+    keep = []
+    for k, rs in by.items():
+        t = np.array([c.vector([c.name.index(x) for x in r["monomial"].split()]) for r in rs])
+        b = np.array([r["coefficient"] for r in rs])
+        e = np.abs(t @ np.linalg.lstsq(t, b, rcond=1e-9)[0] - b).max() / np.abs(b).max()
+        if e > 1e-6:                                                           # signs of the orderings: take one, the others follow from the invariants if one invariant is enough
+            i = np.linalg.matrix_rank(t, tol=1e-9)
+            fit = t @ np.linalg.lstsq(t[:1], b[:1], rcond=1e-9)[0]
+            print("signs inside the product not those of an invariant", k, "invariants", i, "moduli", bool(i == 1 and np.abs(np.abs(fit) - np.abs(b)).max() < 1e-6))
+            rs = rs[:1] if i == 1 else []
+        keep += rs
+    print(len(rows), "monomials,", len(by), "products; kept", len(keep), sorted(Counter((r["monomial"].count(" ") + 1, round(r["r"], 6)) for r in keep).items()))
+    json.dump(keep, open(out, "w"), indent=0)
 
 
 def six(labels, trm, fields, mapp, tf, zf, out):

@@ -230,7 +230,14 @@ class Potential:
             comps = defaultdict(list)
             for i in sorted({i for m in ms for i in m}):
                 comps[self.tag[i]] += self.comp[i]
-            fine = lambda vs, c=cnt: any(Counter(vs) <= x for x in c)  # noqa: E731
+            memo = {}
+
+            def fine(vs, c=cnt, memo=memo):
+                k = tuple(sorted(vs))
+                if k not in memo:
+                    memo[k] = any(Counter(k) <= x for x in c)
+                return memo[k]
+
             for m, v in self.content(bl, ms, comps, fine).items():
                 if m in ms:
                     out[m] = out.get(m, 0) + v

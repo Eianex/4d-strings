@@ -11,7 +11,8 @@ old     X.pkl OUT.jsonl                            the old stored point as a zer
 seven   X.pkl OUT.jsonl VARIANTS WDRAWS [STARTS]   zeros of degree 7 from the stored point with (112,0) off, with (69,0) off, as it is (38 on) and with random
                                                    off fields put on; each certified in 113 bits (finish_quad) with the cost of 551d-chosen
 carry   X.pkl POINTS.jsonl TAG OUT.jsonl VARIANTS [WDRAWS]   a certified zero followed to other variants (same draw) and other draws (same variant)
-support X.pkl POINTS.jsonl TAG OUT.jsonl WDRAWS [TRIES] [VARIANT]   zeros of other draws on exactly the support of a certified zero (random D-flat starts)
+support X.pkl POINTS.jsonl TAG OUT.jsonl WDRAWS [TRIES] [VARIANT] [K] [OFF]   zeros of other draws (- = the same), of a higher degree K or with the fields OFF ("name;name")
+                                                   switched off, on exactly the support of a certified zero (D-flat starts, the support held)
 descend X.pkl POINTS.jsonl TAG SECONDS OUT.jsonl   joint descent along the flat set from a certified zero of `seven` (chosen_551d_descent.descend on W_R)
 climb   X.pkl POINTS.jsonl TAG OUT.jsonl [KTOP]    the zero followed to degree 8, 9, 10 with the same W_R
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE COMMAND ...
@@ -290,18 +291,27 @@ def carry(path, points, tag, out, variants, wdraws=""):
                 print("    cost", round(c[0], 2), c[1], json.dumps(cd.brief(c[2])), flush=True)
 
 
-def support(path, points, tag, out, wdraws, tries=8, variant=None):
-    """Zeros of other draws of W on exactly the support of a certified zero: D-flat points near its |v|^2 with random phases, then chosen_551d_descent.settle."""
+def support(path, points, tag, out, wdraws, tries=8, variant=None, k=None, off=""):
+    """Zeros of other draws of W (or of a higher degree K, or with the fields OFF = "name;name" switched off) on exactly the support of a certified zero:
+    D-flat points near its |v|^2 with the phases of the point (first two tries) or random phases, then chosen_551d_descent.settle (the support is held)."""
     r, v = find(points, tag)
-    k = r["degree"]
-    ids = np.flatnonzero(v)
+    k = int(k) if k else r["degree"]
+    variant = variant if variant and variant != "-" else r["variant"]
     with open(out, "a", encoding="utf8") as h:
         for wdraw in wdraws.split(","):
-            d, m, p = build(path, variant or r["variant"], wdraw, k)
+            wdraw = r["wdraw"] if wdraw == "-" else wdraw
+            d, m, p = build(path, variant, wdraw, k)
+            keys = [str(a) for a in d["keys"]]
+            v = v.copy()
+            for f in [a for a in off.split(";") if a]:
+                v[keys.index(f)] = 0
+            ids = np.flatnonzero(v)
             clean(m, v)
             cd.K = k
             so.lm(m, v, k, steps=0)
-            rng, hits, best = np.random.default_rng(int(wdraw[1:]) + 17), 0, None
+            xs = np.asarray(m.x)
+            single = [(keys[i], cl.mono(keys, xs[t])) for i, t in cd.singles(xs[xs.sum(1) <= k], v != 0)]
+            rng, hits, best = np.random.default_rng(int(wdraw[1:]) + 17 + k), 0, None
             for n in range(int(tries)):
                 y = aw.bw.flat_point(m.Q[ids], m.xi, np.abs(v[ids]) ** 2 * np.exp((0.0 if n == 0 else 0.3) * rng.normal(size=len(ids))))
                 if y is None or y.max() > 0.3:
@@ -310,24 +320,24 @@ def support(path, points, tag, out, wdraws, tries=8, variant=None):
                 w[ids] = np.sqrt(y) * (np.exp(1j * np.angle(v[ids])) if n < 2 else np.exp(2j * np.pi * rng.random(len(ids))))
                 z, e, V = cd.settle(m, w, k)
                 same = bool(((z != 0) == (v != 0)).all())
-                print(f"support {wdraw} try {n}: misfit {e:.1e} on {(z != 0).sum()} same support {same} largest vev {np.abs(z).max():.2f}", flush=True)
+                print(f"support {variant} {wdraw} degree {k} off [{off}] try {n}: misfit {e:.1e} on {(z != 0).sum()} same support {same} largest vev {np.abs(z).max():.2f}", flush=True)
                 if e < 1e-9 and np.abs(z).max() < 0.6:
                     hits += 1
                     c = cd.cost(d, p, z, cd.SEEDS[:6])
                     if best is None or (not same, c[0]) < best[0]:
                         best = ((not same, c[0]), z, n)
-            name = f"real {variant or r['variant']} {wdraw} degree {k} | support of {r['tag']}"
+            name = f"real {variant} {wdraw} degree {k} | support of {r['tag']}" + (f" without {off}" if off else "")
+            extra = {"variant": variant, "wdraw": wdraw, "start": f"support of {r['tag']}" + (f" without {off}" if off else ""), "tries": int(tries), "zeros found": hits, "single-term equations on the support": single}
             if best is None:
-                cd.write(h, {"tag": name, "degree": k, "solved": False, "tries": int(tries), "variant": variant or r["variant"], "wdraw": wdraw})
-                print(name, "no zero in", tries, "tries", flush=True)
+                cd.write(h, {"tag": name, "degree": k, "solved": False, **extra})
+                print(name, "no zero in", tries, "tries; single-term equations:", single, flush=True)
                 continue
-            rec = finish(d, m, p, best[1], k, name, h, {"variant": variant or r["variant"], "wdraw": wdraw, "start": f"support of {r['tag']}", "tries": int(tries), "zeros found": hits, "same support": not best[0][0],
-                                                                 "moved from the reference zero": float(np.abs(np.abs(best[1]) - np.abs(v)).max())})
+            m.xi = np.asarray(d["xi"], float).copy()
+            rec = finish(d, m, p, best[1], k, name, h, extra | {"same support": not best[0][0], "fields that went off": [keys[i] for i in np.flatnonzero((v != 0) & (best[1] == 0))], "moved from the reference zero": float(np.abs(np.abs(best[1]) - np.abs(v)).max())})
             if rec["solved"]:
                 c = cd.cost(d, p, np.array([complex(*a) for a in rec["v"]]))
                 cd.write(h, {"tag": name + " | cost", "cost": c[0], "parts": c[1], "brief": cd.brief(c[2])})
                 print("    zeros", hits, "of", tries, "| cost", round(c[0], 2), c[1], json.dumps(cd.brief(c[2])), flush=True)
-
 
 if __name__ == "__main__":
     {"seven": seven, "old": old, "descend": descend, "climb": climb, "carry": carry, "support": support}[sys.argv[1]](*sys.argv[2:])

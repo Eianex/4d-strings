@@ -266,7 +266,7 @@ class Neutral:
 def cma(f, x0, sigma, evals, rng, stop=0.0, patience=60):
     """Plain (mu/mu_w, lambda) CMA-ES with rank-one and rank-mu updates; returns the best point, its value and the evaluations used."""
     n = len(x0)
-    lam = 4 + int(3 * np.log(n)) + 4
+    lam = 4 + int(3 * np.log(n)) + 11
     mu = lam // 2
     w = np.log(mu + 0.5) - np.log(np.arange(1, mu + 1))
     w /= w.sum()
@@ -381,7 +381,7 @@ class World:
         self.z, self.names, self.w = lv.start(cert, "")
         root = Path(__file__).resolve().parents[1] / "data"
         u.DROP.update(r[0] for r in json.loads((root / "s551d_levers_zero_rule.json").read_text())["rows"] if r[5] == "zero")
-        ck.FMS = 10 ** np.arange(3.4, top + 0.01, 0.4)
+        ck.FMS = 10 ** np.arange(3.4, top + 0.01, 0.2)
         self.fa = ck.base_grid(2) - u.thr_shift(thr)
         self.e, self.lms = ck.end_of(ck.XS)[:, None], np.log(ck.FMS)[None, :, None]
         self.b6 = {t: ck.TYPES[t][1] * np.array([ck.TYPES[t][0][2], ck.TYPES[t][0][1], ck.TYPES[t][0][0]]) for t in u.T6}
@@ -440,6 +440,24 @@ class World:
             cost -= vi[k] * (2 if k == "4-5 forces" else 1)
         return cost, items, info
 
+    MARGIN = 0.03
+
+    def smooth(self, o, skip=()):
+        """Sum of squares of the violations, each window narrowed by MARGIN decades (forces: cut 0.5 - MARGIN), for the evolution strategy; below 1e-9 every check passes with that margin."""
+        lg = lambda a, b: float(np.log10(max(a, 1e-300) / max(b, 1e-300)))  # noqa: E731
+        g = self.MARGIN
+        up, dn, lep = o["yu"], o["yd"], o["ye"]
+        nu = max(o["Dirac eV"], o["seesaw eV"][-1])
+        lms = np.log10(ck.FMS)
+        p6 = {t: np.asarray(o[t], float) for t in u.T6}
+        miss = np.abs(self.total(self.fa, p6)).max(2).min(0)
+        need, lmu = float(o["need"]), lg(o["mu"], 1.0)
+        fit = {"4-5": (np.maximum(miss - 0.5 + g, 0) / 0.3) ** 2 if "4-5" not in skip else 0 * lms, "3": np.maximum(lmu + g - lms, 0) ** 2 if "3" not in skip else 0 * lms, "6": np.maximum(need + g - lms, 0) ** 2 if "6" not in skip else 0 * lms}
+        out = {"m_S": [float(sum(fit.values()).min())], "3": [3 + g - lmu], "6": [need + g - 12], "7": [float(o["p6"]) + g], "8": [g + max(np.log10(u.FLOOR[t] / p6[t].min()) for t in u.T6)],
+               "9": [g + lg(0.4, up[2] * max(o["top weight"], 1e-300) ** 0.5)], "10": [g + lg(1e-7 * up[2], up[0]), g + lg(up[0], 1e-3 * up[2]), g + lg(up[1], 0.03 * up[2])], "11": [g + lg(1e-3 * up[2], dn[2]), g + lg(dn[2], 0.6 * up[2])],
+               "12": [g + lg(0.1 * dn[2], lep[2]), g + lg(lep[2], 10 * dn[2])], "13": [g + lg(nu, 0.5), g + lg(0.03, nu)]}
+        return out["m_S"][0] + sum(max(0.0, min(x, 30.0)) ** 2 for k, xs in out.items() if k != "m_S" and k not in skip for x in xs)
+
     def split(self, x):
         k = len(x) // 2
         return self.mod.basis @ (x[:k] + 1j * x[k:])
@@ -449,11 +467,12 @@ class World:
         if v is None:
             return 1e3
         big = float(np.abs(v).max())
-        pen = 40 * max(0.0, big - 0.45)
+        pen = (10 * max(0.0, big - 0.48)) ** 2
         if big > 0.8:
             return 200 + pen
         try:
-            return self.judge(self.numbers(v, law, dr), skip)[0] + pen
+            f = np.mean([self.smooth(self.numbers(v, a, b), skip) for a, b in (law if isinstance(law, list) else [(law, dr)])])
+            return float(f if f > 1e-9 else 0.0) + pen
         except np.linalg.LinAlgError:
             return 1e3
 
@@ -485,7 +504,8 @@ def search(cert, out, thr, quote, dest, seconds="1800", laws="A0,B0,A1,B1,A2,B2,
     prev = json.loads(Path(old).read_text()) if old else []
     f0 = Path(dest)
     pairs = [(x[0], int(x[1:])) for x in laws.split(",")]
-    while time.time() - t0 < float(seconds):
+    while time.time() - t0 < float(seconds) and pairs:
+        pairs = [p_ for p_ in pairs if not any((r["law"], r["draw"]) == p_ and r["cost"] == 0 for r in res)]
         for law, dr in pairs:
             rng = np.random.default_rng(79300 + 1000 * rnd + 10 * dr + (law == "B"))
             tags = ["end point 26", "end point 28", "end point 23", "A2", "stored point"]
@@ -505,7 +525,7 @@ def search(cert, out, thr, quote, dest, seconds="1800", laws="A0,B0,A1,B1,A2,B2,
             say(round(time.time() - t0), law, dr, tag, "cost", round(f, 3), n, bits(it), sum(it.values()), "miss", round(info["miss at the m_S used"], 2), "mS", round(info["log10 m_S used"], 1), "need", round(info["need"], 1), "mu", round(info["log10 mu"], 1), "p6", round(info["p6"], 1),
                 "nu", f"{info['Dirac eV']:.1e} {info['seesaw eV'][-1]:.1e}", "viol", {k[:9]: round(x_, 2) for k, x_ in info["violations"].items() if x_ > 0})
             f0.write_text(json.dumps(res, default=float) + "\n")
-            if time.time() - t0 > float(seconds):
+            if time.time() - t0 > float(seconds) or f == 0:
                 break
         rnd += 1
 
@@ -563,6 +583,98 @@ def certify(cert, out, thr, src, dest, which="", draws="4"):
         res.append(row)
         say(k, law, dr, "V", f"{pot:.1e}", "rel", f"{rel:.1e}", "D", f"{dmax:.0e}", "40 digits", bits(it), "double", bits(itd), "miss", round(info["miss at the m_S used"], 3), "mS", round(info["log10 m_S used"], 1), "need", round(info["need"], 2), "mu", round(info["log10 mu"], 2), "p6", round(info["p6"], 2),
             "Dirac", c["Dirac eV, all"], "seesaw", c["nu eV"], "N0", c["N without mass"], [f"{t:.1e}" for t in c["least singular values of the N masses (GeV)"]])
+        Path(dest).write_text(json.dumps(res, default=float) + "\n")
+
+
+NAMES = {"3": "mu", "4-5": "forces", "6": "proton dim 5", "7": "proton dim 6", "8": "pairs", "9": "top", "10": "up, charm", "11": "bottom", "12": "tau", "13": "neutrinos"}
+
+
+def by_hand(w, o):
+    """The same numbers with octet and W3 put by hand (two more chosen numbers): the pair of masses, 1e3 to 1e14 GeV in quarter decades, with the least miss for one m_S at least what dimension 5 and mu ask."""
+    g = np.arange(3.5, 14.01, 0.25)
+    f = w.total(w.fa, {t: o[t] for t in ("Q", "d", "e", "L")})
+    lo = max(o["need"], np.log10(max(o["mu"], 1e-300)))
+    j = np.flatnonzero(np.log10(ck.FMS) >= lo - 1e-9)
+    if not len(j):
+        j = np.array([len(ck.FMS) - 1])
+    zero = np.zeros_like(f)
+    s8 = [w.total(zero, {"octet": [10.0**a]})[:, j] for a in g]
+    s3 = np.array([w.total(zero, {"W3": [10.0**a]})[:, j] for a in g])
+    best = (9e9, 0, 0)
+    for a, x in zip(g, s8, strict=True):
+        m = np.abs(f[None, :, j] + x[None] + s3).max(3).min((1, 2))
+        k = int(np.argmin(m))
+        if m[k] < best[0]:
+            best = (float(m[k]), a, g[k])
+    q = dict(o)
+    q["octet"], q["W3"] = np.array([10.0 ** best[1]]), np.array([10.0 ** best[2]])
+    return q, best
+
+
+def draws(cert, out, thr, src, dest, n="40", which=""):
+    """At fixed points, n draws of the mass coefficients per law: which checks pass, by name, with every mass generated (3 chosen numbers) and with octet and W3 by hand (5 chosen)."""
+    w = World(cert, out, thr)
+    n = int(n)
+    if "quoted" in Path(src).name:
+        pts = {k: v for k, (_, v) in quoted(src).items()} | {"stored point": w.z.v0}
+    else:
+        pts = {f"{k}: law {r['law']} draw {r['draw']}": np.array([complex(float(a), float(b)) for a, b in (r.get("v (re, im)") or r["v"])]) for k, r in enumerate(json.loads(Path(src).read_text()))}
+    res = {"items": NAMES, "draws per law": n, "phases and light mixings of the proton rate": "main: as s551d_checks (those of the singular value routine); 'worst': the worst case", "points": {}}
+    for tag, v in pts.items():
+        if which and not any(x in tag for x in which.split(";")):
+            continue
+        per = []
+        for law in ("A", "B"):
+            for dr in range(n):
+                rec = {"law": law, "draw": dr}
+                for mode in (False, True):
+                    w.worst = mode
+                    o = w.numbers(v, law, dr)
+                    _, it, info = w.judge(o)
+                    q, h = by_hand(w, o)
+                    _, ih, inh = w.judge(q)
+                    k = "worst" if mode else "main"
+                    rec[k] = {"generated": bits(it), "octet and W3 by hand": bits(ih), "miss": info["miss at the m_S used"], "miss by hand": h[0], "octet, W3 by hand (log10 GeV)": [float(h[1]), float(h[2])], "log10 m_S": info["log10 m_S used"], "need": info["need"], "log10 mu": info["log10 mu"],
+                              "p6": info["p6"], "Dirac eV": info["Dirac eV"], "seesaw eV": info["seesaw eV"][-1], "up/top": float(o["yu"][0] / o["yu"][2]), "bottom/top": float(o["yd"][2] / o["yu"][2]), "tau/bottom": float(o["ye"][2] / o["yd"][2])}
+                per.append(rec)
+        summ = {}
+        for k in ("main", "worst"):
+            for form in ("generated", "octet and W3 by hand"):
+                b = np.array([[c == "1" for c in p[k][form]] for p in per])
+                tot = b[:, [1]].sum(1) * 0 + b.sum(1)
+                pat, cnt = np.unique([p[k][form] for p in per], return_counts=True)
+                summ[f"{k}, {form}"] = {"chosen numbers": 3 if form == "generated" else 5, "share of draws in which each check passes": {NAMES[x]: float(b[:, i].mean()) for i, x in enumerate(KEYS)},
+                                        "checks of 13 passed (2 structural, forces once): share of draws": {str(int(c) + 2): float((tot == c).mean()) for c in np.unique(tot)[::-1]},
+                                        "patterns, most common first: fails; share": [[[NAMES[KEYS[i]] for i, c in enumerate(pat[a]) if c == "0"], float(cnt[a] / len(per))] for a in np.argsort(-cnt)[:6]],
+                                        "share: all of 3 to 13": float((tot == 10).mean()), "share: forces, mu, both proton checks and up together": float(b[:, [0, 1, 2, 3, 6]].all(1).mean())}
+        res["points"][tag] = {"summary": summ, "by draw": per}
+        say(tag, json.dumps({k: [x["checks of 13 passed (2 structural, forces once): share of draws"], x["share of draws in which each check passes"], x["patterns, most common first: fails; share"][:2]] for k, x in summ.items()}))
+        Path(dest).write_text(json.dumps(res, default=float) + "\n")
+
+
+def explore(cert, out, thr, dest, seconds="1200", law="B1", evals="4000", skip="", seed="1"):
+    """Many short runs from random moduli (ln |v| spread 3), one draw: basins of the zero set, not neighbours of the known points. End points are written in the format of search."""
+    w = World(cert, out, thr)
+    m, rng, t0, res = w.mod, np.random.default_rng(int(seed)), time.time(), []
+    lw, dr = law[0], int(law[1:])
+    skip = tuple(x for x in skip.split(";") if x)
+    k = m.basis.shape[1]
+    while time.time() - t0 < float(seconds):
+        m.branch = 1 if rng.uniform() < 0.5 else -1
+        cand = []
+        for _ in range(150):
+            x = np.r_[rng.normal(size=k) * 3, rng.uniform(-np.pi, np.pi, k)]
+            cand.append((w.cost(x, lw, dr, skip), rng.uniform(), x))
+        x0 = min(cand)[2]
+        x, f, n = cma(lambda x: w.cost(x, lw, dr, skip), x0, 1.0, int(evals), rng, patience=80)
+        v = m.point(w.split(x))
+        if v is None or f > 150:
+            continue
+        _, it, info = w.judge(w.numbers(v, lw, dr))
+        res.append({"law": lw, "draw": dr, "start": "random", "branch": m.branch, "cost": f, "evaluations": n, "items": it, "numbers": info, "v": [[c_.real, c_.imag] for c_ in v], "vevs": {w.names[i]: float(abs(v[i])) for i in m.on}, "residual": float(np.linalg.norm(w.z.res(v)))})
+        o = w.numbers(v, lw, dr)
+        say(round(time.time() - t0), "start", round(min(cand)[0], 1), "cost", round(f, 3), n, bits(it), "miss", round(info["miss at the m_S used"], 2), "mS", round(info["log10 m_S used"], 1), "need", round(info["need"], 1), "mu", round(info["log10 mu"], 1), "p6", round(info["p6"], 1), "nu", f"{info['Dirac eV']:.0e} {info['seesaw eV'][-1]:.0e}",
+            "Q", round(float(np.log10(o["Q"][0])), 1), "oct", round(float(np.log10(o["octet"][0])), 1), "d", np.round(np.log10(o["d"][:4]), 1).tolist(), "L", np.round(np.log10(o["L"][:4]), 1).tolist())
         Path(dest).write_text(json.dumps(res, default=float) + "\n")
 
 
@@ -635,4 +747,4 @@ def flat(cert, quote, dest):
 
 
 if __name__ == "__main__":
-    {"flat": flat, "relations": relations, "search": search, "certify": certify}[sys.argv[1]](*sys.argv[2:])
+    {"flat": flat, "relations": relations, "search": search, "explore": explore, "certify": certify, "draws": draws}[sys.argv[1]](*sys.argv[2:])

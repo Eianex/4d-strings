@@ -11,6 +11,7 @@ import json
 import sys
 from collections import Counter
 
+import goldstone as gs
 import numpy as np
 from e62f_set_deep import closed
 from e62f_set_full import Full
@@ -48,7 +49,7 @@ def orders(p, half, points):
             hu, hd = u[:, 2].conj(), vt[2].conj()
             g = np.array([x[i] for i in p.part])
             e = part["lep"][y] @ hd
-            e = e - np.outer(g, g.conj() @ e) / (np.abs(g) ** 2).sum()
+            e = gs.clear(e, g)
             out = {k: f"{rank(part[k][m])} of {w}" for k, w in p.want.items()}
             out |= {"HL": f"{rank(part['HL'][m])} of 2", "up": rank(part["up"][y] @ hu), "down": rank(part["down"][y] @ hd), "leptons": f"{rank(np.vstack([e, part['e0'][m]]))} of 4", "|H_u|": np.abs(hu).round(3).tolist()}
             print("seed", r["seed"], "total degree", total if total < 99 else "8 vevs everywhere", "vevs in masses", m, "in Yukawas", y, out, flush=True)

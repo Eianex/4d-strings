@@ -28,6 +28,7 @@ import sys
 
 import chosen_551d_descent as cd
 import chosen_551d_solve as cs
+import goldstone as gs
 import numpy as np
 from scipy.optimize import linprog
 from scipy.sparse import csr_matrix
@@ -764,7 +765,7 @@ def textures(path, out):
             np.add.at(a, (e[sel, 0], e[sel, 1]), cf[sel] * w[d["pos"][k[sel]]].prod(1))
             a = a + a.T
             gold = [x for g in d["vec N"] if np.linalg.norm(x := g @ w[:n]) > 1e-9]
-            pr = np.linalg.svd(np.array(gold))[2][np.linalg.matrix_rank(np.array(gold), 1e-9):].conj().T if gold else np.eye(nn)
+            pr = gs.rest(gold, nn)
             b = pr.T @ a @ pr
             sv = np.linalg.svd(b, compute_uv=False)
             ranks.append(int((sv > 1e-9 * sv[0]).sum()))

@@ -26,10 +26,10 @@ class Reader:
     def __init__(self, res):
         self.res = res
         ib = sp.Matrix(res["I"])
-        gl = sp.diag(*([ab.A2] * 11), sp.zeros(6, 6))
+        gl = res.get("gl") or sp.diag(*([ab.A2] * 11), sp.zeros(6, 6))
+        self.r = ib.rows
         gi = (ib * gl * ib.T).inv()
         self.gi = [[Fr(int(x.p), int(x.q)) for x in row] for row in gi.tolist()]
-        # Dynkin labels under the three diagonal SU(3) (for naming the factors)
         self.n = res.get("N", 6)
         self.left = {}  # sector -> {(charge, r): number} of helicity +1/2 fermions
         self.vec = Counter()
@@ -46,14 +46,14 @@ class Reader:
                     d = self.left.setdefault(self.n - a, Counter())
                     d[tuple(-x for x in ch), tuple(-x for x in r)] += k
         self.roots = [q for q in self.vec if any(q)]
-        self.rank = self.vec[(0,) * 6] if (0,) * 6 in self.vec else sum(k for q, k in self.vec.items() if not any(q))
+        self.rank = self.vec[(0,) * self.r] if (0,) * self.r in self.vec else sum(k for q, k in self.vec.items() if not any(q))
         self.simple()
 
     def ip(self, p, q):
-        return sum(p[i] * self.gi[i][j] * q[j] for i in range(6) for j in range(6) if p[i] and q[j])
+        return sum(p[i] * self.gi[i][j] * q[j] for i in range(self.r) for j in range(self.r) if p[i] and q[j])
 
     def simple(self):
-        gen = [Fr(x) for x in (100003, 10007, 1009, 101, 11, 1)]
+        gen = [Fr(7) ** (12 - i) + i * i + 1 for i in range(self.r)]
         pos = [r for r in self.roots if sum(a * b for a, b in zip(gen, r, strict=True)) > 0]
         ps = set(pos)
         sim = [r for r in pos if not any(tuple(a - b for a, b in zip(r, s, strict=True)) in ps for s in pos)]
@@ -79,7 +79,7 @@ class Reader:
             self.factors.append((c, lev))
         self.sim = [s for c, _ in self.factors for s in c]
         # U(1) directions: orthogonal to the roots
-        m = sp.Matrix([[sum(s[i] * self.gi[i][j] for i in range(6)) for j in range(6)] for s in self.sim]) if self.sim else sp.zeros(1, 6)
+        m = sp.Matrix([[sum(s[i] * self.gi[i][j] for i in range(self.r)) for j in range(self.r)] for s in self.sim]) if self.sim else sp.zeros(1, self.r)
         self.u1 = [[Fr(int(x.p), int(x.q)) for x in v / max(abs(y) for y in v)] for v in m.nullspace()]
 
     def chain(self, c):
@@ -102,7 +102,6 @@ class Reader:
     def decompose(self, cont):
         """Counter charge -> number  ->  Counter (highest weight labels, U(1)) -> number."""
         left, out = Counter({q: k for q, k in cont.items() if k}), Counter()
-        height = {q: sum(self.weight(q)[0]) for q in left}
         # rho-height: pairing with the sum of the positive coroots
         rho = self.rho()
         height = {q: self.ip(q, rho) for q in left}
@@ -122,7 +121,7 @@ class Reader:
     def rho(self):
         if not self.sim:
             return (Fr(0),) * 6
-        out = [Fr(0)] * 6
+        out = [Fr(0)] * self.r
         ps = self.positive()
         for r in ps:
             out = [a + Fr(b) / 2 * (2 / self.ip(r, r)) for a, b in zip(out, r, strict=True)]
@@ -134,7 +133,7 @@ class Reader:
         for c, _ in self.factors:
             for i in range(len(c)):
                 for j in range(i, len(c)):
-                    out.append(tuple(sum(s[k] for s in c[i : j + 1]) for k in range(6)))
+                    out.append(tuple(sum(s[k] for s in c[i : j + 1]) for k in range(self.r)))
         return out
 
     def freudenthal(self, top, lab):

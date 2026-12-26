@@ -1,8 +1,372 @@
 # 551D40AD725A: can the vacuum itself generate the masses that unification needs?
 
-Task `551d-unify`, `opus-5.5-high`, 25 December 2026. Base: `opus-5.5-high/local-551d-thresholds` @ 74d77e6b.
-Proposed IDs R7766 to R7775 (proposals only). This file holds, for now, only the criteria; they are pushed before
-any computation.
+Task `551d-unify`, `opus-5.5-high`, 25 and 26 December 2026. Base: `opus-5.5-high/local-551d-thresholds` @ 74d77e6b.
+Proposed IDs R7766 to R7775 (proposals only). The criteria at the end were pushed before any computation (650a3a24)
+and are unchanged; the deviations are listed in "What is not shown".
+Code: `scripts/s551d_unify.py`. Results: `data/s551d_unify_{local,target,reach,joint,delta}.json`. Peak memory 133 MB
+of private bytes, one process at a time.
+
+**Label of every number below: drawn W below degree 6, stored vacuum.** The other session showed
+(`551d-structure` @ f2fd6337, R7670 to R7678) that the stored degree-7 point is a zero of the W with *drawn*
+coefficients from degree 5 on, not of the string W: with the computed degree-5 coefficients the equation of (0,5)
+forces (112,0) or (69,0) off. So this report is a map of that stored vacuum. Section 7 says which statements are
+structural and should survive, and which depend on the draw.
+
+Words: x is 1/alpha of the string; m_S the mass of the superpartners; "miss" the largest difference, over the three
+forces, between the measured coupling run up to the string scale and what the string asks there, in units of
+1/alpha (cut 0.5); a "pair" is an extra vector-like particle with its partner. Law A: unknown coefficients with
+modulus 0.5 to 1.5; law B: 1/3 to 3. Quantiles are 5 %, median, 95 % of 20 draws per law.
+
+## Result in plain words
+
+**No: at the stored vacuum the masses that the fit needs are not generated, and the reason is structural. The octet
+and the weak triplet W3 get their masses from the same single product of four vevs, so their ratio is a fixed
+number of order one along every flat direction, while the fit that respects the proton bound needs the octet
+3 to 6.75 decades heavier than W3.**
+
+1. **The requirement is a ratio.** After removing the string coupling, the three measured couplings leave two
+   conditions. The octet and W3 enter them so that one condition depends only on the ratio octet / W3. Required:
+   0.9 decades at m_S = 1e3.4 GeV, growing to 3.6 decades at m_S = 1e11.8 GeV (one loop; with the cut 0.5 the
+   allowed band is 0 to 6.75 decades with m_S free, 3.5 to 6.75 with m_S at least what proton dimension 5 asks).
+2. **The vacuum gives a ratio of order one, on a line.** Both masses come from the same seven vev monomials to
+   5 vevs (the same 106 to degree 10). At the stored point only one is on, b = (3,0)(35,1)(48,0)(111,0). The six
+   others need (62,0), (0,0) or a (23,.) field, none of which has a flat direction there. So W3 / octet = ratio of
+   two coefficients (drawn: 0.5 to 1.5 in law A, 0.3 to 2.9 in law B; the one coefficient that is known exactly, of
+   degree 4, is equal for both to 11 digits). The reachable set in the plane of the two masses is a line of slope 1,
+   and it is swept over at least 12 decades by certified zeros (V = 3e-63).
+3. **Line against target.** With m_S at least what dimension 5 asks: the line misses the target region by 2.4
+   decades (2.2 to 2.6), best miss on the line 1.33. With m_S free the line touches the target: miss 0.33 at
+   octet = W3 = 4e13 GeV and m_S = 2.5 TeV. So unification without chosen masses exists on the flat set only with
+   superpartners at a few TeV, where proton dimension 5 fails by 7 decades in m_S.
+4. **Together.** At the best point of the line (masses as generated, one real number of the flat set used) the
+   forces pass with m_S free in 90 % (law A) and 65 % (law B) of the draws, miss 0.40; with m_S at least what
+   dimension 5 asks there (6e10 GeV) the miss is 3.3. No draw has all conditions at once: at most 7 of the 9 items
+   3 to 12, usually 5 or 6. What breaks first when b is lowered is the up-quark hierarchy and proton dimension 6.
+5. **Off the line** (only if the two degree-6 coefficients differ). (62,0) can be switched on after the vev of
+   (120,0) is sent to zero; then a cancellation of one part in 1e7 to 1e9 between a quartic and a sextic term gives
+   the fitted W3. Certified zeros with exactly the fitted masses were reached in 11 of 20 (A) and 6 of 20 (B)
+   draws, but every one has a d pair without mass at this order and loses 10 to 14 fields of the support: 1 to 4
+   of the 9 items.
+6. **Unknown differential threshold.** The fitted verdict survives up to 0.27 per unit of level; the unfitted one
+   would need 0.66 (m_S free) or more than 1.5 (m_S from the proton). The differences computed at the orbifold point
+   in four contents of the class are at most 0.06.
+
+Nothing is set aside: the content stays open. What falls is the reading of the forces check as evidence, on this
+vacuum: with nothing chosen it fails by 1.4 (m_S free) or 4.4 (m_S from the proton).
+
+## 1. The target (R7766)
+
+F_a = 1/alpha_a(M_s) - k_a x - Delta_a / 4 pi for hypercharge, weak, colour. Eliminating x:
+D_1 = F_3 - F_2 and D_2 = 0.3 F_Y - 0.5 F_2 must both vanish within the band of the cut. Change per pair, per unit
+of ln(M_s / m) / 2 pi (one loop; b in the order Y, weak, colour):
+
+| pair | b | D_1 | D_2 | D_1 + D_2 |
+|---|---|---:|---:|---:|
+| octet | 0, 0, 3 | -3 | 0 | -3 |
+| W3 | 0, 2, 0 | +2 | +1 | +3 |
+| Q | 1/3, 3, 2 | +1 | +1.4 | +2.4 |
+| L | 1, 1, 0 | +1 | +0.2 | +1.2 |
+| d | 2/3, 0, 1 | -1 | -0.2 | -1.2 |
+| e | 2, 0, 0 | 0 | -0.6 | -0.6 |
+
+So **the octet and W3 enter D_1 + D_2 only through their ratio**, as (3 / 2 pi) ln(M_octet / M_W3): a common factor
+on both masses drops out. The relation is
+
+log10(M_octet / M_W3) = -(2 pi / 3 ln 10) (D_1 + D_2) of everything else, and D_2 alone then fixes M_W3.
+
+With the other pairs of the first draw of the first code, thresholds of the content in, x = 12.2:
+
+| m_S, GeV | D_1, D_2 of the rest | required log10(octet / W3) | one-loop solution: log10 W3, log10 octet |
+|---|---|---:|---|
+| 1e3.4 | 0.69, -1.68 | 0.91 | 13.1, 14.0 |
+| 1e5.8 | 0.59, -2.46 | 1.70 | 11.0, 12.7 |
+| 1e8.2 | 0.48, -3.23 | 2.50 | 8.9, 11.4 |
+| 1e10.6 | 0.36, -3.99 | 3.29 | 6.9, 10.1 |
+| 1e11.8 | 0.37, -4.35 | 3.62 | 5.9, 9.5 |
+
+Each decade of m_S asks for a third of a decade more in the ratio. Other light pairs move the requirement: a lighter
+Q or L pair or a heavier d pair lowers the ratio asked.
+
+Target region T (miss at most 0.5, two loops, quarter-decade grid, same draw):
+
+| | cells | octet, log10 GeV | W3, log10 GeV | log10(octet / W3) inside |
+|---|---:|---|---|---|
+| m_S free | 332 | 7.5 to 14.5 | 3.0 to 13.75 | 0 to 6.75 |
+| m_S at least 1e10.96 GeV (dimension 5) | 100 | 7.5 to 10.25 | 3.0 to 5.5 | 3.5 to 6.75 |
+
+W3 interval for each octet mass (log10 GeV), m_S free: 7.5: 3.0-3.5; 8.5: 3.0-5.0; 9.5: 3.0-6.25; 10.5: 4.0-8.75;
+11.5: 7.25-10.25; 12.5: 9.5-12.0; 13.5: 11.0-13.5; 13.75: 11.5-13.75; 14.5: 12.75-13.75. With m_S from the
+proton: 7.5: 3.0-3.5; 8.5: 3.0-5.0; 9.5: 3.0-5.5; 10.25: 3.75-5.5. The full maps are in `s551d_unify_target.json`.
+Over the 20 draws the region with m_S from the proton spans ratios from 3.0-3.4-3.75 up to 6.0-6.5-6.75 decades.
+
+**Control** (the row of `local-551d-thresholds.md`, reproduced once): masses as computed, nothing chosen: 1.458
+without thresholds, 1.361 with (base 1.46, 1.36); octet and W3 chosen: 0.057 and 0.064 (base the same).
+
+## 2. What the vacuum generates (R7767, R7768, R7769)
+
+**Flat directions.** Rank of the second derivatives of W at the stored point: 32 of 62 (four of them tiny, 2.9e-7
+and 2.4e-9 twice). 16 broken gauge directions. Flat directions: **14 complex** (18 if the four nearly flat ones
+are counted). The first code speaks of 22 real directions used by its descent; I did not reconcile the two counts.
+Sum of |vev|^2: 1.004.
+
+**The mass terms.** Octet and W3, mass with k vevs = term of degree k + 2, complete rules:
+
+| monomial | total degree | coefficient | at the stored point |
+|---|---|---|---|
+| a = (62,0)(91,0) | 4 | exact, 2.5035 x g for both | 0: (62,0) is off |
+| b = (3,0)(35,1)(48,0)(111,0) | 6 | drawn, separately for each | 2.4e-3 |
+| (0,0)(23,1)(31,2)(62,0)(76,2); (0,0)(23,4)(33,1)(35,1)(91,0); (0,2)(23,1)(31,1)(62,0)(76,2); (0,2)(23,2)(33,1)(35,1)(91,0); (62,0)^2(64,0)(65,0)(91,0) | 7 | drawn | 0 |
+
+The two lists are identical, also to degree 10 (106 terms each). Of those 106, b is the only one without (62,0),
+(0,0) or a (23,.) field. The two states carry the same charges except for the root they sit on. At the stored
+point (62,0), (0,0), (23,1), (23,2) have no flat direction at first order (13 of the 24 fields that are off have
+none). (62,0) is held by the cubic term (9,0)(62,0)(120,0) of W: a supersymmetric mass 0.138 through the vev of
+(120,0).
+
+**Consequence.** On the branch of the stored point M_W3 / M_octet = |c_W3 / c_octet| of the term b, the same at
+every point. In the draws: 0.49 - 1.13 - 1.52 (A), 0.28 - 1.36 - 2.9 (B). Both codes draw the two coefficients
+independently; if they are equal, as the degree-4 pair is, the ratio is exactly 1. *Idea to check:* they are
+equal at every order because the two states differ only by the root they carry.
+
+**Reach.** (i) Free sampling, 240 random walks on the flat set up to distance 1.5 (163 completed inside the vev
+bound 0.5): |b| from 4e-22 to 0.049, median 2.8e-3; largest |x(62,0)| 2.5e-6 in one walk, below 1e-9 in the other
+239; the five degree-7 monomials at most 2e-7. (ii) Directed: |b| lowered 12 decades by the least-norm path, end
+point certified (V = 2.6e-63, largest vev 0.28, (48,0) at 1.6e-13). So the line is swept from 2e16 GeV down to the
+TeV. (iii) (62,0) cannot be switched on from the stored point directly (7 of 7 sizes fail or land on another
+support). After the vev of (120,0) is sent to 1e-13 of itself (also (90,0) falls) it can: certified zeros with
+|a| = 5e-10 (V = 3e-97) and 1e-6 (V = 3e-87), and b then lowered seven decades with a held (V = 7e-53, 1e-85).
+
+**Reachable against required** (20 draws per law; other pairs as generated at the stored point):
+
+| | law A | law B |
+|---|---|---|
+| ratio W3 / octet generated | 0.49 - 1.13 - 1.52 | 0.28 - 1.36 - 2.9 |
+| ratio octet / W3 required, m_S from the proton | 1e3 to 1e6.75 | 1e3 to 1e6.75 |
+| distance from the line to T, decades, m_S from the proton | 2.19 - 2.38 - 2.59 | 1.91 - 2.29 - 2.90 |
+| the same with ratio exactly 1 | 2.12 - 2.39 - 2.65 | 2.11 - 2.39 - 2.84 |
+| best miss on the line, m_S from the proton | 1.26 - 1.33 - 1.42 (octet 1e7.4 to 1e8.6) | 1.18 - 1.30 - 1.50 |
+| distance from the line to T, m_S free | 0.03 - 0.06 - 0.08 (0 with ratio 1) | 0.006 - 0.06 - 0.15 |
+| best miss on the line, m_S free | 0.18 - 0.34 - 0.41, passes in 20 of 20 | 0.04 - 0.33 - 0.51, passes in 18 of 20 |
+| where | octet 4e13 GeV, m_S 2.5 TeV (lower end of the grid) | the same |
+
+**Reached?** By the criterion: with m_S from the proton, **not reached in any draw**, least distance 2.4 decades.
+With m_S free the line enters T, which is the next section.
+
+**What is missing.** A coupling that tells the octet from W3 while both stay light. At the orders computed the only
+candidates are the terms with (62,0), and on this branch they are off. The first term for each mass is of degree 6
+(four vevs); a different ratio needs either (62,0) on (degree 4, but only on another support, section 4) or
+unequal coefficients of b, and then a ratio of order one, not 1e3.
+
+## 3. The other conditions together (R7770, R7771)
+
+For each draw the octet was put at the best place of the line with m_S free by moving |b| (the other pairs move
+too, so the place was recomputed at the new point, up to three rounds), by five routes: the least-norm path and
+shrinking each of the four vevs of b. Every end point but one is certified (V below 1e-59, most below 1e-70; one point of the route by (35,1) in law B is not and is left out) and all ten
+items were recomputed there with the code of the base; forces with thresholds and nothing chosen; item 8 by the
+floors 2.5 TeV (coloured) and 1 TeV (colourless).
+
+| route | reached | miss, m_S free | passes | need of dimension 5, log10 GeV | miss with m_S at least that | dimension 6, log10 rate / limit | items 3 to 12 passed (of 9) |
+|---|---|---|---|---|---|---|---|
+| stored point (nothing moved) | - | A 1.26 - 1.38 - 1.53; B 1.17 - 1.48 - 1.71 | 0 | 10.9 - 11.2 - 11.5 | 4.17 - 4.40 - 4.59 | passes in 65 % / 60 % | 6 to 8 |
+| by (48,0) | 20, 20 | A 0.22 - 0.40 - 0.47; B 0.04 - 0.41 - 0.57 | 95 %, 70 % | 10.5 - 10.8 - 11.1 | 3.07 - 3.29 - 3.48 | -0.3 - +0.8 - +1.7 | 5 or 6 |
+| least norm | 20, 20 | A 0.54 - 0.70 - 0.81; B 0.39 - 0.66 - 0.90 | 0, 15 % | 11.9 - 12.2 - 12.5 | 3.8 | +5.5 - +6.7 - +7.5 | 4 to 7 |
+| by (3,0) | 20, 20 | 1.5 - 1.9 - 2.4 | 0 | 10.8 - 13.1 - 14.8 | 4.2 - 4.6 | +16 | 3 or 4; mu falls to 1e4 GeV |
+| by (35,1) | 7, 8 | 0.35 - 0.73 - 1.4 | 14 %, 25 % | 11 to 15 | 2.9; 0.8 - 1.1 - 1.7 (B) | +6 to +21 | 1 to 3; top Yukawa 1e-7, a d pair without mass |
+| by (111,0) | 0 | stops at 28 to 48 % of the way: vev bound 0.5 | | | | | |
+
+Best compromise of each draw: the route by (48,0) in 19 of 20, both laws; its vev goes from 0.133 to
+1e-3 (4e-4 to 4e-3), distance 0.20 from the stored point, largest vev 0.32. There, per item (share of draws, A / B):
+
+| item | stored point | best line point |
+|---|---|---|
+| 3 mu at most m_S | 1.00 / 0.90 | 1.00 / 1.00 (with m_S from the proton) |
+| 4-5 forces, nothing chosen, m_S from the proton | 0 / 0 | 0 / 0 (miss 3.3); with m_S free 0.90 / 0.65 |
+| 6 proton dimension 5 (need at most 1e12) | 1.00 / 1.00 | 1.00 / 1.00 |
+| 7 proton dimension 6 | 0.65 / 0.60 | 0.10 / 0.20 |
+| 8 no pair below the floors | 1.00 | 1.00 |
+| 9 top | 1.00 | 1.00 (y_t 0.891) |
+| 10 up hierarchy | 0.90 / 0.65 | 0.05 / 0.05 (up/top 2e-9 against the edge 1e-7) |
+| 11 bottom/top | 1.00 | 1.00 |
+| 12 tau/bottom | 0.70 / 0.65 | 0.40 / 0.50 |
+| 13 neutrinos (40 digits) | 0 | 0: one N without mass, Dirac neutrino of 10 MeV |
+
+**Where do all hold at once? Nowhere.** With m_S free the forces pass at the best line point, but then m_S is
+2.5 TeV and dimension 5 asks 6e10 GeV; with m_S from the proton the forces miss by 3.3. Counting 3 to 12: at most
+7 of 9 (one draw per law), usually 5 or 6, against 6 to 8 at the stored point with two masses chosen. **What
+breaks first** on the way down in b: the up-quark Yukawa (two decades below its window), then proton dimension 6
+(the lightest even triplet falls from 1.6e11 to 4e10 GeV by (48,0), to 6e9 by the least-norm path). Along the
+least-norm path, first draw: lightest d pair 1e10.8 to 1e9.3, mu 1e10.0 to 1e8.8 within the first three decades,
+then nothing else moves.
+
+## 4. Off the line: the tuned point (R7772)
+
+Only if c_octet and c_W3 of b differ. Then a and b can be chosen so that both masses are the fitted ones:
+b = (M_8 - M_3) / 2 (c_8 - c_3) and a cancels c_3 b in W3. Route: vev of (120,0) to zero, (62,0) on, b down with a
+held, masses refitted at the new point up to three rounds, certification with a and b held, all checks in 40 digits.
+
+| | law A | law B |
+|---|---|---|
+| point found and certified (V below 1e-70) | 11 of 20 | 6 of 20 |
+| (62,0) cannot be switched on / b stops | 7 / 2 | 13 / 1 |
+| masses reached against asked | equal to 1e-5 in most; W3 within 0.6 decade in all | the same |
+| cancellation in W3 (size of each term over the mass) | 2e5 - 5e7 - 4e8 | 5e7 - 7e7 - 3e8 |
+| forces, nothing chosen: m_S free / m_S from the proton | 6 / 4 of 11 (miss 0.34 to 0.48) | 2 / 1 of 6 |
+| items 3 to 12 passed | 1, 3 or 4 of 9 | 1 to 3 of 9 |
+| item 8 | fails in all: one or two d pairs without mass at this order, L pairs below 1 TeV in some | fails in all |
+| support | 10 to 14 fields of the stored support fall, among them (112,0) and (69,0) in most; top Yukawa kept (0.891) in 6 of 11 | 4 of 6 |
+
+So points of the zero set exist where the vacuum generates exactly the fitted octet and W3 masses, with two complex
+numbers of the flat set tuned, one of them to one part in 1e7 to 1e9. They are on another support, and a massless
+d pair is excluded by experiment unless a higher order gives it a mass. *Certified zeros of the drawn W; the
+tuning depends on the drawn coefficients of b.*
+
+## 5. The three residuals side by side (R7773)
+
+Miss in units of 1/alpha, thresholds of the content in; 20 draws per law, seeds of the base count.
+
+| | law A | law B |
+|---|---|---|
+| (a) nothing refitted, stored point, m_S free | 1.26 - 1.38 - 1.53 | 1.17 - 1.48 - 1.71 |
+| (a) the same without thresholds | 1.27 - 1.45 - 1.57 | 1.24 - 1.53 - 1.77 |
+| (a) nothing refitted, m_S at least what dimension 5 asks | 4.17 - 4.40 - 4.59 | 4.08 - 4.53 - 4.71 |
+| (b) octet and W3 fitted by hand, m_S free | 0.025 - 0.038 - 0.059 | 0.015 - 0.043 - 0.061 |
+| (b) the same, m_S at least what dimension 5 asks | 0.036 - 0.055 - 0.077 | 0.022 - 0.052 - 0.107 |
+| (c) best reachable point of the line, masses as generated, m_S free | 0.22 - 0.40 - 0.54 (passes in 90 %) | 0.04 - 0.41 - 0.72 (65 %) |
+| (c) the same, m_S at least what dimension 5 asks there | 3.07 - 3.29 - 3.48 | 2.93 - 3.28 - 3.72 |
+
+The base published (b) with 200 draws: 0.025 - 0.050 - 0.077 (A). Fitted masses: octet 1e8.0 to 1e9.25, W3 1e3.0 to
+1e4.25 GeV; generated at the stored point: 1e15.6 and 1e15.9.
+
+## 6. Sensitivity to an unknown differential threshold (R7774)
+
+delta_a = unknown change of Delta_a / (4 pi k_a), in units of 1/alpha per unit of level; only p = delta_3 - delta_2
+and q = delta_Y - delta_2 matter. Least size sqrt(p^2 + q^2) that changes each verdict:
+
+| verdict | law A | law B |
+|---|---|---|
+| unfitted stored point starts to pass, m_S free | 0.58 - 0.66 - 0.73, at (p, q) = (0, -0.65) | 0.52 - 0.70 - 0.80 |
+| unfitted stored point, m_S from the proton | none within the grid, above 1.5 | above 1.5 |
+| fitted point fails with its masses held | 0.23 - 0.27 - 0.30 | 0.25 - 0.27 - 0.29 |
+| best line point, m_S free: verdict flips | 0.05 - 0.10 - 0.29 | 0.03 - 0.14 - 0.39 |
+| tuned point flips | 0 - 0.04 - 0.17 | 0 - 0 - 0.19 |
+| refit: 0.1 of p moves the fitted octet by | +0.25 decade | +0.25 |
+| refit: 0.1 of q moves octet, W3 by | -0.25, -0.12 decade | -0.25, 0 |
+
+With the two masses free a fit exists for any delta (stated, not tested): 0.1 per unit of level is a quarter decade
+in a chosen mass. **What the repository has on the size:** only orbifold-point numbers. (p, q) computed there:
+551D40AD725A (-0.030, -0.043), B565D9970A05 (+0.013, -0.032), C14C91A0588D (-0.011, -0.007), content 28
+(+0.037, +0.061). The whole threshold per unit of level is 0.35 to 0.61. Nothing bounds the change when the vevs
+are on (sum of |vev|^2 = 1.0, so "second order in the vevs" is not small by itself). If the correction is of the
+size of the whole orbifold threshold, 0.5, it would flip the fitted verdict and the line-point verdict, and not
+the unfitted one with m_S from the proton.
+
+## 7. Structural or drawn, and the finding of 551d-structure
+
+**Structural** (selection rules and charges only; should survive the string coefficients):
+- octet and W3 have the same list of mass monomials to degree 10; b is the only one without (62,0), (0,0), (23,.);
+- hence, wherever those fields are off, the ratio is one number and the reachable set is a line of slope 1;
+- the one-loop relation of section 1 (the requirement is a ratio that grows a third of a decade per decade of m_S);
+- (62,0) is tied to (9,0) by the cubic term with (120,0), whose coefficient is exact.
+
+**Depends on the drawn coefficients:** that the stored point is a zero at all; the flat directions and their number;
+every path, every certified point and all numbers of sections 3 to 6; the value of the ratio (the draw of the two
+coefficients of b); the existence and the tuning of the points of section 4.
+
+**Their finding against this map, by selection rules only (no descent, no search).** None of the seven mass
+monomials to 5 vevs contains (112,0) or (69,0); to degree 10, (112,0) appears in 6 terms of degree 9 and 6 of
+degree 10, (69,0) in 2 of degree 9. So switching either off leaves a, b and the line as they are. Their second
+finding is the one that matters here: the degree-8 monomial A = (3,0)(35,1)(48,0)(61,1)(64,0)(111,0)(113,0)(123,0)
+must lose one of its eight fields, and four of them are exactly the fields of b. If one of those four goes, the
+octet and W3 lose their mass together at this order (the ratio statement is untouched, the scale is not). The
+route by (48,0) of section 3 is that case taken partly: (48,0) at 1e-3.
+
+**Rerun on the point of 551d-real:** one command, `python s551d_unify.py all CERT DIR THR PREFIX N`, with CERT a
+certificate in the format of `chosen_551d_cert_*.json.gz` (point and coefficients of W in one file) and DIR the
+tables that `s551d_second.py fields|w|tensors` and `s551d_checks.py terms` build from the same CERT. It checks the
+positions of the seven named fields by name and stops if the order differs. If (62,0) is on at the new point, or one
+of the four fields of b is off, sections 2 to 4 change in kind and the routes (hard-wired to b and (120,0)) must be
+rewritten.
+
+## 8. The count, three things apart
+
+| | stored point, base reading | best line point (this report) | tuned point (this report) |
+|---|---|---|---|
+| numbers used to select the point on the flat set | 22 real directions of their descent (their count; mine: 14 complex flat directions) | the same, plus 1 real (|b|) | the same, plus 2 complex, one tuned to 1e-7 to 1e-9 |
+| masses put in by hand, outside what the vacuum gives | 2 (octet, W3), 6 and 12 decades from the generated ones | 0 | 0 |
+| other chosen numbers | 3 (string coupling, m_S, electroweak adjustment) | 3 | 3 |
+| light states left out of the score | W3 at 1 to 18 TeV (collider bounds not tested beyond the 1 TeV floor); extra pairs at 1e11 to 1e12 GeV counted in the running | octet and W3 at 1e14 GeV: none light | W3 at 1 to 4 TeV; d pairs without mass (excluded unless a higher order lifts them) |
+| reproduced of the 13 | 11 in 34 % / 20 % of draws | 2 structural + 5 or 6 of items 3 to 12 if the forces are read with m_S from the proton; the forces item passes only with m_S at 2.5 TeV, where dimension 5 fails | 2 + 1 to 4 |
+
+The line of the ranking for 551D40AD725A stays "5 chosen against 11 of 13", with this added: of the 5, two are
+masses that the stored vacuum does not generate; with them removed the forces item fails (miss 1.4 or 4.4).
+
+## Status of each statement
+
+| ID | statement | status |
+|---|---|---|
+| R7766 | The three couplings fix log10(M_octet / M_W3) = -(2 pi / 3 ln 10)(D_1 + D_2) of the rest: 0.9 at m_S = 1e3.4 GeV to 3.6 at 1e11.8; target region 3.5 to 6.75 decades with m_S from proton dimension 5, 0 to 6.75 with m_S free | one loop: symbolic; region: numerical, two loops, thresholds of the orbifold point |
+| R7767 | Octet and W3 of 551D40AD725A have identical lists of mass monomials to degree 10 (106), one of them without (62,0), (0,0), (23,.); the exact degree-4 coefficients are equal | numerical count, complete rules, second code only; structural |
+| R7768 | Stored point: 14 complex flat directions; (62,0), (0,0), (23,1), (23,2) have none; on that branch M_W3 / M_octet is constant, the reachable set is a line of slope 1, swept 12 decades by certified zeros | numerical, drawn W, stored vacuum |
+| R7769 | The line misses the target by 2.4 decades with m_S from the proton (best miss 1.33) and touches it with m_S free (0.33 at 4e13 GeV, m_S 2.5 TeV) | numerical, 20 draws per law |
+| R7770 | Best line point (by the vev of (48,0)): forces pass with nothing chosen in 90 % / 65 % of draws only with m_S at 2.5 TeV; with m_S from the proton the miss is 3.3; no draw has items 3 to 12 together (at most 7 of 9) | numerical, certified zeros, drawn W |
+| R7771 | Lowering b breaks first the up hierarchy (up/top 2e-9) and proton dimension 6 (passes in 10 to 20 %) | numerical, statistical |
+| R7772 | With (120,0) off, (62,0) can be on; certified zeros with exactly the fitted octet and W3 masses in 11 of 20 / 6 of 20 draws, with a cancellation of 1e7 to 1e9, a massless d pair and 1 to 4 of 9 items | numerical, drawn W; needs unequal coefficients of b |
+| R7773 | Three residuals: nothing refitted 1.38 / 1.48 (m_S free), 4.4 / 4.5 (m_S from the proton); fitted 0.04 to 0.05; best reachable 0.40 (m_S free), 3.3 (m_S from the proton) | numerical |
+| R7774 | A differential threshold flips the fitted verdict from 0.27 per unit of level, the unfitted one from 0.66 (m_S free) or above 1.5; orbifold-point differences in the class are at most 0.06; nothing bounds it at the vacuum | numerical; the last clause is a statement of absence |
+| R7775 | Idea: the octet and W3 coefficients are equal at every order (same charges up to the root), so the ratio is exactly 1 at the string scale | conjecture; one coefficient pair checked |
+
+No statement is proved in Lean. The formula of the thresholds and of M_s: literature (hep-th/9205070), through the
+base reports, not reopened.
+
+## What is not shown
+
+- Everything is on the drawn W and the stored vacuum (label at the top). The point of 551d-real is not used.
+- One code for the new part (zero set, paths, maps); the checks at the points are the second code of the base.
+- The reachable set was searched along b, a and five routes, not over all 14 flat directions with every pair mass
+  free: a combination of other light pairs (a lighter Q or L, section 1) that moves the required ratio toward 1
+  with m_S from the proton was not looked for. That is the one place where "not reached" could still change.
+- Deviations from the criteria: (i) the free sampling does not give a region but confirms the line (one walk of
+  240 leaves it); (ii) the directed search was not "two more equations toward T" from the stored point, because
+  (62,0) has no flat direction there: it became the line points and, separately, the tuned point; (iii) "reached"
+  was not attained with m_S from the proton, and with m_S free it is reported as such, not counted as reached;
+  (iv) at the line points other than the best one of each draw the neutral states were counted in double precision.
+- Running of the pair masses between the string scale and their own scale is not included (as in the base); it
+  would move octet / W3 by a factor of order one, not by 1e3.
+- 20 draws per law: shares have an error of about 0.1.
+- Tuned points: found in 17 of 40 draws; the failures are of the path-following, not proofs of absence.
+- The m_S grid ends at 1e11.8 GeV; where dimension 5 asks more, the forces with that m_S are not evaluated.
+- Coordinator's warnings: 551D40AD725A has 4 hidden positive roots and none carries hypercharge, so
+  `s551d_second.Full` is not too strict here (`s551d_unify_local.json`); massless neutral states at the best line
+  point and at the tuned point of every draw are counted in 40 digits.
+
+## How to check this from outside
+
+```
+export OPENBLAS_NUM_THREADS=1 PYTHONPATH=src; cd agents/opus-5.5-high/scripts; D=../data; B=$D/chosen_551d_cert_degree7_best.json.gz; mkdir out
+git checkout origin/opus-5.5-high/551d-chosen -- $B $D/chosen_551d_quartic.json     # @ 4dedf6a1; not copied into this branch
+python s551d_second.py fields $B out; python s551d_second.py w $B out; python s551d_second.py tensors $B out; python s551d_checks.py terms $B out   # 3 min
+python s551d_unify.py local  $B out $D/s551d_unify_local.json                       # seconds: flat directions, mass monomials
+python s551d_unify.py target out $D/s551d_thresholds.json $D/s551d_unify_target.json  # 1 min: control 1.458 / 1.361, relation, region
+python s551d_unify.py reach  $B out $D/s551d_unify_reach.json                       # 3 min: sampling, b down 12 decades, (62,0)
+python s551d_unify.py joint  $B out $D/s551d_thresholds.json $D/s551d_unify_joint.json 20   # 50 min: line points, tuned points, all checks
+python s551d_unify.py delta  out $D/s551d_thresholds.json $D/s551d_unify_joint.json $D/s551d_unify_delta.json   # 1 min
+```
+
+The shortest check needs no code of mine: list the mass terms of the octet and of W3 in any term table of the
+content and see that they are the same monomials, with b = (3,0)(35,1)(48,0)(111,0) the only one on at the stored
+point; then the table of section 1 (one-loop b coefficients 3 for the octet and 2 for W3) gives D_1 + D_2 by hand.
+
+Checks run: the commands above and `ruff check scripts/s551d_unify.py` (passes). No pytest, no Lean.
+
+## Exact next step
+
+1. Rerun `all` on the point that 551d-real stores, after checking which of the four fields of b it keeps.
+2. Decide R7775: compute the degree-6 coefficient of b for the octet and for W3 (six points, two twisted fields at
+   most, within reach of the machinery that did degree 5). If equal, the ratio is 1 and section 4 is closed.
+3. Search the flat set for the other lever of section 1: a Q or L pair light enough to bring the required ratio
+   to 1 with m_S from the proton, with the floors and dimension 6 imposed.
+
+---
 
 ## Criteria, fixed before computing
 

@@ -10,6 +10,7 @@ Running, pair masses, proton and neutrino code are those of s551d_checks.py / s5
   reach  CERT DIR OUT.json            free sampling of the zero set and directed paths (the monomials a and b)
   joint  CERT DIR THR.json OUT.json N per draw: the point tuned on the zero set, all checks there, three residuals
   delta  DIR THR.json JOINT.json OUT  sensitivity to a differential threshold
+  all    CERT DIR THR.json PREFIX N   the five steps on any stored certificate (point and W coefficients), results in PREFIX_*.json
 DIR is the folder of s551d_second.py / s551d_checks.py. Stops above 190 MB of private bytes (b565_second_terms.guard).
 """
 
@@ -854,5 +855,17 @@ def delta(out, thr, joint_path, dest):
     print(json.dumps({k: (v if k != "laws" else {a: {c: d for c, d in b.items() if c != "rows"} for a, b in v.items()}) for k, v in res.items()}, indent=1))
 
 
+def everything(cert_path, out, thr, prefix, draws="20"):
+    """The whole chain on a stored certificate (point and coefficients of W in one file, the format of chosen_551d_cert_*.json.gz). DIR must hold the tables that
+    s551d_second.py (fields, w, tensors) and s551d_checks.py (terms) build from the same certificate. The positions of x29, x42, the four fields of b and (120, 0) are checked by name."""
+    nm = [f["name"] for f in bt.load_cert(cert_path)["fields"]]
+    assert [nm[i] for i in (I29, I42, *IB, I120)] == ["(62, 0)", "(91, 0)", "(3, 0)", "(35, 1)", "(48, 0)", "(111, 0)", "(120, 0)"], "another field order: set I29, I42, IB, I120"
+    local(cert_path, out, prefix + "_local.json")
+    target(out, thr, prefix + "_target.json")
+    reach(cert_path, out, prefix + "_reach.json")
+    joint(cert_path, out, thr, prefix + "_joint.json", draws)
+    delta(out, thr, prefix + "_joint.json", prefix + "_delta.json")
+
+
 if __name__ == "__main__":
-    {"local": local, "reach": reach, "target": target, "joint": joint, "delta": delta}[sys.argv[1]](*sys.argv[2:])
+    {"local": local, "reach": reach, "target": target, "joint": joint, "delta": delta, "all": everything}[sys.argv[1]](*sys.argv[2:])

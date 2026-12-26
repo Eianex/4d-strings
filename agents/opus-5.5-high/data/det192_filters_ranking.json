@@ -1,0 +1,10332 @@
+[
+{
+"entry": 129,
+"name": "28:666",
+"group": "A1 A1 A1 A1 A2 A2 A2 A2 A2",
+"class": 3,
+"best": {
+"class": "triality",
+"N": 0,
+"cubic top": true,
+"D": [
+54,
+1.668164520872464e-24,
+12,
+0.017567050529301197
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"(1, 1, 0, 0)": 1
+},
+"vevs of QQQL, uude": [
+"forbidden",
+"forbidden"
+],
+"chi": [
+[
+3,
+[
+0,
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+0,
+0,
+1,
+1,
+0,
+0,
+0,
+1,
+0,
+1,
+1,
+2,
+1,
+2,
+0,
+1
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+2
+],
+"d": [
+1
+],
+"L": [
+2
+],
+"e": [
+2
+],
+"Hu": [
+1
+],
+"Hd": [
+2
+]
+}
+},
+"W -> -W isometry": true,
+"parities": 416,
+"order 3": {
+"triality": 12,
+"B+L-2Y": 240
+},
+"table 3": {
+"B+L-2Y; N 21; D no (exact); U(1) left 1": 48,
+"B+L-2Y; N 3; D no (exact); U(1) left 1": 144,
+"B+L-2Y; N 3; D yes; U(1) left 2": 48,
+"triality; N 0; D no (exact); U(1) left 1": 4,
+"triality; N 0; D yes; U(1) left 1": 8
+}
+},
+{
+"entry": 174,
+"name": "31:773",
+"group": "A1 A1 A2 A2 A2 A2 A2",
+"class": 3,
+"best": {
+"class": "triality",
+"N": 0,
+"cubic top": false,
+"D": [
+55,
+1.0299478504710843e-24,
+12,
+0.006559408195016371
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+1,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"e": 2,
+"d": 2
+},
+"vevs of QQQL, uude": [
+"forbidden",
+"forbidden"
+],
+"chi": [
+[
+3,
+[
+0,
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+0,
+2,
+1,
+0,
+2,
+0,
+0,
+0,
+2,
+1,
+1,
+1,
+2,
+1,
+1,
+1
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+2
+],
+"d": [
+1
+],
+"L": [
+2
+],
+"e": [
+2
+],
+"Hu": [
+1
+],
+"Hd": [
+2
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 512,
+"order 3": {
+"triality": 108
+},
+"table 3": {
+"not looked at": 64,
+"triality; N 0; D yes; U(1) left 1": 20,
+"triality; N 0; D yes; U(1) left 2": 12,
+"triality; N 0; D yes; U(1) left 3": 12
+}
+},
+{
+"entry": 75,
+"name": "27:114",
+"group": "A1 A1 A2 A2 A5 A5",
+"class": 2,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+90,
+2.317253313117887e-25,
+12,
+0.000200423028203006
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+3,
+2
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+1,
+1,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+1,
+0,
+1,
+0,
+1,
+0,
+1
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": true,
+"parities": 684,
+"order 3": {
+"triality": 28
+},
+"table 3": {
+"triality; N 0; D no (exact); U(1) left 2": 24,
+"triality; N 0; D yes; U(1) left 4": 4
+}
+},
+{
+"entry": 46,
+"name": "26:1055",
+"group": "A1 A1 A1 A1 A1 A2 A2 A2 A2",
+"class": 2,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+65,
+4.1855422186584484e-24,
+12,
+0.0009467012425803282
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"u": 1,
+"(1, 1, 0, 0)": 1
+},
+"vevs of QQQL, uude": [
+4,
+4
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+1,
+0,
+1,
+0,
+0,
+1,
+0,
+0,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 424,
+"order 3": {
+"B+L-2Y": 18
+},
+"table 3": {
+"B+L-2Y; N -6; D yes; U(1) left 1": 4,
+"B+L-2Y; N 12; D yes; U(1) left 1": 2,
+"B+L-2Y; N 3; D no (exact); U(1) left 1": 12
+}
+},
+{
+"entry": 40,
+"name": "26:81",
+"group": "A1 A1 A1 A1 A2 A2 A2 A5 A5",
+"class": 2,
+"best": null,
+"W -> -W isometry": true,
+"parities": 290,
+"order 3": {
+"B+L-2Y": 12,
+"triality": 12
+},
+"table 3": {
+"B+L-2Y; N -78; D yes; U(1) left 6": 12,
+"triality; N 0; D yes; U(1) left 4": 12
+}
+},
+{
+"entry": 56,
+"name": "26:1064",
+"group": "A1 A1 A1 A2 A2 A2 A2 A2",
+"class": 2,
+"best": null,
+"W -> -W isometry": false,
+"parities": 146,
+"order 3": {
+"B+L-2Y": 84
+},
+"table 3": {
+"B+L-2Y; N 3; D no (exact); U(1) left 5": 8,
+"B+L-2Y; N 3; D yes; U(1) left 4": 76
+}
+},
+{
+"entry": 67,
+"name": "26:1067",
+"group": "A1 A1 A1 A1 A2 A2 A2 A2 A2",
+"class": 2,
+"best": null,
+"W -> -W isometry": false,
+"parities": 164,
+"order 3": {
+"B+L-2Y": 108,
+"triality": 54
+},
+"table 3": {
+"B+L-2Y; N 12; D yes; U(1) left 2": 24,
+"B+L-2Y; N 3; D yes; U(1) left 3": 60,
+"B+L-2Y; N 3; D yes; U(1) left 4": 12,
+"B+L-2Y; N 3; D yes; U(1) left 5": 12,
+"triality; N 0; D yes; U(1) left 2": 12,
+"triality; N 0; D yes; U(1) left 3": 30,
+"triality; N 0; D yes; U(1) left 4": 6,
+"triality; N 0; D yes; U(1) left 5": 6
+}
+},
+{
+"entry": 70,
+"name": "26:1068",
+"group": "A1 A1 A1 A2 A2 A2 A2 A3",
+"class": 2,
+"best": null,
+"W -> -W isometry": false,
+"parities": 252,
+"order 3": {
+"B+L-2Y": 228
+},
+"table 3": {
+"B+L-2Y; N -6; D no (exact); U(1) left 2": 24,
+"B+L-2Y; N 12; D no (exact); U(1) left 2": 4,
+"B+L-2Y; N 3; D no (exact); U(1) left 2": 96,
+"B+L-2Y; N 3; D no (exact); U(1) left 3": 8,
+"B+L-2Y; N 3; D yes; U(1) left 4": 96
+}
+},
+{
+"entry": 128,
+"name": "28:666",
+"group": "A1 A1 A1 A1 A2 A2 A2 A2 A2",
+"class": 2,
+"best": null,
+"W -> -W isometry": true,
+"parities": 76,
+"order 3": {
+"triality": 148,
+"B+L-2Y": 96
+},
+"table 3": {
+"B+L-2Y; N 3; D yes; U(1) left 3": 48,
+"B+L-2Y; N 3; D yes; U(1) left 7": 24,
+"B+L-2Y; N 3; D yes; U(1) left 8": 24,
+"triality; N 0; D no (exact); U(1) left 2": 4,
+"triality; N 0; D yes; U(1) left 2": 48,
+"triality; N 0; D yes; U(1) left 8": 96
+}
+},
+{
+"entry": 163,
+"name": "30:480",
+"group": "A1 A1 A1 A1 A1 A2 A2 A2 A2",
+"class": 2,
+"best": null,
+"W -> -W isometry": true,
+"parities": 110,
+"order 3": {
+"triality": 48,
+"B+L-2Y": 24
+},
+"table 3": {
+"B+L-2Y; N 3; D yes; U(1) left 7": 16,
+"B+L-2Y; N 3; D yes; U(1) left 9": 8,
+"triality; N 0; D yes; U(1) left 3": 8,
+"triality; N 0; D yes; U(1) left 8": 32,
+"triality; N 0; D yes; U(1) left 9": 8
+}
+},
+{
+"entry": 231,
+"name": "33:194",
+"group": "A1 A1 A2 A2 A2 A2 A5",
+"class": 2,
+"best": null,
+"W -> -W isometry": false,
+"parities": 124,
+"order 3": {
+"triality": 4,
+"B+L-2Y": 40
+},
+"table 3": {
+"B+L-2Y; N -6; D yes; U(1) left 9": 40,
+"triality; N 0; D yes; U(1) left 2": 4
+}
+},
+{
+"entry": 232,
+"name": "33:194",
+"group": "A1 A1 A2 A2 A2 A2 A5",
+"class": 2,
+"best": null,
+"W -> -W isometry": false,
+"parities": 144,
+"order 3": {
+"B+L-2Y": 120,
+"triality": 6
+},
+"table 3": {
+"B+L-2Y; N -6; D yes; U(1) left 9": 40,
+"B+L-2Y; N 3; D yes; U(1) left 7": 80,
+"triality; N 0; D yes; U(1) left 7": 4,
+"triality; N 0; D yes; U(1) left 9": 2
+}
+},
+{
+"entry": 254,
+"name": "33:1054",
+"group": "A1 A1 A1 A2 A2 A2 A2 A4",
+"class": 2,
+"best": null,
+"W -> -W isometry": false,
+"parities": 96,
+"order 3": {
+"B+L-2Y": 324
+},
+"table 3": {
+"B+L-2Y; N -6; D yes; U(1) left 9": 324
+}
+},
+{
+"entry": 278,
+"name": "36:4193",
+"group": "A1 A1 A1 A1 A2 A2 A2 A2 A2",
+"class": 2,
+"best": null,
+"W -> -W isometry": false,
+"parities": 76,
+"order 3": {
+"B+L-2Y": 96,
+"triality": 148
+},
+"table 3": {
+"B+L-2Y; N 3; D yes; U(1) left 3": 48,
+"B+L-2Y; N 3; D yes; U(1) left 7": 24,
+"B+L-2Y; N 3; D yes; U(1) left 8": 24,
+"triality; N 0; D no (exact); U(1) left 2": 4,
+"triality; N 0; D yes; U(1) left 2": 48,
+"triality; N 0; D yes; U(1) left 8": 96
+}
+},
+{
+"entry": 173,
+"name": "31:773",
+"group": "A1 A1 A2 A2 A2 A2 A2",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": true,
+"D": [
+95,
+2.343835454701858e-25,
+12,
+0.0013906309587114719
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+">4",
+">4"
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+1,
+1,
+1,
+1,
+0,
+1,
+0,
+1,
+0,
+0,
+1,
+1,
+1,
+0,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 336,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 214,
+"name": "32:361",
+"group": "A1 A2 A2 A3 A3 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": true,
+"D": [
+79,
+1.0404726216034258e-24,
+12,
+0.011958555082956105
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+">4",
+">4"
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+1,
+1,
+0,
+0,
+1,
+0,
+1,
+0,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 464,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 240,
+"name": "33:247",
+"group": "A1 A1 A2 A2 A2 A2 A3 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": true,
+"D": [
+78,
+1.772131970325169e-25,
+12,
+0.00794507617970044
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+">4",
+">4"
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+1,
+1,
+0,
+1,
+1,
+1,
+1,
+0,
+0,
+0,
+1,
+1,
+1,
+0,
+0,
+1
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+1
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+1
+],
+"e": [
+1
+],
+"Hu": [
+0
+],
+"Hd": [
+0
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 144,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 178,
+"name": "31:792",
+"group": "A1 A2 A2 A2 A2 A2",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+87,
+2.1131667550144077e-25,
+12,
+0.00288921938664234
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+">4",
+">4"
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+1,
+0,
+1
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 274,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 184,
+"name": "31:872",
+"group": "A2 A2 A2 A2 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+83,
+3.020946043256796e-25,
+12,
+0.013770511018368833
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+">4",
+">4"
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+1,
+0,
+0,
+0,
+1,
+0,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 288,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 198,
+"name": "31:1428",
+"group": "A2 A2 A2 A2 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+83,
+2.1533104200403807e-25,
+12,
+0.000896857188531063
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+">4",
+">4"
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+1,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 288,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 206,
+"name": "31:2083",
+"group": "A1 A1 A1 A1 A1 A2 A2 A4",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+84,
+3.4005124796013726e-25,
+12,
+0.0031445058647025788
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+">4",
+">4"
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+1,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+1,
+0,
+1,
+1,
+0,
+0,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 1056,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 212,
+"name": "32:361",
+"group": "A1 A2 A2 A3 A3 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+77,
+9.648894077969766e-24,
+12,
+0.001251178243402643
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+">4",
+">4"
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+1,
+1,
+0,
+1,
+1,
+0,
+1,
+1,
+0,
+1,
+0,
+1,
+0,
+0,
+1
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 284,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 217,
+"name": "32:703",
+"group": "A1 A2 A2 A3 A3 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+77,
+1.2821399734623708e-24,
+12,
+0.01189846302177187
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+">4",
+">4"
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+1,
+1,
+1,
+1,
+1,
+0,
+1,
+1,
+0,
+1,
+1,
+1,
+0,
+1,
+1
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 284,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 242,
+"name": "33:798",
+"group": "A1 A1 A1 A1 A2 A2 A2 A2",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+80,
+1.4785917373158263e-24,
+12,
+0.009684892867960952
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+">4",
+">4"
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+1,
+1,
+0,
+0,
+1,
+0,
+1,
+1,
+0,
+0,
+0,
+1,
+0,
+0,
+1
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 312,
+"order 3": {
+"B+L-2Y": 12
+},
+"table 3": {
+"B+L-2Y; N -15; D no (exact); U(1) left 1": 8,
+"B+L-2Y; N -6; D no (exact); U(1) left 2": 4
+}
+},
+{
+"entry": 257,
+"name": "33:1844",
+"group": "A1 A1 A1 A1 A1 A1 A1 A2 A2 A2",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": true,
+"D": [
+81,
+6.293374160359391e-25,
+12,
+0.0023484108138617107
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+4,
+4
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+0,
+1,
+1,
+1,
+1,
+0,
+1,
+0,
+1,
+0,
+0,
+0,
+0,
+1,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 116,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 26,
+"name": "25:381",
+"group": "A1 A1 A1 A1 A2 A2 A2 A2 A2 A2 A2",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+66,
+7.063332872624733e-25,
+12,
+0.010973970444560142
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+4,
+4
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+0,
+0,
+1,
+0,
+1,
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": true,
+"parities": 1664,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 181,
+"name": "31:868",
+"group": "A1 A2 A2 A2 A2 A2",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+77,
+1.933492535255506e-24,
+12,
+0.001207871390596505
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+">4",
+4
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+1,
+0,
+0,
+1,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 268,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 205,
+"name": "31:2083",
+"group": "A1 A1 A1 A1 A1 A2 A2 A4",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+81,
+9.572303018134013e-25,
+12,
+0.008271760071102037
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+">4",
+4
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+1,
+0,
+0,
+1,
+0,
+1,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 1088,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 3,
+"name": "25:236",
+"group": "A1 A2 A3 A3 A3 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+79,
+1.069650452196494e-24,
+12,
+0.005320031845000972
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+4,
+3
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+1,
+0,
+1,
+1,
+1,
+1,
+0,
+1,
+1,
+0,
+1,
+0,
+1,
+0,
+0,
+1
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 624,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 64,
+"name": "26:1067",
+"group": "A1 A1 A1 A1 A2 A2 A2 A2 A2",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+65,
+1.0062209535510331e-25,
+12,
+0.013841899082880785
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+3,
+3
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+1,
+0,
+0,
+1,
+0,
+1,
+0,
+0,
+1,
+0,
+1,
+1,
+0,
+0,
+0,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 80,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 177,
+"name": "31:792",
+"group": "A1 A2 A2 A2 A2 A2",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+77,
+2.166677285893362e-25,
+12,
+0.030072100772625284
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+4,
+3
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+1,
+1,
+0,
+1,
+0,
+0,
+1,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+0,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 384,
+"order 3": {
+"B+L-2Y": 6
+},
+"table 3": {
+"B+L-2Y; N -6; D no (exact); U(1) left 1": 4,
+"B+L-2Y; N 21; D no (exact); U(1) left 1": 2
+}
+},
+{
+"entry": 182,
+"name": "31:868",
+"group": "A1 A2 A2 A2 A2 A2",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+89,
+1.3294782154236183e-25,
+12,
+0.0009824361144562617
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+">4",
+3
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+1,
+1,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+0,
+1,
+1,
+1
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 444,
+"order 3": {
+"B+L-2Y": 18
+},
+"table 3": {
+"B+L-2Y; N -6; D no (exact); U(1) left 1": 6,
+"B+L-2Y; N 21; D no (exact); U(1) left 1": 6,
+"B+L-2Y; N 3; D no (exact); U(1) left 1": 6
+}
+},
+{
+"entry": 187,
+"name": "31:895",
+"group": "A1 A2 A2 A2 A2 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+71,
+2.907419590190149e-25,
+12,
+0.0023263988845277275
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+">4",
+3
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+1,
+1,
+0,
+1,
+0,
+0,
+0,
+1,
+1,
+1,
+1,
+1,
+0,
+0,
+1,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 176,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 191,
+"name": "31:1058",
+"group": "A2 A2 A2 A2 A4",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+81,
+1.839949966736443e-25,
+12,
+0.006515051471044082
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+">4",
+3
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+1,
+0,
+1,
+0,
+1,
+0,
+0,
+0,
+1,
+1,
+1,
+0,
+0,
+0,
+1,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 544,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 196,
+"name": "31:1075",
+"group": "A2 A2 A2 A2 A4",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+81,
+1.611577371558122e-25,
+12,
+0.0006886813531689148
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+">4",
+3
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+1,
+0,
+1,
+0,
+0,
+1,
+0,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 544,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 201,
+"name": "31:1446",
+"group": "A1 A2 A2 A2 A2 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+71,
+1.7108259650249968e-25,
+12,
+0.004115548201793061
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+">4",
+3
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+0,
+1,
+1,
+0,
+1,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+1,
+0,
+1
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 176,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 6,
+"name": "25:242",
+"group": "A3 A3 A3 A3 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": true,
+"D": [
+71,
+2.426815469289888e-25,
+12,
+0.03894709808506975
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+4,
+2
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+1,
+0,
+1,
+0,
+0,
+1,
+0,
+0,
+0,
+1,
+1,
+0,
+0,
+0,
+0,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 320,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 131,
+"name": "28:681",
+"group": "A1 A1 A1 A2 A2 A2 A2 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": true,
+"D": [
+52,
+3.324075256210983e-24,
+12,
+0.006559611805597997
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+3,
+2
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+1,
+1,
+0,
+1,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+1,
+0,
+1,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 592,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 188,
+"name": "31:1057",
+"group": "A2 A2 A2 A2 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+69,
+6.313244129932862e-25,
+12,
+0.005049877138103966
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+4,
+2
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+1,
+1,
+1,
+1,
+1,
+0,
+0,
+1,
+0,
+0,
+0,
+1,
+1,
+0,
+1,
+1
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 552,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 204,
+"name": "31:1685",
+"group": "A2 A2 A2 A2 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+69,
+3.62261467643243e-24,
+12,
+0.002575200519287914
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+4,
+2
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+1,
+0,
+1,
+1,
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+1,
+0,
+1
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 552,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 140,
+"name": "29:273",
+"group": "A1 A1 A1 A1 A2 A2 A3 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": true,
+"D": [
+66,
+8.572103474225067e-25,
+12,
+0.0015913179460714522
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+1,
+">4"
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+1,
+1,
+1,
+1,
+1,
+1,
+1,
+1,
+0,
+0,
+1,
+0,
+0,
+1,
+0,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+1
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+1
+],
+"e": [
+1
+],
+"Hu": [
+0
+],
+"Hd": [
+0
+]
+}
+},
+"W -> -W isometry": true,
+"parities": 184,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 172,
+"name": "31:773",
+"group": "A1 A1 A2 A2 A2 A2 A2",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": true,
+"D": [
+77,
+1.9918945097252122e-24,
+12,
+0.0020104117155536087
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+3,
+1
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+0,
+0,
+1,
+1,
+1,
+0,
+1,
+1,
+0,
+1,
+0,
+0,
+1,
+0,
+1
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 316,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 211,
+"name": "32:361",
+"group": "A1 A2 A2 A3 A3 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": true,
+"D": [
+83,
+1.7684764548874727e-26,
+12,
+0.017051198167679256
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+3,
+1
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+0,
+0,
+1,
+1,
+0,
+0,
+0,
+1,
+1,
+1,
+1,
+1,
+1,
+0,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 416,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 256,
+"name": "33:1844",
+"group": "A1 A1 A1 A1 A1 A1 A1 A2 A2 A2",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": true,
+"D": [
+67,
+1.44548968965434e-25,
+12,
+0.008979755076176078
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+1,
+4
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+1,
+0,
+1,
+1,
+0,
+1,
+1,
+0,
+1,
+0,
+0,
+1,
+1,
+0,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 496,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 39,
+"name": "26:80",
+"group": "A1 A1 A1 A1 A1 A1 A2 A5 A5",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": true,
+"D": [
+92,
+1.3823602991055393e-25,
+12,
+0.01874574647952844
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"(1, 1, 0, 0)": 1
+},
+"vevs of QQQL, uude": [
+">4",
+">4"
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+1,
+0,
+0,
+0,
+0,
+1,
+1,
+0,
+1
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 464,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 23,
+"name": "25:354",
+"group": "A1 A2 A2 A3 A4 A4",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+99,
+1.2442674327903663e-24,
+12,
+0.0021436598540201905
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"(1, 1, 0, 0)": 1
+},
+"vevs of QQQL, uude": [
+">4",
+">4"
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+1,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 96,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 32,
+"name": "25:386",
+"group": "A1 A1 A1 A1 A1 A1 A2 A2 A2 A2 A2",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+55,
+1.5159675336889397e-25,
+12,
+0.012454316760319483
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"L": 1
+},
+"vevs of QQQL, uude": [
+">4",
+4
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+1,
+1,
+0,
+0,
+0,
+0,
+1,
+1,
+0,
+1,
+0,
+0,
+1,
+0,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 496,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 19,
+"name": "25:338",
+"group": "A2 A2 A2 A2 A4 A4",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+78,
+3.855035743405352e-25,
+12,
+0.0015016157334446572
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"d": 1
+},
+"vevs of QQQL, uude": [
+3,
+3
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+1,
+1,
+0,
+1,
+1,
+0,
+0,
+0,
+1,
+1,
+0,
+1,
+1,
+1,
+1
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 56,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 166,
+"name": "31:142",
+"group": "A1 A2 A2 A2 A3 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+79,
+9.753752564141874e-26,
+12,
+0.026579425961550395
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"Q": 1
+},
+"vevs of QQQL, uude": [
+3,
+4
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+1,
+1,
+1,
+1,
+0,
+1,
+0,
+0,
+1,
+1,
+0,
+1,
+1,
+1,
+0,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 420,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 4,
+"name": "25:236",
+"group": "A1 A2 A3 A3 A3 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": true,
+"D": [
+69,
+5.63570956106306e-26,
+12,
+0.04020819962527792
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"Q": 1
+},
+"vevs of QQQL, uude": [
+4,
+2
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+1,
+1,
+1,
+0,
+1,
+1,
+1,
+1,
+0,
+1,
+1,
+0,
+0,
+1,
+0,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 320,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 130,
+"name": "28:671",
+"group": "A1 A1 A1 A1 A2 A2 A2 A2 A2",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": true,
+"D": [
+62,
+1.6511239981534849e-24,
+12,
+0.0019054608560217295
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"(0, 0, 2, 0)": 1
+},
+"vevs of QQQL, uude": [
+2,
+2
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+1,
+1,
+1,
+1,
+0,
+1,
+0,
+1,
+0,
+0,
+0,
+1,
+1,
+0,
+0,
+1
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": true,
+"parities": 52,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 259,
+"name": "33:2004",
+"group": "A1 A1 A1 A1 A1 A2 A2 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": true,
+"D": [
+65,
+1.036764409423702e-25,
+12,
+0.009937833032830428
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"(0, 0, 2, 0)": 1
+},
+"vevs of QQQL, uude": [
+2,
+3
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+0,
+1,
+0,
+1,
+0,
+1,
+1,
+0,
+1,
+0,
+0,
+1,
+0,
+0,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 190,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 22,
+"name": "25:353",
+"group": "A1 A2 A2 A3 A4 A4",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+92,
+1.796524600054518e-25,
+12,
+0.0010149736227053597
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"(1, 1, 0, 0)": 1
+},
+"vevs of QQQL, uude": [
+1,
+2
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+1,
+1,
+0,
+1,
+1,
+0,
+1,
+1,
+0,
+1,
+0,
+0,
+1,
+0,
+1
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 104,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 21,
+"name": "25:346",
+"group": "A1 A2 A2 A2 A4 A4",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+93,
+7.063006414487576e-25,
+12,
+0.01060771320024972
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"d": 2
+},
+"vevs of QQQL, uude": [
+">4",
+">4"
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+0,
+1,
+0,
+1,
+1,
+0,
+0,
+1,
+1,
+1,
+1,
+0,
+0,
+1,
+1
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 60,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 133,
+"name": "29:145",
+"group": "A1 A1 A1 A1 A2 A2 A3 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": true,
+"D": [
+62,
+5.288725077698352e-25,
+12,
+0.002856799427241891
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"d": 2
+},
+"vevs of QQQL, uude": [
+">4",
+3
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+1,
+1,
+1,
+1,
+0,
+1,
+1,
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+1
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": true,
+"parities": 104,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 103,
+"name": "28:555",
+"group": "A2 A2 A3 A3 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": true,
+"D": [
+66,
+1.2735210874225782e-24,
+12,
+0.0014634562353742252
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"Q": 1,
+"(1, 1, 0, 0)": 1
+},
+"vevs of QQQL, uude": [
+2,
+2
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+1,
+0,
+1,
+0,
+1,
+0,
+1,
+1,
+1,
+0,
+1,
+0,
+1,
+1,
+1,
+1
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 288,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 264,
+"name": "33:2056",
+"group": "A1 A1 A1 A1 A2 A2 A4",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": true,
+"D": [
+68,
+4.342161847585377e-25,
+12,
+0.0027609226605513184
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"L": 1,
+"(1, 1, 0, 0)": 1
+},
+"vevs of QQQL, uude": [
+4,
+2
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+1,
+0,
+0,
+0,
+1,
+0,
+1,
+1,
+1,
+0,
+0,
+0,
+1,
+1,
+1
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 272,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 265,
+"name": "33:2066",
+"group": "A1 A1 A1 A1 A2 A2 A4",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": true,
+"D": [
+68,
+5.658645743815301e-25,
+12,
+0.0009370431347649813
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"L": 1,
+"(1, 1, 0, 0)": 1
+},
+"vevs of QQQL, uude": [
+4,
+2
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+1,
+1,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+1,
+0,
+0,
+1,
+1,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 272,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 169,
+"name": "31:150",
+"group": "A1 A2 A2 A3 A3 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+83,
+1.0180701333692301e-24,
+12,
+0.020869634330665125
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"e": 1,
+"u": 1
+},
+"vevs of QQQL, uude": [
+3,
+2
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+1,
+1,
+0,
+1,
+0,
+0,
+1,
+0,
+1,
+0,
+0,
+0,
+0,
+1,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 336,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 25,
+"name": "25:381",
+"group": "A1 A1 A1 A1 A2 A2 A2 A2 A2 A2 A2",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+66,
+1.6938010414365238e-24,
+12,
+0.010660956838404739
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"(0, 0, 2, 0)": 3
+},
+"vevs of QQQL, uude": [
+4,
+3
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": true,
+"parities": 1664,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 215,
+"name": "32:361",
+"group": "A1 A2 A2 A3 A3 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": true,
+"D": [
+69,
+1.0842988214996946e-25,
+12,
+0.009484487651869497
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"d": 2,
+"(1, 0, 1, -5)": 1
+},
+"vevs of QQQL, uude": [
+3,
+2
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+0,
+1,
+0,
+1,
+1,
+0,
+1,
+1,
+1,
+1,
+0,
+0,
+0,
+0,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 280,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 218,
+"name": "32:703",
+"group": "A1 A2 A2 A3 A3 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": true,
+"D": [
+69,
+1.936403127509318e-25,
+12,
+0.006654317077918627
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"d": 2,
+"(1, 0, 1, -5)": 1
+},
+"vevs of QQQL, uude": [
+3,
+2
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+1,
+1,
+1,
+1,
+0,
+1,
+0,
+1,
+1,
+1,
+1,
+1,
+0,
+1,
+1,
+1
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 280,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 251,
+"name": "33:820",
+"group": "A1 A1 A1 A2 A2 A2 A2 A2",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": true,
+"D": [
+71,
+5.708296060943121e-25,
+12,
+0.0062677553470695535
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"d": 2,
+"(1, 1, 0, 0)": 2
+},
+"vevs of QQQL, uude": [
+2,
+2
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+1,
+0,
+1,
+1,
+1,
+1
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+1
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+1
+],
+"e": [
+1
+],
+"Hu": [
+0
+],
+"Hd": [
+0
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 252,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 246,
+"name": "33:811",
+"group": "A1 A1 A2 A2 A2 A2 A2 A2",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": true,
+"D": [
+78,
+1.0512443357323803e-25,
+12,
+0.08078094290328791
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"d": 2,
+"(1, 1, 0, 0)": 2
+},
+"vevs of QQQL, uude": [
+1,
+3
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+1,
+0,
+0,
+1,
+0,
+1,
+0,
+1,
+0,
+0,
+1,
+1,
+0,
+0,
+1
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 252,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 99,
+"name": "28:545",
+"group": "A2 A2 A3 A3 A4",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": true,
+"D": [
+73,
+4.702333616321473e-25,
+12,
+0.007561761552573407
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"d": 3,
+"Q": 1,
+"(1, 1, 0, 0)": 1
+},
+"vevs of QQQL, uude": [
+3,
+">4"
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+1,
+0,
+1,
+1,
+1,
+1,
+1,
+0,
+0,
+1,
+0,
+0,
+1,
+0,
+0,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 208,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 210,
+"name": "32:361",
+"group": "A1 A2 A2 A3 A3 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": true,
+"D": [
+65,
+3.086832657139359e-26,
+12,
+0.003651888517711864
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"e": 2,
+"d": 3
+},
+"vevs of QQQL, uude": [
+3,
+3
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+1,
+1,
+1,
+1,
+0,
+1,
+0,
+0,
+1,
+1,
+0,
+0,
+0,
+1,
+0,
+1
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 272,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 250,
+"name": "33:820",
+"group": "A1 A1 A1 A2 A2 A2 A2 A2",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": true,
+"D": [
+55,
+7.657141708377004e-26,
+12,
+0.024116222233333602
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+2,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+">4",
+">4"
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+1,
+0,
+1,
+0,
+0,
+0,
+1,
+1,
+0,
+0,
+0,
+0,
+1,
+0,
+1
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+1
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+1
+],
+"e": [
+1
+],
+"Hu": [
+0
+],
+"Hd": [
+0
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 80,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 252,
+"name": "33:847",
+"group": "A1 A1 A1 A2 A2 A2 A2 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+64,
+1.9900352120023846e-24,
+12,
+0.0013174883249632895
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+2,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+">4",
+3
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+1,
+0,
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+1
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+1
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+1
+],
+"e": [
+1
+],
+"Hu": [
+0
+],
+"Hd": [
+0
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 184,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 279,
+"name": "36:4221",
+"group": "A1 A1 A1 A2 A2 A2 A2 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+64,
+1.4191860845037361e-22,
+12,
+0.0003650561334066511
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+2,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+">4",
+3
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+1,
+1,
+1,
+0,
+1,
+0,
+0,
+1,
+0,
+0,
+0,
+1,
+0,
+1,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 184,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 258,
+"name": "33:1850",
+"group": "A1 A1 A1 A1 A1 A1 A1 A1 A2 A2 A2",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": true,
+"D": [
+83,
+1.1537990740893493e-25,
+12,
+0.01057275278610435
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+2,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+4,
+2
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+1,
+0,
+1,
+1,
+0,
+1,
+0,
+0,
+1,
+1,
+1,
+0,
+0,
+0,
+1,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 112,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 5,
+"name": "25:242",
+"group": "A3 A3 A3 A3 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+83,
+1.3588948307033606e-25,
+12,
+0.057241459656061436
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+2,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"e": 1
+},
+"vevs of QQQL, uude": [
+4,
+4
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+1,
+0,
+1,
+0,
+1,
+1,
+0,
+1,
+1,
+0,
+0,
+1,
+0,
+0,
+0,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 640,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 115,
+"name": "28:561",
+"group": "A1 A2 A2 A3 A3 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": true,
+"D": [
+60,
+1.2737221054669869e-23,
+12,
+0.0023291820074347034
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+2,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"Q": 1,
+"(1, 1, 0, 0)": 1
+},
+"vevs of QQQL, uude": [
+2,
+3
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+1,
+0,
+1,
+0,
+0,
+1,
+1,
+0,
+0,
+1,
+0,
+0,
+0,
+1,
+0,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 248,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 244,
+"name": "33:801",
+"group": "A1 A1 A1 A2 A2 A2 A2 A2",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+72,
+2.2255109695700893e-26,
+12,
+0.027241106318302347
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+2,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"u": 1,
+"d": 1,
+"Q": 1
+},
+"vevs of QQQL, uude": [
+">4",
+3
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+1,
+1,
+0,
+0,
+1,
+1,
+0,
+0,
+1,
+1,
+0,
+0,
+0,
+0,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 186,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 152,
+"name": "30:439",
+"group": "A1 A1 A2 A2 A2 A2 A4",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+65,
+1.5314560278548847e-25,
+12,
+0.01057594330237284
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+2,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"(0, 0, 2, 0)": 1,
+"u": 1,
+"d": 2
+},
+"vevs of QQQL, uude": [
+">4",
+">4"
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+1,
+0,
+0,
+0,
+1,
+0,
+0,
+1,
+0,
+0,
+0,
+1,
+0,
+0,
+1
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": true,
+"parities": 576,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 153,
+"name": "30:439",
+"group": "A1 A1 A2 A2 A2 A2 A4",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+75,
+1.447849584523311e-25,
+12,
+0.0017582672134152434
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+2,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"L": 1,
+"(0, 0, 2, 0)": 1,
+"u": 1,
+"d": 2
+},
+"vevs of QQQL, uude": [
+">4",
+">4"
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+1,
+1,
+1,
+0,
+0,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": true,
+"parities": 544,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 86,
+"name": "28:532",
+"group": "A2 A2 A3 A3 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+60,
+2.1231391850261876e-25,
+12,
+0.0005861569930930165
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+2,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"e": 1,
+"(0, 0, 2, 0)": 1,
+"d": 2,
+"Q": 1,
+"(1, 1, 0, 0)": 1
+},
+"vevs of QQQL, uude": [
+">4",
+">4"
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+1,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+1,
+1,
+0,
+0,
+1,
+0,
+1,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+1
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+1
+],
+"e": [
+1
+],
+"Hu": [
+0
+],
+"Hd": [
+0
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 232,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 269,
+"name": "34:1286",
+"group": "A1 A1 A1 A1 A2 A2 A2 A2",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+83,
+4.2398756648288695e-26,
+12,
+0.0018676192357669102
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+2,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"(0, 0, 2, 0)": 2,
+"u": 2,
+"d": 2
+},
+"vevs of QQQL, uude": [
+">4",
+">4"
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+1,
+1,
+0,
+0,
+0,
+0,
+1,
+0,
+1,
+0,
+0,
+0,
+0,
+1,
+1,
+1
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 112,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 271,
+"name": "34:2020",
+"group": "A1 A1 A1 A1 A2 A2 A2 A2",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+83,
+3.994553586214877e-26,
+12,
+0.0006041563245366135
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+2,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"(0, 0, 2, 0)": 2,
+"u": 2,
+"d": 2
+},
+"vevs of QQQL, uude": [
+">4",
+">4"
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+0,
+1,
+1,
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+1,
+0,
+1,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 112,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 141,
+"name": "29:277",
+"group": "A1 A1 A1 A1 A2 A2 A3 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+62,
+1.4598450316347945e-26,
+12,
+0.0041888746930735105
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+1,
+3,
+3
+],
+"pairs without mass at 6 vevs": {
+"u": 1,
+"Q": 1
+},
+"vevs of QQQL, uude": [
+">4",
+">4"
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+1,
+0,
+1,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": true,
+"parities": 184,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 96,
+"name": "28:545",
+"group": "A2 A2 A3 A3 A4",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+66,
+2.6909926922622294e-25,
+12,
+0.008023521714642419
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+1,
+3
+],
+"pairs without mass at 6 vevs": {
+"d": 3,
+"Q": 1
+},
+"vevs of QQQL, uude": [
+4,
+">4"
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+1,
+1,
+1,
+1,
+0,
+1,
+1,
+0,
+0,
+1,
+1,
+0,
+1,
+1,
+1,
+1
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+1
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+1
+],
+"e": [
+1
+],
+"Hu": [
+0
+],
+"Hd": [
+0
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 208,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 93,
+"name": "28:537",
+"group": "A2 A2 A3 A3 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+68,
+7.757388431398125e-26,
+12,
+0.00034397423861403303
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+1,
+3
+],
+"pairs without mass at 6 vevs": {
+"e": 1,
+"u": 1,
+"d": 1,
+"(1, 0, 1, -5)": 1,
+"(1, 1, 0, 0)": 1
+},
+"vevs of QQQL, uude": [
+">4",
+2
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+0,
+0,
+0,
+1,
+0,
+1,
+1,
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+1
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+1
+],
+"e": [
+1
+],
+"Hu": [
+0
+],
+"Hd": [
+0
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 328,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 274,
+"name": "36:1527",
+"group": "A1 A1 A2 A2 A2 A2 A2 A2",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+87,
+6.032597802526535e-25,
+12,
+0.0014990202414635289
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+0,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+">4",
+">4"
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+1,
+0,
+1,
+1,
+0,
+0,
+0,
+0,
+1,
+0,
+1,
+0,
+0,
+0,
+1
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 160,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 275,
+"name": "36:1535",
+"group": "A1 A1 A2 A2 A2 A2 A2 A2",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+87,
+2.123688683851e-24,
+12,
+0.0002738636721189882
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+0,
+3,
+3
+],
+"pairs without mass at 6 vevs": {},
+"vevs of QQQL, uude": [
+">4",
+">4"
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+1,
+1,
+1
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 160,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 79,
+"name": "28:531",
+"group": "A1 A2 A2 A2 A3 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+68,
+7.316682023529377e-26,
+12,
+0.0007162838252583873
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+0,
+3
+],
+"pairs without mass at 6 vevs": {
+"e": 1,
+"(0, 0, 2, 0)": 1,
+"d": 2,
+"Q": 1,
+"(1, 1, 0, 0)": 1
+},
+"vevs of QQQL, uude": [
+4,
+">4"
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+1,
+0,
+1,
+0,
+0,
+0,
+1,
+0,
+0,
+1,
+1,
+0,
+1,
+0,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 256,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 241,
+"name": "33:797",
+"group": "A1 A1 A2 A2 A2 A2 A2 A2",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+63,
+2.235296244087511e-26,
+12,
+0.00040282795545733854
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+1,
+2,
+3
+],
+"pairs without mass at 6 vevs": {
+"e": 1,
+"L": 6,
+"u": 1,
+"d": 4,
+"(1, 1, 0, 0)": 2
+},
+"vevs of QQQL, uude": [
+">4",
+4
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+1,
+1,
+1,
+1,
+1,
+0,
+0,
+0,
+1,
+1,
+0,
+0,
+0,
+0,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+0
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+0
+],
+"e": [
+1
+],
+"Hu": [
+1
+],
+"Hd": [
+1
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 268,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 81,
+"name": "28:531",
+"group": "A1 A2 A2 A2 A3 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+74,
+4.471628924812236e-25,
+12,
+0.0030051573212720502
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+1,
+1
+],
+"pairs without mass at 6 vevs": {
+"e": 1,
+"(0, 0, 2, 0)": 1,
+"d": 2,
+"(1, 0, 1, -5)": 1,
+"(1, 1, 0, 0)": 1
+},
+"vevs of QQQL, uude": [
+">4",
+">4"
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+1,
+1,
+0,
+0,
+0,
+0,
+1,
+1,
+1,
+1,
+0,
+0,
+0,
+1,
+0,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+1
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+1
+],
+"e": [
+1
+],
+"Hu": [
+0
+],
+"Hd": [
+0
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 476,
+"order 3": {
+"B+L-2Y": 36
+},
+"table 3": {
+"B+L-2Y; N -15; D no (exact); U(1) left 3": 4,
+"B+L-2Y; N 12; D no (exact); U(1) left 2": 4,
+"B+L-2Y; N 12; D no (exact); U(1) left 3": 4,
+"B+L-2Y; N 3; D no (exact); U(1) left 2": 24
+}
+},
+{
+"entry": 120,
+"name": "28:617",
+"group": "A1 A2 A2 A2 A3 A3",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+74,
+2.97313984102019e-25,
+12,
+0.0020338712566359495
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+3,
+1,
+1
+],
+"pairs without mass at 6 vevs": {
+"e": 1,
+"(0, 0, 2, 0)": 1,
+"d": 2,
+"(1, 0, 1, -5)": 1,
+"(1, 1, 0, 0)": 1
+},
+"vevs of QQQL, uude": [
+">4",
+">4"
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+1,
+1,
+0,
+0,
+1,
+1,
+1,
+0,
+1,
+0,
+0,
+0,
+1,
+1,
+0,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+1
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+1
+],
+"e": [
+1
+],
+"Hu": [
+0
+],
+"Hd": [
+0
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 476,
+"order 3": {
+"B+L-2Y": 36
+},
+"table 3": {
+"B+L-2Y; N -15; D no (exact); U(1) left 3": 4,
+"B+L-2Y; N 12; D no (exact); U(1) left 2": 4,
+"B+L-2Y; N 12; D no (exact); U(1) left 3": 4,
+"B+L-2Y; N 3; D no (exact); U(1) left 2": 24
+}
+},
+{
+"entry": 248,
+"name": "33:819",
+"group": "A1 A1 A2 A2 A2 A2 A2 A2",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+69,
+6.28930114368181e-26,
+12,
+0.014416066712554744
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+0,
+0,
+3
+],
+"pairs without mass at 6 vevs": {
+"L": 1,
+"u": 2,
+"d": 7,
+"Q": 2
+},
+"vevs of QQQL, uude": [
+">4",
+">4"
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+0,
+0,
+0,
+0,
+1,
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+1
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+1
+],
+"e": [
+1
+],
+"Hu": [
+0
+],
+"Hd": [
+0
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 208,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 245,
+"name": "33:808",
+"group": "A1 A1 A1 A2 A2 A2 A2 A2",
+"class": 1,
+"best": {
+"class": "parity",
+"N": 0,
+"cubic top": false,
+"D": [
+71,
+4.703480870575558e-25,
+12,
+0.005068573157325447
+],
+"Yukawa ranks allowed, up to 4 vevs (u, d, e)": [
+0,
+0,
+0
+],
+"pairs without mass at 6 vevs": {
+"e": 1,
+"L": 5,
+"d": 5
+},
+"vevs of QQQL, uude": [
+">4",
+">4"
+],
+"chi": [
+[
+2,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+[
+0,
+0,
+1,
+0,
+0,
+0,
+1,
+0,
+1,
+1,
+1,
+1,
+0,
+0,
+0,
+0
+]
+]
+],
+"charges": {
+"w": [
+0
+],
+"Q": [
+1
+],
+"u": [
+1
+],
+"d": [
+1
+],
+"L": [
+1
+],
+"e": [
+1
+],
+"Hu": [
+0
+],
+"Hd": [
+0
+]
+}
+},
+"W -> -W isometry": false,
+"parities": 296,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 0,
+"name": "25:196",
+"group": "A1 A2 A4 A4 A5",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 128,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 1,
+"name": "25:203",
+"group": "A1 A2 A3 A3 A4 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 80,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 2,
+"name": "25:236",
+"group": "A1 A2 A3 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 368,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 7,
+"name": "25:242",
+"group": "A3 A3 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 408,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 8,
+"name": "25:268",
+"group": "A1 A1 A1 A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 112,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 9,
+"name": "25:268",
+"group": "A1 A1 A1 A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 156,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 10,
+"name": "25:275",
+"group": "A1 A1 A1 A2 A2 A3 A5",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 0,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 11,
+"name": "25:276",
+"group": "A1 A1 A1 A1 A1 A1 A2 A2 A5",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 128,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 12,
+"name": "25:276",
+"group": "A1 A1 A1 A1 A1 A1 A2 A2 A5",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 128,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 13,
+"name": "25:325",
+"group": "A1 A1 A1 A1 A2 A2 A2 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 160,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 14,
+"name": "25:325",
+"group": "A1 A1 A1 A1 A2 A2 A2 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 284,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 15,
+"name": "25:325",
+"group": "A1 A1 A1 A1 A2 A2 A2 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 376,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 16,
+"name": "25:332",
+"group": "A1 A1 A1 A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 192,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 17,
+"name": "25:332",
+"group": "A1 A1 A1 A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 408,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 18,
+"name": "25:332",
+"group": "A1 A1 A1 A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 464,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 20,
+"name": "25:343",
+"group": "A1 A1 A2 A2 A2 A4 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 52,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 24,
+"name": "25:380",
+"group": "A1 A2 A2 A2 A2 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 208,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 27,
+"name": "25:381",
+"group": "A1 A1 A1 A1 A2 A2 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 128,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 28,
+"name": "25:382",
+"group": "A1 A1 A1 A1 A1 A1 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 256,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 29,
+"name": "25:382",
+"group": "A1 A1 A1 A1 A1 A1 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 16,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 30,
+"name": "25:385",
+"group": "A1 A1 A2 A2 A2 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 276,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 31,
+"name": "25:386",
+"group": "A1 A1 A1 A1 A1 A1 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 72,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 33,
+"name": "25:388",
+"group": "A1 A2 A2 A2 A2 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 672,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 34,
+"name": "25:392",
+"group": "A1 A1 A1 A1 A2 A2 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 96,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 35,
+"name": "25:392",
+"group": "A1 A1 A1 A1 A2 A2 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 96,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 36,
+"name": "25:394",
+"group": "A1 A1 A1 A1 A1 A2 A2 A2 A2 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 96,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 37,
+"name": "25:394",
+"group": "A1 A1 A1 A1 A1 A2 A2 A2 A2 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 96,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 38,
+"name": "25:471",
+"group": "A1 A1 A1 A1 A1 A3 A4 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 24,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 41,
+"name": "26:957",
+"group": "A1 A1 A1 A2 A2 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 344,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 42,
+"name": "26:957",
+"group": "A1 A1 A1 A2 A2 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 60,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 43,
+"name": "26:964",
+"group": "A1 A1 A1 A2 A2 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 344,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 44,
+"name": "26:1021",
+"group": "A1 A1 A1 A1 A2 A2 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 80,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 45,
+"name": "26:1021",
+"group": "A1 A1 A1 A1 A2 A2 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 96,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 47,
+"name": "26:1057",
+"group": "A1 A1 A1 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 372,
+"order 3": {
+"triality": 28
+},
+"table 3": {
+"triality; N 0; D no (exact); U(1) left 2": 28
+}
+},
+{
+"entry": 48,
+"name": "26:1059",
+"group": "A1 A1 A1 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 200,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 49,
+"name": "26:1060",
+"group": "A1 A1 A2 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 80,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 50,
+"name": "26:1061",
+"group": "A1 A1 A1 A2 A2 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 204,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 51,
+"name": "26:1061",
+"group": "A1 A1 A1 A2 A2 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 212,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 52,
+"name": "26:1062",
+"group": "A1 A1 A1 A1 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 80,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 53,
+"name": "26:1063",
+"group": "A1 A1 A1 A2 A2 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 86,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 54,
+"name": "26:1064",
+"group": "A1 A1 A1 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 70,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 55,
+"name": "26:1064",
+"group": "A1 A1 A1 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 54,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 57,
+"name": "26:1064",
+"group": "A1 A1 A1 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 114,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 58,
+"name": "26:1064",
+"group": "A1 A1 A1 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 78,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 59,
+"name": "26:1065",
+"group": "A1 A1 A2 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 168,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 60,
+"name": "26:1065",
+"group": "A1 A1 A2 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 216,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 61,
+"name": "26:1066",
+"group": "A1 A1 A1 A2 A2 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 100,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 62,
+"name": "26:1066",
+"group": "A1 A1 A1 A2 A2 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 200,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 63,
+"name": "26:1066",
+"group": "A1 A1 A1 A2 A2 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 182,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 65,
+"name": "26:1067",
+"group": "A1 A1 A1 A1 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 96,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 66,
+"name": "26:1067",
+"group": "A1 A1 A1 A1 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 228,
+"order 3": {
+"triality": 72
+},
+"table 3": {
+"triality; N 0; D no (exact); U(1) left 1": 24,
+"triality; N 0; D no (exact); U(1) left 2": 24,
+"triality; N 0; D no (exact); U(1) left 3": 24
+}
+},
+{
+"entry": 68,
+"name": "26:1067",
+"group": "A1 A1 A1 A1 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 112,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 69,
+"name": "26:1068",
+"group": "A1 A1 A1 A2 A2 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 228,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 71,
+"name": "26:1073",
+"group": "A1 A1 A1 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 54,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 72,
+"name": "26:1160",
+"group": "A1 A1 A1 A1 A1 A1 A1 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 448,
+"order 3": {
+"B+L-2Y": 216
+},
+"table 3": {
+"B+L-2Y; N -6; D no (exact); U(1) left 2": 32,
+"B+L-2Y; N -6; D no (exact); U(1) left 3": 32,
+"B+L-2Y; N 12; D no (exact); U(1) left 3": 96,
+"B+L-2Y; N 30; D no (exact); U(1) left 3": 48,
+"B+L-2Y; N 48; D no (exact); U(1) left 6": 8
+}
+},
+{
+"entry": 73,
+"name": "26:1165",
+"group": "A1 A1 A1 A1 A1 A1 A1 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 0,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 74,
+"name": "26:1165",
+"group": "A1 A1 A1 A1 A1 A1 A1 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 12,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 76,
+"name": "27:117",
+"group": "A1 A1 A1 A3 A5 A5",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 504,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 77,
+"name": "27:176",
+"group": "A1 A1 A3 A3 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 32,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 78,
+"name": "27:220",
+"group": "A1 A1 A2 A2 A5 A5",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 0,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 80,
+"name": "28:531",
+"group": "A1 A2 A2 A2 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 264,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 82,
+"name": "28:531",
+"group": "A1 A2 A2 A2 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 248,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 83,
+"name": "28:531",
+"group": "A1 A2 A2 A2 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 224,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 84,
+"name": "28:531",
+"group": "A1 A2 A2 A2 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 516,
+"order 3": {
+"B+L-2Y": 54,
+"triality": 54
+},
+"table 3": {
+"B+L-2Y; N 12; D no (exact); U(1) left 2": 18,
+"B+L-2Y; N 21; D no (exact); U(1) left 1": 18,
+"B+L-2Y; N 3; D no (exact); U(1) left 2": 18,
+"triality; N 0; D no (exact); U(1) left 1": 52,
+"triality; N 0; D no (exact); U(1) left 2": 2
+}
+},
+{
+"entry": 85,
+"name": "28:532",
+"group": "A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 232,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 87,
+"name": "28:532",
+"group": "A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 520,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 88,
+"name": "28:532",
+"group": "A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 248,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 89,
+"name": "28:532",
+"group": "A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 240,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 90,
+"name": "28:532",
+"group": "A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 536,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 91,
+"name": "28:537",
+"group": "A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 184,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 92,
+"name": "28:537",
+"group": "A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 216,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 94,
+"name": "28:537",
+"group": "A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 216,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 95,
+"name": "28:537",
+"group": "A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 392,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 97,
+"name": "28:545",
+"group": "A2 A2 A3 A3 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 208,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 98,
+"name": "28:545",
+"group": "A2 A2 A3 A3 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 432,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 100,
+"name": "28:545",
+"group": "A2 A2 A3 A3 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 176,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 101,
+"name": "28:545",
+"group": "A2 A2 A3 A3 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 464,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 102,
+"name": "28:555",
+"group": "A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 312,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 104,
+"name": "28:555",
+"group": "A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 432,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 105,
+"name": "28:555",
+"group": "A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 272,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 106,
+"name": "28:555",
+"group": "A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 328,
+"order 3": {
+"B+L-2Y": 108
+},
+"table 3": {
+"B+L-2Y; N -6; D no (exact); U(1) left 1": 16,
+"B+L-2Y; N -6; D no (exact); U(1) left 3": 24,
+"B+L-2Y; N 12; D no (exact); U(1) left 2": 4,
+"B+L-2Y; N 3; D no (exact); U(1) left 1": 16,
+"B+L-2Y; N 3; D no (exact); U(1) left 2": 48
+}
+},
+{
+"entry": 107,
+"name": "28:555",
+"group": "A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 464,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 108,
+"name": "28:556",
+"group": "A1 A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 304,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 109,
+"name": "28:556",
+"group": "A1 A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 317,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 110,
+"name": "28:556",
+"group": "A1 A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 556,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 111,
+"name": "28:556",
+"group": "A1 A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 256,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 112,
+"name": "28:556",
+"group": "A1 A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 264,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 113,
+"name": "28:556",
+"group": "A1 A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 472,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 114,
+"name": "28:561",
+"group": "A1 A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 256,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 116,
+"name": "28:561",
+"group": "A1 A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 504,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 117,
+"name": "28:561",
+"group": "A1 A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 216,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 118,
+"name": "28:561",
+"group": "A1 A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 272,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 119,
+"name": "28:561",
+"group": "A1 A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 496,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 121,
+"name": "28:617",
+"group": "A1 A2 A2 A2 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 516,
+"order 3": {
+"B+L-2Y": 54,
+"triality": 54
+},
+"table 3": {
+"B+L-2Y; N 12; D no (exact); U(1) left 2": 18,
+"B+L-2Y; N 21; D no (exact); U(1) left 1": 18,
+"B+L-2Y; N 3; D no (exact); U(1) left 2": 18,
+"triality; N 0; D no (exact); U(1) left 1": 52,
+"triality; N 0; D no (exact); U(1) left 2": 2
+}
+},
+{
+"entry": 122,
+"name": "28:620",
+"group": "A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 520,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 123,
+"name": "28:620",
+"group": "A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 536,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 124,
+"name": "28:643",
+"group": "A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 432,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 125,
+"name": "28:643",
+"group": "A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 464,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 126,
+"name": "28:649",
+"group": "A1 A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 556,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 127,
+"name": "28:665",
+"group": "A1 A1 A1 A2 A2 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 48,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 132,
+"name": "28:684",
+"group": "A1 A1 A2 A2 A2 A2 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 592,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 134,
+"name": "29:211",
+"group": "A1 A1 A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 416,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 135,
+"name": "29:211",
+"group": "A1 A1 A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 304,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 136,
+"name": "29:222",
+"group": "A1 A1 A1 A1 A1 A1 A2 A2 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 576,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 137,
+"name": "29:223",
+"group": "A1 A1 A1 A2 A2 A3 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 360,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 138,
+"name": "29:224",
+"group": "A1 A1 A1 A1 A2 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 192,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 139,
+"name": "29:235",
+"group": "A1 A1 A1 A2 A2 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 216,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 142,
+"name": "29:277",
+"group": "A1 A1 A1 A1 A2 A2 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 164,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 143,
+"name": "29:489",
+"group": "A1 A1 A1 A2 A2 A3 A5",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 576,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 144,
+"name": "29:489",
+"group": "A1 A1 A1 A2 A2 A3 A5",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 480,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 145,
+"name": "30:432",
+"group": "A1 A1 A2 A2 A2 A2 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 144,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 146,
+"name": "30:432",
+"group": "A1 A1 A2 A2 A2 A2 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 112,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 147,
+"name": "30:433",
+"group": "A1 A1 A2 A2 A2 A2 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 192,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 148,
+"name": "30:435",
+"group": "A1 A1 A2 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 64,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 149,
+"name": "30:435",
+"group": "A1 A1 A2 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 512,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 150,
+"name": "30:436",
+"group": "A1 A1 A2 A2 A2 A2 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 160,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 151,
+"name": "30:438",
+"group": "A1 A1 A2 A2 A2 A2 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 176,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 154,
+"name": "30:441",
+"group": "A1 A1 A2 A2 A2 A2 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 128,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 155,
+"name": "30:441",
+"group": "A1 A1 A2 A2 A2 A2 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 208,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 156,
+"name": "30:442",
+"group": "A1 A1 A2 A2 A2 A2 A5",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 64,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 157,
+"name": "30:442",
+"group": "A1 A1 A2 A2 A2 A2 A5",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 64,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 158,
+"name": "30:442",
+"group": "A1 A1 A2 A2 A2 A2 A5",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 384,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 159,
+"name": "30:442",
+"group": "A1 A1 A2 A2 A2 A2 A5",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 256,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 160,
+"name": "30:442",
+"group": "A1 A1 A2 A2 A2 A2 A5",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 128,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 161,
+"name": "30:463",
+"group": "A1 A1 A2 A2 A2 A2 A5",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 96,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 162,
+"name": "30:473",
+"group": "A1 A1 A2 A2 A2 A2 A5",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 96,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 164,
+"name": "31:142",
+"group": "A1 A2 A2 A2 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 180,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 165,
+"name": "31:142",
+"group": "A1 A2 A2 A2 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 208,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 167,
+"name": "31:150",
+"group": "A1 A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 168,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 168,
+"name": "31:150",
+"group": "A1 A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 184,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 170,
+"name": "31:333",
+"group": "A1 A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 504,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 171,
+"name": "31:333",
+"group": "A1 A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 496,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 175,
+"name": "31:782",
+"group": "A1 A1 A1 A1 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 120,
+"order 3": {
+"triality": 144
+},
+"table 3": {
+"triality; N 0; D no (exact); U(1) left 1": 144
+}
+},
+{
+"entry": 176,
+"name": "31:782",
+"group": "A1 A1 A1 A1 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 123,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 179,
+"name": "31:792",
+"group": "A1 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 260,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 180,
+"name": "31:868",
+"group": "A1 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 264,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 183,
+"name": "31:872",
+"group": "A2 A2 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 416,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 185,
+"name": "31:895",
+"group": "A1 A2 A2 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 360,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 186,
+"name": "31:895",
+"group": "A1 A2 A2 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 288,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 189,
+"name": "31:1057",
+"group": "A2 A2 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 248,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 190,
+"name": "31:1057",
+"group": "A2 A2 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 272,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 192,
+"name": "31:1058",
+"group": "A2 A2 A2 A2 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 256,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 193,
+"name": "31:1058",
+"group": "A2 A2 A2 A2 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 288,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 194,
+"name": "31:1075",
+"group": "A2 A2 A2 A2 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 256,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 195,
+"name": "31:1075",
+"group": "A2 A2 A2 A2 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 288,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 197,
+"name": "31:1428",
+"group": "A2 A2 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 416,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 199,
+"name": "31:1446",
+"group": "A1 A2 A2 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 360,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 200,
+"name": "31:1446",
+"group": "A1 A2 A2 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 288,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 202,
+"name": "31:1685",
+"group": "A2 A2 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 248,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 203,
+"name": "31:1685",
+"group": "A2 A2 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 272,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 207,
+"name": "31:2087",
+"group": "A1 A1 A1 A1 A2 A2 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 640,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 208,
+"name": "31:2087",
+"group": "A1 A1 A1 A1 A2 A2 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 672,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 209,
+"name": "31:2096",
+"group": "A1 A1 A1 A1 A1 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 536,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 213,
+"name": "32:361",
+"group": "A1 A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 263,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 216,
+"name": "32:362",
+"group": "A1 A2 A2 A2 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 600,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 219,
+"name": "32:740",
+"group": "A1 A1 A1 A1 A1 A1 A1 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 416,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 220,
+"name": "32:740",
+"group": "A1 A1 A1 A1 A1 A1 A1 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 216,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 221,
+"name": "32:744",
+"group": "A1 A1 A1 A1 A1 A1 A1 A2 A2 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 160,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 222,
+"name": "32:744",
+"group": "A1 A1 A1 A1 A1 A1 A1 A2 A2 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 160,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 223,
+"name": "32:744",
+"group": "A1 A1 A1 A1 A1 A1 A1 A2 A2 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 1472,
+"order 3": {
+"triality": 1296
+},
+"table 3": {
+"triality; N 0; D no (exact); U(1) left 1": 560,
+"triality; N 0; D no (exact); U(1) left 2": 416,
+"triality; N 0; D no (exact); U(1) left 3": 320
+}
+},
+{
+"entry": 224,
+"name": "32:744",
+"group": "A1 A1 A1 A1 A1 A1 A1 A2 A2 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 1472,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 225,
+"name": "32:766",
+"group": "A1 A1 A1 A1 A2 A2 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 240,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 226,
+"name": "32:768",
+"group": "A1 A1 A1 A1 A2 A2 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 320,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 227,
+"name": "32:782",
+"group": "A1 A1 A1 A1 A1 A1 A1 A2 A2 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 160,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 228,
+"name": "32:1031",
+"group": "A1 A1 A1 A1 A1 A1 A1 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 216,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 229,
+"name": "33:192",
+"group": "A1 A1 A1 A2 A2 A2 A5",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 128,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 230,
+"name": "33:194",
+"group": "A1 A1 A2 A2 A2 A2 A5",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 192,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 233,
+"name": "33:195",
+"group": "A1 A1 A1 A1 A2 A2 A5",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 128,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 234,
+"name": "33:195",
+"group": "A1 A1 A1 A1 A2 A2 A5",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 128,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 235,
+"name": "33:236",
+"group": "A1 A1 A1 A2 A2 A2 A5",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 96,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 236,
+"name": "33:240",
+"group": "A1 A1 A2 A2 A2 A2 A5",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 96,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 237,
+"name": "33:242",
+"group": "A1 A1 A1 A2 A2 A3 A5",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 208,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 238,
+"name": "33:245",
+"group": "A1 A1 A1 A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 148,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 239,
+"name": "33:245",
+"group": "A1 A1 A1 A2 A2 A3 A3 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 212,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 243,
+"name": "33:799",
+"group": "A1 A1 A1 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 278,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 247,
+"name": "33:819",
+"group": "A1 A1 A2 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 232,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 249,
+"name": "33:820",
+"group": "A1 A1 A1 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 104,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 253,
+"name": "33:1054",
+"group": "A1 A1 A1 A2 A2 A2 A2 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 96,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 255,
+"name": "33:1160",
+"group": "A1 A2 A2 A4 A4 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 0,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 260,
+"name": "33:2004",
+"group": "A1 A1 A1 A1 A1 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 184,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 261,
+"name": "33:2055",
+"group": "A1 A1 A1 A1 A2 A2 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 192,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 262,
+"name": "33:2055",
+"group": "A1 A1 A1 A1 A2 A2 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 178,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 263,
+"name": "33:2055",
+"group": "A1 A1 A1 A1 A2 A2 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 176,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 266,
+"name": "34:722",
+"group": "A1 A1 A1 A1 A1 A1 A1 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 12,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 267,
+"name": "34:722",
+"group": "A1 A1 A1 A1 A1 A1 A1 A2 A2 A3",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 0,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 268,
+"name": "34:781",
+"group": "A1 A1 A1 A2 A2 A3 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 32,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 270,
+"name": "34:1776",
+"group": "A1 A1 A1 A1 A1 A1 A1 A2 A2 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 160,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 272,
+"name": "36:39",
+"group": "A1 A1 A1 A1 A2 A2 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 96,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 273,
+"name": "36:39",
+"group": "A1 A1 A1 A1 A2 A2 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 80,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 276,
+"name": "36:3841",
+"group": "A1 A2 A2 A2 A2 A3 A5",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 468,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 277,
+"name": "36:3841",
+"group": "A1 A2 A2 A2 A2 A3 A5",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 40,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 280,
+"name": "36:4239",
+"group": "A1 A1 A1 A1 A2 A2 A2 A2 A2 A2 A2",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 128,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 281,
+"name": "41:332",
+"group": "A1 A1 A1 A2 A2 A3 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 64,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 282,
+"name": "41:507",
+"group": "A1 A1 A1 A2 A2 A3 A4",
+"class": 0,
+"best": null,
+"W -> -W isometry": true,
+"parities": 64,
+"order 3": {},
+"table 3": {}
+},
+{
+"entry": 283,
+"name": "44:51",
+"group": "A1 A2 A2 A2 A2 A3 A5",
+"class": 0,
+"best": null,
+"W -> -W isometry": false,
+"parities": 40,
+"order 3": {},
+"table 3": {}
+}
+]

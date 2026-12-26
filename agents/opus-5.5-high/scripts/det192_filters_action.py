@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """What the isometries of det192_filters_mirror.py do to colour, weak, Y, the anomalous trace and the
 characters kept in the masses file (on the gauge roots only; field phases are not computed).
 Run: PYTHONPATH=<repo>/src:. python FILE DIR MIRROR.jsonl MASSES.jsonl

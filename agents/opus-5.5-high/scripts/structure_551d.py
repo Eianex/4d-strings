@@ -8,8 +8,15 @@ decisive  X.pkl OUT.json     the 12 single-term F equations of degree 8 and thei
                              monomials taken as non-zero, every set of at most 3 fields (4 for the full set) switched off that leaves no single-term equation,
                              with the generic ranks of the pair masses (matching bound, and 3 control seeds) and the D cone test
 orders    X.pkl OUT.json     hypotheses of theorem C, counts of what each rule removes, quasi-homogeneity, positive functional, maximal positive sub-supports
-residual  X.pkl OUT.json     residual symmetry of the support (Smith normal form of the labels) and the three levels of exact zeros of every entry
-textures  X.pkl OUT.json     leading monomial of every entry, tropical estimate of the singular values, 3 control seeds
+residual  X.pkl OUT.json     residual symmetry of the support (integer programs on the labels of rules G, S, H, P) and the three levels of zeros of every entry
+textures  X.pkl OUT.json     leading monomial of every entry; light states with unit moduli and 3 control phases by cut; generic ranks by cut; Majorana matrix
+coeffs    X.pkl FIELDS.pkl OUT.json [SECONDS]   the six monomials and the fully-on monomials of degree 9: twist fields, rule H, hidden-root partners, zero rule
+zeros     X.pkl FIELDS.pkl OUT.json [KMAX] [SECONDS]   zero rule (pictures; level sums) on every W monomial up to degree KMAX, control on the exact quartics
+balance   X.pkl ORDERS.json OUT.json   counts of unknowns and equations on the support and on sub-supports
+rsym      X.pkl OUT.json [MOST] [SECONDS]   maximal supports that keep an R symmetry (exact lattice test, greedy over fixed orders), with cone and pair blocks
+computed  X.pkl OUT.json     (with ZEROS) torus tests when the monomials with a computed zero coefficient are removed; one field off at a time
+approx    X.pkl OUT.json     approximate symmetries: only the vevs above a threshold; lattice index; generic ranks; one small field off at a time
+ZEROS=file (output of zeros) removes from W the monomials found zero before any command.
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE COMMAND ...
 """
 
@@ -1082,5 +1089,60 @@ def computed(path, out):
     json.dump(res, open(out, "w"), indent=1)
 
 
+def approx(path, out):
+    """Approximate symmetries: keep only the fields of the point with |vev| above a threshold. For each threshold: the fields kept, their U(1) rank, whether they keep
+    an R symmetry (label of W outside their lattice, exact integers), rank of the label lattice lost against the 38 fields (each unit is one more U(1)-like symmetry;
+    equal rank means at most a finite group), and the generic ranks of the Yukawa matrices and pair blocks with only those fields on (vevs of order one at random,
+    three controls that must agree; terms of the whole table and terms up to cut 7). What falls against the 38 fields is protected by the symmetry that the small
+    vevs break, and is suppressed by them."""
+    import b565_degree9_solve as so
+
+    d, m, p, keys, v = load(path)
+    c, tw = content(d)
+    n, on0 = d["n"], v != 0
+    ru_ = Rules(c, d["ids"])
+    Ai, bi = np.round(ru_.A).astype(int), np.round(ru_.rhs([], [], 1)).astype(int)
+    aux = [Ai[:, j] for j in range(n, Ai.shape[1])]
+    lat = lambda on: echelon(aux + [Ai[:, j] for j in np.flatnonzero(on)])  # noqa: E731
+    res = {"moduli of the 38 vevs, sorted": sorted(((keys[i], float(abs(v[i]))) for i in np.flatnonzero(on0)), key=lambda z: z[1])}
+    full = len(lat(on0))
+    def ranks(on, k):
+        rows = []
+        for seed in (301, 302, 303):
+            rng = np.random.default_rng(seed)
+            w = np.where(on, rng.uniform(0.5, 1.5, n) * np.exp(2j * np.pi * rng.random(n)), 0)
+            p.draw(np.random.default_rng(seed))
+            so.cut(p, d, k)
+            with np.errstate(all="ignore"):
+                r = p.numbers(w, True)
+            rk = lambda x: int((np.asarray(x) > 1e-9 * max(np.max(x), 1e-300)).sum()) if np.max(x) > 1e-12 else 0  # noqa: E731
+            rows.append({"rank yu": rk(r["yu"]), "rank yd": rk(r["yd"]), "rank ye": rk(r["ye"]), "massless pairs": {t: int((np.asarray(r[t]).ravel() < 1e-9).sum()) for t in p.kinds}, "mu is zero": bool(r["mu"] < 1e-9),
+                         "N without mass": int(r["N without mass"])})
+        return rows[0] if all(json.dumps(z) == json.dumps(rows[0]) for z in rows) else {"controls disagree": rows}
+
+    index = lambda e: int(np.prod([abs(a_[c_]) for c_, a_ in e], dtype=object))  # noqa: E731
+    e0 = lat(on0)
+    for thr in (0.0, 1e-4, 1e-3, 1e-2, 1e-1):
+        on = np.abs(v) > thr
+        e = lat(on)
+        row = {"fields kept": int(on.sum()), "fields dropped": [keys[i] for i in np.flatnonzero(on0 & ~on)], "U(1) rank": int(np.linalg.matrix_rank(d["Q"][on], 1e-8)), "D cone": cone(d, on)[0],
+               "rank of the label lattice lost against the 38 fields": full - len(e), "index of the lattice in that of the 38 fields (order of the finite symmetry gained; only if no rank is lost)": index(e) // index(e0) if len(e) == full else None,
+               "keeps an R symmetry (W label outside the lattice)": not member(e, bi),
+               "least number of fields of a W-type monomial with every field kept (G, S, H, P; None: none up to exponent 40)": ru_.solve([], [], 1, on=on)[0]}
+        for k in (7, 10):
+            row[f"generic ranks, cut {k}"] = ranks(on, k)
+        res[f"|vev| > {thr:g}"] = row
+        print(thr, row, flush=True)
+    one = {}
+    for i in np.flatnonzero(on0 & (np.abs(v) < 1e-2)):
+        on = on0.copy()
+        on[i] = False
+        e = lat(on)
+        one[keys[i]] = {"|vev|": float(abs(v[i])), "lattice rank lost": full - len(e), "index": index(e) // index(e0) if len(e) == full else None, "generic ranks, cut 7": ranks(on, 7), "generic ranks, cut 10": ranks(on, 10)}
+        print("off alone", keys[i], one[keys[i]], flush=True)
+    res["one small field off alone"] = one
+    json.dump(res, open(out, "w"), indent=1)
+
+
 if __name__ == "__main__":
-    {"decisive": decisive, "residual": residual, "coeffs": coeffs, "orders": orders, "textures": textures, "balance": balance, "zeros": zeros, "rsym": rsym, "computed": computed}[sys.argv[1]](*sys.argv[2:])
+    {"decisive": decisive, "residual": residual, "coeffs": coeffs, "orders": orders, "textures": textures, "balance": balance, "zeros": zeros, "rsym": rsym, "computed": computed, "approx": approx}[sys.argv[1]](*sys.argv[2:])

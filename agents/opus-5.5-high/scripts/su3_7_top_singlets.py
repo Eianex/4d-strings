@@ -101,12 +101,22 @@ class Reading(la.Search):
         self.n = w.n
 
     def key(self, on):
-        return tuple(on.tolist())
+        return sum(1 << i for i in on.tolist())
 
     def violations(self, on):
         b = la.basis([*self.rows[on].tolist(), *self.rel.tolist()])
         bad = [] if la.coords(b, self.t) is None else [-1]
         return b, bad + [x for x in range(self.n) if la.coords(b, self.t - self.rows[x]) is not None]
+
+
+def report(w, on, rng):
+    """A flat set: unbroken complex algebra at a generic point (no D-term asked) and the D = 0 point of its orbit, if the flow reaches one."""
+    gen = w.md.gen.reshape(-1, w.md.dim, w.md.dim)
+    phi = np.where(np.isin(np.arange(w.n), on), rng.normal(size=w.n) + 1j * rng.normal(size=w.n), 0) @ w.vec
+    left = 48 - np.linalg.matrix_rank(gen @ phi, 1e-10)
+    z, norm = w.pr.flow(w.pr.basis.conj().T @ phi, 600)
+    g = ss.dflat(w, np.isin(np.arange(w.n), on), rng, 4)
+    print("FLAT", dict(Counter(w.tag[i] for i in on)), "| generic stabiliser dimension", left, "| flow", "failed" if z is None else f"norm {np.linalg.norm(phi):.3g} -> {np.linalg.norm(z):.3g}", norm if np.isscalar(norm) else "", "| D = 0 point with group", g and g[0], flush=True)
 
 
 def others(num, seconds=1200):
@@ -123,8 +133,7 @@ def others(num, seconds=1200):
         b, bad = s.violations(on)
         if not bad:
             flat.append(on)
-            g = ss.dflat(s.w, np.isin(np.arange(s.n), on), rng)
-            print("FLAT", dict(Counter(s.w.tag[i] for i in on)), "unbroken (dimension, ...)", g and g[0], flush=True)
+            report(s.w, on, rng)
             continue
         for p in (2, 3):
             for z in s.children(on, b, p)[0]:

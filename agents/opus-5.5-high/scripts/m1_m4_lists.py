@@ -15,7 +15,6 @@ from collections import Counter
 
 import numpy as np
 from generic_count_lib import Model
-from generic_count_protect import safe
 from generic_count_sets import Count, level1
 from scipy.optimize import linprog
 
@@ -64,10 +63,10 @@ class Cuts:
             if not n:
                 return z
 
-    def out(self, z):
-        """Rows of the boolean table z ruled out by the functionals known."""
+    def out(self, z, first=0):
+        """Rows of the boolean table z ruled out by the functionals known (from FIRST on)."""
         r = np.zeros(len(z), bool)
-        for s in range(0, len(self.side), 256):
+        for s in range(first, len(self.side), 256):
             left = np.flatnonzero(~r)
             r[left] = ((z[left].astype(np.float32) @ self.side[s : s + 256].T.astype(np.float32)) == 0).any(1)
         return r
@@ -78,22 +77,44 @@ def weyl(ct, z):
     out = []
     for s in range(0, len(z), 20000):
         c = np.stack([np.packbits(z[s : s + 20000, w], axis=1) for w in ct.weyl], 1)
-        for r in c:
-            out.append(min(map(bytes, r)))
+        assert c.shape[2] == 16
+        c = c.reshape(-1, 16).copy().view(">u8").astype(np.uint64).reshape(-1, len(ct.weyl), 2)  # two numbers, first the larger digits: same order as the bytes
+        hi = c[:, :, 0].min(1)
+        lo = np.where(c[:, :, 0] == hi[:, None], c[:, :, 1], np.uint64(2**64 - 1)).min(1)
+        out += [r.tobytes() for r in np.c_[hi, lo].astype(">u8")]
     return out
+
+
+def broken(ct, z):
+    """Rows of z that leave no U(1) acting on the matter (Count.leftover(on)[0] == 0), many at once with Gram matrices."""
+    if not len(z):
+        return np.zeros(0, bool)
+    m = ct.m
+    g = m.gauge.astype(float)
+    g = g @ np.linalg.svd(g, full_matrices=False)[2][: np.linalg.matrix_rank(g, tol=1e-6)].T
+    g = g / np.abs(g).max()
+    ch = g[[j for j, t in enumerate(m.type) if t != "1"]]
+    a = np.einsum("ni,nj->nij", g[ct.neu], g[ct.neu]).reshape(len(ct.neu), -1)
+    out = []
+    for s in range(0, len(z), 20000):
+        k = (z[s : s + 20000].astype(float) @ a).reshape(-1, g.shape[1], g.shape[1])
+        r = [(np.linalg.eigvalsh(x) > 1e-9).sum(1) for x in (k, k + ch.T @ ch)]
+        out.append(r[1] - r[0] == 1)
+    return np.concatenate(out)
 
 
 def inside(ct, cuts, on, worst, done, stat):
     """The sets with D = 0 and no U(1) left of one Z2, not seen before."""
     n, bits = len(ct.neu), []
-    for s0, _, _ in level1(ct, worst, False, on):
-        z = np.zeros(n, bool)
-        z[s0] = True
-        bits.append(np.packbits(z))
+    for pos, on_ in level1(ct, worst, False, on, bulk=True):
+        z = np.zeros((len(on_), n), bool)
+        z[:, pos] = on_
+        bits.append(np.packbits(z, axis=1))
+    bits = np.concatenate(bits) if bits else bits
     stat["characters"] += len(bits)
-    if not bits:
+    if not len(bits):
         return
-    z = np.unpackbits(np.unique(np.array(bits), axis=0), axis=1)[:, :n].astype(bool)
+    z = np.unpackbits(np.unique(bits.copy().view("V16").ravel()).view(np.uint8).reshape(-1, 16), axis=1)[:, :n].astype(bool)
     z = z[~cuts.out(z)]
     new = {}
     for k in weyl(ct, z):
@@ -114,15 +135,15 @@ def inside(ct, cuts, on, worst, done, stat):
         done |= set(new)
         if new:
             z = np.vstack([z, np.unpackbits(np.array([np.frombuffer(k, np.uint8) for k in new]), axis=1)[:, :n].astype(bool)])
-    few = np.array([ct.leftover(np.flatnonzero(r))[0] == 0 if r.any() else False for r in z], bool)
+    few = broken(ct, z)
     stat["no U(1) left"] += int(few.sum())
     z = z[few]
     z = z[np.argsort(-z.sum(1), kind="stable")]  # large sets first: their functionals rule out the small ones
     while len(z):
         some, z = z[:200], z[200:]
-        faces = len(cuts.bad)
+        faces, sides = len(cuts.bad), len(cuts.side)
         for r in some:
-            if cuts.out(r[None])[0]:
+            if len(cuts.side) > sides and cuts.out(r[None], sides)[0]:
                 continue
             s0 = np.flatnonzero(r)
             if len(cuts.bad) > faces:
@@ -149,12 +170,12 @@ def inside(ct, cuts, on, worst, done, stat):
             stat["D = 0"] += 1
             yield [int(i) for i in s]
         if len(z):
-            z = z[~cuts.out(z)]
+            z = z[~cuts.out(z, sides)]
             if len(cuts.bad) > faces and len(z):
                 y = cuts.shrink(z, faces)
                 ch = (y != z).any(1)
-                keep = [q for q, k in enumerate(weyl(ct, y[ch])) if k not in done and not done.add(k) and not ct.leftover(np.flatnonzero(y[ch][q]))[0]]
-                z = np.vstack([z[~ch], y[ch][keep]])
+                y = y[ch][np.array([k not in done and not done.add(k) for k in weyl(ct, y[ch])], bool)]
+                z = np.vstack([z[~ch], y[broken(ct, y)]])
 
 
 class Fast:
@@ -263,8 +284,7 @@ def main(path, prot, out, worst=1, most=1e9):
             n["excess >= 0"] += e >= 0
             if e < -8:
                 continue
-            lost, light = ct.massless(b)
-            res.append({"on": s, "massless": lost, **k, "excess": e, "top": ct.top(b, light), "U1": ct.leftover(s), "safe": safe(m, b, light), "protector": i})
+            res.append({"on": s, "massless": fast.massless(h), **k, "excess": e, "protector": i})
         print("  ", i, len(on), rs[0]["massless"], rs[0]["safe"], dict(n), "| functionals", len(cuts.w), len(cuts.bad), "sets kept", len(res), f"{time.time() - t0:.0f} s", flush=True)
         with open(out + ".tmp", "wb") as h:
             pickle.dump((res, done, i + 1, cuts.w, cuts.side, cuts.bad, cuts.off), h)

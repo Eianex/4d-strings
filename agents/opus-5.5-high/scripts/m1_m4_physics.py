@@ -19,13 +19,14 @@ from generic_count_lib import reduce
 
 
 class Physics:
-    def __init__(self, labels, rec, point, seed=100, use=True):
-        self.p = p = mv.Zero(labels, rec["names"], 3)
+    def __init__(self, labels, rec, point, seed=100, use=True, zero=None):
+        self.p = p = zero or mv.Zero(labels, rec["names"], 3)
         self.t, self.ct, self.m, self.ex = p.t, p.ct, p.ct.m, p.ex
         self.c, self.use = self.t.c, use
-        v = np.array(rec["points"][point]["vevs"])
-        self.x = np.exp(v[:, 0] + 1j * v[:, 1])
-        self.rng, self.a, self.stat, self.worst = np.random.default_rng(seed), {}, Counter(), 0.0
+        if rec:
+            v = np.array(rec["points"][point]["vevs"])
+            self.x = np.exp(v[:, 0] + 1j * v[:, 1])
+        self.seed, self.a, self.stat, self.worst = seed, {}, Counter(), 0.0
         self.memo = {}
         self.states()
 
@@ -83,7 +84,8 @@ class Physics:
     def block(self, f, charged, n):
         """Coefficients of the invariants of the multiplets of f: exact where the degree is 3 or 4."""
         k, c = len(f), self.c
-        draw = self.rng.normal(size=n) + 1j * self.rng.normal(size=n)
+        rng = np.random.default_rng([self.seed, *sorted(c.comp[j][0] for j in f)])  # the same number in every run
+        draw = rng.normal(size=n) + 1j * rng.normal(size=n)
         sets = []
         if k <= 4 and self.use:
             for h in itertools.product(*(range(len(c.d["mult"][c.comp[j][0]]["high"])) for j in f)):
@@ -102,8 +104,8 @@ class Physics:
                 self.stat[k, "zero" if not np.abs(b).max() else "exact"] += 1
                 return r
         self.stat[k, "drawn"] += 1
-        v = c.vector(f)
-        return draw / max(np.abs(draw @ v), 0.3 * np.linalg.norm(draw) * np.linalg.norm(v)) * (mv.GST * mv.LAM) ** (k - 3)
+        big = np.prod([factorial(z) for z in Counter(c.comp[j][0] for j in f[charged:]).values()])  # the invariant sums over the exchanges of equal multiplets
+        return draw / np.linalg.norm(draw) / big * (mv.GST * mv.LAM) ** (k - 3)
 
     def tensor(self, blocks, most, b):
         red = lambda v: reduce(b, v)  # noqa: E731
@@ -133,8 +135,8 @@ def eaten(ph, k, side):
     return ph.ct.gold.get(ph.m.type[ph.ct.blocks[k][side][0]], []) if k not in ("8", "W") else []
 
 
-def look(ph, nm, ny, hl=None, least=1e-13):
-    """{masses, Yukawas ...} for one draw."""
+def look(ph, nm, ny, hl=None, least=1e-13, tune=None):
+    """{masses, Yukawas ...} for one draw.  TUNE: names of the H of one class whose least mass is taken out (what one condition on the flat directions does)."""
     ct, m, c = ph.ct, ph.m, ph.c
     b = m.lattice(ph.t.on)
     lost, light = ct.massless(b)
@@ -150,13 +152,20 @@ def look(ph, nm, ny, hl=None, least=1e-13):
         s = z.sum(0)
         if k in ("8", "W"):
             s = 2 * s
-        out["masses"][k] = {"values": numbers(s), "pairs": len(r) - len(eaten(ph, k, 0)), "rank by vevs": sc.steps(z)}
+        if tune and k == "L":
+            ix = [r.index(c.name.index(x)) for x in tune]
+            u, w, v = np.linalg.svd(s[ix], full_matrices=False)
+            s[ix] = (u[:, :-1] * w[:-1]) @ v[:-1]
+        out["masses"][k] = {"values": numbers(s), "pairs": len(r) - len(eaten(ph, k, 0)), "rank by vevs": sc.steps(z), "massless": len(r) - len(eaten(ph, k, 0)) - sc.rank(s)}
         li[m.type[r[0]]], li[m.type[q[0]]] = null(s.T, least), null(s, least)
     for k in "QudeLH":
         li.setdefault(k, np.eye(len(st[k])))
     out["light"] = {k: v.shape[1] for k, v in li.items() if k in "QudeLH"}
     out["yukawas"] = []
     hs = range(li["H"].shape[1])
+    if tune:  # only the pair made light by hand
+        ix = [st["H"].index(c.name.index(x)) for x in tune]
+        hs = [h for h in hs if np.abs(li["H"][ix, h]).max() > 1e-6]
     for h in hs:
         hu = li["H"][:, h]
         hc = red(m.x[st["H"][int(np.abs(hu).argmax())]])
@@ -174,7 +183,7 @@ def look(ph, nm, ny, hl=None, least=1e-13):
             o["H_d"].append({"L": [c.name[st["L"][i]] for i in np.flatnonzero(np.abs(w) > 1e-9)], "partner class of H_u": bool((cls | (np.abs(w) < 1e-9)).all()), "down": numbers(f(yd.sum(0), li["Q"], li["d"], w)), "down by vevs": sc.steps(yd, lambda z, w=w: f(z, li["Q"], li["d"], w)),
                              "leptons": numbers(f(ye.sum(0), rest, li["e"], w)), "leptons by vevs": sc.steps(ye, lambda z, w=w, rest=rest: f(z, rest, li["e"], w))})
         out["yukawas"].append(o)
-    if not hl:
+    if not hl and not tune:
         out["couplings by classes, least number of vevs"] = [sc.proton(ct, m, [list(ct.neu).index(j) for j in ph.t.on], b, light, h) for h in light["H"]]
     out["terms"] = {f"{a} {z}": n for (a, z), n in sorted(ph.stat.items())}
     out["misfit of exact terms"] = ph.worst

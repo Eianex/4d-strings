@@ -4,7 +4,7 @@
 W = sum of a . v(monomial); v from e62f_set_rules.Content.vector (whole numbers over a power of 12: made exact fractions here), so that hidden invariance is exact and Newton can go on
 in 60 digits.  The exact coefficients are in the frame of the vertex operators: one sign per component, found from the stored generators, takes them to the frame of Content; the
 residual of the fit to invariants is a check.  Units: polynomial coefficient = GST^(k-3) Lambda^(k-3) r / (factorials), r = 1 times a random phase for the drawn ones (law U of the older tasks).
-Run: python FILE LABELS.pkl SETS.json KEY DEGREE STARTS OUT.json [SEED] [MORE]     MORE: degrees added afterwards, one by one, by continuation
+Run: python FILE LABELS.pkl SETS.json KEY DEGREE STARTS OUT.json [SEED] [MORE] [H,H:L,L]     MORE: degrees added afterwards, one by one, by continuation; H:L the class whose doublet pair is tuned light
 """
 
 import json
@@ -103,7 +103,8 @@ class Exact:
 class Zero:
     """F of the fields that W reaches and D of every hidden generator on one set of vevs."""
 
-    def __init__(self, labels, names, top, seed=1, use=True, zero=None):
+    def __init__(self, labels, names, top, seed=1, use=True, zero=None, light=None):
+        """light: (names of the H, names of the L, draw) of one class; a null vector of their mass matrix is added as unknowns: the pair tuned light."""
         self.ct = ct = Count(Model(labels))
         self.t = t = gr.Terms(labels, 0, names)
         c = t.c
@@ -153,9 +154,12 @@ class Zero:
                     self.k.append(k)
                     self.f.append(m[1])
                     self.e.append(m[2])
-                    self.c.append(([(complex(z), Fraction(float(y)).limit_denominator(20736)) for z, y in zip(a, row, strict=True) if y]))
+                    self.c.append([(complex(z), Fraction(float(y)).limit_denominator(20736)) for z, y in zip(a, row, strict=True) if y])
                     self.known.append(bool(hard) and not (base.shape[1] and np.abs(row @ base).max() > 1e-9))
-        self.k, self.e = np.array(self.k), np.array(self.e, float).reshape(-1, t.n)
+        self.aux = 0
+        if light:
+            self.tune(light, top)
+        self.k, self.e = np.array(self.k), np.array(self.e, float).reshape(-1, t.n + self.aux)
         rows = sorted(set(self.f))
         self.rows, self.r = rows, np.array([rows.index(z) for z in self.f], int)
         self.ne = len(rows)
@@ -166,7 +170,36 @@ class Zero:
         self.g = [np.rint(e[np.ix_(self.on, self.on)]) for _, e in gen if np.abs(e[np.ix_(self.on, self.on)]).max(initial=0) > 1e-9]
         self.whole = [np.rint(e) for _, e in gen]
 
+    def tune(self, light, top):
+        import m1_m4_physics as ph
+
+        t, c = self.t, self.t.c
+        hs, ls = ([c.name.index(z) for z in side] for side in light[:2])
+        ph = self.ph = ph.Physics(None, None, None, light[2], self.use, self)
+        self.aux = len(ls) - 1
+        self.e = [np.r_[e, np.zeros(self.aux)] for e in self.e]
+        for h in hs:
+            for i, z in enumerate(ls):
+                for k in range(1, top - 1):
+                    for r in t.rows([h, z], k):
+                        f = [h, z, *(t.on[q] for q in r)]
+                        co = ph.coef(f, 2)
+                        if abs(co) < 1e-12:
+                            continue
+                        a, v = ph.a[tuple(sorted(c.comp[j][0] for j in f))], c.vector(f)
+                        self.k.append(k + 2)
+                        self.f.append(-1 - h)
+                        self.e.append(np.r_[np.bincount(r, minlength=t.n), [float(q + 1 == i) for q in range(self.aux)]])
+                        self.c.append([(complex(x), Fraction(float(w)).limit_denominator(20736)) for x, w in zip(a, v, strict=True) if w])
+                        self.known.append(k <= 2)
+
     def d(self, y):
+        n = len(y) // 2
+        m = self.t.n
+        r, j = self.d_(np.r_[y[:m], y[n : n + m]])
+        return r, np.c_[j[:, :m], np.zeros((len(r), n - m)), j[:, m:], np.zeros((len(r), n - m))]
+
+    def d_(self, y):
         n = len(y) // 2
         x = np.exp(y[:n] + 1j * y[n:])
         r, j = [self.q @ np.abs(x) ** 2 - self.d0], [np.c_[self.q * 2 * np.abs(x) ** 2, np.zeros((len(self.d0), n))]]
@@ -193,11 +226,11 @@ class Zero:
 
     def solve(self, starts, seed=1, up=0.0, log=True, low=1e-6):
         """Zeros from random starts: [(largest vev, y)] and what stopped the others."""
-        rng, n, out, t0 = np.random.default_rng(seed), self.t.n, [], time.time()
+        rng, n, out, t0, m = np.random.default_rng(seed), self.t.n + self.aux, [], time.time(), self.t.n
         for s in range(starts):
             y = np.r_[np.log(rng.uniform(0.02, 0.4, n)), rng.uniform(-np.pi, np.pi, n)]
-            r = least_squares(lambda z: self.every(z)[0], y, lambda z: self.every(z)[1], xtol=1e-15, ftol=1e-15, gtol=1e-15, max_nfev=600, bounds=(np.r_[np.full(n, -16), np.full(n, -60)], np.r_[np.full(n, up), np.full(n, 60)]))
-            x = np.exp(r.x[:n])
+            r = least_squares(lambda z: self.every(z)[0], y, lambda z: self.every(z)[1], xtol=1e-15, ftol=1e-15, gtol=1e-15, max_nfev=600, bounds=(np.r_[np.full(n, -16), np.full(n, -60)], np.r_[np.full(m, up), np.full(n - m, 5), np.full(n, 60)]))
+            x = np.exp(r.x[:m])
             ok = 2 * r.cost < 1e-20 and x.min() > low
             if log:
                 print("  start", s, f"{2 * r.cost:.1e} | vevs {x.min():.2g} to {x.max():.3g}, median {np.median(x):.3g}", "ZERO" if ok else "", f"{time.time() - t0:.0f} s", flush=True)
@@ -205,20 +238,22 @@ class Zero:
                 out.append((float(x.max()), r.x))
         return sorted(out, key=lambda z: z[0])
 
-    def small(self, y, steps=60, rate=0.3):
+    def small(self, y, steps=80, rate=0.3, least=3e-3):
         """Along the zeros towards smaller vevs (least sum of |x|^p of the large ones), Newton after every step."""
         n, best = len(y) // 2, y
-        size = lambda z: np.log(np.sum(np.exp(8 * z[:n]))) / 8  # noqa: E731
+        m = self.t.n
+        size = lambda z: np.log(np.sum(np.exp(8 * z[:m]))) / 8 + 0.01 * np.sum(np.maximum(np.log(least) - z[:m], 0) ** 2)  # noqa: E731
         for _ in range(steps):
             _, j = self.every(best)
             u, s, w = np.linalg.svd(j)
             null = w[int((s > 1e-8 * s[0]).sum()) :]
-            g = np.r_[np.exp(8 * (best[:n] - size(best))), np.zeros(n)]
+            big = np.exp(8 * (best[:m] - best[:m].max()))
+            g = np.r_[big / big.sum() - 0.02 * np.maximum(np.log(least) - best[:m], 0), np.zeros(2 * n - m)]
             d = null.T @ (null @ g)
             if np.abs(d).max() < 1e-4:
                 break
             new = self.newton(best - rate * d / np.abs(d).max())
-            if new is None or size(new) > size(best) - 1e-5 or new[:n].min() < np.log(1e-6):
+            if new is None or size(new) > size(best) - 1e-5 or new[:m].min() < np.log(1e-6):
                 rate /= 2
                 if rate < 1e-3:
                     break
@@ -255,7 +290,7 @@ class Zero:
                 w = v * mp.exp(sum(e * z[i] for i, e in k))
                 f[r] += w
                 s[r] += abs(w)
-            x = [mp.exp(a) for a in z]
+            x = [mp.exp(a) for a in z[: self.t.n]]
             d = [mp.fsum(int(a) * abs(b) ** 2 for a, b in zip(row, x, strict=True) if a) / int(u) - t / int(u) for row, t in zip(q, d0, strict=True)]
             o = [mp.fsum(int(e[i, j]) * mp.conj(x[i]) * x[j] for i, j in np.argwhere(e)) for e in self.g]
             hist.append(mp.fsum(abs(a) ** 2 for a in [*f, *d, *o]))
@@ -274,7 +309,7 @@ class Zero:
         s = np.linalg.svd(self.every(y)[1], compute_uv=False)
         r = int((s > 1e-8 * s[0]).sum())
         x = np.zeros(len(self.ct.neu), complex)
-        x[self.on] = np.exp(y[:n] + 1j * y[n:])
+        x[self.on] = np.exp(y[: self.t.n] + 1j * y[n : n + self.t.n])
         g = [1j * a * x for a in self.ct.dq.T]
         for e in self.whole:
             g += [e @ x - e.T @ x, 1j * (e @ x + e.T @ x)]
@@ -302,22 +337,23 @@ def grow(p, y, log=True):
     return y, 1.0
 
 
-def main(labels, sets, key, top, starts, out, seed=1, more=0):
+def main(labels, sets, key, top, starts, out, seed=1, more=0, light=None):
     names, top, more = json.load(open(sets))[key], int(top), int(more)
     t0 = time.time()
-    p = Zero(labels, names, top + more, int(seed))
-    n = p.t.n
+    light = [light.split(":")[0].split(","), light.split(":")[1].split(","), 100] if light else None
+    p = Zero(labels, names, top + more, int(seed), light=light)
+    n, m = p.t.n + p.aux, p.t.n
     p.w = (p.k <= top).astype(float)
     print(key, "vevs", n, "| F", p.ne, "| terms by degree", {k: v for k, v in sorted(Counter(p.k.tolist()).items())}, "| status", {f"{a} {b}": v for (a, b), v in sorted(p.stat.items())}, "| misfit of the exact terms", f"{p.worst:.1e}", "| moduli of generators", dict(p.ex.scale), f"{time.time() - t0:.0f} s", flush=True)
     z = p.solve(int(starts), 7)
-    rec = {"set": key, "names": names, "degree": top, "seed": int(seed), "starts": int(starts), "zeros": len(z), "points": []}
+    rec = {"set": key, "names": names, "degree": top, "seed": int(seed), "starts": int(starts), "light": light, "zeros": len(z), "points": []}
     for _, y in z[:3]:
         y = p.small(y)
         V, y = p.sharp(y)
-        x = np.exp(y[:n])
+        x = np.exp(y[:m])
         fl = p.flat(y)
         print(f"  V = {mp.nstr(V, 3)} | vevs {x.min():.3g} to {x.max():.3g}, median {np.median(x):.3g} | real flat directions {fl[0]} (conditions {fl[1]}, gauge directions on the set {fl[2]}, broken generators {fl[3]}, gap {fl[4]:.0e} {fl[5]:.0e})", flush=True)
-        r = {"degree": top, "V": mp.nstr(V, 5), "vevs": [[float(np.log(x[i])), float(y[n + i])] for i in range(n)], "largest": float(x.max()), "median": float(np.median(x)), "flat": fl[0], "then": []}
+        r = {"degree": top, "V": mp.nstr(V, 5), "vevs": [[float(y[i]), float(y[n + i])] for i in range(m)], "largest": float(x.max()), "median": float(np.median(x)), "flat": fl[0], "then": []}
         w = y
         for k in range(top + 1, top + more + 1):
             p.w = (p.k < k).astype(float)
@@ -332,9 +368,9 @@ def main(labels, sets, key, top, starts, out, seed=1, more=0):
                 r["then"].append({"degree": k, "lost at weight": s})
                 break
             V, u = p.sharp(u)
-            v = np.exp(u[:n])
-            print(f"    degree {k}: V {mp.nstr(V, 3)} | largest change of a vev, factor {np.exp(np.abs(u[:n] - w[:n]).max()):.3g} | vevs up to {v.max():.3g} | real flat {p.flat(u)[0]}", flush=True)
-            r["then"].append({"degree": k, "V": mp.nstr(V, 5), "largest factor": float(np.exp(np.abs(u[:n] - w[:n]).max())), "largest": float(v.max()), "flat": p.flat(u)[0]})
+            v = np.exp(u[:m])
+            print(f"    degree {k}: V {mp.nstr(V, 3)} | largest change of a vev, factor {np.exp(np.abs(u[:m] - w[:m]).max()):.3g} | vevs up to {v.max():.3g} | real flat {p.flat(u)[0]}", flush=True)
+            r["then"].append({"degree": k, "V": mp.nstr(V, 5), "largest factor": float(np.exp(np.abs(u[:m] - w[:m]).max())), "largest": float(v.max()), "flat": p.flat(u)[0]})
             w = u
         rec["points"].append(r)
         p.w = (p.k <= top).astype(float)

@@ -23,6 +23,7 @@ from e62f_set_rules import Content
 from generic_count_lib import Model, reduce
 from generic_count_matter import rank
 from generic_count_point import dflat
+from generic_count_protect import safe
 from generic_count_sets import Count
 from m1_m4_lists import Fast
 
@@ -180,9 +181,12 @@ def select(ct, res, extra, log=print):
     """Stage A."""
     good, n = [], Counter()
     for r in res:
-        if r["massless"]["L"] > 1 or r["U1"][0] or sum(v for k, v in r["massless"].items() if k != "L") > extra:
+        if r["massless"]["L"] > 1 or sum(v for k, v in r["massless"].items() if k != "L") > extra:
             continue
         n["light pairs"] += 1
+        if "safe" not in r:
+            b = ct.m.lattice(ct.neu[r["on"]])
+            r["safe"] = safe(ct.m, b, ct.massless(b)[1])
         if r["safe"] is None or min(r["safe"][:2]):
             continue
         n["proton, dimension 4"] += 1
@@ -207,10 +211,15 @@ def main(labels, sets, out, top, extra, seconds=1e9):
     with open(sets, "rb") as h:
         res = pickle.load(h)
     res = res[0] if isinstance(res, tuple) else res
-    good = select(ct, res, int(extra))
+    if os.path.exists(out + ".sel"):
+        good = pickle.load(open(out + ".sel", "rb"))
+    else:
+        good = select(ct, res, int(extra))
+        pickle.dump(good, open(out + ".sel", "wb"))
     print(len(good), "to score", f"{time.time() - t0:.0f} s", flush=True)
     rows = json.load(open(out)) if os.path.exists(out) else []
     have = {tuple(x["vevs"]) for x in rows}
+    t0 = time.time()
     good.sort(key=lambda r: (sum(v for k, v in r["massless"].items() if k != "L"), -r["excess"]))
     for i, r in enumerate(good):
         if tuple(ct.m.c.name[ct.neu[i]] for i in r["on"]) in have:
@@ -219,7 +228,7 @@ def main(labels, sets, out, top, extra, seconds=1e9):
             print("stopped by the clock at", i)
             break
         rows.append(stage(labels, ct, fast, r, int(top), extra)[0])
-        if len(rows) % 20 == 0:
+        if len(rows) % 10 == 0:
             print("  ", len(rows), Counter(x["solvable from"] for x in rows), f"{time.time() - t0:.0f} s", flush=True)
             json.dump(rows, open(out, "w"))
     json.dump(rows, open(out, "w"))

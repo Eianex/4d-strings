@@ -275,12 +275,13 @@ def main(path, out):
     rec = pickle.load(open(path, "rb"))
     right, es = ru.Right(), ff.entries()
     f = ff.fields(right, es[ENTRY])
-    lab, roots, _ = ff.labels(f)
+    lab, roots, half = ff.labels(f)
     assert (lab == rec["lab"]).all()
     low = ff.lowered(right)
     supp = [np.array([a for j, a in low if j == i]).round().astype(int) for i in range(3)]
     lt = Lattice(f, lab, roots, supp)
     print("lattice rank", len(lt.b), "det", round(abs(np.linalg.det(lt.g.astype(float)))))
+    halves = np.array([lt.co([int(t) for t in np.r_[x, np.zeros(10, int)]]) for x in half])
     ph, pd, cost = currents(supp)
     tf = supercurrent(lt, supp, ph, pd)
     print("commuting currents: cost", cost, "phases x 72", np.round(72 * ph, 6))
@@ -311,6 +312,11 @@ def main(path, out):
             for b, t in tb.items():
                 rows.append(list(b))
                 rhs.append(tb[tuple(int(z) for z in np.array(b) @ mat)] - t - Fr(quad(h, b), 2))
+        # trivial on the six half roots: it commutes with the diagonal colour and weak groups
+        for hr in halves:
+            rows.append(hr.tolist())
+            rhs.append(-Fr(quad(h, hr), 2))
+            assert (hr @ mat == hr).all()
         x, d, v, bad = solve(rows, rhs, len(lt.b))
         ws = np.array(lt.co([0] * 28 + [6] * 3 + [-18]))
 
@@ -319,7 +325,7 @@ def main(path, out):
         w = xi(ws)
         at = {tuple(r): i for i, r in enumerate(lt.x.tolist())}
         img = [at.get(tuple(r)) for r in (lt.x @ mat).tolist()]
-        print("s of trace", np.trace(s), "| supercurrent equations violated", bad, "of", len(rows), "| free characters", d.count(0), [t for t in d if t > 1],
+        print("s of trace", np.trace(s), "| supercurrent and half-root equations violated", bad, "of", len(rows), "| free characters", d.count(0), [t for t in d if t > 1],
               "| W phase", w, "| fields without image", sum(i is None for i in img), "| fixed", sum(i == j for i, j in enumerate(img)))
         if bad or None in img:
             continue
@@ -332,7 +338,7 @@ def main(path, out):
                 cub += 1
                 viol += (sum(xis[i] for i in m) - w) % 1 != 0
         print("cubic couplings", len(cs), "all fields fixed", cub, "violations", viol)
-        sols.append({"s": s, "mat": mat, "h": h, "x": x, "xi": xis, "w": w, "img": img, "d": d})
+        sols.append({"s": s, "mat": mat, "h": h, "x": x, "xi": xis, "xi root": [xi([int(t) for t in r]) for r in lt.root], "w": w, "img": img, "d": d})
     keep = {k: getattr(lt, k) for k in ("b", "g", "low", "x", "root")}
     pickle.dump({"lattice": keep, "sols": sols, "gl": gl, "g": g}, open(out, "wb"))
 

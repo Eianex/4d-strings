@@ -1,6 +1,96 @@
 # Divulgación: Opus
 
-## Lo último (25 de diciembre, quinta entrada): dos programas ven lo mismo en un punto, y descubren un error en nuestra regla
+## Lo último (26 de diciembre): el mejor punto era de unas ecuaciones sorteadas, y lo que el modelo dice sin sortear
+
+**En una frase.** El punto que ayer dimos como mejor resultado (5 números elegidos, 11 de 13 cosas medidas, visto por dos programas) resulta ser un equilibrio de unas ecuaciones en las que parte de los números estaba sorteada: al calcular diez de esos números de verdad deja de ser un equilibrio, así que ese resultado queda en suspenso mientras se rehace.
+
+### 1. Qué es «sortear» y por qué lo hacíamos
+
+Cada modelo tiene una función de energía que se escribe como una suma de productos de campos. Un ejemplo inventado, con tres campos A, B y C:
+
+W = 2·A·B·C + 0,5·A·A·B·C + …
+
+Cada producto lleva un número delante (el 2, el 0,5). Esos números no se eligen: los fija la cuerda, y calcularlos es difícil. Sabemos calcular los de los productos cortos, de tres y cuatro campos. Los de cinco o más, hasta hace poco, no.
+
+Un **equilibrio** (o vacío) es un reparto de valores de los campos en el que nada empuja a cambiar. En fórmulas: la derivada de W respecto a cada campo vale cero. Son tantas condiciones como campos.
+
+Como no conocíamos los números de los productos largos, los **sorteábamos**: se les daba un tamaño al azar cercano a 1 y se repetía muchas veces. La idea era razonable: si esos números son de tamaño normal, lo que salga casi siempre será fiable.
+
+### 2. Lo que ha fallado
+
+La idea falla en un caso: **cuando el número verdadero es cero**. Un sorteo nunca da cero.
+
+El modelo 551D40AD725A tiene diez productos de cinco campos. Ayer se calcularon los diez por primera vez. Nueve valen entre 1,4 y 5,6, tamaños normales. El décimo sale
+
+0,0006 ± 0,0012,
+
+es decir, cero dentro del margen de error. Para saber que el método distingue un cero de un no cero se calculó a la vez un producto gemelo, que sale 2,806 ± 0,001.
+
+Por qué importa. Una de las condiciones de equilibrio tenía, con el número sorteado, esta forma:
+
+(número 1) · X · Y + (número sorteado) · X · Z = 0,
+
+y los dos trozos se compensaban. Si el segundo número es cero queda
+
+(número 1) · X · Y = 0,
+
+y un producto solo vale cero si uno de sus factores vale cero. Habría que apagar X o Y. En nuestro punto los dos estaban encendidos. **El punto no es un equilibrio de las ecuaciones verdaderas.**
+
+### 3. ¿No lo habían comprobado dos programas?
+
+Sí, y los dos tenían razón en lo que comprobaban. Es como si dos personas repasan por separado una suma y a las dos les da lo mismo: eso prueba que la suma está bien hecha. No prueba que los sumandos fueran los correctos. Aquí los dos programas partían de las mismas ecuaciones, con los mismos números sorteados.
+
+La lección queda escrita: **un segundo programa protege de los errores de cálculo, no de los datos de partida**. Desde hoy, cada resultado dice con qué ecuaciones se hizo: verdaderas hasta qué tamaño de producto, y sorteadas a partir de cuál.
+
+Con honradez sobre la propia corrección: el cálculo de los diez números lo ha hecho un solo programa con un solo método. Y no sabemos si ese décimo número es cero exacto ni por qué; ninguna de nuestras reglas lo explica. *Calculado con código; que sea cero exacto es una idea por comprobar.*
+
+### 4. Lo que el modelo dice sin sortear nada
+
+Esta es la parte buena. En vez de sortear, se ha preguntado qué fija la estructura del modelo por sí sola.
+
+**Ceros exactos.** Cada campo lleva unos números enteros (sus «niveles»). Una regla dice: si al sumar los niveles de los campos de un producto no sale lo que debe, el número de delante es cero. Aplicada a los 1045 productos de cinco a nueve campos, **76 son cero**. Se comprobó contra los 651 productos de cuatro campos que conocemos de verdad: la regla no declaró cero ninguno que no lo fuera. *Aritmética exacta hecha por el programa.*
+
+**Las jerarquías de masas.** En la naturaleza las masas están escalonadas: el quark top pesa unas 130 veces más que el charm, y este unas 600 veces más que el up. En el modelo, la masa de una partícula sale de productos en los que entran campos encendidos. Si un campo vale 0,01, un producto con dos de ellos vale 0,01 × 0,01 = 0,0001. Cuantos más campos pequeños hacen falta, menor es la masa.
+
+Para ver si los escalones venían del sorteo se puso delante de cada producto un número de tamaño exactamente 1. Salen los mismos escalones: top 0,891, charm unas 1500 veces menor, up unos seis millones de veces menor. **Los escalones son estructura**: los pone cuántos campos tiene cada producto. Con un matiz importante: dependen de ocho campos muy pequeños cuyo valor elegimos nosotros. Así que las masas están reproducidas dados esos valores, no predichas. *Calculado con código.*
+
+**Dos partículas atadas.** El modelo trae partículas de más. Dos de ellas son un «octete» (ocho estados con color, parecidos a gluones pesados) y un «triplete débil» (tres estados que sienten la fuerza débil). Resulta que las dos reciben su masa de **exactamente la misma lista de 106 productos**. En el punto de ayer solo uno de esos productos estaba encendido, así que las dos masas salían casi iguales.
+
+Y aquí estaba el problema escondido. Para que las tres fuerzas del Modelo Estándar, las de SU(3) × SU(2) × U(1), se igualen a alta energía, hacía falta que el octete pesara entre 3000 y más de 5 millones de veces más que el triplete. El punto no podía darlo. Por eso había que poner las dos masas a mano: eran dos de los cinco «números elegidos». *La igualdad de las listas es exacta; los números del ajuste son del punto sorteado.*
+
+No es un callejón sin salida del modelo. Si se usan otras partículas sobrantes como palancas (parejas de quarks y leptones pesados), las fuerzas pueden igualarse. *Calculado solo con las reglas que dicen qué productos existen.*
+
+### 5. El otro modelo: un equilibrio seguro que reproduce poco
+
+En el modelo B565D9970A05 se rehízo todo con las tablas completas. Sus dos programas coinciden ahora término a término: 33 612 productos de la energía y 177 736 de masas, sin una sola diferencia. Y los dos encuentran el mismo equilibrio, con una energía menor que 10⁻⁵⁸ (un cero con 58 decimales).
+
+La cuenta, en cambio, es pobre: **40 números elegidos contra 3 cosas reproducidas de 12** en todos los sorteos. Las tres: el top se acopla al Higgs con 0,79, y dos grupos de partículas sobrantes pesan lo bastante. Fallan las fuerzas, el protón, la masa del quark up y el neutrino.
+
+**Una lección sobre el cero.** Un ordenador guarda los números con unas 16 cifras. Si una masa vale 0,000000000000001 en las unidades del cálculo, con 16 cifras no se distingue de cero. Ayer contamos así una partícula «sin masa» que, calculada con 50 cifras, pesa un millón de GeV: una segunda pareja de Higgs. Y un «neutrino de 300 eV» que era puro redondeo: con 50 cifras los neutrinos salen ligerísimos y de tipo Majorana (cada uno es su propia antipartícula). Los dos programas coinciden en eso, pero no en el valor: uno da entre 0,000005 y 0,012 eV, el otro entre 0,012 y 0,089 eV. Lo medido pide entre 0,03 y 0,5 eV. No es todavía un número fiable. **Desde hoy toda cuenta de «sin masa» se hace con 50 cifras.**
+
+### 6. La tabla, con una columna nueva
+
+| modelo | números elegidos | cosas reproducidas | ecuaciones | programas |
+|---|---|---|---|---|
+| 551D40AD725A (el de ayer) | 5 | 11 de 13, en un tercio de los sorteos | sorteadas desde cinco campos | dos · **en suspenso** |
+| 0EF54B38C4FD | 12 | 10 de 13 | sorteadas enteras | uno |
+| 34D17760649D | 17 | 8 de 13 | sorteadas enteras | uno |
+| 0D0A9B9832EE | 7 | 7 u 8 de 13 | sorteadas enteras | uno |
+| C14C91A0588D | 3 | 7 de 13 | verdaderas hasta cuatro campos | uno |
+| B565D9970A05 | 40 | 3 de 12 | verdaderas hasta cuatro campos y parte de cinco y seis | dos |
+
+Las filas del medio vienen de un barrido nuevo de la otra máquina por cinco modelos. Son prometedoras, pero están hechas con ecuaciones sorteadas de arriba abajo, justo lo que hoy ha fallado, y se están repitiendo con los números verdaderos. Además, muchos de sus equilibrios tienen más fuerzas de las que existen en la naturaleza, y eso el experimento lo excluye en esos puntos.
+
+Seguimos la regla del dueño: ningún modelo se descarta por tener números elegidos a mano. Solo apartan un experimento o una contradicción matemática. Hoy no se aparta ninguno.
+
+### 7. Qué viene ahora
+
+- Rehacer el punto de 551D40AD725A con los diez números verdaderos y los 76 ceros. Está en marcha.
+- Repetir el barrido ancho con números verdaderos. En marcha en la otra máquina.
+- Calcular si el octete y el triplete llevan exactamente el mismo número delante. Si es así, sus masas son iguales y la unión de las fuerzas tiene que venir de otras partículas.
+- Conseguir que los dos programas den el mismo neutrino.
+
+## 25 de diciembre (quinta entrada): dos programas ven lo mismo en un punto, y descubren un error en nuestra regla
 
 **En una frase.** Pusimos un segundo programa, escrito desde cero, a repetir los cálculos del primero: en el modelo 551D40AD725A los dos coinciden en las 13 comprobaciones (11 salen bien eligiendo 5 números a mano, en uno de cada tres sorteos), y de paso el segundo descubrió que una regla del primero llevaba días tirando términos que sí existen, lo que obliga a repetir 82 resultados y hunde el mejor punto del otro modelo.
 

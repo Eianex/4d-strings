@@ -79,3 +79,134 @@ def run(ci, right, shift=None):
 
 
 HALF = Fr(1, 2)
+
+
+# ---------------------------------------------------------------------- reading
+def su3_weights(a, b):
+    """{Dynkin labels: multiplicity} of the SU(3) representation with highest weight (a, b)."""
+    out, layer = {}, 0
+    while a >= 0 and b >= 0:
+        # the boundary of the weight diagram of (a, b), every weight of it once
+        pts = set()
+        w = (a, b)
+        if a == 0 and b == 0:
+            pts.add(w)
+        steps = ([(-1, 2)] * 0)
+        # walk the hexagon: subtract a1 = (2, -1) a times, a1 + a2 = (1, 1) b times, a2 = (-1, 2) ...
+        path = [(-2, 1)] * a + [(-1, -1)] * b + [(1, -2)] * a + [(2, -1)] * b + [(1, 1)] * a + [(-1, 2)] * b
+        for st in path:
+            pts.add(w)
+            w = (w[0] + st[0], w[1] + st[1])
+        assert w == (a, b) and not steps
+        for p in pts:
+            out[p] = layer + 1
+        if a == 0 or b == 0:
+            # triangle: inner layers keep the multiplicity
+            m = layer + 1
+            inner = _triangle(a, b)
+            for p in inner:
+                out.setdefault(p, m)
+            break
+        a, b, layer = a - 1, b - 1, layer + 1
+    return out
+
+
+def _triangle(a, b):
+    """All weights of the representation (a, 0) or (0, b) (multiplicity one each)."""
+    pts = set()
+    if b == 0:
+        for i in range(a + 1):
+            for j in range(a + 1 - i):
+                k = a - i - j  # i boxes of weight (1,0), j of (-1,1), k of (0,-1)
+                pts.add((i - j, j - k))
+    else:
+        for i in range(b + 1):
+            for j in range(b + 1 - i):
+                k = b - i - j
+                pts.add((j - i, k - j))
+    return pts
+
+
+def dim(a, b):
+    return (a + 1) * (b + 1) * (a + b + 2) // 2
+
+
+def decompose(weights):
+    """{(labels of three SU(3)): n} -> {((a,b),(a,b),(a,b)): multiplicity} by highest weights."""
+    import itertools
+
+    left = {k: v for k, v in weights.items() if v}
+    out = {}
+    while left:
+        # a highest weight: dominant, with the largest height
+        dom = [w for w in left if all(x >= 0 for x in w)]
+        assert dom, left
+        top = max(dom, key=lambda w: (sum(w), w))
+        n = left[top]
+        assert n > 0, (top, n)
+        hw = ((top[0], top[1]), (top[2], top[3]), (top[4], top[5]))
+        out[hw] = n
+        ws = [su3_weights(*h) for h in hw]
+        for (w1, m1), (w2, m2), (w3, m3) in itertools.product(*[w.items() for w in ws]):
+            key = w1 + w2 + w3
+            left[key] = left.get(key, 0) - n * m1 * m2 * m3
+            assert left[key] >= 0, (hw, key)
+            if not left[key]:
+                del left[key]
+    return out
+
+
+def labels(res):
+    """Matrix turning the charges on the I basis into the six Dynkin labels (cycles 2, 3, 6)."""
+    import sympy as sp
+
+    ib = sp.Matrix(res["I"])
+    rows, at = [], 0
+    for c in ab.CYCLES[11]:
+        for i in range(2):
+            s = sp.zeros(1, ib.cols)
+            for k in range(c):
+                s[2 * (at + k) + i] = 1
+            x = ib.T.solve(s.T)  # s = x . I basis (exact: s lies in I)
+            assert (x.T * ib - s).is_zero_matrix
+            rows.append([Fr(int(v.p), int(v.q)) for v in x])
+        at += c
+    return rows
+
+
+def read(name):
+    from collections import Counter
+
+    res = pickle.loads((ab.TMP / name).read_bytes())
+    lab = labels(res)
+    print("model:", res["right"], "shift", res["shift"], "closure", res["closure"], "lattices", res["lats"])
+    print("below zero mass:", res["below"])
+    table, ferm, allf = {}, Counter(), Counter()
+    for a, st in res["spec"].items():
+        by = defaultdict(dict)
+        for (ch, r, _pl2), n in st.items():
+            w = tuple(sum(x * c for x, c in zip(row, ch, strict=True)) for row in lab)
+            assert all(x.denominator == 1 for x in w), w
+            w = tuple(int(x) for x in w)
+            by[r][w] = by[r].get(w, 0) + n
+            if r[0] == HALF:
+                allf[ch] += n
+        for r, ws in sorted(by.items()):
+            dec = decompose(ws)
+            table[(a, r)] = dec
+            if r[0] == HALF:
+                for k, n in dec.items():
+                    ferm[k] += n
+    for (a, r), dec in table.items():
+        if r[0] in (1, HALF):
+            print("sector", a, "r", tuple(str(x) for x in r), "v.r", str(sum(Fr(x) * Fr(y) for x, y in zip(r, ab.RIGHTS[res["right"]][2], strict=True))),
+                  " + ".join(f"{n} x ({dim(*k[0])},{dim(*k[1])},{dim(*k[2])}){k}" for k, n in sorted(dec.items())))
+    cub, lin = fa.anomaly_tensors(allf)
+    print("helicity +1/2 Weyl fermions:", sum(allf.values()), "cubic anomaly tensor:", dict(cub), "linear:", dict(lin))
+    return res, table, ferm
+
+
+if __name__ == "__main__":
+    import sys
+
+    read(sys.argv[1])

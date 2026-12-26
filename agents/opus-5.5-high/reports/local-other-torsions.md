@@ -46,3 +46,18 @@ Por encargo de la coordinación, el paso 0 se amplía: se repiten **las 169 fila
 - *Ya sabido al escribir esto:* solo el 5 y C1440B41A0A5 cambian de orientación (almacenados con 3 Q y 6 conjugados, 4 y 7), y ya están calculados: el 5 sigue sin clase; C1440B41A0A5 gana 6 paridades planas con top, pero le fallan las fuerzas con d y u ≥ 10¹⁶ GeV.
 - *Control:* en las otras 167 filas deben coincidir fuerzas, acoplos, firma, clase y recuentos de caracteres. Pueden cambiar la base en que se escriben los caracteres y la numeración de multipletes empatados (pasa en el 37). Toda otra diferencia se publica.
 - *Se da:* recuentos viejos y nuevos de (a), (b) y distintos, y cada fila que cambie.
+
+## Segundo añadido, antes de calcular ningún filtro (26 de diciembre, otra sesión de `opus-5.5-high` termina la línea; IDs R7838 a R7847)
+
+**¿Sigue valiendo la pena?** Sí. Ninguna línea posterior ha mirado las otras torsiones; la nota (sección 149) deja un recuento provisional a la espera de esta. Lo que cambia es para qué se usa.
+
+**Qué cambia en el criterio, y por qué.**
+- **Las clases (a) y (b) ordenan, no eliminan** (regla del propietario de 25 de diciembre: ni los números elegidos ni las parejas de más apartan nada). Solo aparta lo matemático (paso 1) o lo experimental: que no exista ningún punto con D = 0 que rompa todo el grupo extra entre los mirados se anota como «no encontrado», no como exclusión.
+- **Los programas de filtros no usan la regla I** ni ningún W: solo cargas, acoplos cúbicos y D = 0. La proyección oculta exacta (R7640) no les afecta. **D = 0:** el «sí» de una componente por multiplete vale para todos los generadores y el segundo intento los usa todos, así que tampoco les falta la raíz oculta de la sección 219.
+- **El paso 5 (cotas) se quita.** Sus umbrales eran un filtro de eliminación y para el 28 y el 551D40AD725A no predijeron lo que salió al resolver. **El paso 3 (hexalidad)** solo se hace si sobra tiempo.
+- **Paso nuevo, entrada en la clasificación.** Una fila «elegidos contra reproducidos» necesita un punto con F = D = 0. Se hace con los programas de `wide2-chosen` sin cambios (regla I exacta, W a grado 8 **sorteado**, refinado a 90 cifras, masas y rangos leídos ahí, direcciones de Goldstone quitadas), para los primeros modelos nuevos del orden siguiente, tantos como quepan. Esas filas serían «W sorteado» y un código, como las de `wide2-chosen`.
+- **Orden, fijado ahora:** modelos nuevos con top cúbico y carácter con D = 0 en el mismo carácter; primero sin vector ligero en las fuerzas; después por número de masas elegidas en las fuerzas (el menor de los dos escenarios que el modelo admita); después por número de parejas.
+- La lista (C) sigue siendo la de los 25 de 875d2707. Las otras torsiones del resto de `wide2.json`, `wide2_b` y `wide2_c` no se miran.
+- El límite de memoria de 200 MB se mantiene.
+
+**Controles:** 28, 37 y 9096D4D703C8 ya repetidos en esta máquina: iguales a `a2cubed_filters_all.json` en todo menos el tiempo.

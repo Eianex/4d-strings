@@ -220,7 +220,7 @@ def run(d, scan, out, per, todo):
             res["masses"], res["yukawa"], res["proton"] = m, y, k.proton()
             st = [s for j in k.on for s in g.states[j]]
             res["D"] = dflat(f, st, row)
-            if res["D"][1] < 1e-18 and res["D"][2] == 12:
+            if res["D"][1] < 1e-22 and res["D"][2] == 12:
                 solved.add((z["class"], z.get("N")))
             res["chi"] = [[p, on, c] for p, on, c in ch]
             line["characters"].append(res)

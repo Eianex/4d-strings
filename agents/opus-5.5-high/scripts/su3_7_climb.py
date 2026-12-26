@@ -1,7 +1,7 @@
 # ruff: noqa: E501
 """Local search over all-order flat supports (su3_7_supports.py): D = 0 with exactly the Standard Model group, fewest pairs without
-an allowed mass term up to 8 fields (su3_7_pairs.py); Goldstone pairs are counted (minimum d 0, e 2, L 1, 8 1).  Task su3-7-vacuum.
-Run: python FILE SEED SECONDS OUT.jsonl
+an allowed mass term at any degree up to 40 (su3_7_pairs.py); Goldstone pairs are counted (minimum d 0, e 2, L 1, 8 1).  Task su3-7-vacuum.
+Run: python FILE SEED SECONDS OUT.jsonl [FIELDS KEPT OFF, comma separated]    (1,2,63 = two of the three A and the neutral P3 off: only then can octets and W3 get a mass)
 """
 
 import json
@@ -16,8 +16,10 @@ BASE = {"Q": 0, "u": 0, "d": 0, "e": 2, "L": 1, "8": 1, "W": 0}
 WEIGHT = {"Q": 1, "u": 1, "d": 1, "e": 1, "L": 1, "8": 0.7, "W": 0.7}
 
 
-def main(seed, seconds, out):
+def main(seed, seconds, out, never=()):
     w = ss.Weights()
+    for i in never:
+        w.cuts.append(np.eye(w.n, dtype=int)[i] * 2)  # a cut that no support containing i passes
     p = sp.Pairs()
     rng = np.random.default_rng(seed)
     f = open(out, "a")  # noqa: SIM115
@@ -35,10 +37,10 @@ def main(seed, seconds, out):
             return seen[key]
         vevs = [sp.row(w.tag[i], w.q[i]) for i in key]
         s = sp.summary(sp.masses(p, vevs), (5, 6, 8, 40))
-        left = {k: s[k][2] - BASE[k] for k in s}
+        left = {k: s[k][3] - BASE[k] for k in s}
         score = sum(WEIGHT[k] * v for k, v in left.items())
         seen[key] = (score, left)
-        f.write(json.dumps({"support": key, "left up to 8 fields": left, "unpaired at degree 5, 6, 8, 40": s, "score": score}) + "\n")
+        f.write(json.dumps({"support": key, "left": left, "unpaired at degree 5, 6, 8, 40": s, "score": score}) + "\n")
         f.flush()
         return seen[key]
 
@@ -70,4 +72,4 @@ def main(seed, seconds, out):
 
 
 if __name__ == "__main__":
-    main(int(sys.argv[1]), float(sys.argv[2]), sys.argv[3])
+    main(int(sys.argv[1]), float(sys.argv[2]), sys.argv[3], [int(x) for x in sys.argv[4].split(",")] if len(sys.argv) > 4 else ())

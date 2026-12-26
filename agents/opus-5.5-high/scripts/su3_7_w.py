@@ -134,7 +134,13 @@ def value(fields, pat, pts):
         ops += [pts[nm], [0, *[name[s, a] for a in range(len(axes(nm)))]]]
     for t in [*pat[1], *extra]:
         ops += [EPS, [name[x] for x in t]]
-    return np.einsum(*ops, [0], optimize="greedy")
+    ops = [(ops[i], list(ops[i + 1])) for i in range(0, len(ops), 2)]
+    while len(ops) > 1:  # pairwise, always the pair with the smallest growth
+        i, j = min(itertools.combinations(range(len(ops)), 2), key=lambda p, q=[set(o[1]) for o in ops]: len(q[p[0]] ^ q[p[1]]) - max(len(q[p[0]]), len(q[p[1]])) + 100 * (not (q[p[0]] & q[p[1]]) - {0}))
+        (a, x), (b, y) = ops[i], ops[j]
+        o = sorted((set(x) ^ set(y)) | ({0} & (set(x) | set(y))))
+        ops = [*[t for k, t in enumerate(ops) if k not in (i, j)], (np.einsum(a, x, b, y, o), o)]
+    return ops[0][0]
 
 
 def points(rng, n):
@@ -157,7 +163,7 @@ def independent(c, seed=0, batch=30, quiet=60):
     for p in split_patterns(fields, rng) if all(x[0] in "ABDE" for x in fields) else patterns(fields, rng):
         v = value(fields, p, pts)
         nv = np.linalg.norm(v)
-        r = v / max(nv, 1e-9)
+        r = v / nv if nv > 1e-8 else 0 * v  # entries of order one: a true invariant is never that small
         for _ in range(2):
             r = r - (basis.conj() @ r) @ basis
         if np.linalg.norm(r) > 1e-7:

@@ -104,22 +104,31 @@ class Vars:
         ms = self.monomials(c)
         if not ms:
             return [], np.zeros((0, len(pats)))
-        idx = np.array(ms)
-        n = len(ms) + 12
-        z = np.exp(2j * np.pi * rng.random((n, len(self.names)))) * rng.uniform(0.7, 1.3, (n, len(self.names)))
-        # weights force equal powers of the parts, so one phase average on the first part leaves the multilinear terms
-        v1 = 0
-        for a in 1j ** np.arange(4) if self.parts else [1]:
-            d = self.dense(z * np.where(np.array(self.part) == 1, a, 1))
-            v1 = v1 + np.array([sw.value(fields, p, d) for p in pats]).T * np.conj(a) / (4 if self.parts else 1)
-        mon = np.prod(z[:, idx], axis=2)
-        co, *_ = np.linalg.lstsq(mon, v1, rcond=None)
-        err = np.abs(mon @ co - v1).max()
-        assert err < 1e-7 * max(1, np.abs(v1).max()), (fields, err)
-        co = co.real if np.abs(co.imag).max() < 1e-8 else co
-        co[np.abs(co) < 1e-9] = 0
-        keep = np.abs(co).max(1) > 0
-        return [m for m, k in zip(ms, keep, strict=True) if k], co[keep]
+        part = np.array(self.part)
+        groups = defaultdict(list)
+        for i, m in enumerate(ms):
+            groups[tuple(x for x in m if part[x])].append(i)
+        out = np.zeros((len(ms), len(pats)))
+        for ch, ids in groups.items():  # one charged field of every part at a time
+            idx = np.array([ms[i] for i in ids])
+            n = len(ids) + 8
+            on = part == 0
+            on[list(ch)] = True
+            z = np.exp(2j * np.pi * rng.random((n, len(part)))) * rng.uniform(0.7, 1.3, (n, len(part))) * on
+            # weights force equal powers of the parts, so one phase average on the first part leaves the multilinear terms
+            v1 = 0
+            for a in 1j ** np.arange(4) if self.parts else [1]:
+                d = self.dense(z * np.where(part == 1, a, 1))
+                v1 = v1 + np.array([sw.value(fields, p, d) for p in pats]).T * np.conj(a) / (4 if self.parts else 1)
+            mon = np.prod(z[:, idx], axis=2)
+            co, *_ = np.linalg.lstsq(mon, v1, rcond=None)
+            err = np.abs(mon @ co - v1).max()
+            assert err < 1e-7 * max(1, np.abs(v1).max()), (fields, err)
+            assert np.abs(co.imag).max() < 1e-8
+            out[ids] = co.real
+        out[np.abs(out) < 1e-9] = 0
+        keep = np.abs(out).max(1) > 0
+        return [m for m, k in zip(ms, keep, strict=True) if k], out[keep]
 
 
 def tables(top, sectors=("Q", "u", "d", "e", "L", "8", "W", "top", "down", "lep"), path=None):

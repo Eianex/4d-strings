@@ -24,3 +24,22 @@ Nada calculado con código. A mano, antes de escribir esto, he visto que las dos
    10⁻³–0,6; 12 tau/bottom en 0,1–10; 13 ν₃ en 0,03–0,5 eV sin otro neutro ligero que se mezcle. Aparte, sin sumar: las nueve masas cargadas y las dos diferencias
    de oscilación. Dos leyes, por sorteo. «N elegidos contra M reproducidas», con las direcciones planas ajustadas contadas.
 7. Solo el experimento y la consistencia matemática excluyen. Presupuesto seis horas, un proceso.
+
+## Criterios añadidos a mitad de la tarea (26 de diciembre, 14:35 UTC, tras las órdenes «sin ruleta» y «solo preguntas finitas»)
+
+Sustituyen a los puntos 3, 4 y 6 de arriba en lo que chocan. Ningún coeficiente desconocido se sortea para buscar o ajustar un vacío. La búsqueda con
+sorteo que ya estaba hecha se para y no cuenta. Escrito después de conocer los signos, los coeficientes cúbicos, las reglas exactas y que hay soportes
+planos hasta grado 60; antes de tener los certificados de «todo grado» completos y de decidir P2 y P3.
+
+- **P1. ¿Tiene el modelo un vacío supersimétrico exacto a todo orden de perturbación, sin usar ningún coeficiente desconocido, con el grupo exacto del
+  Modelo Estándar en el sector que actúa?** Sí = un conjunto de campos S con certificado exacto (retículo o Farkas racional) de que ningún monomio con a lo
+  sumo un campo fuera de S está permitido, más un punto D = 0 en ≥ 34 cifras con grupo de dimensión 12. No = demostración de que ningún S rompe del todo.
+  Un sí quita la incógnita principal (los coeficientes); un no diría que todo vacío depende de números que no sabemos. Basta un caso; parada al tenerlo.
+- **P2. ¿Puede un vacío así dar masa a todos los estados extra?** Lista finita: una pregunta por sector (Q, u, d, e, dobletes, octetes, triplete débil).
+  Sí = S y los términos de masa con rango completo permitidos. No = un sector en el que ningún S plano permite el término; se demuestra a mano o con un programa entero que
+  añade cortes hasta quedar sin solución (con el grado máximo dicho). Un no enseña que ese vacío exacto no es el nuestro sin un paso más
+  (cancelación entre términos de F o rotura de supersimetría). Parada: una respuesta por sector, una hora de cálculo en total.
+- **P3. ¿Hasta qué orden es exacto el punto especial del informe anterior?** Respuesta = primer grado con un término F permitido por las reglas exactas.
+- **P4. ¿Qué fuerza la familia como triplete de un SU(3) gauge en las matrices de Yukawa?** Respuesta = forma exacta del primer invariante de cada una, para todo
+  valor de los coeficientes; se dice si choca con c/t, s/b, μ/τ medidos.
+- **Recuento.** «Reproducido» = sale para todo valor de los coeficientes desconocidos. Al lado, número de cantidades libres que quedan (direcciones planas incluidas).

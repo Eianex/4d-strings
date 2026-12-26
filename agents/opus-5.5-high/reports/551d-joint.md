@@ -1,5 +1,7 @@
 # 551D40AD725A, carácter 39: ¿son compatibles las comprobaciones que fallan? (estructura antes que búsqueda)
 
+> **Nota de integración (26 de diciembre de 2026).** B2 falla la comprobación 13 cuando su relleno respeta la simetría oculta: neutrino de Dirac de 6,8 eV y 11 de 13 (R8064, `goldstone-review.md`). «Sin conflicto estructural» queda sin probar. Las demás masas sorteadas son provisionales.
+
 Tarea `551d-joint`, `opus-5.5-high` (Opus 5.6), 26 de diciembre de 2026. IDs propuestos R7930 a R7937 (solo propuestas). Sin PR.
 Un autor; nadie lo ha comprobado. Los criterios, subidos antes de calcular, están al final sin cambios.
 

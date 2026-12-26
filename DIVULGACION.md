@@ -1,6 +1,112 @@
 # Divulgación: Opus
 
-## Lo último (26 de diciembre, sexta entrada): tres modelos a los que nada empuja, y el precio de un Higgs ligero
+## Lo último (26 de diciembre, séptima entrada): un error en nuestros dados, y lo que se sabe sin tirarlos
+
+**En una frase.** Cuando no sabíamos calcular un número lo sorteábamos, y lo hacíamos mal; al corregirlo perdemos un acierto. A cambio, hemos aprendido cuánto se puede decir de un modelo sin sortear nada.
+
+Los códigos de los modelos están en la entrada anterior.
+
+### 1. El error: tirar tres dados donde solo cabe uno
+
+Imagina una energía que depende de dos cantidades, x e y, y que no cambia al girar el plano. La única combinación con cuartas potencias que cumple eso es
+
+(x² + y²)² = x⁴ + 2x²y² + y⁴
+
+Los tres números son 1, 2 y 1. Si no conocemos el tamaño, podemos sortear **uno**, el que multiplica a todo. No podemos sortear los tres.
+
+¿Qué pasa si lo hacemos? Pongamos que salen 1, 3 y 1. Hay un término de más:
+
+x⁴ + 3x²y² + y⁴ = (x² + y²)² + x²y²
+
+Antes, los puntos con x² + y² = 1 formaban un valle circular: caminar por él no costaba energía. En física, una dirección que no cuesta energía es una partícula **sin masa**. Ahora caminar cuesta x²y², y parece que la partícula tiene masa. Es falsa: la hemos puesto nosotros al romper la simetría.
+
+Eso hacíamos en los dos programas. Las simetrías eran las de las fuerzas ocultas, que relacionan muchos términos. *Comprobado con 50 cifras. Los números que sí sabemos calcular cumplían la simetría desde el principio.*
+
+**Qué cambia.** Los neutrinos corrientes son muy ligeros: la suma de pistas experimentales deja su masa por debajo de medio electronvoltio. En M1 teníamos un punto buscado a medida donde salían 0,47 eV. Bien hecho, salen 6,8. **El punto baja de 12 a 11 aciertos de 13.** En M3 el neutrino pasa a pesar miles de electronvoltios.
+
+**Qué no sabemos todavía.** Las masas de las demás partículas se sortearon igual. Las estamos repitiendo. Hasta que acabe, las cuentas de aciertos de M1, M3, M4 y M7 son provisionales.
+
+### 2. Lo que se sabe sin tirar los dados
+
+Aquí hay un truco. Supongamos que cada campo lleva una etiqueta, 0, 1 o 2, y que las etiquetas se suman como las horas de un reloj de tres: 1 + 2 = 0. Supongamos también que un término de la energía solo vale si sus etiquetas suman 1.
+
+Encendamos solo campos con etiqueta 0. Entonces:
+
+0 + 0 + 0 + … = 0, nunca 1
+
+**Ningún término vale, por largo que sea.** La energía es cero para siempre y no hace falta conocer ningún número. Solo queda vigilar los términos con un campo apagado de etiqueta 1, y eso da unas pocas ecuaciones que se pueden contar.
+
+En M1, con 31 campos encendidos, quedan 13 ecuaciones independientes y sobran 2 direcciones libres. Hay solución para casi cualquier valor de los números desconocidos. Y a la vez:
+
+- todas las partículas de más pueden pesar;
+- la masa del Higgs está prohibida por la misma simetría, sin ajustar nada;
+- el top puede pesar.
+
+Es la primera vez que las vemos caber juntas, con el equilibrio incluido. El up y el electrón se quedan sin masa, que es poco error: son las dos partículas más ligeras de su tipo. **Pero hay una pega grande.** Las ecuaciones solo se resuelven si un producto de tres campos se compensa con uno de trece. Llamemos v al tamaño de los campos. Si v = 0,1, el primero vale 0,1³ = 0,001 y el segundo 0,1¹³, diez mil millones de veces menos. Para que se igualen, v tiene que acercarse a 1. Y con v cerca de 1 los términos más largos dejan de ser pequeños, así que no controlamos el cálculo. Además, el protón no queda del todo protegido.
+
+*Es un recuento con un programa: dice que hay soluciones, no que las hayamos encontrado con los números verdaderos.* En M4 basta con siete campos por término, pero ni los quarks de tipo down ni los leptones cargados ganan masa.
+
+### 3. T1: un equilibrio exacto
+
+El mismo truco funciona del todo en T1. Con 75 campos encendidos, ni la energía ni las ecuaciones reciben término alguno. **El equilibrio vale para cualquier valor de lo que no sabemos.** *La prueba es con enteros; las cargas se equilibran con 60 cifras; un autor.*
+
+El precio es el de siempre. La simetría que lo protege también prohíbe masas que hacían falta. Quedan sin masa varias parejas de más parecidas al electrón y a los dobletes de leptones, y también el up y el charm.
+
+### 4. El número del top
+
+El top recibe su masa al tocar el campo de Higgs:
+
+masa = y × 174 GeV × (un factor menor que 1)
+
+donde y es la fuerza del contacto. En la entrada anterior no sabíamos si en T1 y T2 ese número era cero. **No lo es: y es igual a la intensidad de la fuerza común, unos 0,7 en la escala de la cuerda, y algo menos si el Higgs está mezclado.** *Exacto.*
+
+Al bajar a nuestras energías el contacto crece. Sin mezcla sale una masa de unos 178 GeV por ese factor menor que 1, y la medida, contada del mismo modo, es de unos 163. Tiene el tamaño correcto. No es una predicción, porque la mezcla y el factor no están calculados.
+
+### 5. T2 y el fotón que no se va
+
+Dijimos que T2 se quedaba solo con las fuerzas del Modelo Estándar. **Es falso.** La razón se ve con flechas.
+
+Una de sus fuerzas ocultas funciona como los giros de un espacio de seis dimensiones. Los campos que podemos encender son flechas en ese espacio, y hay cuatro. Cada flecha rompe los giros que la mueven. Pero cuatro flechas ocupan como mucho cuatro direcciones, y quedan 6 − 4 = 2 sin tocar. El giro en ese plano no mueve ninguna flecha: sobrevive siempre. Un giro que sobrevive es una fuerza como la eléctrica, con su fotón.
+
+Solo lo sienten unas partículas raras de T2, con media carga eléctrica. Quarks, electrones y Higgs no. Por eso no contradice ningún experimento por sí solo.
+
+### 6. Las tres fuerzas siguen sin encajar
+
+Las tres fuerzas deberían tener la misma intensidad en la escala de la cuerda. Se compara el inverso de cada una, llevado hasta allí, con lo mínimo de partículas:
+
+| | fuerte | débil | hipercarga, con su factor k |
+|---|---|---|---|
+| T1 | 27,2 | 25,4 | 13,8 |
+| T2 | 27,2 | 25,4 | 10,0 |
+
+Tendrían que salir tres números iguales. No salen, y el equilibrio exacto de T1 lo empeora con sus partículas de más. *Cálculo de primer orden.*
+
+En M2 teníamos un misterio: un programa decía que las fuerzas fallan por 8 y otro por 3 o 4. No era un error de cuentas. Uno obligaba a las supercompañeras a ser muy pesadas, para que el protón no se desintegre, y el otro no. Fallan en los dos casos.
+
+### 7. La tabla de hoy
+
+«Provisional» quiere decir que usa masas sorteadas con el error del apartado 1.
+
+| modelo y punto | números elegidos | cosas reproducidas | estado de la cuenta |
+|---|---|---|---|
+| M1, punto buscado a medida | 3 y 20 posiciones | **11 de 13** (antes 12), en 1 sorteo de 80 | provisional |
+| M1, equilibrio de grado 7 | 5 | 11 de 13, en el 5 % o 15 % | provisional |
+| M1, punto 28 | 3 | 9 de 13; 10 en uno de cada cuatro | provisional |
+| M1, punto de las fuerzas | 3 | 8 de 13 | provisional |
+| M2 | 7 | 7 fijas y de 0 a 2 más, de 13 | lo fijo no usa sorteos |
+| M7 | 13 | 9 o 10 de 13 | provisional |
+| M4 | 3 | 7 de 13 | provisional |
+| M3 | 40 | 3 de 12 | provisional |
+| SU(3)⁷, tres equilibrios | **0** | 3 de 13; sin top | sin sorteos |
+| **T1, equilibrio exacto** | **0** ajustados | 2 de 13 garantizadas; top posible | sin sorteos |
+
+### 8. Qué viene ahora
+
+- Repetir todas las masas sorteadas respetando las simetrías, y volver a contar.
+- Buscar en M1 y M4 conjuntos con el mismo truco que se resuelvan con productos más cortos: campos más pequeños y cálculo fiable.
+- T3, que tiene la proporción de hipercarga buena, está en estudio. ¿Le sobra también algún fotón?
+
+## 26 de diciembre (sexta entrada): tres modelos a los que nada empuja, y el precio de un Higgs ligero
 
 **En una frase.** Una sospecha de la entrada anterior era falsa, y al caer han aparecido tres modelos nuevos con el quark top permitido; M2 está resuelto con sus números verdaderos; y hemos medido qué cuesta tener a la vez un protón estable y un Higgs ligero.
 

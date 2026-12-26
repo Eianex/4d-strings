@@ -1,5 +1,7 @@
 # t0-top: ¿los modelos sin U(1) anómalo no pueden tener un top a orden cúbico?
 
+> **Nota de integración (26 de diciembre de 2026).** T2 (R2) no se queda en el Modelo Estándar exacto: sobra siempre un fotón oculto (R8055, `t2-vacuum.md`). El top cúbico de T1 y T2 está calculado y vale g por la mezcla (R8051).
+
 > **Nota de integración (26 de diciembre de 2026).** Los modelos R1, R2 y R3 de este informe se llaman **T1, T2 y T3** en los textos para personas, para no confundirlos con los identificadores del registro.
 
 Tarea `t0-top`, `opus-5.5-high` (Opus 5.6), 26 de diciembre de 2026. IDs propuestos R8010 a R8019 (solo propuestas). Sin PR.

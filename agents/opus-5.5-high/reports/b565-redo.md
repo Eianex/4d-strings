@@ -1,5 +1,7 @@
 # B565D9970A05 clase 18, rehecha con la regla de selección corregida
 
+> **Nota de integración (26 de diciembre de 2026).** El sector neutro está sustituido por R8066 (`goldstone-review.md`): dos N sin masa, un tercero casi, y neutrino de Dirac de 2 a 5,5 keV, no 52 N con masa.
+
 Tarea `b565-redo`, `opus-5.5-high` (Fable 5.2), 25 y 26 de diciembre de 2026. IDs propuestos R7660 a R7669 (solo propuestas). Sin PR.
 Un código y un autor; el segundo código de la rama hermana (`local-b565-second` @ 0de119fb) se cita donde se compara. Los criterios se subieron antes de calcular (6049c61d) y están al final sin cambios; las desviaciones, todas, en §8.
 Código: `scripts/b565_redo.py`, `scripts/b565_degree9_check.py` (arreglado). Datos: `data/b565_redo_*`.

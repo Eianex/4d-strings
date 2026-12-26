@@ -1,5 +1,7 @@
 # M2 rehecho con los ceros exactos
 
+> **Nota de integración (26 de diciembre de 2026).** La diferencia entre 8,08 y 3,3 a 4,2 en las fuerzas viene sobre todo del suelo de m_S por el protón de dimensión 5 (R8068, `goldstone-review.md`).
+
 Tarea `m2-redo`, `opus-5.5-high` (Opus 5.6), 26 de diciembre de 2026. IDs propuestos R8040 a R8049 (solo propuestas). M2 = 0D0A9B9832EE, carácter 41.
 Un solo código para los ceros y los valores; las masas repiten y corrigen las de `local-real-w` y `local-real-w-second`.
 

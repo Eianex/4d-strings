@@ -1,5 +1,7 @@
 # 551D40AD725A, carácter 39: soportes con simetría R exacta (ceros de F a todo orden)
 
+> **Nota de integración (26 de diciembre de 2026).** Los N sin masa a grado 7 son siete en A2 y seis más uno ligerísimo en «28» (R8063, `goldstone-review.md`). Las demás masas sorteadas son provisionales.
+
 Tarea `551d-rsym`, `opus-5.5-high` (Opus 5.6; los criterios y la primera mitad, Fable 5.2), 26 de diciembre de 2026.
 IDs propuestos R7900 a R7909 (solo propuestas). Sin PR. Los criterios del final se subieron antes de calcular (6f70effa) y no se han tocado.
 

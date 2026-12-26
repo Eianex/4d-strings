@@ -1,5 +1,7 @@
 # 551D40AD725A: the second lever on the degree-7 zero set of the real W
 
+> **Nota de integración (26 de diciembre de 2026).** Los N sin masa a grado 7 son siete, no cinco (R8063, `goldstone-review.md`). La comprobación 13 falla igual; las demás masas sorteadas son provisionales.
+
 Task `551d-levers`, `opus-5.5-high`, 26 December 2026. Base: `opus-5.5-high/local-551d-unify` @ ab7adbbb. Proposed IDs
 R7820 to R7829 used (R7830 to R7832 unused). The criteria at the end were pushed before computing (7211d61e) and are
 unchanged; deviations are in "What is not shown".

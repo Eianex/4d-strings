@@ -156,8 +156,11 @@ def hyper(kmax, seconds, out, which="T0", stride=1):
     sys.path.insert(0, str(Path(__file__).parent.parent / "rigid/census/vacua"))
     from cv import Census
 
-    kmax, seconds, res = int(kmax), float(seconds), []
+    kmax, seconds, res = int(kmax), float(seconds), json.loads(Path(out).read_text()) if Path(out).exists() else []  # resumes
+    done = {(r["lattice"], r["plane"], tuple(r["a"])) for r in res}
     for tag, pi, a, rec, plane, _ in list(models(which != "T0"))[:: int(stride)]:
+        if (tag, pi, tuple(int(x) for x in a)) in done:
+            continue
         fm = Model(tag, pi, rec, plane)
         free_ok = {c: fm.triples(v)[1] for c, v in fm.emb.items()}
         cm = Census(name_of(tag), pi, a, rec)

@@ -7,7 +7,7 @@ gauge charge, twist and (cubic) H-momentum allow - more than the exact rules all
   the gauge group fixing S = colour x weak x U(1)_Y x a semisimple hidden group (lazy cuts).
 First the fields that the non-abelian D-terms keep off are removed (refine).  Then the masses: terms (X Xb S) and (X Xb S S) of the charged fields, as the largest matching (an upper bound of the rank:
 allowed is not non-zero), and which Q, u^c, H of the top survive it.  The D = 0 relation is re-solved in exact fractions.
-Run: CENSUS_PKL=DIR PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE BLOCK.json INDEX[,INDEX...] DEG SECONDS OUT.json
+Run: CENSUS_PKL=DIR PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE BLOCK.json INDEX[,INDEX...] DEG SECONDS OUT.json [SIGN [BLOCK]]   (SIGN 1: smallest S, not a large one; BLOCK 1: also the right-momentum rule on the monomials)
      ... FILE survey HYPER.json OUT.json   (refine only)
      ... FILE final VAC.json SURVEY.json INDEX[,INDEX...] OUT.json   (top coupling with all rules, in the vacuum)
 """
@@ -102,7 +102,7 @@ def refine(cm, e, y, cands):
     return on, tw.stabiliser(mo, e, on), log
 
 
-def monomials(cm, ne, deg):
+def monomials(cm, ne, deg, block=False):
     """Allowed neutral monomials (sorted index tuples in ne) up to degree deg, through sums of halves."""
     q = np.array([[int(6 * x) for x in cm.M.fields[i]] for i in ne], dtype=np.int64)
     out = []
@@ -115,12 +115,34 @@ def monomials(cm, ne, deg):
             for z in left.get(q[list(c)].sum(0).tobytes(), ()):
                 if z[-1] <= c[0]:
                     m = (*z, *c)
-                    if cm.rules([cm.M.fields[ne[i]] for i in m], block=False) == "pass":
+                    if cm.rules([cm.M.fields[ne[i]] for i in m], block=block) == "pass":
                         out.append(m)
     return out
 
 
-def solve(cm, e, ne, mons, seconds):
+def source_degree(cm, on, ne):
+    """Lowest degree of a monomial S^k (k >= 3) or S^k x (x a neutral outside S, k >= 2) with zero charge and twist sum 0 mod 6: below it
+    F = 0 is exact.  Integer programming, one per x; None = no such monomial of any degree (F = 0 to all orders)."""
+    fs = cm.M.fields
+    q = np.array([[int(6 * x) for x in fs[i]] for i in on], float).T
+    t = np.array([cm.twist[fs[i]] for i in on], float)
+    best, terms, late = None, 0, 0
+    for x in [None, *[i for i in ne if i not in set(on)]]:
+        rhs = np.zeros(22) if x is None else -np.array([int(6 * z) for z in fs[x]], float)
+        tx = 0 if x is None else cm.twist[fs[x]]
+        a = np.vstack([np.c_[q, np.zeros(22)], np.r_[t, -6.0], np.r_[np.ones(len(on)), 0.0]])
+        s = milp(np.r_[np.ones(len(on)), 0], constraints=LinearConstraint(a, np.r_[rhs, -tx, 3 if x is None else 2], np.r_[rhs, -tx, np.inf]),
+                 integrality=np.ones(len(on) + 1), bounds=Bounds(0, 400), options={"time_limit": 3})
+        late += s.status == 1  # undecided or not minimal
+        if s.x is None:
+            continue
+        terms += 1
+        d = round(s.x[:-1].sum()) + (x is not None)
+        best = d if best is None else min(best, d)
+    return best, terms, late
+
+
+def solve(cm, e, ne, mons, seconds, sign=-1):
     mo = cm.M
     fs = [mo.fields[i] for i in ne]
     n = len(ne)
@@ -159,7 +181,7 @@ def solve(cm, e, ne, mons, seconds):
             add(np.r_[np.zeros(n), np.array([mo.ip(r, q) != 0 for q in fs], float)], 1, n)
     t0, cuts = time.time(), 0
     while time.time() - t0 < seconds:
-        s = milp(np.r_[np.zeros(n), -np.ones(n)], constraints=LinearConstraint(np.array(rows), lo, hi), integrality=np.r_[np.zeros(n), np.ones(n)],
+        s = milp(np.r_[np.zeros(n), sign * np.ones(n)], constraints=LinearConstraint(np.array(rows), lo, hi), integrality=np.r_[np.zeros(n), np.ones(n)],
                  bounds=Bounds(0, 1), options={"time_limit": max(5, seconds - time.time() + t0), "mip_rel_gap": 0.3})
         if s.x is None:
             return {"status": s.message, "cuts": cuts, "F-forbidden sets": len(bad)}
@@ -207,7 +229,7 @@ def masses(cm, lab, on):
     return left, m
 
 
-def main(blocks, idx, deg, seconds, out):
+def main(blocks, idx, deg, seconds, out, sign="-1", block=""):
     res = []
     bl = json.loads(Path(blocks).read_text())
     for z in idx.split(","):
@@ -218,13 +240,13 @@ def main(blocks, idx, deg, seconds, out):
         ne = [i for i, x in enumerate(lab) if not any(x)]
         good, grp, log = refine(cm, e, y, [fs[i] for i in ne])
         ne = [i for i in ne if fs[i] in set(good)]
-        mons = monomials(cm, ne, int(deg)) if grp[:3] == (6, 2, 1) else []
+        mons = monomials(cm, ne, int(deg), bool(block)) if grp[:3] == (6, 2, 1) else []
         r = {k: b[k] for k in ("lattice", "plane", "roots", "a", "class", "kY")}
         r |= {"neutrals": len(ne), "neutrals after non-abelian D = 0": [log, grp], "neutral monomials, by degree": dict(Counter(map(len, mons)))}
         if grp[:3] == (6, 2, 1):
             r["tried"] = {}
             for dd in range(int(deg), 1, -1):  # F = 0 up to degree dd - 1 of the F-terms; dd = 2: D = 0 only
-                v = solve(cm, e, ne, [m for m in mons if len(m) <= dd], float(seconds))
+                v = solve(cm, e, ne, [m for m in mons if len(m) <= dd], float(seconds), int(sign))
                 r["tried"][dd] = v["status"]
                 if "S" in v or dd == 2:
                     r |= v | {"F-safe through monomials of degree": dd}
@@ -238,6 +260,7 @@ def main(blocks, idx, deg, seconds, out):
             w = [sum((c * z[i] for c, z in zip(co, kern, strict=True)), Fr(0)) for i in range(len(on))]
             assert not any(sum((x * Fr(fs[i][c]) for x, i in zip(w, on, strict=True)), Fr(0)) for c in range(22))
             r["exact positive D = 0 relation"] = all(x > 0 for x in w)
+            r["lowest degree of an F source (charge and twist only), number of neutrals with one, not decided"] = source_degree(cm, on, ne)
             left, m = masses(cm, lab, on)
             hw = {k: v for k, v in left.items() if k[0] >= 0 and k[1] >= 0 and k[2] >= 0}
             r["highest weights (label: number, matched by S and S S, massless)"] = {" ".join(map(str, k)): v for k, v in hw.items()}

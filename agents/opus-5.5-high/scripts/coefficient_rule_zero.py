@@ -65,7 +65,7 @@ def expand(powers, n):
 class Rule:
     """Set up for a list of terms: base c, polynomials of the left and right forms."""
 
-    def __init__(self, terms, n, cut=1.2e8):
+    def __init__(self, terms, n, cut=4e8):
         self.n, self.terms, self.cut = n, terms, cut
         ex = [e for t in terms for e in t[1:]]
         keys = set().union(*ex)
@@ -81,30 +81,34 @@ class Rule:
             assert abs(complex(t[0] / w0) - float(r)) < 1e-9, "weights not in rational ratio"
             self.w.append(r)
 
+    def size(self, p):
+        """Number of entries of the array of G."""
+        top = [1] * (self.n + 1)
+        for k, v in self.c.items():
+            if not origin(k, self.n):
+                for i in k[:2]:
+                    top[i] += int((p - 1) * -v)
+        return math.prod(top[1:])
+
     def array(self, p):
         """Coefficients of G without the powers of z_i alone (kept in lead)."""
-        n = self.n
+        n, kind = self.n, np.int16 if p <= 31 else np.int64    # a sum of a + 1 <= p terms below p^2 fits in 16 bits up to p = 31
+        if self.size(p) > self.cut:
+            raise MemoryError
         m = {k: int((p - 1) * -v) for k, v in self.c.items() if v}
         assert all(((p - 1) * v).denominator == 1 for v in self.c.values())
-        top, lead = [0] * (n + 1), [0] * n
+        lead = [0] * n
         for k, a in m.items():
             if origin(k, n):
                 lead[k[0] - 1] += a
-            else:
-                for i in k[:2]:
-                    if i:
-                        top[i] += a
-        size = [t + 1 for t in top[1:]]
-        if np.prod([float(s) for s in size]) > self.cut:
-            raise MemoryError
-        x = np.zeros([1] * n, np.int64)
+        x = np.zeros([1] * n, kind)
         x[(0,) * n] = 1
         for k, a in sorted(m.items(), key=str):
             if origin(k, n):
                 continue
             i, j, s = k[0], k[1], (k[2] if len(k) == 3 else 1)
             new = [d + (a if q + 1 in (i, j) else 0) for q, d in enumerate(x.shape)]
-            out = np.zeros(new, np.int64)
+            out = np.zeros(new, kind)
             for b in range(a + 1):
                 w = math.comb(a, b) * (-s) ** b % p
                 if w:
@@ -112,24 +116,20 @@ class Rule:
                     if i:
                         d[i - 1] = a - b
                     d[j - 1] = b
-                    out[tuple(slice(u, u + v) for u, v in zip(d, x.shape, strict=True))] += w * x
-            x = (out % p).astype(np.int64)
+                    out[tuple(slice(u, u + v) for u, v in zip(d, x.shape, strict=True))] += kind(w) * x
+            out %= p
+            x = out
         self.x, self.lead, self.p = x, lead, p
 
     def cartier(self, P):
-        p, x, out = self.p, self.x, {}
-        cols = defaultdict(int)
-        hi = [max((k[i] for k in P), default=0) for i in range(self.n)]
-        jm = [(s - 1 + a + h - p + 1) // p for s, a, h in zip(x.shape, self.lead, hi, strict=True)]
-        if not P or min(jm) < 0:
-            return {}
-        for j in itertools.product(*(range(a + 1) for a in jm)):
-            for k, v in P.items():
-                q = tuple(p * a + p - 1 - b - c for a, b, c in zip(j, k, self.lead, strict=True))
-                if min(q) >= 0 and all(a < s for a, s in zip(q, x.shape, strict=True)):
-                    cols[j] += v * int(x[q])
-        out = {j: v % p for j, v in cols.items() if v % p}
-        return out
+        p, x, cols = self.p, self.x, defaultdict(int)
+        for k, v in P.items():
+            q = [p - 1 - a - b for a, b in zip(k, self.lead, strict=True)]       # index p j + q
+            j0 = [max(0, -(a // p)) for a in q]
+            part = x[tuple(slice(p * j + a, None, p) for j, a in zip(j0, q, strict=True))]
+            for j in np.argwhere(part):
+                cols[tuple(int(a) + b for a, b in zip(j, j0, strict=True))] += v * int(part[tuple(j)])
+        return {j: v % p for j, v in cols.items() if v % p}
 
     def solve(self, p):
         """(sum_t w_t lambda(L_t) lambda(R_t) mod p, eigenvalue, H, list of (lambda L, lambda R)), or a string that says why not."""

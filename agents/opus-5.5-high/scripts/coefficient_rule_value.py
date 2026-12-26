@@ -153,7 +153,7 @@ def solve(terms, n, volumes, primes=PRIMES[:4]):
     return float(T) * V[0] * float(terms[0][0].real), T, V
 
 
-def volume(r, n, rf, H, primes, most=2):
+def volume(r, n, rf, H, primes, most=3):
     """(V / ((2 pi)^n Lambda^n), description) from the first solvable member."""
     cover = any(k[1] == cr.O for k in r.c) or any(len(k) == 3 for k in r.c)
     pairs = sorted(set(r.c) | ({(i, cr.O) for i in range(1, n + 1)} if cover else set(itertools.combinations(range(n + 2), 2)) - {(0, n + 1)}), key=str)

@@ -55,6 +55,22 @@ def solve(s, z, norm, it=200, tol=1e-13):
     return z, float(np.abs(r).max())
 
 
+def clean(m, S, z, mono, inv, small=1e-3):
+    """A vev that fades to zero leaves D of its square: take the small ones out and solve again, until none is left.  Without this step a point with
+    vevs of 1e-7 looks like a solution with a larger support and a smaller unbroken group."""
+    T, e = list(S), 0.0
+    while len(T) >= 5:
+        s, k = System(m, T, mono, inv), np.abs(z) > small
+        if k.all():
+            f = s.F(z)[0] if s.f else np.zeros(1)
+            return T, z, max(e, np.abs(f).max(), np.abs((z.conj() @ (s.gen @ z).T).real).max())
+        T, z = [t for t, x in zip(T, k, strict=True) if x], z[k]
+        s = System(m, T, mono, inv)
+        if s.f and len(T) >= 5:
+            z, e = solve(s, z, np.vdot(z, z).real)
+    return T, z, 1.0
+
+
 def conditions(m, T, z, mono, inv):
     """(sources, sources with a term up to the degree used, gauge identities, rank of dF, largest |F|) at the point z with support T."""
     w, xs = m.generates_w(T)
@@ -167,13 +183,14 @@ if __name__ == "__main__":
             s = System(mo, S, mono, inv)
             for k in range(int(sys.argv[6]) if s.f else 0):
                 z, e = solve(s, (0.5 + 0.3 * np.cos(1.7 * a * (k + 1) + k)) * np.exp(2j * np.pi * (a * a * GOLD * (k + 1) % 1)), 0.25 * len(S))
-                on = np.abs(z) > 1e-7
-                T = [i for i, x in zip(S, on, strict=True) if x]
-                if e > 1e-11 or tuple(T) in seen:
+                if e > 1e-11:
+                    continue
+                T, z, e = clean(mo, S, z, mono, inv)
+                if e > 1e-11 or len(T) < 5 or tuple(T) in seen:
                     continue
                 seen.add(tuple(T))
-                c = conditions(mo, T, z[on], mono, inv)
-                g = left(mo, gr, T, z[on])
+                c = conditions(mo, T, z, mono, inv)
+                g = left(mo, gr, T, z)
                 print("EXACT" if c[2] + c[3] == c[0] else "open ", n, {k_: v for k_, v in content_of(mo, T).items() if v}, "on", len(T), "sources, seen, identities, rank, |F|", c, "group left", g["hidden generators left"], g["hidden rank"], "U(1)", g["hidden U(1)s"], round(time.time() - t0), "s", flush=True)
-                out.append({"exact": c[2] + c[3] == c[0], "set": n, "point": {str(i): [repr(float(x.real)), repr(float(x.imag))] for i, x in zip(T, z[on], strict=True)}, "conditions": c, "group": str(g)})
+                out.append({"exact": c[2] + c[3] == c[0], "set": n, "point": {str(i): [repr(float(x.real)), repr(float(x.imag))] for i, x in zip(T, z, strict=True)}, "conditions": c, "group": str(g)})
                 Path(sys.argv[4]).write_text(json.dumps(out))

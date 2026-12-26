@@ -4275,6 +4275,8 @@ Comparación: M1 124, M2 78 (no limpio), el mejor limpio publicado 75.
 
 ## 226. Qué es un coeficiente de W
 
+*Corregido en la sección 230: la forma de abajo vale para los 1126 valores de entonces, no en general.*
+
 Un término de N campos lleva una integral sobre N puntos de la esfera, tres fijos: 2(N − 3) dimensiones reales, por sectores de instantones y proyecciones. Los 1126 valores exactos son ± Λ^(N−3) · 2^(n/6) · 3^j, con Λ = Γ(1/3)³/(2√3 Γ(2/3)³) = 2,2353 (demostrado para cuárticos sin campos torcidos; el resto, *numerical*). 0,891 = 2^(−1/6); 0,794 = 2^(−1/3). Desde grado 6 los de M1 siguen sorteados. Lectura para el trabajo: preferir lo que no depende de ellos; el uso acotado de sorteos sigue siendo válido.
 
 ## 227. Correcciones
@@ -4313,6 +4315,110 @@ Etiquetas: M1 551D40AD725A, M2 0D0A9B9832EE, M3 B565D9970A05, M4 C14C91A0588D, M
 
 **Identificadores sin usar:** R7846, R7847, R7855 a R7857, R7938, R7939, R7948, R7949, R7950 a R7959.
 
+## 230. R7970 a R7978: qué coeficientes de W salen sin integrar
+
+Informe `coefficient-rule.md`. Un autor, un código. Λ = Γ(1/3)³/(2√3 Γ(2/3)³) = 2,2353; r = |coeficiente|/Λ^(k−3), con k campos; T = campo torcido de orden 2.
+
+**Grado 4, hasta dos T: cerrado (R7970, *symbolic*).** Los 2998 cuárticos guardados de cinco contenidos salen de una suma finita de datos de la red, con signo y ceros. Los atascados se resuelven con w → 1/w, que cambia un polo simple por la mitad de la integral sin él. Con cuatro T sigue faltando.
+
+**Ceros (R7972, *symbolic*).** El coeficiente es cero si, en alguna asignación de fotos, la suma de piezas se anula al promediarla sobre las permutaciones de los puntos que respetan los exponentes módulo 1. Se comprueba como identidad entre funciones racionales, sin integrar. Explica los cinco ceros que nadie predecía: el de grado 5 de M1 y los cuatro de grado 6 de M2 (R7808). Ningún cero falso en los valores probados.
+
+| ceros nuevos (0 o 2 T) | grado 5 | 6 | 7 | 8 | total |
+|---|---|---|---|---|---|
+| M1 | 1 | 4 | 6 | 8 | 19 |
+| M2 | 0 | 4 | 36 | 14 | 54 |
+
+**Valores cerrados (R7975, *numerical*).** Volumen por racional reconocido de sus restos módulo varios primos: 821 valores guardados coinciden y ninguno discrepa. La prueba buena son 19 coeficientes de grado 6 de M1 (8 integrales distintas) dados **antes** de integrarlos: todos a 1,2σ o menos. Aviso: con cuatro primos hubo 14 reconocimientos falsos; se subió a seis después de verlos.
+
+**La rejilla 2^(n/6)·3^j no es una regla (R7971).** La cumplen 92 de 100 valores distintos de grado 5 y 6, cuando el azar da 64. Pero M1 tiene dos valores exactos fuera, 0,2883957827 y 0,5053047433, que suman 2^(−1/3). Corrige la lectura de la sección 226 y de R7623.
+
+**Dónde falla (R7976).** Polos simples solo a la izquierda (números nuevos; búsqueda de relación entera sin éxito a 18 cifras), varias formas holomorfas a la vez, y cuatro T o más. No hay recursión en el grado.
+
+**M1 a grado 8 (R7977).** De los dos términos de la sección 224, A = (3)(35,1)(48)(61,1)(64)(111)(113)(123) es cero módulo 7, 13, 19 y 31 y −0,0007 ± 0,0008 al integrarlo, **sin prueba**. B = (35,1)²(48)²(57)²(73)² es cero solo por la regla de suma de niveles. Nada de lo hallado impide que el vacío de 34 campos siga a grado 8. No demuestra que siga.
+
+**Comprobado al integrar.** Cada uno de los 19 ceros nuevos de M1 lleva al menos dos campos apagados en el soporte de 34 (test de los datos guardados). No entran en sus ecuaciones F: los ceros certificados de las secciones 207 y 224 no cambian. Las masas de neutros no se han recalculado.
+
+## 231. R7980 a R7989: ¿puede algún modelo quedarse en el punto exacto?
+
+Informe `exact-point.md`. Sin sorteos. T = suma de las cargas de los fermiones izquierdos sin masa. Si T ≠ 0 hay U(1) anómala y el punto donde la cuerda se resuelve con campos libres no es un vacío.
+
+**No, ninguno de los guardados como nuestro universo.** T = 0 es raro (R7980): 5 de 768 contenidos A₂³, 3 modelos de determinante 192, 4 de 71 de transposiciones con tres familias, 0 en los tres sin supersimetría y 0 en M1 a M4. Los que lo cumplen llevan ahí parejas extra sin masa, y ninguno de los 18 mirados tiene top cúbico (R7987). Que sea una ley es *conjecture* (R7988).
+
+* **T = 0 estorba para romper (R7984, R7986).** Sin U(1) anómala, una carga no negativa en todos los neutros apaga los que la tienen positiva. 9 de 13 no llegan al grupo del Modelo Estándar con D = 0.
+* **Teorema (R7981, *symbolic*).** Toda simetría de la red que respeta el desplazamiento deja T fijo. Con grupo semisimple de rango completo, T = 0. El recíproco es falso: censo de 2157 clases de Z6-II (R7982), 30 de 30 con espacio fijo nulo, pero 396 de 2103 con T = 0 en total.
+* **Módulos del toro (R7983).** La forma izquierda 1²2²3²6² conserva 10 (Z6-II) u 8 (Z6-I): no sale favorecida. Y en D = 4 la invariancia modular no obliga a T = 0 (R7989, *heuristic*).
+* **Orden por direcciones D-planas:** SU(3)⁷ (4 en su vacío exacto), A₅⁴D₄ #23 (33), S (42), A₃⁸ #9 (65), 04A4BC50408C (95). Es una cota: F = 0 solo está resuelto en el primero.
+
+## 232. R8000 a R8007 y R8020 a R8027: SU(3)⁷, la fuerza oculta y dos vacíos genéricos
+
+Informes `su3-7-condensate.md` y `su3-7-nine.md`; el segundo corrige un argumento del primero. Un autor.
+
+**El SU(3) oculto no basta.** Se confirma la nota de la sección 222: P_Z no recibe masa a ningún grado (P_Zⁿ solo con n ≡ 4 módulo 6), b = 6 (R8000). Las masas que da son como mucho Λ²/M (Q, u, cinco d, triplete) y Λ⁴/M³ (octetes) (R8002). Para pasar de 2·10¹⁵ GeV hace falta 1/α ≤ 3,2 en la escala de la cuerda; con 1/α = 25 son 10⁻⁵ GeV (R8003, *heuristic*). El mejor desajuste de las fuerzas con las masas al máximo es 2,0 y se admite 0,5; el top queda en 2·10⁻³ (R8004). La lectura conjugada da la misma lista (R8005) y otras dos no tienen vacío de este tipo (R8006, primos 2 y 3).
+
+**Dos vacíos nuevos para coeficientes genéricos (R8020 a R8022).** Se cuentan ecuaciones F, menos las que la invariancia gauge hace redundantes, contra direcciones D-planas. De los nueve conjuntos que permiten un top con F₁ o F₃:
+
+| conjunto | sobran o faltan | lectura |
+|---|---|---|
+| 1 y 2 | +2 y +3 | vacío con el grupo exacto del Modelo Estándar, sin igualdades entre coeficientes; 2 y 3 direcciones planas complejas |
+| 3 | +1 | solo si 4αγ = β² entre tres coeficientes de grado 5 |
+| 4, 5, 6, 7 | −8, −18, −12, −12 | piden al menos otras tantas igualdades |
+| 8, 9 | 0, 0 | puntos aislados con vevs de orden uno, sin decidir |
+
+La cuenta es *symbolic*; que valga a todo orden, *heuristic*. Un ejemplo de coeficientes en cada uno: V = 2·10⁻¹¹⁵ y 3·10⁻¹²⁰, con D = 0 y los 12 generadores repetidos por un segundo código (R8027).
+
+**Masas (R8024).** Q, u y las seis d pueden pesar. Sin masa a todo grado: 2 e, 3 dobletes, 2 octetes y el triplete (conjunto 1); 3 e, 3 dobletes, 1 octete y el triplete (conjunto 2). μ = 0 protegido.
+
+**El top falla para cualquier coeficiente (R8025, *symbolic*).** Los H_u ligeros se acoplan solo a quarks que se vuelven pesados, por la misma simetría que protege μ. Con otro Higgs puesto a mano, una condición en el conjunto 2 da 0,04 con vevs de hasta 0,54 y 0,13 con 0,77 (un ejemplo).
+
+**Recuento de los 47 conjuntos (R8023).** Con vevs pequeños y coeficientes genéricos solo quedan el vacío exacto y los conjuntos 1 y 2. Lectura cerrada por ahora; trece puntos con vevs de orden uno siguen sin decidir. Fuerzas a un lazo: no encajan con compañeros a 1 TeV; no excluidas hacia 10⁶ a 10¹⁰ GeV (R8026).
+
+## 233. R7990 a R7998: M8 (28:666), qué es exacto
+
+Informe `m8-exact.md`. Un autor; el segundo código comparte la lista de campos.
+
+* **Trialidad bariónica y D = 0 confirmados** por un segundo código corto: 0 violaciones, D² = 5·10⁻³¹, 12 generadores (R7996).
+* **La isometría W → −W** actúa sobre los 310 campos (R7990), pero no convive con la trialidad en D = 0 (R7991, certificados enteros). μ queda sin protección y H_u puede pesar desde siete vevs: un Higgs ligero pide ajuste.
+* **F = 0 (R7992).** W₃ = 12·53·62 + 12·57·60 + 13·53·61 + 13·57·59 + …; las F de 59 a 62 obligan a apagar 12 y 13, o 53 y 57, y sobra un U(1). Con W cortado a grado 6 o menos no hay vacío para ningún coeficiente no nulo. A grado 7 el obstáculo desaparece con 53 de 54 vevs: **permitido, no demostrado**.
+* **Con una simetría R exacta, ninguno (R7993):** 1564 conjuntos máximos, lista completa, siempre queda una F con un solo término.
+* **El octete puede pasar (R7995).** Dieciséis vevs no quieren decir ligero: hasta unos 10⁷ GeV por su coeficiente con vevs de 0,3. Cota de gluinos de vida larga: 2 TeV (arXiv:1902.01636, resumen). **Corrige la lectura de R7850**; el ajuste de fuerzas de R7849 hay que rehacerlo.
+* Las tres matrices de Yukawa pueden tener rango 3 con hasta tres vevs; el balancín está permitido y el número leptónico no se conserva (R7997).
+
+## 234. Correcciones
+
+1. **M2: punto en suspenso.** 54 de sus 197 coeficientes sorteados son cero exacto (R7973). R7782 y R7812 en el título; nota en R7779 a R7780, R7784, R7785, R7801, R7805, R7806 y R7809 a R7811.
+2. **R7623:** la rejilla no es general (R7971). «9/8 Λ²» y «9/16 Λ³» eran casualidades.
+3. **R7850 y R7849:** el octete de M8 y sus fuerzas (sección 233).
+4. **R8007:** un término cúbico solitario no excluye por sí solo; recuento en R8023.
+5. **`a2cubed_wide.json`:** EE876EACA315, AFC8B5BBFA11 y 0BD94F2B2C3F no rompen al Modelo Estándar con D = 0 (R7985). Corregido en el archivo. No están entre los 91 de R6665.
+6. **`exact_higher_masters.canonical`** pierde un signo: 18 ceros de tensores de M3 sin establecer y cuatro «ceros» que no lo son (R7978). Nota en R7626, R7629 y R7624. Efecto sobre M3 sin recalcular.
+7. **Tests:** un lector de datos definido tres veces hacía fallar, sin que nadie lo viera, unos diez tests antiguos de `test_e6_three_three_one.py`. Arreglado.
+
+Ningún estado de un registro anterior cambia.
+
+## 235. Clasificación «elegidos contra reproducidos» a 26 de diciembre, quinta
+
+Valen las tablas de las secciones 220 y 228, con estos cambios.
+
+| contenido y punto | elegidos | reproducidos | depende de sorteos | códigos |
+|---|---|---|---|---|
+| **M2, carácter 41 (R7812)** | 7 | 8 a 9 de 13 | **en suspenso**: 54 de los 197 sorteados son cero | dos, con el W antiguo |
+| SU(3)⁷, conjuntos 1 y 2 (R8021 a R8025) | 0 (2 y 3 direcciones complejas) | 3 de 13 | nada en esa cuenta; el punto dibujado es un ejemplo | D = 0 y grupo, dos; F, uno |
+| SU(3)⁷, vacío exacto (R7969) | 0 (4 direcciones) | 3 de 13 | nada | uno |
+
+M1 no cambia. M8 no entra: sin punto F = 0.
+
+## 236. Estado y trabajo abierto
+
+**Vacíos buenos: ninguno.** M1, abierto. M2, abierto con el punto en suspenso. M8 pasa de candidato a **abierto**. SU(3)⁷, **en reserva**. Quedarse en el punto exacto, **descartado** para los modelos guardados.
+
+**En marcha, sin conclusiones aquí:** `t0-top` (R8010 a R8019), `generic-count` (R8030 a R8039), `local-lean-fine`. Encargado: `m2-redo` (R8040 a R8049).
+
+**Ramas parciales no integradas:** las `local-*` de la sección 229.
+
+**Dudas.** (1) Todo lo de las secciones 230 a 233 es de un autor. (2) El término A de M1 no está demostrado y B descansa en una regla sin contrastar con cuatro T. (3) El efecto del signo perdido sobre M3. (4) Las reglas 3 y 4 de SU(3)⁷ están deducidas a mano.
+
+**Identificadores sin usar:** R7979, R7999, R8008, R8009, R8028, R8029.
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -4325,7 +4431,9 @@ Etiquetas: M1 551D40AD725A, M2 0D0A9B9832EE, M3 B565D9970A05, M4 C14C91A0588D, M
 
 ## Siguiente paso
 
-**Lo primero (sección 222).** Decidir si el SU(3) oculto del vacío {A, B₁, D₂, E₂} puede condensar: ¿recibe masa su adjunto P_Z por algún camino?, y con b = 6 o 9, ¿a qué escala se vuelve fuerte? Después, si los pares de más pueden pasar de 2·10¹⁵ GeV. **(M8, sección 223)** Las fases de la isometría W → −W sobre sus 310 campos, y F = 0 sobre los 54 campos encendidos, empezando por los términos con a lo sumo un campo apagado. **(M1, sección 224)** Los dos coeficientes de grado 8 del soporte: ¿son cero? (`coefficient-rule`, en marcha). **(M9 y M10, sección 225)** Cúbicos exactos, regla de la suma de niveles y segundo motor. **(M2)** Sigue pendiente comparar el bloque e impar entre los dos códigos.
+**Lo primero (sección 230, `m2-redo`).** Resolver de nuevo el punto de M2 con los 54 coeficientes de `data/coefficient_rule_zeros.json` a cero: cambiar `Closure.zero` por `coefficient_rule_pictures.symmetric` en la tabla de W, volver al cero desde el punto guardado y repetir las trece comprobaciones con los dos códigos. **(M1, sección 230)** Poner en sus tablas los 19 ceros y los 19 valores, demostrar el término A y contrastar la regla de B con una integral de grado 5 con cuatro T. **(M8, sección 233)** ¿Son distintos de cero los coeficientes de grado 6 y 7 que compensan 12·53, 12·57, 13·53 y 13·57? Después, el punto de grado 7 y las fuerzas con el octete libre. **(M3)** Rehacer los 18 ceros con el signo corregido.
+
+Anteriores (26 de diciembre, cuarta entrada): **Lo primero (sección 222).** Decidir si el SU(3) oculto del vacío {A, B₁, D₂, E₂} puede condensar: ¿recibe masa su adjunto P_Z por algún camino?, y con b = 6 o 9, ¿a qué escala se vuelve fuerte? Después, si los pares de más pueden pasar de 2·10¹⁵ GeV. **(M8, sección 223)** Las fases de la isometría W → −W sobre sus 310 campos, y F = 0 sobre los 54 campos encendidos, empezando por los términos con a lo sumo un campo apagado. **(M1, sección 224)** Los dos coeficientes de grado 8 del soporte: ¿son cero? (`coefficient-rule`, en marcha). **(M9 y M10, sección 225)** Cúbicos exactos, regla de la suma de niveles y segundo motor. **(M2)** Sigue pendiente comparar el bloque e impar entre los dos códigos.
 
 Anteriores (26 de diciembre, tercera entrada): **Lo primero (sección 216).** Decidir si el modelo E₆³A₂² con SU(3)⁷ rompe a SU(3) × SU(2) × U(1)_Y: listar los campos sin masa neutros bajo el Modelo Estándar (color X₁, débil en X₂, la hipercarga con niveles (2, 2, 10/3) de `a2_11_sm.py`), y buscar D = 0 con **todos** los generadores de SU(3)⁷; no hay U(1) anómala, así que son direcciones planas. Después, compararlo con sus posibles hijos por un segundo Z₃ entre los 400 modelos de R7691, y un segundo código para el espectro. **(551D40AD725A, sección 217)** Terminar `551d-joint`: ¿obligan F y D a que (79,0) caiga?, y una búsqueda local desde el punto 26 con m_S por encima de 10¹¹·⁸ GeV y todo en el coste. **(551D40AD725A, sección 218)** Tabla finita de dos campos más sobre E0 y E1 (unas 1400 parejas, `rsym_551d_third.py` ampliado), empezando por E0 + (57,0), quedándose con las que rompan F a grado ≥ 9. **(0D0A9B9832EE)** Comparar entre los dos códigos, entrada a entrada, el bloque e impar y las entradas L H_u N. **(Permutación literal, sección 215)** Los desplazamientos de orden 18 con el giro derecho Z3, sin prioridad.
 

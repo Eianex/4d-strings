@@ -1,5 +1,7 @@
 # 0D0A9B9832EE, character 41: a second, independent code for the point of real-w
 
+> **Nota de integración (26 de diciembre de 2026).** El punto de 0D0A9B9832EE de este informe usa 54 coeficientes sorteados que son cero exacto (R7973): queda en suspenso hasta resolverlo de nuevo.
+
 Task `real-w-second`, `opus-5.5-high` (run on Fable 5.2), 26 December 2026. Proposed IDs R7800 to R7812 (proposals only).
 Checked: `agents/opus-5.5-high/reports/local-real-w.md` @ 2c7a1b60, point "7,1" (line 4 of
 `data/real_w_0D0A9B9832EE_carry.jsonl`, seed 4, law A, 32 vevs, V = 1.71e-62). No search for new zeros.

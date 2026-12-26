@@ -1,5 +1,7 @@
 # Coeficientes exactos de grado 5 y superior (clase A₂³, B565D9970A05 clase 18)
 
+> **Nota de integración (26 de diciembre de 2026).** La rejilla Λ^(k−3)·2^(n/6)·3^j no es una regla general: hay valores exactos de grado 5 fuera (R7971). `exact_higher_masters.canonical` pierde un signo y 18 ceros de tensores no están establecidos (R7978). Ver `coefficient-rule.md`.
+
 Tarea `exact-higher`, `opus-5.5-high` (Fable 5.2), 25 de diciembre de 2026. IDs propuestos R7620 a R7629 (solo propuestas). Sin PR. Un solo código y un solo autor, salvo la tabla sin la regla I, cuyas cuentas coinciden con las del segundo código (`local-b565-second`, R7700-R7708). Los criterios, subidos antes de calcular (75e540a3), están al final sin cambios; las desviaciones, en §6.
 
 ## Resultado

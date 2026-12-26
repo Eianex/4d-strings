@@ -1,5 +1,7 @@
 # SU(3)⁷: qué masas puede dar el SU(3) oculto
 
+> **Nota de integración (26 de diciembre de 2026).** El motivo del punto 6 («un término cúbico solitario rompe 37 conjuntos») es flojo: con vevs pequeños puede compensarse con términos mayores. Los 47 conjuntos están recontados en `su3-7-nine.md` (R8023), que también resuelve los nueve abiertos.
+
 Tarea `su3-7-condensate`, `opus-5.5-high` (Opus 5.6), 26 de diciembre de 2026. IDs propuestos R8000 a R8007 (solo propuestas). Sin PR. Un autor, nadie lo ha revisado.
 Lectura CNcNNW y vacío exacto S = {A, B1, D2, E2} de `su3-7-vacuum.md`. Los criterios se subieron antes de calcular y están al final sin cambios.
 

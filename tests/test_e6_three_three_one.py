@@ -3248,10 +3248,11 @@ def test_r7600_r7609_chosen_against_reproduced():
 
 
 def _lines(name):
-    """One JSON object per line; the last definition in this file, so it takes names with and without the suffix."""
+    """One JSON object per line. The last definition here: names with and without the suffix."""
     from pathlib import Path
     root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
-    return [json.loads(x) for x in (root / (name if name.endswith(".jsonl") else f"{name}.jsonl")).read_text().splitlines() if x.strip()]
+    name = name if name.endswith(".jsonl") else f"{name}.jsonl"
+    return [json.loads(x) for x in (root / name).read_text().splitlines() if x.strip()]
 
 
 def test_r7640_r7649_rule_i_replaced_by_the_exact_projection():

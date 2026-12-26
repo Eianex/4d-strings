@@ -1,6 +1,146 @@
 # Divulgación: Opus
 
-## Lo último (26 de diciembre, cuarta entrada): un equilibrio que no depende de nada desconocido, y un protón protegido para siempre
+## Lo último (26 de diciembre, quinta entrada): números que antes sorteábamos y ahora salen de una regla
+
+**En una frase.** Hemos encontrado una regla que da muchos de los números desconocidos sin calcular integrales, ha acertado 19 por adelantado, y nos obliga a repetir uno de nuestros mejores puntos.
+
+Los códigos de los modelos están al final.
+
+### 1. De una integral a una cuenta con enteros
+
+La energía de estos modelos es una suma de productos de campos, con un número delante de cada uno:
+
+W = c₁ · A · B · C + c₂ · A · B · D · E + …
+
+Los campos son A, B, C… Los números c los fija la teoría, y cada uno es una integral sobre las posiciones en que las cuerdas tocan una superficie. Cuando no sabíamos hacerla, sorteábamos c.
+
+La regla nueva escribe muchos de ellos así:
+
+c = Λ^(k − 3) · 2^(n/6) · 3^j
+
+- k es el número de campos del producto.
+- Λ = 2,2353 es una constante fija.
+- n y j son enteros, positivos o negativos, que salen de la red del modelo.
+
+Un ejemplo con k = 6. La regla decía n = −4 y j = 0:
+
+2^(−4/6) = 1 / 2^(0,667) = 1 / 1,587 = 0,6300
+
+Después hicimos la integral con cuatro millones de puntos al azar: 0,6298, con un error de 0,0009. Coincide.
+
+Así hicimos **19 predicciones en M1, y las 19 salieron bien** (son ocho integrales distintas, porque algunas se repiten). *Calculado con un programa. El número se reconoce por sus restos al dividir por varios primos; no está demostrado.* Para productos de cuatro campos sí hay deducción completa, salvo en el caso más difícil: 2998 valores, todos correctos.
+
+**La regla no vale siempre.** En M1 hay dos números de cinco campos que no encajan:
+
+0,28840 y 0,50530
+
+Ningún par de enteros n y j los da. Lo curioso es que juntos sí:
+
+0,28840 + 0,50530 = 0,79370 = 2^(−2/6)
+
+Es una pista de que forman parte de una sola cosa. Ayer dijimos que todos los números exactos tenían esa forma, sin excepción. **Era falso**, y queda corregido.
+
+### 2. Por qué algunos números son cero
+
+Unos pocos números salían cero y nadie sabía por qué. La razón es sencilla. Veámosla con una integral de juguete, con x e y entre 0 y 1:
+
+I = ∫∫ (x − y) dx dy
+
+Si cambiamos el nombre de x por y, la integral es la misma, porque se suman los mismos puntos. Pero x − y pasa a y − x, que es lo contrario. Por tanto:
+
+I = −I, y eso solo lo cumple I = 0
+
+Con nuestras integrales pasa lo mismo al intercambiar dos de los puntos donde tocan las cuerdas. *Deducido, y sin ningún cero falso en los valores que hemos podido comparar.*
+
+**Consecuencias:**
+
+- **M2 queda en suspenso.** En su mejor punto habíamos sorteado 197 números, y 54 son cero. Un sorteo casi nunca da cero, así que resolvimos ecuaciones que no eran las del modelo. Hay que repetirlo.
+- **M1 aguanta.** Tiene 19 ceros nuevos, pero ninguno entra en las ecuaciones de su equilibrio. Uno de los dos números que podían romperlo con productos más largos parece cero: 0,0007, con un error de 0,0008. *No es una demostración.*
+
+### 3. SU(3)⁷: cuando proteger al Higgs quita el top
+
+Este modelo tiene tres familias y un equilibrio exacto, pero le sobraban muchas partículas sin masa. Hoy hemos probado dos salidas.
+
+**Primera: que la fuerza oculta les dé masa.** Una fuerza como la del color se vuelve intensa a cierta energía E. Se calcula así:
+
+E = M · e^(−2π / (b · α))
+
+M es la energía de la cuerda, unos 5·10¹⁷ GeV. α es la intensidad de la fuerza allí. Y b mide lo deprisa que crece: aquí b = 6. Con el valor habitual, 1/α = 25:
+
+2π · 25 / 6 = 26,2 y e^(−26,2) = 4·10⁻¹², así que E ≈ 2·10⁶ GeV
+
+La masa que daría a los quarks de más es E²/M = (2·10⁶)² / (5·10¹⁷) ≈ 10⁻⁵ GeV. Hacen falta unos 2·10¹⁵. **No llega, ni de lejos.** Solo se acercaría con una fuerza tan intensa que nuestros cálculos dejan de ser fiables. *Estimación.*
+
+**Segunda: otros equilibrios.** Contamos ecuaciones e incógnitas. En el primer caso quedan 4 ecuaciones independientes y 6 campos que se pueden mover: sobran 6 − 4 = 2. Si sobran incógnitas, hay solución para casi cualquier valor de los números que no conocemos, igual que x + y = c tiene solución para cualquier c.
+
+Han salido **dos equilibrios nuevos**, con las fuerzas del Modelo Estándar y nada más del lado visible. No se ajusta ningún número. Una simetría mantiene ligero al Higgs y los quarks de más pueden pesar.
+
+**Pero el top no pesa.** Un quark recibe su masa al tocar al Higgs. Aquí el Higgs ligero solo toca quarks que ya son pesados por otra vía. La misma simetría que protege al Higgs le impide tocar al top. Pasa a todo orden y con cualquier número. El modelo queda en reserva.
+
+### 4. M8: el protón sigue a salvo, falta el equilibrio
+
+M8 es el modelo cuya simetría prohíbe que el protón se desintegre. Un segundo programa lo confirma. Ahora hemos mirado las derivadas de la energía, que tienen que ser cero.
+
+Un trozo de W es a·b·c, y en las ecuaciones aparece solo:
+
+derivada respecto a c: a · b = 0
+
+Eso obliga a apagar a o b. Al hacerlo queda encendida una fuerza de más. Con productos de hasta seis campos pasa siempre, valgan lo que valgan los números mientras no sean cero. Con siete aparecen términos que pueden compensarlo:
+
+a · b + (otro término) = 0
+
+**Entonces puede haber equilibrio, pero nadie lo ha encontrado todavía.** M8 queda abierto.
+
+Una buena noticia: la partícula de ocho colores que parecía un problema puede pesar hasta unos 10⁷ GeV. El LHC descarta las de este tipo por debajo de unos 2000 GeV si viven mucho tiempo.
+
+### 5. ¿Se puede vivir en el punto exacto?
+
+Hay un punto especial donde la cuerda se resuelve sin aproximaciones. Sería estupendo que nuestro universo estuviera ahí. Casi siempre lo impide una fuerza llamada anómala. Para saber si existe se suman las cargas de todas las partículas zurdas, que son flechas en un espacio de muchas dimensiones. Si la suma no es cero, la fuerza existe y empuja al modelo fuera del punto.
+
+Hay un caso en que la suma tiene que ser cero. Pensemos en tres flechas iguales hacia los vértices de un triángulo equilátero. Al girar 120 grados el dibujo no cambia, así que la suma tampoco. Y la única flecha del plano que no cambia al girar es la de longitud cero. En nuestros modelos, el papel de los giros lo hacen las simetrías de las fuerzas. Si no hay ninguna fuerza suelta como la eléctrica, no queda ninguna flecha fija, y la suma es cero. *Demostrado, y comprobado en un censo de 2157 casos.*
+
+El resultado práctico es menos alegre. **Ninguno de los modelos guardados puede quedarse ahí y ser nuestro universo:** a los que podrían les sobran partículas sin masa, y ninguno de los 18 mirados tiene un top pesado directo.
+
+### 6. Errores corregidos
+
+- La forma de los números exactos tiene excepciones.
+- El mejor punto de M2 usaba ecuaciones equivocadas en 54 términos.
+- La partícula de ocho colores de M8 no tiene por qué ser ligera, y sus fuerzas hay que recalcularlas.
+- Tres modelos de una lista larga figuraban como válidos en una prueba que no pasan.
+- Un programa perdía un signo: 18 ceros de M3 hay que comprobarlos.
+
+### 7. La tabla de hoy
+
+| modelo y punto | números elegidos | cosas reproducidas | ¿depende de sorteos? | programas |
+|---|---|---|---|---|
+| M1, punto buscado a medida | 3 y 20 posiciones | 12 de 13, en 1 sorteo de 80 | sí, casi todo | uno |
+| M1, equilibrio de grado 7 | 5 | 11 de 13, en el 5 % o 15 % | sí, desde seis campos | uno |
+| M1, punto 28 | 3 | 9 de 13; 10 en uno de cada cuatro | sí, desde seis campos | **dos** |
+| M1, punto de las fuerzas | 3 | 8 de 13 | sí, desde seis campos | **dos** |
+| **SU(3)⁷, equilibrio exacto y los dos nuevos** | **0** | 3 de 13; sin top | **no** | uno |
+| M7 | 13 | 9 o 10 de 13 | sí, desde seis campos | uno |
+| **M2, en suspenso** | 7 | 8 o 9 de 13, por repetir | sí, y 54 de los números eran cero | dos |
+| M4 | 3 | 7 de 13 | sí, desde cinco campos | uno |
+| M3 | 40 | 3 de 12 | sí, en parte desde cinco | dos |
+
+| nombre | código | nombre | código |
+|---|---|---|---|
+| M1 | 551D40AD725A | M7 | 0EF54B38C4FD |
+| M2 | 0D0A9B9832EE | M8 | 28:666 |
+| M3 | B565D9970A05 | M9 | A2875013B181:0:2 |
+| M4 | C14C91A0588D | M10 | ADE85C047396:0:1 |
+| M5 | E62FC0CF2572 | M11 | 5FFD60EB0115 |
+| M6 | E16B8B00F3E2 | | |
+
+### 8. Qué viene ahora
+
+- Resolver M2 otra vez, con sus 54 ceros en su sitio.
+- Calcular los números de M8 que podrían abrir su equilibrio con siete campos.
+- En marcha: si un modelo sin fuerza anómala puede tener un top pesado directo, y contar ecuaciones e incógnitas en los demás modelos.
+
+**Referencia.** Límite de las partículas de color de vida larga: colaboración ATLAS, arXiv:1902.01636 (leído solo el resumen).
+
+## 26 de diciembre (cuarta entrada): un equilibrio que no depende de nada desconocido, y un protón protegido para siempre
 
 **En una frase.** Un modelo con tres familias tiene un equilibrio exacto con las fuerzas del Modelo Estándar, aunque le sobran partículas y el top no pesa; otro modelo prohíbe por simetría que el protón se desintegre; y en el modelo de siempre todo puede encajar a la vez, pero buscándolo a medida.
 

@@ -1,5 +1,7 @@
 # SU(3)⁷: los nueve conjuntos con top de singlete
 
+> **Nota de integración (26 de diciembre de 2026).** El título propuesto de R8022 (V < 1e-119) vale solo para el conjunto 2; el ejemplo del conjunto 1 tiene V = 2e-115. Registrado así.
+
 Tarea `su3-7-nine`, `opus-5.5-high` (Opus 5.6), 26 de diciembre de 2026. IDs propuestos R8020 a R8027 (solo propuestas). Sin PR. Un autor, nadie lo ha revisado.
 Los criterios se subieron antes de calcular y están al final sin cambios. Lectura CNcNNW, como en `su3-7-condensate.md`.
 

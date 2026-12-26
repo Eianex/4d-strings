@@ -32,10 +32,10 @@
    "left": 7,
    "terms learnt": 0,
    "terms found by rule": {},
-   "seconds": 22.428611755371094,
+   "seconds": 22.439671754837036,
    "known supports, and those that contain a union kept": [
-    12,
-    12
+    10,
+    10
    ]
   },
   {
@@ -45,10 +45,10 @@
    "left": 21,
    "terms learnt": 0,
    "terms found by rule": {},
-   "seconds": 25.444970846176147,
+   "seconds": 25.466760396957397,
    "known supports, and those that contain a union kept": [
-    12,
-    12
+    10,
+    10
    ]
   },
   {
@@ -58,10 +58,10 @@
    "left": 21,
    "terms learnt": 0,
    "terms found by rule": {},
-   "seconds": 33.36575675010681,
+   "seconds": 33.40507221221924,
    "known supports, and those that contain a union kept": [
-    12,
-    12
+    10,
+    10
    ]
   },
   {
@@ -71,10 +71,10 @@
    "left": 21,
    "terms learnt": 0,
    "terms found by rule": {},
-   "seconds": 41.299179792404175,
+   "seconds": 41.36794400215149,
    "known supports, and those that contain a union kept": [
-    12,
-    12
+    10,
+    10
    ]
   },
   {
@@ -84,10 +84,10 @@
    "left": 21,
    "terms learnt": 0,
    "terms found by rule": {},
-   "seconds": 49.22758460044861,
+   "seconds": 49.30271577835083,
    "known supports, and those that contain a union kept": [
-    12,
-    12
+    10,
+    10
    ]
   },
   {
@@ -97,10 +97,10 @@
    "left": 21,
    "terms learnt": 0,
    "terms found by rule": {},
-   "seconds": 57.14958643913269,
+   "seconds": 57.22723031044006,
    "known supports, and those that contain a union kept": [
-    12,
-    12
+    10,
+    10
    ]
   },
   {
@@ -110,10 +110,10 @@
    "left": 59,
    "terms learnt": 0,
    "terms found by rule": {},
-   "seconds": 65.811270236969,
+   "seconds": 65.8925952911377,
    "known supports, and those that contain a union kept": [
-    12,
-    12
+    10,
+    10
    ]
   },
   {
@@ -123,10 +123,10 @@
    "left": 91,
    "terms learnt": 0,
    "terms found by rule": {},
-   "seconds": 85.72577857971191,
+   "seconds": 85.78992033004761,
    "known supports, and those that contain a union kept": [
-    12,
-    12
+    10,
+    10
    ]
   },
   {
@@ -136,10 +136,10 @@
    "left": 189,
    "terms learnt": 0,
    "terms found by rule": {},
-   "seconds": 109.28784513473511,
+   "seconds": 109.38449454307556,
    "known supports, and those that contain a union kept": [
-    12,
-    12
+    10,
+    10
    ]
   },
   {
@@ -149,10 +149,10 @@
    "left": 251,
    "terms learnt": 0,
    "terms found by rule": {},
-   "seconds": 136.8647222518921,
+   "seconds": 137.01913952827454,
    "known supports, and those that contain a union kept": [
-    12,
-    12
+    10,
+    10
    ]
   },
   {
@@ -162,10 +162,10 @@
    "left": 291,
    "terms learnt": 0,
    "terms found by rule": {},
-   "seconds": 164.3017086982727,
+   "seconds": 164.50552701950073,
    "known supports, and those that contain a union kept": [
-    12,
-    12
+    10,
+    10
    ]
   },
   {
@@ -175,10 +175,10 @@
    "left": 265,
    "terms learnt": 0,
    "terms found by rule": {},
-   "seconds": 187.2961287498474,
+   "seconds": 187.45531606674194,
    "known supports, and those that contain a union kept": [
-    12,
-    12
+    10,
+    10
    ]
   },
   {
@@ -188,279 +188,149 @@
    "left": 373,
    "terms learnt": 0,
    "terms found by rule": {},
-   "seconds": 209.1090235710144,
+   "seconds": 209.38135385513306,
    "known supports, and those that contain a union kept": [
-    12,
-    12
+    10,
+    10
    ]
   },
   {
    "row": "d even row 5",
    "unions": 635,
    "tested": 635,
-   "left": 516,
+   "left": 514,
    "terms learnt": 0,
    "terms found by rule": {},
-   "seconds": 232.35621070861816,
+   "seconds": 232.70498728752136,
    "known supports, and those that contain a union kept": [
-    12,
-    12
+    10,
+    10
    ]
   },
   {
    "row": "L row 0",
-   "unions": 841,
-   "tested": 841,
-   "left": 459,
+   "unions": 839,
+   "tested": 839,
+   "left": 457,
    "terms learnt": 0,
    "terms found by rule": {},
-   "seconds": 262.50195479393005,
+   "seconds": 262.4294066429138,
    "known supports, and those that contain a union kept": [
-    12,
-    12
+    10,
+    10
    ]
   },
   {
    "row": "d even column 3",
-   "unions": 681,
-   "tested": 681,
-   "left": 426,
+   "unions": 679,
+   "tested": 679,
+   "left": 424,
    "terms learnt": 0,
    "terms found by rule": {},
-   "seconds": 287.46011209487915,
+   "seconds": 287.0603234767914,
    "known supports, and those that contain a union kept": [
-    12,
-    12
-   ]
-  },
-  {
-   "row": "d even row 1",
-   "unions": 495,
-   "tested": 495,
-   "left": 364,
-   "terms learnt": 0,
-   "terms found by rule": {},
-   "seconds": 306.4685273170471,
-   "known supports, and those that contain a union kept": [
-    12,
-    12
-   ]
-  },
-  {
-   "row": "d even column 1",
-   "unions": 416,
-   "tested": 416,
-   "left": 253,
-   "terms learnt": 0,
-   "terms found by rule": {},
-   "seconds": 327.7481677532196,
-   "known supports, and those that contain a union kept": [
-    12,
-    12
+    10,
+    10
    ]
   },
   {
    "row": "d odd row 0",
-   "unions": 273,
-   "tested": 273,
-   "left": 203,
+   "unions": 547,
+   "tested": 547,
+   "left": 354,
    "terms learnt": 0,
    "terms found by rule": {},
-   "seconds": 337.47718262672424,
+   "seconds": 306.36766600608826,
    "known supports, and those that contain a union kept": [
-    12,
-    12
+    10,
+    10
+   ]
+  },
+  {
+   "row": "d even row 1",
+   "unions": 458,
+   "tested": 458,
+   "left": 284,
+   "terms learnt": 0,
+   "terms found by rule": {},
+   "seconds": 324.3757073879242,
+   "known supports, and those that contain a union kept": [
+    10,
+    10
    ]
   },
   {
    "row": "d even row 3",
-   "unions": 202,
-   "tested": 202,
-   "left": 102,
+   "unions": 298,
+   "tested": 298,
+   "left": 125,
    "terms learnt": 0,
    "terms found by rule": {},
-   "seconds": 347.72983145713806,
+   "seconds": 341.1594808101654,
    "known supports, and those that contain a union kept": [
-    12,
-    12
+    10,
+    10
+   ]
+  },
+  {
+   "row": "d even column 1",
+   "unions": 126,
+   "tested": 126,
+   "left": 96,
+   "terms learnt": 0,
+   "terms found by rule": {},
+   "seconds": 349.3412983417511,
+   "known supports, and those that contain a union kept": [
+    10,
+    10
    ]
   },
   {
    "row": "L row 1",
-   "unions": 83,
-   "tested": 83,
-   "left": 57,
+   "unions": 81,
+   "tested": 81,
+   "left": 53,
    "terms learnt": 0,
    "terms found by rule": {},
-   "seconds": 353.57259249687195,
+   "seconds": 354.65253162384033,
    "known supports, and those that contain a union kept": [
-    12,
-    12
+    10,
+    10
    ]
   },
   {
    "row": "d even column 2",
-   "unions": 59,
-   "tested": 59,
-   "left": 57,
+   "unions": 55,
+   "tested": 55,
+   "left": 53,
    "terms learnt": 0,
    "terms found by rule": {},
-   "seconds": 355.07580304145813,
+   "seconds": 355.95392394065857,
    "known supports, and those that contain a union kept": [
-    12,
-    12
+    10,
+    10
    ]
   },
   {
    "row": "d even row 2",
-   "unions": 65,
-   "tested": 65,
-   "left": 61,
+   "unions": 61,
+   "tested": 61,
+   "left": 57,
    "terms learnt": 0,
    "terms found by rule": {},
-   "seconds": 356.6582214832306,
+   "seconds": 357.47713589668274,
    "known supports, and those that contain a union kept": [
-    12,
-    12
+    10,
+    10
    ]
   }
  ],
  "complete": true,
  "terms learnt beyond the table": [],
- "cases left after every row": 61,
- "cases closed by the tree": 61,
+ "cases left after every row": 57,
+ "cases closed by the tree": 57,
  "supports found": [
   {
-   "fields on": 29,
-   "on": [
-    "(0, 0)",
-    "(0, 2)",
-    "(0, 5)",
-    "(2, 0)",
-    "(3, 0)",
-    "(9, 0)",
-    "(31, 1)",
-    "(31, 2)",
-    "(33, 1)",
-    "(35, 1)",
-    "(48, 0)",
-    "(52, 0)",
-    "(54, 0)",
-    "(56, 0)",
-    "(57, 0)",
-    "(59, 2)",
-    "(61, 1)",
-    "(64, 0)",
-    "(65, 0)",
-    "(70, 1)",
-    "(76, 2)",
-    "(80, 0)",
-    "(90, 0)",
-    "(91, 0)",
-    "(101, 0)",
-    "(101, 1)",
-    "(104, 1)",
-    "(111, 0)",
-    "(131, 0)"
-   ],
-   "strong by the lattice (all orders)": false,
-   "U(1) rank": 14,
-   "pair blocks": {
-    "Q": 1,
-    "d odd": 2,
-    "d even": 6,
-    "Higgs": 4,
-    "L": 2,
-    "e": 2,
-    "W3": 1,
-    "octet": 1
-   }
-  },
-  {
-   "fields on": 27,
-   "on": [
-    "(0, 0)",
-    "(0, 2)",
-    "(2, 0)",
-    "(3, 0)",
-    "(9, 0)",
-    "(31, 1)",
-    "(31, 2)",
-    "(33, 1)",
-    "(35, 1)",
-    "(48, 0)",
-    "(52, 0)",
-    "(54, 0)",
-    "(56, 0)",
-    "(57, 0)",
-    "(59, 2)",
-    "(61, 1)",
-    "(65, 0)",
-    "(76, 2)",
-    "(80, 0)",
-    "(90, 0)",
-    "(91, 0)",
-    "(101, 0)",
-    "(101, 1)",
-    "(104, 1)",
-    "(111, 0)",
-    "(112, 0)",
-    "(131, 0)"
-   ],
-   "strong by the lattice (all orders)": false,
-   "U(1) rank": 14,
-   "pair blocks": {
-    "Q": 1,
-    "d odd": 2,
-    "d even": 6,
-    "Higgs": 4,
-    "L": 2,
-    "e": 2,
-    "W3": 1,
-    "octet": 1
-   }
-  },
-  {
-   "fields on": 23,
-   "on": [
-    "(2, 0)",
-    "(3, 0)",
-    "(4, 1)",
-    "(4, 2)",
-    "(9, 0)",
-    "(33, 1)",
-    "(35, 1)",
-    "(48, 0)",
-    "(52, 0)",
-    "(54, 0)",
-    "(56, 0)",
-    "(57, 0)",
-    "(61, 1)",
-    "(64, 0)",
-    "(65, 0)",
-    "(67, 1)",
-    "(69, 0)",
-    "(70, 1)",
-    "(80, 0)",
-    "(90, 0)",
-    "(101, 0)",
-    "(101, 1)",
-    "(111, 0)"
-   ],
-   "strong by the lattice (all orders)": false,
-   "U(1) rank": 14,
-   "pair blocks": {
-    "Q": 1,
-    "d odd": 2,
-    "d even": 6,
-    "Higgs": 3,
-    "L": 2,
-    "e": 2,
-    "W3": 1,
-    "octet": 1
-   }
-  },
-  {
    "fields on": 27,
    "on": [
     "(2, 0)",
@@ -621,46 +491,6 @@
     "(111, 0)",
     "(112, 0)",
     "(121, 0)",
-    "(131, 0)"
-   ],
-   "strong by the lattice (all orders)": false,
-   "U(1) rank": 14,
-   "pair blocks": {
-    "Q": 1,
-    "d odd": 2,
-    "d even": 6,
-    "Higgs": 3,
-    "L": 2,
-    "e": 2,
-    "W3": 1,
-    "octet": 1
-   }
-  },
-  {
-   "fields on": 23,
-   "on": [
-    "(2, 0)",
-    "(3, 0)",
-    "(4, 1)",
-    "(4, 2)",
-    "(9, 0)",
-    "(33, 1)",
-    "(35, 1)",
-    "(48, 0)",
-    "(52, 0)",
-    "(54, 0)",
-    "(56, 0)",
-    "(57, 0)",
-    "(61, 1)",
-    "(64, 0)",
-    "(65, 0)",
-    "(67, 1)",
-    "(69, 0)",
-    "(80, 0)",
-    "(90, 0)",
-    "(101, 0)",
-    "(101, 1)",
-    "(111, 0)",
     "(131, 0)"
    ],
    "strong by the lattice (all orders)": false,
@@ -853,5 +683,5 @@
    }
   }
  ],
- "seconds": 361.75464844703674
+ "seconds": 362.13361120224
 }

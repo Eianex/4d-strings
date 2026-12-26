@@ -1,0 +1,787 @@
+[
+ {
+  "support": "all orders 0",
+  "rows": [
+   {
+    "phi": "(57, 0)",
+    "least degree of a violation": null,
+    "that term": null,
+    "powers of phi": null,
+    "pairs short": 1
+   },
+   {
+    "phi": "(59, 2)",
+    "least degree of a violation": null,
+    "that term": null,
+    "powers of phi": null,
+    "pairs short": 1
+   },
+   {
+    "phi": "(61, 1)",
+    "least degree of a violation": null,
+    "that term": null,
+    "powers of phi": null,
+    "pairs short": 1
+   },
+   {
+    "phi": "(35, 1)",
+    "least degree of a violation": 11,
+    "that term": "(0, 0) (1, 0) (2, 0) (3, 0) (31, 2) (33, 1) (35, 1) (64, 0) (65, 0)^2 (80, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(58, 0)",
+    "least degree of a violation": 8,
+    "that term": "(0, 0) (1, 0) (2, 0) (33, 1) (58, 0) (65, 0) (76, 2) (101, 1)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(92, 1)",
+    "least degree of a violation": 8,
+    "that term": "(0, 0) (1, 0) (2, 0) (31, 2) (33, 1) (65, 0) (92, 1) (101, 1)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(92, 2)",
+    "least degree of a violation": 8,
+    "that term": "(0, 0) (1, 0) (2, 0) (31, 1) (33, 1) (65, 0) (92, 2) (101, 1)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(94, 0)",
+    "least degree of a violation": 6,
+    "that term": "(2, 0) (28, 1) (33, 1) (80, 0) (91, 0) (94, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(23, 1)",
+    "least degree of a violation": 5,
+    "that term": "(23, 1) (27, 2) (54, 0) (56, 0) (111, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(27, 2)",
+    "least degree of a violation": 5,
+    "that term": "(23, 1) (27, 2) (54, 0) (56, 0) (111, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(28, 1)",
+    "least degree of a violation": 5,
+    "that term": "(2, 0) (28, 1) (48, 0) (73, 0) (80, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(60, 0)",
+    "least degree of a violation": 5,
+    "that term": "(2, 0) (20, 0) (33, 1) (60, 0) (80, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(20, 0)",
+    "least degree of a violation": 4,
+    "that term": "(20, 0) (48, 0) (56, 0) (113, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(116, 0)",
+    "least degree of a violation": 4,
+    "that term": "(62, 0) (70, 1) (116, 0) (123, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(123, 0)",
+    "least degree of a violation": 4,
+    "that term": "(62, 0) (70, 1) (116, 0) (123, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(1, 0)",
+    "least degree of a violation": 3,
+    "that term": "(1, 0) (70, 1) (112, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(4, 1)",
+    "least degree of a violation": 3,
+    "that term": "(0, 2) (4, 1) (10, 1)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(4, 2)",
+    "least degree of a violation": 3,
+    "that term": "(0, 0) (4, 2) (10, 1)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(9, 0)",
+    "least degree of a violation": 3,
+    "that term": "(9, 0) (62, 0) (120, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(10, 1)",
+    "least degree of a violation": 3,
+    "that term": "(0, 0) (4, 2) (10, 1)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(23, 2)",
+    "least degree of a violation": 3,
+    "that term": "(23, 2) (70, 1) (121, 1)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(23, 4)",
+    "least degree of a violation": 3,
+    "that term": "(23, 4) (70, 1) (121, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(67, 1)",
+    "least degree of a violation": 3,
+    "that term": "(0, 0) (67, 1) (115, 2)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(69, 0)",
+    "least degree of a violation": 3,
+    "that term": "(0, 5) (69, 0) (112, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(72, 0)",
+    "least degree of a violation": 3,
+    "that term": "(3, 0) (72, 0) (110, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(73, 0)",
+    "least degree of a violation": 3,
+    "that term": "(2, 0) (73, 0) (110, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(79, 0)",
+    "least degree of a violation": 3,
+    "that term": "(10, 1) (79, 0) (80, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(87, 1)",
+    "least degree of a violation": 3,
+    "that term": "(87, 1) (111, 0) (124, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(110, 0)",
+    "least degree of a violation": 3,
+    "that term": "(2, 0) (73, 0) (110, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(112, 0)",
+    "least degree of a violation": 3,
+    "that term": "(0, 5) (69, 0) (112, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(113, 0)",
+    "least degree of a violation": 3,
+    "that term": "(91, 0) (113, 0) (124, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(115, 1)",
+    "least degree of a violation": 3,
+    "that term": "(0, 2) (67, 1) (115, 1)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(115, 2)",
+    "least degree of a violation": 3,
+    "that term": "(0, 0) (67, 1) (115, 2)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(120, 0)",
+    "least degree of a violation": 3,
+    "that term": "(9, 0) (62, 0) (120, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(121, 0)",
+    "least degree of a violation": 3,
+    "that term": "(23, 4) (70, 1) (121, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(121, 1)",
+    "least degree of a violation": 3,
+    "that term": "(23, 2) (70, 1) (121, 1)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(124, 0)",
+    "least degree of a violation": 3,
+    "that term": "(87, 1) (111, 0) (124, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   }
+  ]
+ },
+ {
+  "support": "all orders 1",
+  "rows": [
+   {
+    "phi": "(59, 2)",
+    "least degree of a violation": null,
+    "that term": null,
+    "powers of phi": null,
+    "pairs short": 1
+   },
+   {
+    "phi": "(35, 1)",
+    "least degree of a violation": 11,
+    "that term": "(0, 0) (1, 0) (2, 0) (3, 0) (31, 2) (33, 1) (35, 1) (64, 0) (65, 0)^2 (80, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(61, 1)",
+    "least degree of a violation": 9,
+    "that term": "(2, 0) (3, 0) (48, 0) (54, 0) (57, 0) (60, 0) (61, 1) (62, 0) (65, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(58, 0)",
+    "least degree of a violation": 7,
+    "that term": "(33, 1) (48, 0) (52, 0) (57, 0) (58, 0) (69, 0) (76, 2)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(92, 1)",
+    "least degree of a violation": 7,
+    "that term": "(31, 2) (33, 1) (48, 0) (52, 0) (57, 0) (69, 0) (92, 1)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(92, 2)",
+    "least degree of a violation": 7,
+    "that term": "(31, 1) (33, 1) (48, 0) (52, 0) (57, 0) (69, 0) (92, 2)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(27, 2)",
+    "least degree of a violation": 5,
+    "that term": "(23, 1) (27, 2) (54, 0) (56, 0) (111, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(28, 1)",
+    "least degree of a violation": 5,
+    "that term": "(2, 0) (28, 1) (48, 0) (73, 0) (80, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(60, 0)",
+    "least degree of a violation": 5,
+    "that term": "(2, 0) (20, 0) (33, 1) (60, 0) (80, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(20, 0)",
+    "least degree of a violation": 4,
+    "that term": "(20, 0) (48, 0) (56, 0) (113, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(23, 1)",
+    "least degree of a violation": 4,
+    "that term": "(0, 5) (23, 1) (57, 0) (94, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(94, 0)",
+    "least degree of a violation": 4,
+    "that term": "(0, 5) (23, 1) (57, 0) (94, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(116, 0)",
+    "least degree of a violation": 4,
+    "that term": "(62, 0) (70, 1) (116, 0) (123, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(123, 0)",
+    "least degree of a violation": 4,
+    "that term": "(62, 0) (70, 1) (116, 0) (123, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(1, 0)",
+    "least degree of a violation": 3,
+    "that term": "(1, 0) (70, 1) (112, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(4, 1)",
+    "least degree of a violation": 3,
+    "that term": "(0, 2) (4, 1) (10, 1)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(4, 2)",
+    "least degree of a violation": 3,
+    "that term": "(0, 0) (4, 2) (10, 1)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(9, 0)",
+    "least degree of a violation": 3,
+    "that term": "(9, 0) (62, 0) (120, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(10, 1)",
+    "least degree of a violation": 3,
+    "that term": "(0, 0) (4, 2) (10, 1)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(23, 2)",
+    "least degree of a violation": 3,
+    "that term": "(23, 2) (70, 1) (121, 1)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(23, 4)",
+    "least degree of a violation": 3,
+    "that term": "(23, 4) (70, 1) (121, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(67, 1)",
+    "least degree of a violation": 3,
+    "that term": "(0, 0) (67, 1) (115, 2)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(69, 0)",
+    "least degree of a violation": 3,
+    "that term": "(0, 5) (69, 0) (112, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(72, 0)",
+    "least degree of a violation": 3,
+    "that term": "(3, 0) (72, 0) (110, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(73, 0)",
+    "least degree of a violation": 3,
+    "that term": "(2, 0) (73, 0) (110, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(79, 0)",
+    "least degree of a violation": 3,
+    "that term": "(10, 1) (79, 0) (80, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(87, 1)",
+    "least degree of a violation": 3,
+    "that term": "(87, 1) (111, 0) (124, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(110, 0)",
+    "least degree of a violation": 3,
+    "that term": "(2, 0) (73, 0) (110, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(112, 0)",
+    "least degree of a violation": 3,
+    "that term": "(0, 5) (69, 0) (112, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(113, 0)",
+    "least degree of a violation": 3,
+    "that term": "(91, 0) (113, 0) (124, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(115, 1)",
+    "least degree of a violation": 3,
+    "that term": "(0, 2) (67, 1) (115, 1)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(115, 2)",
+    "least degree of a violation": 3,
+    "that term": "(0, 0) (67, 1) (115, 2)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(120, 0)",
+    "least degree of a violation": 3,
+    "that term": "(9, 0) (62, 0) (120, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(121, 0)",
+    "least degree of a violation": 3,
+    "that term": "(23, 4) (70, 1) (121, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(121, 1)",
+    "least degree of a violation": 3,
+    "that term": "(23, 2) (70, 1) (121, 1)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(124, 0)",
+    "least degree of a violation": 3,
+    "that term": "(87, 1) (111, 0) (124, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   }
+  ]
+ },
+ {
+  "support": "all orders 2",
+  "rows": [
+   {
+    "phi": "(59, 2)",
+    "least degree of a violation": null,
+    "that term": null,
+    "powers of phi": null,
+    "pairs short": 1
+   },
+   {
+    "phi": "(61, 1)",
+    "least degree of a violation": null,
+    "that term": null,
+    "powers of phi": null,
+    "pairs short": 1
+   },
+   {
+    "phi": "(35, 1)",
+    "least degree of a violation": 11,
+    "that term": "(0, 0) (1, 0) (2, 0) (3, 0) (31, 2) (33, 1) (35, 1) (64, 0) (65, 0)^2 (80, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(57, 0)",
+    "least degree of a violation": 8,
+    "that term": "(1, 0) (2, 0) (33, 1) (54, 0) (57, 0) (58, 0) (65, 0) (91, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(76, 2)",
+    "least degree of a violation": 8,
+    "that term": "(0, 0) (1, 0) (2, 0) (33, 1) (58, 0) (65, 0) (76, 2) (101, 1)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(92, 1)",
+    "least degree of a violation": 8,
+    "that term": "(0, 0) (1, 0) (2, 0) (31, 2) (33, 1) (65, 0) (92, 1) (101, 1)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(92, 2)",
+    "least degree of a violation": 8,
+    "that term": "(0, 0) (1, 0) (2, 0) (31, 1) (33, 1) (65, 0) (92, 2) (101, 1)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(94, 0)",
+    "least degree of a violation": 6,
+    "that term": "(2, 0) (28, 1) (33, 1) (80, 0) (91, 0) (94, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(23, 1)",
+    "least degree of a violation": 5,
+    "that term": "(23, 1) (27, 2) (54, 0) (56, 0) (111, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(27, 2)",
+    "least degree of a violation": 5,
+    "that term": "(23, 1) (27, 2) (54, 0) (56, 0) (111, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(28, 1)",
+    "least degree of a violation": 5,
+    "that term": "(2, 0) (28, 1) (48, 0) (73, 0) (80, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(60, 0)",
+    "least degree of a violation": 5,
+    "that term": "(2, 0) (20, 0) (33, 1) (60, 0) (80, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(20, 0)",
+    "least degree of a violation": 4,
+    "that term": "(20, 0) (48, 0) (56, 0) (113, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(116, 0)",
+    "least degree of a violation": 4,
+    "that term": "(62, 0) (70, 1) (116, 0) (123, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(123, 0)",
+    "least degree of a violation": 4,
+    "that term": "(62, 0) (70, 1) (116, 0) (123, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(1, 0)",
+    "least degree of a violation": 3,
+    "that term": "(1, 0) (70, 1) (112, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(4, 1)",
+    "least degree of a violation": 3,
+    "that term": "(0, 2) (4, 1) (10, 1)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(4, 2)",
+    "least degree of a violation": 3,
+    "that term": "(0, 0) (4, 2) (10, 1)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(9, 0)",
+    "least degree of a violation": 3,
+    "that term": "(9, 0) (62, 0) (120, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(10, 1)",
+    "least degree of a violation": 3,
+    "that term": "(0, 0) (4, 2) (10, 1)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(23, 2)",
+    "least degree of a violation": 3,
+    "that term": "(23, 2) (70, 1) (121, 1)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(23, 4)",
+    "least degree of a violation": 3,
+    "that term": "(23, 4) (70, 1) (121, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(67, 1)",
+    "least degree of a violation": 3,
+    "that term": "(0, 0) (67, 1) (115, 2)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(69, 0)",
+    "least degree of a violation": 3,
+    "that term": "(0, 5) (69, 0) (112, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(72, 0)",
+    "least degree of a violation": 3,
+    "that term": "(3, 0) (72, 0) (110, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(73, 0)",
+    "least degree of a violation": 3,
+    "that term": "(2, 0) (73, 0) (110, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(79, 0)",
+    "least degree of a violation": 3,
+    "that term": "(10, 1) (79, 0) (80, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(87, 1)",
+    "least degree of a violation": 3,
+    "that term": "(87, 1) (111, 0) (124, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(110, 0)",
+    "least degree of a violation": 3,
+    "that term": "(2, 0) (73, 0) (110, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(112, 0)",
+    "least degree of a violation": 3,
+    "that term": "(0, 5) (69, 0) (112, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(113, 0)",
+    "least degree of a violation": 3,
+    "that term": "(91, 0) (113, 0) (124, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(115, 1)",
+    "least degree of a violation": 3,
+    "that term": "(0, 2) (67, 1) (115, 1)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(115, 2)",
+    "least degree of a violation": 3,
+    "that term": "(0, 0) (67, 1) (115, 2)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(120, 0)",
+    "least degree of a violation": 3,
+    "that term": "(9, 0) (62, 0) (120, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(121, 0)",
+    "least degree of a violation": 3,
+    "that term": "(23, 4) (70, 1) (121, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(121, 1)",
+    "least degree of a violation": 3,
+    "that term": "(23, 2) (70, 1) (121, 1)",
+    "powers of phi": 1,
+    "pairs short": 1
+   },
+   {
+    "phi": "(124, 0)",
+    "least degree of a violation": 3,
+    "that term": "(87, 1) (111, 0) (124, 0)",
+    "powers of phi": 1,
+    "pairs short": 1
+   }
+  ]
+ }
+]

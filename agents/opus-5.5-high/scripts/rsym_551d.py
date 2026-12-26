@@ -164,6 +164,14 @@ class Dterms:
         f = (self.K * (self.Q @ self.Q.T)).sum() / ((self.Q @ self.Q.T) ** 2).sum()
         self.control = [float(np.abs(self.K - f * self.Q @ self.Q.T).max() / np.abs(self.K).max()), float(np.abs(self.tau / 48 / np.pi**2 + f * self.Q @ np.asarray(d["xi"])).max() / np.abs(self.tau / 48 / np.pi**2).max())]
         self.kappa = 1 / (48 * np.pi**2)
+        # the hidden root: the fields come in SU(2) doublets (a, b) with the same coefficient and D = 0 asks sum_k v_k v_k^+ proportional to the identity. In a basis where it is written
+        # with the lengths N_k = |a_k|^2 + |b_k|^2: vectors of length N_k in three dimensions with sum zero, so N_k <= sum of the others for every k. Linear in |v|^2 and necessary
+        # (sufficient after a rotation of the root). Rows of G, G s <= 0.
+        up, low = np.nonzero(np.asarray(d["ops"][0][0]))
+        assert len(d["ops"]) == 1 and np.allclose(np.asarray(d["ops"][0][0])[up, low], 1)
+        pr = np.zeros((len(up), self.Q.shape[0]))
+        pr[np.arange(len(up)), up] = pr[np.arange(len(up)), low] = 1
+        self.G = 2 * pr - pr.sum(0)
 
     def scaled(self):
         """The D equations with entries of order one: (Q^T, xi / |xi|); the solution s is then in units of |v|^2 / |xi| (rounding noise of xi below 1e-14 removed)."""
@@ -180,7 +188,7 @@ class Dterms:
         if not n:
             return False, None, None
         A = np.c_[self.K[:, ids].astype(float), np.zeros(len(self.K))]
-        r = linprog(np.r_[np.zeros(n), -1.0], A_ub=np.c_[-np.eye(n), np.ones(n)], b_ub=np.zeros(n), A_eq=A, b_eq=-self.tau.astype(float),
+        r = linprog(np.r_[np.zeros(n), -1.0], A_ub=np.r_[np.c_[-np.eye(n), np.ones(n)], np.c_[self.G[:, ids], np.zeros(len(self.G))]], b_ub=np.zeros(n + len(self.G)), A_eq=A, b_eq=-self.tau.astype(float),
                     bounds=[(0, None if top is None else top / self.kappa)] * n + [(None, 1.0 / self.kappa)], method="highs")
         if r.status != 0:
             return False, None, None
@@ -196,14 +204,14 @@ class Dterms:
         n = len(ids)
         A, b = self.scaled()
         A = A[:, ids]
-        r0 = linprog(np.zeros(n), A_eq=A, b_eq=b, bounds=[(0, None)] * n, method="highs")
+        r0 = linprog(np.zeros(n), A_ub=self.G[:, ids], b_ub=np.zeros(len(self.G)), A_eq=A, b_eq=b, bounds=[(0, None)] * n, method="highs")
         if r0.status != 0:
             return None
         zero = []
         for a, i in enumerate(ids):
             cst = np.zeros(n)
             cst[a] = -1
-            r = linprog(cst, A_eq=A, b_eq=b, bounds=[(0, 1e9)] * n, method="highs")
+            r = linprog(cst, A_ub=self.G[:, ids], b_ub=np.zeros(len(self.G)), A_eq=A, b_eq=b, bounds=[(0, 1e9)] * n, method="highs")
             if r.status == 0 and -r.fun < 1e-6:
                 zero.append(int(i))
         return zero
@@ -539,8 +547,8 @@ class Physical:
         if not n:
             return None
         A_eq = np.c_[self.A[:, ids], -self.b, np.zeros((len(self.A), n))]
-        A_ub = np.c_[-np.eye(n), np.zeros(n), np.eye(n)]
-        r = linprog(np.r_[np.zeros(n + 1), -np.ones(n)], A_ub=A_ub, b_ub=np.zeros(n), A_eq=A_eq, b_eq=np.zeros(len(self.A)), bounds=[(0, None)] * n + [(1, None)] + [(0, 1)] * n, method="highs")
+        A_ub = np.r_[np.c_[-np.eye(n), np.zeros(n), np.eye(n)], np.c_[self.dt.G[:, ids], np.zeros((len(self.dt.G), n + 1))]]
+        r = linprog(np.r_[np.zeros(n + 1), -np.ones(n)], A_ub=A_ub, b_ub=np.zeros(len(A_ub)), A_eq=A_eq, b_eq=np.zeros(len(self.A)), bounds=[(0, None)] * n + [(1, None)] + [(0, 1)] * n, method="highs")
         if r.status != 0:
             return None
         out = np.zeros(len(on), bool)

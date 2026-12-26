@@ -1,5 +1,5 @@
 # ruff: noqa: E501
-"""551D40AD725A, character 39 (task 551d-rsym): facts of the twelve supports of rsym_551d_cases_table.json (all pairs, F identically zero to degree 10 for any
+"""551D40AD725A, character 39 (task 551d-rsym): facts of the supports of rsym_551d_cases_table.json (all pairs, F identically zero to degree 10 for any
 coefficients): generic ranks to 8 (masses) and 7 (Yukawas) vevs, and for every equation the least term of degree >= 11 with at most one field off (G, S, H, P;
 N and I checked up to degree 13).  Run: python FILE X.pkl OUT.json
 """
@@ -57,7 +57,7 @@ for k, z in enumerate(L):
         r["flat directions (complex)"],
         "ranks",
         list(r["pair blocks generic rank"].values()),
-        "topweight %.3f" % a["weight of the cubic Hu in the light Hu"],
+        "topweight", round(a["weight of the cubic Hu in the light Hu"], 3),
         a["rank yu"],
         a["rank yd"],
         a["rank ye"],

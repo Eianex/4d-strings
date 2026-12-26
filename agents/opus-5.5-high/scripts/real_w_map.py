@@ -162,11 +162,17 @@ def build(labels, fields, rawp, out):
 
 
 class Exact:
-    def __init__(self, c, path, zeros=None):
+    def __init__(self, c, path, zeros=None, five=None):
         with open(path, "rb") as h:
             d = pickle.load(h)
         assert d["key"] == c.d["key"]
         self.c, self.vec, self.comps, self.ten, self.tw, self.stat = c, d["vec"], d["comps"], d["ten"], d["tw"], Counter()
+        self.five = {}
+        five = five or __import__("os").environ.get("REAL_W_FIVE")
+        if five:  # degree 5: only values with error below 10 % (or compatible with zero) enter
+            for r in json.load(open(five, encoding="utf8"))["rows"]:
+                if r["mu"] is not None and (r["error"] < 0.1 * abs(r["mu"]) or abs(r["mu"]) + 3 * r["error"] < 0.05):
+                    self.five[tuple(sorted(r["fields"]))] = GST**2 * (r["mu"] if abs(r["mu"]) + 3 * r["error"] >= 0.05 else 0.0)
         self.zero = set()
         if zeros:
             z = json.load(open(zeros, encoding="utf8"))
@@ -190,6 +196,12 @@ class Exact:
 
     def value(self, f):
         f = list(f)
+        if len(f) == 5 and self.five and all(self.c.type[j] == "1" for j in f):
+            ks = [tuple(sorted(k)) for k in itertools.product(*(self.vec[j] for j in f))]
+            if all(k in self.five for k in ks):
+                tot = sum(self.five[k] * np.prod([self.vec[j][i] for j, i in zip(f, kk, strict=True)]) for k, kk in zip(ks, itertools.product(*(self.vec[j] for j in f)), strict=True))
+                return complex(tot) / math.prod(math.factorial(n) for n in Counter(f).values())
+            return None
         if len(f) not in (3, 4):
             return None
         lg = self.legs(f)
@@ -247,8 +259,8 @@ def realfull(p, xi, seed, ex, law="A"):
 
 
 def realmany(full, ex):
-    import mpmath as mp
     import e62f_set_point
+    import mpmath as mp
 
     Many = getattr(e62f_set_point, "_orig_Many", e62f_set_point.Many)
 

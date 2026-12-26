@@ -83,6 +83,20 @@ class Master(Programme):
         return out
 
     def solve(self, seconds):
+        """First any solution, then the largest set of vevs for the entries it uses."""
+        n0, n1, n2, n3 = self.off
+        z = self.milp(np.zeros(self.size), {}, seconds)
+        if isinstance(z, str):
+            return z, None, None
+        used = sorted({self.cells[i][3] for i in range(n2 - n1) if z[n1 + i] > 0.5})
+        cost = np.zeros(self.size)
+        cost[n2:n3] = -1 - self.rng.random(n3 - n2)
+        fix = {n0 + s: float(s in used) for s in range(n1 - n0)} | {i: float(z[i] > 0.5) for i in range(n1, n2)}
+        y = self.milp(cost, fix, 20, 0.1)
+        z = z if isinstance(y, str) else y
+        return "candidate", [i for i in range(n3 - n2) if z[n2 + i] > 0.5], used
+
+    def milp(self, cost, fix, seconds, gap=0.0):
         n0, n1, n2, n3 = self.off
         rows = self.fixed + [({**{n2 + i: 1.0 for i in vs}, **({n0 + s: -1.0} if s is not None else {})}, 0 if s is not None else 1, np.inf) for s, vs in self.cuts]
         r = [(i, q, x) for i, (d, _, _) in enumerate(rows) for q, x in d.items()]
@@ -90,14 +104,13 @@ class Master(Programme):
         lb, ub = np.zeros(self.size), np.ones(self.size)
         lb[: n0 - 3] = -1
         lb[-1] = 1e-3
-        integ, cost = np.zeros(self.size), np.zeros(self.size)
+        for i, x in fix.items():
+            if x or i >= n1:
+                lb[i] = ub[i] = x
+        integ = np.zeros(self.size)
         integ[n0:n1] = integ[n2:n3] = 1
-        cost[n2:n3] = -self.rng.exponential(size=n3 - n2)
-        z = milp(cost, integrality=integ, constraints=LinearConstraint(a, [x for _, x, _ in rows], [x for *_, x in rows]), bounds=Bounds(lb, ub), options={"time_limit": float(seconds), "mip_rel_gap": 0.6})
-        if z.x is None:
-            return {2: "impossible", 1: "time"}.get(z.status, z.message), None, None
-        s = [i for i in range(n3 - n2) if z.x[n2 + i] > 0.5]
-        return "candidate", s, sorted({self.cells[i][3] for i in range(n2 - n1) if z.x[n1 + i] > 0.5})
+        z = milp(cost, integrality=integ, constraints=LinearConstraint(a, [x for _, x, _ in rows], [x for *_, x in rows]), bounds=Bounds(lb, ub), options={"time_limit": float(seconds), "mip_rel_gap": gap})
+        return {2: "impossible", 1: "time"}.get(z.status, z.message) if z.x is None else z.x
 
     def look(self, s, used):
         """New cuts from the set s; every entry is looked at, not only the used ones."""

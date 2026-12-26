@@ -69,7 +69,7 @@ class Programme:
 
         tabs = self.tables(h, j)
         cells = []
-        for tag, (cs, want, sym) in tabs.items():
+        for tag, (cs, _, _) in tabs.items():
             for a, d, ways in cs:
                 cells.append((tag, a, d, sorted({b(w) for w in ways})))
         if any(want > len({a for a, _, _ in cs}) for cs, want, _ in tabs.values()):

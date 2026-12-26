@@ -75,7 +75,10 @@ class Matter:
         return out, low
 
 
-def rank(a):
+def rank(a, size=None):
+    """size: the largest entry before a projection on light fields; what is 1e-11 of it or less is rounding (the scaling below would turn it into rank)."""
+    if a.size:
+        a = np.where(np.abs(a) > 1e-11 * (np.abs(a).max() if size is None else size), a, 0)
     if not a.size or not a.any():
         return 0
     r, c = np.abs(a).max(1), np.abs(a).max(0)
@@ -130,7 +133,7 @@ def main(labels, points, key, top):
     y2 = np.einsum("abc,ia,jb->ijc", y3, lq, lu)
     print("   light Q, u, H_u without tuning:", len(lq), len(lu), len(lh), "| top couplings by number of vevs", dict(sorted(Counter(low[low < 99].tolist()).items())))
     for i, w in enumerate(lh):
-        print("   light H_u", i, "generic rank of its up matrix", rank(np.einsum("ijc,c->ij", y2, w)))
+        print("   light H_u", i, "generic rank of its up matrix", rank(np.einsum("ijc,c->ij", y2, w), np.abs(y3).max()))
     red = lambda v: reduce(b, v)  # noqa: E731
     cl = Counter(red(m.x[j]) for j in h)
     lcl = Counter(red(m.x[j]) for j in ct.blocks["L"][1])
@@ -138,8 +141,8 @@ def main(labels, points, key, top):
         ix = [i for i, j in enumerate(h) if red(m.x[j]) == v]
         part = lcl[red(m.t - np.array(v))]
         lo = [int(low[:, :, i].min()) for i in ix]
-        print("   H_u class", [c.name[h[i]] for i in ix], "against", part, "L | conditions for a light one", max(0, part - n + 1), "| first top coupling (vevs)", lo, "| generic rank of the up matrix", rank(y2[:, :, ix] @ mt.rng.normal(size=len(ix))))
-        res.setdefault("higgs", []).append({"H": n, "L": part, "conditions": max(0, part - n + 1), "first top": lo, "up rank": rank(y2[:, :, ix] @ mt.rng.normal(size=len(ix)))})
+        print("   H_u class", [c.name[h[i]] for i in ix], "against", part, "L | conditions for a light one", max(0, part - n + 1), "| first top coupling (vevs)", lo, "| generic rank of the up matrix", rank(y2[:, :, ix] @ mt.rng.normal(size=len(ix)), np.abs(y3).max()))
+        res.setdefault("higgs", []).append({"H": n, "L": part, "conditions": max(0, part - n + 1), "first top": lo, "up rank": rank(y2[:, :, ix] @ mt.rng.normal(size=len(ix)), np.abs(y3).max())})
     print("  ", f"{time.time() - t0:.0f} s", flush=True)
     return res
 

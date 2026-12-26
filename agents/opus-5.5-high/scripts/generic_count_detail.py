@@ -47,7 +47,7 @@ def main(labels, sets, key, nm, ny, pair="-", fields=None, cache=None):
         return out
 
     def steps(a, f=lambda z: z):
-        r = [rank(f(a[: n + 1].sum(0))) for n in range(len(a))]
+        r = [rank(f(a[: n + 1].sum(0)), np.abs(a).max()) for n in range(len(a))]
         return {n: z for n, z in enumerate(r) if z and (n == 0 or z > r[n - 1])}
 
     b = m.lattice([c.name.index(n) for n in names])

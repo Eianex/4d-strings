@@ -74,7 +74,7 @@ def score(labels, ct, on, top):
     for v, ix in rows.items():
         part = lcl[red(m.t - np.array(v))]
         w = mt.rng.normal(size=len(ix))
-        rk = lambda n, ix=ix, w=w: rank(np.einsum("abc,ia,jb,c->ij", np.where(low <= n, y, 0)[:, :, ix], lq, lu, w))  # noqa: E731
+        rk = lambda n, ix=ix, w=w: rank(np.einsum("abc,ia,jb,c->ij", np.where(low <= n, y, 0)[:, :, ix], lq, lu, w), np.abs(y).max())  # noqa: E731
         ranks = {n: rk(n) for n in range(min(top - 3, 6) + 1)}
         out["higgs"].append({"conditions": max(0, part - len(ix) + 1), "top at vevs": next((n for n, z in ranks.items() if z), None), "up rank": max(ranks.values())})
     return out

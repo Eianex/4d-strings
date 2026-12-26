@@ -4,7 +4,7 @@
 As fields go off the products of an equation only disappear, so an equation with one minimal product stays so until a field of that product
 is off: branching on those fields is complete. Leaves are the largest sets with D = 0 (Cartan), rank 15, the ties and no single-term equation
 among the 54 neutral singlets. No leaf: the cut superpotential has no vacuum with only the Standard Model group, whatever its coefficients.
-Run: PYTHONPATH=<repo>/src:. python FILE DEG SECONDS OUT.json
+Run: PYTHONPATH=<repo>/src:. python FILE DEG SECONDS OUT.json [RSETS.json]
 """
 
 import json
@@ -16,8 +16,8 @@ from m8_common import M8
 from m8_exact_f import Search
 
 
-def run(m, n, deg, seconds):
-    b = Search(m, n, 1e9, 99, deg=deg - 1)
+def run(m, n, deg, seconds, start=None, b=None, show=True):
+    b = b or Search(m, n, 1e9, 99, deg=deg - 1)
     bit = {i: 1 << k for k, i in enumerate(n)}
     t0, st, seen, out = time.time(), Counter(), set(), {}
 
@@ -44,8 +44,10 @@ def run(m, n, deg, seconds):
         for i in opt:
             go([j for j in s if j != i], frozenset(done))
             done.add(i)
-    go(n, frozenset())
+    go(start or n, frozenset())
     mx = [k for k in out if not any(set(k) < set(q) for q in out)]
+    if not show:
+        return len(mx), "out of time" in st, max((len(k) for k in mx), default=0)
     print("degree of W", deg, dict(st), "leaves", len(out), "maximal", len(mx), round(time.time() - t0), "s", flush=True)
     r = sorted(({"vevs": k, "massless": out[k]} for k in mx), key=lambda r: sum(v for a, v in r["massless"].items() if a != "mu"))
     for z in r[:6]:
@@ -55,5 +57,14 @@ def run(m, n, deg, seconds):
 
 if __name__ == "__main__":
     m = M8()
-    r = run(m, m.neutral(m.kept[0]), int(sys.argv[1]), float(sys.argv[2]))
-    json.dump(r, open(sys.argv[3], "w"))
+    n = m.neutral(m.kept[0])
+    if len(sys.argv) == 4:
+        json.dump(run(m, n, int(sys.argv[1]), float(sys.argv[2])), open(sys.argv[3], "w"))
+    else:                                                                       # start from each R-symmetric set of m8_rsets.py
+        b, res, t0 = Search(m, n, 1e9, 99, deg=int(sys.argv[1]) - 1), Counter(), time.time()
+        for s in json.load(open(sys.argv[4])):
+            k, late, big = run(m, n, int(sys.argv[1]), float(sys.argv[2]), s, b, False)
+            res["undecided" if late and not k else "survives" if k else "none"] += 1
+            if k:
+                print("survives", s, "largest", big, b.missing(s), flush=True)
+        print("degree of W", sys.argv[1], "R-symmetric sets", dict(res), round(time.time() - t0), "s")

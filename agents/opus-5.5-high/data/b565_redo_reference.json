@@ -1175,6 +1175,298 @@
     -5.09642232,
     -5.50411946
    ]
+  },
+  {
+   "tag": "draw 2001 law U | B, degree-10 vacuum | complete tables",
+   "law": "U",
+   "draw": 2001,
+   "V": 6.407013114994283e-65,
+   "relative F": 4.6572220686277034e-27,
+   "relative D": 2.7327611406877897e-34,
+   "on": 65,
+   "generators": [
+    24,
+    24
+   ],
+   "largest vev": 0.22663302124818305,
+   "checks": [
+    "2 mu <= 1e10 GeV",
+    "2w mu in 1e2 to 1e4 GeV",
+    "3 top H_u",
+    "4 Q d octet massive",
+    "5 e massive",
+    "6 L W3 massive",
+    "7 forces",
+    "8 proton dim 5",
+    "9 proton dim 6",
+    "10 up hierarchy",
+    "11 bottom/top",
+    "12 tau/bottom",
+    "13 neutrino"
+   ],
+   "share of the six mass draws that pass": [
+    1.0,
+    0.5,
+    1.0,
+    1.0,
+    1.0,
+    0.5,
+    0.0,
+    0.83,
+    0.0,
+    0.0,
+    0.0,
+    0.83,
+    0.0
+   ],
+   "pass (at least 4 of 6), of the thirteen with the mu window": 5,
+   "safe (6 of 6)": 3,
+   "with octet and W3 chosen, forces pass in": 0.0,
+   "additions (up/top >= 1e-6, y_t >= 0.4, vev <= 0.5), share": [
+    0.0,
+    1.0,
+    1.0
+   ],
+   "median scores": {
+    "log mu GeV": 3.988,
+    "top weight": 1.0,
+    "log least Q d octet": 6.821,
+    "log least e": 17.232,
+    "log least L W3": 6.151,
+    "forces": 3.096,
+    "dim 5": 9.724,
+    "dim 6": 19.944,
+    "log up/top": -14.01,
+    "log charm/top": -1.345,
+    "log bottom/top": -0.108,
+    "log tau/bottom": -0.255,
+    "log nu eV": 4.914,
+    "log y_t": -0.1
+   },
+   "min scores": [
+    3.653,
+    1.0,
+    6.544,
+    17.232,
+    5.81,
+    2.736,
+    9.503,
+    19.865,
+    -14.744,
+    -1.345,
+    -0.232,
+    -0.57,
+    4.638,
+    -0.1
+   ],
+   "max scores": [
+    4.169,
+    1.0,
+    6.929,
+    17.232,
+    6.47,
+    3.299,
+    10.419,
+    19.976,
+    -13.622,
+    -1.345,
+    0.038,
+    0.022,
+    5.477,
+    -0.1
+   ],
+   "cost": [
+    27.62,
+    27.05,
+    28.24,
+    29.26,
+    28.19,
+    28.09
+   ],
+   "real flat directions that are not gauge (numbers chosen)": 38,
+   "forces with string thresholds, six draws": [
+    3.094954315394159,
+    2.736274264731229,
+    3.087840161700303,
+    3.2985914014934163,
+    3.1206383974829572,
+    3.0960755135888327
+   ],
+   "forces without string thresholds, six draws": [
+    3.0481003711601318,
+    2.7349562962756035,
+    3.1399589379917936,
+    3.3088790674242983,
+    3.072115383156305,
+    3.0786579540914456
+   ],
+   "forces, octet and W3 chosen, without string thresholds": [
+    0.9782003896386637,
+    0.7371805120545485,
+    0.9738347737802036,
+    0.9291855775491591,
+    1.0025027978093277,
+    0.9521058416974624
+   ],
+   "forces, octet and W3 chosen, with string thresholds": [
+    1.028541822867652,
+    0.782797543429151,
+    0.9247758844136111,
+    0.9795270107781473,
+    1.0180416074814318,
+    0.9206458452364246
+   ],
+   "Delta/k used (colour, weak, hypercharge)": [
+    -4.93337448,
+    -5.09642232,
+    -5.50411946
+   ]
+  },
+  {
+   "tag": "draw 2001 law L | B, degree-10 vacuum | complete tables",
+   "law": "L",
+   "draw": 2001,
+   "V": 9.94166351533724e-59,
+   "relative F": 2.3754590631671026e-24,
+   "relative D": 2.855531117976843e-34,
+   "on": 65,
+   "generators": [
+    24,
+    24
+   ],
+   "largest vev": 0.226689435326035,
+   "checks": [
+    "2 mu <= 1e10 GeV",
+    "2w mu in 1e2 to 1e4 GeV",
+    "3 top H_u",
+    "4 Q d octet massive",
+    "5 e massive",
+    "6 L W3 massive",
+    "7 forces",
+    "8 proton dim 5",
+    "9 proton dim 6",
+    "10 up hierarchy",
+    "11 bottom/top",
+    "12 tau/bottom",
+    "13 neutrino"
+   ],
+   "share of the six mass draws that pass": [
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    0.67,
+    0.0,
+    0.17,
+    0.0,
+    0.0,
+    0.0,
+    0.83,
+    0.0
+   ],
+   "pass (at least 4 of 6), of the thirteen with the mu window": 5,
+   "safe (6 of 6)": 3,
+   "with octet and W3 chosen, forces pass in": 0.0,
+   "additions (up/top >= 1e-6, y_t >= 0.4, vev <= 0.5), share": [
+    0.0,
+    1.0,
+    1.0
+   ],
+   "median scores": {
+    "log mu GeV": 4.204,
+    "top weight": 1.0,
+    "log least Q d octet": 6.914,
+    "log least e": 17.232,
+    "log least L W3": 6.332,
+    "forces": 3.01,
+    "dim 5": 10.215,
+    "dim 6": 19.885,
+    "log up/top": -13.82,
+    "log charm/top": -1.346,
+    "log bottom/top": -0.083,
+    "log tau/bottom": -0.145,
+    "log nu eV": 4.921,
+    "log y_t": -0.1
+   },
+   "min scores": [
+    4.044,
+    1.0,
+    6.756,
+    17.232,
+    5.637,
+    2.638,
+    9.798,
+    19.823,
+    -14.274,
+    -1.346,
+    -0.363,
+    -0.672,
+    4.65,
+    -0.1
+   ],
+   "max scores": [
+    4.272,
+    1.0,
+    7.017,
+    17.232,
+    6.678,
+    3.342,
+    10.887,
+    19.966,
+    -13.506,
+    -1.346,
+    0.034,
+    0.151,
+    5.141,
+    -0.1
+   ],
+   "cost": [
+    27.42,
+    26.96,
+    28.06,
+    28.09,
+    28.38,
+    28.22
+   ],
+   "real flat directions that are not gauge (numbers chosen)": 38,
+   "forces with string thresholds, six draws": [
+    3.010121570983559,
+    2.637681708082865,
+    3.0323447612491465,
+    3.3415867614696824,
+    2.8886391071209836,
+    3.0105061798001937
+   ],
+   "forces without string thresholds, six draws": [
+    3.0219846335384286,
+    2.6193351818382995,
+    2.9877304099979325,
+    3.295948524116133,
+    2.8631361823082297,
+    3.109754291688845
+   ],
+   "forces, octet and W3 chosen, without string thresholds": [
+    1.0682286544817474,
+    0.6771631443798025,
+    0.9258255706549825,
+    0.9559981958269761,
+    0.7932567288085659,
+    0.9157380162648208
+   ],
+   "forces, octet and W3 chosen, with string thresholds": [
+    0.9092156498353272,
+    0.7232285434565835,
+    0.9428733478031139,
+    0.9429769733122715,
+    0.7802355062938595,
+    0.9027167937501144
+   ],
+   "Delta/k used (colour, weak, hypercharge)": [
+    -4.93337448,
+    -5.09642232,
+    -5.50411946
+   ]
   }
  ],
  "by law, the degree-10 vacuum B": {
@@ -1183,7 +1475,8 @@
     2000,
     2002,
     2003,
-    2004
+    2004,
+    2001
    ],
    "checks": [
     "2 mu <= 1e10 GeV",
@@ -1260,13 +1553,29 @@
      0.0,
      0.83,
      0.0
+    ],
+    [
+     1.0,
+     0.5,
+     1.0,
+     1.0,
+     1.0,
+     0.5,
+     0.0,
+     0.83,
+     0.0,
+     0.0,
+     0.0,
+     0.83,
+     0.0
     ]
    ],
    "of thirteen, passing by W draw": [
     4,
     6,
     6,
-    6
+    6,
+    5
    ],
    "min, median, max": [
     4,
@@ -1274,13 +1583,11 @@
     6
    ],
    "pass in every W draw (at least 4 of 6 mass draws)": [
-    "2w mu in 1e2 to 1e4 GeV",
     "3 top H_u",
     "4 Q d octet massive",
     "5 e massive"
    ],
    "safe in every W draw (6 of 6)": [
-    "2w mu in 1e2 to 1e4 GeV",
     "3 top H_u",
     "4 Q d octet massive",
     "5 e massive"
@@ -1353,6 +1660,22 @@
      "log tau/bottom": -0.403,
      "log nu eV": 5.444,
      "log y_t": -0.1
+    },
+    {
+     "log mu GeV": 3.988,
+     "top weight": 1.0,
+     "log least Q d octet": 6.821,
+     "log least e": 17.232,
+     "log least L W3": 6.151,
+     "forces": 3.096,
+     "dim 5": 9.724,
+     "dim 6": 19.944,
+     "log up/top": -14.01,
+     "log charm/top": -1.345,
+     "log bottom/top": -0.108,
+     "log tau/bottom": -0.255,
+     "log nu eV": 4.914,
+     "log y_t": -0.1
     }
    ]
   },
@@ -1361,7 +1684,8 @@
     2000,
     2002,
     2003,
-    2004
+    2004,
+    2001
    ],
    "checks": [
     "2 mu <= 1e10 GeV",
@@ -1438,21 +1762,36 @@
      0.0,
      0.83,
      0.0
+    ],
+    [
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     0.67,
+     0.0,
+     0.17,
+     0.0,
+     0.0,
+     0.0,
+     0.83,
+     0.0
     ]
    ],
    "of thirteen, passing by W draw": [
     4,
     7,
     7,
+    5,
     5
    ],
    "min, median, max": [
     4,
-    6.0,
+    5.0,
     7
    ],
    "pass in every W draw (at least 4 of 6 mass draws)": [
-    "2w mu in 1e2 to 1e4 GeV",
     "3 top H_u",
     "4 Q d octet massive",
     "5 e massive"
@@ -1529,6 +1868,22 @@
      "log bottom/top": -0.053,
      "log tau/bottom": -0.328,
      "log nu eV": 5.493,
+     "log y_t": -0.1
+    },
+    {
+     "log mu GeV": 4.204,
+     "top weight": 1.0,
+     "log least Q d octet": 6.914,
+     "log least e": 17.232,
+     "log least L W3": 6.332,
+     "forces": 3.01,
+     "dim 5": 10.215,
+     "dim 6": 19.885,
+     "log up/top": -13.82,
+     "log charm/top": -1.346,
+     "log bottom/top": -0.083,
+     "log tau/bottom": -0.145,
+     "log nu eV": 4.921,
      "log y_t": -0.1
     }
    ]

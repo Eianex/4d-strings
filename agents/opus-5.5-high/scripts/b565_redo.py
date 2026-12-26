@@ -96,6 +96,25 @@ def parts(q):
 
 
 
+OLD_MEASURE, ROBUST = bd.measure, False
+
+
+def measure(d, p, v, k=bd.K, seed=100):
+    """bd.measure; with ROBUST the weight of the top H_u is the least over the six draws of the masses (a descent on one draw alone lost the top in the other draws)."""
+    q, r = OLD_MEASURE(d, p, v, k, seed)
+    if ROBUST and seed == 100:
+        w = [q["top weight"]]
+        for s in range(101, 106):
+            if ("c", s, k) not in th.STORE:
+                OLD_MEASURE(d, p, v, k, s)
+            p.c = th.STORE["c", s, k].copy()
+            ml = p.tensors(v)["ML"]
+            w.append(float(abs(p.higgs(ml[np.ix_(p.oh, p.ol)])[0][d["cubic"][0]]) ** 2))
+        p.c = th.STORE["c", seed, k].copy()
+        q["top weight"] = min(w)
+    return q, r
+
+
 def thirteen(points, scores, vev):
     """Pass (True or False) of the thirteen checks of one draw of the masses, and of the three additions."""
     p = [z == 2 for z in points]
@@ -132,7 +151,7 @@ def certify(d, m, p, v, tag, h, extra):
     return rec
 
 
-bd.setup, bd.parts, bd.certify = setup, parts, certify
+bd.setup, bd.parts, bd.certify, bd.measure = setup, parts, certify, measure
 
 
 def ref(path, old, points, out, *highs):
@@ -346,7 +365,7 @@ def nu(name, path, points, high, out, tag=""):
             for i in range(3):
                 for c in range(yn.shape[2]):
                     yy[i, c] = sum(yn[a, b, c] * mp.mpc(complex(ll[a, i])) * mp.mpc(complex(hu[b])) for a in range(yn.shape[0]) for b in range(yn.shape[1]))
-            see = yy * mp.lu_solve(big_n, yy.T)
+            see = yy * (mp.inverse(big_n) * yy.T)
             mnu = sorted(float(z * aw.VH**2 / aw.MS * 1e9) for z in mp.svd_c(see, compute_uv=False))
             md, mlm = tensor("Md"), tensor("ML")
             od, ev, ob, eb = p.co["d"] == ph["d"], p.co["d"] != ph["d"], p.r["d"] == ph["d"], p.r["d"] != ph["d"]
@@ -368,6 +387,9 @@ def nu(name, path, points, high, out, tag=""):
 
 def with_law(f):
     def run(name, *a):
+        global ROBUST
+        if name.endswith("+top"):                                        # LAW+top: the top H_u is asked in all six draws of the masses at every accepted step
+            name, ROBUST = name[:-4], True
         law(name)
         return f(*a)
     return run

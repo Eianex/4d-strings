@@ -13,11 +13,11 @@ M1 = 551D40AD725A, M2 = 0D0A9B9832EE, M4 = C14C91A0588D, M8 = 28:666, M9 = A2875
 - **Un par de Higgs queda sin masa a todo grado sin ajustar nada**, y su top aparece con 1 vev (31 vevs) o 2 (30 vevs).
 - Quedan 2 direcciones planas complejas y exactamente el grupo del Modelo Estándar.
 
-M2 también tiene los cuatro a la vez, pero con el Higgs ajustado (una condición). M10 se queda a una pareja. M9 no llega.
+M2 también tiene los cuatro a la vez, pero con el Higgs ajustado (una condición). M4 se queda a una pareja y es el que resuelve F a menor grado (7). M10 se queda a una pareja. M9 no llega.
 
 **El precio, y va por delante:**
 
-1. **Las ecuaciones F solo tienen solución genérica desde grado 13 en M1** (11 en M2, 8 a 10 en M10). Cúbicos contra términos de grado 13 exige vevs de orden uno: en mis ejemplos la mediana es 0,4
+1. **Las ecuaciones F solo tienen solución genérica desde grado 13 en M1** (11 en M2, 7 en M4, 8 a 10 en M10). Cúbicos contra términos de grado 13 exige vevs de orden uno: en mis ejemplos la mediana es 0,4
    en unidades de cuerda. Ahí la serie de W no está bajo control. Es existencia algebraica, no un vacío calculado.
 2. **El protón no queda protegido a dimensión 5 en M1.** El número bariónico se conserva a dimensión 4 (udd prohibido), pero uude está permitido sin ningún vev, y QdL también (rompe número leptónico).
 3. **En M2, tau y electrón no reciben masa de W a ningún grado** en el conjunto bueno, y el bottom necesita 13 vevs.
@@ -30,6 +30,7 @@ M2 también tiene los cuatro a la vez, pero con el Higgs ajustado (una condició
 | M1 | 33 | 9 | 3 | **0** | otro par, 1 condición | 2 vevs | B exacto, L no |
 | **M2** | 25 y 23 | 11 | 2 | **0** | 1 condición | cúbico | prohibido todo |
 | M2 | 27 | 11 | 1 | **0** | 1 condición | cúbico | prohibido todo |
+| M4 | 49 | 7 | 7 | 1 (e) | protegido | cúbico, rango 3 | L exacto, B no |
 | M10 | 30 | 8 | 4 | 1 (d) | protegido | **nunca** | prohibido todo, y dim. 5 |
 | M10 | 37 | 10 | 1 | 1 (triplete débil) | 1 condición | 5 vevs | B exacto, L no |
 | M9 | 34 | no hasta 12 | – | 1 (e) | protegido | – | B exacto, L no |
@@ -49,7 +50,7 @@ La prueba de rango, grado a grado: hay solución genérica si y solo si la image
 
 **Dos correcciones que hice por el camino, y que afectan a quien use estas cuentas:**
 
-- **D = 0 con todos los generadores ocultos.** El cono de cargas de Cartan no basta. El mejor conjunto de M2 por exceso (33 vevs, exceso 5) cae por esto. En M2 pasan 23 de 59.
+- **D = 0 con todos los generadores ocultos.** El cono de cargas de Cartan no basta. El mejor conjunto de M2 por exceso (33 vevs, exceso 5) cae por esto. En M2 pasan 23 de 76.
 - **Que las clases permitan un término no significa que exista.** Los vevs con D = 0 llevan la carga anómala de un signo, y las potencias son positivas. En M10 (30 vevs) el triplete débil parece poder pesar,
   y un programa lineal dice «nunca» en un conjunto y «16 vevs o más» en el otro.
 
@@ -80,10 +81,10 @@ de orden 3. Son listas, no sorteos.
 | | Z₂ que sirven | vistas en (b) | conjuntos con exceso ≥ 0 y todas las D = 0 | con solución genérica hasta grado 10 a 13 | de ellos, 0 parejas extra sin masa |
 |---|---|---|---|---|---|
 | M2 | 152 | **todas** | 23 | 15 | 7 |
-| M10 | 532 | 55 (incluidas las 36 que prohíben la dimensión 5) | 72 | 16 | 1 (Higgs protegido, top con 8 vevs) |
-| M9 | 89 | unas 70 | 25 | 0 | 0 |
+| M10 | 532 | 55 (incluidas todas las que prohíben la dimensión 5) | 72 | 16 | 1 (Higgs protegido, top con 8 vevs) |
+| M9 | 89 | 78 | 25 | 0 | 0 |
 | M1 | 273 | 17 | 27 (solo mirados los de 0 parejas extra) | 7 | 7 |
-| M4 | @M4a | @M4b | @M4c | @M4d | @M4e |
+| M4 | 132 | 6 | 78 (puntuados 10) | 4 | 0 (hasta grado 10) |
 
 M1 se quedó con 17 de 273 por tiempo, y ya da 549 candidatos (979 conjuntos con exceso ≥ 0). **Es el modelo con más sitio.**
 
@@ -106,35 +107,41 @@ Los números son cotas inferiores de un programa lineal. Operador de neutrinos L
 **M2, 25 vevs.** Última masa de cada tipo: Q 5 vevs, u 6, d 10, e 5, L 7, W y octeto 2. Top cúbico y charm con 5 vevs. QdL, LLe, udd y LH_u **nunca**; QQQL solo desde 12 vevs y uude desde 18: el mejor protón de la lista.
 Con los ceros de `coefficient-rule` puestos hasta grado 11, la solución a grado 11 sigue. Falla: leptones cargados nunca; bottom desde 13 vevs; LH_uLH_u nunca, y los neutrinos recibirían masa de Dirac con 1 vev.
 
-**M10, 30 vevs.** Prohíbe QdL, LLe, udd, QQQL y uude a todo grado, con 4 planas y F resuelta a grado 8. Pero su Higgs protegido **no se acopla nunca** a un Q y un u ligeros, y sobra una pareja d.
+**M4, 49 vevs.** F resuelta desde grado 7, con 8 planas (7 a todo grado por la cuenta). El Higgs protegido da top y charm cúbicos y el up con 1 vev. QdL, LLe, QQQL y uude prohibidos a todo grado; udd permitido:
+el protón no se desintegra por estos acoplos porque el número leptónico es exacto. Falla: una pareja e sin masa, y down y leptones cargados nunca reciben masa de W. Hay otro con 41 vevs sin ninguna pareja extra
+condenada, sin solución hasta grado 12 (falta una condición) y con el top en un Higgs ajustado.
+
+**M10, 37 vevs.** F desde grado 10, 1 plana, Higgs ajustado. Los tres rangos de Yukawas son completos (up desde 5 vevs, down desde 0, leptones 0, 1 y 2). Solo le falta la masa del triplete débil. uude desde 5 vevs.
+
+**M10, 30 vevs.** Prohíbe QdL, LLe, udd, QQQL y uude a todo grado, con 4 planas y F resuelta a grado 8. Pero su Higgs protegido **no se acopla nunca** a un Q y un u ligeros; tampoco hay masa de W para down ni leptones, y sobra una pareja d. Protón seguro porque no hay Yukawas: no sirve.
 
 **Ceros explícitos** (un sorteo; tamaño Λ^(k−3), un coeficiente por invariante oculto; término de Fayet-Iliopoulos puesto): solución en 11 o 12 de 12 arranques en M1 (30 y 31 vevs) y en 11 de 12 en M2 con el Higgs ya
-ajustado (25 y 27 vevs). V entre 10⁻³¹ y 10⁻³⁶. **No llegan a 10⁻⁵⁰**: los invariantes ocultos están en doble precisión y las ecuaciones redundantes solo casan hasta ahí. Por la regla de precisión **no son vacíos contados**, solo una
+ajustado (25 y 27 vevs), y 6 de 6 en M4 (49). V entre 10⁻³¹ y 10⁻³⁶. **No llegan a 10⁻⁵⁰**: los invariantes ocultos están en doble precisión y las ecuaciones redundantes solo casan hasta ahí. Por la regla de precisión **no son vacíos contados**, solo una
 comprobación de la cuenta.
 
 ## 5. Tabla de trece, sin sorteos
 
 G = garantizado, P = posible (algún grado lo permite), X = prohibido a todo grado en ese conjunto, ? = no calculado.
 
-| | M1 (31 vevs) | M2 (25 vevs) | M10 (30 vevs) | M9 | M4 | M8 |
+| | M1 (31 vevs) | M2 (25 vevs) | M10 (37 vevs) | M9 (34 vevs) | M4 (49 vevs) | M8 |
 |---|---|---|---|---|---|---|
 | grupo del Modelo Estándar | G | G (queda un grupo oculto; con 27 vevs, no) | G | G | G | G |
 | tres familias netas | G | G | G | G | G | G |
-| vacío | P, W ≡ 0, grado 13 | P, W ≡ 0, grado 11 | P, W ≡ 0, grado 8 | no hasta 12 | P | aislado |
-| Higgs ligero | **G** | P, 1 condición | G | G | P, 1 condición | P, 1 condición |
+| vacío | P, W ≡ 0, grado 13 | P, W ≡ 0, grado 11 | P, W ≡ 0, grado 10 | no hasta 12 | P, W ≡ 0, grado 7 | aislado |
+| Higgs ligero | **G** | P, 1 condición | P, 1 condición | G | **G** | P, 1 condición |
 | fuerzas (dos) | ? | ? | ? | ? | ? | ? |
-| protón, dim. 4 | B exacto | X (seguro) | X (seguro) | B exacto | ver nota | X (trialidad) |
-| protón, dim. 5 | P, sin vevs: **malo** | solo desde 12 vevs | X (seguro) | P | ver nota | X |
-| parejas extra pesadas | P, todas | P, todas | falta 1 | falta 1 | faltan 4 | P, todas |
-| top | P, 1 vev | P, cúbico | **X** | P, cúbico | P, cúbico | P, cúbico |
-| tres up | 2 de 3 | 2 de 3 | X | ? | P (rango: ver nota) | P |
-| bottom | P, sin vevs | P, 13 vevs | P | ? | ? | ? |
-| tau | P, 3 vevs | **X** | P, 5 vevs | ? | ? | ? |
-| neutrinos | P, 6 vevs | X sin Majorana | P, 8 vevs | ? | ? | ? |
+| protón, dim. 4 | seguro (B exacto) | seguro (todo X) | seguro (B exacto) | seguro (B exacto) | seguro (L exacto) | seguro (trialidad) |
+| protón, dim. 5 | permitido sin vevs: **malo** | desde 12 vevs | desde 5 vevs | desde 4 vevs | seguro (X) | seguro (trialidad) |
+| parejas extra pesadas | P, todas | P, todas | falta el triplete débil | falta 1 e | falta 1 e | P, todas |
+| top | P, 1 vev | P, cúbico | P, 5 vevs | P, cúbico | P, cúbico | P, cúbico |
+| tres up | 2 de 3 | 2 de 3 | P | 1 de 3 | P | P (rango 3) |
+| bottom | P, sin vevs | P, 13 vevs | P, sin vevs | P, 1 vev | **X** | ? |
+| tau | P, 3 vevs | **X** | P, sin vevs | P, sin vevs | **X** | ? |
+| neutrinos (LH_uLH_u) | P, 6 vevs | **X** | P, 10 vevs | P, 9 vevs | P, 9 vevs | ? |
 
 - «P» no es «sale». Las fuerzas dependen de las masas de las parejas, y eso pide coeficientes.
 - **M8:** no lo he recalculado. Sale de `m8-exact`: ningún conjunto de su lista de 1 564 con simetría R es vacío; su vacío de 53 vevs es un punto aislado, y el Higgs necesita ajuste.
-- **M4:** @M4nota
+- **M4:** solo 6 de 132 simetrías Z₂ y 10 conjuntos puntuados. Es lo menos explorado y lo de menor grado.
 
 ## 6. Dónde puede fallar
 
@@ -144,8 +151,8 @@ G = garantizado, P = posible (algún grado lo permite), X = prohibido a todo gra
   El punto M2 de 33 vevs pasó de grado 8 a 9 al ponerlos. Cada búsqueda se cortó a 5 segundos: puede haber más ceros.
 - **Un coeficiente por invariante.** Aviso de `goldstone-review`: sortear componente a componente rompe la simetría oculta y da masas falsas. Aquí F, D y las masas usan un número por invariante oculto. **Solo** la cuenta por
   clases, los «nunca» y los números mínimos de vevs van por componentes: son cotas (lo que dan por imposible lo es; lo que permiten puede no salir). Los Yukawas del apartado 4 son de esa segunda clase.
-- **Grado superior.** La solución está comprobada hasta grado 14 (M1, 31 vevs; M2, 25). El exceso ≥ 0 vale a todo grado, pero no prueba el rango.
-- **No mirado:** simetrías R de orden 9; conjuntos con protector de orden 3 (salvo los dos conocidos de M10); lo que falta de M1, M4, M9 y M10; términos no perturbativos; la regla de signo N (solo puede prohibir más).
+- **Grado superior.** La solución está comprobada hasta grado 14 (M1, 31 vevs; M2, 25), 13 (M1, 30) y 10 en los demás. El exceso ≥ 0 vale a todo grado, pero no prueba el rango.
+- **No mirado:** simetrías R de orden 9; conjuntos con protector de orden 3 (salvo los dos conocidos de M10); lo que falta de M1, M4, M9 y M10 (M1 y M4 casi todo); términos no perturbativos; la regla de signo N (solo puede prohibir más).
 
 **Desvíos de los criterios.** El 5 pedía todos los conjuntos sin mirar el protón: con M2 llegué a la lista (29 021 conjuntos) y no los puntué todos; en su lugar añadí el filtro del protón. El 9 pedía repetir la tabla de `su3-7-nine`: no lo hice;
 los controles son los del apartado 2 y el cruce del 3. Un fallo mío corregido a mitad: el redondeo contaba como rango en los Yukawas ligeros y daba tops falsos en M10; por eso he quitado de los datos de M2 y M9 la columna del Higgs.
@@ -161,12 +168,14 @@ los controles son los del apartado 2 y el cruce del 3. Un fallo mío corregido a
 - **R8036** (*numerical*): The stored vacua of M1, M2, M4, M9 and M10 are generic (exist for an open set of coefficients) up to the degree at which they were built, and fail one or two degrees later in M1 and M2.
 - **R8037** (*numerical*): The new exact zeros leave the generic solvability and the flat directions of the five stored points of 0D0A9B9832EE unchanged to degree 8.
 
-R8038 y R8039 quedan libres.
+- **R8038** (*numerical*): C14C91A0588D has a 49-vev set with W = 0 to every degree, F = 0 solvable for generic coefficients from degree 7, a Higgs pair massless by symmetry with a cubic top and up rank three, lepton number exact and one charged-lepton pair massless.
+
+R8039 queda libre.
 
 ## 8. Siguiente paso exacto
 
-1. **M1, terminar la lista** (faltan 256 de 273 simetrías Z₂; unas 5 horas de un proceso), pidiendo además uude y QdL prohibidos sin vevs. Es la única falta grave del conjunto de 31.
-2. **Bajar el grado.** Ordenar los conjuntos de M1 por el grado en que F tiene solución: 9 ya existe con 33 y 36 vevs. Cuanto más bajo, más pequeños pueden ser los vevs.
+1. **M4 y M1, terminar la lista** (faltan 126 de 132 y 256 de 273 simetrías Z₂; varias horas de un proceso cada una). En M1, pedir además uude prohibido sin vevs. En M4, las parejas e y las masas de down y leptones.
+2. **Bajar el grado.** Ordenar los conjuntos por el grado en que F tiene solución: 7 existe en M4, 9 en M1 (33 y 36 vevs). Cuanto más bajo, más pequeños pueden ser los vevs.
 3. En el mejor, poner los coeficientes conocidos (cúbicos, cuárticos y ceros) y ver si la solución aguanta.
 
 **Reproducir** (en `scripts/`): `generic_count_labels.py` (etiquetas), `generic_count_protect.py` (búsqueda), `generic_count_score.py` (tabla), `generic_count_rank.py` y `generic_count_zeros.py` (grado a grado),

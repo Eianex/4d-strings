@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Label files (selection rules) for a given torsion: python FILE KEY:ORDER:TORSION OUT.pkl, a thin wrapper of allorders_labels.py (task generic-count)."""
 
 import sys

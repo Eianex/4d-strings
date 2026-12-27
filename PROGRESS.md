@@ -4,6 +4,81 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 27 de diciembre de 2026 (octava entrada) · Frente B: una revisión de Astra, un modelo que junta varias piezas, y el protón que se escapa por las parejas pesadas
+
+**La idea.** Teníamos una regla que ata las masas, el Higgs y el protón, pero ningún modelo la cumplía. Ya sabemos por qué, y hay una salida: dejar que **una** pareja de partículas de más tome su masa por otro camino. Uno de los modelos que la usa, **M15** (código 3D9BBDB6B447), junta tres familias, un Higgs protegido y las vías conocidas del protón prohibidas en W, con un equilibrio que de momento está **incompleto**: faltan 17 de sus 28 ecuaciones. Al compararlo con lo medido, falla. El protón se rompe por una puerta que esa protección no vigila. **Sigue sin haber ningún vacío que sea nuestro universo.**
+
+W es la función que fija masas y acoplos; K es la que da las masas ligadas a la ruptura de la supersimetría. Salvo la revisión de Astra, cada cálculo es de un autor y un solo programa.
+
+**1. La primera revisión de esta regla por otro modelo: Astra.**
+
+Astra ha rehecho el álgebra sin usar nuestros programas (sus resultados R2403 y R2404, rama `model/astra`, commit c1c36ed2; aún no están en `dev`).
+
+- **La regla se mantiene.** Con tres familias, todas las masas desde W y las hipótesis ya escritas, las cinco vías conocidas del protón quedan prohibidas en W (*demostrado por dos caminos*).
+- **Nos corrige una generalización.** Decíamos que la nueva solución era única con que W tuviera orden 3. Astra da un contraejemplo en un reloj de seis horas. La unicidad vale solo si la simetría entera es de orden 3 (R8443, corregido antes de registrarlo).
+- **Prohibido en W no quiere decir protón estable.** K permite otros dos contactos entre quarks y leptones, incluso con la simetría intacta. El punto 3 muestra cuánto importa.
+
+**2. Por qué no se cumplía, y la salida (R8440 a R8448, R8620 y R8621).**
+
+En los 205 contenidos guardados de A₂³ sin media vuelta, la simetría de W cuenta de tres en tres. Proteger al Higgs pide que cuatro pasos sean cero. Si tres pasos son cero y cuatro también, uno lo es, y ya no protege nada (*demostrado; lo de los tres pasos, comprobado con enteros en los 205*).
+
+Si **una pareja** recibe su masa de K, la cuenta cierra. La simetría que queda es llamativa: ninguna partícula conocida la nota, solo sus supercompañeras.
+
+| filtro, solo con cargas | contenidos |
+|---|---:|
+| guardados | 205 |
+| pasan la regla y el equilibrio de cargas | 34 |
+| **además, conservan tres familias y un par de Higgs ligeros** | **19** |
+
+La última fila corrige la anterior. En los otros 15, M1 y M4 entre ellos, W da una masa enorme a una familia o a un Higgs. *Cálculo con enteros; no son vacíos.*
+
+**3. M15 ante el experimento (R8449 a R8451, R8622 a R8634).**
+
+| pregunta | respuesta | confianza |
+|---|---|---|
+| ¿materia ligera? | tres familias, un par de Higgs y una pareja de quarks dobles de más | *calculado por cargas* |
+| ¿fuerzas de más? | ninguna | *calculado por cargas* |
+| ¿la pareja de más es estable? | no: vive menos de una milmillonésima de segundo | canal *por cargas*; vida, *orden de magnitud* |
+| ¿equilibrio? | 11 ecuaciones resueltas; **las otras 17 aparecen desde grado 13 y el punto no las cumple** | *cálculo; números sorteados desde cuatro campos* |
+| ¿protón? | **falla en seis de siete puntos**; el séptimo queda en el límite | canal *por cargas*; vida, *orden de magnitud* |
+| ¿fuerzas? | fallan por 4,7, y por 3,3 moviendo el punto (límite 0,5) | *cálculo a un lazo* |
+| ¿masas? | la segunda familia sale unas mil veces ligera | *orden de magnitud* |
+| ¿neutrinos? | de 10⁻¹¹ a 10⁹ eV según el punto; en uno cae cerca de lo medido, **por coincidencia** | *orden de magnitud* |
+
+**Por dónde se rompe el protón.** M15 tiene seis parejas pesadas de quarks tipo d. Cinco se acoplan a la vez a los quarks y a los leptones, así que sirven de puente. Es uno de los contactos que Astra señaló, pero dividido por la masa de la pareja, que llega a ser de solo 10⁶ a 10¹³ GeV, y no por la de la cuerda. La vida del protón queda entre 40 y 10¹³ veces por debajo del límite.
+
+Esto descarta los puntos calculados, no M15. Ninguno pasa a la vez el protón, los neutrinos y las fuerzas. La masa de las supercompañeras está elegida a mano: en ese punto ninguna fuerza oculta la genera.
+
+**4. T3: ninguna simetría sencilla salva a los 14 conjuntos de GH1 (R8520 a R8535).**
+
+GH1 era el punto más limpio de T3, con una vía del protón abierta. Queríamos una simetría que la cerrara.
+
+- **En los 14 conjuntos, no la hay** de orden 2 ni de orden 3 (*exacto*). Quitar un campo tampoco la crea.
+- **Con dos simetrías de orden 3**, en otros conjuntos de T3, tampoco: 592 patrones, 16 conjuntos finalistas y una ecuación que cierra los 16 (*exacto, con un hueco: que un factor se anule cuando un plano interno es grande*).
+- **Con una de orden 3 y otra de orden 2** sí existe, apagando al menos 24 campos. Ninguno de los ocho puntos con acoplos calculados sirve: no son equilibrios completos, y en el mejor el protón pide supercompañeras por encima de 3,6·10¹¹ GeV mientras las fuerzas fallan por más de 4 (*cálculo con coeficientes supuestos*).
+
+T3 sigue abierto. Falta recorrer entera la combinación de orden 3 con orden 2.
+
+**5. Lo que enseñan las dos líneas juntas.**
+
+**El obstáculo común son las parejas pesadas de quarks d.** Una simetría puede cerrar las vías directas y dejar abierta la que pasa por ellas. En M15, además, acercar las fuerzas pide aligerarlas, y eso acelera la rotura del protón. En T3, cuando la vía directa se cierra del todo, queda una pareja d demasiado ligera.
+
+No es una imposibilidad. En dos contenidos la mitad o más de las parejas d son inocuas: M16 (B5D572C08D8E) tiene dos peligrosas de cinco, y M9, tres de seis. Con masas libres, sus fuerzas encajan aunque las peligrosas pesen una centésima de la escala de la cuerda (*lo que permiten las cargas; ningún punto calculado*).
+
+**6. Elegidos contra reproducidos.**
+
+| punto | elegidos | reproducidos | estado |
+|---|---|---|---|
+| M15, siete puntos | contenido, 42 campos encendidos, posición en 15 direcciones, pareja con masa de K, masa de las supercompañeras | ninguna cantidad medida | equilibrio incompleto; candidato con reservas |
+
+**7. Correcciones.** Los 34 contenidos son 19. La unicidad de la solución se limita como pide Astra. En A₂³ sí hay simetrías de orden 9, pero solo con tres o más parejas de K. En el informe `relations-3` la etiqueta M16 era otro modelo, DC325ED092F7.
+
+**Qué significa para la meta.** La regla ya no es solo una prohibición: dice qué pareja de más debería existir. Y el protón pide un filtro nuevo, contar las parejas d peligrosas, que cuesta segundos y conviene pasar antes de buscar equilibrios.
+
+**Cómo se sigue.** En marcha, sin conclusiones aquí: M16, los coeficientes exactos de M15 y los giros de orden 6. En M16 hay que contar las ecuaciones con términos de cualquier longitud antes de buscar el equilibrio.
+
+*Registro: 44 resultados nuevos (R8440 a R8452, R8520 a R8535 y R8620 a R8634). Detalle técnico: secciones 297 a 301 de `notes/e6-transposition-331.md`.*
+
 ## 27 de diciembre de 2026 (séptima entrada) · Frente B: balance del origen de D = 4, por qué salen múltiplos de tres familias, y dos salidas que se cierran
 
 **La idea.** Hemos terminado de probar las ideas que teníamos para que las cuatro dimensiones salgan solas, y **ninguna las elige**. En las familias hay algo más firme: ya se puede decir qué parte del «tres» es teorema, cuál es estimación y cuál es una elección nuestra. También probamos dos atajos. El primero pedía a una misma simetría las tres familias y un Higgs protegido: no puede, y se entiende por qué. El segundo buscaba otro modelo con la protección del protón de M13: el defecto de M13 resulta ser solo suyo, pero ninguno de los demás sirve tal como está. **Sigue sin haber ningún vacío que sea nuestro universo.**

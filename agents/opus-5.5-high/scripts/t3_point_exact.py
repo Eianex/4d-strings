@@ -179,7 +179,10 @@ class Equations:
                     d = dg[b] + sum(dg[i] for i in r)
                     if 3 <= d <= deg and len(seen) < cap and tuple((base.w0 - tail[b] - tail[list(r)].sum(0)).tolist()) in base.level(d - 3):
                         seen.add(tuple(sorted((b, *r))))
-        key = lambda c: (sum(dg[i] for i in c), len(c), [t.I[i][2][0].tolist() for i in c])
+
+        def key(c):
+            return sum(dg[i] for i in c), len(c), [t.I[i][2][0].tolist() for i in c]
+
         self.list = []
         for n, c in enumerate(sorted(seen, key=key), 1):
             for a in range(len(c)):

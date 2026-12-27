@@ -50,7 +50,7 @@ def rational(t):
     return out
 
 
-def fine(base, S, z, digits=60, steps=12):
+def fine(base, S, z, digits=60, steps=40):
     m, S = base.m, sorted(S)
     frac = rational(base.t)
     base.t.I[:] = [(a, d, u, np.array([float(x) for x in c])) for a, d, u, c in frac]
@@ -120,7 +120,7 @@ def fine(base, S, z, digits=60, steps=12):
         rows += [np.c_[j.real, -j.imag], np.c_[j.imag, j.real]]
         rhs += [mp.re(a) for a in f] + [mp.im(a) for a in f]
         big = max(abs(a) for a in rhs)
-        s = np.linalg.lstsq(np.concatenate(rows), np.array([float(a / big) for a in rhs]), rcond=1e-9)[0]
+        s = np.linalg.lstsq(np.concatenate(rows), np.array([float(a / big) for a in rhs]), rcond=1e-15)[0]
         zz = [a - big * mp.mpc(s[i], s[i + len(S)]) for i, a in enumerate(zz)]
     return dict(zip(S, zz, strict=True)), {"V": mp.nstr(size, 3), "largest D": mp.nstr(max(abs(a) for a in d), 3), "largest F": mp.nstr(max([abs(a) for a in f] or [0]), 3), "terms": len(e.list), "invariants": len(frac), "state": st, "double": err}
 

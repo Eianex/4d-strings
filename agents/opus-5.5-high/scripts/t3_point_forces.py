@@ -7,10 +7,24 @@ String scale M = 5.27e17 GeV g.  miss = half the spread of 1/alpha_3, 1/alpha_2,
 Run: python FILE
 """
 
-from math import cos, atan, log, pi, sin, sqrt
+from math import atan, cos, log, pi, sin, sqrt
 
 import numpy as np
-from a2cubed_two_loops import C_MSSM, C_SM, CG, G_MSSM, G_SM, MSSM, OLD, SM, Y_MSSM, Y_SM, inputs, piece, plus
+from a2cubed_two_loops import (
+    C_MSSM,
+    C_SM,
+    CG,
+    G_MSSM,
+    G_SM,
+    MSSM,
+    OLD,
+    SM,
+    Y_MSSM,
+    Y_SM,
+    inputs,
+    piece,
+    plus,
+)
 
 K = np.array([1, 1, 5 / 3])
 PAIR = {  # (colour, weak, 6 Y, chiral multiplets)

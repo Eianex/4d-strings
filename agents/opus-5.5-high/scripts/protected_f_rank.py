@@ -22,59 +22,55 @@ import protected_f as pf
 import zero_scan as zs
 
 
-def halves(c, on, n):
-    """{charge key: [multisets]} by size, up to n fields."""
-    q = np.c_[c.qi, c.ri, c.co][on]
-    out = [{(): np.zeros(q.shape[1], np.int64)}]
-    for _ in range(n):
-        new = {}
-        for m, v in out[-1].items():
-            for a in range(m[-1] if m else 0, len(on)):
-                new[(*m, a)] = v + q[a]
-        out.append(new)
-    return out
-
-
 class Terms:
-    """Products of vevs of ON, by charge (meet in the middle)."""
+    """Products of vevs of ON, by charge (meet in the middle: multisets as small integers and a 64-bit sum of their charges; every hit is checked with whole numbers)."""
 
     def __init__(self, c, on, n):
         self.c, self.on, self.n = c, list(on), n
-        k = (n + 1) // 2
-        self.half = halves(c, self.on, k)
-        nq = c.qi.shape[1]
-        self.nq = nq
-        self.by = []
-        for size in self.half:
-            d = defaultdict(list)
-            for m, v in size.items():
-                d[tuple(v[:nq].tolist())].append((m, v[nq:]))
-            self.by.append(d)
+        self.nq = c.qi.shape[1]
+        self.v = np.c_[c.qi, c.ri, c.co][self.on].astype(np.int64)
+        self.r = np.random.default_rng(5).integers(1, 1 << 62, self.nq, dtype=np.int64) | 1
+        w = self.v[:, : self.nq] @ self.r
+        m, h = np.zeros((1, 0), np.uint8), np.zeros(1, np.int64)
+        self.half = [(m, h)]
+        for _ in range((n + 1) // 2):
+            low = m[:, -1].astype(np.int64) if m.shape[1] else np.zeros(1, np.int64)
+            k = len(self.on) - low
+            i = np.repeat(np.arange(len(m)), k)
+            new = (np.arange(len(i)) - np.repeat(np.cumsum(k) - k, k) + low[i]).astype(np.uint8)
+            m, h = np.c_[m[i], new], h[i] + w[new]
+            o = np.argsort(h, kind="stable")
+            m, h = m[o], h[o]
+            self.half.append((m, h))
         self.memo = {}
 
     def __call__(self, legs):
         """[tuple of components]: every product with at most n vevs that closes the legs."""
         c, nq = self.c, self.nq
         legs = list(legs)
-        goal = -c.qi[legs].sum(0)
+        goal = -c.qi[legs].sum(0).astype(np.int64)
         co0 = c.w - c.co[legs].sum(0)
         r0 = -6 - c.ri[legs].sum(0)
         key = tuple(goal.tolist()), tuple((co0 % self.c.div).tolist()), tuple(r0.tolist())
         if key in self.memo:
             return self.memo[key]
-        out = set()
+        hg, out = goal @ self.r, []
         for size in range(self.n + 1):
             a = min(size, len(self.half) - 1)
-            b = size - a
-            if b > a:
+            if size - a > a:
                 continue
-            small, big = self.half[b], self.by[a]
-            for m, v in small.items():
-                for p, z in big.get(tuple((goal - v[:nq]).tolist()), ()):
-                    t = v[nq:] + z
-                    if np.all(t[:3] <= r0) and not np.any((co0 - t[3:]) % c.div):
-                        out.add(tuple(sorted((*m, *p))))
-        out = [tuple(self.on[i] for i in m) for m in sorted(out, key=lambda x: (len(x), x))]
+            (big, hb), (small, hs) = self.half[a], self.half[size - a]
+            x = hg - hs
+            lo, hi = np.searchsorted(hb, x, "left"), np.searchsorted(hb, x, "right")
+            i = np.flatnonzero(hi > lo)
+            k = (hi - lo)[i]
+            if not len(i):
+                continue
+            j = np.repeat(lo[i], k) + np.arange(k.sum()) - np.repeat(np.cumsum(k) - k, k)
+            m = np.unique(np.sort(np.c_[small[np.repeat(i, k)], big[j]], axis=1), axis=0)
+            t = self.v[m].sum(1) if m.shape[1] else np.zeros((len(m), self.v.shape[1]), np.int64)
+            ok = np.all(t[:, :nq] == goal, axis=1) & np.all(t[:, nq : nq + 3] <= r0, axis=1) & ~np.any((co0 - t[:, nq + 3 :]) % c.div, axis=1)
+            out += [tuple(self.on[q] for q in y) for y in m[ok].tolist()]
         self.memo[key] = out
         return out
 

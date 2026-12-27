@@ -1,204 +1,166 @@
 {
- "cumulative": {
-  "total": 16605,
-  "every pair can be heavy (W or K)": 5413,
-  "a Higgs pair with mu only in K": 3704,
+ "sets left after each demand": {
+  "stored sets": 16605,
+  "every extra pair can be heavy (W or K)": 5413,
+  "a light Higgs pair with mu only in K": 3704,
   "cubic top": 3543,
-  "cubic bottom, same Higgs pair": 1385,
-  "no cubic QdL": 179,
-  "no cubic udd": 129,
-  "no cubic LLe": 99
+  "cubic bottom with the same Higgs pair": 1385,
+  "no cubic Q d L": 179,
+  "no cubic u d d": 129
  },
- "first failure": {
-  "no cubic QdL": 1206,
-  "cubic bottom, same Higgs pair": 2158,
-  "every pair can be heavy (W or K)": 11192,
-  "no cubic LLe": 30,
-  "a Higgs pair with mu only in K": 1709,
-  "no cubic udd": 50,
-  "passes": 99,
-  "cubic top": 161
+ "exact reason of failure of the last ones": {
+  "bottom exactly zero": 48,
+  "left: bottom of the third Q, top of another Q": 45,
+  "bottom zero unless A.M = nu3 vb2 is put by hand": 18,
+  "F = 0 removes the neutrino vev": 18
  },
- "alone": {
-  "K all": 5413,
-  "mu": 10761,
-  "top": 10118,
-  "bot": 5545,
-  "noQdL": 4383,
-  "noudd": 4178,
-  "noLLe": 4161
- },
- "other": {
-  "('bottom without QdL, any top', True)": 198,
-  "('bottom with QdL only', True)": 1316,
-  "K all, top and bottom in one Q": 639,
-  "('bottom without QdL, any top', False)": 431,
-  "('bottom with QdL only', False)": 3600,
-  "K all, whole third family": 94,
-  "K all, passes and same Q": 18
+ "third family": {
+  "sets with top and bottom of the third multiplet": 94
  },
  "named": {
-  "vac S1": {
-   "K all": true,
-   "mu": true,
+  "vacuum S1": {
+   "first demand that fails": "no cubic Q d L",
    "top": true,
-   "bot": true,
-   "noQdL": false,
-   "noudd": false,
-   "noLLe": true
+   "bottom": true,
+   "free of QdL": false,
+   "free of udd": false,
+   "free of LLe": true
   },
-  "vac S2": {
-   "K all": true,
-   "mu": true,
+  "vacuum S2": {
+   "first demand that fails": "cubic bottom with the same Higgs pair",
    "top": true,
-   "bot": false,
-   "noQdL": true,
-   "noudd": false,
-   "noLLe": true
+   "bottom": false,
+   "free of QdL": true,
+   "free of udd": false,
+   "free of LLe": true
   },
-  "vac S3": {
-   "K all": true,
-   "mu": true,
+  "vacuum S3": {
+   "first demand that fails": "cubic bottom with the same Higgs pair",
    "top": true,
-   "bot": false,
-   "noQdL": true,
-   "noudd": true,
-   "noLLe": false
+   "bottom": false,
+   "free of QdL": true,
+   "free of udd": true,
+   "free of LLe": false
   },
-  "vac S4": {
-   "K all": true,
-   "mu": true,
+  "vacuum S4": {
+   "first demand that fails": "cubic bottom with the same Higgs pair",
    "top": true,
-   "bot": false,
-   "noQdL": true,
-   "noudd": false,
-   "noLLe": false
+   "bottom": false,
+   "free of QdL": true,
+   "free of udd": false,
+   "free of LLe": false
   },
-  "vac P34": {
-   "K all": false,
-   "mu": true,
+  "vacuum P34": {
+   "first demand that fails": "every extra pair can be heavy (W or K)",
    "top": true,
-   "bot": true,
-   "noQdL": false,
-   "noudd": false,
-   "noLLe": true
+   "bottom": true,
+   "free of QdL": false,
+   "free of udd": false,
+   "free of LLe": true
   },
-  "vac P44": {
-   "K all": false,
-   "mu": true,
+  "vacuum P44": {
+   "first demand that fails": "every extra pair can be heavy (W or K)",
    "top": true,
-   "bot": true,
-   "noQdL": false,
-   "noudd": false,
-   "noLLe": true
+   "bottom": true,
+   "free of QdL": false,
+   "free of udd": false,
+   "free of LLe": true
   },
-  "vac P29": {
-   "K all": false,
-   "mu": true,
+  "vacuum P29": {
+   "first demand that fails": "every extra pair can be heavy (W or K)",
    "top": true,
-   "bot": false,
-   "noQdL": true,
-   "noudd": true,
-   "noLLe": true
+   "bottom": false,
+   "free of QdL": true,
+   "free of udd": true,
+   "free of LLe": true
   },
-  "vac P36": {
-   "K all": false,
-   "mu": true,
+  "vacuum P36": {
+   "first demand that fails": "every extra pair can be heavy (W or K)",
    "top": true,
-   "bot": true,
-   "noQdL": false,
-   "noudd": false,
-   "noLLe": true
+   "bottom": true,
+   "free of QdL": false,
+   "free of udd": false,
+   "free of LLe": true
   },
-  "vac P53": {
-   "K all": false,
-   "mu": true,
+  "vacuum P53": {
+   "first demand that fails": "every extra pair can be heavy (W or K)",
    "top": true,
-   "bot": false,
-   "noQdL": true,
-   "noudd": false,
-   "noLLe": false
+   "bottom": false,
+   "free of QdL": true,
+   "free of udd": false,
+   "free of LLe": false
   },
   "open B1": {
-   "K all": true,
-   "mu": true,
+   "first demand that fails": "cubic bottom with the same Higgs pair",
    "top": true,
-   "bot": false,
-   "noQdL": true,
-   "noudd": true,
-   "noLLe": false
+   "bottom": false,
+   "free of QdL": true,
+   "free of udd": true,
+   "free of LLe": false
   },
   "open B2": {
-   "K all": true,
-   "mu": true,
+   "first demand that fails": "none by classes",
    "top": true,
-   "bot": true,
-   "noQdL": true,
-   "noudd": true,
-   "noLLe": false
+   "bottom": true,
+   "free of QdL": true,
+   "free of udd": true,
+   "free of LLe": false
   },
   "open B3": {
-   "K all": true,
-   "mu": true,
+   "first demand that fails": "cubic bottom with the same Higgs pair",
    "top": true,
-   "bot": false,
-   "noQdL": false,
-   "noudd": false,
-   "noLLe": true
+   "bottom": false,
+   "free of QdL": false,
+   "free of udd": false,
+   "free of LLe": true
   },
   "open B5": {
-   "K all": true,
-   "mu": true,
+   "first demand that fails": "no cubic Q d L",
    "top": true,
-   "bot": true,
-   "noQdL": false,
-   "noudd": false,
-   "noLLe": true
+   "bottom": true,
+   "free of QdL": false,
+   "free of udd": false,
+   "free of LLe": true
   },
   "open B6": {
-   "K all": true,
-   "mu": true,
+   "first demand that fails": "cubic bottom with the same Higgs pair",
    "top": true,
-   "bot": false,
-   "noQdL": true,
-   "noudd": false,
-   "noLLe": false
+   "bottom": false,
+   "free of QdL": true,
+   "free of udd": false,
+   "free of LLe": false
   },
-  "vac A": {
-   "K all": false,
-   "mu": true,
+  "vacuum A": {
+   "first demand that fails": "every extra pair can be heavy (W or K)",
    "top": true,
-   "bot": true,
-   "noQdL": false,
-   "noudd": false,
-   "noLLe": false
+   "bottom": true,
+   "free of QdL": false,
+   "free of udd": false,
+   "free of LLe": false
   },
-  "vac B": {
-   "K all": false,
-   "mu": false,
+  "vacuum B": {
+   "first demand that fails": "every extra pair can be heavy (W or K)",
    "top": false,
-   "bot": false,
-   "noQdL": false,
-   "noudd": false,
-   "noLLe": false
+   "bottom": false,
+   "free of QdL": false,
+   "free of udd": false,
+   "free of LLe": false
   },
-  "vac E": {
-   "K all": false,
-   "mu": true,
+  "vacuum E": {
+   "first demand that fails": "every extra pair can be heavy (W or K)",
    "top": true,
-   "bot": false,
-   "noQdL": true,
-   "noudd": true,
-   "noLLe": false
+   "bottom": false,
+   "free of QdL": true,
+   "free of udd": true,
+   "free of LLe": false
   },
-  "vac X": {
-   "K all": false,
-   "mu": true,
+  "vacuum X": {
+   "first demand that fails": "every extra pair can be heavy (W or K)",
    "top": true,
-   "bot": false,
-   "noQdL": true,
-   "noudd": false,
-   "noLLe": false
+   "bottom": false,
+   "free of QdL": true,
+   "free of udd": false,
+   "free of LLe": false
   }
  }
 }

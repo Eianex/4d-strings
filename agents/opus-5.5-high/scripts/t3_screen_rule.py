@@ -5,6 +5,7 @@ Matter of T3 at the point: three (4, 2, 1) F_a = (Q, l), five (4bar, 1, 2) Fc_i 
 W contains F Fc h only as  sum_{a,i=1,2} F_a Fc_i h_ai + F_3 Fc_3 h_33, no F F S.  So the only cubic Q d L are the partners of the up Yukawas, with L = a down-type Higgs.
 For one light d = (x1, x2, x3; rest) on (226, 267, 379; other fields) the matrix Y[Q, L] has singular values (r, r, |x3|), r^2 = |x1|^2 + |x2|^2, in units of g.
  * r > 0: two independent leptons-or-Higgs couple; one light Higgs can use only one of them.  The other gives Q d L of the same size r, unless that combination of L is heavy.
+ * exception: the vevs N of 44, 88, 91, 15 (mass N_ai h_33 h_ai) make one of the two heavy; its partner keeps r nu3 / sqrt(nu3^2 + |N|^2) (selected()).
  * r = 0: only one, L283.  If it is the light Higgs there is a cubic bottom and no Q d L.
 Run: python FILE [OUT.json]
 """
@@ -17,7 +18,7 @@ import k_masses as km
 import numpy as np
 from t2_vacuum import Model
 from t3_proton_cubic import Cubic
-from t3_proton_light import D3, HD, LD, OPS, U3, Q
+from t3_proton_light import D3, LD, OPS, Q
 from t3_screen_point import FB, FC, colour_signs, neg
 
 H33, HAI = (243, 283), {(1, 1): (428, 341), (1, 2): (442, 419), (2, 1): (431, 464), (2, 2): (345, 310)}
@@ -88,6 +89,29 @@ def neutrino_ranks(c, sign):
     return out
 
 
+def selected(c, sign, nu3, n):
+    """Doublet bottom with the vevs 279, 396, 455, 422, 255, 404 on the branch that F129 = F205 = 0 enforces, and the bidoublet masses 91, 15 = n.  Couplings of the light d to Q and the light doublets."""
+    z = {396: nu3, 455: 0.5, 404: 0.4, 255: 0.2}
+    for s2, sa in ((a, b) for a in (1, -1) for b in (1, -1)):
+        z[279] = s2 * z[255] * z[404] / z[455]
+        z[422] = sa * nu3 * z[255] / z[279]
+        if max(map(abs, F_neutral(c, sign, z).values())) < 1e-12:
+            break
+    else:
+        raise AssertionError
+    l, _ = heavy_partners(c, sign, z | {91: n[0], 15: n[1]})
+    w = c.mass(sign, z, D3)[0]
+    i = [c.head[a] for a in c.states(D3)]
+    sub = [i.index(a) for a in (220, 267, 379)]  # s0, delta_2, x3: only these feel D11, D119, D414
+    u, s, _ = np.linalg.svd(w[sub])
+    d = np.zeros((12, 3 - int((s > 1e-9).sum())), complex)
+    d[sub] = u[:, int((s > 1e-9).sum()) :].conj()
+    y = np.einsum("qdl,dm,ln->qmn", c.tensor(sign, *OPS["QdL"]), d, l)
+    assert d.shape[1] == 1
+    delta = float(np.linalg.norm(d[i.index(267)]))
+    return {"delta": delta, "couplings": np.linalg.svd(y[:, 0], compute_uv=False)[:2].tolist(), "expected": [delta, delta * nu3 / (nu3**2 + n[0] ** 2 + n[1] ** 2) ** 0.5]}
+
+
 if __name__ == "__main__":
     m = Model(km.DATA / "t3_vacuum_table.json.gz")
     c = Cubic(m)
@@ -102,7 +126,7 @@ if __name__ == "__main__":
     out["ranks (even d with odd D, odd d with even D) of the seven neutrinos"] = {str(k): v for k, v in neutrino_ranks(c, sign).items()}
     out["class G, vevs 396 75 455"] = light_table(c, sign, {396: 0.7, 75: 0.4, 455: 0.8})
     out["class G with vev 15 of a bidoublet mass"] = light_table(c, sign, {396: 0.7, 75: 0.4, 455: 0.8, 15: 0.3})
-    out["H33 of the up quarks"] = [c.head[i] for i in c.states(HD)], [c.head[i] for i in c.states(U3)]
+    out["doublet bottom, one combination made heavy by the bidoublet masses"] = [selected(c, sign, a, b) for a, b in ((0.3, (0.0, 0.0)), (0.3, (0.3, 0.2)), (0.03, (0.3, 0.2)))]
     print(json.dumps(out, indent=1))
     if len(sys.argv) > 1:
         Path(sys.argv[1]).write_text(json.dumps(out, indent=1))

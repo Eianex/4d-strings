@@ -1,0 +1,51 @@
+[
+{
+"point": "zero 1",
+"m_S": 3000.0,
+"median years, p to nu K": 1.4e+46,
+"least m_S for that channel, GeV": 2.4,
+"median life of the scalar X, s": 1.5e-12
+},
+{
+"point": "zero 2",
+"m_S": 3000.0,
+"median years, p to nu K": 1.8e+46,
+"least m_S for that channel, GeV": 2.3,
+"median life of the scalar X, s": 1.5e-12
+},
+{
+"point": "zero 3",
+"m_S": 3000.0,
+"median years, p to nu K": 9.5e+28,
+"least m_S for that channel, GeV": 47000.0,
+"median life of the scalar X, s": 4.7e-20
+},
+{
+"point": "moved to the forces 1",
+"m_S": 3000.0,
+"median years, p to nu K": 3.2e+35,
+"least m_S for that channel, GeV": 1100.0,
+"median life of the scalar X, s": 7.6e-18
+},
+{
+"point": "moved to the forces 2",
+"m_S": 1000000.0,
+"median years, p to nu K": 1.4e+41,
+"least m_S for that channel, GeV": 14000.0,
+"median life of the scalar X, s": 1e-22
+},
+{
+"point": "moved to the forces 3",
+"m_S": 3000.0,
+"median years, p to nu K": 4.1e+39,
+"least m_S for that channel, GeV": 100.0,
+"median life of the scalar X, s": 1.8e-17
+},
+{
+"point": "moved to the forces 4",
+"m_S": 3000.0,
+"median years, p to nu K": 1.5e+40,
+"least m_S for that channel, GeV": 75.0,
+"median life of the scalar X, s": 9.4e-17
+}
+]

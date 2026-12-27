@@ -1,0 +1,1298 @@
+[
+{
+"key": "37",
+"from K": {
+"d": 1,
+"u": 1
+},
+"characters": 3,
+"verdict": {
+"a family is missing in its class": 3
+},
+"light pairs": {},
+"best free - F of the kept": null,
+"example of a character left out": {
+"Q": [
+{
+"0": 3
+},
+{}
+],
+"u": [
+{
+"3": 3,
+"6": 1
+},
+{
+"3": 1
+}
+],
+"d": [
+{
+"0": 1,
+"3": 2
+},
+{}
+],
+"L": [
+{
+"0": 1,
+"6": 3
+},
+{
+"0": 1
+}
+],
+"e": [
+{
+"6": 3
+},
+{}
+]
+}
+},
+{
+"key": "B5D572C08D8E",
+"from K": {
+"Q": 1
+},
+"characters": 12,
+"verdict": {
+"kept": 12
+},
+"light pairs": {
+"{\"Q\": 1}": 12
+},
+"best free - F of the kept": 0,
+"example of a character left out": null
+},
+{
+"key": "9096D4D703C8",
+"from K": {
+"d": 1,
+"u": 1
+},
+"characters": 7,
+"verdict": {
+"a family is missing in its class": 7
+},
+"light pairs": {},
+"best free - F of the kept": null,
+"example of a character left out": {
+"Q": [
+{
+"0": 3
+},
+{}
+],
+"u": [
+{
+"0": 1,
+"3": 2
+},
+{}
+],
+"d": [
+{
+"3": 4
+},
+{
+"6": 1
+}
+],
+"L": [
+{
+"0": 1,
+"6": 3
+},
+{
+"0": 1
+}
+],
+"e": [
+{
+"6": 3
+},
+{}
+]
+}
+},
+{
+"key": "DC325ED092F7",
+"from K": {
+"d": 1,
+"u": 1
+},
+"characters": 24,
+"verdict": {
+"a family is missing in its class": 24
+},
+"light pairs": {},
+"best free - F of the kept": null,
+"example of a character left out": {
+"Q": [
+{
+"0": 3
+},
+{}
+],
+"u": [
+{
+"0": 1,
+"3": 2
+},
+{}
+],
+"d": [
+{
+"3": 4
+},
+{
+"6": 1
+}
+],
+"L": [
+{
+"0": 1,
+"6": 3
+},
+{
+"0": 1
+}
+],
+"e": [
+{
+"6": 3
+},
+{}
+]
+}
+},
+{
+"key": "DC325ED092F7",
+"from K": {
+"Q": 1
+},
+"characters": 10,
+"verdict": {
+"kept": 10
+},
+"light pairs": {
+"{\"Q\": 1}": 10
+},
+"best free - F of the kept": 11,
+"example of a character left out": null
+},
+{
+"key": "16",
+"from K": {
+"L": 1,
+"e": 1
+},
+"characters": 1,
+"verdict": {
+"a Higgs doublet takes a mass from W with an extra doublet": 1
+},
+"light pairs": {},
+"best free - F of the kept": null,
+"example of a character left out": {
+"Q": [
+{
+"0": 3
+},
+{}
+],
+"u": [
+{
+"3": 3
+},
+{}
+],
+"d": [
+{
+"3": 3
+},
+{}
+],
+"L": [
+{
+"0": 1,
+"6": 2
+},
+{}
+],
+"e": [
+{
+"3": 1,
+"6": 2
+},
+{}
+]
+}
+},
+{
+"key": "DEE022226ED3",
+"from K": {
+"L": 1,
+"e": 1
+},
+"characters": 5,
+"verdict": {
+"a Higgs doublet takes a mass from W with an extra doublet": 5
+},
+"light pairs": {},
+"best free - F of the kept": null,
+"example of a character left out": {
+"Q": [
+{
+"0": 3
+},
+{}
+],
+"u": [
+{
+"3": 3
+},
+{}
+],
+"d": [
+{
+"3": 3
+},
+{}
+],
+"L": [
+{
+"6": 4
+},
+{
+"0": 1
+}
+],
+"e": [
+{
+"6": 4
+},
+{
+"3": 1
+}
+]
+}
+},
+{
+"key": "31",
+"from K": {
+"d": 1,
+"u": 1
+},
+"characters": 8,
+"verdict": {
+"a family is missing in its class": 8
+},
+"light pairs": {},
+"best free - F of the kept": null,
+"example of a character left out": {
+"Q": [
+{
+"0": 3
+},
+{}
+],
+"u": [
+{
+"0": 1,
+"3": 2
+},
+{}
+],
+"d": [
+{
+"3": 3,
+"6": 1
+},
+{
+"3": 1
+}
+],
+"L": [
+{
+"0": 1,
+"6": 3
+},
+{
+"0": 1
+}
+],
+"e": [
+{
+"6": 3
+},
+{}
+]
+}
+},
+{
+"key": "D5399B351EE1",
+"from K": {
+"Q": 1
+},
+"characters": 18,
+"verdict": {
+"kept": 18
+},
+"light pairs": {
+"{\"Q\": 1}": 18
+},
+"best free - F of the kept": 4,
+"example of a character left out": null
+},
+{
+"key": "1D979620E344",
+"from K": {
+"L": 1,
+"e": 1
+},
+"characters": 3,
+"verdict": {
+"a Higgs doublet takes a mass from W with an extra doublet": 3
+},
+"light pairs": {},
+"best free - F of the kept": null,
+"example of a character left out": {
+"Q": [
+{
+"0": 3
+},
+{}
+],
+"u": [
+{
+"3": 3
+},
+{}
+],
+"d": [
+{
+"3": 3
+},
+{}
+],
+"L": [
+{
+"6": 4
+},
+{
+"0": 1
+}
+],
+"e": [
+{
+"6": 4
+},
+{
+"3": 1
+}
+]
+}
+},
+{
+"key": "9099763C47ED",
+"from K": {
+"L": 1,
+"e": 1
+},
+"characters": 16,
+"verdict": {
+"a Higgs doublet takes a mass from W with an extra doublet": 16
+},
+"light pairs": {},
+"best free - F of the kept": null,
+"example of a character left out": {
+"Q": [
+{
+"0": 3
+},
+{}
+],
+"u": [
+{
+"3": 3
+},
+{}
+],
+"d": [
+{
+"3": 3
+},
+{}
+],
+"L": [
+{
+"0": 1,
+"6": 2
+},
+{}
+],
+"e": [
+{
+"3": 1,
+"6": 2
+},
+{}
+]
+}
+},
+{
+"key": "9099763C47ED",
+"from K": {
+"Q": 1
+},
+"characters": 24,
+"verdict": {
+"kept": 24
+},
+"light pairs": {
+"{\"Q\": 1}": 24
+},
+"best free - F of the kept": 9,
+"example of a character left out": null
+},
+{
+"key": "116F192282FE",
+"from K": {
+"L": 1,
+"e": 1
+},
+"characters": 50,
+"verdict": {
+"a Higgs doublet takes a mass from W with an extra doublet": 50
+},
+"light pairs": {},
+"best free - F of the kept": null,
+"example of a character left out": {
+"Q": [
+{
+"0": 3
+},
+{}
+],
+"u": [
+{
+"3": 3
+},
+{}
+],
+"d": [
+{
+"3": 3
+},
+{}
+],
+"L": [
+{
+"6": 4
+},
+{
+"0": 1
+}
+],
+"e": [
+{
+"6": 4
+},
+{
+"3": 1
+}
+]
+}
+},
+{
+"key": "681DC3917E31",
+"from K": {
+"Q": 1
+},
+"characters": 18,
+"verdict": {
+"a family is missing in its class": 18
+},
+"light pairs": {},
+"best free - F of the kept": null,
+"example of a character left out": {
+"Q": [
+{
+"0": 1,
+"3": 2
+},
+{}
+],
+"u": [
+{
+"0": 3
+},
+{}
+],
+"d": [
+{
+"0": 3
+},
+{}
+],
+"L": [
+{
+"0": 1,
+"6": 3
+},
+{
+"0": 1
+}
+],
+"e": [
+{
+"6": 3
+},
+{}
+]
+}
+},
+{
+"key": "E62FC0CF2572",
+"from K": {
+"L": 1,
+"e": 1
+},
+"characters": 2,
+"verdict": {
+"kept": 2
+},
+"light pairs": {
+"{\"L\": 1, \"e\": 1}": 2
+},
+"best free - F of the kept": 0,
+"example of a character left out": null
+},
+{
+"key": "F7127FEAD9A5",
+"from K": {
+"L": 1,
+"e": 1
+},
+"characters": 14,
+"verdict": {
+"a Higgs doublet takes a mass from W with an extra doublet": 14
+},
+"light pairs": {},
+"best free - F of the kept": null,
+"example of a character left out": {
+"Q": [
+{
+"0": 3
+},
+{}
+],
+"u": [
+{
+"3": 3
+},
+{}
+],
+"d": [
+{
+"3": 3
+},
+{}
+],
+"L": [
+{
+"0": 1,
+"6": 2
+},
+{}
+],
+"e": [
+{
+"3": 1,
+"6": 2
+},
+{}
+]
+}
+},
+{
+"key": "81E8F566CDFC",
+"from K": {
+"L": 1,
+"e": 1
+},
+"characters": 29,
+"verdict": {
+"a Higgs doublet takes a mass from W with an extra doublet": 27,
+"kept": 2
+},
+"light pairs": {
+"{\"L\": 1, \"e\": 1}": 2
+},
+"best free - F of the kept": 0,
+"example of a character left out": {
+"Q": [
+{
+"0": 3
+},
+{}
+],
+"u": [
+{
+"3": 3
+},
+{}
+],
+"d": [
+{
+"3": 3
+},
+{}
+],
+"L": [
+{
+"0": 1,
+"6": 2
+},
+{}
+],
+"e": [
+{
+"3": 1,
+"6": 2
+},
+{}
+]
+}
+},
+{
+"key": "895B777C7EE3",
+"from K": {
+"L": 1,
+"e": 1
+},
+"characters": 14,
+"verdict": {
+"a Higgs doublet takes a mass from W with an extra doublet": 14
+},
+"light pairs": {},
+"best free - F of the kept": null,
+"example of a character left out": {
+"Q": [
+{
+"0": 3
+},
+{}
+],
+"u": [
+{
+"3": 3
+},
+{}
+],
+"d": [
+{
+"3": 3
+},
+{}
+],
+"L": [
+{
+"0": 1,
+"6": 2
+},
+{}
+],
+"e": [
+{
+"3": 1,
+"6": 2
+},
+{}
+]
+}
+},
+{
+"key": "16379E18B17C",
+"from K": {
+"Q": 1
+},
+"characters": 3,
+"verdict": {
+"kept": 3
+},
+"light pairs": {
+"{\"Q\": 1}": 3
+},
+"best free - F of the kept": 9,
+"example of a character left out": null
+},
+{
+"key": "6374FA772407",
+"from K": {
+"Q": 1
+},
+"characters": 8,
+"verdict": {
+"kept": 8
+},
+"light pairs": {
+"{\"Q\": 1}": 8
+},
+"best free - F of the kept": 0,
+"example of a character left out": null
+},
+{
+"key": "6374FA772407",
+"from K": {
+"L": 1,
+"e": 1
+},
+"characters": 4,
+"verdict": {
+"a Higgs doublet takes a mass from W with an extra doublet": 4
+},
+"light pairs": {},
+"best free - F of the kept": null,
+"example of a character left out": {
+"Q": [
+{
+"0": 3
+},
+{}
+],
+"u": [
+{
+"3": 3
+},
+{}
+],
+"d": [
+{
+"3": 3
+},
+{}
+],
+"L": [
+{
+"0": 1,
+"6": 2
+},
+{}
+],
+"e": [
+{
+"3": 1,
+"6": 2
+},
+{}
+]
+}
+},
+{
+"key": "DA77FD62786F",
+"from K": {
+"L": 1,
+"e": 1
+},
+"characters": 4,
+"verdict": {
+"kept": 4
+},
+"light pairs": {
+"{\"L\": 1, \"e\": 1}": 4
+},
+"best free - F of the kept": 2,
+"example of a character left out": null
+},
+{
+"key": "BD376B8C326D",
+"from K": {
+"Q": 1
+},
+"characters": 3,
+"verdict": {
+"kept": 3
+},
+"light pairs": {
+"{\"Q\": 1}": 3
+},
+"best free - F of the kept": 1,
+"example of a character left out": null
+},
+{
+"key": "B279384404F5",
+"from K": {
+"L": 1,
+"e": 1
+},
+"characters": 3,
+"verdict": {
+"kept": 3
+},
+"light pairs": {
+"{\"L\": 1, \"e\": 1}": 3
+},
+"best free - F of the kept": 7,
+"example of a character left out": null
+},
+{
+"key": "2F95BE78E13E",
+"from K": {
+"Q": 1
+},
+"characters": 3,
+"verdict": {
+"kept": 3
+},
+"light pairs": {
+"{\"Q\": 1}": 3
+},
+"best free - F of the kept": 4,
+"example of a character left out": null
+},
+{
+"key": "3D9BBDB6B447",
+"from K": {
+"Q": 1
+},
+"characters": 18,
+"verdict": {
+"kept": 18
+},
+"light pairs": {
+"{\"Q\": 1}": 18
+},
+"best free - F of the kept": 9,
+"example of a character left out": null
+},
+{
+"key": "3D9BBDB6B447",
+"from K": {
+"L": 1,
+"e": 1
+},
+"characters": 16,
+"verdict": {
+"a Higgs doublet takes a mass from W with an extra doublet": 16
+},
+"light pairs": {},
+"best free - F of the kept": null,
+"example of a character left out": {
+"Q": [
+{
+"0": 3
+},
+{}
+],
+"u": [
+{
+"3": 3
+},
+{}
+],
+"d": [
+{
+"3": 3
+},
+{}
+],
+"L": [
+{
+"6": 4
+},
+{
+"0": 1
+}
+],
+"e": [
+{
+"6": 4
+},
+{
+"3": 1
+}
+]
+}
+},
+{
+"key": "1AC4FB002B50",
+"from K": {
+"Q": 1
+},
+"characters": 8,
+"verdict": {
+"kept": 8
+},
+"light pairs": {
+"{\"Q\": 1}": 8
+},
+"best free - F of the kept": 18,
+"example of a character left out": null
+},
+{
+"key": "B33DCE8B5871",
+"from K": {
+"L": 1,
+"e": 1
+},
+"characters": 4,
+"verdict": {
+"a Higgs doublet takes a mass from W with an extra doublet": 4
+},
+"light pairs": {},
+"best free - F of the kept": null,
+"example of a character left out": {
+"Q": [
+{
+"0": 3
+},
+{}
+],
+"u": [
+{
+"3": 3
+},
+{}
+],
+"d": [
+{
+"3": 3
+},
+{}
+],
+"L": [
+{
+"0": 1,
+"6": 2
+},
+{}
+],
+"e": [
+{
+"3": 1,
+"6": 2
+},
+{}
+]
+}
+},
+{
+"key": "B33DCE8B5871",
+"from K": {
+"Q": 1
+},
+"characters": 8,
+"verdict": {
+"kept": 8
+},
+"light pairs": {
+"{\"Q\": 1}": 8
+},
+"best free - F of the kept": 0,
+"example of a character left out": null
+},
+{
+"key": "68A6F7787814",
+"from K": {
+"L": 1,
+"e": 1
+},
+"characters": 2,
+"verdict": {
+"a Higgs doublet takes a mass from W with an extra doublet": 2
+},
+"light pairs": {},
+"best free - F of the kept": null,
+"example of a character left out": {
+"Q": [
+{
+"0": 3
+},
+{}
+],
+"u": [
+{
+"3": 3
+},
+{}
+],
+"d": [
+{
+"3": 3
+},
+{}
+],
+"L": [
+{
+"0": 1,
+"6": 2
+},
+{}
+],
+"e": [
+{
+"3": 1,
+"6": 2
+},
+{}
+]
+}
+},
+{
+"key": "774B35277CC6",
+"from K": {
+"Q": 1
+},
+"characters": 13,
+"verdict": {
+"kept": 13
+},
+"light pairs": {
+"{\"Q\": 1}": 13
+},
+"best free - F of the kept": 7,
+"example of a character left out": null
+},
+{
+"key": "3992656066ED",
+"from K": {
+"Q": 1
+},
+"characters": 16,
+"verdict": {
+"kept": 16
+},
+"light pairs": {
+"{\"Q\": 1}": 16
+},
+"best free - F of the kept": 1,
+"example of a character left out": null
+},
+{
+"key": "A2875013B181",
+"from K": {
+"Q": 1
+},
+"characters": 8,
+"verdict": {
+"kept": 8
+},
+"light pairs": {
+"{\"Q\": 1}": 8
+},
+"best free - F of the kept": 4,
+"example of a character left out": null
+},
+{
+"key": "F290380298E1",
+"from K": {
+"Q": 1
+},
+"characters": 2,
+"verdict": {
+"kept": 2
+},
+"light pairs": {
+"{\"Q\": 1}": 2
+},
+"best free - F of the kept": 3,
+"example of a character left out": null
+},
+{
+"key": "847A0ABC2637",
+"from K": {
+"L": 1,
+"e": 1
+},
+"characters": 36,
+"verdict": {
+"a Higgs doublet takes a mass from W with an extra doublet": 36
+},
+"light pairs": {},
+"best free - F of the kept": null,
+"example of a character left out": {
+"Q": [
+{
+"0": 3
+},
+{}
+],
+"u": [
+{
+"3": 3
+},
+{}
+],
+"d": [
+{
+"3": 3
+},
+{}
+],
+"L": [
+{
+"6": 4
+},
+{
+"0": 1
+}
+],
+"e": [
+{
+"6": 4
+},
+{
+"3": 1
+}
+]
+}
+},
+{
+"key": "2A7FED02C057",
+"from K": {
+"L": 1,
+"e": 1
+},
+"characters": 10,
+"verdict": {
+"a Higgs doublet takes a mass from W with an extra doublet": 10
+},
+"light pairs": {},
+"best free - F of the kept": null,
+"example of a character left out": {
+"Q": [
+{
+"6": 3
+},
+{}
+],
+"u": [
+{
+"6": 3
+},
+{}
+],
+"d": [
+{
+"6": 3
+},
+{}
+],
+"L": [
+{
+"6": 4
+},
+{
+"0": 1
+}
+],
+"e": [
+{
+"6": 4
+},
+{
+"3": 1
+}
+]
+}
+},
+{
+"key": "551D40AD725A",
+"from K": {
+"L": 1,
+"e": 1
+},
+"characters": 3,
+"verdict": {
+"a Higgs doublet takes a mass from W with an extra doublet": 3
+},
+"light pairs": {},
+"best free - F of the kept": null,
+"example of a character left out": {
+"Q": [
+{
+"0": 3
+},
+{}
+],
+"u": [
+{
+"3": 3
+},
+{}
+],
+"d": [
+{
+"3": 3
+},
+{}
+],
+"L": [
+{
+"6": 4
+},
+{
+"0": 1
+}
+],
+"e": [
+{
+"6": 4
+},
+{
+"3": 1
+}
+]
+}
+},
+{
+"key": "C14C91A0588D",
+"from K": {
+"L": 1,
+"e": 1
+},
+"characters": 31,
+"verdict": {
+"a Higgs doublet takes a mass from W with an extra doublet": 31
+},
+"light pairs": {},
+"best free - F of the kept": null,
+"example of a character left out": {
+"Q": [
+{
+"0": 3
+},
+{}
+],
+"u": [
+{
+"3": 3
+},
+{}
+],
+"d": [
+{
+"3": 3
+},
+{}
+],
+"L": [
+{
+"0": 1,
+"6": 2
+},
+{}
+],
+"e": [
+{
+"3": 1,
+"6": 2
+},
+{}
+]
+}
+}
+]

@@ -162,6 +162,22 @@ El plano que repite tres veces las familias es el que da la simetría que cambia
 Apartado: los 33 modelos con media vuelta de un plano con ajuste se cierran, por cinco motivos distintos. Falta un caso por mirar.
 Quince no dan masa directa al top, tres dejan sin protección al Higgs, tres no pueden romper las fuerzas de más, dos no admiten ninguna hipercarga con tres familias y en diez las cargas no cuadran. Queda sin mirar la media vuelta del plano sin ajuste, sola, con parejas Q de más; es una lista finita. Tampoco se han mirado el color y la fuerza débil en E₈ distintos, ni tres ajustes. Cálculo con programas, un autor.
 
-@orden6|nfamilias|class|O|N|Giros de orden 6: familias en un plano y protección en otro|en marcha|27 dic|agents/opus-5.5-high/reports/w-minus.md; agents/opus-5.5-high/reports/origin-8.md; R8545
-Abierto y en marcha, sin conclusión: con un sexto de vuelta, la media vuelta y el tercio de vuelta pueden actuar en planos distintos.
-Es la salida natural al choque de la ficha de al lado. Lo que se sabe de antes: sin ajustes de orden 3, estos giros dan 2, 4, 8 o 10 familias de quarks y nunca 3. Falta saber si un ajuste de orden 3 recupera el tres.
+@orden6|nfamilias|class|O|M|Giros de orden 6: familias en un plano y protección en otro|cuatro geometrías: 982 472 modelos listados|27 dic|agents/opus-5.5-high/reports/order6.md; R8580; R8591; agents/opus-5.5-high/reports/origin-8.md; R8545
+Abierto: los dos papeles sí se pueden separar, y está demostrado. Quedan nueve modelos, con una hipercarga que choca con las fuerzas medidas.
+Un plano sin ajuste hace las tres copias y la media vuelta de otro plano protege al Higgs; las copias quedan iguales ante esa simetría. Con la hipercarga habitual de la unificación no sobrevive ninguno. Todo dentro de una clase: color y fuerza débil en el mismo E₈ y giros iguales por los dos lados. Las cuatro dimensiones, el orden del giro y los ajustes son elección nuestra. Un autor, sin revisar.
+
+@o6nueve|orden6|class|O|C|Nueve modelos Z₃ × Z₃ con tres familias iguales|k_Y = 17/3 en los nueve; en tres, familias enteras en tres puntos|27 dic|agents/opus-5.5-high/reports/order6.md; R8589-R8594
+Abiertos, no candidatos: su hipercarga da sin²θ = 3/20 en la escala de la cuerda, y las fuerzas medidas piden otra cosa si no hay partículas que lo corrijan.
+Tres familias exactas, un par de Higgs, top permitido, cargas en equilibrio hasta las fuerzas del Modelo Estándar, y el Higgs y las vías principales del protón prohibidos en la energía. La otra condición de equilibrio solo está contada, y en casi todos sobran ecuaciones. Masas sin calcular. En cuatro de las diez elecciones guardadas solo parte de los patrones deja que todo lo sobrante pese. La búsqueda de hipercargas se cortó en más de la mitad de los casos: puede haber más.
+
+@o6z36|orden6|class|R|C|Z₃ × Z₆ sin ajustes|474 606 modelos; 748 con tres familias exactas|27 dic|agents/opus-5.5-high/reports/order6.md; R8585; R8586; R8589
+En reserva: los quarks d se reparten mal ante la simetría, y ninguno pasa. Con otra hipercarga la búsqueda se cortó en 169 de 1804 casos.
+Con la hipercarga habitual quedaban nueve con top y cargas en equilibrio, y los nueve fallan por los quarks d que no salen de los tres puntos.
+
+@o6z6ii|orden6|class|A|C|Z₆-II sin el ajuste de orden 3|76 834 modelos; 174 con tres familias exactas|27 dic|agents/opus-5.5-high/reports/order6.md; R8581-R8583
+Apartado con la hipercarga habitual: si el top es directo, queda siempre una fuerza de más que nada rompe.
+Que el top directo traiga esa fuerza cuando las familias salen del sector de un sexto está deducido, y la lista lo confirma: 92 de 92. Con otra hipercarga esos 92 modelos quedaron sin terminar, así que no están excluidos.
+
+@o6z6i|orden6|class|X|C|Z₆-I con su ajuste y la hipercarga habitual|33 394 modelos; 148 con tres familias exactas|27 dic|agents/opus-5.5-high/reports/order6.md; R8584
+Descartado dentro de su lista completa: las familias salen de los otros planos y vuelven a separarse en dos y una.
+Vale para color y fuerza débil en el mismo E₈, giros iguales por los dos lados e hipercarga de tipo SU(5).

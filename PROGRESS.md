@@ -4,6 +4,80 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 27 de diciembre de 2026 (novena entrada) · Frente B: qué ata de verdad las masas, el protón y las fuerzas
+
+**La idea.** Buscábamos una relación matemática entre tres cosas: las masas, la vida del protón y la unión de las fuerzas. **Existe, pero lleva condiciones.** Dice cuánto tienen que aligerarse ciertas partículas de más para que las fuerzas se junten, y esas mismas partículas pueden romper el protón. Al calcular de verdad cuánto lo tocan, una suposición nuestra resultó falsa. Al pedirlo todo en un solo equilibrio, nunca salen las dos cosas a la vez. **Sigue sin haber ningún vacío que sea nuestro universo.**
+
+Cada cálculo es de un autor y casi siempre de un solo programa, sin revisión externa.
+
+**1. La relación (R8660 a R8671).**
+
+Cada pareja de partículas de más cambia la intensidad de las fuerzas, y más cuanto más ligera es. Que las tres se junten equivale a cumplir **seis desigualdades** (*demostrado, a primer orden de cálculo*). En una de ellas, las parejas de quarks dobles y las compañeras de los quarks y leptones no cuentan. Queda esto:
+
+**suma, sobre las parejas d, de ln(M_s/m_d) ≥ 25,6**
+
+M_s es la escala de la cuerda y m_d, la masa de cada pareja de quarks tipo d. Vale con supercompañeras a 3 TeV y si no hay parejas u, octetos de color ni tripletes con carga fraccionaria por debajo de M_s. Con una pareja Q ligera, como en M15, la suma sube a 45,8.
+
+La otra mitad: de las siete clases de pareja que hemos mirado, **solo la d puede romper el protón con un único intercambio** (*demostrado para acoplos directos*). Por eso chocan justo ahí.
+
+| pregunta | respuesta | confianza |
+|---|---|---|
+| ¿es inevitable? | **no**: puntos guardados de M1 y M3, con masas elegidas, pasan fuerzas y protón | *cálculo con coeficientes en parte sorteados* |
+| ¿la viola algún modelo guardado? | ninguno de 803 | *cálculo* |
+| ¿hay salida? | una Q hacia 7·10¹³ GeV y un octeto hacia 4·10¹⁴ GeV, con todas las d pesadas | *cálculo a un lazo; ningún equilibrio la da todavía* |
+| ¿predice algo? | nada sin sus condiciones | – |
+
+M1, M2, M3, M7, M9 y M11 tienen las dos parejas de la salida. La idea central no es nuestra: Hisano, Murayama y Yanagida ataron así la masa de un triplete a las fuerzas en 1992, y Bachas, Fabre y Yanagida propusieron en 1995 el octeto con un triplete débil.
+
+**2. El cálculo que cambia la cuenta de M15 (R8680 a R8694).**
+
+Habíamos supuesto que las d pesadas se acoplan tan poco como los quarks ligeros. **En M15 (3D9BBDB6B447) no es así.** El acoplo peligroso vale 0,89 veces el de la cuerda, unas 66 veces el que da la masa del quark extraño (*tamaño exacto; qué campo es cada quark es una suposición razonable*).
+
+- **Corrección.** Un programa medía esos acoplos con un factor 2,5 de menos. Los **siete** puntos guardados de M15 rompen el protón demasiado pronto; habíamos dicho seis. Y la pareja Q ligera pide compañeras por encima de unos 47 TeV, no de 12.
+- **M15 no cae por eso.** De sus cinco parejas d peligrosas, solo dos llegan a la materia ligera sin apenas freno. Si pesan más de 4·10¹⁴ y 1,3·10¹⁵ GeV, y las otras cuatro d rondan 7·10¹³, las fuerzas cierran con compañeras a 10 TeV (*estimación*). Ningún equilibrio cumple aún esas condiciones.
+
+**3. Todo en un mismo vacío (R8640 a R8652).**
+
+| 38 equilibrios, con W cortada y coeficientes altos sorteados | resultado |
+|---|---|
+| protón a salvo | 18 |
+| de esos, mejor fallo de las fuerzas | 1,37 (hacen falta unas décimas) |
+| mejor fallo sin mirar el protón | 0,81 |
+
+El mejor es de **M18** (774B35277CC6), un modelo nuevo en esta lista. Tampoco es nuestro universo: tiene cuatro ecuaciones sin resolver, la segunda familia sale demasiado pesada, los neutrinos entre 25 y 70 veces ligeros y la serie de términos no se apaga.
+
+**M16 y M17 se apartan** (B5D572C08D8E y A2875013B181). Tienen dos ecuaciones más que incógnitas. Es una cuenta, no una demostración. Es una pena en M17: por estructura, sus d pesadas no abren la vía del kaón.
+
+**Un indicio: las fuerzas prefieren compañeras muy pesadas.** Si las parejas de más pesan al menos una centésima de M_s, los 15 modelos con una pareja Q fallan entre 1,7 y 4,7 con compañeras a 3 TeV. **A 10⁸ GeV todos quedan por debajo de 0,5** (*lo que permiten las cargas, no puntos calculados*).
+
+- *Lo que cuesta:* se pierde la explicación habitual de por qué el Higgs es ligero.
+- *Lo que libera:* las vías del protón que pasan por las compañeras se frenan mucho, y encaja con no haberlas visto. La supersimetría a energías de TeV nunca ha sido un requisito.
+
+**4. El origen de las tres familias, con giros de orden 6 (R8580 a R8594).**
+
+En orden 3, el plano que repetía las familias era también el que protegía al Higgs, y lo estropeaba. **Con dos giros combinados los dos papeles se separan** (*demostrado*), y las tres copias quedan iguales.
+
+- Con la hipercarga habitual de la unificación no sobrevive ningún modelo en cuatro listas completas (*cálculo exacto, con color y fuerza débil en el mismo bloque*).
+- Con otra hipercarga quedan **nueve modelos**: tres familias exactas, un par de Higgs, top permitido y el Higgs y el protón protegidos en W. En tres, las familias enteras salen de tres puntos iguales.
+- **El problema es serio.** Los nueve tienen k_Y = 17/3, y las fuerzas medidas piden cerca de 5/3 si no hay nada más. Tampoco está resuelto su equilibrio.
+
+Por eso quedan **abiertos**, no candidatos. Siguen siendo elección nuestra las cuatro dimensiones, el orden del giro y sus ajustes.
+
+**5. Elegidos contra reproducidos.**
+
+| punto | elegidos o ajustados | reproducidos | estado |
+|---|---|---|---|
+| M18, el mejor de 38 | contenido, 56 campos encendidos, un sorteo, escala de las compañeras, acoplo común, 16 direcciones | vida del protón por encima del límite; orden de magnitud del top | equilibrio incompleto; abierto |
+| los nueve de orden 6 | giro, ajustes, hipercarga, campos encendidos | ninguna cantidad medida | sin equilibrio; abiertos |
+
+**6. Etiquetas.** Habíamos llamado M9 a dos modelos. **M9** es A2875013B181:0:2; el otro, A2875013B181 a secas, pasa a ser **M17**. Lo que la entrada anterior dice de M9 es de M17.
+
+**Qué significa para la meta.** Ya no hace falta buscar a ciegas: sabemos qué parejas deciden y cuánto deben pesar. Hay tres puertas: la Q con el octeto, M15 en su ventana y las compañeras muy pesadas.
+
+**Cómo se sigue.** En marcha, sin conclusiones aquí: un equilibrio de M15 con todas sus ecuaciones dentro de la ventana, las relaciones entre los 19 contenidos y la cuenta de fuerzas de los nueve modelos de orden 6.
+
+*Registro: 55 resultados nuevos (R8580 a R8594, R8640 a R8652, R8660 a R8671 y R8680 a R8694) y las correcciones de R8623, R8625 y R8626. Detalle técnico: secciones 302 a 306 de `notes/e6-transposition-331.md`.*
+
 ## 27 de diciembre de 2026 (octava entrada) · Frente B: una revisión de Astra, un modelo que junta varias piezas, y el protón que se escapa por las parejas pesadas
 
 **La idea.** Teníamos una regla que ata las masas, el Higgs y el protón, pero ningún modelo la cumplía. Ya sabemos por qué, y hay una salida: dejar que **una** pareja de partículas de más tome su masa por otro camino. Uno de los modelos que la usa, **M15** (código 3D9BBDB6B447), junta tres familias, un Higgs protegido y las vías conocidas del protón prohibidas en W, con un equilibrio que de momento está **incompleto**: faltan 17 de sus 28 ecuaciones. Al compararlo con lo medido, falla. El protón se rompe por una puerta que esa protección no vigila. **Sigue sin haber ningún vacío que sea nuestro universo.**
@@ -40,7 +114,7 @@ La última fila corrige la anterior. En los otros 15, M1 y M4 entre ellos, W da 
 | ¿fuerzas de más? | ninguna | *calculado por cargas* |
 | ¿la pareja de más es estable? | no: vive menos de una milmillonésima de segundo | canal *por cargas*; vida, *orden de magnitud* |
 | ¿equilibrio? | 11 ecuaciones resueltas; **las otras 17 aparecen desde grado 13 y el punto no las cumple** | *cálculo; números sorteados desde cuatro campos* |
-| ¿protón? | **falla en seis de siete puntos**; el séptimo queda en el límite | canal *por cargas*; vida, *orden de magnitud* |
+| ¿protón? | **falla en seis de siete puntos**; el séptimo queda en el límite *(corregido en la novena entrada: fallan los siete)* | canal *por cargas*; vida, *orden de magnitud* |
 | ¿fuerzas? | fallan por 4,7, y por 3,3 moviendo el punto (límite 0,5) | *cálculo a un lazo* |
 | ¿masas? | la segunda familia sale unas mil veces ligera | *orden de magnitud* |
 | ¿neutrinos? | de 10⁻¹¹ a 10⁹ eV según el punto; en uno cae cerca de lo medido, **por coincidencia** | *orden de magnitud* |
@@ -63,7 +137,7 @@ T3 sigue abierto. Falta recorrer entera la combinación de orden 3 con orden 2.
 
 **El obstáculo común son las parejas pesadas de quarks d.** Una simetría puede cerrar las vías directas y dejar abierta la que pasa por ellas. En M15, además, acercar las fuerzas pide aligerarlas, y eso acelera la rotura del protón. En T3, cuando la vía directa se cierra del todo, queda una pareja d demasiado ligera.
 
-No es una imposibilidad. En dos contenidos la mitad o más de las parejas d son inocuas: M16 (B5D572C08D8E) tiene dos peligrosas de cinco, y M9, tres de seis. Con masas libres, sus fuerzas encajan aunque las peligrosas pesen una centésima de la escala de la cuerda (*lo que permiten las cargas; ningún punto calculado*).
+No es una imposibilidad. En dos contenidos la mitad o más de las parejas d son inocuas: M16 (B5D572C08D8E) tiene dos peligrosas de cinco, y M17 (A2875013B181; aquí ponía M9 por error), tres de seis. Con masas libres, sus fuerzas encajan aunque las peligrosas pesen una centésima de la escala de la cuerda (*lo que permiten las cargas; ningún punto calculado*).
 
 **6. Elegidos contra reproducidos.**
 

@@ -2,11 +2,11 @@
  "date": "2026-12-27",
  "counts": {
   "vivo": 11,
-  "en reserva": 110,
-  "resultado": 76,
-  "descartado": 158,
-  "apartado": 386,
-  "abierto": 154,
+  "en reserva": 111,
+  "resultado": 78,
+  "descartado": 159,
+  "apartado": 390,
+  "abierto": 156,
   "candidato": 7,
   "fuera de alcance": 19
  },
@@ -773,17 +773,85 @@
    "parent": "nfamilias",
    "type": "class",
    "state": "abierto",
-   "certainty": "no comprobado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "Giros de orden 6: familias en un plano y protección en otro",
-   "cases": "en marcha",
+   "cases": "cuatro geometrías: 982 472 modelos listados",
    "dates": "27 dic",
    "sources": [
-    "agents/opus-5.5-high/reports/w-minus.md",
+    "agents/opus-5.5-high/reports/order6.md",
+    "R8580",
+    "R8591",
     "agents/opus-5.5-high/reports/origin-8.md",
     "R8545"
    ],
-   "reason": "Abierto y en marcha, sin conclusión: con un sexto de vuelta, la media vuelta y el tercio de vuelta pueden actuar en planos distintos.",
-   "text": "Es la salida natural al choque de la ficha de al lado. Lo que se sabe de antes: sin ajustes de orden 3, estos giros dan 2, 4, 8 o 10 familias de quarks y nunca 3. Falta saber si un ajuste de orden 3 recupera el tres."
+   "reason": "Abierto: los dos papeles sí se pueden separar, y está demostrado. Quedan nueve modelos, con una hipercarga que choca con las fuerzas medidas.",
+   "text": "Un plano sin ajuste hace las tres copias y la media vuelta de otro plano protege al Higgs; las copias quedan iguales ante esa simetría. Con la hipercarga habitual de la unificación no sobrevive ninguno. Todo dentro de una clase: color y fuerza débil en el mismo E₈ y giros iguales por los dos lados. Las cuatro dimensiones, el orden del giro y los ajustes son elección nuestra. Un autor, sin revisar."
+  },
+  {
+   "id": "o6nueve",
+   "parent": "orden6",
+   "type": "class",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "Nueve modelos Z₃ × Z₃ con tres familias iguales",
+   "cases": "k_Y = 17/3 en los nueve; en tres, familias enteras en tres puntos",
+   "dates": "27 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/order6.md",
+    "R8589-R8594"
+   ],
+   "reason": "Abiertos, no candidatos: su hipercarga da sin²θ = 3/20 en la escala de la cuerda, y las fuerzas medidas piden otra cosa si no hay partículas que lo corrijan.",
+   "text": "Tres familias exactas, un par de Higgs, top permitido, cargas en equilibrio hasta las fuerzas del Modelo Estándar, y el Higgs y las vías principales del protón prohibidos en la energía. La otra condición de equilibrio solo está contada, y en casi todos sobran ecuaciones. Masas sin calcular. En cuatro de las diez elecciones guardadas solo parte de los patrones deja que todo lo sobrante pese. La búsqueda de hipercargas se cortó en más de la mitad de los casos: puede haber más."
+  },
+  {
+   "id": "o6z36",
+   "parent": "orden6",
+   "type": "class",
+   "state": "en reserva",
+   "certainty": "calculado con código",
+   "name": "Z₃ × Z₆ sin ajustes",
+   "cases": "474 606 modelos; 748 con tres familias exactas",
+   "dates": "27 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/order6.md",
+    "R8585",
+    "R8586",
+    "R8589"
+   ],
+   "reason": "En reserva: los quarks d se reparten mal ante la simetría, y ninguno pasa. Con otra hipercarga la búsqueda se cortó en 169 de 1804 casos.",
+   "text": "Con la hipercarga habitual quedaban nueve con top y cargas en equilibrio, y los nueve fallan por los quarks d que no salen de los tres puntos."
+  },
+  {
+   "id": "o6z6ii",
+   "parent": "orden6",
+   "type": "class",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "Z₆-II sin el ajuste de orden 3",
+   "cases": "76 834 modelos; 174 con tres familias exactas",
+   "dates": "27 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/order6.md",
+    "R8581-R8583"
+   ],
+   "reason": "Apartado con la hipercarga habitual: si el top es directo, queda siempre una fuerza de más que nada rompe.",
+   "text": "Que el top directo traiga esa fuerza cuando las familias salen del sector de un sexto está deducido, y la lista lo confirma: 92 de 92. Con otra hipercarga esos 92 modelos quedaron sin terminar, así que no están excluidos."
+  },
+  {
+   "id": "o6z6i",
+   "parent": "orden6",
+   "type": "class",
+   "state": "descartado",
+   "certainty": "calculado con código",
+   "name": "Z₆-I con su ajuste y la hipercarga habitual",
+   "cases": "33 394 modelos; 148 con tres familias exactas",
+   "dates": "27 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/order6.md",
+    "R8584"
+   ],
+   "reason": "Descartado dentro de su lista completa: las familias salen de los otros planos y vuelven a separarse en dos y una.",
+   "text": "Vale para color y fuerza débil en el mismo E₈, giros iguales por los dos lados e hipercarga de tipo SU(5)."
   },
   {
    "id": "hetero",
@@ -6435,7 +6503,7 @@
     "R8033"
    ],
    "reason": "En reserva: Modelo Estándar como fuerza aparte, top directo y paridad de materia; falta calcular sus primeros números exactos y pasar el segundo programa.",
-   "text": "Código A2875013B181:0:2. Mirados 25 conjuntos con una simetría que anula la energía a todo grado, ninguno tiene equilibrio con números generales. Las 106 cantidades son las parejas de partículas de más y las direcciones en que las cargas se equilibran. M1 tiene 124 y el mejor publicado con la misma limpieza, 75. No tiene ninguna masa calculada con números conocidos."
+   "text": "Código A2875013B181:0:2; no es M17, que lleva el mismo código sin la terminación. Mirados 25 conjuntos con una simetría que anula la energía a todo grado, ninguno tiene equilibrio con números generales. Las 106 cantidades son las parejas de partículas de más y las direcciones en que las cargas se equilibran. M1 tiene 124 y el mejor publicado con la misma limpieza, 75. No tiene ninguna masa calculada con números conocidos."
   },
   {
    "id": "m10",
@@ -7205,10 +7273,14 @@
     "R8445",
     "agents/opus-5.5-high/reports/m15-physics.md",
     "R8621",
-    "R8627"
+    "R8627",
+    "agents/opus-5.5-high/reports/m16.md",
+    "R8640-R8643",
+    "agents/opus-5.5-high/reports/d-couplings.md",
+    "R8690"
    ],
-   "reason": "Abierto: 15 llevan una pareja de quarks dobles de más y 4, un leptón doble y un electrón. Solo se ha calculado un equilibrio, incompleto, en dos.",
-   "text": "En los otros 15 de los 34, M1 y M4 entre ellos, la energía da masa a una familia o a un Higgs. Los 15 primeros tienen entre dos y siete parejas de quarks d que pueden romper el protón. En 48 modelos faltan simetrías por recorrer. Un programa."
+   "reason": "Abierto: 15 llevan una pareja de quarks dobles de más y 4, un leptón doble y un electrón. Contadas todas las ecuaciones, cinco tienen más que incógnitas en el mejor caso, M5, M16 y M17 entre ellos.",
+   "text": "Toda pareja pesada de quarks d que toca a los quarks por un lado toca a los leptones por el otro, y ninguna combinación lo anula de forma exacta. Las que van mejor en la cuenta son 81E8F5, M15 y 909976. La cuenta no demuestra que no haya equilibrio en las otras. En 48 modelos faltan simetrías por recorrer."
   },
   {
    "id": "x3D9BBDa",
@@ -7216,8 +7288,8 @@
    "type": "vacuum",
    "state": "apartado",
    "certainty": "calculado con código",
-   "name": "Los siete puntos calculados de M15",
-   "cases": "42 campos; 11 de 28 ecuaciones; el protón falla en seis",
+   "name": "Los siete puntos antiguos de M15",
+   "cases": "42 campos; 11 de 28 ecuaciones; el protón falla en los siete",
    "dates": "27 dic",
    "sources": [
     "agents/opus-5.5-high/reports/m15-physics.md",
@@ -7229,10 +7301,13 @@
     "R8630",
     "R8631",
     "R8633",
-    "R8634"
+    "R8634",
+    "agents/opus-5.5-high/reports/d-couplings.md",
+    "R8688",
+    "R8694"
    ],
    "reason": "Apartados los puntos, no el modelo: cumplen las ecuaciones hasta grado 12, pero otras 17 aparecen después y no las cumplen.",
-   "text": "El protón dura entre 40 y 10¹³ veces menos de lo medido en seis de los siete; el séptimo queda en el límite. Las fuerzas fallan por 4,7, o 3,3 moviendo el punto (límite 0,5). La segunda familia sale unas mil veces ligera. La masa de los neutrinos va de 10⁻¹¹ a 10⁹ eV, y en un punto cae cerca de la real por coincidencia. Son órdenes de magnitud, con números sorteados desde cuatro campos."
+   "text": "Corregido: un programa medía los acoplos 2,5 veces pequeños. El protón dura entre 60 y 10¹⁴ veces menos de lo medido en los siete, no en seis. En cuatro la culpa es de una sola pareja demasiado ligera que se mezcla con otra. La pareja Q pide además compañeras por encima de unos 47 TeV. Las fuerzas fallan por 4,7, o 3,3 moviendo el punto (límite 0,5), y la segunda familia sale unas mil veces ligera. Son órdenes de magnitud, con números sorteados desde cuatro campos."
   },
   {
    "id": "xDC325E",
@@ -7247,10 +7322,115 @@
     "agents/opus-5.5-high/reports/relations-3.md",
     "R8452",
     "agents/opus-5.5-high/reports/m15-physics.md",
-    "R8627"
+    "R8627",
+    "agents/opus-5.5-high/reports/m16.md",
+    "R8642",
+    "R8648"
    ],
-   "reason": "Abierto: la misma materia ligera que M15, pero su equilibrio pide un campo de 0,56, demasiado grande para fiarse de la cuenta.",
-   "text": "Código DC325ED092F7. Un primer equilibrio con 53 campos se perdió a grado 10. Las fuerzas fallan por 5,4, y por 4,4 moviendo el punto. Tiene seis parejas de quarks d que pueden romper el protón. No se han contado sus ecuaciones más largas."
+   "reason": "Abierto: la misma materia ligera que M15, pero sus equilibrios piden campos de 0,45 o más, demasiado grandes para fiarse de la cuenta.",
+   "text": "Código DC325ED092F7. Un primer equilibrio con 53 campos se perdió a grado 10, y una búsqueda corta con campos menores no dio ninguno. Las fuerzas fallan por 5,4, y por 4,4 moviendo el punto. Tiene seis parejas de quarks d que pueden romper el protón. Contadas todas sus ecuaciones, le sobra una dirección."
+  },
+  {
+   "id": "fuerzaprot",
+   "parent": "relacion",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Lo que ata las fuerzas con la vida del protón",
+   "cases": "seis desigualdades; 803 modelos sin ninguna violación",
+   "dates": "27 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/triangle.md",
+    "R8660-R8671"
+   ],
+   "reason": "Resultado con condiciones, no inevitable: para que las fuerzas se junten, las parejas de quarks d tienen que ser ligeras, y son las únicas que rompen el protón con un solo intercambio.",
+   "text": "La suma de los logaritmos de cuánto se aligeran debe llegar a 25,6, o a 45,8 si hay además una pareja Q ligera. Vale a primer orden, con supercompañeras a 3 TeV y sin otras parejas que ayuden. La salida es una pareja Q hacia 7·10¹³ GeV y un octeto de color hacia 4·10¹⁴: seis modelos nuestros tienen las dos piezas. Puntos de M1 y M3 con masas elegidas demuestran que la relación se puede esquivar. La idea central ya se conocía (Hisano, Murayama y Yanagida, 1992)."
+  },
+  {
+   "id": "dacoplo",
+   "parent": "x3D9BBD",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "calculado con código",
+   "name": "Cuánto se acoplan las parejas d pesadas de M15",
+   "cases": "un cúbico por tipo; cociente 1 con la masa que comparte campo",
+   "dates": "27 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/d-couplings.md",
+    "R8680-R8687"
+   ],
+   "reason": "Resultado: el acoplo peligroso es de orden uno, no pequeño como la masa de los quarks ligeros. Lo habíamos supuesto mal.",
+   "text": "Solo dos de las cinco parejas peligrosas llegan a la materia ligera casi sin freno. Si pesan más de 4·10¹⁴ y 1,3·10¹⁵ GeV y las otras cuatro rondan 7·10¹³, las fuerzas cierran con compañeras a 10 TeV. Los tamaños directos son exactos; qué campo es cada quark y las masas necesarias son estimaciones. Ningún equilibrio cumple todavía esas condiciones."
+  },
+  {
+   "id": "x774B35",
+   "parent": "w290",
+   "type": "model",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "Modelo M18",
+   "cases": "21 equilibrios aproximados; 37 de 41 ecuaciones",
+   "dates": "27 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/m16.md",
+    "R8642",
+    "R8646",
+    "R8649-R8651"
+   ],
+   "reason": "Abierto: da el mejor punto con el protón a salvo, pero las fuerzas fallan por 1,37 y harían falta unas décimas.",
+   "text": "Código 774B35277CC6. Sus dos parejas d inofensivas pesan demasiado para ayudar a las fuerzas. La segunda familia sale demasiado pesada y los neutrinos, entre 25 y 70 veces ligeros. Faltan cuatro ecuaciones por resolver, y la serie de términos no se apaga al alargarla. Los números altos son sorteados."
+  },
+  {
+   "id": "xA28750",
+   "parent": "w290",
+   "type": "model",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "Modelo M17",
+   "cases": "18 parejas de más; dos ecuaciones más que incógnitas",
+   "dates": "25–27 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/m16.md",
+    "R8642",
+    "agents/opus-5.5-high/reports/d-couplings.md",
+    "R8689",
+    "agents/opus-5.5-high/reports/local-wide2-filters.md"
+   ],
+   "reason": "Apartado por una cuenta, no por una prueba: tiene dos ecuaciones más que incógnitas con todos los campos permitidos encendidos.",
+   "text": "Código A2875013B181, sin terminación; hasta el 27 de diciembre se le llamó a veces M9, que es otro. Por estructura es el más seguro: ninguna pareja d pesada abre la vía del protón hacia un kaón, a ningún grado. Los equilibrios hallados dejan siete ecuaciones fuera. La búsqueda con campos apagados se paró sin decidir."
+  },
+  {
+   "id": "ceros38",
+   "parent": "k19",
+   "type": "vacuum",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "Fuerzas y protón en un mismo punto: 38 equilibrios aproximados",
+   "cases": "18 con el protón a salvo; ninguno junta las fuerzas",
+   "dates": "27 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/m16.md",
+    "R8646-R8649"
+   ],
+   "reason": "Apartados: con el protón a salvo el mejor falla por 1,37 en las fuerzas; sin mirarlo, por 0,81. Hacen falta unas décimas.",
+   "text": "Son de cinco modelos: M18, M15, M17, D5399B y B33DCE. Energía cortada a grado 9 o 10 y números altos sorteados. Los siete de M15 cumplen a ese grado sus 28 ecuaciones, que antes estaban a medias. Son búsquedas locales: no prueban que no se pueda."
+  },
+  {
+   "id": "pesadas",
+   "parent": "fuerzaprot",
+   "type": "condition",
+   "state": "abierto",
+   "certainty": "argumento físico o estimación",
+   "name": "Supercompañeras muy pesadas, hacia 10⁸ GeV",
+   "cases": "15 modelos: fallo de 1,7 a 4,7 a 3 TeV y menos de 0,5 a 10⁸ GeV",
+   "dates": "27 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/m16.md",
+    "R8644",
+    "R8645"
+   ],
+   "reason": "Abierto, como indicio: las fuerzas las prefieren si las parejas de más pesan al menos una centésima de la escala de la cuerda.",
+   "text": "Se pierde la explicación habitual de por qué el Higgs es ligero. Se frenan las vías del protón que pasan por ellas y se entiende que no se hayan visto. Está hecho con masas libres, solo con las cargas. Si algunas parejas inofensivas pueden pesar menos, M15 cierra también a 10 TeV, así que la preferencia no es firme."
   },
   {
    "id": "geo",
@@ -9983,7 +10163,7 @@
    "id": "xB5D572",
    "parent": "w13",
    "type": "model",
-   "state": "abierto",
+   "state": "apartado",
    "certainty": "calculado con código",
    "name": "Modelo M16",
    "cases": "17 pares extra",
@@ -9993,13 +10173,15 @@
     "R6665",
     "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
     "R7200",
+    "agents/opus-5.5-high/reports/m16.md",
+    "R8642",
     "agents/opus-5.5-high/reports/m15-physics.md",
     "R8621",
     "R8627",
     "agents/opus-5.5-high/reports/local-wide-tests.md"
    ],
-   "reason": "Abierto y en marcha: entre los modelos con la simetría de M15 es el que mejor puede juntar protón y fuerzas. Todavía no hay equilibrio.",
-   "text": "Código B5D572C08D8E. Partículas de más: 2 Q, 1 u, 5 d, 4 L, 5 e. El Modelo Estándar es una fuerza aparte. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 4 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Dos de sus cinco parejas de quarks d pueden romper el protón; las otras tres pueden aligerarse. Con masas libres las fuerzas encajan aunque las dos peligrosas pesen una centésima de la escala de la cuerda. Eso es lo que permiten las cargas, no un punto calculado."
+   "reason": "Apartado por una cuenta, no por una prueba: con todos los campos permitidos encendidos tiene dos ecuaciones más que incógnitas.",
+   "text": "Código B5D572C08D8E. Partículas de más: 2 Q, 1 u, 5 d, 4 L, 5 e. El Modelo Estándar es una fuerza aparte. Tiene 2 fuerzas ocultas que podrían fijar el dilatón. Es el número 4 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Dos de sus cinco parejas de quarks d pueden romper el protón. Con masas libres las fuerzas encajan aunque esas dos pesen una centésima de la escala de la cuerda, pero no se conoce ningún equilibrio. La búsqueda con campos apagados se paró sin decidir: si aparece uno, vuelve."
   },
   {
    "id": "xDEE022",
@@ -10624,10 +10806,14 @@
     "R8624",
     "R8629",
     "R8630",
-    "R8632"
+    "R8632",
+    "agents/opus-5.5-high/reports/d-couplings.md",
+    "R8687",
+    "agents/opus-5.5-high/reports/m16.md",
+    "R8647"
    ],
-   "reason": "Candidato con reservas: junta tres familias, un Higgs protegido y ninguna fuerza de más, pero su equilibrio está incompleto y ningún punto pasa a la vez el protón, los neutrinos y las fuerzas.",
-   "text": "Código 3D9BBDB6B447. Partículas de más: 1 Q, 6 d, 4 L, 5 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 35 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Con el Higgs protegido, una pareja de quarks dobles de más queda ligera y se desintegra enseguida: por ahí no cae. Cinco de sus seis parejas pesadas de quarks d se acoplan a quarks y a leptones a la vez, y por ellas se rompe el protón. Acercar las fuerzas pide aligerarlas, lo contrario de lo que pide el protón. La masa de las supercompañeras está elegida: ninguna fuerza oculta la genera en los puntos calculados."
+   "reason": "Candidato con reservas: tres familias, un Higgs protegido y ninguna fuerza de más. Hay unas masas con las que protón y fuerzas cabrían; ningún equilibrio calculado las tiene.",
+   "text": "Código 3D9BBDB6B447. Partículas de más: 1 Q, 6 d, 4 L, 5 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 35 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Con el Higgs protegido, una pareja de quarks dobles de más queda ligera y se desintegra enseguida: por ahí no cae. Cinco de sus seis parejas pesadas de quarks d sirven de puente para romper el protón, pero solo dos llegan casi sin freno a la materia ligera, y con un acoplo grande. Con todos los campos permitidos encendidos hay siete equilibrios de sus 28 ecuaciones a grado 9; en tres el protón aguanta, y las fuerzas fallan por 1,7 en el mejor. La masa de las supercompañeras está elegida."
   },
   {
    "id": "x42CA9A",
@@ -18193,6 +18379,11 @@
    "label": "separa los dos papeles"
   },
   {
+   "a": "o6nueve",
+   "b": "protontres",
+   "label": "el mismo patrón, con otra hipercarga"
+  },
+  {
    "a": "z3vacio",
    "b": "m13",
    "label": "el único donde el equilibrio es imposible"
@@ -18225,7 +18416,7 @@
   {
    "a": "k19",
    "b": "xB5D572",
-   "label": "el siguiente"
+   "label": "más ecuaciones que incógnitas"
   },
   {
    "a": "k19",
@@ -18234,7 +18425,7 @@
   },
   {
    "a": "k19",
-   "b": "m9",
+   "b": "xA28750",
    "label": "tres parejas peligrosas de seis"
   },
   {
@@ -18251,6 +18442,46 @@
    "a": "t3tresdos",
    "b": "t3seguros",
    "label": "la misma idea, con todas las simetrías"
+  },
+  {
+   "a": "fuerzaprot",
+   "b": "dacoplo",
+   "label": "la condición que había que calcular"
+  },
+  {
+   "a": "fuerzaprot",
+   "b": "x551D40",
+   "label": "lo esquiva, con masas elegidas"
+  },
+  {
+   "a": "fuerzaprot",
+   "b": "m9",
+   "label": "tiene las dos piezas de la salida"
+  },
+  {
+   "a": "fuerzaprot",
+   "b": "x3D9BBDa",
+   "label": "la tensión, con números"
+  },
+  {
+   "a": "ceros38",
+   "b": "x774B35",
+   "label": "el mejor de los 38"
+  },
+  {
+   "a": "ceros38",
+   "b": "x3D9BBD",
+   "label": "siete de los 38"
+  },
+  {
+   "a": "ceros38",
+   "b": "xA28750",
+   "label": "cinco de los 38"
+  },
+  {
+   "a": "xA28750",
+   "b": "m9",
+   "label": "otro modelo: solo comparten la raíz del código"
   }
  ]
 }

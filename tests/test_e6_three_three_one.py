@@ -4282,3 +4282,67 @@ def test_r8440_r8634_stored_data_of_integration_30(capsys):
     assert "R8621" in (root / "relations-3.md").read_text(encoding="utf8")
     assert "R8441" in (root / "relations-2.md").read_text(encoding="utf8")
     capsys.readouterr()
+
+
+def test_r8580_r8694_stored_data_of_integration_31(capsys):
+    """Forces, proton and pair masses in one frame; the heavy d couplings of M15; order 6."""
+    from pathlib import Path
+
+    _program()
+    import d_couplings_test
+    import m16_test
+    import order6_test
+    import triangle_test
+
+    # six inequalities, who can touch the proton, geometric means, stored points
+    for f in ("integers", "polygon", "carriers", "means", "stored"):
+        getattr(triangle_test, f"test_{f}")()
+    # exact cubics and textures of M15, M17 without the channel p to nu K
+    folder, model = d_couplings_test.start()
+    try:
+        d_couplings_test.test_cubics(model)
+        d_couplings_test.test_quartics(model)
+        d_couplings_test.test_textures(model)
+    finally:
+        d_couplings_test.shutil.rmtree(folder)
+    d_couplings_test.test_bound()
+    d_couplings_test.test_contents()
+    # corrected lives: all seven stored points of M15 are below the limit
+    channel = "d of class 0: Q L and u d: p to nu K"
+    lives = {p["point"]: p["exact"][channel] for p in _stored("d_couplings_points")}
+    short = [5.9e33 / x for x in lives.values()]
+    assert len(short) == 7 and 58 < min(short) < 60 and 1.0e14 < max(short) < 1.2e14
+    alone = [
+        p["amplitude over the limit"]["T93.0 (Q L), T93.0 (u d)"]
+        for p in _stored("d_couplings_pieces")
+    ]
+    assert sum(x < 1 for x in alone) == 4
+    power = {p["point"]: p for p in _stored("m15_physics_power")}
+    assert 4.5e4 < power["zero 3"]["least m_S for that channel, GeV"] < 5e4
+    slow = [p["median life of the scalar X, s"] for p in power.values()]
+    assert min(slow) == 1e-22 and max(slow) == 1.5e-12
+    # 38 zeros, never both; counts of equations; forces prefer a high scale
+    for name in dir(m16_test):
+        if name.startswith("test_"):
+            getattr(m16_test, name)()
+    zeros = _stored("m16_zeros")
+    assert Counter(r["key"] for r in zeros) == {
+        "774B35277CC6": 21, "3D9BBDB6B447": 7, "A2875013B181": 5,
+        "D5399B351EE1": 3, "B33DCE8B5871": 2}  # fmt: skip
+    assert sum(min(r["log10 life / limit"].values()) > 0 for r in zeros) == 18
+    nu = [n["seesaw, eV"][0] * 2.5**2 for p in _stored("m16_light") for n in p["neutrinos"]]
+    assert 20 < 0.05 / max(nu) < 0.05 / min(nu) < 70
+    # order 6: nine models with ten hypercharge choices, all with k_Y = 17/3
+    order6_test.test_z36_three_families_triplet_and_class_failure()
+    order6_test.test_z33_passing_model_has_no_flat_direction()
+    order6_test.test_live_models()
+    order6_test.test_live_model_masses_and_operators()
+    live = _stored("order6_live")
+    assert len(live) == 10 and {e["k_Y"] for e in live} == {"17/3"}
+    whole = [e for e in live if all(v == {"points": 3} for v in e["net matter by place"].values())]
+    assert len(whole) == 3
+    assert sum(len(set(e["vacua that pass"].split(" of "))) == 1 for e in live) == 6
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/reports"
+    for name in ("m15-physics", "triangle", "m16"):
+        assert "integración 31" in (root / f"{name}.md").read_text(encoding="utf8")
+    capsys.readouterr()

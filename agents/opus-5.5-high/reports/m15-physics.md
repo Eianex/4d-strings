@@ -1,5 +1,7 @@
 # M15 ante el experimento: la pareja extra se desintegra, pero el protón no aguanta en ningún punto guardado
 
+> **Corrección (integración 31, 27 de diciembre de 2026).** `m15_physics_sizes.py` medía los acoplos con una potencia de 2,5 de menos si llevan tres campos cargados y con dos si llevan cuatro (lo encontró [d-couplings.md](d-couplings.md)). Rehecho: los **siete** puntos guardados quedan por debajo del límite de p → νK⁺, no seis (R8625); la pareja Q pide compañeras por encima de unos **47 TeV**, no 12 (R8626, `m15_physics_power.py`); esa pareja vive seis veces menos (R8623); las masas de neutrinos del balancín suben seis veces (R8631). Los términos de K estaban bien. Además, lo que aquí se llama M9 es **M17** = A2875013B181; M9 es A2875013B181:0:2.
+
 Tarea `m15-physics`, `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs propuestos R8620 a R8634, sin revisar. Continúa [relations-3.md](relations-3.md). M15 = 3D9BBDB6B447.
 
 # Resultado

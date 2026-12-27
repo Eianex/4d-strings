@@ -428,7 +428,7 @@ Lo primero que no toca se deduce en unas líneas: la fase vale 1 donde viven las
 
 @m9|torsion|model|R|C|M9: el de menos cantidades por fijar entre los nuevos|24 parejas de más y 82 direcciones: 106|26 dic|agents/opus-5.5-high/reports/local-other-torsions.md; R7841; agents/opus-5.5-high/reports/generic-count.md; R8033
 En reserva: Modelo Estándar como fuerza aparte, top directo y paridad de materia; falta calcular sus primeros números exactos y pasar el segundo programa.
-Código A2875013B181:0:2. Mirados 25 conjuntos con una simetría que anula la energía a todo grado, ninguno tiene equilibrio con números generales. Las 106 cantidades son las parejas de partículas de más y las direcciones en que las cargas se equilibran. M1 tiene 124 y el mejor publicado con la misma limpieza, 75. No tiene ninguna masa calculada con números conocidos.
+Código A2875013B181:0:2; no es M17, que lleva el mismo código sin la terminación. Mirados 25 conjuntos con una simetría que anula la energía a todo grado, ninguno tiene equilibrio con números generales. Las 106 cantidades son las parejas de partículas de más y las direcciones en que las cargas se equilibran. M1 tiene 124 y el mejor publicado con la misma limpieza, 75. No tiene ninguna masa calculada con números conocidos.
 
 @m10|torsion|model|R|C|M10: nuevo y con el protón protegido para siempre|21 parejas de más y 90 direcciones: 111|26 dic|agents/opus-5.5-high/reports/local-other-torsions.md; R7841; R7845; agents/opus-5.5-high/reports/generic-count.md; R8034
 En reserva: además de lo de M9 puede conservar la trialidad bariónica, que prohíbe la desintegración del protón. Con ella, una búsqueda corta con números sorteados no dio ningún equilibrio.
@@ -590,14 +590,38 @@ Vale para cualquier simetría exacta y campos pequeños, si los números de los 
 Resultado: si una sola pareja de más recibe su masa al romperse la supersimetría, el Higgs queda protegido y las cinco vías conocidas del protón, prohibidas en la energía.
 Los quarks, los leptones y el Higgs no notan la simetría; solo sus supercompañeras. Astra lo ha revisado: la solución es única solo si la simetría entera es de orden 3, y quedan otros caminos por los que el protón puede romperse. Los mismos dos números enteros que la fijan dicen cómo cambian las fuerzas, y los casos que más ayudarían a unirlas no aparecen en esta familia.
 
-@k19|parejak|class|O|C|Los 19 modelos A₂³ con esa simetría|205 mirados; 34 pasan por cargas; 19 conservan las tres familias|27 dic|agents/opus-5.5-high/reports/relations-3.md; R8445; agents/opus-5.5-high/reports/m15-physics.md; R8621; R8627
-Abierto: 15 llevan una pareja de quarks dobles de más y 4, un leptón doble y un electrón. Solo se ha calculado un equilibrio, incompleto, en dos.
-En los otros 15 de los 34, M1 y M4 entre ellos, la energía da masa a una familia o a un Higgs. Los 15 primeros tienen entre dos y siete parejas de quarks d que pueden romper el protón. En 48 modelos faltan simetrías por recorrer. Un programa.
+@k19|parejak|class|O|C|Los 19 modelos A₂³ con esa simetría|205 mirados; 34 pasan por cargas; 19 conservan las tres familias|27 dic|agents/opus-5.5-high/reports/relations-3.md; R8445; agents/opus-5.5-high/reports/m15-physics.md; R8621; R8627; agents/opus-5.5-high/reports/m16.md; R8640-R8643; agents/opus-5.5-high/reports/d-couplings.md; R8690
+Abierto: 15 llevan una pareja de quarks dobles de más y 4, un leptón doble y un electrón. Contadas todas las ecuaciones, cinco tienen más que incógnitas en el mejor caso, M5, M16 y M17 entre ellos.
+Toda pareja pesada de quarks d que toca a los quarks por un lado toca a los leptones por el otro, y ninguna combinación lo anula de forma exacta. Las que van mejor en la cuenta son 81E8F5, M15 y 909976. La cuenta no demuestra que no haya equilibrio en las otras. En 48 modelos faltan simetrías por recorrer.
 
-@x3D9BBDa|x3D9BBD|vacuum|A|C|Los siete puntos calculados de M15|42 campos; 11 de 28 ecuaciones; el protón falla en seis|27 dic|agents/opus-5.5-high/reports/m15-physics.md; R8449; R8623; R8625; R8626; R8628; R8630; R8631; R8633; R8634
+@x3D9BBDa|x3D9BBD|vacuum|A|C|Los siete puntos antiguos de M15|42 campos; 11 de 28 ecuaciones; el protón falla en los siete|27 dic|agents/opus-5.5-high/reports/m15-physics.md; R8449; R8623; R8625; R8626; R8628; R8630; R8631; R8633; R8634; agents/opus-5.5-high/reports/d-couplings.md; R8688; R8694
 Apartados los puntos, no el modelo: cumplen las ecuaciones hasta grado 12, pero otras 17 aparecen después y no las cumplen.
-El protón dura entre 40 y 10¹³ veces menos de lo medido en seis de los siete; el séptimo queda en el límite. Las fuerzas fallan por 4,7, o 3,3 moviendo el punto (límite 0,5). La segunda familia sale unas mil veces ligera. La masa de los neutrinos va de 10⁻¹¹ a 10⁹ eV, y en un punto cae cerca de la real por coincidencia. Son órdenes de magnitud, con números sorteados desde cuatro campos.
+Corregido: un programa medía los acoplos 2,5 veces pequeños. El protón dura entre 60 y 10¹⁴ veces menos de lo medido en los siete, no en seis. En cuatro la culpa es de una sola pareja demasiado ligera que se mezcla con otra. La pareja Q pide además compañeras por encima de unos 47 TeV. Las fuerzas fallan por 4,7, o 3,3 moviendo el punto (límite 0,5), y la segunda familia sale unas mil veces ligera. Son órdenes de magnitud, con números sorteados desde cuatro campos.
 
-@xDC325E|w290|model|O|C|Modelo DC325E|equilibrio con 47 campos hasta grado 12|27 dic|agents/opus-5.5-high/reports/relations-3.md; R8452; agents/opus-5.5-high/reports/m15-physics.md; R8627
-Abierto: la misma materia ligera que M15, pero su equilibrio pide un campo de 0,56, demasiado grande para fiarse de la cuenta.
-Código DC325ED092F7. Un primer equilibrio con 53 campos se perdió a grado 10. Las fuerzas fallan por 5,4, y por 4,4 moviendo el punto. Tiene seis parejas de quarks d que pueden romper el protón. No se han contado sus ecuaciones más largas.
+@xDC325E|w290|model|O|C|Modelo DC325E|equilibrio con 47 campos hasta grado 12|27 dic|agents/opus-5.5-high/reports/relations-3.md; R8452; agents/opus-5.5-high/reports/m15-physics.md; R8627; agents/opus-5.5-high/reports/m16.md; R8642; R8648
+Abierto: la misma materia ligera que M15, pero sus equilibrios piden campos de 0,45 o más, demasiado grandes para fiarse de la cuenta.
+Código DC325ED092F7. Un primer equilibrio con 53 campos se perdió a grado 10, y una búsqueda corta con campos menores no dio ninguno. Las fuerzas fallan por 5,4, y por 4,4 moviendo el punto. Tiene seis parejas de quarks d que pueden romper el protón. Contadas todas sus ecuaciones, le sobra una dirección.
+
+@fuerzaprot|relacion|condition|S|M|Lo que ata las fuerzas con la vida del protón|seis desigualdades; 803 modelos sin ninguna violación|27 dic|agents/opus-5.5-high/reports/triangle.md; R8660-R8671
+Resultado con condiciones, no inevitable: para que las fuerzas se junten, las parejas de quarks d tienen que ser ligeras, y son las únicas que rompen el protón con un solo intercambio.
+La suma de los logaritmos de cuánto se aligeran debe llegar a 25,6, o a 45,8 si hay además una pareja Q ligera. Vale a primer orden, con supercompañeras a 3 TeV y sin otras parejas que ayuden. La salida es una pareja Q hacia 7·10¹³ GeV y un octeto de color hacia 4·10¹⁴: seis modelos nuestros tienen las dos piezas. Puntos de M1 y M3 con masas elegidas demuestran que la relación se puede esquivar. La idea central ya se conocía (Hisano, Murayama y Yanagida, 1992).
+
+@dacoplo|x3D9BBD|condition|S|C|Cuánto se acoplan las parejas d pesadas de M15|un cúbico por tipo; cociente 1 con la masa que comparte campo|27 dic|agents/opus-5.5-high/reports/d-couplings.md; R8680-R8687
+Resultado: el acoplo peligroso es de orden uno, no pequeño como la masa de los quarks ligeros. Lo habíamos supuesto mal.
+Solo dos de las cinco parejas peligrosas llegan a la materia ligera casi sin freno. Si pesan más de 4·10¹⁴ y 1,3·10¹⁵ GeV y las otras cuatro rondan 7·10¹³, las fuerzas cierran con compañeras a 10 TeV. Los tamaños directos son exactos; qué campo es cada quark y las masas necesarias son estimaciones. Ningún equilibrio cumple todavía esas condiciones.
+
+@x774B35|w290|model|O|C|Modelo 774B35|21 equilibrios aproximados; 37 de 41 ecuaciones|27 dic|agents/opus-5.5-high/reports/m16.md; R8642; R8646; R8649-R8651
+Abierto: da el mejor punto con el protón a salvo, pero las fuerzas fallan por 1,37 y harían falta unas décimas.
+Sus dos parejas d inofensivas pesan demasiado para ayudar a las fuerzas. La segunda familia sale demasiado pesada y los neutrinos, entre 25 y 70 veces ligeros. Faltan cuatro ecuaciones por resolver, y la serie de términos no se apaga al alargarla. Los números altos son sorteados.
+
+@xA28750|w290|model|A|C|Modelo M17|18 parejas de más; dos ecuaciones más que incógnitas|25–27 dic|agents/opus-5.5-high/reports/m16.md; R8642; agents/opus-5.5-high/reports/d-couplings.md; R8689; agents/opus-5.5-high/reports/local-wide2-filters.md
+Apartado por una cuenta, no por una prueba: tiene dos ecuaciones más que incógnitas con todos los campos permitidos encendidos.
+Código A2875013B181, sin terminación; hasta el 27 de diciembre se le llamó a veces M9, que es otro. Por estructura es el más seguro: ninguna pareja d pesada abre la vía del protón hacia un kaón, a ningún grado. Los equilibrios hallados dejan siete ecuaciones fuera. La búsqueda con campos apagados se paró sin decidir.
+
+@ceros38|k19|vacuum|A|C|Fuerzas y protón en un mismo punto: 38 equilibrios aproximados|18 con el protón a salvo; ninguno junta las fuerzas|27 dic|agents/opus-5.5-high/reports/m16.md; R8646-R8649
+Apartados: con el protón a salvo el mejor falla por 1,37 en las fuerzas; sin mirarlo, por 0,81. Hacen falta unas décimas.
+Son de cinco modelos: 774B35, M15, M17, D5399B y B33DCE. Energía cortada a grado 9 o 10 y números altos sorteados. Los siete de M15 cumplen a ese grado sus 28 ecuaciones, que antes estaban a medias. Son búsquedas locales: no prueban que no se pueda.
+
+@pesadas|fuerzaprot|condition|O|E|Supercompañeras muy pesadas, hacia 10⁸ GeV|15 modelos: fallo de 1,7 a 4,7 a 3 TeV y menos de 0,5 a 10⁸ GeV|27 dic|agents/opus-5.5-high/reports/m16.md; R8644; R8645
+Abierto, como indicio: las fuerzas las prefieren si las parejas de más pesan al menos una centésima de la escala de la cuerda.
+Se pierde la explicación habitual de por qué el Higgs es ligero. Se frenan las vías del protón que pasan por ellas y se entiende que no se hayan visto. Está hecho con masas libres, solo con las cargas. Si algunas parejas inofensivas pueden pesar menos, M15 cierra también a 10 TeV, así que la preferencia no es firme.

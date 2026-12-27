@@ -1,0 +1,128 @@
+[
+{
+"point": "zero 1",
+"stored": {
+"d of class 0: Q L and u d: p to e pi0": 1.5e+35,
+"d of class 0: Q L and u d: p to nu K": 4.3e+30,
+"db of class 0: Q Q and u e: p to e pi0": 9.7e+45
+},
+"power": {
+"d of class 0: Q L and u d: p to e pi0": 3.9e+33,
+"d of class 0: Q L and u d: p to nu K": 1.1e+29,
+"db of class 0: Q Q and u e: p to e pi0": 2.5e+44
+},
+"exact": {
+"d of class 0: Q L and u d: p to e pi0": 6.7e+33,
+"d of class 0: Q L and u d: p to nu K": 5.7e+29,
+"db of class 0: Q Q and u e: p to e pi0": 3.1e+44
+}
+},
+{
+"point": "zero 2",
+"stored": {
+"d of class 0: Q L and u d: p to e pi0": 3.2e+35,
+"d of class 0: Q L and u d: p to nu K": 2.9e+30,
+"db of class 0: Q Q and u e: p to e pi0": 7.2e+45
+},
+"power": {
+"d of class 0: Q L and u d: p to e pi0": 8.1e+33,
+"d of class 0: Q L and u d: p to nu K": 7.4e+28,
+"db of class 0: Q Q and u e: p to e pi0": 1.8e+44
+},
+"exact": {
+"d of class 0: Q L and u d: p to e pi0": 6.3e+33,
+"d of class 0: Q L and u d: p to nu K": 3.6e+29,
+"db of class 0: Q Q and u e: p to e pi0": 2.3e+44
+}
+},
+{
+"point": "zero 3",
+"stored": {
+"d of class 0: Q L and u d: p to e pi0": 2.2e+34,
+"d of class 0: Q L and u d: p to nu K": 1.5e+33,
+"db of class 0: Q Q and u e: p to e pi0": 1.6e+43
+},
+"power": {
+"d of class 0: Q L and u d: p to e pi0": 5.7e+32,
+"d of class 0: Q L and u d: p to nu K": 3.7e+31,
+"db of class 0: Q Q and u e: p to e pi0": 4.1e+41
+},
+"exact": {
+"d of class 0: Q L and u d: p to e pi0": 4.1e+33,
+"d of class 0: Q L and u d: p to nu K": 1e+32,
+"db of class 0: Q Q and u e: p to e pi0": 1e+43
+}
+},
+{
+"point": "moved to the forces 1",
+"stored": {
+"d of class 0: Q L and u d: p to e pi0": 4.7e+26,
+"d of class 0: Q L and u d: p to nu K": 1.6e+24,
+"db of class 0: Q Q and u e: p to e pi0": 9.8e+40
+},
+"power": {
+"d of class 0: Q L and u d: p to e pi0": 1.2e+25,
+"d of class 0: Q L and u d: p to nu K": 4.1e+22,
+"db of class 0: Q Q and u e: p to e pi0": 2.5e+39
+},
+"exact": {
+"d of class 0: Q L and u d: p to e pi0": 6.2e+24,
+"d of class 0: Q L and u d: p to nu K": 1e+22,
+"db of class 0: Q Q and u e: p to e pi0": 2e+39
+}
+},
+{
+"point": "moved to the forces 2",
+"stored": {
+"d of class 0: Q L and u d: p to e pi0": 1.7e+34,
+"d of class 0: Q L and u d: p to nu K": 8.4e+31,
+"db of class 0: Q Q and u e: p to e pi0": 5.1e+38
+},
+"power": {
+"d of class 0: Q L and u d: p to e pi0": 4.5e+32,
+"d of class 0: Q L and u d: p to nu K": 2.2e+30,
+"db of class 0: Q Q and u e: p to e pi0": 1.3e+37
+},
+"exact": {
+"d of class 0: Q L and u d: p to e pi0": 5.5e+32,
+"d of class 0: Q L and u d: p to nu K": 2.2e+30,
+"db of class 0: Q Q and u e: p to e pi0": 9.9e+36
+}
+},
+{
+"point": "moved to the forces 3",
+"stored": {
+"d of class 0: Q L and u d: p to e pi0": 4.7e+21,
+"d of class 0: Q L and u d: p to nu K": 7.1e+20,
+"db of class 0: Q Q and u e: p to e pi0": 1.8e+36
+},
+"power": {
+"d of class 0: Q L and u d: p to e pi0": 1.2e+20,
+"d of class 0: Q L and u d: p to nu K": 1.8e+19,
+"db of class 0: Q Q and u e: p to e pi0": 4.6e+34
+},
+"exact": {
+"d of class 0: Q L and u d: p to e pi0": 1.2e+21,
+"d of class 0: Q L and u d: p to nu K": 5.3e+19,
+"db of class 0: Q Q and u e: p to e pi0": 7.4e+34
+}
+},
+{
+"point": "moved to the forces 4",
+"stored": {
+"d of class 0: Q L and u d: p to e pi0": 6.4e+21,
+"d of class 0: Q L and u d: p to nu K": 1.4e+22,
+"db of class 0: Q Q and u e: p to e pi0": 5.4e+43
+},
+"power": {
+"d of class 0: Q L and u d: p to e pi0": 1.6e+20,
+"d of class 0: Q L and u d: p to nu K": 3.5e+20,
+"db of class 0: Q Q and u e: p to e pi0": 1.4e+42
+},
+"exact": {
+"d of class 0: Q L and u d: p to e pi0": 4.5e+20,
+"d of class 0: Q L and u d: p to nu K": 1.2e+21,
+"db of class 0: Q Q and u e: p to e pi0": 1.5e+42
+}
+}
+]

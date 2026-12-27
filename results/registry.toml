@@ -120,6 +120,7 @@ owner = "opus-5.5-high"
 status = "numerical"
 state = "active"
 date = "2026-12-14"
+assumptions = ["2026-12-27 (f): about moduli of untwisted currents only: charged twisted fields can still make an internal plane grow, as in T3 (R8468)"]
 evidence = [
   "tests/test_d4_rigidity.py::test_z6ii_right_twist_uses_every_sixth_root",
   "tests/test_d4_rigidity.py::test_a5xa1_is_the_z6ii_right_twist_on_e6",
@@ -26854,7 +26855,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = []
-assumptions = ["flat directions of charged fields are another matter and depend on the vacuum", "one code, one author"]
+assumptions = ["flat directions of charged fields are another matter and depend on the vacuum", "one code, one author", "2026-12-27 (f): example of that caveat in another class of models: twisted charged fields of T3 open two internal planes (R8468, R8486)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7260_r7268_hidden_condensates", "agents/opus-5.5-high/scripts/hidden_condense.py", "agents/opus-5.5-high/scripts/hidden_condense_best.py", "agents/opus-5.5-high/scripts/hidden_condense_min.py", "agents/opus-5.5-high/scripts/hidden_condense_table.py", "agents/opus-5.5-high/scripts/hidden_condense_w0.py", "agents/opus-5.5-high/scripts/hidden_condense_z4r.py", "agents/opus-5.5-high/data/hidden_condense_degree.jsonl", "agents/opus-5.5-high/data/hidden_condense_min.json", "agents/opus-5.5-high/data/hidden_condense_scan.jsonl", "agents/opus-5.5-high/data/hidden_condense_table.json", "agents/opus-5.5-high/data/hidden_condense_vacua.json", "agents/opus-5.5-high/reports/hidden-condense.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -31831,7 +31832,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R7962", "R7943"]
-assumptions = ["F = 0 is symbolic: a short hand proof (family triality against the Cartan rule, both modulo 3) and 41 lattice certificates; D = 0 and the unbroken group are NUMERICAL (60 digits, V_D = 2e-123, 12 generators, least non-zero eigenvalue 8.6e-3)", "four complex flat directions in the sector that acts; no anomalous U(1); non-perturbative effects not included", "NOTE of the integrator: the hidden SU(3) is not pure, as the report says. The chiral adjoint P_Z of R7940 has the right-moving numbers of P_i, and the same count (n_B1 + n_E2 = 0 and n_B1 + n_E2 + 2 = 1 modulo 3) forbids its mass at every degree: b = 6, not 9, and its own flat direction is not in the four. Argument by hand", "the right-moving rules are derived by hand (one of them checked with the known ratio 1/2 of the symmetric orbifold), not in Lean", "one author, unreviewed; tree level at the rational point; D = 4, the lattice, the twist, the shift, colour, weak and hypercharge are chosen", "2026-12-26 (e): P_Z confirmed massless to every degree with lattice certificates, b = 6 (R8000)"]
+assumptions = ["F = 0 is symbolic: a short hand proof (family triality against the Cartan rule, both modulo 3) and 41 lattice certificates; D = 0 and the unbroken group are NUMERICAL (60 digits, V_D = 2e-123, 12 generators, least non-zero eigenvalue 8.6e-3)", "four complex flat directions in the sector that acts; no anomalous U(1); non-perturbative effects not included", "NOTE of the integrator: the hidden SU(3) is not pure, as the report says. The chiral adjoint P_Z of R7940 has the right-moving numbers of P_i, and the same count (n_B1 + n_E2 = 0 and n_B1 + n_E2 + 2 = 1 modulo 3) forbids its mass at every degree: b = 6, not 9, and its own flat direction is not in the four. Argument by hand", "the right-moving rules are derived by hand (one of them checked with the known ratio 1/2 of the symmetric orbifold), not in Lean", "one author, unreviewed; tree level at the rational point; D = 4, the lattice, the twist, the shift, colour, weak and hypercharge are chosen", "2026-12-26 (e): P_Z confirmed massless to every degree with lattice certificates, b = 6 (R8000)", "2026-12-27 (f): the neutral E2 field changes the size of an internal plane, within bounds (R8488)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7838_r7969_stored_data_of_integration_19", "agents/opus-5.5-high/scripts/su3_7_exact.py", "agents/opus-5.5-high/scripts/su3_7_cert.py", "agents/opus-5.5-high/scripts/su3_7_supports.py", "agents/opus-5.5-high/data/su3_7_exact_vacuum.json", "agents/opus-5.5-high/reports/su3-7-vacuum.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -32631,7 +32632,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R073", "R7981"]
-assumptions = ["T1 = A3^8 #8 at k_Y = 8/3, T2 = A3^8 #8 with another shift at 11/3, T3 = A4^6 #9 at 5/3 (R1, R2, R3 in the report); exact fractions for T, net content and triples in these three", "the right-momentum rule was checked on the top of 13 of the 40 readings, all pass, T1 to T3 included", "the hypercharge breaks one simple root of the group around colour and weak (K = 1); 338 faces of 20 models were cut and K >= 2 not searched: the list is a lower bound", "allowed is not the same as different from zero: no coupling was computed", "one author, one code, unreviewed", "2026-12-26 (g): for T2 the group is the Standard Model times a hidden U(1) (R8055); the other readings have not been tested with the generic stabiliser, so their groups are lower bounds. The cubic coefficients of T1 and T2 are now computed (R8051)", "2026-12-27 (a): T3 passed the generic stabiliser: neutral vevs can leave exactly SM x SU(3) (R8070). Its exact vacuum has SM x SU(5) x SU(3) and extra massless matter (R8073); with little extra matter F = 0 is known through degree 12 only (R8075)"]
+assumptions = ["T1 = A3^8 #8 at k_Y = 8/3, T2 = A3^8 #8 with another shift at 11/3, T3 = A4^6 #9 at 5/3 (R1, R2, R3 in the report); exact fractions for T, net content and triples in these three", "the right-momentum rule was checked on the top of 13 of the 40 readings, all pass, T1 to T3 included", "the hypercharge breaks one simple root of the group around colour and weak (K = 1); 338 faces of 20 models were cut and K >= 2 not searched: the list is a lower bound", "allowed is not the same as different from zero: no coupling was computed", "one author, one code, unreviewed", "2026-12-26 (g): for T2 the group is the Standard Model times a hidden U(1) (R8055); the other readings have not been tested with the generic stabiliser, so their groups are lower bounds. The cubic coefficients of T1 and T2 are now computed (R8051)", "2026-12-27 (a): T3 passed the generic stabiliser: neutral vevs can leave exactly SM x SU(3) (R8070). Its exact vacuum has SM x SU(5) x SU(3) and extra massless matter (R8073); with little extra matter F = 0 is known through degree 12 only (R8075)", "2026-12-27 (f): \"rigid\" means no untwisted neutral modulus: in T1, T2 and T3 neutral twisted fields still open an internal plane (R8468, R8487); the other models were not tested"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7858_r8048_stored_data_of_integration_21", "agents/opus-5.5-high/scripts/t0_top_rigid.py", "agents/opus-5.5-high/scripts/t0_top_vacuum.py", "agents/opus-5.5-high/reports/t0-top.md", "agents/opus-5.5-high/data/t0_top.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -32991,7 +32992,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R8050", "R8017"]
-assumptions = ["the lattice argument (neither W nor W minus a neutral charge lies in the lattice of the set) is exact; the D = 0 point is numerical, 1.6e-60", "perturbative in the string; nothing is said about non-perturbative effects", "massless to every degree: 3 e pairs, 5 doublet pairs besides the Higgs, 2 d pairs, one (1,2)_0 pair and six singlets of charge 1/2; up and charm too", "it does not give the forces (R8056)", "not our universe as it stands", "T1 = A3^8 #8 at k_Y = 8/3, T2 = A3^8 #8 with another shift at 11/3 (R1 and R2 in t0-top.md)", "one author, one code, unreviewed", "2026-12-27 (b): from supersymmetry breaking, 2 of the 6 half-charged pairs, the (1,2)_0 pair, 1 d, 1 e and every doublet pair can get a K mass; 4 half-charged, 1 d and 2 e pairs only if neutral fields that are off here are switched on, which is another point. With its extras at 3 TeV hypercharge diverges near 2e13 GeV (R8152, R8159)"]
+assumptions = ["the lattice argument (neither W nor W minus a neutral charge lies in the lattice of the set) is exact; the D = 0 point is numerical, 1.6e-60", "perturbative in the string; nothing is said about non-perturbative effects", "massless to every degree: 3 e pairs, 5 doublet pairs besides the Higgs, 2 d pairs, one (1,2)_0 pair and six singlets of charge 1/2; up and charm too", "it does not give the forces (R8056)", "not our universe as it stands", "T1 = A3^8 #8 at k_Y = 8/3, T2 = A3^8 #8 with another shift at 11/3 (R1 and R2 in t0-top.md)", "one author, one code, unreviewed", "2026-12-27 (b): from supersymmetry breaking, 2 of the 6 half-charged pairs, the (1,2)_0 pair, 1 d, 1 e and every doublet pair can get a K mass; 4 half-charged, 1 d and 2 e pairs only if neutral fields that are off here are switched on, which is another point. With its extras at 3 TeV hypercharge diverges near 2e13 GeV (R8152, R8159)", "2026-12-27 (f): T1 is joined to D = 6 along a flat direction neutral under the Standard Model (R8487)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r8030_r8069_stored_data_of_integration_22", "agents/opus-5.5-high/scripts/t2_vacuum_scan.py", "agents/opus-5.5-high/scripts/t2_vacuum_point.py", "agents/opus-5.5-high/scripts/t2_vacuum_couplings.py", "agents/opus-5.5-high/reports/t2-vacuum.md", "agents/opus-5.5-high/data/t2_vacuum_sets.json", "agents/opus-5.5-high/data/t2_vacuum_points.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -33303,7 +33304,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R8070"]
-assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0 (R3 in t0-top.md)", "V = 5e-113 with the cubic part; the higher terms move it without removing it at small vevs (implicit function theorem); it needs five cubic coefficients different from zero", "transversality is a rank in double precision, not an interval proof", "price: every half-charged pair (24 singlet, 8 (1,2)_0, 8 triplet), 5 d and 2 doublet pairs beyond the Higgs stay massless in W; one up quark, no down quark and one lepton can weigh; the forces fail", "tree level and loops; non-perturbative effects of the unbroken SU(5) not included", "about 230 of 597 types of set covered: X is the only one found with no U(1) felt by quarks and leptons", "one author, unreviewed", "2026-12-27 (b): no longer the only one: P34, P36, P44, P29 and P53 are also certified and carry less light matter (R8121)", "2026-12-27 (c): X allows udd (2 vevs) and uude among light fields (R8165)"]
+assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0 (R3 in t0-top.md)", "V = 5e-113 with the cubic part; the higher terms move it without removing it at small vevs (implicit function theorem); it needs five cubic coefficients different from zero", "transversality is a rank in double precision, not an interval proof", "price: every half-charged pair (24 singlet, 8 (1,2)_0, 8 triplet), 5 d and 2 doublet pairs beyond the Higgs stay massless in W; one up quark, no down quark and one lepton can weigh; the forces fail", "tree level and loops; non-perturbative effects of the unbroken SU(5) not included", "about 230 of 597 types of set covered: X is the only one found with no U(1) felt by quarks and leptons", "one author, unreviewed", "2026-12-27 (b): no longer the only one: P34, P36, P44, P29 and P53 are also certified and carry less light matter (R8121)", "2026-12-27 (c): X allows udd (2 vevs) and uude among light fields (R8165)", "2026-12-27 (f): its size is not fixed: 28 of the 54 fields lie in the class that opens an internal plane towards D = 6 (R8468, R8471)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7893_r8109_stored_data_of_integration_23", "agents/opus-5.5-high/scripts/t3_vacuum_exact.py", "agents/opus-5.5-high/scripts/t3_vacuum_test.py", "agents/opus-5.5-high/reports/t3-vacuum.md", "agents/opus-5.5-high/data/t3_vacuum_table.json.gz", "agents/opus-5.5-high/data/t3_vacuum_points.json", "agents/opus-5.5-high/data/t3_vacuum_sets.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -33365,7 +33366,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R8070"]
-assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0 (R3 in t0-top.md)", "about 5e10 to 2e11 GeV by m_S; superpartners near 1e-4 GeV", "a single condensate pushes the dilaton to infinity", "one author, unreviewed"]
+assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0 (R3 in t0-top.md)", "about 5e10 to 2e11 GeV by m_S; superpartners near 1e-4 GeV", "a single condensate pushes the dilaton to infinity", "one author, unreviewed", "2026-12-27 (f): the report said that with all geometric moduli fixed the scale depends on the dilaton only: false (R8497). It depends on the size of the plane too, and that potential was not computed"]
 evidence = ["agents/opus-5.5-high/scripts/t3_vacuum_forces.py", "agents/opus-5.5-high/scripts/t3_vacuum_test.py", "agents/opus-5.5-high/reports/t3-vacuum.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -34805,7 +34806,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-27"
 depends_on = ["R8200", "R8272"]
-assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0", "couplings beyond cubic order taken of modulus one (median of 20 draws); masses in K not calculated; no string thresholds", "needs masses from K of 1e13 GeV or more", "the bottom has no mass from W there (R8275) and the forces miss by 7.5 or diverge (R8276)", "one author, one code, unreviewed"]
+assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0", "couplings beyond cubic order taken of modulus one (median of 20 draws); masses in K not calculated; no string thresholds", "needs masses from K of 1e13 GeV or more", "the bottom has no mass from W there (R8275) and the forces miss by 7.5 or diverge (R8276)", "one author, one code, unreviewed", "2026-12-27 (f): the colour ordering error of t3_proton_family.py (R8366) does not touch K masses of 1e13 GeV or more"]
 evidence = ["agents/opus-5.5-high/scripts/t3_proton_light.py", "agents/opus-5.5-high/data/t3_proton_light.json", "agents/opus-5.5-high/reports/t3-proton.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -34865,7 +34866,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-27"
 depends_on = []
-assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0", "signs from the cocycles, consistent with gauge invariance; the control finds a sign changed by hand in 38 of 40 cases", "one author, one code, unreviewed"]
+assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0", "signs from the cocycles, consistent with gauge invariance; the control finds a sign changed by hand in 38 of 40 cases", "one author, one code, unreviewed", "2026-12-27 (f): computed at the T3 point; normalisations may change along the flat directions that open an internal plane (R8481)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7876_r8276_stored_data_of_integration_26", "agents/opus-5.5-high/scripts/t3_proton_test.py", "agents/opus-5.5-high/scripts/t3_proton_cubic.py", "agents/opus-5.5-high/data/t3_proton_cubic.json", "agents/opus-5.5-high/reports/t3-proton.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -34913,7 +34914,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-27"
 depends_on = ["R8272"]
-assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0", "couplings beyond cubic order taken of modulus one (median of 20 draws); masses in K not calculated; no string thresholds", "bounds of arXiv:2010.16098 and arXiv:1408.1195", "both ways that exclude the point need at least two families, because colour makes them antisymmetric", "one author, one code, unreviewed"]
+assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0", "couplings beyond cubic order taken of modulus one (median of 20 draws); masses in K not calculated; no string thresholds", "bounds of arXiv:2010.16098 and arXiv:1408.1195", "both ways that exclude the point need at least two families, because colour makes them antisymmetric", "one author, one code, unreviewed", "2026-12-27 (f): the colour ordering error of t3_proton_family.py (R8366) does not touch K masses of 1e13 GeV or more"]
 evidence = ["agents/opus-5.5-high/scripts/t3_proton_light.py", "agents/opus-5.5-high/data/t3_proton_light.json", "agents/opus-5.5-high/data/t3_proton_dim5.json", "agents/opus-5.5-high/reports/t3-proton.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -34925,7 +34926,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-27"
 depends_on = ["R8272", "R8274"]
-assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0", "couplings beyond cubic order taken of modulus one (median of 20 draws); masses in K not calculated; no string thresholds", "at this vacuum, not a theorem; a bottom mass from K or from loops is not calculated", "one author, one code, unreviewed"]
+assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0", "couplings beyond cubic order taken of modulus one (median of 20 draws); masses in K not calculated; no string thresholds", "at this vacuum, not a theorem; a bottom mass from K or from loops is not calculated", "one author, one code, unreviewed", "2026-12-27 (f): the reason is an exact rule for a bottom from d226 or d267 (R8361); the bottom from d379 escapes it (R8362)"]
 evidence = ["agents/opus-5.5-high/scripts/t3_proton_family.py", "agents/opus-5.5-high/data/t3_proton_light.json", "agents/opus-5.5-high/reports/t3-proton.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -36034,6 +36035,606 @@ date = "2026-12-27"
 depends_on = ["R8302"]
 assumptions = ["otherwise 12 N net triplets are left over", "second author inside the same line and own code; no other model has reviewed it"]
 evidence = ["agents/opus-5.5-high/scripts/origin_review_test.py", "agents/opus-5.5-high/reports/origin-review.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8360"
+title = "In T3 every cubic Q d L is the partner of an up Yukawa; a light d with doublet part r couples to two independent doublets with the same strength r"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8270"]
+assumptions = ["read from the complete list of 992 cubic terms, exact signs included; the L of a cubic Q d L is always a doublet of Higgs type", "at the T3 point: normalisations may change along its flat directions (R8481)", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/t3_screen_test.py", "agents/opus-5.5-high/scripts/t3_screen.py", "agents/opus-5.5-high/scripts/t3_screen_rule.py", "agents/opus-5.5-high/scripts/t3_screen_point.py", "agents/opus-5.5-high/data/t3_screen_table.json", "agents/opus-5.5-high/data/t3_screen_rule.json", "agents/opus-5.5-high/data/t3_screen_points.json", "agents/opus-5.5-high/data/t3_screen_couplings.json", "agents/opus-5.5-high/reports/t3-screen.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8361"
+title = "A cubic bottom of T3 from d226 or d267 brings a cubic Q d L of equal size, reduced only to v3 / sqrt(v3^2 + |N|^2) by the bidoublet masses"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8360"]
+assumptions = ["the bottom from d379 has no such partner (R8362), so the clash of S1 (R8275) is not general in T3", "the formula with N agrees with the exact signs in three numerical cases", "at higher orders Q d L and the bottom are both allowed whenever L and Hd have the same class", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/t3_screen_test.py", "agents/opus-5.5-high/scripts/t3_screen.py", "agents/opus-5.5-high/scripts/t3_screen_rule.py", "agents/opus-5.5-high/scripts/t3_screen_point.py", "agents/opus-5.5-high/data/t3_screen_table.json", "agents/opus-5.5-high/data/t3_screen_rule.json", "agents/opus-5.5-high/data/t3_screen_points.json", "agents/opus-5.5-high/data/t3_screen_couplings.json", "agents/opus-5.5-high/reports/t3-screen.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8362"
+title = "The cubic bottom Q155 d379 L283 of T3 has no Q d L companion, but in all 45 stored sets that allow it the cubic top sits in another Q"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8360"]
+assumptions = ["the absence of a companion is symbolic; the 45 sets are a count over stored sets (numerical)", "so V_tb is zero at cubic order there; higher orders not excluded", "the 45 sets need A, B and N off, and no symmetry protects N = 0", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/t3_screen_test.py", "agents/opus-5.5-high/scripts/t3_screen.py", "agents/opus-5.5-high/scripts/t3_screen_rule.py", "agents/opus-5.5-high/scripts/t3_screen_point.py", "agents/opus-5.5-high/data/t3_screen_table.json", "agents/opus-5.5-high/data/t3_screen_rule.json", "agents/opus-5.5-high/data/t3_screen_points.json", "agents/opus-5.5-high/data/t3_screen_couplings.json", "agents/opus-5.5-high/reports/t3-screen.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8363"
+title = "Of 16605 stored sets of T3 none has a cubic top and bottom in one Q, no cubic Q d L or u d d, and F = 0 without an extra relation"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8270", "R8360"]
+assumptions = ["129 pass by classes; 84 of them fail by an exact reason (18 the neutrino vev is switched off, 48 no bottom, 18 no bottom unless four vevs obey a relation put by hand), 45 have V_tb = 0 at cubic order", "only the sets stored by earlier tasks, found with symmetries of order 2 and 3; it is not all of T3; the long lists were not kept in the repository", "choosing another light Higgs in a set is not another universe: each set counts once", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/t3_screen_test.py", "agents/opus-5.5-high/scripts/t3_screen.py", "agents/opus-5.5-high/scripts/t3_screen_rule.py", "agents/opus-5.5-high/scripts/t3_screen_point.py", "agents/opus-5.5-high/data/t3_screen_table.json", "agents/opus-5.5-high/data/t3_screen_rule.json", "agents/opus-5.5-high/data/t3_screen_points.json", "agents/opus-5.5-high/data/t3_screen_couplings.json", "agents/opus-5.5-high/reports/t3-screen.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8364"
+title = "With ordinary matter parity and cubic masses only, at least one light d of T3 is a sextet state"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8270"]
+assumptions = ["then u d d is allowed again; a mass of higher degree between D11 and a sextet d could avoid it and was not searched", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/t3_screen_test.py", "agents/opus-5.5-high/scripts/t3_screen.py", "agents/opus-5.5-high/scripts/t3_screen_rule.py", "agents/opus-5.5-high/scripts/t3_screen_point.py", "agents/opus-5.5-high/data/t3_screen_table.json", "agents/opus-5.5-high/data/t3_screen_rule.json", "agents/opus-5.5-high/data/t3_screen_points.json", "agents/opus-5.5-high/data/t3_screen_couplings.json", "agents/opus-5.5-high/reports/t3-screen.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8365"
+title = "Points GB1 and GE1 of T3 avoid the bottom rule and solve F = D = 0 to degree 7, not certified; the K mass that satisfies the proton bound removes the bottom"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8361", "R8362"]
+assumptions = ["NOT vacua: rank 23 of 33 and 13 of 28, double precision (residual below 1e-13), coefficients of degree 4 to 7 assumed", "GE1 leaves four hidden generators unbroken", "couplings above cubic order taken of modulus one, median of 20 draws of phases; one chosen K mass for every pair; no string thresholds", "forces miss by 2.1 and 2.8 at best with partners at 3 TeV, by 5 or more with the partners the proton asks for", "that the window closes in every such set is an extrapolation from three examples", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/t3_screen_test.py", "agents/opus-5.5-high/scripts/t3_screen.py", "agents/opus-5.5-high/scripts/t3_screen_rule.py", "agents/opus-5.5-high/scripts/t3_screen_point.py", "agents/opus-5.5-high/data/t3_screen_table.json", "agents/opus-5.5-high/data/t3_screen_rule.json", "agents/opus-5.5-high/data/t3_screen_points.json", "agents/opus-5.5-high/data/t3_screen_couplings.json", "agents/opus-5.5-high/reports/t3-screen.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8366"
+title = "Correction: the u d d of S1 of T3 at K masses below 1e13 GeV was overestimated by a colour ordering error"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8272"]
+assumptions = ["with K at 1e8 GeV it falls from 1.5e-3 to 8e-6; at 1e13 GeV or more the published numbers agree", "R8201, R8274 and R8275 use K masses of 1e13 GeV or more and stand; the row of the report t3-proton with K at 1e10 GeV is an upper bound", "t3_proton_family.py keeps the error, t3_screen_point.py corrects it and checks the antisymmetry", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/t3_screen_test.py", "agents/opus-5.5-high/scripts/t3_screen.py", "agents/opus-5.5-high/scripts/t3_screen_rule.py", "agents/opus-5.5-high/scripts/t3_screen_point.py", "agents/opus-5.5-high/data/t3_screen_table.json", "agents/opus-5.5-high/data/t3_screen_rule.json", "agents/opus-5.5-high/data/t3_screen_points.json", "agents/opus-5.5-high/data/t3_screen_couplings.json", "agents/opus-5.5-high/reports/t3-screen.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8367"
+title = "Point GH1 of T3 solves F = D = 0 to degree 7 with no extra u, d or e pair and every remaining pair allowed in K; u d d and Q d L in W require partners above 1.5e13 GeV"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8361"]
+assumptions = ["NOT a vacuum: rank 23 of 34, coefficients of degree 4 to 7 assumed", "couplings above cubic order taken of modulus one, median of 20 draws of phases; one chosen K mass for every pair; no string thresholds", "the cubic bottom is almost zero there (0.009 comes from higher terms) and the tau coupling is 0.99", "forces miss by 2.2 at best with partners at 3 TeV, by 5 with partners at 2e13 GeV", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/t3_screen_test.py", "agents/opus-5.5-high/scripts/t3_screen.py", "agents/opus-5.5-high/scripts/t3_screen_rule.py", "agents/opus-5.5-high/scripts/t3_screen_point.py", "agents/opus-5.5-high/data/t3_screen_table.json", "agents/opus-5.5-high/data/t3_screen_rule.json", "agents/opus-5.5-high/data/t3_screen_points.json", "agents/opus-5.5-high/data/t3_screen_couplings.json", "agents/opus-5.5-high/reports/t3-screen.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8420"
+title = "Number of commuting charged untwisted currents per right plane: T3 has 0, 0, 0 (no untwisted field at all), 551D40AD725A 0, 0, 0 (9, 9, 3 fields), SU(3)^7 3, 3, 6: the first two have no untwisted direction in which an internal plane grows"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8070"]
+assumptions = ["UNTWISTED fields only: twisted fields of T3 do make a plane grow (R8468), so T3 is not frozen; the sentence of the report that the planes of T3 cannot grow was wrong", "ranks of matrices with the full algebras; the same program gives 9 in a D = 8 control", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin4_test.py", "agents/opus-5.5-high/scripts/origin4_planes.py", "agents/opus-5.5-high/scripts/origin4_frozen8.py", "agents/opus-5.5-high/scripts/origin4_charges.py", "agents/opus-5.5-high/scripts/origin4_table.py", "agents/opus-5.5-high/reports/origin-4.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8421"
+title = "In SU(3)^7 all three planes can grow at once, up to D = 10, by untwisted fields, and none can with untwisted currents neutral under the Standard Model group (6, 6, 9 fields, c = 0)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8420", "R7926"]
+assumptions = ["growth without limit is symbolic (null vectors of an indefinite Hermitian form of rank 5 or 7)", "untwisted only; see R8488 for the twisted neutral direction", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin4_test.py", "agents/opus-5.5-high/scripts/origin4_planes.py", "agents/opus-5.5-high/scripts/origin4_frozen8.py", "agents/opus-5.5-high/scripts/origin4_charges.py", "agents/opus-5.5-high/scripts/origin4_table.py", "agents/opus-5.5-high/reports/origin-4.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8422"
+title = "A D = 8 string, E6^3 glued with a Z3 shift to SO(10)^3 x U(1)^3, has a plane frozen in the untwisted sector and matter with C violation: freezing is not special to D = 4; it has tachyons at tree level"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = []
+assumptions = ["its twisted fields were not tested as growth directions", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin4_test.py", "agents/opus-5.5-high/scripts/origin4_planes.py", "agents/opus-5.5-high/scripts/origin4_frozen8.py", "agents/opus-5.5-high/scripts/origin4_charges.py", "agents/opus-5.5-high/scripts/origin4_table.py", "agents/opus-5.5-high/reports/origin-4.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8423"
+title = "The charges of the massless states generate the whole charge lattice in 551D40AD725A and an index 3 sublattice in T3 and SU(3)^7, the triality of a hidden SU(3) that no matter field carries beyond adjoints: no gauge charge protects a string wound on an internal plane"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = []
+assumptions = ["exact in whole numbers; the decay time of a wound state is not computed", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin4_test.py", "agents/opus-5.5-high/scripts/origin4_planes.py", "agents/opus-5.5-high/scripts/origin4_frozen8.py", "agents/opus-5.5-high/scripts/origin4_charges.py", "agents/opus-5.5-high/scripts/origin4_table.py", "agents/opus-5.5-high/reports/origin-4.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8424"
+title = "The Brandenberger-Vafa count gives at most D = 4; with C violation it leaves D = 4 alone without anomaly cancellation, but it depends on a hot phase that is not controlled"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8220"]
+assumptions = ["the 1989 paper was not opened; the criticism is read in hep-th/0409162, hep-th/0409121, arXiv:0908.0955, arXiv:1212.2115 and hep-th/0204099", "our spectra do not decide it", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin4_test.py", "agents/opus-5.5-high/scripts/origin4_planes.py", "agents/opus-5.5-high/scripts/origin4_frozen8.py", "agents/opus-5.5-high/scripts/origin4_charges.py", "agents/opus-5.5-high/scripts/origin4_table.py", "agents/opus-5.5-high/reports/origin-4.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8425"
+title = "The one-loop partner of B is F^(D/2 - 1): a mass and a D term at the symmetric point appear only in D = 4, where B is dual to a scalar and its magnetic source is an instanton"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = []
+assumptions = ["special to D = 4, not a selection: nothing compares its energy with a D = 6 or 8 model", "D = 4: hep-th/9711178; D = 6: hep-th/9605184, written there for type I; source: hep-th/9412184", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin4_test.py", "agents/opus-5.5-high/scripts/origin4_planes.py", "agents/opus-5.5-high/scripts/origin4_frozen8.py", "agents/opus-5.5-high/scripts/origin4_charges.py", "agents/opus-5.5-high/scripts/origin4_table.py", "agents/opus-5.5-high/reports/origin-4.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8426"
+title = "That D term is not needed to reach the Standard Model group: T3 and SU(3)^7 have zero linear charge sum and reach it"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8425", "R8073", "R7963", "R8243"]
+assumptions = ["by vacua exact in perturbation theory, with hidden groups left; neither is our universe", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin4_test.py", "agents/opus-5.5-high/scripts/origin4_planes.py", "agents/opus-5.5-high/scripts/origin4_frozen8.py", "agents/opus-5.5-high/scripts/origin4_charges.py", "agents/opus-5.5-high/scripts/origin4_table.py", "agents/opus-5.5-high/reports/origin-4.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8427"
+title = "The internal index changes by (-1)^k under charge conjugation, k right planes; with integral N = 2 charges and a non-zero odd index k = 3 is the only case with k <= 4: D = 4 follows from the critical dimension, supersymmetry and C violation"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8226"]
+assumptions = ["R8226 in the language of the internal theory; no selection is added", "supersymmetry is imposed; without it k = 1 (D = 8) returns", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin4_test.py", "agents/opus-5.5-high/scripts/origin4_planes.py", "agents/opus-5.5-high/scripts/origin4_frozen8.py", "agents/opus-5.5-high/scripts/origin4_charges.py", "agents/opus-5.5-high/scripts/origin4_table.py", "agents/opus-5.5-high/reports/origin-4.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8428"
+title = "Charge planes = space planes + 4 has a solution in D = 10, 8, 6 and 4; it does not select D"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8228"]
+assumptions = ["one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin4_test.py", "agents/opus-5.5-high/scripts/origin4_planes.py", "agents/opus-5.5-high/scripts/origin4_frozen8.py", "agents/opus-5.5-high/scripts/origin4_charges.py", "agents/opus-5.5-high/scripts/origin4_table.py", "agents/opus-5.5-high/reports/origin-4.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8429"
+title = "The literal exchange with N = 3 in D = 8 (E6^3 permuted, no shift) has E6 at level 3 and only adjoints; with N = 1, 2, 3, 6 the rule gives D = 26, 10, 8, 4 and never matter with C violation without a shift"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R001"]
+assumptions = ["N = 3 done by hand in its simplest version; N = 6 is R7921", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin4_test.py", "agents/opus-5.5-high/scripts/origin4_planes.py", "agents/opus-5.5-high/scripts/origin4_frozen8.py", "agents/opus-5.5-high/scripts/origin4_charges.py", "agents/opus-5.5-high/scripts/origin4_table.py", "agents/opus-5.5-high/reports/origin-4.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8430"
+title = "The weakest extra principle found that selects D = 4 with the observed C violation is an upper bound D <= 4; perturbative consistency does not give it"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8220", "R8424"]
+assumptions = ["about the three mechanisms tried; it does not show that no other exists", "the bound is not derived", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin4_test.py", "agents/opus-5.5-high/scripts/origin4_planes.py", "agents/opus-5.5-high/scripts/origin4_frozen8.py", "agents/opus-5.5-high/scripts/origin4_charges.py", "agents/opus-5.5-high/scripts/origin4_table.py", "agents/opus-5.5-high/reports/origin-4.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8460"
+title = "The space side of a heterotic string in D flat dimensions is SO(D + 6) at level 1; minimal supersymmetry makes it E8, E8, E7, E6 in D = 10, 8, 6, 4"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = []
+assumptions = ["bosonic map, read in arXiv:1410.4797; the original papers were not opened", "modular matrices checked numerically to 1e-15", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin5_test.py", "agents/opus-5.5-high/scripts/origin5_two_sides.py", "agents/opus-5.5-high/scripts/origin5_grow.py", "agents/opus-5.5-high/reports/origin-5.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8461"
+title = "Handed matter with C violation and complex representations of SO(D + 6) are the same statement, CPT; with supersymmetry the equivalence holds for D = 4 to 10 and fails in D = 2: a rewriting, not a selection"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8460"]
+assumptions = ["one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin5_test.py", "agents/opus-5.5-high/scripts/origin5_two_sides.py", "agents/opus-5.5-high/scripts/origin5_grow.py", "agents/opus-5.5-high/reports/origin-5.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8462"
+title = "Left-right copies (standard embedding) exist in D = 8, 6 and 4; the D = 8 one has SO(14) x U(1) x E8, four net 64 with C violation, and tachyons: the exchange of the two sides does not fix D"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8460"]
+assumptions = ["one example of order 3 in each D; tachyons not shown to be forced", "about copies of the algebra; another common object is not excluded", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin5_test.py", "agents/opus-5.5-high/scripts/origin5_two_sides.py", "agents/opus-5.5-high/scripts/origin5_grow.py", "agents/opus-5.5-high/reports/origin-5.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8463"
+title = "In a left-right copy the first odd charge sum of the matter has degree D/2 + 3; a Standard Model family has 5, so given the copy D = 4 and SO(10) are one fact, not two"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8460", "R8342"]
+assumptions = ["the copy is imposed and our models do not satisfy it (R8464); D = 4 already followed from the same data without it", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin5_test.py", "agents/opus-5.5-high/scripts/origin5_two_sides.py", "agents/opus-5.5-high/scripts/origin5_grow.py", "agents/opus-5.5-high/reports/origin-5.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8464"
+title = "The left algebras of 551D40AD725A, T3 and SU(3)^7 contain no SO(10) at level 1 and their parent lattices no E8: none is a copy"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8460"]
+assumptions = ["one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin5_test.py", "agents/opus-5.5-high/scripts/origin5_two_sides.py", "agents/opus-5.5-high/scripts/origin5_grow.py", "agents/opus-5.5-high/reports/origin-5.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8465"
+title = "The space algebra has level 1, so colour or weak force at level 2 cannot come from a broken copy"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8460", "R5032"]
+assumptions = ["one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin5_test.py", "agents/opus-5.5-high/scripts/origin5_two_sides.py", "agents/opus-5.5-high/scripts/origin5_grow.py", "agents/opus-5.5-high/reports/origin-5.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8466"
+title = "With integral charges the index of the common object is 0 in D = 8, 0 or 24 in D = 6 and free in D = 4"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "literature"
+state = "active"
+date = "2026-12-27"
+depends_on = []
+assumptions = ["elliptic genus of a (2,2) theory; hep-th/9306096 sections 5.1 to 5.3 and math/9906190 examples 1.3 and 1.5"]
+evidence = ["arXiv:hep-th/9306096", "arXiv:math/9906190", "tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin5_test.py", "agents/opus-5.5-high/scripts/origin5_two_sides.py", "agents/opus-5.5-high/scripts/origin5_grow.py", "agents/opus-5.5-high/reports/origin-5.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8467"
+title = "Half the Euler number of the (2,2) model (1, 16E, 16E, 16E) is 27, 9 and 3 after zero, one and two order 3 quotients"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = []
+assumptions = ["a known model (arXiv:0910.1526, arXiv:1003.6075); the number of quotients is chosen, so three is not derived", "orbifold Euler formula; the spectrum was not computed", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin5_test.py", "agents/opus-5.5-high/scripts/origin5_two_sides.py", "agents/opus-5.5-high/scripts/origin5_grow.py", "agents/opus-5.5-high/reports/origin-5.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8468"
+title = "Twisted fields of T3 make an internal plane grow: 6 commuting directions neutral under the Standard Model in one class of sector 3 (44 fields), exact to all orders"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8070"]
+assumptions = ["F = D = 0 to all perturbative orders is symbolic given the table of charges", "directions with a single right part per plane only", "own code of a second task of the same line (R8480), same input data as the first; no other model has reviewed it"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin5_test.py", "agents/opus-5.5-high/scripts/origin5_two_sides.py", "agents/opus-5.5-high/scripts/origin5_grow.py", "agents/opus-5.5-high/reports/origin-5.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8469"
+title = "That direction reaches infinite volume, a D = 6 limit, with the Standard Model group unbroken: T3 is not isolated from higher dimensions"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8468"]
+assumptions = ["perturbative; symbolic given the numerical table of charges", "own code of a second task of the same line (R8480), same input data as the first; no other model has reviewed it"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin5_test.py", "agents/opus-5.5-high/scripts/origin5_two_sides.py", "agents/opus-5.5-high/scripts/origin5_grow.py", "agents/opus-5.5-high/reports/origin-5.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8470"
+title = "A second plane opens at the same time (six pairs of sector 3 and a triple of sector 2), still neutral under the Standard Model"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8468"]
+assumptions = ["its infinite limit is R8486", "own code of a second task of the same line (R8480), same input data as the first; no other model has reviewed it"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin5_test.py", "agents/opus-5.5-high/scripts/origin5_two_sides.py", "agents/opus-5.5-high/scripts/origin5_grow.py", "agents/opus-5.5-high/reports/origin-5.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8471"
+title = "28 of the 54 fields of the exact vacuum X lie in that class and contain the six commuting pairs"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8468", "R8073"]
+assumptions = ["X is joined to the flat direction at least through the symmetric point, by a numerical shrinking of its vevs; the size of the plane at X is not known", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin5_test.py", "agents/opus-5.5-high/scripts/origin5_two_sides.py", "agents/opus-5.5-high/scripts/origin5_grow.py", "agents/opus-5.5-high/reports/origin-5.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8472"
+title = "With that plane large one quark doublet of T3 lives in the bulk and two at the fixed points, with all half-charged singlets"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8469"]
+assumptions = ["net of mirrors u^c splits in the same way", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin5_test.py", "agents/opus-5.5-high/scripts/origin5_two_sides.py", "agents/opus-5.5-high/scripts/origin5_grow.py", "agents/opus-5.5-high/reports/origin-5.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8480"
+title = "Independent code confirms the T3 flat direction: six mutually orthogonal neutral pairs, no root between them, null vectors neutral under the Standard Model"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8468"]
+assumptions = ["second code of the same line on the SAME input data (charges and roots of the model)", "no other model has reviewed it"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin6_test.py", "agents/opus-5.5-high/scripts/origin6_lattice.py", "agents/opus-5.5-high/scripts/origin6_limit.py", "agents/opus-5.5-high/scripts/origin6_reading.py", "agents/opus-5.5-high/scripts/origin6_other_models.py", "agents/opus-5.5-high/data/origin6_limits.json", "agents/opus-5.5-high/data/origin6_sm_t1_t2.json", "agents/opus-5.5-high/reports/origin-6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8481"
+title = "The direction is a boost of the charge lattice, an exact family of N = 1 vacua: F = D = 0 to all orders of perturbation theory"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8480"]
+assumptions = ["given the numerical data of R8480; non-perturbative effects not included", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin6_test.py", "agents/opus-5.5-high/scripts/origin6_lattice.py", "agents/opus-5.5-high/scripts/origin6_limit.py", "agents/opus-5.5-high/scripts/origin6_reading.py", "agents/opus-5.5-high/scripts/origin6_other_models.py", "agents/opus-5.5-high/data/origin6_limits.json", "agents/opus-5.5-high/data/origin6_sm_t1_t2.json", "agents/opus-5.5-high/reports/origin-6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8482"
+title = "The D = 6 limits of T3 found by sampling have 10 gauge groups of rank 20 and 20 Standard Model embeddings, all with n_H - n_V = 244 and factorised quartic anomaly"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8480"]
+assumptions = ["330 starts, the rarest limit seen 7 times: a sample, not a proof that the list is complete", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin6_test.py", "agents/opus-5.5-high/scripts/origin6_lattice.py", "agents/opus-5.5-high/scripts/origin6_limit.py", "agents/opus-5.5-high/scripts/origin6_reading.py", "agents/opus-5.5-high/scripts/origin6_other_models.py", "agents/opus-5.5-high/data/origin6_limits.json", "agents/opus-5.5-high/data/origin6_sm_t1_t2.json", "agents/opus-5.5-high/reports/origin-6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8483"
+title = "The matter at the four fixed points adds up to the twisted fields of T3 and the D = 4 anomaly cancels at each point with a quarter of the bulk"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8482"]
+assumptions = ["local Green-Schwarz terms used", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin6_test.py", "agents/opus-5.5-high/scripts/origin6_lattice.py", "agents/opus-5.5-high/scripts/origin6_limit.py", "agents/opus-5.5-high/scripts/origin6_reading.py", "agents/opus-5.5-high/scripts/origin6_other_models.py", "agents/opus-5.5-high/data/origin6_limits.json", "agents/opus-5.5-high/data/origin6_sm_t1_t2.json", "agents/opus-5.5-high/reports/origin-6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8484"
+title = "Three is not forced by the D = 6 theory: other Wilson lines with the same local points pass the local anomaly test with N = 0, 1, 2, 5, 6, 10 or 12"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8483"]
+assumptions = ["NOT built as complete models: only the local anomalies are tested", "within T3, with its Wilson lines imposed, the sum is always 3", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin6_test.py", "agents/opus-5.5-high/scripts/origin6_lattice.py", "agents/opus-5.5-high/scripts/origin6_limit.py", "agents/opus-5.5-high/scripts/origin6_reading.py", "agents/opus-5.5-high/scripts/origin6_other_models.py", "agents/opus-5.5-high/data/origin6_limits.json", "agents/opus-5.5-high/data/origin6_sm_t1_t2.json", "agents/opus-5.5-high/reports/origin-6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8485"
+title = "The D = 6 global anomaly is met by every one of these limits and does not constrain the net number of families"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8482", "R8388"]
+assumptions = ["12 + 6n is a multiple of 6 for every n; it counts bulk fields of both hands. The multiples of three of hep-ph/0102010 need families already handed in D = 6", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin6_test.py", "agents/opus-5.5-high/scripts/origin6_lattice.py", "agents/opus-5.5-high/scripts/origin6_limit.py", "agents/opus-5.5-high/scripts/origin6_reading.py", "agents/opus-5.5-high/scripts/origin6_other_models.py", "agents/opus-5.5-high/data/origin6_limits.json", "agents/opus-5.5-high/data/origin6_sm_t1_t2.json", "agents/opus-5.5-high/reports/origin-6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8486"
+title = "Two planes of T3 open together, to D = 8 with SO(20) x E7 x U(1), 16 supercharges and no families"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8470", "R8480"]
+assumptions = ["the Standard Model group stays unbroken on the way; no third plane by this method", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin6_test.py", "agents/opus-5.5-high/scripts/origin6_lattice.py", "agents/opus-5.5-high/scripts/origin6_limit.py", "agents/opus-5.5-high/scripts/origin6_reading.py", "agents/opus-5.5-high/scripts/origin6_other_models.py", "agents/opus-5.5-high/data/origin6_limits.json", "agents/opus-5.5-high/data/origin6_sm_t1_t2.json", "agents/opus-5.5-high/reports/origin-6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8487"
+title = "T1 and T2 have Standard Model neutral directions to D = 6, one plane at a time"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8050"]
+assumptions = ["11 limits of T1 and 2 of T2 found, all with 244 and families adding to 3; a shorter sample than in T3", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin6_test.py", "agents/opus-5.5-high/scripts/origin6_lattice.py", "agents/opus-5.5-high/scripts/origin6_limit.py", "agents/opus-5.5-high/scripts/origin6_reading.py", "agents/opus-5.5-high/scripts/origin6_other_models.py", "agents/opus-5.5-high/data/origin6_limits.json", "agents/opus-5.5-high/data/origin6_sm_t1_t2.json", "agents/opus-5.5-high/reports/origin-6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8488"
+title = "In SU(3)^7 the neutral E2 direction changes the size of a plane but never decompactifies it: 2N(a) = N(b) has no solution"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R7963"]
+assumptions = ["this direction only; the fields P are open (R8489)", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin6_test.py", "agents/opus-5.5-high/scripts/origin6_lattice.py", "agents/opus-5.5-high/scripts/origin6_limit.py", "agents/opus-5.5-high/scripts/origin6_reading.py", "agents/opus-5.5-high/scripts/origin6_other_models.py", "agents/opus-5.5-high/data/origin6_limits.json", "agents/opus-5.5-high/data/origin6_sm_t1_t2.json", "agents/opus-5.5-high/reports/origin-6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8489"
+title = "Open: whether the neutral twist-type directions of 551D40AD725A (sector 3) and SU(3)^7 (fields P) make a plane grow"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "conjecture"
+state = "active"
+date = "2026-12-27"
+depends_on = []
+assumptions = ["F = D = 0 holds along them, but the method does not say which geometry they open; no claim that 551D40AD725A is isolated", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin6_test.py", "agents/opus-5.5-high/scripts/origin6_lattice.py", "agents/opus-5.5-high/scripts/origin6_limit.py", "agents/opus-5.5-high/scripts/origin6_reading.py", "agents/opus-5.5-high/scripts/origin6_other_models.py", "agents/opus-5.5-high/data/origin6_limits.json", "agents/opus-5.5-high/data/origin6_sm_t1_t2.json", "agents/opus-5.5-high/reports/origin-6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8490"
+title = "One complete net family in the bulk and two at fixed points occurs in T3 and not in T1 or T2"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8472", "R8482", "R8487"]
+assumptions = ["over the limits found; how families are shared among the points depends on the limit", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin6_test.py", "agents/opus-5.5-high/scripts/origin6_lattice.py", "agents/opus-5.5-high/scripts/origin6_limit.py", "agents/opus-5.5-high/scripts/origin6_reading.py", "agents/opus-5.5-high/scripts/origin6_other_models.py", "agents/opus-5.5-high/data/origin6_limits.json", "agents/opus-5.5-high/data/origin6_sm_t1_t2.json", "agents/opus-5.5-high/reports/origin-6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8491"
+title = "In T3 only the bulk up antiquark has a cubic coupling, and bulk and fixed-point cubic couplings scale alike with the plane size"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8270", "R8472"]
+assumptions = ["a parity of the number of fixed-point fields; cubic order; the size of the plane does not make the top heavy", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin6_test.py", "agents/opus-5.5-high/scripts/origin6_lattice.py", "agents/opus-5.5-high/scripts/origin6_limit.py", "agents/opus-5.5-high/scripts/origin6_reading.py", "agents/opus-5.5-high/scripts/origin6_other_models.py", "agents/opus-5.5-high/data/origin6_limits.json", "agents/opus-5.5-high/data/origin6_sm_t1_t2.json", "agents/opus-5.5-high/reports/origin-6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8492"
+title = "With bulk vevs only, the third family does not mix or one up quark is massless; mixing needs an odd number of fixed-point vevs"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8491"]
+assumptions = ["no number is predicted for V_cb or V_ub", "the known vacua already switch on 15 to 26 fixed-point fields, so the suppression is not guaranteed there", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin6_test.py", "agents/opus-5.5-high/scripts/origin6_lattice.py", "agents/opus-5.5-high/scripts/origin6_limit.py", "agents/opus-5.5-high/scripts/origin6_reading.py", "agents/opus-5.5-high/scripts/origin6_other_models.py", "agents/opus-5.5-high/data/origin6_limits.json", "agents/opus-5.5-high/data/origin6_sm_t1_t2.json", "agents/opus-5.5-high/reports/origin-6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8493"
+title = "Weak coupling keeps the plane within a few string lengths, so it does not lower unification to 2e16 GeV"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8482"]
+assumptions = ["order of magnitude: R M_s up to about 5, 1/R above about 1e17 GeV; power running as in hep-ph/9806292", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin6_test.py", "agents/opus-5.5-high/scripts/origin6_lattice.py", "agents/opus-5.5-high/scripts/origin6_limit.py", "agents/opus-5.5-high/scripts/origin6_reading.py", "agents/opus-5.5-high/scripts/origin6_other_models.py", "agents/opus-5.5-high/data/origin6_limits.json", "agents/opus-5.5-high/data/origin6_sm_t1_t2.json", "agents/opus-5.5-high/reports/origin-6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8494"
+title = "The power running coefficient is equal for the three forces in 5 of the 20 embeddings"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8482"]
+assumptions = ["one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin6_test.py", "agents/opus-5.5-high/scripts/origin6_lattice.py", "agents/opus-5.5-high/scripts/origin6_limit.py", "agents/opus-5.5-high/scripts/origin6_reading.py", "agents/opus-5.5-high/scripts/origin6_other_models.py", "agents/opus-5.5-high/data/origin6_limits.json", "agents/opus-5.5-high/data/origin6_sm_t1_t2.json", "agents/opus-5.5-high/reports/origin-6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8495"
+title = "Proton decay by gauge bosons allows 1/R down to about 5e15 GeV"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-27"
+depends_on = []
+assumptions = ["bound of arXiv:2010.16098; order of magnitude; dimension 5 operators change by factors of order one only", "one author, one code, unreviewed"]
+evidence = ["arXiv:2010.16098", "tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin6_test.py", "agents/opus-5.5-high/scripts/origin6_lattice.py", "agents/opus-5.5-high/scripts/origin6_limit.py", "agents/opus-5.5-high/scripts/origin6_reading.py", "agents/opus-5.5-high/scripts/origin6_other_models.py", "agents/opus-5.5-high/data/origin6_limits.json", "agents/opus-5.5-high/data/origin6_sm_t1_t2.json", "agents/opus-5.5-high/reports/origin-6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8496"
+title = "Nothing perturbative fixes the size of the T3 plane: D = 4 is a choice of the point"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8481", "R8486"]
+assumptions = ["condensates of the hidden SU(5) and SU(3) depend on the size and were not computed", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin6_test.py", "agents/opus-5.5-high/scripts/origin6_lattice.py", "agents/opus-5.5-high/scripts/origin6_limit.py", "agents/opus-5.5-high/scripts/origin6_reading.py", "agents/opus-5.5-high/scripts/origin6_other_models.py", "agents/opus-5.5-high/data/origin6_limits.json", "agents/opus-5.5-high/data/origin6_sm_t1_t2.json", "agents/opus-5.5-high/reports/origin-6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8497"
+title = "Correction: the statement that all geometric moduli of T3 are fixed is false"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8480", "R8486"]
+assumptions = ["the sizes of two planes are free; corrects section 6 of the report t3-vacuum, where the sentence was", "own code of a second task of the same line (R8480), same input data as the first; no other model has reviewed it"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8360_r8497_stored_data_of_integration_28", "agents/opus-5.5-high/scripts/origin6_test.py", "agents/opus-5.5-high/scripts/origin6_lattice.py", "agents/opus-5.5-high/scripts/origin6_limit.py", "agents/opus-5.5-high/scripts/origin6_reading.py", "agents/opus-5.5-high/scripts/origin6_other_models.py", "agents/opus-5.5-high/data/origin6_limits.json", "agents/opus-5.5-high/data/origin6_sm_t1_t2.json", "agents/opus-5.5-high/reports/origin-6.md", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R5032"

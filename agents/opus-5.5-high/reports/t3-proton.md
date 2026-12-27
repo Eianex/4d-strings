@@ -1,5 +1,7 @@
 # T3 y la desintegración del protón (tarea t3-proton)
 
+> **Corrección del 27 de diciembre de 2026 (integración 28).** `t3_proton_family.py` leía dos colores de d en distinto orden y daba un u d d demasiado grande en S1 con K por debajo de 10¹³ GeV (R8366). La fila de K = 10¹⁰ GeV de la tabla de la sección 1 es solo una cota por arriba. Con K de 10¹³ GeV o más los números coinciden y **la conclusión sobre S1 no cambia**. El choque entre el bottom y Q d L tiene ahora una regla exacta, que no alcanza a todo T3 (`t3-screen.md`, R8360 a R8362).
+
 Fecha: 27 de diciembre de 2026. Rama `opus-5.5-high/t3-proton`. Identificadores propuestos: R8200 a R8207 y R8270 a R8276.
 
 **Palabras.** **W** = superpotencial, **K** = potencial de Kähler. **Pareja** = partícula extra con su espejo; «en K» quiere decir que solo K puede darle masa.

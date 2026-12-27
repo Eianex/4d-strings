@@ -4,7 +4,9 @@
 Mass matrix d x D (12 x 9), L x H, u, e: one-vev entries exact (t3_proton_cubic.py); the others = largest product of vevs that completes them (t3_proton_size.py), modulus one, random phase; K entries =
 M_K * (median vev)^(fewest vevs and conjugate vevs), random phase, M_K chosen.  Family = exact left null space (three vectors), so the competition between W with ten vevs and K is solved, not assumed.
 Couplings: cubic exact, higher ones as the other masses.  Then the products through a family squark (dimension 4 twice), through the heavy d scalars (dimension 6) and the heavy d fermions (dimension 5).
-All sizes are norms over flavours, so upper estimates.  Run: python FILE LIGHT.json OUT.json NAME [START]
+All sizes are norms over flavours, so upper estimates.
+KNOWN ERROR (R8366): colours 2 and 3 of d are listed in different order, which adds a false u d d at K masses below 1e13 GeV; use t3_screen_point.py.
+Run: python FILE LIGHT.json OUT.json NAME [START]
 """
 
 import itertools

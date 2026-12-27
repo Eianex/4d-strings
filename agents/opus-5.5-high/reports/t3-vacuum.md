@@ -1,5 +1,7 @@
 # t3-vacuum: T3, el modelo con k_Y = 5/3
 
+> **Corrección del 27 de diciembre de 2026 (integración 28).** La frase de la sección 6 «todos los módulos geométricos fijos» es **falsa** (R8497). T3 no tiene campos sin girar que cambien el espacio interno, pero sus campos girados abren dos planos internos sin tocar el Modelo Estándar, hasta D = 6 y D = 8. X está en ese mismo espacio de vacíos (R8471). Ver `origin-5.md` y `origin-6.md`.
+
 > **Corrección del 27 de diciembre de 2026 (integración 25).** El programa usaba una raíz equivocada del color y contaba siempre cero en uᶜdᶜdᶜ y uᶜuᶜdᶜeᶜ. Con la buena, **los dos están permitidos** en el conjunto de A y también en X (uᶜdᶜdᶜ con 2 vevs). Cae la comprobación 6: X garantiza dos de trece y A una y media de otra. Ver `t3-small.md` (R8165).
 
 > **Nota del 27 de diciembre de 2026 (integración 24).** El punto A deja de cumplir F = 0 a grado 13, con 38 direcciones para 38 condiciones, y su fallo de fuerzas a dos lazos es 1,08 y no 0,86. X ya no es el único vacío exacto útil. Ver `t3-point-a.md` (R8120 a R8129) y `k-masses.md` (R8150 a R8159).
@@ -131,7 +133,7 @@ k = (5/3, 1, 1). La tabla da el fallo en 1/α; entre paréntesis, cuántas masas
 ## 6. El SU(3) oculto (R8078, numerical y heuristic)
 
 No lo siente ningún campo: es un SU(3) puro, b = 3N = 9 con su gaugino. Arranca con el mismo 1/α ≈ 22,7 a 4·10¹⁷ GeV y se hace fuerte en Λ = M e^(−2π/9α) ≈ **9·10¹⁰ GeV** (de 5·10¹⁰ a 2·10¹¹ según m_S).
-Su condensado rompería la supersimetría, por gravedad, con masas Λ³/M_P² ≈ **10⁻⁴ GeV**: unos siete órdenes por debajo del TeV. Con T = 0 y todos los módulos geométricos fijos, solo depende del dilatón, y un único condensado lo empuja al
+Su condensado rompería la supersimetría, por gravedad, con masas Λ³/M_P² ≈ **10⁻⁴ GeV**: unos siete órdenes por debajo del TeV. Con T = 0 depende del dilatón y del tamaño de los planos internos, que no está fijado (*corregido, R8497; antes decía «todos los módulos geométricos fijos, solo depende del dilatón»*), y un único condensado lo empuja al
 infinito. Así que **no basta para dar masa a los compañeros**; para 1 TeV haría falta 1/α ≈ 14. En X el SU(5), b = 15 si su materia neutra pesa, sería fuerte a Λ ≈ M e^(−2π/15α), unos 3·10¹³ GeV con el mismo 1/α:
 eso sí cae en la escala de 1 a 10 TeV. Es una idea a comprobar, porque la materia del SU(5) baja b y no he calculado cuánta pesa.
 

@@ -4130,3 +4130,40 @@ def test_r8280_r8390_stored_data_of_integration_27(capsys):
         state[fall] += f'state = "{fall}"' in block
     assert state == {"retracted": 1, "superseded": 1}
     capsys.readouterr()
+
+
+def test_r8360_r8497_stored_data_of_integration_28(capsys):
+    """Origin of D = 4 (three mechanisms, copies, limits of T3) and the screen of T3."""
+    import inspect
+    from pathlib import Path
+
+    _program()
+    import origin4_table
+    import origin4_test
+    import origin5_test
+    import origin6_test
+
+    # nothing here selects D = 4; copies of the two sides exist in D = 4, 6 and 8
+    for module in (origin4_test, origin5_test, origin6_test):
+        for name, check in vars(module).items():
+            if name.startswith("test_") and not inspect.signature(check).parameters:
+                check()
+    assert origin4_table.cyclic_rule() == {1: 26, 2: 10, 3: 8, 6: 4}
+    # the D = 6 limits of T3: 10 groups, 20 embeddings, 244, and three only as the sum over points
+    limits = _stored("origin6_limits")
+    assert (len(limits), len({x["group"] for x in limits})) == (20, 10)
+    assert all(x["n_H"] - x["n_V"] == 244 and x["tachyons"] == 0 for x in limits)
+    assert all(sum(p[k] for p in x["N_f (Q, u, d, l, e)"]) == 3 for x in limits for k in range(5))
+    assert {n for x in limits for n in x["possible N"]} == {0, 1, 2, 3, 5, 6, 10, 12}
+    # the screen of T3: no stored set passes, and the points are not certified vacua
+    table = _stored("t3_screen_table")
+    left = list(table["sets left after each demand"].values())
+    assert left == [16605, 5413, 3704, 3543, 1385, 179, 129]
+    assert sorted(table["exact reason of failure of the last ones"].values()) == [18, 18, 45, 48]
+    points = _stored("t3_screen_points")
+    ranks = {k: (points[k]["rank"], points[k]["conditions"]) for k in ("GB1", "GE1", "GH1")}
+    assert ranks == {"GB1": (23, 33), "GE1": (13, 28), "GH1": (23, 34)}
+    # the withdrawn sentence carries its correction
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/reports"
+    assert "R8497" in (root / "t3-vacuum.md").read_text(encoding="utf8")
+    capsys.readouterr()

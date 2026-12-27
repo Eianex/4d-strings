@@ -4,6 +4,66 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 27 de diciembre de 2026 (décima entrada) · Frente B: M15 completa sus ecuaciones, y tres fuerzas y un Higgs que caben en una misma escala
+
+**La idea.** M15 (3D9BBDB6B447) ya tiene equilibrios que cumplen todas sus ecuaciones, aunque casi todos los números desde los términos de cinco campos son sorteados, y las fuerzas siguen sin encajar. Aparte, las fuerzas y la masa del Higgs son compatibles con unas supercompañeras hacia 10⁹ GeV: es compatibilidad, no predicción. Y hemos encontrado y reparado un fallo en una de nuestras herramientas. **Sigue sin haber ningún vacío que sea nuestro universo.**
+
+Cada cálculo es de un autor, sin revisión externa.
+
+**1. M15: qué se confirma, qué mejora y qué falla (R8600 a R8610).**
+
+- **La revisión sale bien.** Otro programa de la misma línea da el mismo contenido: tres familias, cargas enteras, anomalías que se cancelan y las cinco vías del protón prohibidas en W (*cálculo con enteros*). También confirma que solo 19 de los 34 modelos con esa simetría sirven.
+- **El equilibrio ya está completo.** Antes se cumplían 11 de sus 28 ecuaciones. Encendiendo 51 campos en vez de 42 se cumplen las 28, en tres sorteos de tres y hasta términos de once campos (*cálculo*). Los números de tres y cuatro campos son los verdaderos, pero **desde cinco campos casi todos son sorteados**: es un equilibrio de la forma que permiten las cargas, no todavía uno de la cuerda.
+- **La segunda familia puede ser razonable.** Salía mil veces ligera por los nueve campos apagados, no por la simetría. En dos de los cinco puntos calculados los quarks up salen escalonados (*órdenes de magnitud, en puntos elegidos para eso*).
+
+| en los cinco puntos | resultado |
+|---|---|
+| fuerzas, con compañeras a 10 TeV | **fallan entre 2,7 y 4,4**; hacen falta unas décimas |
+| vida del protón | **sin calcular en ellos** |
+| tamaño de los campos | el mayor, de 0,42 a 0,50; en tres puntos los términos largos pesan demasiado para fiarse |
+
+De los otros modelos, 3992656066ED tiene equilibrio pero sus fuerzas fallan por 5,0 y no se pueden mover: se aparta. 9099763C47ED no lo dio en 162 intentos, y queda abierto porque no hallar no es demostrar.
+
+**2. ¿A qué escala están las supercompañeras? (R8740 a R8752).**
+
+La entrada anterior dejó un indicio: las fuerzas las prefieren muy pesadas. Hemos mirado si la masa del Higgs pide lo mismo.
+
+- **Caben juntas.** Con m_S, la masa común de las compañeras, cerca de 10⁹ GeV, el Higgs medido sale con tan β, el cociente entre los dos campos de Higgs, de 1,2 a 1,6 (*cálculo a dos lazos*).
+- **La prueba es débil.** El Higgs acepta cualquier m_S entre 2·10³ y 5·10¹¹ GeV. Entran al menos seis números elegidos y salen cinco medidos: **no hay predicción**.
+- **De dónde viene la preferencia.** No de los modelos, sino de una sola partícula: la simetría que protege al Higgs y al protón deja ligera una pareja de quarks dobles, Q. Con ella las fuerzas piden de 10⁸ a 10¹⁰ GeV; sin ella, los mismos modelos piden lo más bajo que hemos probado, 3 TeV.
+- **Hay un techo.** Si además de esa Q solo hay parejas d, L y e, m_S no pasa de unos 6·10⁸ GeV a un lazo o 10⁹ a dos, pesen lo que pesen. Vale para seis de los 15 modelos. El extremo inferior, en cambio, depende mucho de cuánto se deje aligerar a las demás.
+- **El protón cabe,** si las parejas d peligrosas pesan unos 3·10¹⁵ GeV (*estimación*).
+
+Son masas libres, lo que permiten las cargas: ningún equilibrio las da. Y tiene un precio: se pierde la razón de que el Higgs sea ligero (haría falta una cancelación de una parte en 10¹⁴) y la materia oscura habitual. Además el quark b tendría que acoplarse unas 50 veces menos que el top, y la elección más directa de M15 no lo hace.
+
+**No somos los primeros en ver esta coincidencia:** Ibáñez y colaboradores (2012) y Hall y Nomura (2013) la publicaron con otra materia, los primeros en modelos de cuerdas de otro tipo. Lo que añaden nuestros modelos es el motivo de que haya una Q ligera.
+
+*Una pista en estudio, sin conclusión:* en 5 de los 15, una fuerza oculta SU(3) daría una escala de ese tamaño si toda su materia fuera pesada (*estimación, con una constante puesta a mano*).
+
+**3. Un fallo en nuestra herramienta (R8611, R8760 a R8766).**
+
+Dos números de seis campos de M15 no respetaban la simetría oculta del modelo. **La causa era de lectura, no de física.** El programa reconoce una fracción por sus restos al dividir por varios primos, y su comprobación dejaba pasar un número cualquiera una vez de cada 31 a 43. Así coló 695/179.
+
+- **Qué cambia:** cuatro números de M15 valen 0,012 y no 2,745, salvo el signo. Los otros siete apartados por precaución eran correctos. Los equilibrios de M15 no usaron ninguno de los once, y no se han vuelto a resolver con los valores buenos.
+- **Qué no cambia:** los números de tres y cuatro campos no usan ese programa y pasan la prueba. Los de cinco a siete que se han podido repetir coinciden. **Ningún resultado registrado cae**, y se retira un aviso que había sobre M1.
+- **Reparado:** ahora exige que el azar tenga menos de una posibilidad en un millón y, si duda, no da número.
+- **Sin probar:** los términos con cuatro campos de giro desde cinco campos, un fichero de M7, tres valores de M12 y doce de M2. No afirmamos que todos los números sean correctos.
+
+**4. Una corrección en el recuento.** Seis de los 19 modelos, no cinco, tienen más ecuaciones que incógnitas. 81E8F566CDFC parecía el mejor de la lista, pero esa cuenta era de elecciones que pierden un Higgs.
+
+**5. Elegidos contra reproducidos.**
+
+| | elegidos o ajustados | reproducidos |
+|---|---|---|
+| M15, cinco puntos | contenido, simetría, campos encendidos, compañeras a 10 TeV, el punto en 10 direcciones; las masas de las familias, ajustadas | ninguna cantidad medida |
+| escala de las compañeras | m_S, tan β, el acoplo, dos sumas de masas, el acoplo del top | tres fuerzas, Higgs y top: seis números para cinco |
+
+**Qué significa para la meta.** M15 deja de fallar por estar a medias. Ahora la pregunta es concreta: si existe un punto suyo donde fuerzas y protón pasen a la vez.
+
+**Cómo se sigue.** En marcha, sin conclusiones aquí: M15 dentro de su ventana, las fuerzas de los nueve modelos de orden 6 y la SU(3) oculta.
+
+*Registro: 32 resultados nuevos (R8600 a R8611, R8740 a R8752 y R8760 a R8766) y notas en trece anteriores. Detalle técnico: secciones 307 a 310 de `notes/e6-transposition-331.md`.*
+
 ## 27 de diciembre de 2026 (novena entrada) · Frente B: qué ata de verdad las masas, el protón y las fuerzas
 
 **La idea.** Buscábamos una relación matemática entre tres cosas: las masas, la vida del protón y la unión de las fuerzas. **Existe, pero lleva condiciones.** Dice cuánto tienen que aligerarse ciertas partículas de más para que las fuerzas se junten, y esas mismas partículas pueden romper el protón. Al calcular de verdad cuánto lo tocan, una suposición nuestra resultó falsa. Al pedirlo todo en un solo equilibrio, nunca salen las dos cosas a la vez. **Sigue sin haber ningún vacío que sea nuestro universo.**

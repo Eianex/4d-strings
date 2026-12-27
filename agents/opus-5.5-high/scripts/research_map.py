@@ -401,11 +401,12 @@ WIDE = {
                      "Dos de sus cinco parejas de quarks d pueden romper el protón. Con masas libres las fuerzas encajan aunque esas dos pesen una centésima de la escala de la "
                      "cuerda, pero no se conoce ningún equilibrio. La búsqueda con campos apagados se paró sin decidir: si aparece uno, vuelve. ",
                      ["m16.md", "R8642", "m15-physics.md", "R8621; R8627", "local-wide-tests.md"]),
-    "3D9BBDB6B447": ("K", "Candidato con reservas: tres familias, un Higgs protegido y ninguna fuerza de más. Hay unas masas con las que protón y fuerzas cabrían; ningún equilibrio calculado las tiene.",
+    "3D9BBDB6B447": ("K", "Candidato con reservas: tres familias, un Higgs protegido y un equilibrio con todas sus ecuaciones, aunque casi todos los números desde cinco campos son sorteados. Las fuerzas no encajan en ningún punto.",
                      "Con el Higgs protegido, una pareja de quarks dobles de más queda ligera y se desintegra enseguida: por ahí no cae. Cinco de sus seis parejas pesadas de quarks d "
                      "sirven de puente para romper el protón, pero solo dos llegan casi sin freno a la materia ligera, y con un acoplo grande. Con todos los campos permitidos encendidos hay "
-                     "siete equilibrios de sus 28 ecuaciones a grado 9; en tres el protón aguanta, y las fuerzas fallan por 1,7 en el mejor. La masa de las supercompañeras está elegida. ",
-                     ["relations-3.md", "R8449-R8451", "m15-physics.md", "R8622; R8624; R8629; R8630; R8632", "d-couplings.md", "R8687", "m16.md", "R8647"]),
+                     "siete equilibrios de sus 28 ecuaciones a grado 9; en tres el protón aguanta, y las fuerzas fallan por 1,7 en el mejor. Otros cinco, seguidos hasta grado 11, dan una segunda familia razonable en dos casos, y las fuerzas fallan entre 2,7 y 4,4. "
+                     "La masa de las supercompañeras está elegida. Si fuera de unos 10⁹ GeV, su quark bottom tendría que ser mucho más ligero de lo que da la elección más directa. ",
+                     ["relations-3.md", "R8449-R8451", "m15-physics.md", "R8622; R8624; R8629; R8630; R8632", "d-couplings.md", "R8687", "m16.md", "R8647", "relations-4.md", "R8600; R8607; R8608", "high-scale.md", "R8751"]),
     "D6119D648693": ("O", "Puede bastar con una masa elegida; un veredicto anterior en contra se retiró al corregir la unidad de masas.", "", ["local-wide-tests.md"]),
 }  # fmt: skip
 

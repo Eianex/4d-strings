@@ -15,7 +15,10 @@ import sys
 from collections import Counter
 
 import numpy as np
+import sm_exchange as sx
 from e62f_set_rules import Content
+
+sx.OLD = True  # Content.vector as it was; the sign is in `signed` below (the programs themselves have it since task sign-fix)
 
 
 def pair(c, f):
@@ -118,9 +121,24 @@ def points(labels, char, file, k):
         if o["char"] != int(char):
             continue
         for m, z in enumerate(o["zeros"]):
+            if "x" not in z:  # a start that gave no zero is stored without a position
+                continue
             x = {c.name.index(a): complex(float(u), float(v)) for a, (u, v) in z["x"].items()}
             if set(x) <= set(c.v):
-                print(json.dumps({"file": file.split("/")[-1], "line": n, "zero": m, "vevs": len(x), **blocks(c, x, int(k))}), flush=True)
+                print(json.dumps({"file": file.split("/")[-1], "line": n, "zero": m, "vevs": len(x), **blocks(c, x, int(k)), **lep(c, x, int(k))}), flush=True)
+
+
+def lep(c, x, k):
+    """L e for each H_d at the vevs x: generic rank as the programs had it and with the sign, with at most k - 1 vevs; only the H_d where a term changes."""
+    q, res = c.char["phases"], {}
+    of = lambda t, z: [j for j in range(len(c.comp)) if c.type[j] == t and c.phase[j] == z]  # noqa: E731
+    rows, cols = of("L", q["L"]), of("e", q["e"])
+    rk = lambda m: int((np.linalg.svd(m / max(np.abs(m).max(), 1e-300), compute_uv=False) > 1e-10).sum())  # noqa: E731
+    for h in of("L", q["Hd"]) if q["L"] != q["Hd"] else ():
+        old, new, d = matrix(c, rows, cols, (h,), k - 1, x, np.random.default_rng(1))
+        if d:
+            res[c.name[h]] = {"rank without, with": [rk(old), rk(new)], "terms only without, only with the sign": [sum(n for a, n in d.items() if "without" in a[2]), sum(n for a, n in d.items() if "only with the" in a[2])]}
+    return {"L e H_d, by H_d with a change": res}
 
 
 def even(labels, k, fields):

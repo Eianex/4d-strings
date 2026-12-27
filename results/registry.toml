@@ -36151,4 +36151,4 @@ state = "active"
 date = "2026-12-27"
 depends_on = ["R2399", "R2400"]
 assumptions = ["First picture, lattice vectors in units of 1/432 and cocycle table of the existing vertex engine. Exact signs are local, not bounds on the full integral."]
-evidence = ["tests/test_astra_source_orbit.py::test_complete_orbit_signs", "tests/test_astra_source_orbit.py::test_gaussian_signs", "agents/astra/scripts/source_kernel.py", "notes/astra-source-exact.md"]
+evidence = ["tests/test_astra_source_orbit.py::test_complete_orbit_signs", "tests/test_astra_source_orbit.py::test_gaussian_signs", "tests/test_astra_source_orbit.py::test_integrated_edge_signs", "agents/astra/scripts/source_kernel.py", "notes/astra-source-exact.md"]

@@ -19,7 +19,7 @@ abierto por qué la naturaleza escoge ese espacio y tres familias.
 masas, la mezcla entre familias, la pareja de Higgs y las partículas ligeras,
 una misma simetría puede prohibir cinco vías de desintegración del protón.
 Falta encontrar un equilibrio que cumpla todas las condiciones. En uno de
-los candidatos, al exigir esa protección y campos pequeños, fallan las
+los candidatos, al exigir una protección parecida y campos pequeños, fallan las
 doce posibilidades estudiadas. La interacción de nueve campos del otro
 candidato sigue pendiente de una prueba sobre la integral completa.
 

@@ -131,7 +131,7 @@ class Tree:
                 z = (y @ back.T) % 3
                 for w in (k, bar(k)):
                     v[w] = tuple((f * (z @ (u[:, c.free] % 3).astype(np.int16).T) % n + (0 if base is None else o)) % n for u, o in zip(c.cols(w), base[w] if base else (0, 0), strict=True))
-                p = np.repeat(paid[i : i + max(1, 200000 // len(g))], len(g)) + price(k, net_one(v, k, n, t))
+                p = np.repeat(paid[i : i + max(1, 200000 // len(g))], len(g)) + price(k, two(v, k, n, t))
                 out.append(y[p <= most])
                 due.append(p[p <= most].astype(np.int16))
             x, paid = np.concatenate(out), np.concatenate(due)
@@ -155,8 +155,9 @@ def inverse3(m):
     return a[:, n:]
 
 
-def three(k, m):
+def three(k, ab):
     """Three in one class and nothing else (families), nothing (other kinds)."""
+    m = ab[0] - ab[1]
     return np.where(((m != 0).sum(1) == 1) & (m.max(1) == 3) if k in FAM else (m == 0).all(1), 0, 1)
 
 
@@ -164,30 +165,32 @@ def scan3(c, tree):
     return tree.grow(3, 0, three, 0)
 
 
-def net_one(v, k, n, t):
+def two(v, k, n, t):
+    """Fields of the kind in each class, and partners by the class of the field they pair with in W; eaten ones off."""
     (a, ea), (b, eb) = v[k], v[bar(k)]
     idx = (t - np.arange(n)) % n
-    return count(a, n) - count(ea, n) - (count(b, n) - count(eb, n))[:, idx]
+    return count(a, n) - count(ea, n), (count(b, n) - count(eb, n))[:, idx]
 
 
-def cycles(d):
-    """Least number of pairs with mass from K (class sum 0: +1 at x, -1 at x + 3) that make the excess D (N x 9), 99 if the cosets of t do not close."""
-    z = d.reshape(-1, 3, 3).transpose(0, 2, 1)                               # z[:, j] = d[j], d[j + 3], d[j + 6]
-    p = np.stack([z[..., 0], z[..., 0] + z[..., 1], np.zeros_like(z[..., 0])], -1)
-    p = p - p.min(-1, keepdims=True)
-    return np.where((z.sum(-1) == 0).all(1), p.sum((1, 2)), 99)
+def net_one(v, k, n, t):
+    a, b = two(v, k, n, t)
+    return a - b
 
 
-def cost(k, m):
+def cycles(a, b):
+    """Least number of pairs with mass from K when A fields and B partners (N x 9, two()) are all paired, class sum t (W) or 0 (K: field x, partner x + 3); 99 if they cannot."""
+    a, d = (z.reshape(-1, 3, 3).transpose(0, 2, 1) for z in (a, a - b))      # a[:, j] = a[j], a[j + 3], a[j + 6]
+    p = np.stack([d[..., 0], d[..., 0] + d[..., 1], np.zeros_like(d[..., 0])], -1)
+    p = p - p.min(-1, keepdims=True)                                         # the pairs from K that leave each class, least of all
+    return np.where((d.sum(-1) == 0).all(1) & (p <= a).all((1, 2)), p.sum((1, 2)), 99)
+
+
+def cost(k, ab):
     """Pairs from K in each choice of the class of the three families (N x 9), or N x 1 for the other kinds."""
+    a, b = ab
     if k not in FAM:
-        return cycles(m)[:, None]
-    out = []
-    for x in range(9):
-        d = m.copy()
-        d[:, x] -= 3
-        out.append(cycles(d))
-    return np.stack(out, 1)
+        return cycles(a, b)[:, None]
+    return np.stack([cycles(a - 3 * (np.arange(9) == x), b) for x in range(9)], 1)
 
 
 def real(v):
@@ -225,11 +228,11 @@ def light(c, tree, a0, most):
     for i in range(0, len(x), 100000):
         y = x[i : i + 100000]
         val = {k: tuple((y @ u[:, c.free].T + 3 * c.s * u[:, c.tors[0]]) % 9 for u in c.cols(k)) for k in base}
-        q = {k: cost(k, net_one(val, k, 9, 3)) for k in tree.order}
+        q = {k: cost(k, two(val, k, 9, 3)) for k in tree.order}
         low = sum(z.min(1) for k, z in q.items() if k != L)
         for j in np.flatnonzero(low <= most):
             extra = {k: int(z[j, 0]) for k, z in q.items() if k not in FAM and z[j, 0]}
-            mL = net_one({z: tuple(u[j : j + 1] for u in val[z]) for z in (L, HU)}, L, 9, 3)
+            aL, bL = two({z: tuple(u[j : j + 1] for u in val[z]) for z in (L, HU)}, L, 9, 3)
             for cl in itertools.product(*(np.flatnonzero(q[k][j] <= most) for k in (Q, U, D, E))):
                 qq, uu, dd, ee = map(int, cl)
                 n = {"Q": int(q[Q][j, qq]), "u": int(q[U][j, uu]), "d": int(q[D][j, dd]), "e": int(q[E][j, ee])}
@@ -239,11 +242,13 @@ def light(c, tree, a0, most):
                 ll = (3 - ee - hd) % 9
                 if (2 * ll + 2 * hu - 3) % 9 or (hu + hd) % 9 not in (0, 3):
                     continue
-                d = mL.copy()
-                d[0, ll] -= 3
-                d[0, hd] -= 1
-                d[0, (3 - hu) % 9] += 1
-                n["L"] = int(cycles(d)[0])
+                a, b = aL.copy(), bL.copy()
+                a[0, ll] -= 3
+                a[0, hd] -= 1
+                b[0, (3 - hu) % 9] -= 1
+                if min(a.min(), b.min()) < 0:
+                    continue
+                n["L"] = int(cycles(a, b)[0])
                 mu = (hu + hd) % 9 == 0
                 re = {str(k): real((c.cols(k)[0][:, c.free] @ y[j] + 3 * c.s * c.cols(k)[0][:, c.tors[0]]) % 9) for k in c.kinds if k == bar(k)}
                 if any(v[1] for v in re.values()) or sum(n.values()) + sum(extra.values()) + sum(v[0] for v in re.values()) > most:

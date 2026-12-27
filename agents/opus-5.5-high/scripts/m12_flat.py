@@ -14,7 +14,6 @@ import time
 import m12_higher_vacuum as hv
 import m12_vacuum as mv
 import numpy as np
-import wide2_chosen as w2
 
 
 def programme(a, w, top, deg=None, off=(), on=()):
@@ -75,7 +74,7 @@ def blocks(files, top):
     out = {k: (s, set()) for k, s in shape.items()}
     at = {int(v): i for i, v in enumerate(c.v)}
     for _, lst, b, val in m.rows:
-        for r, (name, i, y, g, _) in enumerate(lst):
+        for r, (name, i, _, g, _) in enumerate(lst):
             if (np.abs(b[r]).max() > 1e-9) if val is None else abs(val[r]) > 1e-9:
                 out[name][1].add((*i, tuple(sorted({at[int(j)] for j in g[2:]}))))
     want = {k: min(s) for k, s in shape.items()}
@@ -217,7 +216,7 @@ def points(files, solutions, out, draws=6):
             outside = (e * ~s).sum(1)
             o[f"degree {d}: terms on the support, with one field off"] = [int((outside == 0).sum()), int((outside == 1).sum())]
         with open(out, "a") as h:
-            h.write(json.dumps({**o, "x": {q: [str(float(z.real)), str(float(z.imag))] for q, z in zip(nm, x)}}) + "\n")
+            h.write(json.dumps({**o, "x": {q: [str(float(z.real)), str(float(z.imag))] for q, z in zip(nm, x, strict=True)}}) + "\n")
         print(o, flush=True)
 
 
@@ -270,6 +269,76 @@ def orders(files, solutions, out):
         with open(out, "a") as h:
             h.write(json.dumps(o) + "\n")
         print(json.dumps(o), flush=True)
+
+
+def certify(files, solutions, out, seed=0):
+    """The supports with 90 digits. The point starts on the support itself, where every term of F is absent, and moves only with exact elements exp(h) of the complexified hidden group
+    (whole-number generators, Taylor series), so F stays zero; D with every hidden generator is solved by damped Newton. F is evaluated at the end, not solved."""
+    import m12_matter as mm
+    import mpmath as mp
+
+    mp.mp.dps = 90
+    a = hv.Path(files, 8, 0)
+    full, m, move = mm.many(a.p, a.tab.coefficients(a.z1))
+    m.co = [q if abs(q) > 1e-12 else mp.mpc(0) for q in m.co]    # rounding of the table on terms that are exactly zero
+    n = a.p.n
+    nm = [a.p.c.name[k] for k in a.p.c.v]
+    rows = [np.array(r, float) for r in m.rows]
+    es = [np.rint(e) for e in full.roots]
+    assert max(np.abs(e - r).max() for e, r in zip(full.roots, es, strict=True)) < 1e-12
+    gen = [np.diag(r).astype(complex) / 6 for r in rows] + [g for e in es for g in (e + e.T, 1j * (e - e.T))]
+    size = lambda d: mp.fsum(q * q for q in d)  # noqa: E731
+    for r in map(json.loads, open(solutions)):
+        ph = np.random.default_rng(int(seed)).random(n)
+        y = [mp.sqrt(mp.mpf(max(q, 0))) * mp.expjpi(2 * mp.mpf(float(t))) if k in r["on"] else mp.mpc(0) for q, t, k in zip(r["size"], ph, nm, strict=True)]
+
+        def move_by(y, c):
+            h = {}
+            for g, z in zip(gen, c, strict=True):
+                for i, k in zip(*np.nonzero(g), strict=True):
+                    v = g[i, k]
+                    h[i, k] = h.get((i, k), mp.mpc(0)) + z * (mp.mpc(mp.mpf(round(6 * v.real)) / 6, mp.mpf(round(v.imag))))
+            t, o = list(y), list(y)
+            for q in range(1, 400):
+                w = [mp.mpc(0)] * n
+                for (i, k), v in h.items():
+                    if t[k]:
+                        w[i] += v * t[k] / q
+                t = w
+                o = [u + v for u, v in zip(o, w, strict=True)]
+                if max(abs(v) for v in t) < mp.mpf(10) ** -88:
+                    break
+            return o
+
+        d = m.d(y)
+        for it in range(200):  # noqa: B007
+            if size(d) < mp.mpf(10) ** -120:
+                break
+            x = np.array([complex(q) for q in y])
+            t = np.array([g @ x for g in gen]).T
+            j = [2 * (np.array(rows) * x.conj()) @ t]
+            for e in full.roots:
+                z = 2 * (x.conj() @ e @ t + (e @ x) @ t.conj())
+                j += [z.real[None], z.imag[None]]
+            j = np.vstack([q.real for q in j])
+            big = max(abs(q) for q in d)
+            c = np.linalg.lstsq(j, -np.array([float(q / big) for q in d]), rcond=1e-12)[0]
+            c = [mp.mpf(float(q)) * big for q in c]
+            k = min(mp.mpf(1), mp.mpf(1.5 / max(np.abs(sum(float(q) * g for q, g in zip(c, gen, strict=True))).max(), 1e-300)))
+            norm = lambda y: size([abs(q) for q in y]) / 2  # noqa: E731
+            fi = mp.fsum(q * g / 6 for q, g in zip(c, m.goal, strict=False))
+            while True:                                          # |x|^2 / 2 - FI . h is convex along the group and has its minimum at D = 0
+                w = move_by(y, [k * q for q in c])
+                if norm(w) - k * fi <= norm(y) * (1 + mp.mpf(10) ** -80) or k < 1e-9:
+                    break
+                k /= 2
+            dn = m.d(w)
+            y, d = w, dn
+        vf = size([abs(q) for q in m.f(y)])
+        o = {"on": len(r["on"]), "flat to degree": r["flat to degree"], "steps": it, "V of F": mp.nstr(vf, 5), "V of D": mp.nstr(size(d), 5), "coefficients moved by": float(move), "D equations": len(d), "largest vev": float(max(abs(q) for q in y))}
+        with open(out, "a") as h_:
+            h_.write(json.dumps(o) + "\n")
+        print(o, flush=True)
 
 
 def find(files, deg, count, seed, top, out):

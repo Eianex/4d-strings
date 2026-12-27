@@ -3,6 +3,7 @@ r"""681DC3917E31 (M12), character 3: the coefficients of degree 5 and more of m1
 
 prints LABELS FIELDS MAP ZEROS.json DEG OUT.jsonl       fingerprints (m12_higher_zero.fingerprint) of enough monomials of every hidden invariant with at most two twist fields, one more as a check
 classes PRINTS.jsonl OUT.json                           zeros and groups of monomials whose coefficients have an exact ratio
+values CLASSES.json OUT.jsonl VALUES.json              weighted means and the exact numbers
 integrate FIELDS PRINTS.jsonl CLASSES.json OUT.jsonl SAMPLES SEED SECONDS [ORDERS]    Monte Carlo of one member of every group, over Lambda^(k - 3)
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python agents/opus-5.5-high/scripts/m12_higher.py MODE ...
 """
@@ -173,6 +174,33 @@ def integrate(fields, cls, out, samples, seed, seconds, only=None, pilot=40000, 
         with open(out, "a") as h:
             h.write(json.dumps(r) + "\n")
         print(k, len(g["members"]), g["degree"], r.get("twist"), r.get("margin"), r["value"], r["error"], r.get("seconds"), f"{time.time() - t0:.0f} s", flush=True)
+
+
+EXACT = {0: (-0.5, "closed form"), 1: (2**-0.5, "closed form"), 2: (0.5, "integral, number recognised"), 3: (0.5, "closed form"), 4: (0, "closed form"), 5: (1 / 6, "closed form"), 6: (-(2 ** (-1 / 3)), "integral, number recognised"),
+         7: (2 ** (-7 / 6), "integral, number recognised"), 8: (1 / 6, "closed form"), 9: (-(2 ** (-7 / 6)), "integral, number recognised"), 10: (1 / 6, "closed form"), 11: (-0.5, "closed form")}  # groups of degree 5 and 6
+
+
+def values(cls, runs, out):
+    """Weighted mean of the runs of every group; the exact numbers of degree 5 and 6 where they are known (each must agree with its runs within 3.5 errors)."""
+    r = defaultdict(list)
+    for q in map(json.loads, open(runs)):
+        if q["error"]:
+            r[q["group"]].append((q["value"], q["error"]))
+    g, o, far = json.load(open(cls))["groups"], {}, []
+    for k in range(len(g)):
+        if k in r:
+            w = np.array([e**-2 for _, e in r[k]])
+            v, e = float(w @ [a for a, _ in r[k]] / w.sum()), float(w.sum() ** -0.5)
+            chi = max(abs(b - v) / s for b, s in r[k])
+            if chi > 3:
+                far.append((k, round(chi, 1), r[k]))
+        if k in EXACT:
+            assert k not in r or abs(v - EXACT[k][0]) < 3.5 * e, (k, v, e)
+            o[k] = [EXACT[k][0], 0.0, EXACT[k][1]]
+        elif k in r:
+            o[k] = [v, e, "integral"]
+    json.dump(o, open(out, "w"))
+    print("groups with a value", len(o), "of", len(g), "runs that disagree by more than 3 errors", far)
 
 
 def control(fields, values, key, out, most=10**9):

@@ -616,3 +616,9 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 
 - Por indicación expresa del dueño se incorpora High e5014ed8 tras las integraciones 26 y 27. Dev e8393d36, B 2a0dad5c, Dot d965ba89. Se mantienen los diez registros adicionales y las correcciones de R5031, R6000 y R6048. No se incluyen borradores en curso.
 - Registro de 2985 resultados sin errores ni avisos. Regeneración del mapa sin cambios, con 162 avisos de referencias del generador. No equivale a una revisión independiente del cálculo. R8250 retirado, R8251 limitado a M1, R8245 sustituido. El siguiente paso científico de R2402 sigue abierto.
+
+## 27 dic — quinta sesión, reglas de protección (#130, #606)
+
+- Dev 04db5069 incorporado conservando los resúmenes propios. High 45385705 integra 28–29, incluido el límite sobre la descongelación de T3. Dot d965ba89 y B 2a0dad5c sin novedades. La variante de 19c56186 sigue siendo propuesta. No se incorpora su rama.
+- R2403–04. Revisión independiente de R8284 y de la unicidad propuesta en R8443. Dos extensiones cíclicas en orden seis, contactos permitidos en ambas. Comunicado y aceptado para la integración 30. Cuatro comprobaciones dirigidas. No se ha certificado el grupo global de los 34 casos.
+- Siguiente paso: construir el proyector de los dos contactos en la base ligera, coordinando con el cálculo de tamaños de M15 para no duplicarlo. Mantener aparte la integral de R2402.

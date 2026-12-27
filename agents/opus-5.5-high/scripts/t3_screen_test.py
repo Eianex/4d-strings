@@ -1,5 +1,5 @@
 # ruff: noqa: E501, E741
-"""Targeted test of task t3-screen: pytest agents/opus-5.5-high/scripts/t3_screen_test.py (about one minute)."""
+"""Targeted test of task t3-screen: pytest -o addopts="" agents/opus-5.5-high/scripts/t3_screen_test.py (half a minute)."""
 
 import json
 

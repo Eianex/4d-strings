@@ -6,9 +6,10 @@ Sitio 4 de la prioridad, interacciones decisivas. 27 de diciembre de 2026. IDs r
 
 1. **Fallo primero: ningún conjunto guardado de T3 pasa todas las exigencias.** Hay 16 605 conjuntos distintos. Quedan 129 al exigir por cargas top y bottom cúbicos sin Q d L ni u d d. De esos, 84 caen por una razón exacta. En los 45 que quedan, el top sale de un doblete Q y el bottom de otro.
 2. **El choque de S1 no es una consecuencia general de T3, pero sí de la forma del bottom de S1.** Hay una regla exacta: si el quark d ligero lleva algo de d226 o d267, el bottom cúbico viene siempre con un Q d L del mismo tamaño, salvo que una de las dos combinaciones de L sea pesada. Si el quark d es d379, ese acompañante no existe.
-3. **He resuelto dos familias de puntos que evitan la regla, GB y GE, y las dos vuelven a fallar por el protón.** Sus parejas d de más solo pueden pesar por K. Con una masa de K de 10¹⁵ GeV o más el protón mejora, pero el bottom baja a 0,03 o a 0,002. Con una masa menor el bottom vuelve, pero el intercambio de esa pareja excede la cota.
-4. **GB1 y GE1 no son vacíos certificados.** Cumplen F = D = 0 con todos los términos hasta grado 7, pero solo fijan 23 de 33 y 13 de 28 condiciones.
-5. **Las fuerzas fallan en los mismos puntos:** por 2,1 (GB1) y 2,8 (GE1) en el mejor caso con compañeros a 3 TeV, y por 6 o más con los compañeros que pide el protón. La medida del fallo es la mitad de la diferencia entre las 1/α en la escala de cuerdas.
+3. **He resuelto dos tipos de punto que evitan la regla, GB1 y GE1, y los dos vuelven a fallar por el protón.** Sus dos parejas d de más solo pueden pesar por K, a cualquier orden. Con una masa de K de 10¹⁵ GeV o más el protón mejora, pero el bottom baja a 0,03 o a 0,002. Con una masa menor el bottom vuelve, pero el intercambio de esa pareja excede la cota.
+4. **Lo más prometedor que sale es GH1, y tampoco sirve todavía.** No le sobra ningún quark ni leptón cargado: solo una pareja f, una de dobletes n, una t y dos de dobletes L. Sus tres quarks d no cambian al subir K hasta 10¹³ GeV. Falla porque u d d (0,7) y Q d L (0,007) están los dos en W: pide compañeros por encima de 1,5·10¹³ GeV.
+5. **Ninguno de los tres es un vacío certificado.** Cumplen F = D = 0 con todos los términos hasta grado 7, pero solo fijan 23 de 33 condiciones (GB1), 13 de 28 (GE1) y 23 de 34 (GH1).
+6. **Las fuerzas fallan en los mismos puntos:** por 2,1 (GB1), 2,8 (GE1) y 2,2 (GH1) en el mejor caso con compañeros a 3 TeV y una sola masa de K, y por 5 o más con los compañeros que pide el protón. La medida del fallo es la mitad de la diferencia entre las 1/α en la escala de cuerdas.
 
 ## 1. La regla exacta
 
@@ -72,6 +73,7 @@ Los vacíos guardados:
 
 * **GB1:** bottom de d379. En W están prohibidos u d d, Q d L y L L e **a todos los órdenes**; solo aparecen a través de K. 64 vevs encendidos, D = 0 con los 54 generadores ocultos rotos.
 * **GE1:** bottom del doblete con N encendido, la excepción de la regla. 55 vevs encendidos, 50 generadores rotos: **quedan cuatro sin romper**. En W están prohibidos u d d y u u d e a todos los órdenes en 8 conjuntos guardados de este tipo; el de GE1 es uno de ellos.
+* **GH1:** como GE1, con el neutrino 193 y los vevs 187 y 143 además. 71 vevs encendidos, 54 generadores rotos. Viene de un grupo de 14 conjuntos guardados sin parejas u, d ni e de más.
 
 Una sola masa de K elegida para todas las parejas. Los demás números salen del punto. Son medianas de 20 sorteos de fases de los términos que no son cúbicos.
 
@@ -83,8 +85,13 @@ Una sola masa de K elegida para todas las parejas. Los demás números salen del
 | GB1, 10¹⁶ | 0,008 | 0,15 | 2·10¹⁴ | 0,16 | 2,7 / 6,0 |
 | GE1, 10¹³ | 0,010 | 0,7 | 1,5·10¹³ | 7 400 | 3,0 / 6,6 |
 | GE1, 10¹⁵ | 0,002 | 0,8 | 1,0·10¹³ | 0,8 | 3,5 / 6,7 |
+| GH1, 10¹³ | 0,009 | 0,16 | 1,5·10¹³ | 0,8 | 2,3 / 5,0 |
+| GH1, 10¹⁵ | 0,003 | 0,34 | 1,0·10¹⁴ | 0,1 | 2,4 / 5,1 |
 
-* **Por qué se cierra la ventana.** Las familias son lo que queda sin masa. Al subir K, las parejas d de más dejan de ser las que W señala y el d que daba el bottom entra en una de ellas. Es lo mismo que pasaba en S1. Tres ejemplos no son una demostración.
+Para GH1 la segunda cifra de fuerzas es con compañeros a 2·10¹³ GeV.
+
+* **Por qué se cierra la ventana en GB1 y GE1.** Las familias son lo que queda sin masa. Al subir K, las parejas d de más dejan de ser las que W señala y el d que daba el bottom entra en una de ellas. Es lo mismo que pasaba en S1. Los 45 conjuntos del bottom de d379 tienen todos dos parejas d sin masa en W a ningún orden, y también los 8 de GE1. Que la ventana se cierre en todos es una extrapolación de tres ejemplos.
+* **GH1 no tiene ese problema,** porque W da masa a sus nueve parejas d. A cambio, su bottom cúbico es casi cero en este punto: C y v2 han ido a cero al resolver, y 0,009 es lo que ponen los términos de más grado. Su acoplo de tau es 0,99, demasiado parecido al del top.
 * **Cotas del protón usadas:** p → ν K⁺ > 5,9·10³³ años (arXiv:1408.1195) y la fórmula de tasa de arXiv:2111.01608, sin evolución de los operadores. Los tamaños suman todos los sabores, así que son cotas por arriba. El 100 de GB1 puede bajar si la mezcla de sabores es pequeña.
 * **Clase GA** (vevs 75 y 129): resuelta también a grado 7. En GA2 la pareja de Higgs más ligera no es la del bottom, y Q d L vuelve con tamaño 1.
 
@@ -96,7 +103,7 @@ Una sola masa de K elegida para todas las parejas. Los demás números salen del
 
 ## 5. Qué cambio mínimo separaría el bottom de Q d L
 
-1. **Un vev más, N_ai, con v3 pequeño.** Es la excepción de la regla: el acompañante baja como v3/|N|. Hay 37 conjuntos guardados con todos los campos necesarios. En 8 de ellos W prohíbe además u d d a todos los órdenes, y sin u d d el Q d L solo no rompe el protón a dimensión cuatro. Falta que F = 0 fije v3 mucho menor que N y que la pareja d de más pese por W con pocos vevs.
+1. **Un vev más, N_ai, con v3 pequeño.** Es la excepción de la regla: el acompañante baja como v3/|N|. Hay 37 conjuntos guardados con todos los campos necesarios. En 8 (los de GE1) W prohíbe u d d a todos los órdenes, pero les sobran dos parejas d que solo pesan por K. En 14 (los de GH1) no sobra ninguna pareja d, pero W permite u d d. Falta un conjunto con las dos cosas.
 2. **La tercera familia completa**, con el neutrino 75 o 193 y el espejo 129. Da top, bottom y tau iguales en un solo doblete Q. He comprobado que W no cae en la red mínima de esos vevs, así que no hay prohibición de partida. Los 3 conjuntos guardados con el 75 y todas las parejas emparejables mueren porque F = 0 apaga el 422, y con él se pierden masas de K en los 12 puntos cúbicos probados en uno de ellos.
 3. **Un bottom cuártico no arregla la regla por sí solo.** Si L y Hd tienen la misma clase, el Q d L cuártico está igual de permitido.
 
@@ -108,15 +115,15 @@ Una sola masa de K elegida para todas las parejas. Los demás números salen del
 | Valores singulares r, r, \|x3\| y la excepción con N | `symbolic`, comprobado con los signos exactos |
 | Rangos de la paridad de materia a orden cúbico | `symbolic`, comprobado neutrino a neutrino |
 | Cuentas de la criba | `numerical`, números enteros; solo sobre los conjuntos guardados |
-| GB1 y GE1 resuelven F = D = 0 hasta grado 7 | `numerical`, doble precisión, residuo < 10⁻¹³; coeficientes de grado 4 a 7 supuestos; no son vacíos |
+| GB1, GE1 y GH1 resuelven F = D = 0 hasta grado 7 | `numerical`, doble precisión, residuo < 10⁻¹³; coeficientes de grado 4 a 7 supuestos; no son vacíos |
 | Acoplos, cotas y fuerzas de la tabla | `numerical` con módulo uno supuesto; cotas de orden de magnitud |
-| La ventana de K se cierra siempre | `conjecture`, tres ejemplos |
+| La ventana de K se cierra siempre que la d de más solo pese por K | `conjecture`, tres ejemplos |
 
 ## Límites
 
 * La lista guardada no es todo T3: son los conjuntos que otras tareas buscaron, casi todos con simetrías de orden 2 y 3. Las listas largas estaban en `/tmp`, no en el repositorio.
 * «Todo cúbico vale g» se ha calculado en el punto de T3. Una rama aún sin revisar (origin-5) encuentra una dirección en la que un plano interno crece. Las normalizaciones y los umbrales pueden cambiar a lo largo de ella. No supongo fijados los módulos geométricos.
-* Una misma masa de K para todas las parejas, sin derivarla. Fuerzas a dos lazos sin umbrales de cuerda.
+* Una misma masa de K para todas las parejas, sin derivarla. Con una segunda masa solo para las t, GE1 baja a 1,2: dos números elegidos y sigue sin cerrar. Fuerzas a dos lazos sin umbrales de cuerda.
 * Los cuatro generadores ocultos que GE1 deja sin romper no están estudiados.
 * No he abierto una referencia para el valor medido de V_tb.
 
@@ -128,16 +135,17 @@ Una sola masa de K elegida para todas las parejas. Los demás números salen del
 * R8363: Of 16605 stored sets of T3 none has a cubic top and bottom in one Q, no cubic Q d L or u d d, and F = 0 without an extra relation (`numerical`)
 * R8364: With ordinary matter parity and cubic masses only, at least one light d of T3 is a sextet state (`symbolic`)
 * R8365: Points GB1 and GE1 avoid the rule and solve F = D = 0 to degree 7, not certified; the K mass that satisfies the proton bound removes the bottom (`numerical`)
+* R8367: Point GH1 of T3 solves F = D = 0 to degree 7 with no extra u, d or e pair and every remaining pair allowed in K; u d d and Q d L in W require partners above 1.5e13 GeV (`numerical`)
 * R8366: Correction: the u d d of S1 at K masses below 1e13 GeV was overestimated by a colour ordering error (`numerical`)
 
 ## Siguiente paso exacto
 
-Tomar los 8 conjuntos con N, 255 y 279 en los que W prohíbe u d d. Escribir la masa de la pareja d de más (clase de 226, 357 y 369) y pedir, con las reglas exactas de `Couplings.deg`, un término de W con tres vevs o menos. Si no existe en ninguno, esta salida queda cerrada en la lista. Si existe, resolver ese conjunto a grado 9 y contar el rango.
+Partir de los 14 conjuntos de GH1 y añadir una sola condición: una simetría que prohíba a la vez las tres clases de u d d que hoy permite W. Las cargas de las familias ya están en `t3_screen.py`; la condición es lineal en las cargas módulo 2 y módulo 3, así que se decide con números enteros y sin sorteos. Si existe con W fuera de la red de los vevs, resolverla a grado 7 con C y v2 encendidos, que son los que dan el bottom cúbico. Si no existe, esta salida queda cerrada en la lista.
 
 ## Archivos
 
-Scripts: `t3_screen.py` (criba), `t3_screen_rule.py` (regla), `t3_screen_point.py` (acoplos en un punto), `t3_screen_test.py` (prueba). Datos: `data/t3_screen_table.json`, `t3_screen_rule.json`, `t3_screen_candidates.json`, `t3_screen_points.json`, `t3_screen_couplings.json`, `t3_screen_forces_GB1.json`, `t3_screen_forces_GE1.json`, `t3_screen_forces_heavy.json`.
+Scripts: `t3_screen.py` (criba), `t3_screen_rule.py` (regla), `t3_screen_point.py` (acoplos en un punto), `t3_screen_test.py` (prueba). Datos: `data/t3_screen_table.json`, `t3_screen_rule.json`, `t3_screen_candidates.json`, `t3_screen_points.json`, `t3_screen_couplings.json`, `t3_screen_forces_GB1.json`, `t3_screen_forces_GE1.json`, `t3_screen_forces_heavy.json`. Los puntos se resolvieron con `t3_small_solve.Solver.solve(S, 7)` y los signos cúbicos exactos de `t3_proton_cubic.physical`; los sorteos de arranque no están guardados, los puntos sí.
 
 ## Línea del mapa
 
-T3, bottom frente a Q d L: **regla exacta encontrada**. El choque es forzoso para el bottom de d226 o d267 y no para el de d379; ninguno de los 16 605 conjuntos guardados pasa todo, y los dos puntos que esquivan la regla fallan por el protón y las fuerzas.
+T3, bottom frente a Q d L: **regla exacta encontrada**. El choque es forzoso para el bottom de d226 o d267 y no para el de d379; ninguno de los 16 605 conjuntos guardados pasa todo, y los puntos que esquivan la regla (GB1, GE1, GH1; no certificados) fallan por el protón y las fuerzas.

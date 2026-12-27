@@ -11,6 +11,8 @@ import itertools
 from collections import defaultdict
 
 import numpy as np
+from scipy.sparse import csr_matrix
+from scipy.sparse.linalg import lsmr
 
 
 class Split:
@@ -87,11 +89,24 @@ class Split:
                             else:
                                 assert abs(self.sign[j] - s) < 1e-9, "the multiplet is not a product"
             assert len(seen) == len(ii)
+        # multiplets with the same action under a factor share its tensors; slots where the factor acts trivially drop out
+        self.kind, names = [{} for _ in range(n)], [{} for _ in range(n)]
+        for k in range(n):
+            for u, l in self.rep[k].items():
+                if any(l):
+                    self.kind[k][u] = names[k].setdefault(repr([sorted(e.items()) for e in l]), u)
         self.memo = {}
 
     def factor(self, k, slots):
-        """(tuples of weights, orthonormal rows) of the invariant tensors of factor k in the ordered slots (multiplets)."""
+        """(places of the slots where factor k acts, {tuple of weights: number}, rows spanning the invariant tensors of factor k on them)."""
+        at = sorted((p for p, u in enumerate(slots) if u in self.kind[k]), key=lambda p: (self.kind[k][slots[p]], p))
+        num, nl = self.tensor(k, tuple(self.kind[k][slots[p]] for p in at))
+        return at, num, nl
+
+    def tensor(self, k, slots):
         key = (k, slots)
+        if not slots:
+            return {(): 0}, np.ones((1, 1))
         if key in self.memo:
             return self.memo[key]
         ws = [sorted({self.wt[k][i] for i in np.flatnonzero(self.mult == u)}) for u in slots]
@@ -105,7 +120,7 @@ class Split:
             self.memo[key] = ([], np.zeros((0, 0)))
             return self.memo[key]
         num, n = {t: i for i, t in enumerate(tup)}, len(self.act[k][0])
-        rows = []
+        r_, c_, y_, nr = [], [], [], 0
         for r in range(n):
             img = {}
             for t, i in num.items():
@@ -113,18 +128,24 @@ class Split:
                     e = self.rep[k][u][r].get(t[p])
                     if e:
                         v = (*t[:p], e[0], *t[p + 1 :])
-                        img.setdefault(v, {})
-                        img[v][i] = img[v].get(i, 0) + e[1]
-            rows += list(img.values())
-        m = np.zeros((len(rows), len(tup)))
-        for i, r in enumerate(rows):
-            for j, x in r.items():
-                m[i, j] = x
-        if len(m):
-            ev, vec = np.linalg.eigh(m.T @ m)
+                        if v not in img:
+                            img[v], nr = nr, nr + 1
+                        r_.append(img[v])
+                        c_.append(i)
+                        y_.append(e[1])
+        m = csr_matrix((y_, (r_, c_)), shape=(max(nr, 1), len(tup)))
+        if len(tup) <= 700:
+            ev, vec = np.linalg.eigh((m.T @ m).toarray())
             nl = vec[:, ev < 1e-8].T
-        else:
-            nl = np.eye(len(tup))
+        else:  # two fixed vectors of the null space are enough: every coupling uses fixed combinations
+            nl = []
+            for q in range(2):
+                v = np.random.default_rng(q).normal(size=len(tup))
+                for _ in range(3):
+                    v = v - lsmr(m, m @ v, atol=1e-13, btol=1e-13, conlim=1e13, maxiter=800)[0]
+                if np.linalg.norm(v) > 1e-6 * len(tup) ** 0.5:
+                    nl.append(v / np.linalg.norm(v))
+            nl = np.array(nl).reshape(len(nl), len(tup))
         self.memo[key] = (num, nl)
         return self.memo[key]
 
@@ -133,10 +154,10 @@ class Split:
         slots = tuple(sorted(self.mult[list(mono[0])].tolist()))
         rng, ten = np.random.default_rng(seed), []
         for k in range(self.nf):
-            num, nl = self.factor(k, slots)
+            at, num, nl = self.factor(k, slots)
             if not len(nl):
                 return None
-            ten.append((num, rng.normal(size=len(nl)) @ nl))
+            ten.append((at, num, rng.normal(size=len(nl)) @ nl))
         out = []
         for u in mono:
             by = defaultdict(list)
@@ -145,8 +166,8 @@ class Split:
             tot = 0.0
             for c in itertools.product(*[set(itertools.permutations(by[x])) for x in sorted(by)]):
                 t, x = [i for l in c for i in l], 1.0
-                for k, (num, v) in enumerate(ten):
-                    j = num.get(tuple(self.wt[k][i] for i in t))
+                for k, (at, num, v) in enumerate(ten):
+                    j = num.get(tuple(self.wt[k][t[p]] for p in at))
                     if j is None:
                         x = 0.0
                         break

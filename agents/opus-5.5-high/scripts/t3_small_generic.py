@@ -31,6 +31,9 @@ class Generic(Equations):
 
     def __init__(self, base, S, xs, deg):
         super().__init__(base, S, xs, deg, 4, 200000)
+        for a, x in enumerate(self.T):  # couplings of higher degree stored whole (t3_small_invariants.py): no products with them
+            if base.t.I[a][1] > deg and len(x[2]):
+                self.list.append((a, [], np.exp(2j * np.pi * ((len(self.list) + 1) * GOLD % 1))))
         dg, num, self.deg, self.of, key = [i[1] for i in base.t.I], {}, [], [], {}
         for a, r, k in self.list:
             c = tuple(sorted((a, *r)))

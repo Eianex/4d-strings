@@ -26,13 +26,19 @@ from t3_vacuum_two import Torus
 KINDS = ["e", "f", "L", "D", "u", "t", "d", "Q"]  # order of t3_vacuum_exotics.columns
 
 
+def six(w):
+    return [int(6 * Fr(x)) for x in w] + [0] * 10
+
+
+def sub(a, *b):
+    return [x - sum(y) for x, *y in zip(a, *b, strict=True)]
+
+
 class Scan:
     def __init__(self, m):
         self.m, self.T = m, Torus(m)
         self.names, self.size, self.mat = columns(m)
-        six = lambda w: [int(6 * Fr(x)) for x in w] + [0] * 10
         self.sm = [six(w) for w in m.d["colour and weak"]]
-        sub = lambda a, *b: [x - sum(y) for x, *y in zip(a, *b, strict=True)]
         full = hnf([*m.v, *m.R, m.W, *self.sm])
         self.roots = [r for r in self.T.hidden if coords(full, r) is not None]
         vec = [m.v[i] for i in m.ne] + self.roots

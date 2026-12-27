@@ -19,8 +19,6 @@ import k_masses as km
 import numpy as np
 from t2_vacuum import Model, hnf, member
 from t2_vacuum_solve import terms
-from t3_point_exact import WEIGHT
-from t3_small_list import in_k
 from t3_vacuum_two import Torus
 
 

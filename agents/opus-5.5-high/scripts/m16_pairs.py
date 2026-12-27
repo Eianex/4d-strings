@@ -78,12 +78,12 @@ def one(ct, r, x, cap):
     w = lambda *f: inside(b, m.t - sum(m.x[j] for j in f))  # noqa: E731
     groups = lambda k: list({tuple(j for j in st[k] if inside(b, m.x[j] - m.x[i])) for i in st[k]})  # noqa: E731
     # light matter: the class with most fields; checked with the Yukawas and the Majorana operator
-    best = [(q, u, d, l, e, hu, hd) for q in groups("Q") for u in groups("u") for hu in groups("H") if w(q[0], u[0], hu[0]) for hd in groups("L") if inside(b, m.x[hu[0]] + m.x[hd[0]]) for d in groups("d") if w(q[0], d[0], hd[0]) for l in groups("L") if inside(b, m.t - 2 * m.x[l[0]] - 2 * m.x[hu[0]])
-            for e in groups("e") if w(l[0], e[0], hd[0]) if min(len(q), len(u), len(d), len(l), len(e)) >= 3]
+    best = [(q, u, d, ll, e, hu, hd) for q in groups("Q") for u in groups("u") for hu in groups("H") if w(q[0], u[0], hu[0]) for hd in groups("L") if inside(b, m.x[hu[0]] + m.x[hd[0]]) for d in groups("d") if w(q[0], d[0], hd[0]) for ll in groups("L") if inside(b, m.t - 2 * m.x[ll[0]] - 2 * m.x[hu[0]])
+            for e in groups("e") if w(ll[0], e[0], hd[0]) if min(len(q), len(u), len(d), len(ll), len(e)) >= 3]
     assert len({tuple(map(min, z)) for z in best}) == 1, [list(map(len, z)) for z in best]
-    q, u, d, l, e, hu, hd = best[0]
+    q, u, d, ll, e, hu, hd = best[0]
     out = {"fields of the light classes Q u d L e Hu Hd": list(map(len, best[0]))}
-    for name, a, abar, p1, p2 in (("c = 0", "d", "db", (q, l), (u, d)), ("c = 2", "db", "d", (q, q), (u, e))):
+    for name, a, abar, p1, p2 in (("c = 0", "d", "db", (q, ll), (u, d)), ("c = 2", "db", "d", (q, q), (u, e))):
         g = [z for z in groups(a) if w(z[0], p1[0][0], p1[1][0])]
         h = [z for z in groups(a) if w(z[0], p2[0][0], p2[1][0])]
         assert g == h, "a pair couples to one side only"                      # the rule: same class on both sides
@@ -98,7 +98,7 @@ def one(ct, r, x, cap):
         ra, rb = (np.array([v is not None for v in k]) @ z.astype(int) > 0 for k in (A, B))
         out[name] = {"D": len(g), "partners": len(bar), "mass, vevs": M, "first coupling, vevs": A, "second coupling, vevs": B, "partners reached by both": int((ra & rb).sum()), "names": [m.c.name[j] for j in g], "partner names": [m.c.name[j] for j in bar]}
     # pairs that do not mediate
-    other = [j for j in st["d"] if j not in d and not w(j, q[0], l[0]) and not any(w(j, k) for k in st["db"] if w(k, q[0], q[0]))]
+    other = [j for j in st["d"] if j not in d and not w(j, q[0], ll[0]) and not any(w(j, k) for k in st["db"] if w(k, q[0], q[0]))]
     out["d fields outside the three classes"] = len(other)
     S = [j for j in st["db"] if w(d[0], j)]
     out["c = 1"] = {"D with the light ones": len(d), "partners": len(S), "mass, vevs": [[low(i, j) for j in S] for i in d]}

@@ -92,7 +92,7 @@ class Best:
             rows += [([(n + i, 1), (i, -1)], -np.inf, 0), ([(i, 1e-4), (n + i, -1)], -np.inf, 0)]
         rows += [([(i, 1) for i in c], 1, np.inf) for c in self.cuts]
         rows += [([(i, -1 if i in on else 1) for i in range(n)], 1 - len(on), np.inf) for on in self.nogood]
-        m, cost, at = 2 * n + len(ks), [], {j: i for i, j in enumerate(self.zero)}
+        m, at = 2 * n + len(ks), {j: i for i, j in enumerate(self.zero)}
         of = {j: 2 * n + z for z, k in enumerate(ks) for j in self.lab[k]}
         c = np.r_[-np.ones(n), np.zeros(n), [len(self.lab[k]) for k in ks]].tolist()
         for ar in self.rt:                                                   # a root of class t: one relation if it moves the vevs into some equation

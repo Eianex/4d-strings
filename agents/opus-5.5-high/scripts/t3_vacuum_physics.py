@@ -80,8 +80,8 @@ class Physics:
                          "QQQL": sum(ok(v[a], s(v[b], self.ra), s(v[c], self.th, self.rw), s(v[l], self.rw)) for a, b, c in itertools.combinations_with_replacement(Q, 3) for l in rest)})
         best.sort(key=lambda b: (b["mu"], -b["down"] - b["lepton"], b["QdL"]))
         r["H_d choices"] = best
-        r["udd"] = sum(ok(v[u], s(v[a], self.ra), s(v[b], self.th)) for u in U for a, b in itertools.combinations(D, 2))
-        r["uude"] = sum(ok(v[a], s(v[b], self.ra), s(v[c], self.th), v[e]) for a, b in itertools.combinations(U, 2) for c in D for e in E)
+        r["udd"] = sum(ok(v[u], s(v[a], self.rb), s(v[b], self.th)) for u in U for a, b in itertools.combinations(D, 2))
+        r["uude"] = sum(ok(v[a], s(v[b], self.rb), s(v[c], self.th), v[e]) for a, b in itertools.combinations(U, 2) for c in D for e in E)
         return r
 
 

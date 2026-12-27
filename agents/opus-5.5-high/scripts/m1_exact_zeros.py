@@ -15,6 +15,7 @@ import m1_m4_physics as ph
 import m1_m4_vacuum as mv
 import m4_exact_controlled as co
 import numpy as np
+from generic_count_lib import reduce
 
 RULE = {}
 
@@ -35,12 +36,16 @@ def matter(labels, p, y, nm, ny, seed=100):
     x = ph.Physics(labels, None, 0, seed, True, p)
     x.x = np.exp(y[:n] + 1j * y[n : 2 * n])
     o = ph.look(x, nm, ny)
-    best = None
+    best, m, b = None, p.ct.m, p.ct.m.lattice(p.t.on)
+    zero = reduce(b, [0] * len(m.t))
+    at = p.t.c.name.index
     for h in o["yukawas"]:
         for d in h["H_d"]:
+            if any(reduce(b, m.x[at(i)] + m.x[at(j)]) != zero for i in h["H_u"][:1] for j in d["L"][:1]):  # mu of class 0: a mass from K
+                continue
             v = max(h["up"], default=0), max(d["down"], default=0) + max(d["leptons"], default=0)
             if best is None or v > best[0]:
-                best = v, {"H_u": h["H_u"], "H_d": d["L"], "partner": d["partner class of H_u"], "up": h["up"], "up by vevs": h["up by vevs"], "down": d["down"], "down by vevs": d["down by vevs"], "leptons": d["leptons"], "leptons by vevs": d["leptons by vevs"]}
+                best = v, {"H_u": h["H_u"], "H_d": d["L"], "up": h["up"], "up by vevs": h["up by vevs"], "down": d["down"], "down by vevs": d["down by vevs"], "leptons": d["leptons"], "leptons by vevs": d["leptons by vevs"]}
     return {"without mass": {k: v["massless"] for k, v in o["masses"].items() if v["massless"]}, "masses": {k: v["values"][: v["pairs"]] for k, v in o["masses"].items()}, "Yukawas": best and best[1], "misfit": o["misfit of exact terms"]}, o
 
 

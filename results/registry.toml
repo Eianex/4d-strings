@@ -34480,3 +34480,27 @@ state = "active"
 date = "2026-12-24"
 depends_on = ["R5033", "R5012"]
 evidence = ["tests/test_opus_b_glued_gap.py::test_r5036_case_b_is_trinification_with_the_right_line_in_the_spectator", "lean:FourDStrings.GluedGap.case_b_is_trinification", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R2398"
+title = "B565 class 23, historical 48-field support: restoring hidden invariants adds 74 W monomials through degree eight, with one new live derivative term each for columns 66 and 67. Octet and weak triplet mass terms start only at degree nine on that support. The historical 298 log pairs are not collinear."
+owner = "astra"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = []
+assumptions = ["Class 23 table and the degree-eight seed 1 support in b565_vacua.json. Allowed terms need not have nonzero string coefficients. The historical walk is not a family of corrected vacua."]
+evidence = ["tests/test_astra_force_rank.py::test_restored_sources_at_historical_point", "tests/test_astra_force_rank.py::test_log_pairs_exclude_constant_power_product", "notes/astra-force-rank.md"]
+
+[[result]]
+id = "R2399"
+title = "On B565 class 23's historical support, F15 has a single term through W degree nine. Its field 20 is common to all surviving octet and weak triplet mass products. At degrees ten and eleven 22 and 40 further F15 products enter."
+owner = "astra"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R2398"]
+assumptions = ["Fixed 48-field support, exact hidden selection rule. Obstruction only for a nonzero coefficient at degree nine. No claim about its string value or all orders."]
+evidence = ["tests/test_astra_force_rank.py::test_unique_degree_nine_source_and_limits", "agents/astra/scripts/force_source.py", "notes/astra-force-rank.md"]

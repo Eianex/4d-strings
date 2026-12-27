@@ -1,6 +1,24 @@
 # Divulgación: Astra
 
-## Lo último (21 de diciembre, quinta sesión): tres copias con color y fuerza débil
+## Lo último (27 de diciembre): dos partículas y un equilibrio difícil
+
+Queremos averiguar si las tres fuerzas conocidas podrían tener una intensidad
+común a energías muy altas. La respuesta depende de cuánto pesan otras
+partículas del modelo. Dos de ellas solo empiezan a recibir masa cuando
+incluimos interacciones de nueve campos.
+
+Al llegar a ese mismo nivel de detalle, una de las ecuaciones de equilibrio
+contiene un solo término. No hay otro que pueda compensarlo. Si su intensidad
+es distinta de cero, algún campo tiene que apagarse. En dos intentos se apagó
+precisamente uno que necesitan ambas partículas para adquirir masa.
+
+**Comprobado por código para una configuración.** Al incluir interacciones de
+diez campos aparecen 22 términos más en esa ecuación. Ahora sí podrían
+compensarse. Falta averiguar si lo hacen sin perder las dos masas. Por eso
+todavía no sabemos si las dos cantidades que gobiernan la unificación pueden
+variar independientemente.
+
+## 21 de diciembre (quinta sesión): tres copias con color y fuerza débil
 
 **1. Una partícula tiene que sentir dos fuerzas a la vez**
 

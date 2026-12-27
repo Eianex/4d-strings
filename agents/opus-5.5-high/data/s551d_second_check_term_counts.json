@@ -1,0 +1,200 @@
+{
+ "A": {
+  "shape": [
+   3,
+   3,
+   6
+  ],
+  "terms by total degree (all; kept = inside a true invariant)": {
+   "3": 1,
+   "4": 1,
+   "6": 7,
+   "7": 12,
+   "8": 92,
+   "kept 3": 1,
+   "kept 4": 1,
+   "kept 6": 7,
+   "kept 7": 12,
+   "kept 8": 91
+  },
+  "flagged by rule I but inside a true invariant, by total degree": {}
+ },
+ "Ap": {
+  "shape": [
+   3,
+   5,
+   6
+  ],
+  "terms by total degree (all; kept = inside a true invariant)": {
+   "3": 4,
+   "6": 8,
+   "7": 63,
+   "8": 234,
+   "kept 3": 4,
+   "kept 6": 8,
+   "kept 7": 63,
+   "kept 8": 232
+  },
+  "flagged by rule I but inside a true invariant, by total degree": {
+   "7": 2,
+   "8": 14
+  }
+ },
+ "B": {
+  "shape": [
+   3,
+   5,
+   6
+  ],
+  "terms by total degree (all; kept = inside a true invariant)": {
+   "3": 2,
+   "5": 4,
+   "6": 14,
+   "7": 41,
+   "8": 203,
+   "kept 3": 2,
+   "kept 5": 4,
+   "kept 6": 14,
+   "kept 7": 40,
+   "kept 8": 203
+  },
+  "flagged by rule I but inside a true invariant, by total degree": {
+   "6": 2,
+   "7": 2,
+   "8": 8
+  }
+ },
+ "Bp": {
+  "shape": [
+   3,
+   5,
+   6
+  ],
+  "terms by total degree (all; kept = inside a true invariant)": {
+   "3": 3,
+   "4": 2,
+   "5": 5,
+   "6": 29,
+   "7": 60,
+   "8": 249,
+   "kept 3": 3,
+   "kept 4": 2,
+   "kept 5": 5,
+   "kept 6": 29,
+   "kept 7": 60,
+   "kept 8": 247
+  },
+  "flagged by rule I but inside a true invariant, by total degree": {
+   "8": 6
+  }
+ },
+ "F": {
+  "shape": [
+   3,
+   3,
+   3,
+   5
+  ],
+  "terms by total degree (all; kept = inside a true invariant)": {
+   "10": 273,
+   "8": 33,
+   "9": 74,
+   "kept 10": 273,
+   "kept 8": 33,
+   "kept 9": 69
+  },
+  "flagged by rule I but inside a true invariant, by total degree": {}
+ },
+ "R": {
+  "shape": [
+   3,
+   3,
+   5,
+   5
+  ],
+  "terms by total degree (all; kept = inside a true invariant)": {
+   "10": 1253,
+   "4": 2,
+   "7": 4,
+   "8": 78,
+   "9": 289,
+   "kept 10": 1246,
+   "kept 4": 2,
+   "kept 7": 4,
+   "kept 8": 78,
+   "kept 9": 280
+  },
+  "flagged by rule I but inside a true invariant, by total degree": {
+   "9": 4,
+   "10": 8
+  }
+ },
+ "MN": {
+  "shape": [
+   66,
+   66
+  ],
+  "terms by total degree (all; kept = inside a true invariant)": {
+   "3": 74,
+   "4": 211,
+   "5": 126,
+   "6": 1130,
+   "7": 2879,
+   "8": 11725,
+   "kept 3": 74,
+   "kept 4": 211,
+   "kept 5": 125,
+   "kept 6": 1125,
+   "kept 7": 2800,
+   "kept 8": 11436
+  },
+  "flagged by rule I but inside a true invariant, by total degree": {
+   "6": 26,
+   "7": 34,
+   "8": 240
+  }
+ },
+ "yn": {
+  "shape": [
+   5,
+   4,
+   66
+  ],
+  "terms by total degree (all; kept = inside a true invariant)": {
+   "3": 6,
+   "4": 11,
+   "5": 24,
+   "6": 131,
+   "7": 675,
+   "8": 2805,
+   "kept 3": 6,
+   "kept 4": 11,
+   "kept 5": 24,
+   "kept 6": 131,
+   "kept 7": 664,
+   "kept 8": 2760
+  },
+  "flagged by rule I but inside a true invariant, by total degree": {
+   "7": 44,
+   "8": 54
+  }
+ },
+ "dimension 4": {
+  "u d d": {
+   "entries of odd parity": 183,
+   "terms with 0 to 4 even vevs allowed by charge conservation": 0
+  },
+  "Q d L": {
+   "entries of odd parity": 197,
+   "terms with 0 to 4 even vevs allowed by charge conservation": 0
+  },
+  "L L e": {
+   "entries of odd parity": 205,
+   "terms with 0 to 4 even vevs allowed by charge conservation": 0
+  },
+  "H L": {
+   "entries of odd parity": 28,
+   "terms with 0 to 4 even vevs allowed by charge conservation": 0
+  }
+ }
+}

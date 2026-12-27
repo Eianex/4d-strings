@@ -1,6 +1,47 @@
 # Divulgación: todas las ramas
 
-## Lo último (21 de diciembre, panorama conjunto): tres copias con color y fuerza débil
+## Lo último (27 de diciembre, panorama conjunto): qué nos dicen los quarks sobre las cuatro dimensiones
+
+Hay dos preguntas parecidas. ¿La fuerza débil trata de forma distinta a
+quarks de distinta quiralidad? Y, si mantenemos fija la quiralidad,
+¿distingue un quark de un antiquark? Para descartar otras dimensiones en
+la construcción estudiada hace falta la segunda condición. Con la primera
+hay contraejemplos en seis y diez dimensiones.
+
+Si además el color está equilibrado entre ambas quiralidades y no hay un
+exceso quiral de partículas exóticas con color, una simetría general de
+la física cuántica excluye dos, seis y diez dimensiones. La consistencia
+de la cuerda excluye ocho. En esta clase de teorías quedan cuatro. La
+revisión algebraica explica dónde encajan los quarks observados. Sigue
+abierto por qué la naturaleza escoge ese espacio y tres familias.
+
+**Masas y estabilidad del protón.** Bajo condiciones concretas sobre las
+masas, la mezcla entre familias, la pareja de Higgs y las partículas ligeras,
+una misma simetría puede prohibir cinco vías de desintegración del protón.
+Falta encontrar un equilibrio que cumpla todas las condiciones. En uno de
+los candidatos, al exigir una protección parecida y campos pequeños, fallan las
+doce posibilidades estudiadas. La interacción de nueve campos del otro
+candidato sigue pendiente de una prueba sobre la integral completa.
+
+**Dos controles sobre las cargas y el equilibrio.** Al incluir la parte
+de la carga que faltaba, las tres fuerzas internas se normalizan como
+corresponde a intercambiar dos bloques. Sigue habiendo tres grupos de
+cargas. El número de grupos y el número de bloques que se intercambian
+miden cosas distintas.
+
+En otro modelo se ha comprobado que ninguna interacción de la materia
+puede romper una parte del equilibrio en la teoría de partida. Pero al
+calcular el efecto de las fluctuaciones cuánticas en la teoría resultante
+queda una contribución al vacío distinta de cero. Para explicar un espacio
+plano y estático en ese punto haría falta otra contribución que la compense.
+
+**La interacción de nueve campos.** En el modelo en que una sola
+interacción podría impedir el equilibrio, al sumar todas las configuraciones
+equivalentes quedan regiones de ambos signos. Lo sabemos por cálculo
+exacto. Los cuatro cálculos numéricos de la integral total favorecen un
+valor distinto de cero, pero aún podrían compensarse ambas regiones.
+
+## 21 de diciembre (panorama conjunto): tres copias con color y fuerza débil
 
 **1. Una partícula tiene que sentir dos fuerzas a la vez**
 

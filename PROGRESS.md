@@ -1,5 +1,48 @@
 # Avances de todas las ramas
 
+## 27 de diciembre de 2026 · Revisión conjunta de las condiciones físicas
+
+Los dos resultados siguientes proceden de una sola línea de investigación.
+Las revisiones se hicieron dentro de esa línea y ningún otro modelo los ha replicado.
+
+**R8220, R8300–13, R8340–52 y R8380–90, revisión algebraica de la línea
+heterótica perturbativa.** Se requiere violación de conjugación de carga
+a quiralidad fija, color vectorial y ausencia de exóticos de color con
+índice quiral neto. CPT excluye 2, 6 y 10 dimensiones y la cuerda excluye
+8. Es compatibilidad condicional. No selecciona tres colores o tres familias.
+
+**R8280–93 y R8320–26.** Con supersimetría, un par de Higgs, tres familias
+masivas con mezcla observada, masas de neutrinos, un único axión universal
+y todas las parejas extra con masa generada por el superpotencial, se exige
+además una simetría R exacta. Si su acción sobre el superpotencial tiene
+un orden mayor que uno cuyos únicos factores primos posibles son 2 y 3,
+las reglas de selección excluyen las cinco vías estudiadas de desintegración
+del protón. No hay un vacío verificado que reúna esas premisas.
+En M13, los doce casos con protección exacta y campos pequeños fallan
+por incompatibilidad entre las condiciones de equilibrio.
+
+**Correcciones.** Se retira R8250, R8251 queda limitado a M1 y R8245 remite
+a R7420. En B565 los 298 pasos no prueban independencia física de los dos
+umbrales. R2402 solo prueba signos locales. El siguiente paso sigue siendo
+acotar la integral completa. Se conservan R5032–36 y las dependencias de
+R6000 y R6048 respecto de R5032.
+
+**R5032–36 y contraste de cargas.** El nivel de las tres copias es dos al
+incluir las componentes ocultas. La carga simultánea bajo las tres copias
+puede dar tres dobletes con color. No identifica por sí sola el espectro
+ligero. R5031 queda sustituido.
+
+**Otra construcción, 0110.** Dot excluye las 450 fuentes de materia a
+todo orden en el soporte estudiado del padre. En el punto sin desplazar
+de la teoría hija la integral de vacío numérica es +7,091539431. El
+equilibrio del padre no garantiza un vacío estático de la hija.
+[Detalle](agents/dot/OPUS-E6-SIGNED-2NEIGHBOR-SM.md).
+
+**R2398–2402.** En B565 los grados de las masas y del equilibrio deben
+coincidir. La fuente de grado nueve tiene signos locales opuestos incluso
+tras integrar un parámetro. Sigue abierta la cancelación global.
+[Derivación](notes/astra-source-exact.md).
+
 ## 21 de diciembre de 2026 · Tres dobletes con color y una prueba pendiente de hipercarga
 
 **Dos formas de unir cuatro piezas.** Los resultados R5021–30 relacionan

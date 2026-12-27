@@ -1,0 +1,555 @@
+{
+ "mu8_mu10": {
+  "orders": "d:2,2,3,4,6;L:1,1,3,3,4,5;Q:1,3;u:2;e:1,1,2",
+  "light coloured pairs allowed": true,
+  "1e+03": [
+   {
+    "copies": 0,
+    "miss": 3.252,
+    "1/alpha_st": 7.05,
+    "eps": 0.07,
+    "chosen": [],
+    "sum of logs": {}
+   },
+   {
+    "copies": 1,
+    "miss": 1.713,
+    "1/alpha_st": 10.12,
+    "eps": 0.4,
+    "chosen": [
+     "Q (k=3)"
+    ],
+    "sum of logs": {
+     "Q": 10.8
+    }
+   },
+   {
+    "copies": 2,
+    "miss": 0.0,
+    "1/alpha_st": 5.71,
+    "eps": 0.1,
+    "chosen": [
+     "d (k=2)",
+     "Q (k=1)"
+    ],
+    "sum of logs": {
+     "d": 30.7,
+     "Q": 11.7
+    }
+   }
+  ],
+  "1e+06": [
+   {
+    "copies": 0,
+    "miss": 4.183,
+    "1/alpha_st": 8.05,
+    "eps": 0.05,
+    "chosen": [],
+    "sum of logs": {}
+   },
+   {
+    "copies": 1,
+    "miss": 1.943,
+    "1/alpha_st": 11.52,
+    "eps": 0.4,
+    "chosen": [
+     "Q (k=1)"
+    ],
+    "sum of logs": {
+     "Q": 13.2
+    }
+   },
+   {
+    "copies": 2,
+    "miss": 0.0,
+    "1/alpha_st": 8.97,
+    "eps": 0.25,
+    "chosen": [
+     "d (k=2)",
+     "Q (k=1)"
+    ],
+    "sum of logs": {
+     "d": 29.9,
+     "Q": 15.7
+    }
+   }
+  ],
+  "1e+09": [
+   {
+    "copies": 0,
+    "miss": 5.152,
+    "1/alpha_st": 11.22,
+    "eps": 0.1,
+    "chosen": [],
+    "sum of logs": {}
+   },
+   {
+    "copies": 1,
+    "miss": 2.172,
+    "1/alpha_st": 13.35,
+    "eps": 0.5,
+    "chosen": [
+     "Q (k=3)"
+    ],
+    "sum of logs": {
+     "Q": 18.7
+    }
+   },
+   {
+    "copies": 2,
+    "miss": 0.211,
+    "1/alpha_st": 11.81,
+    "eps": 0.5,
+    "chosen": [
+     "d (k=2)",
+     "Q (k=3)"
+    ],
+    "sum of logs": {
+     "d": 27.8,
+     "Q": 21.0
+    }
+   }
+  ],
+  "1e+12": [
+   {
+    "copies": 0,
+    "miss": 6.137,
+    "1/alpha_st": 13.47,
+    "eps": 0.13,
+    "chosen": [],
+    "sum of logs": {}
+   },
+   {
+    "copies": 1,
+    "miss": 2.391,
+    "1/alpha_st": 14.33,
+    "eps": 0.4,
+    "chosen": [
+     "Q (k=1)"
+    ],
+    "sum of logs": {
+     "Q": 21.6
+    }
+   },
+   {
+    "copies": 2,
+    "miss": 0.598,
+    "1/alpha_st": 13.36,
+    "eps": 0.5,
+    "chosen": [
+     "d (k=2)",
+     "Q (k=1)"
+    ],
+    "sum of logs": {
+     "d": 25.4,
+     "Q": 23.7
+    }
+   },
+   {
+    "copies": 3,
+    "miss": 0.0,
+    "1/alpha_st": 6.94,
+    "eps": 0.03,
+    "chosen": [
+     "d (k=2)",
+     "d (k=2)",
+     "Q (k=1)"
+    ],
+    "sum of logs": {
+     "d": 51.5,
+     "Q": 25.3
+    }
+   }
+  ]
+ },
+ "mu11": {
+  "orders": "d:2,2,3,4,6;L:1,1,2,3,3,5;Q:1,3;u:2;e:1,1,2",
+  "light coloured pairs allowed": true,
+  "1e+03": [
+   {
+    "copies": 0,
+    "miss": 2.88,
+    "1/alpha_st": 5.46,
+    "eps": 0.03,
+    "chosen": [],
+    "sum of logs": {}
+   },
+   {
+    "copies": 1,
+    "miss": 1.563,
+    "1/alpha_st": 7.37,
+    "eps": 0.1,
+    "chosen": [
+     "Q (k=3)"
+    ],
+    "sum of logs": {
+     "Q": 14.2
+    }
+   },
+   {
+    "copies": 2,
+    "miss": 0.0,
+    "1/alpha_st": 5.39,
+    "eps": 0.07,
+    "chosen": [
+     "d (k=2)",
+     "Q (k=1)"
+    ],
+    "sum of logs": {
+     "d": 26.5,
+     "Q": 11.7
+    }
+   }
+  ],
+  "1e+06": [
+   {
+    "copies": 0,
+    "miss": 3.735,
+    "1/alpha_st": 6.34,
+    "eps": 0.02,
+    "chosen": [],
+    "sum of logs": {}
+   },
+   {
+    "copies": 1,
+    "miss": 1.758,
+    "1/alpha_st": 8.08,
+    "eps": 0.07,
+    "chosen": [
+     "Q (k=1)"
+    ],
+    "sum of logs": {
+     "Q": 13.8
+    }
+   },
+   {
+    "copies": 2,
+    "miss": 0.0,
+    "1/alpha_st": 5.94,
+    "eps": 0.05,
+    "chosen": [
+     "d (k=2)",
+     "Q (k=1)"
+    ],
+    "sum of logs": {
+     "d": 30.3,
+     "Q": 16.3
+    }
+   }
+  ],
+  "1e+09": [
+   {
+    "copies": 0,
+    "miss": 4.684,
+    "1/alpha_st": 8.09,
+    "eps": 0.02,
+    "chosen": [],
+    "sum of logs": {}
+   },
+   {
+    "copies": 1,
+    "miss": 1.982,
+    "1/alpha_st": 7.77,
+    "eps": 0.03,
+    "chosen": [
+     "Q (k=3)"
+    ],
+    "sum of logs": {
+     "Q": 25.4
+    }
+   },
+   {
+    "copies": 2,
+    "miss": 0.093,
+    "1/alpha_st": 11.47,
+    "eps": 0.4,
+    "chosen": [
+     "d (k=2)",
+     "Q (k=1)"
+    ],
+    "sum of logs": {
+     "d": 27.8,
+     "Q": 19.7
+    }
+   }
+  ],
+  "1e+12": [
+   {
+    "copies": 0,
+    "miss": 5.689,
+    "1/alpha_st": 10.0,
+    "eps": 0.02,
+    "chosen": [],
+    "sum of logs": {}
+   },
+   {
+    "copies": 1,
+    "miss": 2.212,
+    "1/alpha_st": 12.13,
+    "eps": 0.13,
+    "chosen": [
+     "Q (k=1)"
+    ],
+    "sum of logs": {
+     "Q": 22.0
+    }
+   },
+   {
+    "copies": 2,
+    "miss": 0.481,
+    "1/alpha_st": 13.01,
+    "eps": 0.4,
+    "chosen": [
+     "d (k=2)",
+     "Q (k=3)"
+    ],
+    "sum of logs": {
+     "d": 25.4,
+     "Q": 25.5
+    }
+   }
+  ]
+ },
+ "F_masses_only": {
+  "orders": "d:2,2,5,6,6;L:1,1,3,3,6,6;Q:1,8;u:2;e:1,1,2",
+  "light coloured pairs allowed": true,
+  "1e+03": [
+   {
+    "copies": 0,
+    "miss": 1.781,
+    "1/alpha_st": 8.24,
+    "eps": 0.2,
+    "chosen": [],
+    "sum of logs": {}
+   },
+   {
+    "copies": 1,
+    "miss": 0.072,
+    "1/alpha_st": 5.8,
+    "eps": 0.13,
+    "chosen": [
+     "d (k=2)"
+    ],
+    "sum of logs": {
+     "d": 27.6
+    }
+   }
+  ],
+  "1e+06": [
+   {
+    "copies": 0,
+    "miss": 2.067,
+    "1/alpha_st": 8.03,
+    "eps": 0.1,
+    "chosen": [],
+    "sum of logs": {}
+   },
+   {
+    "copies": 1,
+    "miss": 0.34,
+    "1/alpha_st": 5.71,
+    "eps": 0.07,
+    "chosen": [
+     "d (k=2)"
+    ],
+    "sum of logs": {
+     "d": 30.5
+    }
+   }
+  ],
+  "1e+09": [
+   {
+    "copies": 0,
+    "miss": 2.338,
+    "1/alpha_st": 6.56,
+    "eps": 0.03,
+    "chosen": [],
+    "sum of logs": {}
+   },
+   {
+    "copies": 1,
+    "miss": 0.789,
+    "1/alpha_st": 6.3,
+    "eps": 0.02,
+    "chosen": [
+     "L (k=6)"
+    ],
+    "sum of logs": {
+     "L": 0.0
+    }
+   },
+   {
+    "copies": 2,
+    "miss": 0.16,
+    "1/alpha_st": 11.61,
+    "eps": 0.5,
+    "chosen": [
+     "d (k=2)",
+     "Q (k=8)"
+    ],
+    "sum of logs": {
+     "d": 27.8,
+     "Q": 21.0
+    }
+   }
+  ],
+  "1e+12": [
+   {
+    "copies": 0,
+    "miss": 3.564,
+    "1/alpha_st": 8.0,
+    "eps": 0.02,
+    "chosen": [],
+    "sum of logs": {}
+   },
+   {
+    "copies": 1,
+    "miss": 2.324,
+    "1/alpha_st": 14.06,
+    "eps": 0.4,
+    "chosen": [
+     "Q (k=8)"
+    ],
+    "sum of logs": {
+     "Q": 23.5
+    }
+   },
+   {
+    "copies": 2,
+    "miss": 0.547,
+    "1/alpha_st": 13.15,
+    "eps": 0.5,
+    "chosen": [
+     "d (k=2)",
+     "Q (k=1)"
+    ],
+    "sum of logs": {
+     "d": 25.4,
+     "Q": 20.3
+    }
+   },
+   {
+    "copies": 3,
+    "miss": 0.0,
+    "1/alpha_st": 8.49,
+    "eps": 0.02,
+    "chosen": [
+     "L (k=6)",
+     "L (k=6)",
+     "Q (k=1)"
+    ],
+    "sum of logs": {
+     "L": 3.8,
+     "Q": 11.0
+    }
+   }
+  ],
+  "note": "orders of an earlier programme with W up to degree 6; F_masses is the set in protected_two_sets.json"
+ },
+ "F_masses": {
+  "orders": "d:2,2,2,5,6;L:1,1,2,3,3,4;Q:1,8;u:2;e:1,1,2",
+  "light coloured pairs allowed": true,
+  "1e+03": [
+   {
+    "copies": 0,
+    "miss": 1.479,
+    "1/alpha_st": 8.24,
+    "eps": 0.16,
+    "chosen": [],
+    "sum of logs": {}
+   },
+   {
+    "copies": 1,
+    "miss": 0.012,
+    "1/alpha_st": 6.81,
+    "eps": 0.13,
+    "chosen": [
+     "d (k=6)"
+    ],
+    "sum of logs": {
+     "d": 31.4
+    }
+   }
+  ],
+  "1e+06": [
+   {
+    "copies": 0,
+    "miss": 1.67,
+    "1/alpha_st": 7.93,
+    "eps": 0.07,
+    "chosen": [],
+    "sum of logs": {}
+   },
+   {
+    "copies": 1,
+    "miss": 0.173,
+    "1/alpha_st": 7.01,
+    "eps": 0.07,
+    "chosen": [
+     "d (k=2)"
+    ],
+    "sum of logs": {
+     "d": 25.5
+    }
+   }
+  ],
+  "1e+09": [
+   {
+    "copies": 0,
+    "miss": 1.793,
+    "1/alpha_st": 6.99,
+    "eps": 0.02,
+    "chosen": [],
+    "sum of logs": {}
+   },
+   {
+    "copies": 1,
+    "miss": 0.419,
+    "1/alpha_st": 6.0,
+    "eps": 0.02,
+    "chosen": [
+     "d (k=2)"
+    ],
+    "sum of logs": {
+     "d": 28.0
+    }
+   }
+  ],
+  "1e+12": [
+   {
+    "copies": 0,
+    "miss": 3.165,
+    "1/alpha_st": 9.16,
+    "eps": 0.02,
+    "chosen": [],
+    "sum of logs": {}
+   },
+   {
+    "copies": 1,
+    "miss": 2.039,
+    "1/alpha_st": 11.0,
+    "eps": 0.07,
+    "chosen": [
+     "Q (k=1)"
+    ],
+    "sum of logs": {
+     "Q": 11.4
+    }
+   },
+   {
+    "copies": 2,
+    "miss": 0.413,
+    "1/alpha_st": 13.03,
+    "eps": 0.4,
+    "chosen": [
+     "d (k=2)",
+     "Q (k=1)"
+    ],
+    "sum of logs": {
+     "d": 25.4,
+     "Q": 19.2
+    }
+   }
+  ]
+ }
+}

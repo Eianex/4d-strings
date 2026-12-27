@@ -1,0 +1,52 @@
+{
+ "scan_fi_d4": {
+  "arguments": "fi 12 1 4 (before the polishing step)",
+  "tally": {
+   "models": 12,
+   "with invariants": 7,
+   "vacua": 38,
+   "plain": 20,
+   "unitary": 0,
+   "complex": 0,
+   "none": 0,
+   "outside, unitary": 11,
+   "outside, complex": 0,
+   "outside, none": 7
+  },
+  "kept": []
+ },
+ "scan_fi_d5": {
+  "arguments": "fi 30 2 5 OUT 2",
+  "tally": {
+   "models": 30,
+   "with invariants": 17,
+   "vacua": 84,
+   "plain": 54,
+   "unitary": 21,
+   "complex": 0,
+   "none": 0,
+   "outside, unitary": 9,
+   "outside, complex": 0,
+   "outside, none": 0,
+   "not polished": 0
+  },
+  "kept": []
+ },
+ "scan_nofi_d5": {
+  "arguments": "nofi 30 3 5 OUT 2",
+  "tally": {
+   "models": 30,
+   "with invariants": 25,
+   "vacua": 107,
+   "plain": 96,
+   "unitary": 4,
+   "complex": 0,
+   "none": 0,
+   "outside, unitary": 0,
+   "outside, complex": 0,
+   "outside, none": 7,
+   "not polished": 0
+  },
+  "kept": []
+ }
+}

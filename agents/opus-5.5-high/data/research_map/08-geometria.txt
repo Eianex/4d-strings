@@ -1,0 +1,55 @@
+@geo|raiz|family|A|M|Espacios curvos y mundos de seis dimensiones||8–18 dic|notes/front-b-5.md; notes/front-b-6.md; notes/core-15.md
+Se exploraron para entender de dónde sale el 24 y si la geometría da tres familias; no las da.
+Aquí las direcciones internas forman un espacio con curvatura, o se sustituyen por una teoría exacta sin geometría. La superficie K3, de cuatro direcciones, tiene un número característico de 24, el mismo 24 de las vibraciones de la cuerda.
+
+@cyz|geo|construction|X|M|Calabi–Yau hecho con K3 y un toro, dividido por el giro de orden 6|24 familias; número característico 48|17 dic|notes/front-b-5.md; notes/front-b-6.md; R1236; R1240-R1246
+Da 24 familias. Con el grupo E₆ las familias salen de cuatro en cuatro, así que tres es imposible en ese caso.
+Un Calabi–Yau es un espacio curvo de seis direcciones que conserva supersimetría. El número de familias es la mitad de su número característico: 48/2 = 24. Es el mismo 24 de K3 y se reparte en 6 en el volumen y 6 en cada uno de tres puntos fijos.
+
+@cycuatro|cyz|condition|X|C|Tres familias con un campo de fuerzas SU(3) (grupo final E₆)|familias = 4 veces los tripletes|17 dic|notes/front-b-6.md; R1251-R1254
+Imposible con las reglas locales usadas: el volumen aporta tantas familias como tripletes hay.
+Se cambió el campo de fuerzas que rellena el espacio, esperando una familia por punto fijo y ninguna en el volumen. La cuenta exacta obliga a que las dos partes estén ligadas. Las reglas de consistencia local son una hipótesis estándar.
+
+@cysu5|cyz|model|O|C|El campo SU(5) con tres familias en el volumen|3 familias en el volumen|17 dic|notes/front-b-6.md; R1255; R1256
+Una sola extensión da exactamente tres familias en el volumen; falta saber qué suman los puntos y curvas fijos.
+Es una puerta que se dejó anotada como conjetura. Los puntos fijos aportan familias de más y la contribución de una curva no está resuelta.
+
+@cycoc|cyz|condition|X|E|Dividir este espacio para pasar de 24 a 3||17 dic|notes/front-b-5.md; R1245
+No hay ninguna división sin puntos fijos que respete la fibra K3. Argumento físico.
+El truco habitual es dividir el espacio por una simetría libre y repartir las familias. Las simetrías disponibles siempre dejan puntos quietos.
+
+@k3x|geo|construction|S|M|El 24 contado como puntos fijos de K3||15–17 dic|notes/front-b-3.md; notes/front-b-4.md; R210; R1220; R1221; R1230
+Un giro de orden 6 de K3 deja exactamente 2 puntos quietos, y esos 2 coinciden con D − 2.
+Si se cuenta por órbitas, K3 dividida por el giro tiene dos grupos de cada tipo y 1/2 + 1/3 + 1/6 = 1 es un teorema ahí. Está demostrado como aritmética. Que sea la razón de que vivamos en 4 dimensiones es una conjetura que no se ha podido apoyar.
+
+@chl|geo|construction|A|M|La cuerda CHL de orden 6||16–17 dic|notes/core-13.md; R185-R188; R1223; R1225
+Es una teoría de 4 dimensiones conocida con la forma 6A, pero tiene demasiada supersimetría y ninguna familia quiral.
+Se obtiene girando K3 y dando a la vez un paso de un sexto alrededor de un círculo. Existe igual en 4, 5 y 6 dimensiones, así que la forma 6A sola no elige D = 4. Fue una corrección importante de la idea inicial.
+
+@r188|geo|model|A|C|Modelo sin raíces de cuatro dimensiones y N = 2|7 fuerzas y 32 pares de materia|16 dic|notes/rootless-6a.md; notes/rootless-spectrum.md; R188; R195; R198
+Ajusta la forma 6A sin vectores cortos, pero la supersimetría es doble y no hay familias quirales.
+Se construyó la red completa a mano y se calculó su espectro. No apareció en las tablas consultadas; si es nuevo no está decidido. En su punto de seis dimensiones aparece una fuerza SO(8) de nivel 3.
+
+@r220|geo|model|A|C|Segundo modelo sin raíces con N = 2|7 fuerzas y 80 pares de materia|16 dic|notes/r220-points.md; R220; R289
+Otra forma de orden 6 que también vale; no tiene un dual sencillo con espacio K3.
+Sirvió como contraejemplo: cumple las condiciones propuestas para seleccionar 6A y no es 6A. Tampoco tiene materia quiral.
+
+@seisd|geo|class|S|C|Dos mundos de seis dimensiones consistentes|dos modelos; H − V + 29 T = 273 en ambos|16 dic|notes/core-15.md; R182
+La alternativa de seis dimensiones pasa todas las pruebas de coherencia, así que no se puede descartar por anomalías.
+La fórmula es la condición de anomalías en seis dimensiones. Los dos modelos la cumplen exactamente. Por eso «D = 4 sale solo» necesita una hipótesis más.
+
+@r172|geo|model|X|B|Modelo E₇ × SU(2) × SU(9) en seis dimensiones|216 fuerzas y 460 pares|16 dic|notes/core-15.md; R172; R272
+Correcto, pero resultó ser un modelo ya publicado por otros con otro nombre.
+Se había construido desde la forma 6A y parecía nuevo. La búsqueda bibliográfica lo identificó con un orbifold conocido de E8 × E8. Es un control útil del método, no una vía propia.
+
+@gepner|geo|construction|A|M|Modelos de Gepner: espacio interno sin geometría|productos permitidos: 3683 en D = 2, 168 en D = 4, 17 en D = 6 y 3 en D = 8|15–16 dic|notes/core-9.md; R084; R123; R190
+Permiten dimensiones 2, 4, 6 y 8; no obligan a D = 4 ni se llevó ninguno a un mundo realista.
+Son teorías exactas construidas juntando piezas pequeñas. Con ellas se comprobó qué dimensiones admiten el acoplo 1/6 + 1/3 = 1/2. En D = 8 no aparece nunca; en D = 6 en seis casos y en D = 4 en 95.
+
+@formas|geo|class|S|C|Todas las formas de orden 6 posibles a la izquierda|23 formas: 18 con red explícita y 3 imposibles; 2 sin decidir|16–17 dic|notes/core-23.md; R218; R302
+6A no es la única forma que funciona con el giro Z6-II en cuatro dimensiones.
+Forma es la lista de longitudes de los lazos en que se agrupan las 24 vibraciones. Un primer recuento con otro giro daba 11 posibles. Con el giro Z6-II hay 18 construidas. El 6A se distingue por otras propiedades, no por ser el único coherente.
+
+@gemelo|geo|construction|A|M|El gemelo: K3 por un toro hexagonal|24 familias|17 dic|notes/front-b-4.md; notes/front-b-7.md; R1233; R1242; R1265; R1302
+Traduce los tres puntos fijos de Leech a una imagen geométrica, donde vuelven a salir 24 familias y no 3.
+El mismo giro de K3 se acompaña de un tercio de vuelta en un toro hexagonal. Al quitar la geometría, los 24 quedan reducidos a los 3 puntos fijos del plano de un tercio. Explica por qué hacen falta giros distintos en cada lado.

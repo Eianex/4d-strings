@@ -1,0 +1,1200 @@
+{
+"note": "hand-derived consistency conditions of the published definitions; exact",
+"cases (n, roots of L)": {
+"6": [
+7,
+228
+],
+"13": [
+4,
+174
+],
+"14": [
+10,
+174
+],
+"17": [
+4,
+120
+],
+"20": [
+7,
+66
+],
+"22": [
+10,
+66
+]
+},
+"control, wrong h": {
+"tried": 2320,
+"rejected": 2315,
+"rejected by: nu h = h, nu s = s": 0,
+"rejected by: 12 h and 3 s in L": 0,
+"rejected by: theta^6 = 1": 2206,
+"rejected by: level matching, order 3": 2081,
+"rejected by: level matching, order 2": 1831
+},
+"models": [
+{
+"key": "07068F5DE5B3",
+"list": "wide",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 32,
+"neutral vectors": 18
+},
+{
+"key": "847A0ABC2637",
+"list": "wide",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 32,
+"neutral vectors": 18
+},
+{
+"key": "51F24FDA066A",
+"list": "wide",
+"case": "6",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 7,
+"dimension of the group": 35,
+"neutral vectors": 15
+},
+{
+"key": "B5D572C08D8E",
+"list": "wide",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 40,
+"neutral vectors": 18
+},
+{
+"key": "DEE022226ED3",
+"list": "wide",
+"case": "20",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 7,
+"dimension of the group": 27,
+"neutral vectors": 15
+},
+{
+"key": "06F99C5C7279",
+"list": "wide",
+"case": "6",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 7,
+"dimension of the group": 35,
+"neutral vectors": 15
+},
+{
+"key": "116F192282FE",
+"list": "wide",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 40,
+"neutral vectors": 18
+},
+{
+"key": "36CA92D9BF47",
+"list": "wide",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 44,
+"neutral vectors": 18
+},
+{
+"key": "4A707EA1B078",
+"list": "wide",
+"case": "6",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 7,
+"dimension of the group": 31,
+"neutral vectors": 15
+},
+{
+"key": "68A6F7787814",
+"list": "wide",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 36,
+"neutral vectors": 18
+},
+{
+"key": "BA2A6223A60B",
+"list": "wide",
+"case": "6",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 7,
+"dimension of the group": 33,
+"neutral vectors": 15
+},
+{
+"key": "BA989B046878",
+"list": "wide",
+"case": "17",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 36,
+"neutral vectors": 18
+},
+{
+"key": "E19F6D4AF784",
+"list": "wide",
+"case": "20",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 7,
+"dimension of the group": 29,
+"neutral vectors": 15
+},
+{
+"key": "055D28AF51EB",
+"list": "wide",
+"case": "22",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 24,
+"neutral vectors": 12
+},
+{
+"key": "208B85BDF2AB",
+"list": "wide",
+"case": "22",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 24,
+"neutral vectors": 12
+},
+{
+"key": "083DA8A8EB09",
+"list": "wide",
+"case": "22",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 24,
+"neutral vectors": 12
+},
+{
+"key": "0DC1C6F4ECFD",
+"list": "wide",
+"case": "22",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 24,
+"neutral vectors": 12
+},
+{
+"key": "17AE5D6F1D63",
+"list": "wide",
+"case": "22",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 24,
+"neutral vectors": 12
+},
+{
+"key": "181AC387A340",
+"list": "wide",
+"case": "22",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 24,
+"neutral vectors": 12
+},
+{
+"key": "197476FC657A",
+"list": "wide",
+"case": "22",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 24,
+"neutral vectors": 12
+},
+{
+"key": "20DCB85575CD",
+"list": "wide",
+"case": "22",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 24,
+"neutral vectors": 12
+},
+{
+"key": "21B4E1E568F4",
+"list": "wide",
+"case": "22",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 24,
+"neutral vectors": 12
+},
+{
+"key": "3FDB77C1B0CC",
+"list": "wide",
+"case": "22",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 24,
+"neutral vectors": 12
+},
+{
+"key": "81DCB675AA77",
+"list": "wide",
+"case": "20",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 7,
+"dimension of the group": 27,
+"neutral vectors": 15
+},
+{
+"key": "451E83A4CD95",
+"list": "wide",
+"case": "20",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 7,
+"dimension of the group": 27,
+"neutral vectors": 15
+},
+{
+"key": "C1440B41A0A5",
+"list": "wide",
+"case": "20",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 7,
+"dimension of the group": 33,
+"neutral vectors": 15
+},
+{
+"key": "2AD64AE1B09D",
+"list": "wide",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 34,
+"neutral vectors": 18
+},
+{
+"key": "B565D9970A05",
+"list": "wide",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 38,
+"neutral vectors": 18
+},
+{
+"key": "05F57CD3F3CC",
+"list": "wide",
+"case": "22",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 24,
+"neutral vectors": 12
+},
+{
+"key": "06BE47E2E969",
+"list": "wide",
+"case": "22",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 24,
+"neutral vectors": 12
+},
+{
+"key": "0BE68C5B3269",
+"list": "wide",
+"case": "22",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 24,
+"neutral vectors": 12
+},
+{
+"key": "1C2AA0041594",
+"list": "wide",
+"case": "22",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 24,
+"neutral vectors": 12
+},
+{
+"key": "25A5D8425BA3",
+"list": "wide",
+"case": "22",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 24,
+"neutral vectors": 12
+},
+{
+"key": "3862AF0471C6",
+"list": "wide",
+"case": "22",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 24,
+"neutral vectors": 12
+},
+{
+"key": "3D9BBDB6B447",
+"list": "wide",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 36,
+"neutral vectors": 18
+},
+{
+"key": "42CA9A871CA8",
+"list": "wide",
+"case": "22",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 24,
+"neutral vectors": 12
+},
+{
+"key": "548CB8DD95D7",
+"list": "wide",
+"case": "22",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 24,
+"neutral vectors": 12
+},
+{
+"key": "7F5B675CA9CA",
+"list": "wide",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 34,
+"neutral vectors": 18
+},
+{
+"key": "81E8F566CDFC",
+"list": "wide",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 38,
+"neutral vectors": 18
+},
+{
+"key": "ADE85C047396",
+"list": "wide",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 30,
+"neutral vectors": 18
+},
+{
+"key": "B8CDD4279DA2",
+"list": "wide",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 34,
+"neutral vectors": 18
+},
+{
+"key": "E16B8B00F3E2",
+"list": "wide",
+"case": "20",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 7,
+"dimension of the group": 27,
+"neutral vectors": 15
+},
+{
+"key": "062EDCF7E9D0",
+"list": "wide",
+"case": "6",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 7,
+"dimension of the group": 31,
+"neutral vectors": 15
+},
+{
+"key": "070B08DE8D92",
+"list": "wide",
+"case": "22",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 24,
+"neutral vectors": 12
+},
+{
+"key": "0D0A9B9832EE",
+"list": "wide",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 42,
+"neutral vectors": 18
+},
+{
+"key": "1D979620E344",
+"list": "wide",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 34,
+"neutral vectors": 18
+},
+{
+"key": "1FF3192440AB",
+"list": "wide",
+"case": "14",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 22,
+"neutral vectors": 12
+},
+{
+"key": "32635BF2416E",
+"list": "wide",
+"case": "14",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 24,
+"neutral vectors": 12
+},
+{
+"key": "36ABA3070535",
+"list": "wide",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 40,
+"neutral vectors": 18
+},
+{
+"key": "39A9245C8AE0",
+"list": "wide",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 34,
+"neutral vectors": 18
+},
+{
+"key": "3B31452EEF70",
+"list": "wide",
+"case": "14",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 24,
+"neutral vectors": 12
+},
+{
+"key": "3C5A46A9C65D",
+"list": "wide",
+"case": "20",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 7,
+"dimension of the group": 31,
+"neutral vectors": 15
+},
+{
+"key": "4BD66A524590",
+"list": "wide",
+"case": "20",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 7,
+"dimension of the group": 25,
+"neutral vectors": 15
+},
+{
+"key": "4EB7EC91AF36",
+"list": "wide",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 38,
+"neutral vectors": 18
+},
+{
+"key": "551D40AD725A",
+"list": "wide",
+"case": "17",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 34,
+"neutral vectors": 18
+},
+{
+"key": "5AFAC9B1DAB2",
+"list": "wide",
+"case": "20",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 7,
+"dimension of the group": 25,
+"neutral vectors": 15
+},
+{
+"key": "6147438E2F92",
+"list": "wide",
+"case": "14",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 24,
+"neutral vectors": 12
+},
+{
+"key": "666CD70FC01D",
+"list": "wide",
+"case": "14",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 22,
+"neutral vectors": 12
+},
+{
+"key": "6A896865A8A4",
+"list": "wide",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 36,
+"neutral vectors": 18
+},
+{
+"key": "6ABF5A0269D8",
+"list": "wide",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 30,
+"neutral vectors": 18
+},
+{
+"key": "6F079D9C93F9",
+"list": "wide",
+"case": "14",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 24,
+"neutral vectors": 12
+},
+{
+"key": "9096D4D703C8",
+"list": "wide",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 32,
+"neutral vectors": 18
+},
+{
+"key": "B279384404F5",
+"list": "wide",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 34,
+"neutral vectors": 18
+},
+{
+"key": "C14C91A0588D",
+"list": "wide",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 40,
+"neutral vectors": 18
+},
+{
+"key": "C4FEBEC13A70",
+"list": "wide",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 42,
+"neutral vectors": 18
+},
+{
+"key": "DA77FD62786F",
+"list": "wide",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 32,
+"neutral vectors": 18
+},
+{
+"key": "E0CCB5FCF54C",
+"list": "wide",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 40,
+"neutral vectors": 18
+},
+{
+"key": "EE9FA312E5A0",
+"list": "wide",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 32,
+"neutral vectors": 18
+},
+{
+"key": "D6119D648693",
+"list": "wide",
+"case": "20",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 7,
+"dimension of the group": 27,
+"neutral vectors": 15
+},
+{
+"key": "01827CEBF815",
+"list": "wide",
+"case": "22",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 24,
+"neutral vectors": 12
+},
+{
+"key": "0240FFC804C7",
+"list": "wide",
+"case": "22",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 26,
+"neutral vectors": 12
+},
+{
+"key": "03B29E54C03C",
+"list": "wide",
+"case": "22",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 26,
+"neutral vectors": 12
+},
+{
+"key": "049DE7B8124D",
+"list": "wide",
+"case": "22",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 24,
+"neutral vectors": 12
+},
+{
+"key": "0880E7D9C184",
+"list": "wide",
+"case": "22",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 26,
+"neutral vectors": 12
+},
+{
+"key": "0FBF317EA785",
+"list": "wide",
+"case": "22",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 26,
+"neutral vectors": 12
+},
+{
+"key": "1A39CD097949",
+"list": "wide",
+"case": "20",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 7,
+"dimension of the group": 27,
+"neutral vectors": 15
+},
+{
+"key": "04561542045C",
+"list": "wide",
+"case": "20",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 7,
+"dimension of the group": 33,
+"neutral vectors": 15
+},
+{
+"key": "07470AADEA6B",
+"list": "wide",
+"case": "22",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 24,
+"neutral vectors": 12
+},
+{
+"key": "07CD733345A9",
+"list": "wide",
+"case": "22",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 24,
+"neutral vectors": 12
+},
+{
+"key": "008F345CC08C",
+"list": "wide",
+"case": "22",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 24,
+"neutral vectors": 12
+},
+{
+"key": "01C01F2198B8",
+"list": "wide",
+"case": "22",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 24,
+"neutral vectors": 12
+},
+{
+"key": "022BEBAAA3B9",
+"list": "wide",
+"case": "22",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 24,
+"neutral vectors": 12
+},
+{
+"key": "06BCCD4BE41E",
+"list": "wide",
+"case": "22",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 24,
+"neutral vectors": 12
+},
+{
+"key": "FC476E787E1E",
+"list": "wide",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 38,
+"neutral vectors": 18
+},
+{
+"key": "08F085ECA121",
+"list": "wide",
+"case": "22",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 10,
+"dimension of the group": 24,
+"neutral vectors": 12
+},
+{
+"key": "1DA63C5D8ADB",
+"list": "wide",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 48,
+"neutral vectors": 18
+},
+{
+"key": "2F04836EE859",
+"list": "wide",
+"case": "20",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 7,
+"dimension of the group": 25,
+"neutral vectors": 15
+},
+{
+"key": "681DC3917E31",
+"list": "wide",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 42,
+"neutral vectors": 18
+},
+{
+"key": "B47E8F2CB63C",
+"list": "wide",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 46,
+"neutral vectors": 18
+},
+{
+"key": "CAE4CEBD2AE1",
+"list": "wide",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 38,
+"neutral vectors": 18
+},
+{
+"key": "FA098D81CCAD",
+"list": "wide",
+"case": "20",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 7,
+"dimension of the group": 25,
+"neutral vectors": 15
+},
+{
+"key": "F496932F3E68",
+"list": "wide2",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 38,
+"neutral vectors": 18
+},
+{
+"key": "409327232926",
+"list": "wide2",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 36,
+"neutral vectors": 18
+},
+{
+"key": "5408EEF5DD3F",
+"list": "wide2",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 42,
+"neutral vectors": 18
+},
+{
+"key": "E62FC0CF2572",
+"list": "wide2",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 38,
+"neutral vectors": 18
+},
+{
+"key": "F7127FEAD9A5",
+"list": "wide2",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 34,
+"neutral vectors": 18
+},
+{
+"key": "673A66BDD724",
+"list": "wide2",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 38,
+"neutral vectors": 18
+},
+{
+"key": "A2875013B181",
+"list": "wide2",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 44,
+"neutral vectors": 18
+},
+{
+"key": "1AC4FB002B50",
+"list": "wide2",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 40,
+"neutral vectors": 18
+},
+{
+"key": "77AC66683805",
+"list": "wide2",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 46,
+"neutral vectors": 18
+},
+{
+"key": "8B472DC2E2D0",
+"list": "wide2",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 38,
+"neutral vectors": 18
+},
+{
+"key": "B3D039000BBB",
+"list": "wide2",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 46,
+"neutral vectors": 18
+},
+{
+"key": "0EF54B38C4FD",
+"list": "wide2",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 38,
+"neutral vectors": 18
+},
+{
+"key": "F73D172E8E3C",
+"list": "wide2",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 38,
+"neutral vectors": 18
+},
+{
+"key": "0E4A9E438578",
+"list": "wide2",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 42,
+"neutral vectors": 18
+},
+{
+"key": "2E482585A07C",
+"list": "wide2",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 42,
+"neutral vectors": 18
+},
+{
+"key": "3F54F075AE7B",
+"list": "wide2",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 38,
+"neutral vectors": 18
+},
+{
+"key": "28873897220C",
+"list": "wide2",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 40,
+"neutral vectors": 18
+},
+{
+"key": "2F95BE78E13E",
+"list": "wide2",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 40,
+"neutral vectors": 18
+},
+{
+"key": "42B8DFA1DB0A",
+"list": "wide2",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 38,
+"neutral vectors": 18
+},
+{
+"key": "292168F02B02",
+"list": "wide2",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 42,
+"neutral vectors": 18
+},
+{
+"key": "E905E3E2F977",
+"list": "wide2",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 42,
+"neutral vectors": 18
+},
+{
+"key": "2A7FED02C057",
+"list": "wide2",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 52,
+"neutral vectors": 18
+},
+{
+"key": "34D17760649D",
+"list": "wide2",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 40,
+"neutral vectors": 18
+},
+{
+"key": "20C9CC39830A",
+"list": "wide2",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 44,
+"neutral vectors": 18
+},
+{
+"key": "5FFD60EB0115",
+"list": "wide2",
+"case": "13",
+"all pass": true,
+"failed": [],
+"reversed left directions n": 4,
+"dimension of the group": 52,
+"neutral vectors": 18
+}
+]
+}

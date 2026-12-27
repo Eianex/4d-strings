@@ -1,0 +1,34 @@
+{
+ "complex dimension of the algebra": 14,
+ "real unitary generators": 14,
+ "draw 2000 | A, end of the old joint descent | kicks and Gauss-Newton": {
+  "monomials on at the stored point": 5576,
+  "of": 23321,
+  "least sum |monomial|^2 after a unitary rotation, over its value now": 1.0510389640784551e-16,
+  "unitary to": 1.0313062790650352e-15,
+  "fields below 1e-6 of the largest after it": 17,
+  "monomials with no such field": 0,
+  "largest |monomial| after it over the largest now": 9.176189787151135e-09,
+  "|u| of the fields that went off, largest": 6.019857006770494e-09
+ },
+ "draw 2000 | A, end of the old joint descent | kicks and Gauss-Newton, octet and W3 chosen": {
+  "monomials on at the stored point": 5576,
+  "of": 23321,
+  "least sum |monomial|^2 after a unitary rotation, over its value now": 1.802083645169616e-14,
+  "unitary to": 4.440892129947548e-15,
+  "fields below 1e-6 of the largest after it": 19,
+  "monomials with no such field": 0,
+  "largest |monomial| after it over the largest now": 1.2113422651674603e-07,
+  "|u| of the fields that went off, largest": 5.650848394158015e-07
+ },
+ "draw 2000 | B, degree-10 vacuum": {
+  "monomials on at the stored point": 5576,
+  "of": 23321,
+  "least sum |monomial|^2 after a unitary rotation, over its value now": 4.258671850980158e-14,
+  "unitary to": 1.9984267384134404e-15,
+  "fields below 1e-6 of the largest after it": 18,
+  "monomials with no such field": 0,
+  "largest |monomial| after it over the largest now": 1.7256782843580462e-07,
+  "|u| of the fields that went off, largest": 3.5517291469397754e-07
+ }
+}

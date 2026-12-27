@@ -1,0 +1,2383 @@
+{
+"S1": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+1,
+1
+],
+"ops": {
+"udd": [
+2,
+1
+],
+"QdL": [
+10,
+5
+],
+"LLe": [
+2,
+1
+],
+"QQQL": [
+2,
+5
+],
+"uude": [
+2,
+2
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {
+"6: QLd, udd": 1,
+"6: QQD, ueD": 1,
+"5: QLd, QQD": 1,
+"5: udd, ueD": 1
+}
+},
+"S2": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+1,
+0,
+1
+],
+"ops": {
+"udd": [
+1,
+2
+],
+"QdL": [
+2,
+6
+],
+"LLe": [
+0,
+1
+],
+"QQQL": [
+5,
+3
+],
+"uude": [
+5,
+2
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {
+"6: QLd, udd": 1,
+"6: QQD, ueD": 1,
+"5: QLd, QQD": 1,
+"5: udd, ueD": 1
+}
+},
+"S3": {
+"two routines": "agree",
+"families": true,
+"level": "safe",
+"ranks": [
+1,
+0,
+1
+],
+"ops": {
+"udd": [
+0,
+0
+],
+"QdL": [
+0,
+12
+],
+"LLe": [
+4,
+2
+],
+"QQQL": [
+0,
+16
+],
+"uude": [
+6,
+6
+],
+"LH": [
+0,
+2
+]
+},
+"extra d": {
+"6: QLd, udd": 0,
+"6: QQD, ueD": 0,
+"5: QLd, QQD": 0,
+"5: udd, ueD": 1
+}
+},
+"S4": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+1,
+0,
+0
+],
+"ops": {
+"udd": [
+3,
+0
+],
+"QdL": [
+0,
+9
+],
+"LLe": [
+3,
+0
+],
+"QQQL": [
+0,
+9
+],
+"uude": [
+15,
+0
+],
+"LH": [
+0,
+0
+]
+},
+"extra d": {
+"6: QLd, udd": 0,
+"6: QQD, ueD": 0,
+"5: QLd, QQD": 0,
+"5: udd, ueD": 1
+}
+},
+"A torus": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+3,
+2,
+3
+],
+"ops": {
+"udd": [
+1,
+4
+],
+"QdL": [
+12,
+9
+],
+"LLe": [
+4,
+4
+],
+"QQQL": [
+11,
+12
+],
+"uude": [
+9,
+12
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"one-pair 0": {
+"two routines": "agree",
+"families": false
+},
+"one-pair 1": {
+"two routines": "agree",
+"families": false
+},
+"one-pair 2": {
+"two routines": "agree",
+"families": false
+},
+"one-pair 3": {
+"two routines": "agree",
+"families": false
+},
+"one-pair 4": {
+"two routines": "agree",
+"families": false
+},
+"one-pair 5": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+2,
+2
+],
+"ops": {
+"udd": [
+1,
+4
+],
+"QdL": [
+9,
+9
+],
+"LLe": [
+5,
+2
+],
+"QQQL": [
+11,
+10
+],
+"uude": [
+9,
+12
+],
+"LH": [
+0,
+2
+]
+},
+"extra d": {}
+},
+"one-pair 6": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+2,
+2
+],
+"ops": {
+"udd": [
+1,
+4
+],
+"QdL": [
+9,
+9
+],
+"LLe": [
+5,
+2
+],
+"QQQL": [
+11,
+10
+],
+"uude": [
+9,
+12
+],
+"LH": [
+0,
+2
+]
+},
+"extra d": {}
+},
+"one-pair 7": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+2,
+2
+],
+"ops": {
+"udd": [
+1,
+4
+],
+"QdL": [
+9,
+9
+],
+"LLe": [
+5,
+2
+],
+"QQQL": [
+11,
+10
+],
+"uude": [
+9,
+12
+],
+"LH": [
+0,
+2
+]
+},
+"extra d": {}
+},
+"one-pair 8": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+2,
+2
+],
+"ops": {
+"udd": [
+1,
+4
+],
+"QdL": [
+9,
+9
+],
+"LLe": [
+2,
+5
+],
+"QQQL": [
+10,
+9
+],
+"uude": [
+9,
+12
+],
+"LH": [
+0,
+2
+]
+},
+"extra d": {}
+},
+"one-pair 9": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+2,
+2
+],
+"ops": {
+"udd": [
+1,
+4
+],
+"QdL": [
+9,
+9
+],
+"LLe": [
+2,
+5
+],
+"QQQL": [
+10,
+9
+],
+"uude": [
+9,
+12
+],
+"LH": [
+0,
+2
+]
+},
+"extra d": {}
+},
+"one-pair 10": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+2,
+2
+],
+"ops": {
+"udd": [
+1,
+4
+],
+"QdL": [
+9,
+9
+],
+"LLe": [
+2,
+5
+],
+"QQQL": [
+10,
+9
+],
+"uude": [
+9,
+12
+],
+"LH": [
+0,
+2
+]
+},
+"extra d": {}
+},
+"one-pair 11": {
+"two routines": "agree",
+"families": false
+},
+"one-pair 12": {
+"two routines": "agree",
+"families": false
+},
+"one-pair 13": {
+"two routines": "agree",
+"families": false
+},
+"one-pair 14": {
+"two routines": "agree",
+"families": false
+},
+"one-pair 15": {
+"two routines": "agree",
+"families": false
+},
+"one-pair 16": {
+"two routines": "agree",
+"families": false
+},
+"one-pair 17": {
+"two routines": "agree",
+"families": false
+},
+"one-pair 18": {
+"two routines": "agree",
+"families": false
+},
+"one-pair 19": {
+"two routines": "agree",
+"families": false
+},
+"one-pair 20": {
+"two routines": "agree",
+"families": false
+},
+"one-pair 21": {
+"two routines": "agree",
+"families": false
+},
+"one-pair 22": {
+"two routines": "agree",
+"families": false
+},
+"one-pair 23": {
+"two routines": "agree",
+"families": false
+},
+"one-pair 24": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+2,
+2
+],
+"ops": {
+"udd": [
+1,
+4
+],
+"QdL": [
+9,
+9
+],
+"LLe": [
+5,
+2
+],
+"QQQL": [
+11,
+10
+],
+"uude": [
+9,
+12
+],
+"LH": [
+0,
+2
+]
+},
+"extra d": {}
+},
+"one-pair 25": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+2,
+2
+],
+"ops": {
+"udd": [
+1,
+4
+],
+"QdL": [
+9,
+9
+],
+"LLe": [
+5,
+2
+],
+"QQQL": [
+11,
+10
+],
+"uude": [
+9,
+12
+],
+"LH": [
+0,
+2
+]
+},
+"extra d": {}
+},
+"one-pair 26": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+2,
+2
+],
+"ops": {
+"udd": [
+1,
+4
+],
+"QdL": [
+9,
+9
+],
+"LLe": [
+2,
+5
+],
+"QQQL": [
+10,
+9
+],
+"uude": [
+9,
+12
+],
+"LH": [
+0,
+2
+]
+},
+"extra d": {}
+},
+"one-pair 27": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+2,
+2
+],
+"ops": {
+"udd": [
+1,
+4
+],
+"QdL": [
+9,
+9
+],
+"LLe": [
+2,
+5
+],
+"QQQL": [
+10,
+9
+],
+"uude": [
+9,
+12
+],
+"LH": [
+0,
+2
+]
+},
+"extra d": {}
+},
+"one-pair 28": {
+"two routines": "agree",
+"families": false
+},
+"one-pair 29": {
+"two routines": "agree",
+"families": false
+},
+"one-pair 30": {
+"two routines": "agree",
+"families": false
+},
+"one-pair 31": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+2,
+2
+],
+"ops": {
+"udd": [
+1,
+4
+],
+"QdL": [
+9,
+9
+],
+"LLe": [
+5,
+2
+],
+"QQQL": [
+11,
+10
+],
+"uude": [
+9,
+12
+],
+"LH": [
+0,
+2
+]
+},
+"extra d": {}
+},
+"one-pair 32": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+2,
+2
+],
+"ops": {
+"udd": [
+1,
+4
+],
+"QdL": [
+9,
+9
+],
+"LLe": [
+2,
+5
+],
+"QQQL": [
+10,
+9
+],
+"uude": [
+9,
+12
+],
+"LH": [
+0,
+2
+]
+},
+"extra d": {}
+},
+"one-pair 33": {
+"two routines": "agree",
+"families": false
+},
+"one-pair 34": {
+"two routines": "agree",
+"families": false
+},
+"one-pair 35": {
+"two routines": "agree",
+"families": false
+},
+"one-pair 36": {
+"two routines": "agree",
+"families": false
+},
+"one-pair 37": {
+"two routines": "agree",
+"families": false
+},
+"one-pair 38": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+2,
+2
+],
+"ops": {
+"udd": [
+1,
+4
+],
+"QdL": [
+9,
+9
+],
+"LLe": [
+5,
+2
+],
+"QQQL": [
+11,
+10
+],
+"uude": [
+9,
+12
+],
+"LH": [
+0,
+2
+]
+},
+"extra d": {}
+},
+"one-pair 39": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+2,
+2
+],
+"ops": {
+"udd": [
+1,
+4
+],
+"QdL": [
+9,
+9
+],
+"LLe": [
+2,
+5
+],
+"QQQL": [
+10,
+9
+],
+"uude": [
+9,
+12
+],
+"LH": [
+0,
+2
+]
+},
+"extra d": {}
+},
+"two-pair 0": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+3,
+2,
+3
+],
+"ops": {
+"udd": [
+1,
+4
+],
+"QdL": [
+12,
+9
+],
+"LLe": [
+4,
+4
+],
+"QQQL": [
+11,
+12
+],
+"uude": [
+9,
+12
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 1": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+3,
+2,
+3
+],
+"ops": {
+"udd": [
+1,
+4
+],
+"QdL": [
+12,
+9
+],
+"LLe": [
+4,
+4
+],
+"QQQL": [
+11,
+12
+],
+"uude": [
+9,
+12
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 2": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+3,
+2,
+3
+],
+"ops": {
+"udd": [
+1,
+4
+],
+"QdL": [
+12,
+9
+],
+"LLe": [
+4,
+4
+],
+"QQQL": [
+11,
+12
+],
+"uude": [
+9,
+12
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 3": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+3,
+2,
+3
+],
+"ops": {
+"udd": [
+1,
+4
+],
+"QdL": [
+12,
+9
+],
+"LLe": [
+4,
+4
+],
+"QQQL": [
+11,
+12
+],
+"uude": [
+9,
+12
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 4": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+3,
+2
+],
+"ops": {
+"udd": [
+3,
+0
+],
+"QdL": [
+9,
+12
+],
+"LLe": [
+6,
+3
+],
+"QQQL": [
+13,
+8
+],
+"uude": [
+9,
+18
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 5": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+3,
+2
+],
+"ops": {
+"udd": [
+3,
+0
+],
+"QdL": [
+9,
+12
+],
+"LLe": [
+6,
+3
+],
+"QQQL": [
+13,
+8
+],
+"uude": [
+9,
+18
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 6": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+3,
+2
+],
+"ops": {
+"udd": [
+3,
+0
+],
+"QdL": [
+9,
+12
+],
+"LLe": [
+6,
+3
+],
+"QQQL": [
+13,
+8
+],
+"uude": [
+9,
+18
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 7": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+3,
+2
+],
+"ops": {
+"udd": [
+3,
+0
+],
+"QdL": [
+9,
+12
+],
+"LLe": [
+6,
+3
+],
+"QQQL": [
+13,
+8
+],
+"uude": [
+9,
+18
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 8": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+3,
+2
+],
+"ops": {
+"udd": [
+3,
+0
+],
+"QdL": [
+9,
+12
+],
+"LLe": [
+6,
+3
+],
+"QQQL": [
+13,
+8
+],
+"uude": [
+9,
+18
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 9": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+3,
+2
+],
+"ops": {
+"udd": [
+3,
+0
+],
+"QdL": [
+9,
+12
+],
+"LLe": [
+6,
+3
+],
+"QQQL": [
+13,
+8
+],
+"uude": [
+9,
+18
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 10": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+3,
+2
+],
+"ops": {
+"udd": [
+3,
+3
+],
+"QdL": [
+9,
+12
+],
+"LLe": [
+3,
+3
+],
+"QQQL": [
+9,
+13
+],
+"uude": [
+9,
+9
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 11": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+3,
+2
+],
+"ops": {
+"udd": [
+3,
+3
+],
+"QdL": [
+9,
+12
+],
+"LLe": [
+3,
+3
+],
+"QQQL": [
+9,
+13
+],
+"uude": [
+9,
+9
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 12": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+3,
+2
+],
+"ops": {
+"udd": [
+3,
+3
+],
+"QdL": [
+9,
+12
+],
+"LLe": [
+3,
+3
+],
+"QQQL": [
+9,
+13
+],
+"uude": [
+9,
+9
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 13": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+3,
+2
+],
+"ops": {
+"udd": [
+3,
+3
+],
+"QdL": [
+9,
+12
+],
+"LLe": [
+3,
+3
+],
+"QQQL": [
+9,
+13
+],
+"uude": [
+9,
+9
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 14": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+3,
+2
+],
+"ops": {
+"udd": [
+3,
+3
+],
+"QdL": [
+9,
+12
+],
+"LLe": [
+3,
+3
+],
+"QQQL": [
+9,
+13
+],
+"uude": [
+9,
+9
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 15": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+3,
+2
+],
+"ops": {
+"udd": [
+3,
+3
+],
+"QdL": [
+9,
+12
+],
+"LLe": [
+3,
+3
+],
+"QQQL": [
+9,
+13
+],
+"uude": [
+9,
+9
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 16": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+3,
+2
+],
+"ops": {
+"udd": [
+3,
+3
+],
+"QdL": [
+9,
+12
+],
+"LLe": [
+3,
+3
+],
+"QQQL": [
+9,
+13
+],
+"uude": [
+9,
+9
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 17": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+3,
+2
+],
+"ops": {
+"udd": [
+3,
+3
+],
+"QdL": [
+9,
+12
+],
+"LLe": [
+3,
+3
+],
+"QQQL": [
+9,
+13
+],
+"uude": [
+9,
+9
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 18": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+3,
+2,
+3
+],
+"ops": {
+"udd": [
+1,
+4
+],
+"QdL": [
+12,
+9
+],
+"LLe": [
+4,
+4
+],
+"QQQL": [
+11,
+12
+],
+"uude": [
+9,
+12
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 19": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+3,
+2,
+3
+],
+"ops": {
+"udd": [
+1,
+4
+],
+"QdL": [
+12,
+9
+],
+"LLe": [
+4,
+4
+],
+"QQQL": [
+11,
+12
+],
+"uude": [
+9,
+12
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 20": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+3,
+2,
+3
+],
+"ops": {
+"udd": [
+1,
+4
+],
+"QdL": [
+12,
+9
+],
+"LLe": [
+4,
+4
+],
+"QQQL": [
+11,
+12
+],
+"uude": [
+9,
+12
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 21": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+3,
+2,
+3
+],
+"ops": {
+"udd": [
+1,
+4
+],
+"QdL": [
+12,
+9
+],
+"LLe": [
+4,
+4
+],
+"QQQL": [
+11,
+12
+],
+"uude": [
+9,
+12
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 22": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+3,
+2,
+3
+],
+"ops": {
+"udd": [
+1,
+4
+],
+"QdL": [
+12,
+9
+],
+"LLe": [
+4,
+4
+],
+"QQQL": [
+11,
+12
+],
+"uude": [
+9,
+12
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 23": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+3,
+2,
+3
+],
+"ops": {
+"udd": [
+1,
+4
+],
+"QdL": [
+12,
+9
+],
+"LLe": [
+4,
+4
+],
+"QQQL": [
+11,
+12
+],
+"uude": [
+9,
+12
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 24": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+3,
+2,
+3
+],
+"ops": {
+"udd": [
+1,
+4
+],
+"QdL": [
+12,
+9
+],
+"LLe": [
+4,
+4
+],
+"QQQL": [
+11,
+12
+],
+"uude": [
+9,
+12
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 25": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+3,
+2,
+3
+],
+"ops": {
+"udd": [
+1,
+4
+],
+"QdL": [
+12,
+9
+],
+"LLe": [
+4,
+4
+],
+"QQQL": [
+11,
+12
+],
+"uude": [
+9,
+12
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 26": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+3,
+2
+],
+"ops": {
+"udd": [
+3,
+0
+],
+"QdL": [
+9,
+12
+],
+"LLe": [
+6,
+3
+],
+"QQQL": [
+13,
+8
+],
+"uude": [
+9,
+18
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 27": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+3,
+2
+],
+"ops": {
+"udd": [
+3,
+0
+],
+"QdL": [
+9,
+12
+],
+"LLe": [
+6,
+3
+],
+"QQQL": [
+13,
+8
+],
+"uude": [
+9,
+18
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 28": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+3,
+2
+],
+"ops": {
+"udd": [
+3,
+3
+],
+"QdL": [
+9,
+12
+],
+"LLe": [
+3,
+3
+],
+"QQQL": [
+9,
+13
+],
+"uude": [
+9,
+9
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 29": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+3,
+2
+],
+"ops": {
+"udd": [
+3,
+3
+],
+"QdL": [
+9,
+12
+],
+"LLe": [
+3,
+3
+],
+"QQQL": [
+9,
+13
+],
+"uude": [
+9,
+9
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 30": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+3,
+2
+],
+"ops": {
+"udd": [
+3,
+0
+],
+"QdL": [
+9,
+12
+],
+"LLe": [
+6,
+3
+],
+"QQQL": [
+13,
+8
+],
+"uude": [
+9,
+18
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 31": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+3,
+2
+],
+"ops": {
+"udd": [
+3,
+0
+],
+"QdL": [
+9,
+12
+],
+"LLe": [
+6,
+3
+],
+"QQQL": [
+13,
+8
+],
+"uude": [
+9,
+18
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 32": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+3,
+2
+],
+"ops": {
+"udd": [
+3,
+3
+],
+"QdL": [
+9,
+12
+],
+"LLe": [
+3,
+3
+],
+"QQQL": [
+9,
+13
+],
+"uude": [
+9,
+9
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 33": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+3,
+2
+],
+"ops": {
+"udd": [
+3,
+3
+],
+"QdL": [
+9,
+12
+],
+"LLe": [
+3,
+3
+],
+"QQQL": [
+9,
+13
+],
+"uude": [
+9,
+9
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 34": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+3,
+2
+],
+"ops": {
+"udd": [
+3,
+0
+],
+"QdL": [
+9,
+12
+],
+"LLe": [
+6,
+3
+],
+"QQQL": [
+13,
+8
+],
+"uude": [
+9,
+18
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 35": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+3,
+2
+],
+"ops": {
+"udd": [
+3,
+0
+],
+"QdL": [
+9,
+12
+],
+"LLe": [
+6,
+3
+],
+"QQQL": [
+13,
+8
+],
+"uude": [
+9,
+18
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 36": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+3,
+2
+],
+"ops": {
+"udd": [
+3,
+0
+],
+"QdL": [
+9,
+12
+],
+"LLe": [
+6,
+3
+],
+"QQQL": [
+13,
+8
+],
+"uude": [
+9,
+18
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 37": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+3,
+2
+],
+"ops": {
+"udd": [
+3,
+0
+],
+"QdL": [
+9,
+12
+],
+"LLe": [
+6,
+3
+],
+"QQQL": [
+13,
+8
+],
+"uude": [
+9,
+18
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 38": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+3,
+2
+],
+"ops": {
+"udd": [
+3,
+3
+],
+"QdL": [
+9,
+12
+],
+"LLe": [
+3,
+3
+],
+"QQQL": [
+9,
+13
+],
+"uude": [
+9,
+9
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 39": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+2,
+3,
+2
+],
+"ops": {
+"udd": [
+3,
+3
+],
+"QdL": [
+9,
+12
+],
+"LLe": [
+3,
+3
+],
+"QQQL": [
+9,
+13
+],
+"uude": [
+9,
+9
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 40": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+3,
+2,
+3
+],
+"ops": {
+"udd": [
+1,
+4
+],
+"QdL": [
+12,
+9
+],
+"LLe": [
+4,
+4
+],
+"QQQL": [
+11,
+12
+],
+"uude": [
+9,
+12
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+},
+"two-pair 41": {
+"two routines": "agree",
+"families": true,
+"level": "no",
+"ranks": [
+3,
+2,
+3
+],
+"ops": {
+"udd": [
+1,
+4
+],
+"QdL": [
+12,
+9
+],
+"LLe": [
+4,
+4
+],
+"QQQL": [
+11,
+12
+],
+"uude": [
+9,
+12
+],
+"LH": [
+0,
+1
+]
+},
+"extra d": {}
+}
+}

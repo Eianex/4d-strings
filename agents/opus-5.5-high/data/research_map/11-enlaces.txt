@@ -1,0 +1,207 @@
+~a2suma|c16|misma regla de las fuerzas
+~a2suma|cx|misma regla de las fuerzas
+~a2suma|anchoa|filtro que se aplicó aquí
+~hga|a8z|mismo fallo: top y charm iguales
+~hga|s10|mismo fallo: top y charm iguales
+~trialidad|b46|misma obstrucción
+~trialidad|leechcolor|misma obstrucción
+~reglaky1|a21m|ejemplo de la regla
+~reglaky1|census|limita sus hipercargas
+~nivel53|p2|explica su 5/3
+~padre10|chl|por qué hace falta un padre en 10 dimensiones
+~puntosfijos|leechquiral|origen de las tres familias
+~puntosfijos|gemelo|la misma cuenta con geometría
+~veinticuatro|cyz|el mismo 24
+~d1tres|trans|fue la semilla
+~a29t|nivel3|el mismo modelo, dos análisis
+~puenteleech|leech|red física común
+~golay|orb0|misma mitad izquierda de partida
+~dilaton|c28oculto|mismo problema
+~dilaton|a2dil|mismo problema
+~dilaton|z3dil|mismo problema
+~protonregla|c28v6|límite que incumple
+~c51nu|c51v|la razón de sus neutrinos
+~adjunta|a2c|por qué aquí no sobra un octete
+~z6insusy|nosusyT|misma inestabilidad sin supersimetría
+~k3x|ciclo6a|el mismo giro visto en K3
+~a2hexal|c18|la tiene en las cargas, pero no en equilibrio
+~c17|c27|es uno de los 17
+~c17|n37|es uno de los 17
+~c17|n40|es uno de los 17
+~c17|n47|es uno de los 17
+~c17|c51|es uno de los 17
+~c17|n55|es uno de los 17
+~c17|n65|es uno de los 17
+~c17|xC14C91|es uno de los 17
+~c17|xB8CDD4|es uno de los 17
+~c17|x36ABA3|es uno de los 17
+~c17|x9096D4|es uno de los 17
+~c17|xEE9FA3|es uno de los 17
+~c17|xC4FEBE|es uno de los 17
+~c17|x7F5B67|es uno de los 17
+~c17|xFC476E|es uno de los 17
+~c17|x1D9796|es uno de los 17
+~c17|x847A0A|es uno de los 17
+~c61|c28|uno de los ocho que piden solo dos masas
+~c61|c66|uno de los ocho que piden solo dos masas
+~c61|xB565D9|uno de los ocho que piden solo dos masas
+~c61|x0D0A9B|uno de los ocho que piden solo dos masas
+~c61|x1DA63C|uno de los ocho que piden solo dos masas
+~c61|xCAE4CE|uno de los ocho que piden solo dos masas
+~c61|xBA989B|uno de los ocho que piden solo dos masas
+~c61|x551D40|uno de los ocho que piden solo dos masas
+~choque|c28|aquí se ha visto
+~choque|c27|aquí se ha visto
+~choque|n37|aquí se ha visto
+~choque|c51|aquí se ha visto
+~choque|xB8CDD4|aquí se ha visto
+~choque|x2AD64A|aquí se ha visto
+~techo|n65|así se descartó
+~techo|xBA989B|muestra lo que le falta
+~choque|c0|una de las excepciones, sin equilibrio
+~sal0|c51|hasta dónde llega aquí
+~sal0|c28|aquí no protege del todo
+~sal1|c51|el retraso máximo visto
+~vnorma|x551v|el primero, por encima; el segundo, rehecho
+~vnorma|xB8CDD4|tres vacíos por encima del límite nuevo
+~z4e|n10|es uno de los dos
+~z4e|xE16B8B|es uno de los dos
+~regla2|c28|dos programas la ven aquí
+~regla2|w20|la tienen todos sus modelos
+~regla2|sal2|la misma simetría
+~coef|c28|calculados aquí
+~sal1|c28t|la prueba en el contenido 28
+~sal2|c28z|la prueba en el contenido 28
+~c28t|xB565D9|fallaban en espejo; B565D9 ya tiene vacíos con top
+~sal0|xC14C91|tiene un conjunto completo, sin equilibrio
+~vnorma|c28t|solo una de sus tres ramas aguanta a grado 9
+~vnorma|xC14C91|queda una fuerza oculta sin romper
+~vnorma|cond551|aquí se vio que el límite antiguo no bastaba
+~grupos|xB565v18|visto en este vacío
+~grupos|xE62v|pasa también aquí
+~grupos|c27|su veredicto sobre el equilibrio lleva aviso
+~grupos|sal0|los 72 conjuntos llevan aviso
+~coef|c28x|rehecho con estos números
+~regla2|c28x|con la regla aplicada
+~cond|a2dil|la misma pregunta, con las masas de la materia oculta
+~cond|xF49693|el único con dos fuerzas distintas
+~cond551|x551D40|el modelo
+~sal3|x551D40|uno de los tres que pasan
+~sal3|cond551|la misma simetría anula la constante
+~z4e|cond|con esta simetría exacta nada condensa
+~regla25|x551D40|reabierto por esta regla
+~regla25|c51|reabierto por esta regla
+~regla25|grA0|reabierto por esta regla
+~elegidos|xB565v10|el punto con mejor cuenta
+~elegidos|x551v|el segundo en la cuenta
+~fase4|coef|corrige sus signos
+~fase4|xE16B8B|aplicado aquí
+~rotacion|grupos|precisa este aviso
+~rotacion|xE62FC0|su veredicto a todo orden depende de ella
+~rotacion|xB565v18|se cumple en estos dos puntos
+
+~reglaI|xB565v10|obliga a rehacer sus tablas
+~reglaI|x551v|no cambia este punto
+~reglaI|techo|una criba cambia con la regla exacta
+~coefforma|fase4|usa el signo fijado
+~z4rresto|z4e|los dos casos limpios siguen siendo estos
+~elegidos|xB565v10|su cuenta hay que repetirla
+
+~x551real|x551v|lo sustituye con las ecuaciones verdaderas
+~x551lev|x551real|otro punto del mismo valle
+~x551estr|x551real|fija qué campos se apagan
+~perm236|x551origen|no lleva estas cargas
+~d4elige|ciclo6a|la forma existe en toda dimensión de la familia
+~lecciones26|multiprec|otra regla para contar partículas sin masa
+~x0D0Av|sorteado|rehecho con números verdaderos
+~perm236|su3siete|se llegó desde aquí, pero no es propiedad de los once planos
+~perm236|ciclo6a|la realización literal
+~su3siete|a2c|tres bloques E6, sin el segundo giro
+~x551todo|x551lev|parte de este punto
+~x551sim|x551estr|refuta sus dos candidatos
+
+~x551B2|x551todo|la búsqueda siguiente
+~x551fijo|x551estr|lo amplía
+~torsion|c169|la misma lista, con las otras dos torsiones
+~su3exacto|x551sim|aquí sí hay un equilibrio protegido término a término
+~d28666|a2sim|la misma protección del protón
+~w192|z4rresto|la misma idea, en otra clase
+
+~coefregla|x0D0Av|obliga a repetirlo
+~coefregla|x551B2|no encuentra nada que impida seguir a grado 8
+~coefregla|sorteado|menos números que sortear
+~puntoexacto|torsion|cambiar la torsión tampoco quita la anomalía
+~semisimple|su3siete|es el ejemplo
+~su3genericos|d28666|el mismo problema: proteger una masa y no otra
+
+~sinanom|puntoexacto|refuta la sospecha sobre el top
+~sinanom|semisimple|la misma falta de anomalía, sin ser semisimples
+~semilista|su3siete|es uno de los cinco
+~m2nuevo|x0D0Av|lo sustituye
+~coefregla|m2nuevo|con sus ceros puestos
+~paridad|x5FFD60|con todos los campos no hay equilibrio a grado seis
+~paridad|x681DC3|el mejor de la lista, sin direcciones libres
+~paridad|x1DA63C|el único que se pierde
+~m2higgs|su3genericos|el mismo precio: proteger al Higgs quita masas
+
+~invariancia|x551B2|le quita el acierto del neutrino
+~invariancia|xB565v10|cambia el tipo de neutrino
+~invariancia|sorteado|cómo hay que sortear
+~estructura|x551D40|dos conjuntos con todo a la vez
+~estructura|x0D0A9B|con el Higgs ajustado
+~estructura|xC14C91|el que menos términos necesita
+~estructura|m10|se queda a una partícula
+~t1|su3exacto|otro equilibrio exacto, con partículas de más
+
+~t3x|t1|otro equilibrio exacto con materia de más
+~t3x|t3a|la seguridad de uno y la limpieza del otro
+~mediascargas|t3x|la razón de las cargas ½ sin masa
+~invariancia|xB565v18|le quita masas
+~signo|paridad|repetido con el signo bueno
+~signo|xC14C91|una pareja que faltaba
+~m12cero|paridad|resuelto a ocho campos
+~choque|m2790sin|la misma salida en otra red
+~m2sinpar|m2higgs|mejores familias, sin cuidar del protón
+
+~t3p34|t3x|mismo tipo de equilibrio, con menos materia
+~t3k|t3a|casi la misma materia, con otra etiqueta
+~kmasas|t3p34|deja ocho parejas sin masa
+~kmasas|t3k|la regla con la que se eligen
+~kmasas|x551s35|le quita la masa al Higgs
+~kmasas|xC14s32|le quita la masa al Higgs
+~kmasas|x551s37|permite la masa del Higgs
+~estructura|x551s37|resuelto con términos de siete campos
+~x551n35|x551s37|es una parte suya, con dos campos menos
+~x551n35|x551c37|el choque entre top directo y parejas pesadas
+~t3s1|t3k|el mejor de los resueltos
+~t3s1|t3p34|con masa posible para todas las parejas
+~kmasas|t3s1|permite la masa de todas
+~promedio|m12cero|calcula parte de sus números
+~promedio|xC14n25|calcula parte de sus números
+~tardias|m12plano|puede quitarle el equilibrio
+~tardias|x551n35|ya contadas en este conjunto
+~xC14n25|estructura|una parte de los conjuntos de la lista
+~estructura|xC14s32|resuelto con términos de ocho campos
+~casi52|n52|sus fuerzas no encajan
+~casi52|sal0|el mismo mecanismo, con el equilibrio dentro
+
+~relacion|x551D40|explica por qué hay que ajustar su Higgs
+~relacion|xC14C91|igual, salvo con una partícula de más ligera
+~relacion|z4e|la excepción
+~relacion|x40658D|una pareja al menos tiene que pesar de otra manera
+~relacion|choque|es la razón exacta
+~j1j2|a2suma|la misma combinación de fuerzas
+~j1j2|xB565D9|medido en un punto que no vale
+~kmasas|x40658Da|de ahí saldría la masa de tres parejas
+~m13|x5FFD60|la misma protección, aquí sin vectores que la estropeen
+~m13|w290|contraejemplo a la separación vista allí
+~d4quarks|d4elige|usa la materia, no solo la consistencia
+~d4giro|a2c|solo en parte: el color está hecho de dos copias
+~d4contra|d8su9|otro contraejemplo, con otra materia
+~nfamilias|puntosfijos|el múltiplo de tres viene de ahí
+~nfamilias|protontres|lo que sí hacen tres familias
+~protontres|c17|otra manera de proteger al protón
+~minima|x40658D|le quedan tres parejas así
+~z4corte|xE16B8B|un corte a doce campos
+~z4corte|n10|cortes a ocho y diez campos
+~t3seguros|t3s1|la salida que se busca

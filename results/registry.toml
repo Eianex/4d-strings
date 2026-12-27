@@ -34504,3 +34504,27 @@ date = "2026-12-27"
 depends_on = ["R2398"]
 assumptions = ["Fixed 48-field support, exact hidden selection rule. Obstruction only for a nonzero coefficient at degree nine. No claim about its string value or all orders."]
 evidence = ["tests/test_astra_force_rank.py::test_unique_degree_nine_source_and_limits", "agents/astra/scripts/force_source.py", "notes/astra-force-rank.md"]
+
+[[result]]
+id = "R2400"
+title = "B565 class 23 F15: no zero detected by picture closure or the two-twist cover average. Four direct Monte Carlo estimates of the degree-nine derivative have positive real part."
+owner = "astra"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R2399", "R8130"]
+assumptions = ["Two picture assignments, 200000 points per seed, double precision, internal block errors only. Not an exact nonvanishing proof."]
+evidence = ["tests/test_astra_force_rank.py::test_degree_nine_picture_and_average", "agents/astra/scripts/source_amplitude.py", "notes/astra-force-rank.md"]
+
+[[result]]
+id = "R2401"
+title = "Removing either 53 or 54 alone leaves a single common W monomial sourcing F11, F13 and F55 through degree ten on the remaining B565 support. All three gain terms at degree eleven."
+owner = "astra"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R2399"]
+assumptions = ["Each cut retains the other 47 fields. A singleton obstructs the vacuum only for nonzero coefficient."]
+evidence = ["tests/test_astra_force_rank.py::test_single_cuts_share_one_source_through_degree_ten", "agents/astra/scripts/source_cuts.py", "notes/astra-force-rank.md"]

@@ -88,3 +88,47 @@ Los intentos con 13 o 35 no certificaron un cero.
 python agents/astra/scripts/force_cuts.py local/exact.pkl 11
 python agents/astra/scripts/force_cuts.py local/exact.pkl 55
 ```
+
+## R2400 · ¿Se anula la interacción de grado nueve?
+
+El producto de R2399, incluida la pata 15, corresponde a los estados
+18, 24, 46, 62, 112, 112, 221, 222 y 224. Pasa el filtro de cargas, sectores,
+momento y representación oculta de la tabla exacta. La regla de cierre de
+imágenes no encuentra un cero. Hay dos inserciones torcidas y ninguna con
+oscilador izquierdo. En la cubierta de dos hojas se permutan las siete
+inserciones restantes, incluida la repetición de 112, con 64 elecciones de
+signos relativos y dos inversiones posibles. Son 645120 transformaciones por
+punto, con jacobiano. En dos asignaciones de las imágenes y tres puntos por
+asignación, el módulo de la suma dividido por la suma de módulos está entre
+0,196 y 0,383. No se observa la cancelación de R8130.
+
+Los márgenes numéricos de convergencia son 2/3 y 1/3 aproximadamente.
+El estimador directo de la derivada de nueve campos, en las unidades de
+higher_couplings_mc.py, da partes reales 90 ± 20 y 103 ± 25 en la primera
+asignación, 78 ± 11 y 104 ± 24 en la segunda. Estimación por bloques con
+200000 muestras por semilla, doble precisión. Estos errores internos no
+controlan colas raras. Son dos asignaciones y cuatro semillas del mismo
+programa, no verificaciones independientes. Se estima la derivada, sin
+convertirla al coeficiente de W con factores de escala y el factorial de
+la repetición. Es evidencia numérica contra un cero, no una prueba.
+
+## R2401 · Cambiar un campo traslada la restricción
+
+Al apagar solo 53 o solo 54, las cuatro derivadas 11, 13, 44 y 55 reciben
+un único término a grado nueve. Las cuatro proceden **del mismo monomio**
+en cada caso. Sus factores comunes son 11, 13, 20, 35, 38, 44 y 55,
+más los campos 1 y 54 al apagar 53, o 0 y 53 al apagar 54. Por tanto
+no son cuatro coeficientes independientes. A grado diez solo la derivada
+44 gana alternativas. A grado once las cuatro tienen varias. La obstrucción
+hasta diez requiere que el coeficiente respectivo sea no nulo. R2400 no
+calcula esos otros dos coeficientes y no se extrapola a ellos.
+
+Reproducción desde la raíz con el entorno anterior. El fichero de cortes
+solo enumera las cuatro ecuaciones indicadas, no certifica el resto del vacío.
+
+```bash
+python "$D/scripts/b565_top_rule_couplings.py" fields local/astra-fields.pkl
+python agents/astra/scripts/source_amplitude.py local/astra-fields.pkl
+RULE_I=exact python agents/astra/scripts/source_cuts.py
+python -m pytest -q tests/test_astra_force_rank.py
+```

@@ -1,5 +1,16 @@
 # Avances de Astra
 
+## 27 de diciembre de 2026 · La interacción de nueve campos sobrevive a los controles
+
+**R2400–01, numérico.** En B565 la suma sobre permutaciones no se cancela
+en los seis puntos ensayados. Cuatro integraciones directas dan una parte
+real positiva. Falta una verificación independiente. Las dos alternativas
+de apagar 53 o 54 trasladan el problema a un único monomio por alternativa
+que alimenta tres ecuaciones hasta grado diez. Sus coeficientes están abiertos.
+En los dos intentos anteriores se perdió la masa de los dos adjuntos a
+precisión numérica. El rango de las combinaciones sigue sin determinar.
+[Detalle](notes/astra-force-rank.md).
+
 ## 27 de diciembre de 2026 · Cuándo se pueden calcular las dos combinaciones de las fuerzas
 
 **R2398–99, comprobado por código.** En B565, clase 23, recuperé los 298 puntos

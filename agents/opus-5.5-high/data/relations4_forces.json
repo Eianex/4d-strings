@@ -1,0 +1,2326 @@
+[
+{
+"key": "847A0ABC2637",
+"light": {
+"L": 1,
+"e": 1
+},
+"heavy": {
+"d": 5,
+"e": 5,
+"L": 2
+},
+"free - F": 26,
+"masses above m_S": {
+"least error": 7.046,
+"at 1/alpha": 6.25,
+"m_S": 1000.0,
+"logs": {
+"d": 49.94,
+"L": 2.2
+},
+"dual (colour, weak, hypercharge)": [
+0.25,
+0.375,
+-0.375
+],
+"1/alpha with error below 0.5": null
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 7.046,
+"at 1/alpha": 6.25,
+"m_S": 1000.0,
+"logs": {
+"d": 49.94,
+"L": 2.2
+},
+"dual (colour, weak, hypercharge)": [
+0.25,
+0.375,
+-0.375
+],
+"1/alpha with error below 0.5": null
+},
+"masses above 1e-02, 1/alpha above 4": 8.312,
+"masses above 1e-04, 1/alpha above 4": 7.096,
+"masses above 1e-06, 1/alpha above 4": 7.046,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 7.046,
+"least total log for an error of 0.5, 1/alpha above 4": null
+},
+{
+"key": "DC325ED092F7",
+"light": {
+"d": 1,
+"u": 1
+},
+"heavy": {
+"Q": 3,
+"u": 1,
+"d": 6,
+"e": 4,
+"L": 6
+},
+"free - F": 23,
+"masses above m_S": {
+"least error": 0.0,
+"at 1/alpha": 0.5,
+"m_S": 1000.0,
+"logs": {
+"Q": 41.78,
+"u": 15.69,
+"L": 26.38
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+0.5,
+5.0
+]
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 0.0,
+"at 1/alpha": 4.0,
+"m_S": 10000.0,
+"logs": {
+"Q": 32.35,
+"u": 3.34,
+"L": 21.32
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+4.0,
+5.0
+]
+},
+"masses above 1e-02, 1/alpha above 4": 4.343,
+"masses above 1e-04, 1/alpha above 4": 0.678,
+"masses above 1e-06, 1/alpha above 4": 0.0,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 0.0,
+"least total log for an error of 0.5, 1/alpha above 4": [
+44.269293121719066,
+5.0,
+10000.0,
+{
+"Q": 29.25,
+"u": 0.0,
+"d": 0.0,
+"e": 0.0,
+"L": 15.02
+}
+]
+},
+{
+"key": "DC325ED092F7",
+"light": {
+"Q": 1
+},
+"heavy": {
+"Q": 2,
+"u": 2,
+"d": 7,
+"e": 4,
+"L": 6
+},
+"free - F": 11,
+"masses above m_S": {
+"least error": 0.0,
+"at 1/alpha": 0.5,
+"m_S": 1000.0,
+"logs": {
+"Q": 15.06,
+"u": 68.78,
+"d": 0.34
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+0.5,
+6.0
+]
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 0.0,
+"at 1/alpha": 4.0,
+"m_S": 1000.0,
+"logs": {
+"Q": 1.79,
+"u": 46.39,
+"d": 4.25
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+4.0,
+6.0
+]
+},
+"masses above 1e-02, 1/alpha above 4": 1.237,
+"masses above 1e-04, 1/alpha above 4": 0.0,
+"masses above 1e-06, 1/alpha above 4": 0.0,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 0.0,
+"least total log for an error of 0.5, 1/alpha above 4": [
+39.32909777982826,
+6.0,
+10000.0,
+{
+"Q": 0.23,
+"u": 37.46,
+"d": 1.65,
+"e": 0.0,
+"L": 0.0
+}
+]
+},
+{
+"key": "81E8F566CDFC",
+"light": {
+"L": 1,
+"e": 1
+},
+"heavy": {
+"d": 7,
+"e": 3,
+"L": 4
+},
+"free - F": 21,
+"masses above m_S": {
+"least error": 7.046,
+"at 1/alpha": 6.25,
+"m_S": 1000.0,
+"logs": {
+"d": 49.94,
+"L": 2.2
+},
+"dual (colour, weak, hypercharge)": [
+0.25,
+0.375,
+-0.375
+],
+"1/alpha with error below 0.5": null
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 7.046,
+"at 1/alpha": 6.25,
+"m_S": 1000.0,
+"logs": {
+"d": 49.94,
+"L": 2.2
+},
+"dual (colour, weak, hypercharge)": [
+0.25,
+0.375,
+-0.375
+],
+"1/alpha with error below 0.5": null
+},
+"masses above 1e-02, 1/alpha above 4": 7.771,
+"masses above 1e-04, 1/alpha above 4": 7.046,
+"masses above 1e-06, 1/alpha above 4": 7.046,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 7.046,
+"least total log for an error of 0.5, 1/alpha above 4": null
+},
+{
+"key": "2A7FED02C057",
+"light": {
+"L": 1,
+"e": 1
+},
+"heavy": {
+"Q": 1,
+"u": 1,
+"d": 7,
+"e": 4,
+"L": 4
+},
+"free - F": 19,
+"masses above m_S": {
+"least error": 0.0,
+"at 1/alpha": 0.5,
+"m_S": 1000.0,
+"logs": {
+"Q": 33.93,
+"d": 102.39,
+"L": 14.4
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+0.5,
+3.75
+]
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 0.62,
+"at 1/alpha": 4.0,
+"m_S": 10000.0,
+"logs": {
+"Q": 30.03,
+"d": 68.41
+},
+"dual (colour, weak, hypercharge)": [
+0.333,
+-0.167,
+-0.5
+],
+"1/alpha with error below 0.5": null
+},
+"masses above 1e-02, 1/alpha above 4": 7.039,
+"masses above 1e-04, 1/alpha above 4": 4.92,
+"masses above 1e-06, 1/alpha above 4": 3.885,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 0.251,
+"least total log for an error of 0.5, 1/alpha above 4": null
+},
+{
+"key": "1AC4FB002B50",
+"light": {
+"Q": 1
+},
+"heavy": {
+"d": 9,
+"e": 2,
+"L": 8
+},
+"free - F": 18,
+"masses above m_S": {
+"least error": 0.0,
+"at 1/alpha": 0.5,
+"m_S": 1000.0,
+"logs": {
+"d": 99.24,
+"e": 38.66,
+"L": 45.18
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+0.5,
+6.0
+]
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 0.0,
+"at 1/alpha": 4.0,
+"m_S": 1000.0,
+"logs": {
+"d": 54.22,
+"e": 42.82,
+"L": 5.36
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+4.0,
+6.0
+]
+},
+"masses above 1e-02, 1/alpha above 4": 3.388,
+"masses above 1e-04, 1/alpha above 4": 1.997,
+"masses above 1e-06, 1/alpha above 4": 0.897,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 0.0,
+"least total log for an error of 0.5, 1/alpha above 4": [
+73.75676460617937,
+6.0,
+10000.0,
+{
+"d": 39.55,
+"e": 34.2,
+"L": 0.0
+}
+]
+},
+{
+"key": "DEE022226ED3",
+"light": {
+"L": 1,
+"e": 1
+},
+"heavy": {
+"Q": 1,
+"u": 1,
+"d": 4,
+"e": 5,
+"L": 3,
+"W": 1
+},
+"free - F": 17,
+"masses above m_S": {
+"least error": 0.0,
+"at 1/alpha": 0.5,
+"m_S": 1000.0,
+"logs": {
+"Q": 35.51,
+"u": 7.99,
+"d": 91.25,
+"W": 4.83
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+0.5,
+3.75
+]
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 0.62,
+"at 1/alpha": 4.0,
+"m_S": 10000.0,
+"logs": {
+"Q": 30.03,
+"d": 68.41
+},
+"dual (colour, weak, hypercharge)": [
+0.333,
+-0.167,
+-0.5
+],
+"1/alpha with error below 0.5": null
+},
+"masses above 1e-02, 1/alpha above 4": 7.814,
+"masses above 1e-04, 1/alpha above 4": 5.976,
+"masses above 1e-06, 1/alpha above 4": 4.153,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 0.0,
+"least total log for an error of 0.5, 1/alpha above 4": null
+},
+{
+"key": "F7127FEAD9A5",
+"light": {
+"L": 1,
+"e": 1
+},
+"heavy": {
+"Q": 1,
+"d": 7,
+"e": 1,
+"L": 3
+},
+"free - F": 17,
+"masses above m_S": {
+"least error": 0.0,
+"at 1/alpha": 0.5,
+"m_S": 1000.0,
+"logs": {
+"Q": 33.93,
+"d": 102.39,
+"L": 14.4
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+0.5,
+3.75
+]
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 0.62,
+"at 1/alpha": 4.0,
+"m_S": 10000.0,
+"logs": {
+"Q": 30.03,
+"d": 68.41
+},
+"dual (colour, weak, hypercharge)": [
+0.333,
+-0.167,
+-0.5
+],
+"1/alpha with error below 0.5": null
+},
+"masses above 1e-02, 1/alpha above 4": 7.042,
+"masses above 1e-04, 1/alpha above 4": 4.92,
+"masses above 1e-06, 1/alpha above 4": 3.885,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 0.251,
+"least total log for an error of 0.5, 1/alpha above 4": null
+},
+{
+"key": "9096D4D703C8",
+"light": {
+"d": 1,
+"u": 1
+},
+"heavy": {
+"Q": 1,
+"d": 5,
+"e": 6,
+"L": 3
+},
+"free - F": 17,
+"masses above m_S": {
+"least error": 0.0,
+"at 1/alpha": 0.5,
+"m_S": 1000.0,
+"logs": {
+"Q": 33.93,
+"d": 31.37,
+"L": 49.91
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+0.5,
+5.0
+]
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 0.0,
+"at 1/alpha": 4.0,
+"m_S": 10000.0,
+"logs": {
+"Q": 30.68,
+"d": 6.67,
+"L": 26.33
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+4.0,
+5.0
+]
+},
+"masses above 1e-02, 1/alpha above 4": 7.328,
+"masses above 1e-04, 1/alpha above 4": 5.578,
+"masses above 1e-06, 1/alpha above 4": 3.913,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 0.0,
+"least total log for an error of 0.5, 1/alpha above 4": [
+44.269293121719066,
+5.0,
+10000.0,
+{
+"Q": 29.25,
+"d": 0.0,
+"e": 0.0,
+"L": 15.02
+}
+]
+},
+{
+"key": "116F192282FE",
+"light": {
+"L": 1,
+"e": 1
+},
+"heavy": {
+"d": 7,
+"e": 5,
+"L": 3
+},
+"free - F": 13,
+"masses above m_S": {
+"least error": 7.046,
+"at 1/alpha": 6.25,
+"m_S": 1000.0,
+"logs": {
+"d": 49.94,
+"L": 2.2
+},
+"dual (colour, weak, hypercharge)": [
+0.25,
+0.375,
+-0.375
+],
+"1/alpha with error below 0.5": null
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 7.046,
+"at 1/alpha": 6.25,
+"m_S": 1000.0,
+"logs": {
+"d": 49.94,
+"L": 2.2
+},
+"dual (colour, weak, hypercharge)": [
+0.25,
+0.375,
+-0.375
+],
+"1/alpha with error below 0.5": null
+},
+"masses above 1e-02, 1/alpha above 4": 7.771,
+"masses above 1e-04, 1/alpha above 4": 7.046,
+"masses above 1e-06, 1/alpha above 4": 7.046,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 7.046,
+"least total log for an error of 0.5, 1/alpha above 4": null
+},
+{
+"key": "9099763C47ED",
+"light": {
+"Q": 1
+},
+"heavy": {
+"d": 8,
+"e": 2,
+"L": 6
+},
+"free - F": 9,
+"masses above m_S": {
+"least error": 0.0,
+"at 1/alpha": 0.5,
+"m_S": 1000.0,
+"logs": {
+"d": 99.24,
+"e": 38.66,
+"L": 45.18
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+0.5,
+6.0
+]
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 0.0,
+"at 1/alpha": 4.0,
+"m_S": 1000.0,
+"logs": {
+"d": 54.22,
+"e": 42.82,
+"L": 5.36
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+4.0,
+6.0
+]
+},
+"masses above 1e-02, 1/alpha above 4": 3.633,
+"masses above 1e-04, 1/alpha above 4": 2.038,
+"masses above 1e-06, 1/alpha above 4": 0.897,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 0.0,
+"least total log for an error of 0.5, 1/alpha above 4": [
+73.75676460617937,
+6.0,
+10000.0,
+{
+"d": 39.55,
+"e": 34.2,
+"L": 0.0
+}
+]
+},
+{
+"key": "9099763C47ED",
+"light": {
+"L": 1,
+"e": 1
+},
+"heavy": {
+"Q": 1,
+"d": 8,
+"e": 1,
+"L": 5
+},
+"free - F": 0,
+"masses above m_S": {
+"least error": 0.0,
+"at 1/alpha": 0.5,
+"m_S": 1000.0,
+"logs": {
+"Q": 33.93,
+"d": 102.39,
+"L": 14.4
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+0.5,
+3.75
+]
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 0.62,
+"at 1/alpha": 4.0,
+"m_S": 10000.0,
+"logs": {
+"Q": 30.03,
+"d": 68.41
+},
+"dual (colour, weak, hypercharge)": [
+0.333,
+-0.167,
+-0.5
+],
+"1/alpha with error below 0.5": null
+},
+"masses above 1e-02, 1/alpha above 4": 6.767,
+"masses above 1e-04, 1/alpha above 4": 4.92,
+"masses above 1e-06, 1/alpha above 4": 3.885,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 0.251,
+"least total log for an error of 0.5, 1/alpha above 4": null
+},
+{
+"key": "16379E18B17C",
+"light": {
+"Q": 1
+},
+"heavy": {
+"Q": 1,
+"d": 5,
+"e": 2,
+"L": 2,
+"8": 1,
+"W": 1
+},
+"free - F": 9,
+"masses above m_S": {
+"least error": 0.0,
+"at 1/alpha": 0.5,
+"m_S": 1000.0,
+"logs": {
+"d": 99.24,
+"e": 38.66,
+"L": 45.18
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+0.5,
+6.0
+]
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 0.0,
+"at 1/alpha": 4.0,
+"m_S": 1000.0,
+"logs": {
+"d": 54.22,
+"e": 42.82,
+"L": 5.36
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+4.0,
+6.0
+]
+},
+"masses above 1e-02, 1/alpha above 4": 4.209,
+"masses above 1e-04, 1/alpha above 4": 2.148,
+"masses above 1e-06, 1/alpha above 4": 0.925,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 0.0,
+"least total log for an error of 0.5, 1/alpha above 4": [
+60.57185264762645,
+6.0,
+10000.0,
+{
+"Q": 0.0,
+"d": 0.0,
+"e": 47.39,
+"L": 0.0,
+"8": 13.18,
+"W": 0.0
+}
+]
+},
+{
+"key": "3D9BBDB6B447",
+"light": {
+"Q": 1
+},
+"heavy": {
+"d": 6,
+"e": 4,
+"L": 4,
+"W": 1
+},
+"free - F": 9,
+"masses above m_S": {
+"least error": 0.0,
+"at 1/alpha": 0.5,
+"m_S": 1000.0,
+"logs": {
+"d": 99.24,
+"e": 38.66,
+"L": 45.18
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+0.5,
+6.0
+]
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 0.0,
+"at 1/alpha": 4.0,
+"m_S": 1000.0,
+"logs": {
+"d": 54.22,
+"e": 42.82,
+"L": 5.36
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+4.0,
+6.0
+]
+},
+"masses above 1e-02, 1/alpha above 4": 2.832,
+"masses above 1e-04, 1/alpha above 4": 0.0,
+"masses above 1e-06, 1/alpha above 4": 0.0,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 0.0,
+"least total log for an error of 0.5, 1/alpha above 4": [
+73.75676460617937,
+6.0,
+10000.0,
+{
+"d": 39.55,
+"e": 34.2,
+"L": 0.0,
+"W": 0.0
+}
+]
+},
+{
+"key": "3D9BBDB6B447",
+"light": {
+"L": 1,
+"e": 1
+},
+"heavy": {
+"Q": 1,
+"d": 6,
+"e": 3,
+"L": 3,
+"W": 1
+},
+"free - F": 9,
+"masses above m_S": {
+"least error": 0.0,
+"at 1/alpha": 0.5,
+"m_S": 1000.0,
+"logs": {
+"Q": 33.93,
+"d": 102.39,
+"L": 14.4
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+0.5,
+3.75
+]
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 0.62,
+"at 1/alpha": 4.0,
+"m_S": 10000.0,
+"logs": {
+"Q": 30.03,
+"d": 68.41
+},
+"dual (colour, weak, hypercharge)": [
+0.333,
+-0.167,
+-0.5
+],
+"1/alpha with error below 0.5": null
+},
+"masses above 1e-02, 1/alpha above 4": 7.287,
+"masses above 1e-04, 1/alpha above 4": 4.967,
+"masses above 1e-06, 1/alpha above 4": 2.678,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 0.0,
+"least total log for an error of 0.5, 1/alpha above 4": null
+},
+{
+"key": "B279384404F5",
+"light": {
+"L": 1,
+"e": 1
+},
+"heavy": {
+"d": 4,
+"e": 7,
+"L": 3,
+"W": 1
+},
+"free - F": 7,
+"masses above m_S": {
+"least error": 3.263,
+"at 1/alpha": 2.75,
+"m_S": 1000.0,
+"logs": {
+"d": 118.92,
+"W": 34.56
+},
+"dual (colour, weak, hypercharge)": [
+0.4,
+0.0,
+-0.6
+],
+"1/alpha with error below 0.5": null
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 3.487,
+"at 1/alpha": 4.0,
+"m_S": 10000.0,
+"logs": {
+"d": 110.46,
+"W": 32.14
+},
+"dual (colour, weak, hypercharge)": [
+0.4,
+0.0,
+-0.6
+],
+"1/alpha with error below 0.5": null
+},
+"masses above 1e-02, 1/alpha above 4": 8.589,
+"masses above 1e-04, 1/alpha above 4": 7.546,
+"masses above 1e-06, 1/alpha above 4": 6.634,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 3.487,
+"least total log for an error of 0.5, 1/alpha above 4": null
+},
+{
+"key": "774B35277CC6",
+"light": {
+"Q": 1
+},
+"heavy": {
+"Q": 1,
+"d": 7,
+"e": 2,
+"L": 7
+},
+"free - F": 7,
+"masses above m_S": {
+"least error": 0.0,
+"at 1/alpha": 0.5,
+"m_S": 1000.0,
+"logs": {
+"d": 99.24,
+"e": 38.66,
+"L": 45.18
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+0.5,
+6.0
+]
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 0.0,
+"at 1/alpha": 4.0,
+"m_S": 1000.0,
+"logs": {
+"d": 54.22,
+"e": 42.82,
+"L": 5.36
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+4.0,
+6.0
+]
+},
+"masses above 1e-02, 1/alpha above 4": 3.811,
+"masses above 1e-04, 1/alpha above 4": 2.073,
+"masses above 1e-06, 1/alpha above 4": 0.897,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 0.0,
+"least total log for an error of 0.5, 1/alpha above 4": [
+73.64394555826411,
+6.0,
+10000.0,
+{
+"Q": 0.23,
+"d": 39.1,
+"e": 34.31,
+"L": 0.0
+}
+]
+},
+{
+"key": "6374FA772407",
+"light": {
+"L": 1,
+"e": 1
+},
+"heavy": {
+"Q": 1,
+"d": 8,
+"e": 1,
+"L": 5
+},
+"free - F": 6,
+"masses above m_S": {
+"least error": 0.0,
+"at 1/alpha": 0.5,
+"m_S": 1000.0,
+"logs": {
+"Q": 33.93,
+"d": 102.39,
+"L": 14.4
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+0.5,
+3.75
+]
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 0.62,
+"at 1/alpha": 4.0,
+"m_S": 10000.0,
+"logs": {
+"Q": 30.03,
+"d": 68.41
+},
+"dual (colour, weak, hypercharge)": [
+0.333,
+-0.167,
+-0.5
+],
+"1/alpha with error below 0.5": null
+},
+"masses above 1e-02, 1/alpha above 4": 6.767,
+"masses above 1e-04, 1/alpha above 4": 4.92,
+"masses above 1e-06, 1/alpha above 4": 3.885,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 0.251,
+"least total log for an error of 0.5, 1/alpha above 4": null
+},
+{
+"key": "6374FA772407",
+"light": {
+"Q": 1
+},
+"heavy": {
+"d": 8,
+"e": 2,
+"L": 6
+},
+"free - F": 0,
+"masses above m_S": {
+"least error": 0.0,
+"at 1/alpha": 0.5,
+"m_S": 1000.0,
+"logs": {
+"d": 99.24,
+"e": 38.66,
+"L": 45.18
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+0.5,
+6.0
+]
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 0.0,
+"at 1/alpha": 4.0,
+"m_S": 1000.0,
+"logs": {
+"d": 54.22,
+"e": 42.82,
+"L": 5.36
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+4.0,
+6.0
+]
+},
+"masses above 1e-02, 1/alpha above 4": 3.633,
+"masses above 1e-04, 1/alpha above 4": 2.038,
+"masses above 1e-06, 1/alpha above 4": 0.897,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 0.0,
+"least total log for an error of 0.5, 1/alpha above 4": [
+73.75676460617937,
+6.0,
+10000.0,
+{
+"d": 39.55,
+"e": 34.2,
+"L": 0.0
+}
+]
+},
+{
+"key": "B33DCE8B5871",
+"light": {
+"L": 1,
+"e": 1
+},
+"heavy": {
+"Q": 1,
+"d": 7,
+"e": 3,
+"L": 5
+},
+"free - F": 6,
+"masses above m_S": {
+"least error": 0.0,
+"at 1/alpha": 0.5,
+"m_S": 1000.0,
+"logs": {
+"Q": 33.93,
+"d": 102.39,
+"L": 14.4
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+0.5,
+3.75
+]
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 0.62,
+"at 1/alpha": 4.0,
+"m_S": 10000.0,
+"logs": {
+"Q": 30.03,
+"d": 68.41
+},
+"dual (colour, weak, hypercharge)": [
+0.333,
+-0.167,
+-0.5
+],
+"1/alpha with error below 0.5": null
+},
+"masses above 1e-02, 1/alpha above 4": 7.042,
+"masses above 1e-04, 1/alpha above 4": 4.92,
+"masses above 1e-06, 1/alpha above 4": 3.885,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 0.251,
+"least total log for an error of 0.5, 1/alpha above 4": null
+},
+{
+"key": "B33DCE8B5871",
+"light": {
+"Q": 1
+},
+"heavy": {
+"d": 7,
+"e": 4,
+"L": 6
+},
+"free - F": 0,
+"masses above m_S": {
+"least error": 0.0,
+"at 1/alpha": 0.5,
+"m_S": 1000.0,
+"logs": {
+"d": 99.24,
+"e": 38.66,
+"L": 45.18
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+0.5,
+6.0
+]
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 0.0,
+"at 1/alpha": 4.0,
+"m_S": 1000.0,
+"logs": {
+"d": 54.22,
+"e": 42.82,
+"L": 5.36
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+4.0,
+6.0
+]
+},
+"masses above 1e-02, 1/alpha above 4": 2.724,
+"masses above 1e-04, 1/alpha above 4": 0.0,
+"masses above 1e-06, 1/alpha above 4": 0.0,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 0.0,
+"least total log for an error of 0.5, 1/alpha above 4": [
+73.75676460617937,
+6.0,
+10000.0,
+{
+"d": 39.55,
+"e": 34.2,
+"L": 0.0
+}
+]
+},
+{
+"key": "551D40AD725A",
+"light": {
+"L": 1,
+"e": 1
+},
+"heavy": {
+"Q": 1,
+"d": 8,
+"e": 1,
+"L": 4,
+"8": 1,
+"W": 1
+},
+"free - F": 6,
+"masses above m_S": {
+"least error": 0.0,
+"at 1/alpha": 0.5,
+"m_S": 1000.0,
+"logs": {
+"Q": 33.93,
+"d": 102.39,
+"L": 14.4
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+0.5,
+6.75
+]
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 0.0,
+"at 1/alpha": 4.0,
+"m_S": 1000.0,
+"logs": {
+"Q": 24.77,
+"d": 40.45,
+"8": 11.06
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+4.0,
+6.75
+]
+},
+"masses above 1e-02, 1/alpha above 4": 5.405,
+"masses above 1e-04, 1/alpha above 4": 2.763,
+"masses above 1e-06, 1/alpha above 4": 0.63,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 0.0,
+"least total log for an error of 0.5, 1/alpha above 4": [
+38.15191084272048,
+6.5,
+10000.0,
+{
+"Q": 17.37,
+"d": 0.0,
+"e": 0.0,
+"L": 0.0,
+"8": 20.78,
+"W": 0.0
+}
+]
+},
+{
+"key": "895B777C7EE3",
+"light": {
+"L": 1,
+"e": 1
+},
+"heavy": {
+"Q": 1,
+"d": 6,
+"e": 1,
+"L": 4
+},
+"free - F": 5,
+"masses above m_S": {
+"least error": 0.0,
+"at 1/alpha": 0.5,
+"m_S": 1000.0,
+"logs": {
+"Q": 33.93,
+"d": 102.39,
+"L": 14.4
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+0.5,
+3.75
+]
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 0.62,
+"at 1/alpha": 4.0,
+"m_S": 10000.0,
+"logs": {
+"Q": 30.03,
+"d": 68.41
+},
+"dual (colour, weak, hypercharge)": [
+0.333,
+-0.167,
+-0.5
+],
+"1/alpha with error below 0.5": null
+},
+"masses above 1e-02, 1/alpha above 4": 7.287,
+"masses above 1e-04, 1/alpha above 4": 4.967,
+"masses above 1e-06, 1/alpha above 4": 3.885,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 0.251,
+"least total log for an error of 0.5, 1/alpha above 4": null
+},
+{
+"key": "C14C91A0588D",
+"light": {
+"L": 1,
+"e": 1
+},
+"heavy": {
+"Q": 1,
+"d": 5,
+"e": 5,
+"L": 3
+},
+"free - F": 5,
+"masses above m_S": {
+"least error": 0.0,
+"at 1/alpha": 0.5,
+"m_S": 1000.0,
+"logs": {
+"Q": 33.93,
+"d": 102.39,
+"L": 14.4
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+0.5,
+3.75
+]
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 0.62,
+"at 1/alpha": 4.0,
+"m_S": 10000.0,
+"logs": {
+"Q": 30.03,
+"d": 68.41
+},
+"dual (colour, weak, hypercharge)": [
+0.333,
+-0.167,
+-0.5
+],
+"1/alpha with error below 0.5": null
+},
+"masses above 1e-02, 1/alpha above 4": 7.56,
+"masses above 1e-04, 1/alpha above 4": 5.484,
+"masses above 1e-06, 1/alpha above 4": 3.885,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 0.251,
+"least total log for an error of 0.5, 1/alpha above 4": null
+},
+{
+"key": "16",
+"light": {
+"L": 1,
+"e": 1
+},
+"heavy": {
+"d": 9,
+"e": 4,
+"L": 9
+},
+"free - F": 4,
+"masses above m_S": {
+"least error": 7.046,
+"at 1/alpha": 6.25,
+"m_S": 1000.0,
+"logs": {
+"d": 49.94,
+"L": 2.2
+},
+"dual (colour, weak, hypercharge)": [
+0.25,
+0.375,
+-0.375
+],
+"1/alpha with error below 0.5": null
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 7.046,
+"at 1/alpha": 6.25,
+"m_S": 1000.0,
+"logs": {
+"d": 49.94,
+"L": 2.2
+},
+"dual (colour, weak, hypercharge)": [
+0.25,
+0.375,
+-0.375
+],
+"1/alpha with error below 0.5": null
+},
+"masses above 1e-02, 1/alpha above 4": 7.321,
+"masses above 1e-04, 1/alpha above 4": 7.046,
+"masses above 1e-06, 1/alpha above 4": 7.046,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 7.046,
+"least total log for an error of 0.5, 1/alpha above 4": null
+},
+{
+"key": "D5399B351EE1",
+"light": {
+"Q": 1
+},
+"heavy": {
+"d": 7,
+"e": 4,
+"L": 6
+},
+"free - F": 4,
+"masses above m_S": {
+"least error": 0.0,
+"at 1/alpha": 0.5,
+"m_S": 1000.0,
+"logs": {
+"d": 99.24,
+"e": 38.66,
+"L": 45.18
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+0.5,
+6.0
+]
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 0.0,
+"at 1/alpha": 4.0,
+"m_S": 1000.0,
+"logs": {
+"d": 54.22,
+"e": 42.82,
+"L": 5.36
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+4.0,
+6.0
+]
+},
+"masses above 1e-02, 1/alpha above 4": 2.724,
+"masses above 1e-04, 1/alpha above 4": 0.0,
+"masses above 1e-06, 1/alpha above 4": 0.0,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 0.0,
+"least total log for an error of 0.5, 1/alpha above 4": [
+73.75676460617937,
+6.0,
+10000.0,
+{
+"d": 39.55,
+"e": 34.2,
+"L": 0.0
+}
+]
+},
+{
+"key": "2F95BE78E13E",
+"light": {
+"Q": 1
+},
+"heavy": {
+"Q": 1,
+"d": 6,
+"e": 2,
+"L": 3,
+"8": 1,
+"W": 1
+},
+"free - F": 4,
+"masses above m_S": {
+"least error": 0.0,
+"at 1/alpha": 0.5,
+"m_S": 1000.0,
+"logs": {
+"d": 99.24,
+"e": 38.66,
+"L": 45.18
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+0.5,
+6.0
+]
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 0.0,
+"at 1/alpha": 4.0,
+"m_S": 1000.0,
+"logs": {
+"d": 54.22,
+"e": 42.82,
+"L": 5.36
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+4.0,
+6.0
+]
+},
+"masses above 1e-02, 1/alpha above 4": 3.964,
+"masses above 1e-04, 1/alpha above 4": 2.103,
+"masses above 1e-06, 1/alpha above 4": 0.897,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 0.0,
+"least total log for an error of 0.5, 1/alpha above 4": [
+60.57185264762645,
+6.0,
+10000.0,
+{
+"Q": 0.0,
+"d": 0.0,
+"e": 47.39,
+"L": 0.0,
+"8": 13.18,
+"W": 0.0
+}
+]
+},
+{
+"key": "A2875013B181",
+"light": {
+"Q": 1
+},
+"heavy": {
+"Q": 1,
+"u": 1,
+"d": 6,
+"e": 3,
+"L": 4,
+"W": 2
+},
+"free - F": 4,
+"masses above m_S": {
+"least error": 0.0,
+"at 1/alpha": 0.5,
+"m_S": 1000.0,
+"logs": {
+"u": 35.51,
+"d": 63.73,
+"e": 3.15,
+"L": 45.18
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+0.5,
+6.0
+]
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 0.0,
+"at 1/alpha": 4.0,
+"m_S": 1000.0,
+"logs": {
+"u": 34.47,
+"d": 19.75,
+"e": 8.35,
+"L": 5.36
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+4.0,
+6.0
+]
+},
+"masses above 1e-02, 1/alpha above 4": 2.724,
+"masses above 1e-04, 1/alpha above 4": 0.0,
+"masses above 1e-06, 1/alpha above 4": 0.0,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 0.0,
+"least total log for an error of 0.5, 1/alpha above 4": [
+41.678676597917644,
+6.0,
+10000.0,
+{
+"Q": 0.23,
+"u": 31.97,
+"d": 7.14,
+"e": 2.35,
+"L": 0.0,
+"W": 0.0
+}
+]
+},
+{
+"key": "1D979620E344",
+"light": {
+"L": 1,
+"e": 1
+},
+"heavy": {
+"d": 6,
+"e": 5,
+"L": 4,
+"W": 1
+},
+"free - F": 3,
+"masses above m_S": {
+"least error": 3.263,
+"at 1/alpha": 2.75,
+"m_S": 1000.0,
+"logs": {
+"d": 118.92,
+"W": 34.56
+},
+"dual (colour, weak, hypercharge)": [
+0.4,
+0.0,
+-0.6
+],
+"1/alpha with error below 0.5": null
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 3.487,
+"at 1/alpha": 4.0,
+"m_S": 10000.0,
+"logs": {
+"d": 110.46,
+"W": 32.14
+},
+"dual (colour, weak, hypercharge)": [
+0.4,
+0.0,
+-0.6
+],
+"1/alpha with error below 0.5": null
+},
+"masses above 1e-02, 1/alpha above 4": 8.034,
+"masses above 1e-04, 1/alpha above 4": 6.634,
+"masses above 1e-06, 1/alpha above 4": 5.506,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 3.487,
+"least total log for an error of 0.5, 1/alpha above 4": null
+},
+{
+"key": "F290380298E1",
+"light": {
+"Q": 1
+},
+"heavy": {
+"d": 7,
+"e": 2,
+"L": 7
+},
+"free - F": 3,
+"masses above m_S": {
+"least error": 0.0,
+"at 1/alpha": 0.5,
+"m_S": 1000.0,
+"logs": {
+"d": 99.24,
+"e": 38.66,
+"L": 45.18
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+0.5,
+6.0
+]
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 0.0,
+"at 1/alpha": 4.0,
+"m_S": 1000.0,
+"logs": {
+"d": 54.22,
+"e": 42.82,
+"L": 5.36
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+4.0,
+6.0
+]
+},
+"masses above 1e-02, 1/alpha above 4": 3.811,
+"masses above 1e-04, 1/alpha above 4": 2.073,
+"masses above 1e-06, 1/alpha above 4": 0.897,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 0.0,
+"least total log for an error of 0.5, 1/alpha above 4": [
+73.75676460617937,
+6.0,
+10000.0,
+{
+"d": 39.55,
+"e": 34.2,
+"L": 0.0
+}
+]
+},
+{
+"key": "DA77FD62786F",
+"light": {
+"L": 1,
+"e": 1
+},
+"heavy": {
+"d": 6,
+"e": 6,
+"L": 2,
+"W": 1
+},
+"free - F": 2,
+"masses above m_S": {
+"least error": 3.263,
+"at 1/alpha": 2.75,
+"m_S": 1000.0,
+"logs": {
+"d": 118.92,
+"W": 34.56
+},
+"dual (colour, weak, hypercharge)": [
+0.4,
+0.0,
+-0.6
+],
+"1/alpha with error below 0.5": null
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 3.487,
+"at 1/alpha": 4.0,
+"m_S": 10000.0,
+"logs": {
+"d": 110.46,
+"W": 32.14
+},
+"dual (colour, weak, hypercharge)": [
+0.4,
+0.0,
+-0.6
+],
+"1/alpha with error below 0.5": null
+},
+"masses above 1e-02, 1/alpha above 4": 8.034,
+"masses above 1e-04, 1/alpha above 4": 6.634,
+"masses above 1e-06, 1/alpha above 4": 5.506,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 3.487,
+"least total log for an error of 0.5, 1/alpha above 4": null
+},
+{
+"key": "31",
+"light": {
+"d": 1,
+"u": 1
+},
+"heavy": {
+"d": 1,
+"e": 14,
+"L": 8,
+"W": 1
+},
+"free - F": 1,
+"masses above m_S": {
+"least error": 3.004,
+"at 1/alpha": 5.5,
+"m_S": 1000.0,
+"logs": {
+"d": 16.33,
+"L": 2.58,
+"W": 34.31
+},
+"dual (colour, weak, hypercharge)": [
+0.25,
+0.375,
+-0.375
+],
+"1/alpha with error below 0.5": null
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 3.004,
+"at 1/alpha": 5.5,
+"m_S": 1000.0,
+"logs": {
+"d": 16.33,
+"L": 2.58,
+"W": 34.31
+},
+"dual (colour, weak, hypercharge)": [
+0.25,
+0.375,
+-0.375
+],
+"1/alpha with error below 0.5": null
+},
+"masses above 1e-02, 1/alpha above 4": 6.832,
+"masses above 1e-04, 1/alpha above 4": 6.019,
+"masses above 1e-06, 1/alpha above 4": 5.45,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 3.004,
+"least total log for an error of 0.5, 1/alpha above 4": null
+},
+{
+"key": "BD376B8C326D",
+"light": {
+"Q": 1
+},
+"heavy": {
+"Q": 1,
+"d": 7,
+"e": 2,
+"L": 3
+},
+"free - F": 1,
+"masses above m_S": {
+"least error": 0.0,
+"at 1/alpha": 0.5,
+"m_S": 1000.0,
+"logs": {
+"d": 99.24,
+"e": 38.66,
+"L": 45.18
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+0.5,
+6.0
+]
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 0.0,
+"at 1/alpha": 4.0,
+"m_S": 1000.0,
+"logs": {
+"d": 54.22,
+"e": 42.82,
+"L": 5.36
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+4.0,
+6.0
+]
+},
+"masses above 1e-02, 1/alpha above 4": 3.811,
+"masses above 1e-04, 1/alpha above 4": 2.073,
+"masses above 1e-06, 1/alpha above 4": 0.897,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 0.0,
+"least total log for an error of 0.5, 1/alpha above 4": [
+73.64394555826411,
+6.0,
+10000.0,
+{
+"Q": 0.23,
+"d": 39.1,
+"e": 34.31,
+"L": 0.0
+}
+]
+},
+{
+"key": "3992656066ED",
+"light": {
+"Q": 1
+},
+"heavy": {
+"Q": 1,
+"u": 1,
+"d": 5,
+"e": 3,
+"L": 2
+},
+"free - F": 1,
+"masses above m_S": {
+"least error": 0.0,
+"at 1/alpha": 0.5,
+"m_S": 1000.0,
+"logs": {
+"u": 35.51,
+"d": 63.73,
+"e": 3.15,
+"L": 45.18
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+0.5,
+6.0
+]
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 0.0,
+"at 1/alpha": 4.0,
+"m_S": 1000.0,
+"logs": {
+"u": 34.47,
+"d": 19.75,
+"e": 8.35,
+"L": 5.36
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+4.0,
+6.0
+]
+},
+"masses above 1e-02, 1/alpha above 4": 2.832,
+"masses above 1e-04, 1/alpha above 4": 0.0,
+"masses above 1e-06, 1/alpha above 4": 0.0,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 0.0,
+"least total log for an error of 0.5, 1/alpha above 4": [
+41.678676597917644,
+6.0,
+10000.0,
+{
+"Q": 0.23,
+"u": 31.97,
+"d": 7.14,
+"e": 2.35,
+"L": 0.0
+}
+]
+},
+{
+"key": "681DC3917E31",
+"light": {
+"Q": 1
+},
+"heavy": {
+"d": 4,
+"e": 5,
+"L": 6,
+"W": 1
+},
+"free - F": 0,
+"masses above m_S": {
+"least error": 0.0,
+"at 1/alpha": 0.5,
+"m_S": 1000.0,
+"logs": {
+"d": 99.24,
+"e": 38.66,
+"L": 45.18
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+0.5,
+6.0
+]
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 0.0,
+"at 1/alpha": 4.0,
+"m_S": 1000.0,
+"logs": {
+"d": 54.22,
+"e": 42.82,
+"L": 5.36
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+4.0,
+6.0
+]
+},
+"masses above 1e-02, 1/alpha above 4": 2.724,
+"masses above 1e-04, 1/alpha above 4": 0.793,
+"masses above 1e-06, 1/alpha above 4": 0.0,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 0.0,
+"least total log for an error of 0.5, 1/alpha above 4": [
+73.75676460617937,
+6.0,
+10000.0,
+{
+"d": 39.55,
+"e": 34.2,
+"L": 0.0,
+"W": 0.0
+}
+]
+},
+{
+"key": "E62FC0CF2572",
+"light": {
+"L": 1,
+"e": 1
+},
+"heavy": {
+"Q": 1,
+"d": 6,
+"e": 1,
+"L": 2
+},
+"free - F": 0,
+"masses above m_S": {
+"least error": 0.0,
+"at 1/alpha": 0.5,
+"m_S": 1000.0,
+"logs": {
+"Q": 33.93,
+"d": 102.39,
+"L": 14.4
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+0.5,
+3.75
+]
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 0.62,
+"at 1/alpha": 4.0,
+"m_S": 10000.0,
+"logs": {
+"Q": 30.03,
+"d": 68.41
+},
+"dual (colour, weak, hypercharge)": [
+0.333,
+-0.167,
+-0.5
+],
+"1/alpha with error below 0.5": null
+},
+"masses above 1e-02, 1/alpha above 4": 7.287,
+"masses above 1e-04, 1/alpha above 4": 4.967,
+"masses above 1e-06, 1/alpha above 4": 3.885,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 0.251,
+"least total log for an error of 0.5, 1/alpha above 4": null
+},
+{
+"key": "37",
+"light": {
+"d": 1,
+"u": 1
+},
+"heavy": {
+"Q": 1,
+"u": 1,
+"d": 4,
+"e": 12,
+"L": 6
+},
+"free - F": 0,
+"masses above m_S": {
+"least error": 0.0,
+"at 1/alpha": 0.5,
+"m_S": 1000.0,
+"logs": {
+"Q": 35.51,
+"u": 3.15,
+"d": 25.06,
+"L": 45.18
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+0.5,
+5.0
+]
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 0.0,
+"at 1/alpha": 4.0,
+"m_S": 10000.0,
+"logs": {
+"Q": 30.68,
+"d": 6.67,
+"L": 26.33
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+4.0,
+5.0
+]
+},
+"masses above 1e-02, 1/alpha above 4": 6.783,
+"masses above 1e-04, 1/alpha above 4": 5.005,
+"masses above 1e-06, 1/alpha above 4": 3.913,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 0.0,
+"least total log for an error of 0.5, 1/alpha above 4": [
+44.269293121719066,
+5.0,
+10000.0,
+{
+"Q": 29.25,
+"u": 0.0,
+"d": 0.0,
+"e": 0.0,
+"L": 15.02
+}
+]
+},
+{
+"key": "68A6F7787814",
+"light": {
+"L": 1,
+"e": 1
+},
+"heavy": {
+"Q": 1,
+"u": 1,
+"d": 5,
+"e": 6,
+"L": 2
+},
+"free - F": 0,
+"masses above m_S": {
+"least error": 0.0,
+"at 1/alpha": 0.5,
+"m_S": 1000.0,
+"logs": {
+"Q": 33.93,
+"d": 102.39,
+"L": 14.4
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+0.5,
+3.75
+]
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 0.62,
+"at 1/alpha": 4.0,
+"m_S": 10000.0,
+"logs": {
+"Q": 30.03,
+"d": 68.41
+},
+"dual (colour, weak, hypercharge)": [
+0.333,
+-0.167,
+-0.5
+],
+"1/alpha with error below 0.5": null
+},
+"masses above 1e-02, 1/alpha above 4": 7.56,
+"masses above 1e-04, 1/alpha above 4": 5.484,
+"masses above 1e-06, 1/alpha above 4": 3.885,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 0.251,
+"least total log for an error of 0.5, 1/alpha above 4": null
+},
+{
+"key": "B5D572C08D8E",
+"light": {
+"Q": 1
+},
+"heavy": {
+"Q": 1,
+"u": 1,
+"d": 5,
+"e": 5,
+"L": 4
+},
+"free - F": 0,
+"masses above m_S": {
+"least error": 0.0,
+"at 1/alpha": 0.5,
+"m_S": 1000.0,
+"logs": {
+"u": 35.51,
+"d": 63.73,
+"e": 3.15,
+"L": 45.18
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+0.5,
+6.0
+]
+},
+"masses above m_S, 1/alpha above 4": {
+"least error": 0.0,
+"at 1/alpha": 4.0,
+"m_S": 1000.0,
+"logs": {
+"u": 34.47,
+"d": 19.75,
+"e": 8.35,
+"L": 5.36
+},
+"dual (colour, weak, hypercharge)": [
+0.0,
+0.0,
+0.0
+],
+"1/alpha with error below 0.5": [
+4.0,
+6.0
+]
+},
+"masses above 1e-02, 1/alpha above 4": 1.815,
+"masses above 1e-04, 1/alpha above 4": 0.0,
+"masses above 1e-06, 1/alpha above 4": 0.0,
+"superpartners up to 1e10 GeV, 1/alpha above 4": 0.0,
+"least total log for an error of 0.5, 1/alpha above 4": [
+41.678676597917644,
+6.0,
+10000.0,
+{
+"Q": 0.23,
+"u": 31.97,
+"d": 7.14,
+"e": 2.35,
+"L": 0.0
+}
+]
+}
+]

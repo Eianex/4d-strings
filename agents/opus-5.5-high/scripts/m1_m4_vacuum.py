@@ -25,7 +25,7 @@ from generic_count_sets import Count
 from scipy.optimize import least_squares
 
 DATA = Path(__file__).resolve().parents[1] / "data"
-QUARTIC = {"551D40AD725A": "chosen_551d_quartic.json", "C14C91A0588D": "c14c_chosen_quartic.json"}
+QUARTIC = {"551D40AD725A": "chosen_551d_quartic.json", "C14C91A0588D": "c14c_chosen_quartic.json", "0D0A9B9832EE": "m2_exact_quartic.json"}
 GST, LAM, FI = 1.12, 2.235260532105804, 1 / (48 * np.pi**2)
 
 

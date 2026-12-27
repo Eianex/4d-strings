@@ -89,6 +89,22 @@ def rules(v, chiral=False):
     return out
 
 
+def pairs(v, fam=None):
+    """Proton decay through an extra pair d (3bar, 1, 1/3) + D (3, 1, -1/3), the only extra pair that couples to a quark-quark and to a quark-lepton pair of the families in one renormalisable step.
+    {path: number of classes of extra d where both cubic couplings are in the class of W}.  6: exchange of one scalar, 1 / M^2.  5: through the mass M of the pair, 1 / M."""
+    fam, l, out = fam or families(v), v.light, Counter()
+    have = lambda kinds, c: any(v.add(*t, c) == v.cw for t in itertools.product(*[fam[k] for k in kinds]))  # noqa: E731
+    for e in l["db"]:
+        c = v.cl([-a for a in e])
+        ql, qq, ue = have("QL", c), have("QQ", e), have("ue", e)
+        ud = any(v.add(u, d, c) == v.cw and (d != c or l["d"][c] > 1) for u in fam["u"] for d in fam["d"])
+        out["6: QLd, udd"] += ql and ud
+        out["6: QQD, ueD"] += qq and ue
+        out["5: QLd, QQD"] += ql and qq
+        out["5: udd, ueD"] += ud and ue
+    return dict(out)
+
+
 def dangerous(ops):
     """Renormalisable proton decay needs udd and (QdL or LLe or LH); the count of the two factors."""
     return ops["udd"]["W"] * (ops["QdL"]["W"] + ops["LLe"]["W"] + ops["LH"]["W"])

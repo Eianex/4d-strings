@@ -2,6 +2,8 @@
 
 `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs R8540 a R8553, solo propuestas. Continúa [origin-7.md](origin-7.md) y [relations-2.md](relations-2.md). Un autor, sin revisar.
 
+> **Corrección del 27 de diciembre de 2026 (integración 29).** Los cuatro modelos guardados de la sección B4 (R8549, R8550) conservan un SU(5) entero que ningún campo neutro puede romper: **no son el Modelo Estándar**, y por la regla de R8563 tampoco pueden serlo los otros cinco. El punto 6 del resultado se lee así: en esos modelos coinciden tres familias netas de cargas y W → −W, pero no con las fuerzas separadas. La lista completa está en [w-minus.md](w-minus.md) (R8564 a R8572): en los giros simétricos de orden 3 con dos líneas como mucho no hay ninguno. R8548 sigue siendo cierto.
+
 ## Resultado
 
 1. **El sitio no da un tope D ≤ 4.** Las tres fuerzas medidas ocupan menos de 12 unidades de carga central a cualquier nivel, y D = 10 ofrece 16. Con la materia pasa lo mismo: todo cabe en un solo E₈, que ocupa 8. Para excluir D = 6 hace falta un grupo oculto, que nadie ha medido. **Parte A cerrada en negativo.**

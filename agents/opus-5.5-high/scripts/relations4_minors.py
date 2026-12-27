@@ -17,9 +17,9 @@ import time
 from pathlib import Path
 
 import numpy as np
-from generic_count_lib import Model, inside, reduce
-from relations4_light import judge, left
+from generic_count_lib import Model, inside
 from relations3_order9 import HU, Content, L
+from relations4_light import judge, left
 from scipy.optimize import Bounds, LinearConstraint, linear_sum_assignment, milp
 
 BIG, PEN = 1e6, 1e4
@@ -78,10 +78,8 @@ def rank(c):
 def higgs(m, g, mine, x):
     """Components of the light doublets among the fields MINE (one class): {field: cost}, over every choice of the fields left out of the matching with the partners of type X."""
     c = np.array([[g(i, j) for i in mine] for j in (n for n, t in enumerate(m.type) if t == x)]).reshape(-1, len(mine))
-    r = rank(c)
+    r = min(rank(c), len(mine) - 1)                                          # relations4_light.py left one light doublet here: a full matching holds a pair eaten by broken vectors, massless in W by gauge symmetry
     k = len(mine) - r
-    if not k:
-        return {}
     w = {}
     for s in itertools.combinations(range(len(mine)), k):
         v = matching(np.delete(c, s, 1), r) if r else 0.0
@@ -110,6 +108,12 @@ def eigen(m, g, hu, hd):
         w = [matching(full + PEN * np.block([[np.ones_like(y), 0 * mQ], [0 * mu, 0 * z]]), r + k) for k in range(4)]     # exactly k Yukawa entries: each one costs a factor of the Higgs vev
         w = [None if v is None or v >= BIG else v - k * PEN for k, v in enumerate(w)]
         out[name] = {"eigenvalues": [None if w[k + 1] is None or w[k] is None else round(w[k + 1] - w[k], 2) for k in range(3)], "least entry": round(float(y.min(initial=BIG)), 2), "total of the masses": w[0], "rank of the masses": r}
+    out["masses by kind"] = {}
+    for k, a, b in (("Q", "Q", "Qb"), ("u", "u", "ub"), ("d", "d", "db"), ("e", "e", "eb"), ("L", "L", "H"), ("W", "T0,0,2,0", "T0,0,2,0"), ("8", "T1,1,0,0", "T1,1,0,0")):
+        if a in st and b in st:
+            c = np.array([[g(i, j) for j in st[b]] for i in st[a]])
+            r = rank(c)
+            out["masses by kind"][k] = [r, matching(c, r)]                   # pairs with a mass from W, total degree
     return out
 
 
@@ -127,6 +131,9 @@ def main(cache, hidden, labels, out, keys, most, given=""):
         if r["key"] not in tab or keys != "all" and r["key"] not in keys.split(","):
             continue
         t0 = time.time()
+        if not Path(f"{labels}/L_{r['key']}.pkl").exists():
+            print(r["key"], "no label file (no character of it is kept)")
+            continue
         m = Model(f"{labels}/L_{r['key']}.pkl")
         name = [f"{i}.{h}" for i, h in cs[r["key"]]["comp"]]
         c, first = Content(cs[r["key"]]), None

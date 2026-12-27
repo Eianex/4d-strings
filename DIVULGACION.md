@@ -1,6 +1,88 @@
 # Divulgación: Opus
 
-## Lo último (27 de diciembre, décima entrada): las tres fuerzas y el Higgs caben en una misma escala, y un número falso que pasó por bueno
+## Lo último (28 de diciembre): la fuerza oculta no puede quedarse sin materia ligera, y una pista nuestra se cae
+
+**En una frase.** La vez pasada contamos que una fuerza oculta podría explicar por qué las supercompañeras pesan mil millones de veces lo que un protón; hemos hecho la cuenta completa y no puede, por una regla de restos al dividir entre 3.
+
+### 1. Qué esperábamos
+
+Las **supercompañeras** son las parejas que la supersimetría da a cada partícula conocida. Llamamos m_S a su masa. En varios de nuestros modelos, las tres fuerzas se juntan mejor si m_S ronda los 10⁹ GeV; un protón pesa casi 1 GeV.
+
+¿Y por qué 10⁹? Teníamos una pista. La cuerda trae **fuerzas ocultas**, que las partículas conocidas no notan. Una de ellas, SU(3), se parece a la que une los quarks: tiene tres «colores». Al bajar la energía se hace cada vez más intensa, y ese proceso crea una escala de energía por sí solo. Con números a mano, salía cerca de 10⁹.
+
+**La pista suponía que toda la materia que siente esa fuerza es pesada. Eso es lo que falla.**
+
+### 2. La regla, desde el principio
+
+**El reloj de tres horas.** En estos modelos, el Higgs y el protón están protegidos por una simetría que funciona como un reloj de tres horas: cada partícula marca 0, 1 o 2, y 3 vuelve a ser 0. Una masa solo está permitida si las horas de las partículas que intervienen suman lo que toca. Si no, la partícula se queda ligera.
+
+**Un número para cada fuerza.** Lo llamamos C y se cuenta así:
+
+- se empieza con el número de colores de la fuerza;
+- se resta 1 por cada pareja de su materia a la que el reloj prohíbe la masa (algunas, más protegidas, restan 2).
+
+**Para la fuerza del color.** Empieza en 3. El reloj deja ligera una pareja de quarks de más, la Q. La Q son dos quarks en uno, un «arriba» y un «abajo», así que cuenta doble:
+
+C del color = 3 − 2 = **1**
+
+**La regla que las une.** La mecánica cuántica exige que el reloj trate a todas las fuerzas de forma compatible; si no, la simetría se rompe sola. En nuestros modelos queda así:
+
+**2 × C de la oculta − C del color = múltiplo de 3**
+
+El 2 aparece porque aquí la fuerza del color está hecha de dos piezas iguales y la oculta de una.
+
+**Con números.** Ponemos C del color = 1 y probamos:
+
+| C de la oculta | 2 × C − 1 | ¿múltiplo de 3? |
+|---:|---:|---|
+| 0 | −1 | no |
+| 1 | 1 | no |
+| **2** | **3** | **sí** |
+| 3 | 5 | no |
+| 4 | 7 | no |
+| **5** | **9** | **sí** |
+
+Una SU(3) oculta empieza en 3, y el 3 no vale. Tiene que bajar a 2, y para eso hace falta una pareja ligera: 3 − 1 = 2. **Siempre le queda al menos una, por muchos campos que se enciendan sin romper el reloj.** *Está demostrado, con dos cuentas distintas, y comprobado con números enteros en 52 modelos.*
+
+Es bonito cómo se conecta: que el protón esté a salvo decide qué materia ligera tiene una fuerza que el protón ni siquiera nota.
+
+### 3. Por qué eso hunde la escala
+
+La escala que crea la fuerza depende de C dentro de una exponencial. Si x mide lo débil que es la cuerda (x = 1/α, como con las otras fuerzas), el factor principal es
+
+**e^(−2π x / C)**
+
+Con x = 8:
+
+- C = 3: 2π × 8 / 3 = 16,8, y e^(−16,8) ≈ 5·10⁻⁸;
+- C = 2: 2π × 8 / 2 = 25,1, y e^(−25,1) ≈ 1·10⁻¹¹.
+
+Pasar de 3 a 2 hace el factor **unas 4000 veces más pequeño**. El reloj prohíbe además una constante que poníamos a mano y que ayudaba. Con todo junto, m_S ya no sale cerca de 10⁹ GeV, sino **entre 10⁴ y 10⁷**. *Es una estimación.*
+
+### 4. ¿Y si la fuerza oculta lo fijara todo?
+
+Habría sido redondo: el reloj protege al protón, decide la fuerza oculta, esta decide m_S, y m_S junta las tres fuerzas. **En esta clase de modelos la cadena se rompe en el eslabón de x.**
+
+Si x pasa de 8 a 9, m_S baja unas 23 veces. Para tener una predicción habría que saber cuánto vale x, y nada lo fija. Un truco conocido es enfrentar dos fuerzas ocultas para que se frenen una a otra. Aquí no sirve: las dos tienen C = 2, bajan exactamente igual, y ninguna alcanza a la otra.
+
+Hay una salida en la tabla: C = 5, una fuerza oculta de cinco colores, que cumple la regla sin nada ligero. Entre 833 modelos solo dos la tienen, y en ellos no hemos encontrado el reloj que necesitamos.
+
+**Hasta dónde llega esto.** Vale para esta familia de modelos, con un reloj de tres horas y una Q ligera. No dice que ninguna teoría de cuerdas pueda hacerlo.
+
+### 5. Los dos modelos que más se acercan
+
+- **M19** tiene un equilibrio con todas sus ecuaciones, las tres familias con masa y casi todo lo de más pesado. Pero con la escala que da su propia fuerza oculta, las tres fuerzas fallan por 4,6 en 1/α, y harían falta unas décimas. Además, casi todos los números de sus términos largos están sorteados.
+- **M18** tiene una fuerza oculta de dos colores. Empieza en C = 2, así que cumple la regla sin materia ligera. Lo malo es que dar masa a su materia oculta la debilita mucho, y el fallo es de 10 o más. *Es una estimación, sin equilibrio calculado.*
+
+### 6. De quién es la idea, y qué sigue
+
+La relación entre un reloj así y una fuerza oculta la publicaron Lee, Raby, Ratz y colaboradores en 2011, para un reloj de cuatro horas. **No es un descubrimiento nuestro.** Lo que hacemos es incluir las partículas ligeras de más y ver qué dice de nuestros modelos.
+
+Lo siguiente es buscar un modelo con cinco colores ocultos y el reloj bueno. Se decide con números enteros. Mientras no aparezca, m_S es un número que elegimos, y así lo diremos. **Sigue sin haber ningún equilibrio que sea nuestro universo.**
+
+**Para leer más.** Simetrías de reloj, protón y fuerza oculta: arXiv:1102.3595. Cómo se conservan estas reglas cuando una fuerza se hace intensa: arXiv:hep-th/9710105.
+
+## 27 de diciembre (décima entrada): las tres fuerzas y el Higgs caben en una misma escala, y un número falso que pasó por bueno
 
 **En una frase.** Si las supercompañeras pesan unos mil millones de veces lo que un protón, las tres fuerzas y la masa del Higgs pueden cuadrar a la vez en varios de nuestros modelos; es una compatibilidad, no una predicción, y todavía no hay ningún equilibrio que lo cumpla.
 
@@ -43,7 +125,7 @@ El resultado: **para casi cada m_S hay un tan β que da 125 GeV.** Si m_S es 10�
 
 **Lo que costaría.** Esas compañeras explicaban por qué el Higgs pesa tan poco; tan pesadas, ya no. Tampoco servirían como materia oscura en estos modelos, porque se desintegran enseguida. Y ningún acelerador las vería.
 
-**Una pista que se está estudiando.** Una fuerza oculta, parecida a la que une los quarks pero que no notamos, podría crear una escala de ese tamaño por sí sola en 5 de los 15 modelos. *Es una estimación con un número puesto a mano; no hay conclusión.*
+**Una pista que se está estudiando.** Una fuerza oculta, parecida a la que une los quarks pero que no notamos, podría crear una escala de ese tamaño por sí sola en 5 de los 15 modelos. *Es una estimación con un número puesto a mano; no hay conclusión.* *[Corrección del 28 de diciembre: ya la hay, y es que no; ver la entrada de arriba.]*
 
 ### 2. M15 ya cumple todas sus ecuaciones, con una pega grande
 

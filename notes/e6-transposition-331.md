@@ -5610,7 +5610,7 @@ Informe: `high-scale.md`. Un autor. Masas libres por encima de un suelo; umbrale
 
 - **Los 15 (R8745, R8746).** Con suelo 10⁻² y margen 0,3 cierran 13 a un lazo y 11 a dos. Todas las ventanas caben en la del Higgs, que cerca de 10⁹ GeV pide tan β de 1,2 a 1,6. **Compatible, no predicho:** entran al menos seis números, salen cinco.
 - **Protón (R8747 a R8749, *heuristic*).** Con la Z₃, d peligrosas por encima de 3,2·10¹⁵ GeV: 15 abiertos a un lazo, 12 a dos. Sin ella, producto de acoplos por debajo de 0,03.
-- **SU(3) oculta (R8750, *heuristic*).** m₃/₂ = m_S entre 10^8,5 y 10^9,6 GeV en **cinco** de los 15 (una línea del informe decía siete). Exige el grupo intacto, su materia pesada y W₀ a mano. En estudio, sin conclusión.
+- **SU(3) oculta (R8750, *heuristic*).** m₃/₂ = m_S entre 10^8,5 y 10^9,6 GeV en **cinco** de los 15 (una línea del informe decía siete). Exige el grupo intacto, su materia pesada y W₀ a mano. **Corregido en la sección 311: son tres, y con la Q ligera la cuenta no vale.**
 - **Yukawa del b (R8751).** Unas 50 veces menor que la del top en M_s. La elección de menor grado de M15 (R8684) no encaja a esa m_S.
 - **Coste.** Cancelación de 10⁻¹⁴ para el Higgs; la compañera más ligera deja de ser materia oscura.
 
@@ -5651,6 +5651,84 @@ R7975, R8141, R8144 a R8147, R8175 y R8176 se mantienen. Los ceros de M15 no usa
 
 **Identificadores sin usar:** R8612 a R8619, R8753 a R8759 y R8767 a R8779.
 
+## 311. R8750 corregido: la SU(3) oculta no da 10⁹ GeV
+
+Informe: `hidden-su3.md`. Un autor.
+
+- **La lista.** De cinco contenidos quedan tres: DC325ED092F7, 2F95BE78E13E y 1AC4FB002B50 (**M19**). La SU(3) de 16379E18B17C, como la de 3992656066ED, lleva hipercarga (R8784). La de D5399B351EE1 es ortogonal a Y, pero un d̄ y un H_u son tripletes suyos sin pareja conjugada: con ella intacta quedan tres d̄ y tres H_u sin masa (visto al integrar; `test_r8750_r8831_stored_data_of_integration_33`).
+- **Los supuestos.** «Toda su materia pesada» y «W₀ constante» están prohibidos con una Q ligera y vevs de clase 0 (R8780, R8791).
+- **Alcance de «SU(2) nunca».** Solo cerca de 10⁹ GeV y con suelo 10⁻².
+- **Se mantiene** R8740 a R8749, R8751 y R8752: la compatibilidad de fuerzas y Higgs no usaba el condensado. R8633 (M15) queda sustituido por R8786.
+
+## 312. R8780 a R8782 y R8820 a R8824: el índice oculto
+
+Dos cuentas y dos programas de la misma línea; el segundo no usa el primero para la regla.
+
+Una pareja cuyas clases suman s aporta s − t a la anomalía. Con j el número de potencias de m₃/₂ en su masa,
+
+C_eff = C − Σ j n_j,  2 C_eff(oculto) ≡ k C_eff(color) (módulo el orden de t),  m_S ∝ e^(−2πx/r),  r = C_eff/k.
+
+| ligera, t de orden 3 | C_eff del color | C_eff oculto (mód. 3), k = 1 / 2 |
+|---|---:|---|
+| {Q} o {u, d} | 1 | 2 / 1 |
+| ninguna, {L, e} o {W, W} | 3 | 0 / 0 |
+
+- **Comprobación (R8781, R8821).** 14 997 y 8008 casos con caracteres guardados; y, para todo carácter a la vez, 52 contenidos y 143 factores. Hay que contar los gauginos de las raíces rotas con carga del Modelo Estándar.
+- **Orden par y nivel impar (R8822, R8823).** Sin condensado que respete la simetría para las listas usuales. En M6, 152 de 152 elementos.
+- **Escapar con otro vev (R8782).** En los diez conjuntos mirados, el vev que da masa a la última pareja T T̄ permite también μ, la masa de Q, udd y QdL.
+- **Antecedentes (R8830).** arXiv:1102.3595 ya iguala la anomalía de Z₄ᴿ con el exponente del condensado y obtiene una condición sobre 3N_c − N_f. **Sin novedad.** Precedente propio: R7522.
+
+## 313. R8786, R8787, R8791, R8825 a R8827: por qué la cadena no se cierra
+
+**Clase.** A₂³ con t de orden 3, una Q ligera, μ, QQQL, udd y QdL protegidos, vevs de clase 0 y grupos ocultos ortogonales a Y.
+
+1. Todo grupo de nivel 1 disponible da r = 2; los de nivel mayor, r ≤ 1.
+2. Dos condensados con el mismo r no crean mínimo en x. Con r distinto manda el menor.
+3. W = 0 a todo grado sobre vevs de clase 0. No hay W₀.
+
+Con la pareja forzada, m_S sale entre 10⁴ y 10⁷ GeV sobre la línea de las fuerzas (R8786, *heuristic*), y 1,4 décadas por unidad de x. **El número libre es x.**
+
+**r = 5** pide SU(5)₁ (R8826): 5795984B7C04 solo deja {u, d} y permite uude; 864CF24FB595 solo deja {L, e} y permite QQQL y udd.
+
+**Hipótesis.** m_S = m₃/₂, masas de K de orden uno, fórmula de teoría de campos, un lazo, sin umbrales de cuerda.
+
+**Sin mirar.** Caracteres en 224 de 838 contenidos y con dos parejas de K como mucho; el grupo oculto de cinco contenidos; tres listas {L, e} con r = 3 y suelo 10⁻³; un contenido con {Q} sin archivo de cargas (el 36); estabilizar x por K; romper la Z₃.
+
+**Una grieta (R8787, R8831).** Con c = 1, √⟨T T̄⟩ ≈ 2 M_s: SU(3) se rompería a SU(2), que tiene el mismo r.
+
+## 314. R8783, R8785, R8788 a R8790, R8828 y R8829: M19, M18 y los que pasan los enteros
+
+| contenido | grupo conservado | vevs | margen F | cero | fallo con masas mínimas, un solo tamaño de vev |
+|---|---|---:|---:|---|---:|
+| M19 | SU(3)₁ con T T̄ | 58 | +9 | 32 F, D = 0, grados 7 a 9 | 4,6 a 5,2 |
+| M15 | SU(3)₁ con T T̄ | 35 | +9 | ninguno en 20 partidas (vevs ≤ 0,45) | 5,4 a 5,5 |
+| D5399B351EE1 | SU(2)₁ sin dobletes ligeros | 44 | +4 | sin buscar | 3,6 a 4,9 |
+| M18 | SU(2)₁ sin dobletes ligeros | 42 | +4 | sin buscar | ≥ 10 |
+
+Todos: rangos 3, 3, 3 y solo la Q ligera en lo visible. La última columna es *heuristic*.
+
+**M19, punto seguido (R8788, R8789).** V < 10⁻¹³³; tamaños cúbicos exactos, fases y grados ≥ 4 **sorteados**. x = 7,7, m_S ≈ 4·10⁴ GeV, fuerzas a 4,6–4,7. Con m_S elegida, 2,0 en el mejor caso. y_b/y_t de 2,8 a 3,5, y harían falta de 0,05 a 0,1. Los doce puntos finales: 2,55 a 5,31; con el protón por encima de los límites, cinco, de 4,61 a 5,31. La serie no decrece.
+
+**D5399B351EE1.** «D = 0 imposible» (R8783) vale para su SU(3), no para este SU(2).
+
+| clase | estado | motivo |
+|---|---|---|
+| protección → fuerza oculta → m_S → fuerzas | descartada en la clase de la sección 313, sin escala elegida | exponente único; x libre |
+| SU(3) oculta como origen de 10⁹ GeV | descartada con Q ligera | pareja forzada y W₀ = 0 |
+| SU(5) oculta con protección y Q ligera | abierta | ningún contenido conocido |
+| M19 | abierto | cero genérico; fuerzas a 4,6 con su escala, 2,0 con m_S elegida |
+| M18 y D5399B351EE1 | abiertos | pasan los enteros; sin cero con SU(2) conservado |
+
+**Vacíos buenos: ninguno.**
+
+**Estados cambiados al registrar.** R8782, R8785 y R8827 entran como *numerical*, no *symbolic*: cuentas finitas de un programa.
+
+**En marcha, sin conclusiones aquí:** `m15-window` (R8700 a R8719), `order6-hyper` (R8720 a R8739) y `m15-exact` (R8800 a R8819).
+
+**Dudas.** (1) Un autor. (2) c = 1 y m_S = m₃/₂ son supuestos. (3) Un solo tamaño de vev es una simplificación: vevs desiguales podrían mejorar la tabla.
+
+**Identificadores sin usar:** R8792 a R8799 y R8832 a R8839.
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -5663,7 +5741,9 @@ R7975, R8141, R8144 a R8147, R8175 y R8176 se mantienen. Los ceros de M15 no usa
 
 ## Siguiente paso
 
-**Lo primero (viabilidad, sección 307, `m15-window`, en marcha).** M15 con sus 28 ecuaciones: resolver otra vez el cero con los valores de `data/degree6_audit_m15.json`, calcular protón y neutrinos en los puntos A y D con `m15_physics_*.py`, corregidas las potencias de 2,5, y pedir a la vez T93 ≥ 4·10¹⁴ y T̄92 ≥ 1,3·10¹⁵ GeV. **(Relaciones, sección 308, `hidden-su3`, en marcha)** Por enteros, en los cinco contenidos con ventana y SU(3) oculta: vevs neutros bajo ella y de clase 0, ¿D = 0, todas las F y masa para toda su materia? **(Todo vacío con m_S alta)** Exigir y_b unas 50 veces menor que y_t. **(Origen, sección 305, `order6-hyper`, en marcha)** ¿Llevan las parejas reales de los nueve modelos k_Y = 17/3 a los valores medidos? **(Libre, sección 307)** 9099763C47ED a grado 11, donde aparecen sus 20 ecuaciones.
+**Lo primero (relaciones, sección 313).** Por enteros, sin coeficientes: buscar un contenido con SU(5)₁ oculta ortogonal a Y y t de orden 3 que deje solo {Q} de K, con las familias neutras bajo ella (`hidden_index_rule.py` para el grupo y la clase, `hidden_index_count.py` para D = 0, margen y rangos). Si no aparece, x y m_S son datos elegidos y no se piden a un condensado. **(Viabilidad, sección 307, `m15-window` y `m15-exact`, en marcha)** M15 dentro de su ventana y con sus números exactos. **(Origen, sección 305, `order6-hyper`, en marcha)** ¿Llevan las parejas reales de los nueve modelos k_Y = 17/3 a los valores medidos? **(Libre, sección 314)** Un cero de M18 o D5399B351EE1 con su SU(2) conservada, solo si vevs desiguales acercan antes las fuerzas en la cuenta de tamaños (`hidden_index_masses.py`).
+
+Anteriores (27 de diciembre, décima entrada): **Lo primero (viabilidad, sección 307, `m15-window`, en marcha).** M15 con sus 28 ecuaciones: resolver otra vez el cero con los valores de `data/degree6_audit_m15.json`, calcular protón y neutrinos en los puntos A y D con `m15_physics_*.py`, corregidas las potencias de 2,5, y pedir a la vez T93 ≥ 4·10¹⁴ y T̄92 ≥ 1,3·10¹⁵ GeV. **(Relaciones, sección 308, `hidden-su3`, en marcha)** Por enteros, en los cinco contenidos con ventana y SU(3) oculta: vevs neutros bajo ella y de clase 0, ¿D = 0, todas las F y masa para toda su materia? **(Todo vacío con m_S alta)** Exigir y_b unas 50 veces menor que y_t. **(Origen, sección 305, `order6-hyper`, en marcha)** ¿Llevan las parejas reales de los nueve modelos k_Y = 17/3 a los valores medidos? **(Libre, sección 307)** 9099763C47ED a grado 11, donde aparecen sus 20 ecuaciones.
 
 Anteriores (27 de diciembre, novena entrada): **Lo primero (viabilidad, sección 303, `m15-window`, en marcha).** M15 con sus 28 ecuaciones y los vevs de clase 0, pidiendo T93 ≥ 4·10¹⁴, T̄92 ≥ 1,3·10¹⁵ y T107 y T34 ≥ 3·10¹³ GeV (v₂₀ v₂₄ ≥ 2,5·10⁻⁴, v₅₇ ≥ 2·10⁻³, v₉₀ ≥ 10⁻³), con m_S libre hasta 10¹⁰ GeV. **(Origen, sección 305, `order6-hyper`, en marcha)** ¿Llevan las parejas reales de los nueve modelos k_Y = 17/3 a los valores medidos? Si no, se descartan. **(Relaciones, sección 302)** En M1, M2, M3, M7, M9 y M11, por enteros: conjuntos de vevs con la Q hacia 10¹⁴ GeV, el octeto hacia 4·10¹⁴ y las d peligrosas con masa cúbica. **(Interacciones, sección 300)** T3 con Z₃ᴿ × Z₂, los 256 patrones.
 

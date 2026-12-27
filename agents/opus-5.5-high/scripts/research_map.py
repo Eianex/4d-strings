@@ -939,11 +939,11 @@ def page(nodes, links):
 LABELS = {"551D40AD725A": "M1", "0D0A9B9832EE": "M2", "B565D9970A05": "M3", "C14C91A0588D": "M4", "E62FC0CF2572": "M5",
           "E16B8B00F3E2": "M6", "0EF54B38C4FD": "M7", "5FFD60EB0115": "M11", "681DC3917E31": "M12",
           "40658D881442": "M14", "3D9BBDB6B447": "M15", "B5D572C08D8E": "M16",
-          "774B35277CC6": "M18"}  # fmt: skip
+          "774B35277CC6": "M18", "1AC4FB002B50": "M19"}  # fmt: skip
 
 
 def relabel(nodes, links):
-    """Short names (M1 to M7, M11, M12, M14 to M16, M18) instead of the codes; each model keeps its code in its own card.
+    """Short names (M1 to M7, M11, M12, M14 to M16, M18, M19) instead of the codes; each model keeps its code in its own card.
     M17 is written by hand: its code is the beginning of that of M9."""
     own = {f"x{key[:6]}": key for key in LABELS}
 
@@ -976,7 +976,7 @@ def main():
         n | {"state": STATES[n["state"]], "certainty": CERTAINTY[n["certainty"]]} for n in nodes
     ]
     text = {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "counts": counts,
         "nodes": full,
         "links": [dict(zip(("a", "b", "label"), x, strict=True)) for x in links],

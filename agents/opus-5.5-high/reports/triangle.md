@@ -1,5 +1,7 @@
 # Masas, protón y fuerzas: ¿hay una desigualdad que los ate?
 
+> **Corrección (integración 31, 27 de diciembre de 2026).** El punto 5 del resultado y la última parte de la sección 4 suponen que en M15 los acoplos de las d pesadas son del tamaño de las masas de los quarks. [d-couplings.md](d-couplings.md) los calcula: el peligroso es de orden uno (R8682, R8684). La ventana «entre 1,6·10¹² y 4·10¹⁴ GeV de media» no vale; la sustituye R8687. Las desigualdades de las secciones 1 y 2 no cambian.
+
 Tarea `triangle`, `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs propuestos R8660 a R8671; solo propuestas. Continúa [relations-3.md](relations-3.md), [m15-physics.md](m15-physics.md) y [t3-gh1.md](t3-gh1.md).
 
 # Resultado

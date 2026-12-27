@@ -87,42 +87,6 @@ def column(content):
 
 
 def run(content, m, mt=172.60, a3=0.1180, mh=125.13):
-    """Two-loop evolution (g_1, g_2, g_3, y_t, lambda) of the Standard Model up to m and with the extra fields above (two-loop gauge terms, their Yukawa couplings set to zero): function of ln(scale)."""
-    from e6_high_scale import sm_rhs, standard
-    from e6_z6i_forces import beta2
-    b = column(content)[::-1] * np.array([0.6, 1, 1])
-    bb = sum(n * beta2(TYPES[t], "F" if s == "fermion" else "S") for (t, s), n in content.items())
-    loop = 1 / (16 * pi**2)
-
-    def rhs(t, z):
-        g = z[:3] ** 2
-        return np.array(sm_rhs(t, z)) + np.r_[z[:3] * g * loop * (b + loop * (bb @ g)), 0, 0]
-    low = standard(mt, mh, a3)
-    s = solve_ivp(rhs, (log(m), log(1.2e18)), low(log(m)), rtol=1e-7, atol=1e-9, dense_output=True, events=_strong)
-    return s.sol, exp(s.t[-1])
-
-
-def _strong(t, z):
-    return 1.5 - max(z[:3])
-
-
-_strong.terminal = True
-
-
-def meet(content, m):
-    """(x, 1/alpha_Y - (10/3) x, 1/alpha_3 - 2 x) where 1/alpha_2 = 2 x at the string scale of x; None if a force gets strong first."""
-    sol, top = run(content, m)
-    inv = lambda big: 4 * pi / (sol(log(big))[:3] ** 2 * np.array([0.6, 1, 1]))  # noqa: E731
-    f = lambda x: inv(tr.string_mass(x))[1] - 2 * x  # noqa: E731
-    lo = max(5.27e17**2 * 4 * pi / top**2, 2.5) * 1.001
-    if lo > 25 or f(lo) < 0 or f(25) > 0:
-        return None
-    x = brentq(f, lo, 25, xtol=1e-6)
-    a = inv(tr.string_mass(x))
-    return x, a[0] - 10 / 3 * x, a[2] - 2 * x
-
-
-def run(content, m, mt=172.60, a3=0.1180, mh=125.13):
     """Two-loop evolution (g_1, g_2, g_3, y_t, lambda) of the Standard Model up to m and with the extra fields above (two-loop gauge terms, their Yukawa couplings set to zero): function of ln(scale), and the last scale."""
     from e6_high_scale import sm_rhs, standard
     from e6_z6i_forces import beta2
@@ -239,6 +203,7 @@ def levels(top=12, low=1.20, high=1.30):
 
 
 # ---------------------------------------------------------------- models
+XS = np.arange(0.5, 25, 0.5)
 SAFE = 1.7e15                                                                  # least mass of a scalar triplet of type d with couplings g_2 (proton)
 
 
@@ -253,7 +218,7 @@ def fit(caps, x, loops=2, vectors=()):
     return s.fun, {k: v for k, v in zip(keys, s.x, strict=False)}
 
 
-def miss(content, spins, floor=1e3, loops=2, xs=np.arange(0.5, 25, 0.5), other=None):
+def miss(content, spins, floor=1e3, loops=2, xs=XS, other=None):
     """(least miss, x) with every extra field of the given spins between floor and M_s; other: {(type, spin): its own floor}."""
     best = 99.0, None
     for x in xs:
@@ -262,6 +227,43 @@ def miss(content, spins, floor=1e3, loops=2, xs=np.arange(0.5, 25, 0.5), other=N
         if e < best[0]:
             best = float(e), float(x)
     return best
+
+
+TIES = {"610, region": ({"Q": 1, "u": 1, "e": 1}, {"d": 10, "L": 10}, {"O": 1, "X": 1, "T": 1}),    # equal labels of the mass terms: `labels`
+        "2532, inner point": ({"T": 1, "O": 1}, {"S": 1, "E": 1}, {"Q": 1}, {"T": 1}, {"u": 1}, {"e": 2}, {"d": 3}, {"L": 5})}
+
+
+def labels(model, point, groups, cache="/tmp/charge-rule"):
+    """Whether the mass terms of the types in each group carry the same labels (all charges, momenta, sector). Needs the cache of e6_region_masses."""
+    import e6_region_masses as em
+    m = em.example(model, cache, point)
+    out = {}
+    for g in groups:
+        c = [Counter((tuple(int(z) for z in m.red(m.F[i]["L"] + m.F[j]["L"])), (m.F[i]["a"] + m.F[j]["a"]) % 6, (m.F[i]["al"] + m.F[j]["al"]) % 2) for i in m.f.get(a, []) for j in m.f.get(a + "b", [])) for a in g]
+        out[" ".join(g)] = [sum(z.values()) for z in c], all(z == c[0] for z in c)
+    return out
+
+
+def tied(groups, spread, x, floor=1e3, loops=2, scalars=None, above=1e15):
+    """Least miss at this x when the fermion pairs of each group {type: number} have logarithms that differ by at most `spread`; scalars {type: number} are free above `above`."""
+    big = tr.string_mass(x)
+    top = log(big / floor)
+    keys = [(i, t) for i, g in enumerate(groups) for t in g]
+    size = [4 * groups[i][t] for i, t in keys] + list((scalars or {}).values())
+    keys += [(f" scalar {t}", t) for t in scalars or {}]
+    a = np.array([[n / 6 * float(z) / 2 / pi for z in slope(TYPES[t])] for n, (_, t) in zip(size, keys, strict=True)]).T
+    r = light(big, loops) - LEVEL * x
+    rows = [np.r_[v, -1] for v in a] + [np.r_[-v, -1] for v in a]
+    rhs = [*r, *(-r)]
+    for p, (i, _) in enumerate(keys):
+        for q, (j, _) in enumerate(keys):
+            if i == j and p != q:
+                v = np.zeros(len(keys) + 1)
+                v[p], v[q] = 1, -1
+                rows.append(v)
+                rhs.append(spread)
+    s = linprog(np.r_[np.zeros(len(keys)), 1], A_ub=np.array(rows), b_ub=np.array(rhs), bounds=[(0, top if isinstance(i, int) else log(big / above)) for i, _ in keys] + [(0, None)], method="highs")
+    return s.fun, {f"{t}{i}": float(v) for (i, t), v in zip(keys, s.x, strict=False)}
 
 
 def highest(content, spins, eps=0.3, loops=2, other=None):
@@ -414,6 +416,13 @@ def main():
     big = tr.string_mass(16)
     res["higgs"]["2Q 2d by mass"] = {f"1e{e}": round(quartic({("Q", "fermion"): 2, ("d", "fermion"): 2}, 10.0**e, big=big)["lambda"], 4) for e in (4, 6, 8, 10, 12, 14)}
     print(json.dumps({k: res[k] for k in ("targets", "facets", "controls", "levels without fractional charges near the Standard Model alone", "proton", "higgs")}, indent=1))
+    res["ties"] = {}
+    for name, g in TIES.items():
+        sc = {t: n for (t, s), n in m[{"6": "610 gauge", "2": "2532 inner"}[name[0]]].items() if s == "scalar" and n}
+        best = lambda **k: round(min(tied(g, x=x, **k)[0] for x in np.arange(0.5, 25, 0.5)), 2)  # noqa: B023, E731
+        res["ties"][name] = {"least miss by largest ratio inside a group, 10^n": {n: best(spread=n * log(10)) for n in (0, 2, 4, 6, 8, 10, 11, 12)}, "equal masses, scalars above": {f"{a:.0e}": best(spread=0, scalars=sc, above=a) for a in (1e4, 1e8, 1e12, 1e14, 1e15, 9.1e15)},
+                             "equal masses, every pair above": {f"{a:.0e}": best(spread=0, floor=a) for a in (1e3, 1e8, 1e9, 1e10, 1e12)}}
+        print(name, res["ties"][name], flush=True)
     res["models"] = models()
     (DATA / "no_partners.json").write_text(json.dumps(res, indent=0))
 

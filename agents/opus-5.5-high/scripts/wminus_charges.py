@@ -8,9 +8,7 @@ second(): the triples of the other E8 with a Weyl element of the same kind.   mo
 """
 
 import itertools
-import json
-import sys
-from collections import Counter, defaultdict
+from collections import defaultdict
 
 import numpy as np
 import origin3_quarks as qk

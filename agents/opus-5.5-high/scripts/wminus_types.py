@@ -8,7 +8,6 @@ from collections import Counter
 
 import numpy as np
 import origin3_quarks as qk
-import wminus_census as S
 import wminus_charges as C
 import wminus_flags as W
 

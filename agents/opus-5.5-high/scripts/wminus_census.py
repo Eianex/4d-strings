@@ -4,7 +4,7 @@ rank of the lines, unbroken SU(5) or not, net numbers of Q u d L e by origin (un
 
 import json
 import sys
-from collections import Counter, defaultdict
+from collections import Counter
 
 import numpy as np
 import origin3_quarks as qk

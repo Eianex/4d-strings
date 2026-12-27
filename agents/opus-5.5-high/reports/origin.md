@@ -104,7 +104,7 @@ La razón de los espejos es elemental. Con más de cinco planos sobra al menos u
 
 **Encaja con lo anterior.** Con m = n + 4, la condición D ≤ 2m − 4 se cumple siempre. Es decir, el giro común da materia sin anomalías de este tipo en todas las dimensiones, pero solo en D = 4 da familias netas.
 
-**Qué se impone.** Que el giro sea el mismo en los dos lados. En la bibliografía se llama «inmersión estándar». Es una elección natural, no una ley: nuestros modelos M1 a M12 no la cumplen de esa forma literal. Lo que se deduce es la relación entre los dos números.
+**Qué se impone.** Que el giro sea el mismo en los dos lados. En la bibliografía se llama «inmersión estándar». Es una elección, no una ley. **Contraejemplo:** en nuestros modelos A₂³ el color está a nivel 2, y el giro copiado lo deja a nivel 1 dentro de SO(10). Así que esos modelos dan familias netas en D = 4 sin giro copiado. A ellos les vale el teorema de los quarks, que no usa esta hipótesis, pero no la relación «carga = espacio + 4». Lo que se deduce es la relación entre los dos números cuando el giro es común.
 
 ## Realizaciones en otras dimensiones
 
@@ -176,7 +176,7 @@ Elegí la (a), quiralidad, porque es la única de las tres con una propiedad def
 
 ## Siguiente paso exacto
 
-1. **¿Se puede quitar la hipótesis del giro copiado?** En M1 a M12 el giro izquierdo intercambia bloques, no es la copia del derecho. La prueba concreta: tomar M1, buscar los cinco planos de carga en los que cada familia es una lista de cinco signos, y ver si el giro izquierdo los deja quietos y mueve los demás. Si pasa en los doce, la relación «carga = espacio + 4» sería más general que la inmersión estándar; si falla en uno, ese es el contraejemplo.
+1. **¿Hay una versión de «carga = espacio + 4» para los modelos con el color a nivel 2?** El giro común literal queda excluido en ellos. La versión candidata es la de dos copias: antes del intercambio de bloques, dos juegos de cinco planos, y el giro izquierdo que cambia uno por otro. La prueba concreta, en M1: escribir los dos bloques de color, los dos débiles y los espectadores (R7690 a R7696) como dos juegos de cinco planos, y ver si una familia es una lista de cinco signos en cada uno. Un «no» cerraría esta vía para nuestros modelos.
 2. Buscar una prueba de R8220 que no use un campo B único, para cubrir vacíos con cinco-branas.
 
 ## Cómo repetirlo

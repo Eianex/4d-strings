@@ -3,7 +3,7 @@ r"""A support of controlled_sets_scan.py as a point: all of D, F to a chosen deg
 
 One number per hidden invariant, all of them drawn (modulus of the invariant vector 1, times (g_st Lambda)^(k-3), as in m1_m4_physics.py): there are no stored exact coefficients for these contents,
 so sizes are orders of magnitude; on a flat support V = 0 uses none of them.
-Run: python FILE LABELS.pkl SCAN.jsonl LINE DEGREE STARTS DRAWS MASS_VEVS OUT.json [YUKAWA_VEVS]
+Run: python FILE LABELS.pkl SCAN.jsonl LINE DEGREE STARTS DRAWS MASS_VEVS OUT.json [YUKAWA_VEVS] [ZERO.json:DRAW]     ZERO: a file of controlled_sets_zero.py, whose zero is used instead of a new search
 """
 
 import json
@@ -61,7 +61,7 @@ def forces(masses, ms=3e3):
     return {"miss": round(float(f[0]), 2), "1/alpha_st": f[1], "m_S": f[2]}
 
 
-def main(labels, scan, line, degree, starts, draws, nm, out, ny=4):
+def main(labels, scan, line, degree, starts, draws, nm, out, ny=4, zero=None):
     rec = [json.loads(x) for x in open(scan)][int(line)]
     t0 = time.time()
     p = mv.Zero(labels, rec["on"], int(degree), 1, use=False)
@@ -73,14 +73,22 @@ def main(labels, scan, line, degree, starts, draws, nm, out, ny=4):
     res["first vevs in F of every field of the class of W"] = {c.name[j]: first(m, p.t.on, [j]) for j in fed}
     print(res, f"{time.time() - t0:.0f} s", flush=True)
     y0 = np.r_[np.log(np.sqrt(np.maximum(rec["size"], 1e-6))), np.zeros(n)]
-    zs = p.solve(int(starts), 7, log=False)
+    if zero:
+        import controlled_sets_zero as cz
+
+        d = json.load(open(zero.rsplit(":", 1)[0]))["draws"][int(zero.rsplit(":", 1)[1])]
+        d = ([z for z in [d, *d["then"]] if "vevs" in z] or [d])[-1]
+        p = cz.Zero(labels, rec["on"], max(map(int, d["series"])), 1 + int(zero.rsplit(":", 1)[1]), use=False)
+        y0 = np.array(d["vevs"]).T.ravel()
+    zs = p.solve(int(starts), 7, log=False) if int(starts) else []
     y = p.newton(y0)
     zs = ([(float(np.exp(y[:n]).max()), y)] if y is not None else []) + zs
     print("zeros", len(zs), "of", int(starts) + 1, "largest vevs", [round(z[0], 3) for z in zs[:6]], flush=True)
     if not zs:
         json.dump(res, open(out, "w"), indent=0)
         return
-    y = p.small(min(zs, key=lambda z: z[0])[1])
+    y = min(zs, key=lambda z: z[0])[1]
+    y = y if zero else p.small(y)
     V, y = p.sharp(y)
     x = np.exp(y[:n])
     fl = p.flat(y)

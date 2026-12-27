@@ -19,6 +19,8 @@ import coefficient_rule_zero as cz
 import numpy as np
 
 PRIMES = (7, 13, 19, 31, 37, 43)
+MORE = (61, 67)                                                # asked only when the first primes do not settle the rational
+CHANCE = 1e-6                                                  # largest accepted probability that random residues give so small a rational
 
 
 def crt(res):
@@ -30,16 +32,24 @@ def crt(res):
 
 
 def ratio(res):
-    """Smallest rational with the given residues, and whether the last prime was predicted by the others."""
-    def rec(x, m):
-        a, b, u, v = m, x, 0, 1
-        while b * b * 2 > m:
-            q = a // b
-            a, b, u, v = b, a - q * b, v, u - q * v
-        return Fr(b if v > 0 else -b, abs(v)) if v else None
+    """Smallest rational with the given residues, and whether it is certain (see chance)."""
+    m, x = math.prod(p for _, p in res), crt(res)[0]
+    a, b, u, v = m, x, 0, 1
+    while b * b * 2 > m:
+        q = a // b
+        a, b, u, v = b, a - q * b, v, u - q * v
+    if not v or math.gcd(b, v) > 1 or any(v % p == 0 for _, p in res):
+        return None, False
+    f = Fr(b if v > 0 else -b, abs(v))
+    return f, chance(f, res) < CHANCE
 
-    full, part = rec(*crt(res)), rec(*crt(res[:-1]))
-    return full, full == part
+
+def chance(f, res):
+    """Probability that random residues modulo these primes belong to some rational with |numerator x denominator| no larger than that of F: about 2 h (1 + log h) such rationals, over the product of
+    the primes.  Until 27 Dec 2026 the test was only "the last prime agrees with the others": with five primes every residue is some a / b with a, b < 1000, so a number that is not rational passed
+    once in 43 tries (695/179 in 3D9BBDB6B447, task degree6-audit)."""
+    h = max(abs(f.numerator) * f.denominator, 1)
+    return 2 * h * (1 + math.log(h)) / math.prod(p for _, p in res)
 
 
 class Value(cz.Rule):
@@ -135,8 +145,21 @@ def solve(terms, n, volumes, primes=PRIMES):
         return "too large"
     if any(c is None for _, c in cs):
         return "eigenspace of dimension > 1"
-    tot = [(sum(w.numerator * pow(w.denominator, -1, p) * c[1 + 2 * i] * c[2 + 2 * i] for i, w in enumerate(r.w)) % p, p) for p, c in cs]
+    def residue(p, c):
+        return sum(w.numerator * pow(w.denominator, -1, p) * c[1 + 2 * i] * c[2 + 2 * i] for i, w in enumerate(r.w)) % p, p
+
+    tot = [residue(p, c) for p, c in cs]
     T, good = ratio(tot)
+    if T is not None and not good and chance(T, tot) < 0.05:     # perhaps true, perhaps an accident: ask more primes
+        try:
+            for p in MORE:
+                c = r.comps(p, [modp(P, p) for P in polys])
+                if c is None:
+                    return "eigenspace of dimension > 1"
+                tot.append(residue(p, c))
+        except MemoryError:
+            return ("lambda not certain", tot)
+        T, good = ratio(tot)
     if not good:
         return ("lambda not rational", tot)
     if T == 0:

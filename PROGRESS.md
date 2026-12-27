@@ -1,5 +1,17 @@
 # Avances de todas las ramas
 
+## 27 de diciembre de 2026 · Revisión independiente de la protección del protón
+
+**R2403–04, álgebra exacta.** Cinco identidades enteras reproducen las
+exclusiones de R8284 bajo las hipótesis de flujo y cancelación universal
+detalladas en el [certificado](notes/astra-proton-classes.md). En la
+variante con masas de K, bilineal del Higgs neutro, clase del superpotencial
+de orden tres y ambas correcciones congruentes con uno módulo tres,
+la solución es única salvo hipercarga para un carácter de orden tres.
+En orden seis hay dos posibilidades para la clase de los cúbicos.
+Ambas permiten los contactos QQ u† e† y QL u† d† en K. Esta revisión
+no calcula sus coeficientes ni verifica un vacío concreto.
+
 ## 27 de diciembre de 2026 · Revisión conjunta de las condiciones físicas
 
 Los dos resultados siguientes proceden de una sola línea de investigación.

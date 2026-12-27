@@ -397,15 +397,15 @@ WIDE = {
                      ["local-light-vector.md"]),
     "C1440B41A0A5": ("O", "Abierto: su paridad de materia no se había visto por un error de orientación. Repetidos sus filtros, la tiene junto con el top directo, pero con ella las fuerzas no encajan.", "", ["local-other-torsions.md", "R7844"]),
     "DEE022226ED3": ("O", "Abierto otra vez: pedía cinco masas elegidas con vacíos de hasta cuatro campos por masa. Ese límite era nuestro, y con ocho campos la cota baja a una.", "", ["chosen-review.md", "R7601"]),
-    "B5D572C08D8E": ("O", "Abierto y en marcha: entre los modelos con la simetría de M15 es el que mejor puede juntar protón y fuerzas. Todavía no hay equilibrio.",
-                     "Dos de sus cinco parejas de quarks d pueden romper el protón; las otras tres pueden aligerarse. Con masas libres las fuerzas encajan aunque las dos peligrosas "
-                     "pesen una centésima de la escala de la cuerda. Eso es lo que permiten las cargas, no un punto calculado. ",
-                     ["m15-physics.md", "R8621; R8627", "local-wide-tests.md"]),
-    "3D9BBDB6B447": ("K", "Candidato con reservas: junta tres familias, un Higgs protegido y ninguna fuerza de más, pero su equilibrio está incompleto y ningún punto pasa a la vez el protón, los neutrinos y las fuerzas.",
-                     "Con el Higgs protegido, una pareja de quarks dobles de más queda ligera y se desintegra enseguida: por ahí no cae. Cinco de sus seis parejas pesadas de quarks d se "
-                     "acoplan a quarks y a leptones a la vez, y por ellas se rompe el protón. Acercar las fuerzas pide aligerarlas, lo contrario de lo que pide el protón. La masa de las "
-                     "supercompañeras está elegida: ninguna fuerza oculta la genera en los puntos calculados. ",
-                     ["relations-3.md", "R8449-R8451", "m15-physics.md", "R8622; R8624; R8629; R8630; R8632"]),
+    "B5D572C08D8E": ("A", "Apartado por una cuenta, no por una prueba: con todos los campos permitidos encendidos tiene dos ecuaciones más que incógnitas.",
+                     "Dos de sus cinco parejas de quarks d pueden romper el protón. Con masas libres las fuerzas encajan aunque esas dos pesen una centésima de la escala de la "
+                     "cuerda, pero no se conoce ningún equilibrio. La búsqueda con campos apagados se paró sin decidir: si aparece uno, vuelve. ",
+                     ["m16.md", "R8642", "m15-physics.md", "R8621; R8627", "local-wide-tests.md"]),
+    "3D9BBDB6B447": ("K", "Candidato con reservas: tres familias, un Higgs protegido y ninguna fuerza de más. Hay unas masas con las que protón y fuerzas cabrían; ningún equilibrio calculado las tiene.",
+                     "Con el Higgs protegido, una pareja de quarks dobles de más queda ligera y se desintegra enseguida: por ahí no cae. Cinco de sus seis parejas pesadas de quarks d "
+                     "sirven de puente para romper el protón, pero solo dos llegan casi sin freno a la materia ligera, y con un acoplo grande. Con todos los campos permitidos encendidos hay "
+                     "siete equilibrios de sus 28 ecuaciones a grado 9; en tres el protón aguanta, y las fuerzas fallan por 1,7 en el mejor. La masa de las supercompañeras está elegida. ",
+                     ["relations-3.md", "R8449-R8451", "m15-physics.md", "R8622; R8624; R8629; R8630; R8632", "d-couplings.md", "R8687", "m16.md", "R8647"]),
     "D6119D648693": ("O", "Puede bastar con una masa elegida; un veredicto anterior en contra se retiró al corregir la unidad de masas.", "", ["local-wide-tests.md"]),
 }  # fmt: skip
 
@@ -937,11 +937,13 @@ def page(nodes, links):
 
 LABELS = {"551D40AD725A": "M1", "0D0A9B9832EE": "M2", "B565D9970A05": "M3", "C14C91A0588D": "M4", "E62FC0CF2572": "M5",
           "E16B8B00F3E2": "M6", "0EF54B38C4FD": "M7", "5FFD60EB0115": "M11", "681DC3917E31": "M12",
-          "40658D881442": "M14", "3D9BBDB6B447": "M15", "B5D572C08D8E": "M16"}  # fmt: skip
+          "40658D881442": "M14", "3D9BBDB6B447": "M15", "B5D572C08D8E": "M16",
+          "774B35277CC6": "M18"}  # fmt: skip
 
 
 def relabel(nodes, links):
-    """Short names (M1 to M7, M11, M12, M14 to M16) instead of the codes; each model keeps its code in its own card."""
+    """Short names (M1 to M7, M11, M12, M14 to M16, M18) instead of the codes; each model keeps its code in its own card.
+    M17 is written by hand: its code is the beginning of that of M9."""
     own = {f"x{key[:6]}": key for key in LABELS}
 
     def clean(text):

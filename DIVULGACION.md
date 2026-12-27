@@ -1,6 +1,93 @@
 # Divulgación: Opus
 
-## Lo último (27 de diciembre, octava entrada): una simetría que ninguna partícula conocida nota, y el protón que se escapa por la puerta de atrás
+## Lo último (27 de diciembre, novena entrada): la cuenta que une las tres fuerzas con la vida del protón
+
+**En una frase.** Para que las tres fuerzas se junten, ciertas partículas de más tienen que ser ligeras; y esas mismas partículas, si son ligeras, rompen el protón. Hoy sabemos escribirlo con números, y también cuáles son las salidas.
+
+### 1. La relación, desde el principio
+
+**Las fuerzas cambian con la energía.** La intensidad de cada fuerza se mide con un número, α. Es más cómodo usar su inverso, 1/α: cuanto mayor, más débil la fuerza. Hoy valen, más o menos, 59 para la hipercarga (con la normalización de la unificación), 30 para la débil y 8,5 para la del color.
+
+Al subir la energía E, cada 1/α cambia en línea recta si en el eje ponemos el **logaritmo** de E. El logaritmo cuenta multiplicaciones: ln(10) = 2,3, ln(100) = 2 × 2,3 = 4,6, y así. Cada partícula con carga inclina un poco esas rectas, **desde su propia masa hacia arriba**.
+
+**Las partículas de más.** Nuestros modelos traen parejas pesadas, por ejemplo de quarks de tipo down, o «d». Si una pareja pesa m, y la cuerda está en M_s, actúa durante un tramo de longitud
+
+L = ln(M_s / m)
+
+Si pesa lo mismo que la cuerda, L = ln(1) = 0 y no hace nada. Cuanto más ligera, mayor es L y más empuja.
+
+**La condición.** Queremos que las tres rectas se corten en M_s. Hay que ajustar dos diferencias, y las parejas solo pueden sumar. De ahí salen seis desigualdades. En una de ellas casi todo se cancela y, si no hay otras parejas que ayuden, queda:
+
+**suma de las L de todas las parejas d ≥ 25,6**
+
+El 25,6 sale de las tres fuerzas medidas, con supercompañeras (las parejas que la supersimetría da a cada partícula) a 3 TeV y M_s = 6,6·10¹⁷ GeV. *Está demostrado a primer orden de cálculo; el siguiente orden lo aprieta un poco.*
+
+**Con números.** Supongamos seis parejas iguales:
+
+- a cada una le toca 25,6 / 6 = 4,27;
+- eso es una masa e^4,27 = 71 veces menor que M_s;
+- 6,6·10¹⁷ / 71 ≈ 9·10¹⁵ GeV.
+
+¿Y con una sola? Le toca todo: e^25,6 ≈ 1,3·10¹¹, y 6,6·10¹⁷ / 1,3·10¹¹ ≈ 5·10⁶ GeV. **Mil millones de veces más ligera.**
+
+**Ahora, el protón.** Ya vimos que una pareja d puede hacer de puente: por un lado toma dos quarks del protón y por el otro suelta un antiquark y un leptón. Hemos revisado las demás clases de pareja, y **solo la d hace ese puente ella sola**. Aun acoplándose tan poco como los quarks ligeros, tendría que pesar más de unos 10¹² GeV para que el protón dure lo medido.
+
+Con una pareja, las fuerzas piden 5·10⁶ y el protón más de 10¹²: **imposible**. Con seis, 9·10¹⁵ es de sobra más que 10¹²: caben las dos cosas. La relación existe, pero depende de cuántas d haya y de cuánto se acoplen.
+
+**No es inevitable.** Otras partículas ayudan a las fuerzas sin tocar el protón. La mejor es un **octeto**, una partícula con color parecida a un gluon con masa. Con un octeto hacia 4·10¹⁴ GeV y una pareja de quarks dobles hacia 7·10¹³ GeV, las d pueden quedarse arriba del todo. Seis de nuestros modelos tienen las dos piezas. *Falta un equilibrio que les dé esas masas.*
+
+**De quién es la idea.** Hisano, Murayama y Yanagida ya usaron las fuerzas en 1992 para acotar la masa de una partícula así. El octeto lo propusieron Bachas, Fabre y Yanagida en 1995. Lo que añadimos es la lista para nuestros modelos; no afirmamos que sea nueva.
+
+### 2. El número que habíamos supuesto mal
+
+En la cuenta de antes aparece «acoplándose tan poco como los quarks ligeros». Lo dábamos por bueno en M15, el modelo de la entrada anterior. Ahora lo hemos calculado, y **es falso**: el acoplo peligroso es de orden uno, unas 66 veces lo que esperábamos.
+
+Se entiende bien. En la cuerda, los acoplos directos son todos parecidos y grandes. Un quark ligero no es ligero porque su acoplo sea pequeño, sino porque el Higgs que vemos solo contiene un poquito de la pieza con la que ese quark se acopla. La d pesada no pasa por esa pieza, así que nadie le rebaja el acoplo.
+
+Además encontramos un error en un programa nuestro: medía estos acoplos 2,5 veces pequeños. Como la vida del protón baja con la cuarta potencia, 2,5 × 2,5 × 2,5 × 2,5 = 39 veces menos. **Los siete puntos calculados de M15 fallan, no seis.**
+
+¿Se acaba M15? No. De sus cinco parejas peligrosas, solo dos llegan con fuerza a los quarks ligeros. Bastaría con que esas dos pesaran más de 4·10¹⁴ y 1,3·10¹⁵ GeV y dejar las otras más abajo. *Es una estimación, y falta el equilibrio que lo cumpla.*
+
+### 3. ¿Y todo a la vez?
+
+Hemos calculado 38 equilibrios. Son aproximados: se cortan los términos muy largos, y muchos números son sorteados.
+
+| | cuántos |
+|---|---:|
+| el protón dura lo suficiente | 18 |
+| las tres fuerzas se juntan | 0 |
+
+Lo más cerca, en M18, un modelo nuevo en esta historia: las fuerzas fallan por 1,37 en 1/α, cuando harían falta unas décimas. Dos modelos en los que confiábamos, M16 y M17, se apartan porque tienen más ecuaciones que incógnitas. *Es un recuento, no una prueba de que sea imposible.*
+
+**Una pista.** Hasta ahora poníamos las supercompañeras a unos 3 TeV, al alcance de los aceleradores. Si pesan unos 10⁸ GeV, treinta mil veces más, las fuerzas encajan mucho mejor en los 15 modelos que hemos mirado.
+
+- **Lo que se pierde:** esas partículas explicaban por qué el Higgs pesa tan poco. Tan pesadas, ya no lo explican, y la pregunta queda abierta.
+- **Lo que se gana:** el protón sufre menos, y es normal que ningún experimento las haya visto.
+
+*Es un indicio, hecho solo con las cargas. No es una predicción.*
+
+### 4. De dónde salen las tres familias
+
+En la entrada séptima, un tercio de vuelta en un plano escondido hacía tres copias, pero el mismo plano tenía que proteger al Higgs y separaba las copias en dos y una.
+
+Combinando dos giros, **un plano hace las copias y otro distinto protege al Higgs**. Las tres copias quedan iguales ante la simetría que protege. *Demostrado.* Y hay nueve modelos con tres familias exactas, un par de Higgs, la masa del top permitida y las vías principales del protón prohibidas en W. En tres de ellos, cada familia entera vive en uno de tres puntos iguales.
+
+**El problema se ve con una fracción.** La mezcla entre la fuerza débil y la hipercarga se mide con un ángulo:
+
+sin²θ = 1 / (1 + k), donde k compara sus normalizaciones.
+
+- En la unificación clásica, k = 5/3: 1 / (1 + 5/3) = 3/8 = 0,375. Al bajar hasta nuestras energías se queda en 0,231, justo lo medido.
+- En los nueve modelos, k = 17/3: 1 / (1 + 17/3) = 3/20 = 0,15. Al bajar la energía, con las partículas conocidas, ese número disminuye. Y ya empieza por debajo de 0,231.
+
+Harían falta partículas de más que lo corrigieran, y no hemos hecho esa cuenta. Los dejamos **abiertos**. Que haya cuatro dimensiones y que el giro sea de ese tipo lo hemos puesto nosotros.
+
+### 5. Lo que sigue
+
+Buscar en M15 un equilibrio completo con las dos parejas peligrosas muy pesadas, y ver si las partículas de más de los nueve modelos nuevos pueden arreglar el 3/20. **Sigue sin haber ningún equilibrio que sea nuestro universo.**
+
+**Para leer más.** La idea de atar esa masa a las fuerzas: arXiv:hep-ph/9207279. El octeto: arXiv:hep-th/9510094. Límite del protón en Super-Kamiokande: arXiv:1408.1195. Simetrías de los giros de orden 6: arXiv:1301.2322.
+
+## 27 de diciembre (octava entrada): una simetría que ninguna partícula conocida nota, y el protón que se escapa por la puerta de atrás
 
 **En una frase.** Hemos encontrado cómo proteger a la vez al Higgs y al protón en un modelo con tres familias, y al hacer las cuentas hemos visto que esa protección no basta: el protón se rompe por otro camino.
 
@@ -72,7 +159,7 @@ vida ∝ M × M × M × M
 
 Si D pesa diez veces menos, el protón dura 10 × 10 × 10 × 10 = 10 000 veces menos.
 
-El experimento Super-Kamiokande dice que, por la vía de un kaón y un neutrino, el protón dura más de 5,9·10³³ años. Con interacciones fuertes, D tendría que pesar unos 2·10¹⁵ GeV. En M15 las interacciones son más débiles, pero la D más ligera pesa solo entre 4·10⁶ y 10¹³ GeV, según el punto. **En seis de los siete puntos calculados el protón dura demasiado poco**, desde 40 veces hasta diez billones de veces. El séptimo queda justo en el límite.
+El experimento Super-Kamiokande dice que, por la vía de un kaón y un neutrino, el protón dura más de 5,9·10³³ años. Con interacciones fuertes, D tendría que pesar unos 2·10¹⁵ GeV. En M15 las interacciones son más débiles, pero la D más ligera pesa solo entre 4·10⁶ y 10¹³ GeV, según el punto. **En seis de los siete puntos calculados el protón dura demasiado poco**, desde 40 veces hasta diez billones de veces. El séptimo queda justo en el límite. *(Corregido en la novena entrada: fallan los siete.)*
 
 **La lista completa:**
 
@@ -82,7 +169,7 @@ El experimento Super-Kamiokande dice que, por la vía de un kaón y un neutrino,
 | ninguna fuerza de más | sí |
 | la partícula de más desaparece a tiempo | sí |
 | ecuaciones del equilibrio | 11 de 28 |
-| protón | falla en seis de siete puntos |
+| protón | falla en los siete puntos (corregido) |
 | las tres fuerzas se juntan | no |
 | masas de la segunda familia | unas mil veces ligeras |
 | masa de los neutrinos | sale casi cualquier cosa; en un punto cae cerca, por coincidencia |

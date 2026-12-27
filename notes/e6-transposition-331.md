@@ -5432,8 +5432,8 @@ Informes: `relations-3.md` y `m15-physics.md` (sección 1). Un autor cada uno.
 | simetría (R8629) | Modelo Estándar × Z₃; caso s = 0 | *numerical*, enteros |
 | pareja Q (R8622, R8623) | X L d en W; de 10⁻²² a 5·10⁻¹⁰ s | canal, enteros; vida, sorteada |
 | parejas d (R8624) | cinco de seis: tres a QL y ud, dos a QQ y ue | *numerical*, enteros |
-| p → νK⁺ (R8625) | bajo 5,9·10³³ años en seis de siete puntos, por 40 a 10¹³; el séptimo, 4·10³³ | sorteado, orden de magnitud |
-| intercambio de X (R8626) | en el cero 3, m_S ≳ 12 TeV | igual |
+| p → νK⁺ (R8625) | *corregido en la sección 303:* bajo 5,9·10³³ años en los siete puntos, por 60 a 10¹⁴ | sorteado, orden de magnitud |
+| intercambio de X (R8626) | *corregido en la sección 303:* en el cero 3, m_S ≳ 47 TeV | igual |
 | udd y QdL desde K (R8628) | pasan por cinco órdenes o más | igual |
 | fuerzas (R8451) | fallo 4,7; 3,3 moviendo; 2,2 solo con α ≈ 1 | un lazo |
 | neutrinos (R8631) | 10⁻¹¹ a 10⁹ eV; coincidencia en el cero 3 | sorteado |
@@ -5444,7 +5444,7 @@ Caen los puntos, no el contenido. **Elegidos:** contenido, vevs, punto, pareja d
 
 **DC325ED092F7 (R8452).** Un cero a 53 vevs se pierde a grado 10; otro a 47 llega a 12 con un vev de 0,56. En `relations-3.md` se llama M16; desde el 27 de diciembre **M16 es B5D572C08D8E**.
 
-**Fuerzas contra protón (R8627).** Fallo mínimo a un lazo con masas libres, las d peligrosas en 10⁻² M_s y m_S = 10 TeV: M15, 1,1; M16 (2 peligrosas de 5), 0; M9 (3 de 6), 0. En los mismos datos DC325ED092F7 (6) también da 0, con 1/α = 3,7. Es lo que dejan las cargas.
+**Fuerzas contra protón (R8627).** Fallo mínimo a un lazo con masas libres, las d peligrosas en 10⁻² M_s y m_S = 10 TeV: M15, 1,1; M16 (2 peligrosas de 5), 0; M17 (A2875013B181, 3 de 6; aquí ponía M9), 0. En los mismos datos DC325ED092F7 (6) también da 0, con 1/α = 3,7. Es lo que dejan las cargas.
 
 ## 300. R8520 a R8535: T3 y los 14 conjuntos de tipo GH1
 
@@ -5484,6 +5484,92 @@ Informe: `t3-gh1.md`. Un autor.
 
 **Identificadores sin usar:** R8453 a R8459, R8536 a R8539 y R8635 a R8639.
 
+## 302. R8660 a R8671: fuerzas, protón y masas de las parejas
+
+Informe: `triangle.md`. Un autor. L_p = ln(M_s/m_p); k y l son los enteros de R8446.
+
+**Fuerzas (R8660, *symbolic*, un lazo).** A M_s dada, Σ k L = T₁ y Σ l L = T₂ tienen solución si y solo si se cumplen seis cotas, una por cada normal del polígono de los vectores (k, l) de Q, u, d, L, e, octeto y triplete débil. En k − l no entran Q ni las sfermiones (R8661, R8671):
+
+2 Σ_d + Σ_u + 7 Σ_8 − 2 Σ_L − Σ_e − 3 Σ_W ≥ 51 (3 TeV, x = 8).
+
+- **Solo d (R8662):** Σ_d L ≥ 25,6; con una Q ligera, por la cota −l, 45,8. Con m_S = 10⁸ GeV, 30,8 y 33,7. Sin supercompañeras, 63.
+- **Solo d, u, L, e (R8663):** fallo ≥ 2,6 siempre.
+- **Protón (R8664):** con acoplos cúbicos y una clase de pareja por intercambio, solo d da ΔB = ΔL = 1. Con acoplos iguales y repartidos, la dimensión 6 se acota por la media geométrica de las masas (R8665, R8666).
+- **Salida (R8668):** una Q a 7·10¹³ y un octeto a 4·10¹⁴ GeV, todas las d a M_s.
+- **Condicional (R8669, R8670):** contraejemplos guardados en M1 y M3 con masas elegidas; ninguna violación en 803 contenidos.
+
+Antecedentes: hep-ph/9207279 (Hisano, Murayama, Yanagida), hep-ph/0108104, hep-th/9510094 (Bachas, Fabre, Yanagida). Sin afirmación de novedad.
+
+**Corregido antes de registrar:** la «ventana» de M15 del informe suponía acoplos del tamaño de las masas ligeras. La sustituye R8687.
+
+## 303. R8680 a R8694: acoplos exactos de las d pesadas
+
+Informe: `d-couplings.md`. Un autor; los tamaños cúbicos coinciden con la tabla de `relations-4` (otro programa, provisional).
+
+- **M15 (R8680, R8682, R8684).** Un solo cúbico por tipo de acoplo, C = 2^(−n/6). Donde comparte campo con una Yukawa, cociente 1 (6 de 6), y la misma textura a todo grado (R8681, *symbolic*). T93 u d = 0,89 g_st, unas 66 veces y_s (*heuristic*: qué campo es cada quark).
+- **Localización (R8685, R8686).** Las dos primeras familias pueden evitar todo cúbico, de seis maneras. Con la tercera en los términos de menor grado, solo T93 y T̄92 llegan a la materia ligera por debajo de 6 vevs.
+- **Ventana (R8687, *heuristic*).** T93 ≳ 4·10¹⁴ GeV, T̄92 ≳ 1,3·10¹⁵ GeV, las otras cuatro cerca de 7·10¹³: fallo 0 a 10 TeV y 0,33 a 3 TeV. T107 no puede ser mucho más ligera, porque se mezcla con T93 (R8694). v₉₀ ≳ 10⁻³ le daría masa.
+- **M17 = A2875013B181 (R8689).** Ninguna d une QL y ud a ningún grado. Pero ver la sección 304.
+- **M11 (R8691)** prohíbe los dos canales; **M2 (R8692)** cambia el intercambio por un QQQL directo.
+
+**Corrección.** `m13_point.largest` mide masas (dos campos con carga). Con n campos faltan n − 2 potencias de 2,5.
+
+| registro | antes | ahora |
+|---|---|---|
+| R8625, p → νK⁺ en los puntos de M15 | seis de siete por debajo; el séptimo, 1,5 a 4·10³³ años | **los siete**; el séptimo, 10³² |
+| R8626, intercambio de la pareja Q | m_S ≳ 12 TeV | **≳ 47 TeV** (rehecho, `m15_physics_power.py`) |
+| R8623, vida de esa pareja | 10⁻²² a 5·10⁻¹⁰ s | medianas de 10⁻²² a 1,5·10⁻¹² s |
+| R8631, neutrinos | – | todos × 6,25; la conclusión no cambia |
+
+R8628 (términos de K) estaba bien. `impact`: ningún dependiente cae.
+
+## 304. R8640 a R8652: un solo vacío
+
+Informe: `m16.md`. Un autor. Tamaños cúbicos exactos; fases y grados altos sorteados.
+
+- **Regla (R8640, R8641).** Una d pesada que toca el número bariónico por un lado toca el leptónico por el otro. En los 19 contenidos ninguna textura anula el intercambio (búsqueda con enteros).
+- **Cuenta de F a todos los grados (R8642, R8643).** Margen: M15 +10, 9099763C47ED +10, 1AC4FB002B50 +7, M18 +4, D5399B351EE1 +4, **M16 −2, M17 −2**. Siempre 1 módulo 3. Es una cuenta, no una imposibilidad: el programa sobre subconjuntos se paró sin decidir. M9 (A2875013B181:0:2) no está contado.
+- **38 ceros (R8646 a R8649).** Protón a salvo en 18; fuerzas en ninguno. Mejor fallo, 1,37 con protón (M18, m_S = 2,6·10⁸ GeV) y 0,81 sin él.
+- **M15 (R8647).** Siete ceros con sus 28 ecuaciones a grado 9, con todos los vevs de clase 0. Contesta lo que R8630 dejaba sin buscar. Tres tienen el protón a salvo; el mejor falla por 1,7 en las fuerzas.
+- **Escala de compañeras (R8645).** Con las parejas en 10⁻² M_s o más: 1,7 a 4,7 a 3 TeV, menos de 0,5 a 10⁸ GeV, en los 15 contenidos. Un lazo, masas libres. Con otros suelos (R8687) M15 cierra a 10 TeV, así que depende de cuánto puedan bajar las parejas inocuas.
+- **M18 = 774B35277CC6.** Neutrinos de 25 a 70 veces ligeros (R8650, corregido), pareja Q inocua (R8651, corregido), Yukawas de la segunda familia grandes, cuatro ecuaciones de 41 sin resolver, serie de W sin control.
+
+## 305. R8580 a R8594: giros de orden 6
+
+Informe: `order6.md`. Un autor. Color y fuerza débil a nivel 1 en el mismo E₈.
+
+- **Separación de planos (R8580, *symbolic*).** Un plano sin línea donde el grupo actúa solo como Z₃ da un triplete de Δ(54), y por Schur las tres copias comparten clase. Convive con la media vuelta exacta de otro plano en Z₆-II, Z₃ × Z₃ con una línea y Z₃ × Z₆.
+- **k_Y = 5/3 (R8581 a R8588).** Listas completas de Z₆-I, Z₆-II, Z₃ × Z₃ y Z₃ × Z₆: ningún modelo. El único tipo que pasa las clases tiene D = 0 imposible (cuatro certificados, 96 patrones).
+- **Hipercarga general (R8589 a R8593).** Nueve modelos de Z₃ × Z₃, todos con **k_Y = 17/3**. En tres, Q, u, d, L y e salen enteros de los puntos. Los operadores se han mirado uno a uno: R8284 supone k_Y = 5/3 y no se aplica.
+- **Matiz añadido (R8591).** Que todas las parejas puedan tener masa vale para todos los patrones de vevs en seis de las diez elecciones guardadas; en las otras, para 12 de 24, 12 de 15, 108 de 109 y 32 de 64.
+- **Tensión.** sin²θ = 3/20 en la escala de la cuerda, sin cuantificar con las parejas de más. F = 0 solo contado (R8594).
+- **Cortes.** 4491 de 7935 espectros en Z₃ × Z₃, 169 de 1804 en Z₃ × Z₆, 92 modelos de Z₆-II sin terminar.
+
+R8545 («nunca tres» en Z₆-II) es sin ninguna línea; con líneas de orden 2 el tres sí aparece (R8581).
+
+## 306. Clasificación y estado
+
+| clase | estado | motivo |
+|---|---|---|
+| relación masas, protón y fuerzas | resultado, condicional | seis cotas; cinco condiciones para la cadena entera |
+| M15 | candidato con reservas | existe una ventana; ningún punto dentro |
+| M16, M17 | apartados | margen −2 (cuenta) |
+| M18 | abierto | mejor punto, con cuatro ecuaciones sin resolver |
+| nueve Z₃ × Z₃ | abiertos | k_Y = 17/3; F sin resolver |
+| Z₃ × Z₆ | en reserva | búsqueda de hipercarga cortada |
+| Z₆-II | apartado | nada con 5/3; 92 sin terminar |
+| Z₆-I con k_Y = 5/3 | descartado | lista completa en su clase |
+
+**Etiquetas.** M17 = A2875013B181 y M18 = 774B35277CC6. M9 es solo A2875013B181:0:2; en `m15-physics.md` y en la sección 299 se llamó M9 a M17.
+
+**Vacíos buenos: ninguno.**
+
+**En marcha, sin conclusiones aquí:** `relations-4` (R8600 a R8619), `m15-window` (R8700 a R8719) y `order6-hyper` (R8720 a R8739). Con `d-couplings` han entrado programas y datos provisionales de `relations-4`, sin registros propios.
+
+**Dudas.** (1) Un autor y un código por informe. (2) La preferencia por compañeras pesadas depende de los suelos elegidos para las masas. (3) Los 38 ceros son búsquedas locales. (4) Las listas largas de orden 6 no están en el repositorio.
+
+**Identificadores sin usar:** R8595 a R8599, R8653 a R8659, R8672 a R8679 y R8695 a R8699.
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -5496,7 +5582,9 @@ Informe: `t3-gh1.md`. Un autor.
 
 ## Siguiente paso
 
-**Lo primero (viabilidad, sección 299, `m16`, en marcha).** M16, patrón {Q}: conjunto de vevs que dé a las dos parejas d peligrosas masa de un término cúbico o cuártico; contar las ecuaciones F **a todos los grados** (menor grado de cada campo de la clase de W) antes de buscar el cero; después, el mismo punto para protón, fuerzas y neutrinos. **(Relaciones, `relations-4`, en marcha)** Coeficientes exactos de M15 en lugar de sorteos. **(Interacciones, sección 300)** T3 con Z₃ᴿ × Z₂: los 256 patrones con todas las combinaciones del grupo oculto (`t3_gh1_two.py`, falta el levantamiento módulo 2), quedándose con los que den a cada pareja d una masa de W de grado 5 o menos y dos neutrinos encendidos. **(Origen, `order6`, en marcha)** Z₆-II con una línea de orden 3.
+**Lo primero (viabilidad, sección 303, `m15-window`, en marcha).** M15 con sus 28 ecuaciones y los vevs de clase 0, pidiendo T93 ≥ 4·10¹⁴, T̄92 ≥ 1,3·10¹⁵ y T107 y T34 ≥ 3·10¹³ GeV (v₂₀ v₂₄ ≥ 2,5·10⁻⁴, v₅₇ ≥ 2·10⁻³, v₉₀ ≥ 10⁻³), con m_S libre hasta 10¹⁰ GeV. **(Origen, sección 305, `order6-hyper`, en marcha)** ¿Llevan las parejas reales de los nueve modelos k_Y = 17/3 a los valores medidos? Si no, se descartan. **(Relaciones, sección 302)** En M1, M2, M3, M7, M9 y M11, por enteros: conjuntos de vevs con la Q hacia 10¹⁴ GeV, el octeto hacia 4·10¹⁴ y las d peligrosas con masa cúbica. **(Interacciones, sección 300)** T3 con Z₃ᴿ × Z₂, los 256 patrones.
+
+Anteriores (27 de diciembre, octava entrada): **Lo primero (viabilidad, sección 299, `m16`, en marcha).** M16, patrón {Q}: conjunto de vevs que dé a las dos parejas d peligrosas masa de un término cúbico o cuártico; contar las ecuaciones F **a todos los grados** (menor grado de cada campo de la clase de W) antes de buscar el cero; después, el mismo punto para protón, fuerzas y neutrinos. **(Relaciones, `relations-4`, en marcha)** Coeficientes exactos de M15 en lugar de sorteos. **(Interacciones, sección 300)** T3 con Z₃ᴿ × Z₂: los 256 patrones con todas las combinaciones del grupo oculto (`t3_gh1_two.py`, falta el levantamiento módulo 2), quedándose con los que den a cada pareja d una masa de W de grado 5 o menos y dos neutrinos encendidos. **(Origen, `order6`, en marcha)** Z₆-II con una línea de orden 3.
 
 Anteriores (27 de diciembre, séptima entrada): **Lo primero (origen, secciones 293 y 294, `order6`, en marcha).** Z₆-II con una línea de orden 3: ¿recupera el múltiplo de 3, y puede la media vuelta que da W → −W ser de un plano distinto del que triplica las familias, con una clase por tipo de materia? **(Vacíos, sección 295)** Pasar el lema del campo obligado y la criba «una d y tres matrices» (`z3_contents_exact.py`, `z3_contents_minimal.py`) a los modelos del caso 20 que ya están en la ventana de fuerzas. **(Interacciones, `t3-gh1`, en marcha)** Los 14 conjuntos del tipo de GH1. **(Relaciones)** Integrar `relations-3`, ya cerrada. **(Hueco finito, sección 294)** Media vuelta del plano sin línea, sola, con hipercarga general y al menos tres parejas Q extra, filtrada por la regla del 2 + 1. **(M14, sección 275)** Sus dos cúbicos y los udd.
 

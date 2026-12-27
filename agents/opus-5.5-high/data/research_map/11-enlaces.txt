@@ -225,6 +225,7 @@
 ~wmenos|protontres|la idea que se quería realizar
 ~wmenos|tresorden3|el mismo plano hace las dos cosas
 ~orden6|wmenos|separa los dos papeles
+~o6nueve|protontres|el mismo patrón, con otra hipercarga
 ~z3vacio|m13|el único donde el equilibrio es imposible
 ~obligado|m13|la razón corta
 ~z3vacio|c17|pasados por esta criba
@@ -232,9 +233,18 @@
 ~parejak|protontres|la salida cuando la regla no cabe
 ~parejak|minima|una de las listas más cortas
 ~k19|x3D9BBD|el único comparado con lo medido
-~k19|xB5D572|el siguiente
+~k19|xB5D572|más ecuaciones que incógnitas
 ~k19|xDC325E|el segundo con equilibrio calculado
-~k19|m9|tres parejas peligrosas de seis
+~k19|xA28750|tres parejas peligrosas de seis
 ~k19|x551D40|no conserva las tres familias y el Higgs
 ~x3D9BBDa|t3tresdos|el mismo obstáculo: las parejas d pesadas
 ~t3tresdos|t3seguros|la misma idea, con todas las simetrías
+
+~fuerzaprot|dacoplo|la condición que había que calcular
+~fuerzaprot|x551D40|lo esquiva, con masas elegidas
+~fuerzaprot|m9|tiene las dos piezas de la salida
+~fuerzaprot|x3D9BBDa|la tensión, con números
+~ceros38|x774B35|el mejor de los 38
+~ceros38|x3D9BBD|siete de los 38
+~ceros38|xA28750|cinco de los 38
+~xA28750|m9|otro modelo: solo comparten la raíz del código

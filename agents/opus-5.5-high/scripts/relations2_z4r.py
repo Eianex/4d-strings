@@ -22,6 +22,7 @@ from scipy.optimize import Bounds, LinearConstraint, linear_sum_assignment, milp
 from z4r_e16b_gamma import load
 
 zc.CAP = 2500
+BOUND = 200.0
 
 
 def search(phases, gam, index, coup, zeros, exe, K, out, seconds="600", limit="0", KM="0", top=None):
@@ -52,7 +53,7 @@ def lowest(st, tensor, ids, idx, top):
             rows.append(np.array([[float(k < n and idx[k] in tensor[x]) for k in range(nc)]]))
             lo, hi = [*lo, 2], [*hi, np.inf]
     r = milp(np.array([1.0] * n + [0.0] * (nc - n)), constraints=LinearConstraint(np.vstack(rows), lo, hi), integrality=np.ones(nc),
-             bounds=Bounds(np.array([0.0] * (nc - free) + [-200.0] * free), np.full(nc, 200.0)), options={"time_limit": 60})
+             bounds=Bounds(np.array([0.0] * (nc - free) + [-BOUND] * free), np.full(nc, BOUND)), options={"time_limit": 60})
     if r.x is None:
         return ("undecided", {}) if r.status == 1 else None
     k = np.round(r.x).astype(int)

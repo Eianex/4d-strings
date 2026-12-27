@@ -1,6 +1,6 @@
 # Protón, masas y número de familias: qué obligan las simetrías
 
-Tarea `relations-2`, `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs propuestos R8280 a R8292; solo propuestas. Continúa [relations.md](relations.md) y la corrige en la sección 6.
+Tarea `relations-2`, `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs propuestos R8280 a R8293; solo propuestas. Continúa [relations.md](relations.md) y la corrige en la sección 6.
 
 # Resultado
 
@@ -23,7 +23,7 @@ Lo que falla o limita, primero:
 | ¿Hay que suponer cargas iguales en las familias? | no con una simetría exacta: lo pide la mezcla medida | *symbolic* |
 | ¿Es el tres especial? | sí, entre 2 y 5 familias y con órdenes hechos de 2 y 3 | *symbolic*; la frontera en 5 es *heuristic* |
 | ¿Basta 4t = 0? | no. No protege al Higgs si t = 0, ni al protón si se cierra el operador de neutrinos | *symbolic* |
-| ¿Hay F = 0 y D = 0 con Z₄ᴿ en M6 y en el contenido 10? | con W cortado, sí; a todo orden, en M6 no con coeficientes genéricos | *numerical* |
+| ¿Hay F = 0 y D = 0 con Z₄ᴿ en M6 y en el contenido 10? | con W cortado, sí; a todo orden, en M6 no con coeficientes genéricos y en el contenido 10 no se sabe | *numerical* |
 
 ## 1. Comprobación independiente
 
@@ -169,7 +169,12 @@ M6 es E16B8B00F3E2. «Contenido 10» es el de [local-z4r-e16b.md](local-z4r-e16b
 
 **Elegido contra reproducido.** Elegidos: el modelo, la simetría, el conjunto de vevs, el orden del corte y los coeficientes sorteados. Reproducido: ningún número medido. Explicado: la ausencia de los cinco operadores del protón y de μ en W.
 
-**Búsqueda a todo orden en el contenido 10:** en marcha.
+**Búsqueda a todo orden en el contenido 10** (*numerical*, sin cerrar). Un recorrido de 30 minutos contando términos hasta 99 vevs da ocho conjuntos de 23 a 26 vevs que pasan la cuenta de ecuaciones. **No sirven:**
+
+* Las cargas dejan en principio masas para todas las parejas, pero no hay ningún término real para las seis parejas e ni para los dos tripletes débiles hasta 3 000 vevs. Son partículas con carga y sin masa.
+* A la matriz down le falta un rango hasta 99 vevs.
+
+La pregunta con masas de tamaño razonable sigue abierta: el árbol paró al hallar esos ocho y no ha recorrido el resto.
 
 **Regla de los grupos ocultos.** Estos programas no usan `RULE_I`. Usan una regla propia para componentes neutras de tripletes. He revisado los 1 512 monomios de M6 bajo sus cuatro raíces ocultas: ninguno está prohibido y ninguno contiene dos componentes de un mismo multiplete. En ese caso la regla exacta y la usada dan lo mismo. En el contenido 10 no hay nada que comprobar.
 
@@ -210,7 +215,8 @@ En `relations.md` deben leerse como retirados: la frase del resultado sobre ln J
 
 1. **Buscar t de orden 2 o 4 con una clase por tipo de materia y F = 0 a todo orden** en otros contenidos. El filtro es barato: una sola clase de Q y de L, 4t = 0, LLH_uH_u permitido. Después, la cuenta de ecuaciones. De los 26 contenidos mirados con esta simetría solo M6 y el contenido 10 pasan el primer filtro.
 2. En M6, calcular si los primeros coeficientes de grado 14 (campo 41) y 16 (campos 25 y 218) son cero. Si no lo son, el conjunto de 25 vevs queda descartado.
-3. Buscar entre los contenidos guardados de Z₃×Z₆ y Z₂×Z₆-II un carácter con t de orden 3, un elemento de orden 9 y una sola pareja d ligera: es el otro caso protegido de la sección 3.
+3. En el contenido 10, repetir el árbol a todo orden pidiendo un término real de menos de 20 vevs en cada masa. Así se evitan los ocho conjuntos falsos.
+4. Buscar entre los contenidos guardados de Z₃×Z₆ y Z₂×Z₆-II un carácter con t de orden 3, un elemento de orden 9 y una sola pareja d ligera: es el otro caso protegido de la sección 3.
 
 ## Títulos propuestos para el registro
 
@@ -229,13 +235,15 @@ En `relations.md` deben leerse como retirados: la frase del resultado sobre ln J
 
 * **R8292** (*symbolic*): With t of order 3, universal classes, LLHuHu allowed and one light d pair (or one octet) massive from K, mu is neutral and QQQL, uude, udd, QdL, LHu, dimension 6 from K and triplet exchange are all forbidden; an element of order 9 is needed
 
-R8293 a R8299 quedan libres.
+* **R8293** (*numerical*): Content 10: eight vev sets pass the count of F equations with terms to 99 vevs, but the e pairs and the weak triplets have no mass term up to 3000 vevs; the search with bounded mass orders is open
+
+R8294 a R8299 quedan libres.
 
 ## Archivos
 
 * [relations2_test.py](../scripts/relations2_test.py): la prueba dirigida; usa solo archivos del repositorio y pasa.
 * [relations2_check.py](../scripts/relations2_check.py), [relations2_table.py](../scripts/relations2_table.py), [relations2_families.py](../scripts/relations2_families.py), [relations2_mixing.py](../scripts/relations2_mixing.py): secciones 1 a 4.
-* [relations2_z4r.py](../scripts/relations2_z4r.py), [relations2_m6.py](../scripts/relations2_m6.py), [relations2_forces.py](../scripts/relations2_forces.py): sección 5.
+* [relations2_z4r.py](../scripts/relations2_z4r.py), [relations2_m6.py](../scripts/relations2_m6.py), [relations2_forces.py](../scripts/relations2_forces.py), [relations2_face.py](../scripts/relations2_face.py): sección 5.
 * Datos: `data/relations2_*.json`. Los puntos están en [relations2_z4r_points.json](../data/relations2_z4r_points.json).
 
 Referencias abiertas: Lee y otros, 1009.0905 y 1102.3595; Nir, hep-ph/9504312.

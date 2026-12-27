@@ -9,7 +9,7 @@ M1 = 551D40AD725A, M4 = C14C91A0588D. «Vev» = campo neutro encendido. «Pareja
 
 | | M4, 32 vevs | M1, 37 vevs | M1, 35 vevs |
 |---|---|---|---|
-| F = 0 desde grado | 8 | **7** (antes 13) | 9 |
+| F = 0 desde grado | 8 | **7** (antes 13 con Higgs protegido, 9 sin él) | 9 |
 | V del cero, en 70 cifras | 8·10⁻¹³⁹ | 3·10⁻¹¹⁶ | 5·10⁻¹¹⁸ |
 | planas reales | 6 | 8 | 10 |
 | vev mayor | 0,50 | 0,58 | 0,41 |

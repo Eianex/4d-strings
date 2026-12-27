@@ -1,0 +1,204 @@
+{
+ "cumulative": {
+  "total": 16605,
+  "every pair can be heavy (W or K)": 5413,
+  "a Higgs pair with mu only in K": 3704,
+  "cubic top": 3543,
+  "cubic bottom, same Higgs pair": 1385,
+  "no cubic QdL": 179,
+  "no cubic udd": 129,
+  "no cubic LLe": 99
+ },
+ "first failure": {
+  "no cubic QdL": 1206,
+  "cubic bottom, same Higgs pair": 2158,
+  "every pair can be heavy (W or K)": 11192,
+  "no cubic LLe": 30,
+  "a Higgs pair with mu only in K": 1709,
+  "no cubic udd": 50,
+  "passes": 99,
+  "cubic top": 161
+ },
+ "alone": {
+  "K all": 5413,
+  "mu": 10761,
+  "top": 10118,
+  "bot": 5545,
+  "noQdL": 4383,
+  "noudd": 4178,
+  "noLLe": 4161
+ },
+ "other": {
+  "('bottom without QdL, any top', True)": 198,
+  "('bottom with QdL only', True)": 1316,
+  "K all, top and bottom in one Q": 639,
+  "('bottom without QdL, any top', False)": 431,
+  "('bottom with QdL only', False)": 3600,
+  "K all, whole third family": 94,
+  "K all, passes and same Q": 18
+ },
+ "named": {
+  "vac S1": {
+   "K all": true,
+   "mu": true,
+   "top": true,
+   "bot": true,
+   "noQdL": false,
+   "noudd": false,
+   "noLLe": true
+  },
+  "vac S2": {
+   "K all": true,
+   "mu": true,
+   "top": true,
+   "bot": false,
+   "noQdL": true,
+   "noudd": false,
+   "noLLe": true
+  },
+  "vac S3": {
+   "K all": true,
+   "mu": true,
+   "top": true,
+   "bot": false,
+   "noQdL": true,
+   "noudd": true,
+   "noLLe": false
+  },
+  "vac S4": {
+   "K all": true,
+   "mu": true,
+   "top": true,
+   "bot": false,
+   "noQdL": true,
+   "noudd": false,
+   "noLLe": false
+  },
+  "vac P34": {
+   "K all": false,
+   "mu": true,
+   "top": true,
+   "bot": true,
+   "noQdL": false,
+   "noudd": false,
+   "noLLe": true
+  },
+  "vac P44": {
+   "K all": false,
+   "mu": true,
+   "top": true,
+   "bot": true,
+   "noQdL": false,
+   "noudd": false,
+   "noLLe": true
+  },
+  "vac P29": {
+   "K all": false,
+   "mu": true,
+   "top": true,
+   "bot": false,
+   "noQdL": true,
+   "noudd": true,
+   "noLLe": true
+  },
+  "vac P36": {
+   "K all": false,
+   "mu": true,
+   "top": true,
+   "bot": true,
+   "noQdL": false,
+   "noudd": false,
+   "noLLe": true
+  },
+  "vac P53": {
+   "K all": false,
+   "mu": true,
+   "top": true,
+   "bot": false,
+   "noQdL": true,
+   "noudd": false,
+   "noLLe": false
+  },
+  "open B1": {
+   "K all": true,
+   "mu": true,
+   "top": true,
+   "bot": false,
+   "noQdL": true,
+   "noudd": true,
+   "noLLe": false
+  },
+  "open B2": {
+   "K all": true,
+   "mu": true,
+   "top": true,
+   "bot": true,
+   "noQdL": true,
+   "noudd": true,
+   "noLLe": false
+  },
+  "open B3": {
+   "K all": true,
+   "mu": true,
+   "top": true,
+   "bot": false,
+   "noQdL": false,
+   "noudd": false,
+   "noLLe": true
+  },
+  "open B5": {
+   "K all": true,
+   "mu": true,
+   "top": true,
+   "bot": true,
+   "noQdL": false,
+   "noudd": false,
+   "noLLe": true
+  },
+  "open B6": {
+   "K all": true,
+   "mu": true,
+   "top": true,
+   "bot": false,
+   "noQdL": true,
+   "noudd": false,
+   "noLLe": false
+  },
+  "vac A": {
+   "K all": false,
+   "mu": true,
+   "top": true,
+   "bot": true,
+   "noQdL": false,
+   "noudd": false,
+   "noLLe": false
+  },
+  "vac B": {
+   "K all": false,
+   "mu": false,
+   "top": false,
+   "bot": false,
+   "noQdL": false,
+   "noudd": false,
+   "noLLe": false
+  },
+  "vac E": {
+   "K all": false,
+   "mu": true,
+   "top": true,
+   "bot": false,
+   "noQdL": true,
+   "noudd": true,
+   "noLLe": false
+  },
+  "vac X": {
+   "K all": false,
+   "mu": true,
+   "top": true,
+   "bot": false,
+   "noQdL": true,
+   "noudd": false,
+   "noLLe": false
+  }
+ }
+}

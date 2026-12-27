@@ -1,0 +1,4261 @@
+{
+"note": "Forces, Higgs, proton, hidden group and top together, content by content (task high-scale, questions 3 to 5).  Uses high_scale_forces.py and high_scale_higgs.py.\n\nceiling    largest m_S when the d, L and e pairs may have any mass at all: independent of the floors\njoint      window of the forces, cut by the Higgs mass, and the tan(beta) that it implies at both ends\nhidden     m_3/2 of one condensate of the largest hidden simple group of level 1 (gauge group stored in the content lists; colour is SU(3) and weak SU(2) of level 2), at the x of the forces, with every hidden multiplet heavy:\n           P = m_S / m_3/2(P = 1) is the product of hidden masses that would be needed (at most 1), written as a number of vevs of size 0.2; with a constant W0 put by hand, and as a runaway value without it\ntop        y_t and y_b/y_t at the string scale for the measured masses\nproton     orders of magnitude: dimension six by d scalars, by the Q pair, dimension five; lifetimes of the Q pair and of the lightest superpartner\nRun: python FILE OUT.json\n",
+"ceiling": {
+"loops 1, allowance 0": {
+"one Q pair, heavy pairs d, L, e": 8.8,
+"one more Q pair above 0.01": 10.0,
+"one octet above 0.01": 9.4,
+"one weak triplet above 0.01": 9.4,
+"no light pair": null
+},
+"loops 1, allowance 0.3": {
+"one Q pair, heavy pairs d, L, e": 9.21,
+"one more Q pair above 0.01": 10.41,
+"one octet above 0.01": 9.82,
+"one weak triplet above 0.01": 9.81,
+"no light pair": null
+},
+"loops 1, allowance 1": {
+"one Q pair, heavy pairs d, L, e": 9.98,
+"one more Q pair above 0.01": 11.19,
+"one octet above 0.01": 10.6,
+"one weak triplet above 0.01": 10.58,
+"no light pair": null
+},
+"loops 2, allowance 0": {
+"one Q pair, heavy pairs d, L, e": 9.0,
+"one more Q pair above 0.01": 10.2,
+"one octet above 0.01": 9.6,
+"one weak triplet above 0.01": 9.6,
+"no light pair": null
+},
+"loops 2, allowance 0.3": {
+"one Q pair, heavy pairs d, L, e": 9.41,
+"one more Q pair above 0.01": 10.56,
+"one octet above 0.01": 10.0,
+"one weak triplet above 0.01": 9.98,
+"no light pair": null
+},
+"loops 2, allowance 1": {
+"one Q pair, heavy pairs d, L, e": 10.15,
+"one more Q pair above 0.01": 11.31,
+"one octet above 0.01": 10.74,
+"one weak triplet above 0.01": 10.73,
+"no light pair": null
+}
+},
+"joint": {
+"B5D572C08D8E": {
+"name": "M16",
+"gauge group": "2/1/0 2/1/0 2/1/0 2/1/0 2/2/0 6/1/0 6/2/0",
+"0.01, loops 1": null,
+"0.01, loops 2": null,
+"0.001, loops 1": {
+"log10 m_S": [
+4.2,
+11.0
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+4.3,
+50.0
+],
+[
+1.0,
+1.14
+]
+],
+"inside the Higgs window": true
+},
+"0.001, loops 2": {
+"log10 m_S": [
+5.8,
+11.0
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+2.37,
+2.89
+],
+[
+1.0,
+1.14
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.01, loops 1": {
+"log10 m_S": [
+8.3,
+8.9
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.39,
+1.7
+],
+[
+1.22,
+1.59
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.01, loops 2": null,
+"dangerous d by the proton (product 1), others 0.001, loops 1": {
+"log10 m_S": [
+5.1,
+10.9
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+2.89,
+4.02
+],
+[
+1.0,
+1.22
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.001, loops 2": {
+"log10 m_S": [
+6.8,
+10.5
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.94,
+2.22
+],
+[
+1.0,
+1.3
+]
+],
+"inside the Higgs window": true
+}
+},
+"DC325ED092F7": {
+"name": null,
+"gauge group": "2/1/0 2/1/0 2/1/0 2/1/0 2/1/0 2/2/0 6/1/0 6/2/0",
+"0.01, loops 1": {
+"log10 m_S": [
+4.9,
+11.5
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+3.09,
+4.6
+],
+[
+1.0,
+1.07
+]
+],
+"inside the Higgs window": true,
+"hidden SU(3)": {
+"1e5": {
+"x": [
+7.100000000000005,
+7.2000000000000055
+],
+"with W0": [
+10.9,
+11.0
+],
+"runaway": [
+8.8,
+8.9
+]
+},
+"1e5.5": {
+"x": [
+7.300000000000006,
+7.900000000000006
+],
+"with W0": [
+9.3,
+10.1
+],
+"runaway": [
+7.1,
+7.9
+]
+},
+"1e6": {
+"x": [
+7.600000000000006,
+8.600000000000007
+],
+"with W0": [
+7.7,
+9.0
+],
+"runaway": [
+5.5,
+6.8
+]
+},
+"1e6.5": {
+"x": [
+7.800000000000006,
+9.300000000000008
+],
+"with W0": [
+6.1,
+8.0
+],
+"runaway": [
+3.8,
+5.8
+]
+},
+"1e7": {
+"x": [
+8.100000000000007,
+9.900000000000007
+],
+"with W0": [
+4.6,
+6.9
+],
+"runaway": [
+2.3,
+4.7
+]
+},
+"1e7.5": {
+"x": [
+8.400000000000006,
+10.600000000000009
+],
+"with W0": [
+3.0,
+5.8
+],
+"runaway": [
+0.7,
+3.6
+]
+},
+"1e8": {
+"x": [
+8.900000000000007,
+11.30000000000001
+],
+"with W0": [
+1.4,
+4.5
+],
+"runaway": [
+-1.0,
+2.2
+]
+},
+"1e8.5": {
+"x": [
+9.500000000000007,
+11.90000000000001
+],
+"with W0": [
+-0.1,
+3.0
+],
+"runaway": [
+-2.5,
+0.7
+]
+},
+"1e9": {
+"x": [
+10.000000000000007,
+12.60000000000001
+],
+"with W0": [
+-1.7,
+1.6
+],
+"runaway": [
+-4.1,
+-0.7
+]
+},
+"1e9.5": {
+"x": [
+10.600000000000009,
+12.800000000000011
+],
+"with W0": [
+-2.6,
+0.2
+],
+"runaway": [
+-5.1,
+-2.2
+]
+},
+"1e10": {
+"x": [
+11.100000000000009,
+13.00000000000001
+],
+"with W0": [
+-3.6,
+-1.2
+],
+"runaway": [
+-6.1,
+-3.6
+]
+},
+"1e10.5": {
+"x": [
+11.70000000000001,
+13.20000000000001
+],
+"with W0": [
+-4.6,
+-2.7
+],
+"runaway": [
+-7.1,
+-5.1
+]
+},
+"1e11": {
+"x": [
+12.60000000000001,
+13.400000000000011
+],
+"with W0": [
+-5.6,
+-4.5
+],
+"runaway": [
+-8.1,
+-7.0
+]
+},
+"1e11.5": {
+"x": [
+13.400000000000011,
+13.50000000000001
+],
+"with W0": [
+-6.4,
+-6.3
+],
+"runaway": [
+-8.9,
+-8.8
+]
+}
+},
+"m_S = m_3/2 of SU(3) for P = 0.2^K, by K: with W0, runaway": {
+"0": [
+[
+8.5,
+9.6
+],
+[
+7.7,
+8.8
+]
+],
+"2": [
+[
+7.8,
+8.9
+],
+[
+7.1,
+8.1
+]
+],
+"4": [
+[
+7.2,
+8.2
+],
+[
+6.5,
+7.4
+]
+]
+}
+},
+"0.01, loops 2": {
+"log10 m_S": [
+5.8,
+11.2
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+2.37,
+2.89
+],
+[
+1.0,
+1.14
+]
+],
+"inside the Higgs window": true,
+"hidden SU(3)": {
+"1e6": {
+"x": [
+7.800000000000006,
+7.900000000000006
+],
+"with W0": [
+8.6,
+8.7
+],
+"runaway": [
+6.4,
+6.5
+]
+},
+"1e6.5": {
+"x": [
+8.100000000000007,
+8.600000000000007
+],
+"with W0": [
+7.0,
+7.6
+],
+"runaway": [
+4.8,
+5.4
+]
+},
+"1e7": {
+"x": [
+8.500000000000007,
+9.300000000000008
+],
+"with W0": [
+5.4,
+6.4
+],
+"runaway": [
+3.1,
+4.2
+]
+},
+"1e7.5": {
+"x": [
+8.800000000000008,
+10.100000000000009
+],
+"with W0": [
+3.7,
+5.3
+],
+"runaway": [
+1.3,
+3.1
+]
+},
+"1e8": {
+"x": [
+9.200000000000006,
+10.800000000000008
+],
+"with W0": [
+2.0,
+4.1
+],
+"runaway": [
+-0.3,
+1.8
+]
+},
+"1e8.5": {
+"x": [
+9.500000000000007,
+11.500000000000009
+],
+"with W0": [
+0.4,
+3.0
+],
+"runaway": [
+-2.0,
+0.7
+]
+},
+"1e9": {
+"x": [
+10.000000000000007,
+12.20000000000001
+],
+"with W0": [
+-1.2,
+1.6
+],
+"runaway": [
+-3.6,
+-0.7
+]
+},
+"1e9.5": {
+"x": [
+10.500000000000009,
+12.50000000000001
+],
+"with W0": [
+-2.3,
+0.3
+],
+"runaway": [
+-4.7,
+-2.1
+]
+},
+"1e10": {
+"x": [
+11.100000000000009,
+12.800000000000011
+],
+"with W0": [
+-3.4,
+-1.2
+],
+"runaway": [
+-5.8,
+-3.6
+]
+},
+"1e10.5": {
+"x": [
+11.70000000000001,
+13.00000000000001
+],
+"with W0": [
+-4.3,
+-2.7
+],
+"runaway": [
+-6.8,
+-5.1
+]
+},
+"1e11": {
+"x": [
+12.60000000000001,
+13.10000000000001
+],
+"with W0": [
+-5.2,
+-4.5
+],
+"runaway": [
+-7.7,
+-7.0
+]
+}
+},
+"m_S = m_3/2 of SU(3) for P = 0.2^K, by K: with W0, runaway": {
+"0": [
+[
+8.7,
+9.6
+],
+[
+7.9,
+8.8
+]
+],
+"2": [
+[
+8.0,
+8.9
+],
+[
+7.3,
+7.9
+]
+],
+"4": [
+[
+7.4,
+8.1
+],
+[
+6.7,
+7.1
+]
+]
+}
+},
+"0.001, loops 1": {
+"log10 m_S": [
+3.5,
+12.8
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+11.63,
+50.0
+],
+[
+1.0,
+1.0
+]
+],
+"inside the Higgs window": true
+},
+"0.001, loops 2": {
+"log10 m_S": [
+3.7,
+12.8
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+6.84,
+50.0
+],
+[
+1.0,
+1.0
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.01, loops 1": {
+"log10 m_S": [
+4.8,
+11.6
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+3.09,
+4.91
+],
+[
+1.0,
+1.07
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.01, loops 2": {
+"log10 m_S": [
+5.4,
+11.6
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+2.53,
+3.3
+],
+[
+1.0,
+1.07
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.001, loops 1": {
+"log10 m_S": [
+3.5,
+12.8
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+11.63,
+50.0
+],
+[
+1.0,
+1.0
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.001, loops 2": {
+"log10 m_S": [
+3.7,
+12.8
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+6.84,
+50.0
+],
+[
+1.0,
+1.0
+]
+],
+"inside the Higgs window": true
+}
+},
+"D5399B351EE1": {
+"name": null,
+"gauge group": "2/1/0 2/1/0 2/1/0 2/2/0 6/1/0 6/2/0",
+"0.01, loops 1": {
+"log10 m_S": [
+7.1,
+9.2
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.82,
+2.07
+],
+[
+1.07,
+1.49
+]
+],
+"inside the Higgs window": true,
+"hidden SU(3)": {
+"1e7.5": {
+"x": [
+10.600000000000009,
+10.600000000000009
+],
+"with W0": [
+3.0,
+3.0
+],
+"runaway": [
+0.7,
+0.7
+]
+},
+"1e8": {
+"x": [
+11.100000000000009,
+11.30000000000001
+],
+"with W0": [
+1.4,
+1.7
+],
+"runaway": [
+-1.0,
+-0.7
+]
+},
+"1e8.5": {
+"x": [
+11.70000000000001,
+11.90000000000001
+],
+"with W0": [
+-0.1,
+0.2
+],
+"runaway": [
+-2.5,
+-2.2
+]
+},
+"1e9": {
+"x": [
+12.20000000000001,
+12.50000000000001
+],
+"with W0": [
+-1.6,
+-1.2
+],
+"runaway": [
+-4.0,
+-3.6
+]
+}
+},
+"m_S = m_3/2 of SU(3) for P = 0.2^K, by K: with W0, runaway": {
+"0": [
+[
+8.5,
+8.6
+],
+[
+7.7,
+7.7
+]
+],
+"2": [
+[
+7.8,
+7.9
+],
+[
+7.1,
+7.1
+]
+],
+"4": [
+[
+7.2,
+7.2
+],
+null
+]
+}
+},
+"0.01, loops 2": {
+"log10 m_S": [
+8.8,
+9.2
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.3,
+1.59
+],
+[
+1.07,
+1.49
+]
+],
+"inside the Higgs window": true,
+"hidden SU(3)": {
+"1e9": {
+"x": [
+12.20000000000001,
+12.20000000000001
+],
+"with W0": [
+-1.2,
+-1.2
+],
+"runaway": [
+-3.6,
+-3.6
+]
+}
+},
+"m_S = m_3/2 of SU(3) for P = 0.2^K, by K: with W0, runaway": {
+"0": [
+null,
+null
+],
+"2": [
+null,
+null
+],
+"4": [
+null,
+null
+]
+}
+},
+"0.001, loops 1": {
+"log10 m_S": [
+4.8,
+9.2
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+3.09,
+4.91
+],
+[
+1.07,
+1.49
+]
+],
+"inside the Higgs window": true
+},
+"0.001, loops 2": {
+"log10 m_S": [
+5.4,
+9.4
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+2.53,
+3.3
+],
+[
+1.0,
+1.49
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.01, loops 1": {
+"log10 m_S": [
+6.2,
+9.2
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+2.07,
+2.53
+],
+[
+1.07,
+1.49
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.01, loops 2": {
+"log10 m_S": [
+7.8,
+9.4
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.59,
+1.82
+],
+[
+1.0,
+1.49
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.001, loops 1": {
+"log10 m_S": [
+5.0,
+9.2
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+2.89,
+4.3
+],
+[
+1.07,
+1.49
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.001, loops 2": {
+"log10 m_S": [
+6.2,
+9.4
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+2.07,
+2.53
+],
+[
+1.0,
+1.49
+]
+],
+"inside the Higgs window": true
+}
+},
+"9099763C47ED": {
+"name": null,
+"gauge group": "2/1/0 2/1/0 2/1/0 2/1/0 2/2/0 6/2/0",
+"0.01, loops 1": {
+"log10 m_S": [
+7.3,
+9.2
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.7,
+1.94
+],
+[
+1.07,
+1.49
+]
+],
+"inside the Higgs window": true,
+"hidden SU(2)": {
+"1e7.5": {
+"x": [
+10.200000000000008,
+10.600000000000009
+],
+"with W0": [
+-3.9,
+-3.1
+],
+"runaway": [
+-6.5,
+-5.7
+]
+},
+"1e8": {
+"x": [
+10.700000000000008,
+11.30000000000001
+],
+"with W0": [
+-5.9,
+-4.8
+],
+"runaway": [
+-8.6,
+-7.4
+]
+},
+"1e8.5": {
+"x": [
+11.30000000000001,
+11.90000000000001
+],
+"with W0": [
+-7.8,
+-6.7
+],
+"runaway": [
+-10.5,
+-9.3
+]
+},
+"1e9": {
+"x": [
+11.80000000000001,
+12.50000000000001
+],
+"with W0": [
+-9.7,
+-8.3
+],
+"runaway": [
+-12.4,
+-11.0
+]
+}
+},
+"m_S = m_3/2 of SU(2) for P = 0.2^K, by K: with W0, runaway": {
+"0": [
+null,
+null
+],
+"2": [
+null,
+null
+],
+"4": [
+null,
+null
+]
+}
+},
+"0.01, loops 2": {
+"log10 m_S": [
+7.8,
+9.4
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.59,
+1.82
+],
+[
+1.0,
+1.49
+]
+],
+"inside the Higgs window": true,
+"hidden SU(2)": {
+"1e8": {
+"x": [
+10.600000000000009,
+10.800000000000008
+],
+"with W0": [
+-5.0,
+-4.6
+],
+"runaway": [
+-7.6,
+-7.2
+]
+},
+"1e8.5": {
+"x": [
+11.20000000000001,
+11.500000000000009
+],
+"with W0": [
+-7.0,
+-6.5
+],
+"runaway": [
+-9.7,
+-9.1
+]
+},
+"1e9": {
+"x": [
+11.80000000000001,
+12.20000000000001
+],
+"with W0": [
+-9.1,
+-8.3
+],
+"runaway": [
+-11.8,
+-11.0
+]
+}
+},
+"m_S = m_3/2 of SU(2) for P = 0.2^K, by K: with W0, runaway": {
+"0": [
+null,
+null
+],
+"2": [
+null,
+null
+],
+"4": [
+null,
+null
+]
+}
+},
+"0.001, loops 1": {
+"log10 m_S": [
+6.7,
+9.2
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.94,
+2.22
+],
+[
+1.07,
+1.49
+]
+],
+"inside the Higgs window": true
+},
+"0.001, loops 2": {
+"log10 m_S": [
+7.1,
+9.4
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.82,
+2.07
+],
+[
+1.0,
+1.49
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.01, loops 1": {
+"log10 m_S": [
+7.3,
+9.2
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.7,
+1.94
+],
+[
+1.07,
+1.49
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.01, loops 2": {
+"log10 m_S": [
+7.7,
+9.4
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.59,
+1.82
+],
+[
+1.0,
+1.49
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.001, loops 1": {
+"log10 m_S": [
+6.7,
+9.2
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.94,
+2.22
+],
+[
+1.07,
+1.49
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.001, loops 2": {
+"log10 m_S": [
+7.1,
+9.4
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.82,
+2.07
+],
+[
+1.0,
+1.49
+]
+],
+"inside the Higgs window": true
+}
+},
+"16379E18B17C": {
+"name": null,
+"gauge group": "2/1/0 2/1/0 2/1/0 2/2/0 6/1/0 6/2/0",
+"0.01, loops 1": {
+"log10 m_S": [
+7.8,
+11.5
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.59,
+1.82
+],
+[
+1.0,
+1.07
+]
+],
+"inside the Higgs window": true,
+"hidden SU(3)": {
+"1e8": {
+"x": [
+10.90000000000001,
+11.30000000000001
+],
+"with W0": [
+1.4,
+1.9
+],
+"runaway": [
+-1.0,
+-0.5
+]
+},
+"1e8.5": {
+"x": [
+11.000000000000009,
+11.90000000000001
+],
+"with W0": [
+-0.1,
+1.1
+],
+"runaway": [
+-2.5,
+-1.3
+]
+},
+"1e9": {
+"x": [
+11.30000000000001,
+12.60000000000001
+],
+"with W0": [
+-1.7,
+-0.0
+],
+"runaway": [
+-4.1,
+-2.4
+]
+},
+"1e9.5": {
+"x": [
+11.70000000000001,
+13.300000000000011
+],
+"with W0": [
+-3.3,
+-1.2
+],
+"runaway": [
+-5.8,
+-3.7
+]
+},
+"1e10": {
+"x": [
+12.20000000000001,
+13.50000000000001
+],
+"with W0": [
+-4.3,
+-2.6
+],
+"runaway": [
+-6.8,
+-5.0
+]
+},
+"1e10.5": {
+"x": [
+12.70000000000001,
+13.700000000000012
+],
+"with W0": [
+-5.2,
+-4.0
+],
+"runaway": [
+-7.7,
+-6.4
+]
+},
+"1e11": {
+"x": [
+13.300000000000011,
+13.900000000000011
+],
+"with W0": [
+-6.2,
+-5.4
+],
+"runaway": [
+-8.7,
+-7.9
+]
+},
+"1e11.5": {
+"x": [
+13.800000000000011,
+13.900000000000011
+],
+"with W0": [
+-6.9,
+-6.8
+],
+"runaway": [
+-9.4,
+-9.3
+]
+}
+},
+"m_S = m_3/2 of SU(3) for P = 0.2^K, by K: with W0, runaway": {
+"0": [
+[
+8.5,
+9.0
+],
+null
+],
+"2": [
+[
+7.8,
+8.1
+],
+null
+],
+"4": [
+null,
+null
+]
+}
+},
+"0.01, loops 2": {
+"log10 m_S": [
+8.3,
+11.3
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.39,
+1.7
+],
+[
+1.0,
+1.14
+]
+],
+"inside the Higgs window": true,
+"hidden SU(3)": {
+"1e8.5": {
+"x": [
+11.100000000000009,
+11.500000000000009
+],
+"with W0": [
+0.4,
+0.9
+],
+"runaway": [
+-2.0,
+-1.4
+]
+},
+"1e9": {
+"x": [
+11.40000000000001,
+12.20000000000001
+],
+"with W0": [
+-1.2,
+-0.1
+],
+"runaway": [
+-3.6,
+-2.5
+]
+},
+"1e9.5": {
+"x": [
+11.600000000000009,
+12.900000000000011
+],
+"with W0": [
+-2.8,
+-1.1
+],
+"runaway": [
+-5.3,
+-3.5
+]
+},
+"1e10": {
+"x": [
+12.20000000000001,
+13.300000000000011
+],
+"with W0": [
+-4.0,
+-2.6
+],
+"runaway": [
+-6.5,
+-5.0
+]
+},
+"1e10.5": {
+"x": [
+12.800000000000011,
+13.50000000000001
+],
+"with W0": [
+-5.0,
+-4.1
+],
+"runaway": [
+-7.5,
+-6.6
+]
+},
+"1e11": {
+"x": [
+13.400000000000011,
+13.700000000000012
+],
+"with W0": [
+-5.9,
+-5.6
+],
+"runaway": [
+-8.5,
+-8.1
+]
+}
+},
+"m_S = m_3/2 of SU(3) for P = 0.2^K, by K: with W0, runaway": {
+"0": [
+[
+8.7,
+9.0
+],
+null
+],
+"2": [
+null,
+null
+],
+"4": [
+null,
+null
+]
+}
+},
+"0.001, loops 1": {
+"log10 m_S": [
+6.8,
+12.8
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.94,
+2.22
+],
+[
+1.0,
+1.0
+]
+],
+"inside the Higgs window": true
+},
+"0.001, loops 2": {
+"log10 m_S": [
+7.3,
+12.8
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.7,
+1.94
+],
+[
+1.0,
+1.0
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.01, loops 1": {
+"log10 m_S": [
+7.7,
+11.6
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.59,
+1.82
+],
+[
+1.0,
+1.07
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.01, loops 2": {
+"log10 m_S": [
+8.2,
+11.4
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.49,
+1.7
+],
+[
+1.0,
+1.07
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.001, loops 1": {
+"log10 m_S": [
+7.1,
+12.8
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.82,
+2.07
+],
+[
+1.0,
+1.0
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.001, loops 2": {
+"log10 m_S": [
+7.6,
+12.8
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.59,
+1.94
+],
+[
+1.0,
+1.0
+]
+],
+"inside the Higgs window": true
+}
+},
+"6374FA772407": {
+"name": null,
+"gauge group": "2/1/0 2/1/0 2/1/0 2/1/0 2/2/0 6/2/0",
+"0.01, loops 1": {
+"log10 m_S": [
+7.3,
+9.2
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.7,
+1.94
+],
+[
+1.07,
+1.49
+]
+],
+"inside the Higgs window": true,
+"hidden SU(2)": {
+"1e7.5": {
+"x": [
+10.200000000000008,
+10.600000000000009
+],
+"with W0": [
+-3.9,
+-3.1
+],
+"runaway": [
+-6.5,
+-5.7
+]
+},
+"1e8": {
+"x": [
+10.700000000000008,
+11.30000000000001
+],
+"with W0": [
+-5.9,
+-4.8
+],
+"runaway": [
+-8.6,
+-7.4
+]
+},
+"1e8.5": {
+"x": [
+11.30000000000001,
+11.90000000000001
+],
+"with W0": [
+-7.8,
+-6.7
+],
+"runaway": [
+-10.5,
+-9.3
+]
+},
+"1e9": {
+"x": [
+11.80000000000001,
+12.50000000000001
+],
+"with W0": [
+-9.7,
+-8.3
+],
+"runaway": [
+-12.4,
+-11.0
+]
+}
+},
+"m_S = m_3/2 of SU(2) for P = 0.2^K, by K: with W0, runaway": {
+"0": [
+null,
+null
+],
+"2": [
+null,
+null
+],
+"4": [
+null,
+null
+]
+}
+},
+"0.01, loops 2": {
+"log10 m_S": [
+7.8,
+9.4
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.59,
+1.82
+],
+[
+1.0,
+1.49
+]
+],
+"inside the Higgs window": true,
+"hidden SU(2)": {
+"1e8": {
+"x": [
+10.600000000000009,
+10.800000000000008
+],
+"with W0": [
+-5.0,
+-4.6
+],
+"runaway": [
+-7.6,
+-7.2
+]
+},
+"1e8.5": {
+"x": [
+11.20000000000001,
+11.500000000000009
+],
+"with W0": [
+-7.0,
+-6.5
+],
+"runaway": [
+-9.7,
+-9.1
+]
+},
+"1e9": {
+"x": [
+11.80000000000001,
+12.20000000000001
+],
+"with W0": [
+-9.1,
+-8.3
+],
+"runaway": [
+-11.8,
+-11.0
+]
+}
+},
+"m_S = m_3/2 of SU(2) for P = 0.2^K, by K: with W0, runaway": {
+"0": [
+null,
+null
+],
+"2": [
+null,
+null
+],
+"4": [
+null,
+null
+]
+}
+},
+"0.001, loops 1": {
+"log10 m_S": [
+6.7,
+9.2
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.94,
+2.22
+],
+[
+1.07,
+1.49
+]
+],
+"inside the Higgs window": true
+},
+"0.001, loops 2": {
+"log10 m_S": [
+7.1,
+9.4
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.82,
+2.07
+],
+[
+1.0,
+1.49
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.01, loops 1": {
+"log10 m_S": [
+7.3,
+9.2
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.7,
+1.94
+],
+[
+1.07,
+1.49
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.01, loops 2": {
+"log10 m_S": [
+7.7,
+9.4
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.59,
+1.82
+],
+[
+1.0,
+1.49
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.001, loops 1": {
+"log10 m_S": [
+6.7,
+9.2
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.94,
+2.22
+],
+[
+1.07,
+1.49
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.001, loops 2": {
+"log10 m_S": [
+7.1,
+9.4
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.82,
+2.07
+],
+[
+1.0,
+1.49
+]
+],
+"inside the Higgs window": true
+}
+},
+"BD376B8C326D": {
+"name": null,
+"gauge group": "2/1/0 2/1/0 2/1/0 2/1/0 2/1/0 6/2/0 6/2/0",
+"0.01, loops 1": {
+"log10 m_S": [
+7.5,
+10.4
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.7,
+1.94
+],
+[
+1.0,
+1.3
+]
+],
+"inside the Higgs window": true,
+"hidden SU(2)": {
+"1e7.5": {
+"x": [
+10.500000000000009,
+10.600000000000009
+],
+"with W0": [
+-3.9,
+-3.7
+],
+"runaway": [
+-6.5,
+-6.3
+]
+},
+"1e8": {
+"x": [
+10.800000000000008,
+11.30000000000001
+],
+"with W0": [
+-5.9,
+-5.0
+],
+"runaway": [
+-8.6,
+-7.6
+]
+},
+"1e8.5": {
+"x": [
+11.000000000000009,
+11.90000000000001
+],
+"with W0": [
+-7.8,
+-6.1
+],
+"runaway": [
+-10.5,
+-8.7
+]
+},
+"1e9": {
+"x": [
+11.500000000000009,
+12.60000000000001
+],
+"with W0": [
+-9.9,
+-7.8
+],
+"runaway": [
+-12.6,
+-10.4
+]
+},
+"1e9.5": {
+"x": [
+12.00000000000001,
+12.800000000000011
+],
+"with W0": [
+-11.0,
+-9.4
+],
+"runaway": [
+-13.7,
+-12.1
+]
+},
+"1e10": {
+"x": [
+12.60000000000001,
+13.00000000000001
+],
+"with W0": [
+-12.1,
+-11.3
+],
+"runaway": [
+-14.8,
+-14.0
+]
+}
+},
+"m_S = m_3/2 of SU(2) for P = 0.2^K, by K: with W0, runaway": {
+"0": [
+null,
+null
+],
+"2": [
+null,
+null
+],
+"4": [
+null,
+null
+]
+}
+},
+"0.01, loops 2": {
+"log10 m_S": [
+8.8,
+10.3
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.3,
+1.59
+],
+[
+1.0,
+1.3
+]
+],
+"inside the Higgs window": true,
+"hidden SU(2)": {
+"1e9": {
+"x": [
+12.00000000000001,
+12.20000000000001
+],
+"with W0": [
+-9.1,
+-8.7
+],
+"runaway": [
+-11.8,
+-11.4
+]
+},
+"1e9.5": {
+"x": [
+12.30000000000001,
+12.50000000000001
+],
+"with W0": [
+-10.4,
+-10.0
+],
+"runaway": [
+-13.1,
+-12.7
+]
+},
+"1e10": {
+"x": [
+12.70000000000001,
+12.800000000000011
+],
+"with W0": [
+-11.7,
+-11.5
+],
+"runaway": [
+-14.4,
+-14.2
+]
+}
+},
+"m_S = m_3/2 of SU(2) for P = 0.2^K, by K: with W0, runaway": {
+"0": [
+null,
+null
+],
+"2": [
+null,
+null
+],
+"4": [
+null,
+null
+]
+}
+},
+"0.001, loops 1": {
+"log10 m_S": [
+6.7,
+11.0
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.94,
+2.22
+],
+[
+1.0,
+1.14
+]
+],
+"inside the Higgs window": true
+},
+"0.001, loops 2": {
+"log10 m_S": [
+7.1,
+11.1
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.82,
+2.07
+],
+[
+1.0,
+1.14
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.01, loops 1": {
+"log10 m_S": [
+7.4,
+10.4
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.7,
+1.94
+],
+[
+1.0,
+1.3
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.01, loops 2": {
+"log10 m_S": [
+7.8,
+10.5
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.59,
+1.82
+],
+[
+1.0,
+1.3
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.001, loops 1": {
+"log10 m_S": [
+6.7,
+11.0
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.94,
+2.22
+],
+[
+1.0,
+1.14
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.001, loops 2": {
+"log10 m_S": [
+7.2,
+11.1
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.7,
+2.07
+],
+[
+1.0,
+1.14
+]
+],
+"inside the Higgs window": true
+}
+},
+"2F95BE78E13E": {
+"name": null,
+"gauge group": "2/1/0 2/1/0 6/1/0 6/2/0 6/2/0",
+"0.01, loops 1": {
+"log10 m_S": [
+7.7,
+11.6
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.59,
+1.82
+],
+[
+1.0,
+1.07
+]
+],
+"inside the Higgs window": true,
+"hidden SU(3)": {
+"1e8": {
+"x": [
+10.500000000000009,
+11.30000000000001
+],
+"with W0": [
+1.4,
+2.4
+],
+"runaway": [
+-1.0,
+0.1
+]
+},
+"1e8.5": {
+"x": [
+10.700000000000008,
+11.90000000000001
+],
+"with W0": [
+-0.1,
+1.5
+],
+"runaway": [
+-2.5,
+-0.9
+]
+},
+"1e9": {
+"x": [
+10.90000000000001,
+12.60000000000001
+],
+"with W0": [
+-1.7,
+0.5
+],
+"runaway": [
+-4.1,
+-1.9
+]
+},
+"1e9.5": {
+"x": [
+11.30000000000001,
+13.300000000000011
+],
+"with W0": [
+-3.3,
+-0.7
+],
+"runaway": [
+-5.8,
+-3.1
+]
+},
+"1e10": {
+"x": [
+11.80000000000001,
+13.50000000000001
+],
+"with W0": [
+-4.3,
+-2.1
+],
+"runaway": [
+-6.8,
+-4.5
+]
+},
+"1e10.5": {
+"x": [
+12.40000000000001,
+13.700000000000012
+],
+"with W0": [
+-5.2,
+-3.6
+],
+"runaway": [
+-7.7,
+-6.0
+]
+},
+"1e11": {
+"x": [
+12.900000000000011,
+13.900000000000011
+],
+"with W0": [
+-6.2,
+-4.9
+],
+"runaway": [
+-8.7,
+-7.4
+]
+},
+"1e11.5": {
+"x": [
+13.50000000000001,
+13.900000000000011
+],
+"with W0": [
+-6.9,
+-6.4
+],
+"runaway": [
+-9.4,
+-8.9
+]
+}
+},
+"m_S = m_3/2 of SU(3) for P = 0.2^K, by K: with W0, runaway": {
+"0": [
+[
+8.5,
+9.2
+],
+[
+7.7,
+8.1
+]
+],
+"2": [
+[
+7.8,
+8.3
+],
+null
+],
+"4": [
+null,
+null
+],
+"SU(3) stored parity: 7.33": [
+null,
+null
+],
+"SU(3) stored no symmetry: 6.0": [
+null,
+null
+]
+}
+},
+"0.01, loops 2": {
+"log10 m_S": [
+8.1,
+11.7
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.49,
+1.7
+],
+[
+1.0,
+1.0
+]
+],
+"inside the Higgs window": true,
+"hidden SU(3)": {
+"1e8.5": {
+"x": [
+10.800000000000008,
+11.500000000000009
+],
+"with W0": [
+0.4,
+1.3
+],
+"runaway": [
+-2.0,
+-1.0
+]
+},
+"1e9": {
+"x": [
+11.000000000000009,
+12.20000000000001
+],
+"with W0": [
+-1.2,
+0.4
+],
+"runaway": [
+-3.6,
+-2.0
+]
+},
+"1e9.5": {
+"x": [
+11.30000000000001,
+12.900000000000011
+],
+"with W0": [
+-2.8,
+-0.7
+],
+"runaway": [
+-5.3,
+-3.1
+]
+},
+"1e10": {
+"x": [
+11.80000000000001,
+13.300000000000011
+],
+"with W0": [
+-4.0,
+-2.1
+],
+"runaway": [
+-6.5,
+-4.5
+]
+},
+"1e10.5": {
+"x": [
+12.40000000000001,
+13.50000000000001
+],
+"with W0": [
+-5.0,
+-3.6
+],
+"runaway": [
+-7.5,
+-6.0
+]
+},
+"1e11": {
+"x": [
+13.00000000000001,
+13.700000000000012
+],
+"with W0": [
+-5.9,
+-5.1
+],
+"runaway": [
+-8.5,
+-7.5
+]
+},
+"1e11.5": {
+"x": [
+13.600000000000012,
+13.700000000000012
+],
+"with W0": [
+-6.7,
+-6.5
+],
+"runaway": [
+-9.2,
+-9.0
+]
+}
+},
+"m_S = m_3/2 of SU(3) for P = 0.2^K, by K: with W0, runaway": {
+"0": [
+[
+8.7,
+9.2
+],
+null
+],
+"2": [
+null,
+null
+],
+"4": [
+null,
+null
+],
+"SU(3) stored parity: 7.33": [
+null,
+null
+],
+"SU(3) stored no symmetry: 6.0": [
+null,
+null
+]
+}
+},
+"0.001, loops 1": {
+"log10 m_S": [
+6.7,
+12.8
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.94,
+2.22
+],
+[
+1.0,
+1.0
+]
+],
+"inside the Higgs window": true
+},
+"0.001, loops 2": {
+"log10 m_S": [
+7.1,
+12.8
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.82,
+2.07
+],
+[
+1.0,
+1.0
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.01, loops 1": {
+"log10 m_S": [
+7.5,
+11.6
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.7,
+1.94
+],
+[
+1.0,
+1.07
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.01, loops 2": {
+"log10 m_S": [
+8.0,
+11.7
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.49,
+1.82
+],
+[
+1.0,
+1.0
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.001, loops 1": {
+"log10 m_S": [
+6.9,
+12.8
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.82,
+2.22
+],
+[
+1.0,
+1.0
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.001, loops 2": {
+"log10 m_S": [
+7.4,
+12.8
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.7,
+1.94
+],
+[
+1.0,
+1.0
+]
+],
+"inside the Higgs window": true
+}
+},
+"3D9BBDB6B447": {
+"name": "M15",
+"gauge group": "2/1/0 2/1/0 2/2/0 6/1/0 6/2/0",
+"0.01, loops 1": {
+"log10 m_S": [
+8.6,
+8.9
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.3,
+1.59
+],
+[
+1.22,
+1.59
+]
+],
+"inside the Higgs window": true,
+"hidden SU(3)": {},
+"m_S = m_3/2 of SU(3) for P = 0.2^K, by K: with W0, runaway": {
+"0": [
+null,
+null
+],
+"2": [
+null,
+null
+],
+"4": [
+null,
+null
+],
+"SU(3) stored no symmetry: 4.33": [
+null,
+null
+]
+}
+},
+"0.01, loops 2": null,
+"0.001, loops 1": {
+"log10 m_S": [
+4.9,
+10.0
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+3.09,
+4.6
+],
+[
+1.0,
+1.39
+]
+],
+"inside the Higgs window": true
+},
+"0.001, loops 2": {
+"log10 m_S": [
+5.9,
+9.9
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+2.22,
+2.7
+],
+[
+1.0,
+1.39
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.01, loops 1": {
+"log10 m_S": [
+7.7,
+9.2
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.59,
+1.82
+],
+[
+1.07,
+1.49
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.01, loops 2": null,
+"dangerous d by the proton (product 1), others 0.001, loops 1": {
+"log10 m_S": [
+6.8,
+9.4
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.94,
+2.22
+],
+[
+1.0,
+1.49
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.001, loops 2": {
+"log10 m_S": [
+8.8,
+9.2
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.3,
+1.59
+],
+[
+1.07,
+1.49
+]
+],
+"inside the Higgs window": true
+}
+},
+"1AC4FB002B50": {
+"name": null,
+"gauge group": "2/1/0 2/1/0 2/1/0 2/1/0 2/2/0 6/1/0 6/2/0",
+"0.01, loops 1": {
+"log10 m_S": [
+7.3,
+9.2
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.7,
+1.94
+],
+[
+1.07,
+1.49
+]
+],
+"inside the Higgs window": true,
+"hidden SU(3)": {
+"1e7.5": {
+"x": [
+9.800000000000008,
+10.600000000000009
+],
+"with W0": [
+3.0,
+4.0
+],
+"runaway": [
+0.7,
+1.7
+]
+},
+"1e8": {
+"x": [
+10.40000000000001,
+11.30000000000001
+],
+"with W0": [
+1.4,
+2.6
+],
+"runaway": [
+-1.0,
+0.2
+]
+},
+"1e8.5": {
+"x": [
+10.90000000000001,
+11.90000000000001
+],
+"with W0": [
+-0.1,
+1.2
+],
+"runaway": [
+-2.5,
+-1.2
+]
+},
+"1e9": {
+"x": [
+11.500000000000009,
+12.50000000000001
+],
+"with W0": [
+-1.6,
+-0.3
+],
+"runaway": [
+-4.0,
+-2.7
+]
+}
+},
+"m_S = m_3/2 of SU(3) for P = 0.2^K, by K: with W0, runaway": {
+"0": [
+[
+8.5,
+8.9
+],
+[
+7.7,
+8.1
+]
+],
+"2": [
+[
+7.8,
+8.2
+],
+[
+7.3,
+7.4
+]
+],
+"4": [
+[
+7.3,
+7.5
+],
+null
+],
+"SU(3) stored parity: 4.0": [
+[
+7.3,
+7.5
+],
+null
+],
+"SU(3) stored no symmetry: 2.67": [
+[
+7.6,
+8.0
+],
+null
+]
+}
+},
+"0.01, loops 2": {
+"log10 m_S": [
+7.7,
+9.4
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.59,
+1.82
+],
+[
+1.0,
+1.49
+]
+],
+"inside the Higgs window": true,
+"hidden SU(3)": {
+"1e8": {
+"x": [
+10.300000000000008,
+10.800000000000008
+],
+"with W0": [
+2.0,
+2.7
+],
+"runaway": [
+-0.3,
+0.3
+]
+},
+"1e8.5": {
+"x": [
+10.90000000000001,
+11.500000000000009
+],
+"with W0": [
+0.4,
+1.2
+],
+"runaway": [
+-2.0,
+-1.2
+]
+},
+"1e9": {
+"x": [
+11.40000000000001,
+12.20000000000001
+],
+"with W0": [
+-1.2,
+-0.1
+],
+"runaway": [
+-3.6,
+-2.5
+]
+}
+},
+"m_S = m_3/2 of SU(3) for P = 0.2^K, by K: with W0, runaway": {
+"0": [
+[
+8.7,
+9.0
+],
+[
+7.9,
+8.1
+]
+],
+"2": [
+[
+8.0,
+8.3
+],
+null
+],
+"4": [
+null,
+null
+],
+"SU(3) stored parity: 4.0": [
+null,
+null
+],
+"SU(3) stored no symmetry: 2.67": [
+[
+7.8,
+8.0
+],
+null
+]
+}
+},
+"0.001, loops 1": {
+"log10 m_S": [
+6.7,
+9.2
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.94,
+2.22
+],
+[
+1.07,
+1.49
+]
+],
+"inside the Higgs window": true
+},
+"0.001, loops 2": {
+"log10 m_S": [
+7.1,
+9.4
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.82,
+2.07
+],
+[
+1.0,
+1.49
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.01, loops 1": {
+"log10 m_S": [
+7.3,
+9.2
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.7,
+1.94
+],
+[
+1.07,
+1.49
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.01, loops 2": {
+"log10 m_S": [
+7.7,
+9.4
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.59,
+1.82
+],
+[
+1.0,
+1.49
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.001, loops 1": {
+"log10 m_S": [
+6.7,
+9.2
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.94,
+2.22
+],
+[
+1.07,
+1.49
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.001, loops 2": {
+"log10 m_S": [
+7.1,
+9.4
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.82,
+2.07
+],
+[
+1.0,
+1.49
+]
+],
+"inside the Higgs window": true
+}
+},
+"B33DCE8B5871": {
+"name": null,
+"gauge group": "2/1/0 2/1/0 2/1/0 2/1/0 2/2/0 6/2/0",
+"0.01, loops 1": {
+"log10 m_S": [
+7.1,
+9.2
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.82,
+2.07
+],
+[
+1.07,
+1.49
+]
+],
+"inside the Higgs window": true,
+"hidden SU(2)": {
+"1e7.5": {
+"x": [
+10.600000000000009,
+10.600000000000009
+],
+"with W0": [
+-3.9,
+-3.9
+],
+"runaway": [
+-6.5,
+-6.5
+]
+},
+"1e8": {
+"x": [
+11.100000000000009,
+11.30000000000001
+],
+"with W0": [
+-5.9,
+-5.6
+],
+"runaway": [
+-8.6,
+-8.2
+]
+},
+"1e8.5": {
+"x": [
+11.70000000000001,
+11.90000000000001
+],
+"with W0": [
+-7.8,
+-7.4
+],
+"runaway": [
+-10.5,
+-10.1
+]
+},
+"1e9": {
+"x": [
+12.20000000000001,
+12.50000000000001
+],
+"with W0": [
+-9.7,
+-9.1
+],
+"runaway": [
+-12.4,
+-11.8
+]
+}
+},
+"m_S = m_3/2 of SU(2) for P = 0.2^K, by K: with W0, runaway": {
+"0": [
+null,
+null
+],
+"2": [
+null,
+null
+],
+"4": [
+null,
+null
+]
+}
+},
+"0.01, loops 2": {
+"log10 m_S": [
+8.8,
+9.2
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.3,
+1.59
+],
+[
+1.07,
+1.49
+]
+],
+"inside the Higgs window": true,
+"hidden SU(2)": {
+"1e9": {
+"x": [
+12.20000000000001,
+12.20000000000001
+],
+"with W0": [
+-9.1,
+-9.1
+],
+"runaway": [
+-11.8,
+-11.8
+]
+}
+},
+"m_S = m_3/2 of SU(2) for P = 0.2^K, by K: with W0, runaway": {
+"0": [
+null,
+null
+],
+"2": [
+null,
+null
+],
+"4": [
+null,
+null
+]
+}
+},
+"0.001, loops 1": {
+"log10 m_S": [
+4.8,
+9.2
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+3.09,
+4.91
+],
+[
+1.07,
+1.49
+]
+],
+"inside the Higgs window": true
+},
+"0.001, loops 2": {
+"log10 m_S": [
+5.4,
+9.4
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+2.53,
+3.3
+],
+[
+1.0,
+1.49
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.01, loops 1": {
+"log10 m_S": [
+6.3,
+9.2
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+2.07,
+2.53
+],
+[
+1.07,
+1.49
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.01, loops 2": {
+"log10 m_S": [
+8.0,
+9.3
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.49,
+1.82
+],
+[
+1.0,
+1.49
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.001, loops 1": {
+"log10 m_S": [
+4.9,
+9.2
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+3.09,
+4.6
+],
+[
+1.07,
+1.49
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.001, loops 2": {
+"log10 m_S": [
+5.7,
+9.4
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+2.37,
+2.89
+],
+[
+1.0,
+1.49
+]
+],
+"inside the Higgs window": true
+}
+},
+"774B35277CC6": {
+"name": "M18",
+"gauge group": "2/1/0 2/1/0 2/1/0 2/2/0 6/2/0",
+"0.01, loops 1": {
+"log10 m_S": [
+7.5,
+10.4
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.7,
+1.94
+],
+[
+1.0,
+1.3
+]
+],
+"inside the Higgs window": true,
+"hidden SU(2)": {
+"1e7.5": {
+"x": [
+10.500000000000009,
+10.600000000000009
+],
+"with W0": [
+-3.9,
+-3.7
+],
+"runaway": [
+-6.5,
+-6.3
+]
+},
+"1e8": {
+"x": [
+10.800000000000008,
+11.30000000000001
+],
+"with W0": [
+-5.9,
+-5.0
+],
+"runaway": [
+-8.6,
+-7.6
+]
+},
+"1e8.5": {
+"x": [
+11.000000000000009,
+11.90000000000001
+],
+"with W0": [
+-7.8,
+-6.1
+],
+"runaway": [
+-10.5,
+-8.7
+]
+},
+"1e9": {
+"x": [
+11.500000000000009,
+12.60000000000001
+],
+"with W0": [
+-9.9,
+-7.8
+],
+"runaway": [
+-12.6,
+-10.4
+]
+},
+"1e9.5": {
+"x": [
+12.00000000000001,
+12.800000000000011
+],
+"with W0": [
+-11.0,
+-9.4
+],
+"runaway": [
+-13.7,
+-12.1
+]
+},
+"1e10": {
+"x": [
+12.60000000000001,
+13.00000000000001
+],
+"with W0": [
+-12.1,
+-11.3
+],
+"runaway": [
+-14.8,
+-14.0
+]
+}
+},
+"m_S = m_3/2 of SU(2) for P = 0.2^K, by K: with W0, runaway": {
+"0": [
+null,
+null
+],
+"2": [
+null,
+null
+],
+"4": [
+null,
+null
+]
+}
+},
+"0.01, loops 2": {
+"log10 m_S": [
+8.8,
+10.3
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.3,
+1.59
+],
+[
+1.0,
+1.3
+]
+],
+"inside the Higgs window": true,
+"hidden SU(2)": {
+"1e9": {
+"x": [
+12.00000000000001,
+12.20000000000001
+],
+"with W0": [
+-9.1,
+-8.7
+],
+"runaway": [
+-11.8,
+-11.4
+]
+},
+"1e9.5": {
+"x": [
+12.30000000000001,
+12.50000000000001
+],
+"with W0": [
+-10.4,
+-10.0
+],
+"runaway": [
+-13.1,
+-12.7
+]
+},
+"1e10": {
+"x": [
+12.70000000000001,
+12.800000000000011
+],
+"with W0": [
+-11.7,
+-11.5
+],
+"runaway": [
+-14.4,
+-14.2
+]
+}
+},
+"m_S = m_3/2 of SU(2) for P = 0.2^K, by K: with W0, runaway": {
+"0": [
+null,
+null
+],
+"2": [
+null,
+null
+],
+"4": [
+null,
+null
+]
+}
+},
+"0.001, loops 1": {
+"log10 m_S": [
+6.7,
+11.0
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.94,
+2.22
+],
+[
+1.0,
+1.14
+]
+],
+"inside the Higgs window": true
+},
+"0.001, loops 2": {
+"log10 m_S": [
+7.1,
+11.1
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.82,
+2.07
+],
+[
+1.0,
+1.14
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.01, loops 1": {
+"log10 m_S": [
+7.4,
+10.4
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.7,
+1.94
+],
+[
+1.0,
+1.3
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.01, loops 2": {
+"log10 m_S": [
+7.8,
+10.4
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.59,
+1.82
+],
+[
+1.0,
+1.3
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.001, loops 1": {
+"log10 m_S": [
+6.7,
+11.0
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.94,
+2.22
+],
+[
+1.0,
+1.14
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.001, loops 2": {
+"log10 m_S": [
+7.1,
+11.1
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.82,
+2.07
+],
+[
+1.0,
+1.14
+]
+],
+"inside the Higgs window": true
+}
+},
+"3992656066ED": {
+"name": null,
+"gauge group": "2/1/0 2/1/0 2/1/0 2/1/0 2/1/0 2/2/0 6/1/0 6/2/0",
+"0.01, loops 1": null,
+"0.01, loops 2": null,
+"0.001, loops 1": {
+"log10 m_S": [
+4.9,
+11.0
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+3.09,
+4.6
+],
+[
+1.0,
+1.14
+]
+],
+"inside the Higgs window": true
+},
+"0.001, loops 2": {
+"log10 m_S": [
+5.8,
+11.0
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+2.37,
+2.89
+],
+[
+1.0,
+1.14
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.01, loops 1": {
+"log10 m_S": [
+7.7,
+9.6
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.59,
+1.82
+],
+[
+1.0,
+1.39
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.01, loops 2": null,
+"dangerous d by the proton (product 1), others 0.001, loops 1": {
+"log10 m_S": [
+6.8,
+10.1
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.94,
+2.22
+],
+[
+1.0,
+1.3
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.001, loops 2": null
+},
+"A2875013B181": {
+"name": "M17",
+"gauge group": "12/1/0 2/1/0 2/1/0 2/1/0 2/2/0 6/2/0",
+"0.01, loops 1": {
+"log10 m_S": [
+7.1,
+10.1
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.82,
+2.07
+],
+[
+1.0,
+1.3
+]
+],
+"inside the Higgs window": true,
+"hidden SU(4)": {
+"1e7.5": {
+"x": [
+10.300000000000008,
+10.600000000000009
+],
+"with W0": [
+6.5,
+6.7
+],
+"runaway": [
+4.3,
+4.6
+]
+},
+"1e8": {
+"x": [
+10.600000000000009,
+11.30000000000001
+],
+"with W0": [
+5.1,
+5.8
+],
+"runaway": [
+2.9,
+3.6
+]
+},
+"1e8.5": {
+"x": [
+11.000000000000009,
+11.90000000000001
+],
+"with W0": [
+3.8,
+4.7
+],
+"runaway": [
+1.6,
+2.5
+]
+},
+"1e9": {
+"x": [
+11.500000000000009,
+12.60000000000001
+],
+"with W0": [
+2.4,
+3.5
+],
+"runaway": [
+0.1,
+1.2
+]
+},
+"1e9.5": {
+"x": [
+12.00000000000001,
+12.800000000000011
+],
+"with W0": [
+1.5,
+2.3
+],
+"runaway": [
+-0.8,
+0.0
+]
+},
+"1e10": {
+"x": [
+12.800000000000011,
+13.00000000000001
+],
+"with W0": [
+0.6,
+0.8
+],
+"runaway": [
+-1.7,
+-1.5
+]
+}
+},
+"m_S = m_3/2 of SU(4) for P = 0.2^K, by K: with W0, runaway": {
+"0": [
+null,
+[
+9.0,
+9.5
+]
+],
+"2": [
+[
+9.2,
+9.6
+],
+[
+8.3,
+8.7
+]
+],
+"4": [
+[
+8.4,
+8.8
+],
+[
+7.6,
+7.8
+]
+],
+"SU(4) stored no symmetry: 2.75": [
+[
+8.9,
+9.3
+],
+[
+8.1,
+8.4
+]
+]
+}
+},
+"0.01, loops 2": null,
+"0.001, loops 1": {
+"log10 m_S": [
+4.8,
+11.8
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+3.09,
+4.91
+],
+[
+1.0,
+1.0
+]
+],
+"inside the Higgs window": true
+},
+"0.001, loops 2": {
+"log10 m_S": [
+5.4,
+11.5
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+2.53,
+3.3
+],
+[
+1.0,
+1.07
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.01, loops 1": {
+"log10 m_S": [
+6.5,
+10.2
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.94,
+2.37
+],
+[
+1.0,
+1.3
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.01, loops 2": {
+"log10 m_S": [
+8.2,
+9.7
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.49,
+1.7
+],
+[
+1.0,
+1.39
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.001, loops 1": {
+"log10 m_S": [
+4.8,
+11.3
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+3.09,
+4.91
+],
+[
+1.0,
+1.14
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.001, loops 2": {
+"log10 m_S": [
+5.5,
+11.1
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+2.53,
+3.3
+],
+[
+1.0,
+1.14
+]
+],
+"inside the Higgs window": true
+}
+},
+"F290380298E1": {
+"name": null,
+"gauge group": "2/1/0 2/1/0 2/1/0 2/1/0 2/2/0 6/2/0",
+"0.01, loops 1": {
+"log10 m_S": [
+7.5,
+9.2
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.7,
+1.94
+],
+[
+1.07,
+1.49
+]
+],
+"inside the Higgs window": true,
+"hidden SU(2)": {
+"1e7.5": {
+"x": [
+10.600000000000009,
+10.600000000000009
+],
+"with W0": [
+-3.9,
+-3.9
+],
+"runaway": [
+-6.5,
+-6.5
+]
+},
+"1e8": {
+"x": [
+11.100000000000009,
+11.30000000000001
+],
+"with W0": [
+-5.9,
+-5.6
+],
+"runaway": [
+-8.6,
+-8.2
+]
+},
+"1e8.5": {
+"x": [
+11.70000000000001,
+11.90000000000001
+],
+"with W0": [
+-7.8,
+-7.4
+],
+"runaway": [
+-10.5,
+-10.1
+]
+},
+"1e9": {
+"x": [
+12.20000000000001,
+12.50000000000001
+],
+"with W0": [
+-9.7,
+-9.1
+],
+"runaway": [
+-12.4,
+-11.8
+]
+}
+},
+"m_S = m_3/2 of SU(2) for P = 0.2^K, by K: with W0, runaway": {
+"0": [
+null,
+null
+],
+"2": [
+null,
+null
+],
+"4": [
+null,
+null
+]
+}
+},
+"0.01, loops 2": {
+"log10 m_S": [
+8.8,
+9.2
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.3,
+1.59
+],
+[
+1.07,
+1.49
+]
+],
+"inside the Higgs window": true,
+"hidden SU(2)": {
+"1e9": {
+"x": [
+12.20000000000001,
+12.20000000000001
+],
+"with W0": [
+-9.1,
+-9.1
+],
+"runaway": [
+-11.8,
+-11.8
+]
+}
+},
+"m_S = m_3/2 of SU(2) for P = 0.2^K, by K: with W0, runaway": {
+"0": [
+null,
+null
+],
+"2": [
+null,
+null
+],
+"4": [
+null,
+null
+]
+}
+},
+"0.001, loops 1": {
+"log10 m_S": [
+6.7,
+9.2
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.94,
+2.22
+],
+[
+1.07,
+1.49
+]
+],
+"inside the Higgs window": true
+},
+"0.001, loops 2": {
+"log10 m_S": [
+7.1,
+9.4
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.82,
+2.07
+],
+[
+1.0,
+1.49
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.01, loops 1": {
+"log10 m_S": [
+7.4,
+9.2
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.7,
+1.94
+],
+[
+1.07,
+1.49
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.01, loops 2": {
+"log10 m_S": [
+7.8,
+9.4
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.59,
+1.82
+],
+[
+1.0,
+1.49
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.001, loops 1": {
+"log10 m_S": [
+6.7,
+9.2
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.94,
+2.22
+],
+[
+1.07,
+1.49
+]
+],
+"inside the Higgs window": true
+},
+"dangerous d by the proton (product 1), others 0.001, loops 2": {
+"log10 m_S": [
+7.1,
+9.4
+],
+"tan beta at the lower and upper end (one sigma, mixing)": [
+[
+1.82,
+2.07
+],
+[
+1.0,
+1.49
+]
+],
+"inside the Higgs window": true
+}
+}
+},
+"top": {
+"1e7, tan beta 1.95": {
+"y_t(M_s)": 0.49,
+"y_t / g_st at x = 11.5": 0.47,
+"y_b / y_t (supersymmetric couplings) at m_S": 0.029
+},
+"1e8, tan beta 1.65": {
+"y_t(M_s)": 0.53,
+"y_t / g_st at x = 11.5": 0.51,
+"y_b / y_t (supersymmetric couplings) at m_S": 0.025
+},
+"1e8.5, tan beta 1.55": {
+"y_t(M_s)": 0.54,
+"y_t / g_st at x = 11.5": 0.52,
+"y_b / y_t (supersymmetric couplings) at m_S": 0.023
+},
+"1e9, tan beta 1.45": {
+"y_t(M_s)": 0.56,
+"y_t / g_st at x = 11.5": 0.54,
+"y_b / y_t (supersymmetric couplings) at m_S": 0.021
+},
+"1e9.5, tan beta 1.35": {
+"y_t(M_s)": 0.58,
+"y_t / g_st at x = 11.5": 0.56,
+"y_b / y_t (supersymmetric couplings) at m_S": 0.02
+},
+"1e10, tan beta 1.2": {
+"y_t(M_s)": 0.62,
+"y_t / g_st at x = 11.5": 0.6,
+"y_b / y_t (supersymmetric couplings) at m_S": 0.017
+}
+},
+"proton": {
+"1e7": {
+"least mass of a d pair by scalar exchange, product of couplings 1 (GeV)": {
+"p to e pi0": 3200000000000000.0,
+"p to nu K": 2300000000000000.0
+},
+"largest product of couplings by dimension five with the d pair at M_s (no Z3)": 0.00033,
+"Q pair: life by the terms of K alone (s)": 1e-08,
+"Q pair: amplitude v / (M_s m_S^2) over the limit, couplings 1": 20.0,
+"least m_S for that exchange, couplings 1 (GeV)": 40000000.0,
+"u d d times Q d L from K over the limit 3e-27 (m/100 GeV)^2": 1e-05,
+"lightest superpartner: life by those couplings, mass m_S/3 (s)": 0.001,
+"tuning of the weak scale (100 GeV / m_S)^2": 1e-10
+},
+"1e8": {
+"least mass of a d pair by scalar exchange, product of couplings 1 (GeV)": {
+"p to e pi0": 3200000000000000.0,
+"p to nu K": 2300000000000000.0
+},
+"largest product of couplings by dimension five with the d pair at M_s (no Z3)": 0.0033,
+"Q pair: life by the terms of K alone (s)": 1e-11,
+"Q pair: amplitude v / (M_s m_S^2) over the limit, couplings 1": 0.2,
+"least m_S for that exchange, couplings 1 (GeV)": 40000000.0,
+"u d d times Q d L from K over the limit 3e-27 (m/100 GeV)^2": 1e-05,
+"lightest superpartner: life by those couplings, mass m_S/3 (s)": 1e-06,
+"tuning of the weak scale (100 GeV / m_S)^2": 1e-12
+},
+"1e8.5": {
+"least mass of a d pair by scalar exchange, product of couplings 1 (GeV)": {
+"p to e pi0": 3200000000000000.0,
+"p to nu K": 2300000000000000.0
+},
+"largest product of couplings by dimension five with the d pair at M_s (no Z3)": 0.01,
+"Q pair: life by the terms of K alone (s)": 3e-13,
+"Q pair: amplitude v / (M_s m_S^2) over the limit, couplings 1": 0.02,
+"least m_S for that exchange, couplings 1 (GeV)": 40000000.0,
+"u d d times Q d L from K over the limit 3e-27 (m/100 GeV)^2": 1e-05,
+"lightest superpartner: life by those couplings, mass m_S/3 (s)": 5e-08,
+"tuning of the weak scale (100 GeV / m_S)^2": 1e-13
+},
+"1e9": {
+"least mass of a d pair by scalar exchange, product of couplings 1 (GeV)": {
+"p to e pi0": 3200000000000000.0,
+"p to nu K": 2300000000000000.0
+},
+"largest product of couplings by dimension five with the d pair at M_s (no Z3)": 0.033,
+"Q pair: life by the terms of K alone (s)": 1e-14,
+"Q pair: amplitude v / (M_s m_S^2) over the limit, couplings 1": 0.002,
+"least m_S for that exchange, couplings 1 (GeV)": 40000000.0,
+"u d d times Q d L from K over the limit 3e-27 (m/100 GeV)^2": 1e-05,
+"lightest superpartner: life by those couplings, mass m_S/3 (s)": 1e-09,
+"tuning of the weak scale (100 GeV / m_S)^2": 1e-14
+},
+"1e9.5": {
+"least mass of a d pair by scalar exchange, product of couplings 1 (GeV)": {
+"p to e pi0": 3200000000000000.0,
+"p to nu K": 2300000000000000.0
+},
+"largest product of couplings by dimension five with the d pair at M_s (no Z3)": 0.1,
+"Q pair: life by the terms of K alone (s)": 3e-16,
+"Q pair: amplitude v / (M_s m_S^2) over the limit, couplings 1": 0.0002,
+"least m_S for that exchange, couplings 1 (GeV)": 40000000.0,
+"u d d times Q d L from K over the limit 3e-27 (m/100 GeV)^2": 1e-05,
+"lightest superpartner: life by those couplings, mass m_S/3 (s)": 5e-11,
+"tuning of the weak scale (100 GeV / m_S)^2": 1e-15
+},
+"1e10": {
+"least mass of a d pair by scalar exchange, product of couplings 1 (GeV)": {
+"p to e pi0": 3200000000000000.0,
+"p to nu K": 2300000000000000.0
+},
+"largest product of couplings by dimension five with the d pair at M_s (no Z3)": 0.33,
+"Q pair: life by the terms of K alone (s)": 1e-17,
+"Q pair: amplitude v / (M_s m_S^2) over the limit, couplings 1": 2e-05,
+"least m_S for that exchange, couplings 1 (GeV)": 40000000.0,
+"u d d times Q d L from K over the limit 3e-27 (m/100 GeV)^2": 1e-05,
+"lightest superpartner: life by those couplings, mass m_S/3 (s)": 1e-12,
+"tuning of the weak scale (100 GeV / m_S)^2": 1e-16
+}
+},
+"largest M_t": {
+"1e7": 177.9,
+"1e8": 175.7,
+"1e8.5": 175.0,
+"1e9": 174.3,
+"1e9.5": 173.8,
+"1e10": 173.3
+},
+"hidden groups of level 1, all contents with the group stored": {
+"SU(2)": 319,
+"SU(3)": 231,
+"none of level 1": 105,
+"SU(4)": 33,
+"SU(5)": 2
+}
+}

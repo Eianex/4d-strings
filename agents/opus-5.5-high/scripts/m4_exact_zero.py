@@ -20,13 +20,18 @@ import numpy as np
 DATA = Path(__file__).resolve().parents[1] / "data"
 
 
+def coefficients(key):
+    """The file of calculated coefficients of a model: C14C91A0588D (M4) or 551D40AD725A (M1)."""
+    return DATA / ("m4_exact_coefficients.json" if key.startswith("C14C") else "m4_exact_coefficients_M1.json")
+
+
 class Exact(mv.Exact):
     """The exact cubic and quartic coefficients, and the calculated ones of degree 5 to 7."""
 
     def __init__(self, c, key):
         super().__init__(c, key)
         self.name = c.name
-        rows = json.loads((DATA / "m4_exact_coefficients.json").read_text())["rows"]
+        rows = json.loads(coefficients(key).read_text())["rows"]
         self.new = {(r["F of"], *sorted(r["vevs"])): r["r"] for r in rows if r["r"] is not None}
 
     def __call__(self, f):
@@ -45,6 +50,7 @@ def problem(labels, names, seed, fields, cache, top=8):
     old, mv.Exact = mv.Exact, Exact
     p = mv.Zero(labels, names, top, seed, zero=lambda fl: 4 < len(fl) <= 8 and rule([tuple(q[j].tolist()) for j in fl]) == "zero")
     mv.Exact = old
+    rule.save()
     return p
 
 

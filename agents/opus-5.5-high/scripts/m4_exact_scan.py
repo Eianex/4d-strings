@@ -30,7 +30,7 @@ def problem(model, files, names, seed, top=8):
         RULES[model] = r, mv.Model(files[0]).c.q
     rule, q = RULES[model]
     old = mv.Exact
-    if model == "M4":
+    if model == "M4" or ez.coefficients("551D").exists():
         mv.Exact = ez.Exact
     try:
         return mv.Zero(files[0], names, top, seed, zero=lambda fl: 4 < len(fl) <= 6 and rule([tuple(q[j].tolist()) for j in fl]) == "zero")

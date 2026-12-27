@@ -4,7 +4,7 @@ W contains (g_st Lambda)^(k-3) r x product of the fields: r = d^k W / Lambda^(k-
 1. every term of F with its zeros of coefficient_rule_pictures left out;
 2. the symmetrised integrand at three random points (m12_higher_zero.py of the branch opus-5.5-high/m12-higher): two terms with proportional values have the same integral up to that exact ratio;
 3. one integral per class: the one-variable formula (degree 5, up to two twist fields), else the closed form of coefficient_rule_value (degree 5 and 6), else Monte Carlo of a convergent cyclic order (m12_ref.py of that branch), else left out.
-Rows already in data/m4_exact_coefficients.json are kept, so the file grows with every set.
+Rows already in the data file of the model are kept, so the file grows with every set.
 Run: python FILE LABELS.pkl FIELDS.pkl CACHE.json SET.json TOP SAMPLES [SECONDS]      SET.json: {"names": [...]}
 Needs m12_higher_zero.py and m12_ref.py: git show origin/opus-5.5-high/m12-higher:agents/opus-5.5-high/scripts/NAME.py
 """
@@ -24,7 +24,6 @@ import m12_ref as mr
 import numpy as np
 from generic_count_zeros import Rule
 
-FILE = ez.DATA / "m4_exact_coefficients.json"
 EXACT, CLOSED, INTEGRAL, NOT = "exact (closed form, 40 digits)", "closed value, coefficient rule", "integral, Monte Carlo", "not calculated: no convergent picture"
 
 
@@ -87,7 +86,8 @@ def value(amp, k, ids, tw, samples, vol, t1):
 def main(labels, fields, cache, names, top, samples, seconds=1e9):
     t0 = time.time()
     amp, todo = terms(labels, json.load(open(names))["names"], fields, cache, int(top))
-    d = json.loads(FILE.read_text())
+    file = ez.coefficients(mv.Model(labels).c.d["key"])
+    d = json.loads(file.read_text()) if file.exists() else {"note": "As m4_exact_coefficients.json, for 551D40AD725A (M1).", "rows": []}
     old = {(r["F of"], *sorted(r["vevs"])): r for r in d["rows"]}
     new = [x for x in todo if (x[1], *sorted(x[2])) not in old]
     print(len(todo), "terms of degree 5 to", top, "|", len(new), "new", flush=True)
@@ -107,7 +107,7 @@ def main(labels, fields, cache, names, top, samples, seconds=1e9):
         r = r or (None, None, NOT)
         d["rows"].append({"F of": f, "vevs": mon, "degree": k, "twist fields": tw, "r": None if r[0] is None else float(r[0]), "error": None if r[1] is None else float(r[1]), "how": r[2]})
         print(k, tw, f, " ".join(mon), r, f"{time.time() - t0:.0f} s", flush=True)
-        FILE.write_text(json.dumps(d, indent=0))
+        file.write_text(json.dumps(d, indent=0))
 
 
 if __name__ == "__main__":

@@ -7,6 +7,7 @@ import k_masses as km
 import numpy as np
 import pytest
 from t3_gh1_rules import Charges, Group
+from t3_gh1_two import closed, flat, without_mass
 from t3_proton_cubic import Cubic
 from t3_proton_rules import OPS, families, number
 from t3_screen_point import Point, colour_signs
@@ -59,3 +60,15 @@ def test_udd_grows_with_the_k_mass(ch):
     q = Point(m, c, sign, colour_signs(c, sign), sorted(z), z, p["points"][0]["median vev"])
     a, b = q.draw(1e9, 0)["udd"], q.draw(1e11, 0)["udd"]
     assert abs(b / a / 100 - 1) < 0.02
+
+
+def test_two_symmetries_of_order_three_are_closed(ch):
+    r = read("two")
+    assert r["patterns"] == 592 and r["control"]["and with D = 0"] > 0 and r["control"]["contain a GH1 set"] > 0
+    p = r["patterns with a lift that joins f, t, D"]
+    good = [S for x in p for S in x["and with D = 0"]]
+    assert len(p) == 12 and len(good) == 16 and all(None not in x["closed by F"] for x in p)
+    S, m = good[0], ch.m
+    assert not without_mass(m, S) and len(flat(m, S)) == len(S)
+    _, u = closed(m, S)
+    assert all(without_mass(m, flat(m, [i for i in S if i != j])) for j in u)

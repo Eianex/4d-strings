@@ -6,14 +6,18 @@
 
 **No.** En los 14 conjuntos de tipo GH1 la única simetría residual de orden 2 o 3 es una simetría R de orden 3, y permite tanto u d d como Q d L. Quitar un solo vev no añade ninguna simetría, y añadir uno solo puede quitarla. Es un resultado exacto, con números enteros.
 
-Fuera de esos 14 conjuntos sí existe una simetría que prohíbe u d d y conserva top, bottom y las masas de los pares sobrantes: la de orden 3 junto con una de orden 2. Está lejos de GH1, porque hay que apagar al menos 24 de sus 65–75 vevs. Resolví F = D = 0 en 67 conjuntos de vevs encendidos de esa clase, y **ninguno de los siete puntos que miré con acoplos da un universo viable**:
+Fuera de esos 14 conjuntos hay dos maneras de prohibir u d d sin perder el top, el bottom ni las masas de los quarks y electrones sobrantes. Las dos añaden una segunda simetría a la de orden 3.
+
+**Con otra de orden 3** no hay salida. Los 592 patrones de cargas prohíben u d d en W y en K, y 8 prohíben además Q d L. Pero al exigir masa para todos los pares y D = 0 sólo quedan 16 conjuntos de vevs, y en los 16 una ecuación F cúbica obliga a apagar un campo que hace falta.
+
+**Con una de orden 2** sí hay soluciones de F = D = 0 a grado 7. Está lejos de GH1, porque hay que apagar al menos 24 de sus 65–75 vevs. **Ninguno de los ocho puntos en que calculé los acoplos da un universo viable**:
 
 1. Ninguno es un vacío certificado: siempre quedan ecuaciones sin término y direcciones sin fijar.
 2. Donde u d d está prohibido del todo (dos neutrinos con vev), algún par d sobrante queda demasiado ligero y el protón decae intercambiándolo.
 3. Donde sólo lo prohíbe W (un neutrino con vev), las masas que vienen de K lo devuelven, en proporción a esa masa.
 4. En el mejor caso el protón pide compañeras por encima de 3,6·10¹¹ GeV en vez de 1,5·10¹³. Las fuerzas siguen fallando por más de 4.
 
-No hay ninguna predicción nueva confirmada. Lo que queda es una exclusión exacta para GH1 y una regla sencilla sobre qué devuelve el decaimiento.
+No hay ninguna predicción nueva confirmada. Quedan una exclusión exacta para GH1, otra casi completa para las dos simetrías de orden 3, y una regla sencilla sobre qué devuelve el decaimiento.
 
 ## Palabras que uso
 
@@ -50,7 +54,7 @@ Para vaciar la clase peligrosa hace falta otra masa entre dos sextetes, y GH1 no
 
 ## 2. Dónde sí existe la simetría (exacto)
 
-Recorrí todas las simetrías R de orden 3, solas, con una de orden 2 y con otra de orden 3. Exijo un neutrino y su espejo encendidos, masa para todos los pares, y top y bottom permitidos. Cuento aquí los patrones sin pares u, d, e sobrantes:
+Recorrí todas las simetrías R de orden 3, solas, con una de orden 2 y con otra de orden 3. Exijo un neutrino y su espejo encendidos, masa para los pares de quarks, leptones y Higgs, y top y bottom permitidos. Cuento aquí los patrones sin pares u, d, e sobrantes:
 
 | Simetría residual | u d d permitido | u d d prohibido | De éstos, también sin Q d L |
 |---|---|---|---|
@@ -58,9 +62,31 @@ Recorrí todas las simetrías R de orden 3, solas, con una de orden 2 y con otra
 | Z3 R × Z2 | 1129 | 256 | 4 |
 | Z3 R × Z3 | 1646 | 592 | 88 |
 
-En T3, por tanto, la simetría R de orden 3 por sí sola nunca basta. Son patrones de cargas, no vacíos.
+En T3, por tanto, la simetría R de orden 3 por sí sola nunca basta. Son patrones de cargas de la materia, no vacíos.
 
-En los conjuntos guardados de t3-screen el recuento es éste:
+### Dos simetrías de orden 3: cerrado
+
+Los 592 patrones prohíben u d d también en K, que es justo lo que falla en la sección 3 cuando sólo hay un neutrino encendido. Ocho prohíben además Q d L en W y en K. Eran los mejores candidatos, así que los seguí hasta el final.
+
+Cada simetría de la materia se puede combinar con elementos del grupo oculto que no tocan la materia: hay 3⁹ = 19 683 maneras. Las recorrí todas, salvo repeticiones por simetría del grupo oculto. Para cada una tomé el conjunto más grande de vevs permitido. Si a ese conjunto le falta la masa de un par, le falta a cualquier vacío con esa simetría, porque quitar vevs no da masas.
+
+| Condición que se añade | Patrones que quedan |
+|---|---|
+| u d d prohibido; top, bottom y masas de u, d y e permitidos | 592 |
+| Alguna combinación da masa a los pares con carga oculta, por clases | 12 |
+| Todos los pares con masa, contados con la red exacta | 8 (ninguno prohíbe Q d L) |
+| D = 0 posible con todos los pares con masa | 16 conjuntos de 31 campos |
+| La ecuación F cúbica | **0** |
+
+En esos 16 conjuntos hay una ecuación F de la forma a · b · (1 + productos de pares que hacen crecer un plano) = 0. Obliga a apagar a o b, y sin cualquiera de los dos se queda sin masa un par u y un par e. Los 192 intentos numéricos de resolverlos acaban, en efecto, con 13 campos o más apagados.
+
+Queda un hueco: que el paréntesis se anule con planos de tamaño grande. Eso no se puede decidir a este orden.
+
+**Control:** los mismos pasos con la simetría de GH1 encuentran 21 conjuntos con todas las masas y D = 0, y uno de ellos contiene un conjunto GH1 guardado. El método no descarta de más en ese caso.
+
+### Los conjuntos guardados
+
+En la lista de t3-screen el recuento es éste:
 
 - 3543 tienen top cúbico y todos los pares con masa.
 - 542 de ellos no tienen u, d, e sobrantes.
@@ -109,7 +135,7 @@ Bajar la masa de K no arregla GW1. Con 10⁸ GeV, el intercambio de los d pesado
 - En GU1L, con M_K = 10¹⁶ GeV, el intercambio todavía supera el límite 100 veces.
 - El bottom vale 4·10⁻⁶ en GU1 a masa de K baja, y 5·10⁻⁴ en GU1L con M_K = 10¹⁶; hace falta algo del orden de 0,006.
 
-En los 67 puntos resueltos el patrón se repite. Con dos neutrinos, el par d más ligero de W no pasa de unas 6·10⁻⁹ de la escala de la cuerda (estimación por potencias). Con uno, llega a 10⁻⁴.
+En los 67 puntos que rompen los 54 generadores ocultos y dejan todos los pares con masa, el patrón se repite. Con dos neutrinos, el par d más ligero de W no pasa de unas 6·10⁻⁹ de la escala de la cuerda (estimación por potencias). Con uno, llega a 10⁻⁴.
 
 ### Protón y fuerzas en el mismo punto
 
@@ -150,7 +176,9 @@ No calculé cómo se desplazan esas cifras al crecer un plano.
 ## Límites
 
 - La exclusión de la sección 1 se refiere a simetrías de orden 2 y 3 heredadas de las cargas de T3. No cubre ceros accidentales ni cancelaciones entre coeficientes.
-- En la sección 3 resolví 32 de los 46 conjuntos con bottom de grado 7 o menos y unos pocos de grado mayor, no los 239. Los 14 restantes podrían comportarse de otro modo.
+- En la sección 3 resolví 32 conjuntos: 28 de los 46 con bottom de grado 7 o menos y 4 de grado mayor. Los demás de los 239 podrían comportarse de otro modo.
+- El cierre con dos simetrías de orden 3 supone que ningún par u, d o e quede sin masa en W, y que el paréntesis de la ecuación F no se anule.
+- D = 0 se comprobó sólo para los generadores que conmutan. Es una condición necesaria, así que basta para excluir.
 - «Sin término a grado 12» depende del tope de productos probados en cada ecuación.
 - El fallo de las fuerzas va a dos bucles y sin umbrales de la cuerda.
 - La escala de las compañeras supone una sola masa para todas.
@@ -171,19 +199,24 @@ No calculé cómo se desplazan esas cifras al crecer un plano.
 - R8531 (`numerical`): Late F equations to degree 12 leave 5 equations without a term at GU1 and 4 at GW1
 - R8532 (`symbolic`): The B-L breaking pair of T3 is a plane-growth direction; 3 to 5 orthogonal growth directions keep the residual symmetry of each solved point
 
-Quedan libres R8533–R8539.
+- R8533 (`symbolic`): All 592 Z3R x Z3 charge patterns of T3 that forbid u d d in W with top, bottom and u, d, e masses kept also forbid it in K; 8 of them forbid Q d L in W and K too
+- R8534 (`symbolic`): Over all 3^9 hidden lifts, only 8 of those patterns give a mass to every pair, none of them forbids Q d L, and D = 0 leaves 16 vev sets
+- R8535 (`symbolic`): In each of those 16 sets a cubic F equation a b (1 + plane pairs) = 0 switches off a field needed for the u and e masses, so Z3R x Z3 gives no vacuum unless the bracket vanishes at finite plane size
+
+Quedan libres R8536–R8539.
+
 
 ## Siguiente paso exacto
 
-Buscar una simetría que respeten W y K a la vez y que además no aligere un par d. En números enteros: recorrer los 592 patrones Z3 R × Z3 sin u d d y quedarse con los que también lo prohíben en K, con un bottom de grado 5 o menos y con masa de W de grado 5 o menos para todos los pares d. Si la lista sale vacía, la salida por simetría queda cerrada en T3 para estos primos, salvo ceros accidentales.
+Repetir con Z3 R × Z2 el mismo recorrido completo que cerró Z3 R × Z3. El script `t3_gh1_two.py` ya hace los pasos; falta el levantamiento módulo 2. Hay que recorrer los 256 patrones con todas las combinaciones del grupo oculto, no sólo los conjuntos guardados, y quedarse con los que den a todos los pares d una masa de W de grado 5 o menos con dos neutrinos encendidos. Si no sale ninguno, esta salida queda cerrada en T3 para simetrías de orden 2 y 3.
 
 ## Comprobaciones y archivos
 
-- Prueba: `pytest -o addopts="" agents/opus-5.5-high/scripts/t3_gh1_test.py`, 5 pruebas pasadas en 51 s. Cubre la simetría residual en dos de los 14 conjuntos, W neutro en orden 2, la parte abeliana de D y los permisos de u d d en GU1 y GW1, y la proporción con la masa de K. No cubre las fuerzas ni las ecuaciones tardías.
-- Scripts: `t3_gh1_rules.py` (simetrías y patrones), `t3_gh1_points.py` (puntos, ecuaciones tardías, planos), `t3_gh1_test.py`.
-- Datos: `data/t3_gh1_rules.json`, `data/t3_gh1_stored.json`, `data/t3_gh1_points.json` (puntos, acoplos y fuerzas).
-- El recuento Z3 R × Z3, el de los conjuntos guardados y el mínimo de 24 vevs salieron de scripts de trabajo que no están en el repositorio; los dos primeros resultados están en `t3_gh1_stored.json`.
+- Prueba: `pytest -o addopts="" agents/opus-5.5-high/scripts/t3_gh1_test.py`, 6 pruebas pasadas en 57 s. Cubre la simetría residual en dos de los 14 conjuntos, W neutro en orden 2, la parte abeliana de D y los permisos de u d d en GU1 y GW1, la proporción con la masa de K y el cierre de uno de los 16 conjuntos con dos simetrías de orden 3. No cubre las fuerzas ni las ecuaciones tardías.
+- Scripts: `t3_gh1_rules.py` (simetrías y patrones), `t3_gh1_two.py` (dos simetrías de orden 3, recorrido completo), `t3_gh1_points.py` (puntos, ecuaciones tardías, planos), `t3_gh1_test.py`.
+- Datos: `data/t3_gh1_rules.json`, `data/t3_gh1_two.json`, `data/t3_gh1_stored.json`, `data/t3_gh1_points.json` (puntos, acoplos y fuerzas).
+- El recuento de los conjuntos guardados y el mínimo de 24 vevs salieron de scripts de trabajo que no están en el repositorio. El primer resultado está en `t3_gh1_stored.json`.
 
 ## Línea del mapa
 
-T3-GH1: **descartado** como salida por simetría. Ninguna simetría de orden 2 o 3 prohíbe u d d en sus 14 conjuntos, y las que lo prohíben en otros conjuntos no dan un punto viable.
+T3-GH1: **descartado** como salida por simetría. Ninguna simetría de orden 2 o 3 prohíbe u d d en sus 14 conjuntos, dos de orden 3 no dejan vacío, y una de orden 3 con otra de orden 2 no ha dado un punto viable.

@@ -3,7 +3,7 @@ r"""The most extra pairs with mass on supports whose F equations can cancel amon
 
 Programme of controlled_sets_support.py with three more conditions, added as cuts:
   1. the first degree present in every F_j has two or more terms;
-  2. fields with an equation + COUNT (rank of the hidden U(1)) <= fields on;
+  2. fields with an equation + COUNT (rank of the hidden U(1); 0: worked out here) <= fields on;
   3. no group of equations with fewer independent ratios of terms (first degree + LEAD) than equations, unless the group has a small zero with its true invariants (Search.group, Search.solvable),
      and all the equations together have one with vevs below 0.35 (D left out).
 Run: python FILE LABELS.pkl CLASSES.pkl CLASS,CLASS,... K T TOP COUNT SECONDS LEAD OUT.jsonl [ALL]      ALL = 1: fields on >= COUNT + every field that W can reach at any degree (then the count holds to all degrees); ALL = 2: fields without a term to degree TOP must have none at any degree
@@ -15,12 +15,14 @@ import sys
 import time
 
 import controlled_sets_support as cs
+import numpy as np
 
 
 def main(labels, classes, which, k, t, top, count, seconds, lead, out, whole=0):
     with open(classes, "rb") as h:
         recs = pickle.load(h)
     s = cs.Search(labels, int(k))
+    count = int(count) or int(np.linalg.matrix_rank(s.ct.dq, tol=1e-7))
     s.strict, s.lead = False, int(lead)
     nm = [s.c.name[j] for j in s.ct.neu]
     for i in range(len(recs)) if which == "all" else map(int, which.split(",")):

@@ -1,0 +1,1195 @@
+{
+"note": "3D9BBDB6B447: d^k W / Lambda^(k-3) with g_st^(k-3) taken out, as m4_exact_coefficients.json; closed values of degree 6 not used (see relations4_exact.reject)",
+"rows": [
+{
+"F of": "53.0",
+"vevs": [
+"20.0",
+"48.1",
+"77.0",
+"111.1"
+],
+"degree": 5,
+"twist fields": 0,
+"r": -1.0,
+"error": 0.0,
+"how": "exact (closed form, 40 digits)"
+},
+{
+"F of": "32.0",
+"vevs": [
+"8.0",
+"9.0",
+"57.0",
+"67.0"
+],
+"degree": 5,
+"twist fields": 2,
+"r": 0.5612310241546865,
+"error": 0.0,
+"how": "exact (closed form, 40 digits)"
+},
+{
+"F of": "32.0",
+"vevs": [
+"24.0",
+"68.0",
+"69.0",
+"118.0"
+],
+"degree": 5,
+"twist fields": 4,
+"r": null,
+"error": null,
+"how": "not calculated: no convergent picture"
+},
+{
+"F of": "32.0",
+"vevs": [
+"57.0",
+"68.0",
+"69.0",
+"69.0"
+],
+"degree": 5,
+"twist fields": 4,
+"r": null,
+"error": null,
+"how": "not calculated: no convergent picture"
+},
+{
+"F of": "51.0",
+"vevs": [
+"40.0",
+"68.0",
+"69.0",
+"69.0"
+],
+"degree": 5,
+"twist fields": 4,
+"r": null,
+"error": null,
+"how": "not calculated: no convergent picture"
+},
+{
+"F of": "50.1",
+"vevs": [
+"42.0",
+"67.0",
+"68.0",
+"69.0"
+],
+"degree": 5,
+"twist fields": 4,
+"r": null,
+"error": null,
+"how": "not calculated: no convergent picture"
+},
+{
+"F of": "12.1",
+"vevs": [
+"0.2",
+"2.0",
+"26.0",
+"41.0",
+"74.1"
+],
+"degree": 6,
+"twist fields": 2,
+"r": 0.19149660122605672,
+"error": 0.008741703964162508,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "12.1",
+"vevs": [
+"0.2",
+"6.0",
+"33.2",
+"41.0",
+"82.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": 0.18974457422228305,
+"error": 0.04598345186355905,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "12.1",
+"vevs": [
+"0.2",
+"6.2",
+"33.0",
+"41.0",
+"82.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": -0.18974457422228302,
+"error": 0.045983451863559045,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "12.1",
+"vevs": [
+"0.2",
+"7.0",
+"33.0",
+"41.0",
+"81.2"
+],
+"degree": 6,
+"twist fields": 2,
+"r": -0.0569430747639639,
+"error": 0.0042454217148830235,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "12.1",
+"vevs": [
+"0.2",
+"7.0",
+"33.2",
+"41.0",
+"81.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": 0.0569430747639639,
+"error": 0.0042454217148830235,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "12.1",
+"vevs": [
+"0.2",
+"41.0",
+"67.0",
+"82.0",
+"100.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": -0.17218004644252072,
+"error": 0.020585664462160685,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "51.0",
+"vevs": [
+"0.2",
+"26.0",
+"41.0",
+"74.1",
+"113.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": 0.4703255721251378,
+"error": 0.013748283979472302,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "54.1",
+"vevs": [
+"0.2",
+"26.0",
+"41.0",
+"74.1",
+"108.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": 0.09033298812845166,
+"error": 0.009554427524840512,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "32.0",
+"vevs": [
+"0.2",
+"42.0",
+"48.1",
+"77.0",
+"111.1"
+],
+"degree": 6,
+"twist fields": 2,
+"r": 1.139161474036616,
+"error": 0.03498686701589103,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "11.0",
+"vevs": [
+"1.1",
+"6.0",
+"33.2",
+"41.0",
+"81.2"
+],
+"degree": 6,
+"twist fields": 2,
+"r": -0.11499281551095457,
+"error": 0.045704332982089285,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "11.0",
+"vevs": [
+"1.1",
+"6.2",
+"33.0",
+"41.0",
+"81.2"
+],
+"degree": 6,
+"twist fields": 2,
+"r": null,
+"error": 0.0,
+"how": "closed value, coefficient rule",
+"r not used": 2.745470463266203
+},
+{
+"F of": "11.0",
+"vevs": [
+"1.1",
+"6.2",
+"33.2",
+"41.0",
+"81.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": 0.05694307476396386,
+"error": 0.00424542171488302,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "11.2",
+"vevs": [
+"1.1",
+"6.0",
+"33.0",
+"41.0",
+"81.2"
+],
+"degree": 6,
+"twist fields": 2,
+"r": 0.05694307476396386,
+"error": 0.00424542171488302,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "11.2",
+"vevs": [
+"1.1",
+"6.0",
+"33.2",
+"41.0",
+"81.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": null,
+"error": 0.0,
+"how": "closed value, coefficient rule",
+"r not used": 2.7454704632662033
+},
+{
+"F of": "11.2",
+"vevs": [
+"1.1",
+"6.2",
+"33.0",
+"41.0",
+"81.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": -0.11499281551095455,
+"error": 0.04570433298208928,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "11.0",
+"vevs": [
+"1.1",
+"41.0",
+"67.0",
+"81.2",
+"100.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": 0.045260526720266724,
+"error": 0.011692485864500432,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "11.2",
+"vevs": [
+"1.1",
+"41.0",
+"67.0",
+"81.0",
+"100.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": -0.045260526720266724,
+"error": 0.011692485864500432,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "12.1",
+"vevs": [
+"2.0",
+"8.0",
+"33.0",
+"41.0",
+"81.2"
+],
+"degree": 6,
+"twist fields": 2,
+"r": 0.1488278939414489,
+"error": 0.00612889347119942,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "12.1",
+"vevs": [
+"2.0",
+"8.0",
+"33.2",
+"41.0",
+"81.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": -0.1488278939414489,
+"error": 0.00612889347119942,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "50.1",
+"vevs": [
+"2.0",
+"26.0",
+"41.0",
+"74.1",
+"113.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": 0.4703255721251378,
+"error": 0.013748283979472302,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "54.1",
+"vevs": [
+"2.0",
+"26.0",
+"41.0",
+"74.1",
+"110.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": 0.09033298812845166,
+"error": 0.009554427524840512,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "114.0",
+"vevs": [
+"6.2",
+"33.0",
+"41.0",
+"48.1",
+"81.2"
+],
+"degree": 6,
+"twist fields": 2,
+"r": null,
+"error": 0.0,
+"how": "closed value, coefficient rule",
+"r not used": -2.745470463266213
+},
+{
+"F of": "114.0",
+"vevs": [
+"6.2",
+"33.2",
+"41.0",
+"48.1",
+"81.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": 0.034422668639596,
+"error": 0.004492077563130522,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "114.0",
+"vevs": [
+"6.0",
+"33.2",
+"41.0",
+"48.1",
+"81.2"
+],
+"degree": 6,
+"twist fields": 2,
+"r": -0.014776277975174565,
+"error": 0.01950438343436705,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "114.4",
+"vevs": [
+"6.2",
+"33.0",
+"41.0",
+"48.1",
+"81.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": -0.014776277975174558,
+"error": 0.019504383434367042,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "114.4",
+"vevs": [
+"6.0",
+"33.0",
+"41.0",
+"48.1",
+"81.2"
+],
+"degree": 6,
+"twist fields": 2,
+"r": 0.034422668639596,
+"error": 0.004492077563130522,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "114.4",
+"vevs": [
+"6.0",
+"33.2",
+"41.0",
+"48.1",
+"81.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": null,
+"error": 0.0,
+"how": "closed value, coefficient rule",
+"r not used": -2.745470463266213
+},
+{
+"F of": "50.1",
+"vevs": [
+"6.2",
+"33.0",
+"41.0",
+"82.0",
+"113.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": -0.5192231647117008,
+"error": 0.040571700722825066,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "50.1",
+"vevs": [
+"6.0",
+"33.2",
+"41.0",
+"82.0",
+"113.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": 0.5192231647117007,
+"error": 0.04057170072282506,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "50.1",
+"vevs": [
+"6.2",
+"33.0",
+"41.0",
+"89.0",
+"108.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": null,
+"error": 0.0,
+"how": "closed value, coefficient rule",
+"r not used": -0.3535533905932737
+},
+{
+"F of": "50.1",
+"vevs": [
+"6.0",
+"33.2",
+"41.0",
+"89.0",
+"108.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": null,
+"error": 0.0,
+"how": "closed value, coefficient rule",
+"r not used": 0.3535533905932737
+},
+{
+"F of": "51.0",
+"vevs": [
+"6.2",
+"33.0",
+"41.0",
+"89.0",
+"110.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": null,
+"error": null,
+"how": "not calculated: no convergent picture"
+},
+{
+"F of": "51.0",
+"vevs": [
+"6.0",
+"33.2",
+"41.0",
+"89.0",
+"110.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": null,
+"error": null,
+"how": "not calculated: no convergent picture"
+},
+{
+"F of": "50.1",
+"vevs": [
+"7.0",
+"33.0",
+"41.0",
+"81.2",
+"113.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": -0.14882789394144894,
+"error": 0.006128893471199421,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "50.1",
+"vevs": [
+"7.0",
+"33.2",
+"41.0",
+"81.0",
+"113.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": 0.1488278939414489,
+"error": 0.00612889347119942,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "51.0",
+"vevs": [
+"8.0",
+"33.0",
+"41.0",
+"81.2",
+"113.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": 0.2801924746970395,
+"error": 0.03753086692806816,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "51.0",
+"vevs": [
+"8.0",
+"33.2",
+"41.0",
+"81.0",
+"113.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": -0.2801924746970395,
+"error": 0.03753086692806816,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "51.0",
+"vevs": [
+"24.0",
+"33.0",
+"41.0",
+"81.2",
+"89.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": -0.022518841702713618,
+"error": 0.01147329695305151,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "51.0",
+"vevs": [
+"24.0",
+"33.2",
+"41.0",
+"81.0",
+"89.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": 0.02251884170271362,
+"error": 0.011473296953051512,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "54.1",
+"vevs": [
+"24.0",
+"41.0",
+"42.0",
+"103.0",
+"104.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": 0.3406401382316793,
+"error": 0.013276595338642458,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "53.0",
+"vevs": [
+"24.0",
+"68.0",
+"104.0",
+"111.1",
+"118.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": null,
+"error": 0.0,
+"how": "closed value, coefficient rule",
+"r not used": -0.3535533905932737
+},
+{
+"F of": "114.0",
+"vevs": [
+"33.2",
+"41.0",
+"74.1",
+"81.0",
+"102.2"
+],
+"degree": 6,
+"twist fields": 2,
+"r": 0.05694307476396389,
+"error": 0.004245421714883023,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "114.0",
+"vevs": [
+"33.2",
+"41.0",
+"74.1",
+"81.2",
+"102.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": -0.19418956547447966,
+"error": 0.011434677598689805,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "114.0",
+"vevs": [
+"33.0",
+"41.0",
+"74.1",
+"81.2",
+"102.2"
+],
+"degree": 6,
+"twist fields": 2,
+"r": 0.14882789394144888,
+"error": 0.006128893471199418,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "114.4",
+"vevs": [
+"33.2",
+"41.0",
+"74.1",
+"81.0",
+"102.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": 0.14882789394144888,
+"error": 0.006128893471199418,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "114.4",
+"vevs": [
+"33.0",
+"41.0",
+"74.1",
+"81.0",
+"102.2"
+],
+"degree": 6,
+"twist fields": 2,
+"r": -0.19418956547447966,
+"error": 0.011434677598689805,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "114.4",
+"vevs": [
+"33.0",
+"41.0",
+"74.1",
+"81.2",
+"102.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": 0.05694307476396389,
+"error": 0.004245421714883023,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "73.1",
+"vevs": [
+"40.0",
+"59.1",
+"67.0",
+"101.0",
+"102.2"
+],
+"degree": 6,
+"twist fields": 2,
+"r": null,
+"error": 0.0,
+"how": "closed value, coefficient rule",
+"r not used": -0.5612310241546864
+},
+{
+"F of": "73.1",
+"vevs": [
+"40.0",
+"59.1",
+"67.0",
+"101.2",
+"102.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": null,
+"error": 0.0,
+"how": "closed value, coefficient rule",
+"r not used": -0.5612310241546864
+},
+{
+"F of": "114.0",
+"vevs": [
+"41.0",
+"48.1",
+"67.0",
+"81.2",
+"100.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": -0.04526052672026667,
+"error": 0.011692485864500418,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "114.4",
+"vevs": [
+"41.0",
+"48.1",
+"67.0",
+"81.0",
+"100.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": 0.04526052672026667,
+"error": 0.011692485864500418,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "50.1",
+"vevs": [
+"41.0",
+"67.0",
+"81.0",
+"101.2",
+"108.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": null,
+"error": null,
+"how": "not calculated: no convergent picture"
+},
+{
+"F of": "50.1",
+"vevs": [
+"41.0",
+"67.0",
+"81.2",
+"101.0",
+"108.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": null,
+"error": null,
+"how": "not calculated: no convergent picture"
+},
+{
+"F of": "50.1",
+"vevs": [
+"41.0",
+"67.0",
+"82.0",
+"100.0",
+"113.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": -0.2624705783226568,
+"error": 0.04171716212045099,
+"how": "integral, Monte Carlo"
+},
+{
+"F of": "50.1",
+"vevs": [
+"41.0",
+"67.0",
+"89.0",
+"100.0",
+"108.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": null,
+"error": null,
+"how": "not calculated: no convergent picture"
+},
+{
+"F of": "51.0",
+"vevs": [
+"41.0",
+"67.0",
+"81.0",
+"101.2",
+"110.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": null,
+"error": 0.0,
+"how": "closed value, coefficient rule",
+"r not used": -0.3535533905932737
+},
+{
+"F of": "51.0",
+"vevs": [
+"41.0",
+"67.0",
+"81.2",
+"101.0",
+"110.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": null,
+"error": 0.0,
+"how": "closed value, coefficient rule",
+"r not used": -0.3535533905932737
+},
+{
+"F of": "51.0",
+"vevs": [
+"41.0",
+"67.0",
+"89.0",
+"100.0",
+"110.0"
+],
+"degree": 6,
+"twist fields": 2,
+"r": null,
+"error": null,
+"how": "not calculated: no convergent picture"
+},
+{
+"F of": "32.0",
+"vevs": [
+"6.2",
+"33.0",
+"41.0",
+"110.0",
+"118.0"
+],
+"degree": 6,
+"twist fields": 4,
+"r": null,
+"error": null,
+"how": "not calculated: no convergent picture"
+},
+{
+"F of": "32.0",
+"vevs": [
+"6.0",
+"33.2",
+"41.0",
+"110.0",
+"118.0"
+],
+"degree": 6,
+"twist fields": 4,
+"r": null,
+"error": null,
+"how": "not calculated: no convergent picture"
+},
+{
+"F of": "32.0",
+"vevs": [
+"8.0",
+"33.0",
+"68.0",
+"69.0",
+"102.2"
+],
+"degree": 6,
+"twist fields": 4,
+"r": null,
+"error": null,
+"how": "not calculated: no convergent picture"
+},
+{
+"F of": "32.0",
+"vevs": [
+"8.0",
+"33.2",
+"68.0",
+"69.0",
+"102.0"
+],
+"degree": 6,
+"twist fields": 4,
+"r": null,
+"error": null,
+"how": "not calculated: no convergent picture"
+},
+{
+"F of": "32.0",
+"vevs": [
+"24.0",
+"33.0",
+"41.0",
+"81.2",
+"118.0"
+],
+"degree": 6,
+"twist fields": 4,
+"r": null,
+"error": null,
+"how": "not calculated: no convergent picture"
+},
+{
+"F of": "32.0",
+"vevs": [
+"24.0",
+"33.2",
+"41.0",
+"81.0",
+"118.0"
+],
+"degree": 6,
+"twist fields": 4,
+"r": null,
+"error": null,
+"how": "not calculated: no convergent picture"
+},
+{
+"F of": "32.0",
+"vevs": [
+"33.2",
+"37.0",
+"41.0",
+"102.0",
+"110.0"
+],
+"degree": 6,
+"twist fields": 4,
+"r": null,
+"error": null,
+"how": "not calculated: no convergent picture"
+},
+{
+"F of": "32.0",
+"vevs": [
+"33.0",
+"37.0",
+"41.0",
+"102.2",
+"110.0"
+],
+"degree": 6,
+"twist fields": 4,
+"r": null,
+"error": null,
+"how": "not calculated: no convergent picture"
+},
+{
+"F of": "32.0",
+"vevs": [
+"33.2",
+"41.0",
+"57.0",
+"69.0",
+"81.0"
+],
+"degree": 6,
+"twist fields": 4,
+"r": null,
+"error": null,
+"how": "not calculated: no convergent picture"
+},
+{
+"F of": "32.0",
+"vevs": [
+"33.0",
+"41.0",
+"57.0",
+"69.0",
+"81.2"
+],
+"degree": 6,
+"twist fields": 4,
+"r": null,
+"error": null,
+"how": "not calculated: no convergent picture"
+},
+{
+"F of": "32.0",
+"vevs": [
+"41.0",
+"67.0",
+"100.0",
+"110.0",
+"118.0"
+],
+"degree": 6,
+"twist fields": 4,
+"r": null,
+"error": null,
+"how": "not calculated: no convergent picture"
+},
+{
+"F of": "51.0",
+"vevs": [
+"33.2",
+"40.0",
+"41.0",
+"69.0",
+"81.0"
+],
+"degree": 6,
+"twist fields": 4,
+"r": null,
+"error": null,
+"how": "not calculated: no convergent picture"
+},
+{
+"F of": "51.0",
+"vevs": [
+"33.0",
+"40.0",
+"41.0",
+"69.0",
+"81.2"
+],
+"degree": 6,
+"twist fields": 4,
+"r": null,
+"error": null,
+"how": "not calculated: no convergent picture"
+},
+{
+"F of": "50.1",
+"vevs": [
+"33.2",
+"41.0",
+"42.0",
+"67.0",
+"81.0"
+],
+"degree": 6,
+"twist fields": 4,
+"r": null,
+"error": null,
+"how": "not calculated: no convergent picture"
+},
+{
+"F of": "50.1",
+"vevs": [
+"33.0",
+"41.0",
+"42.0",
+"67.0",
+"81.2"
+],
+"degree": 6,
+"twist fields": 4,
+"r": null,
+"error": null,
+"how": "not calculated: no convergent picture"
+}
+]
+}

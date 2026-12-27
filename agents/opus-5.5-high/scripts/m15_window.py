@@ -252,6 +252,8 @@ class Joint:
             t, u = np.log(self.families), {k: np.log(np.maximum(m[k], 1e-30)) for k in ("up", "down", "lepton")}
             r = [t - abs(v - w) for v, w in zip([u["up"][1] - u["up"][0], u["up"][2] - u["up"][0], u["down"][1] - u["down"][0], u["down"][2] - u["down"][0], u["lepton"][1] - u["lepton"][0], u["lepton"][2] - u["lepton"][0], u["down"][0] - u["lepton"][0]], np.log(RATIOS), strict=True)]
         top = [np.log(m["up"][0] / 0.4)] if self.top else []
+        if self.top == 2:                                                      # tan beta near 2, as the Higgs mass asks at m_S of 1e6 GeV or more: y_b and y_tau below 0.03
+            top += [np.log(0.03 / m["down"][0]), np.log(0.03 / m["lepton"][0])]
         if self.dress is not None:                                             # neutral products (dressings) in all below DRESS_MAX: the series of every equation is led by its first terms
             top.append(5 * np.log(self.dress_max) - 5 * np.log(np.exp(self.dress @ y[: self.n] + self.dress.sum(1) * np.log(GST * mv.LAM)).sum()))
         ms = self.free[1] if self.free else self.ms                            # every heavy pair above MARGIN x the m_S of the last fit

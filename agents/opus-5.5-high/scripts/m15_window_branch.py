@@ -5,9 +5,9 @@ On the 42 vevs of relations-3, 17 of the 28 equations start only at degree 13 to
 size of the late terms over the first coefficient.  W here: every term to DEG, plus, for every equation and every mass, the largest terms of any degree at the point (whole numbers, m15_window_tropical.product), renewed until
 no new one comes within a factor e^NEAR of the largest: all 28 equations are closed with their leading terms.
 start   three stored zeros -> complete zeros                                   -> OUT.pkl
-walk    from a zero of OUT.pkl along the zeros: least miss of the forces with p -> nu K+, e+ pi0 above the limits, dressings below DRESS (and y_t above 0.4, families within a factor FAM of the measured ratios if FAM > 0)
+walk    from a zero of OUT.pkl along the zeros: least miss of the forces with p -> nu K+, e+ pi0 above the limits, dressings below DRESS (and y_t above 0.4 with TOP 1, also y_b and y_tau below 0.03 with TOP 2, families within a factor FAM of the measured ratios if FAM > 0)
 Run: python FILE start LABELS.pkl OUT.pkl SEED DEG [ROOF] [DRESS]
-     python FILE walk LABELS.pkl IN.pkl I OUT.pkl SEED DEG M_S|LOW-HIGH ROOF DRESS SECONDS [TOP 0/1] [FAM] [RANDOM] [CONTROL] [SLACK]
+     python FILE walk LABELS.pkl IN.pkl I OUT.pkl SEED DEG M_S|LOW-HIGH ROOF DRESS SECONDS [TOP 0/1/2] [FAM] [RANDOM] [CONTROL] [SLACK]
 """
 
 import json
@@ -201,7 +201,7 @@ def start(labels, out, seed, degree, roof="0.45", dress="9"):
 def walk(labels, inp, i, out, seed, degree, ms, roof, dress, seconds, top="0", fam="0", rs="1", wc="0", slack="0"):
     t0 = time.time()
     y, rec, *o = pickle.load(open(inp, "rb"))[int(i)]
-    b = Branch(labels, int(degree), int(seed), 1e5 if "-" in ms else float(ms), float(roof), float(dress), top == "1", float(fam))
+    b = Branch(labels, int(degree), int(seed), 1e5 if "-" in ms else float(ms), float(roof), float(dress), int(top), float(fam))
     if "-" in ms:
         b.J.free = tuple(map(float, ms.split("-")))                           # m_S chosen by the fit inside an interval, written 1e4-1e9
     b.deep = b.J.deep = not (len(o) > 1 and o[1] is False)

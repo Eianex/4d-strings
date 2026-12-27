@@ -73,6 +73,13 @@ def main(defs, cache, found, out, tmp, keys=""):
         if not xs or f["key"] in done or keys and f["key"] not in keys.split(","):
             continue
         t0, r = time.time(), cs[f["key"]]
+        if not r["hidden"]:                                                 # no hidden step: the linear programme of the charges was already the whole of D = 0
+            q = np.array(r["q"], float)
+            rows = [{"from K": x["from K"], "mu from K": x["mu from K"], "x": x["x"], "classes": x["classes Q u d L e Hu Hd"], "least D^2": 0.0, "D": x["D"], "zero": x["vevs"], "class t": x["class t"], "free": len(x["vevs"]) - int(np.linalg.matrix_rank(q[x["vevs"]]))} for x in xs]
+            with open(out, "a") as h:
+                h.write(json.dumps({"key": f["key"], "no hidden step": True, "kept": rows}) + "\n")
+            print(f["key"], "no hidden step", dict(Counter(z["free"] - len(z["class t"]) for z in rows)), flush=True)
+            continue
         ct = load(defs, f["key"], tmp)
         assert [tuple(c) for c in r["comp"]] == ct.m.c.comp
         neu, co, div = [int(j) for j in ct.neu], np.array(r["co"]), r["div"]

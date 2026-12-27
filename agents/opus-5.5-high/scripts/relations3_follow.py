@@ -122,9 +122,9 @@ def masses(cache, found, out, km, each, keys=""):
                 free = len(x["vevs"]) - int(np.linalg.matrix_rank(q[x["vevs"]]))
                 seen.setdefault(k, []).append((len(x["class t"]) - free, free, x))
         need = pairs(r)
-        for k, xs in seen.items():
+        for xs in seen.values():
             xs.sort(key=lambda z: z[0])
-            for ex, free, x in xs[: int(each)]:
+            for _, free, x in xs[: int(each)]:
                 s = structure(r, x["vevs"], x["class t"], int(km))
                 left = {}
                 for t, m in s["mass"].items():

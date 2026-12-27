@@ -8,7 +8,7 @@ count   equations with a term <= fields on - broken charges;
 D       charges with the anomalous term; every hidden generator is tested afterwards by least squares (relations3_hidden.dterms);
 masses  every pair that must weigh has an entry fed by a product of at most KM vevs of the set (matching), tested afterwards; a failure becomes a cut on the largest set that fails.
 Objective: as many vevs on as possible.
-Run: python FILE DEFS.json CACHE.jsonl HIDDEN.jsonl OUT.jsonl SCRATCH KEY 'PATTERN' FIRST NUMBER KM TOP GAP SECONDS [FREE]      FREE: least number of free directions left over (default 0)
+Run: python FILE DEFS.json CACHE.jsonl HIDDEN.jsonl OUT.jsonl SCRATCH KEY 'PATTERN' FIRST NUMBER KM TOP GAP SECONDS [FREE] [few] [OFF,OFF]      FREE: least number of free directions left over (default 0); few: as few vevs as possible; OFF: fields kept off
 """
 
 import itertools
@@ -58,7 +58,7 @@ class Sets:
         """A product stays alone or not by its support: of nested supports of the same degree both are kept; equal supports once."""
         return dict(sorted(ms.items(), key=lambda z: (z[1], z[0])))
 
-    def solve(self, seconds, free=0):
+    def solve(self, seconds, free=0, few=False):
         n, rows, var = self.n, [], 2 * self.n
         y, z = {}, {}
         for j, ms in self.mon.items():
@@ -87,8 +87,10 @@ class Sets:
         integ = np.ones(var)
         integ[n : 2 * n] = 0
         c = np.zeros(var)
-        c[:n] = -1
-        s = milp(c, constraints=LinearConstraint(A, [a for _, a, _ in rows], [b for *_, b in rows]), integrality=integ, bounds=Bounds(0, 1), options={"time_limit": seconds, "mip_rel_gap": 0.01})
+        c[:n] = 1 if few else -1
+        hi = np.ones(var)
+        hi[getattr(self, "cuts0", [])] = 0
+        s = milp(c, constraints=LinearConstraint(A, [a for _, a, _ in rows], [b for *_, b in rows]), integrality=integ, bounds=Bounds(0, hi), options={"time_limit": seconds, "mip_rel_gap": 0.01})
         self.status = s.status
         return None if s.x is None else [i for i in range(n) if s.x[i] > 0.5]
 
@@ -130,10 +132,10 @@ class Sets:
                 m = sorted([*m, int(i)])
         self.cuts.append([i for i in range(self.n) if i not in m])
 
-    def search(self, seconds, free=0, log=True):
+    def search(self, seconds, free=0, few=False):
         t0, tally = time.time(), {"mass": 0, "D": 0, "term": 0}
         while time.time() - t0 < seconds:
-            on = self.solve(max(5, seconds - time.time() + t0), free)
+            on = self.solve(max(5, seconds - time.time() + t0), free, few)
             if on is None:
                 return ("none" if self.status == 2 else "time"), tally, None
             new = 0
@@ -160,7 +162,7 @@ class Sets:
         return "time", tally, None
 
 
-def main(defs, cache, hidden, out, tmp, key, pattern, first, number, km, top, gap, seconds, free=0):
+def main(defs, cache, hidden, out, tmp, key, pattern, first, number, km, top, gap, seconds, free=0, few="", off=""):
     r = next(x for x in map(json.loads, open(cache)) if x["key"] == key)
     h = next(x for x in map(json.loads, open(hidden)) if x["key"] == key)
     ct = load(defs, key, tmp)
@@ -171,7 +173,8 @@ def main(defs, cache, hidden, out, tmp, key, pattern, first, number, km, top, ga
     for i, x in itertools.islice(enumerate(seen), int(first), int(first) + int(number)):
         t0 = time.time()
         s = Sets(ct, f"{tmp}/L_{key}.pkl", r, x, int(km), int(top), int(gap))
-        res, tally, on = s.search(float(seconds), int(free))
+        s.cuts0 = [x["zero"].index(ct.m.c.name.index(z)) for z in off.split(",") if z]
+        res, tally, on = s.search(float(seconds), int(free), bool(few))
         rec = {"key": key, "from K": x["from K"], "mu from K": x["mu from K"], "classes": x["classes"], "x": x["x"], "set": i, "of": len(seen), "class 0": len(x["zero"]), "class t": len(x["class t"]), "KM": int(km), "TOP": int(top), "GAP": int(gap), "result": res, "cuts": tally, "programmes": s.solved}
         if on:
             act = {j: min(k for q, k in m.items() if set(q) <= set(on)) for j, m in s.mon.items() if any(set(q) <= set(on) for q in m)}

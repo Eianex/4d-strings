@@ -21,7 +21,7 @@ import controlled_sets_classes as cc
 import m1_m4_score as sc
 import numpy as np
 import scipy.sparse as sp
-from generic_count_lib import Model
+from generic_count_lib import Model, reduce
 from generic_count_sets import Count
 from scipy.optimize import Bounds, LinearConstraint, least_squares, milp
 
@@ -34,6 +34,7 @@ class Search:
         self.tb = cc.Tables(self.ct, most)
         self.c, self.most, self.need = self.tb.c, most, need or {}
         self.memo, self.solved = {}, {}
+        self.deep, self.high, self.doubt = False, [], 0           # DEEP: no field may be fed above the degree listed only; HIGH: the products forbidden for it
         self.least = 0                                            # least number of fields on
         self.lead = 99                                            # degrees above the first one of each equation whose terms count in group()
         self.strict = True                                        # the H_u of the top gets no mass entry at all; False: it may share one with another H of its class
@@ -69,6 +70,7 @@ class Search:
         s = cc.bits(self.on)
         self.mass = {k: (n, m, e, {ij: [z for z in v if not (z[1] & ~s)] for ij, v in t.items()}) for k, (n, m, e, t) in self.tb.mass.items()}
         self.tops = rec["tops"]
+        self.high = []
         self.cuts = []                                            # (fields of a group of dependent equations, products that would free it)
 
     def solvable(self, g, full, extra=2, bound=0.35, draws=3, starts=8):
@@ -127,6 +129,8 @@ class Search:
             return np.bincount([on[i] for i in r], minlength=len(on)).astype(float)
 
         js = sorted(j for j in full if full[j])
+        if not js:
+            return None
         near = {j: min(d for d, _ in full[j]) + self.lead for j in js}   # only the terms of the first degrees of each equation count
         full = {j: [z for z in full[j] if z[0] <= near[j]] for j in js}
         sp_ = {j: np.array([vec(r) for _, r in full[j]]) for j in js}
@@ -211,6 +215,9 @@ class Search:
                 if all(j in has for j in g):
                     ps = [r for r in out if not dead or dead.isdisjoint(r)]
                     rows.append(([*((pv(r), 1) for r in ps), *((has[j], -1) for j in g)], 1 - len(g), np.inf))
+        for r in self.high:
+            if not dead or dead.isdisjoint(r):
+                rows.append(([(at[i], 1) for i in set(r)], -np.inf, len(set(r)) - 1))
         edges = []
         for k, (_, _, _, e) in self.mass.items():
             for (i, j), v in e.items():
@@ -294,6 +301,29 @@ class Search:
                 got.setdefault(e[0], []).append(e[3])
         return [on[i] for i in range(n) if s.x[i] > 0.5], s.x[n : 2 * n] * t2, got, (float(s.fun), float(s.mip_dual_bound))
 
+    def never(self, s, full, most=60):
+        """Products of any degree that feed a field without a term to the degree listed (least number of vevs, by whole numbers from the charges and the rotations of the planes): they are forbidden as a whole."""
+        m, c, on = self.ct.m, self.c, self.ct.neu[np.array(s)]
+        b, out = m.lattice(on), []
+        mod, n = np.array(m.mod), len(on)
+        k = np.flatnonzero(mod > 0)
+        a = np.zeros((len(mod) + 3, n + len(k)))
+        a[: len(mod), :n] = np.array(m.x[on]).T
+        a[k, n + np.arange(len(k))] = mod[k]
+        a[len(mod) :, :n] = c.r[on].T
+        for j in self.f:
+            if j in full or reduce(b, m.x[j]) != reduce(b, m.t):
+                continue
+            r, top = (m.t - m.x[j]).astype(float), -6 - c.r[j]
+            z = milp(np.r_[np.ones(n), np.zeros(len(k))], constraints=LinearConstraint(a, np.r_[r, np.full(3, -np.inf)], np.r_[r, top]), integrality=np.ones(n + len(k)),
+                     bounds=Bounds(np.r_[np.zeros(n), np.full(len(k), -1e4)], np.r_[np.full(n, most), np.full(len(k), 1e4)]), options={"time_limit": 20})
+            if z.x is not None:
+                v = np.rint(z.x[:n]).astype(int)
+                out.append((j, tuple(int(i) for i in np.repeat(s, v)), int(v.sum()) + 1))
+            elif z.status != 2:
+                self.doubt += 1
+        return out
+
     def of(self, j, top):
         """Every product of the class in F_j to degree TOP."""
         return [(k + 1, r) for k in range(2, min(top, 8)) for r in self.products(j, k, self.on)]
@@ -345,6 +375,13 @@ class Search:
                     for d, q in full[j]:
                         self.eq.setdefault((j, q), d)
                 continue
+            if not bad and self.deep:
+                far = self.never(r[0], full)
+                if far:
+                    self.high += [q for _, q, _ in far]
+                    if log:
+                        print("      fed later", sorted(d for _, _, d in far), "pairs", sum(map(len, r[2].values())), "on", len(r[0]), f"{time.time() - t0:.0f} s", flush=True)
+                    continue
             if not bad:
                 return "found", (*r, full), k
             for j, q, d in bad:

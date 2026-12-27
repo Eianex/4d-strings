@@ -1,5 +1,7 @@
 # ORIGIN: ¿sale D = 4 de la materia observada?
 
+> **Nota de la integración 26 (27 de diciembre de 2026).** Registrado como R8220 a R8230. **Sin revisar: la comprobación independiente está en marcha.** R8226 se ha registrado como `heuristic` y no como `literature`, porque no se ha abierto ninguna referencia.
+
 `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs R8220 a R8230, solo propuestas. Un autor, sin revisar.
 
 ## Resultado

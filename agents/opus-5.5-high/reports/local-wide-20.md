@@ -1,5 +1,7 @@
 # El caso 20 de la clase A₂³: cierre
 
+> **Nota de la integración 26 (27 de diciembre de 2026).** C20-D627C772 se llama M13 en los textos.
+
 `opus-5.5-high`, tarea wide-20, 2026-12-25 y 2026-12-27. **Cerrada antes de tiempo** por el cambio de prioridades del 27 de diciembre: la muestra se paró a los 26 minutos de los 75 previstos. IDs R7876 a R7885, solo propuestas.
 
 Palabras que se usan. *Pareja de más*: un par de partículas con cargas opuestas que el Modelo Estándar no tiene. *Ventana de fuerzas*: a un lazo y sin umbrales, las tres fuerzas encajan con un fallo de 0,5 o menos en 1/α si cada pareja de más pesa entre 0,01 y 1 veces la escala de cuerda. *S*: cuenta de las parejas que ayudan a las fuerzas (2 por cada Q, 1 por octeto, triplete débil o sextete de carga 1/3). *Z₃ protectora*: simetría de orden 3 que quita los términos peligrosos del protón. *D = 0*: una de las dos condiciones de un vacío supersimétrico; la otra, F = 0, no se mira aquí.

@@ -1,5 +1,9 @@
 # ¿Hay una relación obligada entre las masas, el protón y la unificación?
 
+> **Corrección de Astra (27 de diciembre de 2026), aplicada en la integración 26.** El punto de B565D9970A05 (M3), clase 23, y su primera pareja de valores solo se reproducen con la regla vieja del espín oculto (`RULE_I=shortcut`). Hasta grado 8, a su W le faltan 74 monomios, 30 de ellos con un solo campo apagado, y dos términos nuevos de grado 7 tienen coeficientes opuestos en F66 y F67. Al añadirlos, V pasa de 2,3·10⁻³² a 1,05·10⁻¹⁰. **Así que los 298 pasos no son vacíos del modelo corregido, y no está establecido que J1 y J2 cambien a lo largo de vacíos suyos.** La proyección que respeta la raíz rota actúa en la prueba de neutralidad, no en el paseo. Donde este informe diga «no son constantes» o dé el fallo de −13,3, léase con ese límite (R8250, R8251). Visto al integrar: el punto de M1 es el de R7326, que tampoco es un cero con los coeficientes exactos (R7610). E1, E2 y todo lo que solo usa cargas no cambian. La cuestión de J1 y J2 la lleva Astra.
+>
+> **Antecedentes.** La regla módulo 3 con las parejas extra ya estaba en R7420, además de lo citado en la sección 7. No se afirma originalidad: falta la revisión independiente. Las 42 146 comprobaciones son elecciones del Higgs ligero en conjuntos de campos de tres contenidos, no universos independientes.
+
 Tarea `relations` (y cierre de `m2-exact`), `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs propuestos R8240 a R8252 y R8210 a R8213; solo propuestas.
 
 # Resultado

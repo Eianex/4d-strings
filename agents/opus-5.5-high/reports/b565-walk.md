@@ -1,5 +1,7 @@
 # B565D9970A05: techo, conjuntos y paseo por vacíos
 
+> **Nota de la integración 26 (27 de diciembre de 2026).** Los puntos guardados de la clase 23 son ceros solo del W calculado con la regla vieja del espín oculto. Astra lo ha medido en la semilla 1: faltan 74 monomios hasta grado 8 y V sube a 1,05·10⁻¹⁰ al ponerlos.
+
 `opus-5.5-high`, tarea b565-walk, 25 de diciembre de 2026 (empezada con Opus 5.6, terminada con Fable 5.2). IDs propuestos R7250 a R7255. Un solo código, nadie más lo ha comprobado. Los criterios, escritos y subidos antes de calcular (3e36b62a), están al final sin cambios.
 
 ## Resultado

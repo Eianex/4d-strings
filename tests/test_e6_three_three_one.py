@@ -4018,3 +4018,50 @@ def test_r8130_r8179_stored_data_of_integration_25(capsys):
     assert (s1["conditions"], s1["rank on S"], len(s1["point"])) == (8, 8, 83)
     assert float(s1["V"]) < 1e-90 and s1["all pairs in K"]
     capsys.readouterr()
+
+
+def test_r7876_r8276_stored_data_of_integration_26(capsys):
+    """Seven branches: stored numbers; D = 4 table, identities, M14 zero, T3 cubics again."""
+    import inspect
+    from collections import Counter
+
+    _program()
+    import controlled_sets_test
+    import origin_test
+    import relations_test
+    import t3_proton_test
+
+    # the targeted tests of the branches, about ten seconds in all
+    for tests in (origin_test, controlled_sets_test, t3_proton_test):
+        for name, check in vars(tests).items():
+            if name.startswith("test_") and not inspect.signature(check).parameters:
+                check()
+    relations_test.main()
+    # old-checks: the 72 stored sets with one eaten pair for each broken vector and its conjugate
+    old = _stored("old_checks")
+    read = old["stored sets of R7370 re-read with one eaten pair per vector and conjugate"]
+    assert len(read) == 72
+    lost = {k for k, r in read.items() if r["fails"]}
+    assert lost == {"52", "64", "77", "51F24FDA066A", "BD376B8C326D"}
+    # relations: choices of a light Higgs pair on sets of fields, not independent universes
+    sets = _stored("relations_tables")["sets"]
+    assert {k: r["choices"] for k, r in sets.items()} == {"M1": 32877, "M2": 6846, "M4": 2423}
+    assert all(not any(r["false"]) for r in sets.values())
+    # wide2b and wide-20: spectra, forces window, protecting Z3
+    wide = _stored("wide2b").values()
+    assert Counter(r["class"] for r in wide) == {"b": 35, "a": 9, None: 3}
+    assert all(r["spectrum"] == "holds" and r["states that differ"] == 0 for r in wide)
+    assert not any(r["window miss"] <= 0.5 for r in wide if r["class"] == "a")
+    window = _stored("forces_window").values()
+    inside = [r for r in window if r["miss"] <= 0.5]
+    assert (len(window), len(inside), min(r["S"] for r in inside)) == (459, 105, 5)
+    models = {r["key"]: r for r in _stored("wide20")["models"]}
+    m13 = models["C20-D627C772"]
+    assert (len(models), m13["P"], m13["S"]) == (66, 18, 5) and m13["miss"] < 0.24
+    assert m13["Z3 with D = 0 and top (name, net, characters)"]
+    assert len(_stored_lines("wide20_exact.jsonl")) == 233
+    # T3: proton-safe sets, none with good forces at one common scale
+    safe = _stored("t3_proton_sets")["sets"]
+    assert (len(safe), sum(r["blocked"] for r in safe)) == (224, 99)
+    assert min(r["forces"][0] for r in safe) > 1
+    capsys.readouterr()

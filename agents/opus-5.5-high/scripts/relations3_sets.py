@@ -8,7 +8,7 @@ count   equations with a term <= fields on - broken charges;
 D       charges with the anomalous term; every hidden generator is tested afterwards by least squares (relations3_hidden.dterms);
 masses  every pair that must weigh has an entry fed by a product of at most KM vevs of the set (matching), tested afterwards; a failure becomes a cut on the largest set that fails.
 Objective: as many vevs on as possible.
-Run: python FILE DEFS.json CACHE.jsonl HIDDEN.jsonl OUT.jsonl SCRATCH KEY 'PATTERN' FIRST NUMBER KM TOP GAP SECONDS [FREE] [few] [OFF,OFF]      FREE: least number of free directions left over (default 0); few: as few vevs as possible; OFF: fields kept off
+Run: python FILE DEFS.json CACHE.jsonl HIDDEN.jsonl OUT.jsonl SCRATCH KEY 'PATTERN' FIRST NUMBER KM TOP GAP SECONDS [FREE] [few] [OFF,OFF]      FREE: least number of free directions left over (default 0); few: as few vevs as possible; OFF: fields kept off, or NAME<0.02 for a vev kept below a size
 """
 
 import itertools
@@ -90,6 +90,8 @@ class Sets:
         c[:n] = 1 if few else -1
         hi = np.ones(var)
         hi[getattr(self, "cuts0", [])] = 0
+        for i, v in getattr(self, "small", {}).items():
+            hi[n + i] = v
         s = milp(c, constraints=LinearConstraint(A, [a for _, a, _ in rows], [b for *_, b in rows]), integrality=integ, bounds=Bounds(0, hi), options={"time_limit": seconds, "mip_rel_gap": 0.01})
         self.status = s.status
         return None if s.x is None else [i for i in range(n) if s.x[i] > 0.5]
@@ -173,7 +175,8 @@ def main(defs, cache, hidden, out, tmp, key, pattern, first, number, km, top, ga
     for i, x in itertools.islice(enumerate(seen), int(first), int(first) + int(number)):
         t0 = time.time()
         s = Sets(ct, f"{tmp}/L_{key}.pkl", r, x, int(km), int(top), int(gap))
-        s.cuts0 = [x["zero"].index(ct.m.c.name.index(z)) for z in off.split(",") if z]
+        s.cuts0 = [x["zero"].index(ct.m.c.name.index(z)) for z in off.split(",") if z and "<" not in z]
+        s.small = {x["zero"].index(ct.m.c.name.index(z.split("<")[0])): float(z.split("<")[1]) ** 2 for z in off.split(",") if "<" in z}
         res, tally, on = s.search(float(seconds), int(free), bool(few))
         rec = {"key": key, "from K": x["from K"], "mu from K": x["mu from K"], "classes": x["classes"], "x": x["x"], "set": i, "of": len(seen), "class 0": len(x["zero"]), "class t": len(x["class t"]), "KM": int(km), "TOP": int(top), "GAP": int(gap), "result": res, "cuts": tally, "programmes": s.solved}
         if on:

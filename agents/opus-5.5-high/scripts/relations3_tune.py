@@ -3,7 +3,7 @@ r"""From a zero of F and D, along the zeros, towards vevs whose pair masses make
 
 The free directions of the vacuum are CHOSEN here: this asks whether the forces can be met on the set, it predicts nothing.  Zero of m13_zero.py (exact cubic sizes with M13_SIZES, drawn numbers above),
 masses of relations3_point.py; the logarithm of a mass is linear in the logarithms of the vevs, so each step is a linear programme on the tangent space of the zeros, then Newton.
-Run: M13_SIZES=KEY python FILE LABELS.pkl SETS.jsonl LINE DEGREE MORE STARTS OUT.json 'PATTERN' M_S STEPS [SEED] [ROOF]     ROOF: largest vev allowed (0.4)
+Run: M13_SIZES=KEY python FILE LABELS.pkl SETS.jsonl LINE DEGREE MORE STARTS OUT.json 'PATTERN' M_S STEPS [SEED] [ROOF] [FLOOR]     ROOF: largest vev allowed (0.4); STARTS may be a file of m13_zero.py, whose first zero is used
 """
 
 import json
@@ -84,11 +84,13 @@ def table(ms):
     return t
 
 
-def tune(p, y, mass, light, m_s, steps, roof, floor=1e-5):
+def tune(p, y, mass, light, m_s, steps, roof, floor=1e-6):
     n, best = p.t.n, None
     for it in range(steps):
         ms = mass(y[:n], full=it % 3 == 0)
         f = forces(table(ms), light, m_s)
+        if it % 5 == 0:
+            print("     step", it, f, f"vevs {np.exp(y[:n].min()):.1e} {np.exp(y[:n].max()):.2f}", flush=True)
         if best is None or f[0] < best[0]:
             best = f[0], y.copy(), f
         if f[0] < 0.02 and it % 3 == 0:
@@ -99,7 +101,7 @@ def tune(p, y, mass, light, m_s, steps, roof, floor=1e-5):
         _, s, w = np.linalg.svd(j)
         null = w[int((s > 1e-8 * s[0]).sum()) :].T
         # r + A dlog - K dx: least largest entry, |dy| <= step, vevs between floor and roof
-        a, step = -g @ null[:n], 0.5
+        a, step = -g @ null[:n], 1.0
         q = null.shape[1]
         rows, rhs = [], []
         for sg in (1, -1):
@@ -124,7 +126,7 @@ def tune(p, y, mass, light, m_s, steps, roof, floor=1e-5):
     return best
 
 
-def joint(p, mass, light, m_s, roof, seed, rounds=10, y=None, floor=1e-5):
+def joint(p, mass, light, m_s, roof, seed, rounds=10, y=None, floor=1e-6):
     """F = D = 0 and the three forces solved together below ROOF (the matched products are renewed in every round): (error of the forces, cost of F and D, y, forces)."""
     n, rng, best = p.t.n, np.random.default_rng(seed), None
     if y is None:
@@ -164,22 +166,31 @@ def joint(p, mass, light, m_s, roof, seed, rounds=10, y=None, floor=1e-5):
     return best
 
 
-def main(labels, sets, line, degree, more, starts, out, pattern, m_s, steps, seed="1", roof="0.4"):
+def main(labels, sets, line, degree, more, starts, out, pattern, m_s, steps, seed="1", roof="0.4", floor="1e-3"):
     rec, light, t0 = [json.loads(z) for z in open(sets)][int(line)], json.loads(pattern), time.time()
     degree, roof, res = int(degree), float(roof), {"key": rec["key"], "on": rec["on"], "from K": light, "m_S": float(m_s), "seed": int(seed), "points": []}
     p = m13_zero.Zero(labels, rec["on"], degree, int(seed), use=False)
     n = p.t.n
     mass = Masses(p.ct.m, p.t.on, light)
     print("vevs", n, "F", p.ne, f"{time.time() - t0:.0f} s", flush=True)
-    for s in range(int(starts)):
-        j = joint(p, mass, light, float(m_s), roof, 100 * (int(seed) - 1) + s)
+    given = []
+    if not starts.isdigit():                                                 # the zero of the same degree in that file
+        d = json.load(open(starts))["draws"][0]
+        given = [np.array(z["vevs"]) for z in [d, *({"vevs": None} | t for t in d["then"])] if z["vevs"] and z.get("degree", degree) == degree][-1:]
+    for s in range(1 if given else int(starts)):
+        if given:
+            y = p.newton(np.r_[given[0][:, 0], given[0][:, 1]])
+            f = forces(table(mass(y[:n])), light, float(m_s))
+            j = f[0], 0.0, y, f
+        else:
+            j = joint(p, mass, light, float(m_s), roof, 100 * (int(seed) - 1) + s)
         ok, cost, y = j[1] < 1e-18, j[1], j[2]
         print("  start", s, f"F, D {j[1]:.1e} forces {j[0]:.3f}", f"{time.time() - t0:.0f} s", flush=True)
         if not ok:
             print("  start", s, f"{cost:.1e}", flush=True)
             continue
         before = forces(table(mass(y[:n])), light, float(m_s))
-        b = tune(p, y, mass, light, float(m_s), int(steps), roof) if int(steps) else (j[0], y, j[3])
+        b = tune(p, y, mass, light, float(m_s), int(steps), roof, float(floor)) if int(steps) else (j[0], y, j[3])
         V, y = p.sharp(b[1])
         o = {"start": s, "degree": degree, "V": mp.nstr(V, 4), "forces before": before[0], "forces": b[2], "largest": float(np.exp(y[:n].max())), "least": float(np.exp(y[:n].min())), "masses": {k: [(float(f"{w:.2g}"), d) for w, d in v] for k, v in table(mass(y[:n])).items()}, "series": cz.series(p, y), "vevs": [[float(y[i]), float(y[n + i])] for i in range(n)], "then": []}
         print("  start", s, "V", o["V"], "forces", before[0], "->", b[2], o["masses"], f"{time.time() - t0:.0f} s", flush=True)

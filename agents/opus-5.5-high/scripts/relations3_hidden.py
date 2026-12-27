@@ -3,7 +3,7 @@ r"""D = 0 with EVERY hidden generator for the characters kept by relations3_orde
 
 Unknowns: every neutral field of class 0.  Least squares of D (charges with the anomalous term, and the hidden steps between those fields) from random starts.  |D|^2 of a moment map has no false minima on a
 connected orbit space, so equal positive values from all starts mean "no"; it is still a float statement.  Also the number of broken charges at the zero, and F equations against free directions.
-Run: python FILE DEFS.json CACHE.jsonl FOUND.jsonl OUT.jsonl SCRATCH_DIR [KEY,KEY]
+Run: python FILE DEFS.json CACHE.jsonl FOUND.jsonl OUT.jsonl SCRATCH_DIR [KEY,KEY or all] [LEAST]     LEAST: only characters with at least this many free directions minus F equations
 """
 
 import contextlib
@@ -65,14 +65,21 @@ def dterms(ct, on, starts=6, seed=0):
     return best
 
 
-def main(defs, cache, found, out, tmp, keys=""):
+def main(defs, cache, found, out, tmp, keys="", least="-99"):
     cs = {r["key"]: r for r in map(json.loads, open(cache))}
     done = {json.loads(x)["key"] for x in open(out)} if os.path.exists(out) else set()
     for f in map(json.loads, open(found)):
         xs = [x for x in f["found"] if x["D"] == "every charge broken" and x["mu from K"]]  # mu in W is the usual mu problem, not followed
-        if not xs or f["key"] in done or keys and f["key"] not in keys.split(","):
+        if not xs or f["key"] in done or keys not in ("", "all") and f["key"] not in keys.split(","):
             continue
         t0, r = time.time(), cs[f["key"]]
+        q, rk = np.array(r["q"], float), {}
+        for x in xs:                                                        # free directions minus F equations, by charges
+            k = tuple(x["vevs"])
+            rk[k] = rk.get(k) or int(np.linalg.matrix_rank(q[x["vevs"]]))
+        xs = [x for x in xs if len(x["vevs"]) - rk[tuple(x["vevs"])] - len(x["class t"]) >= int(least)]
+        if not xs:
+            continue
         if not r["hidden"]:                                                 # no hidden step: the linear programme of the charges was already the whole of D = 0
             q = np.array(r["q"], float)
             rows = [{"from K": x["from K"], "mu from K": x["mu from K"], "x": x["x"], "classes": x["classes Q u d L e Hu Hd"], "least D^2": 0.0, "D": x["D"], "zero": x["vevs"], "class t": x["class t"], "free": len(x["vevs"]) - int(np.linalg.matrix_rank(q[x["vevs"]]))} for x in xs]

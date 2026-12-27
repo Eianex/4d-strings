@@ -315,5 +315,187 @@
 8.5,
 10000000000.0
 ]
+},
+{
+"pairs at m_S": {
+"Q": 1,
+"d": 2,
+"L": 1
+},
+"miss, others above 0.01 M_s, m_S 1 to 10 TeV": [
+1.46,
+3.9,
+10000.0
+],
+"miss, others above 0.01 M_s, m_S to 1e10 GeV": [
+0.0,
+5.8,
+480000.0
+],
+"miss, others above 0.0001 M_s, m_S 1 to 10 TeV": [
+1.15,
+3.8,
+10000.0
+],
+"miss, others above 0.0001 M_s, m_S to 1e10 GeV": [
+0.0,
+4.2,
+52000.0
+],
+"miss, others above 1e-06 M_s, m_S 1 to 10 TeV": [
+1.15,
+3.8,
+10000.0
+],
+"miss, others above 1e-06 M_s, m_S to 1e10 GeV": [
+0.0,
+4.2,
+52000.0
+]
+},
+{
+"pairs at m_S": {
+"Q": 1,
+"d": 2
+},
+"miss, others above 0.01 M_s, m_S 1 to 10 TeV": [
+1.51,
+5.1,
+10000.0
+],
+"miss, others above 0.01 M_s, m_S to 1e10 GeV": [
+0.0,
+6.8,
+520000.0
+],
+"miss, others above 0.0001 M_s, m_S 1 to 10 TeV": [
+0.0,
+4.2,
+9300.0
+],
+"miss, others above 0.0001 M_s, m_S to 1e10 GeV": [
+0.0,
+4.2,
+9300.0
+],
+"miss, others above 1e-06 M_s, m_S 1 to 10 TeV": [
+0.0,
+4.2,
+9300.0
+],
+"miss, others above 1e-06 M_s, m_S to 1e10 GeV": [
+0.0,
+4.2,
+9300.0
+]
+},
+{
+"pairs at m_S": {
+"Q": 1,
+"e": 1
+},
+"miss, others above 0.01 M_s, m_S 1 to 10 TeV": [
+1.38,
+6.5,
+10000.0
+],
+"miss, others above 0.01 M_s, m_S to 1e10 GeV": [
+1.02,
+9.2,
+9200000.0
+],
+"miss, others above 0.0001 M_s, m_S 1 to 10 TeV": [
+0.0,
+4.2,
+1000.0
+],
+"miss, others above 0.0001 M_s, m_S to 1e10 GeV": [
+0.0,
+4.2,
+1000.0
+],
+"miss, others above 1e-06 M_s, m_S 1 to 10 TeV": [
+0.0,
+4.2,
+1000.0
+],
+"miss, others above 1e-06 M_s, m_S to 1e10 GeV": [
+0.0,
+4.2,
+1000.0
+]
+},
+{
+"pairs at m_S": {
+"d": 1,
+"e": 1
+},
+"miss, others above 0.01 M_s, m_S 1 to 10 TeV": [
+4.21,
+7.4,
+1000.0
+],
+"miss, others above 0.01 M_s, m_S to 1e10 GeV": [
+4.21,
+7.4,
+1000.0
+],
+"miss, others above 0.0001 M_s, m_S 1 to 10 TeV": [
+1.55,
+6.2,
+1900.0
+],
+"miss, others above 0.0001 M_s, m_S to 1e10 GeV": [
+1.55,
+6.2,
+1900.0
+],
+"miss, others above 1e-06 M_s, m_S 1 to 10 TeV": [
+0.0,
+4.2,
+1000.0
+],
+"miss, others above 1e-06 M_s, m_S to 1e10 GeV": [
+0.0,
+4.2,
+1000.0
+]
+},
+{
+"pairs at m_S": {
+"W": 1,
+"d": 1,
+"e": 2
+},
+"miss, others above 0.01 M_s, m_S 1 to 10 TeV": [
+6.91,
+5.2,
+10000.0
+],
+"miss, others above 0.01 M_s, m_S to 1e10 GeV": [
+6.06,
+11.0,
+10000000000.0
+],
+"miss, others above 0.0001 M_s, m_S 1 to 10 TeV": [
+4.49,
+3.8,
+10000.0
+],
+"miss, others above 0.0001 M_s, m_S to 1e10 GeV": [
+3.13,
+9.2,
+10000000000.0
+],
+"miss, others above 1e-06 M_s, m_S 1 to 10 TeV": [
+3.69,
+3.8,
+10000.0
+],
+"miss, others above 1e-06 M_s, m_S to 1e10 GeV": [
+0.91,
+5.2,
+32000000.0
+]
 }
 ]

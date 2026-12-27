@@ -90,7 +90,7 @@ def main(labels, which, out, worst):
     val = lambda f, t, e: (r := rw(f, t)) is not None and not int(r @ e) % 3  # noqa: E731
     free = [i for i in range(k) if i != rw.r]
     least = int(np.linalg.matrix_rank(m.gauge[[j for j, t in enumerate(m.type) if t != "1"]].astype(float), tol=1e-6)) - 1
-    keep, stat, tab, total = [], Counter(), {}, 3 ** (k - 1)
+    keep, sets, stat, tab, total = [], [], Counter(), {}, 3 ** (k - 1)
     for lo in range(0, total, 1 << 16):
         es = np.zeros((min(total, lo + (1 << 16)) - lo, k), np.int64)
         es[:, free], es[:, rw.r] = np.array(np.unravel_index(np.arange(lo, lo + len(es)), (3,) * (k - 1))).T, 1
@@ -166,6 +166,8 @@ def main(labels, which, out, worst):
             c["characters"] += 1
             c["D = 0"] += flat
             c["D = 0 and cubic F = 0"] += cub
+            if cub:
+                sets.append({"term ranks u d e": g[0], "pairs with mass from K": json.loads(g[1]), "on": [m.c.name[ct.neu[i]] for i in pos]})
     res = [{"term ranks u d e": r, "pairs with mass from K": json.loads(kp), **c} for (r, kp), c in tab.items()]
     for z in res:
         kp = z["pairs with mass from K"]
@@ -174,7 +176,7 @@ def main(labels, which, out, worst):
     print(dict(stat), "rows", len(res), f"{time.time() - t0:.0f} s")
     for z in res[:30]:
         print("  ", z)
-    json.dump({"key": m.d["key"], "class": int(which), "symmetry": m.c.char["symmetry"], "WORST": int(worst), **stat, "mu of class 0, every pair in W or K": res}, open(out, "w"), indent=0)
+    json.dump({"key": m.d["key"], "class": int(which), "symmetry": m.c.char["symmetry"], "WORST": int(worst), **stat, "mu of class 0, every pair in W or K": res, "sets with D = 0 and cubic F = 0": [z for z in sets if sum(z["term ranks u d e"]) > 7]}, open(out, "w"), indent=0)
 
 
 if __name__ == "__main__":

@@ -108,7 +108,7 @@ def families(ct, on):
 
 
 def z3(ct, v, on):
-    """Phase of the proton Z3 of a row that is a sum of fields (its value on a generator of the characters), mod 3."""
+    """Phase of the proton Z3 of a row that is a sum of fields (its value on a generator of the characters), mod 3; 9 if no product of neutral fields can have that charge.  For a matter parity the phases are 0 and 1."""
     if not hasattr(ct, "coset"):
         m = ct.m
         inv = [j for j in ct.neu if m.c.phase[j] == 0]
@@ -119,7 +119,7 @@ def z3(ct, v, on):
         ct.coset += (m.x[one],)
     b, _, g = ct.coset
     zero = reduce(b, 0 * g)
-    return next(k for k in range(3) if reduce(b, v - k * g) == zero)
+    return next((k for k in range(3) if reduce(b, v - k * g) == zero), 9)
 
 
 def term_rank(a):

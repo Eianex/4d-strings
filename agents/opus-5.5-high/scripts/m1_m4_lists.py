@@ -276,6 +276,10 @@ def main(path, prot, out, worst=1, most=1e9):
             print("stopped by the clock at", i)
             return
         n = Counter()
+        if sum(v for k, v in rs[0]["massless"].items() if k != "L") + max(rs[0]["massless"]["L"] - 1, 0) > worst:
+            n["skipped: this Z2 alone already forbids more masses"] = 1  # fewer fields never allow more masses
+            print("  ", i, len(on), rs[0]["massless"], "skipped", flush=True)
+            continue
         for s in inside(ct, cuts, on, worst, done, n):
             b = m.lattice(ct.neu[s])
             h = fast.ids(b)

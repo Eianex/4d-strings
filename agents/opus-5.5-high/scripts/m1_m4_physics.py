@@ -128,14 +128,14 @@ def numbers(z):
 def null(z, least):
     """Orthonormal columns x with z x = 0 (singular values under LEAST), light combinations of the columns."""
     _, s, w = np.linalg.svd(z)
-    return w[int((s > least).sum()) :].conj().T
+    return w[int((s > least * max(1.0, s.max(initial=0))).sum()) :].conj().T
 
 
 def eaten(ph, k, side):
     return ph.ct.gold.get(ph.m.type[ph.ct.blocks[k][side][0]], []) if k not in ("8", "W") else []
 
 
-def look(ph, nm, ny, hl=None, least=1e-13, tune=None):
+def look(ph, nm, ny, hl=None, least=1e-12, tune=None):
     """{masses, Yukawas ...} for one draw.  TUNE: names of the H of one class whose least mass is taken out (what one condition on the flat directions does)."""
     ct, m, c = ph.ct, ph.m, ph.c
     b = m.lattice(ph.t.on)
@@ -157,7 +157,17 @@ def look(ph, nm, ny, hl=None, least=1e-13, tune=None):
             u, w, v = np.linalg.svd(s[ix], full_matrices=False)
             s[ix] = (u[:, :-1] * w[:-1]) @ v[:-1]
         out["masses"][k] = {"values": numbers(s), "pairs": len(r) - len(eaten(ph, k, 0)), "rank by vevs": sc.steps(z), "massless": len(r) - len(eaten(ph, k, 0)) - sc.rank(s)}
-        li[m.type[r[0]]], li[m.type[q[0]]] = null(s.T, least), null(s, least)
+        # class by class: a light H_d is a direction inside one class (the null space of the whole matrix would mix classes)
+        for z, side in ((s.T, r), (s, q)):
+            cl = [red(m.x[j]) for j in side]
+            cols = []
+            for v in dict.fromkeys(cl):
+                ix = [i for i, w in enumerate(cl) if w == v]
+                y = null(z[:, ix], least)
+                w = np.zeros((len(side), y.shape[1]), complex)
+                w[ix] = y
+                cols.append(w)
+            li[m.type[side[0]]] = np.hstack(cols)
     for k in "QudeLH":
         li.setdefault(k, np.eye(len(st[k])))
     out["light"] = {k: v.shape[1] for k, v in li.items() if k in "QudeLH"}

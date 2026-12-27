@@ -83,6 +83,32 @@ def value(amp, k, ids, tw, samples, vol, t1):
     return v, s, INTEGRAL
 
 
+def hidden(amp, fields, labels, rows, most=5.0):
+    """Hidden symmetry of the rows (degree6_audit.Identities, signs included): (identities whose terms are all calculated, [violations]); a violation is a sum above MOST errors.  Added on 27 Dec 2026, after two
+    false closed values in 3D9BBDB6B447 that no other check saw."""
+    import pickle
+
+    import degree6_audit as da
+    import higher_couplings_run as hr
+
+    d = pickle.load(open(fields, "rb"))
+    gens = hr.Ward(amp, d["vec"]).gen
+    w, c, at = da.Identities(gens, da.algebra(amp, gens)[1]), mv.Model(labels).c, Rule(fields, "").at
+    no = {c.name[j]: at[tuple(c.q[j].tolist())][0] for j in range(len(c.name)) if len(at.get(tuple(c.q[j].tolist()), ())) == 1}
+    val = {tuple(sorted(no[x] for x in (r["F of"], *r["vevs"]))): (r["r"], r["error"]) for r in rows if r["r"] is not None and r["F of"] in no and all(x in no for x in r["vevs"])}
+    seen, bad = set(), []
+    for m in val:
+        for k, row in w.of(m).items():
+            if k in seen or len(row) < 2 or not all(t in val for t in row):
+                continue
+            seen.add(k)
+            s = abs(sum(z * val[t][0] for t, z in row.items()))
+            e = float(np.sqrt(sum(abs(z * val[t][1]) ** 2 for t, z in row.items())))
+            if s > most * e + 1e-6:
+                bad.append((float(s), e, [(list(map(int, t)), val[t][0]) for t in row]))
+    return len(seen), bad
+
+
 def main(labels, fields, cache, names, top, samples, seconds=1e9):
     t0 = time.time()
     amp, todo = terms(labels, json.load(open(names))["names"], fields, cache, int(top))
@@ -108,6 +134,9 @@ def main(labels, fields, cache, names, top, samples, seconds=1e9):
         d["rows"].append({"F of": f, "vevs": mon, "degree": k, "twist fields": tw, "r": None if r[0] is None else float(r[0]), "error": None if r[1] is None else float(r[1]), "how": r[2]})
         print(k, tw, f, " ".join(mon), r, f"{time.time() - t0:.0f} s", flush=True)
         file.write_text(json.dumps(d, indent=0))
+    n, bad = hidden(amp, fields, labels, d["rows"])
+    print("hidden symmetry:", n, "identities with every term calculated,", len(bad), "violated", bad[:3])
+    assert not bad, "calculated coefficients break the hidden symmetry: do not use this file"
 
 
 if __name__ == "__main__":

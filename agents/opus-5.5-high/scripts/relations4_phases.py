@@ -45,7 +45,7 @@ def main(labels, zero, out):
     res["relations among the cubic couplings"] = [{n: c for n, c in zip(names, r, strict=True) if c} for r in rel]
     print(res["relations among the cubic couplings"])
     by = defaultdict(list)
-    for k, f in zip(p.k, p.f, strict=True):
+    for k, f, _e in zip(p.k, p.f, p.e, strict=True):
         by[p.t.c.name[f]].append(int(k))
     res["first degrees of every equation"] = {f: sorted(v)[:3] for f, v in by.items()}
     json.dump(res, open(out, "w"), indent=0)

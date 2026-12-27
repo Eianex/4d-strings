@@ -8,13 +8,16 @@ A pair (h, hd), the matrices and the products are those of zero_scan.Content.  T
     covectors  y >= 0 on S and < 0 on the target: no product, for every S on its positive side;
     dead       target without product on S0 although the cone allows it: none on any subset of S0.
 A walk is never a proof of absence.
-Run: python FILE walk CACHE.jsonl STARTS.jsonl OUT.jsonl SECONDS [KEY,KEY..] [SEED] [PRICE OF A MISSING ENTRY]
+Run: python FILE walk CACHE.jsonl STARTS.jsonl OUT.jsonl SECONDS [KEY,KEY..] [SEED] [PRICE OF A MISSING ENTRY] [MARGIN WANTED]
+     python FILE evolve CACHE.jsonl STARTS.jsonl OUT.jsonl STORE SECONDS KEY,KEY.. [ROUNDS] [SEED] [MARGIN WANTED]
      python FILE classes CACHE.jsonl CHARACTERS.jsonl OUT.jsonl SECONDS [KEY,KEY..] [SEED] [FIRST] [MANY]
 """
 
 import json
+import pickle
 import sys
 import time
+from pathlib import Path
 
 import numpy as np
 import zero_scan as zs
@@ -55,6 +58,7 @@ def generators(c):
                     diff[tuple((c.qi[j] - c.qi[i]).tolist())] = 1
     want = sum(k * (k + 1) for k, _ in c.r["hidden"])
     keys = list(diff)
+    keys = [k for k in keys if not all(x % 2 == 0 for x in k) or tuple(x // 2 for x in k) not in diff]      # twice a root: a triplet
     # roots = differences that are not needed as a sum of two others only for non-roots (the 6 of SU(4)): keep the shortest closed system
     if len(keys) > want:
         g = np.array(keys, float)
@@ -172,10 +176,10 @@ class Walk:
         if self.soft:
             return True
         p = self.product(ids, face)
-        if not p:
+        if p is None or p is False:
             if p is None:
                 self.dead.setdefault(ids, []).append(s)
-            return p == {}
+            return False
         self.sup.setdefault(ids, []).append(bits(p))
         return True
 
@@ -317,6 +321,21 @@ class Walk:
         r0 = rk(car)
         return {"vevs": len(on), "moved": moved, "F": len(eq), "identities": rel, "margin": len(on) - moved - len(eq) + rel, "U(1) left": c.full - r0, "broken": broken}
 
+    def lonely(self, s, eq=None):
+        """Conditions fed by a single product of vevs at every degree (other than one with the same fields in other powers): with every vev of S on they cannot vanish."""
+        out = []
+        for i in eq if eq is not None else self.conditions(s):
+            ps = {p for p in self.sup.get((i,), ()) if not p & ~s}
+            if len(ps) > 1:
+                continue
+            if not ps:
+                ps = {bits(self.product((i,), ones(s)) or {})}
+                self.sup.setdefault((i,), []).extend(ps)
+            p = next(iter(ps))
+            if not any(self.has((i,), s & ~(1 << j)) for j in ones(p)):
+                out.append(i)
+        return out
+
     def left(self, s):
         """U(1) left that are not inside an unbroken simple hidden factor."""
         c, on = self.c, ones(s)
@@ -354,7 +373,9 @@ def value(w, s, limit=99):
     if not w.protected(s) or w.left(s) > 0:
         return None
     n, by = w.missing(s, limit)
-    return n, by, w.margin(s)
+    m = w.margin(s)
+    m["single"] = 0 if w.soft else len(w.lonely(s))
+    return n, by, m
 
 
 def fresh(w, tries=40):
@@ -374,19 +395,19 @@ def fresh(w, tries=40):
 
 def walk(w, start, seconds, a=3.0, temp=1.0, log=False, stop=1):
     """Annealing on a * missing + max(0, -margin), from START."""
-    c, rng, t0 = w.c, w.rng, time.time()
+    c, rng, t0 = w.c, w.rng, time.process_time()
     s = w.flat(start)
     v = value(w, s)
     if v is None:
         return None
-    cost = lambda v: a * v[0] - min(v[2]["margin"], 1)  # noqa: E731
+    cost = lambda v: a * v[0] - min(v[2]["margin"], stop) + 1.5 * v[2]["single"]  # noqa: E731
     best = full = (s, v)
     cur, n, hd = (s, v), 0, w.hd
     best_hd = full_hd = hd
     if v[0]:
         full = None
     note = {}
-    while time.time() - t0 < seconds:
+    while time.process_time() - t0 < seconds:
         n += 1
         s, v = cur
         k = 1 + int(rng.exponential(1.2))
@@ -455,11 +476,11 @@ def walk(w, start, seconds, a=3.0, temp=1.0, log=False, stop=1):
             cur, hd = (t, x), w.hd
         if cost(x) < cost(best[1]):
             best, best_hd = (t, x), w.hd
-        if x[0] == 0 and (full is None or x[2]["margin"] > full[1][2]["margin"]):
+        if x[0] == 0 and (full is None or x[2]["margin"] - 1.5 * x[2]["single"] > full[1][2]["margin"] - 1.5 * full[1][2]["single"]):
             full, full_hd = (t, x), w.hd
             if log:
-                print("     ", round(time.time() - t0), "s complete, margin", x[2], flush=True)
-            if x[2]["margin"] >= stop:
+                print("     ", round(time.process_time() - t0), "s complete, margin", x[2], flush=True)
+            if x[2]["margin"] >= stop and not x[2]["single"]:
                 break
         w.turn(hd)
         if n % 200 == 0 and rng.random() < 0.5:
@@ -503,7 +524,41 @@ def classes(cache, chars, out, seconds, keys="", seed="0", first="0", many="6"):
                     f.write(json.dumps(o) + "\n")
 
 
-def main(cache, starts, out, seconds, keys="", seed="0", a="5"):
+def evolve(cache, starts, out, store, seconds, keys, rounds="1", seed="0", stop="2"):
+    """Rounds of walks for each content, each one from a good complete set of the earlier ones (OUT) or from STARTS.  Products found are kept in the folder STORE."""
+    prize = lambda x: x["margin"] - 1.5 * x.get("single", 0)  # noqa: E731
+    for q in range(int(rounds)):
+        for key in keys.split(","):
+            c = next(zs.cache(cache, {key}))
+            at = {n: i for i, n in enumerate(c.name)}
+            pool = []
+            for f in (starts, out):
+                if Path(f).exists():
+                    for r in map(json.loads, open(f, encoding="utf8")):
+                        if r["key"] == key and "names" in r:
+                            pool.append((-99, r["H_u"], r))
+                        elif r["key"] == key and r.get("full"):
+                            pool.append((prize(r["full"]), r["H_u"], r["full"]))
+            pool.sort(key=lambda z: -z[0])
+            rng = np.random.default_rng([int(seed), q])
+            _, hu, r = pool[min(len(pool) - 1, int(rng.exponential(0.8)))]
+            w = Walk(c, at[hu], at[r["H_d"]], int(rng.integers(1 << 30)))
+            box = Path(store) / f"sup_{key}.pkl"
+            if box.exists():
+                w.sup = pickle.loads(box.read_bytes())
+            a, temp = float(rng.choice([4.0, 6.0, 9.0])), float(rng.choice([0.6, 1.0, 1.6]))
+            z = walk(w, bits(at[n] for n in r["names"]), float(seconds), a, temp, stop=int(stop))
+            if z is None:
+                continue
+            o = {"key": key, "H_u": hu, "round": q, "seed": int(seed), "a": a, "temp": temp, "steps": z["steps"]}
+            print(key, "round", q, "a", a, "temp", temp, "from", pool[0][0], end="")
+            show(c, w, z, o)
+            with open(out, "a", encoding="utf8") as f:
+                f.write(json.dumps(o) + "\n")
+            box.write_bytes(pickle.dumps({k: list(set(v))[:400] for k, v in w.sup.items()}))
+
+
+def main(cache, starts, out, seconds, keys="", seed="0", a="5", stop="1"):
     rows = {}
     for s in map(json.loads, open(starts, encoding="utf8")):
         rows.setdefault(s["key"], []).append(s)
@@ -512,12 +567,14 @@ def main(cache, starts, out, seconds, keys="", seed="0", a="5"):
         t0 = time.time()
         at = {n: i for i, n in enumerate(c.name)}
         r = rows[c.key][int(seed) % len(rows[c.key])]
+        if "full" in r or "best" in r:                       # a line written by an earlier walk
+            r = {"H_u": r["H_u"], **(r.get("full") or r["best"])}
         w = Walk(c, at[r["H_u"]], at[r["H_d"]], int(seed))
         for tag, got in r.get("products", {}).items():       # products already known
             if tag in w.cells:
                 for ids, p, _ in got:
                     w.sup.setdefault(tuple(sorted(at[x] for x in ids)), []).append(bits(at[x] for x in p))
-        z = walk(w, bits(at[x] for x in r["names"]), float(seconds), float(a))
+        z = walk(w, bits(at[x] for x in r["names"]), float(seconds), float(a), stop=int(stop))
         if z is None:
             print(c.key, "start not admissible", flush=True)
             continue
@@ -529,4 +586,4 @@ def main(cache, starts, out, seconds, keys="", seed="0", a="5"):
 
 
 if __name__ == "__main__":
-    {"walk": main, "classes": classes}[sys.argv[1]](*sys.argv[2:])
+    {"walk": main, "classes": classes, "evolve": evolve}[sys.argv[1]](*sys.argv[2:])

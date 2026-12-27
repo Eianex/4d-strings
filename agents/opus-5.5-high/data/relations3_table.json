@@ -5,11 +5,26 @@
 "mu always in W": 20,
 "more F equations than directions": 36,
 "a dangerous operator in W": 32,
-"passes": 8,
+"passes": 34,
 "D = 0 by charges": 5,
-"D = 0 with hidden steps": 27
+"D = 0 with hidden steps": 1
 },
 "rows": [
+{
+"key": "847A0ABC2637",
+"list": "91",
+"stops at": "passes",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 26,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+8.271,
+7.038
+]
+}
+}
+},
 {
 "key": "DC325ED092F7",
 "list": "wide2",
@@ -34,6 +49,51 @@
 }
 },
 {
+"key": "81E8F566CDFC",
+"list": "91",
+"stops at": "passes",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 21,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+7.756,
+7.018
+]
+}
+}
+},
+{
+"key": "2A7FED02C057",
+"list": "wide2",
+"stops at": "passes",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 19,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+6.968,
+4.891
+]
+}
+}
+},
+{
+"key": "1AC4FB002B50",
+"list": "wide2",
+"stops at": "passes",
+"patterns": {
+"{\"Q\": 1}": {
+"free - F": 18,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+3.383,
+2.006
+]
+}
+}
+},
+{
 "key": "DEE022226ED3",
 "list": "91",
 "stops at": "passes",
@@ -44,6 +104,29 @@
 "miss above 0.01, 1e-4": [
 7.722,
 5.908
+]
+}
+}
+},
+{
+"key": "F7127FEAD9A5",
+"list": "wide2",
+"stops at": "passes",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 17,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+6.968,
+4.891
+]
+},
+"{\"Q\": 1}": {
+"free - F": -1,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+3.75,
+2.082
 ]
 }
 }
@@ -75,6 +158,219 @@
 "miss above 0.01, 1e-4": [
 1.017,
 0.0
+]
+}
+}
+},
+{
+"key": "116F192282FE",
+"list": "91",
+"stops at": "passes",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 13,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+7.756,
+7.018
+]
+}
+}
+},
+{
+"key": "9099763C47ED",
+"list": "wide2",
+"stops at": "passes",
+"patterns": {
+"{\"Q\": 1}": {
+"free - F": 9,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+3.567,
+2.034
+]
+},
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 0,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+6.693,
+4.891
+]
+}
+}
+},
+{
+"key": "16379E18B17C",
+"list": "wide2",
+"stops at": "passes",
+"patterns": {
+"{\"Q\": 1}": {
+"free - F": 9,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+4.125,
+2.14
+]
+}
+}
+},
+{
+"key": "3D9BBDB6B447",
+"list": "91",
+"stops at": "passes",
+"patterns": {
+"{\"Q\": 1}": {
+"free - F": 9,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+2.824,
+0.0
+]
+},
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 9,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+7.206,
+4.896
+]
+}
+}
+},
+{
+"key": "B279384404F5",
+"list": "91",
+"stops at": "passes",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 7,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+8.546,
+7.481
+]
+}
+}
+},
+{
+"key": "774B35277CC6",
+"list": "wide2",
+"stops at": "passes",
+"patterns": {
+"{\"Q\": 1}": {
+"free - F": 7,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+3.75,
+2.082
+]
+},
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -8,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+6.144,
+2.81
+]
+}
+}
+},
+{
+"key": "6374FA772407",
+"list": "wide2",
+"stops at": "passes",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 6,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+6.693,
+4.891
+]
+},
+"{\"Q\": 1}": {
+"free - F": 0,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+3.567,
+2.034
+]
+}
+}
+},
+{
+"key": "B33DCE8B5871",
+"list": "wide2",
+"stops at": "passes",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 6,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+6.968,
+4.891
+]
+},
+"{\"Q\": 1}": {
+"free - F": 0,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+2.641,
+0.0
+]
+}
+}
+},
+{
+"key": "551D40AD725A",
+"list": "91",
+"stops at": "passes",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 6,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+5.358,
+2.725
+]
+},
+"{\"Q\": 1}": {
+"free - F": -9,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+3.567,
+2.034
+]
+}
+}
+},
+{
+"key": "895B777C7EE3",
+"list": "wide2",
+"stops at": "passes",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 5,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+7.206,
+4.917
+]
+}
+}
+},
+{
+"key": "C14C91A0588D",
+"list": "91",
+"stops at": "passes",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 5,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+7.481,
+5.4
 ]
 }
 }
@@ -118,6 +414,89 @@
 }
 },
 {
+"key": "2F95BE78E13E",
+"list": "wide2",
+"stops at": "passes",
+"patterns": {
+"{\"Q\": 1}": {
+"free - F": 4,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+3.942,
+2.103
+]
+}
+}
+},
+{
+"key": "A2875013B181",
+"list": "wide2",
+"stops at": "passes",
+"patterns": {
+"{\"Q\": 1}": {
+"free - F": 4,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+2.641,
+0.0
+]
+}
+}
+},
+{
+"key": "1D979620E344",
+"list": "91",
+"stops at": "passes",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 3,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+8.001,
+6.458
+]
+}
+}
+},
+{
+"key": "F290380298E1",
+"list": "wide2",
+"stops at": "passes",
+"patterns": {
+"{\"Q\": 1}": {
+"free - F": 3,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+3.75,
+2.082
+]
+},
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -6,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+6.968,
+4.891
+]
+}
+}
+},
+{
+"key": "DA77FD62786F",
+"list": "91",
+"stops at": "passes",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 2,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+8.001,
+6.458
+]
+}
+}
+},
+{
 "key": "31",
 "list": "78",
 "stops at": "passes",
@@ -136,6 +515,82 @@
 "miss above 0.01, 1e-4": [
 9.064,
 8.546
+]
+}
+}
+},
+{
+"key": "BD376B8C326D",
+"list": "wide2",
+"stops at": "passes",
+"patterns": {
+"{\"Q\": 1}": {
+"free - F": 1,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+3.75,
+2.082
+]
+},
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -5,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+6.144,
+2.81
+]
+}
+}
+},
+{
+"key": "3992656066ED",
+"list": "wide2",
+"stops at": "passes",
+"patterns": {
+"{\"Q\": 1}": {
+"free - F": 1,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+2.824,
+0.0
+]
+}
+}
+},
+{
+"key": "681DC3917E31",
+"list": "91",
+"stops at": "passes",
+"patterns": {
+"{\"Q\": 1}": {
+"free - F": 0,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+2.641,
+0.666
+]
+}
+}
+},
+{
+"key": "E62FC0CF2572",
+"list": "wide2",
+"stops at": "passes",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 0,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+7.206,
+4.917
+]
+},
+"{\"Q\": 1}": {
+"free - F": -15,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+3.942,
+2.103
 ]
 }
 }
@@ -172,6 +627,29 @@
 }
 },
 {
+"key": "68A6F7787814",
+"list": "91",
+"stops at": "passes",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 0,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+7.481,
+5.4
+]
+},
+"{\"d\": 1, \"u\": 1}": {
+"free - F": -9,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+7.245,
+5.467
+]
+}
+}
+},
+{
 "key": "B5D572C08D8E",
 "list": "91",
 "stops at": "passes",
@@ -182,272 +660,6 @@
 "miss above 0.01, 1e-4": [
 1.714,
 0.0
-]
-}
-}
-},
-{
-"key": "847A0ABC2637",
-"list": "91",
-"stops at": "D = 0 with hidden steps",
-"patterns": {
-"{\"L\": 1, \"e\": 1}": {
-"free - F": 26,
-"D with hidden steps": false,
-"miss above 0.01, 1e-4": [
-8.271,
-7.038
-]
-}
-}
-},
-{
-"key": "81E8F566CDFC",
-"list": "91",
-"stops at": "D = 0 with hidden steps",
-"patterns": {
-"{\"L\": 1, \"e\": 1}": {
-"free - F": 21,
-"D with hidden steps": false,
-"miss above 0.01, 1e-4": [
-7.756,
-7.018
-]
-}
-}
-},
-{
-"key": "2A7FED02C057",
-"list": "wide2",
-"stops at": "D = 0 with hidden steps",
-"patterns": {
-"{\"L\": 1, \"e\": 1}": {
-"free - F": 19,
-"D with hidden steps": false,
-"miss above 0.01, 1e-4": [
-6.968,
-4.891
-]
-}
-}
-},
-{
-"key": "1AC4FB002B50",
-"list": "wide2",
-"stops at": "D = 0 with hidden steps",
-"patterns": {
-"{\"Q\": 1}": {
-"free - F": 18,
-"D with hidden steps": false,
-"miss above 0.01, 1e-4": [
-3.383,
-2.006
-]
-}
-}
-},
-{
-"key": "F7127FEAD9A5",
-"list": "wide2",
-"stops at": "D = 0 with hidden steps",
-"patterns": {
-"{\"L\": 1, \"e\": 1}": {
-"free - F": 17,
-"D with hidden steps": false,
-"miss above 0.01, 1e-4": [
-6.968,
-4.891
-]
-},
-"{\"Q\": 1}": {
-"free - F": -1,
-"D with hidden steps": null,
-"miss above 0.01, 1e-4": [
-3.75,
-2.082
-]
-}
-}
-},
-{
-"key": "116F192282FE",
-"list": "91",
-"stops at": "D = 0 with hidden steps",
-"patterns": {
-"{\"L\": 1, \"e\": 1}": {
-"free - F": 13,
-"D with hidden steps": false,
-"miss above 0.01, 1e-4": [
-7.756,
-7.018
-]
-}
-}
-},
-{
-"key": "9099763C47ED",
-"list": "wide2",
-"stops at": "D = 0 with hidden steps",
-"patterns": {
-"{\"Q\": 1}": {
-"free - F": 9,
-"D with hidden steps": false,
-"miss above 0.01, 1e-4": [
-3.567,
-2.034
-]
-},
-"{\"L\": 1, \"e\": 1}": {
-"free - F": 0,
-"D with hidden steps": false,
-"miss above 0.01, 1e-4": [
-6.693,
-4.891
-]
-}
-}
-},
-{
-"key": "16379E18B17C",
-"list": "wide2",
-"stops at": "D = 0 with hidden steps",
-"patterns": {
-"{\"Q\": 1}": {
-"free - F": 9,
-"D with hidden steps": false,
-"miss above 0.01, 1e-4": [
-4.125,
-2.14
-]
-}
-}
-},
-{
-"key": "3D9BBDB6B447",
-"list": "91",
-"stops at": "D = 0 with hidden steps",
-"patterns": {
-"{\"Q\": 1}": {
-"free - F": 9,
-"D with hidden steps": false,
-"miss above 0.01, 1e-4": [
-2.824,
-0.0
-]
-},
-"{\"L\": 1, \"e\": 1}": {
-"free - F": 9,
-"D with hidden steps": false,
-"miss above 0.01, 1e-4": [
-7.206,
-4.896
-]
-}
-}
-},
-{
-"key": "B279384404F5",
-"list": "91",
-"stops at": "D = 0 with hidden steps",
-"patterns": {
-"{\"L\": 1, \"e\": 1}": {
-"free - F": 7,
-"D with hidden steps": false,
-"miss above 0.01, 1e-4": [
-8.546,
-7.481
-]
-}
-}
-},
-{
-"key": "774B35277CC6",
-"list": "wide2",
-"stops at": "D = 0 with hidden steps",
-"patterns": {
-"{\"Q\": 1}": {
-"free - F": 7,
-"D with hidden steps": false,
-"miss above 0.01, 1e-4": [
-3.75,
-2.082
-]
-},
-"{\"L\": 1, \"e\": 1}": {
-"free - F": -8,
-"D with hidden steps": null,
-"miss above 0.01, 1e-4": [
-6.144,
-2.81
-]
-}
-}
-},
-{
-"key": "6374FA772407",
-"list": "wide2",
-"stops at": "D = 0 with hidden steps",
-"patterns": {
-"{\"L\": 1, \"e\": 1}": {
-"free - F": 6,
-"D with hidden steps": false,
-"miss above 0.01, 1e-4": [
-6.693,
-4.891
-]
-},
-"{\"Q\": 1}": {
-"free - F": 0,
-"D with hidden steps": false,
-"miss above 0.01, 1e-4": [
-3.567,
-2.034
-]
-}
-}
-},
-{
-"key": "B33DCE8B5871",
-"list": "wide2",
-"stops at": "D = 0 with hidden steps",
-"patterns": {
-"{\"L\": 1, \"e\": 1}": {
-"free - F": 6,
-"D with hidden steps": false,
-"miss above 0.01, 1e-4": [
-6.968,
-4.891
-]
-},
-"{\"Q\": 1}": {
-"free - F": 0,
-"D with hidden steps": false,
-"miss above 0.01, 1e-4": [
-2.641,
-0.0
-]
-}
-}
-},
-{
-"key": "551D40AD725A",
-"list": "91",
-"stops at": "D = 0 with hidden steps",
-"patterns": {
-"{\"L\": 1, \"e\": 1}": {
-"free - F": 6,
-"D with hidden steps": false,
-"miss above 0.01, 1e-4": [
-5.358,
-2.725
-]
-},
-"{\"Q\": 1}": {
-"free - F": -9,
-"D with hidden steps": null,
-"miss above 0.01, 1e-4": [
-3.567,
-2.034
 ]
 }
 }
@@ -471,218 +683,6 @@
 "miss above 0.01, 1e-4": [
 3.481,
 0.0
-]
-}
-}
-},
-{
-"key": "895B777C7EE3",
-"list": "wide2",
-"stops at": "D = 0 with hidden steps",
-"patterns": {
-"{\"L\": 1, \"e\": 1}": {
-"free - F": 5,
-"D with hidden steps": false,
-"miss above 0.01, 1e-4": [
-7.206,
-4.917
-]
-}
-}
-},
-{
-"key": "C14C91A0588D",
-"list": "91",
-"stops at": "D = 0 with hidden steps",
-"patterns": {
-"{\"L\": 1, \"e\": 1}": {
-"free - F": 5,
-"D with hidden steps": false,
-"miss above 0.01, 1e-4": [
-7.481,
-5.4
-]
-}
-}
-},
-{
-"key": "2F95BE78E13E",
-"list": "wide2",
-"stops at": "D = 0 with hidden steps",
-"patterns": {
-"{\"Q\": 1}": {
-"free - F": 4,
-"D with hidden steps": false,
-"miss above 0.01, 1e-4": [
-3.942,
-2.103
-]
-}
-}
-},
-{
-"key": "A2875013B181",
-"list": "wide2",
-"stops at": "D = 0 with hidden steps",
-"patterns": {
-"{\"Q\": 1}": {
-"free - F": 4,
-"D with hidden steps": false,
-"miss above 0.01, 1e-4": [
-2.641,
-0.0
-]
-}
-}
-},
-{
-"key": "1D979620E344",
-"list": "91",
-"stops at": "D = 0 with hidden steps",
-"patterns": {
-"{\"L\": 1, \"e\": 1}": {
-"free - F": 3,
-"D with hidden steps": false,
-"miss above 0.01, 1e-4": [
-8.001,
-6.458
-]
-}
-}
-},
-{
-"key": "F290380298E1",
-"list": "wide2",
-"stops at": "D = 0 with hidden steps",
-"patterns": {
-"{\"Q\": 1}": {
-"free - F": 3,
-"D with hidden steps": false,
-"miss above 0.01, 1e-4": [
-3.75,
-2.082
-]
-},
-"{\"L\": 1, \"e\": 1}": {
-"free - F": -6,
-"D with hidden steps": null,
-"miss above 0.01, 1e-4": [
-6.968,
-4.891
-]
-}
-}
-},
-{
-"key": "DA77FD62786F",
-"list": "91",
-"stops at": "D = 0 with hidden steps",
-"patterns": {
-"{\"L\": 1, \"e\": 1}": {
-"free - F": 2,
-"D with hidden steps": false,
-"miss above 0.01, 1e-4": [
-8.001,
-6.458
-]
-}
-}
-},
-{
-"key": "BD376B8C326D",
-"list": "wide2",
-"stops at": "D = 0 with hidden steps",
-"patterns": {
-"{\"Q\": 1}": {
-"free - F": 1,
-"D with hidden steps": false,
-"miss above 0.01, 1e-4": [
-3.75,
-2.082
-]
-},
-"{\"L\": 1, \"e\": 1}": {
-"free - F": -5,
-"D with hidden steps": null,
-"miss above 0.01, 1e-4": [
-6.144,
-2.81
-]
-}
-}
-},
-{
-"key": "3992656066ED",
-"list": "wide2",
-"stops at": "D = 0 with hidden steps",
-"patterns": {
-"{\"Q\": 1}": {
-"free - F": 1,
-"D with hidden steps": false,
-"miss above 0.01, 1e-4": [
-2.824,
-0.0
-]
-}
-}
-},
-{
-"key": "681DC3917E31",
-"list": "91",
-"stops at": "D = 0 with hidden steps",
-"patterns": {
-"{\"Q\": 1}": {
-"free - F": 0,
-"D with hidden steps": false,
-"miss above 0.01, 1e-4": [
-2.641,
-0.666
-]
-}
-}
-},
-{
-"key": "E62FC0CF2572",
-"list": "wide2",
-"stops at": "D = 0 with hidden steps",
-"patterns": {
-"{\"L\": 1, \"e\": 1}": {
-"free - F": 0,
-"D with hidden steps": false,
-"miss above 0.01, 1e-4": [
-7.206,
-4.917
-]
-},
-"{\"Q\": 1}": {
-"free - F": -15,
-"D with hidden steps": null,
-"miss above 0.01, 1e-4": [
-3.942,
-2.103
-]
-}
-}
-},
-{
-"key": "68A6F7787814",
-"list": "91",
-"stops at": "D = 0 with hidden steps",
-"patterns": {
-"{\"L\": 1, \"e\": 1}": {
-"free - F": 0,
-"D with hidden steps": false,
-"miss above 0.01, 1e-4": [
-7.481,
-5.4
-]
-},
-"{\"d\": 1, \"u\": 1}": {
-"free - F": -9,
-"D with hidden steps": null,
-"miss above 0.01, 1e-4": [
-7.245,
-5.467
 ]
 }
 }

@@ -94,15 +94,16 @@ class Branch:
         g = [c.name.index(f), *(self.p.t.on[a] for a in np.repeat(np.arange(self.n), e))]
         return bool(c.allowed(g)) and (v := c.vector(g)) is not None and np.abs(v).max(initial=0) > 1e-9
 
-    def least(self, f, cost, cuts=()):
+    def least(self, f, cost, cuts=(), tries=12):
         """The same with the rules that are not charges (half turn, hidden invariants) checked; a product that fails is left out with its multiples."""
-        while True:
+        for _ in range(tries):
             r = self.bare(f, cost, [*self.out.get(f, []), *cuts])
             if r is None or f is None or self.real(f, r[1]):
                 return r
             self.out.setdefault(f, []).append(r[1])
+        return None                                                        # not found: the search stopped
 
-    def program(self, margin, seconds, big=10.0, extra=(), gap=0.0, loose=None, core=None, keep=()):
+    def program(self, margin, seconds, big=10.0, extra=(), gap=0.0, loose=None, core=None, keep=(), rest=0.0):
         """Sizes l with the fewest equations where a term that is not calculated leads; with LOOSE (those equations) the fewest such terms, at least two terms at the least cost in every equation. CORE: the vevs with l = 0 that carry D."""
         n, rows, lows, ups, ints, c = self.n, [], [0.0] * self.n, [big] * self.n, [0] * self.n, [0.001] * self.n
 
@@ -115,11 +116,12 @@ class Branch:
         self.tie = {}
         self.g = {}
         for f, es in self.T.items():
-            u, zs, open_ = new(0, 3 * big), [], loose is None or f in loose
-            g = self.g[f] = new(0, 1, 1, 0.0 if loose else 1.0)            # does a term that is not calculated lead here?
+            u, zs, open_ = new(0, 3 * big), [], loose is None or f in loose or rest > 0
+            pair = loose is not None and f in loose                        # its partner is chosen among the terms that are not calculated
+            g = self.g[f] = new(0, 0 if pair else 1, 1, rest or 1.0)            # does a term that is not calculated lead here?
             for e, known in es.items():
                 t = [(j, float(e[j])) for j in np.flatnonzero(e)]
-                if not known and loose and open_:
+                if not known and pair:
                     w = new(0, 1, 1, 1.0)
                     rows += [([*t, (u, -1), (w, margin)], margin, np.inf)]
                 else:
@@ -132,7 +134,7 @@ class Branch:
                     rows.append(([(z, 1), (w, -1)], -np.inf, 0))
                 zs.append((z, 1))
                 self.tie[f, e] = z
-            rows.append((zs, 2, np.inf) if loose else ([*zs, (g, 1)], 2, np.inf))
+            rows.append(([*zs, (g, 1)], 2, np.inf) if open_ and not pair else (zs, 2, np.inf))
         if core is not None:                                               # the vevs that carry D, given
             for j in core:
                 ups[j] = 0.0

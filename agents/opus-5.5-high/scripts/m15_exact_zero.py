@@ -74,6 +74,7 @@ class Rho:
         """(log rho, exponents of the strongest neutral product, sum 1)."""
         n, k = self.a.shape
         s = linprog(np.r_[np.zeros(k), 1], A_ub=np.c_[self.a, -np.ones(n)], b_ub=-(l + self.g), bounds=[(None, None)] * (k + 1), method="highs")
+        self.even = -(l + self.g) - self.a @ s.x[:k]                       # costs -log of the vevs after the shift: all at least -log rho
         return float(s.fun), -s.ineqlin.marginals
 
     def step(self, l, nul, width, low, roof, slack=0.0):
@@ -156,18 +157,17 @@ def add(p, terms, seed=1):
 
 def renew(p, b, y, near=2.5, seed=1, record=None):
     """The largest terms of any degree at the sizes of Y that are not listed and come within e^NEAR of the largest one of their equation: put in; number."""
-    n = p.t.n
-    l = -(y[:n] + float(np.log(mv.GST * mv.LAM)))
-    new, bad = [], l.min() < 0
-    cost = np.maximum(l, 1e-3) if bad else l
+    r = Rho(p)
+    r(y[: p.t.n])
+    cost, new = np.maximum(r.even, 1e-3), []                                # neutral products keep their size: the same order inside every equation
     for i, j in enumerate(p.rows):
         f = p.t.c.name[j]
         s = p.r == i
         es = p.e[s].astype(int)
-        u, cuts = (es @ l).min(), []
+        u, cuts = (es @ cost).min(), []
         for _ in range(3):
             r = b.least(f, cost, cuts)
-            if r is None or float(np.dot(r[1], l)) > u + near:
+            if r is None or r[0] > u + near:
                 break
             cuts.append(r[1])
             if not (es == np.array(r[1])).all(1).any():

@@ -309,6 +309,11 @@ class Joint:
             v = np.log(m / MS) - v - np.log(GST)
             r.append(max(v, 0))
             j.append(-d if v > 0 else 0 * d)
+        if self.dress is not None:                                             # the sum of the dressings below DRESS_MAX
+            v = np.exp(self.dress @ y[: self.n] + self.dress.sum(1) * np.log(GST * mv.LAM))
+            a = np.log(v.sum() / self.dress_max)
+            r.append(max(a, 0))
+            j.append(np.r_[(v @ self.dress) / v.sum() * (a > 0), np.zeros(self.n)])
         return np.array(r), np.array(j).reshape(len(r), 2 * self.n)
 
     def solve(self, seed, y=None, wf=0.1, wh=0.3, nfev=400, low=1e-8, forces=True):

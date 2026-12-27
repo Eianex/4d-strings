@@ -6,7 +6,7 @@ size of the late terms over the first coefficient.  W here: every term to DEG, p
 no new one comes within a factor e^NEAR of the largest: all 28 equations are closed with their leading terms.
 start   three stored zeros -> complete zeros                                   -> OUT.pkl
 walk    from a zero of OUT.pkl along the zeros: least miss of the forces with p -> nu K+, e+ pi0 above the limits, dressings below DRESS (and y_t above 0.4, families within a factor FAM of the measured ratios if FAM > 0)
-Run: python FILE start LABELS.pkl OUT.pkl SEED DEG
+Run: python FILE start LABELS.pkl OUT.pkl SEED DEG [ROOF] [DRESS]
      python FILE walk LABELS.pkl IN.pkl I OUT.pkl SEED DEG M_S|LOW-HIGH ROOF DRESS SECONDS [TOP 0/1] [FAM] [RANDOM] [CONTROL] [SLACK]
 """
 
@@ -129,7 +129,10 @@ class Branch:
         return sum(len(r) == 2 for r in rec), sum(len(r) == 4 for r in rec)
 
     def good(self, u):
-        return u is not None and u[: self.n].max() < np.log(self.J.roof) + 0.02 and u[: self.n].min() > -45
+        d = self.J.dress
+        if u is None or self.deep and d is not None and np.exp(d @ u[: self.n] + d.sum(1) * np.log(mw.GST * mw.mv.LAM)).sum() > 1.05 * self.J.dress_max:
+            return False
+        return u[: self.n].max() < np.log(self.J.roof) + 0.02 and u[: self.n].min() > -45
 
     def settle(self, y, rounds=10, log=False, nfev=300):
         """Newton (or least squares) and new terms in turn until nothing changes: y or None."""
@@ -140,7 +143,7 @@ class Branch:
                 return None
             u = self.J.p.newton(y)
             if not self.good(u):
-                r = self.J.solve(0, y, nfev=nfev, forces=False, wh=0, low=1e-18)
+                r = self.J.solve(0, y, nfev=nfev, forces=False, wh=0.1, low=1e-18)
                 u = self.J.p.newton(r.x) if 2 * r.cost < 1e-2 else None
                 u = u if self.good(u) else None
                 if log:
@@ -176,17 +179,18 @@ def points(labels, out, seed, degree):
             pickle.dump(res, open(out, "wb"))
 
 
-def start(labels, out, seed, degree):
+def start(labels, out, seed, degree, roof="0.45", dress="9"):
     t0, res = time.time(), []
     z = json.load(open(mw.DATA / "relations3_zero3d.json"))
     for i, d in enumerate(z["draws"]):
-        b = Branch(labels, int(degree), int(seed), 1e4, 0.45)
+        b = Branch(labels, int(degree), int(seed), 1e4, float(roof), float(dress))
         v = dict(zip(z["on"], d["then"][-1]["vevs"], strict=True))
         rng = np.random.default_rng([int(seed), i])
         for j in range(8):                                                     # the nine new vevs from 1e-13 to 1e-4, drawn: eight tries
             y = b.settle(np.array([v[a] if a in v else [rng.uniform(-30, -9), rng.uniform(-3, 3)] for a in b.T.nm]).T.ravel(), log=True)
             print("  try", j, y is not None, f"{time.time() - t0:.0f} s", flush=True)
             if y is not None:
+                print("  sum of the dressings", round(float(np.exp(b.J.dress @ y[: b.n] + b.J.dress.sum(1) * np.log(mw.GST * mw.mv.LAM)).sum()), 3))
                 break
         print(i, "none" if y is None else b.J.report(y), f"{time.time() - t0:.0f} s", flush=True)
         if y is not None:

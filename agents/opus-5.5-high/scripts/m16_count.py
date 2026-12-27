@@ -4,7 +4,7 @@ r"""F equations at EVERY degree against unknowns, for the characters that keep t
 A field X of class t gives an equation F_X = 0 if some product of vevs of the set S, of any degree, has its label.  Unknowns: vevs on, less one per broken charge (D = 0 fixes the size, the gauge the phase).
 Programme: maximise  |S| - (equations with a term)  over all subsets S of the class-0 fields with D = 0 in the charges and every charge broken.  Terms are added when a solution switches them on, found by an
 integer programme without bound on the degree, so the final maximum is over all degrees.  Hidden non-abelian generators only take unknowns away (and may give relations if their root has class t): done afterwards by `exact`.
-Run: python FILE DEFS.json CACHE.jsonl HIDDEN.jsonl PAIR.json OUT.jsonl SCRATCH SECONDS [KEY,KEY]
+Run: python FILE DEFS.json CACHE.jsonl HIDDEN.jsonl PAIR.json OUT.jsonl SCRATCH SECONDS [KEY,KEY]      SECONDS = 0: only the count with every class-0 field on
 """
 
 import json
@@ -197,7 +197,7 @@ def main(defs, cache, hidden, pair, out, tmp, seconds, keys=""):
         for i, xs in enumerate(sorted(seen.values(), key=lambda v: len(v[0]["class t"]) - v[0]["free"])):
             x, t0 = xs[0], time.time()
             b = Best(ct, cs[h["key"]], x, f"{tmp}/L_{h['key']}.pkl")
-            res, on, e, n = b.search(float(seconds))
+            res, on, e, n = b.search(float(seconds)) if float(seconds) else ("not searched", None, None, 0)
             ex = b.excess(list(range(len(b.zero))))
             rec = {"key": h["key"], "from K": x["from K"], "orbit": i, "characters": len(xs), "class 0": len(b.zero), "class t": len(b.X), "all on: directions - equations": ex, "a set with directions >= equations": res, "its count": e, "rounds": n, "undecided labels": b.t.open, "sets below the programme's count": getattr(b, "wrong", 0),
                    "vevs": on and len(on), "x": x["x"], "on": on and [ct.m.c.name[b.zero[j]] for j in on]}

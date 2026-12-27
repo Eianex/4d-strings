@@ -206,7 +206,7 @@ class Matter:
             else:
                 t1 = (t1 + t1.transpose(0, 2, 1)) / 2
                 am = {"p to e pi0": amp(np.einsum("dij,ia,jb->dab", t1, f["Qu"], f["Qd"])[:, o, o], np.einsum("dij,ia,jb->dab", t2, f["u"], f["e"])[:, o, o])}
-            out[name] = {"masses": [float(f"{v:.2g}") for v in np.linalg.svd(m, compute_uv=False)], "amplitude": am, "years": {k: float(f"{HBAR / (0.938 / 32 / np.pi * (0.1 * max(v, 1e-60) / big**2) ** 2) / YEAR:.1e}") for k, v in am.items()}}
+            out[name] = {"masses": [float(f"{v:.2g}") for v in np.linalg.svd(m, compute_uv=False)], "amplitude": am, "life": {k: HBAR / (0.938 / 32 / np.pi * (0.1 * max(v, 1e-60) / big**2) ** 2) / YEAR for k, v in am.items()}, "years": {k: float(f"{HBAR / (0.938 / 32 / np.pi * (0.1 * max(v, 1e-60) / big**2) ** 2) / YEAR:.1e}") for k, v in am.items()}}
         return out, big
 
     def forces(self, ms, m_s, xs=None):
@@ -225,7 +225,7 @@ class Matter:
         fo = {f"{v:.0e}": self.forces(ms, v) for v in m_s}
         _, yu, yd, ye = self.flavour(z)
         sv = lambda a: [float(f"{v:.2g}") for v in np.linalg.svd(a, compute_uv=False)[:3]]  # noqa: E731
-        pr, _ = self.proton(z, fo["1e+04"][1])
+        pr, _ = self.proton(z, list(fo.values())[-1][1] if m_s[-1] not in (1e6, 3e3) else fo["1e+04"][1])
         return {"largest vev": float(np.exp(z.real.max())), "median vev": float(np.exp(np.median(z.real))), "masses": {k: [float(f"{v:.2g}") for v in s] for k, s in ms.items()}, "yukawas": {"up": sv(yu), "down": sv(yd), "lepton": sv(ye)},
                 "forces, m_S: miss, x": {k: (round(v[0], 2), round(v[1], 2)) for k, v in fo.items()}, "proton": {k: {"masses": v["masses"], "years": v["years"]} for k, v in pr.items()}}
 

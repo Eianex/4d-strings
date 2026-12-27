@@ -207,7 +207,7 @@ La forma λ ∝ cos²2β es *literature*; la cuenta de dobletes, *numerical*; qu
 
 El caso sin modelo que sobra fue escogido entre 791. No es una prueba. En nuestros modelos ninguno de los dos lados tiene hoy una prueba de verdad: hay más masas libres que datos.
 
-**El cálculo que decidiría.** En el 2532, a qué orden permiten las reglas las masas de Q, de la pareja atada (O, T) y de la otra T. **Al menos una de las tres tiene que quedar hacia 10⁹ GeV o por debajo**, es decir 2·10⁻⁹ M_s. Con las tres por encima de 10¹⁰ GeV faltan 1,0 unidades aunque todo lo demás sea libre; con 10⁹, 0,2. Con vevs de 0,1 M_s eso es un término con unos nueve vevs. Si las reglas dan antes las tres masas, el 2532 cae como el 610. Es una pregunta de enteros, sin sorteo de coeficientes, y la contesta `e6_region_masses.py`.
+**El cálculo que decidiría.** En el 2532, a qué orden permiten las reglas las masas de Q, de la pareja atada (O, T) y de la otra T. **Al menos una de las tres tiene que quedar hacia 10⁹ GeV o por debajo**, es decir 2·10⁻⁹ M_s. Con las tres por encima de 10¹⁰ GeV faltan 1,0 unidades aunque los demás fermiones sean libres; con 10⁹, 0,1. Sin contar escalares ligeros. Con vevs de 0,1 M_s eso es un término con unos nueve vevs. Si las reglas dan antes las tres masas, el 2532 cae como el 610. Es una pregunta de enteros, sin sorteo de coeficientes, y la contesta `e6_region_masses.py`.
 
 ## Límites
 

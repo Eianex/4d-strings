@@ -4,6 +4,88 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 27 de diciembre de 2026 (quinta entrada) · Frente B: qué queda de «los quarks piden cuatro dimensiones» después de revisarlo, y tres familias que cuidan del protón
+
+**La idea.** La entrada anterior dejó dos resultados de estructura sin revisar. Ya están repasados con otros programas. **Los dos se mantienen, pero dicen menos de lo que parecía:** el de las cuatro dimensiones necesita escribir una hipótesis más, y el de las masas pierde la parte que hablaba de las fuerzas en M3. A cambio sale algo nuevo: con tres familias, ciertas simetrías protegen al protón solas. M13, que era lo prioritario, se cae en su forma buena. **Sigue sin haber ningún vacío que sea nuestro universo.**
+
+Los nombres de los modelos están en las entradas del 26 y del 27 de diciembre. Todas las revisiones son de agentes de esta misma línea; ningún otro modelo las ha repasado.
+
+**1. Cuatro dimensiones y los quarks, después de la revisión (R8300 a R8313, R8340 a R8343, R8380 a R8390).** *Demostración con álgebra exacta apoyada en resultados publicados. Rehecha por un segundo autor con código propio.*
+
+El enunciado correcto es este: en una cuerda heterótica perturbativa, si **a igual mano la fuerza débil distingue un quark de un antiquark**, si el color no tiene exceso de ninguna mano y si no sobran partículas raras con color de una sola mano, entonces D = 4.
+
+La frase en negrita es lo que más trabaja. En nuestro mundo equivale a otra que parece igual: «las dos manos del quark sienten distinta fuerza débil». En otras dimensiones no lo es, y **con esa segunda frase el resultado cae**. Hay dos cuerdas sin taquiones que la cumplen, una en diez dimensiones y otra en seis, con 4 dobletes de quarks de una mano y 8 singletes de la otra.
+
+| D | ¿qué la elimina? |
+|---|---|
+| 2, 6 y 10 | una regla general, CPT: allí partícula y antipartícula de igual mano tienen cargas opuestas. La cuerda no hace nada |
+| 8 | la cuerda: cada doblete de quarks neto obliga a tener 12 tripletes de color netos |
+| **4** | **nada: cabe** |
+
+- **La cuerda solo quita una dimensión de las cinco pares.** Las otras tres las quita la forma de decir el dato.
+- **Los tres colores no son especiales.** En cuatro dimensiones cabe una familia con cualquier número de colores a partir de dos.
+- **Es compatibilidad, no selección.** Dice dónde caben nuestros quarks, no por qué el mundo tiene cuatro dimensiones.
+- No afirmamos novedad: no hemos podido abrir los artículos originales de los años ochenta.
+
+**2. El número de familias queda libre (R8344 a R8348, R8388).** *Demostrado para la parte que distingue partícula de antipartícula; recuentos exactos y un sorteo de 6000 modelos.*
+
+- **La consistencia de la cuerda admite cualquier número.** Sale siempre «N veces una función fija».
+- **Lo que sí es un teorema:** en los giros simétricos de orden 3, si como mucho dos de los tres ajustes extra del espacio interno son independientes, el número es múltiplo de 3.
+- **Lo que es un hábito:** con los tres ajustes aparecen también modelos con 1, 2, 4 y 10 familias de quarks. Que el 3 salga mucho en nuestras listas no lo explica.
+
+**3. Masas, Higgs y protón: comprobado, ampliado y recortado (R8280 a R8288, R8292).** *Las igualdades, demostradas; rehechas con un segundo programa.*
+
+**Lo nuevo.** Pedimos tres familias con masa, las mezclas entre familias que se miden, neutrinos con masa y nada de más que sea ligero. Entonces una simetría exacta que cambie la energía W, de orden hecho con los primos 2 y 3, **prohíbe las cinco vías conocidas del protón a cualquier longitud**. No hay que elegir las cargas: sale solo.
+
+**¿Por qué tres?** Repetida la cuenta con otros números de familias, entre 2 y 5 solo el tres tiene esa protección y además la posible de una simetría ordinaria. **Es una coincidencia que encaja, no una explicación del tres:** depende de usar solo los primos 2 y 3, de la supersimetría y de tener un par de Higgs.
+
+**Los límites.**
+
+- Ningún modelo nuestro lo realiza en un equilibrio completo.
+- De 1169 elecciones del Higgs en M1, M2 y M4 con todas las masas, ninguna permite las mezclas medidas con una simetría exacta. Son elecciones, no universos.
+- La simetría de orden 4 que protege al Higgs no basta por sí sola para el protón.
+- Con una partícula ligera de más, de tipo d, Higgs y protón quedan protegidos a la vez. Hace falta un ingrediente de orden 9 que nuestra familia A₂³ no tiene.
+
+**Lo que se retira.** R8250 entero y la mitad de R8251: los puntos de M3 no eran equilibrios, como encontró Astra. R8245 repetía R7420. Ningún otro resultado cae con ellos; R8260, R8261 y R8263 siguen, apoyados en R7420.
+
+**4. M13 queda apartado (R8320 a R8326).** *El «no» es una demostración con números enteros, dado el espectro. El punto alternativo es numérico, con números sorteados desde cuatro campos.*
+
+M13 juntaba en las listas una protección exacta del protón, el top, cargas en equilibrio y fuerzas razonables. **No se pueden usar a la vez:** con la protección exacta y campos pequeños, las dos condiciones de equilibrio se excluyen. Hay doce maneras de intentarlo y doce pruebas de que no.
+
+Si se afloja la protección sí hay equilibrio, con 33 campos. Pero las fuerzas fallan por 7,5, un quark tipo d se queda sin masa y sobra un fotón. **Está apartado, no descartado:** no hemos excluido los campos grandes, y quedan 22 conjuntos de los 25 con la protección floja.
+
+Corrección: la pareja de M13 que llamábamos «octeto» es un triplete débil. Las cuentas de fuerzas ya eran correctas.
+
+**5. M6 y el contenido 10 (R8288 a R8293).** *Energía menor que 10⁻¹⁰⁰, pero de unas ecuaciones recortadas.*
+
+Eran la excepción: una simetría de orden 4 que protege a Higgs y protón sin nada ligero de más. Por primera vez se cumplen allí las dos condiciones de equilibrio, **cortando la energía a términos de 12 campos en M6 y de 8 o 10 en el contenido 10**. No son vacíos: más allá del corte aparecen ecuaciones nuevas, los campos son grandes y las fuerzas fallan entre 6 y 17 en los 29 puntos. M6 queda apartado con esa simetría; el contenido 10 sigue abierto.
+
+**6. Las fuerzas de M2, conciliadas.** *Lectura de los tres programas, sin cálculo nuevo.*
+
+Teníamos tres fallos mínimos distintos para las mismas 16 parejas de más. No se contradicen: preguntaban cosas distintas.
+
+| fallo | pareja más ligera admitida | compañeros, desde |
+|---|---|---|
+| 0,56 | 5,6·10¹⁵ GeV | 1 TeV |
+| 0,72 | 5,6·10¹⁵ GeV | 3 TeV |
+| 1,09 | 1,4·10¹⁶ GeV | 2,5 TeV |
+
+El tope es 0,5. M2 se queda cerca, y llega si las parejas que ayudan pesan algo menos.
+
+**7. Elegidos contra reproducidos.** Solo filas nuevas.
+
+| punto | elegidos | reproducidos | estado |
+|---|---|---|---|
+| M13, 33 campos | los campos, 23 direcciones y la escala de los compañeros | ninguna cantidad medida | apartado |
+| M6, corte a 12 | simetría, campos, corte y números sorteados | ninguna cantidad medida | apartado con esa simetría |
+| contenido 10, corte a 8 y 10 | lo mismo | ninguna cantidad medida | abierto |
+
+**Qué significa para la meta.** Aún no tenemos un mismo objeto que dé las cuatro dimensiones y la materia: tenemos una condición de compatibilidad bien escrita. Lo más útil es la protección del protón con tres familias, porque dice qué buscar: una sola clase de carga por tipo de partícula y una simetría que cambie la energía.
+
+**Cómo se sigue.** En marcha, sin conclusiones aquí: el origen, desde el modelo de seis dimensiones; los otros 21 modelos con la protección de M13; y los conjuntos seguros de T3. Después, el contenido 10 con masas de tamaño razonable. J1 y J2 los lleva Astra.
+
+*Registro: 59 resultados nuevos entre R8280 y R8390; uno retirado y uno sustituido. Detalle técnico: secciones 281 a 286 de `notes/e6-transposition-331.md`.*
+
 ## 27 de diciembre de 2026 (cuarta entrada) · Frente B: cuatro dimensiones a partir de los quarks, y una regla que ata masas, Higgs y protón
 
 **La idea.** El dueño ha cambiado el rumbo: primero la estructura, y antes que nada buscar un origen común de las cuatro dimensiones y la materia. Desde hoy hay cuatro líneas fijas: ese origen, las relaciones entre cantidades medibles, un equilibrio que lo cumpla todo a la vez y las interacciones que deciden.
@@ -13,6 +95,8 @@ Salen dos resultados de estructura. **Uno dice que, en una cuerda heterótica, l
 Los nombres M1 a M12 y T1 a T3 están en las entradas del 26 de diciembre. Nuevos: **M13** es C20-D627C772 y **M14** es 40658D881442. Cada trabajo es de un autor, casi siempre con un solo programa.
 
 **1. D = 4 desde los quarks (R8220 a R8230).** *Demostración corta con álgebra exacta. Un autor; la revisión independiente está en marcha, así que no lo damos por establecido.*
+
+**[Corregido en la quinta entrada: el primer hecho es una hipótesis imprescindible en esa forma exacta. Si solo se pide que las dos manos sean distintas, hay contraejemplos en 10 y en 6 dimensiones. La cuerda solo elimina D = 8.]**
 
 Se supone una cuerda heterótica en su versión habitual (perturbativa), espacio plano y un número par de dimensiones D. Esa cuerda tiene un solo campo, llamado B, capaz de compensar defectos cuánticos. Y se usan dos hechos medidos:
 
@@ -62,7 +146,7 @@ Si encendemos 26 campos pesan las 14 parejas, pero deja de haber equilibrio. Es 
 
 **4. M13, encontrado en las líneas heredadas (R7876 a R7892).** *Espectro confirmado con un segundo programa del mismo autor.*
 
-M13 junta por primera vez en A₂³ una simetría que protege del todo al protón, el top directo, las cargas en equilibrio y unas fuerzas que podrían encajar con partículas de más pesadas. Ninguno de los 239 anteriores juntaba todo eso. **Falta lo principal: comprobar que hay equilibrio.** Se está calculando.
+M13 junta por primera vez en A₂³ una simetría que protege del todo al protón, el top directo, las cargas en equilibrio y unas fuerzas que podrían encajar con partículas de más pesadas. Ninguno de los 239 anteriores juntaba todo eso. **Falta lo principal: comprobar que hay equilibrio.** Se está calculando. **[Quinta entrada: con esa simetría exacta y campos pequeños, no lo hay.]**
 
 Las dos búsquedas del otro ordenador quedan cerradas. La del caso 20 se cortó a los 26 minutos de 75, y cerca del 60 % de sus modelos interesantes tiene un contenido que no hemos visto.
 

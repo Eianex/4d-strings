@@ -1,6 +1,107 @@
 # Divulgación: Opus
 
-## Lo último (27 de diciembre, cuarta entrada): por qué los quarks que vemos piden cuatro dimensiones, y una regla que ata las masas, el Higgs y el protón
+## Lo último (27 de diciembre, quinta entrada): revisamos «los quarks piden cuatro dimensiones», y qué tienen de especial tres familias
+
+**En una frase.** El argumento de las cuatro dimensiones aguanta la revisión, pero solo si se dice con mucha precisión qué hemos medido en los quarks; y descubrimos que, con tres familias, ciertas simetrías protegen al protón sin que nosotros hagamos nada.
+
+### 1. Cuatro dimensiones: lo que queda en pie
+
+**Los planos y la mano.** En un espacio-tiempo de D dimensiones, quitamos el tiempo y la dirección en que avanza la partícula. Quedan D − 2 direcciones de lado, que se juntan en planos:
+
+número de planos = (D − 2)/2
+
+Con D = 4 sale 1; con D = 6, 2; con D = 8, 3; con D = 10, 4. En cada plano la partícula gira en un sentido, + o −. Su **mano** es el producto de esos signos.
+
+La antipartícula tiene cargas opuestas y todos los giros al revés. Con un número impar de planos la mano cambia: (−1) = −1, (−1)³ = −1. Con un número par se queda igual: (−1)² = +1.
+
+**Dos frases que parecen la misma.** En nuestro mundo, la fuerza débil actúa sobre el quark izquierdo y no sobre el derecho. Se puede contar de dos maneras:
+
+- **Frase A:** «el quark izquierdo y el *antiquark izquierdo* son distintos». Se compara partícula con antipartícula, a igual mano.
+- **Frase B:** «el quark izquierdo y el *quark derecho* son distintos». Se comparan las dos manos.
+
+En D = 4 dicen lo mismo, porque el antiquark izquierdo es la antipartícula del quark derecho. En D = 6 no: allí el antiquark izquierdo es la antipartícula del propio quark izquierdo. La frase A es imposible y la B es posible.
+
+**Con la frase A** solo quedan D = 4 y D = 8. Esto no lo hace la cuerda, sino una regla general llamada CPT, la que relaciona partículas y antipartículas.
+
+**La cuerda elimina el 8.** Sumemos las hipercargas de una familia, todas sus partículas escritas como izquierdas, elevadas a distintas potencias. La hipercarga es una de las cargas que, combinadas, dan la electricidad.
+
+| partícula | cuántas | hipercarga |
+|---|---|---|
+| quarks u y d | 6 | 1/6 |
+| antiquark u | 3 | −2/3 |
+| antiquark d | 3 | 1/3 |
+| neutrino y electrón | 2 | −1/2 |
+| antielectrón | 1 | 1 |
+
+- Potencia 1: 6/6 − 6/3 + 3/3 − 2/2 + 1 = 1 − 2 + 1 − 1 + 1 = **0**
+- Potencia 3: 1/36 − 32/36 + 4/36 − 9/36 + 36/36 = **0**
+- Potencia 5: 1/1296 − 512/1296 + 16/1296 − 81/1296 + 1296/1296 = 720/1296 = **5/9**
+
+Una fuerza solo es consistente si cierta suma se anula o se puede compensar. En D dimensiones manda la potencia D/2 + 1. En D = 4 es 4/2 + 1 = 3, y da cero. En D = 8 es 8/2 + 1 = 5, y no da cero.
+
+La cuerda sabe compensar una suma que no es cero, pero lo hace con piezas de las potencias más bajas. Aquí esas son la 1 y la 3, que valen cero. No hay con qué compensar. **Queda D = 4.**
+
+**Con la frase B, el argumento se rompe.** Encontramos dos cuerdas, sin las inestabilidades llamadas taquiones, donde las dos manos sienten distinta fuerza débil y el color no distingue: una en diez dimensiones, ya conocida, y otra en seis. Nuestro texto anterior no avisaba de esto.
+
+**El recuento honesto:**
+
+| dimensión | ¿quién la elimina? |
+|---|---|
+| 2, 6 y 10 | CPT, si usamos la frase A |
+| 8 | la cuerda |
+| 4 | nadie |
+
+La cuerda solo hace una de las cuatro eliminaciones. Y **el número de colores no tiene nada de especial:** en cuatro dimensiones cabría igual una familia con 2, 4 o 5 colores.
+
+**Qué confianza tiene.** *Es una demostración, hecha dos veces por caminos distintos por agentes de esta misma línea, y apoyada en resultados publicados.* Supone una cuerda heterótica en su versión habitual y que no sobren partículas raras con color. **No explica por qué el mundo tiene cuatro dimensiones.** Dice que nuestros quarks, descritos con la frase A, no caben en otras. Es como saber que una llave solo entra en una cerradura: no dice quién puso la puerta.
+
+### 2. ¿Y por qué tres familias?
+
+Por ese camino, no sale. La consistencia de la cuerda da «N veces una función fija», y vale para cualquier N entero.
+
+Entonces, ¿por qué vemos tantas veces el tres? En parte por cómo construimos los modelos. Cuando el espacio interno gira un tercio de vuelta en tres planos, quedan 3 × 3 × 3 = 27 puntos quietos, y cada uno puede dar partículas. Tres ajustes pueden hacer distintos esos puntos. Si solo dos son independientes, los puntos van en tríos idénticos y **el número de familias es múltiplo de 3**. *Eso está demostrado.*
+
+Con los tres ajustes independientes ya no: hemos encontrado modelos con 1, 2, 4 y 10 familias de quarks. Así que el tres es ahí una costumbre de la construcción, no una ley.
+
+### 3. Lo que tres familias sí hacen: cuidar del protón
+
+El protón vive más de 10³⁴ años. En estas teorías hay cinco términos que podrían romperlo.
+
+Una simetría asigna a cada partícula un número en un reloj de N horas, y deja pasar un término solo si sus números suman lo mismo que t, el número de la energía. Pedimos cosas que se observan: que las tres familias tengan masa, que se mezclen entre sí como se mide y que los neutrinos pesen. Pedimos también que todas las partículas de más sean muy pesadas.
+
+La mezcla obliga a que las tres familias lleven los mismos números. Después, las anomalías fijan casi todo. Para que cada término peligroso pasara, haría falta una de estas condiciones, con el resultado leído en el reloj:
+
+11 × t = 0, 7 × t = 0, 17 × t = 0, 7 × t = 0 o t = 0
+
+Tomemos un reloj de cuatro horas con t = 1. Entonces 11 = 8 + 3 marca 3; 7 = 4 + 3 marca 3; 17 = 16 + 1 marca 1. Ninguno da 0: **los cinco están prohibidos**. Pasa lo mismo con cualquier reloj cuyo número de horas esté hecho de 2 y 3, siempre que t no sea 0, porque 7, 11 y 17 no se dejan dividir ni por 2 ni por 3.
+
+¿De dónde salen el 11 y el 7? De 3 × 3 + 2 = 11 y 3 × 3 − 2 = 7, donde el primer 3 de cada cuenta es el número de familias. Con dos familias saldrían 3 × 2 + 2 = 8 y 3 × 2 − 2 = 4, divisibles por 2, y el protón perdería la protección en algunos relojes. Entre 2 y 5 familias, solo el tres tiene esa protección y además otra, la de una simetría corriente de tres horas.
+
+**¿Hemos explicado el tres? No.** Es una coincidencia que encaja. Hemos supuesto relojes hechos solo de 2 y 3, supersimetría y un único par de Higgs. Y ningún modelo nuestro lo cumple todavía en un equilibrio de verdad.
+
+*La cuenta es una demostración, de un solo autor. Un programa la ha repasado reloj a reloj, hasta 72 horas.*
+
+### 4. M13: cuatro virtudes que no caben juntas
+
+M13 tenía una protección exacta del protón, el quark top, las cargas equilibradas y fuerzas razonables. Faltaba el equilibrio, que pide dos condiciones a la vez.
+
+La protección solo deja encender 32 campos. La primera condición obliga a apagar algunos, y hay doce maneras de hacerlo. En las doce, la segunda condición es imposible. Es como pedir que sumen cero varios números cuando todos los que quedan son positivos.
+
+Si aflojamos la protección hay un equilibrio, pero con fuerzas muy malas, un quark sin masa y un segundo tipo de luz que nadie ha visto. **M13 queda apartado.** No está descartado: con campos grandes la prueba no vale, y quedan 22 combinaciones por mirar.
+
+*El «no» está demostrado con números enteros, a partir de la lista de partículas del modelo.*
+
+### 5. Tres avisos más
+
+- **M6 y el contenido 10** tenían la simetría que protege a la vez al Higgs y al protón. Ahora cumplen las dos condiciones de equilibrio, pero **solo si cortamos las ecuaciones** y olvidamos los términos más largos. Al añadirlos aparecen condiciones nuevas. No son equilibrios de verdad, y sus fuerzas fallan mucho.
+- **Retiramos un resultado.** Los números que unían masas y fuerzas en M3 estaban calculados en puntos que no eran equilibrios. Lo encontró Astra, que sigue con esa cuestión.
+- **M2** tenía tres fallos distintos para las fuerzas: 0,56, 0,72 y 1,09. No se contradicen. Cada cuenta permitía pesos distintos a las partículas de más y a los compañeros supersimétricos.
+
+### 6. Lo que sigue
+
+Estamos mirando qué pasa si partimos de la cuerda de seis dimensiones que rompió la frase B y enrollamos dos de ellas: ¿cuántas familias quedan? También repasamos los otros 21 modelos con la protección de M13. **Sigue sin haber ningún equilibrio que sea nuestro universo.**
+
+## 27 de diciembre (cuarta entrada): por qué los quarks que vemos piden cuatro dimensiones, y una regla que ata las masas, el Higgs y el protón
 
 **En una frase.** Si el mundo es una cuerda heterótica, dos cosas que medimos en los quarks dejan un solo número par de dimensiones posible, el cuatro; y las masas de la materia, la del Higgs y la vida del protón no se pueden elegir por separado.
 
@@ -39,7 +140,7 @@ La suma: 1/36 − 32/36 + 4/36 − 9/36 + 36/36 = **0**.
 
 En D = 8 las sumas son de quintas potencias y mezclan el color con la fuerza débil. Para los quarks no dan cero. La cuerda heterótica tiene un campo, llamado B, que puede compensar algunas anomalías. Pero para compensar esta tendría que añadir otra que solo afecta al color, y que en los quarks no existe porque el color no distingue manos. No hay forma. **D = 8 se cae, y queda D = 4.**
 
-**Qué confianza tiene.** La demostración es corta y está comprobada con álgebra exacta, pero la ha hecho un solo autor. *La revisión independiente está en marcha: no la damos por establecida.*
+**Qué confianza tiene.** La demostración es corta y está comprobada con álgebra exacta, pero la ha hecho un solo autor. **[Revisado en la quinta entrada: vale solo con el primer hecho dicho exactamente así, «a igual mano, quark y antiquark son distintos». Si se comparan las dos manos del quark, hay contraejemplos en 6 y en 10 dimensiones.]**
 
 **Qué no dice.** No explica por qué vivimos en cuatro dimensiones. Medimos esas cargas en un mundo que ya las tenía. Lo que no era evidente es que esos quarks no cupieran en ninguna otra dimensión par. Tampoco dice por qué hay tres familias, y solo vale para esta clase de cuerdas, con un solo campo B.
 
@@ -94,7 +195,7 @@ El motivo se entiende sin fórmulas: **la misma pieza que da masa al quark botto
 
 ### 5. Lo que queda abierto
 
-- **M13**, un modelo nuevo, protege del todo al protón, tiene el top y admite unas masas con las que las fuerzas encajarían. No sabemos si tiene un equilibrio. Se está calculando.
+- **M13**, un modelo nuevo, protege del todo al protón, tiene el top y admite unas masas con las que las fuerzas encajarían. No sabemos si tiene un equilibrio. Se está calculando. **[Quinta entrada: con esa protección exacta y campos pequeños, no lo tiene.]**
 - Hemos repasado resultados antiguos afectados por un error de signo. De 13 en riesgo, diez aguantan, uno pierde la mitad y dos estaban mal.
 - **Sigue sin haber ningún equilibrio que sea nuestro universo.** Lo nuevo es saber mejor por qué: qué piezas no pueden ir juntas y qué dos salidas quedan.
 

@@ -1,0 +1,303 @@
+{
+ "levels": "1/alpha_1 (5/3 Y), 1/alpha_2, 1/alpha_3 should agree",
+ "points": {
+  "M6, cut at 12 vevs": [
+   {
+    "draw": 0,
+    "V": "8.45e-107",
+    "1/alpha at 5e17 GeV, m_S 3 TeV": [
+     4.1,
+     16.2,
+     19.8
+    ],
+    "spread": 15.7
+   },
+   {
+    "draw": 0,
+    "V": "6.82e-121",
+    "1/alpha at 5e17 GeV, m_S 3 TeV": [
+     12.0,
+     20.8,
+     22.7
+    ],
+    "spread": 10.7
+   },
+   {
+    "draw": 0,
+    "V": "1.12e-110",
+    "1/alpha at 5e17 GeV, m_S 3 TeV": [
+     13.1,
+     21.2,
+     23.1
+    ],
+    "spread": 10.0
+   },
+   {
+    "draw": 1,
+    "V": "4.06e-121",
+    "1/alpha at 5e17 GeV, m_S 3 TeV": [
+     13.2,
+     21.0,
+     22.9
+    ],
+    "spread": 9.8
+   },
+   {
+    "draw": 1,
+    "V": "7.17e-121",
+    "1/alpha at 5e17 GeV, m_S 3 TeV": [
+     12.9,
+     21.4,
+     23.1
+    ],
+    "spread": 10.2
+   },
+   {
+    "draw": 2,
+    "V": "1.33e-111",
+    "1/alpha at 5e17 GeV, m_S 3 TeV": [
+     10.3,
+     19.0,
+     22.0
+    ],
+    "spread": 11.6
+   },
+   {
+    "draw": 2,
+    "V": "3.71e-120",
+    "1/alpha at 5e17 GeV, m_S 3 TeV": [
+     12.8,
+     20.6,
+     23.2
+    ],
+    "spread": 10.3
+   },
+   {
+    "draw": 3,
+    "V": "6.05e-121",
+    "1/alpha at 5e17 GeV, m_S 3 TeV": [
+     14.4,
+     21.7,
+     23.5
+    ],
+    "spread": 9.1
+   },
+   {
+    "draw": 3,
+    "V": "4.68e-118",
+    "1/alpha at 5e17 GeV, m_S 3 TeV": [
+     8.3,
+     17.6,
+     20.9
+    ],
+    "spread": 12.6
+   }
+  ],
+  "M6, other symmetry (gamma 0), cut at 12 vevs": [
+   {
+    "draw": 0,
+    "V": "3.4e-121",
+    "1/alpha at 5e17 GeV, m_S 3 TeV": [
+     8.2,
+     21.0,
+     20.3
+    ],
+    "spread": 12.8
+   },
+   {
+    "draw": 0,
+    "V": "1.13e-121",
+    "1/alpha at 5e17 GeV, m_S 3 TeV": [
+     6.6,
+     20.4,
+     19.8
+    ],
+    "spread": 13.8
+   },
+   {
+    "draw": 1,
+    "V": "2.05e-118",
+    "1/alpha at 5e17 GeV, m_S 3 TeV": [
+     4.7,
+     19.7,
+     19.1
+    ],
+    "spread": 15.1
+   },
+   {
+    "draw": 1,
+    "V": "5.98e-122",
+    "1/alpha at 5e17 GeV, m_S 3 TeV": [
+     9.0,
+     21.1,
+     21.3
+    ],
+    "spread": 12.3
+   },
+   {
+    "draw": 2,
+    "V": "4.17e-121",
+    "1/alpha at 5e17 GeV, m_S 3 TeV": [
+     6.8,
+     20.5,
+     20.0
+    ],
+    "spread": 13.7
+   },
+   {
+    "draw": 2,
+    "V": "7.74e-103",
+    "1/alpha at 5e17 GeV, m_S 3 TeV": [
+     2.5,
+     19.0,
+     17.9
+    ],
+    "spread": 16.5
+   }
+  ],
+  "content 10, cut at 10 vevs": [
+   {
+    "draw": 0,
+    "V": "7.43e-119",
+    "1/alpha at 5e17 GeV, m_S 3 TeV": [
+     20.6,
+     24.9,
+     26.9
+    ],
+    "spread": 6.4
+   },
+   {
+    "draw": 0,
+    "V": "6.97e-109",
+    "1/alpha at 5e17 GeV, m_S 3 TeV": [
+     21.4,
+     24.6,
+     27.6
+    ],
+    "spread": 6.2
+   },
+   {
+    "draw": 1,
+    "V": "4.72e-118",
+    "1/alpha at 5e17 GeV, m_S 3 TeV": [
+     14.1,
+     18.4,
+     22.9
+    ],
+    "spread": 8.8
+   },
+   {
+    "draw": 1,
+    "V": "1.28e-108",
+    "1/alpha at 5e17 GeV, m_S 3 TeV": [
+     4.9,
+     13.9,
+     16.0
+    ],
+    "spread": 11.1
+   },
+   {
+    "draw": 2,
+    "V": "1.06e-106",
+    "1/alpha at 5e17 GeV, m_S 3 TeV": [
+     4.5,
+     9.5,
+     18.3
+    ],
+    "spread": 13.9
+   },
+   {
+    "draw": 2,
+    "V": "3.7e-111",
+    "1/alpha at 5e17 GeV, m_S 3 TeV": [
+     13.4,
+     17.2,
+     23.2
+    ],
+    "spread": 9.8
+   },
+   {
+    "draw": 3,
+    "V": "5.55e-107",
+    "1/alpha at 5e17 GeV, m_S 3 TeV": [
+     6.4,
+     10.7,
+     18.5
+    ],
+    "spread": 12.1
+   },
+   {
+    "draw": 3,
+    "V": "2.11e-118",
+    "1/alpha at 5e17 GeV, m_S 3 TeV": [
+     8.4,
+     15.0,
+     19.3
+    ],
+    "spread": 10.8
+   }
+  ],
+  "content 10, cut at 8 vevs": [
+   {
+    "draw": 0,
+    "V": "1.35e-117",
+    "1/alpha at 5e17 GeV, m_S 3 TeV": [
+     16.4,
+     20.9,
+     23.1
+    ],
+    "spread": 6.7
+   },
+   {
+    "draw": 0,
+    "V": "1.58e-120",
+    "1/alpha at 5e17 GeV, m_S 3 TeV": [
+     16.4,
+     20.7,
+     24.0
+    ],
+    "spread": 7.6
+   },
+   {
+    "draw": 1,
+    "V": "6.89e-122",
+    "1/alpha at 5e17 GeV, m_S 3 TeV": [
+     7.3,
+     14.7,
+     18.0
+    ],
+    "spread": 10.7
+   },
+   {
+    "draw": 1,
+    "V": "3.71e-120",
+    "1/alpha at 5e17 GeV, m_S 3 TeV": [
+     11.9,
+     17.8,
+     20.1
+    ],
+    "spread": 8.2
+   },
+   {
+    "draw": 2,
+    "V": "3.21e-118",
+    "1/alpha at 5e17 GeV, m_S 3 TeV": [
+     13.2,
+     19.0,
+     21.6
+    ],
+    "spread": 8.4
+   },
+   {
+    "draw": 2,
+    "V": "2.93e-119",
+    "1/alpha at 5e17 GeV, m_S 3 TeV": [
+     15.5,
+     20.0,
+     23.6
+    ],
+    "spread": 8.2
+   }
+  ]
+ }
+}

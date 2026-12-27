@@ -1,0 +1,694 @@
+{
+"C20-D627C772": [
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 32,
+"cubics": 5,
+"D and cubic F": "no",
+"classes": 1
+}
+],
+"1968DD53FF16": [
+{
+"symmetry": "baryon triality",
+"net N": 0,
+"invariant fields": 53,
+"cubics": 19,
+"D and cubic F": "yes",
+"classes": 2
+}
+],
+"51F24FDA066A_1_0": [
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 31,
+"cubics": 2,
+"D and cubic F": "yes",
+"classes": 4
+}
+],
+"6374FA772407": [
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 40,
+"cubics": 10,
+"D and cubic F": "yes",
+"classes": 4
+},
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 44,
+"cubics": 4,
+"D and cubic F": "yes",
+"classes": 1
+}
+],
+"7F5B675CA9CA": [
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 37,
+"cubics": 7,
+"D and cubic F": "yes",
+"classes": 4
+},
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 45,
+"cubics": 12,
+"D and cubic F": "yes",
+"classes": 1
+}
+],
+"895B777C7EE3": [
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 40,
+"cubics": 8,
+"D and cubic F": "yes",
+"classes": 3
+},
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 50,
+"cubics": 9,
+"D and cubic F": "yes",
+"classes": 12
+},
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 52,
+"cubics": 12,
+"D and cubic F": "yes",
+"classes": 12
+},
+{
+"symmetry": "baryon triality",
+"net N": -18,
+"invariant fields": 47,
+"cubics": 3,
+"D and cubic F": "yes",
+"classes": 3
+}
+],
+"9099763C47ED": [
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 42,
+"cubics": 5,
+"D and cubic F": "yes",
+"classes": 4
+}
+],
+"B279384404F5_0_0": [
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 37,
+"cubics": 7,
+"D and cubic F": "yes",
+"classes": 4
+},
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 45,
+"cubics": 12,
+"D and cubic F": "yes",
+"classes": 1
+}
+],
+"B33DCE8B5871": [
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 44,
+"cubics": 13,
+"D and cubic F": "yes",
+"classes": 2
+}
+],
+"B8CDD4279DA2": [
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 48,
+"cubics": 12,
+"D and cubic F": "yes",
+"classes": 16
+},
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 54,
+"cubics": 13,
+"D and cubic F": "yes",
+"classes": 16
+},
+{
+"symmetry": "baryon triality",
+"net N": 9,
+"invariant fields": 44,
+"cubics": 13,
+"D and cubic F": "no",
+"classes": 16
+}
+],
+"C14C91A0588D": [
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 36,
+"cubics": 7,
+"D and cubic F": "no",
+"classes": 6
+},
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 38,
+"cubics": 6,
+"D and cubic F": "yes",
+"classes": 12
+},
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 40,
+"cubics": 4,
+"D and cubic F": "yes",
+"classes": 2
+},
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 40,
+"cubics": 5,
+"D and cubic F": "yes",
+"classes": 12
+},
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 40,
+"cubics": 8,
+"D and cubic F": "no",
+"classes": 6
+},
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 42,
+"cubics": 7,
+"D and cubic F": "yes",
+"classes": 6
+},
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 44,
+"cubics": 9,
+"D and cubic F": "yes",
+"classes": 6
+},
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 46,
+"cubics": 9,
+"D and cubic F": "yes",
+"classes": 15
+},
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 48,
+"cubics": 9,
+"D and cubic F": "yes",
+"classes": 3
+},
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 50,
+"cubics": 10,
+"D and cubic F": "yes",
+"classes": 6
+},
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 52,
+"cubics": 10,
+"D and cubic F": "yes",
+"classes": 6
+},
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 54,
+"cubics": 15,
+"D and cubic F": "yes",
+"classes": 6
+},
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 56,
+"cubics": 16,
+"D and cubic F": "yes",
+"classes": 6
+},
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 56,
+"cubics": 18,
+"D and cubic F": "yes",
+"classes": 6
+},
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 56,
+"cubics": 20,
+"D and cubic F": "yes",
+"classes": 6
+},
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 78,
+"cubics": 40,
+"D and cubic F": "yes",
+"classes": 2
+},
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 80,
+"cubics": 40,
+"D and cubic F": "yes",
+"classes": 1
+},
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 84,
+"cubics": 41,
+"D and cubic F": "yes",
+"classes": 2
+},
+{
+"symmetry": "baryon triality",
+"net N": 0,
+"invariant fields": 35,
+"cubics": 7,
+"D and cubic F": "yes",
+"classes": 18
+},
+{
+"symmetry": "baryon triality",
+"net N": 0,
+"invariant fields": 37,
+"cubics": 7,
+"D and cubic F": "no",
+"classes": 6
+},
+{
+"symmetry": "baryon triality",
+"net N": 0,
+"invariant fields": 39,
+"cubics": 6,
+"D and cubic F": "yes",
+"classes": 12
+},
+{
+"symmetry": "baryon triality",
+"net N": 0,
+"invariant fields": 41,
+"cubics": 4,
+"D and cubic F": "yes",
+"classes": 2
+},
+{
+"symmetry": "baryon triality",
+"net N": 0,
+"invariant fields": 41,
+"cubics": 8,
+"D and cubic F": "no",
+"classes": 6
+},
+{
+"symmetry": "baryon triality",
+"net N": 0,
+"invariant fields": 41,
+"cubics": 9,
+"D and cubic F": "yes",
+"classes": 9
+},
+{
+"symmetry": "baryon triality",
+"net N": 0,
+"invariant fields": 43,
+"cubics": 11,
+"D and cubic F": "yes",
+"classes": 9
+},
+{
+"symmetry": "baryon triality",
+"net N": 0,
+"invariant fields": 43,
+"cubics": 12,
+"D and cubic F": "yes",
+"classes": 12
+},
+{
+"symmetry": "baryon triality",
+"net N": 0,
+"invariant fields": 45,
+"cubics": 10,
+"D and cubic F": "yes",
+"classes": 9
+},
+{
+"symmetry": "baryon triality",
+"net N": 0,
+"invariant fields": 45,
+"cubics": 16,
+"D and cubic F": "yes",
+"classes": 2
+},
+{
+"symmetry": "baryon triality",
+"net N": 0,
+"invariant fields": 47,
+"cubics": 12,
+"D and cubic F": "yes",
+"classes": 6
+},
+{
+"symmetry": "baryon triality",
+"net N": 0,
+"invariant fields": 49,
+"cubics": 12,
+"D and cubic F": "yes",
+"classes": 6
+},
+{
+"symmetry": "baryon triality",
+"net N": 0,
+"invariant fields": 49,
+"cubics": 14,
+"D and cubic F": "yes",
+"classes": 6
+},
+{
+"symmetry": "baryon triality",
+"net N": 0,
+"invariant fields": 51,
+"cubics": 16,
+"D and cubic F": "yes",
+"classes": 8
+},
+{
+"symmetry": "baryon triality",
+"net N": 0,
+"invariant fields": 53,
+"cubics": 15,
+"D and cubic F": "yes",
+"classes": 6
+},
+{
+"symmetry": "baryon triality",
+"net N": 0,
+"invariant fields": 55,
+"cubics": 18,
+"D and cubic F": "yes",
+"classes": 9
+},
+{
+"symmetry": "baryon triality",
+"net N": 0,
+"invariant fields": 57,
+"cubics": 16,
+"D and cubic F": "yes",
+"classes": 6
+},
+{
+"symmetry": "baryon triality",
+"net N": 0,
+"invariant fields": 57,
+"cubics": 20,
+"D and cubic F": "yes",
+"classes": 6
+},
+{
+"symmetry": "baryon triality",
+"net N": 0,
+"invariant fields": 57,
+"cubics": 22,
+"D and cubic F": "yes",
+"classes": 9
+},
+{
+"symmetry": "baryon triality",
+"net N": 0,
+"invariant fields": 61,
+"cubics": 22,
+"D and cubic F": "yes",
+"classes": 12
+},
+{
+"symmetry": "baryon triality",
+"net N": 0,
+"invariant fields": 63,
+"cubics": 23,
+"D and cubic F": "yes",
+"classes": 6
+},
+{
+"symmetry": "baryon triality",
+"net N": 0,
+"invariant fields": 65,
+"cubics": 27,
+"D and cubic F": "yes",
+"classes": 6
+},
+{
+"symmetry": "baryon triality",
+"net N": 0,
+"invariant fields": 87,
+"cubics": 46,
+"D and cubic F": "yes",
+"classes": 2
+}
+],
+"C20-463D9208": [
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 33,
+"cubics": 6,
+"D and cubic F": "yes",
+"classes": 1
+}
+],
+"C4FEBEC13A70": [
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 48,
+"cubics": 18,
+"D and cubic F": "yes",
+"classes": 18
+},
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 50,
+"cubics": 22,
+"D and cubic F": "yes",
+"classes": 18
+}
+],
+"CE416AD415F5": [
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 44,
+"cubics": 7,
+"D and cubic F": "yes",
+"classes": 8
+}
+],
+"D5399B351EE1": [
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 42,
+"cubics": 5,
+"D and cubic F": "yes",
+"classes": 12
+}
+],
+"E4E3A63AB7D7": [
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 46,
+"cubics": 7,
+"D and cubic F": "yes",
+"classes": 4
+},
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 48,
+"cubics": 12,
+"D and cubic F": "yes",
+"classes": 8
+}
+],
+"E62FC0CF2572": [
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 44,
+"cubics": 8,
+"D and cubic F": "yes",
+"classes": 6
+},
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 46,
+"cubics": 4,
+"D and cubic F": "yes",
+"classes": 6
+},
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 50,
+"cubics": 11,
+"D and cubic F": "yes",
+"classes": 6
+},
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 54,
+"cubics": 10,
+"D and cubic F": "yes",
+"classes": 6
+},
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 54,
+"cubics": 11,
+"D and cubic F": "yes",
+"classes": 6
+},
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 58,
+"cubics": 15,
+"D and cubic F": "yes",
+"classes": 6
+}
+],
+"E62FC0CF2572_0_0": [
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 38,
+"cubics": 4,
+"D and cubic F": "yes",
+"classes": 3
+},
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 52,
+"cubics": 16,
+"D and cubic F": "yes",
+"classes": 3
+},
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 54,
+"cubics": 12,
+"D and cubic F": "yes",
+"classes": 3
+}
+],
+"EE9FA312E5A0": [
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 43,
+"cubics": 9,
+"D and cubic F": "yes",
+"classes": 2
+},
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 49,
+"cubics": 12,
+"D and cubic F": "yes",
+"classes": 4
+}
+],
+"F290380298E1": [
+{
+"symmetry": "baryon triality",
+"net N": 18,
+"invariant fields": 47,
+"cubics": 1,
+"D and cubic F": "yes",
+"classes": 2
+},
+{
+"symmetry": "baryon triality",
+"net N": 18,
+"invariant fields": 49,
+"cubics": 11,
+"D and cubic F": "yes",
+"classes": 2
+}
+],
+"F7127FEAD9A5": [
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 56,
+"cubics": 18,
+"D and cubic F": "yes",
+"classes": 4
+}
+],
+"FC476E787E1E": [
+{
+"symmetry": "B+L-2Y",
+"net N": 3,
+"invariant fields": 47,
+"cubics": 5,
+"D and cubic F": "yes",
+"classes": 18
+}
+]
+}

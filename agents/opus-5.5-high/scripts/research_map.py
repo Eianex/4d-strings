@@ -134,7 +134,8 @@ def join(words):
 
 VERDICT = {
     "10": ("O", "Abierto: una simetría del espacio interno prohíbe la masa del Higgs y salva al protón, pero falta el equilibrio y no hay un top único.",
-           "Con 42 campos encendidos todo lo demás puede pesar. De sus seis variantes limpias solo una deja masa a las tres familias de tipo d. En ella un conjunto de 25 campos tiene 14 condiciones para 14 direcciones libres, pero con diez campos por término deja doce partículas de más sin pareja. Sin decidir. Repasadas sus seis variantes limpias, cinco no pueden dar masa a las tres familias de tipo d; la sexta sigue sin decidir tras dos horas de búsqueda. ", "R7384; R7445; R7446"),
+           "Con 42 campos encendidos todo lo demás puede pesar. De sus seis variantes limpias solo una deja masa a las tres familias de tipo d. En ella un conjunto de 25 campos tiene 14 condiciones para 14 direcciones libres, pero con diez campos por término deja doce partículas de más sin pareja. Sin decidir. Repasadas sus seis variantes limpias, cinco no pueden dar masa a las tres familias de tipo d; la sexta sigue sin decidir tras dos horas de búsqueda. "
+           "El 27 de diciembre se hallaron equilibrios con la energía cortada a ocho y a diez campos, que no valen con todos los términos. ", "R7384; R7445; R7446; R8290; R8293"),
     "26": ("O", "Abierto otra vez: fuerzas y top directo pasan con solo paridad de materia. Con su simetría exacta no se halló equilibrio, pero exigirla exacta era una elección nuestra.",
            "Esto último venía de una primera cuenta que miraba solo una parte de las condiciones de equilibrio. ", "R7102; R7601"),
     "30": ("O", "Abierto otra vez: las fuerzas fallan por 0,66 a un lazo, y la cuenta a dos lazos y las correcciones de la cuerda mueven de 0,4 a 0,5.",
@@ -255,6 +256,7 @@ def contents():
             refs += [REP + "local-a2cubed-37.md"] * (key == "37")
             refs += [REP + "local-triality-old.md"] * (key == "47")
             refs += [REP + "local-plane-exchange.md"] * (key == "10")
+            refs += [REP + "relations-2.md"] * (key == "10")
             refs += [REP + "local-z4r-scan.md", "R7473", "R7474"] * (key == "10")
             refs += [REP + "chosen-review.md"] * (key in ("26", "30", "31"))
             refs += [REP + "a2cubed-filters-91.md"] * (key in ("40", "55", "65"))
@@ -281,7 +283,7 @@ def contents():
                 refs,
                 reason,
                 text.strip(),
-                "24–25 dic" if key in ("10", "26", "30", "31", "37", "47") else "24 dic",
+                "24–27 dic" if key == "10" else "24–25 dic" if key in ("26", "30", "31", "37", "47") else "24 dic",
             )
         )
     for g, (state, name, reason, text) in groups.items():
@@ -349,11 +351,12 @@ WIDE = {
                      "Rehecho el 26 de diciembre con las tablas completas: los dos programas coinciden término a término. Octete y triplete débil reciben masa de los mismos términos. "
                      "Corrección del 27 de diciembre: los dos programas sorteaban masas que rompían la fuerza oculta. Bien hechas, tres parejas d, octeto, triplete débil, la masa del Higgs y otra pareja de dobletes son cero hasta diez campos, y un quark up no pesa. El equilibrio aguanta; las cuentas de aciertos, fuerzas y protón que usaban esas masas se retiran. ",
                      ["sym-coefficients.md", "R8081-R8084; R8089", "goldstone-review.md", "R8066", "b565-redo.md", "R7660-R7669", "exact-higher.md", "R7625-R7628", "local-b565-second.md", "R7700-R7709; R7756-R7765", "rule-i-audit.md", "R7640-R7645", "b565-descent.md", "R7590-R7599", "b565-degree9.md", "R7560-R7569", "chosen-review.md", "R7602-R7604; R7609", "b565-top-rule.md", "R7510-R7516", "vacua-recheck.md", "R7533", "b565-walk.md", "R7250-R7255", "R7208", "local-wide-tests.md", "R6893"]),
-    "E16B8B00F3E2": ("O", "Abierto: la simetría protege al Higgs y al protón, pero al equilibrio le sobra una condición, también con los coeficientes exactos hasta cuatro campos.",
+    "E16B8B00F3E2": ("A", "Apartado con su simetría de orden 4: protege al Higgs y al protón, pero al equilibrio le sobra una condición. Solo hay equilibrio si se cortan las ecuaciones.",
                      "Las fases de la simetría se han deducido por dos caminos y coinciden. Para cualquier elección de sus 29 campos sobra al menos una condición, "
                      "y el margen es exactamente una: bastaría que un coeficiente real fuera cero para cambiarlo. Calculados los 206 de tres campos, los 523 de cuatro y dos de los cuatro de cinco "
-                     "que entran, el margen sigue en una. Solo puede caer por términos de más campos con cuatro o más campos de giro, que aún no se saben calcular. Ninguna fuerza oculta puede condensar aquí con esa simetría. El acoplo directo que le queda daría la misma masa a dos familias. ",
-                     ["e16b-couplings.md", "R7550-R7556", "twist-phase.md", "R7575; R7577", "local-z4r-e16b.md", "R7440-R7444", "local-plane-exchange.md", "R7384", "hidden-condense.md", "R7268", "R7173"]),
+                     "que entran, el margen sigue en una. Solo puede caer por términos de más campos con cuatro o más campos de giro, que aún no se saben calcular. Ninguna fuerza oculta puede condensar aquí con esa simetría. El acoplo directo que le queda daría la misma masa a dos familias. "
+                     "El 27 de diciembre se hallaron equilibrios con la energía cortada a doce campos; con términos más largos aparecen nueve ecuaciones más y las fuerzas fallan por 6 o más. No está descartado: un número que valiera cero exacto lo reabriría. ",
+                     ["relations-2.md", "R8288; R8289; R8291", "e16b-couplings.md", "R7550-R7556", "twist-phase.md", "R7575; R7577", "local-z4r-e16b.md", "R7440-R7444", "local-plane-exchange.md", "R7384", "hidden-condense.md", "R7268", "R7173"]),
     "BA989B046878": ("A", "Apartado: tiene un vacío limpio, pero los quarks down, up y charm se quedan sin masa hasta siete campos.",
                      "Ese vacío cumple todas las condiciones de equilibrio hasta grado 6 y deja solo el Modelo Estándar y cuatro pares extra ligeros. "
                      "Encender más campos no lo arregla. ", ["R7206; R7207"]),
@@ -474,7 +477,7 @@ def wide():
                 reason,
                 text.strip(),
                 "24–27 dic"
-                if key in WIDE and {"sym-coefficients.md", "sign-fix.md", "old-checks.md"} & set(refs)
+                if key in WIDE and {"sym-coefficients.md", "sign-fix.md", "old-checks.md", "relations-2.md"} & set(refs)
                 else "24–26 dic"
                 if key in WIDE and "local-parity-ceiling.md" in refs
                 else "24–25 dic"

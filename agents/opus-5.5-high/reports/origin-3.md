@@ -1,5 +1,7 @@
 # ORIGIN 3: un solo objeto para la dimensión y la materia, y lo que dice de tres familias
 
+> **Nota de la integración 27 (27 de diciembre de 2026).** Corregido con [origin-review.md](origin-review.md) antes de registrar: R8343 lleva escrita la hipótesis «a igual mano, quark y antiquark son distintos»; a nivel 1 **sí** hay que excluir tripletes netos en D = 8 (R8390); la serie 1, 231, 27… es la del índice multiplicado por Δ, el recuento de cargas empieza 1, 255… (R8389); y al sorteo de R8348 se le añade N = 27. Lo que se decía pendiente a giro espacial no nulo está comprobado en su parte sin masa (R8387).
+
 `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs R8340 a R8352, solo propuestas. Continúa [origin-2.md](origin-2.md). Un autor, sin revisar.
 
 ## Resultado

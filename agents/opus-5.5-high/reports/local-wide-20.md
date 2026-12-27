@@ -1,6 +1,6 @@
 # El caso 20 de la clase A₂³: cierre
 
-> **Nota de la integración 26 (27 de diciembre de 2026).** C20-D627C772 se llama M13 en los textos.
+> **Notas de las integraciones 26 y 27 (27 de diciembre de 2026).** C20-D627C772 se llama M13 en los textos. La pareja que aquí se llama «octeto» es un **triplete débil** (etiqueta (0,0,2,0)); las cuentas de fuerzas ya usaban la etiqueta buena. F = 0 se ha mirado después: con la Z₃ exacta es incompatible con D = 0 a vevs pequeños ([m13.md](m13.md), R8321).
 
 `opus-5.5-high`, tarea wide-20, 2026-12-25 y 2026-12-27. **Cerrada antes de tiempo** por el cambio de prioridades del 27 de diciembre: la muestra se paró a los 26 minutos de los 75 previstos. IDs R7876 a R7885, solo propuestas.
 
@@ -18,7 +18,7 @@ Palabras que se usan. *Pareja de más*: un par de partículas con cargas opuesta
 
 | propiedad | valor |
 |---|---|
-| parejas de más | 18: e 5, d 6, L 4, Q 2, octeto 1 |
+| parejas de más | 18: e 5, d 6, L 4, Q 2, triplete débil 1 (antes decía octeto) |
 | S y fallo de fuerzas | 5 y 0,234 |
 | grupo oculto no abeliano | SU(2)₂ y factores U(1); Modelo Estándar aparte, niveles (2, 2, 10/3) |
 | Yukawa del top | cúbico; y_t/g = 1,12; un solo H_u de rango 1 |

@@ -4065,3 +4065,68 @@ def test_r7876_r8276_stored_data_of_integration_26(capsys):
     assert (len(safe), sum(r["blocked"] for r in safe)) == (224, 99)
     assert min(r["forces"][0] for r in safe) > 1
     capsys.readouterr()
+
+
+def test_r8280_r8390_stored_data_of_integration_27(capsys):
+    """Origin after its review, relations with any number of families, M13: reviews and data."""
+    import inspect
+    from collections import Counter
+    from pathlib import Path
+
+    _program()
+    import m13_test
+    import origin2_checks
+    import origin2_weights as ow
+    import origin3_law
+    import origin_review_test
+    import relations2_families as fa
+    import relations2_table as ta
+
+    # the review with its own code: counterexamples in D = 10 and 6, table of D against colours
+    for name, check in vars(origin_review_test).items():
+        if name.startswith("test_") and not inspect.signature(check).parameters:
+            check()
+    assert [D for D in (2, 4, 6, 8, 10) if ow.cusp(ow.weight(D, 5))] == [4]
+    assert set(origin2_checks.exotic()[0].values()) == {0}
+    family = origin3_law.family()
+    assert family[1] == family[3] == 0 and family[5] != 0
+    # relations: no dangerous operator above order 1 with LLHuHu allowed; one light d pair
+    for order, row in ta.table(18).items():
+        neutral = {o for r in row.values() for o in r["mu"]} & {"neutral", "both"}
+        assert bool(neutral) == (order in (1, 2, 4))
+        if order > 1:
+            allowed = row.get("neutrino operator allowed")
+            assert allowed is None or allowed["sets of operators"] == ["none"]
+    assert ta.light("d", 9) == ["none"] and ta.light("d", 3) == "no solution"
+    safe = {
+        n
+        for n in range(2, 6)
+        if not any(
+            set(c) & set(fa.NEED)
+            for (_, w), v in fa.scan(n, [2, 3, 4, 6, 8, 9]).items()
+            if w
+            for c in v
+        )
+    }
+    assert safe == {3, 5}
+    assert not fa.ordinary(5, [2, 3, 4, 6, 8, 9]) and fa.ordinary(3, [2, 3, 4, 6, 8, 9])
+    # zeros of a W cut in degree: not vacua at every order
+    points = _stored("relations2_z4r_points")
+    assert {v["K"] for v in points.values()} == {8, 10, 12}
+    assert all(float(p["V"]) < 1e-100 for v in points.values() for p in v["points"])
+    spread = [p["spread"] for v in _stored("relations2_forces")["points"].values() for p in v]
+    assert len(spread) == 29 and 6 <= min(spread) and max(spread) < 18
+    # M13: anomaly-free Z3, five cubics, twelve whole-number certificates; the parity zero
+    m13_test.main()
+    assert all(float(d["V"]) < 1e-115 for d in _stored("m13_zero")["draws"])
+    forces = [f for p in _stored("m13_point")["points"] for f in p["forces"].values()]
+    assert min(forces) > 7.4 and max(forces) < 7.8
+    # the withdrawn records keep their number
+    state = Counter()
+    root = Path(__file__).resolve().parents[1]
+    text = (root / "results/registry.toml").read_text(encoding="utf8")
+    for number, fall in (("R8250", "retracted"), ("R8245", "superseded")):
+        block = text.split(f'id = "{number}"')[1].split("[[result]]")[0]
+        state[fall] += f'state = "{fall}"' in block
+    assert state == {"retracted": 1, "superseded": 1}
+    capsys.readouterr()

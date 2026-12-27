@@ -163,7 +163,7 @@ def path(full, F, nm, big):
     def least(x, y, mix):
         a, b = ((full[k] + np.array([mix.get(j, 0) for j in F[z[0]]])[:, None, None] + np.array([mix.get(j, 0) for j in F[z[1]]])[None, :, None]).min((0, 1), initial=big) for k, z in (x, y))
         one = min(a + b, default=2 * big), min(a, default=big) + min(b, default=big)
-        return [None if v >= big else int(v) for v in one]
+        return {"same triplet": None if one[0] >= big else int(one[0]), "any two": None if one[1] >= big else int(one[1]), "each triplet": [None if v >= big else int(v) for v in a + b]}
 
     A, B = (("T Q L", "QL"), ("T u d", "ud")), (("Tb Q Q", "QQ"), ("Tb u e", "ue"))
     out = [{"third family": None, "A": least(*A, {}), "B": least(*B, {})}]

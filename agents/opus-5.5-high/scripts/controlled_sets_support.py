@@ -9,7 +9,7 @@ Mixed integer programme.  y_i = field on, p_i = |x_i|^2.  Conditions, all at onc
   top      the factors of one coupling Q u H_u on (none if cubic).
 Products of high degree are added lazily: solve, list the products of the solution to degree TOP, add the ones that break the rule, repeat.
 Matching and "two terms" are necessary conditions; rank, all of D and F itself are done afterwards by controlled_sets_point.py.
-Run: python FILE LABELS.pkl CLASSES.pkl OUT.jsonl K TOP LOW T SECONDS [FIRST] [MANY]      LOW = 0: flat; 3: balanced by cubic terms; 4: by cubic and quartic terms
+Run: python FILE LABELS.pkl CLASSES.pkl OUT.jsonl K TOP LOW T SECONDS [FIRST] [MANY]      LOW = 0: flat; 3: balanced by cubic terms; 4: by cubic and quartic terms; -1: the lowest degree present in every F_j has two or more terms
 """
 
 import json
@@ -91,14 +91,17 @@ class Search:
 
         rows = []
         byf = {}
+        dead = {p for p, q in (fixed or {}).items() if q == 0}    # fields that stay off: their products are left out
         for (j, r), d in self.eq.items():
+            if dead and not dead.isdisjoint(r):
+                continue
             byf.setdefault(j, []).append((d, r))
         for v in byf.values():
             lows = [r for d, r in v if d <= low]
-            for _, r in v:
+            for d, r in v:
                 s = set(r)
-                others = [q for q in lows if q != r]
-                if not low or not others:
+                others = [q for q in lows if q != r] if low >= 0 else [q for e, q in v if 0 < e <= d and q != r]
+                if not low or not d or not others:
                     rows.append(([(at[i], 1) for i in s], -np.inf, len(s) - 1))
                 else:                                             # sum y - (|s| - 1) <= sum of the others
                     co = {}
@@ -113,6 +116,8 @@ class Search:
             for (i, j), v in e.items():
                 best = {}
                 for m, _, r in v:
+                    if dead and not dead.isdisjoint(r):
+                        continue
                     s = tuple(sorted(set(r)))
                     best[s] = min(m, best.get(s, 99))
                 for m in sorted(set(best.values())):              # one edge variable for each number of vevs
@@ -190,16 +195,18 @@ class Search:
         return [on[i] for i in range(n) if s.x[i] > 0.5], s.x[n : 2 * n] * t2, got, (float(s.fun), float(s.mip_dual_bound))
 
     def broken(self, s, low, top):
-        """Products of the set S to degree TOP that break the rule, and what is in F."""
+        """Products of the set S to degree TOP that break the rule (those of the first degree where there are any), and what is in F."""
         bad, full = [], {}
-        for j in self.f:
-            v = [(k + 1, r) for k in range(2, top) for r in self.products(j, k, s)]
-            if v:
-                full[j] = v
-            lows = [r for d, r in v if d <= low]
-            for d, r in v:
-                if (j, r) not in self.eq and not [q for q in lows if q != r]:
-                    bad.append((j, r, d))
+        for k in range(2, top):
+            for j in self.f:
+                v = [(k + 1, r) for r in self.products(j, k, s)]
+                if not v:
+                    continue
+                full.setdefault(j, []).extend(v)
+                lows = [r for d, r in full[j] if d <= low]
+                bad += [(j, r, d) for d, r in v if (j, r) not in self.eq and not ([q for q in lows if q != r] if low >= 0 else len(full[j]) > 1)]
+            if bad and k >= low:
+                break
         return bad, full
 
     def lazy(self, low, top, t, seconds, log=True, **kw):
@@ -218,6 +225,51 @@ class Search:
             if log and k % 10 == 0:
                 print("      cuts", len(self.eq), "round", k, f"{time.time() - t0:.0f} s", flush=True)
         return "time", None, k
+
+
+    def climb(self, low, top, t, seconds, start=None, free=30, seed=0, want=99, log=True, step=15, score=None):
+        """Large neighbourhood search: all but FREE random fields stay as they are, the programme decides the rest; its solutions obey the rule to degree TOP (products added as they appear).
+        Returns (fields on, |x|^2, matched, bound of the last step, F)."""
+        rng, t0, on = np.random.default_rng(seed), time.time(), self.on
+        cur = None if start is None else (start, None, {}, None, {})
+        sc_ = score or (lambda r: 5 * sum(map(len, r[2].values())) - 0.1 * sum(map(sum, r[2].values())))
+        val, k = -1.0, 0
+        while time.time() - t0 < seconds:
+            k += 1
+            if cur is None:                                       # a first set: a random reward, no masses asked
+                m = self.mass
+                self.mass = {}
+                r = self.solve(low, t, reward=-0.2 * rng.exponential(size=len(on)), seconds=30, gap=0.5)
+                self.mass = m
+                if r is None:
+                    return None
+            else:
+                n = min(free, len(on))
+                s = set(cur[0])
+                # half of the free fields at random, half from the products of one mass that is missing
+                move = set(rng.choice(on, n // 2, replace=False).tolist())
+                miss = [e for q, (_, _, _, z) in self.mass.items() for e in z.values()]
+                for _ in range(40):
+                    if len(move) >= n or not miss:
+                        break
+                    e = miss[int(rng.integers(len(miss)))]
+                    move |= {int(i) for i in e[int(rng.integers(len(e)))][2]}
+                r = self.solve(low, t, seconds=step, slack=99, fixed={p: float(p in s) for p in on if p not in move})
+            if r is None:
+                continue
+            bad, full = self.broken(r[0], low, top)
+            if bad:
+                for j, q, d in bad:
+                    self.eq[j, q] = d
+                continue
+            v = sc_(r)
+            if cur is None or v >= val - 1e-9:
+                if v > val + 1e-6 and log:
+                    print("      ", k, "pairs", sum(map(len, r[2].values())), r[2], "on", len(r[0]), "largest", round(float(r[1].max() ** 0.5), 2), "cuts", len(self.eq), f"{time.time() - t0:.0f} s", flush=True)
+                val, cur = v, (*r, full)
+                if sum(map(len, r[2].values())) >= want:
+                    break
+        return cur
 
 
 def main(labels, classes, out, most, top, low, t, seconds, first=0, many=10**6):

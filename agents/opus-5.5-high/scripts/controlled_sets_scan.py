@@ -17,7 +17,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 
 
-def one(labels, classes, key, out, k, t, top, short, seconds):
+def one(labels, classes, key, out, k, t, top, short, seconds, lows="0,4", only=None):
     import controlled_sets_support as cs
 
     with open(classes, "rb") as h:
@@ -26,10 +26,12 @@ def one(labels, classes, key, out, k, t, top, short, seconds):
     s.strict = False
     nm = [s.c.name[j] for j in s.ct.neu]
     for i, rec in enumerate(recs):
+        if only and str(i) not in only.split(","):
+            continue
         t0 = time.time()
         s.setup(rec)
         want = sum(max(a - e - (q == "L"), 0) for q, (a, _, e, _) in s.mass.items())
-        for low in (0, 4):
+        for low in map(int, lows.split(",")):
             o = {"key": key, "class": i, "fields": len(rec["on"]), "excess": rec["excess"], "tops": rec["tops"], "mu": rec["mu"], "low": low, "K": int(k), "T": float(t), "wanted": want}
             r = s.solve(low, float(t), slack=99, seconds=float(seconds))
             if r is None:

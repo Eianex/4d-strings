@@ -105,6 +105,26 @@ def ceiling(tb, s, most, skip_h=None):
     return out
 
 
+def quick(tb, z, most):
+    """Rows of the boolean table z (sets x fields) that pass a necessary part of ceiling(): in every block enough rows and enough columns have an entry."""
+    ok = np.ones(len(z), bool)
+    off = ~z
+    for k, (n, m, eat, t) in sorted(tb.mass.items(), key=lambda q: sum(map(len, q[1][3].values()))):
+        want, ix = n - eat - (k == "L"), np.flatnonzero(ok)
+        if want <= 0 or not len(ix):
+            continue
+        o = off[ix]
+        r, c = np.zeros((len(ix), n), bool), np.zeros((len(ix), m), bool)
+        for (i, j), v in t.items():
+            e = np.zeros(len(ix), bool)
+            for q in {tuple(sorted(set(x))) for y, _, x in v if y <= most}:
+                e |= ~o[:, list(q)].any(1)
+            r[:, i] |= e
+            c[:, j] |= e
+        ok[ix[(r.sum(1) < want) | (c.sum(1) < want)]] = False
+    return ok
+
+
 def main(labels, out, most=4):
     t0, most = time.time(), int(most)
     ct = Count(Model(labels))
@@ -119,7 +139,11 @@ def main(labels, out, most=4):
     n = len(ct.neu)
     for pos, on_ in level1(ct, 0, False, None, 3, False, True):
         st["characters with masses by classes"] += len(on_)
-        for r in on_:
+        z = np.zeros((len(on_), n), bool)
+        z[:, pos] = on_
+        ok = quick(tb, z, most)
+        st[f"short of masses to {most} vevs"] += int((~ok).sum())
+        for r in on_[ok]:
             s = pos[r]
             key = np.packbits(np.isin(np.arange(n), s)).tobytes()
             if key in seen:

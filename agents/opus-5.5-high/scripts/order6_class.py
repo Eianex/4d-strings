@@ -186,3 +186,90 @@ def solve(rows, sing, base, mod=4, cap=4_000_000, limit=None):
         del done
     ks = K[len(base) + len(rows):]
     return {"G": G, "cls": cls, "Ks": ks, "sing": sing, "scale": scale, "mod": mod}, stats
+
+
+def solve_free(w, info, c, S, mod=4, cap=6_000_000):
+    """The same test with the hypercharge unknown: only colour and weak numbers are used, so it is a weaker (necessary) condition.
+    Q: 3 at one class q;  antitriplets: 3 at u and 3 at d;  doublets, compared with their own partners: L, Hu, Hd with
+    u = t - q - hu, d = t - q - hd, hu + hd = 0 and 2 l + 2 hu = t.  Returns the passing homomorphisms and the numbers left after each kind."""
+    t, scale = mod // 2, mod // 4
+    a1, a2, b, _ = embed()
+    T = np.array([np.r_[x, np.zeros(8)] for x in (a1, a2, b)])
+    rows = {"Q": [], "3": [], "2": []}
+    r = 6 * gauge_roots(S)
+    netq = 0
+    for x, k, m in [*zip(w, c.tolist(), (info[:, 2] * info[:, 6]).tolist(), strict=True), *((v, 0, -1) for v in r)]:
+        g = tuple(np.rint(T @ x / 6).astype(int).tolist())
+        if min(g) < 0:
+            continue
+        kd = {(1, 0, 1): ("Q", 1), (0, 1, 1): ("Q", -1), (0, 1, 0): ("3", 1), (1, 0, 0): ("3", -1), (0, 0, 1): ("2", 1)}.get(g)
+        if kd:
+            netq += m * kd[1] * (kd[0] == "Q")
+            rows[kd[0]].append((tuple(np.rint(2 * x).astype(int).tolist()), k, m, kd[1]))
+    sg = 1 if netq > 0 else -1
+    sing = [(tuple(np.rint(2 * x).astype(int).tolist()), k) for x, k in zip(w, c.tolist(), strict=True) if (np.abs(T @ x) < 1e-6).all()]
+    base = [tuple(np.rint(12 * x).astype(int).tolist()) for x in T]
+    allr = [*rows["Q"], *rows["3"], *rows["2"]]
+    K = echelon(coordinates([*base, *(x[0] for x in allr), *(s[0] for s in sing)]))
+    n = K.shape[1]
+    K = np.array(K % mod, dtype=np.int64)
+    last = [max([j for j in range(n) if K[i, j]], default=-1) + 1 for i in range(len(K))]
+
+    def grow(G, m):
+        while G.shape[1] < m:
+            if len(G) * mod > cap:
+                raise RuntimeError(("frontier", len(G)))
+            G = np.c_[np.repeat(G, mod, 0), np.tile(np.arange(mod), len(G))]
+        return G
+
+    G = np.zeros((1, 0), np.int64)
+    for i in range(3):
+        G = grow(G, last[i])
+        G = G[(G @ K[i, :G.shape[1]]) % mod == 0]
+    stats, i0 = [], 3
+    val = lambda G, i, k: (scale * k + G @ K[i, :G.shape[1]]) % mod
+    qi = None
+    combos = [(q, hu) for q in range(mod) for hu in range(mod)]
+    for kd in ("Q", "3", "2"):
+        idx = range(i0, i0 + len(rows[kd]))
+        G = grow(G, max([last[i] for i in idx], default=0))
+        D = np.zeros((len(G), mod), np.int64)
+        for i, (_, k, m, s) in zip(idx, rows[kd], strict=True):
+            v = val(G, i, k)
+            if kd == "2":
+                np.add.at(D, (np.arange(len(G)), v), m)
+                np.add.at(D, (np.arange(len(G)), (t - v) % mod), -m)
+            elif s * sg > 0:
+                np.add.at(D, (np.arange(len(G)), v), m)
+            else:
+                np.add.at(D, (np.arange(len(G)), (t - v) % mod), -m)
+        ok = np.zeros(len(G), bool)
+        e = np.eye(mod, dtype=int)
+        if kd == "Q":
+            ok = (np.sort(D, 1) == [0] * (mod - 1) + [3]).all(1)
+        else:
+            q = classes_q(G, K, rows["Q"], scale, mod, t, sg)
+            for qq, hu in combos:
+                if kd == "3":
+                    W = 3 * e[(t - qq - hu) % mod] + 3 * e[(t - qq + hu) % mod]
+                    ok |= (q == qq) & (D == W).all(1)
+                else:
+                    for l in range(mod):
+                        if (2 * l + 2 * hu) % mod == t:
+                            W = sum(x * (e[y % mod] - e[(t - y) % mod]) for x, y in ((3, l), (1, hu), (1, -hu)))
+                            ok |= (D == W).all(1)
+        stats.append((kd, len(G), int(ok.sum())))
+        G = G[ok]
+        i0 += len(rows[kd])
+        if not len(G):
+            return None, stats
+    return {"G": G, "Ks": K[i0:], "sing": sing, "K": K, "rows": rows, "sign": sg}, stats
+
+
+def classes_q(G, K, rq, scale, mod, t, sg):
+    """Class of the three light Q of every homomorphism (the class with 3 left)."""
+    D = np.zeros((len(G), mod), np.int64)
+    for i, (_, k, m, s) in enumerate(rq, 3):
+        v = (scale * k + G @ K[i, :G.shape[1]]) % mod
+        np.add.at(D, (np.arange(len(G)), v if s * sg > 0 else (t - v) % mod), m if s * sg > 0 else -m)
+    return D.argmax(1)

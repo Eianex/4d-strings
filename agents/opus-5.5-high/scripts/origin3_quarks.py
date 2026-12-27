@@ -105,7 +105,10 @@ def count(p, m, frame):
     three = (d[:, 0] == 1) & (d[:, 1] == 0)
     bar = (d[:, 0] == 0) & (d[:, 1] == 1)
     up, no = d[:, 2] == 1, d[:, 2] == 0
-    n = lambda s: float(m[s].sum())
+
+    def n(s):
+        return float(m[s].sum())
+
     q = n(three & up) - n(bar & up)
     return q, 2 * q + n(three & no) - n(bar & no)
 

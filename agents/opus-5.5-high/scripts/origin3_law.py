@@ -11,7 +11,6 @@ family(): the sums of one observed family; first non-zero degree 5.     Run: pyt
 import gzip
 import itertools
 import json
-from collections import Counter
 from fractions import Fraction as F
 from pathlib import Path
 
@@ -56,8 +55,8 @@ def su3_seven(z):
     rep[1, 1] = np.r_[a, -a, np.zeros((2, 3))]
     acc = 0
     lev = np.repeat(np.sqrt(np.array(d["levels"], float)), 3)
-    for _, l, n in d["fields"]:
-        p = tensor(*[rep[tuple(l[2 * i : 2 * i + 2])] for i in range(7)])
+    for _, lab, n in d["fields"]:
+        p = tensor(*[rep[tuple(lab[2 * i : 2 * i + 2])] for i in range(7)])
         s = sums(p, np.full(len(p), float(n)), z)
         acc = {k: s[k] + (acc[k] if acc else 0) for k in s}
     return acc, (z**2 * lev**2).sum(1)

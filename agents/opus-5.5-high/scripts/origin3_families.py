@@ -133,7 +133,8 @@ def z3_e8():
 def kernels():
     """Subspaces K of F3^4 (relations of the hidden parts of V, a1, a2, a3) with the affine points (1, f) they contain."""
     vecs = [np.array(t) for t in itertools.product((0, 1, 2), repeat=4)]
-    add = lambda s, t: frozenset(tuple((x + c * y) % 3 for x, y in zip(u, t, strict=True)) for u in s for c in range(3))
+    def add(s, t):
+        return frozenset(tuple((x + c * y) % 3 for x, y in zip(u, t, strict=True)) for u in s for c in range(3))
     vecs = [tuple(map(int, t)) for t in vecs]
     out, layer = {}, {frozenset([(0, 0, 0, 0)]): []}
     while layer:
@@ -157,7 +158,8 @@ def explicit(n_wanted, seed=0):
     e8 = e8[rng.permutation(len(e8))]
     # hidden parts: free vectors for a complement of the relations
     span = {(0, 0, 0, 0)}
-    add = lambda s, t: {tuple((a + c * b) % 3 for a, b in zip(u, t, strict=True)) for u in s for c in range(3)}
+    def add(s, t):
+        return {tuple((a + c * b) % 3 for a, b in zip(u, t, strict=True)) for u in s for c in range(3)}
     for t in rel:
         span = add(span, t)
     free = []

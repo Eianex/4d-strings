@@ -66,7 +66,7 @@ if __name__ == "__main__":
     for fn in sys.argv[2:]:
         with open(fn, "rb") as fh:
             L = [r for r in __import__("pickle").load(fh) if r[5][0] == "LIVE"]
-        for _, rep, _, Y, _, r in L:
+        for _, rep, _, Y, _, _r in L:
             e = row(rep, Y)
             h = json.dumps([e[q] for q in ("group", "k_Y", "pairs", "other charges", "families", "class 0, class 2, broken")], sort_keys=True)
             if h in seen:

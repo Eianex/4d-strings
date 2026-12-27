@@ -1,9 +1,10 @@
 # ruff: noqa: E501, E731, E741
 r"""Judge the hypercharges of order6hyper_lattice.py: cubic top, D = 0 down to the Standard Model group, one class for each kind with the half turn, vacuum with the exact symmetry, masses of the rest (task order6-hyper).
-Run: python FILE IN.pkl OUT.pkl [STAGE]   with STAGE only the entries of an earlier OUT.pkl that stopped there are done again   (Z3 x Z3 with one line; working files in /tmp)
+Run: python FILE IN.pkl OUT.pkl [STAGE [FIRST]]   with STAGE only the entries of an earlier OUT.pkl that stopped there are done again, from number FIRST on   (Z3 x Z3 with one line; working files in /tmp)
 """
 
 import pickle
+import signal
 import sys
 import time
 from collections import Counter
@@ -75,20 +76,38 @@ def judge(P, a, b, Y, work=30_000_000):
     return "passes classes, no clean vacuum", det
 
 
+LIMIT = 60                                                                 # seconds for each slow case
+
+
+def late(*_):
+    raise TimeoutError
+
+
 if __name__ == "__main__":
+    signal.signal(signal.SIGALRM, late)
     with open(sys.argv[1], "rb") as fh:
         L = pickle.load(fh)
     if len(sys.argv) > 3:
         L = [q[:5] for q in L if q[5][0] == sys.argv[3]]
+        L = L[int(sys.argv[4]):] if len(sys.argv) > 4 else L
     C, out, t0 = Counter(), [], time.time()
     for n, (m, rep, k, Y, sg) in enumerate(L):
         i, x, a, b, e = rep
         P = spec(*rep)[0]
-        r = judge(P, *((-a, -b) if e else (a, b)), Y)
+        if len(sys.argv) > 3:
+            signal.alarm(LIMIT)
+        try:
+            r = judge(P, *((-a, -b) if e else (a, b)), Y, 10**9 if len(sys.argv) > 3 else 30_000_000)
+        except TimeoutError:
+            r = "class: time", LIMIT
+        signal.alarm(0)
         C[k, r[0]] += 1
         out.append((m, rep, k, Y, sg, r))
         if r[0].startswith(("LIVE", "passes", "vacuum", "class: size")):
             print(n, rep, k, r, flush=True)
+        if len(sys.argv) > 3:                                             # slow cases: keep every answer
+            with open(sys.argv[2], "wb") as fh:
+                pickle.dump(out, fh)
         if n % 1000 == 0:
             print(n, "of", len(L), {str(q): v for q, v in C.items()}, round(time.time() - t0), flush=True)
             with open(sys.argv[2], "wb") as fh:

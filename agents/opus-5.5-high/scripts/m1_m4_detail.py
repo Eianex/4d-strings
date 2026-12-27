@@ -89,7 +89,7 @@ def main(labels, score, out, most, nm, ny):
 
 def show(res, n=25):
     lst = sorted(((value(x), r["solvable from"], k, r, x) for k, r in res.items() for x in r["options"]), key=lambda z: z[:2])
-    for v, d, k, r, x in lst[:n]:
+    for _, d, k, r, x in lst[:n]:
         print(len(k.split()), "vevs, F from", d, "| flat", r["flat"], "| hidden left", r["unbroken hidden generators"], "| Z2", r["Z2"], "| no mass", x["extra without mass"], "doublet pairs", x["doublet pairs without mass"], "(classes", x["protected"], ")", x["higgs"],
               "| H_u", x.get("H_u"), "up", x.get("up"), "H_d", x.get("H_d"), "down", x.get("down"), "leptons", x.get("leptons"), "|", x.get("proton"), "| masses", x["masses"], flush=True)
 

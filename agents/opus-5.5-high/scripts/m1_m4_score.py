@@ -22,7 +22,7 @@ import sym_wide
 from e62f_set_rules import Content
 from generic_count_lib import Model, reduce
 from generic_count_matter import rank
-from generic_count_point import dflat
+from generic_count_point import Flat, search
 from generic_count_protect import safe
 from generic_count_sets import Count
 from m1_m4_lists import Fast
@@ -177,13 +177,32 @@ def masses(ct, t, b, on, lost, most):
     return out, mt, null
 
 
-def select(ct, res, extra, log=print):
-    """Stage A."""
-    good, n = [], Counter()
-    for r in res:
+def flat(ct, on):
+    """dflat, with other starts when the least squares breaks down."""
+    p = Flat(ct, list(on))
+    if not p.g:
+        return True
+    for s in range(6):
+        try:
+            if search(p.d, len(on), 1, s)[1]:
+                return True
+        except np.linalg.LinAlgError:
+            continue
+    return False
+
+
+def select(ct, res, extra, log=print, seconds=1e9):
+    """Stage A, from the largest excess down; the clock stops it (the last excess looked at is printed)."""
+    good, n, t0 = [], Counter(), time.time()
+    for r in sorted(res, key=lambda r: -r["excess"]):
         if r["massless"]["L"] > 1 or sum(v for k, v in r["massless"].items() if k != "L") > extra:
             continue
+        if time.time() - t0 > seconds:
+            log("stopped by the clock at excess", r["excess"], flush=True)
+            break
         n["light pairs"] += 1
+        if n["light pairs"] % 100 == 0:
+            log("   ", r["excess"], dict(n), f"{time.time() - t0:.0f} s", flush=True)
         if "safe" not in r:
             b = ct.m.lattice(ct.neu[r["on"]])
             r["safe"] = safe(ct.m, b, ct.massless(b)[1])
@@ -197,7 +216,7 @@ def select(ct, res, extra, log=print):
                 continue
             r = r | {"excess": e}
         n["excess"] += 1
-        if dflat(ct, r["on"]):
+        if flat(ct, r["on"]):
             n["every D = 0"] += 1
             good.append(r)
     log(dict(n), flush=True)
@@ -214,7 +233,7 @@ def main(labels, sets, out, top, extra, seconds=1e9):
     if os.path.exists(out + ".sel"):
         good = pickle.load(open(out + ".sel", "rb"))
     else:
-        good = select(ct, res, int(extra))
+        good = select(ct, res, int(extra), seconds=float(seconds))
         pickle.dump(good, open(out + ".sel", "wb"))
     print(len(good), "to score", f"{time.time() - t0:.0f} s", flush=True)
     rows = json.load(open(out)) if os.path.exists(out) else []

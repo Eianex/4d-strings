@@ -18,6 +18,10 @@ import numpy as np
 from generic_count_lib import reduce
 
 
+def put(z, x, y, w):
+    return np.einsum("abc,ai,bj,c->ij", z, x, y, w)
+
+
 class Physics:
     def __init__(self, labels, rec, point, seed=100, use=True, zero=None):
         self.p = p = zero or mv.Zero(labels, rec["names"], 3)
@@ -182,16 +186,16 @@ def look(ph, nm, ny, hl=None, least=1e-12, tune=None):
         dc = red(m.t - np.array(hc))
         cls = np.array([red(m.x[j]) == dc for j in st["L"]])
         y = ph.tensor((st["Q"], st["u"], st["H"]), ny, b)
-        f = lambda z, x, y_, w: np.einsum("abc,ai,bj,c->ij", z, x, y_, w)  # noqa: E731
-        o = {"H_u": [c.name[st["H"][i]] for i in np.flatnonzero(np.abs(hu) > 1e-9)], "up": numbers(f(y.sum(0), li["Q"], li["u"], hu)), "up by vevs": sc.steps(y, lambda z: f(z, li["Q"], li["u"], hu))}
+
+        o = {"H_u": [c.name[st["H"][i]] for i in np.flatnonzero(np.abs(hu) > 1e-9)], "up": numbers(put(y.sum(0), li["Q"], li["u"], hu)), "up by vevs": sc.steps(y, lambda z, hu=hu: put(z, li["Q"], li["u"], hu))}
         # H_d = every light L direction in turn (classes do not mix)
         yd, ye = ph.tensor((st["Q"], st["d"], st["L"]), ny, b), ph.tensor((st["L"], st["e"], st["L"]), ny, b)
         o["H_d"] = []
         for q in range(li["L"].shape[1]):
             w = li["L"][:, q]
             rest = np.delete(li["L"], q, 1)
-            o["H_d"].append({"L": [c.name[st["L"][i]] for i in np.flatnonzero(np.abs(w) > 1e-9)], "partner class of H_u": bool((cls | (np.abs(w) < 1e-9)).all()), "down": numbers(f(yd.sum(0), li["Q"], li["d"], w)), "down by vevs": sc.steps(yd, lambda z, w=w: f(z, li["Q"], li["d"], w)),
-                             "leptons": numbers(f(ye.sum(0), rest, li["e"], w)), "leptons by vevs": sc.steps(ye, lambda z, w=w, rest=rest: f(z, rest, li["e"], w))})
+            o["H_d"].append({"L": [c.name[st["L"][i]] for i in np.flatnonzero(np.abs(w) > 1e-9)], "partner class of H_u": bool((cls | (np.abs(w) < 1e-9)).all()), "down": numbers(put(yd.sum(0), li["Q"], li["d"], w)), "down by vevs": sc.steps(yd, lambda z, w=w: put(z, li["Q"], li["d"], w)),
+                             "leptons": numbers(put(ye.sum(0), rest, li["e"], w)), "leptons by vevs": sc.steps(ye, lambda z, w=w, rest=rest: put(z, rest, li["e"], w))})
         out["yukawas"].append(o)
     if not hl and not tune:
         out["couplings by classes, least number of vevs"] = [sc.proton(ct, m, [list(ct.neu).index(j) for j in ph.t.on], b, light, h) for h in light["H"]]

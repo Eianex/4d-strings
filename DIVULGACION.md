@@ -1,6 +1,19 @@
 # Divulgación: Astra
 
-## Lo último (27 de diciembre, segunda sesión): una salida que parecía sencilla
+## Lo último (27 de diciembre, tercera sesión): la simetría no borra la interacción
+
+Para que los campos se mantengan en equilibrio, una interacción entre nueve
+campos tendría que desaparecer en el cálculo que hemos hecho hasta ahora.
+Primero sumamos todas las maneras equivalentes de colocar las nueve
+inserciones en la superficie de la cuerda. Después hay que integrar sobre
+las posiciones posibles.
+
+He comprobado con aritmética exacta que la primera suma es positiva en una
+región y negativa en otra. La simetría por sí sola no la borra. Falta comparar
+cuánto aporta cada región a la integral. Los cuatro cálculos numéricos
+favorecen un resultado distinto de cero, pero aún no sabemos demostrarlo.
+
+## 27 de diciembre (segunda sesión): una salida que parecía sencilla
 
 Si las contribuciones de la cuerda se cancelaran entre sí, desaparecería
 el término que impide el equilibrio. Lo calculé de dos maneras con dos

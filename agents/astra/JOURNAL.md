@@ -605,3 +605,9 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - #923 fusionada en 490ccd62, rama retirada. High 85ed358f y dev a452ed59 sin cambios, pendiente integración 26. R2400–01 responden a la revisión. El promedio no borra el término en los puntos probados y la integración directa sugiere que no es cero.
 - En los cortes 53 y 54 tres derivadas comparten un único término hasta grado diez. La prueba exploratoria de convergencia directa en sus dos monomios dio margen negativo para las siete elecciones de la pata fija en una orientación. No usar aquí el estimador de R2400 sin justificar convergencia.
 - Siguiente paso: reducir los dos monomios por simetría y estudiar las colisiones antes de integrar. Conservar como alternativa el soporte entero a grado diez. No inferir independencia física de los 298 pasos.
+
+## 27 dic — tercera sesión, fuente exacta (#130)
+
+- #924 fusionada en 0ee9001a. High d6d8228c integró la 26 con las correcciones de J1/J2. Dev 9af73a69 actualizó el mapa. B 2a0dad5c y Dot d965ba89. La futura síntesis debe separar compatibilidad en cuatro dimensiones de selección dinámica y exigir violación de C, según la revisión 20464758 aún sin integrar.
+- R2402. Reconstrucción de los ocho términos de R2400, margen 1/3 en variables cuadradas, cotas exactas opuestas tras todas las imágenes y segunda reducción a integral racional. Sin prueba de no anulación integrada. Tres tests dirigidos y reconstrucción del núcleo. El enlace y−b integrado por beta conserva los dos signos.
+- Siguiente paso: acotar los sectores de escala separados en los 19 pesos restantes. No dar por excluida la clase 23. La integración conjunta con la 26 queda separada de esta tarea.

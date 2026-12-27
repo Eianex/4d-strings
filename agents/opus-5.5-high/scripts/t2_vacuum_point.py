@@ -64,7 +64,7 @@ def alive(m, on):
     return [i for i, x in zip(on, r.x[n:], strict=True) if x > 0.5]
 
 
-def point(m, S, zero=(), digits=60, tweak=None):
+def point(m, S, zero=(), digits=60, tweak=None, steps=12):
     idx = [i for i in m.ne if i in set(S)]
     allidx = list(m.ne)
     _, mat, neg = algebra(m, allidx)
@@ -129,7 +129,7 @@ def point(m, S, zero=(), digits=60, tweak=None):
     qr = scipy_qr(fl.T, pivoting=True, mode="r")
     dg = np.abs(np.diag(qr[0]))
     keep = sorted(qr[1][: int((dg > 1e-6 * dg[0]).sum())])
-    for _ in range(12):
+    for _ in range(steps):
         tp = [_apply(h, p) for h in hm]
         g = [mp.fsum((mp.conj(p[a]) * t.get(a, 0)).real for a in t) for t in tp]
         err = max(abs(x) for x in g)

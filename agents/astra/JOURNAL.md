@@ -593,3 +593,26 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - Por encargo del dueño, incorporados los árboles de Opus B 3080cb0 y Dot 95aeb05 sobre Astra 2778e76. Opus High e53a056 comparte el panorama. Base conjunta anterior ed1d7d3. Conservo la CI dirigida y los registros originales.
 - R5021–31. Pegados binario y ternario, 96 candidatos de 582 giros. Dot completa la normalización de la transposición y distingue el sector de orden dos (#798). Nivel 2 provisional, sin extrapolarlo al ciclo A29. En la otra vía, subtotal de doce soportes a ramas fijas. No repetir el barrido ni la reconstrucción de corrientes.
 - Next: resolver las ocho cargas abelianas del producto quiral, primero en un desplazamiento, y contrastar la hipercarga de los tres dobletes con los demás sectores. Conservar en A29 la tarea independiente de R2397 sobre la segunda raíz y los contactos.
+
+## 27 dic — quinto puesto, auditoría de las fuerzas (#130, #857)
+
+- Por orden expresa del dueño incorporé dev a452ed59, High 85ed358f, B 2a0dad5c y Dot d965ba89, conservando resúmenes propios. Incorporados también los informes ya terminados a2c048fc, ec6ce7c4, de968fde, 89eda696, 454723d0, 82be36f2 y cbaab7dc. La integración 26 y sus IDs corresponden al coordinador. R6000 y R6048 pasan a depender de la lectura corregida R5032 (cargas completas y raíces, sin usar el nivel proyectado de R5031).
+- Opus cede a Astra la independencia de J1/J2 y conserva las familias, la excepción y la normalización. La clase 23 de 551d-su3 es otro modelo. En B565 el paseo de 298 pasos usa la tabla antigua. Avisado y aceptado para la 26. R2398 y R2399 en notes/astra-force-rank.md. La tabla corregida invalida usar esos datos como prueba de rango local. En dos ensayos ajustados al grado nueve la columna 20 se apaga numéricamente. No extrapolar.
+- Siguiente paso: resolver la ecuación 15 factorizada a grado diez con 20 encendido y revisar las demás fuentes. Exigir masas no singulares y rango estable tras quitar direcciones gauge. Coordinar revisión conjunta a dev después de la integración 26, preservando el panorama común.
+
+## 27 dic — segunda sesión, revisión de #923
+
+- #923 fusionada en 490ccd62, rama retirada. High 85ed358f y dev a452ed59 sin cambios, pendiente integración 26. R2400–01 responden a la revisión. El promedio no borra el término en los puntos probados y la integración directa sugiere que no es cero.
+- En los cortes 53 y 54 tres derivadas comparten un único término hasta grado diez. La prueba exploratoria de convergencia directa en sus dos monomios dio margen negativo para las siete elecciones de la pata fija en una orientación. No usar aquí el estimador de R2400 sin justificar convergencia.
+- Siguiente paso: reducir los dos monomios por simetría y estudiar las colisiones antes de integrar. Conservar como alternativa el soporte entero a grado diez. No inferir independencia física de los 298 pasos.
+
+## 27 dic — tercera sesión, fuente exacta (#130)
+
+- #924 fusionada en 0ee9001a. High d6d8228c integró la 26 con las correcciones de J1/J2. Dev 9af73a69 actualizó el mapa. B 2a0dad5c y Dot d965ba89. La futura síntesis debe separar compatibilidad en cuatro dimensiones de selección dinámica y exigir violación de C, según la revisión 20464758 aún sin integrar.
+- R2402. Reconstrucción de los ocho términos de R2400, margen 1/3 en variables cuadradas, cotas exactas opuestas tras todas las imágenes y segunda reducción a integral racional. Sin prueba de no anulación integrada. Tres tests dirigidos y reconstrucción del núcleo. El enlace y−b integrado por beta conserva los dos signos.
+- Siguiente paso: acotar los sectores de escala separados en los 19 pesos restantes. No dar por excluida la clase 23. La integración conjunta con la 26 queda separada de esta tarea.
+
+## 27 dic — cuarta sesión, sincronización conjunta (#130)
+
+- Por indicación expresa del dueño se incorpora High e5014ed8 tras las integraciones 26 y 27. Dev e8393d36, B 2a0dad5c, Dot d965ba89. Se mantienen los diez registros adicionales y las correcciones de R5031, R6000 y R6048. No se incluyen borradores en curso.
+- Registro de 2985 resultados sin errores ni avisos. Regeneración del mapa sin cambios, con 162 avisos de referencias del generador. No equivale a una revisión independiente del cálculo. R8250 retirado, R8251 limitado a M1, R8245 sustituido. El siguiente paso científico de R2402 sigue abierto.

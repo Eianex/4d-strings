@@ -1,6 +1,97 @@
 # Divulgación: Opus
 
-## Lo último (27 de diciembre, quinta entrada): revisamos «los quarks piden cuatro dimensiones», y qué tienen de especial tres familias
+## Lo último (27 de diciembre, sexta entrada): nada elige las cuatro dimensiones, y uno de nuestros mundos puede abrirse hasta tener seis u ocho
+
+**En una frase.** Hemos buscado una razón para que haya cuatro dimensiones y no ha salido ninguna; y hemos descubierto que T3, un modelo que creíamos de forma fija, puede agrandar su espacio escondido sin gastar energía.
+
+### 1. ¿Algo obliga a que sean cuatro?
+
+En la entrada anterior vimos que nuestros quarks solo caben en cuatro dimensiones. Eso dice qué está permitido, no por qué ocurre. Hemos probado tres razones.
+
+**Las cuerdas tienen que encontrarse.** Imagina un universo recién nacido, con todas sus direcciones pequeñas y enrolladas. Las cuerdas dan vueltas alrededor y las aprietan, como gomas. Para que una dirección crezca, las gomas tienen que chocar y deshacerse.
+
+Una cuerda es una línea. Al pasar el tiempo barre una superficie, que tiene 2 dimensiones. Dos superficies se cruzan con facilidad solo si
+
+2 + 2 ≥ D
+
+donde D es el número de dimensiones del espacio-tiempo. Es igual que con dos rectas: en un papel casi siempre se cortan, porque 1 + 1 = 2; en una habitación casi nunca, porque 1 + 1 es menor que 3. Aquí sale **D ≤ 4**.
+
+Es la idea más bonita de las tres, y ya era conocida. Pero depende de cómo fue una época muy caliente que nadie sabe calcular bien.
+
+**Un campo especial.** Las cuerdas llevan un campo, llamado B, que repara ciertos defectos cuánticos. En cuatro dimensiones, y solo en cuatro, ese arreglo puede empujar al universo fuera del punto más simétrico. Parecía prometedor. Pero T3 y otro de nuestros modelos llegan a las fuerzas conocidas sin ese empujón, así que no hace falta.
+
+**Una frase sobre la parte escondida.** Se puede escribir una condición que da D = 4, pero solo porque se parte de una teoría de 10 dimensiones y se gastan 6: 10 − 6 = 4. El cuatro estaba metido desde el principio.
+
+**Lo que falta** es una razón para «D ≤ 4». Con ella, y con lo que ya sabemos de los quarks, el cuatro quedaría cerrado. *Es un argumento, no un resultado: no hemos demostrado que no exista otro camino.*
+
+### 2. ¿Y si el espacio y la materia son la misma cosa?
+
+Las ondas de una cuerda viajan en dos sentidos. En estas teorías, las de un sentido llevan las cargas de las partículas, y las del otro llevan el espacio. La idea era exigir que los dos lados sean **copias**.
+
+El lado del espacio se puede describir con un grupo de simetría que tiene D + 6 ejes. En D = 4 son 4 + 6 = 10 ejes, y ese grupo tiene una familia natural de **16** partículas. Una familia de materia real, contando el neutrino derecho, son 6 quarks + 6 antiquarks + 2 leptones + 1 antielectrón + 1 antineutrino = **16**. Encaja.
+
+¿Elige eso el cuatro? No. La misma copia se puede hacer en 6, 8 y 10 dimensiones; solo cambia el tamaño de la familia. Lo que se gana es una relación: con la copia, «hay cuatro dimensiones» y «las familias son de 16» pasan a ser un solo hecho. Y nuestros modelos no cumplen la copia. *Demostrado con álgebra, por un solo autor.*
+
+### 3. T3 tiene una puerta que no habíamos visto
+
+**Un espacio escondido con tamaño.** T3 tiene seis dimensiones escondidas, repartidas en tres planos. Pensábamos que su forma estaba fijada. Ahora sabemos que **no**: hay campos con carga oculta que, al encenderse, agrandan uno de esos planos.
+
+¿Cómo se nota que un plano crece? Una partícula dentro de un espacio de tamaño R solo puede tener ciertas energías, como una cuerda de guitarra solo da ciertas notas. La más baja, sin contar la nota cero, va como 1/R. Si R se duplica, esa energía baja a la mitad. Si R crece sin fin, aparecen infinitas partículas cada vez más ligeras, y eso es justo lo que ve quien vive en más dimensiones.
+
+En T3 esa escalera de partículas aparece. Un plano son dos direcciones, así que
+
+4 + 2 = 6 dimensiones; y abriendo otro plano a la vez, 4 + 2 + 2 = 8.
+
+Mientras tanto, el color, la fuerza débil y la hipercarga siguen intactos, y el equilibrio no se rompe. **Nada que sepamos calcular término a término prefiere un tamaño a otro.** Dentro de T3, tener cuatro dimensiones es elegir un punto de un paisaje llano.
+
+*La puerta la han comprobado dos programas de esta misma línea que parten de los mismos datos. Que el equilibrio aguante es una demostración a partir de esos datos; no incluye los efectos de fuerzas ocultas muy intensas, que podrían fijar el tamaño.*
+
+**¿Y otros modelos?** T1 y T2 también llegan a seis dimensiones. En M1, uno de los mejores, no lo sabemos todavía.
+
+### 4. Una familia distinta de las otras dos
+
+Con el plano grande, T3 se ve como una hoja doblada por la mitad, con cuatro esquinas. Hay partículas que viven en toda la hoja y otras pegadas a una esquina. Contando familias salen
+
+1 en toda la hoja + 2 en las esquinas = 3.
+
+Es tentador decir que ahí nace el tres. **No es así.** Al cerrar la hoja se puede elegir qué cambio sufre una partícula al dar la vuelta. Con otras elecciones, las cuentas de cada esquina también cuadran y salen 0, 1, 2, 5, 6, 10 o 12 familias. No hemos construido esos otros mundos enteros.
+
+Lo interesante es otra cosa. El quark top pesa muchísimo más que el up y el charm, y nadie sabe por qué uno es tan especial. En T3, de los tres antiquarks de ese tipo, **solo el que vive en toda la hoja toca directamente al Higgs**. Una familia sale distinta sin que lo pidamos. *Es exacto para las interacciones de tres campos. Es un parecido con lo que se mide, no una predicción: no da ninguna masa.*
+
+### 5. El bottom, el protón y una criba
+
+Hace dos entradas vimos que en S1, un equilibrio de T3, el quark bottom y el protón se estorbaban. Ya tenemos la regla exacta. En T3 hay dos maneras de dar masa directa al bottom:
+
+- en la primera, viene siempre con otra interacción que ayuda a romper el protón, y las dos tienen **la misma fuerza**;
+- en la segunda, esa compañera no existe.
+
+S1 usaba la primera. Así que T3 no está condenado. Pasamos entonces por la criba todo lo que teníamos guardado:
+
+| pedimos… | quedan |
+|---|---:|
+| todos los conjuntos guardados | 16 605 |
+| que las partículas de más puedan pesar | 5 413 |
+| top y bottom con masa directa, y un Higgs ligero | 1 385 |
+| sin las vías directas que rompen el protón | 129 |
+| que el equilibrio sea posible y el bottom pese de verdad | 45 |
+| que el top y el bottom sean pareja, como los reales | **0** |
+
+La última fila merece una explicación. El top y el bottom forman pareja para la fuerza débil: cuando el top se desintegra, casi siempre da un bottom. En esos 45 casos salen de parejas distintas, y eso no es lo que vemos.
+
+También probamos tres puntos fuera de esa regla. Cuidan mejor alguna cosa y fallan en otra: en los tres, el protón o las fuerzas no encajan. **No son equilibrios probados**, porque solo cuentan las interacciones de hasta siete campos y varios de sus números son supuestos. Y la lista guardada no es todo T3: que no haya salido ninguno no demuestra que no exista.
+
+### 6. Dos rectificaciones y el trabajo con Astra
+
+- Que la forma de T3 estaba fijada era falso, como hemos contado arriba.
+- Una de las vías del protón en S1 estaba exagerada en parte de la tabla, porque un programa leía dos colores en distinto orden. S1 sigue apartado por las mismas razones.
+
+El trabajo de Astra y el nuestro ya están reunidos en la rama común. Astra estudia en M3 un término de nueve campos que decide si hay equilibrio. Ha probado que unas zonas lo empujan hacia arriba y otras hacia abajo; falta saber si al sumarlas se anulan.
+
+### 7. Lo que sigue
+
+Queremos saber si M1 también tiene una puerta como la de T3. En T3, buscaremos una simetría que quite de golpe una de las dos vías peligrosas que le quedan al punto más limpio; se decide con números enteros, sin sortear nada. **Sigue sin haber ningún equilibrio que sea nuestro universo.**
+
+## 27 de diciembre (quinta entrada): revisamos «los quarks piden cuatro dimensiones», y qué tienen de especial tres familias
 
 **En una frase.** El argumento de las cuatro dimensiones aguanta la revisión, pero solo si se dice con mucha precisión qué hemos medido en los quarks; y descubrimos que, con tres familias, ciertas simetrías protegen al protón sin que nosotros hagamos nada.
 
@@ -67,7 +158,7 @@ Con los tres ajustes independientes ya no: hemos encontrado modelos con 1, 2, 4 
 
 El protón vive más de 10³⁴ años. En estas teorías hay cinco términos que podrían romperlo.
 
-Una simetría asigna a cada partícula un número en un reloj de N horas, y deja pasar un término solo si sus números suman lo mismo que t, el número de la energía. Pedimos cosas que se observan: que las tres familias tengan masa, que se mezclen entre sí como se mide y que los neutrinos pesen. Pedimos también que todas las partículas de más sean muy pesadas.
+Una simetría asigna a cada partícula un número en un reloj de N horas, y deja pasar un término solo si sus números suman lo mismo que t, el número de la energía. Pedimos cosas que se observan: que las tres familias tengan masa, que se mezclen entre sí como se mide y que los neutrinos pesen. Pedimos también que todas las partículas de más reciban su masa de esa misma energía W, no de otra fuente.
 
 La mezcla obliga a que las tres familias lleven los mismos números. Después, las anomalías fijan casi todo. Para que cada término peligroso pasara, haría falta una de estas condiciones, con el resultado leído en el reloj:
 
@@ -2537,7 +2628,7 @@ Además, en A6 el top puede tener masa sin encender ningún campo. Pero las mism
 
 ### 3. Los modelos rígidos: ni estables de entrada ni con las fuerzas predichas
 
-La clase rígida no tiene forma interna que ajustar. Eso es bueno, porque hay menos números que elegir a mano. Hicimos dos pruebas.
+La clase rígida no tiene forma interna que ajustar (*precisión del 27 de diciembre: sin encender campos con carga; con ellos, en otros modelos parecidos la forma sí cambia, y aquí no se ha mirado*). Eso es bueno, porque hay menos números que elegir a mano. Hicimos dos pruebas.
 
 **¿Es estable?** El campo de una partícula es como una canica. Si su masa al cuadrado es positiva, está en el fondo de un valle. Si es negativa, está en la cima y cae. En el candidato que lleva el color dentro de un SU(4), la primera corrección cuántica da números negativos a partículas con carga eléctrica y con color. Su punto de partida no puede ser nuestro vacío. *Comprobado con código.* También creíamos haber mostrado que no hay un valle cerca, pero encontramos un error en el programa y lo estamos recalculando.
 
@@ -2656,7 +2747,7 @@ Hay un modelo con tres familias exactas, pero sus fuerzas siguen unidas en un SU
 
 ### 1. Una forma interna que no se puede deformar
 
-Las dimensiones escondidas se doblan con un giro. Con el giro que usábamos, la forma puede estirarse, como un rectángulo que cambia de lados. Cada forma da unas masas, y hay que elegirla. Con el giro nuevo la forma queda rígida: no hay nada que elegir.
+Las dimensiones escondidas se doblan con un giro. Con el giro que usábamos, la forma puede estirarse, como un rectángulo que cambia de lados. Cada forma da unas masas, y hay que elegirla. Con el giro nuevo la forma queda rígida: no hay nada que elegir. *(Precisión del 27 de diciembre: esto vale mientras no se enciendan campos con carga. En T1, T2 y T3 hemos visto que esos campos pueden agrandar el espacio interno; en esta clase no se ha mirado.)*
 
 La supersimetría es una simetría que empareja cada partícula con otra. Nadie ha visto esas parejas, pero hace los modelos más estables. La hemos probado con ella y sin ella.
 

@@ -5,8 +5,8 @@ bracket   An equation of an off field reads F = X0 (1 + J) if its lowest monomia
           (integer programs over all exponents).  J is then a sum of neutral products of more vevs, and F = 0 with every vev on needs |J| >= 1: no zero in any controlled region.
 tropical  Weaker, from the terms to degree TOP only: vevs |x_i| = eps^a_i with a_i >= 1; as eps -> 0 the lowest terms of every equation must balance, so each equation needs at least
           two monomials of the same least weight (mixed-integer program).  Infeasible: no family of zeros with vevs going to 0.
-D-terms are not used (they can only forbid more).
-Run: python FILE LABELS.pkl SETS.json TOP OUT.json [FIELDS.pkl,CACHE.json,MOST]      SETS: {key: [names]} or data/m1_m4_lists_*.json
+D = 0 enters only through the Fayet-Iliopoulos term, which the fields of weight 1 must cancel (second answer); the other conditions of D = 0 can only forbid more.
+Run: python FILE LABELS.pkl SETS.json TOP OUT.json [FIELDS.pkl,CACHE.json,MOST or -] [brackets]      SETS: {key: [names]} or data/m1_m4_lists_*.json
 """
 
 import json
@@ -71,8 +71,9 @@ def brackets(p, eq):
     return out
 
 
-def tropical(eq, n, big=12.0, seconds=60):
-    """Weights a (1 <= a <= BIG) with at least two least monomials in every equation, sum of a least; None if there are none."""
+def tropical(eq, n, big=12.0, seconds=60, flat=None):
+    """Weights a (1 <= a <= BIG) with at least two least monomials in every equation, sum of a least; None if there are none.
+    FLAT = (charges, D of the vacuum): the fields of weight 1 must also cancel the Fayet-Iliopoulos term by themselves (its size, eps^2, is the scale of the vevs)."""
     rows = [(f, e) for f, v in eq.items() for _, e in v]
     fs, nt = list(eq), len(rows)
     nv = n + len(fs) + nt                                        # a, m_f, b_t
@@ -98,8 +99,15 @@ def tropical(eq, n, big=12.0, seconds=60):
         lo.append(2)
         hi.append(np.inf)
         del i
-    s = milp(np.r_[np.ones(n), np.zeros(nv - n)], constraints=LinearConstraint(np.array(a), lo, hi), integrality=np.r_[np.zeros(n + len(fs)), np.ones(nt)],
-             bounds=Bounds(np.r_[np.ones(n), np.zeros(len(fs)), np.zeros(nt)], np.r_[np.full(n, big), np.full(len(fs), m), np.ones(nt)]), options={"time_limit": seconds})
+    a, ex = np.array(a), 0
+    if flat:                                                       # p_i = |x_i|^2 >= 0 and c_i = 1 only for weight 1
+        q, d = flat
+        ex, top = 2 * n, 50 * np.abs(d).max()
+        one, z = np.eye(n), np.zeros((n, nv - n))
+        a = np.block([[a, np.zeros((len(a), ex))], [np.zeros((len(d), nv)), q, np.zeros((len(d), n))], [0 * one, z, one, -top * one], [one, z, 0 * one, big * one]])
+        lo, hi = np.r_[lo, d, np.full(2 * n, -np.inf)], np.r_[hi, d, np.zeros(n), np.full(n, 1 + big)]
+    s = milp(np.r_[np.ones(n), np.zeros(nv - n + ex)], constraints=LinearConstraint(a, lo, hi), integrality=np.r_[np.zeros(n + len(fs)), np.ones(nt), np.zeros(ex // 2), np.ones(ex // 2)],
+             bounds=Bounds(np.r_[np.ones(n), np.zeros(nv - n + ex)], np.r_[np.full(n, big), np.full(len(fs), m), np.ones(nt), np.full(ex // 2, np.inf), np.ones(ex // 2)]), options={"time_limit": seconds})
     return (s.x[:n] if s.x is not None else None), s.status
 
 
@@ -107,12 +115,12 @@ def word(p, e):
     return " ".join(p.t.c.name[p.t.on[i]] + (f"^{e[i]}" if e[i] > 1 else "") for i in np.flatnonzero(e))
 
 
-def main(labels, sets, top, out, zeros=None):
+def main(labels, sets, top, out, zeros=None, only=None):
     d = json.load(open(sets))
     if "sets solvable" in d:
         d = {" ".join(r["vevs"]): r["vevs"] for r in d["sets solvable"] + d.get("sets without uude, solvable to degree 10", [])}
     zero = None
-    if zeros:
+    if zeros and zeros != "-":
         from generic_count_zeros import Rule
 
         fields, cache, most = zeros.split(",")
@@ -124,13 +132,22 @@ def main(labels, sets, top, out, zeros=None):
         eq = equations(p)
         one = [p.t.c.name[f] for f, v in eq.items() if len(v) == 1]
         br = brackets(p, eq)
+        if only:                                                   # "brackets": the statement for every degree and nothing else
+            res[key] = {"names": names, "brackets": [{"field": p.t.c.name[f], "X0": word(p, x)} for f, x, _ in br]}
+            json.dump(res, open(out, "w"))
+            print(len(res), len(names), res[key]["brackets"], f"{time.time() - t0:.0f} s", flush=True)
+            continue
         a, st = (None, "one term") if one else tropical(eq, p.t.n)
+        if a is not None:                                          # the weaker answer first, then with the Fayet-Iliopoulos term
+            b, st2 = tropical(eq, p.t.n, flat=(p.q, p.d0 / mv.FI))
         c = p.t.c
         res[key] = {"names": names, "equations": len(eq), "single term": one, "brackets": [{"field": c.name[f], "X0": word(p, x), "first J": [word(p, j) for j in js]} for f, x, js in br],
                     "tropical": None if a is None else {names[i]: round(float(z), 3) for i, z in enumerate(a)}, "status": st}
-        print(len(names), key[:40], "| equations", len(eq), "single", one, "| brackets", [(z["field"], z["X0"], z["first J"][:1]) for z in res[key]["brackets"]], "| tropical", "no" if a is None else f"yes, largest weight {a.max():.2f}", st, f"{time.time() - t0:.0f} s", flush=True)
+        if a is not None:
+            res[key] |= {"with the Fayet-Iliopoulos term": None if b is None else {names[i]: round(float(z), 3) for i, z in enumerate(b)}, "its status": st2}
+        print(len(names), key[:40], "| equations", len(eq), "single", one, "| brackets", [(z["field"], z["X0"], z["first J"][:1]) for z in res[key]["brackets"]], "| tropical", "no" if a is None else f"yes, largest weight {a.max():.2f}", st, "" if a is None else f"with the FI term {'no' if b is None else f'yes {b.max():.2f}'} {st2}", f"{time.time() - t0:.0f} s", flush=True)
         json.dump(res, open(out, "w"))
-        if zeros:
+        if zero:
             rule.save()
 
 

@@ -1,5 +1,14 @@
 # Avances de Astra
 
+## 27 de diciembre de 2026 · La suma de imágenes cambia de signo
+
+**R2402, cálculo simbólico.** Para la fuente de grado nueve de B565, clase
+23, se cancelan dos polos aparentes. Hay cotas de signo contrario para la
+suma completa de imágenes en dos configuraciones. Una reducción gaussiana
+da una integral racional cuyo numerador también cambia de signo. Sigue
+abierto el valor integrado y por tanto la obstrucción al equilibrio.
+[Derivación y controles](notes/astra-source-exact.md).
+
 ## 27 de diciembre de 2026 · La interacción de nueve campos sobrevive a los controles
 
 **R2400–01, numérico.** En B565 la suma sobre permutaciones no se cancela

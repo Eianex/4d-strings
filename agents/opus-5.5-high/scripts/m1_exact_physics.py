@@ -173,7 +173,9 @@ def main(labels, fields, cache, high, src, draw, tag, out, draws, nm=7, ny=5):
             masses[k] = [float(z) for z in v[: len(v) - (k == "L")]]
         for k in ("W", "8"):
             j = p.ct.blocks[k][0]
-            masses[k] = [2 * float(abs(q.x.tensor([j, j], int(nm) + 1, b).sum()))]
+            z = q.x.tensor([j, j], int(nm), b).sum(0)
+            added[k] = late(q, (c.type[j[0]],) * 2, z, [None, None], mons, int(nm), 8)
+            masses[k] = [2 * float(abs(z.sum()))]
         o = {"draw": 100 + s, "light": {k: v.shape[1] for k, v in q.li.items()}, "masses, GeV": {k: [float(f"{z * MS:.3g}") for z in w] for k, w in masses.items()}, **yuk, "H_u": [c.name[q.st["H"][i]] for i in np.flatnonzero(np.abs(q.li["H"][:, hu]) > 1e-6)], "H_d": [c.name[q.st["L"][i]] for i in np.flatnonzero(np.abs(q.li["L"][:, hd]) > 1e-6)],
              "terms beyond the first tensors": {k: [z[0] + f" ({z[1]} vevs)" for z in v[:8]] for k, v in added.items() if v}, "forces": forces(fo, masses), "proton": proton(q, hd), "neutrinos": neutrinos(q, hu, hd)}
         res["draws"].append(o)

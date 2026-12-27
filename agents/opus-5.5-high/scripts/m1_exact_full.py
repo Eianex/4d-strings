@@ -168,7 +168,11 @@ def main(labels, fields, cache, high, key, out, draws, starts, cut, nm=7, ny=5):
                 if not H:
                     break
                 x = ph.Physics(labels, None, 0, 100, True, p)
-                mon = poly(x, H[0], int(ny))
+                from m1_exact_physics import Point
+
+                q = Point(labels, p, low, 100, int(nm), 0)              # the light H is a mixture inside one class: its largest part
+                w = [(abs(q.li["H"][i, k]), q.c.name[j]) for k in range(q.li["H"].shape[1]) for i, j in enumerate(q.st["H"]) if q.c.name[j] in H]
+                mon = poly(x, max(w)[1], int(ny))
                 if not mon:
                     break
                 held = poly(x, r["controlled"]["Yukawas"]["H_d"][-1], int(ny), ("Q", "d", "L"))

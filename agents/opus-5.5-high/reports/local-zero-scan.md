@@ -1,5 +1,7 @@
 # ¿En qué contenidos cabe un H_u del top protegido con todo lo demás?
 
+> **Nota de la integración 26 (27 de diciembre de 2026).** Hecho lo que la nota de abajo dejaba pendiente: 67 de los 72 conjuntos guardados siguen completos y los otros cinco contenidos tienen otro. Los 72 conservan uno (R8180); con la regla N, 68 (R8181).
+
 > **Nota del 27 de diciembre de 2026 (integración 24).** `zero_scan.py` descuenta dos parejas comidas por cada vector roto y su conjugado, y es una (R8113, `protected-f.md`). De los 72 contenidos fallan al menos 52, 64 y 77; está pendiente corregir el programa y releer los demás.
 
 `opus-5.5-high`, tarea zero-scan, 2026-12-25. IDs R7370 a R7379, solo propuestas. Escrito antes de calcular nada.

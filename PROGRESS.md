@@ -4,6 +4,98 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 27 de diciembre de 2026 (cuarta entrada) · Frente B: cuatro dimensiones a partir de los quarks, y una regla que ata masas, Higgs y protón
+
+**La idea.** El dueño ha cambiado el rumbo: primero la estructura, y antes que nada buscar un origen común de las cuatro dimensiones y la materia. Desde hoy hay cuatro líneas fijas: ese origen, las relaciones entre cantidades medibles, un equilibrio que lo cumpla todo a la vez y las interacciones que deciden.
+
+Salen dos resultados de estructura. **Uno dice que, en una cuerda heterótica, los quarks que vemos solo caben en cuatro dimensiones entre las pares. El otro, que las masas de la materia, la del Higgs y las vías del protón no son independientes.** Ninguno predice un número y los dos están sin revisar por otra persona. En lo concreto, un modelo nuevo, M14, tiene un equilibrio muy firme pero no protege al protón, y S1 se cae. Sigue sin haber ningún vacío que sea nuestro universo.
+
+Los nombres M1 a M12 y T1 a T3 están en las entradas del 26 de diciembre. Nuevos: **M13** es C20-D627C772 y **M14** es 40658D881442. Cada trabajo es de un autor, casi siempre con un solo programa.
+
+**1. D = 4 desde los quarks (R8220 a R8230).** *Demostración corta con álgebra exacta. Un autor; la revisión independiente está en marcha, así que no lo damos por establecido.*
+
+Se supone una cuerda heterótica en su versión habitual (perturbativa), espacio plano y un número par de dimensiones D. Esa cuerda tiene un solo campo, llamado B, capaz de compensar defectos cuánticos. Y se usan dos hechos medidos:
+
+- **La fuerza débil distingue un quark de un antiquark de la misma mano.** Actúa sobre el quark izquierdo y no sobre el antiquark izquierdo.
+- **La fuerza del color no distingue manos**, y hay más dobletes de quarks de una mano que de la otra.
+
+| D | ¿pueden tener cargas distintas partícula y antipartícula de igual mano? | ¿se puede compensar el defecto cuántico? | |
+|---|---|---|---|
+| 2 | no | no | fuera |
+| **4** | **sí** | **no hay defecto** | **cabe** |
+| 6 | no | sí | fuera, solo por el primer hecho |
+| 8 | sí | no | fuera, solo por el segundo |
+| 10 | no | no | fuera |
+
+Hacen falta los dos hechos. No se usan ni la supersimetría ni el número de familias. Y pedir solo «materia que distinga manos» no basta: hay un modelo de cuerda en ocho dimensiones que la tiene.
+
+**Un segundo camino.** Si el mismo giro actúa sobre el espacio y sobre las cargas, los planos de carga son los del espacio más cuatro. Una familia ocupa cinco planos de carga, y eso deja un plano de espacio: D = 4. Aquí el giro común se impone. No vale para nuestros modelos A₂³.
+
+**Lo que no explica.** Por qué el mundo tiene cuatro dimensiones: las cargas se midieron en un mundo que ya las tenía. Tampoco sale que haya tres familias. No cubre dimensiones impares, otras cuerdas ni casos con más de un campo B.
+
+**2. Una relación exacta entre masas, Higgs y protón (R8240 a R8247).** *Demostración con álgebra exacta, bajo hipótesis sobre las partículas y las fuerzas del modelo.*
+
+La consistencia cuántica obliga a que ciertas sumas de cargas cuadren. De ahí salen dos igualdades, E1 y E2. En nuestros modelos A₂³ dicen esto:
+
+- **Tres familias con masa, nada de más que sea ligero y un Higgs ligero protegido por una simetría no caben a la vez.** La misma cuenta que da masa a la materia permite la del Higgs, y entonces hay que ajustarla. Es lo que veíamos en M1, M2 y M4 sin saber por qué.
+- **Con una partícula ligera de más, sí caben.** Lo mínimo es una de tipo d, una Q o un octeto de color. En M4 aparece así, con todas las masas de los down y de los leptones.
+- **La única excepción** es una simetría de orden 4, la de M6 y el contenido 10. En cargas funciona; no hay todavía un equilibrio.
+- **El protón.** Los tres miembros de cada grupo de vías lentas no pueden estar permitidos a la vez. Eso no lo protege: basta con que quede uno.
+
+Comprobado sin ningún fallo en 42 146 elecciones del Higgs ligero. Son elecciones dentro de tres modelos, no 42 146 universos.
+
+**El núcleo no es nuevo.** Ya estaba en resultados nuestros (R7110, R7360, R7420) y en un trabajo de Nir de 1995. Lo añadido son las partículas de más y el protón. No afirmamos originalidad.
+
+**¿Y las fuerzas?** Hay dos relaciones más, R1 y R2, que las unen con las masas sin importar cuánto pesa cada partícula de más. *Es un argumento físico.* Dejan dos números sin fijar, J1 y J2, así que no predicen nada. **Corrección de Astra:** habíamos escrito que esos números cambian de un equilibrio a otro de M3. No está establecido, porque a las ecuaciones de aquellos puntos les faltaban 74 términos. Esta cuestión la lleva Astra.
+
+**3. M14: el equilibrio más firme hasta ahora, y el protón (R8190 a R8195, R8260 a R8263).** *Energía menor que 10⁻¹¹⁶ y una sola ecuación con términos, a cualquier longitud. Supone que dos números, sin calcular, no son cero.*
+
+| | M14, 21 campos |
+|---|---|
+| partículas de más | 11 de 14 parejas pesan con las fuerzas de la cuerda; las otras 3, solo al romper la supersimetría |
+| Higgs | ligero sin ajustar, pero hay dos pares |
+| fuerzas | fallo 0,27 (tope 0,5), **ajustado** moviendo 14 direcciones libres; no es una predicción |
+| familias | solo una puede pesar |
+| protón | **falla por unos 22 órdenes de magnitud** |
+
+Si encendemos 26 campos pesan las 14 parejas, pero deja de haber equilibrio. Es el precio que anuncia el punto 2. Una salida sigue abierta: de 485 simetrías miradas en cinco modelos, dos dejan pesar a las tres familias y quitan la vía rápida del protón. Las dos son de M14.
+
+**4. M13, encontrado en las líneas heredadas (R7876 a R7892).** *Espectro confirmado con un segundo programa del mismo autor.*
+
+M13 junta por primera vez en A₂³ una simetría que protege del todo al protón, el top directo, las cargas en equilibrio y unas fuerzas que podrían encajar con partículas de más pesadas. Ninguno de los 239 anteriores juntaba todo eso. **Falta lo principal: comprobar que hay equilibrio.** Se está calculando.
+
+Las dos búsquedas del otro ordenador quedan cerradas. La del caso 20 se cortó a los 26 minutos de 75, y cerca del 60 % de sus modelos interesantes tiene un contenido que no hemos visto.
+
+**5. T3: S1 no puede ser nuestro universo (R8200 a R8207, R8270 a R8276).** *Los 992 términos de tres campos, calculados. Los largos, estimados por su tamaño.*
+
+La misma pieza da la masa del quark bottom y una vía rápida del protón. Si los campos son grandes, el protón se rompe, salvo con compañeros por encima de 2·10¹⁰ GeV. Si son pequeños, el protón aguanta, pero el bottom se queda casi sin masa y las fuerzas fallan por 7,5 o más. No hay punto intermedio. **S1 queda apartado y T3 sigue abierto:** hay 224 conjuntos donde el protón estaría a salvo. 99 están bloqueados, y de los otros 125 hemos probado 27, sin éxito. No es una prueba en contra.
+
+**6. Resultados antiguos, revisados (R8180 a R8189).** De los 13 en riesgo por el error del signo, diez siguen en pie, uno pierde la mitad y dos estaban mal por otros motivos. Una muestra al azar de otros 12 sale entera bien. El segundo programa tenía su propia versión del fallo; ya está corregido y no cambia ninguna masa de M1, M3 ni M4.
+
+**Correcciones por número.**
+
+- **R7371, R7893, R7895 y R8166:** cambia el título. En R8166 se retira el fallo de 0,01, porque las masas estaban puestas a mano.
+- **R6977:** cae la segunda mitad. En 2AD64A el Higgs protegido sí admite un conjunto sin ecuaciones imposibles hasta seis campos.
+- **R7313:** los modelos 288738 y 20C9CC vuelven a estar abiertos.
+- **R7486:** E7640B sí tiene permitidos los dos términos cortos que rompen el protón. Pasa a reserva.
+- **M2 con 42 campos:** quedan 34 ecuaciones por resolver. No es un equilibrio.
+- **R7252, R7253, R7255, R7264 y R7533:** aviso, por usar en la clase 23 de M3 la regla antigua con términos de menos. También **R7326**, el punto viejo de M1, que ya estaba rehecho.
+
+**7. Clasificación: elegidos contra reproducidos.** Solo filas nuevas.
+
+| punto | elegidos | reproducidos | cómo de firme |
+|---|---|---|---|
+| **M14, 21 campos** | los campos, 14 direcciones libres y la escala de los compañeros | tres familias, Higgs sin ajustar, top directo | equilibrio a toda longitud; protón, no |
+| T3, S1 | los campos y las escalas | tres familias, un par de Higgs | equilibrio a toda longitud; **apartado** por el protón, el bottom y las fuerzas |
+
+**Estados en el mapa.** Candidatos: M1, M2 y M14, este último solo como equilibrio. Abiertos: M13 y T3, entre otros. **M4 y M12 pasan a reserva:** con partículas de más pesadas sus fuerzas no bajan de 1,8 y 1,7, contra un tope de 0,5. Es una cuenta sencilla, sin las correcciones de la cuerda, y no los descarta.
+
+**Qué significa para la meta.** Tenemos la primera frase del tipo «esta materia pide cuatro dimensiones», con sus condiciones escritas. Y sabemos qué hay que buscar: una partícula ligera de más, o una simetría de orden 4. Lo demás lleva siempre a ajustar el Higgs.
+
+**Cómo se sigue.** En marcha, sin conclusiones aquí: la revisión de D = 4, la revisión y extensión de las relaciones a otro número de familias, y el equilibrio de M13. Después, los términos de tres campos de M14 que deciden su protón.
+
+*Registro: 72 resultados nuevos entre R7876 y R8276, siete títulos corregidos y notas en los contradichos. Detalle técnico: secciones 273 a 280 de `notes/e6-transposition-331.md`.*
+
 ## 27 de diciembre de 2026 (tercera entrada) · Frente B: los primeros equilibrios que mandan los números verdaderos, y una corrección sobre el protón
 
 **La idea.** Hasta ahora, casi todos nuestros equilibrios en M1, M4 y M12 dependían de números sorteados y de términos largos que pesaban más que los cortos. Hemos calculado muchos de esos números. **Aparecen los primeros equilibrios donde mandan los términos cortos, que sí conocemos.** A cada uno le falta algo: familias con masa, partículas de más que pesen, o las fuerzas. En T3 hay un equilibrio nuevo, S1, donde toda la materia de más podría pesar. **Y hay que corregir algo que dimos por bueno: en T3 el protón no está protegido.** Sigue sin haber ningún vacío que sea nuestro universo.

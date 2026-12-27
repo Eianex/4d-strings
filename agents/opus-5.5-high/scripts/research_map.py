@@ -300,7 +300,7 @@ FORCES = ("Sus fuerzas encajan solo si hay partículas de color ligeras, que esa
 CEILING = "Aun con todos los campos permitidos encendidos, algo sigue sin masa. Es un cálculo con un solo programa. "
 WALK = ["a2cubed-alist-walk.md"]
 WIDE = {
-    "C14C91A0588D": ("O", "Abierto: con 25 campos hay equilibrio, un Higgs y ninguna partícula de más, pero la mitad de sus ecuaciones usa números sin calcular y las fuerzas fallan por 8. Otro equilibrio reproduce 7 de 13 con 3 números elegidos.",
+    "C14C91A0588D": ("R", "En reserva: con 25 campos hay equilibrio, un Higgs y ninguna partícula de más, pero las fuerzas fallan por 8, y con partículas de más pesadas no bajarían de 1,8. Otro equilibrio reproduce 7 de 13 con 3 números elegidos.",
                      "Con la trialidad bariónica sí está cerrado: un cálculo exacto dice que no cabe todo hasta orden 10. Con B + L − 2Y una fuerza derecha puede "
                      "romperse tarde sin tocar al protón, y el programa encuentra conjuntos posibles hasta grado 8, pero al resolver el equilibrio siempre queda un par "
                      "sin masa. Las fuerzas fallan por 6,3 o más en los vacíos y los neutrinos pesan demasiado. Queda sin andar una variante con 35 campos. "
@@ -308,8 +308,9 @@ WIDE = {
                      "una partícula mensajera sin masa de más. "
                      "Corrección del 26 de diciembre: las masas de esos vacíos usaban términos más largos de lo que las ecuaciones justifican. A orden coherente, en 859 equilibrios quedan al menos cuatro pares sin masa; no hay prueba de que tenga que ser así. La fuerza sin romper de 17 de sus 18 puntos antiguos la sienten quarks y leptones, y esos puntos quedan excluidos por experimento; se rompe encendiendo un campo más. La entrada «8 de 13» baja a 7 de 13. Al sortear como pide la fuerza oculta pesa lo mismo que antes, y los neutrinos no cambian. Corregido un signo, con 48 campos encendidos ya no falta ninguna pareja de leptones; eso es un recuento de reglas, sin resolver. "
                      "Aparte, hay un conjunto de 49 campos donde la energía es cero con términos de cualquier longitud, el equilibrio existe para números generales desde siete campos y el Higgs queda ligero sin ajustarlo; le quedan sin masa una pareja de tipo electrón, los down y los leptones. No está resuelto con los números verdaderos. "
-                     "Terminadas el 27 de diciembre sus 132 simetrías: el mejor conjunto, de 32 campos, se resuelve con términos de ocho campos y números sorteados desde cinco. Con los números calculados después, ese conjunto cae y ninguno de los 33 de repuesto sirve entero; dos partes de conjuntos dan equilibrios donde pesan más los términos conocidos. ",
-                     ["m4-exact.md", "R8140-R8145; R8147", "m1-m4-lists.md", "R8090-R8092", "k-masses.md", "R8153; R8157", "sym-coefficients.md", "R8086", "sign-fix.md", "R8105", "c14c-chosen.md", "R7630-R7639", "generic-count.md", "R8038", "goldstone-review.md", "R8067", "lr-protected.md", "R7240-R7246", *WALK, "R7222-R7224", "R7227", "vacua-recheck.md", "R7532", "local-triality-bounds.md", "R7300", "local-alist-hidden.md", "R7160-R7166"]),
+                     "Terminadas el 27 de diciembre sus 132 simetrías: el mejor conjunto, de 32 campos, se resuelve con términos de ocho campos y números sorteados desde cinco. Con los números calculados después, ese conjunto cae y ninguno de los 33 de repuesto sirve entero; dos partes de conjuntos dan equilibrios donde pesan más los términos conocidos. "
+                     "El 1,8 es una cota sencilla: vale si cada partícula de más pesa entre la centésima parte y una vez la escala de la cuerda, y sin correcciones de la cuerda. Con una pareja mucho más ligera, o con esas correcciones, podría encajar: por eso no está descartado. ",
+                     ["controlled-sets.md", "R8190", "relations.md", "R8240-R8242", "m4-exact.md", "R8140-R8145; R8147", "m1-m4-lists.md", "R8090-R8092", "k-masses.md", "R8153; R8157", "sym-coefficients.md", "R8086", "sign-fix.md", "R8105", "c14c-chosen.md", "R7630-R7639", "generic-count.md", "R8038", "goldstone-review.md", "R8067", "lr-protected.md", "R7240-R7246", *WALK, "R7222-R7224", "R7227", "vacua-recheck.md", "R7532", "local-triality-bounds.md", "R7300", "local-alist-hidden.md", "R7160-R7166"]),
     "9096D4D703C8": ("A", "Apartado: no cabe todo a la vez hasta orden 8, y a orden 10 salen un tau y unos tripletes de color demasiado ligeros.",
                      "Hay dos conjuntos de 33 campos que cumplen lo necesario, con el tau en 5·10⁻⁷ o menos y las fuerzas fuera por 3,4 y 3,8. ",
                      ["local-triality-bounds.md", "R7301-R7306", "local-alist-hidden.md", "R7160-R7166", *WALK, "R7221"]),
@@ -365,9 +366,9 @@ WIDE = {
                      "Quedan dos fuerzas ocultas sin romper, que ninguna partícula conocida siente. "
                      "Con paridad de materia exacta la masa del Higgs no puede aparecer antes de seis campos encendidos, y hay un conjunto de 42 campos en que no aparece nunca, a cambio de familias sin masa. "
                      "Un Higgs protegido no deja sin masa al octete, como se dijo: solo si cada campo oculto enciende una componente. Sus programas ya sorteaban como pide la fuerza oculta, así que su cuenta no cambia. ", ["sym-coefficients.md", "local-mu-nogo.md", "R7896", "m2-redo.md", "R8040-R8048", "generic-count.md", "R8032; R8033", "goldstone-review.md", "R8068", "local-parity-ceiling.md", "R7869; R7871-R7873", "local-real-w.md", "R7776; R7779; R7780; R7782", "coefficient-rule.md", "R7973", "local-real-w-second.md", "R7800-R7812", "local-wide2-chosen.md", "R7731; R7737", "local-551d-unify.md", "R7790; R7793", "local-allorders-scan.md", "R7483", "chosen-review.md", "R7600", "local-wide-tests.md", "R6894"]),
-    "681DC3917E31": ("K", "Candidato: resuelto con las ecuaciones cortadas a ocho campos, con toda la materia de más pesada y las tres familias completas. Faltan 75 números por calcular, y los términos largos aún mandan sobre los cortos. Con campos apagados hay equilibrio bajo control, pero faltan masas.",
+    "681DC3917E31": ("R", "En reserva: con partículas de más pesadas, sus fuerzas no bajan de un fallo de 1,7 (límite 0,5). Tiene equilibrio con las ecuaciones cortadas a ocho campos y toda la materia, pero ahí mandan los términos largos; con campos apagados está bajo control y faltan masas.",
                      "Tiene 73 campos que respetan la paridad de materia. Que no quede ninguna dirección libre quiere decir que términos más largos, si son pequeños, mueven el equilibrio pero no lo quitan. "
-                     "La masa del Higgs aparece con siete campos encendidos, más tarde que en ningún otro contenido medido hasta ahí. Los números de tres y cuatro campos son los verdaderos; el resto, sorteados. No se han calculado protón, fuerzas ni neutrinos. ", ["m12-higher.md", "R8130-R8139", "sign-fix.md", "R8106-R8109", "local-parity-ceiling.md", "R7870"]),
+                     "La masa del Higgs aparece con siete campos encendidos, más tarde que en ningún otro contenido medido hasta ahí. Los números de tres y cuatro campos son los verdaderos; el resto, sorteados. No se han calculado protón ni neutrinos. La cuenta de las fuerzas es sencilla: supone que cada partícula de más pesa entre la centésima parte y una vez la escala de la cuerda, y no incluye las correcciones de la cuerda. No es una prueba en contra. ", ["controlled-sets.md", "R8190", "m12-higher.md", "R8130-R8139", "sign-fix.md", "R8106-R8109", "local-parity-ceiling.md", "R7870"]),
     "1DA63C5D8ADB": ("R", "En reserva: no puede conservar una paridad de materia exacta con las cargas en equilibrio (32 de 32 casos, con certificado). Sin exigirla exacta no se ha mirado.",
                      "Su equilibrio de cargas existe si se encienden varias componentes del mismo campo oculto, pero rompe la paridad. ", ["local-parity-ceiling.md", "R7867", "chosen-review.md", "R7600", "local-wide-check-all.md", "R7172"]),
     "551D40AD725A": ("K", "Candidato: con 35 campos encendidos hay equilibrio en todos los sorteos, un Higgs ligero sin ajustar y ninguna partícula de más; no da las fuerzas ni los neutrinos. Otro equilibrio, con los números verdaderos hasta cinco campos, reproduce 11 de 13 con 5 elegidos en el 5 o el 15 % de los sorteos.",
@@ -382,8 +383,8 @@ WIDE = {
                      "Sube a candidato el 27 de diciembre con el mismo criterio que M12: equilibrio resuelto y materia sin nada de más en el mismo punto. Desde ese mismo día lo sostiene un conjunto de 35 campos donde los términos largos pesan poco. En lo mirado, la cuerda nunca da masa a las tres familias cuando el Higgs puede pesar. ",
                      ["m1-exact.md", "R8170-R8179", "m4-exact.md", "R8146", "m1-m4-lists.md", "R8093-R8097", "k-masses.md", "R8153; R8154; R8157", "sym-coefficients.md", "R8085; R8087", "goldstone-review.md", "R8063-R8065", "generic-count.md", "R8031", "551d-joint.md", "R7930-R7937", "551d-real.md", "R7680-R7689", "local-551d-levers.md", "R7820-R7837", "551d-rsym.md", "R7900-R7906", "551d-origin.md", "R7690-R7695", "551d-structure.md", "R7670-R7678", "551d-climb.md", "R7650-R7659", "local-551d-unify.md", "R7766-R7775; R7790-R7798", "local-551d-thresholds.md", "R7746-R7753", "551d-chosen.md", "R7610-R7619", "local-551d-second.md", "R7710-R7719; R7740-R7745", "chosen-review.md", "R7601; R7604", "551d-su3.md", "R7520-R7527", "hidden-condense.md", "R7263; R7266", "local-light-pairs.md", "R7425; R7426", "local-tuned-higgs.md", "R7326",
                       "local-wide-tests.md", "R6892; R6895-R6897"]),
-    "2AD64AE1B09D": ("R", "En reserva: un conjunto de 31 campos protege el Higgs y da masa a todos los pares, pero no admite equilibrio hasta seis campos.",
-                     "La simetría que cuida de su protón es de un tipo que se rompe al romperse la supersimetría. ", ["local-wide-proton.md", "R6974; R6977"]),
+    "2AD64AE1B09D": ("R", "En reserva: puede proteger al Higgs y dar masa a todos los pares, pero no a las tres familias: como mucho a dos quarks up, dos down y un leptón.",
+                     "Corrección del 27 de diciembre: decíamos que con el Higgs protegido no cabía el equilibrio; era un signo. Un conjunto de 32 campos no tiene ninguna ecuación imposible hasta seis campos. No está resuelto. La simetría que cuida de su protón es de un tipo que se rompe al romperse la supersimetría. ", ["old-checks.md", "R8182", "local-wide-proton.md", "R6974; R6977"]),
     "ADE85C047396": ("R", "En reserva: con la simetría exacta del protón, las simetrías que conserva separan una familia de leptones y queda algún par sin masa; sin exigirla exacta no se ha mirado. Con otra torsión es M10.",
                      "", ["chosen-review.md", "R7600", "local-protected-two.md", "R6991", "local-wide-proton.md", "R6973"]),
     "68A6F7787814": ("R", "En reserva: si se conserva exacta la simetría del protón, quedan pares extra sin masa hasta seis campos; sin ella no se ha mirado.", "", ["chosen-review.md", "R7600", "local-wide-proton.md", "R6973"]),
@@ -473,7 +474,7 @@ def wide():
                 reason,
                 text.strip(),
                 "24–27 dic"
-                if key in WIDE and {"sym-coefficients.md", "sign-fix.md"} & set(refs)
+                if key in WIDE and {"sym-coefficients.md", "sign-fix.md", "old-checks.md"} & set(refs)
                 else "24–26 dic"
                 if key in WIDE and "local-parity-ceiling.md" in refs
                 else "24–25 dic"
@@ -923,11 +924,12 @@ def page(nodes, links):
 
 
 LABELS = {"551D40AD725A": "M1", "0D0A9B9832EE": "M2", "B565D9970A05": "M3", "C14C91A0588D": "M4", "E62FC0CF2572": "M5",
-          "E16B8B00F3E2": "M6", "0EF54B38C4FD": "M7", "5FFD60EB0115": "M11", "681DC3917E31": "M12"}  # fmt: skip
+          "E16B8B00F3E2": "M6", "0EF54B38C4FD": "M7", "5FFD60EB0115": "M11", "681DC3917E31": "M12",
+          "40658D881442": "M14"}  # fmt: skip
 
 
 def relabel(nodes, links):
-    """Short names (M1 to M7, M11, M12) instead of the codes; each model keeps its code in its own card."""
+    """Short names (M1 to M7, M11, M12, M14) instead of the codes; each model keeps its code in its own card."""
     own = {f"x{key[:6]}": key for key in LABELS}
 
     def clean(text):

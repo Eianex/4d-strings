@@ -1,5 +1,6 @@
 # ruff: noqa: E501
 """Compact data of each content for zero-scan: whole-number charges, label group, 6 r_B, types and cubic top couplings.
+`labels` (since 27 Dec 2026): a name for each component that does not depend on the machine (stable_labels.py); `comp` does.
 
 Definitions: one file made by `other_torsions.py defs` (branch local-other-torsions), published torsion only.
 Output: one JSON line for each content. The process stops itself above 200 MB.
@@ -17,6 +18,7 @@ import a2cubed_check_models as cm
 import a2cubed_proton_sym as ps
 import a2cubed_rank_fields as rf
 import numpy as np
+import stable_labels as sl
 
 
 def compact(f):
@@ -43,6 +45,7 @@ def compact(f):
     return {"comp": [[int(x) for x in c] for c in g.comp], "type": [list(t) for t in g.type], "q": a[:-1].astype(int).tolist(), "t": a[-1].astype(int).tolist(),
             "r": m.r.astype(int).tolist(), "co": [[int(x) for x in r] for r in g.co], "div": [int(x) for x in g.div], "w": [int(x) for x in g.w],
             "eaten": [list(t) for t in g.eat_type], "eaten labels": [[int(x) for x in r] for r in g.eat], "top": top, "rank of H_u": {str(k): v for k, v in rank.items()},
+            "labels": sl.labels(f),
             "sectors": [list(map(int, f.mult[i]["g"])) for i, _ in g.comp], "hidden": [[int(fac.rank), len(fac.irrep(tuple(int(i == 0) for i in range(fac.rank)))[0])] for fac in f.factors]}  # fmt: skip
 
 

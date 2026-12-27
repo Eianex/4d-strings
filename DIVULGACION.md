@@ -1,6 +1,104 @@
 # Divulgación: Opus
 
-## Lo último (27 de diciembre, tercera entrada): equilibrios que ya no dependen de los dados, y un error nuestro con el protón
+## Lo último (27 de diciembre, cuarta entrada): por qué los quarks que vemos piden cuatro dimensiones, y una regla que ata las masas, el Higgs y el protón
+
+**En una frase.** Si el mundo es una cuerda heterótica, dos cosas que medimos en los quarks dejan un solo número par de dimensiones posible, el cuatro; y las masas de la materia, la del Higgs y la vida del protón no se pueden elegir por separado.
+
+### 1. Cuatro dimensiones a partir de los quarks
+
+**La mano de una partícula.** Una partícula sin masa avanza en una dirección. En un espacio-tiempo de D dimensiones, si quitamos el tiempo y la dirección de avance, quedan D − 2 direcciones de lado. Las juntamos de dos en dos, en planos:
+
+número de planos = (D − 2)/2
+
+En nuestro mundo, D = 4, sale (4 − 2)/2 = 1 plano. En D = 8 salen 3.
+
+En cada plano, la partícula gira en un sentido o en el otro: + o −. Su **mano** es el producto de esos signos. Con un plano hay dos opciones: + (derecha) y − (izquierda).
+
+**La antipartícula.** Tiene todas las cargas cambiadas de signo y también todos los giros. Con un plano cambia un signo, y la mano se invierte. Con dos planos cambian dos signos, y como (−1) × (−1) = +1, la mano queda igual. Por tanto:
+
+- planos impares (D = 4 y D = 8): la antipartícula tiene la mano **contraria**;
+- planos pares (D = 2, 6 y 10): tiene la **misma** mano.
+
+**Primer hecho medido.** La fuerza débil actúa sobre el quark izquierdo y no sobre el antiquark izquierdo. Es decir, a igual mano, los quarks y los antiquarks son distintos.
+
+En D = 6 eso es imposible. Allí cada quark izquierdo trae su antiquark, también izquierdo, con las cargas exactamente opuestas. Una fuerza que ve a uno ve al otro. Lo mismo pasa en 2 y en 10. **Quedan D = 4 y D = 8.**
+
+**Segundo hecho medido.** La fuerza del color trata igual a los quarks de las dos manos.
+
+Aquí entra la **anomalía**: un defecto cuántico que destruye una fuerza si las cargas de la materia no se compensan. Se comprueba sumando potencias de las cargas. En D = 4 son cubos. Una familia del Modelo Estándar pasa la prueba. Escribimos todas sus partículas como izquierdas; la hipercarga es la carga de la fuerza que, mezclada con la débil, da el electromagnetismo:
+
+| partícula | cuántas | hipercarga | cuántas × cubo |
+|---|---|---|---|
+| quarks u y d izquierdos | 6 | 1/6 | 1/36 |
+| antiquark u | 3 | −2/3 | −8/9 |
+| antiquark d | 3 | 1/3 | 1/9 |
+| neutrino y electrón | 2 | −1/2 | −1/4 |
+| antielectrón | 1 | 1 | 1 |
+
+La suma: 1/36 − 32/36 + 4/36 − 9/36 + 36/36 = **0**.
+
+En D = 8 las sumas son de quintas potencias y mezclan el color con la fuerza débil. Para los quarks no dan cero. La cuerda heterótica tiene un campo, llamado B, que puede compensar algunas anomalías. Pero para compensar esta tendría que añadir otra que solo afecta al color, y que en los quarks no existe porque el color no distingue manos. No hay forma. **D = 8 se cae, y queda D = 4.**
+
+**Qué confianza tiene.** La demostración es corta y está comprobada con álgebra exacta, pero la ha hecho un solo autor. *La revisión independiente está en marcha: no la damos por establecida.*
+
+**Qué no dice.** No explica por qué vivimos en cuatro dimensiones. Medimos esas cargas en un mundo que ya las tenía. Lo que no era evidente es que esos quarks no cupieran en ninguna otra dimensión par. Tampoco dice por qué hay tres familias, y solo vale para esta clase de cuerdas, con un solo campo B.
+
+**Un segundo camino.** Las cargas de una familia, si incluimos un neutrino derecho, se pueden escribir como cinco signos: tres de color y dos de la fuerza débil. Cinco «planos de carga». Si exigimos que el espacio y las cargas giren a la vez con el mismo giro, sale
+
+planos de carga = planos de espacio + 4
+
+5 = 1 + 4. Un plano de espacio es D = 4. Es bonito, pero ese giro común lo ponemos nosotros, y nuestros modelos principales no lo cumplen.
+
+### 2. Masas, Higgs y protón: la cuenta que los ata
+
+**Un reloj de tres horas.** En nuestros modelos cada partícula lleva un número que solo puede ser 0, 1 o 2. Se suma como en un reloj de tres horas: después del 2 viene el 0, así que 3 = 0 y 4 = 1. Un término de la energía está permitido si sus números suman 1.
+
+Tener masa significa que cierto término está permitido. El Higgs también tiene el suyo. Queremos que ese **no** lo esté, porque si lo está, lo natural es que el Higgs pese muchísimo más que lo medido, 125 GeV.
+
+**La regla.** Las anomalías tienen que compensarse también para estos números. Esa condición da una igualdad exacta. Si las tres familias tienen masa y no hay nada más que sea ligero, queda
+
+número del Higgs = 4 = 1
+
+Y 1 es justo lo que significa «permitido». **Dar masa a las tres familias permite siempre la masa grande del Higgs.** Para tenerlo ligero hay que ajustar unos números contra otros, a mano.
+
+Lo habíamos visto en M1, M2 y M4, conjunto tras conjunto, sin saber la razón. Ahora sabemos que buscar más conjuntos del mismo tipo no lo arregla.
+
+**Las salidas.** También las da la cuenta:
+
+- **Una partícula ligera de más.** Un quark extra de tipo d resta 1: 4 − 1 = 3 = 0. El Higgs queda protegido. También sirve una pareja de tipo Q (como los quarks izquierdos) o un octeto, una partícula con color parecida al gluon.
+- **Un reloj de cuatro horas.** Allí 4 = 0 y el Higgs queda protegido sin nada de más. Tenemos dos conjuntos de cargas así, en M6 y en el llamado contenido 10, pero ningún equilibrio.
+
+**Y el protón.** La misma cuenta dice que las vías lentas que lo rompen no pueden estar todas permitidas. Van en grupos de tres, y al menos una de cada grupo queda prohibida. No basta para salvarlo: con una abierta es suficiente.
+
+**Qué confianza tiene.** La igualdad está demostrada con álgebra, dentro de unas hipótesis. Se ha comprobado en 42 146 casos sin un fallo; son elecciones dentro de tres modelos, no 42 146 universos. La idea central ya se conocía: Yosef Nir publicó una versión en 1995, y nosotros teníamos otra. Lo que añadimos es el papel de las partículas de más y del protón. No predice ningún número, solo dice qué puede ir junto.
+
+También buscábamos meter en la misma cuenta la intensidad de las tres fuerzas. Sale una relación, pero con dos números que no sabemos fijar. Creímos haber visto que cambian de un equilibrio a otro. **Astra encontró que aquellos puntos no eran equilibrios:** a nuestras ecuaciones les faltaban 74 términos.
+
+### 3. M14: un equilibrio muy firme donde el protón no aguanta
+
+Un nuevo modelo, M14, tiene un equilibrio que vale con productos de cualquier longitud y que no depende de sorteos. 11 de sus 14 parejas de partículas de más pesan, y el Higgs queda ligero sin ajustar nada.
+
+Pero están permitidos los dos ingredientes que rompen el protón, y ambos usan el mismo quark extra, que es ligero. Se rompería unas 10²² veces demasiado rápido: un 1 seguido de 22 ceros. Además, solo una de las tres familias puede pesar. Las fuerzas se juntan, sí, pero porque hemos movido 14 mandos hasta conseguirlo.
+
+¿Y si encendemos más campos para que pesen todas las parejas? Entonces deja de haber equilibrio. Es la regla del apartado 2 en acción.
+
+*El equilibrio supone que dos números, todavía sin calcular, no son cero.*
+
+### 4. Y S1 se cae
+
+En la entrada anterior dejamos en el aire si el protón aguantaba en S1, un equilibrio del modelo T3. La respuesta es que no puede ser nuestro universo.
+
+El motivo se entiende sin fórmulas: **la misma pieza que da masa al quark bottom rompe el protón.** Si los campos encendidos son grandes, el bottom pesa pero el protón se desintegra. Si son pequeños, el protón vive, pero el bottom se queda casi sin masa y las tres fuerzas dejan de juntarse. No hay un punto medio.
+
+*Los términos cortos están calculados; los largos, estimados por su tamaño.* T3 sigue abierto: hay 224 combinaciones de campos en las que el protón estaría a salvo. De las 125 que no están bloqueadas hemos probado 27, y ninguna ha funcionado.
+
+### 5. Lo que queda abierto
+
+- **M13**, un modelo nuevo, protege del todo al protón, tiene el top y admite unas masas con las que las fuerzas encajarían. No sabemos si tiene un equilibrio. Se está calculando.
+- Hemos repasado resultados antiguos afectados por un error de signo. De 13 en riesgo, diez aguantan, uno pierde la mitad y dos estaban mal.
+- **Sigue sin haber ningún equilibrio que sea nuestro universo.** Lo nuevo es saber mejor por qué: qué piezas no pueden ir juntas y qué dos salidas quedan.
+
+## 27 de diciembre (tercera entrada): equilibrios que ya no dependen de los dados, y un error nuestro con el protón
 
 **En una frase.** Hemos calculado muchos números que antes sorteábamos, y aparecen equilibrios en los que mandan los que conocemos; pero también hemos descubierto que en el modelo T3 el protón no estaba a salvo, como habíamos dicho.
 

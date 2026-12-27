@@ -1,4 +1,4 @@
-# ruff: noqa: E501
+# ruff: noqa: E501, E741
 r"""What the integers of E1 and E2 imply for the forces before any mass is chosen (task relations-3, question 4).
 
 Each vector-like pair shifts the slopes (b3, b2, bY) by whole numbers or simple fractions; the two combinations that do not see the string coupling (levels 2, 2, 10/3) are

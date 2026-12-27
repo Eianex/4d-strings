@@ -3,6 +3,8 @@ r"""Targeted test of relations-3, with files of the repository only: the integer
 Run (from agents/opus-5.5-high/scripts): M13_SIZES=DC325ED092F7 python relations3_test.py
 """
 
+import contextlib
+import io
 import json
 import tempfile
 from fractions import Fraction as Fr
@@ -63,7 +65,7 @@ def test_zero():
     import relations3_labels as la
 
     z = json.load(open(DATA / "relations3_zero.json"))
-    with tempfile.TemporaryDirectory() as d:
+    with tempfile.TemporaryDirectory() as d, contextlib.redirect_stdout(io.StringIO()):
         la.labels(DATA / "relations3_def_dc325.json", f"{d}/L.pkl")
         p = m13_zero.Zero(f"{d}/L.pkl", z["on"], z["degree"], z["seed"], use=False)
     y = np.array(z["vevs"])

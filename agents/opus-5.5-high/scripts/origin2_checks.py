@@ -59,6 +59,70 @@ def exotic():
     return {n: sp.expand(sum(m * (u + v) ** n for m, cu, cv in f for u in cu for v in cv)) for n in (1, 3, 5)}, "net (3,2) = 4, net triplets = 8 - 3 - 5 = 0"
 
 
+def level_two(e, a, colour, weak):
+    """Net matter of a D = 8 string under a subgroup SU(3) x SU(2) embedded in several simple factors.
+    colour = list of pairs (a_i, b_i) of roots, one per copy; weak = list of roots; levels = number of copies.  Returns {(dim, Dynkin of SU(3), spin): net}."""
+    import origin_strings as st
+
+    net = st.model((e, a), 8)["net"]
+    p, n = np.array(list(net), float) / 18, np.array(list(net.values()), float)
+    lab = Counter()
+    d1 = np.rint(p @ sum(np.array(x[0]) for x in colour)).astype(int)
+    d2 = np.rint(p @ sum(np.array(x[1]) for x in colour)).astype(int)
+    s = np.rint(p @ sum(np.array(x) for x in weak)).astype(int)
+    for k in zip(d1.tolist(), d2.tolist(), s.tolist(), n.tolist(), strict=True):
+        lab[k[:3]] += k[3]
+    # peel off representations: SU(2) by differences, SU(3) by the Weyl numerator (net content = coefficient of the shifted dominant weight in character x denominator)
+    out = Counter()
+    den = [((0, 0), 1), ((-2, 1), -1), ((1, -2), -1), ((-3, 0), 1), ((0, -3), 1), ((-2, -2), -1)]
+    for (x, y, z), m in lab.items():
+        for (u, v), sg in den:
+            for w, sh in ((0, 1), (-2, -1)):
+                out[x + u, y + v, z + w] += sg * sh * m
+    assert all(abs(v - round(v)) < 1e-9 for v in out.values())
+    return {k: round(v) for k, v in out.items() if abs(v) > 1e-9 and min(k) >= 0 and k[0] != k[1]}
+
+
+def d8_level_two():
+    """(1) the SU(9)^2 string without tachyons: colour = 3 of one SU(9) with 3bar of the other, weak = diagonal of two SU(2) of the first; (2) the SO(14) string: colour in SO(6), weak = diagonal of two SU(2) of SO(8)."""
+    import origin_strings as st
+
+    res = {}
+    for name, e, a, k in (("SU(9)^2", (8, 8), (1,), 72), ("SO(14)", (0, 4), (1,), 84)):
+        v = np.concatenate([3 * st.REP[x] for x in e] + [6 * np.array([1, -1, 0]) * t for t in a])
+        r = st.left((e, a), 8, k=0, dual=False)
+        r = r[((r**2).sum(1) == 648) & (r @ v % 324 == 0)] / 18
+        one = [x for x in r if (abs(x[:8]) < 1e-9).all() and (abs(x[8:16]) > 1e-9).any()]
+        two = [x for x in r if (abs(x[8:]) < 1e-9).all()]
+        assert k == len(one)
+        rng = np.random.default_rng(5)
+
+        def chain(roots, want, seen, rng=rng):
+            """Random roots with prescribed products with the ones already chosen."""
+            while True:
+                x = roots[rng.integers(len(roots))]
+                if all(round(float(x @ y)) == w for y, w in zip(seen, want, strict=True)):
+                    return x
+
+        found = Counter()
+        for _ in range(40):
+            a1 = chain(one, [], [])
+            b1 = chain(one, [-1], [a1])
+            w1 = chain(one, [0, 0], [a1, b1])
+            w2 = chain(one, [0, 0, 0], [a1, b1, w1])
+            if name == "SO(14)":
+                copies = [[(a1, b1)]]
+            else:
+                a2 = chain(two, [], [])
+                b2 = chain(two, [-1], [a2])
+                copies = [[(a1, b1), (a2, b2)], [(a1, b1), (b2, a2)]]
+            for c in copies:
+                m = level_two(e, a, c, [w1, w2])
+                found[tuple(sorted(m.items()))] += 1
+        res[name] = found
+    return res
+
+
 def factor():
     """mu (1 + N_g (r - r0)) = r N_c t + (r - r0) delta_u + (r - r0 + 1) delta_d - delta_e, r = (k2 + kY) / (2 k3), r0 = N_c q_u^2 = (N_c + 1)^2 / (4 N_c)."""
     nc, ng, t, hu, hd, su, sd, se, r = sp.symbols("N_c N_g t H_u H_d SU SD SE r")   # SU = sum over families of Q + u, SD = Q + d, SE = L + e
@@ -101,6 +165,9 @@ if __name__ == "__main__":
         q = quarks(D)
         print("D =", D, "| pairs (colour, weak):", sum(q.values()), "| ratios A3/N found:", {k[2] for k in q}, "| (|A3|, |N|):", sorted({k[:2] for k in q}))
     print("D = 8 exotic set:", exotic())
+    for name, f in d8_level_two().items():
+        for c, k in f.items():
+            print("  subgroup SU(3) x SU(2)_2 of", name, "| draws", k, "| net (Dynkin labels of SU(3), 2 x spin): number", dict(c))
     print("factor 4:", factor())
     print("planes (model, eigenvalues -1, y^2 in exchanged blocks): models", planes())
     print("m - n allowed for net spinors of SO(2m) at level 1:", [d for d in range(17) if cusp(12 + d)])

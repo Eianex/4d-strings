@@ -189,7 +189,7 @@ class Limit:
         T = integral(gram2(self.theta(q), q) @ np.linalg.inv(gq.astype(float)))
         out = {
             "Z": Z, "q": q, "gauge": c[is_(2, 0)], "hyper": c[is_(2, 1)], "left": left, "T": T,
-            "tachyons": int((np.abs(l2 - kk - 1) < 1e-6)[kk < 1 - 1e-6].sum()), "free fermions": int(is_(0, 1).sum()), "extra gravitini or tensors": 0,
+            "tachyons": int((np.abs(l2 - kk - 1) < 1e-6)[kk < 1 - 1e-6].sum()), "free fermions": int(is_(0, 1).sum()),
         }
         out["group"] = ade(out["gauge"] @ left)
         out["n_V"], out["n_H"] = 20 + len(out["gauge"]), len(out["hyper"]) / 4
@@ -213,6 +213,7 @@ class Limit:
         anti = n - len(fix)
         deg = 2 ** ((anti - np.log2(disc)) / 2)
         pts = []
+        k = len(self.P)  # k left bosons with a sign: zero point energy k / 16, and k oscillators of weight 1/2
         frame = np.linalg.svd(dual)[2][: len(dual)]
         for f in product((0, 1), repeat=2):
             t = np.linalg.solve(gv, (zc @ np.array(f)) / 2.0) @ fv  # t.v = f(z)/2 on the fixed lattice
@@ -222,7 +223,7 @@ class Limit:
             hy = d["hyper"]
             hy = hy[np.round((hy @ q) @ self.J).astype(int) == 1]
             rows = []
-            for norm, mult in ((13 / 8, 1), (5 / 8, 6)):
+            for norm, mult in ((2 - k / 8 + 3 / 8, 1), (1 - k / 8 + 3 / 8, k)):
                 u = shell(dual @ frame.T, frame @ sig, norm) @ frame
                 ok = np.abs((u[:, 22:] ** 2).sum(1) - 3 / 8) < 1e-6
                 rows += [w for w in u[ok & (np.abs(u @ self.J - 0.5) < 1e-6)] for _ in range(mult * round(deg))]

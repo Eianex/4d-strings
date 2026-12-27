@@ -51,14 +51,30 @@ def reduce_basis(rows, scale):
     return b[np.abs(b).max(1) > 1e-9]
 
 
-def model(d):
-    """T3: (basis of Gamma in R^(22+9), unbroken roots, frame 30 -> 22)."""
+def lattice_a3(u, w):
+    """Root vectors and a Z-basis of the Niemeier lattice N(A3^8) that contains u and w (two orientations of the glue word are tried)."""
+    root = np.zeros((24, 32))
+    for f in range(8):
+        for i in range(3):
+            root[3 * f + i, 4 * f + i], root[3 * f + i, 4 * f + i + 1] = 1, -1
+    glue = [np.zeros(4), np.array([1, 1, 1, -3]) / 4, np.array([1, 1, -1, -1]) / 2, np.array([3, -1, -1, -1]) / 4]
+    for word in ([2, 0, 0, 1, 0, 1, 1], [1, 1, 0, 1, 0, 0, 2]):
+        base = reduce_basis(np.array([*root, *[np.concatenate([glue[c] for c in [3, *word[-k:], *word[:-k]]]) for k in range(1, 8)]]), 4)
+        g = integral(base @ base.T)
+        if len(base) == 24 and abs(int(pari.matdet(to_pari(g)))) == 1 and all(np.abs(base @ x - np.round(base @ x)).max() < 1e-9 for x in (u @ root, w @ root)):
+            return root, base
+    raise ValueError
+
+
+def model(d, niemeier=lattice, scale=60):
+    """(basis of Gamma in R^(22+9), frame of the left space, basis of I*)."""
     six = lambda z: np.array([float(Fr(x)) for x in z])
-    root, base = lattice(six(d["u"]), six(d["w"]))
+    root, base = niemeier(six(d["u"]), six(d["w"]))
+    N = root.shape[1]
     u, w, s = (six(d[k]) @ root for k in ("u", "w", "s"))
     f = np.array([u, w])
-    pr = np.eye(30) - f.T @ np.linalg.inv(f @ f.T) @ f
-    dual = reduce_basis(base @ pr, 60)
+    pr = np.eye(N) - f.T @ np.linalg.inv(f @ f.T) @ f
+    dual = reduce_basis(base @ pr, scale)
     cls = lambda p: tuple(np.round((p @ dual.T) * 12).astype(int) % 12)
     near = lambda a, m=1: abs((a + 1e-9) % m) < 1e-6
     reps = {}
@@ -78,10 +94,10 @@ def model(d):
     gen = [np.r_[p, np.zeros(10)] for p in np.linalg.inv(dual @ dual.T) @ dual]
     gen += [np.r_[g3, x3, np.zeros(7)], np.r_[g2[0], np.zeros(3), y, np.zeros(3)], np.r_[g2[1], np.zeros(3), z, np.zeros(3)]]
     for a in ([1, -1, 0, 0, 0, 0, 0], [0, 1, -1, 0, 0, 0, 0], [0, 0, 0, 1, -1, 0, 0], [0, 0, 0, 0, 1, -1, 0], [0, 0, 0, 0, 0, 1, -1], [0, 0, 0, 0, 0, 1, 1]):
-        gen.append(np.r_[np.zeros(30), a, np.zeros(3)])
-    gen += [np.r_[np.zeros(37), e] for e in np.eye(3)]
-    sig = np.r_[np.ones(30), -np.ones(10)]
-    g0 = reduce_basis(np.array(gen, float), 60)
+        gen.append(np.r_[np.zeros(N), a, np.zeros(3)])
+    gen += [np.r_[np.zeros(N + 7), e] for e in np.eye(3)]
+    sig = np.r_[np.ones(N), -np.ones(10)]
+    g0 = reduce_basis(np.array(gen, float), scale)
     unimodular(g0, sig)
     sh = np.r_[s, PHI, V[1:]]
     pair = integral((g0 * sig) @ sh * 6)  # 6 (w.shift)
@@ -89,13 +105,13 @@ def model(d):
     k = kernel_mod(pair, 6)
     inv = k @ g0
     tw = next(sh + a @ g0 for a in small(len(g0)) if near((a @ g0 * sig) @ sh + lev / 2))
-    g1 = reduce_basis(np.vstack([inv, tw]), 180)
+    g1 = reduce_basis(np.vstack([inv, tw]), 3 * scale)
     unimodular(g1, sig)
     q = np.linalg.qr(dual.T)[0]  # orthonormal frame of the left space
-    to22 = np.zeros((40, 31))
-    to22[:30, :22], to22[33:37, 24:28], to22[37:, 28:] = q, np.eye(4), np.eye(3)
+    to22 = np.zeros((N + 10, 31))
+    to22[:N, :22], to22[N + 3 : N + 7, 24:28], to22[N + 7 :, 28:] = q, np.eye(4), np.eye(3)
     a2 = np.array([[1, -1, 0] / np.sqrt(2), [1, 1, -2] / np.sqrt(6)])
-    to22[30:33, 22:24] = a2.T
+    to22[N : N + 3, 22:24] = a2.T
     b = g1 @ to22
     assert np.abs(integral((b * SIG) @ b.T) - integral((g1 * sig) @ g1.T)).max() == 0
     return b, q, dual

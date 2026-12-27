@@ -1,5 +1,6 @@
 # ruff: noqa: E501
 r"""The matter at a stored zero (m4_exact_controlled.py): masses, Yukawas with the H_d that makes mu a term of K, lepton number terms, forces with every mass as it comes out (task m4-exact).
+The null space of the e block still holds the partners of the broken gauge bosons (two in the 25-vev set of M4), so "leptons" can show a Yukawa of one of them: the value by classes, "leptons" in the couplings, decides.
 Run: python FILE LABELS.pkl ZERO.json OUT.json MASS_VEVS YUKAWA_VEVS DRAWS
 """
 

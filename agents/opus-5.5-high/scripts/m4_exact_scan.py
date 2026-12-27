@@ -16,7 +16,6 @@ import m4_exact_controlled as co
 import m4_exact_zero as ez
 import numpy as np
 
-
 RULES = {}
 
 

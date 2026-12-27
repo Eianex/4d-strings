@@ -3,7 +3,7 @@
 
 study     all neutral fields a symmetry leaves invariant switched on (wide_proton_yukawa.Light): mass ranks by order and Yukawa ranks, old and new sign.
           old|wide DEFS CHECK.jsonl|a2cubed_wide.json POINTS.jsonl OUT.jsonl K KEY ...     POINTS: wide_proton_scan.py (field chi, n) or the stored sets
-sets      the same for the stored sets of vevs of data/wide_proton_sets.json
+sets      the same for the stored sets of vevs of data/wide_proton_sets.json (names of their machine: used only if D = 0 closes with the stored |v|^2)
 exact     the integer programme of wide_proton_exact.py: the tables of supports with the two signs are compared, and the answers given with each of them
 fterm     the same with the necessary condition of F = 0 (wide_proton_fterm.py)
 tree      the exhaustive trees of light_vector_exact.py for a model with a right-handed vector: the graphs of terms with the two signs, and the tree with the new one
@@ -16,6 +16,7 @@ A result that uses neutral products only, or colour and e pairs, is the same wit
 import json
 import sys
 import time
+from fractions import Fraction
 
 import a2cubed_proton_sym as ps
 import a2cubed_proton_vacuum as pv
@@ -80,6 +81,29 @@ def study(mode, defs, table, pts, out, k, *keys):
             write(out, {"what": "study", "key": key, "point": n, "invariant": len(s), "grade": p.get("grade"), "old": a, "new": b})
             print(key, n, len(s), p.get("grade"), "SAME" if a == b else "CHANGES", "missing", a["missing"], b["missing"], "L", a["orders"].get("L"), b["orders"].get("L"), *[[h[0], *(r[-1] for r in h[1:])] for h in a["Higgs"]], "|",
                   *[[h[0], *(r[-1] for r in h[1:])] for h in b["Higgs"]], round(time.time() - t0), "s", flush=True)
+
+
+def sets(mode, defs, table, stored, out, k, *keys):
+    for n, r in enumerate(json.load(open(stored, encoding="utf8"))["sets"]):
+        if r["key"] not in keys:
+            continue
+        f, g = content(mode, defs, table, r["key"])
+        at = {tuple(c): j for j, c in enumerate(g.comp)}
+        names = [tuple(c) for c in r["set"]["set"]]
+        v2 = [Fraction(x) for x in r["set"]["|v|^2"]]
+        if any(c not in at or at[c] not in g.s for c in names):
+            print(r["key"], n, "names not in today's list", flush=True)
+            continue
+        q = np.array([f.mult[i]["high"][h] for i, h in names], dtype=object)
+        d = [sum(v * int(x) for v, x in zip(v2, col, strict=True)) for col in q.T]
+        if any(x + int(y) for x, y in zip(d, f.t, strict=True)):
+            print(r["key"], n, "D = 0 does not close with today's names", flush=True)
+            continue
+        s = [g.s.index(at[c]) for c in names]
+        a, b = both(lambda s=s, f=f, g=g: pack(wy.Light(f, g, list(s), int(k)).study()))
+        write(out, {"what": "sets", "key": r["key"], "line": n, "vevs": len(s), "massless": r["massless"], "old": a, "new": b})
+        print(r["key"], n, len(s), "SAME" if a == b else "CHANGES", "missing", a["missing"], b["missing"], "L stored", r["set"]["mass ranks by order"].get("L"), "old", a["orders"].get("L"), "new", b["orders"].get("L"),
+              [[h[0], *(x[-1] for x in h[1:])] for h in a["Higgs"]], [[h[0], *(x[-1] for x in h[1:])] for h in b["Higgs"]], flush=True)
 
 
 def exact(mode, defs, table, pts, out, k, seconds, *which):
@@ -239,4 +263,4 @@ def few(labels, out):
 
 
 if __name__ == "__main__":
-    {"few": few, "study": study, "exact": exact, "fterm": fterm, "tree": tree, "orders": orders}[sys.argv[1]](*sys.argv[2:])
+    {"few": few, "sets": sets, "study": study, "exact": exact, "fterm": fterm, "tree": tree, "orders": orders}[sys.argv[1]](*sys.argv[2:])

@@ -8,7 +8,8 @@ A pair (h, hd), the matrices and the products are those of zero_scan.Content.  T
     covectors  y >= 0 on S and < 0 on the target: no product, for every S on its positive side;
     dead       target without product on S0 although the cone allows it: none on any subset of S0.
 A walk is never a proof of absence.
-Run: python FILE CACHE.jsonl STARTS.jsonl OUT.jsonl SECONDS [KEY,KEY..] [SEED]
+Run: python FILE walk CACHE.jsonl STARTS.jsonl OUT.jsonl SECONDS [KEY,KEY..] [SEED] [PRICE OF A MISSING ENTRY]
+     python FILE classes CACHE.jsonl CHARACTERS.jsonl OUT.jsonl SECONDS [KEY,KEY..] [SEED] [FIRST] [MANY]
 """
 
 import json
@@ -90,12 +91,12 @@ def generators(c):
 
 
 class Walk:
-    def __init__(self, c, h, hd, seed=0):
+    def __init__(self, c, h, hd, seed=0, allow=None):
         self.c, self.h, self.rng = c, h, np.random.default_rng(seed)
         self.sup, self.dead, self.memo, self.lat = {}, {}, {}, {}
         self.ys = []                                        # (covector, mask of the fields with y < 0)
         self.xv = c.x[c.vev]
-        self.all = bits(c.vev)
+        self.vev = list(c.vev) if allow is None else [i for i in c.vev if i in set(allow)]     # components that may be switched on
         self.gen, self.complete = generators(c)
         self.key, self.soft = {}, False
         self.tables = {}
@@ -265,7 +266,7 @@ class Walk:
         k = key[(z := todo[int(self.rng.integers(len(todo)))])[0]][z[1]]
         near = [t for t in ({k} | {key[a][b] for a, b in todo})]
         k = near[int(self.rng.integers(len(near)))]
-        on = ones(s) + [i for i in self.c.vev if not s >> i & 1 and self.protected(s | 1 << i)]
+        on = ones(s) + [i for i in self.vev if not s >> i & 1 and self.protected(s | 1 << i)]
         if self.c.cone(self.target(k), on)[1] is not None:
             return None
         cost = np.array([0.05 if s >> i & 1 else 1.0 for i in on]) * np.exp(0.7 * self.rng.normal(size=len(on)))
@@ -338,7 +339,7 @@ class Walk:
     def grow(self, s, order=None):
         """Fields that add no condition and keep the protection, by the stored covectors and dead sets only."""
         guard = [(i,) for i in self.c.vev if not self.has((i,), s)] + [tuple(sorted((self.h, j))) for j in self.c.st(zs.L)]
-        cand = [i for i in self.c.vev if not s >> i & 1]
+        cand = [i for i in self.vev if not s >> i & 1]
         if order is None:
             self.rng.shuffle(cand)
         for i in cand:
@@ -356,7 +357,22 @@ def value(w, s, limit=99):
     return n, by, w.margin(s)
 
 
-def walk(w, start, seconds, a=2.5, temp=0.8, log=False, stop=1):
+def fresh(w, tries=40):
+    """A D-flat protected set as large as a random order gives, or None."""
+    for _ in range(tries):
+        s = 0
+        w.soft = True
+        for i in w.rng.permutation(w.vev):
+            if w.protected(s | 1 << int(i)):
+                s |= 1 << int(i)
+        w.soft = False
+        s = w.flat(s)
+        if s and w.protected(s) and w.left(s) == 0:
+            return s
+    return None
+
+
+def walk(w, start, seconds, a=3.0, temp=1.0, log=False, stop=1):
     """Annealing on a * missing + max(0, -margin), from START."""
     c, rng, t0 = w.c, w.rng, time.time()
     s = w.flat(start)
@@ -401,11 +417,11 @@ def walk(w, start, seconds, a=2.5, temp=0.8, log=False, stop=1):
                         continue
                     t &= ~(1 << int(rng.choice(ones(ps[0]))))
         elif u < 0.8:
-            off = [i for i in c.vev if not s >> i & 1]
+            off = [i for i in w.vev if not s >> i & 1]
             for i in rng.choice(off, min(k, len(off)), replace=False):
                 t |= 1 << int(i)
         else:
-            off = [i for i in c.vev if not s >> i & 1]
+            off = [i for i in w.vev if not s >> i & 1]
             t |= 1 << int(rng.choice(off))
             for i in rng.choice(on, min(k, len(on)), replace=False):
                 t &= ~(1 << int(i))
@@ -452,7 +468,42 @@ def walk(w, start, seconds, a=2.5, temp=0.8, log=False, stop=1):
     return {"steps": n, "best": best, "full": full, "notes": note, "hd": {"best": best_hd, "full": full_hd}}
 
 
-def main(cache, starts, out, seconds, keys="", seed="0"):
+def show(c, w, z, o):
+    for tag in ("best", "full"):
+        if z[tag]:
+            s, v = z[tag]
+            o[tag] = {"H_d": c.name[z["hd"][tag]], "missing": v[1], **v[2], "names": [c.name[i] for i in ones(s)]}
+    sh = lambda q: q and {k: v for k, v in q.items() if k not in ("names", "U(1) left")}  # noqa: E731
+    print("  steps", z["steps"], "| complete:", sh(o.get("full")), "| best:", sh(o["best"]), z["notes"], flush=True)
+
+
+def classes(cache, chars, out, seconds, keys="", seed="0", first="0", many="6"):
+    """Walks inside the sets left by a discrete symmetry (protected_f_characters.py)."""
+    want = [k for k in keys.split(",") if k]
+    rows = [r for r in map(json.loads, open(chars, encoding="utf8")) if not want or r["key"] in want]
+    for c in zs.cache(cache, {r["key"] for r in rows}):
+        at = {n: i for i, n in enumerate(c.name)}
+        for r in rows:
+            if r["key"] != c.key:
+                continue
+            for j, x in enumerate(r["list"][int(first) : int(first) + int(many)], int(first)):
+                t0 = time.time()
+                w = Walk(c, at[r["H_u"]], at[x["H_d"][0]], int(seed), [at[n] for n in x["names"]])
+                s = fresh(w)
+                o = {"key": c.key, "H_u": r["H_u"], "order": r["order"], "W": x["W"], "class": j, "on": x["on"], "eq": x["eq"], "seed": int(seed)}
+                print({k: v for k, v in o.items()}, "no protected start" if s is None else "", flush=True)
+                if s is None:
+                    continue
+                z = walk(w, s, float(seconds))
+                if z is None:
+                    continue
+                show(c, w, z, o)
+                o |= {"steps": z["steps"], "seconds": round(time.time() - t0)}
+                with open(out, "a", encoding="utf8") as f:
+                    f.write(json.dumps(o) + "\n")
+
+
+def main(cache, starts, out, seconds, keys="", seed="0", a="5"):
     rows = {}
     for s in map(json.loads, open(starts, encoding="utf8")):
         rows.setdefault(s["key"], []).append(s)
@@ -466,20 +517,16 @@ def main(cache, starts, out, seconds, keys="", seed="0"):
             if tag in w.cells:
                 for ids, p, _ in got:
                     w.sup.setdefault(tuple(sorted(at[x] for x in ids)), []).append(bits(at[x] for x in p))
-        z = walk(w, bits(at[x] for x in r["names"]), float(seconds))
+        z = walk(w, bits(at[x] for x in r["names"]), float(seconds), float(a))
         if z is None:
             print(c.key, "start not admissible", flush=True)
             continue
         o = {"key": c.key, "seed": int(seed), "steps": z["steps"], "H_u": r["H_u"], "roots ok": w.complete, "seconds": round(time.time() - t0), "covectors": len(w.ys), "notes": z["notes"]}
-        for tag in ("best", "full"):
-            if z[tag]:
-                s, v = z[tag]
-                o[tag] = {"H_d": c.name[z["hd"][tag]], "missing": v[1], **v[2], "names": [c.name[i] for i in ones(s)]}
+        print(c.key, "roots", w.complete, end=" ")
+        show(c, w, z, o)
         with open(out, "a", encoding="utf8") as f:
             f.write(json.dumps(o) + "\n")
-        sh = lambda q: q and {k: v for k, v in q.items() if k != "names"}  # noqa: E731
-        print(c.key, "steps", z["steps"], "roots", w.complete, "| complete:", sh(o.get("full")), "| best:", sh(o["best"]), z["notes"], f"{time.time() - t0:.0f} s", flush=True)
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:])
+    {"walk": main, "classes": classes}[sys.argv[1]](*sys.argv[2:])

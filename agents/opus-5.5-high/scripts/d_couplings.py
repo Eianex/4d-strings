@@ -224,7 +224,7 @@ def table(terms_file, out, cache, hidden, keys, most="2"):
                     shield.append({"coupling": t[:3], "n": t[3], "Yukawas that share a field": [{"field": f, "Yukawa": y[:3], "C over C of the Yukawa = 2^(x/6), x": y[3] - t[3]} for f in t[:2] for _, y in yuk if f in y[:2]]})
             same = json.dumps([cub, [nm[j] for j in T], [nm[j] for j in Tb], sym])
             if sum(json.dumps([r["cubics"], r["T"], r["Tb"], r["symmetry"]]) == same for r in rows.values() if "cubics" in r) >= max(1, int(most)) and most != "0":    # degrees for MOST characters with the same cubics
-                next(r for r in rows.values() if json.dumps([r["cubics"], r["T"], r["Tb"], r["symmetry"]]) == same)["characters with these cubics"] += copies
+                next(r for r in rows.values() if "cubics" in r and json.dumps([r["cubics"], r["T"], r["Tb"], r["symmetry"]]) == same)["characters with these cubics"] += copies
                 continue
             brief = {"symmetry": sym, "characters with these cubics": copies, "class-0 neutral fields": len(zero), "fields of the class of a family": {k: len(v) for k, v in F.items()}, "T": [nm[j] for j in T], "Tb": [nm[j] for j in Tb],
                      "cubics": cub, "left out: no cubic to any triplet": all4, "left out: both channels closed": best}

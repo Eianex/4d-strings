@@ -43,7 +43,7 @@ Entonces:
 * (b) Al apagar c, D = 0 puede obligar a otros campos. Se repite.
 * (c) Si dos campos obligados forman el único producto de una F, no hay vacío. Si lo que queda no puede dar D = 0, tampoco.
 
-*Simbólico.* No usa ningún signo de la carga anómala: en M13 hay 25 campos con carga anómala de un signo y 7 del otro. Tampoco usa E1 ni E2, que relacionan cargas de la materia; aquí solo entran los neutros. Lo único que viene de la materia es la traza. El lema sirve para cualquier simetría exacta, no solo para la Z₃.
+*Simbólico.* No usa ningún signo de la carga anómala: en M13 hay campos invariantes con carga anómala de los dos signos. Tampoco usa E1 ni E2, que relacionan cargas de la materia; aquí solo entran los neutros. Lo único que viene de la materia es la traza. El lema sirve para cualquier simetría exacta, no solo para la Z₃.
 
 **M13 en cuatro pasos:**
 
@@ -78,7 +78,40 @@ Fuerzas: error mínimo en 1/α, un lazo, parejas pesadas entre 0,01 y 1 de la es
 
 | contenido | clases: punto / F y D / solo D / sin decidir | conjuntos con D = 0 y a lo sumo una pareja fuera de W | de ellos, sin U(1) de más | con las tres matrices y μ de K | fuerzas sin d ligera / con una |
 |---|---|---|---|---|---|
-@TABLE@
+| C20-463D9208 | 1 / 0 / 0 / 0 | 1 | 0 | 0 | 0,00 / 0,00 |
+| **M13** | 0 / 1 / 0 / 0 | 0 | 0 | 0 | 0,23 / 0,05 |
+| 7F5B675CA9CA | 4 / 0 / 0 / 1 | 66 | 0 | 0 | 2,39 / 2,23 |
+| B279384404F5:0:0 | 4 / 0 / 0 / 1 | 66 | 0 | 0 | 2,39 / 2,23 |
+| F290380298E1 | 4 / 0 / 7 / 0 | 113 | 34 | 0 | 1,65 / 1,70 |
+| 9099763C47ED | 4 / 0 / 0 / 0 | 36 | 6 | 0 | 1,65 / 1,70 |
+| 6374FA772407 | 5 / 0 / 4 / 0 | 542 | 183 | 0 | 1,65 / 1,70 |
+| EE9FA312E5A0 | 6 / 0 / 0 / 0 | 88 | 0 | 0 | 1,59 / 1,15 |
+| 51F24FDA066A:1:0 | 4 / 0 / 4 / 0 | 1 | 0 | 0 | 1,65 / 1,70 |
+| B33DCE8B5871 | 2 / 0 / 0 / 0 | 129 | 40 | 0 | 1,65 / 1,70 |
+| E62FC0CF2572:0:0 | 9 / 0 / 0 / 0 | 223 | 35 | 0 | 1,65 / 1,70 |
+| D5399B351EE1 | 12 / 0 / 0 / 0 | 96 | 28 | 0 | 1,65 / 1,70 |
+| 1968DD53FF16 | 2 / 0 / 0 / 0 | 144 | 4 | 0 | 1,65 / 1,70 |
+| FC476E787E1E | 18 / 0 / 0 / 0 | 450 | 110 | 0 | 2,20 / 2,23 |
+| CE416AD415F5 | 8 / 0 / 0 / 0 | 231 | 88 | 0 | 1,65 / 1,70 |
+| C4FEBEC13A70 | 36 / 0 / 0 / 0 | 106 | 4 | 0 | 0,58 / 0,61 |
+| E4E3A63AB7D7 | 8 / 0 / 0 / 4 | 197 | 87 | 0 | 1,65 / 1,70 |
+| 895B777C7EE3 | 30 / 0 / 12 / 0 | 1.992 | 762 | **2** (una d) | 1,65 / 1,70 |
+| B8CDD4279DA2 | 32 / 16 / 8 / 0 | 358 | 282 | 0 | 0,58 / 0,61 |
+| F7127FEAD9A5 | 4 / 0 / 0 / 0 | 3.266 | 578 | 0 | 1,65 / 1,70 |
+| M5 | 36 / 0 / 0 / 0 | 19.905 | 798 | 0 | 1,65 / 1,81 |
+| M4 | 240 / 24 / 204 / 18 | 75.823 | 52 | 0 | 1,65 / 1,70 |
+| 9096D4D703C8 | 8 / 6 / 3 / 3 | 102 | 1 | 0 | 1,65 / 1,81 |
+| 36ABA3070535 | 63 / 0 / 18 / 0 | 1.175 | 0 | 0 | 1,65 / 1,70 |
+| 847A0ABC2637 | 20 / 0 / 0 / 0 | 9.994 | 72 | 0 | 2,73 / 3,08 |
+| M11 | 64 / 34 / 9 / 0 | — | — | — | 0,00 / 0,00 |
+| 16 | 1 / 0 / 0 / 0 | 0 | 0 | 0 | 2,73 / 2,80 |
+| 51 | 3 / 0 / 0 / 0 | 16 | 7 | 0 | 2,11 / 1,68 |
+| 65 | 12 / 0 / 0 / 0 | 0 | 0 | 0 | 0,58 / 0,61 |
+| 37 | 4 / 0 / 1 / 0 | 1 | 0 | 0 | 1,65 / 1,70 |
+| 55 | 12 / 0 / 0 / 3 | 0 | 0 | 0 | 0,51 / 0,05 |
+| 40 | 6 / 0 / 0 / 0 | 31 | 0 | 0 | 2,20 / 2,23 |
+| 47 | 24 / 0 / 0 / 0 | 1 | 1 | 0 | 0,58 / 0,61 |
+| 27 | 6 / 0 / 6 / 0 | 3 | 0 | 0 | 1,11 / 1,15 |
 
 * **Clases:** simetrías con los mismos campos invariantes. «Solo D»: ya D = 0 es imposible, sin mirar F. «Sin decidir»: ninguna F tiene un producto solo, pero dos tendrían que cancelarse; no he comprobado si pueden.
 * **Las cuentas de conjuntos** son una por órbita del grupo de Weyl oculto.
@@ -86,7 +119,7 @@ Fuerzas: error mínimo en 1/α, un lazo, parejas pesadas entre 0,01 y 1 de la es
 
 **Qué parejas ligeras obligan E1 y E2.** La cuenta es la de M13 y no depende del contenido. Con W de orden 3, μ de K y las tres matrices completas: una d, una Q, un octeto, o dos de {L, e, triplete débil}. Una u no cuenta. *Simbólico.* La tabla dice qué se realiza de verdad.
 
-**Una sola d no siempre ayuda a las fuerzas.** En M13 baja el error de 0,23 a 0,05. En los contenidos con una sola pareja Q lo sube de 1,65 a 1,70 o más. Solo M13, C20-463D9208, M11 y el 55 quedan por debajo de 0,5 con una d ligera.
+**Una sola d no siempre ayuda a las fuerzas.** En M13 baja el error de 0,23 a 0,05. En los que tienen una sola pareja Q y ningún triplete débil lo sube de 1,65 a 1,70 o más. Solo M13, C20-463D9208, M11 y el 55 quedan por debajo de 0,5 con una d ligera.
 
 ## 3. El único candidato por cargas: 895B777C7EE3 con una d
 
@@ -102,17 +135,17 @@ Tiene 14 parejas de más. En una de sus cuatro órbitas de clases (B+L−2Y, N n
 Los tres coeficientes son y/g = 1,414. *Simbólico, dado el espectro. El segundo conjunto cae igual.*
 
 **No depende de cortar a orden cúbico.** Con 0.2 y 1.1 apagados, todo término de F₂₄, a cualquier grado, lleva 39.1·65.0 (programa entero). Hasta grado 12 solo aparece uno más, con once vevs en F. Para cancelarlo harían falta vevs de orden uno.
-**Lo que queda abierto.** Un vev minúsculo en vez de cero: 0.2 podría compensarse con un término de 15 vevs. Pero entonces hay 11 ecuaciones F independientes para 9 direcciones D-planas, así que no se espera solución con coeficientes genéricos. *Heurístico.*
+**Lo que queda abierto.** Un vev minúsculo en vez de cero: 0.2 podría compensarse con otro término de F₉₆, pero el primero es de grado 16. Además hay 11 ecuaciones F independientes para 9 direcciones D-planas, así que no se espera solución con coeficientes genéricos. *Heurístico.*
 
 **La pareja d y el protón.** La Z₃ le da fase 0. Se acopla a dos quarks (QQ, sin vevs; u·d con uno) y, entre los estados ligeros, no a un quark y un leptón. No desintegra el protón, y no sería estable: se rompe en dos quarks. No calculo vida ni límites porque el conjunto no sobrevive.
 
 ## 4. El enunciado, y qué se escapa
 
-> En los 33 contenidos pasados, con vevs pequeños en campos neutros bajo la Z₃ del protón, no se dan a la vez: D = 0; F cúbica = 0; ningún U(1) de más; W de orden 3 con μ de K; tres matrices de masa completas; y todas las parejas de más con masa en W salvo, como mucho, una (d, Q u octeto).
+> En los 33 contenidos pasados, con vevs pequeños en campos neutros bajo la Z₃ del protón, no se dan a la vez, por cargas: D = 0; F cúbica = 0; ningún U(1) de más; W de orden 3 con μ de K; tres matrices de masa completas; y todas las parejas de más con masa en W salvo, como mucho, una (d, Q u octeto).
 
-*Numérico: enteros exactos y programas lineales en coma flotante.* La criba cubre todos los vacíos de ese tipo, no una muestra. Todo conjunto así cabe en el núcleo de un carácter R de orden 3, y los he recorrido todos. Sin pedir que desaparezca el U(1) de más tampoco sale ninguno. He mirado sobre 32 candidatos posibles la excepción de 895B777C7EE3 y ninguna otra.
+*Numérico: enteros exactos y programas lineales en coma flotante.* La criba cubre todos los vacíos de ese tipo, no una muestra. Todo conjunto así cabe en el núcleo de un carácter R de orden 3, y los he recorrido todos. Sin pedir que desaparezca el U(1) de más tampoco sale ninguno nuevo.
 
-**Dónde se cae.** Hay @SETS@ conjuntos con D = 0 y a lo sumo una pareja fuera de W. Solo @FREE@ no dejan un U(1) de más, y de esos solo dos tienen las tres matrices. **Lo que falta casi siempre son familias con masa o romper el U(1), no F = 0.** Los que más se acercan: D5399B351EE1 con una d, rangos (3, 1, 3); 895B777C7EE3 con una d, (2, 3, 3); E62FC0CF2572:0:0 sin pareja ligera, (3, 3, 2).
+**Dónde se cae.** Hay 115.156 conjuntos con D = 0 y a lo sumo una pareja fuera de W. Solo 3.172 no dejan un U(1) de más, y de esos solo dos tienen las tres matrices. **Lo que falta casi siempre son familias con masa o romper el U(1), no F = 0.** Los que más se acercan, con rangos de las matrices de u, d y e: E62FC0CF2572:0:0 y F7127FEAD9A5 sin ninguna pareja ligera, (3, 3, 2); 895B777C7EE3 con una d, (2, 3, 3); M5 y F7127FEAD9A5 con una e, (3, 2, 3). Un rango 2 es una familia sin masa.
 
 **Lo que no cubre:**
 

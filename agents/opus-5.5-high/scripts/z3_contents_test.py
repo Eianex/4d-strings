@@ -22,6 +22,7 @@ import z3_contents_minimal as zm
 from generic_count_lib import Model
 from generic_count_sets import Count
 from m13_nogo import certificate, cubics, feeds
+from z3_contents_labels import labels
 
 DATA = Path(__file__).resolve().parents[1] / "data"
 
@@ -84,7 +85,11 @@ def main(every=None):
     for name in data if every else ("C20-D627C772", "C20-463D9208", "895B777C7EE3"):
         with tempfile.TemporaryDirectory() as t:
             f = t + "/m.pkl"
-            al.main(name.replace("_", ":"), f)
+            if name.isdigit():
+                labels([name], t)
+                f = f"{t}/{name}.pkl"
+            else:
+                al.main(name.replace("_", ":"), f)
             ct = Count(Model(f, 0))
             print(name, "sets of Z3-neutral fields checked", check(ct, data[name]), flush=True)
             if name == "C20-D627C772":

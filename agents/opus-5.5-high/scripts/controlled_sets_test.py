@@ -49,3 +49,13 @@ def test_forces_table():
     print({k: (sum(v), len(v)) for k, v in sorted(n.items())})
     assert sum(n[3]) / len(n[3]) > 0.9 and sum(n[0]) / len(n[0]) < 0.02
     assert d["40658D881442"]["miss at best m_S"] <= 0.01
+
+
+def test_identity_forbids_all_pairs_in_w():
+    """With mu from K and the three determinants allowed, (1 + nL + ne - nQ - nd) mod 3 = 0 for the pairs with mass from K: never zero pairs; only two characters keep the proton."""
+    d = json.loads((DATA / "controlled_sets_joint.json").read_text())
+    n = 0
+    for v in d.values():
+        assert set(v["(1 + nL + ne - nQ - nd) mod 3"]) <= {"0"} and "none" not in v["pairs from K when the three matrices are full"]
+        n += sum(v["(1 + nL + ne - nQ - nd) mod 3"].values())
+    assert n == 490 and {g["class"] for v in d.values() for g in v["good"]} == {61, 69}

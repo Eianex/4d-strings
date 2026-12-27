@@ -2,7 +2,7 @@
 r"""Forces along the flat directions of a controlled zero: the vevs move on the space of zeros of F and D until the masses of the extra pairs join the couplings (task controlled-sets, part 3).
 
 F and D stay solved (Newton after every step); no coefficient is changed; the flat directions are numbers that nothing in this calculation fixes: they are chosen, and counted as such.
-Run: python FILE LABELS.pkl SCAN.jsonl LINE DEGREE LARGEST SEED STARTS MASS_VEVS SECONDS OUT.json [M_S least, GeV]
+Run: python FILE LABELS.pkl SCAN.jsonl LINE DEGREE LARGEST SEED STARTS MASS_VEVS SECONDS OUT.json [M_S least, GeV] [TAIL]      TAIL: degree to which W is read for the F that this set cannot cancel; the walk also lowers them to what a gravitino mass of 3 M_S leaves (F = sqrt(3) m M_P)
 """
 
 import json
@@ -64,12 +64,27 @@ def forces(fo, ms, least):
     return float(a[i, j]), float(fo.x[i]), float(jt.FMS[j])
 
 
-def walk(p, ma, fo, y, bound, least, seconds, rng, want=0.35):
+class Tail:
+    """F of the fields without equation at the degree of the solution, W to a higher degree."""
+
+    def __init__(self, p, big):
+        self.n, old = p.t.n, set(p.rows)
+        k = np.array([big.rows[r] not in old for r in big.r])
+        self.e, self.v, self.r, self.m = big.e[k], big.val[k], big.r[k], big.ne
+
+    def __call__(self, y):
+        w = np.exp(self.e @ (y[: self.n] + 1j * y[self.n :])) * self.v
+        return float(np.sqrt((np.abs(np.bincount(self.r, w.real, self.m) + 1j * np.bincount(self.r, w.imag, self.m)) ** 2).sum()))
+
+
+def walk(p, ma, fo, y, bound, least, seconds, rng, want=0.35, tail=None):
     """Down the miss on the space of zeros: gradient by differences on the flat directions, Newton after every step."""
     t0, n, rate = time.time(), p.t.n, 0.5
 
     def cost(y):
-        g = forces(fo, ma(y), least)[0]
+        g, _, ms = forces(fo, ma(y), least)
+        if tail:
+            g += 0.3 * max(0, np.log10(tail(y) * GEV**2 / (3**0.5 * 3 * ms * 2.4e18)))
         return g + 20 * max(0, y[:n].max() - np.log(bound)) + 0.2 * np.maximum(np.log(1e-4) - y[:n], 0).sum()
 
     now = cost(y)
@@ -89,9 +104,10 @@ def walk(p, ma, fo, y, bound, least, seconds, rng, want=0.35):
     return now, y
 
 
-def main(labels, scan, line, degree, largest, seed, starts, most, seconds, out, least=3e3):
+def main(labels, scan, line, degree, largest, seed, starts, most, seconds, out, least=3e3, far=0):
     rec = [json.loads(x) for x in open(scan)][int(line)]
     p = Zero(labels, rec["on"], int(degree), 1 + int(seed), use=False)
+    tail = Tail(p, Zero(labels, rec["on"], int(far), 1 + int(seed), use=False)) if int(far) else None
     ma, fo, n = Masses(p, 100 + int(seed), int(most)), jt.Forces(), p.t.n
     res, t0 = {"key": rec["key"], "on": rec["on"], "seed": int(seed), "degree": int(degree), "bound of the vevs": float(largest), "points": []}, time.time()
     for s in range(int(starts)):
@@ -101,10 +117,10 @@ def main(labels, scan, line, degree, largest, seed, starts, most, seconds, out, 
             print("start", s, f"no zero, {c:.1e}", flush=True)
             continue
         a = forces(fo, ma(y), float(least))
-        c, y = walk(p, ma, fo, y, float(largest), float(least), float(seconds), np.random.default_rng(s))
+        c, y = walk(p, ma, fo, y, float(largest), float(least), float(seconds), np.random.default_rng(s), tail=tail)
         V, y = p.sharp(y)
         m = ma(y)
-        o = {"start": s, "V": mp.nstr(V, 4), "miss before": a[0], "miss": forces(fo, m, float(least)), "masses, GeV": {k: [float(f"{x:.2g}") for x in v] for k, v in m.items() if len(v)}, "largest": float(np.exp(y[:n].max())),
+        o = {"start": s, "V": mp.nstr(V, 4), "miss before": a[0], "miss": forces(fo, m, float(least)), "masses, GeV": {k: [float(f"{x:.2g}") for x in v] for k, v in m.items() if len(v)}, "largest": float(np.exp(y[:n].max())), "F left over, GeV as a gravitino mass": tail(y) * GEV**2 / 3**0.5 / 2.4e18 if tail else None,
              "least": float(np.exp(y[:n].min())), "series": series(p, y), "flat": p.flat(y), "vevs": [[float(y[i]), float(y[n + i])] for i in range(n)]}
         res["points"].append(o)
         print({k: v for k, v in o.items() if k != "vevs"}, f"{time.time() - t0:.0f} s", flush=True)

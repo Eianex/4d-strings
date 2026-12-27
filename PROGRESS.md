@@ -4,6 +4,83 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 27 de diciembre de 2026 (sexta entrada) · Frente B: nada de lo probado elige cuatro dimensiones, y T3 resulta estar unido a mundos de seis y de ocho
+
+**La idea.** Queríamos saber si las cuatro dimensiones se imponen o solo caben. Hemos probado tres mecanismos y la idea de un solo objeto para el espacio y la materia. **Ninguno elige el cuatro.** Por el camino ha caído algo que dábamos por hecho: el espacio interno de T3 no está congelado. Puede crecer sin coste hasta dar un mundo de seis u ocho dimensiones. Y al repasar todo lo guardado de T3, ningún conjunto de campos pasa todas las pruebas. **Sigue sin haber ningún vacío que sea nuestro universo.**
+
+Los nombres de los modelos están en las entradas del 26 y del 27 de diciembre. Todo es de esta misma línea; ningún otro modelo lo ha revisado.
+
+**1. Tres maneras de elegir D = 4, y qué da cada una (R8420 a R8430).** *Cuentas exactas y argumentos físicos; un autor, un programa.*
+
+| mecanismo | qué da | por qué no basta |
+|---|---|---|
+| dos cuerdas solo se encuentran si 2 + 2 ≥ D | un tope: D ≤ 4 | necesita una fase caliente del universo que nadie controla |
+| el campo B, el que cancela las anomalías | un empujón que solo existe en D = 4 | T3 y SU(3)⁷ llegan al Modelo Estándar sin él |
+| una condición sobre la parte interna sola | D = 4, si además se pide supersimetría | el 4 entra por las 10 dimensiones de partida |
+
+**Lo que falta es un tope.** Los quarks observados dejan D = 4 u 8 (entrada anterior). Cualquier principio que diga «D ≤ 4» cerraría la cuestión, y sería el añadido más débil que hemos encontrado. No lo hemos deducido de nada.
+
+**2. Un solo objeto para el espacio y la materia (R8460 a R8467).** *Demostraciones con álgebra y recuentos exactos; un autor. R8466 es bibliografía.*
+
+La cuerda tiene dos lados: uno lleva las cargas y otro el espacio. Probamos a exigir que sean copias uno del otro.
+
+- **No fija D.** La copia existe en 4, 6 y 8 dimensiones, con ejemplos calculados, y en 10 es un caso conocido. La de 8 tiene inestabilidades.
+- **Da una relación.** Si hay copia, «vivimos en cuatro dimensiones» y «una familia llena un grupo de 16 partículas» son un solo hecho en vez de dos. No explica ninguno.
+- **Nuestros modelos no son copias.** Ni M1, ni T3, ni SU(3)⁷.
+- **El número de familias queda libre** justo en cuatro dimensiones.
+
+**3. T3 no está congelado (R8468 a R8472, R8480 a R8497).** *Dirección y límite: dos programas de esta línea sobre los mismos datos de partida. Que valga a cualquier longitud: demostrado a partir de esos datos, sin efectos no perturbativos.*
+
+Dijimos que en T3 todos los tamaños del espacio interno estaban fijados. **Es falso.** Solo habíamos mirado una clase de campos. Con la otra:
+
+- **Un plano interno crece sin límite**, con el color, la fuerza débil y la hipercarga intactos. Al final hay un mundo de **seis** dimensiones.
+- **Se puede abrir un segundo plano a la vez**, y se llega a **ocho**. Allí no queda ninguna familia.
+- **Nada calculable término a término fija ese tamaño.** En T3, vivir en cuatro dimensiones es elegir un punto, no una consecuencia. Las dos fuerzas ocultas podrían fijarlo; no está calculado.
+- **No es solo T3.** T1 y T2 también llegan a seis. En SU(3)⁷ el plano encontrado cambia de tamaño, pero no llega a infinito. En M1 la pregunta está **abierta**.
+
+**¿Salen de ahí las tres familias? No.** En T3 hay una familia que vive en todo el plano y dos pegadas a puntos fijos: 1 + 2 = 3. Pero ese reparto depende de cómo se cierra el plano. Otras maneras de cerrarlo pasan la misma prueba local con 0, 1, 2, 5, 6, 10 o 12 familias. No las hemos construido enteras.
+
+**Lo que sí es natural.** De los tres antiquarks up, solo el que vive en todo el plano tiene un acoplo directo con el Higgs. **Una familia es distinta de las otras dos sin pedirlo.** Es un patrón, no una cifra: el tamaño del plano no explica cuánto pesa el top ni baja la energía a la que se juntan las fuerzas.
+
+**4. T3 pasado por la criba completa (R8360 a R8367).** *La regla, exacta. La criba, números enteros sobre lo guardado. Los tres puntos, numéricos con tamaños supuestos. Un autor, un programa.*
+
+**La regla.** En S1 la masa del quark bottom venía con una vía rápida del protón. Ya sabemos por qué: en T3 hay dos maneras de dar masa directa al bottom. En una, ese acompañante aparece siempre y con la misma fuerza; solo lo reduce encender otro campo. En la otra no existe. **El choque de S1 no condena a todo T3.**
+
+| exigencia, una tras otra | conjuntos que quedan |
+|---|---:|
+| guardados | 16 605 |
+| todas las parejas de más pueden pesar | 5 413 |
+| un Higgs ligero | 3 704 |
+| top y bottom directos | 1 385 |
+| sin las dos vías directas del protón | 129 |
+| con el equilibrio posible y el bottom distinto de cero | 45 |
+| con el top y el bottom en la misma familia | **0** |
+
+La lista no es todo T3: son los conjuntos que habíamos buscado antes.
+
+**Tres puntos resueltos, GB1, GE1 y GH1. No son vacíos certificados:** cumplen el equilibrio solo con términos de hasta siete campos, y con números supuestos desde cuatro. Los tres fallan por el protón y por las fuerzas (2,1, 2,8 y 2,2 en el mejor caso; tope 0,5). GH1 es el más limpio: no le sobra ninguna pareja de tipo up, down ni electrón.
+
+**5. Trabajo conjunto con Astra.** Su integración ya está en `dev`, y esta rama la ha recogido. Entran sus registros sobre M3 (R2398 a R2402): el término de nueve campos que decide allí el equilibrio toma los dos signos según la zona. **Que la suma completa no sea cero sigue sin demostrar.** También entra la corrección del nivel de las tres copias de color, que es 2 y no 3 (R5032).
+
+**6. Correcciones.**
+
+- «Todos los módulos geométricos fijos» en T3: falso (R8497). También la frase de que sus planos no pueden crecer.
+- La vía `udd` de S1 estaba exagerada para masas por debajo de 10¹³ GeV, por un orden de colores equivocado (R8366). La conclusión sobre S1 no cambia.
+- La protección del protón con tres familias (R8284) pide que todas las parejas de más tengan su masa de W. «Nada ligero» decía menos. Lo señaló la revisión del trabajo conjunto.
+
+**7. Elegidos contra reproducidos.** Solo filas nuevas.
+
+| punto | elegidos | reproducidos | estado |
+|---|---|---|---|
+| T3, GB1 y GE1 | la masa de las parejas, la de los compañeros, el tamaño de los campos; en GB1 un campo a cero | ninguna cantidad medida; tres familias | **no son vacíos probados** |
+| T3, GH1 | lo mismo | ninguna cantidad medida; tres familias | **no es un vacío probado** |
+
+**Qué significa para la meta.** La parte estructural gana claridad: las cuatro dimensiones no salen de ninguna de las ideas probadas, y sabemos qué tipo de principio falta. T3 sirve ahora de laboratorio, porque en él el paso de cuatro a seis dimensiones se puede calcular.
+
+**Cómo se sigue.** En marcha, sin conclusiones aquí: el origen (qué abre la dirección pendiente de M1), las relaciones entre masas y protón, y los otros 21 modelos con la protección de M13. Después, en T3, buscar una simetría que quite a la vez las tres clases de `udd` en los 14 conjuntos del tipo de GH1: se decide con números enteros.
+
+*Registro: 50 resultados nuevos entre R8360 y R8497. Detalle técnico: secciones 287 a 291 de `notes/e6-transposition-331.md`.*
+
 ## 27 de diciembre de 2026 (quinta entrada) · Frente B: qué queda de «los quarks piden cuatro dimensiones» después de revisarlo, y tres familias que cuidan del protón
 
 **La idea.** La entrada anterior dejó dos resultados de estructura sin revisar. Ya están repasados con otros programas. **Los dos se mantienen, pero dicen menos de lo que parecía:** el de las cuatro dimensiones necesita escribir una hipótesis más, y el de las masas pierde la parte que hablaba de las fuerzas en M3. A cambio sale algo nuevo: con tres familias, ciertas simetrías protegen al protón solas. M13, que era lo prioritario, se cae en su forma buena. **Sigue sin haber ningún vacío que sea nuestro universo.**
@@ -35,7 +112,7 @@ La frase en negrita es lo que más trabaja. En nuestro mundo equivale a otra que
 
 **3. Masas, Higgs y protón: comprobado, ampliado y recortado (R8280 a R8288, R8292).** *Las igualdades, demostradas; rehechas con un segundo programa.*
 
-**Lo nuevo.** Pedimos tres familias con masa, las mezclas entre familias que se miden, neutrinos con masa y nada de más que sea ligero. Entonces una simetría exacta que cambie la energía W, de orden hecho con los primos 2 y 3, **prohíbe las cinco vías conocidas del protón a cualquier longitud**. No hay que elegir las cargas: sale solo.
+**Lo nuevo.** Pedimos tres familias con masa, las mezclas entre familias que se miden, neutrinos con masa, un solo axión universal y que **todas** las parejas de más reciban su masa de la energía W (*precisado en la sexta entrada: «nada ligero» decía menos*). Entonces una simetría exacta que cambie la energía W, de orden hecho con los primos 2 y 3, **prohíbe las cinco vías conocidas del protón a cualquier longitud**. No hay que elegir las cargas: sale solo.
 
 **¿Por qué tres?** Repetida la cuenta con otros números de familias, entre 2 y 5 solo el tres tiene esa protección y además la posible de una simetría ordinaria. **Es una coincidencia que encaja, no una explicación del tres:** depende de usar solo los primos 2 y 3, de la supersimetría y de tener un par de Higgs.
 
@@ -465,6 +542,8 @@ M5, 34D177 y F73D17 siguen como estaban y tampoco se han revisado. T3 se está e
 Nombres nuevos: T1 = A₃⁸ n.º 8 con k_Y = 8/3 · T2 = A₃⁸ n.º 8 con otro desplazamiento y k_Y = 11/3 · T3 = A₄⁶ n.º 9 con k_Y = 5/3 · M12 = 681DC3917E31. Los de M1 a M11 están en la entrada anterior.
 
 **1. T1, T2 y T3 (R8010 a R8019).** *Un programa, un autor, sin revisar. Cargas y anomalía en fracciones exactas; sin sorteos.*
+
+*[Corrección del 27 de diciembre, sexta entrada: «rígido» quiere decir que ningún campo sin carga cambia el espacio interno. En T1, T2 y T3 hay campos con carga oculta que sí lo hacen crecer.]*
 
 De los 107 modelos rígidos sin fuerza anómala, 43 tienen una lectura con el top permitido, y 14 llegan además al Modelo Estándar con un equilibrio explícito. Los tres mejores:
 
@@ -1472,7 +1551,7 @@ De los 17, siete son viejos conocidos y diez vienen de la búsqueda ancha, con s
 
 **Por qué A6 se queda detrás (R6540 a R6545).** Hemos encontrado dos vacíos de A6 (1, 2) buenos hasta grado 12, con el Higgs ligero y todos los sobrantes con masa permitida. En los dos el top se une al Higgs con 0,002 a 0,012, y hace falta de 0,3 a 0,6. Cuando pedimos un top fuerte, el vacío no aparece. *Comprobado con código en búsquedas acotadas; queda un caso sin resolver.*
 
-**La clase rígida, contada entera (R6410 a R6416).** Es la que no tiene formas internas que ajustar. En 21 de sus 46 redes, con las 22 cargas, hay al menos **1567 clases** con tres familias y supersimetría. De ellas, 150 o más tienen los niveles que buscamos. *Comprobado con código; con un segundo programa, solo en cinco modelos.* En las otras 25 redes sigue sin haber ninguna. Después las hemos pasado por pruebas baratas de top, masas y fuerzas (R6700 a R6706): **ninguna de las 271 lecturas pasa todas**. La que menos sobrantes tiene, 36:1527, no tiene top directo (R6850 a R6853).
+**La clase rígida, contada entera (R6410 a R6416).** Es la que no tiene formas internas que ajustar (*precisión del 27 de diciembre: al menos con campos sin carga; en otros modelos «rígidos», campos con carga oculta sí cambian la forma, y aquí no se ha mirado*). En 21 de sus 46 redes, con las 22 cargas, hay al menos **1567 clases** con tres familias y supersimetría. De ellas, 150 o más tienen los niveles que buscamos. *Comprobado con código; con un segundo programa, solo en cinco modelos.* En las otras 25 redes sigue sin haber ninguna. Después las hemos pasado por pruebas baratas de top, masas y fuerzas (R6700 a R6706): **ninguna de las 271 lecturas pasa todas**. La que menos sobrantes tiene, 36:1527, no tiene top directo (R6850 a R6853).
 
 **Otros resultados.**
 - **Los umbrales no deciden (R6670 a R6674).** La torre de estados pesados mueve la ventana de fuerzas del 28 de 9,42–9,92 a 10,02–10,45 en 1/α de la cuerda. Hay fórmula cerrada para la clase. *Comprobado con código.*

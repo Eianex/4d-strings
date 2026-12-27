@@ -205,3 +205,16 @@
 ~z4corte|xE16B8B|un corte a doce campos
 ~z4corte|n10|cortes a ocho y diez campos
 ~t3seguros|t3s1|la salida que se busca
+
+~d4tope|d4quarks|con el tope, los quarks dejan solo cuatro
+~d4meca|su3siete|llega al Modelo Estándar sin el empujón
+~d4copia|d4giro|la misma cuenta de planos
+~t3puerta|d4tope|en T3 el cuatro es una elección
+~t3puerta|t3x|más de la mitad de sus campos abren el plano
+~t3puerta|t1|también llega a seis dimensiones
+~t3puerta|t2|también llega a seis dimensiones
+~t3puerta|x551D40|la misma pregunta, sin responder
+~t3puerta|nfamilias|el tres depende de cómo se cierra el plano
+~t3regla|t3s1|explica por qué cayó
+~t3regla|t3gbge|la esquivan
+~t3criba|t3seguros|incluye parte de esos conjuntos

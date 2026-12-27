@@ -3,10 +3,10 @@
  "counts": {
   "vivo": 11,
   "en reserva": 110,
-  "resultado": 69,
-  "descartado": 153,
-  "apartado": 379,
-  "abierto": 150,
+  "resultado": 73,
+  "descartado": 154,
+  "apartado": 381,
+  "abierto": 152,
   "candidato": 6,
   "fuera de alcance": 19
  },
@@ -18,7 +18,7 @@
    "state": "vivo",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "¿Hay una teoría de cuerdas propia de 4 dimensiones que dé nuestro mundo?",
-   "cases": "más de 2900 resultados registrados",
+   "cases": "más de 3000 resultados registrados",
    "dates": "7–27 dic",
    "sources": [
     "MANDATE.md",
@@ -521,7 +521,7 @@
     "R8340-R8343"
    ],
    "reason": "Vivo, con una hipótesis escrita: vale si a igual mano la fuerza débil distingue un quark de un antiquark. Dice dónde caben nuestros quarks; no elige cuatro dimensiones.",
-   "text": "En una cuerda heterótica en su versión habitual. Las dimensiones 2, 6 y 10 las elimina una regla general, CPT, y no la cuerda: allí partícula y antipartícula de igual mano son opuestas. La cuerda solo elimina la 8, porque cada doblete de quarks obliga a doce tripletes de color sobrantes. Hace falta además que no sobren partículas raras con color de una sola mano. Rehecho por un segundo autor de la misma línea con su propio programa. Las cargas se midieron en un mundo de cuatro dimensiones, así que no es una explicación. Quedan fuera otras cuerdas y los casos con más de un campo B. No se afirma que sea nuevo."
+   "text": "En una cuerda heterótica en su versión habitual. Las dimensiones 2, 6 y 10 las elimina una regla general, CPT, y no la cuerda: allí partícula y antipartícula de igual mano son opuestas. La cuerda solo elimina la 8, porque cada doblete de quarks obliga a doce tripletes de color sobrantes. Hace falta además que no sobren partículas raras con color de una sola mano. Rehecho por un segundo autor de la misma línea con su propio programa. Las cargas se midieron en un mundo de cuatro dimensiones, así que no es una explicación. Con un principio que dijera «como mucho cuatro» bastaría la primera parte, sin la cuerda. Quedan fuera otras cuerdas y los casos con más de un campo B. No se afirma que sea nuevo."
   },
   {
    "id": "d4giro",
@@ -615,10 +615,67 @@
     "R8344-R8348",
     "agents/opus-5.5-high/reports/origin-review.md",
     "R8387",
-    "R8388"
+    "R8388",
+    "agents/opus-5.5-high/reports/origin-6.md",
+    "R8484",
+    "R8485",
+    "R8490",
+    "agents/opus-5.5-high/reports/origin-5.md",
+    "R8466",
+    "R8467"
    ],
    "reason": "Abierto: la consistencia de la cuerda admite cualquier número. En los giros de orden 3 los múltiplos de tres son sobre todo una costumbre de la construcción.",
-   "text": "Con dos ajustes independientes como mucho, el múltiplo de tres está demostrado. Con tres ajustes aparecen modelos con 1, 2, 4 y 10. La única condición conocida donde entran juntos la dimensión y el número de familias actúa en seis dimensiones, y en cuatro no dice nada."
+   "text": "Con dos ajustes independientes como mucho, el múltiplo de tres está demostrado. Con tres ajustes aparecen modelos con 1, 2, 4 y 10. La única condición conocida donde entran juntos la dimensión y el número de familias actúa en seis dimensiones, y en cuatro no dice nada. El modelo T3 se puede leer como un mundo de seis dimensiones con un plano plegado: salen una familia en todo el plano y dos en puntos fijos, pero otras maneras de cerrarlo pasan la misma prueba local con 0, 1, 2, 5, 6, 10 o 12."
+  },
+  {
+   "id": "d4tope",
+   "parent": "numeros",
+   "type": "question",
+   "state": "abierto",
+   "certainty": "argumento físico o estimación",
+   "name": "¿Por qué como mucho cuatro dimensiones?",
+   "cases": "el principio que falta: D ≤ 4",
+   "dates": "27 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/origin-4.md",
+    "R8424",
+    "R8430"
+   ],
+   "reason": "Abierto: con los quarks que se ven, un principio que dijera «como mucho cuatro» cerraría la pregunta. No lo hemos deducido de nada.",
+   "text": "Es el añadido más débil que hemos encontrado, no el único posible. Los quarks dejan cuatro u ocho dimensiones, y el tope quita la ocho. La idea conocida que lo daría es que dos cuerdas solo se encuentran con facilidad si 2 + 2 llega a la dimensión del espacio-tiempo; así solo crecerían tres direcciones de espacio. Depende de una época muy caliente del universo que nadie controla, y las cuentas publicadas no la confirman del todo."
+  },
+  {
+   "id": "d4meca",
+   "parent": "d4tope",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Tres mecanismos que no eligen cuatro dimensiones",
+   "cases": "encuentro de cuerdas, campo B y condición interna",
+   "dates": "27 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/origin-4.md",
+    "R8420-R8423",
+    "R8425-R8429"
+   ],
+   "reason": "Resultado: ninguno selecciona el cuatro. Uno da un tope sin demostrar, otro no hace falta y en el tercero el cuatro ya estaba metido.",
+   "text": "El campo que repara las anomalías empuja fuera del punto simétrico solo en cuatro dimensiones, pero T3 y SU(3)⁷ llegan al Modelo Estándar sin ese empujón. La condición sobre la parte interna da cuatro si se pide supersimetría y se parte de diez dimensiones. Que un plano interno no pueda crecer tampoco es propio de cuatro dimensiones: hay un ejemplo en ocho. Un autor, un programa."
+  },
+  {
+   "id": "d4copia",
+   "parent": "d4tope",
+   "type": "construction",
+   "state": "descartado",
+   "certainty": "demostrado",
+   "name": "Que el lado del espacio y el de la materia sean copias",
+   "cases": "ejemplos en 8, 6 y 4 dimensiones",
+   "dates": "27 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/origin-5.md",
+    "R8460-R8465"
+   ],
+   "reason": "Descartada como manera de elegir cuatro dimensiones: la copia existe también en seis, ocho y diez. Queda una relación que puede servir.",
+   "text": "Con la copia, vivir en cuatro dimensiones y que una familia llene un grupo de 16 partículas son un solo hecho. No explica ninguno de los dos. M1, T3 y SU(3)⁷ no son copias, y un color hecho de dos piezas, como el de M1, no puede salir de una. El ejemplo de ocho dimensiones tiene taquiones. No excluye otro objeto común. Un autor."
   },
   {
    "id": "hetero",
@@ -1519,10 +1576,14 @@
     "R8020",
     "R8023",
     "agents/opus-5.5-high/reports/su3-7-condensate.md",
-    "R8005-R8007"
+    "R8005-R8007",
+    "agents/opus-5.5-high/reports/origin-6.md",
+    "R8488",
+    "agents/opus-5.5-high/reports/origin-4.md",
+    "R8421"
    ],
    "reason": "En reserva: tres familias y tres equilibrios sin ajustar nada con las fuerzas del Modelo Estándar, pero el top no pesa en ninguno. Con campos pequeños no hay más en la lectura estudiada.",
-   "text": "Tres bloques E6 y dos planos (E₆³A₂²); el giro intercambia dos bloques y los dos planos. No tiene la fuerza de más que obliga a los otros modelos a alejarse del punto exacto. Las partículas sin masa se han contado otra vez sin el programa principal y coinciden: 56 mensajeras y 302 de materia. En la mejor lectura el color es la suma de dos de las siete fuerzas y las tres familias son los tres «colores» de otra de ellas: el 3 no es una resta, es el tamaño de un grupo. De los cuatro tipos de término de tres campos que parecían permitidos, dos son cero exacto. El primer término de masa del top entre las tres familias da masas 1 : 1 : 0, así que un top pesado y solo tiene que venir de otras partículas del modelo. La red, el giro, el desplazamiento, la lectura y las cuatro dimensiones se eligen. Solo se ha mirado a fondo una lectura. Recontados los 47 conjuntos de campos que dejan las fuerzas correctas: con campos pequeños y números genéricos solo valen tres. Trece casos con campos grandes siguen sin decidir, porque ahí cuentan todos los términos."
+   "text": "Tres bloques E6 y dos planos (E₆³A₂²); el giro intercambia dos bloques y los dos planos. No tiene la fuerza de más que obliga a los otros modelos a alejarse del punto exacto. Las partículas sin masa se han contado otra vez sin el programa principal y coinciden: 56 mensajeras y 302 de materia. En la mejor lectura el color es la suma de dos de las siete fuerzas y las tres familias son los tres «colores» de otra de ellas: el 3 no es una resta, es el tamaño de un grupo. De los cuatro tipos de término de tres campos que parecían permitidos, dos son cero exacto. El primer término de masa del top entre las tres familias da masas 1 : 1 : 0, así que un top pesado y solo tiene que venir de otras partículas del modelo. La red, el giro, el desplazamiento, la lectura y las cuatro dimensiones se eligen. Solo se ha mirado a fondo una lectura. Recontados los 47 conjuntos de campos que dejan las fuerzas correctas: con campos pequeños y números genéricos solo valen tres. Trece casos con campos grandes siguen sin decidir, porque ahí cuentan todos los términos. Uno de sus planos internos cambia de tamaño sin tocar el Modelo Estándar, pero no puede crecer sin límite por esa vía; otras direcciones están sin mirar."
   },
   {
    "id": "su3exacto",
@@ -1612,7 +1673,7 @@
     "R8019"
    ],
    "reason": "Abierto: nada los empuja fuera del punto exacto, y 14 de los 107 llegan a las fuerzas del Modelo Estándar con tres familias, top permitido y equilibrio a grado 3 o 4.",
-   "text": "Se sospechaba que era imposible. La sospecha salía de mirar solo hipercargas que no rompen el grupo que rodea al color y a la fuerza débil. «Permitido» quiere decir que ninguna regla conocida prohíbe el término; su valor solo está calculado en T1, T2 y T3, y allí no es cero. La regla más fina se ha pasado a 13 de las 40 lecturas, y las 13 la cumplen. La lista es una cota inferior: en 20 modelos se cortó la búsqueda y no se han mirado hipercargas que rompan más. Otros cinco modelos se quedan en un grupo SU(5) que no se puede romper así. No se ha sorteado nada. Un programa, un autor."
+   "text": "«Rígidos» quiere decir que ningún campo sin carga cambia la forma interna; en T1, T2 y T3 los hay con carga oculta que sí. Se sospechaba que era imposible. La sospecha salía de mirar solo hipercargas que no rompen el grupo que rodea al color y a la fuerza débil. «Permitido» quiere decir que ninguna regla conocida prohíbe el término; su valor solo está calculado en T1, T2 y T3, y allí no es cero. La regla más fina se ha pasado a 13 de las 40 lecturas, y las 13 la cumplen. La lista es una cota inferior: en 20 modelos se cortó la búsqueda y no se han mirado hipercargas que rompan más. Otros cinco modelos se quedan en un grupo SU(5) que no se puede romper así. No se ha sorteado nada. Un programa, un autor."
   },
   {
    "id": "t1",
@@ -1633,10 +1694,12 @@
     "R8017",
     "agents/opus-5.5-high/reports/k-masses.md",
     "R8150",
-    "R8159"
+    "R8159",
+    "agents/opus-5.5-high/reports/origin-6.md",
+    "R8487"
    ],
    "reason": "En reserva desde el 27 de diciembre: su equilibrio es exacto, pero siete parejas de más no ganan masa de ninguna forma conocida en ese punto, y sus fuerzas se disparan antes de la escala de la cuerda. No está descartado.",
-   "text": "Red A₃⁸, número 8. Las fuerzas ocultas son SU(2) y SU(4). El número del top directo es exactamente la intensidad de la fuerza común, unos 0,7, por la mezcla del Higgs. En el equilibrio exacto quedan sin masa para siempre tres parejas de tipo electrón, cinco de dobletes además del Higgs, dos de tipo d y unas partículas con media carga eléctrica; también el up y el charm. Las fuerzas fallan por 6,7 con lo mínimo y por más con lo que sobra (límite 0,5). Hay otros conjuntos con una sola pareja de Higgs protegida y pocas parejas de más, con equilibrio hasta siete campos, pero no están resueltos. El contenido se ha obtenido por dos caminos; lo demás, un programa y un autor. La red, el desplazamiento, la hipercarga y los campos encendidos se eligen. Revisado junto a T3 con el mismo examen: al romperse la supersimetría pesarían otras parejas, pero cuatro de media carga, una de tipo d y dos de tipo electrón solo si se encienden campos que hoy están apagados. Eso sería otro punto, que nadie ha calculado."
+   "text": "Red A₃⁸, número 8. Las fuerzas ocultas son SU(2) y SU(4). Por una dirección que respeta el Modelo Estándar llega a un mundo de seis dimensiones. El número del top directo es exactamente la intensidad de la fuerza común, unos 0,7, por la mezcla del Higgs. En el equilibrio exacto quedan sin masa para siempre tres parejas de tipo electrón, cinco de dobletes además del Higgs, dos de tipo d y unas partículas con media carga eléctrica; también el up y el charm. Las fuerzas fallan por 6,7 con lo mínimo y por más con lo que sobra (límite 0,5). Hay otros conjuntos con una sola pareja de Higgs protegida y pocas parejas de más, con equilibrio hasta siete campos, pero no están resueltos. El contenido se ha obtenido por dos caminos; lo demás, un programa y un autor. La red, el desplazamiento, la hipercarga y los campos encendidos se eligen. Revisado junto a T3 con el mismo examen: al romperse la supersimetría pesarían otras parejas, pero cuatro de media carga, una de tipo d y dos de tipo electrón solo si se encienden campos que hoy están apagados. Eso sería otro punto, que nadie ha calculado."
   },
   {
    "id": "t2",
@@ -1655,10 +1718,12 @@
     "R8055-R8058",
     "agents/opus-5.5-high/reports/t0-top.md",
     "R8010",
-    "R8018"
+    "R8018",
+    "agents/opus-5.5-high/reports/origin-6.md",
+    "R8487"
    ],
    "reason": "En reserva: ninguna simetría de las miradas mantiene su equilibrio con términos largos, las fuerzas fallan por 3,8 o más, y le sobra siempre un fotón oculto. No está descartado.",
-   "text": "Red A₃⁸, número 8, con otro desplazamiento. Que solo uno de los tres quarks de tipo up sea pesado a primer orden no se había pedido, y es lo que se mide. El número de ese término está calculado y no es cero. Corrección: decíamos que se quedaba exactamente con el Modelo Estándar. Le sobra siempre una fuerza como la eléctrica, que solo sienten sus partículas de media carga; no choca por sí sola con lo medido. Los términos peligrosos para el protón aparecen con cuatro y seis campos. Las fuerzas encajarían con cuatro parejas d y cuatro dobletes neutros ligeros, que el modelo tiene, pero ninguna simetría mirada deja ligeros solo a esos. Puede volver si se calcula un número de siete campos, o con la búsqueda más amplia que ha servido en T3. Un programa, sin revisar."
+   "text": "Red A₃⁸, número 8, con otro desplazamiento. También está unido a un mundo de seis dimensiones. Que solo uno de los tres quarks de tipo up sea pesado a primer orden no se había pedido, y es lo que se mide. El número de ese término está calculado y no es cero. Corrección: decíamos que se quedaba exactamente con el Modelo Estándar. Le sobra siempre una fuerza como la eléctrica, que solo sienten sus partículas de media carga; no choca por sí sola con lo medido. Los términos peligrosos para el protón aparecen con cuatro y seis campos. Las fuerzas encajarían con cuatro parejas d y cuatro dobletes neutros ligeros, que el modelo tiene, pero ninguna simetría mirada deja ligeros solo a esos. Puede volver si se calcula un número de siete campos, o con la búsqueda más amplia que ha servido en T3. Un programa, sin revisar."
   },
   {
    "id": "t3",
@@ -1666,10 +1731,16 @@
    "type": "model",
    "state": "abierto",
    "certainty": "calculado con código",
-   "name": "T3: varios equilibrios exactos, sin ninguno que lo cumpla todo",
-   "cases": "k_Y = 5/3; varios equilibrios exactos; 992 términos de tres campos, todos calculados",
+   "name": "T3: varios equilibrios exactos, sin ninguno que lo cumpla todo, y unido a mundos de seis y ocho dimensiones",
+   "cases": "k_Y = 5/3; 16 605 conjuntos repasados; 992 términos de tres campos, todos calculados",
    "dates": "26–27 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/t3-screen.md",
+    "R8363",
+    "R8364",
+    "agents/opus-5.5-high/reports/origin-6.md",
+    "R8480",
+    "R8497",
     "agents/opus-5.5-high/reports/t3-proton.md",
     "R8200",
     "R8204-R8207",
@@ -1688,8 +1759,8 @@
     "R8010",
     "R8017"
    ],
-   "reason": "Abierto: tiene equilibrios que valen con términos de cualquier longitud. El mejor, S1, ha caído: el protón, el quark bottom y las fuerzas piden campos de tamaño distinto.",
-   "text": "Red A₄⁶, número 9, con la proporción habitual, sen²θ = 3/8 en la escala de la cuerda. Por dentro es un modelo de Pati y Salam. No le sobra ningún fotón oculto. Ninguna fuerza oculta puede encerrar todas las cargas fraccionarias (exacto). Donde mejor se acercan las fuerzas sin elegir nada, el punto A, el equilibrio se rompe. Corrección del 27 de diciembre: decíamos que las dos vías rápidas del protón que rompen el número bariónico eran cero; era un error de color en un programa, y están permitidas en casi todos sus puntos. Los 992 términos de tres campos están calculados: todos valen lo mismo, la fuerza común, y ninguno es cero por casualidad."
+   "reason": "Abierto: tiene equilibrios exactos, pero ninguno de los conjuntos guardados pasa todas las pruebas. Su espacio interno no está fijado, como creíamos: dos de sus planos pueden crecer.",
+   "text": "Red A₄⁶, número 9, con la proporción habitual, sen²θ = 3/8 en la escala de la cuerda. Por dentro es un modelo de Pati y Salam. No le sobra ningún fotón oculto. Ninguna fuerza oculta puede encerrar todas las cargas fraccionarias (exacto). Donde mejor se acercan las fuerzas sin elegir nada, el punto A, el equilibrio se rompe. Corrección del 27 de diciembre: decíamos que las dos vías rápidas del protón que rompen el número bariónico eran cero; era un error de color en un programa, y están permitidas en casi todos sus puntos. Los 992 términos de tres campos están calculados: todos valen lo mismo, la fuerza común, y ninguno es cero por casualidad. El mejor equilibrio, S1, cayó porque el protón, el bottom y las fuerzas piden campos de tamaño distinto; ese choque tiene una regla exacta y no alcanza a todo T3."
   },
   {
    "id": "t3x",
@@ -1706,10 +1777,12 @@
     "R8074",
     "R8079",
     "agents/opus-5.5-high/reports/t3-small.md",
-    "R8165"
+    "R8165",
+    "agents/opus-5.5-high/reports/origin-5.md",
+    "R8471"
    ],
    "reason": "Abierto: equilibrio probado con el Modelo Estándar y dos fuerzas ocultas, SU(5) y SU(3), que la materia conocida no siente. Le sobran decenas de partículas sin masa.",
-   "text": "La energía es cero por una simetría y quedan dos ecuaciones, resueltas y firmes frente a términos más largos si los campos son pequeños. Quedan sin masa las 40 parejas de media carga, cinco de tipo d y dos de dobletes además del Higgs; solo pueden pesar un quark up y un leptón. Decíamos que los términos peligrosos para el protón eran cero; corregido, dos de ellos están permitidos. No da las fuerzas. Se han mirado unos 230 de 597 tipos de conjunto: los otros 47 equilibrios exactos dejan fuerzas de más que sentirían quarks y leptones. Un programa. Desde el 27 de diciembre hay otros cinco equilibrios exactos con menos materia; el mejor es P34."
+   "text": "La energía es cero por una simetría y quedan dos ecuaciones, resueltas y firmes frente a términos más largos si los campos son pequeños. Quedan sin masa las 40 parejas de media carga, cinco de tipo d y dos de dobletes además del Higgs; solo pueden pesar un quark up y un leptón. Decíamos que los términos peligrosos para el protón eran cero; corregido, dos de ellos están permitidos. No da las fuerzas. Se han mirado unos 230 de 597 tipos de conjunto: los otros 47 equilibrios exactos dejan fuerzas de más que sentirían quarks y leptones. Un programa. Desde el 27 de diciembre hay otros cinco equilibrios exactos con menos materia; el mejor es P34. De sus 54 campos, 28 están en la clase que hace crecer un plano interno, así que su tamaño no está fijado."
   },
   {
    "id": "t3a",
@@ -1798,7 +1871,109 @@
     "R8164-R8166"
    ],
    "reason": "Apartado como universo, no como equilibrio: con campos grandes el protón se rompe; con campos pequeños el quark bottom se queda sin masa y las fuerzas no encajan.",
-   "text": "El equilibrio aguanta con los signos exactos de los términos de tres campos. Con campos de 0,12, los compañeros supersimétricos tendrían que pesar más de 2·10¹⁰ GeV. Con campos de 0,015 el protón está a salvo con compañeros de 3000 GeV, pero el acoplo del bottom baja de 10⁻¹³, y haría falta algo como 0,006; las fuerzas fallan por 7,5 o se disparan (lo mejor de todo el camino, 3,4; límite 0,5). La causa: la masa del bottom y el término que rompe el protón salen de la misma pieza. Los tamaños son una estimación: los números de cuatro campos o más no están calculados. Se retira el fallo de 0,01 con dos escalas, que ponía a mano masas que el equilibrio no da. Un programa."
+   "text": "El equilibrio aguanta con los signos exactos de los términos de tres campos. Con campos de 0,12, los compañeros supersimétricos tendrían que pesar más de 2·10¹⁰ GeV. Con campos de 0,015 el protón está a salvo con compañeros de 3000 GeV, pero el acoplo del bottom baja de 10⁻¹³, y haría falta algo como 0,006; las fuerzas fallan por 7,5 o se disparan (lo mejor de todo el camino, 3,4; límite 0,5). La causa: la masa del bottom y el término que rompe el protón salen de la misma pieza, y hay una regla exacta para eso. Los tamaños son una estimación: los números de cuatro campos o más no están calculados. Una de las vías del protón estaba exagerada para masas por debajo de 10¹³ GeV; corregida, la conclusión no cambia. Se retira el fallo de 0,01 con dos escalas, que ponía a mano masas que el equilibrio no da. Un programa."
+  },
+  {
+   "id": "t3puerta",
+   "parent": "t3",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "calculado con código",
+   "name": "La puerta de T3: dos planos internos que pueden crecer",
+   "cases": "hasta 6 y 8 dimensiones; 20 formas de llegar a 6",
+   "dates": "27 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/origin-6.md",
+    "R8480-R8486",
+    "R8490",
+    "R8496",
+    "R8497",
+    "agents/opus-5.5-high/reports/origin-5.md",
+    "R8468-R8472"
+   ],
+   "reason": "Resultado: con campos de carga oculta un plano crece sin límite y sale un mundo de seis dimensiones; con dos, de ocho. El Modelo Estándar sigue intacto y el equilibrio también.",
+   "text": "Corrige lo que decíamos: que la forma interna de T3 estaba fijada. Nada que se calcule término a término prefiere un tamaño, así que en T3 las cuatro dimensiones son una elección. En el límite de seis dimensiones hay una familia en todo el plano y dos pegadas a puntos fijos, y las cuentas de anomalías cuadran en cada punto. El tres depende de cómo se cierra el plano. En ocho dimensiones no queda ninguna familia. Dos programas de la misma línea con los mismos datos de entrada; faltan los efectos de las fuerzas ocultas intensas. La lista de límites es un muestreo."
+  },
+  {
+   "id": "t3familia",
+   "parent": "t3puerta",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Una familia distinta de las otras dos",
+   "cases": "un solo antiquark up con acoplo directo",
+   "dates": "27 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/origin-6.md",
+    "R8491-R8495"
+   ],
+   "reason": "Resultado: solo el antiquark up que vive en todo el plano se acopla al Higgs con tres campos. Es un patrón parecido al del quark top, sin ninguna cifra.",
+   "text": "Con campos solo del interior, la tercera familia no se mezclaría con las otras o un quark up no tendría masa. La mezcla pide un número impar de campos en puntos fijos. El tamaño del plano no explica cuánto pesa el top ni la energía a la que se juntan las fuerzas: con fuerzas poco intensas solo puede medir unas pocas veces la cuerda (estimación)."
+  },
+  {
+   "id": "t3regla",
+   "parent": "t3",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "demostrado",
+   "name": "La regla que une el bottom con una vía del protón en T3",
+   "cases": "dos maneras de dar masa directa al bottom",
+   "dates": "27 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/t3-screen.md",
+    "R8360-R8362"
+   ],
+   "reason": "Resultado: en una de las dos maneras, el bottom trae siempre una interacción peligrosa de la misma fuerza; en la otra no. El choque de S1 no condena a todo T3.",
+   "text": "Encender un campo más reduce la interacción peligrosa sin quitarla del todo. La segunda manera tiene otro problema: en los 45 conjuntos guardados que la permiten, el top y el bottom salen de parejas distintas, y en la naturaleza van juntos. Leído de la lista completa de términos de tres campos. Un programa."
+  },
+  {
+   "id": "t3criba",
+   "parent": "t3",
+   "type": "class",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "Los conjuntos guardados de T3, pasados por todas las pruebas",
+   "cases": "16 605 conjuntos; 129 pasan por reglas; ninguno al calcular",
+   "dates": "27 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/t3-screen.md",
+    "R8363",
+    "R8364"
+   ],
+   "reason": "Apartados: ninguno junta el top y el bottom directos en la misma familia, el equilibrio y un protón sin vías directas.",
+   "text": "De los 129 que pasan por reglas, 18 pierden el equilibrio, 48 dejan el bottom en cero, 18 lo salvan solo con una igualdad puesta a mano y 45 tienen el top y el bottom en parejas distintas. Es la lista de lo que se había buscado antes, no todo T3."
+  },
+  {
+   "id": "t3gh1",
+   "parent": "t3criba",
+   "type": "vacuum",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "GH1 de T3: sin quarks ni electrones de más, pero sin cerrar",
+   "cases": "71 campos; 23 condiciones firmes de 34; 14 conjuntos parecidos",
+   "dates": "27 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/t3-screen.md",
+    "R8367"
+   ],
+   "reason": "Abierto: es el punto más limpio de T3, pero no es un equilibrio probado y el protón pide compañeros por encima de 1,5·10¹³ GeV.",
+   "text": "Solo se ha resuelto con términos de hasta siete campos, y con números supuestos desde cuatro. No le sobra ninguna pareja de tipo up, down ni electrón. El bottom sale casi sin masa y las fuerzas fallan por 2,2 en el mejor caso (límite 0,5). Falta saber si una simetría puede quitar una de las vías del protón en los 14 conjuntos parecidos; se decide con números enteros."
+  },
+  {
+   "id": "t3gbge",
+   "parent": "t3criba",
+   "type": "vacuum",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "GB1 y GE1 de T3: el protón o el bottom, no los dos",
+   "cases": "64 y 55 campos; 23 de 33 y 13 de 28 condiciones firmes",
+   "dates": "27 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/t3-screen.md",
+    "R8365"
+   ],
+   "reason": "Apartados: esquivan la regla del bottom, pero la masa que salva al protón deja al bottom casi sin la suya. No son equilibrios probados.",
+   "text": "A los dos les sobran dos parejas de tipo down que solo pesan al romperse la supersimetría. Si esa masa es grande, el bottom baja a 0,03 o a 0,002; si es pequeña, el protón se rompe demasiado deprisa. Las fuerzas fallan por 2,1 y 2,8 en el mejor caso (límite 0,5). Resueltos con términos de hasta siete campos y números supuestos desde cuatro."
   },
   {
    "id": "mediascargas",
@@ -10607,6 +10782,8 @@
     "R7200",
     "agents/opus-5.5-high/reports/m1-exact.md",
     "R8170-R8179",
+    "agents/opus-5.5-high/reports/origin-6.md",
+    "R8489",
     "agents/opus-5.5-high/reports/m4-exact.md",
     "R8146",
     "agents/opus-5.5-high/reports/m1-m4-lists.md",
@@ -10664,7 +10841,7 @@
     "R6895-R6897"
    ],
    "reason": "Candidato: con 35 campos encendidos hay equilibrio en todos los sorteos, un Higgs ligero sin ajustar y ninguna partícula de más; no da las fuerzas ni los neutrinos. Otro equilibrio, con los números verdaderos hasta cinco campos, reproduce 11 de 13 con 5 elegidos en el 5 o el 15 % de los sorteos.",
-   "text": "Código 551D40AD725A. Partículas de más: 1 Q, 8 d, 5 L, 2 e, 1 octete de color, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 55 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Se apartó porque ninguna fuerza oculta suya explica la rotura de la supersimetría; eso es una suposición nuestra, no un fallo medido. Era el mejor caso para romper la supersimetría con una fuerza oculta. Con campos pequeños la constante que haría falta es exactamente cero y siempre queda algún par sin masa; cuando no es cero, los campos valen más que la escala de la cuerda. No es una imposibilidad: dos de sus seis clases están sin andar. Su vacío de grado 6 era de unas ecuaciones con todos los números sorteados; el que cuenta ahora es de grado 7, con los números verdaderos de tres y cuatro campos. Una simetría exacta con una pareja de quarks ligera prohíbe en él la masa del Higgs, pero esa misma simetría anula la constante. Corrección del 26 de diciembre: de los diez números de cinco campos, calculados por primera vez, uno sale cero dentro del error, y con él una condición de equilibrio se queda con un solo término. Sin sortear nada se sabe que 76 de 1045 números son cero exactos, que solo sobrevive la paridad de materia, que las jerarquías de masas salen de la estructura y que el octete y el triplete débil reciben masa de los mismos 106 términos, por lo que esa rama no une las fuerzas sin elegir dos masas. No hay ninguna obstrucción exacta del modelo. La subida a grado 10, con ecuaciones sorteadas, da 6 de 13. Rehecho el 26 de diciembre: el punto antiguo no es un equilibrio. El nuevo tiene 34 campos encendidos y deja sin romper una fuerza oculta que ninguna partícula conocida siente; con ella quedan cuatro neutrinos pesados sin masa a todo orden (pregunta abierta, no defecto). El electrón no tiene masa a este orden. Octete y triplete débil llevan el mismo número delante de su masa, así que pesan igual. A grado 8 hay un equilibrio certificado cercano (8 de 13); a grado 9 no se ha encontrado. Sus cargas vienen de dos parejas de planos intercambiados; sus cuatro dimensiones se eligen, no se derivan. Hasta grado 7 las condiciones no se contradicen: un punto las pasa casi todas, pero solo con los números para los que se buscó. Una búsqueda con todo en el objetivo dio 32 equilibrios certificados y ninguno lo cumple todo. La masa del Higgs y la unión de las fuerzas tiran en sentidos contrarios, sin que sea una prohibición. No existe en él un equilibrio que se anule término a término a todo orden con todas las parejas pesadas (búsqueda completa con código). Otros equilibrios suyos no llevan ninguna masa a mano: uno une las fuerzas (8 de 13 con 3 elegidos) y otro acierta 9 o 10 con 3. El neutrino falla en todos. Sube a candidato el 27 de diciembre con el mismo criterio que M12: equilibrio resuelto y materia sin nada de más en el mismo punto. Desde ese mismo día lo sostiene un conjunto de 35 campos donde los términos largos pesan poco. En lo mirado, la cuerda nunca da masa a las tres familias cuando el Higgs puede pesar."
+   "text": "Código 551D40AD725A. Partículas de más: 1 Q, 8 d, 5 L, 2 e, 1 octete de color, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 55 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Se apartó porque ninguna fuerza oculta suya explica la rotura de la supersimetría; eso es una suposición nuestra, no un fallo medido. Era el mejor caso para romper la supersimetría con una fuerza oculta. Con campos pequeños la constante que haría falta es exactamente cero y siempre queda algún par sin masa; cuando no es cero, los campos valen más que la escala de la cuerda. No es una imposibilidad: dos de sus seis clases están sin andar. Su vacío de grado 6 era de unas ecuaciones con todos los números sorteados; el que cuenta ahora es de grado 7, con los números verdaderos de tres y cuatro campos. Una simetría exacta con una pareja de quarks ligera prohíbe en él la masa del Higgs, pero esa misma simetría anula la constante. Corrección del 26 de diciembre: de los diez números de cinco campos, calculados por primera vez, uno sale cero dentro del error, y con él una condición de equilibrio se queda con un solo término. Sin sortear nada se sabe que 76 de 1045 números son cero exactos, que solo sobrevive la paridad de materia, que las jerarquías de masas salen de la estructura y que el octete y el triplete débil reciben masa de los mismos 106 términos, por lo que esa rama no une las fuerzas sin elegir dos masas. No hay ninguna obstrucción exacta del modelo. La subida a grado 10, con ecuaciones sorteadas, da 6 de 13. Rehecho el 26 de diciembre: el punto antiguo no es un equilibrio. El nuevo tiene 34 campos encendidos y deja sin romper una fuerza oculta que ninguna partícula conocida siente; con ella quedan cuatro neutrinos pesados sin masa a todo orden (pregunta abierta, no defecto). El electrón no tiene masa a este orden. Octete y triplete débil llevan el mismo número delante de su masa, así que pesan igual. A grado 8 hay un equilibrio certificado cercano (8 de 13); a grado 9 no se ha encontrado. Sus cargas vienen de dos parejas de planos intercambiados; sus cuatro dimensiones se eligen, no se derivan. Hasta grado 7 las condiciones no se contradicen: un punto las pasa casi todas, pero solo con los números para los que se buscó. Una búsqueda con todo en el objetivo dio 32 equilibrios certificados y ninguno lo cumple todo. La masa del Higgs y la unión de las fuerzas tiran en sentidos contrarios, sin que sea una prohibición. No existe en él un equilibrio que se anule término a término a todo orden con todas las parejas pesadas (búsqueda completa con código). Otros equilibrios suyos no llevan ninguna masa a mano: uno une las fuerzas (8 de 13 con 3 elegidos) y otro acierta 9 o 10 con 3. El neutrino falla en todos. No se sabe si sus planos internos pueden crecer, como los de T3: queda una dirección por leer. Sube a candidato el 27 de diciembre con el mismo criterio que M12: equilibrio resuelto y materia sin nada de más en el mismo punto. Desde ese mismo día lo sostiene un conjunto de 35 campos donde los términos largos pesan poco. En lo mirado, la cuerda nunca da masa a las tres familias cuando el Higgs puede pesar."
   },
   {
    "id": "x5AFAC9",
@@ -17618,6 +17795,66 @@
    "a": "t3seguros",
    "b": "t3s1",
    "label": "la salida que se busca"
+  },
+  {
+   "a": "d4tope",
+   "b": "d4quarks",
+   "label": "con el tope, los quarks dejan solo cuatro"
+  },
+  {
+   "a": "d4meca",
+   "b": "su3siete",
+   "label": "llega al Modelo Estándar sin el empujón"
+  },
+  {
+   "a": "d4copia",
+   "b": "d4giro",
+   "label": "la misma cuenta de planos"
+  },
+  {
+   "a": "t3puerta",
+   "b": "d4tope",
+   "label": "en T3 el cuatro es una elección"
+  },
+  {
+   "a": "t3puerta",
+   "b": "t3x",
+   "label": "más de la mitad de sus campos abren el plano"
+  },
+  {
+   "a": "t3puerta",
+   "b": "t1",
+   "label": "también llega a seis dimensiones"
+  },
+  {
+   "a": "t3puerta",
+   "b": "t2",
+   "label": "también llega a seis dimensiones"
+  },
+  {
+   "a": "t3puerta",
+   "b": "x551D40",
+   "label": "la misma pregunta, sin responder"
+  },
+  {
+   "a": "t3puerta",
+   "b": "nfamilias",
+   "label": "el tres depende de cómo se cierra el plano"
+  },
+  {
+   "a": "t3regla",
+   "b": "t3s1",
+   "label": "explica por qué cayó"
+  },
+  {
+   "a": "t3regla",
+   "b": "t3gbge",
+   "label": "la esquivan"
+  },
+  {
+   "a": "t3criba",
+   "b": "t3seguros",
+   "label": "incluye parte de esos conjuntos"
   }
  ]
 }

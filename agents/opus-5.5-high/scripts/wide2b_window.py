@@ -19,6 +19,7 @@ import numpy as np
 from scipy.optimize import linprog
 
 GRID = np.arange(4, 26.1, 0.5)
+LAM = np.array([2, 3, -3])  # orthogonal to k = (2, 2, 10/3): the combination of the three forces that does not see the string coupling
 
 
 def miss(pairs, low=0.01, ms=(1e3, 1e4)):
@@ -39,13 +40,26 @@ def miss(pairs, low=0.01, ms=(1e3, 1e4)):
     return best
 
 
+def units(pairs):
+    """S = sum of n max(0, LAM.b)/6: 2 for each Q pair, 1 for an octet, a weak triplet or a (6, 1, -1/3) pair, 0 for d and L, nothing for u, e and pairs with large charge.
+    LAM.(three equations): 8 miss >= C - 6 S ln(M_s/m)/(2 pi), m the geometric mean of the helpers and C = 22.2 at m_S = 1 TeV and x = 10 (see need(); it falls by 0.3 for each unit of x near there)."""
+    return sum(n * max(0.0, float(LAM @ rt.db(t))) / 6 for t, n in pairs.items())
+
+
+def need(x, ms=1e3, goal=0.5):
+    """(C, S log10(M_s/m) needed for the miss `goal`) at this x."""
+    big = 5.27e17 * sqrt(4 * pi / x)
+    c = float(LAM @ (rt.INV - rt.SM * log(big / rt.MZ) / 2 / pi - rt.SUSY * log(big / ms) / 2 / pi))
+    return c, (c - 8 * goal) * 2 * pi / 6 / log(10)
+
+
 def content(text):
     return {tuple(int(v) for v in k.split(",")): int(n) for k, n in (z.split(":") for z in text.split())}
 
 
 def row(pairs):
     a, b = miss(pairs), miss(pairs, ms=(1e3, 1e12))
-    return {"miss, m_S 1 to 10 TeV": round(a[0], 3), "miss, m_S 1 TeV to 1e12 GeV": round(b[0], 3), "x": b[1], "m_S": b[2], "log10(M_s/m), mean by type": b[3]}
+    return {"S": round(units(pairs), 2), "miss, m_S 1 to 10 TeV": round(a[0], 3), "miss, m_S 1 TeV to 1e12 GeV": round(b[0], 3), "x": b[1], "m_S": b[2], "log10(M_s/m), mean by type": b[3]}
 
 
 def table(path, out=None):
@@ -55,7 +69,7 @@ def table(path, out=None):
         Path(out).write_text("{" + ",\n".join(json.dumps(k) + ": " + json.dumps(v) for k, v in res.items()) + "}\n", encoding="utf8")
 
 
-def known(path):
+def known(path, out=None):
     name = {v: k for k, v in rt.NAME.items()}
     d = json.loads(Path(path).read_text(encoding="utf8"))
     res = {}
@@ -63,11 +77,14 @@ def known(path):
         p = {name.get(t) or tuple(int(v) for v in t.strip("()").split(",")): n for t, n in r["forces"]["pairs"].items()}
         res[k] = {"P": r["forces"]["P"], **row(p)}
     show(res)
+    if out:
+        Path(out).write_text("{" + ",\n".join(json.dumps(k) + ": " + json.dumps(v) for k, v in res.items()) + "}\n", encoding="utf8")
 
 
 def show(res):
     a, b = "miss, m_S 1 to 10 TeV", "miss, m_S 1 TeV to 1e12 GeV"
     print("entries", len(res), "| miss <= 0.5 with m_S to 10 TeV:", sum(r[a] <= 0.5 for r in res.values()), "| to 1e12 GeV:", sum(r[b] <= 0.5 for r in res.values()), "| m_S scale of those:", sorted(Counter(round(log(r["m_S"], 10)) for r in res.values() if r[b] <= 0.5).items()))
+    print("S: entries, of them with miss <= 0.5:", {s: (n, sum(r["S"] == s and r[a] <= 0.5 for r in res.values())) for s, n in sorted(Counter(r["S"] for r in res.values()).items())})
     for k, r in sorted(res.items(), key=lambda z: (z[1][a], z[1][b])):
         if r[b] <= 0.5:
             print("  ", k, "P", r["P"], r.get("kind", ""), r[a], r[b], r["x"], r["m_S"], r["log10(M_s/m), mean by type"])

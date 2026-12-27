@@ -1,0 +1,436 @@
+{
+"note": "Superpartner scale m_S from the Higgs and top masses, for each tan(beta) (task high-scale, question 1).\n\nBelow m_S only the Standard Model: two loops for the three forces, the top Yukawa and the quartic, starting values of 1307.3536 at M_t (e6_high_scale.sm_rhs, standard).\nAt m_S, normalisation V = lambda |H|^4 (half of the one of 1407.4081):  lambda = (g2^2 + 3/5 g1^2) cos^2(2 beta) / 8 + half of the one-loop thresholds of 1407.4081 (scheme change, second Higgs, higgsinos and gauginos),\nall superpartners at m_S, stop mixing X = (A_t - mu cot beta)^2 / m^2 between 0 and 6 (6 gives the largest lambda).\nInputs opened in the PDG 2026: M_t = 172.60 +- 0.27 (direct), M_h = 125.13 +- 0.11, alpha_s = 0.1180 +- 0.0009.\nRun: python FILE OUT.json\n",
+"controls": {
+"couplings at the Planck mass (g1, g2, g3, y_t, lambda), here and 1307.3536": [
+[
+0.6153,
+0.5054,
+0.4873,
+0.3831,
+-0.0151
+],
+[
+0.6154,
+0.5055,
+0.4873,
+0.3825,
+-0.0143
+]
+],
+"lambda = 0 with the inputs of 1307.3536: log10, here and there (Lambda_V = 9.5, times 2)": [
+9.68,
+9.8
+],
+"largest m_S, degenerate masses, central values: here (tan beta 1) and 1407.4081": [
+13000000000.0,
+20000000000.0
+]
+},
+"lambda = 0 today, one sigma": {
+"central": 25000000000.0,
+"M_t": [
+11000000000.0,
+64000000000.0
+],
+"alpha_s": [
+79000000000.0,
+9700000000.0
+],
+"M_h": [
+31000000000.0,
+21000000000.0
+]
+},
+"m_S by tan beta": [
+{
+"tan beta": 1,
+"central": 90000000000.0,
+"tree boundary": 25000000000.0,
+"largest mixing": 7000000000.0,
+"one sigma, no mixing": [
+20000000000.0,
+520000000000.0
+],
+"one sigma and mixing": [
+1600000000.0,
+520000000000.0
+],
+"two sigma and mixing": [
+450000000.0,
+4600000000000.0
+]
+},
+{
+"tan beta": 1.1,
+"central": 64000000000.0,
+"tree boundary": 19000000000.0,
+"largest mixing": 5700000000.0,
+"one sigma, no mixing": [
+16000000000.0,
+340000000000.0
+],
+"one sigma and mixing": [
+1400000000.0,
+340000000000.0
+],
+"two sigma and mixing": [
+410000000.0,
+2700000000000.0
+]
+},
+{
+"tan beta": 1.2,
+"central": 29000000000.0,
+"tree boundary": 9100000000.0,
+"largest mixing": 3000000000.0,
+"one sigma, no mixing": [
+8000000000.0,
+130000000000.0
+],
+"one sigma and mixing": [
+820000000.0,
+130000000000.0
+],
+"two sigma and mixing": [
+270000000.0,
+750000000000.0
+]
+},
+{
+"tan beta": 1.3,
+"central": 10000000000.0,
+"tree boundary": 3600000000.0,
+"largest mixing": 1200000000.0,
+"one sigma, no mixing": [
+3300000000.0,
+36000000000.0
+],
+"one sigma and mixing": [
+390000000.0,
+36000000000.0
+],
+"two sigma and mixing": [
+140000000.0,
+160000000000.0
+]
+},
+{
+"tan beta": 1.5,
+"central": 1100000000.0,
+"tree boundary": 490000000.0,
+"largest mixing": 160000000.0,
+"one sigma, no mixing": [
+490000000.0,
+2900000000.0
+],
+"one sigma and mixing": [
+71000000.0,
+2900000000.0
+],
+"two sigma and mixing": [
+33000000.0,
+8100000000.0
+]
+},
+{
+"tan beta": 1.75,
+"central": 110000000.0,
+"tree boundary": 56000000.0,
+"largest mixing": 18000000.0,
+"one sigma, no mixing": [
+61000000.0,
+210000000.0
+],
+"one sigma and mixing": [
+10000000.0,
+210000000.0
+],
+"two sigma and mixing": [
+5800000.0,
+430000000.0
+]
+},
+{
+"tan beta": 2,
+"central": 19000000.0,
+"tree boundary": 10000000.0,
+"largest mixing": 3300000.0,
+"one sigma, no mixing": [
+12000000.0,
+30000000.0
+],
+"one sigma and mixing": [
+2100000.0,
+30000000.0
+],
+"two sigma and mixing": [
+1400000.0,
+51000000.0
+]
+},
+{
+"tan beta": 2.5,
+"central": 1800000.0,
+"tree boundary": 1200000.0,
+"largest mixing": 330000.0,
+"one sigma, no mixing": [
+1300000.0,
+2500000.0
+],
+"one sigma and mixing": [
+240000.0,
+2500000.0
+],
+"two sigma and mixing": [
+180000.0,
+3400000.0
+]
+},
+{
+"tan beta": 3,
+"central": 460000.0,
+"tree boundary": 320000.0,
+"largest mixing": 83000.0,
+"one sigma, no mixing": [
+360000.0,
+580000.0
+],
+"one sigma and mixing": [
+66000.0,
+580000.0
+],
+"two sigma and mixing": [
+54000.0,
+740000.0
+]
+},
+{
+"tan beta": 4,
+"central": 110000.0,
+"tree boundary": 82000.0,
+"largest mixing": 20000.0,
+"one sigma, no mixing": [
+94000.0,
+130000.0
+],
+"one sigma and mixing": [
+17000.0,
+130000.0
+],
+"two sigma and mixing": [
+14000.0,
+160000.0
+]
+},
+{
+"tan beta": 5,
+"central": 56000.0,
+"tree boundary": 43000.0,
+"largest mixing": 9700.0,
+"one sigma, no mixing": [
+49000.0,
+65000.0
+],
+"one sigma and mixing": [
+8500.0,
+65000.0
+],
+"two sigma and mixing": [
+7500.0,
+75000.0
+]
+},
+{
+"tan beta": 10,
+"central": 22000.0,
+"tree boundary": 18000.0,
+"largest mixing": 3700.0,
+"one sigma, no mixing": [
+20000.0,
+25000.0
+],
+"one sigma and mixing": [
+3400.0,
+25000.0
+],
+"two sigma and mixing": [
+3000.0,
+28000.0
+]
+},
+{
+"tan beta": 50,
+"central": 16000.0,
+"tree boundary": 14000.0,
+"largest mixing": 2700.0,
+"one sigma, no mixing": [
+15000.0,
+18000.0
+],
+"one sigma and mixing": [
+2400.0,
+18000.0
+],
+"two sigma and mixing": [
+2200.0,
+20000.0
+]
+}
+],
+"tan beta by m_S, one sigma and mixing; two sigma and mixing": {
+"1e5": [
+[
+2.888934054151391,
+4.300453329905365
+],
+[
+2.888934054151391,
+4.300453329905365
+]
+],
+"1e5.5": [
+[
+2.5301450809791195,
+3.298601345819215
+],
+[
+2.3678234808601193,
+3.298601345819215
+]
+],
+"1e6": [
+[
+2.2159156321355638,
+2.7035943272584753
+],
+[
+2.0737534399984403,
+2.7035943272584753
+]
+],
+"1e6.5": [
+[
+1.940711671301697,
+2.3678234808601193
+],
+[
+1.940711671301697,
+2.3678234808601193
+]
+],
+"1e7": [
+[
+1.8162052047660295,
+2.0737534399984403
+],
+[
+1.6996864576007513,
+2.2159156321355638
+]
+],
+"1e7.5": [
+[
+1.6996864576007513,
+1.940711671301697
+],
+[
+1.5906429772199415,
+1.940711671301697
+]
+],
+"1e8": [
+[
+1.4885951874621803,
+1.8162052047660295
+],
+[
+1.3930942794016838,
+1.8162052047660295
+]
+],
+"1e8.5": [
+[
+1.3930942794016838,
+1.6996864576007513
+],
+[
+1.2200799922391075,
+1.6996864576007513
+]
+],
+"1e9": [
+[
+1.2200799922391075,
+1.5906429772199415
+],
+[
+1.0,
+1.5906429772199415
+]
+],
+"1e9.5": [
+[
+1.0,
+1.4885951874621803
+],
+[
+1.0,
+1.4885951874621803
+]
+],
+"1e10": [
+[
+1.0,
+1.3930942794016838
+],
+[
+1.0,
+1.3930942794016838
+]
+],
+"1e10.5": [
+[
+1.0,
+1.3037202374745709
+],
+[
+1.0,
+1.3930942794016838
+]
+],
+"1e11": [
+[
+1.0,
+1.1418056916457242
+],
+[
+1.0,
+1.3037202374745709
+]
+],
+"1e11.5": [
+[
+1.0,
+1.0685530832138028
+],
+[
+1.0,
+1.2200799922391075
+]
+],
+"1e12": [
+null,
+[
+1.0,
+1.1418056916457242
+]
+],
+"1e12.5": [
+null,
+[
+1.0,
+1.0685530832138028
+]
+]
+}
+}

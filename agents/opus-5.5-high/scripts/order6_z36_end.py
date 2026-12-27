@@ -13,7 +13,6 @@ import order6_close as K
 import order6_full as f
 import order6_more as M
 
-vis, vecs, hid, ok, net = pickle.load(open("/tmp/order6/z36net.pkl", "rb"))
 T = K.T
 
 
@@ -35,6 +34,7 @@ def prep(w, I, c, S, Y6, den):
 
 
 if __name__ == "__main__":
+    vis, vecs, hid, ok, net = pickle.load(open("/tmp/order6/z36net.pkl", "rb"))
     C = Counter()
     res = []
     t0 = time.time()

@@ -1,8 +1,73 @@
-﻿# El caso 20 de la clase A₂³, a fondo
+# El caso 20 de la clase A₂³: cierre
 
-`opus-5.5-high`, tarea wide-20, 2026-12-25. En curso. Partida: `model/opus-5.5-high` @ a8e802a4 y herramientas de `local-wide-2` @ a37630a9 (no se copian aquí). IDs R7400 a R7409, propuestos.
+`opus-5.5-high`, tarea wide-20, 2026-12-25 y 2026-12-27. **Cerrada antes de tiempo** por el cambio de prioridades del 27 de diciembre: la muestra se paró a los 26 minutos de los 75 previstos. IDs R7876 a R7885, solo propuestas.
 
-# Criterio de aceptación, escrito antes de calcular
+Palabras que se usan. *Pareja de más*: un par de partículas con cargas opuestas que el Modelo Estándar no tiene. *Ventana de fuerzas*: a un lazo y sin umbrales, las tres fuerzas encajan con un fallo de 0,5 o menos en 1/α si cada pareja de más pesa entre 0,01 y 1 veces la escala de cuerda. *S*: cuenta de las parejas que ayudan a las fuerzas (2 por cada Q, 1 por octeto, triplete débil o sextete de carga 1/3). *Z₃ protectora*: simetría de orden 3 que quita los términos peligrosos del protón. *D = 0*: una de las dos condiciones de un vacío supersimétrico; la otra, F = 0, no se mira aquí.
+
+## Resultado
+
+1. **Hay un modelo que reúne lo que ninguno de los 239 anteriores reunía.** En C20-D627C772 coinciden, con el quark top y con D = 0, una Z₃ que protege el protón y la ventana de fuerzas (fallo 0,23). El grupo del Modelo Estándar es además un factor aparte, así que no tiene los vectores con hipercarga que estropean la Z₃ en M11. Tiene 18 parejas de más y tres N netos. Un segundo programa da los mismos 235 estados. *Numérico.*
+2. **Por tanto, «ventana de fuerzas» y «Z₃ protectora» no se excluyen.** La separación vista en el informe wide2b (R7890) era una propiedad de aquellas listas, no una regla. *Numérico, por contraejemplo.*
+3. Un segundo modelo, C20-463D9208, también tiene la Z₃, el top y la ventana (20 parejas, fallo 0,0). Ahí el Modelo Estándar está dentro de un grupo mayor, y falta la comprobación que tumbó la Z₃ de M11. *Numérico.*
+4. **El caso 20 es fértil.** De 233 modelos probados con el cálculo exacto, 138 están en la ventana y 66 tienen además el top y D = 0. De los 66, 61 admiten una paridad de materia con todo ello. *Numérico.*
+5. **No mejora en número de parejas.** El modelo con menos parejas y todo lo anterior es C20-F50DD0B9, con 16. En las otras listas los hay con 13. *Numérico, sobre una muestra pequeña.*
+
+## C20-D627C772
+
+| propiedad | valor |
+|---|---|
+| parejas de más | 18: e 5, d 6, L 4, Q 2, octeto 1 |
+| S y fallo de fuerzas | 5 y 0,234 |
+| grupo oculto no abeliano | SU(2)₂ y factores U(1); Modelo Estándar aparte, niveles (2, 2, 10/3) |
+| Yukawa del top | cúbico; y_t/g = 1,12; un solo H_u de rango 1 |
+| Z₃ protectora | B + L − 2Y, un carácter, N neto +3, D = 0 (prueba con una componente por campo) y el mismo carácter permite el top y un bottom cúbico |
+| paridades de materia con D = 0 y top | 6 |
+| segundo motor | se sostiene, 0 estados de diferencia |
+
+Esa Z₃ permite masa para todas las parejas. No dice de qué tamaño son: eso depende del vacío. **Falta F = 0**, y falta ver si las masas que salen caen en la ventana.
+
+## Qué se recorrió
+
+- 830 000 combinaciones al azar, uniformes entre las que tienen marco, con semilla 27. El 5,6 % da tres familias, igual que en la muestra antigua.
+- Se guardaron los 12 992 modelos con S ≥ 5, que reúnen 9 896 contenidos distintos. De ellos, 7 840 salieron una sola vez. Eso significa que **cerca del 60 % de los modelos de esta clase tienen un contenido que la muestra no ha visto** (estimación de Good–Turing). La lista está lejos de ser completa.
+- La prueba exacta cubrió 233 de los 2 405 modelos elegidos, por orden de parejas. Llegó a 20 parejas y se paró a los 7 minutos.
+- La cuenta S del índice coincide con la exacta en 216 de 233. En los otros 17 la exacta es mayor en 2.
+
+## Controles
+
+- El índice nuevo en C++ da las mismas cargas netas que el de Python en 14 modelos publicados del caso 20 y 8 del caso 13. Con y sin el filtro de quarks da la misma lista.
+- El segundo motor se pasó a 7 modelos: los cinco de menos parejas, C20-D627C772 y C20-463D9208. Los siete se sostienen, y en los siete hay un punto exacto con D = 0.
+
+## Límites
+
+- Los nombres C20-… señalan un modelo, no una clase: dos nombres pueden ser el mismo.
+- La ventana es a un lazo, sin umbrales, y es una cota: dice que hay masas que servirían, no que el vacío las dé.
+- No se ha mirado el top, las fuerzas y la Z₃ en los 2 172 modelos que quedaron sin prueba exacta, ni ninguno con S < 5 según el índice.
+- Un autor, sin revisar.
+- `wide20_build.py` compilaba el índice antiguo en C#. Aquí no hay compilador de C#, así que no se ha usado.
+
+## Propuestas para el registro
+
+- **R7876** (numerical): *C20-D627C772 (A2^3, case 20) has at one symmetry character with D = 0 a proton-protecting Z3 (B + L - 2Y, net N = 3), the cubic top and mass terms for all 18 extra pairs, and its forces fit within 0.23 with every pair between 0.01 and 1 of the string scale; the Standard Model is a separate factor.*
+- **R7877** (numerical): *The forces window and a proton-protecting Z3 with top and D = 0 are compatible in the A2^3 class; the separation seen in 239 earlier entries is not a rule.*
+- **R7878** (numerical): *In a random sample of case 20, 138 of 233 exactly tested models with S at least 5 lie in the forces window, 66 with top and D = 0, 61 of them with a matter parity.*
+- **R7879** (numerical): *The sample is far from complete: about 60 % of the case-20 models with S at least 5 have a content not seen.*
+
+R7880 a R7885 quedan libres.
+
+## Siguiente paso exacto
+
+En C20-D627C772, con su Z₃ exacta: buscar el conjunto completo de masas con `protected_f.py` y después F = D = 0. Si se llega, leer las masas y ver si caen en la ventana. Es la referencia natural para el puesto de viabilidad conjunta.
+
+## Cómo repetirlo
+
+`scripts/wide20_index.cpp` (muestra; modo `draw`, semilla 27), `scripts/wide20_exact.py` (prueba exacta), `scripts/a2cubed_filters_all.py` a través de `wide2_filters_run.py` (simetrías) y `wide2b_spectrum.py` (segundo motor). Datos: `data/wide20.json` (los 66), `wide20_exact.jsonl` (los 233) y `wide20_d627_filters.json`.
+
+---
+
+# Anexo: los criterios, escritos antes de calcular
+
+## Criterio de aceptación, escrito antes de calcular
 
 Pregunta: ¿qué modelos de tres familias tiene el caso 20 (7 476 379 clases) y hay alguno mejor que E7640B694C90 y FB6C0481D80E (Modelo Estándar aparte, 13 pares extra, m = 0) o que E62FC0CF2572 (dentro de un grupo mayor, 12 pares, m = 1)?
 
@@ -20,7 +85,7 @@ Antes de escribirlo solo se leyeron los registros de wide-2: en una muestra suya
 
 Memoria: 190 MB como mucho (el programa se para solo).
 
-# Criterio corregido el 27 de diciembre de 2026, antes de recorrer nada
+## Criterio corregido el 27 de diciembre de 2026, antes de recorrer nada
 
 Lo escribe otra sesión de la misma línea. Antes solo se habían visto dos muestras de control de 2000 modelos (la semilla 1, que no entra en el recorrido).
 

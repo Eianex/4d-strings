@@ -100,7 +100,7 @@ def main(labels, hidden, orbit, degree, seed, starts, out, bound, floor, nm, ny,
     print(key, orbit, "vevs", n, "equations", f.p.ne, "of", len(x["class t"]), "terms", len(f.p.k), f"{time.time() - t0:.0f} s", flush=True)
     for s in range(int(first), int(first) + int(starts)):
         rng = np.random.default_rng(1000 * int(seed) + s)
-        y = np.r_[np.log(rng.uniform(0.1, 0.9, n) * float(bound)), rng.uniform(-np.pi, np.pi, n), 6.0, np.log(1e4)]
+        y = np.r_[np.log(rng.uniform(0.1, 0.9, n) * float(bound)), rng.uniform(-np.pi, np.pi, n), 6.0, np.log(1e4 if float(last) <= 1e6 else 1e8)]
         c, u = solve(f.p, y[:-2], float(bound))                              # first a zero, then the forces along the zeros
         if c > 1e-12:
             print(s, f"no zero {c:.0e}", f"{time.time() - t0:.0f} s", flush=True)

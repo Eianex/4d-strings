@@ -3,7 +3,7 @@ r"""Along the zeros of F = D = 0 with all class-0 fields on, towards the three f
 
 Tangent space of the zeros at the point, finite differences of the physics along it, damped least squares, Newton back to F = D = 0.
 Residuals: the three errors of 1/alpha / 0.3 (common coupling and m_S free, m_S between 3 TeV and LAST), and one-sided ones: life of the proton above the limits, top above 0.3, largest vev below ROOF.
-Run: M13_SIZES=KEY python FILE LABELS.pkl POINT.json OUT.json VEVS_IN_MASSES VEVS_IN_COUPLINGS STEPS [ROOF] [LAST]
+Run: M13_SIZES=KEY python FILE LABELS.pkl POINT.json[@START] OUT.json VEVS_IN_MASSES VEVS_IN_COUPLINGS STEPS [ROOF] [LAST]
 """
 
 import json
@@ -81,7 +81,10 @@ class Fit:
 
 
 def main(labels, point, out, nm, ny, steps, roof="0.4", last="1e6"):
+    point, _, start = point.partition("@")                                  # JOINT.json@START: a point of m16_joint.py
     q = json.load(open(point))
+    if start:
+        q = {k: v for k, v in q.items() if k != "points"} | {"start": int(start), "y": next(o["y"] for o in q["points"] if o["start"] == int(start))}
     f, y = Fit(labels, q, int(nm), int(ny), float(roof), float(last)), np.array(q["y"])
     z = y[: f.n] + 1j * y[f.n :]
     late = f.a.late(z)

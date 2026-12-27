@@ -1,0 +1,3141 @@
+{
+"key": "C20-D627C772",
+"class": 0,
+"symmetry": "B+L-2Y",
+"WORST": 18,
+"with enough fields on": 91746,
+"few pairs out of W": 91746,
+"pairs of Q, d, e, W, 8 in W or K": 2462,
+"mu and every pair in W or K": 456,
+"mu of class 0, every pair in W or K": [
+{
+"term ranks u d e": [
+3,
+3,
+3
+],
+"pairs with mass from K": {
+"d": 3,
+"e": 2
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+3,
+3
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"d": 1
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+3,
+2,
+3
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"e": 1
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+2,
+3,
+3
+],
+"pairs with mass from K": {
+"L": 1,
+"d": 1,
+"e": 2
+},
+"characters": 5,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+3,
+2,
+3
+],
+"pairs with mass from K": {
+"L": 1,
+"d": 2,
+"e": 2
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+3,
+2,
+3
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"d": 3,
+"e": 1
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+2,
+2,
+3
+],
+"pairs with mass from K": {
+"d": 1,
+"e": 2
+},
+"characters": 4,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+3,
+2,
+2
+],
+"pairs with mass from K": {
+"d": 2,
+"e": 1
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+2,
+3
+],
+"pairs with mass from K": {
+"d": 2,
+"e": 2
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+1,
+3,
+3
+],
+"pairs with mass from K": {
+"L": 1,
+"W": 1,
+"d": 1,
+"e": 1
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+2,
+3
+],
+"pairs with mass from K": {
+"Q": 1,
+"d": 2,
+"e": 1
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+2,
+3,
+2
+],
+"pairs with mass from K": {
+"d": 2,
+"e": 3
+},
+"characters": 4,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+3,
+2,
+2
+],
+"pairs with mass from K": {
+"Q": 1,
+"d": 2,
+"e": 2
+},
+"characters": 4,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+3,
+2
+],
+"pairs with mass from K": {
+"W": 1,
+"d": 2,
+"e": 2
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+2,
+2,
+3
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"d": 1,
+"e": 2
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+2,
+2,
+3
+],
+"pairs with mass from K": {
+"L": 2,
+"Q": 1,
+"d": 1,
+"e": 1
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+3,
+2,
+2
+],
+"pairs with mass from K": {
+"Q": 1,
+"W": 1,
+"d": 2,
+"e": 1
+},
+"characters": 6,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+2,
+3
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"W": 1,
+"d": 2,
+"e": 1
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+3,
+1,
+3
+],
+"pairs with mass from K": {
+"W": 1,
+"d": 2,
+"e": 3
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+2,
+3
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"d": 2,
+"e": 2
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+3,
+2,
+2
+],
+"pairs with mass from K": {
+"L": 1,
+"W": 1,
+"d": 4
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+2,
+2,
+3
+],
+"pairs with mass from K": {
+"W": 1,
+"d": 3,
+"e": 2
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+3,
+3,
+1
+],
+"pairs with mass from K": {
+"Q": 1,
+"d": 3,
+"e": 2
+},
+"characters": 4,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+3,
+2,
+2
+],
+"pairs with mass from K": {
+"L": 2,
+"W": 1,
+"d": 1,
+"e": 2
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+2,
+3,
+2
+],
+"pairs with mass from K": {
+"L": 2,
+"Q": 1,
+"W": 1,
+"d": 2
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+3,
+2
+],
+"pairs with mass from K": {
+"L": 2,
+"Q": 1,
+"d": 1,
+"e": 3
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+2,
+3
+],
+"pairs with mass from K": {
+"L": 2,
+"Q": 1,
+"W": 1,
+"d": 2,
+"e": 1
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+3,
+2,
+2
+],
+"pairs with mass from K": {
+"W": 1,
+"d": 4,
+"e": 2
+},
+"characters": 4,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+3,
+3,
+1
+],
+"pairs with mass from K": {
+"L": 2,
+"Q": 1,
+"W": 1,
+"d": 2,
+"e": 1
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+3,
+2,
+2
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"d": 3,
+"e": 2
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+3,
+2,
+2
+],
+"pairs with mass from K": {
+"L": 2,
+"W": 1,
+"d": 2,
+"e": 2
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+3,
+2,
+2
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"W": 1,
+"d": 3,
+"e": 2
+},
+"characters": 6,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+3,
+2
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"d": 3,
+"e": 3
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+2,
+3
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"W": 1,
+"d": 3,
+"e": 2
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+3,
+2
+],
+"pairs with mass from K": {
+"L": 2,
+"Q": 1,
+"d": 3,
+"e": 3
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+3,
+2,
+2
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"W": 1,
+"d": 4,
+"e": 2
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+3,
+2,
+2
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"W": 1,
+"d": 5,
+"e": 2
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+2,
+2,
+3
+],
+"pairs with mass from K": {
+"L": 2,
+"Q": 1,
+"W": 1,
+"d": 4,
+"e": 2
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+3,
+1,
+3
+],
+"pairs with mass from K": {
+"L": 2,
+"Q": 1,
+"d": 4,
+"e": 3
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+2,
+2
+],
+"pairs with mass from K": {
+"L": 1,
+"e": 1
+},
+"characters": 5,
+"D = 0": 1,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+2,
+2
+],
+"pairs with mass from K": {
+"L": 1,
+"d": 1
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+2,
+2
+],
+"pairs with mass from K": {
+"d": 2,
+"e": 1
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+3,
+2,
+1
+],
+"pairs with mass from K": {
+"d": 2,
+"e": 1
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+2,
+2
+],
+"pairs with mass from K": {
+"L": 1,
+"e": 2
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+2,
+2
+],
+"pairs with mass from K": {
+"L": 1,
+"d": 1,
+"e": 1
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+2,
+1,
+3
+],
+"pairs with mass from K": {
+"L": 1,
+"e": 2
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+2,
+2
+],
+"pairs with mass from K": {
+"Q": 1,
+"d": 2,
+"e": 1
+},
+"characters": 5,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+1,
+2,
+3
+],
+"pairs with mass from K": {
+"d": 2,
+"e": 2
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+2,
+2
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"d": 1,
+"e": 1
+},
+"characters": 6,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+3,
+1,
+2
+],
+"pairs with mass from K": {
+"L": 1,
+"d": 2,
+"e": 1
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+3,
+2,
+1
+],
+"pairs with mass from K": {
+"L": 2,
+"d": 1,
+"e": 1
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+3,
+3,
+0
+],
+"pairs with mass from K": {
+"W": 1,
+"d": 2,
+"e": 1
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+2,
+2
+],
+"pairs with mass from K": {
+"W": 1,
+"d": 2,
+"e": 1
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+3,
+1,
+2
+],
+"pairs with mass from K": {
+"Q": 2,
+"d": 1,
+"e": 2
+},
+"characters": 4,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+2,
+2
+],
+"pairs with mass from K": {
+"W": 1,
+"d": 2,
+"e": 2
+},
+"characters": 6,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+2,
+1,
+3
+],
+"pairs with mass from K": {
+"d": 3,
+"e": 2
+},
+"characters": 4,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+2,
+2
+],
+"pairs with mass from K": {
+"L": 1,
+"d": 2,
+"e": 2
+},
+"characters": 4,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+2,
+2,
+2
+],
+"pairs with mass from K": {
+"W": 1,
+"d": 3,
+"e": 1
+},
+"characters": 4,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+3,
+2,
+1
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"d": 2,
+"e": 1
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+1,
+3,
+2
+],
+"pairs with mass from K": {
+"L": 2,
+"W": 1,
+"d": 2
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+2,
+2,
+2
+],
+"pairs with mass from K": {
+"d": 3,
+"e": 2
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+1,
+3
+],
+"pairs with mass from K": {
+"Q": 1,
+"W": 1,
+"d": 2,
+"e": 1
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+3,
+1
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"d": 2,
+"e": 1
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+3,
+2,
+1
+],
+"pairs with mass from K": {
+"Q": 1,
+"d": 3,
+"e": 1
+},
+"characters": 4,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+3,
+1
+],
+"pairs with mass from K": {
+"L": 1,
+"W": 1,
+"d": 2,
+"e": 1
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+2,
+2,
+2
+],
+"pairs with mass from K": {
+"Q": 1,
+"d": 2,
+"e": 2
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+3,
+2,
+1
+],
+"pairs with mass from K": {
+"Q": 1,
+"W": 1,
+"d": 2,
+"e": 1
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+2,
+2
+],
+"pairs with mass from K": {
+"L": 1,
+"W": 1,
+"d": 2,
+"e": 2
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+1,
+3,
+2
+],
+"pairs with mass from K": {
+"W": 1,
+"d": 3,
+"e": 2
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+3,
+2,
+1
+],
+"pairs with mass from K": {
+"Q": 1,
+"W": 1,
+"d": 3,
+"e": 1
+},
+"characters": 12,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+2,
+2,
+2
+],
+"pairs with mass from K": {
+"Q": 1,
+"W": 1,
+"d": 2,
+"e": 2
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+2,
+2
+],
+"pairs with mass from K": {
+"L": 1,
+"d": 2,
+"e": 3
+},
+"characters": 4,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+3,
+1,
+2
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"d": 3,
+"e": 1
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+3,
+1,
+2
+],
+"pairs with mass from K": {
+"W": 1,
+"d": 2,
+"e": 3
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+2,
+2
+],
+"pairs with mass from K": {
+"Q": 1,
+"W": 1,
+"d": 3,
+"e": 1
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+2,
+2,
+2
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"d": 2,
+"e": 2
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+3,
+1
+],
+"pairs with mass from K": {
+"Q": 1,
+"W": 1,
+"d": 3,
+"e": 1
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+2,
+2,
+2
+],
+"pairs with mass from K": {
+"L": 2,
+"Q": 1,
+"d": 1,
+"e": 2
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+3,
+1,
+2
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"W": 1,
+"d": 2,
+"e": 1
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+3,
+1
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"d": 3,
+"e": 2
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+3,
+2,
+1
+],
+"pairs with mass from K": {
+"W": 1,
+"d": 5,
+"e": 1
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+3,
+1
+],
+"pairs with mass from K": {
+"L": 2,
+"d": 1,
+"e": 4
+},
+"characters": 4,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+2,
+2
+],
+"pairs with mass from K": {
+"L": 1,
+"W": 1,
+"d": 4,
+"e": 1
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+3,
+2,
+1
+],
+"pairs with mass from K": {
+"Q": 1,
+"W": 1,
+"d": 4,
+"e": 1
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+3,
+1
+],
+"pairs with mass from K": {
+"L": 2,
+"d": 3,
+"e": 2
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+2,
+2,
+2
+],
+"pairs with mass from K": {
+"Q": 1,
+"W": 1,
+"d": 4,
+"e": 2
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+3,
+2,
+1
+],
+"pairs with mass from K": {
+"L": 2,
+"Q": 1,
+"d": 3,
+"e": 2
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+2,
+2
+],
+"pairs with mass from K": {
+"L": 1,
+"W": 1,
+"d": 3,
+"e": 3
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+2,
+2
+],
+"pairs with mass from K": {
+"L": 2,
+"d": 2,
+"e": 4
+},
+"characters": 4,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+3,
+1,
+2
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"W": 1,
+"d": 3,
+"e": 2
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+2,
+2
+],
+"pairs with mass from K": {
+"L": 1,
+"W": 1,
+"d": 5,
+"e": 1
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+3,
+2,
+1
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"W": 1,
+"d": 3,
+"e": 2
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+3,
+1,
+2
+],
+"pairs with mass from K": {
+"L": 2,
+"Q": 1,
+"d": 2,
+"e": 3
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+2,
+2
+],
+"pairs with mass from K": {
+"L": 3,
+"Q": 1,
+"W": 1,
+"d": 2,
+"e": 1
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+3,
+2,
+1
+],
+"pairs with mass from K": {
+"L": 2,
+"Q": 1,
+"W": 1,
+"d": 3,
+"e": 1
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+2,
+2
+],
+"pairs with mass from K": {
+"L": 1,
+"W": 1,
+"d": 5,
+"e": 2
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+3,
+3,
+0
+],
+"pairs with mass from K": {
+"L": 3,
+"Q": 1,
+"W": 1,
+"d": 4,
+"e": 1
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+3,
+1
+],
+"pairs with mass from K": {
+"L": 3,
+"W": 1,
+"d": 6,
+"e": 2
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+2,
+1
+],
+"pairs with mass from K": {
+"L": 1,
+"e": 2
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+2,
+1
+],
+"pairs with mass from K": {
+"L": 1,
+"d": 2
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+1,
+3,
+1
+],
+"pairs with mass from K": {
+"L": 2,
+"W": 1
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+1,
+2,
+2
+],
+"pairs with mass from K": {
+"d": 2,
+"e": 1
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+1,
+2
+],
+"pairs with mass from K": {
+"d": 2,
+"e": 2
+},
+"characters": 4,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+2,
+1
+],
+"pairs with mass from K": {
+"d": 3,
+"e": 1
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+2,
+3,
+0
+],
+"pairs with mass from K": {
+"L": 1,
+"d": 3
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+2,
+3,
+0
+],
+"pairs with mass from K": {
+"d": 4,
+"e": 1
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+1,
+2
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"W": 1,
+"d": 1,
+"e": 1
+},
+"characters": 6,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+2,
+2,
+1
+],
+"pairs with mass from K": {
+"W": 1,
+"d": 3,
+"e": 1
+},
+"characters": 6,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+2,
+1
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"d": 1,
+"e": 2
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+1,
+2,
+2
+],
+"pairs with mass from K": {
+"L": 1,
+"W": 1,
+"d": 2,
+"e": 1
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+2,
+2,
+1
+],
+"pairs with mass from K": {
+"W": 1,
+"d": 2,
+"e": 2
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+2,
+1,
+2
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"d": 2,
+"e": 2
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+2,
+1
+],
+"pairs with mass from K": {
+"Q": 1,
+"W": 1,
+"d": 2,
+"e": 2
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+2,
+1
+],
+"pairs with mass from K": {
+"d": 3,
+"e": 3
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+1,
+2
+],
+"pairs with mass from K": {
+"W": 1,
+"d": 4,
+"e": 1
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+2,
+2,
+1
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 2,
+"d": 1,
+"e": 2
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+3,
+1,
+1
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"d": 2,
+"e": 3
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+3,
+1,
+1
+],
+"pairs with mass from K": {
+"Q": 1,
+"W": 1,
+"d": 4,
+"e": 1
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+1,
+2
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"W": 1,
+"d": 2,
+"e": 2
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+3,
+2,
+0
+],
+"pairs with mass from K": {
+"Q": 2,
+"d": 2,
+"e": 3
+},
+"characters": 4,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+2,
+1
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"W": 1,
+"d": 4
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+1,
+2
+],
+"pairs with mass from K": {
+"L": 1,
+"W": 1,
+"d": 4,
+"e": 2
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+2,
+1
+],
+"pairs with mass from K": {
+"L": 1,
+"W": 1,
+"d": 4,
+"e": 2
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+2,
+1
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"d": 5,
+"e": 2
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+3,
+1,
+1
+],
+"pairs with mass from K": {
+"L": 3,
+"Q": 1,
+"d": 2,
+"e": 3
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+3,
+1,
+1
+],
+"pairs with mass from K": {
+"L": 1,
+"W": 1,
+"d": 5,
+"e": 2
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+1,
+2
+],
+"pairs with mass from K": {
+"L": 3,
+"Q": 1,
+"W": 1,
+"d": 1,
+"e": 3
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+1,
+2,
+2
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"W": 1,
+"d": 5,
+"e": 2
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+2,
+1,
+2
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"W": 1,
+"d": 4,
+"e": 3
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+1,
+2
+],
+"pairs with mass from K": {
+"L": 2,
+"Q": 1,
+"W": 1,
+"d": 4,
+"e": 2
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+2,
+1
+],
+"pairs with mass from K": {
+"L": 2,
+"W": 1,
+"d": 5,
+"e": 2
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+3,
+1,
+1
+],
+"pairs with mass from K": {
+"L": 3,
+"Q": 1,
+"d": 4,
+"e": 3
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+2,
+1,
+1
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+2,
+0
+],
+"pairs with mass from K": {
+"Q": 1,
+"d": 1,
+"e": 1
+},
+"characters": 6,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+0,
+2
+],
+"pairs with mass from K": {
+"Q": 1,
+"d": 1,
+"e": 1
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+1,
+1
+],
+"pairs with mass from K": {
+"d": 1,
+"e": 2
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+1,
+2,
+1
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"W": 1,
+"d": 1
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+1,
+1
+],
+"pairs with mass from K": {
+"L": 2,
+"d": 1,
+"e": 1
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+1,
+1
+],
+"pairs with mass from K": {
+"L": 2,
+"W": 1,
+"d": 1
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+1,
+1
+],
+"pairs with mass from K": {
+"L": 1,
+"W": 1,
+"d": 1,
+"e": 1
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+2,
+0
+],
+"pairs with mass from K": {
+"L": 1,
+"W": 1,
+"d": 1,
+"e": 1
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+1,
+1
+],
+"pairs with mass from K": {
+"L": 1,
+"d": 1,
+"e": 2
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+1,
+1,
+2
+],
+"pairs with mass from K": {
+"W": 1,
+"d": 2,
+"e": 1
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+1,
+1
+],
+"pairs with mass from K": {
+"L": 2,
+"Q": 1,
+"d": 2
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+2,
+0
+],
+"pairs with mass from K": {
+"W": 1,
+"d": 4
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+3,
+1,
+0
+],
+"pairs with mass from K": {
+"Q": 1,
+"W": 1,
+"d": 1,
+"e": 2
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+1,
+2,
+1
+],
+"pairs with mass from K": {
+"L": 3,
+"Q": 1,
+"d": 1
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+1,
+1,
+2
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"d": 1,
+"e": 2
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+2,
+1,
+1
+],
+"pairs with mass from K": {
+"Q": 1,
+"W": 1,
+"d": 4
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+1,
+1,
+2
+],
+"pairs with mass from K": {
+"Q": 1,
+"W": 1,
+"d": 3,
+"e": 1
+},
+"characters": 4,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+1,
+2,
+1
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"d": 1,
+"e": 3
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+1,
+2,
+1
+],
+"pairs with mass from K": {
+"W": 1,
+"d": 3,
+"e": 2
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+3,
+0,
+1
+],
+"pairs with mass from K": {
+"Q": 1,
+"W": 1,
+"d": 2,
+"e": 2
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+2,
+0
+],
+"pairs with mass from K": {
+"Q": 1,
+"W": 1,
+"d": 2,
+"e": 2
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+2,
+0
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"W": 1,
+"d": 2,
+"e": 2
+},
+"characters": 6,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+2,
+1,
+1
+],
+"pairs with mass from K": {
+"Q": 1,
+"W": 1,
+"d": 3,
+"e": 2
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+1,
+1
+],
+"pairs with mass from K": {
+"Q": 1,
+"W": 1,
+"d": 4,
+"e": 1
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+1,
+2,
+1
+],
+"pairs with mass from K": {
+"Q": 2,
+"d": 2,
+"e": 3
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+2,
+0
+],
+"pairs with mass from K": {
+"Q": 1,
+"W": 1,
+"d": 5,
+"e": 1
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+1,
+1
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"W": 1,
+"d": 4,
+"e": 1
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+3,
+0,
+1
+],
+"pairs with mass from K": {
+"Q": 1,
+"W": 1,
+"d": 4,
+"e": 2
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+2,
+1,
+1
+],
+"pairs with mass from K": {
+"L": 2,
+"Q": 1,
+"d": 2,
+"e": 3
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+2,
+0
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"W": 1,
+"d": 5,
+"e": 1
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+2,
+0
+],
+"pairs with mass from K": {
+"L": 2,
+"Q": 1,
+"W": 1,
+"d": 5,
+"e": 2
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+1,
+1
+],
+"pairs with mass from K": {
+"L": 2,
+"Q": 1,
+"W": 1,
+"d": 4,
+"e": 3
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+2,
+1,
+0
+],
+"pairs with mass from K": {
+"L": 1,
+"d": 1,
+"e": 1
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+1,
+2,
+0
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"e": 1
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+1,
+1,
+1
+],
+"pairs with mass from K": {
+"L": 1,
+"d": 2,
+"e": 1
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+1,
+1,
+1
+],
+"pairs with mass from K": {
+"Q": 1,
+"d": 2,
+"e": 1
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+2,
+1,
+0
+],
+"pairs with mass from K": {
+"W": 1,
+"d": 2,
+"e": 1
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+1,
+1,
+1
+],
+"pairs with mass from K": {
+"Q": 1,
+"d": 1,
+"e": 2
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+1,
+0
+],
+"pairs with mass from K": {
+"L": 1,
+"W": 1,
+"d": 2,
+"e": 1
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+1,
+2,
+0
+],
+"pairs with mass from K": {
+"Q": 1,
+"W": 1,
+"d": 1,
+"e": 2
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+2,
+1,
+0
+],
+"pairs with mass from K": {
+"L": 2,
+"W": 1,
+"d": 1,
+"e": 1
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+1,
+0
+],
+"pairs with mass from K": {
+"L": 2,
+"Q": 1,
+"W": 1,
+"d": 1
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+1,
+0,
+2
+],
+"pairs with mass from K": {
+"Q": 1,
+"W": 1,
+"d": 2,
+"e": 1
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+1,
+0
+],
+"pairs with mass from K": {
+"W": 1,
+"d": 3,
+"e": 2
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+1,
+1,
+1
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"d": 2,
+"e": 2
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+2,
+1,
+0
+],
+"pairs with mass from K": {
+"L": 2,
+"W": 1,
+"d": 3,
+"e": 1
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+2,
+0,
+1
+],
+"pairs with mass from K": {
+"W": 1,
+"d": 4,
+"e": 2
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+1,
+2,
+0
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"W": 1,
+"d": 3,
+"e": 1
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+1,
+1,
+1
+],
+"pairs with mass from K": {
+"L": 2,
+"Q": 1,
+"W": 1,
+"d": 2,
+"e": 2
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+1,
+1,
+1
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"d": 4,
+"e": 2
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+},
+{
+"term ranks u d e": [
+2,
+1,
+0
+],
+"pairs with mass from K": {
+"L": 1,
+"W": 1,
+"d": 3,
+"e": 3
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+2,
+1,
+0
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"d": 5,
+"e": 2
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+1,
+0,
+1
+],
+"pairs with mass from K": {
+"d": 2,
+"e": 1
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+1,
+1,
+0
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"d": 1,
+"e": 1
+},
+"characters": 3,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 0
+},
+{
+"term ranks u d e": [
+1,
+0,
+1
+],
+"pairs with mass from K": {
+"L": 1,
+"Q": 1,
+"d": 2,
+"e": 1
+},
+"characters": 2,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 1
+},
+{
+"term ranks u d e": [
+1,
+0,
+1
+],
+"pairs with mass from K": {
+"d": 2,
+"e": 3
+},
+"characters": 1,
+"D = 0": 0,
+"D = 0 and cubic F = 0": 0,
+"E1 count mod 3": 2
+}
+]
+}

@@ -1,8 +1,158 @@
 # ORIGIN: ¿sale D = 4 de la materia observada?
 
-`opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. En curso. IDs R8220 a R8239, solo propuestas.
+`opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs R8220 a R8227, solo propuestas. Un autor, sin revisar.
 
-# Criterio, escrito antes de calcular
+## Resultado
+
+**Sí, de forma condicional.** Si la teoría es una cuerda heterótica perturbativa, dos hechos observados sobre los quarks dejan una sola dimensión par posible, D = 4. No hace falta suponer supersimetría, ni el valor de la hipercarga, ni el número de familias.
+
+Los dos hechos son estos:
+
+1. **La fuerza débil distingue partícula de antipartícula a igual mano.** Ve al quark izquierdo y no ve al antiquark izquierdo.
+2. **La fuerza fuerte no distingue manos**, y hay un número neto de dobletes de quarks distinto de cero.
+
+El primero exige que D sea múltiplo de 4, o sea 4 u 8. El segundo prohíbe D = 8, porque ahí esos quarks tienen una anomalía que la cuerda no puede cancelar. *Simbólico: prueba corta, comprobada con álgebra exacta.*
+
+Hay además una segunda forma de decirlo, más cercana a «un solo objeto». Una familia con neutrino derecho es el espinor de **cinco planos de carga**: cada partícula es una lista de cinco signos. Un espinor de m planos con m impar, sin anomalías y con D múltiplo de 4, cumple D ≤ 2m − 4. Con m = 5 queda D = 4 y nada más. *Simbólico.*
+
+**Lo que esto no es.** No explica por qué el mundo tiene cuatro dimensiones. Las cargas se midieron en cuatro dimensiones, y tenían que ser coherentes ahí. Lo que no era obvio es que no lo sean en ninguna otra.
+
+## Las ideas, desde lo básico
+
+**Mano.** En D dimensiones, una partícula sin masa se mueve en una dirección y quedan D − 2 direcciones transversales. Las agrupo en n = (D − 2)/2 planos: n = 1 en D = 4, n = 3 en D = 8. Un fermión es un signo ½ o −½ en cada plano, y su *mano* es el producto de esos signos. Existe en todo D par, y no en D impar.
+
+**Antipartícula.** El teorema CPT dice que toda partícula sin masa tiene una compañera con todas las cargas y todos los signos cambiados. Cambiar n signos multiplica la mano por (−1)ⁿ. En la cuerda es una sola operación, «menos uno», sobre todos los planos a la vez: los del espacio y los de carga.
+
+| D | planos n | mano de la antipartícula | ¿pueden diferir las cargas de partícula y antipartícula a igual mano? |
+|---|---|---|---|
+| 10 | 4 | la misma | no |
+| 8 | 3 | la contraria | sí |
+| 6 | 2 | la misma | no |
+| 4 | 1 | la contraria | sí |
+| 2 | 0 | la misma | no |
+
+**Anomalía.** Es un defecto cuántico que destruye una fuerza si la materia de las dos manos no compensa. En D dimensiones se mide con sumas de cargas elevadas a D/2 + 1: cubos en D = 4, quintas potencias en D = 8. La cuerda heterótica perturbativa tiene un solo campo B que puede compensar una parte. Lo hace siempre con el mismo factor, p₁ − Σ k tr F², donde p₁ es la parte de la gravedad y k > 0 es el nivel de cada fuerza.
+
+## El teorema
+
+**Hipótesis.**
+
+- H1. D par, espacio plano, CPT.
+- H2. Los dos hechos observados sobre los quarks. Fuera de ellos puede haber cualquier materia sin color, o que venga en las dos manos.
+- H3. Un solo campo B, con p₁ − Σ k tr F² y nivel de color k₃ > 0. Es lo que da la cuerda heterótica perturbativa.
+
+**Conclusión.** Para 2 ≤ D ≤ 10, D = 4.
+
+**Prueba.**
+
+1. Por H2, las cargas de los fermiones de una mano no son iguales a sus conjugadas. Por la tabla, D es 4 u 8.
+2. En D = 8 la anomalía de los quarks es exactamente N · tr F₃³ · tr F₂² / 12, con N el número neto de dobletes de quarks. No hay ni un término tr F₃³ · tr F₃² ni uno p₁ · tr F₃³, porque el color no distingue manos.
+3. Para cancelarla, el campo B tendría que aportar (p₁ − k₃ tr F₃² − k₂ tr F₂² − …) · X con X ∝ tr F₃³. Eso produce siempre k₃ tr F₃² tr F₃³, que no está. Exige k₃ = 0, contra H3.
+4. En D = 4 no hay obstáculo: con las hipercargas medidas, la anomalía de una familia es cero.
+
+Como control hice el cálculo con la familia completa y sus hipercargas en todas las dimensiones, sin usar CPT:
+
+| D | anomalía de una familia | ¿la cancela un campo B con niveles positivos? |
+|---|---|---|
+| 2 | no nula | no |
+| 4 | **cero** | no hace falta |
+| 6 | no nula | **sí, con niveles (color, débil, Y) = (3, 1, 3)** |
+| 8 | no nula | no |
+| 10 | no nula | no |
+
+El caso D = 6 es una sorpresa: la anomalía de una familia se factoriza de forma exacta. Allí lo único que falla es el primer hecho, que partícula y antipartícula se distingan a igual mano. Así que los dos hechos hacen falta. Es sabido que en seis dimensiones las anomalías globales piden tres familias (Dobrescu y Poppitz, arXiv:hep-ph/0102010; solo he abierto el resumen).
+
+## Cinco planos de carga y cuatro dimensiones
+
+En el espinor de m planos, la suma de n-ésimas potencias de las cargas es la mitad del término de grado n del producto de los 2 senh(zᵢ/2), para n impar. Ese producto empieza en z₁z₂…z_m. Por eso todas las anomalías con n < m son cero, y la primera que aparece es n = m, es decir, D = 2m − 2.
+
+| m impar | D = 4 | D = 8 |
+|---|---|---|
+| 1 | solo con el campo B (nivel 1) | anómalo |
+| 3 | anómalo | solo con el campo B (nivel 1) |
+| **5, una familia** | **libre** | **anómalo** |
+| 7 | libre | libre |
+
+Con cinco planos, D = 8 es justo la primera dimensión en la que una familia falla. Además, (m, D) = (5, 4) es la solución más pequeña que no necesita al campo B. Que m tenga que ser impar es la misma condición que en el espacio: el espinor de un número impar de planos no es igual a su conjugado.
+
+La lectura «espacio y cargas son planos de un mismo objeto, y el menos uno actúa sobre todos» es *heurística*. El recuento de la tabla no lo es.
+
+## Realizaciones en otras dimensiones
+
+Usé una sola construcción en todas: a la izquierda E8 × E8 y m planos A₂; a la derecha, los m planos internos girados 120 grados; y un desplazamiento de orden 3 en las cargas. Son 45 modelos en total. En todos la anomalía de su dimensión se cancela con nivel 1, con error menor que 10⁻¹¹. *Numérico.*
+
+| D | modelos | cargas de una mano frente a sus conjugadas | supersimetría | taquiones |
+|---|---|---|---|---|
+| 8 | 10 | iguales en 1, **distintas en 9** | solo en el que las tiene iguales | en 8 de los 9 |
+| 6 | 15 | iguales en los 15 | en los 15 | ninguno |
+| 4 | 20 | iguales en 1, distintas en 19 | en los 20 | ninguno |
+
+En D = 10, la cuerda E8 × E8 sin girar solo tiene fermiones con las cargas de las propias fuerzas, y son iguales a sus conjugadas.
+
+**El contraejemplo de D = 8.** Uno de los modelos no tiene taquiones ni supersimetría, y su materia distingue partícula de antipartícula. Sus fuerzas son SU(9) × SU(9) × U(1)². De una mano lleva (84,1) + (1,84) + 3 (9,9) + 3 singletes cargados, 414 estados. Por tanto **«materia quiral» sola no implica D = 4**. Tampoco lo arregla exigir estabilidad a nivel árbol.
+
+Ese modelo enseña cómo sería la materia allí. Visto desde un SU(5) dentro de un SU(9), tiene tres 10 netos, pero acompañados de 33 cincos. En D = 4 cada 10 pide una sola 5̄. La anomalía de D = 8 cuenta −11 por cada 10 y +1 por cada 5, y 3 · 11 = 33.
+
+## Si se añade supersimetría
+
+Con supersimetría la conclusión es más corta, pero esa hipótesis **no es una observación**. Un multiplete sin masa y sin bosón de fuerza existe solo si hay 8 supercargas o menos, es decir, D ≤ 6. Entonces los quarks solo caben en D ≤ 6, y el primer hecho deja D = 4. *Argumento estándar.* En planos: la derecha tiene cuatro; con supersimetría hay que girar al menos dos, quedan como mucho dos para el espacio, y el número tiene que ser impar. Queda uno.
+
+## Impuesto y deducido
+
+| se impone | se observa | se deduce |
+|---|---|---|
+| cuerda heterótica perturbativa: un campo B, k₃ > 0, D ≤ 10 | débil y color sobre los quarks (H2) | D múltiplo de 4 |
+| D par, espacio plano | número neto de quarks no nulo | D ≠ 8 |
+| – | cargas de una familia, solo en los controles | D = 4, sin supersimetría |
+
+No se usan: la supersimetría, 5/3, el número de familias, ni las interacciones de tres campos.
+
+## Qué añade a lo que había
+
+- R7914 decía que ninguna condición de consistencia de la lista elige D = 4. Sigue en pie: aquí decide la **materia observada**, no la consistencia sola.
+- R7915 daba D ≤ 4 en una familia de retículos y con 5/3 impuesto. Aquí no hace falta ni el retículo ni el 5/3.
+- Los registros que dejaban vivo D = 6 llamaban «quiral» a que las dos manos tengan materia distinta. En D = 6 eso ocurre, y aun así partícula y antipartícula de igual mano llevan cargas conjugadas. Es otra propiedad, y es la que se mide.
+
+## Límites
+
+- **El argumento no es una explicación.** Las cargas se conocen porque se midieron en un mundo de cuatro dimensiones grandes. Que estén libres de anomalías ahí es un requisito, no un éxito.
+- Un campo B extra, o sin acoplo a la gravedad, rompe la prueba. Con cinco-branas (vacíos no perturbativos) puede haber varios en D = 6. No he estudiado otros tipos de cuerda.
+- D impar no se ha estudiado: no hay mano, así que H2 no se puede ni enunciar.
+- El modelo de D = 8 vale a nivel árbol. Sin supersimetría, los lazos generan una energía de vacío. Las cuerdas de ocho dimensiones sin supersimetría se conocen (arXiv:2608.19166, solo leído el resumen; allí los giros son de orden 2). No sé si este modelo concreto ya está publicado.
+- La consistencia de los modelos se comprobó por igualdad de niveles y anomalías, no con la función de partición completa.
+- No sale el número de familias.
+
+## Estado de cada afirmación
+
+| ID | estado | título propuesto (inglés) |
+|---|---|---|
+| R8220 | symbolic | *In a perturbative heterotic string in even D, a weak force that distinguishes quark from antiquark at equal handedness, vector-like colour and a non-zero net number of quark doublets imply D = 4* |
+| R8221 | symbolic | *In D = 8 the quarks have I_10 = N tr F3^3 tr F2^2 / 12, which one B field with positive colour level cannot cancel* |
+| R8222 | symbolic | *One observed family is anomaly free in D = 4, factorises in D = 6 with levels (3, 1, 3), and cannot be cancelled by one B field in D = 2, 8 and 10* |
+| R8223 | symbolic | *Matter in the spinor of m charge planes (m odd) in D = 4k is free of anomalies exactly for D <= 2m - 4 and anomalous at D = 2m - 2; for m = 5, one family, only D = 4 remains* |
+| R8224 | numerical | *A heterotic Z3 orbifold in D = 8 with SU(9)^2 x U(1)^2, no tachyon, no supersymmetry and matter (84,1) + (1,84) + 3 (9,9) + 3 (1,1) is chiral in complex representations: chirality alone does not select D = 4* |
+| R8225 | numerical | *One Z3 construction gives 45 models in D = 8, 6 and 4; all cancel their anomaly at level 1, and the charges of one handedness are self-conjugate in every D = 6 model* |
+| R8226 | literature | *With spacetime supersymmetry, matter multiplets need D <= 6, and with D = 4k only D = 4 remains* (argumento estándar; falta fijar la referencia) |
+| R8227 | heuristic | *The reversal of all planes, of space and of charge, is one operation; complex matter needs an odd number of each* |
+
+En R8223, «libre» está probado para todo m por el producto de senos. «Anómalo en D = 2m − 2» se comprobó con álgebra exacta para m = 3 y 5.
+
+## Por qué esta línea y no las otras
+
+Elegí la (a), quiralidad, porque es la única de las tres con una propiedad definida igual en todo D y con un contraejemplo construible en minutos. La (b) queda respondida en parte: la cota por arriba la da la supersimetría, y no hace falta. En la (c), el intercambio de planos de espacio y de carga, solo he usado el «menos uno» común; no he buscado permutaciones entre ellos.
+
+## Siguiente paso exacto
+
+1. **¿Por qué cinco planos?** Es lo que falta para que espacio y materia salgan de un solo objeto. La pregunta concreta: en la construcción de este informe, ¿qué fija que la materia girada sea un espinor de m = 5 planos, y puede el mismo giro derecho que deja un plano de espacio obligarlo? Se puede probar con los 19 modelos quirales de D = 4: contar en cuáles el contenido neto es suma de espinores de SO(10), y qué desplazamiento lo da.
+2. Buscar una prueba de R8220 que no use un campo B único, para cubrir vacíos con cinco-branas.
+
+## Cómo repetirlo
+
+`scripts/origin_anomaly.py`, `scripts/origin_spinor.py` y `scripts/origin_strings.py` tardan segundos. La prueba dirigida es `scripts/origin_test.py`.
+
+---
+
+## Criterio, escrito antes de calcular
 
 **Pregunta.** ¿Hay una propiedad enunciada para todo D, sin mencionar el 4, que junto con la materia observada deje solo D = 4?
 

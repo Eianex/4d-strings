@@ -1,0 +1,676 @@
+{
+ "MQ": {
+  "shape": [
+   1,
+   4
+  ],
+  "by total degree": {
+   "3": {
+    "terms": 1,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 1
+   },
+   "6": {
+    "terms": 2,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 2
+   },
+   "7": {
+    "terms": 1,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 1
+   },
+   "8": {
+    "terms": 13,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 13
+   },
+   "9": {
+    "terms": 43,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 43
+   },
+   "10": {
+    "terms": 148,
+    "flagged by the shortcut": 3,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 148,
+    "(b) flagged, vevs inside an invariant of the stored operators, legs hidden singlets": 0,
+    "(b) and not (a)": 0,
+    "(a) and not (b)": 0
+   }
+  }
+ },
+ "Md": {
+  "shape": [
+   8,
+   11
+  ],
+  "by total degree": {
+   "3": {
+    "terms": 6,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 4
+   },
+   "4": {
+    "terms": 5,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 5
+   },
+   "5": {
+    "terms": 6,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 5
+   },
+   "6": {
+    "terms": 41,
+    "flagged by the shortcut": 2,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 2,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 31
+   },
+   "7": {
+    "terms": 130,
+    "flagged by the shortcut": 7,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 4,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 103,
+    "(b) flagged, vevs inside an invariant of the stored operators, legs hidden singlets": 4,
+    "(b) and not (a)": 0,
+    "(a) and not (b)": 0
+   },
+   "8": {
+    "terms": 488,
+    "flagged by the shortcut": 19,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 16,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 2,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 402,
+    "(b) flagged, vevs inside an invariant of the stored operators, legs hidden singlets": 16,
+    "(b) and not (a)": 0,
+    "(a) and not (b)": 0
+   },
+   "9": {
+    "terms": 1715,
+    "flagged by the shortcut": 51,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 32,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 6,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 1420,
+    "(b) flagged, vevs inside an invariant of the stored operators, legs hidden singlets": 32,
+    "(b) and not (a)": 0,
+    "(a) and not (b)": 0
+   },
+   "10": {
+    "terms": 6795,
+    "flagged by the shortcut": 263,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 128,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 26,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 5455,
+    "(b) flagged, vevs inside an invariant of the stored operators, legs hidden singlets": 128,
+    "(b) and not (a)": 0,
+    "(a) and not (b)": 0
+   }
+  }
+ },
+ "Me": {
+  "shape": [
+   2,
+   5
+  ],
+  "by total degree": {
+   "3": {
+    "terms": 3,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 3
+   },
+   "5": {
+    "terms": 1,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 1
+   },
+   "6": {
+    "terms": 7,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 7
+   },
+   "7": {
+    "terms": 10,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 10
+   },
+   "8": {
+    "terms": 42,
+    "flagged by the shortcut": 1,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 42,
+    "(b) flagged, vevs inside an invariant of the stored operators, legs hidden singlets": 0,
+    "(b) and not (a)": 0,
+    "(a) and not (b)": 0
+   },
+   "9": {
+    "terms": 189,
+    "flagged by the shortcut": 1,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 189,
+    "(b) flagged, vevs inside an invariant of the stored operators, legs hidden singlets": 0,
+    "(b) and not (a)": 0,
+    "(a) and not (b)": 0
+   },
+   "10": {
+    "terms": 753,
+    "flagged by the shortcut": 14,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 6,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 753,
+    "(b) flagged, vevs inside an invariant of the stored operators, legs hidden singlets": 6,
+    "(b) and not (a)": 0,
+    "(a) and not (b)": 0
+   }
+  }
+ },
+ "ML": {
+  "shape": [
+   6,
+   9
+  ],
+  "by total degree": {
+   "3": {
+    "terms": 2,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 2
+   },
+   "4": {
+    "terms": 2,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 1
+   },
+   "5": {
+    "terms": 7,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 7
+   },
+   "6": {
+    "terms": 12,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 11
+   },
+   "7": {
+    "terms": 88,
+    "flagged by the shortcut": 11,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 8,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 2,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 73,
+    "(b) flagged, vevs inside an invariant of the stored operators, legs hidden singlets": 8,
+    "(b) and not (a)": 0,
+    "(a) and not (b)": 0
+   },
+   "8": {
+    "terms": 271,
+    "flagged by the shortcut": 24,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 20,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 223,
+    "(b) flagged, vevs inside an invariant of the stored operators, legs hidden singlets": 20,
+    "(b) and not (a)": 0,
+    "(a) and not (b)": 0
+   },
+   "9": {
+    "terms": 877,
+    "flagged by the shortcut": 46,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 32,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 2,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 677,
+    "(b) flagged, vevs inside an invariant of the stored operators, legs hidden singlets": 32,
+    "(b) and not (a)": 0,
+    "(a) and not (b)": 0
+   },
+   "10": {
+    "terms": 3301,
+    "flagged by the shortcut": 186,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 102,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 18,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 2682,
+    "(b) flagged, vevs inside an invariant of the stored operators, legs hidden singlets": 102,
+    "(b) and not (a)": 0,
+    "(a) and not (b)": 0
+   }
+  }
+ },
+ "MW3": {
+  "shape": [
+   1,
+   1
+  ],
+  "by total degree": {
+   "4": {
+    "terms": 1,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 1
+   },
+   "6": {
+    "terms": 1,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 1
+   },
+   "7": {
+    "terms": 5,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 5
+   },
+   "8": {
+    "terms": 1,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 1
+   },
+   "9": {
+    "terms": 42,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 42
+   },
+   "10": {
+    "terms": 56,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 56
+   }
+  }
+ },
+ "Moctet": {
+  "shape": [
+   1,
+   1
+  ],
+  "by total degree": {
+   "4": {
+    "terms": 1,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 1
+   },
+   "6": {
+    "terms": 1,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 1
+   },
+   "7": {
+    "terms": 5,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 5
+   },
+   "8": {
+    "terms": 1,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 1
+   },
+   "9": {
+    "terms": 42,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 42
+   },
+   "10": {
+    "terms": 56,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 56
+   }
+  }
+ },
+ "yu": {
+  "shape": [
+   4,
+   3,
+   6
+  ],
+  "by total degree": {
+   "3": {
+    "terms": 1,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 1
+   },
+   "4": {
+    "terms": 2,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 2
+   },
+   "5": {
+    "terms": 1,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 1
+   },
+   "6": {
+    "terms": 7,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 7
+   },
+   "7": {
+    "terms": 45,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 45
+   },
+   "8": {
+    "terms": 108,
+    "flagged by the shortcut": 5,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 4,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 108,
+    "(b) flagged, vevs inside an invariant of the stored operators, legs hidden singlets": 4,
+    "(b) and not (a)": 0,
+    "(a) and not (b)": 0
+   },
+   "9": {
+    "terms": 370,
+    "flagged by the shortcut": 30,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 24,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 370,
+    "(b) flagged, vevs inside an invariant of the stored operators, legs hidden singlets": 24,
+    "(b) and not (a)": 0,
+    "(a) and not (b)": 0
+   },
+   "10": {
+    "terms": 1326,
+    "flagged by the shortcut": 55,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 34,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 1326,
+    "(b) flagged, vevs inside an invariant of the stored operators, legs hidden singlets": 34,
+    "(b) and not (a)": 0,
+    "(a) and not (b)": 0
+   }
+  }
+ },
+ "yd": {
+  "shape": [
+   4,
+   11,
+   9
+  ],
+  "by total degree": {
+   "3": {
+    "terms": 4,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 4
+   },
+   "4": {
+    "terms": 3,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 2
+   },
+   "5": {
+    "terms": 7,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 3
+   },
+   "6": {
+    "terms": 51,
+    "flagged by the shortcut": 2,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 2,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 36,
+    "(b) flagged, vevs inside an invariant of the stored operators, legs hidden singlets": 2,
+    "(b) and not (a)": 0,
+    "(a) and not (b)": 0
+   },
+   "7": {
+    "terms": 112,
+    "flagged by the shortcut": 3,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 2,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 75,
+    "(b) flagged, vevs inside an invariant of the stored operators, legs hidden singlets": 2,
+    "(b) and not (a)": 0,
+    "(a) and not (b)": 0
+   },
+   "8": {
+    "terms": 475,
+    "flagged by the shortcut": 14,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 12,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 267,
+    "(b) flagged, vevs inside an invariant of the stored operators, legs hidden singlets": 12,
+    "(b) and not (a)": 0,
+    "(a) and not (b)": 0
+   },
+   "9": {
+    "terms": 1642,
+    "flagged by the shortcut": 65,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 42,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 8,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 1060,
+    "(b) flagged, vevs inside an invariant of the stored operators, legs hidden singlets": 42,
+    "(b) and not (a)": 0,
+    "(a) and not (b)": 0
+   },
+   "10": {
+    "terms": 6276,
+    "flagged by the shortcut": 305,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 186,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 50,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 4286,
+    "(b) flagged, vevs inside an invariant of the stored operators, legs hidden singlets": 186,
+    "(b) and not (a)": 0,
+    "(a) and not (b)": 0
+   }
+  }
+ },
+ "ye": {
+  "shape": [
+   9,
+   5,
+   9
+  ],
+  "by total degree": {
+   "4": {
+    "terms": 2,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 2
+   },
+   "5": {
+    "terms": 8,
+    "flagged by the shortcut": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 0,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 8
+   },
+   "6": {
+    "terms": 26,
+    "flagged by the shortcut": 4,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 4,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 24,
+    "(b) flagged, vevs inside an invariant of the stored operators, legs hidden singlets": 4,
+    "(b) and not (a)": 0,
+    "(a) and not (b)": 0
+   },
+   "7": {
+    "terms": 68,
+    "flagged by the shortcut": 4,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 4,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 48,
+    "(b) flagged, vevs inside an invariant of the stored operators, legs hidden singlets": 4,
+    "(b) and not (a)": 0,
+    "(a) and not (b)": 0
+   },
+   "8": {
+    "terms": 302,
+    "flagged by the shortcut": 20,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 12,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 0,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 180,
+    "(b) flagged, vevs inside an invariant of the stored operators, legs hidden singlets": 12,
+    "(b) and not (a)": 0,
+    "(a) and not (b)": 0
+   },
+   "9": {
+    "terms": 1136,
+    "flagged by the shortcut": 96,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 64,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 20,
+    "(a) not flagged, outside every invariant": 0,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 728,
+    "(b) flagged, vevs inside an invariant of the stored operators, legs hidden singlets": 64,
+    "(b) and not (a)": 0,
+    "(a) and not (b)": 0
+   },
+   "10": {
+    "terms": 3676,
+    "flagged by the shortcut": 218,
+    "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 136,
+    "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 24,
+    "(a) not flagged, outside every invariant": 2,
+    "(c) terms whose legs are neutral under the hidden roots without hypercharge": 2590,
+    "(b) flagged, vevs inside an invariant of the stored operators, legs hidden singlets": 136,
+    "(b) and not (a)": 0,
+    "(a) and not (b)": 0
+   }
+  }
+ },
+ "totals": {
+  "terms": 30819,
+  "flagged by the shortcut": 1449,
+  "(a) flagged, inside an invariant of the whole hidden group, legs hidden singlets": 874,
+  "(a) flagged, inside an invariant of the whole hidden group, a leg with hidden charge": 160,
+  "(a) not flagged, outside every invariant": 2,
+  "(c) terms whose legs are neutral under the hidden roots without hypercharge": 23699,
+  "(b) flagged, vevs inside an invariant of the stored operators, legs hidden singlets": 874,
+  "(b) and not (a)": 0,
+  "(a) and not (b)": 0
+ },
+ "seconds": 99
+}

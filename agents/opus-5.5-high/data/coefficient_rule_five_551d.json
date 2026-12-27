@@ -1,0 +1,155 @@
+{
+"note": "Degree-5 coefficients of W of 551D40AD725A, d^5 W / (g^3 alpha'), closed form on the z plane, worst difference of |value| between the orderings.",
+"rows": [
+{
+"fields": [
+5,
+130,
+150,
+252,
+270
+],
+"twist": 2,
+"mu": 7.489264611036063e-19,
+"spread": 1.6918355185122598e-06,
+"orderings": 3,
+"Monte Carlo before": -0.002004792974231093,
+"its error": 0.007455044494913732
+},
+{
+"fields": [
+6,
+130,
+154,
+252,
+270
+],
+"twist": 2,
+"mu": 2.8041288783192884,
+"spread": 2.537753277742638e-06,
+"orderings": 3,
+"Monte Carlo before": 2.808688874948798,
+"its error": 0.008249787559815291
+},
+{
+"fields": [
+7,
+39,
+74,
+137,
+173
+],
+"twist": 2,
+"mu": 3.965637090361192,
+"spread": 8.881784197001252e-16,
+"orderings": 3,
+"Monte Carlo before": 3.9697972141129627,
+"its error": 0.006414533495848307
+},
+{
+"fields": [
+7,
+59,
+111,
+157,
+173
+],
+"twist": 2,
+"mu": -1.440937702582246,
+"spread": 2.220446049250313e-16,
+"orderings": 3,
+"Monte Carlo before": -1.4471954445054964,
+"its error": 0.004596191409369388
+},
+{
+"fields": [
+8,
+59,
+111,
+156,
+173
+],
+"twist": 2,
+"mu": 2.524699387778946,
+"spread": 4.440892098500626e-16,
+"orderings": 3,
+"Monte Carlo before": 2.5275794780430685,
+"its error": 0.009209160523900145
+},
+{
+"fields": [
+39,
+82,
+172,
+188,
+231
+],
+"twist": 2,
+"mu": 3.965637090361193,
+"spread": 8.881784197001252e-16,
+"orderings": 3,
+"Monte Carlo before": 3.9688365420624283,
+"its error": 0.005124078083033723
+},
+{
+"fields": [
+47,
+57,
+126,
+130,
+229
+],
+"twist": 2,
+"mu": -3.5329810004125712,
+"spread": 0.0,
+"orderings": 3,
+"Monte Carlo before": -3.5434518922396543,
+"its error": 0.007632729330641297
+},
+{
+"fields": [
+48,
+82,
+172,
+188,
+209
+],
+"twist": 2,
+"mu": 3.965637090361192,
+"spread": 8.881784197001252e-16,
+"orderings": 3,
+"Monte Carlo before": 3.976007030591626,
+"its error": 0.007333984452953541
+},
+{
+"fields": [
+50,
+82,
+172,
+188,
+208
+],
+"twist": 2,
+"mu": -3.965637090361192,
+"spread": 8.881784197001252e-16,
+"orderings": 3,
+"Monte Carlo before": -3.976007030591626,
+"its error": 0.007333984452953541
+},
+{
+"fields": [
+154,
+172,
+252,
+254,
+270
+],
+"twist": 2,
+"mu": -5.608257756638577,
+"spread": 0.0,
+"orderings": 3,
+"Monte Carlo before": -5.611207571756334,
+"its error": 0.005905782267550607
+}
+]
+}

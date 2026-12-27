@@ -1,0 +1,2285 @@
+{
+ "T1": {
+  "order of W": 3,
+  "light neutral classes": {
+   "K": 75,
+   "other": 6
+  },
+  "pairs": {
+   "f": {
+    "massless in W": 6,
+    "mass from K": 2,
+    "class 2W": 0,
+    "other class": 4,
+    "vevs": [
+     0,
+     0
+    ]
+   },
+   "D": {
+    "massless in W": 1,
+    "mass from K": 1,
+    "class 2W": 0,
+    "other class": 0,
+    "vevs": [
+     4
+    ]
+   },
+   "d": {
+    "massless in W": 2,
+    "mass from K": 1,
+    "class 2W": 0,
+    "other class": 1,
+    "vevs": [
+     0
+    ]
+   },
+   "e": {
+    "massless in W": 3,
+    "mass from K": 1,
+    "class 2W": 0,
+    "other class": 2,
+    "vevs": [
+     0
+    ]
+   },
+   "L": {
+    "massless in W": 6,
+    "mass from K": 6,
+    "class 2W": 0,
+    "other class": 0,
+    "vevs": [
+     0,
+     0,
+     0,
+     2,
+     2,
+     2
+    ]
+   }
+  },
+  "half-charged fermions [all, K, K or Higgs]": [
+   8,
+   4,
+   4
+  ],
+  "pairs without mass from K": {
+   "f": {
+    "pairs with K or a light neutral field on": 6,
+    "pairs with K, loops or a light neutral field on": 6,
+    "fewest loops of each class pair": [],
+    "classes reached by loops": [],
+    "with Higgs vevs": [],
+    "pairs with K": 2,
+    "pairs with K or loops": 2,
+    "pairs with K, loops or Higgs vevs": 2
+   },
+   "d": {
+    "pairs with K or a light neutral field on": 2,
+    "pairs with K, loops or a light neutral field on": 2,
+    "fewest loops of each class pair": [],
+    "classes reached by loops": [],
+    "with Higgs vevs": [],
+    "pairs with K": 1,
+    "pairs with K or loops": 1,
+    "pairs with K, loops or Higgs vevs": 1
+   },
+   "e": {
+    "pairs with K or a light neutral field on": 3,
+    "pairs with K, loops or a light neutral field on": 3,
+    "fewest loops of each class pair": [],
+    "classes reached by loops": [],
+    "with Higgs vevs": [],
+    "pairs with K": 1,
+    "pairs with K or loops": 1,
+    "pairs with K, loops or Higgs vevs": 1
+   }
+  },
+  "cubic terms of the light fields": {
+   "Q u H": 1,
+   "Q d L": 3,
+   "u d d": 1,
+   "f D L": 2,
+   "f f eb": 4,
+   "f- f- e": 4,
+   "Q Q db": 4,
+   "u db e": 2,
+   "f f- N": 4,
+   "d db N": 2
+  },
+  "mu of the Higgs pairs": {
+   "other": 1,
+   "K": 1
+  },
+  "Yukawa ranks [W, W or K], best choices": [
+   {
+    "mu": "other",
+    "up": [
+     1,
+     2
+    ],
+    "down": [
+     2,
+     2
+    ],
+    "lepton": [
+     0,
+     6
+    ]
+   },
+   {
+    "mu": "K",
+    "up": [
+     1,
+     1
+    ],
+    "down": [
+     1,
+     2
+    ],
+    "lepton": [
+     0,
+     5
+    ]
+   }
+  ],
+  "vevs in the set": 75,
+  "tau(f) + tau(D), tau(f) + tau(t), tau(f) + 2 tau(D)": [
+   2,
+   0,
+   1
+  ]
+ },
+ "X": {
+  "order of W": 3,
+  "light neutral classes": {
+   "other": 71,
+   "K": 52
+  },
+  "pairs": {
+   "f": {
+    "massless in W": 24,
+    "mass from K": 22,
+    "class 2W": 0,
+    "other class": 2,
+    "vevs": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   "D": {
+    "massless in W": 8,
+    "mass from K": 6,
+    "class 2W": 0,
+    "other class": 2,
+    "vevs": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     2
+    ]
+   },
+   "t": {
+    "massless in W": 8,
+    "mass from K": 6,
+    "class 2W": 0,
+    "other class": 2,
+    "vevs": [
+     0,
+     0,
+     0,
+     0,
+     3,
+     3
+    ]
+   },
+   "d": {
+    "massless in W": 5,
+    "mass from K": 5,
+    "class 2W": 0,
+    "other class": 0,
+    "vevs": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "L": {
+    "massless in W": 3,
+    "mass from K": 3,
+    "class 2W": 0,
+    "other class": 0,
+    "vevs": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "half-charged fermions [all, K, K or Higgs]": [
+   40,
+   34,
+   34
+  ],
+  "pairs without mass from K": {
+   "f": {
+    "pairs with K or a light neutral field on": 24,
+    "pairs with K, loops or a light neutral field on": 24,
+    "fewest loops of each class pair": [],
+    "classes reached by loops": [],
+    "with Higgs vevs": [],
+    "pairs with K": 22,
+    "pairs with K or loops": 22,
+    "pairs with K, loops or Higgs vevs": 22
+   },
+   "D": {
+    "pairs with K or a light neutral field on": 8,
+    "pairs with K, loops or a light neutral field on": 8,
+    "fewest loops of each class pair": [],
+    "classes reached by loops": [],
+    "with Higgs vevs": [],
+    "pairs with K": 6,
+    "pairs with K or loops": 6,
+    "pairs with K, loops or Higgs vevs": 6
+   },
+   "t": {
+    "pairs with K or a light neutral field on": 8,
+    "pairs with K, loops or a light neutral field on": 8,
+    "fewest loops of each class pair": [],
+    "classes reached by loops": [],
+    "with Higgs vevs": [],
+    "pairs with K": 6,
+    "pairs with K or loops": 6,
+    "pairs with K, loops or Higgs vevs": 6
+   }
+  },
+  "cubic terms of the light fields": {
+   "Q u H": 2,
+   "L L e": 2,
+   "u d d": 2,
+   "f- f- e": 2,
+   "t u f": 2,
+   "u db e": 2
+  },
+  "mu of the Higgs pairs": {
+   "K": 2,
+   "other": 2
+  },
+  "Yukawa ranks [W, W or K], best choices": [
+   {
+    "mu": "K",
+    "up": [
+     1,
+     1
+    ],
+    "down": [
+     0,
+     3
+    ],
+    "lepton": [
+     1,
+     3
+    ]
+   },
+   {
+    "mu": "K",
+    "up": [
+     1,
+     2
+    ],
+    "down": [
+     0,
+     3
+    ],
+    "lepton": [
+     1,
+     1
+    ]
+   },
+   {
+    "mu": "other",
+    "up": [
+     1,
+     3
+    ],
+    "down": [
+     0,
+     3
+    ],
+    "lepton": [
+     1,
+     3
+    ]
+   }
+  ],
+  "vevs in the set": 54,
+  "tau(f) + tau(D), tau(f) + tau(t), tau(f) + 2 tau(D)": [
+   1,
+   1,
+   2
+  ]
+ },
+ "A": {
+  "order of W": 3,
+  "light neutral classes": {
+   "K": 15
+  },
+  "pairs": {
+   "D": {
+    "massless in W": 1,
+    "mass from K": 0,
+    "class 2W": 1,
+    "other class": 0
+   },
+   "t": {
+    "massless in W": 1,
+    "mass from K": 0,
+    "class 2W": 1,
+    "other class": 0
+   },
+   "L": {
+    "massless in W": 1,
+    "mass from K": 1,
+    "class 2W": 0,
+    "other class": 0,
+    "vevs": [
+     0
+    ]
+   }
+  },
+  "half-charged fermions [all, K, K or Higgs]": [
+   2,
+   0,
+   0
+  ],
+  "pairs without mass from K": {
+   "D": {
+    "pairs with K or a light neutral field on": 0,
+    "pairs with K, loops or a light neutral field on": 0,
+    "fewest loops of each class pair": [],
+    "classes reached by loops": [],
+    "with Higgs vevs": [],
+    "pairs with K": 0,
+    "pairs with K or loops": 0,
+    "pairs with K, loops or Higgs vevs": 0
+   },
+   "t": {
+    "pairs with K or a light neutral field on": 0,
+    "pairs with K, loops or a light neutral field on": 0,
+    "fewest loops of each class pair": [],
+    "classes reached by loops": [],
+    "with Higgs vevs": [],
+    "pairs with K": 0,
+    "pairs with K or loops": 0,
+    "pairs with K, loops or Higgs vevs": 0
+   }
+  },
+  "cubic terms of the light fields": {
+   "Q u H": 2,
+   "Q d L": 3,
+   "L L e": 3,
+   "u d d": 1,
+   "tb D Q": 1
+  },
+  "mu of the Higgs pairs": {
+   "K": 1,
+   "2W": 1
+  },
+  "Yukawa ranks [W, W or K], best choices": [
+   {
+    "mu": "K",
+    "up": [
+     3,
+     3
+    ],
+    "down": [
+     2,
+     3
+    ],
+    "lepton": [
+     3,
+     3
+    ]
+   },
+   {
+    "mu": "2W",
+    "up": [
+     3,
+     3
+    ],
+    "down": [
+     2,
+     3
+    ],
+    "lepton": [
+     2,
+     3
+    ]
+   }
+  ],
+  "vevs in the set": 40,
+  "tau(f) + tau(D), tau(f) + tau(t), tau(f) + 2 tau(D)": [
+   1,
+   1,
+   2
+  ]
+ },
+ "P34": {
+  "order of W": 3,
+  "light neutral classes": {
+   "K": 60,
+   "other": 6
+  },
+  "pairs": {
+   "f": {
+    "massless in W": 8,
+    "mass from K": 4,
+    "class 2W": 4,
+    "other class": 0,
+    "vevs": [
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   "D": {
+    "massless in W": 2,
+    "mass from K": 2,
+    "class 2W": 0,
+    "other class": 0,
+    "vevs": [
+     1,
+     1
+    ]
+   },
+   "t": {
+    "massless in W": 4,
+    "mass from K": 0,
+    "class 2W": 4,
+    "other class": 0
+   },
+   "d": {
+    "massless in W": 2,
+    "mass from K": 2,
+    "class 2W": 0,
+    "other class": 0,
+    "vevs": [
+     0,
+     0
+    ]
+   },
+   "L": {
+    "massless in W": 2,
+    "mass from K": 2,
+    "class 2W": 0,
+    "other class": 0,
+    "vevs": [
+     0,
+     0
+    ]
+   }
+  },
+  "half-charged fermions [all, K, K or Higgs]": [
+   12,
+   8,
+   12
+  ],
+  "pairs without mass from K": {
+   "f": {
+    "pairs with K or a light neutral field on": 4,
+    "pairs with K, loops or a light neutral field on": 8,
+    "fewest loops of each class pair": [
+     1,
+     1
+    ],
+    "classes reached by loops": [
+     "2W"
+    ],
+    "with Higgs vevs": [
+     "2W"
+    ],
+    "pairs with K": 4,
+    "pairs with K or loops": 8,
+    "pairs with K, loops or Higgs vevs": 8
+   },
+   "t": {
+    "pairs with K or a light neutral field on": 0,
+    "pairs with K, loops or a light neutral field on": 4,
+    "fewest loops of each class pair": [
+     2,
+     2
+    ],
+    "classes reached by loops": [
+     "2W"
+    ],
+    "with Higgs vevs": [
+     "2W"
+    ],
+    "pairs with K": 0,
+    "pairs with K or loops": 4,
+    "pairs with K, loops or Higgs vevs": 4
+   }
+  },
+  "cubic terms of the light fields": {
+   "Q u H": 2,
+   "Q d L": 3,
+   "L L e": 2,
+   "u d d": 3,
+   "f D L": 2,
+   "f- D H": 2,
+   "f- f- e": 4,
+   "t d f-": 4,
+   "tb D Q": 2,
+   "tb tb d": 2,
+   "Q Q db": 2,
+   "u db e": 2
+  },
+  "mu of the Higgs pairs": {
+   "2W": 1,
+   "K": 1
+  },
+  "Yukawa ranks [W, W or K], best choices": [
+   {
+    "mu": "2W",
+    "up": [
+     3,
+     3
+    ],
+    "down": [
+     3,
+     3
+    ],
+    "lepton": [
+     1,
+     3
+    ]
+   },
+   {
+    "mu": "K",
+    "up": [
+     3,
+     3
+    ],
+    "down": [
+     2,
+     3
+    ],
+    "lepton": [
+     1,
+     3
+    ]
+   }
+  ],
+  "vevs in the set": 64,
+  "tau(f) + tau(D), tau(f) + tau(t), tau(f) + 2 tau(D)": [
+   1,
+   1,
+   2
+  ]
+ },
+ "P44": {
+  "order of W": 3,
+  "light neutral classes": {
+   "other": 6,
+   "K": 64
+  },
+  "pairs": {
+   "f": {
+    "massless in W": 10,
+    "mass from K": 4,
+    "class 2W": 6,
+    "other class": 0,
+    "vevs": [
+     3,
+     3,
+     4,
+     4
+    ]
+   },
+   "D": {
+    "massless in W": 4,
+    "mass from K": 4,
+    "class 2W": 0,
+    "other class": 0,
+    "vevs": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   "t": {
+    "massless in W": 6,
+    "mass from K": 2,
+    "class 2W": 4,
+    "other class": 0,
+    "vevs": [
+     0,
+     0
+    ]
+   },
+   "d": {
+    "massless in W": 2,
+    "mass from K": 2,
+    "class 2W": 0,
+    "other class": 0,
+    "vevs": [
+     0,
+     0
+    ]
+   },
+   "L": {
+    "massless in W": 1,
+    "mass from K": 1,
+    "class 2W": 0,
+    "other class": 0,
+    "vevs": [
+     0
+    ]
+   }
+  },
+  "half-charged fermions [all, K, K or Higgs]": [
+   18,
+   12,
+   14
+  ],
+  "pairs without mass from K": {
+   "f": {
+    "pairs with K or a light neutral field on": 8,
+    "pairs with K, loops or a light neutral field on": 10,
+    "fewest loops of each class pair": [
+     1,
+     2
+    ],
+    "classes reached by loops": [
+     "2W"
+    ],
+    "with Higgs vevs": [
+     "2W"
+    ],
+    "pairs with K": 4,
+    "pairs with K or loops": 10,
+    "pairs with K, loops or Higgs vevs": 10
+   },
+   "t": {
+    "pairs with K or a light neutral field on": 2,
+    "pairs with K, loops or a light neutral field on": 6,
+    "fewest loops of each class pair": [
+     2,
+     4
+    ],
+    "classes reached by loops": [
+     "2W"
+    ],
+    "with Higgs vevs": [
+     "2W"
+    ],
+    "pairs with K": 2,
+    "pairs with K or loops": 6,
+    "pairs with K, loops or Higgs vevs": 6
+   }
+  },
+  "cubic terms of the light fields": {
+   "Q u H": 1,
+   "Q d L": 2,
+   "u d d": 3,
+   "f D L": 1,
+   "f- D H": 1,
+   "f- f- e": 5,
+   "t u f": 1,
+   "t d f-": 3,
+   "tb D Q": 3,
+   "tb tb d": 3,
+   "Q Q db": 1,
+   "u db e": 2,
+   "f f- N": 2
+  },
+  "mu of the Higgs pairs": {
+   "K": 1
+  },
+  "Yukawa ranks [W, W or K], best choices": [
+   {
+    "mu": "K",
+    "up": [
+     2,
+     3
+    ],
+    "down": [
+     3,
+     3
+    ],
+    "lepton": [
+     0,
+     2
+    ]
+   }
+  ],
+  "vevs in the set": 68,
+  "tau(f) + tau(D), tau(f) + tau(t), tau(f) + 2 tau(D)": [
+   1,
+   1,
+   0
+  ]
+ },
+ "P29": {
+  "order of W": 3,
+  "light neutral classes": {
+   "K": 31,
+   "other": 5
+  },
+  "pairs": {
+   "f": {
+    "massless in W": 10,
+    "mass from K": 2,
+    "class 2W": 7,
+    "other class": 1,
+    "vevs": [
+     3,
+     3
+    ]
+   },
+   "D": {
+    "massless in W": 3,
+    "mass from K": 2,
+    "class 2W": 0,
+    "other class": 1,
+    "vevs": [
+     1,
+     1
+    ]
+   },
+   "t": {
+    "massless in W": 3,
+    "mass from K": 0,
+    "class 2W": 0,
+    "other class": 3
+   },
+   "L": {
+    "massless in W": 2,
+    "mass from K": 2,
+    "class 2W": 0,
+    "other class": 0,
+    "vevs": [
+     0,
+     0
+    ]
+   }
+  },
+  "half-charged fermions [all, K, K or Higgs]": [
+   16,
+   6,
+   10
+  ],
+  "pairs without mass from K": {
+   "f": {
+    "pairs with K or a light neutral field on": 2,
+    "pairs with K, loops or a light neutral field on": 9,
+    "fewest loops of each class pair": [
+     1,
+     1
+    ],
+    "classes reached by loops": [
+     "2W"
+    ],
+    "with Higgs vevs": [
+     "2W"
+    ],
+    "pairs with K": 2,
+    "pairs with K or loops": 9,
+    "pairs with K, loops or Higgs vevs": 9
+   },
+   "D": {
+    "pairs with K or a light neutral field on": 3,
+    "pairs with K, loops or a light neutral field on": 3,
+    "fewest loops of each class pair": [
+     1,
+     1,
+     2,
+     2
+    ],
+    "classes reached by loops": [
+     "2W"
+    ],
+    "with Higgs vevs": [
+     "2W"
+    ],
+    "pairs with K": 2,
+    "pairs with K or loops": 3,
+    "pairs with K, loops or Higgs vevs": 3
+   },
+   "t": {
+    "pairs with K or a light neutral field on": 3,
+    "pairs with K, loops or a light neutral field on": 3,
+    "fewest loops of each class pair": [],
+    "classes reached by loops": [],
+    "with Higgs vevs": [],
+    "pairs with K": 0,
+    "pairs with K or loops": 0,
+    "pairs with K, loops or Higgs vevs": 0
+   }
+  },
+  "cubic terms of the light fields": {
+   "Q u H": 1,
+   "Q d L": 2,
+   "L L e": 2,
+   "f D L": 7,
+   "f- D H": 2,
+   "f- f- e": 2,
+   "t u f": 1,
+   "t d f-": 1,
+   "tb D Q": 3,
+   "D D N": 2,
+   "t tb N": 1
+  },
+  "mu of the Higgs pairs": {
+   "2W": 1,
+   "K": 1,
+   "other": 1
+  },
+  "Yukawa ranks [W, W or K], best choices": [
+   {
+    "mu": "2W",
+    "up": [
+     1,
+     1
+    ],
+    "down": [
+     1,
+     2
+    ],
+    "lepton": [
+     1,
+     3
+    ]
+   },
+   {
+    "mu": "K",
+    "up": [
+     1,
+     1
+    ],
+    "down": [
+     1,
+     2
+    ],
+    "lepton": [
+     0,
+     2
+    ]
+   },
+   {
+    "mu": "other",
+    "up": [
+     1,
+     2
+    ],
+    "down": [
+     0,
+     2
+    ],
+    "lepton": [
+     1,
+     3
+    ]
+   }
+  ],
+  "vevs in the set": 39,
+  "tau(f) + tau(D), tau(f) + tau(t), tau(f) + 2 tau(D)": [
+   1,
+   1,
+   null
+  ]
+ },
+ "P36": {
+  "order of W": 3,
+  "light neutral classes": {
+   "other": 19,
+   "K": 47
+  },
+  "pairs": {
+   "f": {
+    "massless in W": 8,
+    "mass from K": 4,
+    "class 2W": 1,
+    "other class": 3,
+    "vevs": [
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   "D": {
+    "massless in W": 3,
+    "mass from K": 2,
+    "class 2W": 0,
+    "other class": 1,
+    "vevs": [
+     1,
+     1
+    ]
+   },
+   "t": {
+    "massless in W": 4,
+    "mass from K": 0,
+    "class 2W": 3,
+    "other class": 1
+   },
+   "d": {
+    "massless in W": 2,
+    "mass from K": 1,
+    "class 2W": 1,
+    "other class": 0,
+    "vevs": [
+     0
+    ]
+   },
+   "L": {
+    "massless in W": 2,
+    "mass from K": 2,
+    "class 2W": 0,
+    "other class": 0,
+    "vevs": [
+     0,
+     0
+    ]
+   }
+  },
+  "half-charged fermions [all, K, K or Higgs]": [
+   14,
+   8,
+   10
+  ],
+  "pairs without mass from K": {
+   "f": {
+    "pairs with K or a light neutral field on": 4,
+    "pairs with K, loops or a light neutral field on": 7,
+    "fewest loops of each class pair": [
+     1
+    ],
+    "classes reached by loops": [
+     "2W"
+    ],
+    "with Higgs vevs": [
+     "2W"
+    ],
+    "pairs with K": 4,
+    "pairs with K or loops": 5,
+    "pairs with K, loops or Higgs vevs": 5
+   },
+   "D": {
+    "pairs with K or a light neutral field on": 3,
+    "pairs with K, loops or a light neutral field on": 3,
+    "fewest loops of each class pair": [
+     1,
+     1
+    ],
+    "classes reached by loops": [
+     "2W"
+    ],
+    "with Higgs vevs": [
+     "2W"
+    ],
+    "pairs with K": 2,
+    "pairs with K or loops": 2,
+    "pairs with K, loops or Higgs vevs": 2
+   },
+   "t": {
+    "pairs with K or a light neutral field on": 0,
+    "pairs with K, loops or a light neutral field on": 3,
+    "fewest loops of each class pair": [
+     2,
+     2
+    ],
+    "classes reached by loops": [
+     "2W"
+    ],
+    "with Higgs vevs": [
+     "2W"
+    ],
+    "pairs with K": 0,
+    "pairs with K or loops": 3,
+    "pairs with K, loops or Higgs vevs": 3
+   },
+   "d": {
+    "pairs with K or a light neutral field on": 2,
+    "pairs with K, loops or a light neutral field on": 2,
+    "fewest loops of each class pair": [
+     2
+    ],
+    "classes reached by loops": [
+     "2W"
+    ],
+    "with Higgs vevs": [
+     "2W"
+    ],
+    "pairs with K": 1,
+    "pairs with K or loops": 2,
+    "pairs with K, loops or Higgs vevs": 2
+   }
+  },
+  "cubic terms of the light fields": {
+   "Q u H": 5,
+   "Q d L": 7,
+   "L L e": 2,
+   "u d d": 7,
+   "f D L": 4,
+   "f- D H": 4,
+   "f- f- e": 4,
+   "t d f-": 6,
+   "tb D Q": 5,
+   "tb tb d": 3,
+   "Q Q db": 2,
+   "u db e": 2,
+   "D D N": 1
+  },
+  "mu of the Higgs pairs": {
+   "2W": 1,
+   "K": 2,
+   "other": 3
+  },
+  "Yukawa ranks [W, W or K], best choices": [
+   {
+    "mu": "2W",
+    "up": [
+     3,
+     3
+    ],
+    "down": [
+     3,
+     3
+    ],
+    "lepton": [
+     1,
+     3
+    ]
+   },
+   {
+    "mu": "K",
+    "up": [
+     3,
+     3
+    ],
+    "down": [
+     2,
+     3
+    ],
+    "lepton": [
+     1,
+     3
+    ]
+   },
+   {
+    "mu": "other",
+    "up": [
+     3,
+     3
+    ],
+    "down": [
+     2,
+     3
+    ],
+    "lepton": [
+     0,
+     2
+    ]
+   },
+   {
+    "mu": "other",
+    "up": [
+     2,
+     3
+    ],
+    "down": [
+     3,
+     3
+    ],
+    "lepton": [
+     1,
+     3
+    ]
+   }
+  ],
+  "vevs in the set": 54,
+  "tau(f) + tau(D), tau(f) + tau(t), tau(f) + 2 tau(D)": [
+   1,
+   1,
+   null
+  ]
+ },
+ "P53": {
+  "order of W": 3,
+  "light neutral classes": {
+   "K": 70
+  },
+  "pairs": {
+   "f": {
+    "massless in W": 12,
+    "mass from K": 0,
+    "class 2W": 12,
+    "other class": 0
+   },
+   "D": {
+    "massless in W": 4,
+    "mass from K": 0,
+    "class 2W": 4,
+    "other class": 0
+   },
+   "t": {
+    "massless in W": 4,
+    "mass from K": 0,
+    "class 2W": 4,
+    "other class": 0
+   },
+   "d": {
+    "massless in W": 5,
+    "mass from K": 5,
+    "class 2W": 0,
+    "other class": 0,
+    "vevs": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "L": {
+    "massless in W": 3,
+    "mass from K": 3,
+    "class 2W": 0,
+    "other class": 0,
+    "vevs": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "half-charged fermions [all, K, K or Higgs]": [
+   20,
+   0,
+   0
+  ],
+  "pairs without mass from K": {
+   "f": {
+    "pairs with K or a light neutral field on": 0,
+    "pairs with K, loops or a light neutral field on": 0,
+    "fewest loops of each class pair": [],
+    "classes reached by loops": [],
+    "with Higgs vevs": [],
+    "pairs with K": 0,
+    "pairs with K or loops": 0,
+    "pairs with K, loops or Higgs vevs": 0
+   },
+   "D": {
+    "pairs with K or a light neutral field on": 0,
+    "pairs with K, loops or a light neutral field on": 0,
+    "fewest loops of each class pair": [],
+    "classes reached by loops": [],
+    "with Higgs vevs": [],
+    "pairs with K": 0,
+    "pairs with K or loops": 0,
+    "pairs with K, loops or Higgs vevs": 0
+   },
+   "t": {
+    "pairs with K or a light neutral field on": 0,
+    "pairs with K, loops or a light neutral field on": 0,
+    "fewest loops of each class pair": [],
+    "classes reached by loops": [],
+    "with Higgs vevs": [],
+    "pairs with K": 0,
+    "pairs with K or loops": 0,
+    "pairs with K, loops or Higgs vevs": 0
+   }
+  },
+  "cubic terms of the light fields": {
+   "Q u H": 1,
+   "L L e": 1,
+   "u d d": 1,
+   "u db e": 2
+  },
+  "mu of the Higgs pairs": {
+   "K": 1
+  },
+  "Yukawa ranks [W, W or K], best choices": [
+   {
+    "mu": "K",
+    "up": [
+     1,
+     3
+    ],
+    "down": [
+     0,
+     3
+    ],
+    "lepton": [
+     1,
+     3
+    ]
+   }
+  ],
+  "vevs in the set": 73,
+  "tau(f) + tau(D), tau(f) + tau(t), tau(f) + 2 tau(D)": [
+   1,
+   1,
+   2
+  ]
+ },
+ "count: one pair +-1/2, mu allowed": {
+  "order of W": 3,
+  "light neutral classes": {
+   "K": 7
+  },
+  "pairs": {
+   "f": {
+    "massless in W": 1,
+    "mass from K": 0,
+    "class 2W": 1,
+    "other class": 0
+   }
+  },
+  "half-charged fermions [all, K, K or Higgs]": [
+   1,
+   0,
+   0
+  ],
+  "pairs without mass from K": {
+   "f": {
+    "pairs with K or a light neutral field on": 0,
+    "pairs with K, loops or a light neutral field on": 0,
+    "fewest loops of each class pair": [],
+    "classes reached by loops": [],
+    "with Higgs vevs": [],
+    "pairs with K": 0,
+    "pairs with K or loops": 0,
+    "pairs with K, loops or Higgs vevs": 0
+   }
+  },
+  "cubic terms of the light fields": {
+   "Q d L": 3,
+   "L L e": 3,
+   "u d d": 3,
+   "f- f- e": 1
+  },
+  "mu of the Higgs pairs": {},
+  "Yukawa ranks [W, W or K], best choices": [],
+  "vevs in the set": 61,
+  "tau(f) + tau(D), tau(f) + tau(t), tau(f) + 2 tau(D)": [
+   1,
+   1,
+   1
+  ]
+ },
+ "count: content of A": {
+  "order of W": 3,
+  "light neutral classes": {
+   "K": 9
+  },
+  "pairs": {
+   "D": {
+    "massless in W": 1,
+    "mass from K": 0,
+    "class 2W": 1,
+    "other class": 0
+   },
+   "t": {
+    "massless in W": 1,
+    "mass from K": 0,
+    "class 2W": 1,
+    "other class": 0
+   },
+   "L": {
+    "massless in W": 1,
+    "mass from K": 1,
+    "class 2W": 0,
+    "other class": 0,
+    "vevs": [
+     0
+    ]
+   }
+  },
+  "half-charged fermions [all, K, K or Higgs]": [
+   2,
+   0,
+   0
+  ],
+  "pairs without mass from K": {
+   "D": {
+    "pairs with K or a light neutral field on": 0,
+    "pairs with K, loops or a light neutral field on": 0,
+    "fewest loops of each class pair": [],
+    "classes reached by loops": [],
+    "with Higgs vevs": [],
+    "pairs with K": 0,
+    "pairs with K or loops": 0,
+    "pairs with K, loops or Higgs vevs": 0
+   },
+   "t": {
+    "pairs with K or a light neutral field on": 0,
+    "pairs with K, loops or a light neutral field on": 0,
+    "fewest loops of each class pair": [],
+    "classes reached by loops": [],
+    "with Higgs vevs": [],
+    "pairs with K": 0,
+    "pairs with K or loops": 0,
+    "pairs with K, loops or Higgs vevs": 0
+   }
+  },
+  "cubic terms of the light fields": {
+   "Q u H": 2,
+   "Q d L": 3,
+   "L L e": 3,
+   "u d d": 1,
+   "tb D Q": 1
+  },
+  "mu of the Higgs pairs": {
+   "K": 1,
+   "2W": 1
+  },
+  "Yukawa ranks [W, W or K], best choices": [
+   {
+    "mu": "K",
+    "up": [
+     3,
+     3
+    ],
+    "down": [
+     2,
+     3
+    ],
+    "lepton": [
+     3,
+     3
+    ]
+   },
+   {
+    "mu": "2W",
+    "up": [
+     3,
+     3
+    ],
+    "down": [
+     2,
+     3
+    ],
+    "lepton": [
+     2,
+     3
+    ]
+   }
+  ],
+  "vevs in the set": 64,
+  "tau(f) + tau(D), tau(f) + tau(t), tau(f) + 2 tau(D)": [
+   1,
+   1,
+   2
+  ]
+ },
+ "count: two pairs +-1/2, mu allowed": {
+  "order of W": 3,
+  "light neutral classes": {
+   "K": 30
+  },
+  "pairs": {
+   "f": {
+    "massless in W": 2,
+    "mass from K": 2,
+    "class 2W": 0,
+    "other class": 0,
+    "vevs": [
+     2,
+     2
+    ]
+   }
+  },
+  "half-charged fermions [all, K, K or Higgs]": [
+   2,
+   2,
+   2
+  ],
+  "pairs without mass from K": {},
+  "cubic terms of the light fields": {
+   "Q d L": 3,
+   "L L e": 1,
+   "u d d": 3
+  },
+  "mu of the Higgs pairs": {},
+  "Yukawa ranks [W, W or K], best choices": [],
+  "vevs in the set": 73,
+  "tau(f) + tau(D), tau(f) + tau(t), tau(f) + 2 tau(D)": [
+   1,
+   1,
+   1
+  ]
+ },
+ "count: two pairs +-1/2, two Higgs pairs, QdL forbidden": {
+  "order of W": 3,
+  "light neutral classes": {
+   "K": 20
+  },
+  "pairs": {
+   "f": {
+    "massless in W": 2,
+    "mass from K": 2,
+    "class 2W": 0,
+    "other class": 0,
+    "vevs": [
+     0,
+     2
+    ]
+   },
+   "L": {
+    "massless in W": 2,
+    "mass from K": 2,
+    "class 2W": 0,
+    "other class": 0,
+    "vevs": [
+     0,
+     0
+    ]
+   }
+  },
+  "half-charged fermions [all, K, K or Higgs]": [
+   2,
+   2,
+   2
+  ],
+  "pairs without mass from K": {},
+  "cubic terms of the light fields": {
+   "Q u H": 1,
+   "u d d": 1
+  },
+  "mu of the Higgs pairs": {
+   "K": 1
+  },
+  "Yukawa ranks [W, W or K], best choices": [
+   {
+    "mu": "K",
+    "up": [
+     2,
+     3
+    ],
+    "down": [
+     0,
+     1
+    ],
+    "lepton": [
+     0,
+     2
+    ]
+   }
+  ],
+  "vevs in the set": 75,
+  "tau(f) + tau(D), tau(f) + tau(t), tau(f) + 2 tau(D)": [
+   1,
+   1,
+   1
+  ]
+ },
+ "count: peso 22: f4 L2 D2 t2 d2": {
+  "order of W": 3,
+  "light neutral classes": {
+   "K": 42
+  },
+  "pairs": {
+   "f": {
+    "massless in W": 4,
+    "mass from K": 2,
+    "class 2W": 2,
+    "other class": 0,
+    "vevs": [
+     0,
+     0
+    ]
+   },
+   "D": {
+    "massless in W": 1,
+    "mass from K": 0,
+    "class 2W": 1,
+    "other class": 0
+   },
+   "t": {
+    "massless in W": 2,
+    "mass from K": 2,
+    "class 2W": 0,
+    "other class": 0,
+    "vevs": [
+     0,
+     0
+    ]
+   },
+   "d": {
+    "massless in W": 2,
+    "mass from K": 2,
+    "class 2W": 0,
+    "other class": 0,
+    "vevs": [
+     0,
+     0
+    ]
+   },
+   "L": {
+    "massless in W": 2,
+    "mass from K": 2,
+    "class 2W": 0,
+    "other class": 0,
+    "vevs": [
+     0,
+     0
+    ]
+   }
+  },
+  "half-charged fermions [all, K, K or Higgs]": [
+   6,
+   2,
+   2
+  ],
+  "pairs without mass from K": {
+   "f": {
+    "pairs with K or a light neutral field on": 2,
+    "pairs with K, loops or a light neutral field on": 2,
+    "fewest loops of each class pair": [],
+    "classes reached by loops": [],
+    "with Higgs vevs": [],
+    "pairs with K": 2,
+    "pairs with K or loops": 2,
+    "pairs with K, loops or Higgs vevs": 2
+   },
+   "D": {
+    "pairs with K or a light neutral field on": 0,
+    "pairs with K, loops or a light neutral field on": 0,
+    "fewest loops of each class pair": [],
+    "classes reached by loops": [],
+    "with Higgs vevs": [],
+    "pairs with K": 0,
+    "pairs with K or loops": 0,
+    "pairs with K, loops or Higgs vevs": 0
+   }
+  },
+  "cubic terms of the light fields": {
+   "Q u H": 2,
+   "Q d L": 3,
+   "L L e": 2,
+   "u d d": 3,
+   "f D L": 1,
+   "f- f- e": 1,
+   "t u f": 1,
+   "tb D Q": 1,
+   "Q Q db": 2,
+   "u db e": 2
+  },
+  "mu of the Higgs pairs": {
+   "2W": 1,
+   "K": 1
+  },
+  "Yukawa ranks [W, W or K], best choices": [
+   {
+    "mu": "2W",
+    "up": [
+     3,
+     3
+    ],
+    "down": [
+     3,
+     3
+    ],
+    "lepton": [
+     1,
+     3
+    ]
+   },
+   {
+    "mu": "K",
+    "up": [
+     3,
+     3
+    ],
+    "down": [
+     2,
+     3
+    ],
+    "lepton": [
+     1,
+     3
+    ]
+   }
+  ],
+  "vevs in the set": 78,
+  "tau(f) + tau(D), tau(f) + tau(t), tau(f) + 2 tau(D)": [
+   1,
+   1,
+   2
+  ]
+ },
+ "M1, 31 vevs": {
+  "order of W": 3,
+  "light neutral classes": {
+   "K": 15,
+   "other": 2
+  },
+  "pairs": {
+   "L": {
+    "massless in W": 1,
+    "mass from K": 1,
+    "class 2W": 0,
+    "other class": 0,
+    "vevs": [
+     4
+    ]
+   }
+  },
+  "half-charged fermions [all, K, K or Higgs]": null,
+  "pairs without mass from K": {},
+  "cubic terms of the light fields": {
+   "Q u H": 1,
+   "Q d L": 3,
+   "L L e": 4
+  },
+  "mu of the Higgs pairs": {
+   "K": 1,
+   "2W": 1,
+   "other": 1
+  },
+  "Yukawa ranks [W, W or K], best choices": [
+   {
+    "mu": "K",
+    "up": [
+     2,
+     3
+    ],
+    "down": [
+     2,
+     2
+    ],
+    "lepton": [
+     2,
+     3
+    ]
+   },
+   {
+    "mu": "2W",
+    "up": [
+     2,
+     3
+    ],
+    "down": [
+     2,
+     3
+    ],
+    "lepton": [
+     1,
+     3
+    ]
+   },
+   {
+    "mu": "other",
+    "up": [
+     2,
+     3
+    ],
+    "down": [
+     0,
+     1
+    ],
+    "lepton": [
+     1,
+     2
+    ]
+   }
+  ],
+  "vevs in the set": 31
+ },
+ "M1, 35 vevs": {
+  "order of W": 3,
+  "light neutral classes": {
+   "K": 17
+  },
+  "pairs": {
+   "L": {
+    "massless in W": 1,
+    "mass from K": 0,
+    "class 2W": 1,
+    "other class": 0
+   }
+  },
+  "half-charged fermions [all, K, K or Higgs]": null,
+  "pairs without mass from K": {
+   "L": {
+    "pairs with K or a light neutral field on": 0,
+    "pairs with K, loops or a light neutral field on": 0,
+    "fewest loops of each class pair": [],
+    "classes reached by loops": [],
+    "with Higgs vevs": [
+     "2W"
+    ],
+    "pairs with K": 0,
+    "pairs with K or loops": 0,
+    "pairs with K, loops or Higgs vevs": 1
+   }
+  },
+  "cubic terms of the light fields": {
+   "Q u H": 1,
+   "Q d L": 1
+  },
+  "mu of the Higgs pairs": {
+   "2W": 1,
+   "other": 2
+  },
+  "Yukawa ranks [W, W or K], best choices": [
+   {
+    "mu": "2W",
+    "up": [
+     1,
+     3
+    ],
+    "down": [
+     1,
+     3
+    ],
+    "lepton": [
+     0,
+     3
+    ]
+   },
+   {
+    "mu": "other",
+    "up": [
+     1,
+     1
+    ],
+    "down": [
+     0,
+     2
+    ],
+    "lepton": [
+     0,
+     1
+    ]
+   },
+   {
+    "mu": "other",
+    "up": [
+     1,
+     1
+    ],
+    "down": [
+     0,
+     2
+    ],
+    "lepton": [
+     0,
+     3
+    ]
+   }
+  ],
+  "vevs in the set": 35
+ },
+ "M1, 37 vevs": {
+  "order of W": 3,
+  "light neutral classes": {
+   "other": 7,
+   "K": 17
+  },
+  "pairs": {
+   "L": {
+    "massless in W": 1,
+    "mass from K": 1,
+    "class 2W": 0,
+    "other class": 0,
+    "vevs": [
+     3
+    ]
+   }
+  },
+  "half-charged fermions [all, K, K or Higgs]": null,
+  "pairs without mass from K": {},
+  "cubic terms of the light fields": {
+   "Q u H": 2,
+   "Q d L": 2,
+   "L L e": 2
+  },
+  "mu of the Higgs pairs": {
+   "K": 1,
+   "other": 2
+  },
+  "Yukawa ranks [W, W or K], best choices": [
+   {
+    "mu": "K",
+    "up": [
+     2,
+     3
+    ],
+    "down": [
+     2,
+     3
+    ],
+    "lepton": [
+     1,
+     3
+    ]
+   },
+   {
+    "mu": "other",
+    "up": [
+     2,
+     3
+    ],
+    "down": [
+     0,
+     2
+    ],
+    "lepton": [
+     1,
+     3
+    ]
+   },
+   {
+    "mu": "other",
+    "up": [
+     2,
+     3
+    ],
+    "down": [
+     0,
+     2
+    ],
+    "lepton": [
+     0,
+     3
+    ]
+   }
+  ],
+  "vevs in the set": 37
+ },
+ "M4, 32 vevs": {
+  "order of W": 3,
+  "light neutral classes": {
+   "other": 2,
+   "K": 15
+  },
+  "pairs": {
+   "L": {
+    "massless in W": 1,
+    "mass from K": 0,
+    "class 2W": 1,
+    "other class": 0
+   }
+  },
+  "half-charged fermions [all, K, K or Higgs]": null,
+  "pairs without mass from K": {
+   "L": {
+    "pairs with K or a light neutral field on": 1,
+    "pairs with K, loops or a light neutral field on": 1,
+    "fewest loops of each class pair": [],
+    "classes reached by loops": [],
+    "with Higgs vevs": [
+     "2W"
+    ],
+    "pairs with K": 0,
+    "pairs with K or loops": 0,
+    "pairs with K, loops or Higgs vevs": 1
+   }
+  },
+  "cubic terms of the light fields": {
+   "Q u H": 2,
+   "Q d L": 2,
+   "L L e": 4,
+   "L H N": 1
+  },
+  "mu of the Higgs pairs": {
+   "2W": 1,
+   "other": 3
+  },
+  "Yukawa ranks [W, W or K], best choices": [
+   {
+    "mu": "2W",
+    "up": [
+     3,
+     3
+    ],
+    "down": [
+     3,
+     3
+    ],
+    "lepton": [
+     2,
+     3
+    ]
+   },
+   {
+    "mu": "other",
+    "up": [
+     3,
+     3
+    ],
+    "down": [
+     0,
+     1
+    ],
+    "lepton": [
+     1,
+     1
+    ]
+   },
+   {
+    "mu": "other",
+    "up": [
+     3,
+     3
+    ],
+    "down": [
+     0,
+     1
+    ],
+    "lepton": [
+     1,
+     3
+    ]
+   },
+   {
+    "mu": "other",
+    "up": [
+     3,
+     3
+    ],
+    "down": [
+     0,
+     1
+    ],
+    "lepton": [
+     0,
+     2
+    ]
+   }
+  ],
+  "vevs in the set": 32
+ },
+ "M4, 49 vevs": {
+  "order of W": 3,
+  "light neutral classes": {
+   "K": 24,
+   "other": 6
+  },
+  "pairs": {
+   "e": {
+    "massless in W": 1,
+    "mass from K": 0,
+    "class 2W": 0,
+    "other class": 1
+   },
+   "L": {
+    "massless in W": 1,
+    "mass from K": 0,
+    "class 2W": 0,
+    "other class": 1
+   }
+  },
+  "half-charged fermions [all, K, K or Higgs]": null,
+  "pairs without mass from K": {
+   "e": {
+    "pairs with K or a light neutral field on": 1,
+    "pairs with K, loops or a light neutral field on": 1,
+    "fewest loops of each class pair": [],
+    "classes reached by loops": [],
+    "with Higgs vevs": [],
+    "pairs with K": 0,
+    "pairs with K or loops": 0,
+    "pairs with K, loops or Higgs vevs": 0
+   },
+   "L": {
+    "pairs with K or a light neutral field on": 1,
+    "pairs with K, loops or a light neutral field on": 1,
+    "fewest loops of each class pair": [],
+    "classes reached by loops": [],
+    "with Higgs vevs": [
+     "other"
+    ],
+    "pairs with K": 0,
+    "pairs with K or loops": 0,
+    "pairs with K, loops or Higgs vevs": 1
+   }
+  },
+  "cubic terms of the light fields": {
+   "Q u H": 2,
+   "u d d": 2,
+   "L H N": 1
+  },
+  "mu of the Higgs pairs": {
+   "other": 2
+  },
+  "Yukawa ranks [W, W or K], best choices": [
+   {
+    "mu": "other",
+    "up": [
+     3,
+     3
+    ],
+    "down": [
+     0,
+     2
+    ],
+    "lepton": [
+     0,
+     3
+    ]
+   }
+  ],
+  "vevs in the set": 49
+ },
+ "M2, 25 vevs": {
+  "order of W": 3,
+  "light neutral classes": {
+   "K": 14,
+   "other": 7
+  },
+  "pairs": {},
+  "half-charged fermions [all, K, K or Higgs]": null,
+  "pairs without mass from K": {},
+  "cubic terms of the light fields": {},
+  "mu of the Higgs pairs": {},
+  "Yukawa ranks [W, W or K], best choices": [],
+  "vevs in the set": 25
+ },
+ "M2, 42 vevs": {
+  "order of W": 1,
+  "light neutral classes": {},
+  "pairs": {},
+  "half-charged fermions [all, K, K or Higgs]": null,
+  "pairs without mass from K": {},
+  "cubic terms of the light fields": {},
+  "mu of the Higgs pairs": {},
+  "Yukawa ranks [W, W or K], best choices": [],
+  "vevs in the set": 42
+ },
+ "M10, 30 vevs, a": {
+  "order of W": 3,
+  "light neutral classes": {
+   "K": 17,
+   "other": 3
+  },
+  "pairs": {
+   "d": {
+    "massless in W": 1,
+    "mass from K": 0,
+    "class 2W": 0,
+    "other class": 1
+   },
+   "L": {
+    "massless in W": 1,
+    "mass from K": 0,
+    "class 2W": 0,
+    "other class": 1
+   }
+  },
+  "half-charged fermions [all, K, K or Higgs]": null,
+  "pairs without mass from K": {
+   "d": {
+    "pairs with K or a light neutral field on": 1,
+    "pairs with K, loops or a light neutral field on": 1,
+    "fewest loops of each class pair": [],
+    "classes reached by loops": [],
+    "with Higgs vevs": [],
+    "pairs with K": 0,
+    "pairs with K or loops": 0,
+    "pairs with K, loops or Higgs vevs": 0
+   },
+   "L": {
+    "pairs with K or a light neutral field on": 1,
+    "pairs with K, loops or a light neutral field on": 1,
+    "fewest loops of each class pair": [],
+    "classes reached by loops": [],
+    "with Higgs vevs": [
+     "other"
+    ],
+    "pairs with K": 0,
+    "pairs with K or loops": 0,
+    "pairs with K, loops or Higgs vevs": 1
+   }
+  },
+  "cubic terms of the light fields": {
+   "d db N": 1,
+   "L H N": 1
+  },
+  "mu of the Higgs pairs": {
+   "other": 2
+  },
+  "Yukawa ranks [W, W or K], best choices": [
+   {
+    "mu": "other",
+    "up": [
+     0,
+     1
+    ],
+    "down": [
+     0,
+     1
+    ],
+    "lepton": [
+     0,
+     1
+    ]
+   },
+   {
+    "mu": "other",
+    "up": [
+     0,
+     1
+    ],
+    "down": [
+     0,
+     1
+    ],
+    "lepton": [
+     0,
+     0
+    ]
+   }
+  ],
+  "vevs in the set": 30
+ },
+ "M10, 30 vevs, b": {
+  "order of W": 3,
+  "light neutral classes": {
+   "other": 1,
+   "K": 15
+  },
+  "pairs": {
+   "d": {
+    "massless in W": 1,
+    "mass from K": 0,
+    "class 2W": 0,
+    "other class": 1
+   },
+   "L": {
+    "massless in W": 1,
+    "mass from K": 0,
+    "class 2W": 0,
+    "other class": 1
+   }
+  },
+  "half-charged fermions [all, K, K or Higgs]": null,
+  "pairs without mass from K": {
+   "d": {
+    "pairs with K or a light neutral field on": 1,
+    "pairs with K, loops or a light neutral field on": 1,
+    "fewest loops of each class pair": [],
+    "classes reached by loops": [],
+    "with Higgs vevs": [],
+    "pairs with K": 0,
+    "pairs with K or loops": 0,
+    "pairs with K, loops or Higgs vevs": 0
+   },
+   "L": {
+    "pairs with K or a light neutral field on": 1,
+    "pairs with K, loops or a light neutral field on": 1,
+    "fewest loops of each class pair": [],
+    "classes reached by loops": [],
+    "with Higgs vevs": [
+     "other"
+    ],
+    "pairs with K": 0,
+    "pairs with K or loops": 0,
+    "pairs with K, loops or Higgs vevs": 1
+   }
+  },
+  "cubic terms of the light fields": {
+   "d db N": 1,
+   "L H N": 1
+  },
+  "mu of the Higgs pairs": {
+   "other": 2
+  },
+  "Yukawa ranks [W, W or K], best choices": [
+   {
+    "mu": "other",
+    "up": [
+     0,
+     1
+    ],
+    "down": [
+     0,
+     1
+    ],
+    "lepton": [
+     0,
+     1
+    ]
+   },
+   {
+    "mu": "other",
+    "up": [
+     0,
+     1
+    ],
+    "down": [
+     0,
+     1
+    ],
+    "lepton": [
+     0,
+     0
+    ]
+   }
+  ],
+  "vevs in the set": 30
+ },
+ "M10, 37 vevs": {
+  "order of W": 3,
+  "light neutral classes": {
+   "K": 19
+  },
+  "pairs": {
+   "W": {
+    "massless in W": 1,
+    "mass from K": 0,
+    "class 2W": 1,
+    "other class": 0
+   }
+  },
+  "half-charged fermions [all, K, K or Higgs]": null,
+  "pairs without mass from K": {
+   "W": {
+    "pairs with K or a light neutral field on": 0,
+    "pairs with K, loops or a light neutral field on": 0,
+    "fewest loops of each class pair": [],
+    "classes reached by loops": [],
+    "with Higgs vevs": [],
+    "pairs with K": 0,
+    "pairs with K or loops": 0,
+    "pairs with K, loops or Higgs vevs": 0
+   }
+  },
+  "cubic terms of the light fields": {
+   "Q d L": 1
+  },
+  "mu of the Higgs pairs": {},
+  "Yukawa ranks [W, W or K], best choices": [],
+  "vevs in the set": 37
+ }
+}

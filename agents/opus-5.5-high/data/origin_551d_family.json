@@ -1,0 +1,5435 @@
+{
+ "summary": {
+  "10": {
+   "lattice types with codes": [
+    "88"
+   ],
+   "with a frame outside SU(5)": [],
+   "mechanisms": {}
+  },
+  "8": {
+   "lattice types with codes": [
+    "666",
+    "882"
+   ],
+   "with a frame outside SU(5)": [
+    "666"
+   ],
+   "mechanisms": {
+    "folding, no glue": 1,
+    "exchange + glue, three E6 blocks (R5033 b)": 2
+   }
+  },
+  "6": {
+   "lattice types with codes": [
+    "2222222222",
+    "662222",
+    "6662",
+    "866",
+    "8822"
+   ],
+   "with a frame outside SU(5)": [
+    "2222222222",
+    "662222",
+    "6662",
+    "866"
+   ],
+   "mechanisms": {
+    "exchange + glue, fixed spectators": 21,
+    "exchange + glue, other": 19,
+    "folding, no glue": 9,
+    "exchange + glue, three E6 blocks (R5033 b)": 4
+   }
+  },
+  "4": {
+   "lattice types with codes": [
+    "22222222222",
+    "622222222",
+    "6622222",
+    "66622",
+    "862222",
+    "8662",
+    "88222"
+   ],
+   "with a frame outside SU(5)": [
+    "22222222222",
+    "622222222",
+    "6622222",
+    "66622",
+    "862222",
+    "8662"
+   ],
+   "mechanisms": {
+    "exchange + glue, fixed spectators": 67,
+    "exchange + glue, other": 63,
+    "folding, no glue": 20,
+    "exchange + glue, three E6 blocks (R5033 b)": 4
+   }
+  },
+  "2": {
+   "lattice types with codes": [
+    "222222222222",
+    "6222222222",
+    "66222222",
+    "666222",
+    "6666",
+    "822222222",
+    "8622222",
+    "86622",
+    "882222"
+   ],
+   "with a frame outside SU(5)": [
+    "222222222222",
+    "6222222222",
+    "66222222",
+    "666222",
+    "6666",
+    "822222222",
+    "8622222",
+    "86622"
+   ],
+   "mechanisms": {
+    "exchange + glue, fixed spectators": 130,
+    "exchange + glue, other": 112,
+    "folding, no glue": 28
+   }
+  }
+ },
+ "rows": [
+  {
+   "m": 0,
+   "D": 10,
+   "left rank": 16,
+   "blocks": "22222222",
+   "codes": 0,
+   "codes looked at": 0,
+   "enumeration": "exhaustive",
+   "involutions": 0,
+   "involutions with a frame outside SU(5)": 0,
+   "involutions with a frame only inside SU(5)": 0,
+   "mechanisms (involutions that have one)": {},
+   "examples": {}
+  },
+  {
+   "m": 0,
+   "D": 10,
+   "left rank": 16,
+   "blocks": "622222",
+   "codes": 0,
+   "codes looked at": 0,
+   "enumeration": "exhaustive",
+   "involutions": 0,
+   "involutions with a frame outside SU(5)": 0,
+   "involutions with a frame only inside SU(5)": 0,
+   "mechanisms (involutions that have one)": {},
+   "examples": {}
+  },
+  {
+   "m": 0,
+   "D": 10,
+   "left rank": 16,
+   "blocks": "6622",
+   "codes": 0,
+   "codes looked at": 0,
+   "enumeration": "exhaustive",
+   "involutions": 0,
+   "involutions with a frame outside SU(5)": 0,
+   "involutions with a frame only inside SU(5)": 0,
+   "mechanisms (involutions that have one)": {},
+   "examples": {}
+  },
+  {
+   "m": 0,
+   "D": 10,
+   "left rank": 16,
+   "blocks": "82222",
+   "codes": 0,
+   "codes looked at": 0,
+   "enumeration": "exhaustive",
+   "involutions": 0,
+   "involutions with a frame outside SU(5)": 0,
+   "involutions with a frame only inside SU(5)": 0,
+   "mechanisms (involutions that have one)": {},
+   "examples": {}
+  },
+  {
+   "m": 0,
+   "D": 10,
+   "left rank": 16,
+   "blocks": "862",
+   "codes": 0,
+   "codes looked at": 0,
+   "enumeration": "exhaustive",
+   "involutions": 0,
+   "involutions with a frame outside SU(5)": 0,
+   "involutions with a frame only inside SU(5)": 0,
+   "mechanisms (involutions that have one)": {},
+   "examples": {}
+  },
+  {
+   "m": 0,
+   "D": 10,
+   "left rank": 16,
+   "blocks": "88",
+   "codes": 1,
+   "codes looked at": 1,
+   "enumeration": "exhaustive",
+   "involutions": 1,
+   "involutions with a frame outside SU(5)": 0,
+   "involutions with a frame only inside SU(5)": 1,
+   "mechanisms (involutions that have one)": {},
+   "examples": {}
+  },
+  {
+   "m": 1,
+   "D": 8,
+   "left rank": 18,
+   "blocks": "222222222",
+   "codes": 0,
+   "codes looked at": 0,
+   "enumeration": "seeded sample of codes",
+   "involutions": 0,
+   "involutions with a frame outside SU(5)": 0,
+   "involutions with a frame only inside SU(5)": 0,
+   "mechanisms (involutions that have one)": {},
+   "examples": {}
+  },
+  {
+   "m": 1,
+   "D": 8,
+   "left rank": 18,
+   "blocks": "6222222",
+   "codes": 0,
+   "codes looked at": 0,
+   "enumeration": "exhaustive",
+   "involutions": 0,
+   "involutions with a frame outside SU(5)": 0,
+   "involutions with a frame only inside SU(5)": 0,
+   "mechanisms (involutions that have one)": {},
+   "examples": {}
+  },
+  {
+   "m": 1,
+   "D": 8,
+   "left rank": 18,
+   "blocks": "66222",
+   "codes": 0,
+   "codes looked at": 0,
+   "enumeration": "exhaustive",
+   "involutions": 0,
+   "involutions with a frame outside SU(5)": 0,
+   "involutions with a frame only inside SU(5)": 0,
+   "mechanisms (involutions that have one)": {},
+   "examples": {}
+  },
+  {
+   "m": 1,
+   "D": 8,
+   "left rank": 18,
+   "blocks": "666",
+   "codes": 4,
+   "codes looked at": 4,
+   "enumeration": "exhaustive",
+   "involutions": 5,
+   "involutions with a frame outside SU(5)": 3,
+   "involutions with a frame only inside SU(5)": 2,
+   "mechanisms (involutions that have one)": {
+    "folding, no glue": 1,
+    "exchange + glue, three E6 blocks (R5033 b)": 2
+   },
+   "examples": {
+    "folding, no glue": {
+     "code": [
+      [
+       1,
+       1,
+       1
+      ]
+     ],
+     "perm": [
+      0,
+      1,
+      2
+     ],
+     "sign": [
+      -1,
+      -1,
+      -1
+     ],
+     "counts": {
+      "level-2 roots": 72,
+      "F": 1800,
+      "F outside": 1728,
+      "F inside": 0
+     },
+     "points 1-5": [
+      false,
+      false,
+      false,
+      false,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        0
+       ],
+       "kind": "E6",
+       "nu": "flip",
+       "class of F": [
+        0
+       ],
+       "F^2": "2",
+       "F is a minimal weight in each block": false,
+       "y^2": "2/3"
+      },
+      {
+       "blocks": [
+        1
+       ],
+       "kind": "E6",
+       "nu": "flip",
+       "class of F": [
+        0
+       ],
+       "F^2": "2",
+       "F is a minimal weight in each block": false,
+       "y^2": "1"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        0,
+        0
+       ],
+       "kind": "E6",
+       "nu": "diagram automorphism of one block",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        0,
+        0
+       ],
+       "kind": "E6",
+       "nu": "diagram automorphism of one block",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        1,
+        1
+       ],
+       "kind": "E6",
+       "nu": "diagram automorphism of one block",
+       "with flip": true
+      }
+     ],
+     "X bosons": 0
+    },
+    "exchange + glue, three E6 blocks (R5033 b)": {
+     "code": [
+      [
+       1,
+       1,
+       1
+      ]
+     ],
+     "perm": [
+      0,
+      2,
+      1
+     ],
+     "sign": [
+      1,
+      1,
+      1
+     ],
+     "counts": {
+      "level-2 roots": 72,
+      "F": 1800,
+      "F outside": 1458,
+      "F inside": 72
+     },
+     "points 1-5": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        0
+       ],
+       "kind": "E6",
+       "nu": "fixed",
+       "class of F": [
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "4/3"
+      },
+      {
+       "blocks": [
+        1,
+        2
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "class of F": [
+        2,
+        2
+       ],
+       "F^2": "8/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "1/3"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        1,
+        2
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        1,
+        2
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        1,
+        2
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "with flip": false
+      }
+     ],
+     "X bosons": 0
+    }
+   }
+  },
+  {
+   "m": 1,
+   "D": 8,
+   "left rank": 18,
+   "blocks": "822222",
+   "codes": 0,
+   "codes looked at": 0,
+   "enumeration": "exhaustive",
+   "involutions": 0,
+   "involutions with a frame outside SU(5)": 0,
+   "involutions with a frame only inside SU(5)": 0,
+   "mechanisms (involutions that have one)": {},
+   "examples": {}
+  },
+  {
+   "m": 1,
+   "D": 8,
+   "left rank": 18,
+   "blocks": "8622",
+   "codes": 0,
+   "codes looked at": 0,
+   "enumeration": "exhaustive",
+   "involutions": 0,
+   "involutions with a frame outside SU(5)": 0,
+   "involutions with a frame only inside SU(5)": 0,
+   "mechanisms (involutions that have one)": {},
+   "examples": {}
+  },
+  {
+   "m": 1,
+   "D": 8,
+   "left rank": 18,
+   "blocks": "882",
+   "codes": 1,
+   "codes looked at": 1,
+   "enumeration": "exhaustive",
+   "involutions": 3,
+   "involutions with a frame outside SU(5)": 0,
+   "involutions with a frame only inside SU(5)": 2,
+   "mechanisms (involutions that have one)": {},
+   "examples": {}
+  },
+  {
+   "m": 2,
+   "D": 6,
+   "left rank": 20,
+   "blocks": "2222222222",
+   "codes": 1,
+   "codes looked at": 1,
+   "enumeration": "seeded sample of codes",
+   "involutions": 19,
+   "involutions with a frame outside SU(5)": 18,
+   "involutions with a frame only inside SU(5)": 0,
+   "mechanisms (involutions that have one)": {
+    "exchange + glue, fixed spectators": 9,
+    "exchange + glue, other": 9
+   },
+   "examples": {
+    "exchange + glue, fixed spectators": {
+     "code": [
+      [
+       0,
+       0,
+       1,
+       0,
+       1,
+       1,
+       2,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       2,
+       0,
+       2,
+       2,
+       2,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       2,
+       2,
+       1,
+       2,
+       1,
+       2,
+       0,
+       2
+      ],
+      [
+       0,
+       1,
+       1,
+       1,
+       1,
+       2,
+       2,
+       1,
+       2,
+       2
+      ]
+     ],
+     "perm": [
+      0,
+      1,
+      2,
+      8,
+      7,
+      5,
+      9,
+      4,
+      3,
+      6
+     ],
+     "sign": [
+      1,
+      1,
+      1,
+      -1,
+      1,
+      1,
+      1,
+      1,
+      -1,
+      1
+     ],
+     "counts": {
+      "level-2 roots": 18,
+      "F": 2664,
+      "F outside": 972,
+      "F inside": 0
+     },
+     "points 1-5": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        0
+       ],
+       "kind": "A2",
+       "nu": "fixed",
+       "class of F": [
+        2
+       ],
+       "F^2": "2/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "2/3"
+      },
+      {
+       "blocks": [
+        1
+       ],
+       "kind": "A2",
+       "nu": "fixed",
+       "class of F": [
+        2
+       ],
+       "F^2": "2/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "2/3"
+      },
+      {
+       "blocks": [
+        3,
+        8
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        1,
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "0"
+      },
+      {
+       "blocks": [
+        4,
+        7
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        1,
+        1
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "1/3"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        3,
+        8
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        3,
+        8
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        4,
+        7
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      }
+     ],
+     "X bosons": 0
+    },
+    "exchange + glue, other": {
+     "code": [
+      [
+       0,
+       0,
+       1,
+       0,
+       1,
+       1,
+       2,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       2,
+       0,
+       2,
+       2,
+       2,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       2,
+       2,
+       1,
+       2,
+       1,
+       2,
+       0,
+       2
+      ],
+      [
+       0,
+       1,
+       1,
+       1,
+       1,
+       2,
+       2,
+       1,
+       2,
+       2
+      ]
+     ],
+     "perm": [
+      0,
+      1,
+      2,
+      8,
+      7,
+      5,
+      9,
+      4,
+      3,
+      6
+     ],
+     "sign": [
+      -1,
+      -1,
+      -1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      -1
+     ],
+     "counts": {
+      "level-2 roots": 18,
+      "F": 96,
+      "F outside": 54,
+      "F inside": 0
+     },
+     "points 1-5": [
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        3,
+        8
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        2,
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "0"
+      },
+      {
+       "blocks": [
+        4,
+        7
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        2,
+        1
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "1/3"
+      },
+      {
+       "blocks": [
+        6,
+        9
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        2,
+        1
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "4/3"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        3,
+        8
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        3,
+        8
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        4,
+        7
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": true
+      }
+     ],
+     "X bosons": 0
+    }
+   }
+  },
+  {
+   "m": 2,
+   "D": 6,
+   "left rank": 20,
+   "blocks": "62222222",
+   "codes": 0,
+   "codes looked at": 0,
+   "enumeration": "exhaustive",
+   "involutions": 0,
+   "involutions with a frame outside SU(5)": 0,
+   "involutions with a frame only inside SU(5)": 0,
+   "mechanisms (involutions that have one)": {},
+   "examples": {}
+  },
+  {
+   "m": 2,
+   "D": 6,
+   "left rank": 20,
+   "blocks": "662222",
+   "codes": 96,
+   "codes looked at": 40,
+   "enumeration": "exhaustive",
+   "involutions": 30,
+   "involutions with a frame outside SU(5)": 28,
+   "involutions with a frame only inside SU(5)": 0,
+   "mechanisms (involutions that have one)": {
+    "folding, no glue": 6,
+    "exchange + glue, fixed spectators": 12,
+    "exchange + glue, other": 10
+   },
+   "examples": {
+    "folding, no glue": {
+     "code": [
+      [
+       0,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       1,
+       2,
+       2
+      ]
+     ],
+     "perm": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "sign": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+     ],
+     "counts": {
+      "level-2 roots": 48,
+      "F": 1032,
+      "F outside": 576,
+      "F inside": 0
+     },
+     "points 1-5": [
+      false,
+      false,
+      false,
+      false,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        0
+       ],
+       "kind": "E6",
+       "nu": "flip",
+       "class of F": [
+        0
+       ],
+       "F^2": "2",
+       "F is a minimal weight in each block": false,
+       "y^2": "2/3"
+      },
+      {
+       "blocks": [
+        1
+       ],
+       "kind": "E6",
+       "nu": "flip",
+       "class of F": [
+        0
+       ],
+       "F^2": "2",
+       "F is a minimal weight in each block": false,
+       "y^2": "1"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        0,
+        0
+       ],
+       "kind": "E6",
+       "nu": "diagram automorphism of one block",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        0,
+        0
+       ],
+       "kind": "E6",
+       "nu": "diagram automorphism of one block",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        1,
+        1
+       ],
+       "kind": "E6",
+       "nu": "diagram automorphism of one block",
+       "with flip": true
+      }
+     ],
+     "X bosons": 0
+    },
+    "exchange + glue, fixed spectators": {
+     "code": [
+      [
+       0,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       1,
+       2,
+       2
+      ]
+     ],
+     "perm": [
+      0,
+      1,
+      3,
+      2,
+      5,
+      4
+     ],
+     "sign": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "counts": {
+      "level-2 roots": 12,
+      "F": 15456,
+      "F outside": 972,
+      "F inside": 0
+     },
+     "points 1-5": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        0
+       ],
+       "kind": "E6",
+       "nu": "fixed",
+       "class of F": [
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "4/3"
+      },
+      {
+       "blocks": [
+        2,
+        3
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        2,
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "0"
+      },
+      {
+       "blocks": [
+        4,
+        5
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        1,
+        1
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "1/3"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        2,
+        3
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        2,
+        3
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        4,
+        5
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      }
+     ],
+     "X bosons": 0
+    },
+    "exchange + glue, other": {
+     "code": [
+      [
+       0,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       1,
+       2,
+       2
+      ]
+     ],
+     "perm": [
+      1,
+      0,
+      2,
+      3,
+      5,
+      4
+     ],
+     "sign": [
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      1
+     ],
+     "counts": {
+      "level-2 roots": 78,
+      "F": 244,
+      "F outside": 162,
+      "F inside": 72
+     },
+     "points 1-5": [
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        0,
+        1
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "class of F": [
+        2,
+        1
+       ],
+       "F^2": "8/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "1/3"
+      },
+      {
+       "blocks": [
+        4,
+        5
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        2,
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "4/3"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        0,
+        1
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        0,
+        1
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        0,
+        1
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "with flip": true
+      }
+     ],
+     "X bosons": 0
+    }
+   }
+  },
+  {
+   "m": 2,
+   "D": 6,
+   "left rank": 20,
+   "blocks": "6662",
+   "codes": 4,
+   "codes looked at": 4,
+   "enumeration": "exhaustive",
+   "involutions": 11,
+   "involutions with a frame outside SU(5)": 6,
+   "involutions with a frame only inside SU(5)": 4,
+   "mechanisms (involutions that have one)": {
+    "folding, no glue": 2,
+    "exchange + glue, three E6 blocks (R5033 b)": 4
+   },
+   "examples": {
+    "folding, no glue": {
+     "code": [
+      [
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "perm": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "sign": [
+      -1,
+      -1,
+      -1,
+      1
+     ],
+     "counts": {
+      "level-2 roots": 72,
+      "F": 2232,
+      "F outside": 1728,
+      "F inside": 0
+     },
+     "points 1-5": [
+      false,
+      false,
+      false,
+      false,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        0
+       ],
+       "kind": "E6",
+       "nu": "flip",
+       "class of F": [
+        0
+       ],
+       "F^2": "2",
+       "F is a minimal weight in each block": false,
+       "y^2": "2/3"
+      },
+      {
+       "blocks": [
+        1
+       ],
+       "kind": "E6",
+       "nu": "flip",
+       "class of F": [
+        0
+       ],
+       "F^2": "2",
+       "F is a minimal weight in each block": false,
+       "y^2": "1"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        0,
+        0
+       ],
+       "kind": "E6",
+       "nu": "diagram automorphism of one block",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        0,
+        0
+       ],
+       "kind": "E6",
+       "nu": "diagram automorphism of one block",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        1,
+        1
+       ],
+       "kind": "E6",
+       "nu": "diagram automorphism of one block",
+       "with flip": true
+      }
+     ],
+     "X bosons": 0
+    },
+    "exchange + glue, three E6 blocks (R5033 b)": {
+     "code": [
+      [
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "perm": [
+      0,
+      2,
+      1,
+      3
+     ],
+     "sign": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "counts": {
+      "level-2 roots": 72,
+      "F": 2232,
+      "F outside": 1458,
+      "F inside": 72
+     },
+     "points 1-5": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        0
+       ],
+       "kind": "E6",
+       "nu": "fixed",
+       "class of F": [
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "4/3"
+      },
+      {
+       "blocks": [
+        1,
+        2
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "class of F": [
+        2,
+        2
+       ],
+       "F^2": "8/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "1/3"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        1,
+        2
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        1,
+        2
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        1,
+        2
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "with flip": false
+      }
+     ],
+     "X bosons": 0
+    }
+   }
+  },
+  {
+   "m": 2,
+   "D": 6,
+   "left rank": 20,
+   "blocks": "8222222",
+   "codes": 0,
+   "codes looked at": 0,
+   "enumeration": "exhaustive",
+   "involutions": 0,
+   "involutions with a frame outside SU(5)": 0,
+   "involutions with a frame only inside SU(5)": 0,
+   "mechanisms (involutions that have one)": {},
+   "examples": {}
+  },
+  {
+   "m": 2,
+   "D": 6,
+   "left rank": 20,
+   "blocks": "86222",
+   "codes": 0,
+   "codes looked at": 0,
+   "enumeration": "exhaustive",
+   "involutions": 0,
+   "involutions with a frame outside SU(5)": 0,
+   "involutions with a frame only inside SU(5)": 0,
+   "mechanisms (involutions that have one)": {},
+   "examples": {}
+  },
+  {
+   "m": 2,
+   "D": 6,
+   "left rank": 20,
+   "blocks": "866",
+   "codes": 1,
+   "codes looked at": 1,
+   "enumeration": "exhaustive",
+   "involutions": 4,
+   "involutions with a frame outside SU(5)": 1,
+   "involutions with a frame only inside SU(5)": 2,
+   "mechanisms (involutions that have one)": {
+    "folding, no glue": 1
+   },
+   "examples": {
+    "folding, no glue": {
+     "code": [],
+     "perm": [
+      0,
+      1,
+      2
+     ],
+     "sign": [
+      1,
+      -1,
+      -1
+     ],
+     "counts": {
+      "level-2 roots": 48,
+      "F": 14304,
+      "F outside": 576,
+      "F inside": 0
+     },
+     "points 1-5": [
+      false,
+      false,
+      false,
+      false,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        1
+       ],
+       "kind": "E6",
+       "nu": "flip",
+       "class of F": [
+        0
+       ],
+       "F^2": "2",
+       "F is a minimal weight in each block": false,
+       "y^2": "2/3"
+      },
+      {
+       "blocks": [
+        2
+       ],
+       "kind": "E6",
+       "nu": "flip",
+       "class of F": [
+        0
+       ],
+       "F^2": "2",
+       "F is a minimal weight in each block": false,
+       "y^2": "1"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        1,
+        1
+       ],
+       "kind": "E6",
+       "nu": "diagram automorphism of one block",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        1,
+        1
+       ],
+       "kind": "E6",
+       "nu": "diagram automorphism of one block",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        2,
+        2
+       ],
+       "kind": "E6",
+       "nu": "diagram automorphism of one block",
+       "with flip": true
+      }
+     ],
+     "X bosons": 0
+    }
+   }
+  },
+  {
+   "m": 2,
+   "D": 6,
+   "left rank": 20,
+   "blocks": "8822",
+   "codes": 1,
+   "codes looked at": 1,
+   "enumeration": "exhaustive",
+   "involutions": 9,
+   "involutions with a frame outside SU(5)": 0,
+   "involutions with a frame only inside SU(5)": 5,
+   "mechanisms (involutions that have one)": {},
+   "examples": {}
+  },
+  {
+   "m": 3,
+   "D": 4,
+   "left rank": 22,
+   "blocks": "22222222222",
+   "codes": 2,
+   "codes looked at": 2,
+   "enumeration": "seeded sample of codes",
+   "involutions": 51,
+   "involutions with a frame outside SU(5)": 46,
+   "involutions with a frame only inside SU(5)": 0,
+   "mechanisms (involutions that have one)": {
+    "exchange + glue, fixed spectators": 22,
+    "exchange + glue, other": 26
+   },
+   "examples": {
+    "exchange + glue, fixed spectators": {
+     "code": [
+      [
+       1,
+       0,
+       2,
+       2,
+       2,
+       2,
+       0,
+       2,
+       2,
+       2,
+       1
+      ],
+      [
+       0,
+       0,
+       1,
+       1,
+       2,
+       2,
+       1,
+       1,
+       1,
+       2,
+       1
+      ],
+      [
+       1,
+       2,
+       1,
+       2,
+       0,
+       0,
+       2,
+       2,
+       2,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       2,
+       1,
+       1,
+       1,
+       0,
+       2,
+       0,
+       1,
+       1
+      ]
+     ],
+     "perm": [
+      0,
+      1,
+      10,
+      3,
+      4,
+      5,
+      7,
+      6,
+      9,
+      8,
+      2
+     ],
+     "sign": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      1
+     ],
+     "counts": {
+      "level-2 roots": 18,
+      "F": 2322,
+      "F outside": 486,
+      "F inside": 0
+     },
+     "points 1-5": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        0
+       ],
+       "kind": "A2",
+       "nu": "fixed",
+       "class of F": [
+        2
+       ],
+       "F^2": "2/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "2/3"
+      },
+      {
+       "blocks": [
+        1
+       ],
+       "kind": "A2",
+       "nu": "fixed",
+       "class of F": [
+        2
+       ],
+       "F^2": "2/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "2/3"
+      },
+      {
+       "blocks": [
+        6,
+        7
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        2,
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "0"
+      },
+      {
+       "blocks": [
+        8,
+        9
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        1,
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "1/3"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        6,
+        7
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        6,
+        7
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        8,
+        9
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": true
+      }
+     ],
+     "X bosons": 0
+    },
+    "exchange + glue, other": {
+     "code": [
+      [
+       1,
+       0,
+       2,
+       2,
+       2,
+       2,
+       0,
+       2,
+       2,
+       2,
+       1
+      ],
+      [
+       0,
+       0,
+       1,
+       1,
+       2,
+       2,
+       1,
+       1,
+       1,
+       2,
+       1
+      ],
+      [
+       1,
+       2,
+       1,
+       2,
+       0,
+       0,
+       2,
+       2,
+       2,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       2,
+       1,
+       1,
+       1,
+       0,
+       2,
+       0,
+       1,
+       1
+      ]
+     ],
+     "perm": [
+      0,
+      1,
+      10,
+      3,
+      4,
+      5,
+      7,
+      6,
+      9,
+      8,
+      2
+     ],
+     "sign": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      1,
+      -1
+     ],
+     "counts": {
+      "level-2 roots": 18,
+      "F": 112,
+      "F outside": 54,
+      "F inside": 0
+     },
+     "points 1-5": [
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        2,
+        10
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        2,
+        1
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "0"
+      },
+      {
+       "blocks": [
+        6,
+        7
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        2,
+        1
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "1/3"
+      },
+      {
+       "blocks": [
+        8,
+        9
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        2,
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "4/3"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        2,
+        10
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        2,
+        10
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        6,
+        7
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": true
+      }
+     ],
+     "X bosons": 0
+    }
+   }
+  },
+  {
+   "m": 3,
+   "D": 4,
+   "left rank": 22,
+   "blocks": "622222222",
+   "codes": 1,
+   "codes looked at": 1,
+   "enumeration": "seeded sample of codes",
+   "involutions": 29,
+   "involutions with a frame outside SU(5)": 23,
+   "involutions with a frame only inside SU(5)": 0,
+   "mechanisms (involutions that have one)": {
+    "exchange + glue, fixed spectators": 18,
+    "exchange + glue, other": 11
+   },
+   "examples": {
+    "exchange + glue, fixed spectators": {
+     "code": [
+      [
+       1,
+       0,
+       2,
+       1,
+       1,
+       1,
+       1,
+       2,
+       2
+      ],
+      [
+       0,
+       1,
+       2,
+       0,
+       2,
+       2,
+       2,
+       0,
+       1
+      ],
+      [
+       1,
+       2,
+       0,
+       2,
+       0,
+       1,
+       1,
+       0,
+       0
+      ]
+     ],
+     "perm": [
+      0,
+      1,
+      2,
+      3,
+      8,
+      6,
+      5,
+      7,
+      4
+     ],
+     "sign": [
+      1,
+      1,
+      1,
+      1,
+      -1,
+      1,
+      1,
+      1,
+      -1
+     ],
+     "counts": {
+      "level-2 roots": 12,
+      "F": 13728,
+      "F outside": 324,
+      "F inside": 0
+     },
+     "points 1-5": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        1
+       ],
+       "kind": "A2",
+       "nu": "fixed",
+       "class of F": [
+        2
+       ],
+       "F^2": "2/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "2/3"
+      },
+      {
+       "blocks": [
+        2
+       ],
+       "kind": "A2",
+       "nu": "fixed",
+       "class of F": [
+        1
+       ],
+       "F^2": "2/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "2/3"
+      },
+      {
+       "blocks": [
+        4,
+        8
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        1,
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "0"
+      },
+      {
+       "blocks": [
+        5,
+        6
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        1,
+        1
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "1/3"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        4,
+        8
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        4,
+        8
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        5,
+        6
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      }
+     ],
+     "X bosons": 0
+    },
+    "exchange + glue, other": {
+     "code": [
+      [
+       1,
+       0,
+       2,
+       1,
+       1,
+       1,
+       1,
+       2,
+       2
+      ],
+      [
+       0,
+       1,
+       2,
+       0,
+       2,
+       2,
+       2,
+       0,
+       1
+      ],
+      [
+       1,
+       2,
+       0,
+       2,
+       0,
+       1,
+       1,
+       0,
+       0
+      ]
+     ],
+     "perm": [
+      0,
+      1,
+      2,
+      7,
+      5,
+      4,
+      8,
+      3,
+      6
+     ],
+     "sign": [
+      -1,
+      -1,
+      -1,
+      1,
+      -1,
+      -1,
+      1,
+      1,
+      1
+     ],
+     "counts": {
+      "level-2 roots": 42,
+      "F": 196,
+      "F outside": 54,
+      "F inside": 0
+     },
+     "points 1-5": [
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        3,
+        7
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        2,
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "0"
+      },
+      {
+       "blocks": [
+        4,
+        5
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        2,
+        1
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "1/3"
+      },
+      {
+       "blocks": [
+        6,
+        8
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        1,
+        1
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "4/3"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        3,
+        7
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        3,
+        7
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        4,
+        5
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": true
+      }
+     ],
+     "X bosons": 0
+    }
+   }
+  },
+  {
+   "m": 3,
+   "D": 4,
+   "left rank": 22,
+   "blocks": "6622222",
+   "codes": 1760,
+   "codes looked at": 40,
+   "enumeration": "exhaustive",
+   "involutions": 57,
+   "involutions with a frame outside SU(5)": 48,
+   "involutions with a frame only inside SU(5)": 4,
+   "mechanisms (involutions that have one)": {
+    "folding, no glue": 10,
+    "exchange + glue, fixed spectators": 20,
+    "exchange + glue, other": 18
+   },
+   "examples": {
+    "folding, no glue": {
+     "code": [
+      [
+       0,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       1,
+       1,
+       2,
+       2
+      ]
+     ],
+     "perm": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "sign": [
+      -1,
+      -1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1
+     ],
+     "counts": {
+      "level-2 roots": 48,
+      "F": 1368,
+      "F outside": 576,
+      "F inside": 0
+     },
+     "points 1-5": [
+      false,
+      false,
+      false,
+      false,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        0
+       ],
+       "kind": "E6",
+       "nu": "flip",
+       "class of F": [
+        0
+       ],
+       "F^2": "2",
+       "F is a minimal weight in each block": false,
+       "y^2": "2/3"
+      },
+      {
+       "blocks": [
+        1
+       ],
+       "kind": "E6",
+       "nu": "flip",
+       "class of F": [
+        0
+       ],
+       "F^2": "2",
+       "F is a minimal weight in each block": false,
+       "y^2": "1"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        0,
+        0
+       ],
+       "kind": "E6",
+       "nu": "diagram automorphism of one block",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        0,
+        0
+       ],
+       "kind": "E6",
+       "nu": "diagram automorphism of one block",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        1,
+        1
+       ],
+       "kind": "E6",
+       "nu": "diagram automorphism of one block",
+       "with flip": true
+      }
+     ],
+     "X bosons": 0
+    },
+    "exchange + glue, fixed spectators": {
+     "code": [
+      [
+       0,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       1,
+       1,
+       2,
+       2
+      ]
+     ],
+     "perm": [
+      0,
+      1,
+      2,
+      4,
+      3,
+      6,
+      5
+     ],
+     "sign": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "counts": {
+      "level-2 roots": 12,
+      "F": 16320,
+      "F outside": 972,
+      "F inside": 0
+     },
+     "points 1-5": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        0
+       ],
+       "kind": "E6",
+       "nu": "fixed",
+       "class of F": [
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "4/3"
+      },
+      {
+       "blocks": [
+        3,
+        4
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        2,
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "0"
+      },
+      {
+       "blocks": [
+        5,
+        6
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        1,
+        1
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "1/3"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        3,
+        4
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        3,
+        4
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        5,
+        6
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      }
+     ],
+     "X bosons": 0
+    },
+    "exchange + glue, other": {
+     "code": [
+      [
+       0,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       1,
+       1,
+       2,
+       2
+      ]
+     ],
+     "perm": [
+      1,
+      0,
+      2,
+      3,
+      4,
+      6,
+      5
+     ],
+     "sign": [
+      -1,
+      -1,
+      1,
+      -1,
+      -1,
+      1,
+      1
+     ],
+     "counts": {
+      "level-2 roots": 78,
+      "F": 268,
+      "F outside": 162,
+      "F inside": 72
+     },
+     "points 1-5": [
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        0,
+        1
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "class of F": [
+        2,
+        1
+       ],
+       "F^2": "8/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "1/3"
+      },
+      {
+       "blocks": [
+        5,
+        6
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        2,
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "4/3"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        0,
+        1
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        0,
+        1
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        0,
+        1
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "with flip": true
+      }
+     ],
+     "X bosons": 0
+    }
+   }
+  },
+  {
+   "m": 3,
+   "D": 4,
+   "left rank": 22,
+   "blocks": "66622",
+   "codes": 28,
+   "codes looked at": 28,
+   "enumeration": "exhaustive",
+   "involutions": 47,
+   "involutions with a frame outside SU(5)": 24,
+   "involutions with a frame only inside SU(5)": 16,
+   "mechanisms (involutions that have one)": {
+    "folding, no glue": 8,
+    "exchange + glue, fixed spectators": 4,
+    "exchange + glue, other": 8,
+    "exchange + glue, three E6 blocks (R5033 b)": 4
+   },
+   "examples": {
+    "folding, no glue": {
+     "code": [
+      [
+       0,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "perm": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "sign": [
+      1,
+      -1,
+      -1,
+      -1,
+      -1
+     ],
+     "counts": {
+      "level-2 roots": 48,
+      "F": 4834,
+      "F outside": 576,
+      "F inside": 0
+     },
+     "points 1-5": [
+      false,
+      false,
+      false,
+      false,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        1
+       ],
+       "kind": "E6",
+       "nu": "flip",
+       "class of F": [
+        0
+       ],
+       "F^2": "2",
+       "F is a minimal weight in each block": false,
+       "y^2": "2/3"
+      },
+      {
+       "blocks": [
+        2
+       ],
+       "kind": "E6",
+       "nu": "flip",
+       "class of F": [
+        0
+       ],
+       "F^2": "2",
+       "F is a minimal weight in each block": false,
+       "y^2": "1"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        1,
+        1
+       ],
+       "kind": "E6",
+       "nu": "diagram automorphism of one block",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        1,
+        1
+       ],
+       "kind": "E6",
+       "nu": "diagram automorphism of one block",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        2,
+        2
+       ],
+       "kind": "E6",
+       "nu": "diagram automorphism of one block",
+       "with flip": true
+      }
+     ],
+     "X bosons": 0
+    },
+    "exchange + glue, fixed spectators": {
+     "code": [
+      [
+       0,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "perm": [
+      0,
+      2,
+      1,
+      3,
+      4
+     ],
+     "sign": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "counts": {
+      "level-2 roots": 72,
+      "F": 1728,
+      "F outside": 486,
+      "F inside": 72
+     },
+     "points 1-5": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        1,
+        2
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "class of F": [
+        2,
+        2
+       ],
+       "F^2": "8/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "1/3"
+      },
+      {
+       "blocks": [
+        3
+       ],
+       "kind": "A2",
+       "nu": "fixed",
+       "class of F": [
+        2
+       ],
+       "F^2": "2/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "2/3"
+      },
+      {
+       "blocks": [
+        4
+       ],
+       "kind": "A2",
+       "nu": "fixed",
+       "class of F": [
+        2
+       ],
+       "F^2": "2/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "2/3"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        1,
+        2
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        1,
+        2
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        1,
+        2
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "with flip": false
+      }
+     ],
+     "X bosons": 0
+    },
+    "exchange + glue, other": {
+     "code": [
+      [
+       0,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "perm": [
+      0,
+      2,
+      1,
+      4,
+      3
+     ],
+     "sign": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "counts": {
+      "level-2 roots": 78,
+      "F": 510,
+      "F outside": 162,
+      "F inside": 72
+     },
+     "points 1-5": [
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        1,
+        2
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "class of F": [
+        2,
+        2
+       ],
+       "F^2": "8/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "1/3"
+      },
+      {
+       "blocks": [
+        3,
+        4
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        2,
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "4/3"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        1,
+        2
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        1,
+        2
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        1,
+        2
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "with flip": false
+      }
+     ],
+     "X bosons": 0
+    },
+    "exchange + glue, three E6 blocks (R5033 b)": {
+     "code": [
+      [
+       1,
+       1,
+       1,
+       0,
+       0
+      ]
+     ],
+     "perm": [
+      0,
+      2,
+      1,
+      3,
+      4
+     ],
+     "sign": [
+      1,
+      1,
+      1,
+      1,
+      -1
+     ],
+     "counts": {
+      "level-2 roots": 72,
+      "F": 2388,
+      "F outside": 1458,
+      "F inside": 72
+     },
+     "points 1-5": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        0
+       ],
+       "kind": "E6",
+       "nu": "fixed",
+       "class of F": [
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "4/3"
+      },
+      {
+       "blocks": [
+        1,
+        2
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "class of F": [
+        2,
+        2
+       ],
+       "F^2": "8/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "1/3"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        1,
+        2
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        1,
+        2
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        1,
+        2
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "with flip": false
+      }
+     ],
+     "X bosons": 0
+    }
+   }
+  },
+  {
+   "m": 3,
+   "D": 4,
+   "left rank": 22,
+   "blocks": "82222222",
+   "codes": 0,
+   "codes looked at": 0,
+   "enumeration": "exhaustive",
+   "involutions": 0,
+   "involutions with a frame outside SU(5)": 0,
+   "involutions with a frame only inside SU(5)": 0,
+   "mechanisms (involutions that have one)": {},
+   "examples": {}
+  },
+  {
+   "m": 3,
+   "D": 4,
+   "left rank": 22,
+   "blocks": "862222",
+   "codes": 16,
+   "codes looked at": 16,
+   "enumeration": "exhaustive",
+   "involutions": 11,
+   "involutions with a frame outside SU(5)": 3,
+   "involutions with a frame only inside SU(5)": 0,
+   "mechanisms (involutions that have one)": {
+    "exchange + glue, fixed spectators": 3
+   },
+   "examples": {
+    "exchange + glue, fixed spectators": {
+     "code": [
+      [
+       0,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "perm": [
+      0,
+      1,
+      3,
+      2,
+      5,
+      4
+     ],
+     "sign": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "counts": {
+      "level-2 roots": 12,
+      "F": 20208,
+      "F outside": 486,
+      "F inside": 0
+     },
+     "points 1-5": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        1
+       ],
+       "kind": "E6",
+       "nu": "fixed",
+       "class of F": [
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "4/3"
+      },
+      {
+       "blocks": [
+        2,
+        3
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        2,
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "0"
+      },
+      {
+       "blocks": [
+        4,
+        5
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        2,
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "1/3"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        2,
+        3
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        2,
+        3
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        4,
+        5
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      }
+     ],
+     "X bosons": 0
+    }
+   }
+  },
+  {
+   "m": 3,
+   "D": 4,
+   "left rank": 22,
+   "blocks": "8662",
+   "codes": 1,
+   "codes looked at": 1,
+   "enumeration": "exhaustive",
+   "involutions": 9,
+   "involutions with a frame outside SU(5)": 2,
+   "involutions with a frame only inside SU(5)": 4,
+   "mechanisms (involutions that have one)": {
+    "folding, no glue": 2
+   },
+   "examples": {
+    "folding, no glue": {
+     "code": [],
+     "perm": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "sign": [
+      1,
+      -1,
+      -1,
+      1
+     ],
+     "counts": {
+      "level-2 roots": 48,
+      "F": 16032,
+      "F outside": 576,
+      "F inside": 0
+     },
+     "points 1-5": [
+      false,
+      false,
+      false,
+      false,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        1
+       ],
+       "kind": "E6",
+       "nu": "flip",
+       "class of F": [
+        0
+       ],
+       "F^2": "2",
+       "F is a minimal weight in each block": false,
+       "y^2": "2/3"
+      },
+      {
+       "blocks": [
+        2
+       ],
+       "kind": "E6",
+       "nu": "flip",
+       "class of F": [
+        0
+       ],
+       "F^2": "2",
+       "F is a minimal weight in each block": false,
+       "y^2": "1"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        1,
+        1
+       ],
+       "kind": "E6",
+       "nu": "diagram automorphism of one block",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        1,
+        1
+       ],
+       "kind": "E6",
+       "nu": "diagram automorphism of one block",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        2,
+        2
+       ],
+       "kind": "E6",
+       "nu": "diagram automorphism of one block",
+       "with flip": true
+      }
+     ],
+     "X bosons": 0
+    }
+   }
+  },
+  {
+   "m": 3,
+   "D": 4,
+   "left rank": 22,
+   "blocks": "88222",
+   "codes": 1,
+   "codes looked at": 1,
+   "enumeration": "exhaustive",
+   "involutions": 15,
+   "involutions with a frame outside SU(5)": 0,
+   "involutions with a frame only inside SU(5)": 8,
+   "mechanisms (involutions that have one)": {},
+   "examples": {}
+  },
+  {
+   "m": 4,
+   "D": 2,
+   "left rank": 24,
+   "blocks": "222222222222",
+   "codes": 6,
+   "codes looked at": 6,
+   "enumeration": "seeded sample of codes",
+   "involutions": 116,
+   "involutions with a frame outside SU(5)": 99,
+   "involutions with a frame only inside SU(5)": 0,
+   "mechanisms (involutions that have one)": {
+    "exchange + glue, fixed spectators": 55,
+    "exchange + glue, other": 57
+   },
+   "examples": {
+    "exchange + glue, fixed spectators": {
+     "code": [
+      [
+       1,
+       0,
+       0,
+       2,
+       0,
+       1,
+       1,
+       1,
+       2,
+       2,
+       2,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       2,
+       1,
+       0,
+       1,
+       0,
+       1,
+       1,
+       0,
+       2
+      ],
+      [
+       1,
+       0,
+       2,
+       0,
+       1,
+       2,
+       1,
+       2,
+       2,
+       2,
+       2,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       1,
+       0,
+       2,
+       1,
+       2,
+       2,
+       0,
+       1,
+       1
+      ]
+     ],
+     "perm": [
+      0,
+      1,
+      3,
+      2,
+      11,
+      5,
+      6,
+      7,
+      8,
+      10,
+      9,
+      4
+     ],
+     "sign": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "counts": {
+      "level-2 roots": 18,
+      "F": 982,
+      "F outside": 162,
+      "F inside": 0
+     },
+     "points 1-5": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        1
+       ],
+       "kind": "A2",
+       "nu": "fixed",
+       "class of F": [
+        2
+       ],
+       "F^2": "2/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "2/3"
+      },
+      {
+       "blocks": [
+        2,
+        3
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        1,
+        1
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "0"
+      },
+      {
+       "blocks": [
+        4,
+        11
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        2,
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "1/3"
+      },
+      {
+       "blocks": [
+        8
+       ],
+       "kind": "A2",
+       "nu": "fixed",
+       "class of F": [
+        1
+       ],
+       "F^2": "2/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "2/3"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        2,
+        3
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        2,
+        3
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        4,
+        11
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      }
+     ],
+     "X bosons": 0
+    },
+    "exchange + glue, other": {
+     "code": [
+      [
+       1,
+       0,
+       0,
+       2,
+       0,
+       1,
+       1,
+       1,
+       2,
+       2,
+       2,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       2,
+       1,
+       0,
+       1,
+       0,
+       1,
+       1,
+       0,
+       2
+      ],
+      [
+       1,
+       0,
+       2,
+       0,
+       1,
+       2,
+       1,
+       2,
+       2,
+       2,
+       2,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       1,
+       0,
+       2,
+       1,
+       2,
+       2,
+       0,
+       1,
+       1
+      ]
+     ],
+     "perm": [
+      0,
+      1,
+      3,
+      2,
+      11,
+      5,
+      6,
+      7,
+      8,
+      10,
+      9,
+      4
+     ],
+     "sign": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      -1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1
+     ],
+     "counts": {
+      "level-2 roots": 18,
+      "F": 714,
+      "F outside": 540,
+      "F inside": 0
+     },
+     "points 1-5": [
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        2,
+        3
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        2,
+        1
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "0"
+      },
+      {
+       "blocks": [
+        4,
+        11
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        2,
+        1
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "1/3"
+      },
+      {
+       "blocks": [
+        9,
+        10
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        1,
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "4/3"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        2,
+        3
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        2,
+        3
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        4,
+        11
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": true
+      }
+     ],
+     "X bosons": 0
+    }
+   }
+  },
+  {
+   "m": 4,
+   "D": 2,
+   "left rank": 24,
+   "blocks": "6222222222",
+   "codes": 3,
+   "codes looked at": 3,
+   "enumeration": "seeded sample of codes",
+   "involutions": 71,
+   "involutions with a frame outside SU(5)": 53,
+   "involutions with a frame only inside SU(5)": 0,
+   "mechanisms (involutions that have one)": {
+    "exchange + glue, fixed spectators": 40,
+    "exchange + glue, other": 22
+   },
+   "examples": {
+    "exchange + glue, fixed spectators": {
+     "code": [
+      [
+       1,
+       2,
+       0,
+       0,
+       1,
+       2,
+       1,
+       1,
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       2,
+       0,
+       2,
+       1,
+       1,
+       0,
+       2,
+       1
+      ],
+      [
+       1,
+       2,
+       0,
+       1,
+       1,
+       1,
+       2,
+       2,
+       0,
+       1
+      ]
+     ],
+     "perm": [
+      0,
+      1,
+      2,
+      8,
+      4,
+      5,
+      7,
+      6,
+      3,
+      9
+     ],
+     "sign": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      -1,
+      1,
+      -1
+     ],
+     "counts": {
+      "level-2 roots": 12,
+      "F": 5128,
+      "F outside": 162,
+      "F inside": 0
+     },
+     "points 1-5": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        2
+       ],
+       "kind": "A2",
+       "nu": "fixed",
+       "class of F": [
+        2
+       ],
+       "F^2": "2/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "2/3"
+      },
+      {
+       "blocks": [
+        3,
+        8
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        2,
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "0"
+      },
+      {
+       "blocks": [
+        4
+       ],
+       "kind": "A2",
+       "nu": "fixed",
+       "class of F": [
+        1
+       ],
+       "F^2": "2/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "2/3"
+      },
+      {
+       "blocks": [
+        6,
+        7
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        2,
+        1
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "1/3"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        3,
+        8
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        3,
+        8
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        6,
+        7
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": true
+      }
+     ],
+     "X bosons": 0
+    },
+    "exchange + glue, other": {
+     "code": [
+      [
+       1,
+       2,
+       0,
+       0,
+       1,
+       2,
+       1,
+       1,
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       2,
+       0,
+       2,
+       1,
+       1,
+       0,
+       2,
+       1
+      ],
+      [
+       1,
+       2,
+       0,
+       1,
+       1,
+       1,
+       2,
+       2,
+       0,
+       1
+      ]
+     ],
+     "perm": [
+      0,
+      1,
+      2,
+      8,
+      4,
+      9,
+      7,
+      6,
+      3,
+      5
+     ],
+     "sign": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      1,
+      1,
+      -1,
+      1
+     ],
+     "counts": {
+      "level-2 roots": 42,
+      "F": 252,
+      "F outside": 54,
+      "F inside": 0
+     },
+     "points 1-5": [
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        3,
+        8
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        2,
+        1
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "0"
+      },
+      {
+       "blocks": [
+        5,
+        9
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        1,
+        1
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "1/3"
+      },
+      {
+       "blocks": [
+        6,
+        7
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        2,
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "4/3"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        3,
+        8
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        3,
+        8
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        5,
+        9
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      }
+     ],
+     "X bosons": 0
+    }
+   }
+  },
+  {
+   "m": 4,
+   "D": 2,
+   "left rank": 24,
+   "blocks": "66222222",
+   "codes": 24480,
+   "codes looked at": 40,
+   "enumeration": "exhaustive",
+   "involutions": 23,
+   "involutions with a frame outside SU(5)": 16,
+   "involutions with a frame only inside SU(5)": 0,
+   "mechanisms (involutions that have one)": {
+    "folding, no glue": 6,
+    "exchange + glue, fixed spectators": 10,
+    "exchange + glue, other": 4
+   },
+   "examples": {
+    "folding, no glue": {
+     "code": [
+      [
+       0,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       0,
+       1,
+       0,
+       0,
+       1,
+       1,
+       2,
+       2
+      ]
+     ],
+     "perm": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "sign": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+     ],
+     "counts": {
+      "level-2 roots": 48,
+      "F": 1260,
+      "F outside": 576,
+      "F inside": 0
+     },
+     "points 1-5": [
+      false,
+      false,
+      false,
+      false,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        0
+       ],
+       "kind": "E6",
+       "nu": "flip",
+       "class of F": [
+        0
+       ],
+       "F^2": "2",
+       "F is a minimal weight in each block": false,
+       "y^2": "2/3"
+      },
+      {
+       "blocks": [
+        1
+       ],
+       "kind": "E6",
+       "nu": "flip",
+       "class of F": [
+        0
+       ],
+       "F^2": "2",
+       "F is a minimal weight in each block": false,
+       "y^2": "1"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        0,
+        0
+       ],
+       "kind": "E6",
+       "nu": "diagram automorphism of one block",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        0,
+        0
+       ],
+       "kind": "E6",
+       "nu": "diagram automorphism of one block",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        1,
+        1
+       ],
+       "kind": "E6",
+       "nu": "diagram automorphism of one block",
+       "with flip": true
+      }
+     ],
+     "X bosons": 0
+    },
+    "exchange + glue, fixed spectators": {
+     "code": [
+      [
+       0,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       0,
+       1,
+       0,
+       0,
+       1,
+       1,
+       2,
+       2
+      ]
+     ],
+     "perm": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      4,
+      7,
+      6
+     ],
+     "sign": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "counts": {
+      "level-2 roots": 12,
+      "F": 11064,
+      "F outside": 648,
+      "F inside": 0
+     },
+     "points 1-5": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        1
+       ],
+       "kind": "E6",
+       "nu": "fixed",
+       "class of F": [
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "4/3"
+      },
+      {
+       "blocks": [
+        4,
+        5
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        2,
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "0"
+      },
+      {
+       "blocks": [
+        6,
+        7
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        1,
+        1
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "1/3"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        4,
+        5
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        4,
+        5
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        6,
+        7
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      }
+     ],
+     "X bosons": 0
+    },
+    "exchange + glue, other": {
+     "code": [
+      [
+       0,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       0,
+       1,
+       0,
+       0,
+       1,
+       1,
+       2,
+       2
+      ]
+     ],
+     "perm": [
+      0,
+      1,
+      3,
+      2,
+      5,
+      4,
+      7,
+      6
+     ],
+     "sign": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "counts": {
+      "level-2 roots": 18,
+      "F": 7254,
+      "F outside": 1512,
+      "F inside": 0
+     },
+     "points 1-5": [
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        2,
+        3
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        2,
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "0"
+      },
+      {
+       "blocks": [
+        4,
+        5
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        2,
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "1/3"
+      },
+      {
+       "blocks": [
+        6,
+        7
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        2,
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "4/3"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        2,
+        3
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        2,
+        3
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        4,
+        5
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      }
+     ],
+     "X bosons": 0
+    }
+   }
+  },
+  {
+   "m": 4,
+   "D": 2,
+   "left rank": 24,
+   "blocks": "666222",
+   "codes": 108,
+   "codes looked at": 40,
+   "enumeration": "exhaustive",
+   "involutions": 71,
+   "involutions with a frame outside SU(5)": 36,
+   "involutions with a frame only inside SU(5)": 24,
+   "mechanisms (involutions that have one)": {
+    "folding, no glue": 12,
+    "exchange + glue, fixed spectators": 8,
+    "exchange + glue, other": 16
+   },
+   "examples": {
+    "folding, no glue": {
+     "code": [
+      [
+       0,
+       1,
+       1,
+       0,
+       1,
+       1
+      ]
+     ],
+     "perm": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "sign": [
+      1,
+      -1,
+      -1,
+      1,
+      -1,
+      -1
+     ],
+     "counts": {
+      "level-2 roots": 48,
+      "F": 5578,
+      "F outside": 576,
+      "F inside": 0
+     },
+     "points 1-5": [
+      false,
+      false,
+      false,
+      false,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        1
+       ],
+       "kind": "E6",
+       "nu": "flip",
+       "class of F": [
+        0
+       ],
+       "F^2": "2",
+       "F is a minimal weight in each block": false,
+       "y^2": "2/3"
+      },
+      {
+       "blocks": [
+        2
+       ],
+       "kind": "E6",
+       "nu": "flip",
+       "class of F": [
+        0
+       ],
+       "F^2": "2",
+       "F is a minimal weight in each block": false,
+       "y^2": "1"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        1,
+        1
+       ],
+       "kind": "E6",
+       "nu": "diagram automorphism of one block",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        1,
+        1
+       ],
+       "kind": "E6",
+       "nu": "diagram automorphism of one block",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        2,
+        2
+       ],
+       "kind": "E6",
+       "nu": "diagram automorphism of one block",
+       "with flip": true
+      }
+     ],
+     "X bosons": 0
+    },
+    "exchange + glue, fixed spectators": {
+     "code": [
+      [
+       0,
+       1,
+       1,
+       0,
+       1,
+       1
+      ]
+     ],
+     "perm": [
+      0,
+      2,
+      1,
+      3,
+      4,
+      5
+     ],
+     "sign": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "counts": {
+      "level-2 roots": 72,
+      "F": 2232,
+      "F outside": 486,
+      "F inside": 72
+     },
+     "points 1-5": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        1,
+        2
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "class of F": [
+        2,
+        2
+       ],
+       "F^2": "8/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "1/3"
+      },
+      {
+       "blocks": [
+        4
+       ],
+       "kind": "A2",
+       "nu": "fixed",
+       "class of F": [
+        2
+       ],
+       "F^2": "2/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "2/3"
+      },
+      {
+       "blocks": [
+        5
+       ],
+       "kind": "A2",
+       "nu": "fixed",
+       "class of F": [
+        2
+       ],
+       "F^2": "2/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "2/3"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        1,
+        2
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        1,
+        2
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        1,
+        2
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "with flip": false
+      }
+     ],
+     "X bosons": 0
+    },
+    "exchange + glue, other": {
+     "code": [
+      [
+       0,
+       1,
+       1,
+       0,
+       1,
+       1
+      ]
+     ],
+     "perm": [
+      0,
+      2,
+      1,
+      3,
+      5,
+      4
+     ],
+     "sign": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "counts": {
+      "level-2 roots": 78,
+      "F": 942,
+      "F outside": 162,
+      "F inside": 72
+     },
+     "points 1-5": [
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        1,
+        2
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "class of F": [
+        2,
+        2
+       ],
+       "F^2": "8/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "1/3"
+      },
+      {
+       "blocks": [
+        4,
+        5
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        2,
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "4/3"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        1,
+        2
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        1,
+        2
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        1,
+        2
+       ],
+       "kind": "E6",
+       "nu": "swap",
+       "with flip": false
+      }
+     ],
+     "X bosons": 0
+    }
+   }
+  },
+  {
+   "m": 4,
+   "D": 2,
+   "left rank": 24,
+   "blocks": "6666",
+   "codes": 1,
+   "codes looked at": 1,
+   "enumeration": "exhaustive",
+   "involutions": 13,
+   "involutions with a frame outside SU(5)": 5,
+   "involutions with a frame only inside SU(5)": 7,
+   "mechanisms (involutions that have one)": {
+    "folding, no glue": 5
+   },
+   "examples": {
+    "folding, no glue": {
+     "code": [],
+     "perm": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "sign": [
+      1,
+      1,
+      -1,
+      -1
+     ],
+     "counts": {
+      "level-2 roots": 48,
+      "F": 13260,
+      "F outside": 576,
+      "F inside": 0
+     },
+     "points 1-5": [
+      false,
+      false,
+      false,
+      false,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        2
+       ],
+       "kind": "E6",
+       "nu": "flip",
+       "class of F": [
+        0
+       ],
+       "F^2": "2",
+       "F is a minimal weight in each block": false,
+       "y^2": "2/3"
+      },
+      {
+       "blocks": [
+        3
+       ],
+       "kind": "E6",
+       "nu": "flip",
+       "class of F": [
+        0
+       ],
+       "F^2": "2",
+       "F is a minimal weight in each block": false,
+       "y^2": "1"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        2,
+        2
+       ],
+       "kind": "E6",
+       "nu": "diagram automorphism of one block",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        2,
+        2
+       ],
+       "kind": "E6",
+       "nu": "diagram automorphism of one block",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        3,
+        3
+       ],
+       "kind": "E6",
+       "nu": "diagram automorphism of one block",
+       "with flip": true
+      }
+     ],
+     "X bosons": 0
+    }
+   }
+  },
+  {
+   "m": 4,
+   "D": 2,
+   "left rank": 24,
+   "blocks": "822222222",
+   "codes": 13440,
+   "codes looked at": 40,
+   "enumeration": "exhaustive",
+   "involutions": 33,
+   "involutions with a frame outside SU(5)": 22,
+   "involutions with a frame only inside SU(5)": 0,
+   "mechanisms (involutions that have one)": {
+    "exchange + glue, fixed spectators": 11,
+    "exchange + glue, other": 13
+   },
+   "examples": {
+    "exchange + glue, fixed spectators": {
+     "code": [
+      [
+       0,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       0,
+       1,
+       1,
+       0,
+       0,
+       1,
+       1,
+       2,
+       2
+      ]
+     ],
+     "perm": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      5,
+      8,
+      7
+     ],
+     "sign": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "counts": {
+      "level-2 roots": 12,
+      "F": 9444,
+      "F outside": 324,
+      "F inside": 0
+     },
+     "points 1-5": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        1
+       ],
+       "kind": "A2",
+       "nu": "fixed",
+       "class of F": [
+        2
+       ],
+       "F^2": "2/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "2/3"
+      },
+      {
+       "blocks": [
+        2
+       ],
+       "kind": "A2",
+       "nu": "fixed",
+       "class of F": [
+        2
+       ],
+       "F^2": "2/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "2/3"
+      },
+      {
+       "blocks": [
+        5,
+        6
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        2,
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "0"
+      },
+      {
+       "blocks": [
+        7,
+        8
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        1,
+        1
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "1/3"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        5,
+        6
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        5,
+        6
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        7,
+        8
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      }
+     ],
+     "X bosons": 0
+    },
+    "exchange + glue, other": {
+     "code": [
+      [
+       0,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       0,
+       1,
+       1,
+       0,
+       0,
+       1,
+       1,
+       2,
+       2
+      ]
+     ],
+     "perm": [
+      0,
+      1,
+      2,
+      4,
+      3,
+      6,
+      5,
+      8,
+      7
+     ],
+     "sign": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "counts": {
+      "level-2 roots": 18,
+      "F": 5634,
+      "F outside": 540,
+      "F inside": 0
+     },
+     "points 1-5": [
+      true,
+      true,
+      false,
+      true,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        3,
+        4
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        1,
+        1
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "0"
+      },
+      {
+       "blocks": [
+        5,
+        6
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        1,
+        1
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "1/3"
+      },
+      {
+       "blocks": [
+        7,
+        8
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        1,
+        1
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "4/3"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        3,
+        4
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        3,
+        4
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        5,
+        6
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      }
+     ],
+     "X bosons": 0
+    }
+   }
+  },
+  {
+   "m": 4,
+   "D": 2,
+   "left rank": 24,
+   "blocks": "8622222",
+   "codes": 80,
+   "codes looked at": 40,
+   "enumeration": "exhaustive",
+   "involutions": 23,
+   "involutions with a frame outside SU(5)": 6,
+   "involutions with a frame only inside SU(5)": 0,
+   "mechanisms (involutions that have one)": {
+    "exchange + glue, fixed spectators": 6
+   },
+   "examples": {
+    "exchange + glue, fixed spectators": {
+     "code": [
+      [
+       0,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "perm": [
+      0,
+      1,
+      2,
+      4,
+      3,
+      6,
+      5
+     ],
+     "sign": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "counts": {
+      "level-2 roots": 12,
+      "F": 22080,
+      "F outside": 486,
+      "F inside": 0
+     },
+     "points 1-5": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        1
+       ],
+       "kind": "E6",
+       "nu": "fixed",
+       "class of F": [
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "4/3"
+      },
+      {
+       "blocks": [
+        3,
+        4
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        2,
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "0"
+      },
+      {
+       "blocks": [
+        5,
+        6
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "class of F": [
+        2,
+        2
+       ],
+       "F^2": "4/3",
+       "F is a minimal weight in each block": true,
+       "y^2": "1/3"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        3,
+        4
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        3,
+        4
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      },
+      {
+       "blocks": [
+        5,
+        6
+       ],
+       "kind": "A2",
+       "nu": "swap",
+       "with flip": false
+      }
+     ],
+     "X bosons": 0
+    }
+   }
+  },
+  {
+   "m": 4,
+   "D": 2,
+   "left rank": 24,
+   "blocks": "86622",
+   "codes": 1,
+   "codes looked at": 1,
+   "enumeration": "exhaustive",
+   "involutions": 24,
+   "involutions with a frame outside SU(5)": 5,
+   "involutions with a frame only inside SU(5)": 10,
+   "mechanisms (involutions that have one)": {
+    "folding, no glue": 5
+   },
+   "examples": {
+    "folding, no glue": {
+     "code": [],
+     "perm": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "sign": [
+      1,
+      -1,
+      -1,
+      1,
+      1
+     ],
+     "counts": {
+      "level-2 roots": 48,
+      "F": 17796,
+      "F outside": 576,
+      "F inside": 0
+     },
+     "points 1-5": [
+      false,
+      false,
+      false,
+      false,
+      true
+     ],
+     "F by orbit of blocks": [
+      {
+       "blocks": [
+        1
+       ],
+       "kind": "E6",
+       "nu": "flip",
+       "class of F": [
+        0
+       ],
+       "F^2": "2",
+       "F is a minimal weight in each block": false,
+       "y^2": "2/3"
+      },
+      {
+       "blocks": [
+        2
+       ],
+       "kind": "E6",
+       "nu": "flip",
+       "class of F": [
+        0
+       ],
+       "F^2": "2",
+       "F is a minimal weight in each block": false,
+       "y^2": "1"
+      }
+     ],
+     "origin of a, b, w": [
+      {
+       "blocks": [
+        1,
+        1
+       ],
+       "kind": "E6",
+       "nu": "diagram automorphism of one block",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        1,
+        1
+       ],
+       "kind": "E6",
+       "nu": "diagram automorphism of one block",
+       "with flip": true
+      },
+      {
+       "blocks": [
+        2,
+        2
+       ],
+       "kind": "E6",
+       "nu": "diagram automorphism of one block",
+       "with flip": true
+      }
+     ],
+     "X bosons": 0
+    }
+   }
+  },
+  {
+   "m": 4,
+   "D": 2,
+   "left rank": 24,
+   "blocks": "882222",
+   "codes": 1,
+   "codes looked at": 1,
+   "enumeration": "exhaustive",
+   "involutions": 27,
+   "involutions with a frame outside SU(5)": 0,
+   "involutions with a frame only inside SU(5)": 14,
+   "mechanisms (involutions that have one)": {},
+   "examples": {}
+  }
+ ]
+}

@@ -1,0 +1,856 @@
+{
+ "551D40AD725A": {
+  "key": "551D40AD725A",
+  "rank in the stored order": 55,
+  "case": "17",
+  "blocks": [
+   "E6",
+   "A2",
+   "A2",
+   "A2",
+   "A2",
+   "A2",
+   "A2",
+   "A2",
+   "A2"
+  ],
+  "code": [
+   [
+    0,
+    1,
+    0,
+    1,
+    0,
+    2,
+    1,
+    2,
+    2
+   ],
+   [
+    1,
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   [
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    2,
+    0,
+    0
+   ]
+  ],
+  "perm": [
+   0,
+   7,
+   2,
+   3,
+   4,
+   8,
+   6,
+   1,
+   5
+  ],
+  "sign": [
+   1,
+   -1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   -1,
+   1
+  ],
+  "gauge group [roots/level/short roots]": "2/1/0 2/2/0 6/1/0 6/2/0",
+  "norms a, b, w, F": [
+   "1",
+   "1",
+   "1",
+   "4"
+  ],
+  "a.b, a.F, b.F, w.F, a.w, b.w": [
+   "-1/2",
+   "1",
+   "0",
+   "1",
+   "0",
+   "0"
+  ],
+  "origin of a, b, w": [
+   {
+    "blocks": [
+     5,
+     8
+    ],
+    "kind": "A2",
+    "nu": "swap",
+    "with flip": false
+   },
+   {
+    "blocks": [
+     5,
+     8
+    ],
+    "kind": "A2",
+    "nu": "swap",
+    "with flip": false
+   },
+   {
+    "blocks": [
+     1,
+     7
+    ],
+    "kind": "A2",
+    "nu": "swap",
+    "with flip": true
+   }
+  ],
+  "smallest 3/2 x norm of a non-zero glue word (3 would be a root)": 6,
+  "word of F": [
+   0,
+   2,
+   0,
+   2,
+   0,
+   1,
+   2,
+   1,
+   1
+  ],
+  "F in L": true,
+  "F fixed by nu": true,
+  "weight of the word of F": 6,
+  "F by orbit of blocks": [
+   {
+    "blocks": [
+     1,
+     7
+    ],
+    "kind": "A2",
+    "nu": "swap",
+    "class of F": [
+     2,
+     1
+    ],
+    "F^2": "4/3",
+    "F is a minimal weight in each block": true,
+    "y^2": "1/3"
+   },
+   {
+    "blocks": [
+     3
+    ],
+    "kind": "A2",
+    "nu": "fixed",
+    "class of F": [
+     2
+    ],
+    "F^2": "2/3",
+    "F is a minimal weight in each block": true,
+    "y^2": "2/3"
+   },
+   {
+    "blocks": [
+     5,
+     8
+    ],
+    "kind": "A2",
+    "nu": "swap",
+    "class of F": [
+     1,
+     1
+    ],
+    "F^2": "4/3",
+    "F is a minimal weight in each block": true,
+    "y^2": "0"
+   },
+   {
+    "blocks": [
+     6
+    ],
+    "kind": "A2",
+    "nu": "fixed",
+    "class of F": [
+     2
+    ],
+    "F^2": "2/3",
+    "F is a minimal weight in each block": true,
+    "y^2": "2/3"
+   }
+  ],
+  "y^2 (colour pair, weak pair, rest)": [
+   "0",
+   "1/3",
+   "4/3"
+  ],
+  "y^2": "5/3",
+  "k_Y / k_2": "5/3",
+  "F = r + nu r for a root r": false,
+  "block roots with colour and weak charge": 0,
+  "of them with hypercharge 5/6 (X bosons)": 0,
+  "points 1-5": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "three E6 blocks with a word of weight 3": false
+ },
+ "control A (case 11, no exchange)": {
+  "key": "D45833BF6C97",
+  "rank in the stored order": 269,
+  "case": "11",
+  "blocks": [
+   "E6",
+   "E6",
+   "A2",
+   "A2",
+   "A2",
+   "A2",
+   "A2"
+  ],
+  "code": [
+   [
+    1,
+    1,
+    1,
+    0,
+    0,
+    2,
+    0
+   ],
+   [
+    0,
+    1,
+    2,
+    1,
+    2,
+    1,
+    0
+   ]
+  ],
+  "perm": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "sign": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   1
+  ],
+  "gauge group [roots/level/short roots]": "2/1/0 6/1/0 6/1/0 6/2/0 6/2/0",
+  "norms a, b, w, F": [
+   "1",
+   "1",
+   "1",
+   "4"
+  ],
+  "a.b, a.F, b.F, w.F, a.w, b.w": [
+   "-1/2",
+   "1",
+   "0",
+   "1",
+   "0",
+   "0"
+  ],
+  "origin of a, b, w": [
+   {
+    "blocks": [
+     1,
+     1
+    ],
+    "kind": "E6",
+    "nu": "diagram automorphism of one block",
+    "with flip": true
+   },
+   {
+    "blocks": [
+     1,
+     1
+    ],
+    "kind": "E6",
+    "nu": "diagram automorphism of one block",
+    "with flip": true
+   },
+   {
+    "blocks": [
+     0,
+     0
+    ],
+    "kind": "E6",
+    "nu": "diagram automorphism of one block",
+    "with flip": true
+   }
+  ],
+  "smallest 3/2 x norm of a non-zero glue word (3 would be a root)": 6,
+  "word of F": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "F in L": true,
+  "F fixed by nu": true,
+  "weight of the word of F": 0,
+  "F by orbit of blocks": [
+   {
+    "blocks": [
+     0
+    ],
+    "kind": "E6",
+    "nu": "flip",
+    "class of F": [
+     0
+    ],
+    "F^2": "2",
+    "F is a minimal weight in each block": false,
+    "y^2": "1"
+   },
+   {
+    "blocks": [
+     1
+    ],
+    "kind": "E6",
+    "nu": "flip",
+    "class of F": [
+     0
+    ],
+    "F^2": "2",
+    "F is a minimal weight in each block": false,
+    "y^2": "2/3"
+   }
+  ],
+  "y^2 (colour pair, weak pair, rest)": [
+   "2/3",
+   "1",
+   "0"
+  ],
+  "y^2": "5/3",
+  "k_Y / k_2": "5/3",
+  "F = r + nu r for a root r": false,
+  "block roots with colour and weak charge": 0,
+  "of them with hypercharge 5/6 (X bosons)": 0,
+  "points 1-5": [
+   false,
+   false,
+   false,
+   false,
+   true
+  ],
+  "three E6 blocks with a word of weight 3": false
+ },
+ "second control (case 0, no exchange)": {
+  "key": "73E10D963188",
+  "rank in the stored order": 196,
+  "case": "0",
+  "blocks": [
+   "E8",
+   "E6",
+   "E6",
+   "A2"
+  ],
+  "code": [],
+  "perm": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "sign": [
+   1,
+   -1,
+   -1,
+   1
+  ],
+  "gauge group [roots/level/short roots]": "2/1/0 2/1/0 2/1/0 2/1/0 2/2/0 6/1/0 6/1/0 6/2/0",
+  "norms a, b, w, F": [
+   "1",
+   "1",
+   "1",
+   "4"
+  ],
+  "a.b, a.F, b.F, w.F, a.w, b.w": [
+   "-1/2",
+   "1",
+   "0",
+   "1",
+   "0",
+   "0"
+  ],
+  "origin of a, b, w": [
+   {
+    "blocks": [
+     2,
+     2
+    ],
+    "kind": "E6",
+    "nu": "diagram automorphism of one block",
+    "with flip": true
+   },
+   {
+    "blocks": [
+     2,
+     2
+    ],
+    "kind": "E6",
+    "nu": "diagram automorphism of one block",
+    "with flip": true
+   },
+   {
+    "blocks": [
+     1,
+     1
+    ],
+    "kind": "E6",
+    "nu": "diagram automorphism of one block",
+    "with flip": true
+   }
+  ],
+  "smallest 3/2 x norm of a non-zero glue word (3 would be a root)": 0,
+  "word of F": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "F in L": true,
+  "F fixed by nu": true,
+  "weight of the word of F": 0,
+  "F by orbit of blocks": [
+   {
+    "blocks": [
+     1
+    ],
+    "kind": "E6",
+    "nu": "flip",
+    "class of F": [
+     0
+    ],
+    "F^2": "2",
+    "F is a minimal weight in each block": false,
+    "y^2": "1"
+   },
+   {
+    "blocks": [
+     2
+    ],
+    "kind": "E6",
+    "nu": "flip",
+    "class of F": [
+     0
+    ],
+    "F^2": "2",
+    "F is a minimal weight in each block": false,
+    "y^2": "2/3"
+   }
+  ],
+  "y^2 (colour pair, weak pair, rest)": [
+   "2/3",
+   "1",
+   "0"
+  ],
+  "y^2": "5/3",
+  "k_Y / k_2": "5/3",
+  "F = r + nu r for a root r": false,
+  "block roots with colour and weak charge": 0,
+  "of them with hypercharge 5/6 (X bosons)": 0,
+  "points 1-5": [
+   false,
+   false,
+   false,
+   false,
+   true
+  ],
+  "three E6 blocks with a word of weight 3": false
+ },
+ "literal R5033 (b) in the class (case 6)": {
+  "key": "51F24FDA066A",
+  "rank in the stored order": 3,
+  "case": "6",
+  "blocks": [
+   "E6",
+   "E6",
+   "E6",
+   "A2",
+   "A2"
+  ],
+  "code": [
+   [
+    1,
+    1,
+    2,
+    0,
+    0
+   ]
+  ],
+  "perm": [
+   0,
+   2,
+   1,
+   3,
+   4
+  ],
+  "sign": [
+   1,
+   -1,
+   -1,
+   1,
+   -1
+  ],
+  "gauge group [roots/level/short roots]": "2/1/0 2/1/0 2/1/0 2/1/0 6/2/0 6/2/0",
+  "norms a, b, w, F": [
+   "1",
+   "1",
+   "1",
+   "4"
+  ],
+  "a.b, a.F, b.F, w.F, a.w, b.w": [
+   "-1/2",
+   "1",
+   "0",
+   "1",
+   "0",
+   "0"
+  ],
+  "origin of a, b, w": [
+   {
+    "blocks": [
+     1,
+     2
+    ],
+    "kind": "E6",
+    "nu": "swap",
+    "with flip": true
+   },
+   {
+    "blocks": [
+     1,
+     2
+    ],
+    "kind": "E6",
+    "nu": "swap",
+    "with flip": true
+   },
+   {
+    "blocks": [
+     1,
+     2
+    ],
+    "kind": "E6",
+    "nu": "swap",
+    "with flip": true
+   }
+  ],
+  "smallest 3/2 x norm of a non-zero glue word (3 would be a root)": 6,
+  "word of F": [
+   2,
+   2,
+   1,
+   0,
+   0
+  ],
+  "F in L": true,
+  "F fixed by nu": true,
+  "weight of the word of F": 3,
+  "F by orbit of blocks": [
+   {
+    "blocks": [
+     0
+    ],
+    "kind": "E6",
+    "nu": "fixed",
+    "class of F": [
+     2
+    ],
+    "F^2": "4/3",
+    "F is a minimal weight in each block": true,
+    "y^2": "4/3"
+   },
+   {
+    "blocks": [
+     1,
+     2
+    ],
+    "kind": "E6",
+    "nu": "swap",
+    "class of F": [
+     2,
+     1
+    ],
+    "F^2": "8/3",
+    "F is a minimal weight in each block": true,
+    "y^2": "1/3"
+   }
+  ],
+  "y^2 (colour pair, weak pair, rest)": [
+   "0",
+   "1/3",
+   "4/3"
+  ],
+  "y^2": "5/3",
+  "k_Y / k_2": "5/3",
+  "F = r + nu r for a root r": false,
+  "block roots with colour and weak charge": 72,
+  "of them with hypercharge 5/6 (X bosons)": 0,
+  "points 1-5": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "three E6 blocks with a word of weight 3": true
+ },
+ "census of the 400 stored models": {
+  "models": 400,
+  "all five points": 304,
+  "points 1-3": 304,
+  "by case (points 1-5: models)": {
+   "0": {
+    "[False, False, False, False, True]": 4
+   },
+   "10": {
+    "[True, True, True, True, True]": 15
+   },
+   "11": {
+    "[False, False, False, False, True]": 3
+   },
+   "12": {
+    "[True, True, True, True, True]": 3
+   },
+   "13": {
+    "[True, True, True, True, True]": 152
+   },
+   "14": {
+    "[True, True, False, True, True]": 7
+   },
+   "17": {
+    "[True, True, True, True, True]": 37
+   },
+   "20": {
+    "[True, True, True, True, True]": 75
+   },
+   "22": {
+    "[True, True, False, True, True]": 82
+   },
+   "6": {
+    "[True, True, True, True, True]": 22
+   }
+  },
+  "patterns": [
+   {
+    "points 1-5": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "weight of the word of F": 5,
+    "F by orbit (kind, nu, F^2)": [
+     [
+      "A2",
+      "swap",
+      "4/3"
+     ],
+     [
+      "A2",
+      "swap",
+      "4/3"
+     ],
+     [
+      "E6",
+      "fixed",
+      "4/3"
+     ]
+    ],
+    "origin of colour, weak": [
+     "swap A2",
+     "swap A2"
+    ],
+    "models": 170
+   },
+   {
+    "points 1-5": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "weight of the word of F": 6,
+    "F by orbit (kind, nu, F^2)": [
+     [
+      "A2",
+      "fixed",
+      "2/3"
+     ],
+     [
+      "A2",
+      "fixed",
+      "2/3"
+     ],
+     [
+      "A2",
+      "swap",
+      "4/3"
+     ],
+     [
+      "A2",
+      "swap",
+      "4/3"
+     ]
+    ],
+    "origin of colour, weak": [
+     "swap A2",
+     "swap A2"
+    ],
+    "models": 112
+   },
+   {
+    "points 1-5": [
+     true,
+     true,
+     false,
+     true,
+     true
+    ],
+    "weight of the word of F": 6,
+    "F by orbit (kind, nu, F^2)": [
+     [
+      "A2",
+      "swap",
+      "4/3"
+     ],
+     [
+      "A2",
+      "swap",
+      "4/3"
+     ],
+     [
+      "A2",
+      "swap",
+      "4/3"
+     ]
+    ],
+    "origin of colour, weak": [
+     "swap A2",
+     "swap A2"
+    ],
+    "models": 82
+   },
+   {
+    "points 1-5": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "weight of the word of F": 3,
+    "F by orbit (kind, nu, F^2)": [
+     [
+      "E6",
+      "fixed",
+      "4/3"
+     ],
+     [
+      "E6",
+      "swap",
+      "8/3"
+     ]
+    ],
+    "origin of colour, weak": [
+     "swap E6",
+     "swap E6"
+    ],
+    "models": 22
+   },
+   {
+    "points 1-5": [
+     true,
+     true,
+     false,
+     true,
+     true
+    ],
+    "weight of the word of F": 4,
+    "F by orbit (kind, nu, F^2)": [
+     [
+      "A2",
+      "swap",
+      "4/3"
+     ],
+     [
+      "E6",
+      "swap",
+      "8/3"
+     ]
+    ],
+    "origin of colour, weak": [
+     "swap E6",
+     "swap E6"
+    ],
+    "models": 7
+   },
+   {
+    "points 1-5": [
+     false,
+     false,
+     false,
+     false,
+     true
+    ],
+    "weight of the word of F": 0,
+    "F by orbit (kind, nu, F^2)": [
+     [
+      "E6",
+      "flip",
+      "2"
+     ],
+     [
+      "E6",
+      "flip",
+      "2"
+     ]
+    ],
+    "origin of colour, weak": [
+     "diagram automorphism of one block E6",
+     "diagram automorphism of one block E6"
+    ],
+    "models": 7
+   }
+  ]
+ },
+ "E6 minimal weights on A2^3": {
+  "minimal weights": 54,
+  "norms on the three planes": {
+   "0 2/3 2/3": 18,
+   "2/3 0 2/3": 18,
+   "2/3 2/3 0": 18
+  }
+ }
+}

@@ -1,0 +1,372 @@
+[
+ {
+  "content": "27",
+  "class": 6,
+  "asked": "content 27 class 6 top ['33.0', '27.0', '166.0'] K 8  W degree 8 mu=9",
+  "H_u": "166.0",
+  "fields": [
+   "0.0",
+   "1.0",
+   "2.0",
+   "6.1",
+   "7.0",
+   "10.0",
+   "16.0",
+   "35.0",
+   "46.0",
+   "52.0",
+   "53.0",
+   "58.0",
+   "59.0",
+   "62.0",
+   "71.0",
+   "81.0",
+   "90.0",
+   "91.0",
+   "98.0",
+   "101.1",
+   "102.1",
+   "108.0",
+   "112.0",
+   "116.1",
+   "127.0",
+   "132.0",
+   "140.0",
+   "141.0",
+   "142.0",
+   "150.0",
+   "155.0",
+   "161.0",
+   "163.0"
+  ],
+  "one component of each multiplet": true,
+  "|v|^2 exact": [
+   "69/2",
+   "1",
+   "10",
+   "11/2",
+   "1",
+   "1",
+   "1",
+   "1",
+   "1",
+   "41/2",
+   "1",
+   "1",
+   "1",
+   "1",
+   "1",
+   "3",
+   "73/2",
+   "1",
+   "18",
+   "18",
+   "15",
+   "14",
+   "65/2",
+   "1",
+   "10",
+   "1",
+   "1",
+   "13",
+   "1",
+   "2",
+   "1",
+   "1",
+   "1"
+  ],
+  "D, all generators: residual, generators left, least singular value of the Jacobian": [
+   9e-15,
+   0,
+   0.034
+  ],
+  "group": [
+   3
+  ],
+  "roots left": 0,
+  "exchange": {
+   "pairs D Dbar with a mass": 24,
+   "Dbar with Q Q": 16,
+   "D with Q L": 4,
+   "Dbar with u e": 4,
+   "D with u d": 16,
+   "both, QQQL": 0,
+   "both, uude": 0
+  },
+  "first orders on components": {
+   "mu of the top's H_u": {
+    "entries": 4,
+    "by order": {}
+   },
+   "Q d L": {
+    "entries": 112,
+    "by order": {
+     "0": 1,
+     "2": 2,
+     "3": 1,
+     "4": 3,
+     "5": 5,
+     "6": 12,
+     "7": 14,
+     "8": 23
+    }
+   },
+   "L L e": {
+    "entries": 139,
+    "by order": {
+     "0": 2,
+     "3": 2,
+     "4": 3,
+     "5": 3,
+     "6": 7,
+     "7": 9,
+     "8": 15
+    }
+   }
+  },
+  "masses N N of invariant neutral fields, order: pairs": {
+   "N N, both on": {
+    "1": 5,
+    "2": 3,
+    "3": 2,
+    "4": 4,
+    "5": 7,
+    "6": 5
+   },
+   "N N, both off": {
+    "4": 1,
+    "6": 2
+   }
+  },
+  "generic rank of the invariant N N matrix by order": {
+   "1": 17,
+   "2": 26,
+   "3": 28,
+   "4": 34,
+   "5": 36,
+   "6": 37
+  },
+  "invariant neutral components": 42,
+  "mass ranks by order": {
+   "e": [
+    0,
+    5,
+    9,
+    10,
+    10,
+    11,
+    11,
+    11,
+    12
+   ],
+   "d": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    7,
+    7
+   ],
+   "L": [
+    0,
+    1,
+    2,
+    2,
+    2,
+    3,
+    3,
+    4,
+    4
+   ],
+   "u": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "Q": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "W": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "pairs without mass": {},
+  "light Q, u, d, e": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "Higgs": [
+   {
+    "kind": "massless",
+    "charge of H_u": [
+     1
+    ],
+    "massless H_u with it": 1,
+    "H_d mixes with leptons": true,
+    "up": {
+     "rank up to k vevs": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3
+     ],
+     "any order, at most": 3
+    },
+    "down": {
+     "rank up to k vevs": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      3,
+      3,
+      3,
+      3
+     ],
+     "any order, at most": 3
+    },
+    "lepton": {
+     "rank up to k vevs": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      3,
+      3
+     ],
+     "any order, at most": 3
+    }
+   }
+  ],
+  "least gap": 650000.0,
+  "weight of the top's H_u in the massless H_u": 1.0,
+  "K": 8,
+  "lepton": {
+   "asked": "content 27 class 6 top ['33.0', '27.0', '166.0'] K 8  W degree 8 mu=9",
+   "mu forbidden at any order, exact covector": null,
+   "mu, charges allow it at some order": {
+    "43.0": true,
+    "47.0": true,
+    "51.0": true,
+    "96.0": true
+   },
+   "L H_u N, N off: vevs": {
+    "43.0 146.0": 2,
+    "43.0 133.0": 4,
+    "51.0 88.0": 4,
+    "43.0 88.0": 5,
+    "43.0 110.0": 5,
+    "47.0 146.0": 5,
+    "96.0 79.0": 5,
+    "96.0 110.0": 6,
+    "96.0 36.0": 6,
+    "47.0 133.0": 7,
+    "47.0 88.0": 7,
+    "96.0 160.0": 7,
+    "96.0 133.0": 7,
+    "96.0 146.0": 7
+   },
+   "mass terms of the N that are off, lowest number of vevs": {
+    "159.0": 1,
+    "36.0": 1,
+    "61.0": 2,
+    "79.0 with off": 4,
+    "61.0 with off": 4,
+    "79.0": 6,
+    "36.0 with off": 6,
+    "160.0 with off": 6
+   },
+   "terms of W on, rank, weights exist, by degree": {
+    "3": [
+     5,
+     5,
+     true
+    ],
+    "4": [
+     8,
+     8,
+     true
+    ],
+    "5": [
+     10,
+     10,
+     true
+    ],
+    "6": [
+     14,
+     14,
+     true
+    ],
+    "7": [
+     23,
+     17,
+     true
+    ],
+    "8": [
+     35,
+     17,
+     true
+    ]
+   },
+   "massless L": 4,
+   "independent massless L in Q d L by order": [
+    1,
+    1,
+    1,
+    2,
+    3,
+    4,
+    4,
+    4,
+    4
+   ],
+   "independent massless L in L L e by order": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    4,
+    4
+   ]
+  }
+ }
+]

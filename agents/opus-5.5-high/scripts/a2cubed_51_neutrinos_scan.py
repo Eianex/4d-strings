@@ -57,8 +57,9 @@ class Case:
             self.at.setdefault(k, []).append(i)
         self.top = {k: next(i for i in v if min(m.sm[i][:3]) >= 0 and sum(m.sm[i][:3]) == max(sum(m.sm[j][:3]) for j in v if min(m.sm[j][:3]) >= 0))
                     for k, v in self.at.items()}
-        q3 = sum(tuple(m.sm[i]) == (0, 1, 1, 1) for i in self.top.values())
-        sm = m.sm if q3 >= 3 else np.c_[m.sm[:, 1], m.sm[:, 0], m.sm[:, 2], -m.sm[:, 3]]
+        # Q is the orientation with positive net number: counting Q >= 3 fails with three or more extra pairs of Q
+        q3 = sum((tuple(m.sm[i]) == (0, 1, 1, 1)) - (tuple(m.sm[i]) == (1, 0, 1, -1)) for i in self.top.values())
+        sm = m.sm if q3 > 0 else np.c_[m.sm[:, 1], m.sm[:, 0], m.sm[:, 2], -m.sm[:, 3]]
         self.y = sm[:, 3]
         self.name = {k: NAMES.get(tuple(int(x) for x in sm[i]), "?") for k, i in self.top.items()}
         self.by = {}

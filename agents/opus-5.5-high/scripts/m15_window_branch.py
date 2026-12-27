@@ -14,9 +14,11 @@ import json
 import pickle
 import sys
 import time
+from fractions import Fraction
 
 import m15_window as mw
 import m15_window_tropical as tr
+import mpmath as mp
 import numpy as np
 
 
@@ -55,6 +57,41 @@ def scaled(p):
     p.every, p.newton = every, newton
 
 
+def sharp(p, y, digits=70, steps=14):
+    """Newton in many digits for a scaled P: (V, y).  As m1_m4_vacuum.Zero.sharp, with the D of the generators over the same sums of moduli as in the Jacobian."""
+    mp.mp.dps, n = digits, len(y) // 2
+    z = [mp.mpc(a, b) for a, b in zip(y[:n], y[n:], strict=True)]
+    u = float(p.ct.m.c.d["U"])
+    q = np.rint(p.q * u).astype(int)
+    tr = [Fraction(float(v)).limit_denominator(10**4) for v in p.ct.m.c.d["trace"]]
+    d0 = [-mp.mpf(a.numerator) / a.denominator / (48 * mp.pi**2) for a in tr]
+    c = [mp.fsum(mp.mpc(a) * f.numerator / f.denominator for a, f in v) for v in p.c]
+    terms = [[(i, int(e)) for i, e in enumerate(r) if e] for r in p.e]
+    inv, best = np.linalg.pinv(p.every(y)[1], rcond=RANK), None
+    for _ in range(steps + 1):
+        f, s = [mp.mpc(0)] * p.ne, [mp.mpf(0)] * p.ne
+        for v, r, k in zip(c, p.r, terms, strict=True):
+            w = v * mp.exp(sum(e * z[i] for i, e in k))
+            f[r] += w
+            s[r] += abs(w)
+        x = [mp.exp(a) for a in z]
+        d = [mp.fsum(int(a) * abs(b) ** 2 for a, b in zip(row, x, strict=True) if a) / int(u) - t / int(u) for row, t in zip(q, d0, strict=True)]
+        o = [mp.fsum(int(e[i, j]) * mp.conj(x[i]) * x[j] for i, j in np.argwhere(e)) for e in p.g]
+        m = [mp.fsum(abs(int(e[i, j]) * x[i] * x[j]) for i, j in np.argwhere(e)) for e in p.g]
+        v = mp.fsum(abs(a) ** 2 for a in [*f, *d, *o])
+        if best is None or v < best[0]:
+            best = v, z
+        if v < mp.mpf(10) ** (-2 * digits + 25):
+            break
+        res = [a / b for a, b in zip(f, s, strict=True)]
+        rel = [a / b for a, b in zip(o, m, strict=True)]
+        res = [mp.re(a) for a in res] + [mp.im(a) for a in res] + [30 * a for a in d] + [mp.re(a) for a in rel] + [mp.im(a) for a in rel]
+        big = max(abs(a) for a in res)
+        dy = inv @ np.array([float(a / big) for a in res])
+        z = [a - big * mp.mpc(dy[i], dy[n + i]) for i, a in enumerate(z)]
+    return best[0], np.r_[[float(mp.re(a)) for a in best[1]], [float(mp.im(a)) for a in best[1]]]
+
+
 RANK = 1e-9                                                                    # singular values below RANK x largest are null
 
 
@@ -82,8 +119,13 @@ class Branch:
         if not self.deep:
             return 0, 0
         self.T.deeper(y[: self.n], near=near, record=rec)
+        try:
+            self.J.columns([r for r in rec if len(r) == 2], [r for r in rec if len(r) == 4])
+        except MemoryError:                                                    # invariants of a term with too many hidden components: the point is given up, the terms are forgotten so that they are found again
+            for r in rec:
+                (self.T.F[r[0]] if len(r) == 2 else self.T.E[r[0], r[1], r[2]]).remove(r[-1])
+            raise
         self.rec += rec
-        self.J.columns([r for r in rec if len(r) == 2], [r for r in rec if len(r) == 4])
         return sum(len(r) == 2 for r in rec), sum(len(r) == 4 for r in rec)
 
     def good(self, u):
@@ -92,7 +134,10 @@ class Branch:
     def settle(self, y, rounds=10, log=False, nfev=300):
         """Newton (or least squares) and new terms in turn until nothing changes: y or None."""
         for it in range(rounds):
-            a = self.renew(y, 3.0 if it == 0 else 2.0)
+            try:
+                a = self.renew(y, 3.0 if it == 0 else 2.0)
+            except MemoryError:
+                return None
             u = self.J.p.newton(y)
             if not self.good(u):
                 r = self.J.solve(0, y, nfev=nfev, forces=False, wh=0, low=1e-18)

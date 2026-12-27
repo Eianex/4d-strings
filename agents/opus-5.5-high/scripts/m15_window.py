@@ -253,7 +253,7 @@ class Joint:
             r = [t - abs(v - w) for v, w in zip([u["up"][1] - u["up"][0], u["up"][2] - u["up"][0], u["down"][1] - u["down"][0], u["down"][2] - u["down"][0], u["lepton"][1] - u["lepton"][0], u["lepton"][2] - u["lepton"][0], u["down"][0] - u["lepton"][0]], np.log(RATIOS), strict=True)]
         top = [np.log(m["up"][0] / 0.4)] if self.top else []
         if self.dress is not None:                                             # neutral products (dressings) in all below DRESS_MAX: the series of every equation is led by its first terms
-            top.append(np.log(self.dress_max) - np.log(np.exp(self.dress @ y[: self.n] + self.dress.sum(1) * np.log(GST * mv.LAM)).sum()))
+            top.append(5 * np.log(self.dress_max) - 5 * np.log(np.exp(self.dress @ y[: self.n] + self.dress.sum(1) * np.log(GST * mv.LAM)).sum()))
         ms = self.free[1] if self.free else self.ms                            # every heavy pair above MARGIN x the m_S of the last fit
         light = [np.log(np.linalg.svd(self.mass.matrix(b, y)[0], compute_uv=False)[-1] * GST * MS / (self.now or ms) / self.margin) for b in BLOCKS]
         return np.array([0.5 * np.log(years(a[k]) / v) for k, v in LIMIT.items()] + top + r + light)

@@ -1,6 +1,6 @@
 # ruff: noqa: E501
 r"""Targeted test of relations-3, with files of the repository only: the integers k and l, the classes, the symmetry that no Standard Model particle feels, the table of contents and the saved zero.
-Run (from agents/opus-5.5-high/scripts): M13_SIZES=DC325ED092F7 python relations3_test.py
+Run (from agents/opus-5.5-high/scripts): M13_SIZES=3D9BBDB6B447 python relations3_test.py
 """
 
 import contextlib
@@ -64,14 +64,15 @@ def test_zero():
     import m13_zero
     import relations3_labels as la
 
-    z = json.load(open(DATA / "relations3_zero.json"))
-    with tempfile.TemporaryDirectory() as d, contextlib.redirect_stdout(io.StringIO()):
-        la.labels(DATA / "relations3_def_dc325.json", f"{d}/L.pkl")
-        p = m13_zero.Zero(f"{d}/L.pkl", z["on"], z["degree"], z["seed"], use=False)
-    y = np.array(z["vevs"])
-    y = np.r_[y[:, 0], y[:, 1]]
-    assert p.ne == z["equations"] and np.abs(p.every(y)[0]).max() < 1e-11
-    assert np.exp(y[: p.t.n].max()) < 0.41
+    d = json.load(open(DATA / "relations3_zero3d.json"))
+    with tempfile.TemporaryDirectory() as tmp, contextlib.redirect_stdout(io.StringIO()):
+        la.labels(DATA / "relations3_def_3d9b.json", f"{tmp}/L.pkl")
+        for z in d["draws"]:
+            last = z["then"][-1]
+            p = m13_zero.Zero(f"{tmp}/L.pkl", d["on"], last["degree"], 1 + z["seed"], use=False)
+            y = np.array(last["vevs"]).T.ravel()
+            assert last["degree"] == 12 and p.ne == last["equations"] and np.abs(p.every(y)[0]).max() < 1e-11
+            assert np.exp(y[: p.t.n].max()) < 0.44
 
 
 if __name__ == "__main__":

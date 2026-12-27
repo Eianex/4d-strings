@@ -31,8 +31,8 @@ def main(labels, zero, out, draws):
             memo[key] = largest(m, on, logs, list(f)) if inside(b, m.t - x) else None
         return memo[key]
 
-    coset = {j: reduce(b, m.x[j].tolist()) for k in [*PAIR, *PAIR.values()] for j in st[k]}
-    mass = {k: {(i, j): size(i, j) for i in st[k] for j in st[c]} for k, c in PAIR.items()}
+    coset = {j: reduce(b, m.x[j].tolist()) for k in [*PAIR, *PAIR.values()] for j in st.get(k, [])}
+    mass = {k: {(i, j): size(i, j) for i in st[k] for j in st.get(c, [])} for k, c in PAIR.items()}
     print("masses done", len(memo), flush=True)
     res, yuk = {"draws": []}, {}
     for s in range(int(draws)):
@@ -43,18 +43,19 @@ def main(labels, zero, out, draws):
 
         heavy, light = {}, {}
         for k, c in PAIR.items():
-            a = np.array([[num(mass[k][i, j]) for j in st[c]] for i in st[k]], complex)
-            sv = np.linalg.svd(a, compute_uv=False)
+            a = np.array([[num(mass[k][i, j]) for j in st.get(c, [])] for i in st[k]], complex).reshape(len(st[k]), -1)
+            sv = np.linalg.svd(a, compute_uv=False) if a.size else []
             heavy[k] = [float(f"{v:.1e}") for v in sv if v > 1e-13]
             for t, y in ((k, a), (c, a.T)):
-                for q in {coset[i] for i in st[t]}:
+                for q in {coset[i] for i in st.get(t, [])}:
                     ix = [n for n, i in enumerate(st[t]) if coset[i] == q]
                     u, w, _ = np.linalg.svd(y[ix], full_matrices=True)
                     null = u[:, int((w > 1e-13).sum()) :].conj()
                     if null.shape[1]:
                         light.setdefault(t, []).append(([st[t][n] for n in ix], null))
         count = {t: [v.shape[1] for _, v in x] for t, x in light.items()}
-        fam = {t: next(x for x in light[t] if x[1].shape[1] == 3) for t in "QudeL"}
+        # a pair eaten by a broken vector with charge stays massless in W: with the class of a family it leaves 4 states there and the three largest singular values are kept
+        fam = {t: next(x for x in light[t] if x[1].shape[1] in (3, 4)) for t in "QudeL"}
         hd, hu = (next(x for x in light[t] if x[1].shape[1] == 1) for t in ("L", "H"))
         o = {"light, by coset": count, "heavy": heavy, "yukawa": {}}
         for name, x, y, h in (("up", "Q", "u", hu), ("down", "Q", "d", hd), ("lepton", "L", "e", hd)):

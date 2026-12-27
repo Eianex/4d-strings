@@ -4154,7 +4154,8 @@ def test_r8360_r8497_stored_data_of_integration_28(capsys):
     assert (len(limits), len({x["group"] for x in limits})) == (20, 10)
     assert all(x["n_H"] - x["n_V"] == 244 and x["tachyons"] == 0 for x in limits)
     assert all(sum(p[k] for p in x["N_f (Q, u, d, l, e)"]) == 3 for x in limits for k in range(5))
-    assert {n for x in limits for n in x["possible N"]} == {0, 1, 2, 3, 5, 6, 10, 12}
+    whole = [x["possible N"] for x in limits if x["possible N"]]  # complete families at each point
+    assert len(whole) == 8 and {n for w in whole for n in w} == {0, 1, 2, 3, 5, 6, 10, 12}
     # the screen of T3: no stored set passes, and the points are not certified vacua
     table = _stored("t3_screen_table")
     left = list(table["sets left after each demand"].values())

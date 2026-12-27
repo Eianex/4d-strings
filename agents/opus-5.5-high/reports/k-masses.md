@@ -138,7 +138,7 @@ M1, M2 y M4 solo dejan a m_S la pareja de Higgs: no hay divergencia por esta cau
 * **heuristic:** los tamaños (m_S²/M, lazos, 10⁻¹⁴) y que nada de clase 2w aparezca a orden m_S. Es un argumento con espuriones, no un cálculo de cuerda.
 * **numerical:** número de vevs, fuerzas, recalentamiento.
 * **literature:** límites y el mecanismo de K.
-* Ningún coeficiente de K está calculado: uno permitido puede ser cero. En T3, sin módulos geométricos, las masas de K sin vevs solo podrían depender del dilatón.
+* Ningún coeficiente de K está calculado: uno permitido puede ser cero. En T3, sin módulos geométricos en el sector sin girar, las masas de K sin vevs podrían depender del dilatón y del tamaño de los planos que abren sus campos girados (*corregido el 27 de diciembre, R8497; antes decía «solo del dilatón»*).
 * Las clases usan componentes ocultas con el conjunto tal como está guardado. Ceros por invariancia no abeliana podrían quitar masas, nunca añadirlas.
 * No se han mirado las masas suaves de los escalares ni si las parejas de K acaban con masa al cuadrado negativa.
 

@@ -2,7 +2,7 @@
 """F = 0 counted inside the search of sets with a protected Higgs pair, all pairs massive and Yukawa ranks 3, 3, 3 (task protected-f).
 
 S = set of neutral components switched on.  A condition F_i = 0 exists only if some product of vevs of S closes the charges of the field i (whole numbers, torsion, m_i >= 0).
-    margin(S) = |S| - (broken generators that keep S) - (conditions) + (gauge identities among them)
+    margin(S) = |S| - (directions of the hidden orbit inside the span of S) - (conditions) + (gauge identities among them)
 A pair (h, hd), the matrices and the products are those of zero_scan.Content.  The search walks over S; the conditions and the missing entries are recounted at every step, with
     supports   {target: products already found}: a product on a subset of S is a product on S;
     covectors  y >= 0 on S and < 0 on the target: no product, for every S on its positive side;
@@ -328,16 +328,12 @@ class Walk:
         car = (self.q * x[:, None]).T
         off = np.ones(len(x), bool)
         off[on] = False
-        inn, every = [*car], [*car]
-        for _, e in self.gen:
-            v = e @ x
-            every.append(v)
-            if np.abs(v[off]).max(initial=0) < 1e-12:
-                inn.append(v)
+        every = np.array([*car, *(e @ x for _, e in self.gen)])
         rk = lambda a: int(np.linalg.matrix_rank(np.array(a), tol=1e-7)) if len(a) else 0  # noqa: E731
-        # combinations of generators that keep the span of S (generic: single roots are enough for minuscule multiplets with one weight each)
-        moved, broken = rk(inn), rk(every)
-        rel = rk(np.array(every)[:, eq]) if eq else 0
+        # directions of the hidden orbit inside the span of S: any combination of generators at a general point, not only generators that keep S as a set
+        broken = rk(every)
+        moved = broken - (rk(every[:, off]) if off.any() else 0)
+        rel = rk(every[:, eq]) if eq else 0
         r0 = rk(car)
         return {"vevs": len(on), "moved": moved, "F": len(eq), "identities": rel, "margin": len(on) - moved - len(eq) + rel, "U(1) left": c.full - r0, "broken": broken}
 

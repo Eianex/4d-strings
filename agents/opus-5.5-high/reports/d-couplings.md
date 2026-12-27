@@ -1,6 +1,6 @@
 # ¿Cuánto se acoplan las parejas d pesadas? El protón contra las fuerzas en M15
 
-Tarea `d-couplings`, `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs propuestos R8680 a R8693; solo propuestas. Continúa [triangle.md](triangle.md), [m15-physics.md](m15-physics.md) y [relations-3.md](relations-3.md).
+Tarea `d-couplings`, `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs propuestos R8680 a R8694; solo propuestas. Continúa [triangle.md](triangle.md), [m15-physics.md](m15-physics.md) y [relations-3.md](relations-3.md).
 
 # Resultado
 
@@ -19,14 +19,14 @@ Las otras cuatro pueden bajar a unos 7·10¹³ GeV (10⁻⁴ M_s), pero no mucho
 
 **4. Las dos primeras familias sí pueden colocarse en campos sin ningún acoplo cúbico a las d pesadas,** en M15 y por enteros. Basta con que la tercera familia ocupe los campos adecuados.
 
-**5. El contenido más seguro por estructura, con vecindad de fuerzas buena, es A2875013B181.** Ninguna d pesada puede acoplarse a la vez a QL y ud: el canal de p → νK⁺ por intercambio de d **no existe a ningún grado**. El otro canal pide al menos 7 vevs. Tiene una simetría Z3 que además prohíbe la dimensión 5, y sus fuerzas podían cerrar (R8627). Lo que le falta es un vacío: 16 arranques anteriores no dieron ninguno.
+**5. El contenido más seguro por estructura, entre los que pueden cerrar las fuerzas, es A2875013B181.** Ninguna d pesada puede acoplarse a la vez a QL y ud: el canal de p → νK⁺ por intercambio de d **no existe a ningún grado**. El otro canal pide al menos 7 vevs. Tiene una simetría Z3 que además prohíbe la dimensión 5, y sus fuerzas podían cerrar (R8627). Lo que le falta es un vacío: 16 arranques anteriores no dieron ninguno.
 
 | pregunta | respuesta | estado |
 |---|---|---|
 | ¿cociente fijo entre acoplo de d y Yukawa? | sí entre términos que comparten un campo: 1 en M15; entre 2^(−1/3) y 2^(1/3) en los 14 contenidos | *symbolic* (reglas de selección) y *numerical* (tamaños, 10⁻⁶) |
 | ¿son los acoplos del tamaño de las masas? | no en general; el de T93 es de orden uno | *numerical* para el tamaño; *heuristic* para qué quark es cuál |
 | ¿se pueden esconder las dos primeras familias? | sí al orden cúbico, dejando fuera 4 campos | *symbolic* |
-| ¿sigue abierta la ventana de M15? | sí, con T93 y T̄92 pesadas | *heuristic* |
+| ¿sigue abierta la ventana de M15? | sí, con T93 y T̄92 pesadas y T107 no demasiado ligera | *heuristic* |
 | ¿dónde está mejor el protón? | A2875013B181, luego 9099763C47ED | grados: *symbolic*; orden: *heuristic* |
 
 ## 1. Los cúbicos de M15
@@ -68,7 +68,7 @@ Este escudo protege a la d pesada solo si la entrada pertenece a la tercera fami
 
     λ(T93) / y_s = 1/|parte L96 de H_d| = √(1 + 2^(2/3) (y_b/y_s)²) ≈ 1,26 · y_b/y_s ≈ 66
 
-El 2^(2/3) es exacto. Qué campo es qué quark depende del vacío. He tomado los términos de menor grado (t = Q64 u83 H16 v9, b = Q64 d97 L3), que además dan una mezcla CKM pequeña. Esta elección tiene un coste: la Yukawa del b sería de orden uno, o sea tan β grande. *Heuristic.*
+El 2^(2/3) es exacto. Qué campo es qué quark depende del vacío. He tomado los términos de menor grado (t = Q64 u83 H16 v9, b = Q64 d97 L3), que además dan una mezcla CKM pequeña. En los tres ceros guardados el campo d39 es sobre todo el quark d, no el extraño (99 % de T93–u–d); entonces el cociente es aún mayor. Esta elección tiene un coste: la Yukawa del b sería de orden uno, o sea tan β grande. *Heuristic.*
 
 ## 3. Esconder las dos primeras familias
 

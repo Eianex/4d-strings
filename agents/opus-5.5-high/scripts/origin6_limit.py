@@ -10,6 +10,7 @@ r"""The D = 6 limits of T3 and its fixed points (task origin-6), from the lattic
    the free fermion is split off.  Vectors p^2 = 2, k^2 = 0: gauge bosons; p^2 = 2, k^2 = 1: hypermultiplets (4 states each).
 4. Fixed points.  The growing plane is T^2 / Z2, four points f; at f the local twist is theta times a shift sigma_f.  Local group, local matter, bulk parities.
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE [number of seeds]
+The free part of origin5_grow.py is not used; the only shared input is the definition of T3.
 """
 
 import gzip
@@ -301,9 +302,10 @@ def scan(m, seeds):
 
 if __name__ == "__main__":
     m = t3()
-    print("fields", len(m.fields), "planes: neutral commuting pairs", len(m.P), " I: rank", len(m.gI), "disc", pari.matsnf(to_pari(m.gI)))
+    print("fields", len(m.fields), "neutral commuting pairs", len(m.P), "I: rank", len(m.gI), "discriminant", pari.matsnf(to_pari(m.gI)))
     for k, z in scan(m, int(sys.argv[1]) if len(sys.argv) > 1 else 6).items():
-        print("\nG6 =", k[0], " n_V, n_H =", k[1:3], " n_H - n_V =", k[2] - k[1], " tachyons, free fermions", k[3:], " divisors", pari.matsnf(to_pari(z @ m.gI)))
         d = m.limit(z)
-        for p in m.points(d):
-            print("  local group", ade_local(p["gauge"]) if "ade_local" in globals() else len(p["gauge"]), "bulk", len(p["bulk"]), "loc", len(p["loc"]), "deg", p["degeneracy"])
+        pts = m.points(d)
+        total = sum((m.count(p["loc"]) for p in pts), Counter())
+        print("G6 =", k[0], "n_V, n_H =", k[1:3], "n_H - n_V =", k[2] - k[1], "tachyons, free fermions", k[3:], "localised at the four points", [len(p["loc"]) for p in pts],
+              "= twisted fields of T3:", total == m.count([v for v in m.local if v @ m.J > 0]))

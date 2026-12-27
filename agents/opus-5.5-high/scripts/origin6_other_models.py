@@ -32,7 +32,13 @@ def t_model(i):
     d = json.loads((la.DATA / "t2_vacuum_defs.json").read_text())[str(i)]
     sm = json.loads((la.DATA / "origin6_sm_t1_t2.json").read_text())[f"T{i}"]
     b, q, _ = la.model(d, la.lattice_a3, 48)
-    return Limit(b, np.array([[float(Fr(y)) for y in r] for r in sm]) @ q)
+    sm = np.array([[float(Fr(y)) for y in r] for r in sm]) @ q
+    if i == 2:
+        sm = sm[[1, 0, 2, 3]]  # same colour roots, named as in T3
+    m = Limit(b, sm)
+    if families(m.count([v for v in m.fields if v @ m.J > 0]))[0] < 0:
+        m.J = -m.J  # call left-handed the hand of the three families
+    return m
 
 
 def table(m):
@@ -60,7 +66,7 @@ def study(m, seeds=20):
             if k not in seen:
                 pts = m.points(d)
                 total = sum((m.count(p["loc"]) for p in pts), Counter())
-                seen[k] = total == points, d["tachyons"], [tuple(np.array(families(m.count(p["loc"]))) + np.array(families(m.count(p["bulk"]))) / 4) for p in pts]
+                seen[k] = total == points, d["tachyons"], [tuple(float(a + b / 4) for a, b in zip(families(m.count(p["loc"])), families(m.count(p["bulk"])), strict=True)) for p in pts]
     return families(whole), families(points), seen
 
 

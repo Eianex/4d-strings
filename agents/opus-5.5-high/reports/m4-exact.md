@@ -1,5 +1,7 @@
 # M4 con coeficientes exactos: qué conjuntos de vevs tienen un vacío de verdad
 
+> **Nota (integración 32).** El desajuste de 0,589 que se avisa debajo es el error de tres integrales de grado 7, no un conflicto (R8765, [degree6-audit.md](degree6-audit.md)). El aviso queda retirado.
+>
 > **Nota de la integración 25 (27 de diciembre de 2026).** El fichero del conjunto de M1 con 32 vevs declara un desajuste de 0,589 entre sus coeficientes calculados de grado 6 y 7 y la simetría oculta: hay que revisarlos antes de usarlos. El conjunto de M1 con 37 vevs conserva una pareja de tripletes de color de 0,3 a 8 GeV y queda apartado (`m1-exact.md`, R8176). Registrado como R8140 a R8147.
 
 Tarea `m4-exact`, `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs propuestos R8140 a R8149 (solo propuestas). Sin PR.

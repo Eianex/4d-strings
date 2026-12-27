@@ -1,5 +1,7 @@
 # M15 tiene un punto con todas sus ecuaciones y una segunda familia razonable; las fuerzas siguen sin encajar
 
+> **Nota (integración 32, 27 de diciembre de 2026).** Tres precisiones. (1) El aviso sobre la fórmula cerrada de grado 6 está resuelto en [degree6-audit.md](degree6-audit.md): de los 11 valores descartados, cuatro eran falsos (valen ±0,0119, no ±2,745 ni cerca de 0,06) y siete correctos. La causa era una fracción reconocida por azar. R8611 se registra corregido. Los ceros no se han vuelto a resolver con esos valores. (2) Los fallos de fuerzas de la sección 4 son con compañeras a 10 TeV; `m16` da otros ceros con esa escala libre (R8647). (3) El recuento de 81E8F566CDFC es −5 en las dos elecciones que conservan el espectro ligero; el +13 de `m16` era de otras.
+
 Tarea `relations-4`, `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs propuestos R8600 a R8611, sin revisar. Continúa [relations-3.md](relations-3.md) y [z3-contents.md](z3-contents.md). M15 = 3D9BBDB6B447 y M16 = B5D572C08D8E; el «M16» de `relations-3.md` era DC325ED092F7.
 
 # Resultado

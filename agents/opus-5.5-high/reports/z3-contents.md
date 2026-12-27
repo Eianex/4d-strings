@@ -1,5 +1,7 @@
 # ¿Es de M13, o de todos? La Z₃ del protón, F y D en los 34 contenidos guardados
 
+> **Nota (integración 32, 27 de diciembre de 2026).** «Ningún contenido da lo que buscábamos» vale para una Z₃ **ordinaria, que la materia siente**, con vevs neutros bajo ella. M15 (3D9BBDB6B447) usa otra protección, la clase de orden 3 de la propia W, y no contradice este informe (R8601, [relations-4.md](relations-4.md)).
+
 Tarea `z3-contents`, `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs R8400 a R8408. Sin PR. Un autor, sin revisar.
 M4 = C14C91A0588D, M5 = E62FC0CF2572, M11 = 5FFD60EB0115, M13 = C20-D627C772. «Vev»: valor de un campo en el vacío. «W»: superpotencial. «K»: potencial de Kähler, que da masas del orden de las supercompañeras.
 

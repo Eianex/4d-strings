@@ -1,5 +1,7 @@
 # ¿Piden las fuerzas y la masa del Higgs la misma escala de supercompañeras?
 
+> **Nota (integración 32, 27 de diciembre de 2026).** Dos erratas. (1) En la tabla de preguntas, la SU(3) oculta da la escala en **cinco** de los quince contenidos, no en siete, como dice la tabla de la sección 4 y sus datos. (2) La constante 25,5 del techo corresponde a x = 8 (M_s = 6,6·10¹⁷ GeV); con M_s = 5,4·10¹⁷ (x = 12) es 24,3. El techo, calculado con las dos cosas a la vez, no cambia: 6·10⁸ GeV a un lazo.
+
 Tarea `high-scale`, `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs propuestos R8740 a R8752; solo propuestas. Continúa [triangle.md](triangle.md), [m16.md](m16.md), [d-couplings.md](d-couplings.md), [m15-physics.md](m15-physics.md) y [high-scale-susy.md](high-scale-susy.md).
 
 **Notación.** m_S es la masa común de las supercompañeras. tan β es el cociente entre los valores de los dos campos de Higgs. M_s ≈ 5,4·10¹⁷ GeV es la escala de la cuerda y x la inversa de su acoplo. «Suelo» es la masa mínima que se permite a las parejas extra, en unidades de M_s. «Margen» es el mayor error admitido en cada 1/α. Escribo m_S = 10^8,6 como «8,6».

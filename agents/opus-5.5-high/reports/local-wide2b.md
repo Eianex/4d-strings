@@ -36,3 +36,20 @@ Orden de trabajo: E7640B694C90, FB6C0481D80E, EC352113BEC2, CD8125E30E51; luego 
 
 **No se hace:** buscar modelos, andar por F = D = 0, otras torsiones, dos lazos, condensados ocultos (son de hidden-condense), nada sobre los 25 de la primera lista (salvo el control). Un «no» limpio con su alcance es un resultado.
 **Memoria:** un proceso, corte propio a 200 MB (120 MB con Unity abierto).
+
+# Criterio corregido el 27 de diciembre de 2026, antes de aplicar los filtros
+
+Lo escribe otra sesión de la misma línea, que continúa la rama. Antes de escribirlo solo se habían visto el control del segundo motor, los primeros espectros y la tabla de fuerzas del punto 3.
+
+**Pregunta.** De los 47 modelos, ¿alguno es un punto de partida que los conocidos (M1 a M12 y T1 a T3) no ofrecen?
+
+| parte del criterio viejo | ahora | por qué |
+|---|---|---|
+| 0 y 1, control y espectros con el segundo motor | igual | nadie lo hizo después |
+| 2, filtros de simetría | igual, con los programas de hoy (orientación de Q corregida); las Z₃ de los modelos con vectores con hipercarga se comprueban con `lean_goldstone.py` | R7844, R7858 |
+| fuerzas: contar «copias elegidas» y suelos de 2,5 TeV o 10¹⁶ GeV | se añade la **ventana**: fallo mínimo a un lazo si todas las parejas de más pesan entre 0,01 y 1 veces la escala de cuerda | en los ceros resueltos las masas salen ahí; las copias elegidas ya no descartan (R7605) |
+| 3, techos hasta 6 vevs | no se repite | `zero_scan` (R7370 a R7374), `mu-nogo` (R7893) y `old-checks` ya incluyen los 70 modelos de `wide2.json` |
+| 4, «mejor que lo conocido» por copias y parejas | se sustituye por el cruce: clase de simetría + ventana + conjunto completo de R7370 | elegir números no descarta; contar parejas no predijo nada |
+| «imposible» o «descartado» por número de parejas | fuera | solo descartan el experimento y la consistencia |
+
+La ventana da una **cota**: si falla, ningún vacío con todas las parejas en ese intervalo encaja las fuerzas a un lazo y sin umbrales; si pasa, solo dice que hay masas que lo harían. Las supercompañeras van a una masa común de 1 a 10 TeV (y, aparte, hasta 10¹² GeV).

@@ -8,6 +8,8 @@ If a true u shared sector and charges with a sextet the two could not be told ap
 Run: python FILE WIDE2.json KEY FIELDS.json OUT.jsonl      (as wide_check_all.py; same PYTHONPATH and WIDE)
 """
 
+import ctypes
+import resource
 import sys
 from collections import Counter
 from types import SimpleNamespace
@@ -34,6 +36,8 @@ def cubic(c):
 
 
 wc.cubic = cubic
+if not hasattr(ctypes, "windll"):  # Linux: peak memory of the process, in MB
+    wc.memory = lambda: resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024
 
 if __name__ == "__main__":
     wa.main(*sys.argv[1:])

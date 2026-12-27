@@ -1,0 +1,75 @@
+@fuera|raiz|family|F|N|Sin explorar todavía|||docs/CONVENTIONS.md; MANDATE.md
+Ramas conocidas de la teoría de cuerdas que este proyecto no ha recorrido. Están aquí para no confundir «no mirado» con «descartado».
+El trabajo se ha centrado en cuerdas heteróticas con giros de orden 6. La literatura sobre las ramas de esta sección es enorme. Ningún nodo de aquí tiene un veredicto nuestro.
+
+@fbranas|fuera|construction|F|N|D-branas que se cruzan (cuerdas de tipo II)|||MANDATE.md
+Las partículas son cuerdas abiertas entre membranas; el número de familias es el número de cruces. No explorado.
+Es la vía más usada para construir modelos parecidos al Modelo Estándar en tipo IIA y IIB. En el proyecto la cuerda de tipo II solo se usó como banco de pruebas de una interacción.
+
+@forient|fuera|construction|F|N|Orientifolds y cuerda de tipo I|||MANDATE.md
+Incluyen planos especiales que compensan la carga de las D-branas. No explorado.
+La cuerda de tipo I tiene cuerdas abiertas y cerradas sin orientación. Muchos modelos completos de otros grupos se han hecho así.
+
+@fF|fuera|construction|F|N|Teoría F|||MANDATE.md
+Describe la cuerda IIB cuando su intensidad cambia de un punto a otro, usando un espacio de dos direcciones más. No explorado.
+Permite grandes unificaciones SU(5) y también cantidades enormes de modelos con el grupo del Modelo Estándar. En nuestras notas solo se menciona de pasada.
+
+@fM|fuera|construction|F|N|Teoría M en espacios G₂|||MANDATE.md
+Once dimensiones con siete enrolladas en un espacio de holonomía G₂. No explorado.
+Las partículas quirales aparecen en puntos singulares del espacio. Hacer cuentas explícitas es muy difícil.
+
+@fhw|fuera|construction|F|N|Teoría M con dos fronteras (Hořava–Witten)|||MANDATE.md
+El límite de intensidad fuerte de la heterótica E₈ × E₈: dos mundos en los bordes de una undécima dimensión. No explorado.
+Cambia la relación entre la escala de la cuerda y la fuerza de la gravedad, lo que podría aflojar nuestros problemas de unión de fuerzas.
+
+@fcy|fuera|construction|F|N|Calabi–Yau heteróticos generales con campos de fuerza|||notes/front-b-6.md
+Solo se ha estudiado un espacio de este tipo. Los miles de espacios conocidos, con sus haces, no se han recorrido.
+Un haz es la configuración del campo de fuerzas sobre el espacio curvo. Otros grupos han encontrado así muchos modelos con tres familias y el espectro del Modelo Estándar supersimétrico.
+
+@forb|fuera|class|F|N|Orbifolds simétricos con otros giros|||notes/core-32.md
+Aquí se usó el giro de orden 6. Los de orden 3, 4, 8 y 12 y los productos de dos giros no se barrieron de forma sistemática.
+Un orbifold simétrico es un espacio plano plegado igual para los dos lados de la cuerda. La literatura tiene clasificaciones amplias con cientos de modelos cercanos al Modelo Estándar.
+
+@fasim|fuera|class|F|N|Orbifolds asimétricos con otros espacios derechos|||agents/opus-5.5-high/reports/next-class.md
+Solo se han usado unas pocas redes derechas: A₂ + D₄, E₆ y tres planos A₂. Hay más combinaciones posibles.
+La red derecha decide la supersimetría y los giros permitidos. También faltan los intercambios de bloques distintos de E₆ con el mismo detalle.
+
+@fferm|fuera|class|F|N|Fermiones libres en general|||notes/front-a-2.md
+Se descartó para nuestro giro de sextos; el método general, con giros de orden 2, no se ha explorado.
+Es una de las primeras formas en que se construyeron cuerdas directamente en cuatro dimensiones. Produjo modelos conocidos con tres familias.
+
+@fgep|fuera|class|F|N|Modelos de Gepner heteróticos, barrido general|||notes/core-9.md
+Se usaron como prueba de dimensiones, no como fábrica de modelos realistas.
+Existen barridos grandes de otros grupos. Aquí no se han buscado tres familias con ellos.
+
+@fflujos|fuera|construction|F|N|Flujos y el paisaje de tipo IIB|||MANDATE.md
+Campos magnéticos generalizados que fijan la forma y el tamaño del espacio. No explorado.
+Es el método más conocido para estabilizar los parámetros libres, un problema que nuestros modelos no han resuelto. Da un número enorme de vacíos posibles.
+
+@fnocrit|fuera|construction|F|N|Cuerdas no críticas y dilatón lineal|||docs/origin/conversacion-original.md
+Cuerdas en menos de 10 dimensiones pagando con un campo que crece en una dirección. No explorado.
+Es la vía literal hacia una cuerda con solo cuatro dimensiones. El precio es que la intensidad de la cuerda no es constante y falta el espacio plano y vacío que vemos.
+
+@fbos|fuera|construction|F|N|Cuerda bosónica en 26 dimensiones como mundo|||docs/origin/conversacion-original.md
+No tiene fermiones propios y su punto de partida es inestable. Se usa solo como ingrediente.
+La mitad izquierda de la heterótica es bosónica, y de ahí sale el 24. Como teoría completa tiene un taquión, una partícula que indica inestabilidad.
+
+@fso16|fuera|construction|F|N|SO(16) × SO(16) y sus compactificaciones|||notes/core-61.md
+La cuerda sin supersimetría y sin taquiones más conocida en 10 dimensiones. No se recorrieron sus versiones de cuatro.
+Nuestros modelos sin supersimetría se construyen de otra forma, con giros en cuatro dimensiones.
+
+@fngeo|fuera|construction|F|N|Espacios no geométricos generales (T-folds)|||MANDATE.md
+Espacios que se pegan usando las simetrías de la cuerda. Los nuestros son un caso particular con giro fijo.
+Un orbifold asimétrico es un punto especial de esta clase. Variarlos de forma continua no se ha intentado.
+
+@fg2k|fuera|construction|F|N|Teorías exactas de Kazama–Suzuki y otras WZW|||MANDATE.md
+Generalizan los modelos de Gepner usando otros grupos. No explorado.
+Son teorías resolubles sin geometría evidente. Podrían contener giros con tercios y sextos.
+
+@fholo|fuera|construction|F|N|Descripciones holográficas|||MANDATE.md
+Una teoría sin gravedad que equivale a una con gravedad en una dimensión más. No explorado como fuente de modelos.
+Las versiones conocidas con control exacto no viven en un espacio-tiempo plano como el nuestro.
+
+@fsm|fuera|condition|F|N|Expansión del universo y materia oscura|||MANDATE.md
+Ningún modelo se ha confrontado aún con la cosmología.
+Para hacerlo hace falta antes un vacío estable con la energía correcta, que no tenemos.

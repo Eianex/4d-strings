@@ -1,0 +1,1743 @@
+{
+ "point": "69+3 off, degree 8, support of the degree-7 zero without (64,0) and (113,0)",
+ "variant": "Z0",
+ "wdraw": "A0",
+ "degree": 8,
+ "order of the masses": 8,
+ "V": "3.81e-83",
+ "relative residual F, D": [
+  "9.85e-41",
+  "8.01e-71"
+ ],
+ "equations with a term": 11,
+ "fields on": 32,
+ "fields of monomial A that are off": [
+  "(64, 0)",
+  "(113, 0)"
+ ],
+ "zero threshold (relative, multiprecision)": 1e-40,
+ "digits": 80,
+ "thresholds Delta/k (colour, weak, hypercharge)": [
+  -6.65713273,
+  -6.27655853,
+  -6.82010302
+ ],
+ "law A, without string thresholds": {
+  "double precision": {
+   "draws": 100,
+   "pass by item": {
+    "3 mu <= m_S": 1.0,
+    "4-5 forces": 0.33,
+    "6 dim 5": 0.01,
+    "7 dim 6": 0.0,
+    "8 pairs": 1.0,
+    "9 top": 1.0,
+    "10 up": 0.0,
+    "11 bottom/top": 1.0,
+    "12 tau/bottom": 1.0,
+    "13 neutrinos": 0.0
+   },
+   "histogram of the number passed of 13": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    66,
+    34,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "fraction with at least 11, 12, 13": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "M in at least 5 % and in at least 50 % of the draws": [
+    8,
+    7
+   ],
+   "quantiles 5, 50, 95 %": {
+    "mu GeV": [
+     8690000.0,
+     23000000.0,
+     49800000.0
+    ],
+    "forces": [
+     2.36,
+     2.55,
+     2.73
+    ],
+    "forces, octet and W3 chosen": [
+     0.401,
+     0.533,
+     0.638
+    ],
+    "dim 5": [
+     12.5,
+     12.9,
+     13.4
+    ],
+    "dim 6": [
+     19.3,
+     19.4,
+     19.4
+    ],
+    "y_t": [
+     0.891,
+     0.891,
+     0.891
+    ],
+    "top weight": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "charm/top": [
+     0.000638,
+     0.00103,
+     0.00147
+    ],
+    "up/top": [
+     7.3e-10,
+     2.54e-09,
+     6.05e-09
+    ],
+    "bottom/top": [
+     0.0365,
+     0.0708,
+     0.0989
+    ],
+    "strange/bottom": [
+     1.11e-08,
+     3.18e-08,
+     8.56e-08
+    ],
+    "down/bottom": [
+     1.92e-09,
+     5.55e-09,
+     1.55e-08
+    ],
+    "tau/bottom": [
+     0.505,
+     0.97,
+     2.14
+    ],
+    "mu/tau": [
+     3.11e-06,
+     4.62e-06,
+     7.83e-06
+    ],
+    "e/tau": [
+     8.62e-14,
+     1.69e-13,
+     4.34e-13
+    ],
+    "least coloured GeV": [
+     1500000.0,
+     4620000.0,
+     9380000.0
+    ],
+    "least colourless GeV": [
+     223000000000.0,
+     445000000000.0,
+     604000000000.0
+    ]
+   },
+   "log10 pair masses GeV, median by state": {
+    "Q": [
+     17.0
+    ],
+    "d": [
+     6.66,
+     8.36,
+     13.66,
+     15.18,
+     15.87,
+     16.99,
+     17.33,
+     17.49
+    ],
+    "e": [
+     17.43,
+     17.54
+    ],
+    "L": [
+     11.65,
+     13.23,
+     15.46,
+     16.04,
+     17.54
+    ],
+    "W3": [
+     15.78
+    ],
+    "octet": [
+     15.74
+    ]
+   },
+   "massless pairs by the 1e-12 threshold (median)": 0.0,
+   "N without mass by the 1e-13 threshold (counts)": [
+    0,
+    0,
+    0,
+    0,
+    31,
+    69
+   ],
+   "Dirac eV, 5 50 95 %": [
+    1.77,
+    27000.0,
+    258000.0
+   ]
+  },
+  "multiprecision": {
+   "draws": 12,
+   "pass by item": {
+    "3 mu <= m_S": 1.0,
+    "4-5 forces": 0.333,
+    "6 dim 5": 0.0,
+    "7 dim 6": 0.0,
+    "8 pairs": 1.0,
+    "9 top": 1.0,
+    "10 up": 0.0,
+    "11 bottom/top": 1.0,
+    "12 tau/bottom": 1.0,
+    "13 neutrinos": 0.0
+   },
+   "histogram of the number passed of 13": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    8,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "fraction with at least 11, 12, 13": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "M in at least 5 % and in at least 50 % of the draws": [
+    8,
+    7
+   ],
+   "quantiles 5, 50, 95 %": {
+    "mu GeV": [
+     12000000.0,
+     23900000.0,
+     35200000.0
+    ],
+    "forces": [
+     2.86,
+     2.98,
+     3.09
+    ],
+    "forces, octet and W3 chosen": [
+     0.385,
+     0.526,
+     0.584
+    ],
+    "dim 5": [
+     12.3,
+     13.0,
+     13.2
+    ],
+    "dim 6": [
+     19.4,
+     19.4,
+     19.4
+    ],
+    "y_t": [
+     0.891,
+     0.891,
+     0.891
+    ],
+    "top weight": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "charm/top": [
+     0.000707,
+     0.000905,
+     0.00131
+    ],
+    "up/top": [
+     1.49e-09,
+     2.5e-09,
+     6.04e-09
+    ],
+    "bottom/top": [
+     0.0365,
+     0.079,
+     0.0975
+    ],
+    "strange/bottom": [
+     9.45e-09,
+     2.58e-08,
+     5.54e-08
+    ],
+    "down/bottom": [
+     1.81e-09,
+     5.14e-09,
+     1.18e-08
+    ],
+    "tau/bottom": [
+     0.533,
+     0.971,
+     1.85
+    ],
+    "mu/tau": [
+     3e-06,
+     4.2e-06,
+     7.08e-06
+    ],
+    "e/tau": [
+     7.54e-87,
+     2.21e-84,
+     1.62e-83
+    ],
+    "least coloured GeV": [
+     1610000.0,
+     5010000.0,
+     9670000.0
+    ],
+    "least colourless GeV": [
+     299000000000.0,
+     494000000000.0,
+     611000000000.0
+    ],
+    "W3 over octet": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "log10 octet GeV": [
+     16.8,
+     16.8,
+     16.8
+    ],
+    "log10 W3 GeV": [
+     16.8,
+     16.8,
+     16.8
+    ],
+    "forces, nothing refitted, m_S free": [
+     2.86,
+     2.98,
+     3.09
+    ],
+    "forces, nothing refitted, m_S from dimension 5": [
+     5.84,
+     5.98,
+     6.08
+    ],
+    "forces, octet and W3 fitted, m_S free": [
+     0.385,
+     0.526,
+     0.584
+    ],
+    "forces, octet and W3 fitted, m_S from dimension 5": [
+     0.97,
+     1.08,
+     1.17
+    ]
+   },
+   "log10 pair masses GeV, median by state": {
+    "Q": [
+     17.0
+    ],
+    "d": [
+     6.7,
+     8.37,
+     13.72,
+     15.2,
+     15.87,
+     16.99,
+     17.33,
+     17.49
+    ],
+    "e": [
+     17.43,
+     17.54
+    ],
+    "L": [
+     11.7,
+     13.24,
+     15.42,
+     16.03,
+     17.54
+    ],
+    "W3": [
+     16.79
+    ],
+    "octet": [
+     16.79
+    ]
+   },
+   "massless in multiprecision, by draw (type: count)": [
+    {
+     "Q": 0,
+     "d": 0,
+     "e": 0,
+     "L": 0,
+     "W3": 0,
+     "octet": 0
+    },
+    {
+     "Q": 0,
+     "d": 0,
+     "e": 0,
+     "L": 0,
+     "W3": 0,
+     "octet": 0
+    },
+    {
+     "Q": 0,
+     "d": 0,
+     "e": 0,
+     "L": 0,
+     "W3": 0,
+     "octet": 0
+    },
+    "..."
+   ],
+   "draws with a massless pair in multiprecision": 0,
+   "massless pairs in multiprecision by type (largest over the draws)": {
+    "Q": 0,
+    "d": 0,
+    "e": 0,
+    "L": 0,
+    "W3": 0,
+    "octet": 0
+   },
+   "draws with mu zero in multiprecision": 0,
+   "item 13 by draw": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "neutral": {
+    "N": 62,
+    "eaten": 4,
+    "N without mass (counts)": [
+     0,
+     0,
+     0,
+     0,
+     12
+    ],
+    "lightest N with mass GeV": [
+     1930.0,
+     38200.0,
+     1400000.0
+    ],
+    "least pivot over the largest": [
+     4.96e-15,
+     9.81e-14,
+     3.6e-12
+    ],
+    "three lightest states eV: lightest, second, third": [
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "heaviest light state of all, eV": [
+     0.00119,
+     0.00224,
+     0.00513
+    ],
+    "largest Dirac mass with a massless N, eV": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "seesaw alone, heaviest eV": [
+     0.00119,
+     0.00224,
+     0.00513
+    ],
+    "rows": [
+     {
+      "N": 62,
+      "N without mass": 4,
+      "least pivots over the largest": [
+       1.5515395992017627e-06,
+       7.617944555183802e-07,
+       7.617944555183802e-07,
+       2.7430139986086003e-13
+      ],
+      "lightest N with mass, GeV (pivot)": 106793.4561166484,
+      "light states eV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       2.454090970810519e-09,
+       1.473206040774531e-07,
+       0.002438515564735642
+      ],
+      "seesaw alone eV": [
+       2.454090970810519e-09,
+       1.473206040774531e-07,
+       0.002438515564735642
+      ],
+      "Dirac with the massless N, eV": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "eaten": 4
+     },
+     {
+      "N": 62,
+      "N without mass": 4,
+      "least pivots over the largest": [
+       1.373460792136375e-06,
+       7.07937449507994e-07,
+       7.07937449507994e-07,
+       4.809137369103789e-14
+      ],
+      "lightest N with mass, GeV (pivot)": 18771.70643594627,
+      "light states eV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       4.740129933632085e-10,
+       1.3699521099951172e-06,
+       0.005723809045017123
+      ],
+      "seesaw alone eV": [
+       4.740129933632085e-10,
+       1.3699521099951172e-06,
+       0.005723809045017123
+      ],
+      "Dirac with the massless N, eV": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "eaten": 4
+     },
+     {
+      "N": 62,
+      "N without mass": 4,
+      "least pivots over the largest": [
+       1.2384518563266434e-06,
+       3.5762084710009896e-07,
+       3.5762084710009896e-07,
+       7.166304470082532e-14
+      ],
+      "lightest N with mass, GeV (pivot)": 27798.972524439083,
+      "light states eV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       3.509174066025025e-09,
+       3.259794505261283e-07,
+       0.0013669711753936276
+      ],
+      "seesaw alone eV": [
+       3.509174066025025e-09,
+       3.259794505261283e-07,
+       0.0013669711753936276
+      ],
+      "Dirac with the massless N, eV": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "eaten": 4
+     },
+     {
+      "N": 62,
+      "N without mass": 4,
+      "least pivots over the largest": [
+       1.2284305635881525e-06,
+       4.2148684904712246e-07,
+       4.2148684904712246e-07,
+       6.435294505676878e-14
+      ],
+      "lightest N with mass, GeV (pivot)": 24971.170451555758,
+      "light states eV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       4.672155292723122e-09,
+       5.45108197646531e-07,
+       0.0027514709001303502
+      ],
+      "seesaw alone eV": [
+       4.672155292723122e-09,
+       5.45108197646531e-07,
+       0.0027514709001303502
+      ],
+      "Dirac with the massless N, eV": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "eaten": 4
+     },
+     {
+      "N": 62,
+      "N without mass": 4,
+      "least pivots over the largest": [
+       6.559861791149001e-07,
+       6.156369472409994e-07,
+       6.156369475399614e-07,
+       8.393470404126963e-15
+      ],
+      "lightest N with mass, GeV (pivot)": 3264.4674802760237,
+      "light states eV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       7.157221460909352e-09,
+       1.186224447679237e-07,
+       0.0009824419942941324
+      ],
+      "seesaw alone eV": [
+       7.157221460909352e-09,
+       1.186224447679237e-07,
+       0.0009824419942941324
+      ],
+      "Dirac with the massless N, eV": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "eaten": 4
+     },
+     {
+      "N": 62,
+      "N without mass": 4,
+      "least pivots over the largest": [
+       6.952546510190984e-07,
+       6.106903068210758e-07,
+       6.106903090114644e-07,
+       6.338167233928711e-13
+      ],
+      "lightest N with mass, GeV (pivot)": 247805.43927771112,
+      "light states eV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       7.191751248383988e-09,
+       6.379172018442874e-07,
+       0.004641265404669168
+      ],
+      "seesaw alone eV": [
+       7.191751248383988e-09,
+       6.379172018442874e-07,
+       0.004641265404669168
+      ],
+      "Dirac with the massless N, eV": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "eaten": 4
+     },
+     {
+      "N": 62,
+      "N without mass": 4,
+      "least pivots over the largest": [
+       1.3924007225647644e-06,
+       5.413046187179807e-07,
+       5.413046187179807e-07,
+       1.3283295520791282e-13
+      ],
+      "lightest N with mass, GeV (pivot)": 51480.823235740136,
+      "light states eV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.5728958727831345e-08,
+       2.0877353820800655e-07,
+       0.0017791433902185824
+      ],
+      "seesaw alone eV": [
+       1.5728958727831345e-08,
+       2.0877353820800655e-07,
+       0.0017791433902185824
+      ],
+      "Dirac with the massless N, eV": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "eaten": 4
+     },
+     {
+      "N": 62,
+      "N without mass": 4,
+      "least pivots over the largest": [
+       1.0072173847598396e-06,
+       5.830214657040599e-07,
+       5.830214657040599e-07,
+       2.9202609704145793e-12
+      ],
+      "lightest N with mass, GeV (pivot)": 1138258.092397744,
+      "light states eV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       9.297334500210557e-09,
+       5.581466588370681e-07,
+       0.003342177054422836
+      ],
+      "seesaw alone eV": [
+       9.297334500210557e-09,
+       5.581466588370681e-07,
+       0.003342177054422836
+      ],
+      "Dirac with the massless N, eV": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "eaten": 4
+     },
+     {
+      "N": 62,
+      "N without mass": 4,
+      "least pivots over the largest": [
+       5.156207623072328e-07,
+       4.5471182230271403e-07,
+       4.5471182230271403e-07,
+       1.0415587244079327e-13
+      ],
+      "lightest N with mass, GeV (pivot)": 40509.57765870176,
+      "light states eV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.975932991963735e-09,
+       1.6218865331419698e-06,
+       0.0036044434622828298
+      ],
+      "seesaw alone eV": [
+       1.975932991963735e-09,
+       1.6218865331419698e-06,
+       0.0036044434622828298
+      ],
+      "Dirac with the massless N, eV": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "eaten": 4
+     },
+     {
+      "N": 62,
+      "N without mass": 4,
+      "least pivots over the largest": [
+       1.8312904547401692e-06,
+       2.912435442257272e-07,
+       2.912435442257272e-07,
+       9.198176125783606e-14
+      ],
+      "lightest N with mass, GeV (pivot)": 35981.168665700294,
+      "light states eV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.5999547554074042e-10,
+       1.6222301877542835e-06,
+       0.0016592150819134874
+      ],
+      "seesaw alone eV": [
+       1.5999547554074042e-10,
+       1.6222301877542835e-06,
+       0.0016592150819134874
+      ],
+      "Dirac with the massless N, eV": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "eaten": 4
+     },
+     {
+      "N": 62,
+      "N without mass": 4,
+      "least pivots over the largest": [
+       1.0884192248848783e-06,
+       7.801375832476486e-07,
+       7.801375832476486e-07,
+       7.683259814527049e-16
+      ],
+      "lightest N with mass, GeV (pivot)": 297.90346732389446,
+      "light states eV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       6.644973498078228e-10,
+       4.205070983226617e-06,
+       0.0020330224474383873
+      ],
+      "seesaw alone eV": [
+       6.644973498078228e-10,
+       4.205070983226617e-06,
+       0.0020330224474383873
+      ],
+      "Dirac with the massless N, eV": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "eaten": 4
+     },
+     {
+      "N": 62,
+      "N without mass": 4,
+      "least pivots over the largest": [
+       7.945818930678615e-07,
+       2.866793238007638e-07,
+       2.866793238007638e-07,
+       4.4358095759649934e-12
+      ],
+      "lightest N with mass, GeV (pivot)": 1725034.1498971365,
+      "light states eV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       2.337719401221969e-09,
+       4.3821108976872516e-07,
+       0.0014652508714677068
+      ],
+      "seesaw alone eV": [
+       2.337719401221969e-09,
+       4.3821108976872516e-07,
+       0.0014652508714677068
+      ],
+      "Dirac with the massless N, eV": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "eaten": 4
+     }
+    ]
+   },
+   "draws (of the multiprecision ones) where the double-precision verdict of an item differs": {
+    "3 mu <= m_S": 0,
+    "4-5 forces": 0,
+    "6 dim 5": 1,
+    "7 dim 6": 0,
+    "8 pairs": 0,
+    "9 top": 0,
+    "10 up": 0,
+    "11 bottom/top": 0,
+    "12 tau/bottom": 0,
+    "13 neutrinos": 0
+   }
+  }
+ },
+ "law B, without string thresholds": {
+  "double precision": {
+   "draws": 100,
+   "pass by item": {
+    "3 mu <= m_S": 1.0,
+    "4-5 forces": 0.39,
+    "6 dim 5": 0.0,
+    "7 dim 6": 0.0,
+    "8 pairs": 1.0,
+    "9 top": 1.0,
+    "10 up": 0.0,
+    "11 bottom/top": 1.0,
+    "12 tau/bottom": 1.0,
+    "13 neutrinos": 0.04
+   },
+   "histogram of the number passed of 13": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    59,
+    39,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "fraction with at least 11, 12, 13": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "M in at least 5 % and in at least 50 % of the draws": [
+    8,
+    7
+   ],
+   "quantiles 5, 50, 95 %": {
+    "mu GeV": [
+     5940000.0,
+     25500000.0,
+     112000000.0
+    ],
+    "forces": [
+     2.25,
+     2.5,
+     2.79
+    ],
+    "forces, octet and W3 chosen": [
+     0.256,
+     0.542,
+     0.749
+    ],
+    "dim 5": [
+     12.4,
+     13.1,
+     13.9
+    ],
+    "dim 6": [
+     19.0,
+     19.4,
+     19.4
+    ],
+    "y_t": [
+     0.891,
+     0.891,
+     0.891
+    ],
+    "top weight": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "charm/top": [
+     0.000445,
+     0.00102,
+     0.00261
+    ],
+    "up/top": [
+     5.97e-10,
+     2.98e-09,
+     1.43e-08
+    ],
+    "bottom/top": [
+     0.0245,
+     0.0738,
+     0.181
+    ],
+    "strange/bottom": [
+     3.63e-09,
+     3.46e-08,
+     2.99e-07
+    ],
+    "down/bottom": [
+     9.63e-10,
+     6.67e-09,
+     3.73e-08
+    ],
+    "tau/bottom": [
+     0.257,
+     0.945,
+     4.48
+    ],
+    "mu/tau": [
+     1.77e-06,
+     4.88e-06,
+     1.15e-05
+    ],
+    "e/tau": [
+     3.43e-14,
+     1.75e-13,
+     9.07e-13
+    ],
+    "least coloured GeV": [
+     914000.0,
+     5740000.0,
+     19200000.0
+    ],
+    "least colourless GeV": [
+     150000000000.0,
+     486000000000.0,
+     1130000000000.0
+    ]
+   },
+   "log10 pair masses GeV, median by state": {
+    "Q": [
+     17.0
+    ],
+    "d": [
+     6.76,
+     8.41,
+     13.65,
+     15.28,
+     15.87,
+     16.99,
+     17.33,
+     17.49
+    ],
+    "e": [
+     17.43,
+     17.54
+    ],
+    "L": [
+     11.68,
+     13.27,
+     15.5,
+     16.04,
+     17.54
+    ],
+    "W3": [
+     15.76
+    ],
+    "octet": [
+     15.69
+    ]
+   },
+   "massless pairs by the 1e-12 threshold (median)": 0.0,
+   "N without mass by the 1e-13 threshold (counts)": [
+    0,
+    0,
+    0,
+    0,
+    47,
+    53
+   ],
+   "Dirac eV, 5 50 95 %": [
+    0.473,
+    13300.0,
+    155000.0
+   ]
+  },
+  "multiprecision": {
+   "draws": 12,
+   "pass by item": {
+    "3 mu <= m_S": 1.0,
+    "4-5 forces": 0.417,
+    "6 dim 5": 0.0,
+    "7 dim 6": 0.0,
+    "8 pairs": 1.0,
+    "9 top": 1.0,
+    "10 up": 0.0,
+    "11 bottom/top": 1.0,
+    "12 tau/bottom": 1.0,
+    "13 neutrinos": 0.0
+   },
+   "histogram of the number passed of 13": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    7,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "fraction with at least 11, 12, 13": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "M in at least 5 % and in at least 50 % of the draws": [
+    8,
+    7
+   ],
+   "quantiles 5, 50, 95 %": {
+    "mu GeV": [
+     7640000.0,
+     24600000.0,
+     71800000.0
+    ],
+    "forces": [
+     2.77,
+     2.99,
+     3.14
+    ],
+    "forces, octet and W3 chosen": [
+     0.315,
+     0.544,
+     0.678
+    ],
+    "dim 5": [
+     12.2,
+     13.2,
+     13.5
+    ],
+    "dim 6": [
+     19.2,
+     19.4,
+     19.4
+    ],
+    "y_t": [
+     0.891,
+     0.891,
+     0.891
+    ],
+    "top weight": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "charm/top": [
+     0.00053,
+     0.000795,
+     0.00194
+    ],
+    "up/top": [
+     8.14e-10,
+     2.88e-09,
+     1.25e-08
+    ],
+    "bottom/top": [
+     0.0246,
+     0.0957,
+     0.173
+    ],
+    "strange/bottom": [
+     2.47e-09,
+     1.9e-08,
+     1.44e-07
+    ],
+    "down/bottom": [
+     9.81e-10,
+     4.99e-09,
+     2.49e-08
+    ],
+    "tau/bottom": [
+     0.25,
+     0.936,
+     3.78
+    ],
+    "mu/tau": [
+     1.57e-06,
+     3.94e-06,
+     1.01e-05
+    ],
+    "e/tau": [
+     5.12e-86,
+     6.52e-84,
+     2.97e-83
+    ],
+    "least coloured GeV": [
+     733000.0,
+     7040000.0,
+     22800000.0
+    ],
+    "least colourless GeV": [
+     226000000000.0,
+     632000000000.0,
+     1170000000000.0
+    ],
+    "W3 over octet": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "log10 octet GeV": [
+     16.8,
+     16.8,
+     16.8
+    ],
+    "log10 W3 GeV": [
+     16.8,
+     16.8,
+     16.8
+    ],
+    "forces, nothing refitted, m_S free": [
+     2.77,
+     2.99,
+     3.14
+    ],
+    "forces, nothing refitted, m_S from dimension 5": [
+     5.78,
+     5.97,
+     6.1
+    ],
+    "forces, octet and W3 fitted, m_S free": [
+     0.315,
+     0.544,
+     0.678
+    ],
+    "forces, octet and W3 fitted, m_S from dimension 5": [
+     0.9,
+     1.02,
+     1.15
+    ]
+   },
+   "log10 pair masses GeV, median by state": {
+    "Q": [
+     17.0
+    ],
+    "d": [
+     6.84,
+     8.5,
+     13.8,
+     15.3,
+     15.87,
+     16.99,
+     17.33,
+     17.49
+    ],
+    "e": [
+     17.43,
+     17.54
+    ],
+    "L": [
+     11.8,
+     13.32,
+     15.43,
+     16.02,
+     17.54
+    ],
+    "W3": [
+     16.79
+    ],
+    "octet": [
+     16.79
+    ]
+   },
+   "massless in multiprecision, by draw (type: count)": [
+    {
+     "Q": 0,
+     "d": 0,
+     "e": 0,
+     "L": 0,
+     "W3": 0,
+     "octet": 0
+    },
+    {
+     "Q": 0,
+     "d": 0,
+     "e": 0,
+     "L": 0,
+     "W3": 0,
+     "octet": 0
+    },
+    {
+     "Q": 0,
+     "d": 0,
+     "e": 0,
+     "L": 0,
+     "W3": 0,
+     "octet": 0
+    },
+    "..."
+   ],
+   "draws with a massless pair in multiprecision": 0,
+   "massless pairs in multiprecision by type (largest over the draws)": {
+    "Q": 0,
+    "d": 0,
+    "e": 0,
+    "L": 0,
+    "W3": 0,
+    "octet": 0
+   },
+   "draws with mu zero in multiprecision": 0,
+   "item 13 by draw": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "neutral": {
+    "N": 62,
+    "eaten": 4,
+    "N without mass (counts)": [
+     0,
+     0,
+     0,
+     0,
+     12
+    ],
+    "lightest N with mass GeV": [
+     13100.0,
+     81600.0,
+     3900000.0
+    ],
+    "least pivot over the largest": [
+     3.39e-14,
+     2.08e-13,
+     1e-11
+    ],
+    "three lightest states eV: lightest, second, third": [
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "heaviest light state of all, eV": [
+     0.000891,
+     0.00173,
+     0.00566
+    ],
+    "largest Dirac mass with a massless N, eV": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "seesaw alone, heaviest eV": [
+     0.000891,
+     0.00173,
+     0.00566
+    ],
+    "rows": [
+     {
+      "N": 62,
+      "N without mass": 4,
+      "least pivots over the largest": [
+       2.8384146007600476e-06,
+       1.3777372812432323e-06,
+       1.3777372812432323e-06,
+       5.548854872931623e-13
+      ],
+      "lightest N with mass, GeV (pivot)": 215987.57111748247,
+      "light states eV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       5.220524725279358e-10,
+       1.527777732567912e-07,
+       0.0014427486422318875
+      ],
+      "seesaw alone eV": [
+       5.220524725279358e-10,
+       1.527777732567912e-07,
+       0.0014427486422318875
+      ],
+      "Dirac with the massless N, eV": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "eaten": 4
+     },
+     {
+      "N": 62,
+      "N without mass": 4,
+      "least pivots over the largest": [
+       2.1175611673521918e-06,
+       1.108609003745554e-06,
+       1.108609003745554e-06,
+       5.042381730596668e-14
+      ],
+      "lightest N with mass, GeV (pivot)": 19672.070855338945,
+      "light states eV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.1008324464584392e-10,
+       1.3768463732735763e-06,
+       0.006709450135234132
+      ],
+      "seesaw alone eV": [
+       1.1008324464584392e-10,
+       1.3768463732735763e-06,
+       0.006709450135234132
+      ],
+      "Dirac with the massless N, eV": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "eaten": 4
+     },
+     {
+      "N": 62,
+      "N without mass": 4,
+      "least pivots over the largest": [
+       1.6642908194367388e-06,
+       2.590911207028301e-07,
+       2.590911207028301e-07,
+       3.242577001382191e-13
+      ],
+      "lightest N with mass, GeV (pivot)": 125536.52772923537,
+      "light states eV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       2.2406255180037314e-09,
+       2.1482252651295692e-07,
+       0.0009031523194691521
+      ],
+      "seesaw alone eV": [
+       2.2406255180037314e-09,
+       2.1482252651295692e-07,
+       0.0009031523194691521
+      ],
+      "Dirac with the massless N, eV": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "eaten": 4
+     },
+     {
+      "N": 62,
+      "N without mass": 4,
+      "least pivots over the largest": [
+       1.6636618955650449e-06,
+       3.362559775130965e-07,
+       3.362559775130965e-07,
+       2.5002869597265087e-14
+      ],
+      "lightest N with mass, GeV (pivot)": 9708.416518142567,
+      "light states eV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.4565471459223667e-09,
+       2.8170945711076643e-07,
+       0.0036832133927620758
+      ],
+      "seesaw alone eV": [
+       1.4565471459223667e-09,
+       2.8170945711076643e-07,
+       0.0036832133927620758
+      ],
+      "Dirac with the massless N, eV": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "eaten": 4
+     },
+     {
+      "N": 62,
+      "N without mass": 4,
+      "least pivots over the largest": [
+       8.878749433736554e-07,
+       4.3177141124969376e-07,
+       4.3177141012647413e-07,
+       1.1131149950439325e-13
+      ],
+      "lightest N with mass, GeV (pivot)": 43290.92781359094,
+      "light states eV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       4.7736500100432245e-09,
+       9.021275223366217e-08,
+       0.0008758745799689484
+      ],
+      "seesaw alone eV": [
+       4.7736500100432245e-09,
+       9.021275223366217e-08,
+       0.0008758745799689484
+      ],
+      "Dirac with the massless N, eV": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "eaten": 4
+     },
+     {
+      "N": 62,
+      "N without mass": 4,
+      "least pivots over the largest": [
+       1.0524959797738713e-06,
+       4.161830054474431e-07,
+       4.1618301428319735e-07,
+       2.5417488755349794e-12
+      ],
+      "lightest N with mass, GeV (pivot)": 995681.7029859289,
+      "light states eV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       2.3640913747807043e-08,
+       3.8256038809269683e-07,
+       0.0034837529067794437
+      ],
+      "seesaw alone eV": [
+       2.3640913747807043e-08,
+       3.8256038809269683e-07,
+       0.0034837529067794437
+      ],
+      "Dirac with the massless N, eV": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "eaten": 4
+     },
+     {
+      "N": 62,
+      "N without mass": 4,
+      "least pivots over the largest": [
+       2.1709346397784104e-06,
+       5.507414639177066e-07,
+       5.507414639177066e-07,
+       4.806719466418679e-14
+      ],
+      "lightest N with mass, GeV (pivot)": 18620.231391151898,
+      "light states eV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.959257464331952e-08,
+       6.619696245221515e-07,
+       0.0015245787320067163
+      ],
+      "seesaw alone eV": [
+       1.959257464331952e-08,
+       6.619696245221515e-07,
+       0.0015245787320067163
+      ],
+      "Dirac with the massless N, eV": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "eaten": 4
+     },
+     {
+      "N": 62,
+      "N without mass": 4,
+      "least pivots over the largest": [
+       1.0056612687463172e-06,
+       6.592425586224244e-07,
+       6.592425586224244e-07,
+       9.476080633001314e-14
+      ],
+      "lightest N with mass, GeV (pivot)": 36914.77595177286,
+      "light states eV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       9.291571541063387e-09,
+       1.275207314140575e-06,
+       0.001937491090870267
+      ],
+      "seesaw alone eV": [
+       9.291571541063387e-09,
+       1.275207314140575e-06,
+       0.001937491090870267
+      ],
+      "Dirac with the massless N, eV": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "eaten": 4
+     },
+     {
+      "N": 62,
+      "N without mass": 4,
+      "least pivots over the largest": [
+       3.86610570111773e-07,
+       3.1578235115107827e-07,
+       3.1578235185648816e-07,
+       7.761470515022264e-13
+      ],
+      "lightest N with mass, GeV (pivot)": 301888.8215857391,
+      "light states eV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       4.938406266976314e-09,
+       3.681590073079187e-06,
+       0.00479515972302735
+      ],
+      "seesaw alone eV": [
+       4.938406266976314e-09,
+       3.681590073079187e-06,
+       0.00479515972302735
+      ],
+      "Dirac with the massless N, eV": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "eaten": 4
+     },
+     {
+      "N": 62,
+      "N without mass": 4,
+      "least pivots over the largest": [
+       4.604541392652125e-06,
+       1.962899848343783e-07,
+       1.962899848343783e-07,
+       3.0535136083302915e-13
+      ],
+      "lightest N with mass, GeV (pivot)": 119912.2468205934,
+      "light states eV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.5630662570019098e-10,
+       5.009951756946774e-07,
+       0.0012738992851096327
+      ],
+      "seesaw alone eV": [
+       1.5630662570019098e-10,
+       5.009951756946774e-07,
+       0.0012738992851096327
+      ],
+      "Dirac with the massless N, eV": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "eaten": 4
+     },
+     {
+      "N": 62,
+      "N without mass": 4,
+      "least pivots over the largest": [
+       1.474477892273793e-06,
+       1.3803623568994488e-06,
+       1.3803623496405207e-06,
+       4.1107874076796346e-14
+      ],
+      "lightest N with mass, GeV (pivot)": 15917.738478194731,
+      "light states eV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.4493803443192916e-09,
+       1.7537224856697256e-06,
+       0.0023350398469732837
+      ],
+      "seesaw alone eV": [
+       1.4493803443192916e-09,
+       1.7537224856697256e-06,
+       0.0023350398469732837
+      ],
+      "Dirac with the massless N, eV": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "eaten": 4
+     },
+     {
+      "N": 62,
+      "N without mass": 4,
+      "least pivots over the largest": [
+       7.085637435667385e-07,
+       1.9315493728047754e-07,
+       1.9315493728047754e-07,
+       1.917058366678985e-11
+      ],
+      "lightest N with mass, GeV (pivot)": 7454655.006188821,
+      "light states eV": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       3.3903264686670063e-09,
+       2.8357855407866257e-07,
+       0.001365030491006688
+      ],
+      "seesaw alone eV": [
+       3.3903264686670063e-09,
+       2.8357855407866257e-07,
+       0.001365030491006688
+      ],
+      "Dirac with the massless N, eV": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "eaten": 4
+     }
+    ]
+   },
+   "draws (of the multiprecision ones) where the double-precision verdict of an item differs": {
+    "3 mu <= m_S": 0,
+    "4-5 forces": 0,
+    "6 dim 5": 0,
+    "7 dim 6": 0,
+    "8 pairs": 0,
+    "9 top": 0,
+    "10 up": 0,
+    "11 bottom/top": 0,
+    "12 tau/bottom": 0,
+    "13 neutrinos": 0
+   }
+  }
+ }
+}

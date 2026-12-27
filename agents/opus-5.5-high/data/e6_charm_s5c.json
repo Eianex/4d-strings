@@ -1,0 +1,286 @@
+{
+ "R symmetry": {
+  "octets, triplets of theta^0": "invariant; W is not",
+  "of theta^3": "invariant; W is not",
+  "(3, 2)": "invariant; W is not",
+  "order of W and of the three masses with one more field: number of fields": {
+   "None": 34,
+   "32": 1,
+   "28": 5,
+   "4": 1,
+   "18": 1,
+   "8": 2
+  }
+ },
+ "top, rational point: I, closure of the patches": [
+  78.27,
+  0.0005433
+ ],
+ "charm slope: |conjugate|, |holomorphic|": [
+  0.02716,
+  283.4
+ ],
+ "source of V": {
+  "slope: |conjugate|, |holomorphic|": [
+   0.000638,
+   38.45
+  ],
+  "closure": 0.0001742
+ },
+ "Hu142 L31": {
+  "I": 7.882,
+  "closure": 4.912e-05
+ },
+ "Hu203 L31": {
+  "slope: |conjugate|, |holomorphic|": [
+   0.0004827,
+   33.91
+  ],
+  "closure": 0.0001716
+ },
+ "Hu83 L40": {
+  "slope: |conjugate|, |holomorphic|": [
+   0.0007504,
+   33.91
+  ],
+  "closure": 0.000274
+ },
+ "D18 d67": {
+  "I": 7.882,
+  "closure": 4.912e-05
+ },
+ "Q124 d81 L33": {
+  "slope: |conjugate|, |holomorphic|": [
+   0.001447,
+   28.66
+  ],
+  "closure": 0.0002168
+ },
+ "Q195 d81 L33": {
+  "slope: |conjugate|, |holomorphic|": [
+   0.0005876,
+   28.66
+  ],
+  "closure": 0.0002693
+ },
+ "L17 e193 L33": {
+  "I": 7.882,
+  "closure": 4.912e-05
+ },
+ "L17 e201 L33": {
+  "slope: |conjugate|, |holomorphic|": [
+   0.001162,
+   33.91
+  ],
+  "closure": 0.000178
+ },
+ "(y_c / y_t) / |zeta|, l = 0": 1.619,
+ "states of the rational point that zeta lifts (units 1 / sqrt(alpha'))": {
+  "theta^0, colour True, 2 T3 1, 6 Y 1, mass / |zeta| 0.82, on the plane 0.00": 24,
+  "theta^0, colour True, 2 T3 0, 6 Y 2, mass / |zeta| 0.82, on the plane 0.00": 6,
+  "theta^0, colour False, 2 T3 0, 6 Y 0, mass / |zeta| 1.41, on the plane 0.00": 2,
+  "theta^0, colour False, 2 T3 0, 6 Y 0, mass / |zeta| 0.82, on the plane 0.58": 8,
+  "theta^0, colour False, 2 T3 0, 6 Y 0, mass / |zeta| 0.00, on the plane 1.00": 4,
+  "theta^2, colour False, 2 T3 0, 6 Y 0, mass / |zeta| 1.41, on the plane 0.00": 2,
+  "theta^2, colour True, 2 T3 0, 6 Y 2, mass / |zeta| 0.82, on the plane 0.58": 6,
+  "theta^2, colour False, 2 T3 1, 6 Y 3, mass / |zeta| 0.82, on the plane 0.58": 4,
+  "theta^4, colour False, 2 T3 1, 6 Y 3, mass / |zeta| 0.82, on the plane 0.58": 4,
+  "theta^4, colour True, 2 T3 0, 6 Y 2, mass / |zeta| 0.82, on the plane 0.58": 6,
+  "theta^4, colour False, 2 T3 0, 6 Y 0, mass / |zeta| 1.41, on the plane 0.00": 2
+ },
+ "[y_t / y_t(0), y_c / y_t(0), linear formula]": {
+  "l = 0, |z| = 0.1": [
+   [
+    1.003,
+    0.04635,
+    0.04641
+   ],
+   [
+    0.9832,
+    0.1062,
+    0.1071
+   ],
+   [
+    0.9827,
+    0.06202,
+    0.06128
+   ],
+   [
+    0.9901,
+    0.1201,
+    0.1171
+   ],
+   [
+    0.9994,
+    0.1031,
+    0.1005
+   ],
+   [
+    1.01,
+    0.09207,
+    0.09082
+   ]
+  ],
+  "l = 0, |z| = 0.2": [
+   [
+    1.013,
+    0.08863,
+    0.09281
+   ],
+   [
+    0.9361,
+    0.1895,
+    0.2142
+   ],
+   [
+    0.9333,
+    0.1169,
+    0.1226
+   ],
+   [
+    0.9638,
+    0.2403,
+    0.2342
+   ],
+   [
+    0.9967,
+    0.2075,
+    0.201
+   ],
+   [
+    1.04,
+    0.1899,
+    0.1816
+   ]
+  ],
+  "l = 0, |z| = 0.3": [
+   [
+    1.026,
+    0.1234,
+    0.1392
+   ],
+   [
+    0.8678,
+    0.238,
+    0.3213
+   ],
+   [
+    0.8587,
+    0.1593,
+    0.1838
+   ],
+   [
+    0.9313,
+    0.3567,
+    0.3512
+   ],
+   [
+    0.9894,
+    0.3117,
+    0.3015
+   ],
+   [
+    1.091,
+    0.2977,
+    0.2725
+   ]
+  ],
+  "l = 0 and charm = 0, |z| = 0.1": [
+   [
+    1.003,
+    4.476e-10,
+    3.168e-17
+   ],
+   [
+    0.9896,
+    1.292e-09,
+    2.824e-17
+   ],
+   [
+    1.0,
+    8.421e-10,
+    3.977e-17
+   ],
+   [
+    0.9893,
+    1.05e-09,
+    2.131e-17
+   ],
+   [
+    0.9845,
+    1.118e-09,
+    1.788e-17
+   ],
+   [
+    0.9882,
+    6.103e-10,
+    3.644e-17
+   ]
+  ],
+  "l = 0 and charm = 0, |z| = 0.2": [
+   [
+    1.011,
+    1.098e-09,
+    6.336e-17
+   ],
+   [
+    0.9583,
+    8.779e-10,
+    5.648e-17
+   ],
+   [
+    0.9999,
+    1.338e-09,
+    7.953e-17
+   ],
+   [
+    0.957,
+    1.461e-09,
+    4.262e-17
+   ],
+   [
+    0.9402,
+    9.62e-10,
+    3.576e-17
+   ],
+   [
+    0.9545,
+    6.897e-10,
+    7.287e-17
+   ]
+  ],
+  "l = 0 and charm = 0, |z| = 0.3": [
+   [
+    1.024,
+    1.463e-09,
+    9.504e-17
+   ],
+   [
+    0.9058,
+    2.06e-09,
+    8.472e-17
+   ],
+   [
+    0.997,
+    1.443e-09,
+    1.193e-16
+   ],
+   [
+    0.9028,
+    1.256e-09,
+    6.393e-17
+   ],
+   [
+    0.8729,
+    1.301e-09,
+    5.364e-17
+   ],
+   [
+    0.9042,
+    6.962e-10,
+    1.093e-16
+   ]
+  ]
+ },
+ "(y_b / y_tau) / |z| on the plane, exchange part": 3.098
+}

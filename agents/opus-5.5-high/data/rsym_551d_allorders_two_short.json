@@ -1,0 +1,4820 @@
+{
+ "found": [
+  {
+   "name": "E0",
+   "fields on": 25,
+   "on": [
+    "(0, 0)",
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(9, 0)",
+    "(31, 1)",
+    "(31, 2)",
+    "(33, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(59, 2)",
+    "(61, 1)",
+    "(65, 0)",
+    "(70, 1)",
+    "(80, 0)",
+    "(90, 0)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(113, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 0,
+    "d odd": 2,
+    "d even": 5,
+    "Higgs": 4,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    true,
+    4
+   ],
+   "generic": {
+    "Higgs rank": 4,
+    "weight of the cubic Hu in the light Hu": 0.951723169814778,
+    "weights of the four Hd in the light Hd": [
+     0.0,
+     0.000139,
+     0.814514,
+     0.185347
+    ],
+    "rank yu": 1,
+    "rank yd": 2,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     0.356012038555291,
+     0.44174886509199185,
+     0.006948391726643966
+    ]
+   }
+  },
+  {
+   "name": "E1",
+   "fields on": 23,
+   "on": [
+    "(0, 0)",
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(31, 2)",
+    "(33, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(70, 1)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(91, 0)",
+    "(92, 2)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    true,
+    3
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 0.2417455811915789,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 2,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     2.0677872100141537,
+     0.0,
+     3.091073007039494e-16
+    ]
+   }
+  },
+  {
+   "name": "E2",
+   "fields on": 23,
+   "on": [
+    "(0, 0)",
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(31, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(59, 2)",
+    "(61, 1)",
+    "(65, 0)",
+    "(80, 0)",
+    "(90, 0)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(121, 0)",
+    "(121, 1)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    4
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 6.326072601539342e-34,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 3,
+    "rank yd": 0,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     4.1194165325734466e-17,
+     0.0,
+     3.091073007039494e-16
+    ]
+   }
+  },
+  {
+   "name": "E3",
+   "fields on": 23,
+   "on": [
+    "(0, 2)",
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(59, 2)",
+    "(61, 1)",
+    "(65, 0)",
+    "(80, 0)",
+    "(90, 0)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(121, 0)",
+    "(121, 1)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    4
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 9.830405206776188e-34,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 3,
+    "rank yd": 0,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     2.840380419145048e-16,
+     0.0,
+     3.091073007039494e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 4",
+   "fields on": 24,
+   "on": [
+    "(0, 2)",
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(58, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(92, 1)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    3
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 8.734624351345671e-33,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 2,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     2.108608014644612e-16,
+     0.0,
+     3.091073007039494e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 5",
+   "fields on": 25,
+   "on": [
+    "(0, 2)",
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(31, 1)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(58, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(92, 1)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    3
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 8.734624351345671e-33,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 2,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     2.108608014644612e-16,
+     0.0,
+     3.091073007039494e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 6",
+   "fields on": 23,
+   "on": [
+    "(0, 0)",
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(31, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(58, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(92, 2)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    3
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 8.734624351345671e-33,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 2,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     2.108608014644612e-16,
+     0.0,
+     3.091073007039494e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 7",
+   "fields on": 24,
+   "on": [
+    "(0, 0)",
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(31, 1)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(58, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(92, 2)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    3
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 8.734624351345671e-33,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 2,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     2.108608014644612e-16,
+     0.0,
+     3.091073007039494e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 8",
+   "fields on": 24,
+   "on": [
+    "(0, 0)",
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(9, 0)",
+    "(31, 1)",
+    "(31, 2)",
+    "(33, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(59, 2)",
+    "(65, 0)",
+    "(70, 1)",
+    "(76, 2)",
+    "(80, 0)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(113, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 0,
+    "d odd": 2,
+    "d even": 5,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    3
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 0.0,
+    "weights of the four Hd in the light Hd": [
+     0.0,
+     0.097947,
+     0.730621,
+     0.171432
+    ],
+    "rank yu": 0,
+    "rank yd": 1,
+    "rank ye": 2,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     0.0,
+     0.13526716628355165,
+     0.9293895090872663
+    ]
+   }
+  },
+  {
+   "name": "two short 9",
+   "fields on": 24,
+   "on": [
+    "(0, 2)",
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 2)",
+    "(9, 0)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(58, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(92, 1)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 9.369768003546082e-32,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     2.670338134537432e-16,
+     0.0,
+     4.359802732133876e-18
+    ]
+   }
+  },
+  {
+   "name": "two short 10",
+   "fields on": 21,
+   "on": [
+    "(0, 2)",
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(80, 0)",
+    "(90, 0)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(121, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 2.9438166750854604e-33,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     6.85655051813349e-17,
+     0.0,
+     3.091073007039494e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 11",
+   "fields on": 25,
+   "on": [
+    "(0, 2)",
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 2)",
+    "(9, 0)",
+    "(31, 1)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(58, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(92, 1)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 9.369768003546082e-32,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     2.670338134537432e-16,
+     0.0,
+     1.5219491212791496e-18
+    ]
+   }
+  },
+  {
+   "name": "two short 12",
+   "fields on": 23,
+   "on": [
+    "(0, 0)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(9, 0)",
+    "(31, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(58, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(92, 2)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 5.84628553221817e-31,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     6.670245986107598e-16,
+     0.0,
+     1.6885118498321037e-17
+    ]
+   }
+  },
+  {
+   "name": "two short 13",
+   "fields on": 24,
+   "on": [
+    "(0, 0)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(9, 0)",
+    "(31, 1)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(58, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(92, 2)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 5.84628553221817e-31,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     6.670245986107598e-16,
+     0.0,
+     2.305024181683983e-17
+    ]
+   }
+  },
+  {
+   "name": "two short 14",
+   "fields on": 24,
+   "on": [
+    "(0, 0)",
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(9, 0)",
+    "(31, 1)",
+    "(31, 2)",
+    "(33, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(57, 0)",
+    "(59, 2)",
+    "(65, 0)",
+    "(70, 1)",
+    "(80, 0)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(113, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 0,
+    "d odd": 2,
+    "d even": 5,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 0.0,
+    "weights of the four Hd in the light Hd": [
+     0.0,
+     0.097947,
+     0.730621,
+     0.171432
+    ],
+    "rank yu": 0,
+    "rank yd": 1,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     0.0,
+     1.7101894833044387e-16,
+     0.1845827063526095
+    ]
+   }
+  },
+  {
+   "name": "two short 15",
+   "fields on": 23,
+   "on": [
+    "(0, 0)",
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(61, 1)",
+    "(64, 0)",
+    "(65, 0)",
+    "(70, 1)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(91, 0)",
+    "(92, 2)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 0.0,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 0,
+    "rank yd": 0,
+    "rank ye": 2,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     0.0,
+     0.0,
+     3.0910730070394935e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 16",
+   "fields on": 24,
+   "on": [
+    "(0, 0)",
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(61, 1)",
+    "(64, 0)",
+    "(65, 0)",
+    "(70, 1)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(91, 0)",
+    "(92, 2)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 0.0,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 0,
+    "rank yd": 0,
+    "rank ye": 2,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     0.0,
+     0.0,
+     3.0910730070394935e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 17",
+   "fields on": 30,
+   "on": [
+    "(0, 0)",
+    "(0, 2)",
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(31, 1)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(58, 0)",
+    "(61, 1)",
+    "(64, 0)",
+    "(65, 0)",
+    "(70, 1)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(91, 0)",
+    "(92, 1)",
+    "(92, 2)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 0.0,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 0,
+    "rank yd": 0,
+    "rank ye": 2,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     0.0,
+     0.0,
+     3.0910730070394935e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 18",
+   "fields on": 29,
+   "on": [
+    "(0, 2)",
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(31, 1)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(58, 0)",
+    "(61, 1)",
+    "(64, 0)",
+    "(65, 0)",
+    "(70, 1)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(91, 0)",
+    "(92, 1)",
+    "(92, 2)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 0.0,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 0,
+    "rank yd": 0,
+    "rank ye": 2,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     0.0,
+     0.0,
+     3.0910730070394935e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 19",
+   "fields on": 24,
+   "on": [
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(31, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(92, 1)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(121, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 1.9971003652295996e-37,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0450128322311645,
+     0.0,
+     3.091073007039494e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 20",
+   "fields on": 24,
+   "on": [
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(92, 2)",
+    "(101, 0)",
+    "(104, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(121, 1)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 2.694665998632161e-35,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0450128322311647,
+     0.0,
+     3.091073007039494e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 21",
+   "fields on": 26,
+   "on": [
+    "(0, 0)",
+    "(2, 0)",
+    "(3, 0)",
+    "(31, 1)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(58, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(91, 0)",
+    "(92, 1)",
+    "(92, 2)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 0.0,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 0,
+    "rank yd": 0,
+    "rank ye": 2,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     0.0,
+     0.0,
+     3.091073007039494e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 22",
+   "fields on": 26,
+   "on": [
+    "(0, 0)",
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(31, 1)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(58, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(91, 0)",
+    "(92, 1)",
+    "(92, 2)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 0.0,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 0,
+    "rank yd": 0,
+    "rank ye": 2,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     0.0,
+     0.0,
+     3.091073007039494e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 23",
+   "fields on": 21,
+   "on": [
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(101, 0)",
+    "(104, 1)",
+    "(111, 0)",
+    "(121, 1)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 2.694665998632161e-35,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0450128322311647,
+     0.0,
+     3.091073007039494e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 24",
+   "fields on": 21,
+   "on": [
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(121, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 1.9971003652295996e-37,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0450128322311645,
+     0.0,
+     3.091073007039494e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 25",
+   "fields on": 22,
+   "on": [
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(101, 0)",
+    "(104, 1)",
+    "(111, 0)",
+    "(121, 1)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 2.694665998632161e-35,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0450128322311647,
+     0.0,
+     3.091073007039494e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 26",
+   "fields on": 22,
+   "on": [
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(31, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(121, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 1.9971003652295996e-37,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0450128322311645,
+     0.0,
+     3.091073007039494e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 27",
+   "fields on": 23,
+   "on": [
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(101, 0)",
+    "(104, 1)",
+    "(111, 0)",
+    "(121, 1)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 3.073337050204732e-36,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0450128322311643,
+     0.0,
+     3.091073007039494e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 28",
+   "fields on": 23,
+   "on": [
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(31, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(121, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 7.392308521909434e-37,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0450128322311645,
+     0.0,
+     3.091073007039494e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 29",
+   "fields on": 24,
+   "on": [
+    "(0, 0)",
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(31, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(121, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 7.392308521909434e-37,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0450128322311645,
+     0.0,
+     3.091073007039494e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 30",
+   "fields on": 24,
+   "on": [
+    "(0, 2)",
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(101, 0)",
+    "(104, 1)",
+    "(111, 0)",
+    "(121, 1)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 3.073337050204732e-36,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0450128322311643,
+     0.0,
+     3.091073007039494e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 31",
+   "fields on": 24,
+   "on": [
+    "(0, 2)",
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(31, 1)",
+    "(31, 2)",
+    "(33, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(62, 0)",
+    "(64, 0)",
+    "(65, 0)",
+    "(70, 1)",
+    "(76, 2)",
+    "(87, 1)",
+    "(90, 0)",
+    "(91, 0)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 5,
+    "Higgs": 3,
+    "L": 1,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 0.0,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     2.3450816127442407,
+     0.0,
+     5.636175224803759e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 32",
+   "fields on": 20,
+   "on": [
+    "(0, 2)",
+    "(2, 0)",
+    "(3, 0)",
+    "(31, 1)",
+    "(33, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(62, 0)",
+    "(64, 0)",
+    "(65, 0)",
+    "(70, 1)",
+    "(87, 1)",
+    "(90, 0)",
+    "(91, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 13,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 5,
+    "Higgs": 3,
+    "L": 1,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 0.0,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     2.3450816127442407,
+     0.0,
+     5.636175224803759e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 33",
+   "fields on": 25,
+   "on": [
+    "(0, 2)",
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(27, 2)",
+    "(31, 1)",
+    "(31, 2)",
+    "(33, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(62, 0)",
+    "(64, 0)",
+    "(65, 0)",
+    "(70, 1)",
+    "(76, 2)",
+    "(87, 1)",
+    "(90, 0)",
+    "(91, 0)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 5,
+    "Higgs": 3,
+    "L": 1,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 0.0,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     2.3450816127442407,
+     0.0,
+     5.636175224803759e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 34",
+   "fields on": 22,
+   "on": [
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(101, 0)",
+    "(104, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(121, 1)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 2.694665998632161e-35,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0450128322311647,
+     0.0,
+     3.091073007039494e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 35",
+   "fields on": 22,
+   "on": [
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(121, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 1.9971003652295996e-37,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0450128322311645,
+     0.0,
+     3.091073007039494e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 36",
+   "fields on": 23,
+   "on": [
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(101, 0)",
+    "(104, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(121, 1)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 2.694665998632161e-35,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0450128322311647,
+     0.0,
+     3.091073007039494e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 37",
+   "fields on": 23,
+   "on": [
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(31, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(121, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 1.9971003652295996e-37,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0450128322311645,
+     0.0,
+     3.091073007039494e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 38",
+   "fields on": 24,
+   "on": [
+    "(0, 0)",
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(31, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(121, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 1.9971003652295996e-37,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0450128322311645,
+     0.0,
+     3.091073007039494e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 39",
+   "fields on": 27,
+   "on": [
+    "(0, 0)",
+    "(0, 2)",
+    "(2, 0)",
+    "(3, 0)",
+    "(31, 1)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(58, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(91, 0)",
+    "(92, 1)",
+    "(92, 2)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 0.0,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 0,
+    "rank yd": 0,
+    "rank ye": 2,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     0.0,
+     0.0,
+     3.091073007039494e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 40",
+   "fields on": 27,
+   "on": [
+    "(0, 0)",
+    "(0, 2)",
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(31, 1)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(58, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(91, 0)",
+    "(92, 1)",
+    "(92, 2)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 0.0,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 0,
+    "rank yd": 0,
+    "rank ye": 2,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     0.0,
+     0.0,
+     3.091073007039494e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 41",
+   "fields on": 25,
+   "on": [
+    "(0, 2)",
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(92, 2)",
+    "(101, 0)",
+    "(104, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(121, 1)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 2.694665998632161e-35,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0450128322311647,
+     0.0,
+     3.091073007039494e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 42",
+   "fields on": 24,
+   "on": [
+    "(0, 2)",
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(101, 0)",
+    "(104, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(121, 1)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 2.694665998632161e-35,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0450128322311647,
+     0.0,
+     3.091073007039494e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 43",
+   "fields on": 27,
+   "on": [
+    "(0, 0)",
+    "(0, 2)",
+    "(2, 0)",
+    "(3, 0)",
+    "(31, 1)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(58, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(91, 0)",
+    "(92, 1)",
+    "(92, 2)",
+    "(94, 0)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(112, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 0.0,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 0,
+    "rank yd": 1,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     0.0,
+     0.5070056176725998,
+     0.8957722780967458
+    ]
+   }
+  },
+  {
+   "name": "two short 44",
+   "fields on": 27,
+   "on": [
+    "(0, 0)",
+    "(0, 2)",
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(31, 1)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(58, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(91, 0)",
+    "(92, 1)",
+    "(92, 2)",
+    "(94, 0)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 0.0,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 0,
+    "rank yd": 1,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     0.0,
+     0.5070056176725998,
+     0.8957722780967458
+    ]
+   }
+  },
+  {
+   "name": "two short 45",
+   "fields on": 22,
+   "on": [
+    "(0, 0)",
+    "(0, 2)",
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(31, 1)",
+    "(31, 2)",
+    "(33, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(54, 0)",
+    "(57, 0)",
+    "(59, 2)",
+    "(65, 0)",
+    "(70, 1)",
+    "(80, 0)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(113, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 0,
+    "d odd": 2,
+    "d even": 5,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 0.0,
+    "weights of the four Hd in the light Hd": [
+     0.0,
+     0.148898,
+     0.590494,
+     0.260608
+    ],
+    "rank yu": 0,
+    "rank yd": 1,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     0.0,
+     1.194182531930721e-16,
+     0.2275826944754198
+    ]
+   }
+  },
+  {
+   "name": "two short 46",
+   "fields on": 23,
+   "on": [
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(54, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(92, 2)",
+    "(101, 0)",
+    "(104, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(121, 1)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    2
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 2.694665998632161e-35,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0450128322311647,
+     0.0,
+     3.091073007039494e-16
+    ]
+   }
+  },
+  {
+   "name": "two short 47",
+   "fields on": 24,
+   "on": [
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(4, 2)",
+    "(9, 0)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(59, 2)",
+    "(61, 1)",
+    "(65, 0)",
+    "(67, 1)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(92, 2)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(121, 1)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    1
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 2.2787897868497127e-34,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 0,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     4.1987342394363506e-16,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "two short 48",
+   "fields on": 25,
+   "on": [
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(4, 2)",
+    "(9, 0)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(59, 2)",
+    "(61, 1)",
+    "(65, 0)",
+    "(67, 1)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(92, 2)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(121, 1)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    1
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 2.2787897868497127e-34,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 0,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     4.1987342394363506e-16,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "two short 49",
+   "fields on": 25,
+   "on": [
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(4, 2)",
+    "(9, 0)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(59, 2)",
+    "(61, 1)",
+    "(65, 0)",
+    "(67, 1)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(92, 2)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(121, 1)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    1
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 1.298356199534445e-34,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 0,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     6.25280005701112e-17,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "two short 50",
+   "fields on": 24,
+   "on": [
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(4, 2)",
+    "(9, 0)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(59, 2)",
+    "(61, 1)",
+    "(65, 0)",
+    "(67, 1)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(92, 1)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(121, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    1
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 1.8458917991485155e-34,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 0,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     3.6486987080134794e-17,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "two short 51",
+   "fields on": 24,
+   "on": [
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(4, 2)",
+    "(9, 0)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(59, 2)",
+    "(61, 1)",
+    "(65, 0)",
+    "(67, 1)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(92, 2)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(121, 1)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    1
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 1.298356199534445e-34,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 0,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     6.25280005701112e-17,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "two short 52",
+   "fields on": 25,
+   "on": [
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(4, 2)",
+    "(9, 0)",
+    "(31, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(59, 2)",
+    "(61, 1)",
+    "(65, 0)",
+    "(67, 1)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(92, 1)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(121, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    1
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 6.253042066358382e-37,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 0,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0974578334986e-17,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "two short 53",
+   "fields on": 25,
+   "on": [
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 2)",
+    "(9, 0)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(67, 1)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(92, 2)",
+    "(101, 0)",
+    "(104, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(121, 1)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    1
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 2.83114402598371e-35,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 0,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0450128322311647,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "two short 54",
+   "fields on": 26,
+   "on": [
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(4, 2)",
+    "(9, 0)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(67, 1)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(92, 2)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(121, 1)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    1
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 2.2787897868497127e-34,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 0,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0450128322311647,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "two short 55",
+   "fields on": 25,
+   "on": [
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(9, 0)",
+    "(31, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(67, 1)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(92, 1)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(121, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    1
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 1.1659912472464608e-34,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 0,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0450128322311643,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "two short 56",
+   "fields on": 26,
+   "on": [
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(4, 2)",
+    "(9, 0)",
+    "(31, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(67, 1)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(92, 1)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(121, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    1
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 6.253042066358382e-37,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 0,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0450128322311645,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "two short 57",
+   "fields on": 25,
+   "on": [
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(4, 2)",
+    "(9, 0)",
+    "(31, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(59, 2)",
+    "(61, 1)",
+    "(65, 0)",
+    "(67, 1)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(92, 1)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(121, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    1
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 1.8458917991485155e-34,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 0,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     3.6486987080134794e-17,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "two short 58",
+   "fields on": 23,
+   "on": [
+    "(0, 2)",
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 2)",
+    "(9, 0)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(101, 0)",
+    "(104, 1)",
+    "(111, 0)",
+    "(121, 1)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    1
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 3.5665524049073165e-35,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 0,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0450128322311647,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "two short 59",
+   "fields on": 24,
+   "on": [
+    "(0, 2)",
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 2)",
+    "(9, 0)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(101, 0)",
+    "(104, 1)",
+    "(111, 0)",
+    "(121, 1)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    1
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 3.5665524049073165e-35,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 0,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0450128322311647,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "two short 60",
+   "fields on": 24,
+   "on": [
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(4, 2)",
+    "(9, 0)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(59, 2)",
+    "(61, 1)",
+    "(65, 0)",
+    "(67, 1)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(92, 2)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(121, 1)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    1
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 2.2787897868497127e-34,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 0,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     4.1987342394363506e-16,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "two short 61",
+   "fields on": 23,
+   "on": [
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(9, 0)",
+    "(31, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(121, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    1
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 8.034348209106387e-34,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 0,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0450128322311643,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "two short 62",
+   "fields on": 24,
+   "on": [
+    "(0, 0)",
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(9, 0)",
+    "(31, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(121, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    1
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 8.034348209106387e-34,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 0,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0450128322311643,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "two short 63",
+   "fields on": 24,
+   "on": [
+    "(0, 0)",
+    "(0, 2)",
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(31, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(58, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(92, 2)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    1
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 0.0,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 0,
+    "rank yd": 0,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     0.0,
+     0.0,
+     1.6015407062214027e-17
+    ]
+   }
+  },
+  {
+   "name": "two short 64",
+   "fields on": 25,
+   "on": [
+    "(0, 0)",
+    "(0, 2)",
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(9, 0)",
+    "(31, 1)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(58, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(92, 2)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    1
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 0.0,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 0,
+    "rank yd": 0,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     0.0,
+     0.0,
+     1.7487767494185688e-17
+    ]
+   }
+  },
+  {
+   "name": "two short 65",
+   "fields on": 29,
+   "on": [
+    "(0, 2)",
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 2)",
+    "(9, 0)",
+    "(31, 1)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(58, 0)",
+    "(61, 1)",
+    "(64, 0)",
+    "(65, 0)",
+    "(70, 1)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(91, 0)",
+    "(92, 1)",
+    "(92, 2)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    1
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 0.0,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 0,
+    "rank yd": 0,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     0.0,
+     0.0,
+     1.5219491212791492e-18
+    ]
+   }
+  },
+  {
+   "name": "two short 66",
+   "fields on": 26,
+   "on": [
+    "(0, 0)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(9, 0)",
+    "(31, 1)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(57, 0)",
+    "(58, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(91, 0)",
+    "(92, 1)",
+    "(92, 2)",
+    "(101, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": null,
+   "score": [
+    false,
+    1
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 0.0,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 0,
+    "rank yd": 0,
+    "rank ye": 1,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     0.0,
+     0.0,
+     2.305024181683983e-17
+    ]
+   }
+  },
+  {
+   "name": "two short 67",
+   "fields on": 22,
+   "on": [
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(9, 0)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(121, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    1
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 6.119237877521157e-38,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 0,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0450128322311647,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "two short 68",
+   "fields on": 23,
+   "on": [
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(9, 0)",
+    "(31, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(121, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    1
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 6.119237877521157e-38,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 0,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0450128322311647,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "two short 69",
+   "fields on": 24,
+   "on": [
+    "(0, 0)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 1)",
+    "(9, 0)",
+    "(31, 1)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(101, 1)",
+    "(104, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(121, 0)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    1
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 6.119237877521157e-38,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 0,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0450128322311647,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "two short 70",
+   "fields on": 21,
+   "on": [
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 2)",
+    "(9, 0)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(101, 0)",
+    "(104, 1)",
+    "(111, 0)",
+    "(121, 1)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    1
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 2.8520994924753337e-37,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 0,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0450128322311645,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "two short 71",
+   "fields on": 22,
+   "on": [
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 2)",
+    "(9, 0)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(101, 0)",
+    "(104, 1)",
+    "(111, 0)",
+    "(121, 1)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    1
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 2.8520994924753337e-37,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 0,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0450128322311645,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "two short 72",
+   "fields on": 23,
+   "on": [
+    "(0, 5)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 2)",
+    "(9, 0)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(101, 0)",
+    "(104, 1)",
+    "(111, 0)",
+    "(121, 1)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    1
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 3.5665524049073165e-35,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 0,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0450128322311647,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "two short 73",
+   "fields on": 25,
+   "on": [
+    "(0, 2)",
+    "(2, 0)",
+    "(3, 0)",
+    "(4, 2)",
+    "(9, 0)",
+    "(31, 2)",
+    "(35, 1)",
+    "(48, 0)",
+    "(52, 0)",
+    "(56, 0)",
+    "(58, 0)",
+    "(59, 2)",
+    "(60, 0)",
+    "(61, 1)",
+    "(65, 0)",
+    "(76, 2)",
+    "(80, 0)",
+    "(90, 0)",
+    "(92, 2)",
+    "(101, 0)",
+    "(104, 1)",
+    "(111, 0)",
+    "(112, 0)",
+    "(121, 1)",
+    "(131, 0)"
+   ],
+   "strong by the lattice (all orders)": false,
+   "U(1) rank": 14,
+   "pair blocks": {
+    "Q": 1,
+    "d odd": 2,
+    "d even": 4,
+    "Higgs": 3,
+    "L": 2,
+    "e": 2,
+    "W3": 1,
+    "octet": 1
+   },
+   "U(1) on Standard Model states left by aligned doublets (None: not aligned)": 0,
+   "score": [
+    false,
+    1
+   ],
+   "generic": {
+    "Higgs rank": 3,
+    "weight of the cubic Hu in the light Hu": 2.8520994924753337e-37,
+    "weights of the four Hd in the light Hd": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rank yu": 1,
+    "rank yd": 0,
+    "rank ye": 0,
+    "largest Yukawa (yu, yd, ye) over the cubic 0.891": [
+     1.0450128322311645,
+     0.0,
+     0.0
+    ]
+   }
+  }
+ ]
+}

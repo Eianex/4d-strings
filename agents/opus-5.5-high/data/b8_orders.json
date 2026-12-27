@@ -1,0 +1,348 @@
+{
+ "2": {
+  "kind": "Z3 of B + L - 2Y (or its product with parity), no Majorana",
+  "invariant components": 54,
+  "chi": [
+   [
+    0,
+    2,
+    1,
+    2,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    2,
+    2,
+    1,
+    0
+   ]
+  ],
+  "d": {
+   "pairs": 5,
+   "effective orders": [
+    2,
+    2,
+    2,
+    3,
+    7
+   ],
+   "without mass": 0
+  },
+  "e": {
+   "pairs": 3,
+   "effective orders": [
+    1,
+    1,
+    2
+   ],
+   "without mass": 0
+  },
+  "Q": {
+   "pairs": 2,
+   "effective orders": [
+    1,
+    3
+   ],
+   "without mass": 0
+  },
+  "u": {
+   "pairs": 1,
+   "effective orders": [
+    2
+   ],
+   "without mass": 0
+  },
+  "L": {
+   "pairs": 6,
+   "effective orders": [
+    1,
+    1,
+    2,
+    3,
+    3,
+    4
+   ],
+   "without mass": 0
+  },
+  "largest common |v|^2 in units of 1/(48 pi^2)": "unbounded"
+ },
+ "12": {
+  "kind": "Z3 of B + L - 2Y (or its product with parity), no Majorana",
+  "invariant components": 54,
+  "chi": [
+   [
+    1,
+    1,
+    2,
+    2,
+    1,
+    0,
+    2,
+    0,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    0
+   ]
+  ],
+  "d": {
+   "pairs": 5,
+   "effective orders": [
+    2,
+    2,
+    2,
+    3,
+    7
+   ],
+   "without mass": 0
+  },
+  "e": {
+   "pairs": 3,
+   "effective orders": [
+    1,
+    1,
+    2
+   ],
+   "without mass": 0
+  },
+  "Q": {
+   "pairs": 2,
+   "effective orders": [
+    1,
+    3
+   ],
+   "without mass": 0
+  },
+  "u": {
+   "pairs": 1,
+   "effective orders": [
+    2
+   ],
+   "without mass": 0
+  },
+  "L": {
+   "pairs": 6,
+   "effective orders": [
+    1,
+    1,
+    2,
+    3,
+    3,
+    4
+   ],
+   "without mass": 0
+  },
+  "largest common |v|^2 in units of 1/(48 pi^2)": "unbounded"
+ },
+ "0": {
+  "kind": "Z3 of B + L - 2Y (or its product with parity), no Majorana",
+  "invariant components": 48,
+  "chi": [
+   [
+    0,
+    2,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    2,
+    1,
+    0
+   ]
+  ],
+  "d": {
+   "pairs": 5,
+   "effective orders": [
+    2,
+    3,
+    6,
+    6
+   ],
+   "without mass": 1
+  },
+  "e": {
+   "pairs": 3,
+   "effective orders": [
+    1,
+    1,
+    3
+   ],
+   "without mass": 0
+  },
+  "Q": {
+   "pairs": 2,
+   "effective orders": [
+    2,
+    5
+   ],
+   "without mass": 0
+  },
+  "u": {
+   "pairs": 1,
+   "effective orders": [
+    3
+   ],
+   "without mass": 0
+  },
+  "L": {
+   "pairs": 6,
+   "effective orders": [
+    1,
+    1,
+    2,
+    3,
+    3
+   ],
+   "without mass": 1
+  },
+  "largest common |v|^2 in units of 1/(48 pi^2)": "unbounded"
+ },
+ "7": {
+  "kind": "Z3 of B + L - 2Y (or its product with parity), no Majorana",
+  "invariant components": 48,
+  "chi": [
+   [
+    0,
+    2,
+    1,
+    1,
+    1,
+    2,
+    2,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0
+   ]
+  ],
+  "d": {
+   "pairs": 5,
+   "effective orders": [
+    2,
+    3,
+    6,
+    6
+   ],
+   "without mass": 1
+  },
+  "e": {
+   "pairs": 3,
+   "effective orders": [
+    1,
+    1,
+    3
+   ],
+   "without mass": 0
+  },
+  "Q": {
+   "pairs": 2,
+   "effective orders": [
+    2,
+    5
+   ],
+   "without mass": 0
+  },
+  "u": {
+   "pairs": 1,
+   "effective orders": [
+    3
+   ],
+   "without mass": 0
+  },
+  "L": {
+   "pairs": 6,
+   "effective orders": [
+    1,
+    1,
+    2,
+    3,
+    3
+   ],
+   "without mass": 1
+  },
+  "largest common |v|^2 in units of 1/(48 pi^2)": "unbounded"
+ },
+ "32": {
+  "kind": "baryon triality",
+  "invariant components": 44,
+  "chi": [
+   [
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    2,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0
+   ]
+  ],
+  "d": {
+   "pairs": 5,
+   "effective orders": [
+    4,
+    6
+   ],
+   "without mass": 3
+  },
+  "e": {
+   "pairs": 3,
+   "effective orders": [
+    1,
+    1,
+    6
+   ],
+   "without mass": 0
+  },
+  "Q": {
+   "pairs": 2,
+   "effective orders": [
+    3,
+    5
+   ],
+   "without mass": 0
+  },
+  "u": {
+   "pairs": 1,
+   "effective orders": [
+    6
+   ],
+   "without mass": 0
+  },
+  "L": {
+   "pairs": 6,
+   "effective orders": [
+    1,
+    4,
+    4,
+    6
+   ],
+   "without mass": 2
+  },
+  "largest common |v|^2 in units of 1/(48 pi^2)": "unbounded"
+ }
+}

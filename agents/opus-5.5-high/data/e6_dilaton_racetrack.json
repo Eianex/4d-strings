@@ -1,0 +1,261 @@
+{
+ "S5c rational point": {
+  "factors (N, k, sum T)": [
+   [
+    3,
+    1,
+    1
+   ],
+   [
+    3,
+    2,
+    22
+   ],
+   [
+    2,
+    2,
+    31
+   ]
+  ],
+  "k/N": [
+   0.333,
+   0.667,
+   1.0
+  ],
+  "draws": 300,
+  "with a local minimum of V at Re S > .06": 0,
+  "in the window": 0,
+  "in the wide window": 0,
+  "largest Re S of a minimum": 0.0,
+  "window minima with V > 0": 0,
+  "balance of two different terms in the window (10^6 draws)": 0.0,
+  "draws where the two methods give the same list": 300,
+  "largest Re S of the ranges, thresholds 0 and +-3": [
+   3.933,
+   5.127
+  ],
+  "m_3/2 (GeV) of the window minima: smallest, median, largest": null
+ },
+ "S5 rational point": {
+  "factors (N, k, sum T)": [
+   [
+    2,
+    1,
+    2
+   ],
+   [
+    3,
+    2,
+    22
+   ],
+   [
+    2,
+    2,
+    25
+   ]
+  ],
+  "k/N": [
+   0.5,
+   0.667,
+   1.0
+  ],
+  "draws": 300,
+  "with a local minimum of V at Re S > .06": 0,
+  "in the window": 0,
+  "in the wide window": 0,
+  "largest Re S of a minimum": 0.0,
+  "window minima with V > 0": 0,
+  "balance of two different terms in the window (10^6 draws)": 0.0,
+  "draws where the two methods give the same list": 300,
+  "largest Re S of the ranges, thresholds 0 and +-3": [
+   3.933,
+   5.127
+  ],
+  "m_3/2 (GeV) of the window minima: smallest, median, largest": null
+ },
+ "S5b rational point": {
+  "factors (N, k, sum T)": [
+   [
+    2,
+    1,
+    3
+   ],
+   [
+    3,
+    2,
+    20
+   ],
+   [
+    2,
+    2,
+    23
+   ]
+  ],
+  "k/N": [
+   0.5,
+   0.667,
+   1.0
+  ],
+  "draws": 300,
+  "with a local minimum of V at Re S > .06": 0,
+  "in the window": 0,
+  "in the wide window": 0,
+  "largest Re S of a minimum": 0.0,
+  "window minima with V > 0": 0,
+  "balance of two different terms in the window (10^6 draws)": 1.5e-05,
+  "draws where the two methods give the same list": 300,
+  "largest Re S of the ranges, thresholds 0 and +-3": [
+   3.583,
+   4.777
+  ],
+  "m_3/2 (GeV) of the window minima: smallest, median, largest": null
+ },
+ "golay (2,1,13/3)": {
+  "factors (N, k, sum T)": [
+   [
+    2,
+    1,
+    9
+   ],
+   [
+    2,
+    1,
+    9
+   ],
+   [
+    2,
+    1,
+    9
+   ],
+   [
+    3,
+    2,
+    24
+   ],
+   [
+    2,
+    4,
+    69
+   ]
+  ],
+  "k/N": [
+   0.5,
+   0.5,
+   0.5,
+   0.667,
+   2.0
+  ],
+  "draws": 300,
+  "with a local minimum of V at Re S > .06": 1,
+  "in the window": 0,
+  "in the wide window": 1,
+  "largest Re S of a minimum": 0.476,
+  "window minima with V > 0": 0,
+  "balance of two different terms in the window (10^6 draws)": 0.000296,
+  "draws where the two methods give the same list": 300,
+  "largest Re S of the ranges, thresholds 0 and +-3": [
+   4.944,
+   6.615
+  ],
+  "m_3/2 (GeV) of the window minima: smallest, median, largest": null
+ },
+ "1010 (1,2,14/3)": {
+  "factors (N, k, sum T)": [
+   [
+    2,
+    1,
+    11
+   ],
+   [
+    4,
+    2,
+    18
+   ],
+   [
+    2,
+    2,
+    35
+   ],
+   [
+    2,
+    4,
+    54
+   ]
+  ],
+  "k/N": [
+   0.5,
+   0.5,
+   1.0,
+   2.0
+  ],
+  "draws": 300,
+  "with a local minimum of V at Re S > .06": 0,
+  "in the window": 0,
+  "in the wide window": 0,
+  "largest Re S of a minimum": 0.0,
+  "window minima with V > 0": 0,
+  "balance of two different terms in the window (10^6 draws)": 0.0,
+  "draws where the two methods give the same list": 300,
+  "largest Re S of the ranges, thresholds 0 and +-3": [
+   3.099,
+   3.815
+  ],
+  "m_3/2 (GeV) of the window minima: smallest, median, largest": null
+ },
+ "0110 (1,1,17/3)": {
+  "factors (N, k, sum T)": [
+   [
+    2,
+    1,
+    10
+   ],
+   [
+    2,
+    1,
+    13
+   ],
+   [
+    2,
+    2,
+    20
+   ],
+   [
+    2,
+    4,
+    38
+   ]
+  ],
+  "k/N": [
+   0.5,
+   0.5,
+   1.0,
+   2.0
+  ],
+  "draws": 300,
+  "with a local minimum of V at Re S > .06": 1,
+  "in the window": 0,
+  "in the wide window": 0,
+  "largest Re S of a minimum": 0.251,
+  "window minima with V > 0": 0,
+  "balance of two different terms in the window (10^6 draws)": 5.4e-05,
+  "draws where the two methods give the same list": 298,
+  "largest Re S of the ranges, thresholds 0 and +-3": [
+   2.348,
+   3.064
+  ],
+  "m_3/2 (GeV) of the window minima: smallest, median, largest": null
+ },
+ "control SU(6) x SU(7), level 1": {
+  "roots": [
+   0.718
+  ],
+  "minima": [
+   [
+    0.7179978618326166,
+    -3.1973566728361664e-10,
+    25138182855632.875
+   ]
+  ],
+  "formula for a flat Kahler potential": 0.7224350644710019
+ }
+}

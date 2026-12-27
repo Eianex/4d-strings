@@ -1,0 +1,103 @@
+@sim|raiz|family|A|M|Heterótica con espacio interno ordinario||16–17 dic|notes/core-32.md; notes/core-39.md; notes/core-64.md; PROGRESS.md
+Línea cerrada el 17 de diciembre por decisión del dueño: mucho barrido y ningún modelo completo.
+En estos modelos las seis dimensiones extra existen como un espacio plano plegado y el mismo giro actúa en los dos lados. Se quería unir con la regla 6A. Se encontraron modelos con tres familias, pero cada uno falla en las fuerzas, en las masas o en romper la gran unificación.
+
+@auditoria|sim|condition|S|M|Auditoría de filtros: qué descarte es experimento||17 dic|notes/core-64.md
+Los descartes de esta rama se apoyan en datos medidos, no en gustos.
+Se clasificaron los 17 filtros usados en cinco grupos y se repitieron los barridos sin los que eran solo suposiciones. Las conclusiones no cambiaron. Las reglas experimentales son seis; entre ellas, tres familias quirales, protón estable y ninguna partícula quiral extra.
+
+@z6icens|sim|class|A|C|6A con el giro Z6-I|1777 planos y 49 líneas; 17 tipos de grupo|16 dic|notes/core-16.md; notes/core-17.md; notes/core-22.md; R345-R347; R375-R377; R440-R445
+Da la primera familia neta salida de la regla del 4, pero no tres.
+Se recorrieron los puntos especiales del espacio de modelos. Varios son quirales, con grupos parecidos al de Pati–Salam (una unificación que trata al leptón como un cuarto color). El mejor deja una familia.
+
+@puntoB|z6icens|model|X|C|Punto B: sp(4) × su(4) × sp(6) × su(2)|576 encajes|16 dic|notes/core-17.md; notes/core-20.md; R375-R377; R420-R444
+Quiral y con vacío, pero ninguno de los 576 encajes da familias. Descartado por cálculo.
+Fue el primer vacío de la línea que conserva la quiralidad. Se probaron todas las formas de meter el Modelo Estándar dentro y en ninguna aparecen familias completas.
+
+@ps1|z6icens|model|A|C|Punto con su(4) de nivel 1: una familia||16 dic|notes/core-22.md; notes/core-25.md; R440-R445; R500-R501
+Se rompe hasta el Modelo Estándar con una sola familia; se necesitan tres.
+Los recuentos se corrigieron después, pero la conclusión siguió igual: una familia neta más piezas sueltas. Es una prueba de consistencia, no un candidato.
+
+@equil|sim|class|A|C|La forma equilibrada 1⁷2⁻⁵3⁻⁵6⁷|24 vacíos con 4 campos; 11 planos de 400 con 6|16–17 dic|notes/core-14.md; notes/core-24.md; notes/core-26.md; R430-R432; R460-R461; R480-R481; R520-R552
+Tiene color quiral y el ángulo débil casi encaja, pero no pasa de una familia o le cuesta k_Y ≈ 2,7.
+Es otra manera de repartir el giro en la parte izquierda, sin raíces comunes con 6A. Tiene un su(3) quiral y un doblete que puede ser de quarks. Se exploraron varios puntos.
+
+@puntoE7|equil|model|X|C|Punto E7: tres familias con k_Y ≈ 2,73|15 vacíos|16 dic|notes/core-28.md; notes/core-30.md; R520-R524; R550-R552; R600
+Descartado por cálculo: tres familias cuestan más hipercarga de la que admiten las fuerzas medidas.
+El mínimo exacto para tres familias es 97/48 ≈ 2,02. El presupuesto está entre 1,26 y 1,7.
+
+@trin3|equil|model|X|C|Punto D4 + E7 + E8 con tres su(3)||16 dic|PROGRESS.md; R560-R562
+No da familias de trinificación: el segundo su(3) aparece siempre del mismo lado. Descartado por cálculo.
+La trinificación usa tres SU(3) y cada familia toca dos de ellos en cadena. Aquí la cadena no se cierra y el número de familias es cero.
+
+@z6ii1|sim|class|X|M|Z6-II de nivel 1: censo completo|6 811 825 puntos; 83 clases con color; 830 lecturas nuevas|16–17 dic|notes/core-27.md; notes/core-32.md; notes/core-39.md; notes/core-45.md; R540-R542; R620-R622; R740-R742; R800-R802
+Descartado por cálculo en E8×E8: todo camino a tres familias con k_Y ≤ 1,7 es un SU(5) que no se puede romper.
+Se clasificaron los puntos por sus fuerzas. Cinco dan k_Y = 5/3 y todos usan el mismo mecanismo. Coincide con la regla demostrada de nivel 1.
+
+@c49|z6ii1|model|X|C|c49: dos familias con k_Y = 5/3|324 estados; 12 vacíos|16–17 dic|notes/core-29.md; notes/core-31.md; R592; R610-R611
+Dos familias y no da masa al quark top. Descartado por cálculo.
+Es un modelo de Pati–Salam con vacío estable a todos los órdenes. En sus 12 vacíos no hay ningún acoplo que dé masa a quarks o leptones.
+
+@c48|z6ii1|model|X|C|c48: tres familias inalcanzables||16–17 dic|notes/core-29.md; notes/core-31.md; R591; R610-R611
+Tiene el recuento de tres familias, pero ningún vacío llega a él. Descartado por cálculo.
+El candidato aparecía en la cuenta de cargas. Al buscar la forma de llegar desde el modelo completo se vio que no se puede.
+
+@su6uno|z6ii1|model|X|M|Los puntos con su(6) de nivel 1|5 puntos; 403 estados; 7776 desplazamientos|17 dic|notes/core-32.md; notes/core-36.md; notes/core-40.md; notes/astra-line24.md; R620-R622; R680-R694; R700-R712; R750-R752; R760-R763
+Las fuerzas salen a menos del 3 %, pero la gran unificación no se puede romper: SU(5) queda intacta. Descartado por demostración y cálculo.
+El color, la débil y la hipercarga caben en un su(6). El top tiene un acoplo exactamente igual a la fuerza. Pero ninguna deformación de orden 2 o 3 rompe SU(5), el Higgs pesa lo mismo que su compañero con color, y top y charm pesarían igual. Un quinto punto apareció más tarde con el mismo defecto.
+
+@e8e8int|sim|class|X|D|E8 × E8 con las dos E8 intercambiadas||17 dic|notes/core-44.md; R790-R793
+Descartado por demostración: el intercambio no puede actuar en un punto fijo del giro Z6-II.
+El intercambio daría fuerzas de nivel 2. El ajuste de energías lo prohíbe para toda rotación supersimétrica. Ya estaba en la bibliografía.
+
+@e8e86a|sim|class|X|C|E8 × E8 dentro de 6A|61 clases; 15 370 modelos; 592 bloques SU(5)|17 dic|PROGRESS.md; notes/core-63.md
+Hay 592 bloques SU(5) con tres familias, pero ninguno se rompe; con k_Y = 5/3 lo mejor son dos. Descartado por cálculo.
+A nivel 1 falta la partícula que rompe SU(5). La versión de nivel 2 es imposible en E8 × E8. Las lecturas «invertidas» siempre traen partículas raras.
+
+@e8esp|sim|class|X|C|Modelos con un E8 espectador|52 modelos de muestra; 6 líneas de Wilson|17 dic|notes/core-41.md; notes/core-43.md; R760-R764
+No dan tres familias ni con cargas encerradas por una fuerza oculta. Descartado por cálculo en la muestra.
+Se buscaba k_Y = 4/3 o 3/2, posibles si una fuerza oculta encierra las cargas fraccionarias como el color encierra a los quarks. Ningún modelo tiene la carga oculta que haría falta.
+
+@so32|sim|class|A|M|Spin(32)/Z2 de nivel 2|75 desplazamientos; 7379 modelos con número impar de familias|17 dic|notes/core-46.md; notes/core-50.md; R810-R812; R850-R855
+Da SU(5) de nivel 2 con tres familias limpias, pero sin un vacío bueno.
+Es la otra cuerda heterótica. Permite fuerzas de nivel 2 y, con ellas, la partícula que rompe SU(5). Los modelos con nombre están debajo.
+
+@afiu|so32|model|X|M|AFIU: SU(6) × SU(5) × SO(8)|740 pesos|17 dic|notes/core-46.md; notes/core-47.md; R811; R820-R822
+Descartado: deja un sexteto de color sin pareja y sin masa, que no existe en la naturaleza.
+Es un modelo publicado que se reprodujo exactamente. Sus cargas están bien, pero una partícula con seis colores quedaría ligera.
+
+@p47|so32|model|X|M|P47: SU(5) de nivel 2 con tres familias|160 variantes que son un solo modelo; 23 pares|17 dic|notes/core-47.md; notes/core-48.md; notes/core-51.md; notes/core-65.md; R823-R824; R830-R832; R840-R842; R860-R890; R910
+Fuerzas y cargas bien, pero una simetría oculta deja sin masa partículas que sobran y el top y el Higgs no caben juntos. Descartado en los vacíos calculados.
+Pasó cargas, top y unión de fuerzas (α_s = 0,110). Una simetría exacta hasta orden muy alto impide dar masa al adjunto. Con el Higgs del top ligero, top y charm pesarían igual. Además queda fuera de la forma 6A.
+
+@p47q|p47|condition|X|C|P47 sin supersimetría con un quark extra ligero||17 dic|notes/core-52.md; notes/core-53.md; R870-R883
+Haría falta un quark de 1,5 a 300 TeV y el modelo solo lo da con un ajuste de una parte en un millón o más.
+Sin partículas compañeras las fuerzas encajarían si un doblete de quarks nuevo fuera ligero. Los aceleradores excluyen masas por debajo de 1,5 TeV. Ninguna regla del modelo separa ese quark de sus hermanos pesados.
+
+@p50a|so32|model|A|C|P50a|23 campos encendidos|17 dic|notes/core-50.md; notes/core-55.md; notes/core-59.md; R850-R855; R900-R902
+Arregla los dos fallos de P47, pero cada uno en un vacío distinto.
+En un vacío los 11 pares sobrantes ganan masa; en otro está bien el top. No se encontró uno con las dos cosas. Con la regla de acoplos correcta sigue teniendo los acoplos principales.
+
+@p50b|so32|model|A|C|P50b||17 dic|notes/core-50.md; notes/core-55.md; R850-R855; R900
+Hermano de P50a con la misma situación; no se estudió tan a fondo.
+Sale del mismo barrido de estructuras con número impar de familias. Conserva los acoplos principales. No tiene un vacío completo conocido.
+
+@vstar|so32|class|X|C|V*: el único Spin(32)/Z2 que encaja en 6A|138 modelos y luego 296; como mucho 2 familias|17 dic|notes/core-56.md; notes/core-57.md; notes/core-61.md; notes/core-68.md; R910-R911; R960; R1030-R1037
+Descartado por cálculo: ninguno de sus modelos da más de dos familias.
+Era el puente entre la regla del 4 y los modelos con SU(5) de nivel 2. El recorrido terminó con 296 modelos. Con él se cerró toda la línea de espacios ordinarios.
+
+@v331|vstar|class|X|C|Vía 3-3-1 en V*|60 modelos|17 dic|notes/core-67.md; R1020-R1026
+Ninguna hipercarga da tres familias. Descartada por cálculo exacto.
+En los modelos 3-3-1 la fuerza débil es parte de una SU(3) y el número de familias queda atado al de colores. En los 60 modelos no hay ninguna carga adecuada.
+
+@vsu4|vstar|model|A|C|Color dentro de SU(4)|17 modelos con tres familias|17 dic|notes/core-67.md; R1020-R1026
+Tres familias exactas y top fuerte, pero k_Y = 14/3, cargas ±1/2 ligeras y fuera de 6A.
+Apareció en el mismo barrido. La proporción de fuerzas (sen²θ_W = 3/17) no encaja, y no cumple la condición que da D = 4.
+
+@nosusy1|sim|class|A|M|6A sin partículas compañeras: primeras pruebas|19 juegos de ángulos; 13 sin supersimetría|16 dic|notes/nosusy-angles.md; notes/nosusy-tachyon.md; notes/nosusy-unif.md; R360-R374; R398
+Hay un mundo estable a primera vista sin supersimetría, pero las fuerzas encajan peor.
+La supersimetría del espacio no se ha visto y el dueño pidió no exigirla. Añadir un signo al giro Z6-I y un desplazamiento de orden 12 da el primer 6A sin taquiones ni compañeras. No tiene familias del Modelo Estándar.
+
+@reglasH|sim|condition|S|M|La regla correcta de acoplamientos||17 dic|notes/core-58.md; notes/core-60.md
+Corrige dos versiones usadas antes: una era demasiado permisiva y la otra demasiado estricta.
+En una cuerda no todas las partículas pueden acoplarse: hay que conservar una carga en cada plano interno. Se leyó en tres artículos y se fijó la regla con sus excepciones. Los resultados que dependían de la vieja se revisaron.

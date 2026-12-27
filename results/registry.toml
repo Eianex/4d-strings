@@ -26035,7 +26035,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7383"]
-assumptions = ["F = 0 is NOT solved, and the generic count is against: 22 equations for 18 directions and 37 for 31", "no broken hidden root joins two vevs, so the root generators vanish too", "neither has an H_u of cubic rank 1 (R6525, R7173): the top would come from higher orders", "ranks are generic: no size of any mass", "one code, one author", "2026-12-25 (b): the full count is done in E16B8B00F3E2: the equations exceed the directions by at least one over all subsets (R7442); content 10 is undecided (R7446)"]
+assumptions = ["F = 0 is NOT solved, and the generic count is against: 22 equations for 18 directions and 37 for 31", "no broken hidden root joins two vevs, so the root generators vanish too", "neither has an H_u of cubic rank 1 (R6525, R7173): the top would come from higher orders", "ranks are generic: no size of any mass", "one code, one author", "2026-12-25 (b): the full count is done in E16B8B00F3E2: the equations exceed the directions by at least one over all subsets (R7442); content 10 is undecided (R7446)", "2026-12-27 (b): checked by reading for the eaten-pair error of R8113: its programs (plane_exchange_*) neither use zero_scan.py nor discount eaten pairs, so it is not affected"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7380_r7386_half_turns_of_one_plane", "agents/opus-5.5-high/scripts/plane_exchange_action.py", "agents/opus-5.5-high/scripts/plane_exchange_all.py", "agents/opus-5.5-high/scripts/plane_exchange_flat.py", "agents/opus-5.5-high/scripts/plane_exchange_test.py", "agents/opus-5.5-high/scripts/plane_exchange_vacuum.py", "agents/opus-5.5-high/data/plane_exchange.json", "agents/opus-5.5-high/reports/local-plane-exchange.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -26587,7 +26587,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7112"]
-assumptions = ["exact covectors, exact D = 0 for all hidden generators, one explicit product for every entry; the search is in floating point", "none is a candidate: see R7372; allowed is not present, and no size is computed", "not found in 60 s is not impossible", "the half-turn rule of R7381 is not used: contents of cases 5, 6, 12, 20 and 21 may lose entries", "the second list of wide-2 has no second engine; to repeat it other_torsions.py of an unfinished branch is needed", "one code, one author", "2026-12-25 (b): in E62FC0CF2572 this search discounted the eaten L pair twice and asked for rank 2 instead of 3 in that block (reports/local-e62f-set.md); not redone", "2026-12-27 (a): a second program reads 50 of the 72 stored sets and confirms them; the names of hidden components in the other 22 depend on the machine, 15 of them were made again and pass, 7 were not (R7893). F = 0 fails by counting on the 65 sets with all their vevs on (R7895)"]
+assumptions = ["exact covectors, exact D = 0 for all hidden generators, one explicit product for every entry; the search is in floating point", "none is a candidate: see R7372; allowed is not present, and no size is computed", "not found in 60 s is not impossible", "the half-turn rule of R7381 is not used: contents of cases 5, 6, 12, 20 and 21 may lose entries", "the second list of wide-2 has no second engine; to repeat it other_torsions.py of an unfinished branch is needed", "one code, one author", "2026-12-25 (b): in E62FC0CF2572 this search discounted the eaten L pair twice and asked for rank 2 instead of 3 in that block (reports/local-e62f-set.md); not redone", "2026-12-27 (a): a second program reads 50 of the 72 stored sets and confirms them; the names of hidden components in the other 22 depend on the machine, 15 of them were made again and pass, 7 were not (R7893). F = 0 fails by counting on the 65 sets with all their vevs on (R7895)", "2026-12-27 (b): TO BE READ AGAIN: zero_scan.py subtracts two eaten pairs for each broken vector R and its conjugate, and it is one (R8113). At least contents 52, 64 and 77 lose a mass or a rank, so the 72 are at most 69; the 7 contents never read again are unchecked. The program is not patched yet"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7370_r7374_protected_top_higgs_with_everything_massive", "agents/opus-5.5-high/scripts/zero_scan.py", "agents/opus-5.5-high/scripts/zero_scan_cache.py", "agents/opus-5.5-high/scripts/zero_scan_exact.py", "agents/opus-5.5-high/scripts/zero_scan_rules.py", "agents/opus-5.5-high/scripts/zero_scan_vacuum.py", "agents/opus-5.5-high/data/zero_scan.jsonl", "agents/opus-5.5-high/data/zero_scan_rules.jsonl", "agents/opus-5.5-high/data/zero_scan_sets.jsonl", "agents/opus-5.5-high/data/zero_scan_table.md", "agents/opus-5.5-high/data/zero_scan_vacuum.jsonl", "agents/opus-5.5-high/reports/local-zero-scan.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -26599,7 +26599,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7370"]
-assumptions = ["C4FEBEC13A70 and A3A0047BA838 lose one entry", "one code, one author"]
+assumptions = ["C4FEBEC13A70 and A3A0047BA838 lose one entry", "one code, one author", "2026-12-27 (b): it inherits the count of eaten pairs of R7370 (R8113): at least contents 52, 64 and 77 are no longer complete"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7370_r7374_protected_top_higgs_with_everything_massive", "agents/opus-5.5-high/scripts/zero_scan.py", "agents/opus-5.5-high/scripts/zero_scan_cache.py", "agents/opus-5.5-high/scripts/zero_scan_exact.py", "agents/opus-5.5-high/scripts/zero_scan_rules.py", "agents/opus-5.5-high/scripts/zero_scan_vacuum.py", "agents/opus-5.5-high/data/zero_scan.jsonl", "agents/opus-5.5-high/data/zero_scan_rules.jsonl", "agents/opus-5.5-high/data/zero_scan_sets.jsonl", "agents/opus-5.5-high/data/zero_scan_table.md", "agents/opus-5.5-high/data/zero_scan_vacuum.jsonl", "agents/opus-5.5-high/reports/local-zero-scan.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -26611,7 +26611,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7370"]
-assumptions = ["udd, QLd or LLe at zero or one vev in 69; the search asked for neither condition", "one code, one author", "2026-12-25 (b): an argument that takes every term of W as independent (generic coefficients, hence every term of W off) is not a bound where a non-abelian hidden symmetry relates the coefficients: in B565D9970A05 up to 1524 terms that are on cancel in groups (R7516). Whatever here rests on that argument is to be revisited with W written in hidden invariants", "2026-12-25: where this result relies on every term of W being off, such a count reaches vacua whose terms cancel only through the rotation rule R7460, which is refuted as written; it holds under the hypotheses of R7582 to R7584 (torus times SU(2) with singlets and doublets, or no Fayet-Iliopoulos term), which were not checked for this content"]
+assumptions = ["udd, QLd or LLe at zero or one vev in 69; the search asked for neither condition", "one code, one author", "2026-12-25 (b): an argument that takes every term of W as independent (generic coefficients, hence every term of W off) is not a bound where a non-abelian hidden symmetry relates the coefficients: in B565D9970A05 up to 1524 terms that are on cancel in groups (R7516). Whatever here rests on that argument is to be revisited with W written in hidden invariants", "2026-12-25: where this result relies on every term of W being off, such a count reaches vacua whose terms cancel only through the rotation rule R7460, which is refuted as written; it holds under the hypotheses of R7582 to R7584 (torus times SU(2) with singlets and doublets, or no Fayet-Iliopoulos term), which were not checked for this content", "2026-12-27 (b): the statement is on 72 sets, of which at least three are not complete with the right count of eaten pairs (R8113)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7370_r7374_protected_top_higgs_with_everything_massive", "agents/opus-5.5-high/scripts/zero_scan.py", "agents/opus-5.5-high/scripts/zero_scan_cache.py", "agents/opus-5.5-high/scripts/zero_scan_exact.py", "agents/opus-5.5-high/scripts/zero_scan_rules.py", "agents/opus-5.5-high/scripts/zero_scan_vacuum.py", "agents/opus-5.5-high/data/zero_scan.jsonl", "agents/opus-5.5-high/data/zero_scan_rules.jsonl", "agents/opus-5.5-high/data/zero_scan_sets.jsonl", "agents/opus-5.5-high/data/zero_scan_table.md", "agents/opus-5.5-high/data/zero_scan_vacuum.jsonl", "agents/opus-5.5-high/reports/local-zero-scan.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -26623,7 +26623,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7370"]
-assumptions = ["without asking for any proton symmetry: with one, several fail (R7204, R7221)", "one code, one author"]
+assumptions = ["without asking for any proton symmetry: with one, several fail (R7204, R7221)", "one code, one author", "2026-12-27 (b): built with zero_scan.py, which subtracts one eaten pair too many (R8113): not repeated for the contents with extra vectors"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7370_r7374_protected_top_higgs_with_everything_massive", "agents/opus-5.5-high/scripts/zero_scan.py", "agents/opus-5.5-high/scripts/zero_scan_cache.py", "agents/opus-5.5-high/scripts/zero_scan_exact.py", "agents/opus-5.5-high/scripts/zero_scan_rules.py", "agents/opus-5.5-high/scripts/zero_scan_vacuum.py", "agents/opus-5.5-high/data/zero_scan.jsonl", "agents/opus-5.5-high/data/zero_scan_rules.jsonl", "agents/opus-5.5-high/data/zero_scan_sets.jsonl", "agents/opus-5.5-high/data/zero_scan_table.md", "agents/opus-5.5-high/data/zero_scan_vacuum.jsonl", "agents/opus-5.5-high/reports/local-zero-scan.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -26635,7 +26635,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7370"]
-assumptions = ["blind test on wide-2: 34 of 42; the numerical rule tried got 30 of 69 and fails", "half of the repeated searches completed with another seed: the order between contents measures the search", "one code, one author"]
+assumptions = ["blind test on wide-2: 34 of 42; the numerical rule tried got 30 of 69 and fails", "half of the repeated searches completed with another seed: the order between contents measures the search", "one code, one author", "2026-12-27 (b): the counts 119 and 136 use the wrong number of eaten pairs (R8113): not repeated"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7370_r7374_protected_top_higgs_with_everything_massive", "agents/opus-5.5-high/scripts/zero_scan.py", "agents/opus-5.5-high/scripts/zero_scan_cache.py", "agents/opus-5.5-high/scripts/zero_scan_exact.py", "agents/opus-5.5-high/scripts/zero_scan_rules.py", "agents/opus-5.5-high/scripts/zero_scan_vacuum.py", "agents/opus-5.5-high/data/zero_scan.jsonl", "agents/opus-5.5-high/data/zero_scan_rules.jsonl", "agents/opus-5.5-high/data/zero_scan_sets.jsonl", "agents/opus-5.5-high/data/zero_scan_table.md", "agents/opus-5.5-high/data/zero_scan_vacuum.jsonl", "agents/opus-5.5-high/reports/local-zero-scan.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -32556,7 +32556,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R7871"]
-assumptions = ["mu vanishes by a holomorphic zero, not by a symmetry", "the 282 known exact zeros are imposed on F, not on masses and ranks", "the price: up rank 2, down 1, leptons 1 within eight vevs; the missing masses would need Kaehler or non-perturbative terms", "another support than the 32 vevs of R8041; no point solved", "general coefficients, not those of the string: no coefficient of W is used or drawn", "parities of order 2 and the published torsion of each content", "floating point except charges and covectors; one author, one code, unreviewed", "2026-12-27 (a): without a matter parity the light ranks 2, 3, 3 are reached with every pair allowed a mass (R7896); that set does not protect the proton and its F = 0 was not decided"]
+assumptions = ["mu vanishes by a holomorphic zero, not by a symmetry", "the 282 known exact zeros are imposed on F, not on masses and ranks", "the price: up rank 2, down 1, leptons 1 within eight vevs; the missing masses would need Kaehler or non-perturbative terms", "another support than the 32 vevs of R8041; no point solved", "general coefficients, not those of the string: no coefficient of W is used or drawn", "parities of order 2 and the published torsion of each content", "floating point except charges and covectors; one author, one code, unreviewed", "2026-12-27 (a): without a matter parity the light ranks 2, 3, 3 are reached with every pair allowed a mass (R7896); that set does not protect the proton and its F = 0 was not decided", "2026-12-27 (b): mu, which vanishes in W by a holomorphic zero and not by a symmetry, is allowed in K with two vevs (R8154); the light Yukawas that are missing are not, in practice (R8155)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7858_r8048_stored_data_of_integration_21", "agents/opus-5.5-high/scripts/parity_ceiling_sets.py", "agents/opus-5.5-high/scripts/parity_ceiling_rank.py", "agents/opus-5.5-high/reports/local-parity-ceiling.md", "agents/opus-5.5-high/data/parity_ceiling.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -32832,7 +32832,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R8030"]
-assumptions = ["the F equations are solvable only from degree 13 (checked at 13 and 14 for 31 vevs, at 13 for 30): cubics against terms of degree 13 ask for vevs of order one, median 0.4, where the series of W is not under control", "one random draw of the coefficients gives zeros with V = 1.3e-31 and 2.0e-35: a check of the count, not counted vacua (the rule asks V below 1e-50)", "uude is allowed at dimension 5 with no vev, and QdL is allowed (udd is not): the proton is not protected at dimension 5", "third up quark and third charged lepton not allowed by classes; forces not computed", "2 complex flat directions; exactly the Standard Model group", "17 of the 273 proton-protecting Z2 of the content were searched", "does not contradict R7901: there F = 0 term by term and masses with at most 8 vevs; here F = 0 by cancellation", "generic = for an open dense set of coefficients; existence, not a certified vacuum of the string: relations among the true coefficients are not tested", "one unknown coefficient per hidden invariant in F, D and the mass ranks; class counts and least numbers of vevs are bounds component by component", "one author, one code, unreviewed"]
+assumptions = ["the F equations are solvable only from degree 13 (checked at 13 and 14 for 31 vevs, at 13 for 30): cubics against terms of degree 13 ask for vevs of order one, median 0.4, where the series of W is not under control", "one random draw of the coefficients gives zeros with V = 1.3e-31 and 2.0e-35: a check of the count, not counted vacua (the rule asks V below 1e-50)", "uude is allowed at dimension 5 with no vev, and QdL is allowed (udd is not): the proton is not protected at dimension 5", "third up quark and third charged lepton not allowed by classes; forces not computed", "2 complex flat directions; exactly the Standard Model group", "17 of the 273 proton-protecting Z2 of the content were searched", "does not contradict R7901: there F = 0 term by term and masses with at most 8 vevs; here F = 0 by cancellation", "generic = for an open dense set of coefficients; existence, not a certified vacuum of the string: relations among the true coefficients are not tested", "one unknown coefficient per hidden invariant in F, D and the mass ranks; class counts and least numbers of vevs are bounds component by component", "one author, one code, unreviewed", "2026-12-27 (b): superseded as the best sets of M1 by the complete list: F = 0 is solvable from degree 6 and there is a set with the same matter from degree 7 (R8093, R8094). generic-count took the wrong exchange sign for two doublets of the hidden multiplet 39 (R8100): not repeated on these two sets. In the 31-vev set mu is allowed in K (R8154)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r8030_r8069_stored_data_of_integration_22", "agents/opus-5.5-high/scripts/generic_count_rank.py", "agents/opus-5.5-high/scripts/generic_count_score.py", "agents/opus-5.5-high/scripts/generic_count_far.py", "agents/opus-5.5-high/scripts/generic_count_point.py", "agents/opus-5.5-high/reports/generic-count.md", "agents/opus-5.5-high/data/generic_count_sets.json", "agents/opus-5.5-high/data/generic_count_M1.json", "agents/opus-5.5-high/data/generic_count_M1_point30.json", "agents/opus-5.5-high/data/generic_count_M1_point31.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -32856,7 +32856,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R8030"]
-assumptions = ["R characters of order three only; order nine not searched", "the complete lists of the other models are not finished: 17 of 273 Z2 in 551D40AD725A, 6 of 132 in C14C91A0588D, 55 of 532 in M10, 78 of 89 in M9; nothing solvable among the 25 sets of M9 (the best, 34 vevs, looked at to degree 12)", "generic = for an open dense set of coefficients; existence, not a certified vacuum of the string: relations among the true coefficients are not tested", "one unknown coefficient per hidden invariant in F, D and the mass ranks; class counts and least numbers of vevs are bounds component by component", "one author, one code, unreviewed"]
+assumptions = ["R characters of order three only; order nine not searched", "the complete lists of the other models are not finished: 17 of 273 Z2 in 551D40AD725A, 6 of 132 in C14C91A0588D, 55 of 532 in M10, 78 of 89 in M9; nothing solvable among the 25 sets of M9 (the best, 34 vevs, looked at to degree 12)", "generic = for an open dense set of coefficients; existence, not a certified vacuum of the string: relations among the true coefficients are not tested", "one unknown coefficient per hidden invariant in F, D and the mass ranks; class counts and least numbers of vevs are bounds component by component", "one author, one code, unreviewed", "2026-12-27 (b): the lists of M4 (132 of 132) and M1 (273 of 273, non-negative excess) are now in R8090 and R8093. generic-count took the wrong exchange sign in M1 and M4 (R8100); the list of M2 was not reported as affected"]
 evidence = ["tests/test_e6_three_three_one.py::test_r8030_r8069_stored_data_of_integration_22", "agents/opus-5.5-high/scripts/generic_count_protect.py", "agents/opus-5.5-high/scripts/generic_count_score.py", "agents/opus-5.5-high/reports/generic-count.md", "agents/opus-5.5-high/data/generic_count_M2.json", "agents/opus-5.5-high/data/generic_count_M9.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -32868,7 +32868,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R8030"]
-assumptions = ["a 37-vev set allows rank three in the three Yukawa matrices with one tuned Higgs, F solvable from degree 10, uude from 5 vevs; its weak triplet can get no mass", "generic = for an open dense set of coefficients; existence, not a certified vacuum of the string: relations among the true coefficients are not tested", "one unknown coefficient per hidden invariant in F, D and the mass ranks; class counts and least numbers of vevs are bounds component by component", "one author, one code, unreviewed"]
+assumptions = ["a 37-vev set allows rank three in the three Yukawa matrices with one tuned Higgs, F solvable from degree 10, uude from 5 vevs; its weak triplet can get no mass", "generic = for an open dense set of coefficients; existence, not a certified vacuum of the string: relations among the true coefficients are not tested", "one unknown coefficient per hidden invariant in F, D and the mass ranks; class counts and least numbers of vevs are bounds component by component", "one author, one code, unreviewed", "2026-12-27 (b): the massless d pair and mu are of another class, and the weak triplet of the 37-vev set of class 2w: K does not lift them (k-masses, R8150)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r8030_r8069_stored_data_of_integration_22", "agents/opus-5.5-high/scripts/generic_count_score.py", "agents/opus-5.5-high/scripts/generic_count_far.py", "agents/opus-5.5-high/scripts/generic_count_point.py", "agents/opus-5.5-high/reports/generic-count.md", "agents/opus-5.5-high/data/generic_count_sets.json", "agents/opus-5.5-high/data/generic_count_M10.json", "agents/opus-5.5-high/data/generic_count_M10_point30.json", "agents/opus-5.5-high/data/generic_count_M10_point37.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -32892,7 +32892,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-26"
 depends_on = []
-assumptions = ["M1 34 vevs: solvable at degrees 6 and 7, short of two conditions at 8 (none if the two degree-8 coefficients of R7977 are zero); M2 32 vevs: to 8, fails at 9, which agrees with R8048", "M4: degrees 7 to 10; M9 and M10 to 8 or 9", "generic = for an open dense set of coefficients; existence, not a certified vacuum of the string: relations among the true coefficients are not tested", "one unknown coefficient per hidden invariant in F, D and the mass ranks; class counts and least numbers of vevs are bounds component by component", "one author, one code, unreviewed"]
+assumptions = ["M1 34 vevs: solvable at degrees 6 and 7, short of two conditions at 8 (none if the two degree-8 coefficients of R7977 are zero); M2 32 vevs: to 8, fails at 9, which agrees with R8048", "M4: degrees 7 to 10; M9 and M10 to 8 or 9", "generic = for an open dense set of coefficients; existence, not a certified vacuum of the string: relations among the true coefficients are not tested", "one unknown coefficient per hidden invariant in F, D and the mass ranks; class counts and least numbers of vevs are bounds component by component", "one author, one code, unreviewed", "2026-12-27 (b): generic-count took the wrong exchange sign (R8100) for the hidden multiplets 39 of M1 and 67 and 73 of M4: the lines of those two models were not repeated"]
 evidence = ["agents/opus-5.5-high/scripts/generic_count_matter.py", "agents/opus-5.5-high/scripts/generic_count_points.py", "agents/opus-5.5-high/scripts/generic_count_rank.py", "agents/opus-5.5-high/reports/generic-count.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -32916,7 +32916,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R8030"]
-assumptions = ["the lowest degree of the list; 7 flat directions by the count", "down quarks and charged leptons get no mass from W; one e pair stays massless", "QdL, LLe, QQQL and uude forbidden to every degree, udd allowed", "one draw gives V = 3.4e-34: a check of the count, not a counted vacuum", "6 of 132 Z2 searched and 10 sets scored", "the 859 zeros of R7636 are on other sets", "generic = for an open dense set of coefficients; existence, not a certified vacuum of the string: relations among the true coefficients are not tested", "one unknown coefficient per hidden invariant in F, D and the mass ranks; class counts and least numbers of vevs are bounds component by component", "one author, one code, unreviewed"]
+assumptions = ["the lowest degree of the list; 7 flat directions by the count", "down quarks and charged leptons get no mass from W; one e pair stays massless", "QdL, LLe, QQQL and uude forbidden to every degree, udd allowed", "one draw gives V = 3.4e-34: a check of the count, not a counted vacuum", "6 of 132 Z2 searched and 10 sets scored", "the 859 zeros of R7636 are on other sets", "generic = for an open dense set of coefficients; existence, not a certified vacuum of the string: relations among the true coefficients are not tested", "one unknown coefficient per hidden invariant in F, D and the mass ranks; class counts and least numbers of vevs are bounds component by component", "one author, one code, unreviewed", "2026-12-27 (b): 6 of 132 Z2 were searched here; the complete list is R8090 and its lowest degree is 5. generic-count took the wrong exchange sign for the hidden multiplets 67 and 73 (R8100): not repeated on this set. Its mu and its massless e pair are of another class: only a light neutral field switched on would give them a mass (k-masses)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r8030_r8069_stored_data_of_integration_22", "agents/opus-5.5-high/scripts/generic_count_score.py", "agents/opus-5.5-high/scripts/generic_count_far.py", "agents/opus-5.5-high/scripts/generic_count_point.py", "agents/opus-5.5-high/reports/generic-count.md", "agents/opus-5.5-high/data/generic_count_sets.json", "agents/opus-5.5-high/data/generic_count_M4.json", "agents/opus-5.5-high/data/generic_count_M4_point49.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -32952,7 +32952,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R8050", "R8017"]
-assumptions = ["the lattice argument (neither W nor W minus a neutral charge lies in the lattice of the set) is exact; the D = 0 point is numerical, 1.6e-60", "perturbative in the string; nothing is said about non-perturbative effects", "massless to every degree: 3 e pairs, 5 doublet pairs besides the Higgs, 2 d pairs, one (1,2)_0 pair and six singlets of charge 1/2; up and charm too", "it does not give the forces (R8056)", "not our universe as it stands", "T1 = A3^8 #8 at k_Y = 8/3, T2 = A3^8 #8 with another shift at 11/3 (R1 and R2 in t0-top.md)", "one author, one code, unreviewed"]
+assumptions = ["the lattice argument (neither W nor W minus a neutral charge lies in the lattice of the set) is exact; the D = 0 point is numerical, 1.6e-60", "perturbative in the string; nothing is said about non-perturbative effects", "massless to every degree: 3 e pairs, 5 doublet pairs besides the Higgs, 2 d pairs, one (1,2)_0 pair and six singlets of charge 1/2; up and charm too", "it does not give the forces (R8056)", "not our universe as it stands", "T1 = A3^8 #8 at k_Y = 8/3, T2 = A3^8 #8 with another shift at 11/3 (R1 and R2 in t0-top.md)", "one author, one code, unreviewed", "2026-12-27 (b): from supersymmetry breaking, 2 of the 6 half-charged pairs, the (1,2)_0 pair, 1 d, 1 e and every doublet pair can get a K mass; 4 half-charged, 1 d and 2 e pairs only if neutral fields that are off here are switched on, which is another point. With its extras at 3 TeV hypercharge diverges near 2e13 GeV (R8152, R8159)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r8030_r8069_stored_data_of_integration_22", "agents/opus-5.5-high/scripts/t2_vacuum_scan.py", "agents/opus-5.5-high/scripts/t2_vacuum_point.py", "agents/opus-5.5-high/scripts/t2_vacuum_couplings.py", "agents/opus-5.5-high/reports/t2-vacuum.md", "agents/opus-5.5-high/data/t2_vacuum_sets.json", "agents/opus-5.5-high/data/t2_vacuum_points.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -33024,7 +33024,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R8050"]
-assumptions = ["105 of 105 pairings in T2 and 720 of 720 in T1", "stated for these two models only", "ways out: a hidden group that confines the half charges, or a mass from supersymmetry breaking", "T1 = A3^8 #8 at k_Y = 8/3, T2 = A3^8 #8 with another shift at 11/3 (R1 and R2 in t0-top.md)", "one author, one code, unreviewed", "2026-12-27 (a): one-line reason and the rule for T3 in R8072"]
+assumptions = ["105 of 105 pairings in T2 and 720 of 720 in T1", "stated for these two models only", "ways out: a hidden group that confines the half charges, or a mass from supersymmetry breaking", "T1 = A3^8 #8 at k_Y = 8/3, T2 = A3^8 #8 with another shift at 11/3 (R1 and R2 in t0-top.md)", "one author, one code, unreviewed", "2026-12-27 (a): one-line reason and the rule for T3 in R8072", "2026-12-27 (b): the way out through supersymmetry breaking is studied in R8150 to R8152"]
 evidence = ["agents/opus-5.5-high/scripts/t2_vacuum_scan.py", "agents/opus-5.5-high/scripts/t2_vacuum.py", "agents/opus-5.5-high/reports/t2-vacuum.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -33149,14 +33149,14 @@ evidence = ["agents/opus-5.5-high/scripts/goldstone_review.py", "agents/opus-5.5
 
 [[result]]
 id = "R7893"
-title = "In 65 A2^3 contents a second program confirms a D-flat set with the top H_u free of mu at every order, every extra pair allowed a mass and Yukawa ranks 3, 3, 3: no general no-go; 50 are stored sets of R7370 and 15 were made again"
+title = "In 62 A2^3 contents a second program confirms a D-flat set with the top H_u free of mu at every order, every extra pair allowed a mass and Yukawa ranks 3, 3, 3: no general no-go; 48 are stored sets of R7370 and 14 were made again"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
 state = "active"
 date = "2026-12-27"
 depends_on = ["R7370"]
-assumptions = ["\"massive\" and \"rank\" mean that a product of vevs is allowed entry by entry by charges, torsion and right momentum: upper bounds, not one coefficient per hidden invariant", "exact integers and fractions; both programs share the field list", "22 stored sets cannot be read here because the names of hidden components depend on the machine; 7 of them came out incomplete when made again", "rule N, hidden invariants and the exact zeros were not imposed; no F = 0", "one author, unreviewed"]
+assumptions = ["\"massive\" and \"rank\" mean that a product of vevs is allowed entry by entry by charges, torsion and right momentum: upper bounds, not one coefficient per hidden invariant", "exact integers and fractions; both programs share the field list", "22 stored sets cannot be read here because the names of hidden components depend on the machine; 7 of them came out incomplete when made again", "rule N, hidden invariants and the exact zeros were not imposed; no F = 0", "one author, unreviewed", "2026-12-27 (b): title corrected, it said 65 contents: these programs subtracted two eaten pairs for each broken vector R and its conjugate, and it is one (R8113). Counted again, contents 52 and 64 lack one L-H_u mass and 77 one charged-lepton rank; 48 stored sets and 14 made again stay complete. The conclusion, no general no-go, stands"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7893_r8109_stored_data_of_integration_23", "agents/opus-5.5-high/scripts/mu_nogo_certificates.py", "agents/opus-5.5-high/scripts/mu_nogo_f_count.py", "agents/opus-5.5-high/scripts/mu_nogo_neutral_sum.py", "agents/opus-5.5-high/data/mu_nogo_third.json", "agents/opus-5.5-high/reports/local-mu-nogo.md", "agents/opus-5.5-high/data/mu_nogo_sets_redone.jsonl", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -33180,7 +33180,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-27"
 depends_on = ["R7893", "R7894"]
-assumptions = ["a statement on those sets with every vev on: smaller subsets have fewer equations and exact zeros can remove terms", "an allowed product whose hidden invariant vanishes would lower the count", "one author, unreviewed"]
+assumptions = ["a statement on those sets with every vev on: smaller subsets have fewer equations and exact zeros can remove terms", "an allowed product whose hidden invariant vanishes would lower the count", "one author, unreviewed", "2026-12-27 (b): three of the 65 sets (contents 52, 64 and 77) are no longer complete (R8113); the count of F on those sets with every vev on is unchanged. Walking with that count inside, the best complete sets are short by 3 (R8112)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7893_r8109_stored_data_of_integration_23", "agents/opus-5.5-high/scripts/mu_nogo_certificates.py", "agents/opus-5.5-high/scripts/mu_nogo_f_count.py", "agents/opus-5.5-high/scripts/mu_nogo_neutral_sum.py", "agents/opus-5.5-high/data/mu_nogo_third.json", "agents/opus-5.5-high/reports/local-mu-nogo.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -33192,7 +33192,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-27"
 depends_on = []
-assumptions = ["\"massive\" and \"rank\" mean that a product of vevs is allowed entry by entry by charges, torsion and right momentum: upper bounds, not one coefficient per hidden invariant", "search without success, not an exclusion", "no protection of the proton; the bound on F does not decide", "one author, unreviewed"]
+assumptions = ["\"massive\" and \"rank\" mean that a product of vevs is allowed entry by entry by charges, torsion and right momentum: upper bounds, not one coefficient per hidden invariant", "search without success, not an exclusion", "no protection of the proton; the bound on F does not decide", "one author, unreviewed", "2026-12-27 (b): searched with the eaten-pair count of zero_scan.py (R8113); not read again, and it was not checked whether this content has eaten pairs"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7893_r8109_stored_data_of_integration_23", "agents/opus-5.5-high/scripts/mu_nogo_certificates.py", "agents/opus-5.5-high/scripts/mu_nogo_f_count.py", "agents/opus-5.5-high/scripts/mu_nogo_neutral_sum.py", "agents/opus-5.5-high/data/mu_nogo_third.json", "agents/opus-5.5-high/reports/local-mu-nogo.md", "agents/opus-5.5-high/data/mu_nogo_third_sets.jsonl", "agents/opus-5.5-high/scripts/mu_nogo_cuts3.py", "agents/opus-5.5-high/scripts/mu_nogo_lns.py", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -33252,7 +33252,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R8070"]
-assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0 (R3 in t0-top.md)", "T3: singlets plus (1,2)_0 pairs, or singlets plus triplets (3,1)_1/6, generate W; T2: the (1,2)_0 pairs alone; T1: singlets plus twice the doublets", "explains the pairings counted in R8058", "ways out: confinement by a hidden group, masses from supersymmetry breaking, or a vacuum without such protection", "one author, unreviewed"]
+assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0 (R3 in t0-top.md)", "T3: singlets plus (1,2)_0 pairs, or singlets plus triplets (3,1)_1/6, generate W; T2: the (1,2)_0 pairs alone; T1: singlets plus twice the doublets", "explains the pairings counted in R8058", "ways out: confinement by a hidden group, masses from supersymmetry breaking, or a vacuum without such protection", "one author, unreviewed", "2026-12-27 (b): the ways out: confinement is closed in T3 (R8125); a mass from supersymmetry breaking fails in the six certified vacua and at A, but 281 listed sets allow it for every pair, none solved (R8152, R8156)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7893_r8109_stored_data_of_integration_23", "agents/opus-5.5-high/scripts/t3_vacuum_rule.py", "agents/opus-5.5-high/scripts/t3_vacuum_test.py", "agents/opus-5.5-high/reports/t3-vacuum.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -33264,7 +33264,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R8070"]
-assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0 (R3 in t0-top.md)", "V = 5e-113 with the cubic part; the higher terms move it without removing it at small vevs (implicit function theorem); it needs five cubic coefficients different from zero", "transversality is a rank in double precision, not an interval proof", "price: every half-charged pair (24 singlet, 8 (1,2)_0, 8 triplet), 5 d and 2 doublet pairs beyond the Higgs stay massless in W; one up quark, no down quark and one lepton can weigh; the forces fail", "tree level and loops; non-perturbative effects of the unbroken SU(5) not included", "about 230 of 597 types of set covered: X is the only one found with no U(1) felt by quarks and leptons", "one author, unreviewed"]
+assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0 (R3 in t0-top.md)", "V = 5e-113 with the cubic part; the higher terms move it without removing it at small vevs (implicit function theorem); it needs five cubic coefficients different from zero", "transversality is a rank in double precision, not an interval proof", "price: every half-charged pair (24 singlet, 8 (1,2)_0, 8 triplet), 5 d and 2 doublet pairs beyond the Higgs stay massless in W; one up quark, no down quark and one lepton can weigh; the forces fail", "tree level and loops; non-perturbative effects of the unbroken SU(5) not included", "about 230 of 597 types of set covered: X is the only one found with no U(1) felt by quarks and leptons", "one author, unreviewed", "2026-12-27 (b): no longer the only one: P34, P36, P44, P29 and P53 are also certified and carry less light matter (R8121)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7893_r8109_stored_data_of_integration_23", "agents/opus-5.5-high/scripts/t3_vacuum_exact.py", "agents/opus-5.5-high/scripts/t3_vacuum_test.py", "agents/opus-5.5-high/reports/t3-vacuum.md", "agents/opus-5.5-high/data/t3_vacuum_table.json.gz", "agents/opus-5.5-high/data/t3_vacuum_points.json", "agents/opus-5.5-high/data/t3_vacuum_sets.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -33276,19 +33276,19 @@ status = "numerical"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R8070"]
-assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0 (R3 in t0-top.md)", "all 3^16 characters; D = 0 in the scans uses only the U(1)s, the non-abelian ones were checked at the named points and representatives", "a gauge Z3 was not scanned", "one author, unreviewed"]
+assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0 (R3 in t0-top.md)", "all 3^16 characters; D = 0 in the scans uses only the U(1)s, the non-abelian ones were checked at the named points and representatives", "a gauge Z3 was not scanned", "one author, unreviewed", "2026-12-27 (b): true when no F source at all is asked for; asking only for as many flat directions as conditions, thousands of order-three symmetries pass (R8120)"]
 evidence = ["agents/opus-5.5-high/scripts/t3_vacuum_two.py", "agents/opus-5.5-high/scripts/t3_vacuum_split.py", "agents/opus-5.5-high/scripts/t3_vacuum_scan.c", "agents/opus-5.5-high/scripts/t3_vacuum_test.py", "agents/opus-5.5-high/reports/t3-vacuum.md", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R8075"
-title = "T3 has a D-flat point (A, 40 fields) with three families, one Higgs pair without mu, one (1,2)_0 pair and one (3,1)_1/6 pair, with F = 0 through degree twelve for any coefficients; higher degrees open"
+title = "T3 has a D-flat point (A, 40 fields) with three families, one Higgs pair without mu, one (1,2)_0 pair and one (3,1)_1/6 pair, with F = 0 through degree twelve for any coefficients; allowed terms of degree thirteen break it"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R8070"]
-assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0 (R3 in t0-top.md)", "NOT an exact vacuum: 37 F conditions against 37 flat directions; if degree 13 is not solved there is none", "group SM x SU(2) x SU(3), the SU(2) felt by neutral fields only", "many extra pairs get mass only at high degree (d at 9, triplets at 9), so they would be light with vevs of a tenth", "one author, unreviewed"]
+assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0 (R3 in t0-top.md)", "NOT an exact vacuum: 37 F conditions against 37 flat directions; if degree 13 is not solved there is none", "group SM x SU(2) x SU(3), the SU(2) felt by neutral fields only", "many extra pairs get mass only at high degree (d at 9, triplets at 9), so they would be light with vevs of a tenth", "one author, unreviewed", "2026-12-27 (b): title corrected: F = 0 is broken at degree thirteen by four allowed terms whose coefficients are not computed; 38 directions against 38 conditions, so generically no vacuum with small vevs lies near A (R8124). Its two extra pairs have class 2w and get no mass from K (R8151)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7893_r8109_stored_data_of_integration_23", "agents/opus-5.5-high/scripts/t3_vacuum_cone.py", "agents/opus-5.5-high/scripts/t3_vacuum_degrees.py", "agents/opus-5.5-high/scripts/t3_vacuum_test.py", "agents/opus-5.5-high/reports/t3-vacuum.md", "agents/opus-5.5-high/data/t3_vacuum_table.json.gz", "agents/opus-5.5-high/data/t3_vacuum_points.json", "agents/opus-5.5-high/data/t3_vacuum_sets.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -33300,7 +33300,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R8075"]
-assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0 (R3 in t0-top.md)", "seen in 82 of 82 classes and at the points X and B; no general proof", "at A Q d^c L would give neutrino masses about a thousand times too large in amplitude unless its mixing is about 1e-3 (heuristic, one loop)", "QQQL is allowed at A without a computed size; dimension 6 not computed; at X Q d^c L and QQQL vanish too", "one author, unreviewed"]
+assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0 (R3 in t0-top.md)", "seen in 82 of 82 classes and at the points X and B; no general proof", "at A Q d^c L would give neutrino masses about a thousand times too large in amplitude unless its mixing is about 1e-3 (heuristic, one loop)", "QQQL is allowed at A without a computed size; dimension 6 not computed; at X Q d^c L and QQQL vanish too", "one author, unreviewed", "2026-12-27 (b): vacuum P53 of T3 does forbid QdL, with another content (R8126)"]
 evidence = ["agents/opus-5.5-high/scripts/t3_vacuum_physics.py", "agents/opus-5.5-high/scripts/t3_vacuum_test.py", "agents/opus-5.5-high/reports/t3-vacuum.md", "agents/opus-5.5-high/data/t3_vacuum_table.json.gz", "agents/opus-5.5-high/data/t3_vacuum_points.json", "agents/opus-5.5-high/data/t3_vacuum_sets.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -33312,7 +33312,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R8075"]
-assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0 (R3 in t0-top.md)", "0.84 to 0.88 for partners between 1 and 10 TeV; 6.7 in T1 and 8.6 in T2 with their minimal content (R8056)", "one common chosen mass does not help (0.85); two would be a fit", "it assumes that everything else is heavy at the string scale, which A does not guarantee", "no string thresholds, no two loops", "run again while integrating: same numbers", "one author, unreviewed"]
+assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0 (R3 in t0-top.md)", "0.84 to 0.88 for partners between 1 and 10 TeV; 6.7 in T1 and 8.6 in T2 with their minimal content (R8056)", "one common chosen mass does not help (0.85); two would be a fit", "it assumes that everything else is heavy at the string scale, which A does not guarantee", "no string thresholds, no two loops", "run again while integrating: same numbers", "one author, unreviewed", "2026-12-27 (b): 1.08 at two loops (R8127), and the point is no longer expected to be a vacuum (R8124)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7893_r8109_stored_data_of_integration_23", "agents/opus-5.5-high/scripts/t3_vacuum_forces.py", "agents/opus-5.5-high/scripts/t3_vacuum_test.py", "agents/opus-5.5-high/reports/t3-vacuum.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -33336,7 +33336,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-26"
 depends_on = ["R8071", "R8073", "R8075", "R8076", "R8077"]
-assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0 (R3 in t0-top.md)", "chosen: lattice, plane, shift, hypercharge and the set of fields", "the two points are different: what X guarantees, A does not, and the small content belongs to A", "both keep fractionally charged matter", "one author, unreviewed"]
+assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0 (R3 in t0-top.md)", "chosen: lattice, plane, shift, hypercharge and the set of fields", "the two points are different: what X guarantees, A does not, and the small content belongs to A", "both keep fractionally charged matter", "one author, unreviewed", "2026-12-27 (b): the checks of the certified vacuum P34 are in R8129; at A the forces miss by 1.08 at two loops (R8127) and F = 0 breaks at degree thirteen (R8124)"]
 evidence = ["agents/opus-5.5-high/scripts/t3_vacuum_test.py", "agents/opus-5.5-high/reports/t3-vacuum.md", "agents/opus-5.5-high/data/t3_vacuum_table.json.gz", "agents/opus-5.5-high/data/t3_vacuum_points.json", "agents/opus-5.5-high/data/t3_vacuum_sets.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -33578,3 +33578,411 @@ date = "2026-12-27"
 depends_on = ["R8107", "R8108"]
 assumptions = ["read at four zeros (two drawn, two chosen); down needs six vevs", "one coefficient per hidden invariant; exact zeros above degree 4 not imposed on the matter tables; the symmetry of the charged broken vector not imposed", "mu is one tuned number for a light Higgs; parity, mu = 0 to six vevs and three light families hold for any higher coefficients, the ranks for generic ones, every value depends on the draw", "no comparison with measured masses or forces", "one author, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7893_r8109_stored_data_of_integration_23", "agents/opus-5.5-high/scripts/m12_vacuum.py", "agents/opus-5.5-high/data/sign_fix.json.gz", "agents/opus-5.5-high/reports/sign-fix.md", "agents/opus-5.5-high/scripts/m12_matter.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8090"
+title = "Complete list for C14C91A0588D (M4) of R-symmetric vev sets inside its 132 proton-protecting Z2 with at most one extra pair forbidden: 543 pass every hidden D-term, 71 have F = 0 solvable for generic coefficients by degree 8, the lowest at degree 5"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8030", "R8038"]
+assumptions = ["R characters of order three and protecting Z2 only; sets with excess of -8 or more kept, 57087", "up to hidden Weyl reflections", "9 of the 71 have no massless extra pair, exactly one protected Higgs pair and a cubic top (masses to six vevs)", "generic coefficients: existence, not a vacuum", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8090_r8159_stored_data_of_integration_24", "agents/opus-5.5-high/scripts/m1_m4_lists.py", "agents/opus-5.5-high/scripts/m1_m4_score.py", "agents/opus-5.5-high/data/m1_m4_lists_M4.json", "agents/opus-5.5-high/reports/m1-m4-lists.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8091"
+title = "C14C91A0588D (M4) has a 32-vev set with W = 0 to every degree and a zero of F and D (V below 1e-130) from degree 8 with exact cubic and quartic terms, one protected Higgs pair, all extra pairs massive and up and down rank three; the series of W is not under control there"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8090"]
+assumptions = ["NOT a vacuum of the string: a zero of W cut at a finite degree; coefficients of degree 3 and 4 exact, from degree 5 one random number per hidden invariant with the known exact zeros imposed", "the sum of the moduli of the terms of F grows with the degree: 0.34 at degree 3, 1.96 at degree 9", "the zero survives degrees 9 and 10 with three other draws, but some vevs move by a factor 2 to 5", "six real flat directions, largest vev 0.50, no hidden group left", "mu has class 2w in this set: neither W nor K gives it (R8153), so the set is put aside unless one of the ways out of R8150 applies; the model is not", "Yukawa sizes are not reproduced: up 1.96, 0.13, 0.09", "one d pair gets its mass only from ten vevs (2e-4)", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8090_r8159_stored_data_of_integration_24", "agents/opus-5.5-high/scripts/m1_m4_vacuum.py", "agents/opus-5.5-high/scripts/m1_m4_physics.py", "agents/opus-5.5-high/scripts/m1_m4_control.py", "agents/opus-5.5-high/scripts/m1_m4_test.py", "agents/opus-5.5-high/data/m1_m4_vacuum_M4_32.json", "agents/opus-5.5-high/reports/m1-m4-lists.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8092"
+title = "On the 32-vev set of C14C91A0588D (M4) one charged lepton gets no mass from W at any degree"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8091"]
+assumptions = ["by classes, so no coefficient changes it", "K would give at most about 1e-14 (R8155)", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/m1_m4_detail.py", "agents/opus-5.5-high/reports/m1-m4-lists.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8093"
+title = "List for 551D40AD725A (M1) of R-symmetric sets inside its 273 proton-protecting Z2 with no extra pair forbidden and non-negative excess: 107 have F = 0 solvable by degree 8 with every hidden D-term zero, the lowest at degree 6"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8030", "R8031"]
+assumptions = ["R characters of order three and protecting Z2 only", "8848 sets of negative excess were not counted again with positive powers: the list is complete only for non-negative excess", "masses and Yukawas read in the 49 sets solvable at degree 6 or 7; the 58 of degree 8 not looked at", "generic coefficients: existence, not a vacuum", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8090_r8159_stored_data_of_integration_24", "agents/opus-5.5-high/scripts/m1_m4_lists.py", "agents/opus-5.5-high/scripts/m1_m4_score.py", "agents/opus-5.5-high/data/m1_m4_lists_M1.json", "agents/opus-5.5-high/reports/m1-m4-lists.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8094"
+title = "551D40AD725A (M1) has a 37-vev set with a zero of F and D (V below 1e-110) from degree 7, one protected Higgs pair, all extra pairs massive, and top, bottom and one charged lepton coupled; QdL, LLe and udd never appear, uude does"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8093"]
+assumptions = ["NOT a vacuum of the string: a zero of W cut at a finite degree; coefficients of degree 3 and 4 exact, from degree 5 one random number per hidden invariant with the known exact zeros imposed", "\"never\" is by charges and holds at every perturbative degree; \"from n vevs\" is a lower bound", "the series of W is not under control: the terms of F add up to 0.26 at degree 3 and 0.20 at degree 9, without falling", "the zero survives degrees 8 and 9; some vevs move by a factor 2 to 5, up to 54 in one draw", "eight real flat directions, largest vev 0.58, no hidden group left", "Yukawa ranks 1, 1, 1 with up to five vevs, not looked at beyond; bottom comes out larger than top", "uude from two vevs and QQQL from four: proton at dimension five allowed, not computed", "mu is allowed in K with three vevs (R8154)", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8090_r8159_stored_data_of_integration_24", "agents/opus-5.5-high/scripts/m1_m4_vacuum.py", "agents/opus-5.5-high/scripts/m1_m4_physics.py", "agents/opus-5.5-high/scripts/m1_m4_control.py", "agents/opus-5.5-high/scripts/m1_m4_test.py", "agents/opus-5.5-high/data/m1_m4_vacuum_M1_37.json", "agents/opus-5.5-high/reports/m1-m4-lists.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8095"
+title = "Of the 1325 listed sets of 551D40AD725A (M1) with non-negative excess 23 forbid uude to every degree and none forbids uude and QQQL together"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8093"]
+assumptions = ["\"never\" is by charges and holds at every perturbative degree; \"from n vevs\" is a lower bound", "18 of the 23 have every hidden D-term zero; one is solvable from degree 9 and five from degree 10; in those six QdL, LLe, udd and LHu never appear either", "says nothing about the sets of negative excess", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/m1_m4_lists.py", "agents/opus-5.5-high/data/m1_m4_lists_M1.json", "agents/opus-5.5-high/reports/m1-m4-lists.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8096"
+title = "551D40AD725A (M1) has a 35-vev set that forbids QdL, LLe, udd, LHu and uude to every degree, with a zero of F and D from degree 9, but its up and down Yukawas have rank at most one at any degree"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8095"]
+assumptions = ["NOT a vacuum of the string: a zero of W cut at a finite degree; coefficients of degree 3 and 4 exact, from degree 5 one random number per hidden invariant with the known exact zeros imposed", "the ranks and the forbidden terms are by classes and hold for any coefficients", "the terms of F fall from 0.17 to 0.008 at degree 11: better control, no guarantee; ten real flat directions, largest vev 0.41", "a second doublet pair gets its mass only from ten vevs, and then the charged leptons have none from W", "mu has class 2w: neither W nor K gives it (R8153), so the set is put aside; two other 35-vev and 40-vev sets have mu in K (R8157)", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8090_r8159_stored_data_of_integration_24", "agents/opus-5.5-high/scripts/m1_m4_vacuum.py", "agents/opus-5.5-high/scripts/m1_m4_detail.py", "agents/opus-5.5-high/scripts/m1_m4_test.py", "agents/opus-5.5-high/data/m1_m4_vacuum_M1_35.json", "agents/opus-5.5-high/reports/m1-m4-lists.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8097"
+title = "Exact zeros of the coefficients remove the generic solution at its first degree on the 33 and 38-vev sets of C14C91A0588D (M4), and raise the largest vev on the 37-vev set of 551D40AD725A (M1) from 0.33 to 0.58"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8090", "R8094"]
+assumptions = ["the search for zeros is cut at five seconds each and does not cover four or more twist fields: there may be more", "a 33-vev set of M1 from generic-count also has one condition too many at degree 9 with the zeros", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/m1_m4_vacuum.py", "agents/opus-5.5-high/scripts/m1_m4_control.py", "agents/opus-5.5-high/reports/m1-m4-lists.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8110"
+title = "Content 52 has a set of 52 vevs with the top H_u free of mu at every order, Yukawa ranks 3, 3, 3 and F = 0 solvable from degree 6 with two flat directions, but one e pair and one L-H_u pair stay massless"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8113"]
+assumptions = ["general coefficients, one per hidden invariant; not those of the string", "it breaks the seven U(1)s; the content has no non-abelian hidden group, so only the Standard Model stays", "no matter parity: udd, QdL and LLe are allowed at the cubic order or with one vev, counted on all components, heavy ones included; proton lifetime not computed", "rank test at degrees 5 to 8; the two missing masses are absent at degrees 7 and 8 and in the count at every order", "two other sets have the e pair complete but one F condition is fed by a single product", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8090_r8159_stored_data_of_integration_24", "agents/opus-5.5-high/scripts/protected_f.py", "agents/opus-5.5-high/scripts/protected_f_rank.py", "agents/opus-5.5-high/scripts/protected_f_scan.py", "agents/opus-5.5-high/scripts/protected_f_lns.py", "agents/opus-5.5-high/scripts/protected_f_test.py", "agents/opus-5.5-high/data/protected_f.json", "agents/opus-5.5-high/reports/protected-f.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8111"
+title = "Explicit zero of F and D on that set of content 52 at degree 6, V = 4.5e-143, only the Standard Model left; one draw of the coefficients, not a certified string vacuum"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8110"]
+assumptions = ["ONE draw of the coefficients (seed 1): it shows that the system has a solution, nothing about the true coefficients", "W cut at degree 6; vevs between 3.9e-4 and 0.55, median 0.044", "nothing measured is reproduced, only existence and ranks", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8090_r8159_stored_data_of_integration_24", "agents/opus-5.5-high/scripts/protected_f_zero.py", "agents/opus-5.5-high/scripts/protected_f_test.py", "agents/opus-5.5-high/data/protected_f.json", "agents/opus-5.5-high/reports/protected-f.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8112"
+title = "In the A2^3 contents searched, every set found with mu forbidden, all pairs massive and ranks 3, 3, 3 has at least 3 F conditions too many or conditions fed by a single product"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8113", "R8114"]
+assumptions = ["short walks, ten seconds to a few minutes per content: a search without success is not an impossibility", "61 contents tabulated; the best are 4BD66A524590 and 9DAE2598541C, both short by 3", "D = 0 only in the Cartan during the search; contents with a large hidden group little explored", "M1 and M4 not looked at here; contents 52, 64 and 77 have no complete set today", "general coefficients, one per hidden invariant; not those of the string", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8090_r8159_stored_data_of_integration_24", "agents/opus-5.5-high/scripts/protected_f_scan.py", "agents/opus-5.5-high/scripts/protected_f_lns.py", "agents/opus-5.5-high/scripts/protected_f_program.py", "agents/opus-5.5-high/scripts/protected_f_characters.py", "agents/opus-5.5-high/data/protected_f.json", "agents/opus-5.5-high/reports/protected-f.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8113"
+title = "A broken vector R and its conjugate eat one pair, not two; three of the 65 complete sets of R7893 (contents 52, 64 and 77) lose one rank"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = []
+assumptions = ["checked by charges in content 52", "33 of the 65 contents have eaten pairs and were counted again: 30 stay complete, 52 and 64 lack one L-H_u mass and 77 one charged-lepton rank", "zero_scan.py and mu_nogo_certificates.py still subtract two: import protected_f.py, which corrects it, or patch them before use; 7 of the 72 sets of R7370 were never read again", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8090_r8159_stored_data_of_integration_24", "agents/opus-5.5-high/scripts/protected_f.py", "agents/opus-5.5-high/scripts/protected_f_test.py", "agents/opus-5.5-high/data/protected_f.json", "agents/opus-5.5-high/reports/protected-f.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8114"
+title = "Gauge directions inside a set of vevs must be counted at a general point of the hidden orbit; counting only generators that keep the set overstates the margin of 9DAE2598541C by 5 or 6"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = []
+assumptions = ["an error inside this same task, found by the rank test: +3 by the old count, -3 by the right one", "in the stored data the rank tests of 9DAE2598541C and D6119D648693 carry the old margin", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/protected_f.py", "agents/opus-5.5-high/scripts/protected_f_rank.py", "agents/opus-5.5-high/data/protected_f.json", "agents/opus-5.5-high/reports/protected-f.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8115"
+title = "If one covector forbids H_u L for every L, its sum over the neutral fields is negative; this disfavours F = 0 but does not forbid it"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R7894"]
+assumptions = ["hypotheses of the neutral-sum identity R7894", "the sum weighs by charge and does not count fields: content 52 has margin +2 once two masses are given up", "one protecting covector only", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/protected_f.py", "agents/opus-5.5-high/reports/protected-f.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8120"
+title = "Index of the order-3 R symmetries of T3 (flat directions minus F conditions): 5460 Weyl orbits with non-negative index and a full-rank torus D-flat point"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8070"]
+assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0", "the formula of the index is exact and uses no coefficient; negative index: no vacuum with exactly that symmetry for generic coefficients", "all 3^16 characters of order three; with an extra gauge Z2, 740 of 873 kernels and at most seven net conditions, 5874 orbits: that second list is incomplete", "replaces the walk through the 597 classes of t3-vacuum, which was not finished one by one", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/t3_point_index.c", "agents/opus-5.5-high/scripts/t3_point_index.py", "agents/opus-5.5-high/scripts/t3_point_two.c", "agents/opus-5.5-high/scripts/t3_point_scan.py", "agents/opus-5.5-high/reports/t3-point-a.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8121"
+title = "T3 has all-order supersymmetric vacua at small vevs with gauge group SM x SU(3) (matter-free) and less light matter than point X; the lightest found, P34, is fixed by cubic terms alone"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8120"]
+assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0", "P34: 64 vevs, W = 0 to all orders, four conditions with rank 4, V = 6e-106; also P44 (66 vevs), P36 (51, needs degree 7), P29 (34, degree 5, three more generators felt by neutral fields only) and P53 (71, ten more generators, V = 1e-59)", "exact to all orders at small vevs by the implicit function theorem; the rank is far from zero in double precision, not an interval proof", "coefficients above cubic order are one number of modulus one per product: they do not enter the existence of P34, P44 and P53", "P34 keeps 8 half-charged singlet, 2 (1,2)_0, 4 triplet, 2 d and 2 Higgs pairs massless in W: 14 fractionally charged pairs", "about 150 sets solved, one per content", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8090_r8159_stored_data_of_integration_24", "agents/opus-5.5-high/scripts/t3_point_exact.py", "agents/opus-5.5-high/scripts/t3_point_fine.py", "agents/opus-5.5-high/scripts/t3_point_test.py", "agents/opus-5.5-high/data/t3_point_vacua.json", "agents/opus-5.5-high/reports/t3-point-a.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8122"
+title = "In the lighter sets of T3 solved so far, small-vev solutions either switch off the fields that break extra U(1)s or leave conditions open; the content with four half-charged singlet pairs, one (1,2)_0 pair, two triplets, two d pairs and two Higgs pairs has 21 of 26 conditions solved"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8121"]
+assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0", "what comes out in the sets looked at, not an impossibility", "21 of 31 conditions solved in the set with two half-charged singlet pairs and mu allowed", "in the first content two singlet pairs and the (1,2)_0 pair have class 2w and get no mass from K; in the second both singlet pairs do (stored tables of k-masses)", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/t3_point_exact.py", "agents/opus-5.5-high/data/t3_point_sets.json", "agents/opus-5.5-high/reports/t3-point-a.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8123"
+title = "Minimal contents of T3 (one or two half-charged singlet pairs) pass the counting test, one of them with twelve spare flat directions; existence open"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8120"]
+assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0", "the counting test is necessary, not sufficient", "a content with eight singlet pairs has solutions for generic coefficients only at vevs of order one: not counted as a vacuum", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8090_r8159_stored_data_of_integration_24", "agents/opus-5.5-high/scripts/t3_point_scan.py", "agents/opus-5.5-high/data/t3_point_sets.json", "agents/opus-5.5-high/reports/t3-point-a.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8124"
+title = "F = 0 at point A of T3 is first broken at degree thirteen by four allowed terms; its symmetry has index zero, so generically no small-vev vacuum lies near it"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8075", "R8120"]
+assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0", "proposed as symbolic; registered as numerical because the count of gauge identities was made with programs that are not in the repository", "the least degrees are exact; the four coefficients are NOT computed, and if one vanishes the count changes", "38 flat directions and 38 conditions (R8075 said 37 and 37); an argument by counting, not a proof with the true coefficients; isolated points at vevs of order one are possible", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/t3_point_a.py", "agents/opus-5.5-high/reports/t3-point-a.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8125"
+title = "No hidden non-abelian group of T3 can confine all fractional charge into integer-charge states"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8070"]
+assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0", "the same hidden representation appears in fields of integer and of half charge; no diagonal SU(2) of orthogonal roots is odd exactly on them", "an unbroken group could bind some of them, never the hidden singlets", "closes for T3 the first way out of R8072", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/t3_point_a.py", "agents/opus-5.5-high/scripts/t3_point_test.py", "agents/opus-5.5-high/reports/t3-point-a.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8126"
+title = "Every set of T3 with the content of A allows QdL; vacuum P53 forbids QdL, QQQL, udd and uude to all orders and keeps one up-type Yukawa"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8076", "R8121"]
+assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0", "the four orbits with the content of A and non-negative index", "P53 allows LLe and gives no down mass; P34 allows QdL and QQQL", "a set with two half-charged pairs and two Higgs pairs forbids all five operators by the count alone, not solved, and then down quarks and leptons have no Yukawa", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/t3_point_scan.py", "agents/opus-5.5-high/scripts/t3_point_test.py", "agents/opus-5.5-high/data/t3_point_vacua.json", "agents/opus-5.5-high/reports/t3-point-a.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8127"
+title = "At two loops, without string thresholds, the forces of point A of T3 miss by 1.08 instead of 0.86"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8077"]
+assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0", "partners and extras at 3 TeV; 1.07 to 1.09 for 1 to 10 TeV and for tan beta from 2 to 50; the threshold used is 0.5", "string thresholds of T3 are not computed", "it still assumes everything else heavy, and A is no longer expected to be a vacuum (R8124)", "P29 misses by 5.2; in P34, P36 and P44 colour diverges below the string scale (5e14, 5e14 and 2e10 GeV) with the extras at 3 TeV", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8090_r8159_stored_data_of_integration_24", "agents/opus-5.5-high/scripts/t3_point_forces.py", "agents/opus-5.5-high/scripts/t3_point_test.py", "agents/opus-5.5-high/reports/t3-point-a.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8128"
+title = "Lowest degrees of the Yukawa couplings of T3 at points A and P34; P34 allows rank three for up and down quarks"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8071", "R8121"]
+assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0", "allowed is not present: only the cubic couplings have a value", "with one light H_d only one charged lepton of P34 can weigh", "with mu from K the best down rank of P34 is 2 in W (stored table of k-masses)", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/t3_point_a.py", "agents/opus-5.5-high/scripts/t3_point_test.py", "agents/opus-5.5-high/reports/t3-point-a.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8129"
+title = "Thirteen checks of the vacuum P34 of T3: two guaranteed in full (group with families, mu) and half of the proton one; no number is fitted"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8121", "R8127", "R8128"]
+assumptions = ["T3 = A4^6 #9 at k_Y = 5/3, T = 0", "fails: integer charges (14 pairs), the forces, the extra pairs in W, muon and electron", "mu = 0 in W only: the pair needs a mass from elsewhere, and K allows it (R8152)", "chosen: the model and the set of fields", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8090_r8159_stored_data_of_integration_24", "agents/opus-5.5-high/scripts/t3_point_test.py", "agents/opus-5.5-high/data/t3_point_vacua.json", "agents/opus-5.5-high/reports/t3-point-a.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8150"
+title = "In a vacuum protected by an order-3 R class w, a pair of class 0 gets a mass of order m_susy from K, while a pair of class 2w gets at most m_susy^2/M at tree level"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8030", "R8072"]
+assumptions = ["supersymmetry breaking comes from W_0 and moduli of class 0; no light neutral field outside the set is switched on", "a spurion argument, not a string calculation; the mechanism is the one of Giudice and Masiero as summarised in hep-ph/9709356, and hep-th/9405024 for heterotic strings", "ways out: a hidden sector with an F term of class 2w; a light neutral field of another class switched on near m_susy; loops of light fields", "m_susy^2/M is about 0.02 eV for 3 TeV; a K mass carries one factor of the vev per vev needed", "no coefficient of K is computed: allowed can still be zero", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/k_masses.py", "agents/opus-5.5-high/scripts/k_masses_test.py", "agents/opus-5.5-high/reports/k-masses.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8151"
+title = "In T3 the numbers of half-charged pairs of class 2w and of class 0 differ by one modulo three, so a single such pair, and the content of point A, are never lifted by K"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8072"]
+assumptions = ["singlets and (1,2)_0 pairs counted together, and also singlets and triplets; holds where every pair is in class 0 or 2w", "the smallest contents K can lift: two singlet pairs; one singlet, one (1,2)_0 and one triplet pair; two (1,2)_0 and two triplet pairs", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8090_r8159_stored_data_of_integration_24", "agents/opus-5.5-high/scripts/k_masses.py", "agents/opus-5.5-high/scripts/k_masses_test.py", "agents/opus-5.5-high/reports/k-masses.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8152"
+title = "In the vacua X, P29, P34, P36, P44 and P53 of T3 some fractionally charged pair is not lifted by K; in P53 none is"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8121", "R8073", "R8151"]
+assumptions = ["classes only; what it means for the masses rests on R8150, which is heuristic", "P34: four singlet and the four triplet pairs stay outside K", "in X, as in the exact vacuum of T1 (R8052: 4 singlet, 1 d and 2 e pairs outside), the pairs left are of another class and a neutral field switched on could lift them: another point, not computed", "loops would give P34 tens of GeV for the singlets and 0.04 GeV for the triplets with partners at 3 TeV (heuristic)", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8090_r8159_stored_data_of_integration_24", "agents/opus-5.5-high/scripts/k_masses.py", "agents/opus-5.5-high/scripts/k_masses_test.py", "agents/opus-5.5-high/data/k_masses.json", "agents/opus-5.5-high/data/k_masses_t1_table.json.gz", "agents/opus-5.5-high/reports/k-masses.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8153"
+title = "In the 32-vev set of C14C91A0588D (M4) and the 35-vev set of 551D40AD725A (M1) the mu term has class 2w, so neither W nor K gives it"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8091", "R8096"]
+assumptions = ["classes only; the conclusion on masses uses R8150 (heuristic)", "with mu = 0 the lightest chargino weighs at most 80.4 GeV at tree level; LEP asks for more than 103.5 GeV (hep-ph/0210356, with heavy sneutrinos and a mass difference of a few GeV)", "in M4 a light neutral field of another class near m_susy could pair H_u with another doublet: the set is put aside, not the model", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8090_r8159_stored_data_of_integration_24", "agents/opus-5.5-high/scripts/k_masses.py", "agents/opus-5.5-high/data/k_masses.json", "agents/opus-5.5-high/reports/k-masses.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8154"
+title = "In the 31 and 37-vev sets of 551D40AD725A (M1) and the 42-vev set of 0D0A9B9832EE (M2) the mu term is allowed in K with four, three and two vevs"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8094", "R8031", "R7872"]
+assumptions = ["allowed, not computed", "with vevs of 0.3 to 0.58 the factor is 0.2 to 0.01, so mu near 1 TeV asks for partners between 5 and 100 TeV if the coefficients are of order one (heuristic)", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8090_r8159_stored_data_of_integration_24", "agents/opus-5.5-high/scripts/k_masses.py", "agents/opus-5.5-high/data/k_masses.json", "agents/opus-5.5-high/reports/k-masses.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8155"
+title = "Light Yukawa couplings that vanish in W to every degree are at most of order m_susy/M, about 1e-14, from K"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8150"]
+assumptions = ["the electron needs 3e-6", "partners at 3 TeV and M = 4e17 GeV", "loops of partners need another field of the same class that does couple", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/k_masses.py", "agents/opus-5.5-high/reports/k-masses.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8156"
+title = "Of 11334 listed protected sets of T3 with non-negative index, none lacks massless half-charged matter and 281 allow a K mass for every pair, among them one pair each of half-charged singlets, (1,2)_0, triplets and Higgs with a one-loop miss of 1.11; existence of vacua open"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8120", "R8150"]
+assumptions = ["a counting test: none of the 281 is solved, and none of the 58 points solved in t3-point-a is one of them", "1.08 at two loops; the threshold used is 0.5", "the four K masses need no vev; ranks 2, 1, 0 (up, down, leptons) with mu from K; 51 F conditions, four spare directions", "the list with a gauge Z2 has the gaps of R8120", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8090_r8159_stored_data_of_integration_24", "agents/opus-5.5-high/scripts/k_masses_scan.py", "agents/opus-5.5-high/data/k_masses_scan.json", "agents/opus-5.5-high/reports/k-masses.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8157"
+title = "Of the solvable listed sets, 33 of C14C91A0588D (M4) and 44 of 551D40AD725A (M1) have one light Higgs pair whose mu term is allowed in K and no other light pair"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8090", "R8093"]
+assumptions = ["33 of 71 and 44 of 125 sets with F = 0 solvable for generic coefficients", "neither their zeros nor their proton operators were looked at", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8090_r8159_stored_data_of_integration_24", "agents/opus-5.5-high/scripts/k_masses_m_lists.py", "agents/opus-5.5-high/data/k_masses_m_lists.json", "agents/opus-5.5-high/reports/k-masses.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8158"
+title = "A stable half-charged particle within the bulk-matter limit needs a reheating temperature below about m/75, or m/47 if only the Standard Model is reheated"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = []
+assumptions = ["40 GeV for 3 TeV: a chosen hypothesis on cosmology, not a result of the model; baryons would have to be made below that temperature", "Boltzmann factor without later annihilation; the Earth taken as a fair sample; a higher temperature before the end of reheating not included", "limits: 1.15e-22 per nucleon (hep-ex/0209060, abstract), masses above about 600 GeV for charge 1/2 (arXiv:2402.09932) and 1.9 TeV for the triplet (arXiv:2406.17850)", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8090_r8159_stored_data_of_integration_24", "agents/opus-5.5-high/scripts/k_masses_scales.py", "agents/opus-5.5-high/data/k_masses_scales.json", "agents/opus-5.5-high/reports/k-masses.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8159"
+title = "With all pairs at 3 TeV only P29 among the certified vacua of T1 and T3 stays perturbative to the string scale at one loop"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8121", "R8052"]
+assumptions = ["one common mass, no string thresholds", "P29 misses by 5.5 and fails in the masses; hypercharge diverges at 2e13 GeV in T1, colour at 5e14 GeV or below in the others", "P34 would need its extras above 300 TeV to reach the string scale", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8090_r8159_stored_data_of_integration_24", "agents/opus-5.5-high/scripts/k_masses_scales.py", "agents/opus-5.5-high/data/k_masses_scales.json", "agents/opus-5.5-high/reports/k-masses.md", "notes/e6-transposition-331.md"]

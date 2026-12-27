@@ -4,6 +4,69 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 27 de diciembre de 2026 (segunda entrada) · Frente B: una simetría que escoge los campos, y qué partículas pueden pesar al romper la supersimetría
+
+**La idea.** En vez de buscar equilibrios a ciegas, hemos dejado que una simetría elija qué campos se encienden. En M1 y M4 funciona: con términos mucho más cortos que antes aparecen soluciones sin partículas de más y con el Higgs ligero sin ajustar nada. Después las hemos pasado por una pregunta nueva: qué partículas ganan masa cuando se rompe la supersimetría. **Esa pregunta deja fuera dos de los tres conjuntos buenos y también los equilibrios exactos de T3.** Queda en pie uno de M1. **Sigue sin haber ningún vacío que sea nuestro universo.**
+
+Los nombres M1 a M12 y T1 a T3 están en las entradas del 26 de diciembre. Los cuatro trabajos son de un autor y un solo programa.
+
+**1. M1 y M4: los conjuntos que escoge la simetría (R8090 a R8097).** *Ceros con 70 cifras, repetidos al integrar. Son soluciones de unas ecuaciones cortadas, con números sorteados desde cinco campos por término; no son vacíos del modelo.*
+
+| | M4, 32 campos | M1, 37 campos | M1, 35 campos |
+|---|---|---|---|
+| equilibrio desde términos de | 8 campos | **7 campos** (antes, 13) | 9 campos |
+| partículas de más | ninguna | ninguna | un segundo par de dobletes, ligero |
+| Higgs ligero sin ajustar | sí | sí | sí |
+| familias que pueden pesar (up, down, leptones) | 3, 3 y 2 | 1, 1 y 1 | 1, 1 y casi nada |
+| protón | falta calcular una vía lenta | falta calcular una vía lenta | esa vía, prohibida para siempre |
+| ¿los términos largos se hacen pequeños? | no, crecen | no, siguen igual | sí, parece |
+| ¿puede pesar su Higgs? (punto 3) | **no** | **sí** | **no** |
+
+Lo que cada uno gana lo pierde en otro sitio: M4 da familias, M1 con 35 cuida el protón, M1 con 37 es el que no choca con nada medido, pero deja casi todas las familias sin masa. En ninguno salen los tamaños de las masas.
+
+**2. T3: hay varios equilibrios exactos, y el punto casi limpio se cae (R8120 a R8129).** *Equilibrios con 60 cifras, repetida la cuenta de fuerzas.*
+
+- **P34** es el mejor. Vale con términos de cualquier longitud, no ajusta ningún número y deja el Modelo Estándar con una fuerza oculta que nadie siente. Pueden pesar los tres up y los tres down. Hay otros cuatro parecidos.
+- **Su problema:** le sobran 14 parejas con carga eléctrica fraccionaria. Si pesaran poco más que lo ya explorado, la fuerza fuerte se dispararía antes de llegar a la escala de la cuerda.
+- **El punto A**, el que casi juntaba las fuerzas, no es un equilibrio en general: cuatro términos de trece campos lo rompen, con 38 condiciones para 38 direcciones. *Es un recuento; esos cuatro números no están calculados.* Además su fallo pasa de 0,86 a **1,08** con la cuenta más fina. El tope es 0,5.
+- Ninguna fuerza oculta de T3 puede encerrar todas las cargas fraccionarias. *Exacto.*
+
+**3. Quién pesa al romperse la supersimetría (R8150 a R8159).** *Las etiquetas son exactas; que de ellas salga una masa u otra es un argumento físico, sin ningún número calculado.*
+
+Hay tres clases de pareja. Unas pesan muchísimo, en la escala de la cuerda. Otras pesan como los compañeros supersimétricos. Las de la tercera clase no pesan casi nada: centésimas de electronvoltio.
+
+- **El Higgs también cuenta.** Si su término de masa es de la tercera clase, una partícula cargada, el chargino, pesaría menos de 80 GeV. El acelerador LEP pide más de 103,5. Les pasa a M4 con 32 campos y a M1 con 35: **apartamos esos dos conjuntos, no los modelos.** Hay otros 33 en M4 y 44 en M1 sin ese problema, todavía sin resolver.
+- **Los seis equilibrios exactos de T3** (los que no dejan fuerzas de más sobre quarks y leptones) conservan alguna partícula fraccionaria sin masa suficiente.
+- **Pero no es una condena.** De 11 334 conjuntos de T3, en 281 todas pueden pesar. El mejor deja solo cuatro parejas y falla en las fuerzas por 1,11, o 1,08 con la cuenta fina. Es un recuento: no está resuelto.
+- **La letra pequeña.** Esas partículas serían estables y no se ven en la materia. Habría que suponer que el universo, tras el Big Bang, nunca pasó de unos 40 GeV si ellas pesan 3000. Es una hipótesis nuestra, no un resultado.
+
+**4. ¿Cabe todo a la vez? Lo más cerca (R8110 a R8115).** *Búsqueda numérica corta: no encontrarlo no prueba que no exista.*
+
+Pedimos Higgs ligero por simetría, tres familias con masa, nada de más y equilibrio. En 61 modelos no aparece completo. Lo más cerca es el contenido 52, al que le faltan dos masas; en los que cumplen todo menos el equilibrio sobran al menos tres condiciones, cuando antes sobraban de 6 a 56. El 52 vale como prueba de que casi cabe, no como modelo: sus fuerzas ya estaban descartadas por mucho (2,7).
+
+**5. Errores nuestros.**
+
+- **Una pareja contada dos veces (R8113).** Dos programas antiguos descontaban dos parejas donde había que descontar una. De los 65 modelos «con todo menos el equilibrio» quedan **62**, y de los 72 de una lista anterior, 69 como mucho. La conclusión no cambia: no hay una prohibición general. Falta corregir los programas y releer la lista.
+- **El signo de los dobletes** también estaba mal en la primera búsqueda por simetría de M1 y M4. Las listas de hoy ya lo llevan bien.
+
+**6. Correcciones y estados.** Dos títulos cambiados (R7893 y R8075) y notas en otros 22 resultados. En el mapa, **M1 sube a candidato** con el mismo criterio que M12: equilibrio resuelto y materia sin nada de más en el mismo punto. **T1 baja a reserva**, porque pasa el mismo examen que T3 y sale peor. **M4 y T3 siguen abiertos.** Candidatos: M1, M2 y M12.
+
+**7. Clasificación: elegidos contra reproducidos.** Las filas de la entrada anterior no cambian, salvo T3:
+
+| punto | elegidos | reproducidos | cómo de firme |
+|---|---|---|---|
+| **T3, P34** | **0** ajustados; modelo y campos | 2 de 13 garantizadas y media | equilibrio exacto; 14 parejas fraccionarias |
+| T3, X | igual | 3 de 13 garantizadas | equilibrio exacto; aún más materia |
+| T3, A | igual | sale de la lista | ya no se espera que sea equilibrio |
+
+Los conjuntos del punto 1 no entran: llevan números sorteados y no se han comparado con nada medido.
+
+**Qué significa para la meta.** Tenemos un filtro barato que antes no usábamos: mirar la etiqueta del Higgs y de cada partícula de más antes de resolver nada. Descarta pronto y dice dónde buscar: 281 conjuntos en T3, 33 en M4 y 44 en M1.
+
+**Cómo se sigue.** En marcha, sin conclusiones aquí: los términos siguientes de M12, los números exactos de M4 y el mejor de los 281 conjuntos de T3. Después: los dos conjuntos de M1 donde el Higgs sí puede pesar y las familias salen mejor, y corregir la cuenta de parejas.
+
+*Registro: 34 resultados nuevos (R8090 a R8097, R8110 a R8115, R8120 a R8129, R8150 a R8159). Detalle técnico: secciones 259 a 265 de `notes/e6-transposition-331.md`.*
+
 ## 27 de diciembre de 2026 (primera entrada) · Frente B: T3 tiene un equilibrio exacto, M3 pierde sus masas y M12 se deja resolver a medias
 
 **La idea.** T3 es el modelo con mejor proporción de hipercarga, y ya sabemos qué da. Tiene un equilibrio que vale con términos de cualquier longitud, pero con mucha materia de más. Tiene también un candidato casi limpio, sin probar del todo, donde las fuerzas casi se juntan sin tocar nada. Al repetir las masas sorteadas como pide la simetría, **M3 pierde lo que lo hacía bueno; M1, M2 y M4 aguantan.** **Sigue sin haber ningún vacío que sea nuestro universo.**

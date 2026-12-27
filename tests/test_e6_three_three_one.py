@@ -3901,3 +3901,71 @@ def test_r7893_r8109_stored_data_of_integration_23(capsys):
     assert "'hidden U(1)s': 0" in capsys.readouterr().out
     small = CONTENTS["minimal: one (1,2)_0 pair and one (3,1)_1/6 pair"]
     assert [round(miss(5 / 3, small, m)[0], 2) for m in (1e3, 3e3, 1e4)] == [0.88, 0.86, 0.84]
+
+
+def test_r8090_r8159_stored_data_of_integration_24(capsys):
+    """Stored numbers of four branches; zeros, two-loop forces and K classes computed again."""
+    # sets with an R symmetry in M4 and M1
+    m4, m1 = _stored("m1_m4_lists_M4"), _stored("m1_m4_lists_M1")
+    kept = [x["sets kept (excess >= -8)"] for x in (m4, m1)]
+    assert kept == [57087, 10173] and [m4["scored"], m1["scored"]] == [543, 1318]
+    good = [[r for r in x["sets solvable"] if r["solvable from"] <= 8] for x in (m4, m1)]
+    assert [len(g) for g in good] == [71, 107]
+    assert [min(r["solvable from"] for r in g) for g in good] == [5, 6]
+    _program()
+    import m1_m4_test as zeros
+
+    limit = {"M4_32": 1e-130, "M1_37": 1e-110, "M1_35": 1e-110}
+    for name, top in limit.items():
+        v, large = zeros.potential(_stored(f"m1_m4_vacuum_{name}")["check"])
+        assert v < top and 0.4 < large < 0.6
+    # light Higgs and equilibrium: content 52 and the count of eaten pairs
+    prot = _stored("protected_f")
+    recount = prot["recount of the sets of local-mu-nogo with eaten pairs"]
+    assert (len(recount), {r["key"] for r in recount if r["short"]}) == (33, {"52", "64", "77"})
+    best = prot["best complete margin found"]
+    assert len(best) == 61 and max(r["margin"] for r in best if not r["single"]) == -3
+    assert not [r for r in best if r["margin"] >= 0 and not r["single"]]
+    zero = prot["zero"]
+    assert (zero["key"], zero["degree"], len(zero["names"])) == ("52", 6, 52)
+    assert float(zero["V"]) < 1e-140
+    # masses from supersymmetry breaking: classes read again
+    import k_masses_scales as scales
+    import k_masses_test as km
+
+    km.test_rule_on_a_toy()
+    km.test_tables()
+    table = _stored("k_masses")
+    outside = ("class 2W", "other class")
+    for name in ("X", "P29", "P34", "P36", "P44", "P53", "A"):
+        rows = [r for k, r in table[name]["pairs"].items() if k in "fDt"]
+        assert sum(r[x] for r in rows for x in outside) > 0
+        assert (sum(r["mass from K"] for r in rows) == 0) == (name in ("P53", "A"))
+    for name, kind in (("M4, 32 vevs", "2W"), ("M1, 35 vevs", "2W"), ("M1, 37 vevs", "K")):
+        assert table[name]["Yukawa ranks [W, W or K], best choices"][0]["mu"] == kind
+    scan = _stored("k_masses_scan")
+    count = scan["count"]
+    assert (count["sets"], count["every pair in K"]) == (11334, 281)
+    assert count["no fractional pair massless in W"] == 0
+    first = scan["contents"][0]
+    assert first["content"] == {"f": 1, "D": 1, "t": 1, "L": 1} and first["N"] == 4
+    assert round(first["forces, pairs at 3 TeV"]["miss"], 2) == 1.11
+    lists = _stored("k_masses_m_lists")
+    alone = [sum(r["class of mu"] == "K" for r in lists[k]) for k in ("M4", "M1")]
+    assert (alone, len(lists["M4"]), len(lists["M1"])) == ([33, 44], 71, 125)
+    assert scales.reheat is km.reheat
+    heat = _stored("k_masses_scales")
+    assert heat["reheating"]["3e+03"]["T_R GeV"] == 40.0
+    held = {k: v["3e+03"]["perturbative"] for k, v in heat["forces"].items()}
+    assert [k for k in ("T1", "X", "P29", "P34", "P36", "P44", "P53") if held[k]] == ["P29"]
+    # certified vacua of T3
+    vacua = _stored("t3_point_vacua")
+    assert {k: len(v["point"]) for k, v in vacua.items()} == {
+        "P34": 64, "P44": 66, "P29": 34, "P36": 51, "P53": 71,
+    }  # fmt: skip
+    import t3_point_test as t3
+
+    t3.test_forces()
+    spare = _stored("t3_point_sets")
+    assert spare["two pairs +-1/2, mu allowed"]["N"] == 12 and spare["content of A"]["N"] == 0
+    capsys.readouterr()

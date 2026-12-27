@@ -1,6 +1,98 @@
 # Divulgación: Opus
 
-## Lo último (27 de diciembre): un modelo con equilibrio exacto, y siete masas que eran cero
+## Lo último (27 de diciembre, segunda entrada): qué partículas pueden pesar, y cuáles no pesarían nunca
+
+**En una frase.** Una simetría nos escoge conjuntos de campos mucho mejores en M1 y M4, pero una pregunta sencilla sobre las masas deja fuera a varios de los favoritos.
+
+### 1. Dejar que la simetría elija
+
+Cada modelo tiene unos cien campos que se pueden encender. Buscar a mano cuáles es perderse. Así que hemos puesto una regla.
+
+Cada campo lleva una etiqueta, 0, 1 o 2, que se suma como las horas de un reloj de tres: 1 + 2 = 3, que vuelve a ser 0. La energía solo admite productos cuya suma sea 1. Si encendemos solo campos de etiqueta 0, cualquier producto suma
+
+0 + 0 + 0 + … = 0
+
+y nunca llega a 1. **La energía vale cero, por largos que sean los productos.** Quedan unas pocas ecuaciones más, y esas sí hay que resolverlas.
+
+En M1 esas ecuaciones pedían antes productos de trece campos. Con las listas completas bastan siete. Importa porque, con campos de tamaño 0,5, un producto de siete vale 0,5⁷ ≈ 0,008 y uno de trece, 0,5¹³ ≈ 0,0001: cuanto más largo, más difícil es que compense a los cortos.
+
+Hemos resuelto tres conjuntos. Los tres tienen un Higgs ligero sin ajustar nada:
+
+| | qué gana | qué pierde |
+|---|---|---|
+| M4, 32 campos | tres familias de quarks con masa, nada de más | un leptón sin masa para siempre |
+| M1, 37 campos | nada de más, con los productos más cortos | solo una familia con masa |
+| M1, 35 campos | el protón mejor protegido | dos familias de quarks sin masa |
+
+*Calculado con 70 cifras y repetido. Pero son ecuaciones recortadas, y los números de los productos de cinco o más campos están sorteados: no son todavía equilibrios del modelo de verdad.*
+
+### 2. Las tres clases de masa
+
+En nuestros modelos la supersimetría empareja cada partícula con una compañera. Como no las vemos, esa simetría tiene que estar rota y las compañeras tienen que pesar, digamos, 3000 GeV (un protón pesa casi 1 GeV). ¿De dónde saca su masa una partícula de más? Depende de la etiqueta de la pareja:
+
+- **Etiqueta 1.** La masa sale de la energía de la cuerda. Es enorme y la partícula desaparece de la vista.
+- **Etiqueta 0.** La cuerda no se la da, pero la rotura de la supersimetría sí: unos 3000 GeV.
+- **Etiqueta 2.** Ninguna de las dos. Solo queda un efecto de segundo orden,
+
+m ≈ (3000 GeV)² / (4·10¹⁷ GeV) ≈ 2·10⁻¹¹ GeV
+
+  que son unas centésimas de electronvoltio. El electrón pesa 511 000 electronvoltios. En la práctica, nada.
+
+*Las etiquetas son exactas. Los tamaños son un argumento físico, no un cálculo.*
+
+### 3. El examen del Higgs
+
+El Higgs supersimétrico viene en pareja, y esa pareja también tiene etiqueta. Si es 2, le falta un término de masa, y eso se nota en otra partícula, el **chargino**: pesaría como mucho 80,4 GeV, lo mismo que el bosón W. El acelerador LEP, en el CERN, lo buscó y pide más de 103,5 GeV.
+
+M4 con 32 campos y M1 con 35 tienen etiqueta 2. **Quedan apartados esos conjuntos, no los modelos**: hay 33 más en M4 y 44 en M1 donde la etiqueta es buena. M1 con 37 campos la tiene buena, y es hoy el mejor de los tres.
+
+### 4. T3 y la carga partida
+
+T3 es el modelo al que nada empuja. Hoy tiene seis equilibrios exactos sin fuerzas de más que sientan los quarks. El mejor, llamado P34, deja pesar a los tres quarks up y a los tres down. Le sobran 14 parejas de partículas con carga eléctrica fraccionaria.
+
+Una partícula así es un problema. La carga total no cambia nunca. Si todo lo que vemos suelto tiene carga entera, una de carga ½ no tiene en qué convertirse: es **eterna**. Se ha buscado en la materia y hay menos de una por cada 10²² protones o neutrones.
+
+Pasando el examen de etiquetas, ocho de las 14 parejas de P34 no pesarían lo suficiente. Los demás equilibrios exactos de T3 también conservan alguna así.
+
+¿Está perdido T3? No. Hay 11 334 conjuntos de campos en la lista, y en **281** todas las partículas tienen etiqueta buena. El mejor deja solo cuatro parejas. Falta resolverlo, y haría falta además un universo temprano poco caliente. Si pesan 3000 GeV, para no fabricar demasiadas la temperatura no debería haber pasado de
+
+3000 / 75 = 40 GeV
+
+*Es una suposición sobre el Big Bang, no algo que salga del modelo.*
+
+### 5. Adiós al punto casi limpio
+
+En la entrada anterior contamos que el punto A de T3 casi juntaba las tres fuerzas, con un fallo de 0,86, y que faltaba mirar los productos de trece campos. Ya se han mirado. Cuatro de ellos rompen el equilibrio, y hay 38 condiciones para 38 cantidades libres. Además, el tamaño común de los campos no ayuda a resolverlas, así que sobra una. **En general no hay equilibrio ahí.** Podría salvarse si alguno de esos cuatro números fuera cero; no los conocemos.
+
+Con una cuenta más precisa de las fuerzas el fallo sube a 1,08. El aprobado está en 0,5.
+
+### 6. ¿Se puede tener todo a la vez?
+
+Buscamos cuatro cosas: Higgs ligero, tres familias con masa, nada de más y equilibrio. En 61 modelos no hemos encontrado las cuatro. El que más se acerca, el número 52, se queda a dos masas de conseguirlo.
+
+No lo celebramos como modelo: sus tres fuerzas no se juntan ni de lejos (fallo de 2,7). Pero enseña que las cuatro casi caben. *La búsqueda ha sido corta. No haberlo encontrado no demuestra que no exista.*
+
+### 7. Un error de contar
+
+Cuando una fuerza oculta se rompe, su partícula mensajera se vuelve pesada y para eso «se come» a otra. Las mensajeras cargadas van de dos en dos, como W⁺ y W⁻. Las dos juntas se comen **una** pareja. Dos programas nuestros quitaban dos.
+
+Al corregirlo, tres modelos de una lista de 65 pierden una masa: quedan 65 − 3 = 62. La conclusión, que no hay una ley que impida tener Higgs ligero y tres familias, sigue en pie.
+
+### 8. Cómo queda la clasificación
+
+Sube **M1** a candidato, junto a M2 y M12. **T1** pasa a la reserva: con el mismo examen que T3 sale peor. **T3** y **M4** siguen abiertos.
+
+La tabla de la entrada anterior vale igual salvo en T3: entra P34, con 0 números ajustados y 2 de 13 comprobaciones aseguradas, y sale el punto A. Ninguno es todavía nuestro universo.
+
+### 9. Qué viene ahora
+
+- Resolver el mejor de los 281 conjuntos de T3.
+- Resolver los conjuntos de M1 con buena etiqueta y mejores familias.
+- Mirar siempre la etiqueta del Higgs antes de calcular nada.
+
+Referencias: el resumen de supersimetría de S. Martin (hep-ph/9709356), el límite de LEP (hep-ph/0210356), la búsqueda de cargas fraccionarias en CMS (arXiv:2402.09932) y en la materia (hep-ex/0209060).
+
+## 27 de diciembre (primera entrada): un modelo con equilibrio exacto, y siete masas que eran cero
 
 **En una frase.** T3, uno de los modelos que nada empuja fuera de su sitio, tiene un equilibrio exacto y otro candidato casi limpio; y en M3 hemos descubierto que varias masas que publicamos valen cero.
 

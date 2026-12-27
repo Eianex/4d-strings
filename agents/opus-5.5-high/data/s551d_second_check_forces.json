@@ -1,0 +1,121 @@
+{
+ "miss of the MSSM alone, two loops (least, x, m_S)": [
+  3.7206267661430488,
+  11.949999999999978,
+  2511.88643150958
+ ],
+ "the same at one loop": [
+  1.6767777892139115,
+  8.29999999999999,
+  2511.88643150958
+ ],
+ "1/alpha_(Y, 2, 3) - k x at x = 12, m_S = 1e3.4 GeV": [
+  -3.88358923555991,
+  1.0568414357772973,
+  3.5396799433917323
+ ],
+ "their first draw, masses as computed (least miss, x, m_S): theirs 1.54": [
+  1.4583934441045088,
+  7.8999999999999915,
+  2511.88643150958
+ ],
+ "their first draw, octet and W3 free (miss, log10 octet, log10 W3, x, m_S)": [
+  0.05658376459077896,
+  8.75,
+  3.2499999999999996,
+  11.499999999999979,
+  251188643150.95718
+ ],
+ "their three chosen masses (Q 11.4, W3 13.14, octet 12.65), at their x = 11.2 and m_S = 2.5e11: theirs 0.444": 0.34762462279396544,
+ "the three couplings there, 1/alpha_(Y, 2, 3) - k x": [
+  0.34762462279396544,
+  -0.07008612141639903,
+  -0.04267788856803367
+ ],
+ "the same, x free at that m_S (miss, x)": [
+  0.19009193143189052,
+  11.249999999999979
+ ],
+ "the same, x and m_S free": [
+  0.08640463847509228,
+  11.54999999999998,
+  630957344480.1917
+ ],
+ "the same at one loop, x free at that m_S": 0.5178691550841936,
+ "windows (log10 GeV) in which the miss stays <= 0.5, the other chosen numbers fixed": {
+  "Q": {
+   "x fixed": [
+    10.96,
+    12.0
+   ],
+   "x free": [
+    10.7,
+    12.44
+   ]
+  },
+  "W3": {
+   "x fixed": [
+    12.7,
+    14.04
+   ],
+   "x free": [
+    12.56,
+    14.44
+   ]
+  },
+  "octet": {
+   "x fixed": [
+    12.34,
+    13.22
+   ],
+   "x free": [
+    12.24,
+    13.48
+   ]
+  },
+  "m_S (log10 GeV), x free": [
+   10.999999999999998,
+   11.799999999999999
+  ],
+  "x = 1/alpha_st": [
+   11.19999999999998,
+   11.399999999999979
+  ]
+ },
+ "windows with only octet and W3 chosen (their two-number reading), at the m_S of the best fit": {
+  "octet": {
+   "x fixed": [
+    8.1,
+    9.44
+   ],
+   "x free": [
+    7.82,
+    9.84
+   ]
+  },
+  "W3": {
+   "x fixed": [
+    3.0,
+    4.28
+   ],
+   "x free": [
+    3.0,
+    4.88
+   ]
+  }
+ },
+ "the same: m_S (log10 GeV) with x free": [
+  10.999999999999998,
+  11.799999999999999
+ ],
+ "with the string thresholds of content 28: as computed; three chosen, x free at that m_S; octet and W3 chosen, x free": [
+  1.4974190988405351,
+  0.1515367102544798,
+  0.05296086258700572
+ ],
+ "with the string thresholds of content B8CDD4279DA2: as computed; three chosen, x free at that m_S; octet and W3 chosen, x free": [
+  1.361491933777907,
+  0.25700388708598565,
+  0.12105931306789852
+ ]
+}

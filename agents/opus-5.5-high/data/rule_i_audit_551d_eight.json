@@ -1,0 +1,119 @@
+{
+ "tag": "seed 1 start 1 | joint descent",
+ "V": 2.739421640863562e-69,
+ "fields on": 38,
+ "degree 7": {
+  "old table (shortcut)": {
+   "monomials up to this degree": 197,
+   "monomials of this degree": 107,
+   "monomials with every field on": 0,
+   "F equations with a single term on the support": 0,
+   "of them: one term of this degree and no term of lower degree (fields)": []
+  },
+  "complete table (exact rule)": {
+   "monomials up to this degree": 197,
+   "monomials of this degree": 107,
+   "monomials with every field on": 0,
+   "F equations with a single term on the support": 0,
+   "of them: one term of this degree and no term of lower degree (fields)": []
+  },
+  "monomials only in the complete table": 0,
+  "monomials only in the old table": 0,
+  "same single-term fields in both tables": true
+ },
+ "degree 8": {
+  "old table (shortcut)": {
+   "monomials up to this degree": 460,
+   "monomials of this degree": 263,
+   "monomials with every field on": 2,
+   "F equations with a single term on the support": 12,
+   "of them: one term of this degree and no term of lower degree (fields)": [
+    "(111, 0)",
+    "(113, 0)",
+    "(115, 2)",
+    "(123, 0)",
+    "(23, 4)",
+    "(3, 0)",
+    "(4, 2)",
+    "(57, 0)",
+    "(61, 1)",
+    "(64, 0)",
+    "(73, 0)",
+    "(92, 2)"
+   ]
+  },
+  "complete table (exact rule)": {
+   "monomials up to this degree": 466,
+   "monomials of this degree": 269,
+   "monomials with every field on": 2,
+   "F equations with a single term on the support": 12,
+   "of them: one term of this degree and no term of lower degree (fields)": [
+    "(111, 0)",
+    "(113, 0)",
+    "(115, 2)",
+    "(123, 0)",
+    "(23, 4)",
+    "(3, 0)",
+    "(4, 2)",
+    "(57, 0)",
+    "(61, 1)",
+    "(64, 0)",
+    "(73, 0)",
+    "(92, 2)"
+   ]
+  },
+  "monomials only in the complete table": 6,
+  "monomials only in the old table": 0,
+  "same single-term fields in both tables": true
+ },
+ "degree 9": {
+  "old table (shortcut)": {
+   "monomials up to this degree": 1066,
+   "monomials of this degree": 606,
+   "monomials with every field on": 16,
+   "F equations with a single term on the support": 4,
+   "of them: one term of this degree and no term of lower degree (fields)": [
+    "(60, 0)",
+    "(87, 1)"
+   ]
+  },
+  "complete table (exact rule)": {
+   "monomials up to this degree": 1074,
+   "monomials of this degree": 608,
+   "monomials with every field on": 16,
+   "F equations with a single term on the support": 4,
+   "of them: one term of this degree and no term of lower degree (fields)": [
+    "(60, 0)",
+    "(87, 1)"
+   ]
+  },
+  "monomials only in the complete table": 8,
+  "monomials only in the old table": 0,
+  "same single-term fields in both tables": true
+ },
+ "degree 10": {
+  "old table (shortcut)": {
+   "monomials up to this degree": 3812,
+   "monomials of this degree": 2746,
+   "monomials with every field on": 31,
+   "F equations with a single term on the support": 5,
+   "of them: one term of this degree and no term of lower degree (fields)": [
+    "(120, 0)",
+    "(65, 0)"
+   ]
+  },
+  "complete table (exact rule)": {
+   "monomials up to this degree": 3854,
+   "monomials of this degree": 2780,
+   "monomials with every field on": 31,
+   "F equations with a single term on the support": 5,
+   "of them: one term of this degree and no term of lower degree (fields)": [
+    "(120, 0)",
+    "(65, 0)"
+   ]
+  },
+  "monomials only in the complete table": 42,
+  "monomials only in the old table": 0,
+  "same single-term fields in both tables": true
+ }
+}

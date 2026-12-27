@@ -1,0 +1,571 @@
+{
+ "degrees": "8,9,10",
+ "smallest number of fields changed": 3,
+ "searched up to": 5,
+ "sets": [
+  {
+   "off": [],
+   "on": [
+    "(23, 1)",
+    "(58, 0)",
+    "(62, 0)",
+    "(101, 1)"
+   ],
+   "fields on": 42,
+   "F equations with a term, by degree": [
+    59,
+    61,
+    62
+   ],
+   "directions (fields on minus 16 generators)": 26,
+   "U(1) rank": 14,
+   "D-flat point with every |v| below 0.6": true
+  },
+  {
+   "off": [],
+   "on": [
+    "(62, 0)",
+    "(101, 0)",
+    "(104, 1)",
+    "(124, 0)"
+   ],
+   "fields on": 42,
+   "F equations with a term, by degree": [
+    55,
+    60,
+    60
+   ],
+   "directions (fields on minus 16 generators)": 26,
+   "U(1) rank": 14,
+   "D-flat point with every |v| below 0.6": true
+  },
+  {
+   "off": [
+    "(94, 0)"
+   ],
+   "on": [
+    "(23, 1)",
+    "(58, 0)",
+    "(62, 0)"
+   ],
+   "fields on": 40,
+   "F equations with a term, by degree": [
+    58,
+    60,
+    60
+   ],
+   "directions (fields on minus 16 generators)": 24,
+   "U(1) rank": 14,
+   "D-flat point with every |v| below 0.6": true
+  },
+  {
+   "off": [
+    "(112, 0)"
+   ],
+   "on": [
+    "(23, 1)",
+    "(58, 0)",
+    "(62, 0)"
+   ],
+   "fields on": 40,
+   "F equations with a term, by degree": [
+    58,
+    59,
+    60
+   ],
+   "directions (fields on minus 16 generators)": 24,
+   "U(1) rank": 14,
+   "D-flat point with every |v| below 0.6": true
+  },
+  {
+   "off": [
+    "(54, 0)"
+   ],
+   "on": [
+    "(62, 0)",
+    "(104, 1)",
+    "(124, 0)"
+   ],
+   "fields on": 40,
+   "F equations with a term, by degree": [
+    52,
+    57,
+    59
+   ],
+   "directions (fields on minus 16 generators)": 24,
+   "U(1) rank": 14,
+   "D-flat point with every |v| below 0.6": true
+  },
+  {
+   "off": [
+    "(33, 1)",
+    "(48, 0)",
+    "(59, 2)"
+   ],
+   "on": [
+    "(28, 1)"
+   ],
+   "fields on": 36,
+   "F equations with a term, by degree": [
+    14,
+    15,
+    16
+   ],
+   "directions (fields on minus 16 generators)": 20,
+   "U(1) rank": 14,
+   "D-flat point with every |v| below 0.6": true
+  },
+  {
+   "off": [
+    "(33, 1)",
+    "(48, 0)",
+    "(59, 2)",
+    "(64, 0)"
+   ],
+   "on": [],
+   "fields on": 34,
+   "F equations with a term, by degree": [
+    12,
+    15,
+    16
+   ],
+   "directions (fields on minus 16 generators)": 18,
+   "U(1) rank": 14,
+   "D-flat point with every |v| below 0.6": true
+  },
+  {
+   "off": [
+    "(33, 1)",
+    "(48, 0)",
+    "(59, 2)",
+    "(111, 0)"
+   ],
+   "on": [],
+   "fields on": 34,
+   "F equations with a term, by degree": [
+    10,
+    12,
+    14
+   ],
+   "directions (fields on minus 16 generators)": 18,
+   "U(1) rank": 14,
+   "D-flat point with every |v| below 0.6": true
+  },
+  {
+   "off": [
+    "(33, 1)",
+    "(48, 0)",
+    "(59, 2)",
+    "(113, 0)"
+   ],
+   "on": [],
+   "fields on": 34,
+   "F equations with a term, by degree": [
+    12,
+    15,
+    16
+   ],
+   "directions (fields on minus 16 generators)": 18,
+   "U(1) rank": 14,
+   "D-flat point with every |v| below 0.6": true
+  },
+  {
+   "off": [
+    "(33, 1)",
+    "(35, 1)",
+    "(48, 0)"
+   ],
+   "on": [],
+   "fields on": 35,
+   "F equations with a term, by degree": [
+    10,
+    10,
+    10
+   ],
+   "directions (fields on minus 16 generators)": 19,
+   "U(1) rank": 14,
+   "D-flat point with every |v| below 0.6": false
+  },
+  {
+   "off": [
+    "(35, 1)",
+    "(48, 0)",
+    "(69, 0)"
+   ],
+   "on": [],
+   "fields on": 35,
+   "F equations with a term, by degree": [
+    11,
+    12,
+    12
+   ],
+   "directions (fields on minus 16 generators)": 19,
+   "U(1) rank": 14,
+   "D-flat point with every |v| below 0.6": false
+  },
+  {
+   "off": [
+    "(35, 1)",
+    "(64, 0)",
+    "(69, 0)"
+   ],
+   "on": [],
+   "fields on": 35,
+   "F equations with a term, by degree": [
+    11,
+    12,
+    13
+   ],
+   "directions (fields on minus 16 generators)": 19,
+   "U(1) rank": 14,
+   "D-flat point with every |v| below 0.6": false
+  },
+  {
+   "off": [
+    "(35, 1)",
+    "(69, 0)",
+    "(113, 0)"
+   ],
+   "on": [],
+   "fields on": 35,
+   "F equations with a term, by degree": [
+    11,
+    12,
+    13
+   ],
+   "directions (fields on minus 16 generators)": 19,
+   "U(1) rank": 14,
+   "D-flat point with every |v| below 0.6": false
+  },
+  {
+   "off": [
+    "(2, 0)",
+    "(3, 0)",
+    "(35, 1)"
+   ],
+   "on": [
+    "(0, 0)"
+   ],
+   "fields on": 36,
+   "F equations with a term, by degree": [
+    11,
+    11,
+    11
+   ],
+   "directions (fields on minus 16 generators)": 20,
+   "U(1) rank": 14,
+   "D-flat point with every |v| below 0.6": false
+  },
+  {
+   "off": [
+    "(33, 1)",
+    "(35, 1)",
+    "(113, 0)"
+   ],
+   "on": [
+    "(0, 0)"
+   ],
+   "fields on": 36,
+   "F equations with a term, by degree": [
+    13,
+    14,
+    14
+   ],
+   "directions (fields on minus 16 generators)": 20,
+   "U(1) rank": 14,
+   "D-flat point with every |v| below 0.6": false
+  },
+  {
+   "off": [
+    "(35, 1)",
+    "(69, 0)",
+    "(111, 0)"
+   ],
+   "on": [
+    "(0, 5)"
+   ],
+   "fields on": 36,
+   "F equations with a term, by degree": [
+    12,
+    13,
+    14
+   ],
+   "directions (fields on minus 16 generators)": 20,
+   "U(1) rank": 14,
+   "D-flat point with every |v| below 0.6": false
+  },
+  {
+   "off": [
+    "(2, 0)",
+    "(3, 0)",
+    "(35, 1)"
+   ],
+   "on": [
+    "(121, 0)"
+   ],
+   "fields on": 36,
+   "F equations with a term, by degree": [
+    11,
+    11,
+    11
+   ],
+   "directions (fields on minus 16 generators)": 20,
+   "U(1) rank": 14,
+   "D-flat point with every |v| below 0.6": false
+  },
+  {
+   "off": [
+    "(33, 1)",
+    "(48, 0)",
+    "(69, 0)"
+   ],
+   "on": [
+    "(28, 1)"
+   ],
+   "fields on": 36,
+   "F equations with a term, by degree": [
+    13,
+    13,
+    14
+   ],
+   "directions (fields on minus 16 generators)": 20,
+   "U(1) rank": 14,
+   "D-flat point with every |v| below 0.6": false
+  },
+  {
+   "off": [
+    "(33, 1)",
+    "(35, 1)",
+    "(113, 0)"
+   ],
+   "on": [
+    "(121, 0)"
+   ],
+   "fields on": 36,
+   "F equations with a term, by degree": [
+    13,
+    14,
+    14
+   ],
+   "directions (fields on minus 16 generators)": 20,
+   "U(1) rank": 14,
+   "D-flat point with every |v| below 0.6": false
+  },
+  {
+   "off": [
+    "(2, 0)",
+    "(3, 0)",
+    "(35, 1)",
+    "(48, 0)"
+   ],
+   "on": [],
+   "fields on": 34,
+   "F equations with a term, by degree": [
+    9,
+    9,
+    9
+   ],
+   "directions (fields on minus 16 generators)": 18,
+   "U(1) rank": 14,
+   "D-flat point with every |v| below 0.6": false
+  },
+  {
+   "off": [
+    "(2, 0)",
+    "(3, 0)",
+    "(35, 1)",
+    "(69, 0)"
+   ],
+   "on": [],
+   "fields on": 34,
+   "F equations with a term, by degree": [
+    8,
+    8,
+    8
+   ],
+   "directions (fields on minus 16 generators)": 18,
+   "U(1) rank": 14,
+   "D-flat point with every |v| below 0.6": false
+  },
+  {
+   "off": [
+    "(2, 0)",
+    "(3, 0)",
+    "(48, 0)",
+    "(57, 0)"
+   ],
+   "on": [],
+   "fields on": 34,
+   "F equations with a term, by degree": [
+    9,
+    12,
+    12
+   ],
+   "directions (fields on minus 16 generators)": 18,
+   "U(1) rank": 14,
+   "D-flat point with every |v| below 0.6": false
+  },
+  {
+   "off": [
+    "(2, 0)",
+    "(35, 1)",
+    "(48, 0)",
+    "(72, 0)"
+   ],
+   "on": [],
+   "fields on": 34,
+   "F equations with a term, by degree": [
+    8,
+    8,
+    8
+   ],
+   "directions (fields on minus 16 generators)": 18,
+   "U(1) rank": 14,
+   "D-flat point with every |v| below 0.6": false
+  },
+  {
+   "off": [
+    "(3, 0)",
+    "(33, 1)",
+    "(48, 0)",
+    "(73, 0)"
+   ],
+   "on": [],
+   "fields on": 34,
+   "F equations with a term, by degree": [
+    9,
+    10,
+    11
+   ],
+   "directions (fields on minus 16 generators)": 18,
+   "U(1) rank": 14,
+   "D-flat point with every |v| below 0.6": false
+  },
+  {
+   "off": [
+    "(33, 1)",
+    "(48, 0)",
+    "(61, 1)",
+    "(69, 0)"
+   ],
+   "on": [],
+   "fields on": 34,
+   "F equations with a term, by degree": [
+    10,
+    11,
+    12
+   ],
+   "directions (fields on minus 16 generators)": 18,
+   "U(1) rank": 14,
+   "D-flat point with every |v| below 0.6": false
+  },
+  {
+   "off": [
+    "(33, 1)",
+    "(48, 0)",
+    "(64, 0)",
+    "(69, 0)"
+   ],
+   "on": [],
+   "fields on": 34,
+   "F equations with a term, by degree": [
+    11,
+    13,
+    14
+   ],
+   "directions (fields on minus 16 generators)": 18,
+   "U(1) rank": 14,
+   "D-flat point with every |v| below 0.6": false
+  },
+  {
+   "off": [
+    "(33, 1)",
+    "(48, 0)",
+    "(69, 0)",
+    "(113, 0)"
+   ],
+   "on": [],
+   "fields on": 34,
+   "F equations with a term, by degree": [
+    11,
+    13,
+    14
+   ],
+   "directions (fields on minus 16 generators)": 18,
+   "U(1) rank": 14,
+   "D-flat point with every |v| below 0.6": false
+  },
+  {
+   "off": [
+    "(35, 1)",
+    "(48, 0)",
+    "(54, 0)",
+    "(59, 2)"
+   ],
+   "on": [],
+   "fields on": 34,
+   "F equations with a term, by degree": [
+    11,
+    12,
+    12
+   ],
+   "directions (fields on minus 16 generators)": 18,
+   "U(1) rank": 14,
+   "D-flat point with every |v| below 0.6": false
+  },
+  {
+   "off": [
+    "(35, 1)",
+    "(59, 2)",
+    "(69, 0)",
+    "(111, 0)"
+   ],
+   "on": [],
+   "fields on": 34,
+   "F equations with a term, by degree": [
+    10,
+    11,
+    12
+   ],
+   "directions (fields on minus 16 generators)": 18,
+   "U(1) rank": 14,
+   "D-flat point with every |v| below 0.6": false
+  },
+  {
+   "off": [
+    "(35, 1)",
+    "(69, 0)",
+    "(92, 1)",
+    "(111, 0)"
+   ],
+   "on": [],
+   "fields on": 34,
+   "F equations with a term, by degree": [
+    10,
+    11,
+    12
+   ],
+   "directions (fields on minus 16 generators)": 18,
+   "U(1) rank": 14,
+   "D-flat point with every |v| below 0.6": false
+  },
+  {
+   "off": [
+    "(48, 0)",
+    "(69, 0)",
+    "(94, 0)",
+    "(123, 0)"
+   ],
+   "on": [],
+   "fields on": 34,
+   "F equations with a term, by degree": [
+    9,
+    12,
+    13
+   ],
+   "directions (fields on minus 16 generators)": 18,
+   "U(1) rank": 14,
+   "D-flat point with every |v| below 0.6": false
+  }
+ ]
+}

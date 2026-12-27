@@ -1,0 +1,240 @@
+{
+ "vector masses, GeV": [
+  6.714647505926054e+17,
+  6.721379022412877e+17
+ ],
+ "rows": [
+  {
+   "point": "old point, law A draw 0, stored 3.41",
+   "chosen": [
+    "u",
+    "d",
+    "e"
+   ],
+   "second program: with the vectors, m_S free": [
+    3.19,
+    9.2,
+    2500.0
+   ],
+   "the same without the vectors": [
+    3.19,
+    9.2,
+    2500.0
+   ],
+   "with the vectors, m_S >= 3.1e10": [
+    5.82,
+    13.7,
+    40000000000.0
+   ],
+   "without, m_S >= 3.1e10": [
+    5.82,
+    13.7,
+    40000000000.0
+   ],
+   "without, m_S >= 3.1e10, chosen masses not below m_S": [
+    5.82,
+    13.7,
+    40000000000.0
+   ],
+   "with the vectors, m_S free, chosen masses not below m_S": [
+    3.19,
+    9.2,
+    2500.0
+   ],
+   "first program: without the vectors, m_S >= 3.1e10": [
+    6.62,
+    14.0,
+    40000000000.0
+   ],
+   "without, m_S free": [
+    3.34,
+    9.8,
+    2500.0
+   ],
+   "with the vectors, m_S >= 3.1e10 ": [
+    6.62,
+    14.0,
+    40000000000.0
+   ],
+   "with the vectors, m_S free": [
+    3.34,
+    9.8,
+    2500.0
+   ]
+  },
+  {
+   "point": "old point, law A draw 1, stored 3.50",
+   "chosen": [
+    "u",
+    "d",
+    "e"
+   ],
+   "second program: with the vectors, m_S free": [
+    3.23,
+    9.1,
+    2500.0
+   ],
+   "the same without the vectors": [
+    3.23,
+    9.1,
+    2500.0
+   ],
+   "with the vectors, m_S >= 3.1e10": [
+    5.81,
+    13.7,
+    40000000000.0
+   ],
+   "without, m_S >= 3.1e10": [
+    5.81,
+    13.7,
+    40000000000.0
+   ],
+   "without, m_S >= 3.1e10, chosen masses not below m_S": [
+    5.81,
+    13.7,
+    40000000000.0
+   ],
+   "with the vectors, m_S free, chosen masses not below m_S": [
+    3.23,
+    9.1,
+    2500.0
+   ],
+   "first program: without the vectors, m_S >= 3.1e10": [
+    6.49,
+    14.0,
+    40000000000.0
+   ],
+   "without, m_S free": [
+    3.42,
+    9.8,
+    2500.0
+   ],
+   "with the vectors, m_S >= 3.1e10 ": [
+    6.49,
+    14.0,
+    40000000000.0
+   ],
+   "with the vectors, m_S free": [
+    3.42,
+    9.8,
+    2500.0
+   ]
+  },
+  {
+   "point": "old point, law A draw 2, stored 3.54",
+   "chosen": [
+    "u",
+    "d",
+    "e"
+   ],
+   "second program: with the vectors, m_S free": [
+    3.26,
+    9.1,
+    2500.0
+   ],
+   "the same without the vectors": [
+    3.26,
+    9.1,
+    2500.0
+   ],
+   "with the vectors, m_S >= 3.1e10": [
+    5.87,
+    13.7,
+    40000000000.0
+   ],
+   "without, m_S >= 3.1e10": [
+    5.87,
+    13.7,
+    40000000000.0
+   ],
+   "without, m_S >= 3.1e10, chosen masses not below m_S": [
+    5.87,
+    13.7,
+    40000000000.0
+   ],
+   "with the vectors, m_S free, chosen masses not below m_S": [
+    3.26,
+    9.1,
+    2500.0
+   ],
+   "first program: without the vectors, m_S >= 3.1e10": [
+    6.58,
+    14.0,
+    40000000000.0
+   ],
+   "without, m_S free": [
+    3.48,
+    9.8,
+    2500.0
+   ],
+   "with the vectors, m_S >= 3.1e10 ": [
+    6.58,
+    14.0,
+    40000000000.0
+   ],
+   "with the vectors, m_S free": [
+    3.48,
+    9.8,
+    2500.0
+   ]
+  },
+  {
+   "point": "new point (m2-redo line 0), law A draw 0, stored 8.08",
+   "chosen": [
+    "u",
+    "d",
+    "e"
+   ],
+   "second program: with the vectors, m_S free": [
+    2.85,
+    10.2,
+    2500.0
+   ],
+   "the same without the vectors": [
+    2.85,
+    10.2,
+    2500.0
+   ],
+   "with the vectors, m_S >= 3.1e10": [
+    6.79,
+    14.0,
+    40000000000.0
+   ],
+   "without, m_S >= 3.1e10": [
+    6.79,
+    14.0,
+    40000000000.0
+   ],
+   "without, m_S >= 3.1e10, chosen masses not below m_S": [
+    6.79,
+    14.0,
+    40000000000.0
+   ],
+   "with the vectors, m_S free, chosen masses not below m_S": [
+    2.85,
+    10.2,
+    2500.0
+   ],
+   "first program: without the vectors, m_S >= 3.1e10": [
+    8.08,
+    14.0,
+    40000000000.0
+   ],
+   "without, m_S free": [
+    2.96,
+    10.8,
+    2500.0
+   ],
+   "with the vectors, m_S >= 3.1e10 ": [
+    8.08,
+    14.0,
+    40000000000.0
+   ],
+   "with the vectors, m_S free": [
+    2.96,
+    10.8,
+    2500.0
+   ]
+  }
+ ]
+}

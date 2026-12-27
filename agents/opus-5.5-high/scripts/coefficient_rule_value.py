@@ -130,6 +130,23 @@ def modp(P, p):
     return {k: Fr(v).numerator * pow(Fr(v).denominator, -1, p) % p for k, v in P.items()}
 
 
+def settle(r, polys, cs, residue):
+    """(rational, certain?) from residue(components, p) at the primes of cs; if the rational is small but not certain, the primes MORE are asked."""
+    res = [(residue(c, p), p) for p, c in cs]
+    f, good = ratio(res)
+    if f is not None and not good and chance(f, res) < 0.05:
+        try:
+            for p in MORE:
+                c = r.comps(p, [modp(P, p) for P in polys])
+                if c is None:
+                    return res, False
+                res.append((residue(c, p), p))
+        except MemoryError:
+            return res, False
+        f, good = ratio(res)
+    return (f, True) if good else (res, False)
+
+
 def solve(terms, n, volumes, primes=PRIMES):
     """(value / (2 pi)^n Lambda^n as float, sum w lambda lambda, V) or a string."""
     r = Value(terms, n)
@@ -145,23 +162,13 @@ def solve(terms, n, volumes, primes=PRIMES):
         return "too large"
     if any(c is None for _, c in cs):
         return "eigenspace of dimension > 1"
-    def residue(p, c):
-        return sum(w.numerator * pow(w.denominator, -1, p) * c[1 + 2 * i] * c[2 + 2 * i] for i, w in enumerate(r.w)) % p, p
 
-    tot = [residue(p, c) for p, c in cs]
-    T, good = ratio(tot)
-    if T is not None and not good and chance(T, tot) < 0.05:     # perhaps true, perhaps an accident: ask more primes
-        try:
-            for p in MORE:
-                c = r.comps(p, [modp(P, p) for P in polys])
-                if c is None:
-                    return "eigenspace of dimension > 1"
-                tot.append(residue(p, c))
-        except MemoryError:
-            return ("lambda not certain", tot)
-        T, good = ratio(tot)
+    def residue(c, p):
+        return sum(w.numerator * pow(w.denominator, -1, p) * c[1 + 2 * i] * c[2 + 2 * i] for i, w in enumerate(r.w)) % p
+
+    T, good = settle(r, polys, cs, residue)
     if not good:
-        return ("lambda not rational", tot)
+        return ("lambda not rational", T)
     if T == 0:
         return 0.0, T, None
     # the volume: one solvable member of the family
@@ -204,7 +211,7 @@ def volume(r, n, rf, H, primes, most=3):
             cs = [(p, r.comps(p, [modp(H, p), modp(P, p)])) for p in primes]
             if any(c is None for _, c in cs):
                 return None
-            lam, good = ratio([(c[1], p) for p, c in cs])
+            lam, good = settle(r, [H, P], cs, lambda c, p: c[1])
             if not good or lam == 0:
                 continue
             return tot / float(lam) / (2 * math.pi) ** n / float(cr.lam()) ** n, [str(k) for k in extra], str(lam)

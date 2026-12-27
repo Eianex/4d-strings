@@ -1,0 +1,441 @@
+{
+"note": "Task degree6-audit. low: degree 3 and 4 calculated again; stored: identities of the stored files; degree 5 to 7: values calculated again against the stored ones, and identities.",
+"low": [
+{
+"content": "M15",
+"oscillator states left out": 0,
+"generators": 18,
+"generators against the algebra": 5.551115123125783e-16,
+"cubics": 180,
+"cubics, different when the pictures change": 0.0,
+"cubic amplitudes calculated": 1080,
+"cubics, largest violation": 1.3519523765954512e-16,
+"cubic identities": 388,
+"with two or more terms": 388,
+"quartics in the sample": 51,
+"quartics, different when order and pictures change": 1.6764454269235785e-09,
+"seconds": 4
+},
+{
+"content": "M4",
+"oscillator states left out": 0,
+"generators": 22,
+"generators against the algebra": 2.220446049250313e-16,
+"cubics": 174,
+"cubics, different when the pictures change": 0.0,
+"cubic amplitudes calculated": 1044,
+"cubics, largest violation": 1.3519523765954512e-16,
+"cubic identities": 432,
+"with two or more terms": 432,
+"quartics in the sample": 74,
+"quartics, different when order and pictures change": 1.6764454269235785e-09,
+"seconds": 5
+},
+{
+"content": "M1",
+"oscillator states left out": 0,
+"generators": 16,
+"generators against the algebra": 2.220446049250313e-16,
+"cubics": 371,
+"cubics, different when the pictures change": 0.0,
+"cubic amplitudes calculated": 2226,
+"cubics, largest violation": 1.3519523765954512e-16,
+"cubic identities": 952,
+"with two or more terms": 952,
+"quartics in the sample": 103,
+"quartics, different when order and pictures change": 1.6764454269235785e-09,
+"seconds": 8
+},
+{
+"content": "M2",
+"oscillator states left out": 0,
+"generators": 24,
+"generators against the algebra": 4.996003610813204e-16,
+"cubics": 123,
+"cubics, different when the pictures change": 0.0,
+"cubic amplitudes calculated": 738,
+"cubics, largest violation": 1.3519523765954512e-16,
+"cubic identities": 356,
+"with two or more terms": 356,
+"quartics in the sample": 87,
+"quartics, different when order and pictures change": 1.6764454269235785e-09,
+"seconds": 4
+},
+{
+"content": "M12",
+"oscillator states left out": 0,
+"generators": 24,
+"generators against the algebra": 4.440892098500624e-16,
+"cubics": 221,
+"cubics, different when the pictures change": 0.0,
+"cubic amplitudes calculated": 1326,
+"cubics, largest violation": 1.4080039260381202e-16,
+"cubic identities": 638,
+"with two or more terms": 638,
+"quartics in the sample": 60,
+"quartics, different when order and pictures change": 1.6764454269235785e-09,
+"seconds": 4
+},
+{
+"content": "M6",
+"oscillator states left out": 0,
+"generators": 12,
+"generators against the algebra": 4.440892098500624e-16,
+"cubics": 206,
+"cubics, different when the pictures change": 0.0,
+"cubic amplitudes calculated": 1236,
+"cubics, largest violation": 9.720028086279986e-17,
+"cubic identities": 404,
+"with two or more terms": 404,
+"quartics in the sample": 80,
+"quartics, different when order and pictures change": 1.6764454269235785e-09,
+"seconds": 6
+},
+{
+"content": "M7",
+"oscillator states left out": 0,
+"generators": 20,
+"generators against the algebra": 4.440892098500625e-16,
+"cubics": 135,
+"cubics, different when the pictures change": 0.0,
+"cubic amplitudes calculated": 810,
+"cubics, largest violation": 1.3519523765954512e-16,
+"cubic identities": 352,
+"with two or more terms": 352,
+"quartics in the sample": 56,
+"quartics, different when order and pictures change": 1.005867167336305e-09,
+"seconds": 5
+},
+{
+"content": "C28",
+"oscillator states left out": 0,
+"generators": 10,
+"generators against the algebra": 4.579669976578769e-16,
+"cubics": 217,
+"cubics, different when the pictures change": 0.0,
+"cubic amplitudes calculated": 1302,
+"cubics, largest violation": 1.3746195546264554e-16,
+"cubic identities": 396,
+"with two or more terms": 396,
+"quartics in the sample": 85,
+"quartics, different when order and pictures change": 1.1854259795995858e-09,
+"seconds": 5
+},
+{
+"content": "C2",
+"oscillator states left out": 0,
+"generators": 8,
+"generators against the algebra": 2.220446049250313e-16,
+"cubics": 252,
+"cubics, different when the pictures change": 0.0,
+"cubic amplitudes calculated": 1512,
+"cubics, largest violation": 7.782922479307415e-17,
+"cubic identities": 418,
+"with two or more terms": 418,
+"quartics in the sample": 142,
+"quartics, different when order and pictures change": 1.6764453993308205e-09,
+"seconds": 5
+},
+{
+"content": "M3",
+"oscillator states left out": 4,
+"generators": 20,
+"generators against the algebra": 8.881784197001252e-16,
+"fields next to an oscillator state (generator, field)": 16,
+"cubics": 171,
+"cubics, different when the pictures change": 0.0,
+"cubic amplitudes calculated": 1026,
+"cubics, largest violation": 1.3519523765954512e-16,
+"cubic identities": 426,
+"with two or more terms": 426,
+"quartics in the sample": 87,
+"quartics, different when order and pictures change": 1.6764454269235785e-09,
+"seconds": 6
+}
+],
+"high": {
+"M1": {
+"5": {
+"stored values": 13,
+"agree": 13,
+"differ": [],
+"without a value then and now": 0,
+"stored, not calculable now": 0,
+"closed values against their integral": 0,
+"largest difference there, in errors": 0.0,
+"identities": 22,
+"with every term calculated": 22,
+"largest sum, exact terms": 2.220446049250313e-16,
+"largest sum in errors, with integrals": null,
+"different relations between different values": 0,
+"largest of these in errors": null
+},
+"6": {
+"stored values": 31,
+"agree": 31,
+"differ": [],
+"without a value then and now": 9,
+"stored, not calculable now": 0,
+"closed values against their integral": 4,
+"largest difference there, in errors": 1.6174441190540565,
+"identities": 84,
+"with every term calculated": 60,
+"largest sum, exact terms": 3.3306690738754696e-16,
+"largest sum in errors, with integrals": 1.9815262986557462e-14,
+"different relations between different values": 1,
+"largest of these in errors": 3.3306690738754696e-09
+},
+"7": {
+"stored values": 22,
+"agree": 22,
+"differ": [],
+"without a value then and now": 4,
+"stored, not calculable now": 0,
+"closed values against their integral": 0,
+"largest difference there, in errors": 0.0,
+"identities": 94,
+"with every term calculated": 82,
+"largest sum, exact terms": null,
+"largest sum in errors, with integrals": 1.0743688633884931,
+"different relations between different values": 2,
+"largest of these in errors": 1.0743688633884931
+}
+},
+"M4": {
+"5": {
+"stored values": 63,
+"agree": 63,
+"differ": [],
+"without a value then and now": 0,
+"stored, not calculable now": 0,
+"closed values against their integral": 0,
+"largest difference there, in errors": 0.0,
+"identities": 322,
+"with every term calculated": 322,
+"largest sum, exact terms": 4.558992297975902e-16,
+"largest sum in errors, with integrals": null,
+"different relations between different values": 5,
+"largest of these in errors": 4.558992297975903e-09
+},
+"6": {
+"stored values": 35,
+"agree": 35,
+"differ": [],
+"without a value then and now": 13,
+"stored, not calculable now": 0,
+"closed values against their integral": 13,
+"largest difference there, in errors": 1.498304128427294,
+"identities": 252,
+"with every term calculated": 194,
+"largest sum, exact terms": 8.65956056235493e-17,
+"largest sum in errors, with integrals": 3.614393971433695e-14,
+"different relations between different values": 1,
+"largest of these in errors": 2.7755575615628914e-10
+},
+"7": {
+"stored values": 12,
+"agree": 12,
+"differ": [],
+"without a value then and now": 11,
+"stored, not calculable now": 0,
+"closed values against their integral": 0,
+"largest difference there, in errors": 0.0,
+"identities": 116,
+"with every term calculated": 72,
+"largest sum, exact terms": null,
+"largest sum in errors, with integrals": 1.5253341454921134,
+"different relations between different values": 4,
+"largest of these in errors": 1.5253341454921134
+}
+},
+"M15": {
+"5": {
+"stored values": 2,
+"agree": 2,
+"differ": [],
+"without a value then and now": 0,
+"stored, not calculable now": 0,
+"closed values against their integral": 0,
+"largest difference there, in errors": 0.0,
+"identities": 4,
+"with every term calculated": 4,
+"largest sum, exact terms": 0.0,
+"largest sum in errors, with integrals": null,
+"different relations between different values": 1,
+"largest of these in errors": 0
+},
+"6": {
+"stored values": 52,
+"agree": 48,
+"differ": [
+[
+"11.0 1.1 6.2 33.0 41.0 81.2",
+2.745470463266203,
+0.011866912591071508,
+0.001645209739175684
+],
+[
+"11.2 1.1 6.0 33.2 41.0 81.0",
+2.7454704632662033,
+0.011866912591071511,
+0.0016452097391756843
+],
+[
+"114.0 6.2 33.0 41.0 48.1 81.2",
+-2.745470463266213,
+-0.011866912591071479,
+0.0016452097391756798
+],
+[
+"114.4 6.0 33.2 41.0 48.1 81.0",
+-2.745470463266213,
+-0.011866912591071475,
+0.0016452097391756793
+]
+],
+"without a value then and now": 6,
+"stored, not calculable now": 0,
+"closed values against their integral": 3,
+"largest difference there, in errors": 0.6123807435473096,
+"identities": 310,
+"with every term calculated": 280,
+"largest sum, exact terms": 5.551115123125783e-17,
+"largest sum in errors, with integrals": 1.0741420889518678,
+"different relations between different values": 7,
+"largest of these in errors": 1.0741420889518678
+}
+},
+"M12": {
+"6": {
+"stored values": 27,
+"agree": 27,
+"differ": [],
+"without a value then and now": 0,
+"stored, not calculable now": 0,
+"closed values against their integral": 14,
+"largest difference there, in errors": 2.930640251682646,
+"identities": 285,
+"with every term calculated": 285,
+"largest sum, exact terms": 6.661338147750939e-16,
+"largest sum in errors, with integrals": 0.9079964504218637,
+"different relations between different values": 5,
+"largest of these in errors": 0.9079964504218637
+},
+"5": {
+"stored values": 7,
+"agree": 7,
+"differ": [],
+"without a value then and now": 0,
+"stored, not calculable now": 0,
+"closed values against their integral": 0,
+"largest difference there, in errors": 0.0,
+"identities": 52,
+"with every term calculated": 52,
+"largest sum, exact terms": 1.4080039260381202e-16,
+"largest sum in errors, with integrals": 0.0,
+"different relations between different values": 0,
+"largest of these in errors": null
+},
+"7": {
+"stored values": 45,
+"agree": 42,
+"differ": [],
+"without a value then and now": 0,
+"stored, not calculable now": 3,
+"closed values against their integral": 0,
+"largest difference there, in errors": 0.0,
+"identities": 561,
+"with every term calculated": 511,
+"largest sum, exact terms": null,
+"largest sum in errors, with integrals": 1.1188602786517687,
+"different relations between different values": 14,
+"largest of these in errors": 1.1188602786517687
+}
+}
+},
+"older files": {
+"exact_higher_b565_five.json": {
+"stored": 134,
+"counts": {
+"agrees": 134,
+"identities satisfied": 570
+},
+"largest sum, exact identities": 1.4693746219762716e-11,
+"largest sum in errors, with integrals": 1.7243673444362808,
+"differ": [],
+"violated": 0
+},
+"exact_higher_b565_six_new.json": {
+"stored": 14,
+"counts": {
+"agrees": 14,
+"identities satisfied": 84
+},
+"largest sum, exact identities": 0.0,
+"largest sum in errors, with integrals": 0.8349035388403615,
+"differ": [],
+"violated": 0
+},
+"b565_redo_exact_higher_six.json": {
+"stored": 132,
+"counts": {
+"agrees": 90,
+"identities satisfied": 538,
+"both zero": 42
+},
+"largest sum, exact identities": 0.0,
+"largest sum in errors, with integrals": 0.45836794426432476,
+"differ": [],
+"violated": 0
+},
+"exact_higher_b565_six_two.json": {
+"stored": 578,
+"counts": {
+"agrees": 404,
+"identities satisfied": 2634,
+"both zero": 174,
+"identities incomplete": 288
+},
+"largest sum, exact identities": 0.0,
+"largest sum in errors, with integrals": 1.839878692903578,
+"differ": [],
+"violated": 0
+},
+"structure_551d_degree5.json": {
+"stored": 10,
+"counts": {
+"both zero": 1,
+"identities satisfied": 34,
+"agrees": 9
+},
+"largest sum, exact identities": 0.0,
+"largest sum in errors, with integrals": 1.4139572147928254,
+"differ": [],
+"violated": 0
+},
+"higher_couplings_28_five.json:exact,_no_twist_fields": {
+"stored": 392,
+"counts": {
+"agrees": 107,
+"identities satisfied": 904,
+"both zero": 89
+},
+"largest sum, exact identities": 9.16791187410837e-09,
+"largest sum in errors, with integrals": 0.0,
+"differ": [],
+"violated": 0
+},
+"higher_couplings_28_five.json:two_twist_fields": {
+"stored": 514,
+"counts": {
+"agrees": 98,
+"identities satisfied": 514,
+"both zero": 74
+},
+"largest sum, exact identities": 0.0,
+"largest sum in errors, with integrals": 2.5901970889294597,
+"differ": [],
+"violated": 0
+}
+}
+}

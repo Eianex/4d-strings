@@ -7,6 +7,7 @@ D = d^k W. The exchange of massless fields is itself invariant, so it cannot cau
 low FIELDS.pkl NAME OUT.jsonl [STEP]          degree 3: every cubic, every choice of pictures, all identities; the generators close; degree 4: every STEP-th quartic with at most two twist fields in several orders
 stored                                        degrees 3 and 4: identities of the stored files that keep their generators, and the least violation when one sign is changed
 high FIELDS.pkl LABELS.pkl ROWS.json NAME OUT.json SAMPLES [DEGREES] [SECONDS]       degree 5 to 7: every stored value of a file of m4_exact_coefficients again, with its partners in the identities
+fields FIELDS.pkl NAME OUT.json SAMPLES MOST FILE[:KEY] ...     the same for the older files (field numbers, mu)
 """
 
 import itertools
@@ -138,7 +139,7 @@ FILES = {"M3": ("b565_top_rule_quartic.json", "B565D9970A05"), "M4": ("c14c_chos
 OSCILLATOR = {"M3": (32, 44, 51, 255)}                                       # numbers of the states with an oscillator (b565_descent_zeros.amplitude)
 
 
-def stored():
+def stored(write=True):
     out = []
     for name, f in FILES.items():
         d = json.loads((DATA / f[0]).read_text())
@@ -151,14 +152,13 @@ def stored():
         for key, k in (("C3", 3), ("lambda", 4)):
             c = {tuple(sorted(t)): z for t, z in d[key]}
             no = {tuple(sorted(t[0] if isinstance(t[0], list) else t)) for t in [*d["unknown"], *d["C3 oscillator"]]}
-            sel = lambda q: not any(x in no for x in q)  # noqa: E731
             seen, bad, n, m2, left, single = set(), 0.0, 0, 0, 0, {}
             for m in c:
                 for key2, row in w.of(m).items():
                     if key2 in seen:
                         continue
                     seen.add(key2)
-                    if not sel(row):
+                    if no & set(row):
                         left += 1
                         continue
                     v = [z * c.get(q, 0) for q, z in row.items()]
@@ -170,8 +170,10 @@ def stored():
             r |= {f"degree {k}: terms": len(c), f"degree {k}: largest violation": bad, f"degree {k}: identities": n, f"degree {k}: with two or more terms": m2, f"degree {k}: identities with an unknown term": left,
                   f"degree {k}: non-zero terms in some identity": f"{len(single)} of {sum(abs(z) > 1e-6 for z in c.values())}", f"degree {k}: least violation after one sign change": min(single.values(), default=None)}
         out.append(r)
-        print(json.dumps(r), flush=True)
-    (DATA / "degree6_audit_stored.json").write_text(json.dumps(out, indent=0) + "\n")
+        print(json.dumps(r) if write else r["content"], flush=True)
+    if write:
+        (DATA / "degree6_audit_stored.json").write_text(json.dumps(out, indent=0) + "\n")
+    return out
 
 
 class Values:
@@ -325,6 +327,57 @@ def high(path, labels, rows, name, out, samples=400000, degrees="5,6,7", seconds
         ex = [r for r in y if r["error"] < 1e-6]
         mo = [r for r in y if r["error"] >= 1e-6]
         print("degree", k, "identities", len(x), "complete", len(y), "| exact", len(ex), "largest", max((r["sum"] for r in ex), default=None), "| with integrals", len(mo), "largest in errors", max((r["sum"] / r["error"] for r in mo), default=None), flush=True)
+
+
+def fields(path, name, out, samples, most, *files):
+    """The older files, with field numbers and mu = d^k W: FILE[:KEY]. Every stored value (at most MOST per file, evenly spaced) against a new calculation, sign included, and in its identities (partners: stored value if there is one, else
+    calculated now)."""
+    t0 = time.time()
+    amp, d, gens = load(path)
+    lam = 2.235260532105804
+    no = {int(n): d["new"][i] for i, n in enumerate(d.get("number", range(len(d["new"]) + d["left out"]))) if i in d["new"]}
+    w, val, res = Identities(gens, algebra(amp, gens)[1]), Values(amp, samples, str(out) + ".values"), {}
+    for file in files:
+        f, key = (file.split(":") + ["rows"])[:2]
+        st, rows = {}, json.loads((DATA / f).read_text())[key.replace("_", " ")]
+        for r in rows:
+            q, v, e = (r["fields"], r.get("mu"), r.get("error", r.get("spread")) or 0) if isinstance(r, dict) else (r[0], r[1], r[2] if len(r) > 2 else 1e-7)
+            if v is not None and all(i in no for i in q) and (e or 0) < 100:
+                st[tuple(sorted(no[i] for i in q))] = v / lam ** (len(q) - 3), (e or 0) / lam ** (len(q) - 3)
+        stat, off, bad, seen, worst = Counter(), [], [], set(), [0.0, 0.0]
+        for m in list(st)[:: max(1, len(st) // int(most))]:
+            b, (v, e) = best(val(m)), st[m]
+            if b is None:
+                stat["not calculated now"] += 1
+            else:
+                same = [abs(b[0] - v), abs(b[0] + v)]
+                lim = max(4 * np.hypot(b[1], e), 1e-6)
+                zero = max(abs(b[0]), abs(v)) < lim
+                word = "both zero" if zero else "agrees" if same[0] < lim else "opposite sign" if same[1] < lim else "DIFFERENT"
+                stat[word] += 1
+                if word not in ("agrees", "both zero"):
+                    off.append([list(map(int, m)), v, e, val(m), word])
+            for k, row in w.of(m).items():
+                if k in seen or len(row) < 2:
+                    continue
+                seen.add(k)
+                x = [(z, st[t] if t in st else best(val(t))) for t, z in row.items()]
+                if any(y is None for _, y in x):
+                    stat["identities incomplete"] += 1
+                    continue
+                r, dr = abs(sum(z * y[0] for z, y in x)), float(np.sqrt(sum(abs(z * y[1]) ** 2 for z, y in x)))
+                n = r / max(dr, 1e-7)
+                worst[dr > 1e-6] = max(worst[dr > 1e-6], n if dr > 1e-6 else r)
+                stat["identities satisfied" if n < 4 or r < 1e-5 else "identities VIOLATED"] += 1
+                if not (n < 4 or r < 1e-5):
+                    y = [(z, best(val(t))) for t, z in row.items()]
+                    bad.append({"sum": float(r), "error": dr, "terms": [[list(map(int, t)), st.get(t), val(t)] for t in row], "sum with the new values": None if any(z is None for _, z in y) else [float(abs(sum(a * z[0] for a, z in y))), float(np.sqrt(sum(abs(a * z[1]) ** 2 for a, z in y)))]})
+            val.save()
+        res[file] = {"stored": len(st), "counts": dict(stat), "largest sum, exact identities": worst[0], "largest sum in errors, with integrals": worst[1], "values that differ": off, "violated": bad}
+        print(name, file, len(st), dict(stat), "largest", worst, f"{time.time() - t0:.0f} s", flush=True)
+        for x in off[:6]:
+            print("   ", x, flush=True)
+        Path(out).write_text(json.dumps(res, indent=0) + "\n")
 
 
 if __name__ == "__main__":

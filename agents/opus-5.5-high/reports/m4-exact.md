@@ -79,11 +79,15 @@ W lleva (g_st Λ)^(k−3) · r · campos, con Λ = 2,235. Están en `data/m4_exa
 | sin ecuación hasta grado 8 | 29 |
 | sin cero en 12 arranques | 106 |
 
-**Una advertencia que tumba a varios.** A grado 9 y 10 aparecen ecuaciones nuevas. Las partes de 27 y de 20 vevs pierden el cero. La de 24 lo conserva, pero con peso alto 0,6. Un cero a grado 8 con ecuaciones pendientes no vale: hay que contar los campos que pueden tener ecuación algún día.
+**Una advertencia que tumba a casi todos.** Entre grado 9 y 11 aparecen ecuaciones nuevas. Repetí la búsqueda a grado 11 en los 89 con peso menor que 1 o sin ecuación: **68 se quedan sin cero**. Quedan 21, y a muchos les faltan más ecuaciones por aparecer que direcciones libres tienen.
+Con peso alto menor que 0,35 y sin más ecuaciones pendientes que planas quedan **tres: 35, 29 y 25 vevs**. Un cero a grado 8 con ecuaciones pendientes no vale: hay que contar los campos que pueden tener ecuación algún día.
 
 **M4, 35 vevs** (*numerical*): 11 campos pueden tener ecuación a algún grado y los 11 la tienen ya a grado 11. El cero sigue ahí, a grados 11 y 12, con 9 planas complejas de sobra. Es el resultado de existencia más firme de esta tarea. Que la serie completa converja no está probado.
 
 **M4, 25 vevs** (*numerical*): cinco ecuaciones las fijan términos calculados (31.2, 44, 50, 51 y 57). Las otras cinco (4.2, 14, 42, 53 y 90) solo tienen términos de grado 6 a 10 sin calcular. El cero existe en todos los sorteos, pero esa mitad **depende de ellos**. Al pasar de grado 10 a 11 no lo sigue el método de Newton; reaparece desde arranques al azar (26 a 28 de 30) a grados 11, 12 y 13.
+
+**M4, 29 vevs, candidato sin certificar** (*numerical*): las 14 ecuaciones posibles ya están, vev mayor 0,34, peso alto 0,12 en el mejor sorteo y hasta 3 en el peor. Aparece en los 8 sorteos y se sigue hasta grado 13.
+Pero V se para en 10⁻⁴² y **no cumple la regla de 10⁻⁵⁰**. Parece el redondeo a 16 cifras de los coeficientes sorteados, porque las ecuaciones no son todas independientes; no lo he demostrado. Materia: todas las parejas de color y e pesan más de 3·10¹¹ GeV y hay un top cúbico, pero quedan tres pares de dobletes de más hasta 10 vevs. Fallo de fuerzas 6,4.
 
 ## 4. Materia, fuerzas y protón en el mejor: M4 con 25 vevs
 
@@ -135,16 +139,16 @@ M1 lo lleva ahora `m1-exact`. Lo que sigue es de esta rama:
 - **R8144** (*numerical*): C14C91A0588D has a 35-vev set with a zero of F and D (V below 1e-110, largest vev 0.23) set by the exact cubic and quartic terms, present in 12 of 12 draws and at degree 12, where all 11 F equations allowed by the charges are present; its matter is not realistic.
 - **R8145** (*numerical*): C14C91A0588D has a 25-vev set, mu allowed in K, with a zero to degree 13 in all draws at which only the three families and one Higgs pair are light; five of its ten F equations rest on uncalculated coefficients, W gives mass to one up and one down quark only, and 1/alpha misses by 8.
 - **R8146** (*numerical*): 551D40AD725A has 32- and 37-vev sets, mu allowed in K and no QdL, LLe or udd, with zeros set by exact cubic and quartic terms (largest vev 0.18 and 0.25) that persist to degree 10.
-- **R8147** (*numerical*): Among 225 parts and sets of C14C91A0588D with mu allowed in K, 38 have a zero to degree 8 whose terms of degree 5 and more are below 0.2 of the lower ones; some lose it when new equations appear at degree 9 or 10.
+- **R8147** (*numerical*): Of 89 parts and sets of C14C91A0588D with mu allowed in K that pass at degree 8, 68 show no zero at degree 11 in twelve starts, because new F equations appear; three (35, 29 and 25 vevs) keep one with small high-degree terms and no more pending equations than flat directions.
 
 R8148 y R8149 quedan libres.
 
 ## 9. Siguiente paso exacto
 
 1. **M4 (25):** calcular los términos de grado 6 con cuatro campos de torsión de las ecuaciones 14 y 53, y los de grado 9 de 4.2 y 90. Son los que deciden si el cero es del modelo.
-2. **M4, otras partes:** pasar a grado 12 los 38 candidatos con peso alto menor que 0,2, y descartar antes los que tengan más ecuaciones posibles que direcciones libres.
+2. **M4 (29):** guardar los coeficientes sorteados con más cifras y ver si V baja de 10⁻⁵⁰; después, mirar a qué orden pesan los tres dobletes de más.
 3. **M1 (35):** seguirlo a grado 12 y calcular sus coeficientes de grado 5 y 6. Es de `m1-exact`.
 
-**Reproducir** (en `scripts/`): `m4_exact_scale.py` (¿caben vevs pequeños?), `m4_exact_subsets.py` y `m4_exact_flat.py` (partes), `m4_exact_coefficients.py` (coeficientes; necesita dos ficheros de `m12-higher`, dice cuáles), `m4_exact_zero.py` (32 vevs), `m4_exact_scan.py` (barrido), `m4_exact_controlled.py` (sorteos y grados), `m4_exact_point.py` (materia y fuerzas), `m4_exact_matter.py` (rangos de las partes).
+**Reproducir** (en `scripts/`): `m4_exact_scale.py` (¿caben vevs pequeños?), `m4_exact_subsets.py` y `m4_exact_flat.py` (partes), `m4_exact_coefficients.py` (coeficientes; necesita dos ficheros de `m12-higher`, dice cuáles), `m4_exact_zero.py` (32 vevs), `m4_exact_scan.py` (barridos a grado 8 y 11), `m4_exact_controlled.py` (sorteos y grados), `m4_exact_point.py` (materia y fuerzas), `m4_exact_matter.py` (rangos de las partes).
 Prueba dirigida: `scripts/m4_exact_test.py`, pasa. Repite en 80 cifras cinco ceros guardados (V < 10⁻⁵⁰), comprueba las cargas del argumento del §1 y un par de valores iguales por simetría.
 Datos: `data/m4_exact_*.json`.

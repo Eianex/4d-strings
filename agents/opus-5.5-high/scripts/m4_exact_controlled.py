@@ -19,6 +19,8 @@ def point(p, starts, seed=7):
     if not z:
         return 0, None, None
     V, y = p.sharp(p.small(z[0][1], steps=250))
+    if V > mp.mpf("1e-60"):                                        # a zero where the equations are nearly dependent: Newton is slow there
+        V, y = p.sharp(y, steps=60)
     return len(z), V, y
 
 
@@ -33,30 +35,31 @@ def main(labels, fields, cache, names, draws, starts, top, out, base=8):
     t0, n = time.time(), json.load(open(names))["names"]
     base = int(base)
     make = lambda seed, top=base: ez.problem(labels, n, seed, fields, cache, top)  # noqa: E731
-    res = {"names": n, "draws": []}
+    res, first = {"names": n, "draws": []}, None
     for s in range(1, int(draws) + 1):
         p = make(s)
         k, V, y = point(p, int(starts))
         r = {"draw": s, "zeros": k, "of": int(starts)} | (facts(p, V, y) if k else {})
         res["draws"].append(r)
         print(r, flush=True)
-        if k and "check" not in res:
+        if k and (first is None or (base > 8 and r["degree 5 and more over degree 3 and 4"] < first[2])):   # above degree 8: the draw with the least high terms
             res["terms"] = {f"{a} {b}": v for (a, b), v in sorted(p.stat.items())}
             res["misfit of the known coefficients to hidden invariants"] = p.worst
             res["vevs"] = [[float(y[i]), float(y[p.t.n + i])] for i in range(p.t.n)]
-            res["points"], res["check"], first = [{"vevs": res["vevs"]}], mv.export(p, p.last), (p, y)
+            res["points"], res["check"], first = [{"vevs": res["vevs"]}], mv.export(p, p.last), (p, y, r["degree 5 and more over degree 3 and 4"], s)
     if "check" in res:
-        p, y = first
+        p, y, _, s = first
+        res["draw kept"] = s
         res["drawn numbers scaled"], res["next degrees"] = [], []
         for x in (0.1, 0.3, 3, 10):
-            q = make(1)
+            q = make(s)
             q.val = np.where(np.array(q.known), q.val, q.val * x)
             q.c = [r if k else [(a * x, b) for a, b in r] for r, k in zip(q.c, q.known, strict=True)]
             k, V, z = point(q, int(starts))
             res["drawn numbers scaled"].append({"times": x, "zeros": k} | (facts(q, V, z) if k else {}))
             print(res["drawn numbers scaled"][-1], flush=True)
         for t in range(base + 1, int(top) + 1):
-            q = make(1, t)
+            q = make(s, t)
             z, new = q.newton(y), sorted({q.t.c.name[f] for f in q.f} - {p.t.c.name[f] for f in p.f})
             z = z[0] if isinstance(z, tuple) else z
             if z is None:                                          # the zero does not follow: search again from random starts

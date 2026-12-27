@@ -2371,6 +2371,92 @@
 "r": 0.16499652247076044,
 "error": 0.004597434271819382,
 "how": "integral, Monte Carlo"
+},
+{
+"F of": "3.0",
+"vevs": [
+"4.4",
+"13.0",
+"17.0",
+"84.1"
+],
+"degree": 5,
+"twist fields": 2,
+"r": 1.122462048309373,
+"error": 0.0,
+"how": "exact (closed form, 40 digits)"
+},
+{
+"F of": "88.2",
+"vevs": [
+"17.0",
+"23.0",
+"30.2",
+"75.0"
+],
+"degree": 5,
+"twist fields": 2,
+"r": 0.2883957826674661,
+"error": 0.0,
+"how": "exact (closed form, 40 digits)"
+},
+{
+"F of": "88.2",
+"vevs": [
+"17.0",
+"23.0",
+"38.0",
+"70.0"
+],
+"degree": 5,
+"twist fields": 2,
+"r": -0.2883957826674661,
+"error": 0.0,
+"how": "exact (closed form, 40 digits)"
+},
+{
+"F of": "81.0",
+"vevs": [
+"42.1",
+"56.0",
+"82.0",
+"96.1"
+],
+"degree": 5,
+"twist fields": 2,
+"r": 0.28061551207734325,
+"error": 0.0,
+"how": "exact (closed form, 40 digits)"
+},
+{
+"F of": "10.2",
+"vevs": [
+"35.1",
+"37.1",
+"38.0",
+"40.1",
+"91.0"
+],
+"degree": 6,
+"twist fields": 0,
+"r": 0.16666666666666663,
+"error": 0.0,
+"how": "closed value, coefficient rule"
+},
+{
+"F of": "58.1",
+"vevs": [
+"13.0",
+"37.1",
+"56.0",
+"82.0",
+"84.1"
+],
+"degree": 6,
+"twist fields": 2,
+"r": -0.4651512872818395,
+"error": 0.005463598614169457,
+"how": "integral, Monte Carlo"
 }
 ]
 }

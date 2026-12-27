@@ -141,3 +141,11 @@ Falta mirar si ese color ligero haría desintegrarse al protón: si no une quark
 @zsA6|z3z6|model|R|C|A6 (1, 1) con proporción 19/3||25 dic|agents/opus-5.5-high/reports/chosen-review.md; R7605; agents/opus-5.5-high/reports/local-z3xz6-siblings.md
 En reserva: las fuerzas siguen fallando con todas las masas libres, salvo que pares con color o con carga fraccionaria sean ligeros.
 Falta mirar si ese color ligero haría desintegrarse al protón: si no une quarks con leptones, pasaría a abierto. Cálculo a un lazo, un programa.
+
+@m2790sin|m2790|condition|O|C|2790 (2, 0) sin exigir paridad|30 campos; 6 tripletes; faltan 2 parejas|27 dic|agents/opus-5.5-high/reports/local-mu-nogo.md; R7897
+Abierto: sin paridad de materia, las reglas dejan un Higgs protegido, los seis tripletes con masa y tres familias. Quedan ligeros una segunda pareja de Higgs y una de carga fraccionaria.
+El choque que se había probado entre el Higgs y los tripletes es de las simetrías que cuidan del protón, no del modelo. Es un recuento de productos permitidos, no un equilibrio: en ese conjunto sobran al menos 11 condiciones, y sin paridad el protón no queda protegido.
+
+@a612sin|a612|condition|R|C|A6 (1, 2) sin exigir paridad|34 campos; faltan 7 parejas|27 dic|agents/opus-5.5-high/reports/local-mu-nogo.md; R7898
+En reserva: con un Higgs del top protegido caben las tres familias, pero siete parejas de más se quedan sin masa.
+Son una de tipo d, cinco fraccionarias y el triplete débil. Al equilibrio le sobran al menos 12 condiciones. Es un recuento de reglas, con un programa.

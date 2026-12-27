@@ -3820,3 +3820,84 @@ def test_r8030_r8069_stored_data_of_integration_22(capsys):
         assert float(re.search(r"sum of charges\| = (\S+)", text)[1]) < 1e-9
         assert float(re.search(r"sum q q q\| = (\S+)", text)[1]) < 1e-9
         assert sum(int(x) for x in re.findall(r"\d: (\d+)", text)) == 252
+
+
+def test_r7893_r8109_stored_data_of_integration_23(capsys):
+    """Stored numbers of four branches; the exact vacuum of T3 and its forces are computed again."""
+    import gzip
+    from pathlib import Path
+
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+
+    def packed(name):
+        return json.loads(gzip.decompress((root / f"{name}.json.gz").read_bytes()))
+
+    # coefficients invariant under the whole hidden group
+    sym = packed("sym_coefficients")
+    pairs = "L block of Hu, Hd (the least is mu)"
+    for draw in sym["ranks m3"]["draws"].values():
+        old, new = draw["before"], draw["after"]
+        assert min(old["d block 0"]) > 1e6 and max(new["d block 0"]) < 1e-15
+        assert min(old["octet"] + old["W3"]) > 1e10 and max(new["octet"] + new["W3"]) < 1e-15
+        assert min(old[pairs]) > 1e3 and max(new[pairs]) < 1e-15
+        assert new["yu"][0] < 1e-40 < 1e-16 < old["yu"][0] and new["yu"][2] == 0.7937
+
+    def zeros(row, cut):
+        """Number of masses and Yukawas below cut times the largest one of their block."""
+        lists = {k: v for k, v in row.items() if isinstance(v, list) and v and "|" not in k}
+        return {k: sum(x < cut * max(v) for x in v) for k, v in lists.items() if k[:5] != "light"}
+
+    for key in ("m1", "a2", "28", "b2", "m18", "m4"):
+        for draw in sym[f"ranks {key}"]["draws"].values():
+            assert zeros(draw["before"], 1e-25) == zeros(draw["after"], 1e-25)
+    count = "of thirteen, masses as generated"
+    own = sym["thirteen b2"]["draws"]["fill_B2.json.gz"]
+    assert (own["before"][count], own["after"][count]) == (12, 11)
+    assert own["after"]["items"].count(False) - own["before"]["items"].count(False) >= 1
+    a2 = [d[v][count] for d in sym["thirteen a2"]["draws"].values() for v in ("before", "after")]
+    assert sorted(a2) == [7, 7, 7, 7, 8, 8, 8, 8]
+    points = sym["M3 aligned doublets"]
+    assert len(points) == 23
+    assert sum((p["doublets on"], p["parallel"]) == (5, 4) for p in points) == 22
+    octet = [p for p in points if p["generic rank by selection rules"]["Moctet"][0]]
+    assert len(octet) == 1 and "seed2_degree8" in octet[0]["file"]
+    assert octet[0]["generic rank by selection rules"]["Md"][:2] == [4, 6]
+    # the exchange sign and M12
+    sign = packed("sign_fix")
+    risk = [r["id"] for r in sign["registry"] if r["class"].startswith("at risk")]
+    assert (len(sign["registry"]), len(risk)) == (463, 13)
+    table = sign["table of 115 contents, 76 repeated"]
+    assert len(table) == 76 and all(r["classes that qualify"] for r in table)
+    drawn = sign["M12 certified zeros, drawn coefficients"]
+    chosen = sign["M12 certified zeros, chosen coefficients"]
+    assert (len(drawn), len(chosen)) == (8, 2)
+    for z in drawn + chosen:
+        assert float(z["V"]) < 1e-120 and z["on"] == 73 and z["rank of W''"][0] == 53
+        assert z["hidden generators broken, all of them"] == [30, 30]
+    assert [round(z["vevs: least, median, largest"][2], 2) for z in chosen] == [0.45, 0.58]
+    for row in sign["M12 matter"]:
+        if row["vevs up to"] == 5:  # one pair of H L 1 is the Higgs
+            assert all(p["rank"] == p["of"] - (k == "H-L 1") for k, p in row["pairs"].items())
+    for row in sign["M12 mu"]:
+        assert (row["pairs"]["H-L 1"]["rank"] == 3) == (row["vevs up to"] >= 7)
+    # light Higgs and three families
+    third = _stored("mu_nogo_third")
+    read = third["certificates read again"]
+    assert [len(x) for x in read.values()] == [50, 15, 7]
+    excess = [r["excess at least"] for r in third["F count, complete sets"]]
+    assert (len(excess), min(excess), max(excess)) == (65, 6, 56)
+    rows = [json.loads(x) for x in (root / "mu_nogo_third_sets.jsonl").read_text().splitlines()]
+    assert [r["light ranks"] for r in rows] == [[3, 3, 3], [3, 3, 3], [2, 3, 3], [3, 0, 3]]
+    assert [sum(r["massless"].values()) for r in rows] == [2, 7, 0, 2]
+    # T3
+    _program()
+    import t3_vacuum_test as t3
+    from t2_vacuum_forces import miss
+    from t3_vacuum_forces import CONTENTS
+
+    t3.test_content()
+    t3.test_rule()
+    t3.test_exact_vacuum()
+    assert "'hidden U(1)s': 0" in capsys.readouterr().out
+    small = CONTENTS["minimal: one (1,2)_0 pair and one (3,1)_1/6 pair"]
+    assert [round(miss(5 / 3, small, m)[0], 2) for m in (1e3, 3e3, 1e4)] == [0.88, 0.86, 0.84]

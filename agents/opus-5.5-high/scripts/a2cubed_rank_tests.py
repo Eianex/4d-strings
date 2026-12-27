@@ -27,6 +27,7 @@ import a2cubed_check_engine as en
 import a2cubed_check_models as cm
 import a2cubed_rank_fields as rf
 import numpy as np
+import sm_exchange as sx
 from scipy.optimize import Bounds, LinearConstraint, linprog, milp, minimize
 
 NAME = {
@@ -109,6 +110,9 @@ class Tensors:
         got = self.val[ids]
         if got is None:
             return 0.0
+        types = [self.f.mult[i]["types"][c] for i, c in zip(ids, comps, strict=True)]
+        if sx.matters([tuple(t[:3]) for t in types]):
+            return self.exchanged(got, ids, comps, types)
         if len(set(ids)) < len(ids):  # equal multiplets commute: sum over their orders
             z, n = 0.0, 0
             same = [[j for j, i in enumerate(ids) if i == k] for k in dict.fromkeys(ids)]
@@ -120,6 +124,29 @@ class Tensors:
                 z, n = z + self.one(got, ids, c), n + 1
             return z / n if abs(z) > 1e-9 * n else 0.0
         return self.one(got, ids, comps)
+
+    def exchanged(self, got, ids, comps, types):
+        """Two legs with the same colour and weak labels: the orders of equal multiplets move these indices too (sm_exchange.py). The callers sort the fields by
+        multiplet, so the order of reference of the legs is that of their types (H before L), then the given one. Several Standard Model invariants: a fixed random
+        combination, enough to see whether the term exists."""
+        leg = [k for k, t in enumerate(types) if sx.charged(t)]
+        ref = sorted(leg, key=lambda k: tuple(-x for x in types[k]))
+        lab = tuple(tuple(int(x) for x in types[k][:3]) for k in ref)
+        same = [[j for j, i in enumerate(ids) if i == k] for k in dict.fromkeys(ids)]
+        z, n = 0.0, 0
+        for p in itertools.product(*(itertools.permutations(g) for g in same)):
+            at = list(range(len(ids)))  # slot j holds the field at[j]
+            for g, h in zip(same, p, strict=True):
+                for j, k in zip(g, h, strict=True):
+                    at[j] = k
+            r = sx.rho(lab, tuple(ref.index(k) for k in at if k in leg))
+            if not r.size:
+                return 0.0
+            if r.size > 1:
+                u, w = np.random.default_rng(len(r)).normal(size=(2, len(r)))
+                r = u @ r @ w
+            z, n = z + float(np.squeeze(r)) * self.one(got, ids, [comps[k] for k in at]), n + 1
+        return z / n if abs(z) > 1e-9 * n else 0.0
 
     def one(self, got, ids, comps):
         parts, c = got
@@ -617,7 +644,7 @@ class Study:
                         continue
                     p = sum(f.mult[i]["perp"][j] for i, j in (a, b, c))
                     ids = (a[0], b[0], c[0])
-                    if lab == "L L e" and ids[0] == ids[1] and k == 0:
+                    if lab == "L L e" and ids[0] == ids[1] and k == 0 and sx.OLD:
                         continue
                     if (p % 6).any():
                         continue

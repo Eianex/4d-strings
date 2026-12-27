@@ -8,6 +8,7 @@ phi_i (3 roots of A2 for plane 2; the 5 grade-one roots of D4 for plane 1; the 6
 Model holds the integer vectors (times 6), the lattice tools (hnf, member) and first(S, x): lowest degree of an allowed S^n (x None) or S^n x.
 """
 
+import gzip
 import itertools
 import json
 from collections import defaultdict
@@ -65,7 +66,8 @@ def member(h, v):
 
 class Model:
     def __init__(self, path):
-        d = json.loads(Path(path).read_text())
+        raw = Path(path).read_bytes()
+        d = json.loads(gzip.decompress(raw) if str(path).endswith("gz") else raw)
         self.d, self.name = d, d["model"]["kY"]
         self.fs = d["fields"]
         six = lambda z: [int(6 * Fr(x)) for x in z]  # noqa: E731

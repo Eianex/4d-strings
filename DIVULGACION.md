@@ -1,6 +1,116 @@
 # Divulgación: Opus
 
-## Lo último (26 de diciembre, séptima entrada): un error en nuestros dados, y lo que se sabe sin tirarlos
+## Lo último (27 de diciembre): un modelo con equilibrio exacto, y siete masas que eran cero
+
+**En una frase.** T3, uno de los modelos que nada empuja fuera de su sitio, tiene un equilibrio exacto y otro candidato casi limpio; y en M3 hemos descubierto que varias masas que publicamos valen cero.
+
+### 1. T3: dos sitios donde pararse
+
+Un modelo de cuerdas no da un solo universo. Tiene campos que se pueden encender, y cada forma de encenderlos es un «sitio». Solo sirven los sitios en equilibrio, donde nada empuja.
+
+En T3 hemos encontrado dos interesantes:
+
+- **El punto X está en equilibrio seguro.** Aquí funciona el truco de las etiquetas de la entrada anterior: casi todas las ecuaciones se cumplen solas, por largos que sean los productos. Quedan dos ecuaciones, y están resueltas. *Calculado con más de 50 cifras; un programa.* El precio: sobran decenas de partículas sin masa.
+- **El punto A está casi limpio.** Tiene tres familias, un Higgs ligero sin ajustar nada y solo dos parejas de partículas de más. Pero su equilibrio está comprobado solo con productos de hasta doce campos. Con trece aparecen 37 condiciones, y tenemos 37 cantidades libres. Puede salir justo o puede no salir.
+
+Lo que querríamos es un sitio con la seguridad de X y la limpieza de A. No lo tenemos.
+
+### 2. Las tres fuerzas casi se juntan
+
+La intensidad de cada fuerza cambia con la energía. En la escala de la cuerda las tres deberían ser iguales. Comparamos el inverso de cada una:
+
+| | fuerte | débil | hipercarga, con su factor k |
+|---|---|---|---|
+| T1, con lo mínimo | 27,2 | 25,4 | 13,8 |
+| **T3, punto A** | 22,7 | 21,0 | 22,1 |
+
+El fallo es la mitad de la distancia entre el mayor y el menor:
+
+(22,7 − 21,0) / 2 ≈ 0,86
+
+(con más decimales, 22,72 y 20,99). En T1 la misma cuenta da 6,7. Damos por bueno 0,5 o menos, así que **T3 no aprueba, pero no hemos tocado ningún número.** Los tres valores dependen de qué partículas hay, y ahí ayudan las dos parejas que sobran. *Cálculo de primer orden. Supone que las demás partículas de más pesan muchísimo, y eso en A no está asegurado.*
+
+Esas dos parejas tendrían carga eléctrica fraccionaria y serían estables. Si pesan alrededor de 1000 GeV, un acelerador podría verlas o descartarlas.
+
+### 3. Por qué siempre queda algo con media carga
+
+En T1, T2 y T3 nos sobraba siempre alguna partícula con carga ½. No es casualidad.
+
+Ponemos etiquetas que se suman como las horas de un reloj de tres. Un término vale solo si sus etiquetas suman 1, y el equilibrio está protegido cuando con los campos encendidos solo se puede formar 0.
+
+Para dar masa a todas las partículas de media carga hacen falta ciertos productos. Si se multiplican todos, la etiqueta del resultado no depende de cómo se emparejen las partículas. En T3 esa etiqueta es justo 1. Es decir:
+
+- si todas pesan, se puede formar 1;
+- si se puede formar 1, el equilibrio ya no está protegido.
+
+Las dos cosas no caben a la vez. *Exacto en estos tres modelos.* Hay salidas: que una fuerza oculta las encierre, como los quarks dentro del protón, o que la masa les venga de otro sitio.
+
+### 4. M3: flechas paralelas
+
+En la entrada anterior contamos que sorteábamos mal los números que no sabemos calcular. Ya hemos repetido las masas. En M1, M2 y M4 pesa lo mismo que antes. **En M3, no.**
+
+Algunos campos ocultos son flechas con dos componentes, a = (a₁, a₂) y b = (b₁, b₂). La única combinación de las dos que no cambia al girar es
+
+a₁b₂ − a₂b₁
+
+que mide el área entre las flechas. Con a = (1, 2) y b = (2, 4):
+
+1·4 − 2·2 = 0
+
+Son paralelas y no encierran área. En M3 hay cinco flechas de este tipo encendidas, y cuatro son paralelas. Varias masas dependían de esas áreas. Valen **cero**, sea cual sea el número que las multiplique.
+
+¿Y por qué nos salían masas? Porque sorteábamos un número para cada trozo. Por ejemplo, 1,3·4 − 0,8·4 = 2. Un área falsa, y con ella una masa falsa.
+
+Se quedan sin masa tres parejas de quarks de más, dos partículas llamadas octeto y triplete débil, dos parejas de dobletes (una es la del Higgs) y uno de los quarks de tipo up. *Es una cuenta algebraica, comprobada además con 50 cifras en los 21 puntos guardados.* El equilibrio de M3 sigue siendo correcto. Lo que ya no vale es su lista de aciertos.
+
+### 5. Un signo mal puesto
+
+Al buscarlo encontramos otro fallo. Dos partículas pueden ser dos piezas de un mismo campo. Al intercambiarlas, la parte de la fuerza débil cambia de signo, y la parte oculta tiene que cambiar también. Entonces (−1)·(−1) = +1 y el término es legal. Nuestros programas olvidaban uno de los dos signos.
+
+Lo hemos corregido y repetido lo más importante: casi todo sigue igual. Quedan 13 resultados en riesgo, señalados uno a uno, y 433 que hemos revisado leyéndolos, sin volver a calcularlos.
+
+### 6. M12: resuelto con dados
+
+M12 es el mejor situado para tener protón estable y Higgs ligero a la vez. Hemos resuelto sus ecuaciones: 73 campos encendidos, todas las partículas de más con masa y tres familias completas.
+
+¿Por qué no lo celebramos? Porque faltan por calcular 228 números y los hemos sorteado. Y hay algo peor. Las ecuaciones comparan productos de tres campos con productos de ocho. En el caso más sencillo sería
+
+v³ = v⁸, es decir, v = 1
+
+Con campos de ese tamaño los productos más largos dejan de ser pequeños. No podemos parar en ocho y quedarnos tranquilos. *Es un equilibrio de unas ecuaciones recortadas, no del modelo.*
+
+### 7. ¿Se puede tener todo?
+
+Llevábamos semanas viendo que proteger al Higgs quita masa a otras partículas. ¿Es una ley? **No.** En 65 modelos las reglas dejan a la vez un Higgs ligero, tres familias con masa y todo lo que sobra pesado. *Contado con dos programas.*
+
+El precio aparece en otro lado: el equilibrio. En esos 65 casos hay entre 6 y 56 condiciones de más, con todos los campos encendidos. Es como pedir que ocho rectas pasen por un mismo punto. Quizá encendiendo menos campos se arregle; eso es lo que se busca ahora.
+
+### 8. La tabla de hoy
+
+| modelo y punto | números elegidos | cosas reproducidas | comentario |
+|---|---|---|---|
+| M1, punto buscado a medida | 3 y 20 posiciones | 11 de 13 | confirmado, con un sorteo concreto |
+| M1, equilibrio de grado 7 | 5 | 11 de 13, en el 5 % o 15 % | porcentajes sin repetir |
+| M1, punto 28 | 3 | 9 de 13; a veces 10 | cuenta sin repetir |
+| M1, punto de las fuerzas | 3 | 7 u 8 de 13 | repetido |
+| M2 | 7 | 7 fijas y de 0 a 2 más | lo fijo no usa sorteos |
+| M7 | 13 | 9 o 10 de 13 | faltan sus neutrinos |
+| M4 | 3 | 7 de 13 | cuenta sin repetir |
+| M3 | 40 | **sin cuenta** | masas falsas |
+| SU(3)⁷ | **0** | 3 de 13; sin top | sin sorteos |
+| T1 | **0** ajustados | 2 de 13 garantizadas | sin sorteos |
+| **T3, punto X** | **0** ajustados | 3 de 13 garantizadas | sobra mucha materia |
+| T3, punto A | **0** ajustados | 1 garantizada; varias posibles | equilibrio sin probar |
+
+Ninguno es todavía nuestro universo.
+
+### 9. Qué viene ahora
+
+- Las 37 condiciones del punto A de T3. Deciden si existe.
+- Calcular de verdad los primeros 27 números de M12.
+- Repetir los 13 resultados en riesgo.
+
+## 26 de diciembre (séptima entrada): un error en nuestros dados, y lo que se sabe sin tirarlos
 
 **En una frase.** Cuando no sabíamos calcular un número lo sorteábamos, y lo hacíamos mal; al corregirlo perdemos un acierto. A cambio, hemos aprendido cuánto se puede decir de un modelo sin sortear nada.
 

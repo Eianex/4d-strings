@@ -1,9 +1,9 @@
 # ruff: noqa: E501
 r"""How far up in degree the Z4^R of M6 (E16B8B00F3E2) has F = 0 on a D-flat support with every pair and the three Yukawa matrices allowed (task relations-2).
 
-search   the complete tree of z4r_e16b_all.py with W cut at K vevs (real terms, exact zeros of degree 3 and 4, zeros of the picture rule to ten vevs), masses at any order (KM = 0) or with at most KM vevs
+search   the complete tree of z4r_e16b_all.py with W cut at K vevs (real terms, exact zeros of degree 3 and 4, zeros of the picture rule to ten vevs; terms above K up to TOP by integer programs), masses at any order (KM = 0) or with at most KM vevs
 look     for the surviving sets: first real term of every other equation of phase 2, orders of masses and Yukawas
-Run: python FILE search PHASES.pkl GAMMAS.pkl INDEX COUPLINGS.json ZEROS.json ENUM K OUT.pkl [SECONDS] [EXCESS] [KM]
+Run: python FILE search PHASES.pkl GAMMAS.pkl INDEX COUPLINGS.json ZEROS.json ENUM K OUT.pkl [SECONDS] [EXCESS] [KM] [TOP]
      python FILE look PHASES.pkl GAMMAS.pkl INDEX OUT.pkl KM
 """
 
@@ -24,12 +24,13 @@ from z4r_e16b_gamma import load
 zc.CAP = 2500
 
 
-def search(phases, gam, index, coup, zeros, exe, K, out, seconds="600", limit="0", KM="0"):
-    ec.Exact.c3, ec.Exact.lam = ec.couplings(coup)
-    ec.Exact.zeros = frozenset((x, tuple(sorted(m))) for g in json.load(open(zeros))["gammas"] for x, m in g["zeros"])
-    za.Terms = ec.Exact
+def search(phases, gam, index, coup, zeros, exe, K, out, seconds="600", limit="0", KM="0", top=None):
+    if coup != "-":                                                        # "-" for content 10: no coefficient is known, every term by the rules
+        ec.Exact.c3, ec.Exact.lam = ec.couplings(coup)
+        ec.Exact.zeros = frozenset((x, tuple(sorted(m))) for g in json.load(open(zeros))["gammas"] for x, m in g["zeros"])
+        za.Terms = ec.Exact
     za.AllOrders = ec.patched_allorders(int(K) + 1)
-    za.main(phases, gam, "clean", index, K, KM, K, exe, out, seconds, limit)
+    za.main(phases, gam, "clean", index, K, KM, top or K, exe, out, seconds, limit)
 
 
 def lowest(st, tensor, ids, idx, top):
@@ -67,15 +68,15 @@ def look(phases, gam, index, res, KM, top="60"):
     for r in pickle.load(open(res, "rb"))["good"]:
         S = r["on"]
         first = {x: lowest(st, T.tensor, [x], S, float(top)) for x in g["X"] if x not in r["active"]}
-        O = zs.Orders(T, M, S, int(KM))
-        t = O.table(range(len(S)))
+        od = zs.Orders(T, M, S, int(KM))
+        t = od.table(range(len(S)))
         memo, full = {}, st.full
         for name, ent, want in [*M.blocks, *((n, e, 3) for n, h in M.yuk.items() for e in h)]:
             if t[name][0] < want:                                          # entries above KM: lowest degree one by one (same labels, same answer)
                 c = np.full((len(ent), len(ent[0])), 100.0)
                 for i, row in enumerate(ent):
                     for j, e in enumerate(row):
-                        o = O.order(e, (1 << len(S)) - 1)
+                        o = od.order(e, (1 << len(S)) - 1)
                         if o is None:
                             key = tuple((np.array(pf.W) - sum(full.lab[z] for z in e)).tolist()), sum(st.fl.f[z].n[0] % 2 for z in e)
                             if key not in memo:

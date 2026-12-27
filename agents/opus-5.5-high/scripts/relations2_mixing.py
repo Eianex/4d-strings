@@ -13,7 +13,6 @@ import sys
 import time
 from collections import Counter
 
-import numpy as np
 from generic_count_lib import Model, reduce
 from generic_count_sets import Count
 from relations_rules import one

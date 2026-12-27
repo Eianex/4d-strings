@@ -7,6 +7,7 @@ Couplings: cubic exact, higher ones as the other masses.  Then the products thro
 All sizes are norms over flavours, so upper estimates.  Run: python FILE LIGHT.json OUT.json NAME [START]
 """
 
+import itertools
 import json
 import sys
 from collections import defaultdict
@@ -22,6 +23,7 @@ from t3_proton_light import D2, D3, DB, LD, U1, U3, E, Q
 from t3_proton_s1 import bound
 from t3_proton_size import Size
 
+THIRD = dict.fromkeys((155, 227, 263, 341, 464), "third") | dict.fromkeys((0, 95, 142, 144), "class of 142") | dict.fromkeys((220, 226, 367, 379, 393), "class of 379")  # the rest ("pair"): 65 153, 55 77, 267 357 369, 136 161, 135 310 419
 DRAWS, KS = 20, (1e8, 1e10, 1e12, 1e13, 1e14, 1e15, 1e16)
 ALLOWED5 = bound(1.0) * 3e3 / (0.01 * 0.008 / (16 * np.pi**2))  # largest coefficient / mass, 1/GeV, partners 3 TeV, all indices light: higgsino loop, order of magnitude
 
@@ -48,12 +50,13 @@ if __name__ == "__main__":
     c = Cubic(m)
     sign = c.signs()
     r, out, rng = json.loads(Path(sys.argv[1]).read_text())[sys.argv[3]], [], np.random.default_rng(1)
-    S, kd = r["S"], {}
+    a = np.abs(np.array([complex(*x) for x in r["points"][0]["z"]]))
+    S, kd = [i for i, x in zip(r["S"], a, strict=True) if x > 1e-6 * a.max()], {}
     H = lambda a: [c.head[i] for i in c.states(a)]  # noqa: E731
     neg = lambda a: tuple(-x for x in a)  # noqa: E731
     cub = {"QdL": c.tensor(sign, Q, D3, LD), "udd": c.tensor(sign, U1, D2, D3), "ueD": c.tensor(sign, U3, E, DB)}
     for p in r["points"]:
-        z = dict(zip(S, (complex(*x) for x in p["z"]), strict=True))
+        z = {i: complex(*x) for i, x in zip(r["S"], p["z"], strict=True) if i in S}
         g, v = Size(m, S, z), p["median vev"]
         size = {}
         for op, w in (("QdL", (Q, D3, LD)), ("udd", (U1, D2, D3)), ("ueD", (U3, E, DB))):
@@ -97,7 +100,17 @@ if __name__ == "__main__":
                 got["QdL"].append(f(b4))
                 got["4"].append(f(np.einsum("mnx,qlx->mnql", a4, b4.conj())))
                 got["6"].append(f(np.einsum("mnb,Db,Dd,qdl->mnql", a, pin, pin.conj(), b.conj(), optimize=True)) / MSTRING**2)
-                got["5"].append(f(np.einsum("mnb,Db,opD->mnop", a, pin, e, optimize=True)) / MSTRING)
+                anti = lambda y: y - y.transpose(2, 1, 0, 3)  # u u d e: antisymmetric in the two u by colour, so one u family alone gives zero  # noqa: E731
+                got["5"].append(f(anti(np.einsum("mnb,Db,opD->mnop", a, pin, e, optimize=True))) / MSTRING)
+                # which families are outside: components on the fields of each group ("pair": the two alike; "third": the other one)
+                back = lambda y, legs: np.moveaxis(np.tensordot(y, fam[legs[0]].conj().T, (0, 0)), -1, 3) if len(legs) == 1 else back(back(y, legs[:1]), legs[1:])  # noqa: B023, E731
+                six = {"4": (np.einsum("mnx,qlx->mnql", a4, b4.conj()), (U1, D2, Q, LD)), "6": (np.einsum("mnb,Db,Dd,qdl->mnql", a, pin, pin.conj(), b.conj(), optimize=True) / MSTRING**2, (U1, D2, Q, LD)),
+                       "5": (anti(np.einsum("mnb,Db,opD->mnop", a, pin, e, optimize=True)) / MSTRING, (U1, D2, U3, E))}  # fmt: skip
+                for way, (y, legs) in six.items():
+                    y = back(y, legs)
+                    group = [[THIRD.get(x, "pair") for x in (mass[w][3][0] if w in mass else H(w))] for w in legs]
+                    for g4 in itertools.product(*[sorted(set(q)) for q in group]):
+                        got["block", way, g4].append(f(y[np.ix_(*[[i for i, x in enumerate(q) if x == n4] for q, n4 in zip(group, g4, strict=True)])]))
                 hd = mass[LD][3][0]
                 # the same with u quarks of the two families without a cubic Yukawa: the state 227 (right-handed top at cubic order) taken out of the external lines
                 lu = {w: null_left(np.c_[fam[w].T @ (np.array(mass[w][3][0]) == 227)]) for w in (U1, U3)}
@@ -105,7 +118,9 @@ if __name__ == "__main__":
                 a4 = a @ ff
                 got["4, light u"].append(f(np.einsum("mnx,qlx->mnql", a4, b4.conj())))
                 got["6, light u"].append(f(np.einsum("mnb,Db,Dd,qdl->mnql", a, pin, pin.conj(), b.conj(), optimize=True)) / MSTRING**2)
-                got["5, light u"].append(f(np.einsum("mnb,Db,opD->mnop", a, pin, e, optimize=True)) / MSTRING)
+                got["5, light u"].append(f(anti(np.einsum("mnb,Db,opD->mnop", a, pin, e, optimize=True))) / MSTRING)
+                for q in sorted({THIRD.get(i, "pair") for i in mass[D3][3][0]}):
+                    got["block", "d families in", (q,)].append(f(ff[[THIRD.get(i, "pair") == q for i in mass[D3][3][0]]]) ** 2)
                 got["142 in the families"].append(f(fam[D3][mass[D3][3][0].index(142)]))
                 got["226 in the families"].append(f(fam[D3][mass[D3][3][0].index(226)]))
                 got["267 in the families"].append(f(fam[D3][mass[D3][3][0].index(267)]))
@@ -113,11 +128,12 @@ if __name__ == "__main__":
                 q = (full[LD] @ h).conj()  # its partner through K
                 q -= fam[LD] @ (fam[LD].conj().T @ q)
                 got["Q d Hd"].append(f(np.einsum("qdl,l,dm->qm", t["QdL"], q / f(q), ff)))
-            x = {"size": p["size"], "median vev": v, "K mass": mk} | {k: float(np.median(y)) for k, y in got.items()}
+            x = {"size": p["size"], "median vev": v, "K mass": mk} | {k: float(np.median(y)) for k, y in got.items() if k[0] != "block"}
+            x["blocks"] = {way: {" ".join(f"{a}:{b}" for a, b in zip("udue" if way == "5" else "udQL", g4, strict=True)): float(f"{np.median(y):.1e}") for (_, way2, g4), y in ((k, y) for k, y in got.items() if k[0] == "block") if way2 == way and np.median(y) > 0} for way in "456"} | {"d families in": {k[2][0]: round(float(np.median(y)), 3) for k, y in got.items() if k[0] == "block" and k[1] == "d families in"}}
             x["partners above, from 4"] = (x["4"] / bound(1.0)) ** 0.5
             x["6 / bound"], x["5 / bound, partners 3 TeV"] = x["6"] / bound(1.0), x["5"] / ALLOWED5
             x["light u: partners above, from 4"] = (x["4, light u"] / bound(1.0)) ** 0.5
             x["light u: 6 / bound"], x["light u: 5 / bound, partners 3 TeV"] = x["6, light u"] / bound(1.0), x["5, light u"] / ALLOWED5
             out.append(x)
-            print({k: float(f"{y:.1e}") for k, y in x.items()}, flush=True)
+            print({k: y if k == "blocks" else float(f"{y:.1e}") for k, y in x.items()}, flush=True)
         Path(sys.argv[2]).write_text(json.dumps({"fewest vevs of the K masses": {f"{i} {j}": x for (i, j), x in kd.items() if x is not None}, "rows": out}, indent=1))

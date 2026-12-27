@@ -7,6 +7,8 @@ from collections import Counter
 import k_masses as km
 import numpy as np
 from t2_vacuum import Model
+from t3_proton_cubic import Cubic
+from t3_proton_light import D2, D3, DB, LD, U1, U3, E, Q
 from t3_proton_rules import families, pairs, rules, study
 from t3_proton_s1 import Low, bound
 from t3_small_forces import forces
@@ -55,7 +57,36 @@ def test_sets():
         assert any(x["ops"]["udd"]["W"] == 0 and x["up"][0] for x in rules(v, True))
 
 
+def H3(c):
+    return [c.head[i] for i in c.states(D3)]
+
+
+def test_cubic():
+    """992 cubic terms, all of modulus one; signs agree with the hidden gauge invariance and with colour; the three couplings of the extra d of S1 are not zero."""
+    c = Cubic(M)
+    co, n = c.coefficients()
+    s = c.signs()
+    assert len(c.terms) == len(co) == len(s) == 992 and n == 207 and all(abs(abs(x) - 1) < 1e-9 for x, _ in co.values()) and c.control >= 35
+    h = {k: {tuple(c.head[x[i]] for x, i in zip(map(c.states, w), t, strict=True)) for t in np.argwhere(c.tensor(s, *w))} for k, w in {"QdL": (Q, D3, LD), "udd": (U1, D2, D3), "ueD": (U3, E, DB)}.items()}
+    assert {d for _, d, _ in h["QdL"]} == {226, 267, 379} and (55, 226, 393) in h["udd"] and (55, 263, 408) in h["ueD"]
+    # F conditions of 107 and 129 at S1, and masses of the d 220, 226 with the D 11, 33: same 2 x 2 matrix up to signs of the fields, so equal sign of the two determinants (products of four)
+    x = lambda *y: s[tuple(sorted(y))]  # noqa: E731
+    f = x(107, 250, 455) * x(107, 255, 463) * x(129, 250, 333) * x(129, 255, 396)
+    top = dict(zip(c.states(D3), H3(c), strict=True))
+    w = {(top[d], c.head[b], n): s[tuple(sorted((d, b, n)))] for d in top for b in c.states(DB) for n in (455, 463, 333, 396) if tuple(sorted((d, b, n))) in s}
+    assert f == w[220, 11, 455] * w[220, 33, 463] * w[226, 11, 333] * w[226, 33, 396]
+
+
+def test_family():
+    """S1 to S4 with the exact cubic signs: full rank, all pairs in K, and no Q d L nor bottom Yukawa of the families with one vev (K first)."""
+    d = json.loads((km.DATA / "t3_proton_light.json").read_text())
+    for n in ("S1", "S2", "S3", "S4"):
+        r = d[n]["points"][0]
+        assert r["rank"] == r["need"] and r["in K"] and r["residual"] < 1e-11 and r["K first"]["couplings of the families"]["QdL"] < 1e-12 and r["K first"]["bottom: Q d with any massless L or Hd"] < 1e-12
+    assert d["S1b"]["points"][0]["rank"] < d["S1b"]["points"][0]["need"]
+
+
 if __name__ == "__main__":
-    for t in (test_bound, test_index, test_s1, test_sets):
+    for t in (test_bound, test_index, test_s1, test_sets, test_cubic, test_family):
         t()
         print(t.__name__, "ok", flush=True)

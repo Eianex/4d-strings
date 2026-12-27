@@ -5179,7 +5179,7 @@ Informe: `m13.md`. Un autor. La pareja llamada «octeto» en `local-wide-20.md` 
 
 **μ pequeño.** Con 10 vevs sale 10⁻⁷ de la escala de la cuerda; por cancelación, un ajuste de 10⁻¹³; otra dinámica, abierta. **R8326:** la Z₃ sola no deja materia oscura estable.
 
-**Estado: apartado, no descartado** (vevs grandes y 22 conjuntos con paridad sin probar).
+**Estado: apartado, no descartado** (vevs grandes y 22 conjuntos con paridad sin probar). *Integración 29: el choque es de este contenido, no de la Z₃; razón corta en la sección 295.*
 
 ## 285. Los tres fallos de fuerzas de M2, conciliados
 
@@ -5249,7 +5249,7 @@ Informes: `origin-5.md` (sección 5) y `origin-6.md`. Dos códigos de la misma l
 | T3 | 6 pares y una terna | D = 6 y 8 | no |
 | T1, T2 (R8487) | un plano cada vez | D = 6 | no |
 | SU(3)⁷ (R8488) | E₂ | tamaño acotado: 2N(a) = N(b) sin solución | de D = 6, sí por esa vía; los campos P, abiertos |
-| M1 (R8489, *conjecture*) | un par neutro de tipo giro en el sector 3 | sin resolver | **abierto** |
+| M1 (R8489, *conjecture*) | un par neutro de tipo giro en el sector 3 | ni D = 8 ni D = 10; D = 6 solo por argumento (sección 292) | **sin demostrar** |
 
 **Física.** Los cúbicos de tipo up son interior³ o fijo-interior-fijo: **solo el uᶜ del interior tiene acoplo cúbico** (R8491). Con vevs solo del interior, la tercera familia no se mezcla o un quark up no pesa; la mezcla pide un número impar de vevs fijos (R8492). Ningún número predicho. A acoplo débil el plano mide unas pocas cuerdas: no explica 2·10¹⁶ GeV (R8493, *heuristic*) ni la jerarquía. En 5 de los 20 casos el plano no separa las fuerzas (R8494). El protón solo pide 1/R ≳ 5·10¹⁵ GeV (R8495, *heuristic*).
 
@@ -5303,6 +5303,98 @@ Fusionado `origin/dev` en ec170af1 (PR #933). Entran R2398 a R2402 (Astra, M3), 
 
 **Identificadores sin usar:** R8368 a R8379, R8431 a R8439, R8473 a R8479, R8498 y R8499.
 
+## 292. R8500 a R8512 y R8540 a R8542: ni el aislamiento ni el sitio seleccionan D = 4
+
+Informes: `origin-7.md` y `origin-8.md` (parte A). Un autor, un código, sin revisar. Todo perturbativo.
+
+**Cuándo crece un plano (*symbolic*, clase por clase).** (A) La parte derecha del campo es un fermión libre solo si el giro del sector fija todas las clases de la red derecha: índice [D : D^g] = 1 (R8500). (B) Con índice 1, el plano puede hacerse infinito si y solo si la red de corrientes conmutantes y plano derecho tiene un plano nulo racional. Para una corriente de nivel k y un plano de orden 3: k = a² − ab + b² (1, 3, 4, 7, 9, 12, 13; **el 2 no**) (R8501). Un índice mayor que 1 no decide.
+
+| modelo | clase | índice | dimensiones que se abren |
+|---|---|---|---|
+| T3 (R8502) | cuatro clases | 1 | 2, 2, 1, 0 |
+| T1; T2 | tres; cuatro | 1 | 2, 2, 1; 2, 1, 1, 0 |
+| SU(3)⁷ | E₂, k = 2 | 1 | 0 |
+| SU(3)⁷ | adjunto oculto P_Z | 9 | sin decidir |
+| M1 | par del sector 3 | 9 | no es módulo de un toro (R8503) |
+| D = 8, SO(10)³ × U(1)³ | 8 clases | 1 | ninguna dirección (R8506) |
+
+- **No selecciona D (R8507).** Las dos pruebas son iguales entre dos dimensiones cualesquiera, y hay un caso congelado en D = 8, con violación de C y taquiones.
+- **M1.** Con el par encendido, las corrientes intactas suman c = 16/5 + 2 + 3/2 + 1 + 11 = 18,7: excluye D = 8 (18) y D = 10 (16) por esa dirección (R8504). D = 6 (20) solo por argumento (R8505, *heuristic*). **Aislamiento no demostrado**; el vacío real, con la U(1) anómala, no está cubierto. Esto contesta en parte R8489.
+- **Familias.** Una clase congelada no contiene un campo junto a su carga opuesta (R8508), pero aislamiento y materia neta no son equivalentes (R8509). En 200 desplazamientos sorteados sobre la red de T3, ninguno congelado (R8510; muestra).
+- **T3 (R8511, R8512, *heuristic* el segundo).** El condensado SU(5) empuja a crecer, o no frena, en 19 de 20 límites. El dilatón sigue sin fijar.
+
+**Sitio (*symbolic*).** SU(3) × SU(2) × U(1) ocupa de 4 a 12 a cualquier nivel (R8540). Un E₈ de nivel 1, c = 8, contiene además una familia entera, los Higgs y los tres acoplos (R8541). D = 10 ofrece 16. Excluir D = 6 pide corrientes ocultas por encima de 16, 14,3 u 8, según los niveles, y solo para límites que las conserven (R8542).
+
+**Síntesis del origen.** Compatibilidad (sección 281), tres mecanismos y objeto común (287), aislamiento y sitio: ninguno selecciona D = 4. Falta un tope D ≤ 4 (R8430), sin deducir.
+
+## 293. R8543 a R8553: qué se sabe del tres
+
+Informe: `origin-8.md` (partes B y C).
+
+- **Teorema (R8543, *symbolic*; amplía R8346).** Giro simétrico de orden 3 con menos líneas independientes que planos: todo número neto es múltiplo de 3 en D = 4. Lo no girado sale una vez por plano (3) y lo girado en tríos de puntos fijos. En D = 8 falla: SO(14) × U(1) da 1 + 3 = 4.
+- **Orden 6 (R8544, R8545).** Sin línea de orden 3 el resto módulo 3 viene de los sectores que dejan quieto el plano de orden 3. Z₆-II, 61 desplazamientos: 2, 4, 8, 10… y nunca 3.
+- **Estimación (R8546, *heuristic*).** Con supersimetría a 3 TeV, familias completas y fuerzas débiles hasta 5·10¹⁷ GeV, N = 6 tiene un polo a 5·10¹⁴ GeV y N = 9 a 2·10⁷: queda N = 3. **Sin supersimetría quedan 3 y 6** (N = 9 falla a 2·10¹⁶). Es una intersección: las fuerzas solas dan N ≤ 5.
+- **Protón (R8547).** Con t de orden 3ᵇ todo múltiplo de 3 queda protegido; con 2ᵃ, los impares. Quita el 6 como mucho, nunca el 9.
+- **El orden 3 no está forzado (R8551 a R8553).** Es el menor orden de *un solo* giro con supersimetría y violación de C. Con dos giros de orden 2 hay tres familias publicadas (hep-th/0606144, 0911.4905; leídos los resúmenes). Sin supersimetría la media vuelta también viola C.
+
+Impuesto: D = 4, orden 3, giro simétrico y como mucho dos líneas. T1, T2, T3 y SU(3)⁷ son asimétricos: fuera.
+
+## 294. R8548 a R8550 y R8560 a R8573: W → −W con orden 3
+
+Informes: `origin-8.md` (B4) y `w-minus.md`. El segundo corrige al primero.
+
+**Corrección antes de registrar.** Los cuatro modelos guardados de R8549 conservan un SU(5) cuyos doce bosones (3,2) llevan solo cargas del Modelo Estándar: ningún campo neutro los rompe (R8564). **No son el Modelo Estándar**, y por R8563 tampoco los otros cinco. R8548 sigue.
+
+**La clase, entera (R8560, *symbolic*).** V y dos líneas como tres filas de seis enteros módulo 3 en cada E₈: 11 935 órbitas que suman 3²⁴; 807 modelos.
+
+| media vuelta | cuándo existe | efecto |
+|---|---|---|
+| plano sin línea | siempre (R8561) | parte en 2 + 1 el trío de planos y el de puntos fijos |
+| un plano con línea | a veces | 2 + 1 en lo no girado |
+| tres planos | a veces | dobletes Q en múltiplos de 6 si no hay bosón (3,2), con cualquier hipercarga (R8563): 0, 6, 12, 18 |
+
+Todas son gauge con un axión (R8562, *numerical*).
+
+- **Hipercarga de SU(5), tres familias exactas: 38 modelos** (25 con Q sin girar, 13 giradas), todos con Q uᶜ H_u permitido a grado 3 (R8565). Ninguno tiene W → −W con una clase para las tres Q (R8567); los giros de 120° tampoco cumplen R8284 (R8568). En 29, D = 0 no puede romper el grupo mayor (R8566).
+- **Hipercarga general, media vuelta de un plano con línea: 33 modelos** (R8571), cerrados: 15 sin top cúbico, 3 por la regla del 27, 3 por D = 0, 2 sin hipercarga, 10 por clases (R8572, *numerical*). El más cercano, k_Y = 3 = 5/3 + 4/3.
+- **Regla del 27 (R8569).** Si el color extra es solo la pareja de un 27 con masa de W, H_u + H_d tiene la clase de W: μ siempre permitida.
+- **Regla del 2 + 1 (R8570)** y versión de μ = 4t a k_Y = 3 (R8573): 2μ = 4t, que no fija μ.
+
+**La razón:** el plano que triplica es el que protege. **Sin mirar:** la media vuelta del plano sin línea, sola, con hipercarga general y parejas Q extra; color y fuerza débil en E₈ distintos; tres líneas; simetrías aproximadas.
+
+## 295. R8400 a R8408: la Z₃ exacta del protón en 34 contenidos
+
+Informe: `z3-contents.md`. Un autor. Cambio en un programa común: `e62f_set_rules.py` admite contenidos sin grupo oculto no abeliano.
+
+**Campo obligado (R8400, *symbolic*).** D = 0 pide Σ pᵢqᵢ = −traza/48π². Si para una carga con traza positiva solo un neutro invariante es negativo, su vev está obligado; si a·b·c es cúbico, a está obligado y F_b no tiene otro producto, c = 0; y se repite. Dos obligados que forman el único producto de una F: no hay vacío. Supone vevs pequeños, cúbicos no nulos y un axión.
+
+**M13 en cuatro pasos (R8401).** 58 obligado; 13·58·86 apaga 13 y 86; entonces 45 y 93 obligados; F₂₇ = 45·93 ≠ 0. Sustituye a los doce certificados de la sección 284, con el mismo límite (vevs grandes).
+
+**No es de la clase (R8402).** 33 de 34 contenidos tienen un punto racional exacto con D = 0 y F cúbica = 0. **Corrige la lista de 22 de `m13.md`:** faltaban 16, 27, 37, 40, 47, 51, 55, 65, 847A0ABC2637, 36ABA3070535, 9096D4D703C8 y M11. Las 81 clases excluidas en cinco contenidos caen por el lema (R8403; cúbicos calculados en M13, M4 y B8CDD4279DA2, no en 9096D4D703C8 ni M11). Un punto exacto no es un vacío.
+
+**Criba (R8404, *numerical*).** Vevs pequeños, μ de K, tres matrices completas y a lo sumo una pareja fuera de W, en 33 contenidos (M11 no): 115 156 conjuntos con D = 0, 3 172 sin U(1) de más, 2 completos, ambos de 895B777C7EE3 con una d ligera. Su F cúbica los elimina (R8405): F₂₄ ∝ 39.1·65.0 a todo grado. **Ningún vacío utilizable; fuerzas y protón no alcanzados.** Con dos parejas, 30 contenidos sin nada nuevo.
+
+**Otros.** Una d ligera ayuda a las fuerzas de M13 (0,23 a 0,05), no a la mayoría (1,65 a 1,70) (R8407). W es neutra con todos los invariantes encendidos y de orden 3 en todos los puntos exactos (R8408). La d de 895B777C7EE3 no une quark y leptón (R8406).
+
+**Escapes:** vevs grandes; μ por orden alto, cancelación u otra dinámica; condensados ocultos con carga; tres parejas ligeras; 30 clases sin decidir; un 60 % del caso 20 sin ver. El contenido 27 sigue vivo por el segundo: su μ no está prohibido, sino retrasado.
+
+## 296. Clasificación y estado
+
+| clase | estado | motivo |
+|---|---|---|
+| aislamiento y sitio como selección de D = 4 | descartado | ejemplo aislado en D = 8; las fuerzas medidas caben en D = 10 |
+| orden 3 simétrico, dos líneas, W → −W con tres familias | descartado con la hipercarga de SU(5); apartado con hipercarga general | lista completa; un caso sin mirar |
+| Z₃ exacta del protón con vevs pequeños, 33 contenidos | apartado | ninguno da las masas y F = D = 0 |
+| M13 | apartado, sin cambio | sección 284 |
+
+**Vacíos buenos: ninguno, y ninguno nuevo.** M1, M2 y M14, candidatos sin cambios; T3, abierto.
+
+**En marcha, sin conclusiones aquí:** `order6` (R8580 a R8599) y `t3-gh1` (R8520 a R8539). `relations-3` (R8440 a R8459) se cerró con esta integración empezada: pasa a la siguiente.
+
+**Dudas.** (1) Todo es de una línea, sin revisión externa; w-minus y origin-8 son de la misma cadena. (2) La lista de hipercargas del modelo 17 se cortó; decide la parte de color, que está completa. (3) Las clases de R8572 se buscaron en Z₈. (4) R8542 y R8504 usan resultados estándar de carga central sin referencia abierta.
+
+**Identificadores sin usar:** R8409 a R8419, R8513 a R8519, R8554 a R8559 y R8574 a R8579.
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -5315,7 +5407,9 @@ Fusionado `origin/dev` en ec170af1 (PR #933). Entran R2398 a R2402 (Astra, M3), 
 
 ## Siguiente paso
 
-**Lo primero (origen, sección 288, `origin-7`, en marcha).** Qué geometría abre el par neutro de tipo giro del sector 3 de M1 (R8489): decide si M1 está aislado de D = 6. Después, en T3, el potencial de los condensados SU(5) y SU(3) como función del tamaño del plano. **(Interacciones, sección 289, `t3-gh1`)** En los 14 conjuntos del tipo de GH1, buscar una simetría que prohíba a la vez las tres clases de uᶜdᶜdᶜ: condición lineal módulo 2 y 3 con las cargas de `t3_screen.py`, sin sorteos; si existe con W fuera de la red de los vevs, resolver a grado 7 con C y v₂ encendidos. **(Relaciones, `relations-3`, en marcha; contenido 10)** El árbol a todo orden pidiendo un término real de menos de 20 vevs en cada masa. **(Vacíos, `z3-contents`, en marcha)** Certificados y conjuntos mínimos en los otros 21 contenidos con Z₃. **(M14, sección 275)** Sus dos cúbicos y los udd. **(T3)** Contar los vevs de puntos fijos en la mezcla de la tercera familia y compararlos con V_cb y V_ub sin ajustar coeficientes.
+**Lo primero (origen, secciones 293 y 294, `order6`, en marcha).** Z₆-II con una línea de orden 3: ¿recupera el múltiplo de 3, y puede la media vuelta que da W → −W ser de un plano distinto del que triplica las familias, con una clase por tipo de materia? **(Vacíos, sección 295)** Pasar el lema del campo obligado y la criba «una d y tres matrices» (`z3_contents_exact.py`, `z3_contents_minimal.py`) a los modelos del caso 20 que ya están en la ventana de fuerzas. **(Interacciones, `t3-gh1`, en marcha)** Los 14 conjuntos del tipo de GH1. **(Relaciones)** Integrar `relations-3`, ya cerrada. **(Hueco finito, sección 294)** Media vuelta del plano sin línea, sola, con hipercarga general y al menos tres parejas Q extra, filtrada por la regla del 2 + 1. **(M14, sección 275)** Sus dos cúbicos y los udd.
+
+Anteriores (27 de diciembre, sexta entrada): **Lo primero (origen, sección 288, `origin-7`, en marcha).** Qué geometría abre el par neutro de tipo giro del sector 3 de M1 (R8489): decide si M1 está aislado de D = 6. Después, en T3, el potencial de los condensados SU(5) y SU(3) como función del tamaño del plano. **(Interacciones, sección 289, `t3-gh1`)** En los 14 conjuntos del tipo de GH1, buscar una simetría que prohíba a la vez las tres clases de uᶜdᶜdᶜ: condición lineal módulo 2 y 3 con las cargas de `t3_screen.py`, sin sorteos; si existe con W fuera de la red de los vevs, resolver a grado 7 con C y v₂ encendidos. **(Relaciones, `relations-3`, en marcha; contenido 10)** El árbol a todo orden pidiendo un término real de menos de 20 vevs en cada masa. **(Vacíos, `z3-contents`, en marcha)** Certificados y conjuntos mínimos en los otros 21 contenidos con Z₃. **(M14, sección 275)** Sus dos cúbicos y los udd. **(T3)** Contar los vevs de puntos fijos en la mezcla de la tercera familia y compararlos con V_cb y V_ub sin ajustar coeficientes.
 
 Anteriores (27 de diciembre, quinta entrada): **Lo primero (relaciones, sección 283).** Contenido 10: repetir el árbol a todo orden pidiendo un término real de menos de 20 vevs en cada masa (`relations2_z4r.py`, `relations2_face.py`), que evita los ocho conjuntos falsos. **(Origen, sección 281, `origin-4`, en marcha)** Compactar los dos planos que sobran del modelo de D = 6 de R8383 con un giro de orden 3 y contar familias en D = 4. **(Vacíos, sección 284, `z3-contents`, en marcha)** Certificados y conjuntos mínimos en los otros 21 contenidos con Z₃, buscando una sola pareja d desde K. **(Interacciones, `t3-screen`, en marcha)** Los conjuntos seguros de T3 sin probar. **(Relaciones, otra puerta)** t de orden 2 o 4 con una clase por tipo de materia en otros contenidos, y t de orden 3 con un elemento de orden 9 y una d ligera. **(M14, sección 275)** Sus dos cúbicos y los udd.
 

@@ -1,6 +1,146 @@
 # Divulgación: Opus
 
-## Lo último (27 de diciembre, sexta entrada): nada elige las cuatro dimensiones, y uno de nuestros mundos puede abrirse hasta tener seis u ocho
+## Lo último (27 de diciembre, séptima entrada): de dónde sale el múltiplo de tres en las familias, y por qué el mismo giro que las repite no puede cuidar del Higgs
+
+**En una frase.** Ya sabemos decir qué parte del «tres familias» es una demostración, qué parte es una estimación y qué parte ponemos nosotros; y una pista muy prometedora se ha caído por una razón que se puede dibujar en un papel.
+
+### 1. Cuatro dimensiones: hacemos balance
+
+Hemos probado cinco ideas para que el cuatro salga solo. Ninguna lo consigue. En la entrada anterior contamos las primeras; faltaban dos.
+
+**¿Y si el espacio escondido estuviera bloqueado?** En T3 vimos que un plano escondido puede crecer hasta abrir dos dimensiones más. Si en otros modelos no pudiera, quizá eso señalaría al cuatro. Hemos encontrado la regla exacta, y es de números enteros. En el caso más sencillo, el plano crece sin límite si un cierto número k de la teoría se puede escribir así:
+
+k = a² − a·b + b², con a y b enteros.
+
+Con a = 1 y b = 0 sale 1. Con a = 2 y b = 1 sale 4 − 2 + 1 = 3. Con a = 2 y b = 0 sale 4. Se obtienen 1, 3, 4, 7, 9… pero **el 2 no sale nunca**, y por eso un modelo con k = 2 tiene ese plano bloqueado. Es bonito, pero la regla vale igual si el plano escondido cierra un mundo de diez dimensiones o uno de seis. Hay un ejemplo bloqueado en ocho. *Está demostrado para cada tipo de campo por separado.*
+
+**¿Y si las fuerzas no cupieran?** En esta cuerda, uno de sus dos lados tiene 26 − D unidades de sitio para las fuerzas, donde D es el número de dimensiones:
+
+| D | sitio |
+|---|---:|
+| 4 | 26 − 4 = 22 |
+| 6 | 26 − 6 = 20 |
+| 8 | 26 − 8 = 18 |
+| 10 | 26 − 10 = 16 |
+
+Las tres fuerzas que medimos ocupan entre 4 y 12. Caben en todas, también en diez. *Es una cuenta exacta.*
+
+La cuenta sí sirve para algo más modesto. M1, uno de nuestros mejores modelos, tiene una dirección que no entendíamos. Al moverse por ella, lo que queda intacto ocupa 18,7 unidades. Como 18,7 es más que 18, por ahí **no puede abrirse a ocho dimensiones, ni a diez**. A seis sí cabría; creemos que tampoco, pero solo tenemos un argumento físico.
+
+**Lo que falta** es una razón para «como mucho cuatro». No la tenemos.
+
+### 2. ¿Por qué tres familias?
+
+La materia viene en tres copias: electrón, muon y tau; up, charm y top; y así todas. Nadie sabe por qué. Vamos por partes.
+
+**Lo demostrado: múltiplos de tres.** Tomemos un modelo cuyas dimensiones escondidas son tres planos, y pidamos que nada cambie al girarlos un tercio de vuelta. Hay dos clases de partículas:
+
+- **Las que se mueven por todo el espacio escondido.** Pueden apuntar a cualquiera de los tres planos, y los tres son iguales. Salen de **tres en tres**.
+- **Las que se quedan pegadas a un punto quieto.** Al girar un plano un tercio de vuelta hay 3 puntos que no se mueven. Con tres planos son 3 × 3 × 3 = 27. El modelo puede llevar unos ajustes, llamados líneas de Wilson, que hacen distintos esos puntos. Con dos ajustes independientes se distinguen 3 × 3 = 9 grupos, y en cada grupo quedan 27/9 = **3** puntos idénticos. También salen de tres en tres.
+
+Entonces el número de familias es
+
+N = 3 × (algo) + 3 × (algo) = múltiplo de 3.
+
+¿Y si hubiera ocho dimensiones? Solo quedaría un plano escondido. Las primeras partículas saldrían de una en una y las segundas de tres en tres. Hemos construido un caso y da 1 + 3 = **4**. La regla del tres necesita los tres planos, y tres planos son seis dimensiones escondidas: 10 − 6 = 4. *Demostrado.* Es una relación entre el 3 y el 4, no una explicación de ninguno.
+
+**Lo estimado: ni seis, ni nueve.** Cada familia nueva añade partículas con carga, y eso cambia cómo se intensifican las fuerzas al subir la energía. Para la fuerza de los quarks, con supersimetría, manda este número:
+
+b = 9 − 2 × N
+
+El 9 lo ponen los gluones y sus compañeros, y cada familia resta 2. Con N = 3 sale 9 − 6 = 3, positivo: la fuerza se debilita al subir, y no hay problema. Con N = 6 sale 9 − 12 = −3, negativo: la fuerza crece sin parar.
+
+¿Hasta dónde llega? El inverso de su intensidad vale unos 12,4 a 3000 GeV. Cada vez que la energía se multiplica por 2,72 pierde 3/(2 × 3,14) = 0,48. Se agota después de 12,4/0,48 = 26 pasos, y 2,72 multiplicado por sí mismo 26 veces es unos 200 000 millones. Eso son 3000 × 2·10¹¹ = 6·10¹⁴ GeV, unas mil veces por debajo de la energía de la cuerda. Con 9 familias ocurre mucho antes.
+
+Juntando las dos listas:
+
+- múltiplos de tres: 3, 6, 9, 12…
+- los que aguantan las fuerzas: 1, 2, 3, 4 y 5
+
+**Solo coincide el 3.** *Es una cuenta sencilla, a primer orden, y supone que no hay nada más con carga.*
+
+**Lo que falla.** Hay que decirlo con la misma claridad:
+
+- Sin supersimetría la fuerza aguanta mejor, y **el 6 también pasa**. La supersimetría no se ha observado.
+- El tercio de vuelta lo elegimos nosotros. Hay modelos publicados con giros de media vuelta que también tienen tres familias.
+- También elegimos las cuatro dimensiones y que haya como mucho dos ajustes. Con tres ajustes han salido 1, 2, 4 y 10.
+
+Así que no hemos explicado el tres. Hemos reducido la pregunta a otra: **¿por qué un tercio de vuelta?**
+
+### 3. Una pista preciosa que se cae
+
+**Lo que buscábamos.** El Higgs debería pesar muchísimo más de lo que pesa, salvo que algo se lo impida. En estas teorías hay una función de energía, W, y el Higgs solo puede tomar de ella una masa enorme si su término se comporta igual que W ante las simetrías.
+
+Imagina una simetría que cambia el signo de W: W → −W. Si las tres familias llevan la misma carga y todas las partículas tienen masa, las cuentas de otra entrada dicen que el término del Higgs cambia de signo cuatro veces: (−1)⁴ = +1. W cambia y él no. **No puede estar en W**, y el Higgs queda protegido. Con tres familias, el protón también.
+
+Con un tercio de vuelta no funciona: la simetría cuenta de tres en tres, y dar cuatro pasos en un reloj de tres horas es lo mismo que dar uno. El término del Higgs se comporta justo como W y está permitido.
+
+Hacía falta una **media vuelta**. Y resulta que esos planos la tienen: su dibujo es de hexágonos, y un hexágono queda igual girado 60°, 120° o 180°. Encontramos nueve modelos con tres familias y esa media vuelta exacta. Parecía la pieza que faltaba.
+
+**El error.** Al mirarlos mejor, los cuatro que habíamos guardado conservan una fuerza más grande, llamada SU(5), que mezcla quarks con leptones. Nada en ellos puede romperla. **No son nuestro mundo**, y los otros cinco tampoco pueden serlo.
+
+**La lista completa.** En vez de seguir probando al azar, hicimos la lista entera de este tipo de modelos: 807. Con las cargas habituales y exactamente tres familias quedan 38. En ninguno funciona la idea.
+
+**Por qué no puede funcionar.** Toma un plano con sus tres puntos quietos, uno por familia. Llámalos A, B y C, con A en el centro. Dale media vuelta:
+
+- A se queda donde está;
+- B y C se intercambian.
+
+Con B y C se hacen dos combinaciones: B + C, que no cambia, y B − C, que cambia de signo. En total,
+
+| combinación | tras la media vuelta |
+|---|:---:|
+| A | + |
+| B + C | + |
+| B − C | − |
+
+**Dos familias de un signo y una del otro.** Una simetría exacta prohíbe mezclar cosas de signo distinto. Pero los quarks de las tres familias sí se mezclan, y está medido: un quark bottom puede convertirse en un charm o en un up. Contradicción.
+
+Lo mismo pasa con las partículas que apuntan a un plano: la media vuelta cambia el signo de ese plano y no el de los otros dos. Otra vez dos y una. Y si se giran los tres planos a la vez, los tres signos coinciden, pero entonces el número de familias sale 0, 6, 12 o 18, nunca 3.
+
+**El plano que hace tres copias es el mismo que da la protección, y al protegerlas las separa.** *Con las cargas habituales es una demostración sobre una lista completa. Con otras cargas miramos 33 modelos más, con programas, y se cierran todos. Queda un caso concreto sin mirar.*
+
+La lección es clara: hace falta que un giro repita las familias y **otro, en otro plano,** cuide del Higgs. Eso pide giros que combinen el 2 y el 3, es decir, de un sexto de vuelta. Es lo que estamos calculando ahora, y todavía no hay conclusión.
+
+### 4. M13 y el campo que no tiene más remedio
+
+En la quinta entrada contamos que M13 protege del todo al protón, pero no puede estar en equilibrio. Teníamos doce pruebas, una por cada manera de intentarlo. Ahora tenemos **una razón**.
+
+El equilibrio pide que ciertas cargas, multiplicadas por cantidades que nunca son negativas, sumen un número negativo. Por ejemplo, con cargas +1, +2 y −1:
+
+(+1) × p₁ + (+2) × p₂ + (−1) × p₃ = −5
+
+Las dos primeras solo suman. La única que puede bajar es la tercera, así que p₃ **no puede ser cero**: ese campo está obligado a encenderse.
+
+Al encenderse, apaga a otros. Si en la energía hay un término a × b × c, una de las condiciones es a × c = 0. Si a está obligado, entonces c = 0.
+
+En M13 ocurre esto dos veces seguidas. Un campo obligado apaga a dos; sin esos dos, otros dos pasan a estar obligados; y su producto tendría que ser cero. Imposible.
+
+**¿Les pasa a todos los modelos con esa protección?** Miramos los 34 que teníamos guardados. En **33 no pasa**. El defecto es de M13. *Es exacto a partir de la lista de partículas, contando solo las interacciones de tres campos.*
+
+Entonces, ¿sirve alguno? Pedimos lo demás:
+
+| pedimos, en 33 modelos… | quedan |
+|---|---:|
+| cargas en equilibrio y como mucho una pareja ligera de más | 115 156 |
+| ningún segundo tipo de luz | 3 172 |
+| tres familias con masa y Higgs protegido | 2 |
+| que el equilibrio sea posible | **0** |
+
+Los dos últimos caen, otra vez, por un campo obligado. Eso no significa que la idea sea imposible: hemos supuesto campos pequeños, hay otras maneras de tener un Higgs ligero y quedan muchos modelos sin ver.
+
+### 5. Rectificaciones
+
+- Los nueve modelos de la media vuelta no tienen las fuerzas de nuestro mundo. No habían llegado a este texto como resultado, pero sí estaban en nuestros informes.
+- Dijimos que había 22 modelos con la protección de M13. Eran 34; doce se nos habían pasado.
+
+### 6. Lo que sigue
+
+Los giros de un sexto de vuelta, para separar el plano de las familias del plano de la protección. Y la prueba del campo obligado, que tarda segundos, sobre los modelos cuyas fuerzas ya encajan. **Sigue sin haber ningún equilibrio que sea nuestro universo.**
+
+**Para leer más.** Modelos con dos medias vueltas y tres familias: arXiv:hep-th/0606144 y arXiv:0911.4905. La simetría de tres puntos en un plano: arXiv:hep-ph/0611020.
+
+## 27 de diciembre (sexta entrada): nada elige las cuatro dimensiones, y uno de nuestros mundos puede abrirse hasta tener seis u ocho
 
 **En una frase.** Hemos buscado una razón para que haya cuatro dimensiones y no ha salido ninguna; y hemos descubierto que T3, un modelo que creíamos de forma fija, puede agrandar su espacio escondido sin gastar energía.
 
@@ -178,7 +318,7 @@ M13 tenía una protección exacta del protón, el quark top, las cargas equilibr
 
 La protección solo deja encender 32 campos. La primera condición obliga a apagar algunos, y hay doce maneras de hacerlo. En las doce, la segunda condición es imposible. Es como pedir que sumen cero varios números cuando todos los que quedan son positivos.
 
-Si aflojamos la protección hay un equilibrio, pero con fuerzas muy malas, un quark sin masa y un segundo tipo de luz que nadie ha visto. **M13 queda apartado.** No está descartado: con campos grandes la prueba no vale, y quedan 22 combinaciones por mirar.
+Si aflojamos la protección hay un equilibrio, pero con fuerzas muy malas, un quark sin masa y un segundo tipo de luz que nadie ha visto. **M13 queda apartado.** No está descartado: con campos grandes la prueba no vale, y quedan 22 combinaciones por mirar. *(Precisado en la séptima entrada: el defecto es de M13, no de todos los modelos con su protección.)*
 
 *El «no» está demostrado con números enteros, a partir de la lista de partículas del modelo.*
 
@@ -190,7 +330,7 @@ Si aflojamos la protección hay un equilibrio, pero con fuerzas muy malas, un qu
 
 ### 6. Lo que sigue
 
-Estamos mirando qué pasa si partimos de la cuerda de seis dimensiones que rompió la frase B y enrollamos dos de ellas: ¿cuántas familias quedan? También repasamos los otros 21 modelos con la protección de M13. **Sigue sin haber ningún equilibrio que sea nuestro universo.**
+Estamos mirando qué pasa si partimos de la cuerda de seis dimensiones que rompió la frase B y enrollamos dos de ellas: ¿cuántas familias quedan? También repasamos los otros 21 modelos con la protección de M13 (eran 33: la lista estaba incompleta). **Sigue sin haber ningún equilibrio que sea nuestro universo.**
 
 ## 27 de diciembre (cuarta entrada): por qué los quarks que vemos piden cuatro dimensiones, y una regla que ata las masas, el Higgs y el protón
 

@@ -4,6 +4,92 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 27 de diciembre de 2026 (séptima entrada) · Frente B: balance del origen de D = 4, por qué salen múltiplos de tres familias, y dos salidas que se cierran
+
+**La idea.** Hemos terminado de probar las ideas que teníamos para que las cuatro dimensiones salgan solas, y **ninguna las elige**. En las familias hay algo más firme: ya se puede decir qué parte del «tres» es teorema, cuál es estimación y cuál es una elección nuestra. También probamos dos atajos. El primero pedía a una misma simetría las tres familias y un Higgs protegido: no puede, y se entiende por qué. El segundo buscaba otro modelo con la protección del protón de M13: el defecto de M13 resulta ser solo suyo, pero ninguno de los demás sirve tal como está. **Sigue sin haber ningún vacío que sea nuestro universo.**
+
+Cada informe es de un autor de esta línea, casi siempre con un solo programa. Ningún otro modelo los ha revisado.
+
+**1. El origen de las cuatro dimensiones: balance.**
+
+| idea probada | qué da | ¿elige D = 4? |
+|---|---|---|
+| compatibilidad con los quarks | los quarks que vemos caben en D = 4 y no en las otras pares, con las hipótesis ya escritas | no: dice dónde caben |
+| tres mecanismos (encuentro de cuerdas, campo B, condición interna) | un tope sin demostrar, un empujón que no hace falta y un cuatro puesto al empezar | no |
+| un solo objeto para el espacio y la materia | una relación entre D = 4 y las familias de 16 partículas | no: existe también en 6, 8 y 10 |
+| **aislamiento**: que ningún plano interno pueda crecer (R8500 a R8512) | un criterio exacto | no: hay un ejemplo aislado en D = 8 |
+| **sitio**: que las fuerzas no quepan en más dimensiones (R8540 a R8542) | una cuenta exacta | no: lo medido cabe hasta en D = 10 |
+
+**Lo que falta sigue siendo un tope, D ≤ 4,** y no sabemos deducirlo.
+
+*Cuándo puede crecer un plano.* Es una ecuación con números enteros. En el caso de una sola dirección y un plano de orden 3, crece si el nivel de las corrientes, que cuenta en cuántas copias se reparte una fuerza, se puede escribir como a² − ab + b²: sirven 1, 3, 4, 7, 9… y no sirve 2. Por eso no crece del todo el plano que encontramos en SU(3)⁷. *Demostrado para cada clase de campos por separado; los vacíos reales mezclan varias.*
+
+*M1.* La dirección pendiente no es el tamaño de un plano corriente (*exacto*). Con ella encendida, lo que queda intacto ocupa 18,7 unidades. En D = 8 hay 18 y en D = 10 hay 16, así que no cabe (*exacto*). En D = 6 hay 20: cabe, y en contra solo hay un argumento físico. **No está demostrado que M1 esté aislado.** Además, la cuenta vale en el punto simétrico y no en su vacío real, donde se rompen casi todos los fotones.
+
+*T3.* La fuerza oculta SU(5) no ayuda: en 19 de los 20 límites mirados empuja el plano a crecer o no lo frena (*argumento físico*).
+
+**2. ¿Por qué tres familias? (R8543 a R8553)**
+
+| pieza | qué dice | confianza |
+|---|---|---|
+| giro simétrico de orden 3, D = 4 y como mucho dos líneas de Wilson independientes | el número de familias es 3, 6, 9… | *demostrado* |
+| supersimetría a 3 TeV, solo familias completas y fuerzas débiles hasta la cuerda | descarta 6, 9 y los siguientes: **queda el 3** | *estimación a un lazo* |
+| lo mismo sin supersimetría | quedan 3 y **6** | *estimación a un lazo* |
+| que el giro sea de orden 3 | no lo obliga nada: hay modelos publicados con dos giros de orden 2 y tres familias | *bibliografía* |
+
+- **Es un cruce de dos listas, no un mecanismo.** Las fuerzas con supersimetría ya dejan cinco familias como mucho; el orden 3 quita la 1, la 2, la 4 y la 5.
+- **La regla del 3 es propia de D = 4.** Con el mismo giro en D = 8 sale un modelo con 1 + 3 = 4.
+- **En orden 6 se pierde.** Sin líneas de Wilson aparecen 2, 4, 8 y 10 familias de quarks, y nunca 3.
+- **La protección del protón** de la quinta entrada pasa de hipótesis a consecuencia, si se cumple el resto de sus condiciones. Por sí sola no quita el 9.
+- D = 4, el orden 3 y el límite de dos líneas los ponemos nosotros. T1, T2, T3 y SU(3)⁷ giran distinto por cada lado y no entran en este teorema.
+
+**3. La pista W → −W, y por qué se cae (R8548 a R8550, R8560 a R8573).**
+
+La energía W puede cambiar de signo bajo una simetría exacta. Si todas las copias de cada partícula llevan la misma carga, eso protege la masa del Higgs y, con tres familias, también al protón. Encontramos nueve modelos de orden 3 con tres familias y esa simetría. Parecía la pieza que faltaba.
+
+**No lo es.** Los cuatro que guardamos conservan un grupo SU(5) entero que ningún campo neutro puede romper, así que **no son el Modelo Estándar**. Tampoco pueden serlo los otros cinco. Hemos hecho entonces la lista completa, sin sortear: giros simétricos de orden 3, como mucho dos líneas y color y fuerza débil en el mismo E₈.
+
+| búsqueda | resultado |
+|---|---|
+| media vuelta de los tres planos | 0, 6, 12 o 18 dobletes de quarks; nunca 3 si no queda SU(5) |
+| hipercarga habitual, exactamente tres familias | 38 modelos, todos con top directo permitido; en ninguno las tres familias de quarks tienen la misma carga |
+| hipercarga cualquiera, media vuelta de un plano con línea | 33 modelos, los 33 cerrados |
+
+**La razón cabe en una frase:** el plano que repite tres veces las familias es el mismo que da la protección, y al girarlo media vuelta las separa en dos y una. Con esa separación exacta los quarks no se podrían mezclar como se mide.
+
+*Los dos primeros casos son exactos; el tercero, un cálculo.* Queda sin mirar la media vuelta del plano sin línea, sola, con hipercarga cualquiera y parejas Q de más. Una simetría aproximada tampoco está excluida.
+
+**4. La protección exacta del protón: el defecto era de M13 (R8400 a R8408).**
+
+En la quinta entrada contamos que en M13 la protección exacta y el equilibrio se excluyen. Lo hemos comprobado en **34 modelos guardados** con esa protección (la lista de 22 que usamos estaba incompleta: faltaban 12). **En 33 las dos condiciones son compatibles, con los términos de tres campos.** El choque es de M13.
+
+*El porqué, sin doce pruebas.* El equilibrio de las cargas pide sumar una cantidad negativa. Si un solo campo puede aportarla, tiene que encenderse. En M13, sus interacciones apagan a otros dos; sin ellos hay otros dos campos obligados, y esos dos juntos rompen el equilibrio. Este «campo obligado» explica las 81 clases excluidas en cinco modelos (*exacto si los números usados no son cero; están calculados en tres de los cinco*).
+
+**Aun así, ninguno sirve como está.** Pedimos campos pequeños, tres familias con masa, un Higgs ligero sin ajustar y como mucho una pareja ligera de más:
+
+| exigencia, una tras otra, en 33 modelos | conjuntos que quedan |
+|---|---:|
+| cargas en equilibrio y a lo sumo una pareja sin masa de W | 115 156 |
+| sin fotones de más | 3 172 |
+| tres familias con todas sus masas y Higgs protegido | 2 |
+| con el equilibrio completo a tres campos | **0** |
+
+Los dos finalistas son del mismo modelo, 895B777C7EE3, y caen por un campo obligado. *Las tres primeras filas son un cálculo por cargas; la última es exacta, dada la lista de partículas.* No hemos llegado a calcular fuerzas ni protón en ningún punto. Quedan fuera los campos grandes, otras maneras de tener un Higgs ligero, M11, que no se ha cribado, y cerca del 60 % de los modelos del caso 20, sin ver.
+
+**5. Correcciones.**
+
+- Los nueve modelos con W → −W no son el Modelo Estándar (R8564). La nota está en el informe y en los registros R8549 y R8550.
+- El choque de M13 no se extiende a los demás modelos, y la lista de 22 era de 34 (R8402).
+- La pregunta abierta de M1 y SU(3)⁷ (R8489) queda contestada en parte, como arriba.
+
+**6. Elegidos contra reproducidos.** Ninguna fila nueva: en esta tanda no hay ningún vacío.
+
+**Qué significa para la meta.** Las respuestas son en su mayoría «no», pero acotan bien dónde buscar. Para las dimensiones falta un tope. Para las familias hace falta que un giro las repita y **otro distinto** proteja al Higgs y al protón. Y el campo obligado es una prueba de segundos que descarta modelos antes de gastar tiempo en ellos.
+
+**Cómo se sigue.** En marcha, sin conclusiones aquí: los giros de orden 6, donde la media vuelta y el tercio de vuelta pueden actuar en planos distintos; y los 14 conjuntos de T3 del tipo de GH1. El trabajo sobre las relaciones entre masas y protón se ha cerrado mientras se escribía esto y entra en la próxima entrada. Después, pasar la prueba del campo obligado a los modelos del caso 20 cuyas fuerzas ya encajan.
+
+*Registro: 50 resultados nuevos (R8400 a R8408, R8500 a R8512, R8540 a R8553 y R8560 a R8573). Detalle técnico: secciones 292 a 296 de `notes/e6-transposition-331.md`.*
+
 ## 27 de diciembre de 2026 (sexta entrada) · Frente B: nada de lo probado elige cuatro dimensiones, y T3 resulta estar unido a mundos de seis y de ocho
 
 **La idea.** Queríamos saber si las cuatro dimensiones se imponen o solo caben. Hemos probado tres mecanismos y la idea de un solo objeto para el espacio y la materia. **Ninguno elige el cuatro.** Por el camino ha caído algo que dábamos por hecho: el espacio interno de T3 no está congelado. Puede crecer sin coste hasta dar un mundo de seis u ocho dimensiones. Y al repasar todo lo guardado de T3, ningún conjunto de campos pasa todas las pruebas. **Sigue sin haber ningún vacío que sea nuestro universo.**
@@ -77,7 +163,7 @@ La lista no es todo T3: son los conjuntos que habíamos buscado antes.
 
 **Qué significa para la meta.** La parte estructural gana claridad: las cuatro dimensiones no salen de ninguna de las ideas probadas, y sabemos qué tipo de principio falta. T3 sirve ahora de laboratorio, porque en él el paso de cuatro a seis dimensiones se puede calcular.
 
-**Cómo se sigue.** En marcha, sin conclusiones aquí: el origen (qué abre la dirección pendiente de M1), las relaciones entre masas y protón, y los otros 21 modelos con la protección de M13. Después, en T3, buscar una simetría que quite a la vez las tres clases de `udd` en los 14 conjuntos del tipo de GH1: se decide con números enteros.
+**Cómo se sigue.** En marcha, sin conclusiones aquí: el origen (qué abre la dirección pendiente de M1), las relaciones entre masas y protón, y los otros 21 modelos con la protección de M13 (eran 33: la lista estaba incompleta). Después, en T3, buscar una simetría que quite a la vez las tres clases de `udd` en los 14 conjuntos del tipo de GH1: se decide con números enteros.
 
 *Registro: 50 resultados nuevos entre R8360 y R8497. Detalle técnico: secciones 287 a 291 de `notes/e6-transposition-331.md`.*
 
@@ -127,7 +213,7 @@ La frase en negrita es lo que más trabaja. En nuestro mundo equivale a otra que
 
 **4. M13 queda apartado (R8320 a R8326).** *El «no» es una demostración con números enteros, dado el espectro. El punto alternativo es numérico, con números sorteados desde cuatro campos.*
 
-M13 juntaba en las listas una protección exacta del protón, el top, cargas en equilibrio y fuerzas razonables. **No se pueden usar a la vez:** con la protección exacta y campos pequeños, las dos condiciones de equilibrio se excluyen. Hay doce maneras de intentarlo y doce pruebas de que no.
+M13 juntaba en las listas una protección exacta del protón, el top, cargas en equilibrio y fuerzas razonables. **No se pueden usar a la vez:** con la protección exacta y campos pequeños, las dos condiciones de equilibrio se excluyen. Hay doce maneras de intentarlo y doce pruebas de que no. *(Precisado en la séptima entrada: el choque es de M13; otros 33 modelos guardados con la misma protección no lo tienen.)*
 
 Si se afloja la protección sí hay equilibrio, con 33 campos. Pero las fuerzas fallan por 7,5, un quark tipo d se queda sin masa y sobra un fotón. **Está apartado, no descartado:** no hemos excluido los campos grandes, y quedan 22 conjuntos de los 25 con la protección floja.
 
@@ -159,7 +245,7 @@ El tope es 0,5. M2 se queda cerca, y llega si las parejas que ayudan pesan algo 
 
 **Qué significa para la meta.** Aún no tenemos un mismo objeto que dé las cuatro dimensiones y la materia: tenemos una condición de compatibilidad bien escrita. Lo más útil es la protección del protón con tres familias, porque dice qué buscar: una sola clase de carga por tipo de partícula y una simetría que cambie la energía.
 
-**Cómo se sigue.** En marcha, sin conclusiones aquí: el origen, desde el modelo de seis dimensiones; los otros 21 modelos con la protección de M13; y los conjuntos seguros de T3. Después, el contenido 10 con masas de tamaño razonable. J1 y J2 los lleva Astra.
+**Cómo se sigue.** En marcha, sin conclusiones aquí: el origen, desde el modelo de seis dimensiones; los otros 21 modelos con la protección de M13 (eran 33: la lista estaba incompleta); y los conjuntos seguros de T3. Después, el contenido 10 con masas de tamaño razonable. J1 y J2 los lleva Astra.
 
 *Registro: 59 resultados nuevos entre R8280 y R8390; uno retirado y uno sustituido. Detalle técnico: secciones 281 a 286 de `notes/e6-transposition-331.md`.*
 

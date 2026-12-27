@@ -162,3 +162,15 @@
 ~m12cero|paridad|resuelto a ocho campos
 ~choque|m2790sin|la misma salida en otra red
 ~m2sinpar|m2higgs|mejores familias, sin cuidar del protón
+
+~t3p34|t3x|mismo tipo de equilibrio, con menos materia
+~t3k|t3a|casi la misma materia, con otra etiqueta
+~kmasas|t3p34|deja ocho parejas sin masa
+~kmasas|t3k|la regla con la que se eligen
+~kmasas|x551s35|le quita la masa al Higgs
+~kmasas|xC14s32|le quita la masa al Higgs
+~kmasas|x551s37|permite la masa del Higgs
+~estructura|x551s37|resuelto con términos de siete campos
+~estructura|xC14s32|resuelto con términos de ocho campos
+~casi52|n52|sus fuerzas no encajan
+~casi52|sal0|el mismo mecanismo, con el equilibrio dentro

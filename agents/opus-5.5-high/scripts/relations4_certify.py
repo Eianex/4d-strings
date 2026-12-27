@@ -1,21 +1,21 @@
 # ruff: noqa: E501
-r"""Zero of F and D of M15 with the calculated coefficients, and for which values of the others it exists (task relations-4, part 4).
+r"""Zero of F and D of the 42-vev set of M15 with its exact cubic and quartic coefficients, and for which values of the others it exists (task relations-4, part 4).
 
-W to degree 12: cubic and quartic terms exact, the calculated ones of degree 5 and 6 (relations4_exact.py), the rest unknown.
+W to degree TOP: cubic and quartic terms exact (relations4_exact.py), the rest drawn.  Equations that start later are not in it (relations4_count.py: 17 of the 28).
 find     zeros with the unknown terms drawn or put to zero, moved to small vevs, sharpened
 certify  Around a zero y0 of the KNOWN part alone.  E = (F over the sum of the moduli of its known terms, D).  With A a right inverse of DE(y0), y = y0 + A u, G(u) = E(y0 + A u): DG(0) = 1.  If for |u| <= r (largest component)
              |G(0)| + sup |DG - 1| r <= r      and   sup |DG - 1| < 1,
          the map u -> u - G(u) is a contraction and there is a zero.  A term w_m = c_m exp(e_m . y) changes at most by |w_m| (exp(L_m r) - 1) with L_m = |e_m . A| (sum of moduli), so the bound holds for EVERY phase and every
          size up to R of each unknown coefficient, r_m = c_m / (g Lambda)^(k-3), at once.  Largest R by bisection.  Floating point; degrees above the last one kept are not covered.
-Run: python FILE find LABELS.pkl FIELDS.pkl CACHE.json ZERO.json TOP SEEDS STARTS OUT.json ['none']
-     python FILE certify LABELS.pkl FIELDS.pkl CACHE.json FOUND.json TOP OUT.json
+Run: python FILE find LABELS.pkl ZERO.json TOP SEEDS STARTS OUT.json ['none']
+     python FILE certify LABELS.pkl FOUND.json TOP OUT.json
 """
 
 import json
 import sys
 
 import controlled_sets_zero as cz
-import m4_exact_zero as ez
+import m1_m4_vacuum as mv
 import mpmath as mp
 import numpy as np
 import relations4_exact as rx
@@ -23,19 +23,19 @@ import relations4_exact as rx
 rx.register()
 
 
-def problem(labels, fields, cache, on, top, seed):
-    p = ez.problem(labels, on, seed, fields, cache, top)
+def problem(labels, on, top, seed):
+    p = mv.Zero(labels, on, top, seed)
     p.__class__ = type("Z", (cz.Zero,), {})
     p.known = np.array(p.known, bool)
     return p
 
 
-def find(labels, fields, cache, zero, top, seeds, starts, out, none=""):
+def find(labels, zero, top, seeds, starts, out, none=""):
     z = json.load(open(zero))
     log0 = np.array(z["draws"][0]["then"][-1]["vevs"])[:, 0]
     res = {"key": z["key"], "on": z["on"], "unknown terms": none or "drawn", "points": []}
     for seed in range(int(seeds)):
-        p = problem(labels, fields, cache, z["on"], int(top), 1 + seed)
+        p = problem(labels, z["on"], int(top), 1 + seed)
         if none:
             p.w = p.known.astype(float)
         n, rng, cost, got = p.t.n, np.random.default_rng(seed), [], None
@@ -117,9 +117,9 @@ def bound(p, y, R, scale=1.0):
     return best, {"rank, rows": [r0, len(J)], "dependent rows": dep, "largest |G(0)|": float(g0.max()), "worst equation": p.t.c.name[p.rows[int(off.argmax())]], "largest L of a known term": float(L[k].max()), "off by equation": {p.t.c.name[j]: float(f"{v:.2g}") for j, v in zip(p.rows, off, strict=True)}}
 
 
-def certify(labels, fields, cache, found, top, out):
+def certify(labels, found, top, out):
     z, res = json.load(open(found)), []
-    p = problem(labels, fields, cache, z["on"], int(top), 1)
+    p = problem(labels, z["on"], int(top), 1)
     for o in z["points"]:
         if "vevs" not in o:
             continue

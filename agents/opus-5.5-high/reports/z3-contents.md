@@ -16,7 +16,7 @@ M4 = C14C91A0588D, M5 = E62FC0CF2572, M11 = 5FFD60EB0115, M13 = C20-D627C772. «
 | pregunta | respuesta | estado |
 |---|---|---|
 | ¿es general la exclusión de M13? | no; 33 contraejemplos exactos a orden cúbico | simbólico, dado el espectro |
-| ¿hay una razón común donde sí ocurre? | sí, el campo obligado, en 81 clases de 81 | simbólico, dado el espectro |
+| ¿hay una razón común donde sí ocurre? | sí, el campo obligado, en 81 clases de 81 | simbólico, dado el espectro y con cúbicas no nulas |
 | ¿interviene E1/E2 o el signo de la carga anómala? | no | simbólico |
 | ¿una sola d ligera, con todo lo demás? | en 33 contenidos, ninguna | numérico por cargas; en M11 no se ha pasado |
 
@@ -151,7 +151,7 @@ Los tres coeficientes son y/g = 1,414. *Simbólico, dado el espectro. El segundo
 
 * **Vevs grandes.** M13 sigue sin excluirse ahí.
 * **μ pequeño por otra vía:** orden alto, cancelación u otra dinámica. Entonces W puede tener orden 1.
-* **Más parejas ligeras.** @TWO@
+* **Tres parejas ligeras o más.** Con dos parejas fuera de W he pasado 31 contenidos y no aparece nada nuevo; M4 y 847A0ABC2637 no caben en el tiempo.
 * **Condensados ocultos con carga.** Cambian el lado derecho de D y las F.
 * **Contenidos fuera de estas listas.**
 
@@ -162,7 +162,7 @@ Los tres coeficientes son y/g = 1,414. *Simbólico, dado el espectro. El segundo
 * Los espectros son los guardados. Los coeficientes cúbicos solo están calculados donde se dice.
 * Para la criba uso cargas: un término permitido por cargas puede no existir. Eso solo puede dejar pasar de más.
 * 18 conjuntos de campos (30 clases) quedan sin decidir en la prueba exacta. Están en contenidos que ya tienen puntos en otras clases, y la criba también los recorre.
-* La prueba con dos parejas ligeras está hecha solo en parte.
+* La prueba con dos parejas ligeras no cubre M4 ni 847A0ABC2637 (tres de sus clases pasadas, sin terminar), ni M11.
 * Los datos de una clase de 37 coinciden, byte a byte, con los que otro agente generó por su cuenta. Lo demás es un solo programa.
 
 ## 6. Reproducir
@@ -178,7 +178,7 @@ Cambio en un programa común: `e62f_set_rules.py` acepta ahora contenidos sin gr
 * **R8401** (symbolic, given the spectrum): *In C20-D627C772 three charges and two cubics exclude the exact proton Z3: 58 is forced, switches off 13 and 86, then 45 and 93 are forced and F of 27 is not zero.*
 * **R8402** (symbolic, given the spectrum): *Of 34 stored contents with a proton Z3, 33 have an exact rational point with D = 0 and every cubic F equal to zero for any coefficients; only C20-D627C772 has none.*
 * **R8403** (symbolic, given the spectrum and nonzero cubics): *All 81 classes excluded by cubic F and D in five contents are excluded by the forced-field lemma.*
-* **R8404** (numerical): *With the exact Z3, mu from K, three full matrices and at most one pair out of W, 33 contents give only two sets of 895B777C7EE3 by charges, with one d pair.*
+* **R8404** (numerical): *With the exact Z3, mu from K, three full matrices and at most one pair out of W, 33 contents give only two sets of 895B777C7EE3 by charges, with one d pair; with two pairs out of W, 31 contents give nothing new.*
 * **R8405** (symbolic, given the spectrum): *Those two sets have no part that solves the cubic F and keeps the masses; the F equation of 24.0 contains 39.1 x 65.0 at every degree.*
 * **R8406** (numerical): *The light d pair of those sets couples to two quarks and, among light states, not to a quark and a lepton.*
 * **R8407** (numerical): *One light d pair lowers the one-loop force miss only in some contents: 0.23 to 0.05 in C20-D627C772, 1.65 to 1.70 in most contents with one extra Q pair.*
@@ -186,4 +186,4 @@ Cambio en un programa común: `e62f_set_rules.py` acepta ahora contenidos sin gr
 
 ## 8. Siguiente paso
 
-Pedir el campo obligado **antes** de buscar modelos: es una prueba de segundos por contenido. Pasarla, junto con la criba de «una d y tres matrices», a los modelos del caso 20 que ya están en la ventana de fuerzas, donde una d ligera sí ayuda. Los 34 de aquí están agotados para esta forma de proteger μ.
+Pedir el campo obligado **antes** de buscar modelos: es una prueba de segundos por contenido. Pasarla, junto con la criba de «una d y tres matrices», a los modelos del caso 20 que ya están en la ventana de fuerzas, donde una d ligera sí ayuda. Los 33 pasados aquí están agotados para esta forma de proteger μ con vevs pequeños y a lo sumo una pareja ligera.

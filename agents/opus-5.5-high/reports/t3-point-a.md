@@ -19,7 +19,7 @@ Notación de la materia que sobra, además de tres familias (todo sin masa en W 
 2. **P34 permite además masas para los tres quarks up y los tres down** (X: uno y ninguno), μ = 0, y uᶜdᶜdᶜ = uᶜuᶜdᶜeᶜ = 0 a todo orden entre ligeros.
 3. **Lo que falla en P34:** 14 parejas de carga fraccionaria sin masa en W; con ellas a pocos TeV el acoplo de color se hace infinito hacia 5·10¹⁴ GeV, antes de la cuerda; Q dᶜ L está permitido; y con un solo H_d solo un leptón cargado puede pesar.
 4. **El punto A no tiene vacío pequeño genérico.** El grado 13 rompe F = 0 en cuatro fuentes, con términos permitidos por todas las reglas exactas. La simetría de A deja 38 direcciones y 38 condiciones: margen cero.
-5. **Contenido casi mínimo: abierto.** Hay conjuntos con solo una o dos parejas ±½ que pasan la *cuenta*, algunos con 12 direcciones de margen. Ninguno está probado como vacío.
+5. **Contenido casi mínimo: abierto.** Hay conjuntos con solo una o dos parejas ±½ que pasan la *cuenta*, uno con 12 direcciones de margen. En ese, 21 de sus 31 condiciones ya se resuelven a la vez. Ninguno está probado como vacío.
 6. **Carga fraccionaria:** ningún grupo oculto de T3 puede ligarla toda en estados de carga entera. El conflicto con el experimento sigue.
 7. **Fuerzas a dos lazos: A empeora, de 0,86 a 1,08** (compañeros a 3 TeV, nada ajustado).
 
@@ -56,7 +56,16 @@ nuevos de grado 6 y 7. Un número de módulo 1 por producto. Después, el grupo 
 **Por qué no baja más (R8122, numerical).** En los contenidos con peso menor de 29 que he resuelto a vevs pequeños pasa siempre una de dos cosas:
 
 * los campos que rompen los U(1) extra se apagan. Ejemplo exacto: un conjunto de peso 61, con condiciones de la forma (monomio cúbico) × (constante), cuyo D = 0 pide que otro campo se apague con ellos. El punto real tiene entonces un U(1) que sienten los quarks, o mucha más materia;
-* o queda una condición sin término hasta el grado mirado. {8 f, 1 d}, {10 f, 4 D, 2 t} y {4 f, 2 L, 2 D, 2 t, 2 d} se quedan a **una sola** condición en su mejor intento (el tercero, solo en uno de los dos). Son los más cercanos y están abiertos.
+* o quedan condiciones sin término hasta el grado mirado. Ahí el punto existe hasta ese grado, pero no está certificado.
+
+**Candidatos abiertos, con el contenido recalculado en el punto y todos los generadores rotos salvo el SU(3) puro:**
+
+| sobra | campos en S / encendidos | condiciones resueltas y transversales | faltan |
+|---|---|---|---:|
+| **{4 f, 2 L, 2 D, 2 t, 2 d}**, peso 22 | 78 / 73 | 21 de 26 | 5 |
+| **{2 f}**, μ permitido | 73 / 58 | 21 de 31 | 10 |
+
+El primero llegó una vez a faltarle solo una, en un punto que no guardé y que no he recontado: vale el 5. *Aviso:* a {8 f, 1 d} y {10 f, 4 D, 2 t} también les falta una sola condición, pero su punto tiene de verdad mucha más materia y U(1) de más.
 
 No es una prueba de imposibilidad: es lo que sale en los que he mirado.
 
@@ -155,7 +164,7 @@ G = garantizado, P = posible, X = no se cumple.
 
 * R8120 (numerical): Index of the order-3 R symmetries of T3 (flat directions minus F conditions): 5460 Weyl orbits with non-negative index and a full-rank torus D-flat point.
 * R8121 (numerical): T3 has all-order supersymmetric vacua at small vevs with gauge group SM x SU(3) (matter-free) and less light matter than point X; the lightest found, P34, is fixed by cubic terms alone.
-* R8122 (numerical): In the lighter sets of T3 solved so far, small-vev solutions either switch off the fields that break extra U(1)s or leave a condition open; three contents miss a single condition.
+* R8122 (numerical): In the lighter sets of T3 solved so far, small-vev solutions either switch off the fields that break extra U(1)s or leave conditions open; the content with four half-charged singlet pairs, two doublets, two triplets, two d pairs and two Higgs pairs has 21 of 26 conditions solved.
 * R8123 (numerical): Minimal contents of T3 (one or two half-charged singlet pairs) pass the counting test, one of them with twelve spare flat directions; existence open.
 * R8124 (symbolic): F = 0 at point A of T3 is first broken at degree thirteen by four allowed terms; its symmetry has index zero, so generically no small-vev vacuum lies near it.
 * R8125 (symbolic): No hidden non-abelian group of T3 can confine all fractional charge into integer-charge states.
@@ -166,8 +175,8 @@ G = garantizado, P = posible, X = no se cumple.
 
 ## 10. Siguiente paso exacto
 
-1. **La condición que falta** en {8 f, 1 d} (48 campos, 9 fuentes) y en {4 f, 2 L, 2 D, 2 t, 2 d} (78 campos, N = 18): invariantes de grado 7 a 9 de esas fuentes. `t3_point_exact.py` con más tiempo por conjunto. El primero no tiene color fraccionario.
-2. **Dos parejas ±½ con N = 12** (`data/t3_point_sets.json`): el contenido más cercano al nuestro con margen. Faltan sus invariantes de grado 7 y 9.
+1. **Las 5 condiciones que faltan** en {4 f, 2 L, 2 D, 2 t, 2 d}: invariantes ocultos de grado 7 a 9 de esas fuentes, con órbitas de más de 2500 monomios, que es el tope que he usado. Es `t3_point_exact.py` con `cap` mayor; el conjunto está en `data/t3_point_sets.json`.
+2. **Las 10 que faltan** en {2 f}, mismo método y mismo fichero. Es el contenido más cercano al nuestro con margen (N = 12).
 3. Los 133 núcleos Z2 que quedan y el Z3 gauge, solo con contenidos cuyo b₃ sea cero o negativo, que son los que pueden dar las fuerzas.
 4. Umbrales de T3 a T = 0: dicen si el 1,08 de A baja de 0,5.
 

@@ -1,0 +1,569 @@
+{
+"note": "m_S from the hidden condensate with ITS OWN light matter, against the forces (task hidden-su3, question 3 before any vacuum).\n\nSU(N) of level 1 with n fundamental pairs of mass m, scale at the string W = C0 (N/2) exp(-2 pi x / N) (hidden_condense_min.py):   W_np = C0 (N/2) exp(-2 pi x / N) (m / M_s)^(n/N) M_P^3.\nIf those pairs take their mass from K, m = c m_3/2, the gravitino mass solves  m_3/2 = F(x) (c m_3/2 / M_s)^(n/N),  F = m_3/2 of the pure group at the minimum with a constant W0 put by hand (or its runaway value), so\n    m_3/2 = [F (c / M_s)^(n/N)]^(N/(N-n)),   exponent  exp(-2 pi x / (N - n)):   the group acts as SU(N - n) = SU(C_eff).\nThen the forces are evaluated along m_S = m_3/2(x): nothing is left free but x and the masses of the heavy visible pairs (above a floor).  c = 1 is an assumption; c = 0.01 and 10 give the band.\nMeson: M = T Tbar = (Lambda^(3N-1) / m^(N-1))^(1/N) for n = 1; the description fails if sqrt(M) reaches M_s.\nWith the exact Z3 every term of W vanishes on class-0 vevs: W0 = 0, so the first columns are the values without it.  P = 1: every other hidden pair at M_s (upper bound); P = 0.03: size found at the zeros of 1AC4FB002B50.\nRun: python FILE OUT.json\n",
+"curve": {
+"4": {
+"one pair, c = 1": 12.28,
+"sqrt(meson) / M_s": 1.2,
+"one pair, c = 0.01": 11.28,
+"one pair, c = 10": 12.78,
+"one pair, c = 1, W0 by hand": 14.12,
+"no pair, W0 by hand (R8750; forbidden)": 15.4
+},
+"5": {
+"one pair, c = 1": 10.87,
+"sqrt(meson) / M_s": 1.2,
+"one pair, c = 0.01": 9.87,
+"one pair, c = 10": 11.37,
+"one pair, c = 1, W0 by hand": 12.85,
+"no pair, W0 by hand (R8750; forbidden)": 14.54
+},
+"6": {
+"one pair, c = 1": 9.46,
+"sqrt(meson) / M_s": 1.2,
+"one pair, c = 0.01": 8.46,
+"one pair, c = 10": 9.96,
+"one pair, c = 1, W0 by hand": 11.56,
+"no pair, W0 by hand (R8750; forbidden)": 13.67
+},
+"7": {
+"one pair, c = 1": 8.06,
+"sqrt(meson) / M_s": 1.2,
+"one pair, c = 0.01": 7.06,
+"one pair, c = 10": 8.56,
+"one pair, c = 1, W0 by hand": 10.27,
+"no pair, W0 by hand (R8750; forbidden)": 12.79
+},
+"8": {
+"one pair, c = 1": 6.67,
+"sqrt(meson) / M_s": 1.2,
+"one pair, c = 0.01": 5.67,
+"one pair, c = 10": 7.17,
+"one pair, c = 1, W0 by hand": 8.96,
+"no pair, W0 by hand (R8750; forbidden)": 11.91
+},
+"9": {
+"one pair, c = 1": 5.28,
+"sqrt(meson) / M_s": 1.2,
+"one pair, c = 0.01": 4.28,
+"one pair, c = 10": 5.78,
+"one pair, c = 1, W0 by hand": 7.65,
+"no pair, W0 by hand (R8750; forbidden)": 11.03
+},
+"10": {
+"one pair, c = 1": 3.89,
+"sqrt(meson) / M_s": 1.2,
+"one pair, c = 0.01": 2.89,
+"one pair, c = 10": 4.39,
+"one pair, c = 1, W0 by hand": 6.33,
+"no pair, W0 by hand (R8750; forbidden)": 10.14
+},
+"11": {
+"one pair, c = 1": 2.51,
+"sqrt(meson) / M_s": 1.2,
+"one pair, c = 0.01": 1.51,
+"one pair, c = 10": 3.01,
+"one pair, c = 1, W0 by hand": 5.0,
+"no pair, W0 by hand (R8750; forbidden)": 9.25
+},
+"12": {
+"one pair, c = 1": 1.13,
+"sqrt(meson) / M_s": 1.2,
+"one pair, c = 0.01": 0.13,
+"one pair, c = 10": 1.63,
+"one pair, c = 1, W0 by hand": 3.68,
+"no pair, W0 by hand (R8750; forbidden)": 8.36
+}
+},
+"forces": {
+"3D9BBDB6B447": {
+"floor 0.01: [error, x, log10 m_S]": {
+"one pair, c = 1": [
+1.21,
+8.6,
+5.84
+],
+"c = 0.01": [
+1.53,
+8.2,
+5.39
+],
+"c = 10": [
+1.02,
+8.9,
+5.92
+],
+"c = 1, P = 0.03": [
+2.13,
+7.5,
+5.08
+],
+"c = 1, W0 by hand": [
+0.95,
+9.7,
+6.72
+],
+"no pair, W0 by hand (R8750; forbidden)": [
+0.33,
+11.9,
+8.45
+]
+},
+"floor 0.001: [error, x, log10 m_S]": {
+"one pair, c = 1": [
+0.02,
+8.4,
+6.11
+],
+"c = 0.01": [
+0.0,
+8.0,
+5.67
+],
+"c = 10": [
+0.0,
+8.7,
+6.2
+],
+"c = 1, P = 0.03": [
+0.07,
+7.4,
+5.22
+],
+"c = 1, W0 by hand": [
+0.0,
+9.5,
+6.99
+],
+"no pair, W0 by hand (R8750; forbidden)": [
+0.0,
+11.5,
+8.81
+]
+},
+"floor 0.0001: [error, x, log10 m_S]": {
+"one pair, c = 1": [
+0.0,
+8.0,
+6.67
+],
+"c = 0.01": [
+0.0,
+7.6,
+6.23
+],
+"c = 10": [
+0.0,
+8.2,
+6.89
+],
+"c = 1, P = 0.03": [
+0.0,
+7.0,
+5.78
+],
+"c = 1, W0 by hand": [
+0.0,
+9.0,
+7.65
+],
+"no pair, W0 by hand (R8750; forbidden)": [
+0.0,
+10.9,
+9.34
+]
+}
+},
+"1AC4FB002B50": {
+"floor 0.01: [error, x, log10 m_S]": {
+"one pair, c = 1": [
+1.77,
+8.1,
+6.53
+],
+"c = 0.01": [
+2.24,
+7.6,
+6.23
+],
+"c = 10": [
+1.54,
+8.4,
+6.61
+],
+"c = 1, P = 0.03": [
+2.83,
+6.9,
+5.92
+],
+"c = 1, W0 by hand": [
+0.66,
+9.4,
+7.12
+],
+"no pair, W0 by hand (R8750; forbidden)": [
+0.0,
+11.5,
+8.81
+]
+},
+"floor 0.001: [error, x, log10 m_S]": {
+"one pair, c = 1": [
+0.0,
+7.8,
+6.95
+],
+"c = 0.01": [
+0.39,
+7.3,
+6.65
+],
+"c = 10": [
+0.0,
+8.0,
+7.17
+],
+"c = 1, P = 0.03": [
+0.98,
+6.6,
+6.34
+],
+"c = 1, W0 by hand": [
+0.0,
+8.8,
+7.91
+],
+"no pair, W0 by hand (R8750; forbidden)": [
+0.0,
+11.5,
+8.81
+]
+},
+"floor 0.0001: [error, x, log10 m_S]": {
+"one pair, c = 1": [
+0.0,
+7.2,
+7.79
+],
+"c = 0.01": [
+0.0,
+6.7,
+7.48
+],
+"c = 10": [
+0.0,
+7.4,
+8.01
+],
+"c = 1, P = 0.03": [
+0.0,
+6.2,
+6.9
+],
+"c = 1, W0 by hand": [
+0.0,
+8.2,
+8.7
+],
+"no pair, W0 by hand (R8750; forbidden)": [
+0.0,
+11.5,
+8.81
+]
+}
+},
+"DC325ED092F7": {
+"floor 0.01: [error, x, log10 m_S]": {
+"one pair, c = 1": [
+0.0,
+8.2,
+6.39
+],
+"c = 0.01": [
+0.0,
+7.9,
+5.81
+],
+"c = 10": [
+0.0,
+8.4,
+6.61
+],
+"c = 1, P = 0.03": [
+0.01,
+7.4,
+5.22
+],
+"c = 1, W0 by hand": [
+0.0,
+9.0,
+7.65
+],
+"no pair, W0 by hand (R8750; forbidden)": [
+0.0,
+10.7,
+9.52
+]
+},
+"floor 0.001: [error, x, log10 m_S]": {
+"one pair, c = 1": [
+0.0,
+6.9,
+8.2
+],
+"c = 0.01": [
+0.0,
+6.5,
+7.76
+],
+"c = 10": [
+0.0,
+7.2,
+8.29
+],
+"c = 1, P = 0.03": [
+0.0,
+5.9,
+7.32
+],
+"c = 1, W0 by hand": [
+0.0,
+7.9,
+9.09
+],
+"no pair, W0 by hand (R8750; forbidden)": [
+0.0,
+9.5,
+10.59
+]
+},
+"floor 0.0001: [error, x, log10 m_S]": {
+"one pair, c = 1": [
+0.0,
+6.0,
+9.46
+],
+"c = 0.01": [
+0.0,
+5.6,
+9.02
+],
+"c = 10": [
+0.0,
+6.2,
+9.68
+],
+"c = 1, P = 0.03": [
+0.0,
+5.0,
+8.58
+],
+"c = 1, W0 by hand": [
+0.0,
+6.9,
+10.4
+],
+"no pair, W0 by hand (R8750; forbidden)": [
+0.0,
+8.4,
+11.56
+]
+}
+},
+"2F95BE78E13E": {
+"floor 0.01: [error, x, log10 m_S]": {
+"one pair, c = 1": [
+2.53,
+8.6,
+5.84
+],
+"c = 0.01": [
+3.0,
+8.2,
+5.39
+],
+"c = 10": [
+2.3,
+8.8,
+6.06
+],
+"c = 1, P = 0.03": [
+3.6,
+7.7,
+4.8
+],
+"c = 1, W0 by hand": [
+1.4,
+9.5,
+6.99
+],
+"no pair, W0 by hand (R8750; forbidden)": [
+0.0,
+11.2,
+9.07
+]
+},
+"floor 0.001: [error, x, log10 m_S]": {
+"one pair, c = 1": [
+1.04,
+8.1,
+6.53
+],
+"c = 0.01": [
+1.51,
+7.7,
+6.09
+],
+"c = 10": [
+0.81,
+8.3,
+6.75
+],
+"c = 1, P = 0.03": [
+2.12,
+7.3,
+5.36
+],
+"c = 1, W0 by hand": [
+0.0,
+9.0,
+7.65
+],
+"no pair, W0 by hand (R8750; forbidden)": [
+0.0,
+10.1,
+10.05
+]
+},
+"floor 0.0001: [error, x, log10 m_S]": {
+"one pair, c = 1": [
+0.0,
+7.6,
+7.23
+],
+"c = 0.01": [
+0.02,
+7.3,
+6.65
+],
+"c = 10": [
+0.0,
+7.7,
+7.59
+],
+"c = 1, P = 0.03": [
+0.62,
+6.8,
+6.06
+],
+"c = 1, W0 by hand": [
+0.0,
+8.2,
+8.7
+],
+"no pair, W0 by hand (R8750; forbidden)": [
+0.0,
+9.2,
+10.85
+]
+}
+},
+"B5D572C08D8E": {
+"floor 0.01: [error, x, log10 m_S]": {
+"one pair, c = 1": [
+0.99,
+8.6,
+5.84
+],
+"c = 0.01": [
+1.04,
+8.2,
+5.39
+],
+"c = 10": [
+0.96,
+8.8,
+6.06
+],
+"c = 1, P = 0.03": [
+1.17,
+7.6,
+4.94
+],
+"c = 1, W0 by hand": [
+0.76,
+9.7,
+6.72
+],
+"no pair, W0 by hand (R8750; forbidden)": [
+0.35,
+11.9,
+8.45
+]
+},
+"floor 0.001: [error, x, log10 m_S]": {
+"one pair, c = 1": [
+0.0,
+8.2,
+6.39
+],
+"c = 0.01": [
+0.0,
+7.9,
+5.81
+],
+"c = 10": [
+0.0,
+8.4,
+6.61
+],
+"c = 1, P = 0.03": [
+0.01,
+7.4,
+5.22
+],
+"c = 1, W0 by hand": [
+0.0,
+9.0,
+7.65
+],
+"no pair, W0 by hand (R8750; forbidden)": [
+0.0,
+10.9,
+9.34
+]
+},
+"floor 0.0001: [error, x, log10 m_S]": {
+"one pair, c = 1": [
+0.0,
+7.4,
+7.51
+],
+"c = 0.01": [
+0.0,
+7.0,
+7.06
+],
+"c = 10": [
+0.0,
+7.7,
+7.59
+],
+"c = 1, P = 0.03": [
+0.0,
+6.5,
+6.48
+],
+"c = 1, W0 by hand": [
+0.0,
+8.4,
+8.43
+],
+"no pair, W0 by hand (R8750; forbidden)": [
+0.0,
+10.2,
+9.96
+]
+}
+}
+}
+}

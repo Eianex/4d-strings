@@ -12,8 +12,6 @@ Run: python FILE LABELS.pkl ...
 
 import sys
 from collections import Counter
-
-import numpy as np
 from generic_count_lib import Model, hnf, inside
 
 C = {"L": 1, "H": 1, "e": 1, "eb": 1, "Q": -1, "Qb": -1, "d": -1, "db": -1, "u": 0, "ub": 0, "T1,1,0,0": -8, "T0,0,2,0": 2, "T2,0,0,2": -6, "T0,2,0,-2": -6}

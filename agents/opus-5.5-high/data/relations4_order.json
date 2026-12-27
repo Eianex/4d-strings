@@ -1,0 +1,1306 @@
+[
+{
+"key": "B5D572C08D8E",
+"choice": "class 0",
+"light": {
+"Q": 1
+},
+"vevs": 56,
+"free - F": 0,
+"degrees of the masses": {
+"Q": 1.0,
+"u": 8.0,
+"d": 20.0,
+"e": 20.0,
+"L": 12.0
+},
+"degrees of the Yukawas": {
+"up": [
+0.0,
+4.0,
+6.0
+],
+"down": [
+3.0,
+4.0,
+5.0
+],
+"lepton": [
+3.0,
+6.0,
+6.0
+]
+},
+"least error": 1.89,
+"eps": 0.22,
+"1/alpha": 4.9,
+"m_S": 10000.0,
+"eps with error below 0.5": null,
+"Yukawas there": {
+"up": [
+1.0,
+0.0023,
+0.00011
+],
+"down": [
+0.011,
+0.0023,
+0.00052
+],
+"lepton": [
+0.011,
+0.00011,
+0.00011
+]
+}
+},
+{
+"key": "3992656066ED",
+"choice": "class 0",
+"light": {
+"Q": 1
+},
+"vevs": 52,
+"free - F": 1,
+"degrees of the masses": {
+"Q": 2.0,
+"u": 1.0,
+"d": 17.0,
+"e": 9.0,
+"L": 4.0
+},
+"degrees of the Yukawas": {
+"up": [
+2.0,
+3.0,
+5.0
+],
+"down": [
+3.0,
+5.0,
+7.0
+],
+"lepton": [
+5.0,
+6.0,
+7.0
+]
+},
+"least error": 2.01,
+"eps": 0.032,
+"1/alpha": 4.0,
+"m_S": 10000.0,
+"eps with error below 0.5": null,
+"Yukawas there": {
+"up": [
+0.001,
+3.2e-05,
+3.2e-08
+],
+"down": [
+3.2e-05,
+3.2e-08,
+3.2e-11
+],
+"lepton": [
+3.2e-08,
+1e-09,
+3.2e-11
+]
+}
+},
+{
+"key": "774B35277CC6",
+"choice": "class 0",
+"light": {
+"Q": 1
+},
+"vevs": 56,
+"free - F": 1,
+"degrees of the masses": {
+"Q": 2.0,
+"d": 18.0,
+"e": 12.0,
+"L": 9.0
+},
+"degrees of the Yukawas": {
+"up": [
+0.0,
+2.0,
+5.0
+],
+"down": [
+0.0,
+1.0,
+5.0
+],
+"lepton": [
+1.0,
+2.0,
+6.0
+]
+},
+"least error": 2.87,
+"eps": 0.07,
+"1/alpha": 4.0,
+"m_S": 10000.0,
+"eps with error below 0.5": null,
+"Yukawas there": {
+"up": [
+1.0,
+0.0049,
+1.7e-06
+],
+"down": [
+1.0,
+0.07,
+1.7e-06
+],
+"lepton": [
+0.07,
+0.0049,
+1.2e-07
+]
+}
+},
+{
+"key": "D5399B351EE1",
+"choice": "class 0",
+"light": {
+"Q": 1
+},
+"vevs": 50,
+"free - F": 4,
+"degrees of the masses": {
+"d": 28.0,
+"e": 10.0,
+"L": 19.0
+},
+"degrees of the Yukawas": {
+"up": [
+2.0,
+4.0,
+7.0
+],
+"down": [
+4.0,
+5.0,
+7.0
+],
+"lepton": [
+2.0,
+4.0,
+9.0
+]
+},
+"least error": 2.89,
+"eps": 0.13,
+"1/alpha": 4.1,
+"m_S": 10000.0,
+"eps with error below 0.5": null,
+"Yukawas there": {
+"up": [
+0.017,
+0.00028,
+6.2e-07
+],
+"down": [
+0.00028,
+3.7e-05,
+6.2e-07
+],
+"lepton": [
+0.017,
+0.00028,
+1e-08
+]
+}
+},
+{
+"key": "D5399B351EE1",
+"choice": "class 0",
+"light": {
+"Q": 1
+},
+"vevs": 55,
+"free - F": 4,
+"degrees of the masses": {
+"d": 28.0,
+"e": 10.0,
+"L": 19.0
+},
+"degrees of the Yukawas": {
+"up": [
+2.0,
+4.0,
+6.0
+],
+"down": [
+4.0,
+5.0,
+6.0
+],
+"lepton": [
+2.0,
+4.0,
+8.0
+]
+},
+"least error": 2.89,
+"eps": 0.13,
+"1/alpha": 4.1,
+"m_S": 10000.0,
+"eps with error below 0.5": null,
+"Yukawas there": {
+"up": [
+0.017,
+0.00028,
+4.8e-06
+],
+"down": [
+0.00028,
+3.7e-05,
+4.8e-06
+],
+"lepton": [
+0.017,
+0.00028,
+8.1e-08
+]
+}
+},
+{
+"key": "F290380298E1",
+"choice": "class 0",
+"light": {
+"Q": 1
+},
+"vevs": 45,
+"free - F": 3,
+"degrees of the masses": {
+"d": 26.0,
+"e": 14.0,
+"L": 21.0
+},
+"degrees of the Yukawas": {
+"up": [
+0.0,
+3.0,
+6.0
+],
+"down": [
+2.0,
+3.0,
+3.0
+],
+"lepton": [
+2.0,
+3.0,
+3.0
+]
+},
+"least error": 2.95,
+"eps": 0.155,
+"1/alpha": 4.1,
+"m_S": 10000.0,
+"eps with error below 0.5": null,
+"Yukawas there": {
+"up": [
+1.0,
+0.0037,
+1.4e-05
+],
+"down": [
+0.024,
+0.0037,
+0.0037
+],
+"lepton": [
+0.024,
+0.0037,
+0.0037
+]
+}
+},
+{
+"key": "B33DCE8B5871",
+"choice": "class 0",
+"light": {
+"Q": 1
+},
+"vevs": 58,
+"free - F": 0,
+"degrees of the masses": {
+"d": 20.0,
+"e": 30.0,
+"L": 15.0
+},
+"degrees of the Yukawas": {
+"up": [
+2.0,
+2.0,
+2.0
+],
+"down": [
+3.0,
+3.0,
+5.0
+],
+"lepton": [
+0.0,
+3.0,
+4.0
+]
+},
+"least error": 3.14,
+"eps": 0.262,
+"1/alpha": 5.7,
+"m_S": 10000.0,
+"eps with error below 0.5": null,
+"Yukawas there": {
+"up": [
+0.069,
+0.069,
+0.069
+],
+"down": [
+0.018,
+0.018,
+0.0012
+],
+"lepton": [
+1.0,
+0.018,
+0.0047
+]
+}
+},
+{
+"key": "9099763C47ED",
+"choice": "class 0",
+"light": {
+"Q": 1
+},
+"vevs": 43,
+"free - F": 9,
+"degrees of the masses": {
+"d": 31.0,
+"e": 22.0,
+"L": 27.0
+},
+"degrees of the Yukawas": {
+"up": [
+2.0,
+8.0,
+9.0
+],
+"down": [
+1.0,
+6.0,
+8.0
+],
+"lepton": [
+0.0,
+7.0,
+10.0
+]
+},
+"least error": 3.22,
+"eps": 0.22,
+"1/alpha": 4.1,
+"m_S": 10000.0,
+"eps with error below 0.5": null,
+"Yukawas there": {
+"up": [
+0.048,
+5.5e-06,
+1.2e-06
+],
+"down": [
+0.22,
+0.00011,
+5.5e-06
+],
+"lepton": [
+1.0,
+2.5e-05,
+2.7e-07
+]
+}
+},
+{
+"key": "1AC4FB002B50",
+"choice": "class 0",
+"light": {
+"Q": 1
+},
+"vevs": 85,
+"free - F": 18,
+"degrees of the masses": {
+"d": 21.0,
+"e": 4.0,
+"L": 12.0
+},
+"degrees of the Yukawas": {
+"up": [
+4.0,
+5.0,
+5.0
+],
+"down": [
+0.0,
+3.0,
+4.0
+],
+"lepton": [
+3.0,
+4.0,
+8.0
+]
+},
+"least error": 3.22,
+"eps": 0.032,
+"1/alpha": 4.0,
+"m_S": 10000.0,
+"eps with error below 0.5": null,
+"Yukawas there": {
+"up": [
+1e-06,
+3.2e-08,
+3.2e-08
+],
+"down": [
+1.0,
+3.2e-05,
+1e-06
+],
+"lepton": [
+3.2e-05,
+1e-06,
+1e-12
+]
+}
+},
+{
+"key": "DC325ED092F7",
+"choice": "class 0",
+"light": {
+"Q": 1
+},
+"vevs": 55,
+"free - F": 11,
+"degrees of the masses": {
+"Q": 9.0,
+"u": 12.0,
+"d": 26.0,
+"e": 16.0,
+"L": 12.0
+},
+"degrees of the Yukawas": {
+"up": [
+0.0,
+1.0,
+4.0
+],
+"down": [
+3.0,
+6.0,
+6.0
+],
+"lepton": [
+4.0,
+6.0,
+6.0
+]
+},
+"least error": 3.92,
+"eps": 0.313,
+"1/alpha": 4.1,
+"m_S": 10000.0,
+"eps with error below 0.5": null,
+"Yukawas there": {
+"up": [
+1.0,
+0.31,
+0.0096
+],
+"down": [
+0.031,
+0.00094,
+0.00094
+],
+"lepton": [
+0.0096,
+0.00094,
+0.00094
+]
+}
+},
+{
+"key": "6374FA772407",
+"choice": "class 0",
+"light": {
+"Q": 1
+},
+"vevs": 48,
+"free - F": 0,
+"degrees of the masses": {
+"d": 22.0,
+"e": 5.0,
+"L": 17.0
+},
+"degrees of the Yukawas": {
+"up": [
+1.0,
+4.0,
+7.0
+],
+"down": [
+3.0,
+4.0,
+8.0
+],
+"lepton": [
+2.0,
+5.0,
+5.0
+]
+},
+"least error": 3.95,
+"eps": 0.07,
+"1/alpha": 4.1,
+"m_S": 10000.0,
+"eps with error below 0.5": null,
+"Yukawas there": {
+"up": [
+0.07,
+2.4e-05,
+8.3e-09
+],
+"down": [
+0.00034,
+2.4e-05,
+5.8e-10
+],
+"lepton": [
+0.0049,
+1.7e-06,
+1.7e-06
+]
+}
+},
+{
+"key": "774B35277CC6",
+"choice": "class 0",
+"light": {
+"Q": 1
+},
+"vevs": 54,
+"free - F": 7,
+"degrees of the masses": {
+"Q": 5.0,
+"d": 32.0,
+"e": 20.0,
+"L": 20.0
+},
+"degrees of the Yukawas": {
+"up": [
+1.0,
+3.0,
+6.0
+],
+"down": [
+3.0,
+5.0,
+10.0
+],
+"lepton": [
+5.0,
+6.0,
+7.0
+]
+},
+"least error": 4.16,
+"eps": 0.262,
+"1/alpha": 4.1,
+"m_S": 10000.0,
+"eps with error below 0.5": null,
+"Yukawas there": {
+"up": [
+0.26,
+0.018,
+0.00033
+],
+"down": [
+0.018,
+0.0012,
+1.6e-06
+],
+"lepton": [
+0.0012,
+0.00033,
+8.6e-05
+]
+}
+},
+{
+"key": "E62FC0CF2572",
+"choice": "class 0",
+"light": {
+"L": 1,
+"e": 1
+},
+"vevs": 51,
+"free - F": 0,
+"degrees of the masses": {
+"Q": 7.0,
+"d": 25.0,
+"e": 1.0,
+"L": 8.0
+},
+"degrees of the Yukawas": {
+"up": [
+3.0,
+4.0,
+12.0
+],
+"down": [
+4.0,
+5.0,
+13.0
+],
+"lepton": [
+3.0,
+6.0,
+null
+]
+},
+"least error": 4.36,
+"eps": 0.07,
+"1/alpha": 4.1,
+"m_S": 10000.0,
+"eps with error below 0.5": null,
+"Yukawas there": {
+"up": [
+0.00034,
+2.4e-05,
+1.4e-14
+],
+"down": [
+2.4e-05,
+1.7e-06,
+9.9e-16
+],
+"lepton": [
+0.00034,
+1.2e-07,
+null
+]
+}
+},
+{
+"key": "DC325ED092F7",
+"choice": "class 0",
+"light": {
+"Q": 1
+},
+"vevs": 61,
+"free - F": 11,
+"degrees of the masses": {
+"Q": 9.0,
+"u": 9.0,
+"d": 25.0,
+"e": 15.0,
+"L": 12.0
+},
+"degrees of the Yukawas": {
+"up": [
+0.0,
+1.0,
+4.0
+],
+"down": [
+3.0,
+6.0,
+8.0
+],
+"lepton": [
+4.0,
+8.0,
+8.0
+]
+},
+"least error": 4.54,
+"eps": 0.287,
+"1/alpha": 4.1,
+"m_S": 10000.0,
+"eps with error below 0.5": null,
+"Yukawas there": {
+"up": [
+1.0,
+0.29,
+0.0067
+],
+"down": [
+0.024,
+0.00055,
+4.6e-05
+],
+"lepton": [
+0.0067,
+4.6e-05,
+4.6e-05
+]
+}
+},
+{
+"key": "3D9BBDB6B447",
+"choice": "class 0",
+"light": {
+"Q": 1
+},
+"vevs": 51,
+"free - F": 9,
+"degrees of the masses": {
+"d": 17.0,
+"e": 12.0,
+"L": 12.0,
+"W": 5.0
+},
+"degrees of the Yukawas": {
+"up": [
+1.0,
+2.0,
+5.0
+],
+"down": [
+0.0,
+0.0,
+2.0
+],
+"lepton": [
+0.0,
+2.0,
+3.0
+]
+},
+"least error": 4.59,
+"eps": 0.1,
+"1/alpha": 4.0,
+"m_S": 10000.0,
+"eps with error below 0.5": null,
+"Yukawas there": {
+"up": [
+0.1,
+0.0099,
+9.8e-06
+],
+"down": [
+1.0,
+1.0,
+0.0099
+],
+"lepton": [
+1.0,
+0.0099,
+0.00099
+]
+}
+},
+{
+"key": "BD376B8C326D",
+"choice": "class 0",
+"light": {
+"Q": 1
+},
+"vevs": 57,
+"free - F": 1,
+"degrees of the masses": {
+"Q": 1.0,
+"d": 40.0,
+"e": 3.0,
+"L": 32.0
+},
+"degrees of the Yukawas": {
+"up": [
+0.0,
+9.0,
+14.0
+],
+"down": [
+1.0,
+1.0,
+11.0
+],
+"lepton": [
+5.0,
+5.0,
+20.0
+]
+},
+"least error": 5.44,
+"eps": 0.202,
+"1/alpha": 4.0,
+"m_S": 10000.0,
+"eps with error below 0.5": null,
+"Yukawas there": {
+"up": [
+1.0,
+5.5e-07,
+1.8e-10
+],
+"down": [
+0.2,
+0.2,
+2.2e-08
+],
+"lepton": [
+0.00033,
+0.00033,
+1.2e-14
+]
+}
+},
+{
+"key": "2F95BE78E13E",
+"choice": "class 0",
+"light": {
+"Q": 1
+},
+"vevs": 50,
+"free - F": 4,
+"degrees of the masses": {
+"Q": 1.0,
+"d": 31.0,
+"e": 19.0,
+"L": 34.0,
+"W": 7.0,
+"8": 7.0
+},
+"degrees of the Yukawas": {
+"up": [
+4.0,
+9.0,
+14.0
+],
+"down": [
+4.0,
+6.0,
+9.0
+],
+"lepton": [
+7.0,
+13.0,
+null
+]
+},
+"least error": 5.62,
+"eps": 0.342,
+"1/alpha": 4.2,
+"m_S": 10000.0,
+"eps with error below 0.5": null,
+"Yukawas there": {
+"up": [
+0.014,
+6.4e-05,
+3e-07
+],
+"down": [
+0.014,
+0.0016,
+6.4e-05
+],
+"lepton": [
+0.00054,
+8.7e-07,
+null
+]
+}
+},
+{
+"key": "BD376B8C326D",
+"choice": "class 0",
+"light": {
+"Q": 1
+},
+"vevs": 56,
+"free - F": 1,
+"degrees of the masses": {
+"Q": 1.0,
+"d": 31.0,
+"e": 3.0,
+"L": 32.0
+},
+"degrees of the Yukawas": {
+"up": [
+0.0,
+6.0,
+7.0
+],
+"down": [
+1.0,
+1.0,
+9.0
+],
+"lepton": [
+5.0,
+5.0,
+15.0
+]
+},
+"least error": 6.0,
+"eps": 0.24,
+"1/alpha": 4.8,
+"m_S": 10000.0,
+"eps with error below 0.5": null,
+"Yukawas there": {
+"up": [
+1.0,
+0.00019,
+4.6e-05
+],
+"down": [
+0.24,
+0.24,
+2.7e-06
+],
+"lepton": [
+0.0008,
+0.0008,
+5.2e-10
+]
+}
+},
+{
+"key": "A2875013B181",
+"choice": "class 0",
+"light": {
+"Q": 1
+},
+"vevs": 52,
+"free - F": 4,
+"degrees of the masses": {
+"Q": 1.0,
+"u": 11.0,
+"d": 32.0,
+"e": 13.0,
+"L": 10.0,
+"W": 20.0
+},
+"degrees of the Yukawas": {
+"up": [
+4.0,
+6.0,
+9.0
+],
+"down": [
+4.0,
+6.0,
+7.0
+],
+"lepton": [
+2.0,
+3.0,
+8.0
+]
+},
+"least error": 6.15,
+"eps": 0.342,
+"1/alpha": 4.3,
+"m_S": 10000.0,
+"eps with error below 0.5": null,
+"Yukawas there": {
+"up": [
+0.014,
+0.0016,
+6.4e-05
+],
+"down": [
+0.014,
+0.0016,
+0.00054
+],
+"lepton": [
+0.12,
+0.04,
+0.00019
+]
+}
+},
+{
+"key": "16379E18B17C",
+"choice": "class 0",
+"light": {
+"Q": 1
+},
+"vevs": 48,
+"free - F": 9,
+"degrees of the masses": {
+"Q": 2.0,
+"d": 15.0,
+"e": 6.0,
+"L": 6.0,
+"W": 7.0,
+"8": 7.0
+},
+"degrees of the Yukawas": {
+"up": [
+0.0,
+7.0,
+7.0
+],
+"down": [
+2.0,
+5.0,
+9.0
+],
+"lepton": [
+7.0,
+12.0,
+14.0
+]
+},
+"least error": 6.31,
+"eps": 0.9,
+"1/alpha": 8.8,
+"m_S": 10000.0,
+"eps with error below 0.5": null,
+"Yukawas there": {
+"up": [
+1.0,
+0.48,
+0.48
+],
+"down": [
+0.81,
+0.59,
+0.39
+],
+"lepton": [
+0.48,
+0.28,
+0.23
+]
+}
+},
+{
+"key": "16379E18B17C",
+"choice": "class 0",
+"light": {
+"Q": 1
+},
+"vevs": 42,
+"free - F": 0,
+"degrees of the masses": {
+"Q": 2.0,
+"d": 18.0,
+"e": 6.0,
+"L": 4.0,
+"W": 13.0,
+"8": 13.0
+},
+"degrees of the Yukawas": {
+"up": [
+0.0,
+12.0,
+12.0
+],
+"down": [
+2.0,
+3.0,
+9.0
+],
+"lepton": [
+7.0,
+12.0,
+14.0
+]
+},
+"least error": 6.44,
+"eps": 0.9,
+"1/alpha": 8.7,
+"m_S": 10000.0,
+"eps with error below 0.5": null,
+"Yukawas there": {
+"up": [
+1.0,
+0.28,
+0.28
+],
+"down": [
+0.81,
+0.73,
+0.39
+],
+"lepton": [
+0.48,
+0.28,
+0.23
+]
+}
+},
+{
+"key": "81E8F566CDFC",
+"choice": "class 0",
+"light": {
+"L": 1,
+"e": 1
+},
+"vevs": 68,
+"free - F": 0,
+"degrees of the masses": {
+"d": 14.0,
+"e": 7.0,
+"L": 15.0
+},
+"degrees of the Yukawas": {
+"up": [
+1.0,
+4.0,
+5.0
+],
+"down": [
+0.0,
+0.0,
+6.0
+],
+"lepton": [
+1.0,
+4.0,
+null
+]
+},
+"least error": 9.78,
+"eps": 0.9,
+"1/alpha": 9.5,
+"m_S": 10000.0,
+"eps with error below 0.5": null,
+"Yukawas there": {
+"up": [
+0.9,
+0.66,
+0.59
+],
+"down": [
+1.0,
+1.0,
+0.53
+],
+"lepton": [
+0.9,
+0.66,
+null
+]
+}
+},
+{
+"key": "DA77FD62786F",
+"choice": "class 0",
+"light": {
+"L": 1,
+"e": 1
+},
+"vevs": 44,
+"free - F": 2,
+"degrees of the masses": {
+"d": 24.0,
+"e": 20.0,
+"L": 3.0,
+"W": 10.0
+},
+"degrees of the Yukawas": {
+"up": [
+2.0,
+6.0,
+6.0
+],
+"down": [
+1.0,
+2.0,
+3.0
+],
+"lepton": [
+4.0,
+4.0,
+6.0
+]
+},
+"least error": 9.81,
+"eps": 0.9,
+"1/alpha": 9.4,
+"m_S": 10000.0,
+"eps with error below 0.5": null,
+"Yukawas there": {
+"up": [
+0.81,
+0.53,
+0.53
+],
+"down": [
+0.9,
+0.81,
+0.73
+],
+"lepton": [
+0.66,
+0.66,
+0.53
+]
+}
+},
+{
+"key": "B279384404F5",
+"choice": "class 0",
+"light": {
+"L": 1,
+"e": 1
+},
+"vevs": 42,
+"free - F": 7,
+"degrees of the masses": {
+"d": 16.0,
+"e": 21.0,
+"L": 13.0,
+"W": 5.0
+},
+"degrees of the Yukawas": {
+"up": [
+0.0,
+5.0,
+10.0
+],
+"down": [
+0.0,
+7.0,
+10.0
+],
+"lepton": [
+1.0,
+5.0,
+13.0
+]
+},
+"least error": 9.92,
+"eps": 0.9,
+"1/alpha": 9.4,
+"m_S": 10000.0,
+"eps with error below 0.5": null,
+"Yukawas there": {
+"up": [
+1.0,
+0.59,
+0.35
+],
+"down": [
+1.0,
+0.48,
+0.35
+],
+"lepton": [
+0.9,
+0.59,
+0.25
+]
+}
+}
+]

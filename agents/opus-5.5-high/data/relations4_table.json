@@ -1,0 +1,730 @@
+[
+{
+"key": "B5D572C08D8E",
+"label": "M16",
+"pair from K": {
+"Q": 1
+},
+"forces, masses free": 0.0,
+"forces, one size eps per vev": 1.89,
+"eps": 0.22,
+"degree of the Yukawas": {
+"up": [
+0.0,
+4.0,
+6.0
+],
+"down": [
+3.0,
+4.0,
+5.0
+],
+"lepton": [
+3.0,
+6.0,
+6.0
+]
+},
+"degree of the masses": {
+"Q": 1.0,
+"u": 8.0,
+"d": 20.0,
+"e": 20.0,
+"L": 12.0
+},
+"class-0 fields": 56,
+"unknowns": 36,
+"equations at every degree": 38,
+"unknowns - equations": -2,
+"last F starts at degree": 9
+},
+{
+"key": "3992656066ED",
+"label": null,
+"pair from K": {
+"Q": 1
+},
+"forces, masses free": 0.0,
+"forces, one size eps per vev": 2.01,
+"eps": 0.032,
+"degree of the Yukawas": {
+"up": [
+2.0,
+3.0,
+5.0
+],
+"down": [
+3.0,
+5.0,
+7.0
+],
+"lepton": [
+5.0,
+6.0,
+7.0
+]
+},
+"degree of the masses": {
+"Q": 2.0,
+"u": 1.0,
+"d": 17.0,
+"e": 9.0,
+"L": 4.0
+},
+"class-0 fields": 52,
+"unknowns": 34,
+"equations at every degree": 33,
+"unknowns - equations": 1,
+"last F starts at degree": 7
+},
+{
+"key": "774B35277CC6",
+"label": null,
+"pair from K": {
+"Q": 1
+},
+"forces, masses free": 0.0,
+"forces, one size eps per vev": 2.87,
+"eps": 0.07,
+"degree of the Yukawas": {
+"up": [
+0.0,
+2.0,
+5.0
+],
+"down": [
+0.0,
+1.0,
+5.0
+],
+"lepton": [
+1.0,
+2.0,
+6.0
+]
+},
+"degree of the masses": {
+"Q": 2.0,
+"d": 18.0,
+"e": 12.0,
+"L": 9.0
+},
+"class-0 fields": 56,
+"unknowns": 42,
+"equations at every degree": 38,
+"unknowns - equations": 4,
+"last F starts at degree": 15
+},
+{
+"key": "D5399B351EE1",
+"label": null,
+"pair from K": {
+"Q": 1
+},
+"forces, masses free": 0.0,
+"forces, one size eps per vev": 2.89,
+"eps": 0.13,
+"degree of the Yukawas": {
+"up": [
+2.0,
+4.0,
+7.0
+],
+"down": [
+4.0,
+5.0,
+7.0
+],
+"lepton": [
+2.0,
+4.0,
+9.0
+]
+},
+"degree of the masses": {
+"d": 28.0,
+"e": 10.0,
+"L": 19.0
+},
+"class-0 fields": 55,
+"unknowns": 37,
+"equations at every degree": 33,
+"unknowns - equations": 4,
+"last F starts at degree": 6
+},
+{
+"key": "F290380298E1",
+"label": null,
+"pair from K": {
+"Q": 1
+},
+"forces, masses free": 0.0,
+"forces, one size eps per vev": 2.95,
+"eps": 0.155,
+"degree of the Yukawas": {
+"up": [
+0.0,
+3.0,
+6.0
+],
+"down": [
+2.0,
+3.0,
+3.0
+],
+"lepton": [
+2.0,
+3.0,
+3.0
+]
+},
+"degree of the masses": {
+"d": 26.0,
+"e": 14.0,
+"L": 21.0
+},
+"class-0 fields": 45,
+"unknowns": 25,
+"equations at every degree": 27,
+"unknowns - equations": -2,
+"last F starts at degree": 11
+},
+{
+"key": "B33DCE8B5871",
+"label": null,
+"pair from K": {
+"Q": 1
+},
+"forces, masses free": 0.0,
+"forces, one size eps per vev": 3.14,
+"eps": 0.262,
+"degree of the Yukawas": {
+"up": [
+2.0,
+2.0,
+2.0
+],
+"down": [
+3.0,
+3.0,
+5.0
+],
+"lepton": [
+0.0,
+3.0,
+4.0
+]
+},
+"degree of the masses": {
+"d": 20.0,
+"e": 30.0,
+"L": 15.0
+},
+"class-0 fields": 58,
+"unknowns": 42,
+"equations at every degree": 41,
+"unknowns - equations": 1,
+"last F starts at degree": 10
+},
+{
+"key": "9099763C47ED",
+"label": null,
+"pair from K": {
+"Q": 1
+},
+"forces, masses free": 0.0,
+"forces, one size eps per vev": 3.22,
+"eps": 0.22,
+"degree of the Yukawas": {
+"up": [
+2.0,
+8.0,
+9.0
+],
+"down": [
+1.0,
+6.0,
+8.0
+],
+"lepton": [
+0.0,
+7.0,
+10.0
+]
+},
+"degree of the masses": {
+"d": 31.0,
+"e": 22.0,
+"L": 27.0
+},
+"class-0 fields": 43,
+"unknowns": 27,
+"equations at every degree": 17,
+"unknowns - equations": 10,
+"last F starts at degree": 10
+},
+{
+"key": "1AC4FB002B50",
+"label": null,
+"pair from K": {
+"Q": 1
+},
+"forces, masses free": 0.0,
+"forces, one size eps per vev": 3.22,
+"eps": 0.032,
+"degree of the Yukawas": {
+"up": [
+4.0,
+5.0,
+5.0
+],
+"down": [
+0.0,
+3.0,
+4.0
+],
+"lepton": [
+3.0,
+4.0,
+8.0
+]
+},
+"degree of the masses": {
+"d": 21.0,
+"e": 4.0,
+"L": 12.0
+},
+"class-0 fields": 85,
+"unknowns": 59,
+"equations at every degree": 52,
+"unknowns - equations": 7,
+"last F starts at degree": 7
+},
+{
+"key": "DC325ED092F7",
+"label": null,
+"pair from K": {
+"Q": 1
+},
+"forces, masses free": 0.0,
+"forces, one size eps per vev": 3.92,
+"eps": 0.313,
+"degree of the Yukawas": {
+"up": [
+0.0,
+1.0,
+4.0
+],
+"down": [
+3.0,
+6.0,
+6.0
+],
+"lepton": [
+4.0,
+6.0,
+6.0
+]
+},
+"degree of the masses": {
+"Q": 9.0,
+"u": 12.0,
+"d": 26.0,
+"e": 16.0,
+"L": 12.0
+},
+"class-0 fields": 55,
+"unknowns": 29,
+"equations at every degree": 28,
+"unknowns - equations": 1,
+"last F starts at degree": 11
+},
+{
+"key": "6374FA772407",
+"label": null,
+"pair from K": {
+"Q": 1
+},
+"forces, masses free": 0.0,
+"forces, one size eps per vev": 3.95,
+"eps": 0.07,
+"degree of the Yukawas": {
+"up": [
+1.0,
+4.0,
+7.0
+],
+"down": [
+3.0,
+4.0,
+8.0
+],
+"lepton": [
+2.0,
+5.0,
+5.0
+]
+},
+"degree of the masses": {
+"d": 22.0,
+"e": 5.0,
+"L": 17.0
+},
+"class-0 fields": 48,
+"unknowns": 32,
+"equations at every degree": 31,
+"unknowns - equations": 1,
+"last F starts at degree": 9
+},
+{
+"key": "3D9BBDB6B447",
+"label": "M15",
+"pair from K": {
+"Q": 1
+},
+"forces, masses free": 0.0,
+"forces, one size eps per vev": 4.59,
+"eps": 0.1,
+"degree of the Yukawas": {
+"up": [
+1.0,
+2.0,
+5.0
+],
+"down": [
+0.0,
+0.0,
+2.0
+],
+"lepton": [
+0.0,
+2.0,
+3.0
+]
+},
+"degree of the masses": {
+"d": 17.0,
+"e": 12.0,
+"L": 12.0,
+"W": 5.0
+},
+"class-0 fields": 51,
+"unknowns": 35,
+"equations at every degree": 25,
+"unknowns - equations": 10,
+"last F starts at degree": 7
+},
+{
+"key": "BD376B8C326D",
+"label": null,
+"pair from K": {
+"Q": 1
+},
+"forces, masses free": 0.0,
+"forces, one size eps per vev": 5.44,
+"eps": 0.202,
+"degree of the Yukawas": {
+"up": [
+0.0,
+9.0,
+14.0
+],
+"down": [
+1.0,
+1.0,
+11.0
+],
+"lepton": [
+5.0,
+5.0,
+20.0
+]
+},
+"degree of the masses": {
+"Q": 1.0,
+"d": 40.0,
+"e": 3.0,
+"L": 32.0
+},
+"class-0 fields": 57,
+"unknowns": 39,
+"equations at every degree": 41,
+"unknowns - equations": -2,
+"last F starts at degree": 18
+},
+{
+"key": "2F95BE78E13E",
+"label": null,
+"pair from K": {
+"Q": 1
+},
+"forces, masses free": 0.0,
+"forces, one size eps per vev": 5.62,
+"eps": 0.342,
+"degree of the Yukawas": {
+"up": [
+4.0,
+9.0,
+14.0
+],
+"down": [
+4.0,
+6.0,
+9.0
+],
+"lepton": [
+7.0,
+13.0,
+null
+]
+},
+"degree of the masses": {
+"Q": 1.0,
+"d": 31.0,
+"e": 19.0,
+"L": 34.0,
+"W": 7.0,
+"8": 7.0
+},
+"class-0 fields": 50,
+"unknowns": 34,
+"equations at every degree": 30,
+"unknowns - equations": 4,
+"last F starts at degree": 14
+},
+{
+"key": "A2875013B181",
+"label": null,
+"pair from K": {
+"Q": 1
+},
+"forces, masses free": 0.0,
+"forces, one size eps per vev": 6.15,
+"eps": 0.342,
+"degree of the Yukawas": {
+"up": [
+4.0,
+6.0,
+9.0
+],
+"down": [
+4.0,
+6.0,
+7.0
+],
+"lepton": [
+2.0,
+3.0,
+8.0
+]
+},
+"degree of the masses": {
+"Q": 1.0,
+"u": 11.0,
+"d": 32.0,
+"e": 13.0,
+"L": 10.0,
+"W": 20.0
+},
+"class-0 fields": 52,
+"unknowns": 28,
+"equations at every degree": 30,
+"unknowns - equations": -2,
+"last F starts at degree": 16
+},
+{
+"key": "16379E18B17C",
+"label": null,
+"pair from K": {
+"Q": 1
+},
+"forces, masses free": 0.0,
+"forces, one size eps per vev": 6.31,
+"eps": 0.9,
+"degree of the Yukawas": {
+"up": [
+0.0,
+7.0,
+7.0
+],
+"down": [
+2.0,
+5.0,
+9.0
+],
+"lepton": [
+7.0,
+12.0,
+14.0
+]
+},
+"degree of the masses": {
+"Q": 2.0,
+"d": 15.0,
+"e": 6.0,
+"L": 6.0,
+"W": 7.0,
+"8": 7.0
+},
+"class-0 fields": 48,
+"unknowns": 26,
+"equations at every degree": 25,
+"unknowns - equations": 1,
+"last F starts at degree": 7
+},
+{
+"key": "E62FC0CF2572",
+"label": "M5",
+"pair from K": {
+"L": 1,
+"e": 1
+},
+"forces, masses free": 0.62,
+"forces, one size eps per vev": 4.36,
+"eps": 0.07,
+"degree of the Yukawas": {
+"up": [
+3.0,
+4.0,
+12.0
+],
+"down": [
+4.0,
+5.0,
+13.0
+],
+"lepton": [
+3.0,
+6.0,
+null
+]
+},
+"degree of the masses": {
+"Q": 7.0,
+"d": 25.0,
+"e": 1.0,
+"L": 8.0
+},
+"class-0 fields": 51,
+"unknowns": 31,
+"equations at every degree": 36,
+"unknowns - equations": -5,
+"last F starts at degree": 30
+},
+{
+"key": "81E8F566CDFC",
+"label": null,
+"pair from K": {
+"L": 1,
+"e": 1
+},
+"forces, masses free": 7.046,
+"forces, one size eps per vev": 9.78,
+"eps": 0.9,
+"degree of the Yukawas": {
+"up": [
+1.0,
+4.0,
+5.0
+],
+"down": [
+0.0,
+0.0,
+6.0
+],
+"lepton": [
+1.0,
+4.0,
+null
+]
+},
+"degree of the masses": {
+"d": 14.0,
+"e": 7.0,
+"L": 15.0
+},
+"class-0 fields": 68,
+"unknowns": 48,
+"equations at every degree": 53,
+"unknowns - equations": -5,
+"last F starts at degree": 14
+},
+{
+"key": "DA77FD62786F",
+"label": null,
+"pair from K": {
+"L": 1,
+"e": 1
+},
+"forces, masses free": 3.487,
+"forces, one size eps per vev": 9.81,
+"eps": 0.9,
+"degree of the Yukawas": {
+"up": [
+2.0,
+6.0,
+6.0
+],
+"down": [
+1.0,
+2.0,
+3.0
+],
+"lepton": [
+4.0,
+4.0,
+6.0
+]
+},
+"degree of the masses": {
+"d": 24.0,
+"e": 20.0,
+"L": 3.0,
+"W": 10.0
+},
+"class-0 fields": 44,
+"unknowns": 30,
+"equations at every degree": 26,
+"unknowns - equations": 4,
+"last F starts at degree": 10
+},
+{
+"key": "B279384404F5",
+"label": null,
+"pair from K": {
+"L": 1,
+"e": 1
+},
+"forces, masses free": 3.487,
+"forces, one size eps per vev": 9.92,
+"eps": 0.9,
+"degree of the Yukawas": {
+"up": [
+0.0,
+5.0,
+10.0
+],
+"down": [
+0.0,
+7.0,
+10.0
+],
+"lepton": [
+1.0,
+5.0,
+13.0
+]
+},
+"degree of the masses": {
+"d": 16.0,
+"e": 21.0,
+"L": 13.0,
+"W": 5.0
+},
+"class-0 fields": 42,
+"unknowns": 24,
+"equations at every degree": 20,
+"unknowns - equations": 4,
+"last F starts at degree": 11
+}
+]

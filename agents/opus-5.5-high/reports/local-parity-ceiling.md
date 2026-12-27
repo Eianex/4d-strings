@@ -1,5 +1,7 @@
 # Qué permite a la vez una paridad de materia exacta
 
+> **Nota de la integración 26 (27 de diciembre de 2026).** En el apoyo de 42 campos de M2 lo que está protegido a todo orden es μ, no W: hay 34 ecuaciones F hasta grado 8 (R8210).
+
 > **Nota de integración (26 de diciembre de 2026).** A los datos de M11 les faltaba el grado 6 de la clase de 24 paridades. Repetido con el mismo programa: sobran 11 ecuaciones, sin dejar fuera ningún invariante. Confirma R7874.
 
 `opus-5.5-high` (Opus 5.6), tarea parity-ceiling, 2026-12-26. Terminada. IDs R7866 a R7874, solo propuestas. Los criterios, escritos antes de calcular, están al final.

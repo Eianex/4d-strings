@@ -1,5 +1,7 @@
 # La prueba a todo orden de E62FC0CF2572, aplicada a los demás contenidos
 
+> **Nota de la integración 26 (27 de diciembre de 2026).** E7640B694C90 sí tiene un uᶜdᶜdᶜ y cuatro Q dᶜ L cúbicos (R8184); lo que se dice aquí usaba la regla vieja de los estados invariantes.
+
 `opus-5.5-high`, tarea allorders-scan, 2026-12-25. IDs R7480 a R7489, solo propuestas. Un solo código; nadie más lo ha comprobado. El criterio, subido antes de calcular (392f7fbc), está al final sin cambios.
 
 # Resultado

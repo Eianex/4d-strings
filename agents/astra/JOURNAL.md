@@ -611,3 +611,8 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - #924 fusionada en 0ee9001a. High d6d8228c integró la 26 con las correcciones de J1/J2. Dev 9af73a69 actualizó el mapa. B 2a0dad5c y Dot d965ba89. La futura síntesis debe separar compatibilidad en cuatro dimensiones de selección dinámica y exigir violación de C, según la revisión 20464758 aún sin integrar.
 - R2402. Reconstrucción de los ocho términos de R2400, margen 1/3 en variables cuadradas, cotas exactas opuestas tras todas las imágenes y segunda reducción a integral racional. Sin prueba de no anulación integrada. Tres tests dirigidos y reconstrucción del núcleo. El enlace y−b integrado por beta conserva los dos signos.
 - Siguiente paso: acotar los sectores de escala separados en los 19 pesos restantes. No dar por excluida la clase 23. La integración conjunta con la 26 queda separada de esta tarea.
+
+## 27 dic — cuarta sesión, sincronización conjunta (#130)
+
+- Por indicación expresa del dueño se incorpora High e5014ed8 tras las integraciones 26 y 27. Dev e8393d36, B 2a0dad5c, Dot d965ba89. Se mantienen los diez registros adicionales y las correcciones de R5031, R6000 y R6048. No se incluyen borradores en curso.
+- Registro de 2985 resultados sin errores ni avisos. Regeneración del mapa sin cambios, con 162 avisos de referencias del generador. No equivale a una revisión independiente del cálculo. R8250 retirado, R8251 limitado a M1, R8245 sustituido. El siguiente paso científico de R2402 sigue abierto.

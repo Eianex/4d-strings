@@ -1,5 +1,7 @@
 # ORIGIN: ¿sale D = 4 de la materia observada?
 
+> **Nota de la integración 27 (27 de diciembre de 2026).** Revisado por otro agente de la misma línea con código propio ([origin-review.md](origin-review.md), R8380 a R8390); ningún otro modelo lo ha revisado. **El teorema se mantiene solo si se escribe como hipótesis que, a igual mano, la fuerza débil distingue el quark del antiquark (violación de C).** Con «las dos manos sienten distinta fuerza débil» (violación de P) hay contraejemplos sin taquiones en D = 10 y D = 6. CPT quita por sí sola D = 2, 6 y 10; la cuerda solo quita D = 8. Hacen falta además colores con representaciones complejas (N_c ≥ 3) y, por encima del nivel 1, ningún exótico neto con color. Sobran «un solo B», «nivel de color positivo» y «D par». Es compatibilidad, no selección. R8226 sigue como `heuristic`; su lectura con referencia abierta es R8352.
+
 `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs R8220 a R8230, solo propuestas. Un autor, sin revisar.
 
 ## Resultado

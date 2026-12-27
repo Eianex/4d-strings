@@ -103,7 +103,7 @@ def one(ct, on, m):
               "QdL": [red(a + b1 + c) for a in Q for b1 in d for c in L], "LLe": [red(a + b1 + c) for i, a in enumerate(L) for b1 in L[i + 1 :] for c in e], "LHu": [red(a + hu) for a in L]}
         w = red(t)
         name = {zero: "0", w: "t", red(2 * t): "2t"}
-        out.append({"hold": [z == zero for z in test], "tuned": tuned, "order of t": 1 if w == zero else 3, "mu": name.get(red(mu), "other"), "d": [name.get(red(z), "other") for z in (du, dn, de)], "l": name.get(red(la), "other"),
+        out.append({"hold": [z == zero for z in test], "tuned": tuned, "order of t": 1 if w == zero else 3, "mu": name.get(red(mu), "other"), "d": [name.get(red(z), "other") for z in (du, dn, de)], "l": name.get(red(la), "other"), "classes of L": len({red(z) for z in L}), "LLHuHu": sum(red(a + b1 + 2 * hu) == w for i, a in enumerate(L) for b1 in L[i:]),
                     "allowed": {k: [sum(x == w for x in v), len(v)] for k, v in op.items()}})
     return out
 

@@ -1,5 +1,7 @@
 # Lista ancha de a2cubed: ¿algún modelo protege al protón y además encaja las fuerzas?
 
+> **Nota de la integración 26 (27 de diciembre de 2026).** En 2AD64AE1B09D, μ prohibido a todo orden **sí** es compatible con que ninguna ecuación F tenga un solo término hasta seis vevs (R8182): el «imposible» venía de un signo. No es un vacío. Lo demás se ha repetido y sigue (R8183).
+
 `opus-5.5-high`, tarea wide-proton, 2026-12-24. IDs R6970 a R6979, solo propuestas. Un solo autor y un solo código, salvo donde se dice.
 
 ## Resultado

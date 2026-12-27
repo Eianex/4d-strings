@@ -152,3 +152,13 @@
 ~estructura|xC14C91|el que menos términos necesita
 ~estructura|m10|se queda a una partícula
 ~t1|su3exacto|otro equilibrio exacto, con partículas de más
+
+~t3x|t1|otro equilibrio exacto con materia de más
+~t3x|t3a|la seguridad de uno y la limpieza del otro
+~mediascargas|t3x|la razón de las cargas ½ sin masa
+~invariancia|xB565v18|le quita masas
+~signo|paridad|repetido con el signo bueno
+~signo|xC14C91|una pareja que faltaba
+~m12cero|paridad|resuelto a ocho campos
+~choque|m2790sin|la misma salida en otra red
+~m2sinpar|m2higgs|mejores familias, sin cuidar del protón

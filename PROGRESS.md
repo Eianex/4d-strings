@@ -4,6 +4,83 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 27 de diciembre de 2026 (primera entrada) · Frente B: T3 tiene un equilibrio exacto, M3 pierde sus masas y M12 se deja resolver a medias
+
+**La idea.** T3 es el modelo con mejor proporción de hipercarga, y ya sabemos qué da. Tiene un equilibrio que vale con términos de cualquier longitud, pero con mucha materia de más. Tiene también un candidato casi limpio, sin probar del todo, donde las fuerzas casi se juntan sin tocar nada. Al repetir las masas sorteadas como pide la simetría, **M3 pierde lo que lo hacía bueno; M1, M2 y M4 aguantan.** **Sigue sin haber ningún vacío que sea nuestro universo.**
+
+Los nombres M1 a M12 y T1 a T3 están en las entradas del 26 de diciembre.
+
+**1. T3: dos puntos distintos (R8070 a R8079).** *Contenido por dos programas; lo demás, uno. Un autor. Al integrar he repetido el contenido, el punto X y las fuerzas: sale igual.*
+
+| | punto X | punto A |
+|---|---|---|
+| ¿es un equilibrio? | **sí, con términos de cualquier longitud** | solo comprobado hasta doce campos por término |
+| fuerzas | Modelo Estándar y dos ocultas que la materia conocida no siente | Modelo Estándar y dos ocultas, igual |
+| materia de más sin masa | mucha: todas las parejas de media carga, 5 de tipo d y 2 de dobletes | **dos parejas**, las dos con carga fraccionaria |
+| familias que pueden pesar | un up y un leptón | los tres up, dos down y los tres leptones |
+| masa del Higgs | prohibida | prohibida |
+| ¿se juntan las fuerzas? | no | **por poco no: fallan por 0,86, con tope 0,5** |
+
+- **El 0,86 sale sin ajustar ningún número.** T1 daba 6,7 y T2 8,6. No es un aprobado. Además supone que el resto de la materia pesa mucho, y en A muchas parejas solo ganan masa con términos de nueve campos o más.
+- **El peligro de A.** A partir de trece campos hay 37 condiciones para 37 direcciones libres. Si no se cumplen, el punto no existe. Se está mirando.
+- **El top** vale la intensidad de la fuerza común por la mezcla del Higgs, exacto, como en T1 y T2. Que solo pese uno de los tres up depende de esa mezcla: es una elección.
+- **El protón.** Las dos vías rápidas de desintegración son cero para siempre entre las partículas ligeras. Pero otro término que sí está permitido en A haría los neutrinos demasiado pesados, salvo una mezcla de una parte en mil. *Esto último es una estimación.*
+- **Una regla exacta, probada en T1, T2 y T3.** Si una simetría de este tipo protege el equilibrio, alguna pareja con carga fraccionaria se queda sin masa. No es mala suerte de cada búsqueda.
+
+**2. Las masas sorteadas, bien hechas (R8080 a R8089).** *Un programa para los rangos; los ceros de M3 tienen además un argumento algebraico.*
+
+- **M3 pierde su contenido de materia.** Su equilibrio sigue en pie, pero siete masas que publicamos son **exactamente cero** hasta términos de diez campos: tres parejas d, el octeto, el triplete débil, la del Higgs y otra pareja de dobletes. Un quark up también se queda sin masa. No depende de ningún sorteo: cuatro campos ocultos apuntan en la misma dirección y todo lo que podía dar esas masas se anula.
+- **Sus cuentas de aciertos ya no valen y no hay otra nueva.** M3 sigue abierto por otra rama, donde octeto y triplete sí pesan.
+- **M1, M2 y M4 conservan qué pesa y qué no** en los puntos mirados. Cambian los valores: la masa del Higgs de M1 se mueve hasta un factor 2,4.
+- **M1, punto B2: 11 de 13, confirmado.**
+
+**3. Otro error nuestro: un signo (R8100 a R8105).** *Corregido en su origen; el signo tiene una comprobación independiente.*
+
+- **Qué era.** Dos dobletes débiles que son piezas de un mismo campo oculto llevan un signo menos al intercambiarlos. Los programas de búsqueda amplia lo ponían mal: quitaban términos permitidos y admitían prohibidos.
+- **Qué cambia.** Casi nada de lo repetido. En M4 faltaba una pareja por culpa de este signo.
+- **Qué no sabemos.** De 463 resultados que usan esos programas, 17 se han repetido y siguen; 433 se han dado por buenos leyéndolos, sin repetirlos; **13 están en riesgo** y llevan un aviso.
+
+**4. M12: resuelto, pero no el modelo de verdad (R8106 a R8109).** *Un programa y un autor; ceros con 90 cifras.*
+
+- **Lo bueno.** Con los números verdaderos hasta cuatro campos, ocho de ocho arranques llegan a un equilibrio con los 73 campos encendidos y sin nada suelto. Todas las parejas de más pesan y pueden pesar las tres familias enteras.
+- **Lo que lo frena.** Faltan 228 números sin calcular, que se han sorteado. Y los términos de ocho campos pesan más que los de tres, justo al revés de lo que haría fiable el cálculo.
+- **La masa del Higgs** es cero hasta seis campos encendidos y aparece con siete: habría que ajustar un número.
+- M12 sube a candidato. **No es un vacío del modelo.**
+
+**5. Higgs ligero y tres familias sí caben juntos (R7893 a R7898).** *Recuento de reglas, con dos programas en 65 casos.*
+
+- En 65 modelos de la clase de M1 caben a la vez un Higgs ligero sin ajustar, todas las parejas de más pesadas y tres familias con masa. **No hay una prohibición general.**
+- **El precio es el equilibrio.** En esos 65 sobran entre 6 y 56 condiciones con todos sus campos encendidos. Hay una razón exacta detrás: la carga que protege al Higgs está ligada a la fuerza anómala. No dice nada de encender menos campos.
+- En M2, sin exigir la paridad que cuida del protón, falta solo un quark up. No está resuelto.
+
+**6. Correcciones.** Los dos vacíos de M3 «con todo lo demás pesado» (R7514, R7563) y su rango 3 (R7566): título corregido. Las 22 cuentas, masas y fuerzas de M3 que usaban esas masas: sustituidas. Otro punto antiguo de M3 (R7252, R7533): sin apoyo, no refutado. Diez marcas de «provisional» de M1, M2 y M4, levantadas del todo o para lo que pesa y lo que no.
+
+**7. Clasificación: números elegidos contra cosas reproducidas.** Nada se descarta por tener números elegidos.
+
+| modelo y punto | elegidos | reproducidos | cómo de firme |
+|---|---|---|---|
+| M1, punto B2 | 3 y 20 posiciones ajustadas | **11 de 13** con el sorteo que lo definió; 9 o 10 con otros | repetido |
+| M1, equilibrio de grado 7 | 5 | 11 de 13 en el 5 % o 15 %; 10 o 9 en la mitad | qué pesa, repetido; porcentajes, no |
+| M1, punto 28 | 3 | 9 lo típico; 10 en 5 de 20 | igual |
+| M1, punto A2 | 3 | 7 u 8 de 13 | repetido con cuatro sorteos |
+| M1, punto 23 | 4 | 9 de 13 | **provisional** |
+| M2, 32 campos | 7 | 7 fijos y de 0 a 2 más | firme hasta ocho campos |
+| M7 | 13 | 9 o 10 de 13 | neutrinos sin repetir |
+| M4, grado 10 | 3 | 7 de 13 | qué pesa, repetido; cuenta, no |
+| M3, grado 10 | 40 | **sin cuenta válida** | — |
+| SU(3)⁷ | **0** | 3 de 13; sin top | sin sorteos |
+| T1, equilibrio exacto | **0** ajustados | 2 garantizadas; top posible | sin sorteos |
+| **T3, punto X** | **0** ajustados; red, lectura y campos | **3 garantizadas**; top posible; mucha materia de más | sin sorteos |
+| T3, punto A | igual | 1 garantizada y dos a medias | **no es un equilibrio probado** |
+
+M12 no entra: con 228 números sin conocer no se puede comparar con nada medido.
+
+**Qué significa para la meta.** Dos cosas buenas que antes solo veíamos por separado están ahora en un mismo modelo, T3, pero en dos puntos distintos. La pregunta es si existe uno intermedio. Y la caída de M3 enseña que hay que contar lo que pesa después de aplicar la simetría oculta, no antes.
+
+**Cómo se sigue.** En marcha, sin conclusiones aquí: las condiciones de trece campos en el punto A, las listas de M1 y M4, y conjuntos que protejan al Higgs con menos condiciones. Después: los 27 números de cinco y seis campos de M12, los 13 resultados en riesgo y la otra rama de M3.
+
+*Registro: 36 resultados nuevos (R7893 a R7898, R8070 a R8089, R8100 a R8109), 22 sustituidos, tres títulos corregidos y notas con fecha en otros 60. Detalle técnico: secciones 251 a 258 de `notes/e6-transposition-331.md`.*
+
 ## 26 de diciembre de 2026 (séptima entrada) · Frente B: un error en cómo sorteábamos, lo que la estructura da sin sortear, y un equilibrio exacto en T1
 
 **La idea.** Hemos encontrado un error nuestro, y estaba en los dos programas. Cuando no sabemos calcular un número lo sorteamos, pero sorteábamos por separado números que una simetría oculta obliga a ir juntos. Eso daba masa a partículas que no la tienen. **El mejor punto de M1 baja de 12 a 11 aciertos de 13, y todas las cuentas que llevan masas sorteadas quedan como provisionales.** La parte buena es la que no depende de sorteos: T1 tiene un equilibrio que vale con términos de cualquier longitud, y en M1 caben a la vez, por pura estructura, casi todas las cosas que pedimos. **Sigue sin haber ningún vacío que sea nuestro universo.**

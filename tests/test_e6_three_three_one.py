@@ -3823,7 +3823,7 @@ def test_r8030_r8069_stored_data_of_integration_22(capsys):
 
 
 def test_r7893_r8109_stored_data_of_integration_23(capsys):
-    """Stored numbers of four branches; the exact vacuum of T3, its rule and its forces are computed again."""
+    """Stored numbers of four branches; the exact vacuum of T3 and its forces are computed again."""
     import gzip
     from pathlib import Path
 
@@ -3866,7 +3866,8 @@ def test_r7893_r8109_stored_data_of_integration_23(capsys):
     sign = packed("sign_fix")
     risk = [r["id"] for r in sign["registry"] if r["class"].startswith("at risk")]
     assert (len(sign["registry"]), len(risk)) == (463, 13)
-    assert not [r for r in sign["table of 115 contents, 76 repeated"] if not r["classes that qualify"]]
+    table = sign["table of 115 contents, 76 repeated"]
+    assert len(table) == 76 and all(r["classes that qualify"] for r in table)
     drawn = sign["M12 certified zeros, drawn coefficients"]
     chosen = sign["M12 certified zeros, chosen coefficients"]
     assert (len(drawn), len(chosen)) == (8, 2)

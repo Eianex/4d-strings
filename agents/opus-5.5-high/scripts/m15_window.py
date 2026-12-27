@@ -173,6 +173,7 @@ class Matter:
         return {"up": su * GST, "down": sd * GST, "lepton": sl[:3] * GST, "eaten": float(sl[3] if len(sl) > 3 else 0), "CKM": abs(vu.conj().T @ vd), "amplitude": {k: v / MS**2 for k, v in amp.items()}, "X L d": abs(lam) * GST}
 
 
+RATIOS = (2.6e-3, 5e-6, 1.8e-2, 9e-4, 6e-2, 2.9e-4, 0.75)                   # c/t, u/t, s/b, d/b, mu/tau, e/tau, b/tau near 1e16 GeV, rounded usual values
 LIMIT = {"T: p to nu K": 5.9e33, "T: p to e pi0": 2.4e34, "Tb: p to e pi0": 2.4e34}
 
 
@@ -211,19 +212,80 @@ def logs(mass, y):
     return dict(out)
 
 
+def variants(c, f, on, other):
+    """All fields lists with the multiplets of F, one field of OTHER in place of the first and the rest from the vevs ON, allowed by the selection rules and with a hidden invariant."""
+    from itertools import combinations_with_replacement, product
+
+    ids = Counter(c.comp[j][0] for j in f)
+    good, bad = {i: [c.at[i, h] for h in range(len(c.d["mult"][i]["high"])) if c.at[i, h] in on] for i in ids}, {i: [c.at[i, h] for h in range(len(c.d["mult"][i]["high"])) if c.at[i, h] in other] for i in ids}
+    out = []
+    for i in ids:
+        for x in bad[i]:
+            for rest in product(*(combinations_with_replacement(good[k], n - (k == i)) for k, n in ids.items())):
+                g = [x, *(j for r in rest for j in r)]
+                if c.hidden[g].sum(0).any() or not c.allowed(g):
+                    continue
+                v = c.vector(g)
+                if v is not None and np.abs(v).max(initial=0) > 1e-9:
+                    out.append(g)
+    return out
+
+
 class Joint:
     """F = D = 0, the forces and the window in one least-squares problem."""
 
-    def __init__(self, labels, degree, seed, ms, floors, roof, names=None, proton=False):
+    def __init__(self, labels, degree, seed, ms, floors, roof, names=None, proton=False, top=True, families=0):
         self.p = zero51(labels, degree, seed, names)
         self.mass = Masses(self.p, degree, seed)
         self.n, self.ms, self.floors, self.roof = self.p.t.n, ms, floors, roof
+        self.top, self.families, self.dress, self.dress_max = top, families, None, 0.5
         self.matter = Matter(self.mass, degree) if proton else None
 
     def excess(self, y):
         """Logarithm of (amplitude allowed / amplitude) for the three channels."""
-        a = self.matter.all(y)["amplitude"]
-        return np.array([0.5 * np.log(years(a[k]) / v) for k, v in LIMIT.items()])
+        m = self.matter.all(y)
+        a, r = m["amplitude"], []
+        if self.families:                                                      # each number within a factor FAMILIES of the measured one at the string scale (common factor of down and lepton free: tan beta)
+            t, u = np.log(self.families), {k: np.log(np.maximum(m[k], 1e-30)) for k in ("up", "down", "lepton")}
+            r = [t - abs(v - w) for v, w in zip([u["up"][1] - u["up"][0], u["up"][2] - u["up"][0], u["down"][1] - u["down"][0], u["down"][2] - u["down"][0], u["lepton"][1] - u["lepton"][0], u["lepton"][2] - u["lepton"][0], u["down"][0] - u["lepton"][0]], np.log(RATIOS), strict=True)]
+        top = [np.log(m["up"][0] / 0.4)] if self.top else []
+        if self.dress is not None:                                             # neutral products (dressings) in all below DRESS_MAX: the series of every equation is led by its first terms
+            top.append(np.log(self.dress_max) - np.log(np.exp(self.dress @ y[: self.n] + self.dress.sum(1) * np.log(GST * mv.LAM)).sum()))
+        return np.array([0.5 * np.log(years(a[k]) / v) for k, v in LIMIT.items()] + top + r)
+
+    def columns(self, eqs, entries):
+        """Terms of any degree added to F (whole hidden invariants, so that the identities between the equations stay) and to the masses.  EQS: [(name of X, exponents)], ENTRIES: [(block, row, column, exponents)]; number added."""
+        p, q, c, n = self.p, self.mass.phys, self.p.t.c, self.n
+        have = {(int(r), tuple(e.astype(int).tolist())) for r, e in zip(p.r, p.e, strict=True)}
+        k0, new = len(p.k), []
+        on, rows = set(p.t.on), p.rows
+        for x, e in eqs:
+            f = [c.name.index(x), *(p.t.on[a] for a in np.repeat(np.arange(n), e))]
+            for g in variants(c, f, on, set(rows)):
+                w = np.bincount([p.t.on.index(j) for j in g[1:]], minlength=n)
+                key = rows.index(g[0]), tuple(w.tolist())
+                if key not in have:
+                    have.add(key)
+                    z = q.coef(g, 1)
+                    if abs(z) > 1e-12:
+                        a = q.a[tuple(sorted(c.comp[j][0] for j in g))]
+                        new.append((len(g), key[0], w, z, [(complex(u), Fraction(float(v)).limit_denominator(20736)) for u, v in zip(a, c.vector(g), strict=True) if v]))
+        if new:
+            p.k, p.r = np.r_[p.k, [z[0] for z in new]], np.r_[p.r, [z[1] for z in new]]
+            p.e, p.val, p.w = np.vstack([p.e, [z[2] for z in new]]), np.r_[p.val, [z[3] for z in new]], np.ones(k0 + len(new))
+            p.c = [*p.c, *(z[4] for z in new)]
+            p.f = [rows[i] for i in p.r]
+            p.sum_ = None
+        more = 0
+        for b, i, j, e in entries:
+            r, k, w, v, d, sh = self.mass.terms[b]
+            f = [c.name.index(BLOCKS[b][1][i]), c.name.index(BLOCKS[b][2][j])]
+            at = {(int(x), int(y), tuple(z.astype(int).tolist())) for x, y, z in zip(r, k, w, strict=True)}
+            if (i, j, tuple(e)) not in at:
+                z = q.coef([*f, *(p.t.on[a] for a in np.repeat(np.arange(n), e))], 2) * (2 if b == "W" else 1)
+                self.mass.terms[b] = np.r_[r, i].astype(int), np.r_[k, j].astype(int), np.vstack([w, e]), np.r_[v, z], np.r_[d, sum(e) + 2].astype(int), sh
+                more += 1
+        return len(new), more
 
     def forces(self, y):
         """T1, T2: D - E - L - W and D - L - 2 W against what the light spectrum asks (logarithms), with gradients."""
@@ -287,7 +349,7 @@ class Joint:
         h += [-v for v in self.excess(y)] if self.matter and window else []
         return max(miss - slack, 0) + 3 * float(np.maximum(h, 0).sum()) + (wc * self.control(y)[0] if wc else 0), miss
 
-    def tune(self, y, steps=60, window=True, low=1e-9, step=0.5, wc=0.0, slack=0.0):
+    def tune(self, y, steps=60, window=True, low=1e-7, step=0.5, wc=0.0, slack=0.0):
         """Along the zeros of F and D: linear programme on the tangent space for the least miss of the forces with the window as constraint, Newton after each step: (total, y, miss, history)."""
         from scipy.optimize import linprog
 
@@ -329,13 +391,43 @@ class Joint:
                 s = linprog(np.r_[dc, 0, 1, 10], A_ub=np.vstack(rows), b_ub=np.concatenate(rhs), bounds=[(None, None)] * q + [(None, None), (slack, None), (0, None)], method="highs")
                 if s.x is not None:
                     new = self.p.newton(y + null @ s.x[:q])
-                    if new is not None and new[:n].max() < np.log(self.roof) + 0.05 and (z := self.total(new, window, wc, slack))[0] < now[0] - 1e-3:
+                    if new is not None and new[:n].max() < np.log(self.roof) + 0.05 and (z := self.total(new, window, wc, slack))[0] < now[0] - 1e-3 * max(1, now[0]):
                         y, now, moved, step = new, z, True, min(1.0, step * 1.5)
                         continue
                 step /= 2
             if not moved:
                 break
         return now[0], y, now[1], hist
+
+    def hop(self, y, rounds, seed, size=0.7, seconds=1e9, say=None, **k):
+        """Tune, then random steps along the zeros and tune again; the better point is kept: (total, y, miss, history)."""
+        rng, t0 = np.random.default_rng(seed), time.time()
+        best = self.tune(y, 150, **k)
+        now, hist = best, [round(best[0], 3)]
+        for it in range(rounds):
+            if time.time() - t0 > seconds or best[0] < 1e-2 and not k.get("wc"):
+                break
+            z, far = now[1], int(rng.integers(1, 9))
+            v = rng.normal(size=2 * self.n)
+            for _ in range(far):                                                # one direction kept while the tangent space turns
+                _, s, w = np.linalg.svd(self.p.every(z)[1])
+                null = w[int((s > 1e-9 * s[0]).sum()) :]
+                u = null.T @ (null @ v)
+                new = self.p.newton(z + size * u / np.abs(u).max())
+                if new is None or new[: self.n].max() > np.log(self.roof) + 0.3 or new[: self.n].min() < np.log(1e-7):
+                    break
+                z = new
+            if z is now[1]:
+                continue
+            r = self.tune(z, 60, **k)
+            if r[0] < now[0] + 0.6 * rng.exponential() * (1 - it / rounds) * min(1, now[0]):
+                now = r
+            if r[0] < best[0]:
+                best = r
+                if say:
+                    say(best)
+            hist.append(round(best[0], 3))
+        return *best[:3], hist
 
     def forces3(self, y):
         """The three numbers 1/alpha needed minus those of the thresholds, with gradients."""

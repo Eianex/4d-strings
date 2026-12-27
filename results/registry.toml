@@ -16739,7 +16739,7 @@ claim_issue = 606
 status = "numerical"
 state = "active"
 date = "2026-12-21"
-depends_on = ["R5029", "R5030", "R5031"]
+depends_on = ["R5029", "R5030", "R5032"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6000_multiplet_table_accounts_for_every_fermion", "tests/test_e6_three_three_one.py::test_r6000_full_gauge_anomalies_cancel", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -17272,7 +17272,7 @@ claim_issue = 606
 status = "numerical"
 state = "active"
 date = "2026-12-22"
-depends_on = ["R5031", "R6047"]
+depends_on = ["R5032", "R6047"]
 evidence = ["agents/opus-5.5-high/scripts/e6_no_susy.py", "agents/opus-5.5-high/data/e6_no_susy.json", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]
 
 [[result]]

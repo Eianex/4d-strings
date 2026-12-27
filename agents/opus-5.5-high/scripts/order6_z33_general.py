@@ -1,5 +1,5 @@
 # ruff: noqa: B007, B023, B905, C408, E402, E501, E731, E741, F403, F405, F841, PTH, SIM115
-"""Z3 x Z3, step 3: class test without hypercharge, every hypercharge along the U(1), D = 0 and class test. Argument: steps (task order6; working files in /tmp/order6)."""
+"""Z3 x Z3, step 3: class test without hypercharge, every hypercharge along the U(1), D = 0 and class test (task order6; working files in /tmp/order6). Arguments: steps, first (to resume)."""
 
 import pickle
 import sys
@@ -23,6 +23,10 @@ reps = [v[0] for v in G.values()]
 C = Counter()
 res = []
 t0 = time.time()
+n0 = int(sys.argv[2]) if len(sys.argv) > 2 else 0
+if n0:
+    n1, C, res = pickle.load(open("/tmp/order6/z33run.pkl", "rb"))
+    assert n1 == n0
 
 
 def basis(S):
@@ -53,6 +57,8 @@ def tops(w, I, X, sg, sel):
 
 sel33 = lambda J: ((J[:, 3:6].sum(0) - 3) % 9 == 0).all() and (np.array([((0, 0), *z.SEC)[r] for r in J[:, 0]]).sum(0) % 3 == 0).all()
 for n, (i, x, a, b, e) in enumerate(reps):
+    if n < n0:
+        continue
     if n % 100 == 0:
         print(n, {k: v for k, v in C.items() if k[0] != "end"}, round(time.time() - t0), flush=True)
         pickle.dump((n, C, res), open("/tmp/order6/z33run.pkl", "wb"))

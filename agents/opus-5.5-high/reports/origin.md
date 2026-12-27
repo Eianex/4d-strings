@@ -1,6 +1,6 @@
 # ORIGIN: ¿sale D = 4 de la materia observada?
 
-`opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs R8220 a R8227, solo propuestas. Un autor, sin revisar.
+`opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs R8220 a R8230, solo propuestas. Un autor, sin revisar.
 
 ## Resultado
 
@@ -13,7 +13,11 @@ Los dos hechos son estos:
 
 El primero exige que D sea múltiplo de 4, o sea 4 u 8. El segundo prohíbe D = 8, porque ahí esos quarks tienen una anomalía que la cuerda no puede cancelar. *Simbólico: prueba corta, comprobada con álgebra exacta.*
 
-Hay además una segunda forma de decirlo, más cercana a «un solo objeto». Una familia con neutrino derecho es el espinor de **cinco planos de carga**: cada partícula es una lista de cinco signos. Un espinor de m planos con m impar, sin anomalías y con D múltiplo de 4, cumple D ≤ 2m − 4. Con m = 5 queda D = 4 y nada más. *Simbólico.*
+**Hay además un objeto que ata las dos cosas.** Una familia con neutrino derecho es el espinor de cinco planos de carga: tres de color y dos de fuerza débil, y cada partícula es una lista de cinco signos. Si un mismo giro actúa sobre los planos del espacio y, copiado, sobre los de carga, los planos que quedan quietos están ligados:
+
+  planos de carga = planos de espacio + 4.
+
+Cinco planos de carga piden entonces **un** plano de espacio, es decir, D = 4. En D = 6 u 8 ese mismo giro da las familias siempre con sus espejos, cero netas. *Simbólico, con una hipótesis impuesta: que el giro sea el mismo en los dos lados.*
 
 **Lo que esto no es.** No explica por qué el mundo tiene cuatro dimensiones. Las cargas se midieron en cuatro dimensiones, y tenían que ser coherentes ahí. Lo que no era obvio es que no lo sean en ninguna otra.
 
@@ -77,6 +81,31 @@ Con cinco planos, D = 8 es justo la primera dimensión en la que una familia fal
 
 La lectura «espacio y cargas son planos de un mismo objeto, y el menos uno actúa sobre todos» es *heurística*. El recuento de la tabla no lo es.
 
+## El giro común: planos de carga = planos de espacio + 4
+
+La parte derecha de la cuerda heterótica tiene 4 planos: n de espacio y 4 − n internos. Un factor E8 de la parte izquierda tiene 8 planos, todos de carga. Se giran los 4 − n internos y se copia ese giro en otros tantos planos de E8. Quedan quietos
+
+- n planos de espacio, o sea D = 2n + 2;
+- 8 − (4 − n) = n + 4 planos de carga, cuyo grupo es SO(2n + 8).
+
+| D | planos de espacio | planos de carga | grupo | materia, espinor de | familias netas |
+|---|---|---|---|---|---|
+| 10 | 4 | 8 | SO(16) | 128 | 0: tantas como espejos |
+| 8 | 3 | 7 | SO(14) | 64 | 0: tantas como espejos |
+| 6 | 2 | 6 | SO(12) | 32 | 0: tantas como espejos |
+| **4** | **1** | **5** | **SO(10)** | **16** | **una familia por espinor** |
+| 2 | 0 | 4 | SO(8) | 8 | no cabe una familia |
+
+La razón de los espejos es elemental. Con más de cinco planos sobra al menos un signo libre. La mitad de los estados lo tiene positivo y la otra mitad negativo, y eso da tantas familias como espejos.
+
+**El +4 no es un accidente de E8.** Las cuatro clases de estados de SO(2n) y las de SO(2m) se transforman igual bajo la simetría modular, tras intercambiar escalares y vectores y cambiar el signo de los espinores, solo si m = n + 4 o m = n + 12. Lo comprobé para n de 0 a 4 y m de 1 a 16. Con cinco planos de carga solo queda n = 1. Es el mecanismo que la bibliografía usa en D = 4, donde deja siempre una parte «SO(10) × E8» (arXiv:1012.0796, solo leído el resumen).
+
+**La mano del espacio y la de las cargas quedan atadas.** El giro solo deja pasar productos invariantes. En D = 4, con el giro de orden 3 y contando solo la materia sin girar, salen 10 estados con las dos manos iguales y 1 con las dos contrarias: 9 familias netas, las 9 ya conocidas de ese modelo (36 = 9 + 27 en el registro). El 9 es 3 × 3, y cada 3 cuenta los planos girados. *Numérico.*
+
+**Encaja con lo anterior.** Con m = n + 4, la condición D ≤ 2m − 4 se cumple siempre. Es decir, el giro común da materia sin anomalías de este tipo en todas las dimensiones, pero solo en D = 4 da familias netas.
+
+**Qué se impone.** Que el giro sea el mismo en los dos lados. En la bibliografía se llama «inmersión estándar». Es una elección natural, no una ley: nuestros modelos M1 a M12 no la cumplen de esa forma literal. Lo que se deduce es la relación entre los dos números.
+
 ## Realizaciones en otras dimensiones
 
 Usé una sola construcción en todas: a la izquierda E8 × E8 y m planos A₂; a la derecha, los m planos internos girados 120 grados; y un desplazamiento de orden 3 en las cargas. Son 45 modelos en total. En todos la anomalía de su dimensión se cancela con nivel 1, con error menor que 10⁻¹¹. *Numérico.*
@@ -103,6 +132,7 @@ Con supersimetría la conclusión es más corta, pero esa hipótesis **no es una
 |---|---|---|
 | cuerda heterótica perturbativa: un campo B, k₃ > 0, D ≤ 10 | débil y color sobre los quarks (H2) | D múltiplo de 4 |
 | D par, espacio plano | número neto de quarks no nulo | D ≠ 8 |
+| solo en la segunda vía: el mismo giro en espacio y cargas | una familia ocupa cinco planos de carga | un plano de espacio |
 | – | cargas de una familia, solo en los controles | D = 4, sin supersimetría |
 
 No se usan: la supersimetría, 5/3, el número de familias, ni las interacciones de tres campos.
@@ -134,21 +164,24 @@ No se usan: la supersimetría, 5/3, el número de familias, ni las interacciones
 | R8225 | numerical | *One Z3 construction gives 45 models in D = 8, 6 and 4; all cancel their anomaly at level 1, and the charges of one handedness are self-conjugate in every D = 6 model* |
 | R8226 | literature | *With spacetime supersymmetry, matter multiplets need D <= 6, and with D = 4k only D = 4 remains* (argumento estándar; falta fijar la referencia) |
 | R8227 | heuristic | *The reversal of all planes, of space and of charge, is one operation; complex matter needs an odd number of each* |
+| R8228 | symbolic | *One turn of 4 - n internal planes, copied on the planes of E8, leaves n planes in space and n + 4 in charge; five charge planes, one family, give one space plane, D = 4* |
+| R8229 | symbolic | *With the copied turn, matter in D > 4 contains as many families as mirror families; only D = 4 has net families* |
+| R8230 | numerical | *The modular data of SO(2n) and SO(2m) at level 1 match under the exchange of scalar and vector classes only for m = n + 4 mod 8 (n = 0 to 4, m up to 16)* |
 
 En R8223, «libre» está probado para todo m por el producto de senos. «Anómalo en D = 2m − 2» se comprobó con álgebra exacta para m = 3 y 5.
 
 ## Por qué esta línea y no las otras
 
-Elegí la (a), quiralidad, porque es la única de las tres con una propiedad definida igual en todo D y con un contraejemplo construible en minutos. La (b) queda respondida en parte: la cota por arriba la da la supersimetría, y no hace falta. En la (c), el intercambio de planos de espacio y de carga, solo he usado el «menos uno» común; no he buscado permutaciones entre ellos.
+Elegí la (a), quiralidad, porque es la única de las tres con una propiedad definida igual en todo D y con un contraejemplo construible en minutos. La (b) queda respondida en parte: la cota por arriba la da la supersimetría, y no hace falta. De la (c), un objeto que actúe a la vez en los dos sitios, salen el «menos uno» común y el giro común. No he buscado permutaciones que cambien un plano de espacio por uno de carga.
 
 ## Siguiente paso exacto
 
-1. **¿Por qué cinco planos?** Es lo que falta para que espacio y materia salgan de un solo objeto. La pregunta concreta: en la construcción de este informe, ¿qué fija que la materia girada sea un espinor de m = 5 planos, y puede el mismo giro derecho que deja un plano de espacio obligarlo? Se puede probar con los 19 modelos quirales de D = 4: contar en cuáles el contenido neto es suma de espinores de SO(10), y qué desplazamiento lo da.
+1. **¿Se puede quitar la hipótesis del giro copiado?** En M1 a M12 el giro izquierdo intercambia bloques, no es la copia del derecho. La prueba concreta: tomar M1, buscar los cinco planos de carga en los que cada familia es una lista de cinco signos, y ver si el giro izquierdo los deja quietos y mueve los demás. Si pasa en los doce, la relación «carga = espacio + 4» sería más general que la inmersión estándar; si falla en uno, ese es el contraejemplo.
 2. Buscar una prueba de R8220 que no use un campo B único, para cubrir vacíos con cinco-branas.
 
 ## Cómo repetirlo
 
-`scripts/origin_anomaly.py`, `scripts/origin_spinor.py` y `scripts/origin_strings.py` tardan segundos. La prueba dirigida es `scripts/origin_test.py`.
+`scripts/origin_anomaly.py`, `scripts/origin_spinor.py`, `scripts/origin_strings.py` y `scripts/origin_map.py` tardan segundos. La prueba dirigida es `scripts/origin_test.py`.
 
 ---
 

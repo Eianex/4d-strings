@@ -2,6 +2,7 @@
 """Targeted test of the task origin. Run: python -m pytest FILE"""
 
 import origin_anomaly as oa
+import origin_map as om
 import origin_spinor as os_
 import origin_strings as st
 
@@ -32,3 +33,9 @@ def test_strings_in_8_6_and_4_dimensions():
                 if not r["tachyons"]:
                     clean.append((s, r["gauge roots"], r["fermions, hand +"]))
     assert clean == [(((8, 8), (1,)), 144, 414)]
+
+
+def test_one_turn_on_space_and_charge():
+    assert [om.shifts(n) for n in range(5)] == [[n + 4, n + 12] for n in range(5)]
+    s = om.states(4)
+    assert s[1, 1] - s[1, -1] == 9 and s[-1, -1] - s[-1, 1] == 9

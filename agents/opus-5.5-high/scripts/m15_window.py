@@ -8,6 +8,7 @@ window:  effective mass 1 / sqrt([(M M^+)^-1]) of the fields T93 and T107, T34 (
 """
 
 import json
+import os
 import time
 from collections import Counter
 from fractions import Fraction
@@ -25,7 +26,7 @@ import relations4_exact as rx  # noqa: E402
 
 STATES = None
 DATA = Path(__file__).resolve().parents[1] / "data"
-XST = 5.0                                                                  # string 1/alpha used for the sizes; the solution must return about the same
+XST = float(os.environ.get("M15_X", 5.0))                                                             # string 1/alpha used for the sizes; the solution must return about the same
 GST = float(np.sqrt(4 * np.pi / XST))
 MS = 5.27e17 * GST
 B = {k: np.array(rt.db(t), float).reshape(-1) / 2 / np.pi for k, t in {"Q": (0, 1, 1, 1), "d": (1, 0, 0, 2), "e": (0, 0, 0, 6), "L": (0, 0, 1, -3), "W": (0, 0, 2, 0)}.items()}
@@ -239,6 +240,8 @@ class Joint:
         self.mass = Masses(self.p, degree, seed)
         self.n, self.ms, self.floors, self.roof = self.p.t.n, ms, floors, roof
         self.top, self.families, self.dress, self.dress_max = top, families, None, 0.5
+        self.now, self.margin = None, 3.0
+        self.free, self.range = None, (0.75 * XST, 1.25 * XST)                                   # m_S: one number or an interval (a choice); x = string 1/alpha near the value used for the sizes
         self.matter = Matter(self.mass, degree) if proton else None
 
     def excess(self, y):
@@ -251,7 +254,9 @@ class Joint:
         top = [np.log(m["up"][0] / 0.4)] if self.top else []
         if self.dress is not None:                                             # neutral products (dressings) in all below DRESS_MAX: the series of every equation is led by its first terms
             top.append(np.log(self.dress_max) - np.log(np.exp(self.dress @ y[: self.n] + self.dress.sum(1) * np.log(GST * mv.LAM)).sum()))
-        return np.array([0.5 * np.log(years(a[k]) / v) for k, v in LIMIT.items()] + top + r)
+        ms = self.free[1] if self.free else self.ms                            # every heavy pair above MARGIN x the m_S of the last fit
+        light = [np.log(np.linalg.svd(self.mass.matrix(b, y)[0], compute_uv=False)[-1] * GST * MS / (self.now or ms) / self.margin) for b in BLOCKS]
+        return np.array([0.5 * np.log(years(a[k]) / v) for k, v in LIMIT.items()] + top + r + light)
 
     def columns(self, eqs, entries):
         """Terms of any degree added to F (whole hidden invariants, so that the identities between the equations stay) and to the masses.  EQS: [(name of X, exponents)], ENTRIES: [(block, row, column, exponents)]; number added."""
@@ -341,10 +346,21 @@ class Joint:
         v = float(np.mean(q**2))
         return 0.5 * np.log(v), np.r_[(q @ dq) / p.ne / v, np.zeros(n)], q
 
+    def fit(self, y):
+        """(least miss, x, m_S) with x in RANGE and m_S in FREE (or the fixed one): a linear programme in x and ln m_S."""
+        from scipy.optimize import linprog
+
+        t, k = self.forces3(y)[0], np.asarray(rt.SUSY) / 2 / np.pi + B["Q"]
+        rows = [np.c_[-sg * rt.K, sg * k, -np.ones(3)] for sg in (1, -1)]
+        s = linprog([0, 0, 1], A_ub=np.vstack(rows), b_ub=np.r_[-t, t], bounds=[self.range, self.span(), (0, None)], method="highs").x
+        return float(s[2]), float(s[0]), float(self.ms * np.exp(s[1]))
+
+    def span(self):
+        return tuple(np.log(np.array(self.free or (self.ms, self.ms)) / self.ms))
+
     def total(self, y, window=True, wc=0.0, slack=0.0):
         """(miss above SLACK + 3 x violation of the window in logarithms + WC x control, miss)."""
-        x0 = np.linspace(1, 14, 2601)
-        miss = float(np.abs(self.forces3(y)[0][None] - x0[:, None] * rt.K).max(1).min())
+        miss, _, self.now = self.fit(y)
         h = [np.log(m / MS) - np.log(GST) - self.mass.effective(b, side, i, y)[0] for (b, side, i), m in (self.floors.items() if window else ())]
         h += [-v for v in self.excess(y)] if self.matter and window else []
         return max(miss - slack, 0) + 3 * float(np.maximum(h, 0).sum()) + (wc * self.control(y)[0] if wc else 0), miss
@@ -376,19 +392,21 @@ class Joint:
                 de = np.array([(self.excess(y + 1e-6 * v) - e0) / 1e-6 for v in null.T]).T
                 h, dh = [*h, *e0], [*dh, *de]
             h, dh, moved = np.array(h), np.array(dh).reshape(-1, q), False
+            nh, k1 = len(h), np.asarray(rt.SUSY) / 2 / np.pi + B["Q"]
             while step > 1e-3 and not moved:
-                rows, rhs = [], []                                             # unknowns: moves along NULL, x, miss, violation of the window
+                rows, rhs = [], []                                             # unknowns: moves along NULL, x, ln m_S, miss, violations of the window
+                z = lambda r: np.zeros((r, 3 + nh))  # noqa: E731
                 for sg in (1, -1):
-                    rows.append(np.c_[sg * g, -sg * rt.K.reshape(3, 1), -np.ones((3, 1)), np.zeros((3, 1))])
+                    rows.append(np.c_[sg * g, -sg * rt.K.reshape(3, 1), sg * k1.reshape(3, 1), -np.ones((3, 1)), np.zeros((3, nh))])
                     rhs.append(-sg * t)
-                    rows.append(np.c_[sg * null, np.zeros((2 * n, 3))])
+                    rows.append(np.c_[sg * null, z(2 * n)])
                     rhs.append(np.full(2 * n, step))
-                if len(h):
-                    rows.append(np.c_[-dh, np.zeros((len(h), 2)), -np.ones((len(h), 1))])
+                if nh:
+                    rows.append(np.c_[-dh, np.zeros((nh, 3)), -np.eye(nh)])
                     rhs.append(h)
-                rows += [np.c_[null[:n], np.zeros((n, 3))], np.c_[-null[:n], np.zeros((n, 3))]]
+                rows += [np.c_[null[:n], z(n)], np.c_[-null[:n], z(n)]]
                 rhs += [np.maximum(np.log(self.roof) - y[:n], 0), np.maximum(y[:n] - np.log(low), 0)]
-                s = linprog(np.r_[dc, 0, 1, 10], A_ub=np.vstack(rows), b_ub=np.concatenate(rhs), bounds=[(None, None)] * q + [(None, None), (slack, None), (0, None)], method="highs")
+                s = linprog(np.r_[dc, 0, 0, 1, np.full(nh, 3.0)], A_ub=np.vstack(rows), b_ub=np.concatenate(rhs), bounds=[(None, None)] * q + [self.range, self.span(), (slack, None)] + [(0, None)] * nh, method="highs")
                 if s.x is not None:
                     new = self.p.newton(y + null @ s.x[:q])
                     if new is not None and new[:n].max() < np.log(self.roof) + 0.05 and (z := self.total(new, window, wc, slack))[0] < now[0] - 1e-3 * max(1, now[0]):
@@ -445,7 +463,7 @@ class Joint:
         if self.matter:
             a = self.matter.all(y)
             o = {k: [float(f"{v:.1e}") for v in a[k]] for k in ("up", "down", "lepton")} | {"years / limit": {k: float(f"{years(a['amplitude'][k]) / v:.1e}") for k, v in LIMIT.items()}, "X L d": float(f"{a['X L d'].max():.1e}")}
-        return o | {"F": float(np.abs(self.p.every(y)[0]).max()), "T1, T2": [round(float(v), 2) for v in self.forces(y)[0]], "x": round(x, 2), "miss": round(miss, 2),
+        return o | {"F": float(np.abs(self.p.every(y)[0]).max()), "T1, T2": [round(float(v), 2) for v in self.forces(y)[0]], "x": round(x, 2), "miss": round(miss, 2), "fit (miss, x, m_S)": [float(f"{v:.3g}") for v in self.fit(y)],
                 "window, GeV": {BLOCKS[b][1 + side][i]: float(f"{np.exp(self.mass.effective(b, side, i, y)[0]) * GST * MS:.1e}") for b, side, i in (("T", 0, 1), ("T", 0, 2), ("T", 0, 0), ("Tb", 1, 1), ("Tb", 1, 0))},
                 "logs": {b: [round(float(-np.log(v)), 1) for v in z] for b, z in s.items()}, "vevs": [float(f"{np.exp(v):.1e}") for v in (y[: self.n].min(), np.median(y[: self.n]), y[: self.n].max())]}
 

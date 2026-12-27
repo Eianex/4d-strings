@@ -402,7 +402,7 @@ class Joint:
             nh, k1 = len(h), np.asarray(rt.SUSY) / 2 / np.pi + B["Q"]
             while step > 1e-3 and not moved:
                 rows, rhs = [], []                                             # unknowns: moves along NULL, x, ln m_S, miss, violations of the window
-                z = lambda r: np.zeros((r, 3 + nh))  # noqa: E731
+                z = lambda r, w=3 + nh: np.zeros((r, w))  # noqa: E731
                 for sg in (1, -1):
                     rows.append(np.c_[sg * g, -sg * rt.K.reshape(3, 1), sg * k1.reshape(3, 1), -np.ones((3, 1)), np.zeros((3, nh))])
                     rhs.append(-sg * t)
@@ -423,36 +423,6 @@ class Joint:
             if not moved:
                 break
         return now[0], y, now[1], hist
-
-    def hop(self, y, rounds, seed, size=0.7, seconds=1e9, say=None, **k):
-        """Tune, then random steps along the zeros and tune again; the better point is kept: (total, y, miss, history)."""
-        rng, t0 = np.random.default_rng(seed), time.time()
-        best = self.tune(y, 150, **k)
-        now, hist = best, [round(best[0], 3)]
-        for it in range(rounds):
-            if time.time() - t0 > seconds or best[0] < 1e-2 and not k.get("wc"):
-                break
-            z, far = now[1], int(rng.integers(1, 9))
-            v = rng.normal(size=2 * self.n)
-            for _ in range(far):                                                # one direction kept while the tangent space turns
-                _, s, w = np.linalg.svd(self.p.every(z)[1])
-                null = w[int((s > 1e-9 * s[0]).sum()) :]
-                u = null.T @ (null @ v)
-                new = self.p.newton(z + size * u / np.abs(u).max())
-                if new is None or new[: self.n].max() > np.log(self.roof) + 0.3 or new[: self.n].min() < np.log(1e-7):
-                    break
-                z = new
-            if z is now[1]:
-                continue
-            r = self.tune(z, 60, **k)
-            if r[0] < now[0] + 0.6 * rng.exponential() * (1 - it / rounds) * min(1, now[0]):
-                now = r
-            if r[0] < best[0]:
-                best = r
-                if say:
-                    say(best)
-            hist.append(round(best[0], 3))
-        return *best[:3], hist
 
     def forces3(self, y):
         """The three numbers 1/alpha needed minus those of the thresholds, with gradients."""

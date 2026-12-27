@@ -15,7 +15,6 @@ import time
 import m15_window as mw
 import numpy as np
 import scipy.sparse as sp
-from m13_point import largest
 from scipy.optimize import Bounds, LinearConstraint, milp
 
 G = float(np.log(mw.GST * mw.mv.LAM))
@@ -148,7 +147,7 @@ class Tropical:
         self.name = name
         return out, name
 
-    def product(self, f, l, ban=()):
+    def product(self, f, l, ban=()):  # noqa: E741
         """Largest product of vevs (exponents) that fills W with the fields F at the sizes L, all degrees to 40 vevs each; BAN: vevs not used."""
         m, on, n = self.p.ct.m, self.p.t.on, self.n
         c, mod = m.c, np.array(m.mod)
@@ -163,7 +162,7 @@ class Tropical:
         s = milp(np.r_[-(np.minimum(l, -G - 0.05) + G), np.zeros(len(k))], constraints=LinearConstraint(a, np.r_[r, np.full(3, -np.inf)], np.r_[r, top]), integrality=np.ones(n + len(k)), bounds=Bounds(np.r_[np.zeros(n), np.full(len(k), -1e4)], np.r_[up, np.full(len(k), 1e4)]), options={"time_limit": 20})
         return None if s.x is None else tuple(np.round(s.x[:n]).astype(int).tolist())
 
-    def deeper(self, l, near=1.0, record=None):
+    def deeper(self, l, near=1.0, record=None):  # noqa: E741
         """The largest product of every equation and entry at the sizes L, with all vevs and without the nine NEW ones; added when it is not a multiple of a listed one and is as large as the largest listed one less NEAR: number added."""
         c, k, new = self.p.t.c, 0, [self.nm.index(v) for v in NEW]
         val = lambda e: float(np.dot(e, l)) + sum(e) * G  # noqa: E731

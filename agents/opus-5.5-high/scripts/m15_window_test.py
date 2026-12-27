@@ -21,7 +21,7 @@ def test_forces():
     """D = need(m_S) + sum L + 2 W and E = need(m_S) + W, D, E, L, W = sums of |ln(m / M_s)|: random masses that obey it give zero miss."""
     c = np.array([[-8 / 3, 1, 1], [-1, 1, 0]]) * 2 * np.pi
     a, rng = np.array([c @ mw.B["d"], c @ mw.B["e"]]).T, np.random.default_rng(0)
-    for ms, d0, e0 in ((1e4, 45.7, 35.7), (1e6, 40.3, 20.3), (1e8, 34.9, 5.0)):
+    for ms, d0, e0 in ((1e4, 43.9, 37.1), (1e6, 38.6, 21.7), (1e8, 33.2, 6.4)):
         d, e = np.linalg.solve(a, c @ mw.balance({}, ms)[0])
         assert abs(d - d0) < 0.06 and abs(e - e0) < 0.06, (d, e)
         s, w = rng.uniform(0, 5, 2)

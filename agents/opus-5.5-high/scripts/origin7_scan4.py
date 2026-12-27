@@ -3,7 +3,7 @@ r"""Isolation against net matter in D = 4 (task origin-7, question 3): drawn lef
 
 Every model is an exact lattice of signature (22, 9).  Printed: unbroken roots, largest c over all right parts (all fields, no Standard Model condition), the same with
 the order of the plane, and the net matter = sum over charges of |n(q) - n(-q)| / 2.
-c = 0 for every right part: no direction of test A type.  All sectors have index 1 (inner twists).
+c = 0 for every right part and N = 1: no direction of test A type.  All sectors have index 1 (inner twists).
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE [number of models]
 """
 
@@ -30,13 +30,17 @@ def one(d, s):
             net[key(v[:22])] += 1
     chir = sum(abs(n - net.get(tuple(-x for x in k), 0)) for k, n in net.items()) / 2 if net else 0
     rows = []
-    for k, c in cls.items():
+    for c in cls.values():
         c = np.array(c)
         if key(-c[0, 22:]) in seen:
             continue
         seen.add(key(c[0, 22:]))
         rows.append((len(c), flat(c[:, :22], roots)[0]))
-    return len(roots), sorted(rows, reverse=True), chir
+    # right vectors of norm 1 with p = 0: extra supersymmetry; their class also holds the 22 neutral moduli, which are not in f
+    den = 720
+    a = la.from_pari(la.pari.qfminim(la.to_pari(la.integral(b @ b.T * den)), den, None, 0)[2]).T
+    free = 2 * int((np.abs(((a.astype(float) @ b)[:, :22]) ** 2).sum(1) < 1e-6).sum()) if a.size else 0
+    return len(roots), sorted(rows, reverse=True), chir, free
 
 
 def draw(d, n, seed=0):
@@ -63,8 +67,8 @@ if __name__ == "__main__":
     d = la.load()
     for s in draw(d, int(sys.argv[1]) if len(sys.argv) > 1 else 40):
         try:
-            r, rows, net = one(d, s)
+            r, rows, net, free = one(d, s)
         except (StopIteration, AssertionError) as e:
             print("skipped", type(e).__name__, flush=True)
             continue
-        print("roots", r, "net", net, "c max", max((x[1] for x in rows), default=0), "(fields, c)", rows, flush=True)
+        print("N = 1" if not free else "more supersymmetry", "roots", r, "net", net, "c max", max((x[1] for x in rows), default=0), "(fields, c)", rows, flush=True)

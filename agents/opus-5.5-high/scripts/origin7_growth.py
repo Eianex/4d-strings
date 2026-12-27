@@ -23,7 +23,7 @@ import numpy as np
 import origin6_lattice as la
 import origin6_limit as ol
 import origin6_other_models as om
-from origin6_lattice import SIG, pari, to_pari
+from origin6_lattice import pari, to_pari
 
 A2 = np.array([[2, -1], [-1, 2]])
 ROT = np.array([[0, 1], [-1, -1]])  # order 3 on simple roots (rows = images)
@@ -36,7 +36,8 @@ def index(gram, g):
     inv = np.linalg.inv(gram)
     det = int(round(np.linalg.det(gram)))
     seen, fixed = set(), 0
-    for a in itertools.product(range(det), repeat=n):  # weights a.inv in the root basis
+    ex = next(e for e in range(1, det + 1) if np.abs(e * inv - np.round(e * inv)).max() < 1e-6)
+    for a in itertools.product(range(ex), repeat=n):  # weights a.inv in the root basis
         w = np.array(a) @ inv
         k = tuple(np.round((w % 1) * det).astype(int) % det)
         if k in seen:
@@ -204,6 +205,9 @@ if __name__ == "__main__":
     print("   M1 witness: inverted left directions, (left norm, right norm) of 2w mod 2", m1_witness())
     swap = np.kron(np.array([[0, 1], [1, 0]]), np.eye(2, dtype=int))
     print("   exchange of two A2 planes", index(np.kron(np.eye(2, dtype=int), A2), swap))
+    one, no = np.eye(2, dtype=int), np.zeros((2, 2), dtype=int)
+    cube = np.kron(np.eye(3, dtype=int), A2)
+    print("   SU(3)^7 (planes 1 and 2 exchanged): g^3", index(cube, np.block([[no, one, no], [one, no, no], [no, no, -one]])), "g^2", index(cube, np.kron(np.eye(3, dtype=int), ROT)))
     print("B. levels k with a null vector", eisenstein())
     for name, m in (("T3", ol.t3()), ("T1", om.t_model(1)), ("T2", om.t_model(2))):
         for r in forms(m):

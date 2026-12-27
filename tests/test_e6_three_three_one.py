@@ -4018,3 +4018,115 @@ def test_r8130_r8179_stored_data_of_integration_25(capsys):
     assert (s1["conditions"], s1["rank on S"], len(s1["point"])) == (8, 8, 83)
     assert float(s1["V"]) < 1e-90 and s1["all pairs in K"]
     capsys.readouterr()
+
+
+def test_r7876_r8276_stored_data_of_integration_26(capsys):
+    """Seven branches: stored numbers; D = 4 table, identities, M14 zero, T3 cubics again."""
+    import inspect
+    from collections import Counter
+
+    _program()
+    import controlled_sets_test
+    import origin_test
+    import relations_test
+    import t3_proton_test
+
+    # the targeted tests of the branches, about ten seconds in all
+    for tests in (origin_test, controlled_sets_test, t3_proton_test):
+        for name, check in vars(tests).items():
+            if name.startswith("test_") and not inspect.signature(check).parameters:
+                check()
+    relations_test.main()
+    # old-checks: the 72 stored sets with one eaten pair for each broken vector and its conjugate
+    old = _stored("old_checks")
+    read = old["stored sets of R7370 re-read with one eaten pair per vector and conjugate"]
+    assert len(read) == 72
+    lost = {k for k, r in read.items() if r["fails"]}
+    assert lost == {"52", "64", "77", "51F24FDA066A", "BD376B8C326D"}
+    # relations: choices of a light Higgs pair on sets of fields, not independent universes
+    sets = _stored("relations_tables")["sets"]
+    assert {k: r["choices"] for k, r in sets.items()} == {"M1": 32877, "M2": 6846, "M4": 2423}
+    assert all(not any(r["false"]) for r in sets.values())
+    # wide2b and wide-20: spectra, forces window, protecting Z3
+    wide = _stored("wide2b").values()
+    assert Counter(r["class"] for r in wide) == {"b": 35, "a": 9, None: 3}
+    assert all(r["spectrum"] == "holds" and r["states that differ"] == 0 for r in wide)
+    assert not any(r["window miss"] <= 0.5 for r in wide if r["class"] == "a")
+    window = _stored("forces_window").values()
+    inside = [r for r in window if r["miss"] <= 0.5]
+    assert (len(window), len(inside), min(r["S"] for r in inside)) == (459, 105, 5)
+    models = {r["key"]: r for r in _stored("wide20")["models"]}
+    m13 = models["C20-D627C772"]
+    assert (len(models), m13["P"], m13["S"]) == (66, 18, 5) and m13["miss"] < 0.24
+    assert m13["Z3 with D = 0 and top (name, net, characters)"]
+    assert len(_stored_lines("wide20_exact.jsonl")) == 233
+    # T3: proton-safe sets, none with good forces at one common scale
+    safe = _stored("t3_proton_sets")["sets"]
+    assert (len(safe), sum(r["blocked"] for r in safe)) == (224, 99)
+    assert min(r["forces"][0] for r in safe) > 1
+    capsys.readouterr()
+
+
+def test_r8280_r8390_stored_data_of_integration_27(capsys):
+    """Origin after its review, relations with any number of families, M13: reviews and data."""
+    import inspect
+    from collections import Counter
+    from pathlib import Path
+
+    _program()
+    import m13_test
+    import origin2_checks
+    import origin2_weights as ow
+    import origin3_law
+    import origin_review_test
+    import relations2_families as fa
+    import relations2_table as ta
+
+    # the review with its own code: counterexamples in D = 10 and 6, table of D against colours
+    for name, check in vars(origin_review_test).items():
+        if name.startswith("test_") and not inspect.signature(check).parameters:
+            check()
+    assert [D for D in (2, 4, 6, 8, 10) if ow.cusp(ow.weight(D, 5))] == [4]
+    assert set(origin2_checks.exotic()[0].values()) == {0}
+    family = origin3_law.family()
+    assert family[1] == family[3] == 0 and family[5] != 0
+    # relations: no dangerous operator above order 1 with LLHuHu allowed; one light d pair
+    for order, row in ta.table(18).items():
+        neutral = {o for r in row.values() for o in r["mu"]} & {"neutral", "both"}
+        assert bool(neutral) == (order in (1, 2, 4))
+        if order > 1:
+            allowed = row.get("neutrino operator allowed")
+            assert allowed is None or allowed["sets of operators"] == ["none"]
+    assert ta.light("d", 9) == ["none"] and ta.light("d", 3) == "no solution"
+    safe = {
+        n
+        for n in range(2, 6)
+        if not any(
+            set(c) & set(fa.NEED)
+            for (_, w), v in fa.scan(n, [2, 3, 4, 6, 8, 9]).items()
+            if w
+            for c in v
+        )
+    }
+    assert safe == {3, 5}
+    assert not fa.ordinary(5, [2, 3, 4, 6, 8, 9]) and fa.ordinary(3, [2, 3, 4, 6, 8, 9])
+    # zeros of a W cut in degree: not vacua at every order
+    points = _stored("relations2_z4r_points")
+    assert {v["K"] for v in points.values()} == {8, 10, 12}
+    assert all(float(p["V"]) < 1e-100 for v in points.values() for p in v["points"])
+    spread = [p["spread"] for v in _stored("relations2_forces")["points"].values() for p in v]
+    assert len(spread) == 29 and 6 <= min(spread) and max(spread) < 18
+    # M13: anomaly-free Z3, five cubics, twelve whole-number certificates; the parity zero
+    m13_test.main()
+    assert all(float(d["V"]) < 1e-115 for d in _stored("m13_zero")["draws"])
+    forces = [f for p in _stored("m13_point")["points"] for f in p["forces"].values()]
+    assert min(forces) > 7.4 and max(forces) < 7.8
+    # the withdrawn records keep their number
+    state = Counter()
+    root = Path(__file__).resolve().parents[1]
+    text = (root / "results/registry.toml").read_text(encoding="utf8")
+    for number, fall in (("R8250", "retracted"), ("R8245", "superseded")):
+        block = text.split(f'id = "{number}"')[1].split("[[result]]")[0]
+        state[fall] += f'state = "{fall}"' in block
+    assert state == {"retracted": 1, "superseded": 1}
+    capsys.readouterr()

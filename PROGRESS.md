@@ -1,5 +1,27 @@
 # Avances de Astra
 
+## 27 de diciembre de 2026 · Revisión conjunta de las condiciones físicas
+
+**R8220, R8300–13, R8340–52 y R8380–90, revisión algebraica de la línea
+heterótica perturbativa.** Se requiere violación de conjugación de carga
+a quiralidad fija, color vectorial y ausencia de exóticos de color con
+índice quiral neto. CPT excluye 2, 6 y 10 dimensiones y la cuerda excluye
+8. Es compatibilidad condicional. No selecciona tres colores o tres familias.
+
+**R8280–93 y R8320–26.** Con supersimetría, un par de Higgs, tres familias
+masivas con mezcla observada, masas de neutrinos, sin extras ligeros y
+simetría R exacta no trivial sobre el superpotencial de orden compuesto
+solo por doses y treses, las reglas de selección excluyen las cinco vías
+estudiadas del protón. No hay un vacío verificado que reúna esas premisas.
+En M13, los doce casos con protección exacta y campos pequeños fallan
+por incompatibilidad entre las condiciones de equilibrio.
+
+**Correcciones.** Se retira R8250, R8251 queda limitado a M1 y R8245 remite
+a R7420. En B565 los 298 pasos no prueban independencia física de los dos
+umbrales. R2402 solo prueba signos locales. El siguiente paso sigue siendo
+acotar la integral completa. Se conservan R5032–36 y las dependencias de
+R6000 y R6048 respecto de R5032.
+
 ## 27 de diciembre de 2026 · La suma de imágenes cambia de signo
 
 **R2402, cálculo simbólico.** Para la fuente de grado nueve de B565, clase

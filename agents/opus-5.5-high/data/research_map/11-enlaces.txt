@@ -184,3 +184,24 @@
 ~estructura|xC14s32|resuelto con términos de ocho campos
 ~casi52|n52|sus fuerzas no encajan
 ~casi52|sal0|el mismo mecanismo, con el equilibrio dentro
+
+~relacion|x551D40|explica por qué hay que ajustar su Higgs
+~relacion|xC14C91|igual, salvo con una partícula de más ligera
+~relacion|z4e|la excepción
+~relacion|x40658D|una pareja al menos tiene que pesar de otra manera
+~relacion|choque|es la razón exacta
+~j1j2|a2suma|la misma combinación de fuerzas
+~j1j2|xB565D9|medido en un punto que no vale
+~kmasas|x40658Da|de ahí saldría la masa de tres parejas
+~m13|x5FFD60|la misma protección, aquí sin vectores que la estropeen
+~m13|w290|contraejemplo a la separación vista allí
+~d4quarks|d4elige|usa la materia, no solo la consistencia
+~d4giro|a2c|solo en parte: el color está hecho de dos copias
+~d4contra|d8su9|otro contraejemplo, con otra materia
+~nfamilias|puntosfijos|el múltiplo de tres viene de ahí
+~nfamilias|protontres|lo que sí hacen tres familias
+~protontres|c17|otra manera de proteger al protón
+~minima|x40658D|le quedan tres parejas así
+~z4corte|xE16B8B|un corte a doce campos
+~z4corte|n10|cortes a ocho y diez campos
+~t3seguros|t3s1|la salida que se busca

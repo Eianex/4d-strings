@@ -1,5 +1,7 @@
 # t3-small: un vacío de T3 donde todas las parejas sobrantes pueden pesar
 
+> **Nota de la integración 26 (27 de diciembre de 2026).** S1 sigue siendo una solución con los signos cúbicos exactos (R8272), pero queda apartado como universo: protón, bottom y fuerzas piden vevs de tamaño distinto (R8274 a R8276). El fallo de 0,01 con dos escalas ponía a la escala de cuerda parejas que pesan de 10¹¹ a 10¹² GeV. Los «6 vevs» de uᶜdᶜdᶜ salían de un representante por clase. Ver `t3-proton.md`.
+
 > **Nota de la integración 25 (27 de diciembre de 2026).** Con el programa corregido, el punto X también permite uᶜdᶜdᶜ (2 vevs) y uᶜuᶜdᶜeᶜ. Los campos `udd` y `uude` guardados dentro de `data/t3_small_vacua.json` son de antes de la corrección y valen cero por error: usar `data/t3_small_decays.json`. Registrado como R8160 a R8167.
 
 Tarea `t3-small`, `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs propuestos R8160 a R8169 (solo propuestas). Sin PR. Un autor, nadie lo ha revisado.

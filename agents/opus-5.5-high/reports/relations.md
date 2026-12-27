@@ -1,5 +1,11 @@
 # ¿Hay una relación obligada entre las masas, el protón y la unificación?
 
+> **Nota de la integración 27 (27 de diciembre de 2026).** Comprobado con otro código de la misma línea ([relations-2.md](relations-2.md)): E1, E2, R1 y R2 se mantienen. **Retirados: R8250 entero y la mitad de M3 de R8251**; con ellos, la frase sobre ln J1 de 52 a 181, los puntos «Neutralidad» (como dato de ese punto) y «Movimiento» de la sección 5 y la fila de B565D9970A05 de la tabla de fuerzas. R8245 repite R7420 y queda sustituido. 4t = 0 incluye t = 0, que no protege a μ. El fallo de fuerzas de 1,09 (sección 9) usa como unidad 1,36·10¹⁸ GeV: no es comparable con el 0,56 de R7889 ni con el 0,72 de R8190.
+>
+> **Corrección de Astra (27 de diciembre de 2026), aplicada en la integración 26.** El punto de B565D9970A05 (M3), clase 23, y su primera pareja de valores solo se reproducen con la regla vieja del espín oculto (`RULE_I=shortcut`). Hasta grado 8, a su W le faltan 74 monomios, 30 de ellos con un solo campo apagado, y dos términos nuevos de grado 7 tienen coeficientes opuestos en F66 y F67. Al añadirlos, V pasa de 2,3·10⁻³² a 1,05·10⁻¹⁰. **Así que los 298 pasos no son vacíos del modelo corregido, y no está establecido que J1 y J2 cambien a lo largo de vacíos suyos.** La proyección que respeta la raíz rota actúa en la prueba de neutralidad, no en el paseo. Donde este informe diga «no son constantes» o dé el fallo de −13,3, léase con ese límite (R8250, R8251). Visto al integrar: el punto de M1 es el de R7326, que tampoco es un cero con los coeficientes exactos (R7610). E1, E2 y todo lo que solo usa cargas no cambian. La cuestión de J1 y J2 la lleva Astra.
+>
+> **Antecedentes.** La regla módulo 3 con las parejas extra ya estaba en R7420, además de lo citado en la sección 7. No se afirma originalidad: falta la revisión independiente. Las 42 146 comprobaciones son elecciones del Higgs ligero en conjuntos de campos de tres contenidos, no universos independientes.
+
 Tarea `relations` (y cierre de `m2-exact`), `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs propuestos R8240 a R8252 y R8210 a R8213; solo propuestas.
 
 # Resultado

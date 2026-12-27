@@ -4966,6 +4966,251 @@ Candidatos: M1, M2 y M12, más los conjuntos S1 y M4 (25).
 
 **Identificadores sin usar:** R8148, R8149, R8168 y R8169.
 
+## 273. R8220 a R8230: D = 4 a partir de los quarks observados
+
+Informe: `agents/opus-5.5-high/reports/origin.md`. **Corregido por la sección 281:** el resultado pide la violación de C como hipótesis; con la de P sola hay contraejemplos en D = 10 y 6. CPT quita 2, 6 y 10; la cuerda, solo 8. H3 y «D par» sobran.
+
+**Hipótesis.** (H1) D par, espacio plano, CPT. (H2) Hechos medidos: la fuerza débil distingue quark de antiquark a igual quiralidad; el color es vectorial; número neto N ≠ 0 de dobletes de quarks. (H3) Un solo campo B, con p₁ − Σ k tr F² y k₃ > 0 (heterótica perturbativa).
+
+**Resultado (R8220 a R8223, *symbolic*).** Para 2 ≤ D ≤ 10, D = 4.
+
+1. Con n = (D − 2)/2 planos transversales, CPT cambia la quiralidad por (−1)ⁿ. Cargas distintas de sus conjugadas a igual quiralidad piden n impar: D = 4 u 8.
+2. En D = 8 la anomalía de los quarks es N · tr F₃³ · tr F₂² / 12. Cancelarla con un B exige X ∝ tr F₃³ y produce k₃ tr F₃² tr F₃³, ausente por ser vectorial el color. Contradice k₃ > 0.
+3. En D = 4 la anomalía de una familia es cero.
+
+| D | anomalía de una familia | ¿la cancela un B con niveles positivos? | ¿n impar? |
+|---|---|---|---|
+| 2 | no nula | no | no |
+| **4** | **cero** | no hace falta | **sí** |
+| 6 | no nula | sí, niveles (3, 1, 3) | no |
+| 8 | no nula | no | sí |
+| 10 | no nula | no | no |
+
+**Contraejemplo a «materia quiral implica D = 4» (R8224, R8225, *numerical*).** D = 8, SU(9)² × U(1)², sin taquiones ni supersimetría a nivel árbol, con (84,1) + (1,84) + 3(9,9) + 3 singletes. Comprobado por igualdad de niveles y anomalías, no con la función de partición.
+
+**Giro común (R8228 a R8230).** Si el mismo giro actúa sobre los planos internos derechos y sobre otros tantos de E8: planos de carga = planos de espacio + 4. Una familia es el espinor de cinco planos, así que n = 1 y D = 4; en D = 6, 8 y 10 cada familia sale con su espejo. **El giro común se impone.** No cubre los A₂³, con color a nivel 2.
+
+**Límites.** Las cargas se midieron en D = 4: no es una explicación. No sale el número de familias. Fuera: D impar, varios campos B, cinco-branas, otras cuerdas. R7914 sigue en pie, porque allí se usa solo la consistencia; R7915 tiene otras hipótesis. R8226 se registra como `heuristic`: no se ha abierto la referencia.
+
+## 274. R8240 a R8252: E1, E2 y lo que no se puede tener a la vez
+
+Informe: `relations.md`. Notación: t es la carga de W; δ_u, δ_d, δ_e, la suma de cargas de cada determinante de Yukawa menos 3t; ε_x, la suma de (carga de la pareja − t) sobre las parejas extra de tipo x.
+
+    E1:  μ = 4t + δ_d − δ_e + ε_Q + ε_d + 4ε_8 − ε_L − ε_e − ε_W
+    E2:  3ΣQ + ΣL = 8t − 4μ + δ_u + δ_d − P,   P = ε_Q − ε_u − ε_d + ε_L − 3ε_8 + 2ε_W
+
+**Hipótesis.** Niveles (2, 2, 10/3), un axión universal, espectro con carga hecho de tres familias, dos Higgs y parejas Q, u, d, L, e, octeto y triplete débil. *Symbolic* (R8240); se cumplen en 35 espectros A₂³ (R8241).
+
+**Corregido por la sección 283:** R8245 repite R7420; R8250 y la mitad de M3 de R8251 están retirados.
+
+**Consecuencias.**
+
+- **Tres familias masivas y nada extra ligero:** μ = 4t. Con t de orden 3, μ = t: permitido en W, nunca neutro. El Higgs ligero solo sale por ajuste u orden alto. Explica las listas con rangos 3, 3, 3: 536 elecciones en M1, 595 en M2 y 38 en M4.
+- **Excepción:** 4t = 0. Se da en cargas en la Z₄ᴿ de M6 y del contenido 10; no es un vacío.
+- **Con parejas cuya masa sale de K:** μ neutro si n_Q + n_d + n_8 − n_L − n_e − n_W ≡ 1 (módulo 3). Lo mínimo es una d, una Q o un octeto. En M4 hay μ neutro con rangos completos de down y leptones y una pareja ligera.
+- **Protón:** con tres familias masivas, parejas pesadas y t de orden 3, los tres QQQL suman t y los tres uude suman 2t, no 0. Ningún grupo puede estar completo. **No protege al protón.**
+
+*Numerical* (R8242): 42 146 elecciones del Higgs ligero (32 877 en M1, 6 846 en M2, 2 423 en M4), sin fallo. **Son elecciones dentro de tres contenidos, no universos independientes.**
+
+**Antecedentes.** μ = 4t estaba en R7110, R7111, R7360 y R7361; la regla módulo 3 con parejas, en R7420; μ · det M_d / det M_e con las fuerzas, en Nir (1995). No se afirma originalidad.
+
+**R1 y R2 (R8248 a R8252, *heuristic* en la cuerda).** Unen fuerzas, μ y determinantes sin las masas de las parejas por separado. Quedan dos números, J1 y J2, sin fijar. **No se predice nada.**
+
+**Corrección de Astra.** El punto de M3 (B565D9970A05), clase 23, solo se reproduce con `RULE_I=shortcut`. A su W le faltan 74 monomios hasta grado 8, 30 de ellos con un solo campo apagado; con ellos V pasa de 2,3·10⁻³² a 1,05·10⁻¹⁰. **No está establecido que J1 y J2 cambien a lo largo de vacíos del modelo.** Visto al integrar: el punto usado de M1 (R7326) tampoco es un cero con los coeficientes exactos (R7610). La cuestión la lleva Astra.
+
+## 275. R8190 a R8195 y R8260 a R8263: M14 (40658D881442)
+
+Informe: `controlled-sets.md`. 14 parejas: 2 e, 3 L, 3 Q y 6 d.
+
+| | conjunto A, 21 vevs | conjunto B, 26 vevs |
+|---|---|---|
+| cero | F = D = 0 a todo grado, V < 10⁻¹¹⁶ | no: ecuaciones nuevas desde grado 9 |
+| parejas con masa en W | 11 de 14 (una L y dos d, solo por K) | 14 de 14 |
+| Higgs | dos pares ligeros, sin ajustar | – |
+| fuerzas | 0,27 con compañeros a 16 TeV, **ajustado** en 14 direcciones planas; 2 de otros 5 sorteos lo consiguen | – |
+| Yukawas | rango 1 cada uno, hasta siete vevs | – |
+| protón | falla por unos 22 órdenes (udd y QdL cúbicos con la misma d ligera) | – |
+| estado | **candidato como vacío, no como universo** | apartado: equivale a un gravitino de 4·10¹⁰ GeV |
+
+**Lo que supone A.** De 22 ecuaciones posibles, una tiene términos; 19 se excluyen con enteros y 2 con un programa de enteros mixtos (*numerical*). Dos cúbicos, sin calcular, se toman distintos de cero. Los cúbicos de udd tampoco están calculados.
+
+**R8260 (*symbolic*).** Con t de orden 3, μ en K y los tres determinantes permitidos, alguna pareja toma su masa de K. **R8261.** De 485 caracteres R de cinco contenidos, solo dos (clases 61 y 69 de M14) permiten las matrices completas y prohíben la vía de la d ligera o pesada por K. Ninguna tiene vacío con esa materia.
+
+**R8190.** Con parejas entre 0,01 y 1 de la escala de la cuerda y a un lazo, el fallo mínimo es 1,8 en M4 y 1,7 en M12. **R8195:** dos términos dominantes por ecuación no bastan; las ecuaciones dominantes tienen que ser además independientes.
+
+## 276. R7876 a R7892: cierre de las líneas heredadas, y M13
+
+Informes: `local-wide-20.md` y `local-wide2b.md`.
+
+**M13 (C20-D627C772; R7876, R7877).** 18 parejas: 5 e, 6 d, 4 L, 2 Q y un triplete débil (corregido: decía octeto). Modelo Estándar como factor aparte. Una Z₃ exacta (B + L − 2Y, N neto 3) con el top cúbico (y_t/g = 1,12), D = 0 y ventana de fuerzas (0,23). Es el primer A₂³ que junta las cuatro cosas. **F = 0: ver la sección 284, no cabe con la Z₃ exacta y vevs pequeños.** Segundo programa, mismo autor.
+
+**Caso 20 (R7878, R7879).** Muestra cortada a 26 de 75 minutos: 233 modelos exactos, 138 en la ventana, 66 con top y D = 0. Alrededor del 60 % de los modelos interesantes tiene un contenido no visto; 2172 quedan sin mirar.
+
+**Los 290 (R7886 a R7892).** 47 espectros confirmados. Los 9 con Z₃ están fuera de la ventana (1,65 o más); de los que solo tienen paridad, 17 están dentro. De 459 entradas A₂³ conocidas, 105 caben en la ventana y todas tienen S ≥ 5.
+
+## 277. R8200 a R8207 y R8270 a R8276: T3 y el protón
+
+Informe: `t3-proton.md`. Los 992 cúbicos de T3 tienen módulo g (R8270).
+
+**S1 (R8200, R8271).** La d extra tiene udd, QdL y ueD cúbicos de valor g. Las familias no tienen QdL ni bottom cúbicos; el Yukawa del bottom y QdL salen de la misma pieza.
+
+| vevs | protón | bottom | fuerzas |
+|---|---|---|---|
+| 0,12 | compañeros por encima de 2·10¹⁰ GeV | bien | – |
+| 0,015 | a salvo con compañeros a 3 TeV | por debajo de 10⁻¹³ | 7,5 o divergen |
+| el mejor del camino | – | – | 3,4 |
+
+**S1, apartado como universo; sigue siendo un cero a todo orden.** Los coeficientes de grado 4 o más se estiman por tamaño.
+
+**Paridad de materia de gauge (R8204, R8205).** De orden 2, conservarla deja siempre un segundo fotón. Órdenes 4 y 9, sin mirar.
+
+**Conjuntos seguros (R8206, R8207).** 224 sin las vías rápidas; 99 bloqueados por una ecuación de un solo término; 27 de los otros 125 probados, sin vacío. **Búsqueda corta, no imposibilidad.**
+
+## 278. Correcciones por identificador
+
+1. **R7370 a R7374:** 67 de los 72 conjuntos siguen completos y los 72 contenidos conservan uno; con la regla N, 64 y 68. Títulos de R7371, R7893 y R7895 corregidos. 72 etiquetas identificadas sin depender de la máquina; 22 cambian (R8180, R8181, R8185).
+2. **Signo del intercambio:** de los 13 en riesgo, diez siguen. **R6977** pierde la segunda mitad: en 2AD64AE1B09D hay un conjunto D-plano de 32 vevs con μ prohibido a todo orden y ninguna ecuación de un solo término hasta seis vevs (R8182). **R7313:** 28873897220C y 20C9CC39830A dejan de estar excluidos. **R7486:** E7640B694C90 tiene un udd y cuatro QdL cúbicos permitidos y no nulos.
+3. **Muestra de los 433 dados por buenos leyendo:** 12 de 12 siguen; menos del 22 % de fallos con 95 % de confianza.
+4. **Segundo programa:** `a2cubed_51_check_rules.py` guardaba términos de simetría equivocada. Corregido (R8186, R8187). No toca ninguna masa de M1, M3 ni M4 hasta seis vevs. El recuento del protón repetido no cambia ningún primer orden en cuatro contenidos (R8213).
+5. **M2, 42 vevs (R8210, R8211):** 34 ecuaciones F hasta grado 8; solo μ protegido. De 578 partes que cuidan además del protón, ninguna tiene más campos que condiciones. Fallo de fuerzas mínimo, 1,09 (R8212).
+6. **R8166:** se retira el fallo de 0,01; las masas estaban puestas a mano. R8161, R8162 y R8165: nota por S1.
+7. **Clase 23 de M3 con `RULE_I=shortcut`:** nota en R7252, R7253, R7255, R7264 y R7533. En **R7326** (M1), nota por R7610.
+
+La sección 272 se lee con esto: S1 deja de ser candidato.
+
+## 279. Clasificación «elegidos contra reproducidos» a 27 de diciembre, cuarta
+
+| contenido y punto | elegidos | reproducidos | fuerzas | estado |
+|---|---|---|---|---|
+| **M14, 21 vevs (R8191)** | conjunto, 14 direcciones planas, escala de compañeros | tres familias, μ sin ajustar, top cúbico | 0,27, ajustado | cero a todo grado si dos cúbicos no son nulos; protón excluido por 22 órdenes |
+| T3, S1 (R8201) | conjunto y escalas | tres familias, un par de Higgs | 3,4 en el mejor caso | **apartado** como universo |
+
+El resto, en las secciones 257, 264 y 271.
+
+## 280. Estado y trabajo abierto
+
+**Vacíos buenos: ninguno.**
+
+| modelo | estado | razón |
+|---|---|---|
+| M1, M2 | candidatos | sin cambios; el conjunto de 42 vevs de M2 no es un cero |
+| M14 | candidato como vacío | protón y familias |
+| M13 | abierto, prioritario | falta F = 0 |
+| T3 | abierto | S1 apartado; 98 conjuntos seguros sin probar |
+| M4, M12 | en reserva | fallo de fuerzas de 1,8 y 1,7 o más con parejas pesadas; no es una prueba, faltan umbrales y parejas ligeras |
+
+**En marcha, sin conclusiones aquí:** `origin-2` (R8300 a R8319), `relations-2` (R8280 a R8299), `m13` (R8320 a R8339). J1 y J2 en M3 (R2398, R2399): Astra.
+
+**Dudas.** (1) Un autor en todo; origen y relaciones, sin revisar. (2) El fallo mínimo de fuerzas de M2 figura como 1,09 (R8212), 0,56 (R7889) y 0,72 (R8190); no está conciliado. (3) Dos cúbicos de M14 sin calcular. (4) En M7 una pareja de tripletes débiles queda sin masa hasta cuatro vevs. (5) 37 entradas de la ventana salieron por no contar las parejas comidas.
+
+**Identificadores sin usar:** R7880 a R7885, R8196 a R8199, R8202, R8203, R8208, R8209, R8214 a R8219, R8231 a R8239, R8253 a R8259, R8264 a R8269 y R8277 a R8279.
+
+## 281. R8300 a R8313, R8340 a R8343 y R8380 a R8390: D = 4 después de la revisión
+
+Informes: `origin-2.md`, `origin-3.md`, `origin-review.md`. El tercero revisa los otros con código propio y una derivación escrita antes de leerlos. Misma línea; ningún otro modelo lo ha revisado.
+
+**Enunciado (*symbolic*, apoyado en resultados publicados).** Cuerda heterótica perturbativa, espacio plano sin bordes, 2 ≤ D ≤ 10. Color con representaciones complejas (N_c ≥ 3) y sin exceso neto de una mano; N ≠ 0 dobletes de quarks netos; ningún exótico neto con color por encima del nivel 1. **(C) A igual mano, la fuerza débil distingue quark de antiquark.** Entonces D = 4.
+
+**(C) es la hipótesis que más trabaja.** En D = 4 y 8 equivale a (P), «las dos manos sienten distinta fuerza débil». En D = 2, 6 y 10 no:
+
+| D | (C) | qué la excluye | contraejemplo si solo se pide (P) |
+|---|---|---|---|
+| 2 | imposible | CPT | la ley no lo prohíbe con leptones extra; sin ejemplo |
+| **4** | **posible** | – | – |
+| 6 | imposible | CPT | SO(8) × SU(4)² × SU(3) × U(1)⁴, nivel 1, sin taquiones (R8383, *numerical*) |
+| 8 | posible | la cuerda: A₃ k₂ = 12 N | – |
+| 10 | imposible | CPT | SO(16) × SO(16), sin taquiones (R8382, recuento exacto) |
+
+Los dos contraejemplos tienen 4 (3,2)₊ + 8 (3,1)₋ netos y color sin exceso; no tienen supersimetría ni nuestros leptones. **CPT quita tres de las cinco dimensiones pares; la cuerda, una.**
+
+**La ley (R8305, R8340).** La suma de grado n de las cargas sin masa es, salvo Green-Schwarz, una forma cuspidal de peso 13 − D/2 + n, y no la hay de peso 14. En D = 8: A₃ k₂ = 12 N, con cualquier materia extra (R8302); en D = 4, A₃ = 0. La primera suma no nula de una familia a una mano es la quinta, producto de tres factores de color y dos débiles (R8342): D = 4 sin grupo unificado (R8343, ya con (C) escrita). Regla corta: d = D/2 − 1 o d ≥ D/2 + 3 (R8381). Los taquiones no entran. Comprobada con giro en los planos de espacio en D = 4, 6, 8 y 10 (R8387).
+
+**Tres colores no son especiales (R8384 a R8386).** Una familia completa cabe en D = 4 con todo N_c ≥ 2. En D = 6, con (P), el nivel de color 12/(N_c + 1) es entero para 2, 3, 5 y 11.
+
+**El 4 de μ = 4t** es ((N_c + 1)/2)² (R8280, R8311): cuenta colores, no dimensiones ni familias, con k_Y/k₂ = 5/3.
+
+**Corregido antes de registrar:** R8301 (faltaba D = 10), R8343 (faltaba (C)), R8300 y R8302 (N_c ≥ 3), R8344 (la serie 1, 231, 27… es Δ por el índice, R8389), R8348 (se añade 27); y origin-3 se equivocaba al decir que a nivel 1 no hay que excluir tripletes netos (R8390).
+
+**Límites.** Compatibilidad, no selección: las cargas se midieron en D = 4. Fuera: dos campos B, cuerdas no perturbativas, tipo I y II. Contraejemplo de nivel alto en D = 8 (R8313): teoría de grupos, potencial sin calcular. Originales de 1986 a 1988 no abiertos; no se afirma novedad.
+
+## 282. R8344 a R8348 y R8388: el número de familias queda libre
+
+- **Libre (R8344, R8345, *symbolic*).** Con SO(10) a nivel 1, o solo con color y fuerza débil a nivel 1, la torre quiral es N por una función fija, entera para todo N.
+- **Teorema de orden 3 (R8346, *symbolic*).** Orbifold simétrico Z₃ con dos líneas de Wilson independientes o menos: todo número neto es múltiplo de 3. Con tres líneas falla.
+- **Hábito.** Recuento exacto con SO(10) en un E₈: 0, 1, 3, 4, 6, 9, 10, 12, 18, 36 (R8347). Sin SO(10), 6000 sorteos dan también 2, y la revisión 27 (R8348). No salieron 5 ni 7: no prueba nada.
+- **Donde D y N entran juntos (R8388, *heuristic*).** La anomalía global SU(2) de D = 6 pide 4N múltiplo de 6 (Dobrescu y Poppitz, hep-ph/0102010). En D = 4 está vacía. No tenemos una cuerda que reúna las dos cosas.
+
+## 283. R8280 a R8293: relaciones, con cualquier número de familias
+
+Informe: `relations-2.md`. Un autor. **E1 y E2** rehechas con otro código, también con cargas discretas por flujo entero (R8280, R8282). **R1 y R2** contra integración directa: 2·10⁻¹³ (R8281). Núcleo de E1: R7110, R7360 y R7420.
+
+**Protección con tres familias (R8283 a R8285, *symbolic*).** Masas desde W, simetría exacta, mezclas medidas y LLH_uH_u permitido obligan a una clase por tipo de materia. Si la clase t de W tiene orden 2ᵃ3ᵇ mayor que 1, QQQL, uude, udd, QdL y LH_u quedan prohibidos a todo orden.
+
+| orden de t | μ | con LLH_uH_u | sin LLH_uH_u |
+|---|---|---|---|
+| 1 | neutro y también en W: sin proteger | caben los peligrosos | caben |
+| 2 | neutro | ninguno | udd y QdL, incluso juntos |
+| 3 | permitido en W | ninguno | udd, o QdL con LH_u |
+| 4 | neutro | ninguno | uno de udd, QdL, LH_u |
+
+Por tanto 4t = 0 no basta por sí solo.
+
+**Número de familias (R8286).** La protección automática vale para n ≡ 3 o 5 (mód. 6). Entre 2 y 5, solo n = 3 admite también la ordinaria contra QQQL. **Coherencia, no derivación del tres:** usa órdenes hechos de 2 y 3, supersimetría, un par de Higgs y niveles unificados.
+
+**Una d ligera con t de orden 3 (R8292).** μ neutro y las cinco vías prohibidas; pide un elemento de orden 9, que A₂³ no tiene.
+
+**Listas (R8287).** De 1 169 elecciones con rangos 3, 3, 3 en M1, M2 y M4, ninguna da las dos mezclas con simetría exacta. Elecciones del Higgs, no universos.
+
+**M6 (E16B8B00F3E2) y contenido 10 (R8288 a R8291, R8293, *numerical*).** F = D = 0 con Z₄ᴿ exacta y V < 10⁻¹⁰⁰, **con W cortado**: a 12 vevs en M6; a 8 y 10 en el contenido 10. Vev mayor 0,76, 0,90 y 1,06. Desde grado 14, 9 y 11 hay ecuaciones nuevas: **no son vacíos a todo orden**. Fuerzas: fallan de 6 a 17 en los 29 puntos. En el contenido 10, ocho conjuntos pasan la cuenta con términos hasta 99 vevs, pero dejan sin masa las parejas e y los tripletes débiles; búsqueda corta.
+
+**Correcciones.** R8250, `retracted`; de R8251 queda solo M1 (+2,1, coeficientes todos sorteados); R8245, `superseded` por R7420. `impact`: R8251 pasa a depender de R8248 y R7326; R8260, de R8240 y R7420, y con él siguen R8261 y R8263. J1 y J2 en M3 son de Astra (R2398 a R2401, en su rama).
+
+## 284. R8320 a R8326: M13 (C20-D627C772)
+
+Informe: `m13.md`. Un autor. La pareja llamada «octeto» en `local-wide-20.md` es un triplete débil; R8260 a R8263 no la usan.
+
+**Z₃ exacta, −(B + L − 2Y).** Sin anomalías; prohíbe udd, QdL, LLe, QQQL y uude, también a través de las d extra (R8320). **Las F cúbicas y D = 0 se excluyen a vevs pequeños:** 12 apoyos máximos, 12 certificados enteros (R8321, *symbolic* dado el espectro). Los términos siguientes de W empiezan en grado 10. **Los vevs grandes no están excluidos:** la cota no cierra a 0,25, y 48 arranques hasta 0,35 sin cero son una búsqueda.
+
+**Solo paridad de materia (R8324, R8325, *numerical*).** F = D = 0 con 33 vevs, V < 10⁻¹¹⁵, hasta grado 12; tamaños cúbicos exactos, fases y grados 4 o más sorteados. Falla: fuerzas 7,5 a 7,7, un quark d sin masa en W, una pareja e ligera y un fotón B − L. QQQL y uude, permitidos y sin calcular. Probados 3 de 25 conjuntos.
+
+**Materia mínima (R8322, *symbolic*).** Con t de orden 3, μ neutro y Yukawas completas pesan por K: una d, una Q, un octeto, o dos de {L, e, triplete débil}. Solo la d ayuda a las fuerzas (0,05 frente a 0,23). M13 no realiza ninguna con D = 0 (R8323).
+
+**μ pequeño.** Con 10 vevs sale 10⁻⁷ de la escala de la cuerda; por cancelación, un ajuste de 10⁻¹³; otra dinámica, abierta. **R8326:** la Z₃ sola no deja materia oscura estable.
+
+**Estado: apartado, no descartado** (vevs grandes y 22 conjuntos con paridad sin probar).
+
+## 285. Los tres fallos de fuerzas de M2, conciliados
+
+Leyendo programas y datos guardados, sin cálculo nuevo. Las tres cuentas usan las mismas 16 parejas (6 e, 4 d, 2 L, u, Q, octeto y triplete débil).
+
+| | R8212 | R7889 | R8190 |
+|---|---|---|---|
+| fallo mínimo | 1,09 | 0,56 | 0,72 |
+| pareja más ligera admitida | 0,01 × 1,36·10¹⁸ = 1,4·10¹⁶ GeV | 0,01 × 5,6·10¹⁷ = 5,6·10¹⁵ GeV | igual que R7889 |
+| compañeros, desde | 2,5 TeV (primer punto de la malla) | 1 TeV | 3 TeV |
+| lazos | dos, con las parejas a uno | uno | uno |
+
+- **0,56 y 0,72:** cambia solo la masa mínima de los compañeros. La combinación (2, 3, −3) da 1/(2π) por cada factor e: ln 3/(2π) = 0,17.
+- **1,09:** su ventana empieza 2,4 veces más arriba. Con S = 4 eso cuesta 6 · 4 · ln 2,4/(2π · 8) ≈ 0,42, y pasar de 1 a 2,5 TeV, 0,15: 0,56 + 0,42 + 0,15 = 1,13. El resto, unas centésimas, cabe en los dos lazos. En su propia tabla, con el límite a 0,005 da 0,72, y a 0,003, 0,48.
+
+**Lectura:** M2 se queda a medio punto del tope de 0,5 o lo roza según dónde se corte la masa. No hay contradicción. Estimación analítica con las fórmulas de los propios programas.
+
+## 286. Clasificación y estado
+
+| contenido y punto | elegidos | reproducidos | fuerzas | estado |
+|---|---|---|---|---|
+| M13, 33 vevs (R8324) | conjunto, 23 direcciones D-planas (5 libres tras F), escala de compañeros | ninguna cantidad medida; tres familias | 7,5 | **apartado** |
+| M6, 25 y 16 vevs (R8289) | simetría, conjunto, corte de W, coeficientes | ninguna; sin vías rápidas del protón | 6 o más | **apartado con su Z₄ᴿ** |
+| contenido 10 (R8290) | lo mismo, todos los coeficientes sorteados | ninguna | 6 o más | abierto |
+
+**Vacíos buenos: ninguno.** M1, M2 y M14, candidatos sin cambios. Las relaciones y D = 4 (con (C) escrita), vivas como reglas de compatibilidad.
+
+**En marcha, sin conclusiones aquí:** `t3-screen` (R8360 a R8379), `z3-contents` (R8400 a R8419), `origin-4` (R8420 a R8439).
+
+**Dudas.** (1) Todo es de una línea; la revisión del origen también. (2) R8250 deja la cuestión de J1 y J2 a Astra. (3) Los dos cúbicos de M14 siguen sin calcular. (4) El teorema de R8284 no tiene todavía un vacío que lo realice.
+
+**Identificadores sin usar:** R8294 a R8299, R8314 a R8319, R8327 a R8339, R8353 a R8359 y R8391 a R8399.
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -4978,7 +5223,11 @@ Candidatos: M1, M2 y M12, más los conjuntos S1 y M4 (25).
 
 ## Siguiente paso
 
-**Lo primero (sección 269, `t3-proton`, en marcha).** La vida del protón en S1 con los 6 vevs de uᶜdᶜdᶜ y los de Q dᶜ L, según la escala de los compañeros: decide si S1 sigue vivo. **(M1, sección 268)** Los coeficientes que fijan el punto de 35 vevs: el de grado 6 de F(27.0), los de grado 5 de 26.0, 56.0, 67.0, 87.0, 109.0 y 113.0, con `m4_exact_coefficients.py`, y el invariante de seis campos que da el top; antes, encontrar el valor que causa el desajuste de 0,589 en el conjunto de 32. **(M4, sección 267)** Los términos de grado 6 con cuatro torsiones de las ecuaciones 14 y 53 del conjunto de 25 vevs, y los de grado 9 de 4.2 y 90. **(M12, sección 266)** Un apoyo plano con las 17 parejas, permitiendo ocho vevs y cancelaciones entre términos del mismo grado (`m12_flat.py climb`), contando desde el principio las ecuaciones de cualquier grado. **(T3)** El primer grado en que la última condición de B4 tiene acoplo, y los 191 núcleos que faltan.
+**Lo primero (relaciones, sección 283).** Contenido 10: repetir el árbol a todo orden pidiendo un término real de menos de 20 vevs en cada masa (`relations2_z4r.py`, `relations2_face.py`), que evita los ocho conjuntos falsos. **(Origen, sección 281, `origin-4`, en marcha)** Compactar los dos planos que sobran del modelo de D = 6 de R8383 con un giro de orden 3 y contar familias en D = 4. **(Vacíos, sección 284, `z3-contents`, en marcha)** Certificados y conjuntos mínimos en los otros 21 contenidos con Z₃, buscando una sola pareja d desde K. **(Interacciones, `t3-screen`, en marcha)** Los conjuntos seguros de T3 sin probar. **(Relaciones, otra puerta)** t de orden 2 o 4 con una clase por tipo de materia en otros contenidos, y t de orden 3 con un elemento de orden 9 y una d ligera. **(M14, sección 275)** Sus dos cúbicos y los udd.
+
+Anteriores (27 de diciembre, cuarta entrada): **Lo primero (sección 273, `origin-2`, en marcha).** Revisión independiente de D = 4 con un segundo cálculo de la anomalía en D = 8, y buscar la versión del giro común para color a nivel 2. **(Relaciones, sección 274, `relations-2`, en marcha)** Repetir E1 y E2 con el número de familias libre y revisar qué es nuevo frente a Nir (1995) y R7420. **(M13, sección 276, `m13`, en marcha)** El conjunto completo de masas con `protected_f.py` y después F = D = 0 con la Z₃ exacta. **(M14, sección 275)** Los cúbicos (16.1, 41.2, 89.0) y (57.0, 80.1, 89.0), de los que depende el cero, el top (61.0, 26.0, 24.1) y los udd: si estos son cero exacto, el problema del protón baja mucho. Después, un conjunto en las clases 61 y 69. **(Búsquedas)** Aplicar E1 y el filtro de clases antes de buscar vevs, en contenidos con al menos tres Q. **(Heredados)** 28873897220C y 20C9CC39830A por el programa de vacíos a grado 6. **(Fuerzas de M2)** Conciliar 1,09, 0,56 y 0,72 (hecho, sección 285).
+
+Anteriores (27 de diciembre, tercera entrada): **Lo primero (sección 269, `t3-proton`, en marcha).** La vida del protón en S1 con los 6 vevs de uᶜdᶜdᶜ y los de Q dᶜ L, según la escala de los compañeros: decide si S1 sigue vivo. **(M1, sección 268)** Los coeficientes que fijan el punto de 35 vevs: el de grado 6 de F(27.0), los de grado 5 de 26.0, 56.0, 67.0, 87.0, 109.0 y 113.0, con `m4_exact_coefficients.py`, y el invariante de seis campos que da el top; antes, encontrar el valor que causa el desajuste de 0,589 en el conjunto de 32. **(M4, sección 267)** Los términos de grado 6 con cuatro torsiones de las ecuaciones 14 y 53 del conjunto de 25 vevs, y los de grado 9 de 4.2 y 90. **(M12, sección 266)** Un apoyo plano con las 17 parejas, permitiendo ocho vevs y cancelaciones entre términos del mismo grado (`m12_flat.py climb`), contando desde el principio las ecuaciones de cualquier grado. **(T3)** El primer grado en que la última condición de B4 tiene acoplo, y los 191 núcleos que faltan.
 
 Anteriores (27 de diciembre, segunda entrada): **Lo primero (sección 261).** Resolver el contenido {1 f, 1 D, 1 t, 1 Higgs} de T3: los cuatro conjuntos con N = 4 de `data/k_masses_scan.json`, por `t3_point_exact.py` y `t3_point_fine.py`; si no tienen vacío a vevs pequeños, el de N = 7 con una d más (`t3-small`, en marcha). **(M1, sección 259)** Los dos conjuntos con μ en K y mejores rangos (35 y 40 vevs, grado 8, `data/k_masses_m_lists.json`): cero en 70 cifras con `m1_m4_vacuum.py` y operadores del protón; y en el de 37 vevs, los 9 términos de grado 5 con su valor exacto. **(Cuenta, sección 263)** Una pareja por vector en `zero_scan.py` y `mu_nogo_certificates.py`, releer los 72 conjuntos de R7370 y repetir las 13 entradas del signo. **(Contenido 52, sección 262)** Las dos masas que faltan, desde sus tres conjuntos guardados, con la cuenta de F dentro; interesa el método, porque sus fuerzas no encajan: después, en contenidos que sí las den. En toda búsqueda nueva, filtrar desde el principio por la clase de μ y de cada pareja (`k_masses.py`).
 

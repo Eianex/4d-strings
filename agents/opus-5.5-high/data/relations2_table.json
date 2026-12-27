@@ -1,0 +1,409 @@
+{
+ "t of order 3 with one light pair": {
+  "one light Q pair, classes in Z_3": [
+   "QQQL+udd",
+   "dimension 6 in K",
+   "uude"
+  ],
+  "one light u pair, classes in Z_3": "mu not neutral",
+  "one light d pair, classes in Z_3": "no solution",
+  "one light L pair, classes in Z_3": "mu not neutral",
+  "one light e pair, classes in Z_3": "mu not neutral",
+  "one light 8 pair, classes in Z_3": "no solution",
+  "one light W pair, classes in Z_3": "mu not neutral",
+  "one light Q pair, classes in Z_9": [
+   "QQQL+udd",
+   "dimension 6 in K",
+   "uude"
+  ],
+  "one light u pair, classes in Z_9": "mu not neutral",
+  "one light d pair, classes in Z_9": [
+   "none"
+  ],
+  "one light L pair, classes in Z_9": "mu not neutral",
+  "one light e pair, classes in Z_9": "mu not neutral",
+  "one light 8 pair, classes in Z_9": [
+   "none"
+  ],
+  "one light W pair, classes in Z_9": "mu not neutral"
+ },
+ "by order of t": {
+  "1": {
+   "neutrino operator allowed": {
+    "mu": [
+     "both"
+    ],
+    "can be allowed": [
+     "QQQL",
+     "uude",
+     "udd",
+     "QdL",
+     "LHu"
+    ],
+    "always allowed": [],
+    "sets of operators": [
+     "QQQL+uude",
+     "QQQL+uude+udd+QdL+LHu",
+     "QdL+LHu",
+     "none"
+    ]
+   },
+   "neutrino operator forbidden": {
+    "mu": [
+     "both"
+    ],
+    "can be allowed": [
+     "QQQL",
+     "uude",
+     "udd"
+    ],
+    "always allowed": [],
+    "sets of operators": [
+     "QQQL+uude",
+     "none",
+     "udd"
+    ]
+   }
+  },
+  "2": {
+   "neutrino operator forbidden": {
+    "mu": [
+     "neutral"
+    ],
+    "can be allowed": [
+     "udd",
+     "QdL",
+     "LHu"
+    ],
+    "always allowed": [],
+    "sets of operators": [
+     "LHu",
+     "QdL",
+     "none",
+     "udd",
+     "udd+QdL"
+    ]
+   },
+   "neutrino operator allowed": {
+    "mu": [
+     "neutral"
+    ],
+    "can be allowed": [],
+    "always allowed": [],
+    "sets of operators": [
+     "none"
+    ]
+   }
+  },
+  "3": {
+   "neutrino operator forbidden": {
+    "mu": [
+     "in W"
+    ],
+    "can be allowed": [
+     "udd",
+     "QdL",
+     "LHu"
+    ],
+    "always allowed": [],
+    "sets of operators": [
+     "QdL+LHu",
+     "none",
+     "udd"
+    ]
+   },
+   "neutrino operator allowed": {
+    "mu": [
+     "in W"
+    ],
+    "can be allowed": [],
+    "always allowed": [],
+    "sets of operators": [
+     "none"
+    ]
+   }
+  },
+  "4": {
+   "neutrino operator forbidden": {
+    "mu": [
+     "neutral"
+    ],
+    "can be allowed": [
+     "udd",
+     "QdL",
+     "LHu"
+    ],
+    "always allowed": [],
+    "sets of operators": [
+     "LHu",
+     "QdL",
+     "none",
+     "udd"
+    ]
+   },
+   "neutrino operator allowed": {
+    "mu": [
+     "neutral"
+    ],
+    "can be allowed": [],
+    "always allowed": [],
+    "sets of operators": [
+     "none"
+    ]
+   }
+  },
+  "6": {
+   "neutrino operator forbidden": {
+    "mu": [
+     "none"
+    ],
+    "can be allowed": [
+     "udd",
+     "QdL",
+     "LHu"
+    ],
+    "always allowed": [],
+    "sets of operators": [
+     "LHu",
+     "QdL",
+     "none",
+     "udd"
+    ]
+   },
+   "neutrino operator allowed": {
+    "mu": [
+     "none"
+    ],
+    "can be allowed": [],
+    "always allowed": [],
+    "sets of operators": [
+     "none"
+    ]
+   }
+  },
+  "8": {
+   "neutrino operator forbidden": {
+    "mu": [
+     "none"
+    ],
+    "can be allowed": [
+     "udd",
+     "QdL",
+     "LHu"
+    ],
+    "always allowed": [],
+    "sets of operators": [
+     "LHu",
+     "QdL",
+     "none",
+     "udd"
+    ]
+   },
+   "neutrino operator allowed": {
+    "mu": [
+     "none"
+    ],
+    "can be allowed": [],
+    "always allowed": [],
+    "sets of operators": [
+     "none"
+    ]
+   }
+  },
+  "9": {
+   "neutrino operator forbidden": {
+    "mu": [
+     "none"
+    ],
+    "can be allowed": [
+     "udd",
+     "QdL",
+     "LHu"
+    ],
+    "always allowed": [],
+    "sets of operators": [
+     "LHu",
+     "QdL",
+     "none",
+     "udd"
+    ]
+   },
+   "neutrino operator allowed": {
+    "mu": [
+     "none"
+    ],
+    "can be allowed": [],
+    "always allowed": [],
+    "sets of operators": [
+     "none"
+    ]
+   }
+  },
+  "12": {
+   "neutrino operator forbidden": {
+    "mu": [
+     "none"
+    ],
+    "can be allowed": [
+     "udd",
+     "QdL",
+     "LHu"
+    ],
+    "always allowed": [],
+    "sets of operators": [
+     "LHu",
+     "QdL",
+     "none",
+     "udd"
+    ]
+   },
+   "neutrino operator allowed": {
+    "mu": [
+     "none"
+    ],
+    "can be allowed": [],
+    "always allowed": [],
+    "sets of operators": [
+     "none"
+    ]
+   }
+  },
+  "16": {
+   "neutrino operator forbidden": {
+    "mu": [
+     "none"
+    ],
+    "can be allowed": [
+     "udd",
+     "QdL",
+     "LHu"
+    ],
+    "always allowed": [],
+    "sets of operators": [
+     "LHu",
+     "QdL",
+     "none",
+     "udd"
+    ]
+   },
+   "neutrino operator allowed": {
+    "mu": [
+     "none"
+    ],
+    "can be allowed": [],
+    "always allowed": [],
+    "sets of operators": [
+     "none"
+    ]
+   }
+  },
+  "18": {
+   "neutrino operator forbidden": {
+    "mu": [
+     "none"
+    ],
+    "can be allowed": [
+     "udd",
+     "QdL",
+     "LHu"
+    ],
+    "always allowed": [],
+    "sets of operators": [
+     "LHu",
+     "QdL",
+     "none",
+     "udd"
+    ]
+   }
+  },
+  "24": {
+   "neutrino operator forbidden": {
+    "mu": [
+     "none"
+    ],
+    "can be allowed": [
+     "udd",
+     "QdL",
+     "LHu"
+    ],
+    "always allowed": [],
+    "sets of operators": [
+     "LHu",
+     "QdL",
+     "none",
+     "udd"
+    ]
+   }
+  },
+  "32": {
+   "neutrino operator forbidden": {
+    "mu": [
+     "none"
+    ],
+    "can be allowed": [
+     "udd",
+     "QdL",
+     "LHu"
+    ],
+    "always allowed": [],
+    "sets of operators": [
+     "LHu",
+     "QdL",
+     "none",
+     "udd"
+    ]
+   },
+   "neutrino operator allowed": {
+    "mu": [
+     "none"
+    ],
+    "can be allowed": [],
+    "always allowed": [],
+    "sets of operators": [
+     "none"
+    ]
+   }
+  },
+  "64": {
+   "neutrino operator forbidden": {
+    "mu": [
+     "none"
+    ],
+    "can be allowed": [
+     "udd",
+     "QdL",
+     "LHu"
+    ],
+    "always allowed": [],
+    "sets of operators": [
+     "LHu",
+     "QdL",
+     "none",
+     "udd"
+    ]
+   }
+  }
+ },
+ "flux test of the five orders": {
+  "4": {
+   "weak - colour": 0,
+   "mixed - colour": 0
+  },
+  "6": {
+   "weak - colour": 0,
+   "mixed - colour": 2
+  },
+  "8": {
+   "weak - colour": 0,
+   "mixed - colour": 4
+  },
+  "12": {
+   "weak - colour": 0,
+   "mixed - colour": 8
+  },
+  "24": {
+   "weak - colour": 0,
+   "mixed - colour": 20
+  }
+ }
+}

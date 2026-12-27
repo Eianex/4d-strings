@@ -1,5 +1,7 @@
 # ORIGIN 2: revisión del teorema «D = 4 desde los quarks» y de dónde sale
 
+> **Nota de la integración 27 (27 de diciembre de 2026).** Corregido con [origin-review.md](origin-review.md) antes de registrar: con violación de P sola sobrevive también D = 10, no solo D = 6 (R8301), y los teoremas con color piden N_c ≥ 3 (R8300, R8302). D = 2, 6 y 10 caen por CPT, antes de hablar de formas modulares.
+
 `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs R8300 a R8313, solo propuestas. Revisa [origin.md](origin.md) (R8220 a R8230), que no escribí yo. Un autor, sin revisar.
 
 ## Veredicto

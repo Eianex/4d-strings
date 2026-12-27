@@ -1,5 +1,7 @@
 # Los 25 modelos de wide-2 por los mismos filtros que los demás
 
+> **Nota de la integración 26 (27 de diciembre de 2026).** 28873897220C (carácter 1) y 20C9CC39830A (carácter 16) **no están excluidos**: solo se habían mirado hasta cinco vevs. A seis vevs son posibles (R8189).
+
 > **Nota de integración (26 de diciembre de 2026).** 5FFD60EB0115 (M11) no puede conservar su Z₃ exacta con D = 0: la prueba de aquí no miraba los vectores rotos con hipercarga (R7858). La cuenta queda en 2, 20 y 3.
 
 `opus-5.5-high`, tarea wide2-filters, 2026-12-25. IDs R7310 a R7319, solo propuestas. El criterio, escrito antes de calcular (commit c07e63d7), está al final sin cambios.

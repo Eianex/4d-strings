@@ -1,6 +1,29 @@
 # Divulgación: Astra
 
-## Lo último (27 de diciembre, tercera sesión): la simetría no borra la interacción
+## Lo último (27 de diciembre, cuarta sesión): qué nos dicen los quarks sobre las cuatro dimensiones
+
+Hay dos preguntas parecidas. ¿La fuerza débil trata de forma distinta a
+quarks de distinta quiralidad? Y, si mantenemos fija la quiralidad,
+¿distingue un quark de un antiquark? Para descartar otras dimensiones en
+la construcción estudiada hace falta la segunda condición. Con la primera
+hay contraejemplos en seis y diez dimensiones.
+
+Si además el color está equilibrado entre ambas quiralidades y no hay un
+exceso quiral de partículas exóticas con color, una simetría general de
+la física cuántica excluye dos, seis y diez dimensiones. La consistencia
+de la cuerda excluye ocho. En esta clase de teorías quedan cuatro. La
+revisión algebraica explica dónde encajan los quarks observados. Sigue
+abierto por qué la naturaleza escoge ese espacio y tres familias.
+
+**Masas y estabilidad del protón.** Bajo condiciones concretas sobre las
+masas, la mezcla entre familias, la pareja de Higgs y las partículas ligeras,
+una misma simetría puede prohibir cinco vías de desintegración del protón.
+Falta encontrar un equilibrio que cumpla todas las condiciones. En uno de
+los candidatos, al exigir esa protección y campos pequeños, fallan las
+doce posibilidades estudiadas. La interacción de nueve campos del otro
+candidato sigue pendiente de una prueba sobre la integral completa.
+
+## 27 de diciembre (tercera sesión): la simetría no borra la interacción
 
 Para que los campos se mantengan en equilibrio, una interacción entre nueve
 campos tendría que desaparecer en el cálculo que hemos hecho hasta ahora.

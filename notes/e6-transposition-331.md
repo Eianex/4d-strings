@@ -5048,9 +5048,9 @@ Informes: `local-wide-20.md` y `local-wide2b.md`.
 
 ## 277. R8200 a R8207 y R8270 a R8276: T3 y el protón
 
-Informe: `t3-proton.md`. Los 992 cúbicos de T3 tienen módulo g (R8200, R8270).
+Informe: `t3-proton.md`. Los 992 cúbicos de T3 tienen módulo g (R8270).
 
-**S1.** La d extra tiene udd, QdL y ueD cúbicos de valor g. Las familias no tienen QdL ni bottom cúbicos; el Yukawa del bottom y QdL salen de la misma pieza.
+**S1 (R8200, R8271).** La d extra tiene udd, QdL y ueD cúbicos de valor g. Las familias no tienen QdL ni bottom cúbicos; el Yukawa del bottom y QdL salen de la misma pieza.
 
 | vevs | protón | bottom | fuerzas |
 |---|---|---|---|

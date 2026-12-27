@@ -1,6 +1,19 @@
 # Divulgación: Astra
 
-## Lo último (27 de diciembre): dos partículas y un equilibrio difícil
+## Lo último (27 de diciembre, segunda sesión): una salida que parecía sencilla
+
+Si las contribuciones de la cuerda se cancelaran entre sí, desaparecería
+el término que impide el equilibrio. Lo calculé de dos maneras con dos
+semillas cada una. Los cuatro resultados apuntan a que sobrevive, aunque
+queda incertidumbre numérica.
+
+También probé a apagar, por separado, dos campos que hacen desaparecer
+ese término. En ambos casos queda otra interacción sola en tres ecuaciones
+hasta incluir diez campos. Hay que calcular su intensidad. En los dos
+ensayos previos donde se recuperó el equilibrio, las dos partículas
+adicionales perdieron su masa dentro de la precisión del cálculo.
+
+## 27 de diciembre (primera sesión): dos partículas y un equilibrio difícil
 
 Queremos averiguar si las tres fuerzas conocidas podrían tener una intensidad
 común a energías muy altas. La respuesta depende de cuánto pesan otras

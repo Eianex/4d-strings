@@ -57,3 +57,34 @@ def test_unique_degree_nine_source_and_limits():
     for rows in data["masses"].values():
         live = [r for r in rows if set(r) <= active]
         assert set.intersection(*map(set, live)) == {20}
+
+
+def test_degree_nine_picture_and_average():
+    root = Path(__file__).resolve().parents[1] / "agents/astra"
+    result = json.loads((root / "source_amplitude.json").read_text())
+    ids = json.loads((root / "force_terms.json").read_text())["ids"]
+    term = json.loads((root / "force_source.json").read_text())["9"][0]
+    assert result["fields"] == sorted(ids[i] for i in [15, *term])
+    assert not result["picture_zero"]
+    assert len({r["order"][2] for r in result["checks"]}) == 2
+    for row in result["checks"]:
+        assert row["margin"] > 0.3
+        assert min(row["ratios"]) > 0.19
+        assert len(row["integrals"]) == 2
+        for re, im, err in row["integrals"]:
+            assert re > 3 * err > 0 and abs(im) < 2 * err
+
+
+def test_single_cuts_share_one_source_through_degree_ten():
+    root = Path(__file__).resolve().parents[1] / "agents/astra"
+    data = json.loads((root / "source_cuts.json").read_text())
+    for cut in ("53", "54"):
+        products = set()
+        for i in ("11", "13", "44", "55"):
+            terms = data[cut][i]
+            assert not any(terms[str(k)] for k in range(3, 9))
+            assert len(terms["9"]) == 1
+            products.add(tuple(sorted([int(i), *terms["9"][0]])))
+            assert len(terms["10"]) == (14 if i == "44" else 0)
+            assert len(terms["11"]) >= 2
+        assert len(products) == 1 and int(cut) not in products.pop()

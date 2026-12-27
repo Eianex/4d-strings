@@ -26,14 +26,14 @@ Cuando un vector pesado R adquiere masa se come un campo; su conjugado R̄ se co
 | ID | antes | después | veredicto |
 |---|---|---|---|
 | R7370 | 72 contenidos con conjunto completo | 67 de los 72 guardados; con los nuevos de los otros cinco, **los 72 contenidos** | el título sigue; cambiar los cinco conjuntos |
-| R7371 | 70 de 72 siguen completos con la regla N y el momento derecho | De los guardados, 64. Fallan los cinco de arriba, C4FEBEC13A70 y A3A0047BA838 (como antes) y **07470AADEA6B** (rango de leptones, nuevo). Con los conjuntos nuevos de 77, 51F24FDA066A y BD376B8C326D, 67 | **corregir** |
+| R7371 | 70 de 72 siguen completos con la regla N y el momento derecho | De los guardados, 64. Fallan los cinco de arriba, C4FEBEC13A70 y A3A0047BA838 (como antes) y **07470AADEA6B** (rango de leptones, nuevo). Con los conjuntos nuevos de 64, 77, 51F24FDA066A y BD376B8C326D, 68 contenidos | **corregir** |
 | R7372 | Los 72 tienen una ecuación F con un único término | Igual en los 72; mismos recuentos | sigue |
 | R7373 | Con todo encendido no se excluye ninguno de los 205 | 205 con todo permitido (193 con un H_u de una sola pieza que da el top cúbico, 12 sin él) | sigue |
 | R7374 | Falta la matriz up en 119 de 136 incompletos | Los vectores comidos son solo de tipo e y L: el 119 no cambia. Con los 72 contenidos completos, el total tampoco | sigue |
 | R7893 | 62 confirmados por el segundo programa | 67 de los guardados, ahora que se leen los 72 | **corregir** |
 | R7895 | Con todos los vevs, de 6 a 56 condiciones de más, en 65 conjuntos | El mismo intervalo en los 72 | sigue; ampliar a 72 |
 
-Los conjuntos nuevos: 52 y 77, por búsqueda con semilla 0; 51F24FDA066A, por búsqueda alrededor del guardado, 41 vevs, certificado exacto; BD376B8C326D, el de `mu_nogo_sets_redone.jsonl`; 64, otra búsqueda alrededor del guardado (semilla 3, 58 vevs). Los cinco pasan el certificado exacto. El de 52 no resiste la regla N: pierde un par L.
+Los conjuntos nuevos: 52 y 77, por búsqueda con semilla 0; 51F24FDA066A, por búsqueda alrededor del guardado, 41 vevs, certificado exacto; BD376B8C326D, el de `mu_nogo_sets_redone.jsonl`; 64, otra búsqueda alrededor del guardado (semilla 3, 58 vevs). Los cinco pasan el certificado exacto. El de 52 no resiste la regla N: pierde un par L. Tres búsquedas cortas más (semillas 11 a 13) dan lo mismo en 52, y en 07470AADEA6B siempre falta un rango de leptones: *no encontrado, no excluido*.
 
 ## 2. Las 13 entradas en riesgo por el signo
 
@@ -42,7 +42,7 @@ Los conjuntos nuevos: 52 y 77, por búsqueda con semilla 0; 51F24FDA066A, por b�
 | ID | antes | después | veredicto |
 |---|---|---|---|
 | R6903 | 0:2:1, tres vevs: Yukawas de rango 3 imposibles | Los tres árboles se agotan otra vez sin nada, aunque los términos H L pasan de 2 a 8 | sigue |
-| R6904 | 0:2:1, cuatro vevs: hay un conjunto | Mismos órdenes en el conjunto guardado; el árbol nuevo también encuentra uno | sigue |
+| R6904 | 0:2:1, cuatro vevs: hay un conjunto | Mismos órdenes en el conjunto guardado; el árbol nuevo también encuentra uno. Los casos sin salida de su informe, N = (1), (17) y (45), se agotan otra vez sin nada | sigue |
 | R6906 | 847A0ABC2637: u d d y Q L d ligeros, sin masas de leptones | Los dos conjuntos, iguales | sigue |
 | R6973 | Cinco contenidos dejan un par sin masa o H_u sin top | 68A6F7787814 (8 puntos) y 36ABA3070535 (27) iguales; los otros tres fallan por pares con color o e, que no dependen del signo | sigue |
 | R6975 | 27, 37, 51 y 7F5B675CA9CA: μ prohibido a todo orden imposible | 27, 37 y 51 sin cambio. 7F5B675CA9CA cambia dos entradas de masas de L y sigue imposible | sigue |
@@ -119,7 +119,7 @@ Matrices de H L y Q: ningún término falso. Este defecto añadía acoplos que v
 | ID | título | estado |
 |---|---|---|
 | R8180 | With one eaten pair for each broken vector and its conjugate, 67 of the 72 stored sets of R7370 stay complete; 52, 64, 77, 51F24FDA066A and BD376B8C326D lose one lepton pair or rank, but another set is complete, so all 72 contents keep one | numerical |
-| R8181 | With right-momentum conservation and rule N, 64 of the 72 stored sets stay complete, and 67 contents have a complete set; 07470AADEA6B also loses one lepton rank | numerical |
+| R8181 | With right-momentum conservation and rule N, 64 of the 72 stored sets stay complete, and 68 contents have a complete set; for 52, C4FEBEC13A70, A3A0047BA838 and 07470AADEA6B none was found | numerical |
 | R8182 | In 2AD64AE1B09D a D-flat set of 32 vevs with mu forbidden at every order gives every extra pair a mass and leaves no F equation with a single term up to six vevs; its Yukawa ranks are at most (2, 2, 1) | numerical |
 | R8183 | Ten of the thirteen records at risk from the exchange sign keep their statement; R6977 loses its second half because of the sign, and R7313 and R7486 are wrong for other reasons | numerical |
 | R8184 | E7640B694C90 has one cubic udd and four cubic QLd allowed by all selection rules and non-zero in the exact cubics, no cubic LLe and two LLe with one vev | numerical |
@@ -145,10 +145,15 @@ En el registro, M1, M3 y M4 deben ir con su código.
 
 ## Lo que no se ha hecho
 
-@@no@@
+- Repetir los paseos y ceros de R7655, R7566, R7674, R7901 y R7252: solo se compararon sus tablas.
+- Las cotas a ocho vevs de 36ABA3070535, C4FEBEC13A70 y FC476E787E1E, sin decidir por tamaño.
 - Reanalizar las entradas caras de la muestra (sección 4).
 - Volver a pasear los vacíos guardados con el segundo código corregido. Los de M1, M3 y M4 no lo necesitan para masas; los recuentos de protón de C4FEBEC13A70, EE9FA312E5A0, 36ABA3070535 y M2, sí.
 
+## Estado de los modelos
+
+Para el mapa: 28873897220C y 20C9CC39830A pasan de apartados a **abiertos** (paridad de materia, dos copias elegidas; nada los excluye hasta seis vevs, pero no hay vacío). 2AD64AE1B09D sigue **en reserva**, con una objeción menos. E7640B694C90: la paridad no se ha buscado de nuevo; con u d d y Q L d cúbicos el protón no está protegido por las reglas. Sin cambios en M1 a M12.
+
 ## Siguiente paso
 
-Repetir con el segundo código corregido los recuentos de protón (u d d, Q L d, L L e) de C4FEBEC13A70, EE9FA312E5A0, 36ABA3070535 y M2, y resolver F = D = 0 para el conjunto de 32 vevs de 2AD64AE1B09D (R8182).
+Repetir con el segundo código corregido los recuentos de protón (u d d, Q L d, L L e) de C4FEBEC13A70, EE9FA312E5A0, 36ABA3070535 y M2, y pasar 28873897220C (carácter 1) y 20C9CC39830A (carácter 16) por el programa de vacíos a grado 6.

@@ -4,7 +4,7 @@ r"""F = D = 0 with every class-0 SINGLET of the hidden SU(3) on, and at the zero
 Coefficients as in m16_whole.py: cubic sizes exact (one per hidden invariant), phases and all higher terms drawn, growth 2.5 per degree; no closed degree-6 value is used.
 The hidden triplets are one more mass block T.  m_S is not a variable: m_S = m_3/2 of SU(3) with its measured heavy pairs, P = prod (m_i / M_s)^(1/3), and its one light pair of mass c m_3/2 (hidden_su3_condensate.gravitino).
 W = 0 exactly on class-0 vevs, so no constant W0: the value of m_3/2 is that of the condensate alone (HIDDEN_W0=1: with a constant put by hand at the minimum of the dilaton).
-FREE = 0: only a zero.  1: vevs moved along the zeros towards the forces, the proton and the Yukawas (CHOSEN, then); the three errors of the forces have x as only common unknown.
+FREE = 0: only a zero.  1: vevs moved along the zeros towards the forces, the proton and the Yukawas (CHOSEN, then); the three errors of the forces have x as only common unknown.  2: towards the forces alone.
 Run: M13_SIZES=KEY python FILE LABELS.pkl COUNT.json SET DEGREE SEED STARTS OUT.json BOUND VEVS_IN_MASSES VEVS_IN_COUPLINGS FREE [C] [FIRST]
 """
 
@@ -22,7 +22,6 @@ from m16_fit import Fit
 from m16_joint import HARD, Joint, logdet
 from m16_point import LIMIT, rt
 from m16_scan import solve
-
 
 W0 = os.environ.get("HIDDEN_W0") == "1"                                   # a constant in W by hand; the exact Z3 forbids it, so the default is the value without it
 
@@ -67,6 +66,8 @@ class Hidden(Joint):
                 r = r + B[k] * v
                 j[:, :n] += np.outer(B[k], g.real)
                 j[:, n : 2 * n] += np.outer(B[k], -g.imag)
+        if self.only:                                                        # FREE = 2: the forces alone
+            return r / self.force, j / self.force
         s = self.soft(z, x)[0]
         d = np.zeros((len(s), len(y)))
         for i in range(2 * n):
@@ -117,7 +118,7 @@ def main(labels, count, which, degree, seed, starts, out, bound, nm, ny, free, c
     f = Fit(labels, q, int(nm), int(ny), float(bound), 1e12)
     f.a_q, n, res = B["Q"], f.n, q | {"points": []}
     h = Hidden(f, float(bound), float(c))
-    h.B = B
+    h.B, h.only = B, free == "2"
     arrays = [a for v in f.a.mass.values() for *_, a in v] + [a for _, a in f.a.tensors]
     base = [(a.i, a.c, a.e) for a in arrays]
     print(key, "vevs", n, "equations", f.p.ne, "of", r["F"], "terms", len(f.p.k), "triplet pairs massive, 3, 3bar", h.pairs, "least vevs", [a.least().min(1).tolist() for *_, a in h.t], f"{time.time() - t0:.0f} s", flush=True)
@@ -134,7 +135,7 @@ def main(labels, count, which, degree, seed, starts, out, bound, nm, ny, free, c
                 a.i, a.c, a.e = b
             late = f.a.late(y[:n] + 1j * y[n : 2 * n])
             if free != "0":
-                cost, y = h.solve(y, 60)
+                cost, y = h.solve(y, 60 if free == "1" else 400)
         u = f.p.newton(y[:-1])
         if u is None:
             print(s, "zero lost", f"{time.time() - t0:.0f} s", flush=True)
@@ -143,7 +144,7 @@ def main(labels, count, which, degree, seed, starts, out, bound, nm, ny, free, c
         w = f.p.every(u)[0]
         e, x, m, p, err = h.best(z)
         _, life = h.soft(z, x)
-        o = {"start": s, "y": u.tolist(), "F and D": float(np.abs(w).max()), "error of 1/alpha": e, "errors 3 2 Y": err, "x": x, "m_S": m, "P": p, "hidden triplet masses": h.triplets(z).tolist(), "sqrt(meson)/M_s": meson(x, float(c) * m), "log10 life / limit": [round(v, 2) for v in life],
+        o = {"start": s, "y": u.tolist(), "F and D": float(np.abs(w).max()), "error of 1/alpha": e, "errors 3 2 Y": err, "x": x, "m_S": m, "P": p, "hidden triplet masses": h.triplets(z).tolist(), "sqrt(meson)/M_s": meson(x, float(c), W0), "log10 life / limit": [round(v, 2) for v in life],
              "forces with m_S free (chosen)": {f"{v:.0e}": round(f.a.forces(f.a.values(z), v)[0], 2) for v in (3e3, 1e5, 1e7, 1e9)}, "later masses": late, "report": f.a.report(z, (3e3, 1e6, m))}
         rep = o["report"]
         print(s, f"F, D {o['F and D']:.0e} miss {e:.2f} x {x:.2f} m_S {m:.1e} P {p:.1e} T", [f"{v:.0e}" for v in o["hidden triplet masses"]], "life", o["log10 life / limit"], f"vev {rep['largest vev']:.2f}", json.dumps(rep["masses"]), json.dumps(rep["yukawas"]), o["forces with m_S free (chosen)"], f"{time.time() - t0:.0f} s", flush=True)

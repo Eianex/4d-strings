@@ -5,18 +5,18 @@ SU(N) of level 1 with n fundamental pairs of mass m, scale at the string W = C0 
 If those pairs take their mass from K, m = c m_3/2, the gravitino mass solves  m_3/2 = F(x) (c m_3/2 / M_s)^(n/N),  F = m_3/2 of the pure group at the minimum with a constant W0 put by hand (or its runaway value), so
     m_3/2 = [F (c / M_s)^(n/N)]^(N/(N-n)),   exponent  exp(-2 pi x / (N - n)):   the group acts as SU(N - n) = SU(C_eff).
 Then the forces are evaluated along m_S = m_3/2(x): nothing is left free but x and the masses of the heavy visible pairs (above a floor).  c = 1 is an assumption; c = 0.01 and 10 give the band.
-Meson: M = T Tbar = (Lambda^(3N-1) / m^(N-1))^(1/N) for n = 1; the description fails if sqrt(M) reaches M_s.
+Meson: <T Tbar> = M_P^2 / (N c) for n = 1 (see `meson`): the description fails if its root reaches M_s, and the group is then broken to SU(N - 1) at the string scale.
 With the exact Z3 every term of W vanishes on class-0 vevs: W0 = 0, so the first columns are the values without it.  P = 1: every other hidden pair at M_s (upper bound); P = 0.03: size found at the zeros of 1AC4FB002B50.
 Run: python FILE OUT.json
 """
 
 import json
 import sys
-from math import exp, log10, pi, sqrt
+from math import log10, pi, sqrt
 
 import high_scale_forces as f
 import numpy as np
-from hidden_condense_min import single
+from hidden_condense_min import MP, single
 
 XS = np.round(np.arange(3, 16.01, 0.1), 2)
 
@@ -27,10 +27,9 @@ def gravitino(x, n_c=3, n=1, c=1.0, w0=True, p=1.0):
     return (g * (c / f.big(x)) ** (n / n_c)) ** (n_c / (n_c - n))
 
 
-def meson(x, m, n_c=3):
-    """sqrt(<T Tbar>) / M_s for one pair of mass m."""
-    lam = exp(-2 * pi * x / (3 * n_c - 1))                                    # Lambda / M_s
-    return sqrt((lam ** (3 * n_c - 1) / (m / f.big(x)) ** (n_c - 1)) ** (1 / n_c))
+def meson(x, c=1.0, w0=False, n_c=3):
+    """sqrt(<T Tbar>) / M_s for one pair of mass m = c W / M_P^2: F = 0 gives m <T Tbar> = W_np / N, so <T Tbar> = M_P^2 / (N c), whatever the coupling; W = W_np (1 + 4 pi x / N) with W0 by hand."""
+    return MP / sqrt(n_c * c * (1 + 4 * pi * x / n_c if w0 else 1)) / f.big(x)
 
 
 def error(groups, x, ms, light="Q", loops=1):
@@ -65,8 +64,7 @@ def main(out):
         for lab, k in (("one pair, c = 1", {"w0": False}), ("one pair, c = 0.01", {"c": 0.01, "w0": False}), ("one pair, c = 10", {"c": 10.0, "w0": False}), ("one pair, c = 1, W0 by hand", {}), ("no pair, W0 by hand (R8750; forbidden)", {"n": 0})):
             m = gravitino(x, **k)
             r[lab] = round(log10(m), 2)
-            if lab == "one pair, c = 1":
-                r["sqrt(meson) / M_s"] = float(f"{meson(x, m):.2g}")
+        r["sqrt(<T Tbar>) / M_s, c = 1: no W0, W0 by hand"] = [float(f"{meson(x, 1.0, w):.2g}") for w in (False, True)]
         res["curve"][str(x)] = r
         print(x, r)
     for key in ("3D9BBDB6B447", "1AC4FB002B50", "DC325ED092F7", "2F95BE78E13E", "B5D572C08D8E"):

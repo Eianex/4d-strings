@@ -60,7 +60,8 @@ class Low:
         a = fewest(self.m, self.S, [sum(z) for z in zip(*parts, strict=True)])
         g = self.co.deg(*f)
         b = None if g == 0 else g - len(f) if g > 0 else "undecided"
-        assert b == "undecided" or a == b or len(set(f)) < len(f), (op, f, a, b)
+        assert b == "undecided" or (a is None) == (b is None) and (a is None or a <= b), (op, f, a, b)  # a: exact minimum; b: found by a bounded search, equal in all but a few
+        self.differ = getattr(self, "differ", 0) + (b not in ("undecided", a))
         return a
 
     def table(self, op, kinds, fam):

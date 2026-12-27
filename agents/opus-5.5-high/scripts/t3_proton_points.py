@@ -103,9 +103,9 @@ if __name__ == "__main__":
             key = (len(T), bool(ok[0]), q["need"], q["rank"], q["unseen"], str(ok[1]))
             seen[key] += 1
             if seen[key] == 1:
-                g = stab(T, y) if q["need"] == q["rank"] + q["unseen"] else {"left": None, "U(1)": None}
+                g = stab(T, y) if q["need"] <= q["rank"] + q["unseen"] else {"left": None, "U(1)": None}
                 print("   ", k, key, "smallest", q["smallest"], "zero", q["zero"], f"min/max {np.abs(y).min() / np.abs(y).max():.1e}", g, round(time.time() - t0), "s", flush=True)
                 out.append({"n": n, "from": S, "S": T, "K": bool(ok[0]), "content": ok[1], "need": q["need"], "rank": q["rank"], "unseen": q["unseen"], "smallest": q["smallest"], "left": g["left"], "U(1)": g["U(1)"], "residual": r,
-                            "extra": [([[int(base.ne[i]) for i in u] for u in x[2].tolist()], np.real(x[3]).tolist()) for x in base.t.I[base.n0 :]] if q["need"] == q["rank"] + q["unseen"] else None, "z": [[float(x.real), float(x.imag)] for x in y]})
+                            "extra": [([[int(base.ne[i]) for i in u] for u in x[2].tolist()], np.real(x[3]).tolist()) for x in base.t.I[base.n0 :]] if q["need"] <= q["rank"] + q["unseen"] else None, "z": [[float(x.real), float(x.imag)] for x in y]})
                 path.write_text(json.dumps(out))
         print("  ", n, k, "starts", sum(seen.values()), "kinds", len(seen), {str(a): b for a, b in seen.most_common(4)}, flush=True)

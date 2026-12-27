@@ -34,6 +34,7 @@ class Search:
         self.tb = cc.Tables(self.ct, most)
         self.c, self.most, self.need = self.tb.c, most, need or {}
         self.memo, self.solved = {}, {}
+        self.turn = False                                         # the D of the broken rotations by sizes, see solve()
         self.deep, self.high, self.doubt = False, [], 0           # DEEP: no field may be fed above the degree listed only; HIGH: the products forbidden for it
         self.least = 0                                            # least number of fields on
         self.lead = 99                                            # degrees above the first one of each equation whose terms count in group()
@@ -250,6 +251,20 @@ class Search:
         for q, d in zip(ct.dq[[*on]].T, ct.dt * FI, strict=True):
             if np.abs(q).max() > 1e-12:
                 rows.append(([(n + i, q[i] * t2) for i in np.flatnonzero(np.abs(q) > 1e-12)], d, d))
+        if self.turn:                                             # D of the broken rotations: sum conj(x_i) x_j e_ij = 0, so two sizeable partners need a second sizeable pair of the same rotation
+            u = range(var, var + n)
+            var += n
+            for i in range(n):
+                rows.append(([(n + i, 1), (u[i], -1)], -np.inf, (0.02 / t) ** 2))
+                rows.append(([(u[i], (0.02 / t) ** 2), (n + i, -1)], -np.inf, 0))
+            for _, e in ct.generators():
+                pr = [(at[a], at[b]) for a, b in np.argwhere(np.abs(e) > 1e-9).tolist() if a in at and b in at]
+                w0 = var
+                var += len(pr)
+                for q, (a, b) in enumerate(pr):
+                    rows.append(([(w0 + q, 1), (u[a], -1)], -np.inf, 0))
+                    rows.append(([(w0 + q, 1), (u[b], -1)], -np.inf, 0))
+                    rows.append(([(u[a], 1), (u[b], 1), *((w0 + g, -1) for g in range(len(pr)) if g != q)], -np.inf, 1))
         cost = {}
         for k, (a, b, eat, _) in self.mass.items():
             want = a - eat - (k == "L")

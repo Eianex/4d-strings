@@ -16,8 +16,8 @@ from a2cubed_two_loops import C_MSSM, C_SM, CG, G_MSSM, G_SM, SM, Y_MSSM, Y_SM, 
 from t3_point_forces import K, content, run
 
 CASES = {  # pairs beyond three families and one Higgs pair (n: doublets without hypercharge)
-    "K1": {"f": 12, "n": 8, "t": 8, "u": 1, "d": 3, "e": 1}, "K2": {"f": 24, "n": 8, "t": 8, "d": 5, "L": 2}, "K3": {"f": 24, "n": 8, "t": 8, "u": 1, "d": 5, "e": 1, "L": 2},
-    "K4": {"f": 4, "n": 4, "t": 4, "d": 2}, "B1": {"f": 6, "n": 2, "t": 2}, "B2": {"f": 2, "d": 3, "L": 1}, "B3": {"f": 8, "d": 1}, "one f, D, t": {"f": 1, "n": 1, "t": 1}, "2f 3D 5d 2L": {"f": 2, "n": 3, "d": 5, "L": 1},
+    "S3": {"f": 12, "n": 8, "t": 8, "u": 1, "d": 3, "e": 1}, "S4, S6": {"f": 24, "n": 8, "t": 8, "d": 5, "L": 2}, "S5": {"f": 24, "n": 8, "t": 8, "u": 1, "d": 5, "e": 1, "L": 2},
+    "S1, S2": {"f": 4, "n": 4, "t": 4, "d": 2}, "B1": {"f": 6, "n": 2, "t": 2}, "B2": {"f": 2, "d": 3, "L": 1}, "B3": {"f": 8, "d": 1}, "one f, D, t": {"f": 1, "n": 1, "t": 1}, "2f 3D 5d 2L": {"f": 2, "n": 3, "d": 5, "L": 1},
 }  # fmt: skip
 MS, TANB = 3e3, 10.0
 

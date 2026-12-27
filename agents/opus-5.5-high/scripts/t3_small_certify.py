@@ -44,6 +44,6 @@ if __name__ == "__main__":
     rows, out = {r["n"]: r for r in json.loads(Path(sys.argv[1]).read_text())}, json.loads(path.read_text()) if path.exists() else {}
     for n in map(int, sys.argv[3:]):
         v = study(m, st, py, rows[n])
-        out["K" + str(len(out) + 1)] = v
+        out["S" + str(len(out) + 1)] = v
         print(n, json.dumps({k: x for k, x in v.items() if k not in ("S", "extra", "point")}, default=str), round(time.time() - t0), "s", flush=True)
         path.write_text(json.dumps(out, default=str))

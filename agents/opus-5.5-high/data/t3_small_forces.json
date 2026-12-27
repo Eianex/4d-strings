@@ -1,5 +1,109 @@
 {
- "K1": {
+ "S1, S2": {
+  "pairs": {
+   "f": 4,
+   "n": 4,
+   "t": 4,
+   "d": 2
+  },
+  "pairs at 3 TeV": "a coupling diverges below the string scale",
+  "lowest common scale without divergence": 30000000.0,
+  "best common scale": 50000000000000.0,
+  "there": {
+   "miss": 0.42,
+   "1/alpha_3, 1/alpha_2, (1/alpha_Y) 3/5": [
+    18.62,
+    19.4,
+    18.55
+   ],
+   "string scale": 4.3e+17
+  },
+  "splits": [
+   {
+    "kind": "t",
+    "pairs moved": 1,
+    "others at": 4000000000000.0,
+    "moved to": 9e+16,
+    "miss": 0.0
+   },
+   {
+    "kind": "t",
+    "pairs moved": 4,
+    "others at": 4000000000000.0,
+    "moved to": 50000000000000.0,
+    "miss": 0.01
+   },
+   {
+    "kind": "d",
+    "pairs moved": 1,
+    "others at": 10000000000000.0,
+    "moved to": 2e+16,
+    "miss": 0.01
+   },
+   {
+    "kind": "d",
+    "pairs moved": 2,
+    "others at": 10000000000000.0,
+    "moved to": 600000000000000.0,
+    "miss": 0.01
+   },
+   {
+    "kind": "n",
+    "pairs moved": 1,
+    "others at": 50000000000000.0,
+    "moved to": 300000000000.0,
+    "miss": 0.01
+   },
+   {
+    "kind": "n",
+    "pairs moved": 4,
+    "others at": 50000000000000.0,
+    "moved to": 10000000000000.0,
+    "miss": 0.01
+   },
+   {
+    "kind": "f",
+    "pairs moved": 1,
+    "others at": 90000000000000.0,
+    "moved to": 5e+17,
+    "miss": 0.29
+   },
+   {
+    "kind": "f",
+    "pairs moved": 4,
+    "others at": 400000000000000.0,
+    "moved to": 4e+17,
+    "miss": 0.03
+   }
+  ],
+  "superpartners with the pairs": {
+   "one scale": {
+    "miss": 1.81,
+    "M": 30000000000.0
+   },
+   "all 4 f above": {
+    "miss": 1.37,
+    "M": 1000000000000.0,
+    "their scale": 3e+17
+   },
+   "all 4 n above": {
+    "miss": 1.81,
+    "M": 30000000000.0,
+    "their scale": 30000000000.0
+   },
+   "all 4 t above": {
+    "miss": 0.19,
+    "M": 100000000.0,
+    "their scale": 300000000000.0
+   },
+   "all 2 d above": {
+    "miss": 0.22,
+    "M": 1000000000.0,
+    "their scale": 1000000000000000.0
+   }
+  }
+ },
+ "S3": {
   "pairs": {
    "f": 12,
    "n": 8,
@@ -129,7 +233,7 @@
    }
   }
  },
- "K2": {
+ "S4, S6": {
   "pairs": {
    "f": 24,
    "n": 8,
@@ -253,7 +357,7 @@
    }
   }
  },
- "K3": {
+ "S5": {
   "pairs": {
    "f": 24,
    "n": 8,

@@ -1,0 +1,207 @@
+{
+ "S1": {
+  "udd": 8,
+  "uude": 6,
+  "QdL for each H_d": [
+   14,
+   16
+  ],
+  "vevs in udd": [
+   6,
+   7
+  ],
+  "vevs in Q d L or Q d H_d": [
+   2,
+   5
+  ]
+ },
+ "S2": {
+  "udd": 8,
+  "uude": 6,
+  "QdL for each H_d": [
+   14,
+   16
+  ],
+  "vevs in udd": [
+   6,
+   7
+  ],
+  "vevs in Q d L or Q d H_d": [
+   2,
+   5
+  ]
+ },
+ "S3": {
+  "udd": 13,
+  "uude": 29,
+  "QdL for each H_d": [
+   8,
+   13
+  ],
+  "vevs in udd": [
+   2,
+   5,
+   16,
+   16
+  ],
+  "vevs in Q d L or Q d H_d": [
+   0,
+   9
+  ]
+ },
+ "one pair +-1/2, mu allowed": {
+  "udd": 3,
+  "uude": 9,
+  "QdL for each H_d": [
+   8,
+   8
+  ],
+  "vevs in udd": [
+   2,
+   2
+  ],
+  "vevs in Q d L or Q d H_d": [
+   2,
+   4
+  ]
+ },
+ "content of A": {
+  "udd": 1,
+  "uude": 9,
+  "QdL for each H_d": [
+   12,
+   12
+  ],
+  "vevs in udd": [
+   6
+  ],
+  "vevs in Q d L or Q d H_d": [
+   4,
+   6
+  ]
+ },
+ "two pairs +-1/2, mu allowed": {
+  "udd": 5,
+  "uude": 9,
+  "QdL for each H_d": [
+   4,
+   7
+  ],
+  "vevs in udd": [
+   2,
+   6
+  ],
+  "vevs in Q d L or Q d H_d": [
+   2,
+   4,
+   4
+  ]
+ },
+ "two pairs +-1/2, two Higgs pairs, QdL forbidden": {
+  "udd": 1,
+  "uude": 9,
+  "QdL for each H_d": [
+   0
+  ],
+  "vevs in udd": [
+   11
+  ],
+  "vevs in Q d L or Q d H_d": []
+ },
+ "peso 22: f4 L2 D2 t2 d2": {
+  "udd": 12,
+  "uude": 16,
+  "QdL for each H_d": [
+   24,
+   25
+  ],
+  "vevs in udd": [
+   13,
+   18
+  ],
+  "vevs in Q d L or Q d H_d": [
+   4,
+   4,
+   15
+  ]
+ },
+ "P34": {
+  "udd": 12,
+  "uude": 16,
+  "QdL for each H_d": [
+   24,
+   25
+  ],
+  "vevs in udd": [
+   13,
+   18
+  ],
+  "vevs in Q d L or Q d H_d": [
+   4,
+   4,
+   15
+  ]
+ },
+ "P44": {
+  "udd": 12,
+  "uude": 16,
+  "QdL for each H_d": [
+   24
+  ],
+  "vevs in udd": [
+   13,
+   18
+  ],
+  "vevs in Q d L or Q d H_d": [
+   9,
+   11
+  ]
+ },
+ "P29": {
+  "udd": 0,
+  "uude": 4,
+  "QdL for each H_d": [
+   2,
+   3,
+   4
+  ],
+  "vevs in udd": [],
+  "vevs in Q d L or Q d H_d": [
+   4,
+   25
+  ]
+ },
+ "P36": {
+  "udd": 6,
+  "uude": 8,
+  "QdL for each H_d": [
+   12,
+   13,
+   13
+  ],
+  "vevs in udd": [
+   8,
+   8,
+   13
+  ],
+  "vevs in Q d L or Q d H_d": [
+   4,
+   7,
+   7,
+   8,
+   8,
+   10
+  ]
+ },
+ "P53": {
+  "udd": 28,
+  "uude": 40,
+  "QdL for each H_d": [
+   0
+  ],
+  "vevs in udd": [
+   2
+  ],
+  "vevs in Q d L or Q d H_d": []
+ }
+}

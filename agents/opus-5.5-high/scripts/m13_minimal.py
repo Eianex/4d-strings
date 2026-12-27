@@ -7,7 +7,6 @@ A term is allowed if its charges lie in the kernel of the character; the set of 
 Run: python FILE LABELS.pkl CLASS OUT.json WORST
 """
 
-import itertools
 import json
 import sys
 import time
@@ -52,6 +51,26 @@ class Rows:
         return self.memo[key]
 
 
+def out_of_w(rw, a, b, es):
+    """Pairs of one kind left out of W for every character (rows of ES): fields a and b meet inside a coset when their charges add up to t."""
+    same, out, todo = a == b, np.zeros(len(es), int), list(a)
+    if same:
+        return sum(((es @ r % 3 != 0) if (r := rw([j, j], 1)) is not None else np.ones(len(es), bool)).astype(int) for j in a) if a else out
+    while todo:
+        x0 = todo[0]
+        ys = [y for y in b if rw([x0, y], 1) is not None]
+        if not ys:
+            out += 1
+            todo.pop(0)
+            continue
+        xs = [x for x in todo if rw([x, ys[0]], 1) is not None]
+        todo = [x for x in todo if x not in xs]
+        vx = np.array([es @ rw([x, ys[0]], 1) % 3 for x in xs])
+        vy = np.array([-(es @ (rw([x0, y], 1) - rw([x0, ys[0]], 1))) % 3 for y in ys])
+        out += len(xs) - sum(np.minimum((vx == v).sum(0), (vy == v).sum(0)) for v in range(3))
+    return out
+
+
 def main(labels, which, out, worst):
     t0 = time.time()
     base = Count(Model(labels, 0))
@@ -64,20 +83,24 @@ def main(labels, which, out, worst):
     q, d = m.c.q[ct.neu].astype(float) / u, -np.array(m.c.d["trace"], float) / u * FI
     w = cubics(ct, list(inv))
     fv = np.array([rw([int(ct.neu[i])]) for i in inv])
-    ph = m.c.phase
+    ph, want = m.c.phase, m.c.char["phases"]
     st = {t: [j for j, z in enumerate(m.type) if z == t] for t in ("Q", "Qb", "u", "d", "db", "e", "eb", "L", "H", "T0,0,2,0", "T1,1,0,0")}
     blocks = [("Q", "Qb", "Q"), ("d", "db", "d"), ("e", "eb", "e"), ("L", "H", "L"), ("W", "T0,0,2,0", "T0,0,2,0"), ("8", "T1,1,0,0", "T1,1,0,0")]
     assert not ct.gold and len(st["u"]) == 3, "written for a content without broken vectors with Standard Model charge and without extra u"
     val = lambda f, t, e: (r := rw(f, t)) is not None and not int(r @ e) % 3  # noqa: E731
     free = [i for i in range(k) if i != rw.r]
-    grid = np.array(list(itertools.product(range(3), repeat=len(free))), np.int64)
-    es = np.zeros((len(grid), k), np.int64)
-    es[:, free], es[:, rw.r] = grid, 1
-    zero = es @ fv.T % 3 == 0                                       # fields left on by every character
-    print("characters", len(es), "dimension", k, f"{time.time() - t0:.0f} s", flush=True)
     least = int(np.linalg.matrix_rank(m.gauge[[j for j, t in enumerate(m.type) if t != "1"]].astype(float), tol=1e-6)) - 1
-    es, zero = es[zero.sum(1) >= least], zero[zero.sum(1) >= least]
-    stat, tab = Counter({"with enough fields on": len(es)}), {}
+    keep, stat, tab, total = [], Counter(), {}, 3 ** (k - 1)
+    for lo in range(0, total, 1 << 16):
+        es = np.zeros((min(total, lo + (1 << 16)) - lo, k), np.int64)
+        es[:, free], es[:, rw.r] = np.array(np.unravel_index(np.arange(lo, lo + len(es)), (3,) * (k - 1))).T, 1
+        es = es[(es @ fv.T % 3 == 0).sum(1) >= least]              # fields left on
+        stat["with enough fields on"] += len(es)
+        n = sum(np.maximum(z - 1, 0) if name == "L" else z for name, a, b in blocks for z in [out_of_w(rw, st[a], st[b], es)])
+        keep.append(es[n <= int(worst)])
+    es = np.concatenate(keep)
+    zero = es @ fv.T % 3 == 0
+    print("symmetry", m.c.char["symmetry"], "invariant", len(inv), "cubics", len(w), "characters", total, "dimension", k, "left", len(es), f"{time.time() - t0:.0f} s", flush=True)
     for e, on in zip(es, zero, strict=True):
         left, n, light = {}, 0, {}
         for name, a, b in blocks:
@@ -114,10 +137,10 @@ def main(labels, which, out, worst):
         stat["pairs of Q, d, e, W, 8 in W or K"] += 1
         got = set()
         for hu in left["L"]:
-            if ph[hu] != 1 and m.c.char["symmetry"] == "B+L-2Y":
+            if ph[hu] != want["Hu"]:
                 continue
             for hd in light["L"]:
-                if not val([hu, hd], 0, e):
+                if ph[hd] != want["Hd"] or not val([hu, hd], 0, e):
                     continue
                 ys, ok = [y for y in light["L"] if y != hd], True
                 for i in left["L"]:
@@ -151,7 +174,7 @@ def main(labels, which, out, worst):
     print(dict(stat), "rows", len(res), f"{time.time() - t0:.0f} s")
     for z in res[:30]:
         print("  ", z)
-    json.dump({"key": m.d["key"], "class": int(which), "WORST": int(worst), **stat, "mu of class 0, every pair in W or K": res}, open(out, "w"), indent=0)
+    json.dump({"key": m.d["key"], "class": int(which), "symmetry": m.c.char["symmetry"], "WORST": int(worst), **stat, "mu of class 0, every pair in W or K": res}, open(out, "w"), indent=0)
 
 
 if __name__ == "__main__":

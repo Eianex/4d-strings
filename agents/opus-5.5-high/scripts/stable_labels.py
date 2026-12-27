@@ -8,7 +8,7 @@ one machine to another.  The label used here is made of physical numbers only:
 
 convert: a stored set written with old names is identified again.  Unknown: one component of today's list for each old name, inside the same block (sector, r_B, P_R) of the list, whose size
 and place do not change.  Known: every stored product closes (charges, torsion, the stored m), D = 0 with the stored |v|^2, one component for each multiplet, the types.  An integer programme
-finds the names; a second one looks for a solution with another label on some vev, so `unique` means that the labels of the vevs are forced by the stored certificate.
+finds the names; others look for a solution with another label on some vev, so `forced` means that no other label (component, or multiplet as a whole) fits the stored certificate.
 Run: python FILE labels CACHE.jsonl OUT.jsonl            {key, labels}, for caches made since 27 Dec 2026 (field `labels`)
      python FILE convert CACHE.jsonl SETS.jsonl OUT.jsonl [KEY,...] [SECONDS]
 """
@@ -125,7 +125,7 @@ def convert(c, s, seconds=120):
         for a in range(q.shape[1]):
             t = -float(c["t"][a])
             sc = max(1.0, abs(t))
-            add({j: float(v) * int(q[var[j][1], a]) / sc for n, v in zip(s["names"], v2, strict=True) for j in at[n]}, t / sc - 1e-7, t / sc + 1e-7)
+            add({j: float(v) * int(q[var[j][1], a]) / sc for n, v in zip(s["names"], v2, strict=True) for j in at[n]}, t / sc - 1e-5, t / sc + 1e-5)
     n = nv + len(slack)
     a = csr_array((vals, (rows, cols)), shape=(len(lo), n))
     bounds = Bounds(np.r_[np.zeros(nv), np.full(len(slack), -500)], np.r_[np.ones(nv), np.full(len(slack), 500)])
@@ -133,18 +133,27 @@ def convert(c, s, seconds=120):
     def solve(cost, cons=()):
         return milp(cost, constraints=[LinearConstraint(a, lo, hi), *cons], integrality=np.ones(n), bounds=bounds, options={"time_limit": seconds})
 
-    z = solve(np.zeros(n))
+    here = np.zeros(n)  # the names of today's list are kept where they fit
+    for j, (o, x) in enumerate(var):
+        here[j] = -float("{}.{}".format(*c["comp"][x]) == o)
+    z = solve(here)
     if z.x is None:
         return None, "no assignment fits the stored certificate" if z.status == 2 else "time"
     got = {var[j][0]: var[j][1] for j in np.flatnonzero(z.x[:nv] > 0.5)}
-    lab = lambda i: c["labels"][i].rsplit("|", 1)[0]  # noqa: E731
-    mine = {lab(got[n]) for n in s["names"]}
-    cost = np.zeros(n)
-    for j, (o, x) in enumerate(var):
-        if o in on and lab(x) not in mine:
-            cost[j] = -1
-    y = solve(cost)
-    return got, {"unique": y.status == 0 and y.fun > -0.5, "vevs that could have another label": None if y.x is None else round(-y.fun), "decided": y.status == 0}
+    whole = {}
+    for i, (m, _) in enumerate(c["comp"]):
+        whole.setdefault(m, []).append(c["labels"][i].rsplit("|", 1)[0])
+    note = {}
+    # a reflection of the hidden group moves the components inside their multiplets and gives the same vacuum: the second question is asked of whole multiplets
+    for what, lab in (("component", lambda i: c["labels"][i].rsplit("|", 1)[0]), ("multiplet", lambda i: tuple(sorted(whole[c["comp"][i][0]])))):
+        mine, cost = Counter(lab(got[n]) for n in s["names"]), np.zeros(n)
+        for j, (o, x) in enumerate(var):
+            if o in on and lab(x) not in mine:
+                cost[j] = -1
+        y = solve(cost)
+        note[f"vevs that could have another {what}"] = None if y.x is None else round(-y.fun)
+        note[f"{what}s forced"] = y.status == 0 and y.fun > -0.5
+    return got, note
 
 
 def rename(c, s, got):

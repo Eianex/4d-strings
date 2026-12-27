@@ -76,7 +76,7 @@ def look(labels, ct, fields, cache, names, keep=12):
         x0 = mon[0]
         div = all((li(f, np.eye(p.t.n)[i])[0] or 0) >= x0[i] for i in np.flatnonzero(x0))
         every[f] = [(int(e.sum()) + 1, e) for e in mon]
-        res["late equations"][name[f]] = {"first term, vevs": int(x0.sum()), "X0": sl.word(p, x0), "X0 divides every term": bool(div), "monomials that no other divides": len(mon), "search": how, "terms": [sl.word(p, e) for e in mon[:6]]}
+        res["late equations"][name[f]] = {"first term, vevs": int(x0.sum()), "X0": sl.word(p, x0), "X0 divides every term": bool(div), "monomials that no other divides": len(mon), "search": how, "terms": [sl.word(p, e) for e in mon[:6]], "words": [sl.word(p, e) for e in mon]}
     br = sl.brackets(p, eq)
     res["brackets among the first equations"] = [(name[f], sl.word(p, x)) for f, x, _ in br]
     bad = [f for f, z in res["late equations"].items() if z.get("X0 divides every term")]

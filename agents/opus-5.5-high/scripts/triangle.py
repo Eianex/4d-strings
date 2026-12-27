@@ -18,7 +18,7 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from relations3_forces import INV, LEVEL, MZ, SM, SUSY  # noqa: E402
+from relations3_forces import INV, MZ, SM  # noqa: E402
 
 # (b3, b2, bY) of a vector-like pair (one real field for 8 and W); f, t, n: the exotic pairs of T3 (6Y = 3 singlet, 6Y = 1 triplet, 6Y = 0 doublet)
 B = {"Q": (2, 3, Fr(1, 3)), "u": (1, 0, Fr(8, 3)), "d": (1, 0, Fr(2, 3)), "L": (0, 1, 1), "e": (0, 0, 2), "8": (3, 0, 0), "W": (0, 2, 0), "f": (0, 0, Fr(1, 2)), "t": (1, 0, Fr(1, 6)), "n": (0, 1, 0)}

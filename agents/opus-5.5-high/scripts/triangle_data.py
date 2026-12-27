@@ -50,9 +50,12 @@ def contents(out):
     }
 
 
+HELP = "du8t"
+
+
 def free(kinds, masses, ms):
-    """caps(M_s): d pairs at their own masses, every other pair (kinds: number) anywhere from m_S to M_s."""
-    return lambda b: {**{k: n * max(0.0, log(b / ms)) for k, n in kinds.items()}, "d": sum(max(0.0, log(b / m)) for m in masses)}
+    """caps(M_s): the pairs of masses at their own masses, every other pair (kinds: number) anywhere from m_S to M_s."""
+    return lambda b: {**{k: n * max(0.0, log(b / ms)) for k, n in kinds.items()}, **{k: sum(max(0.0, log(b / m)) for m in v) for k, v in masses.items()}}
 
 
 def m15(out):
@@ -92,12 +95,12 @@ def m3(out):
                     n[k][i] = 10.0**new
                 tests.append(("witness", n, w["miss"], w["m_S"]))
             for t, q, miss, ms in tests:
-                b = min((tr.least_miss(free({k: len(z) for k, z in q.items() if k != "d"}, q["d"], s), s, xs=np.arange(1, 25.01, 0.5)) for s in ([ms] if ms else np.logspace(3, 12, 19))), key=lambda z: z[0])
+                b = min((tr.least_miss(free({k: len(z) for k, z in q.items() if k not in HELP}, {k: z for k, z in q.items() if k in HELP}, s), s, xs=np.arange(1, 25.01, 1.0)) for s in ([ms] if ms else np.logspace(3, 12, 10))), key=lambda z: z[0])
                 ok = b[0] <= miss + 0.05
                 bad += not ok
-                rows.append({"set": name[-60:], "draw": r["draw"], "case": t, "recorded miss": miss, "bound from the d masses alone": round(b[0], 2), "holds": ok, "lightest d": f"{min(q['d']):.0e}", "octet": f"{q['8'][0]:.0e}"})
+                rows.append({"set": name[-60:], "draw": r["draw"], "case": t, "recorded miss": miss, "bound from the d, u and octet masses, the rest free": round(b[0], 2), "holds": ok, "lightest d": f"{min(q['d']):.0e}", "octet": f"{q['8'][0]:.0e}"})
     pick = [r for r in rows if "preset" in r["set"] and r["case"] == "witness"]
-    out["M3"] = {"tests": len(rows), "violations": bad, "largest bound": max(r["bound from the d masses alone"] for r in rows), "triplets raised to 2e16 GeV and forces closed: draws, largest recorded miss": [len(pick), max((r["recorded miss"] for r in pick), default=None)], "example": pick[:2]}
+    out["M3"] = {"tests": len(rows), "violations": bad, "largest bound": max(r["bound from the d, u and octet masses, the rest free"] for r in rows), "how many bounds are above zero": sum(r["bound from the d, u and octet masses, the rest free"] > 0 for r in rows), "triplets raised to 2e16 GeV and forces closed: draws, largest recorded miss": [len(pick), max((r["recorded miss"] for r in pick), default=None)], "example": pick[:2]}
 
 
 COUNT = {"d": 9, "u": 1, "f": 24, "e": 1, "t": 8, "L": 4, "n": 16}
@@ -108,14 +111,14 @@ def t3(out):
     for f in ("GB1", "GE1"):
         src += [(f, r) for r in load(f"t3_screen_forces_{f}")[0]["forces"]]
     src += [(k, r) for k, v in load("t3_screen_forces_heavy").items() if isinstance(v, list) for r in v if isinstance(r, dict)]
-    src += [(k, r) for k, v in load("t3_gh1_points").items() if isinstance(v, dict) for r in v.get("forces", [])]
+    src += [(k, r) for k, v in load("t3_gh1_points").items() if isinstance(v, dict) for r in v.get("forces") or []]
     for name, r in src:
         if not r.get("miss") or not r.get("string scale"):
             continue
         b, ms = r["string scale"], r["partners"]
         low = {k: max(v, ms) for k, v in r["lightest"].items()}
         x = [4 * np.pi * (5.27e17 / b) ** 2]
-        caps = lambda big, low=low, b=b: {k: n * max(0.0, log(b / low[k])) for k, n in COUNT.items()}  # noqa: B023, E731
+        caps = lambda big, low=low, b=b, ms=ms: {k: n * max(0.0, log(b / (low[k] if k in HELP else ms))) for k, n in COUNT.items()}  # noqa: B023, E731
         q = tr.least_miss(caps, ms, xs=x)[0]
         rows.append((q - r["miss"], name, ms, r["log10 K mass"], r["miss"], round(q, 2)))
     out["T3"] = {"rows": len(rows), "largest excess of the bound over the recorded two-loop miss (point, m_S, log10 K mass, recorded, bound)": max(rows)[1:], "excess": round(max(rows)[0], 2)}
@@ -164,6 +167,23 @@ def tables(out):
         r = tr.INV - tr.SM * log(tr.string_mass(8) / tr.MZ) / 2 / np.pi - tr.SUSY * log(tr.string_mass(8) / ms) / 2 / np.pi
         ks[f"{ms:.0e}"] = {"1/alpha (3, 2, Y)": [round(float(z), 2) for z in r], "k_Y/k_2 from weak and hypercharge": round(float(r[2] / r[1]), 3), "k_3/k_2": round(float(r[0] / r[1]), 3), "error in each 1/alpha that removes every inequality": round(max(float(np.dot(v, tr.target(tr.string_mass(8), ms)) / float(tr.weight(v))) for v in tr.FACETS.values()), 2)}
     res["levels and thresholds"] = ks
+    # prices: no superpartners at all (pairs: Dirac fermions, two thirds of the slope); light sets that a symmetry asks for
+    b = tr.string_mass(8)
+    none = dict.fromkeys(tr.PARTNERS)
+    res["no superpartners, pairs without scalars, x = 8: what the d pairs must add up to"] = round(1.5 * max(float(np.dot((1, -1), tr.target(b, 3e3, partners=none))) / 2, float(-tr.target(b, 3e3, partners=none)[1])), 1)
+    sets = {}
+    for light in ("", "Q", "Le", "ud", "WW", "d", "Qu", "8", "QQ"):
+        L, T = log(b / 3e3), tr.target(b, 3e3)
+        T = T - L * sum((np.array([float(z) for z in tr.KL[p]]) for p in light), np.zeros(2))
+        sets[light or "none"] = {"k, l": [str(sum(tr.KL[p][i] for p in light)) for i in (0, 1)], "sum over the heavy d pairs at least (no u, octet or t pair below M_s)": round(float(max(np.dot((1, -1), T) / 2, -T[1], 0)), 1)}
+    res["light pairs at 3 TeV, x = 8"] = sets
+    # largest lifetime for n pairs coupled like the triplet of SU(5)
+    hk = {}
+    for n in (3, 4, 6, 8):
+        for ms in (3e4, 1e5, 1e6):
+            top = max(tr.string_mass(x) * exp(-max(tr.need(tr.string_mass(x), ms, {}, "k-l") / 2, tr.need(tr.string_mass(x), ms, {}, "-l")) / n) for x in np.arange(1, 25, 0.5))
+            hk[f"{n} pairs, m_S = {ms:.0e}"] = [float(f"{5.9e33 * (top / tr.mass5(ms, t)) ** 2:.1e}") for t in (2, 10)]
+    res["largest lifetime of p to nu K, years, tan beta 2 and 10, couplings equal to those of the Higgs"] = hk
     out["tables"] = res
 
 

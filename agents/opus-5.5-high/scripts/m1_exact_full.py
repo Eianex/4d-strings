@@ -20,9 +20,11 @@ import mpmath as mp
 import numpy as np
 
 
-def full(p, late, seed, top=8):
-    """Add the late equations: {field: [monomial words]}; a number per invariant of the multiplets."""
+def full(p, late, seed):
+    """Add the late equations: {field: [monomial words]}; a number per invariant of the multiplets.  Terms of these equations already in the program (degree over 8) give way to the listed ones."""
     c, n = p.t.c, p.t.n
+    old = [i for i, f in enumerate(p.f) if c.name[f] not in late]
+    p.k, p.e, p.f, p.c, p.known = p.k[old], p.e[old], [p.f[i] for i in old], [p.c[i] for i in old], [p.known[i] for i in old]
     at = {c.name[j]: i for i, j in enumerate(p.t.on)}
     rows = defaultdict(list)
     for f, z in late.items():
@@ -32,8 +34,6 @@ def full(p, late, seed, top=8):
                 a, _, b = x.partition("^")
                 e[at[a]] += int(b or 1)
             fl = [c.name.index(f), *(p.t.on[i] for i in np.repeat(np.arange(n), e))]
-            if len(fl) <= top:                                          # already in the program
-                continue
             rows[tuple(sorted(c.comp[j][0] for j in fl))].append((c.name.index(f), e, c.vector(fl), len(fl)))
     p.k, p.e, new = list(p.k), list(p.e), 0
     for ids, r in sorted(rows.items()):
@@ -56,6 +56,16 @@ def full(p, late, seed, top=8):
     p.val = np.array([sum(a * float(y) for a, y in z) for z in p.c])
     p.w = np.ones(len(p.k))
     return new
+
+
+def drop(p, name):
+    """Leave out the equation of one field that the others imply: a broken hidden generator T gives sum_f F_f (T v)_f = 0 over the fields f whose partner has a vev, exactly and degree by degree.
+    Needed when the terms of a late equation are not cut at the same degree as those of its partners."""
+    old = [i for i, f in enumerate(p.f) if p.t.c.name[f] != name]
+    p.k, p.e, p.val, p.w = p.k[old], p.e[old], p.val[old], p.w[old]
+    p.f, p.c, p.known = [p.f[i] for i in old], [p.c[i] for i in old], [p.known[i] for i in old]
+    p.rows = sorted(set(p.f))
+    p.r, p.ne = np.array([p.rows.index(z) for z in p.f], int), len(p.rows)
 
 
 def poly(x, H, most, types=("Q", "u", "H")):

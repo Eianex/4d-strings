@@ -141,11 +141,16 @@ def forces(fo, masses, nothing=()):
 
 def main(labels, fields, cache, high, src, draw, tag, out, draws, nm=7, ny=5):
     d, t0 = json.load(open(src)), time.time()
+    ten = isinstance(d, list)                                           # a point of m1_exact_ten.py: TAG is its limit
+    if ten:
+        d = {"key": "3:35:[2, 2, 1]:u2.0:l6", "names": json.load(open(high))["3:35:[2, 2, 1]:u2.0:l6"]["names"], "draws": [z | {tag: z} for z in d if z["limit"] == float(tag)]}
     r = next(z for z in d["draws"] if z["draw"] == int(draw))
     v = np.array(r[tag]["vevs"])
     y = np.r_[v[:, 0], v[:, 1]]
-    p = ez.problem(labels, fields, cache, d["names"], int(draw))
+    p = ez.problem(labels, fields, cache, d["names"], int(draw), 10 if ten else 8)
     fu.full(p, json.load(open(high))[d["key"]]["late equations"], int(draw))
+    if ten:
+        fu.drop(p, "4.2")
     assert np.abs(p.every(y)[0]).max() < 1e-9
     b = p.ct.m.lattice(p.t.on)
     _, light = p.ct.massless(b)

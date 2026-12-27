@@ -21,7 +21,7 @@ def main(labels, fields, cache, high, key, out, top):
     y0 = np.r_[v[:, 0], v[:, 1]]
     for t in range(9, int(top) + 1):
         p = ez.problem(labels, fields, cache, z["names"], z["draw"], t)
-        fu.full(p, late, z["draw"], t)
+        fu.full(p, late, z["draw"])
         old = {p.t.c.name.index(z["check"]["fields of the equations"][r]) for r, *_ in z["check"]["terms of F (equation, exponents, coefficient)"]}
         assert set(p.rows) == old
         p.w = np.where((p.k > 8) & np.isin(np.array(p.f), [f for f in p.rows if min(p.k[np.array(p.f) == f]) < 9]), 0.0, 1.0)

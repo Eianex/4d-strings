@@ -101,9 +101,9 @@ def solve(c3, k, n, kc=2):
 def table():
     """{pattern: {order of t: {...}}}: is mu neutral (k = 4 mod order), is the blind solution possible (l = -2), C_eff of level 1, 2, 3, 4."""
     out = {}
-    for (p, (i3, k, l)), n in product(PATTERNS.items(), (2, 3, 4, 6)):
+    for (p, (i3, k, ell)), n in product(PATTERNS.items(), (2, 3, 4, 6)):
         c3 = 3 - i3
-        out.setdefault(p, {})[n] = {"colour C_eff": c3, "mu from K": (k - 4) % n == 0, "blind to the Standard Model": (k - 4) % n == 0 and (l + 2) % n == 0, "C_eff mod the order, by level": {q: solve(c3, q, n) for q in (1, 2, 3, 4)}}
+        out.setdefault(p, {})[n] = {"colour C_eff": c3, "mu from K": (k - 4) % n == 0, "blind to the Standard Model": (k - 4) % n == 0 and (ell + 2) % n == 0, "C_eff mod the order, by level": {q: solve(c3, q, n) for q in (1, 2, 3, 4)}}
     return out
 
 

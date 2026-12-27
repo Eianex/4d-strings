@@ -1,0 +1,346 @@
+[
+{
+"key": "D5399B351EE1",
+"factor": "1 SU(2)_1",
+"vevs on": 44,
+"margin": 4,
+"hidden pairs with mass, total vevs": [
+7,
+19.0
+],
+"by kind (fields, partners, rank, vevs)": [
+[
+"1",
+14,
+14,
+14,
+19.0
+]
+],
+"visible pairs, vevs": {
+"d": [
+7,
+28.0
+],
+"e": [
+4,
+10.0
+],
+"L": [
+6,
+19.0
+]
+},
+"Yukawas, vevs": {
+"up": [
+2.0,
+4.0,
+7.0
+],
+"down": [
+4.0,
+5.0,
+7.0
+],
+"lepton": [
+2.0,
+4.0,
+9.0
+]
+},
+"v = 0.2": {
+"log10 P": -6.6,
+"log10 m_S at x = 8": -0.1,
+"forces (error, x, log10 m_S)": [
+3.64,
+5.1,
+4.0
+]
+},
+"v = 0.3": {
+"log10 P": -5.0,
+"log10 m_S at x = 8": 1.6,
+"forces (error, x, log10 m_S)": [
+4.12,
+6.2,
+4.1
+]
+},
+"v = 0.4": {
+"log10 P": -3.8,
+"log10 m_S at x = 8": 2.8,
+"forces (error, x, log10 m_S)": [
+4.63,
+7.0,
+4.2
+]
+},
+"v = 0.5": {
+"log10 P": -2.9,
+"log10 m_S at x = 8": 3.7,
+"forces (error, x, log10 m_S)": [
+4.9,
+7.6,
+4.3
+]
+}
+},
+{
+"key": "3D9BBDB6B447",
+"factor": "0 SU(3)_1",
+"vevs on": 35,
+"margin": 9,
+"hidden pairs with mass, total vevs": [
+7,
+17.0
+],
+"by kind (fields, partners, rank, vevs)": [
+[
+"1",
+8,
+8,
+7,
+17.0
+]
+],
+"visible pairs, vevs": {
+"d": [
+6,
+17.0
+],
+"e": [
+4,
+12.0
+],
+"L": [
+4,
+12.0
+],
+"W": [
+1,
+6.0
+]
+},
+"Yukawas, vevs": {
+"up": [
+1.0,
+2.0,
+5.0
+],
+"down": [
+0.0,
+0.0,
+2.0
+],
+"lepton": [
+0.0,
+2.0,
+3.0
+]
+},
+"v = 0.2": {
+"log10 P": -4.0,
+"log10 m_S at x = 8": 0.7,
+"forces (error, x, log10 m_S)": [
+5.41,
+5.5,
+4.2
+]
+},
+"v = 0.3": {
+"log10 P": -3.0,
+"log10 m_S at x = 8": 2.2,
+"forces (error, x, log10 m_S)": [
+5.44,
+6.5,
+4.3
+]
+},
+"v = 0.4": {
+"log10 P": -2.3,
+"log10 m_S at x = 8": 3.3,
+"forces (error, x, log10 m_S)": [
+5.51,
+7.2,
+4.4
+]
+},
+"v = 0.5": {
+"log10 P": -1.7,
+"log10 m_S at x = 8": 4.1,
+"forces (error, x, log10 m_S)": [
+5.53,
+7.8,
+4.4
+]
+}
+},
+{
+"key": "1AC4FB002B50",
+"factor": "0 SU(3)_1",
+"vevs on": 58,
+"margin": 9,
+"hidden pairs with mass, total vevs": [
+7,
+11.0
+],
+"by kind (fields, partners, rank, vevs)": [
+[
+"1",
+8,
+8,
+7,
+11.0
+]
+],
+"visible pairs, vevs": {
+"d": [
+9,
+21.0
+],
+"e": [
+2,
+4.0
+],
+"L": [
+8,
+12.0
+]
+},
+"Yukawas, vevs": {
+"up": [
+4.0,
+5.0,
+5.0
+],
+"down": [
+0.0,
+3.0,
+4.0
+],
+"lepton": [
+3.0,
+4.0,
+12.0
+]
+},
+"v = 0.2": {
+"log10 P": -2.6,
+"log10 m_S at x = 8": 2.8,
+"forces (error, x, log10 m_S)": [
+4.59,
+6.9,
+4.4
+]
+},
+"v = 0.3": {
+"log10 P": -1.9,
+"log10 m_S at x = 8": 3.8,
+"forces (error, x, log10 m_S)": [
+4.89,
+7.6,
+4.4
+]
+},
+"v = 0.4": {
+"log10 P": -1.5,
+"log10 m_S at x = 8": 4.5,
+"forces (error, x, log10 m_S)": [
+5.01,
+8.0,
+4.5
+]
+},
+"v = 0.5": {
+"log10 P": -1.1,
+"log10 m_S at x = 8": 5.0,
+"forces (error, x, log10 m_S)": [
+5.2,
+8.4,
+4.5
+]
+}
+},
+{
+"key": "774B35277CC6",
+"factor": "2 SU(2)_1",
+"vevs on": 42,
+"margin": 4,
+"hidden pairs with mass, total vevs": [
+9,
+40.0
+],
+"by kind (fields, partners, rank, vevs)": [
+[
+"1",
+18,
+18,
+18,
+40.0
+]
+],
+"visible pairs, vevs": {
+"Q": [
+1,
+2.0
+],
+"d": [
+7,
+21.0
+],
+"e": [
+2,
+12.0
+],
+"L": [
+7,
+12.0
+]
+},
+"Yukawas, vevs": {
+"up": [
+1.0,
+3.0,
+6.0
+],
+"down": [
+0.0,
+1.0,
+5.0
+],
+"lepton": [
+1.0,
+2.0,
+7.0
+]
+},
+"v = 0.2": {
+"log10 P": -14.0,
+"log10 m_S at x = 8": -7.4,
+"forces (error, x, log10 m_S)": null
+},
+"v = 0.3": {
+"log10 P": -10.5,
+"log10 m_S at x = 8": -3.9,
+"forces (error, x, log10 m_S)": null
+},
+"v = 0.4": {
+"log10 P": -8.0,
+"log10 m_S at x = 8": -1.4,
+"forces (error, x, log10 m_S)": [
+12.13,
+4.5,
+3.5
+]
+},
+"v = 0.5": {
+"log10 P": -6.0,
+"log10 m_S at x = 8": 0.6,
+"forces (error, x, log10 m_S)": [
+10.01,
+5.8,
+3.6
+]
+}
+}
+]

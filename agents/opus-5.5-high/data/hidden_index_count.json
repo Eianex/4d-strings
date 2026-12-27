@@ -1,0 +1,1790 @@
+{
+"C_eff of every character (None: families are charged)": [
+[
+"D6119D648693",
+"0 SU(2)",
+null,
+4
+],
+[
+"E0CCB5FCF54C",
+"0 SU(2)",
+null,
+12
+],
+[
+"E0CCB5FCF54C",
+"1 SU(2)",
+null,
+12
+],
+[
+"E0CCB5FCF54C",
+"2 SU(2)",
+null,
+12
+],
+[
+"E0CCB5FCF54C",
+"3 SU(3)",
+null,
+12
+],
+[
+"E0CCB5FCF54C",
+"4 SU(2)",
+0.5,
+12
+],
+[
+"D5399B351EE1",
+"0 SU(3)",
+null,
+270
+],
+[
+"D5399B351EE1",
+"1 SU(2)",
+2.0,
+270
+],
+[
+"D5399B351EE1",
+"2 SU(2)",
+null,
+270
+],
+[
+"D5399B351EE1",
+"3 SU(2)",
+null,
+270
+],
+[
+"C4FEBEC13A70",
+"0 SU(3)",
+2.0,
+1944
+],
+[
+"C4FEBEC13A70",
+"0 SU(3)",
+-0.9999999999999996,
+972
+],
+[
+"C4FEBEC13A70",
+"1 SU(3)",
+null,
+2916
+],
+[
+"C4FEBEC13A70",
+"2 SU(2)",
+null,
+2916
+],
+[
+"C4FEBEC13A70",
+"3 SU(2)",
+null,
+2916
+],
+[
+"26",
+"0 SU(2)",
+null,
+2
+],
+[
+"26",
+"1 SU(2)",
+null,
+2
+],
+[
+"26",
+"2 SU(3)",
+null,
+2
+],
+[
+"9099763C47ED",
+"0 SU(2)",
+null,
+76
+],
+[
+"9099763C47ED",
+"1 SU(2)",
+null,
+76
+],
+[
+"9099763C47ED",
+"2 SU(2)",
+null,
+76
+],
+[
+"9099763C47ED",
+"3 SU(2)",
+-1.0,
+4
+],
+[
+"9099763C47ED",
+"3 SU(2)",
+0.5,
+72
+],
+[
+"50",
+"1 SU(3)",
+null,
+3
+],
+[
+"27",
+"0 SU(2)",
+null,
+2
+],
+[
+"681DC3917E31",
+"0 SU(2)",
+null,
+486
+],
+[
+"681DC3917E31",
+"1 SU(3)",
+2.0,
+486
+],
+[
+"681DC3917E31",
+"2 SU(3)",
+null,
+486
+],
+[
+"E62FC0CF2572",
+"0 SU(3)",
+-1.0,
+90
+],
+[
+"E62FC0CF2572",
+"1 SU(2)",
+null,
+90
+],
+[
+"F7127FEAD9A5",
+"0 SU(2)",
+0.5,
+36
+],
+[
+"F7127FEAD9A5",
+"0 SU(2)",
+-2.5,
+126
+],
+[
+"F7127FEAD9A5",
+"0 SU(2)",
+-1.0,
+90
+],
+[
+"F7127FEAD9A5",
+"1 SU(2)",
+-4.0,
+144
+],
+[
+"F7127FEAD9A5",
+"1 SU(2)",
+2.0,
+18
+],
+[
+"F7127FEAD9A5",
+"1 SU(2)",
+0.5,
+90
+],
+[
+"16379E18B17C",
+"1 SU(2)",
+0.5,
+9
+],
+[
+"16379E18B17C",
+"2 SU(2)",
+null,
+9
+],
+[
+"16379E18B17C",
+"3 SU(2)",
+null,
+9
+],
+[
+"6374FA772407",
+"0 SU(2)",
+null,
+8
+],
+[
+"6374FA772407",
+"1 SU(2)",
+null,
+8
+],
+[
+"6374FA772407",
+"2 SU(2)",
+null,
+8
+],
+[
+"6374FA772407",
+"3 SU(2)",
+null,
+8
+],
+[
+"BD376B8C326D",
+"0 SU(2)",
+null,
+45
+],
+[
+"BD376B8C326D",
+"1 SU(2)",
+2.0,
+45
+],
+[
+"BD376B8C326D",
+"3 SU(2)",
+null,
+45
+],
+[
+"2F95BE78E13E",
+"2 SU(3)",
+-4.0,
+81
+],
+[
+"37",
+"0 SU(2)",
+0.5,
+1
+],
+[
+"37",
+"0 SU(2)",
+2.0,
+9
+],
+[
+"B8CDD4279DA2",
+"0 SU(2)",
+-2.5,
+4
+],
+[
+"B8CDD4279DA2",
+"0 SU(2)",
+-4.0,
+13
+],
+[
+"B8CDD4279DA2",
+"0 SU(2)",
+-1.0,
+20
+],
+[
+"B8CDD4279DA2",
+"1 SU(2)",
+null,
+37
+],
+[
+"B8CDD4279DA2",
+"2 SU(2)",
+null,
+37
+],
+[
+"B8CDD4279DA2",
+"3 SU(2)",
+null,
+37
+],
+[
+"3D9BBDB6B447",
+"0 SU(3)",
+-1.0,
+162
+],
+[
+"3D9BBDB6B447",
+"0 SU(3)",
+2.0,
+162
+],
+[
+"3D9BBDB6B447",
+"2 SU(2)",
+null,
+324
+],
+[
+"1AC4FB002B50",
+"0 SU(3)",
+-4.0,
+81
+],
+[
+"1AC4FB002B50",
+"0 SU(3)",
+2.0,
+324
+],
+[
+"1AC4FB002B50",
+"1 SU(2)",
+null,
+405
+],
+[
+"1AC4FB002B50",
+"2 SU(2)",
+null,
+405
+],
+[
+"1AC4FB002B50",
+"3 SU(2)",
+null,
+405
+],
+[
+"1AC4FB002B50",
+"4 SU(2)",
+null,
+405
+],
+[
+"E9E855C128C8",
+"2 SU(2)",
+-4.0,
+4
+],
+[
+"E9E855C128C8",
+"2 SU(2)",
+2.0,
+8
+],
+[
+"E9E855C128C8",
+"2 SU(2)",
+-1.0,
+2
+],
+[
+"E9E855C128C8",
+"3 SU(2)",
+2.0,
+14
+],
+[
+"2AD64AE1B09D",
+"0 SU(2)",
+null,
+6
+],
+[
+"2AD64AE1B09D",
+"1 SU(2)",
+-2.5,
+2
+],
+[
+"2AD64AE1B09D",
+"1 SU(2)",
+-4.0,
+2
+],
+[
+"2AD64AE1B09D",
+"1 SU(2)",
+-7.0,
+2
+],
+[
+"1968DD53FF16",
+"0 SU(2)",
+null,
+60
+],
+[
+"1968DD53FF16",
+"1 SU(2)",
+null,
+60
+],
+[
+"1968DD53FF16",
+"2 SU(2)",
+null,
+60
+],
+[
+"1968DD53FF16",
+"3 SU(3)",
+null,
+60
+],
+[
+"1968DD53FF16",
+"4 SU(2)",
+null,
+60
+],
+[
+"B33DCE8B5871",
+"0 SU(2)",
+null,
+48
+],
+[
+"B33DCE8B5871",
+"1 SU(2)",
+null,
+48
+],
+[
+"B33DCE8B5871",
+"2 SU(2)",
+null,
+48
+],
+[
+"B33DCE8B5871",
+"3 SU(2)",
+-1.0,
+24
+],
+[
+"B33DCE8B5871",
+"3 SU(2)",
+2.0,
+24
+],
+[
+"774B35277CC6",
+"0 SU(2)",
+null,
+23
+],
+[
+"774B35277CC6",
+"1 SU(2)",
+null,
+23
+],
+[
+"774B35277CC6",
+"2 SU(2)",
+2.0,
+17
+],
+[
+"774B35277CC6",
+"2 SU(2)",
+0.5,
+3
+],
+[
+"774B35277CC6",
+"2 SU(2)",
+-1.0,
+3
+],
+[
+"B5D572C08D8E",
+"0 SU(2)",
+0.5,
+36
+],
+[
+"B5D572C08D8E",
+"0 SU(2)",
+-1.0,
+72
+],
+[
+"B5D572C08D8E",
+"1 SU(2)",
+null,
+108
+],
+[
+"B5D572C08D8E",
+"2 SU(2)",
+null,
+108
+],
+[
+"B5D572C08D8E",
+"3 SU(3)",
+-1.0,
+36
+],
+[
+"B5D572C08D8E",
+"3 SU(3)",
+-4.0,
+72
+],
+[
+"B5D572C08D8E",
+"4 SU(2)",
+null,
+108
+],
+[
+"3992656066ED",
+"0 SU(2)",
+null,
+80
+],
+[
+"3992656066ED",
+"2 SU(2)",
+null,
+80
+],
+[
+"3992656066ED",
+"3 SU(2)",
+-4.0,
+32
+],
+[
+"3992656066ED",
+"3 SU(2)",
+-2.5,
+32
+],
+[
+"3992656066ED",
+"3 SU(2)",
+-1.0,
+16
+],
+[
+"3992656066ED",
+"4 SU(2)",
+null,
+80
+],
+[
+"3992656066ED",
+"5 SU(2)",
+-4.0,
+32
+],
+[
+"3992656066ED",
+"5 SU(2)",
+0.5,
+48
+],
+[
+"9096D4D703C8",
+"0 SU(2)",
+null,
+18
+],
+[
+"9096D4D703C8",
+"1 SU(2)",
+-1.0,
+3
+],
+[
+"9096D4D703C8",
+"1 SU(2)",
+0.5,
+6
+],
+[
+"9096D4D703C8",
+"1 SU(2)",
+2.0,
+9
+],
+[
+"47",
+"0 SU(2)",
+-1.0,
+8
+],
+[
+"47",
+"1 SU(2)",
+null,
+8
+],
+[
+"47",
+"2 SU(2)",
+-1.0,
+8
+],
+[
+"47",
+"3 SU(2)",
+-4.0,
+8
+],
+[
+"DC325ED092F7",
+"0 SU(3)",
+-0.9999999999999996,
+18
+],
+[
+"DC325ED092F7",
+"0 SU(3)",
+-7.0,
+36
+],
+[
+"DC325ED092F7",
+"1 SU(2)",
+null,
+54
+],
+[
+"DC325ED092F7",
+"2 SU(2)",
+null,
+54
+],
+[
+"DC325ED092F7",
+"3 SU(2)",
+null,
+54
+],
+[
+"DC325ED092F7",
+"4 SU(2)",
+0.5,
+6
+],
+[
+"DC325ED092F7",
+"4 SU(2)",
+-1.0,
+42
+],
+[
+"DC325ED092F7",
+"4 SU(2)",
+-7.0,
+6
+],
+[
+"DC325ED092F7",
+"5 SU(2)",
+null,
+54
+],
+[
+"A2875013B181",
+"0 SU(2)",
+null,
+54
+],
+[
+"A2875013B181",
+"1 SU(2)",
+null,
+54
+],
+[
+"A2875013B181",
+"2 SU(2)",
+null,
+54
+],
+[
+"A2875013B181",
+"3 SU(4)",
+-0.5,
+54
+],
+[
+"F290380298E1",
+"0 SU(2)",
+null,
+54
+],
+[
+"F290380298E1",
+"1 SU(2)",
+null,
+54
+],
+[
+"F290380298E1",
+"2 SU(2)",
+null,
+54
+],
+[
+"F290380298E1",
+"3 SU(2)",
+null,
+54
+],
+[
+"551D40AD725A",
+"0 SU(3)",
+2.0,
+32
+],
+[
+"551D40AD725A",
+"0 SU(3)",
+-1.0,
+19
+],
+[
+"551D40AD725A",
+"1 SU(2)",
+null,
+51
+]
+],
+"sets with C_eff = 2": [
+{
+"key": "D5399B351EE1",
+"factor": "1 SU(2)_1",
+"characters": 9,
+"class 0 singlets": 44,
+"D = 0": true,
+"vevs": 44,
+"D with hidden roots": 1e-31,
+"unknowns": 27,
+"F": 26,
+"identities": 3,
+"margin": 4,
+"broken roots": 10,
+"undecided": 0,
+"charged components without mass from W": {},
+"units": 0.0,
+"visible light": {
+"H": 1,
+"L": 4,
+"d": 3,
+"Qb": 1,
+"Q": 4,
+"u": 3,
+"e": 3
+},
+"families": {
+"up": [
+2.0,
+4.0,
+7.0
+],
+"down": [
+4.0,
+5.0,
+7.0
+],
+"lepton": [
+2.0,
+4.0,
+9.0
+],
+"pairs with mass from W, vevs": {
+"Q": [
+0,
+0.0
+],
+"d": [
+7,
+28.0
+],
+"e": [
+4,
+10.0
+],
+"L": [
+6,
+19.0
+]
+}
+},
+"on": [
+"0.0",
+"8.0",
+"12.1",
+"15.0",
+"16.0",
+"18.0",
+"21.0",
+"25.0",
+"27.0",
+"27.1",
+"27.2",
+"27.3",
+"28.1",
+"29.0",
+"31.0",
+"33.1",
+"36.2",
+"37.0",
+"39.0",
+"43.0",
+"48.0",
+"48.1",
+"50.0",
+"57.0",
+"58.0",
+"59.0",
+"78.1",
+"79.2",
+"80.0",
+"81.0",
+"84.0",
+"85.0",
+"86.0",
+"87.0",
+"89.1",
+"90.0",
+"90.1",
+"90.2",
+"90.3",
+"92.0",
+"94.0",
+"95.0",
+"96.0",
+"102.0"
+]
+},
+{
+"key": "D5399B351EE1",
+"factor": "1 SU(2)_1",
+"characters": 9,
+"class 0 singlets": 37,
+"D = 0": true,
+"vevs": 37,
+"D with hidden roots": 5e-32,
+"unknowns": 24,
+"F": 34,
+"identities": 5,
+"margin": -5,
+"broken roots": 10,
+"undecided": 0,
+"charged components without mass from W": {},
+"units": 0.0,
+"visible light": {
+"e": 3,
+"H": 1,
+"d": 3,
+"L": 4,
+"Qb": 1,
+"Q": 4,
+"u": 3
+}
+},
+{
+"key": "C4FEBEC13A70",
+"factor": "0 SU(3)_1",
+"characters": 81,
+"class 0 singlets": 34,
+"D = 0": true,
+"vevs": 34,
+"D with hidden roots": 8e-31,
+"unknowns": 22,
+"F": 30,
+"identities": 5,
+"margin": -3,
+"broken roots": 10,
+"undecided": 0,
+"charged components without mass from W": {
+"1": 6
+},
+"units": 1.0,
+"visible light": {
+"L": 4,
+"u": 3,
+"e": 3,
+"Qb": 1,
+"d": 3,
+"Q": 4,
+"H": 1
+}
+},
+{
+"key": "681DC3917E31",
+"factor": "1 SU(3)_1",
+"characters": 81,
+"class 0 singlets": 36,
+"D = 0": true,
+"vevs": 35,
+"D with hidden roots": 5e-30,
+"unknowns": 22,
+"F": 24,
+"identities": 3,
+"margin": 1,
+"broken roots": 8,
+"undecided": 0,
+"charged components without mass from W": {
+"1": 6
+},
+"units": 1.0,
+"visible light": {
+"H": 3,
+"e": 3,
+"u": 3,
+"L": 6,
+"d": 5,
+"db": 2,
+"Q": 3
+},
+"families": {
+"up": [
+0.0,
+3.0,
+null
+],
+"down": [
+2.0,
+4.0,
+null
+],
+"lepton": [
+1.0,
+2.0,
+5.0
+],
+"pairs with mass from W, vevs": {
+"Q": [
+1,
+3.0
+],
+"d": [
+2,
+4.0
+],
+"e": [
+5,
+9.0
+],
+"L": [
+4,
+11.0
+],
+"W": [
+1,
+7.0
+]
+}
+},
+"on": [
+"4.2",
+"11.0",
+"14.0",
+"16.0",
+"18.0",
+"19.0",
+"19.1",
+"20.1",
+"23.0",
+"25.0",
+"27.0",
+"31.1",
+"36.2",
+"36.4",
+"37.2",
+"40.0",
+"41.3",
+"42.0",
+"42.1",
+"45.0",
+"46.1",
+"47.2",
+"51.0",
+"52.0",
+"52.1",
+"53.2",
+"54.0",
+"54.1",
+"58.0",
+"61.1",
+"76.1",
+"76.2",
+"79.2",
+"84.2",
+"92.3"
+]
+},
+{
+"key": "F7127FEAD9A5",
+"factor": "1 SU(2)_1",
+"characters": 9,
+"class 0 singlets": 36,
+"D = 0": true,
+"vevs": 31,
+"D with hidden roots": 2e-30,
+"unknowns": 17,
+"F": 19,
+"identities": 0,
+"margin": -2,
+"broken roots": 2,
+"undecided": 0,
+"charged components without mass from W": {
+"1": 6
+},
+"units": 1.5,
+"visible light": {
+"e": 3,
+"u": 3,
+"d": 4,
+"H": 1,
+"db": 1,
+"L": 4,
+"Q": 4,
+"Qb": 1
+}
+},
+{
+"key": "F7127FEAD9A5",
+"factor": "1 SU(2)_1",
+"characters": 9,
+"class 0 singlets": 35,
+"D = 0": true,
+"vevs": 30,
+"D with hidden roots": 1e-30,
+"unknowns": 16,
+"F": 18,
+"identities": 0,
+"margin": -2,
+"broken roots": 2,
+"undecided": 0,
+"charged components without mass from W": {
+"1": 6
+},
+"units": 1.5,
+"visible light": {
+"e": 3,
+"u": 3,
+"H": 1,
+"L": 4,
+"Q": 4,
+"Qb": 1,
+"db": 1,
+"d": 4
+}
+},
+{
+"key": "BD376B8C326D",
+"factor": "1 SU(2)_1",
+"characters": 9,
+"class 0 singlets": 46,
+"D = 0": true,
+"vevs": 46,
+"D with hidden roots": 2e-31,
+"unknowns": 29,
+"F": 31,
+"identities": 0,
+"margin": -2,
+"broken roots": 4,
+"undecided": 0,
+"charged components without mass from W": {},
+"units": 0.0,
+"visible light": {
+"Qb": 1,
+"d": 3,
+"Q": 4,
+"u": 3,
+"H": 1,
+"L": 4,
+"e": 3
+}
+},
+{
+"key": "BD376B8C326D",
+"factor": "1 SU(2)_1",
+"characters": 9,
+"class 0 singlets": 41,
+"D = 0": true,
+"vevs": 41,
+"D with hidden roots": 7e-32,
+"unknowns": 26,
+"F": 29,
+"identities": 1,
+"margin": -2,
+"broken roots": 4,
+"undecided": 0,
+"charged components without mass from W": {},
+"units": 0.0,
+"visible light": {
+"e": 3,
+"Qb": 1,
+"d": 3,
+"Q": 4,
+"u": 3,
+"H": 1,
+"L": 4
+}
+},
+{
+"key": "BD376B8C326D",
+"factor": "1 SU(2)_1",
+"characters": 9,
+"class 0 singlets": 36,
+"D = 0": true,
+"vevs": 36,
+"D with hidden roots": 3e-31,
+"unknowns": 21,
+"F": 36,
+"identities": 1,
+"margin": -14,
+"broken roots": 4,
+"undecided": 0,
+"charged components without mass from W": {},
+"units": 0.0,
+"visible light": {
+"Qb": 1,
+"d": 3,
+"Q": 4,
+"u": 3,
+"H": 1,
+"L": 4,
+"e": 3
+}
+},
+{
+"key": "37",
+"factor": "0 SU(2)_1",
+"characters": 9,
+"class 0 singlets": 28,
+"D = 0": true,
+"vevs": 28,
+"D with hidden roots": 4e-32,
+"unknowns": 15,
+"F": 29,
+"identities": 0,
+"margin": -14,
+"broken roots": 0,
+"undecided": 0,
+"charged components without mass from W": {},
+"units": 0.0,
+"visible light": {
+"e": 3,
+"u": 3,
+"H": 1,
+"L": 4,
+"Qb": 1,
+"Q": 4,
+"d": 3
+}
+},
+{
+"key": "3D9BBDB6B447",
+"factor": "0 SU(3)_1",
+"characters": 81,
+"class 0 singlets": 35,
+"D = 0": true,
+"vevs": 35,
+"D with hidden roots": 5e-31,
+"unknowns": 23,
+"F": 15,
+"identities": 1,
+"margin": 9,
+"broken roots": 2,
+"undecided": 0,
+"charged components without mass from W": {
+"1": 6
+},
+"units": 1.0,
+"visible light": {
+"L": 4,
+"e": 3,
+"H": 1,
+"Q": 4,
+"u": 3,
+"d": 3,
+"Qb": 1
+},
+"families": {
+"up": [
+1.0,
+2.0,
+5.0
+],
+"down": [
+0.0,
+0.0,
+2.0
+],
+"lepton": [
+0.0,
+2.0,
+3.0
+],
+"pairs with mass from W, vevs": {
+"Q": [
+0,
+0.0
+],
+"d": [
+6,
+17.0
+],
+"e": [
+4,
+12.0
+],
+"L": [
+4,
+12.0
+],
+"W": [
+1,
+6.0
+]
+}
+},
+"on": [
+"0.2",
+"2.0",
+"7.0",
+"8.0",
+"9.0",
+"12.0",
+"13.0",
+"20.0",
+"24.0",
+"26.0",
+"37.0",
+"40.0",
+"41.0",
+"42.0",
+"48.1",
+"57.0",
+"67.0",
+"68.0",
+"69.0",
+"74.1",
+"77.0",
+"80.0",
+"82.0",
+"86.0",
+"87.0",
+"89.0",
+"90.0",
+"100.0",
+"103.0",
+"104.0",
+"108.0",
+"110.0",
+"111.1",
+"113.0",
+"118.0"
+]
+},
+{
+"key": "1AC4FB002B50",
+"factor": "0 SU(3)_1",
+"characters": 81,
+"class 0 singlets": 58,
+"D = 0": true,
+"vevs": 58,
+"D with hidden roots": 9e-32,
+"unknowns": 40,
+"F": 32,
+"identities": 1,
+"margin": 9,
+"broken roots": 8,
+"undecided": 0,
+"charged components without mass from W": {
+"1": 6
+},
+"units": 1.0,
+"visible light": {
+"e": 3,
+"Q": 4,
+"u": 3,
+"H": 1,
+"Qb": 1,
+"d": 3,
+"L": 4
+},
+"families": {
+"up": [
+4.0,
+5.0,
+5.0
+],
+"down": [
+0.0,
+3.0,
+4.0
+],
+"lepton": [
+3.0,
+4.0,
+12.0
+],
+"pairs with mass from W, vevs": {
+"Q": [
+0,
+0.0
+],
+"d": [
+9,
+21.0
+],
+"e": [
+2,
+4.0
+],
+"L": [
+8,
+12.0
+]
+}
+},
+"on": [
+"0.0",
+"0.1",
+"0.2",
+"0.3",
+"4.0",
+"4.2",
+"6.0",
+"6.1",
+"6.2",
+"6.3",
+"7.0",
+"7.2",
+"8.1",
+"9.0",
+"9.1",
+"19.0",
+"26.0",
+"30.0",
+"30.1",
+"37.0",
+"37.1",
+"38.0",
+"41.1",
+"42.0",
+"42.1",
+"48.0",
+"48.1",
+"55.0",
+"55.1",
+"66.0",
+"66.1",
+"66.2",
+"66.3",
+"66.4",
+"66.5",
+"66.6",
+"66.7",
+"67.0",
+"68.0",
+"69.0",
+"71.0",
+"71.2",
+"78.0",
+"78.1",
+"82.1",
+"82.3",
+"82.5",
+"82.7",
+"83.0",
+"83.1",
+"86.0",
+"91.1",
+"91.3",
+"94.0",
+"98.0",
+"98.1",
+"98.2",
+"98.3"
+]
+},
+{
+"key": "1AC4FB002B50",
+"factor": "0 SU(3)_1",
+"characters": 81,
+"class 0 singlets": 37,
+"D = 0": true,
+"vevs": 37,
+"D with hidden roots": 4e-32,
+"unknowns": 19,
+"F": 38,
+"identities": 1,
+"margin": -18,
+"broken roots": 8,
+"undecided": 0,
+"charged components without mass from W": {
+"1": 6
+},
+"units": 1.0,
+"visible light": {
+"e": 3,
+"Q": 4,
+"u": 3,
+"H": 1,
+"Qb": 1,
+"L": 4,
+"d": 3
+}
+},
+{
+"key": "E9E855C128C8",
+"factor": "2 SU(2)_1",
+"characters": 2,
+"class 0 singlets": 27,
+"D = 0": false
+},
+{
+"key": "E9E855C128C8",
+"factor": "3 SU(2)_1",
+"characters": 3,
+"class 0 singlets": 30,
+"D = 0": true,
+"vevs": 17,
+"D with hidden roots": 8e-31,
+"unknowns": 7,
+"F": 7,
+"identities": 0,
+"margin": 0,
+"broken roots": 4,
+"undecided": 0,
+"charged components without mass from W": {
+"1": 8
+},
+"units": 2.0,
+"visible light": {
+"eb": 4,
+"e": 7,
+"H": 4,
+"Q": 3,
+"d": 7,
+"u": 3,
+"L": 7,
+"db": 4
+},
+"families": {
+"up": [
+0.0,
+3.0,
+null
+],
+"down": [
+0.0,
+3.0,
+null
+],
+"lepton": [
+6.0,
+null,
+null
+],
+"pairs with mass from W, vevs": {
+"Q": [
+2,
+7.0
+],
+"d": [
+2,
+5.0
+],
+"e": [
+1,
+1.0
+],
+"L": [
+0,
+0.0
+]
+}
+},
+"on": [
+"2.0",
+"3.0",
+"5.0",
+"22.1",
+"25.0",
+"36.0",
+"43.1",
+"48.1",
+"60.0",
+"61.0",
+"62.0",
+"70.0",
+"77.0",
+"86.1",
+"89.0",
+"93.0",
+"94.0"
+]
+},
+{
+"key": "E9E855C128C8",
+"factor": "3 SU(2)_1",
+"characters": 1,
+"class 0 singlets": 30,
+"D = 0": false
+},
+{
+"key": "B33DCE8B5871",
+"factor": "3 SU(2)_1",
+"characters": 3,
+"class 0 singlets": 29,
+"D = 0": true,
+"vevs": 29,
+"D with hidden roots": 5e-31,
+"unknowns": 16,
+"F": 36,
+"identities": 3,
+"margin": -17,
+"broken roots": 6,
+"undecided": 0,
+"charged components without mass from W": {},
+"units": 0.0,
+"visible light": {
+"H": 1,
+"L": 4,
+"u": 3,
+"e": 3,
+"Q": 4,
+"d": 3,
+"Qb": 1
+}
+},
+{
+"key": "774B35277CC6",
+"factor": "2 SU(2)_1",
+"characters": 3,
+"class 0 singlets": 42,
+"D = 0": true,
+"vevs": 42,
+"D with hidden roots": 3e-31,
+"unknowns": 29,
+"F": 27,
+"identities": 2,
+"margin": 4,
+"broken roots": 4,
+"undecided": 0,
+"charged components without mass from W": {},
+"units": 0.0,
+"visible light": {
+"e": 3,
+"L": 4,
+"u": 3,
+"Q": 4,
+"d": 3,
+"H": 1,
+"Qb": 1
+},
+"families": {
+"up": [
+1.0,
+3.0,
+6.0
+],
+"down": [
+0.0,
+1.0,
+5.0
+],
+"lepton": [
+1.0,
+2.0,
+7.0
+],
+"pairs with mass from W, vevs": {
+"Q": [
+1,
+2.0
+],
+"d": [
+7,
+21.0
+],
+"e": [
+2,
+12.0
+],
+"L": [
+7,
+12.0
+]
+}
+},
+"on": [
+"0.1",
+"0.2",
+"5.1",
+"5.2",
+"9.0",
+"12.0",
+"14.0",
+"24.0",
+"25.0",
+"26.1",
+"28.1",
+"31.1",
+"34.0",
+"36.0",
+"39.0",
+"41.0",
+"43.0",
+"53.1",
+"57.0",
+"60.0",
+"66.0",
+"67.0",
+"70.0",
+"72.0",
+"85.0",
+"87.0",
+"88.0",
+"89.0",
+"90.0",
+"93.0",
+"98.0",
+"100.1",
+"109.3",
+"114.0",
+"116.0",
+"117.0",
+"123.0",
+"124.0",
+"125.0",
+"128.0",
+"131.0",
+"133.0"
+]
+},
+{
+"key": "774B35277CC6",
+"factor": "2 SU(2)_1",
+"characters": 1,
+"class 0 singlets": 27,
+"D = 0": false
+},
+{
+"key": "9096D4D703C8",
+"factor": "1 SU(2)_1",
+"characters": 3,
+"class 0 singlets": 32,
+"D = 0": true,
+"vevs": 32,
+"D with hidden roots": 2e-31,
+"unknowns": 19,
+"F": 23,
+"identities": 0,
+"margin": -4,
+"broken roots": 2,
+"undecided": 0,
+"charged components without mass from W": {},
+"units": 0.0,
+"visible light": {
+"Q": 4,
+"e": 3,
+"u": 3,
+"L": 4,
+"d": 3,
+"H": 1,
+"Qb": 1
+}
+},
+{
+"key": "9096D4D703C8",
+"factor": "1 SU(2)_1",
+"characters": 3,
+"class 0 singlets": 32,
+"D = 0": true,
+"vevs": 32,
+"D with hidden roots": 1e-31,
+"unknowns": 17,
+"F": 28,
+"identities": 0,
+"margin": -11,
+"broken roots": 2,
+"undecided": 0,
+"charged components without mass from W": {},
+"units": 0.0,
+"visible light": {
+"Q": 4,
+"e": 3,
+"u": 3,
+"d": 3,
+"L": 4,
+"H": 1,
+"Qb": 1
+}
+},
+{
+"key": "551D40AD725A",
+"factor": "0 SU(3)_1",
+"characters": 9,
+"class 0 singlets": 29,
+"D = 0": true,
+"vevs": 29,
+"D with hidden roots": 5e-31,
+"unknowns": 17,
+"F": 27,
+"identities": 1,
+"margin": -9,
+"broken roots": 2,
+"undecided": 0,
+"charged components without mass from W": {
+"1": 6
+},
+"units": 1.0,
+"visible light": {
+"L": 4,
+"e": 3,
+"H": 1,
+"d": 3,
+"Q": 4,
+"u": 3,
+"Qb": 1
+}
+},
+{
+"key": "551D40AD725A",
+"factor": "0 SU(3)_1",
+"characters": 7,
+"class 0 singlets": 25,
+"D = 0": false
+}
+]
+}

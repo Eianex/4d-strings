@@ -23,7 +23,8 @@ f.SETS |= {"WW": {"(0, 0, 2, 0)": 1}, "ud": {"u": 1, "d": 1}}
 XS = np.round(np.arange(3, 16.01, 0.1), 2)
 HEAVY, EPS = ("Q", "u", "d", "L", "e"), 0.3
 HIGGS = (3.3, 11.7)                                                             # log10 m_S for some tan(beta) >= 1 (high-scale)
-# (pattern, orders of t that keep mu out of W, residue of C_eff at level 1 and 2)
+# orders of t that keep mu out of W, and C_eff of colour, by pattern
+big_scale = f.big
 CASES = {"Q": (3,), "ud": (3,), "Le": (2, 3, 6), "WW": (2, 3, 6), "none": (2, 4)}
 C3 = {"Q": 1, "ud": 1, "Le": 3, "WW": 3, "none": 3}
 

@@ -198,6 +198,9 @@ def main(defs, cache, hidden, pair, out, tmp, seconds, keys=""):
             x, t0 = xs[0], time.time()
             b = Best(ct, cs[h["key"]], x, f"{tmp}/L_{h['key']}.pkl")
             res, on, e, n = b.search(float(seconds)) if float(seconds) else ("not searched", None, None, 0)
+            if not float(seconds):
+                ct.gen = ct.generators()
+                b.fill(list(range(len(b.zero))))
             ex = b.excess(list(range(len(b.zero))))
             rec = {"key": h["key"], "from K": x["from K"], "orbit": i, "characters": len(xs), "class 0": len(b.zero), "class t": len(b.X), "all on: directions - equations": ex, "a set with directions >= equations": res, "its count": e, "rounds": n, "undecided labels": b.t.open, "sets below the programme's count": getattr(b, "wrong", 0),
                    "vevs": on and len(on), "x": x["x"], "on": on and [ct.m.c.name[b.zero[j]] for j in on]}

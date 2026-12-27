@@ -25,7 +25,7 @@ def main(labels, out, more, *points):
         V, y = p.sharp(np.array(o["y"]))
         n = p.t.n
         flat = p.flat(y)
-        r = {"key": q["key"], "orbit": q["orbit"], "degree of W": q["degree"], "seed": q["seed"], "start": o["start"], "vevs": n, "equations with a term": p.ne, "equations at every degree": q["class t"], "V": mp.nstr(V, 3), "real free directions, rank, broken inside, unbroken hidden": flat[:4],
+        r = {"key": q["key"], "orbit": q["orbit"], "degree of W": q["degree"], "seed": q["seed"], "start": o["start"], "vevs": n, "equations with a term": p.ne, "equations at every degree": q["class t"], "V": mp.nstr(V, 3), "real free directions, rank, broken generators inside the set, all broken": flat[:4],
              "largest, median, least vev": [float(f"{v:.3g}") for v in (np.exp(y[:n].max()), np.exp(np.median(y[:n])), np.exp(y[:n].min()))], "sum of |F| by degree of W": series(p, y), "account": lacks(o) | {"start": o["start"]}, "report": {k: v for k, v in o["report"].items() if k != "proton"},
              "proton": {k: {"masses": v["masses"], "years": v["years"]} for k, v in o["report"]["proton"].items()}, "then": []}
         for k in range(q["degree"] + 1, q["degree"] + 1 + int(more)):

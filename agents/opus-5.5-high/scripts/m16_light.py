@@ -59,7 +59,7 @@ def main(labels, out, draws, *points):
         p = Point16(labels, q["on"], q["y"][:n])
         cl = neutral(p)
         late = sorted((v[1] - 1, p.m.c.name[j], float(f"{np.exp(v[0]):.1e}")) for j in cl[2] if (v := p.size([j])))
-        o = {"point": {k: q[k] for k in q if k not in ("y", "on")}, "largest vev": float(np.exp(max(q["y"][:n]))), "F equations whose first term comes after the degree of the zero": [z for z in late if z[0] >= q["degree"]], "neutral fields of class 0, theta, t": [len(cl[k]) for k in (0, 1, 2)]}
+        o = {"point": {k: q[k] for k in q if k not in ("y", "on")}, "largest vev": float(np.exp(max(q["y"][:n]))), "F equations whose largest term comes at the degree of the zero or later (vevs, field, size)": [z for z in late if z[0] >= q["degree"]], "neutral fields of class 0, theta, t": [len(cl[k]) for k in (0, 1, 2)]}
         o["extra Q pair"] = [one(p, s, x, ms) for s in range(int(draws))]
         o["neutrinos"] = neutrinos(p, cl[1], int(draws), 5.27e17 * np.sqrt(4 * np.pi / x))
         print({k: v for k, v in o.items() if k != "neutrinos"}, flush=True)

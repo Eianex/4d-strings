@@ -17,8 +17,7 @@ import m13_zero
 import mpmath as mp
 import numpy as np
 from m13_point import GROW
-from relations3_order9 import D, E, L, Q, U
-from relations3_point import KIND, forces
+from relations3_point import KIND, TY, forces
 from scipy.optimize import (
     Bounds,
     LinearConstraint,
@@ -28,7 +27,6 @@ from scipy.optimize import (
     milp,
 )
 
-TY = {"Q": Q, "u": U, "d": D, "e": E, "L": L, "W": (0, 0, 2, 0), "8": (1, 1, 0, 0)}
 B = {k: np.array(rt.db(t), float).reshape(-1) / 2 / np.pi for k, t in TY.items()}
 
 
@@ -73,7 +71,7 @@ class Masses:
             cost = np.array([[-(val[k][0] if k is not None and val[k] else -1e3) for k in r] for r in mat])
             u, v = linear_sum_assignment(cost)
             got = sorted(((-cost[i, j], self.pool[mat[i][j]][val[mat[i][j]][1]] if cost[i, j] < 900 else None) for i, j in zip(u, v, strict=True)), key=lambda z: -z[0])
-            out += [(name, w, e) for w, e in got[: len(got) - self.light.get(name, 0) - (name == "L")]]
+            out += [(name, w, e) for w, e in got[: len(got) - self.light.get(name, 0) - (name == "L") - sum(tuple(t) == TY[name] for t in self.m.c.d["eat type"])]]
         return out
 
 

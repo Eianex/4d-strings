@@ -17,6 +17,7 @@ from m13_point import largest
 from relations3_order9 import D, E, L, Q, U
 from scipy.optimize import linear_sum_assignment
 
+TY = {"Q": Q, "u": U, "d": D, "e": E, "L": L, "W": (0, 0, 2, 0), "8": (1, 1, 0, 0)}
 KIND = (("Q", "Qb", "Q"), ("u", "ub", "u"), ("d", "db", "d"), ("e", "eb", "e"), ("L", "H", "L"), ("W", "T0,0,2,0", "T0,0,2,0"), ("8", "T1,1,0,0", "T1,1,0,0"))
 
 
@@ -41,15 +42,15 @@ def masses(m, on, logs, light, mu_light=True):
         cost = np.array([[-(z or (-1e3, 0))[0] for z in r] for r in g])
         u, v = linear_sum_assignment(cost)
         got = sorted(((float(np.exp(-cost[p, q])), g[p][q][1]) if g[p][q] else (0.0, 0) for p, q in zip(u, v, strict=True)), reverse=True)
-        n = len(got) - light.get(name, 0) - (name == "L")
+        eaten = sum(tuple(t) == TY[name] for t in m.c.d["eat type"])          # pairs eaten by broken vectors with Standard Model charge
+        n = len(got) - light.get(name, 0) - (name == "L") - eaten
         out[name] = got[:n]
     return out
 
 
 def forces(ms, light, m_s):
     """(least largest error of 1/alpha at the three forces, common 1/alpha at the string scale) with every mass given; light pairs and superpartners at M_S (GeV)."""
-    ty = {"Q": Q, "u": U, "d": D, "e": E, "L": L, "W": (0, 0, 2, 0), "8": (1, 1, 0, 0)}
-    b = {k: np.array(rt.db(t), float).reshape(-1) / 2 / np.pi for k, t in ty.items()}
+    b = {k: np.array(rt.db(t), float).reshape(-1) / 2 / np.pi for k, t in TY.items()}
     best = (99.0,)
     for x in np.arange(1, 26, 0.05):
         big = 5.27e17 * np.sqrt(4 * np.pi / x)

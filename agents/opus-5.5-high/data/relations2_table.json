@@ -1,4 +1,32 @@
 {
+ "t of order 3 with one light pair": {
+  "one light Q pair, classes in Z_3": [
+   "QQQL+udd",
+   "dimension 6 in K",
+   "uude"
+  ],
+  "one light u pair, classes in Z_3": "mu not neutral",
+  "one light d pair, classes in Z_3": "no solution",
+  "one light L pair, classes in Z_3": "mu not neutral",
+  "one light e pair, classes in Z_3": "mu not neutral",
+  "one light 8 pair, classes in Z_3": "no solution",
+  "one light W pair, classes in Z_3": "mu not neutral",
+  "one light Q pair, classes in Z_9": [
+   "QQQL+udd",
+   "dimension 6 in K",
+   "uude"
+  ],
+  "one light u pair, classes in Z_9": "mu not neutral",
+  "one light d pair, classes in Z_9": [
+   "none"
+  ],
+  "one light L pair, classes in Z_9": "mu not neutral",
+  "one light e pair, classes in Z_9": "mu not neutral",
+  "one light 8 pair, classes in Z_9": [
+   "none"
+  ],
+  "one light W pair, classes in Z_9": "mu not neutral"
+ },
  "by order of t": {
   "1": {
    "neutrino operator allowed": {

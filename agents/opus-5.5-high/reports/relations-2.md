@@ -1,6 +1,6 @@
 # Protón, masas y número de familias: qué obligan las simetrías
 
-Tarea `relations-2`, `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs propuestos R8280 a R8291; solo propuestas. Continúa [relations.md](relations.md) y la corrige en la sección 6.
+Tarea `relations-2`, `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs propuestos R8280 a R8292; solo propuestas. Continúa [relations.md](relations.md) y la corrige en la sección 6.
 
 # Resultado
 
@@ -83,6 +83,18 @@ Tres familias con masa desde W, parejas extra con masa desde W, un axión univer
 * **El orden de la simetría no es el de t.** En la Z₄ᴿ habitual el grupo tiene orden 4 y t tiene orden 2, porque W solo cambia de signo.
 * **4t = 0 no protege al protón por sí solo.** Con LLH_uH_u prohibido y t de orden 2 pueden aparecer udd y QdL juntos, que es el peor caso.
 * **Con t de orden 6 o más μ no aparece a ningún orden** en los vevs. El higgsino queda sin masa hasta que se rompa la simetría.
+
+**Con una pareja extra ligera** (*symbolic*). En los A₂³ t tiene orden 3, y ahí un μ neutro exige parejas ligeras (R7420). Si una sola pareja toma su masa de K y no de W, con t de orden 3 y LLH_uH_u permitido:
+
+| pareja ligera | ¿μ neutro? | operadores peligrosos en W |
+|---|---|---|
+| d (triplete de color) u octeto | sí | **ninguno**, y tampoco la dimensión 6 desde K. Hace falta un elemento de orden 9 |
+| Q | sí | siempre uno de tres casos: QQQL con udd, uude, o solo dimensión 6 |
+| u, L, e o triplete débil | no | – |
+
+* Con la d ligera, sus propios acoplos tampoco dan desintegración: los dos que harían falta no caben juntos.
+* μ y la pareja d quedarían a la vez a la escala de la rotura de supersimetría. Es la misma d que ayuda a las fuerzas en R1.
+* En A₂³ el grupo de etiquetas no tiene elementos de orden 9, así que esa solución con cargas iguales no cabe ahí. Hace falta un orbifold con planos de orden 9 o con cargas U(1) que los den. Es una pista, no un modelo.
 
 **Lo que queda abierto aunque el teorema se cumpla.** El teorema habla de operadores escritos con los estados ligeros. Siguen vivas estas vías:
 
@@ -188,7 +200,7 @@ En `relations.md` deben leerse como retirados: la frase del resultado sobre ln J
 ## 7. Límites
 
 * El teorema de la sección 3 pide simetría exacta, masas y mezclas desde W y un axión universal. Sin LLH_uH_u solo vale la última columna.
-* Las parejas extra ligeras cambian μ = 4t. No he repetido la tabla con ellas.
+* Con parejas extra ligeras solo he mirado t de orden 3 y una sola pareja.
 * Los coeficientes de grado 5 o más son sorteos. Un cero inesperado de la cuerda cambiaría la cuenta en los dos sentidos.
 * Las masas y Yukawas de los puntos usan solo el monomio más bajo de cada entrada. Con vevs cercanos a 1 eso da el orden de magnitud, no más.
 * «A todo orden no hay solución» en M6 vale para coeficientes genéricos. Las fuerzas no incluyen umbrales de la cuerda.
@@ -198,7 +210,7 @@ En `relations.md` deben leerse como retirados: la frase del resultado sobre ln J
 
 1. **Buscar t de orden 2 o 4 con una clase por tipo de materia y F = 0 a todo orden** en otros contenidos. El filtro es barato: una sola clase de Q y de L, 4t = 0, LLH_uH_u permitido. Después, la cuenta de ecuaciones. De los 26 contenidos mirados con esta simetría solo M6 y el contenido 10 pasan el primer filtro.
 2. En M6, calcular si los primeros coeficientes de grado 14 (campo 41) y 16 (campos 25 y 218) son cero. Si no lo son, el conjunto de 25 vevs queda descartado.
-3. Repetir la tabla de la sección 3 con una pareja d ligera, la que ayuda a las fuerzas.
+3. Buscar entre los contenidos guardados de Z₃×Z₆ y Z₂×Z₆-II un carácter con t de orden 3, un elemento de orden 9 y una sola pareja d ligera: es el otro caso protegido de la sección 3.
 
 ## Títulos propuestos para el registro
 
@@ -215,7 +227,9 @@ En `relations.md` deben leerse como retirados: la frase del resultado sobre ln J
 * **R8290** (*numerical*): Content 10 has such zeros with W cut at 8 and at 10 vevs, all coefficients drawn; least largest vev found 0.90 and 1.06
 * **R8291** (*heuristic*): At the 29 stored points of R8289 and R8290 the one-loop forces miss by 6 to 17 in 1/alpha at 5e17 GeV
 
-R8292 a R8299 quedan libres.
+* **R8292** (*symbolic*): With t of order 3, universal classes, LLHuHu allowed and one light d pair (or one octet) massive from K, mu is neutral and QQQL, uude, udd, QdL, LHu, dimension 6 from K and triplet exchange are all forbidden; an element of order 9 is needed
+
+R8293 a R8299 quedan libres.
 
 ## Archivos
 

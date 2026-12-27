@@ -139,7 +139,7 @@ class Point:
                 continue
             a, s = r.x[:n], np.abs(self.xi).max()
 
-            def pot(x, a=a):
+            def pot(x, a=a, s=s):
                 e = np.exp(np.minimum(2 * (a + self.Q @ x), 200))
                 return (e.sum() / 2 - self.xi @ x) / s, (self.Q.T @ e - self.xi) / s
 
@@ -153,12 +153,13 @@ class Point:
         n, s, best = len(self.S), np.abs(self.xi).max(), None
         while True:
             top = 0.95 * float(np.exp(z[:n].max()))
-            def fun(z, w=np.log(top)):
+            w = np.log(top)
+            def fun(z, w=w):
                 f, _, D, _ = self.parts(z)
                 f = f / self.sizes(z)[0]
                 return np.r_[f.real, f.imag, D / s, np.maximum(z[:n] - w, 0)]
 
-            def jac(z, w=np.log(top)):
+            def jac(z, w=w):
                 f, jf, _, jd = self.parts(z)
                 u, ju = self.sizes(z)
                 a = np.hstack([jf / u[:, None] - (f / u**2)[:, None] * ju, 1j * jf / u[:, None]])
@@ -257,7 +258,7 @@ def main(phases, gam, index, sets, number, coup, zeros, K, draws, starts, out):
         got = [(0, z) for _, z in got]
         res["draws"].append({"draw": seed, "zeros": len(got), "least largest vev found": round(float(np.exp(max(got[0][1][: len(p.S)]))), 3) if got else None})
         seen = 0
-        for v0, z in got:
+        for _, z in got:
             if seen >= 2:
                 break
             V, z, cond, shape = p.refine(z)

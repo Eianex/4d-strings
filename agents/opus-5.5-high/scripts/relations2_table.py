@@ -73,6 +73,33 @@ def table(nmax=72):
     return out
 
 
+def light(kind, n):
+    """One extra pair of the given kind stays light: its mass is in K, not in W.  Classes in Z_n with t of order 3 and mu neutral; sets of allowed operators, neutrino operator allowed.
+    For d the exchange of the light triplet is listed too: a = class of the one like d, - a = its partner; 'exchange' means that two couplings that together destroy the proton are both in W."""
+    c1 = {"Q": 1, "u": 0, "d": 1, "L": -1, "e": -1, "8": 4, "W": -1}[kind]            # E1: mu = (4 - c1) t
+    c2 = {"Q": 1, "u": -1, "d": -1, "L": 1, "e": 0, "8": -3, "W": 2}[kind]            # E2: 3 (3 q + l) = 8 t - 4 mu + c2 t
+    t, r, out = n // 3, np.arange(n), set()
+    mu = (4 - c1) * t
+    if mu % n:
+        return "mu not neutral"
+    for l, hu in itertools.product(r, r):  # noqa: E741
+        if (3 * l - 8 * t + 4 * mu - c2 * t) % n == 0:
+            z = {k: bool(v[0]) for k, v in read(np.array([[l, hu, mu - hu, t]]), n).items()}
+            if not z["LLHuHu"]:
+                continue
+            ops = [k for k in OPS if z[k]]
+            u, d, e = t - hu, t - (mu - hu), t - l - (mu - hu)
+            on = lambda x: (x - t) % n == 0  # noqa: E731
+            for a in r if kind == "d" else ():
+                qq, ue, ql, ud = on(-a), on(u + e - a), on(l + a), on(u + d + a)
+                if (qq or ud) and (ue or ql):
+                    ops = [*ops, "exchange"] if "exchange" not in ops else ops
+            if (u + e) % n == 0:
+                ops.append("dimension 6 in K")
+            out.add("+".join(ops) or "none")
+    return sorted(out) or "no solution"
+
+
 W5 = [tuple(int(i == j) for i in range(5)) for j in range(5)]
 
 
@@ -101,8 +128,11 @@ def main(out=None):
         assert (mix - (u + d - 8)) % m == 0
         f[m] = {"weak - colour": weak, "mixed - colour": mix}
     print("magnetic backgrounds, difference modulo M:", f)
+    g = {f"one light {k} pair, classes in Z_{n}": light(k, n) for n in (3, 9) for k in ("Q", "u", "d", "L", "e", "8", "W")}
+    for k, v in g.items():
+        print(k, v)
     if out:
-        json.dump({"by order of t": t, "flux test of the five orders": f}, open(out, "w"), indent=1)
+        json.dump({"t of order 3 with one light pair": g, "by order of t": t, "flux test of the five orders": f}, open(out, "w"), indent=1)
     return t, f
 
 

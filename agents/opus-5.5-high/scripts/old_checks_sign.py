@@ -9,6 +9,7 @@ fterm     the same with the necessary condition of F = 0 (wide_proton_fterm.py)
 tree      the exhaustive trees of light_vector_exact.py for a model with a right-handed vector: the graphs of terms with the two signs, and the tree with the new one
           MODEL A2CUBED_WIDE.json OUT.jsonl SECONDS CHI:N:KMAX:DUMMY ...    (CHI, N as in light_vector_exact.py)
 orders    the stored sets of data/light_vector_sets.json: orders of the masses and Yukawa ranks to K vevs with the two signs      WIDE.json OUT.jsonl K MODEL ...
+few       number of terms udd, QLd, LLe, H L with 0 and 1 vev by the rules of e62f_set_rules.py, both signs      LABELS.pkl OUT.jsonl
 A result that uses neutral products only, or colour and e pairs, is the same with both signs by construction.
 """
 
@@ -212,5 +213,30 @@ def three(m, o, comps, k):
     return out
 
 
+def few(labels, out):
+    import itertools
+
+    from e62f_set_rules import Content
+
+    c, by = Content(labels, 0), {}
+    for j, t in enumerate(c.type):
+        by.setdefault(t, []).append(j)
+    at = {}
+    for j in by["1"]:
+        at.setdefault(tuple(c.p[j].tolist()), []).append(j)
+    r = {}
+    for op in ("udd", "QLd", "LLe", "HL"):
+        cand = sorted({tuple(sorted(x)) for x in itertools.product(*(by.get(k, []) for k in op))})
+        for k in (0, 1):
+            f = [list(x) for x in cand if k == 0 and not sum(c.p[j] for j in x).any()]
+            f += [[*x, n] for x in cand if k == 1 for n in at.get(tuple((-sum(c.p[j] for j in x)).tolist()), [])]
+            f = [x for x in f if c.allowed(x)]
+            shared = sum(len({c.comp[j][0] for j in x if c.type[j] != "1"}) < len(op) for x in f)
+            c.large, c.yes = {}, {}
+            r[f"{op} with {k} vevs"] = dict(zip(("pass the rules", "two legs in one multiplet", "old sign", "new sign"), (len(f), shared, *both(lambda f=f: sum(bool(c.exists(x)) for x in f))), strict=True))
+    write(out, {"what": "few", "labels": labels.rsplit("/", 1)[-1], **r})
+    print(sorted({k: len(v) for k, v in by.items()}.items()), r, flush=True)
+
+
 if __name__ == "__main__":
-    {"study": study, "exact": exact, "fterm": fterm, "tree": tree, "orders": orders}[sys.argv[1]](*sys.argv[2:])
+    {"few": few, "study": study, "exact": exact, "fterm": fterm, "tree": tree, "orders": orders}[sys.argv[1]](*sys.argv[2:])

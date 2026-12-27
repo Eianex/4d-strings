@@ -12,6 +12,8 @@ Input: data/a2cubed_51_check_fields.json only (labels, no rules). For n fields o
      WRONG: it removes true invariants when one multiplet alone forms a singlet (bidoublet determinant, square of a triplet) or when
      copies of a multiplet charged under two factors are contracted antisymmetrically (reports local-b565-second, local-551d-second,
      rule-i-audit). RULE_I = "off": no hidden test beyond G. The environment variable RULE_I sets the default.
+     Since 27 December 2026 (task old-checks): two legs with colour or weak isospin in ONE multiplet are tested with every non-abelian root, colour and weak
+     isospin included: their contraction there fixes the symmetry of the hidden one. Before, both symmetries passed (SM_EXCHANGE=old gives that back).
 """
 
 import itertools
@@ -117,13 +119,26 @@ class Content:
             if not any(not any(z[:22]) and z[22:] in goal for z in have):
                 return "N" if why else False
         if RULE_I == "exact":
-            if not self.hidden().inside(idx):
+            if not self.hidden().inside(idx) or (self.shared(idx) and not self.whole(idx)):
                 return "I" if why else False
         elif RULE_I == "shortcut" and self.shortcut(idx):
             return "I" if why else False
         else:
             assert RULE_I in ("exact", "shortcut", "off"), RULE_I
         return "" if why else True
+
+    def shared(self, idx):
+        """Two legs charged under colour or weak isospin in one multiplet."""
+        m = [self.id[i][0] for i in idx if any(self.sm[i][:3])]
+        return len(set(m)) < len(m) and os.environ.get("SM_EXCHANGE") != "old"
+
+    def whole(self, idx):
+        """The monomial lies in an invariant of the whole non-abelian group; not decided (a colour octet with the two neutral states) counts as allowed."""
+        if getattr(self, "_whole", None) is None:
+            import hidden_exact
+
+            self._whole = hidden_exact.Group(self, "all")
+        return self._whole.inside(idx) is not False
 
     def hidden(self):
         if getattr(self, "_hidden", None) is None:

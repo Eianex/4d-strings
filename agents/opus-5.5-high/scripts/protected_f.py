@@ -23,7 +23,6 @@ import numpy as np
 import zero_scan as zs
 from scipy.optimize import Bounds, LinearConstraint, linprog, milp
 
-
 # Until 27 Dec 2026 this file corrected the count of eaten pairs of zero_scan (two instead of one for each vector and its conjugate); zero_scan.pairs_eaten does it now.
 
 

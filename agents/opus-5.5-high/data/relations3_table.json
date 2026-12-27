@@ -1,0 +1,2163 @@
+{
+"contents": 205,
+"stop": {
+"no class solution with two pairs from K": 77,
+"mu always in W": 20,
+"more F equations than directions": 36,
+"a dangerous operator in W": 32,
+"passes": 34,
+"D = 0 by charges": 5,
+"D = 0 with hidden steps": 1
+},
+"rows": [
+{
+"key": "847A0ABC2637",
+"list": "91",
+"stops at": "passes",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 26,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+8.271,
+7.038
+]
+}
+}
+},
+{
+"key": "DC325ED092F7",
+"list": "wide2",
+"stops at": "passes",
+"patterns": {
+"{\"d\": 1, \"u\": 1}": {
+"free - F": 23,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+4.214,
+0.631
+]
+},
+"{\"Q\": 1}": {
+"free - F": 11,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+1.165,
+0.0
+]
+}
+}
+},
+{
+"key": "81E8F566CDFC",
+"list": "91",
+"stops at": "passes",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 21,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+7.756,
+7.018
+]
+}
+}
+},
+{
+"key": "2A7FED02C057",
+"list": "wide2",
+"stops at": "passes",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 19,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+6.968,
+4.891
+]
+}
+}
+},
+{
+"key": "1AC4FB002B50",
+"list": "wide2",
+"stops at": "passes",
+"patterns": {
+"{\"Q\": 1}": {
+"free - F": 18,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+3.383,
+2.006
+]
+}
+}
+},
+{
+"key": "DEE022226ED3",
+"list": "91",
+"stops at": "passes",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 17,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+7.722,
+5.908
+]
+}
+}
+},
+{
+"key": "F7127FEAD9A5",
+"list": "wide2",
+"stops at": "passes",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 17,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+6.968,
+4.891
+]
+},
+"{\"Q\": 1}": {
+"free - F": -1,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+3.75,
+2.082
+]
+}
+}
+},
+{
+"key": "9096D4D703C8",
+"list": "91",
+"stops at": "passes",
+"patterns": {
+"{\"d\": 1, \"u\": 1}": {
+"free - F": 17,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+7.245,
+5.467
+]
+},
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -1,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+7.206,
+4.917
+]
+},
+"{\"Q\": 1}": {
+"free - F": -7,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+1.017,
+0.0
+]
+}
+}
+},
+{
+"key": "116F192282FE",
+"list": "91",
+"stops at": "passes",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 13,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+7.756,
+7.018
+]
+}
+}
+},
+{
+"key": "9099763C47ED",
+"list": "wide2",
+"stops at": "passes",
+"patterns": {
+"{\"Q\": 1}": {
+"free - F": 9,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+3.567,
+2.034
+]
+},
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 0,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+6.693,
+4.891
+]
+}
+}
+},
+{
+"key": "16379E18B17C",
+"list": "wide2",
+"stops at": "passes",
+"patterns": {
+"{\"Q\": 1}": {
+"free - F": 9,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+4.125,
+2.14
+]
+}
+}
+},
+{
+"key": "3D9BBDB6B447",
+"list": "91",
+"stops at": "passes",
+"patterns": {
+"{\"Q\": 1}": {
+"free - F": 9,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+2.824,
+0.0
+]
+},
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 9,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+7.206,
+4.896
+]
+}
+}
+},
+{
+"key": "B279384404F5",
+"list": "91",
+"stops at": "passes",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 7,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+8.546,
+7.481
+]
+}
+}
+},
+{
+"key": "774B35277CC6",
+"list": "wide2",
+"stops at": "passes",
+"patterns": {
+"{\"Q\": 1}": {
+"free - F": 7,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+3.75,
+2.082
+]
+},
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -8,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+6.144,
+2.81
+]
+}
+}
+},
+{
+"key": "6374FA772407",
+"list": "wide2",
+"stops at": "passes",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 6,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+6.693,
+4.891
+]
+},
+"{\"Q\": 1}": {
+"free - F": 0,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+3.567,
+2.034
+]
+}
+}
+},
+{
+"key": "B33DCE8B5871",
+"list": "wide2",
+"stops at": "passes",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 6,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+6.968,
+4.891
+]
+},
+"{\"Q\": 1}": {
+"free - F": 0,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+2.641,
+0.0
+]
+}
+}
+},
+{
+"key": "551D40AD725A",
+"list": "91",
+"stops at": "passes",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 6,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+5.358,
+2.725
+]
+},
+"{\"Q\": 1}": {
+"free - F": -9,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+3.567,
+2.034
+]
+}
+}
+},
+{
+"key": "895B777C7EE3",
+"list": "wide2",
+"stops at": "passes",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 5,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+7.206,
+4.917
+]
+}
+}
+},
+{
+"key": "C14C91A0588D",
+"list": "91",
+"stops at": "passes",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 5,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+7.481,
+5.4
+]
+}
+}
+},
+{
+"key": "16",
+"list": "78",
+"stops at": "passes",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 4,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+7.243,
+7.018
+]
+}
+}
+},
+{
+"key": "D5399B351EE1",
+"list": "wide2",
+"stops at": "passes",
+"patterns": {
+"{\"Q\": 1}": {
+"free - F": 4,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+2.641,
+0.0
+]
+},
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -11,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+6.968,
+4.891
+]
+}
+}
+},
+{
+"key": "2F95BE78E13E",
+"list": "wide2",
+"stops at": "passes",
+"patterns": {
+"{\"Q\": 1}": {
+"free - F": 4,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+3.942,
+2.103
+]
+}
+}
+},
+{
+"key": "A2875013B181",
+"list": "wide2",
+"stops at": "passes",
+"patterns": {
+"{\"Q\": 1}": {
+"free - F": 4,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+2.641,
+0.0
+]
+}
+}
+},
+{
+"key": "1D979620E344",
+"list": "91",
+"stops at": "passes",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 3,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+8.001,
+6.458
+]
+}
+}
+},
+{
+"key": "F290380298E1",
+"list": "wide2",
+"stops at": "passes",
+"patterns": {
+"{\"Q\": 1}": {
+"free - F": 3,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+3.75,
+2.082
+]
+},
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -6,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+6.968,
+4.891
+]
+}
+}
+},
+{
+"key": "DA77FD62786F",
+"list": "91",
+"stops at": "passes",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 2,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+8.001,
+6.458
+]
+}
+}
+},
+{
+"key": "31",
+"list": "78",
+"stops at": "passes",
+"patterns": {
+"{\"d\": 1, \"u\": 1}": {
+"free - F": 1,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+6.749,
+5.99
+]
+},
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -5,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+9.064,
+8.546
+]
+}
+}
+},
+{
+"key": "BD376B8C326D",
+"list": "wide2",
+"stops at": "passes",
+"patterns": {
+"{\"Q\": 1}": {
+"free - F": 1,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+3.75,
+2.082
+]
+},
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -5,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+6.144,
+2.81
+]
+}
+}
+},
+{
+"key": "3992656066ED",
+"list": "wide2",
+"stops at": "passes",
+"patterns": {
+"{\"Q\": 1}": {
+"free - F": 1,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+2.824,
+0.0
+]
+}
+}
+},
+{
+"key": "681DC3917E31",
+"list": "91",
+"stops at": "passes",
+"patterns": {
+"{\"Q\": 1}": {
+"free - F": 0,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+2.641,
+0.666
+]
+}
+}
+},
+{
+"key": "E62FC0CF2572",
+"list": "wide2",
+"stops at": "passes",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 0,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+7.206,
+4.917
+]
+},
+"{\"Q\": 1}": {
+"free - F": -15,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+3.942,
+2.103
+]
+}
+}
+},
+{
+"key": "37",
+"list": "78",
+"stops at": "passes",
+"patterns": {
+"{\"d\": 1, \"u\": 1}": {
+"free - F": 0,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+6.721,
+4.963
+]
+},
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -3,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+7.481,
+5.4
+]
+},
+"{\"Q\": 1}": {
+"free - F": -12,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+1.017,
+0.0
+]
+}
+}
+},
+{
+"key": "68A6F7787814",
+"list": "91",
+"stops at": "passes",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": 0,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+7.481,
+5.4
+]
+},
+"{\"d\": 1, \"u\": 1}": {
+"free - F": -9,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+7.245,
+5.467
+]
+}
+}
+},
+{
+"key": "B5D572C08D8E",
+"list": "91",
+"stops at": "passes",
+"patterns": {
+"{\"Q\": 1}": {
+"free - F": 0,
+"D with hidden steps": true,
+"miss above 0.01, 1e-4": [
+1.714,
+0.0
+]
+}
+}
+},
+{
+"key": "26",
+"list": "78",
+"stops at": "D = 0 with hidden steps",
+"patterns": {
+"{\"Q\": 1}": {
+"free - F": 5,
+"D with hidden steps": false,
+"miss above 0.01, 1e-4": [
+0.3,
+0.0
+]
+},
+"{\"d\": 1, \"u\": 1}": {
+"free - F": -16,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+3.481,
+0.0
+]
+}
+}
+},
+{
+"key": "4A707EA1B078",
+"list": "91",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -1,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+6.968,
+4.891
+]
+},
+"{\"d\": 1, \"u\": 1}": {
+"free - F": -7,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+6.904,
+4.963
+]
+}
+}
+},
+{
+"key": "36",
+"list": "78",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"d\": 1, \"u\": 1}": {
+"free - F": -1,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+4.902,
+2.677
+]
+},
+"{\"Q\": 1}": {
+"free - F": -7,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+1.75,
+0.0
+]
+},
+"{\"(0, 0, 2, 0)\": 2}": {
+"free - F": -10,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+9.305,
+7.515
+]
+},
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -16,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+7.997,
+6.418
+]
+}
+}
+},
+{
+"key": "6ABF5A0269D8",
+"list": "91",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -1,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+7.722,
+5.908
+]
+}
+}
+},
+{
+"key": "50",
+"list": "78",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"Q\": 1}": {
+"free - F": -2,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+1.165,
+0.0
+]
+},
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -32,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+5.908,
+2.31
+]
+}
+}
+},
+{
+"key": "15",
+"list": "78",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -3,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+8.001,
+6.458
+]
+},
+"{\"(0, 0, 2, 0)\": 2}": {
+"free - F": -3,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+8.593,
+6.073
+]
+}
+}
+},
+{
+"key": "48",
+"list": "78",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -3,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+6.144,
+2.8
+]
+},
+"{\"d\": 1, \"u\": 1}": {
+"free - F": -12,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+4.39,
+1.649
+]
+}
+}
+},
+{
+"key": "CE416AD415F5",
+"list": "wide2",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -3,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+6.968,
+4.891
+]
+}
+}
+},
+{
+"key": "B8CDD4279DA2",
+"list": "91",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"Q\": 1}": {
+"free - F": -3,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+2.824,
+0.0
+]
+},
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -9,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+6.657,
+3.796
+]
+}
+}
+},
+{
+"key": "1968DD53FF16",
+"list": "wide2",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"d\": 1, \"u\": 1}": {
+"free - F": -3,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+6.904,
+4.963
+]
+},
+"{\"Q\": 1}": {
+"free - F": -6,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+2.14,
+0.0
+]
+}
+}
+},
+{
+"key": "04561542045C",
+"list": "91",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"(0, 0, 2, 0)\": 2}": {
+"free - F": -4,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+10.019,
+8.939
+]
+}
+}
+},
+{
+"key": "E16B8B00F3E2",
+"list": "91",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -4,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+8.001,
+7.018
+]
+}
+}
+},
+{
+"key": "39",
+"list": "78",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -4,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+6.418,
+3.296
+]
+}
+}
+},
+{
+"key": "2AD64AE1B09D",
+"list": "91",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -4,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+6.968,
+4.891
+]
+}
+}
+},
+{
+"key": "8B472DC2E2D0",
+"list": "wide2",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"d\": 1, \"u\": 1}": {
+"free - F": -4,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+4.889,
+0.802
+]
+}
+}
+},
+{
+"key": "69",
+"list": "78",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -5,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+7.243,
+4.961
+]
+}
+}
+},
+{
+"key": "10",
+"list": "78",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -5,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+7.481,
+5.446
+]
+}
+}
+},
+{
+"key": "20",
+"list": "78",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -5,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+6.932,
+4.301
+]
+},
+"{\"(0, 0, 2, 0)\": 2}": {
+"free - F": -17,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+9.671,
+8.226
+]
+}
+}
+},
+{
+"key": "36ABA3070535",
+"list": "91",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"Q\": 1}": {
+"free - F": -5,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+2.458,
+0.0
+]
+},
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -8,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+7.481,
+5.4
+]
+}
+}
+},
+{
+"key": "51",
+"list": "78",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -6,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+8.271,
+6.968
+]
+},
+"{\"d\": 1, \"u\": 1}": {
+"free - F": -9,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+5.99,
+4.853
+]
+},
+"{\"(0, 0, 2, 0)\": 2}": {
+"free - F": -15,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+8.939,
+6.806
+]
+}
+}
+},
+{
+"key": "27",
+"list": "78",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"Q\": 1}": {
+"free - F": -6,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+0.666,
+0.0
+]
+}
+}
+},
+{
+"key": "AE51AB5F1DD7",
+"list": "wide2",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"d\": 1, \"u\": 1}": {
+"free - F": -6,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+7.245,
+5.467
+]
+}
+}
+},
+{
+"key": "47",
+"list": "78",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -6,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+6.657,
+3.796
+]
+},
+"{\"Q\": 1}": {
+"free - F": -21,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+1.017,
+0.0
+]
+}
+}
+},
+{
+"key": "C4FEBEC13A70",
+"list": "91",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"Q\": 1}": {
+"free - F": -7,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+2.824,
+0.0
+]
+}
+}
+},
+{
+"key": "EE9FA312E5A0",
+"list": "91",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -7,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+7.722,
+5.908
+]
+},
+"{\"Q\": 1}": {
+"free - F": -7,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+2.101,
+0.666
+]
+}
+}
+},
+{
+"key": "440EEF657688",
+"list": "wide2",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -8,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+5.008,
+0.52
+]
+}
+}
+},
+{
+"key": "E905E3E2F977",
+"list": "wide2",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"Q\": 1}": {
+"free - F": -9,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+4.492,
+4.281
+]
+}
+}
+},
+{
+"key": "E9E855C128C8",
+"list": "wide2",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -11,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+6.418,
+3.296
+]
+}
+}
+},
+{
+"key": "25",
+"list": "78",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -12,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+8.271,
+7.038
+]
+}
+}
+},
+{
+"key": "43",
+"list": "78",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"d\": 1, \"u\": 1}": {
+"free - F": -12,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+4.902,
+2.677
+]
+}
+}
+},
+{
+"key": "40",
+"list": "78",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -12,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+8.001,
+6.458
+]
+}
+}
+},
+{
+"key": "29",
+"list": "78",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -14,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+7.481,
+5.4
+]
+}
+}
+},
+{
+"key": "24",
+"list": "78",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -15,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+6.732,
+4.953
+]
+}
+}
+},
+{
+"key": "5AFAC9B1DAB2",
+"list": "91",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -15,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+7.206,
+4.896
+]
+}
+}
+},
+{
+"key": "E0CCB5FCF54C",
+"list": "91",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"Q\": 1}": {
+"free - F": -15,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+1.905,
+0.0
+]
+}
+}
+},
+{
+"key": "D6119D648693",
+"list": "91",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"Q\": 1}": {
+"free - F": -16,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+3.567,
+1.004
+]
+}
+}
+},
+{
+"key": "FC476E787E1E",
+"list": "91",
+"stops at": "more F equations than directions",
+"patterns": {
+"{\"d\": 1, \"u\": 1}": {
+"free - F": -20,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+7.428,
+5.99
+]
+},
+"{\"L\": 1, \"e\": 1}": {
+"free - F": -23,
+"D with hidden steps": null,
+"miss above 0.01, 1e-4": [
+8.271,
+6.968
+]
+}
+}
+},
+{
+"key": "52",
+"list": "78",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "75",
+"list": "78",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "77",
+"list": "78",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "2",
+"list": "78",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "8",
+"list": "78",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "12",
+"list": "78",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "33",
+"list": "78",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "38",
+"list": "78",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "61",
+"list": "78",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "72",
+"list": "78",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "73",
+"list": "78",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "008F345CC08C",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "01C01F2198B8",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "022BEBAAA3B9",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "06BCCD4BE41E",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "055D28AF51EB",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "208B85BDF2AB",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "083DA8A8EB09",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "0DC1C6F4ECFD",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "17AE5D6F1D63",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "197476FC657A",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "21B4E1E568F4",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "3FDB77C1B0CC",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "0BE68C5B3269",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "1C2AA0041594",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "25A5D8425BA3",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "3862AF0471C6",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "42CA9A871CA8",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "548CB8DD95D7",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "070B08DE8D92",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "0",
+"list": "78",
+"stops at": "mu always in W",
+"patterns": {}
+},
+{
+"key": "5",
+"list": "78",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "9",
+"list": "78",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "71",
+"list": "78",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "01827CEBF815",
+"list": "91",
+"stops at": "mu always in W",
+"patterns": {}
+},
+{
+"key": "049DE7B8124D",
+"list": "91",
+"stops at": "mu always in W",
+"patterns": {}
+},
+{
+"key": "07470AADEA6B",
+"list": "91",
+"stops at": "mu always in W",
+"patterns": {}
+},
+{
+"key": "07CD733345A9",
+"list": "91",
+"stops at": "mu always in W",
+"patterns": {}
+},
+{
+"key": "08F085ECA121",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "30",
+"list": "78",
+"stops at": "a dangerous operator in W",
+"patterns": {}
+},
+{
+"key": "181AC387A340",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "20DCB85575CD",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "1FF3192440AB",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "32635BF2416E",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "3B31452EEF70",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "6147438E2F92",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "666CD70FC01D",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "6F079D9C93F9",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "28",
+"list": "78",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "64",
+"list": "78",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "66",
+"list": "78",
+"stops at": "mu always in W",
+"patterns": {}
+},
+{
+"key": "FA098D81CCAD",
+"list": "91",
+"stops at": "mu always in W",
+"patterns": {}
+},
+{
+"key": "0240FFC804C7",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "03B29E54C03C",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "0880E7D9C184",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "0FBF317EA785",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "35",
+"list": "78",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "58",
+"list": "78",
+"stops at": "mu always in W",
+"patterns": {}
+},
+{
+"key": "70",
+"list": "78",
+"stops at": "a dangerous operator in W",
+"patterns": {}
+},
+{
+"key": "4BD66A524590",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "53",
+"list": "78",
+"stops at": "mu always in W",
+"patterns": {}
+},
+{
+"key": "06F99C5C7279",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "BA2A6223A60B",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "E19F6D4AF784",
+"list": "91",
+"stops at": "a dangerous operator in W",
+"patterns": {}
+},
+{
+"key": "C1440B41A0A5",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "062EDCF7E9D0",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "19",
+"list": "78",
+"stops at": "a dangerous operator in W",
+"patterns": {}
+},
+{
+"key": "2F04836EE859",
+"list": "91",
+"stops at": "a dangerous operator in W",
+"patterns": {}
+},
+{
+"key": "3C5A46A9C65D",
+"list": "91",
+"stops at": "D = 0 by charges",
+"patterns": {}
+},
+{
+"key": "51F24FDA066A",
+"list": "91",
+"stops at": "a dangerous operator in W",
+"patterns": {}
+},
+{
+"key": "81DCB675AA77",
+"list": "91",
+"stops at": "a dangerous operator in W",
+"patterns": {}
+},
+{
+"key": "59",
+"list": "78",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "673A66BDD724",
+"list": "wide2",
+"stops at": "mu always in W",
+"patterns": {}
+},
+{
+"key": "46",
+"list": "78",
+"stops at": "a dangerous operator in W",
+"patterns": {}
+},
+{
+"key": "6A896865A8A4",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "E4E3A63AB7D7",
+"list": "wide2",
+"stops at": "a dangerous operator in W",
+"patterns": {}
+},
+{
+"key": "F89ABDCFE53A",
+"list": "wide2",
+"stops at": "a dangerous operator in W",
+"patterns": {}
+},
+{
+"key": "A91EA2A4D4BF",
+"list": "wide2",
+"stops at": "mu always in W",
+"patterns": {}
+},
+{
+"key": "2E482585A07C",
+"list": "wide2",
+"stops at": "a dangerous operator in W",
+"patterns": {}
+},
+{
+"key": "42B8DFA1DB0A",
+"list": "wide2",
+"stops at": "D = 0 by charges",
+"patterns": {}
+},
+{
+"key": "0E4A9E438578",
+"list": "wide2",
+"stops at": "a dangerous operator in W",
+"patterns": {}
+},
+{
+"key": "65",
+"list": "78",
+"stops at": "a dangerous operator in W",
+"patterns": {}
+},
+{
+"key": "0D0A9B9832EE",
+"list": "91",
+"stops at": "a dangerous operator in W",
+"patterns": {}
+},
+{
+"key": "39A9245C8AE0",
+"list": "91",
+"stops at": "a dangerous operator in W",
+"patterns": {}
+},
+{
+"key": "1DA63C5D8ADB",
+"list": "91",
+"stops at": "mu always in W",
+"patterns": {}
+},
+{
+"key": "31542E735689",
+"list": "wide2",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "45F527E1F454",
+"list": "wide2",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "5408EEF5DD3F",
+"list": "wide2",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "3BF612C376F8",
+"list": "wide2",
+"stops at": "a dangerous operator in W",
+"patterns": {}
+},
+{
+"key": "583A7F6F4015",
+"list": "wide2",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "46D61710B09B",
+"list": "wide2",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "162CB484F598",
+"list": "wide2",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "7F5B675CA9CA",
+"list": "91",
+"stops at": "a dangerous operator in W",
+"patterns": {}
+},
+{
+"key": "55",
+"list": "78",
+"stops at": "a dangerous operator in W",
+"patterns": {}
+},
+{
+"key": "DAF7ECC5F30D",
+"list": "wide2",
+"stops at": "a dangerous operator in W",
+"patterns": {}
+},
+{
+"key": "D512B7B10AAA",
+"list": "wide2",
+"stops at": "D = 0 by charges",
+"patterns": {}
+},
+{
+"key": "3992037C8851",
+"list": "wide2",
+"stops at": "a dangerous operator in W",
+"patterns": {}
+},
+{
+"key": "ADE85C047396",
+"list": "91",
+"stops at": "a dangerous operator in W",
+"patterns": {}
+},
+{
+"key": "084AC6AD0DAC",
+"list": "wide2",
+"stops at": "a dangerous operator in W",
+"patterns": {}
+},
+{
+"key": "20C9CC39830A",
+"list": "wide2",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "36CA92D9BF47",
+"list": "91",
+"stops at": "mu always in W",
+"patterns": {}
+},
+{
+"key": "9DAE2598541C",
+"list": "wide2",
+"stops at": "mu always in W",
+"patterns": {}
+},
+{
+"key": "67ABDB0E3686",
+"list": "wide2",
+"stops at": "mu always in W",
+"patterns": {}
+},
+{
+"key": "5795984B7C04",
+"list": "wide2",
+"stops at": "a dangerous operator in W",
+"patterns": {}
+},
+{
+"key": "220205717995",
+"list": "wide2",
+"stops at": "a dangerous operator in W",
+"patterns": {}
+},
+{
+"key": "3CE80B4E02CA",
+"list": "wide2",
+"stops at": "mu always in W",
+"patterns": {}
+},
+{
+"key": "083F6AF6960C",
+"list": "wide2",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "25B5D2621F18",
+"list": "wide2",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "292168F02B02",
+"list": "wide2",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "CAE4CEBD2AE1",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "EC352113BEC2",
+"list": "wide2",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "D1275E86375F",
+"list": "wide2",
+"stops at": "a dangerous operator in W",
+"patterns": {}
+},
+{
+"key": "D89AD90EF9A6",
+"list": "wide2",
+"stops at": "a dangerous operator in W",
+"patterns": {}
+},
+{
+"key": "A3A0047BA838",
+"list": "wide2",
+"stops at": "mu always in W",
+"patterns": {}
+},
+{
+"key": "4EB7EC91AF36",
+"list": "91",
+"stops at": "a dangerous operator in W",
+"patterns": {}
+},
+{
+"key": "5FFD60EB0115",
+"list": "wide2",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "56",
+"list": "78",
+"stops at": "a dangerous operator in W",
+"patterns": {}
+},
+{
+"key": "F496932F3E68",
+"list": "wide2",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "0F40EF42D72E",
+"list": "wide2",
+"stops at": "a dangerous operator in W",
+"patterns": {}
+},
+{
+"key": "409327232926",
+"list": "wide2",
+"stops at": "a dangerous operator in W",
+"patterns": {}
+},
+{
+"key": "A5593F224003",
+"list": "wide2",
+"stops at": "a dangerous operator in W",
+"patterns": {}
+},
+{
+"key": "B3D039000BBB",
+"list": "wide2",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "3F54F075AE7B",
+"list": "wide2",
+"stops at": "D = 0 by charges",
+"patterns": {}
+},
+{
+"key": "28873897220C",
+"list": "wide2",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "B565D9970A05",
+"list": "91",
+"stops at": "mu always in W",
+"patterns": {}
+},
+{
+"key": "B47E8F2CB63C",
+"list": "91",
+"stops at": "D = 0 by charges",
+"patterns": {}
+},
+{
+"key": "BBEB0E7736AC",
+"list": "wide2",
+"stops at": "mu always in W",
+"patterns": {}
+},
+{
+"key": "0EF54B38C4FD",
+"list": "wide2",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "F73D172E8E3C",
+"list": "wide2",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "BA989B046878",
+"list": "91",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "CD8125E30E51",
+"list": "wide2",
+"stops at": "mu always in W",
+"patterns": {}
+},
+{
+"key": "5455953A758A",
+"list": "wide2",
+"stops at": "a dangerous operator in W",
+"patterns": {}
+},
+{
+"key": "E7640B694C90",
+"list": "wide2",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+},
+{
+"key": "FB6C0481D80E",
+"list": "wide2",
+"stops at": "no class solution with two pairs from K",
+"patterns": {}
+}
+]
+}

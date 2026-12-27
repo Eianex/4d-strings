@@ -4219,3 +4219,66 @@ def test_r8400_r8573_stored_data_of_integration_29(capsys):
     assert "R8564" in (root / "origin-8.md").read_text(encoding="utf8")
     assert "R8402" in (root / "m13.md").read_text(encoding="utf8")
     capsys.readouterr()
+
+
+def test_r8440_r8634_stored_data_of_integration_30(capsys):
+    """A pair with mass from K, M15 against experiment, and the sets of type GH1."""
+    from pathlib import Path
+
+    _program()
+    import m15_physics_test
+    import relations3_test
+
+    # the classes, the table of 205 contents and the 34 that pass by charges
+    relations3_test.test_slopes_and_classes()
+    relations3_test.test_symmetry_unseen_by_the_standard_model()
+    relations3_test.test_table()
+    rows = [r for r in _stored("relations3_table")["rows"] if r["stops at"] == "passes"]
+    patterns = Counter(p for r in rows for p in r["patterns"])
+    assert len(rows) == 34 and sorted(patterns.values()) == [5, 21, 26]
+    # the zero of M15 is one of a W cut at degree 12: 17 of its 28 F equations come later
+    draws = _stored("relations3_zero3d")["draws"]
+    assert [round(d["then"][-1]["largest"], 2) for d in draws] == [0.32, 0.32, 0.44]
+    assert {(d["then"][-1]["degree"], d["then"][-1]["equations"]) for d in draws} == {(12, 11)}
+    light = _stored("m15_physics_light")
+    for p in light["points"]:
+        degrees = [x[0] for k, v in p.items() if k.startswith("F equations") for x in v]
+        assert len(degrees) == 28 and sum(n > 12 for n in degrees) == 17
+        assert min(n for n in degrees if n > 12) in (13, 15)
+    # 19 of the 34 keep the light spectrum; the pair decays; five dangerous d pairs
+    m15_physics_test.test_point()
+    m15_physics_test.test_operators()
+    m15_physics_test.test_contents()
+    m15_physics_test.test_floor()
+    sixth = _stored("m15_physics_sixth")
+    life = [min(v for k, v in p["median years"].items() if "nu K" in k) for p in sixth["points"]]
+    assert len(life) == 7 and sum(x < 5.9e33 / 35 for x in life) == 6 and 3e33 < life[2] < 5.9e33
+    floor = {r["key"]: r for r in _stored("m15_physics_floor")["contents of pattern {Q}"]}
+    at = {k: v[next(x for x in v if x.startswith("at 10 TeV"))][2][0] for k, v in floor.items()}
+    assert len(floor) == 15 and {k for k, v in at.items() if v == 0} == {
+        "B5D572C08D8E", "A2875013B181", "DC325ED092F7"}  # fmt: skip
+    dangerous = {k: v["dangerous d pairs"] for k, v in floor.items()}
+    few = [dangerous[k] for k in ("B5D572C08D8E", "A2875013B181", "3D9BBDB6B447")]
+    assert few == [2, 3, 5]
+
+    # T3: one R symmetry of order 3 in the 14 sets; two of order 3 are closed
+    rules, two = _stored("t3_gh1_rules"), _stored("t3_gh1_two")
+    assert rules["values on W"]["order 2"] == [0]
+    found = [(s["order 2"], s["order 3 with W charged"]) for s in rules["sets"]]
+    assert found == [(1, 1)] * 14
+    count = rules["patterns"]
+    assert not [k for k in count if k.startswith("Z3R, no extra u d e, no udd")]
+    lifts = two["patterns with a lift that joins f, t, D"]
+    good = [s for x in lifts for s in x["and with D = 0"]]
+    assert (two["patterns"], len(lifts), len(good)) == (592, 12, 16)
+    assert all(None not in x["closed by F"] for x in lifts)
+    stored = _stored("t3_gh1_stored")["counts"]
+    assert (stored["and no u d d in W"], stored["neither u d d nor Q d L"]) == (239, 0)
+    points = _stored("t3_gh1_points")
+    ranks = {k: (points[k]["rank"], points[k]["need"]) for k in ("GU1", "GW1", "GX1")}
+    assert ranks == {"GU1": (12, 16), "GW1": (8, 16), "GX1": (10, 16)}
+    # the corrected reports say so
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/reports"
+    assert "R8621" in (root / "relations-3.md").read_text(encoding="utf8")
+    assert "R8441" in (root / "relations-2.md").read_text(encoding="utf8")
+    capsys.readouterr()

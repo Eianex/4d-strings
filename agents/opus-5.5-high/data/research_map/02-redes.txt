@@ -274,9 +274,21 @@ Encender un campo más reduce la interacción peligrosa sin quitarla del todo. L
 Apartados: ninguno junta el top y el bottom directos en la misma familia, el equilibrio y un protón sin vías directas.
 De los 129 que pasan por reglas, 18 pierden el equilibrio, 48 dejan el bottom en cero, 18 lo salvan solo con una igualdad puesta a mano y 45 tienen el top y el bottom en parejas distintas. Es la lista de lo que se había buscado antes, no todo T3.
 
-@t3gh1|t3criba|vacuum|O|C|GH1 de T3: sin quarks ni electrones de más, pero sin cerrar|71 campos; 23 condiciones firmes de 34; 14 conjuntos parecidos|27 dic|agents/opus-5.5-high/reports/t3-screen.md; R8367
-Abierto: es el punto más limpio de T3, pero no es un equilibrio probado y el protón pide compañeros por encima de 1,5·10¹³ GeV.
-Solo se ha resuelto con términos de hasta siete campos, y con números supuestos desde cuatro. No le sobra ninguna pareja de tipo up, down ni electrón. El bottom sale casi sin masa y las fuerzas fallan por 2,2 en el mejor caso (límite 0,5). Falta saber si una simetría puede quitar una de las vías del protón en los 14 conjuntos parecidos; se decide con números enteros.
+@t3gh1|t3criba|vacuum|A|C|GH1 de T3: sin quarks ni electrones de más, pero sin cerrar|71 campos; 23 condiciones firmes de 34; 14 conjuntos parecidos|27 dic|agents/opus-5.5-high/reports/t3-screen.md; R8367; agents/opus-5.5-high/reports/t3-gh1.md; R8521; R8523
+Apartado: es el punto más limpio de T3, pero ninguna simetría sencilla le quita la vía del protón, que pide compañeros por encima de 1,5·10¹³ GeV. Tampoco es un equilibrio probado.
+Solo se ha resuelto con términos de hasta siete campos, y con números supuestos desde cuatro. No le sobra ninguna pareja de tipo up, down ni electrón. El bottom sale casi sin masa y las fuerzas fallan por 2,2 en el mejor caso (límite 0,5). En los 14 conjuntos parecidos se ha comprobado con números enteros que ninguna simetría de orden 2 o 3 cierra esa vía.
+
+@t3gh1sim|t3gh1|condition|X|D|Una simetría que cierre la vía del protón en los 14 conjuntos de GH1|órdenes 2 y 3, todas|27 dic|agents/opus-5.5-high/reports/t3-gh1.md; R8520-R8523
+Descartada: a los 14 conjuntos solo les queda una simetría de orden 3, y permite las dos interacciones que juntas rompen el protón.
+Apagar uno cualquiera de los campos no crea otra simetría. Es exacto a partir de las cargas de T3. No cubre ceros accidentales ni cancelaciones entre números.
+
+@t3dos3|t3criba|condition|A|M|T3 con dos simetrías de orden 3|592 patrones; 16 conjuntos finalistas; ninguno|27 dic|agents/opus-5.5-high/reports/t3-gh1.md; R8524; R8533-R8535
+Apartada: cerraría la vía del protón del todo, pero una ecuación de tres campos apaga algo necesario en los 16 finalistas.
+Es exacto salvo un hueco: que un factor de esa ecuación se anule cuando un plano interno es grande. A este orden no se puede decidir.
+
+@t3tresdos|t3criba|class|O|C|T3 con una simetría de orden 3 y otra de orden 2|256 patrones; 239 conjuntos guardados; 32 resueltos|27 dic|agents/opus-5.5-high/reports/t3-gh1.md; R8524-R8532
+Abierto: la simetría existe, lejos de GH1, pero ninguno de los ocho puntos con interacciones calculadas sirve.
+Con un neutrino encendido, las masas de la ruptura de la supersimetría devuelven la vía del protón. Con dos, queda cerrada, pero sobra una pareja de quarks d demasiado ligera. En el mejor caso los compañeros tendrían que pesar más de 3,6·10¹¹ GeV y las fuerzas fallan por más de 4. Ninguno es un equilibrio probado. Falta recorrer todas las combinaciones del grupo oculto.
 
 @t3gbge|t3criba|vacuum|A|C|GB1 y GE1 de T3: el protón o el bottom, no los dos|64 y 55 campos; 23 de 33 y 13 de 28 condiciones firmes|27 dic|agents/opus-5.5-high/reports/t3-screen.md; R8365
 Apartados: esquivan la regla del bottom, pero la masa que salva al protón deja al bottom casi sin la suya. No son equilibrios probados.

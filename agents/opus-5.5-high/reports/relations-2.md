@@ -94,7 +94,7 @@ Tres familias con masa desde W, parejas extra con masa desde W, un axión univer
 
 * Con la d ligera, sus propios acoplos tampoco dan desintegración: los dos que harían falta no caben juntos.
 * μ y la pareja d quedarían a la vez a la escala de la rotura de supersimetría. Es la misma d que ayuda a las fuerzas en R1.
-* En A₂³ el grupo de etiquetas no tiene elementos de orden 9, así que esa solución con cargas iguales no cabe ahí. Hace falta un orbifold con planos de orden 9 o con cargas U(1) que los den. Es una pista, no un modelo.
+* En A₂³ el grupo de etiquetas no tiene elementos de orden 9, así que esa solución con cargas iguales no cabe ahí. Hace falta un orbifold con planos de orden 9 o con cargas U(1) que los den. Es una pista, no un modelo. *Corrección (integración 30, R8441): sí hay elementos de orden 9 en A₂³, pero solo con tres o cuatro parejas de K (contenidos 15, 20 y 51); con dos o menos, esta solución no aparece.*
 
 **Lo que queda abierto aunque el teorema se cumpla.** El teorema habla de operadores escritos con los estados ligeros. Siguen vivas estas vías:
 

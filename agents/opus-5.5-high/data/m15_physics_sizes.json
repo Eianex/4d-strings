@@ -1,0 +1,6564 @@
+{
+"key": "3D9BBDB6B447",
+"points": [
+{
+"point": "zero 1",
+"x": 1.35,
+"m_S": 3000.0,
+"degree of X L d, least": 17,
+"rows": [
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+7.4e-08,
+4.3e-10,
+1.3e-08
+],
+"X Q Q Hd: largest, u d, u s": [
+0.19,
+6e-07,
+5.8e-07
+],
+"Xb u d Hu: largest, u d, u s": [
+1.8e-05,
+1.6e-07,
+8.3e-07
+],
+"amplitude K, pi": [
+2.6e-38,
+8.3e-40
+],
+"years, p to nu K, nu pi": [
+6.4e+47,
+6.2e+50
+],
+"life of the scalar X, s": 1.9e-12,
+"K: udd largest, uds; QdL largest, first two families": [
+0.0054,
+0.00081,
+0.013,
+0.013
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.5e-18,
+2.4e-17,
+3.7e-35
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+2.9e-08,
+5.4e-10,
+7.8e-09
+],
+"X Q Q Hd: largest, u d, u s": [
+0.25,
+6.2e-07,
+3.5e-06
+],
+"Xb u d Hu: largest, u d, u s": [
+1.9e-05,
+5.3e-08,
+7.6e-07
+],
+"amplitude K, pi": [
+5e-39,
+3.5e-40
+],
+"years, p to nu K, nu pi": [
+1.7e+49,
+3.5e+51
+],
+"life of the scalar X, s": 1.2e-11,
+"K: udd largest, uds; QdL largest, first two families": [
+0.01,
+0.00043,
+0.0091,
+0.0029
+],
+"lambda'' uds, lambda' first two, product, from K": [
+7.9e-19,
+5.3e-18,
+4.2e-36
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+4.3e-08,
+6.9e-10,
+1.7e-09
+],
+"X Q Q Hd: largest, u d, u s": [
+0.22,
+2.7e-06,
+6.5e-06
+],
+"Xb u d Hu: largest, u d, u s": [
+2e-05,
+6.9e-08,
+1.9e-07
+],
+"amplitude K, pi": [
+1.6e-39,
+5.8e-40
+],
+"years, p to nu K, nu pi": [
+1.7e+50,
+1.3e+51
+],
+"life of the scalar X, s": 5.9e-12,
+"K: udd largest, uds; QdL largest, first two families": [
+0.0054,
+0.00071,
+0.01,
+0.004
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.3e-18,
+7.4e-18,
+9.8e-36
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+5.3e-08,
+7.5e-10,
+9.6e-09
+],
+"X Q Q Hd: largest, u d, u s": [
+0.17,
+6.3e-07,
+3.3e-06
+],
+"Xb u d Hu: largest, u d, u s": [
+2.2e-05,
+2.6e-07,
+1e-06
+],
+"amplitude K, pi": [
+3e-38,
+2.3e-39
+],
+"years, p to nu K, nu pi": [
+4.7e+47,
+7.8e+49
+],
+"life of the scalar X, s": 3.8e-12,
+"K: udd largest, uds; QdL largest, first two families": [
+0.014,
+0.0041,
+0.015,
+0.008
+],
+"lambda'' uds, lambda' first two, product, from K": [
+7.6e-18,
+1.5e-17,
+1.1e-34
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+4.8e-08,
+6.6e-10,
+1e-08
+],
+"X Q Q Hd: largest, u d, u s": [
+0.33,
+3.2e-06,
+1.1e-05
+],
+"Xb u d Hu: largest, u d, u s": [
+1e-05,
+1.1e-07,
+1.8e-07
+],
+"amplitude K, pi": [
+1.3e-38,
+8.5e-40
+],
+"years, p to nu K, nu pi": [
+2.4e+48,
+5.9e+50
+],
+"life of the scalar X, s": 4.5e-12,
+"K: udd largest, uds; QdL largest, first two families": [
+0.016,
+0.0041,
+0.011,
+0.011
+],
+"lambda'' uds, lambda' first two, product, from K": [
+7.7e-18,
+2e-17,
+1.5e-34
+]
+},
+{
+"tan beta": 35.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+2.4e-08,
+1.3e-09,
+3.5e-09
+],
+"X Q Q Hd: largest, u d, u s": [
+0.28,
+1.7e-06,
+2.7e-06
+],
+"Xb u d Hu: largest, u d, u s": [
+1.3e-05,
+1.1e-07,
+1.4e-06
+],
+"amplitude K, pi": [
+2.3e-38,
+1.8e-39
+],
+"years, p to nu K, nu pi": [
+8.3e+47,
+1.4e+50
+],
+"life of the scalar X, s": 1.8e-11,
+"K: udd largest, uds; QdL largest, first two families": [
+0.0056,
+0.00049,
+0.02,
+0.02
+],
+"lambda'' uds, lambda' first two, product, from K": [
+9.1e-19,
+3.7e-17,
+3.3e-35
+]
+},
+{
+"tan beta": 41.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+3.3e-08,
+1.2e-09,
+7.8e-09
+],
+"X Q Q Hd: largest, u d, u s": [
+0.2,
+1.6e-06,
+7.8e-07
+],
+"Xb u d Hu: largest, u d, u s": [
+1.8e-05,
+7.8e-08,
+6.8e-07
+],
+"amplitude K, pi": [
+9.7e-39,
+1.1e-39
+],
+"years, p to nu K, nu pi": [
+4.6e+48,
+3.4e+50
+],
+"life of the scalar X, s": 9.5e-12,
+"K: udd largest, uds; QdL largest, first two families": [
+0.0057,
+0.0006,
+0.0097,
+0.0053
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.1e-18,
+9.8e-18,
+1.1e-35
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+3e-08,
+5.6e-10,
+8.8e-09
+],
+"X Q Q Hd: largest, u d, u s": [
+0.073,
+1e-06,
+4.1e-06
+],
+"Xb u d Hu: largest, u d, u s": [
+1.2e-05,
+1e-07,
+6.2e-07
+],
+"amplitude K, pi": [
+1.1e-38,
+6.8e-40
+],
+"years, p to nu K, nu pi": [
+3.8e+48,
+9.1e+50
+],
+"life of the scalar X, s": 1.1e-11,
+"K: udd largest, uds; QdL largest, first two families": [
+0.0062,
+0.0031,
+0.0083,
+0.0026
+],
+"lambda'' uds, lambda' first two, product, from K": [
+5.7e-18,
+4.9e-18,
+2.8e-35
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+5.5e-08,
+2.2e-10,
+8.4e-09
+],
+"X Q Q Hd: largest, u d, u s": [
+0.13,
+7.9e-07,
+1e-06
+],
+"Xb u d Hu: largest, u d, u s": [
+1.5e-05,
+2.1e-08,
+4.6e-07
+],
+"amplitude K, pi": [
+2.2e-39,
+5.7e-41
+],
+"years, p to nu K, nu pi": [
+9.2e+49,
+1.3e+53
+],
+"life of the scalar X, s": 3.6e-12,
+"K: udd largest, uds; QdL largest, first two families": [
+0.012,
+0.00032,
+0.012,
+0.012
+],
+"lambda'' uds, lambda' first two, product, from K": [
+6.1e-19,
+2.2e-17,
+1.3e-35
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+2.4e-08,
+4.5e-10,
+9.6e-09
+],
+"X Q Q Hd: largest, u d, u s": [
+0.18,
+8.6e-08,
+1.8e-06
+],
+"Xb u d Hu: largest, u d, u s": [
+1.8e-05,
+1e-07,
+1.1e-06
+],
+"amplitude K, pi": [
+1.2e-38,
+5.6e-40
+],
+"years, p to nu K, nu pi": [
+3e+48,
+1.4e+51
+],
+"life of the scalar X, s": 1.7e-11,
+"K: udd largest, uds; QdL largest, first two families": [
+0.016,
+0.006,
+0.016,
+0.016
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.1e-17,
+2.9e-17,
+3.3e-34
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+3.9e-08,
+4.2e-10,
+4.2e-09
+],
+"X Q Q Hd: largest, u d, u s": [
+0.066,
+2.7e-07,
+2e-07
+],
+"Xb u d Hu: largest, u d, u s": [
+1.9e-05,
+4.4e-08,
+1e-07
+],
+"amplitude K, pi": [
+2.2e-39,
+2.2e-40
+],
+"years, p to nu K, nu pi": [
+8.7e+49,
+8.7e+51
+],
+"life of the scalar X, s": 7.3e-12,
+"K: udd largest, uds; QdL largest, first two families": [
+0.0069,
+0.0019,
+0.015,
+0.015
+],
+"lambda'' uds, lambda' first two, product, from K": [
+3.5e-18,
+2.8e-17,
+9.8e-35
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+3.3e-08,
+9.4e-11,
+7.4e-09
+],
+"X Q Q Hd: largest, u d, u s": [
+0.27,
+2.5e-07,
+6.8e-06
+],
+"Xb u d Hu: largest, u d, u s": [
+1.6e-05,
+1.8e-08,
+9.8e-07
+],
+"amplitude K, pi": [
+1.6e-39,
+2e-41
+],
+"years, p to nu K, nu pi": [
+1.8e+50,
+1.1e+54
+],
+"life of the scalar X, s": 9.7e-12,
+"K: udd largest, uds; QdL largest, first two families": [
+0.004,
+0.00071,
+0.016,
+0.016
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.3e-18,
+2.9e-17,
+3.9e-35
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+4e-08,
+1.2e-09,
+1.1e-08
+],
+"X Q Q Hd: largest, u d, u s": [
+0.055,
+1.8e-07,
+4e-07
+],
+"Xb u d Hu: largest, u d, u s": [
+2.3e-05,
+7.6e-08,
+1e-06
+],
+"amplitude K, pi": [
+1.6e-38,
+1.1e-39
+],
+"years, p to nu K, nu pi": [
+1.8e+48,
+3.3e+50
+],
+"life of the scalar X, s": 6.4e-12,
+"K: udd largest, uds; QdL largest, first two families": [
+0.012,
+0.0024,
+0.0099,
+0.0042
+],
+"lambda'' uds, lambda' first two, product, from K": [
+4.4e-18,
+7.8e-18,
+3.5e-35
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+4.7e-08,
+3.8e-10,
+8.4e-09
+],
+"X Q Q Hd: largest, u d, u s": [
+0.19,
+2.6e-07,
+2.2e-06
+],
+"Xb u d Hu: largest, u d, u s": [
+1.3e-05,
+1.8e-07,
+2.3e-06
+],
+"amplitude K, pi": [
+1.9e-38,
+8.3e-40
+],
+"years, p to nu K, nu pi": [
+1.2e+48,
+6.2e+50
+],
+"life of the scalar X, s": 4.8e-12,
+"K: udd largest, uds; QdL largest, first two families": [
+0.022,
+0.00086,
+0.014,
+0.0024
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.6e-18,
+4.4e-18,
+7e-36
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+4.7e-09,
+2.6e-10,
+2e-09
+],
+"X Q Q Hd: largest, u d, u s": [
+0.067,
+2.5e-07,
+6.3e-06
+],
+"Xb u d Hu: largest, u d, u s": [
+1.4e-05,
+3e-08,
+3.6e-07
+],
+"amplitude K, pi": [
+1.1e-39,
+9.1e-41
+],
+"years, p to nu K, nu pi": [
+3.6e+50,
+5.2e+52
+],
+"life of the scalar X, s": 4.2e-10,
+"K: udd largest, uds; QdL largest, first two families": [
+0.0052,
+0.0013,
+0.014,
+0.014
+],
+"lambda'' uds, lambda' first two, product, from K": [
+2.3e-18,
+2.6e-17,
+6e-35
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+2.1e-08,
+4.7e-10,
+3.5e-09
+],
+"X Q Q Hd: largest, u d, u s": [
+0.2,
+6.9e-07,
+2e-06
+],
+"Xb u d Hu: largest, u d, u s": [
+1.9e-05,
+4.9e-08,
+1.4e-07
+],
+"amplitude K, pi": [
+2e-39,
+2.8e-40
+],
+"years, p to nu K, nu pi": [
+1e+50,
+5.6e+51
+],
+"life of the scalar X, s": 2.5e-11,
+"K: udd largest, uds; QdL largest, first two families": [
+0.0086,
+0.0011,
+0.014,
+0.014
+],
+"lambda'' uds, lambda' first two, product, from K": [
+2e-18,
+2.6e-17,
+5e-35
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+1.8e-08,
+4.3e-09,
+1.5e-09
+],
+"X Q Q Hd: largest, u d, u s": [
+0.086,
+5.1e-06,
+2.3e-06
+],
+"Xb u d Hu: largest, u d, u s": [
+2.3e-05,
+5.5e-07,
+2.2e-07
+],
+"amplitude K, pi": [
+1.2e-38,
+2.8e-38
+],
+"years, p to nu K, nu pi": [
+3.2e+48,
+5.3e+47
+],
+"life of the scalar X, s": 3.4e-11,
+"K: udd largest, uds; QdL largest, first two families": [
+0.0062,
+0.00055,
+0.014,
+0.014
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1e-18,
+2.7e-17,
+2.7e-35
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+2.9e-08,
+1.8e-09,
+4.3e-09
+],
+"X Q Q Hd: largest, u d, u s": [
+0.14,
+2.9e-07,
+1.7e-06
+],
+"Xb u d Hu: largest, u d, u s": [
+1.6e-05,
+2.5e-07,
+3.4e-07
+],
+"amplitude K, pi": [
+1.3e-38,
+5.4e-39
+],
+"years, p to nu K, nu pi": [
+2.7e+48,
+1.5e+49
+],
+"life of the scalar X, s": 1.3e-11,
+"K: udd largest, uds; QdL largest, first two families": [
+0.016,
+0.0031,
+0.0079,
+0.0024
+],
+"lambda'' uds, lambda' first two, product, from K": [
+5.7e-18,
+4.4e-18,
+2.5e-35
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+1.7e-08,
+3.1e-10,
+3.7e-09
+],
+"X Q Q Hd: largest, u d, u s": [
+0.011,
+2.4e-07,
+5e-07
+],
+"Xb u d Hu: largest, u d, u s": [
+1.6e-05,
+1.5e-07,
+7.2e-07
+],
+"amplitude K, pi": [
+6.9e-39,
+5.8e-40
+],
+"years, p to nu K, nu pi": [
+8.9e+48,
+1.3e+51
+],
+"life of the scalar X, s": 3.8e-11,
+"K: udd largest, uds; QdL largest, first two families": [
+0.0068,
+0.0011,
+0.015,
+0.015
+],
+"lambda'' uds, lambda' first two, product, from K": [
+2e-18,
+2.8e-17,
+5.6e-35
+]
+},
+{
+"tan beta": 59.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+5.2e-08,
+6.8e-10,
+1e-08
+],
+"X Q Q Hd: largest, u d, u s": [
+0.16,
+1.5e-06,
+2.5e-06
+],
+"Xb u d Hu: largest, u d, u s": [
+1.8e-05,
+1.5e-07,
+1.5e-06
+],
+"amplitude K, pi": [
+1.8e-38,
+1.2e-39
+],
+"years, p to nu K, nu pi": [
+1.4e+48,
+3e+50
+],
+"life of the scalar X, s": 3.9e-12,
+"K: udd largest, uds; QdL largest, first two families": [
+0.023,
+0.004,
+0.0086,
+0.0064
+],
+"lambda'' uds, lambda' first two, product, from K": [
+7.5e-18,
+1.2e-17,
+8.9e-35
+]
+}
+],
+"tan beta": {
+"median": [
+60.0
+],
+"least": [
+35.0
+],
+"most": [
+60.0
+]
+},
+"string scale": {
+"median": [
+1.6e+18
+],
+"least": [
+1.6e+18
+],
+"most": [
+1.6e+18
+]
+},
+"X L d: largest, for d, for s": {
+"median": [
+3.3e-08,
+5.5e-10,
+7.8e-09
+],
+"least": [
+4.7e-09,
+9.4e-11,
+1.5e-09
+],
+"most": [
+7.4e-08,
+4.3e-09,
+1.3e-08
+]
+},
+"X Q Q Hd: largest, u d, u s": {
+"median": [
+0.17,
+6.2e-07,
+2.3e-06
+],
+"least": [
+0.011,
+8.6e-08,
+2e-07
+],
+"most": [
+0.33,
+5.1e-06,
+1.1e-05
+]
+},
+"Xb u d Hu: largest, u d, u s": {
+"median": [
+1.8e-05,
+1e-07,
+7e-07
+],
+"least": [
+1e-05,
+1.8e-08,
+1e-07
+],
+"most": [
+2.3e-05,
+5.5e-07,
+2.3e-06
+]
+},
+"amplitude K, pi": {
+"median": [
+1.2e-38,
+7.5e-40
+],
+"least": [
+1.1e-39,
+2e-41
+],
+"most": [
+3e-38,
+2.8e-38
+]
+},
+"years, p to nu K, nu pi": {
+"median": [
+3.5e+48,
+7.7e+50
+],
+"least": [
+4.7e+47,
+5.3e+47
+],
+"most": [
+3.6e+50,
+1.1e+54
+]
+},
+"life of the scalar X, s": {
+"median": [
+9.6e-12
+],
+"least": [
+1.9e-12
+],
+"most": [
+4.2e-10
+]
+},
+"K: udd largest, uds; QdL largest, first two families": {
+"median": [
+0.0077,
+0.0011,
+0.013,
+0.011
+],
+"least": [
+0.004,
+0.00032,
+0.0079,
+0.0024
+],
+"most": [
+0.023,
+0.006,
+0.02,
+0.02
+]
+},
+"lambda'' uds, lambda' first two, product, from K": {
+"median": [
+2e-18,
+2.1e-17,
+3.6e-35
+],
+"least": [
+6.1e-19,
+4.4e-18,
+4.2e-36
+],
+"most": [
+1.1e-17,
+3.7e-17,
+3.3e-34
+]
+}
+},
+{
+"point": "zero 2",
+"x": 1.4,
+"m_S": 3000.0,
+"degree of X L d, least": 17,
+"rows": [
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+7.5e-08,
+4.5e-10,
+1.3e-08
+],
+"X Q Q Hd: largest, u d, u s": [
+0.19,
+4.9e-07,
+5.8e-07
+],
+"Xb u d Hu: largest, u d, u s": [
+1.9e-05,
+1.2e-07,
+9.4e-07
+],
+"amplitude K, pi": [
+1.9e-38,
+6.7e-40
+],
+"years, p to nu K, nu pi": [
+1.1e+48,
+9.7e+50
+],
+"life of the scalar X, s": 1.9e-12,
+"K: udd largest, uds; QdL largest, first two families": [
+0.0053,
+0.00072,
+0.014,
+0.014
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.4e-18,
+2.7e-17,
+3.6e-35
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+3e-08,
+5.5e-10,
+7.6e-09
+],
+"X Q Q Hd: largest, u d, u s": [
+0.26,
+4.9e-07,
+3.2e-06
+],
+"Xb u d Hu: largest, u d, u s": [
+2.1e-05,
+4.7e-08,
+8e-07
+],
+"amplitude K, pi": [
+5.4e-39,
+3.1e-40
+],
+"years, p to nu K, nu pi": [
+1.5e+49,
+4.3e+51
+],
+"life of the scalar X, s": 1.1e-11,
+"K: udd largest, uds; QdL largest, first two families": [
+0.01,
+0.00038,
+0.0098,
+0.0037
+],
+"lambda'' uds, lambda' first two, product, from K": [
+7.2e-19,
+7.1e-18,
+5.1e-36
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+4.3e-08,
+7.4e-10,
+1.7e-09
+],
+"X Q Q Hd: largest, u d, u s": [
+0.22,
+2.2e-06,
+6.3e-06
+],
+"Xb u d Hu: largest, u d, u s": [
+2.1e-05,
+5.7e-08,
+2.1e-07
+],
+"amplitude K, pi": [
+1.9e-39,
+5.2e-40
+],
+"years, p to nu K, nu pi": [
+1.2e+50,
+1.6e+51
+],
+"life of the scalar X, s": 5.9e-12,
+"K: udd largest, uds; QdL largest, first two families": [
+0.0051,
+0.00067,
+0.01,
+0.0048
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.3e-18,
+9.2e-18,
+1.2e-35
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+5.5e-08,
+7.6e-10,
+9.5e-09
+],
+"X Q Q Hd: largest, u d, u s": [
+0.17,
+4.9e-07,
+3.1e-06
+],
+"Xb u d Hu: largest, u d, u s": [
+2.4e-05,
+2.2e-07,
+1.1e-06
+],
+"amplitude K, pi": [
+2.6e-38,
+2.1e-39
+],
+"years, p to nu K, nu pi": [
+6.5e+47,
+1e+50
+],
+"life of the scalar X, s": 3.5e-12,
+"K: udd largest, uds; QdL largest, first two families": [
+0.014,
+0.0037,
+0.017,
+0.0091
+],
+"lambda'' uds, lambda' first two, product, from K": [
+7.1e-18,
+1.7e-17,
+1.2e-34
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+5e-08,
+6.9e-10,
+1e-08
+],
+"X Q Q Hd: largest, u d, u s": [
+0.33,
+2.5e-06,
+1e-05
+],
+"Xb u d Hu: largest, u d, u s": [
+1.1e-05,
+9.2e-08,
+1.6e-07
+],
+"amplitude K, pi": [
+1.2e-38,
+7.8e-40
+],
+"years, p to nu K, nu pi": [
+3.1e+48,
+7e+50
+],
+"life of the scalar X, s": 4.3e-12,
+"K: udd largest, uds; QdL largest, first two families": [
+0.015,
+0.0039,
+0.012,
+0.012
+],
+"lambda'' uds, lambda' first two, product, from K": [
+7.4e-18,
+2.2e-17,
+1.6e-34
+]
+},
+{
+"tan beta": 37.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+2.5e-08,
+1.5e-09,
+3.5e-09
+],
+"X Q Q Hd: largest, u d, u s": [
+0.28,
+1.4e-06,
+2.6e-06
+],
+"Xb u d Hu: largest, u d, u s": [
+1.4e-05,
+1.2e-07,
+1.5e-06
+],
+"amplitude K, pi": [
+2.6e-38,
+2.2e-39
+],
+"years, p to nu K, nu pi": [
+6.3e+47,
+9.1e+49
+],
+"life of the scalar X, s": 1.7e-11,
+"K: udd largest, uds; QdL largest, first two families": [
+0.0056,
+0.00049,
+0.023,
+0.023
+],
+"lambda'' uds, lambda' first two, product, from K": [
+9.3e-19,
+4.3e-17,
+4e-35
+]
+},
+{
+"tan beta": 42.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+3.3e-08,
+1.4e-09,
+7.7e-09
+],
+"X Q Q Hd: largest, u d, u s": [
+0.21,
+1.3e-06,
+7.7e-07
+],
+"Xb u d Hu: largest, u d, u s": [
+1.9e-05,
+1.1e-07,
+7.5e-07
+],
+"amplitude K, pi": [
+1.3e-38,
+1.9e-39
+],
+"years, p to nu K, nu pi": [
+2.7e+48,
+1.2e+50
+],
+"life of the scalar X, s": 9.5e-12,
+"K: udd largest, uds; QdL largest, first two families": [
+0.0054,
+0.00056,
+0.01,
+0.0058
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.1e-18,
+1.1e-17,
+1.2e-35
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+3e-08,
+6e-10,
+8.7e-09
+],
+"X Q Q Hd: largest, u d, u s": [
+0.074,
+8e-07,
+3.9e-06
+],
+"Xb u d Hu: largest, u d, u s": [
+1.3e-05,
+7e-08,
+7.4e-07
+],
+"amplitude K, pi": [
+7.4e-39,
+5.1e-40
+],
+"years, p to nu K, nu pi": [
+7.8e+48,
+1.6e+51
+],
+"life of the scalar X, s": 1.2e-11,
+"K: udd largest, uds; QdL largest, first two families": [
+0.006,
+0.0028,
+0.0088,
+0.0029
+],
+"lambda'' uds, lambda' first two, product, from K": [
+5.4e-18,
+5.5e-18,
+3e-35
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+5.5e-08,
+2e-10,
+8.3e-09
+],
+"X Q Q Hd: largest, u d, u s": [
+0.13,
+6.8e-07,
+1e-06
+],
+"Xb u d Hu: largest, u d, u s": [
+1.6e-05,
+2.8e-08,
+4.5e-07
+],
+"amplitude K, pi": [
+2.8e-39,
+6.9e-41
+],
+"years, p to nu K, nu pi": [
+5.4e+49,
+9.1e+52
+],
+"life of the scalar X, s": 3.6e-12,
+"K: udd largest, uds; QdL largest, first two families": [
+0.011,
+0.0003,
+0.013,
+0.013
+],
+"lambda'' uds, lambda' first two, product, from K": [
+5.6e-19,
+2.6e-17,
+1.4e-35
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+2.4e-08,
+4.9e-10,
+9.6e-09
+],
+"X Q Q Hd: largest, u d, u s": [
+0.18,
+6.5e-08,
+1.7e-06
+],
+"Xb u d Hu: largest, u d, u s": [
+1.8e-05,
+8.5e-08,
+1.1e-06
+],
+"amplitude K, pi": [
+1e-38,
+5.1e-40
+],
+"years, p to nu K, nu pi": [
+4.3e+48,
+1.6e+51
+],
+"life of the scalar X, s": 1.6e-11,
+"K: udd largest, uds; QdL largest, first two families": [
+0.015,
+0.0056,
+0.017,
+0.017
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.1e-17,
+3.3e-17,
+3.5e-34
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+3.9e-08,
+4.4e-10,
+4.1e-09
+],
+"X Q Q Hd: largest, u d, u s": [
+0.066,
+2.1e-07,
+1.9e-07
+],
+"Xb u d Hu: largest, u d, u s": [
+2e-05,
+3.9e-08,
+1.2e-07
+],
+"amplitude K, pi": [
+2e-39,
+2.1e-40
+],
+"years, p to nu K, nu pi": [
+1.1e+50,
+9.8e+51
+],
+"life of the scalar X, s": 7.2e-12,
+"K: udd largest, uds; QdL largest, first two families": [
+0.0066,
+0.0017,
+0.016,
+0.016
+],
+"lambda'' uds, lambda' first two, product, from K": [
+3.3e-18,
+3.1e-17,
+1e-34
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+3.3e-08,
+1e-10,
+7.3e-09
+],
+"X Q Q Hd: largest, u d, u s": [
+0.27,
+2.2e-07,
+6.1e-06
+],
+"Xb u d Hu: largest, u d, u s": [
+1.8e-05,
+3.2e-08,
+1.2e-06
+],
+"amplitude K, pi": [
+2.9e-39,
+3.9e-41
+],
+"years, p to nu K, nu pi": [
+5.2e+49,
+2.8e+53
+],
+"life of the scalar X, s": 9.5e-12,
+"K: udd largest, uds; QdL largest, first two families": [
+0.0037,
+0.0006,
+0.017,
+0.017
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.1e-18,
+3.2e-17,
+3.6e-35
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+4.2e-08,
+1.3e-09,
+1.1e-08
+],
+"X Q Q Hd: largest, u d, u s": [
+0.055,
+1.5e-07,
+3.3e-07
+],
+"Xb u d Hu: largest, u d, u s": [
+2.4e-05,
+9.7e-08,
+1.1e-06
+],
+"amplitude K, pi": [
+1.7e-38,
+1.5e-39
+],
+"years, p to nu K, nu pi": [
+1.4e+48,
+1.9e+50
+],
+"life of the scalar X, s": 6e-12,
+"K: udd largest, uds; QdL largest, first two families": [
+0.012,
+0.0022,
+0.01,
+0.0047
+],
+"lambda'' uds, lambda' first two, product, from K": [
+4.3e-18,
+8.9e-18,
+3.8e-35
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+5e-08,
+4.2e-10,
+8.4e-09
+],
+"X Q Q Hd: largest, u d, u s": [
+0.19,
+1.9e-07,
+2e-06
+],
+"Xb u d Hu: largest, u d, u s": [
+1.5e-05,
+2.2e-07,
+2.5e-06
+],
+"amplitude K, pi": [
+2.2e-38,
+1.1e-39
+],
+"years, p to nu K, nu pi": [
+8.8e+47,
+3.5e+50
+],
+"life of the scalar X, s": 4.3e-12,
+"K: udd largest, uds; QdL largest, first two families": [
+0.022,
+0.0008,
+0.016,
+0.0023
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.5e-18,
+4.4e-18,
+6.6e-36
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+4.3e-09,
+2.6e-10,
+1.8e-09
+],
+"X Q Q Hd: largest, u d, u s": [
+0.067,
+2.3e-07,
+5.9e-06
+],
+"Xb u d Hu: largest, u d, u s": [
+1.5e-05,
+2.2e-08,
+4.2e-07
+],
+"amplitude K, pi": [
+1.3e-39,
+7.1e-41
+],
+"years, p to nu K, nu pi": [
+2.4e+50,
+8.5e+52
+],
+"life of the scalar X, s": 5e-10,
+"K: udd largest, uds; QdL largest, first two families": [
+0.0049,
+0.0012,
+0.016,
+0.016
+],
+"lambda'' uds, lambda' first two, product, from K": [
+2.3e-18,
+3e-17,
+7e-35
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+2.1e-08,
+5.1e-10,
+3.3e-09
+],
+"X Q Q Hd: largest, u d, u s": [
+0.2,
+5.9e-07,
+1.8e-06
+],
+"Xb u d Hu: largest, u d, u s": [
+2e-05,
+4.3e-08,
+1.6e-07
+],
+"amplitude K, pi": [
+1.8e-39,
+2.7e-40
+],
+"years, p to nu K, nu pi": [
+1.4e+50,
+5.9e+51
+],
+"life of the scalar X, s": 2.4e-11,
+"K: udd largest, uds; QdL largest, first two families": [
+0.0083,
+0.00099,
+0.015,
+0.015
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.9e-18,
+2.8e-17,
+5.3e-35
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+1.8e-08,
+4.4e-09,
+9.2e-10
+],
+"X Q Q Hd: largest, u d, u s": [
+0.088,
+5.1e-06,
+1.5e-06
+],
+"Xb u d Hu: largest, u d, u s": [
+2.4e-05,
+7.5e-07,
+1.8e-07
+],
+"amplitude K, pi": [
+9.8e-39,
+4e-38
+],
+"years, p to nu K, nu pi": [
+4.5e+48,
+2.7e+47
+],
+"life of the scalar X, s": 3.3e-11,
+"K: udd largest, uds; QdL largest, first two families": [
+0.0063,
+0.00053,
+0.017,
+0.017
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1e-18,
+3.2e-17,
+3.2e-35
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+3e-08,
+2.2e-09,
+4.1e-09
+],
+"X Q Q Hd: largest, u d, u s": [
+0.13,
+4.7e-07,
+1.6e-06
+],
+"Xb u d Hu: largest, u d, u s": [
+1.7e-05,
+2.6e-07,
+3.6e-07
+],
+"amplitude K, pi": [
+1.3e-38,
+7.2e-39
+],
+"years, p to nu K, nu pi": [
+2.5e+48,
+8.2e+48
+],
+"life of the scalar X, s": 1.2e-11,
+"K: udd largest, uds; QdL largest, first two families": [
+0.015,
+0.0028,
+0.0087,
+0.0022
+],
+"lambda'' uds, lambda' first two, product, from K": [
+5.4e-18,
+4.2e-18,
+2.3e-35
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+1.6e-08,
+3.5e-10,
+3.6e-09
+],
+"X Q Q Hd: largest, u d, u s": [
+0.011,
+1.9e-07,
+4.6e-07
+],
+"Xb u d Hu: largest, u d, u s": [
+1.6e-05,
+1.4e-07,
+7.4e-07
+],
+"amplitude K, pi": [
+6.2e-39,
+6e-40
+],
+"years, p to nu K, nu pi": [
+1.1e+49,
+1.2e+51
+],
+"life of the scalar X, s": 4.2e-11,
+"K: udd largest, uds; QdL largest, first two families": [
+0.0065,
+0.00096,
+0.017,
+0.017
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.8e-18,
+3.2e-17,
+5.9e-35
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.6e+18,
+"X L d: largest, for d, for s": [
+5.4e-08,
+6.8e-10,
+9.9e-09
+],
+"X Q Q Hd: largest, u d, u s": [
+0.16,
+1.3e-06,
+2.4e-06
+],
+"Xb u d Hu: largest, u d, u s": [
+1.8e-05,
+1.4e-07,
+1.8e-06
+],
+"amplitude K, pi": [
+1.7e-38,
+1.2e-39
+],
+"years, p to nu K, nu pi": [
+1.4e+48,
+2.9e+50
+],
+"life of the scalar X, s": 3.6e-12,
+"K: udd largest, uds; QdL largest, first two families": [
+0.022,
+0.0036,
+0.01,
+0.0074
+],
+"lambda'' uds, lambda' first two, product, from K": [
+6.8e-18,
+1.4e-17,
+9.6e-35
+]
+}
+],
+"tan beta": {
+"median": [
+60.0
+],
+"least": [
+37.0
+],
+"most": [
+60.0
+]
+},
+"string scale": {
+"median": [
+1.6e+18
+],
+"least": [
+1.6e+18
+],
+"most": [
+1.6e+18
+]
+},
+"X L d: largest, for d, for s": {
+"median": [
+3.3e-08,
+5.7e-10,
+7.6e-09
+],
+"least": [
+4.3e-09,
+1e-10,
+9.2e-10
+],
+"most": [
+7.5e-08,
+4.4e-09,
+1.3e-08
+]
+},
+"X Q Q Hd: largest, u d, u s": {
+"median": [
+0.17,
+4.9e-07,
+1.9e-06
+],
+"least": [
+0.011,
+6.5e-08,
+1.9e-07
+],
+"most": [
+0.33,
+5.1e-06,
+1e-05
+]
+},
+"Xb u d Hu: largest, u d, u s": {
+"median": [
+1.8e-05,
+9.5e-08,
+7.5e-07
+],
+"least": [
+1.1e-05,
+2.2e-08,
+1.2e-07
+],
+"most": [
+2.4e-05,
+7.5e-07,
+2.5e-06
+]
+},
+"amplitude K, pi": {
+"median": [
+9.9e-39,
+6.4e-40
+],
+"least": [
+1.3e-39,
+3.9e-41
+],
+"most": [
+2.6e-38,
+4e-38
+]
+},
+"years, p to nu K, nu pi": {
+"median": [
+4.4e+48,
+1.1e+51
+],
+"least": [
+6.3e+47,
+2.7e+47
+],
+"most": [
+2.4e+50,
+2.8e+53
+]
+},
+"life of the scalar X, s": {
+"median": [
+9.5e-12
+],
+"least": [
+1.9e-12
+],
+"most": [
+5e-10
+]
+},
+"K: udd largest, uds; QdL largest, first two families": {
+"median": [
+0.0075,
+0.00097,
+0.014,
+0.013
+],
+"least": [
+0.0037,
+0.0003,
+0.0087,
+0.0022
+],
+"most": [
+0.022,
+0.0056,
+0.023,
+0.023
+]
+},
+"lambda'' uds, lambda' first two, product, from K": {
+"median": [
+1.9e-18,
+2.4e-17,
+3.7e-35
+],
+"least": [
+5.6e-19,
+4.2e-18,
+5.1e-36
+],
+"most": [
+1.1e-17,
+4.3e-17,
+3.5e-34
+]
+}
+},
+{
+"point": "zero 3",
+"x": 4.3,
+"m_S": 3000.0,
+"degree of X L d, least": 16,
+"rows": [
+{
+"tan beta": 60.0,
+"string scale": 9e+17,
+"X L d: largest, for d, for s": [
+0.00028,
+0.00011,
+0.0001
+],
+"X Q Q Hd: largest, u d, u s": [
+0.2,
+0.00029,
+0.0019
+],
+"Xb u d Hu: largest, u d, u s": [
+0.00094,
+0.00048,
+0.00086
+],
+"amplitude K, pi": [
+2e-30,
+1.1e-30
+],
+"years, p to nu K, nu pi": [
+1.1e+32,
+3.4e+32
+],
+"life of the scalar X, s": 1e-19,
+"K: udd largest, uds; QdL largest, first two families": [
+3.4,
+1.7,
+2.2,
+2.2
+],
+"lambda'' uds, lambda' first two, product, from K": [
+5.5e-15,
+7.4e-15,
+4.1e-29
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 9e+17,
+"X L d: largest, for d, for s": [
+0.00011,
+0.00011,
+7.2e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.27,
+0.00017,
+0.0017
+],
+"Xb u d Hu: largest, u d, u s": [
+0.011,
+0.0016,
+0.0049
+],
+"amplitude K, pi": [
+1.2e-29,
+3.9e-30
+],
+"years, p to nu K, nu pi": [
+3.2e+30,
+2.8e+31
+],
+"life of the scalar X, s": 3.3e-19,
+"K: udd largest, uds; QdL largest, first two families": [
+2.9,
+0.94,
+1.9,
+1.9
+],
+"lambda'' uds, lambda' first two, product, from K": [
+3.1e-15,
+6.4e-15,
+2e-29
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 9e+17,
+"X L d: largest, for d, for s": [
+0.00019,
+0.0001,
+8.1e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.23,
+0.0013,
+0.0092
+],
+"Xb u d Hu: largest, u d, u s": [
+0.0026,
+0.00086,
+0.0014
+],
+"amplitude K, pi": [
+3e-30,
+1.9e-30
+],
+"years, p to nu K, nu pi": [
+4.8e+31,
+1.2e+32
+],
+"life of the scalar X, s": 2.1e-19,
+"K: udd largest, uds; QdL largest, first two families": [
+2.9,
+1.2,
+2.1,
+2.0
+],
+"lambda'' uds, lambda' first two, product, from K": [
+4.1e-15,
+6.6e-15,
+2.7e-29
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 9e+17,
+"X L d: largest, for d, for s": [
+0.00028,
+6.8e-05,
+7.4e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.18,
+0.00016,
+0.00075
+],
+"Xb u d Hu: largest, u d, u s": [
+0.0027,
+0.00085,
+0.0016
+],
+"amplitude K, pi": [
+2.4e-30,
+1.2e-30
+],
+"years, p to nu K, nu pi": [
+7.5e+31,
+2.8e+32
+],
+"life of the scalar X, s": 1.2e-19,
+"K: udd largest, uds; QdL largest, first two families": [
+2.0,
+2.0,
+2.4,
+2.4
+],
+"lambda'' uds, lambda' first two, product, from K": [
+6.7e-15,
+7.9e-15,
+5.3e-29
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 9e+17,
+"X L d: largest, for d, for s": [
+0.00027,
+0.00012,
+6.4e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.34,
+0.00019,
+0.0016
+],
+"Xb u d Hu: largest, u d, u s": [
+0.0044,
+0.0023,
+0.0022
+],
+"amplitude K, pi": [
+5.4e-30,
+5.6e-30
+],
+"years, p to nu K, nu pi": [
+1.5e+31,
+1.4e+31
+],
+"life of the scalar X, s": 1.2e-19,
+"K: udd largest, uds; QdL largest, first two families": [
+3.3,
+1.6,
+2.2,
+2.2
+],
+"lambda'' uds, lambda' first two, product, from K": [
+5.3e-15,
+7.2e-15,
+3.8e-29
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 9e+17,
+"X L d: largest, for d, for s": [
+0.0001,
+0.00012,
+0.0001
+],
+"X Q Q Hd: largest, u d, u s": [
+0.29,
+0.00054,
+0.0033
+],
+"Xb u d Hu: largest, u d, u s": [
+0.0068,
+0.00079,
+0.0026
+],
+"amplitude K, pi": [
+6.8e-30,
+2e-30
+],
+"years, p to nu K, nu pi": [
+9.2e+30,
+1e+32
+],
+"life of the scalar X, s": 3e-19,
+"K: udd largest, uds; QdL largest, first two families": [
+2.1,
+1.6,
+2.1,
+1.6
+],
+"lambda'' uds, lambda' first two, product, from K": [
+5.3e-15,
+5.4e-15,
+2.9e-29
+]
+},
+{
+"tan beta": 30.0,
+"string scale": 9e+17,
+"X L d: largest, for d, for s": [
+0.00013,
+8.2e-05,
+4.8e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.23,
+0.00052,
+0.0027
+],
+"Xb u d Hu: largest, u d, u s": [
+0.0081,
+0.0022,
+0.0049
+],
+"amplitude K, pi": [
+8.6e-30,
+3.9e-30
+],
+"years, p to nu K, nu pi": [
+5.8e+30,
+2.8e+31
+],
+"life of the scalar X, s": 3.7e-19,
+"K: udd largest, uds; QdL largest, first two families": [
+2.7,
+0.6,
+2.3,
+2.3
+],
+"lambda'' uds, lambda' first two, product, from K": [
+2e-15,
+7.6e-15,
+1.5e-29
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 9e+17,
+"X L d: largest, for d, for s": [
+0.00014,
+8.5e-05,
+8.8e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.076,
+0.0014,
+0.0029
+],
+"Xb u d Hu: largest, u d, u s": [
+0.0022,
+0.0019,
+0.0015
+],
+"amplitude K, pi": [
+3.5e-30,
+3.4e-30
+],
+"years, p to nu K, nu pi": [
+3.5e+31,
+3.8e+31
+],
+"life of the scalar X, s": 2.9e-19,
+"K: udd largest, uds; QdL largest, first two families": [
+2.4,
+0.45,
+2.3,
+1.8
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.5e-15,
+6e-15,
+9e-30
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 9e+17,
+"X L d: largest, for d, for s": [
+0.00028,
+5.9e-05,
+7.2e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.13,
+0.00033,
+0.00098
+],
+"Xb u d Hu: largest, u d, u s": [
+0.0035,
+0.0035,
+0.0021
+],
+"amplitude K, pi": [
+5.4e-30,
+4.4e-30
+],
+"years, p to nu K, nu pi": [
+1.5e+31,
+2.2e+31
+],
+"life of the scalar X, s": 1.2e-19,
+"K: udd largest, uds; QdL largest, first two families": [
+2.5,
+1.1,
+2.0,
+1.9
+],
+"lambda'' uds, lambda' first two, product, from K": [
+3.7e-15,
+6.2e-15,
+2.3e-29
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 9e+17,
+"X L d: largest, for d, for s": [
+0.00012,
+0.00011,
+8.6e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.19,
+0.0002,
+0.0013
+],
+"Xb u d Hu: largest, u d, u s": [
+0.0031,
+0.002,
+0.0031
+],
+"amplitude K, pi": [
+7.4e-30,
+4.8e-30
+],
+"years, p to nu K, nu pi": [
+7.7e+30,
+1.8e+31
+],
+"life of the scalar X, s": 3e-19,
+"K: udd largest, uds; QdL largest, first two families": [
+3.2,
+0.92,
+2.3,
+1.6
+],
+"lambda'' uds, lambda' first two, product, from K": [
+3.1e-15,
+5.5e-15,
+1.7e-29
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 9e+17,
+"X L d: largest, for d, for s": [
+0.00025,
+6.6e-05,
+6.9e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.069,
+3.3e-05,
+0.00026
+],
+"Xb u d Hu: largest, u d, u s": [
+0.0052,
+0.0011,
+0.0018
+],
+"amplitude K, pi": [
+2.5e-30,
+1.5e-30
+],
+"years, p to nu K, nu pi": [
+6.7e+31,
+1.8e+32
+],
+"life of the scalar X, s": 1.3e-19,
+"K: udd largest, uds; QdL largest, first two families": [
+2.9,
+2.9,
+2.7,
+2.7
+],
+"lambda'' uds, lambda' first two, product, from K": [
+9.5e-15,
+8.9e-15,
+8.5e-29
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 9e+17,
+"X L d: largest, for d, for s": [
+0.00014,
+8.6e-05,
+7.4e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.27,
+5.9e-05,
+0.00078
+],
+"Xb u d Hu: largest, u d, u s": [
+0.0044,
+0.0013,
+0.0043
+],
+"amplitude K, pi": [
+7.9e-30,
+2.3e-30
+],
+"years, p to nu K, nu pi": [
+6.8e+30,
+8.1e+31
+],
+"life of the scalar X, s": 3e-19,
+"K: udd largest, uds; QdL largest, first two families": [
+2.9,
+2.2,
+2.4,
+2.0
+],
+"lambda'' uds, lambda' first two, product, from K": [
+7.2e-15,
+6.5e-15,
+4.7e-29
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 9e+17,
+"X L d: largest, for d, for s": [
+0.00018,
+7.9e-05,
+9.4e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.058,
+0.00035,
+0.00096
+],
+"Xb u d Hu: largest, u d, u s": [
+0.0079,
+0.0019,
+0.0041
+],
+"amplitude K, pi": [
+7e-30,
+3.3e-30
+],
+"years, p to nu K, nu pi": [
+8.8e+30,
+3.9e+31
+],
+"life of the scalar X, s": 2.2e-19,
+"K: udd largest, uds; QdL largest, first two families": [
+4.6,
+0.64,
+2.4,
+2.2
+],
+"lambda'' uds, lambda' first two, product, from K": [
+2.1e-15,
+7.3e-15,
+1.6e-29
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 9e+17,
+"X L d: largest, for d, for s": [
+0.00026,
+0.00012,
+0.0001
+],
+"X Q Q Hd: largest, u d, u s": [
+0.19,
+0.00085,
+0.0015
+],
+"Xb u d Hu: largest, u d, u s": [
+0.0046,
+0.00042,
+0.0017
+],
+"amplitude K, pi": [
+4.3e-30,
+1.1e-30
+],
+"years, p to nu K, nu pi": [
+2.3e+31,
+3.8e+32
+],
+"life of the scalar X, s": 1.1e-19,
+"K: udd largest, uds; QdL largest, first two families": [
+3.2,
+1.3,
+2.5,
+2.0
+],
+"lambda'' uds, lambda' first two, product, from K": [
+4.2e-15,
+6.6e-15,
+2.8e-29
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 9e+17,
+"X L d: largest, for d, for s": [
+7.7e-05,
+2.2e-05,
+6.7e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.068,
+0.00065,
+0.0044
+],
+"Xb u d Hu: largest, u d, u s": [
+0.0047,
+0.0028,
+0.0026
+],
+"amplitude K, pi": [
+4.1e-30,
+1.3e-30
+],
+"years, p to nu K, nu pi": [
+2.6e+31,
+2.4e+32
+],
+"life of the scalar X, s": 8.1e-19,
+"K: udd largest, uds; QdL largest, first two families": [
+3.0,
+3.0,
+2.3,
+2.3
+],
+"lambda'' uds, lambda' first two, product, from K": [
+9.9e-15,
+7.8e-15,
+7.8e-29
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 9e+17,
+"X L d: largest, for d, for s": [
+0.00015,
+5.6e-05,
+7.9e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.19,
+0.0017,
+0.002
+],
+"Xb u d Hu: largest, u d, u s": [
+0.0035,
+0.0025,
+0.0014
+],
+"amplitude K, pi": [
+4.2e-30,
+3e-30
+],
+"years, p to nu K, nu pi": [
+2.4e+31,
+4.8e+31
+],
+"life of the scalar X, s": 2.9e-19,
+"K: udd largest, uds; QdL largest, first two families": [
+3.3,
+1.9,
+2.8,
+2.8
+],
+"lambda'' uds, lambda' first two, product, from K": [
+6.2e-15,
+9.4e-15,
+5.8e-29
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 9e+17,
+"X L d: largest, for d, for s": [
+7e-05,
+4.2e-05,
+7.5e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.092,
+0.0022,
+0.00064
+],
+"Xb u d Hu: largest, u d, u s": [
+0.009,
+0.0062,
+0.0013
+],
+"amplitude K, pi": [
+9.9e-30,
+5.5e-30
+],
+"years, p to nu K, nu pi": [
+4.4e+30,
+1.4e+31
+],
+"life of the scalar X, s": 7.8e-19,
+"K: udd largest, uds; QdL largest, first two families": [
+2.6,
+2.3,
+2.6,
+2.0
+],
+"lambda'' uds, lambda' first two, product, from K": [
+7.6e-15,
+6.5e-15,
+5e-29
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 9e+17,
+"X L d: largest, for d, for s": [
+0.00011,
+5.3e-05,
+9.2e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.16,
+0.00069,
+0.0026
+],
+"Xb u d Hu: largest, u d, u s": [
+0.0046,
+0.00045,
+0.00065
+],
+"amplitude K, pi": [
+8.9e-31,
+5.1e-31
+],
+"years, p to nu K, nu pi": [
+5.4e+32,
+1.6e+33
+],
+"life of the scalar X, s": 4.6e-19,
+"K: udd largest, uds; QdL largest, first two families": [
+3.2,
+0.42,
+2.1,
+2.1
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.4e-15,
+7e-15,
+9.8e-30
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 9e+17,
+"X L d: largest, for d, for s": [
+7.4e-05,
+6.4e-05,
+6.7e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.011,
+0.00087,
+0.0017
+],
+"Xb u d Hu: largest, u d, u s": [
+0.0025,
+0.0011,
+0.0017
+],
+"amplitude K, pi": [
+2.4e-30,
+1.6e-30
+],
+"years, p to nu K, nu pi": [
+7.6e+31,
+1.8e+32
+],
+"life of the scalar X, s": 7.3e-19,
+"K: udd largest, uds; QdL largest, first two families": [
+2.5,
+1.4,
+2.1,
+2.1
+],
+"lambda'' uds, lambda' first two, product, from K": [
+4.6e-15,
+7e-15,
+3.2e-29
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 9e+17,
+"X L d: largest, for d, for s": [
+0.00023,
+7.3e-05,
+7.7e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.16,
+0.00061,
+0.00072
+],
+"Xb u d Hu: largest, u d, u s": [
+0.0043,
+0.001,
+0.0016
+],
+"amplitude K, pi": [
+2.6e-30,
+1.6e-30
+],
+"years, p to nu K, nu pi": [
+6.5e+31,
+1.7e+32
+],
+"life of the scalar X, s": 1.7e-19,
+"K: udd largest, uds; QdL largest, first two families": [
+2.9,
+0.74,
+2.8,
+2.4
+],
+"lambda'' uds, lambda' first two, product, from K": [
+2.5e-15,
+7.8e-15,
+1.9e-29
+]
+}
+],
+"tan beta": {
+"median": [
+60.0
+],
+"least": [
+30.0
+],
+"most": [
+60.0
+]
+},
+"string scale": {
+"median": [
+9e+17
+],
+"least": [
+9e+17
+],
+"most": [
+9e+17
+]
+},
+"X L d: largest, for d, for s": {
+"median": [
+0.00015,
+8.1e-05,
+7.6e-05
+],
+"least": [
+7e-05,
+2.2e-05,
+4.8e-05
+],
+"most": [
+0.00028,
+0.00012,
+0.0001
+]
+},
+"X Q Q Hd: largest, u d, u s": {
+"median": [
+0.18,
+0.00053,
+0.0016
+],
+"least": [
+0.011,
+3.3e-05,
+0.00026
+],
+"most": [
+0.34,
+0.0022,
+0.0092
+]
+},
+"Xb u d Hu: largest, u d, u s": {
+"median": [
+0.0044,
+0.0014,
+0.0017
+],
+"least": [
+0.00094,
+0.00042,
+0.00065
+],
+"most": [
+0.011,
+0.0062,
+0.0049
+]
+},
+"amplitude K, pi": {
+"median": [
+4.3e-30,
+2.2e-30
+],
+"least": [
+8.9e-31,
+5.1e-31
+],
+"most": [
+1.2e-29,
+5.6e-30
+]
+},
+"years, p to nu K, nu pi": {
+"median": [
+2.4e+31,
+9.1e+31
+],
+"least": [
+3.2e+30,
+1.4e+31
+],
+"most": [
+5.4e+32,
+1.6e+33
+]
+},
+"life of the scalar X, s": {
+"median": [
+2.9e-19
+],
+"least": [
+1e-19
+],
+"most": [
+8.1e-19
+]
+},
+"K: udd largest, uds; QdL largest, first two families": {
+"median": [
+2.9,
+1.4,
+2.3,
+2.1
+],
+"least": [
+2.0,
+0.42,
+1.9,
+1.6
+],
+"most": [
+4.6,
+3.0,
+2.8,
+2.8
+]
+},
+"lambda'' uds, lambda' first two, product, from K": {
+"median": [
+4.4e-15,
+7e-15,
+2.8e-29
+],
+"least": [
+1.4e-15,
+5.4e-15,
+9e-30
+],
+"most": [
+9.9e-15,
+9.4e-15,
+8.5e-29
+]
+}
+},
+{
+"point": "moved to the forces 1",
+"x": 2.4,
+"m_S": 3000.0,
+"degree of X L d, least": 18,
+"rows": [
+{
+"tan beta": 60.0,
+"string scale": 1.2e+18,
+"X L d: largest, for d, for s": [
+1.8e-05,
+1.1e-05,
+6.3e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.19,
+9.5e-05,
+0.00039
+],
+"Xb u d Hu: largest, u d, u s": [
+2.2e-05,
+8.9e-06,
+6.7e-06
+],
+"amplitude K, pi": [
+1.2e-33,
+1.6e-33
+],
+"years, p to nu K, nu pi": [
+3.1e+38,
+1.8e+38
+],
+"life of the scalar X, s": 2.3e-17,
+"K: udd largest, uds; QdL largest, first two families": [
+0.05,
+0.015,
+0.082,
+0.082
+],
+"lambda'' uds, lambda' first two, product, from K": [
+3.8e-17,
+2e-16,
+7.7e-33
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.2e+18,
+"X L d: largest, for d, for s": [
+9.4e-06,
+6.5e-06,
+9.7e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.26,
+1.3e-05,
+0.00018
+],
+"Xb u d Hu: largest, u d, u s": [
+0.00013,
+6.9e-06,
+1e-05
+],
+"amplitude K, pi": [
+1.1e-33,
+7.2e-34
+],
+"years, p to nu K, nu pi": [
+3.8e+38,
+8.3e+38
+],
+"life of the scalar X, s": 5.2e-17,
+"K: udd largest, uds; QdL largest, first two families": [
+0.036,
+0.0071,
+0.052,
+0.052
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.8e-17,
+1.3e-16,
+2.3e-33
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.2e+18,
+"X L d: largest, for d, for s": [
+1.4e-05,
+8.8e-06,
+1.4e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.22,
+0.0001,
+0.0043
+],
+"Xb u d Hu: largest, u d, u s": [
+3.4e-05,
+2.9e-06,
+7e-06
+],
+"amplitude K, pi": [
+1e-32,
+4.1e-34
+],
+"years, p to nu K, nu pi": [
+4.1e+36,
+2.5e+39
+],
+"life of the scalar X, s": 3.8e-17,
+"K: udd largest, uds; QdL largest, first two families": [
+0.1,
+0.019,
+0.06,
+0.06
+],
+"lambda'' uds, lambda' first two, product, from K": [
+4.8e-17,
+1.5e-16,
+7.2e-33
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.2e+18,
+"X L d: largest, for d, for s": [
+6e-06,
+7.7e-06,
+5.6e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.17,
+2.2e-05,
+0.00082
+],
+"Xb u d Hu: largest, u d, u s": [
+2.9e-05,
+1.1e-05,
+9.3e-06
+],
+"amplitude K, pi": [
+1.7e-33,
+1.4e-33
+],
+"years, p to nu K, nu pi": [
+1.5e+38,
+2.3e+38
+],
+"life of the scalar X, s": 9.3e-17,
+"K: udd largest, uds; QdL largest, first two families": [
+0.056,
+0.043,
+0.12,
+0.12
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.1e-16,
+3.1e-16,
+3.3e-32
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.2e+18,
+"X L d: largest, for d, for s": [
+1.2e-05,
+1.2e-05,
+3.3e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.33,
+0.00045,
+0.0063
+],
+"Xb u d Hu: largest, u d, u s": [
+5.5e-05,
+1.2e-05,
+1.2e-05
+],
+"amplitude K, pi": [
+2e-32,
+2.2e-33
+],
+"years, p to nu K, nu pi": [
+1e+36,
+8.5e+37
+],
+"life of the scalar X, s": 5.3e-17,
+"K: udd largest, uds; QdL largest, first two families": [
+0.055,
+0.055,
+0.093,
+0.093
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.4e-16,
+2.3e-16,
+3.2e-32
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.2e+18,
+"X L d: largest, for d, for s": [
+1e-05,
+6.4e-06,
+1.1e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.28,
+0.00023,
+0.0011
+],
+"Xb u d Hu: largest, u d, u s": [
+5.2e-05,
+2e-06,
+1.8e-05
+],
+"amplitude K, pi": [
+1.9e-33,
+3.9e-34
+],
+"years, p to nu K, nu pi": [
+1.2e+38,
+2.8e+39
+],
+"life of the scalar X, s": 4.9e-17,
+"K: udd largest, uds; QdL largest, first two families": [
+0.067,
+0.013,
+0.12,
+0.084
+],
+"lambda'' uds, lambda' first two, product, from K": [
+3.3e-17,
+2.1e-16,
+6.9e-33
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.2e+18,
+"X L d: largest, for d, for s": [
+1.1e-05,
+1.1e-05,
+9.6e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.22,
+8.2e-05,
+0.00096
+],
+"Xb u d Hu: largest, u d, u s": [
+0.00012,
+3.2e-05,
+2.6e-05
+],
+"amplitude K, pi": [
+5e-33,
+6e-33
+],
+"years, p to nu K, nu pi": [
+1.7e+37,
+1.2e+37
+],
+"life of the scalar X, s": 4.6e-17,
+"K: udd largest, uds; QdL largest, first two families": [
+0.05,
+0.0068,
+0.093,
+0.058
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.7e-17,
+1.4e-16,
+2.5e-33
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.2e+18,
+"X L d: largest, for d, for s": [
+2.3e-05,
+7.2e-06,
+1.2e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.072,
+0.00012,
+0.0027
+],
+"Xb u d Hu: largest, u d, u s": [
+1.7e-05,
+5.5e-06,
+4.8e-06
+],
+"amplitude K, pi": [
+5.2e-33,
+6.4e-34
+],
+"years, p to nu K, nu pi": [
+1.6e+37,
+1e+39
+],
+"life of the scalar X, s": 1.4e-17,
+"K: udd largest, uds; QdL largest, first two families": [
+0.067,
+0.039,
+0.099,
+0.069
+],
+"lambda'' uds, lambda' first two, product, from K": [
+9.7e-17,
+1.7e-16,
+1.7e-32
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.2e+18,
+"X L d: largest, for d, for s": [
+1e-05,
+5e-06,
+1e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.13,
+0.00011,
+0.00054
+],
+"Xb u d Hu: largest, u d, u s": [
+0.00014,
+6e-06,
+1.2e-05
+],
+"amplitude K, pi": [
+9.9e-34,
+4.8e-34
+],
+"years, p to nu K, nu pi": [
+4.4e+38,
+1.8e+39
+],
+"life of the scalar X, s": 5.2e-17,
+"K: udd largest, uds; QdL largest, first two families": [
+0.065,
+0.013,
+0.091,
+0.091
+],
+"lambda'' uds, lambda' first two, product, from K": [
+3.2e-17,
+2.3e-16,
+7.3e-33
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.2e+18,
+"X L d: largest, for d, for s": [
+7.6e-06,
+7.6e-06,
+7.2e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.18,
+3.7e-05,
+0.0005
+],
+"Xb u d Hu: largest, u d, u s": [
+7.1e-05,
+1.4e-05,
+1.6e-05
+],
+"amplitude K, pi": [
+2e-33,
+1.7e-33
+],
+"years, p to nu K, nu pi": [
+1.1e+38,
+1.4e+38
+],
+"life of the scalar X, s": 9.6e-17,
+"K: udd largest, uds; QdL largest, first two families": [
+0.059,
+0.059,
+0.11,
+0.11
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.5e-16,
+2.7e-16,
+3.9e-32
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.2e+18,
+"X L d: largest, for d, for s": [
+1.5e-05,
+7.5e-06,
+1.5e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.065,
+3.9e-05,
+0.00045
+],
+"Xb u d Hu: largest, u d, u s": [
+0.00012,
+1.2e-05,
+6e-06
+],
+"amplitude K, pi": [
+2.9e-33,
+1.4e-33
+],
+"years, p to nu K, nu pi": [
+5e+37,
+2.1e+38
+],
+"life of the scalar X, s": 2.1e-17,
+"K: udd largest, uds; QdL largest, first two families": [
+0.051,
+0.018,
+0.091,
+0.091
+],
+"lambda'' uds, lambda' first two, product, from K": [
+4.4e-17,
+2.3e-16,
+1e-32
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.2e+18,
+"X L d: largest, for d, for s": [
+1.5e-05,
+9e-06,
+1.6e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.26,
+4.3e-05,
+0.001
+],
+"Xb u d Hu: largest, u d, u s": [
+9e-05,
+1.1e-05,
+2.3e-05
+],
+"amplitude K, pi": [
+3.4e-33,
+1.6e-33
+],
+"years, p to nu K, nu pi": [
+3.8e+37,
+1.6e+38
+],
+"life of the scalar X, s": 2.4e-17,
+"K: udd largest, uds; QdL largest, first two families": [
+0.11,
+0.0097,
+0.13,
+0.13
+],
+"lambda'' uds, lambda' first two, product, from K": [
+2.4e-17,
+3.2e-16,
+7.7e-33
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.2e+18,
+"X L d: largest, for d, for s": [
+8.3e-06,
+7.2e-06,
+8.5e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.054,
+2.7e-05,
+0.00087
+],
+"Xb u d Hu: largest, u d, u s": [
+8.4e-05,
+3.5e-06,
+1.6e-05
+],
+"amplitude K, pi": [
+1.9e-33,
+4.1e-34
+],
+"years, p to nu K, nu pi": [
+1.2e+38,
+2.5e+39
+],
+"life of the scalar X, s": 8.8e-17,
+"K: udd largest, uds; QdL largest, first two families": [
+0.06,
+0.027,
+0.1,
+0.047
+],
+"lambda'' uds, lambda' first two, product, from K": [
+6.7e-17,
+1.2e-16,
+7.8e-33
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.2e+18,
+"X L d: largest, for d, for s": [
+1.3e-05,
+1e-05,
+3.9e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.19,
+9.1e-05,
+0.00062
+],
+"Xb u d Hu: largest, u d, u s": [
+4.4e-05,
+2e-05,
+3.8e-05
+],
+"amplitude K, pi": [
+6.1e-33,
+3.3e-33
+],
+"years, p to nu K, nu pi": [
+1.2e+37,
+3.9e+37
+],
+"life of the scalar X, s": 3.8e-17,
+"K: udd largest, uds; QdL largest, first two families": [
+0.12,
+0.064,
+0.079,
+0.044
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.6e-16,
+1.1e-16,
+1.8e-32
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.2e+18,
+"X L d: largest, for d, for s": [
+1e-05,
+5.6e-06,
+1.1e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.065,
+0.00015,
+0.0041
+],
+"Xb u d Hu: largest, u d, u s": [
+0.00012,
+7.3e-06,
+8.9e-06
+],
+"amplitude K, pi": [
+6.1e-33,
+6.6e-34
+],
+"years, p to nu K, nu pi": [
+1.1e+37,
+9.9e+38
+],
+"life of the scalar X, s": 7.4e-17,
+"K: udd largest, uds; QdL largest, first two families": [
+0.056,
+0.021,
+0.12,
+0.12
+],
+"lambda'' uds, lambda' first two, product, from K": [
+5.3e-17,
+2.9e-16,
+1.5e-32
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.2e+18,
+"X L d: largest, for d, for s": [
+1.1e-05,
+7.4e-06,
+1.2e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.19,
+2.9e-05,
+0.00029
+],
+"Xb u d Hu: largest, u d, u s": [
+5.7e-05,
+7.6e-06,
+1.2e-05
+],
+"amplitude K, pi": [
+1.5e-33,
+9e-34
+],
+"years, p to nu K, nu pi": [
+2e+38,
+5.2e+38
+],
+"life of the scalar X, s": 4.9e-17,
+"K: udd largest, uds; QdL largest, first two families": [
+0.067,
+0.027,
+0.089,
+0.089
+],
+"lambda'' uds, lambda' first two, product, from K": [
+6.7e-17,
+2.2e-16,
+1.5e-32
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.2e+18,
+"X L d: largest, for d, for s": [
+1.2e-05,
+5.4e-06,
+1.2e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.086,
+0.00016,
+0.0031
+],
+"Xb u d Hu: largest, u d, u s": [
+0.00013,
+1.5e-05,
+2.2e-05
+],
+"amplitude K, pi": [
+4.5e-33,
+1.3e-33
+],
+"years, p to nu K, nu pi": [
+2.1e+37,
+2.4e+38
+],
+"life of the scalar X, s": 3e-17,
+"K: udd largest, uds; QdL largest, first two families": [
+0.024,
+0.018,
+0.11,
+0.11
+],
+"lambda'' uds, lambda' first two, product, from K": [
+4.5e-17,
+2.9e-16,
+1.3e-32
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.2e+18,
+"X L d: largest, for d, for s": [
+1.9e-05,
+2e-05,
+9.6e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.16,
+8.7e-05,
+0.0014
+],
+"Xb u d Hu: largest, u d, u s": [
+3.8e-05,
+1.9e-06,
+7.9e-06
+],
+"amplitude K, pi": [
+7.3e-33,
+6.1e-34
+],
+"years, p to nu K, nu pi": [
+8.1e+36,
+1.2e+39
+],
+"life of the scalar X, s": 1.3e-17,
+"K: udd largest, uds; QdL largest, first two families": [
+0.043,
+0.041,
+0.066,
+0.066
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1e-16,
+1.6e-16,
+1.7e-32
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.2e+18,
+"X L d: largest, for d, for s": [
+9.1e-06,
+5.2e-06,
+9.2e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.01,
+5.3e-06,
+0.0005
+],
+"Xb u d Hu: largest, u d, u s": [
+2.8e-05,
+4.6e-06,
+6.1e-06
+],
+"amplitude K, pi": [
+7e-34,
+3.8e-34
+],
+"years, p to nu K, nu pi": [
+8.9e+38,
+2.9e+39
+],
+"life of the scalar X, s": 8.7e-17,
+"K: udd largest, uds; QdL largest, first two families": [
+0.037,
+0.029,
+0.095,
+0.095
+],
+"lambda'' uds, lambda' first two, product, from K": [
+7.3e-17,
+2.4e-16,
+1.7e-32
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.2e+18,
+"X L d: largest, for d, for s": [
+1.2e-05,
+4.8e-06,
+1.2e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.16,
+3.1e-05,
+0.00044
+],
+"Xb u d Hu: largest, u d, u s": [
+3.4e-05,
+4.2e-06,
+2.4e-05
+],
+"amplitude K, pi": [
+1.8e-33,
+3.2e-34
+],
+"years, p to nu K, nu pi": [
+1.3e+38,
+4.1e+39
+],
+"life of the scalar X, s": 4e-17,
+"K: udd largest, uds; QdL largest, first two families": [
+0.044,
+0.029,
+0.059,
+0.059
+],
+"lambda'' uds, lambda' first two, product, from K": [
+7.1e-17,
+1.5e-16,
+1e-32
+]
+}
+],
+"tan beta": {
+"median": [
+60.0
+],
+"least": [
+60.0
+],
+"most": [
+60.0
+]
+},
+"string scale": {
+"median": [
+1.2e+18
+],
+"least": [
+1.2e+18
+],
+"most": [
+1.2e+18
+]
+},
+"X L d: largest, for d, for s": {
+"median": [
+1.2e-05,
+7.4e-06,
+9.9e-06
+],
+"least": [
+6e-06,
+4.8e-06,
+3.3e-06
+],
+"most": [
+2.3e-05,
+2e-05,
+1.6e-05
+]
+},
+"X Q Q Hd: largest, u d, u s": {
+"median": [
+0.17,
+8.4e-05,
+0.00085
+],
+"least": [
+0.01,
+5.3e-06,
+0.00018
+],
+"most": [
+0.33,
+0.00045,
+0.0063
+]
+},
+"Xb u d Hu: largest, u d, u s": {
+"median": [
+5.6e-05,
+7.4e-06,
+1.2e-05
+],
+"least": [
+1.7e-05,
+1.9e-06,
+4.8e-06
+],
+"most": [
+0.00014,
+3.2e-05,
+3.8e-05
+]
+},
+"amplitude K, pi": {
+"median": [
+2.4e-33,
+8.1e-34
+],
+"least": [
+7e-34,
+3.2e-34
+],
+"most": [
+2e-32,
+6e-33
+]
+},
+"years, p to nu K, nu pi": {
+"median": [
+8e+37,
+6.8e+38
+],
+"least": [
+1e+36,
+1.2e+37
+],
+"most": [
+8.9e+38,
+4.1e+39
+]
+},
+"life of the scalar X, s": {
+"median": [
+4.8e-17
+],
+"least": [
+1.3e-17
+],
+"most": [
+9.6e-17
+]
+},
+"K: udd largest, uds; QdL largest, first two families": {
+"median": [
+0.056,
+0.024,
+0.093,
+0.086
+],
+"least": [
+0.024,
+0.0068,
+0.052,
+0.044
+],
+"most": [
+0.12,
+0.064,
+0.13,
+0.13
+]
+},
+"lambda'' uds, lambda' first two, product, from K": {
+"median": [
+6e-17,
+2.1e-16,
+1.2e-32
+],
+"least": [
+1.7e-17,
+1.1e-16,
+2.3e-33
+],
+"most": [
+1.6e-16,
+3.2e-16,
+3.9e-32
+]
+}
+},
+{
+"point": "moved to the forces 2",
+"x": 6.35,
+"m_S": 1000000.0,
+"degree of X L d, least": 18,
+"rows": [
+{
+"tan beta": 60.0,
+"string scale": 7.4e+17,
+"X L d: largest, for d, for s": [
+0.00019,
+0.00021,
+0.0002
+],
+"X Q Q Hd: largest, u d, u s": [
+0.29,
+0.00024,
+0.0017
+],
+"Xb u d Hu: largest, u d, u s": [
+0.00022,
+0.00011,
+0.00012
+],
+"amplitude K, pi": [
+6.1e-36,
+5.4e-36
+],
+"years, p to nu K, nu pi": [
+1.2e+43,
+1.5e+43
+],
+"life of the scalar X, s": 3e-22,
+"K: udd largest, uds; QdL largest, first two families": [
+0.79,
+0.78,
+1.3,
+1.0
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.1e-12,
+1.4e-12,
+1.4e-24
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 7.4e+17,
+"X L d: largest, for d, for s": [
+0.00017,
+0.00018,
+7e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.39,
+0.00042,
+0.0024
+],
+"Xb u d Hu: largest, u d, u s": [
+0.00047,
+0.00013,
+6.2e-05
+],
+"amplitude K, pi": [
+2.6e-36,
+5.3e-36
+],
+"years, p to nu K, nu pi": [
+6.3e+43,
+1.5e+43
+],
+"life of the scalar X, s": 4.9e-22,
+"K: udd largest, uds; QdL largest, first two families": [
+1.0,
+0.47,
+1.5,
+0.81
+],
+"lambda'' uds, lambda' first two, product, from K": [
+6.3e-13,
+1.1e-12,
+6.9e-25
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 7.4e+17,
+"X L d: largest, for d, for s": [
+0.00024,
+8.4e-05,
+0.00024
+],
+"X Q Q Hd: largest, u d, u s": [
+0.34,
+0.0032,
+0.022
+],
+"Xb u d Hu: largest, u d, u s": [
+0.0003,
+5.7e-05,
+0.00027
+],
+"amplitude K, pi": [
+7.3e-36,
+1.1e-36
+],
+"years, p to nu K, nu pi": [
+8e+42,
+3.4e+44
+],
+"life of the scalar X, s": 3.5e-22,
+"K: udd largest, uds; QdL largest, first two families": [
+1.9,
+0.64,
+1.5,
+1.5
+],
+"lambda'' uds, lambda' first two, product, from K": [
+8.6e-13,
+2.1e-12,
+1.8e-24
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 7.4e+17,
+"X L d: largest, for d, for s": [
+0.00017,
+0.00013,
+0.00017
+],
+"X Q Q Hd: largest, u d, u s": [
+0.25,
+0.00026,
+0.0016
+],
+"Xb u d Hu: largest, u d, u s": [
+0.00032,
+2.6e-05,
+5.4e-05
+],
+"amplitude K, pi": [
+1.7e-36,
+8.1e-37
+],
+"years, p to nu K, nu pi": [
+1.5e+44,
+6.6e+44
+],
+"life of the scalar X, s": 6.2e-22,
+"K: udd largest, uds; QdL largest, first two families": [
+1.5,
+0.2,
+1.6,
+1.6
+],
+"lambda'' uds, lambda' first two, product, from K": [
+2.7e-13,
+2.1e-12,
+5.8e-25
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 7.4e+17,
+"X L d: largest, for d, for s": [
+0.00013,
+0.00011,
+8.9e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.49,
+0.00097,
+0.011
+],
+"Xb u d Hu: largest, u d, u s": [
+0.00067,
+0.00019,
+0.00023
+],
+"amplitude K, pi": [
+5.7e-36,
+4.8e-36
+],
+"years, p to nu K, nu pi": [
+1.3e+43,
+1.8e+43
+],
+"life of the scalar X, s": 8.4e-22,
+"K: udd largest, uds; QdL largest, first two families": [
+1.4,
+0.69,
+1.4,
+1.4
+],
+"lambda'' uds, lambda' first two, product, from K": [
+9.3e-13,
+1.8e-12,
+1.7e-24
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 7.4e+17,
+"X L d: largest, for d, for s": [
+0.00016,
+0.0002,
+0.00013
+],
+"X Q Q Hd: largest, u d, u s": [
+0.42,
+0.0015,
+0.0041
+],
+"Xb u d Hu: largest, u d, u s": [
+0.00015,
+1.2e-05,
+5.8e-05
+],
+"amplitude K, pi": [
+3.2e-36,
+1.2e-36
+],
+"years, p to nu K, nu pi": [
+4.2e+43,
+3.2e+44
+],
+"life of the scalar X, s": 4.5e-22,
+"K: udd largest, uds; QdL largest, first two families": [
+1.4,
+0.39,
+1.4,
+1.4
+],
+"lambda'' uds, lambda' first two, product, from K": [
+5.3e-13,
+1.9e-12,
+1e-24
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 7.4e+17,
+"X L d: largest, for d, for s": [
+0.00012,
+0.00015,
+0.00012
+],
+"X Q Q Hd: largest, u d, u s": [
+0.34,
+0.00045,
+0.0056
+],
+"Xb u d Hu: largest, u d, u s": [
+0.00035,
+8.3e-05,
+7.2e-05
+],
+"amplitude K, pi": [
+3.3e-36,
+2.9e-36
+],
+"years, p to nu K, nu pi": [
+4e+43,
+5e+43
+],
+"life of the scalar X, s": 6.9e-22,
+"K: udd largest, uds; QdL largest, first two families": [
+1.3,
+0.54,
+1.2,
+1.2
+],
+"lambda'' uds, lambda' first two, product, from K": [
+7.2e-13,
+1.6e-12,
+1.2e-24
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 7.4e+17,
+"X L d: largest, for d, for s": [
+0.00016,
+9.9e-05,
+0.00011
+],
+"X Q Q Hd: largest, u d, u s": [
+0.11,
+0.00028,
+0.004
+],
+"Xb u d Hu: largest, u d, u s": [
+0.00019,
+6.6e-05,
+0.0001
+],
+"amplitude K, pi": [
+2.4e-36,
+1.5e-36
+],
+"years, p to nu K, nu pi": [
+7.4e+43,
+1.8e+44
+],
+"life of the scalar X, s": 6.5e-22,
+"K: udd largest, uds; QdL largest, first two families": [
+1.2,
+0.77,
+1.7,
+1.5
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1e-12,
+2e-12,
+2.1e-24
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 7.4e+17,
+"X L d: largest, for d, for s": [
+0.00022,
+8.4e-05,
+0.00014
+],
+"X Q Q Hd: largest, u d, u s": [
+0.2,
+0.00068,
+0.0039
+],
+"Xb u d Hu: largest, u d, u s": [
+0.0014,
+0.00028,
+0.00035
+],
+"amplitude K, pi": [
+9.1e-36,
+5.6e-36
+],
+"years, p to nu K, nu pi": [
+5.1e+42,
+1.4e+43
+],
+"life of the scalar X, s": 3.1e-22,
+"K: udd largest, uds; QdL largest, first two families": [
+1.7,
+0.43,
+1.6,
+1.2
+],
+"lambda'' uds, lambda' first two, product, from K": [
+5.8e-13,
+1.7e-12,
+9.7e-25
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 7.4e+17,
+"X L d: largest, for d, for s": [
+7.2e-05,
+9.8e-05,
+8.2e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.27,
+0.00029,
+0.0019
+],
+"Xb u d Hu: largest, u d, u s": [
+0.0004,
+0.00018,
+0.00021
+],
+"amplitude K, pi": [
+4.7e-36,
+4.1e-36
+],
+"years, p to nu K, nu pi": [
+1.9e+43,
+2.5e+43
+],
+"life of the scalar X, s": 1.6e-21,
+"K: udd largest, uds; QdL largest, first two families": [
+0.85,
+0.14,
+1.5,
+1.1
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.9e-13,
+1.5e-12,
+2.8e-25
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 7.4e+17,
+"X L d: largest, for d, for s": [
+0.00026,
+7.3e-05,
+0.00017
+],
+"X Q Q Hd: largest, u d, u s": [
+0.1,
+0.00017,
+0.00066
+],
+"Xb u d Hu: largest, u d, u s": [
+0.00088,
+0.0002,
+8.9e-05
+],
+"amplitude K, pi": [
+8e-36,
+3.4e-36
+],
+"years, p to nu K, nu pi": [
+6.7e+42,
+3.8e+43
+],
+"life of the scalar X, s": 3.2e-22,
+"K: udd largest, uds; QdL largest, first two families": [
+1.0,
+0.18,
+1.5,
+1.5
+],
+"lambda'' uds, lambda' first two, product, from K": [
+2.4e-13,
+2e-12,
+4.9e-25
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 7.4e+17,
+"X L d: largest, for d, for s": [
+0.00013,
+0.00014,
+9.3e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.39,
+0.00024,
+0.001
+],
+"Xb u d Hu: largest, u d, u s": [
+0.00049,
+9.6e-05,
+0.00015
+],
+"amplitude K, pi": [
+5e-36,
+3.1e-36
+],
+"years, p to nu K, nu pi": [
+1.7e+43,
+4.5e+43
+],
+"life of the scalar X, s": 6.8e-22,
+"K: udd largest, uds; QdL largest, first two families": [
+2.5,
+0.34,
+1.5,
+1.5
+],
+"lambda'' uds, lambda' first two, product, from K": [
+4.6e-13,
+2e-12,
+9.4e-25
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 7.4e+17,
+"X L d: largest, for d, for s": [
+0.0002,
+0.00011,
+7.9e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.083,
+0.00063,
+0.0011
+],
+"Xb u d Hu: largest, u d, u s": [
+0.00064,
+3.3e-05,
+0.00026
+],
+"amplitude K, pi": [
+6.6e-36,
+8.3e-37
+],
+"years, p to nu K, nu pi": [
+9.8e+42,
+6.2e+44
+],
+"life of the scalar X, s": 5.5e-22,
+"K: udd largest, uds; QdL largest, first two families": [
+1.6,
+0.47,
+0.98,
+0.88
+],
+"lambda'' uds, lambda' first two, product, from K": [
+6.4e-13,
+1.2e-12,
+7.6e-25
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 7.4e+17,
+"X L d: largest, for d, for s": [
+0.00017,
+7.6e-05,
+9.8e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.28,
+0.00082,
+0.0017
+],
+"Xb u d Hu: largest, u d, u s": [
+0.00017,
+4.4e-05,
+4.6e-05
+],
+"amplitude K, pi": [
+1e-36,
+7.8e-37
+],
+"years, p to nu K, nu pi": [
+4.2e+44,
+7e+44
+],
+"life of the scalar X, s": 6.8e-22,
+"K: udd largest, uds; QdL largest, first two families": [
+3.1,
+0.81,
+2.1,
+1.0
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.1e-12,
+1.4e-12,
+1.5e-24
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 7.4e+17,
+"X L d: largest, for d, for s": [
+0.0001,
+0.00013,
+0.00012
+],
+"X Q Q Hd: largest, u d, u s": [
+0.097,
+0.00095,
+0.014
+],
+"Xb u d Hu: largest, u d, u s": [
+0.00021,
+3.5e-05,
+9.9e-05
+],
+"amplitude K, pi": [
+7e-36,
+1.1e-36
+],
+"years, p to nu K, nu pi": [
+8.7e+42,
+3.7e+44
+],
+"life of the scalar X, s": 9.2e-22,
+"K: udd largest, uds; QdL largest, first two families": [
+1.1,
+0.98,
+1.1,
+0.93
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.3e-12,
+1.3e-12,
+1.7e-24
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 7.4e+17,
+"X L d: largest, for d, for s": [
+8.7e-05,
+0.00013,
+3.6e-05
+],
+"X Q Q Hd: largest, u d, u s": [
+0.29,
+0.00033,
+0.0013
+],
+"Xb u d Hu: largest, u d, u s": [
+0.00035,
+0.00013,
+9.4e-05
+],
+"amplitude K, pi": [
+2.9e-36,
+4e-36
+],
+"years, p to nu K, nu pi": [
+5.2e+43,
+2.7e+43
+],
+"life of the scalar X, s": 1.3e-21,
+"K: udd largest, uds; QdL largest, first two families": [
+1.5,
+0.18,
+1.4,
+1.4
+],
+"lambda'' uds, lambda' first two, product, from K": [
+2.4e-13,
+1.9e-12,
+4.7e-25
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 7.4e+17,
+"X L d: largest, for d, for s": [
+0.00016,
+0.00017,
+0.00011
+],
+"X Q Q Hd: largest, u d, u s": [
+0.13,
+0.00046,
+0.0013
+],
+"Xb u d Hu: largest, u d, u s": [
+0.0023,
+0.00065,
+0.001
+],
+"amplitude K, pi": [
+4e-35,
+2.6e-35
+],
+"years, p to nu K, nu pi": [
+2.6e+41,
+6.3e+41
+],
+"life of the scalar X, s": 4.6e-22,
+"K: udd largest, uds; QdL largest, first two families": [
+0.7,
+0.7,
+1.6,
+1.6
+],
+"lambda'' uds, lambda' first two, product, from K": [
+9.5e-13,
+2.2e-12,
+2.1e-24
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 7.4e+17,
+"X L d: largest, for d, for s": [
+0.00012,
+0.00012,
+0.00013
+],
+"X Q Q Hd: largest, u d, u s": [
+0.24,
+0.00071,
+0.0073
+],
+"Xb u d Hu: largest, u d, u s": [
+0.00044,
+6.2e-05,
+8.4e-05
+],
+"amplitude K, pi": [
+3.4e-36,
+1.7e-36
+],
+"years, p to nu K, nu pi": [
+3.7e+43,
+1.4e+44
+],
+"life of the scalar X, s": 6.6e-22,
+"K: udd largest, uds; QdL largest, first two families": [
+1.4,
+0.74,
+1.3,
+1.3
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1e-12,
+1.8e-12,
+1.8e-24
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 7.4e+17,
+"X L d: largest, for d, for s": [
+0.00015,
+0.00011,
+0.00016
+],
+"X Q Q Hd: largest, u d, u s": [
+0.016,
+7.4e-05,
+0.0021
+],
+"Xb u d Hu: largest, u d, u s": [
+0.00017,
+3.5e-05,
+3.5e-05
+],
+"amplitude K, pi": [
+1.3e-36,
+9.1e-37
+],
+"years, p to nu K, nu pi": [
+2.6e+44,
+5.2e+44
+],
+"life of the scalar X, s": 6.4e-22,
+"K: udd largest, uds; QdL largest, first two families": [
+0.98,
+0.49,
+1.4,
+1.0
+],
+"lambda'' uds, lambda' first two, product, from K": [
+6.6e-13,
+1.4e-12,
+9.4e-25
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 7.4e+17,
+"X L d: largest, for d, for s": [
+0.00014,
+6.9e-05,
+0.00015
+],
+"X Q Q Hd: largest, u d, u s": [
+0.24,
+0.00054,
+0.0035
+],
+"Xb u d Hu: largest, u d, u s": [
+0.0004,
+3.4e-05,
+0.00014
+],
+"amplitude K, pi": [
+2.3e-36,
+5.5e-37
+],
+"years, p to nu K, nu pi": [
+8.4e+43,
+1.4e+45
+],
+"life of the scalar X, s": 1.1e-21,
+"K: udd largest, uds; QdL largest, first two families": [
+1.0,
+0.17,
+1.5,
+1.5
+],
+"lambda'' uds, lambda' first two, product, from K": [
+2.3e-13,
+2e-12,
+4.6e-25
+]
+}
+],
+"tan beta": {
+"median": [
+60.0
+],
+"least": [
+60.0
+],
+"most": [
+60.0
+]
+},
+"string scale": {
+"median": [
+7.4e+17
+],
+"least": [
+7.4e+17
+],
+"most": [
+7.4e+17
+]
+},
+"X L d: largest, for d, for s": {
+"median": [
+0.00016,
+0.00012,
+0.00012
+],
+"least": [
+7.2e-05,
+6.9e-05,
+3.6e-05
+],
+"most": [
+0.00026,
+0.00021,
+0.00024
+]
+},
+"X Q Q Hd: largest, u d, u s": {
+"median": [
+0.26,
+0.00046,
+0.0022
+],
+"least": [
+0.016,
+7.4e-05,
+0.00066
+],
+"most": [
+0.49,
+0.0032,
+0.022
+]
+},
+"Xb u d Hu: largest, u d, u s": {
+"median": [
+0.00038,
+7.4e-05,
+0.0001
+],
+"least": [
+0.00015,
+1.2e-05,
+3.5e-05
+],
+"most": [
+0.0023,
+0.00065,
+0.001
+]
+},
+"amplitude K, pi": {
+"median": [
+4.1e-36,
+2.3e-36
+],
+"least": [
+1e-36,
+5.5e-37
+],
+"most": [
+4e-35,
+2.6e-35
+]
+},
+"years, p to nu K, nu pi": {
+"median": [
+2.8e+43,
+9.5e+43
+],
+"least": [
+2.6e+41,
+6.3e+41
+],
+"most": [
+4.2e+44,
+1.4e+45
+]
+},
+"life of the scalar X, s": {
+"median": [
+6.5e-22
+],
+"least": [
+3e-22
+],
+"most": [
+1.6e-21
+]
+},
+"K: udd largest, uds; QdL largest, first two families": {
+"median": [
+1.4,
+0.48,
+1.5,
+1.4
+],
+"least": [
+0.7,
+0.14,
+0.98,
+0.81
+],
+"most": [
+3.1,
+0.98,
+2.1,
+1.6
+]
+},
+"lambda'' uds, lambda' first two, product, from K": {
+"median": [
+6.5e-13,
+1.8e-12,
+9.8e-25
+],
+"least": [
+1.9e-13,
+1.1e-12,
+2.8e-25
+],
+"most": [
+1.3e-12,
+2.2e-12,
+2.1e-24
+]
+}
+},
+{
+"point": "moved to the forces 3",
+"x": 1.0,
+"m_S": 3000.0,
+"degree of X L d, least": 21,
+"rows": [
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+1.7e-05,
+2.2e-06,
+3.4e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.18,
+9.2e-06,
+0.00058
+],
+"Xb u d Hu: largest, u d, u s": [
+1.3e-07,
+1.3e-07,
+6.5e-08
+],
+"amplitude K, pi": [
+2.2e-34,
+3.6e-36
+],
+"years, p to nu K, nu pi": [
+8.5e+39,
+3.4e+43
+],
+"life of the scalar X, s": 3.5e-17,
+"K: udd largest, uds; QdL largest, first two families": [
+3.0,
+0.39,
+2.4,
+2.1
+],
+"lambda'' uds, lambda' first two, product, from K": [
+6.2e-16,
+3.3e-15,
+2.1e-30
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+5.8e-06,
+2.2e-06,
+7.7e-07
+],
+"X Q Q Hd: largest, u d, u s": [
+0.24,
+3.2e-06,
+7.9e-05
+],
+"Xb u d Hu: largest, u d, u s": [
+1.6e-07,
+9.3e-08,
+1.6e-07
+],
+"amplitude K, pi": [
+3e-35,
+2.1e-36
+],
+"years, p to nu K, nu pi": [
+4.7e+41,
+9.4e+43
+],
+"life of the scalar X, s": 2.7e-16,
+"K: udd largest, uds; QdL largest, first two families": [
+3.2,
+0.47,
+2.2,
+2.2
+],
+"lambda'' uds, lambda' first two, product, from K": [
+7.5e-16,
+3.5e-15,
+2.7e-30
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+1.1e-05,
+1.6e-06,
+3e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.21,
+1.2e-06,
+8.4e-05
+],
+"Xb u d Hu: largest, u d, u s": [
+7.7e-08,
+3.3e-08,
+7.7e-08
+],
+"amplitude K, pi": [
+2.3e-35,
+5.5e-37
+],
+"years, p to nu K, nu pi": [
+8.1e+41,
+1.4e+45
+],
+"life of the scalar X, s": 7.7e-17,
+"K: udd largest, uds; QdL largest, first two families": [
+3.2,
+1.7,
+2.1,
+2.1
+],
+"lambda'' uds, lambda' first two, product, from K": [
+2.8e-15,
+3.4e-15,
+9.4e-30
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+1.3e-05,
+3.2e-06,
+3.4e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.16,
+8e-07,
+8.9e-05
+],
+"Xb u d Hu: largest, u d, u s": [
+1.4e-07,
+1.4e-07,
+1.2e-07
+],
+"amplitude K, pi": [
+4.9e-35,
+4.7e-36
+],
+"years, p to nu K, nu pi": [
+1.8e+41,
+2e+43
+],
+"life of the scalar X, s": 5.5e-17,
+"K: udd largest, uds; QdL largest, first two families": [
+2.6,
+1.6,
+1.9,
+1.9
+],
+"lambda'' uds, lambda' first two, product, from K": [
+2.6e-15,
+3e-15,
+7.8e-30
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+1.6e-05,
+8.4e-07,
+3.2e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.31,
+2.9e-06,
+0.00036
+],
+"Xb u d Hu: largest, u d, u s": [
+1.5e-07,
+1.2e-07,
+1.5e-07
+],
+"amplitude K, pi": [
+5.2e-35,
+1.1e-36
+],
+"years, p to nu K, nu pi": [
+1.6e+41,
+3.7e+44
+],
+"life of the scalar X, s": 4.3e-17,
+"K: udd largest, uds; QdL largest, first two families": [
+3.2,
+2.0,
+2.1,
+2.0
+],
+"lambda'' uds, lambda' first two, product, from K": [
+3.3e-15,
+3.2e-15,
+1e-29
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+3.1e-06,
+1.7e-06,
+2.7e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.27,
+4.7e-06,
+0.00024
+],
+"Xb u d Hu: largest, u d, u s": [
+3.5e-08,
+3.5e-08,
+3.5e-08
+],
+"amplitude K, pi": [
+7e-35,
+1.4e-36
+],
+"years, p to nu K, nu pi": [
+8.8e+40,
+2.2e+44
+],
+"life of the scalar X, s": 5e-16,
+"K: udd largest, uds; QdL largest, first two families": [
+2.9,
+2.2,
+2.5,
+2.1
+],
+"lambda'' uds, lambda' first two, product, from K": [
+3.5e-15,
+3.3e-15,
+1.1e-29
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+8.6e-06,
+1.3e-06,
+2e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.21,
+9.1e-07,
+0.00011
+],
+"Xb u d Hu: largest, u d, u s": [
+1.5e-07,
+4.7e-08,
+1.5e-07
+],
+"amplitude K, pi": [
+2.5e-35,
+6.5e-37
+],
+"years, p to nu K, nu pi": [
+6.9e+41,
+1e+45
+],
+"life of the scalar X, s": 1.4e-16,
+"K: udd largest, uds; QdL largest, first two families": [
+3.3,
+1.5,
+2.3,
+2.3
+],
+"lambda'' uds, lambda' first two, product, from K": [
+2.4e-15,
+3.7e-15,
+8.8e-30
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+9.5e-06,
+1.9e-06,
+8.9e-07
+],
+"X Q Q Hd: largest, u d, u s": [
+0.069,
+1.5e-06,
+3.7e-05
+],
+"Xb u d Hu: largest, u d, u s": [
+1.3e-07,
+6.2e-08,
+1.3e-07
+],
+"amplitude K, pi": [
+1.2e-35,
+1.2e-36
+],
+"years, p to nu K, nu pi": [
+2.9e+42,
+3e+44
+],
+"life of the scalar X, s": 1.1e-16,
+"K: udd largest, uds; QdL largest, first two families": [
+2.9,
+0.8,
+1.9,
+1.8
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.3e-15,
+2.8e-15,
+3.6e-30
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+1.9e-05,
+8e-07,
+2.4e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.12,
+1e-05,
+7e-05
+],
+"Xb u d Hu: largest, u d, u s": [
+5.9e-08,
+5.4e-08,
+5.9e-08
+],
+"amplitude K, pi": [
+9.7e-36,
+1.4e-36
+],
+"years, p to nu K, nu pi": [
+4.6e+42,
+2.2e+44
+],
+"life of the scalar X, s": 3e-17,
+"K: udd largest, uds; QdL largest, first two families": [
+3.0,
+1.4,
+2.3,
+2.3
+],
+"lambda'' uds, lambda' first two, product, from K": [
+2.3e-15,
+3.6e-15,
+8.2e-30
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+8.3e-06,
+1.1e-06,
+3.4e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.17,
+9.5e-07,
+0.00014
+],
+"Xb u d Hu: largest, u d, u s": [
+1.5e-07,
+1.5e-07,
+8.7e-08
+],
+"amplitude K, pi": [
+2.7e-35,
+1.8e-36
+],
+"years, p to nu K, nu pi": [
+5.9e+41,
+1.4e+44
+],
+"life of the scalar X, s": 1.3e-16,
+"K: udd largest, uds; QdL largest, first two families": [
+2.5,
+2.5,
+2.2,
+1.7
+],
+"lambda'' uds, lambda' first two, product, from K": [
+4e-15,
+2.8e-15,
+1.1e-29
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+1.6e-05,
+8.3e-07,
+1.5e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.062,
+8.2e-07,
+1.7e-05
+],
+"Xb u d Hu: largest, u d, u s": [
+1.3e-07,
+1.3e-07,
+1.2e-07
+],
+"amplitude K, pi": [
+2.4e-36,
+1.1e-36
+],
+"years, p to nu K, nu pi": [
+7.4e+43,
+3.3e+44
+],
+"life of the scalar X, s": 4.4e-17,
+"K: udd largest, uds; QdL largest, first two families": [
+2.2,
+0.9,
+2.4,
+2.4
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.4e-15,
+3.8e-15,
+5.5e-30
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+7.9e-06,
+1.1e-06,
+1.2e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.24,
+1.3e-06,
+8.4e-05
+],
+"Xb u d Hu: largest, u d, u s": [
+1.1e-07,
+6e-08,
+1.1e-07
+],
+"amplitude K, pi": [
+1.6e-35,
+6.8e-37
+],
+"years, p to nu K, nu pi": [
+1.7e+42,
+9.2e+44
+],
+"life of the scalar X, s": 1.7e-16,
+"K: udd largest, uds; QdL largest, first two families": [
+2.3,
+2.3,
+2.2,
+2.1
+],
+"lambda'' uds, lambda' first two, product, from K": [
+3.7e-15,
+3.5e-15,
+1.3e-29
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+1e-05,
+1.7e-06,
+3.1e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.051,
+1.7e-06,
+6.6e-05
+],
+"Xb u d Hu: largest, u d, u s": [
+1.1e-07,
+2.5e-08,
+1.1e-07
+],
+"amplitude K, pi": [
+2e-35,
+5e-37
+],
+"years, p to nu K, nu pi": [
+1.1e+42,
+1.7e+45
+],
+"life of the scalar X, s": 9.2e-17,
+"K: udd largest, uds; QdL largest, first two families": [
+4.1,
+2.1,
+2.1,
+2.1
+],
+"lambda'' uds, lambda' first two, product, from K": [
+3.4e-15,
+3.3e-15,
+1.1e-29
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+1.2e-05,
+1.2e-06,
+2.6e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.18,
+6.1e-06,
+0.0003
+],
+"Xb u d Hu: largest, u d, u s": [
+9.7e-08,
+9.7e-08,
+3.6e-08
+],
+"amplitude K, pi": [
+6.5e-35,
+1.3e-36
+],
+"years, p to nu K, nu pi": [
+1e+41,
+2.5e+44
+],
+"life of the scalar X, s": 7.5e-17,
+"K: udd largest, uds; QdL largest, first two families": [
+3.4,
+1.9,
+2.3,
+2.3
+],
+"lambda'' uds, lambda' first two, product, from K": [
+3.1e-15,
+3.7e-15,
+1.1e-29
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+5.9e-06,
+1.4e-06,
+7.8e-07
+],
+"X Q Q Hd: largest, u d, u s": [
+0.062,
+1.9e-06,
+0.00011
+],
+"Xb u d Hu: largest, u d, u s": [
+8.2e-08,
+4.2e-08,
+8.2e-08
+],
+"amplitude K, pi": [
+2.7e-35,
+6.1e-37
+],
+"years, p to nu K, nu pi": [
+5.9e+41,
+1.2e+45
+],
+"life of the scalar X, s": 2.9e-16,
+"K: udd largest, uds; QdL largest, first two families": [
+2.8,
+1.7,
+2.6,
+2.2
+],
+"lambda'' uds, lambda' first two, product, from K": [
+2.8e-15,
+3.5e-15,
+9.7e-30
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+1e-05,
+8.4e-07,
+6.8e-07
+],
+"X Q Q Hd: largest, u d, u s": [
+0.18,
+1.9e-06,
+3e-05
+],
+"Xb u d Hu: largest, u d, u s": [
+1.6e-07,
+9.5e-08,
+1.6e-07
+],
+"amplitude K, pi": [
+4.3e-36,
+8.2e-37
+],
+"years, p to nu K, nu pi": [
+2.3e+43,
+6.3e+44
+],
+"life of the scalar X, s": 1.1e-16,
+"K: udd largest, uds; QdL largest, first two families": [
+2.4,
+0.72,
+2.4,
+2.4
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.1e-15,
+3.9e-15,
+4.5e-30
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+4.1e-06,
+2e-06,
+1.1e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.082,
+3e-06,
+1.3e-05
+],
+"Xb u d Hu: largest, u d, u s": [
+5e-08,
+4.6e-08,
+5e-08
+],
+"amplitude K, pi": [
+4.4e-36,
+1e-36
+],
+"years, p to nu K, nu pi": [
+2.2e+43,
+4.1e+44
+],
+"life of the scalar X, s": 4.9e-16,
+"K: udd largest, uds; QdL largest, first two families": [
+2.7,
+2.0,
+2.8,
+2.8
+],
+"lambda'' uds, lambda' first two, product, from K": [
+3.2e-15,
+4.6e-15,
+1.5e-29
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+5.8e-06,
+1.8e-06,
+1.3e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.15,
+4.9e-06,
+0.00013
+],
+"Xb u d Hu: largest, u d, u s": [
+1.7e-07,
+4.5e-08,
+1.7e-07
+],
+"amplitude K, pi": [
+4e-35,
+1.5e-36
+],
+"years, p to nu K, nu pi": [
+2.7e+41,
+1.9e+44
+],
+"life of the scalar X, s": 2.8e-16,
+"K: udd largest, uds; QdL largest, first two families": [
+2.5,
+0.61,
+2.2,
+2.2
+],
+"lambda'' uds, lambda' first two, product, from K": [
+9.8e-16,
+3.5e-15,
+3.4e-30
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+5.2e-06,
+1.2e-06,
+1.9e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.0099,
+6.9e-07,
+6e-05
+],
+"Xb u d Hu: largest, u d, u s": [
+6.3e-08,
+6e-08,
+6.3e-08
+],
+"amplitude K, pi": [
+1.2e-35,
+7.3e-37
+],
+"years, p to nu K, nu pi": [
+2.9e+42,
+8.1e+44
+],
+"life of the scalar X, s": 3.5e-16,
+"K: udd largest, uds; QdL largest, first two families": [
+3.2,
+2.1,
+2.1,
+2.1
+],
+"lambda'' uds, lambda' first two, product, from K": [
+3.4e-15,
+3.3e-15,
+1.1e-29
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+1.1e-05,
+4.1e-07,
+3.1e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.15,
+1.3e-06,
+6.2e-05
+],
+"Xb u d Hu: largest, u d, u s": [
+1.6e-07,
+1e-07,
+1.6e-07
+],
+"amplitude K, pi": [
+4.4e-36,
+4.4e-37
+],
+"years, p to nu K, nu pi": [
+2.2e+43,
+2.2e+45
+],
+"life of the scalar X, s": 8.7e-17,
+"K: udd largest, uds; QdL largest, first two families": [
+3.7,
+0.69,
+2.2,
+2.1
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.1e-15,
+3.3e-15,
+3.7e-30
+]
+}
+],
+"tan beta": {
+"median": [
+60.0
+],
+"least": [
+60.0
+],
+"most": [
+60.0
+]
+},
+"string scale": {
+"median": [
+1.9e+18
+],
+"least": [
+1.9e+18
+],
+"most": [
+1.9e+18
+]
+},
+"X L d: largest, for d, for s": {
+"median": [
+9.7e-06,
+1.3e-06,
+2.2e-06
+],
+"least": [
+3.1e-06,
+4.1e-07,
+6.8e-07
+],
+"most": [
+1.9e-05,
+3.2e-06,
+3.4e-06
+]
+},
+"X Q Q Hd: largest, u d, u s": {
+"median": [
+0.17,
+1.8e-06,
+8.4e-05
+],
+"least": [
+0.0099,
+6.9e-07,
+1.3e-05
+],
+"most": [
+0.31,
+1e-05,
+0.00058
+]
+},
+"Xb u d Hu: largest, u d, u s": {
+"median": [
+1.3e-07,
+6.1e-08,
+1.1e-07
+],
+"least": [
+3.5e-08,
+2.5e-08,
+3.5e-08
+],
+"most": [
+1.7e-07,
+1.5e-07,
+1.7e-07
+]
+},
+"amplitude K, pi": {
+"median": [
+2.4e-35,
+1.1e-36
+],
+"least": [
+2.4e-36,
+4.4e-37
+],
+"most": [
+2.2e-34,
+4.7e-36
+]
+},
+"years, p to nu K, nu pi": {
+"median": [
+7.5e+41,
+3.5e+44
+],
+"least": [
+8.5e+39,
+2e+43
+],
+"most": [
+7.4e+43,
+2.2e+45
+]
+},
+"life of the scalar X, s": {
+"median": [
+1.1e-16
+],
+"least": [
+3e-17
+],
+"most": [
+5e-16
+]
+},
+"K: udd largest, uds; QdL largest, first two families": {
+"median": [
+3.0,
+1.6,
+2.2,
+2.1
+],
+"least": [
+2.2,
+0.39,
+1.9,
+1.7
+],
+"most": [
+4.1,
+2.5,
+2.8,
+2.8
+]
+},
+"lambda'' uds, lambda' first two, product, from K": {
+"median": [
+2.7e-15,
+3.5e-15,
+9.1e-30
+],
+"least": [
+6.2e-16,
+2.8e-15,
+2.1e-30
+],
+"most": [
+4e-15,
+4.6e-15,
+1.5e-29
+]
+}
+},
+{
+"point": "moved to the forces 4",
+"x": 1.0,
+"m_S": 3000.0,
+"degree of X L d, least": 18,
+"rows": [
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+6.5e-06,
+1.2e-06,
+4.6e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.19,
+1.8e-06,
+1.4e-05
+],
+"Xb u d Hu: largest, u d, u s": [
+2e-08,
+2e-08,
+2.8e-09
+],
+"amplitude K, pi": [
+2.7e-36,
+3.6e-37
+],
+"years, p to nu K, nu pi": [
+5.7e+43,
+3.3e+45
+],
+"life of the scalar X, s": 1.7e-16,
+"K: udd largest, uds; QdL largest, first two families": [
+3.2,
+0.14,
+2.3,
+2.3
+],
+"lambda'' uds, lambda' first two, product, from K": [
+2.2e-16,
+3.7e-15,
+8.1e-31
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+1.8e-06,
+1.9e-06,
+1.6e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.25,
+1.1e-06,
+5e-05
+],
+"Xb u d Hu: largest, u d, u s": [
+2.4e-08,
+2.4e-08,
+1.1e-08
+],
+"amplitude K, pi": [
+1.6e-35,
+4.6e-37
+],
+"years, p to nu K, nu pi": [
+1.7e+42,
+2e+45
+],
+"life of the scalar X, s": 1.5e-15,
+"K: udd largest, uds; QdL largest, first two families": [
+2.6,
+0.41,
+2.0,
+1.7
+],
+"lambda'' uds, lambda' first two, product, from K": [
+6.5e-16,
+2.7e-15,
+1.8e-30
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+6.4e-06,
+1.6e-06,
+9.1e-07
+],
+"X Q Q Hd: largest, u d, u s": [
+0.22,
+3e-06,
+0.00018
+],
+"Xb u d Hu: largest, u d, u s": [
+1e-08,
+1e-08,
+6e-09
+],
+"amplitude K, pi": [
+5e-35,
+8.2e-37
+],
+"years, p to nu K, nu pi": [
+1.7e+41,
+6.3e+44
+],
+"life of the scalar X, s": 2.5e-16,
+"K: udd largest, uds; QdL largest, first two families": [
+3.5,
+1.9,
+2.0,
+1.9
+],
+"lambda'' uds, lambda' first two, product, from K": [
+3.1e-15,
+3.1e-15,
+9.5e-30
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+4.7e-06,
+1.8e-06,
+2.4e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.17,
+5.8e-07,
+6.6e-05
+],
+"Xb u d Hu: largest, u d, u s": [
+2.5e-08,
+2.5e-08,
+1e-08
+],
+"amplitude K, pi": [
+2.1e-35,
+4.7e-37
+],
+"years, p to nu K, nu pi": [
+9.9e+41,
+2e+45
+],
+"life of the scalar X, s": 3.5e-16,
+"K: udd largest, uds; QdL largest, first two families": [
+2.2,
+1.8,
+2.2,
+2.2
+],
+"lambda'' uds, lambda' first two, product, from K": [
+2.9e-15,
+3.5e-15,
+1e-29
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+5.9e-06,
+6.2e-07,
+3.4e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.33,
+1.8e-06,
+8.7e-05
+],
+"Xb u d Hu: largest, u d, u s": [
+2.6e-08,
+2.6e-08,
+8.8e-09
+],
+"amplitude K, pi": [
+9.2e-36,
+2e-37
+],
+"years, p to nu K, nu pi": [
+5e+42,
+1.1e+46
+],
+"life of the scalar X, s": 2.3e-16,
+"K: udd largest, uds; QdL largest, first two families": [
+3.0,
+3.0,
+2.3,
+2.3
+],
+"lambda'' uds, lambda' first two, product, from K": [
+4.9e-15,
+3.7e-15,
+1.8e-29
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+2.7e-06,
+1.2e-06,
+2.8e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.28,
+4e-06,
+9.4e-05
+],
+"Xb u d Hu: largest, u d, u s": [
+7.1e-09,
+7.1e-09,
+1.1e-10
+],
+"amplitude K, pi": [
+1.9e-35,
+7.9e-37
+],
+"years, p to nu K, nu pi": [
+1.2e+42,
+6.9e+44
+],
+"life of the scalar X, s": 8.9e-16,
+"K: udd largest, uds; QdL largest, first two families": [
+2.0,
+1.9,
+2.8,
+2.1
+],
+"lambda'' uds, lambda' first two, product, from K": [
+3e-15,
+3.5e-15,
+1e-29
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+3.1e-06,
+1.6e-06,
+2.4e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.22,
+2.8e-06,
+7.5e-05
+],
+"Xb u d Hu: largest, u d, u s": [
+1.7e-08,
+1.7e-08,
+1.4e-08
+],
+"amplitude K, pi": [
+2e-35,
+7.6e-37
+],
+"years, p to nu K, nu pi": [
+1e+42,
+7.5e+44
+],
+"life of the scalar X, s": 5.9e-16,
+"K: udd largest, uds; QdL largest, first two families": [
+3.2,
+1.5,
+2.4,
+2.4
+],
+"lambda'' uds, lambda' first two, product, from K": [
+2.4e-15,
+3.9e-15,
+9.3e-30
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+4.3e-06,
+1.7e-06,
+2.3e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.071,
+2.2e-06,
+0.00012
+],
+"Xb u d Hu: largest, u d, u s": [
+1.7e-08,
+1.7e-08,
+1.1e-08
+],
+"amplitude K, pi": [
+3.6e-35,
+6.6e-37
+],
+"years, p to nu K, nu pi": [
+3.3e+41,
+9.7e+44
+],
+"life of the scalar X, s": 4e-16,
+"K: udd largest, uds; QdL largest, first two families": [
+3.3,
+1.2,
+2.2,
+2.2
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.9e-15,
+3.6e-15,
+6.9e-30
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+9.1e-06,
+5.6e-07,
+3.5e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.13,
+5.7e-06,
+6.2e-05
+],
+"Xb u d Hu: largest, u d, u s": [
+1.1e-08,
+1.1e-08,
+3e-09
+],
+"amplitude K, pi": [
+6e-36,
+5.5e-37
+],
+"years, p to nu K, nu pi": [
+1.2e+43,
+1.4e+45
+],
+"life of the scalar X, s": 1.1e-16,
+"K: udd largest, uds; QdL largest, first two families": [
+3.3,
+1.3,
+2.3,
+2.3
+],
+"lambda'' uds, lambda' first two, product, from K": [
+2.1e-15,
+3.6e-15,
+7.5e-30
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+2.9e-06,
+6e-07,
+3.1e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.18,
+1.1e-06,
+1.9e-05
+],
+"Xb u d Hu: largest, u d, u s": [
+2.5e-08,
+2.5e-08,
+1e-09
+],
+"amplitude K, pi": [
+2e-36,
+1.6e-37
+],
+"years, p to nu K, nu pi": [
+1.1e+44,
+1.8e+46
+],
+"life of the scalar X, s": 7.4e-16,
+"K: udd largest, uds; QdL largest, first two families": [
+2.6,
+2.6,
+2.1,
+1.5
+],
+"lambda'' uds, lambda' first two, product, from K": [
+4.2e-15,
+2.4e-15,
+1e-29
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+6.7e-06,
+5.2e-07,
+1.9e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.065,
+7.9e-07,
+9.7e-06
+],
+"Xb u d Hu: largest, u d, u s": [
+2.5e-08,
+2.5e-08,
+3.5e-09
+],
+"amplitude K, pi": [
+8.6e-37,
+1.3e-37
+],
+"years, p to nu K, nu pi": [
+5.7e+44,
+2.4e+46
+],
+"life of the scalar X, s": 2.2e-16,
+"K: udd largest, uds; QdL largest, first two families": [
+1.9,
+0.7,
+2.8,
+2.2
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.1e-15,
+3.5e-15,
+4e-30
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+4e-06,
+9.2e-07,
+1.2e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.25,
+1.4e-06,
+9.7e-05
+],
+"Xb u d Hu: largest, u d, u s": [
+1.5e-08,
+1.5e-08,
+7.7e-09
+],
+"amplitude K, pi": [
+1.5e-35,
+2.3e-37
+],
+"years, p to nu K, nu pi": [
+1.8e+42,
+8.4e+45
+],
+"life of the scalar X, s": 6e-16,
+"K: udd largest, uds; QdL largest, first two families": [
+2.3,
+2.0,
+2.5,
+2.1
+],
+"lambda'' uds, lambda' first two, product, from K": [
+3.2e-15,
+3.3e-15,
+1.1e-29
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+2.7e-06,
+2.4e-06,
+2.4e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.054,
+2.3e-06,
+3.1e-05
+],
+"Xb u d Hu: largest, u d, u s": [
+1.2e-08,
+1.1e-08,
+1.2e-08
+],
+"amplitude K, pi": [
+1.3e-35,
+9.8e-37
+],
+"years, p to nu K, nu pi": [
+2.5e+42,
+4.5e+44
+],
+"life of the scalar X, s": 5.8e-16,
+"K: udd largest, uds; QdL largest, first two families": [
+3.8,
+2.8,
+2.0,
+2.0
+],
+"lambda'' uds, lambda' first two, product, from K": [
+4.5e-15,
+3.2e-15,
+1.4e-29
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+3.9e-06,
+6.3e-07,
+3.9e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.19,
+9.8e-06,
+0.00018
+],
+"Xb u d Hu: largest, u d, u s": [
+1.4e-08,
+1.4e-08,
+1.1e-09
+],
+"amplitude K, pi": [
+2e-35,
+1.1e-36
+],
+"years, p to nu K, nu pi": [
+1.1e+42,
+3.8e+44
+],
+"life of the scalar X, s": 4e-16,
+"K: udd largest, uds; QdL largest, first two families": [
+3.6,
+2.2,
+2.0,
+1.9
+],
+"lambda'' uds, lambda' first two, product, from K": [
+3.6e-15,
+3.1e-15,
+1.1e-29
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+1.9e-06,
+1.3e-06,
+1.4e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.064,
+2.5e-06,
+0.00022
+],
+"Xb u d Hu: largest, u d, u s": [
+1.1e-08,
+1.1e-08,
+6.6e-09
+],
+"amplitude K, pi": [
+4.9e-35,
+5.5e-37
+],
+"years, p to nu K, nu pi": [
+1.8e+41,
+1.4e+45
+],
+"life of the scalar X, s": 1.4e-15,
+"K: udd largest, uds; QdL largest, first two families": [
+2.8,
+1.4,
+2.4,
+2.0
+],
+"lambda'' uds, lambda' first two, product, from K": [
+2.3e-15,
+3.2e-15,
+7.3e-30
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+4e-06,
+7.5e-07,
+1.9e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.19,
+9e-07,
+2.2e-05
+],
+"Xb u d Hu: largest, u d, u s": [
+2.4e-08,
+2.4e-08,
+1.1e-08
+],
+"amplitude K, pi": [
+2.9e-36,
+1.9e-37
+],
+"years, p to nu K, nu pi": [
+5.2e+43,
+1.2e+46
+],
+"life of the scalar X, s": 5.3e-16,
+"K: udd largest, uds; QdL largest, first two families": [
+2.7,
+0.95,
+2.3,
+2.3
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.5e-15,
+3.7e-15,
+5.7e-30
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+2.1e-06,
+1.3e-06,
+1.3e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.086,
+1.4e-06,
+5.5e-05
+],
+"Xb u d Hu: largest, u d, u s": [
+9.3e-09,
+9.3e-09,
+2.5e-09
+],
+"amplitude K, pi": [
+1.3e-35,
+3.2e-37
+],
+"years, p to nu K, nu pi": [
+2.7e+42,
+4.2e+45
+],
+"life of the scalar X, s": 1.2e-15,
+"K: udd largest, uds; QdL largest, first two families": [
+2.8,
+2.0,
+2.8,
+2.8
+],
+"lambda'' uds, lambda' first two, product, from K": [
+3.2e-15,
+4.5e-15,
+1.5e-29
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+2e-06,
+2.1e-06,
+1.1e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.16,
+2.1e-06,
+4.1e-05
+],
+"Xb u d Hu: largest, u d, u s": [
+2e-08,
+1.5e-08,
+2e-08
+],
+"amplitude K, pi": [
+1.5e-35,
+7.3e-37
+],
+"years, p to nu K, nu pi": [
+2e+42,
+8.1e+44
+],
+"life of the scalar X, s": 1.3e-15,
+"K: udd largest, uds; QdL largest, first two families": [
+2.4,
+0.95,
+2.1,
+2.0
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.5e-15,
+3.2e-15,
+4.9e-30
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+2.3e-06,
+7.6e-07,
+1.4e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.01,
+5.7e-07,
+1.3e-05
+],
+"Xb u d Hu: largest, u d, u s": [
+1.2e-08,
+1.2e-08,
+3.6e-09
+],
+"amplitude K, pi": [
+1.7e-36,
+9.3e-38
+],
+"years, p to nu K, nu pi": [
+1.6e+44,
+4.9e+46
+],
+"life of the scalar X, s": 1.4e-15,
+"K: udd largest, uds; QdL largest, first two families": [
+3.4,
+1.6,
+2.2,
+2.1
+],
+"lambda'' uds, lambda' first two, product, from K": [
+2.6e-15,
+3.4e-15,
+8.9e-30
+]
+},
+{
+"tan beta": 60.0,
+"string scale": 1.9e+18,
+"X L d: largest, for d, for s": [
+2.8e-06,
+3.4e-07,
+2.8e-06
+],
+"X Q Q Hd: largest, u d, u s": [
+0.16,
+3.3e-06,
+2.9e-05
+],
+"Xb u d Hu: largest, u d, u s": [
+2.6e-08,
+2.6e-08,
+9e-09
+],
+"amplitude K, pi": [
+1.7e-36,
+1.9e-37
+],
+"years, p to nu K, nu pi": [
+1.6e+44,
+1.2e+46
+],
+"life of the scalar X, s": 7.6e-16,
+"K: udd largest, uds; QdL largest, first two families": [
+3.1,
+1.1,
+2.6,
+2.6
+],
+"lambda'' uds, lambda' first two, product, from K": [
+1.8e-15,
+4.3e-15,
+7.8e-30
+]
+}
+],
+"tan beta": {
+"median": [
+60.0
+],
+"least": [
+60.0
+],
+"most": [
+60.0
+]
+},
+"string scale": {
+"median": [
+1.9e+18
+],
+"least": [
+1.9e+18
+],
+"most": [
+1.9e+18
+]
+},
+"X L d: largest, for d, for s": {
+"median": [
+3.5e-06,
+1.2e-06,
+2.3e-06
+],
+"least": [
+1.8e-06,
+3.4e-07,
+9.1e-07
+],
+"most": [
+9.1e-06,
+2.4e-06,
+4.6e-06
+]
+},
+"X Q Q Hd: largest, u d, u s": {
+"median": [
+0.17,
+1.9e-06,
+5.8e-05
+],
+"least": [
+0.01,
+5.7e-07,
+9.7e-06
+],
+"most": [
+0.33,
+9.8e-06,
+0.00022
+]
+},
+"Xb u d Hu: largest, u d, u s": {
+"median": [
+1.7e-08,
+1.6e-08,
+7.1e-09
+],
+"least": [
+7.1e-09,
+7.1e-09,
+1.1e-10
+],
+"most": [
+2.6e-08,
+2.6e-08,
+2e-08
+]
+},
+"amplitude K, pi": {
+"median": [
+1.4e-35,
+4.7e-37
+],
+"least": [
+8.6e-37,
+9.3e-38
+],
+"most": [
+5e-35,
+1.1e-36
+]
+},
+"years, p to nu K, nu pi": {
+"median": [
+2.3e+42,
+2e+45
+],
+"least": [
+1.7e+41,
+3.8e+44
+],
+"most": [
+5.7e+44,
+4.9e+46
+]
+},
+"life of the scalar X, s": {
+"median": [
+5.9e-16
+],
+"least": [
+1.1e-16
+],
+"most": [
+1.5e-15
+]
+},
+"K: udd largest, uds; QdL largest, first two families": {
+"median": [
+2.9,
+1.6,
+2.3,
+2.2
+],
+"least": [
+1.9,
+0.14,
+2.0,
+1.5
+],
+"most": [
+3.8,
+3.0,
+2.8,
+2.8
+]
+},
+"lambda'' uds, lambda' first two, product, from K": {
+"median": [
+2.5e-15,
+3.5e-15,
+9.1e-30
+],
+"least": [
+2.2e-16,
+2.4e-15,
+8.1e-31
+],
+"most": [
+4.9e-15,
+4.5e-15,
+1.8e-29
+]
+}
+}
+]
+}

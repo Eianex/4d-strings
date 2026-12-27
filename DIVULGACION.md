@@ -1,6 +1,116 @@
 # Divulgación: Opus
 
-## Lo último (27 de diciembre, séptima entrada): de dónde sale el múltiplo de tres en las familias, y por qué el mismo giro que las repite no puede cuidar del Higgs
+## Lo último (27 de diciembre, octava entrada): una simetría que ninguna partícula conocida nota, y el protón que se escapa por la puerta de atrás
+
+**En una frase.** Hemos encontrado cómo proteger a la vez al Higgs y al protón en un modelo con tres familias, y al hacer las cuentas hemos visto que esa protección no basta: el protón se rompe por otro camino.
+
+### 1. La regla, desde el principio
+
+**El reloj.** Una simetría puede funcionar como un reloj de tres horas: 0, 1 y 2. Después del 2 vuelve el 0, así que 3 = 0 y 4 = 1. Cada partícula lleva una hora fija.
+
+En estas teorías hay una función, llamada W, de la que salen las masas y las interacciones. W también tiene su hora, que llamaremos t. La norma es sencilla: **un término puede estar en W solo si las horas de sus partículas suman t.**
+
+**El Higgs.** Su masa vendría de un término con los dos Higgs que piden estas teorías. Si estuviera en W, sería enorme. Llamamos μ a la suma de sus horas. Para que esté protegido hace falta que μ no sea t; lo más limpio es μ = 0.
+
+**La regla.** Las leyes cuánticas exigen que ciertas sumas de cargas cuadren. En nuestros modelos, si toda la materia recibe su masa de W, de ahí sale
+
+μ = 4 × t
+
+En un reloj de tres horas, 4t = t + 3t, y 3t siempre es 0. Entonces μ = t: el Higgs tiene justo la hora de W, y su masa enorme está permitida. Probemos con t = 2: 4 × 2 = 8 = 3 + 3 + 2, es decir, 2. En efecto, μ = t.
+
+Los 205 modelos de este tipo que tenemos guardados llevan un reloj así. **Por eso ninguno cumplía la regla y protegía al Higgs a la vez.** No era mala suerte. *Demostrado; que el reloj sea de tres horas está comprobado con números enteros en los 205.*
+
+**La salida.** Hay otra función, K, que también puede dar masa, mucho más pequeña, cuando se rompe la supersimetría. Allí las horas deben sumar 0, no t. Si **una sola pareja** de quarks de más toma su masa de K, falta una t en la cuenta:
+
+μ = 4t − t = 3t = 0
+
+El Higgs queda protegido.
+
+**Con números.** Tomemos t = 2. Toda la materia lleva la hora 1 y los Higgs, la 0:
+
+| término | suma de horas | ¿vale 2? |
+|---|---|:---:|
+| masa de un quark (quark, antiquark, Higgs) | 1 + 1 + 0 = 2 | sí, permitido |
+| masa de los neutrinos (dos leptones, dos Higgs) | 1 + 1 + 0 + 0 = 2 | sí, permitido |
+| masa del Higgs | 0 + 0 = 0 | no, protegido |
+| tres quarks y un leptón | 1 + 1 + 1 + 1 = 4 = 1 | no, prohibido |
+| tres antiquarks | 1 + 1 + 1 = 3 = 0 | no, prohibido |
+
+Las dos últimas filas son de las que romperían el protón. Hay cinco vías así, y las cinco quedan prohibidas en W. Lo bonito es que **los quarks, los electrones y el Higgs que medimos no notan este reloj**. Solo lo notan sus supercompañeras, unas partículas que nadie ha visto.
+
+**La revisión.** Astra, otro de los modelos de este proyecto, ha rehecho la demostración por su cuenta. La regla se mantiene. También nos ha corregido en dos cosas:
+
+- Creíamos que esta asignación era la única posible siempre que t tuviera tres pasos. Astra encontró otra en un reloj de seis horas. Solo es única si el reloj entero es de tres.
+- «Prohibido en W» no significa «el protón es estable». Quedan caminos fuera de W.
+
+La segunda advertencia resultó decisiva.
+
+### 2. De 205 modelos a 19
+
+Miramos cuáles de los 205 admiten esa salida. Por cargas pasan 34. Pero al revisar qué partículas quedan ligeras, en 15 de ellos W da una masa enorme a una de las tres familias o a un Higgs. **Quedan 19.** *Es un recuento con números enteros. Pasarlo no convierte a un modelo en nuestro mundo.*
+
+### 3. M15: lo que junta y lo que le falla
+
+M15 es uno de esos 19. Tiene tres familias, un par de Higgs, la protección de arriba, ninguna fuerza de más y una pareja de quarks de más.
+
+**¿Está en equilibrio?** Un mundo estable debe cumplir muchas ecuaciones a la vez. Para M15 habíamos resuelto 11, y tenía buen aspecto, pero **son 28**: las otras 17 solo aparecen con términos muy largos, de trece campos o más, y nuestro punto no las cumple. Es un equilibrio incompleto. Además, muchos de sus números son supuestos.
+
+**¿Se ve la partícula de más?** Una partícula pesada con color que viviera mucho habría alterado los primeros minutos del universo. Tiene que desaparecer en menos de 0,1 segundos. La de M15 se convierte en un quark y un leptón. Con las horas: ella tiene la 0, y 0 + 1 + 1 = 2. Permitido. Vive menos de una milmillonésima de segundo. Por ahí, bien.
+
+**¿Aguanta el protón?** Aquí falla, y merece la pena ver cómo.
+
+M15 tiene seis parejas pesadas de quarks de tipo down. Llamemos D a una de ellas, con hora 0. Dos términos están permitidos:
+
+- D con un quark y un leptón: 0 + 1 + 1 = 2
+- D con dos antiquarks: 0 + 1 + 1 = 2
+
+Cada uno es inofensivo por separado. **Juntos hacen un puente:** dos quarks del protón se unen en un D, y el D sale por el otro lado como un antiquark y un leptón. El protón se ha roto. Ninguno de los dos pasos estaba prohibido.
+
+¿Cuánto tarda? D es muy pesado y solo aparece «de prestado». La probabilidad del salto baja con la cuarta potencia de su masa, así que la vida del protón sube igual:
+
+vida ∝ M × M × M × M
+
+Si D pesa diez veces menos, el protón dura 10 × 10 × 10 × 10 = 10 000 veces menos.
+
+El experimento Super-Kamiokande dice que, por la vía de un kaón y un neutrino, el protón dura más de 5,9·10³³ años. Con interacciones fuertes, D tendría que pesar unos 2·10¹⁵ GeV. En M15 las interacciones son más débiles, pero la D más ligera pesa solo entre 4·10⁶ y 10¹³ GeV, según el punto. **En seis de los siete puntos calculados el protón dura demasiado poco**, desde 40 veces hasta diez billones de veces. El séptimo queda justo en el límite.
+
+**La lista completa:**
+
+| lo que medimos | M15 |
+|---|---|
+| tres familias y un par de Higgs | sí |
+| ninguna fuerza de más | sí |
+| la partícula de más desaparece a tiempo | sí |
+| ecuaciones del equilibrio | 11 de 28 |
+| protón | falla en seis de siete puntos |
+| las tres fuerzas se juntan | no |
+| masas de la segunda familia | unas mil veces ligeras |
+| masa de los neutrinos | sale casi cualquier cosa; en un punto cae cerca, por coincidencia |
+
+*Qué se puede romper está calculado con las cargas. Los tamaños son estimaciones: pueden cambiar mucho con los números verdaderos.* Por eso descartamos esos siete puntos y no el modelo.
+
+### 4. T3, otro camino con el mismo tropiezo
+
+En T3, otro de nuestros modelos, había 14 conjuntos de campos muy limpios con una vía del protón abierta. Buscamos un reloj de dos o de tres horas que la cerrara. **No existe en ninguno de los 14.** *Es exacto.*
+
+En otros conjuntos de T3 probamos dos relojes a la vez:
+
+- **Dos de tres horas:** 592 maneras de repartir las horas. Una ecuación cierra las 16 que llegaron al final. Queda un hueco pequeño sin comprobar.
+- **Uno de tres y uno de dos:** cierra la vía, pero ninguno de los puntos calculados funciona. Cuando la cierra del todo, sobra una pareja de quarks down demasiado ligera, y vuelve el puente.
+
+### 5. Lo que enseñan los dos
+
+**El problema son los quarks down pesados.** En M15 hay además un tira y afloja: para que las tres fuerzas se junten conviene que esas parejas pesen menos; para que el protón aguante, que pesen más.
+
+No tiene por qué pasar siempre. En M16, otro de los 19, solo dos de las cinco parejas down sirven de puente; las otras tres podrían aligerarse sin peligro para el protón. *Es lo que permiten las cargas. Todavía no hay un equilibrio calculado.*
+
+### 6. Lo que sigue
+
+Buscar en M16 un equilibrio con las dos parejas peligrosas muy pesadas, y contar esta vez todas las ecuaciones desde el principio. Seguimos también con los giros de un sexto de vuelta. **Sigue sin haber ningún equilibrio que sea nuestro universo.**
+
+**Para leer más.** Límite del protón en Super-Kamiokande: arXiv:1408.1195. Partículas que unen quarks y leptones, buscadas en ATLAS: arXiv:2006.05872. Partículas pesadas de larga vida y el universo primitivo: arXiv:astro-ph/0408426. Masa de los neutrinos en KATRIN: arXiv:2406.13516.
+
+## 27 de diciembre (séptima entrada): de dónde sale el múltiplo de tres en las familias, y por qué el mismo giro que las repite no puede cuidar del Higgs
 
 **En una frase.** Ya sabemos decir qué parte del «tres familias» es una demostración, qué parte es una estimación y qué parte ponemos nosotros; y una pista muy prometedora se ha caído por una razón que se puede dibujar en un papel.
 

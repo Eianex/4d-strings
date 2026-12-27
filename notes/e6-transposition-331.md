@@ -5159,7 +5159,7 @@ Por tanto 4t = 0 no basta por sí solo.
 
 **Número de familias (R8286).** La protección automática vale para n ≡ 3 o 5 (mód. 6). Entre 2 y 5, solo n = 3 admite también la ordinaria contra QQQL. **Coherencia, no derivación del tres:** usa órdenes hechos de 2 y 3, supersimetría, un par de Higgs y niveles unificados.
 
-**Una d ligera con t de orden 3 (R8292).** μ neutro y las cinco vías prohibidas; pide un elemento de orden 9, que A₂³ no tiene.
+**Una d ligera con t de orden 3 (R8292).** μ neutro y las cinco vías prohibidas; pide un elemento de orden 9, que A₂³ no tiene. *Integración 30: sí los hay, pero solo con tres o más parejas de K (R8441).*
 
 **Listas (R8287).** De 1 169 elecciones con rangos 3, 3, 3 en M1, M2 y M4, ninguna da las dos mezclas con simetría exacta. Elecciones del Higgs, no universos.
 
@@ -5395,6 +5395,95 @@ Informe: `z3-contents.md`. Un autor. Cambio en un programa común: `e62f_set_rul
 
 **Identificadores sin usar:** R8409 a R8419, R8513 a R8519, R8554 a R8559 y R8574 a R8579.
 
+## 297. Revisión de Astra de R8284 y R8443
+
+Primera revisión de esta relación por otro modelo: **Astra**, R2403 y R2404, `notes/astra-proton-classes.md` y `tests/test_astra_proton_classes.py` en `model/astra` (commit c1c36ed2, PR #940). No están aún en `dev` ni en esta rama: el registro no los usa como dependencia.
+
+- **R8284 se mantiene** bajo E1, E2 y sus hipótesis (todas las parejas desde W, un axión universal). Prueba propia, sin nuestros programas.
+- **R8443 se limita a un carácter de orden 3.** Con μ = 0 y k ≡ l ≡ 1 (mód. 3), P = 3Q + L y X = L + H_u: los vetos dan P = 2t y X = 2t + s, con 2s = 0. En Z₃, s = 0. En Z₆, θ = 1 y t = 2, la elección (Q, u, d, L, e, H_u, H_d) = (0, 2, 2, 4, 4, 0, 0) da X = 4 en vez de 1, y la hipercarga no cambia X: fijar solo el orden de t no basta. No es un contraejemplo a los 34 contenidos.
+- **Lo que W no vigila.** udd y QdL tienen clase s: con s = 0 los permite K. Los contactos QQ u†e† y QL u†d† tienen clase 0 en ambas extensiones: dimensión 6 permitida con la simetría exacta. **De estas reglas no sale una vida media.**
+- **Recuento.** Un adjunto real (W u 8) con masa propia cuenta media pareja.
+
+## 298. R8440 a R8452, R8620 y R8621: una pareja con masa de K
+
+Informes: `relations-3.md` y `m15-physics.md` (sección 1). Un autor cada uno.
+
+**Por qué R8284 no se realiza (R8440, *symbolic*).** En A₂³ sin media vuelta las etiquetas dan 3t = 0; μ = 4t = 0; luego t = 0. 0 de 205 contenidos. Tampoco la versión de orden 9 con todo desde W (R8441).
+
+**Con parejas de K.** k = n_Q + n_d + 4n₈ − n_L − n_e − n_W y l = n_Q − n_u − n_d + n_L − 3n₈ + 2n_W:
+
+μ = (4 − k)t,  3(3Q + L) = (8 + l)t − 4μ.
+
+- Con t de orden 3, μ es neutro si y solo si k ≡ 1 (R8442). Con k ≡ l ≡ 1 y un carácter Z₃: materia en la clase de θ, Higgs en 0, los cinco operadores fuera de W (R8443). La anomalía es solo de gauginos e higgsinos (R8444).
+- **Los mismos k y l son los cambios de pendiente** de 1/α₂ + 1/α_Y − (8/3)/α₃ (−2k) y de 1/α₂ − 1/α₃ (l) (R8446). Los patrones que ayudarían a las fuerzas, {d} y {Q,u}, piden orden 9 y no aparecen con dos parejas de K o menos (R8447).
+- Clase de e^(−2πnS): R8448, *heuristic*.
+
+**Filtro.** 34 de 205 por cargas y D = 0 (R8445); **19 conservan el espectro ligero** (R8621): 15 {Q}, 4 {L,e}, 0 {u,d}. M1 y M4 caen. Clases (c, −c) de la pareja: c = 2 quita una familia; L con c = 1 quita H_d (R8620). *Tres recuentos distintos dan 34: los de R8402 (Z₃ del protón), los de R8441 (trialidad) y estos.*
+
+**Contenido 10** por debajo de 20 vevs: 20 minutos, 26 rondas, unos mil conjuntos y ninguno pasa. **Sin agotar: no hay conclusión** y no se registra nada.
+
+## 299. R8449 a R8452 y R8622 a R8634: M15 (3D9BBDB6B447)
+
+**Cero incompleto.** F = D = 0 con 42 vevs para W cortado a grado 12, tres sorteos (mayor vev 0,32, 0,32 y 0,44; V < 10⁻¹¹⁸), **pero 17 de sus 28 ecuaciones F entran desde grado 13 o 15 y el punto no las cumple** (R8449, R8630). Con esos vevs hay como mucho 26 incógnitas; con los 51 neutros de clase 0, 29, sin buscar. Tamaños cúbicos exactos; fases cúbicas y grados 4 a 12, sorteados.
+
+| cuestión | resultado | estado |
+|---|---|---|
+| ligeras (R8450) | tres familias, H_u, H_d, una pareja Q | *numerical* |
+| simetría (R8629) | Modelo Estándar × Z₃; caso s = 0 | *numerical*, enteros |
+| pareja Q (R8622, R8623) | X L d en W; de 10⁻²² a 5·10⁻¹⁰ s | canal, enteros; vida, sorteada |
+| parejas d (R8624) | cinco de seis: tres a QL y ud, dos a QQ y ue | *numerical*, enteros |
+| p → νK⁺ (R8625) | bajo 5,9·10³³ años en seis de siete puntos, por 40 a 10¹³; el séptimo, 4·10³³ | sorteado, orden de magnitud |
+| intercambio de X (R8626) | en el cero 3, m_S ≳ 12 TeV | igual |
+| udd y QdL desde K (R8628) | pasan por cinco órdenes o más | igual |
+| fuerzas (R8451) | fallo 4,7; 3,3 moviendo; 2,2 solo con α ≈ 1 | un lazo |
+| neutrinos (R8631) | 10⁻¹¹ a 10⁹ eV; coincidencia en el cero 3 | sorteado |
+| m_S (R8632, R8633) | elegida: ninguna fuerza oculta en el punto | R8633 *heuristic* |
+| materia oscura (R8634) | ninguna protegida | *heuristic* |
+
+Caen los puntos, no el contenido. **Elegidos:** contenido, vevs, punto, pareja de K, m_S. **Reproducidas:** cero cantidades medidas.
+
+**DC325ED092F7 (R8452).** Un cero a 53 vevs se pierde a grado 10; otro a 47 llega a 12 con un vev de 0,56. En `relations-3.md` se llama M16; desde el 27 de diciembre **M16 es B5D572C08D8E**.
+
+**Fuerzas contra protón (R8627).** Fallo mínimo a un lazo con masas libres, las d peligrosas en 10⁻² M_s y m_S = 10 TeV: M15, 1,1; M16 (2 peligrosas de 5), 0; M9 (3 de 6), 0. En los mismos datos DC325ED092F7 (6) también da 0, con 1/α = 3,7. Es lo que dejan las cargas.
+
+## 300. R8520 a R8535: T3 y los 14 conjuntos de tipo GH1
+
+Informe: `t3-gh1.md`. Un autor.
+
+- **W es neutra bajo toda simetría de orden 2** (R8520): una R hecha de 2 y 3 es de orden 3.
+- **Los 14 conjuntos** guardan una sola, R de orden 3, que permite udd y QdL (R8521); apagar un vev no crea otra (R8522). Causa: las compañeras de los sextetes dejan dos d ligeros en la clase peligrosa (R8523). Contesta la pregunta de la sección 289.
+- **Patrones sin parejas u, d, e de más (R8524).** Z₃ᴿ sola: 153 permiten udd, 0 lo prohíben. Con Z₂: 256 lo prohíben. Con otra Z₃: 592.
+- **Z₃ᴿ × Z₃, cerrado salvo un hueco (R8533 a R8535, *symbolic*).** 592 → 8 con todos los pares masivos → 16 conjuntos con D = 0 → 0, por F = a·b·(1 + pares que abren un plano). Hueco: que el paréntesis se anule con un plano grande.
+- **Z₃ᴿ × Z₂.** A 24 vevs o más de GH1 (R8525). Entre los guardados, 239 de 542 prohíben udd en W y ninguno también QdL (R8526). *Estos dos se registran como `numerical`, no `symbolic`: el recuento salió de programas que no están en el repositorio.*
+
+| punto (R8527 a R8531, coeficientes supuestos desde grado 4) | direcciones fijas | ecuaciones sin término a grado 12 | problema |
+|---|---|---:|---|
+| GU1, dos neutrinos | 12 de 16 | 5 | udd = 0 también en K; pareja d demasiado ligera |
+| GW1, un neutrino | 8 de 16 | 4 | K devuelve udd ≈ 0,7·M_K/M_d |
+
+**Ninguno certificado.** En el mejor, compañeras por encima de 3,6·10¹¹ GeV y fuerzas a más de 4. Resueltos 32 de 239. **R8532:** el par que rompe B − L es dirección de crecimiento de un plano; cambia tamaños, no qué está prohibido.
+
+## 301. Clasificación y estado
+
+| clase | estado | motivo |
+|---|---|---|
+| R8284 en A₂³ sin media vuelta | descartado | 3t = 0 y 4t = 0 |
+| una pareja {Q} o {L,e} desde K | abierto | 19 contenidos por cargas |
+| M15 | candidato con reservas | cero incompleto; ningún punto pasa protón, neutrinos y fuerzas |
+| M16 | abierto | dos d peligrosas; sin vacío |
+| GH1: salida por simetría en sus 14 conjuntos | descartado | exacto para órdenes 2 y 3 |
+| T3 | abierto | falta Z₃ᴿ × Z₂ entera |
+
+**Lo común.** Las parejas d pesadas son el obstáculo entre protón y fuerzas: la protección en W no las ve (M15) y, si se cierra udd del todo, queda una ligera (T3). En M15 acercar las fuerzas pide aligerarlas. No es un teorema.
+
+**Vacíos buenos: ninguno.** M1, M2 y M14, sin cambios.
+
+**En marcha, sin conclusiones aquí:** `order6` (R8580 a R8599), `relations-4` (R8600 a R8619) y `m16` (R8640 a R8659).
+
+**Dudas.** (1) Los informes integrados son de un autor y un código; Astra revisó R8284 y R8443, no los modelos. (2) Las clases de M15 y su comprobación salen de las mismas etiquetas. (3) «Conserva el espectro ligero» supone que W da masa a todo lo permitido. (4) En 48 contenidos no se recorrieron los caracteres que giran campos ocultos. (5) Que la pareja extra tenga siempre la clase del Higgs se observa, no se deduce.
+
+**Identificadores sin usar:** R8453 a R8459, R8536 a R8539 y R8635 a R8639.
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -5407,7 +5496,9 @@ Informe: `z3-contents.md`. Un autor. Cambio en un programa común: `e62f_set_rul
 
 ## Siguiente paso
 
-**Lo primero (origen, secciones 293 y 294, `order6`, en marcha).** Z₆-II con una línea de orden 3: ¿recupera el múltiplo de 3, y puede la media vuelta que da W → −W ser de un plano distinto del que triplica las familias, con una clase por tipo de materia? **(Vacíos, sección 295)** Pasar el lema del campo obligado y la criba «una d y tres matrices» (`z3_contents_exact.py`, `z3_contents_minimal.py`) a los modelos del caso 20 que ya están en la ventana de fuerzas. **(Interacciones, `t3-gh1`, en marcha)** Los 14 conjuntos del tipo de GH1. **(Relaciones)** Integrar `relations-3`, ya cerrada. **(Hueco finito, sección 294)** Media vuelta del plano sin línea, sola, con hipercarga general y al menos tres parejas Q extra, filtrada por la regla del 2 + 1. **(M14, sección 275)** Sus dos cúbicos y los udd.
+**Lo primero (viabilidad, sección 299, `m16`, en marcha).** M16, patrón {Q}: conjunto de vevs que dé a las dos parejas d peligrosas masa de un término cúbico o cuártico; contar las ecuaciones F **a todos los grados** (menor grado de cada campo de la clase de W) antes de buscar el cero; después, el mismo punto para protón, fuerzas y neutrinos. **(Relaciones, `relations-4`, en marcha)** Coeficientes exactos de M15 en lugar de sorteos. **(Interacciones, sección 300)** T3 con Z₃ᴿ × Z₂: los 256 patrones con todas las combinaciones del grupo oculto (`t3_gh1_two.py`, falta el levantamiento módulo 2), quedándose con los que den a cada pareja d una masa de W de grado 5 o menos y dos neutrinos encendidos. **(Origen, `order6`, en marcha)** Z₆-II con una línea de orden 3.
+
+Anteriores (27 de diciembre, séptima entrada): **Lo primero (origen, secciones 293 y 294, `order6`, en marcha).** Z₆-II con una línea de orden 3: ¿recupera el múltiplo de 3, y puede la media vuelta que da W → −W ser de un plano distinto del que triplica las familias, con una clase por tipo de materia? **(Vacíos, sección 295)** Pasar el lema del campo obligado y la criba «una d y tres matrices» (`z3_contents_exact.py`, `z3_contents_minimal.py`) a los modelos del caso 20 que ya están en la ventana de fuerzas. **(Interacciones, `t3-gh1`, en marcha)** Los 14 conjuntos del tipo de GH1. **(Relaciones)** Integrar `relations-3`, ya cerrada. **(Hueco finito, sección 294)** Media vuelta del plano sin línea, sola, con hipercarga general y al menos tres parejas Q extra, filtrada por la regla del 2 + 1. **(M14, sección 275)** Sus dos cúbicos y los udd.
 
 Anteriores (27 de diciembre, sexta entrada): **Lo primero (origen, sección 288, `origin-7`, en marcha).** Qué geometría abre el par neutro de tipo giro del sector 3 de M1 (R8489): decide si M1 está aislado de D = 6. Después, en T3, el potencial de los condensados SU(5) y SU(3) como función del tamaño del plano. **(Interacciones, sección 289, `t3-gh1`)** En los 14 conjuntos del tipo de GH1, buscar una simetría que prohíba a la vez las tres clases de uᶜdᶜdᶜ: condición lineal módulo 2 y 3 con las cargas de `t3_screen.py`, sin sorteos; si existe con W fuera de la red de los vevs, resolver a grado 7 con C y v₂ encendidos. **(Relaciones, `relations-3`, en marcha; contenido 10)** El árbol a todo orden pidiendo un término real de menos de 20 vevs en cada masa. **(Vacíos, `z3-contents`, en marcha)** Certificados y conjuntos mínimos en los otros 21 contenidos con Z₃. **(M14, sección 275)** Sus dos cúbicos y los udd. **(T3)** Contar los vevs de puntos fijos en la mezcla de la tercera familia y compararlos con V_cb y V_ub sin ajustar coeficientes.
 

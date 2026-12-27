@@ -34,6 +34,16 @@ def left(c, x):
     return out
 
 
+def triplets(c, x, cl):
+    """(heavy d pairs with mass from W, those not in the class of the light d: they couple to QL and ud, or to QQ and ue)."""
+    (a, ea), (b, eb) = ([(u[:, c.free] @ x + 3 * c.s * u[:, c.tors[0]]) % 9 for u in c.cols(z)] for z in (D, bar(D)))
+    n, m = Counter(a.tolist()), Counter(b.tolist())
+    n.subtract(ea.tolist())
+    m.subtract(eb.tolist())
+    r = {q: min(n[q], m[(3 - q) % 9]) for q in range(9)}
+    return sum(r.values()), sum(v for q, v in r.items() if q != cl[2])
+
+
 def judge(w, cl):
     """(verdict, light vector-like pairs by type) for the classes CL = Q u d L e Hu Hd of the families and the Higgs pair."""
     hu, hd, pairs = cl[5], cl[6], {}
@@ -62,7 +72,7 @@ def main(cache, hidden, out):
         if r["key"] not in tab:
             continue
         c = Content(cs[r["key"]])
-        t = defaultdict(lambda: {"characters": 0, "verdict": Counter(), "light pairs": Counter(), "best free - F of the kept": None, "example of a character left out": None})
+        t = defaultdict(lambda: {"characters": 0, "verdict": Counter(), "light pairs": Counter(), "heavy d pairs, those that couple to baryon and lepton number": Counter(), "best free - F of the kept": None, "example of a character left out": None})
         for z in r["kept"]:
             if z["D"] != "every charge broken" or z["free"] < len(z["class t"]):
                 continue
@@ -77,6 +87,7 @@ def main(cache, hidden, out):
             o["characters"] += 1
             o["verdict"][v] += 1
             if v == "kept":
+                o["heavy d pairs, those that couple to baryon and lepton number"][str(triplets(c, x, z["classes"]))] += 1
                 o["light pairs"][json.dumps(p, sort_keys=True)] += 1
                 o["best free - F of the kept"] = max(o["best free - F of the kept"] if o["best free - F of the kept"] is not None else -99, z["free"] - len(z["class t"]))
             else:

@@ -62,6 +62,19 @@ def high(*a):
     import m4_exact_coefficients as mc
 
     mc.main(*a)
+    reject()
+
+
+def reject():
+    """The closed values of degree 6 (coefficient_rule_value) are taken out: two of them, F of 11.0 and of 114.0, break the hidden symmetry that links them to the Monte Carlo values of the same block
+    (2.745 against 0.06; relations of the three components of each multiplet).  The Monte Carlo values agree with it where three of them are linked."""
+    out = DATA / f"relations4_{KEY}_coefficients.json"
+    d = json.loads(out.read_text())
+    d["note"] = f"{KEY}: d^k W / Lambda^(k-3) with g_st^(k-3) taken out, as m4_exact_coefficients.json; closed values of degree 6 not used (see relations4_exact.reject)"
+    for r in d["rows"]:
+        if r["degree"] == 6 and r["how"].startswith("closed") and r["r"] is not None:
+            r["r not used"], r["r"] = r["r"], None
+    out.write_text(json.dumps(d, indent=0) + "\n")
 
 
 if __name__ == "__main__":

@@ -1,6 +1,6 @@
 # ruff: noqa: E501
 """Targeted test of m4-exact, from the stored numbers only.
-1. The stored zeros of M4 (32 and 35 vevs) are zeros of F and D in 80 digits; at the 35-vev one the calculated cubic and quartic terms carry the equations.
+1. The stored zeros of M4 (32, 25 and 35 vevs) and M1 (32 and 37) are zeros of F and D in 80 digits; at the 35-vev one the calculated cubic and quartic terms carry the equations.
 2. 32 vevs: two gauge charges show that 58.2 and 82.0 divide every term of F(91.1) at any degree, and 58.2 82.0 is one of its terms: F = X0 (1 + J).
 3. The closed coefficients of degree 5 are the same number in the two equations 53.0 and 53.1 of one hidden doublet, up to sign.
 Run: python FILE
@@ -18,7 +18,7 @@ def load(n):
 
 
 def test_zeros():
-    for n, big in (("m4_exact_zero_M4_32.json", 0.58), ("m4_exact_controlled_M4_35.json", 0.25)):
+    for n, big in (("m4_exact_zero_M4_32.json", 0.58), ("m4_exact_controlled_M4_25.json", 0.42), ("m4_exact_controlled_M4_35.json", 0.25), ("m4_exact_controlled_M1_32.json", 0.25), ("m4_exact_controlled_M1_37.json", 0.26)):
         v, top = potential(load(n)["check"])
         print(n, "V", mp.nstr(v, 3), "largest vev", mp.nstr(top, 3))
         assert v < mp.mpf("1e-50")

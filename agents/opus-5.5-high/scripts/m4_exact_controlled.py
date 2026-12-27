@@ -1,7 +1,7 @@
 # ruff: noqa: E501
 r"""Zeros of F and D whose size is fixed by the calculated terms: the test of a set of vevs of C14C91A0588D or 551D40AD725A (task m4-exact).
 For every draw of what is not calculated: zeros of W to degree 8, the sum of |terms of F| of degree 3 and 4 against the higher ones; then the first zero is followed to the degrees 9 to TOP and with the drawn numbers times 0.1, 0.3, 3, 10.
-Run: python FILE LABELS.pkl FIELDS.pkl CACHE.json SET.json DRAWS STARTS TOP OUT.json
+Run: python FILE LABELS.pkl FIELDS.pkl CACHE.json SET.json DRAWS STARTS TOP OUT.json [BASE]      BASE: degree of W to start with (8), 10 when equations appear at 9 or 10
 """
 
 import json
@@ -29,9 +29,10 @@ def facts(p, V, y):
             "degree 5 and more over degree 3 and 4": round(sum(v for k, v in s.items() if k > 4) / max(sum(v for k, v in s.items() if k < 5), 1e-300), 4), "real flat": p.flat(y)[0], "equations": p.ne}
 
 
-def main(labels, fields, cache, names, draws, starts, top, out):
+def main(labels, fields, cache, names, draws, starts, top, out, base=8):
     t0, n = time.time(), json.load(open(names))["names"]
-    make = lambda seed, top=8: ez.problem(labels, n, seed, fields, cache, top)  # noqa: E731
+    base = int(base)
+    make = lambda seed, top=base: ez.problem(labels, n, seed, fields, cache, top)  # noqa: E731
     res = {"names": n, "draws": []}
     for s in range(1, int(draws) + 1):
         p = make(s)
@@ -54,11 +55,17 @@ def main(labels, fields, cache, names, draws, starts, top, out):
             k, V, z = point(q, int(starts))
             res["drawn numbers scaled"].append({"times": x, "zeros": k} | (facts(q, V, z) if k else {}))
             print(res["drawn numbers scaled"][-1], flush=True)
-        for t in range(9, int(top) + 1):
+        for t in range(base + 1, int(top) + 1):
             q = make(1, t)
-            z = q.newton(y)
-            V, z = q.sharp(z[0] if isinstance(z, tuple) else z)
-            res["next degrees"].append({"degree": t, "largest change of a vev": float(np.abs(np.exp(z[: q.t.n]) - np.exp(y[: q.t.n])).max())} | facts(q, V, z))
+            z, new = q.newton(y), sorted({q.t.c.name[f] for f in q.f} - {p.t.c.name[f] for f in p.f})
+            z = z[0] if isinstance(z, tuple) else z
+            if z is None:                                          # the zero does not follow: search again from random starts
+                k, V, z = point(q, 5 * int(starts))
+                res["next degrees"].append({"degree": t, "followed": False, "new equations": new, "zeros from random starts": k} | (facts(q, V, z) if k else {}))
+                print(res["next degrees"][-1], flush=True)
+                continue
+            V, z = q.sharp(z)
+            res["next degrees"].append({"degree": t, "new equations": new, "fields that can ever have an equation": len(q.off), "largest change of a vev": float(np.abs(np.exp(z[: q.t.n]) - np.exp(y[: q.t.n])).max())} | facts(q, V, z))
             print(res["next degrees"][-1], f"{time.time() - t0:.0f} s", flush=True)
     json.dump(res, open(out, "w"))
 

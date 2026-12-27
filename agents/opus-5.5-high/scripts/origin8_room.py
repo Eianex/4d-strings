@@ -60,7 +60,7 @@ def witness():
     sets["Hd"] = sets["L"]
 
     def coupled(x, y, z):
-        return any(np.abs((sets[z] + p + q)).sum(1).min() < 1e-9 for p in sets[x] for q in sets[y])
+        return any(np.abs(sets[z] + p + q).sum(1).min() < 1e-9 for p in sets[x] for q in sets[y])
 
     return {"copies of each field": copies, "Q u Hu": coupled("Q", "u", "Hu"), "Q d Hd": coupled("Q", "d", "Hd"), "L e Hd": coupled("L", "e", "Hd"), "room used by E8": c("E", 8, 1)}
 

@@ -167,7 +167,8 @@ Los tres coeficientes son y/g = 1,414. *Simbólico, dado el espectro. El segundo
 
 ## 6. Reproducir
 
-Desde `agents/opus-5.5-high`, con el entorno de siempre. Prueba dirigida: `scripts/z3_contents_test.py`, 20 segundos, pasa. Comprueba con enteros los certificados y puntos de M13, C20-463D9208 y 895B777C7EE3 (44 conjuntos de campos), los cuatro pasos de M13 y la caída de 895B777C7EE3. No repite la criba de los demás.@ALL@
+Desde `agents/opus-5.5-high`, con el entorno de siempre. Prueba dirigida: `scripts/z3_contents_test.py`, 20 segundos, pasa. Comprueba con enteros los certificados y puntos de M13, C20-463D9208 y 895B777C7EE3 (44 conjuntos de campos), los cuatro pasos de M13 y la caída de 895B777C7EE3. No repite la criba de los demás. Con el argumento `all` rehace las etiquetas de los 34 contenidos y comprueba con enteros los 944 conjuntos de campos (11 minutos): **pasa**. No he corrido pytest ni Lean.
+
 Programas: `z3_contents_labels` (contenidos con número), `z3_contents_exact` (puntos, certificados, razón corta), `z3_contents_minimal` (criba de parejas ligeras). Datos: `data/z3_contents_exact.json`, `z3_contents_light.json`, `z3_contents_table.json`.
 Cambio en un programa común: `e62f_set_rules.py` acepta ahora contenidos sin grupo oculto no abeliano.
 

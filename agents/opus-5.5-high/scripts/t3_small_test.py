@@ -17,7 +17,7 @@ from t3_vacuum_physics import Physics
 M = Model(km.DATA / "t3_vacuum_table.json.gz")
 VAC = json.loads((km.DATA / "t3_small_vacua.json").read_text())
 LIGHT = {"f": 4, "D": 4, "t": 4, "d": 2, "L": 1}
-WANT = {"S1": (LIGHT, 8), "S2": (LIGHT, 14), "S3": ({"f": 12, "D": 8, "t": 8, "u": 1, "d": 3, "e": 1, "L": 1}, 5)}
+WANT = {"S1": (LIGHT, 8), "S2": ({"f": 12, "D": 8, "t": 8, "u": 1, "d": 3, "e": 1, "L": 1}, 5)}
 
 
 def test_vacua():
@@ -55,7 +55,7 @@ def test_udd_at_content_of_a():
 
 
 def test_forces():
-    x = CASES["S1, S2"]
+    x = CASES["S1"]
     one, two = forces([(5e13, x)]), forces([(4e12, {**x, "t": 0}), (5e13, {"t": 4})])
     print(f"S1: pairs at 5e13 GeV miss {one[0]:.2f}; triplets at 5e13 and the rest at 4e12 {two[0]:.2f}")
     assert forces([(3e3, x)]) is None and abs(one[0] - 0.42) < 0.03 and two[0] < 0.1

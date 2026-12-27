@@ -14,7 +14,7 @@ import k_masses as km
 import mpmath as mp
 import numpy as np
 from t2_vacuum import Model
-from t3_point_exact import Base, Stab
+from t3_point_exact import Base, Equations, Stab
 from t3_point_fine import fine
 from t3_small_list import in_k
 from t3_vacuum_physics import Physics
@@ -30,10 +30,12 @@ def study(m, stab, ph, r):
     p, rep = fine(base, on, np.array([z[i] for i in on]))
     w = np.array([complex(p[i]) for i in on])
     g, t, (ok, c) = stab(on, w), ph.table(on), in_k(m, on)
-    k = km.table_model(m, on)
+    k, full = km.table_model(m, on), sorted(r["S"])
+    e = Equations(base, full, m.generates_w(full)[1])  # same coefficients as fine: rank counted again at the 60-digit point
+    q = e.state(np.array([complex(p.get(i, 0)) for i in full]))[0]
     return {
         "S": sorted(r["S"]), "content": c, "all pairs in K": bool(ok) and not m.generates_w(on)[0], "V": rep["V"], "largest D": rep["largest D"], "largest F": rep["largest F"], "terms": rep["terms"],
-        "conditions": r["state"]["need"], "rank on S": r["state"]["rank"], "smallest singular value": r["state"]["smallest"], "hidden generators left": g["left"], "hidden U(1)": g["U(1)"],
+        "conditions": q["need"], "rank on S": q["rank"], "smallest singular value": q["smallest"], "hidden generators left": g["left"], "hidden U(1)": g["U(1)"],
         "physics": t, "ranks with K": [{a: b for a, b in y.items() if a != "classes"} for y in k.yukawas()], "extra": r.get("extra", []), "point": {str(i): [mp.nstr(x.real, 55), mp.nstr(x.imag, 55)] for i, x in p.items()},
     }  # fmt: skip
 

@@ -42,7 +42,7 @@ if __name__ == "__main__":
     mo = Model(km.DATA / "t3_vacuum_table.json.gz")
     p = Physics(mo)
     v = json.loads((km.DATA / "t3_small_vacua.json").read_text())
-    sets = {k: sorted(map(int, v[k]["point"])) for k in ("S1", "S2", "S3") if k in v}
+    sets = {k: sorted(map(int, v[k]["point"])) for k in ("S1", "S2") if k in v}
     sets |= {k: r["S"] for k, r in json.loads((km.DATA / "t3_point_sets.json").read_text()).items()}
     sets |= {k: sorted(map(int, r["point"])) for k, r in json.loads((km.DATA / "t3_point_vacua.json").read_text()).items()}
     res = {}

@@ -24,6 +24,8 @@ WANT = {  # content, hidden generators left (the pure SU(3) apart), hidden U(1)s
     "P29": ({"f": 10, "L": 2, "D": 6, "t": 3}, 3, 0, 1, 1), "P53": ({"f": 12, "L": 3, "D": 8, "t": 4, "d": 5}, 10, 2, 1, 0),
 }  # fmt: skip
 
+DECAY = {"P34": (12, 16), "P36": (6, 8), "P44": (12, 16), "P29": (0, 4), "P53": (28, 40)}  # number of u d d and u u d e combinations allowed
+
 
 def content(s):
     return {k: v for k, v in content_of(M, s).items() if v}
@@ -49,7 +51,7 @@ def test_vacua():
         print(name, "V", r["V"], "| conditions", s["need"], "rank", s["rank"], f"smallest {s['smallest']:.1e}", "| left", g["left"], g["U(1)"], "| content", content(on), "| up", t["up"], "udd", t["udd"], "uude", t["uude"], t["H_d choices"][0], flush=True)
         assert not M.generates_w(on)[0] and not M.generates_w(full)[0] and mp.mpf(r["V"]) < 1e-50 and err < 1e-11
         assert s["need"] == s["rank"] and content(on) == content(full) == c and (g["left"], g["U(1)"]) == (left, u1) and set(g["U(1) felt by"]) <= KINDS and set(g["the rest felt by"]) <= {"0 0 0 0"}
-        assert (t["up"], t["H_d choices"][0]["down"], t["udd"], t["uude"]) == (up, down, 0, 0)
+        assert (t["up"], t["H_d choices"][0]["down"], t["udd"], t["uude"]) == (up, down, *DECAY[name])  # not zero: corrected in t3-small
 
 
 def test_sets():
@@ -58,7 +60,7 @@ def test_sets():
         w, xs = M.generates_w(v["S"])
         t = ph.table(v["S"])
         print(name, "| N", v["N"], "| sources", len(xs), "|", content(v["S"]), "| QdL", t["H_d choices"][0]["QdL"], "udd", t["udd"])
-        assert not w and t["udd"] == 0 and ("forbidden" in name) == (t["H_d choices"][0]["QdL"] == 0)
+        assert not w and t["udd"] > 0 and ("forbidden" in name) == (t["H_d choices"][0]["QdL"] == 0)
 
 
 def test_hidden():

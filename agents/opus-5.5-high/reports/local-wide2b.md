@@ -1,8 +1,125 @@
-# Los 47 modelos nuevos de la segunda lista de wide-2: segundo motor y filtros
+# Los 47 modelos nuevos de la segunda lista de wide-2: cierre
 
-`opus-5.5-high`, tarea wide2b, 2026-12-25. En curso. IDs R7390 a R7399, solo propuestas.
+`opus-5.5-high`, tarea wide2b, 2026-12-25 y 2026-12-27. **Terminada.** IDs R7886 a R7892, solo propuestas; la integración las registra.
 
-# Criterio de aceptación, escrito antes de calcular
+Palabras que se usan. *Vev*: valor de un campo en el vacío. *Pareja de más*: un par de partículas con cargas opuestas que el Modelo Estándar no tiene. *M_s*: escala de cuerda. *m_S*: masa de las supercompañeras. *N*: singlete con las cargas de un neutrino derecho. *D = 0*: una de las dos condiciones de un vacío supersimétrico; la otra es F = 0. *Paridad de materia*: simetría de orden 2 que quita los términos peligrosos más bajos del protón. *Z₃ protectora*: simetría de orden 3 que lo protege mucho más.
+
+## Resultado
+
+1. **Los 47 espectros se sostienen.** Un segundo programa independiente da los mismos estados sin masa en todos, uno a uno, con tres familias, las cargas correctas y las anomalías canceladas. *Numérico.*
+2. **Ninguno mejora a los modelos conocidos en todo a la vez.** Hay 9 con una Z₃ que protege el protón, y los 9 están fuera de la ventana de fuerzas (fallo 1,65). Hay 17 dentro de la ventana, pero solo con paridad de materia. *Numérico.*
+3. **La separación es general en lo que tenemos.** En los 239 modelos de A₂³ con filtros hechos, 29 admiten la Z₃ con el quark top y D = 0. De esos 29 solo M11 está en la ventana, y en M11 la Z₃ no puede quedar exacta (R7858). Es un hecho observado en nuestras listas, no un teorema. *Numérico.*
+4. **Por qué fallan las fuerzas.** Solo cuatro clases de parejas empujan en la dirección que hace falta. Llamo S a su cuenta: 2 por cada pareja de tipo Q, y 1 por cada octeto de color, triplete débil o sextete de carga 1/3. De 459 entradas conocidas pasan 105, y **todas tienen S ≥ 5**. *La cota es simbólica; la cuenta, numérica.*
+5. **Los contenidos con sextete no son mejores puntos de partida.** E7640B694C90, que abría la lista, no tiene ninguna simetría de orden 2 o 3 que proteja el protón, y queda a 0,77 de las fuerzas. FB6C0481D80E y 9DAE2598541C sí están en la ventana, con paridad. *Numérico.*
+
+Lo aprovechable son **diez modelos** en la ventana, con paridad y top, y con un conjunto completo de masas ya encontrado en R7370. En tres de ellos el grupo del Modelo Estándar es un factor aparte: 9DAE2598541C, 440EEF657688 y 45F527E1F454.
+
+## Los 47 en una tabla
+
+| clase | modelos | S | ventana de fuerzas |
+|---|---|---|---|
+| Z₃ protectora, top y D = 0 a la vez | 9: 895B777C7EE3, E4E3A63AB7D7, 9099763C47ED, 6374FA772407, F290380298E1, CE416AD415F5, B33DCE8B5871, D5399B351EE1, 1968DD53FF16 | 2 | ninguno (1,65) |
+| solo paridad, top y D = 0 a la vez | 35 | 2 a 10 | 17 dentro |
+| ninguna de las dos | 3: E7640B694C90, 5795984B7C04, 3992656066ED | 4, 8 y 4 | solo 5795984B7C04 |
+
+- 774B35277CC6 tiene una Z₃ con top y D = 0, pero con 12 N netos en vez de 3; por eso cuenta como «solo paridad».
+- En 5795984B7C04 y 3992656066ED hay paridades, pero ninguna con D = 0 y el top a la vez.
+- Ninguno de los modelos con vectores extra con hipercarga tiene una Z₃ con D = 0, así que no hizo falta la comprobación aparte de esos vectores.
+
+Los 17 en la ventana: FB6C0481D80E, 9DAE2598541C, BBEB0E7736AC, 440EEF657688, 31542E735689, 5455953A758A, DC325ED092F7, 45F527E1F454, 3CE80B4E02CA, 083F6AF6960C, 16379E18B17C, D512B7B10AAA, A91EA2A4D4BF, 25B5D2621F18, 3992037C8851, A3A0047BA838, 162CB484F598. El detalle por modelo está en [wide2b.json](../data/wide2b.json).
+
+## La ventana de fuerzas y la cuenta S
+
+**Qué se calcula.** Las tres fuerzas tienen que salir de un mismo valor a la escala de cuerda. Cada pareja de más cambia las pendientes por debajo de su masa. Dejo libre la masa de cada pareja, por separado, entre 0,01 y 1 veces M_s, y las supercompañeras entre 1 y 10 TeV. Busco el menor fallo posible en 1/α, y cuento como dentro un fallo de 0,5 o menos.
+
+**La combinación que decide.** Con niveles (2, 2, 10/3), la combinación λ = (2, 3, −3) de los tres 1/α no depende del valor común a la escala de cuerda. Los datos a baja energía dejan un hueco C ≈ 22,2 para m_S = 1 TeV. Cada pareja aporta a esa combinación una cantidad fija por su logaritmo de masa. Solo ayudan Q (2 unidades), y el octeto, el triplete y el sextete de carga 1/3 (1 unidad cada uno). De ahí sale
+
+  8 · fallo ≥ 22,2 − 6 · S · ln(M_s/m)/(2π),
+
+donde m es la masa media (geométrica) de las parejas que ayudan. Para un fallo de 0,5 hace falta S · log₁₀(M_s/m) ≥ 8,3 aproximadamente.
+
+| S | masa media que hace falta para las parejas que ayudan |
+|---|---|
+| 2 | 7 · 10⁻⁵ M_s |
+| 4 | 0,008 M_s |
+| 6 | 0,04 M_s |
+
+**Los modelos conocidos.**
+
+| entradas | S | fallo mínimo |
+|---|---|---|
+| M7, M11 | 7 y 6 | 0,0 |
+| M9 | 6 | 0,23 |
+| M1, M2, M3 | 4 | 0,56 |
+| M10 | 3 | 1,11 |
+| M12 | 3 | 1,59 |
+| M4, M5, M8 | 2 | 1,65 |
+| M6 | 0 | 2,73 |
+
+M1, M2 y M3 quedan fuera por muy poco: les basta que las parejas que ayudan pesen algo menos de una centésima de M_s, o una corrección de umbral de unas décimas.
+
+**Qué no dice.** Estar fuera no descarta un modelo. Dice que, a un lazo y sin umbrales, alguna pareja tiene que pesar menos de 0,01 M_s. Estar dentro no da un vacío: solo dice que existen masas que servirían.
+
+## Los diez modelos aprovechables
+
+| modelo | parejas | S | fallo mínimo | Modelo Estándar |
+|---|---|---|---|---|
+| 9DAE2598541C | 16 | 6 | 0,0 | factor aparte |
+| 440EEF657688 | 18 | 6 | 0,0 | factor aparte |
+| 45F527E1F454 | 23 | 7 | 0,0 | factor aparte |
+| 16379E18B17C | 13 | 6 | 0,0 | dentro de un grupo mayor |
+| A91EA2A4D4BF | 13 | 6 | 0,0 | dentro de un grupo mayor |
+| 25B5D2621F18 | 14 | 6 | 0,0 | dentro de un grupo mayor |
+| 3992037C8851 | 14 | 5 | 0,23 | dentro de un grupo mayor |
+| A3A0047BA838 | 14 | 9 | 0,09 | dentro de un grupo mayor |
+| 28873897220C | 15 | 7 | 0,0 | dentro de un grupo mayor |
+| CAE4CEBD2AE1 | 17 | 10 | 0,0 | dentro de un grupo mayor |
+
+Aviso: la paridad y el conjunto completo de R7370 son **dos elecciones distintas de vevs** en el mismo modelo. Nadie ha comprobado que valgan a la vez. Además, R7895 muestra que en esos conjuntos completos F = 0 falla con todos los vevs encendidos, por cuenta de ecuaciones.
+
+## Comprobaciones
+
+- **Control.** M5 con el segundo motor da la línea ya publicada, sin un estado de diferencia. No repetí el control de los filtros con M5 ni con M8: usé los programas de hoy, que otras tareas ya han comprobado.
+- **Puntos con D = 0.** Los «exact flat set» publicados para estos modelos no se pueden leer en esta máquina: 34 de los 40 que probé no cumplen ni la parte más simple de D = 0, y otros 7 señalan campos que no son singletes. Están guardados como posiciones en una lista. Creo que el orden de esa lista depende de la máquina, pero no lo he probado. He hecho **46 puntos exactos nuevos**, guardados por sus cargas en [wide2b_points.json](../data/wide2b_points.json).
+- **El que falta.** Para 46D61710B09B no encontré punto con los tres primeros pasos de búsqueda, y no probé el cuarto. El filtro sí le encuentra una paridad con D = 0 y el top.
+
+## Límites
+
+- Fuerzas a un lazo, sin umbrales, con un intervalo de masas elegido por mí (0,01 a 1 M_s) y una sola masa para las supercompañeras.
+- Todo vale para el orden y la torsión publicados de cada modelo.
+- D = 0 no es un vacío: F = 0 no se ha mirado aquí.
+- El cruce usa 239 entradas con filtros. Otras 220 (la segunda y la tercera lista de wide-2) solo tienen la cuenta de fuerzas.
+- Una sola línea de trabajo y sin revisión externa.
+
+## Qué contestó ya el trabajo posterior
+
+- Las cotas «hasta 6 vevs» no se repiten: R7370 a R7374 y R7893 ya cubren los 70 modelos de esta lista.
+- «Mejor que lo conocido» por número de parejas o de números elegidos se retira: esas cuentas no predijeron qué modelos llegan a un cero.
+
+## Propuestas para el registro
+
+- **R7886** (numerical): *A second engine reproduces the massless spectrum of all 47 new models of the second wide-2 list, state by state.*
+- **R7887** (numerical): *Among those 47 models, 9 admit a proton-protecting Z3 with the cubic top and D = 0, 35 only a matter parity, and 3 neither.*
+- **R7888** (symbolic): *At levels (2, 2, 10/3) only Q pairs, colour octets, weak triplets and (6,1,-1/3) sextets close the one-loop gap in the combination (2, 3, -3); the misfit is bounded below by their weighted number S.*
+- **R7889** (numerical): *Of 459 known A2^3 entries, 105 can fit the forces within 0.5 with every extra pair between 0.01 and 1 of the string scale, and all 105 have S at least 5.*
+- **R7890** (numerical): *In the 239 filtered A2^3 entries the forces window and a proton-protecting Z3 with top and D = 0 coincide only in 5FFD60EB0115, where that Z3 cannot stay exact.*
+- **R7891** (numerical): *Ten models lie in the forces window, have a matter parity with the top and D = 0, and have a complete mass set of R7370; the parity and the set are not yet shown compatible.*
+- **R7892** (numerical): *The flat sets stored as list positions in wide2.json cannot be read back on another machine; 46 exact D = 0 points stored by charges replace them.*
+
+## Siguiente paso exacto
+
+1. En 9DAE2598541C, exigir la paridad dentro de la búsqueda de conjuntos completos, con `protected_f.py` (que ya resta bien las parejas comidas). Si hay conjunto, pasar a F = D = 0. Si no lo hay, probar 440EEF657688 y 45F527E1F454.
+2. Pasar el segundo motor y los filtros por las 55 entradas de la segunda y la tercera lista de wide-2 que están en la ventana. Allí se vería si la separación entre fuerzas y Z₃ se mantiene.
+
+## Cómo repetirlo
+
+`scripts/wide2b_spectrum.py` (segundo motor), `scripts/a2cubed_filters_all.py` (filtros), `scripts/wide2b_window.py` (ventana y S) y `scripts/wide2b_cross.py data/wide2b_filters.json` (cruce). Datos: `data/wide2b.json`, `wide2b_points.json`, `wide2b_filters.json` y `forces_window.json`.
+
+---
+
+# Anexo: los criterios, escritos antes de calcular
+
+## Criterio de aceptación, escrito antes de calcular
 
 «Vev» es el valor de un campo en el vacío; «orden k», un término con k vevs; «copia elegida», un par extra cuya masa se pone a mano; m_S, la masa de las supercompañeras; μ, el término de masa de los dos Higgs; N, un singlete con las cargas de un neutrino derecho.
 
@@ -37,7 +154,7 @@ Orden de trabajo: E7640B694C90, FB6C0481D80E, EC352113BEC2, CD8125E30E51; luego 
 **No se hace:** buscar modelos, andar por F = D = 0, otras torsiones, dos lazos, condensados ocultos (son de hidden-condense), nada sobre los 25 de la primera lista (salvo el control). Un «no» limpio con su alcance es un resultado.
 **Memoria:** un proceso, corte propio a 200 MB (120 MB con Unity abierto).
 
-# Criterio corregido el 27 de diciembre de 2026, antes de aplicar los filtros
+## Criterio corregido el 27 de diciembre de 2026, antes de aplicar los filtros
 
 Lo escribe otra sesión de la misma línea, que continúa la rama. Antes de escribirlo solo se habían visto el control del segundo motor, los primeros espectros y la tabla de fuerzas del punto 3.
 

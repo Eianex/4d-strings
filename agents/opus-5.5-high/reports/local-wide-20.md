@@ -19,3 +19,22 @@ Antes de escribirlo solo se leyeron los registros de wide-2: en una muestra suya
 8. **Parada.** Los 10 trozos, o 12 horas de índice. Si no se acaba, se da la fracción vista. «Mejor» se refiere a este papel: F = 0, fuerzas finas, masas y protón no se miran.
 
 Memoria: 190 MB como mucho (el programa se para solo).
+
+# Criterio corregido el 27 de diciembre de 2026, antes de recorrer nada
+
+Lo escribe otra sesión de la misma línea. Antes solo se habían visto dos muestras de control de 2000 modelos (la semilla 1, que no entra en el recorrido).
+
+**Pregunta.** ¿Da el caso 20 modelos de tres familias cuyas fuerzas puedan encajar con todas las parejas de más entre 0,01 y 1 veces la escala de cuerda, con el top cúbico y una paridad de materia o una Z₃ con D = 0? ¿Alguno con menos parejas que los de los casos 13 y 17?
+
+| criterio viejo | ahora | por qué |
+|---|---|---|
+| 1, filtro m (copias elegidas) | S = 2·(parejas Q) + octetes + tripletes débiles (y sextetes de Y pequeña) ≥ 5, y después la ventana con las masas una a una (`wide2b_window.py`) | elegir masas no descarta; en las 459 entradas conocidas ninguna con S ≤ 4 entra en la ventana |
+| 2 y 3, clases y trozos | muestra al azar, uniforme en tuplas con marco, semilla 27, 75 minutos | el recorrido entero son horas; la pregunta es de contenidos, no de clases. Se da la fracción de contenidos no vistos (Good–Turing) |
+| programa | el índice se reescribe en C++ (`wide20_index.cpp`); aquí no hay compilador de C# | controles: cargas netas iguales a las del índice de Python en los modelos publicados de los casos 13 y 20, y la fracción de tres familias de la muestra vieja (5,6 %) |
+| 4, reaparición de 14 modelos | no se pide: es una muestra | – |
+| 5, prueba exacta | los modelos con S ≥ 5 de menos parejas, dos por contenido, hasta 25 parejas o 60 minutos | – |
+| 6, «mejor que el caso 13» por (P, m) | cruce: ventana + top + simetría con D = 0 | – |
+| 7, los cinco mejores con el segundo motor y las simetrías | igual, con los programas de hoy | – |
+
+El contenido del índice es una cota inferior de las parejas: S puede ser mayor en el espectro exacto. Se pierden, por tanto, modelos que solo llegan a S = 5 con parejas que el índice no ve; se dirá cuántos de los probados cambian de S.
+Un «sí» es un punto de partida, no un vacío: F = 0 no se mira.

@@ -16,7 +16,7 @@ import numpy as np
 import origin3_quarks as qk
 import wminus_charges as C
 import wminus_types as T
-from scipy.optimize import linprog
+from scipy.optimize import Bounds, LinearConstraint, linprog, milp
 
 DATA = Path(__file__).parent.parent / "data" / "wminus_types.json"
 S16 = np.block([[C.SIMPLE, np.zeros((8, 8))], [np.zeros((8, 8)), C.SIMPLE]])
@@ -74,6 +74,20 @@ def solve(N, t):
     return U, sorted(on), None
 
 
+def blocked(U, off, t):
+    """Whole covector y: y.t = 0, y.P >= 0 on all neutral fields and y.P > 0 on every field that could break the extra bosons left, so these stay off whatever the sign of the anomalous term."""
+    if not len(off):
+        return None
+    w = np.zeros(len(U))
+    w[off] = 1
+    r = milp(np.abs(U).sum(0) * 0.0, constraints=[LinearConstraint(U, w, np.inf), LinearConstraint(t[None].astype(float), 0, 0)], integrality=np.ones(U.shape[1]), bounds=Bounds(-90, 90), options={"time_limit": 60})
+    if r.x is None:
+        return None
+    y = np.rint(r.x).astype(int)
+    assert (U @ y >= 0).all() and (U[off] @ y > 0).all() and t @ y == 0
+    return y.tolist()
+
+
 def study(e):
     P, m, tw, f, neutral, R, r, extra, p = setting(e)
     t = (m[:, None] * P).sum(0)
@@ -85,9 +99,13 @@ def study(e):
     gi = np.linalg.inv(S16 @ S16.T)
     pair = np.rint(R @ gi @ x.T).astype(int) if len(on) else np.zeros((len(R), 1), int)
     left = extra & ~pair.any(1)
-    return {"D = 0": True, "neutral weights": len(U), "support": len(on), "extra charged roots": int(extra.sum()), "left unbroken": int(left.sum()), "t": bool(t.any())}
+    off = np.flatnonzero(np.rint(R[left] @ gi @ U.T).astype(int).any(0))
+    return {"D = 0": True, "neutral weights": len(U), "support": len(on), "extra charged roots": int(extra.sum()), "left unbroken": int(left.sum()), "y": blocked(U, off, t), "t": bool(t.any())}
 
 
 if __name__ == "__main__":
-    for e in json.load(DATA.open()):
-        print(e["type"], " ".join(e["group"]), study(e), flush=True)
+    L = json.load(DATA.open())
+    for e in L:
+        e["break"] = study(e)
+        print(e["type"], " ".join(e["group"]), e["break"], flush=True)
+    json.dump(L, DATA.open("w"))

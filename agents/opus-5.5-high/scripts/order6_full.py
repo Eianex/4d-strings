@@ -177,7 +177,7 @@ def hyper(j):
 
 # ---- the half turn of the third plane ------------------------------------------------------------
 def consistent(A, B):
-    """Modular invariance of the lines (hep-th/0702176): W.W and W.W' whole.  The four local level conditions do not contain it."""
+    """Level conditions of the lines (hep-th/0702176, eq. 7 and footnote 6): W.W whole, W.W' half whole.  The four local level conditions do not contain it."""
     return round(A @ A) % 4 == 0 and round(B @ B) % 4 == 0 and round(A @ B) % 2 == 0
 
 
@@ -221,7 +221,8 @@ def r_anomaly(w, info, c, S):
         d = np.rint(w @ a / 6).astype(int)
         idx = int((m * d**2 * (c - 1)).sum())                          # sum over weights of (p.a)^2 = 2 T (long root)
         h = len(r) // len(comp)
-        out.append((len(comp), (idx + 2 * h) % 8, (idx // 2 + h) % 4 if idx % 2 == 0 else None))
+        assert idx % 2 == 0
+        out.append((len(comp), (idx // 2 + 2 * h) % 4))                # sum of (2 T) (c - 1), gaugino: 2 h
     return out
 
 
@@ -229,7 +230,7 @@ def flat(w, info, S, Yv):
     """D = 0 on the charges with every Standard Model singlet: (support, anomalous direction met, unbroken roots, rank of unbroken charges).  Linear program with maximal support."""
     from scipy.optimize import linprog
     a1, a2, b, _ = embed()
-    T = np.array([np.r_[x, np.zeros(8)] for x in (a1, a2, b, Yv)])
+    T = np.array([np.r_[x, np.zeros(8)][:16] for x in (a1, a2, b, Yv)])
     s = np.nonzero((np.abs(w @ T.T) < 1e-6).all(1))[0]
     p, idx = np.unique(np.rint(2 * w[s]).astype(int), axis=0, return_inverse=True)
     t = (w * (info[:, 2] * info[:, 6])[:, None]).sum(0)

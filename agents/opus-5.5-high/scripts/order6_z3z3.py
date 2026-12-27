@@ -1,4 +1,4 @@
-# ruff: noqa: E501, E741
+# ruff: noqa: B007, E501, E731, E741
 r"""Symmetric Z3 x Z3 orbifolds of E8 x E8 on SU(3)^3 with at most ONE Wilson line, complete list with colour and weak SU(2) inside one E8 (task order6).
 
 Twists v1 = (1/3, 0, -1/3), v2 = (0, 1/3, -1/3); shifts P1 / 3, P2 / 3; line A / 3 on the third plane (all planes are alike).  The three points n of that plane see P1 + n A, P2 + n A.

@@ -76,7 +76,7 @@ def coordinates(vectors):
                 piv.append(i)
                 M = np.r_[M, [v]]
     r = len(piv)
-    F = np.array(vectors)[piv].astype(float)
+    F = np.array(vectors)[list(piv)].astype(float)
     X = np.linalg.lstsq(F.T, np.array(vectors).T.astype(float), rcond=None)[0].T
     den = next(d for d in range(1, 100000) if np.abs(X * d - np.rint(X * d)).max() < 1e-6)
     X = np.rint(X * den).astype(int)
@@ -86,18 +86,18 @@ def coordinates(vectors):
     return np.rint(C).astype(int)
 
 
-def solve(rows, sing, base, mod=4, cap=4_000_000, limit=None):
+def solve(rows, sing, base, mod=4, cap=4_000_000, e_last=False):
     """All homomorphisms h (as classes of the singlets) that pass; returns list of dicts."""
     t = mod // 2
     scale = mod // 4
-    kinds = sorted({r[0] for r in rows}, key=lambda k: ({"Q": 0, "u": 1, "e": 2, "d": 3, "L": 4}.get(KIND.get(k) or KIND.get((k[1], k[0], k[2], -k[3])), 5), sum(1 for r in rows if r[0] == k)))
+    kinds = sorted({r[0] for r in rows}, key=lambda k: ({"Q": 0, "u": 1, "e": 9 if e_last else 2, "d": 3, "L": 4}.get(KIND.get(k) or KIND.get((k[1], k[0], k[2], -k[3])), 5), sum(1 for r in rows if r[0] == k)))
     pairs, seen = [], set()
     for k in kinds:
         cc = (k[1], k[0], k[2], -k[3])
         if k in seen:
             continue
         seen |= {k, cc}
-        pairs.append((k if k in KIND or cc not in KIND else cc))
+        pairs.append(k if k in KIND or cc not in KIND else cc)
     order = {}
     for i, k in enumerate(pairs):
         order[k] = order[k[1], k[0], k[2], -k[3]] = i
@@ -120,11 +120,10 @@ def solve(rows, sing, base, mod=4, cap=4_000_000, limit=None):
     for i in range(len(base)):
         G = grow(G, last[i])
         G = G[(G @ K[i, :G.shape[1]]) % mod == 0]
-    cls = {}
+    cls, prev = {}, 1
     for ip, k in enumerate(pairs):
         cc = (k[1], k[0], k[2], -k[3])
         idx = [len(base) + a for a, r in enumerate(rows) if order[r[0]] == ip]
-        done = 0
         need = max(last[i] for i in idx)
         G2 = grow(G, max(need, G.shape[1])) if len(G) * mod ** max(0, need - G.shape[1]) <= cap else None
         if G2 is None:
@@ -145,6 +144,22 @@ def solve(rows, sing, base, mod=4, cap=4_000_000, limit=None):
         if kind in ("Q", "u", "d", "e"):
             ok = (np.sort(D, 1) == np.array([0] * (mod - 1) + [3])).all(1)
             cl = {kind: D.argmax(1)}
+            if kind == "e" and e_last:
+                ok &= cl["e"] == (t - cls["L"] - cls["Hd"]) % mod
+        elif kind == "L" and e_last:                                  # the lepton class is read from the doublets
+            q, u, d = (cls[x] for x in "Qud")
+            hu, hd = (t - q - u) % mod, (t - q - d) % mod
+            ok, l = np.zeros(len(G), bool), np.zeros(len(G), np.int64)
+            a = np.arange(len(G))
+            for x in range(mod):
+                W = np.zeros_like(D)
+                W[:, x] += 3
+                np.add.at(W, (a, hd), 1)
+                np.add.at(W, (a, (t - hu) % mod), -1)
+                g = (W == D).all(1) & ((2 * x + 2 * hu) % mod == t)
+                ok |= g
+                l[g] = x
+            cl = {"L": l, "Hu": hu, "Hd": hd}
         elif kind == "L":
             q, u, d, e = (cls[x] for x in "Qude")
             hu, hd = (t - q - u) % mod, (t - q - d) % mod
@@ -183,7 +198,6 @@ def solve(rows, sing, base, mod=4, cap=4_000_000, limit=None):
             G = grow(G, max(need, G.shape[1]))
             cls = {x: np.repeat(v, g) for x, v in cls.items()}
             prev = len(G)
-        del done
     ks = K[len(base) + len(rows):]
     return {"G": G, "cls": cls, "Ks": ks, "sing": sing, "scale": scale, "mod": mod}, stats
 
@@ -227,8 +241,10 @@ def solve_free(w, info, c, S, mod=4, cap=6_000_000):
         G = grow(G, last[i])
         G = G[(G @ K[i, :G.shape[1]]) % mod == 0]
     stats, i0 = [], 3
-    val = lambda G, i, k: (scale * k + G @ K[i, :G.shape[1]]) % mod
-    qi = None
+
+    def val(G, i, k):
+        return (scale * k + G @ K[i, :G.shape[1]]) % mod
+
     combos = [(q, hu) for q in range(mod) for hu in range(mod)]
     for kd in ("Q", "3", "2"):
         idx = range(i0, i0 + len(rows[kd]))

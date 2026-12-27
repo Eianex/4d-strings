@@ -1,4 +1,4 @@
-# ruff: noqa: E501, E741
+# ruff: noqa: B007, E501, E731, E741
 r"""Symmetric Z6-II orbifolds of E8 x E8 on G2 x SU(3) x SO(4) with NO order 3 line: complete list with colour and weak SU(2) inside one E8 (task order6).
 
 Twist v = (1/6, 1/3, -1/2); shift V = P/6, two order 2 lines A/2, B/2 on the third plane.  The four points of that plane see the shifts P_n = P + 3 (n5 A + n6 B).

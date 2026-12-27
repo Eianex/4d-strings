@@ -1,4 +1,4 @@
-# ruff: noqa: E501, E741
+# ruff: noqa: B007, E501, E731, E741
 r"""General hypercharge for the T1 models (task order6): Y is an unknown vector orthogonal to colour and weak SU(2).
 
 tops(): choices of u in T1 with Q u Hu allowed at degree 3, that is Hu = -(Q + u) in T4 with theta phase + in the G2 plane (R1, R2, R3 and the space group then hold; T1 T1 T4 is the only cubic for a Q and a u in T1).

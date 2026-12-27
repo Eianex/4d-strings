@@ -1,8 +1,11 @@
+# ruff: noqa: E501
 """Targeted test of origin-5: pytest -o addopts= FILE (PYTHONPATH as in the scripts)."""
 
 import math
 from fractions import Fraction as Fr
 
+import numpy as np
+import origin5_grow as g
 import origin5_two_sides as o
 import pytest
 
@@ -52,3 +55,26 @@ def test_matter_side_is_not_a_copy(name, levels):
     (_, after), (_, before) = o.sides(name)
     assert after == levels and not o.holds_space_algebra(after)
     assert not any(n == 240 for _, n, _ in before)  # no E8 in the parent lattice, so it is not (right lattice) + E8
+
+
+def test_planes_of_t3_grow_through_twisted_fields():
+    rows = {(r["sector"], r["r"]): r for r in g.study()}
+    assert len(rows) == 13 and sum(r["fields"] for r in rows.values()) == 466
+    a, b = rows[3, g.PAIR[2]], rows[2, g.TRIPLE[2]]
+    assert (a["fields"], a["c"], a["neutral c"]) == (44, 7, 6)
+    assert (b["fields"], b["c"], b["neutral c"]) == (65, 5, 1)
+    assert all(r["neutral c"] == 0 for r in rows.values() if r["sector"] in (1, 4))
+    norms, bad, product, h2 = g.checks()
+    assert norms == {1.0} and bad < 1e-6 and abs(product) < 1e-12
+    assert h2 == ["0", "1/3", "2/3"]  # W needs a sum of 1 mod 3 in plane 2: fields of sector 3 (h2 = 0) and one more field never reach it
+    assert g.two_planes() == (6, 8, 20, True)
+    assert g.vacuum_x() == (54, 28, 14, 6)
+
+
+def test_same_count_on_an_untwisted_plane():
+    """Control: the untwisted field of the symmetric Z3 in D = 6 and 8 of origin-4, counted with the code used for twisted fields."""
+    alg, maps, phases, _ = o.pl.d8()
+    q = alg.eu
+    ph = np.array([np.angle(maps[0][alg.rank + i, alg.rank + i]) / (2 * np.pi) for i in range(len(q))])
+    v, g0 = q[np.abs(ph - phases[0][0]) < 1e-6], q[np.abs(ph) < 1e-6]
+    assert len(v) == 171 and g.flat(v, g0)[0] == 9

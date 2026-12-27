@@ -31,7 +31,7 @@ class Master:
         self.s, self.x = s, c.x[c.vev] / s
         self.at = {i: a for a, i in enumerate(c.vev)}
 
-    def solve(self, inc, k, seconds, rng, single=1.5, seen=()):
+    def solve(self, inc, k, seconds, rng, single=1.5, seen=(), least=None):
         w, c, s, x = self.w, self.c, self.s, self.x
         n, d = len(c.vev), x.shape[1]
         rows, lo, hi = [], [], []
@@ -116,6 +116,8 @@ class Master:
                 for r in line.values():
                     add(r, -np.inf, 1)
             add(dict.fromkeys(cells.values(), 1), want, np.inf)
+        if least is not None:                                # any set with at least this value, instead of the best one
+            add({V + i: 1 for i in range(n)} | {j: -z for j, z in cost.items()}, least, np.inf)
         r = [(i, j, z) for i, q in enumerate(rows) for j, z in q.items()]
         a = coo_matrix(([z for *_, z in r], ([i for i, *_ in r], [j for _, j, _ in r])), shape=(len(rows), size)).tocsr()
         lb, ub, cc = np.zeros(size), np.ones(size), np.zeros(size)
@@ -123,6 +125,9 @@ class Master:
         for j, z in cost.items():
             cc[j] = z
         cc[V : V + n] = -1 + 0.02 * rng.normal(size=n)
+        if least is not None:
+            cc[:] = 0
+            cc[V : V + n] = 0.001 * rng.normal(size=n)
         integ = np.zeros(size)
         integ[V : V + n] = 1
         z = milp(cc, integrality=integ, constraints=LinearConstraint(a, lo, hi), bounds=Bounds(lb, ub), options={"time_limit": float(seconds), "mip_rel_gap": 0.01})
@@ -135,18 +140,42 @@ def prize(v):
     return v[2]["margin"] - 1.5 * v[2]["single"] if v is not None and not v[0] else -99.0
 
 
+def enrich(w, s, rng, seconds):
+    """More products for the entries: near S, but with fields that are off allowed at a price."""
+    t0, keys = time.time(), sorted({t for key, _, may in w.cells.values() for a, r in enumerate(key) for b, t in enumerate(r) if may[a][b]})
+    ok = [i for i in w.vev if s >> i & 1 or w.protected(s | 1 << i)]
+    n = 0
+    while time.time() - t0 < seconds:
+        t = keys[int(rng.integers(len(keys)))]
+        some = [i for i in ok if s >> i & 1 or rng.random() < 0.6]
+        cost = np.array([0.1 if s >> i & 1 else 2.0 for i in some]) * np.exp(rng.normal(size=len(some)))
+        if any(not p & ~s for p in w.sup.get(t, ())) and rng.random() < 0.5:      # an entry that is there: another way to have it
+            p = w.sup[t][int(rng.integers(len(w.sup[t])))]
+            cost[[a for a, i in enumerate(some) if p >> i & 1]] += 5
+        if w.c.cone(w.target(t), some)[1] is not None:
+            continue
+        z = w.product(t, some, cost)
+        if z and pf.bits(z) not in w.sup.setdefault(t, []):
+            w.sup[t].append(pf.bits(z))
+            n += 1
+    return n
+
+
 def run(w, inc, seconds, seed=0, stop=1, log=True):
     rng, t0 = np.random.default_rng(seed), time.time()
     m = Master(w)
     best = cur = inc, pf.value(w, inc)
-    k, n, seen = 5, 0, {inc}
+    goal = lambda v: v[2]["vevs"] - v[2]["F"] - 1.5 * v[2]["single"] + 0.4 if v is not None and not v[0] else None  # noqa: E731
+    k, n, seen = 8, 0, {inc}
     while time.time() - t0 < seconds and prize(best[1]) < stop:
+        if n % 6 == 0:
+            print("   new products", enrich(w, cur[0], rng, 25 if n else 60), flush=True)
         n += 1
         t1 = time.time()
-        s, obj = m.solve(cur[0], k, 60, rng, seen=seen)
+        s, obj = m.solve(cur[0], k, 100, rng, seen=seen, least=goal(cur[1]))
         t2 = time.time()
         if s is None or s in seen:
-            k = k + 2 if k < 14 else 4
+            k = k + 2 if k < 20 else 8
             if log:
                 print("   step", n, "K", k, "nothing new", obj, f"{t2 - t1:.0f} s", flush=True)
             continue

@@ -271,8 +271,18 @@ class Walk:
         near = [t for t in ({k} | {key[a][b] for a, b in todo})]
         k = near[int(self.rng.integers(len(near)))]
         on = ones(s) + [i for i in self.vev if not s >> i & 1 and self.protected(s | 1 << i)]
-        if self.c.cone(self.target(k), on)[1] is not None:
-            return None
+        if self.c.cone(self.target(k), on)[1] is not None:       # it needs vevs that S cannot have: put them first, then what still fits of S
+            if self.rng.random() > 0.15 or self.c.cone(self.target(k), self.vev)[1] is not None:
+                return None
+            p = self.product(k, self.vev, np.array([0.3 if s >> i & 1 else 1.0 for i in self.vev]) * np.exp(0.7 * self.rng.normal(size=len(self.vev))))
+            if not p or not self.protected(bits(p)):
+                return None
+            self.sup.setdefault(k, []).append(bits(p))
+            t = bits(p)
+            for i in self.rng.permutation(ones(s & ~t)):
+                if self.protected(t | 1 << int(i)):
+                    t |= 1 << int(i)
+            return t
         cost = np.array([0.05 if s >> i & 1 else 1.0 for i in on]) * np.exp(0.7 * self.rng.normal(size=len(on)))
         p = self.product(k, on, cost)
         if not p:

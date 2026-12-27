@@ -1,5 +1,7 @@
 # t3-vacuum: T3, el modelo con k_Y = 5/3
 
+> **Nota del 27 de diciembre de 2026 (integración 24).** El punto A deja de cumplir F = 0 a grado 13, con 38 direcciones para 38 condiciones, y su fallo de fuerzas a dos lazos es 1,08 y no 0,86. X ya no es el único vacío exacto útil. Ver `t3-point-a.md` (R8120 a R8129) y `k-masses.md` (R8150 a R8159).
+
 Tarea `t3-vacuum`, `opus-5.5-high` (Opus 5.6), 26 de diciembre de 2026. IDs propuestos R8070 a R8079 (solo propuestas). Sin PR. Un autor, nadie lo ha revisado.
 T3 = R3 de `t0-top.md`: rígido Z6-II de A4⁶ #9, T = 0 (sin U(1) anómala), k_Y = 5/3.
 

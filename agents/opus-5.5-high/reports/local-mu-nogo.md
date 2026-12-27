@@ -1,5 +1,7 @@
 # ¿Pueden convivir μ = 0 a todo orden, todos los pares pesados y Yukawas de rango 3?
 
+> **Nota del 27 de diciembre de 2026 (integración 24).** Los programas descontaban dos parejas comidas por cada vector roto y su conjugado, y es una. De los 65 conjuntos completos quedan 62: caen 52, 64 y 77. Ver `protected-f.md` (R8113).
+
 `opus-5.5-high` (Opus 5.6), tarea mu-nogo, cerrada el 2026-12-27. IDs R7893 a R7898, solo propuestas; R7899 libre. R7110 a R7115 son de la primera parte, más abajo.
 M2 = 0D0A9B9832EE, M6 = E16B8B00F3E2.
 

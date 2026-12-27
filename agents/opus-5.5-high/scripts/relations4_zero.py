@@ -1,4 +1,4 @@
-# ruff: noqa: E501
+# ruff: noqa: E402, E501, I001
 r"""Zero of F and D of the 42-vev set of M15 with its exact coefficients to degree 6 (task relations-4, part 4).
 
 W to degree TOP: cubic and quartic terms exact, those of degree 5 and 6 of data/relations4_3D9BBDB6B447_coefficients.json, zeros of coefficient_rule to degree 8; the rest drawn, or left out with 'none'.  Equations that start later are not in it (relations4_count.py: 17 of the 28).

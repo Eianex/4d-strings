@@ -1,4 +1,4 @@
-# ruff: noqa: E501
+# ruff: noqa: E402, E501, I001
 r"""F = 0 and D = 0 on EVERY class-0 field of a content, where all the F equations start at low degree, and the forces and families along its flat directions (task relations-4).
 
 Exact cubic sizes with M13_SIZES, every phase and all higher terms drawn (m13_zero.Zero): a zero of the form that the charges allow, for generic coefficients.
@@ -6,7 +6,7 @@ find    starts from the sizes of relations4_joint.py, from an old zero on fewer 
 relax   along the flat directions: smaller terms of degree 7 or more, smaller largest vev
 tune    along the flat directions by linear programmes: forces and Yukawas of relations4_joint.Point (coefficients 1 there), with the terms of high degree kept down
 follow  the terms of the next degrees added one degree at a time (same draws below)
-Run: M13_SIZES=KEY python FILE DEFS CACHE HIDDEN SCRATCH KEY JOINT.jsonl OLD.json|none SEED TOP MORE SECONDS OUT.json
+Run: M13_SIZES=KEY python FILE DEFS CACHE HIDDEN SCRATCH KEY JOINT.jsonl OLD.json|none SEED TOP MORE SECONDS OUT.json [FIELDS.pkl CACHE.json]
 """
 
 import json
@@ -14,18 +14,28 @@ import sys
 import time
 from math import log, pi, sqrt
 
-import controlled_sets_zero as cz
 import m1_m4_vacuum as mv
+import relations4_zero as rz  # before controlled_sets_zero: it keeps the exact table of m1_m4_vacuum
+import controlled_sets_zero as cz
 import m13_zero
 import mpmath as mp
 import numpy as np
-from relations3_forces import LEVEL, MZ, SM, SUSY
 from relations3_forces import INV as INVERSE
+from relations3_forces import LEVEL, MZ, SM, SUSY
 from relations3_hidden import load
 from relations3_order9 import HU, Content, L
 from relations4_forces import B
 from relations4_joint import Point
 from scipy.optimize import linprog
+
+EXACT = []
+
+
+def zero(lab, on, top, seed):
+    """Exact sizes of the cubics only; with EXACT = [FIELDS, CACHE] (M15) everything calculated: cubics and quartics with sign, degree 5 and 6 of relations4_exact.py, zeros by rule."""
+    if EXACT:
+        return rz.problem(lab, on, top, seed, *EXACT)
+    return m13_zero.Zero(lab, on, top, seed, use=False)
 
 
 def high(p, y, top=7, big=1.0):
@@ -122,7 +132,7 @@ def state(p, y):
 def follow(labels, on, top, more, seed, y):
     out = []
     for k in range(top + 1, top + more + 1):
-        p = m13_zero.Zero(labels, on, k, seed, use=False)
+        p = zero(labels, on, k, seed)
         p.w = (p.k < k).astype(float)
         u, w = mv.grow(p, y)
         p.w[:] = 1
@@ -138,19 +148,20 @@ def follow(labels, on, top, more, seed, y):
     return out
 
 
-def main(defs, cache, hidden, tmp, key, joint, old, seed, top, more, seconds, out):
+def main(defs, cache, hidden, tmp, key, joint, old, seed, top, more, seconds, out, *exact):
+    EXACT.extend(exact)
     t0, seed, top, seconds = time.time(), int(seed), int(top), float(seconds)
     o = [z for z in map(json.loads, open(joint)) if z["key"] == key][-1]
     cs, h = (next(x for x in map(json.loads, open(f)) if x["key"] == key) for f in (cache, hidden))
     ct, c, lab = load(defs, key, tmp), Content(cs), f"{tmp}/L_{key}.pkl"
-    p = m13_zero.Zero(lab, o["on"], top, seed, use=False)
+    p = zero(lab, o["on"], top, seed)
     n, name = p.t.n, [p.t.c.name[j] for j in p.t.on]
     z = next(z for z in h["kept"] if z["zero"] == list(p.t.on) and z["from K"] == o["from K"])
     v = c.co[:, c.free] @ np.array(z["x"]) + 3 * c.s * c.co[:, c.tors[0]]
     ud = [[i for i, t in enumerate(c.type) if t == q and (v[i] - k) % 9 == 0] for q, k in ((HU, z["classes"][5]), (L, z["classes"][6]))]
     P = Point(ct, lab, z, z["from K"], ud, 0)
     alone = np.bincount(p.r, minlength=p.ne)
-    res = {"key": key, "on": name, "seed": seed, "top": top, "equations": p.ne, "terms": len(p.k), "equations with one term": [p.t.c.name[p.rows[i]] for i in np.flatnonzero(alone == 1)], "costs": []}
+    res = {"key": key, "on": name, "seed": seed, "top": top, "equations": p.ne, "terms": len(p.k), "known terms": int(np.sum(p.known)), "misfit": float(p.worst), "equations with one term": [p.t.c.name[p.rows[i]] for i in np.flatnonzero(alone == 1)], "costs": []}
     print({k: v for k, v in res.items() if k != "on"}, f"{time.time() - t0:.0f} s", flush=True)
     u0 = -np.array(o["u"])[[o["on"].index(k) for k in name]]
     was = {}

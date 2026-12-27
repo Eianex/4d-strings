@@ -61,26 +61,28 @@ def study(ct, on):
 
 def families(ct, on):
     """All ways to take the light fields when the pairs outside W weigh in K: the pairs are matched by K entries, one doublet pair is the Higgs."""
-    m = ct.m
     b, red, lost, fl, left, t, zero, name = study(ct, on)
     out = []
 
     def rest(x, y):
-        """Choices of the members of y paired in K with all of x: remaining y."""
-        n, res = len(x), {}
-        for p in itertools.permutations(range(len(y)), n):
-            if all(red(x[i] + y[p[i]]) == zero for i in range(n)):
-                r = tuple(j for j in range(len(y)) if j not in p)
-                res[tuple(sorted(tuple(red(y[j])) for j in r))] = r
-        return [[y[j] for j in r] for r in res.values()]
+        """The members of y left when each of x is paired in K with one of the opposite class: [remaining y], or [] if some x has none (the classes left do not depend on the choice)."""
+        rem = list(y)
+        for v in x:
+            k = next((i for i, w in enumerate(rem) if red(v + w) == zero), None)
+            if k is None:
+                return []
+            rem.pop(k)
+        return [rem]
 
     if any(red(2 * x) != zero for x in fl.get("T0,0,2,0", [])):
         return out, lost, left
-    qs, ds, es = rest(fl.get("Qb", []), fl["Q"]), rest(fl.get("db", []), fl["d"]), rest(fl.get("eb", []), fl["e"])
-    us = [fl["u"]]
-    hs = {tuple(red(h)): h for h in fl["H"]}
     if not lost["L"]:
         return out, lost, left
+    qs, ds, es = rest(fl.get("Qb", []), fl["Q"]), rest(fl.get("db", []), fl["d"]), rest(fl.get("eb", []), fl["e"])
+    if not (qs and ds and es):
+        return out, lost, left
+    us = [fl["u"]]
+    hs = {tuple(red(h)): h for h in fl["H"]}
     for hu in hs.values():
         others = list(fl["H"])
         others.pop(next(i for i, z in enumerate(others) if tuple(red(z)) == tuple(red(hu))))

@@ -69,7 +69,7 @@ class Programme:
         for s in self.no:
             rows.append(([(i, 1) for i in s], -np.inf, len(s) - 1))
         edges = []
-        for k, (a, b, _, e) in self.masses.items():
+        for k, (_, _, _, e) in self.masses.items():
             for (i, j), v in e.items():
                 by = {}
                 for m, _, r in v:
@@ -79,7 +79,7 @@ class Programme:
                 for m, ss in by.items():
                     edges.append([k, i, j, m, ss, var])
                     var += 1
-        for k, i, j, m, ss, v in edges:
+        for *_, ss, v in edges:
             if () not in ss:
                 rows.append(([(v, 1), *((pv(s), -1) for s in ss)], -np.inf, 0))
         for s, v in prod.items():

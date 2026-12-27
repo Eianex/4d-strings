@@ -72,6 +72,7 @@ def model(d, niemeier=lattice, scale=60):
     root, base = niemeier(six(d["u"]), six(d["w"]))
     N = root.shape[1]
     u, w, s = (six(d[k]) @ root for k in ("u", "w", "s"))
+    s = d.get("s vector", s)  # origin7_scan4.py: another left shift, already as a vector
     f = np.array([u, w])
     pr = np.eye(N) - f.T @ np.linalg.inv(f @ f.T) @ f
     dual = reduce_basis(base @ pr, scale)

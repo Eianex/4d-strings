@@ -24,6 +24,16 @@ import zero_scan as zs
 from scipy.optimize import Bounds, LinearConstraint, linprog, milp
 
 
+def eaten(self, *ts):
+    """Pairs eaten by broken vectors.  The list of the cache has the vectors R and the vectors conjugate(R) as two entries; together they eat ONE pair (R, conjugate(R)).
+    zero_scan and mu_nogo_certificates subtract two; corrected here for every script that imports this file."""
+    n = sum(self.eat.get(min(t, zs.bar(t)), 0) / (1 if t == zs.bar(t) else 2) for t in ts)
+    return int(n) if n == int(n) else n
+
+
+zs.Content.eaten = eaten
+
+
 def bits(ids):
     z = 0
     for i in ids:

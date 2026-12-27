@@ -112,7 +112,7 @@ def main(cache, sets, out, key, top, starts, seed="1", line="-1", up="1.0"):
          "vevs": [float(vev.min()), float(np.median(vev)), float(vev.max())], "masses": masses(p, at[s["H_u"]], at[x["H_d"]], phi, top - 2), "point": [[mp.nstr(mp.re(a), 50), mp.nstr(mp.im(a), 50)] for a in z]}  # fmt: skip
     print({k: v for k, v in o.items() if k not in ("names", "point")}, flush=True)
     with open(out, "a", encoding="utf8") as f:
-        f.write(json.dumps(o) + "\n")
+        f.write(json.dumps(o, default=lambda q: q.item()) + "\n")
 
 
 if __name__ == "__main__":

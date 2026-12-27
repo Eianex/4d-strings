@@ -94,6 +94,8 @@ Son como los tripletes de color del Higgs en los modelos de gran unificación. S
 | 10⁻² | 1,2 | 1,1 | **0** | **0** |
 | 10⁻¹ | 2,1 | 2,0 | 0,3 | 0,1 |
 
+*Añadido en la integración 30: según los mismos datos, DC325ED092F7 también llega a cero con las peligrosas en 10⁻² y 10 TeV, aunque tiene seis y su 1/α común baja a 3,7.*
+
 Con acoplos de tamaño g y g′ el protón pide M ≳ 2·10¹⁵ GeV · √(g g′). Los 15 contenidos {Q} tienen entre 2 y 7 parejas peligrosas: ninguno se libra del todo.
 
 **Lo que genera K después de romper la supersimetría.** En M15 el grupo de clases, quitada la hipercarga, es exactamente Z₃. Entonces s = 0 en la notación de Astra (R2404), y udd y QdL reaparecen. **[cargas]** Su tamaño es m_S/M_s, unas 2·10⁻¹⁵ a 3 TeV, por productos de vevs. **[punto]** El producto de los dos acoplos sale entre 4·10⁻³⁵ y 3·10⁻²⁹ a 3 TeV. El protón pide menos de 3·10⁻²⁷·(m/100 GeV)², o sea 3·10⁻²⁴ ([hep-ph/0406039](https://arxiv.org/abs/hep-ph/0406039), ec. 6.110). **Pasa con al menos cinco órdenes de margen.** En el punto a 10⁶ GeV da 10⁻²⁴ contra 3·10⁻¹⁹. Donde los productos de vevs superaban 1 los he puesto a 1.

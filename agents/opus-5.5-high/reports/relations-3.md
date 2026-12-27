@@ -2,6 +2,13 @@
 
 Tarea `relations-3`, `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs propuestos R8440 a R8452; solo propuestas. Continúa [relations-2.md](relations-2.md) y corrige una frase suya (sección 1).
 
+> **Correcciones del 27 de diciembre de 2026 (integración 30).**
+> 1. De los 34 contenidos que pasan por cargas, **solo 19 conservan el espectro ligero** (R8621, [m15-physics.md](m15-physics.md)): 15 con {Q}, 4 con {L,e} y ninguno con {u,d}. M1 y M4 caen. El patrón {W,W} resuelve las clases en cinco contenidos, pero no está entre los 34.
+> 2. **El cero de M15 no está completo.** Faltan 17 de sus 28 ecuaciones F, que aparecen desde grado 13 o 15 (R8630). Las 15 direcciones «libres» lo son solo hasta grado 12.
+> 3. «Solución única» (sección 2, R8443) vale para una simetría que sea un carácter de orden 3, no para todo t de orden 3. Lo limita Astra con un contraejemplo en Z₆ (nota `astra-proton-classes.md`, commit c1c36ed2).
+> 4. «El protón aguanta» (límite de la sección 2) no se sostiene en los puntos guardados: las parejas d pesadas lo desintegran en seis de siete (R8625).
+> 5. **Etiqueta.** Aquí M16 es DC325ED092F7. Desde este día M16 designa a B5D572C08D8E; en los demás textos, DC325ED092F7 va con su código.
+
 # Resultado
 
 **1. La protección automática (R8284, todas las parejas con masa de W) es imposible en toda la construcción A2³ sin media vuelta.** La razón cabe en una línea. En esos retículos la clase de W cumple 3t = 0. El Higgs protegido exige 4t = 0. Las dos juntas dan t = 0, y entonces nada distingue a W y el Higgs queda sin protección.

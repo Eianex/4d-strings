@@ -3969,3 +3969,52 @@ def test_r8090_r8159_stored_data_of_integration_24(capsys):
     spare = _stored("t3_point_sets")
     assert spare["two pairs +-1/2, mu allowed"]["N"] == 12 and spare["content of A"]["N"] == 0
     capsys.readouterr()
+
+
+def test_r8130_r8179_stored_data_of_integration_25(capsys):
+    """Stored numbers of four branches; zeros, udd in T3 and the forces of S1 computed again."""
+    _program()
+    import m1_exact_test
+    import m4_exact_test
+    import m12_higher_test
+    import t3_small_test as small
+    from t3_vacuum_physics import Physics
+
+    # M12, M4 and M1: the targeted tests of the branches, a second in all
+    for tests in (m12_higher_test, m4_exact_test, m1_exact_test):
+        for name, check in vars(tests).items():
+            if name.startswith("test_"):
+                check()
+    m12 = _stored("m12_higher")
+    assert m12["count"]["with a value"] == 153 and len(m12["with 90 digits"]) == 8
+    assert all(float(r["V"]) < 1e-120 for r in m12["with 90 digits"])
+    flat = m12["flat supports, 90 digits"]
+    assert [(r["on"], r["flat to degree"]) for r in flat] == [(33, 8), (33, 8), (27, 9)]
+    assert [sum(r["matched"].values()) for r in m12["flat supports"]] == [13, 13, 13]
+    lists = _stored("m4_exact_scale")["M4, the 33 sets with mu in K (k-masses)"]
+    assert (len(lists), sum(not r["small vevs"] for r in lists)) == (33, 29)
+    late = _stored("m4_exact_follow_M4")["sets"].values()
+    assert (len(late), sum(r.get("zeros") == 0 for r in late)) == (89, 68)
+    misfit = "misfit of the known coefficients to hidden invariants"
+    assert round(_stored("m4_exact_controlled_M1_32")[misfit], 3) == 0.589
+    assert _stored("m4_exact_controlled_M1_37")[misfit] < 1e-14
+    # T3: classes of udd and uude again with the right colour root, at the points and at X
+    ph, vacua = Physics(small.M), _stored("t3_point_vacua")
+    decays = _stored("t3_small_decays")
+    points = {k: r["point"] for k, r in vacua.items()} | {"S1": small.VAC["S1"]["point"]}
+    for name, point in points.items():
+        t = ph.table(sorted(map(int, point)))
+        assert (t["udd"], t["uude"]) == (decays[name]["udd"], decays[name]["uude"])
+        assert (t["udd"] == 0) == (name == "P29") and t["uude"] > 0
+    x = ph.table(sorted(map(int, _stored("t3_vacuum_points")["X"])))
+    assert (x["udd"], x["uude"]) == (12, 20)
+    small.test_antitriplets()
+    small.test_udd_at_content_of_a()
+    small.test_forces()
+    scan, listed = _stored("t3_small_scan")["sets"], _stored("t3_small_list")["sets"]
+    assert (len(listed), len(scan)) == (281, 185)
+    assert (min(r["sources"] for r in scan), max(r["sources"] for r in scan)) == (7, 34)
+    s1 = small.VAC["S1"]
+    assert (s1["conditions"], s1["rank on S"], len(s1["point"])) == (8, 8, 83)
+    assert float(s1["V"]) < 1e-90 and s1["all pairs in K"]
+    capsys.readouterr()

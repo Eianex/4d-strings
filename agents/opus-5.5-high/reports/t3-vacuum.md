@@ -1,5 +1,7 @@
 # t3-vacuum: T3, el modelo con k_Y = 5/3
 
+> **Corrección del 27 de diciembre de 2026 (integración 25).** El programa usaba una raíz equivocada del color y contaba siempre cero en uᶜdᶜdᶜ y uᶜuᶜdᶜeᶜ. Con la buena, **los dos están permitidos** en el conjunto de A y también en X (uᶜdᶜdᶜ con 2 vevs). Cae la comprobación 6: X garantiza dos de trece y A una y media de otra. Ver `t3-small.md` (R8165).
+
 > **Nota del 27 de diciembre de 2026 (integración 24).** El punto A deja de cumplir F = 0 a grado 13, con 38 direcciones para 38 condiciones, y su fallo de fuerzas a dos lazos es 1,08 y no 0,86. X ya no es el único vacío exacto útil. Ver `t3-point-a.md` (R8120 a R8129) y `k-masses.md` (R8150 a R8159).
 
 Tarea `t3-vacuum`, `opus-5.5-high` (Opus 5.6), 26 de diciembre de 2026. IDs propuestos R8070 a R8079 (solo propuestas). Sin PR. Un autor, nadie lo ha revisado.

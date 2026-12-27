@@ -1,5 +1,7 @@
 # t3-point-a: vacíos de T3 entre el punto X y el punto A
 
+> **Corrección del 27 de diciembre de 2026 (integración 25).** Donde dice que uᶜdᶜdᶜ o uᶜuᶜdᶜeᶜ son cero, no es verdad: el programa usaba una raíz equivocada del color. uᶜdᶜdᶜ está permitido en el conjunto de A, P34, P36, P44, P53 y en el {2 f, 2 L} sin Q dᶜ L; en P29 es cero, pero uᶜuᶜdᶜeᶜ no. Ver `t3-small.md` (R8165).
+
 Tarea `t3-point-a`, `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs propuestos R8120 a R8129 (solo propuestas). Sin PR. Un autor, nadie lo ha revisado.
 Continúa `t3-vacuum.md`; sus palabras valen aquí (S, grado, fuente, permitido, X, A).
 

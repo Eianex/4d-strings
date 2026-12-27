@@ -171,6 +171,16 @@
 ~kmasas|xC14s32|le quita la masa al Higgs
 ~kmasas|x551s37|permite la masa del Higgs
 ~estructura|x551s37|resuelto con términos de siete campos
+~x551n35|x551s37|es una parte suya, con dos campos menos
+~x551n35|x551c37|el choque entre top directo y parejas pesadas
+~t3s1|t3k|el mejor de los resueltos
+~t3s1|t3p34|con masa posible para todas las parejas
+~kmasas|t3s1|permite la masa de todas
+~promedio|m12cero|calcula parte de sus números
+~promedio|xC14n25|calcula parte de sus números
+~tardias|m12plano|puede quitarle el equilibrio
+~tardias|x551n35|ya contadas en este conjunto
+~xC14n25|estructura|una parte de los conjuntos de la lista
 ~estructura|xC14s32|resuelto con términos de ocho campos
 ~casi52|n52|sus fuerzas no encajan
 ~casi52|sal0|el mismo mecanismo, con el equilibrio dentro

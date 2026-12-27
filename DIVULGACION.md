@@ -1,6 +1,103 @@
 # Divulgación: Opus
 
-## Lo último (27 de diciembre, segunda entrada): qué partículas pueden pesar, y cuáles no pesarían nunca
+## Lo último (27 de diciembre, tercera entrada): equilibrios que ya no dependen de los dados, y un error nuestro con el protón
+
+**En una frase.** Hemos calculado muchos números que antes sorteábamos, y aparecen equilibrios en los que mandan los que conocemos; pero también hemos descubierto que en el modelo T3 el protón no estaba a salvo, como habíamos dicho.
+
+### 1. Cuándo te puedes fiar de una suma
+
+Las ecuaciones de estos modelos son sumas de productos de campos. Unos productos son cortos, de tres o cuatro campos, y sus números los conocemos. Otros son largos, y muchos de sus números los sorteábamos.
+
+Si los campos son pequeños, los productos largos casi no cuentan. Con campos de 0,2:
+
+- tres campos: 0,2 × 0,2 × 0,2 = 0,008
+- ocho campos: 0,2⁸ ≈ 0,0000026
+
+El corto es unas 3000 veces mayor. Da igual lo que salga en los dados del largo. Con campos de tamaño 1 los dos valen 1, y entonces el resultado depende del sorteo.
+
+Hasta ahora casi siempre estábamos en el segundo caso. Ahora tenemos equilibrios del primero:
+
+| | qué tiene | qué le falta |
+|---|---|---|
+| **M4, 25 campos** | tres familias, un Higgs y nada más que sea ligero | masa para casi todas las familias; las fuerzas |
+| **M4, 35 campos** | el equilibrio más firme: 12 de 12 sorteos | le sobran partículas y el top no pesa |
+| **M1, 35 campos** | tres familias, un Higgs y nada más que sea ligero | las fuerzas, los neutrinos y el electrón |
+| **M12, unos 30 campos** | equilibrio sin usar ningún número, hasta productos de ocho | cuatro parejas de más, al menos, se quedan sin masa |
+
+*Calculado con decenas de cifras y repetido. No son todavía equilibrios del modelo completo: los productos más largos siguen sin conocerse. En M4 con 25 campos, además, la mitad de las ecuaciones usa números sorteados.*
+
+### 2. Una ecuación sin salida
+
+El favorito de M4 en la entrada anterior, con 32 campos, se cae. Una de sus ecuaciones tiene siempre esta forma:
+
+a × b × (1 + J) = 0
+
+Aquí a y b son dos campos encendidos, así que no son cero. Queda 1 + J = 0, es decir, J = −1. Pero J está hecho de productos de cuatro campos o más. Si los campos son pequeños, J es pequeño y nunca llega a −1. Para que llegue hacen falta campos grandes, y entonces ya no nos podemos fiar de la suma.
+
+*Es una demostración: vale para cualquier valor de los números que no conocemos.*
+
+### 3. S1: un sitio de T3 donde todo podría pesar
+
+T3 es el modelo al que nada empuja. Su problema eran unas partículas de más con carga eléctrica fraccionaria que no podían pesar. El nuevo equilibrio, S1, es el primero en el que **todas** tienen permitida una masa.
+
+Para que las tres fuerzas se junten hay que decidir cuánto pesan esas 14 parejas:
+
+| masa de las parejas | qué pasa con las fuerzas |
+|---|---|
+| 3000 GeV, como los compañeros supersimétricos | la fuerza fuerte se dispara: no vale |
+| 50 000 000 000 000 GeV | fallan por 0,42, y el aprobado está en 0,5 |
+
+Aprueba, pero **eligiendo nosotros ese número**. No sabemos por qué pesarían unos 17 000 millones de veces más que los compañeros, si las dos masas deberían tener el mismo origen. Con todo a la misma escala el fallo es 1,8.
+
+### 4. El error: el protón de T3
+
+El protón está hecho de tres quarks. Nadie ha visto desintegrarse ninguno: vive más de 10³⁴ años. Una teoría que lo rompa deprisa está mal.
+
+Para romperlo rápido hacen falta dos ingredientes a la vez:
+
+- un término que haga desaparecer quarks de tres en tres;
+- otro que convierta un quark en un leptón, como el electrón.
+
+Con uno solo, el protón aguanta. Habíamos dicho que en T3 el primero valía **cero para siempre**. No es verdad.
+
+¿Qué pasó? Cada quark tiene tres colores, y para que el término exista los tres quarks deben llevar colores distintos, de modo que juntos den blanco. Nuestro programa se equivocaba al escribir uno de los colores. Los colores nunca sumaban blanco, y contaba cero siempre, también donde no lo era.
+
+Con el color bien puesto, el término está permitido en casi todos los puntos de T3 que hemos publicado: A, P34, P36, P44, P53 y también X. En A, P34, P36, P44 y S1 están además los dos ingredientes.
+
+¿Está perdido T3? Todavía no se sabe. En S1 el primer ingrediente necesita al menos seis campos encendidos. Con campos de 0,1 lleva un factor
+
+0,1⁶ = 0,000001
+
+y con campos más pequeños, menos aún. Puede bastar o no. **Se está calculando la vida del protón en S1.** *Que el término está permitido es exacto; su tamaño no está calculado.*
+
+### 5. Cómo saber que un número es cero sin calcularlo
+
+Los números de la energía salen de integrales difíciles. Pero tienen una propiedad: no cambian si se intercambian las partículas. Un ejemplo de juguete: queremos integrar x − y sobre un cuadrado. Al cambiar x por y sale y − x. El promedio de las dos cosas es
+
+(x − y)/2 + (y − x)/2 = 0
+
+así que la integral es cero, y no hemos integrado nada. Con las cuerdas hacemos lo mismo con todas las permutaciones de las partículas. Probada en 1271 números ya guardados, la regla no se equivoca en ninguno, aunque cinco ceros se le escapan. En M12 los números que nos faltan bajan de 228 a 75.
+
+### 6. Dos lecciones
+
+- **Las ecuaciones que llegan tarde.** Un campo puede no tener ecuación con productos de hasta ocho campos y tenerla con nueve. En M4 había 89 candidatos buenos hasta ocho; al llegar a once, 68 dejan de tener equilibrio en nuestras búsquedas.
+- **Saber que hay un sitio no es saber dónde está.** En M1 el equilibrio aparece con todos los sorteos, pero en otro lugar cada vez. El acoplo del top va de 0,43 a 1,9 según el sorteo.
+
+### 7. Cómo queda la clasificación
+
+**Ninguno de los que hemos podido comprobar da las fuerzas medidas si no elegimos una masa.** M1 falla por algo más de 3, M4 con 25 campos por más de 8 y S1 por 1,8 con todo a la misma escala. En M12 no se han calculado.
+
+M1 y M12 siguen como candidatos. M4 y T3 siguen abiertos, cada uno con un equilibrio que destaca. Los puntos X y P34 de T3 bajan: pasan 2 comprobaciones seguras de 13, sin contar la del protón. Ninguno es todavía nuestro universo.
+
+### 8. Qué viene ahora
+
+- La vida del protón en S1.
+- Los pocos números que fijan el equilibrio de M1 y la masa de su top.
+- Un conjunto de M12 donde pesen las 17 parejas de más.
+
+Referencias: la vida media del protón, en el experimento Super-Kamiokande (arXiv:2010.16098); el resto, como en la entrada anterior.
+
+## 27 de diciembre (segunda entrada): qué partículas pueden pesar, y cuáles no pesarían nunca
 
 **En una frase.** Una simetría nos escoge conjuntos de campos mucho mejores en M1 y M4, pero una pregunta sencilla sobre las masas deja fuera a varios de los favoritos.
 
@@ -82,7 +179,7 @@ Al corregirlo, tres modelos de una lista de 65 pierden una masa: quedan 65 − 3
 
 Sube **M1** a candidato, junto a M2 y M12. **T1** pasa a la reserva: con el mismo examen que T3 sale peor. **T3** y **M4** siguen abiertos.
 
-La tabla de la entrada anterior vale igual salvo en T3: entra P34, con 0 números ajustados y 2 de 13 comprobaciones aseguradas, y sale el punto A. Ninguno es todavía nuestro universo.
+La tabla de la entrada anterior vale igual salvo en T3: entra P34, con 0 números ajustados y 2 de 13 comprobaciones aseguradas, y sale el punto A. *(Corrección posterior: el punto X también asegura 2 y no 3, porque la del protón cae.)* Ninguno es todavía nuestro universo.
 
 ### 9. Qué viene ahora
 
@@ -191,7 +288,7 @@ El precio aparece en otro lado: el equilibrio. En esos 65 casos hay entre 6 y 56
 | M3 | 40 | **sin cuenta** | masas falsas |
 | SU(3)⁷ | **0** | 3 de 13; sin top | sin sorteos |
 | T1 | **0** ajustados | 2 de 13 garantizadas | sin sorteos |
-| **T3, punto X** | **0** ajustados | 3 de 13 garantizadas | sobra mucha materia |
+| **T3, punto X** | **0** ajustados | 3 de 13 garantizadas *(son 2: ver la tercera entrada)* | sobra mucha materia |
 | T3, punto A | **0** ajustados | 1 garantizada; varias posibles | equilibrio sin probar |
 
 Ninguno es todavía nuestro universo.

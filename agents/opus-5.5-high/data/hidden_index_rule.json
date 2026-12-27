@@ -1,0 +1,1083 @@
+{
+"universality on the full label group": [
+{
+"key": "04561542045C",
+"factors": [
+"colour",
+"weak",
+"0 A1_1",
+"1 A2_2",
+"2 A1_1"
+],
+"pairs of factors": 10,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "116F192282FE",
+"factors": [
+"colour",
+"weak",
+"0 A1_1",
+"1 A2_1",
+"2 A1_1",
+"3 A1_1"
+],
+"pairs of factors": 15,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "15",
+"factors": [
+"colour",
+"weak",
+"0 A1_1"
+],
+"pairs of factors": 3,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "16379E18B17C",
+"factors": [
+"colour",
+"weak",
+"1 A1_1",
+"2 A1_1",
+"3 A1_1"
+],
+"pairs of factors": 10,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "1AC4FB002B50",
+"factors": [
+"colour",
+"weak",
+"0 A2_1",
+"1 A1_1",
+"2 A1_1",
+"3 A1_1",
+"4 A1_1"
+],
+"pairs of factors": 21,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "1D979620E344",
+"factors": [
+"colour",
+"weak",
+"0 A1_1",
+"1 A1_1",
+"2 A1_1",
+"3 A1_1"
+],
+"pairs of factors": 15,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "24",
+"factors": [
+"colour",
+"weak",
+"0 A1_2"
+],
+"pairs of factors": 3,
+"not universal": [],
+"colour is twice a level-one factor": null
+},
+{
+"key": "25",
+"factors": [
+"colour",
+"weak",
+"0 A1_2"
+],
+"pairs of factors": 3,
+"not universal": [],
+"colour is twice a level-one factor": null
+},
+{
+"key": "26",
+"factors": [
+"colour",
+"weak",
+"0 A1_1",
+"1 A1_1",
+"2 A2_1"
+],
+"pairs of factors": 10,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "27",
+"factors": [
+"colour",
+"weak",
+"0 A1_1"
+],
+"pairs of factors": 3,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "29",
+"factors": [
+"colour",
+"weak"
+],
+"pairs of factors": 1,
+"not universal": [],
+"colour is twice a level-one factor": null
+},
+{
+"key": "2A7FED02C057",
+"factors": [
+"colour",
+"weak",
+"0 A2_1",
+"1 A3_1"
+],
+"pairs of factors": 6,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "2F95BE78E13E",
+"factors": [
+"colour",
+"weak",
+"2 A2_1"
+],
+"pairs of factors": 3,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "31",
+"factors": [
+"colour",
+"weak",
+"0 A1_1",
+"1 A1_1",
+"2 A1_1"
+],
+"pairs of factors": 10,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "37",
+"factors": [
+"colour",
+"weak",
+"0 A1_1"
+],
+"pairs of factors": 3,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "3992656066ED",
+"factors": [
+"colour",
+"weak",
+"0 A1_1",
+"2 A1_1",
+"3 A1_1",
+"4 A1_1",
+"5 A1_1"
+],
+"pairs of factors": 21,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "3D9BBDB6B447",
+"factors": [
+"colour",
+"weak",
+"0 A2_1",
+"2 A1_1"
+],
+"pairs of factors": 6,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "43",
+"factors": [
+"colour",
+"weak",
+"0 A1_2"
+],
+"pairs of factors": 3,
+"not universal": [],
+"colour is twice a level-one factor": null
+},
+{
+"key": "47",
+"factors": [
+"colour",
+"weak",
+"0 A1_1",
+"1 A1_1",
+"2 A1_1",
+"3 A1_1"
+],
+"pairs of factors": 15,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "48",
+"factors": [
+"colour",
+"weak",
+"0 A1_1",
+"1 A1_1",
+"2 A1_1",
+"3 A1_1"
+],
+"pairs of factors": 15,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "4A707EA1B078",
+"factors": [
+"colour",
+"weak",
+"0 A1_1",
+"1 A1_1"
+],
+"pairs of factors": 6,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "50",
+"factors": [
+"colour",
+"weak",
+"1 A2_1"
+],
+"pairs of factors": 3,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "51",
+"factors": [
+"colour",
+"weak",
+"0 A1_1"
+],
+"pairs of factors": 3,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "551D40AD725A",
+"factors": [
+"colour",
+"weak",
+"0 A2_1",
+"1 A1_1"
+],
+"pairs of factors": 6,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "5AFAC9B1DAB2",
+"factors": [
+"colour",
+"weak",
+"0 A1_1"
+],
+"pairs of factors": 3,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "6374FA772407",
+"factors": [
+"colour",
+"weak",
+"0 A1_1",
+"1 A1_1",
+"2 A1_1",
+"3 A1_1"
+],
+"pairs of factors": 15,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "681DC3917E31",
+"factors": [
+"colour",
+"weak",
+"0 A1_1",
+"1 A2_1",
+"2 A2_1"
+],
+"pairs of factors": 10,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "68A6F7787814",
+"factors": [
+"colour",
+"weak",
+"0 A1_1",
+"2 A1_1",
+"3 A1_1",
+"4 A1_1"
+],
+"pairs of factors": 15,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "774B35277CC6",
+"factors": [
+"colour",
+"weak",
+"0 A1_1",
+"1 A1_1",
+"2 A1_1"
+],
+"pairs of factors": 10,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "81E8F566CDFC",
+"factors": [
+"colour",
+"weak",
+"0 A1_1",
+"1 A1_1",
+"2 A1_1",
+"3 A1_1"
+],
+"pairs of factors": 15,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "847A0ABC2637",
+"factors": [
+"colour",
+"weak",
+"0 A1_1",
+"1 A1_1"
+],
+"pairs of factors": 6,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "895B777C7EE3",
+"factors": [
+"colour",
+"weak",
+"0 A1_1",
+"1 A1_1",
+"2 A2_1"
+],
+"pairs of factors": 10,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "9096D4D703C8",
+"factors": [
+"colour",
+"weak",
+"0 A1_1",
+"1 A1_1"
+],
+"pairs of factors": 6,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "9099763C47ED",
+"factors": [
+"colour",
+"weak",
+"0 A1_1",
+"1 A1_1",
+"2 A1_1",
+"3 A1_1"
+],
+"pairs of factors": 15,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "A2875013B181",
+"factors": [
+"colour",
+"weak",
+"0 A1_1",
+"1 A1_1",
+"2 A1_1",
+"3 A3_1"
+],
+"pairs of factors": 15,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "B279384404F5",
+"factors": [
+"colour",
+"weak",
+"0 A1_1",
+"2 A1_1",
+"3 A1_1"
+],
+"pairs of factors": 10,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "B33DCE8B5871",
+"factors": [
+"colour",
+"weak",
+"0 A1_1",
+"1 A1_1",
+"2 A1_1",
+"3 A1_1"
+],
+"pairs of factors": 15,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "B5D572C08D8E",
+"factors": [
+"colour",
+"weak",
+"0 A1_1",
+"1 A1_1",
+"2 A1_1",
+"3 A2_1",
+"4 A1_1"
+],
+"pairs of factors": 21,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "BD376B8C326D",
+"factors": [
+"colour",
+"weak",
+"0 A1_1",
+"1 A1_1",
+"3 A1_1"
+],
+"pairs of factors": 10,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "C14C91A0588D",
+"factors": [
+"colour",
+"weak",
+"1 A1_1",
+"2 A2_1"
+],
+"pairs of factors": 6,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "C4FEBEC13A70",
+"factors": [
+"colour",
+"weak",
+"0 A2_1",
+"1 A2_1",
+"2 A1_1",
+"3 A1_1"
+],
+"pairs of factors": 15,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "D5399B351EE1",
+"factors": [
+"colour",
+"weak",
+"0 A2_1",
+"1 A1_1",
+"2 A1_1",
+"3 A1_1"
+],
+"pairs of factors": 15,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "D6119D648693",
+"factors": [
+"colour",
+"weak",
+"0 A1_1",
+"1 A1_2"
+],
+"pairs of factors": 6,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "DA77FD62786F",
+"factors": [
+"colour",
+"weak",
+"0 A1_1",
+"2 A1_1"
+],
+"pairs of factors": 6,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "DC325ED092F7",
+"factors": [
+"colour",
+"weak",
+"0 A2_1",
+"1 A1_1",
+"2 A1_1",
+"3 A1_1",
+"4 A1_1",
+"5 A1_1"
+],
+"pairs of factors": 28,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "DEE022226ED3",
+"factors": [
+"colour",
+"weak",
+"0 A1_1",
+"1 A1_1"
+],
+"pairs of factors": 6,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "E0CCB5FCF54C",
+"factors": [
+"colour",
+"weak",
+"0 A1_1",
+"1 A1_1",
+"2 A1_1",
+"3 A2_1",
+"4 A1_1"
+],
+"pairs of factors": 21,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "E16B8B00F3E2",
+"factors": [
+"colour",
+"weak",
+"0 A1_1",
+"1 A1_2"
+],
+"pairs of factors": 6,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "E62FC0CF2572",
+"factors": [
+"colour",
+"weak",
+"0 A2_1",
+"1 A1_1"
+],
+"pairs of factors": 6,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "F290380298E1",
+"factors": [
+"colour",
+"weak",
+"0 A1_1",
+"1 A1_1",
+"2 A1_1",
+"3 A1_1"
+],
+"pairs of factors": 15,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "F7127FEAD9A5",
+"factors": [
+"colour",
+"weak",
+"0 A1_1",
+"1 A1_1"
+],
+"pairs of factors": 6,
+"not universal": [],
+"colour is twice a level-one factor": true
+},
+{
+"key": "FC476E787E1E",
+"factors": [
+"colour",
+"weak",
+"0 A2_1",
+"1 A2_1"
+],
+"pairs of factors": 6,
+"not universal": [],
+"colour is twice a level-one factor": true
+}
+],
+"table": {
+"none": {
+"2": {
+"colour C_eff": 3,
+"mu from K": true,
+"blind to the Standard Model": true,
+"C_eff mod the order, by level": {
+"1": [],
+"2": [
+1
+],
+"3": [],
+"4": [
+0
+]
+}
+},
+"3": {
+"colour C_eff": 3,
+"mu from K": false,
+"blind to the Standard Model": false,
+"C_eff mod the order, by level": {
+"1": [
+0
+],
+"2": [
+0
+],
+"3": [
+0
+],
+"4": [
+0
+]
+}
+},
+"4": {
+"colour C_eff": 3,
+"mu from K": true,
+"blind to the Standard Model": false,
+"C_eff mod the order, by level": {
+"1": [],
+"2": [
+3
+],
+"3": [],
+"4": [
+2
+]
+}
+},
+"6": {
+"colour C_eff": 3,
+"mu from K": false,
+"blind to the Standard Model": false,
+"C_eff mod the order, by level": {
+"1": [],
+"2": [
+3
+],
+"3": [],
+"4": [
+0
+]
+}
+}
+},
+"Q": {
+"2": {
+"colour C_eff": 1,
+"mu from K": false,
+"blind to the Standard Model": false,
+"C_eff mod the order, by level": {
+"1": [],
+"2": [
+1
+],
+"3": [],
+"4": [
+0
+]
+}
+},
+"3": {
+"colour C_eff": 1,
+"mu from K": true,
+"blind to the Standard Model": true,
+"C_eff mod the order, by level": {
+"1": [
+2
+],
+"2": [
+1
+],
+"3": [
+0
+],
+"4": [
+2
+]
+}
+},
+"4": {
+"colour C_eff": 1,
+"mu from K": false,
+"blind to the Standard Model": false,
+"C_eff mod the order, by level": {
+"1": [],
+"2": [
+1
+],
+"3": [],
+"4": [
+2
+]
+}
+},
+"6": {
+"colour C_eff": 1,
+"mu from K": false,
+"blind to the Standard Model": false,
+"C_eff mod the order, by level": {
+"1": [],
+"2": [
+1
+],
+"3": [],
+"4": [
+2
+]
+}
+}
+},
+"L e": {
+"2": {
+"colour C_eff": 3,
+"mu from K": true,
+"blind to the Standard Model": false,
+"C_eff mod the order, by level": {
+"1": [],
+"2": [
+1
+],
+"3": [],
+"4": [
+0
+]
+}
+},
+"3": {
+"colour C_eff": 3,
+"mu from K": true,
+"blind to the Standard Model": true,
+"C_eff mod the order, by level": {
+"1": [
+0
+],
+"2": [
+0
+],
+"3": [
+0
+],
+"4": [
+0
+]
+}
+},
+"4": {
+"colour C_eff": 3,
+"mu from K": false,
+"blind to the Standard Model": false,
+"C_eff mod the order, by level": {
+"1": [],
+"2": [
+3
+],
+"3": [],
+"4": [
+2
+]
+}
+},
+"6": {
+"colour C_eff": 3,
+"mu from K": true,
+"blind to the Standard Model": false,
+"C_eff mod the order, by level": {
+"1": [],
+"2": [
+3
+],
+"3": [],
+"4": [
+0
+]
+}
+}
+},
+"W W": {
+"2": {
+"colour C_eff": 3,
+"mu from K": true,
+"blind to the Standard Model": true,
+"C_eff mod the order, by level": {
+"1": [],
+"2": [
+1
+],
+"3": [],
+"4": [
+0
+]
+}
+},
+"3": {
+"colour C_eff": 3,
+"mu from K": true,
+"blind to the Standard Model": true,
+"C_eff mod the order, by level": {
+"1": [
+0
+],
+"2": [
+0
+],
+"3": [
+0
+],
+"4": [
+0
+]
+}
+},
+"4": {
+"colour C_eff": 3,
+"mu from K": false,
+"blind to the Standard Model": false,
+"C_eff mod the order, by level": {
+"1": [],
+"2": [
+3
+],
+"3": [],
+"4": [
+2
+]
+}
+},
+"6": {
+"colour C_eff": 3,
+"mu from K": true,
+"blind to the Standard Model": true,
+"C_eff mod the order, by level": {
+"1": [],
+"2": [
+3
+],
+"3": [],
+"4": [
+0
+]
+}
+}
+},
+"u d": {
+"2": {
+"colour C_eff": 1,
+"mu from K": false,
+"blind to the Standard Model": false,
+"C_eff mod the order, by level": {
+"1": [],
+"2": [
+1
+],
+"3": [],
+"4": [
+0
+]
+}
+},
+"3": {
+"colour C_eff": 1,
+"mu from K": true,
+"blind to the Standard Model": true,
+"C_eff mod the order, by level": {
+"1": [
+2
+],
+"2": [
+1
+],
+"3": [
+0
+],
+"4": [
+2
+]
+}
+},
+"4": {
+"colour C_eff": 1,
+"mu from K": false,
+"blind to the Standard Model": false,
+"C_eff mod the order, by level": {
+"1": [],
+"2": [
+1
+],
+"3": [],
+"4": [
+2
+]
+}
+},
+"6": {
+"colour C_eff": 1,
+"mu from K": false,
+"blind to the Standard Model": false,
+"C_eff mod the order, by level": {
+"1": [],
+"2": [
+1
+],
+"3": [],
+"4": [
+2
+]
+}
+}
+},
+"octet": {
+"2": {
+"colour C_eff": 0,
+"mu from K": true,
+"blind to the Standard Model": false,
+"C_eff mod the order, by level": {
+"1": [
+0,
+1
+],
+"2": [
+0
+],
+"3": [
+0,
+1
+],
+"4": [
+0
+]
+}
+},
+"3": {
+"colour C_eff": 0,
+"mu from K": true,
+"blind to the Standard Model": false,
+"C_eff mod the order, by level": {
+"1": [
+0
+],
+"2": [
+0
+],
+"3": [
+0
+],
+"4": [
+0
+]
+}
+},
+"4": {
+"colour C_eff": 0,
+"mu from K": true,
+"blind to the Standard Model": false,
+"C_eff mod the order, by level": {
+"1": [
+0,
+2
+],
+"2": [
+0
+],
+"3": [
+0,
+2
+],
+"4": [
+0
+]
+}
+},
+"6": {
+"colour C_eff": 0,
+"mu from K": true,
+"blind to the Standard Model": false,
+"C_eff mod the order, by level": {
+"1": [
+0,
+3
+],
+"2": [
+0
+],
+"3": [
+0,
+3
+],
+"4": [
+0
+]
+}
+}
+}
+}
+}

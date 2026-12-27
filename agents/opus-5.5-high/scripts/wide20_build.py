@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Build of the index of wide-2 with one change: `full CASE OUT SECONDS SEED FROM:TO` visits the classes whose random number lies in [FROM, TO),
 so pieces with one seed are disjoint random samples (task wide-20). Needs wide2_build.py and wide2_index.cs of local-wide-2 in one folder.
 Run: python FILE WIDE2_FOLDER a2cubed_wide_index.cs OUT.exe CSC

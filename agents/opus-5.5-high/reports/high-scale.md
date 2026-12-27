@@ -1,5 +1,7 @@
 # ¿Piden las fuerzas y la masa del Higgs la misma escala de supercompañeras?
 
+> **Nota (integración 33, 28 de diciembre de 2026).** **La pista de la SU(3) oculta (R8750) cae.** Con la pareja Q ligera, esa fuerza conserva siempre al menos un par sin masa de W, y W no tiene constante: la escala baja de unos 10⁹ GeV a 10⁴–10⁷ ([hidden-su3.md](hidden-su3.md), R8780, R8786). La lista era además larga: 16379E18B17C sale porque su SU(3) lleva hipercarga. D5399B351EE1 tampoco sirve con su SU(3): si se conserva, tres antiquarks d y tres dobletes H_u forman tripletes suyos sin pareja y quedan sin masa (visto al integrar, con sus cargas guardadas). Quedan tres contenidos y solo como cuenta condicional. «SU(2) no lo da nunca» vale solo cerca de 10⁹ GeV y con suelo 10⁻². El resto del informe no cambia.
+
 > **Nota (integración 32, 27 de diciembre de 2026).** Dos erratas. (1) En la tabla de preguntas, la SU(3) oculta da la escala en **cinco** de los quince contenidos, no en siete, como dice la tabla de la sección 4 y sus datos. (2) La constante 25,5 del techo corresponde a x = 8 (M_s = 6,6·10¹⁷ GeV); con M_s = 5,4·10¹⁷ (x = 12) es 24,3. El techo, calculado con las dos cosas a la vez, no cambia: 6·10⁸ GeV a un lazo.
 
 Tarea `high-scale`, `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs propuestos R8740 a R8752; solo propuestas. Continúa [triangle.md](triangle.md), [m16.md](m16.md), [d-couplings.md](d-couplings.md), [m15-physics.md](m15-physics.md) y [high-scale-susy.md](high-scale-susy.md).

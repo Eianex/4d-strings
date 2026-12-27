@@ -4,6 +4,82 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 28 de diciembre de 2026 · Frente B: la pista de la fuerza oculta cae, y la razón es una regla
+
+**La idea.** La entrada anterior dejó una pista: una fuerza oculta de tipo SU(3) daría ella sola unas supercompañeras de unos 10⁹ GeV, justo donde las quieren las otras fuerzas. **Esa pista cae.** Suponía que toda la materia de esa fuerza era pesada, y la misma simetría que protege al Higgs y al protón lo impide. Con lo que queda ligero, la escala baja a entre 10⁴ y 10⁷ GeV. **Sigue sin haber ningún vacío que sea nuestro universo.**
+
+Cada cálculo es de un autor, sin revisión externa.
+
+**1. Qué se corrige (R8750).**
+
+- **No son cinco modelos, sino tres.** En 16379E18B17C la SU(3) lleva hipercarga, así que no es oculta. En D5399B351EE1, si se conserva esa fuerza, quedan sin masa tres antiquarks d y tres dobletes de Higgs. Esto último lo hemos visto al integrar.
+- **Y en los tres la cuenta partía de dos supuestos prohibidos:** materia oculta toda pesada y una constante puesta a mano en W, la función de la que salen las masas. Con la pareja Q ligera no se puede tener ninguna de las dos cosas.
+
+Que las fuerzas y el Higgs quepan juntos hacia 10⁹ GeV se mantiene, como compatibilidad. Lo que se pierde es una explicación de por qué esa escala.
+
+**2. La regla que hay detrás (R8780, R8781, R8820 a R8824).**
+
+Cada fuerza tiene un número entero, C. Se parte del número de colores y se resta uno por cada pareja de su materia que W no puede hacer pesada, o dos si está todavía más protegida. La simetría que protege al Higgs y al protón obliga a que los números de todas las fuerzas encajen, salvo múltiplos de tres:
+
+**2 × C de la oculta = C del color + un múltiplo de 3**
+
+- La pareja Q ligera deja el color en 3 − 2 = 1. La oculta necesita entonces C = 2, 5, 8…
+- Una SU(3) parte de 3. **No puede quedarse en 3: siempre conserva al menos una pareja ligera.**
+- El mismo número fija cuánto baja la escala. Si x es la inversa de la intensidad de la cuerda, m_S cae como e^(−2πx/C) (para una oculta de nivel 1, el más simple).
+
+Está *demostrado con dos cuentas distintas de la misma línea* y *comprobado con enteros* en 52 modelos. El paso a m_S es una *estimación*. **La idea no es nuestra:** Lee, Raby, Ratz y colaboradores ligaron en 2011 una simetría de este tipo, de orden 4, con la fuerza oculta (arXiv:1102.3595). Nosotros añadimos las parejas ligeras y la aplicación a nuestros modelos.
+
+**3. La cadena no se cierra (R8825 a R8829).**
+
+La esperanza era encadenarlo todo: la protección fija la fuerza oculta, esta fija las supercompañeras, y ellas juntan las fuerzas. **En esta clase de modelos falta un número, y hay que elegirlo.**
+
+| paso | resultado |
+|---|---|
+| protección → fuerza oculta | se cumple: con la Q ligera, C = 2 en todas las disponibles de nivel 1 |
+| fuerza oculta → supercompañeras | a medias: da m_S si se conoce x, y m_S cambia unas 23 veces si x cambia en 1 |
+| fijar x con dos fuerzas ocultas | no: las dos caen igual y no se equilibran a una escala útil |
+| supercompañeras → fuerzas juntas | no, en los cuatro modelos que pasan las cuentas de enteros, con las masas que dan sus campos (*estimación*) |
+
+**A qué se aplica:** modelos A₂³ con la protección de orden 3, una pareja Q ligera y campos encendidos que respetan esa simetría. **Con qué supuestos:** las compañeras pesan lo que el gravitino, los números desconocidos son de orden uno y las fuerzas se calculan a primer orden.
+
+**Qué no se ha mirado:**
+
+- las simetrías se han recorrido en 224 modelos de 838, con dos parejas ligeras como mucho; de cinco no conocemos el grupo oculto;
+- tres listas con un leptón doble y un electrón ligeros;
+- fijar x por otra vía, o romper la simetría.
+
+**Queda una puerta:** una SU(5) oculta. Su C = 5 cumple la regla sin materia ligera. Solo la tienen dos modelos, 5795984B7C04 y 864CF24FB595, y en ninguno hemos hallado la protección buena con una Q.
+
+**4. Qué tienen M19 y M18.**
+
+M19 es 1AC4FB002B50, nuevo en esta historia. M18 es 774B35277CC6.
+
+| | M19 | M18 |
+|---|---|---|
+| fuerza oculta conservada | SU(3), con una pareja ligera | SU(2), sin materia ligera |
+| incógnitas de sobra | 9 | 4 |
+| tres familias con masa permitida | sí | sí |
+| materia de más | todo pesado salvo la Q y la pareja oculta | todo pesado salvo la Q |
+| equilibrio con esa fuerza conservada | sí, con sus 32 ecuaciones | sin buscar |
+| fallo de las fuerzas con su propia escala | **4,6 a 4,7** en el punto seguido | **10 o más** (*estimación*) |
+
+Harían falta unas décimas. En M19 el equilibrio se sigue hasta términos de nueve campos, pero solo los tamaños de los términos de tres son verdaderos: **lo demás es sorteado**, y la serie no se apaga. El protón aguanta en 5 de los 12 puntos finales. El quark b sale demasiado acoplado para la masa medida del Higgs. Elegir m_S a mano tampoco lo arregla: el mejor fallo es 2,0.
+
+M18 falla más porque dar masa a su materia oculta cuesta muchos campos, y eso debilita su fuerza. D5399B351EE1 está como M18, con una SU(2) y cuatro incógnitas de sobra, y falla por 3,6 o más. M15 también pasa los enteros, pero 20 intentos cortos no dieron un equilibrio con su SU(3) conservada; no es una prueba de que no lo haya.
+
+**5. Elegidos contra reproducidos.**
+
+| | elegidos o ajustados | reproducidos |
+|---|---|---|
+| la regla | la clase de modelos y qué pareja queda ligera | ninguna cantidad medida |
+| M19, punto seguido | contenido, simetría, campos encendidos, la masa de la pareja oculta; nueve direcciones, movidas hacia las fuerzas | ninguna cantidad medida |
+
+**Qué significa para la meta.** La escala de las supercompañeras vuelve a ser un dato elegido en estos modelos. A cambio hay una criba rápida: antes de esperar algo de una fuerza oculta, basta una cuenta de restos.
+
+**Cómo se sigue.** Buscar con enteros un modelo con SU(5) oculta y la protección buena. En marcha, sin conclusiones aquí: M15 dentro de su ventana, M15 con sus números exactos y las fuerzas de los nueve modelos de orden 6.
+
+*Registro: 24 resultados nuevos (R8780 a R8791 y R8820 a R8831), R8750 corregido, R8633 sustituido y notas en cinco más. Detalle técnico: secciones 311 a 314 de `notes/e6-transposition-331.md`.*
+
 ## 27 de diciembre de 2026 (décima entrada) · Frente B: M15 completa sus ecuaciones, y tres fuerzas y un Higgs que caben en una misma escala
 
 **La idea.** M15 (3D9BBDB6B447) ya tiene equilibrios que cumplen todas sus ecuaciones, aunque casi todos los números desde los términos de cinco campos son sorteados, y las fuerzas siguen sin encajar. Aparte, las fuerzas y la masa del Higgs son compatibles con unas supercompañeras hacia 10⁹ GeV: es compatibilidad, no predicción. Y hemos encontrado y reparado un fallo en una de nuestras herramientas. **Sigue sin haber ningún vacío que sea nuestro universo.**
@@ -38,7 +114,7 @@ Son masas libres, lo que permiten las cargas: ningún equilibrio las da. Y tiene
 
 **No somos los primeros en ver esta coincidencia:** Ibáñez y colaboradores (2012) y Hall y Nomura (2013) la publicaron con otra materia, los primeros en modelos de cuerdas de otro tipo. Lo que añaden nuestros modelos es el motivo de que haya una Q ligera.
 
-*Una pista en estudio, sin conclusión:* en 5 de los 15, una fuerza oculta SU(3) daría una escala de ese tamaño si toda su materia fuera pesada (*estimación, con una constante puesta a mano*).
+*Una pista en estudio, sin conclusión:* en 5 de los 15, una fuerza oculta SU(3) daría una escala de ese tamaño si toda su materia fuera pesada (*estimación, con una constante puesta a mano*). *[Corrección del 28 de diciembre: la pista cae; ver la entrada de arriba.]*
 
 **3. Un fallo en nuestra herramienta (R8611, R8760 a R8766).**
 

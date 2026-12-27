@@ -328,7 +328,7 @@ Una fuerza oculta que se hace fuerte deja una energía de fondo que puede romper
 
 @cond551|cond|condition|S|C|El mejor caso, probado: la fuerza oculta de 551D40|28 vacíos con campos pequeños; 15 con campos grandes|25 dic|agents/opus-5.5-high/reports/551d-su3.md; R7520-R7527; agents/opus-5.5-high/reports/hidden-condense.md; R7266; agents/opus-5.5-high/reports/chosen-review.md; R7600
 Resultado sobre un mecanismo, no sobre el modelo: con campos pequeños la constante que hace falta es exactamente cero; cuando no lo es, los campos valen más que la escala de la cuerda.
-Puesta a mano, esa constante daría un mínimo con supercompañeras de unos 6·10⁵ GeV y energía negativa. En el modelo no sale. No es una imposibilidad: quedan dos clases sin andar, y los modelos F49693 y 1AC4FB, con una fuerza parecida, están sin tocar. De paso se vio que el límite de 10⁻³⁰ no bastaba para dar por bueno un equilibrio. Que este mecanismo falle no aparta el modelo: pedir que una fuerza oculta explique la rotura de la supersimetría es una suposición nuestra.
+Puesta a mano, esa constante daría un mínimo con supercompañeras de unos 6·10⁵ GeV y energía negativa. En el modelo no sale. No es una imposibilidad: quedan dos clases sin andar, y el modelo F49693, con una fuerza parecida, está sin tocar. En 1AC4FB la constante es cero con la simetría que protege al protón. De paso se vio que el límite de 10⁻³⁰ no bastaba para dar por bueno un equilibrio. Que este mecanismo falle no aparta el modelo: pedir que una fuerza oculta explique la rotura de la supersimetría es una suposición nuestra.
 
 @sal3|choque|condition|O|M|Salida 4: dejar ligeras unas pocas parejas de más|153 de 232 modelos admiten una simetría así; 3 pasan con una masa elegida|25 dic|agents/opus-5.5-high/reports/local-light-pairs.md; R7420-R7427
 Una simetría exacta de orden 3 sí puede prohibir la masa del Higgs si quedan ligeras ciertas parejas; ninguno de los casos tiene el equilibrio resuelto.
@@ -626,9 +626,17 @@ La suma de los logaritmos de cuánto se aligeran debe llegar a 25,6, o a 45,8 si
 Resultado: el acoplo peligroso es de orden uno, no pequeño como la masa de los quarks ligeros. Lo habíamos supuesto mal.
 Solo dos de las cinco parejas peligrosas llegan a la materia ligera casi sin freno. Si pesan más de 4·10¹⁴ y 1,3·10¹⁵ GeV y las otras cuatro rondan 7·10¹³, las fuerzas cierran con compañeras a 10 TeV. Los tamaños directos son exactos; qué campo es cada quark y las masas necesarias son estimaciones. Ningún equilibrio cumple todavía esas condiciones.
 
-@x774B35|w290|model|O|C|Modelo 774B35|21 equilibrios aproximados; 37 de 41 ecuaciones|27 dic|agents/opus-5.5-high/reports/m16.md; R8642; R8646; R8649-R8651
+@x774B35|w290|model|O|C|Modelo 774B35|21 equilibrios aproximados; 37 de 41 ecuaciones|27 dic|agents/opus-5.5-high/reports/m16.md; R8642; R8646; R8649-R8651; agents/opus-5.5-high/reports/hidden-index.md; R8828; R8829
 Abierto: da el mejor punto con el protón a salvo, pero las fuerzas fallan por 1,37 y harían falta unas décimas.
-Sus dos parejas d inofensivas pesan demasiado para ayudar a las fuerzas. La segunda familia sale demasiado pesada y los neutrinos, entre 25 y 70 veces ligeros. Faltan cuatro ecuaciones por resolver, y la serie de términos no se apaga al alargarla. Los números altos son sorteados.
+Sin buscar todavía: un equilibrio que conserve su fuerza oculta de dos colores. Los enteros lo permiten, pero dar masa a su materia debilita tanto esa fuerza que las tres medidas fallarían por 10 o más. En los puntos calculados, sus dos parejas d inofensivas pesan demasiado para ayudar a las fuerzas. La segunda familia sale demasiado pesada y los neutrinos, entre 25 y 70 veces ligeros. Faltan cuatro ecuaciones por resolver, y la serie de términos no se apaga al alargarla. Los números altos son sorteados.
+
+@x1AC4FB|w290|model|O|C|Modelo 1AC4FB|58 campos; 32 ecuaciones resueltas; nueve direcciones de sobra|27–28 dic|agents/opus-5.5-high/reports/hidden-su3.md; R8785; R8788; R8789; agents/opus-5.5-high/reports/hidden-index.md; R8829
+Abierto: tiene equilibrio con tres familias y su fuerza oculta conservada, pero con la escala que da esa fuerza las tres medidas fallan por 4,6. Harían falta unas décimas.
+Casi todo lo de más es pesado, salvo la pareja Q y una pareja oculta que la simetría obliga a dejar ligera. Solo son verdaderos los tamaños de los términos de tres campos; el resto es sorteado y la serie no se apaga. Con una escala elegida a mano el mejor fallo es 2,0. El protón aguanta en 5 de 12 puntos. El quark bottom sale demasiado acoplado para la masa del Higgs.
+
+@xD5399B|w290|model|O|C|Modelo D5399B|44 campos; cuatro direcciones de sobra; equilibrio sin buscar|27–28 dic|agents/opus-5.5-high/reports/hidden-index.md; R8828; R8829; agents/opus-5.5-high/reports/hidden-su3.md; R8783
+Abierto: pasa todas las cuentas de enteros con una fuerza oculta de dos colores sin materia ligera, pero las tres fuerzas fallarían por 3,6 o más.
+Código D5399B351EE1. Ese fallo es una estimación con todos los campos del mismo tamaño; con tamaños distintos podría mejorar. Su otra fuerza oculta, de tres colores, no sirve: conservarla no admite equilibrio y dejaría sin masa quarks y Higgs de más.
 
 @xA28750|w290|model|A|C|Modelo M17|18 parejas de más; dos ecuaciones más que incógnitas|25–27 dic|agents/opus-5.5-high/reports/m16.md; R8642; agents/opus-5.5-high/reports/d-couplings.md; R8689; agents/opus-5.5-high/reports/local-wide2-filters.md
 Apartado por una cuenta, no por una prueba: tiene dos ecuaciones más que incógnitas con todos los campos permitidos encendidos.
@@ -646,6 +654,18 @@ La preferencia de las fuerzas no viene de los modelos, sino de la pareja Q liger
 Abierto, como estimación: con la simetría de orden 3 el protón aguanta si las parejas d peligrosas pesan unos 3·10¹⁵ GeV, y las fuerzas todavía caben.
 Tener las compañeras muy pesadas ayuda al protón, pero no sustituye a la simetría: sin ella, una de las vías pide acoplos menores que 0,03. La pareja Q ligera viviría unos 10⁻¹⁴ segundos. Son cargas y masas libres, no un punto calculado.
 
-@su3escala|pesadas|condition|O|E|Una fuerza oculta como origen de esa escala|5 de 15 modelos, entre 10⁸·⁵ y 10⁹·⁶ GeV|27 dic|agents/opus-5.5-high/reports/high-scale.md; R8750
-Abierto y en estudio, sin conclusión: una fuerza oculta como la del color, con toda su materia pesada, daría una escala de ese tamaño.
-Es una pista. Supone una constante puesta a mano, sin la cual el acoplo se escapa a cero. En los equilibrios de M15 cuyas fuerzas se han contado, esa fuerza oculta está rota. Una fuerza oculta como la débil no llega nunca.
+@su3escala|pesadas|condition|X|M|Una fuerza oculta SU(3) como origen de esa escala|3 modelos, no 5; con la materia que queda ligera, entre 10⁴ y 10⁷ GeV|27–28 dic|agents/opus-5.5-high/reports/hidden-su3.md; R8750; R8784; R8786; R8787; agents/opus-5.5-high/reports/high-scale.md
+Descartada en los modelos A₂³ con una pareja Q ligera: la pista suponía pesada toda la materia de esa fuerza, y la simetría lo impide.
+Siempre queda al menos una pareja ligera, y la constante que se ponía a mano vale cero. La escala baja de unos 10⁹ GeV a entre 10⁴ y 10⁷. La lista era además larga: en 16379E la fuerza lleva hipercarga, y en D5399B dejaría sin masa quarks y Higgs de más. Que las fuerzas y el Higgs quepan juntos hacia 10⁹ GeV no cambia; se pierde una explicación de esa escala.
+
+@indiceoculto|pesadas|condition|S|D|La protección del protón decide qué queda ligero en la fuerza oculta|dos cuentas distintas; 52 modelos, 143 fuerzas ocultas|27–28 dic|agents/opus-5.5-high/reports/hidden-index.md; R8820-R8824; R8830; agents/opus-5.5-high/reports/hidden-su3.md; R8780-R8782
+Resultado: el doble del número de la fuerza oculta menos el del color es múltiplo de tres. Con una pareja Q ligera, una SU(3) oculta nunca se queda sin materia ligera.
+Ese número es el de colores menos las parejas a las que la simetría prohíbe la masa. Vale 1 para el color, así que la oculta tiene que valer 2, 5 u 8. También fija cuánto baja la escala que crea la fuerza. No es una idea nuestra: la publicaron Lee, Raby, Ratz y colaboradores en 2011 para una simetría de orden 4. Con simetrías de orden par y las fuerzas ocultas más simples, no hay ninguna que respete la simetría al hacerse intensa.
+
+@cadena|indiceoculto|condition|X|M|La cadena completa: protón, fuerza oculta, supercompañeras y unión de las fuerzas|un solo exponente para todas; 4 modelos pasan los enteros y ninguno junta las fuerzas|28 dic|agents/opus-5.5-high/reports/hidden-index.md; R8825-R8829; agents/opus-5.5-high/reports/hidden-su3.md; R8791
+Descartada solo en esta clase y sin una escala elegida: modelos A₂³ con protección de orden 3, una Q ligera y campos que la respetan. Queda libre la intensidad de la cuerda.
+Dos fuerzas ocultas no pueden fijarla, porque todas las disponibles bajan igual. Las simetrías se han recorrido en 224 de 838 modelos y con dos parejas ligeras como mucho; quedan tres listas sin mirar. No se ha estudiado fijar la intensidad por otra vía ni romper la simetría.
+
+@su5oculta|indiceoculto|condition|O|C|La puerta que queda: una fuerza oculta de cinco colores|2 de 833 modelos la tienen; ninguno con la protección buena|28 dic|agents/opus-5.5-high/reports/hidden-index.md; R8826
+Abierta: una SU(5) oculta cumple la regla sin nada ligero, pero falta un modelo que la tenga junto con la protección del protón y una sola pareja Q ligera.
+La tienen 5795984B7C04 y 864CF24FB595. El primero solo deja ligeros un quark up y uno down de más, y el segundo un leptón doble y un electrón; en los dos queda abierta alguna vía del protón. Se decide con números enteros. Aun así, fijar la escala pediría otra fuerza oculta o masas que debiliten esta.

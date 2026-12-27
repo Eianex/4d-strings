@@ -257,3 +257,10 @@
 ~su3escala|cond|quién puede romper la supersimetría
 ~coefaudit|x3D9BBD|los cuatro valores falsos eran suyos
 ~coefaudit|x551c37|retira un aviso
+
+~indiceoculto|parejak|sale de la misma simetría
+~indiceoculto|cond551|explica las parejas sin masa que se vieron en M1
+~cadena|cond|la carrera de dos fuerzas tampoco sale aquí
+~cadena|x1AC4FB|el que tiene equilibrio
+~cadena|x774B35|pasa los enteros
+~cadena|xD5399B|pasa los enteros

@@ -1,0 +1,1549 @@
+{
+"hidden simple factors (rank, dimension of the first fundamental) of contents without a stored group": {
+"1": [
+[
+1,
+2,
+null
+],
+[
+1,
+2,
+null
+],
+[
+1,
+2,
+null
+]
+],
+"3": [],
+"4": [
+[
+1,
+2,
+null
+],
+[
+1,
+2,
+null
+]
+],
+"6": [
+[
+1,
+2,
+null
+],
+[
+1,
+2,
+null
+]
+],
+"7": [
+[
+1,
+2,
+null
+],
+[
+1,
+2,
+null
+]
+],
+"11": [],
+"13": [
+[
+1,
+2,
+null
+],
+[
+1,
+2,
+null
+],
+[
+1,
+2,
+null
+],
+[
+2,
+3,
+null
+]
+],
+"14": [
+[
+1,
+2,
+null
+],
+[
+1,
+2,
+null
+]
+],
+"17": [],
+"18": [
+[
+1,
+2,
+null
+]
+],
+"21": [],
+"22": [
+[
+1,
+2,
+null
+]
+],
+"23": [],
+"32": [
+[
+1,
+2,
+null
+],
+[
+1,
+2,
+null
+],
+[
+1,
+2,
+null
+]
+],
+"34": [
+[
+3,
+6,
+null
+],
+[
+1,
+2,
+null
+],
+[
+1,
+2,
+null
+]
+],
+"41": [],
+"42": [
+[
+1,
+2,
+null
+],
+[
+1,
+2,
+null
+],
+[
+2,
+3,
+null
+],
+[
+1,
+2,
+null
+]
+],
+"44": [
+[
+1,
+2,
+null
+]
+],
+"45": [
+[
+1,
+2,
+null
+],
+[
+1,
+2,
+null
+],
+[
+1,
+2,
+null
+]
+],
+"49": [
+[
+1,
+2,
+null
+],
+[
+1,
+2,
+null
+],
+[
+1,
+2,
+null
+]
+],
+"54": [
+[
+1,
+2,
+null
+],
+[
+1,
+2,
+null
+],
+[
+1,
+2,
+null
+]
+],
+"57": [
+[
+1,
+2,
+null
+],
+[
+1,
+2,
+null
+],
+[
+1,
+2,
+null
+],
+[
+2,
+3,
+null
+]
+],
+"60": [
+[
+2,
+3,
+null
+]
+],
+"62": [
+[
+2,
+3,
+null
+]
+],
+"63": [
+[
+1,
+2,
+null
+],
+[
+1,
+2,
+null
+]
+],
+"67": [
+[
+1,
+2,
+null
+],
+[
+2,
+3,
+null
+]
+],
+"68": [
+[
+1,
+2,
+null
+],
+[
+1,
+2,
+null
+],
+[
+1,
+2,
+null
+],
+[
+1,
+2,
+null
+]
+],
+"74": [],
+"76": [],
+"864CF24FB595": [
+[
+4,
+10,
+null
+],
+[
+1,
+2,
+null
+]
+]
+},
+"torsion variants with the same group as their base: 65 of 65": true,
+"characters of contents outside the 205 (relations3_order9.py)": {
+"864CF24FB595": [
+[
+"{\"L\": 1, \"e\": 1}",
+"mu K",
+"QQQL udd",
+"charges left",
+540
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"mu K",
+"QQQL udd",
+"every charge broken",
+60
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"mu K",
+"QQQL udd",
+"none",
+5961
+]
+],
+"140448AFFC4C": [
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"",
+"every charge broken",
+8
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"",
+"none",
+28
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"QQQL uude",
+"charges left",
+48
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"QQQL uude",
+"every charge broken",
+24
+]
+],
+"151ABC373204": [
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"",
+"charges left",
+72
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"",
+"every charge broken",
+18
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"",
+"none",
+18
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"QQQL uude",
+"charges left",
+36
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"QQQL uude",
+"every charge broken",
+12
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"QQQL uude",
+"none",
+141
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"udd",
+"charges left",
+6
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"udd",
+"every charge broken",
+15
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"udd",
+"none",
+24
+]
+],
+"1C50022B2986": [
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"QQQL uude",
+"charges left",
+252
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"QQQL uude",
+"every charge broken",
+117
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"QQQL uude",
+"none",
+405
+],
+[
+"{\"L\": 1, \"Q\": 1}",
+"mu W",
+"QQQL uude",
+"charges left",
+42
+],
+[
+"{\"L\": 1, \"Q\": 1}",
+"mu W",
+"QQQL uude",
+"every charge broken",
+21
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"mu K",
+"uude",
+"charges left",
+36
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"mu K",
+"uude",
+"every charge broken",
+22
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"mu K",
+"uude",
+"none",
+68
+],
+[
+"{\"Q\": 1}",
+"mu K",
+"",
+"charges left",
+42
+],
+[
+"{\"Q\": 1}",
+"mu K",
+"",
+"every charge broken",
+21
+],
+[
+"{\"Q\": 1}",
+"mu K",
+"",
+"none",
+27
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"udd",
+"charges left",
+102
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"udd",
+"every charge broken",
+64
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"udd",
+"none",
+59
+]
+],
+"486FFC819594": [
+[
+"{\"L\": 1, \"Q\": 1}",
+"mu W",
+"QQQL uude",
+"charges left",
+24
+],
+[
+"{\"L\": 1, \"Q\": 1}",
+"mu W",
+"QQQL uude",
+"every charge broken",
+12
+],
+[
+"{\"Q\": 1}",
+"mu K",
+"",
+"none",
+9
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"",
+"charges left",
+24
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"",
+"every charge broken",
+12
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"QQQL uude",
+"charges left",
+24
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"QQQL uude",
+"every charge broken",
+12
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"udd",
+"none",
+36
+]
+],
+"58BFA92ACD0F": [
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"QQQL uude",
+"charges left",
+144
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"QQQL uude",
+"every charge broken",
+18
+],
+[
+"{\"L\": 1, \"Q\": 1}",
+"mu W",
+"QQQL uude",
+"charges left",
+24
+],
+[
+"{\"L\": 1, \"Q\": 1}",
+"mu W",
+"QQQL uude",
+"every charge broken",
+12
+],
+[
+"{\"L\": 1, \"Q\": 1}",
+"mu W",
+"QQQL uude",
+"none",
+288
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"mu K",
+"",
+"charges left",
+24
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"mu K",
+"",
+"every charge broken",
+12
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"mu K",
+"",
+"none",
+288
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"",
+"charges left",
+24
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"",
+"every charge broken",
+20
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"",
+"none",
+280
+]
+],
+"60": [
+[
+"{\"L\": 1, \"Q\": 1}",
+"mu W",
+"",
+"charges left",
+72
+],
+[
+"{\"L\": 1, \"Q\": 1}",
+"mu W",
+"",
+"every charge broken",
+9
+],
+[
+"{\"L\": 1, \"Q\": 1}",
+"mu W",
+"QQQL uude",
+"charges left",
+72
+],
+[
+"{\"L\": 1, \"Q\": 1}",
+"mu W",
+"QQQL uude",
+"every charge broken",
+9
+],
+[
+"{\"L\": 1, \"Q\": 1}",
+"mu W",
+"udd",
+"charges left",
+72
+],
+[
+"{\"L\": 1, \"Q\": 1}",
+"mu W",
+"udd",
+"every charge broken",
+9
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"mu K",
+"",
+"charges left",
+194
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"mu K",
+"",
+"every charge broken",
+18
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"mu K",
+"",
+"none",
+112
+],
+[
+"{\"Q\": 1}",
+"mu K",
+"",
+"charges left",
+144
+],
+[
+"{\"Q\": 1}",
+"mu K",
+"",
+"every charge broken",
+18
+],
+[
+"{\"Q\": 1}",
+"mu K",
+"uude",
+"charges left",
+162
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"",
+"charges left",
+144
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"",
+"every charge broken",
+18
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"udd",
+"charges left",
+72
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"udd",
+"every charge broken",
+9
+],
+[
+"{\"d\": 1, \"u\": 1}",
+"mu K",
+"",
+"charges left",
+72
+],
+[
+"{\"d\": 1, \"u\": 1}",
+"mu K",
+"",
+"every charge broken",
+9
+],
+[
+"{\"d\": 1, \"u\": 1}",
+"mu K",
+"QQQL udd",
+"charges left",
+288
+],
+[
+"{\"d\": 1, \"u\": 1}",
+"mu K",
+"QQQL udd",
+"every charge broken",
+36
+],
+[
+"{\"d\": 1, \"u\": 1}",
+"mu K",
+"uude",
+"charges left",
+73
+],
+[
+"{\"d\": 1, \"u\": 1}",
+"mu K",
+"uude",
+"every charge broken",
+8
+]
+],
+"62": [
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"QQQL uude",
+"every charge broken",
+17
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"QQQL uude",
+"none",
+3
+],
+[
+"{\"L\": 1, \"Q\": 1}",
+"mu W",
+"",
+"every charge broken",
+6
+],
+[
+"{\"L\": 1, \"Q\": 1}",
+"mu W",
+"udd",
+"every charge broken",
+4
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"mu K",
+"",
+"every charge broken",
+6
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"mu K",
+"QQQL udd",
+"every charge broken",
+12
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"mu K",
+"uude",
+"every charge broken",
+8
+],
+[
+"{\"Q\": 1}",
+"mu K",
+"QQQL udd",
+"every charge broken",
+1
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"",
+"charges left",
+3
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"udd",
+"every charge broken",
+6
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"udd",
+"none",
+7
+],
+[
+"{\"d\": 1, \"u\": 1}",
+"mu K",
+"",
+"charges left",
+3
+],
+[
+"{\"d\": 1, \"u\": 1}",
+"mu K",
+"",
+"every charge broken",
+6
+],
+[
+"{\"d\": 1, \"u\": 1}",
+"mu K",
+"",
+"none",
+7
+],
+[
+"{\"d\": 1, \"u\": 1}",
+"mu K",
+"uude",
+"every charge broken",
+18
+]
+],
+"63EBF3AE630A": [
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"",
+"every charge broken",
+1
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"QQQL uude",
+"charges left",
+144
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"QQQL uude",
+"every charge broken",
+162
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"QQQL uude",
+"none",
+538
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"udd",
+"charges left",
+12
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"udd",
+"every charge broken",
+21
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"udd",
+"none",
+13
+]
+],
+"67": [],
+"6D7B1B527A77": [],
+"6F2D5BEA9B4C": [
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"QQQL uude",
+"charges left",
+222
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"QQQL uude",
+"every charge broken",
+22
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"QQQL uude",
+"none",
+485
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"udd",
+"charges left",
+255
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"udd",
+"every charge broken",
+18
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"udd",
+"none",
+456
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"mu K",
+"QQQL udd",
+"charges left",
+786
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"mu K",
+"QQQL udd",
+"every charge broken",
+30
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"mu K",
+"QQQL udd",
+"none",
+642
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"",
+"every charge broken",
+6
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"",
+"none",
+723
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"udd",
+"charges left",
+216
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"udd",
+"every charge broken",
+27
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"udd",
+"none",
+486
+]
+],
+"7FC8358B7819": [],
+"944882D4A6CF": [
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"QQQL uude",
+"charges left",
+24
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"QQQL uude",
+"every charge broken",
+12
+],
+[
+"{\"L\": 1, \"Q\": 1}",
+"mu W",
+"QQQL uude",
+"none",
+18
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"mu K",
+"",
+"charges left",
+24
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"mu K",
+"",
+"every charge broken",
+16
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"mu K",
+"",
+"none",
+23
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"mu K",
+"uude",
+"charges left",
+12
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"mu K",
+"uude",
+"every charge broken",
+6
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"",
+"every charge broken",
+8
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"",
+"none",
+46
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"QQQL uude",
+"charges left",
+36
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"QQQL uude",
+"every charge broken",
+18
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"QQQL uude",
+"none",
+36
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"udd",
+"charges left",
+12
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"udd",
+"every charge broken",
+6
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"udd",
+"none",
+36
+],
+[
+"{\"u\": 1}",
+"mu W",
+"QQQL uude",
+"charges left",
+6
+],
+[
+"{\"u\": 1}",
+"mu W",
+"QQQL uude",
+"every charge broken",
+3
+]
+],
+"BF0B8EDF8DFC": [
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"QQQL uude",
+"charges left",
+2556
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"QQQL uude",
+"every charge broken",
+93
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"QQQL uude",
+"none",
+1725
+],
+[
+"{\"L\": 1, \"Q\": 1}",
+"mu W",
+"udd",
+"charges left",
+252
+],
+[
+"{\"L\": 1, \"Q\": 1}",
+"mu W",
+"udd",
+"every charge broken",
+42
+],
+[
+"{\"L\": 1, \"Q\": 1}",
+"mu W",
+"udd",
+"none",
+1164
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"mu K",
+"QQQL udd",
+"every charge broken",
+27
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"mu K",
+"QQQL udd",
+"none",
+702
+],
+[
+"{\"Q\": 1}",
+"mu K",
+"uude",
+"none",
+729
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"QQQL uude",
+"charges left",
+72
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"QQQL uude",
+"every charge broken",
+22
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"QQQL uude",
+"none",
+635
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"udd",
+"charges left",
+264
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"udd",
+"every charge broken",
+9
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"udd",
+"none",
+456
+],
+[
+"{\"d\": 1, \"u\": 1}",
+"mu K",
+"",
+"none",
+729
+]
+],
+"CB82CC0A0CE2": [
+[
+"{\"L\": 1, \"e\": 1}",
+"mu K",
+"",
+"charges left",
+144
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"mu K",
+"",
+"every charge broken",
+51
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"mu K",
+"",
+"none",
+1506
+]
+],
+"DF3E6E2CCD9A": [
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"",
+"charges left",
+72
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1}",
+"mu W",
+"",
+"every charge broken",
+9
+],
+[
+"{\"L\": 1, \"Q\": 1}",
+"mu W",
+"QQQL uude",
+"charges left",
+75
+],
+[
+"{\"L\": 1, \"Q\": 1}",
+"mu W",
+"QQQL uude",
+"every charge broken",
+6
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"mu K",
+"uude",
+"charges left",
+21
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"mu K",
+"uude",
+"every charge broken",
+6
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"mu K",
+"uude",
+"none",
+54
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"",
+"charges left",
+72
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"",
+"every charge broken",
+9
+]
+],
+"F885735CE602": [
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"",
+"charges left",
+756
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"",
+"every charge broken",
+81
+],
+[
+"{\"d\": 1, \"e\": 1}",
+"mu W",
+"",
+"none",
+216
+],
+[
+"{\"d\": 1, \"u\": 1}",
+"mu K",
+"QQQL udd",
+"charges left",
+72
+],
+[
+"{\"d\": 1, \"u\": 1}",
+"mu K",
+"QQQL udd",
+"every charge broken",
+24
+],
+[
+"{\"d\": 1, \"u\": 1}",
+"mu K",
+"QQQL udd",
+"none",
+228
+]
+],
+"F552567DB3CD": [
+[
+"{\"L\": 1, \"Q\": 1}",
+"mu W",
+"QQQL uude",
+"charges left",
+27
+],
+[
+"{\"L\": 1, \"Q\": 1}",
+"mu W",
+"QQQL uude",
+"every charge broken",
+5
+],
+[
+"{\"L\": 1, \"Q\": 1}",
+"mu W",
+"QQQL uude",
+"none",
+22
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"mu K",
+"uude",
+"charges left",
+6
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"mu K",
+"uude",
+"none",
+21
+],
+[
+"{\"Q\": 1}",
+"mu K",
+"",
+"charges left",
+82
+],
+[
+"{\"Q\": 1}",
+"mu K",
+"",
+"none",
+8
+],
+[
+"{\"d\": 1, \"u\": 1}",
+"mu K",
+"",
+"charges left",
+39
+],
+[
+"{\"d\": 1, \"u\": 1}",
+"mu K",
+"",
+"every charge broken",
+6
+],
+[
+"{\"d\": 1, \"u\": 1}",
+"mu K",
+"QQQL udd",
+"charges left",
+3
+],
+[
+"{\"d\": 1, \"u\": 1}",
+"mu K",
+"QQQL udd",
+"none",
+6
+]
+]
+}
+}

@@ -3,7 +3,7 @@ r"""Sets of vevs on which F = 0 and D = 0 can close, inside the class-0 fields o
 
 Mixed-integer programme, no coefficients drawn.  x_i field on, p_i = |vev|^2:
 F       W has class t, the vevs class 0, so only fields X of class t give equations.  In each of them, no product stands alone: if one of degree k is on, so is another one of degree <= k + GAP (products to TOP vevs;
-        later ones are added when a solution switches them on, by the integer programme over all degrees);
+        those of up to 11 vevs are added when a solution switches them on, by an integer programme; later ones are ignored);
 count   equations with a term <= fields on - broken charges;
 D       charges with the anomalous term; every hidden generator is tested afterwards by least squares (relations3_hidden.dterms);
 masses  every pair that must weigh has an entry fed by a product of at most KM vevs of the set (matching), tested afterwards; a failure becomes a cut on the largest set that fails.
@@ -26,6 +26,7 @@ from scipy.optimize import Bounds, LinearConstraint, milp
 from scipy.sparse import csr_matrix
 from scipy.sparse.csgraph import maximum_bipartite_matching
 
+LATE = 11                                                                  # F to degree 12
 FI = 1 / (48 * np.pi**2)
 
 
@@ -138,7 +139,7 @@ class Sets:
             new = 0
             for j in self.X:                                                 # products beyond TOP
                 if not any(set(s) <= set(on) for s in self.mon[j]):
-                    v = lowest(self.r, [self.on0[i] for i in on], [self.co[j]], 40)
+                    v = lowest(self.r, [self.on0[i] for i in on], [self.co[j]], LATE)
                     if v:
                         self.mon[j][tuple(sorted(self.on0.index(i) for i in v[1]))] = v[0]
                         new += 1

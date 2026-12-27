@@ -69,7 +69,7 @@ def main(defs, cache, found, out, tmp, keys=""):
     cs = {r["key"]: r for r in map(json.loads, open(cache))}
     done = {json.loads(x)["key"] for x in open(out)} if os.path.exists(out) else set()
     for f in map(json.loads, open(found)):
-        xs = [x for x in f["found"] if x["D"] == "every charge broken"]
+        xs = [x for x in f["found"] if x["D"] == "every charge broken" and x["mu from K"]]  # mu in W is the usual mu problem, not followed
         if not xs or f["key"] in done or keys and f["key"] not in keys.split(","):
             continue
         t0, r = time.time(), cs[f["key"]]

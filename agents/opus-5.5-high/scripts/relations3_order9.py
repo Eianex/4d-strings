@@ -7,7 +7,7 @@ A symmetry of theorem R8284 then projects onto a character chi into Z9 with chi(
 the classes are, up to hypercharge, Q = 0,  L = k + l + 1 (mod 3),  Hu = 6 - L,  Hd = 6 - 3k + L,  u = L - 3,  d = 3k - 3 - L,  e = 3k - 3 - 2L.
 Scan, whole numbers only: all characters mod 3 (class of W zero there), then all their lifts mod 9; for every kind the number of fields minus partners in each class must be three in one class.
 Eaten pairs are removed with the labels of the broken vectors.  Then D = 0 with the anomalous charge on the neutral fields of class 0 (linear programme, exact certificate in fractions kept apart).
-Run: python FILE CACHE.jsonl OUT.jsonl [KEY,KEY]
+Run: python FILE CACHE.jsonl OUT.jsonl [KEY,KEY or all] [MOST pairs from K] [pure]
 """
 
 import itertools
@@ -229,10 +229,10 @@ def light(c, tree, a0, most):
         y = x[i : i + 100000]
         val = {k: tuple((y @ u[:, c.free].T + 3 * c.s * u[:, c.tors[0]]) % 9 for u in c.cols(k)) for k in base}
         q = {k: cost(k, two(val, k, 9, 3)) for k in tree.order}
+        aL, bL = two(val, L, 9, 3)
         low = sum(z.min(1) for k, z in q.items() if k != L)
         for j in np.flatnonzero(low <= most):
             extra = {k: int(z[j, 0]) for k, z in q.items() if k not in FAM and z[j, 0]}
-            aL, bL = two({z: tuple(u[j : j + 1] for u in val[z]) for z in (L, HU)}, L, 9, 3)
             for cl in itertools.product(*(np.flatnonzero(q[k][j] <= most) for k in (Q, U, D, E))):
                 qq, uu, dd, ee = map(int, cl)
                 n = {"Q": int(q[Q][j, qq]), "u": int(q[U][j, uu]), "d": int(q[D][j, dd]), "e": int(q[E][j, ee])}
@@ -242,7 +242,7 @@ def light(c, tree, a0, most):
                 ll = (3 - ee - hd) % 9
                 if (2 * ll + 2 * hu - 3) % 9 or (hu + hd) % 9 not in (0, 3):
                     continue
-                a, b = aL.copy(), bL.copy()
+                a, b = aL[j : j + 1].copy(), bL[j : j + 1].copy()
                 a[0, ll] -= 3
                 a[0, hd] -= 1
                 b[0, (3 - hu) % 9] -= 1
@@ -272,7 +272,7 @@ def pattern(v):
     return None
 
 
-def main(cache, out, keys="", most="2"):
+def main(cache, out, keys="", most="2", part="all"):
     for r in map(json.loads, open(cache)):
         if keys not in ("", "all") and r["key"] not in keys.split(","):
             continue
@@ -285,12 +285,12 @@ def main(cache, out, keys="", most="2"):
             v = [int(np.argmax(net_one({z: tuple((x[:, c.free] @ a0)[None] % 3 for x in c.cols(z)) for z in (k, bar(k))}, k, 3, 0)[0])) for k in FAM]
             z = pattern(v)
             al["none" if z is None else z[1]] += 1
-            if z:
+            if z and (part == "all" or z[1] or not a0.any()):                # "pure": of the reductions that leave the matter alone, only the trivial one
                 f = flat(c, [i for i in c.neu if not c.co[i, c.free] @ a0 % 3])
                 al[f"{z[1]}: D = 0", "every charge broken" if f and f[1] else "charges left" if f else "none"] += 1
                 if f:
                     good[z[1]].append(a0)
-        res = {"key": c.key, "list": r["list"], "rank": len(c.free), "mod 3": len(p), "l": {str(k): n for k, n in al.items()}, "found": []}
+        res = {"key": c.key, "list": r["list"], "rank": len(c.free), "part": part, "mod 3": len(p), "l": {str(k): n for k, n in al.items()}, "found": []}
         tab = Counter()
         for z in (0, 1, 2):
             for a0 in good[z]:

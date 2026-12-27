@@ -61,7 +61,7 @@ def old_names(s):
 def blocks(c):
     """{old multiplet: components of its block}: the list keeps the place and the size of the blocks (sector, r_B, P_R)."""
     of = {}
-    for i, (m, _) in enumerate(c["comp"]):
+    for i in range(len(c["comp"])):
         of.setdefault(block(c["labels"][i]), []).append(i)
     return {m: of[block(c["labels"][i])] for i, (m, _) in enumerate(c["comp"])}
 

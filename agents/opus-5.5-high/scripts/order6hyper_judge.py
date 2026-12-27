@@ -1,6 +1,6 @@
 # ruff: noqa: E501, E731, E741
 r"""Judge the hypercharges of order6hyper_lattice.py: cubic top, D = 0 down to the Standard Model group, one class for each kind with the half turn, vacuum with the exact symmetry, masses of the rest (task order6-hyper).
-Run: python FILE IN.pkl OUT.pkl [FIRST]   (Z3 x Z3 with one line; working files in /tmp)
+Run: python FILE IN.pkl OUT.pkl [STAGE]   with STAGE only the entries of an earlier OUT.pkl that stopped there are done again   (Z3 x Z3 with one line; working files in /tmp)
 """
 
 import pickle
@@ -9,10 +9,10 @@ import time
 from collections import Counter
 
 import numpy as np
-import order6_class as cl
 import order6_close as K
 import order6_full as f
 import order6_residual as R
+import order6hyper_class as solver
 from order6_z33_top import spec, z
 from order6_z36_end import prep
 
@@ -37,7 +37,7 @@ def top(w, I, Y, sg):
     return False
 
 
-def judge(P, a, b, Y, cap=3_000_000):
+def judge(P, a, b, Y, work=30_000_000):
     """(stage where it stops, details); Y acts on the weights as given by order6_z3z3.chiral."""
     w, I = z.chiral(*P, a, b)
     S = [2 * p for p in P]
@@ -56,10 +56,9 @@ def judge(P, a, b, Y, cap=3_000_000):
     v = w2 @ Y
     den = next(q for q in range(1, 2000) if np.abs(v * q - np.rint(v * q)).max() < 1e-7)
     rows, sing, base = prep(w2, J, c, S, Y * den, den)
-    try:
-        so, st = cl.solve(rows, sing, base, cap=cap, e_last=True)
-    except RuntimeError as err:
-        return "class: size", str(err)[:80]
+    so, st = solver.solve(rows, sing, base, work=work)
+    if so == "work":
+        return "class: size", None
     if not so:
         return "class: " + str(st[-1][0]), None
     try:
@@ -70,7 +69,7 @@ def judge(P, a, b, Y, cap=3_000_000):
         return "vacuum: size", len(so["G"])
     good = {k: n for k, n in mm.items() if k != "nothing switched on" and k[1] and k[2] == 0 and isinstance(k[3], tuple)}
     ev = K.exact_vacua(so, w2, J, S, Y)
-    det = {"classes": len(so["G"]), "hu": sorted(set(so["cls"]["Hu"].tolist())), "exact": str(ev), "vacua": sum(mm.values()), "good": sum(good.values()), "ops": [k[3] for k in good], "rank": int(rk)}
+    det = {"classes": len(so["G"]), "hu": sorted(set(so["cls"]["Hu"].tolist())), "exact": str(ev), "vacua": sum(mm.values()), "good": sum(good.values()), "ops": [k[3] for k in good], "rank": int(rk), "all": so["all"]}
     if good and not isinstance(ev, str) and (True, 4, 0) in ev:
         return "LIVE", det
     return "passes classes, no clean vacuum", det
@@ -79,11 +78,10 @@ def judge(P, a, b, Y, cap=3_000_000):
 if __name__ == "__main__":
     with open(sys.argv[1], "rb") as fh:
         L = pickle.load(fh)
-    first = int(sys.argv[3]) if len(sys.argv) > 3 else 0
+    if len(sys.argv) > 3:
+        L = [q[:5] for q in L if q[5][0] == sys.argv[3]]
     C, out, t0 = Counter(), [], time.time()
     for n, (m, rep, k, Y, sg) in enumerate(L):
-        if n < first:
-            continue
         i, x, a, b, e = rep
         P = spec(*rep)[0]
         r = judge(P, *((-a, -b) if e else (a, b)), Y)

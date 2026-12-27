@@ -325,6 +325,61 @@ def walks(files, deg, starts, seed, out, size=0.1, seconds=300, scale=1.0, first
         print({a: b for a, b in o.items() if a != "x"}, flush=True)
 
 
+def nine(files, points, out, seed9=0, size=0.2, seconds=600, top=9):
+    """Does a stored zero at degree 8 survive the terms of degree 9? They are switched on along a path bent into the complex plane; coefficients drawn log-uniformly in [SIZE / 8, SIZE] with a random sign
+    (degree 9 has no calculated value and its exact zeros are not imposed)."""
+    b, last = None, None
+    for r in map(json.loads, open(points)):
+        if not r.get("x") or r["V"] > 1e-20:
+            continue
+        if last != r["draw"]:
+            a = Path(files, r["deg"], r["draw"])
+            b = b or Path(files, int(top), 0)
+            n, m = len(a.z1), len(b.z1)
+            assert b.tab.ids[:n] == a.tab.ids
+            rng = np.random.default_rng([9, int(seed9)])
+            z1 = np.r_[a.z1, b.unit[n:] * float(size) * np.exp(rng.uniform(np.log(1 / 8), 0, m - n)) * rng.choice([-1, 1], m - n)]
+            z0, last = np.r_[a.z1, 1e-9 * b.unit[n:]], r["draw"]
+            b.z1 = z1
+        t0 = time.time()
+        x0 = np.array([complex(*q) for q in r["x"]])
+        x, t, steps = b.walk(x0, z0, np.random.default_rng([99, r["start"]]), seconds)
+        o = {"draw": r["draw"], "deg": int(top), "start": r["start"], "seed of degree 9": int(seed9), "invariants of degree 9": m - n, "t reached": t, "steps": steps}
+        if t == 1:
+            x, d = b.finish(x)
+            o |= d | {"median change of the size of a vev": float(np.median(np.abs(np.log(np.abs(x) / np.abs(x0)))))}
+        o["seconds"] = round(time.time() - t0, 1)
+        o["x"] = [[float(q.real), float(q.imag)] for q in x]
+        with open(out, "a") as fo:
+            fo.write(json.dumps(o) + "\n")
+        print({k: v for k, v in o.items() if k != "x"}, flush=True)
+
+
+def certify(files, points, out, most=3):
+    """The first MOST stored zeros again in 60 digits: V, D with every hidden generator, ranks (m12_matter.many and w2.certify_once)."""
+    import m12_matter as mm
+    from e62f_set_point import broken
+
+    k = 0
+    for r in map(json.loads, open(points)):
+        if not r.get("x") or r.get("V", 1) > 1e-20 or k >= int(most):
+            continue
+        k += 1
+        t0 = time.time()
+        a = Path(files, r["deg"], r["draw"])
+        co = a.tab.coefficients(a.z1)
+        full, m, move = mm.many(a.p, co)
+        x = np.array([complex(*q) for q in r["x"]])
+        z, cert = w2.certify_once(a.p, full, m, x)
+        if not cert["true zero"]:
+            z, cert = w2.certify_once(a.p, full, m, np.array([complex(q) for q in z]), w2.refine_mp)
+        y = np.array([complex(q) for q in z])
+        o = {"draw": r["draw"], "deg": r["deg"], "start": r["start"], "coefficients moved by": move, **cert, **summary(a.p, w2.System(full), full, co, y), "hidden generators broken, all of them": broken(full, y), "seconds": round(time.time() - t0)}
+        print(json.dumps(o, default=str), flush=True)
+        with open(out, "a") as fo:
+            fo.write(json.dumps({**o, "x": [[float(q.real), float(q.imag)] for q in y]}, default=str) + "\n")
+
+
 def report(files, points, out):
     """At every stored zero: terms by degree, the relative size of the invariants, how much of F rests on invariants without a value, and the exact degree-3-against-8 relation."""
     f = files.split(",")

@@ -2,7 +2,7 @@
 r"""Zeros of F to every degree on a set of vevs of 551D40AD725A, and the top Yukawa raised along them (task m1-exact).
 
 The program m1_m4_vacuum.py holds the terms of W to degree 8; the equations that only appear later (m1_exact_high.py) are added here with their first terms, one number per hidden invariant.
-Then: zeros from random starts, smallest largest vev, and from there a walk along the zeros that raises the up Yukawa of the light Higgs while the sum of |terms of F| of degree 5 and more stays under
+Then: zeros from random starts, smallest largest vev, and from there a walk along the zeros that raises the up Yukawa of the light Higgs (the down one under 1) while the sum of |terms of F| of degree 5 and more stays under
 CUT (a list, 0.1,0.3) times the one of degree 3 and 4 (exact terms).
 Run: python FILE LABELS.pkl FIELDS.pkl CACHE.json HIGH.json KEY OUT.json DRAWS STARTS CUT [MASS YUK]
 """
@@ -88,25 +88,37 @@ def calm(p, y, steps=300):
     return lift(p, y, [((0, 0), np.zeros(p.t.n), 1.0)], 1e-4, steps)[0]
 
 
-def lift(p, y, mon, cut, steps=300, least=2e-3, most=0.6):
-    """Raise the sum of |Y|^2 along the zeros with ratio < cut, vevs between LEAST and MOST."""
+def lift(p, y, mon, cut, steps=300, least=2e-3, most=0.6, held=None, cap=1.0):
+    """Raise the sum of |Y|^2 along the zeros with ratio < cut, vevs between LEAST and MOST and the sum of |Y|^2 of the terms HELD under CAP^2."""
     n = p.t.n
-    keys = sorted({k for k, _, _ in mon})
-    r = np.array([keys.index(k) for k, _, _ in mon])
-    e, a = np.array([z for _, z, _ in mon], float), np.array([z for _, _, z in mon])
 
-    def goal(y):
+    def pack(mon):
+        keys = sorted({k for k, _, _ in mon})
+        return len(keys), np.array([keys.index(k) for k, _, _ in mon]), np.array([z for _, z, _ in mon], float), np.array([z for _, _, z in mon])
+
+    def norm(z, y):
+        k, r, e, a = z
         w = np.exp(e @ (y[:n] + 1j * y[n:])) * a
-        f = np.zeros(len(keys), complex)
+        f = np.zeros(k, complex)
         np.add.at(f, r, w)
         s = (np.abs(f) ** 2).sum()
-        g = np.concatenate([(2 * (np.conj(f[r]) * w)[:, None] * e).real.sum(0), (2 * (np.conj(f[r]) * 1j * w)[:, None] * e).real.sum(0)]) / s / 2
+        return s, np.concatenate([(2 * (np.conj(f[r]) * w)[:, None] * e).real.sum(0), (2 * (np.conj(f[r]) * 1j * w)[:, None] * e).real.sum(0)]) / s / 2
+
+    up, hold = pack(mon), pack(held) if held else None
+
+    def goal(y):
+        s, g = norm(up, y)
         q, dq = ratio(p, y)
         v = np.log(s) / 2
         over = np.log(q / cut)
         if over > 0:
             v -= 10 * over**2
             g[:n] -= 20 * over * dq
+        if hold:
+            t, h = norm(hold, y)
+            if t > cap**2:
+                v -= 10 * (np.log(t / cap**2) / 2) ** 2
+                g -= 20 * np.log(t / cap**2) / 2 * h
         lo, hi = np.maximum(np.log(least) - y[:n], 0), np.maximum(y[:n] - np.log(most), 0)
         v -= 5 * (lo**2).sum() + 5 * (hi**2).sum()
         g[:n] += 10 * lo - 10 * hi
@@ -141,7 +153,7 @@ def main(labels, fields, cache, high, key, out, draws, starts, cut, nm=7, ny=5):
         z = p.solve(int(starts), 7, log=False, up=1.0)
         print("draw", s, "equations", first, "and late ones to", p.ne, "terms", len(p.k), "of them late", new, "| zeros", len(z), "of", starts, f"{time.time() - t0:.0f} s", flush=True)
         low, pool = None, []
-        for _, y in z[:6]:
+        for _, y in z[:12]:
             y = calm(p, p.small(y, steps=250))
             pool.append(y)
             if low is None or ratio(p, y)[0] < ratio(p, low)[0]:
@@ -159,8 +171,9 @@ def main(labels, fields, cache, high, key, out, draws, starts, cut, nm=7, ny=5):
                 mon = poly(x, H[0], int(ny))
                 if not mon:
                     break
+                held = poly(x, r["controlled"]["Yukawas"]["H_d"][-1], int(ny), ("Q", "d", "L"))
                 lim = float(tag.split()[-1])
-                pts = [lift(p, y, mon, lim) for y in [low, *pool]]
+                pts = [lift(p, y, mon, lim, held=held) for y in [low, *pool]]
                 y = max(pts, key=lambda q: q[1] if ratio(p, q[0])[0] < 1.2 * lim else -1)[0]
             else:
                 y = low

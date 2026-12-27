@@ -13,6 +13,7 @@ import time
 
 import a2cubed_28_joint as jt
 import m1_exact_full as fu
+import m1_exact_high as hi
 import m1_exact_zeros as ez
 import m1_m4_physics as ph
 import m1_m4_score as sc
@@ -34,12 +35,17 @@ class Point:
         self.red = lambda v: ez.reduce(self.b, v)
         self.li, self.mass = {}, {}
         for a, b in PIN:
-            s = self.mass[a] = self.t(a, b, most=nm)
+            self.mass[a] = self.t(a, b, most=nm)
+        self.light()
+
+    def light(self, least=1e-12):
+        for a, b in PIN:
+            s = self.mass[a]
             for z, side in ((s.T, self.st[a]), (s, self.st[b])):
                 cl, cols = [self.red(self.m.x[j]) for j in side], []
                 for v in dict.fromkeys(cl):
                     ix = [i for i, w in enumerate(cl) if w == v]
-                    q = ph.null(z[:, ix], 1e-12)
+                    q = ph.null(z[:, ix], least)
                     w = np.zeros((len(side), q.shape[1]), complex)
                     w[ix] = q
                     cols.append(w)
@@ -48,6 +54,26 @@ class Point:
 
     def t(self, *types, most):
         return self.x.tensor([self.st[k] for k in types], most, self.b).sum(0)
+
+
+def late(q, types, s, light, high, most, keep=6, first=2):
+    """Terms of the tensor S of the fields TYPES beyond MOST vevs, for the entries between light fields that are still zero: least monomials (integer programme). Adds them to S; [(fields, vevs)]."""
+    p, m, x, out = q.p, q.m, q.x, []
+    li = hi.List(m, p.t.on)
+    for ix in np.ndindex(s.shape):
+        f = [q.st[t][i] for t, i in zip(types, ix, strict=True)]
+        if s[ix] or q.red(sum(m.x[j] for j in f)) != q.red(m.t) or any(z is not None and np.abs(z[i]).max(initial=0) < 1e-9 for z, i in zip(light, ix, strict=True)):
+            continue
+        key = " ".join(q.c.name[z] for z in f)
+        if key not in high:
+            mon, how = li.many(f, keep, seconds=90)
+            high[key] = {"words": [e.tolist() for e in mon], "search": how}
+        for e in high[key]["words"]:
+            r = np.repeat(np.arange(p.t.n), e)
+            if len(r) > most and p.t.ok([*f, *(p.t.on[z] for z in r)]):
+                s[ix] += x.coef([*f, *(p.t.on[z] for z in r)], first) * np.prod(x.x[r])
+                out.append((key, len(r)))
+    return sorted(set(out), key=lambda z: z[1])
 
 
 def top(z):
@@ -119,14 +145,37 @@ def main(labels, fields, cache, high, src, draw, tag, out, draws, nm=7, ny=5):
     _, light = p.ct.massless(b)
     res = {"key": d["key"], "names": d["names"], "vevs": r[tag]["vevs"], "couplings by classes, least number of vevs": [sc.proton(p.ct, p.ct.m, [list(p.ct.neu).index(j) for j in p.t.on], b, light, h) for h in light["H"]], "draws": []}
     print(res["couplings by classes, least number of vevs"], flush=True)
-    fo = jt.Forces()
+    fo, mons = jt.Forces(), {}
+    c, red = p.t.c, lambda v: ez.reduce(b, v)
+    (hc,) = light["H"]                                                  # the class of the only light H to every degree
     for s in range(int(draws)):
-        a, _ = ez.matter(labels, p, y, int(nm), int(ny), 100 + s)
         q = Point(labels, p, y, 100 + s, int(nm), int(ny))
-        Y = a["Yukawas"]
-        hu = next(i for i in range(q.li["H"].shape[1]) if q.c.name[q.st["H"][int(np.abs(q.li["H"][:, i]).argmax())]] in Y["H_u"])
-        hd = next(i for i in range(q.li["L"].shape[1]) if q.c.name[q.st["L"][int(np.abs(q.li["L"][:, i]).argmax())]] in Y["H_d"])
-        o = {"draw": 100 + s, "without mass": a["without mass"], "masses, GeV": {k: [float(f"{z * MS:.3g}") for z in w] for k, w in a["masses"].items()}, "up": Y["up"], "down": Y["down"], "leptons": Y["leptons"], "forces": forces(fo, a["masses"]), "proton": proton(q, hd), "neutrinos": neutrinos(q, hu, hd)}
+        added = {}
+        for k in "QdeL":
+            pr = next(z for z in PIN if z[0] == k)
+            added[k] = late(q, pr, q.mass[k], [q.li[z] for z in pr], mons, int(nm))
+        q.light(1e-15)
+        hu = [i for i in range(q.li["H"].shape[1]) if red(p.ct.m.x[q.st["H"][int(np.abs(q.li["H"][:, i]).argmax())]]) == hc]
+        hd = [i for i in range(q.li["L"].shape[1]) if red(p.ct.m.x[q.st["L"][int(np.abs(q.li["L"][:, i]).argmax())]]) == red(-np.array(hc))]
+        assert len(hu) == 1 and len(hd) == 1, (hu, hd)
+        hu, hd = hu[0], hd[0]
+        lep = np.delete(q.li["L"], hd, 1)
+        yuk = {}
+        for tag, ty, l3 in (("up", ("Q", "u", "H"), [q.li["Q"], None, q.li["H"][:, [hu]]]), ("down", ("Q", "d", "L"), [q.li["Q"], q.li["d"], q.li["L"][:, [hd]]]), ("leptons", ("L", "e", "L"), [lep, q.li["e"], q.li["L"][:, [hd]]])):
+            z = q.t(*ty, most=int(ny))
+            cut = [w if w is None else np.where(np.abs(w).max(1, keepdims=True) > 1e-6, w, 0) for w in l3]
+            added[tag] = late(q, ty, z, cut, mons, int(ny), 4, 3)
+            w = [np.eye(z.shape[1]) if w is None else w for w in l3]
+            yuk[tag] = ph.numbers(np.einsum("abc,ai,bj,c->ij", z, w[0], w[1], w[2][:, 0]))
+        masses = {}
+        for k in "QdeL":
+            v = np.linalg.svd(q.mass[k], compute_uv=False)
+            masses[k] = [float(z) for z in v[: len(v) - (k == "L")]]
+        for k in ("W", "8"):
+            j = p.ct.blocks[k][0]
+            masses[k] = [2 * float(abs(q.x.tensor([j, j], int(nm) + 1, b).sum()))]
+        o = {"draw": 100 + s, "light": {k: v.shape[1] for k, v in q.li.items()}, "masses, GeV": {k: [float(f"{z * MS:.3g}") for z in w] for k, w in masses.items()}, **yuk, "H_u": [c.name[q.st["H"][i]] for i in np.flatnonzero(np.abs(q.li["H"][:, hu]) > 1e-6)], "H_d": [c.name[q.st["L"][i]] for i in np.flatnonzero(np.abs(q.li["L"][:, hd]) > 1e-6)],
+             "terms beyond the first tensors": {k: [z[0] + f" ({z[1]} vevs)" for z in v[:8]] for k, v in added.items() if v}, "forces": forces(fo, masses), "proton": proton(q, hd), "neutrinos": neutrinos(q, hu, hd)}
         res["draws"].append(o)
         print(json.dumps(o), f"{time.time() - t0:.0f} s", flush=True)
         json.dump(res, open(out, "w"))

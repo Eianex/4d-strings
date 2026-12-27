@@ -23,7 +23,7 @@ from scipy.optimize import Bounds, LinearConstraint, milp
 class List(sl.Least):
     def many(self, f, keep, extra=3, seconds=60):
         """Monomials of F_f with a vector of hidden invariants that is not zero, by degree: at most KEEP, at most EXTRA degrees above the first (integer programme with cuts)."""
-        r = (self.m.t - self.m.x[f]).astype(float)
+        r = (self.m.t - sum(self.m.x[j] for j in np.atleast_1d(f))).astype(float)
         out, cuts, first, t0 = [], [], None, time.time()
         nz = self.n + self.k
         # each cut e: some exponent must differ; exponents 0 to 7 by binaries would be heavy, so forbid multiples of e: sum over the support of min(...) -> at least one i with n_i <= e_i - 1

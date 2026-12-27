@@ -103,7 +103,7 @@ class Content:
             self.h = self.p @ self.key
         self.skip, self.no, self.slot, self.large, self.group, self.rows = 0, 0, {}, {}, {}, {}
         self.tab, self.rise, self.inv, self.yes = {}, {}, {}, {}
-        s = np.concatenate([f["simple"] for f in d["factors"]]).astype(np.int64)
+        s = np.concatenate([np.zeros((0, 22)), *(f["simple"] for f in d["factors"])]).astype(np.int64)
         self.hidden = np.rint(2 * (q @ g @ s.T) / np.einsum("ni,ij,nj->n", s, g, s)).astype(np.int64)  # Dynkin labels        # D = 0: sum |v|^2 q = -trace (12 q would be needed for whole numbers; done in the certificate)
         self.dq, self.dt = self.q[self.v].astype(float) / d["U"], -np.array(d["trace"], float) / d["U"]
 

@@ -4168,3 +4168,54 @@ def test_r8360_r8497_stored_data_of_integration_28(capsys):
     root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/reports"
     assert "R8497" in (root / "t3-vacuum.md").read_text(encoding="utf8")
     capsys.readouterr()
+
+
+def test_r8400_r8573_stored_data_of_integration_29(capsys):
+    """No cap on D from isolation or room; W -> -W at order 3; the exact proton Z3."""
+    import inspect
+    from pathlib import Path
+
+    _program()
+    import origin7_growth
+    import origin7_test
+    import origin8_test
+    import wminus_test
+    import z3_contents_exact
+
+    # isolation and room do not select D; order 3 counts; the old models keep an SU(5)
+    for module in (origin7_test, origin8_test):
+        for name, check in list(vars(module).items()):
+            if name.startswith("test_") and not inspect.signature(check).parameters:
+                check()
+    assert origin7_growth.eisenstein(13) == [1, 3, 4, 7, 9, 12, 13]
+    wminus_test.test_three_planes_never_give_three()
+    wminus_test.test_old_models_keep_su5()
+    wminus_test.test_38_models()
+    wminus_test.test_27_opens_mu()
+    wminus_test.test_hypercharge_three()
+    why = Counter(str(x["closed by"]) for x in _stored("wminus_close"))
+    assert len(_stored("wminus_open")) == sum(why.values()) == 33 and why["D"] == why["27"] == 3
+    assert why["{}"] == 2  # no hypercharge; the other ten fall by classes
+    assert why["no cubic top for any hypercharge"] == 15
+
+    # 34 contents with a proton Z3: only M13 has no exact point; one content passes by charges
+    exact, table = _stored("z3_contents_exact"), _stored("z3_contents_table")
+    answers = {k: Counter(r["answer"] for r in v) for k, v in exact.items()}
+    assert len(exact) == len(table) == 34
+    assert [k for k, v in answers.items() if not v["point"]] == ["C20-D627C772"]
+    sets = {"point": 636, "D alone": 209, "certificate": 81, "balanced": 18}
+    classes = {"point": 692, "D alone": 276, "certificate": 81, "balanced": 30}
+    assert sum(answers.values(), Counter()) == sets  # sets of invariant fields
+    assert sum((Counter(v["classes"]) for v in table.values()), Counter()) == classes
+    assert sum(v["certificate"] > 0 for v in answers.values()) == 5
+    assert {k: v["full"] for k, v in table.items() if v.get("full")} == {"895B777C7EE3": 2}
+    assert sum(v.get("sets with D = 0") or 0 for v in table.values()) == 115156
+    assert {o for v in table.values() for o in v["order of W at the exact points"]} == {"3"}
+    miss = ("miss, no light pair", "miss, one light d")
+    assert [table["C20-D627C772"][m] for m in miss] == [0.23, 0.05]
+    assert callable(z3_contents_exact.charges)
+    # the corrected reports say so
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/reports"
+    assert "R8564" in (root / "origin-8.md").read_text(encoding="utf8")
+    assert "R8402" in (root / "m13.md").read_text(encoding="utf8")
+    capsys.readouterr()

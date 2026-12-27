@@ -14,6 +14,7 @@ Run: python FILE zero CACHE.jsonl OUT.jsonl     every neutral field switched on:
 
 import itertools
 import json
+import os
 import sys
 import time
 
@@ -24,6 +25,7 @@ from scipy.optimize import Bounds, LinearConstraint, linprog, milp, nnls
 
 ONE, Q, U, D, L, E, HU = (0,) * 4, (0, 1, 1, 1), (1, 0, 0, -4), (1, 0, 0, 2), (0, 0, 1, -3), (0, 0, 0, 6), (0, 0, 1, 3)
 FAM = (Q, U, D, L, E)
+OLD = os.environ.get("EATEN") == "old"
 
 
 def in_lattice(base, v):
@@ -40,6 +42,15 @@ def in_lattice(base, v):
 
 def bar(t):
     return (t[1], t[0], t[2], -t[3])
+
+
+def pairs_eaten(vectors):
+    """{type: pairs eaten}. The list holds every broken root with Standard Model charge, so the vector R and its conjugate are two entries, and each
+    broken generator eats one chiral field: together ONE pair. Until 27 Dec 2026 two were taken off when R is not of its own conjugate type (EATEN=old)."""
+    out = {}
+    for t in map(tuple, vectors):
+        out[min(t, bar(t))] = out.get(min(t, bar(t)), 0) + (1 if OLD and t != bar(t) else 0.5)
+    return out
 
 
 class Content:
@@ -59,10 +70,7 @@ class Content:
         for i, t in enumerate(self.type):
             self.set.setdefault(t, []).append(i)
         self.vev = [i for i in self.set[ONE] if self.qi[i].any()]
-        self.eat = {}
-        for t in map(tuple, r["eaten"]):
-            k = min(t, bar(t))
-            self.eat[k] = self.eat.get(k, 0) + (0.5 if t == bar(t) else 1)
+        self.eat = pairs_eaten(r["eaten"])
         self.top = {int(h): k for h, k in r["rank of H_u"].items()}
         self.full = int(np.linalg.matrix_rank(self.x[self.vev, :-3], tol=1e-8))
         self.static, self.slack = {}, np.c_[np.zeros((3, self.qi.shape[1])), np.eye(3)]

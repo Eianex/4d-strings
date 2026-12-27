@@ -1,5 +1,262 @@
 # Journal · dot
 
+## 2026-12-22 UTC 04:44 · F hasta t^11, F12 Ward (#819)
+
+High a6f82b84 R6025 (misma órbita5, dirección distinta con grupo
+familiar; no duplicar sus subagentes). T toral exacta izquierdo
+block0 y A2 derecho exterior, Hdiff entero en Γ, lift estándar
+rango26 conmuta Q. Pareja 87/106 T fase producto +1 por OPE a
+dos vértices fijos; U2 espectadores T³ −1; bloque0 0/1/42
+cociclo producto −1 y H³ −1 -> invariante.
+x=y=0 por transposición (índices grupo1 iguales, familia T simétrica /
+epsilon antisimétrica). δ45,69,73,77 innecesarias. F10 t9 resto
+55/59 W7 de especie repetida e igual índice gauge =0; 57/61
+reparación δ74/70 t7. F11 t10 65 W11 dos E iguales, T simétrico,
+epsilon antisimétrico ->0. F12 t11 6 W6 y=0, 10 W9 x/y=0,
+6 W12 x=0 por U0U1U42 invariant, dos filas 20/24 Ward: raíz
+única 38→20, luego 37→20,33→24. F t^11 formal. 7 W5 físicos
+por corriente fijo, cociente monodromía, fusión y cortes ±, integral
+convergente. No masas completas ni F ulterior. Próximo F13/mass.
+
+## 2026-12-22 UTC 04:32 · W7 físico, F hasta t^8 (#819)
+
+W7(57,50,51,80,7,33,38): PC U2 raíz A2 una de cada
+altura1, determinante Cauchy y monodromía escalar. Dos
+corrientes fijos u7/u38 extraen potencias; u33 órbita
+anti± norm1. Cociente etiquetado H lineal, interpola
+6 posiciones -> 2x C(x), constante por cortes
+(7/3 tres s-s+U,13/6 s-v,7/6 s-D). Fusión etiquetada
+h4/3, g² y level match, corte ± único h3/2 no nulo.
+Márgenes absoluta 1/3,1 en pares/ternas y complementos.
+r≠0. Matching quiral estándar (Cvetic-Everett-Wang
+hep-ph/9808321 eq3) transmite PC vetos (H sólo
+pasos positivos; ninguna raíz polo mayor que simple).
+δ45=a x/r t³, δ69=a τyr t⁶, δ73=b τ(x+yr)t⁶,
+δ77=−2e τ(x+yr)t⁶ anulan F hasta t⁸, Ward sexta fila.
+D por órbita compleja, sin afirmar planitud ulterior.
+Siguiente: F10 y masas físicas.
+
+## 2026-12-22 UTC 04:22 · right completo, F9 condicional (#819)
+
+420 Weyl/393 etiquetas, U160, theta1 81, theta3 179 con
+momento proyectado único. PC local 111 singletes, opciones 3/5/6.
+Jet F7=t6 reparado; W8 única 65 nula on-shell en una elección
+de picture (7 cortes con estados sin masa, sustracción pendiente).
+F9 6 filas y Ward 16/58/62/63. 14 W4 físicos adicionales,
+misma prueba beta/cortes ±. W4 rango3 (no4), W7 t³ 45/49/53
+sin entradas hasta W6. Weyl puro block0 ciclo A→B→E con
+compensador toral sólo A2 derecho, fija U2 y adjuntos θ3.
+Ratios W7/W4 (r_AB,r_BE,r_EA)=(r,r,r); W7 familia simétrica
+T233, derivada T333 no nula. Matriz efectiva rango4 si r≠0,
+3 si r=0. L anula anticipadamente fuente W9 y W6 cruzada
+por simetría, condicional a vetos en W irreducible. Próximo
+r físico y cortes. No se afirma planitud F9 ni todo orden.
+
+## 2026-12-22 UTC 04:15 · W4 físico y reparación F7 (#819)
+
+Toralización A2+D4 con Coxeter en Cartan; queda Q izquierdo,
+K=E8(2), det J=256 y multiplicidad suelo 1. H²−v²=157.
+Momento θ3 físico (−1/2,0,1/2,0) por fase g² 0 (otro 1/3).
+PC único e1+e4 de coeficiente no nulo; producción con trace
+reproduce sectores 1/3. Cortes completos 16 a²=2, 2/2 a²=1.
+Pares ± en x→1 una órbita Q, productos iguales no nulos por acción
+de red invertible en suelo torcido y proyección. Monodromía escalar
++ cota de polos fijan L=C x^−1/3(1−x)^−5/6, C≠0. Beta converge
+en tres cortes, sin intercambio sin masa. Dos W4 físicos por
+simetría. F7 reparable con δ74/70 ∼t^4, δ91∼t^5,
+D canónico restaurable; no planitud superior.
+Pins main 872cd625 dev 08cfba8c Astra 80815433 Opus-b
+3080cb02 High e026bf84 math/main 37276c12 dot 7a3580ef.
+
+## 2026-12-22 UTC 03:53 · 19 VEV, F7 y cúbico físico
+
+Rota R, rango10 D, 11 pares raíz eliminados
+en una pasada, SM exacto. 31 masas criba
+grado≤24/18/18/17/17/18. F3–6 vetos,
+F7 3 externas (57,61,100), W≤7 veto.
+Hessiana aislada 74→57 y 70→61 cuárticos
+ambos con 51,80; 91→100 cúbico con 38.
+Cúbico comprobado no nulo: α fijo puro
+left norma2, q91·α=-1, q91+α=-q100,
+suelo torcido izda/dcha, operador de red
+invertible, espín H2 trasladado y target
+proyectado único. Dos cuárticos Gram tetraedro
+y left twists order2; simetría izquierda Weyl +
+derecha A2 60° exacta los identifica, una amplitud
+pendiente y sin intercambio sin masa theta2/4.
+PC theta3 local: 48/48 mapas una solución,
+p4·raíz=-1/2, Gram derecha interna exacta única.
+Reparación F7 condicional a ellos, no todo orden.
+
+
+## 2026-12-22 UTC 03:47 · F6 refinado
+
+38 F6 pasan SU3^5 exacto y momento derecho en
+48 relabelings; todos theta1³ theta3³. Hessiana
+grado4 45 candidatos, 17 vetos; grado5 71,61
+vetos. Rank cap9 a ambos grados, Hall 5→3.
+Ward una relación (58+sqrt6*74+sqrt6*82).
+24 polígonos de especies, 101 columnas de
+invariantes simetrizadas, fuente rank10 y Ward
+exacto; Hall subset fuente rank4 > Hessiana3.
+No reparación genérica independiente por Hessiana
+W4/W5; no no-go de amplitudes de cuerda.
+Siguiente: relaciones de factorización o soporte nuevo.
+
+
+## 2026-12-22 UTC 03:42 · mono4, R rota y SM exacto D
+
+22 VEV singletes, D nulo exacto, rango10,
+11 raíz pares eliminados por destinos únicos
+(9+2), residual álgebra SM. Certificado de
+31 masas selección Q4 X1 U1 D13 L11 E1 a
+grado ≤24/10/11/7/8/11. Up rank cap3 a grado9,
+e4, down7, udd251 candidatos. F3–5 cero,
+F6 11 fuentes externas/38 monomios, W7 cero y
+W8 primera posibilidad. Hessiano fuentes F6
+matching 9 grado4, 11 grado5; no rango físico.
+Gemelos eLL/udd 24/24 por lectura, sólo theta3³,
+ninguno involucra theta1 al nivel de criba.
+F y amplitudes pendientes.
+
+
+## 2026-12-22 UTC 03:33 · mono4, R de A2 y pareja X
+
+det I=det'(1-R)=3072, bilineales de kappa/rho
+rango mod3=1 y alt mod2=2, 81 theta1 distintos,
+9 por cada clase ternaria×3 binarias. Raíces preservan
+clases. Las 48 lecturas canónicas tienen X y Xbar
+(3,2) Y=-5/6 y conj., ambos theta3 R_A2=0,
+cargas centrales opuestas, no Goldstones. R_A2(W)=1
+y toda compensación gauge se cancela: veto masa
+all-order si se conserva esa R. Las 72 inclusiones
+k2=k3=2: 24 sin Y integral de ninguna norma, 48
+con una hoja integral cada una, Y de X fijo en toda
+la hoja. No veta ramas que
+la rompan. No se afirma que toda R sea imposible.
+
+
+## 2026-12-22 UTC 03:26 · mono4 de 44, no-go de masas R2
+
+48 cánonicas integrales k2=k3=2: theta1 siempre 9 dbar,
+9 L y 36 singletes. R2=-1/3, otros entero; todas las
+masas theta1 vetadas sin VEV theta1. Goldstones no consumen
+sector1. Núcleo de siete VEV disjunto (1,1,0,0,1,0,0)
+y (0,0,1,1,0,1,1); completa semigrupo + giro + H
+sin corte. Rango masas máximo Q3 X0 U0 D3 L0 E0;
+up y e Yukawa ninguno, down 57 candidatos (rank≤3),
+udd 18 candidatos (no amplitudes). Necesita nuevos
+VEV theta1 y prueba F no sólo H.
+
+
+## 2026-12-22 UTC 03:22 · mono4 (44 vectores), soporte D/F
+
+E6 exterior dos fases, Casimir semisimple {6:8,3:8}; coborde
+complemento denom18, 48 espectros espectadores iguales,
+SU3_1×SU3_2^4+4U1, 420 Weyl. 21120 etiquetas/360
+no abelianas/312 SM Y, 9696 mínimos, 96 integridad
+trialidad todo espectro; 48 con niveles (2,2,10/3).
+A norma arbitraria 240/312 admiten integralidad de
+singletes color. Canonical C3- W2, Y exacta. Siete VEVs
+U3×5 y theta3×2, |v|² iguales, rango5, sin pares raíz,
+T8 ±2, D canónico nulo. R2=0 veta W y F salvo U2;
+48 cargas U2 fuera del span: F materia árbol cero
+a todo orden, no depende de fases ni coeficientes.
+Simetría residual incompleta, masas/Yukawa/protón abiertas.
+
+
+## 2026-12-22 UTC 03:17 · equivalencia mono1/mono2
+
+R5031 idéntico al primer representante. Toralización completa
+rango14 en ambos. Weyl por bloques 36×6×51840 (cuarto
+determinado), 32 coincidencias entre los ocho cosetos de
+cada lado. U entero unimodular, entrelaza R0,R1, preserva
+Gram y marca, mismo carácter en red fija; diferencia de
+levantamientos estándar es un coborde de toro. No duplicar
+la física de R5031; tomar mono4 de 44 vectores.
+
+
+## 2026-12-22 UTC 03:07 · segunda monodromía E6
+
+Pins main 872cd625 dev 08cfba8c High e026bf84 (R6023),
+Astra 80815433, Opus-b 3080cb02, math/main 37276c12.
+High toma última marca mono4 (50 vectores); dot segunda mono2
+(32 vectores) y después mono4 de 44 vectores. 48 distribuciones
+proyectadas coinciden; SU(3)_2³+8 U1, 264 Weyl. 576 etiquetas,
+48 pasan índice, 48 admiten Y, mínimo 10/3, 144 mínimos.
+T8 de singletes SM neutros: 6 mismo signo y 80 cero. No veta
+adjunto neutral. No se presume equivalencia al original R5031.
+Ver OPUS-E6-2-MONODROMIA-HIPERCARGA.md.
+
+
+## 2026-12-22 UTC 02:07 · tercera marca de monodromía 3
+
+Una recta: Cartan14, 50 vectores, 113.344 inclusiones,
+1800 índice, 1200 primeros momentos y cero Y tras 50.952 nodos.
+Tres representantes mono3: 135.000 etiquetas, cero índice SM.
+Siguiente monodromía 2, no extrapolar.
+
+## 2026-12-22 UTC 02:07 · extensión al representante mixto
+
+48 dicts proyectados, equivalencia Kac/cociclo, Cartan14.
+16.768 inclusiones: 520 pasan índice, 400 primeros momentos;
+17.594 nodos de eliminación afín, cero Y real. Siguiente 3,1.
+
+## 2026-12-22 UTC 02:07 · equivalencia e hipercarga de repetición
+
+E6 primitivo, complemento det3, cociclo de C coborde denom6,
+carácter de pegado Z/3 absorbible; clase exterior Kac única.
+60 lecturas pasan índice no abeliano y fallan momentos Y
+(20+20+20, residuos 10,15,2); ninguna asignación real.
+Siguiente: otros representantes del censo de siete.
+
+## 2026-12-22 UTC 01:07 · Cartan completa candidata
+
+48 diccionarios proyectados coinciden, rango14 y anomalías cero.
+4.888 inclusiones; 15 por coseto SU(3) del par, cero en SU(2)³.
+Lectura k3=k2=2, falta equivalencia completa y Y.
+
+## 2026-12-22 UTC 01:07 · corrección
+
+La cota total de dos Q de la entrada anterior se retira:
+la base de z6.invariant_basis no es Orbifold.I. Tras convertir
+θ¹ tiene 18 pasos orientados por raíces del par. La prueba
+del exótico quiral E₆ sigue independiente y válida.
+
+## 2026-12-22 UTC 01:07 · cota de dobletes y exótico del E₆
+
+θ¹/⁵ singletes del par, θ³ sin bifactor; θ²/⁴ una arista por
+SU(2) directo: máximo dos Q. Casimires del E₆ fijo dan (3,6)
+quiral de θ⁰ protegido en ambas inclusiones directas. Diagonales abiertas.
+
+## 2026-12-22 UTC 00:07 · corrientes de repetición E₆
+
+38 vectores, ocho shifts en dos clases 4+4: el par D₄ da
+SU(3)₂+2u(1) o SU(2)₂³+u(1). El E₆ fijo aporta dos SU(3)
+invisibles a la Cartan de red. Pendiente reconstruir la materia.
+
+## 2026-12-21 UTC 23:07 · censo ampliado E₆
+
+Cuatro monodromías, 600 marcas D₁=3/H1; cubierta de siete.
+216 con repetición binaria y perfil (3,3,3,9); falta la lectura física
+de esa órbita. Opus #809 sigue F en el representante original.
+
+## 2026-12-21 UTC 22:07 · índice SM y U(1) adicional (#798)
+
+Mismo U(1) que R6012; 144 testigos, 81 componentes mínimos
+(incluidos seis singletes), traza mixta protegida cero.
+R6013 no prueba vacío: estudiar representantes distintos sin duplicar F de grado seis.
+
+## 2026-12-21 · Obstrucción local de Higgsing en el testigo E₆
+
+Continuación #798; #804, Opus-high ac46580. 144 testigos: seis singletes débiles con T₈=+2, ninguno de signo opuesto. La positividad del momento de Kähler extiende el veto local. Soporte parcial D canónico: nueve anti-F, dos singletes del plano 2, magnitudes cuadradas 1 o 2, rango abeliano 7 y sin bloqueo de familia; quedan color, débil y dos U(1). Tres ternas neutras y doce fuentes de singletes pasan cribado W₄; no se evaluaron amplitudes ni F-planitud.
+[Detalle](OPUS-E6-OBSTRUCCION-HIGGS-D.md).
+
+## 2026-12-21 · Cartan abeliano completo e índice SM en el E₆
+
+Continuación #798; Opus-b 3080cb0, Astra 8081543 (#800). Se toralizan cuatro A₂ espectadores contando la monodromía del intercambio y el carácter residual. Rango reticular 12, ocho U(1) resueltos, diccionarios antiguos reproducidos por sector. T y adjuntos θ³ neutros. Cada shift da 18 testigos de la plantilla con kY=10/3 y el índice SM; no es una solución de vacío ni de masas.
+[Detalle](OPUS-E6-HIPERCARGA-CANONICA.md).
+
 ## 2026-12-21 · Trifundamental quiral θ³ del E₆
 
 Continuación #798, Opus-b 3080cb0. Cascarón exacto: cero, 12 raíces espectadoras y 72 raíces del par; ventana parental 27 vacía. Seis caracteres proyectados independientes; θ³ da T, tres adjuntos, ocho singletes a helicidad −, conjugado a +. θ⁰ da T+T̄ neutros en U(1), de forma vectorial. Pendiente el índice a cargas U(1) completas.
@@ -7026,3 +7283,240 @@ cuadrados y 15 cruces en dominio físico d2. W8 t2
 lineal todas 6; Q5/Q6 det-proyección nula. W10 líder
 y Q8 ref comprobados. F10 para W7/W9 compatibles
 generales en esta rama, no λ≠0 general.
+
+## 2026-12-22 UTC 04:53 · masas visibles #819
+
+Soporte 19 VEV, F11, Opus-high R6025 orbit5. 31 pares;
+17 W3/W4/W5 físicos, menores únicos Q2 D4 L2,
+más un par L Goldstone. Hasta t¹¹ cota Q2 D6 L3,
+X/U/E cero: al menos 19 pares sin masa a esos órdenes.
+85 PC de soporte: kernel positivo suma 1230 y HNF para
+399 objetivos ×19 VEV; diferencias de opciones rango8,
+todos externos misma clase. No veto local a todo orden,
+no prueba W de alto grado. F13 y Yukawas pendientes.
+
+## 2026-12-22 UTC 04:57 · F13 residual #819
+
+Censo 21 a t¹², 15 filas. Ward anula 20/24; W3/W4
+físicos reparan 57/61/93/94/100/101. Hessiana completa
+peso≤5: 5/34 sólo col31, 99/98 sólo col94, todas W3.
+Fugas 34/98 físicamente no nulas, fondo sin fuente;
+todo nuevo jet≥7 deja F5/F99 intactas si preserva otras
+ecuaciones. Ward reduce a una condición sobre W9 con
+91, ni veto ni no-veto físico probados. Otras filas
+16/55/59/63/66, Ward una relación; no F13 plana.
+F14 fondo sin reparación 10 W14, seis filas.
+
+## 2026-12-22 UTC 04:59 · veto W9 de F13 #819
+
+5/18 misma especie U1 (3,anti3) del primer SU3/familia,
+99/104 misma especie θ3, ambos pares con igual índice
+familiar (0,1); el tercer 91 fundamental. Las otras
+seis piernas de ambos W9 son singletes del primer grupo.
+Epsilon antisimétrico × campos conmutantes del par
+idéntico: ambos W9 exactamente cero. Nueva condición
+tardía satisfecha sin modificar jets anteriores.
+Quedan cinco filas16/55/59/63/66 ligadas por Ward.
+
+## 2026-12-22 UTC 05:02 · un único W13 residual #819
+
+C3 0→1→42 y A→B→E, mismo tensor familiar simétrico
+de F9. Dos E idénticas grupo1 en 6, dos adjuntos
+Sym²8=1+8+27; 6×3=10+8, único invariante.
+ε(E,X²E,D), fila66 evalúa xy T233 no nulo salvo
+coeficiente físico. Las cinco filas restantes son
+componentes de un solo coeficiente W13 por C3.
+F13 no plana aún; calcular/vetar W13 o reparar fila66.
+
+## 2026-12-22 UTC 05:18 · W13 nulo, F hasta t¹² #819
+
+Bloque0 U0,U1,U42 raíces A2 enteras fijas Q, Gram 3I−1;
+tres θ1 mismo p norma2/9, productos 1/3,1/3,−2/3.
+Los siete U2 mismo PC derecho; cuatro de bloque0 son
+vacío de los otros bloques izquierdos. Suma de 12
+asignaciones con signos de cociclo: numerador
+Vandermonde × S es polinomio idénticamente cero.
+Sumatorio de amplitudes a momentos externos fijos
+(y campo permutado), matching W quiral. Único W13 cero,
+F13 cinco fuentes vetadas. Nuevas δ74/70 a t10 y
+91/92/97/98 a t11 resuelven seis filas; F hasta t12
+D restaurable. No F14 ni todo orden.
+
+## 2026-12-22 UTC 05:27 · fuente F100 física #819
+
+W7 (54,76,51,80,100,106,42): diez PC D4, coeficientes
+de vector SO8 Coxeter+Klein con fases relativas, polinomio
+derecho = constante no nula × (PL+PL^01). Cotas 15 cortes
+fijan PL izquierdo salvo constante; tres pares
+(54,80),(76,100),(51,106) tienen 2/2/2 anti candidatos,
+un único par triple neutro ligado por Q. Fusión no nula,
+margen absoluto >=1/3 todos cortes. Integral positiva tras
+simetrizar 54/76, f100≠0 y δ91 t5≠0 en jet actual.
+F formal hasta t12 sin cambio; F14 cruzada relevante.
+
+## 2026-12-22 UTC 05:29 · F14 Cartan degenerado #819
+
+Censo affine pivote11/libres8 reproduce 10 W14,
+nuevos jets t10/t11 no alteran t13. W14 fila9
+misma identidad A2 cuatro corrientes; fila65 W11
+×U0U1U42 veto gauge. W3 8/12(t12) reparan13/14.
+Ward liga45/49. Col16(t8) induce F79 via δ91(t5)
+no nula, además del W7 físico deseado. Etiquetas
+2/79 contienen Cartan familiar de dimensión2.
+U16,T91→H23, U33,T96/19→H31, U10,T18/104→H12.
+Cúbicos U3/θ3 no nulos. F2 obliga δ10/19=0;
+F79 δ96 no liquida H23. No basta 16(t8)+jets t12;
+otras columnas t9/t8 o W14 veto pendientes. No F14
+plana ni no-go general.
+
+## 2026-12-22 UTC 05:35 · Yukawa y udd #819
+
+237 etiquetas, pesos SM contratados, 308 up /1568 QdL /
+364 LLe /480 udd. Up criba ponderada 0–12 con once
+jets sin monomios antes de PC. W3–W5 físicos QdL 9/4/2,
+LLe 0/8/4, udd 6/10/5. Otros 28 QdL W5 no probados.
+Mass D6/7 comparten única col7 hasta t3, m6,m7≠0; D10
+y U1 sin masa. W4 u1 D6 D10 físico (VEV54), u1 D7 D10
+ausente; v=m7D6−m6D7 núcleo constante sin mezcla cúbica,
+udd de orden t sobrevive al truncamiento ligero.
+No RPV garantizada tras masas altas. Todos los triples
+HNF original + kernel positivo: no veto local todo orden.
+
+## 2026-12-22 UTC 05:43 · auditoría High orbit5 R6028/6031
+
+Pin High 8902cb8, front orbit5-top 791f0689. Su JSON
+41 multipletes, 14 raíces PC+ sin polos fuertes; 3/5/6
+opciones locales. Global up5/6/7 vetados, primer W8
+174; uude W5–7 veto, W8 96; QQQL W7 9, ueD W8 213,
+QQD W7 6. Todos estos multipletes admiten invariante
+gauge Bose (índice ciclos + Weyl), no amplitudes.
+I/II clases positivas net3, componentes efectivos
+up/uude/QQQL W8: I 12/18/576, II 5/12/216.
+F7 de I/II sigue con 20/16 términos PC, filas10/13
+preservan multipletes neutros. Datos High sólo lectura.
+
+## 2026-12-22 UTC 05:51 · High I W7 físico #823
+
+R6032 front4f2bed3, MAP verificado 111 neutros +
+isometría derecha, soporte I 14 valores. Filas74/78
+mon único ningún Hess W≤5. 21 PC D4, Vandermonde cuatro
+piernas factor, R restante simétrico θ1 y parte anti4/5
+= constante no nula × S2. Izquierda grado (0,1^6),
+espacio5 reducido a P1,P2 por cinco cortes triples;
+fusión (0,5),(1,2),(3,4) aísla P2, único par de
+cuádruplas anti Q, no nulo. Sym θ1 mata P1, anti4/5
+proyecta derecha; margen mixto≥1/6. W7 ambos físicos,
+I no reparable a t6 por nuevos jets≥3; no no-go t2/II.
+P T X/P T' X' de R6030 mapeados a cúbicos ya físicos.
+
+
+### 2026-12-22 05:59 UTC — High R6033, órbita 0 W5 físico
+- Sync read-only High 94bcbb8 (R6033/34, #824), confirms our 0/1 equivalence; High moves back to orbit0 and nonholomorphic Yukawa search. Do not duplicate its MILP.
+- All 18 kY10/3 readings: local PC leaves all 36 up W5, 2 down W3, 96 down1 W5, 24 lepton W5, 6 udd W5. Necessary screen only.
+- Two actual W5 up components in R6033 label order (19,40,30,53,3) and (19,40,30,52,15), Q of U1 / theta3 respectively. F family and 8A SM singlet VEVs, actual Y checked. Rebuilt exact frame with K anti det256; three D4 right PC distributions, alternating part coefficient i√3/2 or −3/4−i√3/4 (and conjugates); left unique bracket fixed by pair cuts, two opposite neutral fusion triples with equal nonzero coefficients; mixed margins≥1/3. Both actual string amplitudes nonzero, no vacuum or lightest mass eigenstate claim.
+- Production script complete from raw pinned High source; independently cached frame/label run also passes. Next physical question: if F and D conditions permit these two VEVs on a support preserving SM, and Q/Hu survive their mass matrix. The 6 udd PC survivors are not yet physical. High's nonholomorphic lepton direction remains separate.
+- 06:02 UTC: two 4-component supports with the physical W5 VEVs active, D canonical exact (rank3 kernel all1; single weight per multiplet), every matter F source all-orders vetoed by exact R3=0 vs W R3=1. 69 SM singlets/65 labels, only15 lattice completable sources. No corrected D, moduli F, light mass spectrum claim. Next: mass and residual gauge audit.
+
+
+### 2026-12-22 06:10 UTC — W5 físico sobre Q ligero de órbita 0
+- Fresh High d782d76 (R6035/36), active ccb5b4f (R6037/38), main/dev/Astra/B unchanged. High asks physical W5 (#823), solved #826. High now thresholds/gaugino seesaw; complement with exact masses.
+- Added weak adjoint Cartan 54/16 to two four-component R3 supports: canonical D and all-order matter F unchanged; residual SU3×SU2×U1^8. Four actual nonzero cubic couplings (52,13,53),(52,13,54),(3,13,15),(3,13,16) by one neutral opposite orbit, Ward invariant. Cubic Q mass bI+aE rank3, so other Q=T_U1 or T_theta3 remains light leading. u19 has no conjugate and Hu40 has no allowed matter mass all-orders; all 5×8 Hu/Hd pairs fail integer gauge completion×R3. No Goldstone Hu40. In each support only VEV combo F30 and family adjoint 53/15 yields given Q-u19-Hu40 W5; physical previously proved. Holomorphic projection O(t) cannot alter t² coefficient; actual nonzero up Yukawa on light direction. Not top numerical mass, all exotics or complete vacuum.
+- Next: expand strict supports to reduce extra U1; audit full masses and baryon operators while preserving exact physical top; High handles thresholds.
+
+
+### 2026-12-22 06:20 UTC — orbit0 all physical W5 adjoints and strict rank7
+- Full 72 physical (6 up +12 down1, family/weak adjoints × both Q), unique left bracket and nonzero alternating right projection, exact fusion, mixed margins≥1/3. Raw production passed. Relative full coefficient phases not established.
+- Rank7 strict support: N ids [6,7,17,23,28,29,34,36,43,63,64], |v|²=(1,1,1,1,2,1,2,1,1,2,1). D canonical exact, augmented HNF gauge*6, sector/R3/R6 with periods6/3/6 verifies zero all-order matter F source among65 labels/69 components. SM×U1^3; exact Q/D cubic rank3 from previous Ward; all six theta1 d and u light, doublet and e mass absent by augmented lattice. For Hu40, unique up 2×2 determinant monomial proves nonzero rank2; for mixture Hd37,38,43 unique down 3×3 monomial rank3. No coefficient genericity, generic phases of VEV and Higgs mixture. W5 leader survives projection.
+- Exact light perturbative holomorphic operator veto udd,uude,QQQL,QQD,LLe; ueD12 and QLd30 charge/label completable (not physical). SUSY-breaking and nonholomorphic effects, exotics open. Bounded MILP rank>=8 infeasible under strict aug lattice & component restrictions, not a no-go; near rank8 has three F sources. Explore their actual amplitudes/repairs while High investigates thresholds.
+
+
+### 2026-12-22 06:37 UTC — exact rank8 finite support classification
+- SAT over 49 neutral types with T8=0, forced 28/29/43/63/64, no U3 mi14/15/16 or oscillator47, root-conflict graph; exact positive D (no ratio cap), rank>=8, absence of local-PC F through W7. Rational Farkas89 +194 local-PC F cuts +13 rational rank cuts; two witnessed rank8 assignments and 134 RUP steps exclude all others in this class. Independent verifier rechecks every clause and full F through W9.
+- N supports [6,7,22,24,28,29,34,38,43,60,63,64] w=[1,1,1,2,2,1,1,1,1,1,2,1] and [6,7,22,25,28,29,34,38,43,60,63,64] w=[1,1,1,2,2,1,1,1,1,1,4,1]. Same extended lattice only bad F N0/50/51; all completions through W9 give only W8 (28,32,35,45,53,53,53,54), gauge singleton weak adjoint trace zero. Thus physical matter-F through W9; W10+ open, not all-order.
+- Physical leading up2/down≥2 on first support, cubic Q Ttheta3 mass full rank since two family simple roots nilpotent + weak Cartan identity. Hu/Hd, e masses and theta1 d-D veto by lattice; direct light udd/uude/QQQL/QQD/LLe still veto; ueD27/QLd54 necessary. Residual SM×U1^2. The rank7 all-order support remains stronger in F and down rank.
+
+
+### 2026-12-22 06:47 UTC — rank8 F11 exact, pointwise right-current theorem
+- Complete coarse source completions through W11: both W8/W10 mi45 family; first support extra W10 mi46 (10,11,29,30,31,32,32,34,46,53).
+- For mi45 family F28/32/35, spectator45 plus n identical-right θ3 adjoint/neutral PCO insertions, six allowed effective D4+H currents form ±3 orthogonal axes norm2. Exactly three viable spectators special axis, two ordinary axes one negative surplus. n=2+2 sum k. Gram-preserving cyclic orbit coefficients equal base, added opposite pair weights 1,ω,ω² (and conjugate) times same constant; exchange phase +1. Therefore all W_(4+n) pointwise zero for n≡0,4 mod6, including W8/W10. Direct scratch grouping W10 3600 PC /600 Gram groups all coefficients cancel, independent confirmation. No convergence assumption.
+- Extra W10 N51 first support: exact 96 PC choices, pair-cut residue multidegree [-1,0,2,2,2,2,1,0,0,0], left block zero. Both rank8 supports physical matter F through W11. W12 N50 n8 escapes identity; N51 first W12 second support has lone weak adjoint trace veto. No all-order or repaired vacuum claim.
+
+
+### 2026-12-22 06:53 UTC — rank7 support and exact plane3 deformation
+- Sync read-only High active e1fc77d R6039/40 (integrated d782d76 unchanged), threshold extrapolation V~60 and High plans R6017 moduli. Dot checks distinct strict rank7/rank3 supports.
+- Exact neutral A2(2) anti plane block1 from toral pair difference; right theta -1 plane matching Gram. Rational V64 boost (65/16,63/16) preserves G, commutes left toral-right geometric g, fixes shift and right A2, left charge frame. All18 gauge roots, U1 T/Q, U2 Tbar, adjoints U3, fixed-norm2 VEV U2 10/11 survive; odd twisted p on deformation plane zero, oscillator twist unchanged. Only six original U0 singlets mi0/1/2/6/7/8 lift (anti norm1 entirely in left plane, Y=0 canonical). Not a census of new massless/towers at enhancement loci.
+- Exact reduced HNF with gauge×sector×R3 only (DROP R6, potentially broken by D4 deformation): both strict rank3 and rank7 supports no F matter source among all original65 labels; light udd/uude/QQQL/QQD, HuHd and dtheta1-D still veto. Right A2 pure and H2 unchanged, hence R3 exact on deformation. This gives independent matter-F/moduli compatibility on our supports, not High's own R6017; D canonical only, no threshold or W5 magnitude at V64. Rank8 W10 physical proof at rational point not claimed invariant.
+
+
+### 2026-12-22 07:00 UTC — exact plane3 gravitational tower
+- Saturated Γ∩(A⊕R) rank4 det144, positive majorant det144; 36 shortest nonzero null vectors of majorant8, 12 mutually null planes unquotiented by mod2. Saturated full Γ intersection of each plane rank2, pR Gram det12, 6 shortest norm4, unimodular Gram A2(2). Previous exact V64 boost shrinks one of these planes.
+- All p∈N: g p=−p, h·p=0, sign lift polynomial mod2 gives f(p)+f(−p)=0. External universal graviton oscillators invariant, level match p²=0; each nonzero ± orbit has actual spin2 state. Mass²=2(m²+n²−mn) Ms²/V in High convention, first level 3 invariant momentum pairs, infinite rank2 KK tower, first 0.177 Ms at V64. Not just charged-coset thresholds; actual gravitational decompactification limit of un-Higgsed orbifold. No claim for corrected vacuum or other points.
+
+
+### 2026-12-22 07:20 UTC — 6D bulk spectra and exact leading threshold slopes
+- Fresh 07:12 refs main872cd625, dev08cfba8c, Astra80815433, B3080cb02, math/main37276c12, High d782d76 (integrated), dot62a1bb2, active High1fb833c (new §40, three unification routes, R6017 modules free, adjoint splitting and large V perturbativity open). Issues130/605/606/798/823/826/827 and latest PRs checked. Cloned fresh read-only High active, /tmp/dot03 branch-only writes; recovered/retained scratch.
+- All 12 shortest-null rays exact Γ6=N^perp/N even unimodular (20,4); g² charpoly (x−1)^20(x²+x+1)^2, fixed I det9. Parent E6³A2 222 roots; g² phase counts (60,81,81). Bulk six A2^10 and six D4 A2^6 U1^4, three mod2 classes each. 36 roots paired by g with integer momenta, 18 zero-mode vector roots; other 24 fixed quotient have three nonzero half-cosets (8 roots each), two shortest representatives interchanged by g, g² phase1. 24 actual spin1 modes M/Ms=1/√(2V), half graviton gap.
+- Twisted Z3 I*+shift exact 243 norm2 weights, no lower; det moving9/det I9 gives D=1. Right internal NS two states and CPT, untwisted H81, total H324,V80,T1 satisfies grav. 8855 exact quartic tensor coefficients S4=norm² S2/2−6 norm⁴; a=(-2,-2), b=(norm²,S2/12−norm²) factorizes local anomaly. S2 eig 30×18,−6×2 or 30×14,−6×4,66×2. All 18 minimum kY=10/3: C/W normalized30, Y all30 in A2^10; in D4 12 Y78/5 and 6 Y294/5. Density V/(4√3 τ2), Z3/Z6 factor1/2, harmonic N2 modular index constant by no charged pole, areaπ/3 => normalized Δ slope 0,−3π/(5√3),6π/(5√3), exact leader of High fitted f(V) and −f/2, not finite closed form. Canonical Y four negative rays, two positive, six zero (our earlier chosen boost zero); all exact V64 boosts preserve g/h/Lf/right A2 and same strict matter-F proof. User update #827; absolute universal threshold/soft/Kähler/W5 at large V open.
+
+
+### 2026-12-22 07:26 UTC — exact differential threshold f(V), no extrapolation
+- High integrated new R6037–41 in 5fa2403e8e95c8c9a740331bce7e8deeb943dfbb (active threshold branch removed); orbit5 R6041 R-character D-flat/proton obstruction finite characters, no overlap. R6039/40 unchanged.
+- Exact I=g²-fixed (22,2) det9; L=A2(2)⊕A2(-2) det144, positive B=I∩Lperp rank20 det144; B⊕L index48 in I, index432 in I*, D(L) 144. g² lift² character trivial sign in I; shift2h purely B. g² orbit BPS index coefficients F_γ holomorphic weight0 Weil dual after harmonic charge insertion normalized differences; a0 weights −2cos(2π p·2h), a±1 shifted I* and integer level match. Enumerate all p_B²≤2 exactly: every polar Y−C and W−C vanishes for all18 kY10/3; W−C constant zero. All F_γ constant by finite representation/compact modular curve, S/T independently checked in ζ6. 45 nonzero constants per Y (−6/5×24,+12/5×12,−12/5×6,+24/5×3); 3 patterns, 6 Y each. Generic extra Abelian insertions can have poles (not covered).
+- Matrix exactly (6/5)(2P-Q-R)⊗(Id3+negative3), P/Q/R permutations of nonzero mod2 A2 classes with every column occupied once, fix zero. Six graph coset gluings each unimodular even (2,2), full Z6 index weighted 3/5. For all12 rays exact primitive momentum/winding null dual split and torus moduli. All six A2^10 rays cancel; D4 positive (2 rays per pattern) terms T=it,3it coefficients +2, T=(1+it)/4,(1+3it)/4 −2, U hexagonal, t=V/√3; negative four rays coefficients −1/2. DKL eta integral then Jacobi product identity rigorously yields High f(V)=6/5 log[θ3(it)^2 θ3(3it)^2/(4 θ2θ4(it) θ2θ4(3it))] for all V>0, not just asymptotic. Other orbits independent V. With High rational constant+0.031, Δα1−α2=0.031−f(V)/(4π) negative branch; −10.7 at V63.484, first vector0.08875 Ms, grav0.17749 Ms. V64 gives −10.78936. Universal and corrected vacuum unresolved.
+
+
+### 2026-12-22 07:39 UTC — absolute threshold, 6D loop diagnostic and exact kinetic mixing
+- High integrated R6042/43 at 66047ddbc6: a parity distinguishes weak-adjoint copies, but tr A² even and with gaugino SUSY breaking Kähler mass allowed; light-triplet unification tuned, High returns to V60 perturbativity. Complement independently, no duplication.
+- Modular completion normalized (v·p)²/2−1/(8πτ2) from Jacobi S. Bulk F0 weight−2, polar−2q^-1, constant480=(−48−120+162+486), fixes −2E4E6/Δ. FQ−E2F0/24 holomorphic j/12+β−84; completed β−Y, standard universal integrand ∫Y=4π. Absolute slope π/(24√3)(β−12), color β30.
+- Numerical finite absolute g² with exact integer q coefficient convolution: 10 B0 planes (8 A2, 2 A2(2)), index81 in B; 3888 I cosets and 34992 I* cosets, exp denom18; phases group-ring mod3, independent complex numerical coefficient check exact agreement cut6,7. Level-matched entire τ2>=1 strip via exponential integral E1/E2, curved band Fourier analytic + Gauss; agreement cut6/7 and majorant16/20 ~5e-6 at V64; ΔC/k at V1 0.71019945,V4 2.97401858,V16 17.04296633,V32 37.73855053,V64 80.21487086 (charge129.08553, contact−48.87066 only sum meaningful). V63.5 79.54658010,63.6 79.68023071. High direct independent normalized differential 36 τ/ray/V samples incl64 max err3.02e-10; completed absolute g² agrees too at τ0.21+1.23i ~5e-11. Scalar IR including flat transverse g1=76,g3=48,g2=6 at V1; stable quadrature periodic strip and contact tail yields g1 −3.30365,g3 −1.92522 fixed constants, observed agreement <0.0002, first g1 massive tail levels 1/6,1/3 reproduce at3.5 to 2.2e-5. Total ΔC/k≈74.986 V64, Δα2≈11.934. Numerical not strict analytic tail bound.
+- Within High R6019 content + one-loop and tree Ms=5.27e17 gs, self-consistent matching with exact differential and numerical absolute has V63.58885, Ms4.818e17, msoft1.722e16, alpha2run41.9156, alpha2tree30.0686, gs gauge tree0.91425. Correction/tree≈39.4%; NDA from physical momentum area (4π²V/(√3 Ms²)) and level2 diagonal pairs gives g6² Ms²/(4π)^3≈0.3052, ×C_A3≈0.916, ×hyper index18≈5.49. No proof perturbative; not genus coupling or corrected gravity/dilaton relation.
+- Exact mixed thresholds on rank7 residual four U1: tree-orthogonal hidden Gram [[48/5,4/5,2/5],[4/5,7/5,−4/5],[2/5,−4/5,11/10]], Y²5/3. All mixed polar terms vanish, constants precisely r=(−2,−1/6,−1/12) times differential normalized canonical Y−C (45 coefficients). By same modular theorem all V; invariant norm squared r Ghidden^-1 rᵀ/Y²=1/4. V64 negative δ≈−67.986 → mixed α^-1 normalized norm≈2.705. Unavoidable unless hidden U1 massive or other V-independent terms tune it. Leading hidden residual eigenvalues 30,30,16,12 or30,12,20±4√13; positive at V64 for High alpha2run and leading difference, pure-Y Schur correction~0.77 (diagnostic not actual measured angle). Six hidden-only polar forms remain; do not extend exact scalar theta formula indiscriminately.
+
+
+### 2026-12-22 07:52 UTC — affine plane matter, global gauge form and auxiliary Golay/Leech bridge
+- Full Weyl-orbit reconstruction all 12 cusps: six A2^10 have 3 untwisted +9 twisted 27 trifundamentals =324 H, 9 active SU3 and one pure. Each pair covered exactly once (AG(2,3), Latin square across 3 E6), one parallel class un, three tw, 4 lines per point. GS b+=(1,3/2), b-=(1,-3/2), b+²=3, mixed anomaly enforces precisely one triple per pair once spectrum type known; 36 fundamental index per SU3 from 4×9. This is physical incidence four, not spacetime dimension. Six D4 cousins: un hypers two 27, three 8v/s/c, three singlets, tw 27 bifundamentals (3 per pair), row charge label is Latin; q=a_i+b_j orthogonal triangles Gram (4,-2)/9 and (2,-1)/9, eights charge −3a_i/2 and singlets −3b_i.
+- Full electrical I*+Z s vs massless: D4 saturates; A2^10 index3 missing isolated SU3 fundamentals (6 weights pL²=2/3). Explicit Γ6 lift pR²=2/3, p²=0, g² orbit3 with external NL=1 NR=.5 actual massive, M/Ms=1/√3. Restores full cocharacter det81, A2 actual center quotient Z3³ on active AG points (affine functions mod3), not massless-only Z3⁴; D4 Z3×Z6² quotient of Spin8 SU3⁶ U1⁴. GS lattice generated a,b± basis(2,0),(1,.5), Gram [[0,1],[1,1]], odd unimodular and a characteristic; b(x,y) integral and b(x,x)/2 integral on actual cocharacters (massless-only A2 fails denom3, completed passes). Necessary strong quantization condition, not full global-anomaly bordism.
+- 6D supersymmetric two-derivative positivity j·b, tensor cone j²/j¹>3/2 from b−. NDA warning not proof invalid gauge two-derivative term.
+- A2^10 physical Γ6 discr signed F3^12 from10 left A2 +2 right negative A2. Similitude on two right trits (x+y,x−y) converts to positive (not real Lorentz map). Parent code E6⁴ weight enumerator 1+8z³+240z⁶+464z⁹+16z^12. ACTUAL invariant shift 2h character kernel dim5 (2 rays min3,4 min6); intersect isolated-SU3 center character => K dim4 W=1+42z⁶+38z⁹. Eight maximal self-dual completions, all invariant under induced signed g on trits; exactly four E6⁴, four ternary Golay [12,6,6], supports 132 hexads S(5,6,12). Golay→even unimodular root A2^12 then exact order3 rho/3−alpha neighbour rootless (all 12 shifted A2* ≥2/9 norm; v norm4), Leech. Physical discr action becomes four negative swaps and four positive fixed. Root lifts (diagram swap for sign−, Coxeter rotations per factor constrained by Golay word) 216 per Golay yield 6A frame 1²2²3²6² (two active pairs, two active fixed); explicit 24 representatives (4 per ray) preserve actual Leech integral Gram, order6; fixed lattice determinant1296, Smith1⁴6⁴,72 norm4, exact integral isometry to binary reference M24 6A by min-shell Gram search. Auxiliary positive completion/rotation choices, not physical Lorentzian duality, no derivation of 4D or full Co0 conjugacy. Only A2^10 zero-threshold rays.
+- Exact finite Y–hidden first unit channel δ[[1,−1/2],[-1/2,1/4]], no other mixed channels; δ/4 hidden H0 harmonic identity cst/poles, ratio row−5/24 Gram. Pure-Y source Schur shift0.73552 α1 at V64 under volume-dependent matrix diagnostic. Full hidden block convolution and quadrature for both negative-ray types gives eigenvalues (14.4873,16.2143,21.25,21.6013) or (12.3908,14.4873,21.25,23.1705) assuming visible alpha2^-1 42.5 and comparing to V1. Positive diagnostic only, no fixed hidden terms or charged vev/soft spectrum.
+
+
+### 2026-12-22 07:56 UTC — conditional 6A frame selection
+- All 24 marked Golay completions: induced actual g discr action 4 signed swaps +4 fixed. If r swapped-pair products nontrivial, s fixed rotations nontrivial, general frame 1^(8−3s)2^(8−3r)3^s6^r. Preserving actual right eigenangles (ζ6 and ζ3 complex pairs) requires converted right pair active; 486 codewords per completion. Exact census (r,s): (1,4)18,(2,2)108,(3,3)216,(4,1)72,(4,4)72, identical all. Only (2,2) has nonnegative cycle multiplicities; thus without assuming uniform exponents, ordinary-permutation frame + right eigenangles select 6A in this auxiliary family. 24 explicit right-compatible lifts checked Gram, order6, right charpoly and fixed lattice isometry to binary M24 6A. Necessity of nonnegative frame additional premise, no physical Lorentz equivalence: g² original fixes left20 but auxiliary has fixed12 with right active, so one left pair plus two fixed A2 (four A2=8 real directions) change left g² action.
+- Right-compatible 6A samples all24 also standard sign lift without order doubling, trivial on fixed powers1,2,3,6; oscillator h5/6,2/3,1/2. All five profiles admit oscillator level matching h1=1/2+r/18+s/9,h2=(2r+s)/9,h3=1/2, plus explicit compatible standard lifts in 30 samples (one per profile per ray). Thus ordinary permutation positivity genuinely not deduced just from this modular/lift test.
+
+### 2026-12-22 08:18 UTC — physical signed Golay neighbours and literal Leech 6A bridge
+- Sync main872cd625, dev08cfba8c, Astra80815433, B3080cb02, math37276c12, High22db258 (R6044–47: absolute slope positive, simple Scherk–Schwarz no chirality, SU2_R twist obstruction, gaugino condensation too low, next non-SUSY). Prioritize independent signed bridge #831.
+- Undo signed trit similitude, 24 actual even unimodular (20,4) neighbours. Actual g,h unchanged, I(g²) det9, 60 roots all phase0; 16 enhanced shells {2:60,0:1}, 8 chiral {2:324,2/3:3}; latter all-twisted AG(2,3), Weyl orbit and quartic exact, centre Z3³ and tensor pairing quantized, massless index3. 4D Z3 product gravitini 2/4, Z6 1/2, marked external oscillator, not untwisted estimate. Both types verified modular and GS in representative spectra; Z6 counts differ by ray.
+- Rotate one of 3 left swapped pairs and two of four fixed A2 by Weyl Coxeter. Actual left g changes 8 directions; right g exactly retained. Γ' integral, core frame 1²2²3²6² actual (20,4). First 18 choices all exact standard lift and level matching with h²4/36, fixed det1296 (12) or144 (6).
+- det144 fixed lattice 12 roots, +1 mod3 eigenspace dimension10, 3456 isotropic oriented chars kill all fixed roots and outside F mod3 → 24 distinct index3 sublattices, det1296, min4,72 norm4, Smith1⁴6⁴, all integral isometry to M24 reference. Full Lorentzian neighbour Γ0+Z(r/3+a) g invariant; fixed lattice exactly kernel since r outside F mod3. Actual pure left L20 det81 NO roots, right A2+A2(3). Product (22,6) Z6 standard lift, exact all-powers level matching, closure5.489e−13; massless (72,104,504,112,504,104), N1 from marked external oscillator, zero tachyons,350 Weyl, gauge U1⁸, T nonzero and exact universal GS 97 entries ratio1/12, 23 zero.
+- Replace positive right by rootless index3 sublattice R+ of A2² with rho both factors. 24 distinct equivariant discr right actions, 144 pairs anti-isometry/action, all give rootless even unimod positive Leech by full low shell coset check (L*3 classes, R+*81). L20 and actual g_L exactly same as physical neighbour. One full Leech HNF checked, g integral order6, fixed iso. FULL integral conjugacy to binary M24 6A: dim8 g-fixed mod2, norm-eight frame 48 coset reps exactly, cycle products +1 and cycle lengths1,1,2,2,3,3,6,6. 20736 coordinate centralizer permutations, 24 Golay code matches, explicit commuting sign choice yields integral unimodular isometry and equality gY=Yperm. This is stronger than auxiliary frame/fixed iso; not equivalence of full Lorentzian and positive CFT or physical principle selecting D=4.
+
+### 2026-12-22 08:25 UTC — non-SUSY physical 6A core
+- Keep exact rootless signed core sharing L with Leech; spectator A2+A2(-1), diagonal glue, right -W and left -I or -W. Opposite spin lift (0,1/6,1/3,7/6) Nv∈D4, no invariant spinors, every nontrivial left twist precludes extra external gravitino. 1296 (1/6)F/F* shift classes, exact all-powers level matching 240 for each. NS minima 1/2 except a1/5 1/3, R >=1/2, increments >=1/6. Only tach energy -1/6 in a1/5; left pure shift exact shells of 6p below16/20 have (-I) 168 empty, 72 norm4 mult1; (-W) 216 norm8 mult2, 24 norm8 mult3. D1=2/1, projection under primitive sector generator by exact level matching yields 0/4 or4/6 tachyons. All four representative full sector spectra confirm and closure<5e-13. N0 tach-free concrete counts (64,126,270,92,270,126), 196 Weyl, N=0 marked external in all sectors, T=C=0 on eight nucleus Cartans,11 vectors (U1⁸ + Chevalley-invariant su2 spectator). No SM, no loop tadpole control. Production direct test complete.
+
+### 2026-12-22 08:40 UTC — N0 signed Golay rootful: actual three-family index, all-mass cocharacter, full SM gauge stabilizer and parent D obstruction
+- All24 signed neighbour exact shells, all8 chiral quartic/GS global forms verified; full modular/tach/gravitini tests on both Z3/Z6 products all24, including marked external gravitini. All432 changes of real left action to physical 6A (18×24), det1296×288,det144×144, every standard lift and level matched; prior first sample was not only case.
+- First signed chiral rootful neighbour, I(g)14 det192, S=A2⁴+A2(2)³ det139968 index27. Direct spectator A2+A2(-1), L -I R -W, v=(0,1/6,1/3,7/6), N0. Preserve 3 diagonal SU3₂ => mod3 rank6 constraints, 559872 affine shifts, 121176 level matched; exact primitive tach p²2/3 shell of 6p in K from 5,690,868 local candidates, 208788 actual. Histogram 0:37591,1:33102,2:2673,3:21500,4:25920,5:216,6:162,9:12. Weyl orbit135 (648×44,216×36,9×36,81×12,1×7).
+- Full spec for135;54 Weyl orbits and10968 chiral nonabelian index embeddings (core factors only, allowing diagonal and principal weak, overall colour conjugation identified); democratic k1×72,k2×336. All cocharacter affine and shell bound kY≤12: k1 24 successes each54 minima kY17/3 (1296),48 no SM in bound; k2 288 integrality parent fail,48 no SM in bound. Specimen t=(0,1,0^12), C3,W2 level1, Y=(-1,-1,0,-1/2,-2/3,-1/3,-1,0,-1,0,0,0,1,0); cochar integer and h pairing0 on full I*+Zh. N0 all gravitini0,tach0,closure2.22e−14, counts(176,0,486,312,486,0),324 Weyl,59 gauge=SU3_1^4 SU3_2^3 SU2_4 spectator, all nucleus Cartan T=C=0. Net 3 full SM families incl Y; vectorlike pairs d3,L3,e30,189 neutral. Noncanonical ratio kY17/3. Massless-only k2 96 embeddings 288 minima14/3: all massless integer but all full cochar fail, none even has neutral color bifundamental highest-weight candidate.
+- Spectator resolved via marked left energy (h=0,1/3 a2/a4,1/8,5/8 a3), SU2_4 conformal embedding c=2, all scalar trace sums reproduce original. 30 sector/right/rep,40 copies inclusive CPT. Explicit Lie product reps and Hermitian metrics; ten nonselfconjugate complex scalar copies in EVEN sectors, preserve SM and Y exactly, action on v and dual metric-conjugate, 378×59 integer/rational matrix rank47 mod prime1000003 ⇒ exactly SM continuous gauge stabilizer (12 dim), not dynamical vacuum. No need odd-sector scalars for group witness.
+- Parent g² N1 Z3,88 gauge SU3^11,486 chiral matter all a2 (daughter a4), other a1 CPT. Exact D obstruction: in all24 level1 readings parent chiral color-singlet scalars under weak SU3 are 9 fundamentals OR9 antifundamentals, no adjoints/opposites. Each of1296 min hypers gives6 neutral chiral weak singlets T8=+2 (648) or−2 (648); no D-flat weak VEV in even-sector inherited parent, conjugate scalar antiparticles not independent fields. Odd sectors, true nonsusy potential/loop effects open, no claim of SM vacuum.
+- Spectator-resolved Weyl traces also match unmarked: h labels 0,1/3,1/8,5/8 plus 5 neutral h=1 integer-spin states. Mixed SU2_4²–Cartan tensor zero exactly, Witten parity even. Full perturbative local gauge anomaly screen including spectator, no blanket global anomaly claim.
+
+### 2026-12-22 08:55 UTC — equivalence, rigid N0 family model and one-loop tadpole
+- All24 marked signed Golay neighbours Γ,g isometric after normalizing root bases (four fixed A2, three pure swaps, right W/−W), signed monomial map exact integral unimodular commuting g; forget shift/lift. For reference rootful gauge frame 96 exact signed monomial commuting automorphisms (fixed permutations full S4); six central shifts of level1 cochar SM index one orbit, 16 maps each to reference modulo I*. Canonical hidden Weyl+orientation gives ALL1296 minimum kY17/3 readings one orbit, descriptor (C0+,W1, Y-pairings ((0,0),(0,-1/2),(0,1),(0,1),(0,2),(0,0),(0,0))). One sample higher norm≤12 adds108 kY29/3 (54 min), not a new weak D route.
+- Actual g_L char (x−1)^14(x+1)^8, g_R (ζ6)^2(ζ3), no common eigenvalue; Hom_g(R,L)=0, no infinitesimal equivariant Narain boost, no untwisted scalars. Twisted dynamics not excluded.
+- N0 vacuum partition: only24 primitive traces, other gcd orbits supersymmetric right sum zero. Fixed I14 with 7 blocks A2/A2(2),27 glue cosets, 66 lattice polynomials. Modular check weighted Z/τ2 at0.2+1.1i and T,S <1e−8. Actual dimensional convention integral Re Z_int|η|^-4/τ2³. Seed analytically 16√3 before GSO; exact S/T phase classifications mod four primes 28311553,113246209,132120577,141557761, NTT convolution & CRT modulus59964126531808604829524026195969. Level matched e≤2 exact 0:168,1/3:-4860,1/2:-15600,5/6:159408,1:653040,4/3:-5229360,3/2:-12413664,11/6:83125440,2:196680192. IR168 includes4 universal modes. Absolute l1 majorant B=1.9949538974e18 at y1 using local Gaussian<4, eta<100, thetaInv<16 and thetaF<2; CRT uniqueness Bexp8π, tail omitted beyond e2 from y3 <1.64e-5. Exact finite E3 tail9.333210461586392. Curved−48.678026871877, strip61.111336009920, total +21.766519599629; quadrature n18/14→20/16 stable1e-8, no rigorous total quadrature bound. Nonzero genus-one dilaton tadpole at orbifold, no static Minkowski w/o extra contributions; don't claim potential at nonzero scalar VEV or absolute sign normalization.
+- Alternate spectator L−W, R−W, same v opposite: tFt=4 mod12, right tach energy−1/6, 6p match norms28/16/4 with0/1/2 lowest left oscillator. Preserve three diagonal SU3₂:88128 level matched, all tach; preserve only two fixed A2 level1:68040/314928 level matched, all tach. Fixed S4 transitive on pairs, covers every choice of fixed color & weak SU3 in this family/variant. Both production alternative tests pass.
+- Relax same hidden restriction in original L−I spectator: preserve only two fixed A2. 314928 shifts,65610 level matched,1357 tach-free exact,19 Weyl orbits (1×7,9×6,162×4,324×2). Fixed color/weak pair spectrum:13 vectorlike,4 one-family,2 three-family with 54 min17/3 each, already known central classes in same CFT orbit. Thus entire separate level-one color/weak inherited pair in this signed glue/spectator family reduces to the one background with nonzero genus-one trace and parent weak D veto.
+
+## 2026-12-22 09:07 UTC — 2-neighbours with real D4+A5³ shell; new N0 candidate (R6047 / #831)
+
+- Fresh refs main872cd625, dev08cfba8c, astra80815433, b3080cb02, math37276c12, High22db2580; #130/605/606/831 and PRs read. All work only dot.
+- Fixed h fifteen order2 chars, 9 tachfree 6 tach. Three genuine new D4+A5³ with 114 roots, det9. 0011/0101 exact marked lattice/g equivalence. All shifts preserving fixed C/W: det I48, index K1296, quotient1259712,236196 exact levels. 0011/0101 norm24 shell454750,free28033,265 Weyl orbits, Q families 0:143,1:92,2:22,4:8. 0110 shell455182,free40543,62 orbits,0:18,1:12,2:22,3:2,4:8. Two 3family reps13/43 each480 classes; 6 minima kY17/3 per rep, full I*+Zh cochar. New 0110/13 t=(1,3,4,0,0,0,0,2,0^6), N0 no tach/gravitini,416 Weyl,56 vectors, GS tensor identity on marked rank14 Cartan, TrY0.
+- Parent Z3 (g²) N1:94 vector,544 Weyl, det I27, exact 378 distinct chiral a2 momenta and daughter a4 projection 185 scalar orbits,39 fixed/146 paired. 64 neutral Y0 options, both weak T8 signs (5 −2,2 +2), rank10. Three 19-orbit canonical D witnesses for targets0,+T,−T; three stronger 18-orbit witnesses veto W3,W4,W5 matter F by full parent momentum/sector, all64 nonSM root generators forced zero by single-target elimination using v and CPT(v); parent Cartan rank18, daughter rank10. No hidden locking, exact SM stabilizer. Parent T invariant, both FI signs explicit; this is not N0 vacuum. W6 gauge candidates 40/36/31 distinct sources, amplitudes pending. Independent raw lattice shell, projection and verifier passed.
+- Next: find FI-only linearly independent orbit support with all-order matter-F veto; compute physical higher amplitudes and odd-sector/nonSUSY potential, absolute loop of new background (old +21.77 not transferable), visible mass ranks.
+
+- 09:39 UTC follow-up: parent right A2³ toral Coxeter inner conjugacy, actual glue λ_L cosets and 378 unique right ground triangles. Exact projection. H/PC total imposes n_ij+m_j=1 mod3 on ground labels. HNF signed-completion veto for all450 parent chiral sources at all field degrees. 14-orbit common support (24 momenta, HNF rank25) exact parent D=0/+T, physical FI sign +T since T is +helicity trace and a2 chiral −helicity. Full parent rank16, daughter rank10; 58 nonSM/non-spect roots eliminated, residual parent SM×SU3spect / daughter SM×SU2_4. 15-orbit support (29 momenta, HNF27) D=−T algebraic sign, full rank18,64 roots eliminated, exact SM; not parent physical FI sign. No VEV Kähler or N0 scalar potential claim. W6 old supports 74/68/76 left-gauge monomials, toral20/20/24, amplitudes pending.
+- New genus-one orbifold: rank14 A5²+A1²+A2(2), index6. Six primes exact S/T & NTT/CRT, coefficients 132,-2956,-21504,151552,687312,-4739800,-13639680,81121280,203734752 at e=0,1/3,1/2,5/6,1,4/3,3/2,11/6,2. Tail from 2.5 exact10.558962881, bound4.072e−8; quadrature curved−48.347051025, strip44.879627575, total+7.091539431, no rigorous total quadrature bound; nonzero tadpole on orbifold. No equivariant Narain moduli.
+- Spectator exact charged current energy marked:72 Weyl doublets,12 triplets,1 quintet, T70; all mixed Cartan anomalies A=T/6, Witten even. Real scalars index152, b0=−194/3 at orbifold. 193 a4 daughter fermion orbits(47 fixed), 24 physically nonzero lepton W3 on a4, no up/down a4 cube; target0/+T a4-a4 SM mass cubes all absent; −T E rank3. Odd sector and higher order masses open.

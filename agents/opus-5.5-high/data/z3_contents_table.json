@@ -1,0 +1,819 @@
+{
+"C20-463D9208": {
+"classes": {
+"point": 1
+},
+"order of W, every Z3-neutral field on": {
+"1": 1
+},
+"order of W at the exact points": {
+"3": 1
+},
+"pairs": {
+"L": 5,
+"Q": 3,
+"d": 7,
+"e": 3,
+"W": 2
+},
+"miss, no light pair": 0.0,
+"miss, one light d": 0.0,
+"characters, at most one pair out of W": 42,
+"sets with D = 0": 1,
+"of them without U(1) on the matter": 0,
+"full": 0
+},
+"C20-D627C772": {
+"classes": {
+"certificate": 1
+},
+"order of W, every Z3-neutral field on": {
+"1": 1
+},
+"order of W at the exact points": {},
+"pairs": {
+"L": 4,
+"Q": 2,
+"d": 6,
+"e": 5,
+"W": 1
+},
+"miss, no light pair": 0.23,
+"miss, one light d": 0.05,
+"characters, at most one pair out of W": 24,
+"sets with D = 0": 0,
+"of them without U(1) on the matter": 0,
+"full": 0
+},
+"7F5B675CA9CA": {
+"classes": {
+"point": 4,
+"balanced": 1
+},
+"order of W, every Z3-neutral field on": {
+"1": 5
+},
+"order of W at the exact points": {
+"3": 4
+},
+"pairs": {
+"L": 4,
+"d": 4,
+"e": 7,
+"W": 1
+},
+"miss, no light pair": 2.39,
+"miss, one light d": 2.23,
+"characters, at most one pair out of W": 16567,
+"sets with D = 0": 66,
+"of them without U(1) on the matter": 0,
+"full": 0
+},
+"B279384404F5_0_0": {
+"classes": {
+"point": 4,
+"balanced": 1
+},
+"order of W, every Z3-neutral field on": {
+"1": 5
+},
+"order of W at the exact points": {
+"3": 4
+},
+"pairs": {
+"L": 4,
+"d": 4,
+"e": 7,
+"W": 1
+},
+"miss, no light pair": 2.39,
+"miss, one light d": 2.23,
+"characters, at most one pair out of W": 16567,
+"sets with D = 0": 66,
+"of them without U(1) on the matter": 0,
+"full": 0
+},
+"F290380298E1": {
+"classes": {
+"point": 4,
+"D alone": 7
+},
+"order of W, every Z3-neutral field on": {
+"1": 4
+},
+"order of W at the exact points": {
+"3": 4
+},
+"pairs": {
+"L": 7,
+"Q": 1,
+"d": 7,
+"e": 2
+},
+"miss, no light pair": 1.65,
+"miss, one light d": 1.7,
+"characters, at most one pair out of W": 42821,
+"sets with D = 0": 113,
+"of them without U(1) on the matter": 34,
+"full": 0
+},
+"9099763C47ED": {
+"classes": {
+"point": 4
+},
+"order of W, every Z3-neutral field on": {
+"1": 4
+},
+"order of W at the exact points": {
+"3": 4
+},
+"pairs": {
+"L": 6,
+"Q": 1,
+"d": 8,
+"e": 2
+},
+"miss, no light pair": 1.65,
+"miss, one light d": 1.7,
+"characters, at most one pair out of W": 12076,
+"sets with D = 0": 36,
+"of them without U(1) on the matter": 6,
+"full": 0
+},
+"6374FA772407": {
+"classes": {
+"point": 5,
+"D alone": 4
+},
+"order of W, every Z3-neutral field on": {
+"1": 5
+},
+"order of W at the exact points": {
+"3": 5
+},
+"pairs": {
+"L": 6,
+"Q": 1,
+"d": 8,
+"e": 2
+},
+"miss, no light pair": 1.65,
+"miss, one light d": 1.7,
+"characters, at most one pair out of W": 29284,
+"sets with D = 0": 542,
+"of them without U(1) on the matter": 183,
+"full": 0
+},
+"EE9FA312E5A0": {
+"classes": {
+"point": 6
+},
+"order of W, every Z3-neutral field on": {
+"1": 6
+},
+"order of W at the exact points": {
+"3": 6
+},
+"pairs": {
+"L": 4,
+"Q": 1,
+"d": 4,
+"e": 7,
+"W": 1
+},
+"miss, no light pair": 1.59,
+"miss, one light d": 1.15,
+"characters, at most one pair out of W": 3848,
+"sets with D = 0": 88,
+"of them without U(1) on the matter": 0,
+"full": 0
+},
+"51F24FDA066A_1_0": {
+"classes": {
+"D alone": 4,
+"point": 4
+},
+"order of W, every Z3-neutral field on": {
+"1": 4
+},
+"order of W at the exact points": {
+"3": 4
+},
+"pairs": {
+"L": 7,
+"Q": 1,
+"u": 1,
+"d": 9,
+"e": 5
+},
+"miss, no light pair": 1.65,
+"miss, one light d": 1.7,
+"characters, at most one pair out of W": 36,
+"sets with D = 0": 1,
+"of them without U(1) on the matter": 0,
+"full": 0
+},
+"B33DCE8B5871": {
+"classes": {
+"point": 2
+},
+"order of W, every Z3-neutral field on": {
+"1": 2
+},
+"order of W at the exact points": {
+"3": 2
+},
+"pairs": {
+"L": 6,
+"Q": 1,
+"d": 7,
+"e": 4
+},
+"miss, no light pair": 1.65,
+"miss, one light d": 1.7,
+"characters, at most one pair out of W": 20206,
+"sets with D = 0": 129,
+"of them without U(1) on the matter": 40,
+"full": 0
+},
+"E62FC0CF2572_0_0": {
+"classes": {
+"point": 9
+},
+"order of W, every Z3-neutral field on": {
+"1": 9
+},
+"order of W at the exact points": {
+"3": 9
+},
+"pairs": {
+"L": 4,
+"Q": 1,
+"u": 1,
+"d": 6,
+"e": 9
+},
+"miss, no light pair": 1.65,
+"miss, one light d": 1.7,
+"characters, at most one pair out of W": 7594,
+"sets with D = 0": 223,
+"of them without U(1) on the matter": 35,
+"full": 0
+},
+"D5399B351EE1": {
+"classes": {
+"point": 12
+},
+"order of W, every Z3-neutral field on": {
+"1": 12
+},
+"order of W at the exact points": {
+"3": 12
+},
+"pairs": {
+"L": 6,
+"Q": 1,
+"d": 7,
+"e": 4
+},
+"miss, no light pair": 1.65,
+"miss, one light d": 1.7,
+"characters, at most one pair out of W": 7100,
+"sets with D = 0": 96,
+"of them without U(1) on the matter": 28,
+"full": 0
+},
+"1968DD53FF16": {
+"classes": {
+"point": 2
+},
+"order of W, every Z3-neutral field on": {
+"1": 2
+},
+"order of W at the exact points": {
+"3": 2
+},
+"pairs": {
+"L": 5,
+"Q": 1,
+"u": 1,
+"d": 9,
+"e": 3
+},
+"miss, no light pair": 1.65,
+"miss, one light d": 1.7,
+"characters, at most one pair out of W": 4338,
+"sets with D = 0": 144,
+"of them without U(1) on the matter": 4,
+"full": 0
+},
+"FC476E787E1E": {
+"classes": {
+"point": 18
+},
+"order of W, every Z3-neutral field on": {
+"1": 18
+},
+"order of W at the exact points": {
+"3": 18
+},
+"pairs": {
+"L": 4,
+"u": 1,
+"d": 5,
+"e": 6,
+"W": 1
+},
+"miss, no light pair": 2.2,
+"miss, one light d": 2.23,
+"characters, at most one pair out of W": 3910,
+"sets with D = 0": 450,
+"of them without U(1) on the matter": 110,
+"full": 0
+},
+"CE416AD415F5": {
+"classes": {
+"point": 8
+},
+"order of W, every Z3-neutral field on": {
+"1": 8
+},
+"order of W at the exact points": {
+"3": 8
+},
+"pairs": {
+"L": 6,
+"Q": 1,
+"d": 7,
+"e": 4
+},
+"miss, no light pair": 1.65,
+"miss, one light d": 1.7,
+"characters, at most one pair out of W": 8713,
+"sets with D = 0": 231,
+"of them without U(1) on the matter": 88,
+"full": 0
+},
+"C4FEBEC13A70": {
+"classes": {
+"point": 36
+},
+"order of W, every Z3-neutral field on": {
+"1": 36
+},
+"order of W at the exact points": {
+"3": 36
+},
+"pairs": {
+"L": 6,
+"Q": 2,
+"d": 6,
+"e": 4
+},
+"miss, no light pair": 0.58,
+"miss, one light d": 0.61,
+"characters, at most one pair out of W": 4499,
+"sets with D = 0": 106,
+"of them without U(1) on the matter": 4,
+"full": 0
+},
+"E4E3A63AB7D7": {
+"classes": {
+"point": 8,
+"balanced": 4
+},
+"order of W, every Z3-neutral field on": {
+"1": 12
+},
+"order of W at the exact points": {
+"3": 8
+},
+"pairs": {
+"L": 4,
+"Q": 1,
+"u": 1,
+"d": 6,
+"e": 5
+},
+"miss, no light pair": 1.65,
+"miss, one light d": 1.7,
+"characters, at most one pair out of W": 10381,
+"sets with D = 0": 197,
+"of them without U(1) on the matter": 87,
+"full": 0
+},
+"895B777C7EE3": {
+"classes": {
+"point": 30,
+"D alone": 12
+},
+"order of W, every Z3-neutral field on": {
+"1": 30
+},
+"order of W at the exact points": {
+"3": 30
+},
+"pairs": {
+"L": 5,
+"Q": 1,
+"d": 6,
+"e": 2
+},
+"miss, no light pair": 1.65,
+"miss, one light d": 1.7,
+"characters, at most one pair out of W": 76652,
+"sets with D = 0": 1992,
+"of them without U(1) on the matter": 762,
+"full": 2
+},
+"B8CDD4279DA2": {
+"classes": {
+"point": 32,
+"certificate": 16,
+"D alone": 8
+},
+"order of W, every Z3-neutral field on": {
+"1": 48
+},
+"order of W at the exact points": {
+"3": 32
+},
+"pairs": {
+"L": 6,
+"Q": 2,
+"u": 1,
+"d": 5,
+"e": 3
+},
+"miss, no light pair": 0.58,
+"miss, one light d": 0.61,
+"characters, at most one pair out of W": 15802,
+"sets with D = 0": 358,
+"of them without U(1) on the matter": 282,
+"full": 0
+},
+"F7127FEAD9A5": {
+"classes": {
+"point": 4
+},
+"order of W, every Z3-neutral field on": {
+"1": 4
+},
+"order of W at the exact points": {
+"3": 4
+},
+"pairs": {
+"L": 4,
+"Q": 1,
+"d": 7,
+"e": 2
+},
+"miss, no light pair": 1.65,
+"miss, one light d": 1.7,
+"characters, at most one pair out of W": 121956,
+"sets with D = 0": 3266,
+"of them without U(1) on the matter": 578,
+"full": 0
+},
+"E62FC0CF2572": {
+"classes": {
+"point": 36
+},
+"order of W, every Z3-neutral field on": {
+"1": 36
+},
+"order of W at the exact points": {
+"3": 36
+},
+"pairs": {
+"L": 3,
+"Q": 1,
+"d": 6,
+"e": 2
+},
+"miss, no light pair": 1.65,
+"miss, one light d": 1.81,
+"characters, at most one pair out of W": 519260,
+"sets with D = 0": 19905,
+"of them without U(1) on the matter": 798,
+"full": 0
+},
+"C14C91A0588D": {
+"classes": {
+"D alone": 204,
+"point": 240,
+"certificate": 24,
+"balanced": 18
+},
+"order of W, every Z3-neutral field on": {
+"1": 282
+},
+"order of W at the exact points": {
+"3": 240
+},
+"pairs": {
+"L": 4,
+"Q": 1,
+"d": 5,
+"e": 6
+},
+"miss, no light pair": 1.65,
+"miss, one light d": 1.7,
+"characters, at most one pair out of W": 3866931,
+"sets with D = 0": 75823,
+"of them without U(1) on the matter": 52,
+"full": 0
+},
+"9096D4D703C8": {
+"classes": {
+"point": 8,
+"D alone": 3,
+"certificate": 6,
+"balanced": 3
+},
+"order of W, every Z3-neutral field on": {
+"1": 17
+},
+"order of W at the exact points": {
+"3": 8
+},
+"pairs": {
+"L": 3,
+"Q": 1,
+"u": 1,
+"d": 6,
+"e": 6
+},
+"miss, no light pair": 1.65,
+"miss, one light d": 1.81,
+"characters, at most one pair out of W": 35671,
+"sets with D = 0": 102,
+"of them without U(1) on the matter": 1,
+"full": 0
+},
+"36ABA3070535": {
+"classes": {
+"point": 63,
+"D alone": 18
+},
+"order of W, every Z3-neutral field on": {
+"1": 63
+},
+"order of W at the exact points": {
+"3": 63
+},
+"pairs": {
+"L": 6,
+"Q": 1,
+"d": 5,
+"e": 5
+},
+"miss, no light pair": 1.65,
+"miss, one light d": 1.7,
+"characters, at most one pair out of W": 56854,
+"sets with D = 0": 1175,
+"of them without U(1) on the matter": 0,
+"full": 0
+},
+"847A0ABC2637": {
+"classes": {
+"point": 20
+},
+"order of W, every Z3-neutral field on": {
+"1": 20
+},
+"order of W at the exact points": {
+"3": 20
+},
+"pairs": {
+"L": 3,
+"d": 5,
+"e": 6
+},
+"miss, no light pair": 2.73,
+"miss, one light d": 3.08,
+"characters, at most one pair out of W": 656384,
+"sets with D = 0": 9994,
+"of them without U(1) on the matter": 72,
+"full": 0
+},
+"5FFD60EB0115": {
+"classes": {
+"point": 64,
+"certificate": 34,
+"D alone": 9
+},
+"order of W, every Z3-neutral field on": {
+"1": 98
+},
+"order of W at the exact points": {
+"3": 64
+},
+"pairs": {
+"L": 6,
+"Q": 2,
+"u": 1,
+"d": 7,
+"e": 2,
+"W": 1,
+"8": 1
+},
+"miss, no light pair": 0.0,
+"miss, one light d": 0.0
+},
+"16": {
+"classes": {
+"point": 1
+},
+"order of W, every Z3-neutral field on": {
+"1": 1
+},
+"order of W at the exact points": {
+"3": 1
+},
+"pairs": {
+"L": 10,
+"d": 9,
+"e": 5
+},
+"miss, no light pair": 2.73,
+"miss, one light d": 2.8,
+"characters, at most one pair out of W": 28,
+"sets with D = 0": 0,
+"of them without U(1) on the matter": 0,
+"full": 0
+},
+"51": {
+"classes": {
+"point": 3
+},
+"order of W, every Z3-neutral field on": {
+"1": 3
+},
+"order of W at the exact points": {
+"3": 3
+},
+"pairs": {
+"L": 10,
+"u": 1,
+"d": 5,
+"e": 11,
+"W": 2
+},
+"miss, no light pair": 2.11,
+"miss, one light d": 1.68,
+"characters, at most one pair out of W": 584,
+"sets with D = 0": 16,
+"of them without U(1) on the matter": 7,
+"full": 0
+},
+"65": {
+"classes": {
+"point": 12
+},
+"order of W, every Z3-neutral field on": {
+"1": 12
+},
+"order of W at the exact points": {
+"3": 12
+},
+"pairs": {
+"L": 15,
+"Q": 2,
+"u": 1,
+"d": 6,
+"e": 12
+},
+"miss, no light pair": 0.58,
+"miss, one light d": 0.61,
+"characters, at most one pair out of W": 16,
+"sets with D = 0": 0,
+"of them without U(1) on the matter": 0,
+"full": 0
+},
+"37": {
+"classes": {
+"point": 4,
+"D alone": 1
+},
+"order of W, every Z3-neutral field on": {
+"1": 4
+},
+"order of W at the exact points": {
+"3": 4
+},
+"pairs": {
+"L": 6,
+"Q": 1,
+"u": 2,
+"d": 5,
+"e": 12
+},
+"miss, no light pair": 1.65,
+"miss, one light d": 1.7,
+"characters, at most one pair out of W": 613,
+"sets with D = 0": 1,
+"of them without U(1) on the matter": 0,
+"full": 0
+},
+"55": {
+"classes": {
+"point": 12,
+"balanced": 3
+},
+"order of W, every Z3-neutral field on": {
+"1": 15
+},
+"order of W at the exact points": {
+"3": 12
+},
+"pairs": {
+"L": 11,
+"Q": 2,
+"u": 1,
+"d": 5,
+"e": 10,
+"W": 1
+},
+"miss, no light pair": 0.51,
+"miss, one light d": 0.05,
+"characters, at most one pair out of W": 63,
+"sets with D = 0": 0,
+"of them without U(1) on the matter": 0,
+"full": 0
+},
+"40": {
+"classes": {
+"point": 6
+},
+"order of W, every Z3-neutral field on": {
+"1": 6
+},
+"order of W at the exact points": {
+"3": 6
+},
+"pairs": {
+"L": 11,
+"u": 1,
+"d": 6,
+"e": 7,
+"W": 1
+},
+"miss, no light pair": 2.2,
+"miss, one light d": 2.23,
+"characters, at most one pair out of W": 260,
+"sets with D = 0": 31,
+"of them without U(1) on the matter": 0,
+"full": 0
+},
+"47": {
+"classes": {
+"point": 24
+},
+"order of W, every Z3-neutral field on": {
+"1": 24
+},
+"order of W at the exact points": {
+"3": 24
+},
+"pairs": {
+"L": 10,
+"Q": 2,
+"u": 2,
+"d": 5,
+"e": 10
+},
+"miss, no light pair": 0.58,
+"miss, one light d": 0.61,
+"characters, at most one pair out of W": 58,
+"sets with D = 0": 1,
+"of them without U(1) on the matter": 1,
+"full": 0
+},
+"27": {
+"classes": {
+"D alone": 6,
+"point": 6
+},
+"order of W, every Z3-neutral field on": {
+"1": 6
+},
+"order of W at the exact points": {
+"3": 6
+},
+"pairs": {
+"L": 4,
+"Q": 1,
+"u": 1,
+"d": 7,
+"e": 12,
+"W": 1
+},
+"miss, no light pair": 1.11,
+"miss, one light d": 1.15,
+"characters, at most one pair out of W": 434,
+"sets with D = 0": 3,
+"of them without U(1) on the matter": 0,
+"full": 0
+}
+}

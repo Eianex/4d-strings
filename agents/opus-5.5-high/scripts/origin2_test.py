@@ -2,6 +2,7 @@
 """Targeted test of the task origin-2 (about 10 s). Run: python -m pytest FILE"""
 
 import numpy as np
+import origin2_breaking as ob
 import origin2_checks as oc
 import origin2_weights as ow
 import sympy as sp
@@ -37,6 +38,11 @@ def test_exotic_set_inside_the_su9_string():
     want = {(0, 1, 0): 5, (0, 1, 1): -4, (0, 1, 2): 1, (1, 0, 0): -5, (1, 0, 1): 4, (1, 0, 2): -1}
     found = [dict(c) for c in oc.d8_level_two()["SU(9)^2"]]
     assert want in found or {k: -v for k, v in want.items()} in found
+
+
+def test_breaking_to_colour_and_weak_in_eight_dimensions():
+    assert ob.stabiliser(1)[1] == 11 and ob.stabiliser(0)[1] == 18
+    assert ob.net(1) == {(1, 0, 0): 5, (1, 0, 1): -4, (1, 0, 2): 1}
 
 
 def test_factor_four_counts_colours():

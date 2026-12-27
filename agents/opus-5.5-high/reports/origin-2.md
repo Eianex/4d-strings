@@ -6,7 +6,7 @@
 
 **El teorema se mantiene, con una hipótesis que hay que escribir y dos que sobran.** Es una restricción: dice en qué dimensiones caben nuestros quarks. **No es un mecanismo que elija cuatro dimensiones.**
 
-- **Falta escribir:** si el color o la fuerza débil están a nivel 2 o más, hay que prohibir materia extra exótica de una sola mano, por ejemplo tripletes débiles con color. Sin eso hay un contraejemplo en D = 8, y aparece dentro de una cuerda sin taquiones. A nivel 1 la condición sale sola.
+- **Falta escribir:** si el color o la fuerza débil están a nivel 2 o más, hay que prohibir materia extra exótica de una sola mano, por ejemplo tripletes débiles con color. Sin eso hay un contraejemplo en D = 8, y sale de una cuerda sin taquiones. A nivel 1 la condición sale sola.
 - **Sobran:** «nivel de color positivo» y «un solo campo B». En la cuerda heterótica perturbativa se deducen. También sobra «D par».
 - **Punto débil:** el teorema usa que la fuerza débil distingue *partícula de antipartícula* (violación de C). Si solo se usara que distingue *izquierda de derecha* (violación de P), D = 6 no quedaría excluido. En D = 4 las dos cosas son la misma; en D = 6, no. Las dos están medidas, así que la conclusión vale.
 
@@ -62,7 +62,8 @@ La anomalía tiene grado 5. Su parte sin cargas U(1) y con un cubo de color es
 | **exóticos**: 4 (3,2) + (3̄,3) + 5 (3̄,1) | **sí**: N = 4 observable, tripletes netos 0, anomalía 0 (*symbolic*) |
 
 El último es un contraejemplo de teoría de campos. **Y ese mismo conjunto está dentro de una cuerda:** la de D = 8 sin taquiones, SU(9) × SU(9) × U(1)². Se toma como color la diagonal del SU(3) de un SU(9) y el conjugado del otro, y como fuerza débil la diagonal de dos SU(2) del primero. El contenido neto con color es exactamente 4 (3,2) + (3̄,3) + 5 (3̄,1), salvo conjugar. *Numerical*, exacto en enteros.
-Falta algo para llamarlo vacío completo: no he construido la ruptura de SU(9)² hasta ese subgrupo. Un campo de Higgs no cambiaría el contenido neto, pero no he comprobado que existan los escalares ni la solución.
+**Los escalares sin masa de ese modelo permiten la ruptura.** Son 84, 84′ y tres (9,9). Con valores genéricos de los que respetan el grupo buscado, de SU(9)² queda exactamente SU(3) × SU(2), dimensión 11, con el color a nivel 2 y la fuerza débil a nivel 3, repartida entre los dos SU(9). El contenido neto con color sigue siendo el mismo conjunto. A nivel débil 2, con el reparto del párrafo anterior, no basta: queda un grupo mayor, de dimensión 18. *Numerical*, solo teoría de grupos.
+Lo que falta es dinámico: no he calculado el potencial, así que no sé si esos valores son un mínimo.
 
 Un (3̄,3) sin masa pide nivel débil 2 o más, y un sextete de color pide nivel de color 2 o más (cuenta de pesos conformes). **Nuestros modelos A₂³ tienen niveles 2 y 2, así que ahí la hipótesis hace falta.** No se ha observado materia así.
 
@@ -203,7 +204,7 @@ El 4 es un cuadrado porque la carga del up entra al cuadrado: (N_c q_u)² = 2².
 - La parte B usa que la función φ es holomorfa: teoría interna compacta y sin corrientes derechas. La cancelación general con un solo B la tomo de la bibliografía.
 - No cubre cuerdas no perturbativas ni de tipo I o II, ni paredes o bordes donde vivan fermiones.
 - Los pesos 12, 14 y 16 son matemática conocida, y el uso del género elíptico para anomalías es de 1987. **No afirmo que la lectura por dimensiones sea nueva**: no he hecho una búsqueda exhaustiva, y los originales de 1987 y 1988 no los he abierto.
-- El contraejemplo de nivel 2 es un subgrupo de la cuerda SU(9)² de D = 8. Su ruptura no está construida.
+- El contraejemplo de niveles altos sale de la cuerda SU(9)² de D = 8 por ruptura con sus propios escalares. Es teoría de grupos: el potencial, que sin supersimetría recibe correcciones, no está calculado. Tampoco he contado qué U(1) quedan.
 
 ## Títulos propuestos
 
@@ -214,7 +215,7 @@ El 4 es un cuadrado porque la carga del up entra al cuadrado: (N_c q_u)² = 2².
 | R8302 | symbolic | *In a perturbative heterotic vacuum in D = 8 the net cubic index of colour is A3 = 12 N / k2, N the net number of quark doublets, whatever the extra matter; in D = 4 A3 = 0* |
 | R8303 | numerical | *A3 = 12 N in every colour and weak pair read in the ten Z3 classes of D = 8, N = 0 in D = 6 and A3 = 0 in D = 4* |
 | R8304 | symbolic | *Field-theory counterexample in D = 8: 4 (3,2) + (3b,3) + 5 (3b,1) has no net triplet and no colour or weak anomaly* |
-| R8313 | numerical | *That set is the net coloured content of the tachyon-free SU(9)^2 x U(1)^2 string in D = 8 under SU(3)_2 x SU(2)_2 embedded diagonally: above level 1 the hypothesis on exotics is needed; the breaking to that subgroup is not built* |
+| R8313 | numerical | *The tachyon-free SU(9)^2 x U(1)^2 string in D = 8 has massless scalars whose generic invariant vevs leave exactly SU(3) x SU(2) of SU(9)^2, at levels 2 and 3, with net coloured matter 4 (3,2) + (3b,3) + 5 (3b,1): above level 1 the hypothesis on exotics is needed; the potential is not computed* |
 | R8305 | symbolic | *The degree-n charge sum of massless chiral matter in D dimensions is, up to Green-Schwarz terms, a cusp form of weight 13 - D/2 + n; the missing weight 14 kills cubic sums in D = 4 and quintic sums in D = 8* |
 | R8306 | numerical | *The index of 13 Z3 models in D = 8, 6 and 4 has the predicted weights through degree 7 and order q^3* |
 | R8307 | symbolic | *A non-zero net number of 16 of SO(10) at level at most 2, or of 27 of E6 at level at most 4, exists in a perturbative heterotic vacuum with D <= 10 only for D = 4* |
@@ -226,10 +227,11 @@ El 4 es un cuadrado porque la carga del up entra al cuadrado: (N_c q_u)² = 2².
 
 ## Siguiente paso exacto
 
-**Ver si la ruptura de SU(9)² a ese subgrupo existe en D = 8.** Hay que listar los escalares sin masa del modelo de R8224 y buscar un punto con D = 0 que deje el color y la fuerza débil diagonales. Si existe, D = 8 admite color neutral en manos con dobletes netos, siempre con un triplete débil de color por cada cuatro dobletes. Si no, la hipótesis de exóticos podría sobrar. (Sin supersimetría «D = 0» no basta: habría que mirar el potencial.)
+El resquicio de los exóticos queda cerrado por observación, no por teoría: si el recuento neto de exóticos fuera cero, la ley daría N = 0. Por tanto en D = 8 siempre sobra alguno, y un exótico neto no puede tomar masa mientras se conserven el color y la fuerza débil. No se ve ninguno.
 
-Después, lo que sigue sin respuesta: por qué la cuerda preferiría materia con N ≠ 0. Eso ya no es una pregunta de anomalías.
+1. **El otro resquicio: varios campos B.** Buscar un vacío de D = 8 con dos campos B y materia de una sola mano, en orientifolds de tipo II con D-branas sobre un toro. Primera cuenta: escribir los acoplos de C₂, C₄ y C₆ a las branas y ver si I₁₀ admite dos factores con A₃ = 0 y N ≠ 0. Si existe, el teorema es propio de la cuerda heterótica perturbativa.
+2. **Lo que ninguna anomalía contesta:** por qué la cuerda preferiría materia con N ≠ 0. Sin eso, D = 4 sigue siendo una condición de compatibilidad y no un resultado de la dinámica.
 
 ## Cómo repetirlo
 
-`scripts/origin2_weights.py` (pesos y formas, unos 3 s), `scripts/origin2_checks.py` (ley del 12, contraejemplo, factor 4, planos, 17 s) y la prueba dirigida `scripts/origin2_test.py`: seis pruebas, pasan en unos 15 s con `-o addopts=`. No corrí nada más, salvo `ruff`.
+`scripts/origin2_weights.py` (pesos y formas, unos 3 s), `scripts/origin2_checks.py` (ley del 12, contraejemplo, factor 4, planos, 17 s), `scripts/origin2_breaking.py` (la ruptura en D = 8, 15 s) y la prueba dirigida `scripts/origin2_test.py`: siete pruebas, pasan en unos 15 s con `-o addopts=`. No corrí nada más, salvo `ruff`.

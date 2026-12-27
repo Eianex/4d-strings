@@ -1,0 +1,879 @@
+{
+"operators": [
+{
+"kind": "Q",
+"class": 0,
+"bilinear in W": null,
+"lowest": [
+"d L X"
+],
+"K, three fields, holomorphic": [],
+"exchange that breaks B: degrees, operators, (dB, dL)": [
+7,
+"d L X",
+"Q Q Hd X",
+[
+1,
+-1
+]
+]
+},
+{
+"kind": "Q",
+"class": 1,
+"bilinear in W": null,
+"lowest": [
+"u Hu X",
+"d Hd X",
+"d Xb Xb"
+],
+"K, three fields, holomorphic": [
+"Q Xb",
+"d L X"
+],
+"exchange that breaks B: degrees, operators, (dB, dL)": [
+7,
+"d Hd X",
+"d d L Xb",
+[
+1,
+-1
+]
+]
+},
+{
+"kind": "Q",
+"class": 2,
+"bilinear in W": "Q Xb",
+"lowest": [
+"Q Xb"
+],
+"K, three fields, holomorphic": [
+"u Hu X",
+"d Hd X",
+"d Xb Xb"
+],
+"exchange that breaks B: degrees, operators, (dB, dL)": [
+6,
+"Q Xb",
+"Q Q L X",
+[
+1,
+1
+]
+]
+},
+{
+"kind": "u",
+"class": 0,
+"bilinear in W": null,
+"lowest": [
+"d d X"
+],
+"K, three fields, holomorphic": [],
+"exchange that breaks B: degrees, operators, (dB, dL)": [
+7,
+"d d X",
+"Q e Hd X",
+[
+1,
+-1
+]
+]
+},
+{
+"kind": "u",
+"class": 1,
+"bilinear in W": null,
+"lowest": [
+"Q Hu X"
+],
+"K, three fields, holomorphic": [
+"u Xb",
+"d d X"
+],
+"exchange that breaks B: degrees, operators, (dB, dL)": [
+8,
+"Q Hu X",
+"Q Q L Hd Xb",
+[
+-1,
+-1
+]
+]
+},
+{
+"kind": "u",
+"class": 2,
+"bilinear in W": "u Xb",
+"lowest": [
+"u Xb"
+],
+"K, three fields, holomorphic": [
+"Q Hu X"
+],
+"exchange that breaks B: degrees, operators, (dB, dL)": [
+6,
+"u Xb",
+"u d e X",
+[
+-1,
+-1
+]
+]
+},
+{
+"kind": "d",
+"class": 0,
+"bilinear in W": null,
+"lowest": [
+"Q Q Xb",
+"Q L X",
+"u d X",
+"u e Xb"
+],
+"K, three fields, holomorphic": [],
+"exchange that breaks B: degrees, operators, (dB, dL)": [
+6,
+"Q L X",
+"u d X",
+[
+-1,
+-1
+]
+]
+},
+{
+"kind": "d",
+"class": 1,
+"bilinear in W": null,
+"lowest": [
+"Q Hd X"
+],
+"K, three fields, holomorphic": [
+"d Xb",
+"Q L X",
+"u d X",
+"u X X"
+],
+"exchange that breaks B: degrees, operators, (dB, dL)": [
+8,
+"Q Hd X",
+"Q Q L Hu Xb",
+[
+-1,
+-1
+]
+]
+},
+{
+"kind": "d",
+"class": 2,
+"bilinear in W": "d Xb",
+"lowest": [
+"d Xb"
+],
+"K, three fields, holomorphic": [
+"Q Q Xb",
+"Q Hd X",
+"u e Xb"
+],
+"exchange that breaks B: degrees, operators, (dB, dL)": [
+6,
+"d Xb",
+"u u e X",
+[
+-1,
+-1
+]
+]
+},
+{
+"kind": "L",
+"class": 0,
+"bilinear in W": null,
+"lowest": [
+"Q u Xb",
+"Q d X",
+"L e X"
+],
+"K, three fields, holomorphic": [
+"Hu X",
+"Hd Xb"
+],
+"exchange that breaks B: degrees, operators, (dB, dL)": null
+},
+{
+"kind": "L",
+"class": 1,
+"bilinear in W": "Hd Xb",
+"lowest": [
+"Hd Xb"
+],
+"K, three fields, holomorphic": [
+"L Xb",
+"Q d X",
+"L e X",
+"e X X"
+],
+"exchange that breaks B: degrees, operators, (dB, dL)": [
+7,
+"Hd Xb",
+"d d d L X",
+[
+-1,
+1
+]
+]
+},
+{
+"kind": "L",
+"class": 2,
+"bilinear in W": "L Xb",
+"lowest": [
+"L Xb",
+"Hu X"
+],
+"K, three fields, holomorphic": [
+"Q u Xb",
+"e Hd X"
+],
+"exchange that breaks B: degrees, operators, (dB, dL)": [
+6,
+"Hu X",
+"Q Q Q X",
+[
+1,
+0
+]
+]
+},
+{
+"kind": "e",
+"class": 0,
+"bilinear in W": null,
+"lowest": [
+"L L X"
+],
+"K, three fields, holomorphic": [
+"Hu Hu Xb",
+"Hd Hd X"
+],
+"exchange that breaks B: degrees, operators, (dB, dL)": null
+},
+{
+"kind": "e",
+"class": 1,
+"bilinear in W": null,
+"lowest": [
+"L Hd X",
+"Hu Hu Xb"
+],
+"K, three fields, holomorphic": [
+"e Xb",
+"L L X"
+],
+"exchange that breaks B: degrees, operators, (dB, dL)": [
+7,
+"Hu Hu Xb",
+"d d d Xb",
+[
+1,
+0
+]
+]
+},
+{
+"kind": "e",
+"class": 2,
+"bilinear in W": "e Xb",
+"lowest": [
+"e Xb"
+],
+"K, three fields, holomorphic": [
+"L Hd X"
+],
+"exchange that breaks B: degrees, operators, (dB, dL)": [
+6,
+"e Xb",
+"u u d X",
+[
+-1,
+-1
+]
+]
+},
+{
+"kind": "W",
+"class": 0,
+"bilinear in W": null,
+"lowest": [
+"Q u Hu X",
+"Q d Hd X",
+"L e Hd X"
+],
+"K, three fields, holomorphic": [
+"X X",
+"Hu Hd X",
+"X X X"
+],
+"exchange that breaks B: degrees, operators, (dB, dL)": null
+}
+],
+"contents": [
+{
+"key": "37",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"d\": 1, \"u\": 1}",
+"a family or a Higgs doublet pairs in W",
+"u {0: -1, 2: 0, 1: 1}; d {0: 0, 2: 1, 1: -1}",
+2
+],
+[
+"{\"d\": 1, \"u\": 1}",
+"a family or a Higgs doublet pairs in W",
+"u {0: 1, 2: -1, 1: 0}; d {0: 0, 2: 1, 1: -1}",
+1
+]
+],
+"d pairs that couple to baryon and lepton number at once": [],
+"d pairs from W": 5
+},
+{
+"key": "B5D572C08D8E",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"Q\": 1}",
+"light spectrum kept",
+"Q {0: 1, 2: -1, 1: 0}",
+12
+]
+],
+"d pairs that couple to baryon and lepton number at once": [
+2
+],
+"d pairs from W": 5
+},
+{
+"key": "9096D4D703C8",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"d\": 1, \"u\": 1}",
+"a family or a Higgs doublet pairs in W",
+"u {0: 0, 2: 1, 1: -1}; d {0: -1, 2: 0, 1: 1}",
+7
+]
+],
+"d pairs that couple to baryon and lepton number at once": [],
+"d pairs from W": 6
+},
+{
+"key": "DC325ED092F7",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"Q\": 1}",
+"light spectrum kept",
+"Q {0: 1, 2: -1, 1: 0}",
+10
+],
+[
+"{\"d\": 1, \"u\": 1}",
+"a family or a Higgs doublet pairs in W",
+"u {0: 0, 2: 1, 1: -1}; d {0: -1, 2: 0, 1: 1}",
+24
+]
+],
+"d pairs that couple to baryon and lepton number at once": [
+6
+],
+"d pairs from W": 7
+},
+{
+"key": "16",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"L\": 1, \"e\": 1}",
+"a family or a Higgs doublet pairs in W",
+"L {0: 0, 2: 1, 1: -1}; e {0: 0, 2: 1, 1: -1}",
+1
+]
+],
+"d pairs that couple to baryon and lepton number at once": [],
+"d pairs from W": 9
+},
+{
+"key": "DEE022226ED3",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"L\": 1, \"e\": 1}",
+"a family or a Higgs doublet pairs in W",
+"L {0: -1, 2: 0, 1: 1}; e {0: -1, 2: 0, 1: 1}",
+5
+]
+],
+"d pairs that couple to baryon and lepton number at once": [],
+"d pairs from W": 4
+},
+{
+"key": "31",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"d\": 1, \"u\": 1}",
+"a family or a Higgs doublet pairs in W",
+"u {0: 0, 2: 1, 1: -1}; d {0: 1, 2: -1, 1: 0}",
+8
+]
+],
+"d pairs that couple to baryon and lepton number at once": [],
+"d pairs from W": 2
+},
+{
+"key": "D5399B351EE1",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"Q\": 1}",
+"light spectrum kept",
+"Q {0: 1, 2: -1, 1: 0}",
+18
+]
+],
+"d pairs that couple to baryon and lepton number at once": [
+5
+],
+"d pairs from W": 7
+},
+{
+"key": "1D979620E344",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"L\": 1, \"e\": 1}",
+"a family or a Higgs doublet pairs in W",
+"L {0: -1, 2: 0, 1: 1}; e {0: -1, 2: 0, 1: 1}",
+3
+]
+],
+"d pairs that couple to baryon and lepton number at once": [],
+"d pairs from W": 6
+},
+{
+"key": "9099763C47ED",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"L\": 1, \"e\": 1}",
+"a family or a Higgs doublet pairs in W",
+"L {0: 0, 2: 1, 1: -1}; e {0: 0, 2: 1, 1: -1}",
+16
+],
+[
+"{\"Q\": 1}",
+"light spectrum kept",
+"Q {0: 1, 2: -1, 1: 0}",
+24
+]
+],
+"d pairs that couple to baryon and lepton number at once": [
+7
+],
+"d pairs from W": 8
+},
+{
+"key": "116F192282FE",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"L\": 1, \"e\": 1}",
+"a family or a Higgs doublet pairs in W",
+"L {0: -1, 2: 0, 1: 1}; e {0: -1, 2: 0, 1: 1}",
+4
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"a family or a Higgs doublet pairs in W",
+"L {0: 0, 2: 1, 1: -1}; e {0: 0, 2: 1, 1: -1}",
+46
+]
+],
+"d pairs that couple to baryon and lepton number at once": [],
+"d pairs from W": 7
+},
+{
+"key": "681DC3917E31",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"Q\": 1}",
+"a family or a Higgs doublet pairs in W",
+"Q {0: 0, 2: 1, 1: -1}",
+18
+]
+],
+"d pairs that couple to baryon and lepton number at once": [],
+"d pairs from W": 4
+},
+{
+"key": "E62FC0CF2572",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"L\": 1, \"e\": 1}",
+"light spectrum kept",
+"L {0: 1, 2: -1, 1: 0}; e {0: 1, 2: -1, 1: 0}",
+2
+]
+],
+"d pairs that couple to baryon and lepton number at once": [
+5
+],
+"d pairs from W": 6
+},
+{
+"key": "F7127FEAD9A5",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"L\": 1, \"e\": 1}",
+"a family or a Higgs doublet pairs in W",
+"L {0: -1, 2: 0, 1: 1}; e {0: -1, 2: 0, 1: 1}",
+5
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"a family or a Higgs doublet pairs in W",
+"L {0: 0, 2: 1, 1: -1}; e {0: 0, 2: 1, 1: -1}",
+9
+]
+],
+"d pairs that couple to baryon and lepton number at once": [],
+"d pairs from W": 7
+},
+{
+"key": "81E8F566CDFC",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"L\": 1, \"e\": 1}",
+"a family or a Higgs doublet pairs in W",
+"L {0: -1, 2: 0, 1: 1}; e {0: -1, 2: 0, 1: 1}",
+15
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"a family or a Higgs doublet pairs in W",
+"L {0: 0, 2: 1, 1: -1}; e {0: 0, 2: 1, 1: -1}",
+12
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"light spectrum kept",
+"L {0: 1, 2: -1, 1: 0}; e {0: 1, 2: -1, 1: 0}",
+2
+]
+],
+"d pairs that couple to baryon and lepton number at once": [
+6
+],
+"d pairs from W": 7
+},
+{
+"key": "895B777C7EE3",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"L\": 1, \"e\": 1}",
+"a family or a Higgs doublet pairs in W",
+"L {0: 0, 2: 1, 1: -1}; e {0: 0, 2: 1, 1: -1}",
+14
+]
+],
+"d pairs that couple to baryon and lepton number at once": [],
+"d pairs from W": 6
+},
+{
+"key": "16379E18B17C",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"Q\": 1}",
+"light spectrum kept",
+"Q {0: 1, 2: -1, 1: 0}",
+3
+]
+],
+"d pairs that couple to baryon and lepton number at once": [
+4
+],
+"d pairs from W": 5
+},
+{
+"key": "6374FA772407",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"L\": 1, \"e\": 1}",
+"a family or a Higgs doublet pairs in W",
+"L {0: 0, 2: 1, 1: -1}; e {0: 0, 2: 1, 1: -1}",
+4
+],
+[
+"{\"Q\": 1}",
+"light spectrum kept",
+"Q {0: 1, 2: -1, 1: 0}",
+8
+]
+],
+"d pairs that couple to baryon and lepton number at once": [
+6
+],
+"d pairs from W": 8
+},
+{
+"key": "DA77FD62786F",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"L\": 1, \"e\": 1}",
+"light spectrum kept",
+"L {0: 1, 2: -1, 1: 0}; e {0: 1, 2: -1, 1: 0}",
+4
+]
+],
+"d pairs that couple to baryon and lepton number at once": [
+5
+],
+"d pairs from W": 6
+},
+{
+"key": "BD376B8C326D",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"Q\": 1}",
+"light spectrum kept",
+"Q {0: 1, 2: -1, 1: 0}",
+3
+]
+],
+"d pairs that couple to baryon and lepton number at once": [
+6
+],
+"d pairs from W": 7
+},
+{
+"key": "B279384404F5",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"L\": 1, \"e\": 1}",
+"light spectrum kept",
+"L {0: 1, 2: -1, 1: 0}; e {0: 1, 2: -1, 1: 0}",
+3
+]
+],
+"d pairs that couple to baryon and lepton number at once": [
+4
+],
+"d pairs from W": 4
+},
+{
+"key": "2F95BE78E13E",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"Q\": 1}",
+"light spectrum kept",
+"Q {0: 1, 2: -1, 1: 0}",
+3
+]
+],
+"d pairs that couple to baryon and lepton number at once": [
+5
+],
+"d pairs from W": 6
+},
+{
+"key": "3D9BBDB6B447",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"L\": 1, \"e\": 1}",
+"a family or a Higgs doublet pairs in W",
+"L {0: -1, 2: 0, 1: 1}; e {0: -1, 2: 0, 1: 1}",
+16
+],
+[
+"{\"Q\": 1}",
+"light spectrum kept",
+"Q {0: 1, 2: -1, 1: 0}",
+18
+]
+],
+"d pairs that couple to baryon and lepton number at once": [
+5
+],
+"d pairs from W": 6
+},
+{
+"key": "1AC4FB002B50",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"Q\": 1}",
+"light spectrum kept",
+"Q {0: 1, 2: -1, 1: 0}",
+8
+]
+],
+"d pairs that couple to baryon and lepton number at once": [
+5,
+6
+],
+"d pairs from W": 9
+},
+{
+"key": "B33DCE8B5871",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"L\": 1, \"e\": 1}",
+"a family or a Higgs doublet pairs in W",
+"L {0: 0, 2: 1, 1: -1}; e {0: 0, 2: 1, 1: -1}",
+4
+],
+[
+"{\"Q\": 1}",
+"light spectrum kept",
+"Q {0: 1, 2: -1, 1: 0}",
+8
+]
+],
+"d pairs that couple to baryon and lepton number at once": [
+4
+],
+"d pairs from W": 7
+},
+{
+"key": "68A6F7787814",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"L\": 1, \"e\": 1}",
+"a family or a Higgs doublet pairs in W",
+"L {0: 0, 2: 1, 1: -1}; e {0: 0, 2: 1, 1: -1}",
+2
+]
+],
+"d pairs that couple to baryon and lepton number at once": [],
+"d pairs from W": 5
+},
+{
+"key": "774B35277CC6",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"Q\": 1}",
+"light spectrum kept",
+"Q {0: 1, 2: -1, 1: 0}",
+13
+]
+],
+"d pairs that couple to baryon and lepton number at once": [
+5,
+6
+],
+"d pairs from W": 7
+},
+{
+"key": "3992656066ED",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"Q\": 1}",
+"light spectrum kept",
+"Q {0: 1, 2: -1, 1: 0}",
+16
+]
+],
+"d pairs that couple to baryon and lepton number at once": [
+5
+],
+"d pairs from W": 5
+},
+{
+"key": "A2875013B181",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"Q\": 1}",
+"light spectrum kept",
+"Q {0: 1, 2: -1, 1: 0}",
+8
+]
+],
+"d pairs that couple to baryon and lepton number at once": [
+3
+],
+"d pairs from W": 6
+},
+{
+"key": "F290380298E1",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"Q\": 1}",
+"light spectrum kept",
+"Q {0: 1, 2: -1, 1: 0}",
+2
+]
+],
+"d pairs that couple to baryon and lepton number at once": [
+5
+],
+"d pairs from W": 7
+},
+{
+"key": "847A0ABC2637",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"L\": 1, \"e\": 1}",
+"a family or a Higgs doublet pairs in W",
+"L {0: -1, 2: 0, 1: 1}; e {0: -1, 2: 0, 1: 1}",
+2
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"a family or a Higgs doublet pairs in W",
+"L {0: 0, 2: 1, 1: -1}; e {0: 0, 2: 1, 1: -1}",
+34
+]
+],
+"d pairs that couple to baryon and lepton number at once": [],
+"d pairs from W": 5
+},
+{
+"key": "2A7FED02C057",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"L\": 1, \"e\": 1}",
+"a family or a Higgs doublet pairs in W",
+"L {0: -1, 2: 0, 1: 1}; e {0: -1, 2: 0, 1: 1}",
+6
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"a family or a Higgs doublet pairs in W",
+"L {0: 0, 2: 1, 1: -1}; e {0: 0, 2: 1, 1: -1}",
+4
+]
+],
+"d pairs that couple to baryon and lepton number at once": [],
+"d pairs from W": 7
+},
+{
+"key": "551D40AD725A",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"L\": 1, \"e\": 1}",
+"a family or a Higgs doublet pairs in W",
+"L {0: -1, 2: 0, 1: 1}; e {0: -1, 2: 0, 1: 1}",
+3
+]
+],
+"d pairs that couple to baryon and lepton number at once": [],
+"d pairs from W": 8
+},
+{
+"key": "C14C91A0588D",
+"pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [
+[
+"{\"L\": 1, \"e\": 1}",
+"a family or a Higgs doublet pairs in W",
+"L {0: 0, 2: 1, 1: -1}; e {0: 0, 2: 1, 1: -1}",
+31
+]
+],
+"d pairs that couple to baryon and lepton number at once": [],
+"d pairs from W": 5
+}
+]
+}

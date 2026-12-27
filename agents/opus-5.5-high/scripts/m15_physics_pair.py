@@ -102,7 +102,7 @@ def contents(cache, hidden, table):
         fr, to = [i for i, d in enumerate(div) if not d], next(i for i, d in enumerate(div) if d)
         s = pow(r["w"][to], -1, 3)
         co, ec, ty, et = np.array(r["co"]), np.array(r["eaten labels"]).reshape(-1, len(div)), [tuple(t) for t in r["type"]], [tuple(t) for t in r["eaten"]]
-        tab = Counter()
+        tab, five = Counter(), []
         for x in h["kept"]:
             p = json.dumps(x["from K"], sort_keys=True)
             if p not in ok[h["key"]] or not x["mu from K"] or x["D"] != "every charge broken" or x["free"] < len(x["class t"]):
@@ -125,6 +125,7 @@ def contents(cache, hidden, table):
                     n[0] -= 1
                     n[3] += 1
                 net[k] = n
+            dn = [int(v[i] - m * D[3]) % 9 for i in range(len(ty)) if ty[i] == D] + [int(3 - v[i] - m * D[3]) % 9 for i in range(len(ty)) if ty[i] == bar(D)]
             # generic light content by class (units of theta): what W cannot pair, whatever the coefficients
             low = {k: {z // 3 * 2 % 3: n[z] + 3 * (z == 6) + (k == "L") * ((z == 0) - (z == 3)) for z in (0, 3, 6)} for k, n in net.items()}
             good = all(v[1] >= 3 for v in low.values()) and low["L"][0] >= 1 and low["L"][2] <= -1 and not any(n[z] for n in net.values() for z in range(9) if z % 3)
@@ -137,8 +138,10 @@ def contents(cache, hidden, table):
                     v[2] += 1
                 if any(v.values()):
                     extra.append(f"{k} {v}")
+            if good:                                                       # d pairs from W of classes (0, 2) and (2, 0): both ends counted, half of it
+                five.append((sum(z in (0, 3) for z in dn) - 2 * (p.count('"d"') > 0)) // 2)
             tab[p, "light spectrum kept" if good else "a family or a Higgs doublet pairs in W", "; ".join(extra)] += 1
-        rows.append({"key": h["key"], "pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [[*k, n] for k, n in sorted(tab.items())]})
+        rows.append({"key": h["key"], "pattern, verdict, light states beyond the MSSM by class (fields minus partners)": [[*k, n] for k, n in sorted(tab.items())], "d pairs that couple to baryon and lepton number at once": sorted(set(five)), "d pairs from W": sum(t == D for t in ty) - 3 - ('"d"' in "".join(k[0] for k in tab if k[1] == "light spectrum kept"))})
         print(rows[-1], flush=True)
     return rows
 

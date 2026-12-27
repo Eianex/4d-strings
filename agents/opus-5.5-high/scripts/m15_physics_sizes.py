@@ -3,7 +3,7 @@ r"""Sizes at the stored zeros of M15 = 3D9BBDB6B447 of the couplings that let th
 
 W, class 2:   X L d,   X Q Q H_d / M,   Xb u d H_u / M.        K, class 0:   u d d / M,   Q d L / M  (they enter W times m_S / M).
 Size of an entry: the largest product of vevs of the point allowed by the charges, times 2.5^(degree - 3) (m13_point.largest); in K vevs and conjugate vevs may both enter.  A coefficient between 0.5 and 2 and a
-phase are drawn for every entry, then everything is projected on the light states (null vectors of the masses from W) and turned to the basis of the quark masses.  ORDERS OF MAGNITUDE; the values depend on the vevs of a
+phase are drawn for every entry (products above 1, where the series is not under control, are set to 1), then everything is projected on the light states (null vectors of the masses from W) and turned to the basis of the quark masses.  ORDERS OF MAGNITUDE; the values depend on the vevs of a
 zero with drawn coefficients.  That the couplings are allowed does not.
 Amplitudes, GeV^-2, with m = m_S for the scalar of X:  A1 = (X L d) (X Q Q H_d)* v_d / (M m^2),  A2 = (X L d) (Xb u d H_u) v_u / (M m^2) (needs the mixing of X and Xb, of size m^2).
 Rate: m_p / 32 pi (1 - m_K^2 / m_p^2)^2 (W0 A)^2 with W0 = 0.1 GeV^2.  M = 5.27e17 GeV sqrt(4 pi / x), x the common 1/alpha of the point.
@@ -23,7 +23,6 @@ from scipy.optimize import Bounds, LinearConstraint, milp
 DATA = Path(__file__).resolve().parents[1] / "data"
 PAIR = {"u": "ub", "d": "db", "L": "H", "H": "L", "Q": "Qb"}
 YEAR, HBAR = 3.156e7, 6.582e-25
-LIMIT = {"K": 5.9e33, "pi": 3.9e32}                                           # p -> nu K+, nu pi+, years
 
 
 def kahler(m, on, logs, f, most=40):
@@ -40,6 +39,13 @@ def kahler(m, on, logs, f, most=40):
     return None if s.x is None else (-s.fun, int(round(s.x[: 2 * n].sum())))
 
 
+def points():
+    """Every stored zero of M15 followed to degree 12: (name, vevs on, logarithms of the vevs, 1/alpha of the string x, m_S in GeV)."""
+    z, t = (json.load(open(DATA / f"relations3_{k}.json")) for k in ("zero3d", "tune3d"))
+    out = [(f"zero {i + 1}", z["on"], np.array(d["then"][-1]["vevs"])[:, 0], x, 3e3) for i, (d, x) in enumerate(zip(z["draws"], (1.35, 1.4, 4.3), strict=True))]     # x: relations3_point.py at 3 TeV
+    return out + [(f"moved to the forces {i + 1}", t["on"], np.array(d["vevs"])[:, 0], d["forces"][1], d["m_S"]) for i, d in enumerate(t["points"])]
+
+
 class Point:
     def __init__(self, labels, on, logs):
         self.m = m = Model(labels)
@@ -49,7 +55,7 @@ class Point:
         for j, t in enumerate(m.type):
             self.st.setdefault(t, {}).setdefault(reduce(b, m.x[j].tolist()), []).append(j)
         q = max(self.st["Q"].values(), key=len)
-        self.g = {"Q": q, "X": next(v for v in self.st["Q"].values() if len(v) == 1), "Xb": next(iter(self.st["Qb"].values())), "u": next(iter(self.st["u"].values()))}
+        self.g = {"Q": q, "X": next(v for v in self.st["Q"].values() if len(v) == 1), "Xb": next(iter(self.st["Qb"].values())), "u": next(iter(self.st["u"].values())), "e": max(self.st["e"].values(), key=len)}
         ok = lambda t, z: next(v for v in self.st[t].values() if inside(b, m.t - z - m.x[v[0]]))  # noqa: E731
         self.g["Hu"] = ok("H", m.x[q[0]] + m.x[self.g["u"][0]])
         self.g["Hd"] = next(v for v in self.st["L"].values() if inside(b, m.x[v[0]] + m.x[self.g["Hu"][0]]))
@@ -69,7 +75,7 @@ class Point:
         for ix in itertools.product(*(range(len(s)) for s in sh)):
             v = self.size([s[i] for s, i in zip(sh, ix, strict=True)], kah)
             if v:
-                out[ix] = np.exp(v[0]) * rng.uniform(0.5, 2) * np.exp(2j * np.pi * rng.random())
+                out[ix] = min(np.exp(v[0]), 1.0) * rng.uniform(0.5, 2) * np.exp(2j * np.pi * rng.random())
         return out
 
     def light(self, k, rng):
@@ -120,14 +126,12 @@ def one(p, seed, x, ms=3e3):
 
 
 def main(labels, out, draws):
-    res = {"key": "3D9BBDB6B447", "m_S": 3e3, "points": []}
-    z = json.load(open(DATA / "relations3_zero3d.json"))
-    pts = [(f"zero, draw {i + 1}", z["on"], np.array(d["then"][-1]["vevs"])[:, 0]) for i, d in enumerate(z["draws"])]
-    for name, on, logs in pts:
+    res = {"key": "3D9BBDB6B447", "points": []}
+    for name, on, logs, x, ms in points():
         p = Point(labels, on, logs)
-        rows = [one(p, s, 1.7) for s in range(int(draws))]
+        rows = [one(p, s, x, ms) for s in range(int(draws))]
         al = [p.size([p.g["X"][0], i, j]) for i in p.g["L"] for j in p.g["d"]]
-        o = {"point": name, "degree of X L d, least": min(v[1] + 1 for v in al if v), "rows": rows}
+        o = {"point": name, "x": x, "m_S": ms, "degree of X L d, least": min(v[1] + 1 for v in al if v), "rows": rows}
         for k in rows[0]:
             v = np.array([np.atleast_1d(r[k]) for r in rows], float)
             o[k] = {"median": [float(f"{x:.1e}") for x in np.median(v, 0)], "least": v.min(0).tolist(), "most": v.max(0).tolist()}

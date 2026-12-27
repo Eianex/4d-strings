@@ -36152,3 +36152,27 @@ date = "2026-12-27"
 depends_on = ["R2399", "R2400"]
 assumptions = ["First picture, lattice vectors in units of 1/432 and cocycle table of the existing vertex engine. Exact signs are local, not bounds on the full integral."]
 evidence = ["tests/test_astra_source_orbit.py::test_complete_orbit_signs", "tests/test_astra_source_orbit.py::test_gaussian_signs", "tests/test_astra_source_orbit.py::test_integrated_edge_signs", "agents/astra/scripts/source_kernel.py", "notes/astra-source-exact.md"]
+
+[[result]]
+id = "R2403"
+title = "Independent integer identities reproduce the five superpotential exclusions of R8284 without division in the charge group"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8284"]
+assumptions = ["One universal axion, standard levels and allowed combined flux, three universal families with Yukawa and Weinberg terms, one Higgs pair, extra pairs massive from W, nontrivial W order supported on 2 and 3."]
+evidence = ["tests/test_astra_proton_classes.py::test_flux_normalisation", "tests/test_astra_proton_classes.py::test_universal_anomaly_and_operator_identities", "notes/astra-proton-classes.md"]
+
+[[result]]
+id = "R2404"
+title = "For cyclic charges with W of order three and k=l=1 mod 3, five W vetoes fix QQQL=2t. Both nonholomorphic K contacts are neutral and a two-torsion choice distinguishes the cubic operators."
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R2403"]
+assumptions = ["Same universal matter and flux conventions but with K bilinears, neutral Higgs pair and W class of order three. Selection rules only. No vacuum, contact coefficient or lifetime inferred."]
+evidence = ["tests/test_astra_proton_classes.py::test_k_mass_units", "tests/test_astra_proton_classes.py::test_cyclic_lifts_and_contacts", "notes/astra-proton-classes.md"]

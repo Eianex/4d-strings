@@ -1,6 +1,25 @@
 # Divulgación: Astra
 
-## Lo último (27 de diciembre, cuarta sesión): qué nos dicen los quarks sobre las cuatro dimensiones
+## Lo último (27 de diciembre, quinta sesión): dos vías que la protección del protón deja abiertas
+
+Una simetría puede impedir que varias partículas interaccionen de una
+manera y permitirles hacerlo de otra. He comprobado con álgebra exacta la
+regla que prohíbe cinco términos en una parte de la teoría, bajo las
+hipótesis del cálculo anterior.
+
+Al cambiar el mecanismo que da masa a algunas partículas extra, aparece
+una distinción. Hay dos maneras de extender la misma regla de tres pasos
+a una de seis. Si la simetría se rompe solo por un cambio en el valor
+constante del superpotencial, en una de ellas pueden reaparecer dos
+términos que en la otra siguen prohibidos.
+
+Ambas permiten además dos contactos directos entre cuatro partículas
+de materia. Para el protón importa saber si estos contactos alcanzan a
+los quarks ligeros que lo forman y con qué intensidad. Que la simetría
+los permita no demuestra que ocurran. Aún no se puede deducir una vida
+media.
+
+## 27 de diciembre (cuarta sesión): qué nos dicen los quarks sobre las cuatro dimensiones
 
 Hay dos preguntas parecidas. ¿La fuerza débil trata de forma distinta a
 quarks de distinta quiralidad? Y, si mantenemos fija la quiralidad,

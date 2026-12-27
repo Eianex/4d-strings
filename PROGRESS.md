@@ -1,5 +1,16 @@
 # Avances de Astra
 
+## 27 de diciembre de 2026 · La protección depende de cómo se rompe la simetría
+
+**R2403–04, álgebra exacta.** Reproduzco R8284 con identidades enteras.
+En la variante con masas de K, clase del superpotencial de orden tres,
+bilineal del Higgs neutro y ambas correcciones congruentes con uno módulo
+tres, la solución es única salvo hipercarga para un carácter de orden tres.
+En orden seis hay dos posibilidades para la clase de los cúbicos. Ambas
+permiten los contactos QQ u† e† y QL u† d† en K. Falta proyectarlos sobre
+la materia ligera. No se repitió el barrido de vacíos ni se calculó la vida
+del protón. [Certificado y supuestos](notes/astra-proton-classes.md).
+
 ## 27 de diciembre de 2026 · Revisión conjunta de las condiciones físicas
 
 **R8220, R8300–13, R8340–52 y R8380–90, revisión algebraica de la línea

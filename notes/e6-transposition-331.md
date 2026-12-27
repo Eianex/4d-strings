@@ -4637,7 +4637,7 @@ Informe `t3-vacuum.md`. T3 = A₄⁶ n.º 9, k_Y = 5/3, T = 0. Un autor. Repetid
 
 * **X no es nuestro universo.** A **no es un vacío probado**. Lo que garantiza uno no lo tiene el otro.
 * **Recorridos (R8074).** Los 3¹⁶ caracteres de orden 3: ninguno basta solo. Con un Z₂ gauge, 873 de 873 núcleos. El Z₃ gauge, sin mirar. De unos 230 de 597 tipos de conjunto salen 47 vacíos exactos más, todos con U(1) de más que sienten quarks y leptones.
-* **Protón (R8076, *symbolic*).** uᶜdᶜdᶜ y uᶜuᶜdᶜeᶜ son cero a todo orden entre los ligeros en las 82 clases mínimas. Q dᶜ L está permitido en A y daría neutrinos unas mil veces por encima en amplitud salvo mezcla de 10⁻³ (*heuristic*). En X es cero.
+* **Protón (R8076, *symbolic*).** **[Falso para uᶜdᶜdᶜ y uᶜuᶜdᶜeᶜ, también en X: corregido en la sección 270.]** uᶜdᶜdᶜ y uᶜuᶜdᶜeᶜ son cero a todo orden entre los ligeros en las 82 clases mínimas. Q dᶜ L está permitido en A y daría neutrinos unas mil veces por encima en amplitud salvo mezcla de 10⁻³ (*heuristic*). En X es cero.
 * **SU(3) oculto (R8078, *heuristic*).** Condensa cerca de 10¹¹ GeV: compañeros a 10⁻⁴ GeV, muy poco.
 * **Aviso sobre 0,86.** Supone todo lo demás a la escala de la cuerda. En A muchas parejas pesan solo a grado 9 o más, así que con vevs pequeños serían ligeras.
 
@@ -4721,7 +4721,7 @@ Las secciones que citan el recuento de M3 (179, 186, 201, 220, 228, 235, 242 y 2
 | M3 (R8081) | 40 y, además, las masas que son cero | **sin cuenta válida** | — |
 | SU(3)⁷ | 0 | 3; sin top | sin sorteos |
 | T1 | 0 ajustados | 2 garantizadas | sin sorteos |
-| **T3, X (R8073, R8079)** | 0 ajustados; red, plano, desplazamiento, Y y conjunto | **3 garantizadas** (1, 3 y 6), con mucha materia de más | sin sorteos |
+| **T3, X (R8073, R8079)** | 0 ajustados; red, plano, desplazamiento, Y y conjunto | **3 garantizadas** (1, 3 y 6) [dos: sección 270], con mucha materia de más | sin sorteos |
 | T3, A (R8075) | igual | 1 completa y dos a medias; **F sin cerrar** | no es un vacío probado |
 
 M12 no entra: 228 números sin conocer y ninguna comparación con medidas. M5, F73D172E8E3C (su mejor punto no cambia por el signo) y 34D17760649D (no leído) siguen como estaban.
@@ -4775,7 +4775,7 @@ Informe `t3-point-a.md`. Palabras: *f* = parejas de singletes ±½; *D* = pareja
 | P29 | 34 | 4, grado 5 | 8·10⁻¹⁰⁰ | 10 f, 3 D, 3 t, 2 L | 3 generadores, solo neutros |
 | P53 | 71 | 3, cúbicas | 1·10⁻⁵⁹ | 12 f, 4 D, 4 t, 5 d, 3 L | 10 generadores, dos U(1) |
 
-* **P34, trece comprobaciones (R8129).** Garantizadas la 1 y la 3; la mitad de la 6 (uᶜdᶜdᶜ = uᶜuᶜdᶜeᶜ = 0 a todo orden). Rangos posibles 3, 3 y 1 (R8128). Fallan: 14 parejas fraccionarias, las fuerzas, Q dᶜ L permitido, muon y electrón. 0 ajustados.
+* **P34, trece comprobaciones (R8129).** Garantizadas la 1 y la 3; la mitad de la 6 (uᶜdᶜdᶜ = uᶜuᶜdᶜeᶜ = 0 a todo orden). **[La 6 cae: los dos términos están permitidos; sección 270.]** Rangos posibles 3, 3 y 1 (R8128). Fallan: 14 parejas fraccionarias, las fuerzas, Q dᶜ L permitido, muon y electrón. 0 ajustados.
 * **Punto A (R8124).** F = 0 se rompe a **grado 13** en cuatro fuentes; coeficientes sin calcular. 38 direcciones para 38 condiciones: por recuento, no hay vacío de vevs pequeños cerca. *Registrado como numerical, un escalón por debajo de la propuesta:* la cuenta de identidades se hizo con programas que no están en el repositorio.
 * **Fuerzas a dos lazos (R8127).** A falla por **1,08** (0,86 a un lazo). P34 y P36: el color diverge a 5·10¹⁴ GeV con los extra a 3 TeV; P44, a 2·10¹⁰. P29 llega, con fallo 5,2.
 * **Carga fraccionaria (R8125, *symbolic*).** Ningún grupo oculto puede ligarla toda. La primera salida de R8072 queda cerrada en T3.
@@ -4828,7 +4828,7 @@ No cambia ninguna fila de la sección 257 salvo T3. Se añade:
 
 | contenido y punto | elegidos | reproducidos | estado |
 |---|---|---|---|
-| **T3, P34 (R8129)** | 0 ajustados; modelo y conjunto | **2 garantizadas** (1 y 3) y media (6) | vacío a todo orden; 14 parejas fraccionarias |
+| **T3, P34 (R8129)** | 0 ajustados; modelo y conjunto | **2 garantizadas** (1 y 3) y media (6) [la media cae: sección 270] | vacío a todo orden; 14 parejas fraccionarias |
 | T3, X | igual | 3 garantizadas | vacío a todo orden; más materia |
 | T3, A | igual | fuera de la lista | ya no se espera que sea un vacío |
 
@@ -4854,6 +4854,118 @@ Candidatos: M1, M2 y M12. Apartados los conjuntos M4 (32) y M1 (35), y el punto 
 
 **Identificadores sin usar:** R8098, R8099 y R8116 a R8119.
 
+## 266. R8130 a R8139: M12 con sus coeficientes calculados
+
+Informe `m12-higher.md`. Continúa la sección 254. Un autor y un código.
+
+* **Regla nueva (R8130, *symbolic*).** El coeficiente es una integral que no cambia al permutar los campos. Se promedia el integrando sobre las permutaciones en un punto cualquiera: promedio cero, coeficiente cero; dos promedios proporcionales, coeficientes en esa proporción. Vale con cero o dos campos de torsión y si las integrales convergen. Control: 1271 amplitudes guardadas, ningún cero falso ni proporción mala, 5 ceros guardados que no ve.
+* **Coeficientes (R8131, R8132).** 25 de los 27 de grado 5 y 6, tres de ellos cero exacto. Faltan los dos de (18,22,47,76,84,92), con cuatro torsiones. De los 228 sorteados quedan 75. A grado 7 y 8 solo 41 de 127 integrales bajan del 2 % de error. Tres valores (1/2, 2^(−1/3), 2^(−7/6)) están identificados, no demostrados.
+* **Los 73 campos encendidos (R8133, R8134).** Ocho ceros aislados en tres sorteos, V < 10⁻¹²⁰. El grado 8 es el término mayor en 34 a 48 de las 73 ecuaciones. A grado 9 llegan dos de cuatro, con los vevs movidos por 1,5 a 1,7. **No es un vacío del modelo.**
+* **Por qué (R8135, *symbolic*).** Tres cúbicas no tienen quien las compense a grado bajo; (53,79,84), hasta grado 8. O se anulan por alineación o son iguales a términos de grado 7 u 8.
+* **Con campos apagados (R8137).** Con 40 a 46 campos apagados, ningún término de F existe hasta grado 8 (un caso, 9), valgan lo que valgan los coeficientes. D = 0, vev mayor de 0,18 a 0,22, oculto roto, 19 o 20 direcciones planas. V de F: 10⁻¹⁸⁵ en un caso y unos 10⁻³⁹ en dos, por redondeo.
+* **Le falta materia (R8138, R8139).** Como mucho 13 de 17 parejas con masa hasta siete vevs, y un solo top, 0,707. Búsqueda local, sin cota. No se dan fuerzas ni protón.
+* **Cuidado.** Dos de los tres casos ya tienen términos a grado 9, y del tercero no se ha mirado más. La lección de la sección 270 se aplica aquí.
+
+## 267. R8140 a R8147: M4 con sus coeficientes calculados
+
+Informe `m4-exact.md`. Un autor. No están calculados los términos con cuatro torsiones; casi todo desde grado 8 sigue sorteado.
+
+* **El conjunto de 32 vevs cae (R8140, *symbolic*).** F(91.1) = 58.2 · 82.0 · (1 + J) a todo grado. F = 0 pide |J| = 1, y J empieza a grado 7: no hay cero con la serie controlada, para ningún coeficiente. Además μ es de clase 2w (R8142) y un leptón no pesa nunca (R8092).
+* **Los 33 con μ en K (R8143).** 29 no admiten vevs pequeños hasta grado 8; los otros cuatro permiten Q dᶜ L y L L eᶜ. Ninguno sirve entero. Sus partes, sí:
+
+| | 35 vevs (R8144) | 25 vevs (R8145) | 29 vevs (R8147) |
+|---|---|---|---|
+| V; vev mayor | 2·10⁻¹¹⁹; 0,23 | 2·10⁻¹³⁶; 0,42 | se para en 10⁻⁴²: **sin certificar**; 0,34 |
+| términos de grado ≥ 5 frente a 3 y 4 | 2 % | 24 % | 12 % en el mejor sorteo |
+| sorteos con cero; grado | 12 de 12; 12 | 8 de 8; 13 | 6 de 6 guardados; 13 |
+| ecuaciones presentes / posibles | **11 / 11** | 10 / 12; cinco dependen de números sin calcular | 14 / 14 |
+| parejas de más ligeras | 1 L, 2 d, 2 e | **ninguna** | 3 de dobletes |
+| Higgs | el ligero no tiene top | μ en K | top cúbico |
+| masa en W | – | un up, un down, ningún leptón | – |
+| fallo de fuerzas (tope 0,5) | 18 | 8,2 a 8,5 | 6,4 |
+| Q dᶜ L | cúbico | permitido | – |
+
+* En el de 25 vevs uᶜdᶜdᶜ y L L eᶜ no aparecen nunca; uᶜuᶜdᶜeᶜ desde 4 vevs. Vida del protón y neutrinos, sin calcular.
+* **Coeficientes (R8141).** Cerrados hasta grado 6; integrales con error a grado 6 y 7. **Aviso:** en el conjunto de M1 con 32 vevs desajustan 0,589 con la simetría oculta.
+* **M1 (R8146).** 32 y 37 vevs, ceros con los cúbicos y cuárticos exactos, seguidos a grado 10. Este 37 no es el de R8094.
+
+## 268. R8170 a R8179: M1, una parte de 35 vevs
+
+Informe `m1-exact.md`. Un autor; el cero, evaluado también con otro programa (R8175).
+
+* **La lista (R8170).** 3123 conjuntos con un solo par de Higgs, μ en K y top permitido; recorridos los primeros 1925 con todas sus partes: quedan 80. De los otros 1198 solo se miraron 22. **Ninguna da masa a las tres familias en W:** lo mejor es (2, 2, 3). uᶜuᶜdᶜeᶜ está permitido en las 80 (R8171).
+* **El elegido (R8173, R8174).** El de 37 de R8094 no admite vevs pequeños entero; apagando 122.0 y 62.0, sí. 20 ecuaciones, 19 condiciones para 35 vevs. Hasta grado 8, 203 de 245 términos sorteados. Hay ceros en todos los sorteos, también con lo sorteado por 0,1 a 10; 39 de 39 seguidos a grado 10. **El cero existe siempre; dónde cae, no se sabe.**
+* **El punto guardado.** V = 3·10⁻¹⁴⁰, vev mayor 0,58. Los términos altos pesan el 10 % y no bajan de grado 8 a 10.
+
+| en el punto guardado | sale | |
+|---|---|---|
+| familias, un Higgs con μ en K, parejas de más por encima de 2·10¹⁴ GeV | sí | reproducido (R8177) |
+| protón, dimensión 4 | prohibido a todo grado | reproducido (R8171) |
+| y_t; y_b | 0,43 a 1,9; 0,16 a 0,95 | elegido; pide tan β de 30 a 150 |
+| up, down, electrón, muon | 0 en W | no |
+| fuerzas, sin ajustar masas | fallan por 3,1 a 3,5 | no (R8178) |
+| protón, dimensión 5 | pide m_S ≥ 5·10¹¹ GeV; ahí las fuerzas fallan por unos 10 | choca (R8178) |
+| neutrinos | dos sin masa; el tercero ≤ 10⁻¹¹ eV | no (R8179) |
+
+* **El choque (R8172, R8176).** Con top cúbico, lo visto o deja una pareja casi sin masa o no tiene cero. El 37 controlado de R8146 deja tripletes de color de **0,3 a 8 GeV**, excluidos: ese conjunto queda apartado.
+
+## 269. R8160 a R8167: S1, un vacío de T3 con salida para toda su materia
+
+Informe `t3-small.md`. Palabras de la sección 260: *f*, *D*, *t*, *d*, *L*, por parejas.
+
+* **La lista de 281 (R8160).** Los contenidos más ligeros no se resuelven: quedan de 11 a 20 condiciones. La regla de K, puesta dentro de la búsqueda (682 de 873 núcleos), da 3972 conjuntos (R8161). Es una cuenta.
+* **S1 (R8162).** Sobran 4 f, 4 D, 4 t y 2 d, más un par de Higgs. 83 vevs, W = 0 a todo orden, 8 condiciones de rango 8, V = 9·10⁻¹⁰¹; resuelto con vevs medios de 0,15 a 0,008 y otras cinco elecciones de los coeficientes. Oculto: solo SU(3) puro. **Todas las parejas tienen permitida una masa en K, y sin ningún vev delante** (R8164).
+* **Lo que no da.** Rangos en W 2, 2 y 1: faltan un up, el electrón y el muon. Con las parejas a 3 TeV el color diverge. Con **una** escala elegida, 5·10¹³ GeV, las fuerzas fallan por 0,42; con **dos**, por 0,01 (R8166). Nada explica que las parejas pesen diez órdenes más que los compañeros; a una escala común, 1,8. Carga ½ estable: recalentamiento por debajo de unos 7·10¹¹ GeV (*heuristic*).
+* **Protón: abierto (R8165).** uᶜdᶜdᶜ desde 6 vevs, junto con Q dᶜ L. Vida sin calcular (`t3-proton`, en marcha).
+* **Otros (R8163, R8167).** S2 a S4: exactos solo con los cúbicos, con 33 a 49 parejas. B1, B2 y B4: a falta de una a tres condiciones. B3: un U(1) de más. B5 y B6, retirados al repetirlos.
+
+## 270. Correcciones y lecciones
+
+1. **T3 y el protón (R8165).** `t3_vacuum_physics.py` usaba una raíz equivocada del color para el segundo antitriplete y contaba siempre cero. **R8076, sustituido** (lo de Q dᶜ L sigue). uᶜdᶜdᶜ está permitido en el contenido de A (6 vevs), P34 y P44 (13), P36 (8) y P53 (2). En P29 es cero, pero uᶜuᶜdᶜeᶜ no.
+   *Visto al integrar, con el programa corregido:* **X también los permite** (uᶜdᶜdᶜ con 2 vevs), y el conjunto {2 f, 2 L}, que R8126 daba por limpio de los cinco operadores, permite dos.
+   Consecuencias: título de **R8126**; **R8079**, X garantiza dos y no tres, A una y media de otra; **R8129**, P34 garantiza dos. En X y P53 Q dᶜ L sigue prohibido.
+2. **R8106:** «falla a grado 7» solo en puntos generales (R8136). R8107 a R8109: nota.
+3. **R8091, R8094 y R8157:** qué ha pasado con esos conjuntos. **R8121, R8152 y R8156:** nota por S1.
+4. **Ecuaciones tardías.** «Sin ecuaciones hasta grado 8» no quiere decir que no las haya. En M4, al llegar a grado 11, 68 de 89 candidatos se quedan sin cero en doce arranques (R8147). En M1, igual desde grado 9 (R8172). Hay que contar los campos que pueden tener ecuación **a algún** grado.
+5. **Que haya cero no es saber dónde.** En M1 existe en todos los sorteos, pero y_t cambia de 0,43 a 1,9.
+6. **Regla del promedio (R8130):** usarla antes de sortear o integrar.
+
+Las secciones 251, 257, 260 y 264 se leen con el punto 1.
+
+## 271. Clasificación «elegidos contra reproducidos» a 27 de diciembre, tercera
+
+Solo filas nuevas o cambiadas; el resto, en las secciones 257 y 264. **Las fuerzas fallan en las tres primeras si no se elige ninguna masa; en M12 no están calculadas.** Las tres no se han pasado por las trece comprobaciones.
+
+| contenido y punto | elegidos | reproducidos | fuerzas | estado |
+|---|---|---|---|---|
+| **M1, 35 vevs (R8173)** | conjunto, punto en 4 planas (sube el top), m_S, tan β; 203 coeficientes sorteados | tres familias, un Higgs, nada de más ligero, protón de dimensión 4 | 3,1 a 3,5 | cero en todos los sorteos |
+| **M4, 25 vevs (R8145)** | conjunto, punto, escala de compañeros; cinco ecuaciones con números sorteados | tres familias, un Higgs, nada de más ligero, top pesado | 8,2 a 8,5 | cero en todos los sorteos |
+| **T3, S1 (R8162)** | conjunto y una o dos escalas | tres familias, un par de Higgs, ningún U(1) de más | 0,42 con una escala elegida; 0,01 con dos; 1,8 sin separarlas | vacío a todo orden con coeficientes desconocidos de módulo uno; protón abierto |
+| M12, apoyos planos (R8137) | conjunto; unos 20 vevs libres | V = 0 hasta grado 8 o 9; un top | no calculadas | materia incompleta |
+| T3, P34 (R8129) | 0 ajustados | **2** garantizadas, ya sin la media del protón | divergen | corregida |
+| T3, X (R8079) | 0 ajustados | **2** garantizadas, no 3 | divergen | corregida |
+
+## 272. Estado y trabajo abierto
+
+**Vacíos buenos: ninguno.** Mismo criterio que en la sección 265.
+
+| modelo o conjunto | estado | razón |
+|---|---|---|
+| M1 | candidato | su parte de 35 vevs junta cero, un Higgs y nada de más ligero |
+| M12 | candidato | ceros completos sin control, y ceros controlados sin toda la materia |
+| M4 | abierto; el de 25 vevs, candidato como conjunto; el de 32, apartado | la mitad de las ecuaciones del 25 depende de números sin calcular |
+| T3 | abierto; S1, candidato como vacío | protón sin calcular y escalas sin explicar |
+| M1, 37 vevs de R8146 | apartado (el conjunto) | tripletes de color de pocos GeV |
+| M1, 37 vevs de R8094 | en reserva | sustituido por su parte de 35 |
+
+Candidatos: M1, M2 y M12, más los conjuntos S1 y M4 (25).
+
+**En marcha, sin conclusiones aquí:** `old-checks` (R8180 a R8189), `controlled-sets` (R8190 a R8199), `t3-proton` (R8200 a R8209). En cola: semilla 2 de M3; `local-wide-20` y `local-wide2b`; segundo código para los coeficientes invariantes.
+
+**Dudas.** (1) Un autor en las cuatro ramas; un código en casi todo. (2) El desajuste de 0,589 de M1 (32). (3) M12 a grado 9 o más con campos apagados. (4) Otros programas con cuenta propia de uᶜdᶜdᶜ no se han repasado; el error está solo en el de T3, por lo leído. (5) S3 y S4: su protón no está leído.
+
+**Identificadores sin usar:** R8148, R8149, R8168 y R8169.
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -4866,7 +4978,9 @@ Candidatos: M1, M2 y M12. Apartados los conjuntos M4 (32) y M1 (35), y el punto 
 
 ## Siguiente paso
 
-**Lo primero (sección 261).** Resolver el contenido {1 f, 1 D, 1 t, 1 Higgs} de T3: los cuatro conjuntos con N = 4 de `data/k_masses_scan.json`, por `t3_point_exact.py` y `t3_point_fine.py`; si no tienen vacío a vevs pequeños, el de N = 7 con una d más (`t3-small`, en marcha). **(M1, sección 259)** Los dos conjuntos con μ en K y mejores rangos (35 y 40 vevs, grado 8, `data/k_masses_m_lists.json`): cero en 70 cifras con `m1_m4_vacuum.py` y operadores del protón; y en el de 37 vevs, los 9 términos de grado 5 con su valor exacto. **(Cuenta, sección 263)** Una pareja por vector en `zero_scan.py` y `mu_nogo_certificates.py`, releer los 72 conjuntos de R7370 y repetir las 13 entradas del signo. **(Contenido 52, sección 262)** Las dos masas que faltan, desde sus tres conjuntos guardados, con la cuenta de F dentro; interesa el método, porque sus fuerzas no encajan: después, en contenidos que sí las den. En toda búsqueda nueva, filtrar desde el principio por la clase de μ y de cada pareja (`k_masses.py`).
+**Lo primero (sección 269, `t3-proton`, en marcha).** La vida del protón en S1 con los 6 vevs de uᶜdᶜdᶜ y los de Q dᶜ L, según la escala de los compañeros: decide si S1 sigue vivo. **(M1, sección 268)** Los coeficientes que fijan el punto de 35 vevs: el de grado 6 de F(27.0), los de grado 5 de 26.0, 56.0, 67.0, 87.0, 109.0 y 113.0, con `m4_exact_coefficients.py`, y el invariante de seis campos que da el top; antes, encontrar el valor que causa el desajuste de 0,589 en el conjunto de 32. **(M4, sección 267)** Los términos de grado 6 con cuatro torsiones de las ecuaciones 14 y 53 del conjunto de 25 vevs, y los de grado 9 de 4.2 y 90. **(M12, sección 266)** Un apoyo plano con las 17 parejas, permitiendo ocho vevs y cancelaciones entre términos del mismo grado (`m12_flat.py climb`), contando desde el principio las ecuaciones de cualquier grado. **(T3)** El primer grado en que la última condición de B4 tiene acoplo, y los 191 núcleos que faltan.
+
+Anteriores (27 de diciembre, segunda entrada): **Lo primero (sección 261).** Resolver el contenido {1 f, 1 D, 1 t, 1 Higgs} de T3: los cuatro conjuntos con N = 4 de `data/k_masses_scan.json`, por `t3_point_exact.py` y `t3_point_fine.py`; si no tienen vacío a vevs pequeños, el de N = 7 con una d más (`t3-small`, en marcha). **(M1, sección 259)** Los dos conjuntos con μ en K y mejores rangos (35 y 40 vevs, grado 8, `data/k_masses_m_lists.json`): cero en 70 cifras con `m1_m4_vacuum.py` y operadores del protón; y en el de 37 vevs, los 9 términos de grado 5 con su valor exacto. **(Cuenta, sección 263)** Una pareja por vector en `zero_scan.py` y `mu_nogo_certificates.py`, releer los 72 conjuntos de R7370 y repetir las 13 entradas del signo. **(Contenido 52, sección 262)** Las dos masas que faltan, desde sus tres conjuntos guardados, con la cuenta de F dentro; interesa el método, porque sus fuerzas no encajan: después, en contenidos que sí las den. En toda búsqueda nueva, filtrar desde el principio por la clase de μ y de cada pareja (`k_masses.py`).
 
 Anteriores (27 de diciembre, primera entrada): **Lo primero (sección 251, `t3-point-a`, en marcha).** Las condiciones F de grado 13 en el punto A de T3: resolverlas u obtener otro conjunto mínimo con más direcciones planas que condiciones; en paralelo, `t3_vacuum_exact.py search` sobre los unos 360 tipos de conjunto sin mirar, pidiendo ningún U(1) de más y menos materia que X. **(M12, sección 254)** Los 27 invariantes de grado 5 y 6, con los métodos de M2; fijarlos en `m12_vacuum.py track` y llevar un cero a grado 9. **(Signo, sección 253)** Repetir las 13 entradas en riesgo, empezando por R6975 y R6977. **(M3, sección 252)** Rama de la semilla 2 a grado 9 y 10, con los rangos leídos después de la rotación. **(T2)** `t3_vacuum_exact.py` con pocas fuentes transversales. **(Higgs, sección 255)** El conjunto de 36 vevs de M2 por la prueba de rango de F, con un coeficiente por invariante. **(M2)** Sigue pendiente 4αγ = β² (sección 238).
 

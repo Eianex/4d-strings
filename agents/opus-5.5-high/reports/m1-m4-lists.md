@@ -1,5 +1,7 @@
 # M4 y M1: listas completas y el mejor conjunto de cada uno
 
+> **Nota del 27 de diciembre de 2026 (integración 25).** El conjunto de M4 con 32 vevs no puede tener un cero con la serie bajo control (R8140). El de M1 con 37 no admite vevs pequeños entero, pero sí una parte de 35 (R8173). Ver `m4-exact.md` y `m1-exact.md`.
+
 Tarea `m1-m4-lists`, `opus-5.5-high` (Opus 5.6), 26 y 27 de diciembre de 2026. IDs propuestos R8090 a R8099 (solo propuestas). Sin PR.
 M1 = 551D40AD725A, M4 = C14C91A0588D. «Vev» = campo neutro encendido. «Pareja extra» = pareja de más, fuera de las tres familias. Vevs y masas en unidades de cuerda.
 

@@ -1,5 +1,7 @@
 # M4 con coeficientes exactos: qué conjuntos de vevs tienen un vacío de verdad
 
+> **Nota de la integración 25 (27 de diciembre de 2026).** El fichero del conjunto de M1 con 32 vevs declara un desajuste de 0,589 entre sus coeficientes calculados de grado 6 y 7 y la simetría oculta: hay que revisarlos antes de usarlos. El conjunto de M1 con 37 vevs conserva una pareja de tripletes de color de 0,3 a 8 GeV y queda apartado (`m1-exact.md`, R8176). Registrado como R8140 a R8147.
+
 Tarea `m4-exact`, `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs propuestos R8140 a R8149 (solo propuestas). Sin PR.
 M4 = C14C91A0588D, M1 = 551D40AD725A. «Vev» = campo neutro encendido, en unidades de cuerda. «Pareja extra» = pareja de más, fuera de las tres familias. g_st = 1,12.
 «Peso alto» = suma de los módulos de los términos de F de grado 5 en adelante, dividida por la de los de grado 3 y 4.

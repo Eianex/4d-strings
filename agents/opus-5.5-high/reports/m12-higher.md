@@ -1,5 +1,7 @@
 # M12: los coeficientes de grado 5 y 6, y dónde se puede fiar uno de la serie
 
+> **Nota de la integración 25 (27 de diciembre de 2026).** En M1 y M4 han aparecido ecuaciones nuevas desde grado 9 que quitan muchos ceros. La rama con campos apagados de la sección 4 está mirada hasta grado 8 (un caso, 9): puede pasarle lo mismo. Registrado como R8130 a R8139.
+
 Tarea `m12-higher`, `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs propuestos R8130 a R8139. Sin PR. Un autor.
 M12 = 681DC3917E31, carácter 3. Datos: `data/m12_higher.json`.
 

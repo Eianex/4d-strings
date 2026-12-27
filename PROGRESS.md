@@ -4,6 +4,68 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 27 de diciembre de 2026 (tercera entrada) · Frente B: los primeros equilibrios que mandan los números verdaderos, y una corrección sobre el protón
+
+**La idea.** Hasta ahora, casi todos nuestros equilibrios en M1, M4 y M12 dependían de números sorteados y de términos largos que pesaban más que los cortos. Hemos calculado muchos de esos números. **Aparecen los primeros equilibrios donde mandan los términos cortos, que sí conocemos.** A cada uno le falta algo: familias con masa, partículas de más que pesen, o las fuerzas. En T3 hay un equilibrio nuevo, S1, donde toda la materia de más podría pesar. **Y hay que corregir algo que dimos por bueno: en T3 el protón no está protegido.** Sigue sin haber ningún vacío que sea nuestro universo.
+
+Los nombres M1 a M12 y T1 a T3 están en las entradas del 26 de diciembre. Cada trabajo es de un autor, casi siempre con un solo programa.
+
+**1. M4, M1 y M12 con los números calculados (R8130 a R8147, R8170 a R8179).** *Ceros con 70 cifras o más, repetidos al integrar. Los términos más largos siguen sorteados, así que no son todavía vacíos del modelo.*
+
+| | M4, 25 campos | M1, 35 campos | M12, unos 30 campos |
+|---|---|---|---|
+| ¿hay equilibrio en todos los sorteos probados? | sí | sí, y aguanta términos de diez campos | sí, sin usar ningún número, hasta términos de ocho |
+| ¿mandan los términos conocidos? | a medias: la mitad de las ecuaciones no | sí en el punto mejor; justo en el guardado | no hace falta |
+| partículas de más ligeras | **ninguna** | **ninguna** | al menos 4 parejas de 17 |
+| familias que pueden pesar (up, down, leptones) | 1, 1 y 0 | 2, 2 y 1 | 1 up claro |
+| Higgs | un par, puede pesar | un par, puede pesar | sin mirar |
+| fuerzas, sin elegir masas (tope 0,5) | fallan por 8 | fallan por 3,1 a 3,5 | sin calcular |
+
+- **Lo que cae.** El conjunto de M4 con 32 campos, el más completo de la entrada anterior, no tiene arreglo: una ecuación obliga a que un término de siete campos sea tan grande como uno de tres. *Demostrado, valgan lo que valgan los números.* De sus 33 conjuntos de repuesto no sirve ninguno entero. Los 25 campos son una parte de otro conjunto.
+- **Un equilibrio muy firme, con mala materia.** M4 con 35 campos: las once ecuaciones posibles ya están y se cumplen en 12 de 12 sorteos. Pero su Higgs ligero no da masa al top.
+- **M1, el choque.** Si el top sale de un término directo, o queda una pareja casi sin masa o no aparece equilibrio. Un conjunto de 37 campos deja partículas con color de 0,3 a 8 GeV, que ya se habrían visto: apartado. Y el protón pide compañeros por encima de 5·10¹¹ GeV, donde las fuerzas fallan por unos 10.
+- **M12 con los 73 campos** sigue teniendo equilibrio, pero sin control: ahora sabemos por qué. Tres términos cortos solo se compensan con términos de siete u ocho campos.
+
+**2. T3: el equilibrio S1 (R8160 a R8167).** *Equilibrio con 60 cifras, vuelto a resolver al integrar. Vale con términos de cualquier longitud; dos de sus ocho ecuaciones usan números que no conocemos, y aguanta seis elecciones distintas.*
+
+- **Lo bueno.** Es el primero de T3 donde **todas** las parejas de más, las de carga fraccionaria incluidas, tienen permitida una masa. Son 14 y un solo par de Higgs. No deja fuerzas de más sobre la materia.
+- **Las fuerzas.** Con esas parejas a 3000 GeV, la fuerza fuerte se dispara. Si las ponemos todas a 5·10¹³ GeV, un número elegido, el fallo es 0,42, por debajo del tope. No sabemos por qué pesarían tanto más que los compañeros. Con todo a la misma escala el fallo es 1,8.
+- **Lo que falta.** Un quark up, el electrón y el muon no tienen masa de la cuerda. Los conjuntos más ligeros de la lista de 281 no se han podido resolver.
+
+**3. Corrección: el protón en T3 (R8165).** *Etiquetas exactas; el programa corregido, ejecutado de nuevo al integrar.*
+
+Dijimos que en T3 las dos vías rápidas que rompen el número de quarks eran cero para siempre. **Es falso.** El programa colocaba mal el color de un quark y contaba siempre cero. Con el color bien puesto, una de esas vías está permitida en A, P34, P36, P44 y P53, y la otra también. Al integrar hemos visto que **en el punto X pasa lo mismo.** En P29 una es cero y la otra no.
+
+Que algo esté permitido no dice cuánto vale. En A, P34, P36, P44 y S1 están a la vez los dos ingredientes que hacen falta para que el protón se desintegre deprisa. **La vida del protón en T3 queda como problema abierto**, y se está calculando para S1.
+
+**4. Una regla para saber qué números son cero (R8130).** *Exacta si las integrales convergen; comprobada en 1271 casos guardados, sin ningún error.*
+
+Cada número de la energía es una integral que no cambia al permutar las partículas. Si al promediar sobre todas las permutaciones sale cero, el número es cero. Y si dos promedios son proporcionales, los números también. Es barata y evita sortear: en M12 los números sin conocer pasan de 228 a 75.
+
+**5. Dos lecciones.**
+
+- **Las ecuaciones que llegan tarde.** Algunas solo aparecen con términos de nueve campos o más. En M4, de 89 candidatos que iban bien hasta ocho campos, 68 se quedan sin equilibrio al llegar a once. A M12 con campos apagados le puede pasar.
+- **Que exista no es saber dónde.** En M1 hay equilibrio con todos los sorteos, pero el sitio cambia, y con él la masa del top.
+
+**6. Clasificación: elegidos contra reproducidos.** Solo filas nuevas o cambiadas. **M1, M4 y S1 no dan las fuerzas si no se elige una masa; en M12 no están calculadas.**
+
+| punto | elegidos | reproducidos | cómo de firme |
+|---|---|---|---|
+| **M1, 35 campos** | los campos, el sitio que sube el top, la masa de los compañeros y otro parámetro del Higgs | tres familias, un Higgs, nada de más ligero, protón a salvo de la vía rápida | equilibrio en todos los sorteos; valores, no |
+| **M4, 25 campos** | los campos, el sitio y la escala de los compañeros | tres familias, un Higgs, nada de más ligero, top pesado | la mitad de las ecuaciones, con números sorteados |
+| **T3, S1** | los campos y una o dos escalas | tres familias, un par de Higgs | equilibrio a toda longitud; protón abierto |
+| M12, con campos apagados | los campos; 20 direcciones libres | equilibrio y un top | materia incompleta |
+| T3, P34 | 0 ajustados | **2 de 13**, sin la media del protón | corregida |
+| T3, X | 0 ajustados | **2 de 13**, no 3 | corregida |
+
+**Estados en el mapa.** M1 y M12 siguen como candidatos. M4 y T3 siguen abiertos, cada uno con un equilibrio candidato: el de 25 campos y S1.
+
+**Qué significa para la meta.** En M1 el equilibrio ya no es el freno principal. Lo son las familias ligeras, los neutrinos y las fuerzas.
+
+**Cómo se sigue.** En marcha, sin conclusiones aquí: la vida del protón en S1, los conjuntos con la serie bajo control y el repaso de resultados antiguos. Después, los pocos números que fijan el punto de M1 y el del top.
+
+*Registro: 36 resultados nuevos (R8130 a R8147, R8160 a R8167, R8170 a R8179), uno sustituido (R8076) y cuatro títulos corregidos. Detalle técnico: secciones 266 a 272 de `notes/e6-transposition-331.md`.*
+
 ## 27 de diciembre de 2026 (segunda entrada) · Frente B: una simetría que escoge los campos, y qué partículas pueden pesar al romper la supersimetría
 
 **La idea.** En vez de buscar equilibrios a ciegas, hemos dejado que una simetría elija qué campos se encienden. En M1 y M4 funciona: con términos mucho más cortos que antes aparecen soluciones sin partículas de más y con el Higgs ligero sin ajustar nada. Después las hemos pasado por una pregunta nueva: qué partículas ganan masa cuando se rompe la supersimetría. **Esa pregunta deja fuera dos de los tres conjuntos buenos y también los equilibrios exactos de T3.** Queda en pie uno de M1. **Sigue sin haber ningún vacío que sea nuestro universo.**
@@ -55,8 +117,8 @@ Pedimos Higgs ligero por simetría, tres familias con masa, nada de más y equil
 
 | punto | elegidos | reproducidos | cómo de firme |
 |---|---|---|---|
-| **T3, P34** | **0** ajustados; modelo y campos | 2 de 13 garantizadas y media | equilibrio exacto; 14 parejas fraccionarias |
-| T3, X | igual | 3 de 13 garantizadas | equilibrio exacto; aún más materia |
+| **T3, P34** | **0** ajustados; modelo y campos | 2 de 13 garantizadas y media *(la media cae: corrección de la tercera entrada)* | equilibrio exacto; 14 parejas fraccionarias |
+| T3, X | igual | 3 de 13 garantizadas *(son 2: tercera entrada)* | equilibrio exacto; aún más materia |
 | T3, A | igual | sale de la lista | ya no se espera que sea equilibrio |
 
 Los conjuntos del punto 1 no entran: llevan números sorteados y no se han comparado con nada medido.
@@ -87,7 +149,7 @@ Los nombres M1 a M12 y T1 a T3 están en las entradas del 26 de diciembre.
 - **El 0,86 sale sin ajustar ningún número.** T1 daba 6,7 y T2 8,6. No es un aprobado. Además supone que el resto de la materia pesa mucho, y en A muchas parejas solo ganan masa con términos de nueve campos o más.
 - **El peligro de A.** A partir de trece campos hay 37 condiciones para 37 direcciones libres. Si no se cumplen, el punto no existe. Se está mirando.
 - **El top** vale la intensidad de la fuerza común por la mezcla del Higgs, exacto, como en T1 y T2. Que solo pese uno de los tres up depende de esa mezcla: es una elección.
-- **El protón.** Las dos vías rápidas de desintegración son cero para siempre entre las partículas ligeras. Pero otro término que sí está permitido en A haría los neutrinos demasiado pesados, salvo una mezcla de una parte en mil. *Esto último es una estimación.*
+- **El protón.** Las dos vías rápidas de desintegración son cero para siempre entre las partículas ligeras. *[Corrección del 27 de diciembre, tercera entrada: es falso, por un error de color en el programa. Las dos están permitidas en A y en X, y el protón de T3 es un problema abierto.]* Pero otro término que sí está permitido en A haría los neutrinos demasiado pesados, salvo una mezcla de una parte en mil. *Esto último es una estimación.*
 - **Una regla exacta, probada en T1, T2 y T3.** Si una simetría de este tipo protege el equilibrio, alguna pareja con carga fraccionaria se queda sin masa. No es mala suerte de cada búsqueda.
 
 **2. Las masas sorteadas, bien hechas (R8080 a R8089).** *Un programa para los rangos; los ceros de M3 tienen además un argumento algebraico.*
@@ -133,7 +195,7 @@ Los nombres M1 a M12 y T1 a T3 están en las entradas del 26 de diciembre.
 | M3, grado 10 | 40 | **sin cuenta válida** | — |
 | SU(3)⁷ | **0** | 3 de 13; sin top | sin sorteos |
 | T1, equilibrio exacto | **0** ajustados | 2 garantizadas; top posible | sin sorteos |
-| **T3, punto X** | **0** ajustados; red, lectura y campos | **3 garantizadas**; top posible; mucha materia de más | sin sorteos |
+| **T3, punto X** | **0** ajustados; red, lectura y campos | **3 garantizadas** *(son 2: tercera entrada)*; top posible; mucha materia de más | sin sorteos |
 | T3, punto A | igual | 1 garantizada y dos a medias | **no es un equilibrio probado** |
 
 M12 no entra: con 228 números sin conocer no se puede comparar con nada medido.

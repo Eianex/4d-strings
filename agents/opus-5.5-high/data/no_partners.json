@@ -1,0 +1,1744 @@
+{
+"note": "Forces, proton and Higgs without superpartners, for strings (task no-partners).\n\nOne loop.  A field R (6Y = y) and its conjugate move the two combinations of 1/alpha that do not see the string coupling (levels 2, 2, 10/3) by the integers (k, l) of R8446 times N ln(M_s/m) / 6, with\n    N = 4 for a pair of fermions (or one real fermion multiplet), N = 1 for one complex scalar (or one real scalar multiplet), N = -21 for a heavy vector with the scalar it has eaten; N = 6 is the supersymmetric pair of triangle.py.\nSo the six inequalities of R8660 keep their integers: only the targets T1, T2 change (no superpartners) and each logarithm carries the weight N / 6.\ntargets     T1, T2, one and two loops (Standard Model only)\npolygon     six sums with the new targets and what the contents without weak-colour multiplets lack\nintegers    contents with one common mass: K = sum N k, Lam = sum N l; K ln = 6 T1, Lam ln = 6 T2; the mass and alpha_3 that follow\ncontrol     Giudice and Romanino hep-ph/0406088, table 1 (A = l, B = k + l in units of a fermion pair) and Barger, Jiang, Langacker and Li hep-ph/0503226, table 1\nlevels      k_Y that all-integral electric charges allow (Schellekens' condition as in hep-th/9602045: k_3/3 + k_2/4 + k_Y/4 integer) against the k_Y/k_2 of the Standard Model alone\nmodels      stored spectra (data/no_partners_contents.json): least miss with fermions only, with scalars, largest possible mass of the lightest extra field\nproton      which scalars and which vectors couple to two Standard Model fermions with two different baryon numbers; whether light extra fermions leave baryon number; masses that the lifetime asks for\nhiggs       quartic of the Standard Model at the string scale against the D term, g_2^2/5 cos^2(2 beta)\nRun: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE   (two minutes); output data/no_partners.json\n",
+"k, l": {
+"Q": [
+"1",
+"1"
+],
+"u": [
+"0",
+"-1"
+],
+"d": [
+"1",
+"-1"
+],
+"L": [
+"-1",
+"1"
+],
+"e": [
+"-1",
+"0"
+],
+"T": [
+"-1",
+"2"
+],
+"O": [
+"4",
+"-3"
+],
+"X": [
+"-3",
+"1"
+],
+"S": [
+"4",
+"-5"
+],
+"S'": [
+"6",
+"-5"
+],
+"E": [
+"-5",
+"4"
+]
+},
+"targets": [
+{
+"x": 8,
+"M_s": 6.6e+17,
+"1/alpha (3, 2, Y), two loops": [
+49.68,
+47.75,
+58.55
+],
+"T one loop": [
+76.9,
+-7.3
+],
+"T two loops": [
+82.3,
+-12.2
+],
+"k_Y/k_2, two loops": 1.226,
+"facets, two loops": {
+"k-l": 94.4,
+"k": 82.3,
+"k+l": 70.1,
+"-l": 12.2,
+"3k+4l": 198.2,
+"2k+l": 152.4
+}
+},
+{
+"x": 16,
+"M_s": 4.67e+17,
+"1/alpha (3, 2, Y), two loops": [
+49.29,
+47.57,
+58.93
+],
+"T one loop": [
+73.0,
+-6.0
+],
+"T two loops": [
+78.4,
+-10.8
+],
+"k_Y/k_2, two loops": 1.239,
+"facets, two loops": {
+"k-l": 89.2,
+"k": 78.4,
+"k+l": 67.6,
+"-l": 10.8,
+"3k+4l": 191.9,
+"2k+l": 145.9
+}
+},
+{
+"x": 20,
+"M_s": 4.18e+17,
+"1/alpha (3, 2, Y), two loops": [
+49.17,
+47.52,
+59.05
+],
+"T one loop": [
+71.7,
+-5.6
+],
+"T two loops": [
+77.1,
+-10.4
+],
+"k_Y/k_2, two loops": 1.243,
+"facets, two loops": {
+"k-l": 87.5,
+"k": 77.1,
+"k+l": 66.8,
+"-l": 10.4,
+"3k+4l": 189.9,
+"2k+l": 143.9
+}
+},
+{
+"x": 23.6,
+"M_s": 3.85e+17,
+"1/alpha (3, 2, Y), two loops": [
+49.08,
+47.48,
+59.14
+],
+"T one loop": [
+70.8,
+-5.2
+],
+"T two loops": [
+76.2,
+-10.0
+],
+"k_Y/k_2, two loops": 1.246,
+"facets, two loops": {
+"k-l": 86.2,
+"k": 76.2,
+"k+l": 66.1,
+"-l": 10.0,
+"3k+4l": 188.4,
+"2k+l": 142.3
+}
+}
+],
+"facets": {
+"k-l": {
+"Q": "0",
+"u": "1",
+"d": "2",
+"L": "-2",
+"e": "-1",
+"T": "-3",
+"O": "7",
+"X": "-4",
+"S": "9",
+"S'": "11",
+"E": "-9"
+},
+"k": {
+"Q": "1",
+"u": "0",
+"d": "1",
+"L": "-1",
+"e": "-1",
+"T": "-1",
+"O": "4",
+"X": "-3",
+"S": "4",
+"S'": "6",
+"E": "-5"
+},
+"k+l": {
+"Q": "2",
+"u": "-1",
+"d": "0",
+"L": "0",
+"e": "-1",
+"T": "1",
+"O": "1",
+"X": "-2",
+"S": "-1",
+"S'": "1",
+"E": "-1"
+},
+"-l": {
+"Q": "-1",
+"u": "1",
+"d": "1",
+"L": "-1",
+"e": "0",
+"T": "-2",
+"O": "3",
+"X": "-1",
+"S": "5",
+"S'": "5",
+"E": "-4"
+},
+"3k+4l": {
+"Q": "7",
+"u": "-4",
+"d": "-1",
+"L": "1",
+"e": "-3",
+"T": "5",
+"O": "0",
+"X": "-5",
+"S": "-8",
+"S'": "-2",
+"E": "1"
+},
+"2k+l": {
+"Q": "3",
+"u": "-1",
+"d": "1",
+"L": "-1",
+"e": "-2",
+"T": "0",
+"O": "5",
+"X": "-5",
+"S": "3",
+"S'": "7",
+"E": "-6"
+}
+},
+"controls": {
+"hep-ph/0406088 (A, B, alpha_3 here, there, M here, there)": [
+[
+-0.5,
+3.25,
+0.1229,
+0.121,
+4.8e+18,
+6.2e+18
+],
+[
+-0.25,
+2.75,
+0.1166,
+0.115,
+4e+17,
+5e+17
+],
+[
+0,
+2.5,
+0.1223,
+0.12,
+1.6e+17,
+2e+17
+],
+[
+0.25,
+2,
+0.1166,
+0.115,
+2e+16,
+2.4e+16
+],
+[
+0.5,
+1.75,
+0.1218,
+0.12,
+9200000000000000.0,
+1.1e+16
+],
+[
+0.75,
+1.25,
+0.1166,
+0.115,
+1600000000000000.0,
+1900000000000000.0
+]
+],
+"hep-ph/0503226 (here, there)": {
+"M_U": [
+9.8e+16,
+1.4e+17
+],
+"k_Y/k_2 there": 1.291,
+"miss for k_Y = 4/3": [
+3.2,
+3.5
+],
+"miss for k_Y = 5/4": [
+3.3,
+3.0
+],
+"miss for k_Y = 32/25": [
+0.8,
+0.6
+],
+"miss for k_Y = 5/3": [
+22.6,
+22.8
+]
+}
+},
+"levels without fractional charges near the Standard Model alone": [
+[
+9,
+"11",
+1.222
+],
+[
+10,
+"38/3",
+1.267
+]
+],
+"integers: fermions, at most five": {
+"tried": 791,
+"with a mass above 1 TeV": 36,
+"third force within 0.4": [
+{
+"fields": "3Q 1u 1O",
+"number": 5,
+"K, Lam": [
+28,
+-4
+],
+"mass": 44000000000.0,
+"x": 15.8,
+"M_s": 4.7e+17,
+"miss in 1/alpha_3": -0.31,
+"lambda(M_s)": -0.0027,
+"D term": 0.0798,
+"g_2^2": 0.399
+},
+{
+"fields": "3Q 1d 1O",
+"number": 5,
+"K, Lam": [
+32,
+-4
+],
+"mass": 450000000000.0,
+"x": 16.9,
+"M_s": 4.5e+17,
+"miss in 1/alpha_3": -0.01,
+"lambda(M_s)": -0.0061,
+"D term": 0.0742,
+"g_2^2": 0.371
+},
+{
+"fields": "1Q 2T 2O",
+"number": 5,
+"K, Lam": [
+28,
+-4
+],
+"mass": 38000000000.0,
+"x": 17.5,
+"M_s": 4.5e+17,
+"miss in 1/alpha_3": -0.35,
+"lambda(M_s)": -0.0053,
+"D term": 0.0718,
+"g_2^2": 0.359
+}
+]
+},
+"integers: fermions and scalars, at most four": {
+"tried": 3059,
+"with a mass above 1 TeV": 40,
+"third force within 0.4": [
+{
+"fields": "2Q 1Q~ 1O",
+"number": 4,
+"K, Lam": [
+25,
+-3
+],
+"mass": 12000000000.0,
+"x": 17.3,
+"M_s": 4.5e+17,
+"miss in 1/alpha_3": 0.07,
+"lambda(M_s)": -0.0042,
+"D term": 0.0728,
+"g_2^2": 0.364
+},
+{
+"fields": "2Q 1L~ 1O",
+"number": 4,
+"K, Lam": [
+23,
+-3
+],
+"mass": 1800000000.0,
+"x": 17.1,
+"M_s": 4.5e+17,
+"miss in 1/alpha_3": -0.14,
+"lambda(M_s)": -0.0025,
+"D term": 0.0735,
+"g_2^2": 0.367
+},
+{
+"fields": "1Q 1Q~ 2O~",
+"number": 4,
+"K, Lam": [
+13,
+-1
+],
+"mass": 14000.0,
+"x": 17.2,
+"M_s": 4.5e+17,
+"miss in 1/alpha_3": 0.29,
+"lambda(M_s)": 0.0153,
+"D term": 0.0729,
+"g_2^2": 0.364
+},
+{
+"fields": "1Q 1L 1T~ 1O",
+"number": 4,
+"K, Lam": [
+15,
+-2
+],
+"mass": 68000.0,
+"x": 16.4,
+"M_s": 4.6e+17,
+"miss in 1/alpha_3": -0.33,
+"lambda(M_s)": 0.0148,
+"D term": 0.0766,
+"g_2^2": 0.383
+},
+{
+"fields": "2Q~ 1T 1O",
+"number": 4,
+"K, Lam": [
+14,
+-2
+],
+"mass": 6900.0,
+"x": 17.5,
+"M_s": 4.5e+17,
+"miss in 1/alpha_3": -0.36,
+"lambda(M_s)": 0.0172,
+"D term": 0.0718,
+"g_2^2": 0.359
+}
+]
+},
+"integers: 610, region": {
+"tried": 7744,
+"with a mass above 1 TeV": 45,
+"third force within 0.4": []
+},
+"integers: 2532, inner point": {
+"tried": 6912,
+"with a mass above 1 TeV": 42,
+"third force within 0.4": []
+},
+"proton": {
+"scalars": {
+"(3, 1, -8)": {
+"B = -2/3, L = 0": [
+"uc uc"
+],
+"B = 1/3, L = 1": [
+"dc ec"
+]
+},
+"(3, 1, -2)": {
+"B = -2/3, L = 0": [
+"q q",
+"uc dc"
+],
+"B = 1/3, L = 1": [
+"q l",
+"uc ec"
+]
+},
+"(3, 3, -2)": {
+"B = -2/3, L = 0": [
+"q q"
+],
+"B = 1/3, L = 1": [
+"q l"
+]
+}
+},
+"vectors": {
+"(3, 2, -5)": {
+"B = -2/3, L = 0": [
+"q+ uc",
+"uc+ q"
+],
+"B = 1/3, L = 1": [
+"q+ ec",
+"dc+ l",
+"l+ dc",
+"ec+ q"
+]
+},
+"(3, 2, 1)": {
+"B = -2/3, L = 0": [
+"q+ dc",
+"dc+ q"
+],
+"B = 1/3, L = 1": [
+"uc+ l",
+"l+ uc"
+]
+}
+},
+"baryon number kept with every extra fermion of the lists light": {
+"QudLeTO": [
+true,
+30
+],
+"and X, E, S, S'": [
+true,
+40
+]
+},
+"M_s": 3.845559592280029e+17,
+"g_2^2": 0.26468513465513005,
+"least scalar mass (GeV) for a product of couplings, limit 2.4e34 years": {
+"0.26468513465513005": 1656105928694250.8,
+"0.01": 321901749040421.7,
+"0.0001": 32190174904042.17
+},
+"least scalar mass, couplings like the masses of s and d": 226445869937.18808,
+"one-loop unit sqrt(g_2^2 M_s^2 / 48 pi^2) (GeV)": 9089789580259010.0,
+"least number of units for couplings g_2": 0.03319468594296049,
+"lifetime (years) with exchange at M_s and coupling g_2": 6.977453920321054e+43
+},
+"higgs": {
+"Standard Model at M_s": {
+"lambda": -0.011702548145899334,
+"g_2^2": 0.2646851347056304,
+"D term": 0.05964683898022202,
+"y_t": 0.3994563505043812
+},
+"one sigma": {
+"mt": -0.0018,
+"a3": 0.0023,
+"mh": 0.0003
+},
+"top mass for lambda(M_s) = 0": 170.79239118190932,
+"with the extra fermions of question 1": {
+"2Q 2d at 5.3e+07 GeV, third force misses by 1.54": {
+"lambda": 0.0026688491399008427,
+"g_2^2": 0.3880501029678846,
+"D term": 0.07761002148716345,
+"y_t": 0.34805197293141293,
+"cos^2 2 beta": 0.0343879448653711,
+"tan beta": 1.2063635032161857,
+"top mass for lambda = 0": 173.06234240146313
+},
+"Q T O at 4.6e+07 GeV, third force misses by 1.46": {
+"lambda": -0.00025375339053030927,
+"g_2^2": 0.36037182799197737,
+"D term": 0.07207436586520254,
+"y_t": 0.3575835929062525,
+"cos^2 2 beta": -0.003520716241956161,
+"tan beta": null,
+"top mass for lambda = 0": 172.55701538603333
+},
+"3Q d O at 4.5e+11 GeV, third force misses by -0.01": {
+"lambda": -0.006050042731701625,
+"g_2^2": 0.37091231307183664,
+"D term": 0.07418246261454922,
+"y_t": 0.3746922702944979,
+"cos^2 2 beta": -0.08155624009326222,
+"tan beta": null,
+"top mass for lambda = 0": 171.620619157611
+},
+"4Q 4d at 4.7e+12 GeV, third force misses by 1.58": {
+"lambda": -0.006608774765256934,
+"g_2^2": 0.3879834934270176,
+"D term": 0.07759669896201954,
+"y_t": 0.3789486933348858,
+"cos^2 2 beta": -0.08516824624835732,
+"tan beta": null,
+"top mass for lambda = 0": 171.53595113906096
+}
+},
+"2Q 2d by mass": {
+"1e4": 0.0331,
+"1e6": 0.0128,
+"1e8": 0.0015,
+"1e10": -0.0051,
+"1e12": -0.0087,
+"1e14": -0.0107
+}
+},
+"models": {
+"610 rational": {
+"K, Lam of the fermions": [
+"-24",
+"24"
+],
+"K, Lam of the scalars": [
+"-9",
+"9"
+],
+"least miss, fermions": [
+0.0,
+0.5
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 40000000000.0,
+"with scalars": 710000000000000.0,
+"d scalars above 1.7e15: least miss, lightest extra at most": [
+[
+0.0,
+0.5
+],
+710000000000000.0
+]
+},
+"610 gauge": {
+"K, Lam of the fermions": [
+"0",
+"0"
+],
+"K, Lam of the scalars": [
+"7",
+"-3"
+],
+"least miss, fermions": [
+0.0,
+0.5
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 12000000.0,
+"with scalars": 4800000000000.0,
+"d scalars above 1.7e15: least miss, lightest extra at most": [
+[
+0.0,
+0.5
+],
+4800000000000.0
+]
+},
+"610 sm": {
+"K, Lam of the fermions": [
+"0",
+"0"
+],
+"K, Lam of the scalars": [
+"7",
+"-3"
+],
+"least miss, fermions": [
+0.0,
+0.5
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 12000000.0,
+"with scalars": 4800000000000.0,
+"d scalars above 1.7e15: least miss, lightest extra at most": [
+[
+0.0,
+0.5
+],
+4800000000000.0
+]
+},
+"2532 rational": {
+"K, Lam of the fermions": [
+"16",
+"8"
+],
+"K, Lam of the scalars": [
+"1",
+"-15"
+],
+"least miss, fermions": [
+0.0,
+0.5
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 49000000000000.0,
+"with scalars": 1200000000000000.0,
+"d scalars above 1.7e15: least miss, lightest extra at most": [
+[
+0.0,
+0.5
+],
+1200000000000000.0
+]
+},
+"2532 inner": {
+"K, Lam of the fermions": [
+"-8",
+"8"
+],
+"K, Lam of the scalars": [
+"1",
+"-3"
+],
+"least miss, fermions": [
+0.0,
+0.5
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 1000000000.0,
+"with scalars": 1000000000000.0,
+"d scalars above 1.7e15: least miss, lightest extra at most": [
+[
+0.0,
+0.5
+],
+1000000000000.0
+]
+},
+"P generic": {
+"K, Lam of the fermions": [
+"-8",
+"0"
+],
+"K, Lam of the scalars": [
+"1",
+"1"
+],
+"least miss, fermions": [
+7.979224133512478,
+19.5
+],
+"least miss, with scalars": [
+0.002252444942822143,
+16.0
+],
+"lightest extra at most, fermions": null,
+"with scalars": 3300.0,
+"d scalars above 1.7e15: least miss, lightest extra at most": [
+[
+0.0022524449428220064,
+16.0
+],
+3300.0
+]
+},
+"P valley": {
+"K, Lam of the fermions": [
+"-8",
+"0"
+],
+"K, Lam of the scalars": [
+"1",
+"1"
+],
+"least miss, fermions": [
+7.979224133512478,
+19.5
+],
+"least miss, with scalars": [
+0.002252444942822143,
+16.0
+],
+"lightest extra at most, fermions": null,
+"with scalars": 3300.0,
+"d scalars above 1.7e15: least miss, lightest extra at most": [
+[
+0.0022524449428220064,
+16.0
+],
+3300.0
+]
+},
+"P2 valley": {
+"K, Lam of the fermions": [
+"0",
+"0"
+],
+"K, Lam of the scalars": [
+"9",
+"-1"
+],
+"least miss, fermions": [
+2.668400404331008,
+17.0
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": null,
+"with scalars": 140000000000.0,
+"d scalars above 1.7e15: least miss, lightest extra at most": [
+[
+0.0,
+2.5
+],
+140000000000.0
+]
+},
+"P3 valley": {
+"K, Lam of the fermions": [
+"-8",
+"0"
+],
+"K, Lam of the scalars": [
+"5",
+"-1"
+],
+"least miss, fermions": [
+7.979224133512478,
+19.5
+],
+"least miss, with scalars": [
+0.0,
+4.0
+],
+"lightest extra at most, fermions": null,
+"with scalars": 370000.0,
+"d scalars above 1.7e15: least miss, lightest extra at most": [
+[
+0.0,
+9.0
+],
+370000.0
+]
+},
+"Z6-I 10": {
+"K, Lam of the fermions": [
+"-48",
+"8"
+],
+"K, Lam of the scalars": [
+"-7",
+"13"
+],
+"least miss, fermions": [
+0.0,
+0.5
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 11000000.0,
+"with scalars": 8800000000.0
+},
+"Z6-I 13": {
+"K, Lam of the fermions": [
+"-80",
+"56"
+],
+"K, Lam of the scalars": [
+"-17",
+"15"
+],
+"least miss, fermions": [
+0.0,
+0.5
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 21000000000.0,
+"with scalars": 25000000000000.0
+},
+"Z6-I 14": {
+"K, Lam of the fermions": [
+"-64",
+"24"
+],
+"K, Lam of the scalars": [
+"1",
+"5"
+],
+"least miss, fermions": [
+0.07608113821416038,
+13.0
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 2500.0,
+"with scalars": 160000000.0
+},
+"Z6-I 16": {
+"K, Lam of the fermions": [
+"-64",
+"24"
+],
+"K, Lam of the scalars": [
+"1",
+"5"
+],
+"least miss, fermions": [
+0.07608113821416038,
+13.0
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 2500.0,
+"with scalars": 160000000.0
+},
+"Z6-I 24": {
+"K, Lam of the fermions": [
+"-80",
+"52"
+],
+"K, Lam of the scalars": [
+"13",
+"-3"
+],
+"least miss, fermions": [
+0.7507227243585919,
+13.5
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": null,
+"with scalars": 8300000000.0
+},
+"Z6-I 25": {
+"K, Lam of the fermions": [
+"-64",
+"40"
+],
+"K, Lam of the scalars": [
+"-9",
+"23"
+],
+"least miss, fermions": [
+0.0,
+0.5
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 2200000000000.0,
+"with scalars": 95000000000000.0
+},
+"Z6-I 39": {
+"K, Lam of the fermions": [
+"-32",
+"8"
+],
+"K, Lam of the scalars": [
+"-23",
+"13"
+],
+"least miss, fermions": [
+0.0,
+0.5
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 11000000.0,
+"with scalars": 140000000000.0
+},
+"Z6-I 41": {
+"K, Lam of the fermions": [
+"-48",
+"40"
+],
+"K, Lam of the scalars": [
+"-9",
+"23"
+],
+"least miss, fermions": [
+0.0,
+0.5
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 2200000000000.0,
+"with scalars": 95000000000000.0
+},
+"Z6-I 46": {
+"K, Lam of the fermions": [
+"-32",
+"8"
+],
+"K, Lam of the scalars": [
+"-15",
+"13"
+],
+"least miss, fermions": [
+0.0,
+0.5
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 11000000.0,
+"with scalars": 140000000000.0
+},
+"Z6-I 47": {
+"K, Lam of the fermions": [
+"-64",
+"36"
+],
+"K, Lam of the scalars": [
+"-3",
+"1"
+],
+"least miss, fermions": [
+0.0,
+5.5
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 11000000.0,
+"with scalars": 140000000000.0
+},
+"Z6-I 50": {
+"K, Lam of the fermions": [
+"-56",
+"0"
+],
+"K, Lam of the scalars": [
+"1",
+"-1"
+],
+"least miss, fermions": [
+7.979224133512478,
+19.5
+],
+"least miss, with scalars": [
+4.000167432835522,
+17.5
+],
+"lightest extra at most, fermions": null,
+"with scalars": null
+},
+"Z6-I 58": {
+"K, Lam of the fermions": [
+"-64",
+"56"
+],
+"K, Lam of the scalars": [
+"-9",
+"15"
+],
+"least miss, fermions": [
+0.0,
+0.5
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 21000000000.0,
+"with scalars": 25000000000000.0
+},
+"Z6-I 60": {
+"K, Lam of the fermions": [
+"-64",
+"24"
+],
+"K, Lam of the scalars": [
+"1",
+"5"
+],
+"least miss, fermions": [
+0.07608113821416038,
+13.0
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 2500.0,
+"with scalars": 160000000.0
+},
+"Z6-I 62": {
+"K, Lam of the fermions": [
+"-48",
+"40"
+],
+"K, Lam of the scalars": [
+"-9",
+"23"
+],
+"least miss, fermions": [
+0.0,
+0.5
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 2200000000000.0,
+"with scalars": 95000000000000.0
+},
+"Z6-I 65": {
+"K, Lam of the fermions": [
+"8",
+"4"
+],
+"K, Lam of the scalars": [
+"-13",
+"19"
+],
+"least miss, fermions": [
+0.0,
+0.5
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 2300000000000.0,
+"with scalars": 65000000000000.0
+},
+"Z6-I 75": {
+"K, Lam of the fermions": [
+"-48",
+"40"
+],
+"K, Lam of the scalars": [
+"-9",
+"23"
+],
+"least miss, fermions": [
+0.0,
+0.5
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 2200000000000.0,
+"with scalars": 95000000000000.0
+},
+"Z6-I 92": {
+"K, Lam of the fermions": [
+"-40",
+"24"
+],
+"K, Lam of the scalars": [
+"-23",
+"5"
+],
+"least miss, fermions": [
+0.0,
+3.5
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 670000000.0,
+"with scalars": 8300000000.0
+},
+"Z6-I 93": {
+"K, Lam of the fermions": [
+"-80",
+"44"
+],
+"K, Lam of the scalars": [
+"7",
+"-9"
+],
+"least miss, fermions": [
+0.07608113821416038,
+13.0
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 2500.0,
+"with scalars": 1400000000.0
+},
+"Z6-I 103": {
+"K, Lam of the fermions": [
+"-56",
+"68"
+],
+"K, Lam of the scalars": [
+"11",
+"-21"
+],
+"least miss, fermions": [
+0.0,
+1.5
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 4300000000.0,
+"with scalars": 2500000000000.0
+},
+"Z6-I 104": {
+"K, Lam of the fermions": [
+"-16",
+"24"
+],
+"K, Lam of the scalars": [
+"-17",
+"5"
+],
+"least miss, fermions": [
+0.0,
+0.5
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 400000000000.0,
+"with scalars": 1000000000000.0
+},
+"Z6-I 108": {
+"K, Lam of the fermions": [
+"-56",
+"40"
+],
+"K, Lam of the scalars": [
+"-3",
+"-3"
+],
+"least miss, fermions": [
+0.0,
+7.0
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 8100000.0,
+"with scalars": 1300000000.0
+},
+"Z6-I 114": {
+"K, Lam of the fermions": [
+"-56",
+"40"
+],
+"K, Lam of the scalars": [
+"-3",
+"-3"
+],
+"least miss, fermions": [
+0.0,
+7.0
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 8100000.0,
+"with scalars": 1300000000.0
+},
+"Z6-I 115": {
+"K, Lam of the fermions": [
+"-56",
+"40"
+],
+"K, Lam of the scalars": [
+"-3",
+"-3"
+],
+"least miss, fermions": [
+0.0,
+7.0
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 8100000.0,
+"with scalars": 1300000000.0
+},
+"Z6-I 116": {
+"K, Lam of the fermions": [
+"-56",
+"24"
+],
+"K, Lam of the scalars": [
+"5",
+"5"
+],
+"least miss, fermions": [
+0.07608113821416038,
+13.0
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 2500.0,
+"with scalars": 8300000000.0
+},
+"Z6-I 119": {
+"K, Lam of the fermions": [
+"-40",
+"-4"
+],
+"K, Lam of the scalars": [
+"-19",
+"9"
+],
+"least miss, fermions": [
+2.6579885976456437,
+17.5
+],
+"least miss, with scalars": [
+0.0,
+16.5
+],
+"lightest extra at most, fermions": null,
+"with scalars": 3500.0
+},
+"Z6-I 143": {
+"K, Lam of the fermions": [
+"-64",
+"56"
+],
+"K, Lam of the scalars": [
+"-9",
+"15"
+],
+"least miss, fermions": [
+0.0,
+0.5
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 21000000000.0,
+"with scalars": 25000000000000.0
+},
+"Z6-I 146": {
+"K, Lam of the fermions": [
+"-88",
+"56"
+],
+"K, Lam of the scalars": [
+"-9",
+"3"
+],
+"least miss, fermions": [
+0.0,
+8.0
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 22000000.0,
+"with scalars": 580000000000.0
+},
+"Z6-I 151": {
+"K, Lam of the fermions": [
+"-56",
+"24"
+],
+"K, Lam of the scalars": [
+"-15",
+"5"
+],
+"least miss, fermions": [
+0.07608113821416058,
+13.0
+],
+"least miss, with scalars": [
+0.0,
+3.0
+],
+"lightest extra at most, fermions": 2500.0,
+"with scalars": 300000.0
+},
+"Z6-I 154": {
+"K, Lam of the fermions": [
+"-48",
+"24"
+],
+"K, Lam of the scalars": [
+"1",
+"5"
+],
+"least miss, fermions": [
+0.07608113821416058,
+13.0
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 2500.0,
+"with scalars": 160000000.0
+},
+"Z6-I 157": {
+"K, Lam of the fermions": [
+"-56",
+"24"
+],
+"K, Lam of the scalars": [
+"-15",
+"5"
+],
+"least miss, fermions": [
+0.07608113821416058,
+13.0
+],
+"least miss, with scalars": [
+0.0,
+3.0
+],
+"lightest extra at most, fermions": 2500.0,
+"with scalars": 300000.0
+},
+"Z6-I 161": {
+"K, Lam of the fermions": [
+"-32",
+"40"
+],
+"K, Lam of the scalars": [
+"3",
+"-3"
+],
+"least miss, fermions": [
+0.0,
+5.0
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 17000000000.0,
+"with scalars": 6200000000000.0
+},
+"Z6-I 164": {
+"K, Lam of the fermions": [
+"-24",
+"0"
+],
+"K, Lam of the scalars": [
+"-15",
+"-1"
+],
+"least miss, fermions": [
+2.6579885976456437,
+17.5
+],
+"least miss, with scalars": [
+1.3158097624557656,
+17.5
+],
+"lightest extra at most, fermions": null,
+"with scalars": null
+},
+"Z6-I 166": {
+"K, Lam of the fermions": [
+"-24",
+"0"
+],
+"K, Lam of the scalars": [
+"-19",
+"-1"
+],
+"least miss, fermions": [
+2.668400404331008,
+17.0
+],
+"least miss, with scalars": [
+1.346214057384776,
+16.0
+],
+"lightest extra at most, fermions": null,
+"with scalars": null
+},
+"Z6-I 169": {
+"K, Lam of the fermions": [
+"-24",
+"20"
+],
+"K, Lam of the scalars": [
+"-5",
+"3"
+],
+"least miss, fermions": [
+0.0,
+12.5
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 14000000.0,
+"with scalars": 270000000000.0
+},
+"Z6-I 170": {
+"K, Lam of the fermions": [
+"-8",
+"12"
+],
+"K, Lam of the scalars": [
+"1",
+"1"
+],
+"least miss, fermions": [
+0.0,
+1.5
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 39000000000.0,
+"with scalars": 3400000000000.0
+},
+"Z6-I 172": {
+"K, Lam of the fermions": [
+"-48",
+"20"
+],
+"K, Lam of the scalars": [
+"-7",
+"5"
+],
+"least miss, fermions": [
+2.7133567098356357,
+15.0
+],
+"least miss, with scalars": [
+0.0,
+2.5
+],
+"lightest extra at most, fermions": null,
+"with scalars": 10000000.0
+},
+"Z6-I 177": {
+"K, Lam of the fermions": [
+"-56",
+"40"
+],
+"K, Lam of the scalars": [
+"-7",
+"-3"
+],
+"least miss, fermions": [
+0.0,
+11.5
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 10000.0,
+"with scalars": 12000000000.0
+},
+"Z6-I 181": {
+"K, Lam of the fermions": [
+"-56",
+"24"
+],
+"K, Lam of the scalars": [
+"-15",
+"5"
+],
+"least miss, fermions": [
+0.07608113821416058,
+13.0
+],
+"least miss, with scalars": [
+0.0,
+3.0
+],
+"lightest extra at most, fermions": 2500.0,
+"with scalars": 300000.0
+},
+"Z6-I 182": {
+"K, Lam of the fermions": [
+"-56",
+"24"
+],
+"K, Lam of the scalars": [
+"-15",
+"5"
+],
+"least miss, fermions": [
+0.07608113821416058,
+13.0
+],
+"least miss, with scalars": [
+0.0,
+3.0
+],
+"lightest extra at most, fermions": 2500.0,
+"with scalars": 300000.0
+},
+"Z6-I 184": {
+"K, Lam of the fermions": [
+"-40",
+"24"
+],
+"K, Lam of the scalars": [
+"-9",
+"5"
+],
+"least miss, fermions": [
+0.0,
+5.0
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 1500000000.0,
+"with scalars": 75000000000.0
+},
+"Z6-I 185": {
+"K, Lam of the fermions": [
+"-56",
+"24"
+],
+"K, Lam of the scalars": [
+"-15",
+"5"
+],
+"least miss, fermions": [
+0.07608113821416058,
+13.0
+],
+"least miss, with scalars": [
+0.0,
+3.0
+],
+"lightest extra at most, fermions": 2500.0,
+"with scalars": 300000.0
+},
+"Z6-I 188": {
+"K, Lam of the fermions": [
+"-40",
+"24"
+],
+"K, Lam of the scalars": [
+"-19",
+"5"
+],
+"least miss, fermions": [
+0.0,
+3.5
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 670000000.0,
+"with scalars": 8300000000.0
+},
+"Z6-I 190": {
+"K, Lam of the fermions": [
+"-56",
+"24"
+],
+"K, Lam of the scalars": [
+"-15",
+"5"
+],
+"least miss, fermions": [
+0.07608113821416058,
+13.0
+],
+"least miss, with scalars": [
+0.0,
+3.0
+],
+"lightest extra at most, fermions": 2500.0,
+"with scalars": 300000.0
+},
+"Z6-I 194": {
+"K, Lam of the fermions": [
+"-40",
+"24"
+],
+"K, Lam of the scalars": [
+"-19",
+"5"
+],
+"least miss, fermions": [
+0.0,
+3.5
+],
+"least miss, with scalars": [
+0.0,
+0.5
+],
+"lightest extra at most, fermions": 670000000.0,
+"with scalars": 8300000000.0
+},
+"Z6-I 197": {
+"K, Lam of the fermions": [
+"-56",
+"24"
+],
+"K, Lam of the scalars": [
+"-15",
+"5"
+],
+"least miss, fermions": [
+0.07608113821416058,
+13.0
+],
+"least miss, with scalars": [
+0.0,
+3.0
+],
+"lightest extra at most, fermions": 2500.0,
+"with scalars": 300000.0
+}
+}
+}

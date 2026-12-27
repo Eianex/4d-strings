@@ -1,0 +1,4020 @@
+"""R6000-R6011: full-spectrum reading of the E6 transposition witness (exact arithmetic on the
+charge table exported from dot's toral resolution, issue #798)."""
+
+import json
+from collections import Counter
+from fractions import Fraction as Fr
+
+import pytest
+
+from strings4d import e6_three_three_one as m
+
+
+@pytest.fixture(scope="module")
+def tables():
+    return m.load()
+
+
+def test_r6000_multiplet_table_accounts_for_every_fermion(tables):
+    assert len(tables) == 8
+    for t in tables.values():
+        assert m.census_ok(t)
+        assert len(m.multiplets(t)) == 1 + 3 + 8 + 27 + 2 + 3 + 2 + 12
+        assert t["theta3_T"] == m.ZERO and not any(any(q) for q in t["theta3_adjoints"])
+
+
+def test_r6000_full_gauge_anomalies_cancel(tables):
+    for t in tables.values():
+        g = m.gauge_anomalies(t)
+        assert g["cubic"] == [0, 0, 0]
+        assert all(v == m.ZERO for v in g["mixed"]) and g["grav"] == m.ZERO
+        assert g["abelian_cubic_nonzero"] == 0
+
+
+def test_r6001_three_families_integer_charges_and_levels(tables):
+    for t in tables.values():
+        assert t["ky_counts"] == {Fr(10, 3): 18, Fr(22, 3): 144}
+        # R2180 level map at k = 2: k_Y in 4N - 14/3
+        assert all((k + Fr(14, 3)) % 4 == 0 for k in t["ky_counts"])
+        assert len(t["witnesses"]) == 18
+        for wit in t["witnesses"]:
+            c, w, y = wit
+            content = m.sm_content(t, wit)
+            assert m.chiral_index(content) == {k: 3 for k in m.ONE_FAMILY}
+            assert m.charges_integral(content)
+            an = m.sm_anomalies(content)
+            assert an.pop("doublets") % 2 == 0 and not any(an.values())
+            assert m.k_y(t, wit) == Fr(10, 3)
+            # the third factor is a pure family symmetry: its antitriplets have Y = 0
+            assert all(m.dot(q, y) == 0 for q in t["antitriplets"][3 - c - w])
+
+
+def test_r6001_canonical_content(tables):
+    t = tables[str(("2/3", "0", "2/3", "2/3", "2/3", "2/3"))]
+    content = m.sm_content(t, t["witnesses"][0])
+    assert dict(content) == {
+        (3, 2, Fr(1, 6)): 6, (-3, 2, Fr(-1, 6)): 3,
+        (3, 1, Fr(-1, 3)): 6, (-3, 1, Fr(1, 3)): 9, (-3, 1, Fr(-2, 3)): 3,
+        (1, 2, Fr(-1, 2)): 8, (1, 2, Fr(1, 2)): 5,
+        (1, 1, Fr(1)): 5, (1, 1, Fr(-1)): 2, (1, 1, Fr(0)): 69,
+        (1, 3, Fr(0)): 2, (8, 1, Fr(0)): 2,
+    }
+
+
+def test_r6002_quartic_texture(tables):
+    for t in tables.values():
+        for c, w, y in t["witnesses"]:
+            f = 3 - c - w
+            tr = m.neutral_triples(t, c, w)
+            bl = m.blocks(tr)
+            assert len(tr) == 18 and len(bl) == 3
+            assert all(m.is_latin_block(tr, b) for b in bl)
+            kinds = sorted(
+                tuple(tuple({m.dot(t["antitriplets"][s][i], y) for i in b[n]})
+                      for n, s in enumerate((c, w, f))) for b in bl)
+            up = ((Fr(-2, 3),), (Fr(2, 3),), (Fr(0),))
+            down = ((Fr(1, 3),), (Fr(-1, 3),), (Fr(0),))
+            assert kinds == sorted([up, down, down])
+
+
+def test_r6002_h_momentum():
+    assert m.h_momentum_ok([m.R_THETA3] + [m.R_THETA1] * 3)       # T.C.W.F, one step in plane 3
+    assert m.h_momentum_ok([m.R_THETA3, m.R_THETA3, m.R_PLANE[2]])  # T (theta^3) with conj T
+    assert not m.h_momentum_ok([m.R_THETA3, m.R_THETA3, m.R_PLANE[1]])
+    assert m.h_momentum_ok([m.R_PLANE[1], m.R_PLANE[2], m.R_PLANE[3]])
+    assert not m.h_momentum_ok([m.R_PLANE[1]] + [m.R_THETA1] * 3)
+
+
+def test_r6003_rank_of_the_texture():
+    assert [m.yukawa_rank(1, k) for k in (1, 2, 3)] == [1, 2, 2]
+    assert m.yukawa_rank(2) == 2 and m.yukawa_rank(3) == 3
+
+
+def test_r6004_lepton_terms(tables):
+    for t in tables.values():
+        for _c, w, y in t["witnesses"][:6]:
+            lep = m.lepton_triples(t, w)
+            assert sorted(len(v) for v in lep.values()) == [1] * 6 + [3]
+            assert len(lep[m.ZERO]) == 3
+            # with the neutral singlet each Y = 2/3 antitriplet (e^c, H_u) enters exactly once
+            plus = [i for tr in lep[m.ZERO] for i in tr
+                    if m.dot(t["antitriplets"][w][i], y) == Fr(2, 3)]
+            assert len(set(plus)) == 3
+            for trs in lep.values():
+                for tr in trs:
+                    ys = sorted(m.dot(t["antitriplets"][w][i], y) for i in tr)
+                    assert ys == [Fr(-1, 3), Fr(-1, 3), Fr(2, 3)]
+
+
+def test_r6005_right_symmetries_do_not_cut_the_texture(tables):
+    d = m.load_symmetry()
+    everything = [(i, j, k) for i in range(9) for j in range(9) for k in range(9)]
+    for key, t in tables.items():
+        lab = m.twisted_labels(t, d["shifts"][key]["h"])
+        for c, w, _ in t["witnesses"][:2]:
+            tr = m.neutral_triples(t, c, w)
+            for b in d["bilinear"].values():
+                assert len(m.triple_phases(b, lab, c, w, tr)) == 1
+            # control: the phases are not trivial on unconstrained triples
+            assert len(m.triple_phases(d["bilinear"]["kappa"], lab, c, w, everything)) == 3
+            assert len(m.triple_phases(d["bilinear"]["rho"], lab, c, w, everything)) == 2
+
+
+def test_r6006_plane3_rotation_is_broken():
+    d = m.load_symmetry()
+    assert d["plane3_rotation_alone_is_automorphism"] is False and d["plane3_partners"] == 2
+    assert not any(any(v["plane3_partner_keeps_shift"]) for v in d["shifts"].values())
+
+
+def _triple_ok(cl, factors, idx, rs):
+    c = [cl[g][i] for g, i in zip(factors, idx, strict=True)]
+    return m.right_momentum_ok(tuple(sorted(x[0] for x in c)), tuple(sorted(x[1] for x in c)),
+                               m.net_steps(rs), len(rs) - 3)
+
+
+def test_r6007_labels_are_the_plane2_classes(tables):
+    sym = m.load_symmetry()
+    for key, t in tables.items():
+        cl = m.right_classes(sym, t, sym["shifts"][key]["h"])
+        for c, w, _ in t["witnesses"]:
+            f = 3 - c - w
+            for i, j, k in m.neutral_triples(t, c, w):
+                x = (cl[c][i], cl[w][j], cl[f][k])
+                assert len({a for a, _ in x}) == 3 and len({d for _, d in x}) == 3
+
+
+def test_r6008_right_momentum_kills_the_quartic_terms(tables):
+    assert all(n == Fr(7, 18) and len(v) == 1 for n, v in m._d4_frame()["theta1"].values())
+    assert all(n == Fr(1, 2) and len(v) == 2 for n, v in m._d4_frame()["theta3"].values())
+    sym = m.load_symmetry()
+    quartic = [m.R_THETA3] + [m.R_THETA1] * 3
+    # D4 alone: three different classes need an even number of plane-3 steps
+    assert m.right_momentum_ok((0, 1, 2), ("0", "s", "v"), (0, 0, 0), 0)
+    assert not m.right_momentum_ok((0, 1, 2), ("0", "s", "v"), (0, 0, 1), 1)
+    for key, t in tables.items():
+        cl = m.right_classes(sym, t, sym["shifts"][key]["h"])
+        for c, w, _ in t["witnesses"][:6]:
+            f = 3 - c - w
+            for tr in m.neutral_triples(t, c, w):
+                assert not _triple_ok(cl, (c, w, f), tr, quartic)
+                # one more neutral field of plane 3 (modulus or adjoint) brings the term back
+                assert _triple_ok(cl, (c, w, f), tr, [*quartic, m.R_PLANE[3]])
+            for trs in m.lepton_triples(t, w).values():
+                assert not any(_triple_ok(cl, (w, w, w), tr, quartic) for tr in trs)
+
+
+def test_r6011_weak_neutral_direction_is_never_d_flat(tables):
+    """Along SM-neutral vevs the abelian charge q.y is zero except on the neutral component of the
+    weak antitriplets, where it is always -1/3."""
+    for t in tables.values():
+        for c, w, y in t["witnesses"]:
+            seen = set()
+            for _, rep, q in m.multiplets(t):
+                if rep[c] in (3, -3):
+                    continue
+                for d2, yw in m._weak_parts(rep[w]):
+                    if d2 == 1 and m.dot(q, y) + yw == 0:
+                        seen.add((abs(rep[w]) == 3, m.dot(q, y)))
+            assert seen == {(False, Fr(0)), (True, Fr(-1, 3))}
+
+
+def test_r6012_flat_direction_with_one_extra_u1():
+    """Canonical shift: D-flat (complete) and F-flat to degree 5 for any coefficients."""
+    import sys
+    from pathlib import Path
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"))
+    import e6_flat_directions as fd
+    model = fd.build()
+    v = ("A0_1 A0_2 A3_1 A3_2 M_0 M_1 S3_1 S3_2 S3_3 S3_4 S3_7 U2_1 U2_6 "
+         "X2_0 X2_2 X2_3 X2_6 X2_7 X2_8").split()
+    names = [x for vs in model.vev_categories().values() for x in vs] + [
+        f.name for f in model.fs if f.name[0] in "TU"]
+    assert not any(c <= set(v) for c in fd.f_conditions(model, dict.fromkeys(names)))
+    vals, sub = fd.full_d_flat(model, set(v))
+    assert set(vals) == {n for n in v if n[0] != "A"} and all(x > 0 for _, x in vals.values())
+    for k in range(12):                             # the 12 abelian charges, exactly
+        assert sum(vals[s[0].split("[")[0]][1] * s[2][k] for s in sub) == 0
+    norms = [sum(x for d, x in vals.values() if d == g) for g in range(3)]
+    assert norms[0] == norms[1] == norms[2] > 0     # sum F F^dagger proportional to 1
+    assert fd.unbroken(sub) == 1                    # only q.y, which R6011 says cannot break
+
+
+def test_r6014_aligned_direction_is_flat_to_degree_six():
+    """Canonical shift: exact D-flatness, and no monomial of W up to degree 6 with fewer than two
+    components off, so F = 0 whatever the coefficients. Only SM x U(1)' is left."""
+    import sys
+    from pathlib import Path
+
+    import numpy as np
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"))
+    import e6_aligned_vacuum as av
+    import e6_degree6_vacuum as dv
+    import e6_flat_degree6 as d6
+    import e6_flat_directions as fd
+    model = fd.build()
+    cats = model.vev_categories()
+    names = [x for k, v in cats.items() if k != "W3" for x in v]
+    key = av.ex.CANON
+    sym = m.load_symmetry()
+    six = d6.degree6(model, m.right_classes(sym, model.t, sym["shifts"][key]["h"]), names)
+    model.terms[6] = [t for t, _ in six]
+    neu = dv.Neutral(model, names)
+    neu.expand(1)
+    found = [(f, a) for f in av.frames(model, cats)[1] for a in av.alignments(neu, f)]
+    assert len(found) == 36 and len({f for f, _ in found}) == 1   # any orientation (R6016)
+    square = {"X2_8": 0, "X2_3": 0, "X2_0": 0, "X2_1": 1, "X2_7": 1, "X2_5": 1, "X2_4": 2,
+              "X2_2": 2, "X2_6": 2}
+    assert any(all((square[a] == square[b]) == (d[a] == d[b]) for a in d for b in d)
+               for _, d in found)
+    frame, dirs = found[0][0], square
+    sq = av.add_pair(neu, cats, frame, dirs)
+    assert len(sq) == 14 and set(sq.values()) == {1, 2}
+    comp = av.components(neu, sq, dirs)
+    assert av.f_flat(neu, comp)
+    on = [model.fs[model.name[n]] for n in sq]
+    w = np.array([av.weight(f, (dirs[f.name],) if f.name in dirs else (), model.f) for f in on])
+    assert np.linalg.matrix_rank(w) == 9            # 10 Cartans of u(1)^8 + family, one unbroken
+
+
+def _program():
+    import sys
+    from pathlib import Path
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"))
+    import e6_yukawa_vacuum as yv
+    return yv, yv.Program()
+
+
+def test_r6016_general_momentum_rule():
+    """Canonical shift: every cubic term without theta^1 passes and every quartic term fails;
+    six theta^1 fields never pass; three theta^1 and three theta^3 pass iff A2 classes differ."""
+    import sys
+    from pathlib import Path
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"))
+    import e6_exotics_momentum as em
+    ex = em.ex
+    t = m.load()[ex.CANON]
+    model = ex.Model(t, t["witnesses"][0], 2)
+    sym = m.load_symmetry()
+    cl = m.right_classes(sym, t, sym["shifts"][ex.CANON]["h"])
+    count = Counter()
+    for n in (3, 4, 6):
+        for combo in ex.allowed_multisets(model.fs, n):
+            fs = [model.fs[i] for i in combo]
+            k1, k3 = (sum(f.tw == k for f in fs) for k in (1, 3))
+            if (n == 6 and k1 == 0) or not ex.contractions(model.fs, combo):
+                continue
+            ok = em.allowed(fs, cl)
+            count[n, k1, ok] += 1
+            if (k1, k3) == (3, 3):
+                a2 = {cl[int(f.name[1])][int(f.name[3:])][0] for f in fs if f.tw == 1}
+                assert ok == (len(a2) == 3)
+    assert count[3, 0, True] == 22 and not any(k[0] == 3 and not k[2] for k in count)
+    assert not any(k[0] == 4 and k[2] for k in count)
+    assert count[6, 6, False] == 99 and not count[6, 6, True]
+
+
+def test_r6015_r6017_yukawas_without_baryon_violation():
+    """Canonical shift, two directions exactly D-flat and F-flat to degree 6 for any coefficients:
+    up Yukawas, and no baryon-violating cubic or quartic term of light fields."""
+    import numpy as np
+    yv, prog = _program()
+    single = ("S3_3", "S3_4", "M_0", "M_1", "U2_1", "U2_6", "A3_1", "A0_1", "A3_2", "A0_2")
+    r6015 = [(n, None) for n in ("S3_0", "S3_5", "U2_1", "U2_6", "A0_1")] + [
+        (f"X2_{i}", g) for i, g in ((0, 1), (2, 1), (3, 1), (6, 2), (7, 2), (8, 0))]
+    r6017 = [(n, None) for n in single] + [
+        (f"X2_{i}", g) for i, g in enumerate((0, 2, 1, 1, 2, 0, 1, 2, 0))]
+    for on, extra, up in ((r6015, 2, 2), (r6017, 1, 3)):
+        idx = {prog.lab.index(x) for x in on}
+        assert not any(c <= idx for c in prog.conds)
+        sq, n = prog.exact(on)
+        assert n == extra and min(sq.values()) >= 1
+        vev = prog.vevs(on, sq, np.random.default_rng(2))
+        cpl = yv.couplings(prog, vev)
+        assert ("C_d", "C_d", "C_u") not in cpl
+        assert not any(all(x in ("T3", "T1") for x in r) for r in cpl)
+        light = yv.light_q(prog, yv.mass_matrix(prog, vev)[0])
+        higgs = dict(zip(prog.model.kinds()["W_u"], (1., .7, -1.3), strict=True))
+        assert np.linalg.matrix_rank(light @ yv.yukawa(prog, cpl, higgs), tol=1e-9) == up
+        assert not any("T" in r for r in yv.four_field(prog, vev))
+
+
+def test_r6018_unbroken_r_symmetry():
+    """Canonical shift: the R6017 direction keeps an anomaly-free Z3 R-symmetry (W has 1), so W is
+    zero on it and u d d, L H e and the octet masses are absent to all orders."""
+    _, prog = _program()
+    import e6_all_orders as ao
+    on = [(n, None) for n in ("S3_3", "S3_4", "M_0", "M_1", "U2_1", "U2_6", "A3_1", "A0_1", "A3_2",
+                              "A0_2")] + [(f"X2_{i}", g) for i, g in enumerate(
+                                  (0, 2, 1, 1, 2, 0, 1, 2, 0))]
+    res, dim = ao.congruence(prog, on)
+    assert dim == 4 and not any(res)
+    assert ao.first(prog, on, [], cap=200, family=False) is None
+    r, fs, kinds = ao.r_charges(prog, on), prog.model.fs, prog.model.kinds()
+    assert {r[n] for n in kinds["C_u"] + kinds["C_d"]} == {1} and r["Tb"] == 1
+    assert {r[n] for n in ("T3", "T1", *kinds["W_u"], *kinds["W_d"], *kinds["A_c"])} == {0}
+    assert ao.mixed_anomalies(prog, r) == [0, 0]
+    ones, s = ao.r_one_masses(prog, on, r)
+    assert len(ones) == 9 and (s > 1e-9).sum() == 9
+    for names in (("X0_0", "X0_5", "X0_7"), ("X1_0", "X1_5", "X1_6"), ("A3_0", "A3_0")):
+        assert ao.first(prog, on, [(fs[prog.model.name[n]], ()) for n in names]) is None
+    # R is a symmetry of W: every allowed term up to degree 5 has R = 1 mod 3
+    assert all(sum(r[fs[i].name] for i in t.slots) % 3 == 1
+               for d in (3, 5) for t in prog.model.terms[d])
+
+
+def test_r6019_lepton_direction():
+    """Canonical shift: L H e and u d d have the class of W on the direction, masses and mu do not;
+    the six neutral fields in the class of W are massive, so it is flat to all orders."""
+    _, prog = _program()
+    import e6_lepton_vacuum as lv
+    import numpy as np
+    on = [(n, None) for n in ("S3_1", "S3_2", "S3_7", "U2_1", "U2_6", "A0_1")] + [
+        (f"X2_{i}", g) for i, g in enumerate((2, 1, 0, 0, 1, 2, 2, 0, 1))]
+    sq, nu1 = prog.exact(on)
+    q = lv.Discrete(prog, on)
+    assert nu1 == 1 and any(q.w)
+    neutral = list(q.neutral())
+    assert all(c == q.reduce([0] * 16) for n, g, c in neutral if (n, g) in on)
+    ones = {n for n, _, c in neutral if c == q.w}
+    assert ones == {"S3_0", "S3_5", "S3_6", "U1_0", "U1_1", "U1_2"}
+    vev = prog.vevs(on, sq, np.random.default_rng(2))
+    g, size, rank, _ = lv.masses(prog, vev, ones)
+    assert g < 1e-9 and size == rank == 6
+    k, fs = prog.model.kinds(), prog.model.fs
+
+    def ok(*names):
+        return q.add(*[q.reduce(q.vec(fs[prog.model.name[n]])) for n in names]) == q.w
+
+    assert ok("X0_1", "X0_5", "X0_6") and ok("X1_2", "X1_3", "X1_6")
+    assert not any(ok(a, b) for a in k["W_u"] for b in k["W_d"])
+    assert not ok("A3_0", "A3_0")
+
+
+def test_r6020_udd_and_lepton_twins():
+    """27 of the 45 u d d and L H e triples agree in every abelian selection rule."""
+    _program()
+    import e6_udd_lhe_pairing as pr
+    f, udd, lhe, tot = pr.pairing(next(iter(m.load())))
+    assert f is not None and (udd, lhe, tot) == (27, 27, 45)
+
+
+def test_r6024_hypercharge_in_the_transposition_orbits():
+    """Orbits 0 and 1 have six exact readings, orbit 4 none; orbit 5 has one with k_Y = 10/3."""
+    _program()
+    import e6_orbit5_hypercharge as o5
+    import e6_orbit_embeddings as em
+    data = json.loads(em.DATA.read_text())
+    for orbit, want in ((0, (36, 6, 6, 6, 0)), (1, (36, 6, 6, 6, 0)), (4, (232, 15, 0, 0, 0))):
+        name = f"orbit {orbit}, first shift"
+        assert em.analyse(name, data[name]) == want
+    col, weak = o5.READINGS[0]
+    cont, flip = o5.reading(col, weak)
+    y = tuple(map(Fr, "0 0 1/6 0 0 0 0 -4/3 -2/3 0 0".split()))
+    g = o5.gram(col, weak)
+    assert 2 * sum(a * g[i, j] * b for i, a in enumerate(y) for j, b in enumerate(y)) == Fr(10, 3)
+    assert o5.integral(cont, flip, y)
+    s = o5.spectrum(cont, flip, y)
+    net = {("Q", "1/6"): s[1, 0, 1]["1/6"] - s[0, 1, 1]["-1/6"],
+           ("u", "-2/3"): s[0, 1, 0]["-2/3"] - s[1, 0, 0]["2/3"],
+           ("d", "1/3"): s[0, 1, 0]["1/3"] - s[1, 0, 0]["-1/3"],
+           ("L", "-1/2"): s[0, 0, 1]["-1/2"] - s[0, 0, 1]["1/2"],
+           ("e", "1"): s[0, 0, 0]["1"] - s[0, 0, 0]["-1"]}
+    assert set(net.values()) == {3}
+
+
+def test_r6025_orbit_5_vacuum_with_three_27():
+    """D-flat direction of orbit 5: chiral part = three 27; no D-flat charge set gives mass to the
+    extra 5 + 5bar and keeps u d d forbidden."""
+    _program()
+    import e6_orbit5_vacuum as v
+    assert not any(v.d_terms(v.vacuum()))
+    assert v.chiral() == v.three_27()
+    assert v.exclusion() == (100, 88, 0)
+
+
+def test_r6026_orbit_5_three_families_and_nothing_else():
+    """D-flat direction with a family-dependent U(1): exactly three families, u d d forbidden,
+    every Yukawa entry allowed by the gauge charges."""
+    _program()
+    import e6_orbit5_family_vacuum as v
+    res, plus, minus, on = v.vacuum()
+    assert not any(sum(n * w[i] for w, n in v.vevs()) for i in range(11))
+    assert not v.root_pairs(on)
+    net, ops, _ = v.analyse(res, plus, minus)
+    assert all(sorted(c.values()) in ([3], [1, 2]) for c in net.values())
+    assert [ops[k] for k in ("u d d", "Q L d", "L L e")] == [0, 0, 0]
+    assert [ops[k] for k in ("Q u Hu", "Q d Hd", "L e Hd")] == [9, 9, 9]
+
+
+def test_r6027_orbit_5_no_f_terms_up_to_degree_6():
+    """Two D-flat directions with all the selection rules: three families, F-terms from degree 7."""
+    _program()
+    import e6_orbit5_flat_vacuum as f
+    for name, u1 in (("I", 4), ("II", 2)):
+        vac = f.vacuum(name)
+        total, pairs = f.d_terms(vac)
+        assert not any(total) and not pairs
+        assert f.f_degrees(vac, 7) == {None: 104, 7: 7}
+        orders, w, idx = f.index(vac)
+        assert orders == [0] * u1 and not any(w)
+        assert all(x[1:] == (3, 0) for x in idx.values())
+        ops = f.gauge_part(vac)[1]
+        assert [ops[k] for k in ("u d d", "Q L d", "L L e")] == [0, 0, 0]
+
+
+def test_r6028_orbit_5_up_yukawa_starts_at_degree_6():
+    """In any vacuum: up terms from degree 6 (one Q state) or 7 (the rest); down 3, lepton 4."""
+    _program()
+    import e6_orbit5_yukawa_degree as y
+    assert [y.terms("up", n)[0] for n in (3, 4, 5)] == [0, 0, 4]
+    assert [len(y.terms("up", n)[1]) for n in (5, 6)] == [0, 2]
+    assert [len(y.terms("up", n, (34,))[1]) for n in (6, 7)] == [0, 52]
+    for _, c in y.terms("up", 6)[1] + y.terms("up", 7, (34,))[1]:
+        assert 6 in c and {1, 36} & set(c) and {10, 40} & set(c)
+    assert [len(y.terms(*a)[1]) for a in (("down", 3), ("lepton", 3), ("lepton", 4))] == [3, 0, 3]
+
+
+def test_r6030_orbit_5_up_yukawa_from_degree_8_when_f_flat():
+    """The facts used by the argument: the cubic superpotential and the content of the up terms."""
+    _program()
+    import e6_orbit5_yukawa_degree as y
+    assert y.self_couplings(3) == [(1, 6, 10), (6, 36, 40)]
+    assert not any({1, 6, 10, 36, 40} & set(c) for c in y.self_couplings(4))
+    for n in (6, 7):
+        for matter, back in y.up_structure(n):
+            octets = [m for m in back if m in (10, 40)]
+            assert matter == () and back.count(6) == 1 and 1 <= len(octets) <= 2
+            assert sum(m in (1, 36) for m in back) == 1 and len(back) == 2 + len(octets)
+    assert any(set(b) <= set(range(11, 17)) for _, b in y.up_structure(8))
+
+
+def test_r6031_orbit_5_dimension_five_operators():
+    """Lowest degrees in any vacuum: u u d e at 5 (always with the untwisted d), Q Q Q L at 7."""
+    _program()
+    import e6_orbit5_yukawa_degree as y
+    assert [len(y.terms("uude", n)[1]) for n in (4, 5)] == [0, 4]
+    assert all(5 in e for e, _ in y.terms("uude", 5)[1])
+    assert [len(y.terms("QQQL", n)[1]) for n in (4, 5, 6, 7)] == [0, 0, 0, 31]
+    assert [len(y.terms("ueD", n)[1]) for n in (3, 4, 5, 6)] == [0, 0, 0, 4]
+    assert [len(y.terms("QQD", n)[1]) for n in (3, 4, 5, 6, 7)] == [0, 0, 0, 0, 95]
+
+
+def test_r6036_gaugino_lepton_mass():
+    """Toy lepton mass: needs both the nu vev and the adjoint mass; all the weak antitriplets with
+    leptons share one class on the vacuum of R6017."""
+    _program()
+    import e6_gaugino_lepton as g
+    assert abs(g.doublets(.1, 1, .1, .1) - .0144) < 1e-3
+    assert g.doublets(.1, 1, .1, 0) < 1e-12 and g.doublets(0, 1, .1, .1) < 1e-12
+    classes, _ = g.mixing()
+    assert {k: len(v) for k, v in classes.items()} == {"W_d": 1, "W_u": 1}
+
+
+def test_r6037_local_picture_changes_orbit_5():
+    """dot's rule: in orbit 5 the up terms of degree 6 and 7 and u u d e at 5 and 7 all fail."""
+    _program()
+    import e6_local_pictures as lp
+    import e6_orbit5_yukawa_degree as y
+    local = lp.Local(y.MULT)
+    left = {(k, n): sum(local.ok(tuple(sorted(e + c))) for e, c in y.terms(k, n)[1])
+            for k, n in (("up", 6), ("up", 7), ("uude", 5), ("uude", 7), ("QQQL", 7), ("down", 3),
+                         ("lepton", 4))}
+    assert list(left.values()) == [0, 0, 0, 0, 9, 3, 3]
+    # degree 8: the weak octets 8 and 38 hold a singlet, the colour octets 9 and 39 do not
+    assert sum(local.ok(tuple(sorted(e + c))) for e, c in y.terms("up", 8)[1]) == 144
+
+
+def test_r6042_light_and_heavy_weak_adjoint():
+    """A light weak triplet without a vev leaves the lepton Yukawa alone; with a vev it kills it."""
+    _program()
+    import e6_light_adjoint as a
+    ref = a.yukawa(.1, (1, 0), (.1, .1), 1e-9)
+    assert abs(a.yukawa(.1, (1, 0), (.1, 1e-9), 1e-9) / ref - 1) < 1e-6
+    assert a.yukawa(.1, (1, 1e-3), (.1, 1e-9), 1e-9) < 2e-2 * ref
+    v, mu = (1, .3), (.1, .2)
+    c = .1 / (a.G * sum(x * x / y for x, y in zip(v, mu, strict=True)) - .01 / a.G)
+    assert abs(a.yukawa(.1, v, mu, .01) / (2 ** .5 * a.G * c) - 1) < .02
+    assert 1e3 < a.spectrum(1.5e14, 1)[1] < 2e3
+
+
+def test_r6043_twist_parity_of_the_weak_adjoints():
+    """W is charged, the theta^3 adjoint is odd under a Z2 and nothing neutral can enter W."""
+    _, prog = _program()
+    import e6_adjoint_parity as a
+    order, w, a3, terms = a.symmetry(prog)
+    twice = tuple(2 * x % o if o else 2 * x for x, o in zip(a3, order, strict=True))
+    assert any(w) and any(a3) and not any(twice) and not terms
+    out = a.analyse(prog)
+    assert out["F conditions broken"] == 0 and out["u d d"] == 0 and out["light Q"] == 3
+    assert out["up"][-1] == out["down"][-1] == 3
+    assert 1e7 < a.natural() < 1e8
+
+
+def test_r6044_large_torus_split():
+    """Loop coefficients 3/2 and 3/10 turn one tree value into the two couplings needed."""
+    _program()
+    import e6_large_torus as a
+    t, _, tree, loop, x = a.split()
+    assert abs(tree + loop[0] - 42.5) < 1e-9 and abs(tree + loop[1] - 31.8) < 1e-9
+    assert 8 < t < 10 and x < .4
+    # slope in V from the six-dimensional index against the fitted closed form of R6039
+    slope = a.PI / 3 * (7.8 - 15) / a.DET
+    assert abs(slope + (a.et.closed(60) - a.et.closed(50)) / 20) < 1e-6
+
+
+def test_lists_of_admissible_shifts_and_r_twists():
+    """Admissible shifts differ by order 3 only; theta inverts R-twists of order 2 and 4 only."""
+    import json
+    _program()
+    import e6_scherk_schwarz as a
+    m = a.es.model(json.loads(a.es.DATA.read_text())[0])
+    assert a.torsion(m) == (9, {3})
+    det, n, found = a.right(m)
+    assert (det, n) == (9, 288)
+    assert {k[0] for k in found if k[2]} == {1, 2, 4}
+    assert not any(k[3] for k in found if k[2] and k[0] > 1)
+
+
+def test_r6048_r6049_no_susy_shifts():
+    """Stored spectra: SU(3)^3 anomaly free; three quark doublets force a triplet, |Y| = 1."""
+    _program()
+    import e6_no_susy as a
+    gi, roots, models = a.load()
+    families = set()
+    for key in ((109, 1), (211, 1), (1342, 1), (533, 1), (131, 1), (1605, 1)):
+        q, n = a.fermions(models[key])
+        for c, _, x in a.choices(models[key], roots):
+            mu = a.multiplets(q, n, gi, roots[c], x)
+            net = a.content(mu)
+            cubic = {(1, 0): 1, (2, 0): 7}
+            assert sum(cubic.get(r, 0) * j * v for (r, j), v in net.items()) == 0
+            if abs(net.get(((1, 0), 2), 0)) == 3 and models[key]["tachyons"] == 0 \
+                    and ((2, 0), 1) not in net:
+                coef, res = a.identity(mu)
+                assert abs(coef + .5) < 1e-6 and res < 1e-6
+                families.add(key[0])
+    assert families == {109, 211, 1342}
+
+
+def test_r6050_three_families_without_supersymmetry():
+    """Shift 610 of orbit 5: anomalies, three families, k_Y = 10/3, no fractional charge."""
+    import json
+    _program()
+    import e6_no_susy_orbits as a
+    raw = json.loads(a.DATA.read_text())
+    m = next(x for x in raw["models"] if x["index"] == 610)
+    gi = a.np.array(raw["ginv"])
+    data = {"gi": gi, "simple": [[a.np.array(x, float) for x in f] for f in raw["simple"]]}
+    q = a.np.array([[float(a.Fr(y)) for y in x.split()] for x, _ in m["weyl"]])
+    n = a.np.array([k for _, k in m["weyl"]])
+    assert m["tachyons"] == 0 and n.sum() == 400 and a.anomaly(q, n, gi)[1] < 1e-9
+    f, x = next((f, x) for c, w, f, x in a.choices(data, m["d"]) if (c, w) == (2, 1))
+    ms = a.multiplets(q, n, gi, f, x)
+    assert a.hypercharge(ms, [*f, x])[-1] == 53
+    k, y = a.level(a.hypercharge.last, gi)
+    assert abs(k - 10 / 3) < 1e-9
+    spec = a.content(ms, y)
+    net = {k: v - spec.get((k[0][::-1], k[1], -k[2] + 0.), 0) for k, v in spec.items()}
+    # colour labels are conjugated: Q is a (0, 1) or a (1, 0) according to the factor chosen
+    net = {k[1:] + (a.ns.DIM[k[0]],): v for k, v in net.items() if v > 0}
+    assert net == {(2, 1., 3): 3, (1, -4., 3): 3, (1, 2., 3): 3, (2, -3., 1): 3, (1, 6., 1): 3}
+
+
+def test_r6052_electric_charges_with_one_orientation():
+    """Shift 610: Q + triality/3 = p.F is an integer in every sector and at every mass level.
+
+    The former test took the best of the two signs of the triality for each multiplet, so it could
+    accept fractional charges (gap found by Astra). Here: one sign for all the states, full Dynkin
+    labels, and the vector F of the lattice that extends the result to the massive states."""
+    import json
+    _program()
+    import verify_610_certificate as v
+    assert v.lattice() == (True, 4, Fr(10, 3), 7, 0)
+    out = v.check()                                  # asserts 6 (t/3 + T3 + Y) = 6 F.q = 0 mod 6
+    assert out["fermions"][:2] == (400, {1: 0, -1: 168})
+    assert out["scalars"][:2] == (1084, {1: 0, -1: 456})
+    assert out["scalars"][2][0, 0, 1, 3] == out["scalars"][2][0, 0, 1, -3] == 39
+    # net families with labels (l1, l2, lw, 6Y); the conjugate is (l2, l1, lw, -6Y)
+    f = out["fermions"][2]
+    net = {k: m - f.get((k[1], k[0], k[2], -k[3]), 0) for k, m in f.items()}
+    assert {k: m for k, m in net.items() if m > 0} == {
+        (1, 0, 1, 1): 3, (0, 1, 0, -4): 3, (0, 1, 0, 2): 3, (0, 0, 1, -3): 3, (0, 0, 0, 6): 3}
+    # the independent enumeration (R6051) has the fermions registered in R6050
+    old = json.loads(v.DATA.with_name("e6_no_susy_orbits.json").read_text())["models"]
+    old = next(m for m in old if m["index"] == 610)["weyl"]
+    ref = sorted([n, *(int(6 * Fr(x)) for x in q.split())] for q, n in old)
+    assert ref == sorted(json.loads(v.DATA.read_text())["fermions"])
+
+
+def test_r6048_r6050_complete_list_of_shifts():
+    """Orbit 5: 10239 consistent shifts, of which `admissible` keeps 3415; 255 Weyl classes."""
+    import json
+    _program()
+    import e6_no_susy as a
+    import verify_610_certificate as v
+    raw = json.loads(v.DATA.read_text())
+    gi, pair = a.np.array(raw["ginv6"]) / 6, a.np.array(raw["h6"]) / 6
+    g = a.np.linalg.inv(gi)
+    d, rep = a.complete_shifts(g, gi @ pair)
+    assert ((rep - d) % 2 == 0).all() and a.np.allclose(rep @ pair, a.np.round(rep @ pair))
+    kept = (rep == d).all(1)
+    assert (len(d), kept.sum(), d[kept][610].tolist()) == (10239, 3415, raw["d"])
+    simple = json.loads(v.DATA.with_name("e6_no_susy_orbits.json").read_text())["simple"]
+    label = a.weyl_classes(d, [a.np.array(x, float) for f in simple for x in f], gi)
+    assert label.max() + 1 == 255 and len(set(label[kept])) == 237
+    assert (~a.np.isin(label, label[kept])).sum() == 92
+
+
+def test_r6053_vacuum_energy_normalisation():
+    """The same convention gives the known energy of SO(16) x SO(16) in ten dimensions."""
+    _program()
+    import e6_vacuum_energy as a
+    tail = 2112 / (5 * 3.**5)
+    assert abs(a.integral(a.so16, {0: 0}, 10, 16, 3.)[0] - tail + 725.967) < 1e-2
+
+
+def test_r6055_yukawa_selection_rules_of_model_610():
+    """Cubic up matrix: 8 entries, all through one Q or one u^c, so rank 2; (3,2)_-5 has none."""
+    _program()
+    import e6_no_susy_yukawa as a
+    m = a.load()[1]
+    assert sum(f["n"] for f in m.F) == 400 and sum(f["n"] for f in m.S) == 1084
+    one, c, cb = (0, 0), (1, 0), (-1, 0)
+    neutral = set(m.pick(m.S, one, 0, 0))
+    up = m.entries(m.pick(m.F, c, 1, 1), m.pick(m.F, cb, 0, -4), set(m.pick(m.S, one, -1, 3)))
+    row, col = Counter(i for i, _ in up), Counter(j for _, j in up)
+    assert len(up) == 8 and any(all(i == r or j == s for i, j in up) for r in row for s in col)
+    assert not m.entries(m.pick(m.F, c, 1, -5), m.pick(m.F, cb, -1, 5), neutral)
+
+
+def test_r6056_maps_between_equivalent_shifts():
+    """Seventeen integral isometries reduce 24 Weyl orbits to nine; 610 and 629 are different."""
+    import json
+    _program()
+    import e6_no_susy_sweep as a
+    raw = json.loads(a.DATA.read_text())
+    gi = a.np.array(json.loads(a.eo.DATA.read_text())["ginv"])
+    d = {int(k): a.np.array(v) for k, v in raw["d"].items()}
+    for i, j, x in raw["maps"]:
+        assert a.same_data(a.np.array(x, float), d[i], d[j], gi, a.np.array(raw["twist6"]) / 6)
+    assert len(raw["maps"]) == 17 and len(raw["classes"]) == 9
+    assert {m["index"]: m["difference"] for m in raw["models"]}[610] == 352
+
+
+def test_r6057_spectrum_and_bound_in_the_region_without_tachyons():
+    """Two exact points: no tachyon, three net families, y_n^2 < 1/16 in exact arithmetic."""
+    import json
+    _program()
+    import e6_region_610 as a
+    points = json.loads(a.DATA.read_text())["points"]
+    gram = [[Fr(x) for x in r] for r in json.loads(a.vm.DATA.read_text())["gram"]]
+
+    def dot(u, v):
+        return sum(Fr(x) * g * Fr(y) for x, r in zip(u, gram, strict=True)
+                   for g, y in zip(r, v, strict=True))
+    n = a.CUSP.tolist()
+    assert dot(n, n) == 0
+    for name, want in (("gauge", (288, 596, 32, 88)), ("sm", (280, 576, 28, 76))):
+        u, v = a.PLANES[name].tolist()
+        p, q, uu, uv, vv = dot(n, u), dot(n, v), -dot(u, u), -dot(u, v), -dot(v, v)
+        det = uu * vv - uv * uv
+        assert uu > 0 and det > 0
+        assert (p * p * vv - 2 * p * q * uv + q * q * uu) / det < Fr(1, 16)
+        rows = points[name]["states6"]
+        assert points[name]["tachyons"] == points[name]["candidates"] == 0
+        assert a.counts(rows) == want and a.partners(rows)
+        t = a.table(rows)
+        assert [x - y for x, y in list(t["fermions"].values())[:6]] == [3, 3, 3, 3, 3, 0]
+
+
+def test_r6058_leading_vacuum_energy_near_the_supersymmetric_boundary():
+    """Sum over the tower with alternating signs against the direct integral over tau_2."""
+    _program()
+    import e6_region_610 as a
+    from scipy.integrate import quad
+    y2 = .01
+
+    def tower(t):  # Poisson form of sum (-1)^j exp(-2 pi t j^2 y2)
+        m = a.np.arange(6) + .5
+        return 2 * a.np.exp(-a.math.pi * m**2 / (2 * t * y2)).sum() / (2 * t * y2) ** .5 / t**3
+    total = sum(quad(tower, lo, hi)[0] for lo, hi in ((1, 100), (100, 1e3), (1e3, 1e5)))
+    assert abs(48 * total / a.lead(48, y2) - 1) < 1e-3
+
+
+def test_r6061_r6062_tree_stability():
+    """Stored ranks of 25 models; no trilinear among the scalar sectors left in the region."""
+    import json
+    _program()
+    import e6_no_susy_yukawa as y
+    data = json.loads(y.DATA.with_name("e6_tree_stability.json").read_text())
+    assert len(data["local"]) == 25 and data["safe point"]["tachyons"] == 0
+    assert all(x["rank"] == 16 and x["t -> -t"] and not x["below"]
+               for x in data["local"].values())
+    region = json.loads(y.DATA.with_name("e6_region_610.json").read_text())["points"]
+    for p in region.values():
+        assert not any(a in (0, 2) and al and r == 0 for a, al, r, *_ in p["states6"])
+    m = y.load()[1]
+    drop = {(0, 1), (2, 1), (4, 1)}
+    m.S = [f for f in m.S if f["k"] not in drop]
+    m.at = y.defaultdict(list)
+    for i, f in enumerate(m.S):
+        m.at[y.key(f["L"], f["a"], f["al"])].append(i)
+    assert sum(f["n"] for f in m.S) == 656 and not m.trilinears()
+
+
+def test_r6063_r6065_model_2532():
+    """Exact charges, anomalies and content at the two points; the triplet has its conjugate."""
+    _program()
+    import verify_2532 as v
+    family = {(1, 0, 1, 1): 3, (0, 1, 0, -4): 3, (0, 1, 0, 2): 3, (0, 0, 1, -3): 3, (0, 0, 0, 6): 3}
+    for name, weyl, scalars, extra in (("", 280, 560, (4, 1, 6, 5, 2)),
+                                       ("inner_", 202, 296, (1, 1, 3, 5, 2))):
+        out = v.exact(name)
+        assert (out["F^2"], out["F.delta"], out["k_Y"], out["levels"]) == (4, 0, Fr(10, 3), (2, 2))
+        assert out["Green-Schwarz exact"] and out["Y orthogonal to the unbroken roots"]
+        assert out["Tr Y, Tr Y^3"] == (0, 0)
+        assert not any(out["2 T index mod 2 of every SU(2)"])
+        assert (out["fermions"][0], out["scalars"][0]) == (weyl, scalars)
+        for kind in ("fermions", "scalars"):
+            assert out[kind][1]["F"] == out[kind][1][1] == 0 < out[kind][1][-1]
+        spec = out["fermions"][2]
+        assert v.net(spec) == family and (1, 0, 1, -5) not in spec
+        assert tuple(b for _, b in v.summary(spec)[0].values())[:5] == extra
+        _, trip, _, residual = v.triplets(name)
+        assert [y for y, _ in trip] == [-6, 0, 0, 6] and residual > .4
+
+
+def test_r6066_r6067_vacuum_energy_and_region_of_2532():
+    """delta is in I* for 610 and not for 2532; stored points: V > 0, null vectors, one saddle."""
+    _program()
+    import e6_vacuum_2532 as a
+    import verify_610_certificate as v
+    raw = v.json.loads(v.DATA.read_text())
+    inv = a.np.linalg.inv(a.np.array(raw["ginv6"]) / 6) @ a.np.array(raw["d"]) / 2
+    assert abs(inv - a.np.round(inv)).max() < 1e-9
+    assert sorted(a.neutral()) == [0] * 12 + [Fr(1, 2)] * 2
+    points = {p["name"]: p for p in a.load()["points"]}
+    assert all(p["V"] > 0 and abs(p["V"] - a.UNIT * p["I"]) < 1e-6 for p in points.values())
+    assert all(points[k]["null"] > 1 / 3 and points[k]["gap"] > 0
+               for k in ("inner", "plane", "saddle"))
+    h = points["saddle"]["hessian of V"]
+    assert points["saddle"]["|dV|"] < 1e-5 and sum(x > 0 for x in h) == 3 and len(h) == 16
+
+
+def test_r6068_r6070_frozen_models():
+    """A and B: exact charges and anomalies, F in I for one orientation of colour. D is
+    supersymmetric: N_b - N_f = 4 without the gravitino, 264 = 464/2 + 32."""
+    _program()
+    import verify_frozen_charges as vc
+    models, gi = vc.load()
+    for x, weyl, f2, fh, fdelta in ((models[0], 326, 6, 10, -1), (models[1], 240, 4, -9, 2)):
+        out = vc.check(x, gi)
+        good = [s for s in (1, -1) if all(y == int(y) for y in out["F", s]["F"])]
+        assert len(good) == 1
+        f = out["F", good[0]]
+        assert (f["F^2"], f["F.h"], f["F.delta"]) == (f2, fh, fdelta)
+        assert out["k_Y/k_2"] == f2 - Fr(7, 3)
+        frac = out["fractional charges"]
+        assert not any(frac[good[0], k] for k in ("weyl", "scalars", "vectors"))
+        assert out["Green-Schwarz violation"] == 0 and out["Tr Y, Y^3"] == (0, 0)
+        assert set(out["SU(2) doublets"]) == {0}
+        assert sum(n for _, n in x["weyl"]) == weyl
+    import e6_frozen_design as fd
+    d = fd.json.loads(fd.DATA.read_text())["models"][1]
+    w, sc, ve = (sum(n for _, n in d[k]) for k in ("weyl", "scalars", "vectors"))
+    assert d["d"] == "00100000000110" and sc + ve + 4 - 2 * w == 4 and w == sc // 2 + ve // 2
+
+
+def test_r6074_model_e():
+    """E: exact charges, k_Y/k_2 = 5/3, three families, no neutral scalar."""
+    _program()
+    import e6_frozen_design as fd
+    import numpy as np
+    raw = fd.json.loads(fd.DATA.read_text())
+    m = raw["models"][0]
+    out = fd.charges(m, np.rint(6 * np.array(raw["ginv"])).astype(int), raw["h"])
+    assert (m["orbit"], m["d"], m["s"]) == (0, "00100001110110", -1)
+    f = out["F", 1]
+    assert out["k_Y/k_2"] == Fr(5, 3) and (f["F^2"], f["F.h"], f["F.delta"]) == (4, 2, 0)
+    assert not any(out["fractional charges"][1, k] for k in ("weyl", "scalars", "vectors"))
+    assert out["Green-Schwarz violation"] == 0 and out["Tr Y, Y^3"] == (0, 0)
+    assert set(out["SU(2) doublets"]) == {0}
+    size = [sum(n for _, n in m[k]) for k in ("weyl", "scalars", "vectors")]
+    assert size[:2] == [284, 432] and size[1] + size[2] + 4 - 2 * size[0] == -68
+    assert not any(all(Fr(y) == 0 for y in x.split()) for x, _ in m["scalars"])
+    c = {tuple(k): n for *k, n in m["content"]}
+    net = {k: n - c.get((k[1], k[0], k[2], -k[3]), 0) for k, n in c.items()}
+    assert {k: n for k, n in net.items() if n > 0} == dict.fromkeys(
+        [(1, 0, 1, 1), (0, 1, 0, -4), (0, 1, 0, 2), (0, 0, 1, -3), (0, 0, 0, 6)], 3)
+
+
+def test_r6075_r6076_model_610_in_the_region():
+    """No cubic Yukawa or pair mass; ranks with more vevs; the odd sectors are chiral multiplets."""
+    _program()
+    import e6_region_masses as em
+    m = em.example(610, None, "gauge")
+    assert em.content(m)["Weyl"] == 288
+    odd = [*m.hu, *(i for i, s in enumerate(m.S) if s["a"] % 2)]
+    assert all(m.S[i]["a"] % 2 for i in odd)
+    assert all(m.F[i]["a"] % 2 for k in "QudLe" for i in (*m.f[k], *m.f[k + "b"]))
+    out = em.tables(m)
+    assert [out["masses"][k][2:] for k in "QudLe"] == [(0, n, n) for n in (1, 1, 10, 10, 1)]
+    assert [out["masses"][k][2:] for k in "XTO"] == [(0, 0, 0)] * 3
+    assert [x[2:4] for x in out["yukawas"].values()] == [(0, 2), (0, 4), (0, 4)]
+    assert [(b["fermions"], b["paired"], b["alone"]) for b in em.branes(m).values()] == [
+        (140, 140, 0), (120, 120, 0)]
+    eight = em.json.loads(em.OUT.read_text())["vacua"][3]
+    v = em.Vacuum(m, em.NEED)
+    assert v.report(eight)["ranks"] == em.NEED and len(v.mixed(eight)) == 60
+
+
+def test_r6077_r6079_model_2532_yukawas_and_proton():
+    """Family Yukawas need one vev; B-L and W are anomaly free; the two sets of vevs."""
+    _program()
+    import e6_fi_2532 as a
+    np, m = a.np, a.model()
+    assert (sum(f["n"] for f in m.F), m.new) == (226, 3)
+    cubic = m.trilinears()
+    assert sum(cubic.values()) == 22 and all({(2, 0), (4, 0)} & set(k) for k in cubic)
+    n, q = np.array([f["n"] for f in m.F]), np.array([f["q"] for f in m.F])
+    y, b, w = (q @ x for x in a.U1.values())
+    for x in (y, b, w):
+        assert abs(n @ x) < 1e-6 and all(abs(n @ (x * z * u)) < 1e-6 for z in (y, b, w)
+                                         for u in (y, b, w))
+    fam = {k: next(c for c in a.charges(m, k) if c[0] == z) for k, z in a.FAMILY.items()}
+    assert {k: c[2:] for k, c in fam.items()} == {
+        "Q": (2, 6), "u": (-1, 6), "d": (-1, 6), "L": (0, 6), "e": (-1, 6)}
+    assert [round(3 * c[1]) for c in fam.values()] == [1, -1, -1, -3, 3]
+    assert not a.study(m, [], True)["up"][0]
+    s = a.fields(m)
+    assert (len(s["twelve"]), len(s["anti"]), len(s["odd"]), len(s["B"])) == (12, 3, 1, 40)
+    good, full = a.study(m, s["A"], True), a.study(m, s["B"], True)
+    assert [good[k] for k in "dL"] == [1, 2] and [full[k] for k in "QudLe"] == [2, 2, 4, 5, 3]
+    assert good["up"][0] == full["up"][0] == full["down"][0] == full["lepton"][0] == 3
+    assert not any(a.proton(m, s["A"]).values()) and all(a.proton(m, s["B"]).values())
+    assert a.proton(m, s["A"] + s["odd"]) == {
+        "QQQL": False, "uude": False, "QQu*e*": True, "QLu*d*": False}
+
+
+def test_r6078_one_loop_d_terms_of_2532():
+    """Stored one-point functions: sum = -Tr q, massless part = states, signs of the poles."""
+    _program()
+    import e6_fi_2532 as a
+    np, m = a.np, a.model()
+    raw = a.json.loads(a.DATA.read_text())
+    for D, _ in raw["tadpoles"].values():
+        assert abs(np.sum(D, 0) + m.trace).max() < 1e-6
+    D, low = map(np.array, raw["tadpoles"]["plane"])
+    tab = sum(s["n"] * np.outer(s["L"][20:], s["q"]) for s in m.S)
+    tab = tab - 2 * sum(f["n"] * np.outer(f["L"][20:], f["q"]) for f in m.F)
+    assert abs(tab / a.em.D - low).max() < 1e-6
+    assert abs((D @ a.U1["6Y"]).sum()) < 1e-6 < 28 < D[0] @ a.U1["6Y"]
+    s = a.fields(m)
+    mass = {i: a.pole_mass(m, D, i) for i in s["all"]}
+    assert sorted(mass, key=mass.get)[:4] == sorted([*s["anti"], *s["odd"]], key=mass.get)
+    assert raw["new scalars"]["exceptions"] == 0
+
+
+def test_r6081_r6084_no_scale_point():
+    """Exact charges and anomalies of the point with N_b = N_f; V from the stored 5D levels."""
+    import json
+    _program()
+    import e6_no_scale_points as a
+    states = json.loads((a.DATA.parent / "e6_susy_boundary.json").read_text())["spectra"][a.BEST]
+    assert states["tachyons"] == states["candidates"] == 0
+    out = a.exact_charges(states["states6"])
+    assert out["wrong electric charge with sign +1, -1"][0] == 0
+    assert out["Tr Y"] == out["Tr Y^3"] == out["odd SU(2)"] == 0 and out["roots"] == 14
+    raw = json.loads(a.DATA.read_text())
+    tower = [(e, n, x) for e, x, n in raw["tower"]]
+    light = sum(n * a.math.cos(a.PI * x) for e, n, x in tower if e < .3)
+    assert abs(light) < 1e-9
+    assert a.strip(tower, 1 / 40) == pytest.approx(-1.46409e-8, rel=1e-5)
+    # a neutral massless boson: the constant of the power law
+    assert a.strip([(0, 1, 0)], .01) == pytest.approx(-93 * a.zeta(5) / (64 * a.PI**6) * 4e-4)
+    b = {k: tuple(v[1].values()) for k, v in raw["beta"].items()}
+    assert b[a.BEST] == (0, 0, 0) and b["14567"] == (3, 3, .6)
+    assert sum(any(v) for v in b.values()) == 15 and sum(len(set(v)) > 1 for v in b.values()) == 12
+
+
+def test_r6083_no_minimum_with_equal_numbers():
+    """Trace bound, stored grids, and the point with n = 0 and no negative mass^2."""
+    import json
+    _program()
+    import e6_no_scale_points as a
+    raw = json.loads(a.DATA.read_text())
+    faces = raw["maxima"].values()
+    equal = [f for f in faces if not f[2]]
+    assert (len(faces), len(equal)) == (182, 168)
+    assert a.trace_bound(max(f[1] for f in equal)) > 26
+    assert sum(f[0] - f[6] for f in faces) == 6
+    assert all(rec[0] > 200 for rec, _ in raw["core"].values())
+    n, grad, eig, cubic = a.marginal(raw["core"]["014567"][1])
+    assert abs(n) < 1e-9 and grad < 1e-9 and cubic > 80
+    assert sorted(eig) == [0] * 5 + [32]
+
+
+def test_r6086_r6087_model_e_is_a_saddle():
+    """Twist fields as exponentials: closed formula against explicit so(8) matrices, no zero among
+    the couplings allowed by the twist; and the stored census of the rigid classes of orbit 0."""
+    import json
+    _program()
+    import e6_model_e_cubic as a
+    f = a.frame()
+    for n, value in ((6, 1 / 12), (2, 1 / 4)):
+        assert f["formula u"][n] == pytest.approx(value)
+        assert f["|<eps'_1|p>|^2"][n] == pytest.approx([value] * 2)
+        assert f["formula u^3 (norm of a row)"][n] == pytest.approx(1 / 4)
+    assert a.right_rules() == {"(1, u, u^-1)": (12, 12), "(1, u^3, u^-3)": (48, 48),
+                               "(u, u^2, u^-3)": {(1, 1): (12, 12), (3, 1): (12, 12)}}
+    raw = json.loads((a.DATA.parent / "e6_orbit0_rigid.json").read_text())
+    assert raw["classes"] == raw["computed"] == 160
+    models = raw["models"]
+    assert sum(len(m["shifts"]) for m in models) == 70
+    free = [m for m in models if not m["gravitini"]]
+    assert sum(len(m["shifts"]) for m in free) == 66
+    assert all(m["twisted cubics allowed"] for m in free)
+    good = [m for m in free if m["readings with three families"]]
+    assert [(m["fermions"], m["scalars"], len(m["shifts"]), m["twisted cubics allowed"])
+            for m in good] == [(284, 432, 9, 156)]
+
+
+def test_r6088_r6096_supersymmetric_models_s5_and_s():
+    """Stored spectra of S5 and S: anomalies; exact U(1)' certificate of S; stored orders."""
+    import json
+    from pathlib import Path
+    data = Path(__file__).resolve().parents[1] / "agents" / "opus-5.5-high" / "data"
+    raw = json.loads((data / "e6_susy_shifts.json").read_text())
+    for numbers, classes, _, _, content in raw["orbit 5"]:
+        # (colour label, weak label, 6Y, copies): tr Y = tr Y^3 = 0 and three net e^c
+        dim = {(0, 0): 1, (1, 0): 3, (0, 1): 3, (1, 1): 8}
+        for k in (1, 3):
+            assert sum(dim[a, b] * (w + 1) * y**k * n for a, b, w, y, n in content) == 0
+        net = {(a, b, w, y): n for a, b, w, y, n in content}
+        assert abs(net.get((0, 0, 0, 6), 0) - net.get((0, 0, 0, -6), 0)) == 3
+        assert numbers[0] in (300, 304, 324) and classes in (9, 18)
+    s = json.loads((data / "e6_model_s.json").read_text())
+    assert s["Weyl by sector"]["S"] == {"P2": 6, "P3": 16, "gaugino": 22, "t1": 81, "t3": 59}
+    assert s["identity"]["witnesses matched"] == s["identity"]["of"] == 18 and s["gravitini"] == 1
+    q = {k: [json.loads(x) for x in v] for k, v in s["charges"].items()}
+
+    def u(x):
+        return sum(a * b for a, b in zip(x, s["u"], strict=True))
+    assert len(q["on"]) == 41 and not any(u(x) for x in q["on"])
+    assert len(q["never"]) == 6 and len({u(x) for x in q["never"]}) == 1 and u(q["never"][0]) > 0
+    n = s["vacua"]["all D-flat fields"]["|vev|^2"]             # the 41 fields can be on together
+    assert min(n) > 0 and all(sum(k * x[i] for k, x in zip(n, q["on"], strict=True)) == 0
+                              for i in range(14))
+    assert {u(x) + u(y) for x in q["D"] for y in q["d"]} == {-u(q["never"][0])}   # needs one N
+    one = s["vacua"]["I (R6017)"]
+    assert set(one["u d d"]) == {"None"} and one["mass D d"] == {} and one["lepton"]["any"] == {}
+    for k, v in s["vacua"].items():
+        if k.startswith("I + N"):
+            assert set(v["u d d"]) == set(v["Q Q D"]) == {"None"} and 3 in v["mass D d"].values()
+    good = [x for x in s["quotients"]["Q and u net 3: all sectors, border, 2 delta"]
+            if len(set(x[0])) == 1]
+    assert good and not any(x[1] for x in good)
+
+
+def test_r6097_r6102_model_p():
+    """Stored states of P: anomalies, no cubic scalar coupling at the generic point nor at the
+    valley, gauged B - L, proton contacts without vevs, masses of all the extra pairs with vevs;
+    and the stored kinds of models with a supersymmetric boundary."""
+    import numpy as np
+    _program()
+    import e6_model_p as p
+    m = p.model()
+    assert not m.trilinears() and not p.model("valley").trilinears()
+    n, q, y = (np.array([z[k] for z in m.F]) for k in ("n", "q", "Y"))
+    b = q @ p.BL
+    assert n.sum() == 136
+    for x in (n @ y, n @ y**3, n @ b, n @ b**3, n @ (b * b * y), n @ (b * y * y)):
+        assert abs(x) < 1e-6
+    tr, gram = n @ q, np.linalg.inv(m.gi)                              # Green-Schwarz, 14 charges
+    mixed = np.einsum("i,jk->ijk", tr, gram)
+    assert np.abs(12 * np.einsum("n,ni,nj,nk->ijk", n, q, q, q) - mixed
+                  - mixed.transpose(1, 0, 2) - mixed.transpose(1, 2, 0)).max() < 1e-6
+    assert {k: len(m.f[k]) for k in ("Q", "u", "d", "db", "L", "Lb", "e", "eb")} == {
+        "Q": 3, "u": 3, "d": 7, "db": 4, "L": 7, "Lb": 4, "e": 5, "eb": 2}
+    assert not any(p.em.proton_some_order(m, []).values())
+    assert set(p.yukawas(m).values()) == {0}
+    fields = p.em.Vacuum(m, p.NEED, bulk=True).fields
+    assert len(p.em.flat_fields(m, fields, 0)) == 48
+    assert p.masses(m, p.closed(m, fields)) == p.NEED
+    raw = json.loads((p.DATA / "e6_parent_first.json").read_text())
+    zero, generic = (raw["models"]["A"]["points"][k] for k in ("zero", "generic"))
+    assert (zero["weyl"], zero["net"], zero["candidates"]) == (200, 0, 0)
+    assert (generic["weyl"], generic["net"], generic["candidates"]) == (136, 100, 0)
+    exotic = [any(abs(k[3]) == 5 for k in kind[-1]) for kind in raw["table"]]
+    assert len(exotic) == 23 and exotic.count(False) == 19
+
+
+def test_r6103_r6107_model_2532_quartic():
+    """Cubics of 2532 inside the region; blocks of the mixed quartic;
+    negative D-flat sums at the six points; selection rules with A and B on."""
+    import mpmath
+    import numpy as np
+    _program()
+    import e6_cubics_2532 as c
+    import e6_endpoint_2532 as e
+    import e6_mixed_quartic as mq
+    # the two groups of sectors are supersymmetric with different gravitini
+    assert c.gravitini(0) and c.gravitini(1) and not set(c.gravitini(0)) & set(c.gravitini(1))
+    key = "allowed cubics [sectors, supersymmetric subgroup, zero by the second reason, number]"
+    cub = json.loads(c.OUT.read_text())["cubics"]
+    assert {k: sum(t[-1] for t in cub[k][key]) for k in ("plane", "inner", "generic")} == {
+        "plane": 22, "inner": 0, "generic": 0}
+    assert all(t[-3] in ("theta", "theta h") and t[-2] for t in cub["plane"][key])
+    x = np.exp(1j * np.pi / 3) * np.array([1, 1.02])               # scipy fails here
+    exact = [complex(mpmath.hyp2f1(.5, .5, 1, z)) for z in x]
+    assert np.abs(mq.hyp2f1(.5, .5, 1, x) - exact).max() < 1e-12
+    known, power = mq.known_answers()
+    assert max(known) < 1e-6 and abs(power - 2 / 3) < .01
+    raw = json.loads(e.DATA.read_text())
+    assert len(raw["points"]) == 6 and {len(v) for v in raw["points"].values()} == {48}
+    for name in raw["points"]:
+        assert max(v for v, _ in e.flat(raw, name).values()) < -.5
+    assert abs(e.flat(raw, "inner")[23][0] + 19.48) < .01
+    ph = json.loads(json.dumps(e.physics()))
+    assert ph == raw["physics"] and ph["X"]["nu"] == 0 == ph["A"]["X"][0]
+    good = ph["sets"]["A + 15"]
+    assert good["unbroken"] == ["6Y", "X"] and good["Majorana"] == good["Dirac"] == 3
+    assert not any(good["proton"].values())
+    assert good["masses"] == {"Q": 2, "u": 2, "d": 1, "L": 5, "e": 2}
+
+
+def test_r6108_r6111_valley_of_model_p(capsys):
+    """Stored quartics and one-loop masses at the valley of P; the scan of its Z2 characters."""
+    _program()
+    import e6_model_p as p
+    import e6_valley_p_proton as v
+    raw = json.loads((p.DATA / "e6_valley_p.json").read_text())
+    lam = dict(raw["most_negative_quartic"])
+    assert lam[.3162] > -1 > lam[.3391] > lam[.3742]
+    assert abs(lam[.1581] + .75) < 1e-3                            # supersymmetric limit
+    assert all(z[3] < 0 for z in raw["flat_pair"]["[m, lambda_AB, lambda_AB', half sum]"])
+    rows = raw["scalar_masses"]["valley m=0.3162"]
+    for z in rows:
+        assert abs(z["soft"] + z["qT"] - z["origin"]) < .02
+    negative = {(z["field"], z["qT"]) for z in rows if z["neutral_vacuum"] < -1}
+    assert negative == {("ec", -2), ("L/Hd", -3)}
+    v.characters(v.Labels(), 2)
+    out = capsys.readouterr().out
+    assert "'masses allowed': 1296" in out and "'no QQQL': 0, 'no uude': 0" in out
+
+
+def test_r6112_r6117_model_s5():
+    """Exact D-flat certificates of S5, S5b and S5c, and the stored vacuum V of S5c."""
+    from fractions import Fraction
+    from pathlib import Path
+
+    import sympy as sp
+    path = Path(__file__).parents[1] / "agents/opus-5.5-high/data/e6_model_s5.json"
+    raw = json.loads(path.read_text())
+    assert [raw[k]["rational"]["Weyl"] for k in ("S5", "S5b", "S5c")] == [300, 304, 324]
+    assert [raw[k]["generic"]["|Tr q|^2"] for k in ("S5", "S5b", "S5c")] == [864, 528, 432]
+    assert raw["orbit 0, |Tr q|^2"] == raw["orbit 5, |Tr q|^2"] == 0
+    for name in ("S5", "S5b", "S5c"):
+        here, there = (raw[name][k]["left-handed (3, 3b, weak, 6Y)"] for k in ("generic", "higgs"))
+        extra = {k: there[k] - here.get(k, 0) for k in there if there[k] != here.get(k, 0)}
+        assert extra == {"(0, 0, 1, -3)": 1, "(0, 0, 1, 3)": 1}      # doublets, no triplet
+        c = raw[name]["higgs"]["certificate"]
+        q, tr = c["6 q"], c["6 Tr q"]
+        for key, positive in (("with FI term", True), ("without FI term", False)):
+            n, x = c[key]["n"], Fraction(c[key]["c"])
+            assert len(n) == len(q) and min(n) >= 1 and (x > 0) == positive
+            assert all(sum(a * v[j] for a, v in zip(n, q, strict=True)) + x * tr[j] == 0
+                       for j in range(14))
+        assert sp.Matrix(q).rank() == 10
+    v = raw["S5c"]["vacuum V"]
+    on = sp.Matrix([y[1] for y in raw["vevs"]["on"]])
+    norm = sp.Matrix([[sp.Rational(x) for x in v["|v|^2, sum n q = -Tr q"]]])
+    assert on.rank() == 8 and min(norm) > 0
+    assert list(norm * on) == [-x for x in raw["S5c"]["higgs"]["certificate"]["6 Tr q"]]
+    assert v["W"] is None and v["generic coefficients, v = 0.4"]["u d d"] == 0
+    assert v["lowest order"]["Q d L"] == 1 and v["lowest order"]["Q u Hu"] == 2
+
+
+def test_r6118_r6123_quartic_and_top():
+    """Stored quartics of P and 2532; the order-2 top coupling of S5c on a coarse grid; running."""
+    import math
+
+    import numpy as np
+    _program()
+    import e6_top_running as run
+    import e6_top_s5c as top
+    raw = json.loads(top.DATA.with_name("e6_quartic_ec.json").read_text())
+    rows = raw["P [m_3/2 / M_s, lambda + lambda', 2 |mu|]"]
+    total = [a - b for _, a, b in rows]
+    assert max(total) < 0 and total == sorted(total, reverse=True)
+    fit = np.polyfit([1 / m for m, *_ in rows], [math.log(-x) for x in total], 1)
+    assert -2 < fit[0] < -1.4
+    half = next(v for k, v in raw.items() if k.startswith("2532: half sums"))["nu wins"]
+    assert min(half["25"]) < 3 * min(min(half[k]) for k in ("41", "43", "45")) < -12
+    exp, lit = top.z3()
+    assert np.allclose(exp, lit, atol=1e-9)
+    j1, j3 = top.d4()
+    assert abs(sum(c**2 for c in j1.values()) - 1) < 1e-12
+    assert np.allclose([abs(c) ** 2 for c in j3.values()], 1 / 6) and len(j3) == 6
+    data = json.loads(top.DATA.read_text())
+    light = [r for r in data["couplings"] if r["sectors (a, b)"][2] == [2, 1] and "I" in r]
+    assert len(light) == 4 and not any(r["massless exchange"] for r in light)
+    assert [r["fields"] for r in light if all(r["s, s' on in V"])] == [[124, 147, 107, 35, 137]]
+    table = top.unpack(data["tables"][0])
+    assert top.periods(table) < 1e-6 and top.patches(table)[1] < 1e-5
+    value = abs(top.integral(table, (4, 10, 12, 8)))
+    assert abs(value / 78.286 - 1) < .02
+    assert abs(78.286 / 4 / math.pi**2 - run.C5) < 1e-3
+    size = data["alpha' |v|^2 in V"]
+    assert abs(math.sqrt(size[1] * size[7]) - run.VACUA["V"]) < 1e-4
+    mssm = [(1e3, run.MSSM - run.SM)]
+    adj = 2 * run.OCTET + 2 * run.TRIPLET + run.XY
+    a, b = run.unify(lambda ms: mssm), run.unify(lambda ms: [*mssm, (3e12, adj)])
+    assert abs(a["sin^2"] - .2137) < 1e-3 and abs(a["alpha_s"] - .234) < 2e-3
+    assert abs(b["sin^2"] - .2316) < 1e-3 and abs(b["alpha_s"] - .1203) < 2e-3
+    pole = [run.top(run.C5 * g**3 * run.VACUA["V"], [*mssm, *x], ms)[1] for g, ms, x in (
+        (.9949, 5.243e17, []), (1.495, 7.878e17, [(2.218e12, adj - run.TRIPLET),
+                                                 (3.641e12, run.TRIPLET)]))]
+    assert abs(pole[0] - 62) < 1 and abs(pole[1] - 163.4) < 1
+
+
+def test_r6124_r6127_scalar_masses_of_2532():
+    """Masses of the theta^3 scalars from the stored nodes, the D-flat u^c pair, the contacts that
+    any mass for the pairs allows, and the coupling of B-L."""
+    import numpy as np
+    _program()
+    import e6_fi_2532 as fi
+    import e6_proton_masses_2532 as pm
+    import e6_scalar_masses_2532 as sm
+    m = fi.model()
+    mass = sm.masses(m)                                  # half of the units of g_a^2
+    order = sorted(mass, key=lambda i: mass[i]["m2"])
+    assert len(mass) == 28 and order[:3] == [292, 228, 276]
+    assert np.allclose([2 * mass[i]["m2"] for i in order[:3]], [-52.7, -47.4, -44.5], atol=.1)
+    assert max(2 * v["tail error"] for v in mass.values()) < 6
+    flat = sm.vacuum(m, mass, [(i, i) for i in mass])
+    assert flat[0] == -np.inf and flat[1]["D-flat"] == {228: .5, 292: .5}
+    # (T, W): twice L minus d is QQQL, L minus d is QL u* d*
+    d, pair, wt = np.array([24, -2]), np.array([24, 2]), {}
+    for k in "QudL":
+        q = np.array([m.F[i]["q"] for i in m.f[k] if m.F[i]["k"] == fi.FAMILY[k]])
+        wt[k] = np.round(q @ np.array([m.gi @ m.trace, fi.U1["W"]]).T)[0]
+    assert (3 * wt["Q"] + wt["L"] == 2 * pair - d).all()
+    assert (wt["Q"] + wt["L"] - wt["u"] - wt["d"] == pair - d).all()
+    x = pm.x_coupling(m)
+    assert np.allclose([x["k_Y"], x["k_B-L"], x["k_X"]], [10 / 3, 16 / 3, 16 / 5])
+    data = json.loads(pm.DATA.read_text())["sets"]
+    assert data["example 1"]["massless pairs QudLe"] == [0, 0, 1, 1, 1]
+    assert data["example 1"]["contacts of massless fields"] == []
+    assert data["A + (1,0)"]["neutral fermions, massless, massless with nu^c"][2] == 0
+
+
+def test_r6128_r6133_s5c_at_a_high_scale():
+    """Adjoint masses and charm of V; the couplings, Higgs and top with everything at m_S; the
+    top coefficient with the independent integrand on a small sample."""
+    import numpy as np
+    _program()
+    import e6_charm_running as charm
+    import e6_high_scale as hs
+    import e6_top_recheck as rc
+    assert abs(charm.sympy_check()) == 1                                # |m_A| = m_3/2
+    data = json.loads(charm.DATA.with_name("e6_charm_s5c.json").read_text())
+    assert all("W is not" in v for v in list(data["R symmetry"].values())[:3])
+    assert abs(data["(y_c / y_t) / |zeta|, l = 0"] - 1.62) < .01
+    for key in ("charm slope: |conjugate|, |holomorphic|",):
+        assert data[key][0] < 1e-3 * data[key][1]
+    low = hs.standard(173.34, 125.15, .1184)(np.log(1.2209e19))         # 1307.3536, eq. (61)
+    assert np.allclose(low[:4], [.6154, .5055, .4873, .3825], atol=1e-3)
+    assert abs(low[4] + .0143) < 1e-3
+    r = hs.solve(n=8, lo=1e7, hi=1e14)
+    assert 6e8 < r["m_S"] < 9e8 and abs(r["alpha_3 predicted"] - .098) < .001
+    far = hs.run(1e12)
+    assert far["d12"] < -4 and abs(far["d32"]) < .4
+    tan = hs.higgs(r["m_S"])["no mixing"][1]
+    assert abs(tan - 1.466) < .01
+    assert abs(hs.higgs_mass(r["m_S"], tan) - hs.MH) < .01
+    need = hs.run(r["m_S"], tan)
+    assert abs(need["y_t(M_s)"] / hs.C5 / need["g_st"] ** 3 / hs.SS - .80) < .02
+    vac = json.loads(hs.DATA.with_name("e6_high_scale_vacuum.json").read_text())
+    mass, yuk = np.array(vac["Hu L"]), np.array(vac["L Hu N, light Hu"])
+    light = [i for i in range(mass.shape[1]) if (mass[:, i] < 0).all()]
+    assert light == [0, 1] and all((yuk[i] == 0).sum() == 1 for i in light)
+    args, c = rc.setup()
+    assert abs(c - 18**-.5) < 1e-9 and rc.jumps(args) < 1e-6
+    z, err, bad = rc.integrate(args, 30000)
+    assert bad == 0 and abs(abs(z) * c - 78.29) < 4 * err * c < 30
+
+
+def test_r6134_r6139_s5c_thresholds_and_large_torus():
+    """Torus integral against the closed form, the couplings with thresholds, the lattice listing
+    of the large torus against its unboosted cut, and the stored numbers of both limits."""
+    import numpy as np
+    _program()
+    import e6_large_torus_s5c as lt
+    import e6_thresholds_s5c as th
+    got, want = th.torus_check(.2 + 2.1j, .3 + 1.2j)
+    assert abs(got - want) < 1e-6
+    data = json.loads(lt.DATA.with_name("e6_thresholds_s5c.json").read_text())
+    c, w, y = data["Delta_a/k_a, rational point (colour, weak, Y)"]
+    shift = (y - w) / 2 / np.pi, (c - w) / 2 / np.pi
+    assert np.allclose(shift, (-.143, -.095), atol=1e-3)
+    assert np.allclose(*data["b_a/k_a: partition function, spectrum"][:1], data[
+        "b_a/k_a: partition function, spectrum"][1]["rational"], atol=1e-3)
+    r = th.compare(*shift, th.CASES[:1])[th.CASES[0]]
+    assert abs(r["alpha_3(M_Z)"] - .0995) < 5e-4
+    data = json.loads(lt.DATA.read_text())
+    r = th.compare(*data["(-0.4x, -x), points with l = 0"][1]["delta"], th.CASES[1:])
+    assert abs(r[th.CASES[1]]["alpha_3(M_Z)"] - .118) < 5e-4
+    good = {x["A"]: x["six entries"] for x in data["(-0.4x, -x), points with l = 0"]}
+    s = [lt.ratios(good[a], (1, 0, 0))[1] for a in (22.6, 25., 29.5)]
+    assert np.allclose(s, (.0050, .0030, .0012), atol=1e-4)
+    rng = np.random.default_rng(0)
+    vevs = np.exp(rng.uniform(-4, 0, (2000, 3)))
+    bad = data["(0, -3x), l = 0: A, |l|, six entries"]
+    assert all(x[1] < 2e-3 for x in bad)
+    assert min(lt.ratios(bad[0][2], v)[1] for v in vevs) > .2
+    assert lt.ratios(bad[1][2], (1, 0, 0))[1] > .28
+    # vectors of a shifted lattice by boosted length: same sum as with the unboosted cut
+    b = lt.boost(np.vstack([[[.3, .1], [-.2, .25]], np.zeros((6, 2))]))
+    assert np.allclose(b @ np.diag([1] * 8 + [-1] * 2) @ b.T, np.diag([1] * 8 + [-1] * 2))
+    g = b @ b.T
+    c = np.r_[.5, np.zeros(9)]
+    n, m = th.short(g, c, 3.) + c, th.short(np.eye(10), c, 6.1) + c
+    assert len(n) == (np.einsum("ni,ij,nj->n", m, g, m) <= 3 + 1e-9).sum()
+
+
+def test_r6140_r6147_s5c_mirror_symmetry_and_vacuum():
+    """S5c: V21 obeys the rules, the mirror P is exact, V20 keeps sigma, and V18 solves F = D = 0
+    with one massive down quark and one massive charged lepton."""
+    from fractions import Fraction
+
+    import numpy as np
+    _program()
+    import e6_v21 as v
+    import e6_v21_v18 as end
+    import e6_v21_vacuum as vac
+    t = v.Table()
+    s = t.sing
+    n = v.dflat(t, [s[i] for i in v.V21])
+    assert min(n) > 0 and len(t.hyper([s[i] for i in v.V21])) == 1
+    part, k, null = v.mirror(t)
+    assert null and (part[part] == np.arange(len(part))).all() and len(part) == 206
+    w = v.Vevs(t, [s[i] for i in v.V21], 3)
+    assert [len(w.terms((), d)) for d in range(3, 7)] == [0, 0, 0, 8]
+    # the F-term of field 38 holds 2*45 and then only mirror pairs, so the vev 2 must vanish
+    assert tuple(sorted((s[2], s[45]))) in w.terms((s[38],), 2)
+    phase, phases = vac.sigma(t, part, k)
+    half = Fraction(1, 2)
+    assert phase == half
+    m = {a: list(dict.fromkeys(b)) for a, b in vac.roles(t, [s[i] for i in v.V21]).items()}
+    q, u, hu, hd = (phases(i)[0] for i in (m["Q"][0], m["u"][0], 107, 204))
+    assert (q + u + hu) % 1 == half                            # the up quarks are allowed
+    light = Fraction(5, 12)                                    # the light odd d^c of V20
+    assert (q + light + hd) % 1 != half and (q + light + half + hd) % 1 == half
+    res = v.Residual(t, [s[i] for i in vac.V20])
+    assert res.type == [2, 6, 0]
+    for a, b, top in (("D", "d", 3), ("H", "L", 4), ("O", "Ob", 0), ("T", "Tb", 0), ("X", "Xb", 0)):
+        assert vac.bound(t, part, phases, res, m[a], m[b]) == top
+    r = end.spectrum(t, part, k, m, 1)
+    assert r["V"] < 1e-20 and r["massive even neutral fields"] >= 22
+    assert [sum(x > 0 for x in r[key]) for key in (
+        "D d", "H L", "up", "down, light d", "charged leptons, light L")] == [2, 2, 3, 1, 1]
+    four = json.loads((v.ROOT / "e6_v21.json").read_text())["quartics"]
+    assert len(four) == 18 and {round(x["size"]) for x in four} == {8, 34, 38}
+
+
+def test_r6154_r6159_s5c_light_content_and_v12():
+    """The stored forces with the content of V20, V18 and V12; V12 has no F term to order 5; the
+    hidden meson is odd; V18 has 22 massive neutral fields and QQQL starts at order 4."""
+    import numpy as np
+    _program()
+    import e6_v18_family as f
+    data = json.loads((f.ROOT / "e6_v18_forces.json").read_text())
+    for name, scale in (("V (0 pairs)", 1.3e8), ("V20 (4 pairs)", 4.1e10), ("V18 (5 pairs)",
+                        1.3e11), ("V12 (6 pairs)", 3.8e11)):
+        x = data[name]
+        assert abs(x["edge of weak coupling"]["m_S"] / scale - 1) < .06
+        fit = x["fit of R6137-R6139 (A, one mass / exotics equal at M_s)"]
+        assert all((y[1] is None) == (name[:3] != "V (") for y in fit)
+    v12, v18 = f.Model(f.units(f.V12), 0), f.Model(f.units(f.V18), 1)
+    assert len(v12.on) == 12 and not f.sources(v12) and f.sources(v18)
+    size, broken, _ = f.flat(f.units(f.V12))
+    assert size > 0 and broken == 8                            # D-flat, only hypercharge left
+    assert f.low(f.MESON, v18.on) is None and f.low(f.MESON * 2, v18.on) == 27
+    assert v18.solve() < 1e-20
+    even = [f.S[i] for i in f.EVEN]
+    assert int((np.linalg.svd(v18.matrix(even, even, top=4))[1] > 1e-8).sum()) == 22
+    qqql = json.loads((f.ROOT / "e6_v18_family.json").read_text())["meson, V18"][
+        "Q Q Q L: {L: {order: number of Q triples}}"]
+    assert min(int(k) for x in qqql.values() for k in x) == 4
+
+
+def test_r6148_r6153_p2_and_p3():
+    """Selection rules from the stored labels, the vevs that could break the weak SU(3), the
+    valley against g^2 and the Fayet-Iliopoulos masses of the 5D scalars."""
+    import numpy as np
+    _program()
+    import e6_joint_valley as jv
+    import e6_model_p as mp
+    import e6_models_p23_rules as r
+    import e6_region_masses as em
+    data = {k: json.loads(jv.OUT.with_name(f"e6_{k}.json").read_text())
+            for k in ("fi_sign", "joint_valley", "bulk_scalars", "weak_su3")}
+    for tag, pairs, broken, contacts in (("P2", [1, 1, 0, 2], False, [0, 1, 1, 1]),
+                                         ("P3", [4, 4, 2], True, [1, 1, 1, 1])):
+        m = r.model(tag)
+        v = em.Vacuum(m, r.need(m), bulk=True)
+        flat, brk = em.flat_fields(m, v.fields, 1), r.triplet(m)[1]
+        assert bool(set(flat) & brk) == broken and not m.trilinears()
+        for on, rank, bad in ((r.phi(m), [0] * len(pairs), [0] * 4), (flat, pairs, contacts)):
+            on = mp.closed(m, on)
+            assert [em.rank(m.some_order(m.f[k], m.f[k + "b"], on), m.f[k], m.f[k + "b"])
+                    for k in r.need(m)] == rank
+            assert [int(z) for z in em.proton_some_order(m, on).values()] == bad
+    # P: the weak SU(2) that stands alone fails, the one inside an SU(3) does not
+    for z in data["fi_sign"]["condensate"]:
+        for y in z["readings"]:
+            assert (y["|phi|^2 charged"] > 0) == (y["kind"] == "weak SU(2) alone")
+    joint = {(t, z["m"]): z for t, y in data["joint_valley"].items() for z in y}
+    assert joint["P2", .3162]["condensate"][-1] == {"g2": .3, "lost": True}
+    assert all(z["Hessian/1e-4"][0] > 0 and z["dV/dln m"] < 0 for y in joint.values()
+               for z in y["condensate"] if "V" in z)
+    # the first 5D scalar of the list is negative, with the condensate on, in the three valleys
+    low = {t: data["bulk_scalars"][t + " valley"]["0.3162"] for t in ("P", "P2", "P3")}
+    assert np.allclose([low[t][0][3] for t in low], [-11.5, -11.55, -18.59], atol=.02)
+    assert {t: z[1][0] for t, z in low.items()} == {"P": "N", "P2": "Q", "P3": "Q"}
+    assert low["P2"][1][3] < -8 and low["P3"][1][3] < -1
+    assert all(z["both"] == 0 for z in data["weak_su3"]["P2"])
+
+
+def test_r6160_r6163_s5c_blind_test():
+    """The stored blind test: checks of the integrals, the four verdicts, the light coloured state
+    and the count of planes with its chance probability."""
+    import math
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    d = json.loads((root / "e6_down_leptons_s5c.json").read_text())
+    frozen = json.loads((root / "e6_down_frozen.json").read_text())["A = 25.0"]
+    error = d["largest error: phases of the four products, closure of the orderings"]
+    assert error["phases"] < 1e-9 and max(error.values()) < .01
+    assert d["V: lowest order of Q d H_d and L e H_d with the theta^4 Higgs"] == [4, 4]
+    five = d["|I|, five fields, A = 22.6, 25, 29.5"]
+    assert len(five) == 38 and five["195 53 204 28 178"][1] > .9 * five["195 159 107 35 137"][1]
+    for name, zero in (("V21, A = 25.0", False), ("V18, six stored solutions, A = 25.0", True)):
+        x = {k: d[name][k]["5, 50, 95 %"] for k in ("b/t", "tau/t", "s/b", "mu/tau")}
+        assert all(25 < x[k][1] / frozen[k] < 45 for k in ("b/t", "tau/t"))
+        assert (x["s/b"][2] < 1e-9 and x["mu/tau"][2] < 1e-9) == zero
+    top, charm = (v for k, v in d["lightest exchange: mass, share, side"].items()
+                  if k[:9] in ("(195, 159", "(124, 147"))
+    assert all(.14 < z["mass"] < .163 and z["share"] > 1 for z in top) and charm == [None] * 3
+    ratio = "|I| Q124 u147, Q195 u159, ratio"
+    kinds = [z[ratio][0][2] for c in d["chance: planes of the nine limits"]
+             if c["A"] and not c["massless extras"] for z in c["kinds"]]
+    low, high = frozen["c/t"] / 2.4, .0028 * 2.4                   # window of the frozen report
+    assert sum(low < z < high for z in kinds) == 1 and len(kinds) == 5
+    hit = math.log10(2.4 ** 2) / 4                                 # log-uniform between 1e-4 and 1
+    assert abs(1 - (1 - hit) ** (len(kinds) + 1) - .72) < .01      # the sixth is in R6138
+
+
+def test_r6164_r6168_and_r6301_r6305_s5c_decision():
+    """Stored censuses of S5c and their check with independent code."""
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    d, exact, pairs, census, forces = (json.loads((root / f"{n}.json").read_text()) for n in (
+        "e6_s5c_decision", "s5c_check_exact", "s5c_check_pairs", "s5c_check_census",
+        "s5c_check_forces"))
+    even = [set(on) for on, rank, meson in d["parities"] if rank == 8 and meson == "even"]
+    assert [len(x) for x in even] == [24, 24] and even[0] != even[1]
+    assert d["exact"]["minimal monomials of W, by order"] == {"4": 9, "5": 18, "18": 342, "20": 45}
+    # the maximal sets contain no term, and one more field always brings one
+    for x in exact.values():
+        terms = [frozenset(t) for t in x["terms"]]
+        assert len(terms) == 414 and len(x["maximal"]) == 364
+        field = sorted(set().union(*terms))
+        assert set(field) in even
+        for s in ({i for b, i in enumerate(field) if mask >> b & 1} for mask in x["maximal"]):
+            assert not any(t <= s for t in terms)
+            assert all(any(t <= s | {i} for t in terms) for i in set(field) - s)
+    count = pairs["strict, N=2 rule"]
+    assert count["no D-flat"] + count["extra U(1)"] + count["hypercharge only"] == 364
+    ranks = [json.loads(k.replace("(", "[").replace(")", "]")) for k in count if k[0] == "("]
+    assert max(sum(k[:2]) for k in ranks) == 6                     # seven D-d^c pairs are needed
+    supports = {tuple(sorted(s)) for s in d["census"]["supports"]}
+    assert len(supports) == 384
+    assert supports == {tuple(sorted(s)) for s in census["strict"]["supports"]}
+    assert not any(t <= set(s) for t in terms if len(t) < 6 for s in supports)
+    assert len(d["one pair, census"]["supports"]) == 96
+    miss = [x["A = 25, m_S = m_3/2"]["miss of 1/alpha_1, 1/alpha_3"][0] for x in d["forces"]]
+    assert -3 < min(miss) and max(miss) < -2.1
+    low, high = forces["A = 25"]["miss of 1/alpha_1"]
+    assert abs(low - min(miss)) < .3 and abs(high - max(miss)) < .3
+    assert -2.1 < forces["A = 25, both"][0] and forces["A = 25, both"][1] < -1.2
+
+
+def test_r6169_r6172_s5c_with_computed_couplings():
+    """F = 0 recomputed from the 27 stored couplings and vevs; signs; forces in the mass box."""
+    from itertools import permutations
+    from pathlib import Path
+
+    import numpy as np
+    d = json.loads((Path(__file__).resolve().parents[1] /
+                    "agents/opus-5.5-high/data/e6_six_couplings.json").read_text())
+    c = d["couplings"]
+    known = c["|I| of 5 7 23 29 33 at |z| = 0, 0.2, 0.5: D4 classes"]
+    assert np.allclose(known, c["closed formula, currents on fields (i, j): terms"]["(3, 4)"][0],
+                       rtol=1e-4)
+    assert max(max(x[2:4]) for x in c[
+        "largest |c / (sign F(moved z)) - constant| of the 18 couplings; closure"]) < 3e-3
+    on = (8, 10, 11, 20, 21, 22, 25, 26, 27, 29, 31, 33, 35, 38, 40)
+    good = {x["row"] for x in d["box"]}
+    assert good == {0, 1, 3, 7, 8, 9, 11, 13}
+    for i in good:
+        x = d["vacua"][i]
+        vev, force = dict(zip(on, (complex(*y) for y in zip(*x["vevs"], strict=True)),
+                              strict=True)), {}
+        assert len(x["W"]) == 27
+        for fields, value in x["W"]:
+            for k, f in enumerate(fields):
+                rest = [vev.get(j, 0) for m, j in enumerate(fields) if m != k]
+                term = complex(*value) * np.prod(rest) * (1.3 if len(fields) == 5 else 1)
+                if term:
+                    force.setdefault(f, []).append(term)
+        assert set(force) == {3, 5, 6, 23, 24, 28}
+        assert all(abs(sum(t)) < 3e-3 * max(map(abs, t)) for t in force.values())
+        assert x["lightest"][0] > 1.2 * x["forces"][0]["equal masses"]["g_st"] * max(x["|vevs|"])
+        # R = -1 for the third sextet
+        r = {p: complex(*v) for p, (_, v) in zip(permutations(range(3)), x["W"][21:], strict=True)}
+        assert abs(1 + r[1, 0, 2] * r[0, 2, 1] * r[2, 1, 0] / (
+            r[0, 1, 2] * r[1, 2, 0] * r[2, 0, 1])) < 3e-3
+    # tori 0, 7 and 8 have an almost massless W that the first list of states missed (R6194)
+    box = [x for x in d["box"] if x["row"] not in (0, 7, 8)]
+    equal = [x["equal masses"][0] for x in box]
+    assert -4.1 < min(equal) and max(equal) < -2.57
+    assert {x["row"] for x in box if x["share |1/alpha_1| < 2"]} == {9, 11}
+    assert max(x["share |1/alpha_1| < 2"] for x in box) < .05
+    assert max(x["range 1/alpha_1"][1] for x in box) < -1.55
+    y = [x["y(M_s)"] for x in d["yukawas"] if x["row"] in (9, 11)]
+    assert len(y) == 2 and max(map(max, y)) < .033 and all(max(a) < 2.2 * min(a) for a in y)
+
+
+def test_r6173_r6176_level_two_adjoints_and_p2():
+    """Untwisted adjoints of the level-2 factors by twist; stored string masses of P2."""
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    d = json.loads((root / "e6_next_class.json").read_text())
+    twists = Counter()
+    for x in d["direct"] + d["order-2 quotients"]:
+        twists[x["twist"]] += 1
+        for name, where in x["adjoints by sector"]:
+            if name.endswith("_2"):
+                assert where.get("0", 0) == (x["twist"] == "Z6-II")
+    assert twists == {"Z6-I": 31, "Z6-II": 1}
+    p = json.loads((root / "e6_scalar_masses_p2.json").read_text())
+    at = {y: {(x[0], x[1]): x[3] for x in z} for y, z in p["bulk"].items()}
+    low = at["1/20"]                                          # y^2 = m_3/2^2 / 2: 0.316 M_s
+    assert low["N", -18.0] == -16.8 and low["Q", -6.0] == low["dbar", -6.0] == -4.42
+    shift = [at[y]["N", -18.0] + 18 for y in ("1/50", "1/32", "1/20", "61/1000")]
+    assert shift == sorted(shift) and shift[0] < .6              # vanishes with m_3/2
+
+
+def test_r6177_r6184_siblings_of_s5c_and_the_model_3_0():
+    """Stored census against the mass formula; stored tests of the sibling (3, 0)."""
+    from pathlib import Path
+
+    import numpy as np
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    census = json.loads((root / "e6_siblings.json").read_text())
+    assert len(census) == 16 and sum(c["shifts"] for c in census) == 2157
+    assert sum(c["families"].get("3", 0) for c in census) == 71
+    total = float(sum(Fr(1, int(c["order of O(I)"])) for c in census))
+    assert abs(total / 3.0428852096574e-8 - 1) < 1e-12              # Conway-Sloane mass formula
+    for c in census:
+        assert round(np.linalg.det(np.array(c["gram of I"], float))) == 3072
+    d = json.loads((root / "e6_model_30.json").read_text())
+    spec, sym = d["setup"]["spectrum"], d["setup"]["symmetry"]
+    assert spec["two methods agree"] and spec["generic"]["Weyl fermions, vectors"] == [190, 24]
+    assert "Qb" not in spec["generic"]["content"]
+    v = d["vectors"]
+    assert v["(3,0) rational"] == v["(3,0) rational, partition function"] == [14, 14]
+    assert v["S5c rational"] == v["S5c rational, partition function"] == [14, 22]
+    assert v["(3,0) generic"] == [14, 10] and v["S5c with the light Higgs"] == [14, 14]
+    assert sym["charm 28"]["|I| at z = 0"] < 1e-12 < sym["top 28"]["|I| at z = 0"]
+    rows = d["vacua"]
+    miss = [x["box, m_S free"]["smallest largest miss in the box"] for x in rows]
+    assert len(miss) == 16 and sum(x < 2 for x in miss) == 9 and min(miss) > 1.85
+    assert max(x["box, m_S free"]["share of the box below 2"] for x in rows) < 1e-4
+    q0, all_neutral = (d["down"][f"orders of Q0 d_j L_k: {k}"] for k in ("vevs SET", "all neutral"))
+    assert min(x for r in q0 for x in r if x is not None) == 6 and min(map(min, all_neutral)) == 4
+    assert all(d["down"][f"orders of Q{i} d_j L_k: vevs SET"][1][3] == 1 for i in (1, 2))
+    least = [x["least of the larger, over the angle: order 1; orders 1 and 2"][1]
+             for x in d["down"]["y / y_t"]]
+    assert len(least) == 25 and min(least) > .14                 # measured: 0.015 and 0.024
+
+
+def test_r6340_r6350_dot_lattices():
+    """The stored hypercharge direction of one model has F.F = 4 and F.h integral; det I = 192."""
+    from pathlib import Path
+
+    import numpy as np
+    _program()
+    import e6_dot_lattices as dl
+    import e6_dot_three as three
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    models = json.loads((root / "e6_dot_three_models.json").read_text())
+    for row in models.values():
+        net, = set(row["net Q u d L e"])
+        assert net in (2, 6) if row["levels"] == [2, 2] else net == 3
+    row = models["golay 21 susy"]
+    x = dl.Lattice(row["lattice"])
+    f, h = np.array(row["F"]) @ x.b, three.shift(x, row)
+    assert round(np.linalg.det(x.b @ x.g @ x.b.T)) == 192
+    assert abs(f @ x.g @ f - 4) < 1e-9 and abs(f @ x.g @ h - round(f @ x.g @ h)) < 1e-9
+    # F.F = k_Y / 2 + 2 k_3 / 3 + k_2 / 2 = 4, the least even norm when 2 is a root (R6349)
+    least = {(a, b): 2 * (4 - Fr(2 * a, 3) - Fr(b, 2)) for a in (1, 2) for b in (1, 2)}
+    assert least == {(1, 1): Fr(17, 3), (1, 2): Fr(14, 3), (2, 1): Fr(13, 3), (2, 2): Fr(10, 3)}
+
+
+def test_r6186_r6189_r6250_r6252_z6i_class():
+    """Stored census of the Z6-I class; norms, order and levels of the 13 stored shifts."""
+    from pathlib import Path
+
+    import numpy as np
+    _program()
+    import e6_z6i_scan as sc
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    d = json.loads((root / "e6_z6i_class.json").read_text())
+    rows = d["invariant lattices"]
+    assert Counter(x["det"] for x in rows) == {768: 25, 192: 21}
+    assert len({(x["det"], x["norm 4"], x["roots"]) for x in rows}) == 46
+    assert sum(x["classes of h"] for x in rows) == 81974
+    outside = Counter()
+    for x in rows:
+        for k, n in x["equal numbers of Q,u,d,L,e outside SU(5)"].items():
+            outside[int(k)] += n
+        if x["three-family groups (all inside SU(5), no adjoint)"]:
+            assert x["inside SU(5)"]["3"] > 0 and x["det"] == 768
+    assert not any(k % 2 for k in outside) and max(outside) == 16
+    free = d["(-1)^F e(p.delta), three families without tachyon"]
+    assert Counter(x["case"] for x in free) == {"A": 3, "B": 10}
+    for x in free:
+        h, f = (np.array(x[k]) / 216 for k in ("216 h", "216 delta"))
+        assert not any(x["tachyons"])
+        ff, fh = f @ sc.G24 @ f, f @ sc.G24 @ h
+        assert round(ff, 6) % 2 == 1 and abs(2 * fh - round(2 * fh)) < 1e-6
+        assert (h[:6] == h[6:12]).all() and (f[:6] == f[6:12]).all()  # exchange
+    twist = d["theta (-1)^F: three families, all with a tachyon candidate"]
+    assert len(twist) == 19 and all(x["tachyons"] for x in twist)
+
+
+def test_r6190_r6196_s5c_top():
+    """Tori without a light W, the control margin with the full list of states, and the four tests
+    (top, charm, pairs, forces) recomputed from the stored points."""
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    d = json.loads((root / "e6_s5c_top.json").read_text())
+    old = json.loads((root / "e6_six_couplings.json").read_text())["vacua"]
+    mass = {x[0]: x[3] for x in d["gauge"]}
+    light = {k for k, m in mass.items() if m < .01}
+    assert light == {0, 6, 7, 8, "from 0, s = 5"}
+    for i in (1, 3, 9, 11, 13):
+        x = old[i]
+        margin = mass[i] / x["forces"][0]["equal masses"]["g_st"] / max(x["|vevs|"])
+        assert 1.25 < margin < 2.95
+    up = d["bound"]["up entries by order (Q, u, vevs, 2 = odd in the moduli)"]
+    assert [k for k, v in up.items() if v] == ["2"] and all(40 in x[2] for x in up["2"])
+    assert len(d["bound"]["rows"]) == 384 and d["bound"]["unbounded without a cap"] == 384
+    assert d["vectors"]["charged"] == 22 and d["vectors"]["neutral"] == 14
+    assert d["weights"]["gcd of 5 x weight on them"] == 15
+    rows = [x for x in d["serve"] if x["torus"] not in light]
+    rows += [x["judge"] for x in d["tuned"] if "judge" in x and x["start"] != 0]
+    rows += [x["judge"] for x in d["walk"] if "judge" in x]
+    top = []
+    for x in (x for x in rows if "draws" in x):
+        y, miss = [q["y_t"] for q in x["draws"]], [
+            max(map(abs, q["misses, best corner"])) for q in x["draws"]]
+        charm = x["|I|"][1] <= .1 * x["|I|"][0]
+        assert not (min(y) >= .3 and charm and min(miss) < 2)
+        assert all(q["pairs below m_S"] == 0 for q in x["draws"])
+        top.append(max(y))
+        if min(y) >= .3 and charm:
+            assert min(miss) > 2.1
+    assert .67 < max(top) < .69
+
+
+def test_r6260_r6265_z6i_yukawa_orders():
+    """Counts of the scan; norms, tachyons and the table of orders of the stored spectra."""
+    from pathlib import Path
+
+    import numpy as np
+    _program()
+    import e6_z6i_scan as sc
+    import e6_z6i_states as st
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    d = json.loads((root / "e6_z6i_yukawa_orders.json").read_text())
+    total = [sum(x[k] for x in d["scan"]) for k in (
+        "classes done", "three families", "and no tachyon")]
+    assert total == [209682, 1311, 317] and len(d["scan"]) == 25
+    models = {x["n"]: x for x in d["models"]}
+    good = {n: [f for f in x["readings"] if f.get("pass")] for n, x in models.items()}
+    good = {n: f for n, f in good.items() if f}
+    assert (len(models), len(good)) == (198, 45)
+    pairs = {n: min(sum(f["pairs"].values()) for f in r) for n, r in good.items()}
+    assert pairs[169] == min(pairs.values()) == 14 and pairs[13] == 38
+    quiet = {n for n, r in good.items() if any(
+        f["detail"]["QQQL"][0] == f["detail"]["uude"][0] == "> 2" for f in r)}
+    assert {n for n in quiet if pairs[n] == 24} == {103, 108, 114, 115}
+    for x in models.values():
+        f = np.array(x["216 delta"]) / 216
+        assert round(f @ sc.G24 @ f, 6) % 2 == 1
+    assert not st.Model(models[169]).tachyons()
+
+
+def test_r6360_r6366_order_three_quotients():
+    """D_1 of the exchange, the ten quotients against the engine, and the 723 classes."""
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    d = json.loads((root / "quotient_three.json").read_text())
+    for name, x in d["geometry"].items():
+        if name[:2] in ("A ", "B "):                          # exchange of two E6 blocks
+            assert x["theta^1"]["3-rank of H1"] == 0 and x["theta^1"]["D^2"] in (1, 4)
+    assert len(d["engine"]) == 10
+    for x in d["engine"]:
+        want = [(p + 2 * c) / 3 + n for p, c, n in zip(
+            x["parent net"], x["chi"], x["new sectors"], strict=True)]
+        assert max(abs(a - b) for a, b in zip(want, x["engine"], strict=True)) < 1e-9
+        assert x["sum of |differences| over all charges"] == 0
+    assert d["model"]["net"][0] == [3] * 5 and d["model"]["tachyons"] == 0
+    assert "A4_2" in d["model"]["group"]
+    low = json.loads((root / "quotient_three_low_rank.json").read_text())
+    assert Counter(x["rank"] for x in low.values()) == {12: 6, 10: 5}
+    assert sum(x["orbits"] for x in low.values()) == 723
+    assert {n for x in low.values() for n, _ in x["outside SU(5)"]} == {0, 2, 4, 8}
+    assert any(n == 3 for x in low.values() for n, _ in x["inside SU(5)"])
+    full = json.loads((root / "quotient_three_rank12.json").read_text())
+    assert len(full) == 37
+    for x in full + [y for z in low.values() for y in z["engine"]]:
+        assert not any(x["engine minus count, by sector"]) and x["tachyons"] == 0
+
+
+def test_r6440_r6444_parity_of_families():
+    """Contents allowed by the anomalies (exact), and the stored models with odd net Q."""
+    from pathlib import Path
+
+    import sympy as sp
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    n = sp.symbols("Q u d L e")
+    dim, y = (6, 3, 3, 2, 1), [sp.Rational(*a) for a in ((1, 6), (-2, 3), (1, 3), (-1, 2), (1, 1))]
+    tr = sum(a * b * c for a, b, c in zip(dim, y, n, strict=True))
+    eq = [2 * n[0] - n[1] - n[2], 2 * (2 * n[0] * y[0] + n[1] * y[1] + n[2] * y[2]) - tr / 3,
+          2 * (3 * n[0] * y[0] + n[3] * y[3]) - tr / 3,
+          sum(a * b**3 * c for a, b, c in zip(dim, y, n, strict=True)) - sp.Rational(5, 12) * tr]
+    m = sp.Matrix(eq).jacobian(n)
+    one, two = sp.Matrix([1] * 5), sp.Matrix([0, -1, 1, -2, 1])
+    assert m.rank() == 3 and not any(m * one) and not any(m * two)
+    at = dict(zip(n, two, strict=True))
+    assert tr.subs(at) == 6 and tr.subs(dict(zip(n, one, strict=True))) == 0
+    rows = json.loads((root / "parity_q_models.json").read_text())
+    for x in rows:
+        a, k = x["N, k"]
+        p, t1, t3 = x["U+T2, T1, T3 of Q u d L e"]
+        assert [sum(z) for z in zip(p, t1, t3, strict=True)] == [
+            a + k * z for z in (0, -1, 1, -2, 1)]
+        assert not any(x["engine minus lattice"].values())
+        assert k or a % 2 == 0
+    assert {x["N, k"][0] for x in rows if x["N, k"][1]} == {1, 3, 5}
+
+
+def test_r6320_r6329_sixa_exchange():
+    """Frame shapes of the 36 classes and the stored counts of families by twist."""
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    d = json.loads((root / "e6_sixa.json").read_text())
+    cls = d["6A elements of O(N(E6^4))"]
+    swaps = [x for x in cls if sum(p != i for i, p in enumerate(x["perm"])) == 2]
+    assert len(cls) == 36 and len(swaps) == 4
+    planes = [p for x in swaps for p in x["planes"]]
+    assert Counter((round(p["D1"]), p["det I"]) for p in planes) == {(3, 432): 5, (9, 48): 1}
+    assert all(abs(p["D1"]**2 * p["det I"] - 3888) < 1e-6 for p in planes)
+    for p in (2, 3):
+        x = d[f"extra shift of order {p}"]["equal numbers of Q, u, d, L, e and nothing else"]
+        assert x and "Q 0" in d[f"extra shift of order {p}"]["net Q"]
+    other = d["other right twists"]
+    for p in (2, 3):
+        for twist, n in other[f"equal families, one extra shift of order {p}"].items():
+            assert 3 not in n, twist
+    assert "three families" in d["two extra shifts of order 2"]
+
+
+def test_r6380_threshold_tail():
+    """The part of the integral above the cut, on a known tower; the two stored calculations."""
+    from pathlib import Path
+
+    import numpy as np
+    from scipy.integrate import quad
+    _program()
+    import e6_thresholds_s5c as th
+    c = np.array([[38., 24., 5.], [3., 1.5, .4], [-2., 40., 7.], [11., 6., 90.]])   # levels n/6
+
+    def height(t):
+        x = np.exp(-2 * np.pi / 3 * t * np.arange(4)) @ c
+        return np.r_[x[0], x[1:] - x[0] / (4 * np.pi * t)]
+    b, d = th.fixed(lambda tau: height(tau.imag) + 0j)
+    assert np.allclose(b, c[0, 1:], atol=1e-7)
+    for i in (1, 2):
+        def f(t, i=i):
+            width = 1. if t >= 1 else 1 - 2 * np.sqrt(1 - t * t)
+            return width * (height(t)[i] - c[0, i]) / t
+        # fundamental domain, width at height t
+        want = quad(f, .75**.5, 1, epsabs=1e-11)[0] + quad(f, 1, 60, epsabs=1e-11, limit=200)[0]
+        want -= c[0, 0] / (4 * np.pi * 60)
+        assert abs(d[i - 1] - want) < 1e-5
+    data = Path(th.__file__).resolve().parents[1] / "data"
+    a = json.loads((data / "e6_thresholds_s5c.json").read_text())
+    a = a["Delta_a/k_a, rational point (colour, weak, Y)"]
+    own = json.loads((data / "local_thresholds.json").read_text())
+    own = [own[k]["Delta/k"] for k in ("colour", "weak", "Y")]
+    assert np.allclose(a, own, atol=2e-4)
+    assert np.allclose(own, (-7.0114, -6.4133, -7.3117), atol=1e-4)
+
+
+def test_r6390_weights_of_w_in_s5c():
+    """W on the 24 even fields has weight 1 modulo 3 at every order; the 27 low terms have 1."""
+    _program()
+    import verify_s5c_weights as v
+    one, two, three = v.main()
+    assert one == (1, True) and two[1] == 15
+    assert three[4] == [9, {5: 9}] and three[5] == [18, {5: 18}]
+    assert all(three[n][0] == 0 for n in (3, 6, 7, 8))
+
+
+def _stored(name):
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    return json.loads((root / f"{name}.json").read_text())
+
+
+def test_r6197_r6208_s5c_point_three():
+    """The own Kahler term counts half: delta at point 3 of s5c-joint, before and after."""
+    import numpy as np
+    _program()
+    from e6_s5c_kahler import total
+    # K = u + z u^2/4, x = s dK/ds: ln|s| = ln(x)/2 - z x/4 + O(x^2)
+    z, u = -13.7, 1e-6
+    x = u + z * u * u / 2
+    assert abs((np.log(u) / 2 - np.log(x) / 2) / x + z / 4) < 1e-3
+    d = _stored("e6_s5c_joint")
+    assert d["filter"]["supports"] == 384
+    sides = d["filter"]["by side"]
+    assert [sum(n for k, n in sides[s].items() if k.endswith("left 0")) for s in ("v1", "v2")] \
+        == [32, 32]
+    table = d["table"]["largest support with field 5"]
+    assert table["bottom 132 171 204"] == [2, [[10, 27]]]
+    for k, before, after in ((1, .993, 1.120), (2, .897, 1.153), (3, .499, .846)):
+        v = d[f"candidate {k}"]["verdict"]
+        x = np.array(v["vevs"])**2
+        old = np.array(list(v["zeta/kappa^2"].values())).sum(0)
+        new = total(v["zeta/kappa^2"], v["supports"])
+        delta = [-1.38**2 / 4 * float((1 - s) @ x) for s in (old, new)]
+        assert np.allclose(delta, (before, after), atol=2e-3)
+    p = _stored("s5c_point3_vacuum")
+    assert [round(p[f"point {k}"]["vevs of s5c-joint"]["own"][2], 2) for k in (1, 2, 3)] \
+        == [1.07, 1.10, .81]
+
+
+def test_r6210_r6216_siblings_top():
+    """Two groups of contents: twins with a double top, or a single top without parity."""
+    s = _stored("e6_siblings_top")
+    twins = {k for k, v in s.items() if v["Q = u = e"]}
+    assert len(s) == 82 and len(twins) == 59
+    for k, v in s.items():
+        assert v["D d = H L"] == (k in twins)
+        d, h, dc, le = v["D, H, d, L"]
+        assert (d == h and dc == le) or k not in twins
+        for mono in v["monomials"]:
+            _, order, families = mono.split()
+            if k not in twins:
+                assert families == "one"
+            elif int(order) < 2:
+                assert families == "two"
+        if k not in twins:
+            assert "passes" not in v["Z2, generic torus: neutral fields, outcomes"][1]
+            assert "passes" not in v["Z3, generic torus"]
+    empty = "(1,0) (3,7) (3,8) (4,1) (2,0) (2,5) (4,0) (4,5) (6,0) (7,2) (7,4) (10,0) (10,6)"
+    for name in empty.split():
+        v = s[f"({name[1:-1].replace(',', ', ')}, 0)"]["one-family top, exotics heavy"]
+        assert v["complete"] and v["maximal sets"] == 0, name
+
+
+def test_r6230_r6234_z6i_su4():
+    """f(z) has unit residue; tachyons of the sectors that the old factor i did not touch."""
+    _program()
+    import e6_z6i_even as even
+    import numpy as np
+    for tau in (.137 + 1.21j, .31 + .93j):
+        z = np.array([1e-4 + 5e-5j])
+        assert np.allclose(z * even.flat(z, tau), 1, atol=1e-6)
+    d = _stored("e6_z6i_su4")
+    rows = {}
+    for sector, dim, _, _, _, _, total, error, _ in d["masses"]:
+        rows.setdefault((sector, dim), []).append((total, error))
+    assert min(rows["3.0", 1])[0] == -73.4
+    for sector in ("1.0", "1.1"):
+        assert max(t + 3 * e for t, e in rows[sector, 4]) < 0
+
+
+def test_r6266_r6271_z6i_forces():
+    """Which spectra can fit the forces, the one-number miss and the sextets."""
+    s = _stored("e6_z6i_forces")["spectra"]
+    assert len(s) == 45
+    never = {k for k, v in s.items() if v["missing (fermions only, with scalars)"][1] > 1e-6}
+    scalars = {k for k, v in s.items() if v["missing (fermions only, with scalars)"][0] > 1e-6}
+    assert never == {"50", "164", "166"} and scalars - never == {"24", "119", "172"}
+    assert all(10.95 < v["D"]["miss"] < 13.45 for v in s.values())
+    sextet = {k for k, v in s.items() if "(2, 0, 1, -2)" in v["fermion types (copies, b1, b2, b3)"]}
+    assert sextet == set("10 25 39 41 46 47 62 65 75".split())
+    more = [0, 0]
+    for v in s.values():
+        b = [sum(n * x[i] for n, *x in v["fermion types (copies, b1, b2, b3)"].values())
+             for i in range(3)]
+        more = [more[0] + (b[0] > b[2] + 1e-3), more[1] + (b[0] > b[1] + 1e-3)]
+    assert more == [44, 34]
+    delta = [v["delta(1/alpha_i)"] for v in s.values() if v.get("delta(1/alpha_i)")]
+    assert len(delta) == 18
+    assert all(-.125 < a - b < .265 and 0 < a - c < .405 for a, b, c in delta)
+
+
+def test_r6310_r6532_s5c_soft_masses():
+    """Orders of the leftover masses, the hidden quark mass and the energy bound."""
+    s = _stored("e6_s5c_soft_masses")
+    pairs = ("octet 1", "octet 2", "triplet 1", "triplet 2", "(3,2) pair")
+    assert all(s["orders"][p]["W"] == 18 for p in pairs)
+    assert max(s["orders"]["norm^2 of the charge under the broken U(1)"].values()) < 1e-20
+    h = _stored("e6_s5c_hidden_mass")
+    assert all(h["allowed"][p]["order"] == h["allowed"]["hidden mass"]["order"] == 3 for p in pairs)
+    mass = h["masses"]["hidden mass, c alone"]
+    assert all(abs(x - y) < 1e-6 for x, y in zip(mass["numerical"], mass["formula"], strict=True))
+    assert abs(h["masses"]["h alone, W constant"]["numerical"][0]) < 1e-8
+    c = _stored("e6_s5c_condensate_slope")
+    assert c["least largest weight on the supports of s5c-decision"] == {"1.0": 384}
+    for k, at, least in ((1, 294, 3.9), (2, 229, 4.5), (3, 249, 5.7)):
+        p = c[f"point {k}"]
+        assert round(p["at the point: R, bound, a"][0]) == at
+        assert round(min(x["R"] for x in p["F = D = 0, window"] if "R" in x), 1) == least
+        assert min(x["R"] for x in p["F = 0 alone"] if "R" in x) > 4 / 3
+
+
+def test_r6450_r6454_z6i_levels():
+    """Counts of the scan at levels (2,1) and (1,2), and the least k_Y."""
+    from fractions import Fraction as F
+    d = _stored("e6_z6i_levels")
+    a = d["algebras"]
+    assert d["classes scanned"] == {"768": 29028, "192": 52946}
+    assert [sum(bool(x[k]) for x in a) for k in ("21", "12")] == [43, 45]
+    assert [x["reversed roots"] for x in a if x["det"] == 192] == [16] * 21
+    roots = [v for k, v in d["scan"].items() if k.startswith(("(2, 1)", "(1, 2)"))]
+    assert len(roots) == 4 and all(v["hits"] == 0 for v in roots)
+    y = d["hypercharge search"]
+    assert y["hits"] == 9892 and y["with three net families"] == 0
+    # F^2 = k_Y/2 + 2 k3/3 + k2/2 even, with k_Y at least the 5/3 of the charges of a family
+    for k3, k2, least in ((2, 1, F(13, 3)), (1, 2, F(14, 3))):
+        f2 = 2 * k3 * F(1, 3) + F(k2, 2)
+        assert (f2 + least / 2) % 2 == 0 and f2 + least / 2 - 2 < f2 + F(5, 6)
+
+
+def test_r6470_r6504_z3xz6():
+    """Right rotations, the three models by two programs, and masses of the fractional pairs."""
+    d = _stored("z3xz6")
+    r = d["right"]
+    assert r["Z6-I"]["centraliser"] == 72 and r["Z6-I"]["new with N >= 1"] == 0
+    assert r["Z6-II"]["centraliser"] == 36
+    assert len(d["three families"]) == 3
+    c = _stored("z3xz6_check_fields")
+    a, b = c["A6"], c["B10"]
+    net = {"(0, 0, 0, 6)": 3, "(0, 0, 1, -3)": 3, "(0, 1, 1, 1)": 3, "(1, 0, 0, -4)": 3,
+           "(1, 0, 0, 2)": 3}
+    bar = {"(0, 0, 0, -6)": 3, "(0, 0, 1, 3)": 3, "(1, 0, 1, -1)": 3, "(0, 1, 0, 4)": 3,
+           "(0, 1, 0, -2)": 3}
+    for model, want in ((a, net), (b, bar)):
+        used = [x for x in model["nine models"] if x["used"]]
+        assert len(model["nine models"]) == 9 and used[0]["net (l1, l2, 2T, 6Y)"] == want
+
+    def by(model, name, k):
+        ranks = model["orders"][name]["rank of the allowed matrix by k"]
+        return max((n for j, n in ranks.items() if int(j) <= k), default=0)
+    fractional = ("(1, 0, 0, -1)", "(0, 0, 1, 0)", "(0, 0, 0, 3)")
+    # the doublets (0, 0, 1, 0) are their own conjugates: rank 14 is seven pairs
+    assert [by(a, n, 4) for n in fractional] == [7, 14, 23]
+    assert [by(a, n, 2) for n in fractional] == [5, 10, 23]
+    assert by(a, "(0, 0, 2, 0)", 6) == 0 and by(a, "(0, 0, 2, 0)", 7) == 1
+    assert "No D-flat direction" in c["B10 warning"]
+
+
+def _lines(name):
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    return [json.loads(x) for x in (root / name).read_text().splitlines() if x.strip()]
+
+
+def test_r6280_r6286_z6i_stability():
+    """The 45 spectra fall along a neutral free direction: five computed, forty estimated."""
+    free = _stored("e6_z6i_free")
+    assert len(free) == 198 and all(r["free"] for v in free.values() for r in v)
+    s = _stored("e6_z6i_stability")
+    computed = {k.split()[0] for k in s["masses"]}
+    assert {"3", "Y103", "Y169", "Y172", "Y177"} <= computed  # 3 is the SU(4)_2 model, row 13
+    past = {k: v["readings"] for k, v in s["slopes"].items() if v["pass"]}
+    assert len(past) == 45 and all(r[0]["slope"] < 0 for r in past.values())
+    assert [k for k, r in past.items() if r[0]["slope, errors against"] > 0] == ["13"]
+    for row, slope in (("169", -51.0), ("172", -9.2), ("103", -7.6)):
+        r = past[row][0]
+        assert abs(r["slope"] - slope) < .05 and {x[-1] for x in r["direction"]} == {.6}
+
+
+def test_r6217_r6221_siblings_proton():
+    """Proton bound, the number of vevs it asks for, and the counts of the 23 contents."""
+    _program()
+    import e6_siblings_proton as sp
+    d = _stored("e6_siblings_proton")
+    assert '"infeasible"' in json.dumps(d)
+    forced = d["forced U(1) (e6_siblings_proton.py forced)"]
+    assert len(forced) == 14 and all(abs(v["trace of the U(1)"]) < 1e-9 for v in forced.values())
+    other = d["D-flat symmetries, first test failed (prototype run)"]
+    stable = {k: sum(o.get("stable proton", 0) for o in v.values()) for k, v in other.items()}
+    assert sorted(stable.values()) == [0, 0, 0, 6, 6, 6, 80, 80, 80]
+    product = sp.bounds(1e10)[0]
+    assert 2.5e-12 < product < 3.5e-12 and sp.orders(product, .2) == 17
+
+
+def test_r6306_r6309_skeptic():
+    """The k_P rule on the whole class of det 768: no exception outside SU(5)."""
+    d = _stored("skeptic_kp")
+    assert len(d["lattices"]) == 25 and sum(x["classes"] for x in d["lattices"]) == 29028
+    good = bad = 0
+    for x in d["lattices"]:
+        for key, readings, *_ in x["rows"]:
+            outside, clean, n, k, kp = key.split(",")
+            if outside == "1" and clean == "1" and int(kp) % 2 == 0:
+                assert int(k) % 2 == 0
+                ok = (int(n) - int(k) // 2) % 2 == 0
+                good, bad = good + ok * readings, bad + (not ok) * readings
+    assert (good, bad) == (64917, 0)
+
+
+def test_r6400_r6405_orbit0_forces():
+    """One common mass misses the couplings of orbit 0, and its supports give octets no mass."""
+    f = _stored("e6_orbit0_forces")
+    miss, x, _ = f["one mass, M_susy 2e+03"]
+    assert abs(miss - 1.62) < .01 and abs((4 * 3.14159265 / x)**.5 - 4.0) < .01
+    assert f["g_s <= 2"][0] > 3.3 and f["control"] == [139, 624]
+    e = _stored("e6_orbit0_extra_masses")
+    supports = [v for k, v in e.items() if k.startswith("rank")]
+    assert len(supports) == 10
+    for v in supports:
+        assert all(v[k][0] == {} for k in ("octets", "triplets", "e pairs"))
+    assert e["search I"][0] == e["search II"][0] == "infeasible"
+
+
+def test_r6520_r6593_a2cubed():
+    """The 78 models by the independent program; contents 28 and 2; D-flat points."""
+    c = _lines("a2cubed_check.jsonl")
+    assert len(c) == 78 and all(x["confirmed"] for x in c)
+    same = "difference with the author's index, all charges"
+    factor = 0
+    for x in c:
+        m = [y for y in x["models"] if y["passes"] and y.get(same) == 0]
+        assert m, x["row"]
+        y = m[0]
+        # the overall sign of the chirality is a convention
+        assert set(y["net"].values()) in ({3}, {-3}) and y["tachyons"] == 0 and y["N"] == "1"
+        assert y["electric charges integral"] and y["massive states integral"]
+        assert y["anomalies"]["Green-Schwarz"] and abs(y["levels"][2] - 10 / 3) < 1e-5
+        factor += y["Standard Model a factor of the group"]
+    assert factor == 34
+    n = _stored("a2cubed_check_fields")["content 28"]["count (l1, l2, 2T, 6Y)"]
+    assert (n["(0, 1, 1, 1)"], n["(1, 0, 0, -4)"], n.get("(1, 0, 1, -1)"), n.get("(0, 1, 0, 4)")) \
+        == (3, 3, None, None)
+    assert (n["(0, 0, 1, -3)"], n["(0, 0, 1, 3)"], n["(0, 0, 0, 6)"], n["(0, 0, 0, -6)"]) \
+        == (12, 9, 10, 7)
+    flat = _lines("a2cubed_check_flat.jsonl")
+    exact = {x["row"] for x in flat if x["D-flat"] and x["unbroken (rank, roots)"] == [4, 8]}
+    assert len({x["row"] for x in flat}) == 77 and len(exact) == 75
+    assert min(x["vevs"] for x in flat if x["row"] == 2) == 8
+    top = _stored("a2cubed")["cubic top and forces, all contents"]
+    assert len(top) == 71 and sum(x["one heavy"] for x in top) == 41
+    by = {x["content row"]: x for x in top}
+    assert by[28]["miss C"] < .1 and by[2]["miss C"] > 2.8 and by[7]["allowed couplings"] == 0
+
+
+def test_r6560_r6564_cubic_couplings():
+    """No allowed cubic coupling of A row 6 vanishes, and those of the top equal g_st/sqrt(2)."""
+    d = _stored("z3xz6_couplings")
+    assert len(d["nine variants"]) == 9
+    for v in d["nine variants"]:
+        assert v["zero coefficients"] == v["neutral chiral fields"] == 0
+        assert set(v["|C| of monomials"]) <= {"0.707107", "1.0"}
+    assert [d[k]["monomials"] for k in ("variant 0 0", "variant 1 2")] == [470, 464]
+    top = [r for r in d["variant 0 0"]["couplings [role, multiplets, sectors, |C|]"]
+           if r[0].startswith("top")]
+    assert len(top) == 2 and all(r[3] == [.707107] for r in top)
+    t = _stored("z3xz6_top_mass")["minimal"]
+    tan = [x["tan beta with r = 1"] for x in t]
+    assert 1.5 < min(tan) and max(tan) < 2.25
+    assert all(x["r = needed / g"][b] < 1 for x in t for b in ("3", "10", "50"))
+
+
+def test_r6570_r6576_z3xz6_siblings():
+    """The four survivors, their extra pairs and what a light weak triplet costs."""
+    d = _stored("z3xz6_siblings")
+    alive = {tuple(r["model"]): r for r in d["rows"] if r["fails"] is None}
+    assert {k[0] for k in alive} == {"A6", "A8", "A29", "A45"}  # A29 and A45 look like A8
+    assert {k: alive[k]["extras"] for k in (("A6", 0, 0), ("A6", 1, 2), ("A8", 2, 1),
+                                          ("A6", 1, 1))} == {
+        ("A6", 0, 0): 54, ("A6", 1, 2): 53, ("A8", 2, 1): 54, ("A6", 1, 1): 63}
+    for k in (("A6", 0, 0), ("A6", 1, 2), ("A8", 2, 1)):
+        assert abs(alive[k]["forces"]["tuned"]["0"]["miss"] - 3.48) < .01
+
+
+def test_r6610_r6615_z3xz6_dilaton():
+    """The four hidden doublets of A6 that cannot pair up make no neutral meson."""
+    from itertools import combinations
+    h = _stored("z3xz6_dilaton_hidden")
+    assert [[int(f["level"]) for f in h[k]["factors"]] for k in h] == [[1], [1], [1, 2]]
+    s = _stored("z3xz6_dilaton_scale")
+    for k in ("A6", "A6_t1_l2"):
+        y = [Fr(x) for x in s["mesons"][k]["doublets Y"]]
+        assert len(y) == 4 and all(a + b != 0 for a, b in combinations(y, 2))
+    points = s["potential"]["stationary points of V, one condensate, 1/alpha 0.6 to 30"]
+    assert set(points.values()) == {0}
+
+
+def test_r6620_r6624_a8_up_matrix():
+    """Cubic up matrix of A8: |M_ij| = |eps_ijk c_k| gives y_c >= y_t / 2 for any phases."""
+    import numpy as np
+    t = _stored("a8_couplings")["table"]
+    assert t["monomials"] == 522 and t["zero coefficients"] == t["neutral chiral fields"] == 0
+    order = np.array(_stored("a8_up_matrix")["order"])
+    cubic = [set(zip(*np.where(order[:, :, k] == 0), strict=True)) for k in (0, 1, 6)]
+    assert [len(c) for c in cubic] == [2, 2, 2] and len(set().union(*cubic)) == 6
+    rng = np.random.default_rng(1)
+    up = np.zeros((20000, 3, 3), complex)
+    for c in cubic:
+        w = rng.random(20000)
+        for i, j in c:
+            up[:, i, j] = w * np.exp(2j * np.pi * rng.random(20000))
+    y = np.linalg.svd(up, compute_uv=False)
+    assert (y[:, 1] / y[:, 0]).min() > .5
+    rank = _stored("a8_masses")["all neutral fields"]["E e"]["rank by order"]
+    assert rank["4"] == rank["6"] == 4
+
+
+def test_r6680_r6682_det192():
+    """Three N = 1 three-family models on det 192: own spectrum, then the breaking."""
+    d = _stored("det192_check_vevs")
+    assert [x["model"] for x in d] == ["26:1055", "26:1059", "25:203"]
+    assert all(x["unbroken"] == 12 and x["worst D"] < 1e-13 for x in d)
+
+
+def test_r6410_r6416_index_audit():
+    """Counts of the full scan of det 192, and the models with a flat point down to the SM."""
+    d = _stored("index_audit")
+    scan = d["scan det 192"].values()
+    assert len(scan) == 21 and sum(x["classes"] for x in scan) == 52946
+    assert sum(x["different spectra"] for x in scan) == 15194
+    r = d["three families at (2, 2, 10/3)"]
+    assert len(r) == 284 and len({(x["lattice"], x["class"]) for x in r}) == 150
+    good = [x for x in r if x["generators left at D = 0"] == 12]
+    assert len(good) == 208 and len({(x["lattice"], x["class"]) for x in good}) == 114
+    for x in r:  # F^2 = 4 with levels (2, 2) is k_Y = 10/3
+        assert abs(sum(c * c for c in x["F (14 | 8)"]) - 4) < 1e-4
+    best, = [x for x in good if (x["lattice"], x["class"]) == (36, 1527)]
+    assert (best["pairs after"]["(1, 0, 0, 2)"], best["pairs after"]["(0, 0, 0, 6)"]) == (5, 2)
+    other = d["scan det 768, diagonal (2, 2)"]
+    assert len(other) == 25 and sum(x["classes"] for x in other.values()) == 29028
+    assert {k for x in other.values() for k in x if k.startswith("('net Q")} \
+        == {"('net Q, weak diagonal', 0)", "('net Q, weak root', 0)"}
+
+
+def test_r6700_r6853_det192_tests():
+    """Cubic top, least number of lowered masses and extras of the det-192 models."""
+    t = _stored("det192_tests")
+    rows = {x["row"]: x for x in t["scan"]}
+    assert len(rows) == 271 and sum(bool(x.get("Q u H allowed")) for x in rows.values()) == 103
+    assert [(rows[i]["model"], rows[i]["Q u H neutral"]) for i in (1, 46, 48)] \
+        == [("25:203", 0), ("26:1055", 0), ("26:1059", 0)]
+    least = {x["row"]: x for x in t["least_lowered_copies_MV_Ms"]}
+    assert len(least) == 198 and min(x["copies"] for x in least.values()) == 2
+    assert sum(x["up"] for x in least.values()) == 71
+    assert least[132]["copies"] == 2 and least[173]["all_free"] > 2.5 and least[6]["all_free"] > .5
+    assert rows[132]["extras after"] == dict(Q=3, u=4, d=10, L=12, e=5, octet=1, triplet=3)
+    m = {x["model"]: x for x in _stored("det192_36_1527_model")["models"]}
+    bonds = {frozenset(x) for x in ((0, 2), (2, 3), (3, 4), (4, 5), (1, 3))}
+
+    def dot(x, y):
+        return sum(x[6 * b + i] * y[6 * b + j] * (2 if i == j else -(frozenset((i, j)) in bonds))
+                   for b in range(4) for i in range(6) for j in range(6))
+
+    for name in ("36:1527", "28:684"):
+        z = m[name]
+        f, shift = ([Fr(x) for x in z[k]] for k in ("F", "V"))  # simple-root coordinates of E6^4
+        assert dot(f, f) == 4  # k_Y = 10/3
+        assert dot(f, shift).denominator == 1  # integral charges at every mass level
+        v = _stored(f"det192_36_1527_vev_{name.replace(':', '_')}")
+        assert v["unbroken"] == 12 and v["worst D"] < 1e-12
+
+
+def _fields28():
+    c = _stored("a2cubed_check_fields")["content 28"]
+    return c, {(m["id"], i): q for m in c["fields"] for i, q in enumerate(m["components"])}
+
+
+def test_r6690_r6695_content_28_flat():
+    """Exact D = 0, the hidden doublets without partner, and no mu term of the top's H_u."""
+    from collections import Counter
+    c, charge = _fields28()
+    trace = [sum(q[k] for q in charge.values()) for k in range(22)]
+    sets = _stored("a2cubed_flat_sets")["sets"]
+    want = {"max84": 84, "hidden_su2_kept": 69, "small": 11, "light_higgs_46": 46,
+            "parity_light_higgs_31": 31}
+    for name, n in want.items():
+        v = {tuple(map(int, k.split("."))): Fr(x) for k, x in sets[name]["|v|^2"].items()}
+        assert len(v) == n and all(x > 0 for x in v.values())
+        for k in range(22):  # the Fayet-Iliopoulos term is minus the trace of the charge
+            assert sum(x * charge[i][k] for i, x in v.items()) == -trace[k]
+        assert sets[name]["unbroken (rank, roots)"] == ([5, 10] if n == 69 else [4, 8])
+    doublets = Counter((*m["rep"][:3], m["6Y"]) for m in c["fields"] if m["rep"][3] == 1)
+    # up to the family sign: fifteen neutral, and one D, one L and two e^c without a partner
+    assert sorted(doublets.values()) == [1, 1, 2, 15]
+    assert doublets[0, 0, 0, 0] == 15 and all(
+        (b, a, t, -y) not in doublets for a, b, t, y in doublets if y)
+    r = _stored("a2cubed_flat")["parity31"]
+    assert r["D-flat, exact"] and r["numerical rank, k <= kmax"] == dict(d=9, L=8, e=7, S=1, T=1)
+    assert set(r["mu term of the light H_u, vevs"].values()) == {None}
+    assert r["forces, orders"]["miss"] > 3.4 and r["tuned copies for miss <= 0.5"]["number"] == 2
+
+
+def test_r6710_r6715_a2cubed_hidden():
+    """How many hidden condensates each of the 78 models can have."""
+    from collections import Counter
+    most, groups = {}, {}
+    for x in _stored("a2cubed_dilaton_hidden"):
+        most[x["row"]] = max(most.get(x["row"], 0), x["most condensates"])
+        groups[x["row"]] = bool(x["hidden"])
+    assert len(most) == 78 and sum(not g for g in groups.values()) == 24
+    assert Counter(most[r] for r in most if groups[r]) == {0: 32, 1: 19, 2: 2, 3: 1}
+    race = {x["x"]: x for x in _stored("a2cubed_dilaton_race")["race of content 47"]}
+    assert race[5]["P_2 for m_3/2 = 1 TeV"] < 1 < race[6]["P_2 for m_3/2 = 1 TeV"]
+
+
+def test_r6600_r6605_larger_groups():
+    """The eight readings of a larger group that pass the five tests."""
+    rows = _stored("larger_groups")
+    good = {(x["row"], *x["model"][1:]): x for x in rows if x.get("fails") is None}
+    assert {k: v["extras"] for k, v in good.items()} == {
+        ("A1", 0, 0): 66, ("A20", 1, 0): 56, ("A20", 2, 0): 56, ("B31", 0, 0): 52,
+        ("B31", 1, 0): 61, ("A10y16", 0, 0): 60, ("A20y41", 1, 0): 61, ("A24y58", 2, 0): 56}
+    a24 = good["A24y58", 2, 0]
+    assert abs(a24["kY"] - 10 / 3) < 1e-6
+    assert all(any(n >= v["needed"] for n in v["by k"].values()) for v in a24["ranks"].values())
+
+
+def test_r6540_r6545_z3xz6_vacua():
+    """V1 and V2 of A6 (1, 2) solve F = 0 to degree 12, fail at 13, and have a weak top."""
+    s = _stored("z3xz6_yukawas")["sets"]
+    for name, n in (("V1", 21), ("V2", 20)):
+        x = s[name]
+        assert x["model"] == "A6-1-2" and len(x["fields with vev"]) == n
+        res = x["[largest residual, least |v|, largest |v|] with W up to degree"]
+        assert max(r[0] for r in res["12"]) < 1e-12 and min(r[0] for r in res["13"]) > 1e-5
+        for key, y in x["masses"].items():
+            assert max(y["rank by number of vevs"].values()) == y["pairs"], key
+        for e in x["examples, random coefficients (Yukawas over g_st)"]:
+            assert e["light H_u"][6] > .99 and e["up"][0] < .02
+    v5 = s["V5"]
+    assert v5["model"] == "A6-0-0"
+    assert max(v5["masses"]["E e"]["rank by number of vevs"].values()) == 3  # of 5
+    for e in v5["examples, random coefficients (Yukawas over g_st)"]:
+        assert abs(e["up"][0] - 2**-.5) < .02 and e["up"][1] < 1e-6
+
+
+def test_r6740_r6745_content_28_challenge():
+    """Top coupling from the momenta, the even triplets, the proton bound and the forces."""
+    _program()
+    import a2cubed_28_challenge_rules as rules
+    import e6_siblings_proton as sp
+    import numpy as np
+    s = rules.Spectrum()
+    assert len(rules.neutral(s)) == 99
+    q, u, h = rules.rows(s, "Q u H")
+    cubic = [(a, b, c) for a in q for b in u for c in h if s.allowed((a[1], b[1], c[1]))]
+    assert len(cubic) == 1
+    odd = s.odd[cubic[0][0][1]] / 432  # part of the momentum of Q that the involution reverses
+    right = s.ro[cubic[0][0][1]] / 12
+    cartan = np.kron(np.eye(3), [[2, -1], [-1, 2]])
+    norm = odd @ s.g @ odd + right @ cartan @ right
+    assert abs(norm - 5 / 6) < 1e-9
+    assert abs(2**.5 * 2**.5 * 2**-norm - 2**(1 / 6)) < 1e-9  # y_t / g: g_st / g times C
+    d = _stored("a2cubed_28_challenge_orders")
+    assert len(d["even neutral components"]) == 67
+    order = np.array(d["D d"]["order"])
+    group = list(range(len(order)))  # triplets of equal parity: joined by a mass term
+    for col in order.T:
+        i = np.flatnonzero(col < 99)
+        for j in i[1:]:
+            group = [group[i[0]] if g == group[j] else g for g in group]
+    weight = [1 + s.fields[m]["hid"] for m in d["D d"]["multiplets"][0]]
+    size = sorted(sum(w for w, g in zip(weight, group, strict=True) if g == k) for k in set(group))
+    assert size == [2, 7]
+    assert .3 < sp.bounds(1e11)[1] < 1.2 and sp.bounds(1e10)[1] < .12
+    f = _stored("a2cubed_28_challenge_forces")
+    assert abs(f["orders, v = 0.3, no floor"][1] - 11.43) < .01
+    assert f["masses with orders"]["v 0.2, m_S 1e9"] is None
+
+
+def test_r6630_r6783_z3xz6_class():
+    """Orbit sizes of the complete scan, and the obstruction in 2790 and in A6 (1, 2)."""
+    d = _stored("z3xz6_search")
+    c = d["classes"]
+    assert c["pairs (h, s) in all orbits"] == 28 * (3**23 + 2 * 3**11)
+    assert (c["A"]["classes"], c["B"]["classes"]) == (10180, 6524)
+    assert c["models"] == 9 * (10180 + 6524) == 150336
+    assert all(" difference 0.0 " in x for x in d["second program"])
+    names = {x["name"] for x in d["models"]}
+    assert "Ac2790t2l0h2y1" in names
+    r = _stored("z3xz6_2790")
+    assert [r["certificate"][k]["with certificate"] for k in "0123"] == [480, 480, 432, 432]
+    for x in r["proton"]:  # largest entry of Q Q Q L by exchange, without the top
+        for k, y in x.items():
+            if k.startswith("H_u"):
+                assert 2 < y["exchange no top"] < 13
+    cone = r["A6-1-2, cone"]
+    assert len({(x["parity"], x["H_u"]) for x in cone}) == 6
+    for x in cone:
+        assert x["impossible"] == (x["want"].startswith("D d;Hu L;E e;up")), x
+
+
+def _force_rows():
+    """Per pair: change of (b_3, b_2, b_Y); data at M_Z as in e6_dot_three_forces.py."""
+    return dict(d=(1, 0, 2 / 3), L=(0, 1, 1), e=(0, 0, 2), u=(1, 0, 8 / 3), Q=(2, 3, 1 / 3),
+                X=(2, 3, 25 / 3), octet=(3, 0, 0), sextet=(5, 0, 4 / 3), triplet=(0, 2, 0))
+
+
+def test_r6800_r6859_ranking_and_force_rule():
+    """The rule (2, 3, -3) from the b coefficients, its least miss, and what a light vector does."""
+    _program()
+    import e6_dot_three_forces as f
+    import numpy as np
+    w, k = np.array([2, 3, -3]), np.array([2, 2, 10 / 3])
+    assert abs(w @ k) < 1e-12
+    score = {n: round(float(w @ np.array(b)), 9) for n, b in _force_rows().items()}
+    assert score == dict(d=0, L=0, e=-6, u=-6, Q=12, X=-12, octet=6, sextet=6, triplet=6)
+    vector = {n: -2 * s for n, s in score.items()}  # a massive vector counts -3 + 1 times its pair
+    assert vector["e"] == vector["u"] == 12 and vector["X"] == 24 and vector["L"] == 0
+    spart = np.array([sum(x[i] for x in f.SPART.values()) for i in range(3)], float)
+    miss = []
+    for scale in (1e3, 1e6, 1e10):  # superpartner scale; everything else at M_s
+        best = np.inf
+        for x in np.arange(4, 25, .05):
+            m = f.ms(x)
+            r = np.array(f.INV) - np.array(f.SM) * np.log(m / f.MZ) / 2 / np.pi \
+                - spart * np.log(m / scale) / 2 / np.pi
+            r = r - k * x  # what the pairs must give; each pair adds a positive amount
+            best = min(best, max(abs(w @ r) / np.abs(w).sum(), *-r))
+        miss.append(best)
+    assert abs(miss[0] - 2.74) < .03 and miss[0] < miss[1] < miss[2] and abs(miss[2] - 5.2) < .05
+    r = _stored("a2cubed_rank")
+    assert [x["model"] for x in r["tests"] if all(x["pass 1-5"])] == ["28:0:0"]
+    assert len(r["tests"]) == 59
+    larger = {x["model"]: x for x in r["larger groups, contents after breaking"]}
+    assert larger["0:2:1"]["P"] == 15 and larger["0:2:1"]["eaten"] == {"e": 1}
+    c, charge = _fields28()  # y.q >= 0 on the 31 vevs forbids mu of the cubic-top H_u for ever
+    v = [tuple(map(int, i.split("."))) for i in
+         _stored("a2cubed_flat_sets")["sets"]["parity_light_higgs_31"]["|v|^2"]]
+    trace = [sum(q[n] for q in charge.values()) for n in range(22)]
+    y = [498, -500, 1, 0, 0, -1, -4, -498, -495, -499, -498, -500, -500, 500, -500, -500, 500, 1,
+         500, 500, -500, -500]
+    low = [sum(a * b for a, b in zip(y, charge[i], strict=True)) for i in v]
+    assert len(low) == 31 and min(low) >= 0
+    assert sum(a * b for a, b in zip(y, trace, strict=True)) == -44064
+
+
+def test_r6660_r6666_wide_search():
+    """Contents of the wide search that pass the filters, and the cases that carry a frame."""
+    from collections import Counter
+    models = _stored("a2cubed_wide")["models"]
+    assert len(models) == 400
+    small = [m for m in models if m["P"] <= 18]
+    good = [m for m in small if all(m["passes [P<=18, F3, F4, F5]"])]
+    assert len(small) == 320 and len(good) == 91 and min(m["P"] for m in good) == 11
+    assert Counter(m["P"] for m in small) == {11: 2, 12: 3, 13: 15, 14: 14, 15: 32, 16: 36, 17: 97,
+                                              18: 121}
+    assert sum(m["force rule leaves it open"] for m in good) == 55
+    six_y = {str(k): s for k, s in {(0, 0, 0, 6): -6, (0, 0, 1, -3): 0, (1, 0, 0, 2): 0,
+                                    (1, 0, 0, -4): -6}.items()}
+    for x in good:  # the stored sums of the force rule
+        for rep, s in six_y.items():
+            assert Fr(x["force sum"].get(rep, s)) == s
+    cases = _stored("a2cubed_lattices")
+    assert len(cases) == 23 and sum(x["frames outside SU(5)"] > 0 for x in cases) == 15
+
+
+def test_r6880_r6884_z6ii_check():
+    """Contents of Z2 x Z6-II agree in the two programs, none has an octet, the SU(2) survives."""
+    rows = _stored("z6ii_rest_models")
+    assert len(rows) == 18 and not any(x["octets by sector"] for x in rows)
+    assert all(x["pairs"]["(1, 0, 1, 5)"] == 1 for x in rows)
+    assert rows[3]["pairs"] == {"(1, 0, 1, 5)": 1, "L": 10, "Q": 2, "d": 11, "e": 7, "u": 3}
+    flat = _stored("z6ii_check_flat")
+    assert flat["content"] == 3 and all(x["flat"] for x in flat["sets"])
+    for x in flat["sets"]:  # 8 roots of the Standard Model and more: never the Standard Model alone
+        assert x.get("hidden roots left", x.get("left", [0, 0])[1] - 8) >= 2
+
+
+def test_r6840_r6845_content_51():
+    """Content 51: exact D = 0, the Z3 that its 39 vevs keep, and the six forbidden operators."""
+    import pathlib
+    _program()
+    import a2cubed_proton_sym as ps
+    import a2cubed_rank_fields as rf
+    import numpy as np
+    data = pathlib.Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+    line = json.loads((data / "a2cubed_proton_vacua.jsonl").read_text().splitlines()[0])
+    assert (line["row"], line["vevs"], line["grade"], line["group kept"]) == (51, 39, "A", [3])
+    assert line["cubic up"][1:] == [0, 0]
+    order, torsion, _ = ps.rows(data / "a2cubed_check.jsonl")[51]
+    f = rf.load(data / "a2cubed_definitions.json", 51, order, torsion)
+    size = [Fr(x) for x in line["|v|^2"]]
+    charges = [f.mult[i]["high"][h] for i, h in line["set"]]
+    total = [sum(v * int(q[n]) for v, q in zip(size, charges, strict=True)) for n in range(22)]
+    assert min(size) > 0 and total == [-int(x) for x in f.t]  # Fayet-Iliopoulos term included
+    g = ps.Group(f)
+    on = [g.comp.index(tuple(x)) for x in line["set"]]
+    scan = [json.loads(x) for x in (data / "a2cubed_proton_scan.jsonl").read_text().splitlines()]
+    row, = (x for x in scan if x["row"] == 51)
+    kept = [np.array(chi, object) for n, chi, grade in row["kept"] if (n, grade) == (3, "A")]
+    kept = [chi for chi in kept if not (g.co[on] @ chi % 3).any()]
+    assert kept and all(ps.best(g.test([(chi, 3)])) == "A" for chi in kept)
+
+
+def test_r6720_r6727_content_28_vacuum():
+    """Approximate vacuum of 29 vevs: D-flat, solved in 40 draws; its light Higgs and top."""
+    c, charge = _fields28()
+    s = _stored("a2cubed_28_sets")["sets"]["vacuum_degree6_24of25"]
+    ids = [tuple(map(int, i.split("."))) for i in s["vevs"]]
+    v = s["|v|^2 (sum |v|^2 q = -Tr q, one D-flat point)"]
+    assert len(ids) == len(v) == 29 and min(v) > 0
+    for n in range(22):
+        total = sum(q[n] for q in charge.values())
+        assert abs(sum(a * charge[i][n] for a, i in zip(v, ids, strict=True)) + total) < 1e-2
+    stat, = _stored("a2cubed_28_statistics").values()
+    assert stat["draws"] == stat["solved"] == 40 and stat["largest residual"] < 1e-13
+    assert stat["least weight of H_u(121)"] > .999 and stat["with all |v| <= 0.3"] == 10
+    assert abs(stat["up"][0][1] * 2**.5 - 2**(1 / 6)) < .01  # y_t / g
+    assert stat["down"][0][1] / stat["up"][0][1] > .85 and stat["lepton"][0][1] < .005
+    assert stat["QQQL exchange"][0] == [1.8, 6.8, 18.0]
+
+
+def test_r6760_r7035_content_28_proton():
+    """Unit of the vevs, the two proton conditions, and the proven maxima with R symmetries."""
+    import math
+    g_st = 1.12
+    unit = g_st * 2.435e18 / 2  # 1 / sqrt(alpha') from g_st^2 = 4 kappa^2 / alpha'
+    assert 2.6 < unit / 5e17 < 2.8 and 2.2 < unit / (5.27e17 * g_st) < 2.4
+    q = _stored("a2cubed_28_qqql")
+    mass, share = "log10 least m_S: 10, 16, 50, 84, 90 %", "share <= 1e10, 4e10, 2e11"
+    five = {k: x["dimension 5, measured flavour"][mass] for k, x in q.items()}
+    six = {k: x["dimension 6 scalars, measured"][share][2] for k, x in q.items()}
+    assert abs(five["vacuum_degree6_24of25"][2] - 10.33) < .01 and five["S20"][2] < 7
+    assert six["vacuum_degree6_24of25"] < .02 and six["S20"] == 1
+    checks = _stored("a2cubed_28_qqql_checks")["vacuum_degree6_24of25"]
+    assert 70 < 10**checks["mass factor at m_S = 1e+08"][1] < 80
+    # R7032 by hand: Gamma = A^2 W^2 m_p (y1 y2)^2 / (32 pi M^4), lifetime above 2.4e34 years
+    year, m_p, w, run = 3.156e7 / 6.582e-25, .938, .13, 3.2
+    m = (run**2 * w**2 * m_p / 32 / math.pi * 2.4e34 * year)**.25
+    assert 3e15 < m < 1.5e16
+    r = _stored("a2cubed_28_rsym_repair")
+    for k, best in (("d, e, L pairs, F = 0 to degree 7", 14), ("d, e, L pairs, F = 0 ignored", 24)):
+        assert r[k]["best"] == r[k]["bound"] == best
+    count = _stored("a2cubed_28_rsym_discrete")["67 even"]["counts"]
+    assert not any("D-flat | (3, 3, 3)" in k for k in count)
+    s20 = _stored("a2cubed_28_rsym_vacua")["S20"]["draws"][0]
+    assert s20["D relative"] < 1e-14 and max(s20["|v| min, max"]) < .3
+
+
+def test_r6930_r6935_odd_families():
+    """Three families with and without the (3, 2, -5/6) pair, read from the stored spectra."""
+    import pathlib
+
+    data = pathlib.Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+    pair = {"(1, 0, 1, 5)", "(0, 1, 1, -5)"}
+    models = json.loads((data / "odd_families_z6i.json").read_text())["models"]
+    assert [x["F/2 a root of the N = 4 quotient"] for x in models].count(False) == 1
+    for y in models:
+        n = {k: sum(v.values()) for k, v in y["by sector"].items()}
+        net = [n["Q"] - n.get("(1, 0, 1, -1)", 0), n["u"] - n.get("(0, 1, 0, 4)", 0)]
+        net += [n["d"] - n["(0, 1, 0, -2)"], n["L"] - n["(0, 0, 1, 3)"]]
+        net += [n["e"] - n.get("(0, 0, 0, -6)", 0)]
+        assert (len(models), net) == (6, [3] * 5)
+        assert all(n[x] == 1 for x in pair)
+    rows = [json.loads(x) for x in (data / "a2cubed_check.jsonl").read_text().splitlines()]
+    with_pair = {r["row"] for r in rows for y in r["models"] if pair & set(y["content"])}
+    assert (len(rows), with_pair) == (78, {57, 59})
+
+
+def test_r7070_r7075_content_51_second_code():
+    """X = B + L - 2Y mod 3 on the operators, its anomaly, the neutrino count and stored orders."""
+    import pathlib
+
+    x = {"Q": 0, "u": 1, "d": 2, "L": 2, "e": 0, "Hu": 2, "Hd": 1}
+    # (3 B, L, 6 Y) of the left-handed fields
+    q = {"Q": (1, 0, 1), "u": (-1, 0, -4), "d": (-1, 0, 2), "L": (0, 1, -3), "e": (0, -1, 6),
+         "Hu": (0, 0, 3), "Hd": (0, 0, -3)}
+    assert all((b + 3 * k - y - 3 * x[f]) % 9 == 0 for f, (b, k, y) in q.items())
+    ok = ("Q u Hu", "Q d Hd", "L e Hd", "Hu Hd", "u d d L Hu", "u u u e e")
+    no = ("u d d", "Q L d", "L L e", "L Hu", "Q Q Q L", "u u d e", "L L Hu Hu")
+    total = {w: sum(x[f] for f in w.split()) % 3 for w in ok + no}
+    assert not any(total[w] for w in ok) and all(total[w] for w in no)
+    data = pathlib.Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+    light = json.loads((data / "a2cubed_51_check_light_k8_set0.json").read_text())
+    assert (light["up"], light["down"], light["lepton"]) == ([0, 4, 11], [5, 8, 12], [6, 7, 12])
+    assert light["Hd"][-1] == 9
+
+
+def test_r6490_r6496_r6830_r6832_rank_18():
+    """The fifteen rank-18 readings that reach the Standard Model, read from the stored files."""
+    forces = _stored("rank12_order2_forces")
+    hits = [h for r in forces for h in r["models"]]
+    assert (len(forces), len(hits)) == (8, 14)  # reading 5 has the content of 12 and is left out
+    studied = _stored("rank12_order2")["hits studied"]
+    reach = [x["hit"] for x in studied if (x.get("unbroken at D = 0") or [0])[0] == 12]
+    assert (len(studied), len(reach)) == (224, 15) and set(reach) == {h[1] for h in hits} | {5}
+    assert (min(r["number"] for r in forces), max(r["number"] for r in forces)) == (22, 41)
+    assert all(abs(r["a miss"] - 3.591) < .002 and r["b miss, x"][0] > 3.5 for r in forces)
+    assert all(r["d"][0] == 2 for r in forces)  # two light types of pair for an exact fit
+    # the independent count after the breaking agrees (the check includes the Higgs pair in L)
+    extras = {h[1]: r["extras"] for r in forces for h in r["models"] if h[0][1] == 64}
+    assert extras[12] == {"Q": 2, "u": 1, "d": 6, "L": 21, "e": 1, "octet": 1, "triplet": 2}
+
+
+def test_r6910_r6912_z3xz6_delta():
+    """Six complete lattices: the orbit sizes add up to the analytic number of pairs."""
+    done = _stored("z3xz6_delta")["complete"]
+    assert sorted(map(int, done)) == [1, 8, 10, 11, 23, 24]
+    assert all(x["pairs"] == 28 * (3**23 + 2 * 3**11) for x in done.values())
+    classes = sum(x["classes"] for x in done.values())
+    assert (classes, 9 * classes) == (24815, 223335)
+
+
+def test_r6960_r6963_vev_units():
+    """1/sqrt(alpha') = g M_P / 2 against the unification scale, and what the unit changes."""
+    from math import e, pi, sqrt
+    planck = 2.435e18
+    scale = 2 * e**((1 - .5772156649) / 2) * 3**-.75 / sqrt(2 * pi)  # of 1/sqrt(alpha')
+    assert abs(planck / 2 / 1.2175e18 - 1) < 1e-3
+    assert abs(planck / 2 * scale / 5.27e17 - 1) < 3e-3 and abs(1 / scale - 2.31) < .01
+    r = _stored("a2cubed_units")
+    flat = r["a2cubed-flat"]
+    assert min(x["new"]["miss, eps, 1/alpha_st, susy for one eps"][0] for x in flat.values()) > 2.98
+    assert all(x["new"]["tuned copies"][0] == 2 for x in flat.values())
+    sets = {k: x["new"]["chosen + light: number of sets"]
+            for k, x in r["a2cubed-rank, every set"].items()}
+    assert sets["66:2"]["1 + 0"] == 1 and sum(sets["66:2"].values()) == 37
+    assert min(sets["28:0"]) == "1 + 1" and sum(sets["28:0"].values()) == 89
+    loops = r["a2cubed-two-loops"]
+    least = [loops[m]["d >= 1e+16: least v, new unit"][0]
+             for m in ("1.0e+09", "1.0e+10", "1.0e+11", "1.0e+12")]
+    assert [round(v, 2) for v in least] == [.21, .24, .29, .41]
+
+
+def test_r7000_r7007_content_28_supersymmetry_returns():
+    """With W complete to degree 7 the potential ends at zero in the twelve draws."""
+    r = _stored("a2cubed_28_susybreak")
+    runs = r["vacuum_degree6_24of25, F = 0 to degree 6, V to degree 7, seed 3"]
+    assert len(runs) == 12 and max(x["V, all fields"] for x in runs) < 1e-26
+    assert sum(17 in x["vevs of the set below 1e-5"] for x in runs) == 9
+
+
+def test_r7076_r7082_neutrinos_of_the_z3():
+    """Cubic anomaly mod 9 of B + L - 2Y and the net singlets of the 34 contents."""
+    import pathlib
+
+    n = {"Q": 6, "u": 3, "d": 3, "L": 2, "e": 1}
+    x = {"Q": 0, "u": 1, "d": -1, "L": -1, "e": 0}
+    seen = 3 * sum(n[f] * x[f]**3 for f in n) + 2 * (-1 + 1)  # three families, H_u and H_d
+    # N carries the charge of L: allowed net numbers of N
+    assert [k for k in range(-9, 13) if (seen - k) % 9 == 0] == [-6, 3, 12]
+    data = pathlib.Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+
+    def lines(name):
+        return [json.loads(y) for y in (data / name).read_text().splitlines()]
+
+    rows = lines("a2cubed_51_neutrinos_scan.jsonl")
+    assert len(rows) == 34
+    net = {"B+L-2Y": 3, "baryon triality": 0}
+    free = set()
+    for r in rows:
+        for name, rest in net.items():
+            for key in r["Z3"].get(name, {}):
+                if key.startswith("flat, net"):
+                    k = int(key.split()[-1])
+                    assert (k - rest) % 9 == 0
+                    free |= {r["row"]} if name == "baryon triality" and not k else set()
+    assert free == {7, 18, 21, 27, 32, 47}
+    orders = [r["neutrino, W"][0][0] for r in lines("a2cubed_51_neutrinos_allorders.jsonl")]
+    assert (len(orders), min(orders), max(orders)) == (7, 3, 6)
+
+
+def test_r7090_r7107_filters_of_the_78_contents():
+    """The table of the 78 contents, filter by filter, and the seven that pass together."""
+    t, joint = _stored("a2cubed_filters"), _stored("a2cubed_filters_joint")
+
+    def miss(k, floor):
+        f = t[k]["forces"]
+        other = f.get(floor + ", light vector", {"miss at 1 TeV": 99})
+        return min(f[floor]["miss at 1 TeV"], other["miss at 1 TeV"])
+
+    proton = {k for k in t if t[k]["proton"]["passes"]}
+    top = {k for k in t if t[k]["yukawas"]["one heavy family"]}
+    forces = {k for k in t if miss(k, "protected" if k in proton else "parity") <= .5}
+    assert (len(t), len(forces), len(top), len(proton)) == (78, 50, 43, 18)
+    assert (len(forces & top), len(forces & proton), len(top & proton)) == (27, 16, 10)
+    # content 26 has no D = 0 with all generators; in content 55 it holds (R7102)
+    both = {k for k in forces & top & proton if any(
+        c["top"] and (c["flat"] == "yes" or k == "55")
+        and c["net N (phase that L H_u N needs)"] >= 0 for c in joint[k]["characters"])}
+    assert both == {"27", "37", "40", "47", "51", "55", "65"}
+    # weights (2, 3, -3): content 16 has nothing positive; Z4 charges of L in 16 and 18
+    assert max(t["16"]["forces"]["weights"].values()) == 0 and miss("16", "protected") > 2.7
+    few = {k for k in t if (t[k]["forces"]["parity"].get("chosen") or [99])[0] <= 4}
+    assert few == {"28", "46", "57", "60", "62", "66"}
+    lepton, hu, hd = (2, 3, 3), 3, 1
+    charged = {(i, j) for i in range(3) for j in range(3) for e in range(4)
+               if (lepton[i] + e + hd) % 4 == 0 == (lepton[j] + e + hd) % 4}
+    majorana = {(i, j) for i in range(3) for j in range(3)
+                if (lepton[i] + lepton[j] + 2 * hu) % 4 == 0}
+    assert not any((i == 0) != (j == 0) for i, j in charged | majorana)
+
+
+def test_r7200_r7208_the_169_entries():
+    """157 distinct contents, 17 with an exact Z3 and 61 with parity only; the disputed forces."""
+    t = _stored("a2cubed_filters_all")
+
+    def force(k, floor):
+        for tag in ("", ", light vector"):
+            z = t[k]["forces"].get(floor + tag, {})
+            if z.get("miss at 1 TeV", 9) <= 0.5:
+                return (z["chosen"][0] if z["chosen"] else 99), bool(tag)
+        return None
+
+    def flat(k, names):
+        return any(
+            s.startswith("D = 0")
+            and ", top" in s
+            and (n != "B+L-2Y" or int(s.split("net ")[1]) > 0)
+            for n in names
+            for s in t[k]["symmetries"].get(n, {})
+        )
+
+    kinds = {}
+    for k, r in t.items():
+        ch = sorted(
+            (n, z, x["characters"]) for n, s in r["symmetries"].items() for z, x in s.items()
+        )
+        y = r["yukawas"]
+        kinds.setdefault(
+            json.dumps([r["signature"]["fine"], y["Q, u, H_u"], y["couplings"], y["y_t / g"], ch]),
+            k,
+        )
+    strong = {k for k in t if force(k, "protected") and flat(k, ("baryon triality", "B+L-2Y"))}
+    weak = {k for k in t if k not in strong and force(k, "parity") and flat(k, ("matter parity",))}
+    first = set(kinds.values())
+    assert (len(t), len(first), len(strong), len(strong & first)) == (169, 157, 17, 17)
+    assert (len(weak), len(weak & first)) == (65, 61)
+    assert {k for k in strong if k.isdigit()} == {"27", "37", "40", "47", "51", "55", "65"}
+    few = {k for k in t if (z := force(k, "parity")) and z[0] <= 4 and not z[1]}
+    assert len(few) == 12 and all(
+        {"8", "(2, 0, 0, -2)"} & set(t[k]["forces"]["pairs"]) for k in few
+    )
+    # same misses as wide-proton once d and u weigh 1e16 GeV: the disagreement is the floor
+    other = _stored("wide_proton_table")["wide"]
+    for k in ("7F5B675CA9CA", "1D979620E344", "EE9FA312E5A0", "FC476E787E1E"):
+        hard, soft = (
+            other[k]["miss in 1/alpha at m_S = 1e3, 1e10, 1e12 GeV"][f"d, u >= {x}"][0]
+            for x in ("1e16", "1e4")
+        )
+        f = t[k]["forces"]
+        assert abs(f["parity"]["miss at 1 TeV"] - hard) < 0.02 and hard > 0.5
+        assert f["protected"]["miss at 1 TeV"] == soft == 0
+    reach = _stored("a2cubed_filters_reach")["65 Z3"]
+    assert len(reach) == 12
+    assert min(sum(x["without mass up to K vevs"]["6"].values()) for x in reach) >= 6
+
+
+def test_r7150_r7175_wide_check():
+    """Spectra of the wide contents in a second engine; what is wrong with the old lists."""
+    c = _stored("wide_check_all")["contents"]
+    old = [x for x in c if x["list"] == "a2cubed_wide.json"]
+    assert (len(c), len(old)) == (110, 85)
+    assert all(x["spectrum"] == "holds" and x["states that differ"] == 0 for x in c)
+    point = [x["published point"] for x in old]
+    assert all(p["Cartan D = 0"] for p in point)
+    assert sum(not p["hidden root D = 0"] for p in point) == 44
+    good = {x["key"] for x in old if x["published point"]["good: every D = 0 and only the SM left"]}
+    assert good == {"42CA9A871CA8", "5AFAC9B1DAB2", "06BE47E2E969", "666CD70FC01D"}
+    rule = "coupled H_u [sector, rank, entries], all rules"
+    lost = {x["key"] for x in old if not any(h[1] == 1 for h in x[rule])}
+    assert len(lost) == 11 and sum(not x[rule] for x in old) == 5
+    every = [m for m in _stored("a2cubed_wide")["models"] if "exact point" in m["D-flat (F3)"]]
+    assert {
+        m["key"] for m in every if m["D-flat (F3)"]["exact point satisfies"] != "Cartan D = 0 only"
+    } == good
+    six = _stored("wide_check_flat")
+    bad = {
+        k
+        for k, x in six.items()
+        if not x["a choice of fields with every root part of D zero exists"]
+    }
+    assert bad == {"C14C91A0588D", "551D40AD725A", "2AD64AE1B09D"}
+
+
+def test_r7050_r7056_content_28_vacua():
+    """Best vacuum of content 28: V = 0 at degree 8; it moves at degree 9."""
+    v = _stored("a2cubed_28_joint_vacua")
+    seven, best = v["V24, seed 1, degree 7"], v["V24, seed 1, degree 8 (best)"]
+    assert max(seven["V"], best["V"]) < 1e-30 and len(best["v"]) == 67
+    assert sum(abs(complex(*z)) > 1e-12 for z in best["v"]) == 44
+    draws = [d for d in best["draws of masses"] if not d["seen by the walk"]]
+    assert len(draws) == 12 and all(sum(d["light"].values()) == 0 for d in draws)
+    forces = sorted(d["forces"] for d in draws)
+    assert 0.5 < forces[0] and 5.5 < (forces[5] + forces[6]) / 2 < 7
+    moves = [next(h["largest shift"] for h in x["higher degree"]) for x in (seven, best)]
+    assert 0.2 < moves[0] < 0.26 and 0.06 < moves[1] < 0.08
+
+
+def test_r6890_r6979_wide_tests_and_proton():
+    """Force counts of the 91, the exact answers of the programmes, and the recount of the 25."""
+    t = _stored("wide_proton_table")
+    miss = [x["miss in 1/alpha at m_S = 1e3, 1e10, 1e12 GeV"] for x in t["wide"].values()]
+    fits = [
+        [
+            min(m.get(f, [9])) <= 0.5
+            for f in (
+                "d, u >= 1e16",
+                "d, u >= 1e4",
+                "light vector too, d, u >= 1e16",
+                "light vector too, d, u >= 1e4",
+            )
+        ]
+        for m in miss
+    ]
+    first = [next((i for i, b in enumerate([f[0], f[1], f[2] or f[3]]) if b), 3) for f in fits]
+    assert [first.count(i) for i in range(4)] == [37, 18, 21, 15]
+    answers = _stored("wide_proton_sets")["answers of the programme"]
+    for key in ("27", "37", "51", "7F5B675CA9CA"):
+        assert {a["answer"] for a in answers if a["key"] == key and a["massless"] == "every"} == {
+            "impossible"
+        }
+        assert any(
+            a["answer"] == "found" for a in answers if a["key"] == key and a["massless"] == "low"
+        )
+    full = {
+        r["content"]
+        for r in t["recount of R6840 sets"]
+        if not r["pairs without mass"] and r["ranks up, down, lepton"] == [3, 3, 3]
+    }
+    assert full | {37} == {16, 18, 22, 27, 32, 37, 51}  # the set of 37 is new, in wide_proton_sets
+    w = _stored("wide_tests")
+    assert len(w["test 0"]) == 55 and all(x["test 0"] for x in w["test 0"])
+    assert not any(x["passes to degree 5"] for x in w["F terms"])
+    assert (
+        w["check of the walked vacuum of a2cubed-filters-91 @ 38d23f96"]["C1 terms of W"]["mine"]
+        == 597
+    )
+
+
+def test_r6990_r7139_b8cdd4279da2():
+    """Four sets of B8CDD4279DA2: lone F terms, second Q pair, forces; thresholds of b8-hidden."""
+    s = {x["name"]: x for x in _stored("protected_two_sets")}
+    assert {k: x["orders"]["Q"] for k, x in s.items()} == {
+        "mu8": [1, 3],
+        "mu10": [1, 3],
+        "mu11": [1, 3],
+        "F_masses": [1, 8],
+    }
+    assert [
+        len(s[k]["of them with a single term"]) for k in ("mu8", "mu10", "mu11", "F_masses")
+    ] == [11, 11, 13, 0]
+    assert all(
+        x["D residual with all generators"] < 1e-12
+        and x["generators left"] == 0
+        and not x["extra pairs without mass"]
+        for x in s.values()
+    )
+    b = _stored("b8_thresholds")["formula b8 0:0:0:0"]
+    assert [round(x, 5) for x in b["Delta/k"][:3]] == [-7.79886, -7.59485, -7.98617]
+    free = _stored("b8_forces")["free"]
+    assert all(
+        free[f"colour >= 2.5 TeV, 2 loop, m_S 1e+{i:02d}"]["miss"] < 1e-3 for i in range(3, 13)
+    )
+
+
+def test_r6870_r6875_contents_5_27_and_51():
+    """Stored sets of contents 5, 27 and 51: vevs, order of mu, and what stays massless."""
+    five = _stored("a2cubed_5_forces")
+    assert abs(five["e4"]["1e3 to 1e4"]["0"]["miss"] - 0.484) < 1e-3
+    assert len(_stored("a2cubed_5_sets")["e4"]["vevs"]) == 15
+    a, b = _stored("a2cubed_51_sets")["content 51"]
+    assert (a["vevs"], b["vevs"], a["orders"]["mu"], b["orders"]["mu"]) == (
+        36,
+        32,
+        60,
+        60,
+    )  # 60: never
+    assert (
+        max(max(a["orders"][t]) for t in "dLeuW") < 60 == a["orders"]["up"][2]
+        and max(b["orders"]["e"]) == 60
+    )
+    late, _, never = _stored("a2cubed_27_sets")["sets"]
+    assert (late["vevs"], late["mu order"], never["mu order"]) == (26, 11, None)
+    assert max(never["orders"]["d"]) == max(never["orders"]["e"]) == 60
+    assert all(Fr(x) > 0 for x in a["|v|^2"])
+
+
+def _lines(name):
+    from pathlib import Path
+
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    return [json.loads(x) for x in (root / f"{name}.jsonl").read_text().splitlines()]
+
+
+def test_r7110_r7367_no_symmetry_forbids_mu():
+    """The sum over all fields, the search over Z_N charges and the example with a gap."""
+    # columns: 2 T_3, 2 T_2, 2 sum Y^2 of one multiplet; the weights remove levels (2, 2, 10/3)
+    index = {
+        "Q": (2, 3, Fr(1, 3)), "u": (1, 0, Fr(8, 3)), "d": (1, 0, Fr(2, 3)), "L": (0, 1, 1),
+        "e": (0, 0, 2), "octet": (6, 0, 0), "triplet": (0, 4, 0), "X": (2, 3, Fr(25, 3)),
+    }  # fmt: skip
+    c = {f: (b + y - Fr(8, 3) * a) / 2 for f, (a, b, y) in index.items()}
+    assert c == {"Q": -1, "u": 0, "d": -1, "L": 1, "e": 1, "octet": -8, "triplet": 2, "X": 3}
+    # stored exhaustive search over the charge sums: ordinary symmetries never forbid mu
+    search = [x for x in _stored("mu_nogo_check")["search"] if " ordinary: " in x]
+    assert len(search) == 23 and all("mu forbidden 0;" in x for x in search)
+    assert all("exceptions to 'forbidden iff 3W != 0': 0;" in x for x in search)
+    rows = _lines("mu_nogo_identity")
+    assert len(rows) == 169 and all(r["zero"] and r["Phi on the U(1)s is zero"] for r in rows)
+    sets = [s for s in _lines("mu_nogo_sets") if s["every L forbidden, exact"]]
+    assert [(s["content"], s["vevs"]) for s in sets] == [
+        ("51", 63), ("51", 58), ("551D40AD725A", 53)
+    ]  # fmt: skip
+    assert all(s["D = 0 exact"] and s["missing"] > 0 for s in sets)
+    # the gap: vevs of charge 10 and 15 never reach the 5 that mu needs
+    q, u, d, lep, e, hu, hd = -32, 38, (31, 21, 21), 96, (-97, -97, -112), -6, 1
+    reach = {10 * a + 15 * b for a in range(9) for b in range(9)}
+    assert q + u + hu == 0 and all(-(q + x + hd) in reach for x in d)
+    assert all(-(lep + x + hd) in reach for x in e) and -(hu + hd) == 5 not in reach
+    assert 3 * (2 * q + u) + sum(d) == 3 * (3 * q + lep) + hu + hd == -5
+
+
+def test_r7190_r7196_content_37():
+    """Neutrinos by counting, the programme with F = 0 and the next degree of W in content 37."""
+    c = [x for x in _stored("a2cubed_37_classes")["classes"] if x["D-flat"]]
+    net = [x["net N (charge 2 minus charge 1)"] for x in c]
+    assert (len(c), net.count(3), all((n - 3) % 9 == 0 for n in net)) == (8, 1, True)
+    _, one, two = c[1]["singlets with charge 0, 1, 2"]
+    assert (one, two) == (39, 33) and one + 3 - two == 9  # 3 neutrinos join the 39: 9 massless
+    v = _stored("a2cubed_37_vacua")
+    assert {(p["F up to degree"], p["answer"]) for p in v["integer programme"]} == {
+        (6, "impossible"), (7, "found")
+    }  # fmt: skip
+    old = _stored("wide_proton_sets")["answers with F-terms (wide_proton_fterm.py)"]
+    assert {(p["KF"], p["answer"]) for p in old if p["key"] == "37" and p["KF"] >= 5} == {
+        (5, "impossible"), (6, "found")
+    }  # fmt: skip  # KF vevs besides the field: degree KF + 1
+    assert len(v["walked vacua"]) == 6 and all(
+        {"db d", "H L"} <= set(p["study"]["pairs without mass"]) for p in v["walked vacua"]
+    )
+    moved = [p["moved, relative"] for p in v["next degree of W"]]
+    assert len(moved) == 22 and min(moved) > 0.21
+
+
+def test_r7140_r7144_wide_hexality():
+    """No wide content and no model of wide2 has proton hexality."""
+    h = _stored("wide_hexality_summary")
+    assert [sum(x["list"] == k for x in h.values()) for k in ("wide", "wide2")] == [91, 25]
+    assert not any(x["hexality"] for x in h.values())
+    assert {k: x["products with good charges"] for k, x in h.items()
+            if x["products with good charges"]} == {
+        "C14C91A0588D": 4536, "2AD64AE1B09D": 4, "CAE4CEBD2AE1": 216, "5FFD60EB0115": 1080
+    }  # fmt: skip
+
+
+def test_r7120_r7125_and_r6900_r6909_right_handed_vector():
+    """Covectors of the stored sets with SU(2)_R, and the d pair that weighs only through v_R."""
+    data = _stored("light_vector_sets")
+    assert set(data) == {"0:2:1", "847A0ABC2637"}
+    fit, rank3 = data["0:2:1"]["sets"][:2]
+    assert fit["pairs at v_R eps^k"] == [["d", 4]] and rank3["pairs at v_R eps^k"] == [["d", 3]]
+    assert fit["forces"]["miss"] < 0.5 < rank3["forces"]["miss"]
+    assert 1e12 < fit["forces"]["v_R GeV"] < 1e13
+
+
+def test_r7160_r7166_and_r7300_r7308_baryon_triality():
+    """Classes of the two contents, the doublet 73.2 and the 33-field set of 9096D4D703C8."""
+    y = _stored("alist_higgs")
+    assert [round(y[k]["y_t / g"], 3) for k in ("C14C91A0588D", "9096D4D703C8")] == [1.122, 1.26]
+    classes = _stored("triality_bounds_classes")
+    assert [x["net N"] for x in classes["9096D4D703C8"]] == [0, -9, -9, -18]
+    assert [x["net N"] for x in classes["C14C91A0588D"]] == [0, 0, 0]
+    first = [x for x in _lines("triality_bounds_first") if x["entry"].startswith("73.2,")]
+    assert {x["class"] for x in first} == {0, 1, 2}
+    assert all(x["first order"] is None and x["searched"][1] == 10 for x in first)
+    for name, fields in (("triality_bounds_set_9096", 33), ("triality_bounds_set_9096_b", 33)):
+        s = _stored(name)
+        assert len(s["set"]) == fields and s["Cartan left (4 = Standard Model)"] == 4
+        assert s["discrete group left"] == [3] and s["root combinations left, of"][0] == 0
+        assert all(Fr(x) > 0 for x in s["|v|^2, units 1/(48 pi^2 alpha')"])
+
+
+def test_r7340_r7344_contents_27_and_47():
+    """Characters with net 0 and D = 0, and the 33-field set of content 27."""
+    good = {}
+    for n in (27, 47):
+        rows = _stored(f"triality_old_classes_{n}")["characters"]
+        good[n] = sum(r["net"] == 0 and r["D = 0, one component each"] for r in rows)
+    assert good == {27: 3, 47: 24}
+    s = _stored("triality_old_sets")[0]
+    assert len(s["fields"]) == 33 and all(Fr(x) > 0 for x in s["|v|^2 exact"])
+    assert s["pairs without mass"] == {} and s["roots left"] == 0 and s["group"] == [3]
+    assert not s["first orders on components"]["mu of the top's H_u"]["by order"]
+
+
+def test_r7020_r7025_content_28_protection():
+    """Ranks by charges in the protected set of content 28, and the sets with a late mu."""
+    d = _stored("a2cubed_28_cone")
+    key = "by charges, any order"
+    old = d["parity_light_higgs_31"]["ranks by order"][key]
+    assert (old["up"], old["down"], old["lepton"], old["mu entries of the top H_u"]) == (2, 2, 3, 0)
+    late = d["all by 5 vevs, mu first at 8"]["ranks by order"]
+    assert [late["5"][k] for k in ("up", "down", "lepton", "d even", "d odd")] == [3, 3, 3, 7, 2]
+    assert late["7"]["mu entries of the top H_u"] == 0 < late["8"]["mu entries of the top H_u"]
+
+
+def test_r7210_r7216_walks_in_b8cdd4279da2():
+    """Every stored vacuum keeps a Q, d or L pair without mass, or its V is not below 1e-30."""
+    v = _stored("a2cubed_b8_walk_vacua")
+    seen = 0
+    for name, group in v.items():
+        if not name.startswith("solved vacua"):
+            continue
+        for x in group.values():
+            low = min(m for t in "QdL" for m in x["draws of masses"][0][t])
+            assert x["V"] < 1e-24 and low < 1e-9
+            seen += 1
+    assert seen >= 15
+
+
+def test_r7220_r7228_walks_in_the_short_list():
+    """Degree-7 vacua of C14C91A0588D: solved, all pairs massive, and far from stable."""
+    v = _stored("a2cubed_alist_vacua")
+    assert len(v) == 5 and all(x["V"] < 1e-29 and x["rank"] == 14 for x in v.values())
+    assert all(x["net N"] == 3 and x["broken generators"] == [18, 18] for x in v.values())
+    for x in v.values():
+        assert all(m > 1e-12 for d in x["draws of masses"] for t in "QdeL" for m in d[t])
+        assert all(h["largest shift"] > 0.2 for h in x["higher degree"] if h["degree"] == 8)
+    f = _stored("a2cubed_alist_flatcheck")
+    assert len(f) == 43 and all(x["exact Cartan D = 0"] and x["rank"] == x["of"] for x in f)
+    alive = {
+        r["key"]
+        for r in _lines("a2cubed_alist_ceiling_8")
+        if not r["fallen"]
+    }
+    assert alive == {"7F5B675CA9CA", "FC476E787E1E"}
+
+
+def test_r7430_r7431_power_of_the_tests():
+    """Shares stored by the scoreboard: which force tests an invented content passes by chance."""
+    d = _stored("scoreboard_power")
+    wide = {k: v["pass"] for k, v in d["invented, wide"]["shares"].items()}
+    assert wide["free, colour floor 2.5 TeV"] == 684 and wide["free, d and u >= 1e16 GeV"] == 321
+    assert wide["natural orders, eps and m_S only"] == 15
+    real = {k: (v["pass"], v["of"]) for k, v in d["a2cubed"]["shares"].items()}
+    assert real["cubic top"] == (40, 74) and real["Z3 with D = 0 and good net N"] == (14, 74)
+
+
+def test_r7230_r7234_quartic_coefficients():
+    """The 563 stored quartic coefficients of content 28: zeros, form and sizes."""
+    d = _stored("higher_couplings_28")
+    unit = d["summary"]["unit Lambda = Gamma(1/3)^3 / (2 sqrt3 Gamma(2/3)^3)"]
+    rows = d["lambda"]
+    zero = [r for r in rows if r[1] == 0]
+    assert (len(rows), len(zero)) == (563, 151)
+    sizes = [unit * 2 ** (n / 6) for _, sign, n in rows if sign]
+    assert abs(min(sizes) - 0.7903) < 1e-3 and abs(max(sizes) - 2.509) < 1e-3
+    five = _stored("higher_couplings_28_five")
+    exact = five["exact, no twist fields"]
+    assert (len(exact), sum(abs(v) < 1e-9 for _, v in exact)) == (392, 176)
+    assert _stored("higher_couplings_2")["warning"].startswith("Gauge (Ward) control FAILS")
+
+
+def test_r7500_r7507_half_turn_of_content_28():
+    """The stored phases of the half turn allow every non-zero quartic and forbid 138 zeros."""
+    d = _stored("a2cubed_28_z4r")
+    phase = [Fr(x) for x in d["half turn"]["phase"]]
+    image = d["half turn"]["image"]
+    assert len(phase) == 263 and all(image[image[i]] == i for i in range(263))
+    assert sum(i != k for k, i in enumerate(image)) == 20
+    rows = _stored("higher_couplings_28")["lambda"]
+    size = {tuple(f): (s, n) for f, s, n in rows}
+    forbidden = 0
+    for f, (sign, n) in size.items():
+        g = tuple(sorted(image[i] for i in f))
+        shift = (sum(phase[i] for i in f) - Fr(1, 2)) % 1
+        if g == f:
+            assert sign == 0 or shift == 0
+            forbidden += shift != 0
+        elif g in size:
+            assert (sign == 0) == (size[g][0] == 0) and n == size[g][1]
+    assert forbidden == 138
+    walked = d["physics"]["walked w1"] + d["physics"]["walked w2"]
+    assert all(r["V"] < 1e-30 and r["k"] == 10 for r in walked)
+
+
+def test_r7026_r7029_content_28_with_one_chosen_number():
+    """Shifts of the vevs from degree to degree of W in the stored branches."""
+    d = _stored("a2cubed_28_tuned")
+    assert len(d) == 32
+    vacua = [v for b in d.values() for v in b["vacua"]]
+    assert all(v["V"] < 1e-30 for v in vacua)
+    last = [s["largest"] for b in d.values() for s in b["shifts"] if s["to degree"] == 9]
+    ninth = [b for b in d.values() if any(v["degree"] == 9 for v in b["vacua"])]
+    assert len(ninth) == 27 and min(last) < 1e-3 and 0.01 < sorted(last)[len(last) // 2] < 0.04
+
+
+def test_r7380_r7386_half_turns_of_one_plane():
+    """Counts of the exact lattice test and the 50 models with field phases."""
+    d = _stored("plane_exchange")
+    yes = Counter(x["list"] for x in d["exact test"] if x["W -> -W"])
+    kept = Counter(x["list"] for x in d["exact test"] if x["SM frame kept"])
+    names = ("78", "91", "wide-2 first 25", "wide-2 second 70")
+    assert [yes[n] for n in names] == [51, 28, 14, 17]
+    assert [kept[n] for n in names] == [49, 23, 3, 6]
+    assert all(x["W -> -W"] for x in d["exact test"] if x["by construction"])
+    fields = d["models with the symmetry by construction"]
+    assert len(fields) == 50 and all(x["ten anomaly conditions"] for x in fields)
+    e16 = next(x for x in d["exact test"] if x["key"] == "E16B8B00F3E2")
+    assert e16["case"] == "20" and e16["by construction"]
+
+
+def test_r7240_r7246_right_handed_vector_with_exact_z3():
+    """Survey of 306 contents: both steps, and an exact Z3 that protects the proton."""
+    rows = _lines("lr_protected_survey")
+    assert len(rows) == 306
+    both = [
+        x
+        for x in rows
+        if any(s.get("Cartan") and min(s.get("chi +, -", [0])) > 0 for s in x["step 1"])
+    ]
+    assert len(both) == 199
+    good = {
+        x["name"]
+        for x in rows
+        for s in x["step 1"]
+        for z in ("Z3 B+L-2Y", "Z3 baryon triality")
+        if s.get("symmetries", {}).get(z, {}).get("both steps, flat", 0)
+    }
+    assert len(good) == 35 and {"C14C91A0588D", "7F5B675CA9CA"} <= good
+    assert all(v["V"] < 1e-30 for v in _stored("lr_protected_vacua").values())
+
+
+def test_r6940_r6948_wide_2_lists():
+    """The three lists of wide-2 and its two best contents."""
+    names = ("wide2", "wide2_b", "wide2_c")
+    lists = [_stored(n)["models"] for n in names]
+    assert [len(x) for x in lists] == [70, 39, 181]
+    models = {m["key"]: m for x in lists for m in x}
+    assert len(models) == 290
+    for key in ("E7640B694C90", "FB6C0481D80E"):
+        m = models[key]
+        assert (m["case"], m["kind"], m["P"], m["m"], m["extra vectors"]) == (13, "S", 13, 0, "")
+
+
+def test_r7250_r7255_walks_in_b565d9970a05():
+    """Ceiling of the 35 classes and the five solved vacua, none with a top."""
+    rows = [r for r in _stored("b565_ceiling")]
+    assert len(rows) == 35 and sum(r["characters"] for r in rows) == 142
+    alive = [r for r in rows if not r["fallen"]]
+    assert (len(alive), sum(r["characters"] for r in alive)) == (25, 116)
+    v = _stored("b565_vacua")
+    assert len(v) == 5 and all(x["V"] < 1e-30 and x["rank"] == 14 for x in v.values())
+    assert all(x["broken generators"] == [16, 16] for x in v.values())
+
+
+def test_r7320_r7328_one_tuned_doublet():
+    """Solved vacua of B8CDD4279DA2, 551D40AD725A solved again, and the invented contents."""
+    vacua = _stored("tuned_higgs_b8_vacua")["vacua"]
+    assert len(vacua) == 12 and all(x["V"] < 1e-30 for x in vacua)
+    tunable = [x for x in vacua if x["tunable"]]
+    assert len(tunable) == 11 and all(x["pass"]["5 masses"] == 0 for x in tunable)
+    d = _stored("tuned_higgs_551d")
+    assert d["V after Newton"] < 1e-31 and d["tunable"] == 0 and d["5 to 7 together"] == 0.17
+    invented = _stored("tuned_higgs_invent")
+    assert len(invented) == 300 and sum(x["tunable"] > 0 for x in invented) == 188
+    assert sum(x["5 to 7"] >= 0.01 for x in invented if x["tunable"]) == 9
+    assert not any(x["5 to 8"] for x in invented if x["tunable"])
+
+
+def test_r7370_r7374_protected_top_higgs_with_everything_massive():
+    """The 72 complete sets, and that none of them passes the necessary F condition."""
+    sets = _lines("zero_scan_sets")
+    assert len(sets) == 72
+    assert all(s["M"] == 0 and s["light ranks"] == [3, 3, 3] for s in sets)
+    assert all(s["D = 0 (Cartan)"] and s["H_u L forbidden for every L"] for s in sets)
+    assert sum(r["M"] == 0 for r in _lines("zero_scan_rules")) == 70
+    vacuum = _lines("zero_scan_vacuum")
+    assert len(vacuum) == 72 and all(r["single terms at the last cut"] for r in vacuum)
+
+
+def test_r7310_r7316_filters_of_wide_2():
+    """The 25 models in the filter table, and the hidden groups that admit a race."""
+    assert len(_stored("wide2_filters")) == 25
+    key = "every product of two factors or more with different exponents"
+    race = {x["key"]: len(x[key]) for x in _lines("wide2_filters_hidden")}
+    assert len(race) == 13 and sum(n == 0 for n in race.values()) == 9
+    assert race["F496932F3E68"] == 5 and race["E62FC0CF2572"] == 0
+
+
+def test_r7260_r7268_hidden_condensates():
+    """Classes of the 104 contents, and W at the 66 stored vacua of contents 28 and B565."""
+    t = _stored("hidden_condense_table")
+    rows = t["table"]["protect"]
+    kinds = Counter((r["symmetry"], r["class"]) for r in rows)
+    assert len(rows) == 104 and not any(r["class"] == "I" for r in rows)
+    assert kinds[("Z3", "IV")] == 17 and kinds[("Z3", "II")] == 1
+    assert kinds[("parity", "II")] == 29 and kinds[("parity", "IV")] == 45
+    assert Counter(r["class"] for r in t["table"]["none"]) == {"II": 56, "IV": 34, "III": 14}
+    assert all(m["fields without gauge charge"] == 0 for m in t["moduli"].values())
+    vacua = [x for x in _stored("hidden_condense_vacua")["vacua"].values() if "|W|" in x]
+    assert len(vacua) == 66 and max(x["|W|"] for x in vacua) < 2e-18
+    assert sum(x["vevs on, terms, weight with W = 1"][2] for x in vacua) == 62
+    alone = "one condensate alone, V has a minimum for x in 0.5 to 14"
+    assert _stored("hidden_condense_min")["control"][alone] is False
+
+
+def test_r7420_r7427_light_pairs_with_an_exact_symmetry():
+    """Scan of 278 models: 232 with a cubic top, 153 with a character that passes."""
+    scan = _lines("light_pairs_scan")
+    assert len(scan) == 278 and sum(bool(x["cubic top"]) for x in scan) == 232
+    assert sum(bool(x["good"]) for x in scan) == 153
+    forces = _stored("light_pairs_forces")
+    chosen, miss = forces["551D40AD725A"]["sets"]["R | Q | equal families | Z3"][1::2]
+    assert chosen == ["octet"] and miss < 0.5
+
+
+def test_r7440_r7446_z4r_in_e16b8b00f3e2():
+    """Stored phases, the eight clean sets of 29 vevs and 22 equations, and the certificates."""
+    d = _stored("z4r_e16b")
+    e = d["E16B8B00F3E2"]
+    assert len(e["eta"]) == 219 and all(e["image"][e["image"][i]] == i for i in range(219))
+    assert len(e["clean gammas"]) == 8
+    assert all((len(g["vevs"]), len(g["equations"])) == (29, 22) for g in e["clean gammas"])
+    assert len(d["content 10"]["clean gammas"]) == 6
+    assert all(c["result"] == "complete" for c in d["certificate, any order"].values())
+    left = d["content 10, gamma 0, surviving set"]
+    assert (len(left["on"]), len(left["active"]), left["excess"]) == (25, 14, 0)
+
+
+def test_r7450_r7458_set_of_e62fc0cf2572():
+    """The 37-vev set, its certificate to degree 8 and the eleven stored trees."""
+    c = _stored("e62f_set_certificate")
+    assert (c["char"], c["degree of W"], c["terms of W fully on"]) == (18, 8, 0)
+    assert len(c["|v|^2 / XI"]) == 37 and len(c["F equations: terms"]) == 19
+    assert all(Fr(x) > 0 for x in c["|v|^2 / XI"].values())
+    trees = {(x["char"], x["deg"], x["what"]): x["result"] for x in _lines("e62f_set_trees")}
+    assert all(trees[(ch, 6, w)] == "impossible" for ch, w in ((18, "MYFGmDC"), (24, "MYFGmDC")))
+    assert all(trees[(22, k, "MYFGmD")] == "impossible" for k in (6, 7, 8))
+    assert trees[(18, 8, "MYFGmDC")] == "found" and trees[(18, 8, "MYFGmDCZ")] == "impossible"
+    points = _lines("e62f_set_points")
+    assert len(points) == 2 and all(float(p["V"]) < 1e-130 and len(p["set"]) == 37 for p in points)
+
+
+def test_r7540_r7547_second_code_for_e62fc0cf2572():
+    """Five draws solved at degree 8 and 9, four at degree 10, with a second code."""
+    d = _stored("e62f_check")
+    draws = range(1, 6)
+    v = {(s, k): float(d[f"point seed {s} degree {k}"]["V"]) for s in draws for k in (8, 9, 10)}
+    assert all(v[(s, k)] < 1e-150 for s in range(1, 6) for k in (8, 9))
+    assert sum(v[(s, 10)] < 1e-50 for s in range(1, 6)) == 4 and v[(4, 10)] > 1e-30
+    light = d["physics seed 1 degree 9 vevs 7"]["light"]
+    assert (light["d"], light["db"], light["Q"], light["Hu"], light["Hd"]) == (5, 2, 3, 1, 1)
+
+
+def test_r7510_r7516_top_and_massive_pairs_in_b565d9970a05():
+    """Two certified vacua of class 18 at degree 8, with the top and what fails."""
+    v = _stored("b565_top_rule_vacua")
+    assert len(v) == 2
+    for x in v.values():
+        cert = x["certified"]
+        assert cert["V"] < 1e-59 and cert["relative residual"] < 1e-8
+        m = cert["medians"]
+        assert m["y_t"] == 0.79 and m["top weight"] == 1.0 and m["forces"] >= 3.0
+        assert m["up/top"] < 1e-12
+    assert len(_lines("b565_top_rule_sets")) == 27
+
+
+def test_r7520_r7527_hidden_su3_of_551d40ad725a():
+    """No W -> -W rule, 28 refined vacua with W_0 = 0, and 15 vacua with W_0 at large vevs."""
+    s = _stored("su3_551d_symmetry")
+    assert s["result"]["det -1"] == 0 and s["models of the case"] == 50
+    assert len(s["of them with W -> -W"]) == 4
+    d = _stored("su3_551d_vacua")
+    walked = list(d["walked vacua, quadruple precision"].values())
+    fine = [x for x in walked if x["V"] < 1e-50]
+    assert (len(walked), len(fine)) == (36, 28)
+    assert max(x["|W_0|"] for x in fine) < 2e-30 and all(x["after"]["massless"] for x in fine)
+    count = lambda m: sum(m.values())  # noqa: E731
+    more = [x for x in fine if count(x["after"]["massless"]) > count(x["massless before"])]
+    assert len(more) == 14
+    big = [x for b in d["every field on, W_0 not zero"].values() for x in b["vacua"]]
+    assert len(big) == 15 and min(x["largest vev"] for x in big) > 1.0
+    assert all(k.endswith(("1", "2")) for k in d["order-3 R character"])
+
+
+def test_r7530_r7537_stored_vacua_in_quadruple_precision():
+    """Verdicts of the 144 stored vacua, and the unbroken hidden generator of C14C91A0588D."""
+    d = _stored("vacua_recheck")
+    verdict = Counter((k.split(" |")[0], x["verdict"]) for k, x in d.items())
+    assert len(d) == 144
+    assert [verdict[("Contenido 28", w)] for w in ("holds", "changes", "falls")] == [37, 53, 5]
+    assert [verdict[("B565D9970A05", w)] for w in ("holds", "changes", "falls")] == [1, 3, 1]
+    assert [verdict[("B8CDD4279DA2", w)] for w in ("holds", "changes", "falls")] == [12, 18, 6]
+    c14 = [x for k, x in d.items() if k.startswith("C14C91A0588D")]
+    assert len(c14) == 7 and all(x["generators, unbroken"][1] == 1 for x in c14)
+    held = [x for x in d.values() if x["verdict"] != "falls"]
+    assert all(x["V refined"] < 1e-50 for x in held)
+    best = d["Contenido 28 | joint: V24, seed 1, degree 8 (best)"]
+    assert best["verdict"] == "holds" and best["V refined"] < 1e-68
+    new = _stored("vacua_recheck_28")["vacua"]
+    assert new["best of degree 9"]["V refined"] < 1e-50 and new["best of degree 9"]["rank"] == 11
+    assert new["best of degree 9"]["numbers"]["massless"] == {"sextet": 1}
+
+
+def test_r7460_r7467_hidden_invariants_of_e62fc0cf2572():
+    """Monomials-off trees of the three classes: the two finished ones leave no set."""
+    rows = _lines("hidden_invariants_trees")
+    assert len(rows) == 6 and {x["char"] for x in rows} >= {18, 24}
+    done = [x for x in rows if x["result"] != "time"]
+    assert done and all("nodes" in x for x in rows)
+
+
+def test_r7470_r7475_clean_z4r_scan():
+    """26 contents with the half turn by construction: 24 have no clean order-4 symmetry."""
+    rows = _lines("z4r_scan")
+    assert len(rows) == 26
+    assert all(x["phases: relations, violated, violated by a half"][1:] == [0, 0] for x in rows)
+    clean = [x for x in rows if x["clean gammas"]]
+    assert len(clean) == 2 and sorted(x["clean gammas"] for x in clean) == [12, 16]
+
+
+def test_r7550_r7556_exact_couplings_of_e16b8b00f3e2():
+    """Cubic and quartic coefficients, the gauge identity by number of twist fields."""
+    d = _stored("e16b_couplings")
+    c = d["controls"]
+    assert (c["fields"], c["cubics"], c["non-zero cubics"], c["quartics"]) == (219, 206, 206, 523)
+    assert len(d["C3"]) == 206 and len(d["lambda"]) == 523
+    assert sum(1 for _, v in d["lambda"] if v == 0) == 156
+    size = [abs(v) for _, v in d["lambda"] if v]
+    assert 0.55 < min(size) < 0.57 and 2.81 < max(size) < 2.83
+    assert c["Ward violation cubic (value, equations)"][0] < 1e-15
+    assert c["Ward violation quartic, only terms with 0 twist fields"][0] < 1e-15
+    assert c["Ward violation quartic, only terms with 2 twist fields"][0] < 1e-15
+    assert c["Ward violation quartic (value, equations)"][0] > 1.7
+
+
+def test_r7560_r7569_class_18_of_b565d9970a05_to_degree_10():
+    """No single-term F equation from degree 4 to 10; zeros of degree 9 and 10."""
+    d = _stored("b565_degree9_count")
+    first = d["B565D9970A05 class 18, exact, seed 1, degree 8"]["support"]
+    assert [(x["degree"], x["on"]) for x in first][-3:] == [(8, 1524), (9, 1856), (10, 6295)]
+    assert all(x["single"] == 0 for x in first if x["degree"] >= 4)
+    zeros = _lines("b565_degree9_zeros")
+    assert len(zeros) == 30
+    solved = [x for x in zeros if x["solved"]]
+    assert solved and all(x["V"] < 1e-50 and x["degree"] in (9, 10) for x in solved)
+    assert {x["degree"] for x in solved} == {9, 10}
+
+
+def test_r7570_r7577_out_state_phase_of_four_twist_fields():
+    """With the out-state phase the gauge identity of the four-twist quartics passes."""
+    for name, total, nonzero, eqs in (("e16b", 46, 8, 86), ("28", 37, 4, 100)):
+        c = _stored(f"twist_phase_{name}")["controls"]
+        assert (c["quartics with four twist fields"], c["non-zero"]) == (total, nonzero)
+        value, n = c["Ward violation (value, equations)"]
+        assert value < 1e-14 and n == eqs
+        assert c["Ward violation after flipping each non-zero term: least, largest"][0] > 1.7
+        assert c["largest |ratio of channels - 1| on non-zero terms"] < 1e-5
+    two = _stored("twist_phase_2")
+    assert (two["quartics with four twist fields"], two["non-zero"]) == (55, 20)
+    assert two["Ward violation with the old signs (value, equations)"][0] > 0.88
+    assert two["Ward violation with the invariant form (value, equations)"][0] < 1e-14
+    assert two["non-zero terms whose sign the gauge identity does not see"] == 5
+
+
+def test_r7580_r7587_rotation_rule():
+    """The exact toy without a unitary frame, and the unitary frames of the two class-18 points."""
+    from pathlib import Path
+
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    toy = (root / "rotation_conjecture_toy.txt").read_text()
+    assert "dW all zero: True" in toy and "monomials of W on at the point: 42 of 242" in toy
+    assert "complex frame h (det 1): monomials of W on: 0" in toy
+    for seed in (1, 2):
+        best = _stored(f"rotation_conjecture_b565_seed{seed}")["best"]
+        assert best["monomials_on"] == 0 and best["complex"] is False
+
+
+def test_r7600_r7609_chosen_against_reproduced():
+    """Class-18 forces with chosen pair masses, the proton, and Z3 x Z6 with free masses."""
+    f = _stored("chosen_review_forces")
+    least = [x["least K by draw"] for x in f.values()]
+    assert len(least) == 10 and all(len(x) == 12 for x in least)
+    assert Counter(least[0]) == {1: 9, 2: 3}  # first point, any mass, m_S free
+    assert set(least[1]) == {3}  # chosen masses within ten times the computed ones
+    assert set(least[4]) == {2}  # m_S at least 4e10 GeV
+    assert set(least[5]) == {4, 5} and set(least[7]) == {None}
+    p = _stored("chosen_review_proton")
+    assert [set(x["least j by draw"]) for x in p.values()] == [{3}, {2}]
+    assert len(_stored("chosen_review_z3xz6")) == 42
+    n = _stored("chosen_review_nosusy")
+    assert n["starts"] == 8 and n["minima with V > 0"] == 0
+
+
+def _lines(name):
+    """One JSON object per line. The last definition here: names with and without the suffix."""
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    name = name if name.endswith(".jsonl") else f"{name}.jsonl"
+    return [json.loads(x) for x in (root / name).read_text().splitlines() if x.strip()]
+
+
+def test_r7640_r7649_rule_i_replaced_by_the_exact_projection():
+    """Stored counts of the audit: what the hidden-spin shortcut dropped and wrongly kept."""
+    def total(d, start, nth=0):
+        return [v for k, v in d["totals"].items() if k.startswith(start)][nth]
+    b = _stored("rule_i_audit_b565_class18")
+    assert total(b, "W: MISSING") == 2244
+    assert total(b, "W: kept by the shortcut, outside every invariant") == 1092
+    assert total(b, "tensors: MISSING") + total(b, "tensors: MISSING", 1) == 8106
+    out = "tensors: kept by the shortcut, outside"
+    assert total(b, out, 0) + total(b, out, 1) == 803
+    s = _stored("rule_i_audit_551d_character39")
+    assert total(s, "W: MISSING") == 42
+    assert total(s, "tensors: MISSING") + total(s, "tensors: MISSING", 1) == 1624
+    law = _stored("rule_i_audit_551d_law")
+    eleven = [[v for k, v in law[x].items() if k.startswith("fraction with 11")][0]
+              for x in law if x.startswith("moduli")]
+    assert eleven == [0.395, 0.17]
+    assert len(_stored("rule_i_audit_scope")["scripts"]) == 82
+
+
+def test_r7700_r7745_second_code_counts():
+    """W monomials of the two second codes, with and without the shortcut; the 13 checks of 551D."""
+    def column(name, key):
+        d = _stored(name)
+        return [d[str(n)][key] for n in range(3, 11)]
+    allowed, kept = "allowed by G, S, H, P, N", "allowed and not flagged"
+    assert column("b565_second_w_counts", allowed) == [21, 62, 10, 248, 732, 2752, 6405, 23382]
+    assert column("b565_second_w_counts", kept) == [21, 62, 10, 236, 706, 2584, 5479, 17725]
+    assert column("s551d_second_w_counts", allowed) == [16, 13, 10, 51, 108, 270, 617, 2823]
+    assert column("s551d_second_w_counts", kept) == [16, 13, 10, 51, 107, 263, 606, 2746]
+    laws = [x["summary"] for x in _stored("s551d_second_check_count")["laws"].values()]
+    assert [x["nine or more of the ten"] for x in laws] == [0.335, 0.195]
+    assert all(x["pass by item"]["13"] == 0.0 and x["pass by item"]["4-5"] == 1.0 for x in laws)
+    assert all(x["items 3 to 13 passed together: histogram (0 to 10)"][10] == 0 for x in laws)
+
+
+def test_r7610_r7629_first_code_551d_and_exact_coefficients():
+    """Best degree-7 point of 551D40AD725A in the first code; class-18 table without rule I."""
+    c = _stored("chosen_551d_count_best")
+    assert c["degree"] == 7 and c["fields on"] == 38 and c["V"] < 1e-60
+    hist = c["items 3 to 13 passed together: histogram"]
+    assert hist[9] == 79 and hist[10] == 0 and c["pass by item"]["13 neutrinos"] == 0.0
+    t = _stored("exact_higher_table_complete")
+    assert [n for _, n in t["W rows by degree"]][-2:] == [6405, 23382]
+    assert sum(n for _, n in t["new W rows by degree"]) == 12 + 26 + 168 + 926 + 5657
+    grid = _stored("exact_higher_structure")["grid"]["sets"]
+    assert sum(x.get("on the grid", 0) for x in grid.values()) == 1126
+    assert all(x.get("off the grid", 0) == 0 for x in grid.values())
+
+
+def test_r7480_r7495_r7590_r7599_r7720_r7722_stored_scans():
+    """The Z4 R sweep of 48 contents, the degree-9 count of F73D172E8E3C and the zero rules."""
+    rows = _lines("z4r_rest.jsonl")
+    assert len(rows) == 48
+    assert sum(str(x.get("verdict", "")).startswith("not conservable") for x in rows) == 18
+    f = _lines("allorders_scan_f73d_point.jsonl")
+    nine = [x for x in f if x.get("degree of W") == 9 and len(x.get("set", [])) == 30]
+    assert nine and nine[0]["terms with every field on"] == 0
+    assert nine[0]["F count (terms on with a common weight, lone equations, equations too many, "
+                   "rank of the terms on, equations of fields off)"][2] == 1
+    z = _stored("b565_descent_zeros")
+    zero_w = sum(x[4] for x in z["counts (W or tensors, degree, twist fields, result)"]
+                 if x[0] == "W" and x[3] == "zero")
+    assert zero_w == 830 and z["largest degree reached"] == 8
+
+
+def test_r7630_r7798_stored_data_of_integration_16():
+    """Stored numbers behind the correction of the degree-7 point and the class-18 count."""
+    five = _stored("structure_551d_degree5_high")
+    null, control = five["[5, 130, 150, 252, 270]"], five["[6, 130, 154, 252, 270]"]
+    assert abs(null["mean"]) < 2 * null["error of the mean"] < 0.003
+    assert abs(control["mean"] - 2.806) < 0.003
+    zeros = _stored("structure_551d_zeros")
+    assert len(zeros["zero monomials"]) == 76 and zeros["largest degree"] == 9
+    assert zeros["false zeros in the control (must be 0)"] == 0
+    ref = _stored("b565_redo_reference")
+    assert len(ref["points"]) == 10
+    assert all(p["V"] < 1e-50 and p["generators"] == [24, 24] for p in ref["points"])
+    for law, counts in (("U", [4, 5, 6, 6, 6]), ("L", [4, 5, 5, 7, 7])):
+        by = ref["by law, the degree-10 vacuum B"][law]
+        assert sorted(by["of thirteen, passing by W draw"]) == counts
+        assert len(by["pass in every W draw (at least 4 of 6 mass draws)"]) == 3
+    thr = _stored("s551d_thresholds")
+    assert thr["formula 551D40AD725A"]["Delta/k"][:3] == [-6.65713273, -6.27655853, -6.82010302]
+    direct = thr["integral 551D40AD725A"]["Delta/k"]
+    closed = thr["formula 551D40AD725A"]["Delta/k"][: len(direct)]
+    assert len(direct) == 3 and max(abs(a - b) for a, b in zip(closed, direct, strict=True)) < 1e-8
+
+
+def test_r7680_r7916_stored_data_of_integration_17():
+    """Stored numbers: redone 551D40AD725A, second code of 0D0A9B9832EE, lattice readings."""
+    six = {(r["tensor"], r["degree"]): r for r in _stored("real_551d_six")["rows"]}
+    w3, octet = six[("MW3", 6)], six[("Moctet", 6)]
+    assert abs(w3["mu"] - octet["mu"]) < 1e-12 and abs(w3["mu"] + 7.040) < 0.001
+    assert w3["error"] < 0.04
+    u1 = _stored("real_551d_u1")
+    assert u1["odd singlets N: number with charge +1, -1, 0"] == [5, 9, 52]
+    assert u1["types with a charged state"] == ["1"] and u1["of them on in the support"] == []
+    exact = "N exactly massless at every order while the U(1) is unbroken"
+    assert u1[exact + " (difference of the two charge classes)"] == 4
+    neutral = _stored("s551d_levers_neutral")
+    key = "physical odd neutral states with charge +, -: numbers after removing the eaten ones"
+    assert neutral[key] == [4, 8] and neutral["fields of the support charged under it"] == 0
+    point = _stored("s551d_levers_point_A2")
+    assert point["V in 50 digits"] < 1e-50
+    checks = point["checks at the point, its own draw"]
+    assert checks["miss, nothing chosen, m_S at least what dimension 5 asks"][0] < 0.5
+    assert [k for k, v in checks["items"].items() if not v] == ["3", "7", "10", "13"]
+    other = "the same point with the other draws of the mass coefficients: "
+    draws = point[other + "miss (m_S at least 1e11 GeV), log10 Q, lightest L, lightest d"]
+    assert len(draws) == 8 and max(v[0] for v in draws.values()) < 0.5
+    zero = _stored("real_w_second_zero")
+    assert zero["monomials: mine, theirs, mine without a coefficient"] == [311, 459, 0]
+    name = "V = sum |F|^2 + sum D^2 (their rows and right-hand sides, root D included)"
+    assert float(zero["stored zero (carry line 4)"][name]) < 1e-60
+    assert float(zero["old zero of the drawn W (control, must fail)"][name]) > 1e-6
+    frames = _stored("origin_551d_frames")
+    assert frames["551D40AD725A"]["word of F"] == [0, 2, 0, 2, 0, 1, 2, 1, 1]
+    census = frames["census of the 400 stored models"]
+    assert census["models"] == 400 and census["all five points"] == 304
+    assert frames["E6 minimal weights on A2^3"]["minimal weights"] == 54
+    match = _stored("d4_left_order6_match")
+    assert all(row["6A present"] for row in match if row["D"] >= 4)
+
+
+def _su3_product(x, y):
+    out = Counter()
+    for (a, b), n in x.items():
+        for (c, d), k in y.items():
+            out[a + c, b + d] += n * k
+    return out
+
+
+def _su3(p, q):
+    """Weights (Dynkin labels, with multiplicity) of the SU(3) representation (p, q)."""
+
+    def power(n, sign):
+        out = Counter()
+        for i in range(n + 1):
+            for j in range(n - i + 1):
+                out[sign * (i - j), sign * (2 * j + i - n)] += 1
+        return out
+
+    out = _su3_product(power(p, 1), power(q, -1))
+    if p and q:
+        out.subtract(_su3_product(power(p - 1, 1), power(q - 1, -1)))
+    return +out
+
+
+def _su3_net(weights):
+    """Net chiral content {(p, q): number} of a sum of weights."""
+    left, found = Counter(weights), Counter()
+    while +left:
+        top = max((w for w in +left if min(w) >= 0), key=lambda w: (sum(w), w))
+        n = left[top]
+        found[top] += n
+        for w, k in _su3(*top).items():
+            left[w] -= n * k
+    return {(p, q): n - found[q, p] for (p, q), n in found.items() if n > found[q, p]}
+
+
+def test_r7830_r7929_stored_data_of_integration_18():
+    """Stored numbers (repaired points, R supports, A2^11) and the colour count of R7929."""
+    fixed = _stored("s551d_levers_recertified")
+    assert len(fixed) == 33 and all(r["items unchanged"] for r in fixed.values())
+    after = [r["V after the correction, exact W"] for r in fixed.values()]
+    before = [r["V of the point as stored before, exact W"] for r in fixed.values()]
+    assert max(after) < 1e-65 and 6e-34 < min(before) and max(before) < 8e-34
+    neutral = _stored("s551d_levers_neutral_fixed")
+    assert {r["N without mass"] for rows in neutral.values() for r in rows} == {5}
+    points = _stored("s551d_levers_pareto")["points"]
+    key = "items with one m_S (3, 4-5, 6, 7, 8, 9, 10, 11, 12, 13)"
+    assert [k for k, v in points[28][key].items() if not v] == ["4-5", "13"]
+    assert [k for k, v in points[23][key].items() if not v] == ["3", "10", "13"]
+    assert len(points) == 32 and all(p["certified (V < 1e-50)"] for p in points)
+    law = "law A, without string thresholds"
+    first = _stored("rsym_551d_levers_checks_A2")[law]["multiprecision"]
+    assert first["histogram of the number passed of 13"][7:9] == [4, 16]
+    assert first["quantiles 5, 50, 95 %"]["forces, nothing refitted, m_S from dimension 5"][2] < 0.5
+    other = _stored("rsym_551d_levers_checks_endpoint28")[law]["multiprecision"]
+    assert other["histogram of the number passed of 13"][8:11] == [4, 11, 5]
+    assert other["quantiles 5, 50, 95 %"]["forces, nothing refitted, m_S from dimension 5"][0] > 0.5
+    n = _stored("rsym_551d_levers_neutral_A2")["law A draw 100"]
+    assert (n["charged"]["exactly massless"], n["neutral"]["exactly massless"]) == (4, 1)
+    for name in ("rsym_551d_cases_all", "rsym_551d_cases_gshp"):
+        run = _stored(name)
+        assert run["complete"] and run["supports found"] == []
+    assert len(_stored("rsym_551d_list8")["found"]) == 8
+    short = {s["name"]: s["pair blocks"] for s in _stored("rsym_551d_allorders")["found"]}
+    assert len(short) == 7 and all(
+        sum(short[k][b] for b in ("Q", "d odd", "d even")) == 7 for k in ("E0", "E1", "E2", "E3")
+    )
+    models = _stored("a2_11_build")["models"]
+    assert max(m["closure defect"] for m in models.values()) < 2e-12
+    assert not any(m["below zero"] for m in models.values())
+    sectors = models["second_Z6I-swap_0"]["massless per sector"]
+    assert list(sectors.values()) == [656, 54, 216, 236, 216, 54]
+    # net matter of the chiral 2.3.6 model: (number, representation of SU(3)_3, of SU(3)_6)
+    net = [(3, (1, 0), (1, 0)), (3, (1, 0), (0, 2)), (1, (0, 3), (0, 0)), (2, (0, 0), (3, 0))]
+
+    def colour(on3, on6):
+        total = Counter()
+        for number, a, b in net:
+            for w, k in _su3_product(on3(a), on6(b)).items():
+                total[w] += number * k
+        return _su3_net(total)
+
+    def same(r):
+        return _su3(*r)
+
+    def conjugate(r):
+        return _su3(*r[::-1])
+
+    def silent(r):
+        return Counter({(0, 0): sum(_su3(*r).values())})
+
+    assert colour(same, silent) == {(1, 0): 27, (0, 3): 1}
+    assert colour(silent, same) == {(1, 0): 9, (0, 2): 9, (3, 0): 2}
+    assert colour(same, same) == {(1, 2): 3, (2, 0): 3, (0, 1): 6, (3, 0): 1}
+    assert colour(same, conjugate) == {}
+
+
+def _stored_lines(name):
+    import gzip
+    from pathlib import Path
+
+    path = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data" / name
+    text = gzip.decompress(path.read_bytes()).decode() if name.endswith(".gz") else path.read_text()
+    return [json.loads(line) for line in text.splitlines()]
+
+
+def _su3_pair(p, q):
+    """(dimension, cubic anomaly) of the SU(3) representation (p, q)."""
+    dim = (p + 1) * (q + 1) * (p + q + 2) // 2
+    return dim, Fr(dim * (p - q) * (p + 2 * q + 3) * (2 * p + q + 3), 60)
+
+
+def test_r7838_r7969_stored_data_of_integration_19():
+    """Stored numbers, the anomalies of SU(3)^7 and the hand proof of F = 0 of R7963."""
+    from math import prod
+
+    # other torsions
+    rows = _stored_lines("other_torsions_spectra.jsonl")
+    assert (len(rows), sum(r["three"] for r in rows)) == (395, 67)
+    exact = _stored("other_torsions_exact")
+    assert len(exact) == 45 and min(r["|t|^2"] for r in exact) == 120
+    good = [
+        r["undetermined"]
+        for r in exact
+        if r["Standard Model a factor"]
+        and r["y_t / g"]
+        and r["exact symmetry with D = 0 and top"]
+    ]
+    assert good == [106, 111, 126, 133]
+    definitions = {}
+    for s in _stored_lines("other_torsions_sectors.jsonl.gz"):
+        assert s["fields without any charge"] == 0
+        definitions.setdefault(s["key"].rsplit(":", 1)[0], []).append(s)
+    patterns = Counter()
+    for three in definitions.values():
+        for sector in ("(0, 0)", "(3, 0)"):
+            nets = {str(sorted(s["net by sector"].get(sector, {}).items())) for s in three}
+            assert len(nets) == 1
+            assert len({s["left-handed fields by sector"].get(sector) for s in three}) == 1
+        nets = [[s["net"].get(k, 0) for k in "QudLe"] for s in three]
+        if all(len(set(n)) == 1 for n in nets):
+            n = sorted(n[0] for n in nets)
+            patterns[tuple(n if sum(n) >= 0 else sorted(-x for x in n))] += 1
+    assert (len(definitions), patterns[1, 3, 3], patterns[-3, 0, 3]) == (194, 25, 12)
+    # det 192
+    ranking = _stored("det192_filters_ranking")
+    assert Counter(r["class"] for r in ranking) == {0: 195, 1: 75, 2: 12, 3: 2}
+    assert [r["name"] for r in ranking if r["class"] == 3] == ["28:666", "31:773"]
+    assert sum(r["W -> -W isometry"] for r in ranking) == 54
+    embed = Counter(r["how"] for r in _stored_lines("det192_filters_embed.jsonl"))
+    assert embed["stored"] == 241 and sum(embed.values()) == 284
+    # 551D40AD725A, point B2
+    flat = _stored("joint_551d_flat")
+    key = "flat real directions, gauge ones inside the support removed"
+    assert [flat[k][key] for k in ("stored point", "A2", "end point 28")] == [20, 20, 20]
+    orders = _stored("joint_551d_orders_B2")[0]["orders"]
+    assert orders["7"][0]["items"] == "1" * 10
+    assert all(orders[k][0]["items"][1:4] == "000" for k in ("8", "9", "10"))
+    draws = _stored("joint_551d_draws_B2")["points"]["0: law B draw 2"]["summary"]
+    assert draws["main, generated"]["share: all of 3 to 13"] == 1 / 80
+    # SU(3)^7: spectrum, choices and exact vacuum
+    fields = _stored("su3_7_spectrum")["fields"]
+    total, anomaly = 0, [Fr(0)] * 7
+    for _, w, n in fields:
+        parts = [_su3_pair(w[2 * i], w[2 * i + 1]) for i in range(7)]
+        dim = prod(d for d, _ in parts)
+        total += n * dim
+        for i, (d, a) in enumerate(parts):
+            anomaly[i] += n * a * dim / d
+    assert total == 302 and anomaly == [0] * 7
+    solutions = _stored("su3_7_embeddings")["solutions"]
+    assert len(solutions) == 12 and {s["families"] for s in solutions} == {3}
+    contents = _stored("su3_7_contents")["contents"]
+    assert contents["3"] == ["B1 B2 B3", "B3 C P1", "B3 C P2", "B3 C P3"]
+    assert [len(contents[k]) for k in "456"] == [34, 105, 289]
+    # r = Cartan rule minus family triality, modulo 3: r(W) = 1 and every field of the vacuum has 0
+    triality = {"B1": 1, "B2": 1, "B3": 1, "C": -1, "D1": -1, "D3": -1, "E2": 1, "F2": -1}
+    names = ["A", "B1", "B2", "B3", "C"] + [f"{x}{i}" for x in "DEFP" for i in (1, 2, 3)] + ["PZ"]
+    r = {x: ((x == "B1" or x[0] in "EP") - triality.get(x, 0)) % 3 for x in names}
+    assert {x for x in names if r[x] == 0} == {"A", "B1", "D2", "E2", "F1", "F3"}
+    assert all(sum(r[x] for x in c.split()) % 3 == 1 for c in contents["3"])
+    odd = {x for x in names if x[0] in "CFP"}
+    assert {x for x in names if r[x] == 1} - odd == {"D1", "D3", "E1", "E3"}  # none is neutral
+    assert 2 * r["PZ"] % 3 != 1  # the hidden adjoint gets no mass
+    vacuum = _stored("su3_7_exact_vacuum")
+    assert set(vacuum["names"]) == {"A", "B1", "D2", "E2"} and len(vacuum["certificates"]) == 41
+    assert vacuum["unbroken generators of 48"] == 12 and float(vacuum["V_D"]) < 1e-120
+    pairs = _stored("su3_7_unique")["pairs"]
+    left = {k: min(v["massless to every degree"]) for k, v in pairs.items()}
+    assert left == {"Q": 1, "u": 1, "d": 6, "e": 6, "L": 15, "8": 2, "W": 1}
+
+
+def test_r7970_r8027_stored_data_of_integration_20():
+    """Stored numbers; the grid of R7971 and the place of the new zeros of R7973 are recomputed."""
+    from math import gamma, log2
+    from pathlib import Path
+
+    # coefficients of W
+    lam = gamma(1 / 3) ** 3 / (2 * 3**0.5 * gamma(2 / 3) ** 3)
+    five = [r["mu"] / lam**2 for r in _stored("coefficient_rule_five_551d")["rows"]]
+
+    def off_grid(r):
+        steps = [6 * log2(r / 3.0**j) for j in (-1, 0, 1)]
+        return min(abs(x - round(x)) for x in steps)
+
+    assert sum(abs(r) < 1e-9 for r in five) == 1
+    off = sorted({round(abs(r), 5) for r in five if abs(r) > 1e-9 and off_grid(abs(r)) > 1e-4})
+    assert off == [0.28840, 0.50530]
+    assert abs(sum(abs(r) for r in five if round(abs(r), 5) in off) - 2 ** (-1 / 3)) < 1e-9
+    grid = _stored("coefficient_rule_grid")["summary"]["G1, all"]
+    assert (grid["different values"], grid["hits within 2 errors"]) == (100, 92)
+    six = _stored("coefficient_rule_six_check")["rows"]
+    assert len(six) == 19
+    assert all(abs(abs(r["Monte Carlo"]) - abs(r["rule"])) < 2 * r["error"] for r in six)
+    zeros = _stored("coefficient_rule_zeros")
+    new = {}
+    for key in ("551D40AD725A", "0D0A9B9832EE"):
+        rows = zeros[key]["exact zeros, new"]
+        degrees = Counter(
+            n for n, kind, k in zeros[key]["counts"] for _ in range(k) if "new, exact" in kind
+        )
+        new[key] = (len(rows), dict(degrees))
+    assert new["551D40AD725A"] == (19, {5: 1, 6: 4, 7: 6, 8: 8})
+    assert new["0D0A9B9832EE"] == (54, {6: 4, 7: 36, 8: 14})
+    # no new zero enters the F equations of the 34 fields of R7682
+    on = {k.replace(" ", "") for k in _stored("joint_551d_point_B2")[0]["vevs"]}
+    assert len(on) == 34
+    for row in zeros["551D40AD725A"]["exact zeros, new"]:
+        assert sum(f not in on for f in row.split()) >= 2
+    # exact point
+    exact = _stored("exact_point")
+    lists = exact["A2^3 class (Z6-I x Z3)"]["lists"].values()
+    assert sum(x["models"] for x in lists) == 768 and sum(x["T = 0"] for x in lists) == 5
+    census = [
+        r
+        for x in exact["symmetry census (f = dimension fixed by Stab(h))"]
+        for r in x["[f, T = 0, chiral, count]"]
+    ]
+    assert sum(n for *_, n in census) == 2157
+    assert sum(n for f, zero, chiral, n in census if chiral) == 2103
+    assert sum(n for f, zero, chiral, n in census if chiral and zero) == 396
+    assert sum(n for f, zero, chiral, n in census if chiral and f == 0) == 30
+    assert not any(n for f, zero, chiral, n in census if chiral and f == 0 and not zero)
+    wide = {m["key"]: m for m in _stored("a2cubed_wide")["models"]}
+    for key in ("EE876EACA315", "AFC8B5BBFA11", "0BD94F2B2C3F"):
+        assert exact["wide T = 0: cubic and exact u"][key]["never on"] == 6
+        assert not wide[key]["D-flat (F3)"]["flat"] and wide[key]["D-flat (F3)"]["left"] == [5, 12]
+    # 28:666
+    m8 = _stored("m8_fields")
+    assert len(m8["fields"]) == 310 and len(m8["neutral vevs (first state of each piece)"]) == 54
+    sets, any_order = _stored("m8_rsets"), _stored_lines("m8_anyorder.jsonl.gz")
+    assert len(sets) == len(any_order) == 1564 and {r["verdict"] for r in any_order} == {"none"}
+    assert len(_stored("m8_mirror_sets")) == 4
+    # SU(3)^7
+    hidden = _stored("su3_7_hidden")
+    assert {k for k, v in hidden["P_Z powers"].items() if v} == {"4", "10"}
+    path = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data/su3_7_nine_every.txt"
+    every = [int(line.split("excess ")[1].split()[0]) for line in path.read_text().splitlines()[1:]]
+    assert len(every) == 47 and sorted(x for x in every if x > 0) == [1, 1, 2, 3, 4]
+    assert every.count(0) == 13
+    for number, bound in ((1, 1e-114), (2, 1e-119)):
+        assert float(_stored(f"su3_7_nine_point_{number}")["V"]) < bound
+        rows = _stored(f"su3_7_nine_mass_{number}")["sectors"]
+        assert [len(rows[k]["masses"]) for k in "Qud"] == [1, 1, 6]
+
+
+def test_r7858_r8048_stored_data_of_integration_21():
+    """Stored numbers of four branches; the counts over the lists are recomputed, nothing else."""
+    # rigid models without anomalous U(1)
+    top = _stored("t0_top")
+    tally = top["all three-family rigid models (T=0, semisimple, triple allowed): number"]
+    assert tally["(True, False, True)"] == 85 and tally["(True, False, False)"] == 22
+    assert tally["(False, False, True)"] == 1098 and sum(tally.values()) == 1592
+    rigid = top["rigid T=0"]
+    whole = "Y with K=0 (kY, free parameters, top components, D=0 leaves, multiplets)"
+    broken = "K=1 with top imposed (kY, free parameters, top, D=0 leaves)"
+    assert len(rigid) == 107 and sum(bool(r[whole]) for r in rigid) == 17
+    assert sum(bool(r[broken]) or any(y[2] for y in r[whole]) for r in rigid) == 43
+    five = top["cubic top: exact check"]
+    assert len(five) == 5 and all(r["T = 0"] and r["top"]["pass"] for r in five)
+    assert len(top["K=1 with a top: D=0 with the hidden non-abelian factors"]) == 40
+    vacua = [
+        r
+        for r in top["vacua (monomials through degree 4)"]
+        if r["status"] == "found" and r["F-safe through monomials of degree"] >= 3
+    ]
+    assert all(r["group"][:3] == [6, 2, 1] for r in vacua)
+    assert len(vacua) == 24 == sum(r["exact positive D = 0 relation"] for r in vacua)
+    assert len({(r["lattice"], r["plane"], tuple(r["a"])) for r in vacua}) == 14
+    best = top["R1, R2, R3: vacua through degree 5"]
+    assert [r["kY"] for r in best] == ["8/3", "11/3", "5/3"]
+    assert [r["group"][3] for r in best] == [[2, 2, 6, 12], [2, 6], [2, 6, 6]]
+    first = "lowest degree of an F source (charge and twist only), number of neutrals with one,"
+    assert best[0][first + " not decided"][0] == 8
+    assert all(r["F-safe through monomials of degree"] == 5 for r in best[1:])
+    spectra = top["R1, R2, R3: exact spectrum and cubic terms"]
+    assert all(r["T = 0"] and set(r["net"].values()) == {3} for r in spectra)
+    clean = spectra[1]["multiplets"]
+    assert clean["(3b,2) 1/6"] == clean["(3,1) -2/3"] == 3 and "(3,2) -1/6" not in clean
+    # matter parity in the 169 contents
+    parity = _stored("parity_ceiling")
+    scan = {r["key"]: r["classes"] for r in parity["scan"]}
+    flat = {k: [c for c in v if c.get("verdict") == "D = 0"] for k, v in scan.items()}
+    assert (len(scan), sum(map(bool, flat.values()))) == (169, 147)
+    assert sum(c["characters"] for v in scan.values() for c in v) == 5284
+    with_top = [k for k, v in flat.items() if any(c.get("cubic tops") for c in v)]
+    assert len(with_top) == 115 == len(parity["ceiling with every even field on"])
+    lost = scan["1DA63C5D8ADB"]
+    assert {c["verdict"] for c in lost} == {"impossible"}
+    assert sum(c["characters"] for c in lost) == 32
+    complete = [
+        r["key"]
+        for r in parity["ceiling with every even field on"]
+        if any(not c["pairs without mass"] and c["ranks"] == [3, 3, 3] for c in r["classes"])
+    ]
+    assert len(complete) == 112
+
+    def passes(test, degree):
+        return test[f"seed 0, degree {degree}"]["vacuum for an open set of coefficients"]
+
+    ranks = parity["rank test, every even field on"]
+    m12 = ranks["681DC3917E31"][0]["test"]
+    assert not passes(m12, 7) and passes(m12, 8)
+    assert m12["seed 0, degree 8"]["rank of W''"] == 53
+    assert passes(ranks["content 66"][0]["test"], 6)
+    assert all(passes(r["test"], 9) for r in ranks["0D0A9B9832EE"])
+    late = "degree 6, run while integrating (no invariant left out)"
+    assert not any(passes(r.get(late, r["test"]), 6) for r in ranks["5FFD60EB0115"])
+    name = "set found, in the field names of character 41, exact zeros up to degree 8 imposed"
+    found = parity["protected Higgs in 0D0A9B9832EE"][name]
+    own = found["rank tests"][1]
+    assert len(found["fields"]) == 42 and [passes(own, n) for n in (8, 9, 10)] == [0, 1, 1]
+    masses = found["masses and ranks to 8 vevs"]
+    assert not any(r["without mass"] for r in masses["masses"].values())
+    assert masses["tops"][0]["mu of this H_u, least order"] is None
+    # 5FFD60EB0115
+    lean = _stored("lean_m11")
+    eaten = lean["count of eaten fields, order 3"]
+    kept = "of them with every vector massive possible"
+    for key, counts in (
+        ("5FFD60EB0115", (162, 76, 0)),
+        ("E62FC0CF2572", (36, 36, 36)),
+        ("F7127FEAD9A5", (18, 14, 14)),
+        ("EE9FA312E5A0", (6, 2, 2)),
+    ):
+        row = eaten[key]
+        assert (row["characters"], row["with the Cartan part of D = 0"], row[kept]) == counts
+    two = lean["matrices, order 2"]["summary"]
+    assert (two["characters"], two["all vectors massive with D = 0 not excluded"]) == (224, 56)
+    # 0D0A9B9832EE
+    table = _stored("m2_redo_table")["by degree"]
+    assert sum(r["monomials"] for r in table.values()) == 459
+    assert sum(r.get("unknown coefficients", 0) for r in table.values()) == 52
+    assert sum(r.get("zero by rule", 0) for r in table.values()) == 282
+    point = _stored_lines("m2_redo_points_signs.jsonl")[0]
+    assert point["vevs"] == 32 and float(point["V"]) < 1e-62 and point["true zero"]
+    for row in _stored_lines("m2_redo_rank.jsonl"):
+        assert row["rank of dF/dphi"] == row["equations that depend on the vevs"]
+    checks = _stored_lines("m2_redo_checks.jsonl")[:8]
+    assert [r["count"] for r in checks] == [8, 8, 7, 8, 8, 8, 9, 9]
+    assert set.intersection(*(set(r["passes"]) for r in checks)) == {1, 2, 3, 6, 7, 8, 9}
+    assert all(r["three lightest states with weight on L, eV"][-1] < 3e-5 for r in checks)
+    nine = _stored("m2_redo_nine")["monomials with every field on"]
+    assert len(nine) == 10 and len({tuple(r["product"]) for r in nine}) == 3
+    aligned = _stored_lines("m2_redo_aligned.jsonl")
+    assert [r["vevs"] for r in aligned] == [24, 20]
+    assert all(float(r["V"]) < 1e-114 for r in aligned)
+
+
+def test_r8030_r8069_stored_data_of_integration_22(capsys):
+    """Stored numbers of three branches; the glue-code spectrum of T1 and T2 is computed again."""
+    import re
+    from pathlib import Path
+
+    # neutral sector with coefficients invariant under the hidden group
+    m1 = _stored("goldstone_review_m1")
+
+    def massless(point, version):
+        return {d[version]["N without mass"] for d in m1[point]["draws"].values()}
+
+    for point in ("m1_real7", "m1_A2", "m1_B2"):
+        assert len(m1[point]["draws"]) == 12
+        assert massless(point, "published") == {5} and massless(point, "invariant") == {7}
+    assert massless("m1_28", "invariant") == {6} and massless("m1_28_z20", "invariant") == {7}
+    own = next(iter(m1["m1_B2own"]["draws"].values()))
+    assert own["published"]["Dirac eV"][-1] == 0.4665 and own["published"]["N without mass"] == 5
+    assert own["invariant"]["Dirac eV"][-1] == 6.77 and own["invariant"]["N without mass"] == 7
+    assert min(d["invariant"]["Dirac eV"][-1] for d in m1["m1_B2"]["draws"].values()) > 3
+    assert float(own["invariant"]["|M g|"]) < 1e-30 < float(own["published"]["|M g|"])
+    eight = [d["invariant"]["Dirac eV"][-1] for d in m1["m1_deg8_z20"]["draws"].values()]
+    assert 1.3 < min(eight) and max(eight) < 5.7
+    three = _stored("goldstone_review_m3_m4")
+    for key, block, count, before, after in (
+        ("M3", "neutral", "N without mass", 0, 3),  # the third is light, not zero
+        ("M4 C14C91A0588D, degree 10", "MN", "pairs without mass", 3, 3),
+        ("M4 C14C91A0588D, degree 7", "MN", "pairs without mass", 5, 5),
+    ):
+        row = next(v for k, v in three.items() if k.startswith(key))
+        for draw in row["draws"].values():
+            assert draw["published"][block][count] == before
+            assert draw["invariant"][block][count] == after
+    # forces of 0D0A9B9832EE with one rule for m_S in both programs
+    new = _stored("goldstone_review_forces")["rows"][3]
+    assert new["second program: with the vectors, m_S free"][0] == 2.85
+    assert new["with the vectors, m_S >= 3.1e10"][0] == 6.79
+    assert new["first program: without the vectors, m_S >= 3.1e10"][0] == 8.08
+    # sets with W = 0 to every degree
+    sets = _stored("generic_count_sets")
+    m2 = _stored("generic_count_M2")
+    assert len(m2) == 23 and sum(r["solvable from"] is not None for r in m2) == 15
+    assert all(r["solvable from"] is None for r in _stored("generic_count_M9"))
+    for model, name, size, degree in (
+        ("M1", "M1_point31", 31, 13),
+        ("M1", "M1_point30", 30, 13),
+        ("M2", "M2_point25", 25, 12),
+        ("M4", "M4_point49", 49, 8),
+        ("M10", "M10_point37", 37, 10),
+    ):
+        point = _stored(f"generic_count_{name}")
+        assert (len(point["vevs"]), point["degree"]) == (size, degree)
+        assert set(point["vevs"]) == set(sets[model][f"{size} vevs"])
+        assert 1e-50 < float(point["V with 60 digits"]) < 1e-30  # existence, not a counted vacuum
+    tuned = [_stored(f"generic_count_{n}")["light pair"] for n in ("M1_point31", "M2_point25")]
+    assert [len(x) for x in tuned] == [0, 1]
+    # T1 and T2
+    found = _stored("t2_vacuum_sets")
+    points = _stored("t2_vacuum_points")
+    assert len(found["T1-exact-75"]) == 75 and len(found["T2-exact-52"]) == 52
+    assert {int(k) for k in points["T1-exact-75"]} == set(found["T1-exact-75"])
+    _program()
+    from t2_vacuum_check import main
+
+    data = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data/t2_vacuum_defs.json"
+    for which in "12":
+        main(str(data), which)
+        text = capsys.readouterr().out
+        assert "gauginos seen among the untwisted states 48" in text
+        assert float(re.search(r"sum of charges\| = (\S+)", text)[1]) < 1e-9
+        assert float(re.search(r"sum q q q\| = (\S+)", text)[1]) < 1e-9
+        assert sum(int(x) for x in re.findall(r"\d: (\d+)", text)) == 252
+
+
+def test_r7893_r8109_stored_data_of_integration_23(capsys):
+    """Stored numbers of four branches; the exact vacuum of T3 and its forces are computed again."""
+    import gzip
+    from pathlib import Path
+
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+
+    def packed(name):
+        return json.loads(gzip.decompress((root / f"{name}.json.gz").read_bytes()))
+
+    # coefficients invariant under the whole hidden group
+    sym = packed("sym_coefficients")
+    pairs = "L block of Hu, Hd (the least is mu)"
+    for draw in sym["ranks m3"]["draws"].values():
+        old, new = draw["before"], draw["after"]
+        assert min(old["d block 0"]) > 1e6 and max(new["d block 0"]) < 1e-15
+        assert min(old["octet"] + old["W3"]) > 1e10 and max(new["octet"] + new["W3"]) < 1e-15
+        assert min(old[pairs]) > 1e3 and max(new[pairs]) < 1e-15
+        assert new["yu"][0] < 1e-40 < 1e-16 < old["yu"][0] and new["yu"][2] == 0.7937
+
+    def zeros(row, cut):
+        """Number of masses and Yukawas below cut times the largest one of their block."""
+        lists = {k: v for k, v in row.items() if isinstance(v, list) and v and "|" not in k}
+        return {k: sum(x < cut * max(v) for x in v) for k, v in lists.items() if k[:5] != "light"}
+
+    for key in ("m1", "a2", "28", "b2", "m18", "m4"):
+        for draw in sym[f"ranks {key}"]["draws"].values():
+            assert zeros(draw["before"], 1e-25) == zeros(draw["after"], 1e-25)
+    count = "of thirteen, masses as generated"
+    own = sym["thirteen b2"]["draws"]["fill_B2.json.gz"]
+    assert (own["before"][count], own["after"][count]) == (12, 11)
+    assert own["after"]["items"].count(False) - own["before"]["items"].count(False) >= 1
+    a2 = [d[v][count] for d in sym["thirteen a2"]["draws"].values() for v in ("before", "after")]
+    assert sorted(a2) == [7, 7, 7, 7, 8, 8, 8, 8]
+    points = sym["M3 aligned doublets"]
+    assert len(points) == 23
+    assert sum((p["doublets on"], p["parallel"]) == (5, 4) for p in points) == 22
+    octet = [p for p in points if p["generic rank by selection rules"]["Moctet"][0]]
+    assert len(octet) == 1 and "seed2_degree8" in octet[0]["file"]
+    assert octet[0]["generic rank by selection rules"]["Md"][:2] == [4, 6]
+    # the exchange sign and M12
+    sign = packed("sign_fix")
+    risk = [r["id"] for r in sign["registry"] if r["class"].startswith("at risk")]
+    assert (len(sign["registry"]), len(risk)) == (463, 13)
+    table = sign["table of 115 contents, 76 repeated"]
+    assert len(table) == 76 and all(r["classes that qualify"] for r in table)
+    drawn = sign["M12 certified zeros, drawn coefficients"]
+    chosen = sign["M12 certified zeros, chosen coefficients"]
+    assert (len(drawn), len(chosen)) == (8, 2)
+    for z in drawn + chosen:
+        assert float(z["V"]) < 1e-120 and z["on"] == 73 and z["rank of W''"][0] == 53
+        assert z["hidden generators broken, all of them"] == [30, 30]
+    assert [round(z["vevs: least, median, largest"][2], 2) for z in chosen] == [0.45, 0.58]
+    for row in sign["M12 matter"]:
+        if row["vevs up to"] == 5:  # one pair of H L 1 is the Higgs
+            assert all(p["rank"] == p["of"] - (k == "H-L 1") for k, p in row["pairs"].items())
+    for row in sign["M12 mu"]:
+        assert (row["pairs"]["H-L 1"]["rank"] == 3) == (row["vevs up to"] >= 7)
+    # light Higgs and three families
+    third = _stored("mu_nogo_third")
+    read = third["certificates read again"]
+    assert [len(x) for x in read.values()] == [50, 15, 7]
+    excess = [r["excess at least"] for r in third["F count, complete sets"]]
+    assert (len(excess), min(excess), max(excess)) == (65, 6, 56)
+    rows = [json.loads(x) for x in (root / "mu_nogo_third_sets.jsonl").read_text().splitlines()]
+    assert [r["light ranks"] for r in rows] == [[3, 3, 3], [3, 3, 3], [2, 3, 3], [3, 0, 3]]
+    assert [sum(r["massless"].values()) for r in rows] == [2, 7, 0, 2]
+    # T3
+    _program()
+    import t3_vacuum_test as t3
+    from t2_vacuum_forces import miss
+    from t3_vacuum_forces import CONTENTS
+
+    t3.test_content()
+    t3.test_rule()
+    t3.test_exact_vacuum()
+    assert "'hidden U(1)s': 0" in capsys.readouterr().out
+    small = CONTENTS["minimal: one (1,2)_0 pair and one (3,1)_1/6 pair"]
+    assert [round(miss(5 / 3, small, m)[0], 2) for m in (1e3, 3e3, 1e4)] == [0.88, 0.86, 0.84]
+
+
+def test_r8090_r8159_stored_data_of_integration_24(capsys):
+    """Stored numbers of four branches; zeros, two-loop forces and K classes computed again."""
+    # sets with an R symmetry in M4 and M1
+    m4, m1 = _stored("m1_m4_lists_M4"), _stored("m1_m4_lists_M1")
+    kept = [x["sets kept (excess >= -8)"] for x in (m4, m1)]
+    assert kept == [57087, 10173] and [m4["scored"], m1["scored"]] == [543, 1318]
+    good = [[r for r in x["sets solvable"] if r["solvable from"] <= 8] for x in (m4, m1)]
+    assert [len(g) for g in good] == [71, 107]
+    assert [min(r["solvable from"] for r in g) for g in good] == [5, 6]
+    _program()
+    import m1_m4_test as zeros
+
+    limit = {"M4_32": 1e-130, "M1_37": 1e-110, "M1_35": 1e-110}
+    for name, top in limit.items():
+        v, large = zeros.potential(_stored(f"m1_m4_vacuum_{name}")["check"])
+        assert v < top and 0.4 < large < 0.6
+    # light Higgs and equilibrium: content 52 and the count of eaten pairs
+    prot = _stored("protected_f")
+    recount = prot["recount of the sets of local-mu-nogo with eaten pairs"]
+    assert (len(recount), {r["key"] for r in recount if r["short"]}) == (33, {"52", "64", "77"})
+    best = prot["best complete margin found"]
+    assert len(best) == 61 and max(r["margin"] for r in best if not r["single"]) == -3
+    assert not [r for r in best if r["margin"] >= 0 and not r["single"]]
+    zero = prot["zero"]
+    assert (zero["key"], zero["degree"], len(zero["names"])) == ("52", 6, 52)
+    assert float(zero["V"]) < 1e-140
+    # masses from supersymmetry breaking: classes read again
+    import k_masses_scales as scales
+    import k_masses_test as km
+
+    km.test_rule_on_a_toy()
+    km.test_tables()
+    table = _stored("k_masses")
+    outside = ("class 2W", "other class")
+    for name in ("X", "P29", "P34", "P36", "P44", "P53", "A"):
+        rows = [r for k, r in table[name]["pairs"].items() if k in "fDt"]
+        assert sum(r[x] for r in rows for x in outside) > 0
+        assert (sum(r["mass from K"] for r in rows) == 0) == (name in ("P53", "A"))
+    for name, kind in (("M4, 32 vevs", "2W"), ("M1, 35 vevs", "2W"), ("M1, 37 vevs", "K")):
+        assert table[name]["Yukawa ranks [W, W or K], best choices"][0]["mu"] == kind
+    scan = _stored("k_masses_scan")
+    count = scan["count"]
+    assert (count["sets"], count["every pair in K"]) == (11334, 281)
+    assert count["no fractional pair massless in W"] == 0
+    first = scan["contents"][0]
+    assert first["content"] == {"f": 1, "D": 1, "t": 1, "L": 1} and first["N"] == 4
+    assert round(first["forces, pairs at 3 TeV"]["miss"], 2) == 1.11
+    lists = _stored("k_masses_m_lists")
+    alone = [sum(r["class of mu"] == "K" for r in lists[k]) for k in ("M4", "M1")]
+    assert (alone, len(lists["M4"]), len(lists["M1"])) == ([33, 44], 71, 125)
+    assert scales.reheat is km.reheat
+    heat = _stored("k_masses_scales")
+    assert heat["reheating"]["3e+03"]["T_R GeV"] == 40.0
+    held = {k: v["3e+03"]["perturbative"] for k, v in heat["forces"].items()}
+    assert [k for k in ("T1", "X", "P29", "P34", "P36", "P44", "P53") if held[k]] == ["P29"]
+    # certified vacua of T3
+    vacua = _stored("t3_point_vacua")
+    assert {k: len(v["point"]) for k, v in vacua.items()} == {
+        "P34": 64, "P44": 66, "P29": 34, "P36": 51, "P53": 71,
+    }  # fmt: skip
+    import t3_point_test as t3
+
+    t3.test_forces()
+    spare = _stored("t3_point_sets")
+    assert spare["two pairs +-1/2, mu allowed"]["N"] == 12 and spare["content of A"]["N"] == 0
+    capsys.readouterr()
+
+
+def test_r8130_r8179_stored_data_of_integration_25(capsys):
+    """Stored numbers of four branches; zeros, udd in T3 and the forces of S1 computed again."""
+    _program()
+    import m1_exact_test
+    import m4_exact_test
+    import m12_higher_test
+    import t3_small_test as small
+    from t3_vacuum_physics import Physics
+
+    # M12, M4 and M1: the targeted tests of the branches, a second in all
+    for tests in (m12_higher_test, m4_exact_test, m1_exact_test):
+        for name, check in vars(tests).items():
+            if name.startswith("test_"):
+                check()
+    m12 = _stored("m12_higher")
+    assert m12["count"]["with a value"] == 153 and len(m12["with 90 digits"]) == 8
+    assert all(float(r["V"]) < 1e-120 for r in m12["with 90 digits"])
+    flat = m12["flat supports, 90 digits"]
+    assert [(r["on"], r["flat to degree"]) for r in flat] == [(33, 8), (33, 8), (27, 9)]
+    assert [sum(r["matched"].values()) for r in m12["flat supports"]] == [13, 13, 13]
+    lists = _stored("m4_exact_scale")["M4, the 33 sets with mu in K (k-masses)"]
+    assert (len(lists), sum(not r["small vevs"] for r in lists)) == (33, 29)
+    late = _stored("m4_exact_follow_M4")["sets"].values()
+    assert (len(late), sum(r.get("zeros") == 0 for r in late)) == (89, 68)
+    misfit = "misfit of the known coefficients to hidden invariants"
+    assert round(_stored("m4_exact_controlled_M1_32")[misfit], 3) == 0.589
+    assert _stored("m4_exact_controlled_M1_37")[misfit] < 1e-14
+    # T3: classes of udd and uude again with the right colour root, at the points and at X
+    ph, vacua = Physics(small.M), _stored("t3_point_vacua")
+    decays = _stored("t3_small_decays")
+    points = {k: r["point"] for k, r in vacua.items()} | {"S1": small.VAC["S1"]["point"]}
+    for name, point in points.items():
+        t = ph.table(sorted(map(int, point)))
+        assert (t["udd"], t["uude"]) == (decays[name]["udd"], decays[name]["uude"])
+        assert (t["udd"] == 0) == (name == "P29") and t["uude"] > 0
+    x = ph.table(sorted(map(int, _stored("t3_vacuum_points")["X"])))
+    assert (x["udd"], x["uude"]) == (12, 20)
+    small.test_antitriplets()
+    small.test_udd_at_content_of_a()
+    small.test_forces()
+    scan, listed = _stored("t3_small_scan")["sets"], _stored("t3_small_list")["sets"]
+    assert (len(listed), len(scan)) == (281, 185)
+    assert (min(r["sources"] for r in scan), max(r["sources"] for r in scan)) == (7, 34)
+    s1 = small.VAC["S1"]
+    assert (s1["conditions"], s1["rank on S"], len(s1["point"])) == (8, 8, 83)
+    assert float(s1["V"]) < 1e-90 and s1["all pairs in K"]
+    capsys.readouterr()

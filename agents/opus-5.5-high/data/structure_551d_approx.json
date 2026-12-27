@@ -1,0 +1,791 @@
+{
+ "moduli of the 38 vevs, sorted": [
+  [
+   "(60, 0)",
+   1.3965231342818298e-06
+  ],
+  [
+   "(79, 0)",
+   1.12233968864575e-05
+  ],
+  [
+   "(59, 2)",
+   2.380174145303022e-05
+  ],
+  [
+   "(9, 0)",
+   7.371826620021751e-05
+  ],
+  [
+   "(64, 0)",
+   8.171000024248743e-05
+  ],
+  [
+   "(70, 1)",
+   8.88665344723222e-05
+  ],
+  [
+   "(87, 1)",
+   9.12165471318739e-05
+  ],
+  [
+   "(113, 0)",
+   0.00011040260302013246
+  ],
+  [
+   "(57, 0)",
+   0.0020504267445601333
+  ],
+  [
+   "(112, 0)",
+   0.005003097339257065
+  ],
+  [
+   "(27, 2)",
+   0.006024034344807596
+  ],
+  [
+   "(76, 2)",
+   0.01226728250087297
+  ],
+  [
+   "(69, 0)",
+   0.013666593440449097
+  ],
+  [
+   "(80, 0)",
+   0.014886415355566163
+  ],
+  [
+   "(65, 0)",
+   0.014952835412933465
+  ],
+  [
+   "(54, 0)",
+   0.050520164638207604
+  ],
+  [
+   "(56, 0)",
+   0.05379292624218782
+  ],
+  [
+   "(33, 1)",
+   0.05892997152172099
+  ],
+  [
+   "(90, 0)",
+   0.1288151483146199
+  ],
+  [
+   "(4, 1)",
+   0.131316946507826
+  ],
+  [
+   "(48, 0)",
+   0.13320802494629724
+  ],
+  [
+   "(120, 0)",
+   0.1383715619207441
+  ],
+  [
+   "(94, 0)",
+   0.14818541472400257
+  ],
+  [
+   "(67, 1)",
+   0.15028547927673164
+  ],
+  [
+   "(31, 1)",
+   0.18458563239096556
+  ],
+  [
+   "(91, 0)",
+   0.18468810760897186
+  ],
+  [
+   "(72, 0)",
+   0.19361415973645585
+  ],
+  [
+   "(2, 0)",
+   0.2133164902087086
+  ],
+  [
+   "(111, 0)",
+   0.22353536735157495
+  ],
+  [
+   "(121, 1)",
+   0.2314524576061408
+  ],
+  [
+   "(73, 0)",
+   0.24598512908323905
+  ],
+  [
+   "(123, 0)",
+   0.25211156871146717
+  ],
+  [
+   "(131, 0)",
+   0.26799894739085517
+  ],
+  [
+   "(3, 0)",
+   0.27101677093760895
+  ],
+  [
+   "(0, 2)",
+   0.28443543982058067
+  ],
+  [
+   "(92, 1)",
+   0.2883708782670984
+  ],
+  [
+   "(35, 1)",
+   0.30030180436854226
+  ],
+  [
+   "(61, 1)",
+   0.3168626262961004
+  ]
+ ],
+ "|vev| > 0": {
+  "fields kept": 38,
+  "fields dropped": [],
+  "U(1) rank": 14,
+  "D cone": true,
+  "rank of the label lattice lost against the 38 fields": 0,
+  "index of the lattice in that of the 38 fields (order of the finite symmetry gained; only if no rank is lost)": 1,
+  "keeps an R symmetry (W label outside the lattice)": false,
+  "least number of fields of a W-type monomial with every field kept (G, S, H, P; None: none up to exponent 40)": 8,
+  "generic ranks, cut 7": {
+   "rank yu": 3,
+   "rank yd": 3,
+   "rank ye": 2,
+   "massless pairs": {
+    "Q": 0,
+    "d": 0,
+    "e": 0,
+    "L": 0,
+    "W3": 0,
+    "octet": 0
+   },
+   "mu is zero": false,
+   "N without mass": 2
+  },
+  "generic ranks, cut 10": {
+   "rank yu": 3,
+   "rank yd": 3,
+   "rank ye": 3,
+   "massless pairs": {
+    "Q": 0,
+    "d": 0,
+    "e": 0,
+    "L": 0,
+    "W3": 0,
+    "octet": 0
+   },
+   "mu is zero": false,
+   "N without mass": 0
+  }
+ },
+ "|vev| > 0.0001": {
+  "fields kept": 31,
+  "fields dropped": [
+   "(9, 0)",
+   "(59, 2)",
+   "(60, 0)",
+   "(64, 0)",
+   "(70, 1)",
+   "(79, 0)",
+   "(87, 1)"
+  ],
+  "U(1) rank": 14,
+  "D cone": true,
+  "rank of the label lattice lost against the 38 fields": 0,
+  "index of the lattice in that of the 38 fields (order of the finite symmetry gained; only if no rank is lost)": 1,
+  "keeps an R symmetry (W label outside the lattice)": false,
+  "least number of fields of a W-type monomial with every field kept (G, S, H, P; None: none up to exponent 40)": 8,
+  "generic ranks, cut 7": {
+   "rank yu": 3,
+   "rank yd": 2,
+   "rank ye": 1,
+   "massless pairs": {
+    "Q": 0,
+    "d": 2,
+    "e": 0,
+    "L": 1,
+    "W3": 0,
+    "octet": 0
+   },
+   "mu is zero": true,
+   "N without mass": 2
+  },
+  "generic ranks, cut 10": {
+   "rank yu": 3,
+   "rank yd": 2,
+   "rank ye": 3,
+   "massless pairs": {
+    "Q": 0,
+    "d": 0,
+    "e": 0,
+    "L": 0,
+    "W3": 0,
+    "octet": 0
+   },
+   "mu is zero": true,
+   "N without mass": 0
+  }
+ },
+ "|vev| > 0.001": {
+  "fields kept": 30,
+  "fields dropped": [
+   "(9, 0)",
+   "(59, 2)",
+   "(60, 0)",
+   "(64, 0)",
+   "(70, 1)",
+   "(79, 0)",
+   "(87, 1)",
+   "(113, 0)"
+  ],
+  "U(1) rank": 14,
+  "D cone": true,
+  "rank of the label lattice lost against the 38 fields": 0,
+  "index of the lattice in that of the 38 fields (order of the finite symmetry gained; only if no rank is lost)": 1,
+  "keeps an R symmetry (W label outside the lattice)": false,
+  "least number of fields of a W-type monomial with every field kept (G, S, H, P; None: none up to exponent 40)": 8,
+  "generic ranks, cut 7": {
+   "rank yu": 3,
+   "rank yd": 2,
+   "rank ye": 1,
+   "massless pairs": {
+    "Q": 0,
+    "d": 2,
+    "e": 0,
+    "L": 1,
+    "W3": 0,
+    "octet": 0
+   },
+   "mu is zero": true,
+   "N without mass": 2
+  },
+  "generic ranks, cut 10": {
+   "rank yu": 3,
+   "rank yd": 2,
+   "rank ye": 3,
+   "massless pairs": {
+    "Q": 0,
+    "d": 0,
+    "e": 0,
+    "L": 0,
+    "W3": 0,
+    "octet": 0
+   },
+   "mu is zero": true,
+   "N without mass": 0
+  }
+ },
+ "|vev| > 0.01": {
+  "fields kept": 27,
+  "fields dropped": [
+   "(9, 0)",
+   "(27, 2)",
+   "(57, 0)",
+   "(59, 2)",
+   "(60, 0)",
+   "(64, 0)",
+   "(70, 1)",
+   "(79, 0)",
+   "(87, 1)",
+   "(112, 0)",
+   "(113, 0)"
+  ],
+  "U(1) rank": 14,
+  "D cone": true,
+  "rank of the label lattice lost against the 38 fields": 0,
+  "index of the lattice in that of the 38 fields (order of the finite symmetry gained; only if no rank is lost)": 1,
+  "keeps an R symmetry (W label outside the lattice)": false,
+  "least number of fields of a W-type monomial with every field kept (G, S, H, P; None: none up to exponent 40)": 9,
+  "generic ranks, cut 7": {
+   "rank yu": 3,
+   "rank yd": 2,
+   "rank ye": 1,
+   "massless pairs": {
+    "Q": 0,
+    "d": 3,
+    "e": 0,
+    "L": 1,
+    "W3": 0,
+    "octet": 0
+   },
+   "mu is zero": true,
+   "N without mass": 3
+  },
+  "generic ranks, cut 10": {
+   "rank yu": 3,
+   "rank yd": 2,
+   "rank ye": 3,
+   "massless pairs": {
+    "Q": 0,
+    "d": 1,
+    "e": 0,
+    "L": 0,
+    "W3": 0,
+    "octet": 0
+   },
+   "mu is zero": true,
+   "N without mass": 0
+  }
+ },
+ "|vev| > 0.1": {
+  "fields kept": 20,
+  "fields dropped": [
+   "(9, 0)",
+   "(27, 2)",
+   "(33, 1)",
+   "(54, 0)",
+   "(56, 0)",
+   "(57, 0)",
+   "(59, 2)",
+   "(60, 0)",
+   "(64, 0)",
+   "(65, 0)",
+   "(69, 0)",
+   "(70, 1)",
+   "(76, 2)",
+   "(79, 0)",
+   "(80, 0)",
+   "(87, 1)",
+   "(112, 0)",
+   "(113, 0)"
+  ],
+  "U(1) rank": 13,
+  "D cone": true,
+  "rank of the label lattice lost against the 38 fields": 1,
+  "index of the lattice in that of the 38 fields (order of the finite symmetry gained; only if no rank is lost)": null,
+  "keeps an R symmetry (W label outside the lattice)": false,
+  "least number of fields of a W-type monomial with every field kept (G, S, H, P; None: none up to exponent 40)": 42,
+  "generic ranks, cut 7": {
+   "rank yu": 0,
+   "rank yd": 2,
+   "rank ye": 1,
+   "massless pairs": {
+    "Q": 1,
+    "d": 4,
+    "e": 0,
+    "L": 3,
+    "W3": 0,
+    "octet": 0
+   },
+   "mu is zero": true,
+   "N without mass": 15
+  },
+  "generic ranks, cut 10": {
+   "rank yu": 2,
+   "rank yd": 2,
+   "rank ye": 2,
+   "massless pairs": {
+    "Q": 1,
+    "d": 4,
+    "e": 0,
+    "L": 2,
+    "W3": 0,
+    "octet": 0
+   },
+   "mu is zero": true,
+   "N without mass": 13
+  }
+ },
+ "one small field off alone": {
+  "(9, 0)": {
+   "|vev|": 7.371826620021751e-05,
+   "lattice rank lost": 0,
+   "index": 1,
+   "generic ranks, cut 7": {
+    "rank yu": 3,
+    "rank yd": 3,
+    "rank ye": 2,
+    "massless pairs": {
+     "Q": 0,
+     "d": 0,
+     "e": 0,
+     "L": 0,
+     "W3": 0,
+     "octet": 0
+    },
+    "mu is zero": false,
+    "N without mass": 2
+   },
+   "generic ranks, cut 10": {
+    "rank yu": 3,
+    "rank yd": 3,
+    "rank ye": 3,
+    "massless pairs": {
+     "Q": 0,
+     "d": 0,
+     "e": 0,
+     "L": 0,
+     "W3": 0,
+     "octet": 0
+    },
+    "mu is zero": false,
+    "N without mass": 0
+   }
+  },
+  "(27, 2)": {
+   "|vev|": 0.006024034344807596,
+   "lattice rank lost": 0,
+   "index": 1,
+   "generic ranks, cut 7": {
+    "rank yu": 3,
+    "rank yd": 3,
+    "rank ye": 2,
+    "massless pairs": {
+     "Q": 0,
+     "d": 0,
+     "e": 0,
+     "L": 0,
+     "W3": 0,
+     "octet": 0
+    },
+    "mu is zero": false,
+    "N without mass": 2
+   },
+   "generic ranks, cut 10": {
+    "rank yu": 3,
+    "rank yd": 3,
+    "rank ye": 3,
+    "massless pairs": {
+     "Q": 0,
+     "d": 0,
+     "e": 0,
+     "L": 0,
+     "W3": 0,
+     "octet": 0
+    },
+    "mu is zero": false,
+    "N without mass": 0
+   }
+  },
+  "(57, 0)": {
+   "|vev|": 0.0020504267445601333,
+   "lattice rank lost": 0,
+   "index": 1,
+   "generic ranks, cut 7": {
+    "rank yu": 3,
+    "rank yd": 3,
+    "rank ye": 2,
+    "massless pairs": {
+     "Q": 0,
+     "d": 0,
+     "e": 0,
+     "L": 0,
+     "W3": 0,
+     "octet": 0
+    },
+    "mu is zero": false,
+    "N without mass": 2
+   },
+   "generic ranks, cut 10": {
+    "rank yu": 3,
+    "rank yd": 3,
+    "rank ye": 3,
+    "massless pairs": {
+     "Q": 0,
+     "d": 0,
+     "e": 0,
+     "L": 0,
+     "W3": 0,
+     "octet": 0
+    },
+    "mu is zero": false,
+    "N without mass": 0
+   }
+  },
+  "(59, 2)": {
+   "|vev|": 2.380174145303022e-05,
+   "lattice rank lost": 0,
+   "index": 1,
+   "generic ranks, cut 7": {
+    "rank yu": 3,
+    "rank yd": 3,
+    "rank ye": 2,
+    "massless pairs": {
+     "Q": 0,
+     "d": 0,
+     "e": 0,
+     "L": 0,
+     "W3": 0,
+     "octet": 0
+    },
+    "mu is zero": false,
+    "N without mass": 2
+   },
+   "generic ranks, cut 10": {
+    "rank yu": 3,
+    "rank yd": 3,
+    "rank ye": 3,
+    "massless pairs": {
+     "Q": 0,
+     "d": 0,
+     "e": 0,
+     "L": 0,
+     "W3": 0,
+     "octet": 0
+    },
+    "mu is zero": false,
+    "N without mass": 0
+   }
+  },
+  "(60, 0)": {
+   "|vev|": 1.3965231342818298e-06,
+   "lattice rank lost": 0,
+   "index": 1,
+   "generic ranks, cut 7": {
+    "rank yu": 3,
+    "rank yd": 3,
+    "rank ye": 2,
+    "massless pairs": {
+     "Q": 0,
+     "d": 0,
+     "e": 0,
+     "L": 0,
+     "W3": 0,
+     "octet": 0
+    },
+    "mu is zero": false,
+    "N without mass": 2
+   },
+   "generic ranks, cut 10": {
+    "rank yu": 3,
+    "rank yd": 3,
+    "rank ye": 3,
+    "massless pairs": {
+     "Q": 0,
+     "d": 0,
+     "e": 0,
+     "L": 0,
+     "W3": 0,
+     "octet": 0
+    },
+    "mu is zero": false,
+    "N without mass": 0
+   }
+  },
+  "(64, 0)": {
+   "|vev|": 8.171000024248743e-05,
+   "lattice rank lost": 0,
+   "index": 1,
+   "generic ranks, cut 7": {
+    "rank yu": 3,
+    "rank yd": 2,
+    "rank ye": 1,
+    "massless pairs": {
+     "Q": 0,
+     "d": 0,
+     "e": 0,
+     "L": 0,
+     "W3": 0,
+     "octet": 0
+    },
+    "mu is zero": true,
+    "N without mass": 2
+   },
+   "generic ranks, cut 10": {
+    "rank yu": 3,
+    "rank yd": 3,
+    "rank ye": 3,
+    "massless pairs": {
+     "Q": 0,
+     "d": 0,
+     "e": 0,
+     "L": 0,
+     "W3": 0,
+     "octet": 0
+    },
+    "mu is zero": false,
+    "N without mass": 0
+   }
+  },
+  "(70, 1)": {
+   "|vev|": 8.88665344723222e-05,
+   "lattice rank lost": 0,
+   "index": 1,
+   "generic ranks, cut 7": {
+    "rank yu": 3,
+    "rank yd": 3,
+    "rank ye": 2,
+    "massless pairs": {
+     "Q": 0,
+     "d": 0,
+     "e": 0,
+     "L": 0,
+     "W3": 0,
+     "octet": 0
+    },
+    "mu is zero": false,
+    "N without mass": 2
+   },
+   "generic ranks, cut 10": {
+    "rank yu": 3,
+    "rank yd": 3,
+    "rank ye": 3,
+    "massless pairs": {
+     "Q": 0,
+     "d": 0,
+     "e": 0,
+     "L": 0,
+     "W3": 0,
+     "octet": 0
+    },
+    "mu is zero": false,
+    "N without mass": 0
+   }
+  },
+  "(79, 0)": {
+   "|vev|": 1.12233968864575e-05,
+   "lattice rank lost": 0,
+   "index": 1,
+   "generic ranks, cut 7": {
+    "rank yu": 3,
+    "rank yd": 3,
+    "rank ye": 2,
+    "massless pairs": {
+     "Q": 0,
+     "d": 0,
+     "e": 0,
+     "L": 0,
+     "W3": 0,
+     "octet": 0
+    },
+    "mu is zero": false,
+    "N without mass": 2
+   },
+   "generic ranks, cut 10": {
+    "rank yu": 3,
+    "rank yd": 3,
+    "rank ye": 3,
+    "massless pairs": {
+     "Q": 0,
+     "d": 0,
+     "e": 0,
+     "L": 0,
+     "W3": 0,
+     "octet": 0
+    },
+    "mu is zero": false,
+    "N without mass": 0
+   }
+  },
+  "(87, 1)": {
+   "|vev|": 9.12165471318739e-05,
+   "lattice rank lost": 0,
+   "index": 1,
+   "generic ranks, cut 7": {
+    "rank yu": 3,
+    "rank yd": 3,
+    "rank ye": 2,
+    "massless pairs": {
+     "Q": 0,
+     "d": 0,
+     "e": 0,
+     "L": 0,
+     "W3": 0,
+     "octet": 0
+    },
+    "mu is zero": false,
+    "N without mass": 2
+   },
+   "generic ranks, cut 10": {
+    "rank yu": 3,
+    "rank yd": 3,
+    "rank ye": 3,
+    "massless pairs": {
+     "Q": 0,
+     "d": 0,
+     "e": 0,
+     "L": 0,
+     "W3": 0,
+     "octet": 0
+    },
+    "mu is zero": false,
+    "N without mass": 0
+   }
+  },
+  "(112, 0)": {
+   "|vev|": 0.005003097339257065,
+   "lattice rank lost": 0,
+   "index": 1,
+   "generic ranks, cut 7": {
+    "rank yu": 3,
+    "rank yd": 3,
+    "rank ye": 2,
+    "massless pairs": {
+     "Q": 0,
+     "d": 1,
+     "e": 0,
+     "L": 0,
+     "W3": 0,
+     "octet": 0
+    },
+    "mu is zero": false,
+    "N without mass": 2
+   },
+   "generic ranks, cut 10": {
+    "rank yu": 3,
+    "rank yd": 3,
+    "rank ye": 3,
+    "massless pairs": {
+     "Q": 0,
+     "d": 0,
+     "e": 0,
+     "L": 0,
+     "W3": 0,
+     "octet": 0
+    },
+    "mu is zero": false,
+    "N without mass": 0
+   }
+  },
+  "(113, 0)": {
+   "|vev|": 0.00011040260302013246,
+   "lattice rank lost": 0,
+   "index": 1,
+   "generic ranks, cut 7": {
+    "rank yu": 3,
+    "rank yd": 3,
+    "rank ye": 2,
+    "massless pairs": {
+     "Q": 0,
+     "d": 0,
+     "e": 0,
+     "L": 0,
+     "W3": 0,
+     "octet": 0
+    },
+    "mu is zero": false,
+    "N without mass": 2
+   },
+   "generic ranks, cut 10": {
+    "rank yu": 3,
+    "rank yd": 3,
+    "rank ye": 3,
+    "massless pairs": {
+     "Q": 0,
+     "d": 0,
+     "e": 0,
+     "L": 0,
+     "W3": 0,
+     "octet": 0
+    },
+    "mu is zero": false,
+    "N without mass": 0
+   }
+  }
+ }
+}

@@ -1,5 +1,25 @@
 # Avances de Astra
 
+## 27 de diciembre de 2026 · Cuándo se pueden calcular las dos combinaciones de las fuerzas
+
+**R2398–99, comprobado por código.** En B565, clase 23, recuperé los 298 puntos
+históricos. Ningún producto no trivial de potencias de las dos combinaciones
+se mantiene constante allí. Pero la tabla corregida añade 74 términos hasta
+grado ocho. Los puntos antiguos no certifican la independencia local.
+
+En el soporte de 48 campos, octete y triplete solo pueden pesar desde grado
+nueve. Al mismo orden, la ecuación del campo 15 tiene un único producto.
+Si su coeficiente no es cero, al menos un campo debe apagarse. En dos ensayos
+numéricos cayó también el campo 20, necesario para ambas masas. En grado diez
+hay 22 productos adicionales. Falta resolver con ellos antes de medir el rango.
+[Nota y controles](notes/astra-force-rank.md).
+
+Se incorporan los resultados conjuntos, incluida la corrección del nivel por
+Dot y Opus B, la revisión de la compatibilidad de cuatro dimensiones con los
+quarks y las restricciones del protón. El cuatro de la identidad del Higgs
+cuenta colores en esa normalización. Su conexión con el número de dimensiones
+no está establecida.
+
 ## 21 de diciembre de 2026 · Tres dobletes con color y una prueba pendiente de hipercarga
 
 **Dos formas de unir cuatro piezas.** Los resultados R5021–30 relacionan

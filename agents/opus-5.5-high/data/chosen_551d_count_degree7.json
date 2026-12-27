@@ -1,0 +1,1599 @@
+{
+ "10": {
+  "tag": "seed 1 start 1 | high 1 start 0 zero of degree 6, same support | degree 7",
+  "degree": 7,
+  "V": 3.660741303691336e-70,
+  "relative residual F, D": [
+   7.005269883831615e-34,
+   1.6474570910294267e-34
+  ],
+  "fields on": 37,
+  "largest vev": 0.1909197362499697,
+  "least vev": 8.020713049647127e-06,
+  "hidden and U(1) generators broken, of": [
+   16,
+   16
+  ],
+  "U(1) rank": 14,
+  "draws": 100,
+  "note": "items 4-5 judged with the octet and W3 masses chosen (two chosen numbers); m_S per draw = what dimension 5 asks for, between 1e9 and 1e12 GeV; item 3 judged against that m_S",
+  "pass by item": {
+   "3 mu <= m_S": 0.0,
+   "4-5 forces": 1.0,
+   "6 dim 5": 1.0,
+   "7 dim 6": 0.0,
+   "8 pairs": 1.0,
+   "9 top": 1.0,
+   "10 up": 1.0,
+   "11 bottom/top": 0.0,
+   "12 tau/bottom": 0.9,
+   "13 neutrinos": 0.0
+  },
+  "items 3 to 13 passed together: histogram": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   10,
+   90,
+   0,
+   0,
+   0,
+   0
+  ],
+  "largest number passed together in at least 5 % and in at least 50 % of the draws (of 10; add 2 structural)": [
+   6,
+   6
+  ],
+  "quantiles 5, 25, 50, 75, 95 %": {
+   "mu GeV": [
+    6110000000000.0,
+    8110000000000.0,
+    10400000000000.0,
+    12600000000000.0,
+    14800000000000.0
+   ],
+   "forces": [
+    1.34,
+    1.48,
+    1.57,
+    1.63,
+    1.69
+   ],
+   "forces, octet and W3 chosen": [
+    0.067,
+    0.088,
+    0.119,
+    0.166,
+    0.201
+   ],
+   "dim 5": [
+    9.42,
+    9.66,
+    9.9,
+    10.1,
+    10.3
+   ],
+   "dim 6": [
+    23.0,
+    23.1,
+    23.2,
+    23.3,
+    23.4
+   ],
+   "y_t": [
+    0.891,
+    0.891,
+    0.891,
+    0.891,
+    0.891
+   ],
+   "top weight": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "charm/top": [
+    3.8e-06,
+    5.22e-06,
+    6.79e-06,
+    8.05e-06,
+    9.1e-06
+   ],
+   "up/top": [
+    2.59e-07,
+    3.78e-07,
+    4.82e-07,
+    6.27e-07,
+    7.07e-07
+   ],
+   "bottom/top": [
+    0.000525,
+    0.000558,
+    0.000622,
+    0.000673,
+    0.000751
+   ],
+   "strange/bottom": [
+    0.0226,
+    0.0545,
+    0.0835,
+    0.113,
+    0.146
+   ],
+   "down/bottom": [
+    3.26e-05,
+    6.13e-05,
+    8.66e-05,
+    0.000126,
+    0.000227
+   ],
+   "tau/bottom": [
+    3.68,
+    5.42,
+    7.2,
+    8.77,
+    10.5
+   ],
+   "mu/tau": [
+    2.32e-12,
+    3.5e-12,
+    6.13e-12,
+    1.17e-11,
+    2.4e-11
+   ],
+   "e/tau": [
+    1.26e-28,
+    3.4e-28,
+    7.89e-28,
+    1.31e-27,
+    3.57e-27
+   ],
+   "least coloured GeV": [
+    487000.0,
+    945000.0,
+    1360000.0,
+    1980000.0,
+    4300000.0
+   ],
+   "least colourless GeV": [
+    18400000000000.0,
+    24000000000000.0,
+    30000000000000.0,
+    37700000000000.0,
+    48000000000000.0
+   ],
+   "Dirac eV": [
+    507000.0,
+    690000.0,
+    880000.0,
+    1130000.0,
+    1320000.0
+   ],
+   "N without mass": [
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0
+   ],
+   "lightest N GeV": [
+    211000.0,
+    512000.0,
+    947000.0,
+    1920000.0,
+    11500000.0
+   ],
+   "nu3 eV (seesaw)": [
+    0.00212,
+    0.00855,
+    0.0154,
+    0.0263,
+    0.0686
+   ],
+   "nu2 eV": [
+    6.84e-07,
+    1.88e-06,
+    5.92e-06,
+    1.28e-05,
+    3.18e-05
+   ],
+   "nu1 eV": [
+    1.58e-11,
+    4.12e-11,
+    8.05e-11,
+    1.46e-10,
+    5.27e-10
+   ],
+   "QQQL direct": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "uude direct": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "log10 pair masses GeV, first draw": {
+   "Q": [
+    16.77
+   ],
+   "d": [
+    6.13,
+    13.97,
+    14.55,
+    16.24,
+    16.31,
+    16.9,
+    17.23,
+    17.28
+   ],
+   "e": [
+    17.28,
+    17.36
+   ],
+   "L": [
+    13.36,
+    13.78,
+    15.72,
+    16.0,
+    17.28
+   ],
+   "W3": [
+    14.82
+   ],
+   "octet": [
+    14.56
+   ]
+  },
+  "mu tuned, 20 draws": {
+   "draws where one entry cancels it": 20,
+   "of them with a factor between 1/3 and 3": 0,
+   "median factor": 0.0,
+   "median y_t after": 0.8908987107588302
+  },
+  "chosen masses, first draws": [
+   {
+    "log m_S needed by dimension 5": 9.97,
+    "forces as computed": 1.64,
+    "log10 even triplet masses GeV": [
+     6.13,
+     13.97,
+     14.55,
+     16.31,
+     17.23,
+     17.28
+    ],
+    "log10 rate over limit (dim 5, dim 6) with the j lightest triplets at 2e16 GeV": [
+     [
+      0.07,
+      23.3
+     ],
+     [
+      -0.33,
+      2.38
+     ],
+     [
+      -0.32,
+      2.38
+     ],
+     [
+      -3.8,
+      -2.55
+     ],
+     [
+      -3.8,
+      -2.55
+     ],
+     [
+      -3.8,
+      -2.55
+     ],
+     [
+      -3.8,
+      -2.55
+     ]
+    ],
+    "least j for dimensions 5 and 6 together": 3,
+    "any mass, m_S as dimension 5 asks": {
+     "least K": 1,
+     "miss by K": {
+      "0": 4.283,
+      "1": 0.071
+     },
+     "best": {
+      "miss": 0.071,
+      "x": 10.400000000000004,
+      "m_S": 6309573444.801917,
+      "chosen (type, log10 computed, log10 chosen)": [
+       [
+        "Q",
+        16.77,
+        10.83
+       ]
+      ]
+     }
+    },
+    "at most ten times the computed mass, m_S as dimension 5 asks": {
+     "least K": 1,
+     "miss by K": {
+      "0": 4.283,
+      "1": 0.071
+     },
+     "best": {
+      "miss": 0.071,
+      "x": 10.400000000000004,
+      "m_S": 6309573444.801917,
+      "chosen (type, log10 computed, log10 chosen)": [
+       [
+        "Q",
+        16.77,
+        10.83
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "log m_S needed by dimension 5": 10.3,
+    "forces as computed": 1.55,
+    "log10 even triplet masses GeV": [
+     6.49,
+     13.57,
+     14.92,
+     16.31,
+     17.23,
+     17.28
+    ],
+    "log10 rate over limit (dim 5, dim 6) with the j lightest triplets at 2e16 GeV": [
+     [
+      -1.08,
+      22.08
+     ],
+     [
+      -1.66,
+      0.65
+     ],
+     [
+      -1.66,
+      0.65
+     ],
+     [
+      -4.4,
+      -2.44
+     ],
+     [
+      -4.4,
+      -2.44
+     ],
+     [
+      -4.4,
+      -2.44
+     ],
+     [
+      -4.4,
+      -2.44
+     ]
+    ],
+    "least j for dimensions 5 and 6 together": 3,
+    "any mass, m_S as dimension 5 asks": {
+     "least K": 1,
+     "miss by K": {
+      "0": 4.234,
+      "1": 0.457
+     },
+     "best": {
+      "miss": 0.457,
+      "x": 10.800000000000004,
+      "m_S": 39810717055.34953,
+      "chosen (type, log10 computed, log10 chosen)": [
+       [
+        "Q",
+        16.77,
+        10.6
+       ]
+      ]
+     }
+    },
+    "at most ten times the computed mass, m_S as dimension 5 asks": {
+     "least K": 1,
+     "miss by K": {
+      "0": 4.234,
+      "1": 0.457
+     },
+     "best": {
+      "miss": 0.457,
+      "x": 10.800000000000004,
+      "m_S": 39810717055.34953,
+      "chosen (type, log10 computed, log10 chosen)": [
+       [
+        "Q",
+        16.77,
+        10.6
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "log m_S needed by dimension 5": 9.98,
+    "forces as computed": 1.34,
+    "log10 even triplet masses GeV": [
+     5.97,
+     13.58,
+     14.89,
+     16.31,
+     17.23,
+     17.28
+    ],
+    "log10 rate over limit (dim 5, dim 6) with the j lightest triplets at 2e16 GeV": [
+     [
+      0.09,
+      23.31
+     ],
+     [
+      -1.76,
+      -0.59
+     ],
+     [
+      -1.76,
+      -0.59
+     ],
+     [
+      -4.45,
+      -2.57
+     ],
+     [
+      -4.45,
+      -2.57
+     ],
+     [
+      -4.45,
+      -2.57
+     ],
+     [
+      -4.45,
+      -2.57
+     ]
+    ],
+    "least j for dimensions 5 and 6 together": 1,
+    "any mass, m_S as dimension 5 asks": {
+     "least K": 1,
+     "miss by K": {
+      "0": 3.862,
+      "1": 0.292
+     },
+     "best": {
+      "miss": 0.292,
+      "x": 10.400000000000004,
+      "m_S": 6309573444.801917,
+      "chosen (type, log10 computed, log10 chosen)": [
+       [
+        "Q",
+        16.77,
+        11.14
+       ]
+      ]
+     }
+    },
+    "at most ten times the computed mass, m_S as dimension 5 asks": {
+     "least K": 1,
+     "miss by K": {
+      "0": 3.862,
+      "1": 0.292
+     },
+     "best": {
+      "miss": 0.292,
+      "x": 10.400000000000004,
+      "m_S": 6309573444.801917,
+      "chosen (type, log10 computed, log10 chosen)": [
+       [
+        "Q",
+        16.77,
+        11.14
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "log m_S needed by dimension 5": 10.0,
+    "forces as computed": 1.43,
+    "log10 even triplet masses GeV": [
+     6.33,
+     13.95,
+     14.67,
+     16.31,
+     17.23,
+     17.28
+    ],
+    "log10 rate over limit (dim 5, dim 6) with the j lightest triplets at 2e16 GeV": [
+     [
+      0.0,
+      23.03
+     ],
+     [
+      -0.03,
+      2.72
+     ],
+     [
+      -0.03,
+      2.72
+     ],
+     [
+      -3.29,
+      -2.55
+     ],
+     [
+      -3.29,
+      -2.55
+     ],
+     [
+      -3.29,
+      -2.55
+     ],
+     [
+      -3.29,
+      -2.55
+     ]
+    ],
+    "least j for dimensions 5 and 6 together": 3,
+    "any mass, m_S as dimension 5 asks": {
+     "least K": 1,
+     "miss by K": {
+      "0": 3.972,
+      "1": 0.227
+     },
+     "best": {
+      "miss": 0.227,
+      "x": 10.400000000000004,
+      "m_S": 6309573444.801917,
+      "chosen (type, log10 computed, log10 chosen)": [
+       [
+        "Q",
+        16.77,
+        11.02
+       ]
+      ]
+     }
+    },
+    "at most ten times the computed mass, m_S as dimension 5 asks": {
+     "least K": 1,
+     "miss by K": {
+      "0": 3.972,
+      "1": 0.227
+     },
+     "best": {
+      "miss": 0.227,
+      "x": 10.400000000000004,
+      "m_S": 6309573444.801917,
+      "chosen (type, log10 computed, log10 chosen)": [
+       [
+        "Q",
+        16.77,
+        11.02
+       ]
+      ]
+     }
+    }
+   }
+  ]
+ },
+ "14": {
+  "tag": "seed 1 start 2 | high 1 start 4 moved 2, same support | degree 7",
+  "degree": 7,
+  "V": 5.334369361646232e-63,
+  "relative residual F, D": [
+   1.0692958195843203e-24,
+   2.8368808696269626e-31
+  ],
+  "fields on": 37,
+  "largest vev": 0.20288585370868487,
+  "least vev": 1.0413473947244291e-05,
+  "hidden and U(1) generators broken, of": [
+   16,
+   16
+  ],
+  "U(1) rank": 14,
+  "draws": 100,
+  "note": "items 4-5 judged with the octet and W3 masses chosen (two chosen numbers); m_S per draw = what dimension 5 asks for, between 1e9 and 1e12 GeV; item 3 judged against that m_S",
+  "pass by item": {
+   "3 mu <= m_S": 0.0,
+   "4-5 forces": 1.0,
+   "6 dim 5": 0.71,
+   "7 dim 6": 0.0,
+   "8 pairs": 1.0,
+   "9 top": 1.0,
+   "10 up": 0.55,
+   "11 bottom/top": 1.0,
+   "12 tau/bottom": 1.0,
+   "13 neutrinos": 0.0
+  },
+  "items 3 to 13 passed together: histogram": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   15,
+   44,
+   41,
+   0,
+   0,
+   0
+  ],
+  "largest number passed together in at least 5 % and in at least 50 % of the draws (of 10; add 2 structural)": [
+   7,
+   6
+  ],
+  "quantiles 5, 25, 50, 75, 95 %": {
+   "mu GeV": [
+    15200000000000.0,
+    20100000000000.0,
+    25900000000000.0,
+    31200000000000.0,
+    36600000000000.0
+   ],
+   "forces": [
+    1.08,
+    1.17,
+    1.24,
+    1.32,
+    1.4
+   ],
+   "forces, octet and W3 chosen": [
+    0.115,
+    0.136,
+    0.159,
+    0.187,
+    0.221
+   ],
+   "dim 5": [
+    11.4,
+    11.7,
+    11.9,
+    12.0,
+    12.2
+   ],
+   "dim 6": [
+    22.4,
+    22.9,
+    23.1,
+    23.3,
+    23.4
+   ],
+   "y_t": [
+    0.891,
+    0.891,
+    0.891,
+    0.891,
+    0.891
+   ],
+   "top weight": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "charm/top": [
+    2.74e-06,
+    8.04e-06,
+    1.14e-05,
+    1.6e-05,
+    2.06e-05
+   ],
+   "up/top": [
+    5.64e-08,
+    8.26e-08,
+    1.05e-07,
+    1.37e-07,
+    1.54e-07
+   ],
+   "bottom/top": [
+    0.00423,
+    0.00424,
+    0.00426,
+    0.00428,
+    0.00432
+   ],
+   "strange/bottom": [
+    0.00875,
+    0.0222,
+    0.0347,
+    0.0425,
+    0.0535
+   ],
+   "down/bottom": [
+    9.66e-07,
+    2.88e-06,
+    4.46e-06,
+    7.85e-06,
+    1.51e-05
+   ],
+   "tau/bottom": [
+    0.495,
+    0.663,
+    0.904,
+    1.13,
+    1.3
+   ],
+   "mu/tau": [
+    3e-12,
+    7.51e-12,
+    1.31e-11,
+    2.39e-11,
+    7.04e-11
+   ],
+   "e/tau": [
+    8.34e-28,
+    2.02e-27,
+    4.5e-27,
+    1.21e-26,
+    2.43e-26
+   ],
+   "least coloured GeV": [
+    51500000.0,
+    89600000.0,
+    123000000.0,
+    172000000.0,
+    313000000.0
+   ],
+   "least colourless GeV": [
+    42700000000000.0,
+    58600000000000.0,
+    72500000000000.0,
+    92300000000000.0,
+    113000000000000.0
+   ],
+   "Dirac eV": [
+    2900000.0,
+    3950000.0,
+    5040000.0,
+    6490000.0,
+    7590000.0
+   ],
+   "N without mass": [
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0
+   ],
+   "lightest N GeV": [
+    1760000.0,
+    12700000.0,
+    25200000.0,
+    80700000.0,
+    279000000.0
+   ],
+   "nu3 eV (seesaw)": [
+    0.00692,
+    0.0185,
+    0.0347,
+    0.0611,
+    0.151
+   ],
+   "nu2 eV": [
+    0.000244,
+    0.000763,
+    0.00206,
+    0.0046,
+    0.016
+   ],
+   "nu1 eV": [
+    3.32e-11,
+    1.88e-10,
+    4.5e-10,
+    1.04e-09,
+    1.86e-09
+   ],
+   "QQQL direct": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "uude direct": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "log10 pair masses GeV, first draw": {
+   "Q": [
+    16.87
+   ],
+   "d": [
+    8.06,
+    14.25,
+    14.36,
+    16.49,
+    16.76,
+    16.77,
+    17.14,
+    17.26
+   ],
+   "e": [
+    17.17,
+    17.36
+   ],
+   "L": [
+    13.73,
+    14.25,
+    15.45,
+    15.93,
+    17.26
+   ],
+   "W3": [
+    14.48
+   ],
+   "octet": [
+    14.22
+   ]
+  },
+  "mu tuned, 20 draws": {
+   "draws where one entry cancels it": 20,
+   "of them with a factor between 1/3 and 3": 0,
+   "median factor": 0.0,
+   "median y_t after": 0.890898713927651
+  },
+  "chosen masses, first draws": [
+   {
+    "log m_S needed by dimension 5": 11.92,
+    "forces as computed": 1.39,
+    "log10 even triplet masses GeV": [
+     8.06,
+     14.25,
+     14.36,
+     16.77,
+     17.14,
+     17.26
+    ],
+    "log10 rate over limit (dim 5, dim 6) with the j lightest triplets at 2e16 GeV": [
+     [
+      -3.3,
+      15.09
+     ],
+     [
+      -3.3,
+      5.27
+     ],
+     [
+      -7.35,
+      -2.3
+     ],
+     [
+      -7.35,
+      -2.3
+     ],
+     [
+      -7.35,
+      -2.3
+     ],
+     [
+      -7.35,
+      -2.3
+     ],
+     [
+      -7.35,
+      -2.3
+     ]
+    ],
+    "least j for dimensions 5 and 6 together": 2,
+    "any mass, m_S as dimension 5 asks": {
+     "least K": null,
+     "miss by K": {},
+     "best": null
+    },
+    "at most ten times the computed mass, m_S as dimension 5 asks": {
+     "least K": null,
+     "miss by K": {},
+     "best": null
+    }
+   },
+   {
+    "log m_S needed by dimension 5": 12.37,
+    "forces as computed": 1.39,
+    "log10 even triplet masses GeV": [
+     8.46,
+     13.96,
+     14.58,
+     16.77,
+     17.14,
+     17.26
+    ],
+    "log10 rate over limit (dim 5, dim 6) with the j lightest triplets at 2e16 GeV": [
+     [
+      -4.38,
+      14.94
+     ],
+     [
+      -4.37,
+      3.7
+     ],
+     [
+      -4.37,
+      3.7
+     ],
+     [
+      -7.91,
+      -2.29
+     ],
+     [
+      -7.91,
+      -2.29
+     ],
+     [
+      -7.91,
+      -2.29
+     ],
+     [
+      -7.91,
+      -2.29
+     ]
+    ],
+    "least j for dimensions 5 and 6 together": 3,
+    "any mass, m_S as dimension 5 asks": {
+     "least K": null,
+     "miss by K": {},
+     "best": null
+    },
+    "at most ten times the computed mass, m_S as dimension 5 asks": {
+     "least K": null,
+     "miss by K": {},
+     "best": null
+    }
+   },
+   {
+    "log m_S needed by dimension 5": 11.94,
+    "forces as computed": 1.24,
+    "log10 even triplet masses GeV": [
+     8.0,
+     13.97,
+     14.49,
+     16.77,
+     17.14,
+     17.26
+    ],
+    "log10 rate over limit (dim 5, dim 6) with the j lightest triplets at 2e16 GeV": [
+     [
+      -4.58,
+      15.46
+     ],
+     [
+      -4.57,
+      3.01
+     ],
+     [
+      -4.57,
+      3.01
+     ],
+     [
+      -8.34,
+      -2.29
+     ],
+     [
+      -8.34,
+      -2.29
+     ],
+     [
+      -8.34,
+      -2.29
+     ],
+     [
+      -8.34,
+      -2.29
+     ]
+    ],
+    "least j for dimensions 5 and 6 together": 3,
+    "any mass, m_S as dimension 5 asks": {
+     "least K": null,
+     "miss by K": {},
+     "best": null
+    },
+    "at most ten times the computed mass, m_S as dimension 5 asks": {
+     "least K": null,
+     "miss by K": {},
+     "best": null
+    }
+   },
+   {
+    "log m_S needed by dimension 5": 11.44,
+    "forces as computed": 1.13,
+    "log10 even triplet masses GeV": [
+     8.15,
+     14.33,
+     14.48,
+     16.77,
+     17.14,
+     17.26
+    ],
+    "log10 rate over limit (dim 5, dim 6) with the j lightest triplets at 2e16 GeV": [
+     [
+      -2.58,
+      16.45
+     ],
+     [
+      -2.57,
+      4.74
+     ],
+     [
+      -2.57,
+      4.74
+     ],
+     [
+      -6.24,
+      -2.29
+     ],
+     [
+      -6.24,
+      -2.29
+     ],
+     [
+      -6.24,
+      -2.29
+     ],
+     [
+      -6.24,
+      -2.29
+     ]
+    ],
+    "least j for dimensions 5 and 6 together": 3,
+    "any mass, m_S as dimension 5 asks": {
+     "least K": 3,
+     "miss by K": {
+      "0": 4.182,
+      "1": 0.999,
+      "2": 0.783,
+      "3": 0.395,
+      "4": 0.525
+     },
+     "best": {
+      "miss": 0.395,
+      "x": 10.800000000000004,
+      "m_S": 251188643150.95718,
+      "chosen (type, log10 computed, log10 chosen)": [
+       [
+        "Q",
+        16.87,
+        11.4
+       ],
+       [
+        "d",
+        17.26,
+        11.4
+       ],
+       [
+        "T",
+        14.39,
+        11.63
+       ]
+      ]
+     }
+    },
+    "at most ten times the computed mass, m_S as dimension 5 asks": {
+     "least K": 3,
+     "miss by K": {
+      "0": 4.182,
+      "1": 0.999,
+      "2": 0.783,
+      "3": 0.395,
+      "4": 0.525
+     },
+     "best": {
+      "miss": 0.395,
+      "x": 10.800000000000004,
+      "m_S": 251188643150.95718,
+      "chosen (type, log10 computed, log10 chosen)": [
+       [
+        "Q",
+        16.87,
+        11.4
+       ],
+       [
+        "d",
+        17.26,
+        11.4
+       ],
+       [
+        "T",
+        14.39,
+        11.63
+       ]
+      ]
+     }
+    }
+   }
+  ]
+ },
+ "20": {
+  "tag": "seed 1 start 1 | high 2 start 0 zero of degree 6, same support | degree 7",
+  "degree": 7,
+  "V": 7.812192656020564e-63,
+  "relative residual F, D": [
+   6.020980963229783e-26,
+   4.778173763129033e-31
+  ],
+  "fields on": 38,
+  "largest vev": 0.21665083208554514,
+  "least vev": 1.2394427299396501e-06,
+  "hidden and U(1) generators broken, of": [
+   16,
+   16
+  ],
+  "U(1) rank": 14,
+  "draws": 100,
+  "note": "items 4-5 judged with the octet and W3 masses chosen (two chosen numbers); m_S per draw = what dimension 5 asks for, between 1e9 and 1e12 GeV; item 3 judged against that m_S",
+  "pass by item": {
+   "3 mu <= m_S": 0.0,
+   "4-5 forces": 1.0,
+   "6 dim 5": 0.0,
+   "7 dim 6": 0.0,
+   "8 pairs": 1.0,
+   "9 top": 1.0,
+   "10 up": 1.0,
+   "11 bottom/top": 0.82,
+   "12 tau/bottom": 0.97,
+   "13 neutrinos": 0.0
+  },
+  "items 3 to 13 passed together: histogram": [
+   0,
+   0,
+   0,
+   0,
+   3,
+   15,
+   82,
+   0,
+   0,
+   0,
+   0
+  ],
+  "largest number passed together in at least 5 % and in at least 50 % of the draws (of 10; add 2 structural)": [
+   6,
+   6
+  ],
+  "quantiles 5, 25, 50, 75, 95 %": {
+   "mu GeV": [
+    8130000000000.0,
+    10800000000000.0,
+    13900000000000.0,
+    16700000000000.0,
+    19600000000000.0
+   ],
+   "forces": [
+    1.03,
+    1.1,
+    1.16,
+    1.21,
+    1.26
+   ],
+   "forces, octet and W3 chosen": [
+    0.12,
+    0.158,
+    0.199,
+    0.24,
+    0.261
+   ],
+   "dim 5": [
+    13.2,
+    13.5,
+    13.6,
+    13.8,
+    13.9
+   ],
+   "dim 6": [
+    17.9,
+    19.2,
+    19.8,
+    20.4,
+    21.4
+   ],
+   "y_t": [
+    0.891,
+    0.891,
+    0.891,
+    0.891,
+    0.891
+   ],
+   "top weight": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "charm/top": [
+    6.98e-05,
+    0.000118,
+    0.000146,
+    0.000184,
+    0.000218
+   ],
+   "up/top": [
+    1.41e-07,
+    2.06e-07,
+    2.63e-07,
+    3.42e-07,
+    3.85e-07
+   ],
+   "bottom/top": [
+    0.000724,
+    0.00108,
+    0.0014,
+    0.00179,
+    0.00232
+   ],
+   "strange/bottom": [
+    0.0643,
+    0.164,
+    0.247,
+    0.33,
+    0.603
+   ],
+   "down/bottom": [
+    6.56e-05,
+    0.00011,
+    0.000186,
+    0.000282,
+    0.000531
+   ],
+   "tau/bottom": [
+    1.89,
+    2.83,
+    3.86,
+    5.0,
+    7.48
+   ],
+   "mu/tau": [
+    1.14e-11,
+    2.44e-11,
+    3.86e-11,
+    7.46e-11,
+    2.15e-10
+   ],
+   "e/tau": [
+    7.34e-27,
+    2.11e-26,
+    5.6e-26,
+    1.1e-25,
+    2.12e-25
+   ],
+   "least coloured GeV": [
+    7670000000.0,
+    13200000000.0,
+    17400000000.0,
+    24600000000.0,
+    40600000000.0
+   ],
+   "least colourless GeV": [
+    31400000000000.0,
+    39000000000000.0,
+    47400000000000.0,
+    62900000000000.0,
+    75500000000000.0
+   ],
+   "Dirac eV": [
+    2100000.0,
+    2850000.0,
+    3640000.0,
+    4680000.0,
+    5470000.0
+   ],
+   "N without mass": [
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0
+   ],
+   "lightest N GeV": [
+    517000000.0,
+    2580000000.0,
+    3910000000.0,
+    5210000000.0,
+    7740000000.0
+   ],
+   "nu3 eV (seesaw)": [
+    0.00074,
+    0.00312,
+    0.0063,
+    0.0107,
+    0.0269
+   ],
+   "nu2 eV": [
+    1e-09,
+    2.08e-09,
+    3.32e-09,
+    6.82e-09,
+    3.4e-08
+   ],
+   "nu1 eV": [
+    1.01e-10,
+    3.79e-10,
+    9.43e-10,
+    1.91e-09,
+    6.15e-09
+   ],
+   "QQQL direct": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "uude direct": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "log10 pair masses GeV, first draw": {
+   "Q": [
+    16.59
+   ],
+   "d": [
+    10.2,
+    14.03,
+    14.67,
+    16.19,
+    16.71,
+    16.8,
+    17.25,
+    17.26
+   ],
+   "e": [
+    17.31,
+    17.42
+   ],
+   "L": [
+    13.59,
+    13.95,
+    15.57,
+    16.1,
+    17.35
+   ],
+   "W3": [
+    15.23
+   ],
+   "octet": [
+    14.96
+   ]
+  },
+  "mu tuned, 20 draws": {
+   "draws where one entry cancels it": 20,
+   "of them with a factor between 1/3 and 3": 0,
+   "median factor": 0.0,
+   "median y_t after": 0.8908985964383769
+  },
+  "chosen masses, first draws": [
+   {
+    "log m_S needed by dimension 5": 13.76,
+    "forces as computed": 1.24,
+    "log10 even triplet masses GeV": [
+     10.2,
+     14.03,
+     14.67,
+     16.19,
+     17.25,
+     17.26
+    ],
+    "log10 rate over limit (dim 5, dim 6) with the j lightest triplets at 2e16 GeV": [
+     [
+      -1.61,
+      13.43
+     ],
+     [
+      -1.61,
+      2.82
+     ],
+     [
+      -1.61,
+      2.82
+     ],
+     [
+      -4.86,
+      -3.3
+     ],
+     [
+      -4.86,
+      -3.3
+     ],
+     [
+      -4.86,
+      -3.3
+     ],
+     [
+      -4.86,
+      -3.3
+     ]
+    ],
+    "least j for dimensions 5 and 6 together": 3,
+    "any mass, m_S as dimension 5 asks": {
+     "least K": null,
+     "miss by K": {},
+     "best": null
+    },
+    "at most ten times the computed mass, m_S as dimension 5 asks": {
+     "least K": null,
+     "miss by K": {},
+     "best": null
+    }
+   },
+   {
+    "log m_S needed by dimension 5": 13.47,
+    "forces as computed": 1.24,
+    "log10 even triplet masses GeV": [
+     10.61,
+     13.63,
+     14.99,
+     16.19,
+     17.25,
+     17.26
+    ],
+    "log10 rate over limit (dim 5, dim 6) with the j lightest triplets at 2e16 GeV": [
+     [
+      -1.81,
+      13.37
+     ],
+     [
+      -2.35,
+      1.08
+     ],
+     [
+      -2.35,
+      1.08
+     ],
+     [
+      -4.95,
+      -3.6
+     ],
+     [
+      -4.95,
+      -3.6
+     ],
+     [
+      -4.95,
+      -3.6
+     ],
+     [
+      -4.95,
+      -3.6
+     ]
+    ],
+    "least j for dimensions 5 and 6 together": 3,
+    "any mass, m_S as dimension 5 asks": {
+     "least K": null,
+     "miss by K": {},
+     "best": null
+    },
+    "at most ten times the computed mass, m_S as dimension 5 asks": {
+     "least K": null,
+     "miss by K": {},
+     "best": null
+    }
+   },
+   {
+    "log m_S needed by dimension 5": 13.77,
+    "forces as computed": 1.2,
+    "log10 even triplet masses GeV": [
+     10.19,
+     13.64,
+     14.86,
+     16.19,
+     17.25,
+     17.26
+    ],
+    "log10 rate over limit (dim 5, dim 6) with the j lightest triplets at 2e16 GeV": [
+     [
+      -2.22,
+      13.78
+     ],
+     [
+      -2.51,
+      0.68
+     ],
+     [
+      -2.51,
+      0.67
+     ],
+     [
+      -5.37,
+      -3.66
+     ],
+     [
+      -5.37,
+      -3.66
+     ],
+     [
+      -5.37,
+      -3.66
+     ],
+     [
+      -5.37,
+      -3.66
+     ]
+    ],
+    "least j for dimensions 5 and 6 together": 3,
+    "any mass, m_S as dimension 5 asks": {
+     "least K": null,
+     "miss by K": {},
+     "best": null
+    },
+    "at most ten times the computed mass, m_S as dimension 5 asks": {
+     "least K": null,
+     "miss by K": {},
+     "best": null
+    }
+   },
+   {
+    "log m_S needed by dimension 5": 13.15,
+    "forces as computed": 1.16,
+    "log10 even triplet masses GeV": [
+     10.24,
+     14.0,
+     14.94,
+     16.19,
+     17.25,
+     17.26
+    ],
+    "log10 rate over limit (dim 5, dim 6) with the j lightest triplets at 2e16 GeV": [
+     [
+      -2.05,
+      12.27
+     ],
+     [
+      -2.03,
+      1.57
+     ],
+     [
+      -2.03,
+      1.57
+     ],
+     [
+      -4.76,
+      -3.73
+     ],
+     [
+      -4.76,
+      -3.73
+     ],
+     [
+      -4.76,
+      -3.73
+     ],
+     [
+      -4.76,
+      -3.73
+     ]
+    ],
+    "least j for dimensions 5 and 6 together": 3,
+    "any mass, m_S as dimension 5 asks": {
+     "least K": null,
+     "miss by K": {},
+     "best": null
+    },
+    "at most ten times the computed mass, m_S as dimension 5 asks": {
+     "least K": null,
+     "miss by K": {},
+     "best": null
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,3533 @@
+{
+"about": "local-z6i-levels, scripts e6_z6i_levels.py, e6_z6i_levels_y.py, verify_z6i_levels.py; classes of e6_z6i_class.json",
+"classes scanned": {
+"768": 29028,
+"192": 52946
+},
+"all complete": true,
+"algebras": [
+{
+"type": 0,
+"det": 768,
+"roots": "A2_1 A2_1 F4_1 E6_2",
+"level 1": 36,
+"level 2": 96,
+"neutral vectors of norm 2 projected to 0": 0,
+"21": [
+[
+"E6_2",
+"A2_1"
+],
+[
+"E6_2",
+"F4_1"
+],
+[
+"F4_1",
+"A2_1"
+],
+[
+"F4_1",
+"F4_1"
+]
+],
+"12": [
+[
+"A2_1",
+"E6_2"
+],
+[
+"A2_1",
+"F4_1"
+],
+[
+"F4_1",
+"E6_2"
+],
+[
+"F4_1",
+"F4_1"
+]
+],
+"reversed roots": 0
+},
+{
+"type": 1,
+"det": 768,
+"roots": "E6_1 ?7,126_2",
+"level 1": 60,
+"level 2": 138,
+"neutral vectors of norm 2 projected to 0": 0,
+"21": [
+[
+"?7,126_2",
+"E6_1"
+]
+],
+"12": [
+[
+"E6_1",
+"?7,126_2"
+],
+[
+"E6_1",
+"E6_1"
+]
+],
+"reversed roots": 0
+},
+{
+"type": 2,
+"det": 768,
+"roots": "B/C2_1 B/C5_1 D6_2",
+"level 1": 44,
+"level 2": 74,
+"neutral vectors of norm 2 projected to 0": 0,
+"21": [
+[
+"D6_2",
+"B/C2_1"
+],
+[
+"D6_2",
+"B/C5_1"
+]
+],
+"12": [
+[
+"B/C5_1",
+"B/C2_1"
+],
+[
+"B/C5_1",
+"B/C5_1"
+],
+[
+"B/C5_1",
+"D6_2"
+]
+],
+"reversed roots": 0
+},
+{
+"type": 3,
+"det": 768,
+"roots": "A4_1 B/C4_1 D5_2",
+"level 1": 28,
+"level 2": 64,
+"neutral vectors of norm 2 projected to 0": 0,
+"21": [
+[
+"B/C4_1",
+"A4_1"
+],
+[
+"B/C4_1",
+"B/C4_1"
+],
+[
+"D5_2",
+"A4_1"
+],
+[
+"D5_2",
+"B/C4_1"
+]
+],
+"12": [
+[
+"A4_1",
+"B/C4_1"
+],
+[
+"A4_1",
+"D5_2"
+]
+],
+"reversed roots": 0
+},
+{
+"type": 4,
+"det": 768,
+"roots": "A2_1 B/C3_1 B/C3_1 A5_2",
+"level 1": 24,
+"level 2": 48,
+"neutral vectors of norm 2 projected to 0": 0,
+"21": [
+[
+"A5_2",
+"A2_1"
+],
+[
+"A5_2",
+"B/C3_1"
+],
+[
+"B/C3_1",
+"A2_1"
+],
+[
+"B/C3_1",
+"B/C3_1"
+]
+],
+"12": [
+[
+"A2_1",
+"A5_2"
+],
+[
+"A2_1",
+"B/C3_1"
+],
+[
+"B/C3_1",
+"A5_2"
+],
+[
+"B/C3_1",
+"B/C3_1"
+]
+],
+"reversed roots": 0
+},
+{
+"type": 5,
+"det": 768,
+"roots": "B/C3_1 F4_1 E6_1",
+"level 1": 48,
+"level 2": 90,
+"neutral vectors of norm 2 projected to 0": 0,
+"21": [
+[
+"E6_1",
+"B/C3_1"
+],
+[
+"E6_1",
+"E6_1"
+],
+[
+"E6_1",
+"F4_1"
+],
+[
+"F4_1",
+"B/C3_1"
+],
+[
+"F4_1",
+"E6_1"
+],
+[
+"F4_1",
+"F4_1"
+]
+],
+"12": [
+[
+"B/C3_1",
+"E6_1"
+],
+[
+"B/C3_1",
+"F4_1"
+],
+[
+"F4_1",
+"B/C3_1"
+],
+[
+"F4_1",
+"E6_1"
+],
+[
+"F4_1",
+"F4_1"
+]
+],
+"reversed roots": 0
+},
+{
+"type": 6,
+"det": 768,
+"roots": "A1_1 A1_1 B/C4_1 A7_2",
+"level 1": 28,
+"level 2": 64,
+"neutral vectors of norm 2 projected to 0": 0,
+"21": [
+[
+"A7_2",
+"A1_1"
+],
+[
+"A7_2",
+"B/C4_1"
+]
+],
+"12": [
+[
+"B/C4_1",
+"A7_2"
+],
+[
+"B/C4_1",
+"B/C4_1"
+]
+],
+"reversed roots": 0
+},
+{
+"type": 7,
+"det": 768,
+"roots": "A2_2 E6_1 E6_2",
+"level 1": 72,
+"level 2": 78,
+"neutral vectors of norm 2 projected to 0": 0,
+"21": [
+[
+"A2_2",
+"E6_1"
+],
+[
+"E6_2",
+"E6_1"
+]
+],
+"12": [
+[
+"E6_1",
+"A2_2"
+],
+[
+"E6_1",
+"E6_2"
+]
+],
+"reversed roots": 0
+},
+{
+"type": 8,
+"det": 768,
+"roots": "B/C5_1 B/C8_1",
+"level 1": 56,
+"level 2": 122,
+"neutral vectors of norm 2 projected to 0": 0,
+"21": [
+[
+"B/C8_1",
+"B/C5_1"
+],
+[
+"B/C8_1",
+"B/C8_1"
+]
+],
+"12": [
+[
+"B/C5_1",
+"B/C5_1"
+],
+[
+"B/C5_1",
+"B/C8_1"
+]
+],
+"reversed roots": 0
+},
+{
+"type": 9,
+"det": 768,
+"roots": "A1_2 D5_1 A7_2",
+"level 1": 40,
+"level 2": 58,
+"neutral vectors of norm 2 projected to 0": 0,
+"21": [
+[
+"A7_2",
+"D5_1"
+]
+],
+"12": [
+[
+"D5_1",
+"A1_2"
+],
+[
+"D5_1",
+"A7_2"
+]
+],
+"reversed roots": 0
+},
+{
+"type": 10,
+"det": 768,
+"roots": "E6_1 ?8,240_2",
+"level 1": 72,
+"level 2": 240,
+"neutral vectors of norm 2 projected to 0": 0,
+"21": [
+[
+"?8,240_2",
+"E6_1"
+]
+],
+"12": [
+[
+"E6_1",
+"?8,240_2"
+]
+],
+"reversed roots": 0
+},
+{
+"type": 11,
+"det": 768,
+"roots": "D5_1 D8_2",
+"level 1": 40,
+"level 2": 112,
+"neutral vectors of norm 2 projected to 0": 0,
+"21": [
+[
+"D8_2",
+"D5_1"
+]
+],
+"12": [
+[
+"D5_1",
+"D8_2"
+]
+],
+"reversed roots": 0
+},
+{
+"type": 12,
+"det": 768,
+"roots": "B/C3_1 B/C3_1 B/C3_1 D4_2",
+"level 1": 36,
+"level 2": 42,
+"neutral vectors of norm 2 projected to 0": 0,
+"21": [
+[
+"D4_2",
+"B/C3_1"
+]
+],
+"12": [
+[
+"B/C3_1",
+"B/C3_1"
+],
+[
+"B/C3_1",
+"D4_2"
+]
+],
+"reversed roots": 0
+},
+{
+"type": 13,
+"det": 768,
+"roots": "B/C3_1 A5_1 A5_2",
+"level 1": 36,
+"level 2": 42,
+"neutral vectors of norm 2 projected to 0": 0,
+"21": [
+[
+"A5_2",
+"A5_1"
+],
+[
+"A5_2",
+"B/C3_1"
+],
+[
+"B/C3_1",
+"A5_1"
+]
+],
+"12": [
+[
+"A5_1",
+"A5_2"
+],
+[
+"A5_1",
+"B/C3_1"
+]
+],
+"reversed roots": 0
+},
+{
+"type": 14,
+"det": 768,
+"roots": "A2_2 E6_1 E6_1",
+"level 1": 72,
+"level 2": 78,
+"neutral vectors of norm 2 projected to 0": 0,
+"21": [
+[
+"A2_2",
+"E6_1"
+],
+[
+"E6_1",
+"E6_1"
+]
+],
+"12": [
+[
+"E6_1",
+"A2_2"
+],
+[
+"E6_1",
+"E6_1"
+]
+],
+"reversed roots": 0
+},
+{
+"type": 15,
+"det": 768,
+"roots": "A1_2 B/C4_1 B/C4_1 B/C4_1",
+"level 1": 40,
+"level 2": 58,
+"neutral vectors of norm 2 projected to 0": 0,
+"21": [
+[
+"B/C4_1",
+"B/C4_1"
+]
+],
+"12": [
+[
+"B/C4_1",
+"A1_2"
+],
+[
+"B/C4_1",
+"B/C4_1"
+]
+],
+"reversed roots": 0
+},
+{
+"type": 16,
+"det": 768,
+"roots": "D4_1 D4_2 D4_2",
+"level 1": 24,
+"level 2": 48,
+"neutral vectors of norm 2 projected to 0": 0,
+"21": [
+[
+"D4_2",
+"D4_1"
+]
+],
+"12": [
+[
+"D4_1",
+"D4_2"
+]
+],
+"reversed roots": 0
+},
+{
+"type": 17,
+"det": 768,
+"roots": "B/C2_1 B/C2_1 A3_1 A3_2 A3_2",
+"level 1": 20,
+"level 2": 32,
+"neutral vectors of norm 2 projected to 0": 0,
+"21": [
+[
+"A3_2",
+"A3_1"
+],
+[
+"A3_2",
+"B/C2_1"
+]
+],
+"12": [
+[
+"A3_1",
+"A3_2"
+],
+[
+"A3_1",
+"B/C2_1"
+]
+],
+"reversed roots": 0
+},
+{
+"type": 18,
+"det": 768,
+"roots": "A1_1 A4_1 A4_2 A4_2",
+"level 1": 22,
+"level 2": 40,
+"neutral vectors of norm 2 projected to 0": 0,
+"21": [
+[
+"A4_2",
+"A1_1"
+],
+[
+"A4_2",
+"A4_1"
+]
+],
+"12": [
+[
+"A4_1",
+"A4_2"
+]
+],
+"reversed roots": 0
+},
+{
+"type": 19,
+"det": 768,
+"roots": "A5_1 A8_2",
+"level 1": 30,
+"level 2": 72,
+"neutral vectors of norm 2 projected to 0": 0,
+"21": [
+[
+"A8_2",
+"A5_1"
+]
+],
+"12": [
+[
+"A5_1",
+"A8_2"
+]
+],
+"reversed roots": 0
+},
+{
+"type": 20,
+"det": 768,
+"roots": "A3_1 B/C5_1 B/C5_1",
+"level 1": 32,
+"level 2": 80,
+"neutral vectors of norm 2 projected to 0": 0,
+"21": [
+[
+"B/C5_1",
+"A3_1"
+],
+[
+"B/C5_1",
+"B/C5_1"
+]
+],
+"12": [
+[
+"A3_1",
+"B/C5_1"
+]
+],
+"reversed roots": 0
+},
+{
+"type": 21,
+"det": 768,
+"roots": "A2_1 A2_1 A2_1 A2_2 A2_2 A2_2 A2_2",
+"level 1": 18,
+"level 2": 24,
+"neutral vectors of norm 2 projected to 0": 0,
+"21": [
+[
+"A2_2",
+"A2_1"
+]
+],
+"12": [
+[
+"A2_1",
+"A2_2"
+]
+],
+"reversed roots": 0
+},
+{
+"type": 22,
+"det": 768,
+"roots": "B/C3_1 B/C3_1 B/C3_1 B/C3_1",
+"level 1": 24,
+"level 2": 48,
+"neutral vectors of norm 2 projected to 0": 0,
+"21": [
+[
+"B/C3_1",
+"B/C3_1"
+]
+],
+"12": [],
+"reversed roots": 0
+},
+{
+"type": 23,
+"det": 768,
+"roots": "A2_2 F4_1 F4_1 F4_1",
+"level 1": 72,
+"level 2": 78,
+"neutral vectors of norm 2 projected to 0": 0,
+"21": [
+[
+"A2_2",
+"F4_1"
+],
+[
+"F4_1",
+"F4_1"
+]
+],
+"12": [
+[
+"F4_1",
+"A2_2"
+],
+[
+"F4_1",
+"F4_1"
+]
+],
+"reversed roots": 0
+},
+{
+"type": 24,
+"det": 768,
+"roots": "A5_1 B/C9_1",
+"level 1": 48,
+"level 2": 144,
+"neutral vectors of norm 2 projected to 0": 0,
+"21": [
+[
+"B/C9_1",
+"A5_1"
+],
+[
+"B/C9_1",
+"B/C9_1"
+]
+],
+"12": [
+[
+"A5_1",
+"B/C9_1"
+]
+],
+"reversed roots": 0
+},
+{
+"type": 25,
+"det": 192,
+"roots": "F4_1 A5_1 B/C5_1",
+"level 1": 64,
+"level 2": 64,
+"neutral vectors of norm 2 projected to 0": 16,
+"21": [
+[
+"B/C5_1",
+"A5_1"
+],
+[
+"B/C5_1",
+"B/C5_1"
+],
+[
+"B/C5_1",
+"F4_1"
+],
+[
+"F4_1",
+"A5_1"
+],
+[
+"F4_1",
+"B/C5_1"
+],
+[
+"F4_1",
+"F4_1"
+]
+],
+"12": [
+[
+"A5_1",
+"B/C5_1"
+],
+[
+"A5_1",
+"F4_1"
+],
+[
+"F4_1",
+"B/C5_1"
+],
+[
+"F4_1",
+"F4_1"
+]
+],
+"reversed roots": 16
+},
+{
+"type": 26,
+"det": 192,
+"roots": "A2_1 A2_1 A5_2 B/C5_1",
+"level 1": 52,
+"level 2": 40,
+"neutral vectors of norm 2 projected to 0": 16,
+"21": [
+[
+"A5_2",
+"A2_1"
+],
+[
+"A5_2",
+"B/C5_1"
+]
+],
+"12": [
+[
+"A2_1",
+"A5_2"
+],
+[
+"A2_1",
+"B/C5_1"
+],
+[
+"B/C5_1",
+"A5_2"
+],
+[
+"B/C5_1",
+"B/C5_1"
+]
+],
+"reversed roots": 16
+},
+{
+"type": 27,
+"det": 192,
+"roots": "E6_1 B/C7_1",
+"level 1": 96,
+"level 2": 74,
+"neutral vectors of norm 2 projected to 0": 16,
+"21": [
+[
+"E6_1",
+"B/C7_1"
+],
+[
+"E6_1",
+"E6_1"
+]
+],
+"12": [
+[
+"B/C7_1",
+"B/C7_1"
+],
+[
+"B/C7_1",
+"E6_1"
+]
+],
+"reversed roots": 16
+},
+{
+"type": 28,
+"det": 192,
+"roots": "D6_1 A7_2",
+"level 1": 60,
+"level 2": 56,
+"neutral vectors of norm 2 projected to 0": 16,
+"21": [
+[
+"A7_2",
+"D6_1"
+]
+],
+"12": [
+[
+"D6_1",
+"A7_2"
+]
+],
+"reversed roots": 16
+},
+{
+"type": 29,
+"det": 192,
+"roots": "B/C3_1 B/C4_1 E6_1",
+"level 1": 80,
+"level 2": 42,
+"neutral vectors of norm 2 projected to 0": 16,
+"21": [
+[
+"B/C4_1",
+"B/C3_1"
+],
+[
+"B/C4_1",
+"B/C4_1"
+],
+[
+"B/C4_1",
+"E6_1"
+]
+],
+"12": [
+[
+"B/C3_1",
+"B/C4_1"
+],
+[
+"B/C3_1",
+"E6_1"
+],
+[
+"E6_1",
+"B/C3_1"
+],
+[
+"E6_1",
+"B/C4_1"
+],
+[
+"E6_1",
+"E6_1"
+]
+],
+"reversed roots": 16
+},
+{
+"type": 30,
+"det": 192,
+"roots": "B/C2_1 A5_2 E6_1",
+"level 1": 76,
+"level 2": 34,
+"neutral vectors of norm 2 projected to 0": 16,
+"21": [
+[
+"A5_2",
+"B/C2_1"
+],
+[
+"A5_2",
+"E6_1"
+]
+],
+"12": [
+[
+"E6_1",
+"A5_2"
+],
+[
+"E6_1",
+"B/C2_1"
+]
+],
+"reversed roots": 16
+},
+{
+"type": 31,
+"det": 192,
+"roots": "A1_1 A1_1 A3_2 A3_2 D5_1",
+"level 1": 44,
+"level 2": 24,
+"neutral vectors of norm 2 projected to 0": 16,
+"21": [
+[
+"A3_2",
+"A1_1"
+],
+[
+"A3_2",
+"D5_1"
+]
+],
+"12": [
+[
+"D5_1",
+"A3_2"
+]
+],
+"reversed roots": 16
+},
+{
+"type": 32,
+"det": 192,
+"roots": "B/C4_1 B/C4_1 D5_1",
+"level 1": 56,
+"level 2": 48,
+"neutral vectors of norm 2 projected to 0": 16,
+"21": [
+[
+"B/C4_1",
+"B/C4_1"
+],
+[
+"B/C4_1",
+"D5_1"
+]
+],
+"12": [
+[
+"D5_1",
+"B/C4_1"
+]
+],
+"reversed roots": 16
+},
+{
+"type": 33,
+"det": 192,
+"roots": "B/C3_1 A4_2 A6_1",
+"level 1": 48,
+"level 2": 32,
+"neutral vectors of norm 2 projected to 0": 16,
+"21": [
+[
+"A4_2",
+"A6_1"
+],
+[
+"A4_2",
+"B/C3_1"
+],
+[
+"B/C3_1",
+"A6_1"
+]
+],
+"12": [
+[
+"A6_1",
+"A4_2"
+],
+[
+"A6_1",
+"B/C3_1"
+]
+],
+"reversed roots": 16
+},
+{
+"type": 34,
+"det": 192,
+"roots": "A3_2 B/C3_1 B/C3_1 A4_1",
+"level 1": 44,
+"level 2": 24,
+"neutral vectors of norm 2 projected to 0": 16,
+"21": [
+[
+"A3_2",
+"A4_1"
+],
+[
+"A3_2",
+"B/C3_1"
+]
+],
+"12": [
+[
+"A4_1",
+"A3_2"
+],
+[
+"A4_1",
+"B/C3_1"
+],
+[
+"B/C3_1",
+"A3_2"
+],
+[
+"B/C3_1",
+"B/C3_1"
+]
+],
+"reversed roots": 16
+},
+{
+"type": 35,
+"det": 192,
+"roots": "A3_1 B/C3_1 B/C3_1 B/C4_1",
+"level 1": 48,
+"level 2": 32,
+"neutral vectors of norm 2 projected to 0": 16,
+"21": [
+[
+"B/C3_1",
+"A3_1"
+],
+[
+"B/C3_1",
+"B/C3_1"
+],
+[
+"B/C3_1",
+"B/C4_1"
+]
+],
+"12": [
+[
+"A3_1",
+"B/C3_1"
+],
+[
+"A3_1",
+"B/C4_1"
+],
+[
+"B/C4_1",
+"B/C3_1"
+],
+[
+"B/C4_1",
+"B/C4_1"
+]
+],
+"reversed roots": 16
+},
+{
+"type": 36,
+"det": 192,
+"roots": "A2_1 A2_2 A2_2 B/C2_1 A5_1",
+"level 1": 40,
+"level 2": 16,
+"neutral vectors of norm 2 projected to 0": 16,
+"21": [
+[
+"A2_2",
+"A2_1"
+],
+[
+"A2_2",
+"A5_1"
+],
+[
+"A2_2",
+"B/C2_1"
+]
+],
+"12": [
+[
+"A2_1",
+"A2_2"
+],
+[
+"A2_1",
+"B/C2_1"
+],
+[
+"A5_1",
+"A2_2"
+],
+[
+"A5_1",
+"B/C2_1"
+]
+],
+"reversed roots": 16
+},
+{
+"type": 37,
+"det": 192,
+"roots": "F4_1 F4_1 B/C5_1",
+"level 1": 88,
+"level 2": 58,
+"neutral vectors of norm 2 projected to 0": 16,
+"21": [
+[
+"F4_1",
+"B/C5_1"
+],
+[
+"F4_1",
+"F4_1"
+]
+],
+"12": [
+[
+"B/C5_1",
+"B/C5_1"
+],
+[
+"B/C5_1",
+"F4_1"
+],
+[
+"F4_1",
+"B/C5_1"
+],
+[
+"F4_1",
+"F4_1"
+]
+],
+"reversed roots": 16
+},
+{
+"type": 38,
+"det": 192,
+"roots": "A2_2 B/C5_1 ?7,126_1",
+"level 1": 136,
+"level 2": 46,
+"neutral vectors of norm 2 projected to 0": 16,
+"21": [
+[
+"A2_2",
+"?7,126_1"
+],
+[
+"A2_2",
+"B/C5_1"
+],
+[
+"B/C5_1",
+"?7,126_1"
+],
+[
+"B/C5_1",
+"B/C5_1"
+]
+],
+"12": [
+[
+"?7,126_1",
+"A2_2"
+],
+[
+"?7,126_1",
+"B/C5_1"
+]
+],
+"reversed roots": 16
+},
+{
+"type": 39,
+"det": 192,
+"roots": "E6_1 B/C8_1",
+"level 1": 88,
+"level 2": 112,
+"neutral vectors of norm 2 projected to 0": 16,
+"21": [
+[
+"B/C8_1",
+"B/C8_1"
+],
+[
+"B/C8_1",
+"E6_1"
+]
+],
+"12": [
+[
+"E6_1",
+"B/C8_1"
+]
+],
+"reversed roots": 16
+},
+{
+"type": 40,
+"det": 192,
+"roots": "A1_2 B/C3_1 B/C3_1 D6_1",
+"level 1": 72,
+"level 2": 26,
+"neutral vectors of norm 2 projected to 0": 16,
+"21": [
+[
+"B/C3_1",
+"B/C3_1"
+],
+[
+"B/C3_1",
+"D6_1"
+]
+],
+"12": [
+[
+"D6_1",
+"A1_2"
+],
+[
+"D6_1",
+"B/C3_1"
+]
+],
+"reversed roots": 16
+},
+{
+"type": 41,
+"det": 192,
+"roots": "A3_2 B/C3_1 A7_1",
+"level 1": 68,
+"level 2": 18,
+"neutral vectors of norm 2 projected to 0": 16,
+"21": [
+[
+"A3_2",
+"A7_1"
+],
+[
+"A3_2",
+"B/C3_1"
+]
+],
+"12": [
+[
+"A7_1",
+"A3_2"
+],
+[
+"A7_1",
+"B/C3_1"
+],
+[
+"B/C3_1",
+"A3_2"
+]
+],
+"reversed roots": 16
+},
+{
+"type": 42,
+"det": 192,
+"roots": "A1_2 B/C4_1 B/C4_1 B/C4_1",
+"level 1": 72,
+"level 2": 26,
+"neutral vectors of norm 2 projected to 0": 16,
+"21": [],
+"12": [
+[
+"B/C4_1",
+"A1_2"
+],
+[
+"B/C4_1",
+"B/C4_1"
+]
+],
+"reversed roots": 16
+},
+{
+"type": 43,
+"det": 192,
+"roots": "A1_2 A1_2 A1_2 A1_2 A3_1 A3_1 A3_1",
+"level 1": 36,
+"level 2": 8,
+"neutral vectors of norm 2 projected to 0": 16,
+"21": [],
+"12": [
+[
+"A3_1",
+"A1_2"
+]
+],
+"reversed roots": 16
+},
+{
+"type": 44,
+"det": 192,
+"roots": "A2_2 F4_1 B/C8_1",
+"level 1": 136,
+"level 2": 46,
+"neutral vectors of norm 2 projected to 0": 16,
+"21": [
+[
+"A2_2",
+"B/C8_1"
+],
+[
+"A2_2",
+"F4_1"
+],
+[
+"F4_1",
+"B/C8_1"
+],
+[
+"F4_1",
+"F4_1"
+]
+],
+"12": [
+[
+"B/C8_1",
+"A2_2"
+],
+[
+"B/C8_1",
+"B/C8_1"
+],
+[
+"B/C8_1",
+"F4_1"
+],
+[
+"F4_1",
+"A2_2"
+],
+[
+"F4_1",
+"B/C8_1"
+],
+[
+"F4_1",
+"F4_1"
+]
+],
+"reversed roots": 16
+},
+{
+"type": 45,
+"det": 192,
+"roots": "B/C2_1 B/C2_1 B/C2_1 B/C2_1 D4_1",
+"level 1": 40,
+"level 2": 16,
+"neutral vectors of norm 2 projected to 0": 16,
+"21": [],
+"12": [
+[
+"D4_1",
+"B/C2_1"
+]
+],
+"reversed roots": 16
+}
+],
+"scan": {
+"(2, 1) det 768": {
+"models with pair": 25718,
+"pairs": 140826,
+"hits": 0,
+"net Q": {
+"0": 121722,
+"1": 9058,
+"2": 3156,
+"3": 6366,
+"4": 120,
+"5": 60,
+"6": 280,
+"8": 22,
+"9": 40,
+"12": 2
+},
+"non-empty net content": 61354,
+"of them with sextet, octet or other": 61354,
+"of them with weak triplet of colour": 0,
+"distinct contents": 127,
+"most common contents": {
+"[]": 79472,
+"[((0, 1, 0), 7), ((2, 0, 0), 1)]": 9367,
+"[((0, 2, 0), 1), ((1, 0, 0), 7)]": 9367,
+"[((0, 2, 0), 2), ((1, 0, 0), 14)]": 8451,
+"[((0, 1, 0), 14), ((2, 0, 0), 2)]": 8451,
+"[((0, 1, 1), 1), ((0, 2, 0), 1), ((1, 0, 0), 9)]": 3926,
+"[((0, 1, 0), 1), ((0, 1, 1), 3), ((2, 0, 0), 1)]": 3564,
+"[((0, 1, 0), 5), ((0, 1, 1), 1), ((2, 0, 0), 1)]": 1594,
+"[((0, 1, 0), 21), ((2, 0, 0), 3)]": 1490,
+"[((0, 2, 0), 3), ((1, 0, 0), 21)]": 1490,
+"[((0, 1, 1), 1), ((0, 2, 0), 2), ((1, 0, 0), 16)]": 908,
+"[((0, 1, 0), 15), ((0, 1, 1), 3), ((2, 0, 0), 3)]": 906
+}
+},
+"(2, 1) det 192": {
+"models with pair": 21142,
+"pairs": 123219,
+"hits": 0,
+"net Q": {
+"0": 110775,
+"2": 5118,
+"3": 214,
+"4": 2100,
+"5": 958,
+"6": 3798,
+"8": 50,
+"10": 28,
+"12": 162,
+"16": 6,
+"18": 8,
+"24": 2
+},
+"non-empty net content": 62972,
+"of them with sextet, octet or other": 62972,
+"of them with weak triplet of colour": 0,
+"distinct contents": 125,
+"most common contents": {
+"[]": 60247,
+"[((0, 2, 0), 1), ((1, 0, 0), 7)]": 10461,
+"[((0, 1, 0), 7), ((2, 0, 0), 1)]": 10461,
+"[((0, 2, 0), 2), ((1, 0, 0), 14)]": 8812,
+"[((0, 1, 0), 14), ((2, 0, 0), 2)]": 8812,
+"[((0, 2, 0), 3), ((1, 0, 0), 21)]": 2581,
+"[((0, 1, 0), 21), ((2, 0, 0), 3)]": 2581,
+"[((0, 1, 1), 2), ((0, 2, 0), 1), ((1, 0, 0), 11)]": 1838,
+"[((0, 1, 0), 28), ((2, 0, 0), 4)]": 1601,
+"[((0, 2, 0), 4), ((1, 0, 0), 28)]": 1601,
+"[((0, 1, 1), 6), ((1, 0, 0), 5), ((2, 0, 0), 1)]": 1562,
+"[((0, 1, 0), 3), ((0, 1, 1), 2), ((2, 0, 0), 1)]": 1018
+}
+},
+"(1, 2) det 768": {
+"models with pair": 12777,
+"pairs": 72009,
+"hits": 0,
+"net Q": {
+"0": 69975,
+"1": 814,
+"2": 388,
+"3": 788,
+"4": 20,
+"6": 24
+},
+"non-empty net content": 6384,
+"of them with sextet, octet or other": 0,
+"of them with weak triplet of colour": 6384,
+"distinct contents": 15,
+"most common contents": {
+"[]": 65625,
+"[((0, 1, 0), 3), ((1, 0, 2), 1)]": 1128,
+"[((0, 1, 2), 1), ((1, 0, 0), 3)]": 1128,
+"[((0, 1, 0), 6), ((1, 0, 2), 2)]": 1029,
+"[((0, 1, 2), 2), ((1, 0, 0), 6)]": 1029,
+"[((0, 1, 1), 3), ((0, 1, 2), 1), ((1, 0, 0), 9)]": 788,
+"[((0, 1, 0), 1), ((0, 1, 1), 1), ((1, 0, 2), 1)]": 714,
+"[((0, 1, 1), 2), ((0, 1, 2), 1), ((1, 0, 0), 7)]": 364,
+"[((0, 1, 1), 1), ((0, 1, 2), 1), ((1, 0, 0), 5)]": 100,
+"[((0, 1, 1), 6), ((0, 1, 2), 2), ((1, 0, 0), 18)]": 24,
+"[((0, 1, 1), 4), ((0, 1, 2), 2), ((1, 0, 0), 14)]": 20,
+"[((0, 1, 2), 4), ((1, 0, 0), 12)]": 18
+}
+},
+"(1, 2) det 192": {
+"models with pair": 37571,
+"pairs": 210635,
+"hits": 0,
+"net Q": {
+"0": 207953,
+"2": 1434,
+"4": 252,
+"6": 958,
+"8": 14,
+"12": 24
+},
+"non-empty net content": 16876,
+"of them with sextet, octet or other": 0,
+"of them with weak triplet of colour": 16876,
+"distinct contents": 15,
+"most common contents": {
+"[]": 193759,
+"[((0, 1, 0), 3), ((1, 0, 2), 1)]": 3636,
+"[((0, 1, 2), 1), ((1, 0, 0), 3)]": 3636,
+"[((0, 1, 0), 6), ((1, 0, 2), 2)]": 3429,
+"[((0, 1, 2), 2), ((1, 0, 0), 6)]": 3429,
+"[((0, 1, 1), 2), ((1, 0, 0), 1), ((1, 0, 2), 1)]": 1254,
+"[((0, 1, 1), 6), ((0, 1, 2), 1), ((1, 0, 0), 15)]": 958,
+"[((0, 1, 1), 4), ((0, 1, 2), 1), ((1, 0, 0), 11)]": 214,
+"[((0, 1, 1), 2), ((0, 1, 2), 1), ((1, 0, 0), 7)]": 180,
+"[((0, 1, 2), 4), ((1, 0, 0), 12)]": 32,
+"[((0, 1, 0), 12), ((1, 0, 2), 4)]": 32,
+"[((0, 1, 1), 4), ((1, 0, 0), 2), ((1, 0, 2), 2)]": 30
+}
+},
+"(2, 1, 'diagonal') det 768": {
+"models with pair": 282,
+"pairs": 2568,
+"hits": 0,
+"net Q": {
+"0": 2356,
+"1": 212
+},
+"non-empty net content": 562,
+"of them with sextet, octet or other": 562,
+"of them with weak triplet of colour": 0,
+"distinct contents": 10,
+"most common contents": {
+"[]": 2006,
+"[((0, 1, 0), 19), ((0, 1, 1), 1), ((2, 0, 0), 1), ((2, 0, 1), 1)]": 212,
+"[((0, 2, 0), 1), ((1, 0, 0), 7)]": 147,
+"[((0, 1, 0), 7), ((2, 0, 0), 1)]": 147,
+"[((0, 1, 0), 14), ((2, 0, 0), 2)]": 19,
+"[((0, 2, 0), 2), ((1, 0, 0), 14)]": 19,
+"[((0, 1, 0), 21), ((2, 0, 0), 3)]": 8,
+"[((0, 2, 0), 3), ((1, 0, 0), 21)]": 8,
+"[((0, 2, 0), 4), ((1, 0, 0), 28)]": 1,
+"[((0, 1, 0), 28), ((2, 0, 0), 4)]": 1
+}
+},
+"(2, 1, 'diagonal') det 192": {
+"models with pair": 4912,
+"pairs": 55519,
+"hits": 12,
+"net Q": {
+"0": 31523,
+"1": 5828,
+"2": 13494,
+"3": 310,
+"4": 3824,
+"5": 44,
+"6": 224,
+"7": 16,
+"8": 244,
+"12": 6,
+"16": 6
+},
+"non-empty net content": 30922,
+"of them with sextet, octet or other": 18382,
+"of them with weak triplet of colour": 0,
+"distinct contents": 88,
+"most common contents": {
+"[]": 24597,
+"[((0, 1, 1), 2), ((1, 0, 0), 4)]": 7956,
+"[((0, 1, 1), 1), ((1, 0, 0), 2)]": 3316,
+"[((0, 2, 0), 1), ((1, 0, 0), 7)]": 1861,
+"[((0, 1, 0), 7), ((2, 0, 0), 1)]": 1861,
+"[((0, 1, 0), 10), ((0, 1, 1), 2), ((2, 0, 0), 2)]": 1768,
+"[((0, 1, 0), 3), ((0, 1, 1), 2), ((2, 0, 0), 1)]": 1762,
+"[((0, 1, 1), 2), ((0, 2, 0), 1), ((1, 0, 0), 11)]": 1496,
+"[((0, 1, 1), 4), ((1, 0, 0), 8)]": 1204,
+"[((0, 1, 0), 5), ((0, 1, 1), 1), ((2, 0, 0), 1)]": 1152,
+"[((0, 2, 0), 2), ((1, 0, 0), 14)]": 1131,
+"[((0, 1, 0), 14), ((2, 0, 0), 2)]": 1131
+}
+},
+"(1, 2, 'diagonal') det 768": {
+"models with pair": 3424,
+"pairs": 14293,
+"hits": 32,
+"net Q": {
+"0": 10909,
+"1": 1076,
+"2": 1640,
+"3": 32,
+"4": 584,
+"6": 32,
+"8": 20
+},
+"non-empty net content": 4408,
+"of them with sextet, octet or other": 0,
+"of them with weak triplet of colour": 1600,
+"distinct contents": 20,
+"most common contents": {
+"[]": 9885,
+"[((0, 1, 1), 2), ((1, 0, 0), 4)]": 1360,
+"[((0, 1, 1), 1), ((1, 0, 0), 2)]": 1036,
+"[((0, 1, 0), 3), ((1, 0, 2), 1)]": 399,
+"[((0, 1, 2), 1), ((1, 0, 0), 3)]": 399,
+"[((0, 1, 1), 4), ((1, 0, 0), 8)]": 336,
+"[((0, 1, 1), 2), ((0, 1, 2), 1), ((1, 0, 0), 7)]": 264,
+"[((0, 1, 1), 4), ((0, 1, 2), 1), ((1, 0, 0), 11)]": 240,
+"[((0, 1, 0), 6), ((1, 0, 2), 2)]": 109,
+"[((0, 1, 2), 2), ((1, 0, 0), 6)]": 109,
+"[((0, 1, 1), 6), ((1, 0, 0), 12)]": 32,
+"[((0, 1, 1), 3), ((1, 0, 0), 6)]": 32
+}
+},
+"(1, 2, 'diagonal') det 192": {
+"models with pair": 24543,
+"pairs": 208900,
+"hits": 9848,
+"net Q": {
+"0": 118238,
+"1": 29964,
+"2": 33104,
+"3": 10972,
+"4": 12498,
+"5": 704,
+"6": 2270,
+"7": 112,
+"8": 910,
+"9": 12,
+"10": 40,
+"12": 54,
+"16": 22
+},
+"non-empty net content": 99020,
+"of them with sextet, octet or other": 0,
+"of them with weak triplet of colour": 14618,
+"distinct contents": 46,
+"most common contents": {
+"[]": 109880,
+"[((0, 1, 1), 2), ((1, 0, 0), 4)]": 31418,
+"[((0, 1, 1), 1), ((1, 0, 0), 2)]": 29268,
+"[((0, 1, 1), 4), ((1, 0, 0), 8)]": 10956,
+"[((0, 1, 1), 3), ((1, 0, 0), 6)]": 9848,
+"[((0, 1, 2), 1), ((1, 0, 0), 3)]": 2541,
+"[((0, 1, 0), 3), ((1, 0, 2), 1)]": 2541,
+"[((0, 1, 2), 2), ((1, 0, 0), 6)]": 1610,
+"[((0, 1, 0), 6), ((1, 0, 2), 2)]": 1610,
+"[((0, 1, 1), 6), ((1, 0, 0), 12)]": 1506,
+"[((0, 1, 1), 4), ((0, 1, 2), 1), ((1, 0, 0), 11)]": 1316,
+"[((0, 1, 1), 2), ((0, 1, 2), 1), ((1, 0, 0), 7)]": 1316
+}
+}
+},
+"hypercharge search": {
+"hits": 9892,
+"different models": 2220,
+"no massless scalar ties the halves": 5972,
+"repeated spectra": 3754,
+"different spectra": 166,
+"not complete": 0,
+"with three net families": 0
+},
+"second method": [
+{
+"type": 25,
+"class": 488,
+"group": "A1_1 x A1_1 x A1_2 x A2_1 x B/C2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.7803
+},
+{
+"type": 25,
+"class": 380,
+"group": "A1_1 x A2_1 x A2_1 x A2_2 x A2_2 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.83733
+},
+{
+"type": 25,
+"class": 487,
+"group": "A1_1 x A1_2 x A2_1 x A2_1 x B/C2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.73698
+},
+{
+"type": 26,
+"class": 600,
+"group": "A1_1 x A1_1 x A1_2 x A2_1 x B/C2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.78042
+},
+{
+"type": 26,
+"class": 784,
+"group": "A2_1 x A2_1 x A3_2 x A4_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.06924
+},
+{
+"type": 26,
+"class": 1184,
+"group": "A1_1 x A1_1 x A1_2 x A2_1 x A2_2 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.84519
+},
+{
+"type": 26,
+"class": 649,
+"group": "A1_1 x A1_2 x A2_1 x A2_1 x B/C2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.73696
+},
+{
+"type": 26,
+"class": 785,
+"group": "A1_1 x A1_1 x A2_1 x A2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 2.33684
+},
+{
+"type": 26,
+"class": 1035,
+"group": "A1_1 x A2_1 x A2_1 x A2_2 x A2_2 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.83729
+},
+{
+"type": 27,
+"class": 184,
+"group": "A1_1 x A1_2 x A1_2 x A3_2 x A4_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.78883
+},
+{
+"type": 27,
+"class": 185,
+"group": "A1_1 x B/C2_1 x A3_2 x A4_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 1.5049
+},
+{
+"type": 27,
+"class": 146,
+"group": "A1_1 x A2_1 x B/C2_1 x A4_2",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 2.40147
+},
+{
+"type": 29,
+"class": 152,
+"group": "A2_1 x A2_1 x B/C2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 1.34449
+},
+{
+"type": 29,
+"class": 432,
+"group": "A1_1 x A1_2 x A1_2 x B/C2_1 x A4_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 1.05419
+},
+{
+"type": 29,
+"class": 249,
+"group": "A1_1 x A1_1 x A2_2 x A5_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 1.59268
+},
+{
+"type": 29,
+"class": 433,
+"group": "A1_1 x A1_2 x A1_2 x A1_2 x A1_2 x A4_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.89448
+},
+{
+"type": 29,
+"class": 330,
+"group": "A1_1 x A1_2 x A1_2 x A3_2 x A4_1",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 0.95805
+},
+{
+"type": 29,
+"class": 346,
+"group": "A2_1 x A2_1 x B/C2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 0.84198
+},
+{
+"type": 29,
+"class": 434,
+"group": "A1_1 x A1_2 x A1_2 x A1_2 x A1_2 x A2_1 x A2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.58093
+},
+{
+"type": 29,
+"class": 434,
+"group": "A1_1 x A1_2 x A1_2 x A1_2 x A1_2 x A2_1 x A2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.90076
+},
+{
+"type": 29,
+"class": 139,
+"group": "A1_1 x A1_1 x A2_1 x B/C2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 1.85798
+},
+{
+"type": 29,
+"class": 235,
+"group": "A1_1 x A1_2 x A2_1 x A2_1 x A2_2 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.59117
+},
+{
+"type": 29,
+"class": 427,
+"group": "A1_1 x A1_2 x A1_2 x A2_1 x A2_1 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.57258
+},
+{
+"type": 29,
+"class": 427,
+"group": "A1_1 x A1_2 x A1_2 x A2_1 x A2_1 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 1.00182
+},
+{
+"type": 29,
+"class": 228,
+"group": "A1_1 x A1_1 x A1_2 x A2_1 x A2_2 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.62363
+},
+{
+"type": 29,
+"class": 334,
+"group": "A1_1 x A1_1 x A1_2 x A1_2 x A2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 0.9383
+},
+{
+"type": 29,
+"class": 151,
+"group": "A1_1 x A1_1 x A1_2 x A1_2 x A2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.17443
+},
+{
+"type": 29,
+"class": 247,
+"group": "A1_1 x A1_1 x A1_1 x A2_2 x A3_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 1.51225
+},
+{
+"type": 30,
+"class": 184,
+"group": "A1_1 x A2_1 x A2_1 x A2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 1.15335
+},
+{
+"type": 30,
+"class": 688,
+"group": "A2_1 x A2_1 x A2_1 x A2_2 x A2_2 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 2.42932
+},
+{
+"type": 30,
+"class": 193,
+"group": "A1_1 x A1_1 x A2_1 x A2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 0.96842
+},
+{
+"type": 30,
+"class": 769,
+"group": "A1_1 x A2_1 x B/C2_1 x A4_2",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 2.40147
+},
+{
+"type": 30,
+"class": 186,
+"group": "A1_1 x A1_1 x A1_1 x A2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 0.89668
+},
+{
+"type": 31,
+"class": 3064,
+"group": "A1_1 x A1_1 x A1_1 x A1_2 x A2_1 x A2_2",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.84524
+},
+{
+"type": 31,
+"class": 5040,
+"group": "A1_1 x A1_1 x A1_2 x A1_2 x A1_2 x A2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.83994
+},
+{
+"type": 31,
+"class": 4194,
+"group": "A1_1 x A1_1 x A1_1 x A1_2 x A2_2 x A3_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.84449
+},
+{
+"type": 32,
+"class": 280,
+"group": "A1_1 x A1_2 x A2_1 x B/C2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 0.90613
+},
+{
+"type": 33,
+"class": 1648,
+"group": "A1_1 x A2_1 x B/C2_1 x A4_2",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 2.40053
+},
+{
+"type": 33,
+"class": 1712,
+"group": "A2_1 x A2_1 x B/C2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 1.34439
+},
+{
+"type": 33,
+"class": 2072,
+"group": "A1_1 x B/C2_1 x A3_2 x A4_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 1.50823
+},
+{
+"type": 33,
+"class": 2080,
+"group": "A1_1 x A1_2 x A1_2 x A3_2 x A4_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.77672
+},
+{
+"type": 33,
+"class": 257,
+"group": "A1_1 x A1_1 x A1_2 x A1_2 x A2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 1.08606
+},
+{
+"type": 33,
+"class": 1794,
+"group": "A1_1 x A1_1 x A2_1 x B/C2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 1.85774
+},
+{
+"type": 33,
+"class": 1796,
+"group": "A1_1 x A1_1 x A1_2 x A1_2 x A2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.17415
+},
+{
+"type": 33,
+"class": 2020,
+"group": "A1_1 x A1_1 x A1_2 x A1_2 x A2_1 x A2_2",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.57219
+},
+{
+"type": 33,
+"class": 2022,
+"group": "A1_1 x A1_1 x A2_1 x A2_2 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.57236
+},
+{
+"type": 33,
+"class": 263,
+"group": "A1_1 x A1_2 x A1_2 x A3_2 x A4_1",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 0.95078
+},
+{
+"type": 34,
+"class": 72,
+"group": "A1_1 x A1_2 x A2_1 x A2_1 x B/C2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.73703
+},
+{
+"type": 34,
+"class": 240,
+"group": "A1_1 x A2_1 x A2_1 x A2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 1.14919
+},
+{
+"type": 34,
+"class": 248,
+"group": "A1_1 x A1_1 x A1_1 x A2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 0.89687
+},
+{
+"type": 34,
+"class": 1896,
+"group": "A1_1 x A1_2 x A2_1 x A2_1 x A2_2 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.60273
+},
+{
+"type": 34,
+"class": 2040,
+"group": "A1_1 x A1_1 x A2_1 x A2_2 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.27298
+},
+{
+"type": 34,
+"class": 3096,
+"group": "A1_1 x A1_1 x A1_2 x A2_1 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.87483
+},
+{
+"type": 34,
+"class": 249,
+"group": "A1_1 x A1_1 x A2_1 x A2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 0.9681
+},
+{
+"type": 34,
+"class": 3161,
+"group": "A1_1 x A1_1 x A1_2 x A1_2 x A1_2 x A2_1 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.1111
+},
+{
+"type": 34,
+"class": 202,
+"group": "A1_1 x A1_1 x A1_2 x A2_1 x B/C2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.78018
+},
+{
+"type": 34,
+"class": 1890,
+"group": "A1_1 x A1_1 x A1_2 x A2_1 x A2_2 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.62359
+},
+{
+"type": 34,
+"class": 3090,
+"group": "A1_1 x A1_1 x A1_2 x A1_2 x A1_2 x A2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.841
+},
+{
+"type": 34,
+"class": 779,
+"group": "A1_1 x A1_2 x A2_1 x A2_1 x A2_2 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.45447
+},
+{
+"type": 34,
+"class": 779,
+"group": "A1_1 x A1_2 x A2_1 x A2_1 x A2_2 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 1.53166
+},
+{
+"type": 34,
+"class": 1363,
+"group": "A1_1 x A1_1 x A1_2 x A1_2 x A2_1 x A2_2",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.52492
+},
+{
+"type": 34,
+"class": 3339,
+"group": "A1_1 x A1_1 x A1_2 x A1_2 x A2_1 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.9077
+},
+{
+"type": 34,
+"class": 1212,
+"group": "A1_1 x A1_2 x A2_2 x B/C2_1 x A4_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 1.59148
+},
+{
+"type": 35,
+"class": 1040,
+"group": "A1_1 x A1_1 x A1_2 x A1_2 x A2_1 x A2_2",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.57234
+},
+{
+"type": 35,
+"class": 1064,
+"group": "A1_1 x A1_1 x A1_2 x A2_1 x A2_2 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.84539
+},
+{
+"type": 35,
+"class": 1536,
+"group": "A1_1 x A1_2 x A2_1 x B/C2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 1.02678
+},
+{
+"type": 35,
+"class": 2208,
+"group": "A1_1 x A1_1 x A1_2 x A1_2 x A1_2 x A2_1 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.31603
+},
+{
+"type": 35,
+"class": 1257,
+"group": "A1_1 x A1_1 x A1_1 x A1_2 x A2_2 x A3_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.84456
+},
+{
+"type": 35,
+"class": 2242,
+"group": "A1_1 x A1_1 x A1_2 x A1_2 x A1_2 x A2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.84015
+},
+{
+"type": 35,
+"class": 2570,
+"group": "A1_1 x A1_1 x A1_1 x A1_2 x A1_2 x A3_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.59856
+},
+{
+"type": 35,
+"class": 1299,
+"group": "A1_1 x A1_1 x A2_1 x A2_2 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.25017
+},
+{
+"type": 35,
+"class": 900,
+"group": "A2_1 x A2_1 x B/C2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 0.84241
+},
+{
+"type": 36,
+"class": 416,
+"group": "A1_1 x A1_1 x A1_2 x A2_1 x A2_2 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.84528
+},
+{
+"type": 36,
+"class": 3456,
+"group": "A1_1 x A1_2 x A1_2 x A1_2 x A1_2 x A2_1 x A2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 0.93908
+},
+{
+"type": 36,
+"class": 3728,
+"group": "A1_1 x A1_2 x A1_2 x A1_2 x A1_2 x A2_1 x A2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.57985
+},
+{
+"type": 36,
+"class": 3728,
+"group": "A1_1 x A1_2 x A1_2 x A1_2 x A1_2 x A2_1 x A2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.90067
+},
+{
+"type": 36,
+"class": 3864,
+"group": "A1_1 x A2_1 x A2_1 x A2_2 x A2_2 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.83745
+},
+{
+"type": 36,
+"class": 4472,
+"group": "A1_1 x A1_1 x A1_1 x A1_2 x A2_2 x A3_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.84127
+},
+{
+"type": 36,
+"class": 5960,
+"group": "A1_1 x A1_1 x A1_1 x A1_2 x A1_2 x A3_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.50574
+},
+{
+"type": 36,
+"class": 6768,
+"group": "A1_1 x A1_1 x A2_2 x A5_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.01086
+},
+{
+"type": 36,
+"class": 2769,
+"group": "A1_1 x A1_1 x A2_1 x A2_2 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.57234
+},
+{
+"type": 36,
+"class": 2889,
+"group": "A1_1 x A1_1 x A1_2 x A2_1 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.87491
+},
+{
+"type": 36,
+"class": 5729,
+"group": "A1_1 x A1_1 x A2_1 x A2_1 x A2_2",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.86416
+},
+{
+"type": 36,
+"class": 5753,
+"group": "A1_1 x A1_1 x A1_1 x A2_2 x A3_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.19954
+},
+{
+"type": 36,
+"class": 530,
+"group": "A1_1 x A1_1 x A1_2 x A1_2 x A1_2 x A1_2 x A2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.90172
+},
+{
+"type": 36,
+"class": 538,
+"group": "A1_1 x A1_2 x A1_2 x A1_2 x A1_2 x A2_1 x A2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.91513
+},
+{
+"type": 36,
+"class": 2762,
+"group": "A1_1 x A1_1 x A1_2 x A1_2 x A2_1 x A2_2",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.57237
+},
+{
+"type": 36,
+"class": 3730,
+"group": "A1_1 x A1_2 x A1_2 x A1_2 x A1_2 x A4_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.89434
+},
+{
+"type": 36,
+"class": 3842,
+"group": "A2_1 x A2_1 x A2_1 x A2_2 x A2_2 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 2.42951
+},
+{
+"type": 36,
+"class": 5722,
+"group": "A1_1 x A2_1 x A2_1 x A2_1 x A2_2",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.91992
+},
+{
+"type": 36,
+"class": 6282,
+"group": "A1_1 x A1_1 x A1_2 x A1_2 x A1_2 x A2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.8377
+},
+{
+"type": 36,
+"class": 3483,
+"group": "A1_1 x A1_2 x A1_2 x A2_1 x A2_1 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 1.00157
+},
+{
+"type": 36,
+"class": 3483,
+"group": "A1_1 x A1_2 x A1_2 x A2_1 x A2_1 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.57187
+},
+{
+"type": 36,
+"class": 3733,
+"group": "A1_1 x A1_2 x A1_2 x B/C2_1 x A4_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 1.05374
+},
+{
+"type": 37,
+"class": 266,
+"group": "A2_1 x A2_1 x A2_1 x A2_2 x A2_2 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 2.42942
+},
+{
+"type": 37,
+"class": 292,
+"group": "A1_1 x A1_2 x A2_1 x A2_1 x A2_2 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.50905
+},
+{
+"type": 37,
+"class": 292,
+"group": "A1_1 x A1_2 x A2_1 x A2_1 x A2_2 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 1.53128
+},
+{
+"type": 37,
+"class": 357,
+"group": "A1_1 x A1_2 x A2_2 x B/C2_1 x A4_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 1.59207
+},
+{
+"type": 40,
+"class": 152,
+"group": "A2_1 x A2_1 x B/C2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 0.84213
+},
+{
+"type": 40,
+"class": 160,
+"group": "A1_1 x B/C2_1 x A3_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 0.9696
+},
+{
+"type": 40,
+"class": 737,
+"group": "A1_1 x A1_1 x A1_2 x A1_2 x A2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 1.08807
+},
+{
+"type": 40,
+"class": 162,
+"group": "B/C2_1 x A3_2 x A5_1",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 0.85336
+},
+{
+"type": 40,
+"class": 906,
+"group": "A1_1 x A1_2 x A1_2 x B/C2_1 x A3_1",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 0.84307
+},
+{
+"type": 40,
+"class": 595,
+"group": "A1_1 x A1_2 x A1_2 x A1_2 x A1_2 x A2_1 x A2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 0.94003
+},
+{
+"type": 40,
+"class": 683,
+"group": "A1_1 x A1_2 x A1_2 x A2_1 x A2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.83378
+},
+{
+"type": 40,
+"class": 747,
+"group": "A1_1 x A1_2 x A1_2 x A3_2 x A4_1",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 0.9644
+},
+{
+"type": 41,
+"class": 88,
+"group": "A2_1 x A2_1 x A3_2 x A4_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.06933
+},
+{
+"type": 41,
+"class": 144,
+"group": "A2_1 x A2_1 x B/C2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 1.34441
+},
+{
+"type": 41,
+"class": 152,
+"group": "A1_1 x A1_1 x A1_2 x A1_2 x A2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.05047
+},
+{
+"type": 41,
+"class": 304,
+"group": "A1_1 x A1_1 x A1_1 x A2_2 x A3_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 1.51272
+},
+{
+"type": 41,
+"class": 328,
+"group": "A1_1 x A1_2 x A2_1 x A2_1 x A2_2 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.60255
+},
+{
+"type": 41,
+"class": 456,
+"group": "A1_1 x A1_1 x A2_1 x A2_1 x A2_2",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.86444
+},
+{
+"type": 41,
+"class": 504,
+"group": "A2_1 x A2_2 x B/C3_1 x A4_1",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 1.87605
+},
+{
+"type": 41,
+"class": 608,
+"group": "A1_1 x A1_1 x A1_1 x A1_2 x A1_2 x A2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 0.81815
+},
+{
+"type": 41,
+"class": 608,
+"group": "A1_1 x A1_1 x A1_1 x A1_2 x A1_2 x A2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.84765
+},
+{
+"type": 41,
+"class": 672,
+"group": "A1_1 x A1_1 x A1_2 x A1_2 x A2_1 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.90591
+},
+{
+"type": 41,
+"class": 840,
+"group": "A1_1 x A1_2 x A1_2 x B/C2_1 x A4_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 1.05396
+},
+{
+"type": 41,
+"class": 848,
+"group": "A1_1 x A1_2 x A1_2 x A1_2 x A1_2 x A4_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.89468
+},
+{
+"type": 41,
+"class": 912,
+"group": "A1_1 x A1_2 x A1_2 x B/C2_1 x A4_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 1.06841
+},
+{
+"type": 41,
+"class": 89,
+"group": "A1_1 x A1_1 x A2_1 x A2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 2.33646
+},
+{
+"type": 41,
+"class": 337,
+"group": "A1_1 x A1_2 x A2_1 x A2_1 x A2_2 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 1.93468
+},
+{
+"type": 41,
+"class": 337,
+"group": "A1_1 x A1_2 x A2_1 x A2_1 x A2_2 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 1.53018
+},
+{
+"type": 41,
+"class": 833,
+"group": "A1_1 x A1_2 x A1_2 x A1_2 x A1_2 x A2_1 x A2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.91507
+},
+{
+"type": 41,
+"class": 849,
+"group": "A1_1 x A1_2 x A1_2 x A2_1 x A2_1 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.25992
+},
+{
+"type": 41,
+"class": 849,
+"group": "A1_1 x A1_2 x A1_2 x A2_1 x A2_1 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 1.00099
+},
+{
+"type": 41,
+"class": 322,
+"group": "A1_1 x A1_1 x A1_2 x A2_1 x A2_2 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.62364
+},
+{
+"type": 41,
+"class": 338,
+"group": "A1_1 x A1_2 x A2_2 x B/C2_1 x A4_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 1.59303
+},
+{
+"type": 41,
+"class": 506,
+"group": "A1_1 x A1_2 x A2_1 x A2_1 x A2_2 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 1.00211
+},
+{
+"type": 41,
+"class": 794,
+"group": "A1_1 x A1_2 x A1_2 x A2_1 x A2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.83382
+},
+{
+"type": 41,
+"class": 826,
+"group": "A1_1 x A1_1 x A1_2 x A1_2 x A1_2 x A1_2 x A2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.9016
+},
+{
+"type": 41,
+"class": 874,
+"group": "A1_1 x A1_2 x A1_2 x A3_2 x A4_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.75988
+},
+{
+"type": 41,
+"class": 155,
+"group": "A1_1 x A1_1 x A2_1 x B/C2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 1.85801
+},
+{
+"type": 41,
+"class": 307,
+"group": "A1_1 x A1_1 x A2_2 x A5_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.04231
+},
+{
+"type": 41,
+"class": 403,
+"group": "A1_1 x A1_1 x A1_1 x A1_2 x A2_1 x A2_2",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.85633
+},
+{
+"type": 41,
+"class": 507,
+"group": "A1_1 x A1_2 x A2_2 x B/C2_1 x A4_1",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 1.00823
+},
+{
+"type": 41,
+"class": 659,
+"group": "A1_1 x A1_1 x A1_1 x A1_2 x A3_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.57158
+},
+{
+"type": 41,
+"class": 875,
+"group": "A1_1 x B/C2_1 x A3_2 x A4_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.13602
+},
+{
+"type": 41,
+"class": 100,
+"group": "A1_1 x A2_1 x A2_1 x A2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 1.14506
+},
+{
+"type": 41,
+"class": 109,
+"group": "A1_1 x A1_1 x A2_1 x A2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 0.95202
+},
+{
+"type": 41,
+"class": 453,
+"group": "A1_1 x A2_1 x A2_1 x A2_1 x A2_2",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.9215
+},
+{
+"type": 41,
+"class": 837,
+"group": "A1_1 x A1_2 x A1_2 x A1_2 x A1_2 x A2_1 x A2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.90054
+},
+{
+"type": 41,
+"class": 837,
+"group": "A1_1 x A1_2 x A1_2 x A1_2 x A1_2 x A2_1 x A2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.58076
+},
+{
+"type": 41,
+"class": 310,
+"group": "A1_1 x A1_1 x A2_2 x A5_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.64069
+},
+{
+"type": 41,
+"class": 103,
+"group": "A1_1 x A1_1 x A1_1 x A2_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 0.89618
+},
+{
+"type": 42,
+"class": 152,
+"group": "A1_1 x A1_2 x A1_2 x A1_2 x A1_2 x A2_1 x A2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 1.1513
+},
+{
+"type": 42,
+"class": 560,
+"group": "A1_1 x A1_2 x A1_2 x B/C2_1 x A3_1",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 0.84328
+},
+{
+"type": 42,
+"class": 624,
+"group": "A1_1 x A1_1 x A1_1 x A1_2 x A3_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.57206
+},
+{
+"type": 42,
+"class": 513,
+"group": "A1_1 x A1_1 x A1_2 x A1_2 x A1_2 x A1_2 x A2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.90165
+},
+{
+"type": 42,
+"class": 450,
+"group": "A1_1 x A1_1 x A1_2 x A1_2 x A2_1 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.90181
+},
+{
+"type": 42,
+"class": 514,
+"group": "A1_1 x A1_2 x A1_2 x A1_2 x A1_2 x A2_1 x A2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.9153
+},
+{
+"type": 43,
+"class": 488,
+"group": "A1_1 x A1_1 x A1_2 x A1_2 x A1_2 x A2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.84029
+},
+{
+"type": 43,
+"class": 800,
+"group": "A1_1 x A1_2 x A1_2 x A2_1 x A2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.83361
+},
+{
+"type": 43,
+"class": 1504,
+"group": "A1_1 x A1_1 x A1_1 x A1_2 x A1_2 x A2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 0.82399
+},
+{
+"type": 43,
+"class": 1504,
+"group": "A1_1 x A1_1 x A1_1 x A1_2 x A1_2 x A2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.84765
+},
+{
+"type": 43,
+"class": 3280,
+"group": "A1_1 x A1_1 x A1_1 x A1_2 x A3_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.57162
+},
+{
+"type": 43,
+"class": 8184,
+"group": "A1_1 x A1_1 x A1_1 x A1_2 x A1_2 x A3_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.29672
+},
+{
+"type": 44,
+"class": 112,
+"group": "A1_1 x A1_2 x A2_1 x A2_1 x A2_2 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 1.00215
+},
+{
+"type": 44,
+"class": 98,
+"group": "A1_1 x B/C2_1 x A3_1 x A3_2",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 0.96942
+},
+{
+"type": 44,
+"class": 115,
+"group": "A1_1 x A1_2 x A2_2 x B/C2_1 x A4_1",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 1.00833
+},
+{
+"type": 44,
+"class": 100,
+"group": "B/C2_1 x A3_2 x A5_1",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 0.85327
+},
+{
+"type": 44,
+"class": 132,
+"group": "A1_1 x A1_2 x A1_2 x B/C2_1 x A4_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 1.06805
+},
+{
+"type": 44,
+"class": 110,
+"group": "A2_1 x A2_2 x B/C3_1 x A4_1",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 1.87599
+},
+{
+"type": 44,
+"class": 118,
+"group": "A1_1 x A1_1 x A2_2 x A5_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 2.64057
+},
+{
+"type": 45,
+"class": 3360,
+"group": "A1_1 x A1_1 x A1_2 x A2_1 x B/C2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.87479
+},
+{
+"type": 45,
+"class": 4560,
+"group": "A1_1 x A1_2 x A1_2 x B/C2_1 x A3_1",
+"levels": [
+1,
+2
+],
+"tying charges": 4,
+"least residual": 0.84268
+},
+{
+"type": 45,
+"class": 7080,
+"group": "A1_1 x A1_1 x A1_2 x A1_2 x A1_2 x A2_1",
+"levels": [
+1,
+2
+],
+"tying charges": 2,
+"least residual": 0.84012
+}
+],
+"engine": [
+"23 176 A2_1 x A2_1 x A2_2 x A2_2 x B/C3_1",
+"engine minus index by sector {'U': 0, 'T1': 0, 'T2': 0, 'T3': 0} tachyons 0 vectors {'0': {'charged': 42, 'neutral': 14, 'charges with several': 0}} charged roots of the index 42 74 s",
+"26 600 A1_1 x A1_1 x A1_2 x A2_1 x B/C2_1 x A3_2",
+"N 1 Green-Schwarz (True, Fraction(12, 1))",
+"engine minus index by sector {'U': 0, 'T1': 0, 'T2': 0, 'T3': 0} tachyons 0 vectors {'0': {'charged': 50, 'neutral': 22, 'charges with several': 18}} charged roots of the index 32 35 s",
+"3 63 A1_1 x A1_1 x A2_2 x D5_2",
+"engine minus index by sector {'U': 0, 'T1': 0, 'T2': 0, 'T3': 0} tachyons 0 vectors {'0': {'charged': 50, 'neutral': 14, 'charges with several': 0}} charged roots of the index 50 51 s",
+"5 161 A1_2 x A2_1 x A2_2 x B/C2_1 x D6_2",
+"engine minus index by sector {'U': 0, 'T1': 0, 'T2': 0, 'T3': 0} tachyons 0 vectors {'0': {'charged': 82, 'neutral': 14, 'charges with several': 0}} charged roots of the index 82 67 s",
+"31 105 A1_1 x A2_2 x A3_1 x A3_2",
+"N 1 Green-Schwarz (True, Fraction(12, 1))",
+"engine minus index by sector {'U': 0, 'T1': 0, 'T2': 0, 'T3': 0} tachyons 0 vectors {'0': {'charged': 50, 'neutral': 22, 'charges with several': 18}} charged roots of the index 32 42 s",
+"30 40 D4_1 x A5_2",
+"N 1 Green-Schwarz (True, Fraction(12, 1))",
+"engine minus index by sector {'U': 0, 'T1': 0, 'T2': 0, 'T3': 0} tachyons 0 vectors {'0': {'charged': 84, 'neutral': 22, 'charges with several': 30}} charged roots of the index 54 38 s"
+]
+}

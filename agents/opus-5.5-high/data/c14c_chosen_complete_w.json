@@ -1,0 +1,94 @@
+{
+ "W of the old and of the complete table, draw 1, degree <= 10": {
+  "same monomials": true,
+  "largest difference of coefficients": 2.2012560381616195
+ },
+ "quasi-homogeneous (exact ranks): monomials with a coefficient (zeros and non-invariant ones out)": {
+  "4": {
+   "monomials": 22,
+   "rank": 14,
+   "rank with the column of ones": 14,
+   "weights exist": true
+  },
+  "5": {
+   "monomials": 44,
+   "rank": 22,
+   "rank with the column of ones": 22,
+   "weights exist": true
+  },
+  "6": {
+   "monomials": 54,
+   "rank": 24,
+   "rank with the column of ones": 24,
+   "weights exist": true
+  },
+  "7": {
+   "monomials": 68,
+   "rank": 29,
+   "rank with the column of ones": 29,
+   "weights exist": true
+  },
+  "8": {
+   "monomials": 202,
+   "rank": 30,
+   "rank with the column of ones": 30,
+   "weights exist": true
+  },
+  "9": {
+   "monomials": 419,
+   "rank": 31,
+   "rank with the column of ones": 31,
+   "weights exist": true
+  },
+  "10": {
+   "monomials": 1645,
+   "rank": 31,
+   "rank with the column of ones": 32,
+   "weights exist": false
+  }
+ },
+ "quasi-homogeneous (exact ranks): all monomials allowed by G, S, H, P, N": {
+  "4": {
+   "monomials": 22,
+   "rank": 14,
+   "rank with the column of ones": 14,
+   "weights exist": true
+  },
+  "5": {
+   "monomials": 44,
+   "rank": 22,
+   "rank with the column of ones": 22,
+   "weights exist": true
+  },
+  "6": {
+   "monomials": 84,
+   "rank": 25,
+   "rank with the column of ones": 25,
+   "weights exist": true
+  },
+  "7": {
+   "monomials": 165,
+   "rank": 29,
+   "rank with the column of ones": 29,
+   "weights exist": true
+  },
+  "8": {
+   "monomials": 299,
+   "rank": 30,
+   "rank with the column of ones": 30,
+   "weights exist": true
+  },
+  "9": {
+   "monomials": 576,
+   "rank": 31,
+   "rank with the column of ones": 31,
+   "weights exist": true
+  },
+  "10": {
+   "monomials": 1827,
+   "rank": 31,
+   "rank with the column of ones": 32,
+   "weights exist": false
+  }
+ }
+}

@@ -1,0 +1,555 @@
+{
+ "point": "seed 1 start 1 | joint descent",
+ "fields on": [
+  "(0, 2)",
+  "(2, 0)",
+  "(3, 0)",
+  "(4, 1)",
+  "(9, 0)",
+  "(27, 2)",
+  "(31, 1)",
+  "(33, 1)",
+  "(35, 1)",
+  "(48, 0)",
+  "(54, 0)",
+  "(56, 0)",
+  "(57, 0)",
+  "(59, 2)",
+  "(60, 0)",
+  "(61, 1)",
+  "(64, 0)",
+  "(65, 0)",
+  "(67, 1)",
+  "(69, 0)",
+  "(70, 1)",
+  "(72, 0)",
+  "(73, 0)",
+  "(76, 2)",
+  "(79, 0)",
+  "(80, 0)",
+  "(87, 1)",
+  "(90, 0)",
+  "(91, 0)",
+  "(92, 1)",
+  "(94, 0)",
+  "(111, 0)",
+  "(112, 0)",
+  "(113, 0)",
+  "(120, 0)",
+  "(121, 1)",
+  "(123, 0)",
+  "(131, 0)"
+ ],
+ "fields off": [
+  "(0, 0)",
+  "(0, 5)",
+  "(1, 0)",
+  "(4, 2)",
+  "(10, 1)",
+  "(20, 0)",
+  "(23, 1)",
+  "(23, 2)",
+  "(23, 4)",
+  "(28, 1)",
+  "(31, 2)",
+  "(52, 0)",
+  "(58, 0)",
+  "(62, 0)",
+  "(92, 2)",
+  "(101, 0)",
+  "(101, 1)",
+  "(104, 1)",
+  "(110, 0)",
+  "(115, 1)",
+  "(115, 2)",
+  "(116, 0)",
+  "(121, 0)",
+  "(124, 0)"
+ ],
+ "degree 7": {
+  "monomials": 197,
+  "monomials with every field on": 0,
+  "single-term equations": []
+ },
+ "degree 8": {
+  "monomials": 466,
+  "monomials with every field on": 2,
+  "single-term equations": [
+   {
+    "field": "(3, 0)",
+    "field is on": true,
+    "degree of the term": 8,
+    "term": "(3, 0) (35, 1) (48, 0) (61, 1) (64, 0) (111, 0) (113, 0) (123, 0)"
+   },
+   {
+    "field": "(57, 0)",
+    "field is on": true,
+    "degree of the term": 8,
+    "term": "(35, 1)^2 (48, 0)^2 (57, 0)^2 (73, 0)^2"
+   },
+   {
+    "field": "(61, 1)",
+    "field is on": true,
+    "degree of the term": 8,
+    "term": "(3, 0) (35, 1) (48, 0) (61, 1) (64, 0) (111, 0) (113, 0) (123, 0)"
+   },
+   {
+    "field": "(64, 0)",
+    "field is on": true,
+    "degree of the term": 8,
+    "term": "(3, 0) (35, 1) (48, 0) (61, 1) (64, 0) (111, 0) (113, 0) (123, 0)"
+   },
+   {
+    "field": "(73, 0)",
+    "field is on": true,
+    "degree of the term": 8,
+    "term": "(35, 1)^2 (48, 0)^2 (57, 0)^2 (73, 0)^2"
+   },
+   {
+    "field": "(111, 0)",
+    "field is on": true,
+    "degree of the term": 8,
+    "term": "(3, 0) (35, 1) (48, 0) (61, 1) (64, 0) (111, 0) (113, 0) (123, 0)"
+   },
+   {
+    "field": "(113, 0)",
+    "field is on": true,
+    "degree of the term": 8,
+    "term": "(3, 0) (35, 1) (48, 0) (61, 1) (64, 0) (111, 0) (113, 0) (123, 0)"
+   },
+   {
+    "field": "(123, 0)",
+    "field is on": true,
+    "degree of the term": 8,
+    "term": "(3, 0) (35, 1) (48, 0) (61, 1) (64, 0) (111, 0) (113, 0) (123, 0)"
+   },
+   {
+    "field": "(4, 2)",
+    "field is on": false,
+    "degree of the term": 8,
+    "term": "(2, 0) (4, 2) (31, 1) (33, 1) (54, 0) (69, 0) (80, 0) (91, 0)"
+   },
+   {
+    "field": "(23, 4)",
+    "field is on": false,
+    "degree of the term": 8,
+    "term": "(4, 1) (23, 4) (48, 0) (54, 0) (56, 0) (69, 0) (70, 1) (131, 0)"
+   },
+   {
+    "field": "(92, 2)",
+    "field is on": false,
+    "degree of the term": 8,
+    "term": "(31, 1) (35, 1) (48, 0) (57, 0) (69, 0) (73, 0) (92, 2) (131, 0)"
+   },
+   {
+    "field": "(115, 2)",
+    "field is on": false,
+    "degree of the term": 8,
+    "term": "(4, 1) (48, 0) (54, 0) (56, 0) (69, 0) (91, 0) (115, 2) (131, 0)"
+   }
+  ],
+  "smallest number of fields changed (exact, by iterative deepening)": 3,
+  "number of smallest sets": 20,
+  "smallest sets": [
+   {
+    "off": [
+     "(2, 0)",
+     "(48, 0)"
+    ],
+    "on": [
+     "(28, 1)"
+    ],
+    "fields on": 37,
+    "F equations with a term": 14,
+    "directions (fields on minus 16 generators)": 21,
+    "U(1) rank": 14,
+    "D-flat point with every |v| below 0.6": true
+   },
+   {
+    "off": [
+     "(2, 0)",
+     "(48, 0)",
+     "(113, 0)"
+    ],
+    "on": [],
+    "fields on": 35,
+    "F equations with a term": 12,
+    "directions (fields on minus 16 generators)": 19,
+    "U(1) rank": 14,
+    "D-flat point with every |v| below 0.6": true
+   },
+   {
+    "off": [
+     "(2, 0)",
+     "(48, 0)"
+    ],
+    "on": [
+     "(115, 1)"
+    ],
+    "fields on": 37,
+    "F equations with a term": 22,
+    "directions (fields on minus 16 generators)": 21,
+    "U(1) rank": 14,
+    "D-flat point with every |v| below 0.6": true
+   },
+   {
+    "off": [
+     "(2, 0)",
+     "(48, 0)"
+    ],
+    "on": [
+     "(115, 2)"
+    ],
+    "fields on": 37,
+    "F equations with a term": 15,
+    "directions (fields on minus 16 generators)": 21,
+    "U(1) rank": 14,
+    "D-flat point with every |v| below 0.6": true
+   },
+   {
+    "off": [
+     "(3, 0)",
+     "(48, 0)",
+     "(69, 0)"
+    ],
+    "on": [],
+    "fields on": 35,
+    "F equations with a term": 11,
+    "directions (fields on minus 16 generators)": 19,
+    "U(1) rank": 14,
+    "D-flat point with every |v| below 0.6": false
+   },
+   {
+    "off": [],
+    "on": [
+     "(23, 1)",
+     "(58, 0)",
+     "(62, 0)"
+    ],
+    "fields on": 41,
+    "F equations with a term": 58,
+    "directions (fields on minus 16 generators)": 25,
+    "U(1) rank": 14,
+    "D-flat point with every |v| below 0.6": true
+   },
+   {
+    "off": [
+     "(33, 1)",
+     "(48, 0)"
+    ],
+    "on": [
+     "(28, 1)"
+    ],
+    "fields on": 37,
+    "F equations with a term": 14,
+    "directions (fields on minus 16 generators)": 21,
+    "U(1) rank": 14,
+    "D-flat point with every |v| below 0.6": true
+   },
+   {
+    "off": [
+     "(33, 1)",
+     "(35, 1)",
+     "(48, 0)"
+    ],
+    "on": [],
+    "fields on": 35,
+    "F equations with a term": 10,
+    "directions (fields on minus 16 generators)": 19,
+    "U(1) rank": 14,
+    "D-flat point with every |v| below 0.6": false
+   },
+   {
+    "off": [
+     "(33, 1)",
+     "(48, 0)",
+     "(64, 0)"
+    ],
+    "on": [],
+    "fields on": 35,
+    "F equations with a term": 12,
+    "directions (fields on minus 16 generators)": 19,
+    "U(1) rank": 14,
+    "D-flat point with every |v| below 0.6": true
+   },
+   {
+    "off": [
+     "(33, 1)",
+     "(48, 0)",
+     "(113, 0)"
+    ],
+    "on": [],
+    "fields on": 35,
+    "F equations with a term": 12,
+    "directions (fields on minus 16 generators)": 19,
+    "U(1) rank": 14,
+    "D-flat point with every |v| below 0.6": true
+   },
+   {
+    "off": [
+     "(35, 1)",
+     "(48, 0)",
+     "(69, 0)"
+    ],
+    "on": [],
+    "fields on": 35,
+    "F equations with a term": 11,
+    "directions (fields on minus 16 generators)": 19,
+    "U(1) rank": 14,
+    "D-flat point with every |v| below 0.6": false
+   },
+   {
+    "off": [
+     "(35, 1)",
+     "(64, 0)",
+     "(69, 0)"
+    ],
+    "on": [],
+    "fields on": 35,
+    "F equations with a term": 11,
+    "directions (fields on minus 16 generators)": 19,
+    "U(1) rank": 14,
+    "D-flat point with every |v| below 0.6": false
+   },
+   {
+    "off": [
+     "(35, 1)",
+     "(69, 0)",
+     "(113, 0)"
+    ],
+    "on": [],
+    "fields on": 35,
+    "F equations with a term": 11,
+    "directions (fields on minus 16 generators)": 19,
+    "U(1) rank": 14,
+    "D-flat point with every |v| below 0.6": false
+   },
+   {
+    "off": [
+     "(48, 0)",
+     "(54, 0)",
+     "(61, 1)"
+    ],
+    "on": [],
+    "fields on": 35,
+    "F equations with a term": 13,
+    "directions (fields on minus 16 generators)": 19,
+    "U(1) rank": 14,
+    "D-flat point with every |v| below 0.6": true
+   },
+   {
+    "off": [
+     "(48, 0)",
+     "(54, 0)",
+     "(64, 0)"
+    ],
+    "on": [],
+    "fields on": 35,
+    "F equations with a term": 13,
+    "directions (fields on minus 16 generators)": 19,
+    "U(1) rank": 14,
+    "D-flat point with every |v| below 0.6": true
+   },
+   {
+    "off": [
+     "(48, 0)",
+     "(54, 0)",
+     "(113, 0)"
+    ],
+    "on": [],
+    "fields on": 35,
+    "F equations with a term": 13,
+    "directions (fields on minus 16 generators)": 19,
+    "U(1) rank": 14,
+    "D-flat point with every |v| below 0.6": true
+   },
+   {
+    "off": [
+     "(48, 0)",
+     "(54, 0)"
+    ],
+    "on": [
+     "(115, 1)"
+    ],
+    "fields on": 37,
+    "F equations with a term": 23,
+    "directions (fields on minus 16 generators)": 21,
+    "U(1) rank": 14,
+    "D-flat point with every |v| below 0.6": true
+   },
+   {
+    "off": [
+     "(48, 0)",
+     "(64, 0)",
+     "(69, 0)"
+    ],
+    "on": [],
+    "fields on": 35,
+    "F equations with a term": 12,
+    "directions (fields on minus 16 generators)": 19,
+    "U(1) rank": 14,
+    "D-flat point with every |v| below 0.6": false
+   },
+   {
+    "off": [
+     "(48, 0)",
+     "(69, 0)",
+     "(113, 0)"
+    ],
+    "on": [],
+    "fields on": 35,
+    "F equations with a term": 12,
+    "directions (fields on minus 16 generators)": 19,
+    "U(1) rank": 14,
+    "D-flat point with every |v| below 0.6": false
+   },
+   {
+    "off": [
+     "(48, 0)",
+     "(69, 0)"
+    ],
+    "on": [
+     "(115, 1)"
+    ],
+    "fields on": 37,
+    "F equations with a term": 22,
+    "directions (fields on minus 16 generators)": 21,
+    "U(1) rank": 14,
+    "D-flat point with every |v| below 0.6": false
+   }
+  ]
+ },
+ "degree 9": {
+  "monomials": 1074,
+  "monomials with every field on": 16,
+  "single-term equations": [
+   {
+    "field": "(60, 0)",
+    "field is on": true,
+    "degree of the term": 9,
+    "term": "(2, 0) (3, 0) (33, 1) (35, 1) (60, 0) (61, 1) (94, 0) (111, 0) (112, 0)"
+   },
+   {
+    "field": "(64, 0)",
+    "field is on": true,
+    "degree of the term": 8,
+    "term": "(3, 0) (35, 1) (48, 0) (61, 1) (64, 0) (111, 0) (113, 0) (123, 0)"
+   },
+   {
+    "field": "(87, 1)",
+    "field is on": true,
+    "degree of the term": 9,
+    "term": "(3, 0) (35, 1) (48, 0) (56, 0) (59, 2) (69, 0) (80, 0) (87, 1) (111, 0)"
+   },
+   {
+    "field": "(4, 2)",
+    "field is on": false,
+    "degree of the term": 8,
+    "term": "(2, 0) (4, 2) (31, 1) (33, 1) (54, 0) (69, 0) (80, 0) (91, 0)"
+   }
+  ],
+  "smallest number of fields changed (exact, by iterative deepening)": 2,
+  "number of smallest sets": 4,
+  "smallest sets": [
+   {
+    "off": [],
+    "on": [
+     "(10, 1)",
+     "(124, 0)"
+    ],
+    "fields on": 40,
+    "F equations with a term": 54,
+    "directions (fields on minus 16 generators)": 24,
+    "U(1) rank": 14,
+    "D-flat point with every |v| below 0.6": true
+   },
+   {
+    "off": [],
+    "on": [
+     "(23, 1)",
+     "(62, 0)"
+    ],
+    "fields on": 40,
+    "F equations with a term": 59,
+    "directions (fields on minus 16 generators)": 24,
+    "U(1) rank": 14,
+    "D-flat point with every |v| below 0.6": true
+   },
+   {
+    "off": [
+     "(33, 1)",
+     "(48, 0)"
+    ],
+    "on": [],
+    "fields on": 36,
+    "F equations with a term": 15,
+    "directions (fields on minus 16 generators)": 20,
+    "U(1) rank": 14,
+    "D-flat point with every |v| below 0.6": true
+   },
+   {
+    "off": [
+     "(35, 1)",
+     "(69, 0)"
+    ],
+    "on": [],
+    "fields on": 36,
+    "F equations with a term": 12,
+    "directions (fields on minus 16 generators)": 20,
+    "U(1) rank": 14,
+    "D-flat point with every |v| below 0.6": false
+   }
+  ]
+ },
+ "degree 10": {
+  "monomials": 3854,
+  "monomials with every field on": 31,
+  "single-term equations": [
+   {
+    "field": "(64, 0)",
+    "field is on": true,
+    "degree of the term": 8,
+    "term": "(3, 0) (35, 1) (48, 0) (61, 1) (64, 0) (111, 0) (113, 0) (123, 0)"
+   },
+   {
+    "field": "(65, 0)",
+    "field is on": true,
+    "degree of the term": 10,
+    "term": "(2, 0) (3, 0) (31, 1) (33, 1) (35, 1) (56, 0) (65, 0) (94, 0) (111, 0) (121, 1)"
+   },
+   {
+    "field": "(87, 1)",
+    "field is on": true,
+    "degree of the term": 9,
+    "term": "(3, 0) (35, 1) (48, 0) (56, 0) (59, 2) (69, 0) (80, 0) (87, 1) (111, 0)"
+   },
+   {
+    "field": "(120, 0)",
+    "field is on": true,
+    "degree of the term": 10,
+    "term": "(0, 2) (3, 0) (31, 1) (35, 1)^2 (59, 2) (69, 0) (79, 0) (112, 0) (120, 0)"
+   },
+   {
+    "field": "(4, 2)",
+    "field is on": false,
+    "degree of the term": 8,
+    "term": "(2, 0) (4, 2) (31, 1) (33, 1) (54, 0) (69, 0) (80, 0) (91, 0)"
+   }
+  ],
+  "smallest number of fields changed (exact, by iterative deepening)": 1,
+  "number of smallest sets": 1,
+  "smallest sets": [
+   {
+    "off": [],
+    "on": [
+     "(62, 0)"
+    ],
+    "fields on": 39,
+    "F equations with a term": 59,
+    "directions (fields on minus 16 generators)": 23,
+    "U(1) rank": 14,
+    "D-flat point with every |v| below 0.6": true
+   }
+  ]
+ }
+}

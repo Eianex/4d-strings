@@ -1,0 +1,137 @@
+== golay 21 susy
+{"lattice": "golay", "levels": [2, 1], "lift": "susy", "h3": [0, 0, 1, 2, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0], "h2": [0, 1, 0, 1, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0], "net Q u d L e": [3, 3, 3, 3, 3], "F": [0, 0, 0, -1, 0, -1, 0, 0, 1, 0, 1, 0, 0, 0], "coroot a": [-1, 2, 1, -1, 1, -1, 1, 0, 1, 1, 2, 0, 0, 0], "coroot b": [1, -2, -1, 1, -1, 1, -1, 0, -1, -2, -1, 0, 0, 0], "coroot w": [0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0], "tachyons of the nosusy lift": 2}
+vectors 26 colour factor (6, 2, 0) weak factor (2, 1, 0)
+engine: Weyl 346 charged 329 | charges that differ: 0
+engine: N = 1 tachyons 0 Green-Schwarz (exact) (True, None)
+(l1, l2, lw, 6Y): (number, conjugates), left-handed, gauginos included
+   (1, 1, 0, 0) (4, 0) net 4
+   (1, 0, 1, -1) (3, 0) net 3
+   (1, 0, 0, 2) (9, 12) net -3
+   (1, 0, 0, -4) (5, 8) net -3
+   (0, 0, 2, 0) (1, 0) net 1
+   (0, 0, 1, 3) (6, 3) net 3
+   (0, 0, 0, -6) (12, 9) net 3
+vectors with Standard Model charge [((0, 0, 0, 1), 3), ((0, 0, 0, -1), 3), ((0, 0, 2, 1), 1), ((-1, 2, 0, 0), 1), ((1, 1, 0, 1), 1), ((-2, 1, 0, -1), 1), ((2, -1, 0, 1), 1), ((-1, -1, 0, -1), 1), ((1, -2, 0, 0), 1), ((0, 0, -2, -1), 1)]
+== 1010 12 susy
+{"lattice": "1010", "levels": [1, 2], "lift": "susy", "h3": [2, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0], "h2": [0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1], "net Q u d L e": [3, 3, 3, 3, 3], "F": [0, -1, 0, 0, 0, -1, -1, 0, 0, 0, -1, 0, 0, 0], "coroot a": [0, 0, 0, -1, 0, -1, 0, -1, 0, 0, 0, 0, 0, 0], "coroot b": [0, 0, 0, 0, 0, 0, -1, 1, 0, 0, 0, 0, 0, 0], "coroot w": [0, -1, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "tachyons of the nosusy lift": 0}
+vectors 24 colour factor (6, 2, 0) weak factor (2, 1, 0)
+engine: Weyl 354 charged 337 | charges that differ: 0
+engine: N = 1 tachyons 0 Green-Schwarz (exact) (True, Fraction(12, 1))
+(l1, l2, lw, 6Y): (number, conjugates), left-handed, gauginos included
+   (1, 1, 0, 0) (1, 0) net 1
+   (1, 0, 1, -1) (3, 0) net 3
+   (1, 0, 0, 2) (3, 6) net -3
+   (0, 1, 0, 4) (3, 0) net 3
+   (0, 0, 2, 0) (4, 0) net 4
+   (0, 0, 1, 3) (20, 17) net 3
+   (0, 0, 0, -6) (23, 20) net 3
+vectors with Standard Model charge [((0, 0, 0, -1), 3), ((0, 0, 0, 1), 3), ((0, 0, 2, 1), 1), ((1, 1, 0, 1), 1), ((2, -1, 0, 1), 1), ((-1, 2, 0, 0), 1), ((1, -2, 0, 0), 1), ((-2, 1, 0, -1), 1), ((-1, -1, 0, -1), 1), ((0, 0, -2, -1), 1)]
+== 1010 21 nosusy
+{"lattice": "1010", "levels": [2, 1], "lift": "nosusy", "h3": [0, 2, 1, 0, 1, 2, 1, 0, 1, 0, 0, 0, 0, 0], "h2": [0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 1, 0, 0, 0], "net Q u d L e": [3, 3, 3, 3, 3], "F": [0, 1, -1, -1, -2, 0, -1, -1, 0, 0, 0, 0, 1, -1], "coroot a": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, 0, -1], "coroot b": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1], "coroot w": [0, 0, 0, 1, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0], "tachyons of the nosusy lift": 0}
+vectors 26 colour factor (6, 2, 0) weak factor (2, 1, 0)
+engine: Weyl 340 charged 329 | charges that differ: 0
+engine: N = 0 tachyons 0 Green-Schwarz (exact) (True, Fraction(12, 1))
+(l1, l2, lw, 6Y): (number, conjugates), left-handed, gauginos included
+   (1, 1, 0, 0) (1, 0) net 1
+   (1, 0, 1, -1) (3, 0) net 3
+   (0, 1, 0, 4) (3, 0) net 3
+   (0, 1, 0, -2) (13, 10) net 3
+   (0, 0, 1, -3) (8, 11) net -3
+   (0, 0, 0, -6) (15, 12) net 3
+vectors with Standard Model charge [((0, 0, -2, -1), 1), ((2, -1, 0, 1), 1), ((1, 1, 0, 1), 1), ((1, -2, 0, 0), 1), ((-1, 2, 0, 0), 1), ((-1, -1, 0, -1), 1), ((-2, 1, 0, -1), 1), ((0, 0, 2, 1), 1)]
+== 1011 12 nosusy
+{"lattice": "1011", "levels": [1, 2], "lift": "nosusy", "h3": [0, 2, 0, 1, 1, 0, 0, 0, 2, 1, 0, 0, 0, 0], "h2": [0, 0, 0, 1, 0, 1, 0, 0, 0, 1, 1, 0, 0, 1], "net Q u d L e": [3, 3, 3, 3, 3], "F": [0, 0, 0, 1, 0, 0, -1, 2, 0, 1, 1, -1, 0, 0], "coroot a": [0, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0, 0, 0], "coroot b": [0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0], "coroot w": [-1, -1, 1, 0, 1, 0, 0, 0, 1, 1, 0, 0, 0, 0], "tachyons of the nosusy lift": 0}
+vectors 24 colour factor (6, 2, 0) weak factor (2, 1, 0)
+engine: Weyl 348 charged 337 | charges that differ: 0
+engine: N = 0 tachyons 0 Green-Schwarz (exact) (True, Fraction(12, 1))
+(l1, l2, lw, 6Y): (number, conjugates), left-handed, gauginos included
+   (1, 0, 1, -1) (3, 0) net 3
+   (0, 1, 0, 4) (3, 0) net 3
+   (0, 1, 0, -2) (7, 4) net 3
+   (0, 0, 2, 0) (5, 0) net 5
+   (0, 0, 1, 3) (24, 21) net 3
+   (0, 0, 0, -6) (21, 18) net 3
+vectors with Standard Model charge [((0, 0, 0, -1), 2), ((0, 0, 0, 1), 2), ((1, -2, 0, 0), 1), ((-1, -1, 0, -1), 1), ((2, -1, 0, 1), 1), ((0, 0, -2, -1), 1), ((0, 0, 2, 1), 1), ((-2, 1, 0, -1), 1), ((1, 1, 0, 1), 1), ((-1, 2, 0, 0), 1)]
+== golay 21 nosusy
+{"lattice": "golay", "levels": [2, 1], "lift": "nosusy", "h3": [0, 0, 2, 1, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0], "h2": [0, 1, 0, 1, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0], "net Q u d L e": [3, 3, 3, 3, 3], "F": [0, -2, 0, 0, -1, 0, -1, 0, 0, 0, -1, 0, 0, -1], "coroot a": [-2, -2, 1, -1, -2, -1, -1, 0, -1, 0, 0, 0, 1, -2], "coroot b": [2, 2, -1, 1, 2, 1, 1, 0, 1, 0, 0, 0, -2, 1], "coroot w": [0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0], "tachyons of the nosusy lift": 0}
+vectors 26 colour factor (6, 2, 0) weak factor (2, 1, 0)
+engine: Weyl 372 charged 361 | charges that differ: 0
+engine: N = 0 tachyons 0 Green-Schwarz (exact) (True, Fraction(12, 1))
+(l1, l2, lw, 6Y): (number, conjugates), left-handed, gauginos included
+   (1, 1, 0, 0) (1, 0) net 1
+   (1, 0, 0, 2) (16, 13) net 3
+   (1, 0, 0, -4) (6, 3) net 3
+   (0, 1, 1, 1) (3, 0) net 3
+   (0, 0, 1, -3) (12, 9) net 3
+   (0, 0, 0, 6) (17, 14) net 3
+vectors with Standard Model charge [((0, 0, 0, 1), 3), ((0, 0, 0, -1), 3), ((0, 0, 2, 1), 1), ((1, 1, 0, 1), 1), ((-1, 2, 0, 0), 1), ((2, -1, 0, 1), 1), ((-2, 1, 0, -1), 1), ((1, -2, 0, 0), 1), ((-1, -1, 0, -1), 1), ((0, 0, -2, -1), 1)]
+== 0110 11 susy
+{"lattice": "0110", "levels": [1, 1], "lift": "susy", "h3": [0, 2, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0], "h2": [0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 1, 1], "net Q u d L e": [3, 3, 3, 3, 3], "F": [-1, 0, 0, 0, 0, 0, -1, 0, 0, -1, -1, 0, 0, 0], "coroot a": [0, 0, 0, 0, 1, 1, 0, 0, 0, -1, 0, 0, 0, 0], "coroot b": [0, 0, 0, 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 0], "coroot w": [0, 0, 0, 0, -1, -1, -1, 1, 1, 0, 0, 0, 0, 0], "tachyons of the nosusy lift": 8}
+vectors 14 colour factor (6, 2, 0) weak factor (2, 1, 0)
+engine: Weyl 342 charged 320 | charges that differ: 0
+engine: N = 1 tachyons 0 Green-Schwarz (exact) (True, Fraction(12, 1))
+(l1, l2, lw, 6Y): (number, conjugates), left-handed, gauginos included
+   (1, 1, 0, 0) (1, 0) net 1
+   (1, 0, 1, -1) (3, 0) net 3
+   (0, 1, 0, 4) (3, 0) net 3
+   (0, 1, 0, -2) (4, 1) net 3
+   (0, 0, 2, 0) (1, 0) net 1
+   (0, 0, 1, 3) (10, 7) net 3
+   (0, 0, 0, 6) (31, 34) net -3
+vectors with Standard Model charge [((0, 0, 0, 1), 1), ((-1, -1, 0, -1), 1), ((1, -2, 0, 0), 1), ((-2, 1, 0, -1), 1), ((0, 0, 2, 1), 1), ((0, 0, -2, -1), 1), ((2, -1, 0, 1), 1), ((-1, 2, 0, 0), 1), ((1, 1, 0, 1), 1), ((0, 0, 0, -1), 1)]
+== 0110 22 nosusy net 6
+{"lattice": "0110", "lift": "nosusy", "h3": [0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0], "h2": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "net Q u d L e": [6, 6, 6, 6, 6], "F": [-1, 1, 1, 0, 1, 1, 1, -1, -1, 0, -1, 0, 0, 1], "levels": [2, 2], "coroot a": [-1, 1, -1, -1, 0, 1, 1, -1, -1, 0, -1, 1, -1, 2], "coroot b": [0, 0, 2, 0, 1, 0, -1, 0, 1, 0, 0, -1, 2, -1], "coroot w": [-1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "tachyons of the nosusy lift": 4}
+vectors 32 colour factor (6, 2, 0) weak factor (2, 1, 0)
+engine: Weyl 352 charged 304 | charges that differ: 0
+engine: N = 0 tachyons 8 Green-Schwarz (exact) (True, Fraction(12, 1))
+(l1, l2, lw, 6Y): (number, conjugates), left-handed, gauginos included
+   (1, 1, 0, 0) (6, 0) net 6
+   (1, 0, 1, -1) (6, 0) net 6
+   (0, 1, 0, 4) (8, 2) net 6
+   (0, 1, 0, -2) (6, 0) net 6
+   (0, 0, 2, 0) (8, 0) net 8
+   (0, 0, 1, 3) (14, 8) net 6
+   (0, 0, 0, 6) (12, 18) net -6
+vectors with Standard Model charge [((0, 0, 0, 1), 2), ((0, 0, 0, -1), 2), ((0, 0, 2, 1), 1), ((-1, -1, 0, -1), 1), ((1, -2, 0, 0), 1), ((-2, 1, 0, -1), 1), ((2, -1, 0, 1), 1), ((-1, 2, 0, 0), 1), ((1, 1, 0, 1), 1), ((0, 0, -2, -1), 1)]
+== 0110 22 nosusy net 2
+{"lattice": "0110", "lift": "nosusy", "h3": [0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0], "h2": [0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0], "net Q u d L e": [2, 2, 2, 2, 2], "F": [-1, 0, -1, 0, 1, 1, 1, -1, -1, -1, 0, 0, -1, 1], "levels": [2, 2], "coroot a": [-1, 1, -1, -1, 0, 1, 1, -1, -1, 0, -1, 1, -1, 2], "coroot b": [1, -1, -1, 1, -1, -1, 0, 1, 0, 0, 1, 0, -1, -1], "coroot w": [-1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "tachyons of the nosusy lift": 4}
+vectors 18 colour factor (6, 2, 0) weak factor (2, 1, 0)
+engine: Weyl 346 charged 330 | charges that differ: 0
+engine: N = 0 tachyons 8 Green-Schwarz (exact) (True, Fraction(12, 1))
+(l1, l2, lw, 6Y): (number, conjugates), left-handed, gauginos included
+   (1, 1, 0, 0) (2, 0) net 2
+   (1, 0, 0, 2) (12, 10) net 2
+   (1, 0, 0, -4) (2, 0) net 2
+   (0, 1, 1, 1) (2, 0) net 2
+   (0, 0, 2, 0) (6, 0) net 6
+   (0, 0, 1, 3) (12, 14) net -2
+   (0, 0, 0, 6) (16, 14) net 2
+vectors with Standard Model charge [((0, 0, 0, 1), 3), ((0, 0, 0, -1), 3), ((0, 0, 2, 1), 1), ((-1, 2, 0, 0), 1), ((1, 1, 0, 1), 1), ((-2, 1, 0, -1), 1), ((2, -1, 0, 1), 1), ((-1, -1, 0, -1), 1), ((1, -2, 0, 0), 1), ((0, 0, -2, -1), 1)]
+== 0110 22 susy net 2
+{"lattice": "0110", "lift": "susy", "h3": [0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0], "h2": [0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0], "net Q u d L e": [2, 2, 2, 2, 2], "F": [-1, 0, -1, 0, 1, 1, 1, -1, -1, -1, 0, 0, -1, 1], "levels": [2, 2], "coroot a": [-1, 1, -1, -1, 0, 1, 1, -1, -1, 0, -1, 1, -1, 2], "coroot b": [1, -1, -1, 1, -1, -1, 0, 1, 0, 0, 1, 0, -1, -1], "coroot w": [-1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "tachyons of the nosusy lift": 0}
+vectors 16 colour factor (6, 2, 0) weak factor (2, 1, 0)
+engine: Weyl 342 charged 320 | charges that differ: 0
+engine: N = 1 tachyons 0 Green-Schwarz (exact) (True, Fraction(12, 1))
+(l1, l2, lw, 6Y): (number, conjugates), left-handed, gauginos included
+   (1, 1, 0, 0) (2, 0) net 2
+   (1, 0, 1, -1) (2, 0) net 2
+   (0, 1, 0, 4) (2, 0) net 2
+   (0, 1, 0, -2) (12, 10) net 2
+   (0, 0, 2, 0) (4, 0) net 4
+   (0, 0, 1, 3) (14, 12) net 2
+   (0, 0, 0, 6) (12, 14) net -2
+vectors with Standard Model charge [((0, 0, 0, 1), 2), ((0, 0, 0, -1), 2), ((0, 0, 2, 1), 1), ((-1, 2, 0, 0), 1), ((1, 1, 0, 1), 1), ((-2, 1, 0, -1), 1), ((2, -1, 0, 1), 1), ((-1, -1, 0, -1), 1), ((1, -2, 0, 0), 1), ((0, 0, -2, -1), 1)]
+== 0110 22 susy net 6
+{"lattice": "0110", "lift": "susy", "h3": [0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0], "h2": [0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0], "net Q u d L e": [6, 6, 6, 6, 6], "F": [-1, 0, -1, 0, 1, 1, 1, -1, -1, -1, 0, 0, -1, 1], "levels": [2, 2], "coroot a": [-1, 1, -1, -1, 0, 1, 1, -1, -1, 0, -1, 1, -1, 2], "coroot b": [1, -1, -1, 1, -1, -1, 0, 1, 0, 0, 1, 0, -1, -1], "coroot w": [-1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "tachyons of the nosusy lift": 0}
+vectors 26 colour factor (6, 2, 0) weak factor (2, 1, 0)
+engine: Weyl 416 charged 394 | charges that differ: 0
+engine: N = 1 tachyons 0 Green-Schwarz (exact) (True, Fraction(12, 1))
+(l1, l2, lw, 6Y): (number, conjugates), left-handed, gauginos included
+   (1, 1, 0, 0) (2, 0) net 2
+   (1, 0, 1, -1) (6, 0) net 6
+   (1, 0, 0, 2) (2, 8) net -6
+   (0, 1, 0, 4) (6, 0) net 6
+   (0, 0, 2, 0) (4, 0) net 4
+   (0, 0, 1, 3) (26, 20) net 6
+   (0, 0, 0, 6) (12, 18) net -6
+vectors with Standard Model charge [((0, 0, 0, 1), 2), ((0, 0, 0, -1), 2), ((0, 0, 2, 1), 1), ((-1, 2, 0, 0), 1), ((1, 1, 0, 1), 1), ((-2, 1, 0, -1), 1), ((2, -1, 0, 1), 1), ((-1, -1, 0, -1), 1), ((1, -2, 0, 0), 1), ((0, 0, -2, -1), 1)]

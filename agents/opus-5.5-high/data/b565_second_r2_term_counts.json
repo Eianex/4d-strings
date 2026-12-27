@@ -1,0 +1,141 @@
+{
+ "A": {
+  "shape": [
+   3,
+   3,
+   3
+  ],
+  "terms by total degree": {
+   "3": 1,
+   "5": 0,
+   "6": 6,
+   "7": 14,
+   "8": 290,
+   "9": 612,
+   "10": 1578
+  }
+ },
+ "Ap": {
+  "shape": [
+   3,
+   3,
+   3
+  ],
+  "terms by total degree": {
+   "5": 2,
+   "6": 0,
+   "7": 41,
+   "8": 38,
+   "9": 426,
+   "10": 1832
+  }
+ },
+ "B": {
+  "shape": [
+   3,
+   6,
+   3
+  ],
+  "terms by total degree": {
+   "4": 5,
+   "5": 5,
+   "6": 2,
+   "7": 163,
+   "8": 928,
+   "9": 3339,
+   "10": 10453
+  }
+ },
+ "Bp": {
+  "shape": [
+   3,
+   6,
+   3
+  ],
+  "terms by total degree": {
+   "4": 2,
+   "5": 8,
+   "6": 11,
+   "7": 46,
+   "8": 591,
+   "9": 2107,
+   "10": 7686
+  }
+ },
+ "F": {
+  "shape": [
+   3,
+   3,
+   3,
+   6
+  ],
+  "terms by total degree": {
+   "7": 0,
+   "8": 36,
+   "9": 20,
+   "10": 960
+  }
+ },
+ "R": {
+  "shape": [
+   3,
+   3,
+   6,
+   3
+  ],
+  "terms by total degree": {
+   "6": 0,
+   "8": 0,
+   "9": 432,
+   "10": 1045
+  }
+ },
+ "MN": {
+  "shape": [
+   52,
+   52
+  ],
+  "terms by total degree": {
+   "3": 57,
+   "4": 106,
+   "5": 136,
+   "6": 1556,
+   "7": 4385,
+   "8": 22221
+  }
+ },
+ "yn": {
+  "shape": [
+   6,
+   2,
+   52
+  ],
+  "terms by total degree": {
+   "3": 0,
+   "4": 3,
+   "5": 13,
+   "6": 240,
+   "7": 685,
+   "8": 3355,
+   "9": 14412
+  }
+ },
+ "dimension 4": {
+  "u d d": {
+   "entries of odd parity": 135,
+   "terms with 0 to 4 even vevs allowed by charge conservation": 0
+  },
+  "Q d L": {
+   "entries of odd parity": 156,
+   "terms with 0 to 4 even vevs allowed by charge conservation": 0
+  },
+  "L L e": {
+   "entries of odd parity": 192,
+   "terms with 0 to 4 even vevs allowed by charge conservation": 0
+  },
+  "H L": {
+   "entries of odd parity": 18,
+   "terms with 0 to 4 even vevs allowed by charge conservation": 0
+  }
+ }
+}

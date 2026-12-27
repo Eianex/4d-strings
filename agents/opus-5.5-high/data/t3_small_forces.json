@@ -785,6 +785,32 @@
     "moved to": 5e+17,
     "miss": 0.05
    }
-  ]
+  ],
+  "superpartners with the pairs": {
+   "one scale": {
+    "miss": 1.15,
+    "M": 10000000.0
+   },
+   "all 2 f above": {
+    "miss": 0.83,
+    "M": 300000000.0,
+    "their scale": 3e+17
+   },
+   "all 3 n above": {
+    "miss": 1.15,
+    "M": 10000000.0,
+    "their scale": 10000000.0
+   },
+   "all 5 d above": {
+    "miss": 0.12,
+    "M": 300000.0,
+    "their scale": 10000000.0
+   },
+   "all 1 L above": {
+    "miss": 1.15,
+    "M": 10000000.0,
+    "their scale": 10000000.0
+   }
+  }
  }
 }

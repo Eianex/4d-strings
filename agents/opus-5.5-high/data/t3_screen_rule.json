@@ -1,0 +1,103 @@
+{
+ "multiplets": {
+  "Q u H": true,
+  "Q d L": true,
+  "L L e": true,
+  "L H neutrino": true
+ },
+ "colour signs": true,
+ "generic d": {
+  "singular values": [
+   0.3454718142598172,
+   0.3454718142598172,
+   0.21728225459636652
+  ],
+  "expected": [
+   0.3454718142598172,
+   0.3454718142598172,
+   0.21728225459636652
+  ]
+ },
+ "d379 alone": [
+  1.0,
+  0.0,
+  0.0
+ ],
+ "ranks (even d with odd D, odd d with even D) of the seven neutrinos": {
+  "250": [
+   3,
+   0
+  ],
+  "279": [
+   3,
+   0
+  ],
+  "396": [
+   2,
+   0
+  ],
+  "193": [
+   2,
+   0
+  ],
+  "75": [
+   2,
+   0
+  ],
+  "129": [
+   0,
+   1
+  ],
+  "455": [
+   0,
+   1
+  ]
+ },
+ "class G, vevs 396 75 455": {
+  "light d": 9,
+  "light L": 7,
+  "doublets coupled": 1,
+  "size": 1.0
+ },
+ "class G with vev 15 of a bidoublet mass": {
+  "light d": 9,
+  "light L": 6,
+  "doublets coupled": 0,
+  "size": 0.0
+ },
+ "doublet bottom, one combination made heavy by the bidoublet masses": [
+  {
+   "delta": 0.7999999999999999,
+   "couplings": [
+    0.7999999999999999,
+    0.7999999999999999
+   ],
+   "expected": [
+    0.7999999999999999,
+    0.7999999999999999
+   ]
+  },
+  {
+   "delta": 0.7999999999999999,
+   "couplings": [
+    0.7999999999999999,
+    0.511681719253465
+   ],
+   "expected": [
+    0.7999999999999999,
+    0.511681719253465
+   ]
+  },
+  {
+   "delta": 0.9971993098884564,
+   "couplings": [
+    0.9971993098884562,
+    0.08268626990341846
+   ],
+   "expected": [
+    0.9971993098884564,
+    0.08268626990341844
+   ]
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "sets left after each demand": {
+  "stored sets": 16605,
+  "every extra pair can be heavy (W or K)": 5413,
+  "a light Higgs pair with mu only in K": 3704,
+  "cubic top": 3543,
+  "cubic bottom with the same Higgs pair": 1385,
+  "no cubic Q d L": 179,
+  "no cubic u d d": 129
+ },
+ "exact reason of failure of the last ones": {
+  "bottom exactly zero": 48,
+  "left: bottom of the third Q, top of another Q": 45,
+  "bottom zero unless A.M = nu3 vb2 is put by hand": 18,
+  "F = 0 removes the neutrino vev": 18
+ },
+ "third family": {
+  "sets with top and bottom of the third multiplet": 94
+ },
+ "named": {
+  "vacuum S1": {
+   "first demand that fails": "no cubic Q d L",
+   "top": true,
+   "bottom": true,
+   "free of QdL": false,
+   "free of udd": false,
+   "free of LLe": true
+  },
+  "vacuum S2": {
+   "first demand that fails": "cubic bottom with the same Higgs pair",
+   "top": true,
+   "bottom": false,
+   "free of QdL": true,
+   "free of udd": false,
+   "free of LLe": true
+  },
+  "vacuum S3": {
+   "first demand that fails": "cubic bottom with the same Higgs pair",
+   "top": true,
+   "bottom": false,
+   "free of QdL": true,
+   "free of udd": true,
+   "free of LLe": false
+  },
+  "vacuum S4": {
+   "first demand that fails": "cubic bottom with the same Higgs pair",
+   "top": true,
+   "bottom": false,
+   "free of QdL": true,
+   "free of udd": false,
+   "free of LLe": false
+  },
+  "vacuum P34": {
+   "first demand that fails": "every extra pair can be heavy (W or K)",
+   "top": true,
+   "bottom": true,
+   "free of QdL": false,
+   "free of udd": false,
+   "free of LLe": true
+  },
+  "vacuum P44": {
+   "first demand that fails": "every extra pair can be heavy (W or K)",
+   "top": true,
+   "bottom": true,
+   "free of QdL": false,
+   "free of udd": false,
+   "free of LLe": true
+  },
+  "vacuum P29": {
+   "first demand that fails": "every extra pair can be heavy (W or K)",
+   "top": true,
+   "bottom": false,
+   "free of QdL": true,
+   "free of udd": true,
+   "free of LLe": true
+  },
+  "vacuum P36": {
+   "first demand that fails": "every extra pair can be heavy (W or K)",
+   "top": true,
+   "bottom": true,
+   "free of QdL": false,
+   "free of udd": false,
+   "free of LLe": true
+  },
+  "vacuum P53": {
+   "first demand that fails": "every extra pair can be heavy (W or K)",
+   "top": true,
+   "bottom": false,
+   "free of QdL": true,
+   "free of udd": false,
+   "free of LLe": false
+  },
+  "open B1": {
+   "first demand that fails": "cubic bottom with the same Higgs pair",
+   "top": true,
+   "bottom": false,
+   "free of QdL": true,
+   "free of udd": true,
+   "free of LLe": false
+  },
+  "open B2": {
+   "first demand that fails": "none by classes",
+   "top": true,
+   "bottom": true,
+   "free of QdL": true,
+   "free of udd": true,
+   "free of LLe": false
+  },
+  "open B3": {
+   "first demand that fails": "cubic bottom with the same Higgs pair",
+   "top": true,
+   "bottom": false,
+   "free of QdL": false,
+   "free of udd": false,
+   "free of LLe": true
+  },
+  "open B5": {
+   "first demand that fails": "no cubic Q d L",
+   "top": true,
+   "bottom": true,
+   "free of QdL": false,
+   "free of udd": false,
+   "free of LLe": true
+  },
+  "open B6": {
+   "first demand that fails": "cubic bottom with the same Higgs pair",
+   "top": true,
+   "bottom": false,
+   "free of QdL": true,
+   "free of udd": false,
+   "free of LLe": false
+  },
+  "vacuum A": {
+   "first demand that fails": "every extra pair can be heavy (W or K)",
+   "top": true,
+   "bottom": true,
+   "free of QdL": false,
+   "free of udd": false,
+   "free of LLe": false
+  },
+  "vacuum B": {
+   "first demand that fails": "every extra pair can be heavy (W or K)",
+   "top": false,
+   "bottom": false,
+   "free of QdL": false,
+   "free of udd": false,
+   "free of LLe": false
+  },
+  "vacuum E": {
+   "first demand that fails": "every extra pair can be heavy (W or K)",
+   "top": true,
+   "bottom": false,
+   "free of QdL": true,
+   "free of udd": true,
+   "free of LLe": false
+  },
+  "vacuum X": {
+   "first demand that fails": "every extra pair can be heavy (W or K)",
+   "top": true,
+   "bottom": false,
+   "free of QdL": true,
+   "free of udd": false,
+   "free of LLe": false
+  }
+ }
+}

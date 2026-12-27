@@ -1,0 +1,188 @@
+# ruff: noqa: E501, E741
+r"""Which exact symmetries (half turn of a plane) x (gauge element) with W -> -W give one class for each kind of matter and pair every extra state? (task order6)
+
+A state has class c + h(p) mod Z, h a homomorphism of the charge lattice into Z4 (or Z8); W has class 2 (or 4).  h kills the colour and weak roots.
+Every kind T of Standard Model charge must satisfy, class by class,  N_T(r) - N_Tbar(t - r) - (roots of kind T and class r, eaten) = light(r):
+3 at one class for Q, u, d, L, e; one pair Hu, Hd in the doublets; 0 for every other charge.  This is necessary for masses from W at a vacuum neutral under the symmetry.
+solve(): complete search by columns of a triangular basis of the charge lattice.
+"""
+
+import numpy as np
+from order6_full import embed, gauge_roots, hyper, netto, table
+
+KIND = {(1, 0, 1, 1): "Q", (0, 1, 0, -4): "u", (0, 1, 0, 2): "d", (0, 0, 1, -3): "L", (0, 0, 0, 6): "e"}
+
+
+def prepare(w, info, c, S, j):
+    """Rows of highest weights: kind (p, q, l, 6Y), weight (integers, 2 w), class c, multiplicity (roots: -1, class 0)."""
+    a1, a2, b, _ = embed()
+    z = np.zeros(8)
+    T = np.array([np.r_[x, z] for x in (a1, a2, b)])
+    Y = np.r_[hyper(j), z]
+    flip = netto(table(w, info, hyper(j)))[1, 0, 1, 1] < 0
+    rows = []
+    r = 6 * gauge_roots(S)
+    for x, k, m in [*zip(w, c.tolist(), (info[:, 2] * info[:, 6]).tolist(), strict=True), *((v, 0, -1) for v in r)]:
+        p, q, l = np.rint(T @ x / 6).astype(int).tolist()
+        y = round(x @ Y)
+        if min(p, q, l) < 0:
+            continue
+        if flip:
+            p, q, y = q, p, -y
+        if (p, q, l, y) == (0, 0, 0, 0) or (m < 0 and ((p, q, l) in ((1, 1, 0), (0, 0, 2)) and y == 0)):
+            continue
+        rows.append(((p, q, l, y), tuple(np.rint(2 * x).astype(int).tolist()), k, m))
+    sing = [(tuple(np.rint(2 * x).astype(int).tolist()), k, i) for i, (x, k) in enumerate(zip(w, c.tolist(), strict=True)) if (np.abs(T @ x) < 1e-6).all() and abs(x @ Y) < 1e-6]
+    base = [tuple(np.rint(12 * x).astype(int).tolist()) for x in T]
+    return rows, sing, base
+
+
+def echelon(K):
+    """Unimodular column operations: K U lower echelon; returns K U (python ints)."""
+    K = [list(map(int, r)) for r in K]
+    n = len(K[0])
+    col = 0
+    for row in range(len(K)):
+        if col == n:
+            break
+        while True:
+            nz = [j for j in range(col, n) if K[row][j]]
+            if len(nz) <= 1:
+                break
+            j0 = min(nz, key=lambda j: abs(K[row][j]))
+            for j in nz:
+                if j != j0:
+                    f = K[row][j] // K[row][j0]
+                    for r in K:
+                        r[j] -= f * r[j0]
+        if nz:
+            j0 = nz[0]
+            for r in K:
+                r[col], r[j0] = r[j0], r[col]
+            col += 1
+    return np.array(K, dtype=object)
+
+
+def coordinates(vectors):
+    """Integer coordinates of the vectors on a basis of the lattice they span (exact)."""
+    import sympy
+    from sympy.matrices.normalforms import hermite_normal_form
+    A = sympy.Matrix(np.array(vectors).tolist())
+    piv = A.T.rref()[1] if A.rows < 40 else None
+    if piv is None:
+        piv, M = [], np.zeros((0, A.cols))
+        for i, v in enumerate(vectors):
+            if np.linalg.matrix_rank(np.r_[M, [v]]) > len(piv):
+                piv.append(i)
+                M = np.r_[M, [v]]
+    r = len(piv)
+    F = np.array(vectors)[piv].astype(float)
+    X = np.linalg.lstsq(F.T, np.array(vectors).T.astype(float), rcond=None)[0].T
+    den = next(d for d in range(1, 100000) if np.abs(X * d - np.rint(X * d)).max() < 1e-6)
+    X = np.rint(X * den).astype(int)
+    H = np.array(hermite_normal_form(sympy.Matrix(np.unique(X, axis=0).T.tolist()))).astype(int)   # columns = basis
+    C = np.linalg.solve(H.astype(float), X.T.astype(float)).T
+    assert np.abs(C - np.rint(C)).max() < 1e-6 and H.shape == (r, r)
+    return np.rint(C).astype(int)
+
+
+def solve(rows, sing, base, mod=4, cap=4_000_000, limit=None):
+    """All homomorphisms h (as classes of the singlets) that pass; returns list of dicts."""
+    t = mod // 2
+    scale = mod // 4
+    kinds = sorted({r[0] for r in rows}, key=lambda k: ({"Q": 0, "u": 1, "e": 2, "d": 3, "L": 4}.get(KIND.get(k) or KIND.get((k[1], k[0], k[2], -k[3])), 5), sum(1 for r in rows if r[0] == k)))
+    pairs, seen = [], set()
+    for k in kinds:
+        cc = (k[1], k[0], k[2], -k[3])
+        if k in seen:
+            continue
+        seen |= {k, cc}
+        pairs.append((k if k in KIND or cc not in KIND else cc))
+    order = {}
+    for i, k in enumerate(pairs):
+        order[k] = order[k[1], k[0], k[2], -k[3]] = i
+    rows = sorted(rows, key=lambda r: order[r[0]])
+    vec = [*base, *(r[1] for r in rows), *(s[0] for s in sing)]
+    K = echelon(coordinates(vec))
+    n = K.shape[1]
+    K = np.array(K % mod, dtype=np.int64)
+    # echelon must be redone modulo mod: rows of the base first
+    last = [max([j for j in range(n) if K[i, j]], default=-1) + 1 for i in range(len(vec))]
+    G = np.zeros((1, 0), np.int64)
+    stats = []
+
+    def grow(G, m):
+        while G.shape[1] < m:
+            G = np.c_[np.repeat(G, mod, 0), np.tile(np.arange(mod), len(G))]
+            assert len(G) <= cap, ("frontier", len(G))
+        return G
+
+    for i in range(len(base)):
+        G = grow(G, last[i])
+        G = G[(G @ K[i, :G.shape[1]]) % mod == 0]
+    cls = {}
+    for ip, k in enumerate(pairs):
+        cc = (k[1], k[0], k[2], -k[3])
+        idx = [len(base) + a for a, r in enumerate(rows) if order[r[0]] == ip]
+        done = 0
+        need = max(last[i] for i in idx)
+        G2 = grow(G, max(need, G.shape[1])) if len(G) * mod ** max(0, need - G.shape[1]) <= cap else None
+        if G2 is None:
+            raise RuntimeError(("frontier", len(G), need - G.shape[1], k))
+        G = G2
+        D = np.zeros((len(G), mod), np.int64)
+        for i in idx:
+            r = rows[i - len(base)]
+            v = (scale * r[2] + G @ K[i, :G.shape[1]]) % mod
+            if r[0] == k and k != cc:
+                np.add.at(D, (np.arange(len(G)), v), r[3])
+            elif k != cc:
+                np.add.at(D, (np.arange(len(G)), (t - v) % mod), -r[3])
+            else:                                                     # self-conjugate charge: compare r and t - r
+                np.add.at(D, (np.arange(len(G)), v), r[3])
+                np.add.at(D, (np.arange(len(G)), (t - v) % mod), -r[3])
+        kind = KIND.get(k)
+        if kind in ("Q", "u", "d", "e"):
+            ok = (np.sort(D, 1) == np.array([0] * (mod - 1) + [3])).all(1)
+            cl = {kind: D.argmax(1)}
+        elif kind == "L":
+            q, u, d, e = (cls[x] for x in "Qude")
+            hu, hd = (t - q - u) % mod, (t - q - d) % mod
+            l = (t - e - hd) % mod
+            W = np.zeros_like(D)
+            a = np.arange(len(G))
+            np.add.at(W, (a, l), 3)
+            np.add.at(W, (a, hd), 1)
+            np.add.at(W, (a, (t - hu) % mod), -1)
+            ok = (W == D).all(1) & ((2 * l + 2 * hu) % mod == t)
+            cl = {"L": l, "Hu": hu, "Hd": hd}
+        else:
+            ok, cl = (D == 0).all(1), {}
+        keep = np.nonzero(ok)[0]
+        ncls = {}
+        src = None
+        stats.append((kind or k, len(G), len(keep)))
+        # parents: classes found earlier must follow the frontier
+        if cls:
+            f = len(G) // max(1, prev)
+            src = keep // f
+            ncls = {x: v[src] for x, v in cls.items()}
+        ncls.update({x: v[keep] for x, v in cl.items()})
+        cls = ncls
+        G = G[keep]
+        prev = len(G)
+        if not len(G):
+            return [], stats
+        # the classes used by the next kind need repetition when the frontier grows
+        nxt = pairs[ip + 1] if ip + 1 < len(pairs) else None
+        if nxt is not None:
+            need = max(last[len(base) + a] for a, r in enumerate(rows) if order[r[0]] == ip + 1)
+            g = mod ** max(0, need - G.shape[1])
+            if len(G) * g > cap:
+                raise RuntimeError(("frontier", len(G), g, nxt, stats))
+            G = grow(G, max(need, G.shape[1]))
+            cls = {x: np.repeat(v, g) for x, v in cls.items()}
+            prev = len(G)
+        del done
+    ks = K[len(base) + len(rows):]
+    return {"G": G, "cls": cls, "Ks": ks, "sing": sing, "scale": scale, "mod": mod}, stats

@@ -2,6 +2,10 @@
 charge table exported from dot's toral resolution, issue #798)."""
 
 import json
+import os
+import subprocess
+import sys
+import tempfile
 from collections import Counter
 from fractions import Fraction as Fr
 
@@ -4403,4 +4407,52 @@ def test_r8600_r8766_stored_data_of_integration_32(capsys, monkeypatch):
     reports = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/reports"
     for name in ("relations-4", "high-scale", "m16", "z3-contents", "m4-exact"):
         assert "integración 32" in (reports / f"{name}.md").read_text(encoding="utf8")
+    capsys.readouterr()
+
+
+def test_r8750_r8831_stored_data_of_integration_33(capsys, monkeypatch):
+    """Integration 33: rule of the hidden index, hidden SU(3) and SU(2) kept, zeros of M19."""
+    from pathlib import Path
+
+    scripts = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"
+    monkeypatch.syspath_prepend(str(scripts))
+    root = scripts.parents[2]
+    env = os.environ | {"M13_SIZES": "1AC4FB002B50", "PYTHONPATH": f"{root / 'src'}:{scripts}"}
+    for name in ("hidden_su3_test", "hidden_index_test"):
+        # own process: the modules of the scripts keep the last model in memory
+        run = subprocess.run(
+            [sys.executable, f"{name}.py"], cwd=scripts, env=env, capture_output=True, text=True
+        )
+        assert run.returncode == 0 and run.stdout.count(" ok") >= 3, run.stderr[-2000:]
+    hidden_su3_test = pytest.importorskip("hidden_su3_test")
+    # R8750: matter of the SU(3) of D5399B351EE1 with Standard Model charge and no partner
+    from generic_count_lib import Model
+    from hidden_index_count import factors
+
+    charged = {}
+    for key in ("d539", "1ac4"):
+        with tempfile.TemporaryDirectory() as tmp:
+            m = Model(hidden_su3_test.model(f"hidden_su3_def_{key}.json", tmp))
+        lab = next(z for z in factors(m.c) if z[1] == 3)[2]
+        charged[key] = [
+            sorted(t for t, w in zip(m.type, lab.tolist(), strict=True) if w == top and t != "1")
+            for top in ([1, 0], [0, 1])
+        ]
+    assert charged == {"d539": [["H", "db"], []], "1ac4": [[], []]}
+    # end points of M19: five of twelve with the proton above its limits
+    walk = _stored("hidden_su3_point")["walk"]
+    safe = [w["miss"] for w in walk if min(w["log10 life / limit"]) > 0]
+    assert len(walk) == 12 and min(w["miss"] for w in walk) == 2.55
+    assert len(safe) == 5 and (min(safe), max(safe)) == (4.61, 5.31)
+    # one common vev size: least miss of the four contents that pass the integers
+    rows = {r["key"]: r for r in _stored("hidden_index_masses")}
+    size = "forces (error, x, log10 m_S)"
+    miss = {k: [r[f"v = {v}"][size] for v in (0.2, 0.3, 0.4, 0.5)] for k, r in rows.items()}
+    miss = {k: [z[0] for z in v if z] for k, v in miss.items()}
+    m18 = miss.pop("774B35277CC6")
+    assert len(miss) == 3 and min(m18) > 10
+    assert min(map(min, miss.values())) == 3.64 and max(map(max, miss.values())) == 5.53
+    reports = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/reports"
+    for name in ("high-scale", "hidden-su3", "m15-physics"):
+        assert "integración 33" in (reports / f"{name}.md").read_text(encoding="utf8")
     capsys.readouterr()

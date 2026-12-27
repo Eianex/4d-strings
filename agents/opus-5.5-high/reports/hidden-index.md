@@ -1,5 +1,7 @@
 # Protección, fuerza oculta, supercompañeras y unificación: ¿se cierra la cadena?
 
+> **Nota (integración 33, 28 de diciembre de 2026).** (1) En el texto propuesto para R8750 los contenidos son **tres**, no cuatro: D5399B351EE1 tampoco sirve con su SU(3): si se conserva, tres antiquarks d y tres dobletes H_u forman tripletes suyos sin pareja y quedan sin masa (visto al integrar, con sus cargas guardadas). (2) R8827 se registra como *numerical*, porque necesita la lista de grupos de R8826. (3) «Otro código» quiere decir otra cuenta y otro programa del mismo modelo, no una revisión externa.
+
 Tarea `hidden-index`, `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs propuestos R8820 a R8831; solo propuestas. Continúa [hidden-su3.md](hidden-su3.md) y [high-scale.md](high-scale.md).
 
 **Notación.** W es el superpotencial; de él salen las masas. Un «vev» es el valor de un campo en el vacío. t es la clase de W bajo la simetría que protege el Higgs y el protón; su orden es el menor número de veces que hay que sumarla para volver a cero. C es el número de Coxeter dual de un grupo (N para SU(N)) y k su nivel, el entero con que entra en la cuerda. x es la inversa del acoplo de la cuerda. m_S es la masa común de las supercompañeras. K da masas del tamaño de m_S; W las da grandes. «Suelo» es la masa mínima de las parejas extra, en unidades de la escala de cuerda M_s.

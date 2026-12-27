@@ -1,5 +1,7 @@
 # ¿Sale la escala de supercompañeras de un SU(3) oculto del mismo contenido?
 
+> **Nota (integración 33, 28 de diciembre de 2026).** (1) D5399B351EE1 tampoco sirve con su SU(3): si se conserva, tres antiquarks d y tres dobletes H_u forman tripletes suyos sin pareja y quedan sin masa (visto al integrar, con sus cargas guardadas). Se añade a la corrección de R8750. (2) «D = 0 imposible» en ese contenido vale solo para su SU(3): con un SU(2) oculto sí se puede ([hidden-index.md](hidden-index.md), R8828). (3) R8782 y R8785 se registran como *numerical*: son cuentas finitas de un programa. (4) El siguiente paso ya está hecho en hidden-index.
+
 Tarea `hidden-su3`, `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs propuestos R8780 a R8791; solo propuestas. Continúa [high-scale.md](high-scale.md) y [relations-4.md](relations-4.md).
 
 **Notación.** «Vev» es el valor de un campo en el vacío. W es el superpotencial: de él salen las masas y los Yukawas. F = 0 y D = 0 son las condiciones para que la supersimetría no se rompa. K es la función que fija los términos cinéticos. M_s ≈ 5,4·10¹⁷ GeV es la escala de la cuerda, x la inversa de su acoplo (crece si el acoplo baja), m_S la masa común de las supercompañeras. T y T̄ son un triplete y un antitriplete del SU(3) oculto. «Margen» es el número de incógnitas menos el de ecuaciones F independientes, a todo orden; si es negativo, sobran ecuaciones.

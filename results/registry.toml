@@ -26807,7 +26807,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7262"]
-assumptions = ["upper bounds from the lowest mass orders, eps = 0.2; string thresholds not used for F496932F3E68 and 551D40AD725A", "W_0 put by hand", "the rule W -> -W is not in its term tables: it can only remove terms, so K stays a lower bound, but some masses could fall", "one code, one author"]
+assumptions = ["2026-12-28, integration 33: for 1AC4FB002B50 (M19) with the order-3 class of the light Q pair the hidden SU(3) cannot lose all its matter and W_0 = 0 (R8780, R8791); this record is with matter parity", "upper bounds from the lowest mass orders, eps = 0.2; string thresholds not used for F496932F3E68 and 551D40AD725A", "W_0 put by hand", "the rule W -> -W is not in its term tables: it can only remove terms, so K stays a lower bound, but some masses could fall", "one code, one author"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7260_r7268_hidden_condensates", "agents/opus-5.5-high/scripts/hidden_condense.py", "agents/opus-5.5-high/scripts/hidden_condense_best.py", "agents/opus-5.5-high/scripts/hidden_condense_min.py", "agents/opus-5.5-high/scripts/hidden_condense_table.py", "agents/opus-5.5-high/scripts/hidden_condense_w0.py", "agents/opus-5.5-high/scripts/hidden_condense_z4r.py", "agents/opus-5.5-high/data/hidden_condense_degree.jsonl", "agents/opus-5.5-high/data/hidden_condense_min.json", "agents/opus-5.5-high/data/hidden_condense_scan.jsonl", "agents/opus-5.5-high/data/hidden_condense_table.json", "agents/opus-5.5-high/data/hidden_condense_vacua.json", "agents/opus-5.5-high/reports/hidden-condense.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -27275,7 +27275,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-25"
 depends_on = ["R7425", "R7521"]
-assumptions = ["W_0 = 0 is symbolic: W has phase 1/3 and every vev phase 0; the rest is numerical", "the report cites the character as R7424; the records are R7425 and R7426", "36 of 63 characters have D = 0 with invariant singlets only, counted without removing equivalent characters", "one code, one author", "owner rule of 2026-12-25 (R7600): setting the content aside does not follow from the failure of this mechanism; 551D40AD725A is open again (R7601)", "2026-12-25 (e), rule-I audit (R7640): built with the hidden-spin shortcut. In 551D40AD725A W is unchanged to degree 7, but 28 mass and Yukawa terms were missing to total degree 7 (zero at the stored best point of R7615, R7712) and 42 monomials of W at degrees 8 to 10. The tables of su3_551d_* and tuned_higgs_551d MUST BE RERUN with RULE_I=exact before these numbers are used"]
+assumptions = ["2026-12-28, integration 33: the pairs that stay massless are now explained by the anomaly: with the light Q pair every level-one SU(3) keeps at least one (R8780)", "W_0 = 0 is symbolic: W has phase 1/3 and every vev phase 0; the rest is numerical", "the report cites the character as R7424; the records are R7425 and R7426", "36 of 63 characters have D = 0 with invariant singlets only, counted without removing equivalent characters", "one code, one author", "owner rule of 2026-12-25 (R7600): setting the content aside does not follow from the failure of this mechanism; 551D40AD725A is open again (R7601)", "2026-12-25 (e), rule-I audit (R7640): built with the hidden-spin shortcut. In 551D40AD725A W is unchanged to degree 7, but 28 mass and Yukawa terms were missing to total degree 7 (zero at the stored best point of R7615, R7712) and 42 monomials of W at degrees 8 to 10. The tables of su3_551d_* and tuned_higgs_551d MUST BE RERUN with RULE_I=exact before these numbers are used"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7520_r7527_hidden_su3_of_551d40ad725a", "agents/opus-5.5-high/scripts/su3_551d_classes.py", "agents/opus-5.5-high/scripts/su3_551d_sets.py", "agents/opus-5.5-high/scripts/su3_551d_strength.py", "agents/opus-5.5-high/scripts/su3_551d_symmetry.py", "agents/opus-5.5-high/scripts/su3_551d_walk.py", "agents/opus-5.5-high/scripts/su3_551d_z3.py", "agents/opus-5.5-high/data/su3_551d_classes.json", "agents/opus-5.5-high/data/su3_551d_sets.jsonl", "agents/opus-5.5-high/data/su3_551d_symmetry.json", "agents/opus-5.5-high/data/su3_551d_vacua.json", "agents/opus-5.5-high/reports/551d-su3.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -37459,7 +37459,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-27"
 depends_on = ["R8442"]
-assumptions = ["the class is symbolic; that the term exists with size one, the scale of about 5 TeV it would give and the dilaton staying there are not calculated", "registered with the lower of the two statuses of the report", "one author, one code, unreviewed"]
+assumptions = ["2026-12-28, integration 33: the relation between this class and the hidden groups is R8820 and R8824", "the class is symbolic; that the term exists with size one, the scale of about 5 TeV it would give and the dilaton staying there are not calculated", "registered with the lower of the two statuses of the report", "one author, one code, unreviewed"]
 evidence = ["agents/opus-5.5-high/scripts/relations3_forces.py", "agents/opus-5.5-high/reports/relations-3.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -37663,7 +37663,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-27"
 depends_on = ["R8629"]
-assumptions = ["whole numbers; keeping SU(3) needs another set of vevs", "nothing calculated sets the superpartner scale: it is chosen", "one author, one code, unreviewed"]
+assumptions = ["2026-12-28, integration 33: true by charges, but in every one of them the SU(3) keeps at least one triplet pair without mass from W (R8780)", "whole numbers; keeping SU(3) needs another set of vevs", "nothing calculated sets the superpartner scale: it is chosen", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r8440_r8634_stored_data_of_integration_30", "agents/opus-5.5-high/scripts/m15_physics_light.py", "agents/opus-5.5-high/data/m15_physics_light.json", "agents/opus-5.5-high/reports/m15-physics.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -37672,11 +37672,13 @@ title = "Condensation of that SU(3) and the forces of 3D9BBDB6B447 (M15) would c
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
-state = "active"
+state = "superseded"
 date = "2026-12-27"
 depends_on = ["R8632"]
 assumptions = ["2026-12-27, integration 32: reworked in R8750: in M15 itself the two lines do not cross with the floor at 1e-2, a factor of 2 to 3 is missing", "extrapolates the table of hidden-condense.md; one condensate gives a runaway of the coupling", "one author, one code, unreviewed"]
 evidence = ["agents/opus-5.5-high/scripts/m15_physics_light.py", "agents/opus-5.5-high/reports/m15-physics.md", "notes/e6-transposition-331.md"]
+reason = "It supposed that all the matter of the hidden SU(3) is heavy. With the light Q pair of M15 one triplet pair must stay light (R8780), and the scale drops to about 1e6 GeV on the same line."
+superseded_by = "R8786"
 
 [[result]]
 id = "R8634"
@@ -38119,7 +38121,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-27"
 depends_on = ["R8621"]
-assumptions = ["2026-12-27, integration 32: confirmed by relations-4 (R8606), final. CORRECTED for 81E8F566CDFC: its margin +13 belongs to choices of the order-3 class where a Higgs doublet takes a mass from W; in the two that keep the light spectrum it is -5", "margin = directions left by D = 0 - F equations with a term at some degree + gauge relations, every class-0 field on, best orbit", "A COUNT, NOT A NO-GO: the programme over subsets of vevs stopped undecided at 300 s in both", "A2875013B181:0:2 (M9) was not counted", "one author, one code, unreviewed"]
+assumptions = ["2026-12-28, integration 33: D5399B351EE1 and M18 reach the same +4 with a hidden SU(2) kept unbroken (R8828); M19 = 1AC4FB002B50 has +9 with its hidden SU(3) kept (R8785)", "2026-12-27, integration 32: confirmed by relations-4 (R8606), final. CORRECTED for 81E8F566CDFC: its margin +13 belongs to choices of the order-3 class where a Higgs doublet takes a mass from W; in the two that keep the light spectrum it is -5", "margin = directions left by D = 0 - F equations with a term at some degree + gauge relations, every class-0 field on, best orbit", "A COUNT, NOT A NO-GO: the programme over subsets of vevs stopped undecided at 300 s in both", "A2875013B181:0:2 (M9) was not counted", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r8580_r8694_stored_data_of_integration_31", "agents/opus-5.5-high/scripts/m16_count.py", "agents/opus-5.5-high/scripts/m16_drop.py", "agents/opus-5.5-high/scripts/m16_test.py", "agents/opus-5.5-high/data/m16_count.json", "agents/opus-5.5-high/reports/m16.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -38832,14 +38834,14 @@ evidence = ["agents/opus-5.5-high/scripts/high_scale_joint.py", "agents/opus-5.5
 
 [[result]]
 id = "R8750"
-title = "A hidden SU(3) of level 1 with all its matter heavy gives m_3/2 equal to m_S at 10^8.5 to 10^9.6 GeV on the line of the forces in five of the fifteen contents; hidden SU(2) never does"
+title = "If all the matter of a hidden SU(3) of level 1 were heavy and W had a constant put by hand, m_3/2 would equal m_S at 10^8.5 to 10^9.6 GeV on the line of the forces in three contents; with the light Q pair neither assumption is allowed"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-27"
-depends_on = ["R8745", "R7266"]
-assumptions = ["five, not seven as one line of the report said", "supposes m_S = m_3/2 and a constant W_0 put by hand; without it the coupling runs away", "the masses of the hidden matter lower it: 7.3 to 7.5 for 1AC4FB002B50 with matter parity, no crossing for 2F95BE78E13E", "whether any vacuum keeps that SU(3) unbroken is not known", "one author, unreviewed"]
+depends_on = ["R8745", "R7266", "R8780", "R8784"]
+assumptions = ["2026-12-28, integration 33: CORRECTED. It said five contents and \"hidden SU(2) never does\". 16379E18B17C goes out because its SU(3) carries hypercharge (R8784). D5399B351EE1 goes out too, seen while integrating: with its SU(3) unbroken, three d-bar and three H_u doublets form triplets without a partner and stay massless. DC325ED092F7, 2F95BE78E13E and 1AC4FB002B50 (M19) remain. With one light Q pair and class-zero vevs the axion forces C_eff = 2 mod 3, so SU(3) keeps a light triplet pair, W has no constant, the scale falls as exp(-pi x), and the coupling is not fixed (R8780, R8786, R8791). The clause on SU(2) holds only for m_S near 1e9 GeV and a floor of 1e-2: with 1e-3 an SU(2) without light matter crosses the line of the forces near 2e6 GeV in D5399B351EE1", "supposes m_S = m_3/2 and a constant W_0 put by hand; without it the coupling runs away", "the masses of the hidden matter lower it: 7.3 to 7.5 for 1AC4FB002B50 with matter parity, no crossing for 2F95BE78E13E", "whether any vacuum keeps that SU(3) unbroken is not known", "one author, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r8600_r8766_stored_data_of_integration_32", "agents/opus-5.5-high/scripts/high_scale_joint.py", "agents/opus-5.5-high/data/high_scale_joint.json", "agents/opus-5.5-high/reports/high-scale.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -38949,3 +38951,291 @@ date = "2026-12-27"
 depends_on = []
 assumptions = ["one monomial: stored -0.459(6), other runs between -0.425 and -0.463", "one author, unreviewed"]
 evidence = ["agents/opus-5.5-high/scripts/degree6_audit.py", "agents/opus-5.5-high/reports/degree6-audit.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8780"
+title = "With one light Q pair the anomaly of the order-3 class forces C_eff = 2 mod 3 on every level-one hidden group, so a hidden SU(3) keeps at least one triplet pair without mass from W at any order"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8442"]
+assumptions = ["one universal axion with couplings in proportion to the levels; checked in R8781 and R8821", "class of W of order 3, colour and weak at level 2, vevs of class zero; the same holds with a light u and d", "with a light L and e pair the hidden SU(3) may lose all its matter, but those contents do not close the forces (R8742)", "NOT NEW as an idea: R8830", "one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8750_r8831_stored_data_of_integration_33", "agents/opus-5.5-high/scripts/hidden_su3_test.py", "agents/opus-5.5-high/scripts/hidden_su3_anomaly.py", "agents/opus-5.5-high/data/hidden_su3_anomaly.json", "agents/opus-5.5-high/reports/hidden-su3.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8781"
+title = "The anomaly rule holds in all 14997 colour-weak and 8008 applicable hidden-colour checks on 52 contents"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = []
+assumptions = ["exact integers; stored characters only, not every symmetry", "43706 further cases do not apply because the character does not commute with the hidden factor", "the gauginos of the broken roots with Standard Model charge must be counted", "one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8750_r8831_stored_data_of_integration_33", "agents/opus-5.5-high/scripts/hidden_su3_test.py", "agents/opus-5.5-high/scripts/hidden_su3_anomaly.py", "agents/opus-5.5-high/data/hidden_su3_anomaly.json", "agents/opus-5.5-high/reports/hidden-su3.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8782"
+title = "In the ten class-zero sets studied, a vev that gives mass to the last hidden triplet pair also allows mu, the Q mass, udd and QdL"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8780"]
+assumptions = ["registered as numerical, not symbolic: a finite check in exact integers on ten sets", "one author, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/hidden_su3_count.py", "agents/opus-5.5-high/data/hidden_su3_count.json", "agents/opus-5.5-high/reports/hidden-su3.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8783"
+title = "D5399B351EE1 has no D = 0 vacuum on class-zero singlets of its hidden SU(3), for the stored characters"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8602"]
+assumptions = ["exact certificate in fractions", "only for its SU(3): with its hidden SU(2) D = 0 is possible (R8828)", "that SU(3) could not serve anyway: three d-bar and three H_u doublets are triplets of it without a partner (seen while integrating)", "one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8750_r8831_stored_data_of_integration_33", "agents/opus-5.5-high/scripts/hidden_su3_test.py", "agents/opus-5.5-high/scripts/hidden_su3_count.py", "agents/opus-5.5-high/data/hidden_su3_count.json", "agents/opus-5.5-high/data/hidden_su3_def_d539.json", "agents/opus-5.5-high/reports/hidden-su3.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8784"
+title = "The SU(3) of 16379E18B17C and that of 3992656066ED carry hypercharge and up quarks: they are not hidden forces"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = []
+assumptions = ["corrects the list of R8750", "one author, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/hidden_su3_count.py", "agents/opus-5.5-high/data/hidden_su3_count.json", "agents/opus-5.5-high/reports/hidden-su3.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8785"
+title = "1AC4FB002B50 (M19) and 3D9BBDB6B447 (M15) admit sets of vevs neutral under a hidden SU(3) with D = 0, margin +9, rank-three families and only the Q pair and the forced triplet pair light"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8602", "R8780"]
+assumptions = ["registered as numerical, not symbolic: whole-number counts by one programme", "a positive margin is not a solution", "the other three of the five contents of the task fail in D, in the count of F or because the SU(3) is not hidden", "one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8750_r8831_stored_data_of_integration_33", "agents/opus-5.5-high/scripts/hidden_su3_test.py", "agents/opus-5.5-high/scripts/hidden_su3_count.py", "agents/opus-5.5-high/data/hidden_su3_count.json", "agents/opus-5.5-high/data/hidden_su3_def_1ac4.json", "agents/opus-5.5-high/reports/hidden-su3.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8786"
+title = "With the forced triplet pair the condensate scale falls as exp(-pi x), to 1e4-1e7 GeV on the line of the forces: the meeting of three scales near 1e9 GeV is lost"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8780", "R8741"]
+assumptions = ["supposes that the pair takes a mass c m_S from K with c = 1 and that m_S is the gravitino mass", "one unit of x moves m_S by 1.4 decades; c from 0.01 to 10 by another 1.5", "heavy pairs above a floor of 1e-2 or 1e-3, no other hidden mass below the string scale", "field-theory formula for the condensate", "one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8750_r8831_stored_data_of_integration_33", "agents/opus-5.5-high/scripts/hidden_su3_test.py", "agents/opus-5.5-high/scripts/hidden_su3_condensate.py", "agents/opus-5.5-high/data/hidden_su3_condensate.json", "agents/opus-5.5-high/reports/hidden-su3.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8787"
+title = "With c of order one and no constant in W the triplet condensate comes out at about twice the string scale, where the hidden SU(3) would break to SU(2)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8786"]
+assumptions = ["the formula is used outside its safe range", "c of 5 or more puts it below the string scale", "another reading in R8831", "one author, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/hidden_su3_condensate.py", "agents/opus-5.5-high/data/hidden_su3_condensate.json", "agents/opus-5.5-high/reports/hidden-su3.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8788"
+title = "1AC4FB002B50 (M19) has zeros of all its 32 F equations with D = 0 on 58 vevs neutral under the hidden SU(3), one of them followed from degree 7 to 9 with V < 1e-133"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8785"]
+assumptions = ["GENERIC, not a string vacuum: cubic sizes exact, phases and every higher coefficient DRAWN", "three draws; 18 of 20 starts end in a zero in the first", "the series does not decrease: 1.5, 0.03, 0.33, 1.4, 0.53, 0.52 and 1.1 from degree 3 to 9, and some vev changes by a factor of up to 2.15 between degrees", "18 real flat directions", "one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8750_r8831_stored_data_of_integration_33", "agents/opus-5.5-high/scripts/hidden_su3_test.py", "agents/opus-5.5-high/scripts/hidden_su3_zero.py", "agents/opus-5.5-high/scripts/hidden_su3_walk.py", "agents/opus-5.5-high/scripts/hidden_su3_follow.py", "agents/opus-5.5-high/data/hidden_su3_point.json", "agents/opus-5.5-high/reports/hidden-su3.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8789"
+title = "At the followed zero of 1AC4FB002B50 (M19) the superpartner scale of its own hidden group, about 4e4 GeV, misses the forces by 4.6 to 4.7 in 1/alpha and does not give the Yukawa ratio asked by the Higgs mass"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8788", "R8786"]
+assumptions = ["c = 1; 4.4 to 5.1 with c from 10 to 0.01, about 3.3 with a constant in W put by hand", "twelve end points: 2.6 to 5.3, and 4.6 to 5.3 in the five with the proton above its limits", "choosing m_S does not mend it: 2.0 at best, near 1e9 GeV", "y_b/y_t of 2.8 to 3.5 against 0.05 to 0.1", "free directions were moved towards the forces: fitted, not predicted", "one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8750_r8831_stored_data_of_integration_33", "agents/opus-5.5-high/scripts/hidden_su3_final.py", "agents/opus-5.5-high/scripts/hidden_su3_walk.py", "agents/opus-5.5-high/data/hidden_su3_point.json", "agents/opus-5.5-high/reports/hidden-su3.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8790"
+title = "In 20 bounded local starts 3D9BBDB6B447 (M15) gives no zero neutral under its hidden SU(3) with vevs up to 0.45"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8785"]
+assumptions = ["A LOCAL SEARCH, NOT A NO-GO; with vevs up to 0.6 a few appear at the bound and without control of the series", "the starts are not stored in the repository", "one author, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/hidden_su3_walk.py", "agents/opus-5.5-high/reports/hidden-su3.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8791"
+title = "On class-zero vevs W vanishes at every perturbative degree, and one condensate leaves the dilaton without a minimum"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8780"]
+assumptions = ["W = 0 is symbolic: W has class t and every product of these vevs class zero; the statement on the dilaton is heuristic", "stabilisation by K or by breaking the symmetry is not studied", "one author, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/hidden_su3_condensate.py", "agents/opus-5.5-high/reports/hidden-su3.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8820"
+title = "Rule for any level k and order of the class t of W: 2 C_eff(hidden) = k C_eff(colour), with C_eff = C minus the light pairs weighted by the powers of m_3/2 in their mass"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8442"]
+assumptions = ["modulo the order of t; colour and weak at level 2; for even k, C_eff = (k/2) C_eff(colour)", "agrees with R8780, derived with another count and another code by the same model", "NOT NEW as an idea: R8830", "one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8750_r8831_stored_data_of_integration_33", "agents/opus-5.5-high/scripts/hidden_index_test.py", "agents/opus-5.5-high/scripts/hidden_index_rule.py", "agents/opus-5.5-high/data/hidden_index_rule.json", "agents/opus-5.5-high/reports/hidden-index.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8821"
+title = "The axion couples in proportion to the levels for every character of the full label group in 52 contents, 143 hidden factors"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = []
+assumptions = ["exact integers; it covers characters of any order at once, not only the stored ones", "the half turn W -> -W is not included (R8823)", "without the gauginos of the roots mixed with the weak force seven contents would fail", "one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8750_r8831_stored_data_of_integration_33", "agents/opus-5.5-high/scripts/hidden_index_test.py", "agents/opus-5.5-high/scripts/hidden_index_rule.py", "agents/opus-5.5-high/data/hidden_index_rule.json", "agents/opus-5.5-high/reports/hidden-index.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8822"
+title = "With t of even order and an odd C_eff of colour no hidden group of odd level can condense without light charged matter that breaks or outlives the symmetry"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8820"]
+assumptions = ["the usual light lists: none, {Q}, {u, d}, {L, e} and two weak triplets", "one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8750_r8831_stored_data_of_integration_33", "agents/opus-5.5-high/scripts/hidden_index_test.py", "agents/opus-5.5-high/scripts/hidden_index_rule.py", "agents/opus-5.5-high/data/hidden_index_rule.json", "agents/opus-5.5-high/reports/hidden-index.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8823"
+title = "In E16B8B00F3E2 (M6) all 152 half-turn elements give the level-one SU(2) an anomaly of plus or minus a quarter turn, and the level-two SU(2) that of colour"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8822"]
+assumptions = ["exact integers; one content", "one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8750_r8831_stored_data_of_integration_33", "agents/opus-5.5-high/scripts/hidden_index_test.py", "agents/opus-5.5-high/scripts/hidden_index_even.py", "agents/opus-5.5-high/data/hidden_index_even.json", "agents/opus-5.5-high/reports/hidden-index.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8824"
+title = "The superpartner scale of one condensate falls as exp(-2 pi x / r) with r = C_eff / k, the number that the anomaly fixes modulo (order of t) / k"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8820"]
+assumptions = ["supposes that m_S is the gravitino mass and that W = 0 without the condensate", "one unit of x moves m_S by 2.73 / r decades; an unknown string threshold does the same", "one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8750_r8831_stored_data_of_integration_33", "agents/opus-5.5-high/scripts/hidden_index_test.py", "agents/opus-5.5-high/scripts/hidden_index_scale.py", "agents/opus-5.5-high/data/hidden_index_scale.json", "agents/opus-5.5-high/reports/hidden-index.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8825"
+title = "Bands of the superpartner scale and number of heavy pairs needed for each light list, order, level and C_eff, before looking at any content"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8824", "R8741"]
+assumptions = ["one loop, no string thresholds, coefficients of order one, field-theory formula of the condensate", "every hidden mass at the string scale, the most favourable case", "lists of pairs, not contents known to have the symmetry", "one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8750_r8831_stored_data_of_integration_33", "agents/opus-5.5-high/scripts/hidden_index_test.py", "agents/opus-5.5-high/scripts/hidden_index_scale.py", "agents/opus-5.5-high/data/hidden_index_scale.json", "agents/opus-5.5-high/reports/hidden-index.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8826"
+title = "Among 833 of 838 contents only 5795984B7C04 and 864CF24FB595 have a hidden SU(5) of level one, and none a larger simple group; neither has a safe symmetry with one light Q pair"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8745"]
+assumptions = ["at most two pairs left to K in the search of characters", "the group of five contents is not known: 77AC66683805 and its two variants, w409327232926 and 34D17760649D", "one author, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/hidden_index_count.py", "agents/opus-5.5-high/data/hidden_index_groups.json", "agents/opus-5.5-high/reports/hidden-index.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8827"
+title = "With one light Q pair every level-one condensate available in these contents has the same exponent, so no race of two condensates fixes the coupling at a useful scale"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8820", "R8826"]
+assumptions = ["registered as numerical, not symbolic: it needs the list of groups of R8826", "groups of higher level available here have r = 1 or less, and two condensates in balance follow the smaller r", "an SU(5), a stabilisation by K or a broken symmetry stay open", "one author, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/hidden_index_rule.py", "agents/opus-5.5-high/scripts/hidden_index_scale.py", "agents/opus-5.5-high/data/hidden_index_scale.json", "agents/opus-5.5-high/data/hidden_index_groups.json", "agents/opus-5.5-high/reports/hidden-index.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8828"
+title = "D5399B351EE1 and 774B35277CC6 (M18) keep a hidden SU(2) without light doublets, with D = 0, margin +4, rank-three families and only the Q pair light"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8820", "R8602"]
+assumptions = ["exact integers, 40 contents with {Q} counted but for one without a file of charges; other symmetries may add more", "a positive margin is not a solution: no zero was searched with that SU(2) kept", "one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8750_r8831_stored_data_of_integration_33", "agents/opus-5.5-high/scripts/hidden_index_test.py", "agents/opus-5.5-high/scripts/hidden_index_count.py", "agents/opus-5.5-high/data/hidden_index_count.json", "agents/opus-5.5-high/reports/hidden-index.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8829"
+title = "The masses of the heavy hidden matter lower the condensate: at their least powers with one common vev size the forces miss by 3.6 to 5.5 in D5399B351EE1, M15 and M19, and by 10 or more in M18"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8828", "R8785", "R8824"]
+assumptions = ["one common vev size from 0.2 to 0.5 and couplings of order one; vevs of different sizes could do better", "one loop", "one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8750_r8831_stored_data_of_integration_33", "agents/opus-5.5-high/scripts/hidden_index_masses.py", "agents/opus-5.5-high/data/hidden_index_masses.json", "agents/opus-5.5-high/reports/hidden-index.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8830"
+title = "The link between a discrete R anomaly and the beta function of the hidden group was published for Z4^R in 2011"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "literature"
+state = "active"
+date = "2026-12-27"
+depends_on = []
+assumptions = ["arXiv:1102.3595 equates the anomaly with the exponent of the condensate and gets a condition on 3 N_c - N_f; it fixes the coupling with K", "what is added here: light visible pairs, levels, and the application to the stored contents; NO CLAIM OF NOVELTY", "one author, unreviewed"]
+evidence = ["arXiv:1102.3595", "arXiv:hep-th/9710105", "agents/opus-5.5-high/reports/hidden-index.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8831"
+title = "A light triplet pair of class zero and the smaller pure group have the same exponent, which explains the string-scale triplet condensate of R8787"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-27"
+depends_on = ["R8824", "R8787"]
+assumptions = ["one author, unreviewed"]
+evidence = ["agents/opus-5.5-high/scripts/hidden_index_scale.py", "agents/opus-5.5-high/reports/hidden-index.md", "notes/e6-transposition-331.md"]

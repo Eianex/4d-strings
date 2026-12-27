@@ -50,7 +50,8 @@ def rational(t):
     return out
 
 
-def fine(base, S, z, digits=60, steps=40):
+def fine(base, S, z, digits=60, steps=40, scaled=False):
+    # scaled: every row of the Newton system divided by its size, for conditions of very different degree
     m, S = base.m, sorted(S)
     frac = rational(base.t)
     base.t.I[:] = [(a, d, u, np.array([float(x) for x in c])) for a, d, u, c in frac]
@@ -120,7 +121,12 @@ def fine(base, S, z, digits=60, steps=40):
         rows += [np.c_[j.real, -j.imag], np.c_[j.imag, j.real]]
         rhs += [mp.re(a) for a in f] + [mp.im(a) for a in f]
         big = max(abs(a) for a in rhs)
-        s = np.linalg.lstsq(np.concatenate(rows), np.array([float(a / big) for a in rhs]), rcond=1e-15)[0]
+        rows, rhs = np.concatenate(rows), np.array([float(a / big) for a in rhs])
+        if scaled:
+            k = np.linalg.norm(rows, axis=1)
+            k[k < 1e-40] = 1
+            rows, rhs = rows / k[:, None], rhs / k
+        s = np.linalg.lstsq(rows, rhs, rcond=1e-11 if scaled else 1e-15)[0]
         zz = [a - big * mp.mpc(s[i], s[i + len(S)]) for i, a in enumerate(zz)]
     return dict(zip(S, zz, strict=True)), {"V": mp.nstr(size, 3), "largest D": mp.nstr(max(abs(a) for a in d), 3), "largest F": mp.nstr(max([abs(a) for a in f] or [0]), 3), "terms": len(e.list), "invariants": len(frac), "state": st, "double": err}
 

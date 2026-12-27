@@ -58,7 +58,8 @@ def test_equal_masses():
     xs = np.arange(16, 21, 0.5)
     assert 8.5 < min(n.tied(g, 0, x)[0] for x in xs) < 8.7 and 8.5 < n.miss({}, ("fermion",), xs=np.arange(19.5, 21, 0.05))[0] < 8.7
     assert 0.5 < min(n.tied(g, 10 * log(10), x)[0] for x in xs) < 0.9
-    assert n.tied(n.TIES["2532, inner point"], 0, 9, floor=1e8)[0] < 1e-6
+    assert min(n.tied(n.TIES["2532, inner point"], 0, x, floor=1e8)[0] for x in n.XS) < 1e-6
+    assert min(n.tied(n.TIES["2532, inner point"], 0, x, low={"Q": 1e10, "T": 1e10, "O": 1e10})[0] for x in n.XS) > 0.9
 
 
 def test_proton_and_higgs():

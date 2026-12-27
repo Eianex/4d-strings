@@ -229,7 +229,7 @@ def miss(content, spins, floor=1e3, loops=2, xs=XS, other=None):
     return best
 
 
-TIES = {"610, region": ({"Q": 1, "u": 1, "e": 1}, {"d": 10, "L": 10}, {"O": 1, "X": 1, "T": 1}),    # equal labels of the mass terms: `labels`
+TIES = {"610, region": ({"Q": 1, "u": 1, "e": 1}, {"d": 10, "L": 10}, {"O": 1, "X": 1, "T": 1}),    # equal labels of the mass terms: `labels` (there the sextet pair S is called S')
         "2532, inner point": ({"T": 1, "O": 1}, {"S": 1, "E": 1}, {"Q": 1}, {"T": 1}, {"u": 1}, {"e": 2}, {"d": 3}, {"L": 5})}
 
 
@@ -244,8 +244,8 @@ def labels(model, point, groups, cache="/tmp/charge-rule"):
     return out
 
 
-def tied(groups, spread, x, floor=1e3, loops=2, scalars=None, above=1e15):
-    """Least miss at this x when the fermion pairs of each group {type: number} have logarithms that differ by at most `spread`; scalars {type: number} are free above `above`."""
+def tied(groups, spread, x, floor=1e3, loops=2, scalars=None, above=1e15, low=None):
+    """Least miss at this x when the fermion pairs of each group {type: number} have logarithms that differ by at most `spread`; scalars {type: number} are free above `above`; low {type: its own floor}."""
     big = tr.string_mass(x)
     top = log(big / floor)
     keys = [(i, t) for i, g in enumerate(groups) for t in g]
@@ -262,7 +262,7 @@ def tied(groups, spread, x, floor=1e3, loops=2, scalars=None, above=1e15):
                 v[p], v[q] = 1, -1
                 rows.append(v)
                 rhs.append(spread)
-    s = linprog(np.r_[np.zeros(len(keys)), 1], A_ub=np.array(rows), b_ub=np.array(rhs), bounds=[(0, top if isinstance(i, int) else log(big / above)) for i, _ in keys] + [(0, None)], method="highs")
+    s = linprog(np.r_[np.zeros(len(keys)), 1], A_ub=np.array(rows), b_ub=np.array(rhs), bounds=[(0, min(top, log(big / (low or {}).get(t, floor))) if isinstance(i, int) else log(big / above)) for i, t in keys] + [(0, None)], method="highs")
     return s.fun, {f"{t}{i}": float(v) for (i, t), v in zip(keys, s.x, strict=False)}
 
 
@@ -331,7 +331,7 @@ def dangerous(kind):
     return {r: {f"B = {q[0]}, L = {q[1]}": v for q, v in d.items()} for r, d in sorted(mediators(kind).items()) if len({q[0] for q in d}) > 1}
 
 
-HEAVY = {"Q": (3, 2, 1), "u": (-3, 1, -4), "d": (-3, 1, 2), "L": (1, 2, -3), "e": (1, 1, 6), "X": (3, 2, -5), "E": (1, 3, 6), "S": (6, 1, 4), "S'": (6, 1, -2), "T": (1, 3, 0), "O": (8, 1, 0)}
+HEAVY = {"Q": (3, 2, 1), "u": (-3, 1, -4), "d": (-3, 1, 2), "L": (1, 2, -3), "e": (1, 1, 6), "X": (3, 2, -5), "E": (1, 3, 6), "S": (6, 1, -4), "S'": (6, 1, 2), "T": (1, 3, 0), "O": (8, 1, 0)}
 
 
 def kept(kinds):
@@ -421,7 +421,8 @@ def main():
         sc = {t: n for (t, s), n in m[{"6": "610 gauge", "2": "2532 inner"}[name[0]]].items() if s == "scalar" and n}
         best = lambda **k: round(min(tied(g, x=x, **k)[0] for x in np.arange(0.5, 25, 0.5)), 2)  # noqa: B023, E731
         res["ties"][name] = {"least miss by largest ratio inside a group, 10^n": {n: best(spread=n * log(10)) for n in (0, 2, 4, 6, 8, 10, 11, 12)}, "equal masses, scalars above": {f"{a:.0e}": best(spread=0, scalars=sc, above=a) for a in (1e4, 1e8, 1e12, 1e14, 1e15, 9.1e15)},
-                             "equal masses, every pair above": {f"{a:.0e}": best(spread=0, floor=a) for a in (1e3, 1e8, 1e9, 1e10, 1e12)}}
+                             "equal masses, every pair above": {f"{a:.0e}": best(spread=0, floor=a) for a in (1e3, 1e8, 1e9, 1e10, 1e12)},
+                             "equal masses, only Q, T and O above": {f"{a:.0e}": best(spread=0, low={"Q": a, "T": a, "O": a}) for a in (1e8, 1e9, 1e10, 1e12)}}
         print(name, res["ties"][name], flush=True)
     res["models"] = models()
     (DATA / "no_partners.json").write_text(json.dumps(res, indent=0))

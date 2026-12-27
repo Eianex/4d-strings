@@ -111,6 +111,65 @@ class Point:
             out.append((2 * r.cost, r.x))
         return sorted(out, key=lambda t: t[0])
 
+    def torus(self, rng, tries, seconds=240):
+        """F = 0 first, without D and without bounds, then the D terms by the convex minimum of sum |v|^2 - xi.s over the complexified charges (Kempf and Ness): F = 0 is not touched by it.
+        By the theorem of Bernstein a generic system has a zero with every vev non-zero when every group of k equations spans at least k dimensions, the `strong rank` of the set."""
+        from scipy.optimize import minimize
+
+        n, t0 = len(self.S), time.time()
+        P = np.eye(n) - self.Q @ np.linalg.pinv(self.Q)                       # neutral directions of the logarithms
+        out = []
+        for _ in range(tries):
+            if time.time() - t0 > seconds:
+                break
+            z0 = np.r_[rng.normal(-1, rng.uniform(0.3, 2), n), 2 * np.pi * rng.random(n)]
+
+            def fun(z):
+                f = self.parts(z)[0] / self.sizes(z)[0]
+                return np.r_[f.real, f.imag]
+
+            def jac(z):
+                f, jf, _, _ = self.parts(z)
+                w, jw = self.sizes(z)
+                a = np.hstack([jf / w[:, None] - (f / w**2)[:, None] * jw, 1j * jf / w[:, None]])
+                return np.vstack([a.real, a.imag])
+
+            r = least_squares(fun, z0, jac, xtol=1e-15, ftol=1e-15, gtol=1e-15, max_nfev=300)
+            if 2 * r.cost > 1e-20:
+                continue
+            a, s = r.x[:n], np.abs(self.xi).max()
+
+            def pot(x, a=a):
+                e = np.exp(np.minimum(2 * (a + self.Q @ x), 200))
+                return (e.sum() / 2 - self.xi @ x) / s, (self.Q.T @ e - self.xi) / s
+
+            m = minimize(pot, np.linalg.pinv(self.Q) @ (P @ a - a + np.log(s) / 2), jac=True, method="BFGS", options={"gtol": 1e-9, "maxiter": 3000})
+            z = np.r_[a + self.Q @ m.x, r.x[n:]]
+            out.append((float(np.abs(m.jac).max()), float(z[:n].max()), z))
+        return sorted(out, key=lambda t: t[1])
+
+    def shrink(self, z):
+        """Along the zeros of F and D towards smaller vevs: the same equations with a wall for every vev, 5 per cent lower each time; the last wall with an exact zero."""
+        n, s, best = len(self.S), np.abs(self.xi).max(), None
+        while True:
+            top = 0.95 * float(np.exp(z[:n].max()))
+            def fun(z, w=np.log(top)):
+                f, _, D, _ = self.parts(z)
+                f = f / self.sizes(z)[0]
+                return np.r_[f.real, f.imag, D / s, np.maximum(z[:n] - w, 0)]
+
+            def jac(z, w=np.log(top)):
+                f, jf, _, jd = self.parts(z)
+                u, ju = self.sizes(z)
+                a = np.hstack([jf / u[:, None] - (f / u**2)[:, None] * ju, 1j * jf / u[:, None]])
+                return np.vstack([a.real, a.imag, np.hstack([jd, np.zeros_like(jd)]) / s, np.hstack([np.diag((z[:n] > w).astype(float)), np.zeros((n, n))])])
+
+            r = least_squares(fun, z, jac, xtol=1e-15, ftol=1e-15, gtol=1e-15, max_nfev=400)
+            if 2 * r.cost > 1e-18:
+                break
+            z, best = r.x, top
+        return best, z
+
     def refine(self, z, digits=60):
         """Newton with minimal steps in high precision; (V, z, smallest over largest singular value of the equations)."""
         mp.mp.dps = digits
@@ -161,6 +220,12 @@ class Point:
 
         self.mats = [(n, [[low(e) for e in r] for r in ent], w) for n, ent, w in M.blocks] + [(n, [[low(e) for e in r] for r in ent], 3) for n, hs in M.yuk.items() for ent in hs]
         self.rest = {x: low([x]) for x in self.X if x not in self.eq}
+        from scipy.optimize import linprog
+
+        n = len(self.S)
+        r = linprog(np.r_[np.zeros(n), 1], A_ub=np.hstack([np.eye(n), -np.ones((n, 1))]), b_ub=np.zeros(n), A_eq=np.hstack([self.Q.T, np.zeros((self.Q.shape[1], 1))]), b_eq=self.xi, bounds=[(0, None)] * (n + 1), method="highs")
+        self.floor = float(np.sqrt(r.fun))
+        print("smallest possible largest vev with D = 0 alone", round(self.floor, 3), flush=True)
         print("lowest degree of the equations above K", {x: v and v[0] for x, v in self.rest.items()}, flush=True)
 
     def look(self, z, rng):
@@ -181,15 +246,19 @@ def main(phases, gam, index, sets, number, coup, zeros, K, draws, starts, out):
     t0 = time.time()
     p = Point(phases, gam, int(index), sets, int(number), coup, zeros, int(K))
     p.tables()
-    res = {"set": [int(i) for i in p.S], "equations": [int(x) for x in p.eq], "K": int(K), "points": []}
+    res = {"set": [int(i) for i in p.S], "equations": [int(x) for x in p.eq], "K": int(K), "least largest vev by D alone": p.floor, "draws": [], "points": []}
     for seed in range(int(draws)):
         rng = np.random.default_rng(seed)
         p.draw(rng)
-        got = p.solve(rng, int(starts))
-        print("draw", seed, "best V", [f"{v:.1e}" for v, _ in got[:6]], f"{time.time() - t0:.0f} s", flush=True)
+        got = p.torus(rng, int(starts))
+        print("draw", seed, "zeros of F", len(got), "[D miss, largest vev]", [(f"{a:.0e}", round(float(np.exp(b)), 3)) for a, b, _ in got[:8]], f"{time.time() - t0:.0f} s", flush=True)
+        got = sorted((p.shrink(z) for a, _, z in got[:25] if a < 1e-3), key=lambda t: max(t[1][: len(p.S)]))
+        print("   walls passed", [a for a, _ in got], "largest vevs", [round(float(np.exp(max(z[: len(p.S)]))), 2) for _, z in got], f"{time.time() - t0:.0f} s", flush=True)
+        got = [(0, z) for _, z in got]
+        res["draws"].append({"draw": seed, "zeros": len(got), "least largest vev found": round(float(np.exp(max(got[0][1][: len(p.S)]))), 3) if got else None})
         seen = 0
         for v0, z in got:
-            if v0 > 1e-20 or seen >= 3:
+            if seen >= 2:
                 break
             V, z, cond, shape = p.refine(z)
             if V > mp.mpf(10) ** -50:

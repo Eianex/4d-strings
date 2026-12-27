@@ -20,7 +20,7 @@ import mpmath as mp
 import numpy as np
 
 
-def full(p, late, seed):
+def full(p, late, seed, top=8):
     """Add the late equations: {field: [monomial words]}; a number per invariant of the multiplets."""
     c, n = p.t.c, p.t.n
     at = {c.name[j]: i for i, j in enumerate(p.t.on)}
@@ -32,6 +32,8 @@ def full(p, late, seed):
                 a, _, b = x.partition("^")
                 e[at[a]] += int(b or 1)
             fl = [c.name.index(f), *(p.t.on[i] for i in np.repeat(np.arange(n), e))]
+            if len(fl) <= top:                                          # already in the program
+                continue
             rows[tuple(sorted(c.comp[j][0] for j in fl))].append((c.name.index(f), e, c.vector(fl), len(fl)))
     p.k, p.e, new = list(p.k), list(p.e), 0
     for ids, r in sorted(rows.items()):

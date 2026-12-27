@@ -80,9 +80,12 @@ def top(z):
     return float(np.abs(z).max(initial=0))
 
 
-def proton(q, hd):
-    """Sizes of uude and QQQL among the light fields (string units), direct and through the heavy triplets."""
-    li, x = q.li, {}
+def proton(q, hd, up=None):
+    """Sizes of uude and QQQL among the light fields (string units), direct and through the heavy triplets.  UP: light up Yukawa matrix (Q, u); then also the entries without the top."""
+    li, x = dict(q.li), {}
+    if up is not None:                                                  # mass basis of the up quarks, the top first
+        a, _, b = np.linalg.svd(up)
+        li["Q"], li["u"] = li["Q"] @ a.conj(), b.conj().T
     lep = np.delete(li["L"], hd, 1)
     k = 3
     inv = np.linalg.pinv(q.mass["d"], rcond=1e-13)                      # rows db, columns d
@@ -95,8 +98,11 @@ def proton(q, hd):
     qq = np.einsum("abh,ai,bj->ijh", q.t("Q", "Q", "db", most=k), li["Q"], li["Q"])
     ql = np.einsum("abh,ai,bj->ijh", q.t("Q", "L", "d", most=k), li["Q"], lep)
     x["u e T, u d T, Q Q T, Q L T"] = [top(z) for z in (ue, ud, qq, ql)]
-    x["uude by triplets"] = top(np.einsum("ijh,hg,klg->ijkl", ue, inv, ud))
-    x["QQQL by triplets"] = top(np.einsum("ijh,hg,klg->ijkl", qq, inv, ql))
+    r, w = np.einsum("ijh,hg,klg->ijkl", ue, inv, ud), np.einsum("ijh,hg,klg->ijkl", qq, inv, ql)
+    r = (r - r.transpose(2, 1, 0, 3)) / 2                               # u e u d: antisymmetric in the two u (colour)
+    x["uude by triplets"], x["QQQL by triplets"] = top(r), top(w)
+    if up is not None:
+        x["the same without the top"] = [top(r[1:, :, 1:]), top(w[1:, 1:, 1:])]
     x["dimension 4: u d d, Q L d, L L e"] = [top(np.einsum("ijh,hk->ijk", ud, li["d"])), top(np.einsum("ijh,hk->ijk", ql, li["d"])), top(np.einsum("abh,ai,bj,hk->ijk", q.t("L", "L", "e", most=k), lep, lep, li["e"]))]
     big = max(x[z] for z in ("uude direct", "QQQL direct", "uude by triplets", "QQQL by triplets"))
     x["least m_S of the bound, GeV"] = big * 2.7e-3 / 1e-31 / MS
@@ -160,13 +166,14 @@ def main(labels, fields, cache, high, src, draw, tag, out, draws, nm=7, ny=5):
         assert len(hu) == 1 and len(hd) == 1, (hu, hd)
         hu, hd = hu[0], hd[0]
         lep = np.delete(q.li["L"], hd, 1)
-        yuk = {}
+        yuk, mat = {}, {}
         for tag, ty, l3 in (("up", ("Q", "u", "H"), [q.li["Q"], None, q.li["H"][:, [hu]]]), ("down", ("Q", "d", "L"), [q.li["Q"], q.li["d"], q.li["L"][:, [hd]]]), ("leptons", ("L", "e", "L"), [lep, q.li["e"], q.li["L"][:, [hd]]])):
             z = q.t(*ty, most=int(ny))
             cut = [w if w is None else np.where(np.abs(w).max(1, keepdims=True) > 1e-6, w, 0) for w in l3]
             added[tag] = late(q, ty, z, cut, mons, int(ny), 4, 3)
             w = [np.eye(z.shape[1]) if w is None else w for w in l3]
-            yuk[tag] = ph.numbers(np.einsum("abc,ai,bj,c->ij", z, w[0], w[1], w[2][:, 0]))
+            mat[tag] = np.einsum("abc,ai,bj,c->ij", z, w[0], w[1], w[2][:, 0])
+            yuk[tag] = ph.numbers(mat[tag])
         masses = {}
         for k in "QdeL":
             v = np.linalg.svd(q.mass[k], compute_uv=False)
@@ -177,7 +184,7 @@ def main(labels, fields, cache, high, src, draw, tag, out, draws, nm=7, ny=5):
             added[k] = late(q, (c.type[j[0]],) * 2, z, [None, None], mons, int(nm), 8)
             masses[k] = [2 * float(abs(z.sum()))]
         o = {"draw": 100 + s, "light": {k: v.shape[1] for k, v in q.li.items()}, "masses, GeV": {k: [float(f"{z * MS:.3g}") for z in w] for k, w in masses.items()}, **yuk, "H_u": [c.name[q.st["H"][i]] for i in np.flatnonzero(np.abs(q.li["H"][:, hu]) > 1e-6)], "H_d": [c.name[q.st["L"][i]] for i in np.flatnonzero(np.abs(q.li["L"][:, hd]) > 1e-6)],
-             "terms beyond the first tensors": {k: [z[0] + f" ({z[1]} vevs)" for z in v[:8]] for k, v in added.items() if v}, "forces": forces(fo, masses), "proton": proton(q, hd), "neutrinos": neutrinos(q, hu, hd)}
+             "terms beyond the first tensors": {k: [z[0] + f" ({z[1]} vevs)" for z in v[:8]] for k, v in added.items() if v}, "forces": forces(fo, masses), "proton": proton(q, hd, mat["up"]), "neutrinos": neutrinos(q, hu, hd)}
         res["draws"].append(o)
         print(json.dumps(o), f"{time.time() - t0:.0f} s", flush=True)
         json.dump(res, open(out, "w"))

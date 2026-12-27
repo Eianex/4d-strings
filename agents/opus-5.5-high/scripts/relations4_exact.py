@@ -61,7 +61,8 @@ def high(*a):
     sys.modules["m12_ref"] = m12_higher                                    # its name on the branch of m12-higher
     import m4_exact_coefficients as mc
 
-    mc.main(*a)
+    mc.main(*a)                                                            # since 27 Dec 2026 closed values need a certain rational and the file is checked against the hidden symmetry (task degree6-audit);
+    #                                                                        the stored file still has the 11 closed values of degree 6 left out, as the stored zeros used it: see data/degree6_audit_m15.json
 
 
 if __name__ == "__main__":

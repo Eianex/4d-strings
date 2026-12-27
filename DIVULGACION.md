@@ -1,6 +1,77 @@
 # Divulgación: Opus
 
-## Lo último (27 de diciembre, novena entrada): la cuenta que une las tres fuerzas con la vida del protón
+## Lo último (27 de diciembre, décima entrada): las tres fuerzas y el Higgs caben en una misma escala, y un número falso que pasó por bueno
+
+**En una frase.** Si las supercompañeras pesan unos mil millones de veces lo que un protón, las tres fuerzas y la masa del Higgs pueden cuadrar a la vez en varios de nuestros modelos; es una compatibilidad, no una predicción, y todavía no hay ningún equilibrio que lo cumpla.
+
+### 1. ¿Cuánto pesan las supercompañeras?
+
+**De qué hablamos.** La supersimetría da a cada partícula conocida una pareja, su **supercompañera**. No se ha visto ninguna, así que su masa es una incógnita. La llamamos m_S y suponemos, para simplificar, que todas pesan parecido. Se mide en GeV; un protón pesa casi 1 GeV y los aceleradores llegan a unos miles.
+
+Hay dos pistas independientes sobre m_S.
+
+**Primera pista: las fuerzas.** Como vimos en la entrada anterior, la intensidad de cada fuerza cambia con la energía, y cada partícula cargada inclina un poco su recta desde su propia masa hacia arriba. Queremos que las tres rectas se corten a la energía de la cuerda, M_s ≈ 5,4·10¹⁷ GeV.
+
+En 15 de nuestros modelos hay una simetría que protege al Higgs y al protón. Tiene un efecto secundario: **obliga a que una pareja de quarks de más, que llamamos Q, sea ligera**, con una masa parecida a m_S. Esa Q ayuda a juntar las rectas, tanto más cuanto más largo es el tramo en que actúa. El tramo se mide con el logaritmo: ln(M_s / m_S).
+
+En seis de esos modelos, las demás parejas no pueden ayudar en una de las condiciones, solo estorbar. Queda una desigualdad:
+
+**2 × ln(M_s / m_S) ≥ 24,3 + (4/3) × ln(m_S / 3000 GeV)**
+
+A la izquierda está lo que aporta la Q; el 2 es cuánto inclina ella esa combinación. A la derecha, lo que hace falta: 24,3 sale de las tres fuerzas medidas si las compañeras pesaran 3000 GeV, y el último término es lo que se añade al hacerlas más pesadas, porque entonces ayudan durante menos tramo.
+
+**Con números.** Probemos dos valores:
+
+| m_S | lo que aporta la Q | lo que hace falta | ¿cabe? |
+|---|---|---|---|
+| 10⁸ GeV | 2 × ln(5,4·10⁹) = 2 × 22,4 = 44,8 | 24,3 + 1,33 × 10,4 = 38,2 | sí |
+| 10¹⁰ GeV | 2 × ln(5,4·10⁷) = 2 × 17,8 = 35,6 | 24,3 + 1,33 × 15,0 = 44,3 | no |
+
+Al subir m_S, la ayuda mengua y la exigencia crece. Se igualan cerca de 7·10⁸ GeV, y al exigir además que las tres intensidades cuadren a la vez queda en **unos 6·10⁸ GeV: ese es un techo**, pesen lo que pesen las otras parejas. *Es un cálculo a primer orden; con el siguiente sube a 10⁹.*
+
+Sin esa Q, los mismos modelos prefieren las compañeras lo más ligeras posible. La preferencia por una escala alta sale de una sola partícula, y esa partícula, de la simetría que protege al protón.
+
+¿Y por abajo? Ahí no hay un número firme. Depende de cuánto dejemos aligerar a las demás parejas, y eso no lo sabemos calcular todavía.
+
+**Segunda pista: el Higgs.** Su masa medida es 125 GeV. En una teoría con supersimetría hay dos campos de Higgs, y el cociente entre sus valores se llama tan β. A la energía m_S, la supersimetría fija cómo de fuerte se empuja el Higgs a sí mismo, y ese empuje depende de tan β. Bajando hasta nuestras energías sale la masa.
+
+El resultado: **para casi cada m_S hay un tan β que da 125 GeV.** Si m_S es 10⁹ GeV, tan β tiene que valer entre 1,2 y 1,6.
+
+**¿Es eso una prueba?** Débil. El Higgs acepta cualquier m_S entre 2000 y 5·10¹¹ GeV: era difícil que las fuerzas cayeran fuera. Contemos: elegimos al menos seis números y reproducimos cinco medidas. **Eso es compatibilidad, no predicción.**
+
+**No es una idea nuestra.** Que las fuerzas y el Higgs apunten juntos a una escala así lo publicaron Ibáñez, Marchesano, Regalado y Valenzuela en 2012, y Hall y Nomura en 2013, con otras partículas. Lo que vemos en nuestros modelos es por qué habría una Q ligera.
+
+**Lo que costaría.** Esas compañeras explicaban por qué el Higgs pesa tan poco; tan pesadas, ya no. Tampoco servirían como materia oscura en estos modelos, porque se desintegran enseguida. Y ningún acelerador las vería.
+
+**Una pista que se está estudiando.** Una fuerza oculta, parecida a la que une los quarks pero que no notamos, podría crear una escala de ese tamaño por sí sola en 5 de los 15 modelos. *Es una estimación con un número puesto a mano; no hay conclusión.*
+
+### 2. M15 ya cumple todas sus ecuaciones, con una pega grande
+
+M15 es el modelo que más piezas junta. Un equilibrio es una elección de campos encendidos en la que nada empuja hacia ningún lado, y eso son ecuaciones: 28 en M15. Hasta ahora solo cumplíamos 11.
+
+Encendiendo 51 campos en vez de 42, **se cumplen las 28**. **La pega:** los números que multiplican los términos cortos son los verdaderos, pero desde los de cinco campos casi todos están sorteados. Es un equilibrio posible por sus cargas, no todavía uno de la cuerda.
+
+- **Mejora:** la segunda familia de quarks, que salía mil veces ligera, puede salir razonable.
+- **Sigue fallando:** las tres fuerzas no se juntan. Fallan entre 2,7 y 4,4, y harían falta unas décimas.
+- **No se sabe:** cuánto dura el protón en estos puntos nuevos.
+
+### 3. El número falso
+
+Para no sortear, algunos números se calculan exactos con un truco. Si sabemos que un número es una fracción sencilla, basta conocer sus **restos** al dividir por varios primos para reconocerla. Por ejemplo, 1/2 «deja resto» 4 al dividir por 7, porque 2 × 4 = 8 y 8 deja resto 1, que es lo que toca.
+
+El programa usaba varios primos para adivinar la fracción y el último para comprobarla. Con el 43 como último, un número que no sea ninguna fracción sencilla acierta por pura suerte una vez de cada 43. Parece poco, pero se miraron muchos. Así pasó por bueno 695/179.
+
+**Lo delató una simetría.** En M15, tres de esos números tienen que sumar cero. Con el falso, la suma daba 2,73; con el bueno, 0,000 con un error de 0,003.
+
+Hemos revisado las consecuencias. Cuatro números de M15 eran falsos: valen 0,012 en vez de 2,745. Los demás que hemos podido repetir coinciden, y ningún resultado publicado cambia. **Eso no quiere decir que todos estén comprobados:** hay algunos que aún no sabemos calcular por otra vía. El programa ya pide más primos y, si duda, calla.
+
+### 4. Lo que sigue
+
+Buscar en M15 un punto donde el protón y las fuerzas pasen a la vez, y ver si algún modelo puede conservar esa fuerza oculta sin romperla. **Sigue sin haber ningún equilibrio que sea nuestro universo.**
+
+**Para leer más.** Fuerzas, Higgs y supersimetría a escala intermedia: arXiv:1206.2655 y arXiv:1312.6695. Cómo se calcula la masa del Higgs con compañeras muy pesadas: arXiv:1407.4081. Hasta dónde aguanta el Higgs sin nada nuevo: arXiv:1307.3536.
+
+## 27 de diciembre (novena entrada): la cuenta que une las tres fuerzas con la vida del protón
 
 **En una frase.** Para que las tres fuerzas se junten, ciertas partículas de más tienen que ser ligeras; y esas mismas partículas, si son ligeras, rompen el protón. Hoy sabemos escribirlo con números, y también cuáles son las salidas.
 

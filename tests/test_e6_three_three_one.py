@@ -4346,3 +4346,61 @@ def test_r8580_r8694_stored_data_of_integration_31(capsys):
     for name in ("m15-physics", "triangle", "m16"):
         assert "integración 31" in (root / f"{name}.md").read_text(encoding="utf8")
     capsys.readouterr()
+
+
+def test_r8600_r8766_stored_data_of_integration_32(capsys, monkeypatch):
+    """Complete generic zeros of M15, superpartner scale, audit of the closed degree-6 values."""
+    from pathlib import Path
+
+    _program()
+    monkeypatch.setenv("M13_SIZES", "3D9BBDB6B447")
+    import degree6_audit_test
+    import high_scale_test
+    import relations4_test
+
+    for module in (relations4_test, high_scale_test):
+        tests = [f for name, f in vars(module).items() if name.startswith("test_")]
+        assert len(tests) >= 3
+        for f in tests:
+            f()
+    degree6_audit_test.main()
+    # M15: five points with partners at 10 TeV, never within the forces
+    points = [p for p in _stored("relations4_full") if p["key"] == "3D9BBDB6B447"]
+    miss = [p["tuned"]["forces"] for p in points]
+    assert len(points) == 5 and {f[2] for f in miss} == {10000.0}
+    assert 2.6 < min(f[0] for f in miss) and max(f[0] for f in miss) < 4.4
+    assert all(p["equations"] == 28 and len(p["on"]) == 51 for p in points)
+    assert all(0.42 < p["tuned"]["largest"] < 0.5 for p in points)
+    table = {o["key"]: o["unknowns - equations"] for o in _stored("relations4_table")}
+    assert sorted(v for v in table.values() if v < 0) == [-5, -5, -2, -2, -2, -2]
+    assert table["81E8F566CDFC"] == -5
+    # superpartner scale: ceiling, fifteen windows, five crossings with a hidden SU(3)
+    joint = _stored("high_scale_joint")
+    heavy = "one Q pair, heavy pairs d, L, e"
+    assert joint["ceiling"]["loops 1, allowance 0"][heavy] == 8.8
+    assert joint["ceiling"]["loops 2, allowance 0"][heavy] == 9.0
+    rows = joint["joint"]
+    window = [[w for r in rows.values() if (w := r[f"0.01, loops {n}"])] for n in (1, 2)]
+    assert len(rows) == 15 and [len(w) for w in window] == [13, 11]
+    ends = [[r["log10 m_S"] for r in w] for w in window]
+    common = [(max(a for a, _ in e), min(b for _, b in e)) for e in ends]
+    assert common == [(8.6, 8.9), (8.8, 9.2)]
+    assert all(r["inside the Higgs window"] for w in window for r in w)
+    cross = {n: [r[f"m_S = m_3/2 of SU({n}) for P = 0.2^K, by K: with W0, runaway"]["0"][0]
+                 for r in window[0] if f"hidden SU({n})" in r] for n in (2, 3)}  # fmt: skip
+    found = [c for c in cross[3] if c]
+    assert len(found) == 5 and not any(cross[2])
+    assert min(c[0] for c in found) == 8.5 and max(c[1] for c in found) == 9.6
+    # audit: four false values, everything else that can be calculated again agrees
+    audit = _stored("degree6_audit")
+    assert sum(r["cubics"] for r in audit["low"]) == 2050
+    assert max(r["cubics, largest violation"] for r in audit["low"]) < 2e-16
+    differ = {(m, d): len(r["differ"]) for m, z in audit["high"].items() for d, r in z.items()}
+    assert {k: n for k, n in differ.items() if n} == {("M15", "6"): 4}
+    out = _stored("degree6_audit_m15")["rows"]
+    out = [r for r in out if "value of relations-4, taken out" in r]
+    assert sum(abs(abs(r["r"]) - 0.0119) < 1e-4 for r in out) == 4
+    reports = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/reports"
+    for name in ("relations-4", "high-scale", "m16", "z3-contents", "m4-exact"):
+        assert "integración 32" in (reports / f"{name}.md").read_text(encoding="utf8")
+    capsys.readouterr()

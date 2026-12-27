@@ -248,3 +248,12 @@
 ~ceros38|x3D9BBD|siete de los 38
 ~ceros38|xA28750|cinco de los 38
 ~xA28750|m9|otro modelo: solo comparten la raíz del código
+
+~m15cinco|x3D9BBDa|completa lo que les faltaba
+~m15cinco|k19|el primero con todas las ecuaciones
+~k19|x399265|el que más acercaba las fuerzas sobre el papel
+~k19|x909976|tanto margen como M15
+~pesadas|parejak|de aquí sale la pareja Q ligera
+~su3escala|cond|quién puede romper la supersimetría
+~coefaudit|x3D9BBD|los cuatro valores falsos eran suyos
+~coefaudit|x551c37|retira un aviso

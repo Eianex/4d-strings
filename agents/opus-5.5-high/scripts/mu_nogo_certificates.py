@@ -6,7 +6,7 @@ Shared with the first code: the field lists (zero_scan_cache.py). Checked here f
   D          sum |v|^2 q + Tr q = 0 and |v|^2 > 0;  one component for each multiplet; the charges on the vevs have the rank of all the neutral ones;
   products   each one closes charges, torsion and m_i >= 0; the entries of a matrix share no row and no column, and are entries of that matrix;
   number     enough entries for: every H_u but one, every other type of extra pair, three up, three down and three leptons beyond the heavy pairs.
-Pairs eaten by broken vectors are read from the list `eaten` of the cache.
+Pairs eaten by broken vectors are read from the list `eaten` of the cache: every broken root is an entry, a vector and its conjugate eat ONE pair (two were taken off until 27 Dec 2026).
 Run: python FILE CACHE.jsonl SETS.jsonl OUT.json
 """
 
@@ -35,6 +35,14 @@ def rank(rows):
                 rows[i] = [a - f * b for a, b in zip(rows[i], rows[r], strict=True)]
         r += 1
     return r
+
+
+def pairs_eaten(roots):
+    """Each broken root eats one chiral field, R and its conjugate are both in the list: half a pair for each entry."""
+    out = Counter()
+    for t in map(tuple, roots):
+        out[min(t, bar(t))] += 0.5
+    return out
 
 
 def check(c, s):
@@ -67,9 +75,7 @@ def check(c, s):
     need(rank([q[i] for i in on]) == rank(neutral), "every U(1) broken")
     hd = at[s["H_d"]]
     count, longest = Counter(ty), 0
-    eaten = Counter()
-    for t in map(tuple, c["eaten"]):
-        eaten[min(t, bar(t))] += 0.5 if t == bar(t) else 1
+    eaten = pairs_eaten(c["eaten"])
     pairs = {t: min(count[t], count[bar(t)]) for t in count if t != ONE and t >= bar(t)}
     lost = {t: int(eaten[min(t, bar(t))]) for t in (Q, U, D, L, E)}
     size = {}

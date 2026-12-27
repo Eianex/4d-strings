@@ -1,6 +1,6 @@
 # Por qué ningún vacío realiza la protección automática, y el caso que sí sale
 
-Tarea `relations-3`, `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs propuestos R8440 a R8453; solo propuestas. Continúa [relations-2.md](relations-2.md) y corrige una frase suya (sección 1).
+Tarea `relations-3`, `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs propuestos R8440 a R8452; solo propuestas. Continúa [relations-2.md](relations-2.md) y corrige una frase suya (sección 1).
 
 # Resultado
 
@@ -15,7 +15,7 @@ Lo que falla o limita, primero:
 * **Las fuerzas no encajan.** En el punto de M15 fallan por 4,7 en 1/α con las compañeras a 3 TeV. Moviéndose a propósito por las direcciones libres bajan a 3,3, y a 2,2 solo si el acoplo común se hace fuerte (α ≈ 1). Nunca a cero.
 * **Las masas de las familias ligeras tampoco.** En ese punto la segunda familia sale unas mil veces demasiado ligera.
 * Los términos cúbicos llevan su tamaño exacto, pero **sus fases y todo lo de grado 4 a 12 son sorteados**. Es un cero de la forma que permiten las cargas, no un vacío demostrado de la cuerda.
-* **El contenido 10**, con masas por debajo de 20 vevs, @@C10@@.
+* **El contenido 10**, con masas por debajo de 20 vevs, queda **sin decidir**: ningún conjunto pasa en 20 minutos, pero la búsqueda no se agotó.
 
 | pregunta | respuesta | estado |
 |---|---|---|
@@ -84,11 +84,11 @@ Solo números enteros, sin coeficientes. A lo sumo dos parejas con masa de K.
 
 La regla k ≡ 1 se cumple en todas las soluciones encontradas con μ de K, sin haberla impuesto. Es una comprobación de E1 en datos independientes.
 
-De los 34, solo el patrón {Q} puede acercar las fuerzas, y en siete contenidos llega a cero con masas libres sobre 10⁻⁴: M15, M16 = DC325ED092F7, D5399B351EE1, B33DCE8B5871, A2875013B181, 3992656066ED y B5D572C08D8E. M1 pasa con {L,e}, pero sus fuerzas fallan al menos por 2,7. M4 pasa con {L,e} y le ocurre lo mismo (sección 4).
+De los 34, solo el patrón {Q} puede acercar las fuerzas, y en siete contenidos llega a cero con masas libres sobre 10⁻⁴: M15, M16 = DC325ED092F7, D5399B351EE1, B33DCE8B5871, A2875013B181, 3992656066ED y B5D572C08D8E. M1 pasa con {L,e}, pero sus fuerzas fallan al menos por 2,7. M4 también, y falla al menos por 5,4 (sección 4).
 
 *Límites:* en 48 contenidos no recorrí los caracteres que además giran campos ocultos; en los otros nunca dieron una solución con todas las cargas rotas. Tres o más parejas de K, fuera.
 
-**El contenido 10.** @@C10LARGO@@
+**El contenido 10.** Repetí el árbol completo de conjuntos con una sola condición cambiada: cada masa debe salir de un término real de 20 vevs o menos. Con los 42 vevs encendidos, todas las parejas la tienen, así que no hay un «no» inmediato. En 20 minutos y 26 rondas el árbol propuso cerca de mil conjuntos y ninguno sobrevivió: 1875 cortes nuevos porque aparece un término F de más, 28 por una pareja sin masa y 13 por las ecuaciones. **No se agotó: no hay conclusión.** Dentro del orden 4 sigue siendo el único candidato.
 
 ## 4. Las fuerzas antes de elegir masas: la tercera relación
 
@@ -190,7 +190,7 @@ La última fila no vale como teoría débil: α ≈ 1. En el punto de la cuarta 
 
 1. **Sustituir los sorteos por números exactos en M15.** Son solo 11 ecuaciones F: calcular las fases cúbicas y los términos de grado 5, que son los siguientes en tamaño. Si alguno se anula, el cero puede cambiar.
 2. **Fuerzas y Yukawas juntas.** Buscar en las 15 direcciones libres un punto con el top cerca de uno, el tau cerca de 10⁻² y el fallo de fuerzas menor que 1, con 1/α común mayor que 4. Si las dos e y la d de masa cúbica lo impiden, la cota sale de D = 0 y se puede escribir con enteros.
-3. Terminar la búsqueda de conjuntos {Q} en los cuatro contenidos sin respuesta.
+3. Terminar la búsqueda de conjuntos {Q} en los cuatro contenidos sin respuesta, y el árbol del contenido 10 a 20 vevs.
 
 ## Títulos propuestos para el registro
 
@@ -207,7 +207,7 @@ La última fila no vale como teoría débil: α ≈ 1. En el punto de la cuarta 
 * R8450 (numerical): *Light matter of M15 at the zero: three families, one Higgs pair and one Q pair*.
 * R8451 (numerical, order of magnitude): *The forces of M15 miss by 4.7 at the zero and by 3.3 after moving along the free directions at 3 TeV*.
 * R8452 (numerical, drawn coefficients): *M16 has the same light matter; its 53-vev zero is lost at degree 10 and a 47-vev zero survives to degree 12 with a vev of 0.56*.
-* R8453: reservado para el contenido 10; sin resultado que registrar por ahora.
+* R8453 a R8459: libres. El contenido 10 no deja resultado que registrar.
 
 ## Archivos
 

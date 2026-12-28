@@ -10,7 +10,25 @@ from origin19_half_energy import String
 from origin19_half_fall import cubics
 from origin19_half_scalars import fermion_charge
 from origin19_half_spectrum import anomalies, spectrum
-from origin19_road import FAC, Node, blocks, su39, su99, thetas, vectors
+from origin19_road import (
+    AL,
+    FAC,
+    RHO,
+    WL,
+    Z3,
+    Node,
+    blocks,
+    cell,
+    far_period,
+    grid,
+    modulus,
+    plane,
+    ratio,
+    su39,
+    su99,
+    thetas,
+    vectors,
+)
 
 A1 = [[0] * 8, [0, 0, 0, 0, 0, 0, 0, -2]]
 LINES = {0: (A1, [[0] * 8, [0, 0, 0, 1, -1, 0, -1, -1]]), 1: (A1, [[0, 0, 0, 0, 0, 0, -1, -1]] * 2)}
@@ -40,6 +58,22 @@ def test_twisted_two_point_function_at_the_two_known_points():
                 tot = tot + U * (x[0] * r[0] + 2 * x[1] * r[1]) / tau.imag**3 / 3
         F = func(S, [s for s in S.scalars if s[0] == (1, 1, -1)][:1], z, tau)[:, 0]
         assert np.abs(tot / F - 1).max() < 1e-7
+
+
+def quotient(z, tau):
+    p = plane(AL, WL, z[:, None] * RHO, tau, Z3, Z3)
+    return p[1] / p[0]
+
+
+def test_inversion_of_the_theta_quotient_at_a_cusp():
+    """Bug found by Astra (R2424): at large height the old formula passed an absolute control and failed by order one in relative terms.  The heights of the registered tables (3.4 at most) were not affected."""
+    s = quotient(cell(.25 + 6j, .2)[0] + 1, .25 + 6j)
+    old = np.abs(ratio(far_period(s)) - s)
+    assert old.max() < 1e-5 and (old / np.abs(s)).max() > .1
+    assert modulus(s)[1].max() < 1e-12
+    tau = max((t for t, _ in grid(5, 3.4, 7)), key=lambda t: t.imag)
+    s = np.concatenate([quotient(cell(tau, .2)[0] + a * tau + b, tau) for a in range(3) for b in range(3)])
+    assert np.abs(ratio(far_period(s)) / s - 1).max() < 1e-7 and modulus(s)[1].max() < 1e-10
 
 
 def test_mass_integrand_is_modular_away_from_the_special_points():

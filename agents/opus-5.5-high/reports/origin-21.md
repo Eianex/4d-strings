@@ -1,5 +1,7 @@
 # ORIGIN 21: en D = 8, toda media vuelta que viola C cae a un lazo, ahora con cota y no con búsqueda
 
+> **Nota (integración 43, 28 de diciembre de 2026).** Las cotas de R9423 y R9424 pasan una revisión de la misma línea (R9520): mismas cotas, sin fallos fuera de la malla mayores que la corrección ya incluida. Siguen siendo un certificado numérico.
+
 > **Nota (integración 42, 28 de diciembre de 2026).** Registrado como R9420 a R9434. Repetidas las 6 pruebas dirigidas: pasan. R9434 sustituye a R9395. **«Toda media vuelta» quiere decir sin girar nada por la izquierda:** las compensadas de órdenes 8 a 24 (R9043) no están cubiertas y siguen abiertas. La cota es un certificado numérico, no una demostración formal. No se han vuelto a correr los programas de las dos cotas.
 
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9420 a R9439, solo propuestas. Revisa y continúa [origin-20.md](origin-20.md). Un autor, sin revisar. Teoría de perturbaciones, a un lazo.

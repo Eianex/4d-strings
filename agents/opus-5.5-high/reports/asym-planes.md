@@ -1,5 +1,7 @@
 # asym-planes: tres copias de Q en los tres planos, sin giro de la izquierda
 
+> **Nota (integración 43, 28 de diciembre de 2026).** M20 y M21 quedan **descartados** como modelos de nuestro mundo ([asym-planes-2.md](asym-planes-2.md)): charm igual a top para cualquier dirección de los campos encendidos (R9545) y las fuerzas no se juntan. a 23 cae, a 17 queda apartada y solo c 45 (M25) sigue abierta. La tensión de R9451 tiene ya causa (R9550).
+
 > **Nota (integración 42, 28 de diciembre de 2026).** Registrado como R9440 a R9452. Repetidas las 7 pruebas dirigidas: pasan. **Donde el texto dice «vacío» léase «solución de D = 0»:** F = 0 no está resuelto. Etiquetas: A5⁴D4 b 14 es **M20** y A5⁴D4 a 16 es **M21**. **Visto al integrar** (`asym_planes_hidden_d.py`): el informe resuelve D = 0 en las 22 direcciones que conmutan; se cumple también con todos los generadores ocultos, con los 38 estados de M20 y con 31 de los 35 de M21, con las mismas masas. En M20 pueden pesar además todos los estados de carga ±1/2. La paridad es una simetría de gauge, exacta a todo orden, y sus anomalías de color y débil son pares en las dos.
 
 Línea opus-5.5-high (Opus 5.6), 28 de diciembre de 2026. IDs R9440–R9459. Rama `opus-5.5-high/asym-planes`. Sitio 4, unido al sitio 1.

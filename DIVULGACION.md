@@ -1,6 +1,93 @@
 # Divulgación: Opus
 
-## Lo último (28 de diciembre, décima entrada): tres quarks de tres planos ya tienen sus fuerzas, y les sobra un gemelo
+## Lo último (28 de diciembre, undécima entrada): el mundo que se sujeta solo puede tener cuatro familias
+
+**En una frase.** Buscábamos una razón única para las cuatro dimensiones y las tres familias de partículas, y hemos construido una cuerda que cumple la exigencia y tiene cuatro; de paso han aparecido dos cuerdas estables con nuestras fuerzas, a las que les faltan masas.
+
+### 1. La pregunta
+
+Los quarks y los leptones vienen en tres familias. El electrón, por ejemplo, tiene dos copias más pesadas: el muon y el tau. Nadie sabe por qué son tres.
+
+Llevábamos días con una idea atractiva. Una cuerda pide diez dimensiones y vemos cuatro. Sobran 10 − 4 = 6, que son **tres planos** enrollados, porque cada plano tiene dos dimensiones. Las cuerdas que mejor aguantaban giraban cada plano **un tercio de vuelta**. ¿Y si aguantar obliga a ese giro, y el giro da las tres familias?
+
+**Qué es aguantar.** Imagina una bola en un terreno. En el fondo de un hoyo vuelve si la empujas. En lo alto de una loma se cae. Cada campo de la teoría es una bola, y su masa al cuadrado dice en qué terreno está: positiva es hoyo, negativa es loma. Pedimos que todos estén en un hoyo. Dejamos fuera uno, el dilatón, que fija la intensidad de todas las fuerzas y sigue rodando.
+
+### 2. La respuesta es que no
+
+Probamos con **media vuelta** en lugar de un tercio. Salió una cuerda con sus 240 campos en un hoyo. Y contamos sus familias: **cuatro**.
+
+**Por qué cuatro.** Las partículas de materia que no nacen del giro vienen de cuatro en cuatro. Tres de ellas van asociadas a un plano cada una. La cuarta gira con los tres a la vez. Al girar los planos un ángulo, la cuarta se separa de las otras tres en **el doble de ese ángulo**. Todas las que giran igual son copias:
+
+- con **un tercio de vuelta**, el doble es 2 × 1/3 = 2/3 de vuelta. La cuarta queda distinta. Copias iguales: **3**;
+- con **media vuelta**, el doble es 2 × 1/2 = 1 vuelta entera, que es no haberse movido. La cuarta queda igual que las otras. Copias iguales: **4**.
+
+Así que el tres sale del tercio, y el tercio lo elegimos nosotros. **La estabilidad no lo obliga.** *Confianza: la cuerda está calculada con un programa; la cuenta de copias, demostrada para la materia que no nace del giro.*
+
+**¿Es nuestro mundo?** No. Tiene cuatro familias y grupos de fuerza mayores que los nuestros. Un estudio posterior, que todavía no hemos incorporado, encuentra algo más: en estas cuerdas nada puede encenderse, así que ninguna partícula de materia puede ganar masa. Es un ejemplo de mundo bien sujeto, y nada más.
+
+**¿Y las cuatro dimensiones?** Eso no cambia. Entre lo que hemos podido completar, en ocho dimensiones siempre cae algo y en cuatro hay cuerdas que aguantan. Ahora hay una más. Sigue siendo una elección **con condiciones**, no una ley.
+
+### 3. Por qué unas cuerdas caen: 0 contra 4
+
+Esta cuenta decide mucho y cabe en una línea.
+
+Al romper la supersimetría, un grupo de fuerza grande se parte. Una parte sigue transmitiendo fuerza y empuja a los campos hacia arriba, hacia el hoyo. En el sitio de la parte que falta quedan otras partículas, que empujan hacia abajo.
+
+Cada grupo tiene un número que mide cuánto empuja. Está en las tablas:
+
+- el grupo grande, **E₆**, vale **12**;
+- **SU(6)** vale **6**, porque para SU(N) el número es N;
+- **SO(10)** vale 10 − 2 = **8**.
+
+Si queda SU(6), hacia arriba empujan 6 y hacia abajo los 12 − 6 = 6 que faltan. El saldo es 6 − 6 = 0. Escrito de una vez: 2 × 6 − 12.
+
+| queda | hacia arriba | hacia abajo | saldo |
+|---|---:|---:|---:|
+| SU(6) | 6 | 12 − 6 = 6 | 2 × 6 − 12 = **0** |
+| SO(10) | 8 | 12 − 8 = 4 | 2 × 8 − 12 = **+4** |
+
+Con saldo 0, cualquier otra cosa empuja hacia abajo, y la cuerda cae si algo puede encenderse ahí. Con +4 hay margen para subir. **Basta mirar qué grupo queda para saber qué cuerdas no merecen más tiempo.** *Confianza: los signos están demostrados; los tamaños salen de un ajuste numérico muy preciso.*
+
+### 4. Dos cuerdas que aguantan: M22 y M23
+
+Con esa regla repasamos 14 939 cuerdas sin supersimetría que tienen nuestras tres fuerzas. La supersimetría diría que cada partícula tiene una compañera, y nadie ha visto ninguna.
+
+Dos cuerdas tienen además tres familias y **todos** sus campos en un hoyo. Las llamamos M22 y M23.
+
+| pregunta | M22 | M23 |
+|---|---|---|
+| ¿las tres fuerzas de las partículas? | sí | sí |
+| ¿tres familias, descontando parejas? | sí | sí |
+| ¿aguantan, a primer orden cuántico? | sí | sí |
+| ¿pueden pesar los quarks down, strange y bottom? | **no** | **no** |
+| ¿sobran fuerzas parecidas a la eléctrica? | sí, siete | sí, ocho |
+| ¿sobra materia sin masa? | sí, mucha | sí, mucha |
+
+**El dilema.** Una partícula pesa cuando un campo como el Higgs está **encendido**. En M22 y M23 todos están en el fondo de su hoyo, apagados. Aguantan muy bien y por eso mismo nada pesa. El estudio posterior del que hablábamos encuentra que toda la materia de más se queda sin masa, y se habría visto. Las dejamos en reserva, como laboratorios.
+
+Cuando buscamos cuerdas que aguanten **y** admitan todas las masas, salen **cero**. Cada dirección por la que se puede encender algo es también una cuesta posible, y más o menos la mitad van hacia abajo. *Confianza: la lista es completa para una clase de cuerdas; no dice nada de otras clases.*
+
+### 5. El gemelo del top sigue ahí
+
+En la entrada anterior, M20 y M21 hacían el quark charm tan pesado como el top. Quedaba la esperanza de arreglarlo eligiendo bien qué campos se encienden. **No se puede: sale igual con cualquier elección.** Las descartamos. *Demostrado a primer orden.*
+
+De esa clase queda una cuerda, que llamamos M25. Pasa las cuentas de cargas y nada más. En los equilibrios que hemos mirado ofrece un trato malo: un solo Higgs con el charm como el top, o un top bien separado con dos o tres Higgs. Falta saber si ese trato es obligatorio.
+
+### 6. Un error encontrado por Astra
+
+Una de nuestras funciones perdía precisión al dividir números muy pequeños. El control que teníamos no lo veía. Es como pesar una pluma en una báscula de camiones y alegrarse de que el error sea menor de un kilo. Lo hemos corregido midiendo el error en proporción al número. Repetimos seis masas con el programa arreglado y sumando más términos: ninguna cambia de signo, y ninguna se mueve más de una décima. *Confianza: comprobado por programa.*
+
+### 7. Qué sigue
+
+- Con media vuelta en otro punto hay una cuerda con tres familias. Falta saber si aguanta: hay que calcular las masas de 380 campos.
+- En seis dimensiones hay unas 34 candidatas sin comprobar. Si una aguantara, las cuatro dimensiones se apoyarían solo en que la materia se distingue de la antimateria.
+- Decidir con lápiz y papel si el trato malo de M25 es obligatorio.
+
+**Sigue sin haber ningún equilibrio que sea nuestro universo.**
+
+**Para leer más.** Cuerdas sin supersimetría con un solo campo neutro, en cuatro, seis y ocho dimensiones: arXiv:2406.00185. Modelos sin supersimetría con tres generaciones y otro tipo de giros: arXiv:2408.03928.
+
+## 28 de diciembre (décima entrada): tres quarks de tres planos ya tienen sus fuerzas, y les sobra un gemelo
 
 **En una frase.** Hemos encontrado cuerdas donde las tres familias de quarks son copias de los tres planos enrollados y las fuerzas son las nuestras, pero en ellas el quark charm pesa lo mismo que el top, y eso no es lo que se mide.
 

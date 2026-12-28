@@ -4,6 +4,68 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 28 de diciembre de 2026 (undécima entrada) · Frente B: la estabilidad no obliga a tres familias, y aparecen dos cuerdas estables con las fuerzas del Modelo Estándar, sin materia que pese
+
+**La idea.** Esperábamos que una sola exigencia, que la cuerda se sujete sola, diera a la vez las cuatro dimensiones y las tres familias. **No es así: hemos construido un contraejemplo con cuatro familias.** El tres lo ponemos nosotros al elegir el giro. La segunda noticia es buena a medias: hay dos cuerdas sin supersimetría con las fuerzas del Modelo Estándar, tres familias y ningún campo que caiga, pero les faltan masas. **Sigue sin haber ningún vacío que sea nuestro universo.**
+
+Todo es de un autor por informe y sin revisión externa. «Estable» quiere decir aquí a un lazo, la primera corrección cuántica, y dejando aparte el dilatón, el campo que fija la intensidad de todo y que sigue suelto.
+
+| | impuesto | deducido | contraejemplo que lo tumbaría |
+|---|---|---|---|
+| origen del tres | cuatro dimensiones, sin taquión, materia distinta de antimateria, todo sujeto a un lazo | ni el tercio de vuelta ni las tres copias | **encontrado:** media vuelta, cuatro familias |
+| cuerdas sin supersimetría | tercio de vuelta por la derecha, una red, ruptura solo con cargas | ninguna tiene a la vez contenido completo y estabilidad | una que lo tenga: lista completa, no la hay |
+| tres copias de los planos | supersimetría, el mismo giro, izquierda quieta | charm igual a top si todo sale de los planos | otra forma de acoplo: solo hay una |
+
+**1. El tres no sale de la estabilidad (R9520 a R9533).**
+
+- **El contraejemplo.** Damos media vuelta a los tres planos internos en vez de un tercio. Sale una cuerda sin taquión, que distingue materia de antimateria, sin ningún campo neutro salvo el dilatón y con sus 240 campos cargados hacia arriba. Tiene **cuatro** familias de SU(5), el grupo mayor en el que cabe una familia del Modelo Estándar. *Calculado con código.*
+- **No es rara ni es la norma.** En una muestra de 185 cuerdas así, 22 aguantan y 163 caen.
+- **Qué significa para el objetivo.** Tres planos girados igual dan tres copias, o cuatro si es media vuelta. Elegir el tercio es elegir el tres. *Demostrado para la materia sin girar.* En las cuerdas 1005 y 1114 toda la materia viene en tres copias por eso, y una copia no es una familia del Modelo Estándar.
+- **La selección de cuatro dimensiones no cambia (R9434).** Es condicional, no una ley, y gana un ejemplo. La cota de ocho dimensiones ha pasado una revisión nuestra; sigue siendo un certificado numérico.
+- **No es un candidato.** Un estudio posterior, sin integrar todavía, encuentra que en esta clase nada puede encenderse y ningún fermión puede ganar masa. Vale como ejemplo de «todo sujeto en cuatro dimensiones».
+- **Queda abierto.** La misma media vuelta en otro punto da tres familias, pero ahí solo tenemos el contenido, no las masas de 380 campos. En seis dimensiones hay unas 34 candidatas con masas sin calcular.
+
+**2. Primero estable, después lo demás (R9480 a R9493).**
+
+- **Por qué unas caen y otras no.** Cada grupo de fuerza tiene un saldo: el doble de su número característico menos el del grupo que lo contiene. Para SU(6) dentro de E₆ es 2·6 − 12 = 0, y todo lo demás resta: **cae siempre** si algo puede encenderse en él. Para SO(10) es 2·8 − 12 = +4 y puede subir. *Los signos, demostrados; los tamaños, ajustados.*
+- **El recuento.** De 14 939 cuerdas con las fuerzas del Modelo Estándar, 950 no caen por ninguna dirección plana de hasta tres clases de campos. Con contenido completo, **ninguna**. *Lista completa de una red, no una prueba general.*
+- **Por qué chocan.** Dar masas exige direcciones por las que encender campos, y cada una puede ir hacia abajo. Las 211 cuerdas con cargas enteras y masas permitidas tienen de media 5,9 grupos que pueden encenderse, y el 58 % cae. En la lista entera son 3,7 y el 48 %. *Explicación estadística, no demostración.*
+- **Las 211 con cargas enteras caen todas.** Antes era una estimación (R9212, sustituido por R9490).
+
+| | M22 = (3, 23, 23, 3, 3) | M23 = (23, 23, 23, 3, 18) |
+|---|---|---|
+| fuerzas del Modelo Estándar y tres familias netas | sí | sí |
+| campos que podrían caer | 120, todos suben | 90, todos suben |
+| campos encendidos | ninguno | ninguno |
+| masa para los quarks de abajo | **prohibida** | **prohibida** |
+| fuerzas de tipo eléctrico de más | 7 | 8 |
+| materia de más sin masa | más de 200 estados | más de 200 estados |
+
+No hay nada elegido a mano en ellas, y tampoco reproducen ningún número medido. Un estudio posterior, sin integrar todavía, encuentra que toda la materia de más se queda sin masa, porque nada se enciende. **Por eso van al mapa en reserva, como laboratorios.**
+
+**3. Tres copias de los planos: queda una cuerda (R9540 a R9556).**
+
+- **M20 y M21 caen.** Con el quark doble, el quark up y el Higgs salidos de los planos, charm y top pesan igual se encienda lo que se encienda. *Demostrado a primer orden.* Las fuerzas tampoco se juntan. La cuerda a 23 falla por lo mismo, y a 17 se aparta por las fuerzas.
+- **Una regla general.** Si los quarks de arriba y de abajo toman su masa del término más sencillo, la mezcla V_cb sale 0,0002. Se mide 0,04.
+- **La única que pasa las cuentas** es A₅⁴D₄ c 45, que llamamos **M25**. Son cuentas de cargas, no un éxito: en los equilibrios mirados sale un solo Higgs con el charm como el top, o un top separado con dos o tres Higgs. *Numérico, no demostrado.*
+
+**Correcciones.**
+
+| decíamos | es |
+|---|---|
+| la misma condición podría dar las cuatro dimensiones y el tres | el tres se impone al elegir el giro (R9531) |
+| M20 y M21, candidatos como esqueletos | descartados como nuestro mundo |
+| «23 pasan la prueba de los quarks» (informe asym-planes-2) | 25 de 129; las dos cuentas a la vez, igual que antes, solo c 45 |
+| «ningún espectro con media vuelta tiene campos neutros» (informe origin-22) | cierto en los 185 que distinguen materia de antimateria; los otros 21 sí tienen |
+
+**Un fallo de programa, encontrado por Astra (R2424).** Una función nuestra de ocho dimensiones perdía cifras cuando un cociente era muy pequeño. Está corregida y con prueba. Repetidas seis masas con la versión nueva y con más términos de la serie: ningún signo cambia y ninguna se mueve más de 0,1. Del campo que cae junto a SU(3)⁹ solo damos el signo: la cifra sigue abierta, y Astra la sitúa por ahora cerca de −138.
+
+**Elegidos contra reproducidos.** Media vuelta: elegidos el giro y la red; reproducido, nada. M22 y M23: tres familias como filtro; reproducido, nada. M25: la cuerda y qué campos se encienden; charm y top fallan.
+
+**Cómo se sigue.** Calcular las masas que faltan en la media vuelta con tres familias y en seis dimensiones, porque lo segundo puede debilitar la selección de cuatro. Y decidir sobre papel si en M25 «un solo Higgs» y «top separado» se excluyen siempre. En marcha, sin conclusiones aquí: `origin-23` y `relations-10`.
+
+*Registro: 45 resultados (R9480 a R9493, R9520 a R9533 y R9540 a R9556). R9212 queda sustituido por R9490; notas en otros veinte. Detalle técnico: secciones 349 a 351 de `notes/e6-transposition-331.md`.*
+
 ## 28 de diciembre de 2026 (décima entrada) · Frente B: ocho dimensiones ya caen por una cota, y las tres copias de los quarks admiten el Modelo Estándar, con el charm tan pesado como el top
 
 **La idea.** Dos avances y dos cierres. **La media vuelta de ocho dimensiones cae en todos sus puntos por una cota calculada, ya no porque no hayamos encontrado uno mejor.** Y las tres copias de un quark doble en los tres planos internos caben con el color, la fuerza débil y la hipercarga por separado: hay dos esqueletos limpios, y los dos dan un charm igual al top. En lo demás, las siete cuerdas sin supersimetría que parecían prometer se caen, y seguimos sin poder predecir la fuerza fuerte. **Sigue sin haber ningún vacío que sea nuestro universo.**

@@ -47,9 +47,10 @@ def slopes():
     return dict(zip(NAMES, c, strict=True)), res, len(r)
 
 
-def linear():
-    """Constants of the first moments.  Key 'sector|class|norm': sums over p with phase (class 1 = 1 and 2 together)."""
+def linear(plain=False):
+    """Constants of the first moments (plain: only strings whose parent of class 0 has no tachyon).  Key 'sector|class|norm': sums over p with phase (class 1 = 1 and 2 together)."""
     r = json.loads((DATA / "higgs_zero_fields.json").read_text())
+    r = [o for o in r if not (plain and o["t"])]
     keys = sorted({k for o in r for k in o["moments"]})
     M = sp.Matrix([[rational(o["moments"].get(k, "0"), 36) for k in keys] for o in r])
     piv, c, res = fit(M, [mp.mpf(o["linear"]) for o in r])
@@ -86,7 +87,12 @@ def check():
     al = [*ind, mp.mpf(1), *[B[k] for k in base]]
     out["relations of height up to 30000 between the 8 slope constants"] = relation(ind, 30000, 44)
     out["number of constants with 1 and the linear ones"] = len(al)
-    out["relations of height up to 1000 between all"] = relation(al, 1000, 44)
+    out["relations of height up to 300 between all"] = relation(al, 300, 44)
+    F, r3, n3 = linear(True)
+    few = reduce(F)[0]
+    plain = [*(S[k] for k in ("one", "s", "s_z")), mp.log(3), mp.mpf(1), *(F[k] for k in few)]
+    out["parent without tachyon (t = 0)"] = {"equations": n3, "residual": mp.nstr(r3, 2), "counts": len(F), "independent": {k: mp.nstr(F[k], 42) for k in few}, "constants in all": len(plain),
+                                             "relations of height up to 30000": relation(plain, 30000, 44)}
     return out
 
 
@@ -95,6 +101,7 @@ def fields(n, listing, dest):
     from higgs_zero_series import Quad, lin, memo
     from nosusy_e6_engine import Left, states
     from nosusy_e6_masses import M6
+    from nosusy_htypes_classes import parents
     from nosusy_htypes_flat import scalars
     L, Q, out = Left("E6E6E6A2A2"), Quad(34), []
     rng, al = np.random.default_rng(1), json.loads(Path(listing).read_text())["sm"]
@@ -113,11 +120,11 @@ def fields(n, listing, dest):
         M, W = M6(L, V), np.round(W[C == 0] * 18).astype(int)
         q = W[rng.integers(len(W))]
         memo.clear()
-        out.append(record(V, q, *lin(Q, *(np.round(M.V[j] * 18).astype(int) for j in (0, 1)), q)))
+        out.append(record(V, q, *lin(Q, *(np.round(M.V[j] * 18).astype(int) for j in (0, 1)), q), len(parents(L, V, X)[0][0]["T"])))
         Path(dest).write_text(json.dumps(out))
 
 
-def record(V, q, a, pol):
+def record(V, q, a, pol, t):
     assert abs(a.imag) < 1e-30
     o = {}
     for (rep, j, n), z in pol.items():
@@ -126,7 +133,7 @@ def record(V, q, a, pol):
         o[k] = o.get(k, 0) + x
     # sectors (0, 1; ..) are odd in p.v: i sqrt3 x rational
     mom = {k: x.imag / mp.sqrt(3) if k[0] == "0" else x.real for k, x in o.items()}
-    return {"V": [int(x) for x in V], "18 q": [int(x) for x in q], "linear": mp.nstr(mp.mpf(str(a.real)), 48), "moments": {k: mp.nstr(x, 12) for k, x in mom.items() if abs(x) > 1e-20}}
+    return {"V": [int(x) for x in V], "18 q": [int(x) for x in q], "t": int(t), "linear": mp.nstr(mp.mpf(str(a.real)), 48), "moments": {k: mp.nstr(x, 12) for k, x in mom.items() if abs(x) > 1e-20}}
 
 
 if __name__ == "__main__":

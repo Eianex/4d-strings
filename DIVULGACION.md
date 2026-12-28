@@ -1,6 +1,20 @@
 # Divulgación: todas las ramas
 
-## Lo último (28 de diciembre): qué tienen que ver el tamaño de un plano y la mezcla de los quarks
+## Lo último (28 de diciembre, segunda sesión): tres campos impiden conservar el intercambio
+
+Dos modelos tenían justo las dos parejas extra de quarks que exigía el
+cálculo anterior. En las configuraciones estudiadas, al aplicar dos veces
+el intercambio entre movimiento y enrollamiento, uno de tres campos del
+vacío cambia de signo. Sus cargas suman cero. Por eso cualquier rotación
+que solo añada fases según esas cargas deja intacto el producto de los
+tres campos y no puede compensar el signo.
+
+La cuenta es exacta para la acción geométrica supuesta. Queda abierta
+otra configuración en la que alguno de esos campos esté apagado, o que
+el intercambio se rompa al dar masa a las partículas. El problema aparece
+antes de elegir las masas.
+
+## 28 de diciembre (primera sesión): qué tienen que ver el tamaño de un plano y la mezcla de los quarks
 
 En una familia de modelos, tres posiciones equivalentes de un plano
 dan tres copias de ciertos quarks. Otro plano lleva la simetría que

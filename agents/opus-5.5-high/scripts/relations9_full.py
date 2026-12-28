@@ -7,6 +7,7 @@ Products beyond DEG are asked afterwards by integer programmes: a missing mass t
 """
 
 import itertools
+import time
 from collections import Counter
 
 import numpy as np
@@ -83,6 +84,18 @@ def another(C, h, a):
     return False
 
 
+def wall(C, S, h):
+    """Few fields of which at least one must join S for h to enter its cone, or None if h is inside: a charge w (w.h = -1, w.c >= 0 on S) with the least total of its negative values."""
+    n, r = C.shape
+    h = h / max(1, np.abs(h).max())
+    o = [k for k in range(n) if k not in set(S)]
+    A = np.zeros((n, r + len(o)))
+    A[:, :r] = -C[[*S, *o]]
+    A[len(S) :, r:] = -np.eye(len(o))
+    z = linprog(np.r_[np.zeros(r), np.ones(len(o))], A_ub=A, b_ub=np.zeros(n), A_eq=np.r_[h, np.zeros(len(o))][None], b_eq=[-1], bounds=[(None, None)] * r + [(0, None)] * len(o), method="highs")
+    return None if z.status else [k for k in range(n) if z.x[:r] @ C[k] < -1e-7]
+
+
 def supports(m):
     s = {tuple(np.flatnonzero(x)) for x in m}
     return [z for z in sorted(s, key=len) if not any(set(w) < set(z) for w in s)] if len(s) < 400 else sorted(s, key=len)
@@ -93,7 +106,11 @@ def q0(f):
 
 
 class Full:
-    def __init__(self, case: Case, deg=7):
+    @staticmethod
+    def products(q, S, deg):
+        return Products(q.C[list(S)], deg)
+
+    def __init__(self, case: Case, deg=7, only=None):
         self.q, self.deg = case, deg
         self.p = Products(case.C, deg)
         f, memo = case.f, {}
@@ -104,6 +121,8 @@ class Full:
                 memo[k] = minimal(self.p(t, least))
             return memo[k]
         self.mass = {(b, i, j): supports(get(-f[i] - f[j], 1)) for b, (_, _, R, S, _) in enumerate(case.blocks) for i in R for j in S}
+        if only:
+            return
         self.loops = supports(get(0 * q0(f), 2))                                # neutral products: S holds none
         self.F, seen, self.many = {}, {}, Counter()
         for X in case.tee:                                                      # equal charges: the same condition
@@ -113,59 +132,9 @@ class Full:
                 seen[k] = X
                 self.F[X] = get(-f[X], 2)
 
-    def deeper(self, X, deg):
-        """Longer list of products for one F, up to DEG."""
-        if deg > self.p.deg:
-            self.p = Products(self.q.C, deg)
-        self.F[X] = minimal(self.p(-self.q.f[X], 2))
-
-    def lonely(self, S):
-        """[(class t singlet, its only product, degree)]: F equations that S cannot solve, any degree."""
-        q, out = self.q, []
-        S = list(S)
-        for X in self.F:
-            h = -q.f[X]
-            a = q.product(h, S)
-            if a is None:
-                continue
-            if a.sum() < 2:                                                     # one field alone is no product of W: look for the next
-                continue
-            if not another(q.C[S], h, a):
-                e = np.zeros(len(q.zero), int)
-                e[S] = a
-                out.append((X, e, int(a.sum())))
-        return out
-
-    def search(self, kinds=None, seconds=30, rounds=40, log=None, top=11, count=0):
-        """Loop of solve() and lonely().  (status, S, y, rounds)"""
-        bans = []
-        for k in range(rounds):
-            st, S, y, v = self.solve(kinds, True, seconds, ban=bans, count=count)
-            if S is None:
-                return st, None, None, k
-            bad = self.lonely(S)
-            felt = [X for X in self.F if self.q.product(-self.q.f[X], S) is not None]
-            room = len(S) - np.linalg.matrix_rank(self.q.C[S])
-            if log:
-                print("   round", k, "S", len(S), "lonely", [(X, d) for X, _, d in bad], "felt", sum(self.many[X] for X in felt), "room", room, flush=True)
-            if not bad and sum(self.many[X] for X in felt) <= room:
-                return "found", S, y, k
-            for X in felt:                                                      # products longer than the list
-                if not any(set(np.flatnonzero(m)) <= set(S) for m in self.F[X]):
-                    e = self.q.product(-self.q.f[X], S)
-                    if e.sum() <= top:
-                        self.deeper(X, int(e.sum()))
-                    elif not bad:
-                        return "undecided", S, y, k
-            for X, e, d in bad:
-                if d <= top:
-                    self.deeper(X, d)
-                off = [i for i in range(len(self.q.zero)) if i not in S]
-                bans.append((np.flatnonzero(e).tolist(), off))
-        return "undecided", None, None, rounds
-
-    def solve(self, kinds=None, fs=True, seconds=120, cuts=(), ban=(), cap=400, count=None):
+    def solve(self, kinds=None, fs=True, seconds=120, cuts=(), cap=400, count=None, far=False, soft=False):
         q, (n, r) = self.q, self.q.C.shape
+        longer = {}
         rows, lo, hi, L, U, I, cost = [], [], [], [], [], [], []  # noqa: E741
 
         def var(a, b, i, c=0.0):
@@ -197,13 +166,16 @@ class Full:
             for i in R:
                 for j in S:
                     sup = self.mass[b, i, j]
-                    if not sup:
+                    if not sup and not far:
                         continue
                     if (0,) * 0 in sup:
                         a[i, j] = var(0, 1, 1)
                         continue
                     a[i, j] = var(0, 1, 1)
                     zs = []
+                    if far:                                                     # a product longer than the list, until a cut forbids it
+                        zs.append(var(0, 1, 1, 1e-2))
+                        longer[b, i, j] = zs[0]
                     for m in sup[:cap]:
                         z = var(0, 1, 0)
                         zs.append(z)
@@ -214,20 +186,22 @@ class Full:
                 add({a[i, j]: 1.0 for j in S if (i, j) in a}, -np.inf, 1)
             for j in S:
                 add({a[i, j]: 1.0 for i in R if (i, j) in a}, -np.inf, 1)
-            add(dict.fromkeys(a.values(), 1.0), need, np.inf)
-        act = {}
+            if soft:                                                            # masses are counted, not asked
+                miss = var(0, need, 0, 1.0)
+                add(dict.fromkeys(a.values(), 1.0) | {miss: 1.0}, need, np.inf)
+            else:
+                add(dict.fromkeys(a.values(), 1.0), need, np.inf)
+        act, extra = {}, {}
         if fs:
             for X, ms in self.F.items():
-                act[X] = var(0, 1, 1)
-                w = [var(-60, 60, 0) for _ in range(r)]                          # any degree: X feels nothing if a charge w has w.c >= 0 on S and w.(-c_X) < 0
-                for k in range(n):
-                    add({w[i]: float(q.C[k, i]) for i in range(r) if q.C[k, i]} | {s[k]: -150.0}, -150, np.inf)
-                add({w[i]: float(q.f[X][i]) for i in range(r) if q.f[X][i]} | {act[X]: 150.0}, 1, np.inf)
+                act[X] = var(0, 1, 0)
                 if not len(ms):
                     continue
                 ms = ms[:cap]
                 sup = [tuple(np.flatnonzero(m)) for m in ms]
                 z = [var(0, 1, 0) for _ in sup]
+                z.append(more := var(0, 1, 1, 1e-2))                             # another product beyond the list
+                extra[X] = more
                 for a, m in enumerate(sup):
                     for v in m:
                         add({z[a]: 1.0, s[v]: -1.0}, -np.inf, 0)
@@ -237,18 +211,70 @@ class Full:
                     add(dict.fromkeys(z, 1.0) | {s[v]: -2.0 for v in m}, 2 - 2 * len(m), np.inf)
         if fs and count is not None:                                            # equations that S feels, each field of class t one, against neutral combinations of S: |S| - rank + COUNT
             add({s[k]: 1.0 for k in range(n)} | {v: -float(self.many[X]) for X, v in act.items()}, r - count, np.inf)
-        for c in cuts:
-            add({s[k]: 1.0 for k in c}, 1, np.inf)
-        for c in ban:                                                           # (product, others): alone is forbidden
-            m, o = c
-            add({s[k]: -1.0 for k in m} | {s[k]: 1.0 for k in o}, 1 - len(m), np.inf)
+        names = {"s": dict(enumerate(s)), "far": longer, "act": act, "more": extra}
+        for c in cuts:                                                          # clause: [(sign, kind, index)]
+            neg = sum(z < 0 for z, *_ in c)
+            d = Counter()
+            for z, k, i in c:
+                if i in names[k]:
+                    d[names[k][i]] += float(z)
+                else:                                                           # the variable is not in this programme: it counts as zero
+                    neg -= 0
+            add(dict(d), 1 - neg, np.inf)
         R_, C_, V_ = zip(*((a, k, v) for a, d in enumerate(rows) for k, v in d.items()), strict=True)
         A = csr_matrix((V_, (R_, C_)), shape=(len(rows), len(L)))
-        z = milp(np.array(cost), constraints=LinearConstraint(A, lo, hi), integrality=np.array(I), bounds=Bounds(L, U), options={"time_limit": seconds, "mip_rel_gap": 0.99})
-        self.size = A.shape
+        z = milp(np.array(cost), constraints=LinearConstraint(A, lo, hi), integrality=np.array(I), bounds=Bounds(L, U), options={"time_limit": seconds, "mip_rel_gap": 0.0 if soft else 0.99})
+        self.size, self.bound = A.shape, z.mip_dual_bound
         if z.x is None:
-            return ("none" if z.status == 2 else "undecided"), None, None, None
-        return "found", [k for k in range(n) if z.x[s[k]] > 0.5], z.x[:r], z.x[r + n : r + 2 * n]
+            return ("none" if z.status == 2 else "undecided"), None, None
+        return "found", [k for k in range(n) if z.x[s[k]] > 0.5], {k: {i for i, v in d.items() if z.x[v] > 0.5} for k, d in names.items()}
+
+    def broken(self, S, on):
+        """Clauses (valid for every S, any degree) that this solution breaks."""
+        q, C, n, out = self.q, self.q.C, len(self.q.C), []
+        off = [k for k in range(n) if k not in S]
+        for b, i, j in on["far"]:
+            h = -q.f[i] - q.f[j]
+            w = wall(C, S, h)
+            if w is None and q.product(h, S) is not None:
+                continue
+            out.append([(-1, "far", (b, i, j)), *((1, "s", k) for k in (off if w is None else w))])
+        for X, ms in self.F.items():
+            h = -q.f[X]
+            ins = ms[~(ms[:, off] > 0).any(1)] if len(ms) else ms
+            if len(ins) > 1 or not len(ins) and wall(C, S, h) is not None:
+                continue
+            a = ins[0][S] if len(ins) else q.product(h, S)
+            if a is None or a.sum() < 2:
+                continue
+            m = [(-1, "s", k) for k, v in zip(S, a, strict=True) if v]
+            if not len(ins) and X not in on["act"]:
+                out.append([(1, "act", X), *m])
+            if not another(C[S], h, a):
+                out.append([*m, *((1, "s", k) for k in off)])
+            elif len(ins) == 1:
+                continue
+        return out
+
+    def search(self, kinds=None, fs=True, seconds=60, rounds=60, log=False, **kw):
+        """Loop of solve() and broken().  (status, S, rounds)"""
+        cuts, t0 = [], time.time()
+        for k in range(rounds):
+            left = seconds - (time.time() - t0)
+            if left < 1:
+                break
+            st, S, on = self.solve(kinds, fs, left, cuts, **kw)
+            if S is None:
+                return st, None, k
+            c = self.broken(S, on) if fs else [z for z in self.broken(S, on) if z[0][1] == "far"]
+            if log:
+                print("   round", k, "S", len(S), "cuts", len(c), round(time.time() - t0, 1), flush=True)
+            if kw.get("soft") and log:
+                print("      bound", self.bound, flush=True)
+            if not c:
+                return "found", S, k
+            cuts += c
+        return "undecided", None, k
 
 
 __all__ = ["Full", "Products", "itertools", "minimal", "supports"]

@@ -1,5 +1,7 @@
 # ORIGIN 21: en D = 8, toda media vuelta que viola C cae a un lazo, ahora con cota y no con búsqueda
 
+> **Nota (integración 42, 28 de diciembre de 2026).** Registrado como R9420 a R9434. Repetidas las 6 pruebas dirigidas: pasan. R9434 sustituye a R9395. **«Toda media vuelta» quiere decir sin girar nada por la izquierda:** las compensadas de órdenes 8 a 24 (R9043) no están cubiertas y siguen abiertas. La cota es un certificado numérico, no una demostración formal. No se han vuelto a correr los programas de las dos cotas.
+
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9420 a R9439, solo propuestas. Revisa y continúa [origin-20.md](origin-20.md). Un autor, sin revisar. Teoría de perturbaciones, a un lazo.
 
 **Respuesta corta.** La fórmula que pedía el encargo existe y vale en cualquier dimensión, pero **no da el signo por sí sola**: hay cuerdas con suma positiva. El signo se consigue por otro camino. Una cota que usa solo la invariancia modular dice que **toda media vuelta de D = 8 que viola C tiene al menos un escalar con masa² ≤ −6,8**, en cualquier punto y sin recorrer puntos. Los giros de 1/4 y 1/6 sin toro siguen abiertos: las ecuaciones modulares no los prohíben, pero en todos los que construí queda un taquión.

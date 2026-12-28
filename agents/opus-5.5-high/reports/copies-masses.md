@@ -1,5 +1,7 @@
 # COPIES-MASSES: tres copias y un Higgs protegido caben juntos. Lo que falla en las cuerdas guardadas son las masas: el charm sale tan pesado como el top
 
+> **Nota (integración 42, 28 de diciembre de 2026).** El color dentro de un grupo mayor (los 212 casos de R9406) es cosa de las componentes E6 de esa red, no de las copias. En componentes A_n el color es simple ([asym-planes.md](asym-planes.md), R9440, R9441).
+
 > **Nota (integración 41, 28 de diciembre de 2026).** Registrado como R9400 a R9411. **Dos hipótesis de R9404 y R9405 que hay que decir en el enunciado:** el orden de la simetría está hecho solo de 2 y 3 (con 5 o 7 la lista crece y el paso 4 no cierra), y la red admite también el giro de orden 3 (por eso no aparece el orden 16). R9400 es el teorema de Koide.
 
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9400 a R9419, solo propuestas. Un autor, sin revisar. Cuerda heterótica, supersimetría, nivel árbol. Continúa [planes-fraction.md](planes-fraction.md) y [order6.md](order6.md).

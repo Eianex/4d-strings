@@ -1,5 +1,7 @@
 # Las siete cuerdas sin supersimetría caen por direcciones exactamente planas; donde se puede seguir la caída, acaba en un taquión
 
+> **Nota (integración 42, 28 de diciembre de 2026).** Registrado como R9460 a R9470. Repetidas las 5 pruebas dirigidas: pasan. R9467 entra como *numerical*. **Los 12 descensos (12 de 12) son numéricos:** seis por cada una de las dos madres, no uno por cuerda, y no demuestran que no haya un mínimo en otro sitio. La lista de observables reservados no se escribió antes de calcular.
+
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9460 a R9472, solo propuestas. Revisa y continúa [nosusy-confine.md](nosusy-confine.md). Un autor, sin revisar.
 
 **Palabras.** *Nivel árbol* es el orden más bajo; *un lazo*, la primera corrección cuántica. Una *dirección plana* es una combinación de escalares cuya energía no cambia a nivel árbol. La *pendiente* es la masa² media a un lazo a lo largo de ella: si es negativa, la energía baja. Un *taquión* es un escalar con masa² negativa ya a nivel árbol. h es el elemento que rompe la supersimetría y actúa solo sobre las cargas del lado izquierdo. H es el grupo oculto que confina las cargas fraccionarias. *Neutro* es neutro bajo el Modelo Estándar y bajo H. Pendientes en unidades de g²M_s²/(96π²), como en los informes anteriores.

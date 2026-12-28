@@ -1,5 +1,7 @@
 # Tres contenidos tienen, contando cargas, puntos con la serie bajo control y todas las parejas pesadas con masa; les quedan direcciones libres y J no está fijado
 
+> **Nota (integración 42, 28 de diciembre de 2026).** Registrado como R9320 a R9331. Repetida la prueba dirigida: pasa. Corregidos R9126 y la tabla de la sección 3.3 de relations-7; añadido el alcance de R9127 y de R9285. **Los contenidos 2 y 72 siguen descartados en el mapa** por las fuerzas (fallan 2,7 y se admite 0,5): lo «abierto» de la sección 11 se refiere solo a J. «Descartado» en la sección 6 es el vacío guardado, no el contenido.
+
 Tarea `relations-9`, `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9320 a R9331, solo propuestas, sin revisar. Continúa [relations-8.md](relations-8.md).
 
 | Impuesto | Deducido | Contraejemplo que lo tumbaría, y si se buscó |

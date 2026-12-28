@@ -22,7 +22,7 @@ from nosusy_z3_class import algebra
 def patterns(L, al, roots):
     """For each component: (columns of simple roots inside it, [(factor index, minuscule nodes)])."""
     out = []
-    for f, (_, s) in enumerate(al):
+    for _, s in al:
         c = next(i for i in range(len(L.types)) if np.abs(s[0, L.off[i]:L.off[i + 1]]).max() > 1e-6)
         r = roots[np.abs(roots @ s.T).max(1) > .5]
         w = np.linalg.pinv(s)
@@ -96,7 +96,7 @@ def study(L, V, kmax, need=3):
                     ok[ok] = (np.abs(d - np.round(d)) < 1e-4).all(1)
                 x, n, k = x[ok], n[ok], k[ok]
             kc, cow, part = Counter(), [np.linalg.pinv(t).T for _, t in al], {}
-            for w, m, t in zip(x, n, k, strict=True):
+            for w, _, t in zip(x, n, k, strict=True):
                 H = [f for f in range(len(al)) if t[f]]
                 z = sum((cow[f][t[f] - 1] for f in H), np.zeros(len(w)))
                 Y = w - z - (cc[0] + 2 * cc[1]) / 3 - a[0] / 2

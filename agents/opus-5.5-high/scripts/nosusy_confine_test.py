@@ -1,15 +1,18 @@
 # ruff: noqa: E501, E741
 """Checks of nosusy-confine.   Run: python -m pytest -o addopts= -q nosusy_confine_test.py"""
 import itertools
+import json
 from fractions import Fraction as F
+from pathlib import Path
 
 import numpy as np
 from nosusy_confine_filter import bound, forces
 from nosusy_confine_scan import study
-from nosusy_e6_engine import Left, states
+from nosusy_e6_engine import Left, comp, states, vec
 from nosusy_e6_good import gap
 from nosusy_e6_integer import study as old
 from nosusy_e6_scan import orient
+from nosusy_e6_theorem import rep
 from nosusy_z3_class import algebra
 
 L6 = Left("E6E6E6A2A2")
@@ -60,10 +63,25 @@ def test_forces_without_hidden_group():
 
 def test_hidden_index():
     """The 27 of E6 as weights: index 3."""
-    from nosusy_e6_engine import comp, lattice
+    from nosusy_e6_engine import lattice
     s = comp("E6")[1]
     x = lattice("E6", 1)
     p = x[np.abs((x * x).sum(1) - 4 / 3) < 1e-6]
     z = np.zeros((2, 9))
     r = bound(p, z, z[:1], np.zeros(9), [s])
     assert len(p) == 27 and [v[1].tolist() for v in r.values()] == [[3.]]
+
+
+def test_survivors_have_no_free_fraction_at_any_mass():
+    """w' is in L with w'.V integer and norm 4: every string state, massive ones included, has a charge fixed modulo 1 by its class under H."""
+    D = np.vstack([rep(L6, g) for g, _ in L6.star] + [np.pad(comp(t)[1], ((0, 0), (L6.off[i], L6.off[-1] - L6.off[i + 1]))) for i, t in enumerate(L6.types)])
+    rows = json.loads((Path(__file__).parents[1] / "data/nosusy_confine_survivors.json").read_text())
+    for r in rows:
+        s = states(L6, tuple(r["V"]), ("gauge", "fermion"))
+        al = algebra(s["gauge"])
+        a = al[r["w"]][1]
+        c, _ = orient(s["fermion"][1], al[r["c"]][1], a)
+        w = (c[0] + 2 * c[1]) / 3 + a[0] / 2 + np.array(r["Y"]) + sum(np.linalg.pinv(al[f][1]).T[k - 1] for f, k in zip(r["H"], r["node"], strict=True))
+        z = np.r_[D @ w, w @ vec(L6, tuple(r["V"]))]
+        assert np.abs(z - np.round(z)).max() < 1e-3 and abs(w @ w - 4) < 1e-3
+    assert len({tuple(r["V"]) for r in rows if r["x"]}) == 7

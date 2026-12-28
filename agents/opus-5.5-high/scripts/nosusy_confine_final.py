@@ -66,7 +66,7 @@ if __name__ == "__main__":
             g = forces(N, C, h, x["kY"], xs=[v], held=U)
             if g[0] < .4:
                 good.append(g)
-        r = {"V": x["V"], "algebra": "".join(x["algebra"]), "HN": x["HN"], "H": x["H"], "c": x["c"], "w": x["w"], "kY": x["kY"], "Y": x["Y"], "N_b-N_f": st["n"], "without partner": n, "yukawas": yk, "charges left": len(BY) - 1,
+        r = {"V": x["V"], "algebra": "".join(x["algebra"]), "HN": x["HN"], "H": x["H"], "node": x["node"], "c": x["c"], "w": x["w"], "kY": x["kY"], "Y": x["Y"], "N_b-N_f": st["n"], "without partner": n, "yukawas": yk, "charges left": len(BY) - 1,
              "x": [good[0][1], good[-1][1]] if good else None, "example": good[len(good) // 2] if good else None, "gap": x["gap"], "neutral pairs": x["neutral pairs"]}
         out.append(r)
         print({k: v for k, v in r.items() if k != "Y"}, flush=True)

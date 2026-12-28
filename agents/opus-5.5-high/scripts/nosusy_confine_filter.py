@@ -135,7 +135,7 @@ if __name__ == "__main__":
         for r in o["sm"]:
             for k, H, v in r["frac"] or []:
                 kall[k, "+".join(H)] += v
-        for r, e in sols:
+        for _, e in sols:
             if e["H"] and e["fractional"]:
                 add("1 families, H charged states included", o)
                 if not e["chiral SMxH"]:

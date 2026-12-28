@@ -36248,3 +36248,27 @@ date = "2026-12-28"
 depends_on = ["R2408"]
 assumptions = ["Pinned spectra c007e18c before electroweak breaking. Geometry preserves gauge weights, hidden four-cycle with diagonal phases and optional hidden A1 reflection. No new weights or condensates."]
 evidence = ["tests/test_astra_hidden_cycle.py::test_cycle_support", "tests/test_astra_hidden_cycle.py::test_center_index", "notes/astra-family-duality.md"]
+
+[[result]]
+id = "R2411"
+title = "D4_closed_a with positive trace FI and canonical moments excludes all 126 five-letter supports, six only after nonabelian constraints"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = []
+assumptions = ["Integer certificates on numerical extraction of 0b54a13c D4_closed_a, fixed dilaton, canonical metric, FI proportional to chiral trace."]
+evidence = ["tests/test_astra_mixed_closure.py::test_ladder_data", "tests/test_astra_mixed_closure.py::test_separators", "agents/astra/scripts/mixed_closure.py", "notes/astra-mixed-closure.md"]
+
+[[result]]
+id = "R2412"
+title = "A missing complementary triple allows a six-letter mixed FI-balanced ray with varying invariant norm in D4_closed_a"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2411"]
+assumptions = ["Same extracted weights and canonical approximation as R2411. Perturbative letter coverage rule of origin-9. Neither global distance nor tower established."]
+evidence = ["tests/test_astra_mixed_closure.py::test_mixed_ray", "notes/astra-mixed-closure.md"]

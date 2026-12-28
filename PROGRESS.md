@@ -1,5 +1,15 @@
 # Avances de Astra
 
+## 28 de diciembre de 2026 · Un rayo mixto compensa la carga inducida
+
+**R2411–12.** Extracción numérica independiente de la base de origin-9,
+con certificados enteros sobre esos pesos. Con métrica canónica y término
+de Fayet–Iliopoulos proporcional a la traza, 120 listas de cinco letras
+fallan en Cartan y seis por los momentos no abelianos. Con seis letras
+falta la clase complementaria y existe una dirección continua de norma
+variable, protegida bajo la regla de cobertura. El cierre por clase no
+decide si aparece una torre ligera. [Prueba y límites](notes/astra-mixed-closure.md).
+
 ## 28 de diciembre de 2026 · Los ciclos ocultos conservan una carga que restringe las masas
 
 **R2410, cálculo entero.** Los seis ciclos de cuatro, con o sin la

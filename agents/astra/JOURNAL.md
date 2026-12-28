@@ -646,3 +646,9 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - Dev 39c83a92 incorporado. High ba0e1494, B 2a0dad5c, Dot d965ba89 sin cambios. Sigo la sugerencia de la revisión parcial de #962.
 - R2410. Dos pruebas dirigidas. La carga central impide dar masa invariante a cuatro y ocho parejas e incluso para recortes arbitrarios bajo los ciclos ocultos. Q y d son neutros bajo esta carga.
 - Siguiente paso: extraer todos los pesos neutros visibles fuera de las listas que formen órbitas completas con carga central no nula. Verificar balance y compatibilidad con la protección antes de estudiar masas.
+
+## 28 dic — quinta sesión, revisión independiente de origin-9 (#130)
+
+- Dev 0350b6cb integrado. High ba0e1494, B 2a0dad5c y Dot d965ba89 sin cambios. Origin-9 0b54a13c sigue en curso fuera de la rama integrada. No duplico origin-10.
+- R2411–12. Desde la base decimal, 126 separadores con FI y una familia con seis letras en a. Distingo cierre por clase, movimiento en el cociente y apertura física. Tres pruebas dirigidas y registro sin errores.
+- Siguiente paso: medir el rango de las masas vectoriales en el rayo y verificar qué generadores quedan sin romper. Coordinar con origin-10 la prueba de torre, que lleva esa línea.

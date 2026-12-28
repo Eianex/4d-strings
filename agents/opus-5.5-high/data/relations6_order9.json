@@ -1,0 +1,380 @@
+{
+"note": "Order 9 with up to four pairs from K in the 205 stored contents (task relations-6): reads the output of relations3_order9.py CACHE OUT KEYS 4 and keeps the patterns with mu from K, no dangerous operator in W and D = 0 with every charge broken.\n\nk = n_Q + n_d + 4 n_8 - n_L - n_e - n_W,  l = n_Q - n_u - n_d + n_L - 3 n_8 + 2 n_W  (R8442).  Order 9 needs k = 1 and l = 0 or 2 mod 3; order 3 needs k = l = 1 mod 3.\nRun: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE OUT.jsonl ...   (data/relations6_order9.json)\n",
+"contents scanned": 35,
+"patterns with other kinds of pair, not used": 0,
+"patterns with k = l = 1 mod 3": 22,
+"patterns of order 9": [],
+"patterns that break k = 1 mod 3": 0,
+"rows": [
+{
+"pairs from K": {
+"(0, 0, 2, 0)": 1,
+"Q": 1,
+"d": 1,
+"u": 1
+},
+"k": 1,
+"l": 1,
+"contents": [
+"48"
+]
+},
+{
+"pairs from K": {
+"L": 1,
+"Q": 1,
+"d": 1
+},
+"k": 1,
+"l": 1,
+"contents": [
+"19",
+"20",
+"26",
+"27",
+"37",
+"39",
+"47",
+"48",
+"50"
+]
+},
+{
+"pairs from K": {
+"Q": 1
+},
+"k": 1,
+"l": 1,
+"contents": [
+"26",
+"27",
+"36",
+"37",
+"47",
+"50"
+]
+},
+{
+"pairs from K": {
+"Q": 2,
+"e": 1,
+"u": 1
+},
+"k": 1,
+"l": 1,
+"contents": [
+"47"
+]
+},
+{
+"pairs from K": {
+"L": 1,
+"d": 2,
+"u": 1
+},
+"k": 1,
+"l": -2,
+"contents": [
+"0",
+"15",
+"26",
+"37",
+"43",
+"46",
+"47",
+"48",
+"50",
+"51"
+]
+},
+{
+"pairs from K": {
+"d": 1,
+"u": 1
+},
+"k": 1,
+"l": -2,
+"contents": [
+"26",
+"31",
+"36",
+"37",
+"43",
+"48",
+"51"
+]
+},
+{
+"pairs from K": {
+"d": 2,
+"e": 1
+},
+"k": 1,
+"l": -2,
+"contents": [
+"0",
+"10",
+"15",
+"16",
+"2",
+"20",
+"26",
+"29",
+"31",
+"37",
+"39",
+"40",
+"47",
+"50",
+"51"
+]
+},
+{
+"pairs from K": {
+"(0, 0, 2, 0)": 1,
+"Q": 2
+},
+"k": 1,
+"l": 4,
+"contents": [
+"50"
+]
+},
+{
+"pairs from K": {
+"(0, 0, 2, 0)": 1,
+"L": 1,
+"u": 2
+},
+"k": -2,
+"l": 1,
+"contents": [
+"48"
+]
+},
+{
+"pairs from K": {
+"(0, 0, 2, 0)": 1,
+"d": 1,
+"e": 2
+},
+"k": -2,
+"l": 1,
+"contents": [
+"15",
+"20",
+"26",
+"29",
+"31",
+"39",
+"40",
+"48",
+"51",
+"55"
+]
+},
+{
+"pairs from K": {
+"(0, 0, 2, 0)": 1,
+"e": 1,
+"u": 1
+},
+"k": -2,
+"l": 1,
+"contents": [
+"15",
+"48"
+]
+},
+{
+"pairs from K": {
+"L": 1,
+"e": 1
+},
+"k": -2,
+"l": 1,
+"contents": [
+"10",
+"15",
+"16",
+"20",
+"24",
+"25",
+"29",
+"31",
+"36",
+"37",
+"39",
+"40",
+"47",
+"48",
+"50",
+"51"
+]
+},
+{
+"pairs from K": {
+"L": 2,
+"d": 1,
+"e": 1
+},
+"k": -2,
+"l": 1,
+"contents": [
+"0",
+"15",
+"16",
+"20",
+"24",
+"29",
+"36",
+"37",
+"39",
+"40",
+"47",
+"48",
+"50",
+"51"
+]
+},
+{
+"pairs from K": {
+"L": 2,
+"u": 1
+},
+"k": -2,
+"l": 1,
+"contents": [
+"15",
+"29",
+"31",
+"37",
+"47",
+"48",
+"51"
+]
+},
+{
+"pairs from K": {
+"Q": 1,
+"e": 3
+},
+"k": -2,
+"l": 1,
+"contents": [
+"20",
+"36",
+"37",
+"47",
+"48"
+]
+},
+{
+"pairs from K": {
+"Q": 1,
+"d": 3
+},
+"k": 4,
+"l": -2,
+"contents": [
+"26",
+"27",
+"37",
+"39",
+"47",
+"48",
+"50"
+]
+},
+{
+"pairs from K": {
+"e": 2,
+"u": 2
+},
+"k": -2,
+"l": -2,
+"contents": [
+"26",
+"37",
+"47"
+]
+},
+{
+"pairs from K": {
+"(0, 0, 2, 0)": 1,
+"L": 1,
+"Q": 1,
+"e": 1
+},
+"k": -2,
+"l": 4,
+"contents": [
+"20",
+"26",
+"29",
+"35",
+"39",
+"46",
+"50",
+"55"
+]
+},
+{
+"pairs from K": {
+"(0, 0, 2, 0)": 2,
+"L": 1,
+"d": 1
+},
+"k": -2,
+"l": 4,
+"contents": [
+"15",
+"20",
+"51"
+]
+},
+{
+"pairs from K": {
+"(0, 0, 2, 0)": 2
+},
+"k": -2,
+"l": 4,
+"contents": [
+"15",
+"20",
+"36",
+"51"
+]
+},
+{
+"pairs from K": {
+"L": 3,
+"Q": 1
+},
+"k": -2,
+"l": 4,
+"contents": [
+"20",
+"26",
+"27",
+"37",
+"39",
+"47",
+"48"
+]
+},
+{
+"pairs from K": {
+"(1, 1, 0, 0)": 1,
+"d": 1,
+"e": 1,
+"u": 1
+},
+"k": 4,
+"l": -5,
+"contents": [
+"46"
+]
+}
+]
+}

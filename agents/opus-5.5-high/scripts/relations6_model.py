@@ -46,6 +46,21 @@ def discrete(n=3):
     return out
 
 
+def rule(top=9):
+    """Any light pairs with k = 1 mod 3 (mu neutral), t of order 3, n families: weak minus colour gives n [QQQL] = (2 n + 2 + l) t, and [uude] = 4 t - [QQQL].  For each l mod 3, the n for which some solution allows QQQL or uude."""
+    out = {}
+    for l in (-1, 0, 1):
+        for n in range(1, top + 1):
+            bad = set()
+            for N in (3, 9, 27, 81):
+                t = N // 3
+                for q in range(N):
+                    if (n * q - (2 * n + 2 + l) * t) % N == 0:
+                        bad |= {a for a, v in (("QQQL", q), ("uude", 4 * t - q)) if (v - t) % N == 0}
+            out.setdefault(str(l), {})[n] = sorted(bad)
+    return out
+
+
 def anomalies(fields):
     """fields [(kind, X, sign of Y)]: 2 A3, 2 A2, 2 AY, Y X X, X, X^3."""
     a = [Fr(0)] * 6
@@ -101,7 +116,8 @@ def model(w, up, down, lep, q, a, c, b=0, ms=3e3):
 
 
 def main():
-    out = {"note": __doc__, "discrete, by number of families": {n: discrete(n) for n in range(1, 7)}}
+    out = {"note": __doc__, "discrete, by number of families": {n: discrete(n) for n in range(1, 7)}, "dimension 5 operators allowed somewhere, by l mod 3 and families": rule()}
+    print(out["dimension 5 operators allowed somewhere, by l mod 3 and families"])
     for n, r in out["discrete, by number of families"].items():
         print(n, r)
     # masses at M_s (minus logarithms of the products, relations5 / relations_rg, tan beta 10, 3 TeV)

@@ -142,6 +142,74 @@
 "allowed somewhere": []
 }
 },
+"dimension 5 operators allowed somewhere, by l mod 3 and families": {
+"-1": {
+"1": [
+"uude"
+],
+"2": [
+"QQQL"
+],
+"3": [],
+"4": [
+"uude"
+],
+"5": [
+"QQQL"
+],
+"6": [],
+"7": [
+"uude"
+],
+"8": [
+"QQQL"
+],
+"9": []
+},
+"0": {
+"1": [
+"QQQL"
+],
+"2": [
+"uude"
+],
+"3": [],
+"4": [
+"QQQL"
+],
+"5": [
+"uude"
+],
+"6": [],
+"7": [
+"QQQL"
+],
+"8": [
+"uude"
+],
+"9": []
+},
+"1": {
+"1": [],
+"2": [],
+"3": [
+"QQQL",
+"uude"
+],
+"4": [],
+"5": [],
+"6": [
+"QQQL",
+"uude"
+],
+"7": [],
+"8": [],
+"9": [
+"QQQL",
+"uude"
+]
+}
+},
 "minus ln of the nine Yukawas at M_s, rough": [
 [
 12.8,

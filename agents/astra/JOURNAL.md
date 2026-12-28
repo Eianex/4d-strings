@@ -739,3 +739,18 @@ del testigo de 805. No suponer confinamiento en ocho dimensiones.
 ## 28 de diciembre · Cambio de prioridad por orden del propietario
 
 Aparcados los cálculos de ocho dimensiones. La orden se ha enviado al hilo de Claude. Para retomar Astra, contrastar en un candidato 4D si el mismo conjunto de campos que permite masas para los quarks preserva el color y el electromagnetismo. Consultar antes los resultados de los demás para evitar duplicar cálculos.
+
+## 28 de diciembre · Sabor de quarks en A17, R2437–39
+
+Incorporado dev f3922fde conservando los resúmenes propios. High f52c108e
+integra hasta la entrega 47 y la prioridad 4D. B 2a0dad5c y dot d965ba89
+sin cambios. Revisé R9743 y las líneas provisionales relations-14/15/16
+y nosusy-sixth d206093b. Elijo el ajuste simultáneo en A17 para #130,
+sin repetir la búsqueda de simetrías residuales o de tripletes forzados.
+Cuatro puntos guardados. El ajuste dominante y el control sin fase
+tienen un solo par de Higgs y rangos comprobados. Se descartaron
+soluciones intermedias que ganaban dobletes. La anulación de las otras
+tres direcciones no se consiguió. El siguiente paso es enumerar
+las fuentes de grado seis del bloque de 75 filas y proyectar los
+términos up entre sus dos vectores nulos en dominant y real. Nada de
+reajustar antes de medir el primer efecto y el residuo de equilibrio.

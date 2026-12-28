@@ -7,9 +7,9 @@ Tarea `m15-degree78`, `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs p
 | impuesto | deducido | qué lo tumbaría, y si se buscó |
 |---|---|---|
 | D = 4, supersimetría, 51 campos neutros con vev, g_st = 1,12 | los puntos B y D de m15-window no se sostienen: hay ceros cerca en el papel, pero en otro sitio y con la serie descontrolada | un cero vecino con ρ < 1 que conserve fuerzas y protón. **Buscado solo** con Newton desde el punto guardado |
-| la parte derecha de cada integrando es holomorfa y tiene una sola clase (regla de coeficientes) | cuatro valores cerrados de grado 7 y un cero exacto de grado 8 | una integral directa distinta. **Buscado**: 17 integrales, ninguna lo contradice; la peor queda a 2,8 errores |
+| la parte derecha de cada integrando es holomorfa y tiene una sola clase (regla de coeficientes) | cuatro valores cerrados de grado 7 y un cero exacto de grado 8 | una integral directa distinta. **Buscado**: 19 integrales, ninguna lo contradice; la peor queda a 2,8 errores |
 | fases de los campos twist de `twist-phase` | fórmula para cuatro campos twist y cualquier número de campos sin twist | un canal, un reparto de imágenes o el límite de género cero que no cuadre. **Buscado**: salió un signo mal, corregido; ahora cuadran los tres |
-| tamaño (g_st·Λ)^(k−3) para lo no calculado | esa ley **sobreestima**: mediana 0,45 a grado 5, 0,15 a grado 6 y 0,06 a grado 7 | un grado con mediana cerca de 1. **Buscado** a grados 5 a 8: no |
+| tamaño (g_st·Λ)^(k−3) para lo no calculado | esa ley **sobreestima**: mediana 0,45 a grado 5, 0,15 a grado 6 y 0,06 a grado 7 | un grado con mediana cerca de 1. **Buscado** a grados 5 a 9: no, con pocos valores a 8 y 9 |
 | los demás sorteos quietos | el cero de m15-exact sobrevive con ρ = 0,28 | que al poner los valores se pierda. **Buscado** con los valores centrales y con todos ellos desplazados 2 errores, arriba y abajo |
 
 # Resultado
@@ -100,21 +100,21 @@ Los sorteos daban a cada producto el valor máximo de la ley. Por eso exageraban
 | *reservado*: pareja d más ligera (GeV) | 7,4·10⁷ | 1,5·10⁸ | 1,3·10⁸ |
 
 * El punto se mueve: el vev 118 baja 48 veces, y otros cuatro cambian entre 2 y 3 veces. La mediana es un 17 %.
-* **En el punto nuevo no queda ningún producto dominante de grado 8 o menos sin calcular.** Todos los sorteados que pesan son de grado 9 o más.
-* **Los errores.** Rehíce la cuenta con todos los valores integrados desplazados 2 errores a la vez, arriba y abajo: @@VAR@@
+* **En el punto nuevo no queda ningún producto dominante de grado 8 o menos sin calcular.** «Dominante» es pesar más de un 5 % en una ecuación. Al mover los valores dentro de sus errores asoma uno de grado 8 con un 5 %.
+* **Los errores.** Rehíce la cuenta con todos los valores integrados desplazados 2 errores a la vez, arriba y abajo: el cero vuelve a salir las dos veces, con ρ = 0,283 y las fuerzas fallando entre 4,1 y 4,3. No probé signos ni combinaciones distintas.
 * **Elegidos:** 166 productos sorteados, 10 direcciones complejas y g_st. **Reproducidos:** ninguno.
 
 [Los dos ceros con sus vevs](../data/m15_degree78_zero.json).
 
 ## 3. ¿Vale para los otros 95 con dos twist o menos?
 
-**La regla cerrada vale a veces, y no sé decir antes cuándo.** Un coeficiente es V·T. T debería ser una fracción sencilla que se lee módulo primos. En 7 de los 14 los restos no encajan con ninguna, o hay dos clases posibles en vez de una. En los 28 productos de grado 7 que repasé, casi todos los de cero twist están en ese caso. *Idea, sin probar:* ahí el coeficiente mezcla dos números trascendentes, porque algún par de puntos intercambia un estado sin masa.
+**La regla cerrada vale a veces, y no sé decir antes cuándo.** Un coeficiente es V·T. T debería ser una fracción sencilla que se lee módulo primos. En 6 de los 11 los restos no encajan con ninguna, o hay dos clases posibles en vez de una. En los 28 productos de grado 7 que repasé, casi todos los de cero twist están en ese caso. *Idea, sin probar:* ahí el coeficiente mezcla dos números trascendentes, porque algún par de puntos intercambia un estado sin masa.
 
 **Lo que sí es de familia.** Los cuatro valores cerrados de grado 7 son 2^(−3/2), 2^(−7/3) y 2^(−5/6). En todos, V = 9·2^(m/3) con m = 4 o 5, y T = 1/8 o 1/4. Es un patrón de cuatro casos, no una fórmula. *Conjecture.*
 
 **Igualdades por simetría.** 101.0/102.2 con 101.2/102.0, 33.0/102.2 con 33.2/102.0 y 81.0/101.2 con 81.2/101.0 dan el mismo valor. Un cálculo fija dos términos.
 
-**Ceros baratos.** Si un reparto completo de imágenes no tiene ningún término, el producto es cero. Lo miré en los 155 dominantes sin seis twist: ninguno cae así.
+**Ceros baratos.** Si un reparto completo de imágenes no tiene ningún término, el producto es cero. Lo miré en los 153 dominantes que tienen reparto sin twist excitado: ninguno cae así.
 
 **Coste** ([tabla por producto](../data/m15_degree78_count.json)): términos del integrando en el mejor reparto, mediana.
 
@@ -124,8 +124,8 @@ Los sorteos daban a cada producto el valor máximo de la ley. Por eso exageraban
 | cuatro twist | 6 | 12 | 24 | 76 | 112 | 528 | 860 | 1500 | 3600 | 7600 | – | 47000 |
 
 * Grado 7 y 8: de minutos a media hora por valor.
-* **Grado 9:** @@NINE@@
-* **De grado 12 en adelante este método no llega.** Hay cientos de términos y nueve o más integrales, y ahí están 119 de los 166 que pesan. Hace falta una cota general o una fórmula, no más integrales.
+* **Grado 9:** de los 13 con dos twist o menos, 4 tienen un reparto que sé integrar. Salen 0,02(2), −0,02(3), −0,066(10) y 0,028(5), todos por debajo de 0,1 ([datos](../data/m15_degree78_nine.json)). Los otros 9 tienen choques de puntos que mi continuación no cubre. No los he puesto en el cero.
+* **De grado 12 en adelante este método no llega.** Hay cientos de términos y nueve o más integrales, y ahí están 131 de los 166 que pesan. Hace falta una cota general o una fórmula, no más integrales.
 
 ## 4. Los 53 con cuatro twist o más
 
@@ -204,7 +204,7 @@ R8945 y R8947 afectan a R8805 y R8808. La corrección de g_st afecta al texto de
 ## Siguiente paso
 
 1. Repetir la búsqueda de m15-flavour con la lista sin ceros exactos, empezando por 74.1·90 en F(88.0) y 41·74.1·90·100 en F(117.0).
-2. Una cota para la cola a partir de grado 12 en vez de más integrales: comprobar si la caída de tres veces por grado sigue a grado 9.
+2. Una cota para la cola a partir de grado 12 en vez de más integrales: los cuatro valores de grado 9 no dicen todavía si la caída de tres veces por grado sigue.
 3. Programar el twist excitado: abre los cuatro productos de grado 5 con cuatro twist que quedan y los 2 dominantes.
 
 ## Reproducir

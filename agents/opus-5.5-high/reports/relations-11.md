@@ -179,10 +179,12 @@ Los números empeoran. Sin compañeras, y con 1/α = 16, T₁ = 73 y T₂ = −6
 **J no se puede eliminar en esta clase**, salvo en contenidos de solo d y L, que ya fallan. Pasa a **reserva**. La reabriría una de estas tres cosas:
 
 1. Un contenido cuyas parejas pesadas fueran solo d y L, con una Q ligera. Ahí m_S sería un número, entre 4·10⁸ y 1,1·10⁹ GeV, y la masa del Higgs serviría de prueba.
-2. Una simetría que ate entre sí las masas de clases distintas, por ejemplo m_Q = m_u = m_e en cada multiplete. Equivale a que las parejas pesadas formen multipletes completos.
+2. Una simetría que iguale las masas de Q, u y e dentro de cada trío pesado. Los tres juntos no mueven las fuerzas, así que d y L pueden quedar libres. Con una Q ligera se llega al mismo número de m_S que en el punto 1. Sin pareja ligera falla, como los 8 contenidos: la simetría sola no basta.
 3. Una medida de E/N distinta de 8/3.
 
-**Siguiente paso exacto.** La opción 2 es la única que se puede calcular ya. Hay que mirar, solo con cargas, si alguna simetría exacta de los espectros guardados (intercambio de planos o un grupo mayor en los tensores cúbicos) iguala masas de clases distintas. Si iguala las de Q, u y e, el criterio de la sección 2 se cumple con más contenidos.
+**He mirado ya el recuento del punto 2** (*numerical*, enteros): de los 34 contenidos con una Q ligera, **ninguno** tiene el mismo número de Q, u y e pesadas. Aun con una simetría más fuerte, que igualara las masas de todas las parejas pesadas que no son d ni L, solo cuadran 5: 50, BD376B8C326D, M18 (774B35277CC6), M9 (A2875013B181) y M1 (551D40AD725A). No he buscado esa simetría.
+
+**Siguiente paso exacto.** Mirar en esos contenidos, solo con cargas, si las masas de Q, u, e, octeto y triplete débil pueden estar igualadas. Es difícil: en general no hay motivo para que una e y un triplete débil pesen lo mismo. Si no, la vía queda cerrada en A2³ y hace falta otra construcción con multipletes de diez completos.
 
 ## 8. Comprobaciones hechas
 

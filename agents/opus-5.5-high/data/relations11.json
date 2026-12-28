@@ -1,0 +1,1274 @@
+{
+"note": "Relations between forces, masses and proton that do not contain the heavy masses, hence not J (task relations-11).\n\nA pair of kind p with ln(M_s/m_p) = L_p moves the two combinations of forces that do not see the axion by (k_p, l_p) L_p (integers of R8446, triangle.KL).  A combination v = (v1, v2) of the two is free of the heavy masses iff v.(k_p, l_p) = 0 for\nevery kind p of heavy pair: the vectors of the heavy kinds must lie on one line.\nlines     that test in the 205 stored contents, for no light pair and for each pattern of light pairs with neutral mu (relations3_table: patterns; k = 1 mod 3)\nscale     when they do lie on one line, the relation left is v.T(m_S) = ln(M_s/m_S) v.(k, l)(light): it fixes m_S; also the ends that every other v gives\nstill     M15, zeros of one and the same W at different places of its flat directions (relations4_full): is any v constant?  The two differences of (sum k L, sum l L) must be parallel\nintervals linear programmes (one loop, triangle.target): with every heavy mass between m_S and M_s and the dangerous d pairs above M_p, the least sum of the d pairs with m_S and 1/alpha free, the largest m_S, and the interval of alpha_3 and ln J\naxion     E - (1 + kappa) N of the phases: random charges, no supersymmetry and with it: equals the winding of J\nRun: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE CACHE.jsonl   (CACHE: output of relations3_order9.py, the 205 contents; data/relations11.json)\n",
+"axion": {
+"draws": 300,
+"E - 8/3 N = 2 winding of J": true,
+"winding": {
+"not 0": 289,
+"0": 11
+}
+},
+"lines": {
+"contents": 205,
+"cases with light pattern": 106,
+"kinds of heavy pair, no light pair": {
+"LQde": 34,
+"LQdeu": 29,
+"Lde": 27,
+"LQWde": 20,
+"LQWdeu": 18,
+"8LQWde": 16,
+"8LQWdeu": 15,
+"Ldeu": 12,
+"LWde": 10,
+"LWdeu": 9,
+"Ld": 8,
+"Ldu": 2,
+"8LWdeu": 2,
+"LQd": 2,
+"8QWdeu": 1
+},
+"relation without heavy masses": [
+{
+"key": "055D28AF51EB",
+"light": {},
+"heavy": {
+"d": 5,
+"L": 5
+},
+"v": [
+1,
+1
+],
+"m_S fixed, x = 4, 8, 16, 24": [
+null,
+null,
+null,
+null
+],
+"v.T at 3 TeV, x = 8, against the light pairs": [
+25.5,
+0.0
+]
+},
+{
+"key": "208B85BDF2AB",
+"light": {},
+"heavy": {
+"d": 5,
+"L": 5
+},
+"v": [
+1,
+1
+],
+"m_S fixed, x = 4, 8, 16, 24": [
+null,
+null,
+null,
+null
+],
+"v.T at 3 TeV, x = 8, against the light pairs": [
+25.5,
+0.0
+]
+},
+{
+"key": "083DA8A8EB09",
+"light": {},
+"heavy": {
+"d": 6,
+"L": 6
+},
+"v": [
+1,
+1
+],
+"m_S fixed, x = 4, 8, 16, 24": [
+null,
+null,
+null,
+null
+],
+"v.T at 3 TeV, x = 8, against the light pairs": [
+25.5,
+0.0
+]
+},
+{
+"key": "197476FC657A",
+"light": {},
+"heavy": {
+"d": 6,
+"L": 6
+},
+"v": [
+1,
+1
+],
+"m_S fixed, x = 4, 8, 16, 24": [
+null,
+null,
+null,
+null
+],
+"v.T at 3 TeV, x = 8, against the light pairs": [
+25.5,
+0.0
+]
+},
+{
+"key": "0BE68C5B3269",
+"light": {},
+"heavy": {
+"d": 8,
+"L": 8
+},
+"v": [
+1,
+1
+],
+"m_S fixed, x = 4, 8, 16, 24": [
+null,
+null,
+null,
+null
+],
+"v.T at 3 TeV, x = 8, against the light pairs": [
+25.5,
+0.0
+]
+},
+{
+"key": "25A5D8425BA3",
+"light": {},
+"heavy": {
+"d": 8,
+"L": 8
+},
+"v": [
+1,
+1
+],
+"m_S fixed, x = 4, 8, 16, 24": [
+null,
+null,
+null,
+null
+],
+"v.T at 3 TeV, x = 8, against the light pairs": [
+25.5,
+0.0
+]
+},
+{
+"key": "181AC387A340",
+"light": {},
+"heavy": {
+"d": 3,
+"L": 9
+},
+"v": [
+1,
+1
+],
+"m_S fixed, x = 4, 8, 16, 24": [
+null,
+null,
+null,
+null
+],
+"v.T at 3 TeV, x = 8, against the light pairs": [
+25.5,
+0.0
+]
+},
+{
+"key": "20DCB85575CD",
+"light": {},
+"heavy": {
+"d": 3,
+"L": 9
+},
+"v": [
+1,
+1
+],
+"m_S fixed, x = 4, 8, 16, 24": [
+null,
+null,
+null,
+null
+],
+"v.T at 3 TeV, x = 8, against the light pairs": [
+25.5,
+0.0
+]
+}
+]
+},
+"light Q, heavy pairs only d and L: m_S for x = 4, 8, 16, 24": [
+380000000.0,
+580000000.0,
+870000000.0,
+1100000000.0
+],
+"M15, same W": [
+{
+"content, draw": "3D9BBDB6B447 1 cubic sizes exact, rest drawn",
+"(k, l) sums": [
+[
+-2.7,
+-3.5
+],
+[
+-17.2,
+2.9
+],
+[
+-19.1,
+-1.5
+]
+],
+"sine of the angle between the differences": 0.29
+},
+{
+"content, draw": "3D9BBDB6B447 2 cubic sizes exact, rest drawn",
+"(k, l) sums": [
+[
+-8.8,
+-1.3
+],
+[
+-15.9,
+7.7
+],
+[
+-12.1,
+-11.1
+]
+],
+"sine of the angle between the differences": 0.838
+},
+{
+"content, draw": "3D9BBDB6B447 3 cubic sizes exact, rest drawn",
+"(k, l) sums": [
+[
+-6.3,
+-2.0
+],
+[
+-4.6,
+-2.6
+],
+[
+-7.2,
+-5.9
+]
+],
+"sine of the angle between the differences": -0.994
+},
+{
+"content, draw": "3D9BBDB6B447 1 calculated to degree 6, rest drawn",
+"(k, l) sums": [
+[
+-8.4,
+-1.6
+],
+[
+-16.7,
+8.7
+],
+[
+-10.6,
+-7.2
+]
+],
+"sine of the angle between the differences": 0.869
+},
+{
+"content, draw": "3D9BBDB6B447 2 calculated to degree 6, rest drawn",
+"(k, l) sums": [
+[
+-3.1,
+-1.8
+],
+[
+-9.4,
+-1.7
+],
+[
+-12.3,
+-12.1
+]
+],
+"sine of the angle between the differences": 0.756
+},
+{
+"content, draw": "3992656066ED 1 cubic sizes exact, rest drawn",
+"(k, l) sums": [
+[
+0.8,
+-5.5
+],
+[
+-1.2,
+-5.5
+],
+[
+-0.9,
+-6.2
+]
+],
+"sine of the angle between the differences": 0.381
+}
+],
+"only d and L (u, e)": [
+{
+"kinds": "dL",
+"least miss, x": [
+2.25,
+45.0
+],
+"m_S": 1000.0
+},
+{
+"kinds": "dLue",
+"least miss, x": [
+2.25,
+45.0
+],
+"m_S": 1000.0
+}
+],
+"without superpartners, x = 16": {
+"T1, T2": [
+73.0,
+-6.0
+],
+"v.T that kills Q": [
+[
+1,
+-1
+],
+79.0
+],
+"v.T that kills u": [
+[
+1,
+0
+],
+73.0
+],
+"v.T that kills d": [
+[
+1,
+1
+],
+67.0
+],
+"v.T that kills L": [
+[
+1,
+1
+],
+67.0
+],
+"v.T that kills e": [
+[
+0,
+1
+],
+-6.0
+],
+"v.T that kills 8": [
+[
+3,
+4
+],
+195.0
+],
+"v.T that kills W": [
+[
+2,
+1
+],
+140.0
+]
+},
+"M15 window points": [
+{
+"point": "A",
+"miss": 0.267,
+"m_S": 2070000.0,
+"sum of the d": 52.5,
+"sum of e minus W": 19.8
+},
+{
+"point": "B",
+"miss": 0.303,
+"m_S": 78000000.0,
+"sum of the d": 43.2,
+"sum of e minus W": 7.9
+},
+{
+"point": "C",
+"miss": 0.534,
+"m_S": 36200000.0,
+"sum of the d": 50.9,
+"sum of e minus W": 10.8
+},
+{
+"point": "S",
+"miss": 1.27,
+"m_S": 172000000.0,
+"sum of the d": 30.6,
+"sum of e minus W": 7.2
+},
+{
+"point": "E",
+"miss": 0.789,
+"m_S": 150000000.0,
+"sum of the d": 31.5,
+"sum of e minus W": 6.7
+},
+{
+"point": "F",
+"miss": 0.359,
+"m_S": 2610000.0,
+"sum of the d": 40.6,
+"sum of e minus W": 18.8
+},
+{
+"point": "D",
+"miss": 0.298,
+"m_S": 309000000.0,
+"sum of the d": 31.2,
+"sum of e minus W": 3.3
+}
+],
+"floor": {
+"M15, error 0.0": {
+"least sum of the d": [
+29.4,
+25.0,
+1000000000.0,
+3.74e+17,
+{
+"L": 0.0,
+"e": 1.0,
+"W": 0.6,
+"d": 29.4,
+"s": 0.0
+}
+],
+"largest m_S": 100000000000.0
+},
+"M15, error 0.4": {
+"least sum of the d": [
+26.9,
+25.0,
+1000000000.0,
+3.74e+17,
+{
+"L": 0.0,
+"e": 0.6,
+"W": 0.0,
+"d": 26.9,
+"s": 0.0
+}
+],
+"largest m_S": 180000000000.0
+},
+"light Q, d, L and e, any number, error 0.0": {
+"least sum of the d": [
+29.4,
+25.0,
+1000000000.0,
+3.74e+17,
+{
+"L": 1.2,
+"e": 0.4,
+"d": 29.4,
+"s": 0.0
+}
+],
+"largest m_S": 1000000000.0
+},
+"light Q, d, L and e, any number, error 0.4": {
+"least sum of the d": [
+26.9,
+25.0,
+1000000000.0,
+3.74e+17,
+{
+"L": 0.0,
+"e": 0.6,
+"d": 26.9,
+"s": 0.0
+}
+],
+"largest m_S": 1800000000.0
+},
+"light Q, d, L, e, W, Q, any number, error 0.0": {
+"least sum of the d": [
+28.6,
+25.0,
+1000000000.0,
+3.74e+17,
+{
+"L": 0.0,
+"e": 1.2,
+"W": 0.0,
+"Q": 0.4,
+"d": 28.6,
+"s": 0.0
+}
+],
+"largest m_S": 10000000000000.0
+},
+"light Q, d, L, e, W, Q, any number, error 0.4": {
+"least sum of the d": [
+24.3,
+27.0,
+32000000000.0,
+3.6e+17,
+{
+"L": 0.0,
+"e": 0.0,
+"W": 0.0,
+"Q": 5.4,
+"d": 24.3,
+"s": 0.0
+}
+],
+"largest m_S": 10000000000000.0
+}
+},
+"contents with a light Q": [
+{
+"key": "D6119D648693",
+"heavy": {
+"d": 5,
+"e": 3,
+"L": 4
+},
+"least sum of the d": [
+26.9,
+25.0,
+1000000000.0,
+3.74e+17,
+{
+"e": 0.6,
+"L": 0.0,
+"d": 26.9,
+"s": 0.0
+}
+],
+"largest m_S": 1800000000.0,
+"largest geometric mean of the d, GeV": 1700000000000000.0
+},
+{
+"key": "E0CCB5FCF54C",
+"heavy": {
+"d": 5,
+"e": 6,
+"L": 6
+},
+"least sum of the d": [
+26.9,
+25.0,
+1000000000.0,
+3.74e+17,
+{
+"e": 0.6,
+"L": 0.0,
+"d": 26.9,
+"s": 0.0
+}
+],
+"largest m_S": 1800000000.0,
+"largest geometric mean of the d, GeV": 1700000000000000.0
+},
+{
+"key": "D5399B351EE1",
+"heavy": {
+"d": 7,
+"e": 4,
+"L": 6
+},
+"least sum of the d": [
+26.9,
+25.0,
+1000000000.0,
+3.74e+17,
+{
+"e": 0.6,
+"L": 0.0,
+"d": 26.9,
+"s": 0.0
+}
+],
+"largest m_S": 1800000000.0,
+"largest geometric mean of the d, GeV": 8000000000000000.0
+},
+{
+"key": "C4FEBEC13A70",
+"heavy": {
+"Q": 1,
+"d": 6,
+"e": 4,
+"L": 6
+},
+"least sum of the d": [
+24.3,
+27.0,
+32000000000.0,
+3.6e+17,
+{
+"Q": 5.4,
+"e": 0.6,
+"L": 0.0,
+"d": 24.3,
+"s": 0.0
+}
+],
+"largest m_S": 3200000000000.0,
+"largest geometric mean of the d, GeV": 6300000000000000.0
+},
+{
+"key": "EE9FA312E5A0",
+"heavy": {
+"d": 4,
+"e": 7,
+"L": 4,
+"W": 1
+},
+"least sum of the d": [
+26.9,
+25.0,
+1000000000.0,
+3.74e+17,
+{
+"e": 0.6,
+"L": 0.0,
+"W": 0.0,
+"d": 26.9,
+"s": 0.0
+}
+],
+"largest m_S": 180000000000.0,
+"largest geometric mean of the d, GeV": 450000000000000.0
+},
+{
+"key": "26",
+"heavy": {
+"Q": 2,
+"u": 2,
+"d": 7,
+"e": 9,
+"L": 5,
+"W": 1
+},
+"u or octet present": true,
+"largest geometric mean of the d, GeV": null
+},
+{
+"key": "36",
+"heavy": {
+"u": 2,
+"d": 3,
+"e": 10,
+"L": 8,
+"W": 2
+},
+"u or octet present": true,
+"largest geometric mean of the d, GeV": null
+},
+{
+"key": "9099763C47ED",
+"heavy": {
+"d": 8,
+"e": 2,
+"L": 6
+},
+"least sum of the d": [
+26.9,
+25.0,
+1000000000.0,
+3.74e+17,
+{
+"e": 0.6,
+"L": 0.0,
+"d": 26.9,
+"s": 0.0
+}
+],
+"largest m_S": 1800000000.0,
+"largest geometric mean of the d, GeV": 1.3e+16
+},
+{
+"key": "50",
+"heavy": {
+"Q": 1,
+"u": 1,
+"d": 8,
+"e": 5,
+"L": 8,
+"W": 4
+},
+"u or octet present": true,
+"largest geometric mean of the d, GeV": null
+},
+{
+"key": "27",
+"heavy": {
+"u": 1,
+"d": 7,
+"e": 12,
+"L": 4,
+"W": 1
+},
+"u or octet present": true,
+"largest geometric mean of the d, GeV": null
+},
+{
+"key": "681DC3917E31",
+"heavy": {
+"d": 4,
+"e": 5,
+"L": 6,
+"W": 1
+},
+"least sum of the d": [
+26.9,
+25.0,
+1000000000.0,
+3.74e+17,
+{
+"e": 0.6,
+"L": 0.0,
+"W": 0.0,
+"d": 26.9,
+"s": 0.0
+}
+],
+"largest m_S": 180000000000.0,
+"largest geometric mean of the d, GeV": 450000000000000.0
+},
+{
+"key": "E62FC0CF2572",
+"heavy": {
+"d": 6,
+"e": 2,
+"L": 3
+},
+"least sum of the d": [
+26.9,
+25.0,
+1000000000.0,
+3.74e+17,
+{
+"e": 0.6,
+"L": 0.0,
+"d": 26.9,
+"s": 0.0
+}
+],
+"largest m_S": 1800000000.0,
+"largest geometric mean of the d, GeV": 4200000000000000.0
+},
+{
+"key": "F7127FEAD9A5",
+"heavy": {
+"d": 7,
+"e": 2,
+"L": 4
+},
+"least sum of the d": [
+26.9,
+25.0,
+1000000000.0,
+3.74e+17,
+{
+"e": 0.6,
+"L": 0.0,
+"d": 26.9,
+"s": 0.0
+}
+],
+"largest m_S": 1800000000.0,
+"largest geometric mean of the d, GeV": 8000000000000000.0
+},
+{
+"key": "16379E18B17C",
+"heavy": {
+"Q": 1,
+"d": 5,
+"e": 2,
+"L": 2,
+"8": 1,
+"W": 1
+},
+"u or octet present": true,
+"largest geometric mean of the d, GeV": null
+},
+{
+"key": "6374FA772407",
+"heavy": {
+"d": 8,
+"e": 2,
+"L": 6
+},
+"least sum of the d": [
+26.9,
+25.0,
+1000000000.0,
+3.74e+17,
+{
+"e": 0.6,
+"L": 0.0,
+"d": 26.9,
+"s": 0.0
+}
+],
+"largest m_S": 1800000000.0,
+"largest geometric mean of the d, GeV": 1.3e+16
+},
+{
+"key": "BD376B8C326D",
+"heavy": {
+"Q": 1,
+"d": 7,
+"e": 2,
+"L": 3
+},
+"least sum of the d": [
+24.3,
+27.0,
+32000000000.0,
+3.6e+17,
+{
+"Q": 5.4,
+"e": 0.6,
+"L": 0.0,
+"d": 24.3,
+"s": 0.0
+}
+],
+"largest m_S": 3200000000000.0,
+"largest geometric mean of the d, GeV": 1.1e+16
+},
+{
+"key": "2F95BE78E13E",
+"heavy": {
+"Q": 1,
+"d": 6,
+"e": 2,
+"L": 3,
+"8": 1,
+"W": 1
+},
+"u or octet present": true,
+"largest geometric mean of the d, GeV": null
+},
+{
+"key": "37",
+"heavy": {
+"u": 2,
+"d": 5,
+"e": 12,
+"L": 6
+},
+"u or octet present": true,
+"largest geometric mean of the d, GeV": null
+},
+{
+"key": "E905E3E2F977",
+"heavy": {
+"Q": 3,
+"d": 9,
+"L": 3
+},
+"least sum of the d": [
+24.3,
+27.0,
+32000000000.0,
+3.6e+17,
+{
+"Q": 5.4,
+"L": 0.0,
+"d": 24.3,
+"s": 0.0
+}
+],
+"largest m_S": 10000000000000.0,
+"largest geometric mean of the d, GeV": 2.4e+16
+},
+{
+"key": "B8CDD4279DA2",
+"heavy": {
+"Q": 1,
+"u": 1,
+"d": 5,
+"e": 3,
+"L": 6
+},
+"u or octet present": true,
+"largest geometric mean of the d, GeV": null
+},
+{
+"key": "3D9BBDB6B447",
+"heavy": {
+"d": 6,
+"e": 4,
+"L": 4,
+"W": 1
+},
+"least sum of the d": [
+26.9,
+25.0,
+1000000000.0,
+3.74e+17,
+{
+"e": 0.6,
+"L": 0.0,
+"W": 0.0,
+"d": 26.9,
+"s": 0.0
+}
+],
+"largest m_S": 180000000000.0,
+"largest geometric mean of the d, GeV": 4200000000000000.0
+},
+{
+"key": "1AC4FB002B50",
+"heavy": {
+"d": 9,
+"e": 2,
+"L": 8
+},
+"least sum of the d": [
+26.9,
+25.0,
+1000000000.0,
+3.74e+17,
+{
+"e": 0.6,
+"L": 0.0,
+"d": 26.9,
+"s": 0.0
+}
+],
+"largest m_S": 1800000000.0,
+"largest geometric mean of the d, GeV": 1.9e+16
+},
+{
+"key": "1968DD53FF16",
+"heavy": {
+"u": 1,
+"d": 9,
+"e": 3,
+"L": 5
+},
+"u or octet present": true,
+"largest geometric mean of the d, GeV": null
+},
+{
+"key": "B33DCE8B5871",
+"heavy": {
+"d": 7,
+"e": 4,
+"L": 6
+},
+"least sum of the d": [
+26.9,
+25.0,
+1000000000.0,
+3.74e+17,
+{
+"e": 0.6,
+"L": 0.0,
+"d": 26.9,
+"s": 0.0
+}
+],
+"largest m_S": 1800000000.0,
+"largest geometric mean of the d, GeV": 8000000000000000.0
+},
+{
+"key": "774B35277CC6",
+"heavy": {
+"Q": 1,
+"d": 7,
+"e": 2,
+"L": 7
+},
+"least sum of the d": [
+24.3,
+27.0,
+32000000000.0,
+3.6e+17,
+{
+"Q": 5.4,
+"e": 0.6,
+"L": 0.0,
+"d": 24.3,
+"s": 0.0
+}
+],
+"largest m_S": 3200000000000.0,
+"largest geometric mean of the d, GeV": 1.1e+16
+},
+{
+"key": "B5D572C08D8E",
+"heavy": {
+"Q": 1,
+"u": 1,
+"d": 5,
+"e": 5,
+"L": 4
+},
+"u or octet present": true,
+"largest geometric mean of the d, GeV": null
+},
+{
+"key": "3992656066ED",
+"heavy": {
+"Q": 1,
+"u": 1,
+"d": 5,
+"e": 3,
+"L": 2
+},
+"u or octet present": true,
+"largest geometric mean of the d, GeV": null
+},
+{
+"key": "9096D4D703C8",
+"heavy": {
+"u": 1,
+"d": 6,
+"e": 6,
+"L": 3
+},
+"u or octet present": true,
+"largest geometric mean of the d, GeV": null
+},
+{
+"key": "47",
+"heavy": {
+"Q": 1,
+"u": 2,
+"d": 5,
+"e": 10,
+"L": 10
+},
+"u or octet present": true,
+"largest geometric mean of the d, GeV": null
+},
+{
+"key": "DC325ED092F7",
+"heavy": {
+"Q": 2,
+"u": 2,
+"d": 7,
+"e": 4,
+"L": 6
+},
+"u or octet present": true,
+"largest geometric mean of the d, GeV": null
+},
+{
+"key": "A2875013B181",
+"heavy": {
+"Q": 1,
+"u": 1,
+"d": 6,
+"e": 3,
+"L": 4,
+"W": 2
+},
+"u or octet present": true,
+"largest geometric mean of the d, GeV": null
+},
+{
+"key": "F290380298E1",
+"heavy": {
+"d": 7,
+"e": 2,
+"L": 7
+},
+"least sum of the d": [
+26.9,
+25.0,
+1000000000.0,
+3.74e+17,
+{
+"e": 0.6,
+"L": 0.0,
+"d": 26.9,
+"s": 0.0
+}
+],
+"largest m_S": 1800000000.0,
+"largest geometric mean of the d, GeV": 8000000000000000.0
+},
+{
+"key": "36ABA3070535",
+"heavy": {
+"d": 5,
+"e": 5,
+"L": 6
+},
+"least sum of the d": [
+26.9,
+25.0,
+1000000000.0,
+3.74e+17,
+{
+"e": 0.6,
+"L": 0.0,
+"d": 26.9,
+"s": 0.0
+}
+],
+"largest m_S": 1800000000.0,
+"largest geometric mean of the d, GeV": 1700000000000000.0
+},
+{
+"key": "551D40AD725A",
+"heavy": {
+"d": 8,
+"e": 2,
+"L": 5,
+"8": 1,
+"W": 1
+},
+"u or octet present": true,
+"largest geometric mean of the d, GeV": null
+}
+],
+"alpha_3": {
+"M15, m_S 3e+03, dangerous d above 3e+03": {
+"alpha_3 from, to": [
+0.0325,
+0.5
+],
+"heavy part of ln J from, to (measured alpha_3)": [
+-1.6,
+14.3
+]
+},
+"M15, m_S 3e+03, dangerous d above 1e+13": {
+"alpha_3 from, to": [
+0.0656,
+0.5
+],
+"heavy part of ln J from, to (measured alpha_3)": [
+-1.6,
+14.3
+]
+},
+"M15, m_S 3e+03, dangerous d above 1e+15": {
+"alpha_3 from, to": [
+0.087,
+0.5
+],
+"heavy part of ln J from, to (measured alpha_3)": [
+-1.6,
+11.2
+]
+},
+"M15, m_S 1e+08, dangerous d above 1e+08": {
+"alpha_3 from, to": [
+0.0513,
+0.5
+],
+"heavy part of ln J from, to (measured alpha_3)": [
+17.4,
+34.3
+]
+},
+"M15, m_S 1e+08, dangerous d above 1e+13": {
+"alpha_3 from, to": [
+0.0702,
+0.5
+],
+"heavy part of ln J from, to (measured alpha_3)": [
+17.4,
+30.6
+]
+},
+"M15, m_S 1e+08, dangerous d above 1e+15": {
+"alpha_3 from, to": [
+0.087,
+0.5
+],
+"heavy part of ln J from, to (measured alpha_3)": [
+17.4,
+29.6
+]
+},
+"three of each, light Q, m_S 3e+03, dangerous d above 3e+03": {
+"alpha_3 from, to": [
+0.025,
+0.5
+],
+"heavy part of ln J from, to (measured alpha_3)": [
+-1.6,
+14.3
+]
+},
+"three of each, light Q, m_S 3e+03, dangerous d above 1e+13": {
+"alpha_3 from, to": [
+0.025,
+0.5
+],
+"heavy part of ln J from, to (measured alpha_3)": [
+-1.6,
+14.3
+]
+},
+"three of each, light Q, m_S 3e+03, dangerous d above 1e+15": {
+"alpha_3 from, to": [
+0.025,
+0.5
+],
+"heavy part of ln J from, to (measured alpha_3)": [
+-1.6,
+14.3
+]
+},
+"three of each, light Q, m_S 1e+08, dangerous d above 1e+08": {
+"alpha_3 from, to": [
+0.025,
+0.5
+],
+"heavy part of ln J from, to (measured alpha_3)": [
+17.4,
+36.8
+]
+},
+"three of each, light Q, m_S 1e+08, dangerous d above 1e+13": {
+"alpha_3 from, to": [
+0.025,
+0.5
+],
+"heavy part of ln J from, to (measured alpha_3)": [
+17.4,
+36.8
+]
+},
+"three of each, light Q, m_S 1e+08, dangerous d above 1e+15": {
+"alpha_3 from, to": [
+0.025,
+0.5
+],
+"heavy part of ln J from, to (measured alpha_3)": [
+17.4,
+36.8
+]
+}
+}
+}

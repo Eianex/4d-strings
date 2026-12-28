@@ -194,13 +194,13 @@ En las 31 cuerdas guardadas no aparece este reparto. Dos Higgs suelen cambiar el
 Descartada: sus ceros no permiten las masas y mezclas medidas de los quarks.
 Las cargas se equilibran, pero las tres familias quedan en tres clases distintas.
 
-@qasim|copiasq|construction|O|M|Con una cuerda distinta a izquierda y derecha|276 cuerdas; 129 soluciones de D = 0; una pasa las dos cuentas|28 dic|agents/opus-5.5-high/reports/copies-masses.md; R9404-R9406; agents/opus-5.5-high/reports/asym-planes.md; R9440-R9443; R9446; R9448; R9449; R9451; agents/opus-5.5-high/reports/asym-planes-2.md; R9541-R9552
-Abierta solo por la cuerda M25: las demás de esta clase no dan a la vez las masas de los quarks y las fuerzas.
-Los quarks dobles de los planos son exactamente tres, con color y fuerza débil separados. Las reglas de masas son exactas: con tres y cuatro campos solo hay una forma posible, sin nada que elegir. Si el quark up y el Higgs también son copias de los planos, el charm pesa lo mismo que el top, se encienda lo que se encienda. Ninguna simetría exacta de esta clase protege un solo Higgs sin la media vuelta de los tres planos. Todo es supersimétrico y a primer orden.
+@qasim|copiasq|construction|O|M|Con una cuerda distinta a izquierda y derecha|276 cuerdas; 129 soluciones de D = 0; ninguna da nuestro mundo|28 dic|agents/opus-5.5-high/reports/copies-masses.md; R9404-R9406; agents/opus-5.5-high/reports/asym-planes.md; R9440-R9443; R9446; R9448; R9449; R9451; agents/opus-5.5-high/reports/asym-planes-2.md; R9541-R9552; agents/opus-5.5-high/reports/m25-paper.md; R9621; R9623
+Abierta, sin candidato: la única cuerda que pasaba las cuentas, M25, ha pasado a reserva.
+Los quarks dobles de los planos son exactamente tres, con color y fuerza débil separados. Las reglas de masas son exactas: con tres y cuatro campos solo hay una forma posible, sin nada que elegir. Si el quark up y el Higgs también son copias de los planos, el charm pesa lo mismo que el top, se encienda lo que se encienda. Ninguna simetría exacta de esta clase protege un solo Higgs sin la media vuelta de los tres planos. Si el quark up sale solo de los planos, el Higgs ligero arrastra casi siempre una parte que hace pesado al charm. Todo es supersimétrico y a primer orden.
 
-@m25|qasim|model|O|C|M25|A₅⁴D₄ c, número 45; k_Y = 11/3; 36 equilibrios limpios|28 dic|agents/opus-5.5-high/reports/asym-planes-2.md; R9552; R9554-R9556
-Abierta: es la única que pasa las cuentas de quarks y de fuerzas, y solo por cargas; falla en todos los equilibrios mirados.
-O sale un solo Higgs ligero con el charm tan pesado como el top, o sale un top separado y sobran Higgs. No está demostrado que tenga que ser así: es la pregunta siguiente. Las fuerzas se juntan solo con acoplo fuerte. Quedan quarks d de más sin masa hasta seis campos.
+@m25|qasim|model|R|C|M25|A₅⁴D₄ c, número 45; k_Y = 11/3; dos equilibrios con un solo par de Higgs|28 dic|agents/opus-5.5-high/reports/asym-planes-2.md; R9552; R9554-R9556; agents/opus-5.5-high/reports/m25-paper.md; R9620-R9627
+En reserva: el choque entre un solo Higgs y un top separado era falso, pero los equilibrios hallados fallan por otras cosas.
+Corregido el 28 de diciembre: decíamos que salía un solo Higgs o un top separado, nunca los dos. Solo pasaba porque poníamos cada campo encendido en una sola copia; repartido en dos, salen juntos. En contra quedan un top unas 250 veces flojo (estimación), dos quarks d de más sin masa y ninguna simetría que proteja la materia. El equilibrio está comprobado con términos de tres y cuatro campos. Se reabre si los campos que dan masa al top pueden ser grandes sin perder el control.
 
 @a5veb|qasim|condition|S|M|Por qué los quarks de tres planos casi no se mezclan|0,0002 frente a 0,04 medido|28 dic|agents/opus-5.5-high/reports/asym-planes-2.md; R9546-R9548
 Resultado: si los quarks de arriba y de abajo toman su masa del término más sencillo, la mezcla entre la segunda y la tercera familia sale unas doscientas veces pequeña.
@@ -350,9 +350,9 @@ El examen es el mismo en cada dimensión: sin taquión, con materia distinta de 
 Vivo solo como ejemplo de cuerda de cuatro dimensiones con todo sujeto a un lazo menos el dilatón. No es candidato a nuestro mundo.
 Tiene cuatro familias, no tres. Sus 240 escalares suben y no quedan campos sin carga. La sujeción es a primer orden cuántico y la energía no es cero, así que el dilatón se mueve. Es una muestra, no una lista completa. Lo que la hace tan firme es lo que la descarta como nuestro mundo: nada puede encenderse.
 
-@d4mitadnos|d4mitad|class|X|M|La misma media vuelta, como nuestro universo|tres puntos posibles: D₆, D₄A₁² y A₁⁶; 260 espectros comprobados|28 dic|agents/opus-5.5-high/reports/nosusy-half.md; R9580-R9584; R9586; R9592
+@d4mitadnos|d4mitad|class|X|M|La misma media vuelta, como nuestro universo|tres puntos posibles: D₆, D₄A₁² y A₁⁶; 260 espectros comprobados|28 dic|agents/opus-5.5-high/reports/nosusy-half.md; R9580-R9584; R9586; R9592; agents/opus-5.5-high/reports/nosusy-quarter.md; R9600
 Descartada: ningún campo de Higgs puede encenderse y ningún fermión sin masa puede ganarla.
-Cada escalar es él solo una dirección sin freno: si su masa al cuadrado es negativa, cae sin fin, y si es positiva, se queda en cero. No hay caso intermedio. Demostrado en teoría de perturbaciones para los escalares; para los fermiones, parte demostrado y parte comprobado. No cubre giros por la izquierda, combinaciones con otros giros ni un equilibrio muy lejano.
+Cada escalar es él solo una dirección sin freno: si su masa al cuadrado es negativa, cae sin fin, y si es positiva, se queda en cero. No hay caso intermedio. Demostrado en teoría de perturbaciones para los escalares, y revisado dentro de la misma línea; para los fermiones, parte demostrado y parte comprobado. No cubre giros por la izquierda, combinaciones con otros giros ni un equilibrio muy lejano.
 
 @d4a16sm|d4a16|model|X|C|Cuerda 41: Modelo Estándar y tres familias con media vuelta|una de 39 guardadas; k_Y = 29/3; 176 de 264 escalares caen|28 dic|agents/opus-5.5-high/reports/nosusy-half.md; R9591
 Descartada: cae, y sus quarks no pueden tener masa.
@@ -362,17 +362,25 @@ Tiene las tres fuerzas, cargas enteras y tres familias completas, contadas en ne
 Resultado, con un argumento físico: si no queda nada que ajustar, un Higgs tan ligero como el medido pide una cancelación exacta que no conocemos.
 Un criterio que elija cuatro dimensiones exigiendo que nada se mueva elige mundos sin masas. Tiene que permitir que algo cargado se encienda y se frene solo. Es el conocido problema de la jerarquía visto desde la cuerda.
 
-@d4obliga|d4fija|condition|X|M|Que la misma condición obligue al tercio de vuelta y a tres copias|contraejemplo con cuatro|28 dic|agents/opus-5.5-high/reports/origin-22.md; R9522; R9523; R9528; R9529; R9531
+@d4obliga|d4fija|condition|X|M|Que la misma condición obligue al tercio de vuelta y a tres copias|contraejemplo con cuatro|28 dic|agents/opus-5.5-high/reports/origin-22.md; R9522; R9523; R9528; R9529; R9531; agents/opus-5.5-high/reports/nosusy-quarter.md; R9601
 Descartado: la media vuelta también la cumple, y da cuatro copias.
-El tres lo ponemos nosotros al elegir el giro: tres planos iguales dan tres copias, y con la media vuelta, cuatro. En la 1005 y la 1114 los dos treses tienen causas distintas, y una copia no es una familia del Modelo Estándar.
+El tres lo ponemos nosotros al elegir el giro: tres planos iguales dan tres copias, y con la media vuelta, cuatro. En la 1005 y la 1114 los dos treses tienen causas distintas, y una copia no es una familia del Modelo Estándar. Si además se pide que algún campo se encienda y se pare, la media vuelta cae y quedan el tercio y el giro (1/4, 1/4, 1/2), pero solo entre los giros que quitan ellos solos los taquiones.
 
 @d4a16|d4fija|question|O|C|Media vuelta en otro punto, con tres familias|un espectro con tres familias de SU(5); 380 escalares sin masa calculada|28 dic|agents/opus-5.5-high/reports/origin-22.md; R9530; agents/opus-5.5-high/reports/nosusy-half.md; R9586
 Abierta: existe el contenido, pero no se sabe si cae.
 Aunque aguantara, no sería nuestro mundo: en esta clase no se puede encender un Higgs. Importa solo para la elección de cuatro dimensiones. Se encontró buscándolo. En la misma muestra salen también 0, 1, 4 y 7 familias, así que el tres no es especial ahí. Sus masas se están calculando.
 
-@d4cuartos|d4fija|question|O|D|Cuatro dimensiones con el giro (1/4, 1/4, 1/2)|uno de los tres giros que quitan solos los taquiones|28 dic|agents/opus-5.5-high/reports/origin-22.md; R9522
-Abierto: sin construir.
-De 2024 giros de los tres planos, solo este, el tercio y la media vuelta quitan por sí solos los taquiones girados. Eso no excluye a los demás, porque el otro lado de la cuerda también puede ayudar.
+@d4cuartos|d4fija|class|O|C|Cuatro dimensiones con el giro (1/4, 1/4, 1/2)|tres puntos posibles; 222 espectros; 67 mirados a fondo: 63 caen al árbol, 3 a un lazo, 1 sin decidir|28 dic|agents/opus-5.5-high/reports/origin-22.md; R9522; agents/opus-5.5-high/reports/nosusy-quarter.md; R9600-R9603; R9605-R9613
+Abierto en los puntos D₄A₁² y A₃²: ya construido, admite tres quarks dobles, pero todas las cuerdas halladas con tres caen antes de contar correcciones cuánticas.
+Aquí sí hay campos que se encienden y se paran. Lo que falla es otra cosa: los campos creados por la ruptura de la supersimetría estropean la energía. Sin ellos la energía nunca baja de cero, y eso está demostrado. La cuerda sin decidir tiene grupos grandes y no es nuestro mundo. No haber encontrado una buena no prueba que no exista.
+
+@d4cuartosd6|d4cuartos|class|A|C|El mismo giro en el punto D₆|43 cuerdas: 40 caen al árbol y 3 a un lazo|28 dic|agents/opus-5.5-high/reports/nosusy-quarter.md; R9604; R9605; R9607-R9609
+Apartado: la materia sale siempre de dos en dos, así que tres familias no caben, y todas las cuerdas miradas caen.
+Que las copias giradas vengan también de dos en dos está visto en las 43, no demostrado.
+
+@d4dosuno|d4cuartos|condition|X|D|«Dos más una» como los tres planos|el plano de media vuelta no da familias; 9 de 25 parejas con dos sin girar y una girada|28 dic|agents/opus-5.5-high/reports/nosusy-quarter.md; R9604; R9611-R9613
+Descartado: los dos planos de un cuarto dan dos copias iguales, pero la tercera no sale nunca del tercer plano, sino de la materia girada.
+El reparto de dos y una existe en nueve casos, no es obligado, y las cuerdas donde sale caen.
 
 @d8tres|d4fija|class|X|M|Ocho dimensiones con un tercio de vuelta|SU(3)⁹ y SU(9)² × U(1)²: dos puntos de un mismo espacio; 243 campos que caen|28 dic|agents/opus-5.5-high/reports/origin-18.md; R9240-R9246; agents/opus-5.5-high/reports/origin-19.md; R9263-R9266; R9271; notes/astra-flat-trace.md; R2415-R2419; notes/astra-twisted-curvature.md; R2421-R2430; agents/opus-5.5-high/reports/review-astra.md; R9644
 Descartado como mundo estable a primer orden cuántico: en una zona nada lo sujeta y en otra cae.

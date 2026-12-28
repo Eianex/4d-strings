@@ -4,6 +4,8 @@
 
 > **Nota (integración 34, 28 de diciembre de 2026).** El protón ya está estimado en estos cinco puntos: p → νK⁺ falla en todos, entre 10² y 10¹⁴ veces (R8709). [m15-window.md](m15-window.md) mueve uno de ellos hasta la ventana del protón y las fuerzas.
 
+> **Nota (integración 35, 28 de diciembre de 2026).** **Corrección.** Con los coeficientes calculados hasta grado 7, ninguno de los cinco puntos A a E resuelve F = 0, y no se halló un cero cerca (R8804, [m15-exact.md](m15-exact.md)). En cuatro de los cinco, términos de grado 12 a 19 que faltaban superan a los incluidos, si vale la ley de tamaños supuesta. Eran ceros de una W sorteada; sus fuerzas y Yukawas son las de esos puntos, no las de un equilibrio de M15.
+
 Tarea `relations-4`, `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs propuestos R8600 a R8611, sin revisar. Continúa [relations-3.md](relations-3.md) y [z3-contents.md](z3-contents.md). M15 = 3D9BBDB6B447 y M16 = B5D572C08D8E; el «M16» de `relations-3.md` era DC325ED092F7.
 
 # Resultado

@@ -1,5 +1,7 @@
 # El 2532 pone a Q y O en 10⁹ GeV, pero con ellos baja a los que lo estropean
 
+> **Nota (integración 35, 28 de diciembre de 2026).** Registrado como R8860 a R8869. El resultado supone un único x para todos los vevs y coeficientes de orden uno; no se ha calculado ninguna amplitud. El criterio de enteros (R8862) no es una prohibición general: 3Q + d + O con el mismo orden lo cumple.
+
 Tarea `orders-2532`, `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs propuestos R8860 a R8869; solo propuestas. Continúa [no-partners.md](no-partners.md).
 
 **Notación.** x es el valor de los campos escalares en el vacío («vev») dividido por la escala de cuerda M_s = 4,7·10¹⁷ GeV; un solo número para todos. «Orden n» quiere decir que el término necesita n vevs y vale xⁿ por un coeficiente. Q, u, d, L y e son parejas extra de fermiones con las cargas de una familia; O es un octeto de color; T, T′ dos tripletes débiles neutros; S′ y E las parejas (6,1)₋₄ y (1,3)₆. «Falta» es lo que no encajan las tres 1/α en M_s; el error típico de los umbrales de cuerda es 0,4. W es el U(1) sin anomalía que protege al protón en este modelo, y φ₆ el escalar neutro con W = 6.

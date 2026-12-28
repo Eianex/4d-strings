@@ -1,5 +1,7 @@
 # Orden 6: ¿puede el plano de las familias no ser el de la protección?
 
+> **Nota (integración 35, 28 de diciembre de 2026).** **Corrección (R8590).** Los nueve modelos no eran todos: la búsqueda estaba cortada, como se avisaba. Terminada en [order6-hyper.md](order6-hyper.md), da 46 opciones vivas en al menos 36 espectros, todas con k_Y = 17/3, y quedan 73 sin decidir (R8727). Los 169 casos cortados de Z₃×Z₆ y los 92 modelos de Z₆-II también están terminados: ninguno vivo (R8728).
+
 `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs R8580 a R8597, solo propuestas. Continúa [w-minus.md](w-minus.md). Un autor, sin revisar.
 
 ## Resultado

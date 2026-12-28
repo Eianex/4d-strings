@@ -1,5 +1,7 @@
 # M15 tiene un cero con la serie bajo control, pero lo sostienen productos de grado alto que siguen sorteados
 
+> **Nota (integración 35, 28 de diciembre de 2026).** (1) Registrado como R8800 a R8809. R8801 entra como *numerical*, no *symbolic*: son enteros exactos que lista un programa, igual que R8707. (2) **Los puntos A a E de este informe son los de `relations-4`** (`relations4_full.json`). `m15-window` usa las mismas letras para otros puntos: R8804 no habla de sus B y D, que siguen sin resolverse con los coeficientes calculados. Lo que sí les toca es la sección 2 (ninguna W cortada a grado 9 o menos tiene un cero controlado) y su ρ, de 0,84 a 1,75.
+
 Tarea `m15-exact`, `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs propuestos R8800 a R8809, sin revisar. Continúa [relations-4.md](relations-4.md) y [degree6-audit.md](degree6-audit.md). M15 = 3D9BBDB6B447.
 
 **No es un vacío de la cuerda.** Es un cero de una W con 116 productos calculados y 1112 sorteados. Lo nuevo es que el cero deja de depender de cuánto valgan los sorteados.

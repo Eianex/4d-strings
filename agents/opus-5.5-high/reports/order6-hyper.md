@@ -1,5 +1,7 @@
 # Orden 6: por qué k_Y = 17/3, y qué exige eso de las fuerzas
 
+> **Nota (integración 35, 28 de diciembre de 2026).** (1) Registrado como R8720 a R8733. (2) **El punto 1 no es nuevo en esta línea:** la fórmula k_Y = 2λ² − 7/3, la escalera 5/3, 17/3, 29/3… y el bosón de tipo SU(5) con 5/3 ya estaban en R2061 (18 de diciembre) y R720. Lo que se añade es la condición sobre giros y líneas y el enlace con W → −W (R8722). (3) «μ prohibido siempre» supone cargas enteras, tres familias exactas, anomalía universal, una clase por tipo de materia y que la simetría W → −W exista. (4) La lista guardada tiene 38 opciones en 33 espectros; las cinco halladas después, en otros tres, solo están contadas.
+
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R8720 a R8739, solo propuestas. Continúa [order6.md](order6.md) y [triangle.md](triangle.md). Un autor, sin revisar.
 
 ## La relación, en una tabla

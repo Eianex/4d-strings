@@ -1,0 +1,83 @@
+# La masa transversal en ocho dimensiones
+
+## R2421 · Derivación simbólica condicionada al núcleo de origin-19
+
+Tomamos de ede8990b la representación de dos inserciones por un recubrimiento
+triple, sus bloques y la identificación de una masa común para 243 escalares.
+La energía de vacío constante de R2415 a lo largo de los campos neutros
+permite que cambie esta masa transversal. Calculamos el coeficiente de
+t² en la masa al cuadrado, la mitad de su segunda derivada. El parámetro t
+es la rapidez del cambio de plano de origin-19. No se asignan unidades físicas.
+
+En el punto SU(3)⁹ escribimos A y B para las semilongitudes cuadráticas
+izquierda y derecha. Para sumar sin redondear usamos grados 3A y 3B.
+Si T y C cuentan el hexágono A₂ y su clase trasladada por un peso
+fundamental, las tres copias pegadas diagonalmente dan E = T³ + 2C³
+y la clase desplazada H = 3TC² (los tres órdenes cíclicos de 0,+,−).
+El código exterior ternario con palabras (a,b,a+b,a−b) tiene ocho
+palabras no nulas, todas de peso tres. Dos tienen última letra nula.
+Así la suma de multiplicidades es
+(E³ + 2H³) ⊗ T + 6EH² ⊗ C, con el último factor derecho.
+
+Sea X la proyección compleja izquierda unitaria elegida e Y el vector
+derecho. El cambio Y → cosh(t)Y + sinh(t)X incrementa A y B por igual.
+Su incremento es t Re(X Y*) + t² (|X|²+|Y|²)/2 a segundo orden.
+Dentro de cada capa las reflexiones de cada E₆ preservan las clases,
+eliminan términos cruzados y hacen escalar la covarianza en cada bloque
+irreducible. Las multiplicidades son simétricas en los tres bloques.
+Así la media de |X|² es 2A/9 en cualquiera de las nueve direcciones
+complejas normalizadas. La rotación derecha de 120 grados conserva cada
+clase, anula la media lineal y da media cuadrática de Re(X Y*) igual a 2AB/9.
+
+Para x el módulo reducido, sea P(B) el conjugado de c₀ + 2Bc₁ + 4B²c₂,
+y d = −4π Im(x). Conservando el prefactor U y la exponencial original
+exp[2πi(xA−x*B)], se reemplaza P por
+
+    (A/9+B)(P′+dP) + (AB/9)(P″+2dP′+d²P).
+
+Las primas derivan respecto de B. El origen desaparece capa a capa.
+En las imágenes con polo, a módulo exterior fijo, la potencia local
+|z|^(3(A+B)−4) queda como peor en |z|^−1 con logaritmos integrables,
+pues A+B ≥ 1. Esto permite cuadratura radial directa. No demuestra el
+intercambio de derivada e integral hasta altura infinita.
+
+## R2422 · Contraste numérico del signo
+
+Se integran nueve imágenes con triángulos radiales y una franja en la
+celda de inserción. En el dominio modular se usa Gauss bajo altura uno
+y en la vertical superior, con tres puntos medios horizontales en la
+mitad positiva superior. Doble precisión, normalización FAC de origin-19.
+Las columnas de malla son orden radial, orden exterior inferior, altura
+de corte y máximo A+B. La última columna prolonga el integrando antes
+de la medida dy/y² como v(y) proporcional a 1/y² desde el último nodo.
+
+| Malla | Hasta el corte | Con prolongación |
+|---|---:|---:|
+| 6,3,2.4,6 | −120.456 | −133.639 |
+| 10,4,2.4,8 | −120.044 | −133.499 |
+| 8,4,3.2,7 | −128.526 | −135.522 |
+
+El signo apoya la inestabilidad cercana. No se reproduce un valor
+preciso de −121 para el coeficiente completo. De hecho en la tercera
+malla y²v pasa de −551 a −688 entre alturas 2.36 y 3.13 mientras yv
+cambia de −233 a −220. Si se prolonga como 1/y, el último resultado
+pasa a unos −139. La malla 10,4,3.2,8 falla el control interno de
+blocks en el nodo alto y se descarta entera. Las diferencias entre
+mallas no acotan el error. Falta derivar la cola tras diferenciar y
+controlar las cancelaciones del núcleo en altura. No se ha recalculado
+la masa del otro punto, la degeneración ni el destino de la inestabilidad.
+
+### Reproducción desde la raíz con el entorno activo
+
+Se congelan los módulos auxiliares y se omite una importación ajena al
+cálculo en la copia temporal. Las pruebas unitarias no requieren esta copia.
+
+```bash
+D=agents/opus-5.5-high
+mkdir -p local/trace
+git archive 258a0b7f "$D/scripts" "$D/data/e6_charge_rule.json" agents/dot/scripts | tar -x -C local/trace
+sed -i '/^from origin9_gamma import/d' local/trace/$D/scripts/origin13_eight.py
+git show ede8990b:$D/scripts/origin19_road.py > local/trace/$D/scripts/astra_ref19.py
+export PYTHONPATH=src:local/trace/$D/scripts:local/trace/agents/dot/scripts:local
+OPENBLAS_NUM_THREADS=1 python agents/astra/scripts/twisted_curvature.py
+```

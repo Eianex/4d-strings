@@ -192,3 +192,56 @@ de origin11_v8 a 40 nodos y altura 3 da −602,7715646919.
 [controles](../tests/test_astra_trace_energy.py). Ejecutar con
 `python agents/astra/scripts/trace_energy.py` y
 `python -m pytest -q tests/test_astra_trace_energy.py`.
+
+## R2420 · Control en cuatro dimensiones
+
+**Pregunta.** ¿Qué términos explican el cambio de signo entre R2418 y los
+dos ejemplos de [origin-18 §4](https://github.com/Eianex/4d-strings/blob/258a0b7f/agents/opus-5.5-high/reports/origin-18.md)?
+Uso los vectores, la proyección y los recuentos sin masa de
+[los datos originales](https://github.com/Eianex/4d-strings/blob/258a0b7f/agents/opus-5.5-high/data/nosusy_z3_models.json).
+La suma vectorizada sigue nosusy_z3_model y nosusy_z3_masses del mismo
+commit. Es una nueva cuadratura, con los mismos datos físicos.
+
+En ambas filas se cumple que cuatro veces delta es tres veces v. El
+[programa](../agents/astra/scripts/four_energy.py) guarda los numeradores
+enteros de 3v. Sumo los 36 pares de sectores y la proyección de espín,
+divido entre seis y retiro los productos eta con potencias 24 y 12.
+El promedio en un periodo completo de x a altura fija aísla los niveles
+iguales. En la zona curva resto este promedio multiplicado por el ancho
+admisible de la integral angular completa sobre los dos intervalos.
+La diferencia de niveles es entera y la parte real es par en x.
+
+En cuatro dimensiones la medida es dx dy / y³. En la zona curva queda
+t dt/(1−t²)² con la misma t de R2418. Una constante aporta log(3)/2
+veces su valor. Para evitar amplificar errores de cancelación a gran y,
+en las últimas cuatro alturas separadas por 0,2 resto el valor sin masa
+y ajusto las cuatro primeras potencias de exp(−2πy/3), la escala de un
+nivel diagonal de 1/6. Integro esa continuación con la integral exponencial
+de orden tres. Es una extrapolación numérica, sin cota de error certificada.
+
+| Integral antes de cambiar signo | 1005 | 1114 |
+|---|---:|---:|
+| Sin masa | −131,833475 | +46,141716 |
+| Masivos de niveles iguales | +190,621854 | +96,086302 |
+| Niveles desajustados | −49,012945 | −104,577443 |
+| Total | +9,775434 | +37,650575 |
+| Energía dividida por la cuarta potencia de la escala de cuerda | −0,00313608 | −0,01207875 |
+
+En 1005 los estados masivos invierten el signo inferido de los que no
+tienen masa. En ambos modelos los niveles desajustados reducen la magnitud
+del total respecto a la diagonal. Su propia contribución a la energía
+sigue siendo positiva, igual que en R2418. La separación depende del
+dominio. No se comparan directamente densidades de distinta dimensión.
+El valor del potencial y su curvatura son datos distintos. Este cálculo
+no comprueba las masas ni estabiliza el dilatón. El borrador origin-19
+(a912603f) advierte además de inestabilidades fuera de la familia plana
+en ocho dimensiones, compatibles con la constancia dentro de ella.
+
+**Controles.** Para (nodos, altura, radio de suma) = (12, 2.4, 4),
+(16, 2.7, 5) y (20, 2.9, 6), con alturas 2,4, 2,7 y 2,9 respectivamente,
+las integrales totales varían menos de 0,00001. Se mantienen los términos
+de norma cuadrada hasta 18 en los planos y 17 factores eta. Los
+[tests](../tests/test_astra_four_energy.py) contrastan la traza con
+el motor original en seis puntos (tolerancia absoluta 10⁻⁷), comprueban
+covariancia modular y repiten las dos primeras cuadraturas. Ejecutar
+`OPENBLAS_NUM_THREADS=1 python agents/astra/scripts/four_energy.py`.

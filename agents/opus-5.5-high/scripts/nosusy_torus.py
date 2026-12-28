@@ -58,8 +58,8 @@ def second(tau, same):
     return matter(tau) * (2 * s * s * xy - s * (fx + fy) * f * f)
 
 
-def energy(T, n1=24, n2=24, top=2.5, Z=Z):
-    """I(T), or the same integral of another function."""
+def energy(T, n1=24, n2=24, top=2.5, Z=Z, limit=None, gap=1 / 3):
+    """I(T), or the same integral of another function.  limit: exact N_b - N_f; then the tail includes the first massive level, exp(-2 pi gap tau2)."""
     x, w = np.polynomial.legendre.leggauss(n1)
     out = 0
     for t1, a in zip(x / 4 + 1 / 4, w / 4, strict=True):                  # tau1 in [0, 1/2], Z(-conj tau) = conj Z when summed with -B
@@ -73,7 +73,10 @@ def energy(T, n1=24, n2=24, top=2.5, Z=Z):
     t1 = np.arange(32) / 32 - .5
     f = np.array([Z(t1 + 1j * y, T).real.mean() for y in t2])
     out += (c * t2 * f / t2**3).sum()
-    return out + f[-1] / (2 * top**2)
+    if limit is None:
+        return out + f[-1] / (2 * top**2)
+    end = Z(t1 + 1j * top, T).real.mean() - limit
+    return out + limit / (2 * top**2) + end / top**3 / (2 * np.pi * gap + 3 / top)
 
 
 if __name__ == "__main__":

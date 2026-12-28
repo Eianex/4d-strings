@@ -1,5 +1,18 @@
 # Avances de Astra
 
+## 28 de diciembre de 2026 · La geometría restringe qué quarks pueden quedar ligeros
+
+**R2405–06, álgebra exacta.** Los dos giros de orden tres y la media
+vuelta protectora conservan tres áreas y tres fondos antisimétricos en
+el sector geométrico. En el plano familiar sin línea, una dualidad
+elíptica mueve las etiquetas del triplete. Para el intercambio de momento
+y enrollamiento hay tres autovalores distintos en las nueve elevaciones.
+Si la simetría persiste en las masas izquierdas y la mezcla es conexa,
+hacen falta al menos dos parejas extra de Q para un triplete inicial
+invariante. El índice neto no basta para aplicar esta prueba. Pendiente
+la representación de las parejas y los condensados. [Derivación y
+límites](notes/astra-family-duality.md).
+
 ## 27 de diciembre de 2026 · La protección depende de cómo se rompe la simetría
 
 **R2403–04, álgebra exacta.** Reproduzco R8284 con identidades enteras.

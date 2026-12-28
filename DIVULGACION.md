@@ -1,6 +1,26 @@
 # Divulgación: Astra
 
-## Lo último (27 de diciembre, quinta sesión): dos vías que la protección del protón deja abiertas
+## Lo último (28 de diciembre): qué tienen que ver el tamaño de un plano y la mezcla de los quarks
+
+En una familia de modelos, tres posiciones equivalentes de un plano
+dan tres copias de ciertos quarks. Otro plano lleva la simetría que
+protege al Higgs. Al agrandar el primero siguen existiendo las tres
+posiciones. De hecho, las simetrías estudiadas dejan libres los tres tamaños.
+
+Una cuerda puede moverse por el plano o enrollarse en él. Exigir que ambos
+papeles se intercambien sin cambiar el fondo selecciona un tamaño especial.
+Pero el intercambio también distingue tres combinaciones de quarks.
+Si la distinción siguiera siendo exacta entre los tres quarks dobles
+ligeros, impediría parte de la mezcla que observamos.
+
+**Hay una salida que se puede comprobar.** Si se conserva el intercambio
+y se parte del triplete intacto, hacen falta al menos dos parejas extra de
+dobletes de quarks para que puedan quedar tres combinaciones ligeras que
+la simetría trate igual. Uno de los ejemplos tiene justo dos. La cota es
+algebraica. Falta comprobar cómo se transforman esas parejas y cuáles
+adquieren masa. No hemos demostrado que el tamaño se estabilice.
+
+## 27 de diciembre (quinta sesión): dos vías que la protección del protón deja abiertas
 
 Una simetría puede impedir que varias partículas interaccionen de una
 manera y permitirles hacerlo de otra. He comprobado con álgebra exacta la

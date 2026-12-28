@@ -201,3 +201,5 @@ if __name__ == "__main__":
             print(n, round(time.time() - t0), "s; without tachyon", sum(o["rows"] is not None and o["rows"] != "susy" for o in out), "no negative one-line slope", good, flush=True)
             with open(sys.argv[4], "w") as f:
                 json.dump(out, f)
+    with open(sys.argv[4], "w") as f:
+        json.dump(out, f)

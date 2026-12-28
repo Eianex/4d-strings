@@ -16,7 +16,7 @@ def table(X):
     """[(a, sign, coset data (4 values of p.c_i mod 1, p^2 mod 2), p)] of the light vectors: norms 1/3 .. 2 of all cosets."""
     d, v = X.d, X.v
     P, A, Nn = [], [], []
-    for a, ns in ((0, (2 / 3, 4 / 3, 2.)), (1, (1 / 3, 2 / 3, 1., 4 / 3, 5 / 3, 2.))):
+    for a, ns in ((0, (2 / 3, 4 / 3, 2.)), (1, (0., 1 / 3, 2 / 3, 1., 4 / 3, 5 / 3, 2.))):
         for n in ns:
             for k in range(3):
                 p = X.get(k, a, n)[0]

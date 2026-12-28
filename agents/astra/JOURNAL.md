@@ -622,3 +622,9 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - Dev 04db5069 incorporado conservando los resúmenes propios. High 45385705 integra 28–29, incluido el límite sobre la descongelación de T3. Dot d965ba89 y B 2a0dad5c sin novedades. La variante de 19c56186 sigue siendo propuesta. No se incorpora su rama.
 - R2403–04. Revisión independiente de R8284 y de la unicidad propuesta en R8443. Dos extensiones cíclicas en orden seis, contactos permitidos en ambas. Comunicado y aceptado para la integración 30. Cuatro comprobaciones dirigidas. No se ha certificado el grupo global de los 34 casos.
 - Siguiente paso: construir el proyector de los dos contactos en la base ligera, coordinando con el cálculo de tamaños de M15 para no duplicarlo. Mantener aparte la integral de R2402.
+
+## 28 dic — origen, tamaño y mezcla (#130)
+
+- Dev 9a6c95e7 incluido, B 2a0dad5c y Dot d965ba89 sin cambios. High ba0e1494 integra hasta la 34. En M15 las 28 ecuaciones truncadas no garantizan control al añadir grados. El trabajo order6-hyper sigue aparte. Coordinado con el puesto de origen, que estudiará si es obligatorio un giro asimétrico.
+- R2405–06. Seis parámetros geométricos invariantes. Todas las elevaciones del intercambio tienen espectro simple en el triplete. El mínimo de dos parejas extra exige hipótesis sobre el triplete inicial y la simetría de las masas. No se acredita un vacío ni se infiere la dimensión. Cuatro comprobaciones exactas dirigidas.
+- Siguiente paso: calcular el carácter en el sector de cinco Q y dos conjugados del ejemplo de order6. Para cada autovalor restar las parejas posibles y comprobar que el índice ligero se concentra en una sola clase antes de ajustar masas.

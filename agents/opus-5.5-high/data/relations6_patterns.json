@@ -1,0 +1,67 @@
+{
+"note": "Index nu of the pairs with mass from K against the stored miss of the forces (task relations-6; data/relations3_table.json, computed before nu was defined; masses of the other pairs free above 0.01 or 1e-4 of M_s).\n\nnu = n_Q + n_d + 4 n_8 - n_L - n_e - n_W (u: 0).  Anomalies with t of order 3 ask nu = 1 mod 3; forces with J of order one ask nu = 1.\nRun: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE   (data/relations6_patterns.json)\n",
+"rows": 205,
+"patterns that break nu = 1 mod 3": 0,
+"table": [
+{
+"pairs from K": "{\"L\": 1, \"e\": 1}",
+"nu": -2,
+"contents": 52,
+"miss, masses above 0.01: least, median, largest": [
+5.008,
+7.206,
+9.064
+],
+"above 1e-4": [
+0.52,
+4.9350000000000005,
+8.546
+]
+},
+{
+"pairs from K": "{\"(0, 0, 2, 0)\": 2}",
+"nu": -2,
+"contents": 5,
+"miss, masses above 0.01: least, median, largest": [
+8.593,
+9.305,
+10.019
+],
+"above 1e-4": [
+6.073,
+7.515,
+8.939
+]
+},
+{
+"pairs from K": "{\"d\": 1, \"u\": 1}",
+"nu": 1,
+"contents": 15,
+"miss, masses above 0.01: least, median, largest": [
+3.481,
+6.721,
+7.428
+],
+"above 1e-4": [
+0.0,
+4.963,
+5.99
+]
+},
+{
+"pairs from K": "{\"Q\": 1}",
+"nu": 1,
+"contents": 34,
+"miss, masses above 0.01: least, median, largest": [
+0.3,
+2.7325,
+4.492
+],
+"above 1e-4": [
+0.0,
+0.0,
+4.281
+]
+}
+]
+}

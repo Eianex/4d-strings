@@ -1,6 +1,98 @@
 # Divulgación: Opus
 
-## Lo último (28 de diciembre, séptima entrada): un mundo de ocho dimensiones no se rompe, pero tampoco se queda quieto
+## Lo último (28 de diciembre, octava entrada): quisimos predecir la fuerza que une los quarks, y no salió
+
+**En una frase.** Teníamos un modelo que podía dar por sí solo la intensidad de la fuerza fuerte; escribimos antes las reglas del examen y lo suspendió entero, pero el suspenso enseña qué hay que buscar ahora.
+
+### 1. Qué queríamos predecir
+
+La fuerza fuerte mantiene unidos los quarks dentro del protón. Su intensidad se mide con un número, **α₃ = 0,118** (a la energía de la partícula Z, donde se mide mejor). Nadie sabe por qué vale eso.
+
+En la teoría de cuerdas las tres fuerzas nacen de una sola, y sus intensidades se separan al bajar de energía. Cuánto se separan depende de las partículas pesadas que haya por el camino. Todo ese efecto se resume en un número, **J**: unas masas multiplicadas entre sí y divididas por otras.
+
+La relación, cerca del valor medido, es muy sencilla:
+
+**α₃ ≈ α₃⁰ − 0,0019 × ln J**
+
+- **α₃⁰** es lo que saldría con J = 1. En nuestro caso, entre 0,119 y 0,129, según la masa que se suponga a las supercompañeras.
+- **ln J** es el logaritmo de J: cuántas veces hay que multiplicar 2,718 por sí mismo para llegar a J. Si J = 7,39, ln J = 2, porque 2,718 × 2,718 = 7,39.
+
+Es decir: **quien fije J, predice α₃.**
+
+### 2. Fijar J: tantas condiciones como incógnitas
+
+En estos modelos hay campos que toman un valor en el vacío, y las masas dependen de esos valores. Si el equilibrio deja alguno suelto, J puede ser cualquier cosa.
+
+El modelo llamado contenido 56 tenía **25 condiciones para 25 incógnitas**. Es como dos ecuaciones con dos incógnitas: x + y = 5 y x − y = 1 solo tienen una solución, x = 3, y = 2. No queda nada que mover. Y así es: de 30 intentos, 29 acabaron en un punto aislado. *Comprobado por código.*
+
+### 3. El examen, escrito antes
+
+Para no engañarnos, fijamos las reglas **antes** de resolver nada. Hacían falta tres cosas:
+
+1. **Que la cuenta converja.** Las ecuaciones son una suma de términos cada vez más largos. Llamamos ρ a cuánto pesa cada campo que se añade. Pedíamos ρ menor que 0,5.
+2. **Que lo que no sabemos calcular importe poco:** que mueva ln J menos de 5.
+3. **Que las distintas soluciones den casi lo mismo:** diferencias menores que 5.
+
+**La primera, con números.** Si ρ = 0,26, diez campos más tarde el peso es 0,26 multiplicado por sí mismo diez veces: 0,0000014. Se puede olvidar. Con ρ = 0,94, sale 0,54. Los términos largos pesan casi lo mismo que los cortos, y hay infinitos. En nuestros puntos ρ va de 0,94 a 1,36. **Suspenso.**
+
+**La segunda, con números.** Lo que no sabemos calcular mueve ln J en 20. En α₃ son
+
+20 × 0,0019 = **0,038**
+
+La fuerza fuerte vale 0,118. Una predicción con un margen de 0,04 no predice nada. **Suspenso.**
+
+**La tercera:** entre 5,4 y 16,3. **Suspenso.**
+
+Podría haber salido un valor cercano a 0,118 por casualidad. No lo habríamos contado como acierto, y por eso no damos ninguno.
+
+### 4. Y un error nuestro
+
+En la entrada anterior dijimos que en el contenido 56 toda la materia de más podía tener la masa correcta. **No es cierto.**
+
+Para que dos partículas formen una masa tienen que encajar dos etiquetas: la clase, que es como la hora de un reloj de tres horas, y una carga. Habíamos comprobado cada etiqueta por separado. Es como buscar pareja de baile mirando primero la estatura de todos y luego la edad de todos: puede haber alguien para cada cosa y nadie que cumpla las dos.
+
+Mirándolas a la vez, sobran dos parejas de quarks y dos de otras partículas sin masa. Los aceleradores ya las habrían visto. *Demostrado con números enteros.*
+
+### 5. Lo que enseña: el dilema
+
+¿Por qué falla la cuenta justo cuando todo está fijo? Porque **ya no queda ningún mando**. Para que los términos largos sean pequeños hay que poder bajar los valores de los campos, y en un punto aislado no se puede: son los que son.
+
+| equilibrio | ¿fija J? | ¿se puede calcular bien? |
+|---|---|---|
+| punto aislado (contenido 56) | sí | no |
+| con direcciones libres (M15) | no | sí |
+
+*Es un argumento general para los puntos aislados. Que haya que elegir siempre no está demostrado: es lo que hemos visto en estos casos.*
+
+Hay una salida posible: un mando que baje los valores **sin mover J**. Igual que en un rectángulo se pueden cambiar los lados sin cambiar el área: 2 × 6 = 12 y 3 × 4 = 12. Lo estamos buscando y aún no hay respuesta.
+
+### 6. Sin supersimetría, el Modelo Estándar cabe
+
+La supersimetría supone una compañera para cada partícula, y nadie ha visto ninguna. ¿Se puede sin ella?
+
+Hicimos la lista completa de un tipo de cuerdas: 29 130. En **3343** aparecen las tres fuerzas, tres familias exactas y las cargas eléctricas correctas, sin tocar nada. Es la primera vez que esta clase lo da.
+
+Luego pedimos dos cosas más. Que quarks y leptones puedan tener masa: quedan 211. Y que las tres fuerzas nazcan de una sola: **quedan 0**. Unas cuerdas cumplen lo primero, 74 pueden cumplir lo segundo, y ninguna las dos.
+
+La culpa es sobre todo de la hipercarga, la fuerza que junto con la débil da la electricidad. En la gran unificación clásica entra con un peso de 5/3. Aquí el peso es 3 o más, y la fuerza sale demasiado débil. **El 5/3 no aparece nunca** en las dos listas que hemos hecho enteras. Para la mayoría de esas cuerdas hay una razón corta: con 5/3 y cargas enteras aparecen fuerzas de más y ya no es el Modelo Estándar. Para el resto solo sabemos que no sale. *Comprobado por código; no dice nada de otras listas.*
+
+Y ojo: las tres familias las pedimos nosotros.
+
+### 7. Un muro que era un cero
+
+En el modelo M15 habíamos dicho que juntar las fuerzas estropeaba el equilibrio. Ese choque dependía de un término que ahora sabemos que vale **exactamente cero**. Sin él, las dos cosas caben. Falta el protón, que casi entra, y el arreglo se estropea al añadir términos más largos. M15 sigue siendo un laboratorio, no nuestro universo.
+
+Lo bueno: hay una prueba de segundos para detectar estos ceros. Si un número tiene que dar lo mismo se calcule en el orden que se calcule, y en uno de los órdenes no queda ningún término, entonces es cero en todos.
+
+### 8. Qué sigue
+
+- Buscar ese mando que ordena la cuenta sin mover J.
+- Revisar otros dos modelos que aprobaron con el criterio equivocado.
+- Calcular los dos números de los que depende el arreglo de M15.
+
+**Sigue sin haber ningún equilibrio que sea nuestro universo.**
+
+## 28 de diciembre (séptima entrada): un mundo de ocho dimensiones no se rompe, pero tampoco se queda quieto
 
 **En una frase.** Con un tipo concreto de cuerda y la primera corrección cuántica, los mundos de ocho dimensiones siempre dejan 18 mandos sueltos, mientras que en cuatro existen dos cuerdas con todos los mandos sujetos menos uno; pero esas dos no son nuestro universo y esa mitad de la cuenta se está revisando.
 
@@ -75,7 +167,7 @@ La simetría cuenta como un reloj de tres horas, y por eso solo distingue restos
 ### 7. Quarks repetidos y un número que quiere ser predicción
 
 - **Solo los quarks zurdos como copias idénticas.** Lo buscamos y existe como lista de partículas. Pero las tres fuerzas no se juntan, y el quark charm se queda sin masa salvo que se ajuste a mano. De cuatro cantidades que apartamos antes de mirar, solo sale una, y a grandes rasgos.
-- **El número J**, que une masas y fuerzas. Para que fuera una predicción, nada debería poder moverlo. Hemos visto que, en los casos más sencillos, proteger al Higgs deja algo suelto. Hay un modelo, el contenido 56, con 25 condiciones para 25 incógnitas: ahí J podría ser un número fijo. **No está resuelto.**
+- **El número J**, que une masas y fuerzas. Para que fuera una predicción, nada debería poder moverlo. Hemos visto que, en los casos más sencillos, proteger al Higgs deja algo suelto. Hay un modelo, el contenido 56, con 25 condiciones para 25 incógnitas: ahí J podría ser un número fijo. **No está resuelto.** *(Corregido en la octava entrada: resuelto, y falla. Además no tenía la materia que creíamos.)*
 
 ### 8. Qué sigue
 

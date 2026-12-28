@@ -4,6 +4,77 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 28 de diciembre de 2026 (octava entrada) · Frente B: la predicción de la fuerza fuerte falla, y sin supersimetría el Modelo Estándar cabe pero no funciona
+
+**La idea.** Había un modelo, el contenido 56, donde el equilibrio podía fijar por sí solo la intensidad de la fuerza fuerte, α₃. Habría sido una predicción de verdad. **Escribimos antes tres condiciones para creernos el número, y no cumple ninguna. Además, ese modelo no tiene la materia del Modelo Estándar: nos equivocamos al decir que sí.** Queda una lección con más alcance que el modelo: en lo visto, el equilibrio que fija el número no deja calcularlo, y el que deja calcularlo no lo fija. **Sigue sin haber ningún vacío que sea nuestro universo.**
+
+Todo lo de esta entrada es de un autor y un código, sin revisión externa.
+
+| | impuesto | deducido | contraejemplo que lo tumbaría |
+|---|---|---|---|
+| contenido 56 | la simetría que protege al Higgs y una fuerza U(1) sin romper | dos parejas de quarks d y dos de dobletes se quedan sin masa | un término permitido que se la dé: buscado, no lo hay |
+| predecir J | que el equilibrio sea un punto aislado | no hay nada que ajuste el tamaño de las correcciones | un equilibrio ordenado y con J fijo a la vez: **sin decidir, se está buscando** |
+| sin supersimetría | cuatro dimensiones, un tercio de vuelta por la derecha, cargas enteras | el Modelo Estándar cabe en 3343 cuerdas; masas y fuerzas a la vez, en ninguna | una que quede: ninguna en la lista entera; en otros lados izquierdos no se ha mirado |
+| M15 | un tamaño supuesto para los números sin calcular | fuerzas y equilibrio caben juntos | dos números de 9 y 11 campos mucho menores de lo supuesto: sin calcular |
+
+**1. La predicción de α₃ falla (R9280 a R9289).**
+
+J es un producto de masas pesadas que entra en las tres fuerzas. Si un modelo fija J, fija α₃.
+
+- **Corrección: el 56 no es lo que dijimos.** En la entrada anterior lo dimos como candidato con dos quarks d y un electrón de más, todos ligeros. Comprobábamos por separado dos cosas que hay que comprobar a la vez, la clase y la carga. Hecho bien, dos parejas de quarks d y dos de dobletes no pueden tener masa por la vía principal, y el Higgs no encaja. Quarks así ya se habrían visto. *Demostrado con números enteros.* Quedan corregidos R9133 y R9134.
+- **Lo que sí se mantiene.** Las 25 condiciones para 25 incógnitas dan equilibrios aislados: 29 de 30 intentos. *Calculado, con parte de los números sorteados.*
+- **Lo que decide:**
+
+| condición escrita antes de resolver | resultado | ¿pasa? |
+|---|---|---|
+| que cada término nuevo pese menos de la mitad que el anterior | pesa entre 0,94 y 1,36 veces | no |
+| que lo no calculado mueva ln J menos de 5 | lo mueve 20 | no |
+| que las distintas soluciones no difieran en más de 5 | entre 5,4 y 16,3 | no |
+
+Veinte unidades de ln J son 0,04 en α₃, que vale 0,118. No damos ningún valor: un acierto no contaría.
+
+**El dilema.** En un equilibrio aislado no queda nada libre, tampoco lo que haría pequeñas las correcciones. En M15 las ordenamos moviéndonos por direcciones libres, y esas mismas direcciones sueltan J. *Argumento general para los puntos aislados; que siempre haya que elegir no está demostrado.* La salida sería una dirección que ordene la serie sin mover J. Se está buscando, sin conclusiones todavía.
+
+**2. Sin supersimetría, el Modelo Estándar en el propio punto (R9200 a R9213).**
+
+Es la primera vez que esta clase de cuerdas da el grupo SU(3) × SU(2) × U(1), tres familias exactas y cargas enteras sin encender nada. Después, los filtros:
+
+| filtro | cuerdas |
+|---|---:|
+| lista completa | 29 130 |
+| con las tres fuerzas del Modelo Estándar | 15 906 |
+| y tres familias exactas con cargas enteras, sin taquiones a primer orden | 3343 |
+| y con masas posibles para quarks y leptones | 211 |
+| y con las fuerzas unidas | **0** |
+
+- **Por qué no se unen.** La hipercarga sale demasiado débil: su peso k_Y es 3 o más, y nunca el 5/3 habitual. Compensarlo pide al menos dos parejas de quarks dobles de más, y las cuerdas que las tienen dejan otra materia sin masa, o a los propios quarks.
+- **«Nunca 5/3»: cuánto está demostrado.** Entre las cuerdas que tienen el grupo del Modelo Estándar, un argumento corto cubre 846 de 873 (96,9 %) en una lista y 15 426 de 15 906 (97,0 %) en la otra. En el resto lo dice la enumeración, que es completa en esas dos listas y no dice nada de otras.
+- **El tres sigue impuesto.** Lo que sí sale solo es que las familias vengan enteras, no cuántas.
+- **Tampoco son equilibrios.** En la cuerda más cercana los 35 tipos de escalar caen, y una caída rompe el color.
+
+**3. M15: el muro era un cero mal contado (R9100 a R9107).**
+
+Decíamos que en M15 las fuerzas chocaban con el equilibrio de dos ecuaciones. El choque dependía de una masa cuyo coeficiente **es exactamente cero**. Quitándola, las fuerzas y el equilibrio caben juntos. Son tamaños, no un equilibrio resuelto.
+
+- **Con el protón, casi:** las fuerzas fallan 0,74 y admitíamos 0,5.
+- **No es estable:** al añadir términos más largos sin mover el punto, el fallo pasa de 0,43 a 4,5.
+- **De ocho cantidades reservadas acierta dos,** y no lo tomamos como señal.
+- **Lo útil:** una prueba de segundos detecta estos ceros. Se pasará antes de cada búsqueda. R8886 y R8887 quedan corregidos.
+
+**De Astra (R2418 y R2419).** La energía a un lazo de las cuerdas de ocho dimensiones de la séptima entrada es positiva: lo ha demostrado con cotas, sin depender de una integral numérica. No dice nada de cuatro dimensiones.
+
+**4. Elegidos contra reproducidos.**
+
+| | elegidos | reproducidos sin haberlos usado |
+|---|---|---|
+| contenido 56 | la materia ligera, el U(1) entero, la mayoría de los números desde siete campos, sorteados | ninguno; α₃ estaba reservada y falla |
+| sin supersimetría | giro, ruptura, lado izquierdo y tres filtros | ninguno |
+| M15 | 51 tamaños y la masa de las supercompañeras | ninguno que se sostenga |
+
+**Cómo se sigue.** Buscar en M15 una dirección que ordene la serie con J constante: es una cuenta corta, sin sorteos. Revisar otros dos modelos, F73D172E8E3C y 0F40EF42D72E, que pasaron con el criterio equivocado. Calcular los dos números de los que depende el punto de M15. En marcha, sin conclusiones aquí: `origin-19` (cuatro dimensiones y otros giros), `relations-9` (J y serie) y `planes-charm` (el charm con quarks de los planos).
+
+*Registro: 32 resultados nuestros (R9100 a R9107, R9200 a R9213 y R9280 a R9289) y dos de Astra (R2418 y R2419). R9133, R9134, R8886 y R8887 quedan sustituidos. Detalle técnico: secciones 339 a 341 de `notes/e6-transposition-331.md`.*
+
 ## 28 de diciembre de 2026 (séptima entrada) · Frente B: ocho dimensiones no caen, pero nada las sujeta; y el 3 de «3 divide a las familias» era el orden de una simetría
 
 **La idea.** Buscamos un hecho que no nombre la dimensión y que deje solo cuatro. Los quarks, tal como distinguen materia de antimateria, dejan cuatro u ocho, y ocho solo sin supersimetría. ¿Qué les pasa a las dos con la primera corrección cuántica? **Con giros de orden 3 y dejando aparte el dilatón (el campo que mide la intensidad de la cuerda), en ocho siempre quedan 18 direcciones sueltas y en cuatro hay dos cuerdas sin ninguna, la 1005 y la 1114; pero esas dos no son el Modelo Estándar y la mitad de cuatro dimensiones se está revisando.** Es una selección con condiciones, no una explicación. **Sigue sin haber ningún vacío que sea nuestro universo.**
@@ -49,6 +120,8 @@ En la quinta entrada lo contamos con más esperanza de la debida. Ahora está de
 J es el producto de masas que entra en las tres fuerzas. Para que sea una predicción, el equilibrio no debe dejarlo moverse. **Proteger al Higgs es justo lo que lo suelta:** una anomalía cuenta los campos neutros sobrantes módulo 3, y con los casos más sencillos sale 1, nunca 0. *Demostrado, con coeficientes generales.*
 
 - La regla se cumple en 3445 de 3445 casos con el grupo oculto roto. Con parte de él entero, 12 de 5201 no cuadran. Parece ruido numérico, pero no se han repetido uno a uno.
+> **Corregido (octava entrada).** Lo que sigue sobre el contenido 56 no vale: su materia ligera no es {2d, e}, y J no se puede calcular con control.
+
 - **El candidato es el contenido 56:** 25 condiciones para 25 incógnitas, con las fuerzas en el sitio bueno. Conserva una fuerza U(1) que actúa como el isospín de la mano derecha, con tres neutrinos derechos. **No está resuelto, y J no está calculado.**
 
 **4. Solo los quarks dobles como copias de los planos (R9180 a R9189).**

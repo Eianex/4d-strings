@@ -1,5 +1,7 @@
 # Sin supersimetría hay cuerdas con tres familias y un mínimo a un lazo, pero ninguna llega al Modelo Estándar
 
+> **Nota (integración 40, 28 de diciembre de 2026).** R9088 confirmado por un segundo programa (R9211). Hecha la lista con N(E₆⁴): el Modelo Estándar sí cabe en el punto, y ninguna cuerda da a la vez masas y fuerzas ([nosusy-e6.md](nosusy-e6.md), R9200 a R9213).
+
 > **Nota (integración 39, 28 de diciembre de 2026).** 1005 y 1114, comparadas con D = 8 (R9247, R9248, [origin-18.md](origin-18.md)): son las únicas con todos los escalares fijados a un lazo salvo el dilatón. Selección condicionada, en revisión (`origin-19`).
 
 > **Nota (integración 38, 28 de diciembre de 2026).** Registrado como R9080 a R9091. **Corrección: la 1159 no es un mínimo «salvo el dilatón».** `nosusy_z3_vacuum.py` trabaja con pesos y no ve las copias. Escritos enteros los campos encendidos (48 reales), hay 38 direcciones de masa cero; 34 se las comen los bosones de gauge y **quedan cuatro, neutras**, que mezclan las tres copias del campo neutro (`nosusy_z3_copies.py`). A este orden nada baja, pero esas cuatro no están fijadas. Falta ver si pasa lo mismo en 2826, 2970 y 3032. En 1005 y 1114 no se enciende nada, así que no les afecta. Comprobado para la 1159: los 152 pesos de los nueve tipos de escalar, la pendiente en toda dirección con D = 0 y mover todas las masas ±8. Sin comprobar: dilatón, dos lazos, otros mínimos.

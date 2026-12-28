@@ -3,9 +3,10 @@ r"""M1 = 551D40AD725A: the 324 pairs (g, k) of Z6 x Z3 (task origin-12, step 2).
 
 For every pair: signature of the momenta fixed by both (sizes enter only through the right rank), and the graded count of massless fermions, with the three families followed:
 nQ = net number of quark doublets (one weight of the colour triplet and of the weak doublet, hypercharge 1/6) that the pair contributes (before dividing by 18).
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE [torsions]
 """
 import json
+import sys
 from collections import Counter, defaultdict
 from fractions import Fraction as Fr
 
@@ -38,7 +39,7 @@ def main():
     h, s = np.array(d["432 h"]) / 432, np.array(d["432 s"]) / 432
     a, b, w, F = np.array(d["432 frame a, b, w, F"]) / 432
     y = F - (4 * a + 2 * b) / 3 - w
-    for choice in range(3):
+    for choice in map(int, sys.argv[1:] or [0, 1, 2]):
         m = ae.Model(lat, h, s, choice)
         fams, rows, tot, bad = defaultdict(complex), Counter(), defaultdict(complex), 0.0
         for g in ae.SECTORS:
@@ -54,12 +55,13 @@ def main():
                 rows[(sg, top > 1e-9)] += 1
                 if net:
                     q = ae.charges(m, list(net))
-                    ok = (np.abs(2 * lat.ip(q, a) - 1) < 1e-5) & (np.abs(lat.ip(q, b)) < 1e-5) & (np.abs(2 * lat.ip(q, w) - 1) < 1e-5) & (np.abs(lat.ip(q, y) - 1 / 6) < 1e-5)
-                    cb = (np.abs(2 * lat.ip(q, a) + 1) < 1e-5) & (np.abs(lat.ip(q, b)) < 1e-5) & (np.abs(2 * lat.ip(q, w) + 1) < 1e-5) & (np.abs(lat.ip(q, y) + 1 / 6) < 1e-5)
+                    lab = np.round(np.stack([2 * lat.ip(q, a), 2 * lat.ip(q, b), 2 * lat.ip(q, w), 6 * lat.ip(q, y)], 1), 4)
+                    one = lambda x, lab=lab: np.abs(lab - np.array(x)).max(1) < 1e-3
+                    ok, cb = one((1, 0, 1, 1)) | one((0, 1, 1, 1)), one((1, 0, 1, -1)) | one((0, 1, 1, -1))
                     v = np.array(list(net.values()))
                     fams[g, sg] += v[ok].sum() / 18
                     tot["Q"] += v[ok].sum() / 18
-                    tot["conjugate weight"] += v[cb].sum() / 18
+                    tot["conjugate"] += v[cb].sum() / 18
             m.single.clear()
         print("torsion", choice, "families", {k: np.round(v, 5) for k, v in tot.items()}, "largest net number in a pair with a fixed right plane", bad, flush=True)
         print("   (signature of the fixed momenta, net matter?): pairs", dict(rows))

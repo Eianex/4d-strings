@@ -15,9 +15,9 @@ from collections import Counter
 from pathlib import Path
 
 import numpy as np
-from origin9_frozen import EPS, fac
-from origin9_gamma import check, generate, lll, spectrum, twist
-from origin9_mixed import words
+from origin9_frozen import fac
+from origin9_gamma import check, classes, generate, lll, spectrum, twist
+from origin9_mixed import axes, words
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 SIG = np.r_[np.ones(22), -np.ones(9)]
@@ -100,20 +100,7 @@ def fields(b, S):
     sp = spectrum(b, SIG, 22)
     w = words(sp, 22)
     P = np.vstack(list(w.values()))
-    # right part of each: read back from the list of scalars
     lab = [t for t, p in w.items() for _ in p]
-    look = {}
-    for x in sp["sc"]:
-        look.setdefault(key(x[:22]), []).append(x[22:])
-    ref = {}
-    ax = {}
-    full = []
-    for t, p in zip(lab, P, strict=True):
-        full.append((t, p))
-    from origin9_frozen import key as k9
-    from origin9_gamma import classes
-    from origin9_mixed import axes
-
     cl = classes(sp["sc"], 22)
     ax = axes(cl, 3)
     g0 = np.round(ax @ sp["ino"][0][22:] * 2 * np.sqrt(3)).astype(int)
@@ -121,7 +108,6 @@ def fields(b, S):
     X = np.hstack([P, R])
     index = {key(x): i for i, x in enumerate(X)}
     assert len(index) == len(X)
-    del look, ref, k9, full
     image = np.array([index[key(y)] for y in X @ S])
     letters = [int(np.argmax(np.abs(ax @ (g0[j] * ax[j] @ S[22:, 22:])))) for j in range(9)]
     return sp, P, R, lab, image, letters
@@ -183,4 +169,3 @@ def main(name):
 
 if __name__ == "__main__":
     main(sys.argv[1])
-    assert EPS

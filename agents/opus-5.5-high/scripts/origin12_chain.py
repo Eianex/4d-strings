@@ -9,11 +9,10 @@ from collections import Counter
 
 import numpy as np
 from origin9_frozen import key as k9
-from origin9_gamma import lll, short, spectrum
+from origin9_gamma import generate, lll, short, spectrum
 from origin12_open import fit, intker, kernel, near, neighbour3
-from origin12_parent import SIG, cycles, fields, m1
+from origin12_parent import cycles, fields, m1
 from origin12_signs import compare, stored
-from origin9_gamma import generate
 
 
 class Stage:
@@ -28,7 +27,7 @@ class Stage:
         assert near(c), "not in the fixed lattice"
         return 1 - 2 * (int(np.round(c) @ self.e) % 2)
 
-    def read(self, susy=True):
+    def read(self):
         s = spectrum(self.b, self.sig, self.nl)
         X = s["sc"]
         look = {k9(x): i for i, x in enumerate(X)}
@@ -72,7 +71,7 @@ def bulk(st, X, c):
         return None, len(pairs)
     N = np.array(fixed[0])
     signs = (st.eps(r0, 3), st.eps(N[0], 3), st.eps(N[1], 3))
-    perp = lll(intker(P0, N) if (st.sig == SIG[: len(st.sig)]).all() and n == 31 else intker2(P0, N, st.sig))
+    perp = lll(intker(P0, N, st.sig))
     U = np.vstack([np.hstack([p[:2], np.zeros((2, n - nl))]), np.hstack([np.zeros((2, nl)), N[:, nl:]]), r0])
     Q = np.linalg.qr(U.T)[0]
     full = np.eye(n) - Q @ Q.T
@@ -87,18 +86,9 @@ def bulk(st, X, c):
     assert near((new @ S) @ np.linalg.pinv(new)) and np.abs(S @ S - np.eye(n - 5)).max() < 1e-6
     # fixed vectors of the new lattice lifted to P0 (the lift is fixed by S: S is trivial on the removed part) and their signs
     F = kernel(new, S - np.eye(n - 5))
-    co = F @ np.linalg.pinv(perp @ proj.T)
     lift = lattice_lift(F, perp, proj)
-    del co
     e = np.array([(1 - st.eps(x, 3)) // 2 for x in lift])
     return Stage(new, nl - 2, S, F, e), signs
-
-
-def intker2(P0, N, sig):
-    from origin6_lattice import from_pari, pari, to_pari
-
-    x = np.round((P0 * sig) @ N.T).astype(int)
-    return from_pari(pari.matkerint(to_pari(x.T))).T.astype(float) @ P0
 
 
 def lattice_lift(F, perp, proj):

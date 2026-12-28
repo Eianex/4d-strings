@@ -14,10 +14,10 @@ from fractions import Fraction as Fr
 
 import numpy as np
 from origin9_frozen import key as k9
+from origin12_chain import Stage
 from origin12_classes import hull, stages
 from origin12_open import exchange_signs, kernel
-from origin12_parent import SIG, fields, su37
-from origin12_chain import Stage
+from origin12_parent import fields, su37
 from scipy.optimize import least_squares
 from sympy import factorint
 
@@ -116,7 +116,7 @@ def exchange(al, nu, known):
         else:
             assert y == 0, "signs are not those of an automorphism"
     sol = 0
-    for p, (m, y) in piv.items():
+    for p, (_, y) in piv.items():
         if y:
             sol |= 1 << p
     return im, np.array([1 - 2 * ((bin(vec[i][0] & sol).count("1") + vec[i][1]) % 2) for i in range(al.n)]), len(s) - len(piv)
@@ -142,7 +142,7 @@ def normal(al, V, rng):
     return None
 
 
-def study(st, only_flat=True):
+def study(st, seed=1):
     _, F, im, sg = st.read()
     nl, S = st.nl, st.S
     nu = S[:nl, :nl]
@@ -150,7 +150,7 @@ def study(st, only_flat=True):
     by = defaultdict(list)
     for i, x in enumerate(F):
         by[k9(x[nl:])].append(i)
-    done, out, rng = set(), Counter(), np.random.default_rng(1)
+    done, out, rng = set(), Counter(), np.random.default_rng(seed)
     for r, idx in by.items():
         R = F[idx[0], nl:]
         if k9(-R) in done or np.abs(R @ S[nl:, nl:] - R).max() > 1e-4:
@@ -237,4 +237,3 @@ if __name__ == "__main__":
         print(name, "D =", 26 - st.nl, flush=True)
         for k, v in study(st).items():
             print("   ", v, "x", k, flush=True)
-    assert len(SIG) == 31

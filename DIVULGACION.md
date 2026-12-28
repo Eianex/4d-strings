@@ -1,6 +1,19 @@
 # Divulgación: todas las ramas
 
-## Lo último (28 de diciembre, décima sesión): el equilibrio cambia al mirar en otra dirección
+## Lo último (28 de diciembre, undécima sesión): se refuerza la señal de inestabilidad
+
+En una de las teorías de ocho dimensiones, 243 campos comparten la
+misma masa. Queríamos saber si, al alejarnos un poco del punto más
+simétrico, su masa al cuadrado se vuelve negativa. Eso haría que una
+pequeña perturbación creciera en vez de oscilar.
+
+Una parte del cálculo daba problemas de precisión. Hemos podido
+recuperarla y avanzar más. La nueva contribución refuerza el signo
+negativo en dos cálculos con mallas distintas. Falta controlar el tramo
+que se extiende hasta el infinito. Incluso si se confirma el signo,
+quedará por averiguar dónde acaba el sistema tras la inestabilidad.
+
+## 28 de diciembre (décima sesión): el equilibrio cambia al mirar en otra dirección
 
 Imagina una partícula en el fondo de un valle. Puedes desplazarla
 a lo largo del valle sin cambiar su energía. Pero el fondo puede

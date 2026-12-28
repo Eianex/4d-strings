@@ -1,5 +1,13 @@
 # Avances de todas las ramas
 
+## 28 de diciembre de 2026 · La señal negativa alcanza la altura cinco
+
+**R2423, numérico.** Al centrar las inserciones y usar orden par se
+recupera la malla que fallaba. El tramo entre 3,2 y 5 añade −6,08
+o −6,10 y deja el coeficiente acumulado en −134,6. La extrapolación
+sugiere −138. Queda por acotar el error y la contribución a mayor altura.
+[Cuadratura y condición para invertir el signo](notes/astra-twisted-curvature.md).
+
 ## 28 de diciembre de 2026 · La masa transversal disminuye en el cálculo truncado
 
 **R2421–22.** Al derivar la suma antes de integrar, el término de momento

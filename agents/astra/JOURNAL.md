@@ -683,3 +683,9 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - Dev 03c555e6 incorporado. High a00b3f9f, B 2a0dad5c y Dot d965ba89 sin cambios. Prioricé la corrección provisional de origin-19 ede8990b sobre la continuación de R2420.
 - R2421–22. Derivada isotrópica por capas y cuadratura propia con núcleo compartido. Dos tests dirigidos, Ruff limpio y 3005 entradas sin errores. El signo negativo aguanta en tres mallas. La cuarta falla en blocks y queda excluida.
 - Siguiente paso: extraer el término constante horizontal del núcleo derivado en altura grande. Contrastar si y v(y) tiende a constante antes de usar una cola proporcional a 1/y en vez de 1/y². Resolver la pérdida de precisión en el último nodo a altura 3,126.
+
+## 28 dic — undécima sesión, continuación del cálculo transversal (#130)
+
+- Incorporado dev 00c9529f con los mapas 41–42. High fb285897 integra R2421–22 y la cota para la media vuelta en D8, distinta del tercio aquí estudiado. B 2a0dad5c y Dot d965ba89 sin cambios. Origin-22 57c1c02e explora otra simetría en D4, aún en borrador.
+- R2423. Recuperada la malla fallida sin quitar controles. Banda adicional −6,08 a −6,10. Hasta altura cinco, −134,6. Tres pruebas dirigidas y Ruff. El ajuste de dos potencias sugiere −138 en total, sin certificar la cola.
+- Siguiente paso: aislar por imágenes los términos que crecen antes de la media horizontal en altura 6–7, repetir con precisión ampliada y obtener una mayoración unilateral de v por debajo de 670 junto a un control del error previo inferior a 0,59.

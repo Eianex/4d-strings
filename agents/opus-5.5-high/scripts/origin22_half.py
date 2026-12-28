@@ -7,7 +7,6 @@ sector a: p = lambda + a V, kept when p.V - a V^2/2 is an integer (Lorentzian pr
 k = 3: g^2 = (-1)^F x shift, group of order 4.   k = 2: g^2 is a pure shift; supersymmetry has to be broken by a second element h (see Model.extra).
 """
 import itertools
-import sys
 
 import numpy as np
 from origin20_energy import coset
@@ -48,7 +47,7 @@ class Left:
         self.cls = np.where(c[:, 0] % 2 == 0, np.where((c.sum(1) // 2) % 2 == 0, 0, 1), np.where((c.sum(1) - m) % 4 == 0, 2, 3))
         P = np.eye(B.shape[1]) - f.T @ f
         self.rep, seen = [None] * 4, {0: np.zeros(B.shape[1])}
-        for x, k in itertools.product(B, range(1)):
+        for x in B:
             seen.setdefault(self.kind(x), x)
         for a, b in itertools.product(B, B):
             seen.setdefault(self.kind(a + b), a + b)
@@ -220,12 +219,11 @@ def highest(S, R):
     return c[c.sum(1).argmax()]
 
 
-def shifts(L, order=4, tries=400, seed=0, values=(0, 1), need=.5):
+def shifts(L, order=4, tries=400, seed=0):
     """Left shifts v (order v in L) with v.alpha in {0, 1/4, -1/4} mod 1 on every root:  no untwisted scalar.  v = sum over the factors of a cominuscule coweight / 4 + t, t.alpha whole."""
     rng = np.random.default_rng(seed)
     S = components(L.roots)
     allS = np.concatenate(S)
-    P = np.linalg.pinv(allS).T                                         # coweights
     choice = []
     i = 0
     for s in S:
@@ -321,29 +319,3 @@ def net(F):
 def half4(L, v):
     u = np.r_[np.full(3, .5), np.zeros(3)]
     return Model(L, [(v, u, np.r_[0, np.full(3, .5)])], [4])
-
-
-def scan(name, tries=60):
-    for key, L in frames(name, 2).items():
-        cnt, tot = {}, 0
-        for v, _tgt in shifts(L, tries=tries):
-            t = 2 * v @ v
-            if abs(t - round(t)) > TOL:
-                continue
-            M = half4(L, v)
-            tot += 1
-            tc = sum(x[5] < -TOL for x in M.sector((2,)))
-            if tc:
-                cnt["tachyon"] = cnt.get("tachyon", 0) + 1
-                continue
-            s = summary(M)
-            k = (s["roots"], len(s["scalars"]), len(s["fermions"]), tuple(s["neutral"]), tuple(s["tachyons"].items()), tuple(np.round(anomaly(s["fermions"]), 6)))
-            if k not in cnt:
-                print(name, key, "v", np.round(v, 4).tolist(), k, flush=True)
-            cnt[k] = cnt.get(k, 0) + 1
-        print(name, key, "level matched", tot, "tachyon", cnt.get("tachyon", 0), "clean", tot - cnt.get("tachyon", 0), flush=True)
-
-
-if __name__ == "__main__":
-    for nm in sys.argv[2:]:
-        scan(nm, int(sys.argv[1]))

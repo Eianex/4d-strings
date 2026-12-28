@@ -68,6 +68,6 @@ if __name__ == "__main__":
             print("  ", [str(x) for x in f], "order", n, "least S", s, "powers with a plane at rest", rest, "crystal", c, "copies by lift", k)
     print("best copies among all the turns:", Counter(max(max(x, default=0) for x in r[5:]) for r in T))
     print("turns with 3 or more equal copies:")
-    for f, n, s, rest, c, *k in T:
+    for f, _, s, _, c, *k in T:
         if max(max(x, default=0) for x in k) >= 3:
             print("  ", [str(x) for x in f], "least S", s, "crystal", c, k)

@@ -190,6 +190,27 @@ class Fall:
                 g -= 2 * PI * ((d * expn(2, 2 * PI * top * np.maximum(m, 1e-12)) / top) @ cur[x, j][k][q])
         return low, g
 
+    def second(self, E, n1=8, n2=8, top=1.4):
+        """Second derivative of P along the first right plane at the start (mean over the phase of the boost)."""
+        out = 0
+        A = {k: (2 * np.abs(zl)**2 * np.abs(zr[:, 0])**2, 2 * (np.abs(zl)**2 + np.abs(zr[:, 0])**2)) for k, (zl, zr) in E.items()}   # mean of (n')^2, n''
+        nrm = boosted(E, np.zeros(3))
+        for x, wx in zip(*ve.gauss(n1, -.5, .5), strict=True):
+            for y, wy in zip(*ve.gauss(n2, np.sqrt(1 - x * x), top), strict=True):
+                tau, C, s = complex(x, y), self.coef(complex(x, y)), 2 * PI * y
+                for k, (nl, nr) in nrm.items():
+                    v = (C[k] * np.exp(1j * PI * (tau * nl - np.conj(tau) * nr))).real
+                    out += wx * wy / y**3 * (v @ (s * s * A[k][0] - s * A[k][1]))
+        for (x, j), (nl, nr) in nrm.items():
+            for B in range(6):
+                m = nr + B - 1
+                k = m < 3.6
+                d = self.degeneracy(x, j, B, (nl - nr)[k]).sum(0)
+                q = np.abs(d) > 1e-3
+                m, d, a, b = np.maximum(m[k][q], 1e-12), d[q], A[x, j][0][k][q], A[x, j][1][k][q]
+                out += d @ ((2 * PI)**2 * np.where(a > 1e-9, expn(1, 2 * PI * top * m), 0) * a - 2 * PI * expn(2, 2 * PI * top * m) / top * b)
+        return out
+
     def value(self, E, w, tau):
         C, n = self.coef(tau), boosted(E, w)
         out = 0

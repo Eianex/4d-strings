@@ -6204,6 +6204,8 @@ Informes: `origin-18.md`, `notes/astra-flat-trace.md` (Astra, @ 70c8e56e). Todo 
 
 **Selección condicionada (R9248).** «Sin taquión, viola C y con todo escalar salvo el dilatón fijado a un lazo» tiene soluciones en D = 4 y ninguna en D = 8, entre giros derechos de orden 3. No es una ley; las dos cuerdas de D = 4 no son el Modelo Estándar; la mitad de D = 4 está en revisión (`origin-19`). Huecos en D = 8: 1/4 (muestra, R8968), 1/6 (sin mirar), 1/9 (un caso completo, 1926 desplazamientos, todos con taquión, R9250), y dos lazos.
 
+**Signo (R2418 y R2419, Astra, integración 40).** V₈ > 0 a un lazo, por cotas en cada corte del dominio estándar. Los niveles emparejados dan −437,14 y los desajustados −165,63 en la integral, antes de normalizar; el reparto depende del dominio. No dice nada del signo en D = 4.
+
 **Plano grande (R9246, *heuristic*).** V₂ ≈ −(2/3π) κ₁₀² V₈² ln(R/ℓ): empuja a abrir. *Precisión al integrar:* con κ₁₀² = κ₈² · área del toro. En el cono de ángulo 2π/3 la derivada del dilatón es tres veces la del plano, así que con el área del plano dividido el factor es 2/π. El signo no cambia.
 
 ## 336. R9220 a R9229: las cuerdas enrolladas no frenan los planos con mano

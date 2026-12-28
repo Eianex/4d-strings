@@ -111,3 +111,84 @@ según a sea par o impar si deja resto dos. Todos los coeficientes del
 paréntesis son no negativos, con constante uno. El producto por las
 particiones de ocho colores da f_{3n} estrictamente positivo. Por tanto
 Δ(n+2/3) = 486 g_{3n+2} f_{3n+3} es positivo para todo n ≥ 0.
+
+## R2418 · Signo a cada altura del dominio fundamental
+
+**Hipótesis.** La traza de R2415, dominio modular estándar y prescripción
+de integrar primero el ángulo en la cúspide. La división en piezas depende
+del dominio. Solo atribuyo significado físico a la energía completa.
+
+Escribo τ = x + iy y r = exp(−2πy/3). Para cada monomio llamo L y R al
+triple de sus exponentes izquierdo y derecho. Su parte real es el coeficiente
+por r^(L+R) por cos(2πkx), con k = |L−R|/3 entero. Al expandir R2415 con
+índices i,j no negativos salen dos listas que se suman donde coinciden.
+
+- L = 3(i−1), R = 3j, coeficiente 6 f_i g_j.
+- L = i, R = j−1, coeficiente 486 g_i f_j si i−j+1 es múltiplo de tres.
+  Las tres traslaciones eliminan el resto.
+
+En todo el dominio y ≥ √3/2 y r < 1/6. Para y ≥ 1 la integral angular
+es cero si k es positivo. Para √3/2 < y < 1 quedan dos intervalos
+t < |x| ≤ 1/2, con t = √(1−y²). La integral del coseno vale
+−sen(2πkt)/(πk). Su módulo es como máximo sen(2πt)/π por la desigualdad
+|sen(ku)| ≤ k sen(u) entre cero y π. Para k = 1 se alcanza el máximo
+con signo negativo. Para k = 0 el factor es 1−2t.
+
+**Diagonal.** El término constante es −1476. Sumando solo los coeficientes
+positivos hasta i+j = 96 inclusive, acotados con r = 1/6, se obtiene
+menos de 287 incluida la cola. Por tanto el promedio diagonal es negativo.
+
+**Fuera de la diagonal.** Para k = 1 los términos con coeficientes positivos
+ayudan al signo negativo. Solo dos de ellos, (L,R) = (−3,0) y (2,−1),
+ya aportan en módulo, tras extraer sen(2πt)/π,
+
+    6 r^(−3) + 26244 r > 6 × 216 + 26244/9 = 4212,
+
+pues r > 1/9 en estos intervalos. Todos los coeficientes que podrían
+oponerse, incluidos ambos signos para k ≥ 2, suman en módulo menos de
+3801 con el mismo factor extraído. Así esta parte también es estrictamente
+negativa en cada corte interior de la zona curva. El término (−3,0)
+crece en la cúspide pero desaparece allí al integrar x. No se ha supuesto
+convergencia absoluta de su integral doble.
+
+**Certificado de cola.** Por R2416, |f_i| ≤ g_i. Para i+j > N, extraigo
+2^(−N−1) al pasar de 1/6 a 1/3 en la serie mayorante. Los factores
+restantes de las dos listas se acotan por 6×216 y 486×6, respectivamente,
+pues los exponentes totales omitidos son positivos. Además
+log g(1/3) ≤ 9 Σ j (1/3)^j = 27/4 < 7, usando el producto de nueve
+colores y −log(1−x) ≤ x/(1−x). Por tanto g(1/3)² < 3^14. El resto
+está acotado por (6×216 + 486×6) 3^14 / 2^(N+1), inferior a 2×10⁻¹⁹
+para N = 96. Las dos sumas finitas usan fracciones exactas.
+
+La integral I de la traza real con medida dx dy / y⁵ es negativa. En las
+convenciones de origin11_v8, V₈/M_s⁸ = −I/[2(2π)⁸], donde M_s es la
+escala de cuerda. La energía es positiva y omitir los términos con
+niveles distintos la subestima. Esta prueba no determina el signo en 4D.
+
+## R2419 · Tamaño de las contribuciones
+
+**Numérico.** Integro la zona curva con la variable t anterior. El peso
+se convierte en t dt/(1−t²)³. En la franja superior integro solo los
+términos diagonales mediante la integral exponencial de orden cinco.
+Los resultados para I, con el signo previo a convertir a energía, son
+
+| Términos | Contribución |
+|---|---:|
+| Sin masa | −448,693967 |
+| Enteros positivos | −1,865480 |
+| Enteros más un tercio | 0 |
+| Enteros más dos tercios | +13,417611 |
+| (−3,0) | −81,116488 |
+| Otros fuera de diagonal | −84,513241 |
+
+La diagonal da −437,141836 y el total −602,771565. La energía en unidades
+de la escala de cuerda elevada a ocho es 0,0001240748657822. Al pasar de
+72 grados y 24 nodos a 96 y 48, cada parte cambia menos de 10⁻⁹. Es
+un control de convergencia, no una cota rigurosa de cuadratura. La parte
+sin masa se contrasta con −1476(1/6 + log(3)/8). La integración directa
+de origin11_v8 a 40 nodos y altura 3 da −602,7715646919.
+
+[Programa](../agents/astra/scripts/trace_energy.py) y
+[controles](../tests/test_astra_trace_energy.py). Ejecutar con
+`python agents/astra/scripts/trace_energy.py` y
+`python -m pytest -q tests/test_astra_trace_energy.py`.

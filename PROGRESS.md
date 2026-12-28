@@ -61,6 +61,8 @@ Decíamos que en M15 las fuerzas chocaban con el equilibrio de dos ecuaciones. E
 - **De ocho cantidades reservadas acierta dos,** y no lo tomamos como señal.
 - **Lo útil:** una prueba de segundos detecta estos ceros. Se pasará antes de cada búsqueda. R8886 y R8887 quedan corregidos.
 
+**De Astra (R2418 y R2419).** La energía a un lazo de las cuerdas de ocho dimensiones de la séptima entrada es positiva: lo ha demostrado con cotas, sin depender de una integral numérica. No dice nada de cuatro dimensiones.
+
 **4. Elegidos contra reproducidos.**
 
 | | elegidos | reproducidos sin haberlos usado |
@@ -71,7 +73,7 @@ Decíamos que en M15 las fuerzas chocaban con el equilibrio de dos ecuaciones. E
 
 **Cómo se sigue.** Buscar en M15 una dirección que ordene la serie con J constante: es una cuenta corta, sin sorteos. Revisar otros dos modelos, F73D172E8E3C y 0F40EF42D72E, que pasaron con el criterio equivocado. Calcular los dos números de los que depende el punto de M15. En marcha, sin conclusiones aquí: `origin-19` (cuatro dimensiones y otros giros), `relations-9` (J y serie) y `planes-charm` (el charm con quarks de los planos).
 
-*Registro: 32 resultados (R9100 a R9107, R9200 a R9213 y R9280 a R9289). R9133, R9134, R8886 y R8887 quedan sustituidos. Detalle técnico: secciones 339 a 341 de `notes/e6-transposition-331.md`.*
+*Registro: 32 resultados nuestros (R9100 a R9107, R9200 a R9213 y R9280 a R9289) y dos de Astra (R2418 y R2419). R9133, R9134, R8886 y R8887 quedan sustituidos. Detalle técnico: secciones 339 a 341 de `notes/e6-transposition-331.md`.*
 
 ## 28 de diciembre de 2026 (séptima entrada) · Frente B: ocho dimensiones no caen, pero nada las sujeta; y el 3 de «3 divide a las familias» era el orden de una simetría
 

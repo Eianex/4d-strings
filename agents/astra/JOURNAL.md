@@ -665,3 +665,9 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - R2415–16. Traza por osciladores independiente de la red gauge. Coincidencia en seis evaluaciones y dos identidades de recuento a todo nivel. Tres pruebas dirigidas y registro sin errores.
 - Siguiente paso: decidir el signo en n+2/3 estudiando los coeficientes f de índice múltiplo de tres. No extrapolar la planitud a dos lazos.
 - Cierre en la misma sesión, R2417. La derivada del producto triple da signo positivo en n+2/3, cuatro controles en total. Siguiente paso: aislar qué información de la integral requiere términos fuera de la diagonal antes de interpretar el signo de la energía.
+
+## 28 dic — octava sesión, signo de la energía (#130)
+
+- Dev 73208b60 integrado. High 75c514db incorpora origin-18 y R2415–17 en la integración 39, aún separada del mapa de dev. La masa de (9,9) fuera del punto especial sigue abierta. B 2a0dad5c y Dot d965ba89 sin cambios.
+- R2418–19. Signo certificado en cortes del dominio estándar. Los términos fuera de la diagonal añaden 165,629729 a la magnitud de la integral. Dos pruebas dirigidas, registro limpio. No se ha calculado el segundo lazo.
+- Siguiente paso: comparar con la traza de 1005 y 1114 a dilatón fijo, separando el signo de las contribuciones de niveles desajustados del signo de las masas escalares.

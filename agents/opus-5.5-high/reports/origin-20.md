@@ -123,11 +123,11 @@ La anomalía de D = 8 obliga a esa cantidad de fermiones: la misma materia que p
 
 | k | mejor w_R² hallado | ¿cabe? |
 |---|---|---|
-| 2, 4, 8 (par) | 1,079 | sí |
+| 1, 2, 4, 8 (par) | 1,079 | sí |
 | 3, 5, 6, 9 | 1,000 | solo justo en el borde |
 | 7, 8 (impar), 10, 11, 12, 13, 14, 15, 16 | de 0,26 a 0,67 | no |
 
-*Numérico: máximos de una búsqueda local con varias salidas.* El caso k = 1 no lo he terminado, y k = 0 no está en la tabla. Un contraejemplo de 1/4 o 1/6 con margen necesita k = 2, 4 u 8, o uno de esos dos.
+*Numérico: máximos de una búsqueda local con varias salidas.* El caso k = 0 no está hecho: ahí no hay nada que eliminar y la condición cambia. Según esta búsqueda, un contraejemplo de 1/4 o 1/6 con margen necesita k = 0, 1, 2, 4 u 8.
 
 ## 5. Por qué escapan 1005 y 1114, y qué pasa en D = 6
 
@@ -200,7 +200,7 @@ Lo mismo que en D = 6 pasa en D = 2 y D = 10. Violar C solo tiene sentido en D =
 | R9387 | heuristic | *Leading order: in every chiral factor of the first kind the twisted fermions required by the D = 8 anomaly outweigh the gauge bosons in the scalar masses* |
 | R9388 | numerical | *D = 8: no quarter turn has a tachyon-free half turn as its square (linear programs and a lattice argument)* |
 | R9389 | numerical | *D = 8: every quarter or sixth turn of a two-torus with E8 x E8 or SO(32) and h of order 2 has a tachyon, at any torus and Wilson lines* |
-| R9390 | numerical | *D = 8, even turns: least w_R^2 as a function of the number k of purely left unit vectors; room above 1 found only for k = 2, 4 and 8 (even), k = 0 and 1 not done* |
+| R9390 | numerical | *D = 8, even turns: least w_R^2 as a function of the number k of purely left unit vectors; room above 1 found only for k = 1, 2, 4 and 8 (even); k = 0 not done* |
 | R9391 | numerical | *The D = 4 strings 1005 and 1114 pass because h leaves w_R^2 >= 4/3 and the order 3 turn removes every factor with a negative one-loop mass; the half turn of D = 8 removes none* |
 | R9392 | literature | *C violation by the spectrum can be asked only in D = 4 and 8; in D = 2, 6 and 10 a particle and its antiparticle have the same handedness* |
 | R9393 | symbolic | *Correction of R9260: the constant energy holds along neutral untwisted scalars; the 243 twisted scalars of order 3 are neutral at a generic point and do get a one-loop mass* |
@@ -211,7 +211,7 @@ R9396 a R9399 quedan sin usar. R9395 actualiza R9273.
 
 ## Siguiente paso exacto
 
-1. **Giros de 1/4 y 1/6 sin toro**, con k = 2, 4 u 8 vectores de norma 1 (y cerrar k = 0 y 1). Buscar una simetría de orden 4 o 6 de ese retículo que gire el plano y elimine los k. Es una lista finita de clases, no un sorteo.
+1. **Giros de 1/4 y 1/6 sin toro**, con k = 1, 2, 4 u 8 vectores de norma 1 (y cerrar k = 0). Buscar una simetría de orden 4 o 6 de ese retículo que gire el plano y elimine los k. Es una lista finita de clases, no un sorteo.
 2. **Demostrar el signo de la suma de masas²** en la media vuelta: acotar la función de un vector que ya está escrita en `origin20_energy.py`.
 3. **C2 en D = 6**: aplicar los giros al punto (D₈, D₈) sobre A₂ + A₂. Diría si D = 6 también se fija cuando no se exige C.
 

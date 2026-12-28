@@ -4696,3 +4696,180 @@ def test_r9040_r9174_stored_data_of_integration_38():
     for name in ("origin-13", "origin-14", "origin-15", "nosusy-z3", "nosusy-cubic"):
         text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
         assert "integración 38" in text
+
+
+def test_r9120_r9250_stored_data_of_integration_39():
+    """Integration 39: order-3 strings in D = 8, order of the class of W, plane Q."""
+    from pathlib import Path
+
+    # R9120 to R9122: the congruences, for one light d pair (l = -1) and T = 3, by hand
+    for n in range(1, 40):
+        qqql, uude = (n + 2 - 1) % 3 == 0, (n - 2 + 1) % 3 == 0
+        assert (not qqql and not uude) == (n % 3 == 0)
+    # the same closed form with order 9 and l = -4 ({u, octet}) protects other family numbers
+    bad = {n for n in range(1, 10) for x in (n - 2, n + 2, n - 2 * (-4 + 2)) if x % 9 == 0}
+    assert set(range(1, 10)) - bad == {1, 3, 4, 6, 8, 9}
+    # R9128, R9129: nu modulo 3 with the hidden group broken; content 56 has {2 d, e} and one U(1)
+    weight = {"Q": 6, "u": 3, "d": 3, "L": 2, "e": 1}
+    nu = {s: (-14 - 2 * sum(weight[c] for c in s)) % 3 for s in ("Q", "d", "Le", "ud", "QdL")}
+    assert nu == {"Q": 1, "d": 1, "Le": 1, "ud": 1, "QdL": 0}
+    assert (1 - 14 - 2 * sum(weight[c] for c in "dde")) % 3 == 0
+    index, hidden = _stored("relations7_index"), _stored("relations7_hidden")
+    tally = {True: 0, False: 0, None: 0}
+    for r in index["rows"]:
+        tally[r["rule holds"]] += r["characters"]
+    assert tally == {True: 3445, False: 0, None: 128}
+    kinds = [("rule fails" in r[-2], "no D = 0" in r[-2], r[-1]) for r in hidden["sets"]]
+    assert sum(n for _, _, n in kinds) == 5201
+    assert sum(n for fails, _, n in kinds if fails) == 12  # told, not explained away
+    assert sum(n for _, none, n in kinds if none) == 360
+    # R9182, R9185: stored classes and models with three plane Q
+    plane = _stored("origin16")
+    assert len(plane["classes with three plane Q"]) == 374
+    assert 213 in {m["class"] for m in plane["models"] if m["k_Y"] == "17/3"}
+    # R9240: a turn that fixes nothing keeps a third of the roots
+    assert [n // 3 for n in (240, 72, 6)] == [80, 24, 2]
+    scripts = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"
+    env = os.environ | {"PYTHONPATH": f"{scripts.parents[2] / 'src'}:{scripts}"}
+    env["OPENBLAS_NUM_THREADS"] = "1"
+    names = ["origin16_test.py", "origin17_test.py", "origin18_test.py"]
+    for how, done in (
+        (["-m", "pytest", "-q", "-o", "addopts=", *names], "15 passed"),
+        (["relations7_test.py"], "all pass"),
+    ):
+        run = subprocess.run(
+            [sys.executable, *how], cwd=scripts, env=env, capture_output=True, text=True
+        )
+        assert run.returncode == 0 and done in run.stdout, run.stdout[-2000:] + run.stderr[-2000:]
+    for name in ("origin-16", "origin-17", "origin-18", "relations-7", "relations-6"):
+        text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
+        assert "integración 39" in text
+
+
+def test_r9100_r9289_stored_data_of_integration_40():
+    """Integration 40: M15 without its false zeros, E6^4 without supersymmetry, content 56."""
+    from math import log, pi
+    from pathlib import Path
+
+    # R9284: one unit of ln J moves alpha_3 by about -0.0019 near 0.124 (k_Y = 5/3)
+    slope = 1 / (8 * pi / 3 / 0.124**2 - 4 / 0.124)
+    assert abs(slope - 0.0019) < 1e-4
+    zeros = _stored("relations8_zeros")
+    rows = zeros["zeros"]
+    assert len(rows) == 29 and all(r["flat"] == 0 for r in rows)  # R9282
+    assert min(r["rho"] for r in rows) > 0.93 and max(r["rho"] for r in rows) < 1.37  # R9283
+    pull = sorted(r["pull"] for r in rows)
+    assert pull[0] > 5 and 19 < pull[14] < 21  # R9284: every declared condition fails
+    # R9280, R9281: partners left without mass, class and charge counted together
+    light = _stored("relations8_index")["spectrum"]
+    assert light["d"]["massless partners (class,h)"] == {"0,0": 2}
+    assert sum(light["L"]["massless partners (class,h)"].values()) == 2
+    assert len(light["d"]["massless (class,h)"]) == 3
+    # R9101 to R9105: the stored sizes of M15
+    a, b = _stored("m15_balance_point")["points"]
+    assert a["violation, listed products"] == 0 and 0.4 < b["violation, listed products"] < 0.5
+    assert b["products of any degree, same point"]["violation at the same point"] > 4
+    # R9208: least number of Q pairs from 1 TeV, others free, 1/alpha of the string at least 2
+    # (each other colour pair costs 2/3 in hypercharge, each weak one 1)
+    need = {}
+    for k in (5 / 3, 3, 17 / 3, 29 / 3):
+        least = []
+        for x in range(2, 60):
+            top = 5.27e17 * (4 * pi / x) ** 0.5
+            up, pair = log(top / 91.19) / (2 * pi), log(top / 1e3) / (2 * pi)
+            y, w, c = 98.4 - 41 / 6 * up - k * x, 29.6 + 19 / 6 * up - x, 8.47 + 7 * up - x
+            least.append((w + 2 / 3 * c - y) / (pair * (2 + 8 / 9 - 2 / 9)))
+        need[round(k, 2)] = min(least)
+    assert 1.4 < need[1.67] < 1.5 and 1.7 < need[3] < 2
+    assert 2 < need[5.67] < 2.25 < need[9.67] < 2.75
+    # R9207, R9209: 603 solutions in 211 strings, none closer than 4.35 in 1/alpha
+    good = _stored("nosusy_e6_good")
+    assert len(good) == 603 and len({tuple(r["V"]) for r in good}) == 211
+    assert min(r["gap"] for r in good) == 4.35 and min(r["kY"] for r in good) == 3
+    scalars = _stored("nosusy_e6_masses")["rows"]
+    assert len(scalars) == 35 and max(r["smooth"] for r in scalars) < 0  # R9213
+    scripts = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"
+    env = os.environ | {"PYTHONPATH": f"{scripts.parents[2] / 'src'}:{scripts}"}
+    env["OPENBLAS_NUM_THREADS"] = "1"
+    run = subprocess.run(
+        [sys.executable, "-m", "pytest", "-q", "-o", "addopts=", "nosusy_e6_test.py"],
+        cwd=scripts,
+        env=env,
+        capture_output=True,
+        text=True,
+    )
+    assert run.returncode == 0 and "7 passed" in run.stdout, run.stdout[-2000:]
+    # relations8_test.py and m15_balance_test.py need tables that are not stored: run by hand
+    for name in ("m15-balance", "relations-8", "nosusy-e6", "relations-7", "m15-flavour"):
+        text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
+        assert "integración 40" in text
+
+
+def test_r9260_r9411_stored_data_of_integration_41():
+    """Integration 41: D = 8 at one loop beyond order 3, and families as copies of the planes."""
+    from fractions import Fraction
+    from pathlib import Path
+
+    d = _stored("origin20")
+    runs = d["sum_of_masses_half_turn"]["runs"]
+    top = [r["after_cut_5_5"] for r in runs]
+    assert len(runs) == 26 and max(top) < -860 and sum(x > -866 for x in top) == 7  # R9386
+    # strings A and B, printed by origin20_map.py: 32 directions, sums negative (R9268, R9394)
+    a = [(-39.8, 2), (-39.7, 1), (-39, 3), (-38.9, 1), (-38.6, 2), (-38.3, 14), (-38.2, 1)]
+    a += [(6.6, 8)]
+    b = [(-313, 1), (-186, 4), (-118, 12), (-21, 4), (16, 1), (60, 10)]
+    assert sum(n for _, n in a) == sum(n for _, n in b) == 32
+    assert -880 < sum(m * n for m, n in a) < -860 and sum(m * n for m, n in b) < -1900
+    assert sum(n for m, n in b if m < 0) == 21
+    turns = d["geometric_even_turns"]
+    assert sum(x["matched"] for x in turns) == 10862 and sum(x["left"] for x in turns) == 2  # R9389
+    room = d["room_by_unit_vectors"]
+    assert {k for k, v in room.items() if v > 1} == {"1", "2", "4", "8 even"}  # R9390
+    # R9305: least orders in the 27 stored models, class 213
+    charm = _stored("planes_charm")
+    two = charm["two lines: least orders"]
+    row = next(r for r in two if r["class"] == 213)
+    assert len(two) == 27 and row["mu H_i"] == [4, 5, 8] and row["Q_i u_pt H_3"] == [9, 9, 9]
+    # R9361: (3L - 5) D^2 mu = 0; four of the sixteen fractional entries protect nothing
+    orders = _stored("planes_fraction")["orders of mu, stored hypercharges"]
+    broken = [r for r in orders if r["D"] > 1]
+    assert len(broken) == 16
+    none = []
+    for r in orders:
+        lam = Fraction(r["L"])
+        assert lam == Fraction(r["k_Y"]) / 2 + Fraction(7, 6) and (lam * r["D"] ** 2) % 2 == 0
+        n, parts = abs((3 * lam - 5) * r["D"] ** 2), []
+        for p in (2, 3):
+            q = 1
+            while n % (q * p) == 0:
+                q *= p
+            parts.append(q)
+        assert parts == r["order of mu divides (2-part, 3-part)"]
+        none += [r["k_Y"]] if parts == [1, 1] and r["D"] > 1 else []
+    assert sorted(none) == ["127/33", "149/39", "277/87", "293/75"]
+    fits = _stored("planes_fraction")["zeros against data"]
+    assert sum(r["chi2"] < 1 for r in fits) == 11  # R9371
+    assert sum(r["chi2"] > 92 for r in fits) == 4
+    copies = _stored("copies_masses")
+    assert copies["right turns"] == [1, 2, 3, 4, 6, 8, 9, 12, 18, 24]  # R9404
+    first = copies["strings"][0]
+    assert first["u"] == [2, 2, 2] and first["u first term that tells the points apart"] == 9
+    part = _stored("copies_masses_asym")["example"]  # R9406
+    assert part["net from the planes and from the fixed points"]["(3,2)"] == [3, 0]
+    assert part["gauge bosons"]["(3,1)"] == 2
+    scripts = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"
+    env = os.environ | {"PYTHONPATH": f"{scripts.parents[2] / 'src'}:{scripts}"}
+    env["OPENBLAS_NUM_THREADS"] = "1"
+    run = subprocess.run(
+        [sys.executable, "-m", "pytest", "-q", "-o", "addopts=", "origin19_test.py"],
+        cwd=scripts,
+        env=env,
+        capture_output=True,
+        text=True,
+    )
+    assert run.returncode == 0 and "5 passed" in run.stdout, run.stdout[-2000:]
+    # origin20, planes_charm, planes_fraction and copies_masses tests: run by hand (2 minutes)
+    reports = ("origin-18", "origin-19", "origin-20", "planes-charm", "planes-fraction")
+    for name in (*reports, "copies-masses"):
+        text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
+        assert "integración 41" in text

@@ -1,0 +1,86 @@
+{
+"note": "The order 9 solutions of relations7_order9.py that have a D = 0 direction with charges left: can the fields that may be on give the masses? (task relations-7)\n\nThe fields on are the largest D = 0 support inside class 0 (flat()); the U(1) charges that vanish on all of them stay unbroken.  A mass (from W or from K) needs total charge zero under those.\nFor each kind: the largest number of pairs field-partner with total charge zero, against the number needed (partners all paired), and the charges of the Yukawas: number of classes of each family.\nRun: python FILE CACHE.jsonl LIFTS.jsonl OUT.json\n",
+"rows": [
+{
+"from K": {
+"(0, 0, 2, 0)": 1,
+"L": 7,
+"Q": 1,
+"d": 1,
+"e": 2,
+"u": 1
+},
+"key": "55",
+"largest rank of up couplings": 4,
+"on": 18,
+"short of masses": {
+"(0, 0, 0, 6)": [
+8,
+10
+],
+"(0, 0, 1, -3)": [
+10,
+11
+]
+},
+"unbroken U(1)": 2
+},
+{
+"from K": {
+"L": 1,
+"d": 2
+},
+"key": "847A0ABC2637",
+"largest rank of up couplings": 2,
+"on": 10,
+"short of masses": {
+"(0, 0, 0, 6)": [
+1,
+6
+],
+"(0, 0, 1, -3)": [
+0,
+3
+],
+"(1, 0, 0, 2)": [
+1,
+5
+]
+},
+"unbroken U(1)": 6
+},
+{
+"from K": {
+"L": 3,
+"Q": 1,
+"d": 2,
+"e": 5
+},
+"key": "36ABA3070535",
+"largest rank of up couplings": 3,
+"on": 17,
+"short of masses": {},
+"unbroken U(1)": 2
+},
+{
+"from K": {
+"d": 3,
+"e": 2
+},
+"key": "C14C91A0588D",
+"largest rank of up couplings": 3,
+"on": 20,
+"short of masses": {
+"(0, 0, 0, 6)": [
+4,
+6
+],
+"(0, 0, 1, -3)": [
+3,
+4
+]
+},
+"unbroken U(1)": 4
+}
+]
+}

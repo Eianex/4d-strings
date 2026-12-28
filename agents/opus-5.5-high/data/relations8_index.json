@@ -1,0 +1,162 @@
+{
+"note": "Content 56, vacuum of relations-7 with one hidden U(1) h unbroken: what is massless for EVERY choice of coefficients, by class of the order 3 symmetry AND charge h (task relations-8).\n\nW joins two fields only if their classes add up to t = 3 (mod 9) and their charges h to 0; K only if classes and charges add up to 0.  A broken vector of class w and charge h eats a pair (w, h), (-w, -h).\n  massless after W, type A in (w, h):   A(w, h) - eaten - what its partners in (t - w, -h) can take      (a bound for all coefficients; the matching of least degrees shows it is reached when all allowed products are on)\nrelations7_56.py asked for masses from W or K together and counted h over all classes together, so it did not see that the classes and h do not fit.\nRun: python FILE DEFS CACHE SCRATCH      (reads data/relations7_56.json, writes data/relations8_index.json)\n",
+"vevs": [
+"2.0",
+"4.2",
+"6.0",
+"7.0",
+"8.2",
+"9.0",
+"10.1",
+"17.0",
+"22.0",
+"23.0",
+"24.2",
+"25.1",
+"30.0",
+"32.0",
+"38.2",
+"39.4",
+"40.2",
+"42.2",
+"45.2",
+"51.0",
+"52.0",
+"53.1",
+"60.0",
+"62.3",
+"63.1",
+"72.0",
+"76.0",
+"77.1",
+"77.5",
+"77.6",
+"78.3",
+"79.0",
+"80.0",
+"84.0",
+"87.0",
+"88.1",
+"89.2",
+"93.0"
+],
+"equations": [
+"0.1",
+"1.0",
+"2.2",
+"7.2",
+"9.1",
+"10.2",
+"12.0",
+"18.0",
+"24.1",
+"25.0",
+"32.1",
+"38.0",
+"40.1",
+"42.0",
+"45.1",
+"53.0",
+"62.4",
+"63.0",
+"64.2",
+"72.2",
+"75.0",
+"77.0",
+"77.4",
+"77.8",
+"78.4",
+"79.2",
+"82.0",
+"88.2",
+"89.1",
+"92.0",
+"93.1"
+],
+"class and h of the generators that a vev breaks": {
+"('e', 0, -1)": 1,
+"('singlet', 0, 1)": 1,
+"('e partner', 3, 2)": 1,
+"('singlet', 0, -1)": 1,
+"('e partner', 0, 1)": 1,
+"('e', 6, -2)": 1,
+"('e', 0, -2)": 1,
+"('e partner', 0, 2)": 1,
+"('singlet', 6, 0)": 6,
+"('singlet', 3, 0)": 6
+},
+"spectrum": {
+"Q": {
+"fields": 6,
+"partners": 3,
+"masses from W, most": 3,
+"rank of the allowed products": 3,
+"least degree": 9.0,
+"massless (class,h)": {
+"6,0": 3
+},
+"massless partners (class,h)": {}
+},
+"u": {
+"fields": 5,
+"partners": 2,
+"masses from W, most": 2,
+"rank of the allowed products": 2,
+"least degree": 9.0,
+"massless (class,h)": {
+"6,1": 3
+},
+"massless partners (class,h)": {}
+},
+"d": {
+"fields": 11,
+"partners": 8,
+"masses from W, most": 6,
+"rank of the allowed products": 6,
+"least degree": 14.0,
+"massless (class,h)": {
+"0,-1": 2,
+"6,-1": 1,
+"6,0": 2
+},
+"massless partners (class,h)": {
+"0,0": 2
+}
+},
+"L": {
+"fields": 9,
+"partners": 6,
+"masses from W, most": 4,
+"rank of the allowed products": 4,
+"least degree": 9.0,
+"massless (class,h)": {
+"0,0": 2,
+"6,0": 1,
+"6,1": 2
+},
+"massless partners (class,h)": {
+"0,-1": 1,
+"3,-1": 1
+}
+},
+"e": {
+"fields": 16,
+"partners": 13,
+"masses from W, most": 9,
+"rank of the allowed products": 10,
+"least degree": 12.0,
+"massless (class,h)": {
+"0,-1": 1,
+"6,-1": 3
+},
+"massless partners (class,h)": {
+"0,1": 1
+}
+}
+},
+"singlets with h: massless (class,h)": {
+"3,-1": 2,
+"3,1": 4,
+"6,1": 1
+}
+}

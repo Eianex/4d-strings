@@ -1,0 +1,2289 @@
+{
+"note": "Net number of neutral moduli left by a set of vevs that keeps the class t of W of order 3 (task relations-7).\n\nClasses mod 3 of the character: vevs have class 0, W class t = 1, the gaugino theta = 2 t.  On a vev of the neutral fields of class 0 with D = 0 for the charges and every hidden generator (least squares from a random start):\n  nu = (n_0 - b_0) - (n_t - b_t),    n_c neutral fields of class c, b_c broken generators whose image on the vev has class c.\nA field of class 0 can only take a mass with one of class t, so nu is an index: it does not depend on W, only on the classes.  Gravitational anomaly of the Z3 (gravitino -21, dilatino -1, 12 + dim H gauginos, 4 Higgsinos, d components of light extra pairs):\n  nu = dim H - 14 - 2 d   mod 3       (d = 6 Q + 3 u + 3 d + 2 L + e, 4 per octet, 3/2 per weak triplet)\nOnly characters whose values have order 3 on every neutral field: otherwise net singlets of other classes enter the sum.\nF = 0 leaves at least nu directions free on any solution; an isolated vacuum with generic coefficients needs nu = 0.\nAlso the same sum before any vev (raw): sum over all fields of (class - theta) plus theta times (number of roots) plus theta (rank - 22), which must vanish mod 3.\nRun: python FILE DEFS CACHE SCRATCH OUT.json FOUND.jsonl ...      (data/relations7_index.json)\n",
+"raw sum mod 3, rank": {
+"27": [
+0,
+18
+],
+"37": [
+0,
+18
+],
+"B5D572C08D8E": [
+0,
+18
+],
+"9096D4D703C8": [
+0,
+18
+],
+"47": [
+0,
+18
+],
+"DC325ED092F7": [
+0,
+18
+],
+"25": [
+0,
+12
+],
+"29": [
+0,
+15
+],
+"43": [
+0,
+15
+],
+"16": [
+0,
+15
+],
+"69": [
+0,
+15
+],
+"10": [
+0,
+15
+],
+"24": [
+0,
+15
+],
+"DEE022226ED3": [
+0,
+15
+],
+"E16B8B00F3E2": [
+0,
+15
+],
+"5AFAC9B1DAB2": [
+0,
+15
+],
+"D6119D648693": [
+0,
+15
+],
+"4A707EA1B078": [
+0,
+15
+],
+"31": [
+0,
+18
+],
+"E0CCB5FCF54C": [
+0,
+18
+],
+"FC476E787E1E": [
+0,
+18
+],
+"D5399B351EE1": [
+0,
+18
+],
+"51": [
+0,
+18
+],
+"15": [
+0,
+18
+],
+"48": [
+0,
+18
+],
+"1D979620E344": [
+0,
+18
+],
+"9099763C47ED": [
+0,
+18
+],
+"116F192282FE": [
+0,
+18
+],
+"681DC3917E31": [
+0,
+18
+],
+"E62FC0CF2572": [
+0,
+18
+],
+"F7127FEAD9A5": [
+0,
+18
+],
+"81E8F566CDFC": [
+0,
+18
+],
+"895B777C7EE3": [
+0,
+18
+],
+"16379E18B17C": [
+0,
+18
+],
+"6374FA772407": [
+0,
+18
+],
+"DA77FD62786F": [
+0,
+18
+],
+"BD376B8C326D": [
+0,
+18
+],
+"B279384404F5": [
+0,
+18
+],
+"2F95BE78E13E": [
+0,
+18
+],
+"3D9BBDB6B447": [
+0,
+18
+],
+"1AC4FB002B50": [
+0,
+18
+],
+"B33DCE8B5871": [
+0,
+18
+],
+"68A6F7787814": [
+0,
+18
+],
+"774B35277CC6": [
+0,
+18
+],
+"3992656066ED": [
+0,
+18
+],
+"A2875013B181": [
+0,
+18
+],
+"F290380298E1": [
+0,
+18
+],
+"847A0ABC2637": [
+0,
+18
+],
+"2A7FED02C057": [
+0,
+18
+],
+"551D40AD725A": [
+0,
+18
+],
+"C14C91A0588D": [
+0,
+18
+],
+"04561542045C": [
+0,
+15
+],
+"C4FEBEC13A70": [
+0,
+18
+],
+"26": [
+0,
+18
+],
+"50": [
+0,
+18
+]
+},
+"characters": 3573,
+"rows": [
+{
+"rule holds": null,
+"dim H": 0,
+"charges left": 0,
+"nu": 0,
+"D": "no D = 0 with the hidden generators",
+"characters": 128
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -1,
+"D": "every charge broken",
+"characters": 15
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -10,
+"D": "every charge broken",
+"characters": 31
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -11,
+"D": "every charge broken",
+"characters": 81
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -12,
+"D": "every charge broken",
+"characters": 94
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -13,
+"D": "every charge broken",
+"characters": 39
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -14,
+"D": "every charge broken",
+"characters": 227
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -15,
+"D": "every charge broken",
+"characters": 137
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -16,
+"D": "every charge broken",
+"characters": 21
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -17,
+"D": "every charge broken",
+"characters": 120
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -18,
+"D": "every charge broken",
+"characters": 39
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -19,
+"D": "every charge broken",
+"characters": 16
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -2,
+"D": "every charge broken",
+"characters": 112
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -20,
+"D": "every charge broken",
+"characters": 34
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -21,
+"D": "every charge broken",
+"characters": 24
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -22,
+"D": "every charge broken",
+"characters": 7
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -23,
+"D": "every charge broken",
+"characters": 115
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -24,
+"D": "every charge broken",
+"characters": 13
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -25,
+"D": "every charge broken",
+"characters": 11
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -26,
+"D": "every charge broken",
+"characters": 28
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -27,
+"D": "every charge broken",
+"characters": 11
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -28,
+"D": "every charge broken",
+"characters": 2
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -29,
+"D": "every charge broken",
+"characters": 45
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -3,
+"D": "every charge broken",
+"characters": 61
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -30,
+"D": "every charge broken",
+"characters": 4
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -31,
+"D": "every charge broken",
+"characters": 3
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -32,
+"D": "every charge broken",
+"characters": 11
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -33,
+"D": "every charge broken",
+"characters": 9
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -35,
+"D": "every charge broken",
+"characters": 6
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -36,
+"D": "every charge broken",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -38,
+"D": "every charge broken",
+"characters": 4
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -4,
+"D": "every charge broken",
+"characters": 49
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -5,
+"D": "every charge broken",
+"characters": 385
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -51,
+"D": "every charge broken",
+"characters": 2
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -6,
+"D": "every charge broken",
+"characters": 158
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -7,
+"D": "every charge broken",
+"characters": 46
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -8,
+"D": "every charge broken",
+"characters": 235
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": -9,
+"D": "every charge broken",
+"characters": 69
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": 0,
+"D": "every charge broken",
+"characters": 38
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": 1,
+"D": "every charge broken",
+"characters": 114
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": 10,
+"D": "every charge broken",
+"characters": 22
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": 11,
+"D": "every charge broken",
+"characters": 6
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": 12,
+"D": "every charge broken",
+"characters": 5
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": 13,
+"D": "every charge broken",
+"characters": 32
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": 19,
+"D": "every charge broken",
+"characters": 16
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": 2,
+"D": "every charge broken",
+"characters": 9
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": 22,
+"D": "every charge broken",
+"characters": 4
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": 3,
+"D": "every charge broken",
+"characters": 43
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": 4,
+"D": "every charge broken",
+"characters": 336
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": 5,
+"D": "every charge broken",
+"characters": 5
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": 6,
+"D": "every charge broken",
+"characters": 9
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": 7,
+"D": "every charge broken",
+"characters": 19
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": 8,
+"D": "every charge broken",
+"characters": 4
+},
+{
+"rule holds": true,
+"dim H": 0,
+"charges left": 0,
+"nu": 9,
+"D": "every charge broken",
+"characters": 4
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 0,
+"nu": -12,
+"D": "every charge broken",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 0,
+"nu": -14,
+"D": "every charge broken",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 0,
+"nu": -17,
+"D": "every charge broken",
+"characters": 2
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 0,
+"nu": -25,
+"D": "every charge broken",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 0,
+"nu": -3,
+"D": "every charge broken",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 0,
+"nu": -5,
+"D": "every charge broken",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 0,
+"nu": -9,
+"D": "every charge broken",
+"characters": 2
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 1,
+"nu": -10,
+"D": "charges left",
+"characters": 2
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 1,
+"nu": -11,
+"D": "charges left",
+"characters": 7
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 1,
+"nu": -12,
+"D": "charges left",
+"characters": 4
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 1,
+"nu": -13,
+"D": "charges left",
+"characters": 17
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 1,
+"nu": -14,
+"D": "charges left",
+"characters": 26
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 1,
+"nu": -15,
+"D": "charges left",
+"characters": 3
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 1,
+"nu": -17,
+"D": "charges left",
+"characters": 5
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 1,
+"nu": -18,
+"D": "charges left",
+"characters": 3
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 1,
+"nu": -19,
+"D": "charges left",
+"characters": 7
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 1,
+"nu": -2,
+"D": "charges left",
+"characters": 14
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 1,
+"nu": -20,
+"D": "charges left",
+"characters": 17
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 1,
+"nu": -22,
+"D": "charges left",
+"characters": 5
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 1,
+"nu": -23,
+"D": "charges left",
+"characters": 4
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 1,
+"nu": -26,
+"D": "charges left",
+"characters": 3
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 1,
+"nu": -28,
+"D": "charges left",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 1,
+"nu": -29,
+"D": "charges left",
+"characters": 5
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 1,
+"nu": -3,
+"D": "charges left",
+"characters": 4
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 1,
+"nu": -30,
+"D": "charges left",
+"characters": 2
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 1,
+"nu": -31,
+"D": "charges left",
+"characters": 2
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 1,
+"nu": -35,
+"D": "charges left",
+"characters": 2
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 1,
+"nu": -37,
+"D": "charges left",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 1,
+"nu": -4,
+"D": "charges left",
+"characters": 9
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 1,
+"nu": -41,
+"D": "charges left",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 1,
+"nu": -5,
+"D": "charges left",
+"characters": 4
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 1,
+"nu": -6,
+"D": "charges left",
+"characters": 3
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 1,
+"nu": -7,
+"D": "charges left",
+"characters": 5
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 1,
+"nu": -8,
+"D": "charges left",
+"characters": 5
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 1,
+"nu": 0,
+"D": "charges left",
+"characters": 2
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 1,
+"nu": 1,
+"D": "charges left",
+"characters": 5
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 1,
+"nu": 4,
+"D": "charges left",
+"characters": 14
+},
+{
+"rule holds": true,
+"dim H": 1,
+"charges left": 1,
+"nu": 5,
+"D": "charges left",
+"characters": 2
+},
+{
+"rule holds": true,
+"dim H": 16,
+"charges left": 4,
+"nu": -13,
+"D": "charges left",
+"characters": 2
+},
+{
+"rule holds": true,
+"dim H": 2,
+"charges left": 0,
+"nu": -18,
+"D": "every charge broken",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 2,
+"charges left": 1,
+"nu": -19,
+"D": "charges left",
+"characters": 2
+},
+{
+"rule holds": true,
+"dim H": 2,
+"charges left": 2,
+"nu": -20,
+"D": "charges left",
+"characters": 2
+},
+{
+"rule holds": true,
+"dim H": 2,
+"charges left": 2,
+"nu": -21,
+"D": "charges left",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 2,
+"charges left": 2,
+"nu": -3,
+"D": "charges left",
+"characters": 2
+},
+{
+"rule holds": true,
+"dim H": 2,
+"charges left": 2,
+"nu": -35,
+"D": "charges left",
+"characters": 4
+},
+{
+"rule holds": true,
+"dim H": 2,
+"charges left": 2,
+"nu": -4,
+"D": "charges left",
+"characters": 2
+},
+{
+"rule holds": true,
+"dim H": 2,
+"charges left": 2,
+"nu": 15,
+"D": "charges left",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 0,
+"nu": -11,
+"D": "every charge broken",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 0,
+"nu": -12,
+"D": "every charge broken",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 0,
+"nu": -18,
+"D": "every charge broken",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 0,
+"nu": -21,
+"D": "every charge broken",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 0,
+"nu": -23,
+"D": "every charge broken",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 0,
+"nu": -26,
+"D": "every charge broken",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 0,
+"nu": -29,
+"D": "every charge broken",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 0,
+"nu": -32,
+"D": "every charge broken",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 0,
+"nu": -38,
+"D": "every charge broken",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 0,
+"nu": -5,
+"D": "every charge broken",
+"characters": 3
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 0,
+"nu": -8,
+"D": "every charge broken",
+"characters": 3
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 0,
+"nu": -9,
+"D": "every charge broken",
+"characters": 5
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 0,
+"nu": 6,
+"D": "every charge broken",
+"characters": 2
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 1,
+"nu": -1,
+"D": "charges left",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 1,
+"nu": -10,
+"D": "charges left",
+"characters": 6
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 1,
+"nu": -11,
+"D": "charges left",
+"characters": 33
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 1,
+"nu": -12,
+"D": "charges left",
+"characters": 3
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 1,
+"nu": -13,
+"D": "charges left",
+"characters": 12
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 1,
+"nu": -14,
+"D": "charges left",
+"characters": 8
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 1,
+"nu": -15,
+"D": "charges left",
+"characters": 9
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 1,
+"nu": -16,
+"D": "charges left",
+"characters": 2
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 1,
+"nu": -18,
+"D": "charges left",
+"characters": 7
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 1,
+"nu": -20,
+"D": "charges left",
+"characters": 17
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 1,
+"nu": -21,
+"D": "charges left",
+"characters": 5
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 1,
+"nu": -22,
+"D": "charges left",
+"characters": 6
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 1,
+"nu": -23,
+"D": "charges left",
+"characters": 5
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 1,
+"nu": -24,
+"D": "charges left",
+"characters": 2
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 1,
+"nu": -28,
+"D": "charges left",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 1,
+"nu": -3,
+"D": "charges left",
+"characters": 3
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 1,
+"nu": -30,
+"D": "charges left",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 1,
+"nu": -4,
+"D": "charges left",
+"characters": 5
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 1,
+"nu": -5,
+"D": "charges left",
+"characters": 23
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 1,
+"nu": -6,
+"D": "charges left",
+"characters": 8
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 1,
+"nu": -7,
+"D": "charges left",
+"characters": 3
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 1,
+"nu": -8,
+"D": "charges left",
+"characters": 2
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 1,
+"nu": -9,
+"D": "charges left",
+"characters": 8
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 1,
+"nu": 1,
+"D": "charges left",
+"characters": 13
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 1,
+"nu": 10,
+"D": "charges left",
+"characters": 12
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 1,
+"nu": 4,
+"D": "charges left",
+"characters": 6
+},
+{
+"rule holds": true,
+"dim H": 3,
+"charges left": 1,
+"nu": 6,
+"D": "charges left",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 4,
+"charges left": 1,
+"nu": -11,
+"D": "charges left",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 4,
+"charges left": 1,
+"nu": -16,
+"D": "charges left",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 4,
+"charges left": 1,
+"nu": -23,
+"D": "charges left",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 4,
+"charges left": 2,
+"nu": -11,
+"D": "charges left",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 4,
+"charges left": 2,
+"nu": -12,
+"D": "charges left",
+"characters": 2
+},
+{
+"rule holds": true,
+"dim H": 4,
+"charges left": 2,
+"nu": -15,
+"D": "charges left",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 4,
+"charges left": 2,
+"nu": -18,
+"D": "charges left",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 4,
+"charges left": 2,
+"nu": -5,
+"D": "charges left",
+"characters": 8
+},
+{
+"rule holds": true,
+"dim H": 4,
+"charges left": 2,
+"nu": 1,
+"D": "charges left",
+"characters": 2
+},
+{
+"rule holds": true,
+"dim H": 5,
+"charges left": 2,
+"nu": -10,
+"D": "charges left",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 5,
+"charges left": 3,
+"nu": -32,
+"D": "charges left",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 5,
+"charges left": 4,
+"nu": 9,
+"D": "charges left",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 6,
+"charges left": 2,
+"nu": -10,
+"D": "charges left",
+"characters": 8
+},
+{
+"rule holds": true,
+"dim H": 6,
+"charges left": 2,
+"nu": -11,
+"D": "charges left",
+"characters": 7
+},
+{
+"rule holds": true,
+"dim H": 6,
+"charges left": 2,
+"nu": -14,
+"D": "charges left",
+"characters": 2
+},
+{
+"rule holds": true,
+"dim H": 6,
+"charges left": 2,
+"nu": -15,
+"D": "charges left",
+"characters": 3
+},
+{
+"rule holds": true,
+"dim H": 6,
+"charges left": 2,
+"nu": -16,
+"D": "charges left",
+"characters": 4
+},
+{
+"rule holds": true,
+"dim H": 6,
+"charges left": 2,
+"nu": -18,
+"D": "charges left",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 6,
+"charges left": 2,
+"nu": -2,
+"D": "charges left",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 6,
+"charges left": 2,
+"nu": -20,
+"D": "charges left",
+"characters": 5
+},
+{
+"rule holds": true,
+"dim H": 6,
+"charges left": 2,
+"nu": -21,
+"D": "charges left",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 6,
+"charges left": 2,
+"nu": -22,
+"D": "charges left",
+"characters": 2
+},
+{
+"rule holds": true,
+"dim H": 6,
+"charges left": 2,
+"nu": -26,
+"D": "charges left",
+"characters": 5
+},
+{
+"rule holds": true,
+"dim H": 6,
+"charges left": 2,
+"nu": -27,
+"D": "charges left",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 6,
+"charges left": 2,
+"nu": -36,
+"D": "charges left",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 6,
+"charges left": 2,
+"nu": -6,
+"D": "charges left",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 6,
+"charges left": 2,
+"nu": -9,
+"D": "charges left",
+"characters": 9
+},
+{
+"rule holds": true,
+"dim H": 7,
+"charges left": 3,
+"nu": -10,
+"D": "charges left",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 7,
+"charges left": 3,
+"nu": -12,
+"D": "charges left",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 7,
+"charges left": 3,
+"nu": -14,
+"D": "charges left",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 7,
+"charges left": 5,
+"nu": -32,
+"D": "charges left",
+"characters": 1
+},
+{
+"rule holds": true,
+"dim H": 8,
+"charges left": 2,
+"nu": -36,
+"D": "charges left",
+"characters": 4
+}
+],
+"nu = 0 or rule fails": [
+{
+"key": "15",
+"rule holds": true,
+"from K": "{\"d\": 2, \"e\": 1}",
+"dim H": 1,
+"D": "charges left",
+"x": [
+0,
+6,
+0,
+6,
+3,
+3,
+0,
+3,
+3,
+3,
+0,
+6,
+0,
+3
+],
+"classes": [
+0,
+3,
+3,
+6,
+6,
+0,
+0
+],
+"n0": 45,
+"b0": 13,
+"nt": 33,
+"bt": 1,
+"nu": 0,
+"charges left": 1
+},
+{
+"key": "16",
+"rule holds": true,
+"from K": "{\"L\": 2, \"d\": 1, \"e\": 1}",
+"dim H": 0,
+"D": "every charge broken",
+"x": [
+3,
+6,
+0,
+0,
+3,
+3,
+0,
+0,
+6,
+3,
+3
+],
+"classes": [
+0,
+3,
+3,
+6,
+6,
+0,
+0
+],
+"n0": 44,
+"b0": 11,
+"nt": 33,
+"bt": 0,
+"nu": 0,
+"charges left": 0
+},
+{
+"key": "24",
+"rule holds": true,
+"from K": "{\"L\": 2, \"d\": 1, \"e\": 1}",
+"dim H": 0,
+"D": "every charge broken",
+"x": [
+0,
+0,
+0,
+0,
+0,
+6,
+6,
+6,
+0,
+0,
+0
+],
+"classes": [
+0,
+3,
+3,
+6,
+6,
+0,
+0
+],
+"n0": 40,
+"b0": 11,
+"nt": 30,
+"bt": 1,
+"nu": 0,
+"charges left": 0
+},
+{
+"key": "37",
+"rule holds": true,
+"from K": "{\"e\": 2, \"u\": 2}",
+"dim H": 0,
+"D": "every charge broken",
+"x": [
+0,
+3,
+3,
+6,
+3,
+3,
+3,
+3,
+0,
+6,
+0,
+0,
+3,
+6
+],
+"classes": [
+0,
+3,
+3,
+6,
+6,
+0,
+0
+],
+"n0": 46,
+"b0": 14,
+"nt": 33,
+"bt": 1,
+"nu": 0,
+"charges left": 0
+},
+{
+"key": "37",
+"rule holds": true,
+"from K": "{\"L\": 2, \"d\": 1, \"e\": 1}",
+"dim H": 0,
+"D": "every charge broken",
+"x": [
+0,
+3,
+0,
+6,
+6,
+3,
+0,
+6,
+0,
+6,
+0,
+6,
+6,
+6
+],
+"classes": [
+0,
+3,
+3,
+6,
+6,
+0,
+0
+],
+"n0": 45,
+"b0": 14,
+"nt": 32,
+"bt": 1,
+"nu": 0,
+"charges left": 0
+},
+{
+"key": "47",
+"rule holds": true,
+"from K": "{\"L\": 2, \"d\": 1, \"e\": 1}",
+"dim H": 0,
+"D": "every charge broken",
+"x": [
+6,
+6,
+3,
+3,
+6,
+0,
+0,
+6,
+3,
+3,
+3,
+6,
+3,
+6
+],
+"classes": [
+0,
+3,
+3,
+6,
+6,
+0,
+0
+],
+"n0": 41,
+"b0": 16,
+"nt": 28,
+"bt": 3,
+"nu": 0,
+"charges left": 0
+},
+{
+"key": "48",
+"rule holds": true,
+"from K": "{\"(0, 0, 2, 0)\": 1, \"L\": 1, \"u\": 2}",
+"dim H": 0,
+"D": "every charge broken",
+"x": [
+3,
+0,
+3,
+0,
+0,
+0,
+3,
+6,
+3,
+0,
+0,
+6,
+6,
+6
+],
+"classes": [
+0,
+3,
+3,
+6,
+6,
+0,
+0
+],
+"n0": 47,
+"b0": 16,
+"nt": 34,
+"bt": 3,
+"nu": 0,
+"charges left": 0
+},
+{
+"key": "4A707EA1B078",
+"rule holds": true,
+"from K": "{\"L\": 2, \"d\": 1, \"e\": 1}",
+"dim H": 0,
+"D": "every charge broken",
+"x": [
+0,
+3,
+6,
+6,
+3,
+6,
+0,
+3,
+3,
+3,
+3
+],
+"classes": [
+0,
+3,
+3,
+6,
+6,
+0,
+0
+],
+"n0": 43,
+"b0": 15,
+"nt": 28,
+"bt": 0,
+"nu": 0,
+"charges left": 0
+},
+{
+"key": "81E8F566CDFC",
+"rule holds": true,
+"from K": "{\"L\": 2, \"d\": 1, \"e\": 1}",
+"dim H": 0,
+"D": "every charge broken",
+"x": [
+3,
+6,
+0,
+3,
+6,
+0,
+6,
+6,
+3,
+3,
+3,
+3,
+3,
+6
+],
+"classes": [
+0,
+3,
+3,
+6,
+6,
+0,
+0
+],
+"n0": 65,
+"b0": 18,
+"nt": 49,
+"bt": 2,
+"nu": 0,
+"charges left": 0
+},
+{
+"key": "9096D4D703C8",
+"rule holds": true,
+"from K": "{\"L\": 2, \"d\": 1, \"e\": 1}",
+"dim H": 0,
+"D": "every charge broken",
+"x": [
+3,
+0,
+0,
+3,
+3,
+6,
+0,
+3,
+3,
+3,
+6,
+6,
+3,
+3
+],
+"classes": [
+3,
+0,
+0,
+6,
+6,
+0,
+0
+],
+"n0": 43,
+"b0": 16,
+"nt": 28,
+"bt": 1,
+"nu": 0,
+"charges left": 0
+},
+{
+"key": "DA77FD62786F",
+"rule holds": true,
+"from K": "{\"L\": 2, \"d\": 1, \"e\": 1}",
+"dim H": 0,
+"D": "every charge broken",
+"x": [
+0,
+3,
+3,
+3,
+6,
+0,
+0,
+3,
+0,
+0,
+0,
+6,
+0,
+3
+],
+"classes": [
+0,
+3,
+3,
+6,
+6,
+0,
+0
+],
+"n0": 46,
+"b0": 14,
+"nt": 34,
+"bt": 2,
+"nu": 0,
+"charges left": 0
+},
+{
+"key": "FC476E787E1E",
+"rule holds": true,
+"from K": "{\"L\": 2, \"d\": 1, \"e\": 1}",
+"dim H": 0,
+"D": "every charge broken",
+"x": [
+3,
+3,
+0,
+6,
+6,
+0,
+0,
+3,
+0,
+3,
+6,
+0,
+6,
+3
+],
+"classes": [
+0,
+3,
+3,
+6,
+6,
+0,
+0
+],
+"n0": 51,
+"b0": 18,
+"nt": 37,
+"bt": 4,
+"nu": 0,
+"charges left": 0
+},
+{
+"key": "FC476E787E1E",
+"rule holds": true,
+"from K": "{\"(0, 0, 2, 0)\": 1, \"d\": 1, \"e\": 2}",
+"dim H": 0,
+"D": "every charge broken",
+"x": [
+0,
+3,
+6,
+6,
+6,
+0,
+0,
+3,
+6,
+3,
+0,
+3,
+3,
+6
+],
+"classes": [
+0,
+3,
+3,
+6,
+6,
+0,
+0
+],
+"n0": 52,
+"b0": 22,
+"nt": 32,
+"bt": 2,
+"nu": 0,
+"charges left": 0
+},
+{
+"key": "F7127FEAD9A5",
+"rule holds": true,
+"from K": "{\"L\": 2, \"d\": 1, \"e\": 1}",
+"dim H": 0,
+"D": "every charge broken",
+"x": [
+3,
+3,
+0,
+3,
+6,
+6,
+0,
+3,
+0,
+0,
+6,
+3,
+3,
+0
+],
+"classes": [
+0,
+3,
+3,
+6,
+6,
+0,
+0
+],
+"n0": 66,
+"b0": 16,
+"nt": 51,
+"bt": 1,
+"nu": 0,
+"charges left": 0
+},
+{
+"key": "895B777C7EE3",
+"rule holds": true,
+"from K": "{\"L\": 2, \"d\": 1, \"e\": 1}",
+"dim H": 0,
+"D": "every charge broken",
+"x": [
+3,
+3,
+0,
+3,
+3,
+0,
+3,
+3,
+0,
+0,
+6,
+0,
+6,
+3
+],
+"classes": [
+0,
+3,
+3,
+6,
+6,
+0,
+0
+],
+"n0": 49,
+"b0": 16,
+"nt": 37,
+"bt": 4,
+"nu": 0,
+"charges left": 0
+},
+{
+"key": "9099763C47ED",
+"rule holds": true,
+"from K": "{\"L\": 2, \"d\": 1, \"e\": 1}",
+"dim H": 0,
+"D": "every charge broken",
+"x": [
+3,
+3,
+0,
+6,
+0,
+6,
+6,
+6,
+0,
+6,
+0,
+3,
+0,
+6
+],
+"classes": [
+0,
+3,
+3,
+6,
+6,
+0,
+0
+],
+"n0": 43,
+"b0": 16,
+"nt": 30,
+"bt": 3,
+"nu": 0,
+"charges left": 0
+},
+{
+"key": "F290380298E1",
+"rule holds": true,
+"from K": "{\"L\": 2, \"d\": 1, \"e\": 1}",
+"dim H": 0,
+"D": "every charge broken",
+"x": [
+3,
+6,
+3,
+3,
+3,
+0,
+6,
+3,
+3,
+3,
+0,
+6,
+3,
+3
+],
+"classes": [
+3,
+0,
+0,
+6,
+6,
+0,
+0
+],
+"n0": 44,
+"b0": 14,
+"nt": 34,
+"bt": 4,
+"nu": 0,
+"charges left": 0
+},
+{
+"key": "774B35277CC6",
+"rule holds": true,
+"from K": "{\"L\": 2, \"d\": 1, \"e\": 1}",
+"dim H": 0,
+"D": "every charge broken",
+"x": [
+0,
+0,
+0,
+3,
+3,
+0,
+0,
+6,
+0,
+3,
+3,
+6,
+6,
+0
+],
+"classes": [
+0,
+3,
+3,
+6,
+6,
+0,
+0
+],
+"n0": 48,
+"b0": 18,
+"nt": 31,
+"bt": 1,
+"nu": 0,
+"charges left": 0
+}
+]
+}

@@ -1,5 +1,7 @@
 # M15: ¿falla el modelo o falla el punto?
 
+> **Nota (integración 40, 28 de diciembre de 2026).** **El punto 3 del resultado no se sostiene.** «Las fuerzas necesitan 80·87» venía de una masa de la pareja W cuyo coeficiente es exactamente cero (R9100). Con la lista limpia, fuerzas, D = 0 y equilibrio de F caben juntos en tamaños ([m15-balance.md](m15-balance.md), R9102). R8886 y R8887 quedan sustituidos. La parte de dos familias a la vez no se ha rehecho.
+
 > **Nota (integración 37, 28 de diciembre de 2026).** **Corrección: el cociente «de al menos 67» vale 0.** Dos de los cuatro coeficientes son cero exacto (R8949), así que ese equilibrio de F(88.0) y F(117.0) es imposible con cualquier vev. La lista de productos usada aquí se hizo solo con cargas y puede llevar otros ceros exactos. Hay que repetir las búsquedas con la lista limpia, empezando por 74.1·90 en F(88.0) y 41·74.1·90·100 en F(117.0). R8886 corregido; aviso en R8884, R8885, R8887 y R8889.
 
 > **Nota (integración 36, 28 de diciembre de 2026).** Registrado como R8880 a R8889. Repetida la prueba dirigida: pasa, con `M15_X=10` (el informe no lo dice; sin eso los tamaños se calculan con otra constante y falla). Usa dos tablas que no están guardadas, etiquetas y productos. Repetida también la cota de 0,0148 y el 7,7 del punto 3. «Culpa del punto, no del modelo» es una lectura en tamaños: dice que M15 no prohíbe las masas, no que las tenga. El neutrino del punto guardado con las nueve masas es de 0,18 eV, algo por encima del 0,15 del texto.

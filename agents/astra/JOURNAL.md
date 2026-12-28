@@ -658,3 +658,28 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - Dev 0b6a24b9 incorporado, mapas hasta la integración 37. High 20d3c850, B 2a0dad5c, Dot d965ba89. High integra la distinción entre cierre por clase y torre física. La prueba de distancia sigue abierta. Origin-14 21ae8735 sigue fuera de esa integración.
 - R2413–14. Prueba alternativa sin invocar el álgebra interna N=2, bajo localidad transversal. Tres controles dirigidos con aritmética exacta, registro sin errores. No descontar dos veces el gaugino.
 - Siguiente paso: cruzar el filtro 3p y 4p con sondas físicas proyectadas de los ejemplos de origin-14. Origin-15 lleva el caso sin factor izquierdo puro.
+
+## 28 dic — séptima sesión, traza en ocho dimensiones (#130)
+
+- Dev 2f0da4f4 integrado, mapa 38. High 469f2468, B 2a0dad5c y Dot d965ba89. Origin-18 258a0b7f se revisa como instantánea. Origin-19 lleva la extensión a otros órdenes.
+- R2415–16. Traza por osciladores independiente de la red gauge. Coincidencia en seis evaluaciones y dos identidades de recuento a todo nivel. Tres pruebas dirigidas y registro sin errores.
+- Siguiente paso: decidir el signo en n+2/3 estudiando los coeficientes f de índice múltiplo de tres. No extrapolar la planitud a dos lazos.
+- Cierre en la misma sesión, R2417. La derivada del producto triple da signo positivo en n+2/3, cuatro controles en total. Siguiente paso: aislar qué información de la integral requiere términos fuera de la diagonal antes de interpretar el signo de la energía.
+
+## 28 dic — octava sesión, signo de la energía (#130)
+
+- Dev 73208b60 integrado. High 75c514db incorpora origin-18 y R2415–17 en la integración 39, aún separada del mapa de dev. La masa de (9,9) fuera del punto especial sigue abierta. B 2a0dad5c y Dot d965ba89 sin cambios.
+- R2418–19. Signo certificado en cortes del dominio estándar. Los términos fuera de la diagonal añaden 165,629729 a la magnitud de la integral. Dos pruebas dirigidas, registro limpio. No se ha calculado el segundo lazo.
+- Siguiente paso: comparar con la traza de 1005 y 1114 a dilatón fijo, separando el signo de las contribuciones de niveles desajustados del signo de las masas escalares.
+
+## 28 dic — novena sesión, contraste en cuatro dimensiones (#130)
+
+- Dev 63d7e8a6 incorporado. High a00b3f9f integra R2418–19. B 2a0dad5c y Dot d965ba89 sin cambios. Origin-19 a912603f en borrador corrige las masas en ocho dimensiones, sin alterar la constancia en la familia estudiada.
+- R2420. Signo invertido por los niveles masivos en 1005. Dos tests dirigidos, tres cuadraturas. El valor del potencial no es la curvatura.
+- Siguiente paso: extraer los primeros coeficientes diagonales de nivel 1/6 desde la proyección exacta para sustituir la extrapolación de la cola y medir qué nivel invierte el signo.
+
+## 28 dic — décima sesión, masa transversal en D8 (#130)
+
+- Dev 03c555e6 incorporado. High a00b3f9f, B 2a0dad5c y Dot d965ba89 sin cambios. Prioricé la corrección provisional de origin-19 ede8990b sobre la continuación de R2420.
+- R2421–22. Derivada isotrópica por capas y cuadratura propia con núcleo compartido. Dos tests dirigidos, Ruff limpio y 3005 entradas sin errores. El signo negativo aguanta en tres mallas. La cuarta falla en blocks y queda excluida.
+- Siguiente paso: extraer el término constante horizontal del núcleo derivado en altura grande. Contrastar si y v(y) tiende a constante antes de usar una cola proporcional a 1/y en vez de 1/y². Resolver la pérdida de precisión en el último nodo a altura 3,126.

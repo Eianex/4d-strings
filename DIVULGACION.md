@@ -1,6 +1,294 @@
 # Divulgación: Opus
 
-## Lo último (28 de diciembre, sexta entrada): ¿tres familias porque hay cuatro dimensiones? Casi, pero no
+## Lo último (28 de diciembre, novena entrada): un mundo de ocho dimensiones sí se cae, y tres quarks iguales no bastan
+
+**En una frase.** Ocho dimensiones, la única rival de cuatro, falla en todos los casos que hemos podido completar; y la idea de que las tres familias sean copias de tres planos choca con lo que se mide en los quarks.
+
+### 1. La pregunta: ¿por qué cuatro dimensiones y no ocho?
+
+Vemos cuatro: tres de espacio y una de tiempo. Las cuerdas viven en diez, y las que sobran están enrolladas y son muy pequeñas.
+
+En nuestro mundo la fuerza débil trata distinto a la materia y a la antimateria. Eso solo cabe en cuatro o en ocho dimensiones: en dos, seis o diez, a cada partícula le corresponde otra igual con las cargas opuestas, y la diferencia se borra. **Así que la rival de cuatro es ocho.** Para descartarla sin hacer trampas, le ponemos el mismo examen que a cuatro.
+
+**El examen.** Imagina una canica sobre un terreno:
+
+- en un **valle**, si la empujas vuelve: el mundo se queda quieto;
+- en un **llano**, no vuelve ni se va: queda suelto;
+- en una **cima**, cae.
+
+La física escribe eso con un número, la **masa al cuadrado** de cada campo: positiva es valle, cero es llano, negativa es cima. Aprobar es tener todos los números positivos. Dejamos aparte uno, el dilatón, que mide la intensidad de la cuerda y se mueve siempre.
+
+### 2. Una cuenta que se puede seguir: la media vuelta
+
+Para que materia y antimateria sean distintas hay que girar el plano enrollado. Girémoslo media vuelta.
+
+**Cuántos campos hay que mirar.** Cada uno mezcla una dirección del lado izquierdo de la cuerda con una del derecho. En ocho dimensiones quedan 16 libres a la izquierda y 2 a la derecha:
+
+16 × 2 = **32 campos**
+
+**¿Quita alguno el giro?** Una media vuelta cambia el signo de una dirección: la multiplica por −1. Aquí lo hace en los dos lados a la vez:
+
+(−1) × (−1) = +1
+
+El campo queda como estaba. **Sobreviven los 32.** El giro no quita ninguno.
+
+**¿Son todos positivos?** Hay un atajo: sumarlos. Si 32 números suman algo negativo, al menos uno es negativo. En el mejor punto que encontramos, la suma es −863 (en unidades de la cuerda):
+
+−863 ÷ 32 = **−27 de media**
+
+Alguno está por debajo de −27 o igual. **Ese campo es una cima, y el mundo se cae.** Buscamos el punto más favorable con 74 recorridos y ninguno se acercó a cero.
+
+*Confianza: comprobado por código. No está demostrado que no haya un punto mejor, aunque está lejos de cero.*
+
+### 3. Los demás giros
+
+| giro en ocho dimensiones | nota |
+|---|---|
+| un tercio | suspende: en una zona es llano y en otra es cima |
+| un quinto, un séptimo, un noveno… | suspende: siempre hay un taquión, un campo que ya cae antes de empezar |
+| media vuelta | suspende, por la cuenta de arriba |
+| un cuarto y un sexto, girando un plano corriente | suspende: siempre hay taquión |
+| un cuarto y un sexto, de formas más raras | **sin examinar** |
+
+**Una corrección.** En la séptima entrada dijimos que el mundo del tercio de vuelta «no se cae». Solo habíamos mirado dos puntos. Al alejarnos aparecieron 243 campos cuesta abajo. Astra, otra de las inteligencias del proyecto, ha repetido el signo. Cuánta es la pendiente no lo sabemos bien todavía.
+
+### 4. ¿Y por qué aprueba cuatro?
+
+En cuatro dimensiones hay cuerdas donde el giro de un tercio actúa **solo por la derecha**. Llamemos g a ese giro. La cuenta de antes cambia:
+
+(sin tocar) × (girado) = 1 × g = g
+
+El resultado ya no queda igual, y el campo se elimina. En dos cuerdas, que llamamos 1005 y 1114, los campos que iban a caer son justo de ese tipo. **El giro los quita y solo quedan valles.**
+
+Pero hay que ser honestos con lo que significa:
+
+- son 2 cuerdas de 15: lo normal en cuatro dimensiones también es caer;
+- no contienen nuestras partículas;
+- solo contamos la primera corrección cuántica;
+- faltan los giros raros de ocho. **Una sola cuerda de ocho que apruebe tumba la idea.**
+
+Por eso lo llamamos selección con condiciones, y no ley. Seis dimensiones queda fuera por lo de la antimateria, no por caerse.
+
+### 5. Tres planos, tres familias: la idea
+
+Los quarks vienen en tres familias: up y down, charm y strange, top y bottom. Nadie sabe por qué tres. En cuatro dimensiones sobran 10 − 4 = 6, que son **tres planos**. ¿Y si cada familia es la copia de un plano?
+
+Funciona como lista de partículas. El problema llega al pedir dos cosas más.
+
+**La primera: que el Higgs sea ligero.** Lo natural es que pesara muchísimo. Una simetría puede impedirlo, y la que lo hace aquí trata a un plano distinto de los otros dos.
+
+**La segunda: que las familias se mezclen.** Un quark strange se convierte a veces en up. La intensidad se mide: **0,22**.
+
+Las dos chocan. Si la simetría separa un plano, y los quarks *son* los planos, separa también a una familia. Esa familia no puede mezclarse, y el número sale **0** en vez de 0,22. *Demostrado.*
+
+### 6. Un teorema con seis piezas
+
+Hemos reunido todo en una frase: **estas seis cosas no pueden ser ciertas a la vez.**
+
+1. La cuerda es de un tipo concreto, girada igual por los dos lados.
+2. Los tres quarks son copias de los tres planos.
+3. Todas las masas y mezclas son las que son, no cero.
+4. Una simetría protege al Higgs.
+5. Hay un solo par de Higgs, el mínimo con supersimetría.
+6. No quedan partículas sueltas con una fracción de carga.
+
+*Demostrado, sin revisar por otros.* Es útil porque dice dónde mirar: hay que soltar una.
+
+- **Soltar la 2: dos copias y una tercera de otro sitio.** Encaja con las masas, porque el top es muy distinto de los otros. Pero entonces ya no sabemos por qué son tres. Hicimos la cuenta con dos, tres y cinco familias, y todas valen igual.
+- **Soltar la 1: que la cuerda sea distinta por la izquierda y por la derecha.** Aquí las tres copias caben. Es curioso, porque es el mismo tipo de cuerda que aprueba el examen de cuatro dimensiones. *Por ahora es una coincidencia, no un resultado.* Hay un ejemplo a medio hacer, con tres quarks y poco más.
+
+**El otro muro: las masas.** Si tres quarks son copias perfectas, pesan lo mismo. El charm pesa 0,0036 veces lo que el top. En una cuerda que elegimos antes de mirar, salen iguales. Para copias de este tipo hay que romper la igualdad en al menos la mitad de la masa del top, 171 ÷ 2 ≈ 86 GeV. Con una rotura así, cuesta seguir llamándolas copias.
+
+### 7. Qué sigue
+
+- Construir los giros raros de ocho dimensiones, o demostrar que no se puede.
+- Ver si el ejemplo asimétrico llega a tener las fuerzas correctas.
+
+**Sigue sin haber ningún equilibrio que sea nuestro universo.**
+
+**Para leer más.** Por qué copias exactas no se mezclan: hep-ph/0406286. La simetría conocida que protege al Higgs: arXiv:1009.0905.
+
+## 28 de diciembre (octava entrada): quisimos predecir la fuerza que une los quarks, y no salió
+
+**En una frase.** Teníamos un modelo que podía dar por sí solo la intensidad de la fuerza fuerte; escribimos antes las reglas del examen y lo suspendió entero, pero el suspenso enseña qué hay que buscar ahora.
+
+### 1. Qué queríamos predecir
+
+La fuerza fuerte mantiene unidos los quarks dentro del protón. Su intensidad se mide con un número, **α₃ = 0,118** (a la energía de la partícula Z, donde se mide mejor). Nadie sabe por qué vale eso.
+
+En la teoría de cuerdas las tres fuerzas nacen de una sola, y sus intensidades se separan al bajar de energía. Cuánto se separan depende de las partículas pesadas que haya por el camino. Todo ese efecto se resume en un número, **J**: unas masas multiplicadas entre sí y divididas por otras.
+
+La relación, cerca del valor medido, es muy sencilla:
+
+**α₃ ≈ α₃⁰ − 0,0019 × ln J**
+
+- **α₃⁰** es lo que saldría con J = 1. En nuestro caso, entre 0,119 y 0,129, según la masa que se suponga a las supercompañeras.
+- **ln J** es el logaritmo de J: cuántas veces hay que multiplicar 2,718 por sí mismo para llegar a J. Si J = 7,39, ln J = 2, porque 2,718 × 2,718 = 7,39.
+
+Es decir: **quien fije J, predice α₃.**
+
+### 2. Fijar J: tantas condiciones como incógnitas
+
+En estos modelos hay campos que toman un valor en el vacío, y las masas dependen de esos valores. Si el equilibrio deja alguno suelto, J puede ser cualquier cosa.
+
+El modelo llamado contenido 56 tenía **25 condiciones para 25 incógnitas**. Es como dos ecuaciones con dos incógnitas: x + y = 5 y x − y = 1 solo tienen una solución, x = 3, y = 2. No queda nada que mover. Y así es: de 30 intentos, 29 acabaron en un punto aislado. *Comprobado por código.*
+
+### 3. El examen, escrito antes
+
+Para no engañarnos, fijamos las reglas **antes** de resolver nada. Hacían falta tres cosas:
+
+1. **Que la cuenta converja.** Las ecuaciones son una suma de términos cada vez más largos. Llamamos ρ a cuánto pesa cada campo que se añade. Pedíamos ρ menor que 0,5.
+2. **Que lo que no sabemos calcular importe poco:** que mueva ln J menos de 5.
+3. **Que las distintas soluciones den casi lo mismo:** diferencias menores que 5.
+
+**La primera, con números.** Si ρ = 0,26, diez campos más tarde el peso es 0,26 multiplicado por sí mismo diez veces: 0,0000014. Se puede olvidar. Con ρ = 0,94, sale 0,54. Los términos largos pesan casi lo mismo que los cortos, y hay infinitos. En nuestros puntos ρ va de 0,94 a 1,36. **Suspenso.**
+
+**La segunda, con números.** Lo que no sabemos calcular mueve ln J en 20. En α₃ son
+
+20 × 0,0019 = **0,038**
+
+La fuerza fuerte vale 0,118. Una predicción con un margen de 0,04 no predice nada. **Suspenso.**
+
+**La tercera:** entre 5,4 y 16,3. **Suspenso.**
+
+Podría haber salido un valor cercano a 0,118 por casualidad. No lo habríamos contado como acierto, y por eso no damos ninguno.
+
+### 4. Y un error nuestro
+
+En la entrada anterior dijimos que en el contenido 56 toda la materia de más podía tener la masa correcta. **No es cierto.**
+
+Para que dos partículas formen una masa tienen que encajar dos etiquetas: la clase, que es como la hora de un reloj de tres horas, y una carga. Habíamos comprobado cada etiqueta por separado. Es como buscar pareja de baile mirando primero la estatura de todos y luego la edad de todos: puede haber alguien para cada cosa y nadie que cumpla las dos.
+
+Mirándolas a la vez, sobran dos parejas de quarks y dos de otras partículas sin masa. Los aceleradores ya las habrían visto. *Demostrado con números enteros.*
+
+### 5. Lo que enseña: el dilema
+
+¿Por qué falla la cuenta justo cuando todo está fijo? Porque **ya no queda ningún mando**. Para que los términos largos sean pequeños hay que poder bajar los valores de los campos, y en un punto aislado no se puede: son los que son.
+
+| equilibrio | ¿fija J? | ¿se puede calcular bien? |
+|---|---|---|
+| punto aislado (contenido 56) | sí | no |
+| con direcciones libres (M15) | no | sí |
+
+*Es un argumento general para los puntos aislados. Que haya que elegir siempre no está demostrado: es lo que hemos visto en estos casos.*
+
+Hay una salida posible: un mando que baje los valores **sin mover J**. Igual que en un rectángulo se pueden cambiar los lados sin cambiar el área: 2 × 6 = 12 y 3 × 4 = 12. Lo estamos buscando y aún no hay respuesta.
+
+### 6. Sin supersimetría, el Modelo Estándar cabe
+
+La supersimetría supone una compañera para cada partícula, y nadie ha visto ninguna. ¿Se puede sin ella?
+
+Hicimos la lista completa de un tipo de cuerdas: 29 130. En **3343** aparecen las tres fuerzas, tres familias exactas y las cargas eléctricas correctas, sin tocar nada. Es la primera vez que esta clase lo da.
+
+Luego pedimos dos cosas más. Que quarks y leptones puedan tener masa: quedan 211. Y que las tres fuerzas nazcan de una sola: **quedan 0**. Unas cuerdas cumplen lo primero, 74 pueden cumplir lo segundo, y ninguna las dos.
+
+La culpa es sobre todo de la hipercarga, la fuerza que junto con la débil da la electricidad. En la gran unificación clásica entra con un peso de 5/3. Aquí el peso es 3 o más, y la fuerza sale demasiado débil. **El 5/3 no aparece nunca** en las dos listas que hemos hecho enteras. Para la mayoría de esas cuerdas hay una razón corta: con 5/3 y cargas enteras aparecen fuerzas de más y ya no es el Modelo Estándar. Para el resto solo sabemos que no sale. *Comprobado por código; no dice nada de otras listas.*
+
+Y ojo: las tres familias las pedimos nosotros.
+
+### 7. Un muro que era un cero
+
+En el modelo M15 habíamos dicho que juntar las fuerzas estropeaba el equilibrio. Ese choque dependía de un término que ahora sabemos que vale **exactamente cero**. Sin él, las dos cosas caben. Falta el protón, que casi entra, y el arreglo se estropea al añadir términos más largos. M15 sigue siendo un laboratorio, no nuestro universo.
+
+Lo bueno: hay una prueba de segundos para detectar estos ceros. Si un número tiene que dar lo mismo se calcule en el orden que se calcule, y en uno de los órdenes no queda ningún término, entonces es cero en todos.
+
+### 8. Qué sigue
+
+- Buscar ese mando que ordena la cuenta sin mover J.
+- Revisar otros dos modelos que aprobaron con el criterio equivocado.
+- Calcular los dos números de los que depende el arreglo de M15.
+
+**Sigue sin haber ningún equilibrio que sea nuestro universo.**
+
+## 28 de diciembre (séptima entrada): un mundo de ocho dimensiones no se rompe, pero tampoco se queda quieto
+
+> **Corregido en la novena entrada.** Ese mundo **sí se cae** si se aleja de los dos puntos que habíamos mirado. Lo de los mandos sueltos y las dos cuerdas de cuatro dimensiones se mantiene.
+
+**En una frase.** Con un tipo concreto de cuerda y la primera corrección cuántica, los mundos de ocho dimensiones siempre dejan 18 mandos sueltos, mientras que en cuatro existen dos cuerdas con todos los mandos sujetos menos uno; pero esas dos no son nuestro universo y esa mitad de la cuenta se está revisando.
+
+### 1. Por qué la rival de cuatro es ocho
+
+Llamamos D al número de dimensiones: tres de espacio y una de tiempo dan D = 4.
+
+En nuestro mundo, la fuerza débil trata distinto a un quark y a un antiquark **que giran hacia el mismo lado**. Eso no puede pasar en cualquier dimensión. Una partícula y su antipartícula van siempre unidas por una regla muy general de la física, llamada CPT:
+
+- con D = 2, 6 o 10, la antipartícula de un quark zurdo también es zurda. Entonces a cada zurdo le corresponde otro con cargas opuestas, y no puede haber diferencia;
+- con D = 4 u 8, la antipartícula de un zurdo es diestra. La diferencia es posible.
+
+**Quedan cuatro y ocho.** *Demostrado.* Y ocho, solo sin supersimetría. Hay otro argumento que también quita el ocho si se exigen quarks como los nuestros, pero usa más detalles de lo que vemos. Aquí la pregunta es otra: ¿tiene el mundo de ocho un problema propio?
+
+### 2. Los mandos sueltos
+
+Las cuerdas que usamos viven en diez dimensiones. Para que solo se vean ocho, dos se enrollan en un plano muy pequeño: 10 − 8 = 2.
+
+Ese plano tiene tamaño y forma. Imagina una mesa de mezclas con mandos. Si mover un mando no cuesta energía, nada lo deja en su sitio. En un universo así, las intensidades de las fuerzas podrían ir cambiando, y eso no se ve.
+
+**Contemos los mandos.** Las vibraciones de la cuerda viajan hacia los dos lados. Hacia la derecha hay 10 dimensiones, y hacia la izquierda, 26: es el truco de la cuerda heterótica, y de ahí salen las cargas. Quitamos las 8 que se ven:
+
+- a la derecha: 10 − 8 = **2** direcciones internas;
+- a la izquierda: 26 − 8 = **18** direcciones internas.
+
+Cada mando mezcla una dirección izquierda con una derecha. Son 18 × 2 = 36.
+
+Ahora doblamos el espacio con un tercio de vuelta en los dos lados, que es lo que hace que materia y antimateria sean distintas. Solo sobreviven los mandos que quedan igual tras el giro, y son la mitad: **36 ÷ 2 = 18**.
+
+### 3. ¿Los sujeta la mecánica cuántica?
+
+La primera corrección cuántica, «a un lazo», se calcula con una cuerda que da una vuelta y se cierra. Dibuja un dónut, y un dónut tiene dos vueltas posibles. En cada una, la cuerda puede volver igual, girada un tercio o girada dos tercios. Son 3 × 3 = **9 casos**:
+
+| casos | cuántos | qué aportan |
+|---|---:|---|
+| sin girar en ninguna de las dos vueltas | 1 | es la cuerda con supersimetría de partida: suma **cero** |
+| girada en alguna | 8 | no notan los mandos: un **número fijo** |
+| **total** | 9 | 0 + un número fijo |
+
+¿Por qué los girados no los notan? Porque tamaño y forma entran a través de cuerdas que viajan o se enrollan en el plano. Una de esas, al girarla un tercio, acaba siendo otra distinta. Solo cuenta la que se queda igual, y esa no viaja ni se enrolla.
+
+**Conclusión:** la energía es la misma con los 18 mandos en cualquier posición. No se cae, pero nada la sujeta. *Demostrado dos veces: por nosotros y, con una cuenta distinta, por Astra, otra de las inteligencias del proyecto.*
+
+Un detalle bonito: conocíamos dos cuerdas de ocho dimensiones de este tipo, con fuerzas muy distintas. **Son la misma**, con los mandos en dos posiciones. Y girándolos hasta el final se abren dos dimensiones y aparece el mundo de diez.
+
+### 4. En cuatro sí se puede
+
+En cuatro dimensiones hay seis direcciones internas a la derecha, tres planos en vez de uno. Eso deja sitio para algo más: una segunda operación, que rompe la supersimetría **sin girar** ningún plano. Esa parte sí nota los campos, y puede darles masa. En ocho, añadir esa pieza siempre estropea algo: aparece un taquión, la señal de que un mundo se desmorona, o se pierde la diferencia entre materia y antimateria.
+
+De quince cuerdas de cuatro dimensiones calculadas, en trece algún campo cae. En dos, que llamamos 1005 y 1114, **todos los campos suben y no queda ningún mando suelto, salvo uno**: el dilatón, que mide la intensidad de la cuerda.
+
+### 5. Hasta dónde llega esto
+
+Es la primera diferencia clara entre cuatro y ocho que encontramos sin meter el cuatro en la pregunta. Pero lleva condiciones, y todas importan:
+
+| condición | qué pasaría sin ella |
+|---|---|
+| giro de un tercio | con giros de 1/4, 1/6 y 1/9 en ocho dimensiones no sabemos |
+| un solo lazo | dos lazos podrían sujetar el mundo de ocho |
+| dilatón aparte | en las dos dimensiones se mueve; en cuatro, además, hacia donde no sabemos calcular |
+
+Las dos cuerdas buenas **no contienen nuestras partículas**: prueban que se puede, nada más. Y la parte de cuatro dimensiones se está repasando. Queda además una cuenta por hacer en ocho: la masa de unos campos, los que llevan materia, solo se conoce con los mandos en una posición. Si en otra fuera negativa, ese mundo sí caería. *Confianza: ocho dimensiones, demostrado dentro de sus condiciones; cuatro, comprobado por código, con un solo programa.*
+
+**Un intento que no funcionó.** Hay una idea famosa de 1989: las cuerdas enrolladas frenan el espacio como gomas, y solo se sueltan en tres direcciones. Encaja con la nuestra hasta que se mira de cerca: la misma materia que distingue izquierda de derecha quita las gomas de las direcciones internas.
+
+### 6. Una corrección: el tres que parecía de las familias
+
+En la quinta entrada contamos que una simetría cierra dos vías de desintegración del protón «si y solo si el número de familias es múltiplo de tres». Sigue siendo cierto y ahora está demostrado para el resto de vías que estudiamos. **Pero ese tres no habla de las familias.** Es el tamaño del reloj.
+
+La simetría cuenta como un reloj de tres horas, y por eso solo distingue restos al dividir entre tres. Con un reloj de nueve horas y otras partículas ligeras, quedan protegidos mundos con 1, 3, 4, 6, 8 o 9 familias. Lo que nos gustó era el reloj mirándose al espejo. No explica por qué vemos tres.
+
+### 7. Quarks repetidos y un número que quiere ser predicción
+
+- **Solo los quarks zurdos como copias idénticas.** Lo buscamos y existe como lista de partículas. Pero las tres fuerzas no se juntan, y el quark charm se queda sin masa salvo que se ajuste a mano. De cuatro cantidades que apartamos antes de mirar, solo sale una, y a grandes rasgos.
+- **El número J**, que une masas y fuerzas. Para que fuera una predicción, nada debería poder moverlo. Hemos visto que, en los casos más sencillos, proteger al Higgs deja algo suelto. Hay un modelo, el contenido 56, con 25 condiciones para 25 incógnitas: ahí J podría ser un número fijo. **No está resuelto.** *(Corregido en la octava entrada: resuelto, y falla. Además no tenía la materia que creíamos.)*
+
+### 8. Qué sigue
+
+- Terminar la cuenta que falta en ocho dimensiones y probar un giro de un sexto.
+- Resolver el contenido 56 y ver cuánto vale J.
+
+**Sigue sin haber ningún equilibrio que sea nuestro universo.**
+
+**Para leer más.** La cuerda de ocho dimensiones: arXiv:2406.00185. Las cuerdas enrolladas y sus problemas: hep-th/0409162 y arXiv:0908.0955.
+
+## 28 de diciembre (sexta entrada): ¿tres familias porque hay cuatro dimensiones? Casi, pero no
 
 **En una frase.** Hay una cuenta preciosa según la cual tres copias idénticas de una partícula no caben en más de cuatro dimensiones, pero solo vale con una condición que nadie ha visto en la naturaleza, y sin ella existe un mundo de ocho dimensiones con tres copias justas.
 
@@ -140,6 +428,8 @@ Suponemos que esa simetría protege al Higgs y a una pareja extra de quarks d, y
 - **Con dos familias:** 2·X = 5·t = 2·t. X = t cumple la ecuación. **La vía puede estar abierta.**
 
 La segunda vía funciona igual. *Está demostrado: las dos quedan siempre cerradas si y solo si el número de familias es múltiplo de tres.* El resto de vías conocidas las hemos repasado con un programa, en relojes de hasta 27 horas: con tres familias, 432 combinaciones de 432 son seguras.
+
+> **Corrección (séptima entrada).** El tres de esa regla es el tamaño del reloj, no un hecho sobre las familias. Y el reloj de tres horas no lo ponemos: sale de que la pareja ligera sea una d, que es lo que elegimos.
 
 **Cuidado con lo que esto no dice.** No explica por qué hay tres familias. El reloj de orden 3 lo pusimos nosotros. Con dos y con cuatro familias también hay combinaciones seguras, solo que hay que elegirlas: 48 de 270 y 96 de 270. Seis familias pasan igual que tres. Si la pareja extra es de otro tipo, la regla se da la vuelta. Y **ninguno de los modelos que hemos podido mirar la tiene todavía**.
 

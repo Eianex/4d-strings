@@ -1,0 +1,225 @@
+{
+"note": "Order 9 in the 205 stored A2^3 contents with ANY number of pairs from K (task relations-7).\n\nClass t of W of order 3, one class per kind of matter, three families, B = class of QQQL: 3 B = (k + l + 1) t (k, l of R8442).  If k + l is not 2 mod 3, B has order 9 and reduces mod 3 to an ordinary baryon triality (z = 1 or 2 of relations3_order9.pattern).\nEvery pair, from W or from K, has class sum 0 mod 3, so step 1 is exact for any number of pairs from K:\n  1. characters mod 3 with z != 0: three net families of one class per kind, nothing else net; D = 0 by charges on the neutral fields of class 0;\n  2. all lifts mod 9 with class of W = 3 where every pair can be massive from W or from K without limit, Yukawas and LLHuHu in W, mu neutral or in W;\n  3. D = 0 again on the neutral fields of class 0 mod 9 (linear programme), with every charge broken or with charges left.\nNot covered: B divisible by 3 in the group of classes (a character with values in Z27).\nRun: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE CACHE.jsonl OUT.jsonl [KEY,KEY]     then     python FILE table OUT.jsonl DATA.json   (data/relations7_order9.json)\n",
+"contents": 205,
+"with an ordinary triality mod 3": [
+"15",
+"20",
+"26",
+"27",
+"37",
+"40",
+"47",
+"50",
+"51",
+"55",
+"65",
+"847A0ABC2637",
+"2AD64AE1B09D",
+"ADE85C047396",
+"B8CDD4279DA2",
+"36ABA3070535",
+"3C5A46A9C65D",
+"6ABF5A0269D8",
+"9096D4D703C8",
+"C14C91A0588D",
+"B47E8F2CB63C",
+"CAE4CEBD2AE1",
+"DC325ED092F7",
+"895B777C7EE3",
+"A5593F224003",
+"084AC6AD0DAC",
+"6374FA772407",
+"F290380298E1",
+"774B35277CC6",
+"1968DD53FF16",
+"8B472DC2E2D0",
+"E9E855C128C8",
+"3F54F075AE7B",
+"5FFD60EB0115"
+],
+"rows (mu, k mod 3, l mod 3, D, characters)": [
+[
+"mu K",
+1,
+0,
+"charges left",
+18
+],
+[
+"mu K",
+1,
+0,
+"none",
+33486
+],
+[
+"mu K",
+1,
+2,
+"charges left",
+96
+],
+[
+"mu K",
+1,
+2,
+"none",
+25455
+],
+[
+"mu W",
+0,
+0,
+"charges left",
+198
+],
+[
+"mu W",
+0,
+0,
+"none",
+40020
+],
+[
+"mu W",
+0,
+1,
+"charges left",
+108
+],
+[
+"mu W",
+0,
+1,
+"none",
+34791
+]
+],
+"with D = 0 by charges": [
+{
+"key": "55",
+"from K": {
+"(0, 0, 2, 0)": 1,
+"L": 7,
+"Q": 1,
+"d": 1,
+"e": 2,
+"u": 1
+},
+"k, l": [
+-8,
+8
+],
+"mu": "mu K",
+"D": "charges left",
+"characters": 36
+},
+{
+"key": "55",
+"from K": {
+"(0, 0, 2, 0)": 1,
+"L": 7,
+"Q": 2,
+"e": 3,
+"u": 1
+},
+"k, l": [
+-9,
+10
+],
+"mu": "mu W",
+"D": "charges left",
+"characters": 36
+},
+{
+"key": "847A0ABC2637",
+"from K": {
+"L": 1,
+"d": 2
+},
+"k, l": [
+1,
+-1
+],
+"mu": "mu K",
+"D": "charges left",
+"characters": 6
+},
+{
+"key": "36ABA3070535",
+"from K": {
+"L": 2,
+"Q": 1,
+"d": 3,
+"e": 2
+},
+"k, l": [
+0,
+0
+],
+"mu": "mu W",
+"D": "charges left",
+"characters": 54
+},
+{
+"key": "36ABA3070535",
+"from K": {
+"L": 3,
+"Q": 1,
+"d": 2,
+"e": 5
+},
+"k, l": [
+-5,
+2
+],
+"mu": "mu K",
+"D": "charges left",
+"characters": 54
+},
+{
+"key": "C14C91A0588D",
+"from K": {
+"L": 2,
+"d": 1,
+"e": 2
+},
+"k, l": [
+-3,
+1
+],
+"mu": "mu W",
+"D": "charges left",
+"characters": 72
+},
+{
+"key": "C14C91A0588D",
+"from K": {
+"d": 3,
+"e": 2
+},
+"k, l": [
+1,
+-3
+],
+"mu": "mu K",
+"D": "charges left",
+"characters": 18
+},
+{
+"key": "1968DD53FF16",
+"from K": {
+"d": 5,
+"e": 2,
+"u": 1
+},
+"k, l": [
+3,
+-6
+],
+"mu": "mu W",
+"D": "charges left",
+"characters": 144
+}
+]
+}

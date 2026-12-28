@@ -119,7 +119,7 @@ def solve(sp, n, t, order="QTLE", cap=6000):
                 opt = [(b, a, s * a0) for a, b, x in mov for s in ((1, -1) if k in "LE" else (1,)) if s * x * x0 < 0]
             else:
                 a1, b1, x1 = mov[0]
-                for a, b, x in mov[1:]:
+                for a, b, _ in mov[1:]:
                     for s in (1, -1) if k in "LE" else (1,):
                         opt.append((b1 - s * b, a1 - s * a, 0.))
                 for t in {*fixed, *goal}:

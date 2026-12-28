@@ -54,7 +54,6 @@ class M6:
         L, V = self.L, self.label
         s = states(L, V, ("gauge", "tachyon"))
         out = {"roots": s["gauge"], "tachyons": s["tachyon"]}
-        x = vec(L, V)
         for name, f in (("fe", True), ("sc", False)):
             A, P, R = [], [], []
             for (k, a, ff), rows in right_full().items():

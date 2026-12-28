@@ -13,9 +13,8 @@ import time
 from collections import Counter
 
 import numpy as np
-from nosusy_e6_engine import Left, combine, comp, right_table, vec
+from nosusy_e6_engine import Left, comp, states, vec
 from nosusy_e6_integer import massless_classes
-from nosusy_e6_engine import states
 
 
 def quotient(L, V):
@@ -66,7 +65,7 @@ if __name__ == "__main__":
     for i, v in enumerate(todo):
         s = states(L, v, ("fermion", "scalar", "tachyon"))
         a = allowed(L, v, s)
-        c[len(a), bool(s["tachyon"])] += 1
+        inside = all(g in L.words and min(t % 1, 1 - t % 1) < 1e-6 for g, _, t in a)     # w forced into L_00
+        c[len(a), bool(s["tachyon"]), inside] += 1
         if i % 2000 == 0 or i == len(todo) - 1:
-            print(i, round(time.time() - t0), "s  {(number of classes of w left, tachyons): strings}", dict(c), flush=True)
-    assert combine and right_table
+            print(i, round(time.time() - t0), "s  {(number of classes of w left, tachyons, w forced into L_00): strings}", dict(c), flush=True)

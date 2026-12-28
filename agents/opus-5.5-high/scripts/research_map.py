@@ -948,7 +948,7 @@ LABELS = {"551D40AD725A": "M1", "0D0A9B9832EE": "M2", "B565D9970A05": "M3", "C14
 
 def relabel(nodes, links):
     """Short names (M1 to M7, M11, M12, M14 to M16, M18, M19) instead of the codes; each model keeps its code in its own card.
-    M17 is written by hand: its code is the beginning of that of M9."""
+    M17 is written by hand: its code is the beginning of that of M9. M20 (A5^4 D4 b 14) and M21 (A5^4 D4 a 16) have no code."""
     own = {f"x{key[:6]}": key for key in LABELS}
 
     def clean(text):

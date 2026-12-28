@@ -278,8 +278,8 @@ El Modelo Estándar es una fuerza aparte. Partículas de más: 4 e, 2 L, 3 d, 2 
 Abierto: fuerza aparte, pocos pares, fuerzas que podrían encajar y paridad de materia. Un segundo programa confirma su espectro.
 Partículas de más: 2 e, 2 L, 3 d, 2 Q, tres tripletes débiles y un sextete de color. Falta el equilibrio y la prueba del protón.
 
-@x0EF54B|w290|model|O|C|Modelos 0EF54B y F73D17|13 pares extra cada uno; 2 masas elegidas|25–27 dic|agents/opus-5.5-high/reports/controlled-sets.md; agents/opus-5.5-high/reports/local-wide2-filters.md; R7310; R7313; agents/opus-5.5-high/reports/local-allorders-scan.md; R7484; R7485; R7720-R7722; agents/opus-5.5-high/reports/local-wide2-chosen.md; R7726-R7729; R7734-R7736
-Sin decidir: pasan las cotas con la paridad de materia sola, y la prueba a todo orden no termina en ninguno de los dos.
+@x0EF54B|w290|model|O|C|Modelos 0EF54B y F73D17|13 pares extra cada uno; 2 masas elegidas|25–27 dic|agents/opus-5.5-high/reports/controlled-sets.md; agents/opus-5.5-high/reports/local-wide2-filters.md; R7310; R7313; agents/opus-5.5-high/reports/local-allorders-scan.md; R7484; R7485; R7720-R7722; agents/opus-5.5-high/reports/local-wide2-chosen.md; R7726-R7729; R7734-R7736; agents/opus-5.5-high/reports/relations-9.md; R9327
+Sin decidir los modelos; descartado el equilibrio de F73D17 guardado para fijar J, con dos electrones de más sin masa. Pasan las cotas con la paridad de materia sola, y la prueba a todo orden no termina en ninguno de los dos.
 Nada impide que todo encaje en las 18 variantes miradas del primero y en 18 de las 27 del segundo. El conjunto más prometedor de F73D17, de 30 campos, no es un equilibrio: a grado 8 el equilibrio de cargas empuja campos a cero, a grado 9 hay 15 condiciones para 14 incógnitas y a grado 10 sobran siete. El mejor de 0EF54B, de 31 campos, tiene un término de nueve campos encendido entero. Los árboles de la prueba son mucho mayores que los de E62FC0 y se cortaron sin acabar: sin decidir no es imposible. Un programa. Con ecuaciones sorteadas hasta grado 8 los dos tienen equilibrios de verdad (26 dic): el mejor de 0EF54B reproduce 10 de 13 con 12 números elegidos y el de F73D17, 6 o 7 con 8. Rehecho 0EF54B con los números verdaderos hasta cinco campos: 9 o 10 con 13 elegidos; F73D17 sigue sin repetir. Visto el 27 de diciembre: en 0EF54B una pareja de tripletes débiles se queda sin masa con términos de hasta cuatro campos encendidos por masa.
 
 @xF49693|w290|model|O|C|Modelo F49693|17 pares extra; 6 de 40 variantes|25 dic|agents/opus-5.5-high/reports/local-wide2-filters.md; R7313-R7315; agents/opus-5.5-high/reports/hidden-condense.md; R7260; R7263
@@ -630,8 +630,8 @@ Todo descansa en dos productos de nueve y once campos que no están calculados. 
 Resultado: si en un orden de los campos no queda ningún término permitido, el número es cero en todos, sin calcular ninguna integral.
 Vale con dos campos de punto fijo como mucho, y que la prueba no diga cero no garantiza que no lo sea. Hay que pasarla por las ecuaciones y por las masas antes de buscar un equilibrio.
 
-@numeroj|relacion|condition|V|M|Masas, Higgs y fuerzas con supercompañeras: el número J|α₃ entre 0,119 y 0,129 si J = 1; medido, 0,118|28 dic|agents/opus-5.5-high/reports/relations-6.md; R9020-R9023; R9026; R9027; R9029; R9032
-Vivo, como relación: las cargas atan esas masas a las fuerzas exactamente. Solo da un número si el equilibrio fija J, y el único candidato que lo fijaba ha caído.
+@numeroj|relacion|condition|V|M|Masas, Higgs y fuerzas con supercompañeras: el número J|α₃ entre 0,119 y 0,129 si J = 1; medido, 0,118|28 dic|agents/opus-5.5-high/reports/relations-6.md; R9020-R9023; R9026; R9027; R9029; R9032; agents/opus-5.5-high/reports/relations-9.md; R9320-R9324; R9330
+Vivo, como relación: las cargas atan esas masas a las fuerzas exactamente. Solo da un número si el equilibrio fija J; ya se sabe qué condición hace falta y ningún modelo la cumple entera.
 Que J valga 1 es una suposición; con ella la intensidad del color casi acierta, pero sabíamos que saldría cerca y hay un contraejemplo con J libre. Hace falta un modelo con una sola combinación neutra de campos. Supone cargas U(1) exactas, un axión que actúa igual en las tres fuerzas y supersimetría. La idea central es de Nir (1995).
 
 @tresproton|numeroj|condition|S|D|El protón se protege solo si 3 divide a las familias|441 casos sin fallo; ninguno de 205 contenidos lo cumple con todo roto|28 dic|agents/opus-5.5-high/reports/relations-6.md; R9024; R9025; R9031; agents/opus-5.5-high/reports/relations-7.md; R9120-R9126
@@ -722,18 +722,26 @@ Dos fuerzas ocultas no pueden fijarla, porque todas las disponibles bajan igual.
 Abierta: una SU(5) oculta cumple la regla sin nada ligero, pero falta un modelo que la tenga junto con la protección del protón y una sola pareja Q ligera.
 La tienen 5795984B7C04 y 864CF24FB595. El primero solo deja ligeros un quark up y uno down de más, y el segundo un leptón doble y un electrón; en los dos queda abierta alguna vía del protón. Se decide con números enteros. Aun así, fijar la escala pediría otra fuerza oculta o masas que debiliten esta.
 
-@orden9|tresproton|class|A|C|Una pareja d ligera en los modelos A₂³|205 de 205 contenidos, con cualquier número de parejas|28 dic|agents/opus-5.5-high/reports/relations-7.md; R9125; R9126
+@orden9|tresproton|class|A|C|Una pareja d ligera en los modelos A₂³|205 de 205 contenidos, con cualquier número de parejas|28 dic|agents/opus-5.5-high/reports/relations-7.md; R9125; R9126; agents/opus-5.5-high/reports/relations-9.md; R9327
 Apartada: las reglas no la prohíben, pero en ningún contenido se equilibran las cargas con todas las fuerzas de más rotas.
-Cuatro contenidos la admiten si sobra alguna fuerza: 847A0ABC2637, M4, el 55 y 36ABA3070535. A los tres primeros les faltan masas y el cuarto tiene muchas más condiciones que incógnitas.
+Cuatro contenidos la admiten si sobra alguna fuerza: 847A0ABC2637, M4, el 55 y 36ABA3070535. A los cuatro les faltan masas; el cuarto tiene además muchas más condiciones que incógnitas. Corregido el 28 de diciembre: del cuarto habíamos dicho que las masas podían caber.
 
 @jfijo|numeroj|question|A|M|Predecir J con un equilibrio aislado|3445 de 3445 casos cumplen la regla; con parte del grupo oculto entero, 12 de 5201 no|28 dic|agents/opus-5.5-high/reports/relations-7.md; R9127-R9132; agents/opus-5.5-high/reports/relations-8.md; R9284-R9287
-Apartado: un punto aislado puede fijar J, pero no deja nada libre con lo que hacer pequeñas las correcciones, así que el número no se puede calcular.
-Una anomalía cuenta los campos sueltos módulo 3 y sale 1, nunca 0. Se escapa con más materia ligera o dejando entera parte del grupo oculto. El contenido 56 tomaba la segunda salida y ha caído. F73D172E8E3C y 0F40EF42D72E la toman también, pero se midieron con el mismo criterio equivocado y no están revisados. Un punto así solo serviría si los números de la cuerda fueran por casualidad muy distintos entre sí. Los 12 casos que no cuadran parecen ruido numérico, pero no se han repetido.
+Apartado en su forma corriente: un punto aislado puede fijar J, pero no deja nada libre con lo que hacer pequeñas las correcciones. La salida es la ficha vecina.
+Una anomalía cuenta los campos sueltos módulo 3 y sale 1, nunca 0. Se escapa con más materia ligera o dejando entera parte del grupo oculto. El contenido 56 tomaba la segunda salida y ha caído. F73D172E8E3C y 0F40EF42D72E la toman también, pero, revisados el 28 de diciembre, sus equilibrios caen: tienen partículas de más sin masa. Un punto así solo serviría si los números de la cuerda fueran por casualidad muy distintos entre sí. Los 12 casos que no cuadran parecen ruido numérico, pero no se han repetido.
 
 @c56j|n56|vacuum|X|C|Contenido 56 con un U(1) entero|29 de 30 intentos aislados; ρ entre 0,94 y 1,36|28 dic|agents/opus-5.5-high/reports/relations-8.md; R9280-R9284; R9289; agents/opus-5.5-high/reports/relations-7.md; R9133; R9134
 Descartado como Modelo Estándar: dos parejas de quarks d y dos de dobletes no pueden tener masa, y el Higgs no encaja. Tampoco predice la fuerza fuerte.
 Corregido el 28 de diciembre: lo dimos como candidato porque mirábamos la clase y la carga por separado. Las tres condiciones escritas antes de resolverlo fallan: cada término nuevo pesa tanto como el anterior, y lo que no está calculado mueve el logaritmo de J en 20, que son 0,04 en α₃. La cuenta de 25 condiciones para 25 incógnitas sí era correcta.
 
-@jplano|numeroj|question|O|N|Una dirección que ordene la serie sin mover J|cuenta corta sobre exponentes guardados|28 dic|agents/opus-5.5-high/reports/relations-8.md; R9285
-Abierto, en marcha: sería la salida al dilema entre fijar J y poder calcularlo.
-En M15 la serie se ordenó moviéndose por direcciones libres, y esas direcciones sueltan J. Que tenga que pasar siempre no está demostrado.
+@jplano|numeroj|question|O|M|Un punto aislado sin combinaciones neutras: J fijo y calculable|61 contenidos; tres cumplen la mitad|28 dic|agents/opus-5.5-high/reports/relations-8.md; R9285; agents/opus-5.5-high/reports/relations-9.md; R9320-R9326; R9328; R9329; R9331
+Abierto: es la condición exacta para predecir la fuerza fuerte. Tres modelos tienen el punto con todas las masas pesadas, pero no está aislado.
+Antes lo planteábamos como una dirección que ordenara la serie sin mover J. En un punto donde ninguna combinación neutra de campos está encendida, la serie tiene un número finito de términos. Si además no queda nada libre, J es un número. La búsqueda es corta y a base de cargas: no encontrarlo no prueba que no exista. En M15 y M18 no ha salido. A los contenidos 2 y 72 les falta masa para una sola pareja, y ya estaban descartados por las fuerzas.
+
+@jtres|jplano|model|O|C|Los tres modelos más cercanos: 1968DD53FF16, 895B777C7EE3 y M5|2, 5 y 7 direcciones libres|28 dic|agents/opus-5.5-high/reports/relations-9.md; R9325; R9331
+Abiertos: por cargas tienen equilibrio y masa para todo lo pesado, pero les quedan direcciones libres y J puede moverse por ellas.
+La cuenta supone que los números de la cuerda son independientes entre sí, y se está revisando. No se ha resuelto el equilibrio con números, ni mirado masas de quarks, protón o fuerzas. No se da ningún valor de la fuerza fuerte.
+
+@jcaidos|jfijo|vacuum|X|C|Cuatro equilibrios guardados que caen al contar clase y carga juntas|F73D172E8E3C, 0F40EF42D72E, 3F54F075AE7B y 36ABA3070535|28 dic|agents/opus-5.5-high/reports/relations-9.md; R9327; agents/opus-5.5-high/reports/relations-7.md; R9126
+Descartados: en los cuatro hay partículas de más que no pueden tener masa.
+Caen esos equilibrios, no los modelos enteros. Es el mismo error de cuenta que tumbó el contenido 56. De los revisados solo pasa FC476E787E1E, que tiene las fuerzas lejos.

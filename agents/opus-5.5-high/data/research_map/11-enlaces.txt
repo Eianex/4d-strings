@@ -323,3 +323,12 @@
 ~q2mas1|nfamilias|otra vía que no da tres
 ~q6hip|wmenos|usa su media vuelta de los tres planos
 ~o6407|o6nueve|de las cuerdas Z₃ × Z₃ que seguían vivas
+~g3conf|g3e6|la misma lista con otra regla para las cargas
+~g3siete|g3lab|la misma prueba: allí no cae nada
+~g3tipos|g3lab|la misma razón por la que aguantan
+~m21|hga|mismo fallo: top y charm iguales
+~a5origen|g3lab|el mismo giro, otra red
+~a5c36|q6hip|la media vuelta que pedía el teorema
+~d8mediamas|d4fija|puede tumbar la selección
+~jtres|xE62FC0|es uno de los tres
+~jcaidos|c56j|el mismo error de cuenta

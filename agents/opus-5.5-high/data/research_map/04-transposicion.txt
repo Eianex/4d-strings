@@ -23,16 +23,32 @@ Primeros modelos con tres familias, sin supersimetría y sin taquiones en un pun
 Se añade una operación que cambia el signo de los fermiones según su carga. En el punto más simétrico hay una razón exacta por la que toda deformación crea un taquión. En otras zonas no los hay, pero la energía empuja hacia el borde. Los modelos con nombre están debajo. El censo completo de las órbitas 0, 2, 3, 4 y 6 no se terminó.
 
 @giro3|nosusyT|class|O|M|Un tercio de vuelta en los tres planos, solo en un lado|dos listas completas, 3117 y 29 130 cuerdas; 16 con masas a un lazo|28 dic|agents/opus-5.5-high/reports/nosusy-cubic.md; R9064-R9067; R9070; R9071; agents/opus-5.5-high/reports/nosusy-z3.md; R9080-R9091; agents/opus-5.5-high/reports/nosusy-e6.md; R9200-R9213
-Abierto: a un lazo algunas de estas cuerdas tienen todos sus escalares hacia arriba, pero ninguna sujeta el dilatón, y las que contienen el Modelo Estándar no dan a la vez masas y fuerzas.
+Abierto: a un lazo algunas de estas cuerdas tienen todos sus escalares hacia arriba, pero ninguna sujeta el dilatón, y las siete que contienen el Modelo Estándar con masas y fuerzas posibles se caen.
 En los sectores que crea ese giro, el lado derecho basta para prohibir taquiones y acoplos de tres campos. De cuatro dimensiones en adelante es el único giro que lo consigue, si se impone que la supersimetría se rompa con el signo de los fermiones. No elige cuatro dimensiones: en dos hay más casos. De 15 cuerdas con masas calculadas, 13 tienen algún escalar que cae. Nada protege a un Higgs ligero. Solo se han mirado dos lados izquierdos de unos treinta.
 
-@g3e6|giro3|class|X|C|El tercio de vuelta con el lado izquierdo N(E₆⁴)|29 130 cuerdas; 3343 con el Modelo Estándar en el punto; 211 con masas; 0 con fuerzas|28 dic|agents/opus-5.5-high/reports/nosusy-e6.md; R9200; R9205; R9207-R9210; R9212; R9213
+@g3e6|giro3|class|X|C|El tercio de vuelta con el lado izquierdo N(E₆⁴)|29 130 cuerdas; 3343 con el Modelo Estándar en el punto; 211 con masas; 0 con fuerzas|28 dic|agents/opus-5.5-high/reports/nosusy-e6.md; R9200; R9205; R9207-R9210; R9212; R9213; agents/opus-5.5-high/reports/nosusy-confine.md; R9350
 Descartado para el Modelo Estándar con cargas enteras: ninguna cuerda de la lista completa da a la vez masas para los quarks y fuerzas unidas.
-Contiene las tres fuerzas, tres familias exactas y cargas enteras sin encender nada. La mejor falla las fuerzas por 4,35, y en ella los 35 tipos de escalar caen a un lazo. Las tres familias están pedidas, no deducidas. No se ha mirado con partículas de carga fraccionaria emparejadas.
+Contiene las tres fuerzas, tres familias exactas y cargas enteras sin encender nada. La mejor falla las fuerzas por 4,35, y en ella los 35 tipos de escalar caen a un lazo. Las tres familias están pedidas, no deducidas. El cero viene de pedir carga entera a cada partícula sin masa: con cargas fraccionarias atadas pasan siete, en la ficha vecina.
 
-@g3e8|giro3|class|X|C|El tercio de vuelta con el lado izquierdo E₈ × E₈ × E₆|510 elecciones, dos programas de la misma línea|28 dic|agents/opus-5.5-high/reports/nosusy-z3.md; R9086; R9088; agents/opus-5.5-high/reports/nosusy-e6.md; R9211
+@g3conf|giro3|class|R|C|Lo mismo con cargas fraccionarias atadas por una fuerza oculta|11 137 cuerdas; 5503 con tres familias; 263 sin materia protegida de más; 7 con fuerzas|28 dic|agents/opus-5.5-high/reports/nosusy-confine.md; R9340-R9347; R9350; agents/opus-5.5-high/reports/nosusy-fall.md; R9462-R9464
+En reserva: el contenido cabe, pero las siete cuerdas que pasan los filtros se caen. Quedan dos maneras de romper la supersimetría sin esa caída.
+Una partícula de carga 1/2 vale si una fuerza oculta la ata siempre, como el color a los quarks. Que esa fuerza ate de verdad se supone. El último filtro se añadió después de correr; solo quita cuerdas.
+
+@g3siete|g3conf|vacuum|X|C|Las siete cuerdas que pasan los filtros|k_Y = 2, 13/6, 3, 11/3 y 14/3; 12 bajadas de 12 acaban en taquión|28 dic|agents/opus-5.5-high/reports/nosusy-confine.md; R9346-R9349; agents/opus-5.5-high/reports/nosusy-fall.md; R9460; R9461; R9465-R9467; R9470
+Descartadas como mundos: las siete tienen una dirección plana a primer orden por la que la energía cuántica baja.
+En seis la pendiente es exacta y la bajada acaba en un taquión; la séptima rompe el color. Que doce bajadas acaben igual no demuestra que no haya un mínimo en otro sitio. Las fuerzas se juntan eligiendo de 20 a 65 masas contra dos condiciones, así que no es un acierto. En cuatro la bajada no toca las familias ni las fuerzas: falla el equilibrio, no el contenido.
+
+@g3cincotres|g3conf|class|X|C|Cuerdas de esta clase con la hipercarga habitual, 5/3|52 con tres familias; 2 llegan hasta las fuerzas|28 dic|agents/opus-5.5-high/reports/nosusy-confine.md; R9341; R9343; R9348
+Descartadas por las fuerzas: las dos que llegan fallan por 6,6 en 1/α.
+Traen tres neutrinos derechos sin pedirlos. Una fuerza que nadie rompe deja ligeras partículas de más, y son las que estropean la cuenta.
+
+@g3tipos|g3conf|condition|O|M|Qué ruptura de la supersimetría no hace caer|nueve tipos sin taquión; dos sin pendiente negativa|28 dic|agents/opus-5.5-high/reports/nosusy-fall.md; R9468; R9469
+Abierto: de nueve maneras de romperla, solo dos se libran de la caída más sencilla, y ninguna de las siete cuerdas las usaba.
+La pendiente depende de la ruptura y no de las partículas, así que se puede exigir antes de buscar el contenido. Es una condición necesaria: faltan las direcciones de los campos girados. Se está mirando si esas dos admiten el Modelo Estándar.
+
+@g3e8|giro3|class|X|C|El tercio de vuelta con el lado izquierdo E₈ × E₈ × E₆|510 elecciones, dos programas de la misma línea|28 dic|agents/opus-5.5-high/reports/nosusy-z3.md; R9086; R9088; agents/opus-5.5-high/reports/nosusy-e6.md; R9211; agents/opus-5.5-high/reports/nosusy-confine.md; R9344
 Descartado para el Modelo Estándar en el punto: ninguna hipercarga sencilla da tres familias exactas.
-En 435 de las 510 ya sobran antitripletes de color que no se pueden emparejar. Sus cuerdas con SU(5) siguen aparte.
+En 435 de las 510 ya sobran antitripletes de color que no se pueden emparejar. Con cargas fraccionarias atadas tampoco: 204 cuerdas, ninguna con tres familias. Sus cuerdas con SU(5) siguen aparte.
 
 @g3ky|giro3|condition|S|M|Con cargas enteras la hipercarga nunca pesa 5/3 en estas cuerdas|16 779 cuerdas; demostrado en 846 de 873 y 15 426 de 15 906, el resto enumerado|28 dic|agents/opus-5.5-high/reports/nosusy-e6.md; R9201-R9204
 Resultado: sale 3 o más, y por eso la fuerza de la hipercarga queda demasiado débil para unirse a las otras.

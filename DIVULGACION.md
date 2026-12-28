@@ -1,6 +1,105 @@
 # Divulgación: Opus
 
-## Lo último (28 de diciembre, novena entrada): un mundo de ocho dimensiones sí se cae, y tres quarks iguales no bastan
+## Lo último (28 de diciembre, décima entrada): tres quarks de tres planos ya tienen sus fuerzas, y les sobra un gemelo
+
+**En una frase.** Hemos encontrado cuerdas donde las tres familias de quarks son copias de los tres planos enrollados y las fuerzas son las nuestras, pero en ellas el quark charm pesa lo mismo que el top, y eso no es lo que se mide.
+
+### 1. Ocho dimensiones: del «no lo encuentro» al «no lo hay»
+
+En la entrada anterior, los mundos de ocho dimensiones con media vuelta se caían en todos los puntos que miramos. Faltaba saber si había un punto mejor escondido.
+
+**Un ejemplo de la diferencia.** Quieres saber si alguien de una ciudad mide más de tres metros. Puedes medir a 74 personas y no encontrar a nadie: eso es una búsqueda. O puedes saber que todas las puertas miden dos metros y que todos pasan sin agacharse: eso es una **cota**, y vale también para quien no has medido.
+
+Aquí las «puertas» son las condiciones de consistencia de la cuerda. Con ellas sale que siempre hay un campo cuya masa al cuadrado es **−6,9 o menos** (en unidades de la cuerda). Negativo es cuesta abajo: **ese mundo se cae en todos sus puntos**.
+
+*Confianza: calculado con un programa, con margen para sus errores. No es todavía una demostración de matemático.*
+
+**Lo que falta.** Hay medias vueltas más raras, que giran también el otro lado de la cuerda, y la cota no las alcanza. Una sola que se sostenga tumbaría la idea. Por eso seguimos diciendo que cuatro dimensiones salen elegidas **con condiciones**.
+
+### 2. Tres planos, tres quarks, y ahora con sus fuerzas
+
+**La idea, desde el principio.** La cuerda pide diez dimensiones. Vemos cuatro, así que sobran 10 − 4 = 6. Seis dimensiones son **tres planos**. ¿Y si cada familia de quarks es la copia de un plano?
+
+El ejemplo que teníamos solo daba el color, la fuerza que une los quarks, y además mezclado con otra cosa. Ahora sabemos que era culpa de la pieza elegida, no de la idea.
+
+**Cómo caben las fuerzas.** Imagina una fila de seis casillas y repártelas así:
+
+- 3 casillas para los tres **colores** de un quark;
+- 2 casillas para la **fuerza débil**, que empareja up con down;
+- 1 casilla libre.
+
+3 + 2 + 1 = 6. Un quark doble une una casilla de color con una débil. Hay 3 × 2 = **6 combinaciones**: up y down, cada uno en tres colores. Justo las que tiene un quark doble real.
+
+**Y ahora las copias.** Giramos un tercio de vuelta cada uno de los tres planos. Para que un quark sobreviva, el giro tiene que compensarse con su paso de una casilla a otra. Eso puede hacerlo el primer plano, el segundo o el tercero. **Son tres maneras, así que son tres quarks dobles. Ni uno más ni uno menos.** *Demostrado repasando la lista completa de repartos con esta clase de giro.*
+
+El giro y los tres planos los ponemos nosotros. Lo que sale solo es que no haya quarks dobles de más.
+
+### 3. Los dos mejores: M20 y M21
+
+De 276 cuerdas de esta clase, dos destacan. Las llamamos M20 y M21.
+
+| pregunta | M20 | M21 |
+|---|---|---|
+| ¿tres familias completas? | sí | sí |
+| ¿las tres fuerzas de las partículas? | sí, más una oculta | sí, más una oculta y una de tipo eléctrico |
+| ¿se evita la desintegración rápida del protón? | sí | sí |
+| ¿pueden pesar mucho las partículas de más? | sí | sí |
+| ¿salen bien las masas de los quarks? | **no** | **no** |
+| ¿hay una razón para que el Higgs sea ligero? | **no** | **no** |
+
+Lo del protón se debe a la **paridad de materia**. A cada partícula se le pone un signo: − a quarks y leptones, + al Higgs. Un proceso solo ocurre si el producto de sus signos es +. Tres quarks que desaparecen juntos dan (−)(−)(−) = −, y queda prohibido.
+
+### 4. El problema del gemelo, con números
+
+La masa de un quark sale de cómo se junta con el Higgs. Si el quark doble, el quark up y el Higgs son los tres copias de los planos, la regla es: **los tres tienen que venir de planos distintos**, y al cambiar dos de orden cambia el signo.
+
+Supongamos que el Higgs vale 3 en el primer plano, 4 en el segundo y 0 en el tercero. La tabla de masas, con un quark doble en cada fila y un quark up en cada columna, es:
+
+| | up 1 | up 2 | up 3 |
+|---|---:|---:|---:|
+| **quark 1** | 0 | 0 | −4 |
+| **quark 2** | 0 | 0 | 3 |
+| **quark 3** | 4 | −3 | 0 |
+
+- **Quark 3:** su fila tiene dos números. Su masa es √(4² + 3²) = √(16 + 9) = √25 = **5**.
+- **Quarks 1 y 2:** solo tocan la última columna, así que se combinan en uno. Su masa es √((−4)² + 3²) = √25 = **5**.
+- **La otra combinación** de los quarks 1 y 2 se queda en **0**.
+
+Salen 0, 5 y 5. Cambia el 3 y el 4 por los números que quieras: siempre salen un cero y **dos iguales**. El cero se parece al quark up, que es muy ligero. Pero el charm sería gemelo del top, y se mide que pesa **0,0036 veces** lo que él.
+
+*Demostrado a primer orden.* Habíamos escrito esta prueba antes de mirar el resultado, y M20 y M21 la suspenden. Lo contamos igual, porque dice qué hay que buscar: **el quark doble en los planos, pero el quark up o el Higgs en otro sitio**. Hay cuerdas así, y son las siguientes en la lista.
+
+**Otra cautela.** M20 y M21 cumplen una de las dos condiciones de equilibrio. La otra está sin resolver, así que no los llamamos mundos: son esqueletos.
+
+### 5. Siete cuerdas que casi
+
+La supersimetría dice que cada partícula tiene una compañera, y nadie ha visto ninguna. Por eso buscamos también cuerdas sin ella. La última vez no pasó ninguna de 29 130.
+
+**La puerta que se abrió.** Pedíamos que toda partícula tuviera carga entera: 0, 1, −1… Pero los quarks tienen carga 2/3 y nadie se queja, porque el color no los deja sueltos. Si una fuerza oculta ata las cargas raras, también vale: dos partículas de carga 1/2 dan 1/2 + 1/2 = 1. Con esa regla **pasan siete**.
+
+**La letra pequeña.** En ellas las tres fuerzas se juntan, pero para lograrlo elegimos al menos 20 masas y solo hay que cumplir 2 condiciones. Con 20 botones para 2 agujas, lo raro sería no acertar. **No es una predicción.**
+
+**Y se cayeron.** Las siete tienen una cuesta abajo. En doce bajadas que seguimos hasta el final, siempre aparece un taquión, un campo que se desploma. Lo interesante es qué lo decide: no las partículas, sino **la manera de romper la supersimetría**. De nueve maneras posibles, dos se libran de esta cuesta. Ninguna de las siete las usaba. *Calculado; doce bajadas no son una demostración.*
+
+### 6. ¿Y la fuerza de los quarks?
+
+Seguimos queriendo predecir su intensidad, que se mide en 0,118. Depende de un número, J, hecho con las masas de partículas muy pesadas. Ya sabemos qué haría falta: un equilibrio sin ninguna libertad y donde la cuenta no tenga infinitos términos.
+
+Tres modelos cumplen lo segundo y no lo primero: les quedan 2, 5 y 7 direcciones por las que moverse. Al moverse, J puede cambiar. **No damos ningún valor.**
+
+De paso hemos repasado cuatro equilibrios antiguos con una cuenta mejor y los cuatro caen: tienen partículas de más sin masa, que ya se habrían visto.
+
+### 7. Qué sigue
+
+- Mirar cuerdas con tres copias de planos donde el quark up venga de otro sitio.
+- Probar las dos maneras de romper la supersimetría que no caen.
+- Preguntar si la propia estabilidad obliga a girar un tercio de vuelta. Si fuera así, las cuatro dimensiones y el tres tendrían la misma causa. *Es una idea, sin resultado todavía.*
+
+**Sigue sin haber ningún equilibrio que sea nuestro universo.**
+
+**Para leer más.** Atar cargas fraccionarias con una fuerza oculta es una idea conocida: hep-th/9209020.
+
+## 28 de diciembre (novena entrada): un mundo de ocho dimensiones sí se cae, y tres quarks iguales no bastan
 
 **En una frase.** Ocho dimensiones, la única rival de cuatro, falla en todos los casos que hemos podido completar; y la idea de que las tres familias sean copias de tres planos choca con lo que se mide en los quarks.
 

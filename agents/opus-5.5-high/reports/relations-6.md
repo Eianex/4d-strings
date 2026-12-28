@@ -1,10 +1,10 @@
 # Una relación entre μ, masas y fuerzas: qué es exacto, qué hace falta añadir y qué la rompe
 
-Tarea `relations-6`, `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs propuestos R9020 a R9031; solo propuestas. Continúa [relations-5.md](relations-5.md), [relations-3.md](relations-3.md) y [relations.md](relations.md).
+Tarea `relations-6`, `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs propuestos R9020 a R9032; solo propuestas. Continúa [relations-5.md](relations-5.md), [relations-3.md](relations-3.md) y [relations.md](relations.md).
 
 | impuesto | deducido | contraejemplo que lo tumbaría, y si lo he buscado |
 |---|---|---|
-| un axión universal, supersimetría, masas desde W | un producto **J** de μ, las masas de d, leptones y parejas extra es neutro bajo todas las cargas, y las fuerzas medidas fijan su valor | un espectro con un solo axión que no cumpla la cuenta de cargas. *Buscado*: 300 juegos de cargas al azar, 38 elecciones con k_Y = 17/3 y las 6846 ya guardadas de M2. No hay |
+| cargas U(1) exactas, un axión universal, supersimetría, masas desde W | un producto **J** de μ, las masas de d, leptones y parejas extra es neutro bajo todas las cargas, y las fuerzas medidas fijan su valor | un espectro con un solo axión que no cumpla la cuenta de cargas. *Buscado*: 300 juegos de cargas al azar, 38 elecciones con k_Y = 17/3 y las 6846 ya guardadas de M2. No hay |
 | además **J ≈ 1**: una sola combinación de vevs, coeficientes de orden uno, k_Y = 5/3 | α₃(M_Z) = 0,119 a 0,129 ± 0,009 con compañeras de 1 a 3 TeV. Medido: 0,118 | un modelo consistente con J lejos de 1. **Buscado y hallado** (secciones 5 y 6). J ≈ 1 no es obligatorio |
 | μ y una pareja d ligeras por simetría, clase de W de orden 3, una clase por tipo de materia, LLH_uH_u permitido | con n familias, el protón queda protegido **sin elegir nada más** si y solo si 3 divide a n. El menor caso es n = 3 | una solución con n = 3 y un operador peligroso permitido. *Buscado*: 432 de 432 son seguras. **Pero** n = 2 y 4 también tienen algunas soluciones seguras |
 
@@ -13,6 +13,8 @@ Tarea `relations-6`, `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs pr
 **1. La identidad es exacta, pero no predice nada por sí sola.** Ata las cargas, y con ellas dice qué producto de masas entra en las fuerzas. El valor de ese producto, J, depende del vacío.
 
 **2. Si J ≈ 1, el modelo mínimo casi acierta α₃.** Es una sola relación entre las fuerzas, las masas de d y leptones, μ y la escala de las compañeras. Con las compañeras entre 1 y 3 TeV sale α₃ entre 0,119 y 0,129, con error 0,009. Explica también por qué las fuerzas parecen juntarse unas veinte veces por debajo de la escala de cuerda. Es una comprobación débil y no ciega.
+
+Vale para cargas U(1) exactas; con una Z_N sola, J queda libre en saltos (sección 1).
 
 **3. No es una relación inevitable.** En los vacíos guardados, sin mover ningún punto, ln J va de −16 a −1 en los seis ceros que nunca vieron las fuerzas, y siempre queda por debajo de lo pedido. Además, en M15 el mismo W da valores de J que difieren en hasta 26 unidades de logaritmo. Y hay un ejemplo explícito con todas las anomalías intactas y J libre.
 
@@ -63,6 +65,25 @@ con a = (5−3κ)/6, b = −(1+3κ)/6, m = 3(κ−1)/2, y todas las masas en uni
 | κ y niveles | los da cada espectro; no están fijados por la identidad |
 | una sola m_S | elección. Un factor e en el gluino mueve ln J en 2,7; en winos −0,7; en higgsinos 0,3; squarks y sleptones completos, 0 |
 
+**U(1) exacta o solo módulo N.** Son dos afirmaciones distintas y hay que separarlas. *Corrección recibida de la integración 36 mientras hacía esta tarea:* la prohibición de `relations-5` con un solo signo vale para U(1), no para Z_N.
+
+| | cargas U(1) exactas | solo una Z_N |
+|---|---|---|
+| qué dice la cuenta | igualdad entre números enteros o fracciones | igualdad módulo N |
+| qué es J | neutro bajo cada U(1) | neutro módulo N; φᴺ ya es neutro |
+| con un solo vev φ | J no puede llevar φ: **queda fijo**, salvo coeficientes | J = φ^(jN), con j un entero libre |
+| qué predice | un valor | una escalera de paso N·ln(1/φ). Con N = 9 y φ = 0,15 el paso es 17, bastante mayor que el error de 4,8 |
+| un solo signo sin compañeras | prohibido (−1 frente a 118) | permitido. La solución Z₈ guardada con 3Q + L + O tiene suma 24 frente a 0: j = 3 |
+
+**¿Cuál tiene un vacío de cuerdas?** Las dos a la vez, para preguntas distintas.
+
+* **Tamaños de las masas: la exacta.** Las cargas U(1) son simetrías gauge del espectro. Los vevs las rompen, pero cada término sigue siendo neutro si se cuentan los vevs que lleva. Por eso J es neutro bajo **todas** las U(1), también después. Con varios vevs eso no fija J: hay combinaciones neutras.
+* **Qué está prohibido abajo: la de módulo N.** Tras los vevs queda a lo sumo un grupo discreto, y de él salen μ ligero y el protón. La sección 4 entera es módulo N.
+* **La clase t de W es siempre discreta.** En los 205 contenidos guardados W es neutra bajo todas las U(1) y su clase está en un Z₃ de las reglas del orbifold. Una carga exacta no puede proteger μ por ese camino.
+* **Más allá de perturbaciones,** e^(−2πS) lleva carga del U(1) anómalo y deja de él solo una parte discreta. Su tamaño es e^(−2πx): menos de 10⁻¹⁰ con x ≥ 4. *Argumento físico.*
+
+Consecuencia: la sección 2 (J ≈ 1) necesita **U(1) exactas y una sola forma de encender vevs**. Una Z_N fundamental no basta.
+
 ## 2. Con compañeras y κ = 5/3
 
 **Declaración previa** (subida antes de calcular, commit 75c8a3cf): el observable reservado es α₃(M_Z); entradas α_em, sen²θ, masas de d, s, b, e, mu y tau, y M_s; barrido de m_S de 1 a 10 TeV con μ = m_S y x de 4 a 26; error de un factor 3 en cada una de siete masas y 0,4 en cada 1/α; pasa si 0,1180 cae dentro, y solo cuenta como predicción si el error es menor que el margen previo de 0,05 a 0,2. **No es ciega:** ya sabía que saldría cerca.
@@ -92,7 +113,7 @@ Error: 4,8 en ln J (2,9 por coeficientes y 3,8 por umbrales), unos 0,009 en α�
 
 Si una pareja toma su masa de K, sale de J pero cambia las fuerzas. El entero que manda es el k de R8442, k = n_Q + n_d + 4n₈ − n_L − n_e − n_W, sobre las parejas con masa de K. Que μ quede protegido por una clase t de orden 3 exige k ≡ 1 módulo 3 (R8442).
 
-* **Lo que añado:** las fuerzas, con J ≈ 1, piden k = 1,02 a 1,09 a 1 TeV, 1,09 a 1,17 a 3 TeV y 1,18 a 1,26 a 10 TeV, con error 0,15. **De los enteros permitidos, …, −2, 1, 4, …, solo queda k = 1.** Dos condiciones de origen distinto señalan el mismo entero. *Puede ser casualidad:* es otra forma de ver que μ desde W casi acierta.
+* **Lo que añado:** las fuerzas, con J ≈ 1, piden k = 1,02 a 1,09 a 1 TeV, 1,09 a 1,17 a 3 TeV y 1,18 a 1,26 a 10 TeV, con error 0,15. Aquí se juntan las dos cosas: k ≡ 1 sale módulo 3, y el tamaño usa las U(1) exactas con J ≈ 1. **De los enteros permitidos, …, −2, 1, 4, …, solo queda k = 1.** Dos condiciones de origen distinto señalan el mismo entero. *Puede ser casualidad:* es otra forma de ver que μ desde W casi acierta.
 * μ de K con una sola pareja d o Q ligera cuesta lo mismo que μ de W: los dos casos dan la misma relación.
 * μ de K **sin** pareja ligera, que es la protección de orden 2 o 4 (las simetrías R más conocidas), deja J entre 33 y 40 unidades de logaritmo por encima. Ahí J ≈ 1 y las fuerzas son incompatibles.
 * Con κ = 17/3 las fuerzas piden k ≈ 13,0 a 14,2, y la regla general da (10 − k)t = 0. El entero más cercano, 14, da orden 2 o 4. Coincide con el orden que aparece en `order6-hyper`. *Observación, no resultado:* el error es 0,4, y a 10 TeV sale 15.
@@ -108,7 +129,11 @@ Si una pareja toma su masa de K, sale de J pero cambia las fuerzas. El entero qu
 | L, e | −2 | 52 | 5,0 | 7,2 |
 | W₃, W₃ | −2 | 5 | 8,6 | 9,3 |
 
-(borrador: barrido de parejas de K en marcha)
+**Hasta cuatro parejas de K.** `relations-3` paró en dos. He repetido el barrido de caracteres con tres y cuatro: 184 de los 205 contenidos terminan; 21 (M1 entre ellos) pasaron de 90 s y los dejé. Con μ de K, ningún operador peligroso en W y D = 0 con todas las cargas rotas:
+
+* Salen 26 patrones de parejas corrientes. **Los 26 cumplen k ≡ 1 y l ≡ 1 módulo 3; ninguno es de orden 9.** La pareja d ligera que prefieren las fuerzas y la protección con tres familias (sección 4) sigue sin aparecer.
+* Con k = 1 exacto se añaden sobre todo {Q, d, L}, en 44 contenidos, y {d, d, e}, en 59. El primero es {Q} más un multiplete completo: para las dos diferencias de fuerzas vale lo mismo que {Q}. El segundo equivale a {u, d}.
+* *Numerical, enteros.* No es una prohibición: faltan 21 contenidos y no hay demostración.
 
 ## 4. Simetrías discretas y número de familias
 
@@ -231,12 +256,15 @@ Con los órdenes ya guardados en [orders-2532.md](orders-2532.md) y `relations-5
 * R9028 (numerical): *The k_Y = 17/3 relation holds in 38 of 38 stored choices, but the mass orders give the opposite sign to the one the forces ask*.
 * R9029 (symbolic, field theory): *Two d pairs with mass charges k and -k leave every anomaly unchanged and make J free*.
 * R9030 (numerical): *Without superpartners model 2532 reaches the first force combination at x = 0.0036 and row 65 at 0.0006; both fail the second*.
-(borrador: barrido de parejas de K en marcha)
-* R9032 a R9039: libres.
+* R9031 (numerical, integers): *With up to four pairs from K, in 184 of 205 A2^3 contents every safe pattern with mu from K and D = 0 has k = l = 1 mod 3; no order 9 solution, so no light d pattern*.
+* R9032 (symbolic): *With exact U(1) charges and one vev J is a constant; with only Z_N it is phi^(jN) with a free integer j. In the 205 stored A2^3 contents W is neutral under every U(1) and its class lies in the discrete Z3*.
+* R9033 a R9039: libres.
 
 ## 11. Siguiente paso exacto
 
-(borrador: barrido de parejas de K en marcha)
+1. **Decidir si A2³ prohíbe el orden 9 o solo no lo muestra.** Falta una prueba de que l ≡ 1 módulo 3 siempre que μ, las parejas y D = 0 van por el Z₃ de W. El dato de partida son los 26 patrones. Si sale, dirá también qué construcción haría falta para la pareja d ligera.
+2. **Buscar un conjunto de vevs con una sola combinación neutra** en M15 o en los contenidos de patrón {Q}. Ahí J es constante y la relación pasa a ser una prueba de verdad. Si no lo hay con D = 0 y todas las parejas con masa, la relación numérica queda descartada en A2³.
+3. Calcular la parte de los umbrales que depende del tamaño del espacio en M15, para saber si J ≈ 1 sobrevive.
 
 ## 12. Archivos
 
@@ -250,6 +278,11 @@ Con los órdenes ya guardados en [orders-2532.md](orders-2532.md) y `relations-5
 
 ## Líneas para el mapa
 
-(borrador: barrido de parejas de K en marcha)
+* **Clase «una d ligera, orden 9»**: idea sin modelo; protege el protón sola con tres familias, pero no aparece en 184 contenidos A2³.
+* **Clase «una Q ligera, orden 3» (M15, M18)**: viva; cumple la cuenta de cargas, J no es fijo y las fuerzas exigen ajustar.
+* **M1**: vivo con reservas; ln J entre −2 y 10 en 30 sorteos, sin cero exacto.
+* **M2**: la cuenta de cargas vale, pero no hay prueba numérica: u, d y e extra sin masa hasta grado 8.
+* **k_Y = 17/3**: identidad exacta en 38 de 38; con un solo tamaño de vev las masas van en sentido contrario al que piden las fuerzas.
+* **2532 y fila 65**: alcanzan la primera combinación de fuerzas y fallan la segunda.
 
 — opus-5.5-high (Opus 5.6)

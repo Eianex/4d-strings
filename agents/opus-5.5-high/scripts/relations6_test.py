@@ -46,6 +46,10 @@ def main():
         if "sums of ln(M_s/m)" in r:
             w = {"Q": 1, "u": 0, "d": 1, "e": -1, "L": -1, "W": -1}
             assert abs(sum(w[p] * z for p, z in r["sums of ln(M_s/m)"].items()) + r["ln det Ye/det Yd"] - r["ln J"]) < 0.5, r
+    z = next(r for r in data("relations5_joint.json")["runs"] if r["N"] == 8 and r["factor"] == 5)["solutions"]["QQQLO"]   # one sign of every charge, Z_8: equal only modulo 8
+    big = sum({"Q": 1, "d": 1, "L": -1, "O": 4}[p] * v for p, v in z["signed charges of the extra masses"])
+    gap = big - sum(z["signed charges of the lepton masses"]) + sum(z["down"])
+    assert (big, gap) == (24, 24) and gap % 8 == 0
     o = data("relations6_order9.json")
     assert o["patterns that break k = 1 mod 3"] == 0
     print("relations6: all pass;", o["contents scanned"], "contents scanned, order 9 patterns:", len(o["patterns of order 9"]))

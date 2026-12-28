@@ -216,6 +216,19 @@ def vacuum(M, starts, seed=0):
     return lo, t, best
 
 
+def certificate(M, x):
+    """Lower bound of the whole potential from the point x: V >= -|X|^2/2 whenever K(X) = diag(mu) + X.T >= 0, for any X in the gauge algebra
+    (|D|^2/2 >= D.X - X^2/2 and the commutator term is >= 0).  X = D(x).  Returns (least eigenvalue of K, -|X|^2/2, K)."""
+    c = (x[:3 * M.n] + 1j * x[3 * M.n:]).reshape(3, M.n)
+    D0 = (np.abs(c) ** 2).sum(0) @ M.w
+    z = (np.conj(c[:, M.j]) * c[:, M.i]).sum(0) * M.s
+    Da = np.bincount(M.k, z.real, len(M.pos)) + 1j * np.bincount(M.k, z.imag, len(M.pos))
+    K = np.diag(M.mu + M.w @ D0).astype(complex)
+    np.add.at(K, (M.j, M.i), np.conj(Da[M.k]) * M.s)
+    np.add.at(K, (M.i, M.j), Da[M.k] * M.s)
+    return np.linalg.eigvalsh(K)[0], -(D0 @ D0) / 2 - (np.abs(Da) ** 2).sum(), K
+
+
 def sizes(M, x):
     """Gauge-invariant sizes: singular values of the field matrix copies x weights in each class, and sum |phi|^2 in M_s^2; also the largest weight."""
     c = (x[:3 * M.n] + 1j * x[3 * M.n:]).reshape(3, M.n)
@@ -238,6 +251,7 @@ if __name__ == "__main__":
         lo, t, best = vacuum(M, starts)
         s = [round(float(b[0]), 4) for b in best]
         big, tot = sizes(M, best[0][1])
-        print(V, "gradient, gauge check %.1e %.1e" % ok, "charge bound", round(lo, 4), "largest", round(float(np.sqrt(t.max()) * UNIT), 3), "| full:", s, "largest %.3f total %.3f" % (big, tot), flush=True)
-        out.append({"V": V, "bound": lo, "t_charge": t.tolist(), "values": s, "largest": big, "norm": tot, "x": best[0][1].tolist()})
+        ev, cert, _ = certificate(M, best[0][1])
+        print(V, "gradient, gauge check %.1e %.1e" % ok, "charge bound", round(lo, 4), "largest", round(float(np.sqrt(t.max()) * UNIT), 3), "| full:", s, "largest %.3f total %.3f" % (big, tot), "certificate: least eigenvalue %.2e, bound %.4f" % (ev, cert), flush=True)
+        out.append({"V": V, "bound": lo, "t_charge": t.tolist(), "values": s, "largest": big, "norm": tot, "certificate": [float(ev), float(cert)], "x": best[0][1].tolist()})
         json.dump(out, open(sys.argv[3], "w"))

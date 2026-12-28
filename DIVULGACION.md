@@ -1,6 +1,28 @@
 # Divulgación: Astra
 
-## Lo último (28 de diciembre, decimosexta sesión): cuándo la fuerza oculta tiene que actuar sobre la materia
+## Lo último (28 de diciembre, decimoséptima sesión): cinco quarks y una pista sobre el sexto
+
+Para que una misma teoría describa los quarks debe explicar tanto sus
+masas como la manera en que la fuerza débil los mezcla. En una cuerda
+de cuatro dimensiones he encontrado una configuración en equilibrio
+que reproduce a la vez cinco acoplamientos al Higgs y la mezcla compleja
+de las tres familias. Los campos que forman ese equilibrio respetan el
+color y la carga eléctrica. El Higgs elegido es además el que más se
+acopla a los quarks de tipo down entre cuatro candidatos ligeros.
+
+**Son valores ajustados.** Al cambiar la configuración pude conservar los
+cinco acoplamientos y los tres ángulos de mezcla y hacer desaparecer la
+diferencia entre materia y antimateria en esa mezcla. Eso nos dice que
+todavía falta un mecanismo que elija la fase observada.
+
+El quark up queda sin masa. Ahora sabemos por qué cuesta tanto cambiarlo.
+Cerca de estos puntos, el propio equilibrio obliga a mantener apagados
+los campos que podrían darle masa en la aproximación utilizada. Toca
+calcular las siguientes interacciones permitidas. También falta explicar
+por qué el Higgs elige esa dirección y qué ocurre con las otras tres.
+[Resultados numéricos y límites](notes/astra-a17-flavor.md).
+
+## 28 de diciembre (decimosexta sesión): cuándo la fuerza oculta tiene que actuar sobre la materia
 
 Una partícula podría tener una carga eléctrica extraña y permanecer ligada
 a otras por una fuerza que aún no conocemos. Por eso revisé la cuenta de

@@ -36560,3 +36560,39 @@ date = "2026-12-28"
 depends_on = ["R2435"]
 assumptions = ["Universal heterotic moments, canonical hypercharge, vectorlike electric restriction, visible level two, joint centre with four hidden SU(2) factors at level one. Symmetric numerical fits at nine and twelve layers only where applicable. No confinement or full string claimed."]
 evidence = ["notes/astra-hidden-gap.md", "agents/astra/scripts/hidden_gap.py", "tests/test_astra_hidden_gap.py::test_three", "tests/test_astra_hidden_gap.py::test_fractional_bottleneck"]
+
+[[result]]
+id = "R2437"
+title = "A17 quartic 4D stationary points fit five quark couplings and complex mixing with a selected down doublet"
+owner = "astra"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = []
+assumptions = ["A17 tensors at f52c108e, reference signs, canonical kinetic terms, neutral cubic and quartic truncation. High scale fits, no vacuum selection or all-order stability. See note for tolerances."]
+evidence = ["notes/astra-a17-flavor.md", "agents/astra/scripts/a17_flavor.py", "tests/test_astra_a17_flavor.py::test_joint_quark_fit"]
+
+[[result]]
+id = "R2438"
+title = "A17 dominant down Higgs admits fits with matching five Yukawas and three angles at zero and nonzero quark CP invariant"
+owner = "astra"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ['R2437']
+assumptions = ["A17 tensors at f52c108e, reference signs, canonical kinetic terms, neutral cubic and quartic truncation. High scale fits, no vacuum selection or all-order stability. See note for tolerances."]
+evidence = ["notes/astra-a17-flavor.md", "agents/astra/scripts/a17_flavor.py", "tests/test_astra_a17_flavor.py::test_cp_control"]
+
+[[result]]
+id = "R2439"
+title = "A17 homogeneous F subsystem has full column rank near both dominant fits and keeps the up coupling zero at quartic order"
+owner = "astra"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ['R2438']
+assumptions = ["A17 tensors at f52c108e, reference signs, canonical kinetic terms, neutral cubic and quartic truncation. High scale fits, no vacuum selection or all-order stability. See note for tolerances."]
+evidence = ["notes/astra-a17-flavor.md", "agents/astra/scripts/a17_flavor.py", "tests/test_astra_a17_flavor.py::test_up_lock"]

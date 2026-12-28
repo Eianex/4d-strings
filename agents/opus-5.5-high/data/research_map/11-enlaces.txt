@@ -343,3 +343,8 @@
 ~fijoluz|g3freno|la salida que queda
 ~d8extra|d8mitad|otra vía contra las ocho dimensiones
 ~d8extra|g3conf|la misma idea: cargas fraccionarias atadas
+~d4cuartos|g3freno|los dos giros que dejan campos con freno
+~d4dosuno|q2mas1|otra versión de la misma idea
+~d4cuartos|d4mitadnos|allí falta el freno; aquí falla la energía de partida
+~jqdl|pesadas|la misma escala, por otro camino
+~jsin|fuerzaprot|las mismas desigualdades

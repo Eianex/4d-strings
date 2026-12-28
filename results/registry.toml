@@ -38289,7 +38289,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-27"
 depends_on = ["R8660"]
-assumptions = ["one loop", "one author, one code, unreviewed"]
+assumptions = ["one loop", "one author, one code, unreviewed", "2026-12-28, integration 45: the eight stored contents with only d and L pairs miss by 2.25 or more whatever the pair masses, unless an extra force boson is light (R9647)"]
 evidence = ["agents/opus-5.5-high/scripts/triangle.py", "agents/opus-5.5-high/scripts/triangle_data.py", "agents/opus-5.5-high/data/triangle.json", "agents/opus-5.5-high/reports/triangle.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -38925,7 +38925,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-27"
 depends_on = ["R8660", "R8741"]
-assumptions = ["the one-loop inequality is symbolic, the numbers are not: 2 ln(M_s/m_S) >= C + (4/3) ln(m_S/3 TeV), C = 25.5 at x = 8 and 24.3 at x = 12", "1.6e9 and 2.6e9 with an allowance of 0.3 in 1/alpha for string thresholds, which are not calculated", "six of the 15 contents; a second Q, an octet or a weak triplet raise it", "one author, unreviewed"]
+assumptions = ["the one-loop inequality is symbolic, the numbers are not: 2 ln(M_s/m_S) >= C + (4/3) ln(m_S/3 TeV), C = 25.5 at x = 8 and 24.3 at x = 12", "1.6e9 and 2.6e9 with an allowance of 0.3 in 1/alpha for string thresholds, which are not calculated", "six of the 15 contents; a second Q, an octet or a weak triplet raise it", "one author, unreviewed", "2026-12-28, integration 45: repeated by another route with allowance 0.4: 2e9 GeV, 11 contents (R9651)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r8600_r8766_stored_data_of_integration_32", "agents/opus-5.5-high/scripts/high_scale_test.py", "agents/opus-5.5-high/scripts/high_scale_joint.py", "agents/opus-5.5-high/data/high_scale_joint.json", "agents/opus-5.5-high/reports/high-scale.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -44843,7 +44843,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-28"
 depends_on = ["R9432"]
-assumptions = ["SUFFICIENT, not necessary, to forbid twisted tachyons: turns with S < 1 are NOT excluded, the left side can remove them", "30 of the 2024 are compatible with a lattice; (1/4,1/4,1/2) was not built, nor Z2 x Z2", "one author, one code, unreviewed"]
+assumptions = ["SUFFICIENT, not necessary, to forbid twisted tachyons: turns with S < 1 are NOT excluded, the left side can remove them", "30 of the 2024 are compatible with a lattice; (1/4,1/4,1/2) was not built, nor Z2 x Z2", "one author, one code, unreviewed", "2026-12-28, integration 45: (1/4,1/4,1/2) is built now, without a live candidate (R9603-R9611)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r9480_r9556_stored_data_of_integration_43", "agents/opus-5.5-high/scripts/origin22_turns.py", "agents/opus-5.5-high/scripts/origin22_test.py", "agents/opus-5.5-high/reports/origin-22.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -44855,7 +44855,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-28"
 depends_on = ["R9521"]
-assumptions = ["one turn; a copy is a multiplet, not a Standard Model family", "one author, one code, unreviewed"]
+assumptions = ["one turn; a copy is a multiplet, not a Standard Model family", "one author, one code, unreviewed", "2026-12-28, integration 45: for (1/4,1/4,1/2) the untwisted copies are two, and the third plane never gives families (R9604)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r9480_r9556_stored_data_of_integration_43", "agents/opus-5.5-high/scripts/origin22_turns.py", "agents/opus-5.5-high/scripts/origin22_test.py", "agents/opus-5.5-high/reports/origin-22.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -44951,7 +44951,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-28"
 depends_on = ["R9524", "R9525", "R9529"]
-assumptions = ["COUNTEREXAMPLE found: R9524, four families", "'three' is IMPOSED by choosing the turn (and, for twisted matter, the right point)", "the conditional selection of D = 4 against D = 8 (R9434) does not change: it gains an example", "one author, one code, unreviewed"]
+assumptions = ["COUNTEREXAMPLE found: R9524, four families", "'three' is IMPOSED by choosing the turn (and, for twisted matter, the right point)", "the conditional selection of D = 4 against D = 8 (R9434) does not change: it gains an example", "one author, one code, unreviewed", "2026-12-28, integration 45: asking also for charged fields that stop leaves the third and the quarter turn when S >= 1 and nothing turns on the left (R9601); that condition is sufficient, not necessary, and three stays not deduced"]
 evidence = ["tests/test_e6_three_three_one.py::test_r9480_r9556_stored_data_of_integration_43", "agents/opus-5.5-high/scripts/origin22_scan.py", "agents/opus-5.5-high/scripts/origin22_test.py", "agents/opus-5.5-high/data/origin22_half.json", "agents/opus-5.5-high/reports/origin-22.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -45131,7 +45131,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-28"
 depends_on = ["R9548", "R9550", "R9551"]
-assumptions = ["CORRECTED while integrating: the report says 23; the stored table gives 25, counting the two of c 45", "counts at up to three vevs with every neutral on; mixtures of two operators not excluded", "PASSES COUNTS ONLY: it fails in every vacuum looked at (R9555, R9556)", "M25 is the label for people; M24 is skipped because it is the Mathieu group in our texts", "one author, one code, unreviewed"]
+assumptions = ["CORRECTED while integrating: the report says 23; the stored table gives 25, counting the two of c 45", "counts at up to three vevs with every neutral on; mixtures of two operators not excluded", "PASSES COUNTS ONLY: it fails in every vacuum looked at (R9555, R9556)", "M25 is the label for people; M24 is skipped because it is the Mathieu group in our texts", "one author, one code, unreviewed", "2026-12-28, integration 45: two vacua without the conflict between one Higgs pair and a separated top exist (R9621), and they fail elsewhere (R9626, R9627)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r9480_r9556_stored_data_of_integration_43", "agents/opus-5.5-high/scripts/asym_planes2_need.py", "agents/opus-5.5-high/scripts/asym_planes2_close.py", "agents/opus-5.5-high/scripts/asym_planes2_test.py", "agents/opus-5.5-high/data/asym_planes2.json", "agents/opus-5.5-high/reports/asym-planes-2.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -45167,7 +45167,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-28"
 depends_on = ["R9552", "R9554"]
-assumptions = ["exponents of a common vev size; coefficients of size one, not computed", "'massless up to six vevs' is not massless; d triplets stay light too", "one author, one code, unreviewed"]
+assumptions = ["exponents of a common vev size; coefficients of size one, not computed", "'massless up to six vevs' is not massless; d triplets stay light too", "one author, one code, unreviewed", "2026-12-28, integration 45: the 36 vacua keep vevs in single copies; with parallel vevs in two copies a point H_u and one pair coexist (R9621)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r9480_r9556_stored_data_of_integration_43", "agents/opus-5.5-high/scripts/asym_planes2_target.py", "agents/opus-5.5-high/scripts/asym_planes2_test.py", "agents/opus-5.5-high/data/asym_planes2.json", "agents/opus-5.5-high/reports/asym-planes-2.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -45179,7 +45179,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-28"
 depends_on = ["R9552", "R9554"]
-assumptions = ["104 cases: 72 without solution (integer program, numerical), 32 with two or three light pairs", "NOT a theorem: only clean vacua in single-copy coordinates", "one author, one code, unreviewed"]
+assumptions = ["104 cases: 72 without solution (integer program, numerical), 32 with two or three light pairs", "NOT a theorem: only clean vacua in single-copy coordinates", "one author, one code, unreviewed", "2026-12-28, integration 45: SCOPE: holds only inside single-copy vevs, as its title says of the clean vacua found; the dichotomy as a property of the string is FALSE (R9621, R9622)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r9480_r9556_stored_data_of_integration_43", "agents/opus-5.5-high/scripts/asym_planes2_point_higgs.py", "agents/opus-5.5-high/scripts/asym_planes2_parity.py", "agents/opus-5.5-high/scripts/asym_planes2_test.py", "agents/opus-5.5-high/data/asym_planes2.json", "agents/opus-5.5-high/reports/asym-planes-2.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -45311,7 +45311,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-28"
 depends_on = ["R9503", "R9508"]
-assumptions = ["quadrature over every drawn coefficient; degrees 7 to 9 weigh as much as 5 and 6, so a finite series is not a short one", "only solutions with V < 1e-50 in the 36-field set (8 to 17)", "one author, one code, unreviewed"]
+assumptions = ["quadrature over every drawn coefficient; degrees 7 to 9 weigh as much as 5 and 6, so a finite series is not a short one", "only solutions with V < 1e-50 in the 36-field set (8 to 17)", "one author, one code, unreviewed", "2026-12-28, integration 45: eliminating J instead of fixing it does not work either in the class k_Y = 5/3 with one universal axion (R9645, R9646)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r9500_r9644_stored_data_of_integration_44", "agents/opus-5.5-high/scripts/relations10_point.py", "agents/opus-5.5-high/data/relations10_point.json", "agents/opus-5.5-high/data/relations10_family.json", "agents/opus-5.5-high/scripts/relations10_test.py", "agents/opus-5.5-high/reports/relations-10.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -45335,7 +45335,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-28"
 depends_on = ["R9522"]
-assumptions = ["IMPOSED: D = 4, weak heterotic string, half turn (1/2,1/2,1/2) of the three right planes, NO left turn; perturbation theory, dilaton free", "FALSIFIER: a scalar in a twisted sector or without its partner of opposite right momentum; looked for in R9582, none", "a distant minimum at a value of order M_s is not excluded", "one author, one code, unreviewed"]
+assumptions = ["IMPOSED: D = 4, weak heterotic string, half turn (1/2,1/2,1/2) of the three right planes, NO left turn; perturbation theory, dilaton free", "FALSIFIER: a scalar in a twisted sector or without its partner of opposite right momentum; looked for in R9582, none", "a distant minimum at a value of order M_s is not excluded", "one author, one code, unreviewed", "2026-12-28, integration 45: reviewed inside the same line: the proof holds, general form R9600"]
 evidence = ["tests/test_e6_three_three_one.py::test_r9500_r9644_stored_data_of_integration_44", "agents/opus-5.5-high/scripts/nosusy_half_points.py", "agents/opus-5.5-high/scripts/nosusy_half_test.py", "agents/opus-5.5-high/reports/nosusy-half.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -45601,3 +45601,387 @@ date = "2026-12-28"
 depends_on = ["R2435"]
 assumptions = ["Universal heterotic moments, canonical hypercharge, vectorlike electric restriction, visible level two, joint centre with four hidden SU(2) factors at level one. Symmetric numerical fits at nine and twelve layers only where applicable. No confinement or full string claimed."]
 evidence = ["notes/astra-hidden-gap.md", "agents/astra/scripts/hidden_gap.py", "tests/test_astra_hidden_gap.py::test_three", "tests/test_astra_hidden_gap.py::test_fractional_bottleneck"]
+
+[[result]]
+id = "R9600"
+title = "Right turns without left turn: the tree quartic of one untwisted scalar with right polarisation a is proportional to |a|^4 - |a.a|^2; it vanishes for a real one, which always exists in a plane that makes half a turn and never in a plane with another angle"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9581"]
+assumptions = ["general form of R9581, which passes this review", "one field alone; several fields together can have a negative sum (R9606, R9607)", "twisted scalars are not covered by the formula", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9600_r9654_stored_data_of_integration_45", "agents/opus-5.5-high/scripts/nosusy_quarter_test.py", "agents/opus-5.5-high/scripts/nosusy_quarter.py", "agents/opus-5.5-high/scripts/nosusy_quarter_fall.py", "agents/opus-5.5-high/scripts/nosusy_quarter_torus.py", "agents/opus-5.5-high/scripts/nosusy_quarter_yukawa.py", "agents/opus-5.5-high/scripts/nosusy_quarter_cubic.py", "agents/opus-5.5-high/data/nosusy_quarter.json", "agents/opus-5.5-high/reports/nosusy-quarter.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9601"
+title = "Among turns of three right planes of orders 2, 3, 4, 6 with S >= 1 in every power that moves the three planes, only (1/3,1/3,1/3) and (1/4,1/4,1/2) leave untwisted scalars that a quartic can stop"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9522", "R9600"]
+assumptions = ["S >= 1 is SUFFICIENT, not necessary, to have no twisted tachyon: turns with S < 1 are NOT excluded, nor left turns, nor Z2 x Z2 (its twisted scalars could be stopped)", "D = 4 is IMPOSED", "NOT a deduction of three families: a copy is not a Standard Model family, and the quarter turn is not closed (R9608)", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9600_r9654_stored_data_of_integration_45", "agents/opus-5.5-high/scripts/nosusy_quarter_test.py", "agents/opus-5.5-high/scripts/nosusy_quarter.py", "agents/opus-5.5-high/scripts/nosusy_quarter_fall.py", "agents/opus-5.5-high/scripts/nosusy_quarter_torus.py", "agents/opus-5.5-high/scripts/nosusy_quarter_yukawa.py", "agents/opus-5.5-high/scripts/nosusy_quarter_cubic.py", "agents/opus-5.5-high/data/nosusy_quarter.json", "agents/opus-5.5-high/reports/nosusy-quarter.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9602"
+title = "With nothing turned on no massless fermion can gain a mass in perturbation theory for the turn (1/4,1/4,1/2) at the right points D6 and D4 + A1^2; at A3^2 pairs of power 2 are not covered"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9603"]
+assumptions = ["IMPOSED: D = 4, weak heterotic string, turn (1/4,1/4,1/2) of the three right planes, NO left turn, element h of order 2 that breaks supersymmetry; perturbation theory, dilaton free", "argument by hand whose charge rules were checked in 18 stored strings, so it is entered as numerical, as R9584", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9600_r9654_stored_data_of_integration_45", "agents/opus-5.5-high/scripts/nosusy_quarter_test.py", "agents/opus-5.5-high/scripts/nosusy_quarter.py", "agents/opus-5.5-high/scripts/nosusy_quarter_fall.py", "agents/opus-5.5-high/scripts/nosusy_quarter_torus.py", "agents/opus-5.5-high/scripts/nosusy_quarter_yukawa.py", "agents/opus-5.5-high/scripts/nosusy_quarter_cubic.py", "agents/opus-5.5-high/data/nosusy_quarter.json", "agents/opus-5.5-high/reports/nosusy-quarter.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9603"
+title = "The turn (1/4,1/4,1/2) without left turn has exactly three right points: D6, D4 + A1^2 and A3^2; both lifts keep one supersymmetry, so a separate element h is needed"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9522"]
+assumptions = ["the list of points is an enumeration of sublattices of D6 with exact determinants", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9600_r9654_stored_data_of_integration_45", "agents/opus-5.5-high/scripts/nosusy_quarter_test.py", "agents/opus-5.5-high/scripts/nosusy_quarter.py", "agents/opus-5.5-high/scripts/nosusy_quarter_fall.py", "agents/opus-5.5-high/scripts/nosusy_quarter_torus.py", "agents/opus-5.5-high/scripts/nosusy_quarter_yukawa.py", "agents/opus-5.5-high/scripts/nosusy_quarter_cubic.py", "agents/opus-5.5-high/data/nosusy_quarter.json", "agents/opus-5.5-high/reports/nosusy-quarter.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9604"
+title = "In that class the plane of half a turn never gives chiral matter and the net untwisted number of every representation is even; a third family has to be twisted"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9603"]
+assumptions = ["IMPOSED: D = 4, weak heterotic string, turn (1/4,1/4,1/2) of the three right planes, NO left turn, element h of order 2 that breaks supersymmetry; perturbation theory, dilaton free", "REFUTES the guess of the task that '2 + 1' are the planes", "compared with 25 colour-weak pairs: the net untwisted number is always 0 or 2", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9600_r9654_stored_data_of_integration_45", "agents/opus-5.5-high/scripts/nosusy_quarter_test.py", "agents/opus-5.5-high/scripts/nosusy_quarter.py", "agents/opus-5.5-high/scripts/nosusy_quarter_fall.py", "agents/opus-5.5-high/scripts/nosusy_quarter_torus.py", "agents/opus-5.5-high/scripts/nosusy_quarter_yukawa.py", "agents/opus-5.5-high/scripts/nosusy_quarter_cubic.py", "agents/opus-5.5-high/data/nosusy_quarter.json", "agents/opus-5.5-high/reports/nosusy-quarter.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9605"
+title = "Tachyon-free chiral D = 4 strings without supersymmetry with the turn (1/4,1/4,1/2): 222 anomaly-free spectra, none with a neutral scalar but the dilaton; at D6 all 43 have only nets of two"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9603"]
+assumptions = ["IMPOSED: D = 4, weak heterotic string, turn (1/4,1/4,1/2) of the three right planes, NO left turn, element h of order 2 that breaks supersymmetry; perturbation theory, dilaton free", "bounded samples of fixed seed, not lists: the fractions are not probabilities", "43 at D6, 176 at D4 + A1^2, 3 at A3^2; only shifts without untwisted fields of the third plane", "the 222 are not stored: 67 of them are", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9600_r9654_stored_data_of_integration_45", "agents/opus-5.5-high/scripts/nosusy_quarter_test.py", "agents/opus-5.5-high/scripts/nosusy_quarter.py", "agents/opus-5.5-high/scripts/nosusy_quarter_fall.py", "agents/opus-5.5-high/scripts/nosusy_quarter_torus.py", "agents/opus-5.5-high/scripts/nosusy_quarter_yukawa.py", "agents/opus-5.5-high/scripts/nosusy_quarter_cubic.py", "agents/opus-5.5-high/data/nosusy_quarter.json", "agents/opus-5.5-high/reports/nosusy-quarter.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9606"
+title = "If no massless scalar comes from an odd h sector, the tree potential is that of the supersymmetric string without h, hence never negative; third-turn strings always satisfy this"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9600"]
+assumptions = ["odd = created by h, the element that breaks supersymmetry", "seen again while integrating: for the third turn the right charge of a massless twisted scalar is unique, so all of them have the same parity", "tree level only", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9600_r9654_stored_data_of_integration_45", "agents/opus-5.5-high/scripts/nosusy_quarter_test.py", "agents/opus-5.5-high/scripts/nosusy_quarter.py", "agents/opus-5.5-high/scripts/nosusy_quarter_fall.py", "agents/opus-5.5-high/scripts/nosusy_quarter_torus.py", "agents/opus-5.5-high/scripts/nosusy_quarter_yukawa.py", "agents/opus-5.5-high/scripts/nosusy_quarter_cubic.py", "agents/opus-5.5-high/data/nosusy_quarter.json", "agents/opus-5.5-high/reports/nosusy-quarter.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9607"
+title = "At D6 all 40 stored quarter-turn strings with odd scalars fall at tree level: 25 have cubic couplings, 15 a negative phase-averaged quartic between -0.056 and -0.141"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9605", "R9606"]
+assumptions = ["IMPOSED: D = 4, weak heterotic string, turn (1/4,1/4,1/2) of the three right planes, NO left turn, element h of order 2 that breaks supersymmetry; perturbation theory, dilaton free", "bounded samples of fixed seed, not lists: the fractions are not probabilities", "an average over phases: negative proves the fall, zero or positive proves nothing", "WHY groups of Standard Model size come with odd scalars is an observed correlation, not explained", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9600_r9654_stored_data_of_integration_45", "agents/opus-5.5-high/scripts/nosusy_quarter_test.py", "agents/opus-5.5-high/scripts/nosusy_quarter.py", "agents/opus-5.5-high/scripts/nosusy_quarter_fall.py", "agents/opus-5.5-high/scripts/nosusy_quarter_torus.py", "agents/opus-5.5-high/scripts/nosusy_quarter_yukawa.py", "agents/opus-5.5-high/scripts/nosusy_quarter_cubic.py", "agents/opus-5.5-high/data/nosusy_quarter.json", "agents/opus-5.5-high/reports/nosusy-quarter.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9608"
+title = "Three quarter-turn strings at D6 and one at A3^2 without odd scalars have a non-negative averaged tree quartic"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9606"]
+assumptions = ["IMPOSED: D = 4, weak heterotic string, turn (1/4,1/4,1/2) of the three right planes, NO left turn, element h of order 2 that breaks supersymmetry; perturbation theory, dilaton free", "the statement that holds is R9606; the average agrees with it", "large groups, no Standard Model and no complete families", "the one at A3^2 (A7 + A5 + A3 + A1) has NO computed one-loop masses: undecided, so the turn is not closed", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9600_r9654_stored_data_of_integration_45", "agents/opus-5.5-high/scripts/nosusy_quarter_test.py", "agents/opus-5.5-high/scripts/nosusy_quarter.py", "agents/opus-5.5-high/scripts/nosusy_quarter_fall.py", "agents/opus-5.5-high/scripts/nosusy_quarter_torus.py", "agents/opus-5.5-high/scripts/nosusy_quarter_yukawa.py", "agents/opus-5.5-high/scripts/nosusy_quarter_cubic.py", "agents/opus-5.5-high/data/nosusy_quarter.json", "agents/opus-5.5-high/reports/nosusy-quarter.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9609"
+title = "The three at D6 fall at one loop along directions of zero quartic energy; lowest masses squared -166.8, -148.5, -70.7 in units g^2 M_s^2/(96 pi^2), error about 0.1"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9608", "R9610"]
+assumptions = ["IMPOSED: D = 4, weak heterotic string, turn (1/4,1/4,1/2) of the three right planes, NO left turn, element h of order 2 that breaks supersymmetry; perturbation theory, dilaton free", "slopes of the flat combinations: -167, -67 and -67", "flat to quartic order; higher orders and the end of the fall not looked at", "the masses were not repeated while integrating", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9600_r9654_stored_data_of_integration_45", "agents/opus-5.5-high/scripts/nosusy_quarter_test.py", "agents/opus-5.5-high/scripts/nosusy_quarter.py", "agents/opus-5.5-high/scripts/nosusy_quarter_fall.py", "agents/opus-5.5-high/scripts/nosusy_quarter_torus.py", "agents/opus-5.5-high/scripts/nosusy_quarter_yukawa.py", "agents/opus-5.5-high/scripts/nosusy_quarter_cubic.py", "agents/opus-5.5-high/data/nosusy_quarter.json", "agents/opus-5.5-high/reports/nosusy-quarter.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9610"
+title = "Two-point function on the torus for scalars twisted by an order 4 turn: reproduces +25.945 and V = 0.0659 of the half-turn string R9524"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9524"]
+assumptions = ["another mesh moves the masses by 0.11, always the same way", "the supersymmetric string gives zero, but there the cancellation is trivial and does not test the precision", "not repeated while integrating", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9600_r9654_stored_data_of_integration_45", "agents/opus-5.5-high/scripts/nosusy_quarter_test.py", "agents/opus-5.5-high/scripts/nosusy_quarter.py", "agents/opus-5.5-high/scripts/nosusy_quarter_fall.py", "agents/opus-5.5-high/scripts/nosusy_quarter_torus.py", "agents/opus-5.5-high/scripts/nosusy_quarter_yukawa.py", "agents/opus-5.5-high/scripts/nosusy_quarter_cubic.py", "agents/opus-5.5-high/data/nosusy_quarter.json", "agents/opus-5.5-high/reports/nosusy-quarter.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9611"
+title = "23 quarter-turn spectra with net three quark doublets, 25 colour-weak pairs: nine have two untwisted copies and one twisted, sixteen have all three twisted; all 23 have cubic scalar couplings"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9604", "R9605"]
+assumptions = ["IMPOSED: D = 4, weak heterotic string, turn (1/4,1/4,1/2) of the three right planes, NO left turn, element h of order 2 that breaks supersymmetry; perturbation theory, dilaton free", "bounded samples of fixed seed, not lists: the fractions are not probabilities", "all 23 fall at tree level", "no hypercharge and no complete families computed", "SEARCH WITHOUT SUCCESS for one without odd scalars: about 1800 tries at D4 + A1^2 and 2800 at A3^2; not an exclusion", "tallies repeated from the stored strings while integrating", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9600_r9654_stored_data_of_integration_45", "agents/opus-5.5-high/scripts/nosusy_quarter_test.py", "agents/opus-5.5-high/scripts/nosusy_quarter.py", "agents/opus-5.5-high/scripts/nosusy_quarter_fall.py", "agents/opus-5.5-high/scripts/nosusy_quarter_torus.py", "agents/opus-5.5-high/scripts/nosusy_quarter_yukawa.py", "agents/opus-5.5-high/scripts/nosusy_quarter_cubic.py", "agents/opus-5.5-high/data/nosusy_quarter.json", "agents/opus-5.5-high/reports/nosusy-quarter.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9612"
+title = "The two untwisted copies couple to each other only with a Higgs of the half-turn plane, giving two equal masses; that Higgs is a flat direction by itself"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9600", "R9604"]
+assumptions = ["IMPOSED: D = 4, weak heterotic string, turn (1/4,1/4,1/2) of the three right planes, NO left turn, element h of order 2 that breaks supersymmetry; perturbation theory, dilaton free", "selection rule; the size of the coupling is not computed", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9600_r9654_stored_data_of_integration_45", "agents/opus-5.5-high/scripts/nosusy_quarter_test.py", "agents/opus-5.5-high/scripts/nosusy_quarter.py", "agents/opus-5.5-high/scripts/nosusy_quarter_fall.py", "agents/opus-5.5-high/scripts/nosusy_quarter_torus.py", "agents/opus-5.5-high/scripts/nosusy_quarter_yukawa.py", "agents/opus-5.5-high/scripts/nosusy_quarter_cubic.py", "agents/opus-5.5-high/data/nosusy_quarter.json", "agents/opus-5.5-high/reports/nosusy-quarter.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9613"
+title = "In two of the nine pairs of R9611 only the twisted quark doublet has a cubic coupling to a Higgs"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9611"]
+assumptions = ["the pattern one heavy, two light; not a rule: in the other seven the untwisted copies couple too", "what charge conservation allows, not a value; both strings fall at tree level", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9600_r9654_stored_data_of_integration_45", "agents/opus-5.5-high/scripts/nosusy_quarter_test.py", "agents/opus-5.5-high/scripts/nosusy_quarter.py", "agents/opus-5.5-high/scripts/nosusy_quarter_fall.py", "agents/opus-5.5-high/scripts/nosusy_quarter_torus.py", "agents/opus-5.5-high/scripts/nosusy_quarter_yukawa.py", "agents/opus-5.5-high/scripts/nosusy_quarter_cubic.py", "agents/opus-5.5-high/data/nosusy_quarter.json", "agents/opus-5.5-high/reports/nosusy-quarter.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9620"
+title = "M25: complete cubic and quartic superpotential in multiplets of SU(4)' x SU(3) x SU(2)_A x SU(2)_B, and the 12 x 9 doublet matrix up to two vevs"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9542", "R9543", "R9552"]
+assumptions = ["IMPOSED: string M25 (A5^4 D4 c 45), D = 4, supersymmetry, right turn of order 3 at the E6 point, nothing turned on the left; tree level", "four more terms with SU(4)' fields do not count while those are off", "invariance checked generator by generator", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9600_r9654_stored_data_of_integration_45", "agents/opus-5.5-high/scripts/m25_paper_test.py", "agents/opus-5.5-high/scripts/m25_paper_model.py", "agents/opus-5.5-high/scripts/m25_paper_vacuum.py", "agents/opus-5.5-high/scripts/m25_paper_exact.py", "agents/opus-5.5-high/scripts/m25_paper_masses.py", "agents/opus-5.5-high/scripts/m25_paper_orders.py", "agents/opus-5.5-high/scripts/m25_paper_search.py", "agents/opus-5.5-high/data/m25_paper_model.json", "agents/opus-5.5-high/data/m25_paper_orders.json", "agents/opus-5.5-high/reports/m25-paper.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9621"
+title = "M25 has vacua with F = 0 (three- and four-field terms, any coefficients), D = 0 for all hidden generators and exactly one light Higgs pair whose H_u is a pure point state; the dichotomy suggested by R9555 and R9556 is false"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9620"]
+assumptions = ["IMPOSED: string M25 (A5^4 D4 c 45), D = 4, supersymmetry, right turn of order 3 at the E6 point, nothing turned on the left; tree level", "two vacua built by hand; sum D^2/2 = 1e-164 in 80 digits; F = 0 by structure, 1e-17 for random coefficients", "F-terms from SEVEN fields on are open: six derivatives of W with seven vevs in vacuum 1, nine in vacuum 2", "one light pair at one and two vevs; the lightest of the other pairs is at 5e-4 and 1.5e-4 of the string scale", "SU(4)' stays unbroken (with one U(1) in vacuum 1), 24 and 19 neutral fields stay massless at this order", "NOT our world: R9626, R9627", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9600_r9654_stored_data_of_integration_45", "agents/opus-5.5-high/scripts/m25_paper_test.py", "agents/opus-5.5-high/scripts/m25_paper_model.py", "agents/opus-5.5-high/scripts/m25_paper_vacuum.py", "agents/opus-5.5-high/scripts/m25_paper_exact.py", "agents/opus-5.5-high/scripts/m25_paper_masses.py", "agents/opus-5.5-high/scripts/m25_paper_orders.py", "agents/opus-5.5-high/scripts/m25_paper_search.py", "agents/opus-5.5-high/data/m25_paper_model.json", "agents/opus-5.5-high/data/m25_paper_orders.json", "agents/opus-5.5-high/reports/m25-paper.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9622"
+title = "With every vev outside the top and Higgs couplings in single copies, none of the 480 rank-five choices in the 16 parity sets with two Higgs kinds has a vacuum: the obstruction came from the ansatz"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9556", "R9620"]
+assumptions = ["integer program that says infeasible: numerical, not a proof", "a vev has to lie parallel in two copies", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9600_r9654_stored_data_of_integration_45", "agents/opus-5.5-high/scripts/m25_paper_test.py", "agents/opus-5.5-high/scripts/m25_paper_model.py", "agents/opus-5.5-high/scripts/m25_paper_vacuum.py", "agents/opus-5.5-high/scripts/m25_paper_exact.py", "agents/opus-5.5-high/scripts/m25_paper_masses.py", "agents/opus-5.5-high/scripts/m25_paper_orders.py", "agents/opus-5.5-high/scripts/m25_paper_search.py", "agents/opus-5.5-high/data/m25_paper_model.json", "agents/opus-5.5-high/data/m25_paper_orders.json", "agents/opus-5.5-high/reports/m25-paper.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9623"
+title = "If Q and u come only from the planes, any other up coupling Q u h X has [hX] = [P], so by charges the light H_u carries a P part of the order of the top coupling"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9541"]
+assumptions = ["charges only: that the coefficient is not zero depends on the right-moving side", "HYPOTHESES: right turn of a third in the three planes, E6 point, colour and weak force in one A_n, u ONLY from the planes; M20, M21 and M25 satisfy them, a 17 does not", "mixings of the same size in the kinetic terms change the normalisation, not the P part", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9600_r9654_stored_data_of_integration_45", "agents/opus-5.5-high/scripts/m25_paper_test.py", "agents/opus-5.5-high/scripts/m25_paper_model.py", "agents/opus-5.5-high/scripts/m25_paper_vacuum.py", "agents/opus-5.5-high/scripts/m25_paper_exact.py", "agents/opus-5.5-high/scripts/m25_paper_masses.py", "agents/opus-5.5-high/scripts/m25_paper_orders.py", "agents/opus-5.5-high/scripts/m25_paper_search.py", "agents/opus-5.5-high/data/m25_paper_model.json", "agents/opus-5.5-high/data/m25_paper_orders.json", "agents/opus-5.5-high/reports/m25-paper.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9624"
+title = "M25: the right-moving rule allows the source of that part only for a_x h_0 D_0 E_x v_x al_0 be_0; it vanishes for be_0 = 0"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9620", "R9623"]
+assumptions = ["be_0 = 0 is a choice of the vacuum, a free direction; the G source is zero in the two vacua", "the size of the seven-field coefficient (kappa) is NOT computed", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9600_r9654_stored_data_of_integration_45", "agents/opus-5.5-high/scripts/m25_paper_test.py", "agents/opus-5.5-high/scripts/m25_paper_model.py", "agents/opus-5.5-high/scripts/m25_paper_vacuum.py", "agents/opus-5.5-high/scripts/m25_paper_exact.py", "agents/opus-5.5-high/scripts/m25_paper_masses.py", "agents/opus-5.5-high/scripts/m25_paper_orders.py", "agents/opus-5.5-high/scripts/m25_paper_search.py", "agents/opus-5.5-high/data/m25_paper_model.json", "agents/opus-5.5-high/data/m25_paper_orders.json", "agents/opus-5.5-high/reports/m25-paper.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9625"
+title = "M25, leading order in small vevs: m_u = 0 and tan(theta_23, up) = sqrt(m_c/m_t), independent of the unknown amplitude ratio kappa"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9546", "R9624"]
+assumptions = ["0.057 for the measured masses against V_cb = 0.041: NOT a prediction, the down side is not computed", "fails for vevs of 0.1, where m_u comes out a thousand times too large", "equal seven-field coefficient in copies 1 and 2 assumed", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9600_r9654_stored_data_of_integration_45", "agents/opus-5.5-high/scripts/m25_paper_test.py", "agents/opus-5.5-high/scripts/m25_paper_model.py", "agents/opus-5.5-high/scripts/m25_paper_vacuum.py", "agents/opus-5.5-high/scripts/m25_paper_exact.py", "agents/opus-5.5-high/scripts/m25_paper_masses.py", "agents/opus-5.5-high/scripts/m25_paper_orders.py", "agents/opus-5.5-high/scripts/m25_paper_search.py", "agents/opus-5.5-high/data/m25_paper_model.json", "agents/opus-5.5-high/data/m25_paper_orders.json", "agents/opus-5.5-high/reports/m25-paper.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9626"
+title = "The vacua of R9621 leave two d pairs massless through five vevs, allow QdL and LLe with one vev and have no matter parity"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9621"]
+assumptions = ["RESERVED TESTS, list pushed before any mass: vacuum 1 fails two (charm suppressed by powers, no light d)", "vacuum 2 was built AFTER seeing that; its note was written before computing but reached the branch after the results, so it does NOT count as a reserved test", "an exact parity was looked for in two small families only: no D = 0, not an exclusion", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9600_r9654_stored_data_of_integration_45", "agents/opus-5.5-high/scripts/m25_paper_test.py", "agents/opus-5.5-high/scripts/m25_paper_model.py", "agents/opus-5.5-high/scripts/m25_paper_vacuum.py", "agents/opus-5.5-high/scripts/m25_paper_exact.py", "agents/opus-5.5-high/scripts/m25_paper_masses.py", "agents/opus-5.5-high/scripts/m25_paper_orders.py", "agents/opus-5.5-high/scripts/m25_paper_search.py", "agents/opus-5.5-high/data/m25_paper_model.json", "agents/opus-5.5-high/data/m25_paper_orders.json", "agents/opus-5.5-high/reports/m25-paper.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9627"
+title = "M25: the separated top coupling is a product of three vevs, about 0.002 times an uncomputed coefficient at vevs of 0.1"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9621"]
+assumptions = ["about 0.5 is needed; whether D, E and v can be of order one with the series under control is open", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9600_r9654_stored_data_of_integration_45", "agents/opus-5.5-high/scripts/m25_paper_test.py", "agents/opus-5.5-high/scripts/m25_paper_model.py", "agents/opus-5.5-high/scripts/m25_paper_vacuum.py", "agents/opus-5.5-high/scripts/m25_paper_exact.py", "agents/opus-5.5-high/scripts/m25_paper_masses.py", "agents/opus-5.5-high/scripts/m25_paper_orders.py", "agents/opus-5.5-high/scripts/m25_paper_search.py", "agents/opus-5.5-high/data/m25_paper_model.json", "agents/opus-5.5-high/data/m25_paper_orders.json", "agents/opus-5.5-high/reports/m25-paper.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9645"
+title = "A relation between the forces without any heavy pair mass exists iff the (k, l) vectors of all heavy kinds lie on one line; among standard kinds only d and L share one"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8446", "R8660"]
+assumptions = ["IMPOSED: one universal axion, k_Y = 5/3, small string thresholds, exact charges; heavy masses free between the superpartner scale and the string scale", "the extra force bosons of a larger group are at the string scale; a lighter one is one more unknown", "masses taken as independent; inside one model see R9648", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9600_r9654_stored_data_of_integration_45", "agents/opus-5.5-high/scripts/relations11_test.py", "agents/opus-5.5-high/scripts/relations11.py", "agents/opus-5.5-high/data/relations11.json", "agents/opus-5.5-high/reports/relations-11.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9646"
+title = "Hidden, gravitational, cubic and discrete anomalies add no relation free of unknowns when d, L and one more kind of pair are heavy"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9645", "R9032"]
+assumptions = ["each hidden group adds one equation and one unknown, its coupling; the gravitational one, the masses of all singlets", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9600_r9654_stored_data_of_integration_45", "agents/opus-5.5-high/scripts/relations11_test.py", "agents/opus-5.5-high/scripts/relations11.py", "agents/opus-5.5-high/data/relations11.json", "agents/opus-5.5-high/reports/relations-11.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9647"
+title = "197 of 205 stored A2^3 contents have no force relation free of heavy masses; the other 8 have only d and L pairs and miss the forces by at least 2.25 whatever the masses of the pairs"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9645", "R8663"]
+assumptions = ["IMPOSED: one universal axion, k_Y = 5/3, small string thresholds, exact charges; heavy masses free between the superpartner scale and the string scale", "integers for the 197; ONE LOOP for the miss, one common superpartner scale from 1 TeV to 1e13 GeV", "the 8: 055D28AF51EB, 208B85BDF2AB, 083DA8A8EB09, 197476FC657A, 0BE68C5B3269, 25A5D8425BA3, 181AC387A340, 20DCB85575CD", "SEEN WHILE INTEGRATING: the report says any vacuum; that needs the extra force boson of the larger group at the string scale. With that boson near 2e12 GeV the forces of the eight do meet (relations11_vector.py), so they are set aside, not excluded", "case of equality of the known bound R8663", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9600_r9654_stored_data_of_integration_45", "agents/opus-5.5-high/scripts/relations11_test.py", "agents/opus-5.5-high/scripts/relations11.py", "agents/opus-5.5-high/data/relations11.json", "agents/opus-5.5-high/scripts/relations11_vector.py", "agents/opus-5.5-high/reports/relations-11.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9648"
+title = "In six stored families of M15 and 3992656066ED with fixed W no combination of the forces stays constant"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9645"]
+assumptions = ["part of the coefficients is DRAWN and the points are not exact vacua", "three points in each family; smallest sine of the angle between the two displacements 0.29", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9600_r9654_stored_data_of_integration_45", "agents/opus-5.5-high/scripts/relations11_test.py", "agents/opus-5.5-high/scripts/relations11.py", "agents/opus-5.5-high/data/relations11.json", "agents/opus-5.5-high/reports/relations-11.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9649"
+title = "The proton bound on the d pairs of M15 leaves alpha_3 between 0.09 and at least 0.5: J is measured, not predicted"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9645", "R8687"]
+assumptions = ["PREDECLARED TEST (commit 3699f80a) THAT FAILED: a width under 0.05 was asked, more than 0.4 came out", "one loop, 0.4 of allowance in each 1/alpha; 0.5 is the edge of the grid, not a bound", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9600_r9654_stored_data_of_integration_45", "agents/opus-5.5-high/scripts/relations11_test.py", "agents/opus-5.5-high/scripts/relations11.py", "agents/opus-5.5-high/data/relations11.json", "agents/opus-5.5-high/reports/relations-11.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9650"
+title = "With one light Q pair and no heavy u or octet the d pairs add up to at least 24 to 27 in ln(M_s/m_d) for any superpartner scale"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8660", "R8743"]
+assumptions = ["IMPOSED: one universal axion, k_Y = 5/3, small string thresholds, exact charges; heavy masses free between the superpartner scale and the string scale", "one loop; 29.4 with no allowance, 26.9 with 0.4 in 1/alpha, 24.3 with other heavy Q pairs", "SEEN WHILE INTEGRATING: extra force bosons at the string scale; a lighter one lifts the ceiling of the superpartner scale and lowers this floor (18.5 at m_S = 1e13 GeV, no allowance)", "thresholds that depend on the internal size are not included and could break it", "excludes no stored content; the four points of M15 that close the forces satisfy it (31 to 53)", "INEQUALITY, no measured number reproduced", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9600_r9654_stored_data_of_integration_45", "agents/opus-5.5-high/scripts/relations11_test.py", "agents/opus-5.5-high/scripts/relations11.py", "agents/opus-5.5-high/data/relations11.json", "agents/opus-5.5-high/scripts/relations11_vector.py", "agents/opus-5.5-high/reports/relations-11.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9651"
+title = "With one light Q pair and heavy pairs of kinds d, L and e only, superpartners weigh at most 2e9 GeV; 11 stored contents"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9650", "R8743"]
+assumptions = ["agrees with R8743 (6e8 GeV, 1.6e9 with allowance): the same ceiling with a larger allowance, now for 11 contents", "needs the extra force boson at the string scale: a lighter one removes the ceiling (relations11_vector.py)", "one loop; 2e11 GeV with a weak triplet, 3e12 or more with other Q pairs", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9600_r9654_stored_data_of_integration_45", "agents/opus-5.5-high/scripts/relations11_test.py", "agents/opus-5.5-high/scripts/relations11.py", "agents/opus-5.5-high/data/relations11.json", "agents/opus-5.5-high/scripts/relations11_vector.py", "agents/opus-5.5-high/reports/relations-11.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9652"
+title = "With one light Q and only d and L pairs heavy the forces fix the superpartner scale at 4e8 to 1.1e9 GeV; no stored content does it"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9645", "R8743"]
+assumptions = ["the only number free of J in this class; NOT blind: the crossing was already known", "extra force bosons at the string scale", "one loop, 1/alpha of the string from 4 to 24", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9600_r9654_stored_data_of_integration_45", "agents/opus-5.5-high/scripts/relations11_test.py", "agents/opus-5.5-high/scripts/relations11.py", "agents/opus-5.5-high/data/relations11.json", "agents/opus-5.5-high/reports/relations-11.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9653"
+title = "E - (8/3) N of an axion equals twice the winding of the phase of J1, with or without supersymmetry"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8240"]
+assumptions = ["J1 = mu det Y_e / det Y_d times the heavy masses; checked in 300 random charge sets", "a fixed J gives E/N = 8/3, but so does an axion that turns only u pairs: not a strong prediction", "HYPOTHESIS: the axion does not turn W nor the superpartner masses", "E/N = 8/3 is KNOWN: arXiv:2206.07053 and arXiv:2410.03820; whether the link with J of the forces is published was not looked for, no claim of novelty", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9600_r9654_stored_data_of_integration_45", "arXiv:2206.07053", "arXiv:2410.03820", "agents/opus-5.5-high/scripts/relations11_test.py", "agents/opus-5.5-high/scripts/relations11.py", "agents/opus-5.5-high/data/relations11.json", "agents/opus-5.5-high/reports/relations-11.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9654"
+title = "Without supersymmetry the phase part of the anomaly relation survives and the size part is no longer protected"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9653", "R8920"]
+assumptions = ["at one loop the size relation still holds as a definition", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9600_r9654_stored_data_of_integration_45", "agents/opus-5.5-high/scripts/relations11_test.py", "agents/opus-5.5-high/scripts/relations11.py", "agents/opus-5.5-high/data/relations11.json", "agents/opus-5.5-high/reports/relations-11.md", "notes/e6-transposition-331.md"]

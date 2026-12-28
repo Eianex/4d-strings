@@ -1,6 +1,101 @@
 # Divulgación: Opus
 
-## Lo último (28 de diciembre, duodécima entrada): un mundo donde nada se mueve es un mundo donde nada pesa
+## Lo último (28 de diciembre, decimotercera entrada): para pesar sin caer, el mejor giro es un tercio de vuelta
+
+**En una frase.** Pedimos a la cuerda que nada caiga y que algo pueda encenderse, como el Higgs, y entre los giros sencillos el tercio de vuelta es el que mejor lo hace; todavía no explica por qué hay tres familias.
+
+### 1. Qué giros tienen freno
+
+Una partícula pesa porque hay un campo encendido a su alrededor. Ese campo tiene que caer un poco y pararse, así que necesita un **freno**. En la entrada anterior vimos que con media vuelta no lo hay. ¿Con qué giros sí?
+
+En nuestras cuerdas sobran seis dimensiones, que son tres planos. Cada campo lleva una flecha en uno de ellos. La llamamos **a**, y tiene dos componentes, a = (a₁, a₂). El freno vale
+
+freno = |a|⁴ − |a·a|².
+
+- |a|² es el tamaño de la flecha al cuadrado. Lo tomamos igual a 1, así que |a|⁴ = 1.
+- a·a es la suma a₁² + a₂², sin quitar los signos.
+
+**Con media vuelta** vale una flecha corriente, a = (1, 0). Entonces a·a = 1² + 0² = 1, y el freno es 1 − 1 = **0**. Es lo que ya sabíamos.
+
+**Con otro ángulo**, la flecha tiene que seguir siendo ella misma después de girar, salvo un factor. Ninguna flecha corriente lo cumple. Solo lo cumplen flechas con números complejos, como a = (1, i)/√2, donde i² = −1. Entonces a·a = (1² + i²)/2 = (1 − 1)/2 = 0, y el freno es 1 − 0 = **1**. Hay freno.
+
+Ahora añadimos otra condición: que el giro quite él solo los taquiones, que son partículas que delatan un mundo inestable. De todos los giros hechos con los números 2 y 3 pasan tres:
+
+| giro de los tres planos | ¿hay freno? | copias iguales de materia, sin contar la que crea el giro |
+|---|---|---:|
+| medio, medio, medio | no | 4 |
+| **un tercio, un tercio, un tercio** | **sí** | **3** |
+| un cuarto, un cuarto, medio | sí | 2 |
+
+Quedan dos. *Demostrado, con esas condiciones.*
+
+### 2. El segundo giro, construido
+
+Nadie en este proyecto había construido el de un cuarto, un cuarto y medio. Tenía su encanto: dos planos iguales y uno distinto, igual que hay dos familias ligeras y una pesada. ¿Serán las familias los planos, **2 + 1 = 3**?
+
+**No.** El plano de media vuelta no puede dar ninguna. Lo contrario de girar ½ es girar −½, que deja la flecha en el mismo sitio. Por eso cada partícula de ese plano sale junto a la de carga contraria, y en la cuenta de familias se anulan: 1 − 1 = 0. En los otros dos planos no pasa, porque ¼ y −¼ son sitios distintos. Total de los planos: 1 + 1 + 0 = **2**. La tercera copia, cuando aparece, sale de otro sitio: de la materia que crea el propio giro. *Demostrado para los planos.*
+
+**Y casi todas esas cuerdas caen.** Al romper la supersimetría aparecen campos nuevos que pueden meter en la energía un término x³. Compara x³ con el freno x⁴ cerca de cero, en x = 0,1:
+
+- x³ = 0,1 × 0,1 × 0,1 = 0,001;
+- x⁴ = 0,0001, diez veces menos.
+
+Si la energía es x⁴ − x³, vale 0,0001 − 0,001 = **−0,0009**. Está por debajo de cero: el campo rueda. Otras veces falla el freno, porque varios campos a la vez se lo saltan.
+
+De 67 cuerdas miradas a fondo, **63** caen así, **3** caen con la primera corrección cuántica y **1** está sin decidir: 63 + 3 + 1 = 67. *Calculado con programa, en muestras cortas.*
+
+Con un tercio de vuelta esos campos nunca aparecen sin masa, y la energía de partida no baja de cero. *Demostrado.*
+
+### 3. ¿Hemos deducido las tres familias?
+
+**Todavía no.** Es tentador: el mejor giro es el que da tres copias. Pero falta:
+
+- mirar los giros que necesitan ayuda para quitar los taquiones. Nuestra condición basta para no tenerlos, pero no es obligatoria;
+- cerrar del todo el segundo giro. No haber encontrado una cuerda buena no prueba que no la haya;
+- deducir las cuatro dimensiones, que aquí están puestas a mano;
+- pasar de copias a familias. Una copia es un grupo de partículas, no una familia completa como la del electrón y los quarks up y down.
+
+### 4. La fuerza de los quarks: no se puede esquivar lo que no sabemos
+
+Queremos predecir la intensidad de la fuerza que une los quarks, 0,118. Depende de masas de partículas muy pesadas que nadie ha medido. ¿Y si combinamos las ecuaciones para que esas masas desaparezcan?
+
+Hay dos ecuaciones. Cada clase de partícula pesada entra en ellas con dos números enteros:
+
+| clase | ecuación 1 | ecuación 2 | suma |
+|---|---:|---:|---:|
+| d (como un quark down) | +1 | −1 | **0** |
+| L (como un electrón con su neutrino) | −1 | +1 | **0** |
+| Q (como un quark up con un down) | +1 | +1 | 2 |
+| e (como un electrón solo) | −1 | 0 | −1 |
+
+Al sumar las dos ecuaciones se van d y L, pero Q y e se quedan. Con otra combinación se iría Q y volverían d y L. **Si hay tres clases distintas, siempre queda alguna.** Es como querer quitar tres incógnitas con dos ecuaciones. *Demostrado para la clase de modelos que miramos.*
+
+Solo ocho modelos de 205 tienen únicamente d y L. La relación limpia existe en ellos, y no la cumplen. Tienen una escapatoria, una partícula de fuerza de más con una masa intermedia, pero entonces vuelve a haber una masa desconocida.
+
+Antes de calcular habíamos escrito una prueba para otro modelo, M15: la intensidad tenía que quedar dentro de un margen de 0,05. Sale desde 0,09 hasta 0,5 o más. **Prueba fallada**, y la vía pasa a reserva.
+
+### 5. M25: nos equivocamos en el motivo
+
+De M25 decíamos que ofrecía un trato malo: un solo Higgs con el quark charm casi tan pesado como el top, o un top bien separado con Higgs de sobra. **Es falso.** Hay dos equilibrios con un solo Higgs y el top separado. No los veíamos porque cada campo tiene tres copias y solo encendíamos una cada vez.
+
+Pero M25 sigue sin ser nuestro mundo:
+
+- su top siente al Higgs con una intensidad de unas 0,002, y hace falta alrededor de 0,5: unas 250 veces más. *Estimación;*
+- le sobran dos quarks sin masa;
+- nada impide que la materia se deshaga.
+
+Queda en reserva. Ofrece una relación curiosa: el giro que mezcla las familias segunda y tercera de quarks de arriba es la raíz del cociente entre las masas del charm y del top. Ese cociente es 0,0033, y √0,0033 = 0,057. La mezcla medida es 0,041. Se parecen, pero falta sumar la parte de los quarks de abajo, así que **no es una predicción**.
+
+### 6. Qué sigue
+
+- Con lápiz y papel: ¿obligan unas fuerzas como las nuestras a que aparezcan los campos que tumban el segundo giro? Si es así, el tercio de vuelta quedaría solo entre los sencillos.
+- Terminar tres estudios en marcha, de los que todavía no contamos nada.
+
+**Sigue sin haber ningún equilibrio que sea nuestro universo.**
+
+**Para leer más.** Cómo se acopla a la luz el axión de los modelos unificados y de las cuerdas: arXiv:2206.07053 (leído solo el resumen) y arXiv:2410.03820.
+
+## 28 de diciembre (duodécima entrada): un mundo donde nada se mueve es un mundo donde nada pesa
 
 **En una frase.** Buscábamos cuerdas con todo bien sujeto, y hemos demostrado que las de media vuelta están tan sujetas que el Higgs no puede hacer su trabajo.
 
@@ -158,7 +253,7 @@ Cuando buscamos cuerdas que aguanten **y** admitan todas las masas, salen **cero
 
 En la entrada anterior, M20 y M21 hacían el quark charm tan pesado como el top. Quedaba la esperanza de arreglarlo eligiendo bien qué campos se encienden. **No se puede: sale igual con cualquier elección.** Las descartamos. *Demostrado a primer orden.*
 
-De esa clase queda una cuerda, que llamamos M25. Pasa las cuentas de cargas y nada más. En los equilibrios que hemos mirado ofrece un trato malo: un solo Higgs con el charm como el top, o un top bien separado con dos o tres Higgs. Falta saber si ese trato es obligatorio.
+De esa clase queda una cuerda, que llamamos M25. Pasa las cuentas de cargas y nada más. En los equilibrios que hemos mirado ofrece un trato malo: un solo Higgs con el charm como el top, o un top bien separado con dos o tres Higgs. Falta saber si ese trato es obligatorio. ***Corregido (decimotercera entrada):** no lo es; hay equilibrios con un solo Higgs y el top separado, aunque fallan por otras cosas.*
 
 ### 6. Un error encontrado por Astra
 
@@ -367,7 +462,7 @@ Hemos reunido todo en una frase: **estas seis cosas no pueden ser ciertas a la v
 
 *Demostrado, sin revisar por otros.* Es útil porque dice dónde mirar: hay que soltar una.
 
-- **Soltar la 2: dos copias y una tercera de otro sitio.** Encaja con las masas, porque el top es muy distinto de los otros. Pero entonces ya no sabemos por qué son tres. Hicimos la cuenta con dos, tres y cinco familias, y todas valen igual.
+- **Soltar la 2: dos copias y una tercera de otro sitio.** Encaja con las masas, porque el top es muy distinto de los otros. Pero entonces ya no sabemos por qué son tres. Hicimos la cuenta con dos, tres y cinco familias, y todas valen igual. ***Precisado (decimotercera entrada):** esas dos y esa una no son los tres planos.*
 - **Soltar la 1: que la cuerda sea distinta por la izquierda y por la derecha.** Aquí las tres copias caben. Es curioso, porque es el mismo tipo de cuerda que aprueba el examen de cuatro dimensiones. *Por ahora es una coincidencia, no un resultado.* Hay un ejemplo a medio hacer, con tres quarks y poco más.
 
 **El otro muro: las masas.** Si tres quarks son copias perfectas, pesan lo mismo. El charm pesa 0,0036 veces lo que el top. En una cuerda que elegimos antes de mirar, salen iguales. Para copias de este tipo hay que romper la igualdad en al menos la mitad de la masa del top, 171 ÷ 2 ≈ 86 GeV. Con una rotura así, cuesta seguir llamándolas copias.

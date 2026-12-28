@@ -630,9 +630,25 @@ Todo descansa en dos productos de nueve y once campos que no están calculados. 
 Resultado: si en un orden de los campos no queda ningún término permitido, el número es cero en todos, sin calcular ninguna integral.
 Vale con dos campos de punto fijo como mucho, y que la prueba no diga cero no garantiza que no lo sea. Hay que pasarla por las ecuaciones y por las masas antes de buscar un equilibrio.
 
-@numeroj|relacion|condition|V|M|Masas, Higgs y fuerzas con supercompañeras: el número J|α₃ entre 0,119 y 0,129 si J = 1; medido, 0,118|28 dic|agents/opus-5.5-high/reports/relations-6.md; R9020-R9023; R9026; R9027; R9029; R9032; agents/opus-5.5-high/reports/relations-9.md; R9320-R9324; R9330; agents/opus-5.5-high/reports/relations-10.md; R9504; R9505
+@numeroj|relacion|condition|V|M|Masas, Higgs y fuerzas con supercompañeras: el número J|α₃ entre 0,119 y 0,129 si J = 1; medido, 0,118|28 dic|agents/opus-5.5-high/reports/relations-6.md; R9020-R9023; R9026; R9027; R9029; R9032; agents/opus-5.5-high/reports/relations-9.md; R9320-R9324; R9330; agents/opus-5.5-high/reports/relations-10.md; R9504; R9505; agents/opus-5.5-high/reports/relations-11.md; R9645; R9649
 Vivo, como relación: las cargas atan esas masas a las fuerzas exactamente. Solo da un número si el equilibrio fija J; ya se sabe qué condición hace falta y ningún modelo la cumple entera.
-Que J valga 1 es una suposición; con ella la intensidad del color casi acierta, pero sabíamos que saldría cerca y hay un contraejemplo con J libre. Hace falta un modelo con una sola combinación neutra de campos. Supone cargas U(1) exactas, un axión que actúa igual en las tres fuerzas y supersimetría. La idea central es de Nir (1995).
+Que J valga 1 es una suposición; con ella la intensidad del color casi acierta, pero sabíamos que saldría cerca y hay un contraejemplo con J libre. Hace falta un modelo con una sola combinación neutra de campos. Tampoco se puede quitar J de la cuenta: en M15 la fuerza fuerte puede ir de 0,09 a 0,5 o más. Supone cargas U(1) exactas, un axión que actúa igual en las tres fuerzas y supersimetría. La idea central es de Nir (1995).
+
+@jsin|numeroj|question|R|M|Una relación entre masas, protón y fuerzas sin J|197 de 205 contenidos no la tienen; la prueba declarada antes pedía un ancho de 0,05 y sale más de 0,4|28 dic|agents/opus-5.5-high/reports/relations-11.md; R9645; R9646; R9648; R9649; R9654
+En reserva: si sobran parejas d, L y de otra clase, toda relación contiene alguna masa pesada que no se mide.
+Demostrado con las cargas para hipercarga 5/3 y un solo axión que actúa igual en las tres fuerzas. Se reabre con un modelo donde solo sobren parejas d y L junto a una Q ligera, con una simetría que iguale las masas pesadas o con una medida del axión.
+
+@jocho|jsin|class|A|C|Los ocho contenidos con solo parejas d y L|fallan por 2,25 o más; el límite es 0,5|28 dic|agents/opus-5.5-high/reports/relations-11.md; R9647
+Apartados por las fuerzas: son los únicos con una relación sin masas pesadas, y no la cumplen pesen lo que pesen sus parejas.
+La salida es un bosón de fuerza de más, del grupo mayor que contiene al Modelo Estándar: hacia 2·10¹² GeV las fuerzas sí se juntan. Entonces su masa es otra incógnita. Son 055D28AF51EB, 208B85BDF2AB, 083DA8A8EB09, 197476FC657A, 0BE68C5B3269, 25A5D8425BA3, 181AC387A340 y 20DCB85575CD. A primer orden y con supercompañeras de 1 TeV o más.
+
+@jqdl|jsin|question|O|C|Una Q ligera y solo parejas d y L pesadas|supercompañeras entre 4·10⁸ y 1,1·10⁹ GeV; ningún contenido guardado|28 dic|agents/opus-5.5-high/reports/relations-11.md; R9650-R9652
+Abierto, sin ejemplo: es el único caso que daría un número sin J, la masa de las supercompañeras.
+Con una Q ligera y sin parejas u ni octeto pesados hay además un suelo para lo ligeras que son las parejas d. No excluye ningún contenido guardado, y M15 lo cumple. Todo a primer orden y con los bosones de fuerza de más en la escala de la cuerda.
+
+@jaxion|jsin|condition|O|D|El axión como segunda medida de J|E/N = 8/3 si J está fijo|28 dic|agents/opus-5.5-high/reports/relations-11.md; R9653
+Abierto: la relación es exacta, pero falta medirla, y no distingue J fijo de un axión que solo gire parejas u.
+E y N dicen cuánto se acopla el axión a la luz y al color. El valor 8/3 ya estaba publicado (arXiv:2206.07053 y 2410.03820). Lo que añadimos es que la desviación cuenta cuánto gira la misma J de las fuerzas; no reclamamos que sea nuevo.
 
 @tresproton|numeroj|condition|S|D|El protón se protege solo si 3 divide a las familias|441 casos sin fallo; ninguno de 205 contenidos lo cumple con todo roto|28 dic|agents/opus-5.5-high/reports/relations-6.md; R9024; R9025; R9031; agents/opus-5.5-high/reports/relations-7.md; R9120-R9126
 Resultado demostrado, pero no explica las tres familias: ese 3 es el orden de la simetría, disfrazado.
@@ -698,9 +714,9 @@ Código A2875013B181, sin terminación; hasta el 27 de diciembre se le llamó a 
 Apartados: con el protón a salvo el mejor falla por 1,37 en las fuerzas; sin mirarlo, por 0,81. Hacen falta unas décimas.
 Son de cinco modelos: 774B35, M15, M17, D5399B y B33DCE. Energía cortada a grado 9 o 10 y números altos sorteados. Los siete de M15 cumplen a ese grado sus 28 ecuaciones, que antes estaban a medias. Son búsquedas locales: no prueban que no se pueda. Después, M15 ha dado dos puntos con las dos cosas, con números sorteados.
 
-@pesadas|fuerzaprot|condition|O|M|La escala de las supercompañeras: ¿hacia 10⁹ GeV?|838 modelos; ventana en 13 de 15 a un lazo y 11 de 15 a dos|27 dic|agents/opus-5.5-high/reports/high-scale.md; R8740-R8746; R8751; R8752; agents/opus-5.5-high/reports/m16.md; R8644; R8645
+@pesadas|fuerzaprot|condition|O|M|La escala de las supercompañeras: ¿hacia 10⁹ GeV?|838 modelos; ventana en 13 de 15 a un lazo y 11 de 15 a dos|27 dic|agents/opus-5.5-high/reports/high-scale.md; R8740-R8746; R8751; R8752; agents/opus-5.5-high/reports/relations-11.md; R9651; agents/opus-5.5-high/reports/m16.md; R8644; R8645
 Abierto, con condiciones: las tres fuerzas y la masa del Higgs caben con una misma escala, pero no la predicen. Entran seis números y salen cinco.
-La preferencia de las fuerzas no viene de los modelos, sino de la pareja Q ligera que deja la simetría que protege al Higgs y al protón; sin ella prefieren lo que ven los aceleradores. Con esa Q y solo parejas d, L y e hay un techo: unos 6·10⁸ GeV a un lazo y 10⁹ a dos, pesen lo que pesen. El extremo de abajo depende mucho de cuánto se deje aligerar a las demás. El Higgs acepta casi cualquier escala. Se pierde la razón de que el Higgs sea ligero y la materia oscura habitual. La coincidencia ya se había publicado en 2012 y 2013. Es lo que permiten las cargas. Dos puntos de M15, con números sorteados y sin control, juntan las fuerzas con compañeras de unos 10⁸ GeV, pero su bottom no es el que pide el Higgs.
+La preferencia de las fuerzas no viene de los modelos, sino de la pareja Q ligera que deja la simetría que protege al Higgs y al protón; sin ella prefieren lo que ven los aceleradores. Con esa Q y solo parejas d, L y e hay un techo: unos 6·10⁸ GeV a un lazo y 10⁹ a dos (2·10⁹ con más margen de error), pesen lo que pesen. El extremo de abajo depende mucho de cuánto se deje aligerar a las demás. El Higgs acepta casi cualquier escala. Se pierde la razón de que el Higgs sea ligero y la materia oscura habitual. La coincidencia ya se había publicado en 2012 y 2013. Es lo que permiten las cargas. Dos puntos de M15, con números sorteados y sin control, juntan las fuerzas con compañeras de unos 10⁸ GeV, pero su bottom no es el que pide el Higgs.
 
 @techoprot|pesadas|condition|O|E|Esa escala y la vida del protón|15 modelos abiertos a un lazo, 12 a dos|27 dic|agents/opus-5.5-high/reports/high-scale.md; R8747-R8749
 Abierto, como estimación: con la simetría de orden 3 el protón aguanta si las parejas d peligrosas pesan unos 3·10¹⁵ GeV, y las fuerzas todavía caben.

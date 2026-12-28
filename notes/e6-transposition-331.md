@@ -6612,7 +6612,7 @@ Informe: `asym-planes-2.md`. Continúa la sección 346. Supersimétrico, orden �
 
 - **M20 y M21**, rehechas con otro programa (R9540): mismo espectro; paridad exacta. Caen por R9545 y por las fuerzas; en M20 sale además m_μ = m_τ.
 - **a 23** solo tiene d de los planos: cae (R9553). **a 17** pasa los quarks por cargas y falla las fuerzas: apartada.
-- **M25 = A₅⁴D₄ c 45, k_Y = 11/3: pasa solo cuentas.** En 35 de 36 vacíos limpios queda un par de Higgs hasta seis vevs, con charm del orden del top (R9555). Con H_u solo de los puntos y top separado, dos o tres pares (R9556): 72 de 104 casos sin solución, 32 así. *Numérico, no teorema.*
+- **M25 = A₅⁴D₄ c 45, k_Y = 11/3: pasa solo cuentas.** En 35 de 36 vacíos limpios queda un par de Higgs hasta seis vevs, con charm del orden del top (R9555). Con H_u solo de los puntos y top separado, dos o tres pares (R9556): 72 de 104 casos sin solución, 32 así. *Numérico, no teorema.* *Corregido (sección 357): vale solo con cada vev en una copia; hay vacíos con un par y top separado.*
 - **F = 0 (R9554)** término a término hasta cuatro campos; D = 0 en las direcciones que conmutan.
 - «Ajusta» en R9548 es permitido, no predicho: de 12 a 16 números para 5 o 6 datos.
 - *Corregido con los datos guardados:* 25 y no 23 (R9552); 180 y no 182 (R9551).
@@ -6655,7 +6655,7 @@ Informe: `nosusy-half.md`. Continúa las secciones 349 y 350. Un lazo, dilatón 
 
 **Para el origen (R9434).** «Todo fijado» y «hay masas» tiran en sentidos opuestos. La condición tiene que admitir campos frenados por D². La comparación de D = 4 con D = 8 no cambia.
 
-**No cubre:** giros izquierdos, (¼,¼,½), Z₂ × Z₂, un mínimo a distancia de M_s, dinámica fuerte oculta.
+**No cubre:** giros izquierdos, (¼,¼,½) (construido en la sección 355), Z₂ × Z₂, un mínimo a distancia de M_s, dinámica fuerte oculta.
 
 ## 353. R9500 a R9510: S no queda fijo en los puntos límite
 
@@ -6707,6 +6707,85 @@ Informe: `review-astra.md`. Notas revisadas: `astra-chiral-gap.md` y `astra-doub
 
 **Vacíos buenos: ninguno.**
 
+## 355. R9600 a R9613: qué giros derechos dejan campos frenados, y el giro (¼,¼,½)
+
+Informe: `nosusy-quarter.md`. Continúa las secciones 349 y 352. Sin supersimetría, dilatón suelto. Masas² en g²M_s²/(96π²).
+
+| impuesto | deducido | contraejemplo, ¿buscado? |
+|---|---|---|
+| sin giro izquierdo | cuártico de un escalar sin girar ∝ \|a\|⁴ − \|a·a\|²: cero si a es real (R9600) | demostración; revisa y generaliza R9581 |
+| además S ≥ 1 | frenan solo (⅓,⅓,⅓) y (¼,¼,½) (R9601) | S < 1, giros izquierdos y Z₂ × Z₂: **sin mirar** |
+| (¼,¼,½) | puntos D₆, D₄A₁², A₃²; hace falta h (R9603) | lista completa |
+| lo mismo | el plano de ½ no da materia quiral; neto sin girar par (R9604) | demostración; 25 parejas |
+| ningún escalar impar (creado por h) sin masa | V de árbol ≥ 0 (R9606) | demostración |
+
+- **Espectros (R9605):** 222 quirales sin taquión ni neutros: 43 en D₆, 176 en D₄A₁², 3 en A₃². En D₆ todos los netos son 2.
+- **D₆:** 40 con escalares impares caen al árbol, 25 por cúbicos y 15 por cuártico medio de −0,056 a −0,141 (R9607). Los 3 sin ellos caen a un lazo: −166,8, −148,5 y −70,7 (R9609).
+- **A₃²:** A₇A₅A₃A₁, sin escalares impares y **sin masas calculadas**: sin decidir (R9608).
+- **Tres Q (R9611):** 23 espectros, 25 parejas SU(3) × SU(2): 9 con 2 sin girar + 1 girada, 16 con las tres giradas. Los 23 tienen cúbicos: caen. En 2 de las 9 solo la girada tiene acoplo cúbico (R9613).
+- **Sin nada encendido** ningún fermión gana masa en D₆ y D₄A₁² (R9602, *numerical*, bajado desde *symbolic*). En A₃² no está cubierto.
+- **(⅓,⅓,⅓) cumple R9606 siempre.** *Visto al integrar:* con h_R = 1/2 y energía de punto cero 1/3 queda (r + v)² = 1/3, con solución única (⅓,⅓,⅓): todos los escalares girados sin masa tienen la misma paridad.
+
+| | ½ ½ ½ | ⅓ ⅓ ⅓ | ¼ ¼ ½ |
+|---|---|---|---|
+| campos frenados | no | sí | sí |
+| V de árbol ≥ 0 | sin cúbicos en 260 de 260; cuártico sin mirar | siempre | casi nunca |
+| copias sin girar | 4 | 3 | 2 |
+
+**Para el origen (*heuristic*).** Estabilidad y campos frenados señalan el tercio de vuelta entre los giros con S ≥ 1. **No deduce tres:** S ≥ 1 es suficiente y no necesario, (¼,¼,½) no está cerrado, D = 4 está impuesto y una copia no es una familia.
+
+## 356. R9645 a R9654: J no se puede eliminar
+
+Informe: `relations-11.md`. Continúa la sección 353. k_Y = 5/3, un axión universal, un lazo.
+
+| impuesto | deducido | contraejemplo, ¿buscado? |
+|---|---|---|
+| masas pesadas libres | hay relación sin ellas ⇔ sus (k, l) están en una recta: solo d y L (R9645) | demostración |
+| anomalías ocultas, gravitatoria, cúbicas, discretas | cada una trae su incógnita (R9646) | demostración |
+| 205 contenidos | 197 sin relación; 8 con ella fallan ≥ 2,25 (R9647) | los 205 |
+| W fijo, seis familias de M15 y 3992656066ED | ninguna combinación quieta (R9648) | seno mínimo 0,29; coeficientes en parte sorteados |
+
+- **Prueba declarada antes (3699f80a), fallada:** ancho de α₃ en M15 menor de 0,05; sale de 0,09 a ≥ 0,5 (R9649).
+- **Una Q ligera, sin u ni octeto pesados:** Σ ln(M_s/m_d) ≥ 24 a 27 (R9650). Solo d, L y e: m_S ≤ 2·10⁹ GeV en 11 contenidos (R9651); es el techo de R8743 con más margen. Solo d y L: m_S de 4·10⁸ a 1,1·10⁹ GeV, sin ejemplo (R9652).
+- **Axión (R9653):** E − (8/3)N = 2 × (vueltas de la fase de J₁). El 8/3 es conocido (arXiv:2206.07053, 2410.03820).
+- **Sin supersimetría** sobrevive la parte de fases (R9654, *heuristic*).
+
+**Alcance estrechado al integrar.** Los contenidos traen un bosón de fuerza de más, que se come una pareja e. El informe lo pone en M_s sin decirlo. Un multiplete vectorial con masa cuenta −2 parejas e, (k, l) = (2, 0). Con él hacia 2·10¹² GeV los ocho contenidos cierran con fallo 0,00 (`relations11_vector.py`), el techo de m_S desaparece y el suelo de las d baja (18,5 a m_S = 10¹³ GeV). Los ocho quedan apartados. R9645 y R9646 no cambian.
+
+*Corregido:* A2875013B181 es M17. Contenidos con igualdad posible de masas de Q, u, e, octeto y triplete: 50, BD376B8C326D, M18, M17 y M1. Sin simetría conocida que la dé.
+
+## 357. R9620 a R9627: en M25 un Higgs y un top separado sí van juntos
+
+Informe: `m25-paper.md`. Corrige la sección 351. Supersimétrico, orden árbol.
+
+| impuesto | deducido | contraejemplo, ¿buscado? |
+|---|---|---|
+| M25, F con 3 y 4 campos, D = 0 completo | dos vacíos con un par ligero y H_u de los puntos (R9620, R9621) | es el contraejemplo de la disyuntiva de R9555 y R9556 |
+| cada vev en una copia | 480 casos, ninguno (R9622) | programa entero, numérico |
+| Q y u solo de los planos | [hX] = [P]: el H_u ligero lleva P del orden del top (R9623) | a 17 no cumple la hipótesis |
+| M25, vevs pequeños | m_u = 0 y tan θ₂₃ = √(m_c/m_t) (R9624, R9625) | falla con vevs de 0,1 |
+
+- **Vacíos:** ΣD²/2 = 10⁻¹⁶⁴ con 80 cifras; F = 0 por estructura. **Desde siete campos, abierto.** Queda SU(4)′ × U(1) en el primero y SU(4)′ en el segundo.
+- **Fallos (R9626, R9627):** dos parejas d sin masa hasta cinco vevs, QdL y LLe con un vev, sin paridad de materia, top ≈ 0,002 × un coeficiente sin calcular (*heuristic*).
+- **Reservados (c604d46c):** el vacío 1 falla dos. El vacío 2 es posterior y su nota llegó tarde a la rama: **no cuenta**.
+- Sin calcular: κ (siete campos frente a cuatro y seis), quarks de abajo, leptones, fuerzas.
+
+| clase | estado | motivo |
+|---|---|---|
+| (⅓,⅓,⅓) con campos frenados | vivo, como clase | R9601, R9606; ningún modelo bueno (R9587) |
+| (¼,¼,½) en D₆ | apartado | netos pares; caen las 43 |
+| (¼,¼,½) en D₄A₁² y A₃² | abierto | tres Q en espectros que caen; una sin decidir |
+| «2 + 1 son los planos» | descartado | R9604 |
+| relación sin J | en reserva | R9645 |
+| los ocho contenidos de solo d y L | apartado | R9647; salida con un bosón ligero |
+| Q ligera con solo d y L pesadas | abierto, sin ejemplo | R9652 |
+| E/N = 8/3 como prueba de J fijo | abierto | R9653 |
+| M15 | abierto | cumple R9650 |
+| M25 | en reserva | R9626, R9627 |
+| tres Q de los planos, cuerda asimétrica | abierto, sin candidato | R9552 |
+
+**Vacíos buenos: ninguno.**
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -6719,7 +6798,9 @@ Informe: `review-astra.md`. Notas revisadas: `astra-chiral-gap.md` y `astra-doub
 
 ## Siguiente paso
 
-**Lo primero (sin supersimetría, sección 352, sobre papel).** Con el giro de orden 3: ¿puede una simetría derecha obligar a que la masa² a un lazo de un doblete sea exactamente cero mientras las demás son positivas? Empezar por exigir que los recuentos de R9484 de ese doblete se anulen uno a uno. Si solo se anulan con supersimetría, no queda Higgs ligero en un punto fijo a este orden. **(Relaciones, sección 353, `relations-11`, encargo escrito)** Listar las identidades de cada contenido y ver qué combinación lineal cancela todas las masas pesadas: relación sin J. **(Origen)** Terminar `origin-23`: las 380 masas de la cuerda de SU(5) en A₁⁶ y las de D = 6; al integrarla, repetir R9591. En marcha: `origin-23`, `nosusy-quarter`, `m25-paper`.
+**Lo primero (origen y sin supersimetría, sección 355, sobre papel; `turn-theorem`, en marcha).** Con R9606: contar los escalares impares sin masa del giro (¼,¼,½) con las identidades modulares del lado izquierdo. ¿Obliga un grupo del tamaño del Modelo Estándar a que haya alguno? Si sí, el giro queda cerrado y (⅓,⅓,⅓) es el único con S ≥ 1 que frena y aguanta. Después, los giros con S < 1. **(Relaciones, sección 356, `relations-12`, en marcha)** Solo con cargas: ¿puede una simetría igualar las masas de Q, u, e, octeto y triplete en 50, BD376B8C326D, M18, M17 y M1? Poner en la cuenta el bosón de fuerza de más. **(M25, sección 357)** ¿Pueden D, E y v valer cerca de uno con la serie bajo control? Si no, M25 cae por el top. **(Origen)** Terminar `origin-23` y repetir R9591.
+
+Anteriores (28 de diciembre, duodécima entrada): **Lo primero (sin supersimetría, sección 352, sobre papel).** Con el giro de orden 3: ¿puede una simetría derecha obligar a que la masa² a un lazo de un doblete sea exactamente cero mientras las demás son positivas? Empezar por exigir que los recuentos de R9484 de ese doblete se anulen uno a uno. Si solo se anulan con supersimetría, no queda Higgs ligero en un punto fijo a este orden. **(Relaciones, sección 353, `relations-11`, encargo escrito)** Listar las identidades de cada contenido y ver qué combinación lineal cancela todas las masas pesadas: relación sin J. **(Origen)** Terminar `origin-23`: las 380 masas de la cuerda de SU(5) en A₁⁶ y las de D = 6; al integrarla, repetir R9591. En marcha: `origin-23`, `nosusy-quarter`, `m25-paper`.
 
 Anteriores (28 de diciembre, undécima entrada): **Lo primero (origen, sección 349, `origin-23`, en marcha).** Las masas² de los 380 escalares de la cuerda de tres familias en A₁⁶ y las de los 512 girados de D = 6. Si alguna de D = 6 los tiene todos positivos, la selección de D = 4 descansa solo en que la materia se distingue de la antimateria. **(Copias, sección 351)** En M25: ¿obliga F = 0 a que un H_u sin parte de planos traiga siempre un segundo par de Higgs? Es lógica sobre una matriz 6 × 6 con tensores conocidos, sin sorteos; si sí, la clase se cierra a primer orden. **(Sin supersimetría, sección 350)** Integrar `nosusy-half` y mirar si W = a b c x frena las dos cuerdas sin decidir. **(Relaciones)** `relations-10`, en marcha.
 

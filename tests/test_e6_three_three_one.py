@@ -5072,3 +5072,53 @@ def test_r9500_r9644_stored_data_of_integration_44():
     for name in ("nosusy-half", "relations-10", "review-astra", "relations-9"):
         text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
         assert "integración 44" in text
+
+
+def test_r9600_r9654_stored_data_of_integration_45():
+    """Integration 45: the quarter turn, relations without J, two vacua of M25."""
+    from pathlib import Path
+
+    # R9607, R9608, R9611: what falls at tree level
+    quarter = _stored("nosusy_quarter")
+    cubic = [x["cubic"] > 0 for x in quarter["frustrated"]]
+    assert (len(cubic), sum(cubic)) == (40, 25)
+    low = [x["least quartic"] for x in quarter["frustrated"] if not x["cubic"]]
+    assert len(low) == 15 and (round(min(low), 3), round(max(low), 3)) == (-0.141, -0.056)
+    assert len(quarter["oriented"]) == 4 and len(quarter["three Q"]) == 23
+    assert not any(x["cubic"] for x in quarter["oriented"])
+    # R9645, R9647: contents with a relation free of heavy masses
+    data = _stored("relations11")
+    free = data["lines"]["relation without heavy masses"]
+    assert (data["lines"]["contents"], len(free)) == (205, 8)
+    assert all(set(x["heavy"]) == {"d", "L"} for x in free)
+    # R9650, R9651: floor of the d pairs, ceiling of the superpartners
+    light = data["contents with a light Q"]
+    kinds = Counter(
+        "none" if not x.get("largest m_S") else "dLe" if set(x["heavy"]) <= set("dLe") else "more"
+        for x in light
+    )
+    assert kinds == {"dLe": 11, "more": 7, "none": 16}
+    assert all(x["largest m_S"] < 2e9 for x in light if set(x["heavy"]) <= set("dLe"))
+    assert min(x["heavy"]["d"] for x in light if x.get("largest m_S")) == 4
+    # equal masses for every heavy kind but d and L, with one light Q: k + l of the kinds adds to 0
+    weight = {"Q": 2, "u": -1, "e": -1, "8": 1, "W": 1}
+    fit = [x["key"] for x in light if sum(weight.get(k, 0) * n for k, n in x["heavy"].items()) == 0]
+    m18, m17, m1 = "774B35277CC6", "A2875013B181", "551D40AD725A"
+    others = [k for k in fit if light[[x["key"] for x in light].index(k)]["heavy"].get("e")]
+    assert set(others) == {"50", "BD376B8C326D", m18, m17, m1}
+    scripts = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"
+    env = os.environ | {"PYTHONPATH": f"{scripts.parents[2] / 'src'}:{scripts}"}
+    env["OPENBLAS_NUM_THREADS"] = "1"
+    names = ("nosusy_quarter_test.py", "m25_paper_test.py")
+    for args, said in (
+        (["-m", "pytest", "-q", "-o", "addopts=", *names], "17 passed"),
+        (["relations11_test.py"], "ok"),
+        (["relations11_vector.py"], "free: 0.00 at 2e+12 GeV"),
+    ):
+        run = subprocess.run(
+            [sys.executable, *args], cwd=scripts, env=env, capture_output=True, text=True
+        )
+        assert run.returncode == 0 and said in run.stdout, run.stdout[-2000:] + run.stderr[-2000:]
+    for name in ("nosusy-quarter", "relations-11", "m25-paper", "asym-planes-2", "origin-22"):
+        text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
+        assert "ntegración 45" in text

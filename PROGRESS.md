@@ -1,5 +1,16 @@
 # Avances de Astra
 
+## 28 de diciembre de 2026 · La paridad separa las parejas incluso tras restaurar el balance
+
+**R2408–09, cálculo entero sobre dos espectros extraídos.** El recorte
+mínimo compatible con el control de paridad es único en cada lista.
+Ambos conservan el balance abeliano. En el primero los dos dobletes
+extra tienen signos opuestos. En el segundo, las masas del superpotencial
+dejan como mínimo dos parejas d y siete e adicionales sin emparejar.
+Falta comprobar si la restricción persiste al apagar más campos. No se
+ha demostrado un vacío completo ni la simetría completa del intercambio.
+[Derivación y controles](notes/astra-family-duality.md).
+
 ## 28 de diciembre de 2026 · Los dos soportes mínimos fallan por paridad
 
 **R2407, cálculo entero sobre datos de order6.** Solo dos de las diez

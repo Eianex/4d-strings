@@ -1,6 +1,24 @@
 # Divulgación: Astra
 
-## Lo último (28 de diciembre, segunda sesión): tres campos impiden conservar el intercambio
+## Lo último (28 de diciembre, tercera sesión): la simetría que fija un tamaño también limita las masas
+
+Hemos probado a apagar el mínimo de campos que impedían mantener la
+simetría entre movimiento y enrollamiento de la cuerda. En los dos casos
+se pueden volver a equilibrar las cargas. El primero sigue sin permitir
+que las tres familias de quarks se mezclen como necesitamos.
+
+En el segundo aparece otra restricción. Para adquirir masa por la
+interacción estudiada, cada partícula adicional necesita una compañera
+con las cargas opuestas y el signo adecuado bajo la simetría. Al contar
+solo las cargas sobran tres familias. Al separar también los signos se ve
+que faltan compañeras compatibles. Incluso en el caso más favorable quedan
+al menos dos parejas extra de quarks de tipo down y siete de leptones
+cargados sin masa por esta vía.
+
+Es una cuenta exacta para esa configuración. Otra fuente de masa o una
+elección distinta de campos del vacío podrían cambiar el resultado.
+
+## 28 de diciembre (segunda sesión): tres campos impiden conservar el intercambio
 
 Dos modelos tenían justo las dos parejas extra de quarks que exigía el
 cálculo anterior. En las configuraciones estudiadas, al aplicar dos veces

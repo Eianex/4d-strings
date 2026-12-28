@@ -184,3 +184,80 @@ PYTHONPATH=src:local/probe6 python agents/astra/scripts/dual_support.py local/or
 cmp local/recheck.json agents/astra/dual_support.json
 python -m pytest -q tests/test_astra_dual_support.py
 ```
+
+## R2408 · Apagar el mínimo de pesos y conservar el balance
+
+Trabajo solo dentro de las dos listas anteriores, sin añadir pesos. Pruebo
+el cuadrado del intercambio S, con la misma acción geométrica que en
+R2407, multiplicada por un carácter gauge diagonal. Para preservar S
+habría que preservar también este cuadrado, aun si el vacío rompe la
+simetría de sabor original. No pruebo la acción completa de S.
+
+Uso pesos enteros p (doce veces los físicos) y una paridad h. El carácter
+de (p,h) es exp(iπ(p·g+h)). En los sectores sin giro del primer plano
+impongo carácter unidad a los valores del vacío. En los girados supongo
+la acción de media vuelta del motor order6_z3z3.half_turn adaptada al
+primer plano. De tres copias una queda fija y dos se permutan, por lo que
+hay dos con la paridad de la columna 3 del dato de sector (desde cero)
+y una opuesta. Permito elegir cualquiera de los signos para el vacío,
+imponiendo solo (2p,0). Es una relajación. Añado las raíces visibles con
+paridad cero y (0,2). Una matriz de Hermite da la red de estas relaciones.
+La pertenencia de (0,1) equivale a contradicción de signo. Si no pertenece,
+un carácter del cociente puede enviar ese elemento de orden dos a −1,
+por la descomposición en factores cíclicos.
+
+Enumero todas las eliminaciones hasta el primer tamaño admisible, descartando
+antes las que dejan alguna terna impar de suma cero. Solo quedan 27 y 28
+juntos en el primer hermano y 3 en el segundo (índices desde cero).
+Los certificados incluyen enteros positivos que anulan la suma ponderada
+de pesos más el término de Fayet–Iliopoulos, con rango de pesos doce.
+En el primero 12g = (0,0,0,0,0,2,2,0,1,0,0,0,1,0,0,0) y en el segundo
+g = 0 sirven para este control. No se han impuesto todas las ecuaciones
+no abelianas ni las de estacionariedad del superpotencial.
+
+Con las hipótesis de R2406, el triplete original aporta a lo sumo un
+doblete al autovalor común de las tres familias ligeras. Los dos Q extra
+deben compartirlo y por tanto compartir su cuadrado. En el primer hermano
+su diferencia equivale a (0,1) en el cociente. Ninguna compensación sirve.
+
+## R2409 · El segundo hermano conserva un exceso por signo
+
+Supongo masas bilineales del superpotencial W, impar bajo la media vuelta,
+con inserciones invariantes del vacío. Para comparar un campo con su
+conjugado uso para este último (−p,h+1), pues el producto debe cambiar
+de signo. Una masa solo conecta caracteres efectivos iguales. Cuento
+pesos máximos, restando conjugados. El extractor descarta raíces gauge
+de esos tipos. Mezclar copias dentro de cada carácter no cambia el índice.
+
+En unidades de carga de arriba, sea e_j el vector unitario de posición j
+(desde cero). Tomo como origen 12(e_12+e_15) para los leptones cargados
+singletes débiles y sumo 24e_2 para los quarks d singletes débiles.
+Para cada especie quedan cuatro clases, dadas por añadir o no 24e_15
+y elegir la paridad. El doble de ese desplazamiento está en la red.
+Por tanto su signo es común a ambas especies. Los índices por paridad
+son (2,1) y (4,−4) para d, (16,−13) y (6,−6) para e. Con signo positivo
+se suman en orden y dan (6,−3) y (22,−19). Con signo negativo se invierte
+el segundo par antes de sumar y salen (−2,5) y (10,−7). El índice total
+es siempre tres. Cada índice negativo necesita al menos ese número de
+conjugados sin pareja en su clase, incluso a rango máximo.
+
+Control de Q. Respecto al signo de los dos Q adicionales, si coincide
+la mayoría del triplete hay cuatro del mismo signo y uno opuesto, luego
+hace falta un conjugado efectivo de cada signo. Si coincide la minoría
+hay tres y dos, luego ambos conjugados deben retirar el signo opuesto.
+De los tres repartos ordenados solo sobrevive el primero con signos
+efectivos + y − en el orden del archivo. Ninguno de los dos signos del
+desplazamiento común queda fijado al añadir estas relaciones.
+
+**Límites.** Resultado entero condicionado al espectro extraído. Las
+cotas de dos y siete son para este recorte, mientras la simetría sea
+exacta y las masas procedan de W. No prueban saturación, masas físicas
+nulas tras otras contribuciones, ni excluyen recortes mayores.
+
+Con la preparación de R2407 se reproduce así.
+
+```bash
+PYTHONPATH=src:local/probe6 python agents/astra/scripts/parity_balance.py local/ord-live.json > local/recheck8.json
+cmp local/recheck8.json agents/astra/parity_balance.json
+python -m pytest -q tests/test_astra_parity_balance.py
+```

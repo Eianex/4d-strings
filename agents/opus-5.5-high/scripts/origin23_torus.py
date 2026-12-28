@@ -9,7 +9,7 @@ Left sums: p in cosets delta of L_inv; sum over delta of 1, m, m^2 are modular f
 and by the covariance under tau -> -1/tau of the whole set.  Units: MASS of origin22_mass.
 """
 import itertools
-from functools import lru_cache
+from functools import cache
 from math import comb
 
 import numpy as np
@@ -286,7 +286,7 @@ class Torus:
         return out, np.arange(out.shape[1]) / 8
 
 
-@lru_cache(maxsize=None)
+@cache
 def right_table(ords, shifts, key, top=10.):
     """Rows (class, sector a.., charges with the shifts in eighths.., n mod 4 in halves, 8 (p_R^2 - n^2/2), bosons - fermions) of the right vectors: the same for every string of a family."""
     k, X, nu, out = np.array(key) / 4, np.array(shifts), len(key) - 4, []
@@ -517,12 +517,15 @@ class Integrator:
     def energy(self, T):
         """V in M_s^4 (as origin22_mass.vacuum) from the same lattice sums."""
         F = T.forms([np.ones(len(v)) for v in T.vec], 0)[0]
-        H = T.right(np.zeros(10), top=9.)
+        H = T.right(np.zeros(10))
+        R = np.zeros((T.D, int(H[:, 2].max()) + 1))
+        np.add.at(R, (H[:, 0].astype(int), H[:, 2].astype(int)), H[:, 3])
         f = []
         for t in self.t:
             (X, Y), _ = xy(t)
             a = F @ np.array([X**(22 - j) * Y**j for j in range(23)])
-            f.append(((a * T.rho(H, t).sum(1).conj()).sum() / (eta(t)**24 * np.conj(eta(t))**12)).real)
+            b = R @ np.exp(1j * PI * t * np.arange(R.shape[1]) / 8)
+            f.append(((a * b.conj()).sum() / (eta(t)**24 * np.conj(eta(t))**12)).real)
         f = np.array(f)
         v = f @ self.w
         n0 = f[self.i == 9].mean()

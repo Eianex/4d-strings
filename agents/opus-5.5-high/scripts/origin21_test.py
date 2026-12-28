@@ -54,3 +54,19 @@ def test_quarter_engine():
         n, moved, sp = Q.square(v)
         assert n and (moved or any(min(x) for x in sp))
     assert np.isclose(Q.det2, 1)
+
+
+def test_sixth_engine():
+    """The energies of the six sectors fall where the order of each power asks; every shift tried keeps a tachyon."""
+    from origin21_sixth import cases
+    rng, n = np.random.default_rng(3), 0
+    for Q in cases("E6E6E6E6"):
+        n += 1
+        done = 0
+        while done < 3:
+            v = rng.integers(0, 12, len(Q.I)) @ Q.I / 12
+            if Q.level(v):
+                done += 1
+                assert all(Q.quantised(v))
+        assert Q.search(starts=2)[0] > 0
+    assert n == 2

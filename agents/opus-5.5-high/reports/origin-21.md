@@ -2,7 +2,7 @@
 
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9420 a R9439, solo propuestas. Revisa y continúa [origin-20.md](origin-20.md). Un autor, sin revisar. Teoría de perturbaciones, a un lazo.
 
-**Respuesta corta.** La fórmula que pedía el encargo existe y vale en cualquier dimensión, pero **no da el signo por sí sola**: hay cuerdas con suma positiva. El signo se consigue por otro camino. Una cota que usa solo la invariancia modular dice que **toda media vuelta de D = 8 que viola C tiene al menos un escalar con masa² ≤ −6,7**, en cualquier punto y sin recorrer puntos. Los giros de 1/4 y 1/6 sin toro siguen abiertos: las ecuaciones modulares no los prohíben, pero en todos los que construí queda un taquión.
+**Respuesta corta.** La fórmula que pedía el encargo existe y vale en cualquier dimensión, pero **no da el signo por sí sola**: hay cuerdas con suma positiva. El signo se consigue por otro camino. Una cota que usa solo la invariancia modular dice que **toda media vuelta de D = 8 que viola C tiene al menos un escalar con masa² ≤ −6,8**, en cualquier punto y sin recorrer puntos. Los giros de 1/4 y 1/6 sin toro siguen abiertos: las ecuaciones modulares no los prohíben, pero en todos los que construí queda un taquión.
 
 **Palabras.**
 
@@ -22,9 +22,9 @@ Las masas² van en unidades de g²M_s⁶/(96π²)/(2π)⁴, como en origin-20.
 |---|---|---|---|
 | Una cuerda heterótica sin taquión, cualquier D > 2 | suma de masas² = c × energía + una integral explícita, con c = 2D − (n_L − 2)(n_R − 2) | un punto donde los dos lados no coincidan | Comprobado en D = 8, 6 y 4 |
 | Lo mismo | **ningún** signo general | — | El radio grande da suma positiva en cualquier D |
-| D = 8, media vuelta, sin taquión, **viola C** | hay un escalar con masa² **≤ −6,7** (clase 3) o **≤ −8,2** (clase 7) | un punto que viole C con todo ≥ 0 | Es una cota: cubre todos los puntos. Certificado numérico, no demostración formal |
+| D = 8, media vuelta, sin taquión, **viola C** | hay un escalar con masa² **≤ −6,8** (clase 3) o **≤ −8,2** (clase 7) | un punto que viole C con todo ≥ 0 | Es una cota: cubre todos los puntos. Certificado numérico, no demostración formal |
 | Lo mismo **sin** violar C | la cota solo da suma ≤ +764 | un punto con suma ≥ 0 | Sigue siendo la búsqueda de R9386 |
-| D = 8, giro de 1/4 sin toro | nada en general; k₁ ≥ 3 excluido (sección 3) | una cuerda sin taquión, que viole C y con todo positivo | Construidas @Q1@ clases: **todas** con taquión. No es exhaustivo |
+| D = 8, giro de 1/4 sin toro | nada en general; k₁ ≥ 3 excluido (sección 3) | una cuerda sin taquión, que viole C y con todo positivo | Construidas 20 clases: **todas** con taquión. No es exhaustivo |
 | D = 8, giro de 1/6 sin toro | nada en general | lo mismo | 9 clases en el plano hexagonal más simple: todas con taquión |
 | D = 8, media vuelta compensada por la izquierda, órdenes 8 a 24 (R9042, R9043) | la cota **no** las cubre | lo mismo | **No. Sigue abierto** |
 | D = 6, sin pedir violación de C | ninguna obstrucción general | — | No hay ejemplo |
@@ -91,10 +91,10 @@ El programa elige él mismo los pesos de la media. Son dos grupos: los escalares
 
 | clase de violación de C | cota con 4 × 2 puntos | cota con 5 × 2 puntos |
 |---|---|---|
-| 3 raíces | −2,56 | **−6,69** |
-| 7 raíces | −7,32 | **−8,19** |
+| 3 raíces | −2,59 | **−6,88** |
+| 7 raíces | −7,31 | **−8,20** |
 
-- Las cotas ya llevan la corrección por usar una malla: se comprueba la desigualdad en una malla seis veces más fina, se añaden los puntos que fallan y se repite.
+- Las cotas ya llevan la corrección por usar una malla: se comprueba la desigualdad en una malla seis veces más fina, se añaden los puntos que fallan y se repite. La cola de normas grandes está incluida: lo que la desigualdad falla allí decae, y suma menos de 0,1.
 - Con más puntos la cota solo puede mejorar. No la apuré: el signo es lo que cuenta.
 - En la clase 7 hace falta un dato exacto más. Un vector de norma 0 de la clase 4 tiene w_R² ≥ 1/4, porque su doble está en el retículo y si fuera izquierdo la clase sería 3. Sin ese dato la cota sale +17 y no decide.
 - Control con retículos reales: cumplen las ecuaciones, y la media da −70,4 frente a −70,0 por derivación directa (clase 3), y −56,3 frente a unos −50 (clase 7).
@@ -109,7 +109,17 @@ El programa elige él mismo los pesos de la media. Son dos grupos: los escalares
 
 | giro | k | tipos posibles | quedan |
 |---|---|---|---|
-@LP@
+| 1/4 | 0 | 100 | 9 |
+| 1/4 | 1 | 180 | 73 |
+| 1/4 | 2 | 243 | 88 |
+| 1/4 | 3 | 288 | 87 |
+| 1/4 | 4 | 320 | 85 |
+| 1/4 | 8 | 324 | 15 |
+| 1/6 | 0 | 385 | 45 |
+| 1/6 | 1 | 990 | 255 |
+| 1/6 | 2 | 1710 | 400 |
+| 1/6 | 3 | 2400 | 542 |
+| 1/6 | 4 | 3060 | 638 |
 
 Con k = 0 hay un dato útil: **ninguno de los tipos que quedan conserva escalares neutros no girados**. Serían los más peligrosos para la selección, porque no tendrían direcciones planas de ese tipo que caigan. *Numérico. «Quedan» es que hay conteos no negativos; no exige que sean enteros ni que exista la cuerda.*
 
@@ -119,14 +129,14 @@ Con k = 0 hay un dato útil: **ninguno de los tipos que quedan conserva escalare
 
 | k | mejores casos | sin taquión en g, g³ y h | además sin taquión en g² |
 |---|---|---|---|
-| 0 | D₆⁴, D₄⁶ | **ninguno**: el mínimo es 6 y 15 | — |
-| 1 | A₁₁D₇E₆, E₆⁴, A₇²D₅² | sí en A₁₁D₇E₆ | **0** |
-| 2, 3, 4, 6, 8 | D₁₀E₇², D₆⁴, A₁₅D₉, D₁₆E₈, E₈³, D₈³, D₁₂² | sí, muchos | **0** |
+| 0 | D₆⁴, D₄⁶ | **ninguno** en 3 clases: el mínimo es 6, 15 y 16 | — |
+| 1 | A₁₁D₇E₆, E₆⁴, A₇²D₅² | en 1 clase de 6 (A₁₁D₇E₆) | **0** |
+| 2, 3, 4, 6, 8 | D₁₀E₇², D₆⁴, A₁₅D₉, D₁₆E₈, E₈³, D₈³, D₁₂² | en 10 clases de 11 | **0** |
 | 12 | D₁₆E₈ | sí | 22 |
 
 El caso k = 12 no cuenta: con tantos vectores de norma 1 no hay sitio para w_R² ≥ 1 (R9390), y queda un taquión de h con momento.
 
-**El patrón.** En todos los demás, el taquión que queda está siempre en g², la media vuelta. Es el mismo sitio donde origin-20 excluyó los cuartos con media vuelta limpia. *Numérico: la búsqueda del desplazamiento baja desde salidas al azar con semilla fija; no es una lista completa. Solo planos derechos con momentos racionales de las dos formas cuadradas más simples.*
+**El patrón.** Son 20 clases con k ≤ 8. En 11 encontré 462 desplazamientos limpios en g, g³ y h, y en los 462 el taquión que queda está en g², la media vuelta. Es el mismo sitio donde origin-20 excluyó los cuartos con media vuelta limpia. *Numérico: la búsqueda del desplazamiento baja desde salidas al azar con semilla fija; no es una lista completa. Solo planos derechos con momentos racionales de las dos formas cuadradas más simples.*
 
 **Construcción de sextos.** Con el plano derecho hexagonal más simple, el retículo es el complemento de E₆ en los seis retículos que lo contienen. Un solo vector de desplazamiento fija la cuerda entera. Hay 9 clases y **las 9 tienen taquión**: el mínimo total es de 22 a 32 estados. En siete de ellas ya h sola tiene al menos 24 con w_R² = 2/3. *Numérico, entre 1400 y 2300 desplazamientos por clase. Controles: las energías de los seis sectores caen donde deben. Otros planos hexagonales no están hechos.*
 
@@ -184,8 +194,8 @@ Desaparece de la lista «h de orden 2». **La más débil es la última**, por u
 | R9420 | symbolic | *One-loop heterotic strings without tachyon, any D > 2: the trace of the mass matrix over all lattice directions equals c V minus an explicit integral with covariant derivatives of the oscillator factors, c = 2D - (n_L - 2)(n_R - 2)* |
 | R9421 | numerical | *Checks of R9420 in D = 8, 6 and 4; second method for the sum of the 32 masses squared at two half-turn points, equal within the cut error* |
 | R9422 | heuristic | *The trace has no universal sign: supersymmetry broken on a large circle gives a positive trace in any D; the trace over all directions does not select the dimension* |
-| R9423 | numerical | *D = 8, half turn, C violated with three roots: at every point some scalar has one-loop mass squared <= -6.69 (dual linear program from modular invariance, corrected for the grid)* |
-| R9424 | numerical | *Same with seven roots: some scalar has one-loop mass squared <= -8.19* |
+| R9423 | numerical | *D = 8, half turn, C violated with three roots: at every point some scalar has one-loop mass squared <= -6.88 (dual linear program from modular invariance, corrected for the grid)* |
+| R9424 | numerical | *Same with seven roots: some scalar has one-loop mass squared <= -8.20* |
 | R9425 | symbolic | *In the seven-root class a null vector of class four has u_R^2 >= 1/4; the bound R9424 needs it* |
 | R9426 | symbolic | *The order of h is not a restriction in R9380: a pure shift of any order times (-1)^F gives an odd unimodular lattice again* |
 | R9427 | symbolic | *Half turns of orders 8 to 24 compensated on the left (R9042, R9043) are not covered by R9423 and R9424; those on order 3 strings are sixth turns of the odd lattice* |

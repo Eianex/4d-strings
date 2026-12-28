@@ -169,21 +169,24 @@ def solve(C, T, top=16., dx=.02, target=(1, 2), drop=1e-9, verbose=True, y0=None
     return R.fun, act, (Q.T @ R.x[:r], np.flatnonzero(k), R.x[r:])
 
 
-def verify(C, T, sol, top=26., dx=.0031, y0=.8, target=(1, 2)):
-    """Largest value of (targets + constraints) exp(pi y0 (u^2 + 2 u_R^2)) on a finer and longer grid, split at u^2 + 2 u_R^2 = 16, and the states where it is positive.
-    The bound moves by at most the first number times sum exp(-pi y0 (u^2 + 2 u_R^2)) plus the second times the same sum over norms > 16."""
+def verify(C, T, sol, target=(1, 2), grids=((0., 26., .0031), (26., 70., .05), (70., 160., .5)), cut=26.):
+    """On grids finer and longer than that of the program, N = u^2 + 2 u_R^2:  largest (targets + constraints) exp(0.8 pi N) for N <= 16 and exp(0.6 pi N) for N in 16-26, 26-70, 70-160;
+    and the states with N <= cut where it is positive.  The bound moves by at most (first) sum exp(-0.8 pi N) + (largest of the others) sum exp(-0.6 pi N).
+    Beyond 160 every term falls at least as exp(-pi N min(Im t, Im -1/t)), printed by the main program: faster than 0.6."""
     c, k, wt = sol
-    worst, cuts = [0., 0.], []
-    for j, n, x in C.points(top, dx):
-        e = n + 2 * x
-        v = (c @ C.functionals(j, n, x, T)[k] + wt @ C.psi(j, n, x)[list(target)]) * np.exp(PI * y0 * e)
-        for i, q in enumerate((e <= 16, e > 16)):
-            if q.any():
-                worst[i] = max(worst[i], v[q].max())
-        w = np.r_[-np.inf, v, -np.inf]
-        i = np.flatnonzero((v > 1e-6) & (w[1:-1] >= w[:-2]) & (w[1:-1] >= w[2:]))    # local maxima
-        if len(i):
-            cuts.append((j, n, x[i]))
+    worst, cuts = np.zeros(4), []
+    for low, top, dx in grids:
+        for j, n, x in C.points(top, dx):
+            x = x[n + 2 * x >= low]
+            if not len(x):
+                continue
+            e = n + 2 * x
+            v = (c @ C.functionals(j, n, x, T)[k] + wt @ C.psi(j, n, x)[list(target)]) * np.exp(PI * .8 * e)
+            np.maximum.at(worst, np.searchsorted([16, 26, 70], e), v * np.where(e > 16, np.exp(-PI * .2 * e), 1))
+            w = np.r_[-np.inf, v, -np.inf]
+            i = np.flatnonzero((v > 1e-6) & (e <= cut) & (w[1:-1] >= w[:-2]) & (w[1:-1] >= w[2:]))    # local maxima
+            if len(i):
+                cuts.append((j, n, x[i]))
     return worst, cuts
 
 
@@ -196,16 +199,16 @@ if __name__ == "__main__":
     print("d", d, "sum of exp(-pi y (u^2 + 2 u_R^2)) at y = 0.8 and 0.6 <=", round(z8, 2), round(z4, 2), flush=True)
     for n1, n2 in ((4, 2), (5, 2)):
         T, extra = taus(n1, n2), []
-        for step in range(6):
+        print("points", n1, n2, "| least imaginary part of t and -1/t:", round(min(min(t.imag, (-1 / t).imag) for t in T), 3), flush=True)
+        for step in range(8):
             b, act, sol = solve(C, T, target=tg, extra=extra)
             if b is None:
                 break
             v, cuts = verify(C, T, sol, target=tg)
-            total = b + v[0] * z8 + v[1] * np.exp(-PI * .2 * 16) * z4
-            print("points", n1, n2, "round", step, "| bound on the grid", round(b, 3), "| violation on the fine grid, tail:", *(f"{x:.3g}" for x in v), "| corrected bound", round(total, 3), flush=True)
-            if v[0] * z8 < .02:
+            total = b + v[0] * z8 + v[1:].max() * z4
+            print("points", n1, n2, "round", step, "| bound on the grid", round(b, 3), "| violation for norms 0-16-26-70-160:", *(f"{x:.3g}" for x in v), "| corrected bound", round(total, 3), flush=True)
+            if total - b < .05:
                 break
             extra += cuts
         if b is not None:
-            print("   up to norm 60, coarser grid:", *(f"{x:.3g}" for x in verify(C, T, sol, top=60., dx=.05, target=tg)[0]), flush=True)
             print("   states of the extremal solution (class, u^2, u_R^2, number):", act[:14], flush=True)

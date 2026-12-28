@@ -19,7 +19,7 @@ from origin20_room import enum, pari
 
 q.GLUE["D24"] = ["1"]
 NAMES = ["D24", *q.NAMES]
-CARTAN = {"D6": [(0, 1), (1, 2), (2, 3), (3, 4), (3, 5)], "E6": [(0, 1), (1, 2), (2, 3), (3, 4), (2, 5)], "D4": [(0, 1), (1, 2), (1, 3)], "A2": [(0, 1)]}
+CARTAN = {"D6": [(0, 1), (1, 2), (2, 3), (3, 4), (3, 5)], "E6": [(0, 1), (1, 2), (2, 3), (3, 4), (2, 5)], "E7": [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (2, 6)], "D4": [(0, 1), (1, 2), (1, 3)], "A2": [(0, 1)]}
 
 
 def both(w):
@@ -222,6 +222,11 @@ def lefts(Ms):
     f = pathlib.Path(tempfile.gettempdir()) / "origin-25" / f"{'_'.join(Ms)}.pkl"
     if f.exists():
         return pickle.loads(f.read_bytes())
+    if Ms == ["E7+"]:
+        out = five()
+        f.parent.mkdir(exist_ok=True)
+        f.write_bytes(pickle.dumps(out))
+        return out
     seen = {}
     for nm in NAMES:
         B, off, cs = q.niemeier(nm)
@@ -248,6 +253,40 @@ def lefts(Ms):
                 seen[k] = L
     f.parent.mkdir(exist_ok=True)
     f.write_bytes(pickle.dumps(list(seen.values())))
+    return list(seen.values())
+
+
+def five():
+    """Even lattices of rank 16 and determinant 5 (Lam_5 = the form of A4 with signature (2, 2)): complements of Y = E7 + <10> + glue, rank 8, determinant 5, in a Niemeier lattice."""
+    seen = {}
+    for nm in NAMES:
+        if "E8" not in nm and "E7" not in nm:
+            continue
+        B, _, _ = q.niemeier(nm)
+        w2 = both(enum(B @ B.T, 2.1)) @ B
+        w4 = both(enum(B @ B.T, 4.1)) @ B
+        w4 = w4[np.abs((w4 * w4).sum(1) - 4) < .1]
+        for c in comps(w2):
+            if rtype(len(c), np.linalg.matrix_rank(w2[c], 1e-6)) not in ("E7", "E8"):
+                continue
+            e = embed(simple(w2[c])[0], "E7")
+            e = embed(w2[c], "E7") if e is None else e
+            y = w4 @ np.linalg.pinv(e) @ e
+            k = np.abs((y * y).sum(1) - 1.5) < 1e-6
+            z, y = w4[k], y[k]
+            z = z[np.abs(y - y[0]).max(1) < 1e-6]                      # one weight of the 56 (Weyl group of E7)
+            done = set()
+            for x in z:
+                M = np.r_[e, [x]]
+                o = w2[np.abs(w2 @ M.T).max(1) < 1e-6]
+                t = tuple(sorted(rtype(len(j), np.linalg.matrix_rank(o[j], 1e-6)) for j in comps(o)))
+                if t in done:
+                    continue
+                done.add(t)
+                K = pari.matkerint(pari.matrix(8, 24, [int(x) for x in np.round(M @ B.T).astype(int).ravel()]))
+                L = Left(np.array([[int(x) for x in r] for r in K]) @ B, M, nm)
+                assert L.det == 5
+                seen.setdefault((L.label(), len(enum(L.G, 4.1))), L)
     return list(seen.values())
 
 
@@ -285,7 +324,7 @@ def right_action(L, m, kind):
         h = np.flatnonzero(np.abs(n - .5) < 1e-6)
         assert len(h) == 2 and len(z) == 4, (L.label(), n)
         return (im[h[0]] == z[h[1]]).all()
-    if kind == "third":                                                # third turn with (-1)^F in the group
+    if kind in ("third", "fifth"):                                                # with (-1)^F in the group
         return (im == z).all()
     if kind == "sixth":
         return ((im + z) % d == 0).all()
@@ -324,7 +363,7 @@ def model(z, im, n):
     return False
 
 
-FAM = {"third": (["E6"], 3), "quarter": (["D6"], 4), "quarter2": (["D4", "D4"], 4), "sixth": (["E6"], 6), "sixth2": (["D4", "A2"], 6)}
+FAM = {"fifth": (["E7+"], 5), "third": (["E6"], 3), "quarter": (["D6"], 4), "quarter2": (["D4", "D4"], 4), "sixth": (["E6"], 6), "sixth2": (["D4", "A2"], 6)}
 
 
 def families(kind):

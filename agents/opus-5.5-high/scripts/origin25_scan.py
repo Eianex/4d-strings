@@ -11,7 +11,7 @@ from itertools import islice
 import numpy as np
 from origin20_room import enum
 from origin25_frames import FAM, both, families
-from origin25_shifts import GEN, Family, right_levels
+from origin25_shifts import EXTRA, GEN, Family, right_levels
 
 
 def number(F, k, v, lev):
@@ -57,7 +57,7 @@ if __name__ == "__main__":
     n = FAM[kind][1]
     for L, _, _, ok in families(kind):
         for m, z in ok:
-            F = Family(L, m, n, (Fr(1, 4), Fr(3, 4)) if kind == "quarter2" else ())
+            F = Family(L, m, n, EXTRA.get(kind, ()))
             dg = [float(F.sector(k)[4]) for k in GEN[n]]
             head = f"{L.name} | {L.label()} order {F.ord} angles {F.mult} class {z} degeneracy^2 {np.round(dg, 4).tolist()}"
             if abs(np.sqrt(dg[0]) - round(np.sqrt(dg[0]))) > 1e-3:

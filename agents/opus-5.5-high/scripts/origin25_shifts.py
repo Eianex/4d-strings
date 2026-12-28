@@ -39,6 +39,16 @@ def right_levels(k, n):
     return dict(out)
 
 
+def line(gen):
+    """Basis of the lattice spanned by parallel vectors."""
+    k = int(np.argmax((gen * gen).sum(1)))
+    x = gen @ gen[k] / (gen[k] @ gen[k])
+    f = [Fr(float(t)).limit_denominator(5000) for t in x]
+    assert max(abs(float(a) - t) for a, t in zip(f, x, strict=True)) < 1e-9
+    den = int(np.lcm.reduce([a.denominator for a in f]))
+    return gen[k][None] * int(np.gcd.reduce([int(a * den) for a in f])) / den
+
+
 class Coset:
     """Short vectors of x + lattice, for many x."""
 
@@ -162,7 +172,8 @@ class Family:
         r = round(np.trace(Q))
         self.upts = [np.zeros(self.d)]
         if r:
-            big, sm = basis(self.I @ Q) / N, basis(self.L.C @ self.proj[1] @ Q)
+            span = basis if r > 1 else line
+            big, sm = span(self.I @ Q) / N, span(self.L.C @ self.proj[1] @ Q)
             k = np.round(sm @ np.linalg.pinv(big)).astype(int)
             pts = {}
             m = abs(round(np.linalg.det(k)))
@@ -236,13 +247,14 @@ class Family:
         e0 = float(self.sector(1)[0] - min(right_levels(1, self.n)))
         parts = [(count(b[1], b[3]), b[2]) for b in self.block] + [(len(self.upts), lambda: iter([np.array(self.upts)]))]
         parts = [p[1] for p in sorted(parts, key=lambda x: x[0])]
+        den = int(np.lcm(240, self.L.det))
         hsh = np.random.default_rng(11).integers(1, 2**31, len(D))
 
         def keys(X, sign=1):
-            z = N * X @ D.T * 240                                       # products are rational with a denominator that divides 240
+            z = N * X @ D.T * den                                        # products are rational with a denominator that divides den
             r = np.round(z).astype(np.int64)
             assert np.abs(z - r).max() < 1e-3, "denominator"
-            return (sign * r % 240) @ hsh
+            return (sign * r % den) @ hsh
         cur, ck = np.zeros((1, self.d)), np.zeros(1, np.int64)
         for i, g in enumerate(parts):
             if i < len(parts) - 1:
@@ -305,7 +317,8 @@ def lll_frame(B):
     return vt[s > 1e-8]
 
 
-GEN = {3: (1, 5), 4: (1, 3), 6: (1, 5)}
+EXTRA = {"quarter2": (Fr(1, 4), Fr(3, 4)), "fifth": (Fr(2, 5), Fr(3, 5))}
+GEN = {3: (1, 5), 5: (1, 3), 4: (1, 3), 6: (1, 5)}
 
 if __name__ == "__main__":
     kind = sys.argv[1]
@@ -314,7 +327,7 @@ if __name__ == "__main__":
     print("right levels", {k: [str(x) for x in v] for k, v in lev.items()})
     for L, _, _, ok in families(kind):
         for m, _ in ok:
-            F = Family(L, m, n, (Fr(1, 4), Fr(3, 4)) if kind == "quarter2" else ())
+            F = Family(L, m, n, EXTRA.get(kind, ()))
             deg = [round(float(F.sector(k)[4]), 4) for k in range(1, n + 1)]
             print(L.name, "|", L.label(), "order", F.ord, "angles", F.mult, "| simplices", [(len(b[0]), b[1], count(b[1], b[3])) for b in F.block], "U1", len(F.upts), "| degeneracy^2", deg, flush=True)
             if abs(np.sqrt(deg[0]) - round(np.sqrt(deg[0]))) > 1e-3:

@@ -14,7 +14,7 @@ from math import gcd
 
 import numpy as np
 from origin25_frames import FAM, lefts
-from origin25_shifts import Family, right_levels
+from origin25_shifts import EXTRA, Family, right_levels
 
 
 def oscillators(F, k, top):
@@ -115,7 +115,7 @@ if __name__ == "__main__":
     for o in data:
         if not o[9]:
             continue
-        F = Family(fam[o[1], o[2]], o[5], n, (Fr(1, 4), Fr(3, 4)) if kind == "quarter2" else ())
+        F = Family(fam[o[1], o[2]], o[5], n, EXTRA.get(kind, ()))
         res = Counter()
         for v in o[9]:
             st = ()

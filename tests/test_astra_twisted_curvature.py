@@ -41,3 +41,13 @@ def test_boost():
     np.testing.assert_allclose(
         curvature(q, 4)[0], (value(h) + value(-h) - 2 * value(0)) / (2 * h * h), rtol=1e-6
     )
+
+
+def test_inverse_height():
+    from agents.astra.scripts.curvature_tail import band, envelope
+
+    for power in (0, 1, 2):
+        integral = band(lambda y, p=power: -7 / y**p, 3.2, 5)
+        expected = -7 * (3.2 ** (-power - 1) - 5 ** (-power - 1)) / (power + 1)
+        np.testing.assert_allclose(integral, expected, rtol=1e-13)
+        np.testing.assert_allclose(envelope(-7 * 5 ** (-power - 1) / (power + 1), 5, power), 7)

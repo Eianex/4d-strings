@@ -1,0 +1,2002 @@
+{
+"note": "One discrete symmetry Z_N and one ratio x for family masses, quark mixing, extra pairs and forces, without superpartners (task relations-5).\n\nCharges are integers modulo N, the vev has charge -1, a term of charge p costs min(p, N - p) powers of x; N = 0 means U(1), cost |p|.  Coefficients are one up to a stated factor; nothing is drawn.\nlight      charges (q, u, d) of the three families, q_3 = 0, whose six quark masses and three mixings lie within the factor (orders of the masses: least weight of the minors; mixing: |q_i - q_j|)\nextra      charges (b of R-bar, a of R) of the extra pairs with the orders that close the forces.  R-bar also couples to the light R: an order n survives only if every light R stays at distance n or more from -b,\n           so N >= 2 n + spread of the light charges; if the mixing is to stay, a tie is allowed only with the charge a itself and N >= 2 n + spread + 1\nfull       orders of the light quark masses again with the extra pairs in the matrix\nidentities both, modulo N, with the signed charges; the second one fixes the sum of the three QQQL charges\nRun: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE   (output data/relations5_joint.json)\n",
+"runs": [
+{
+"N": 4,
+"factor": 5,
+"solutions": {}
+},
+{
+"N": 6,
+"factor": 5,
+"values of x with quark masses and mixing": 1,
+"and lepton masses": 1,
+"contents with orders that close the forces, Q pairs within the arc": 0,
+"solutions": {}
+},
+{
+"N": 8,
+"factor": 5,
+"values of x with quark masses and mixing": 5,
+"and lepton masses": 4,
+"contents with orders that close the forces, Q pairs within the arc": 21,
+"extra Q pairs fit beside the light Q": 13,
+"light masses kept with the extra pairs": 13,
+"mixing read from the matrices": 13,
+"first identity": 4,
+"solutions": {
+"QQQQO": {
+"ln(1/x)": 4.0,
+"orders": [
+1,
+3,
+3,
+3,
+4
+],
+"miss": 0.77,
+"orders of V_us, V_cb, V_ub": [
+0.01,
+0.97,
+0.99
+],
+"q": [
+1,
+1,
+0
+],
+"u": [
+0,
+1,
+2
+],
+"d": [
+1,
+1,
+2
+],
+"masses up": [
+0,
+2,
+3
+],
+"down": [
+1,
+2,
+3
+],
+"signed charges of the lepton masses": [
+-1,
+-2,
+3
+],
+"extra (b, a)": {
+"Q": [
+[
+1,
+0
+],
+[
+3,
+0
+],
+[
+3,
+0
+],
+[
+3,
+0
+]
+],
+"d": [],
+"u": []
+},
+"signed charges of the extra masses": [
+[
+"Q",
+1
+],
+[
+"Q",
+3
+],
+[
+"Q",
+3
+],
+[
+"Q",
+3
+],
+[
+"O",
+4
+]
+],
+"sum of 3 q + l over the families": 5
+},
+"QQQdO": {
+"ln(1/x)": 4.0,
+"orders": [
+3,
+3,
+3,
+1,
+4
+],
+"miss": 1.09,
+"orders of V_us, V_cb, V_ub": [
+0.0,
+0.98,
+0.99
+],
+"q": [
+1,
+1,
+0
+],
+"u": [
+0,
+1,
+2
+],
+"d": [
+1,
+1,
+2
+],
+"masses up": [
+0,
+2,
+3
+],
+"down": [
+1,
+2,
+3
+],
+"signed charges of the lepton masses": [
+-1,
+-2,
+3
+],
+"extra (b, a)": {
+"Q": [
+[
+3,
+0
+],
+[
+3,
+0
+],
+[
+3,
+0
+]
+],
+"d": [
+[
+0,
+1
+]
+],
+"u": []
+},
+"signed charges of the extra masses": [
+[
+"Q",
+3
+],
+[
+"Q",
+3
+],
+[
+"Q",
+3
+],
+[
+"d",
+1
+],
+[
+"O",
+4
+]
+],
+"sum of 3 q + l over the families": 7
+},
+"QQQLO": {
+"ln(1/x)": 4.0,
+"orders": [
+3,
+3,
+3,
+1,
+4
+],
+"miss": 1.39,
+"orders of V_us, V_cb, V_ub": [
+0.0,
+0.98,
+0.99
+],
+"q": [
+1,
+1,
+0
+],
+"u": [
+0,
+1,
+2
+],
+"d": [
+1,
+1,
+2
+],
+"masses up": [
+0,
+2,
+3
+],
+"down": [
+1,
+2,
+3
+],
+"signed charges of the lepton masses": [
+1,
+2,
+3
+],
+"extra (b, a)": {
+"Q": [
+[
+3,
+0
+],
+[
+3,
+0
+],
+[
+3,
+0
+]
+],
+"d": [],
+"u": []
+},
+"signed charges of the extra masses": [
+[
+"Q",
+3
+],
+[
+"Q",
+3
+],
+[
+"Q",
+3
+],
+[
+"L",
+1
+],
+[
+"O",
+4
+]
+],
+"sum of 3 q + l over the families": 5
+},
+"QQTOO": {
+"ln(1/x)": 4.0,
+"orders": [
+3,
+3,
+4,
+2,
+4
+],
+"miss": 1.11,
+"orders of V_us, V_cb, V_ub": [
+0.01,
+0.96,
+0.96
+],
+"q": [
+1,
+1,
+0
+],
+"u": [
+0,
+1,
+2
+],
+"d": [
+1,
+1,
+2
+],
+"masses up": [
+0,
+2,
+3
+],
+"down": [
+1,
+2,
+3
+],
+"signed charges of the lepton masses": [
+-1,
+-2,
+3
+],
+"extra (b, a)": {
+"Q": [
+[
+3,
+0
+],
+[
+3,
+0
+]
+],
+"d": [],
+"u": []
+},
+"signed charges of the extra masses": [
+[
+"Q",
+3
+],
+[
+"Q",
+3
+],
+[
+"T",
+4
+],
+[
+"O",
+2
+],
+[
+"O",
+4
+]
+],
+"sum of 3 q + l over the families": 7
+}
+}
+},
+{
+"N": 9,
+"factor": 5,
+"values of x with quark masses and mixing": 5,
+"and lepton masses": 4,
+"contents with orders that close the forces, Q pairs within the arc": 159,
+"first identity": 7,
+"extra Q pairs fit beside the light Q": 7,
+"light masses kept with the extra pairs": 7,
+"mixing read from the matrices": 7,
+"solutions": {
+"QQQO": {
+"ln(1/x)": 4.0,
+"orders": [
+3,
+3,
+3,
+4
+],
+"miss": 1.29,
+"orders of V_us, V_cb, V_ub": [
+0.0,
+0.98,
+0.99
+],
+"q": [
+1,
+1,
+0
+],
+"u": [
+0,
+1,
+2
+],
+"d": [
+1,
+1,
+2
+],
+"masses up": [
+0,
+2,
+3
+],
+"down": [
+1,
+2,
+3
+],
+"signed charges of the lepton masses": [
+-1,
+2,
+3
+],
+"extra (b, a)": {
+"Q": [
+[
+3,
+0
+],
+[
+3,
+0
+],
+[
+3,
+0
+]
+],
+"d": [],
+"u": []
+},
+"signed charges of the extra masses": [
+[
+"Q",
+3
+],
+[
+"Q",
+3
+],
+[
+"Q",
+3
+],
+[
+"O",
+4
+]
+],
+"sum of 3 q + l over the families": 5
+},
+"QQQQO": {
+"ln(1/x)": 4.0,
+"orders": [
+1,
+2,
+3,
+3,
+4
+],
+"miss": 1.29,
+"orders of V_us, V_cb, V_ub": [
+0.01,
+0.97,
+0.99
+],
+"q": [
+1,
+1,
+0
+],
+"u": [
+0,
+1,
+2
+],
+"d": [
+1,
+1,
+2
+],
+"masses up": [
+0,
+2,
+3
+],
+"down": [
+1,
+2,
+3
+],
+"signed charges of the lepton masses": [
+-1,
+2,
+3
+],
+"extra (b, a)": {
+"Q": [
+[
+1,
+0
+],
+[
+2,
+0
+],
+[
+3,
+0
+],
+[
+3,
+0
+]
+],
+"d": [],
+"u": []
+},
+"signed charges of the extra masses": [
+[
+"Q",
+1
+],
+[
+"Q",
+2
+],
+[
+"Q",
+3
+],
+[
+"Q",
+3
+],
+[
+"O",
+4
+]
+],
+"sum of 3 q + l over the families": 5
+},
+"QQQuO": {
+"ln(1/x)": 4.0,
+"orders": [
+3,
+3,
+3,
+1,
+4
+],
+"miss": 1.43,
+"orders of V_us, V_cb, V_ub": [
+0.01,
+0.98,
+0.97
+],
+"q": [
+1,
+1,
+0
+],
+"u": [
+0,
+1,
+2
+],
+"d": [
+1,
+1,
+2
+],
+"masses up": [
+0,
+2,
+3
+],
+"down": [
+1,
+2,
+3
+],
+"signed charges of the lepton masses": [
+-1,
+2,
+3
+],
+"extra (b, a)": {
+"Q": [
+[
+3,
+0
+],
+[
+3,
+0
+],
+[
+3,
+0
+]
+],
+"d": [],
+"u": [
+[
+1,
+0
+]
+]
+},
+"signed charges of the extra masses": [
+[
+"Q",
+3
+],
+[
+"Q",
+3
+],
+[
+"Q",
+3
+],
+[
+"u",
+1
+],
+[
+"O",
+4
+]
+],
+"sum of 3 q + l over the families": 6
+},
+"QQQdO": {
+"ln(1/x)": 4.0,
+"orders": [
+3,
+3,
+3,
+1,
+4
+],
+"miss": 1.09,
+"orders of V_us, V_cb, V_ub": [
+0.0,
+0.98,
+0.99
+],
+"q": [
+1,
+1,
+0
+],
+"u": [
+0,
+1,
+2
+],
+"d": [
+1,
+1,
+2
+],
+"masses up": [
+0,
+2,
+3
+],
+"down": [
+1,
+2,
+3
+],
+"signed charges of the lepton masses": [
+1,
+-2,
+-3
+],
+"extra (b, a)": {
+"Q": [
+[
+3,
+0
+],
+[
+3,
+0
+],
+[
+3,
+0
+]
+],
+"d": [
+[
+0,
+1
+]
+],
+"u": []
+},
+"signed charges of the extra masses": [
+[
+"Q",
+3
+],
+[
+"Q",
+3
+],
+[
+"Q",
+3
+],
+[
+"d",
+1
+],
+[
+"O",
+4
+]
+],
+"sum of 3 q + l over the families": 6
+},
+"QQQLO": {
+"ln(1/x)": 4.0,
+"orders": [
+3,
+3,
+3,
+1,
+4
+],
+"miss": 1.39,
+"orders of V_us, V_cb, V_ub": [
+0.0,
+0.98,
+0.99
+],
+"q": [
+1,
+1,
+0
+],
+"u": [
+0,
+1,
+2
+],
+"d": [
+1,
+1,
+2
+],
+"masses up": [
+0,
+2,
+3
+],
+"down": [
+1,
+2,
+3
+],
+"signed charges of the lepton masses": [
+-1,
+-2,
+-3
+],
+"extra (b, a)": {
+"Q": [
+[
+3,
+0
+],
+[
+3,
+0
+],
+[
+3,
+0
+]
+],
+"d": [],
+"u": []
+},
+"signed charges of the extra masses": [
+[
+"Q",
+3
+],
+[
+"Q",
+3
+],
+[
+"Q",
+3
+],
+[
+"L",
+1
+],
+[
+"O",
+4
+]
+],
+"sum of 3 q + l over the families": 4
+},
+"QQQOO": {
+"ln(1/x)": 4.0,
+"orders": [
+3,
+3,
+3,
+1,
+3
+],
+"miss": 1.29,
+"orders of V_us, V_cb, V_ub": [
+0.0,
+0.98,
+0.99
+],
+"q": [
+1,
+1,
+0
+],
+"u": [
+0,
+1,
+2
+],
+"d": [
+1,
+1,
+2
+],
+"masses up": [
+0,
+2,
+3
+],
+"down": [
+1,
+2,
+3
+],
+"signed charges of the lepton masses": [
+-1,
+2,
+3
+],
+"extra (b, a)": {
+"Q": [
+[
+3,
+0
+],
+[
+3,
+0
+],
+[
+3,
+0
+]
+],
+"d": [],
+"u": []
+},
+"signed charges of the extra masses": [
+[
+"Q",
+3
+],
+[
+"Q",
+3
+],
+[
+"Q",
+3
+],
+[
+"O",
+1
+],
+[
+"O",
+3
+]
+],
+"sum of 3 q + l over the families": 5
+},
+"QQTOO": {
+"ln(1/x)": 4.0,
+"orders": [
+3,
+3,
+4,
+2,
+4
+],
+"miss": 1.11,
+"orders of V_us, V_cb, V_ub": [
+0.01,
+0.96,
+0.96
+],
+"q": [
+1,
+1,
+0
+],
+"u": [
+0,
+1,
+2
+],
+"d": [
+1,
+1,
+2
+],
+"masses up": [
+0,
+2,
+3
+],
+"down": [
+1,
+2,
+3
+],
+"signed charges of the lepton masses": [
+1,
+-2,
+-3
+],
+"extra (b, a)": {
+"Q": [
+[
+3,
+0
+],
+[
+3,
+0
+]
+],
+"d": [],
+"u": []
+},
+"signed charges of the extra masses": [
+[
+"Q",
+3
+],
+[
+"Q",
+3
+],
+[
+"T",
+4
+],
+[
+"O",
+2
+],
+[
+"O",
+4
+]
+],
+"sum of 3 q + l over the families": 6
+}
+}
+},
+{
+"N": 6,
+"factor": 3,
+"solutions": {}
+},
+{
+"N": 8,
+"factor": 3,
+"solutions": {}
+},
+{
+"N": 9,
+"factor": 3,
+"solutions": {}
+},
+{
+"N": 12,
+"factor": 3,
+"values of x with quark masses and mixing": 5,
+"and lepton masses": 5,
+"contents with orders that close the forces, Q pairs within the arc": 24,
+"solutions": {}
+},
+{
+"N": 16,
+"factor": 3,
+"values of x with quark masses and mixing": 4,
+"and lepton masses": 4,
+"contents with orders that close the forces, Q pairs within the arc": 1543,
+"extra Q pairs fit beside the light Q": 38,
+"light masses kept with the extra pairs": 38,
+"mixing read from the matrices": 38,
+"first identity": 11,
+"solutions": {
+"QQQQO": {
+"ln(1/x)": 2.0,
+"orders": [
+3,
+5,
+6,
+6,
+8
+],
+"miss": 0.77,
+"orders of V_us, V_cb, V_ub": [
+1.0,
+1.99,
+2.98
+],
+"q": [
+3,
+2,
+0
+],
+"u": [
+0,
+1,
+3
+],
+"d": [
+3,
+3,
+3
+],
+"masses up": [
+0,
+3,
+6
+],
+"down": [
+3,
+5,
+6
+],
+"signed charges of the lepton masses": [
+-2,
+-4,
+6
+],
+"extra (b, a)": {
+"Q": [
+[
+3,
+0
+],
+[
+8,
+-13
+],
+[
+7,
+-13
+],
+[
+7,
+-13
+]
+],
+"d": [],
+"u": []
+},
+"signed charges of the extra masses": [
+[
+"Q",
+3
+],
+[
+"Q",
+-5
+],
+[
+"Q",
+-6
+],
+[
+"Q",
+-6
+],
+[
+"O",
+8
+]
+],
+"sum of 3 q + l over the families": 13
+},
+"QQQOO": {
+"ln(1/x)": 2.0,
+"orders": [
+6,
+6,
+6,
+1,
+7
+],
+"miss": 1.29,
+"orders of V_us, V_cb, V_ub": [
+1.0,
+1.99,
+2.98
+],
+"q": [
+3,
+2,
+0
+],
+"u": [
+0,
+1,
+3
+],
+"d": [
+3,
+3,
+3
+],
+"masses up": [
+0,
+3,
+6
+],
+"down": [
+3,
+5,
+6
+],
+"signed charges of the lepton masses": [
+2,
+4,
+6
+],
+"extra (b, a)": {
+"Q": [
+[
+7,
+-13
+],
+[
+7,
+-13
+],
+[
+7,
+-13
+]
+],
+"d": [],
+"u": []
+},
+"signed charges of the extra masses": [
+[
+"Q",
+-6
+],
+[
+"Q",
+-6
+],
+[
+"Q",
+-6
+],
+[
+"O",
+1
+],
+[
+"O",
+7
+]
+],
+"sum of 3 q + l over the families": 1
+},
+"QQQO": {
+"ln(1/x)": 2.4,
+"orders": [
+3,
+6,
+6,
+8
+],
+"miss": 0.96,
+"orders of V_us, V_cb, V_ub": [
+0.98,
+0.98,
+1.96
+],
+"q": [
+2,
+1,
+0
+],
+"u": [
+0,
+2,
+3
+],
+"d": [
+2,
+3,
+3
+],
+"masses up": [
+0,
+3,
+5
+],
+"down": [
+2,
+4,
+5
+],
+"signed charges of the lepton masses": [
+2,
+3,
+5
+],
+"extra (b, a)": {
+"Q": [
+[
+3,
+0
+],
+[
+6,
+0
+],
+[
+6,
+0
+]
+],
+"d": [],
+"u": []
+},
+"signed charges of the extra masses": [
+[
+"Q",
+3
+],
+[
+"Q",
+6
+],
+[
+"Q",
+6
+],
+[
+"O",
+8
+]
+],
+"sum of 3 q + l over the families": 12
+},
+"QQQuO": {
+"ln(1/x)": 2.4,
+"orders": [
+5,
+6,
+6,
+1,
+7
+],
+"miss": 0.59,
+"orders of V_us, V_cb, V_ub": [
+0.97,
+0.98,
+1.94
+],
+"q": [
+2,
+1,
+0
+],
+"u": [
+0,
+2,
+3
+],
+"d": [
+2,
+3,
+3
+],
+"masses up": [
+0,
+3,
+5
+],
+"down": [
+2,
+4,
+5
+],
+"signed charges of the lepton masses": [
+-2,
+-3,
+5
+],
+"extra (b, a)": {
+"Q": [
+[
+5,
+0
+],
+[
+6,
+0
+],
+[
+6,
+0
+]
+],
+"d": [],
+"u": [
+[
+1,
+0
+]
+]
+},
+"signed charges of the extra masses": [
+[
+"Q",
+5
+],
+[
+"Q",
+6
+],
+[
+"Q",
+6
+],
+[
+"u",
+1
+],
+[
+"O",
+-7
+]
+],
+"sum of 3 q + l over the families": 14
+},
+"QQQdO": {
+"ln(1/x)": 2.4,
+"orders": [
+4,
+6,
+6,
+1,
+7
+],
+"miss": 0.69,
+"orders of V_us, V_cb, V_ub": [
+0.99,
+0.98,
+1.99
+],
+"q": [
+2,
+1,
+0
+],
+"u": [
+0,
+2,
+3
+],
+"d": [
+2,
+3,
+3
+],
+"masses up": [
+0,
+3,
+5
+],
+"down": [
+2,
+4,
+5
+],
+"signed charges of the lepton masses": [
+-2,
+-3,
+5
+],
+"extra (b, a)": {
+"Q": [
+[
+4,
+0
+],
+[
+6,
+0
+],
+[
+6,
+0
+]
+],
+"d": [
+[
+0,
+1
+]
+],
+"u": []
+},
+"signed charges of the extra masses": [
+[
+"Q",
+4
+],
+[
+"Q",
+6
+],
+[
+"Q",
+6
+],
+[
+"d",
+1
+],
+[
+"O",
+-7
+]
+],
+"sum of 3 q + l over the families": 15
+},
+"QQQLO": {
+"ln(1/x)": 2.4,
+"orders": [
+3,
+6,
+6,
+2,
+8
+],
+"miss": 0.81,
+"orders of V_us, V_cb, V_ub": [
+0.98,
+0.98,
+1.96
+],
+"q": [
+2,
+1,
+0
+],
+"u": [
+0,
+2,
+3
+],
+"d": [
+2,
+3,
+3
+],
+"masses up": [
+0,
+3,
+5
+],
+"down": [
+2,
+4,
+5
+],
+"signed charges of the lepton masses": [
+-2,
+3,
+-5
+],
+"extra (b, a)": {
+"Q": [
+[
+3,
+0
+],
+[
+6,
+0
+],
+[
+6,
+0
+]
+],
+"d": [],
+"u": []
+},
+"signed charges of the extra masses": [
+[
+"Q",
+3
+],
+[
+"Q",
+6
+],
+[
+"Q",
+6
+],
+[
+"L",
+-2
+],
+[
+"O",
+8
+]
+],
+"sum of 3 q + l over the families": 14
+},
+"QQQeO": {
+"ln(1/x)": 2.4,
+"orders": [
+4,
+6,
+6,
+1,
+7
+],
+"miss": 0.95,
+"orders of V_us, V_cb, V_ub": [
+0.98,
+0.98,
+1.96
+],
+"q": [
+2,
+1,
+0
+],
+"u": [
+0,
+2,
+3
+],
+"d": [
+2,
+3,
+3
+],
+"masses up": [
+0,
+3,
+5
+],
+"down": [
+2,
+4,
+5
+],
+"signed charges of the lepton masses": [
+-2,
+3,
+5
+],
+"extra (b, a)": {
+"Q": [
+[
+4,
+0
+],
+[
+6,
+0
+],
+[
+6,
+0
+]
+],
+"d": [],
+"u": []
+},
+"signed charges of the extra masses": [
+[
+"Q",
+4
+],
+[
+"Q",
+6
+],
+[
+"Q",
+6
+],
+[
+"e",
+1
+],
+[
+"O",
+7
+]
+],
+"sum of 3 q + l over the families": 8
+},
+"QQQTO": {
+"ln(1/x)": 2.4,
+"orders": [
+2,
+6,
+6,
+1,
+8
+],
+"miss": 1.15,
+"orders of V_us, V_cb, V_ub": [
+0.98,
+0.98,
+1.96
+],
+"q": [
+2,
+1,
+0
+],
+"u": [
+0,
+2,
+3
+],
+"d": [
+2,
+3,
+3
+],
+"masses up": [
+0,
+3,
+5
+],
+"down": [
+2,
+4,
+5
+],
+"signed charges of the lepton masses": [
+2,
+3,
+5
+],
+"extra (b, a)": {
+"Q": [
+[
+2,
+0
+],
+[
+6,
+0
+],
+[
+6,
+0
+]
+],
+"d": [],
+"u": []
+},
+"signed charges of the extra masses": [
+[
+"Q",
+2
+],
+[
+"Q",
+6
+],
+[
+"Q",
+6
+],
+[
+"T",
+-1
+],
+[
+"O",
+8
+]
+],
+"sum of 3 q + l over the families": 15
+},
+"QQdTO": {
+"ln(1/x)": 2.4,
+"orders": [
+6,
+6,
+6,
+7,
+8
+],
+"miss": 0.9,
+"orders of V_us, V_cb, V_ub": [
+0.98,
+0.97,
+1.94
+],
+"q": [
+2,
+1,
+0
+],
+"u": [
+0,
+2,
+3
+],
+"d": [
+2,
+3,
+3
+],
+"masses up": [
+0,
+3,
+5
+],
+"down": [
+2,
+4,
+5
+],
+"signed charges of the lepton masses": [
+2,
+3,
+5
+],
+"extra (b, a)": {
+"Q": [
+[
+6,
+0
+],
+[
+6,
+0
+]
+],
+"d": [
+[
+4,
+-10
+]
+],
+"u": []
+},
+"signed charges of the extra masses": [
+[
+"Q",
+6
+],
+[
+"Q",
+6
+],
+[
+"d",
+-6
+],
+[
+"T",
+7
+],
+[
+"O",
+8
+]
+],
+"sum of 3 q + l over the families": 11
+},
+"QQTOO": {
+"ln(1/x)": 2.4,
+"orders": [
+4,
+6,
+7,
+2,
+8
+],
+"miss": 1.1,
+"orders of V_us, V_cb, V_ub": [
+0.98,
+0.95,
+1.92
+],
+"q": [
+2,
+1,
+0
+],
+"u": [
+0,
+2,
+3
+],
+"d": [
+2,
+3,
+3
+],
+"masses up": [
+0,
+3,
+5
+],
+"down": [
+2,
+4,
+5
+],
+"signed charges of the lepton masses": [
+-2,
+3,
+5
+],
+"extra (b, a)": {
+"Q": [
+[
+4,
+0
+],
+[
+6,
+0
+]
+],
+"d": [],
+"u": []
+},
+"signed charges of the extra masses": [
+[
+"Q",
+4
+],
+[
+"Q",
+6
+],
+[
+"T",
+7
+],
+[
+"O",
+2
+],
+[
+"O",
+8
+]
+],
+"sum of 3 q + l over the families": 9
+},
+"QTTOO": {
+"ln(1/x)": 2.4,
+"orders": [
+5,
+8,
+8,
+6,
+8
+],
+"miss": 0.59,
+"orders of V_us, V_cb, V_ub": [
+1.0,
+0.98,
+1.97
+],
+"q": [
+2,
+1,
+0
+],
+"u": [
+0,
+2,
+3
+],
+"d": [
+2,
+3,
+9
+],
+"masses up": [
+0,
+3,
+5
+],
+"down": [
+2,
+4,
+5
+],
+"signed charges of the lepton masses": [
+2,
+-3,
+5
+],
+"extra (b, a)": {
+"Q": [
+[
+6,
+-11
+]
+],
+"d": [],
+"u": []
+},
+"signed charges of the extra masses": [
+[
+"Q",
+-5
+],
+[
+"T",
+8
+],
+[
+"T",
+8
+],
+[
+"O",
+6
+],
+[
+"O",
+8
+]
+],
+"sum of 3 q + l over the families": 8
+}
+}
+}
+]
+}

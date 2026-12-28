@@ -4,7 +4,7 @@ r"""One discrete symmetry Z_N and one ratio x for family masses, quark mixing, e
 Charges are integers modulo N, the vev has charge -1, a term of charge p costs min(p, N - p) powers of x; N = 0 means U(1), cost |p|.  Coefficients are one up to a stated factor; nothing is drawn.
 light      charges (q, u, d) of the three families, q_3 = 0, whose six quark masses and three mixings lie within the factor (orders of the masses: least weight of the minors; mixing: |q_i - q_j|)
 extra      charges (b of R-bar, a of R) of the extra pairs with the orders that close the forces.  R-bar also couples to the light R: an order n survives only if every light R stays at distance n or more from -b,
-           so N >= 2 n + spread of the light charges (`arc`)
+           so N >= 2 n + spread of the light charges; if the mixing is to stay, a tie is allowed only with the charge a itself and N >= 2 n + spread + 1
 full       orders of the light quark masses again with the extra pairs in the matrix
 identities both, modulo N, with the signed charges; the second one fixes the sum of the three QQQL charges
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE   (output data/relations5_joint.json)
@@ -15,7 +15,7 @@ import json
 import sys
 from collections import Counter
 from functools import lru_cache
-from math import exp, log
+from math import log
 from pathlib import Path
 
 import numpy as np
@@ -75,11 +75,11 @@ def light(N, lx, s, span=None):
     return out
 
 
-def extra(N, lights, orders, span=0):
-    """Charges [(b, a)] for extra pairs of one kind with these orders next to light fields of charges `lights`: every coupling of a b to another field costs no less than its own mass."""
+def extra(N, lights, orders, span=0, strict=False):
+    """Charges [(b, a)] for extra pairs of one kind with these orders next to light fields of charges `lights`: every coupling of a b to another field costs no less than its own mass; strict: and more, unless the light field has the charge a."""
     R = range(N) if N else range(-span, span + 1)
-    n0 = Counter(orders)
-    one = {n: [(b, p - b) for b in R for p in {n, -n} if all(cost(b + c, N) >= n for c in lights)] for n in n0}
+    n0 = Counter(orders)                                                       # keeps the order of appearance
+    one = {n: [(b, p - b) for b in R for p in {n, -n} if all(cost(b + c, N) >= n + (strict and (c - p + b) % (N or 10**6) != 0) for c in lights)] for n in n0}
     for c in itertools.product(*(one[n] for n in n0)):
         pairs = [(z, n) for z, n in zip(c, n0, strict=True) for _ in range(n0[n])]
         if all(cost(b + a2, N) >= n for (b, _), n in pairs for (_, a2), _ in pairs):
@@ -92,33 +92,34 @@ def signed(b, a, n, N):
     return p if N == 0 else (p % N if p % N == n else -(-p % N))
 
 
+def dressed(q, c, Q, E, N):
+    """Orders of the three light masses of one kind (light charges q and c) with the extra pairs Q and E (lists of (b, a)) in the matrix; the couplings of two extra conjugates to the Higgs are left out."""
+    rows = [*q, *(a for _, a in Q)]
+    cols = [*(b for b, _ in Q), *c, *(a for _, a in E)]
+    t = [[cost(r + z, N) for z in cols] for r in rows]
+    nb, W = len(Q), []
+    for k in range(4):
+        best = 999
+        for use in itertools.combinations(range(nb, len(cols)), len(E)):       # columns taken by the conjugates of E
+            head = min((sum(cost(E[i][0] + cols[j], N) for i, j in enumerate(p)) for p in itertools.permutations(use)), default=0)
+            rest = [j for j in range(len(cols)) if j not in use]
+            best = min(best, head + saturate(len(rows), len(rest), nb, k, [[t[i][j] for j in rest] for i in range(len(rows))]))
+        W.append(best)
+    return tuple(sorted(W[i + 1] - W[i] for i in range(3)))
+
+
 def full(N, q, u, d, Q, D, U):
-    """Orders of the three up and the three down masses with the extra pairs (lists of (b, a)) in the matrices; the couplings of two extra conjugates to the Higgs are left out."""
-    out = []
-    for c, E in ((u, U), (d, D)):
-        rows = [("R", z) for z in (*q, *(a for _, a in Q))] + [("B", b) for b, _ in E]
-        cols = [("B", b) for b, _ in Q] + [("R", z) for z in (*c, *(a for _, a in E))]
-        # heavy masses first: Q-bar columns must be used, and every conjugate row of E: add its weight by putting it as a needed column of the transpose
-        t = [[None if (r[0], z[0]) == ("B", "B") else cost(r[1] + z[1], N) for z in cols] for r in rows]
-        nb, ne = len(Q), len(E)
-        W = []
-        for k in range(4):
-            best = 999
-            for use in itertools.combinations(range(nb, len(cols)), ne):       # columns taken by the conjugates of E
-                head = min((sum(t[len(rows) - ne + i][j] for i, j in enumerate(p)) for p in itertools.permutations(use)), default=0)
-                rest = [j for j in range(len(cols)) if j not in use]
-                tt = [[t[i][j] for j in rest] for i in range(len(rows) - ne)]
-                best = min(best, head + saturate(len(tt), len(rest), nb, k, tt))
-            W.append(best)
-        out.append(tuple(sorted(W[i + 1] - W[i] for i in range(3))))
-    return out
+    return [dressed(q, u, Q, U, N), dressed(q, d, Q, D, N)]
 
 
-def closing(lx, h, most, tol, factor=1.):
-    """[(content, orders, miss)] with the forces closed; each mass free within the factor."""
+def closing(lx, h, most, tol, factor=1., cap=99, known=()):
+    """[(content, orders, miss)] with the forces closed; each mass free within the factor; orders of the Q pairs at most cap; contents in known are skipped."""
     out = []
     for c in r5.small(most):
+        if "".join(c) in known:
+            continue
         n = np.array(list(r5.orders(c, h)))
+        n = n[n[:, [t == "Q" for t in c]].max(1) <= cap]
         K, Lam = (n @ np.array([r5.KL[t][i] for t in c]) for i in (0, 1))
         n = n[(n.min(1) > 0) & (n.max(1) * lx < 33.7) & (K * lx > 70) & (K * lx < 170) & (Lam <= 0.1 * K) & (Lam >= -.4 * K)]
         if len(n):
@@ -145,8 +146,9 @@ def search(N, factor, most=5, tol=0.4, step=0.1, first=True, span=14, hmax=None)
         if not all(lep):
             continue
         count["and lepton masses"] += 1
-        close = closing(lx, h, most, tol, factor)
-        count["contents with orders that close the forces"] += len(close)
+        cap = max((N - max(q) + min(q)) // 2 if N else 99 for q in (tuple((v + N // 2) % N - N // 2 if N else v for v in z[0]) for z in L))
+        close = closing(lx, h, most, tol, factor, cap, found)                  # every content has a Q pair: N >= 2 n + spread
+        count["contents with orders that close the forces, Q pairs within the arc"] += len(close)
         for c, n, e in close:
             if "".join(c) in found:
                 continue
@@ -160,47 +162,79 @@ def search(N, factor, most=5, tol=0.4, step=0.1, first=True, span=14, hmax=None)
 
 
 def joint(N, L, lep, by, lx, s, span):
+    """(steps passed, first solution) for one content with orders `by` = {type: orders}."""
     m, passed = r5.measured(), set()
+    lepton = {sum(z): z for le in itertools.product(*lep) for z in itertools.product(*((n, -n) for n in le))}
     for q, us, ds in L:
-        Qs = list(extra(N, q, by["Q"], 2 * span)) if "Q" in by else [[]]
-        if not Qs:
-            continue
-        passed.add("extra Q pairs fit beside the light Q")
-        for d in ds:
-            Ds = list(extra(N, d, by["d"], 2 * span)) if "d" in by else [[]]
-            for u in us:
-                Us = list(extra(N, u, by["u"], 2 * span)) if "u" in by else [[]]
-                for Q, D, U in itertools.product(Qs, Ds, Us):
-                    f = full(N, q, u, d, Q, D, U)
-                    if not all(within(n, m[k], lx, s) for v, names in zip(f, ("tcu", "bsd"), strict=True) for n, k in zip(v, names, strict=True)):
-                        continue
-                    passed.add("light masses kept with the extra pairs")
-                    p = [("Q", signed(b, a, n, N)) for (b, a), n in zip(Q, sorted(by.get("Q", [])), strict=True)] + [("d", signed(b, a, n, N)) for (b, a), n in zip(D, sorted(by.get("d", [])), strict=True)] + [("u", signed(b, a, n, N)) for (b, a), n in zip(U, sorted(by.get("u", [])), strict=True)]
-                    rest = [(t, n) for t in "LeTO" for n in by.get(t, [])]
-                    Nd = sum(q) + sum(d)
-                    for z in itertools.product((1, -1), repeat=len(rest)):
-                        pp = p + [(t, w * n) for (t, n), w in zip(rest, z, strict=True)]
-                        K = sum(r5.KL[t][0] * v for t, v in pp)
-                        for le in itertools.product(*lep):
-                            for w in itertools.product((1, -1), repeat=3):
-                                x = K - sum(a * b for a, b in zip(le, w, strict=True)) + Nd
-                                if x == 0 or (N and x % N == 0):
-                                    passed.add("first identity")
-                                    S = sum(q) + sum(u) + Nd - sum(r5.KL[t][1] * v for t, v in pp)
-                                    return passed, {"q": q, "u": u, "d": d, "masses up": f[0], "down": f[1], "signed charges of the lepton masses": [a * b for a, b in zip(le, w, strict=True)], "extra (b, a)": {"Q": Q, "d": D, "u": U}, "signed charges of the extra masses": pp, "sum of 3 q + l over the families": S % N if N else S}
+        for Q in extra(N, q, by["Q"], 2 * span, strict=True):
+            passed.add("extra Q pairs fit beside the light Q")
+
+            def side(cs, t, names, Q=Q, q=q):
+                for c in cs:
+                    for E in extra(N, c, by[t], 2 * span) if t in by else [[]]:
+                        f = dressed(q, c, Q, E, N)
+                        if all(within(n, m[k], lx, s) for n, k in zip(f, names, strict=True)):
+                            yield c, E, f
+            up = next(side(us, "u", "tcu"), None)
+            if up is None:
+                continue
+            for d, D, fd in side(ds, "d", "bsd"):
+                passed.add("light masses kept with the extra pairs")
+                u, U, fu = up
+                V = direct({"q": q, "u": u, "d": d, "extra (b, a)": {"Q": Q, "d": D, "u": U}}, N)[1]
+                if not all(within(round(o), -log(v), lx, s) for o, v in zip(V, (0.225, 0.042, 0.0037), strict=True)):
+                    continue
+                passed.add("mixing read from the matrices")
+                p = [(t, signed(b, a, n, N)) for t, E in (("Q", Q), ("d", D), ("u", U)) for (b, a), n in zip(E, sorted(by.get(t, []), key=list(Counter(by.get(t, []))).index), strict=True)]
+                rest = [(t, n) for t in "LeTO" for n in by.get(t, [])]
+                Nd = sum(q) + sum(d)
+                for z in itertools.product((1, -1), repeat=len(rest)):
+                    pp = p + [(t, w * n) for (t, n), w in zip(rest, z, strict=True)]
+                    x = sum(r5.KL[t][0] * v for t, v in pp) + Nd                # must be N_e
+                    for ne, le in lepton.items():
+                        if x == ne or (N and (x - ne) % N == 0):
+                            passed.add("first identity")
+                            S = sum(q) + sum(u) + Nd - sum(r5.KL[t][1] * v for t, v in pp)
+                            return passed, {"orders of V_us, V_cb, V_ub": V, "q": q, "u": u, "d": d, "masses up": fu, "down": fd, "signed charges of the lepton masses": le, "extra (b, a)": {"Q": Q, "d": D, "u": U}, "signed charges of the extra masses": pp, "sum of 3 q + l over the families": S % N if N else S}
     return passed, None
 
 
-def arc(rows, N):
-    """The bound N >= 2 n + spread for a list of (order of the extra pair, spread of the light charges)."""
-    return all(N >= 2 * n + s for n, s in rows)
+def direct(z, N, big=16, digits=130):
+    """Orders of the up and down masses and of |V_us|, |V_cb|, |V_ub| read from the matrices themselves at x = 10^-big, with fixed complex coefficients of size one: a check of the counting of weights."""
+    import mpmath as mp
+    mp.mp.dps = digits
+    k = itertools.count(1)
+    coef = lambda: mp.expjpi(mp.sqrt(2) * next(k) ** 2) * (1 + mp.frac(mp.sqrt(3) * next(k))) / 2  # noqa: E731
+    x = mp.mpf(10) ** -big
+    E = {t: v for t, v in z["extra (b, a)"].items()}
+    allof = lambda light, t: [*light, *(a for _, a in E[t])]  # noqa: E731
+    mat = lambda r, c: mp.matrix([[coef() * x ** cost(i + j, N) for j in c] for i in r])  # noqa: E731
+
+    def null(M, n):
+        """Orthonormal basis of the vectors v with v^T M = 0 (n of them)."""
+        if M is None:
+            return mp.eye(n)
+        w, v = mp.eighe(M.conjugate() * M.T)
+        return v[:, :n]                                                        # increasing eigenvalues
+    q = allof(z["q"], "Q")
+    qn = null(mat(q, [b for b, _ in E["Q"]]) if E["Q"] else None, 3)
+    left, orders = [], []
+    for t in "ud":
+        c = allof(z[t], t)
+        cn = null(mat(c, [b for b, _ in E[t]]) if E[t] else None, 3)
+        Y = qn.T * mat(q, c) * cn
+        w, v = mp.eighe(Y * Y.H)
+        left.append(v)
+        orders.append(sorted(round(float(mp.log10(abs(e))) / -2 / big, 2) for e in w))
+    V = left[0].H * left[1]                                                    # rows and columns from the lightest to the heaviest
+    return orders, [round(-float(mp.log10(abs(V[i, j]))) / big, 2) for i, j in ((0, 1), (1, 2), (0, 2))]
 
 
 def main():
     out = {"note": __doc__, "runs": []}
-    for factor, tops in ((3, (6, 8, 9, 12, 16, 18)), (5, (4, 6, 8, 9, 12))):
+    for factor, tops in ((5, (4, 6, 8, 9)), (3, (6, 8, 9, 12, 16))):
         for N in tops:
-            z = search(N, factor)
+            z = search(N, factor, step=0.2 if N > 12 else 0.1)
             out["runs"].append(z)
             print({k: v for k, v in z.items() if k != "solutions"}, len(z["solutions"]), flush=True)
             for k, v in list(z["solutions"].items())[:3]:
@@ -210,4 +244,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-    _ = exp

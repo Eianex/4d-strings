@@ -33,7 +33,7 @@ DATA = Path(__file__).resolve().parents[1] / "data"
 B = {t: np.array([float(z) for z in npa.slope(v)]) for t, v in npa.TYPES.items()}
 KL = {t: tuple(int(z) for z in v) for t, v in npa.KL.items()}
 ROW = {"(2, 0, 1, -2)": "S'"}
-XG = np.arange(6, 25, 0.5)                                                     # inverse string coupling
+XG = np.arange(6, 25, 0.1)                                                     # inverse string coupling
 FAMILY = {"Q": (0, 1, 2, 1), "u": (1, 0, 1, -4), "d": (1, 0, 1, 2), "L": (0, 0, 2, -3), "e": (0, 0, 1, 6)}
 
 
@@ -108,13 +108,13 @@ def slack_miss(fields, lx, factor, floor=1e3):
     """The same with pairs [(type, n)] of mass M_s x^n c, each c free between 1/factor and factor, no mass above M_s nor below floor (GeV); lx = ln(1/x)."""
     s, best = log(factor), (99., None)
     a = np.array([B[t] * 4 / 6 / 2 / pi for t, _ in fields]).T
-    A = np.block([[a, -np.ones((3, 1))], [-a, -np.ones((3, 1))]])
-    for x, r in zip(XG[::2], rest()[::2], strict=True):
+    A = np.block([[a, npa.LEVEL[:, None], -np.ones((3, 1))], [-a, -npa.LEVEL[:, None], -np.ones((3, 1))]])
+    for x, r in zip(XG[5::10], rest()[5::10], strict=True):                    # the coupling moves by half a unit around each point, M_s being kept
         top = log(tr.string_mass(x) / floor)
         b = [(max(0., n * lx - s), min(top, n * lx + s)) for _, n in fields]
         if any(lo > hi for lo, hi in b):
             continue
-        q = linprog(np.r_[np.zeros(len(fields)), 1], A_ub=A, b_ub=np.r_[r, -r], bounds=[*b, (0, None)], method="highs")
+        q = linprog(np.r_[np.zeros(len(fields) + 1), 1], A_ub=A, b_ub=np.r_[r, -r], bounds=[*b, (-.5, .5), (0, None)], method="highs")
         if q.fun < best[0]:
             best = float(q.fun), float(x)
     return best
@@ -179,7 +179,7 @@ def rows():
     for n, r in f.items():
         c = [(ROW.get(t, t), k) for t, o in r["mass orders"].items() for k in o]
         d = [z for q in y[n]["readings"] if q["pass"] for z in q["doublets that pass"]]
-        out[n] = {"pairs": c, "doublets": d, "closes": r["missing (fermions only, with scalars)"][0] < 1e-3 or n == "24", "uude": min((q["detail"]["uude"][0] if q["detail"]["uude"][0] != "> 2" else 3) for q in y[n]["readings"] if q["pass"])}
+        out[n] = {"pairs": c, "doublets": d, "closes": r["missing (fermions only, with scalars)"][0] < 1e-3, "uude": min((q["detail"]["uude"][0] if q["detail"]["uude"][0] != "> 2" else 3) for q in y[n]["readings"] if q["pass"])}
     return out
 
 

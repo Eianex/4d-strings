@@ -5187,7 +5187,7 @@ def test_r9560_r9710_stored_data_of_integration_46():
         assert "ntegración 46" in text
 
 
-def test_r9720_r9833_stored_data_of_integration_47():
+def test_r9660_r9833_stored_data_of_integration_47():
     """Integration 47: D = 6 without a cubic, mixing, quark masses against stability."""
     from pathlib import Path
 
@@ -5234,11 +5234,22 @@ def test_r9720_r9833_stored_data_of_integration_47():
     assert sum(x[-1] for x in parity["anomaly"]) == 5509
     assert all(x[1] == "True" for x in parity["anomaly"])
     assert parity["strings with quarks in a half without leptons"] == 0
+    # R9664, R9665, R9669, R9671
+    turn = _stored("turn_theorem")
+    assert [turn[k]["count"]["chiral"] for k in ("z6i", "z9", "e6four")] == [396, 214, 613]
+    six = [turn["sixh"][k]["count"] for k in ("220", "111")]
+    assert [(x["chiral"], x["no odd scalar"]) for x in six] == [(4969, 796), (8268, 214)]
+    quarter = [turn["quarter"][k]["count"] for k in ("A3A3", "D4A1A1")]
+    assert [x["no odd scalar, chiral"] for x in quarter] == [444, 775]
+    net = dict(turn["origin"]["net Q of every pair"])
+    assert (net[3], max(net), all(k % 3 == 0 for k in net)) == (29882, 33, True)
+    assert turn["origin"]["count"] == {"tachyon": 956, "strings": 14950, "with net three Q": 11079}
     scripts = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"
     env = os.environ | {"PYTHONPATH": f"{scripts.parents[2] / 'src'}:{scripts}"}
     env["OPENBLAS_NUM_THREADS"] = "1"
     names = ("relations13_test.py", "nosusy_nine_test.py", "nosusy_class_test.py")
     names += ("origin24_test.py::test_energies", "origin24_test.py::test_third")
+    names += ("turn_theorem_test.py::test_counterexample", "turn_theorem_test.py::test_three_turns")
     run = subprocess.run(
         [sys.executable, "-m", "pytest", "-q", "-o", "addopts=", *names],
         cwd=scripts,
@@ -5246,7 +5257,8 @@ def test_r9720_r9833_stored_data_of_integration_47():
         capture_output=True,
         text=True,
     )
-    assert run.returncode == 0 and "24 passed" in run.stdout, run.stdout[-2000:]
-    for name in ("origin-24", "relations-13", "nosusy-nine", "nosusy-class", "nosusy-half"):
+    assert run.returncode == 0 and "26 passed" in run.stdout, run.stdout[-2000:]
+    reports = ("origin-24", "relations-13", "nosusy-nine", "nosusy-class", "nosusy-half")
+    for name in (*reports, "turn-theorem"):
         text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
         assert "ntegración 47" in text

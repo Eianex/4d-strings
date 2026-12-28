@@ -121,7 +121,7 @@ Lista de N(E₆⁴) − A₂, solo cuerdas con SU(3) × SU(2) × U(1), sin taqui
 | filtro | sin exigir estabilidad | una clase | hasta tres clases | las cuatro |
 |---|---:|---:|---:|---:|
 | cuerdas | 14 939 | 3187 | 950 | 540 |
-| índice 3 en los quarks | 11 137 | 2240 | 734 | 410 |
+| índice 3 en los quarks | 11 137 (*incluye 58 con taquión, R9671*) | 2240 | 734 | 410 |
 | tres familias, lo demás emparejable | – | 892 | 362 | 193 |
 | masas de quarks y leptones permitidas por las mitades | 3090 | 462 | 191 | 114 |
 | H confina y nada extra protegido | 263 | 15 | **0** | **0** |

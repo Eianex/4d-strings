@@ -68,11 +68,18 @@ Creíamos ver un motivo: las cuerdas de seis dimensiones caían todas por el mis
 
 O sea: **no sabemos de nada que prohíba un mundo estable de seis dimensiones, ni tenemos uno.** Lo que hoy lo deja fuera es algo que se mide: la materia y la antimateria se comportan distinto, y en seis dimensiones no podrían. Eso lo ponemos nosotros; la cuerda no lo explica. Además suponemos que basta la primera corrección cuántica, y es el punto más débil.
 
-### 6. Qué sigue
+### 6. El tercio de vuelta no es obligatorio
+
+Hace dos entradas contamos que, para pesar sin caer, el mejor giro era un tercio de vuelta, que da tres copias de la materia. ¿Era obligatorio? **No.** Hemos encontrado una cuerda con otro giro, de un sexto, un sexto y un tercio, con tres familias completas y que no cae antes de contar correcciones cuánticas.
+
+No es nuestro mundo: le falta un campo como el Higgs, y sus quarks no pueden pesar. Pero basta para tumbar la deducción. Además, con el tercio de vuelta no salen siempre tres familias: sale 3 × m, y m puede ser 0, 1, 2 y hasta 11. **Por qué hay tres familias sigue sin explicar.** *Calculado.*
+
+### 7. Qué sigue
 
 - Hay una sola manera sencilla más de quitar la supersimetría con este giro. Permitiría unir las dos cajas. El precio es que la energía de partida podría bajar de cero. Hay que construir una y mirar eso primero.
 - Buscar una simetría que deje quietos los ángulos entre el top y el charm.
-- Hay tres estudios en marcha, de los que todavía no contamos nada.
+- Ver si la cuerda de los sextos aguanta la primera corrección cuántica.
+- Hay dos estudios en marcha, de los que todavía no contamos nada.
 
 **Sigue sin haber ningún equilibrio que sea nuestro universo.**
 

@@ -362,9 +362,25 @@ Tiene las tres fuerzas, cargas enteras y tres familias completas, contadas en ne
 Resultado: si no queda nada que ajustar, un Higgs tan ligero como el medido pide una cancelación exacta, y con el tercio de vuelta no la hay a primer orden.
 Un criterio que elija cuatro dimensiones exigiendo que nada se mueva elige mundos sin masas. Tiene que permitir que algo cargado se encienda y se frene solo. Es el conocido problema de la jerarquía visto desde la cuerda.
 
-@d4obliga|d4fija|condition|X|M|Que la misma condición obligue al tercio de vuelta y a tres copias|contraejemplo con cuatro|28 dic|agents/opus-5.5-high/reports/origin-22.md; R9522; R9523; R9528; R9529; R9531; agents/opus-5.5-high/reports/nosusy-quarter.md; R9601
-Descartado: la media vuelta también la cumple, y da cuatro copias.
-El tres lo ponemos nosotros al elegir el giro: tres planos iguales dan tres copias, y con la media vuelta, cuatro. En la 1005 y la 1114 los dos treses tienen causas distintas, y una copia no es una familia del Modelo Estándar. Si además se pide que algún campo se encienda y se pare, la media vuelta cae y quedan el tercio y el giro (1/4, 1/4, 1/2), pero solo entre los giros que quitan ellos solos los taquiones.
+@d4obliga|d4fija|condition|X|M|Que la misma condición obligue al tercio de vuelta y a tres copias|una cuerda con el giro (1/6, 1/6, 1/3) y tres familias completas; otra con cuatro copias|28 dic|agents/opus-5.5-high/reports/origin-22.md; R9522; R9523; R9528; R9529; R9531; agents/opus-5.5-high/reports/nosusy-quarter.md; R9601; agents/opus-5.5-high/reports/turn-theorem.md; R9664-R9667; R9671
+Descartado: hay cuerdas sin taquión y estables antes de contar correcciones cuánticas con otros giros, y una tiene tres familias completas.
+El tres lo ponemos nosotros al elegir el giro: tres planos iguales dan tres copias, y con la media vuelta, cuatro. En la 1005 y la 1114 los dos treses tienen causas distintas, y una copia no es una familia del Modelo Estándar. Si además se pide que algún campo se encienda y se pare, la media vuelta cae y quedan el tercio y el giro (1/4, 1/4, 1/2), pero solo entre los giros que quitan ellos solos los taquiones. Esa condición la ponemos nosotros: el lado izquierdo también puede quitarlos. Y con el tercio de vuelta el número de familias es un múltiplo de tres cualquiera, de 0 a 33.
+
+@d4grupo|d4obliga|condition|S|D|Cuántos giros caben si el lado derecho quita solo todos los taquiones|como mucho 8/(D − 2): dos en seis dimensiones, cuatro en cuatro|28 dic|agents/opus-5.5-high/reports/turn-theorem.md; R9660-R9663
+Resultado con demostración corta: en cuatro dimensiones quedan media vuelta, un tercio, el giro (1/4, 1/4, 1/2) y un par de medias vueltas.
+Vale para cualquier orden de giro. No elige cuatro dimensiones, porque deja más sitio cuantas menos hay. La condición es una elección nuestra, no una exigencia de la naturaleza.
+
+@d4sextos|d4obliga|model|O|M|Cuerda (105, 121, 183), con el giro (1/6, 1/6, 1/3)|tres familias completas; k_Y = 8/3; SU(8) × SU(4) × SU(3) × SU(2)³ × U(1)⁷|28 dic|agents/opus-5.5-high/reports/turn-theorem.md; R9665; R9666; R9672
+Abierta: antes de contar correcciones cuánticas no cae, pero no tiene ningún campo como el Higgs y sus masas a un lazo no están calculadas.
+Sirve de contraejemplo, no de candidata: sus quarks no pueden pesar y tiene partículas de carga fraccionaria. El paso siguiente es calcular si sube o cae a un lazo.
+
+@d4novenos|d4obliga|class|O|C|Cuatro dimensiones con el giro (1/9, 2/9, 4/9)|214 presentaciones con materia distinta de antimateria; tres familias netas de SU(5)|28 dic|agents/opus-5.5-high/reports/turn-theorem.md; R9664; R9667
+Abierta: no se sabe si su energía de partida puede bajar de cero.
+Con un solo giro sus direcciones sueltas siguen sueltas a un lazo.
+
+@d4dosmedias|d4obliga|class|O|N|Cuatro dimensiones con dos medias vueltas, cada una en dos planos|cabe en el recuento de giros|28 dic|agents/opus-5.5-high/reports/turn-theorem.md; R9661
+Abierta: sin construir en esta rama.
+Su materia sin girar no distingue izquierda de derecha, así que las familias tendrían que venir de la materia girada.
 
 @d4a16|d4fija|model|X|C|Media vuelta en otro punto, con tres familias|un espectro con tres familias de SU(5); 380 escalares; los peores, masa² −65|28 dic|agents/opus-5.5-high/reports/origin-22.md; R9530; agents/opus-5.5-high/reports/nosusy-half.md; R9586; agents/opus-5.5-high/reports/origin-23.md; R9566; agents/opus-5.5-high/reports/origin-24.md; R9720
 Descartada: esa cuerda cae a primer orden cuántico, por un margen cientos de veces mayor que el error.
@@ -378,9 +394,9 @@ Son los únicos puntos donde caben tres familias con este giro. La materia que h
 En reserva: acierta en los casos claros, pero las condiciones de consistencia solas no la demuestran.
 V cuenta portadores de fuerza, S campos y T partículas de materia creadas por el giro. Los primeros sujetan y las últimas tiran. Falta acotar lo que hacen las partículas con masa. El corte de arriba, 24, no se ha podido probar fuera del punto D₆. Con el mismo B, esas condiciones dejan masas² desde −1300 hasta +1200: harían falta conteos enteros o la red.
 
-@d4cuartos|d4fija|class|O|C|Cuatro dimensiones con el giro (1/4, 1/4, 1/2)|tres puntos posibles; 222 espectros; 67 mirados a fondo: 63 caen al árbol, 3 a un lazo, 1 sin decidir|28 dic|agents/opus-5.5-high/reports/origin-22.md; R9522; agents/opus-5.5-high/reports/nosusy-quarter.md; R9600-R9603; R9605-R9613
-Abierto en los puntos D₄A₁² y A₃²: ya construido, admite tres quarks dobles, pero todas las cuerdas halladas con tres caen antes de contar correcciones cuánticas.
-Aquí sí hay campos que se encienden y se paran. Lo que falla es otra cosa: los campos creados por la ruptura de la supersimetría estropean la energía. Sin ellos la energía nunca baja de cero, y eso está demostrado. La cuerda sin decidir tiene grupos grandes y no es nuestro mundo. No haber encontrado una buena no prueba que no exista.
+@d4cuartos|d4fija|class|A|C|Cuatro dimensiones con el giro (1/4, 1/4, 1/2)|tres puntos posibles; 222 espectros; 67 mirados a fondo: 63 caen al árbol, 3 a un lazo, 1 sin decidir|28 dic|agents/opus-5.5-high/reports/origin-22.md; R9522; agents/opus-5.5-high/reports/nosusy-quarter.md; R9600-R9603; R9605-R9613; agents/opus-5.5-high/reports/turn-theorem.md; R9669
+Apartado: en las listas completas sobre E₈ × E₈, ninguna cuerda sin taquión y sin campos creados por la ruptura tiene familias de quarks.
+Aquí sí hay campos que se encienden y se paran. Lo que falla es otra cosa: los campos creados por la ruptura de la supersimetría estropean la energía. Sin ellos la energía nunca baja de cero, y eso está demostrado. La cuerda sin decidir tiene grupos grandes y no es nuestro mundo. Otras redes izquierdas, y grupos mayores que luego se rompan, están sin mirar.
 
 @d4cuartosd6|d4cuartos|class|A|C|El mismo giro en el punto D₆|43 cuerdas: 40 caen al árbol y 3 a un lazo|28 dic|agents/opus-5.5-high/reports/nosusy-quarter.md; R9604; R9605; R9607-R9609
 Apartado: la materia sale siempre de dos en dos, así que tres familias no caben, y todas las cuerdas miradas caen.

@@ -359,3 +359,5 @@
 ~g3dosplanos|d4cuartos|el mismo riesgo: campos creados por la ruptura
 ~g3exc|g3c|el contraejemplo
 ~g3leptones|fuerzaprot|otra relación entre masas y protón
+~d4grupo|d6fija|la misma cuenta deja dos giros en seis dimensiones
+~d4sextos|g3freno|estable al árbol con otro giro, sin Higgs

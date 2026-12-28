@@ -138,9 +138,9 @@ Vale con un número impar de familias de quarks en la mitad y sin dobletes ni tr
 Abierta y sin construir: es la única otra forma de orden 2 de romper la supersimetría por la derecha con este giro.
 Permitiría encender campos que unan las dos mitades, y con ellos dar masa a los quarks. A cambio se pierde la garantía de que la energía de partida no baje de cero. Lo primero es calcular sus acoplos de tres campos.
 
-@g3tres|giro3|condition|S|D|Con el tercio de vuelta, las familias van de tres en tres en el punto E₆|15 351 números; en el punto SU(3)³ hay un 2|28 dic|agents/opus-5.5-high/reports/nosusy-z3.md; R9084-R9086
+@g3tres|giro3|condition|S|D|Con el tercio de vuelta, las familias van de tres en tres en el punto E₆|15 351 números; en el punto SU(3)³ hay un 2|28 dic|agents/opus-5.5-high/reports/nosusy-z3.md; R9084-R9086; agents/opus-5.5-high/reports/turn-theorem.md; R9671
 Resultado: hay tres planos y se giran igual, y los puntos quietos también dan tres. Fuera de ese punto falla.
-El tercio de vuelta y las cuatro dimensiones los ponemos nosotros, así que no explica nuestras tres familias. En esa lista, el tres es el número más frecuente con SU(5): 144 cuerdas.
+El tercio de vuelta y las cuatro dimensiones los ponemos nosotros, así que no explica nuestras tres familias. Cuando salen tres, 63 de cada 100 veces vienen de los puntos quietos y 35 de los planos. En esa lista, el tres es el número más frecuente con SU(5): 144 cuerdas.
 
 @g3signo|giro3|condition|X|C|Una regla para saber qué escalares caen a un lazo|cuerda 2064: cuatro campos, los cuatro caen|28 dic|agents/opus-5.5-high/reports/nosusy-z3.md; R9080; R9081; R9083
 Descartada: decía que solo podían caer los campos unidos a los fermiones de la ruptura, y un caso hecho para probarla la refuta.

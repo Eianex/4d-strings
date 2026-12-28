@@ -6944,6 +6944,36 @@ Informes: `nosusy-nine.md` y `nosusy-class.md`, que corrige al primero. Continú
 
 **Vacíos buenos: ninguno.**
 
+## 364. R9660 a R9672: estabilidad y masas no obligan al tercio de vuelta
+
+Informe: `turn-theorem.md`. Continúa la sección 355. Nivel árbol, sin giro izquierdo. S = suma de los tres ángulos, entre 0 y ½ cada uno.
+
+| impuesto | deducido | contraejemplo, ¿buscado? |
+|---|---|---|
+| S ≥ 1 en todo elemento salvo la identidad | el grupo de giros tiene 8/(D − 2) elementos como mucho (R9660); en D = 4: (½,½,½), (⅓,⅓,⅓), (¼,¼,½) o Z₂ × Z₂ (R9661) | demostración, para cualquier orden |
+| sin taquión, C violada, árbol nunca negativo, frenos y algún fermión con masa | **no** se deduce el giro (R9666) | **encontrado**: (105,121,183), giro (1/6,1/6,⅓) |
+| lo mismo, con un Higgs para esas familias | sin decidir | no encontrado |
+| (¼,¼,½), E₈ × E₈ × punto derecho, sin escalares impares | ninguna Q neta en 444 + 775 presentaciones quirales (R9669) | lista completa de esa clase |
+| (⅓,⅓,⅓), punto E₆ | Q neto = cualquier múltiplo de 3, de 0 a 33 (R9671) | encontrado |
+
+- **Demostración de R9660.** Con S ≥ 1, los cosenos suman −1 o menos y la traza sobre las ocho direcciones es ≤ 0. Las direcciones quietas son la media de las trazas, ≤ 8/|G|, y al menos D − 2. **No selecciona D = 4:** al bajar D cabe más.
+- **La cuerda (105,121,183).** SU(8) × SU(4) × SU(3) × SU(2)³ × U(1)⁷, k_Y = 8/3, tres familias completas, sin escalares impares. Sin dobletes de Higgs; 260 fermiones y 120 escalares de carga fraccionaria. **Un lazo, sin calcular.**
+- **S < 1.** Hace falta un vector izquierdo de norma 1 + S para que haya taquión. Listas: 396 y 613 quirales con (1/6,1/6,⅓), 214 con (1/9,2/9,4/9); con h aparte, 4969 y 8268 (R9664, R9665). Son presentaciones, no cuerdas distintas.
+- **Origen de tres Q (R9671).** 35 % sin girar, 63 % giradas, 2 % mezcla. Tres copias no son tres familias.
+- **Un lazo (R9672).** Una dirección plana solo se inclina si un elemento que rompe la supersimetría deja quieto su plano.
+
+**Correcciones.** R9522 y R9601: es «toda potencia salvo la identidad», no «toda potencia que mueve los tres planos» (así pasarían 11). R9345: de las 11 137, 58 tienen taquión. Al integrar: las 3343 de R9205 no usan el buscador que pierde soluciones; R9591 sí, y su recuento de hipercargas es una cota inferior.
+
+| clase | estado | motivo |
+|---|---|---|
+| estabilidad y masas obligan al tercio de vuelta y a tres copias | descartado | R9666 |
+| 8/(D − 2) | resultado, condicional | R9660 |
+| (1/6,1/6,⅓) con h aparte | abierto | falta un lazo; sin Higgs |
+| (1/9,2/9,4/9) y Z₂ × Z₂ | abierto | árbol sin decidir; sin construir |
+| (¼,¼,½) | apartado | R9669 |
+
+**Vacíos buenos: ninguno.**
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -6956,7 +6986,7 @@ Informes: `nosusy-nine.md` y `nosusy-class.md`, que corrige al primero. Continú
 
 ## Siguiente paso
 
-**Lo primero (sin supersimetría, sección 363).** Construir **una** cuerda con giro derecho de orden 6, ángulos (5/6, 5/6, 1/3) y el signo sin supersimetría, en el punto E₆, con un desplazamiento izquierdo de orden 6. Antes de mirar su contenido, calcular los acoplos cúbicos entre dos escalares impares y uno par, con los estados de los tres puntos fijos. Si no se anulan nunca, la opción cae a nivel árbol. **(Relaciones, sección 362; `relations-14`, en marcha)** En a 17: ¿tiene algún subgrupo del grupo de orden 648 que gira las copias un punto fijo con F = D = 0, tres familias y un Higgs? **(Origen, sección 361)** Clasificar por simetrías los desplazamientos de (⅓,⅓) en D = 6 sobre los retículos de 240 raíces, y construir (⅓,½). **(En marcha, sin conclusiones)** `turn-theorem` y `origin-25`.
+**Lo primero (sin supersimetría, sección 363).** Construir **una** cuerda con giro derecho de orden 6, ángulos (5/6, 5/6, 1/3) y el signo sin supersimetría, en el punto E₆, con un desplazamiento izquierdo de orden 6. Antes de mirar su contenido, calcular los acoplos cúbicos entre dos escalares impares y uno par, con los estados de los tres puntos fijos. Si no se anulan nunca, la opción cae a nivel árbol. **(Relaciones, sección 362; `relations-14`, en marcha)** En a 17: ¿tiene algún subgrupo del grupo de orden 648 que gira las copias un punto fijo con F = D = 0, tres familias y un Higgs? **(Origen, sección 361)** Clasificar por simetrías los desplazamientos de (⅓,⅓) en D = 6 sobre los retículos de 240 raíces, y construir (⅓,½). **(Giros, sección 364)** Pendientes a un lazo de (105,121,183): primero el plano de ⅓, con los elementos 1, h, g³ y hg³; después las potencias 2, 3 y 4. **(En marcha, sin conclusiones)** `origin-25`.
 
 Anteriores (28 de diciembre, decimocuarta entrada): **Lo primero (relaciones, sección 359, sobre papel; `relations-13`, en marcha).** En A₅⁴D₄ a 17, con un Q, tres tipos de u y los tensores hasta cuatro campos: con F = 0 y D = 0, ¿queda y_t/g como función de m_c/m_t? Si queda, hay una igualdad que probar; si no, esta vía da solo desigualdades. Repetir además la comparación con una escala intermedia para los vectores extra. **(Origen, sección 358, `origin-24`, en marcha)** Acotar la parte con masa para que «B ≤ −16 implica caer» sea una demostración, y decidir si en D = 6 el término cúbico es obligado sin supersimetría. **(Origen, `turn-theorem`, en marcha)** Los giros con S < 1 y el cierre de (¼,¼,½). **(Higgs, sección 360)** Un giro que deje suelto a un lazo un campo neutro del que dependa la masa del Higgs.
 

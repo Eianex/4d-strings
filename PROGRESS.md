@@ -6,7 +6,7 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 
 ## 28 de diciembre de 2026 (decimoquinta entrada) · Frente B: masas para los quarks y un vacío estable caben juntos, pero en una sola cuerda de la lista, y esa rompe el color
 
-**La idea.** Tres preguntas. ¿Hay algo que impida un mundo estable de seis dimensiones? No lo hemos encontrado, y tampoco un ejemplo. Si el top y el charm son mezclas, ¿los ata el equilibrio de la cuerda? No. Y sin supersimetría, ¿puede una cuerda ser estable y dar masa a todos los quarks? Sí, aunque la única que lo consigue en nuestra lista no conserva ni el color ni el electromagnetismo. **Sigue sin haber ningún vacío que sea nuestro universo.**
+**La idea.** Cuatro preguntas. ¿Hay algo que impida un mundo estable de seis dimensiones? No lo hemos encontrado, y tampoco un ejemplo. Si el top y el charm son mezclas, ¿los ata el equilibrio de la cuerda? No. Y sin supersimetría, ¿puede una cuerda ser estable y dar masa a todos los quarks? Sí, aunque la única que lo consigue en nuestra lista no conserva ni el color ni el electromagnetismo. ¿Obligan la estabilidad y las masas a usar el tercio de vuelta, y con él a tres copias? Tampoco: hay un contraejemplo. **Sigue sin haber ningún vacío que sea nuestro universo.**
 
 Un autor por informe, sin revisión externa. «A un lazo» es la primera corrección cuántica. El dilatón, el campo que fija la intensidad de todo, queda aparte y se mueve.
 
@@ -15,6 +15,7 @@ Un autor por informe, sin revisión externa. «A un lazo» es la primera correcc
 | dimensión | seis dimensiones, giros solo por la derecha | ninguno de los ocho casos queda prohibido por taquiones | una cuerda de seis dimensiones con todo sujeto: buscada en parte, no aparece |
 | top, charm y mezcla | cuatro dimensiones, un tercio de vuelta, una cuerda concreta (A₅⁴D₄ a 17) | no hay ninguna igualdad entre los tres | que se movieran juntos: se mueven por separado |
 | masas y estabilidad | cuatro dimensiones, un tercio de vuelta, tres familias | ninguna cuerda de las dos listas pasa todo | una con masas, estable y con color y luz: lista completa, no sale |
+| el giro | cuatro dimensiones, giros solo por la derecha, sin taquión | no se deduce el tercio de vuelta ni las tres copias | encontrado: una cuerda con el giro (1/6, 1/6, 1/3) |
 
 **1. Seis dimensiones: ni prohibidas ni conseguidas (R9720 a R9729).**
 
@@ -47,17 +48,27 @@ Un autor por informe, sin revisión externa. «A un lazo» es la primera correcc
 - **Una relación entre masas y protón, sin buscarla.** Donde van tres familias de quarks van también leptones, salvo que sobren dobletes o tripletes. Así que esa separación no puede proteger al protón por sí sola. *Demostrado; hallado después de mirar los datos.*
 - **La salida.** Romper la supersimetría de la única otra manera sencilla: media vuelta de dos planos. Permite unir las dos mitades, pero quita la garantía de que la energía de partida no baje de cero. Nadie la ha construido aquí.
 
+**4. El tercio de vuelta no es obligatorio (R9660 a R9672).** Hace dos entradas era una pista, con condiciones. Ya está decidida, y es que no.
+
+- **El contraejemplo.** Una cuerda con el giro (1/6, 1/6, 1/3), sin taquión, con tres familias completas y una energía de partida que nunca baja de cero. *Calculado, antes de contar correcciones cuánticas.*
+- **Lo que no es.** No es candidata: no tiene ningún campo como el Higgs, así que esas familias no pueden pesar, y tiene cargas fraccionarias. Tampoco sabemos si cae a un lazo.
+- **Lo que sí queda.** Si pedimos que el lado derecho quite él solo todos los taquiones, caben como mucho 8/(D − 2) giros en D dimensiones: cuatro en la nuestra. *Demostrado.* Pero esa condición la ponemos nosotros, y no elige cuatro dimensiones.
+- **Tres copias no son tres familias.** Con el tercio de vuelta el número de familias es un múltiplo de tres cualquiera, de 0 a 33.
+- **El giro (1/4, 1/4, 1/2) se aparta.** En dos listas completas, ninguna cuerda sana tiene familias de quarks. Otras redes están sin mirar.
+
 **Correcciones.**
 
 | decíamos | es |
 |---|---|
 | lo encendido vale entre 0,03 y 2,2 veces la escala de la cuerda (R9588) | entre 0,04 y 3,1: faltaba un factor √2. Fuera del alcance del cálculo quedan 101 cuerdas de 191, no 60. **Rehecho al integrar** |
 | ninguna de las 193 cuerdas estables permite masa a todos los quarks y leptones cargados (informe de las nueve) | una sí, la (9, 13, 105, 1, 22) |
+| 11 137 cuerdas con tres dobletes de quarks (R9345) | 58 tienen taquión: son 11 079 |
+| el enunciado de los tres giros (R9522, R9601) | decía «toda potencia que mueve los tres planos»; es «toda potencia salvo la identidad» |
 | masas de fermiones de una de las nueve | faltaba un signo: diez masas² cambian hasta un 12 %; los recuentos, no |
 
-**Cómo se sigue.** Construir una cuerda con esa otra ruptura y calcular lo primero sus acoplos de tres campos. Si nunca se anulan, cae y la vía se cierra. En marcha, sin conclusiones aquí: `turn-theorem`, `origin-25` y `relations-14`.
+**Cómo se sigue.** Construir una cuerda con esa otra ruptura y calcular lo primero sus acoplos de tres campos. Si nunca se anulan, cae y la vía se cierra. También, ver si la cuerda del contraejemplo aguanta a un lazo. En marcha, sin conclusiones aquí: `origin-25` y `relations-14`.
 
-*Registro: 50 resultados nuevos y notas en otros dieciocho. Detalle técnico: secciones 361 a 363 de `notes/e6-transposition-331.md`.*
+*Registro: 63 resultados nuevos y notas en otros veintisiete. Detalle técnico: secciones 361 a 364 de `notes/e6-transposition-331.md`.*
 
 ## 28 de diciembre de 2026 (decimocuarta entrada) · Frente B: la cuerda de cuatro familias aguanta y la de tres cae; el top y el Higgs no dan un acierto, pero sí dos límites
 
